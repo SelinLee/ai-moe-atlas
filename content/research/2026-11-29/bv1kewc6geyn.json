@@ -1,0 +1,85 @@
+{
+  "url": "https://www.bilibili.com/video/BV1KeWc6GEYN/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1KeWc6GEYN",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-28T16:42:19.177Z",
+  "scope": "Official Bilibili view metadata verifies the publication, uploader and cumulative likes. Stated credits and playlist membership were checked separately.",
+  "metadata": {
+    "bvid": "BV1KeWc6GEYN",
+    "title": "【LLM雷达图】AI大模型TOP20个人综合榜",
+    "owner": {
+      "name": "沉默寡言佰佰佰",
+      "mid": 38731235
+    },
+    "pubdate": 1791874800,
+    "duration": 533
+  },
+  "descriptionSha256": "b7b11cca5d2f686f8397dd5a83ca2cd71ba14d39f80302b67ecb0ea1c1d3d665",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "沉默寡言佰佰佰",
+      "url": "https://space.bilibili.com/38731235"
+    },
+    {
+      "role": "related-series-episode",
+      "title": "“请选择你心仪的ai娘”",
+      "url": "https://www.bilibili.com/video/BV1empF6SEc6/"
+    },
+    {
+      "role": "related-series-episode",
+      "title": "“请选择属于您的ai旗舰娘”",
+      "url": "https://www.bilibili.com/video/BV1C9HQ6CErT/"
+    },
+    {
+      "role": "related-series-episode",
+      "title": "大肥鱼，谢谢你愿意拯救我…",
+      "url": "https://www.bilibili.com/video/BV1kgxk6oESf/"
+    },
+    {
+      "role": "related-series-episode",
+      "title": "“请选择您的ai旗舰娘”（3）",
+      "url": "https://www.bilibili.com/video/BV1LzyiztEf7/"
+    },
+    {
+      "role": "creator-cited-video",
+      "title": "Nefert-zx · 【LLM雷达图】AI模型强度个人综合向排行榜#1",
+      "url": "https://www.bilibili.com/video/BV1Z6e46bEki/"
+    }
+  ],
+  "sourceChecks": [
+    {
+      "bvid": "BV1Z6e46bEki",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1Z6e46bEki",
+      "httpStatus": 200,
+      "code": 0,
+      "observedAt": "2026-11-28T16:43:12.065Z",
+      "metadata": {
+        "bvid": "BV1Z6e46bEki",
+        "title": "【LLM雷达图】AI模型强度个人综合向排行榜#1",
+        "publisher": "Nefert-zx",
+        "publisherId": 1256955719,
+        "pubdate": 1789799646,
+        "tags": [
+          "发现《BOW AND ARROW》",
+          "B站AI无限竞技场",
+          "模型排行",
+          "deepseek v4.1",
+          "大模型",
+          "Astra",
+          "gpt",
+          "强度榜",
+          "openai",
+          "雷达图"
+        ]
+      },
+      "descriptionSha256": "3d2315c8052e038feecccbb07288c8422a24ab5a81727ac69d2d4f68c22c201c"
+    }
+  ],
+  "playlistEvidence": {
+    "path": "content/research/2026-11-29/bilibili-november-29-silent-creator-five-upload-playlist.json",
+    "sha256": "3603f2ec9a9e6fc53330a8d31724e4a9178b56b9fd1e56670da3fcdfc021de25",
+    "kind": "browser-metadata-extract"
+  }
+}

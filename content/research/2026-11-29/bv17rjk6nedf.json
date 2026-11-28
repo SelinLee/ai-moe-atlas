@@ -1,0 +1,47 @@
+{
+  "url": "https://www.bilibili.com/video/BV17RJk6NEdf/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV17RJk6NEdf",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-28T16:42:17.585Z",
+  "scope": "Official Bilibili view metadata verifies the publication, uploader and cumulative likes. Stated credits and playlist membership were checked separately.",
+  "metadata": {
+    "bvid": "BV17RJk6NEdf",
+    "title": "【大肥鱼×Claude】原来我也可以｜AI写歌+AI做MV，双AI原创同人AMV",
+    "owner": {
+      "name": "PITG",
+      "mid": 533856
+    },
+    "pubdate": 1792044570,
+    "duration": 200
+  },
+  "descriptionSha256": "765bf40aec5f6525d8e8c3de9a347e54e42723ec3bd69bb251f2c57e2373b068",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "PITG",
+      "url": "https://space.bilibili.com/533856"
+    },
+    {
+      "role": "creator-cited-character-reference",
+      "title": "Bilibili · character reference cited by the uploader",
+      "url": "https://www.bilibili.com/opus/1258251484490891283"
+    }
+  ],
+  "sourceChecks": [],
+  "tagEvidence": {
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV17RJk6NEdf",
+    "observedAt": "2026-11-28T16:43:13.167Z",
+    "tags": [
+      "给MV加点AI",
+      "原创",
+      "短片",
+      "动画",
+      "原创同人",
+      "大肥鱼",
+      "AI音乐",
+      "AIGC",
+      "DeepSeek"
+    ]
+  }
+}

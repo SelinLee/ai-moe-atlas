@@ -1,0 +1,116 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Texs67EKa/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Texs67EKa",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-28T16:42:07.777Z",
+  "scope": "Official Bilibili view metadata verifies the publication, uploader and cumulative likes. Stated credits and playlist membership were checked separately.",
+  "metadata": {
+    "bvid": "BV1Texs67EKa",
+    "title": "再见了, 所有的哦鲸鲸 【One Last Token，DS X Claude】",
+    "owner": {
+      "name": "hihihihi202",
+      "mid": 3546568969947566
+    },
+    "pubdate": 1793513057,
+    "duration": 248
+  },
+  "descriptionSha256": "e45baa07c8825de8cc9c84b40e6d793d1cb733e809a975b6fd86926e603f1a3a",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "hihihihi202",
+      "url": "https://space.bilibili.com/3546568969947566"
+    },
+    {
+      "role": "music-original",
+      "title": "宇多田ヒカル · One Last Kiss",
+      "url": "https://www.youtube.com/watch?v=0Uhh62MUEic"
+    },
+    {
+      "role": "creator-cited-video",
+      "title": "阿虚子KYONKO · 【EVA】感谢你曾来过我的世界:│▌ One Last Kiss",
+      "url": "https://www.bilibili.com/video/BV1254y187SE/"
+    },
+    {
+      "role": "creator-cited-video",
+      "title": "哈莫子HMZ · 再见了，所有的奶蛙【One Last Kiss × 奶蛙】",
+      "url": "https://www.bilibili.com/video/BV1e6x56aEJN/"
+    }
+  ],
+  "sourceChecks": [
+    {
+      "bvid": "BV1254y187SE",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1254y187SE",
+      "httpStatus": 200,
+      "code": 0,
+      "observedAt": "2026-11-28T16:43:09.954Z",
+      "metadata": {
+        "bvid": "BV1254y187SE",
+        "title": "【EVA】感谢你曾来过我的世界:│▌ One Last Kiss",
+        "publisher": "阿虚子KYONKO",
+        "publisherId": 6957562,
+        "pubdate": 1616990418,
+        "tags": [
+          "发现《One Last Kiss》",
+          "One Last Kiss",
+          "新世纪福音战士",
+          "EVA",
+          "最强安利王·新片风向标",
+          "绫波丽",
+          "AMV",
+          "MAD",
+          "宇多田光",
+          "明日香"
+        ]
+      },
+      "descriptionSha256": "30622a54ed1bd66c8caff8aea9b390ec82ec2eafbaa732e1c4846d537f935d14"
+    },
+    {
+      "bvid": "BV1e6x56aEJN",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1e6x56aEJN",
+      "httpStatus": 200,
+      "code": 0,
+      "observedAt": "2026-11-28T16:43:10.665Z",
+      "metadata": {
+        "bvid": "BV1e6x56aEJN",
+        "title": "再见了，所有的奶蛙【One Last Kiss × 奶蛙】",
+        "publisher": "哈莫子HMZ",
+        "publisherId": 1894317096,
+        "pubdate": 1793185200,
+        "tags": [
+          "发现《One Last Kiss》",
+          "意识流",
+          "新世纪福音战士",
+          "原创动画",
+          "AI",
+          "艺术",
+          "奶蛙",
+          "奶龙",
+          "豆包",
+          "eva",
+          "One Last Kiss"
+        ]
+      },
+      "descriptionSha256": "b2a0431e6670485eb52393a79f7db2eeddc1f1fce9f53d494bc5b5a76e9ec84d"
+    }
+  ],
+  "samePublisherChecks": [
+    {
+      "unavailableBvid": "BV1dQJB6SEwH",
+      "publishedComparisonBvid": "BV1Texs67EKa",
+      "comparisonTitle": "再见了, 所有的哦鲸鲸 【One Last Token，DS X Claude】",
+      "comparisonObservedAt": "2026-11-28T16:42:07.777Z",
+      "publisher": "hihihihi202",
+      "relationship": "separate-upload"
+    },
+    {
+      "unavailableBvid": "BV17Epk66Exs",
+      "publishedComparisonBvid": "BV1Texs67EKa",
+      "comparisonTitle": "再见了, 所有的哦鲸鲸 【One Last Token，DS X Claude】",
+      "comparisonObservedAt": "2026-11-28T16:42:07.777Z",
+      "publisher": "hihihihi202",
+      "relationship": "separate-upload"
+    }
+  ]
+}

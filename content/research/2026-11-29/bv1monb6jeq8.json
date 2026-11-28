@@ -1,0 +1,66 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Monb6JEQ8/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Monb6JEQ8",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-28T16:42:09.358Z",
+  "scope": "Official Bilibili view metadata verifies the publication, uploader and cumulative likes. Stated credits and playlist membership were checked separately.",
+  "metadata": {
+    "bvid": "BV1Monb6JEQ8",
+    "title": "大肥鱼与claude的幸福魔法",
+    "owner": {
+      "name": "晚安鑫果",
+      "mid": 518287760
+    },
+    "pubdate": 1792739972,
+    "duration": 129
+  },
+  "descriptionSha256": "16e3671a302e7f3e15a7534d30d07ded7e386b15a74297937dec741b4042bdce",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "晚安鑫果",
+      "url": "https://space.bilibili.com/518287760"
+    },
+    {
+      "role": "credited-inspiration",
+      "title": "ZipZipPipe · AI character gallery",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    },
+    {
+      "role": "credited-character-original",
+      "title": "上善无形 · 溟月",
+      "url": "https://www.bilibili.com/opus/1231977657712771073"
+    },
+    {
+      "role": "music-original",
+      "title": "狐妖Mikan · 西琳角色歌《幸福魔法》 · 崩坏学园2",
+      "url": "https://www.bilibili.com/video/BV1QE411R7yD/"
+    }
+  ],
+  "sourceChecks": [
+    {
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?aid=69461380",
+      "httpStatus": 200,
+      "code": 0,
+      "observedAt": "2026-11-28T16:43:24.438Z",
+      "metadata": {
+        "bvid": "BV1QE411R7yD",
+        "title": "【崩坏学园2】西琳角色歌「幸福魔法」",
+        "publisher": "崩坏学园2-灵依娘desu",
+        "publisherId": 133934,
+        "pubdate": 1569837621,
+        "tags": [
+          "崩坏学园2",
+          "西琳",
+          "崩坏学园",
+          "崩坏",
+          "手机游戏",
+          "原创歌曲",
+          "miHoYo"
+        ]
+      },
+      "descriptionSha256": "5c31ad1864b5f82c49c440411ee0ee82690cb6b46360854143211cea80a75433"
+    }
+  ]
+}

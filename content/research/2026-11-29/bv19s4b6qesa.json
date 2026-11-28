@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV19S4B6qESa/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV19S4B6qESa",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-28T16:42:06.178Z",
+  "scope": "Official Bilibili view metadata verifies the publication, uploader and cumulative likes. Stated credits and playlist membership were checked separately.",
+  "metadata": {
+    "bvid": "BV19S4B6qESa",
+    "title": "主人下线以后，DeepSeek 和 Claude 在聊他｜大肥鱼和克大小姐的日常 01",
+    "owner": {
+      "name": "怪兽们的爱因斯坦",
+      "mid": 4744705
+    },
+    "pubdate": 1794011400,
+    "duration": 43
+  },
+  "descriptionSha256": "361a0b54f3f688b155dd01d583c1a6d14babee9831bcb18c863e0108d5fb78b4",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "怪兽们的爱因斯坦",
+      "url": "https://space.bilibili.com/4744705"
+    },
+    {
+      "role": "credited-character-design",
+      "title": "ZipZipPipe · AI character gallery",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    },
+    {
+      "role": "credited-character-original",
+      "title": "上善无形 · 溟月",
+      "url": "https://www.bilibili.com/opus/1231977657712771073"
+    }
+  ],
+  "sourceChecks": []
+}

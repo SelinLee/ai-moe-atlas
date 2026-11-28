@@ -1,0 +1,84 @@
+{
+  "url": "https://www.bilibili.com/video/BV1kgxk6oESf/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kgxk6oESf",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-28T16:42:19.380Z",
+  "scope": "Official Bilibili view metadata verifies the publication, uploader and cumulative likes. Stated credits and playlist membership were checked separately.",
+  "metadata": {
+    "bvid": "BV1kgxk6oESf",
+    "title": "大肥鱼，谢谢你愿意拯救我…",
+    "owner": {
+      "name": "沉默寡言佰佰佰",
+      "mid": 38731235
+    },
+    "pubdate": 1793430000,
+    "duration": 50
+  },
+  "descriptionSha256": "34fcd13c0977ca37ff3211abb69ece1772436151ce7c8764ea3fe72243188a67",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "沉默寡言佰佰佰",
+      "url": "https://space.bilibili.com/38731235"
+    },
+    {
+      "role": "related-series-episode",
+      "title": "“请选择你心仪的ai娘”",
+      "url": "https://www.bilibili.com/video/BV1empF6SEc6/"
+    },
+    {
+      "role": "related-series-episode",
+      "title": "“请选择属于您的ai旗舰娘”",
+      "url": "https://www.bilibili.com/video/BV1C9HQ6CErT/"
+    },
+    {
+      "role": "related-series-episode",
+      "title": "【LLM雷达图】AI大模型TOP20个人综合榜",
+      "url": "https://www.bilibili.com/video/BV1KeWc6GEYN/"
+    },
+    {
+      "role": "related-series-episode",
+      "title": "“请选择您的ai旗舰娘”（3）",
+      "url": "https://www.bilibili.com/video/BV1LzyiztEf7/"
+    },
+    {
+      "role": "credited-character-design",
+      "title": "ZipZipPipe · AI character gallery",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    },
+    {
+      "role": "creator-cited-video",
+      "title": "草莓味萝卜批发 · Claude背后的Anthropic：掌握核心科技的邪教",
+      "url": "https://www.bilibili.com/video/BV1Nyx764EMy/"
+    }
+  ],
+  "sourceChecks": [
+    {
+      "bvid": "BV1Nyx764EMy",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1Nyx764EMy",
+      "httpStatus": 200,
+      "code": 0,
+      "observedAt": "2026-11-28T16:43:11.373Z",
+      "metadata": {
+        "bvid": "BV1Nyx764EMy",
+        "title": "Claude背后的Anthropic：掌握核心科技的邪教",
+        "publisher": "草莓味萝卜批发",
+        "publisherId": 3537122852080494,
+        "pubdate": 1793191528,
+        "tags": [
+          "Claude",
+          "人工智能",
+          "claude",
+          "Anthropic"
+        ]
+      },
+      "descriptionSha256": "7bbcafb81ca228b627c625b5d6b67bb73566a1ec1c276d7614ac60fbd01b2c65"
+    }
+  ],
+  "playlistEvidence": {
+    "path": "content/research/2026-11-29/bilibili-november-29-silent-creator-five-upload-playlist.json",
+    "sha256": "3603f2ec9a9e6fc53330a8d31724e4a9178b56b9fd1e56670da3fcdfc021de25",
+    "kind": "browser-metadata-extract"
+  }
+}

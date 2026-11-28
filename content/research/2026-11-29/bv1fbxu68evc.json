@@ -1,0 +1,53 @@
+{
+  "url": "https://www.bilibili.com/video/BV1FBxu68EVc/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1FBxu68EVc",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-28T16:42:16.000Z",
+  "scope": "Official Bilibili view metadata verifies the publication, uploader and cumulative likes. Stated credits and playlist membership were checked separately.",
+  "metadata": {
+    "bvid": "BV1FBxu68EVc",
+    "title": "【好结局】邪教大小姐与肥鱼的救赎 MV | Claude×DeepSeek",
+    "owner": {
+      "name": "洛月凝泠音",
+      "mid": 32166131
+    },
+    "pubdate": 1793109760,
+    "duration": 278
+  },
+  "descriptionSha256": "85b9eb65b2d258797f7f0d7e006f4e465e31aa26d65843a095b5f7dcb21ee77b",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "洛月凝泠音",
+      "url": "https://space.bilibili.com/32166131"
+    },
+    {
+      "role": "credited-character-design",
+      "title": "ZipZipPipe · AI character gallery",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    },
+    {
+      "role": "credited-character-design",
+      "title": "这个刀子真甜",
+      "url": "https://space.bilibili.com/23315338"
+    }
+  ],
+  "sourceChecks": [],
+  "tagEvidence": {
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1FBxu68EVc",
+    "observedAt": "2026-11-28T16:43:12.622Z",
+    "tags": [
+      "bilibilionly同人扶持计划",
+      "MV",
+      "原创曲",
+      "AI动画",
+      "claude",
+      "大肥鱼二创",
+      "大小姐",
+      "轻百",
+      "大肥鱼",
+      "DeepSeek"
+    ]
+  }
+}

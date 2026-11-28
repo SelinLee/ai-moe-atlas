@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV137HE6FEtN/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV137HE6FEtN",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-28T16:42:14.413Z",
+  "scope": "Official Bilibili view metadata verifies the publication, uploader and cumulative likes. Stated credits and playlist membership were checked separately.",
+  "metadata": {
+    "bvid": "BV137HE6FEtN",
+    "title": "AI合租记 | DS大肥鱼竟然和Claude争泡面？！",
+    "owner": {
+      "name": "大模型合租记",
+      "mid": 1367782417
+    },
+    "pubdate": 1791119652,
+    "duration": 252
+  },
+  "descriptionSha256": "372be4c6d44c214e123c455b767cda28e794ad36ce028d3f7e9ebd0adb6525eb",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "大模型合租记",
+      "url": "https://space.bilibili.com/1367782417"
+    },
+    {
+      "role": "related-series-episode",
+      "title": "AI合租记 | DeepSeek大肥鱼叫来28位专家？Claude一把尺子就给干沉默了！",
+      "url": "https://www.bilibili.com/video/BV11Cpg6AEZi/"
+    },
+    {
+      "role": "related-series-episode",
+      "title": "DeepSeek大肥鱼竟被Claude用那些最经典的梗反击！",
+      "url": "https://www.bilibili.com/video/BV1ohH96TETM/"
+    }
+  ],
+  "sourceChecks": []
+}

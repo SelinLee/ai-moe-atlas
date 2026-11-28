@@ -26,16 +26,16 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [Character turnarounds](https://selinlee.github.io/ai-moe-atlas/en/chibi/) · [Doodle avatars](docs/DOODLE.en.md) · [Doodle emotes](https://selinlee.github.io/ai-moe-atlas/en/emotes/) · [AI fan videos on Douyin](https://www.douyin.com/user/MS4wLjABAAAAa3lc_FI5WmPENMLwdN7Ij4r5iNxAM09Ny0rPcB2Ow4E) · [AI fan videos on Bilibili](https://space.bilibili.com/3706970263521942)
 
 <!-- category-picks:characters -->
-**[🎨 Character atlas](#characters)** · 152 entries\
-[GPT · ZipZipPipe](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-chatgpt/) · [Gemini Pro · Portrait and expressions](https://selinlee.github.io/ai-moe-atlas/en/characters/qinv-gemini-pro/) · [Thin Chappy · Hontsuke](https://selinlee.github.io/ai-moe-atlas/en/characters/hontsuke-thin-chappy/)
+**[🎨 Character atlas](#characters)** · 157 entries\
+[GPT · ZipZipPipe](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-chatgpt/) · [Gemini Pro · Portrait and expressions](https://selinlee.github.io/ai-moe-atlas/en/characters/qinv-gemini-pro/) · [Code · My Standard’s Codex Cat](https://selinlee.github.io/ai-moe-atlas/en/characters/mysta-code-codex-cat/)
 
 <!-- category-picks:personas -->
 **[💬 Character personality prompts](#personas)** · 11 cards\
 [GLM the fox · ZCode](https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md) · [Claude “Xiao Ke” · deslop writing card](https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md) · [DeepSeek whale girl · QQ chat](https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md)
 
 <!-- category-picks:songs -->
-**[🎵 Songs](#songs)** · 246 tracks\
-[Humans Are Cats · Fat Fish cover](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [My Sorrow Is Made of Water · White Dragon Girl redraw](https://www.bilibili.com/video/BV14Cnu64ErL/) · [Let Me Go · Live-Action-Style PV](https://www.bilibili.com/video/BV1hXnQ6nEDc/)
+**[🎵 Songs](#songs)** · 250 tracks\
+[Humans Are Cats · Fat Fish cover](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [My Sorrow Is Made of Water · White Dragon Girl redraw](https://www.bilibili.com/video/BV14Cnu64ErL/) · [Tides and Your Sky · Original MV](https://www.bilibili.com/video/BV1FBxu68EVc/)
 
 <!-- category-picks:stickers -->
 **[🗨️ Stickers & reaction images](#stickers)** · 13 entries\
@@ -50,16 +50,16 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [AI GIRLS · First Meeting · Original Comic](https://www.bilibili.com/video/BV15Npa6zE44/) · [Kawamura · Yoshida’s Halloween](https://note.com/chatgpt_ysd/n/n43469edeace1) · [My Standard · One Script, Four Comics](https://note.com/my_standard_jp/n/n012413b0c29d)
 
 <!-- category-picks:animations -->
-**[🎬 Animation & fan videos](#animations)** · 1541 records\
-[What If the Chat Window Were Her Whole World?](https://www.bilibili.com/video/BV1xCai6aE9g/) · [Fat Fish’s Shared Apartment · Season 2 compilation](https://www.bilibili.com/video/BV14F1uzPEPH/) · [Fat Fish Wanders into a Shady Relay](https://www.bilibili.com/video/BV1XXnJ6cEwH/)
+**[🎬 Animation & fan videos](#animations)** · 1563 records\
+[What If the Chat Window Were Her Whole World?](https://www.bilibili.com/video/BV1xCai6aE9g/) · [Fat Fish’s Shared Apartment · Season 2 compilation](https://www.bilibili.com/video/BV14F1uzPEPH/) · [Choose Your Flagship AI Girl · Part 2](https://www.bilibili.com/video/BV1C9HQ6CErT/)
 
 <!-- category-picks:desktop-pets -->
-**[🐾 Pets & interactive projects](#desktop-pets)** · 245 projects\
-[dsh-TUI · Deepy the Pixel Whale](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D coding companion](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Fubao · Orange-and-White Cat Pet](https://github.com/RayshineRen/fubao-codex-pet/blob/fe2d9eea14a1215500001938403ee23dbb512989/README.md)
+**[🐾 Pets & interactive projects](#desktop-pets)** · 248 projects\
+[dsh-TUI · Deepy the Pixel Whale](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D coding companion](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Codex Pets · Five Original Pets](https://github.com/YaKun9/codex-pets/blob/03ca775063bc417bd987b9d58057c0cdd02d53ad/README.md)
 
 <!-- category-picks:sources -->
-**[📚 Creator works & sources](#sources)** · 311 sources\
-[Shangshan · Whale Girl original](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini family illustration](https://www.bilibili.com/opus/1273349110528737288) · [Hontsuke · Thin Chappy and Kura Character Sheets](https://note.com/hontsuke_jp/n/n70356fff57bb)
+**[📚 Creator works & sources](#sources)** · 313 sources\
+[Shangshan · Whale Girl original](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini family illustration](https://www.bilibili.com/opus/1273349110528737288) · [My Standard · Five AI Characters and Their Roles](https://note.com/my_standard_jp/n/n5093ab750236)
 
 <a id="references"></a>
 
@@ -72,6 +72,8 @@ SelinLee used AI to make turnarounds, character sheets, doodle avatars and emote
 <a id="characters"></a>
 
 ### 🎨 Character atlas
+
+Added five My Standard editorial characters, including the fact-checking Codex cat and the research specialist Muse rabbit. [Codex Cat](https://selinlee.github.io/ai-moe-atlas/en/characters/mysta-code-codex-cat/) · [Muse Rabbit](https://selinlee.github.io/ai-moe-atlas/en/characters/mysta-mii-muse-rabbit/)
 
 Added two Hontsuke editorial mascots. Thin Chappy represents ChatGPT and Kura represents Claude. [Thin Chappy](https://selinlee.github.io/ai-moe-atlas/en/characters/hontsuke-thin-chappy/) · [Kura](https://selinlee.github.io/ai-moe-atlas/en/characters/hontsuke-kura-claude/)
 
@@ -164,6 +166,8 @@ Compare how different authors write a character’s voice and reactions. Both ZC
 <a id="songs"></a>
 
 ### 🎵 Songs
+
+Added four tracks, including two creator-released original MVs and fan versions of One Last Kiss and Happiness Magic. [Tides and Your Sky](https://selinlee.github.io/ai-moe-atlas/en/songs/#tides-and-your-sky) · [Turns Out I Can Too](https://selinlee.github.io/ai-moe-atlas/en/songs/#turns-out-i-can-too) · [One Last Kiss](https://selinlee.github.io/ai-moe-atlas/en/songs/#one-last-kiss)
 
 Added RBB and the Kill Me Baby ending theme, plus new fan versions of Let Me Go and Sorry for Being Cute. [Let Me Go Versions](https://selinlee.github.io/ai-moe-atlas/en/songs/#let-me-go) · [RBB](https://selinlee.github.io/ai-moe-atlas/en/songs/#rbb-red-velvet) · [Kill Me Baby Ending](https://selinlee.github.io/ai-moe-atlas/en/songs/#kill-me-baby-dance-ending)
 
@@ -324,6 +328,8 @@ Six Gemini side stories by 萤火之森QWQ have been verified, including the cre
 
 ### 🎬 Animation & fan videos
 
+Added 22 fan works and refreshed 52 cumulative like counts. Completed 沉默寡言佰佰佰’s five-upload playlist. Sixteen pending uploads were rechecked and still await valid counts. [Five-Upload Collection](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1c9hq6cert) · [Pending Uploads](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#pending-animation-evidence) · [Like Snapshot](content/research/2026-11-29/bilibili-cumulative-likes-november-29-mysta-and-original-mvs.json)
+
 Added 13 fan works and refreshed 52 cumulative like counts. Rechecked seven pending uploads and added one Koi dance lead. Sixteen leads still await valid counts. [Fat Fish Short](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1xxnj6cewh) · [Pending Uploads](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#pending-animation-evidence) · [Like Snapshot](content/research/2026-11-29/bilibili-cumulative-likes-november-29-editorial-mascots-and-song-versions.json)
 
 Added 44 fan works and rechecked the previous top 48. The playlists from 彼岸花Channel and 那就那就打断 now have all 33 and 55 uploads recorded. Fifteen leads still await valid like counts. [DS Girl Long Stories](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv15iby6teqx) · [Fat Fish Daily Life](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1vuhz6bett) · [Like Snapshot](content/research/2026-11-29/bilibili-cumulative-likes-november-29-complete-creator-playlists.json)
@@ -415,6 +421,8 @@ Two serials expanded · [冬冰 · AI Relay Station Apartment (23 episodes)](htt
 
 ### 🐾 Pets & interactive projects
 
+Added three pet projects and verified eight transparent v2 atlases, with publisher sources and individual artwork terms. [Five Original Pets](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#yakun9-original-codex-pets) · [Chapssari and Mandu](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#yeony-paws-on-codex-pets) · [Nastya](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#signalight-dsh-codex-nastya)
+
 Added Fubao, Yangyang and Nailong. Verified atlas dimensions and hashes, and refreshed Star counts for the previous top 20 projects. [Fubao · Atlas and Terms](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#rayshineren-fubao-codex-pet) · [Yangyang · Source Art and Terms](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#kai527-yangyang-codex-pet)
 
 Added four pet projects and verified three transparent atlases. The Pepper entry links the project license and the original artist’s statement on AI derivation. Reuse remains unconfirmed. [Pixel Duck · Atlas and Terms](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#flamur-pixel-duck-codex-pet) · [Pepper · Source Statements](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#kanadek-pepper-carrot-codex-pet)
@@ -458,7 +466,7 @@ The top ten by each project’s last verified GitHub star count. Ties use reposi
 | 9 | [Fat Fish on Desktop · dsh-pet-indesktop](https://github.com/MerZlin/dsh-pet-indesktop/blob/34d810b1eadd98d00e7cb9b3b51428a45b5bf03e/README.md) | [3,388](https://github.com/MerZlin/dsh-pet-indesktop) |
 | 10 | [Claude Desktop Buddy · Official Hardware Example](https://github.com/anthropics/claude-desktop-buddy/blob/a280c6421931431ba6905aee9d2b50b2bfd8c103/README.md) | [2,731](https://github.com/anthropics/claude-desktop-buddy) |
 
-[Open the full pets and interactive projects ranking](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive) · [Star count snapshot](content/research/2026-11-29/github-interactive-stars-november-29-rechecked-leaders-and-fubao.json)
+[Open the full pets and interactive projects ranking](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive) · [Star count snapshot](content/research/2026-11-29/github-interactive-stars-november-29-original-pet-collections.json)
 
 <!-- interactive-ranking:end -->
 
@@ -503,6 +511,8 @@ The LFS hashes for all 106 Whale Girl animations in the pinned seven-character p
 <a id="sources"></a>
 
 ### 📚 Creator works & sources
+
+Added two creator posts by the My Standard editorial team and verified ten image files from those posts. [Editorial Character Chart](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#my-standard-editorial-team-character-chart) · [Profile Revision Notes](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#my-standard-character-profiles-revision-notes)
 
 Added seven creator publications and verified 15 files from Note posts. They include original character sheets and a picture-book short’s third episode. [Hontsuke Character Sheets](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#hontsuke-editorial-mascots-original-sheets) · [Me and Chappy · Episode 3](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#boku-chappy-and-claude-dream-episode-three)
 

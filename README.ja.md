@@ -26,16 +26,16 @@
 [キャラクター三面図](https://selinlee.github.io/ai-moe-atlas/ja/chibi/) · [落書き風アイコン](docs/DOODLE.ja.md) · [落書き風スタンプ](https://selinlee.github.io/ai-moe-atlas/ja/emotes/) · [AI 二次創作動画 · 抖音ホーム](https://www.douyin.com/user/MS4wLjABAAAAa3lc_FI5WmPENMLwdN7Ij4r5iNxAM09Ny0rPcB2Ow4E) · [AI 二次創作動画 · Bilibili ホーム](https://space.bilibili.com/3706970263521942)
 
 <!-- category-picks:characters -->
-**[🎨 キャラクター図鑑](#characters)** · 152 項目\
-[GPT · ZipZipPipe](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-chatgpt/) · [Gemini Pro · 原画と表情](https://selinlee.github.io/ai-moe-atlas/ja/characters/qinv-gemini-pro/) · [薄っぺらチャッピー · 本つけ](https://selinlee.github.io/ai-moe-atlas/ja/characters/hontsuke-thin-chappy/)
+**[🎨 キャラクター図鑑](#characters)** · 157 項目\
+[GPT · ZipZipPipe](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-chatgpt/) · [Gemini Pro · 原画と表情](https://selinlee.github.io/ai-moe-atlas/ja/characters/qinv-gemini-pro/) · [コデ · マイスタの Codex ネコ](https://selinlee.github.io/ai-moe-atlas/ja/characters/mysta-code-codex-cat/)
 
 <!-- category-picks:personas -->
 **[💬 キャラクター性格プロンプト](#personas)** · 11 件\
 [GLM 狐娘 · ZCode 版](https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md) · [Claude 娘「小克」· deslop 執筆カード](https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md) · [DeepSeek クジラ娘 · QQ チャット版](https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md)
 
 <!-- category-picks:songs -->
-**[🎵 楽曲](#songs)** · 246 曲\
-[人は猫 · 大肥魚カバー](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [我的悲伤是水做的 · 白竜娘の描き直し](https://www.bilibili.com/video/BV14Cnu64ErL/) · [Let Me Go · 実写風 PV](https://www.bilibili.com/video/BV1hXnQ6nEDc/)
+**[🎵 楽曲](#songs)** · 250 曲\
+[人は猫 · 大肥魚カバー](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [我的悲伤是水做的 · 白竜娘の描き直し](https://www.bilibili.com/video/BV14Cnu64ErL/) · [潮汐与你的晴空 · オリジナル MV](https://www.bilibili.com/video/BV1FBxu68EVc/)
 
 <!-- category-picks:stickers -->
 **[🗨️ スタンプとリアクション画像](#stickers)** · 13 件\
@@ -50,16 +50,16 @@
 [AI GIRLS · 初対面 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ · 吉田のハロウィン漫画](https://note.com/chatgpt_ysd/n/n43469edeace1) · [マイスタ編集部 · 同じ台本の漫画4本](https://note.com/my_standard_jp/n/n012413b0c29d)
 
 <!-- category-picks:animations -->
-**[🎬 アニメ・動画二次創作](#animations)** · 1541 件\
-[チャット画面が彼女の世界のすべてだったら](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大きな魚のシェア生活 · 第2期1〜6話まとめ](https://www.bilibili.com/video/BV14F1uzPEPH/) · [大きな魚が怪しい中継所に迷い込んだ](https://www.bilibili.com/video/BV1XXnJ6cEwH/)
+**[🎬 アニメ・動画二次創作](#animations)** · 1563 件\
+[チャット画面が彼女の世界のすべてだったら](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大きな魚のシェア生活 · 第2期1〜6話まとめ](https://www.bilibili.com/video/BV14F1uzPEPH/) · [あなたの旗艦 AI 娘を選んで · 第2弾](https://www.bilibili.com/video/BV1C9HQ6CErT/)
 
 <!-- category-picks:desktop-pets -->
-**[🐾 ペット・インタラクティブ作品](#desktop-pets)** · 245 プロジェクト\
-[dsh-TUI · ピクセルクジラ Deepy](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D コーディングペット](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [福宝 · 茶白猫のペット](https://github.com/RayshineRen/fubao-codex-pet/blob/fe2d9eea14a1215500001938403ee23dbb512989/README.md)
+**[🐾 ペット・インタラクティブ作品](#desktop-pets)** · 248 プロジェクト\
+[dsh-TUI · ピクセルクジラ Deepy](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D コーディングペット](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Codex Pets · オリジナルペット5体](https://github.com/YaKun9/codex-pets/blob/03ca775063bc417bd987b9d58057c0cdd02d53ad/README.md)
 
 <!-- category-picks:sources -->
-**[📚 作者の作品と出典](#sources)** · 311 件\
-[上善无形 · クジラ娘の原作](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini ファミリー集合絵](https://www.bilibili.com/opus/1273349110528737288) · [本つけ · 薄っぺらチャッピーと蔵くんの設定画](https://note.com/hontsuke_jp/n/n70356fff57bb)
+**[📚 作者の作品と出典](#sources)** · 313 件\
+[上善无形 · クジラ娘の原作](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini ファミリー集合絵](https://www.bilibili.com/opus/1273349110528737288) · [マイスタ編集部 · AI キャラクター5体の相関図](https://note.com/my_standard_jp/n/n5093ab750236)
 
 <a id="references"></a>
 
@@ -72,6 +72,8 @@ SelinLee がコミュニティのキャラクターを基に、AI で三面図�
 <a id="characters"></a>
 
 ### 🎨 キャラクター図鑑
+
+マイスタ編集部のキャラクターを5体追加。事実点検担当の Codex のネコと、深掘り調査担当の Muse のウサギなど。 [Codex のネコ](https://selinlee.github.io/ai-moe-atlas/ja/characters/mysta-code-codex-cat/) · [Muse のウサギ](https://selinlee.github.io/ai-moe-atlas/ja/characters/mysta-mii-muse-rabbit/)
 
 本つけ編集部のキャラクター2体を追加。薄っぺらチャッピーは ChatGPT、蔵くんは Claude。 [薄っぺらチャッピー](https://selinlee.github.io/ai-moe-atlas/ja/characters/hontsuke-thin-chappy/) · [蔵くん](https://selinlee.github.io/ai-moe-atlas/ja/characters/hontsuke-kura-claude/)
 
@@ -164,6 +166,8 @@ Tokentaker キャラクター設定 · [DeepSeek](https://selinlee.github.io/ai-
 <a id="songs"></a>
 
 ### 🎵 楽曲
+
+作者公開のオリジナル MV 2本と、「One Last Kiss」「幸福魔法」の二次創作版を含む4曲を追加。 [潮汐与你的晴空](https://selinlee.github.io/ai-moe-atlas/ja/songs/#tides-and-your-sky) · [原来我也可以](https://selinlee.github.io/ai-moe-atlas/ja/songs/#turns-out-i-can-too) · [One Last Kiss](https://selinlee.github.io/ai-moe-atlas/ja/songs/#one-last-kiss)
 
 「RBB」と『キルミーベイベー』の ED を追加。「Let Me Go」と「可愛くてごめん」の二次創作版も追加。 [Let Me Go の各バージョン](https://selinlee.github.io/ai-moe-atlas/ja/songs/#let-me-go) · [RBB](https://selinlee.github.io/ai-moe-atlas/ja/songs/#rbb-red-velvet) · [キルミーベイベー ED](https://selinlee.github.io/ai-moe-atlas/ja/songs/#kill-me-baby-dance-ending)
 
@@ -324,6 +328,8 @@ Workfine の制作回顧、カワムラ と Ali の AI 4コマなど、作者の
 
 ### 🎬 アニメ・動画二次創作
 
+二次創作22件を追加し、既存52件の累計いいねを再計測。沉默寡言佰佰佰のシリーズ全5本を収録。確認待ちの16件は今回も有効ないいね数を取得できなかった。 [全5本の作品集](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1c9hq6cert) · [確認待ちの投稿](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#pending-animation-evidence) · [いいね観測記録](content/research/2026-11-29/bilibili-cumulative-likes-november-29-mysta-and-original-mvs.json)
+
 二次創作13件を追加し、既存52件の累計いいねを再計測。確認待ち7件を再確認し、「恋」ダンスの候補1件を追加。現在は16件が確認待ち。 [大きな魚の短編](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1xxnj6cewh) · [確認待ちの投稿](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#pending-animation-evidence) · [いいね観測記録](content/research/2026-11-29/bilibili-cumulative-likes-november-29-editorial-mascots-and-song-versions.json)
 
 二次創作44件を追加し、前回の上位48件を再計測。彼岸花Channel の33本と那就那就打断の55本を揃えました。15件は有効ないいね数を確認待ち。 [DS 娘の長編ストーリー](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv15iby6teqx) · [大きな魚の日常](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1vuhz6bett) · [いいね観測記録](content/research/2026-11-29/bilibili-cumulative-likes-november-29-complete-creator-playlists.json)
@@ -415,6 +421,8 @@ Claude の短編やインタラクティブ動画、カバーを含む27件を�
 
 ### 🐾 ペット・インタラクティブ作品
 
+ペットプロジェクト3件を追加し、v2 透過画像8点を照合。それぞれの公開先と画像の利用条件を掲載。 [オリジナルペット5体](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#yakun9-original-codex-pets) · [Chapssari と Mandu](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#yeony-paws-on-codex-pets) · [ナスチャ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#signalight-dsh-codex-nastya)
+
 福宝・ヤンヤン・奶龍のペット3件を追加。画像の寸法とハッシュを照合し、前回上位20件の Star を更新。 [福宝 · 画像と利用条件](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#rayshineren-fubao-codex-pet) · [ヤンヤン · 原画と利用条件](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#kai527-yangyang-codex-pet)
 
 ペット4件を追加し、透過画像3枚を照合。Pepper のプロジェクト側のライセンスと原画作者の AI 派生に関する声明を案内。再利用条件は確認待ち。 [Pixel Duck · 画像と利用条件](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#flamur-pixel-duck-codex-pet) · [Pepper · 双方の声明](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#kanadek-pepper-carrot-codex-pet)
@@ -458,7 +466,7 @@ dsh-TUI、Table Fridge、BigFatFish など5件を追加。dsh-TUI は Star 8,353
 | 9 | [デスクトップ大きな魚 · dsh-pet-indesktop](https://github.com/MerZlin/dsh-pet-indesktop/blob/34d810b1eadd98d00e7cb9b3b51428a45b5bf03e/README.md) | [3,388](https://github.com/MerZlin/dsh-pet-indesktop) |
 | 10 | [Claude Desktop Buddy · 公式ハードウェア例](https://github.com/anthropics/claude-desktop-buddy/blob/a280c6421931431ba6905aee9d2b50b2bfd8c103/README.md) | [2,731](https://github.com/anthropics/claude-desktop-buddy) |
 
-[ペット・インタラクティブ作品の全順位を見る](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive) · [Star 数の確認記録](content/research/2026-11-29/github-interactive-stars-november-29-rechecked-leaders-and-fubao.json)
+[ペット・インタラクティブ作品の全順位を見る](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive) · [Star 数の確認記録](content/research/2026-11-29/github-interactive-stars-november-29-original-pet-collections.json)
 
 <!-- interactive-ranking:end -->
 
@@ -503,6 +511,8 @@ Hermes ペットと macOS スプライト版などを固定版の資料ととも
 <a id="sources"></a>
 
 ### 📚 作者の作品と出典
+
+マイスタ編集部の公開記事2本を追加し、掲載画像10点のファイルを照合。 [キャラクター相関図](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#my-standard-editorial-team-character-chart) · [自己紹介の改稿記録](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#my-standard-character-profiles-revision-notes)
 
 作者の公開先7件を追加し、Note の画像ファイル15点を照合。設定画と絵本風ショート動画第3話を案内。 [本つけの設定画](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#hontsuke-editorial-mascots-original-sheets) · [僕とチャッピー · 第3話](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#boku-chappy-and-claude-dream-episode-three)
 

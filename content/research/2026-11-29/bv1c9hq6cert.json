@@ -1,0 +1,57 @@
+{
+  "url": "https://www.bilibili.com/video/BV1C9HQ6CErT/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1C9HQ6CErT",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-28T16:42:17.593Z",
+  "scope": "Official Bilibili view metadata verifies the publication, uploader and cumulative likes. Stated credits and playlist membership were checked separately.",
+  "metadata": {
+    "bvid": "BV1C9HQ6CErT",
+    "title": "“请选择属于您的ai旗舰娘”",
+    "owner": {
+      "name": "沉默寡言佰佰佰",
+      "mid": 38731235
+    },
+    "pubdate": 1791443395,
+    "duration": 175
+  },
+  "descriptionSha256": "36d810d2312a4a70a891a29a3b83cba715a0675520d5ff424cee69f9b29e4820",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "沉默寡言佰佰佰",
+      "url": "https://space.bilibili.com/38731235"
+    },
+    {
+      "role": "related-series-episode",
+      "title": "“请选择你心仪的ai娘”",
+      "url": "https://www.bilibili.com/video/BV1empF6SEc6/"
+    },
+    {
+      "role": "related-series-episode",
+      "title": "【LLM雷达图】AI大模型TOP20个人综合榜",
+      "url": "https://www.bilibili.com/video/BV1KeWc6GEYN/"
+    },
+    {
+      "role": "related-series-episode",
+      "title": "大肥鱼，谢谢你愿意拯救我…",
+      "url": "https://www.bilibili.com/video/BV1kgxk6oESf/"
+    },
+    {
+      "role": "related-series-episode",
+      "title": "“请选择您的ai旗舰娘”（3）",
+      "url": "https://www.bilibili.com/video/BV1LzyiztEf7/"
+    },
+    {
+      "role": "credited-inspiration",
+      "title": "ZipZipPipe · AI character gallery",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ],
+  "sourceChecks": [],
+  "playlistEvidence": {
+    "path": "content/research/2026-11-29/bilibili-november-29-silent-creator-five-upload-playlist.json",
+    "sha256": "3603f2ec9a9e6fc53330a8d31724e4a9178b56b9fd1e56670da3fcdfc021de25",
+    "kind": "browser-metadata-extract"
+  }
+}
