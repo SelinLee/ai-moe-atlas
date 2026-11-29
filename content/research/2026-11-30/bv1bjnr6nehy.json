@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Bjnr6NEhY/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Bjnr6NEhY",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:17:57.463Z",
+  "scope": "The official Bilibili response verifies the uploader, publication time and likes. Supplementary source links are tied to the creator caption, official playlist or title.",
+  "metadata": {
+    "bvid": "BV1Bjnr6NEhY",
+    "title": "大肥鱼为主人付出了太多",
+    "owner": {
+      "name": "真月无敌海星",
+      "mid": 18200231
+    },
+    "pubdate": 1792593375,
+    "duration": 34
+  },
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "links": [
+    {
+      "role": "uploader-profile",
+      "title": "真月无敌海星",
+      "url": "https://space.bilibili.com/18200231"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼的奇幻漂流」",
+      "url": "https://space.bilibili.com/18200231/lists/9303115?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9303115,
+    "title": "大肥鱼的奇幻漂流",
+    "position": 23,
+    "listedTitle": "大肥鱼为了主人献出节操",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ZVpJ6yEdy"
+  }
+}

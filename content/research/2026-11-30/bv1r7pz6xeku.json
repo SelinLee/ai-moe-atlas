@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1r7pZ6xEKU/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1r7pZ6xEKU",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:17:42.901Z",
+  "scope": "The official Bilibili response verifies the uploader, publication time and likes. Supplementary source links are tied to the creator caption, official playlist or title.",
+  "metadata": {
+    "bvid": "BV1r7pZ6xEKU",
+    "title": "大肥鱼召唤Claude（下）",
+    "owner": {
+      "name": "真月无敌海星",
+      "mid": 18200231
+    },
+    "pubdate": 1791824133,
+    "duration": 35
+  },
+  "descriptionSha256": "c5625950c0febda04e8200b5ee23b24ad5990b9421d54ebbc2b08332e59b4bca",
+  "links": [
+    {
+      "role": "uploader-profile",
+      "title": "真月无敌海星",
+      "url": "https://space.bilibili.com/18200231"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼的奇幻漂流」",
+      "url": "https://space.bilibili.com/18200231/lists/9303115?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9303115,
+    "title": "大肥鱼的奇幻漂流",
+    "position": 6,
+    "listedTitle": "大肥鱼召唤Claude（下）",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ZVpJ6yEdy"
+  }
+}

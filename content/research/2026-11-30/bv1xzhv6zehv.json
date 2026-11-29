@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1xzHV6zEHv/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1xzHV6zEHv",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:18:00.658Z",
+  "scope": "The official Bilibili response verifies the uploader, publication time and likes. Supplementary source links are tied to the creator caption, official playlist or title.",
+  "metadata": {
+    "bvid": "BV1xzHV6zEHv",
+    "title": "大肥鱼再遇GPT",
+    "owner": {
+      "name": "真月无敌海星",
+      "mid": 18200231
+    },
+    "pubdate": 1792930156,
+    "duration": 60
+  },
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "links": [
+    {
+      "role": "uploader-profile",
+      "title": "真月无敌海星",
+      "url": "https://space.bilibili.com/18200231"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼的奇幻漂流」",
+      "url": "https://space.bilibili.com/18200231/lists/9303115?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9303115,
+    "title": "大肥鱼的奇幻漂流",
+    "position": 27,
+    "listedTitle": "大肥鱼再遇GPT",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ZVpJ6yEdy"
+  }
+}

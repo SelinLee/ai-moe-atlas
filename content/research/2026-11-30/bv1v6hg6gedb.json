@@ -1,0 +1,31 @@
+{
+  "url": "https://www.bilibili.com/video/BV1V6Hg6GEDB/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1V6Hg6GEDB",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:18:08.617Z",
+  "scope": "The official Bilibili response verifies the uploader, publication time and likes. Supplementary source links are tied to the creator caption, official playlist or title.",
+  "metadata": {
+    "bvid": "BV1V6Hg6GEDB",
+    "title": "什么叫大肥鱼给小肥鱼留了一本《如我所书》？",
+    "owner": {
+      "name": "yakuyakx",
+      "mid": 45875193
+    },
+    "pubdate": 1792900286,
+    "duration": 317
+  },
+  "descriptionSha256": "d912d885ecd10eb3a3991e871e5a07d7c6c30415533bf660983086af525d52bc",
+  "links": [
+    {
+      "role": "uploader-profile",
+      "title": "yakuyakx",
+      "url": "https://space.bilibili.com/45875193"
+    },
+    {
+      "role": "creator-artwork-post",
+      "title": "YAKUYAKX · GitHub 原图投稿",
+      "url": "https://github.com/TreapGoGo/deepseek-whale-girl/issues/32"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Gapy6zEBA/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Gapy6zEBA",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:18:18.128Z",
+  "scope": "The official Bilibili response verifies the uploader, publication time and likes. Supplementary source links are tied to the creator caption, official playlist or title.",
+  "metadata": {
+    "bvid": "BV1Gapy6zEBA",
+    "title": "意气风发啊Claude",
+    "owner": {
+      "name": "10万の紅白",
+      "mid": 1930977
+    },
+    "pubdate": 1791952669,
+    "duration": 16
+  },
+  "descriptionSha256": "33870ee660445e710e738e27d167d11d7b4a61d49d2560a3ca53dbff8fe18567",
+  "links": [
+    {
+      "role": "uploader-profile",
+      "title": "10万の紅白",
+      "url": "https://space.bilibili.com/1930977"
+    }
+  ]
+}

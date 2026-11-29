@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1mwH46GE17/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1mwH46GE17",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:18:10.323Z",
+  "scope": "The official Bilibili response verifies the uploader, publication time and likes. Supplementary source links are tied to the creator caption, official playlist or title.",
+  "metadata": {
+    "bvid": "BV1mwH46GE17",
+    "title": "蓝色大肥鱼跳Tiny Giant[绝区零照EP]",
+    "owner": {
+      "name": "yakuyakx",
+      "mid": 45875193
+    },
+    "pubdate": 1791204737,
+    "duration": 19
+  },
+  "descriptionSha256": "de116ba3ec88dc086a54cd2a9a99e7d8b02e3a5263ffc2db8c5ddfb1e641d40f",
+  "links": [
+    {
+      "role": "uploader-profile",
+      "title": "yakuyakx",
+      "url": "https://space.bilibili.com/45875193"
+    },
+    {
+      "role": "official-song-release",
+      "title": "Zenless Zone Zero · Zhao EP · Tiny Giant",
+      "url": "https://zenless.hoyoverse.com/en-us/news/161671"
+    }
+  ],
+  "officialRecording": {
+    "url": "https://zenless.hoyoverse.com/en-us/news/161671",
+    "finalUrl": "https://zenless.hoyoverse.com/en-us/news/161671",
+    "httpStatus": 200,
+    "accessedAt": "2026-11-29T16:18:37.572Z",
+    "title": "Zhao EP - \"Tiny Giant\" | Zenless Zone Zero | Zenless Zone Zero Official Site",
+    "htmlSha256": "80b0c8f01ec9cedf868a585fe28fd435b075483fc6f338af4dd753a6210eba75",
+    "textSha256": "893a07fbd739bee0012efc1399af1d2f6f6bc9c37a6f7865db2bcf67a333fd91"
+  }
+}

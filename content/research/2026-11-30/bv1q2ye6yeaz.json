@@ -1,0 +1,26 @@
+{
+  "url": "https://www.bilibili.com/video/BV1q2Ye6yEAZ/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1q2Ye6yEAZ",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:18:11.888Z",
+  "scope": "The official Bilibili response verifies the uploader, publication time and likes. Supplementary source links are tied to the creator caption, official playlist or title.",
+  "metadata": {
+    "bvid": "BV1q2Ye6yEAZ",
+    "title": "逗逗小肥鱼",
+    "owner": {
+      "name": "我是啥子nfc",
+      "mid": 661855339
+    },
+    "pubdate": 1789289122,
+    "duration": 61
+  },
+  "descriptionSha256": "a597a15b6ccdf18a3489b98f61433751cebfb7af4e5dc01f3abebc6f880bef0c",
+  "links": [
+    {
+      "role": "uploader-profile",
+      "title": "我是啥子nfc",
+      "url": "https://space.bilibili.com/661855339"
+    }
+  ]
+}

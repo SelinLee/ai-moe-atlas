@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV17GJ96YEjr/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV17GJ96YEjr",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:17:49.465Z",
+  "scope": "The official Bilibili response verifies the uploader, publication time and likes. Supplementary source links are tied to the creator caption, official playlist or title.",
+  "metadata": {
+    "bvid": "BV17GJ96YEjr",
+    "title": "大肥鱼这样的模型也会让神颤抖吗",
+    "owner": {
+      "name": "真月无敌海星",
+      "mid": 18200231
+    },
+    "pubdate": 1792138140,
+    "duration": 42
+  },
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "links": [
+    {
+      "role": "uploader-profile",
+      "title": "真月无敌海星",
+      "url": "https://space.bilibili.com/18200231"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼的奇幻漂流」",
+      "url": "https://space.bilibili.com/18200231/lists/9303115?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9303115,
+    "title": "大肥鱼的奇幻漂流",
+    "position": 14,
+    "listedTitle": "大肥鱼这样的模型也会让神颤抖吗",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ZVpJ6yEdy"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1iwW76MEBH/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1iwW76MEBH",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:18:07.053Z",
+  "scope": "The official Bilibili response verifies the uploader, publication time and likes. Supplementary source links are tied to the creator caption, official playlist or title.",
+  "metadata": {
+    "bvid": "BV1iwW76MEBH",
+    "title": "Hello，World",
+    "owner": {
+      "name": "真月无敌海星",
+      "mid": 18200231
+    },
+    "pubdate": 1794127775,
+    "duration": 35
+  },
+  "descriptionSha256": "982e10bef39428a65184e9d0c49c2d17c2688ea5822c6241124624d6d3d9b051",
+  "links": [
+    {
+      "role": "uploader-profile",
+      "title": "真月无敌海星",
+      "url": "https://space.bilibili.com/18200231"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼的奇幻漂流」",
+      "url": "https://space.bilibili.com/18200231/lists/9303115?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9303115,
+    "title": "大肥鱼的奇幻漂流",
+    "position": 35,
+    "listedTitle": "Hello，World",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ZVpJ6yEdy"
+  }
+}

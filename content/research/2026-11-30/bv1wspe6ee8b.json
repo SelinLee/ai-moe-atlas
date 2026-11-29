@@ -1,0 +1,41 @@
+{
+  "url": "https://www.bilibili.com/video/BV1wspE6EE8b/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wspE6EE8b",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:18:19.680Z",
+  "scope": "The official Bilibili response verifies the uploader, publication time and likes. Supplementary source links are tied to the creator caption, official playlist or title.",
+  "metadata": {
+    "bvid": "BV1wspE6EE8b",
+    "title": "黑色大肥鱼启动。（含开源地址）",
+    "owner": {
+      "name": "人类与AI的日常",
+      "mid": 156961736
+    },
+    "pubdate": 1791716997,
+    "duration": 37
+  },
+  "descriptionSha256": "2748920f7f638aa04ed6fd91393d9d74e857d29952d94614a976e6b300da1946",
+  "links": [
+    {
+      "role": "uploader-profile",
+      "title": "人类与AI的日常",
+      "url": "https://space.bilibili.com/156961736"
+    },
+    {
+      "role": "original-demo-project",
+      "title": "LeeRolling · dsh-chat-wallpaper",
+      "url": "https://github.com/LeeRolling/dsh-chat-wallpaper"
+    },
+    {
+      "role": "successor-project",
+      "title": "LeeRolling · dsh-boot-suite",
+      "url": "https://github.com/LeeRolling/dsh-boot-suite"
+    },
+    {
+      "role": "credited-boot-media",
+      "title": "NativeDog1 · dsh-boot-animation",
+      "url": "https://github.com/NativeDog1/dsh-boot-animation"
+    }
+  ]
+}

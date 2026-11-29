@@ -34,8 +34,8 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [GLM the fox · ZCode](https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md) · [Claude “Xiao Ke” · deslop writing card](https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md) · [DeepSeek whale girl · QQ chat](https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md)
 
 <!-- category-picks:songs -->
-**[🎵 Songs](#songs)** · 273 tracks\
-[Humans Are Cats · Fat Fish cover](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [My Sorrow Is Made of Water · White Dragon Girl redraw](https://www.bilibili.com/video/BV14Cnu64ErL/) · [Claude × Fat Fish · No Ordinary Love](https://www.bilibili.com/video/BV1WvWH6wEbS/)
+**[🎵 Songs](#songs)** · 274 tracks\
+[Humans Are Cats · Fat Fish cover](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [My Sorrow Is Made of Water · White Dragon Girl redraw](https://www.bilibili.com/video/BV14Cnu64ErL/) · [Blue Fat Fish Dances to Tiny Giant](https://www.bilibili.com/video/BV1mwH46GE17/)
 
 <!-- category-picks:stickers -->
 **[🗨️ Stickers & reaction images](#stickers)** · 13 entries\
@@ -50,16 +50,16 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [AI GIRLS · First Meeting · Original Comic](https://www.bilibili.com/video/BV15Npa6zE44/) · [Kawamura · Yoshida’s Halloween](https://note.com/chatgpt_ysd/n/n43469edeace1) · [Yoshida Comic · When AI Comments and Replies](https://note.com/chatgpt_ysd/n/n59dd5be7150b)
 
 <!-- category-picks:animations -->
-**[🎬 Animation & fan videos](#animations)** · 1932 records\
-[What If the Chat Window Were Her Whole World?](https://www.bilibili.com/video/BV1xCai6aE9g/) · [Fat Fish’s Shared Apartment · Season 2 compilation](https://www.bilibili.com/video/BV14F1uzPEPH/) · [What Are Claude and DeepSeek Doing?](https://www.bilibili.com/video/BV15kaY6vEKC/)
+**[🎬 Animation & fan videos](#animations)** · 1984 records\
+[What If the Chat Window Were Her Whole World?](https://www.bilibili.com/video/BV1xCai6aE9g/) · [Fat Fish’s Shared Apartment · Season 2 compilation](https://www.bilibili.com/video/BV14F1uzPEPH/) · [Fat Fish’s Fantastic Voyage · Prologue](https://www.bilibili.com/video/BV1winG6fEJP/)
 
 <!-- category-picks:desktop-pets -->
-**[🐾 Pets & interactive projects](#desktop-pets)** · 260 projects\
-[dsh-TUI · Deepy the Pixel Whale](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D coding companion](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Arlecchino · Two Codex Fan Pets](https://github.com/Serein236718/arlecchino-codex-pet/blob/603ea1d64c73caf5922c02bceb9c6784f0a471da/README.md)
+**[🐾 Pets & interactive projects](#desktop-pets)** · 262 projects\
+[dsh-TUI · Deepy the Pixel Whale](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D coding companion](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [DSH Boot Suite · Startup Animation and Chat Wallpaper](https://github.com/LeeRolling/dsh-boot-suite/blob/429afec812cedb6ae087e451627d1272e9a99acf/README.md)
 
 <!-- category-picks:sources -->
-**[📚 Creator works & sources](#sources)** · 332 sources\
-[Shangshan · Whale Girl original](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini family illustration](https://www.bilibili.com/opus/1273349110528737288) · [Arlecchino · Official Genshin Impact Character Notes](https://genshin.hoyoverse.com/en/news/detail/129484)
+**[📚 Creator works & sources](#sources)** · 334 sources\
+[Shangshan · Whale Girl original](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini family illustration](https://www.bilibili.com/opus/1273349110528737288) · [YAKUYAKX · Cyber Barnacle Artwork](https://github.com/TreapGoGo/deepseek-whale-girl/issues/32)
 
 <a id="references"></a>
 
@@ -168,6 +168,8 @@ Compare how different authors write a character’s voice and reactions. Both ZC
 <a id="songs"></a>
 
 ### 🎵 Songs
+
+Added the official Tiny Giant character EP and YAKUYAKX’s fan dance. The Cyber Barnacles short also links the release of aLIEz (TV size), as tagged by Bilibili. [Tiny Giant](https://selinlee.github.io/ai-moe-atlas/en/songs/#tiny-giant-zenless-zone-zero) · [Cyber Barnacles Short and Score](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1fayw6reix)
 
 Bilibili tags 月满w’s No Ordinary Love with Only Have Feelings for You. The song entry links the HIM release by Fahrenheit and Hebe. [Only Have Feelings for You](https://selinlee.github.io/ai-moe-atlas/en/songs/#only-have-feelings-for-you)
 
@@ -344,6 +346,8 @@ Six Gemini side stories by 萤火之森QWQ have been verified, including the cre
 
 ### 🎬 Animation & fan videos
 
+Added 52 fan works and refreshed 48 existing like counts. The Fantastic Voyage of Fat Fish playlist includes 36 uploads, with a prologue and a compilation. Sixteen uploads await verification. [Fantastic Voyage Ranking](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8C%E5%A4%A7%E8%82%A5%E9%B1%BC%E7%9A%84%E5%A5%87%E5%B9%BB%E6%BC%82%E6%B5%81%E3%80%8D) · [Blue Fat Fish and the Cyber Barnacles](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1fayw6reix) · [Like Snapshot](content/research/2026-11-30/bilibili-cumulative-likes-november-30-fantastic-voyage-and-yakuyakx.json)
+
 Added 31 fan shorts and refreshed 49 cumulative like counts. Five older works keep their last verified counts, and 16 uploads await verification. [Cute Daily Life of the AI Girls](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8Cai%E5%A8%98%E7%9A%84%E5%8F%AF%E7%88%B1%E6%97%A5%E5%B8%B8%E3%80%8D) · [AI Model Mecha Girls · Three Shorts](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8CAI%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%9C%BA%E5%A8%98%E3%80%8D) · [Blue Fat Fish · 那少年依如旧](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8C%E8%93%9D%E8%89%B2%E5%A4%A7%E8%82%A5%E9%B1%BC%20%C2%B7%20%E9%82%A3%E5%B0%91%E5%B9%B4%E4%BE%9D%E5%A6%82%E6%97%A7%E3%80%8D) · [Like Snapshot](content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json)
 
 Added 229 fan works and refreshed 45 existing like counts. Browse all 254 verified uploads across three Bilibili playlists by total likes. [Blue Fat Fish · Mistral法棍猫在运营 (246)](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8C%E8%93%9D%E8%89%B2%E5%A4%A7%E8%82%A5%E9%B1%BC%E3%80%8D) · [Fat Fish TV (6)](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8C%E8%82%A5%E9%B1%BCTV%E3%80%8D) · [Little Fish Maid (2)](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8C%E5%B0%8F%E9%B1%BC%E5%A5%B3%E4%BB%86%E3%80%8D) · [Like Snapshot](content/research/2026-11-29/bilibili-cumulative-likes-november-29-three-fat-fish-playlists.json)
@@ -451,6 +455,8 @@ Two serials expanded · [冬冰 · AI Relay Station Apartment (23 episodes)](htt
 
 ### 🐾 Pets & interactive projects
 
+Added DSH Boot Suite and Pet Pomodoro. The suite links its predecessor and media credits. The timer’s geometric example pet has separate CC0 1.0 terms. [DSH Boot Suite](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#leerolling-dsh-boot-suite) · [Pet Pomodoro](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#xmemo-pet-pomodoro)
+
 Added four desktop-pet projects, checked five pinned atlas files, and linked the documentation and artwork terms. [Arlecchino](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#serein-arlecchino-codex-pet) · [Emanon](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#freanocank-emanon-codex-pet) · [Clawd Pet](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#muppio-claude-code-clawd-pet) · [Yi Er](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#kjw0716-yi-er-codex-pet)
 
 Added three pet projects and checked four transparent PNG atlases at pinned revisions. Each record links its manifests and records the status of artwork reuse terms. [Tsukimi Yachiyo](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#ruushu-tsukimi-yachiyo-codex-pet) · [Tsukishiro Yuki](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#ironsnake-tsukishiro-yuki-codex-pet) · [Gh0st and Rabb1t](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#brettmcgillis-codex-ghost-pets)
@@ -504,7 +510,7 @@ The top ten by each project’s last verified GitHub star count. Ties use reposi
 | 9 | [Fat Fish on Desktop · dsh-pet-indesktop](https://github.com/MerZlin/dsh-pet-indesktop/blob/34d810b1eadd98d00e7cb9b3b51428a45b5bf03e/README.md) | [3,396](https://github.com/MerZlin/dsh-pet-indesktop) |
 | 10 | [Claude Desktop Buddy · Official Hardware Example](https://github.com/anthropics/claude-desktop-buddy/blob/a280c6421931431ba6905aee9d2b50b2bfd8c103/README.md) | [2,733](https://github.com/anthropics/claude-desktop-buddy) |
 
-[Open the full pets and interactive projects ranking](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive) · [Star count snapshot](content/research/2026-11-30/github-interactive-stars-november-30-character-pet-sources.json)
+[Open the full pets and interactive projects ranking](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive) · [Star count snapshot](content/research/2026-11-30/github-interactive-stars-november-30-boot-suite-and-pet-pomodoro.json)
 
 <!-- interactive-ranking:end -->
 
@@ -549,6 +555,8 @@ The LFS hashes for all 106 Whale Girl animations in the pinned seven-character p
 <a id="sources"></a>
 
 ### 📚 Creator works & sources
+
+Verified three original attachments and YAKUYAKX’s credits. The Bilibili description permits attributed reuse of separately posted unused clips. [Original Artwork Post](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#yakuyakx-cyber-barnacle-artwork-and-credits) · [Fantastic Voyage Playlist Order](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#zhenyue-fat-fish-fantastic-voyage-playlist) · [Deep-Sea Flagship Credits](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1dkpn6cedd)
 
 Added the original sources for Arlecchino and Emanon, plus playlist order and verified character and music credits for three collections. [Arlecchino · Official Notes](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#hoyoverse-arlecchino-character-notes) · [Memories of Emanon](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#tokuma-memories-of-emanon-manga-original) · [Mecha-Girl Designs and Music](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#lightning-typhon-ai-mecha-girls-playlist) · [AI Girls Daily Life and MiMo Credit](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#jiaraner-zhi-ai-girls-daily-playlist)
 

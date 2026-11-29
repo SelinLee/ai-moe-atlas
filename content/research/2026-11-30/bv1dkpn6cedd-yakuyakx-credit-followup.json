@@ -1,0 +1,55 @@
+{
+  "url": "https://www.bilibili.com/video/BV1dkpn6CEdd/",
+  "httpStatus": 200,
+  "accessedAt": "2026-11-29T16:16:30.012Z",
+  "scope": "The original Bilibili caption credits @yakuyakx. The public thumbnails were compared with three confirmed originals. The exact reference image remains unidentified.",
+  "previousEvidence": {
+    "path": "content/research/2026-11-30/bv1dkpn6cedd.json",
+    "sha256": "de558c880c6dc4c4c139a6ba16d6504378ac11e3e529118fd540901765265fd8",
+    "kind": "browser-metadata-extract"
+  },
+  "originalCaptionSha256": "b1b27264fec7b3043f353f4eab58cef6a0abc827e398677ec6d49ca2371cfb3f",
+  "relatedAuthor": {
+    "issue": "https://github.com/TreapGoGo/deepseek-whale-girl/issues/32",
+    "video": "https://www.bilibili.com/video/BV1FAYw6REiX/"
+  },
+  "comparison": {
+    "outcome": "exact-reference-image-unconfirmed",
+    "previewImages": [
+      {
+        "url": "https://i0.hdslb.com/bfs/archive/e4b4f9a7283f5e23a26a3a748e10ac94fcec2537.jpg",
+        "filename": "flagship-frame-1.jpg",
+        "sha256": "986f242162a0bd662248f55f0de18387e9aed8a77b5aee45b1ac508be61c4eb2",
+        "observedAt": "2026-11-29T16:18:48.962Z"
+      },
+      {
+        "url": "https://i0.hdslb.com/bfs/storyff/_000012bj23m1xhvvx2dgk5s817ozgib_firsti.jpg",
+        "filename": "flagship-frame-2.jpg",
+        "sha256": "ba04c863acf842fa74dc5fc40e27721b11cd76bbd073b5c67543c8a5536fdefc",
+        "observedAt": "2026-11-29T16:18:50.777Z"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "那少年依如旧",
+      "url": "https://space.bilibili.com/259293089"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼 · 那少年依如旧」",
+      "url": "https://space.bilibili.com/259293089/lists/9240854?type=season"
+    },
+    {
+      "role": "creator-artwork-post",
+      "title": "YAKUYAKX · GitHub 原图投稿",
+      "url": "https://github.com/TreapGoGo/deepseek-whale-girl/issues/32"
+    },
+    {
+      "role": "creator-video",
+      "title": "YAKUYAKX · 原投稿与分 P",
+      "url": "https://www.bilibili.com/video/BV1FAYw6REiX/"
+    }
+  ]
+}

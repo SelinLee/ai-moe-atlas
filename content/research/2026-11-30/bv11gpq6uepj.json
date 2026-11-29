@@ -1,0 +1,26 @@
+{
+  "url": "https://www.bilibili.com/video/BV11Gpq6uEPJ/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV11Gpq6uEPJ",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:18:16.557Z",
+  "scope": "The official Bilibili response verifies the uploader, publication time and likes. Supplementary source links are tied to the creator caption, official playlist or title.",
+  "metadata": {
+    "bvid": "BV11Gpq6uEPJ",
+    "title": "小鲸鱼好可爱",
+    "owner": {
+      "name": "元气鲸鱼OvO",
+      "mid": 3494364279999245
+    },
+    "pubdate": 1791895072,
+    "duration": 22
+  },
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "links": [
+    {
+      "role": "uploader-profile",
+      "title": "元气鲸鱼OvO",
+      "url": "https://space.bilibili.com/3494364279999245"
+    }
+  ]
+}

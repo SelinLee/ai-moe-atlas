@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1bEp16TEfq/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bEp16TEfq",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:17:46.281Z",
+  "scope": "The official Bilibili response verifies the uploader, publication time and likes. Supplementary source links are tied to the creator caption, official playlist or title.",
+  "metadata": {
+    "bvid": "BV1bEp16TEfq",
+    "title": "无敌的Claude倒下了（一定是大肥鱼干的）",
+    "owner": {
+      "name": "真月无敌海星",
+      "mid": 18200231
+    },
+    "pubdate": 1791976828,
+    "duration": 32
+  },
+  "descriptionSha256": "c6a553320290fc3feeaee32a374b65da9081931c86408e2086f948d42e1e4166",
+  "links": [
+    {
+      "role": "uploader-profile",
+      "title": "真月无敌海星",
+      "url": "https://space.bilibili.com/18200231"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼的奇幻漂流」",
+      "url": "https://space.bilibili.com/18200231/lists/9303115?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9303115,
+    "title": "大肥鱼的奇幻漂流",
+    "position": 10,
+    "listedTitle": "无敌的Claude倒下了（一定是大肥鱼干的）",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ZVpJ6yEdy"
+  }
+}

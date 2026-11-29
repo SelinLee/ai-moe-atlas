@@ -1,0 +1,117 @@
+{
+  "url": "https://github.com/Xmemo/codex-pet-pomodoro/blob/4aa0ca0e1015828d713e61dc8c30ca959b700ef7/README.md",
+  "httpStatus": 200,
+  "accessedAt": "2026-11-29T16:18:29.857Z",
+  "scope": "The fixed GitHub commit, primary documentation and project-specific license files were compared against Git blob IDs and SHA-256 hashes.",
+  "repository": {
+    "repo": "Xmemo/codex-pet-pomodoro",
+    "commit": "4aa0ca0e1015828d713e61dc8c30ca959b700ef7",
+    "repositoryResponseSha256": "580432867303d2f2c2638059557cfb9dd249f79abadf30ce873816e4ea2ff8b5",
+    "upstreamTreeSha256": "1dd0f81818a8dc41d12d6d5254da55eaad2d2e4549674314d792699403b65572",
+    "observedAt": "2026-11-29T16:18:24.997Z",
+    "captures": [
+      {
+        "path": "LICENSE",
+        "file": "LICENSE",
+        "url": "https://raw.githubusercontent.com/Xmemo/codex-pet-pomodoro/4aa0ca0e1015828d713e61dc8c30ca959b700ef7/LICENSE",
+        "checkedAt": "2026-11-29T16:18:26.989Z",
+        "sha256": "eddaf1b06db5319b6e2b9a4372aeb9d56bd914af22b7baa2268bcbd21475d7d4",
+        "gitBlob": "e230a2efecf74eb08ff23b4fc75e216b833e6abb",
+        "bytes": 1088
+      },
+      {
+        "path": "README.md",
+        "file": "README.md",
+        "url": "https://raw.githubusercontent.com/Xmemo/codex-pet-pomodoro/4aa0ca0e1015828d713e61dc8c30ca959b700ef7/README.md",
+        "checkedAt": "2026-11-29T16:18:27.481Z",
+        "sha256": "d64ed4098b3cbc8df0ac448f6b3194cc5ee22dc23673ae545caab7fe8bcc8ebf",
+        "gitBlob": "dab824cdc2d55cb71503f2d263b6081cb4541d33",
+        "bytes": 17412
+      },
+      {
+        "path": "README.zh-CN.md",
+        "file": "README.zh-CN.md",
+        "url": "https://raw.githubusercontent.com/Xmemo/codex-pet-pomodoro/4aa0ca0e1015828d713e61dc8c30ca959b700ef7/README.zh-CN.md",
+        "checkedAt": "2026-11-29T16:18:28.005Z",
+        "sha256": "a3cf5c082e0664692b259e13b498e7fe7eb7bb0aaca900ee07e9c385657ce2cf",
+        "gitBlob": "0b1a6f8b2f0c63b2a9e441ecf65ec4569186a2ec",
+        "bytes": 16267
+      },
+      {
+        "path": "examples/example-pet/LICENSE",
+        "file": "examples--example-pet--LICENSE",
+        "url": "https://raw.githubusercontent.com/Xmemo/codex-pet-pomodoro/4aa0ca0e1015828d713e61dc8c30ca959b700ef7/examples/example-pet/LICENSE",
+        "checkedAt": "2026-11-29T16:18:28.502Z",
+        "sha256": "6d96d2545b95d32b0b2afa45814c2d8496e613aeefd3445849b7386ed3b9d38c",
+        "gitBlob": "16ab348b12452d47e1138ec56aee79896dee9eb6",
+        "bytes": 7017
+      },
+      {
+        "path": "examples/example-pet/README.md",
+        "file": "examples--example-pet--README.md",
+        "url": "https://raw.githubusercontent.com/Xmemo/codex-pet-pomodoro/4aa0ca0e1015828d713e61dc8c30ca959b700ef7/examples/example-pet/README.md",
+        "checkedAt": "2026-11-29T16:18:28.940Z",
+        "sha256": "d0ed80152fa4974a61b91a248c87ebcbc95ab7b10ecd9ccea6de25fe5996ed7a",
+        "gitBlob": "0408bdd9ae04499420262ec02ea1701699513e48",
+        "bytes": 1054
+      },
+      {
+        "path": "examples/example-pet/pet.json",
+        "file": "examples--example-pet--pet.json",
+        "url": "https://raw.githubusercontent.com/Xmemo/codex-pet-pomodoro/4aa0ca0e1015828d713e61dc8c30ca959b700ef7/examples/example-pet/pet.json",
+        "checkedAt": "2026-11-29T16:18:29.346Z",
+        "sha256": "ff0f208414bee93e2ecad3480b321a8889a7e63f2336ed0876da35711be8b374",
+        "gitBlob": "b128faf1f9736406fcc4c332de83cdca7320b320",
+        "bytes": 230
+      },
+      {
+        "path": "examples/example-pet/spritesheet.png",
+        "file": "examples--example-pet--spritesheet.png",
+        "url": "https://raw.githubusercontent.com/Xmemo/codex-pet-pomodoro/4aa0ca0e1015828d713e61dc8c30ca959b700ef7/examples/example-pet/spritesheet.png",
+        "checkedAt": "2026-11-29T16:18:29.857Z",
+        "sha256": "6f4285f1be5788ace1c30570c346538db9beda4a8f116a8bc14f44a535c8e25b",
+        "gitBlob": "80446182d4f2d6e191509d1356197103b94df5ed",
+        "bytes": 43925,
+        "dimensions": [
+          1536,
+          1872
+        ],
+        "format": "png",
+        "alpha": true
+      }
+    ]
+  },
+  "relations": [
+    {
+      "role": "project-code-license",
+      "title": "MIT · LICENSE",
+      "url": "https://github.com/Xmemo/codex-pet-pomodoro/blob/4aa0ca0e1015828d713e61dc8c30ca959b700ef7/LICENSE"
+    },
+    {
+      "role": "example-pet-pack",
+      "title": "Geometric Placeholder Pet Pack",
+      "url": "https://github.com/Xmemo/codex-pet-pomodoro/blob/4aa0ca0e1015828d713e61dc8c30ca959b700ef7/examples/example-pet/README.md"
+    },
+    {
+      "role": "asset-specific-terms",
+      "title": "CC0 1.0 · Example Pet",
+      "url": "https://github.com/Xmemo/codex-pet-pomodoro/blob/4aa0ca0e1015828d713e61dc8c30ca959b700ef7/examples/example-pet/LICENSE"
+    }
+  ],
+  "artwork": {
+    "path": "examples/example-pet/spritesheet.png",
+    "file": "examples--example-pet--spritesheet.png",
+    "url": "https://raw.githubusercontent.com/Xmemo/codex-pet-pomodoro/4aa0ca0e1015828d713e61dc8c30ca959b700ef7/examples/example-pet/spritesheet.png",
+    "checkedAt": "2026-11-29T16:18:29.857Z",
+    "sha256": "6f4285f1be5788ace1c30570c346538db9beda4a8f116a8bc14f44a535c8e25b",
+    "gitBlob": "80446182d4f2d6e191509d1356197103b94df5ed",
+    "bytes": 43925,
+    "dimensions": [
+      1536,
+      1872
+    ],
+    "format": "png",
+    "alpha": true
+  },
+  "reviewedArtworkLicense": "CC0-1.0"
+}

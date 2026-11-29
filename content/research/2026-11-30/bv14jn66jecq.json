@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV14jn66jECQ/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV14jn66jECQ",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:17:57.484Z",
+  "scope": "The official Bilibili response verifies the uploader, publication time and likes. Supplementary source links are tied to the creator caption, official playlist or title.",
+  "metadata": {
+    "bvid": "BV14jn66jECQ",
+    "title": "大肥鱼在街边捡到Grok？",
+    "owner": {
+      "name": "真月无敌海星",
+      "mid": 18200231
+    },
+    "pubdate": 1792599179,
+    "duration": 36
+  },
+  "descriptionSha256": "3f2a4cd9d8b0e2a59ffafbbe62aa4c8462fdcd720b9a233622b0834858029c63",
+  "links": [
+    {
+      "role": "uploader-profile",
+      "title": "真月无敌海星",
+      "url": "https://space.bilibili.com/18200231"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼的奇幻漂流」",
+      "url": "https://space.bilibili.com/18200231/lists/9303115?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9303115,
+    "title": "大肥鱼的奇幻漂流",
+    "position": 24,
+    "listedTitle": "大肥鱼在街边捡到Grok？",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ZVpJ6yEdy"
+  }
+}

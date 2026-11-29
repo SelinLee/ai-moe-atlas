@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1winG6fEJP/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1winG6fEJP",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:17:39.615Z",
+  "scope": "The official Bilibili response verifies the uploader, publication time and likes. Supplementary source links are tied to the creator caption, official playlist or title.",
+  "metadata": {
+    "bvid": "BV1winG6fEJP",
+    "title": "大肥鱼的奇幻漂流前传",
+    "owner": {
+      "name": "真月无敌海星",
+      "mid": 18200231
+    },
+    "pubdate": 1792314241,
+    "duration": 130
+  },
+  "descriptionSha256": "d4a6157ba15b9caec6a41a8f2785f66bec073637efb3960743ec8dca084969c0",
+  "links": [
+    {
+      "role": "uploader-profile",
+      "title": "真月无敌海星",
+      "url": "https://space.bilibili.com/18200231"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼的奇幻漂流」",
+      "url": "https://space.bilibili.com/18200231/lists/9303115?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9303115,
+    "title": "大肥鱼的奇幻漂流",
+    "position": 1,
+    "listedTitle": "大肥鱼的奇幻漂流前传",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ZVpJ6yEdy"
+  }
+}

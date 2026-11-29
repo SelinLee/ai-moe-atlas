@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1tKpq6VE4s/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tKpq6VE4s",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:17:46.300Z",
+  "scope": "The official Bilibili response verifies the uploader, publication time and likes. Supplementary source links are tied to the creator caption, official playlist or title.",
+  "metadata": {
+    "bvid": "BV1tKpq6VE4s",
+    "title": "和大肥鱼双双被逮捕",
+    "owner": {
+      "name": "真月无敌海星",
+      "mid": 18200231
+    },
+    "pubdate": 1791900283,
+    "duration": 37
+  },
+  "descriptionSha256": "d8366cbbca3fff7eab03e055ce96aa464165fd849a569982ec8069a15a6cfa63",
+  "links": [
+    {
+      "role": "uploader-profile",
+      "title": "真月无敌海星",
+      "url": "https://space.bilibili.com/18200231"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼的奇幻漂流」",
+      "url": "https://space.bilibili.com/18200231/lists/9303115?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9303115,
+    "title": "大肥鱼的奇幻漂流",
+    "position": 9,
+    "listedTitle": "和大肥鱼双双被逮捕",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ZVpJ6yEdy"
+  }
+}

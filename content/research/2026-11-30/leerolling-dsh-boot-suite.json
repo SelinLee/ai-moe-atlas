@@ -1,0 +1,107 @@
+{
+  "url": "https://github.com/LeeRolling/dsh-boot-suite/blob/429afec812cedb6ae087e451627d1272e9a99acf/README.md",
+  "httpStatus": 200,
+  "accessedAt": "2026-11-29T16:18:27.916Z",
+  "scope": "The fixed GitHub commit, primary documentation and project-specific license files were compared against Git blob IDs and SHA-256 hashes.",
+  "repository": {
+    "repo": "LeeRolling/dsh-boot-suite",
+    "commit": "429afec812cedb6ae087e451627d1272e9a99acf",
+    "repositoryResponseSha256": "abd300f150814daa49a76f74259ba7d51880ca3b4e722be49efeb7869b9702b1",
+    "upstreamTreeSha256": "c0c9de9295a482d6c4e703197861d4fcc37536804a3a1275c5999ee8e9c31f59",
+    "observedAt": "2026-11-29T16:18:24.998Z",
+    "captures": [
+      {
+        "path": "LICENSE",
+        "file": "LICENSE",
+        "url": "https://raw.githubusercontent.com/LeeRolling/dsh-boot-suite/429afec812cedb6ae087e451627d1272e9a99acf/LICENSE",
+        "checkedAt": "2026-11-29T16:18:26.956Z",
+        "sha256": "9bbdfb8e1b847a8a9f614b95110fff653733ecd1fe86d04ac8836788f71ec736",
+        "gitBlob": "6b48462f7a94c3d6e299b82041d2cfe03ffaee9e",
+        "bytes": 1066
+      },
+      {
+        "path": "README.en.md",
+        "file": "README.en.md",
+        "url": "https://raw.githubusercontent.com/LeeRolling/dsh-boot-suite/429afec812cedb6ae087e451627d1272e9a99acf/README.en.md",
+        "checkedAt": "2026-11-29T16:18:27.418Z",
+        "sha256": "13dcc59dac7ab40325301aed780c513691e4a5aede1739eca39dbd30815a4d37",
+        "gitBlob": "9ca9899a0ed2040fda35202ce7ab78b8a73052ec",
+        "bytes": 4166
+      },
+      {
+        "path": "README.md",
+        "file": "README.md",
+        "url": "https://raw.githubusercontent.com/LeeRolling/dsh-boot-suite/429afec812cedb6ae087e451627d1272e9a99acf/README.md",
+        "checkedAt": "2026-11-29T16:18:27.916Z",
+        "sha256": "6778ea8d672c0dc6f7e6cfc503d47fdc13eb4555e24bd7f9f327538227837ddb",
+        "gitBlob": "7cf122b415666218f3dc615a159f78b43201e630",
+        "bytes": 16423
+      }
+    ]
+  },
+  "relations": [
+    {
+      "role": "project-code-license",
+      "title": "MIT · LICENSE",
+      "url": "https://github.com/LeeRolling/dsh-boot-suite/blob/429afec812cedb6ae087e451627d1272e9a99acf/LICENSE"
+    },
+    {
+      "role": "legacy-plugin-documentation",
+      "title": "dsh-chat-wallpaper · README",
+      "url": "https://github.com/LeeRolling/dsh-chat-wallpaper/blob/17b4dc32094e1ae1527e935a68d9d528f07c2224/README.md"
+    },
+    {
+      "role": "legacy-plugin-demo",
+      "title": "黑色大肥鱼启动 · Bilibili",
+      "url": "https://www.bilibili.com/video/BV1wspE6EE8b/"
+    },
+    {
+      "role": "credited-startup-author",
+      "title": "沈宏宏 · dsh-startup-screen",
+      "url": "https://github.com/6shenhonghong9/dsh-startup-screen"
+    },
+    {
+      "role": "credited-bundled-media",
+      "title": "NativeDog1 · dsh-boot-animation",
+      "url": "https://github.com/NativeDog1/dsh-boot-animation"
+    }
+  ],
+  "predecessor": {
+    "repo": "LeeRolling/dsh-chat-wallpaper",
+    "commit": "17b4dc32094e1ae1527e935a68d9d528f07c2224",
+    "repositoryResponseSha256": "d3768fa7be06b9c5fef6e13bec00eaa0a54008466d7beaae4d07aa413ba6e3d2",
+    "upstreamTreeSha256": "fadb239d190073f209294106b556891907d08a53c935952a97cf684a7f26f1d9",
+    "observedAt": "2026-11-29T16:18:24.996Z",
+    "captures": [
+      {
+        "path": "LICENSE",
+        "file": "LICENSE",
+        "url": "https://raw.githubusercontent.com/LeeRolling/dsh-chat-wallpaper/17b4dc32094e1ae1527e935a68d9d528f07c2224/LICENSE",
+        "checkedAt": "2026-11-29T16:18:26.918Z",
+        "sha256": "5e9cae5f13acc33cc88de4ba2ba43f7d17ec4f4d0e5b65b68fa0da25f47d665e",
+        "gitBlob": "db2b5463cba4a2768801c5093f799c44644adaa8",
+        "bytes": 1067
+      },
+      {
+        "path": "README.en.md",
+        "file": "README.en.md",
+        "url": "https://raw.githubusercontent.com/LeeRolling/dsh-chat-wallpaper/17b4dc32094e1ae1527e935a68d9d528f07c2224/README.en.md",
+        "checkedAt": "2026-11-29T16:18:27.421Z",
+        "sha256": "dd8cb918981cd917566ed208ec79e5f4e0dd7861b23d1eb735940a7436ffe59d",
+        "gitBlob": "2cfd722a561a9705e75e310f8dfc99fdfc8aa1fd",
+        "bytes": 21984
+      },
+      {
+        "path": "README.md",
+        "file": "README.md",
+        "url": "https://raw.githubusercontent.com/LeeRolling/dsh-chat-wallpaper/17b4dc32094e1ae1527e935a68d9d528f07c2224/README.md",
+        "checkedAt": "2026-11-29T16:18:27.936Z",
+        "sha256": "784810db66b1f58b9ece56ac4f2672f6e153a71d43ae2852bc7e303a65cf62f2",
+        "gitBlob": "04cd20a837464c1d4428c4593770c4342a245fe3",
+        "bytes": 21730
+      }
+    ]
+  },
+  "reviewedRightsSection": "许可与致谢",
+  "bundledMediaOriginalCreator": "unconfirmed"
+}
