@@ -26,16 +26,16 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [Character turnarounds](https://selinlee.github.io/ai-moe-atlas/en/chibi/) · [Doodle avatars](docs/DOODLE.en.md) · [Doodle emotes](https://selinlee.github.io/ai-moe-atlas/en/emotes/) · [AI fan videos on Douyin](https://www.douyin.com/user/MS4wLjABAAAAa3lc_FI5WmPENMLwdN7Ij4r5iNxAM09Ny0rPcB2Ow4E) · [AI fan videos on Bilibili](https://space.bilibili.com/3706970263521942)
 
 <!-- category-picks:characters -->
-**[🎨 Character atlas](#characters)** · 157 entries\
-[GPT · ZipZipPipe](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-chatgpt/) · [Gemini Pro · Portrait and expressions](https://selinlee.github.io/ai-moe-atlas/en/characters/qinv-gemini-pro/) · [Code · My Standard’s Codex Cat](https://selinlee.github.io/ai-moe-atlas/en/characters/mysta-code-codex-cat/)
+**[🎨 Character atlas](#characters)** · 158 entries\
+[GPT · ZipZipPipe](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-chatgpt/) · [Gemini Pro · Portrait and expressions](https://selinlee.github.io/ai-moe-atlas/en/characters/qinv-gemini-pro/) · [Qibai · Codex Dragon-Girl Pet](https://selinlee.github.io/ai-moe-atlas/en/characters/qibai-codex-dragon-girl/)
 
 <!-- category-picks:personas -->
 **[💬 Character personality prompts](#personas)** · 11 cards\
 [GLM the fox · ZCode](https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md) · [Claude “Xiao Ke” · deslop writing card](https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md) · [DeepSeek whale girl · QQ chat](https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md)
 
 <!-- category-picks:songs -->
-**[🎵 Songs](#songs)** · 257 tracks\
-[Humans Are Cats · Fat Fish cover](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [My Sorrow Is Made of Water · White Dragon Girl redraw](https://www.bilibili.com/video/BV14Cnu64ErL/) · [Nice to Meet You, Long Time No See · Original MV](https://www.bilibili.com/video/BV1b5nh6dEkV/)
+**[🎵 Songs](#songs)** · 262 tracks\
+[Humans Are Cats · Fat Fish cover](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [My Sorrow Is Made of Water · White Dragon Girl redraw](https://www.bilibili.com/video/BV14Cnu64ErL/) · [Double Image · Miao Ximiao’s Original MV](https://www.bilibili.com/video/BV12MsB6mEvW/)
 
 <!-- category-picks:stickers -->
 **[🗨️ Stickers & reaction images](#stickers)** · 13 entries\
@@ -50,16 +50,16 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [AI GIRLS · First Meeting · Original Comic](https://www.bilibili.com/video/BV15Npa6zE44/) · [Kawamura · Yoshida’s Halloween](https://note.com/chatgpt_ysd/n/n43469edeace1) · [My Standard · One Script, Four Comics](https://note.com/my_standard_jp/n/n012413b0c29d)
 
 <!-- category-picks:animations -->
-**[🎬 Animation & fan videos](#animations)** · 1600 records\
-[What If the Chat Window Were Her Whole World?](https://www.bilibili.com/video/BV1xCai6aE9g/) · [Fat Fish’s Shared Apartment · Season 2 compilation](https://www.bilibili.com/video/BV14F1uzPEPH/) · [Fat Fish’s Sifeng School · First Playlist Entry](https://www.bilibili.com/video/BV1J3xL63Enn/)
+**[🎬 Animation & fan videos](#animations)** · 1621 records\
+[What If the Chat Window Were Her Whole World?](https://www.bilibili.com/video/BV1xCai6aE9g/) · [Fat Fish’s Shared Apartment · Season 2 compilation](https://www.bilibili.com/video/BV14F1uzPEPH/) · [Goodbye Means Hello · Episode 3](https://www.bilibili.com/video/BV1C714zyEpw/)
 
 <!-- category-picks:desktop-pets -->
-**[🐾 Pets & interactive projects](#desktop-pets)** · 248 projects\
-[dsh-TUI · Deepy the Pixel Whale](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D coding companion](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Codex Pets · Five Original Pets](https://github.com/YaKun9/codex-pets/blob/03ca775063bc417bd987b9d58057c0cdd02d53ad/README.md)
+**[🐾 Pets & interactive projects](#desktop-pets)** · 251 projects\
+[dsh-TUI · Deepy the Pixel Whale](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D coding companion](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Qibai · Windows Dragon-Girl Companion](https://github.com/Al111vin/Codex-desktop-Pet/blob/a52ca11b3112769725c68ea34ccda3f8f36db7b1/README.md)
 
 <!-- category-picks:sources -->
-**[📚 Creator works & sources](#sources)** · 314 sources\
-[Shangshan · Whale Girl original](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini family illustration](https://www.bilibili.com/opus/1273349110528737288) · [My Standard · Five AI Characters and Their Roles](https://note.com/my_standard_jp/n/n5093ab750236)
+**[📚 Creator works & sources](#sources)** · 315 sources\
+[Shangshan · Whale Girl original](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini family illustration](https://www.bilibili.com/opus/1273349110528737288) · [Miao Ximiao · Creator Profile](https://space.bilibili.com/3707030481143963)
 
 <a id="references"></a>
 
@@ -72,6 +72,8 @@ SelinLee used AI to make turnarounds, character sheets, doodle avatars and emote
 <a id="characters"></a>
 
 ### 🎨 Character atlas
+
+Added Qibai’s character entry and checked the animated preview and artwork manifest at the exact revision. [Qibai · Character Source](https://selinlee.github.io/ai-moe-atlas/en/characters/qibai-codex-dragon-girl/)
 
 Added five My Standard editorial characters, including the fact-checking Codex cat and the research specialist Muse rabbit. [Codex Cat](https://selinlee.github.io/ai-moe-atlas/en/characters/mysta-code-codex-cat/) · [Muse Rabbit](https://selinlee.github.io/ai-moe-atlas/en/characters/mysta-mii-muse-rabbit/)
 
@@ -166,6 +168,8 @@ Compare how different authors write a character’s voice and reactions. Both ZC
 <a id="songs"></a>
 
 ### 🎵 Songs
+
+Added five songs, including Double Image by Miao Ximiao, Little Deep by Torasemide and A Whale’s Pastorale by 伏生花. [Double Image](https://selinlee.github.io/ai-moe-atlas/en/songs/#double-image-miao-ximiao) · [Little Deep · Her Confession](https://selinlee.github.io/ai-moe-atlas/en/songs/#little-deep-her-confession) · [A Whale’s Pastorale](https://selinlee.github.io/ai-moe-atlas/en/songs/#whales-pastorale)
 
 Added seven original songs. The complete MV and 56-second cut of Nice to Meet You, Long Time No See are listed together, plus a GLM fox-girl lyric MV for Mili’s `world.execute(me);`. [Nice to Meet You, Long Time No See](https://selinlee.github.io/ai-moe-atlas/en/songs/#nice-to-meet-you-long-time-no-see) · [Love Is Unavailable Today](https://selinlee.github.io/ai-moe-atlas/en/songs/#love-is-unavailable-today) · [Rice First, Compute Later](https://selinlee.github.io/ai-moe-atlas/en/songs/#rice-first-compute-later)
 
@@ -330,6 +334,8 @@ Six Gemini side stories by 萤火之森QWQ have been verified, including the cre
 
 ### 🎬 Animation & fan videos
 
+Added 21 fan works and refreshed 46 cumulative like counts. Recorded public-page status for two pending uploads that still lack valid counts. [Goodbye, Claude](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1c714zyepw) · [Pending Uploads](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#pending-animation-evidence) · [Like Snapshot](content/research/2026-11-29/bilibili-cumulative-likes-november-29-qibai-and-miao-mvs.json)
+
 Added 37 fan works, including the 27 uploads that complete the creator’s Sifeng School playlist. Refreshed 40 cumulative like counts. Eleven older uploads retain their last verified counts, and 16 pending uploads still lack valid counts. [Sifeng School in Playlist Order](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#sifeng-campus-official-playlist) · [Pending Uploads](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#pending-animation-evidence) · [Like Snapshot](content/research/2026-11-29/bilibili-cumulative-likes-november-29-sifeng-campus-and-original-songs.json)
 
 Added 22 fan works and refreshed 52 cumulative like counts. Completed 沉默寡言佰佰佰’s five-upload playlist. Sixteen pending uploads were rechecked and still await valid counts. [Five-Upload Collection](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1c9hq6cert) · [Pending Uploads](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#pending-animation-evidence) · [Like Snapshot](content/research/2026-11-29/bilibili-cumulative-likes-november-29-mysta-and-original-mvs.json)
@@ -425,6 +431,8 @@ Two serials expanded · [冬冰 · AI Relay Station Apartment (23 episodes)](htt
 
 ### 🐾 Pets & interactive projects
 
+Added three projects and checked Qibai’s preview and artwork manifest, Pau’s three transparent atlases, and the DSH plugin’s code terms and artwork credits. Refreshed Star counts for the previous top 15. [Qibai](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#al111vin-qibai-desktop-pet) · [Pau’s Hybrid Pets](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#pau-codex-custom-pixel-pets) · [DSH Codex Pet](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#michengai-dsh-codex-pet)
+
 Added three pet projects and verified eight transparent v2 atlases, with publisher sources and individual artwork terms. [Five Original Pets](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#yakun9-original-codex-pets) · [Chapssari and Mandu](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#yeony-paws-on-codex-pets) · [Nastya](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#signalight-dsh-codex-nastya)
 
 Added Fubao, Yangyang and Nailong. Verified atlas dimensions and hashes, and refreshed Star counts for the previous top 20 projects. [Fubao · Atlas and Terms](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#rayshineren-fubao-codex-pet) · [Yangyang · Source Art and Terms](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#kai527-yangyang-codex-pet)
@@ -459,18 +467,18 @@ The top ten by each project’s last verified GitHub star count. Ties use reposi
 
 | Rank | Project | GitHub Stars |
 | ---: | --- | ---: |
-| 1 | [cc-haha · Task-Aware Desktop Pets](https://github.com/NanmiCoder/cc-haha/blob/4f1e07aa38a90ee2270c3c6043f07a121a78d46a/README.md) | [15,599](https://github.com/NanmiCoder/cc-haha) |
-| 2 | [dsh-TUI · Deepy the Pixel Whale](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) | [8,382](https://github.com/ccch1mneyyy/dsh-TUI) |
-| 3 | [Little Whale · DeepSeek balance widget](https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget/blob/5247dd6813d6e4430728f39ccc63d43cda046022/README.md) | [7,493](https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget) |
-| 4 | [Clawd on Desk · Whale-chan theme](https://github.com/rullerzhou-afk/clawd-on-desk/blob/323da9f17a9872e1b1ceca6c9c9783e0eaa83a72/README.zh-CN.md) | [6,830](https://github.com/rullerzhou-afk/clawd-on-desk) |
-| 5 | [DSH Pet · animated Fat Fish companion](https://github.com/PC2005-cloud/dsh-pet/blob/29a5af50f60a63caeeace66a514f47ed3198d0fa/README.md) | [6,812](https://github.com/PC2005-cloud/dsh-pet) |
+| 1 | [cc-haha · Task-Aware Desktop Pets](https://github.com/NanmiCoder/cc-haha/blob/4f1e07aa38a90ee2270c3c6043f07a121a78d46a/README.md) | [15,622](https://github.com/NanmiCoder/cc-haha) |
+| 2 | [dsh-TUI · Deepy the Pixel Whale](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) | [8,417](https://github.com/ccch1mneyyy/dsh-TUI) |
+| 3 | [Little Whale · DeepSeek balance widget](https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget/blob/5247dd6813d6e4430728f39ccc63d43cda046022/README.md) | [7,501](https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget) |
+| 4 | [Clawd on Desk · Whale-chan theme](https://github.com/rullerzhou-afk/clawd-on-desk/blob/323da9f17a9872e1b1ceca6c9c9783e0eaa83a72/README.zh-CN.md) | [6,838](https://github.com/rullerzhou-afk/clawd-on-desk) |
+| 5 | [DSH Pet · animated Fat Fish companion](https://github.com/PC2005-cloud/dsh-pet/blob/29a5af50f60a63caeeace66a514f47ed3198d0fa/README.md) | [6,832](https://github.com/PC2005-cloud/dsh-pet) |
 | 6 | [Petdex · Animated Pet Gallery and Tools](https://github.com/crafter-station/petdex/blob/146ed0b86fc930ee81d48f7f6b1dc1e2be1e8135/README.md) | [4,384](https://github.com/crafter-station/petdex) |
-| 7 | [Coopanion · desktop pet and figure-pack host](https://github.com/Pal-AI-Lab/Coopanion/blob/5ac91144b1f1d2aeca2f0a79972d65fa2d4f2c03/README_zh.md) | [3,919](https://github.com/Pal-AI-Lab/Coopanion) |
-| 8 | [EchoBird · Token Usage Pet](https://github.com/edison7009/EchoBird/blob/c03838cc49678e038a3ead5b0c77863be14a5cfc/README.md) | [3,596](https://github.com/edison7009/EchoBird) |
-| 9 | [Fat Fish on Desktop · dsh-pet-indesktop](https://github.com/MerZlin/dsh-pet-indesktop/blob/34d810b1eadd98d00e7cb9b3b51428a45b5bf03e/README.md) | [3,388](https://github.com/MerZlin/dsh-pet-indesktop) |
-| 10 | [Claude Desktop Buddy · Official Hardware Example](https://github.com/anthropics/claude-desktop-buddy/blob/a280c6421931431ba6905aee9d2b50b2bfd8c103/README.md) | [2,731](https://github.com/anthropics/claude-desktop-buddy) |
+| 7 | [Coopanion · desktop pet and figure-pack host](https://github.com/Pal-AI-Lab/Coopanion/blob/5ac91144b1f1d2aeca2f0a79972d65fa2d4f2c03/README_zh.md) | [3,952](https://github.com/Pal-AI-Lab/Coopanion) |
+| 8 | [EchoBird · Token Usage Pet](https://github.com/edison7009/EchoBird/blob/c03838cc49678e038a3ead5b0c77863be14a5cfc/README.md) | [3,600](https://github.com/edison7009/EchoBird) |
+| 9 | [Fat Fish on Desktop · dsh-pet-indesktop](https://github.com/MerZlin/dsh-pet-indesktop/blob/34d810b1eadd98d00e7cb9b3b51428a45b5bf03e/README.md) | [3,396](https://github.com/MerZlin/dsh-pet-indesktop) |
+| 10 | [Claude Desktop Buddy · Official Hardware Example](https://github.com/anthropics/claude-desktop-buddy/blob/a280c6421931431ba6905aee9d2b50b2bfd8c103/README.md) | [2,733](https://github.com/anthropics/claude-desktop-buddy) |
 
-[Open the full pets and interactive projects ranking](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive) · [Star count snapshot](content/research/2026-11-29/github-interactive-stars-november-29-original-pet-collections.json)
+[Open the full pets and interactive projects ranking](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive) · [Star count snapshot](content/research/2026-11-29/github-interactive-stars-november-29-qibai-pixel-pets-and-dsh.json)
 
 <!-- interactive-ranking:end -->
 
@@ -515,6 +523,8 @@ The LFS hashes for all 106 Whale Girl animations in the pinned seven-character p
 <a id="sources"></a>
 
 ### 📚 Creator works & sources
+
+Linked three original MVs from Miao Ximiao’s account to the Live2D credits published by 饲养员苗妙妙. [Original MVs and Character Credits](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#miao-ximiao-original-mv-credits)
 
 Lists 29 uploads in the creator’s playlist order and preserves episode numbers stated in the titles. [Complete Playlist Order and Bilibili Sources](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#sifeng-campus-official-playlist)
 

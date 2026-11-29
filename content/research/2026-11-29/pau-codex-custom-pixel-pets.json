@@ -1,0 +1,133 @@
+{
+  "repo": "Pau-Gallego-Cistero/codex-custom-pets",
+  "commit": "4a201dd70cb0380f312ca267a549af64ff20a08f",
+  "default_branch": "main",
+  "stargazers_count": 0,
+  "description": "Custom pixel-art companions for Codex in VS Code. Featuring the Stegosaurus Toad (codex pet toad), a Snow Leopardshark, and other hybrids.",
+  "observedAt": "2026-11-29T14:50:25.023Z",
+  "metadataSha256": "f6c40cec3aeefac792eeb5db7420671e220e9433eec0b9590c00ee562bc2781a",
+  "treeSha256": "61b152cfa7633c3a3d477f041126d3e2c2d4df81f3f9b16ca40da49cd24052b4",
+  "url": "https://github.com/Pau-Gallego-Cistero/codex-custom-pets/blob/4a201dd70cb0380f312ca267a549af64ff20a08f/README.md",
+  "httpStatus": 200,
+  "accessedAt": "2026-11-29T14:51:47.754Z",
+  "scope": "The project documentation and any listed image files were checked at the exact repository commit. The artwork review records declared scope and the retained source hashes.",
+  "repositoryMetadata": {
+    "full_name": "Pau-Gallego-Cistero/codex-custom-pets",
+    "html_url": "https://github.com/Pau-Gallego-Cistero/codex-custom-pets",
+    "stargazers_count": 0,
+    "archived": false,
+    "created_at": "2026-09-17T13:24:34Z",
+    "default_branch": "main",
+    "fork": false,
+    "observedAt": "2026-11-29T14:55:41.197Z",
+    "metadataSha256": "f6c40cec3aeefac792eeb5db7420671e220e9433eec0b9590c00ee562bc2781a"
+  },
+  "pinnedFiles": [
+    {
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/Pau-Gallego-Cistero/codex-custom-pets/4a201dd70cb0380f312ca267a549af64ff20a08f/LICENSE",
+      "archive": "LICENSE",
+      "sha256": "e8dbc9c3a2de2e7fb29c33c9bb637294db18010390a681448db627d4e3a56529",
+      "blobSha": "36ab27ef53aa6e7e8dfb801864bad1658c4b6af9",
+      "checkedAt": "2026-11-29T14:50:28.848Z"
+    },
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/Pau-Gallego-Cistero/codex-custom-pets/4a201dd70cb0380f312ca267a549af64ff20a08f/README.md",
+      "archive": "README.md",
+      "sha256": "adcf1c02913d9672a47d5bdddae255d9fe3ac8b0ce8f59bf4a6dc2daa815081f",
+      "blobSha": "c15f1fdc80db0d82905e3ceb61cb22fce726cef7",
+      "checkedAt": "2026-11-29T14:50:29.236Z"
+    },
+    {
+      "path": "pets/cyborg-penguin/pet.json",
+      "url": "https://raw.githubusercontent.com/Pau-Gallego-Cistero/codex-custom-pets/4a201dd70cb0380f312ca267a549af64ff20a08f/pets/cyborg-penguin/pet.json",
+      "archive": "pets--cyborg-penguin--pet.json",
+      "sha256": "d51dbbc73495b42f99a8f8a44dcc99e1de2df4f5b407dd7c3579bbd2b64b8ddd",
+      "blobSha": "219e21a78d94fc324ca652bf7fbece6f673e65ab",
+      "checkedAt": "2026-11-29T14:50:29.592Z"
+    },
+    {
+      "path": "pets/snow-leopardshark/pet.json",
+      "url": "https://raw.githubusercontent.com/Pau-Gallego-Cistero/codex-custom-pets/4a201dd70cb0380f312ca267a549af64ff20a08f/pets/snow-leopardshark/pet.json",
+      "archive": "pets--snow-leopardshark--pet.json",
+      "sha256": "e48d963a62fc1c74865668ae4c7611401569a49c7393806471e65925b24666bf",
+      "blobSha": "0c5c08f542fa1f00731d25353469b34994e973ed",
+      "checkedAt": "2026-11-29T14:50:29.984Z"
+    },
+    {
+      "path": "pets/stegosapo/pet.json",
+      "url": "https://raw.githubusercontent.com/Pau-Gallego-Cistero/codex-custom-pets/4a201dd70cb0380f312ca267a549af64ff20a08f/pets/stegosapo/pet.json",
+      "archive": "pets--stegosapo--pet.json",
+      "sha256": "e3f85f490edbc4d8f00da348de0c62657267c1233c8b4105863ef5d08a7eedaf",
+      "blobSha": "b84da3fceaf105e7cf30d16536da6771501e646e",
+      "checkedAt": "2026-11-29T14:50:30.382Z"
+    }
+  ],
+  "artwork": [
+    {
+      "name": "Penguin Fisher",
+      "manifest": "pets/cyborg-penguin/pet.json",
+      "path": "pets/cyborg-penguin/spritesheet.webp",
+      "url": "https://raw.githubusercontent.com/Pau-Gallego-Cistero/codex-custom-pets/4a201dd70cb0380f312ca267a549af64ff20a08f/pets/cyborg-penguin/spritesheet.webp",
+      "version": null,
+      "width": 1536,
+      "height": 1872,
+      "format": "webp",
+      "hasAlpha": true,
+      "blobSha": "85ec54e5cb95265f1cc787001c0f16c3e5719726",
+      "sha256": "503fe61a6c1deed029ab48d4cd527465658570778488dfaf2e233247ea71a493",
+      "observedAt": "2026-11-29T14:51:46.657Z"
+    },
+    {
+      "name": "Snow Leopard",
+      "manifest": "pets/snow-leopardshark/pet.json",
+      "path": "pets/snow-leopardshark/spritesheet.png",
+      "url": "https://raw.githubusercontent.com/Pau-Gallego-Cistero/codex-custom-pets/4a201dd70cb0380f312ca267a549af64ff20a08f/pets/snow-leopardshark/spritesheet.png",
+      "version": null,
+      "width": 1536,
+      "height": 1872,
+      "format": "png",
+      "hasAlpha": true,
+      "blobSha": "58c71272a616c6bc8b3ae6d62f4164be57535592",
+      "sha256": "116dfe23023efaa702138bea11992733020bc95f722f9497b0aad980e44ef837",
+      "observedAt": "2026-11-29T14:51:47.754Z"
+    },
+    {
+      "name": "Stegosapo",
+      "manifest": "pets/stegosapo/pet.json",
+      "path": "pets/stegosapo/spritesheet.webp",
+      "url": "https://raw.githubusercontent.com/Pau-Gallego-Cistero/codex-custom-pets/4a201dd70cb0380f312ca267a549af64ff20a08f/pets/stegosapo/spritesheet.webp",
+      "version": 3,
+      "width": 1536,
+      "height": 2288,
+      "format": "webp",
+      "hasAlpha": true,
+      "blobSha": "9c24f42d32bb51fdb04362ba08eaf7ee94cc0fca",
+      "sha256": "c1e4bb5d925299a6dcd672e4f774e8a378011a0091796d781f592bfe0657303e",
+      "observedAt": "2026-11-29T14:51:46.988Z"
+    }
+  ],
+  "relations": [
+    {
+      "role": "repository-license",
+      "title": "Software and documentation license",
+      "url": "https://github.com/Pau-Gallego-Cistero/codex-custom-pets/blob/4a201dd70cb0380f312ca267a549af64ff20a08f/LICENSE"
+    },
+    {
+      "role": "pet-manifest",
+      "title": "Cyborg Penguin manifest",
+      "url": "https://github.com/Pau-Gallego-Cistero/codex-custom-pets/blob/4a201dd70cb0380f312ca267a549af64ff20a08f/pets/cyborg-penguin/pet.json"
+    },
+    {
+      "role": "pet-manifest",
+      "title": "Snow Leopardshark manifest",
+      "url": "https://github.com/Pau-Gallego-Cistero/codex-custom-pets/blob/4a201dd70cb0380f312ca267a549af64ff20a08f/pets/snow-leopardshark/pet.json"
+    },
+    {
+      "role": "pet-manifest",
+      "title": "Stegosapo manifest",
+      "url": "https://github.com/Pau-Gallego-Cistero/codex-custom-pets/blob/4a201dd70cb0380f312ca267a549af64ff20a08f/pets/stegosapo/pet.json"
+    }
+  ]
+}

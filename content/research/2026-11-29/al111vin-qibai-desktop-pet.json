@@ -1,0 +1,84 @@
+{
+  "repo": "Al111vin/Codex-desktop-Pet",
+  "commit": "a52ca11b3112769725c68ea34ccda3f8f36db7b1",
+  "default_branch": "main",
+  "stargazers_count": 0,
+  "description": "绮白 Qibai · 一只会在 Codex 任务完成时挥手的 Windows 桌宠。An interactive Windows desktop pet for your Codex chats.",
+  "observedAt": "2026-11-29T14:50:24.972Z",
+  "metadataSha256": "0846e79136570efc749a8042e6e614a57e104fb0b0cfc9276f5b97bc5d16c9ae",
+  "treeSha256": "3021f1c85c246cfd42c5a6735fdf3e786291adeb225e47571c280b935f61abf3",
+  "url": "https://github.com/Al111vin/Codex-desktop-Pet/blob/a52ca11b3112769725c68ea34ccda3f8f36db7b1/README.md",
+  "httpStatus": 200,
+  "accessedAt": "2026-11-29T14:55:18.534Z",
+  "scope": "The project documentation and any listed image files were checked at the exact repository commit. The artwork review records declared scope and the retained source hashes.",
+  "repositoryMetadata": {
+    "full_name": "Al111vin/Codex-desktop-Pet",
+    "html_url": "https://github.com/Al111vin/Codex-desktop-Pet",
+    "stargazers_count": 0,
+    "archived": false,
+    "created_at": "2026-11-28T23:00:38Z",
+    "default_branch": "main",
+    "fork": false,
+    "observedAt": "2026-11-29T14:55:41.123Z",
+    "metadataSha256": "0846e79136570efc749a8042e6e614a57e104fb0b0cfc9276f5b97bc5d16c9ae"
+  },
+  "pinnedFiles": [
+    {
+      "path": "README.en.md",
+      "url": "https://raw.githubusercontent.com/Al111vin/Codex-desktop-Pet/a52ca11b3112769725c68ea34ccda3f8f36db7b1/README.en.md",
+      "archive": "README.en.md",
+      "sha256": "f5db897d676a2cf4cf82d3311e8613950e2a8ac7f6af68b27f61bb23b4dd60e2",
+      "blobSha": "b1cc271bdd74029752d0f00f5d32e2c8075acfb6",
+      "checkedAt": "2026-11-29T14:50:28.814Z"
+    },
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/Al111vin/Codex-desktop-Pet/a52ca11b3112769725c68ea34ccda3f8f36db7b1/README.md",
+      "archive": "README.md",
+      "sha256": "5ee56812f23c65615dcb30e3c648bf16949a04393e0fdeafe51b8a12db7c3eb7",
+      "blobSha": "38c6f15e6b643ebe10700e28d3e99c34788faf30",
+      "checkedAt": "2026-11-29T14:50:29.186Z"
+    }
+  ],
+  "artwork": [
+    {
+      "path": "assets/art.json",
+      "url": "https://raw.githubusercontent.com/Al111vin/Codex-desktop-Pet/a52ca11b3112769725c68ea34ccda3f8f36db7b1/assets/art.json",
+      "archive": "assets--art.json",
+      "length": 6434,
+      "sha256": "19a4b26518e18e7f8ad25c053b75f7d60ccaece7e6217ebc091dcade240d0a58",
+      "blobSha": "24b049fe6b4586f771abad99fdf2c5a1691f0cd5",
+      "checkedAt": "2026-11-29T14:55:17.524Z"
+    },
+    {
+      "path": "docs/qibai-preview.webp",
+      "url": "https://raw.githubusercontent.com/Al111vin/Codex-desktop-Pet/a52ca11b3112769725c68ea34ccda3f8f36db7b1/docs/qibai-preview.webp",
+      "archive": "docs--qibai-preview.webp",
+      "length": 3173618,
+      "sha256": "d7794248fe6083ebf219f8a0d09bb24d851ad5dc00936387b9ba9944ae8806a4",
+      "blobSha": "4997aeea4eecfe115c27f8415ffd3a577fb51a79",
+      "checkedAt": "2026-11-29T14:55:18.534Z",
+      "width": 480,
+      "height": 520,
+      "frames": 114,
+      "hasAlpha": true
+    }
+  ],
+  "relations": [
+    {
+      "role": "artwork-manifest",
+      "title": "Character art manifest",
+      "url": "https://github.com/Al111vin/Codex-desktop-Pet/blob/a52ca11b3112769725c68ea34ccda3f8f36db7b1/assets/art.json"
+    },
+    {
+      "role": "creator-published-preview",
+      "title": "Qibai · Published animated preview",
+      "url": "https://github.com/Al111vin/Codex-desktop-Pet/blob/a52ca11b3112769725c68ea34ccda3f8f36db7b1/docs/qibai-preview.webp"
+    },
+    {
+      "role": "english-documentation",
+      "title": "English documentation",
+      "url": "https://github.com/Al111vin/Codex-desktop-Pet/blob/a52ca11b3112769725c68ea34ccda3f8f36db7b1/README.en.md"
+    }
+  ]
+}

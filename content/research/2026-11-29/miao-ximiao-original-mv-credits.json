@@ -1,0 +1,65 @@
+{
+  "url": "https://space.bilibili.com/3707030481143963",
+  "accessedAt": "2026-11-29T14:49:35.138Z",
+  "httpStatus": 200,
+  "scope": "Official view metadata and archived upload descriptions establish the relationship between the three original MVs and the separately uploaded production credits.",
+  "publisher": "鲸鱼娘苗汐妙",
+  "publisherId": 3707030481143963,
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV12MsB6mEvW",
+  "publications": [
+    {
+      "bvid": "BV1jwW46FEj8",
+      "uploader": "鲸鱼娘苗汐妙",
+      "metadataEvidence": {
+        "path": "content/research/2026-11-25/bv1jww46fej8-title-refresh.json",
+        "sha256": "fb3465b4235d8deeddc8a3c5ee5c3737b72ad2c388df58d717df98fafd7cf78a",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "bvid": "BV1j51tziEWU",
+      "uploader": "鲸鱼娘苗汐妙",
+      "metadataEvidence": {
+        "path": "content/research/2026-11-29/bv1j51tziewu.json",
+        "sha256": "6d0b40faa595ac71252f51c1a63b41da4b19d1c115a18f6f31179288b4697b78",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "bvid": "BV14AWt6EEPW",
+      "uploader": "饲养员苗妙妙",
+      "metadataEvidence": {
+        "path": "content/research/2026-11-29/bv14awt6eepw.json",
+        "sha256": "755e41610da68f273c34086b51d8de6aa85def1b356aa1bade59cca388c56324",
+        "kind": "browser-metadata-extract"
+      }
+    }
+  ],
+  "miaoUpload": {
+    "bvid": "BV12MsB6mEvW",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV12MsB6mEvW",
+    "descriptionSha256": "89053ba0f3b281c635f05587d30aae2abff7b74d3fcb8aa01b5558c27e2dd74b"
+  },
+  "relations": [
+    {
+      "role": "original-mv",
+      "title": "重影",
+      "url": "https://www.bilibili.com/video/BV12MsB6mEvW/"
+    },
+    {
+      "role": "original-mv",
+      "title": "鲸鱼娘苗汐妙 · 周一我休息",
+      "url": "https://www.bilibili.com/video/BV1jwW46FEj8/"
+    },
+    {
+      "role": "original-mv",
+      "title": "今日已无法爱你 · 鲸鱼娘苗汐妙",
+      "url": "https://www.bilibili.com/video/BV1j51tziEWU/"
+    },
+    {
+      "role": "character-and-mv-credits",
+      "title": "一条鲸的岸 · 发布者署名与形象说明",
+      "url": "https://www.bilibili.com/video/BV14AWt6EEPW/"
+    }
+  ]
+}
