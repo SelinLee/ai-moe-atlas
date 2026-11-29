@@ -1,0 +1,26 @@
+{
+  "url": "https://www.bilibili.com/video/BV1uMJX67EtY/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1uMJX67EtY",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:51:07.051Z",
+  "scope": "Official Bilibili metadata verifies uploader, publication and likes. Linked credits are grounded in the uploader description and verified creator publications.",
+  "metadata": {
+    "bvid": "BV1uMJX67EtY",
+    "title": "小肥鱼开心溜冰( •̀ ω •́ )✧",
+    "owner": {
+      "name": "跑一会步",
+      "mid": 3632300243814950
+    },
+    "pubdate": 1792204200,
+    "duration": 16
+  },
+  "descriptionSha256": "ad9290161246a803d92a97d135e42fc9a62e71df65eb43c3f419c19b613cda77",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "跑一会步",
+      "url": "https://space.bilibili.com/3632300243814950"
+    }
+  ]
+}

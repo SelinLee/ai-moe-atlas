@@ -1,0 +1,331 @@
+{
+  "url": "https://github.com/lukamaga/tamagent/blob/fc160c64f9440d530e16b22638e6932093880e5c/README.md",
+  "httpStatus": 200,
+  "accessedAt": "2026-11-29T16:51:31.980Z",
+  "scope": "Pinned GitHub README, license notices, manifests and sprite sheets were checked against Git blob IDs and SHA-256 hashes. Artwork permissions are evaluated per asset.",
+  "repository": {
+    "repo": "lukamaga/tamagent",
+    "commit": "fc160c64f9440d530e16b22638e6932093880e5c",
+    "repositoryResponseSha256": "54e2ef50db2b201e57fd4e9c891bd303605250e46107e4a8dbbdf5f150fcffb8",
+    "upstreamTreeSha256": "edadc84143ec8b2163f3c269c8ef88ff618012dcb448bec1e8695f6cc0fc65ad",
+    "observedAt": "2026-11-29T16:51:23.027Z",
+    "captures": [
+      {
+        "path": "LICENSE",
+        "file": "LICENSE",
+        "url": "https://raw.githubusercontent.com/lukamaga/tamagent/fc160c64f9440d530e16b22638e6932093880e5c/LICENSE",
+        "checkedAt": "2026-11-29T16:51:24.999Z",
+        "sha256": "e182b7a37b25d7c47ef36f7805170fc9efdab9da742a944c36aed4b49bc3edea",
+        "gitBlob": "866c6072872fe23d74fbbb69a25be1823de8f81c",
+        "bytes": 1074
+      },
+      {
+        "path": "README.md",
+        "file": "README.md",
+        "url": "https://raw.githubusercontent.com/lukamaga/tamagent/fc160c64f9440d530e16b22638e6932093880e5c/README.md",
+        "checkedAt": "2026-11-29T16:51:25.444Z",
+        "sha256": "99f13e0cfb45e48e74956d6535a5aeda7d237524c98b72ed97c620eed442d58a",
+        "gitBlob": "a37342614d27b02464d78f5cea92c71d07812e10",
+        "bytes": 37276
+      },
+      {
+        "path": "THIRD_PARTY_NOTICES.md",
+        "file": "THIRD_PARTY_NOTICES.md",
+        "url": "https://raw.githubusercontent.com/lukamaga/tamagent/fc160c64f9440d530e16b22638e6932093880e5c/THIRD_PARTY_NOTICES.md",
+        "checkedAt": "2026-11-29T16:51:25.860Z",
+        "sha256": "0a8dd32790b8ac6ca5876a2294435107e5a19243d1bcf81b60a580418c704b1c",
+        "gitBlob": "d64ec21e54c3ceb95c4e5944502060400b65fc88",
+        "bytes": 4602
+      },
+      {
+        "path": "pets/byte/LICENSE.md",
+        "file": "pets--byte--LICENSE.md",
+        "url": "https://raw.githubusercontent.com/lukamaga/tamagent/fc160c64f9440d530e16b22638e6932093880e5c/pets/byte/LICENSE.md",
+        "checkedAt": "2026-11-29T16:51:26.307Z",
+        "sha256": "68eed5db6bc0988415e99c769c4ec52b0929c406c511abd81eb6b869c1ce9439",
+        "gitBlob": "ccf6976f1700d14646b97914e10e72e18f9816b5",
+        "bytes": 623
+      },
+      {
+        "path": "pets/byte/pet.json",
+        "file": "pets--byte--pet.json",
+        "url": "https://raw.githubusercontent.com/lukamaga/tamagent/fc160c64f9440d530e16b22638e6932093880e5c/pets/byte/pet.json",
+        "checkedAt": "2026-11-29T16:51:26.745Z",
+        "sha256": "7ae33d1197d97761dc92bde4054adfa3764124fd95aa57ba1203972d1e41236b",
+        "gitBlob": "314f8334a0da2919caef6bb488ad2993841a4e80",
+        "bytes": 226
+      },
+      {
+        "path": "pets/byte/spritesheet.webp",
+        "file": "pets--byte--spritesheet.webp",
+        "url": "https://raw.githubusercontent.com/lukamaga/tamagent/fc160c64f9440d530e16b22638e6932093880e5c/pets/byte/spritesheet.webp",
+        "checkedAt": "2026-11-29T16:51:27.158Z",
+        "sha256": "eca50153835085b5220252541efe18b42d590be3a931d66bece1f31946d84f2d",
+        "gitBlob": "b77ec82d0f7de310239855b8d9662a2783a5f760",
+        "bytes": 10070,
+        "dimensions": [
+          1536,
+          2288
+        ],
+        "format": "webp",
+        "alpha": true
+      },
+      {
+        "path": "pets/pip/LICENSE.md",
+        "file": "pets--pip--LICENSE.md",
+        "url": "https://raw.githubusercontent.com/lukamaga/tamagent/fc160c64f9440d530e16b22638e6932093880e5c/pets/pip/LICENSE.md",
+        "checkedAt": "2026-11-29T16:51:27.616Z",
+        "sha256": "21dec93a59e9cd8603ecd9bb31ffddf94052e8108699b56a0608ed919af71d7d",
+        "gitBlob": "973b294c2dd1b17ef3e2115d6a3e50579741385b",
+        "bytes": 609
+      },
+      {
+        "path": "pets/pip/pet.json",
+        "file": "pets--pip--pet.json",
+        "url": "https://raw.githubusercontent.com/lukamaga/tamagent/fc160c64f9440d530e16b22638e6932093880e5c/pets/pip/pet.json",
+        "checkedAt": "2026-11-29T16:51:28.044Z",
+        "sha256": "86d2691a1b5a8c348845cb836622b7ca3ee3ff8424315cda79681e0b4cca4b91",
+        "gitBlob": "deee9647a989794acfd6a1acf7c3ead9b4673ba7",
+        "bytes": 224
+      },
+      {
+        "path": "pets/pip/spritesheet.webp",
+        "file": "pets--pip--spritesheet.webp",
+        "url": "https://raw.githubusercontent.com/lukamaga/tamagent/fc160c64f9440d530e16b22638e6932093880e5c/pets/pip/spritesheet.webp",
+        "checkedAt": "2026-11-29T16:51:28.432Z",
+        "sha256": "ce4d0ac0ba65234b26206392f94217381ad8465e385fc1c83c9c0d8ba1c5eba1",
+        "gitBlob": "1d34db53feb5431d363a4b8f0b49599fb77c9d9a",
+        "bytes": 10938,
+        "dimensions": [
+          1536,
+          2288
+        ],
+        "format": "webp",
+        "alpha": true
+      },
+      {
+        "path": "pets/puff/LICENSE.md",
+        "file": "pets--puff--LICENSE.md",
+        "url": "https://raw.githubusercontent.com/lukamaga/tamagent/fc160c64f9440d530e16b22638e6932093880e5c/pets/puff/LICENSE.md",
+        "checkedAt": "2026-11-29T16:51:28.815Z",
+        "sha256": "60d9d353ddd49fa8da0c5b2cf3acf2a2d16811e3ded2228728a93c0a60affecd",
+        "gitBlob": "13403f36306239d24001b6bde9b9088748d3a481",
+        "bytes": 639
+      },
+      {
+        "path": "pets/puff/pet.json",
+        "file": "pets--puff--pet.json",
+        "url": "https://raw.githubusercontent.com/lukamaga/tamagent/fc160c64f9440d530e16b22638e6932093880e5c/pets/puff/pet.json",
+        "checkedAt": "2026-11-29T16:51:29.204Z",
+        "sha256": "b7e1683db7260aa81c006ed351a8b0d341b8ca954d41c33ff8797c8ee09b2638",
+        "gitBlob": "2ff2903e7164add115db7d06a8ed4f7fd5c22820",
+        "bytes": 221
+      },
+      {
+        "path": "pets/puff/spritesheet.webp",
+        "file": "pets--puff--spritesheet.webp",
+        "url": "https://raw.githubusercontent.com/lukamaga/tamagent/fc160c64f9440d530e16b22638e6932093880e5c/pets/puff/spritesheet.webp",
+        "checkedAt": "2026-11-29T16:51:29.615Z",
+        "sha256": "4dfffa71b1bc132aadeb26b1fc58e1552780e90376af5a2a85d9cf12aef47394",
+        "gitBlob": "b8cc28880bc4406b939ad61dc4506b27a82dcd9c",
+        "bytes": 15882,
+        "dimensions": [
+          1536,
+          2288
+        ],
+        "format": "webp",
+        "alpha": true
+      },
+      {
+        "path": "pets/smoky/LICENSE.md",
+        "file": "pets--smoky--LICENSE.md",
+        "url": "https://raw.githubusercontent.com/lukamaga/tamagent/fc160c64f9440d530e16b22638e6932093880e5c/pets/smoky/LICENSE.md",
+        "checkedAt": "2026-11-29T16:51:30.005Z",
+        "sha256": "0b7a64077859b0650a5b1d676dddbb5168d5ca606de4e18dc761d600c5db85f0",
+        "gitBlob": "9dd793853bbc46fb7b9694c02fc3e952b48485b3",
+        "bytes": 631
+      },
+      {
+        "path": "pets/smoky/pet.json",
+        "file": "pets--smoky--pet.json",
+        "url": "https://raw.githubusercontent.com/lukamaga/tamagent/fc160c64f9440d530e16b22638e6932093880e5c/pets/smoky/pet.json",
+        "checkedAt": "2026-11-29T16:51:30.397Z",
+        "sha256": "64f09bae3bfaba275a4070389d7c2fd1925555d79c0d5f605332567eb2ae691d",
+        "gitBlob": "b7acf1745511f66d84064790d967718f1ef10ff2",
+        "bytes": 239
+      },
+      {
+        "path": "pets/smoky/spritesheet.webp",
+        "file": "pets--smoky--spritesheet.webp",
+        "url": "https://raw.githubusercontent.com/lukamaga/tamagent/fc160c64f9440d530e16b22638e6932093880e5c/pets/smoky/spritesheet.webp",
+        "checkedAt": "2026-11-29T16:51:30.813Z",
+        "sha256": "7a4f9b601d93a7d0f85ee18e75f3fccc478ef5018b3500d779665f787edf6642",
+        "gitBlob": "2e55f3d9c1675c9fceb79f66b2405025aada722a",
+        "bytes": 13282,
+        "dimensions": [
+          1536,
+          2288
+        ],
+        "format": "webp",
+        "alpha": true
+      },
+      {
+        "path": "pets/tama/LICENSE.md",
+        "file": "pets--tama--LICENSE.md",
+        "url": "https://raw.githubusercontent.com/lukamaga/tamagent/fc160c64f9440d530e16b22638e6932093880e5c/pets/tama/LICENSE.md",
+        "checkedAt": "2026-11-29T16:51:31.202Z",
+        "sha256": "3e20bfd0aee8126df8e12357c9e3588123fc3bdbfb8ae296f94bc541eb8daae9",
+        "gitBlob": "f3c519aba9f7715fdbee1f58217870d13152710b",
+        "bytes": 811
+      },
+      {
+        "path": "pets/tama/pet.json",
+        "file": "pets--tama--pet.json",
+        "url": "https://raw.githubusercontent.com/lukamaga/tamagent/fc160c64f9440d530e16b22638e6932093880e5c/pets/tama/pet.json",
+        "checkedAt": "2026-11-29T16:51:31.588Z",
+        "sha256": "99f1d425fef1df3aa3d6aba5410dfbd5c1d26fad9725c1324ebcfe9ba5f9564f",
+        "gitBlob": "442294b7229a802a9b1f9fb1718410e19b6a955b",
+        "bytes": 206
+      },
+      {
+        "path": "pets/tama/spritesheet.webp",
+        "file": "pets--tama--spritesheet.webp",
+        "url": "https://raw.githubusercontent.com/lukamaga/tamagent/fc160c64f9440d530e16b22638e6932093880e5c/pets/tama/spritesheet.webp",
+        "checkedAt": "2026-11-29T16:51:31.980Z",
+        "sha256": "6ec15e00326729c37446b86120fb311f29ba06c8c4c418f416d6b0d0a4381a7a",
+        "gitBlob": "730cce3b25bf73494493418593f99cc912aeee50",
+        "bytes": 8952,
+        "dimensions": [
+          1536,
+          2288
+        ],
+        "format": "webp",
+        "alpha": true
+      }
+    ]
+  },
+  "artwork": [
+    {
+      "name": "Tama",
+      "id": "tama",
+      "manifest": "pets/tama/pet.json",
+      "atlas": "pets/tama/spritesheet.webp",
+      "format": "webp",
+      "sha256": "6ec15e00326729c37446b86120fb311f29ba06c8c4c418f416d6b0d0a4381a7a",
+      "dimensions": [
+        1536,
+        2288
+      ],
+      "terms": {
+        "path": "pets/tama/LICENSE.md",
+        "spdx": "CC0-1.0",
+        "sha256": "3e20bfd0aee8126df8e12357c9e3588123fc3bdbfb8ae296f94bc541eb8daae9"
+      }
+    },
+    {
+      "name": "Pip",
+      "id": "pip",
+      "manifest": "pets/pip/pet.json",
+      "atlas": "pets/pip/spritesheet.webp",
+      "format": "webp",
+      "sha256": "ce4d0ac0ba65234b26206392f94217381ad8465e385fc1c83c9c0d8ba1c5eba1",
+      "dimensions": [
+        1536,
+        2288
+      ],
+      "terms": {
+        "path": "pets/pip/LICENSE.md",
+        "spdx": "CC0-1.0",
+        "sha256": "21dec93a59e9cd8603ecd9bb31ffddf94052e8108699b56a0608ed919af71d7d"
+      }
+    },
+    {
+      "name": "Puff",
+      "id": "puff",
+      "manifest": "pets/puff/pet.json",
+      "atlas": "pets/puff/spritesheet.webp",
+      "format": "webp",
+      "sha256": "4dfffa71b1bc132aadeb26b1fc58e1552780e90376af5a2a85d9cf12aef47394",
+      "dimensions": [
+        1536,
+        2288
+      ],
+      "terms": {
+        "path": "pets/puff/LICENSE.md",
+        "spdx": "CC0-1.0",
+        "sha256": "60d9d353ddd49fa8da0c5b2cf3acf2a2d16811e3ded2228728a93c0a60affecd"
+      }
+    },
+    {
+      "name": "Byte",
+      "id": "byte",
+      "manifest": "pets/byte/pet.json",
+      "atlas": "pets/byte/spritesheet.webp",
+      "format": "webp",
+      "sha256": "eca50153835085b5220252541efe18b42d590be3a931d66bece1f31946d84f2d",
+      "dimensions": [
+        1536,
+        2288
+      ],
+      "terms": {
+        "path": "pets/byte/LICENSE.md",
+        "spdx": "CC0-1.0",
+        "sha256": "68eed5db6bc0988415e99c769c4ec52b0929c406c511abd81eb6b869c1ce9439"
+      }
+    },
+    {
+      "name": "Smoky",
+      "id": "smoky",
+      "manifest": "pets/smoky/pet.json",
+      "atlas": "pets/smoky/spritesheet.webp",
+      "format": "webp",
+      "sha256": "7a4f9b601d93a7d0f85ee18e75f3fccc478ef5018b3500d779665f787edf6642",
+      "dimensions": [
+        1536,
+        2288
+      ],
+      "terms": {
+        "path": "pets/smoky/LICENSE.md",
+        "spdx": "CC0-1.0",
+        "sha256": "0b7a64077859b0650a5b1d676dddbb5168d5ca606de4e18dc761d600c5db85f0"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "role": "project-code-license",
+      "title": "MIT · LICENSE",
+      "url": "https://github.com/lukamaga/tamagent/blob/fc160c64f9440d530e16b22638e6932093880e5c/LICENSE"
+    },
+    {
+      "role": "asset-specific-terms",
+      "title": "Tama · CC0 1.0",
+      "url": "https://github.com/lukamaga/tamagent/blob/fc160c64f9440d530e16b22638e6932093880e5c/pets/tama/LICENSE.md"
+    },
+    {
+      "role": "asset-specific-terms",
+      "title": "Pip · CC0 1.0",
+      "url": "https://github.com/lukamaga/tamagent/blob/fc160c64f9440d530e16b22638e6932093880e5c/pets/pip/LICENSE.md"
+    },
+    {
+      "role": "asset-specific-terms",
+      "title": "Puff · CC0 1.0",
+      "url": "https://github.com/lukamaga/tamagent/blob/fc160c64f9440d530e16b22638e6932093880e5c/pets/puff/LICENSE.md"
+    },
+    {
+      "role": "asset-specific-terms",
+      "title": "Byte · CC0 1.0",
+      "url": "https://github.com/lukamaga/tamagent/blob/fc160c64f9440d530e16b22638e6932093880e5c/pets/byte/LICENSE.md"
+    },
+    {
+      "role": "asset-specific-terms",
+      "title": "Smoky · CC0 1.0",
+      "url": "https://github.com/lukamaga/tamagent/blob/fc160c64f9440d530e16b22638e6932093880e5c/pets/smoky/LICENSE.md"
+    },
+    {
+      "role": "third-party-notices",
+      "title": "THIRD_PARTY_NOTICES.md",
+      "url": "https://github.com/lukamaga/tamagent/blob/fc160c64f9440d530e16b22638e6932093880e5c/THIRD_PARTY_NOTICES.md"
+    }
+  ]
+}

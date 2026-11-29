@@ -1,0 +1,31 @@
+{
+  "url": "https://www.bilibili.com/video/BV1UCnF6vEQA/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1UCnF6vEQA",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:51:03.651Z",
+  "scope": "Official Bilibili metadata verifies uploader, publication and likes. Linked credits are grounded in the uploader description and verified creator publications.",
+  "metadata": {
+    "bvid": "BV1UCnF6vEQA",
+    "title": "小肥鱼赖床？( •̀ ω •́ )✧",
+    "owner": {
+      "name": "跑一会步",
+      "mid": 3632300243814950
+    },
+    "pubdate": 1792466400,
+    "duration": 16
+  },
+  "descriptionSha256": "00ce266a47a62547e6be1b162bed9db94b28c7c2bf3e130d8f6148534fd97fc0",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "跑一会步",
+      "url": "https://space.bilibili.com/3632300243814950"
+    },
+    {
+      "role": "credited-artist-publication",
+      "title": "邦多利素世 · 作者作品",
+      "url": "https://www.bilibili.com/video/BV1wpak6gE3F/"
+    }
+  ]
+}

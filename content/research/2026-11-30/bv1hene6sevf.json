@@ -1,0 +1,26 @@
+{
+  "url": "https://www.bilibili.com/video/BV1henE6sEVF/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1henE6sEVF",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:51:03.651Z",
+  "scope": "Official Bilibili metadata verifies uploader, publication and likes. Linked credits are grounded in the uploader description and verified creator publications.",
+  "metadata": {
+    "bvid": "BV1henE6sEVF",
+    "title": "gpt救驾陷入落叶堆的小肥鱼",
+    "owner": {
+      "name": "跑一会步",
+      "mid": 3632300243814950
+    },
+    "pubdate": 1792381556,
+    "duration": 16
+  },
+  "descriptionSha256": "cb500708f915646f157b76fa067088afc4c201237f9a9a53a35ca5a8977010ba",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "跑一会步",
+      "url": "https://space.bilibili.com/3632300243814950"
+    }
+  ]
+}

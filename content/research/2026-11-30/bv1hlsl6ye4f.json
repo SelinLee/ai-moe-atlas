@@ -1,0 +1,48 @@
+{
+  "url": "https://www.bilibili.com/video/BV1HLsL6yE4f/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1HLsL6yE4f",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:43:59.185Z",
+  "scope": "Official Bilibili metadata verifies uploader, publication and likes. Linked credits are grounded in the uploader description and verified creator publications.",
+  "metadata": {
+    "bvid": "BV1HLsL6yE4f",
+    "title": "本地部署的大肥鱼断网了还会变成这样？？",
+    "owner": {
+      "name": "星澈羽_Official",
+      "mid": 3546789177198739
+    },
+    "pubdate": 1794697200,
+    "duration": 130
+  },
+  "descriptionSha256": "cd5414e9f1227e4b4aef04c3441bf6c1c2f333f397bcd9619f43d1007efb4d77",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "星澈羽_Official",
+      "url": "https://space.bilibili.com/3546789177198739"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「星澈综合学园」",
+      "url": "https://space.bilibili.com/3546789177198739/lists/9311436?type=season"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · DeepSeek",
+      "url": "https://space.bilibili.com/4168597"
+    },
+    {
+      "role": "creator-character-reference",
+      "title": "ZipZipPipe · DeepSeek · 原发布",
+      "url": "https://www.bilibili.com/video/BV1tE9XBbErS/"
+    }
+  ],
+  "playlist": {
+    "id": 9311436,
+    "title": "星澈综合学园",
+    "position": 12,
+    "listedTitle": "本地部署的大肥鱼断网了还会变成这样？？",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ZU4J6sEzT"
+  }
+}

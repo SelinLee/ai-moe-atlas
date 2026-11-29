@@ -1,0 +1,48 @@
+{
+  "url": "https://www.bilibili.com/video/BV1VuWM6kEeG/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1VuWM6kEeG",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:43:57.604Z",
+  "scope": "Official Bilibili metadata verifies uploader, publication and likes. Linked credits are grounded in the uploader description and verified creator publications.",
+  "metadata": {
+    "bvid": "BV1VuWM6kEeG",
+    "title": "本地部署的大肥鱼被妹妹发现了……",
+    "owner": {
+      "name": "星澈羽_Official",
+      "mid": 3546789177198739
+    },
+    "pubdate": 1794282165,
+    "duration": 172
+  },
+  "descriptionSha256": "60a8650a211531dbc9f2ea398042c733d017091b8063dbbef033cb3eee4f0a71",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "星澈羽_Official",
+      "url": "https://space.bilibili.com/3546789177198739"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「星澈综合学园」",
+      "url": "https://space.bilibili.com/3546789177198739/lists/9311436?type=season"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · DeepSeek",
+      "url": "https://space.bilibili.com/4168597"
+    },
+    {
+      "role": "creator-character-reference",
+      "title": "ZipZipPipe · DeepSeek · 原发布",
+      "url": "https://www.bilibili.com/video/BV1tE9XBbErS/"
+    }
+  ],
+  "playlist": {
+    "id": 9311436,
+    "title": "星澈综合学园",
+    "position": 10,
+    "listedTitle": "本地部署的大肥鱼被妹妹发现了……",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ZU4J6sEzT"
+  }
+}

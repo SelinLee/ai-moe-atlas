@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1fSsD6MEW1/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fSsD6MEW1",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:43:45.155Z",
+  "scope": "Official Bilibili metadata verifies uploader, publication and likes. Linked credits are grounded in the uploader description and verified creator publications.",
+  "metadata": {
+    "bvid": "BV1fSsD6MEW1",
+    "title": "你的小可爱突然出现",
+    "owner": {
+      "name": "我真的会喜欢你",
+      "mid": 1125005479
+    },
+    "pubdate": 1795737600,
+    "duration": 29
+  },
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "我真的会喜欢你",
+      "url": "https://space.bilibili.com/1125005479"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「小肥鱼 · 我真的会喜欢你」",
+      "url": "https://space.bilibili.com/1125005479/lists/9554885?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9554885,
+    "title": "小肥鱼",
+    "position": 16,
+    "listedTitle": "你的小可爱突然出现",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Kf4a6TEMk"
+  }
+}

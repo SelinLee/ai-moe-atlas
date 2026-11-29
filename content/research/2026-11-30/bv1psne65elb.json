@@ -1,0 +1,26 @@
+{
+  "url": "https://www.bilibili.com/video/BV1pSnE65ELb/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1pSnE65ELb",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:51:05.351Z",
+  "scope": "Official Bilibili metadata verifies uploader, publication and likes. Linked credits are grounded in the uploader description and verified creator publications.",
+  "metadata": {
+    "bvid": "BV1pSnE65ELb",
+    "title": "小肥鱼好的就是这口带派味(￣▽￣)\"",
+    "owner": {
+      "name": "跑一会步",
+      "mid": 3632300243814950
+    },
+    "pubdate": 1792378500,
+    "duration": 16
+  },
+  "descriptionSha256": "8dd1afe6c506edca1042fe8f227d9bdc91a2f43be30c3120dcc9a5ad587de87d",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "跑一会步",
+      "url": "https://space.bilibili.com/3632300243814950"
+    }
+  ]
+}

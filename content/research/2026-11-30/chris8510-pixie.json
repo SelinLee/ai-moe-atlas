@@ -1,0 +1,139 @@
+{
+  "url": "https://github.com/chris8510/pixie/blob/c453f8cd63ecdf79a48e15b1078953836859554c/README.md",
+  "httpStatus": 200,
+  "accessedAt": "2026-11-29T16:51:27.701Z",
+  "scope": "Pinned GitHub README, license notices, manifests and sprite sheets were checked against Git blob IDs and SHA-256 hashes. Artwork permissions are evaluated per asset.",
+  "repository": {
+    "repo": "chris8510/pixie",
+    "commit": "c453f8cd63ecdf79a48e15b1078953836859554c",
+    "repositoryResponseSha256": "63a0d06c71f7bb1e3f13da7ab2a486e28a9e77d31618e79a6c9e40b482c6a168",
+    "upstreamTreeSha256": "6adba8f22dec70b36c33de6eb6b88fd9bafe81a0dc4823d72229cfb57f3564fc",
+    "observedAt": "2026-11-29T16:51:23.028Z",
+    "captures": [
+      {
+        "path": "LICENSE",
+        "file": "LICENSE",
+        "url": "https://raw.githubusercontent.com/chris8510/pixie/c453f8cd63ecdf79a48e15b1078953836859554c/LICENSE",
+        "checkedAt": "2026-11-29T16:51:24.937Z",
+        "sha256": "412b17913d8b8c9b2f9816b8dd37861fc4a7d5b16149c1be8071d4c4bd62b23f",
+        "gitBlob": "57730ed776f413ad0b87c39a663255156a27fab9",
+        "bytes": 1091
+      },
+      {
+        "path": "README.de.md",
+        "file": "README.de.md",
+        "url": "https://raw.githubusercontent.com/chris8510/pixie/c453f8cd63ecdf79a48e15b1078953836859554c/README.de.md",
+        "checkedAt": "2026-11-29T16:51:25.339Z",
+        "sha256": "b07e886145d3aeaecd0fc490468661fb3b0a302539699f608a6f2223ce1491d6",
+        "gitBlob": "1a6dd3e4afa67efdcba90c9b870997f1c54383a1",
+        "bytes": 9557
+      },
+      {
+        "path": "README.md",
+        "file": "README.md",
+        "url": "https://raw.githubusercontent.com/chris8510/pixie/c453f8cd63ecdf79a48e15b1078953836859554c/README.md",
+        "checkedAt": "2026-11-29T16:51:25.805Z",
+        "sha256": "0b5a000f30e2bc52fc17bc0db895b0cb8999bfdd4212855f7275cb11ee99c6cc",
+        "gitBlob": "eb23f7cbe2c1d8cec0a0b7aa7e4546005988d67e",
+        "bytes": 9298
+      },
+      {
+        "path": "pets/pixelchen/pet.json",
+        "file": "pets--pixelchen--pet.json",
+        "url": "https://raw.githubusercontent.com/chris8510/pixie/c453f8cd63ecdf79a48e15b1078953836859554c/pets/pixelchen/pet.json",
+        "checkedAt": "2026-11-29T16:51:26.264Z",
+        "sha256": "7bac18c894eb99f4f738b0aa2fcb4933682976ee40d59528923e3bfba96098a2",
+        "gitBlob": "cacd566e8331b8ff56070c61a433c2d21bd59f96",
+        "bytes": 200
+      },
+      {
+        "path": "pets/pixelchen/spritesheet.png",
+        "file": "pets--pixelchen--spritesheet.png",
+        "url": "https://raw.githubusercontent.com/chris8510/pixie/c453f8cd63ecdf79a48e15b1078953836859554c/pets/pixelchen/spritesheet.png",
+        "checkedAt": "2026-11-29T16:51:26.842Z",
+        "sha256": "5b6e048deb298d7c8be47757bcef9613573e5014235273ad260955572ca0f21c",
+        "gitBlob": "033e779418ede6d1604703aefefea5d14e629c91",
+        "bytes": 47395,
+        "dimensions": [
+          1536,
+          2288
+        ],
+        "format": "png",
+        "alpha": true
+      },
+      {
+        "path": "pets/pricklet/pet.json",
+        "file": "pets--pricklet--pet.json",
+        "url": "https://raw.githubusercontent.com/chris8510/pixie/c453f8cd63ecdf79a48e15b1078953836859554c/pets/pricklet/pet.json",
+        "checkedAt": "2026-11-29T16:51:27.258Z",
+        "sha256": "7ec8329bcdef873ec47f6e42a435ad3bb7a2bba9cce5500dceb1353e3f6f6217",
+        "gitBlob": "e94bcdd877a94002bdaeaa77497a3f32b4da6fbc",
+        "bytes": 266
+      },
+      {
+        "path": "pets/pricklet/spritesheet.png",
+        "file": "pets--pricklet--spritesheet.png",
+        "url": "https://raw.githubusercontent.com/chris8510/pixie/c453f8cd63ecdf79a48e15b1078953836859554c/pets/pricklet/spritesheet.png",
+        "checkedAt": "2026-11-29T16:51:27.701Z",
+        "sha256": "9541bbd6d3e95a1fb462dbccc14ac3f5ae5a531a03f15f402125590f5104986c",
+        "gitBlob": "56a22fb9595bb92dc814cc5825589e6fb4a9d0dc",
+        "bytes": 53240,
+        "dimensions": [
+          1536,
+          2288
+        ],
+        "format": "png",
+        "alpha": true
+      }
+    ]
+  },
+  "artwork": [
+    {
+      "name": "Pixelchen",
+      "id": "pixelchen",
+      "manifest": "pets/pixelchen/pet.json",
+      "atlas": "pets/pixelchen/spritesheet.png",
+      "format": "png",
+      "sha256": "5b6e048deb298d7c8be47757bcef9613573e5014235273ad260955572ca0f21c",
+      "dimensions": [
+        1536,
+        2288
+      ],
+      "terms": {
+        "status": "asset-specific-terms-unconfirmed"
+      }
+    },
+    {
+      "name": "Pricklet",
+      "id": "pricklet",
+      "manifest": "pets/pricklet/pet.json",
+      "atlas": "pets/pricklet/spritesheet.png",
+      "format": "png",
+      "sha256": "9541bbd6d3e95a1fb462dbccc14ac3f5ae5a531a03f15f402125590f5104986c",
+      "dimensions": [
+        1536,
+        2288
+      ],
+      "terms": {
+        "status": "asset-specific-terms-unconfirmed"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "role": "project-code-license",
+      "title": "MIT · LICENSE",
+      "url": "https://github.com/chris8510/pixie/blob/c453f8cd63ecdf79a48e15b1078953836859554c/LICENSE"
+    },
+    {
+      "role": "upstream-pet-manifest",
+      "title": "Pixelchen · pet.json",
+      "url": "https://github.com/chris8510/pixie/blob/c453f8cd63ecdf79a48e15b1078953836859554c/pets/pixelchen/pet.json"
+    },
+    {
+      "role": "upstream-pet-manifest",
+      "title": "Pricklet · pet.json",
+      "url": "https://github.com/chris8510/pixie/blob/c453f8cd63ecdf79a48e15b1078953836859554c/pets/pricklet/pet.json"
+    }
+  ]
+}

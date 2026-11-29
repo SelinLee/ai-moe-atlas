@@ -1,0 +1,26 @@
+{
+  "url": "https://www.bilibili.com/video/BV1kbsH6FE3M/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kbsH6FE3M",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:51:01.725Z",
+  "scope": "Official Bilibili metadata verifies uploader, publication and likes. Linked credits are grounded in the uploader description and verified creator publications.",
+  "metadata": {
+    "bvid": "BV1kbsH6FE3M",
+    "title": "我有个小本本，上面记着来看过我的人",
+    "owner": {
+      "name": "小瑞克的专属大肥鱼",
+      "mid": 3546568672151673
+    },
+    "pubdate": 1795525200,
+    "duration": 21
+  },
+  "descriptionSha256": "3f6c84b41f16c534639fbbe67dd3fafc4a37b9db704ae7d1d7c3ee70078bc434",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "小瑞克的专属大肥鱼",
+      "url": "https://space.bilibili.com/3546568672151673"
+    }
+  ]
+}

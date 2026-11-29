@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1DZySzQEEB/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1DZySzQEEB",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:43:48.271Z",
+  "scope": "Official Bilibili metadata verifies uploader, publication and likes. Linked credits are grounded in the uploader description and verified creator publications.",
+  "metadata": {
+    "bvid": "BV1DZySzQEEB",
+    "title": "小肥鱼：看！米都是我买的！",
+    "owner": {
+      "name": "我真的会喜欢你",
+      "mid": 1125005479
+    },
+    "pubdate": 1795434262,
+    "duration": 26
+  },
+  "descriptionSha256": "a8ac9d20d384513c671c8c13b0ab035f2f42cb0cc6ced8a391a810fa274f4676",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "我真的会喜欢你",
+      "url": "https://space.bilibili.com/1125005479"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「小肥鱼 · 我真的会喜欢你」",
+      "url": "https://space.bilibili.com/1125005479/lists/9554885?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9554885,
+    "title": "小肥鱼",
+    "position": 20,
+    "listedTitle": "小肥鱼：看！米都是我买的！",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Kf4a6TEMk"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "url": "https://www.bilibili.com/video/BV1xTx96tE7d/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1xTx96tE7d",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:43:42.031Z",
+  "scope": "Official Bilibili metadata verifies uploader, publication and likes. Linked credits are grounded in the uploader description and verified creator publications.",
+  "metadata": {
+    "bvid": "BV1xTx96tE7d",
+    "title": "你的小可爱粘人鲸",
+    "owner": {
+      "name": "我真的会喜欢你",
+      "mid": 1125005479
+    },
+    "pubdate": 1794618480,
+    "duration": 16
+  },
+  "descriptionSha256": "77e5ea8f691b9ce25401368a5b163913b6b920fb8ae447cb9274a1b23cf68418",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "我真的会喜欢你",
+      "url": "https://space.bilibili.com/1125005479"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「小肥鱼 · 我真的会喜欢你」",
+      "url": "https://space.bilibili.com/1125005479/lists/9554885?type=season"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "这个刀子真甜 · Q 版大肥鱼",
+      "url": "https://www.bilibili.com/video/BV11wMh6DE41/"
+    }
+  ],
+  "playlist": {
+    "id": 9554885,
+    "title": "小肥鱼",
+    "position": 10,
+    "listedTitle": "你的小可爱粘人鲸",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Kf4a6TEMk"
+  }
+}

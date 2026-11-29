@@ -1,0 +1,26 @@
+{
+  "url": "https://www.bilibili.com/video/BV1W2nT62EET/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1W2nT62EET",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:51:05.352Z",
+  "scope": "Official Bilibili metadata verifies uploader, publication and likes. Linked credits are grounded in the uploader description and verified creator publications.",
+  "metadata": {
+    "bvid": "BV1W2nT62EET",
+    "title": "小肥鱼钓鱼(￣▽￣)\"",
+    "owner": {
+      "name": "跑一会步",
+      "mid": 3632300243814950
+    },
+    "pubdate": 1792292400,
+    "duration": 16
+  },
+  "descriptionSha256": "68c8134be57bb1bca8deebfee6275be77d5a86f4aa1977d810cfcf618dac2e51",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "跑一会步",
+      "url": "https://space.bilibili.com/3632300243814950"
+    }
+  ]
+}

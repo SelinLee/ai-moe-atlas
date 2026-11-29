@@ -1,0 +1,26 @@
+{
+  "url": "https://www.bilibili.com/video/BV1RvyCzVEGc/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1RvyCzVEGc",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:51:01.735Z",
+  "scope": "Official Bilibili metadata verifies uploader, publication and likes. Linked credits are grounded in the uploader description and verified creator publications.",
+  "metadata": {
+    "bvid": "BV1RvyCzVEGc",
+    "title": "挑到一只凶巴巴的小鲸鱼，咬住手甩都甩不掉",
+    "owner": {
+      "name": "-矿骡-",
+      "mid": 253513239
+    },
+    "pubdate": 1795664400,
+    "duration": 20
+  },
+  "descriptionSha256": "9b94273afabba5093b3038e9539f52a75befd6a0aef24cd3e87252598753824e",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "-矿骡-",
+      "url": "https://space.bilibili.com/253513239"
+    }
+  ]
+}

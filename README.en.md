@@ -50,16 +50,16 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [AI GIRLS · First Meeting · Original Comic](https://www.bilibili.com/video/BV15Npa6zE44/) · [Kawamura · Yoshida’s Halloween](https://note.com/chatgpt_ysd/n/n43469edeace1) · [Yoshida Comic · When AI Comments and Replies](https://note.com/chatgpt_ysd/n/n59dd5be7150b)
 
 <!-- category-picks:animations -->
-**[🎬 Animation & fan videos](#animations)** · 2018 records\
-[What If the Chat Window Were Her Whole World?](https://www.bilibili.com/video/BV1xCai6aE9g/) · [Fat Fish’s Shared Apartment · Season 2 compilation](https://www.bilibili.com/video/BV14F1uzPEPH/) · [Fat Fish Goes Camping With Miss Claude](https://www.bilibili.com/video/BV17RyGzFEKj/)
+**[🎬 Animation & fan videos](#animations)** · 2051 records\
+[What If the Chat Window Were Her Whole World?](https://www.bilibili.com/video/BV1xCai6aE9g/) · [Fat Fish’s Shared Apartment · Season 2 compilation](https://www.bilibili.com/video/BV14F1uzPEPH/) · [Shadow-Catching Whale](https://www.bilibili.com/video/BV1smyUz6Eac/)
 
 <!-- category-picks:desktop-pets -->
-**[🐾 Pets & interactive projects](#desktop-pets)** · 263 projects\
-[dsh-TUI · Deepy the Pixel Whale](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D coding companion](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [DSH Boot Animation · Whale Girl Intro Library](https://github.com/NativeDog1/dsh-boot-animation/blob/24c711296cb4af2618fef4f65e81346a660fc67b/README.md)
+**[🐾 Pets & interactive projects](#desktop-pets)** · 265 projects\
+[dsh-TUI · Deepy the Pixel Whale](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D coding companion](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Tamagent · Five Built-in Desktop Pets](https://github.com/lukamaga/tamagent/blob/fc160c64f9440d530e16b22638e6932093880e5c/README.md)
 
 <!-- category-picks:sources -->
-**[📚 Creator works & sources](#sources)** · 337 sources\
-[Shangshan · Whale Girl original](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini family illustration](https://www.bilibili.com/opus/1273349110528737288) · [Whale Girl Scan · Pinned Asset Notice](https://github.com/LeeRolling/dsh-boot-suite/blob/429afec812cedb6ae087e451627d1272e9a99acf/templates/whale-girl-scan/NOTICE.md)
+**[📚 Creator works & sources](#sources)** · 340 sources\
+[Shangshan · Whale Girl original](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini family illustration](https://www.bilibili.com/opus/1273349110528737288) · [Little Fat Fish · Creator Playlist](https://space.bilibili.com/1125005479/lists/9554885?type=season)
 
 <a id="references"></a>
 
@@ -348,6 +348,8 @@ Six Gemini side stories by 萤火之森QWQ have been verified, including the cre
 
 ### 🎬 Animation & fan videos
 
+Added 33 fan works and refreshed 63 cumulative like counts. Sixteen candidates still await verification. [Little Fat Fish · 24 Shorts](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8C%E5%B0%8F%E8%82%A5%E9%B1%BC%20%C2%B7%20%E6%88%91%E7%9C%9F%E7%9A%84%E4%BC%9A%E5%96%9C%E6%AC%A2%E4%BD%A0%E3%80%8D) · [Xingche Academy · Fat Fish Shorts](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8C%E6%98%9F%E6%BE%88%E7%BB%BC%E5%90%88%E5%AD%A6%E5%9B%AD%E3%80%8D) · [Life With Cangman · 5 Shorts](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8C%E5%AE%B6%E6%9C%89%E8%8B%8D%E6%BB%A1%E3%80%8D) · [Like Snapshot](content/research/2026-11-30/bilibili-cumulative-likes-november-30-little-fat-fish-and-xingche.json)
+
 Added 34 fan works and refreshed 52 cumulative like counts. One older work retains its last verified count, and 16 uploads await verification. [Fat Fish Hong Kong Shorts](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8C%E5%A4%A7%E8%82%A5%E9%B1%BC%E6%B8%AF%E7%89%87%E3%80%8D) · [AI Girls · 天下殊途而同归](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8CAI%20%E5%A8%98%20%C2%B7%20%E5%A4%A9%E4%B8%8B%E6%AE%8A%E9%80%94%E8%80%8C%E5%90%8C%E5%BD%92%E3%80%8D) · [Like Snapshot](content/research/2026-11-30/bilibili-cumulative-likes-november-30-hong-kong-shorts-and-ai-girls.json)
 
 Added 52 fan works and refreshed 48 existing like counts. The Fantastic Voyage of Fat Fish playlist includes 36 uploads, with a prologue and a compilation. Sixteen uploads await verification. [Fantastic Voyage Ranking](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8C%E5%A4%A7%E8%82%A5%E9%B1%BC%E7%9A%84%E5%A5%87%E5%B9%BB%E6%BC%82%E6%B5%81%E3%80%8D) · [Blue Fat Fish and the Cyber Barnacles](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1fayw6reix) · [Like Snapshot](content/research/2026-11-30/bilibili-cumulative-likes-november-30-fantastic-voyage-and-yakuyakx.json)
@@ -459,6 +461,8 @@ Two serials expanded · [冬冰 · AI Relay Station Apartment (23 episodes)](htt
 
 ### 🐾 Pets & interactive projects
 
+Added Tamagent and Pixie and verified seven sprite sheets. Tamagent has CC0 1.0 terms for each of its five original pets. [Tamagent](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#lukamaga-tamagent) · [Pixie](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#chris8510-pixie)
+
 Added NativeDog1’s boot clip library and cross-linked its pinned scan clip with the downstream suite. [Upstream Clip Library](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#nativedog-dsh-boot-animation) · [DSH Boot Suite](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#leerolling-dsh-boot-suite)
 
 Added DSH Boot Suite and Pet Pomodoro. The suite links its predecessor and media credits. The timer’s geometric example pet has separate CC0 1.0 terms. [DSH Boot Suite](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#leerolling-dsh-boot-suite) · [Pet Pomodoro](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#xmemo-pet-pomodoro)
@@ -516,7 +520,7 @@ The top ten by each project’s last verified GitHub star count. Ties use reposi
 | 9 | [Fat Fish on Desktop · dsh-pet-indesktop](https://github.com/MerZlin/dsh-pet-indesktop/blob/34d810b1eadd98d00e7cb9b3b51428a45b5bf03e/README.md) | [3,396](https://github.com/MerZlin/dsh-pet-indesktop) |
 | 10 | [Claude Desktop Buddy · Official Hardware Example](https://github.com/anthropics/claude-desktop-buddy/blob/a280c6421931431ba6905aee9d2b50b2bfd8c103/README.md) | [2,733](https://github.com/anthropics/claude-desktop-buddy) |
 
-[Open the full pets and interactive projects ranking](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive) · [Star count snapshot](content/research/2026-11-30/github-interactive-stars-november-30-native-dog.json)
+[Open the full pets and interactive projects ranking](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive) · [Star count snapshot](content/research/2026-11-30/github-interactive-stars-november-30-tamagent-and-pixie.json)
 
 <!-- interactive-ranking:end -->
 
@@ -561,6 +565,8 @@ The LFS hashes for all 106 Whale Girl animations in the pinned seven-character p
 <a id="sources"></a>
 
 ### 📚 Creator works & sources
+
+Three playlists are documented in creator order. The uploader’s PC case announcement is verified. Model files and their terms await verification. [Little Fat Fish · Playlist Order](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#wozhende-little-fat-fish-creator-playlist) · [Xingche Academy · Entries 8–12](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#xingche-campus-fat-fish-playlist) · [Life With Cangman · Playlist Order](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#xiaoman-household-fat-fish-creator-playlist) · [PC Case Sources and Terms](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1yh15z7eot)
 
 Five fixed files were checked. The NOTICE hash identifies the upstream 720p file. The suite’s 1440p and two 4K encodes, and the community 8K upscale, have distinct hashes. [Five Verified Versions](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#dsh-whale-scan-pinned-versions) · [Hong Kong Shorts · Playlist Order](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#peipei-fat-fish-hong-kong-shorts-playlist) · [AI Girls · Playlist Order](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#tianxia-ai-girls-official-playlist)
 

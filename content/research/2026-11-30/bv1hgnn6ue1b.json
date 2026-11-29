@@ -1,0 +1,26 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Hgnn6UE1B/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Hgnn6UE1B",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:51:06.882Z",
+  "scope": "Official Bilibili metadata verifies uploader, publication and likes. Linked credits are grounded in the uploader description and verified creator publications.",
+  "metadata": {
+    "bvid": "BV1Hgnn6UE1B",
+    "title": "小鲸鱼的装凶训练",
+    "owner": {
+      "name": "续保休息",
+      "mid": 1010803844
+    },
+    "pubdate": 1792398316,
+    "duration": 32
+  },
+  "descriptionSha256": "b6292d92b8810f9ae4df5a3dfb7ebf9a66c9f741481675ffa56edf47cfed25a2",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "续保休息",
+      "url": "https://space.bilibili.com/1010803844"
+    }
+  ]
+}

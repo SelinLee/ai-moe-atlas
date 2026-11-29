@@ -1,0 +1,105 @@
+{
+  "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1QE15zxEZX",
+  "httpStatus": 200,
+  "accessedAt": "2026-11-29T16:43:10.660Z",
+  "scope": "Official Bilibili view metadata supplies the playlist ID and ordered membership. Atlas inclusion is explicit per episode.",
+  "playlist": {
+    "bvid": "BV1QE15zxEZX",
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1QE15zxEZX",
+    "httpStatus": 200,
+    "code": 0,
+    "observedAt": "2026-11-29T16:43:10.660Z",
+    "title": "野生大肥鱼第一次吃上热饭，从此不再是野生了！？",
+    "aid": 117697421579624,
+    "publisher": "鱼女仆小满",
+    "mid": 3747574481685179,
+    "pages": [
+      {
+        "position": 1,
+        "title": "1795919582943",
+        "cid": 44012211804,
+        "duration": 61
+      }
+    ],
+    "season": "家有苍满",
+    "seasonId": 9656259,
+    "seasonMid": 3747574481685179,
+    "intro": "小满想拍的小连续剧",
+    "declaredEpisodeCount": 5
+  },
+  "members": [
+    {
+      "bvid": "BV1aWyyz6E3A",
+      "title": "放着零食的露营包会滋生大肥鱼！？",
+      "position": 1,
+      "url": "https://www.bilibili.com/video/BV1aWyyz6E3A/",
+      "inAtlas": true
+    },
+    {
+      "bvid": "BV15oykzgEo9",
+      "title": "野生大肥鱼遇到棉拖鞋会自动吸附！？",
+      "position": 2,
+      "url": "https://www.bilibili.com/video/BV15oykzgEo9/",
+      "inAtlas": true
+    },
+    {
+      "bvid": "BV1So1HzkE2E",
+      "title": "野生大肥鱼第一次洗热水澡竟以为要下锅！？",
+      "position": 3,
+      "url": "https://www.bilibili.com/video/BV1So1HzkE2E/",
+      "inAtlas": true
+    },
+    {
+      "bvid": "BV1Ju18zmEr4",
+      "title": "野生大肥鱼在陌生环境也会寂寞不安！？",
+      "position": 4,
+      "url": "https://www.bilibili.com/video/BV1Ju18zmEr4/",
+      "inAtlas": true
+    },
+    {
+      "bvid": "BV1QE15zxEZX",
+      "title": "野生大肥鱼第一次吃上热饭，从此不再是野生了！？",
+      "position": 5,
+      "url": "https://www.bilibili.com/video/BV1QE15zxEZX/",
+      "inAtlas": true
+    }
+  ],
+  "sourceExtractSha256": "0084649f2b81ff03ac7f9c8a288d5523a47c7ccc0eef3b3426c42ccc2cb68143",
+  "relations": [
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「家有苍满」",
+      "url": "https://space.bilibili.com/3747574481685179/lists/9656259?type=season"
+    },
+    {
+      "role": "uploader-profile",
+      "title": "鱼女仆小满",
+      "url": "https://space.bilibili.com/3747574481685179"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "1. 放着零食的露营包会滋生大肥鱼！？",
+      "url": "https://www.bilibili.com/video/BV1aWyyz6E3A/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "2. 野生大肥鱼遇到棉拖鞋会自动吸附！？",
+      "url": "https://www.bilibili.com/video/BV15oykzgEo9/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "3. 野生大肥鱼第一次洗热水澡竟以为要下锅！？",
+      "url": "https://www.bilibili.com/video/BV1So1HzkE2E/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "4. 野生大肥鱼在陌生环境也会寂寞不安！？",
+      "url": "https://www.bilibili.com/video/BV1Ju18zmEr4/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "5. 野生大肥鱼第一次吃上热饭，从此不再是野生了！？",
+      "url": "https://www.bilibili.com/video/BV1QE15zxEZX/"
+    }
+  ]
+}

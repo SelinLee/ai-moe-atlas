@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV13aWq6JEAr/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV13aWq6JEAr",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:43:40.491Z",
+  "scope": "Official Bilibili metadata verifies uploader, publication and likes. Linked credits are grounded in the uploader description and verified creator publications.",
+  "metadata": {
+    "bvid": "BV13aWq6JEAr",
+    "title": "你不在家的时候，小肥鱼很想你",
+    "owner": {
+      "name": "我真的会喜欢你",
+      "mid": 1125005479
+    },
+    "pubdate": 1794558212,
+    "duration": 16
+  },
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "我真的会喜欢你",
+      "url": "https://space.bilibili.com/1125005479"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「小肥鱼 · 我真的会喜欢你」",
+      "url": "https://space.bilibili.com/1125005479/lists/9554885?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9554885,
+    "title": "小肥鱼",
+    "position": 8,
+    "listedTitle": "你不在家的时候，小肥鱼很想你",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Kf4a6TEMk"
+  }
+}

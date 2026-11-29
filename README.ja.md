@@ -50,16 +50,16 @@
 [AI GIRLS · 初対面 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ · 吉田のハロウィン漫画](https://note.com/chatgpt_ysd/n/n43469edeace1) · [ヨシダ漫画 · AI がコメントして AI が返信する](https://note.com/chatgpt_ysd/n/n59dd5be7150b)
 
 <!-- category-picks:animations -->
-**[🎬 アニメ・動画二次創作](#animations)** · 2018 件\
-[チャット画面が彼女の世界のすべてだったら](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大きな魚のシェア生活 · 第2期1〜6話まとめ](https://www.bilibili.com/video/BV14F1uzPEPH/) · [大きな魚が Claude お嬢様とキャンプへ](https://www.bilibili.com/video/BV17RyGzFEKj/)
+**[🎬 アニメ・動画二次創作](#animations)** · 2051 件\
+[チャット画面が彼女の世界のすべてだったら](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大きな魚のシェア生活 · 第2期1〜6話まとめ](https://www.bilibili.com/video/BV14F1uzPEPH/) · [影を追いかけるクジラ](https://www.bilibili.com/video/BV1smyUz6Eac/)
 
 <!-- category-picks:desktop-pets -->
-**[🐾 ペット・インタラクティブ作品](#desktop-pets)** · 263 プロジェクト\
-[dsh-TUI · ピクセルクジラ Deepy](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D コーディングペット](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [DSH Boot Animation · クジラ娘の起動画面ライブラリ](https://github.com/NativeDog1/dsh-boot-animation/blob/24c711296cb4af2618fef4f65e81346a660fc67b/README.md)
+**[🐾 ペット・インタラクティブ作品](#desktop-pets)** · 265 プロジェクト\
+[dsh-TUI · ピクセルクジラ Deepy](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D コーディングペット](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Tamagent · 5匹の内蔵デスクトップペット](https://github.com/lukamaga/tamagent/blob/fc160c64f9440d530e16b22638e6932093880e5c/README.md)
 
 <!-- category-picks:sources -->
-**[📚 作者の作品と出典](#sources)** · 337 件\
-[上善无形 · クジラ娘の原作](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini ファミリー集合絵](https://www.bilibili.com/opus/1273349110528737288) · [クジラ娘スキャン映像 · 固定版の素材説明](https://github.com/LeeRolling/dsh-boot-suite/blob/429afec812cedb6ae087e451627d1272e9a99acf/templates/whale-girl-scan/NOTICE.md)
+**[📚 作者の作品と出典](#sources)** · 340 件\
+[上善无形 · クジラ娘の原作](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini ファミリー集合絵](https://www.bilibili.com/opus/1273349110528737288) · [小さな魚 · 投稿者シリーズ](https://space.bilibili.com/1125005479/lists/9554885?type=season)
 
 <a id="references"></a>
 
@@ -348,6 +348,8 @@ Workfine の制作回顧、カワムラ と Ali の AI 4コマなど、作者の
 
 ### 🎬 アニメ・動画二次創作
 
+二次創作33件を追加し、既存63件の累計いいねを更新。候補16件は確認待ち。 [小さな魚 · 全24本](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8C%E5%B0%8F%E8%82%A5%E9%B1%BC%20%C2%B7%20%E6%88%91%E7%9C%9F%E7%9A%84%E4%BC%9A%E5%96%9C%E6%AC%A2%E4%BD%A0%E3%80%8D) · [星澈総合学園 · 大きな魚編](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8C%E6%98%9F%E6%BE%88%E7%BB%BC%E5%90%88%E5%AD%A6%E5%9B%AD%E3%80%8D) · [家有苍満 · 全5本](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8C%E5%AE%B6%E6%9C%89%E8%8B%8D%E6%BB%A1%E3%80%8D) · [いいね観測記録](content/research/2026-11-30/bilibili-cumulative-likes-november-30-little-fat-fish-and-xingche.json)
+
 二次創作34件を追加し、既存52件の累計いいねを更新。1件は前回確認値を維持し、16件は確認待ち。 [大きな魚の香港映画風短編](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8C%E5%A4%A7%E8%82%A5%E9%B1%BC%E6%B8%AF%E7%89%87%E3%80%8D) · [AI 娘 · 天下殊途而同归](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8CAI%20%E5%A8%98%20%C2%B7%20%E5%A4%A9%E4%B8%8B%E6%AE%8A%E9%80%94%E8%80%8C%E5%90%8C%E5%BD%92%E3%80%8D) · [いいね観測記録](content/research/2026-11-30/bilibili-cumulative-likes-november-30-hong-kong-shorts-and-ai-girls.json)
 
 二次創作52件を追加し、既存48件の累計いいねを更新。『大きな魚の不思議な漂流』は前日譚・総集編を含む36本を収録。16件は確認待ち。 [不思議な漂流のランキング](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8C%E5%A4%A7%E8%82%A5%E9%B1%BC%E7%9A%84%E5%A5%87%E5%B9%BB%E6%BC%82%E6%B5%81%E3%80%8D) · [大きな魚とサイバーフジツボ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1fayw6reix) · [いいね観測記録](content/research/2026-11-30/bilibili-cumulative-likes-november-30-fantastic-voyage-and-yakuyakx.json)
@@ -459,6 +461,8 @@ Claude の短編やインタラクティブ動画、カバーを含む27件を�
 
 ### 🐾 ペット・インタラクティブ作品
 
+Tamagent と Pixie を追加し、スプライトシート7枚を照合。Tamagent のオリジナルペット5匹には個別に CC0 1.0 が付く。 [Tamagent](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#lukamaga-tamagent) · [Pixie](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#chris8510-pixie)
+
 NativeDog1 の起動クリップ集を追加し、固定したスキャン映像と後継スイートを相互に案内。 [上流の起動画面ライブラリ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#nativedog-dsh-boot-animation) · [DSH Boot Suite](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#leerolling-dsh-boot-suite)
 
 DSH Boot Suite と Pet Pomodoro を追加。前者には旧プロジェクトと素材の出典、後者の幾何学サンプルには別途 CC0 1.0 を掲載。 [DSH Boot Suite](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#leerolling-dsh-boot-suite) · [Pet Pomodoro](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#xmemo-pet-pomodoro)
@@ -516,7 +520,7 @@ dsh-TUI、Table Fridge、BigFatFish など5件を追加。dsh-TUI は Star 8,353
 | 9 | [デスクトップ大きな魚 · dsh-pet-indesktop](https://github.com/MerZlin/dsh-pet-indesktop/blob/34d810b1eadd98d00e7cb9b3b51428a45b5bf03e/README.md) | [3,396](https://github.com/MerZlin/dsh-pet-indesktop) |
 | 10 | [Claude Desktop Buddy · 公式ハードウェア例](https://github.com/anthropics/claude-desktop-buddy/blob/a280c6421931431ba6905aee9d2b50b2bfd8c103/README.md) | [2,733](https://github.com/anthropics/claude-desktop-buddy) |
 
-[ペット・インタラクティブ作品の全順位を見る](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive) · [Star 数の確認記録](content/research/2026-11-30/github-interactive-stars-november-30-native-dog.json)
+[ペット・インタラクティブ作品の全順位を見る](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive) · [Star 数の確認記録](content/research/2026-11-30/github-interactive-stars-november-30-tamagent-and-pixie.json)
 
 <!-- interactive-ranking:end -->
 
@@ -561,6 +565,8 @@ Hermes ペットと macOS スプライト版などを固定版の資料ととも
 <a id="sources"></a>
 
 ### 📚 作者の作品と出典
+
+3つのシリーズを投稿者の掲載順で整理。大きな魚の PC ケースは公開告知を確認し、モデルファイルと利用条件は確認待ち。 [小さな魚 · 掲載順](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#wozhende-little-fat-fish-creator-playlist) · [星澈総合学園 · 8〜12番](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#xingche-campus-fat-fish-playlist) · [家有苍満 · 掲載順](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#xiaoman-household-fat-fish-creator-playlist) · [PC ケースの出典と利用条件](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1yh15z7eot)
 
 固定5版を照合。NOTICE の SHA-256 は上流の720p版と一致。スイートの1440p版・4Kの2種とコミュニティの8K超解像版は個別に記録。 [5版の出典](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#dsh-whale-scan-pinned-versions) · [香港映画風短編の掲載順](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#peipei-fat-fish-hong-kong-shorts-playlist) · [AI 娘の掲載順](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#tianxia-ai-girls-official-playlist)
 

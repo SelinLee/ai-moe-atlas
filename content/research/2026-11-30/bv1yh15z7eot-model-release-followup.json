@@ -1,0 +1,110 @@
+{
+  "url": "https://www.bilibili.com/video/BV1yh15z7Eot/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yh15z7Eot",
+  "httpStatus": 200,
+  "accessedAt": "2026-11-29T16:50:38.624Z",
+  "scope": "The uploader describes the PC case as open source. The two public post descriptions and the accessible comment responses did not establish the location or terms of a CAD or STL release.",
+  "priorEvidence": {
+    "path": "content/research/2026-11-30/bv1yh15z7eot.json",
+    "sha256": "7fc9a970def0ae184c696c6abdb6aa42eb6ae782ea739b448110655bf3d11052",
+    "kind": "browser-metadata-extract"
+  },
+  "announcement": "大肥鱼主机开源啦！！\n人设@ZipZipPipe",
+  "author": {
+    "name": "星澈羽_Official",
+    "mid": 3546789177198739
+  },
+  "caseFileStatus": "unconfirmed",
+  "posts": [
+    {
+      "bvid": "BV1yh15z7Eot",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yh15z7Eot",
+      "httpStatus": 200,
+      "accessedAt": "2026-11-29T16:49:45.077Z",
+      "sourceSha256": "f92e3e91bbd64279e6874450fa454089231d7bf18090a0e5aa2ee723fa8a41d3",
+      "aid": 117697555792958,
+      "title": "大肥鱼开源她的机箱啦！本地部署大肥鱼机箱细节展示！"
+    },
+    {
+      "bvid": "BV1ZU4J6sEzT",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ZU4J6sEzT",
+      "httpStatus": 200,
+      "accessedAt": "2026-11-29T16:49:45.951Z",
+      "sourceSha256": "e1d420d9e6ca0b9379e347dba09c060a810e6d46c1912d52291819636ffc8c94",
+      "aid": 117575585368008,
+      "title": "什么？？梁圣送了我本地部署的大肥鱼！！！！！"
+    }
+  ],
+  "commentChecks": [
+    {
+      "id": "BV1yh15z7Eot",
+      "url": "https://www.bilibili.com/zh-Hans/video/BV1yh15z7Eot/",
+      "status": 200,
+      "checkedAt": "2026-11-29T16:50:34.560Z",
+      "title": "大肥鱼开源她的机箱啦！本地部署大肥鱼机箱细节展示！_哔哩哔哩_bilibili",
+      "observed": [],
+      "candidateLinks": []
+    },
+    {
+      "id": "BV1ZU4J6sEzT",
+      "url": "https://www.bilibili.com/zh-Hans/video/BV1ZU4J6sEzT/",
+      "status": 200,
+      "checkedAt": "2026-11-29T16:50:38.624Z",
+      "title": "什么？？梁圣送了我本地部署的大肥鱼！！！！！_哔哩哔哩_bilibili",
+      "observed": [],
+      "candidateLinks": []
+    }
+  ],
+  "replyChecks": [
+    {
+      "bvid": "BV1yh15z7Eot",
+      "url": "https://api.bilibili.com/x/v2/reply?type=1&oid=117697555792958&pn=1&ps=20&sort=0",
+      "httpStatus": 200,
+      "code": 0,
+      "contentType": "application/json; charset=utf-8",
+      "accessedAt": "2026-11-29T16:49:49.645Z",
+      "inspected": 0,
+      "ownerComments": [],
+      "responseSha256": "ae076cdbbff2fcef2f51e024079085f67e78ed3671f8570c67c6eb6d4a74e6ab"
+    },
+    {
+      "bvid": "BV1ZU4J6sEzT",
+      "url": "https://api.bilibili.com/x/v2/reply?type=1&oid=117575585368008&pn=1&ps=20&sort=0",
+      "httpStatus": 200,
+      "code": 0,
+      "contentType": "application/json; charset=utf-8",
+      "accessedAt": "2026-11-29T16:49:50.098Z",
+      "inspected": 0,
+      "ownerComments": [],
+      "responseSha256": "ae076cdbbff2fcef2f51e024079085f67e78ed3671f8570c67c6eb6d4a74e6ab"
+    }
+  ],
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "星澈羽_Official",
+      "url": "https://space.bilibili.com/3546789177198739"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · AI 娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    },
+    {
+      "role": "same-uploader-build-video",
+      "title": "星澈羽_Official · 本地部署大肥鱼演示",
+      "url": "https://www.bilibili.com/video/BV1ZU4J6sEzT/"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「星澈综合学园」",
+      "url": "https://space.bilibili.com/3546789177198739/lists/9311436?type=season"
+    },
+    {
+      "role": "creator-character-reference",
+      "title": "ZipZipPipe · DeepSeek · 原发布",
+      "url": "https://www.bilibili.com/video/BV1tE9XBbErS/"
+    }
+  ],
+  "caseModelTermsStatus": "unconfirmed"
+}
