@@ -1,0 +1,36 @@
+{
+  "url": "https://www.bilibili.com/video/BV12h15z7E5p/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV12h15z7E5p",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:33:02.874Z",
+  "scope": "Official Bilibili view metadata verifies the uploader, publication and cumulative likes. Descriptions and credits follow the uploader’s original post.",
+  "metadata": {
+    "bvid": "BV12h15z7E5p",
+    "title": "【AI短片】Claude的救赎",
+    "owner": {
+      "name": "awanily",
+      "mid": 3546835098536153
+    },
+    "pubdate": 1795922200,
+    "duration": 257
+  },
+  "descriptionSha256": "5c8aabd9dbd081468c772166ddaf81212b660285281d036eef752f39667be634",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "awanily",
+      "url": "https://space.bilibili.com/3546835098536153"
+    },
+    {
+      "role": "credited-character-design",
+      "title": "ZipZipPipe · AI character designs",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    },
+    {
+      "role": "credited-character-original",
+      "title": "上善无形 · 溟月",
+      "url": "https://www.bilibili.com/opus/1231977657712771073"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "url": "https://github.com/brettmcgillis/CodexGhostPet/blob/69442ff4311e6fc550e2a5b54932c8bf02607ca3/README.md",
+  "httpStatus": 200,
+  "accessedAt": "2026-11-29T15:25:18.802Z",
+  "scope": "The exact GitHub revision, manifests and transparent PNG atlases were checked. Any original-work guidelines are linked separately from the derivative project.",
+  "repository": {
+    "repo": "brettmcgillis/CodexGhostPet",
+    "commit": "69442ff4311e6fc550e2a5b54932c8bf02607ca3",
+    "default_branch": "main",
+    "stargazers_count": 0,
+    "description": "Ghost Pets for Codex",
+    "observedAt": "2026-11-29T15:24:19.792Z",
+    "metadataSha256": "235738e275ff0bde9c3253f46f68364b260dee50c7a3bff854a8a59d6ec5e438",
+    "treeSha256": "64d0d336a05ae9e922cce6945847954fbce17e0159977cc3f20d62cebdf527d4"
+  },
+  "metadata": {
+    "full_name": "brettmcgillis/CodexGhostPet",
+    "html_url": "https://github.com/brettmcgillis/CodexGhostPet",
+    "stargazers_count": 0,
+    "archived": false,
+    "created_at": "2026-11-29T04:14:04Z",
+    "default_branch": "main",
+    "fork": false,
+    "observedAt": "2026-11-29T15:31:02.868Z",
+    "metadataSha256": "235738e275ff0bde9c3253f46f68364b260dee50c7a3bff854a8a59d6ec5e438"
+  },
+  "documents": [
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/brettmcgillis/CodexGhostPet/69442ff4311e6fc550e2a5b54932c8bf02607ca3/README.md",
+      "archive": "README.md",
+      "sha256": "b99581d25a8048fdde9da8f990f3bc1af1268954770beb96c4bf01971666c49a",
+      "blobSha": "6fd224f6a5a37dd16e07660e749b855398df08f2",
+      "checkedAt": "2026-11-29T15:24:23.585Z"
+    },
+    {
+      "path": "ghostPet-codex-desktop/gh0st/pet.json",
+      "url": "https://raw.githubusercontent.com/brettmcgillis/CodexGhostPet/69442ff4311e6fc550e2a5b54932c8bf02607ca3/ghostPet-codex-desktop/gh0st/pet.json",
+      "archive": "ghostPet-codex-desktop--gh0st--pet.json",
+      "sha256": "902588ca4f3c760856a06583e2178e2ea61377b85500e74cd61cccf429816fb1",
+      "blobSha": "fb37e42d2520bf6a4841865c4a27ecc06988861d",
+      "checkedAt": "2026-11-29T15:24:23.942Z"
+    },
+    {
+      "path": "ghostPet-codex-desktop/rabb1t/pet.json",
+      "url": "https://raw.githubusercontent.com/brettmcgillis/CodexGhostPet/69442ff4311e6fc550e2a5b54932c8bf02607ca3/ghostPet-codex-desktop/rabb1t/pet.json",
+      "archive": "ghostPet-codex-desktop--rabb1t--pet.json",
+      "sha256": "42d7584e3c491cf70bbe4f27a84fc2c8c18d91715185d2648a6de05b3cd49fca",
+      "blobSha": "cb791ad473228793c58b0a2c33759d6637fa143f",
+      "checkedAt": "2026-11-29T15:24:24.323Z"
+    }
+  ],
+  "manifests": [
+    {
+      "id": "gh0st",
+      "displayName": "Gh0st",
+      "description": "One of two ghosts in the machine.",
+      "spriteVersionNumber": 2,
+      "spritesheetPath": "spritesheet.png"
+    },
+    {
+      "id": "rabb1t",
+      "displayName": "Rabb1t",
+      "description": "One of two ghosts in the machine.",
+      "spriteVersionNumber": 2,
+      "spritesheetPath": "spritesheet.png"
+    }
+  ],
+  "artwork": [
+    {
+      "path": "ghostPet-codex-desktop/gh0st/spritesheet.png",
+      "archive": "ghostPet-codex-desktop--gh0st--spritesheet.png",
+      "url": "https://raw.githubusercontent.com/brettmcgillis/CodexGhostPet/69442ff4311e6fc550e2a5b54932c8bf02607ca3/ghostPet-codex-desktop/gh0st/spritesheet.png",
+      "sha256": "e048986f2dce3977c322536e529ea4549d944338bbc2968e804b345a3e3e1c86",
+      "blobSha": "d0d103990a8142ed5d4465c9cde3f6a1297ca954",
+      "bytes": 431322,
+      "width": 1536,
+      "height": 2288,
+      "format": "png",
+      "hasAlpha": true,
+      "accessedAt": "2026-11-29T15:25:18.777Z"
+    },
+    {
+      "path": "ghostPet-codex-desktop/rabb1t/spritesheet.png",
+      "archive": "ghostPet-codex-desktop--rabb1t--spritesheet.png",
+      "url": "https://raw.githubusercontent.com/brettmcgillis/CodexGhostPet/69442ff4311e6fc550e2a5b54932c8bf02607ca3/ghostPet-codex-desktop/rabb1t/spritesheet.png",
+      "sha256": "d79d84b0ce9fcd8d654d9d1fe35abc11dac58a19514e780e5dd48fea6ec463ae",
+      "blobSha": "11330428fdba99b2acd1aa6e4b3a5682779d2bf5",
+      "bytes": 449138,
+      "width": 1536,
+      "height": 2288,
+      "format": "png",
+      "hasAlpha": true,
+      "accessedAt": "2026-11-29T15:25:18.802Z"
+    }
+  ],
+  "relations": [
+    {
+      "role": "pet-manifest",
+      "title": "Gh0st · Manifest",
+      "url": "https://github.com/brettmcgillis/CodexGhostPet/blob/69442ff4311e6fc550e2a5b54932c8bf02607ca3/ghostPet-codex-desktop/gh0st/pet.json"
+    },
+    {
+      "role": "pet-manifest",
+      "title": "Rabb1t · Manifest",
+      "url": "https://github.com/brettmcgillis/CodexGhostPet/blob/69442ff4311e6fc550e2a5b54932c8bf02607ca3/ghostPet-codex-desktop/rabb1t/pet.json"
+    }
+  ]
+}

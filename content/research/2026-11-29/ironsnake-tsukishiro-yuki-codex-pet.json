@@ -1,0 +1,132 @@
+{
+  "url": "https://github.com/ironsnake-change/tsukishiro-yuki-codex-pet/blob/7c10a4f4862e0e1fc422717977cc1dc0e56db054/README.md",
+  "httpStatus": 200,
+  "accessedAt": "2026-11-29T15:25:19.425Z",
+  "scope": "The exact GitHub revision, manifests and transparent PNG atlases were checked. Any original-work guidelines are linked separately from the derivative project.",
+  "repository": {
+    "repo": "ironsnake-change/tsukishiro-yuki-codex-pet",
+    "commit": "7c10a4f4862e0e1fc422717977cc1dc0e56db054",
+    "default_branch": "main",
+    "stargazers_count": 1,
+    "description": "月代雪 Codex 自定义动画宠物 · 9种状态 / 16方向 / v2透明图集",
+    "observedAt": "2026-11-29T15:24:19.833Z",
+    "metadataSha256": "72219975a796e2b16ddf0b11ea6dacaadabfd129a1f6c51750c5750ff8d8637b",
+    "treeSha256": "046b97bd2b12768ea7647ec5477e28041ab5270c21a9edccee841bd2db5581e5"
+  },
+  "metadata": {
+    "full_name": "ironsnake-change/tsukishiro-yuki-codex-pet",
+    "html_url": "https://github.com/ironsnake-change/tsukishiro-yuki-codex-pet",
+    "stargazers_count": 1,
+    "archived": false,
+    "created_at": "2026-11-27T12:59:22Z",
+    "default_branch": "main",
+    "fork": false,
+    "observedAt": "2026-11-29T15:31:02.806Z",
+    "metadataSha256": "72219975a796e2b16ddf0b11ea6dacaadabfd129a1f6c51750c5750ff8d8637b"
+  },
+  "documents": [
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/ironsnake-change/tsukishiro-yuki-codex-pet/7c10a4f4862e0e1fc422717977cc1dc0e56db054/README.md",
+      "archive": "README.md",
+      "sha256": "8a8f00c699e016af336311b3302b8b9b100c44d0550283a74332888738cd70c7",
+      "blobSha": "229a99a0564ff4e9762bffdd22713af35722b0fd",
+      "checkedAt": "2026-11-29T15:24:23.776Z"
+    },
+    {
+      "path": "pet.json",
+      "url": "https://raw.githubusercontent.com/ironsnake-change/tsukishiro-yuki-codex-pet/7c10a4f4862e0e1fc422717977cc1dc0e56db054/pet.json",
+      "archive": "pet.json",
+      "sha256": "ffadc751ebfdf7a37c036ac7d4bad0707827ba406e47a82e4c72b11e98fb7fbe",
+      "blobSha": "ce1ec8a4b5b45574aeb7e38126000cf238370c98",
+      "checkedAt": "2026-11-29T15:24:24.154Z"
+    }
+  ],
+  "manifests": [
+    {
+      "name": "月代雪 / Tsukishiro Yuki",
+      "sprite_version": 2,
+      "width": 1536,
+      "height": 2288,
+      "cell_width": 192,
+      "cell_height": 208,
+      "frame_count": 73,
+      "frames_per_row": [
+        6,
+        8,
+        8,
+        4,
+        5,
+        8,
+        6,
+        6,
+        6,
+        8,
+        8
+      ],
+      "states": [
+        "idle",
+        "running-right",
+        "running-left",
+        "waving",
+        "jumping",
+        "failed",
+        "waiting",
+        "running",
+        "review",
+        "look 000-157.5",
+        "look 180-337.5"
+      ],
+      "sha256": "9654ebd87a823fd34e5030afaca921a3ec5497e39c9d4814c11aafd61bfce176",
+      "generated_with": "gpt-image-2.5",
+      "validation": {
+        "structural": true,
+        "pet_quality_custom_grounded_greeting": true,
+        "default_jump_gate": false,
+        "platform_preflight": true,
+        "blind_cardinals": true,
+        "intermediate_direction_warnings": 12
+      },
+      "version": "1.1.0",
+      "visible_standing_height_px": 192,
+      "intentional_override": {
+        "slot": "jumping",
+        "behavior": "grounded head tilt, closed-eye smile and nod",
+        "minimum_jump_lift": 0,
+        "actual_jump_lift_px": 0
+      }
+    }
+  ],
+  "artwork": [
+    {
+      "path": "assets/tsukishiro-yuki-v2.png",
+      "archive": "assets--tsukishiro-yuki-v2.png",
+      "url": "https://raw.githubusercontent.com/ironsnake-change/tsukishiro-yuki-codex-pet/7c10a4f4862e0e1fc422717977cc1dc0e56db054/assets/tsukishiro-yuki-v2.png",
+      "sha256": "9654ebd87a823fd34e5030afaca921a3ec5497e39c9d4814c11aafd61bfce176",
+      "blobSha": "1239e0bd56aee16f6912ff45d85028e7475b7949",
+      "bytes": 2803864,
+      "width": 1536,
+      "height": 2288,
+      "format": "png",
+      "hasAlpha": true,
+      "accessedAt": "2026-11-29T15:25:19.425Z"
+    }
+  ],
+  "relations": [
+    {
+      "role": "pet-manifest",
+      "title": "Codex Pet · Manifest",
+      "url": "https://github.com/ironsnake-change/tsukishiro-yuki-codex-pet/blob/7c10a4f4862e0e1fc422717977cc1dc0e56db054/pet.json"
+    },
+    {
+      "role": "official-fan-guidelines",
+      "title": "Official fan-creation guidelines",
+      "url": "https://manosaba.com/guidelines"
+    },
+    {
+      "role": "official-original-work",
+      "title": "魔法少女ノ魔女裁判 · 公式サイト",
+      "url": "https://manosaba.com/"
+    }
+  ]
+}

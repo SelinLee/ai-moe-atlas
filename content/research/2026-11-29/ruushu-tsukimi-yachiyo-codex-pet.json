@@ -1,0 +1,87 @@
+{
+  "url": "https://github.com/ruushu/tsukimi-yachiyo-codex-pet/blob/5af26897c2602bf783f36edd517c469050bb6c50/README.md",
+  "httpStatus": 200,
+  "accessedAt": "2026-11-29T15:25:19.415Z",
+  "scope": "The exact GitHub revision, manifests and transparent PNG atlases were checked. Any original-work guidelines are linked separately from the derivative project.",
+  "repository": {
+    "repo": "ruushu/tsukimi-yachiyo-codex-pet",
+    "commit": "5af26897c2602bf783f36edd517c469050bb6c50",
+    "default_branch": "main",
+    "stargazers_count": 0,
+    "description": "月見ヤチヨの非公式Codex Pet。ノートPC、和傘、メンダコのドット絵アニメーション。",
+    "observedAt": "2026-11-29T15:24:19.796Z",
+    "metadataSha256": "53181fde07b1e4a0446b508ce95b10a6f4a397be51f7d7bf888099a2accbd0cc",
+    "treeSha256": "b3d07b647c6538945c05614e4e7564db9970fcb1797b7628e4bf3938357d1960"
+  },
+  "metadata": {
+    "full_name": "ruushu/tsukimi-yachiyo-codex-pet",
+    "html_url": "https://github.com/ruushu/tsukimi-yachiyo-codex-pet",
+    "stargazers_count": 0,
+    "archived": false,
+    "created_at": "2026-11-28T09:02:29Z",
+    "default_branch": "main",
+    "fork": false,
+    "observedAt": "2026-11-29T15:31:02.797Z",
+    "metadataSha256": "53181fde07b1e4a0446b508ce95b10a6f4a397be51f7d7bf888099a2accbd0cc"
+  },
+  "documents": [
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/ruushu/tsukimi-yachiyo-codex-pet/5af26897c2602bf783f36edd517c469050bb6c50/README.md",
+      "archive": "README.md",
+      "sha256": "21c96fc7a95f12c28c16ed78b6441bbbc3bd583f158e7b32e925957254db7522",
+      "blobSha": "bb5381de6d42b13f4054c7b4af93b42984779089",
+      "checkedAt": "2026-11-29T15:24:24.016Z"
+    },
+    {
+      "path": "tsukimi-yachiyo/pet.json",
+      "url": "https://raw.githubusercontent.com/ruushu/tsukimi-yachiyo-codex-pet/5af26897c2602bf783f36edd517c469050bb6c50/tsukimi-yachiyo/pet.json",
+      "archive": "tsukimi-yachiyo--pet.json",
+      "sha256": "438a8829ecc95440d7f122eb9bbc098f7c51e3388bd536a855cea5cbb38fcf4c",
+      "blobSha": "fcf37cd265126eeaaa9591a94885a70c431da78d",
+      "checkedAt": "2026-11-29T15:24:24.375Z"
+    }
+  ],
+  "manifests": [
+    {
+      "id": "tsukimi-yachiyo",
+      "displayName": "月見ヤチヨ",
+      "description": "『超かぐや姫！』の月見ヤチヨをモチーフにした非公式のドット絵Pet。ノートPCで作業し、手を振り、ジャンプします。",
+      "spritesheetPath": "spritesheet.png",
+      "kind": "person",
+      "spriteVersionNumber": 2
+    }
+  ],
+  "artwork": [
+    {
+      "path": "tsukimi-yachiyo/spritesheet.png",
+      "archive": "tsukimi-yachiyo--spritesheet.png",
+      "url": "https://raw.githubusercontent.com/ruushu/tsukimi-yachiyo-codex-pet/5af26897c2602bf783f36edd517c469050bb6c50/tsukimi-yachiyo/spritesheet.png",
+      "sha256": "7653c080cdf170a36a4b0bab723571feca92d2dfd216ce8663f746219a71eb7a",
+      "blobSha": "1d25b3c94218662670c3a0be50cae5f73561de95",
+      "bytes": 4065256,
+      "width": 1536,
+      "height": 2288,
+      "format": "png",
+      "hasAlpha": true,
+      "accessedAt": "2026-11-29T15:25:19.415Z"
+    }
+  ],
+  "relations": [
+    {
+      "role": "pet-manifest",
+      "title": "月見ヤチヨ · Manifest",
+      "url": "https://github.com/ruushu/tsukimi-yachiyo-codex-pet/blob/5af26897c2602bf783f36edd517c469050bb6c50/tsukimi-yachiyo/pet.json"
+    },
+    {
+      "role": "official-fan-guidelines",
+      "title": "Official fan-creation guidelines",
+      "url": "https://www.cho-kaguyahime.com/special/detail.html?id=1024"
+    },
+    {
+      "role": "official-character-source",
+      "title": "公式キャラクター紹介 · 月見ヤチヨ",
+      "url": "https://www.cho-kaguyahime.com/?cid=8#character"
+    }
+  ]
+}
