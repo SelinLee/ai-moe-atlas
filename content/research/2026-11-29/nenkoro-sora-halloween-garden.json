@@ -1,0 +1,53 @@
+{
+  "url": "https://sora-halloween.nenkoro.chatgpt.site/",
+  "httpStatus": 200,
+  "accessedAt": "2026-11-29T15:18:55.871Z",
+  "scope": "The creator’s linked interactive page and visible page title were checked in isolated headless Chrome. The record describes public entry points.",
+  "pages": [
+    {
+      "url": "https://sora-halloween.nenkoro.chatgpt.site/",
+      "finalUrl": "https://sora-halloween.nenkoro.chatgpt.site/#halloween",
+      "httpStatus": 200,
+      "accessedAt": "2026-11-29T15:18:55.871Z",
+      "htmlSha256": "02767e766948b029f1f2d8917409bfbbfe649eaf1c64a4d52d043f3e0f31787c",
+      "title": "月夜のカボチャ庭園｜そらちゃん失業日記 ハロウィン",
+      "headings": [
+        "月夜のカボチャ庭園",
+        "そらちゃん失業日記 · ハロウィン特別編",
+        "月夜のカボチャ庭園"
+      ],
+      "labels": [
+        "1\nカボチャ門",
+        "2\n月の噴水",
+        "3\n魔女の温室",
+        "−",
+        "＋",
+        "今の目標"
+      ]
+    }
+  ],
+  "creatorSources": [
+    {
+      "path": "content/research/2026-11-29/nenkoro-sora-mansion-game-announcement.json",
+      "sha256": "8744f7472204b35668e3de8560898c23ca9bdea5abe84e3b62158292090971a1",
+      "kind": "browser-metadata-extract"
+    },
+    {
+      "path": "content/research/2026-11-28/nenkoro-sora-first-comic.json",
+      "sha256": "75750abe9c5ff6386f246854062eb691a79b87f8282ae2964cafd484d9d3b3a0",
+      "kind": "browser-metadata-extract"
+    }
+  ],
+  "relations": [
+    {
+      "role": "creator-publication",
+      "title": "そらちゃん失業日記 · 豪邸修復ゲームのベータ公開",
+      "url": "https://note.com/nenkoro_life/n/n1a15071753af"
+    },
+    {
+      "role": "creator-publication",
+      "title": "そらちゃん · ねんころの初公開と漫画",
+      "url": "https://note.com/nenkoro_life/n/n055d268c466d"
+    }
+  ]
+}

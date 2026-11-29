@@ -1,0 +1,41 @@
+{
+  "url": "https://www.bilibili.com/video/BV1SM4n6rEAj/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SM4n6rEAj",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:18:57.109Z",
+  "scope": "The official Bilibili response reports a new display name for the same uploader identifier. The original video and uploader evidence remain referenced.",
+  "metadata": {
+    "bvid": "BV1SM4n6rEAj",
+    "title": "如果大肥鱼去了尼尔世界（远古之歌翻唱）动画预览",
+    "owner": {
+      "name": "一依_oi",
+      "mid": 27926763
+    },
+    "pubdate": 1794057864,
+    "duration": 41
+  },
+  "descriptionSha256": "91c55d39be23f5fe0e443482724a141959f859f706be26b36488ac6ccc48d392",
+  "previousUploader": {
+    "name": "是劲劲子",
+    "mid": 27926763,
+    "observedAt": "2026-11-27T10:18:43.314Z"
+  },
+  "previousEvidence": {
+    "path": "content/research/2026-11-08/bv1sm4n6reaj.json",
+    "sha256": "97d626bbdc8b3841590996c4fc914e4106f1dea1b59a89f1acd8d9e42378ebf3",
+    "kind": "browser-metadata-extract"
+  },
+  "previousLikeEvidence": {
+    "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
+    "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+    "kind": "browser-metadata-extract"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "一依_oi",
+      "url": "https://space.bilibili.com/27926763"
+    }
+  ]
+}

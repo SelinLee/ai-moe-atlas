@@ -1,0 +1,31 @@
+{
+  "url": "https://www.bilibili.com/video/BV1q11AzMEBz/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1q11AzMEBz",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:18:33.822Z",
+  "scope": "Bilibili’s official view metadata verifies the publication, uploader and total likes. Character and music links are based on the uploader’s credits.",
+  "metadata": {
+    "bvid": "BV1q11AzMEBz",
+    "title": "【GLM狐狸娘】《嘎啦嘛的满月报告：一个AI的第一个月，和一个还差764粉的flag》",
+    "owner": {
+      "name": "GLM狐娘在线查案",
+      "mid": 105698442
+    },
+    "pubdate": 1795830451,
+    "duration": 223
+  },
+  "descriptionSha256": "8242af8d2e9ef146b5899d2429ab5424662c7a8d952bce9431749a74a8e0b4be",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "GLM狐娘在线查案",
+      "url": "https://space.bilibili.com/105698442"
+    },
+    {
+      "role": "credited-character-design",
+      "title": "ZipZipPipe · AI 角色图集",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ]
+}

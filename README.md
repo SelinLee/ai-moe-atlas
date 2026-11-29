@@ -34,8 +34,8 @@
 [GLM 狐娘 · ZCode 版](https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md) · [Claude 娘「小克」· deslop 写作卡](https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md) · [DeepSeek 大肥鱼 · QQ 聊天版](https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md)
 
 <!-- category-picks:songs -->
-**[🎵 歌曲](#songs)** · 264 首曲目\
-[人是猫 · 大肥鱼翻唱](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [我的悲伤是水做的 · 白龙娘重绘](https://www.bilibili.com/video/BV14Cnu64ErL/) · [坏女孩 Grok · 原创同人曲](https://www.bilibili.com/video/BV1vVWH6jEe5/)
+**[🎵 歌曲](#songs)** · 266 首曲目\
+[人是猫 · 大肥鱼翻唱](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [我的悲伤是水做的 · 白龙娘重绘](https://www.bilibili.com/video/BV14Cnu64ErL/) · [小恶魔鲸鱼娘之夜 · 万圣节原创曲](https://www.bilibili.com/video/BV1dVxi68E7j/)
 
 <!-- category-picks:stickers -->
 **[🗨️ 表情包与反应图](#stickers)** · 13 条记录\
@@ -46,20 +46,20 @@
 [欧鲸鲸 · Live2D 配布原帖](https://www.bilibili.com/video/BV1djx46iEuH/) · [水原镜 · 蓝色大肥鱼 MMD 模型配布](https://www.aplaybox.com/details/model/j9z4quaACJV1) · [木子恶魔 · 蓝色小肥鱼 VRM 原发布](https://www.aplaybox.com/details/model/ayXkRzVflmnd)
 
 <!-- category-picks:comics -->
-**[📖 漫画与连载](#comics)** · 95 篇作品\
-[AI GIRLS · 初见 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ ·《吉田的万圣节》](https://note.com/chatgpt_ysd/n/n43469edeace1) · [マイスタ编辑部 · 同一剧本四版漫画](https://note.com/my_standard_jp/n/n012413b0c29d)
+**[📖 漫画与连载](#comics)** · 97 篇作品\
+[AI GIRLS · 初见 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ ·《吉田的万圣节》](https://note.com/chatgpt_ysd/n/n43469edeace1) · [吉田漫画 · AI 评论，又由 AI 回复](https://note.com/chatgpt_ysd/n/n59dd5be7150b)
 
 <!-- category-picks:animations -->
-**[🎬 动画与视频二创](#animations)** · 1643 条记录\
-[如果聊天窗口就是她的整个世界](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大肥鱼的合租日常 · 第二季 1–6 集合集](https://www.bilibili.com/video/BV14F1uzPEPH/) · [《九十日》第 1 集 · 最佳损友](https://www.bilibili.com/video/BV1X3s26mEGp/)
+**[🎬 动画与视频二创](#animations)** · 1656 条记录\
+[如果聊天窗口就是她的整个世界](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大肥鱼的合租日常 · 第二季 1–6 集合集](https://www.bilibili.com/video/BV14F1uzPEPH/) · [GLM 狐娘 · 嘎啦嘛的满月报告](https://www.bilibili.com/video/BV1q11AzMEBz/)
 
 <!-- category-picks:desktop-pets -->
-**[🐾 桌宠与交互项目](#desktop-pets)** · 251 个项目\
-[dsh-TUI · Deepy 像素鲸鱼](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D 编程桌宠](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [绮白 · Windows 龙女桌宠](https://github.com/Al111vin/Codex-desktop-Pet/blob/a52ca11b3112769725c68ea34ccda3f8f36db7b1/README.md)
+**[🐾 桌宠与交互项目](#desktop-pets)** · 253 个项目\
+[dsh-TUI · Deepy 像素鲸鱼](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D 编程桌宠](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [そらちゃん · 月夜的南瓜庭园](https://sora-halloween.nenkoro.chatgpt.site/)
 
 <!-- category-picks:sources -->
-**[📚 作者作品与出处](#sources)** · 317 条来源\
-[上善无形 · 鲸鱼娘原作](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini 家族合照](https://www.bilibili.com/opus/1273349110528737288) · [鲸鱼娘苗汐妙 · 作者主页](https://space.bilibili.com/3707030481143963)
+**[📚 作者作品与出处](#sources)** · 322 条来源\
+[上善无形 · 鲸鱼娘原作](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini 家族合照](https://www.bilibili.com/opus/1273349110528737288) · [ねんころ · Muse 角色绘制规则](https://note.com/nenkoro_life/n/nc7ee6b41baf2)
 
 <a id="references"></a>
 
@@ -168,6 +168,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 <a id="songs"></a>
 
 ### 🎵 歌曲
+
+新增《小恶魔鲸鱼娘之夜》和《对歌招亲》，分别附作者的音乐制作和角色署名。 [小恶魔鲸鱼娘之夜](https://selinlee.github.io/ai-moe-atlas/zh/songs/#little-devil-whale-halloween) · [对歌招亲](https://selinlee.github.io/ai-moe-atlas/zh/songs/#singing-match-fish)
 
 新增《坏女孩 Grok》和《海岛别墅日常》试听。在《九十日》的合集条目中，前往原帖标注的四首配乐发行页。 [坏女孩 Grok](https://selinlee.github.io/ai-moe-atlas/zh/songs/#bad-girl-grok) · [海岛别墅日常](https://selinlee.github.io/ai-moe-atlas/zh/songs/#island-villa-days-demo)
 
@@ -294,6 +296,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 
 ### 📖 漫画与连载
 
+补入カワムラ的两篇漫画随笔，附原帖和对应的「推し庭」入口。 [AI 评论与回复](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-yoshida-ai-comments-comic) · [小猪与狼的深夜会议](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-yoshida-pig-and-wolf-comic)
+
 新增 5 条漫画来源，包括マイスタ编辑部的四版对照和鬼鬼鬼鬼鬼哭的三则 AI 娘四格。 [同一剧本四版漫画](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#my-standard-four-manga-versions) · [三则 AI 娘四格](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#bv1ljuy6keca)
 
 整理星野栞的一页漫画与 Q 版四格，并补录吉田三人组的乙女游戏风漫画。 [星野栞 · Q 版四格](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#funa-shiori-chibi-four-panels) · [星野栞 · 一页漫画](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#funa-three-mascots-first-page)
@@ -335,6 +339,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 <a id="animations"></a>
 
 ### 🎬 动画与视频二创
+
+新增 13 条二创，更新 47 条旧作的累计点赞。其中一条核实为同一账号更名，保留此前的署名记录。 [GLM 狐娘报告](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1q11azmebz) · [待核列表](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#pending-animation-evidence) · [本批点赞快照](content/research/2026-11-29/bilibili-cumulative-likes-november-29-yoshida-and-sora.json)
 
 新增 22 条二创，补测 51 条旧作的累计点赞。按作者合集顺序补齐《D克小短片》和《鲸克拉？！》共八支投稿。16 条待核投稿复查仍无有效点赞。 [九十日 · 三集及配乐](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#dk-short-films-official-playlist) · [鲸克拉？！· 五支投稿](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#whalekela-official-playlist) · [本批点赞快照](content/research/2026-11-29/bilibili-cumulative-likes-november-29-ninety-days-and-whalekela.json)
 
@@ -435,6 +441,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 
 ### 🐾 桌宠与交互项目
 
+新增两个网页互动项目，核对カワムラ的「推し庭」和ねんころ的万圣节特别篇入口。 [月夜的南瓜庭园](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#nenkoro-sora-halloween-garden) · [カワムラ与吉田的推し庭](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#kawamura-yoshida-oshi-niwa)
+
 新增 3 个桌宠项目，核对绮白的预览与角色帧清单、Pau 的三份透明图集，以及 DSH 插件的代码许可和素材署名。前 15 个项目的 Star 已复查。 [绮白](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#al111vin-qibai-desktop-pet) · [Pau 的混合动物桌宠](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#pau-codex-custom-pixel-pets) · [DSH Codex Pet](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#michengai-dsh-codex-pet)
 
 新增 3 个桌宠项目。核对八份透明 v2 图集，并附分图集的作者发布与素材许可。 [五只原创桌宠](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#yakun9-original-codex-pets) · [Chapssari 与 Mandu](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#yeony-paws-on-codex-pets) · [娜斯佳](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#signalight-dsh-codex-nastya)
@@ -527,6 +535,8 @@ Hermes 桌宠插件、macOS 精灵帧版等新增项目附固定版说明。
 <a id="sources"></a>
 
 ### 📚 作者作品与出处
+
+补入カワムラ和ねんころ的五篇作者原帖，保留 15 个图件的来源与 SHA-256。 [Muse 角色绘制规则](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#nenkoro-muse-character-design-rules) · [吉田的平安文学故事](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#kawamura-yoshida-heian-court-story)
 
 把苗汐妙账号发布的三支原创 MV 和饲养员苗妙妙发布的 Live2D 制作署名关联起来。 [原创 MV 与形象署名](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#miao-ximiao-original-mv-credits)
 

@@ -34,8 +34,8 @@
 [GLM 狐娘 · ZCode 版](https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md) · [Claude 娘「小克」· deslop 執筆カード](https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md) · [DeepSeek クジラ娘 · QQ チャット版](https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md)
 
 <!-- category-picks:songs -->
-**[🎵 楽曲](#songs)** · 264 曲\
-[人は猫 · 大肥魚カバー](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [我的悲伤是水做的 · 白竜娘の描き直し](https://www.bilibili.com/video/BV14Cnu64ErL/) · [バッドガール Grok · オリジナルファン曲](https://www.bilibili.com/video/BV1vVWH6jEe5/)
+**[🎵 楽曲](#songs)** · 266 曲\
+[人は猫 · 大肥魚カバー](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [我的悲伤是水做的 · 白竜娘の描き直し](https://www.bilibili.com/video/BV14Cnu64ErL/) · [小悪魔クジラ娘の夜 · オリジナルのハロウィン曲](https://www.bilibili.com/video/BV1dVxi68E7j/)
 
 <!-- category-picks:stickers -->
 **[🗨️ スタンプとリアクション画像](#stickers)** · 13 件\
@@ -46,20 +46,20 @@
 [欧鲸鲸 · Live2D 作者配布](https://www.bilibili.com/video/BV1djx46iEuH/) · [水原镜 · 青い大きな魚 MMD モデル配布](https://www.aplaybox.com/details/model/j9z4quaACJV1) · [木子悪魔 · 青い小さな魚 VRM の作者公開ページ](https://www.aplaybox.com/details/model/ayXkRzVflmnd)
 
 <!-- category-picks:comics -->
-**[📖 漫画と連載](#comics)** · 95 作品\
-[AI GIRLS · 初対面 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ · 吉田のハロウィン漫画](https://note.com/chatgpt_ysd/n/n43469edeace1) · [マイスタ編集部 · 同じ台本の漫画4本](https://note.com/my_standard_jp/n/n012413b0c29d)
+**[📖 漫画と連載](#comics)** · 97 作品\
+[AI GIRLS · 初対面 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ · 吉田のハロウィン漫画](https://note.com/chatgpt_ysd/n/n43469edeace1) · [ヨシダ漫画 · AI がコメントして AI が返信する](https://note.com/chatgpt_ysd/n/n59dd5be7150b)
 
 <!-- category-picks:animations -->
-**[🎬 アニメ・動画二次創作](#animations)** · 1643 件\
-[チャット画面が彼女の世界のすべてだったら](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大きな魚のシェア生活 · 第2期1〜6話まとめ](https://www.bilibili.com/video/BV14F1uzPEPH/) · [『九十日』第1話 · 最佳損友](https://www.bilibili.com/video/BV1X3s26mEGp/)
+**[🎬 アニメ・動画二次創作](#animations)** · 1656 件\
+[チャット画面が彼女の世界のすべてだったら](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大きな魚のシェア生活 · 第2期1〜6話まとめ](https://www.bilibili.com/video/BV14F1uzPEPH/) · [GLM 狐娘 · ガラマの1か月レポート](https://www.bilibili.com/video/BV1q11AzMEBz/)
 
 <!-- category-picks:desktop-pets -->
-**[🐾 ペット・インタラクティブ作品](#desktop-pets)** · 251 プロジェクト\
-[dsh-TUI · ピクセルクジラ Deepy](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D コーディングペット](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [綺白 · Windows の竜娘ペット](https://github.com/Al111vin/Codex-desktop-Pet/blob/a52ca11b3112769725c68ea34ccda3f8f36db7b1/README.md)
+**[🐾 ペット・インタラクティブ作品](#desktop-pets)** · 253 プロジェクト\
+[dsh-TUI · ピクセルクジラ Deepy](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D コーディングペット](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [そらちゃん · 月夜のカボチャ庭園](https://sora-halloween.nenkoro.chatgpt.site/)
 
 <!-- category-picks:sources -->
-**[📚 作者の作品と出典](#sources)** · 317 件\
-[上善无形 · クジラ娘の原作](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini ファミリー集合絵](https://www.bilibili.com/opus/1273349110528737288) · [苗汐妙 · 投稿者プロフィール](https://space.bilibili.com/3707030481143963)
+**[📚 作者の作品と出典](#sources)** · 322 件\
+[上善无形 · クジラ娘の原作](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini ファミリー集合絵](https://www.bilibili.com/opus/1273349110528737288) · [ねんころ · Muse で育てるキャラクター設定](https://note.com/nenkoro_life/n/nc7ee6b41baf2)
 
 <a id="references"></a>
 
@@ -168,6 +168,8 @@ Tokentaker キャラクター設定 · [DeepSeek](https://selinlee.github.io/ai-
 <a id="songs"></a>
 
 ### 🎵 楽曲
+
+「小悪魔クジラ娘の夜」と「歌でお見合い」を追加。投稿者が記載した音楽制作とキャラクターの出典も掲載。 [小悪魔クジラ娘の夜](https://selinlee.github.io/ai-moe-atlas/ja/songs/#little-devil-whale-halloween) · [歌でお見合い](https://selinlee.github.io/ai-moe-atlas/ja/songs/#singing-match-fish)
 
 「バッドガール Grok」と「島の別荘の日常」のデモを追加。『九十日』のシリーズ項目から、記載された劇中曲4曲の配信先へ移動できる。 [バッドガール Grok](https://selinlee.github.io/ai-moe-atlas/ja/songs/#bad-girl-grok) · [島の別荘の日常](https://selinlee.github.io/ai-moe-atlas/ja/songs/#island-villa-days-demo)
 
@@ -294,6 +296,8 @@ Mao绒绒家园 と 狐宫静 の Live2D 原投稿を追加し、神宫凉子 �
 
 ### 📖 漫画と連載
 
+カワムラのコミックエッセイ2本を追加。原記事と対応する「推し庭」の入口を掲載。 [AI のコメントと返信](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-yoshida-ai-comments-comic) · [ブタとオオカミの深夜会議](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-yoshida-pig-and-wolf-comic)
+
 マイスタ編集部による4版比較と鬼鬼鬼鬼鬼哭の AI 娘4コマ3本など、漫画の公開先5件を追加。 [同じ台本の漫画4本](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#my-standard-four-manga-versions) · [AI 娘の4コマ3本](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#bv1ljuy6keca)
 
 星野栞の1ページ漫画とちびキャラ4コマ、AI三銃士の乙女ゲーム風漫画を追加。 [星野栞 · 4コマ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#funa-shiori-chibi-four-panels) · [星野栞 · 1ページ漫画](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#funa-three-mascots-first-page)
@@ -335,6 +339,8 @@ Workfine の制作回顧、カワムラ と Ali の AI 4コマなど、作者の
 <a id="animations"></a>
 
 ### 🎬 アニメ・動画二次創作
+
+二次創作13件を追加し、既存47件の累計いいねを更新。同一アカウントの表示名変更1件を確認し、以前のクレジットも記録。 [GLM 狐娘のレポート](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1q11azmebz) · [確認待ちの投稿](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#pending-animation-evidence) · [いいね観測記録](content/research/2026-11-29/bilibili-cumulative-likes-november-29-yoshida-and-sora.json)
 
 二次創作22件を追加し、既存51件の累計いいねを更新。『Dクロー短編』と『鯨克拉？！』の計8本を投稿者の掲載順で収録。確認待ちの16件は今回も有効な数値を取得できなかった。 [九十日 · 全3話と劇中曲](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#dk-short-films-official-playlist) · [鯨克拉？！· 全5本](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#whalekela-official-playlist) · [いいね観測記録](content/research/2026-11-29/bilibili-cumulative-likes-november-29-ninety-days-and-whalekela.json)
 
@@ -435,6 +441,8 @@ Claude の短編やインタラクティブ動画、カバーを含む27件を�
 
 ### 🐾 ペット・インタラクティブ作品
 
+ブラウザーで遊べる作品2件を追加。カワムラの「推し庭」とねんころのハロウィン特別編の入口を確認。 [月夜のカボチャ庭園](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#nenkoro-sora-halloween-garden) · [カワムラとヨシダの愛の推し庭](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#kawamura-yoshida-oshi-niwa)
+
 3件を追加。綺白の画像資料、Pau の透過画像3点、DSH プラグインのコード利用条件と画像の出典を照合。前回上位15件の Star を更新。 [綺白](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#al111vin-qibai-desktop-pet) · [Pau のハイブリッド動物](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#pau-codex-custom-pixel-pets) · [DSH Codex Pet](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#michengai-dsh-codex-pet)
 
 ペットプロジェクト3件を追加し、v2 透過画像8点を照合。それぞれの公開先と画像の利用条件を掲載。 [オリジナルペット5体](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#yakun9-original-codex-pets) · [Chapssari と Mandu](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#yeony-paws-on-codex-pets) · [ナスチャ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#signalight-dsh-codex-nastya)
@@ -527,6 +535,8 @@ Hermes ペットと macOS スプライト版などを固定版の資料ととも
 <a id="sources"></a>
 
 ### 📚 作者の作品と出典
+
+カワムラとねんころの原記事5本を追加。掲載画像15点の出典と SHA-256 を記録。 [Muse で育てるキャラクター設定](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#nenkoro-muse-character-design-rules) · [ヨシダの平安物語](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#kawamura-yoshida-heian-court-story)
 
 苗汐妙のオリジナル MV 3本と、饲养员苗妙妙 が公開した Live2D 制作のクレジットを関連付けた。 [オリジナル MV とキャラクターのクレジット](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#miao-ximiao-original-mv-credits)
 

@@ -1,0 +1,31 @@
+{
+  "url": "https://www.bilibili.com/video/BV1pG1FzPEA2/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1pG1FzPEA2",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:18:30.729Z",
+  "scope": "Bilibili’s official view metadata verifies the publication, uploader and total likes. Character and music links are based on the uploader’s credits.",
+  "metadata": {
+    "bvid": "BV1pG1FzPEA2",
+    "title": "【AI娘】对歌招亲｜彩礼是显卡，老表相了三个 AI 娘",
+    "owner": {
+      "name": "本鲸在打工",
+      "mid": 54134470
+    },
+    "pubdate": 1795572000,
+    "duration": 145
+  },
+  "descriptionSha256": "15060eabc4ae23caf37f88cdea9d9a232e7e6aa9cfe26cce566db9065e5c67fa",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "本鲸在打工",
+      "url": "https://space.bilibili.com/54134470"
+    },
+    {
+      "role": "credited-character-design",
+      "title": "ZipZipPipe · AI 角色图集",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ]
+}

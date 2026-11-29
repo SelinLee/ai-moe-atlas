@@ -34,8 +34,8 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [GLM the fox · ZCode](https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md) · [Claude “Xiao Ke” · deslop writing card](https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md) · [DeepSeek whale girl · QQ chat](https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md)
 
 <!-- category-picks:songs -->
-**[🎵 Songs](#songs)** · 264 tracks\
-[Humans Are Cats · Fat Fish cover](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [My Sorrow Is Made of Water · White Dragon Girl redraw](https://www.bilibili.com/video/BV14Cnu64ErL/) · [Bad Girl Grok · Original Fan Song](https://www.bilibili.com/video/BV1vVWH6jEe5/)
+**[🎵 Songs](#songs)** · 266 tracks\
+[Humans Are Cats · Fat Fish cover](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [My Sorrow Is Made of Water · White Dragon Girl redraw](https://www.bilibili.com/video/BV14Cnu64ErL/) · [Little Devil Whale Girl’s Night · Original Halloween Song](https://www.bilibili.com/video/BV1dVxi68E7j/)
 
 <!-- category-picks:stickers -->
 **[🗨️ Stickers & reaction images](#stickers)** · 13 entries\
@@ -46,20 +46,20 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [Oujingjing · Live2D original release](https://www.bilibili.com/video/BV1djx46iEuH/) · [水原镜 · Blue Fat Fish MMD distribution](https://www.aplaybox.com/details/model/j9z4quaACJV1) · [木子恶魔 · Blue Fat Fish VRM original release](https://www.aplaybox.com/details/model/ayXkRzVflmnd)
 
 <!-- category-picks:comics -->
-**[📖 Comics & serials](#comics)** · 95 works\
-[AI GIRLS · First Meeting · Original Comic](https://www.bilibili.com/video/BV15Npa6zE44/) · [Kawamura · Yoshida’s Halloween](https://note.com/chatgpt_ysd/n/n43469edeace1) · [My Standard · One Script, Four Comics](https://note.com/my_standard_jp/n/n012413b0c29d)
+**[📖 Comics & serials](#comics)** · 97 works\
+[AI GIRLS · First Meeting · Original Comic](https://www.bilibili.com/video/BV15Npa6zE44/) · [Kawamura · Yoshida’s Halloween](https://note.com/chatgpt_ysd/n/n43469edeace1) · [Yoshida Comic · When AI Comments and Replies](https://note.com/chatgpt_ysd/n/n59dd5be7150b)
 
 <!-- category-picks:animations -->
-**[🎬 Animation & fan videos](#animations)** · 1643 records\
-[What If the Chat Window Were Her Whole World?](https://www.bilibili.com/video/BV1xCai6aE9g/) · [Fat Fish’s Shared Apartment · Season 2 compilation](https://www.bilibili.com/video/BV14F1uzPEPH/) · [Ninety Days · Episode 1 · Best Bad Friends](https://www.bilibili.com/video/BV1X3s26mEGp/)
+**[🎬 Animation & fan videos](#animations)** · 1656 records\
+[What If the Chat Window Were Her Whole World?](https://www.bilibili.com/video/BV1xCai6aE9g/) · [Fat Fish’s Shared Apartment · Season 2 compilation](https://www.bilibili.com/video/BV14F1uzPEPH/) · [GLM Fox Girl · Galama’s First-Month Report](https://www.bilibili.com/video/BV1q11AzMEBz/)
 
 <!-- category-picks:desktop-pets -->
-**[🐾 Pets & interactive projects](#desktop-pets)** · 251 projects\
-[dsh-TUI · Deepy the Pixel Whale](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D coding companion](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Qibai · Windows Dragon-Girl Companion](https://github.com/Al111vin/Codex-desktop-Pet/blob/a52ca11b3112769725c68ea34ccda3f8f36db7b1/README.md)
+**[🐾 Pets & interactive projects](#desktop-pets)** · 253 projects\
+[dsh-TUI · Deepy the Pixel Whale](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D coding companion](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Sora · Moonlit Pumpkin Garden](https://sora-halloween.nenkoro.chatgpt.site/)
 
 <!-- category-picks:sources -->
-**[📚 Creator works & sources](#sources)** · 317 sources\
-[Shangshan · Whale Girl original](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini family illustration](https://www.bilibili.com/opus/1273349110528737288) · [Miao Ximiao · Creator Profile](https://space.bilibili.com/3707030481143963)
+**[📚 Creator works & sources](#sources)** · 322 sources\
+[Shangshan · Whale Girl original](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini family illustration](https://www.bilibili.com/opus/1273349110528737288) · [Nenkoro · Character Drawing Rules for Muse](https://note.com/nenkoro_life/n/nc7ee6b41baf2)
 
 <a id="references"></a>
 
@@ -168,6 +168,8 @@ Compare how different authors write a character’s voice and reactions. Both ZC
 <a id="songs"></a>
 
 ### 🎵 Songs
+
+Added Little Devil Whale Girl’s Night and A Singing Match, with the uploaders’ music and character credits. [Little Devil Whale Girl’s Night](https://selinlee.github.io/ai-moe-atlas/en/songs/#little-devil-whale-halloween) · [A Singing Match](https://selinlee.github.io/ai-moe-atlas/en/songs/#singing-match-fish)
 
 Added Bad Girl Grok and the Island Villa Days demo. The Ninety Days playlist links to release pages for the four credited songs. [Bad Girl Grok](https://selinlee.github.io/ai-moe-atlas/en/songs/#bad-girl-grok) · [Island Villa Days](https://selinlee.github.io/ai-moe-atlas/en/songs/#island-villa-days-demo)
 
@@ -294,6 +296,8 @@ Browse creators’ releases by format and check modeling or rigging credits and 
 
 ### 📖 Comics & serials
 
+Added two comic essays by Kawamura with their original posts and associated Oshi-niwa links. [When AI Comments and Replies](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#kawamura-yoshida-ai-comments-comic) · [The Pig and Wolf’s Late-Night Meeting](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#kawamura-yoshida-pig-and-wolf-comic)
+
 Added five comic sources, including My Standard’s four takes on one script and three AI-girl four-panel comics by 鬼鬼鬼鬼鬼哭. [One Script, Four Comics](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#my-standard-four-manga-versions) · [Three AI Girl Four-Panel Comics](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#bv1ljuy6keca)
 
 Added Shiori’s one-page and chibi four-panel comics, plus otome-style comics from Yoshida’s AI trio. [Shiori · Four Panels](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#funa-shiori-chibi-four-panels) · [Shiori · One-Page Comic](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#funa-three-mascots-first-page)
@@ -335,6 +339,8 @@ Six Gemini side stories by 萤火之森QWQ have been verified, including the cre
 <a id="animations"></a>
 
 ### 🎬 Animation & fan videos
+
+Added 13 fan works and refreshed 47 cumulative like counts. Verified a display-name change on one account and retained the prior attribution. [GLM Fox Girl Report](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1q11azmebz) · [Pending Uploads](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#pending-animation-evidence) · [Like Snapshot](content/research/2026-11-29/bilibili-cumulative-likes-november-29-yoshida-and-sora.json)
 
 Added 22 fan works and refreshed 51 cumulative like counts. Completed the original Bilibili playlist order for eight D-Ke Shorts and Whalekela?! uploads. Sixteen pending uploads still lack valid counts. [Ninety Days · Three Episodes and Music](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#dk-short-films-official-playlist) · [Whalekela?! · Five Uploads](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#whalekela-official-playlist) · [Like Snapshot](content/research/2026-11-29/bilibili-cumulative-likes-november-29-ninety-days-and-whalekela.json)
 
@@ -435,6 +441,8 @@ Two serials expanded · [冬冰 · AI Relay Station Apartment (23 episodes)](htt
 
 ### 🐾 Pets & interactive projects
 
+Added two browser experiences and checked the creator links for Kawamura’s Oshi-niwa and Nenkoro’s Halloween special. [Moonlit Pumpkin Garden](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#nenkoro-sora-halloween-garden) · [Kawamura and Yoshida’s Oshi-niwa](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#kawamura-yoshida-oshi-niwa)
+
 Added three projects and checked Qibai’s preview and artwork manifest, Pau’s three transparent atlases, and the DSH plugin’s code terms and artwork credits. Refreshed Star counts for the previous top 15. [Qibai](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#al111vin-qibai-desktop-pet) · [Pau’s Hybrid Pets](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#pau-codex-custom-pixel-pets) · [DSH Codex Pet](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#michengai-dsh-codex-pet)
 
 Added three pet projects and verified eight transparent v2 atlases, with publisher sources and individual artwork terms. [Five Original Pets](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#yakun9-original-codex-pets) · [Chapssari and Mandu](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#yeony-paws-on-codex-pets) · [Nastya](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#signalight-dsh-codex-nastya)
@@ -527,6 +535,8 @@ The LFS hashes for all 106 Whale Girl animations in the pinned seven-character p
 <a id="sources"></a>
 
 ### 📚 Creator works & sources
+
+Added five original posts by Kawamura and Nenkoro and retained the sources and SHA-256 fingerprints of 15 image files. [Character Drawing Rules for Muse](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#nenkoro-muse-character-design-rules) · [Yoshida’s Heian Story](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#kawamura-yoshida-heian-court-story)
 
 Linked three original MVs from Miao Ximiao’s account to the Live2D credits published by 饲养员苗妙妙. [Original MVs and Character Credits](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#miao-ximiao-original-mv-credits)
 
