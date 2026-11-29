@@ -1,0 +1,58 @@
+{
+  "url": "https://www.bilibili.com/video/BV1pgxk6oEXT/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1pgxk6oEXT",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:07:20.830Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative likes. Track and design links retain the scope of the original credits.",
+  "metadata": {
+    "bvid": "BV1pgxk6oEXT",
+    "title": "大肥鱼和大风老师对唱《刀子》,deepseek自己做的动画",
+    "owner": {
+      "name": "星落落_oi",
+      "mid": 30584746
+    },
+    "pubdate": 1793415341,
+    "duration": 176
+  },
+  "descriptionSha256": "d84a810ae029f5da486fb1b503719d2c2c1fc95f72465969b94fbbeccc95ece2",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "星落落_oi",
+      "url": "https://space.bilibili.com/30584746"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼完整的一生 · 星落落」",
+      "url": "https://space.bilibili.com/30584746/lists/8943838?type=season"
+    },
+    {
+      "role": "verified-song-release",
+      "title": "卦者灵风 · 刀子",
+      "url": "https://www.bilibili.com/video/BV1pubK6aE6t/"
+    }
+  ],
+  "playlist": {
+    "id": 8943838,
+    "position": 33,
+    "listedTitle": "大肥鱼和大风老师对唱《刀子》,deepseek自己做的动画",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1p6au6UEBH"
+  },
+  "track": {
+    "id": "guazhe-lingfeng-knife",
+    "type": "cover",
+    "source": {
+      "url": "https://www.bilibili.com/video/BV1pubK6aE6t/",
+      "metadataProof": {
+        "bvid": "BV1pubK6aE6t",
+        "title": "“卦者灵风在线教你写刀子”",
+        "publisher": "卦者那啥子靈風",
+        "mid": 2679304,
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1pubK6aE6t",
+        "observedAt": "2026-11-29T17:08:23.519Z",
+        "descriptionSha256": "5a94d2fb4b0a22412544d222638da306b367e6bd07de363b6f5eaddef4d7e733"
+      }
+    }
+  }
+}

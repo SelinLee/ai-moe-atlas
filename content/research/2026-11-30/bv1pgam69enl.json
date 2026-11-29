@@ -1,0 +1,62 @@
+{
+  "url": "https://www.bilibili.com/video/BV1pgam69EnL/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1pgam69EnL",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:07:10.907Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative likes. Track and design links retain the scope of the original credits.",
+  "metadata": {
+    "bvid": "BV1pgam69EnL",
+    "title": "如果菲比遇见到的大肥鱼呢？翻唱《daisy crown》",
+    "owner": {
+      "name": "星落落_oi",
+      "mid": 30584746
+    },
+    "pubdate": 1790929609,
+    "duration": 192
+  },
+  "descriptionSha256": "c04ff1ff770cf366c95b91d24b7b40776e3bf9f12851063f180ec80e16d53333",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "星落落_oi",
+      "url": "https://space.bilibili.com/30584746"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼完整的一生 · 星落落」",
+      "url": "https://space.bilibili.com/30584746/lists/8943838?type=season"
+    },
+    {
+      "role": "verified-song-release",
+      "title": "Wuthering Waves · 芜桃 · Daisy Crown · 中文版",
+      "url": "https://music.apple.com/us/song/1800409706"
+    }
+  ],
+  "playlist": {
+    "id": 8943838,
+    "position": 16,
+    "listedTitle": "如果菲比遇见到的大肥鱼呢？翻唱《daisy crown》",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1p6au6UEBH"
+  },
+  "track": {
+    "id": "daisy-crown",
+    "type": "cover",
+    "source": {
+      "url": "https://music.apple.com/us/song/1800409706",
+      "metadataProof": {
+        "id": "daisy-crown-chinese",
+        "url": "https://music.apple.com/us/song/1800409706",
+        "finalUrl": "https://music.apple.com/us/song/daisy-crown-chinese-ver/1800409706",
+        "httpStatus": 200,
+        "observedAt": "2026-11-29T17:10:40.956Z",
+        "title": "‎Daisy Crown (Chinese Ver.) - Song with Lyrics by Wuthering Waves & 芜桃 - Apple Music",
+        "ogTitle": "Daisy Crown (Chinese Ver.) by Wuthering Waves & 芜桃 on Apple Music",
+        "author": null,
+        "authorSnippet": null,
+        "verified": true,
+        "htmlSha256": "40f13ff290f7638905e7c4c910d96af4ac16490b7025fc9f503cff0942e62d09"
+      }
+    }
+  }
+}

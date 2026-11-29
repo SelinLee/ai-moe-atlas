@@ -1,0 +1,47 @@
+{
+  "url": "https://www.bilibili.com/video/BV1SHnH6FEsR/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SHnH6FEsR",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:03:12.945Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative likes. Track and design links retain the scope of the original credits.",
+  "metadata": {
+    "bvid": "BV1SHnH6FEsR",
+    "title": "杂谈 #1｜我把大肥鱼的插件拆开了，它只认五个词",
+    "owner": {
+      "name": "饭团鱼电台",
+      "mid": 1440973696
+    },
+    "pubdate": 1792680375,
+    "duration": 85
+  },
+  "descriptionSha256": "511ec46251408faddca28b9f72f80b4d7547e1763a7565b6f5c501f715a29cb8",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "饭团鱼电台",
+      "url": "https://space.bilibili.com/1440973696"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼 · 饭团鱼电台」",
+      "url": "https://space.bilibili.com/1440973696/lists/9389078?type=season"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · DeepSeek",
+      "url": "https://www.bilibili.com/video/BV1tE9XBbErS/"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "上善无形 · 溟月",
+      "url": "https://www.bilibili.com/opus/1231977657712771073"
+    }
+  ],
+  "playlist": {
+    "id": 9389078,
+    "position": 1,
+    "listedTitle": "DSH 插件判据拆解：为什么大肥鱼从不点你的视频",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SHnH6FEsR"
+  }
+}

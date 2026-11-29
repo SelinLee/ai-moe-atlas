@@ -1,0 +1,42 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Z7xK6LEUa/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Z7xK6LEUa",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:03:17.735Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative likes. Track and design links retain the scope of the original credits.",
+  "metadata": {
+    "bvid": "BV1Z7xK6LEUa",
+    "title": "杂谈没人抢，因为说完可能没人接",
+    "owner": {
+      "name": "饭团鱼电台",
+      "mid": 1440973696
+    },
+    "pubdate": 1793076580,
+    "duration": 52
+  },
+  "descriptionSha256": "013b4a9c85bd7066b5fccc653b200911e6ae69054e1719b767ea0a102f848bfa",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "饭团鱼电台",
+      "url": "https://space.bilibili.com/1440973696"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼 · 饭团鱼电台」",
+      "url": "https://space.bilibili.com/1440973696/lists/9389078?type=season"
+    },
+    {
+      "role": "uploader-cited-video",
+      "title": "BV12dHg6cE3B",
+      "url": "https://www.bilibili.com/video/BV12dHg6cE3B/"
+    }
+  ],
+  "playlist": {
+    "id": 9389078,
+    "position": 8,
+    "listedTitle": "为什么我这条鱼选择做杂谈",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SHnH6FEsR"
+  }
+}

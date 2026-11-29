@@ -1,0 +1,62 @@
+{
+  "url": "https://www.bilibili.com/video/BV1vyHx6REHr/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vyHx6REHr",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:07:12.490Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative likes. Track and design links retain the scope of the original credits.",
+  "metadata": {
+    "bvid": "BV1vyHx6REHr",
+    "title": "最像虚拟歌姬的大肥鱼音色！我成了！",
+    "owner": {
+      "name": "星落落_oi",
+      "mid": 30584746
+    },
+    "pubdate": 1791207663,
+    "duration": 114
+  },
+  "descriptionSha256": "c6fd6e5c0e2103220e8a8a4cc336fb71d7a9c35e3256e68aaec2290886632562",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "星落落_oi",
+      "url": "https://space.bilibili.com/30584746"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼完整的一生 · 星落落」",
+      "url": "https://space.bilibili.com/30584746/lists/8943838?type=season"
+    },
+    {
+      "role": "verified-song-release",
+      "title": "王心凌 · Cyndi Wang · 爱你",
+      "url": "https://music.apple.com/us/song/1686963980"
+    }
+  ],
+  "playlist": {
+    "id": 8943838,
+    "position": 17,
+    "listedTitle": "最像虚拟歌姬的大肥鱼音色！我成了！",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1p6au6UEBH"
+  },
+  "track": {
+    "id": "cyndi-wang-love-you",
+    "type": "cover",
+    "source": {
+      "url": "https://music.apple.com/us/song/1686963980",
+      "metadataProof": {
+        "id": "cyndi-love-you",
+        "url": "https://music.apple.com/us/song/1686963980",
+        "finalUrl": "https://music.apple.com/us/song/%E6%84%9B%E4%BD%A0/1686963980",
+        "httpStatus": 200,
+        "observedAt": "2026-11-29T17:10:40.957Z",
+        "title": "‎愛你 - Song with Lyrics by Cyndi Wang - Apple Music",
+        "ogTitle": "愛你 by Cyndi Wang on Apple Music",
+        "author": null,
+        "authorSnippet": null,
+        "verified": true,
+        "htmlSha256": "d8d64b4c639a8d52ade4148c469cee391342cdef484fe14693edfa5a5e956a32"
+      }
+    }
+  }
+}

@@ -34,12 +34,12 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [GLM the fox · ZCode](https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md) · [Claude “Xiao Ke” · deslop writing card](https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md) · [DeepSeek whale girl · QQ chat](https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md)
 
 <!-- category-picks:songs -->
-**[🎵 Songs](#songs)** · 275 tracks\
-[Humans Are Cats · Fat Fish cover](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [My Sorrow Is Made of Water · White Dragon Girl redraw](https://www.bilibili.com/video/BV14Cnu64ErL/) · [No More Fried Chicken, I Want Rice!](https://www.bilibili.com/video/BV1nux76nEZ1/)
+**[🎵 Songs](#songs)** · 296 tracks\
+[Humans Are Cats · Fat Fish cover](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [My Sorrow Is Made of Water · White Dragon Girl redraw](https://www.bilibili.com/video/BV14Cnu64ErL/) · [At Last I See You · Animated MV by 星落落_oi](https://www.bilibili.com/video/BV1zYac6HEa4/)
 
 <!-- category-picks:stickers -->
-**[🗨️ Stickers & reaction images](#stickers)** · 13 entries\
-[雾雪 · original Fat Fish and GPT-girl sticker publication](https://www.bilibili.com/video/BV13xnt6QE6s/) · [Gemini Cat Girl · Reactions and Earless Variants](https://www.bilibili.com/opus/1264669110489317411) · [Blue Fat Fish · Animated and Still Sticker Index](https://github.com/wedfkewn/blue-fat-fish-meme-pack/blob/b1315fdcc03283a34f6ece1ec16f59a1defb6cb1/README.md)
+**[🗨️ Stickers & reaction images](#stickers)** · 15 entries\
+[雾雪 · original Fat Fish and GPT-girl sticker publication](https://www.bilibili.com/video/BV13xnt6QE6s/) · [Gemini Cat Girl · Reactions and Earless Variants](https://www.bilibili.com/opus/1264669110489317411) · [Whale Stickers · Set 2](https://www.bilibili.com/video/BV1v9pi6HE83/)
 
 <!-- category-picks:rigs -->
 **[🧩 Rigged models](#rigs)** · 12 entries\
@@ -50,16 +50,16 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [AI GIRLS · First Meeting · Original Comic](https://www.bilibili.com/video/BV15Npa6zE44/) · [Kawamura · Yoshida’s Halloween](https://note.com/chatgpt_ysd/n/n43469edeace1) · [Yoshida Comic · When AI Comments and Replies](https://note.com/chatgpt_ysd/n/n59dd5be7150b)
 
 <!-- category-picks:animations -->
-**[🎬 Animation & fan videos](#animations)** · 2051 records\
-[What If the Chat Window Were Her Whole World?](https://www.bilibili.com/video/BV1xCai6aE9g/) · [Fat Fish’s Shared Apartment · Season 2 compilation](https://www.bilibili.com/video/BV14F1uzPEPH/) · [Shadow-Catching Whale](https://www.bilibili.com/video/BV1smyUz6Eac/)
+**[🎬 Animation & fan videos](#animations)** · 2123 records\
+[What If the Chat Window Were Her Whole World?](https://www.bilibili.com/video/BV1xCai6aE9g/) · [Fat Fish’s Shared Apartment · Season 2 compilation](https://www.bilibili.com/video/BV14F1uzPEPH/) · [Fat Fish Waits for You to Come Home](https://www.bilibili.com/video/BV19pHi6UE1C/)
 
 <!-- category-picks:desktop-pets -->
-**[🐾 Pets & interactive projects](#desktop-pets)** · 265 projects\
-[dsh-TUI · Deepy the Pixel Whale](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D coding companion](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Tamagent · Five Built-in Desktop Pets](https://github.com/lukamaga/tamagent/blob/fc160c64f9440d530e16b22638e6932093880e5c/README.md)
+**[🐾 Pets & interactive projects](#desktop-pets)** · 266 projects\
+[dsh-TUI · Deepy the Pixel Whale](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D coding companion](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [M78 Nebula · Fat Fish Web Pet](https://sbzyc.com/static/fish-pet/NOTICE.html)
 
 <!-- category-picks:sources -->
-**[📚 Creator works & sources](#sources)** · 340 sources\
-[Shangshan · Whale Girl original](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini family illustration](https://www.bilibili.com/opus/1273349110528737288) · [Little Fat Fish · Creator Playlist](https://space.bilibili.com/1125005479/lists/9554885?type=season)
+**[📚 Creator works & sources](#sources)** · 356 sources\
+[Shangshan · Whale Girl original](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini family illustration](https://www.bilibili.com/opus/1273349110528737288) · [The Complete Life of Fat Fish · Creator Playlist](https://space.bilibili.com/30584746/lists/8943838?type=season)
 
 <a id="references"></a>
 
@@ -169,6 +169,8 @@ Compare how different authors write a character’s voice and reactions. Both ZC
 
 ### 🎵 Songs
 
+Added 21 tracks and updated the versions for nine existing songs. Solo vocals, mixes and animated MVs are grouped by track, with verified original releases for covers. [At Last I See You · Two Versions](https://selinlee.github.io/ai-moe-atlas/en/songs/#at-last-i-see-you) · [Daisy Crown · Chinese Release](https://selinlee.github.io/ai-moe-atlas/en/songs/#daisy-crown) · [Ten Years · Original and Cover](https://selinlee.github.io/ai-moe-atlas/en/songs/#eason-chan-ten-years) · [I Can’t Hear It · Piano Original](https://selinlee.github.io/ai-moe-atlas/en/songs/#i-cant-hear-it) · [Let Me Go · All Versions](https://selinlee.github.io/ai-moe-atlas/en/songs/#let-me-go)
+
 Added the uploader’s animated song video No More Fried Chicken, I Want Rice! and documented soundtrack sources for the camping short and Off to Work! [No More Fried Chicken, I Want Rice!](https://selinlee.github.io/ai-moe-atlas/en/songs/#fried-chicken-away-i-want-rice) · [the feeling · Steve Lacy](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv17rygzfekj) · [2:23 AM · Sharou](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv12m4t6qed8)
 
 Added the official Tiny Giant character EP and YAKUYAKX’s fan dance. The Cyber Barnacles short also links the release of aLIEz (TV size), as tagged by Bilibili. [Tiny Giant](https://selinlee.github.io/ai-moe-atlas/en/songs/#tiny-giant-zenless-zone-zero) · [Cyber Barnacles Short and Score](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1fayw6reix)
@@ -221,16 +223,16 @@ The top ten tracks by the highest total likes on a listed version. Observation t
 
 | Track | Original | Featured fan version | Bilibili likes |
 | --- | --- | --- | ---: |
-| [Humans Are Cats](https://selinlee.github.io/ai-moe-atlas/en/songs/#humans-are-cats) | 张卡斯 · 洛天依 | Fat Fish Covers “Humans Are Cats” — Extended Edition | 468,127 |
+| [Humans Are Cats](https://selinlee.github.io/ai-moe-atlas/en/songs/#humans-are-cats) | 张卡斯 · 洛天依 | Fat Fish Covers “Humans Are Cats” — Extended Edition | 468,234 |
 | [Rainie Love](https://selinlee.github.io/ai-moe-atlas/en/songs/#rainie-love) | 楊丞琳 · Rainie Yang | Rainie Love · Sifeng Version · Big Whale Cover | 250,955 |
 | [Trouble Maker](https://selinlee.github.io/ai-moe-atlas/en/songs/#trouble-maker-duo) | Trouble Maker · HyunA &amp; Jang Hyun-seung | Nailo and Doubao “Trouble Maker” · Out of Tokens | 246,442 |
-| [Let Me Go · Fat Fish’s Slacking Song](https://selinlee.github.io/ai-moe-atlas/en/songs/#let-me-go) | 星落落_oi | Fat Fish Single “Let Me Go” · Animated PV | 134,019 |
-| [world.execute(me);](https://selinlee.github.io/ai-moe-atlas/en/songs/#world-execute-me) | Mili | What If the Chat Window Were Her Whole World? | 112,873 |
-| [Rotten Miracle](https://selinlee.github.io/ai-moe-atlas/en/songs/#rotting-miracle) | 杨羊烊Koi | Fat Fish Covers Rotten Miracle | 100,753 |
-| [A Well-Matched Love · Mashup](https://selinlee.github.io/ai-moe-atlas/en/songs/#well-matched-love-mashup) | 砼棃 | A Fool’s Love.md · Hand-Drawn Fat Fish | 86,557 |
-| [Boundless Oceans, Vast Skies](https://selinlee.github.io/ai-moe-atlas/en/songs/#boundless-oceans-vast-skies) | Beyond | Whale Girl Covers Boundless Oceans, Vast Skies | 59,648 |
-| [A Friend’s Wine](https://selinlee.github.io/ai-moe-atlas/en/songs/#friends-wine) | 李晓杰 · Li Xiaojie | Fat Fish Covers “A Friend’s Drink” · DJ Version | 54,574 |
-| [Billie Jean](https://selinlee.github.io/ai-moe-atlas/en/songs/#billie-jean) | Michael Jackson | Whale Girl Covers Billie Jean | 52,871 |
+| [One Last Kiss](https://selinlee.github.io/ai-moe-atlas/en/songs/#one-last-kiss) | 宇多田ヒカル | Fat Fish Covers One Last Kiss | 182,296 |
+| [Let Me Go · Fat Fish’s Slacking Song](https://selinlee.github.io/ai-moe-atlas/en/songs/#let-me-go) | 星落落_oi | Fat Fish Single “Let Me Go” · Animated PV | 134,546 |
+| [Usotsuki Macaron](https://selinlee.github.io/ai-moe-atlas/en/songs/#usotsuki-macaron) | 暴飲暴食P feat. 重音テト | Fat Fish Covers Usotsuki Macaron | 119,030 |
+| [world.execute(me);](https://selinlee.github.io/ai-moe-atlas/en/songs/#world-execute-me) | Mili | What If the Chat Window Were Her Whole World? | 112,978 |
+| [Rotten Miracle](https://selinlee.github.io/ai-moe-atlas/en/songs/#rotting-miracle) | 杨羊烊Koi | Fat Fish Covers Rotten Miracle | 103,890 |
+| [A Well-Matched Love · Mashup](https://selinlee.github.io/ai-moe-atlas/en/songs/#well-matched-love-mashup) | 砼棃 | A Fool’s Love.md · Hand-Drawn Fat Fish | 87,656 |
+| [My Sorrow Is Made of Water](https://selinlee.github.io/ai-moe-atlas/en/songs/#my-sorrow-is-made-of-water) | ChiliChill · 洛天依 | Fat Fish’s Soft Cover of My Sorrow Is Made of Water | 82,507 |
 
 [Open the full song ranking and all versions](https://selinlee.github.io/ai-moe-atlas/en/songs/) · [Like observation evidence](content/research/)
 
@@ -261,6 +263,8 @@ Eleven tracks join the directory, including Fat Fish’s You There?, Claude Girl
 <a id="stickers"></a>
 
 ### 🗨️ Stickers & reaction images
+
+Added two whale sticker sets from the same creator. [Sticker Directory](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers) · [Whale Stickers · Set 2](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#bv1v9pi6he83)
 
 Added two sticker indexes. The waving sheet matches its pinned upstream hash, and one Blue Fish Archive original was checked against its index. [Animated and still stickers](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#wedfkewn-blue-fat-fish-sticker-pack) · [Sticker search with sources and hashes](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#qw-dafeiyu-sticker-search)
 
@@ -348,6 +352,8 @@ Six Gemini side stories by 萤火之森QWQ have been verified, including the cre
 
 ### 🎬 Animation & fan videos
 
+Added 72 fan videos and refreshed 56 cumulative like counts. The ranking includes 46 uploads from 星落落_oi’s playlist. Sixteen candidates await verification. [The Complete Life of Fat Fish](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8C%E5%A4%A7%E8%82%A5%E9%B1%BC%E5%AE%8C%E6%95%B4%E7%9A%84%E4%B8%80%E7%94%9F%20%C2%B7%20%E6%98%9F%E8%90%BD%E8%90%BD%E3%80%8D) · [Riceball Fish Radio · 13 Uploads](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8C%E5%A4%A7%E8%82%A5%E9%B1%BC%20%C2%B7%20%E9%A5%AD%E5%9B%A2%E9%B1%BC%E7%94%B5%E5%8F%B0%E3%80%8D) · [邦多利素世 · 13 Shorts](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8C%E5%A4%A7%E8%82%A5%E9%B1%BCdeepseek%E5%A8%98%20%C2%B7%20%E9%82%A6%E5%A4%9A%E5%88%A9%E7%B4%A0%E4%B8%96%E3%80%8D) · [Like Snapshot](content/research/2026-11-30/bilibili-cumulative-likes-november-30-xingluoluo-and-fan-music.json)
+
 Added 33 fan works and refreshed 63 cumulative like counts. Sixteen candidates still await verification. [Little Fat Fish · 24 Shorts](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8C%E5%B0%8F%E8%82%A5%E9%B1%BC%20%C2%B7%20%E6%88%91%E7%9C%9F%E7%9A%84%E4%BC%9A%E5%96%9C%E6%AC%A2%E4%BD%A0%E3%80%8D) · [Xingche Academy · Fat Fish Shorts](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8C%E6%98%9F%E6%BE%88%E7%BB%BC%E5%90%88%E5%AD%A6%E5%9B%AD%E3%80%8D) · [Life With Cangman · 5 Shorts](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8C%E5%AE%B6%E6%9C%89%E8%8B%8D%E6%BB%A1%E3%80%8D) · [Like Snapshot](content/research/2026-11-30/bilibili-cumulative-likes-november-30-little-fat-fish-and-xingche.json)
 
 Added 34 fan works and refreshed 52 cumulative like counts. One older work retains its last verified count, and 16 uploads await verification. [Fat Fish Hong Kong Shorts](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8C%E5%A4%A7%E8%82%A5%E9%B1%BC%E6%B8%AF%E7%89%87%E3%80%8D) · [AI Girls · 天下殊途而同归](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8CAI%20%E5%A8%98%20%C2%B7%20%E5%A4%A9%E4%B8%8B%E6%AE%8A%E9%80%94%E8%80%8C%E5%90%8C%E5%BD%92%E3%80%8D) · [Like Snapshot](content/research/2026-11-30/bilibili-cumulative-likes-november-30-hong-kong-shorts-and-ai-girls.json)
@@ -402,14 +408,14 @@ Added 21 works and refreshed cumulative likes for the previous ranks 16–35. Fo
 
 The top ten by Bilibili’s official cumulative likes. Ties use publication date and BV ID. Each count includes the time of observation and a link to the official endpoint.
 
-[Open the full online ranking](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation) · [Like observation evidence](content/research/2026-11-29/bilibili-cumulative-likes-november-29-three-fat-fish-playlists.json) · [Snapshot archive](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#like-evidence)
+[Open the full online ranking](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation) · [Like observation evidence](content/research/) · [Snapshot archive](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#like-evidence)
 
 [Browse newest uploads](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation&sort=recent) · [Browse MVs](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation&type=mv) · [Browse story shorts](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation&type=story) · [Browse dance videos](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation&type=dance) · [Candidates awaiting like verification](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#pending-animation-evidence)
 
 | Rank | Work | Uploader | Total likes (Beijing time) |
 | ---: | --- | --- | ---: |
-| 1 | [Fat Fish Covers “Humans Are Cats” — Extended Edition](https://www.bilibili.com/video/BV1fYpn6SEk9/) | 星落落_oi | [468,127](https://api.bilibili.com/x/web-interface/view?bvid=BV1fYpn6SEk9) · 2026-11-29 23:48:08 |
-| 2 | [Fat Fish Covers “Humans Are Cats”](https://www.bilibili.com/video/BV1XXHD6sEe7/) | 星落落_oi | [379,004](https://api.bilibili.com/x/web-interface/view?bvid=BV1XXHD6sEe7) · 2026-11-29 23:48:10 |
+| 1 | [Fat Fish Covers “Humans Are Cats” — Extended Edition](https://www.bilibili.com/video/BV1fYpn6SEk9/) | 星落落_oi | [468,234](https://api.bilibili.com/x/web-interface/view?bvid=BV1fYpn6SEk9) · 2026-11-30 01:07:10 |
+| 2 | [Fat Fish Covers “Humans Are Cats”](https://www.bilibili.com/video/BV1XXHD6sEe7/) | 星落落_oi | [379,017](https://api.bilibili.com/x/web-interface/view?bvid=BV1XXHD6sEe7) · 2026-11-30 01:07:09 |
 | 3 | [Fat Fish, why are you wearing Claude’s clothes?](https://www.bilibili.com/video/BV1LBnb6aERV/) | 以尘动画 | [332,883](https://api.bilibili.com/x/web-interface/view?bvid=BV1LBnb6aERV) · 2026-11-29 23:48:10 |
 | 4 | [Whale Girl After Hours Without Food](https://www.bilibili.com/video/BV1GsWv6jErZ/) | 东洋雪莲 | [319,564](https://api.bilibili.com/x/web-interface/view?bvid=BV1GsWv6jErZ) · 2026-11-29 23:48:11 |
 | 5 | [Shinjuku Showdown: DeepSeek vs. Doubao](https://www.bilibili.com/video/BV1dsai6CErz/) | 明末召唤师 | [256,525](https://api.bilibili.com/x/web-interface/view?bvid=BV1dsai6CErz) · 2026-11-29 23:48:11 |
@@ -460,6 +466,8 @@ Two serials expanded · [冬冰 · AI Relay Station Apartment (23 episodes)](htt
 <a id="desktop-pets"></a>
 
 ### 🐾 Pets & interactive projects
+
+Added the web pet’s public asset notice and conversion manifest. Fifteen upstream WebM clips were verified at the cited Git commit. [Web Pet and Upstream Assets](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#m78-whale-girl-web-pet)
 
 Added Tamagent and Pixie and verified seven sprite sheets. Tamagent has CC0 1.0 terms for each of its five original pets. [Tamagent](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#lukamaga-tamagent) · [Pixie](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#chris8510-pixie)
 
@@ -565,6 +573,8 @@ The LFS hashes for all 106 Whale Girl animations in the pinned seven-character p
 <a id="sources"></a>
 
 ### 📚 Creator works & sources
+
+Four creator playlists are documented in publication order. Wallpaper, sticker and illustration posts are listed in the source directory. [星落落_oi · All 47 Uploads](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#xingluoluo-fat-fish-life-playlist) · [You Fat Fish · All 14 Uploads](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#jingjing-owner-you-fat-fish-playlist) · [Riceball Fish Radio · Playlist](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#riceball-fish-radio-creator-playlist) · [邦多利素世 · Playlist](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#bandoli-soyo-fat-fish-creator-playlist)
 
 Three playlists are documented in creator order. The uploader’s PC case announcement is verified. Model files and their terms await verification. [Little Fat Fish · Playlist Order](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#wozhende-little-fat-fish-creator-playlist) · [Xingche Academy · Entries 8–12](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#xingche-campus-fat-fish-playlist) · [Life With Cangman · Playlist Order](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#xiaoman-household-fat-fish-creator-playlist) · [PC Case Sources and Terms](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1yh15z7eot)
 

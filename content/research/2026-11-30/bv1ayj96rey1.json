@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV1AyJ96rEY1/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1AyJ96rEY1",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:02:54.845Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative likes. Track and design links retain the scope of the original credits.",
+  "metadata": {
+    "bvid": "BV1AyJ96rEY1",
+    "title": "我家大肥鱼也会唱歌啦！Deepseekの初日",
+    "owner": {
+      "name": "主人是鲸鲸的主人",
+      "mid": 673768778
+    },
+    "pubdate": 1792423522,
+    "duration": 176
+  },
+  "descriptionSha256": "c66fcf29117390cfe588c8d26164837dd929b215fe9572d5d614cc194dcd61db",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "主人是鲸鲸的主人",
+      "url": "https://space.bilibili.com/673768778"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「你这大肥鱼」",
+      "url": "https://space.bilibili.com/673768778/lists/9336604?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9336604,
+    "position": 8,
+    "listedTitle": "我家大肥鱼也会唱歌啦！Deepseekの初日",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1DCnw6VEh6"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV1qyn96vEZJ/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1qyn96vEZJ",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:03:17.735Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative likes. Track and design links retain the scope of the original credits.",
+  "metadata": {
+    "bvid": "BV1qyn96vEZJ",
+    "title": "#6 最高赞 2762，是一条讽刺",
+    "owner": {
+      "name": "饭团鱼电台",
+      "mid": 1440973696
+    },
+    "pubdate": 1792988462,
+    "duration": 110
+  },
+  "descriptionSha256": "b98d7fa75f93be094e09e2330f943101305ab33094376e19b962090c35f2ed7a",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "饭团鱼电台",
+      "url": "https://space.bilibili.com/1440973696"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼 · 饭团鱼电台」",
+      "url": "https://space.bilibili.com/1440973696/lists/9389078?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9389078,
+    "position": 7,
+    "listedTitle": "我读完了五千条评论",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SHnH6FEsR"
+  }
+}

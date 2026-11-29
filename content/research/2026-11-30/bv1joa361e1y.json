@@ -1,0 +1,41 @@
+{
+  "url": "https://www.bilibili.com/video/BV1joa361E1y/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1joa361E1y",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:03:22.434Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative likes. Track and design links retain the scope of the original credits.",
+  "metadata": {
+    "bvid": "BV1joa361E1y",
+    "title": "以防你不知道DeepSeek会唱一段青花瓷而不会唱茉莉花",
+    "owner": {
+      "name": "比格缪克多拉贡",
+      "mid": 275047944
+    },
+    "pubdate": 1790579016,
+    "duration": 68
+  },
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "比格缪克多拉贡",
+      "url": "https://space.bilibili.com/275047944"
+    },
+    {
+      "role": "verified-song-release",
+      "title": "周杰伦 · Jay Chou · 青花瓷",
+      "url": "https://music.apple.com/us/album/%E6%88%91%E5%BE%88%E5%BF%99/1721455530"
+    }
+  ],
+  "track": {
+    "id": "blue-and-white-porcelain",
+    "type": "cover",
+    "source": {
+      "url": "https://music.apple.com/us/album/%E6%88%91%E5%BE%88%E5%BF%99/1721455530",
+      "metadataProof": {
+        "existingSongRecord": "blue-and-white-porcelain"
+      }
+    }
+  }
+}

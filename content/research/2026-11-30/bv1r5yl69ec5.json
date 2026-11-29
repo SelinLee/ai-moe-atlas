@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV1R5YL69EC5/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1R5YL69EC5",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:03:01.079Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative likes. Track and design links retain the scope of the original credits.",
+  "metadata": {
+    "bvid": "BV1R5YL69EC5",
+    "title": "大肥鱼干活唱歌1分钟纯享版",
+    "owner": {
+      "name": "星落落_oi",
+      "mid": 30584746
+    },
+    "pubdate": 1789114189,
+    "duration": 61
+  },
+  "descriptionSha256": "92c08dfedab9f323e3d8856982233f74997505bca1320b4662d738984215352f",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "星落落_oi",
+      "url": "https://space.bilibili.com/30584746"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼完整的一生 · 星落落」",
+      "url": "https://space.bilibili.com/30584746/lists/8943838?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 8943838,
+    "position": 2,
+    "listedTitle": "音鲸干活唱歌1分钟纯享版",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1p6au6UEBH"
+  }
+}

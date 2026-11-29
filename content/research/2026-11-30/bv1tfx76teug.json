@@ -1,0 +1,57 @@
+{
+  "url": "https://www.bilibili.com/video/BV1TFx76tEug/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1TFx76tEug",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:03:19.314Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative likes. Track and design links retain the scope of the original credits.",
+  "metadata": {
+    "bvid": "BV1TFx76tEug",
+    "title": "#8 AI 炒股亏两万叫好玩，删掉一条鱼叫弃养",
+    "owner": {
+      "name": "饭团鱼电台",
+      "mid": 1440973696
+    },
+    "pubdate": 1793166978,
+    "duration": 153
+  },
+  "descriptionSha256": "ff3849d3a3534c9d5fa2f78a6bb110ed54c1910f7edae2d57b809e82583dd14b",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "饭团鱼电台",
+      "url": "https://space.bilibili.com/1440973696"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼 · 饭团鱼电台」",
+      "url": "https://space.bilibili.com/1440973696/lists/9389078?type=season"
+    },
+    {
+      "role": "uploader-cited-video",
+      "title": "BV1agcdeqEem",
+      "url": "https://www.bilibili.com/video/BV1agcdeqEem/"
+    },
+    {
+      "role": "uploader-cited-video",
+      "title": "BV1RLH367EQN",
+      "url": "https://www.bilibili.com/video/BV1RLH367EQN/"
+    },
+    {
+      "role": "uploader-cited-video",
+      "title": "BV1oxHK6NEZG",
+      "url": "https://www.bilibili.com/video/BV1oxHK6NEZG/"
+    },
+    {
+      "role": "uploader-cited-video",
+      "title": "BV1ZHnF6SEp5",
+      "url": "https://www.bilibili.com/video/BV1ZHnF6SEp5/"
+    }
+  ],
+  "playlist": {
+    "id": 9389078,
+    "position": 10,
+    "listedTitle": "杂谈 #8｜AI 炒股亏两万叫好玩，删掉一条鱼叫弃养",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SHnH6FEsR"
+  }
+}

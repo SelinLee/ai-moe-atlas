@@ -1,0 +1,72 @@
+{
+  "url": "https://www.bilibili.com/video/BV1fvH56cEr1/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fvH56cEr1",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:07:19.266Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative likes. Track and design links retain the scope of the original credits.",
+  "metadata": {
+    "bvid": "BV1fvH56cEr1",
+    "title": "deepseek翻唱，原来是AI娘啊我还以为是猫呢",
+    "owner": {
+      "name": "星落落_oi",
+      "mid": 30584746
+    },
+    "pubdate": 1792929600,
+    "duration": 93
+  },
+  "descriptionSha256": "aa36e4a9eb1fbd2013f9007244579cbff314a00c4f814e862ae45585f4043d41",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "星落落_oi",
+      "url": "https://space.bilibili.com/30584746"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼完整的一生 · 星落落」",
+      "url": "https://space.bilibili.com/30584746/lists/8943838?type=season"
+    },
+    {
+      "role": "verified-song-release",
+      "title": "밀크라지 · Milklarge · 原来是炼金术士啊，我还以为是猫猫呢",
+      "url": "https://www.youtube.com/watch?v=H04HWdsqApw"
+    },
+    {
+      "role": "uploader-cited-video",
+      "title": "BV1Zwy3YjEk8",
+      "url": "https://www.bilibili.com/video/BV1Zwy3YjEk8/"
+    },
+    {
+      "role": "uploader-cited-video",
+      "title": "BV1cbH56KER3",
+      "url": "https://www.bilibili.com/video/BV1cbH56KER3/"
+    }
+  ],
+  "playlist": {
+    "id": 8943838,
+    "position": 30,
+    "listedTitle": "deepseek翻唱，原来是AI娘啊我还以为是猫呢",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1p6au6UEBH"
+  },
+  "track": {
+    "id": "the-cat-alchemist",
+    "type": "cover",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=H04HWdsqApw",
+      "metadataProof": {
+        "id": "the-cat-alchemist",
+        "url": "https://www.youtube.com/watch?v=H04HWdsqApw",
+        "finalUrl": "https://www.youtube.com/watch?v=H04HWdsqApw",
+        "httpStatus": 200,
+        "observedAt": "2026-11-29T17:10:44.846Z",
+        "title": "NANDAI BAMCO, Milklarge - The Cat Alchemist🐱🧪 - YouTube",
+        "ogTitle": null,
+        "author": null,
+        "authorSnippet": null,
+        "verified": false,
+        "htmlSha256": "e36a1cea39bb4ef08674afcae48bf30a6fea8250b2cb106007ac749d7811d861"
+      }
+    }
+  }
+}

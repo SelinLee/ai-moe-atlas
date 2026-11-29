@@ -1,0 +1,62 @@
+{
+  "url": "https://www.bilibili.com/video/BV1KXyazAEAK/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1KXyazAEAK",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:07:28.683Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative likes. Track and design links retain the scope of the original credits.",
+  "metadata": {
+    "bvid": "BV1KXyazAEAK",
+    "title": "deepseek翻唱《神的随波逐流》（神のまにまに）【AI MV大赛】",
+    "owner": {
+      "name": "星落落_oi",
+      "mid": 30584746
+    },
+    "pubdate": 1795251600,
+    "duration": 253
+  },
+  "descriptionSha256": "5fc06bcbfc97b46d0cb74f7def604f09658230a8522266d7e0af5bfc99eca29e",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "星落落_oi",
+      "url": "https://space.bilibili.com/30584746"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼完整的一生 · 星落落」",
+      "url": "https://space.bilibili.com/30584746/lists/8943838?type=season"
+    },
+    {
+      "role": "verified-song-release",
+      "title": "れるりり feat. 初音ミク・鏡音リン・GUMI · 神的随波逐流",
+      "url": "https://www.youtube.com/watch?v=b2GJcYBoVyg"
+    }
+  ],
+  "playlist": {
+    "id": 8943838,
+    "position": 44,
+    "listedTitle": "deepseek翻唱《神的随波逐流》（神のまにまに）【AI MV大赛】",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1p6au6UEBH"
+  },
+  "track": {
+    "id": "at-gods-mercy",
+    "type": "cover",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=b2GJcYBoVyg",
+      "metadataProof": {
+        "id": "at-gods-mercy",
+        "url": "https://www.youtube.com/watch?v=b2GJcYBoVyg",
+        "finalUrl": "https://www.youtube.com/watch?v=b2GJcYBoVyg",
+        "httpStatus": 200,
+        "observedAt": "2026-11-29T17:10:44.852Z",
+        "title": "神のまにまに - れるりりfeat.ミク&リン&GUMI / At God's Mercy - rerulili feat.Vocaloids - YouTube",
+        "ogTitle": null,
+        "author": null,
+        "authorSnippet": null,
+        "verified": true,
+        "htmlSha256": "6ab9d6e7cd41dad4d8b212603311661e1d9113f714500996057ce374127d48bb"
+      }
+    }
+  }
+}

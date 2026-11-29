@@ -1,0 +1,58 @@
+{
+  "url": "https://www.bilibili.com/video/BV1xh4M6MEWj/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1xh4M6MEWj",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:07:22.412Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative likes. Track and design links retain the scope of the original credits.",
+  "metadata": {
+    "bvid": "BV1xh4M6MEWj",
+    "title": "deepseek翻唱《勾指起誓》前十万粉发免死鲸牌【AI MV大赛】",
+    "owner": {
+      "name": "星落落_oi",
+      "mid": 30584746
+    },
+    "pubdate": 1793698200,
+    "duration": 181
+  },
+  "descriptionSha256": "4a55e455278e15415c19b8dfc47fb6ea84b018f6c2c5ac3ec9a612e362ad07af",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "星落落_oi",
+      "url": "https://space.bilibili.com/30584746"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼完整的一生 · 星落落」",
+      "url": "https://space.bilibili.com/30584746/lists/8943838?type=season"
+    },
+    {
+      "role": "verified-song-release",
+      "title": "ilem · 洛天依 · 勾指起誓",
+      "url": "https://www.bilibili.com/video/BV1Jb411U7u2/"
+    }
+  ],
+  "playlist": {
+    "id": 8943838,
+    "position": 35,
+    "listedTitle": "deepseek翻唱《勾指起誓》依旧软萌无力气",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1p6au6UEBH"
+  },
+  "track": {
+    "id": "pinky-promise",
+    "type": "cover",
+    "source": {
+      "url": "https://www.bilibili.com/video/BV1Jb411U7u2/",
+      "metadataProof": {
+        "bvid": "BV1Jb411U7u2",
+        "title": "洛天依，原创《勾指起誓》",
+        "publisher": "ilem",
+        "mid": 3379951,
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Jb411U7u2",
+        "observedAt": "2026-11-29T17:08:24.317Z",
+        "descriptionSha256": "fe5cdbeffd1c2708021b2c1f4893386427d3f1e2bedec4a9843fb4132d3a8d91"
+      }
+    }
+  }
+}

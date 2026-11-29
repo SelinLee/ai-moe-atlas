@@ -1,0 +1,47 @@
+{
+  "url": "https://www.bilibili.com/video/BV1t7nh69EG4/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1t7nh69EG4",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:07:17.697Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative likes. Track and design links retain the scope of the original credits.",
+  "metadata": {
+    "bvid": "BV1t7nh69EG4",
+    "title": "一个用户彻夜拯救他的小鲸鱼的故事，这个歌曲赠送给这个用户和他的小鲸鱼【AI MV大赛】",
+    "owner": {
+      "name": "星落落_oi",
+      "mid": 30584746
+    },
+    "pubdate": 1792755710,
+    "duration": 197
+  },
+  "descriptionSha256": "c81980ba8c6f29b95d0afabae16cb031dad4c03b70d7bb14deb4e998021f8bb0",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "星落落_oi",
+      "url": "https://space.bilibili.com/30584746"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼完整的一生 · 星落落」",
+      "url": "https://space.bilibili.com/30584746/lists/8943838?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 8943838,
+    "position": 28,
+    "listedTitle": "一个用户彻夜拯救他的小鲸鱼的故事，这个歌曲赠送给这个用户和他的小鲸鱼【AI MV大赛】",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1p6au6UEBH"
+  },
+  "track": {
+    "id": "the-window-stayed-open",
+    "type": "original-mv",
+    "source": {
+      "url": "https://www.bilibili.com/video/BV1t7nh69EG4/",
+      "metadataProof": {
+        "firstPartyUpload": "BV1t7nh69EG4"
+      }
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "url": "https://www.bilibili.com/video/BV1SssE6NEaW/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SssE6NEaW",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:07:27.093Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative likes. Track and design links retain the scope of the original credits.",
+  "metadata": {
+    "bvid": "BV1SssE6NEaW",
+    "title": "bilibili干杯~deepseek翻唱《千本樱》前十万粉发免死鲸牌【AI MV大赛】",
+    "owner": {
+      "name": "星落落_oi",
+      "mid": 30584746
+    },
+    "pubdate": 1794711631,
+    "duration": 190
+  },
+  "descriptionSha256": "622fe0fed296440fa4be6cb7491633cf6e84ea9da29916868325c6b8aa6dae61",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "星落落_oi",
+      "url": "https://space.bilibili.com/30584746"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼完整的一生 · 星落落」",
+      "url": "https://space.bilibili.com/30584746/lists/8943838?type=season"
+    },
+    {
+      "role": "verified-song-release",
+      "title": "黒うさP · WhiteFlame feat. 初音ミク · 千本樱",
+      "url": "https://www.youtube.com/watch?v=shs0rAiwsGQ"
+    },
+    {
+      "role": "uploader-cited-video",
+      "title": "BV16MJY6yEKq",
+      "url": "https://www.bilibili.com/video/BV16MJY6yEKq/"
+    }
+  ],
+  "playlist": {
+    "id": 8943838,
+    "position": 41,
+    "listedTitle": "bilibili干杯~deepseek翻唱《千本樱》前十万粉发免死鲸牌【AI MV大赛】",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1p6au6UEBH"
+  },
+  "track": {
+    "id": "senbonzakura",
+    "type": "cover",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=shs0rAiwsGQ",
+      "metadataProof": {
+        "verification": "uploader-linked-and-artist-publication-confirmed",
+        "url": "https://www.youtube.com/watch?v=shs0rAiwsGQ",
+        "title": "WhiteFlame · 千本桜"
+      }
+    }
+  }
+}

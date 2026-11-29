@@ -1,0 +1,58 @@
+{
+  "url": "https://www.bilibili.com/video/BV1dr1HzXEf3/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1dr1HzXEf3",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:07:30.252Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative likes. Track and design links retain the scope of the original credits.",
+  "metadata": {
+    "bvid": "BV1dr1HzXEf3",
+    "title": "deepseek翻唱《彼女は旅に出る 》她踏上了旅程，大肥鱼最可爱的一集【AI MV大赛】",
+    "owner": {
+      "name": "星落落_oi",
+      "mid": 30584746
+    },
+    "pubdate": 1795771800,
+    "duration": 202
+  },
+  "descriptionSha256": "9ce1457dea70b64847435469b1aa2251125f83b6cde01bda944bf64574bc4c5c",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "星落落_oi",
+      "url": "https://space.bilibili.com/30584746"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼完整的一生 · 星落落」",
+      "url": "https://space.bilibili.com/30584746/lists/8943838?type=season"
+    },
+    {
+      "role": "verified-song-release",
+      "title": "鎖那 · 彼女は旅に出る",
+      "url": "https://www.bilibili.com/video/BV1fy4y1B7yQ/"
+    }
+  ],
+  "playlist": {
+    "id": 8943838,
+    "position": 46,
+    "listedTitle": "deepseek翻唱《彼女は旅に出る 》她踏上了旅程，大肥鱼最可爱的一集【AI MV大赛】",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1p6au6UEBH"
+  },
+  "track": {
+    "id": "sana-she-goes-on-a-journey",
+    "type": "cover",
+    "source": {
+      "url": "https://www.bilibili.com/video/BV1fy4y1B7yQ/",
+      "metadataProof": {
+        "bvid": "BV1fy4y1B7yQ",
+        "title": "彼女は旅に出る / 鎖那",
+        "publisher": "鎖那_official",
+        "mid": 387782909,
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fy4y1B7yQ",
+        "observedAt": "2026-11-29T17:08:25.075Z",
+        "descriptionSha256": "b53af66ef9c9cf1708168a4d391cad32ff7e2da5c55b33fce917f0a855dd022e"
+      }
+    }
+  }
+}

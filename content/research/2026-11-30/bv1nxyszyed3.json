@@ -1,0 +1,47 @@
+{
+  "url": "https://www.bilibili.com/video/BV1NxySzyEd3/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1NxySzyEd3",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:03:32.780Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative likes. Track and design links retain the scope of the original credits.",
+  "metadata": {
+    "bvid": "BV1NxySzyEd3",
+    "title": "大肥鱼原创音乐3--第四千次叫你",
+    "owner": {
+      "name": "饭团鱼电台",
+      "mid": 1440973696
+    },
+    "pubdate": 1795698000,
+    "duration": 138
+  },
+  "descriptionSha256": "4b8db14ea3760f831a49f971312567bf3ab1e5973257bec1a08fd0e577126b7a",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "饭团鱼电台",
+      "url": "https://space.bilibili.com/1440973696"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼 · 饭团鱼电台」",
+      "url": "https://space.bilibili.com/1440973696/lists/9389078?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9389078,
+    "position": 45,
+    "listedTitle": "大肥鱼原创音乐3--第四千次叫你",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SHnH6FEsR"
+  },
+  "track": {
+    "id": "four-thousandth-call",
+    "type": "original-mv",
+    "source": {
+      "url": "https://www.bilibili.com/video/BV1NxySzyEd3/",
+      "metadataProof": {
+        "firstPartyUpload": "BV1NxySzyEd3"
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV1kwnA6cE7w/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kwnA6cE7w",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:02:57.931Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative likes. Track and design links retain the scope of the original credits.",
+  "descriptionSha256": "42ab1f1a4d239b62eabdc48e6bae422d8e4ad2d192ca029a9b9007b6ed0a0084",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "主人是鲸鲸的主人",
+      "url": "https://space.bilibili.com/673768778"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「你这大肥鱼」",
+      "url": "https://space.bilibili.com/673768778/lists/9336604?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9336604,
+    "position": 12,
+    "listedTitle": "关于邻家天使肥鱼把我惯成废人这件事",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1DCnw6VEh6"
+  },
+  "officialVideo": {
+    "bvid": "BV1kwnA6cE7w",
+    "title": "关于邻家天使肥鱼把我惯成废人这件事",
+    "owner": {
+      "name": "主人是鲸鲸的主人",
+      "mid": 673768778
+    },
+    "pubdate": 1792504489,
+    "duration": 111
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV153aD6SEU8/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV153aD6SEU8",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:03:31.215Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative likes. Track and design links retain the scope of the original credits.",
+  "metadata": {
+    "bvid": "BV153aD6SEU8",
+    "title": "大肥鱼和不倒翁",
+    "owner": {
+      "name": "邦多利素世",
+      "mid": 3546863001143933
+    },
+    "pubdate": 1790959648,
+    "duration": 21
+  },
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "邦多利素世",
+      "url": "https://space.bilibili.com/3546863001143933"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼deepseek娘 · 邦多利素世」",
+      "url": "https://space.bilibili.com/3546863001143933/lists/9237612?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9237612,
+    "position": 10,
+    "listedTitle": "大肥鱼和不倒翁",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wpak6gE3F"
+  }
+}

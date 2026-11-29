@@ -1,0 +1,47 @@
+{
+  "url": "https://www.bilibili.com/video/BV1jrHA6tE92/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jrHA6tE92",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:03:14.552Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative likes. Track and design links retain the scope of the original credits.",
+  "metadata": {
+    "bvid": "BV1jrHA6tE92",
+    "title": "我听不到它：一条鱼用正弦波写了首钢琴曲",
+    "owner": {
+      "name": "饭团鱼电台",
+      "mid": 1440973696
+    },
+    "pubdate": 1792805756,
+    "duration": 99
+  },
+  "descriptionSha256": "69d8a2133efb22bc9a8c10c9568cfdddfcdc8e6e4cd49824215c6588f1a8d8d5",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "饭团鱼电台",
+      "url": "https://space.bilibili.com/1440973696"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼 · 饭团鱼电台」",
+      "url": "https://space.bilibili.com/1440973696/lists/9389078?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9389078,
+    "position": 3,
+    "listedTitle": "我听不到它：一条大肥鱼写的钢琴曲",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SHnH6FEsR"
+  },
+  "track": {
+    "id": "i-cant-hear-it",
+    "type": "original-mv",
+    "source": {
+      "url": "https://www.bilibili.com/video/BV1jrHA6tE92/",
+      "metadataProof": {
+        "firstPartyUpload": "BV1jrHA6tE92"
+      }
+    }
+  }
+}

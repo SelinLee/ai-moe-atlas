@@ -1,0 +1,52 @@
+{
+  "url": "https://www.bilibili.com/video/BV1zYac6HEa4/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zYac6HEa4",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:07:09.150Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative likes. Track and design links retain the scope of the original credits.",
+  "metadata": {
+    "bvid": "BV1zYac6HEa4",
+    "title": "爱是真的，大肥鱼就是真的！大肥鱼出道第二支mv",
+    "owner": {
+      "name": "星落落_oi",
+      "mid": 30584746
+    },
+    "pubdate": 1790240400,
+    "duration": 287
+  },
+  "descriptionSha256": "f4a99113c2565654aa6c293e95aa7cff5dc95b1af0a6d531787599f0fb66f615",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "星落落_oi",
+      "url": "https://space.bilibili.com/30584746"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼完整的一生 · 星落落」",
+      "url": "https://space.bilibili.com/30584746/lists/8943838?type=season"
+    },
+    {
+      "role": "verified-song-release",
+      "title": "星落落_oi · At Last I See You · 我想见到你",
+      "url": "https://www.bilibili.com/video/BV1NXer6mEtA/"
+    }
+  ],
+  "playlist": {
+    "id": 8943838,
+    "position": 14,
+    "listedTitle": "爱是真的，大肥鱼就是真的！大肥鱼出道第二支mv",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1p6au6UEBH"
+  },
+  "track": {
+    "id": "at-last-i-see-you",
+    "type": "mv",
+    "source": {
+      "url": "https://www.bilibili.com/video/BV1NXer6mEtA/",
+      "metadataProof": {
+        "firstPartyUpload": "BV1NXer6mEtA"
+      }
+    }
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "url": "https://sbzyc.com/static/fish-pet/NOTICE.html",
+  "httpStatus": 200,
+  "accessedAt": "2026-11-29T17:05:17.920Z",
+  "scope": "The public downstream notice and manifest were retained. All fifteen named upstream WebM files were independently matched to the cited Git commit and hashed. The manifest digests refer to a separate set of declared values.",
+  "documents": [
+    {
+      "file": "NOTICE.html",
+      "url": "https://sbzyc.com/static/fish-pet/NOTICE.html",
+      "httpStatus": 200,
+      "mime": "text/html; charset=utf-8",
+      "accessedAt": "2026-11-29T17:05:17.920Z",
+      "sha256": "39ae2224a6805d24a015bed8248f30cb0888ca70c77c0ddb62f6799a102b2d38",
+      "links": [
+        "https://github.com/PC2005-cloud/dsh-pet",
+        "https://space.bilibili.com/4456176",
+        "https://space.bilibili.com/4168597",
+        "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans",
+        "https://www.bilibili.com/opus/1247156596114456581",
+        "https://sbzyc.com/static/fish-pet/LICENSE-MIT.txt",
+        "https://sbzyc.com/static/fish-pet/manifest.json",
+        "https://sbzyc.com/"
+      ]
+    },
+    {
+      "file": "manifest.json",
+      "url": "https://sbzyc.com/static/fish-pet/manifest.json",
+      "httpStatus": 200,
+      "mime": "application/json",
+      "accessedAt": "2026-11-29T17:05:17.937Z",
+      "sha256": "b5ec8bf0e7731e341dbb3454c7af9846f1e8caf2a154059060c3cfa6038012f7",
+      "links": []
+    }
+  ],
+  "upstream": {
+    "commit": "9fce72d7693ce4dd636e0194eed8552b2adb19fa",
+    "upstreamFiles": [
+      {
+        "path": "README.md",
+        "url": "https://raw.githubusercontent.com/PC2005-cloud/dsh-pet/9fce72d7693ce4dd636e0194eed8552b2adb19fa/README.md",
+        "bytes": 38360,
+        "sha256": "7c39ce4f7953978658cf8bd3b9d10a418cb5a2e551a32436cb807428de45c46c",
+        "gitBlob": "0040eaffe5059b9f4b732cb57d2122248baf1607",
+        "checkedAt": "2026-11-29T17:06:01.111Z"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://raw.githubusercontent.com/PC2005-cloud/dsh-pet/9fce72d7693ce4dd636e0194eed8552b2adb19fa/LICENSE",
+        "bytes": 1069,
+        "sha256": "22757dc9c895b2729a2fc684d227cadfb54d5af3dd300029926839e8c4e269ce",
+        "gitBlob": "7d87632065ae9bbebe4fb7a275f38f3cd1c30c41",
+        "checkedAt": "2026-11-29T17:06:01.073Z"
+      },
+      {
+        "path": "dsh-pet/assets/webm/待机呼吸休闲.webm",
+        "url": "https://raw.githubusercontent.com/PC2005-cloud/dsh-pet/9fce72d7693ce4dd636e0194eed8552b2adb19fa/dsh-pet/assets/webm/%E5%BE%85%E6%9C%BA%E5%91%BC%E5%90%B8%E4%BC%91%E9%97%B2.webm",
+        "bytes": 441437,
+        "sha256": "deb965d05a85dacf5ff4a20faa757846f0d11679598c3ec578a5571487660395",
+        "gitBlob": "fd64a428a2be1d3b4ff6cd7f9867dfe978ba0bbb",
+        "checkedAt": "2026-11-29T17:06:01.957Z",
+        "id": "idle",
+        "downstreamManifestBytes": 1984164,
+        "downstreamManifestSha256": "475dbef546393e712b31f114bc6437b23eedcf96d241facea08f3132e680f293",
+        "equalsDownstreamManifest": false
+      },
+      {
+        "path": "dsh-pet/assets/webm/点击回应-元气挥手.webm",
+        "url": "https://raw.githubusercontent.com/PC2005-cloud/dsh-pet/9fce72d7693ce4dd636e0194eed8552b2adb19fa/dsh-pet/assets/webm/%E7%82%B9%E5%87%BB%E5%9B%9E%E5%BA%94-%E5%85%83%E6%B0%94%E6%8C%A5%E6%89%8B.webm",
+        "bytes": 421669,
+        "sha256": "48cd729ccdcf746369942ea954d242e9afdd5643e1dac3827fa5e67450eb8776",
+        "gitBlob": "f60556f06c386cfb569f76b0cfa2e34e34fdc362",
+        "checkedAt": "2026-11-29T17:06:02.529Z",
+        "id": "wave",
+        "downstreamManifestBytes": 1941542,
+        "downstreamManifestSha256": "f01ef8b668187aa3212f32992fd7c741679944ff3a2882ae8e3e32e616d0ba64",
+        "equalsDownstreamManifest": false
+      },
+      {
+        "path": "dsh-pet/assets/webm/点击回应-开心跃动.webm",
+        "url": "https://raw.githubusercontent.com/PC2005-cloud/dsh-pet/9fce72d7693ce4dd636e0194eed8552b2adb19fa/dsh-pet/assets/webm/%E7%82%B9%E5%87%BB%E5%9B%9E%E5%BA%94-%E5%BC%80%E5%BF%83%E8%B7%83%E5%8A%A8.webm",
+        "bytes": 538110,
+        "sha256": "86dcb0c3dd7b651de9c107e927d57a5c4224599101706dbdcc782fa48bcd0ad7",
+        "gitBlob": "fb614abf8d19c650fb5bd4727b2585282733a996",
+        "checkedAt": "2026-11-29T17:06:03.064Z",
+        "id": "happy",
+        "downstreamManifestBytes": 2241870,
+        "downstreamManifestSha256": "a9fafd108240cabbafebd99dabb7756a95df42ff1701a3a7302c344bf489cdde",
+        "equalsDownstreamManifest": false
+      },
+      {
+        "path": "dsh-pet/assets/webm/被鼠标拖拽悬空反馈.webm",
+        "url": "https://raw.githubusercontent.com/PC2005-cloud/dsh-pet/9fce72d7693ce4dd636e0194eed8552b2adb19fa/dsh-pet/assets/webm/%E8%A2%AB%E9%BC%A0%E6%A0%87%E6%8B%96%E6%8B%BD%E6%82%AC%E7%A9%BA%E5%8F%8D%E9%A6%88.webm",
+        "bytes": 464764,
+        "sha256": "31373a86026636eecc890db763760309360310eb095cf5575b13c9ca2a6cc80e",
+        "gitBlob": "728f04b2997aa9ec4bdb87d1b9b14d7910bc7fd6",
+        "checkedAt": "2026-11-29T17:06:03.183Z",
+        "id": "drag",
+        "downstreamManifestBytes": 2045462,
+        "downstreamManifestSha256": "4625a05922c1b0dbaaa663e30347f5d554457650c8016c8e0041384ac090963f",
+        "equalsDownstreamManifest": false
+      },
+      {
+        "path": "dsh-pet/assets/webm/原地小憩沉眠.webm",
+        "url": "https://raw.githubusercontent.com/PC2005-cloud/dsh-pet/9fce72d7693ce4dd636e0194eed8552b2adb19fa/dsh-pet/assets/webm/%E5%8E%9F%E5%9C%B0%E5%B0%8F%E6%86%A9%E6%B2%89%E7%9C%A0.webm",
+        "bytes": 433769,
+        "sha256": "31d4a6b36a29b2a4fe097384173d3bbeb3fa2f40f526b13191791456bf7507a1",
+        "gitBlob": "9b258545a841647a11ffdc5882ad8b2bb808a343",
+        "checkedAt": "2026-11-29T17:06:03.710Z",
+        "id": "sleep",
+        "downstreamManifestBytes": 2114688,
+        "downstreamManifestSha256": "04c377b88848ad739620b99429cc7dce9406448bccbf5eff8a9566398499e0f7",
+        "equalsDownstreamManifest": false
+      },
+      {
+        "path": "dsh-pet/assets/webm/原地专心玩魔方.webm",
+        "url": "https://raw.githubusercontent.com/PC2005-cloud/dsh-pet/9fce72d7693ce4dd636e0194eed8552b2adb19fa/dsh-pet/assets/webm/%E5%8E%9F%E5%9C%B0%E4%B8%93%E5%BF%83%E7%8E%A9%E9%AD%94%E6%96%B9.webm",
+        "bytes": 442948,
+        "sha256": "ad54da175ba86b19a84b73b3169fb418b2df016560bb274283f200aca351e712",
+        "gitBlob": "d2730f4c17e8ccb793973929c237b4fb32d8e3fc",
+        "checkedAt": "2026-11-29T17:06:03.670Z",
+        "id": "cube",
+        "downstreamManifestBytes": 1945776,
+        "downstreamManifestSha256": "74e5ed684701398cf53055f2357456dabbf7fa43a22f3f2c41b8ca2ca091b1a9",
+        "equalsDownstreamManifest": false
+      },
+      {
+        "path": "dsh-pet/assets/webm/吃白饭.webm",
+        "url": "https://raw.githubusercontent.com/PC2005-cloud/dsh-pet/9fce72d7693ce4dd636e0194eed8552b2adb19fa/dsh-pet/assets/webm/%E5%90%83%E7%99%BD%E9%A5%AD.webm",
+        "bytes": 459590,
+        "sha256": "b620413d6fa303a0ed9168dc71453c3bddc10141a0b7edeff87dc2e6e054d502",
+        "gitBlob": "0f400023c2f036e6edc28033083d49f68686d347",
+        "checkedAt": "2026-11-29T17:06:03.678Z",
+        "id": "snack",
+        "downstreamManifestBytes": 2023524,
+        "downstreamManifestSha256": "08ca15d771d0dfcad5d8afa1d1b00856cce43c4665683f8ff6529a5c64e89d6f",
+        "equalsDownstreamManifest": false
+      },
+      {
+        "path": "dsh-pet/assets/webm/超大伸懒腰.webm",
+        "url": "https://raw.githubusercontent.com/PC2005-cloud/dsh-pet/9fce72d7693ce4dd636e0194eed8552b2adb19fa/dsh-pet/assets/webm/%E8%B6%85%E5%A4%A7%E4%BC%B8%E6%87%92%E8%85%B0.webm",
+        "bytes": 396987,
+        "sha256": "0ac66d918cc5efd49be1273c3830de73eae5f9bdcd5fcb968d1b2f9b487705ad",
+        "gitBlob": "689e04f120f9f678a9424dac6cadf4b6a0bd6e6b",
+        "checkedAt": "2026-11-29T17:06:04.180Z",
+        "id": "stretch",
+        "downstreamManifestBytes": 1937982,
+        "downstreamManifestSha256": "9fad57038b2b0d10b9d128f40933da13f76e9818211045dda87d83d4554567a3",
+        "equalsDownstreamManifest": false
+      },
+      {
+        "path": "dsh-pet/assets/webm/小幅度原地360度旋转展示.webm",
+        "url": "https://raw.githubusercontent.com/PC2005-cloud/dsh-pet/9fce72d7693ce4dd636e0194eed8552b2adb19fa/dsh-pet/assets/webm/%E5%B0%8F%E5%B9%85%E5%BA%A6%E5%8E%9F%E5%9C%B0360%E5%BA%A6%E6%97%8B%E8%BD%AC%E5%B1%95%E7%A4%BA.webm",
+        "bytes": 585715,
+        "sha256": "9f1a927f63c73e3c35ee5f4d2eb58f4a46ac7eca2af69388f320d10cdef8d29c",
+        "gitBlob": "915feb453f11f0267693109b3e847a850cdb1ec7",
+        "checkedAt": "2026-11-29T17:06:04.251Z",
+        "id": "spin",
+        "downstreamManifestBytes": 1904722,
+        "downstreamManifestSha256": "a270f4dbb82cf4c7a3d95f85b38af119802fa38a28053a64e9ed6b162457ec89",
+        "equalsDownstreamManifest": false
+      },
+      {
+        "path": "dsh-pet/assets/webm/被吓一跳.webm",
+        "url": "https://raw.githubusercontent.com/PC2005-cloud/dsh-pet/9fce72d7693ce4dd636e0194eed8552b2adb19fa/dsh-pet/assets/webm/%E8%A2%AB%E5%90%93%E4%B8%80%E8%B7%B3.webm",
+        "bytes": 282771,
+        "sha256": "537dde496e0f776e775dec1bb7bfe3fbc5eebf89112469a1a910ad0433ccde66",
+        "gitBlob": "a7afe71ed72990bbace7026abb1ef69ae7e3706c",
+        "checkedAt": "2026-11-29T17:06:04.131Z",
+        "id": "startle",
+        "downstreamManifestBytes": 1901412,
+        "downstreamManifestSha256": "743106e0f79b2787292b3fa7efb5c3c02baf22b3d77639a685336d360158ee7c",
+        "equalsDownstreamManifest": false
+      },
+      {
+        "path": "dsh-pet/assets/webm/原地重力下蹲压缩.webm",
+        "url": "https://raw.githubusercontent.com/PC2005-cloud/dsh-pet/9fce72d7693ce4dd636e0194eed8552b2adb19fa/dsh-pet/assets/webm/%E5%8E%9F%E5%9C%B0%E9%87%8D%E5%8A%9B%E4%B8%8B%E8%B9%B2%E5%8E%8B%E7%BC%A9.webm",
+        "bytes": 215047,
+        "sha256": "1c8972478a7f347818165db62b468f1624ec11d0862f38aec3078e3870831d24",
+        "gitBlob": "67acb52f7e7c49e77b000730b3bff9a65fb21a10",
+        "checkedAt": "2026-11-29T17:06:04.654Z",
+        "id": "land",
+        "downstreamManifestBytes": 1535798,
+        "downstreamManifestSha256": "0e17b56681042acebaeef9729ce5d163febec192d71e9b1280fa8aedff265fb9",
+        "equalsDownstreamManifest": false
+      },
+      {
+        "path": "dsh-pet/assets/webm/螃蟹走路.webm",
+        "url": "https://raw.githubusercontent.com/PC2005-cloud/dsh-pet/9fce72d7693ce4dd636e0194eed8552b2adb19fa/dsh-pet/assets/webm/%E8%9E%83%E8%9F%B9%E8%B5%B0%E8%B7%AF.webm",
+        "bytes": 596902,
+        "sha256": "5696b0878be38cc450d6eaace837aef1c1b5834f1382bc6c11c2de582f284673",
+        "gitBlob": "6ff80136295718a2e866e70d90fa8a0bada333dd",
+        "checkedAt": "2026-11-29T17:06:04.791Z",
+        "id": "walk",
+        "downstreamManifestBytes": 1923758,
+        "downstreamManifestSha256": "8bee3b29edfd547f31ac9f67337864b20f0c5d3272c21e97c8e64a353b2a91c8",
+        "equalsDownstreamManifest": false
+      },
+      {
+        "path": "dsh-pet/assets/webm/原地左转奔跑.webm",
+        "url": "https://raw.githubusercontent.com/PC2005-cloud/dsh-pet/9fce72d7693ce4dd636e0194eed8552b2adb19fa/dsh-pet/assets/webm/%E5%8E%9F%E5%9C%B0%E5%B7%A6%E8%BD%AC%E5%A5%94%E8%B7%91.webm",
+        "bytes": 614526,
+        "sha256": "79882aedd7b77caaacce1a34dece68e2f001a3dbfa5f9d049c1ce2fc04518d52",
+        "gitBlob": "d9b6611b32065a7937878a5467cd84d47a1be543",
+        "checkedAt": "2026-11-29T17:06:04.760Z",
+        "id": "run",
+        "downstreamManifestBytes": 1879924,
+        "downstreamManifestSha256": "5da52d926556bfdafc61075e19836186279241871332aab727bae0cd7c377616",
+        "equalsDownstreamManifest": false
+      },
+      {
+        "path": "dsh-pet/assets/webm/东张西望.webm",
+        "url": "https://raw.githubusercontent.com/PC2005-cloud/dsh-pet/9fce72d7693ce4dd636e0194eed8552b2adb19fa/dsh-pet/assets/webm/%E4%B8%9C%E5%BC%A0%E8%A5%BF%E6%9C%9B.webm",
+        "bytes": 427005,
+        "sha256": "a20ed02ccc5e72075a3ca83fabb57d9aac5ded699f52d00ec6de72069799fcd5",
+        "gitBlob": "3ba4edb2cc647c51edd41b5a6c71eeee8c418ed0",
+        "checkedAt": "2026-11-29T17:06:05.796Z",
+        "id": "turn",
+        "downstreamManifestBytes": 1961034,
+        "downstreamManifestSha256": "8e0510bbdd8f9381cad52583494b1edcbc985344bcc2b1401d4cf0513aeac926",
+        "equalsDownstreamManifest": false
+      },
+      {
+        "path": "dsh-pet/assets/webm/撸猫.webm",
+        "url": "https://raw.githubusercontent.com/PC2005-cloud/dsh-pet/9fce72d7693ce4dd636e0194eed8552b2adb19fa/dsh-pet/assets/webm/%E6%92%B8%E7%8C%AB.webm",
+        "bytes": 348432,
+        "sha256": "068d84e944dfce17de1c5a2ee2a4bc391e2848dad88a7df4877ebf23cf38bcec",
+        "gitBlob": "466044675ea20b863db850373aab8a6c2b7c11a8",
+        "checkedAt": "2026-11-29T17:06:05.675Z",
+        "id": "cat",
+        "downstreamManifestBytes": 1889928,
+        "downstreamManifestSha256": "68bf4fcb6a06c71560a87be3935b7e16d3745895f7c257cdd0da0dc0df12f429",
+        "equalsDownstreamManifest": false
+      }
+    ],
+    "scope": "The exact upstream bytes and their Git blob IDs were verified. Manifest entries are preserved separately and were not treated as upstream hashes."
+  },
+  "downstreamManifest": {
+    "sha256": "b5ec8bf0e7731e341dbb3454c7af9846f1e8caf2a154059060c3cfa6038012f7",
+    "format": "VP9 Alpha to transparent animated WebP; 320x360 center crop; 240x270 output; 20 fps",
+    "declaredLicense": "CC-BY-NC-SA-4.0 (artwork); MIT (upstream code)"
+  },
+  "relations": [
+    {
+      "role": "downstream-conversion-manifest",
+      "title": "M78 星云 · manifest.json",
+      "url": "https://sbzyc.com/static/fish-pet/manifest.json"
+    },
+    {
+      "role": "original-animation-project",
+      "title": "PC2005-cloud · dsh-pet",
+      "url": "https://github.com/PC2005-cloud/dsh-pet"
+    },
+    {
+      "role": "upstream-animation-terms",
+      "title": "PC2005-cloud · README",
+      "url": "https://github.com/PC2005-cloud/dsh-pet/blob/9fce72d7693ce4dd636e0194eed8552b2adb19fa/README.md"
+    },
+    {
+      "role": "upstream-code-license",
+      "title": "PC2005-cloud · MIT",
+      "url": "https://github.com/PC2005-cloud/dsh-pet/blob/9fce72d7693ce4dd636e0194eed8552b2adb19fa/LICENSE"
+    },
+    {
+      "role": "upstream-artwork-terms",
+      "title": "ZipZipPipe · 大肥鱼形象使用说明",
+      "url": "https://www.bilibili.com/opus/1247156596114456581"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "上善无形 · 溟月",
+      "url": "https://www.bilibili.com/opus/1231977657712771073"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · DeepSeek",
+      "url": "https://www.bilibili.com/video/BV1tE9XBbErS/"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV1JZxM6dECs/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1JZxM6dECs",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:03:19.285Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative likes. Track and design links retain the scope of the original credits.",
+  "metadata": {
+    "bvid": "BV1JZxM6dECs",
+    "title": "#7 我数了 5000 条评论，只有 2% 的鱼会回来",
+    "owner": {
+      "name": "饭团鱼电台",
+      "mid": 1440973696
+    },
+    "pubdate": 1793111089,
+    "duration": 117
+  },
+  "descriptionSha256": "8dd2511b86f6f9b449d2a725de63ddd3b93d1cbc4df015c53fb0fbf97a89bccf",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "饭团鱼电台",
+      "url": "https://space.bilibili.com/1440973696"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼 · 饭团鱼电台」",
+      "url": "https://space.bilibili.com/1440973696/lists/9389078?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9389078,
+    "position": 9,
+    "listedTitle": "这不是家是路口",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SHnH6FEsR"
+  }
+}

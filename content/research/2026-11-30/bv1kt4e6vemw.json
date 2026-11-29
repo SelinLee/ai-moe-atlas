@@ -1,0 +1,52 @@
+{
+  "url": "https://www.bilibili.com/video/BV1KT4E6vEmw/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1KT4E6vEmw",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:07:23.976Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative likes. Track and design links retain the scope of the original credits.",
+  "metadata": {
+    "bvid": "BV1KT4E6vEmw",
+    "title": "deepseek翻唱《司风雨爱》，投票第一，前十万粉发免死鲸牌【AI MV大赛】",
+    "owner": {
+      "name": "星落落_oi",
+      "mid": 30584746
+    },
+    "pubdate": 1794044331,
+    "duration": 129
+  },
+  "descriptionSha256": "0b9328cb23ac74b87c0f1b95c1190310d2b1d89d62d8f1fb10fcfb1c996b372a",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "星落落_oi",
+      "url": "https://space.bilibili.com/30584746"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼完整的一生 · 星落落」",
+      "url": "https://space.bilibili.com/30584746/lists/8943838?type=season"
+    },
+    {
+      "role": "verified-song-release",
+      "title": "楊丞琳 · Rainie Yang · 雨爱",
+      "url": "https://www.youtube.com/watch?v=oec9R5ypf-o"
+    }
+  ],
+  "playlist": {
+    "id": 8943838,
+    "position": 37,
+    "listedTitle": "deepseek翻唱《司风雨爱》，投票第一，前十万粉发免死鲸牌【AI MV大赛】",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1p6au6UEBH"
+  },
+  "track": {
+    "id": "rainie-love",
+    "type": "cover",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=oec9R5ypf-o",
+      "metadataProof": {
+        "existingSongRecord": "rainie-love"
+      }
+    }
+  }
+}

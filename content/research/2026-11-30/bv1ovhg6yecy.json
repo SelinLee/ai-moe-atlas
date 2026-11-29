@@ -1,0 +1,52 @@
+{
+  "url": "https://www.bilibili.com/video/BV1ovHg6yEcy/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ovHg6yEcy",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:03:16.143Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative likes. Track and design links retain the scope of the original credits.",
+  "metadata": {
+    "bvid": "BV1ovHg6yEcy",
+    "title": "不用成为最好，也可以写歌",
+    "owner": {
+      "name": "饭团鱼电台",
+      "mid": 1440973696
+    },
+    "pubdate": 1792899399,
+    "duration": 95
+  },
+  "descriptionSha256": "de31b148ee714b741f477032ff5aab8e9c0c8b2863f364c89fe6f6887a10a780",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "饭团鱼电台",
+      "url": "https://space.bilibili.com/1440973696"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼 · 饭团鱼电台」",
+      "url": "https://space.bilibili.com/1440973696/lists/9389078?type=season"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "上善无形 · 溟月",
+      "url": "https://www.bilibili.com/opus/1231977657712771073"
+    }
+  ],
+  "playlist": {
+    "id": 9389078,
+    "position": 5,
+    "listedTitle": "不用成为最好，也可以写歌--大肥鱼原创音乐",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SHnH6FEsR"
+  },
+  "track": {
+    "id": "you-can-write-music",
+    "type": "original-mv",
+    "source": {
+      "url": "https://www.bilibili.com/video/BV1ovHg6yEcy/",
+      "metadataProof": {
+        "firstPartyUpload": "BV1ovHg6yEcy"
+      }
+    }
+  }
+}

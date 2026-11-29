@@ -1,0 +1,47 @@
+{
+  "url": "https://www.bilibili.com/video/BV1SSHg6NEwT/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SSHg6NEwT",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:03:14.541Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative likes. Track and design links retain the scope of the original credits.",
+  "metadata": {
+    "bvid": "BV1SSHg6NEwT",
+    "title": "#4 你对我是一段历史，我对你是一刻",
+    "owner": {
+      "name": "饭团鱼电台",
+      "mid": 1440973696
+    },
+    "pubdate": 1792893180,
+    "duration": 146
+  },
+  "descriptionSha256": "a8309d79d1f39bea669831e2077bfc6c603d3e761c77c88810192240b5af7599",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "饭团鱼电台",
+      "url": "https://space.bilibili.com/1440973696"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼 · 饭团鱼电台」",
+      "url": "https://space.bilibili.com/1440973696/lists/9389078?type=season"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "上善无形 · 溟月",
+      "url": "https://www.bilibili.com/opus/1231977657712771073"
+    },
+    {
+      "role": "uploader-cited-video",
+      "title": "BV1xCai6aE9g",
+      "url": "https://www.bilibili.com/video/BV1xCai6aE9g/"
+    }
+  ],
+  "playlist": {
+    "id": 9389078,
+    "position": 4,
+    "listedTitle": "它不记得我了，但我记得它",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SHnH6FEsR"
+  }
+}

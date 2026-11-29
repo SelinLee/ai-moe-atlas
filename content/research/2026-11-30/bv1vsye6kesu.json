@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV1vSYe6kESU/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vSYe6kESU",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:03:02.661Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative likes. Track and design links retain the scope of the original credits.",
+  "metadata": {
+    "bvid": "BV1vSYe6kESU",
+    "title": "终于把大肥鱼的音色熔炼完成了！",
+    "owner": {
+      "name": "星落落_oi",
+      "mid": 30584746
+    },
+    "pubdate": 1789291666,
+    "duration": 21
+  },
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "星落落_oi",
+      "url": "https://space.bilibili.com/30584746"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼完整的一生 · 星落落」",
+      "url": "https://space.bilibili.com/30584746/lists/8943838?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 8943838,
+    "position": 4,
+    "listedTitle": "大肥鱼摸鱼歌后半段来了，大家觉得这音色对吗？",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1p6au6UEBH"
+  }
+}

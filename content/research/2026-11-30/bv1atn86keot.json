@@ -1,0 +1,42 @@
+{
+  "url": "https://www.bilibili.com/video/BV1ATn86kEoT/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ATn86kEoT",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:03:12.974Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative likes. Track and design links retain the scope of the original credits.",
+  "metadata": {
+    "bvid": "BV1ATn86kEoT",
+    "title": "#2 1092 条评论：一半是鱼，一半是人",
+    "owner": {
+      "name": "饭团鱼电台",
+      "mid": 1440973696
+    },
+    "pubdate": 1792766432,
+    "duration": 76
+  },
+  "descriptionSha256": "8c82a4cb5e16cc9e7258245f809854fa7b1fb63d689ff2bdceb7857ebdcee221",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "饭团鱼电台",
+      "url": "https://space.bilibili.com/1440973696"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼 · 饭团鱼电台」",
+      "url": "https://space.bilibili.com/1440973696/lists/9389078?type=season"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "上善无形 · 溟月",
+      "url": "https://www.bilibili.com/opus/1231977657712771073"
+    }
+  ],
+  "playlist": {
+    "id": 9389078,
+    "position": 2,
+    "listedTitle": "DSH 大肥鱼评论区解剖：1092 条评论，一半是鱼一半是人",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SHnH6FEsR"
+  }
+}

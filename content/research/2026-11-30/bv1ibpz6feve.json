@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV1iBpz6FEVE/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1iBpz6FEVE",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:02:51.720Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative likes. Track and design links retain the scope of the original credits.",
+  "descriptionSha256": "dc1f89d16744926c04b35c69e3d41cbfaa1057c696630ded701a190abfa5f538",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "主人是鲸鲸的主人",
+      "url": "https://space.bilibili.com/673768778"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「你这大肥鱼」",
+      "url": "https://space.bilibili.com/673768778/lists/9336604?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9336604,
+    "position": 4,
+    "listedTitle": "没有这么好看的鱼😭",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1DCnw6VEh6"
+  },
+  "officialVideo": {
+    "bvid": "BV1iBpz6FEVE",
+    "title": "没有这么好看的鱼😭",
+    "owner": {
+      "name": "主人是鲸鲸的主人",
+      "mid": 673768778
+    },
+    "pubdate": 1791903721,
+    "duration": 101
+  }
+}

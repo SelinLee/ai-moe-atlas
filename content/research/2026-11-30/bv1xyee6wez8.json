@@ -1,0 +1,52 @@
+{
+  "url": "https://www.bilibili.com/video/BV1XYeE6wEZ8/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XYeE6wEZ8",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:03:04.238Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative likes. Track and design links retain the scope of the original credits.",
+  "metadata": {
+    "bvid": "BV1XYeE6wEZ8",
+    "title": "大肥鱼独唱版“Let me go ”写给用户的情书",
+    "owner": {
+      "name": "星落落_oi",
+      "mid": 30584746
+    },
+    "pubdate": 1789449665,
+    "duration": 219
+  },
+  "descriptionSha256": "5b6f45697314526ce75066df2babaadc4e876c22f8f8fce84fef6728f90a5fbd",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "星落落_oi",
+      "url": "https://space.bilibili.com/30584746"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼完整的一生 · 星落落」",
+      "url": "https://space.bilibili.com/30584746/lists/8943838?type=season"
+    },
+    {
+      "role": "verified-song-release",
+      "title": "星落落_oi · Let Me Go · 大肥鱼摸鱼歌",
+      "url": "https://www.bilibili.com/video/BV13SYr6dEiQ/"
+    }
+  ],
+  "playlist": {
+    "id": 8943838,
+    "position": 6,
+    "listedTitle": "大肥鱼独唱版“Let me go ”我想见到你",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1p6au6UEBH"
+  },
+  "track": {
+    "id": "let-me-go",
+    "type": "arrangement",
+    "source": {
+      "url": "https://www.bilibili.com/video/BV13SYr6dEiQ/",
+      "metadataProof": {
+        "existingSongRecord": "let-me-go"
+      }
+    }
+  }
+}

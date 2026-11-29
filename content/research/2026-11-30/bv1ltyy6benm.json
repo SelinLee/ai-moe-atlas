@@ -1,0 +1,49 @@
+{
+  "url": "https://www.bilibili.com/video/BV1LtYy6BEnm/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1LtYy6BEnm",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:03:11.388Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative likes. Track and design links retain the scope of the original credits.",
+  "metadata": {
+    "bvid": "BV1LtYy6BEnm",
+    "title": "DeepSeek鲸鱼娘热唱《十年》",
+    "owner": {
+      "name": "AlphaJim",
+      "mid": 8029903
+    },
+    "pubdate": 1789388671,
+    "duration": 93
+  },
+  "descriptionSha256": "070aa8e26c7833ad4c57e973e2d7f04234d2fda1e27f1a205f740e10102195e8",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "AlphaJim",
+      "url": "https://space.bilibili.com/8029903"
+    },
+    {
+      "role": "verified-song-release",
+      "title": "陳奕迅 · Eason Chan · 十年",
+      "url": "https://music.apple.com/us/song/542923776"
+    }
+  ],
+  "track": {
+    "id": "eason-chan-ten-years",
+    "type": "cover",
+    "source": {
+      "url": "https://music.apple.com/us/song/542923776",
+      "metadataProof": {
+        "url": "https://music.apple.com/us/song/542923776",
+        "finalUrl": "https://music.apple.com/us/song/%E5%8D%81%E5%B9%B4/542923776",
+        "httpStatus": 200,
+        "title": "‎十年 - Song with Lyrics by Eason Chan - Apple Music",
+        "observedAt": "2026-11-29T17:02:57.047Z",
+        "containsIdentity": true,
+        "htmlSha256": "cf974f6b3d02dd0c63a43f1e481daf0bc892a205c78078fb1a0083bb629767a5",
+        "renderedTextSha256": "38a89f8e5428dd946e8a7b4e42f7f4d7c12c1a904987330a9095d84b3191570c",
+        "relevantLinks": []
+      }
+    }
+  }
+}

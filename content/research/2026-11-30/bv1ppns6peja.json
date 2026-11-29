@@ -1,0 +1,47 @@
+{
+  "url": "https://www.bilibili.com/video/BV1PpnS6PEjA/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1PpnS6PEjA",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:03:16.149Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative likes. Track and design links retain the scope of the original credits.",
+  "metadata": {
+    "bvid": "BV1PpnS6PEjA",
+    "title": "#5 一条鱼花 95 块，只为被念一次名字",
+    "owner": {
+      "name": "饭团鱼电台",
+      "mid": 1440973696
+    },
+    "pubdate": 1792969200,
+    "duration": 123
+  },
+  "descriptionSha256": "96fc6ebab4642784f8a8f7e1e0be18af69ffaa982d93781d1862a655b349c585",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "饭团鱼电台",
+      "url": "https://space.bilibili.com/1440973696"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼 · 饭团鱼电台」",
+      "url": "https://space.bilibili.com/1440973696/lists/9389078?type=season"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "上善无形 · 溟月",
+      "url": "https://www.bilibili.com/opus/1231977657712771073"
+    },
+    {
+      "role": "uploader-cited-video",
+      "title": "BV1RLH367EQN",
+      "url": "https://www.bilibili.com/video/BV1RLH367EQN/"
+    }
+  ],
+  "playlist": {
+    "id": 9389078,
+    "position": 6,
+    "listedTitle": "EP05-被看见要多少钱",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SHnH6FEsR"
+  }
+}

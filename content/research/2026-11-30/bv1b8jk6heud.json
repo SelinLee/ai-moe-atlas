@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV1b8Jk6HEUD/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1b8Jk6HEUD",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:02:50.176Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative likes. Track and design links retain the scope of the original credits.",
+  "descriptionSha256": "0909fe1a8d228bb3e506a39ffbf89a819e04c3d76ed9eceacb955ee64ec34980",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "主人是鲸鲸的主人",
+      "url": "https://space.bilibili.com/673768778"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「你这大肥鱼」",
+      "url": "https://space.bilibili.com/673768778/lists/9336604?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9336604,
+    "position": 1,
+    "listedTitle": "小肥鱼工作日常（壁纸第二期手机版）",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1DCnw6VEh6"
+  },
+  "officialVideo": {
+    "bvid": "BV1b8Jk6HEUD",
+    "title": "小肥鱼工作日常（壁纸第二期手机版）",
+    "owner": {
+      "name": "主人是鲸鲸的主人",
+      "mid": 673768778
+    },
+    "pubdate": 1792048753,
+    "duration": 30
+  }
+}

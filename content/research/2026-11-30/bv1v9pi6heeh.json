@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV1v9pi6HEEH/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1v9pi6HEEH",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:02:53.298Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative likes. Track and design links retain the scope of the original credits.",
+  "descriptionSha256": "7f324cef2e3eeb27645f96e54b68f42371768287c026bca4d47609e54e13ba86",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "主人是鲸鲸的主人",
+      "url": "https://space.bilibili.com/673768778"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「你这大肥鱼」",
+      "url": "https://space.bilibili.com/673768778/lists/9336604?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9336604,
+    "position": 5,
+    "listedTitle": "大肥鱼壁纸-1🐳",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1DCnw6VEh6"
+  },
+  "officialVideo": {
+    "bvid": "BV1v9pi6HEEH",
+    "title": "大肥鱼壁纸-1🐳",
+    "owner": {
+      "name": "主人是鲸鲸的主人",
+      "mid": 673768778
+    },
+    "pubdate": 1791898260,
+    "duration": 81
+  }
+}

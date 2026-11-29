@@ -1,0 +1,62 @@
+{
+  "url": "https://www.bilibili.com/video/BV1SraB66Ewm/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SraB66Ewm",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:07:10.907Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative likes. Track and design links retain the scope of the original credits.",
+  "metadata": {
+    "bvid": "BV1SraB66Ewm",
+    "title": "大肥鱼翻唱《素颜》这个音色可以吗？",
+    "owner": {
+      "name": "星落落_oi",
+      "mid": 30584746
+    },
+    "pubdate": 1790846613,
+    "duration": 131
+  },
+  "descriptionSha256": "d8e41a3d3daa8dc792c69e2ee1a037eb5f4a24e7bf379f45be954867eb65c753",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "星落落_oi",
+      "url": "https://space.bilibili.com/30584746"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼完整的一生 · 星落落」",
+      "url": "https://space.bilibili.com/30584746/lists/8943838?type=season"
+    },
+    {
+      "role": "verified-song-release",
+      "title": "许嵩 · 何曼婷 · 素颜",
+      "url": "https://music.apple.com/my/song/933793690?l=en-GB"
+    }
+  ],
+  "playlist": {
+    "id": 8943838,
+    "position": 15,
+    "listedTitle": "大肥鱼翻唱《素颜》这个音色可以吗？",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1p6au6UEBH"
+  },
+  "track": {
+    "id": "no-makeup",
+    "type": "cover",
+    "source": {
+      "url": "https://music.apple.com/my/song/933793690?l=en-GB",
+      "metadataProof": {
+        "id": "no-makeup",
+        "url": "https://music.apple.com/my/song/933793690?l=en-GB",
+        "finalUrl": "https://music.apple.com/my/song/%E7%B4%A0%E9%A1%8F-with-%E4%BD%95%E6%9B%BC%E5%A9%B7/933793690",
+        "httpStatus": 200,
+        "observedAt": "2026-11-29T17:10:40.958Z",
+        "title": "‎素顏 (with 何曼婷) - Song with Lyrics by Vae Xu - Apple Music",
+        "ogTitle": "素顏 (with 何曼婷) by Vae Xu on Apple Music",
+        "author": null,
+        "authorSnippet": null,
+        "verified": true,
+        "htmlSha256": "9bd0b2c903595bfc007154308ffb8fe4eab14ddcbfccf52c83494bf41c52279e"
+      }
+    }
+  }
+}

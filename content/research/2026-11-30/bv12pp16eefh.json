@@ -1,0 +1,57 @@
+{
+  "url": "https://www.bilibili.com/video/BV12pp16eEfh/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV12pp16eEfh",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:07:14.040Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative likes. Track and design links retain the scope of the original credits.",
+  "metadata": {
+    "bvid": "BV12pp16eEfh",
+    "title": "deepseek 翻唱《我的悲伤是水做的》来听大肥鱼轻声哼哼",
+    "owner": {
+      "name": "星落落_oi",
+      "mid": 30584746
+    },
+    "pubdate": 1791977165,
+    "duration": 421
+  },
+  "descriptionSha256": "5639b14addec1607819e6dac7e3f46bb2b605679e4b27df982521574471b4779",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "星落落_oi",
+      "url": "https://space.bilibili.com/30584746"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼完整的一生 · 星落落」",
+      "url": "https://space.bilibili.com/30584746/lists/8943838?type=season"
+    },
+    {
+      "role": "verified-song-release",
+      "title": "ChiliChill · 洛天依 · 我的悲伤是水做的",
+      "url": "https://www.bilibili.com/video/BV1Qc411h7Ys/"
+    },
+    {
+      "role": "uploader-cited-video",
+      "title": "BV1V3Hj6xEop",
+      "url": "https://www.bilibili.com/video/BV1V3Hj6xEop/"
+    }
+  ],
+  "playlist": {
+    "id": 8943838,
+    "position": 22,
+    "listedTitle": "deepseek 翻唱《我的悲伤是水做的》，真得控制你的耳朵了",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1p6au6UEBH"
+  },
+  "track": {
+    "id": "my-sorrow-is-made-of-water",
+    "type": "cover",
+    "source": {
+      "url": "https://www.bilibili.com/video/BV1Qc411h7Ys/",
+      "metadataProof": {
+        "existingSongRecord": "my-sorrow-is-made-of-water"
+      }
+    }
+  }
+}

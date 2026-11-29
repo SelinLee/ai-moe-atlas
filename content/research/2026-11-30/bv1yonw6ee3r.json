@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV1yonw6eE3r/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yonw6eE3r",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:02:57.919Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative likes. Track and design links retain the scope of the original credits.",
+  "descriptionSha256": "c2c3b705a5856b53a023f0cf03a95ae1cf9c0a93056d63572a2d28390f835341",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "主人是鲸鲸的主人",
+      "url": "https://space.bilibili.com/673768778"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「你这大肥鱼」",
+      "url": "https://space.bilibili.com/673768778/lists/9336604?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9336604,
+    "position": 11,
+    "listedTitle": "青春肥鱼少女不会梦到超帅up",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1DCnw6VEh6"
+  },
+  "officialVideo": {
+    "bvid": "BV1yonw6eE3r",
+    "title": "青春肥鱼少女不会梦到超帅up",
+    "owner": {
+      "name": "主人是鲸鲸的主人",
+      "mid": 673768778
+    },
+    "pubdate": 1792504288,
+    "duration": 116
+  }
+}

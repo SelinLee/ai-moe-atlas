@@ -1,0 +1,41 @@
+{
+  "url": "https://www.bilibili.com/video/BV1cJHK6gEFL/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1cJHK6gEFL",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:03:11.392Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative likes. Track and design links retain the scope of the original credits.",
+  "metadata": {
+    "bvid": "BV1cJHK6gEFL",
+    "title": "养鲸鱼的第一件事当然是唱一首司凤版的雨爱",
+    "owner": {
+      "name": "嗯娜奇",
+      "mid": 23000053
+    },
+    "pubdate": 1792839886,
+    "duration": 105
+  },
+  "descriptionSha256": "911b3eb6f5d5f522a3511963022d8e44e25786de20407e37f4d1e78a1c70cc04",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "嗯娜奇",
+      "url": "https://space.bilibili.com/23000053"
+    },
+    {
+      "role": "verified-song-release",
+      "title": "楊丞琳 · Rainie Yang · 雨爱",
+      "url": "https://www.youtube.com/watch?v=oec9R5ypf-o"
+    }
+  ],
+  "track": {
+    "id": "rainie-love",
+    "type": "cover",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=oec9R5ypf-o",
+      "metadataProof": {
+        "existingSongRecord": "rainie-love"
+      }
+    }
+  }
+}
