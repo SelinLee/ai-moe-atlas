@@ -1,0 +1,69 @@
+{
+  "url": "https://github.com/NativeDog1/dsh-boot-animation/blob/24c711296cb4af2618fef4f65e81346a660fc67b/README.md",
+  "httpStatus": 200,
+  "accessedAt": "2026-11-29T16:31:23.398Z",
+  "scope": "The pinned README, license, and 720p media are checked against Git blob and SHA-256. The embedding and distribution claims follow the publisher documentation.",
+  "documents": [
+    {
+      "filename": "README.md",
+      "url": "https://raw.githubusercontent.com/NativeDog1/dsh-boot-animation/24c711296cb4af2618fef4f65e81346a660fc67b/README.md",
+      "commit": "24c711296cb4af2618fef4f65e81346a660fc67b",
+      "gitBlob": "d60d527f485fcc382a827cd3e6cf0dab7d8a185b",
+      "sha256": "24002497e48ea9d2462925c305775ff6e9f2bef377cabe69c05adb6ef79f8e7b",
+      "checkedAt": "2026-11-29T16:26:24.996Z"
+    },
+    {
+      "filename": "README.en.md",
+      "url": "https://raw.githubusercontent.com/NativeDog1/dsh-boot-animation/24c711296cb4af2618fef4f65e81346a660fc67b/README.en.md",
+      "commit": "24c711296cb4af2618fef4f65e81346a660fc67b",
+      "gitBlob": "7f2350f452de5849bc3971a967968504ece5ec4d",
+      "sha256": "812bf6ec0600b799b2e61cfdd8047f74942ced8c5df2c671eb65738531bb68d2",
+      "checkedAt": "2026-11-29T16:26:25.419Z"
+    },
+    {
+      "filename": "LICENSE",
+      "url": "https://raw.githubusercontent.com/NativeDog1/dsh-boot-animation/24c711296cb4af2618fef4f65e81346a660fc67b/LICENSE",
+      "commit": "24c711296cb4af2618fef4f65e81346a660fc67b",
+      "gitBlob": "42e61dc0151ad38253be77d731771ccc1d1d9391",
+      "sha256": "330e0020133703d282220551e8d831c7efb8f09fe8f9c6cff942d098b1185072",
+      "checkedAt": "2026-11-29T16:26:25.815Z"
+    }
+  ],
+  "pinnedVideo": {
+    "id": "upstream-720p",
+    "repo": "NativeDog1/dsh-boot-animation",
+    "commit": "24c711296cb4af2618fef4f65e81346a660fc67b",
+    "path": "media/deepseek-cyberpunk-intro.mp4",
+    "url": "https://github.com/NativeDog1/dsh-boot-animation/blob/24c711296cb4af2618fef4f65e81346a660fc67b/media/deepseek-cyberpunk-intro.mp4",
+    "rawUrl": "https://raw.githubusercontent.com/NativeDog1/dsh-boot-animation/24c711296cb4af2618fef4f65e81346a660fc67b/media/deepseek-cyberpunk-intro.mp4",
+    "bytes": 1856280,
+    "sha256": "beabf5956e0b467e9f06f467b3f5b7a682abb6555c1b16aee1c27f7e5b334a58",
+    "gitBlob": "e60b15a7d1d54f94e51fbdb805fa7c91444d9a72",
+    "width": 1280,
+    "height": 720,
+    "videoCodec": "h264",
+    "frameRate": "24/1",
+    "durationSeconds": 7.05,
+    "audio": [
+      "aac"
+    ],
+    "acquiredAt": "2026-11-29T16:31:23.398Z"
+  },
+  "relations": [
+    {
+      "role": "repository-license",
+      "title": "BSD-3-Clause · LICENSE",
+      "url": "https://github.com/NativeDog1/dsh-boot-animation/blob/24c711296cb4af2618fef4f65e81346a660fc67b/LICENSE"
+    },
+    {
+      "role": "checked-pinned-video",
+      "title": "DeepSeek Cyberpunk Intro · 720p",
+      "url": "https://github.com/NativeDog1/dsh-boot-animation/blob/24c711296cb4af2618fef4f65e81346a660fc67b/media/deepseek-cyberpunk-intro.mp4"
+    },
+    {
+      "role": "downstream-template-notice",
+      "title": "LeeRolling · Scan Template NOTICE",
+      "url": "https://github.com/LeeRolling/dsh-boot-suite/blob/429afec812cedb6ae087e451627d1272e9a99acf/templates/whale-girl-scan/NOTICE.md"
+    }
+  ]
+}

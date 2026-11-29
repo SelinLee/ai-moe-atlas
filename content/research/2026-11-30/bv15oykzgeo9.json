@@ -1,0 +1,26 @@
+{
+  "url": "https://www.bilibili.com/video/BV15oykzgEo9/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV15oykzgEo9",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:34:28.627Z",
+  "scope": "Official Bilibili metadata verifies uploader, publication and likes. Linked credits follow the uploader description, platform song tags and published source records.",
+  "metadata": {
+    "bvid": "BV15oykzgEo9",
+    "title": "野生大肥鱼遇到棉拖鞋会自动吸附！？",
+    "owner": {
+      "name": "鱼女仆小满",
+      "mid": 3747574481685179
+    },
+    "pubdate": 1795660200,
+    "duration": 93
+  },
+  "descriptionSha256": "729b09933af8c10aea75cf554341bf314b024a6d9db1535e3490d47e99205564",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "鱼女仆小满",
+      "url": "https://space.bilibili.com/3747574481685179"
+    }
+  ]
+}

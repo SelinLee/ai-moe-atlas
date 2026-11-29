@@ -1,0 +1,26 @@
+{
+  "url": "https://www.bilibili.com/video/BV11VsQ6QEqo/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV11VsQ6QEqo",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:34:20.805Z",
+  "scope": "Official Bilibili metadata verifies uploader, publication and likes. Linked credits follow the uploader description, platform song tags and published source records.",
+  "metadata": {
+    "bvid": "BV11VsQ6QEqo",
+    "title": "没烦恼的大肥鱼1",
+    "owner": {
+      "name": "星澈羽_Official",
+      "mid": 3546789177198739
+    },
+    "pubdate": 1795016515,
+    "duration": 48
+  },
+  "descriptionSha256": "e310553fbc328ae5f477072c90b753fafa501d529f4808159660d3a6d855ccd9",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "星澈羽_Official",
+      "url": "https://space.bilibili.com/3546789177198739"
+    }
+  ]
+}

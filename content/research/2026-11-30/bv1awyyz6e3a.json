@@ -1,0 +1,26 @@
+{
+  "url": "https://www.bilibili.com/video/BV1aWyyz6E3A/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1aWyyz6E3A",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:34:30.172Z",
+  "scope": "Official Bilibili metadata verifies uploader, publication and likes. Linked credits follow the uploader description, platform song tags and published source records.",
+  "metadata": {
+    "bvid": "BV1aWyyz6E3A",
+    "title": "放着零食的露营包会滋生大肥鱼！？",
+    "owner": {
+      "name": "鱼女仆小满",
+      "mid": 3747574481685179
+    },
+    "pubdate": 1795624172,
+    "duration": 93
+  },
+  "descriptionSha256": "868a0972ef1aa6ebeebbca0df7d3c0df3513be953b57bb7414353acd7d4f8ec2",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "鱼女仆小满",
+      "url": "https://space.bilibili.com/3747574481685179"
+    }
+  ]
+}

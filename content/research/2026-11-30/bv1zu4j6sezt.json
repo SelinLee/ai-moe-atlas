@@ -1,0 +1,57 @@
+{
+  "url": "https://www.bilibili.com/video/BV1ZU4J6sEzT/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ZU4J6sEzT",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:34:22.350Z",
+  "scope": "Official Bilibili metadata verifies uploader, publication and likes. Linked credits follow the uploader description, platform song tags and published source records.",
+  "metadata": {
+    "bvid": "BV1ZU4J6sEzT",
+    "title": "什么？？梁圣送了我本地部署的大肥鱼！！！！！",
+    "owner": {
+      "name": "星澈羽_Official",
+      "mid": 3546789177198739
+    },
+    "pubdate": 1794061390,
+    "duration": 183
+  },
+  "descriptionSha256": "03893768f7d91a5118885a9ce06a6d171a2642170efc75a1a43a9acbe04415c1",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "星澈羽_Official",
+      "url": "https://space.bilibili.com/3546789177198739"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · AI 娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    },
+    {
+      "role": "credited-soundtrack",
+      "title": "星落落_oi · Let Me Go",
+      "url": "https://www.bilibili.com/video/BV13SYr6dEiQ/"
+    },
+    {
+      "role": "case-designer-follow-up",
+      "title": "星澈羽_Official · 机箱资料展示",
+      "url": "https://www.bilibili.com/video/BV1yh15z7Eot/"
+    }
+  ],
+  "tags": {
+    "url": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1ZU4J6sEzT",
+    "observedAt": "2026-11-29T16:37:54.062Z",
+    "names": [
+      "UP动画剧场",
+      "搞笑",
+      "可爱",
+      "本地部署",
+      "updream",
+      "updream大肥鱼挑战",
+      "二创",
+      "鲸鱼娘",
+      "大肥鱼",
+      "AI娘"
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "url": "https://www.bilibili.com/video/BV12m4T6qED8/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV12m4T6qED8",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:34:23.935Z",
+  "scope": "Official Bilibili metadata verifies uploader, publication and likes. Linked credits follow the uploader description, platform song tags and published source records.",
+  "metadata": {
+    "bvid": "BV12m4T6qED8",
+    "title": "我要去上班！（原创6分半超长动画）",
+    "owner": {
+      "name": "之月天狐official",
+      "mid": 487966040
+    },
+    "pubdate": 1793656253,
+    "duration": 398
+  },
+  "descriptionSha256": "629d89d0c0a1496f0840da730a6d85699efc725836ec91274f02adeb174a6022",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "之月天狐official",
+      "url": "https://space.bilibili.com/487966040"
+    },
+    {
+      "role": "platform-tagged-soundtrack",
+      "title": "Sharou · 2:23 AM",
+      "url": "https://opentracks.com/en/bgm/detail/13494/track/2"
+    }
+  ],
+  "tags": {
+    "url": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV12m4T6qED8",
+    "observedAt": "2026-11-29T16:37:48.365Z",
+    "names": [
+      "发现《2:23 AM》",
+      "UP动画剧场",
+      "短剧",
+      "短片",
+      "微电影",
+      "动画",
+      "动画短片",
+      "deepseek鲸鱼娘",
+      "鱼片",
+      "大肥鱼",
+      "AI娘"
+    ]
+  },
+  "soundtrackRelease": {
+    "url": "https://dova-s.jp/en/bgm/detail/13494/track/2",
+    "finalUrl": "https://opentracks.com/en/bgm/detail/13494/track/2",
+    "httpStatus": 200,
+    "title": "Preview: free background music [2:23 AM]｜Free Background Music OpenTracks (formerly DOVA-SYNDROME)",
+    "observedAt": "2026-11-29T16:39:16.471Z",
+    "containsIdentity": false,
+    "htmlSha256": "63ab82d10f95892c155f44528fdca459a2435607c8f98fba208bd389f4e6c00e",
+    "renderedTextSha256": "559db0b2c318eaa4f3759bfd0cf368ee2c81f823b1bd841262022d85aa023840",
+    "relevantLinks": []
+  }
+}

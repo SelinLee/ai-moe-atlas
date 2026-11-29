@@ -1,0 +1,26 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Ex4t6VEwF/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Ex4t6VEwF",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:34:33.300Z",
+  "scope": "Official Bilibili metadata verifies uploader, publication and likes. Linked credits follow the uploader description, platform song tags and published source records.",
+  "metadata": {
+    "bvid": "BV1Ex4t6VEwF",
+    "title": "小肥鱼不想你离开",
+    "owner": {
+      "name": "鱼女仆小满",
+      "mid": 3747574481685179
+    },
+    "pubdate": 1793852860,
+    "duration": 31
+  },
+  "descriptionSha256": "1fd726c632d0601660c6b85ec9d82789049f81876a985735525d78638d6dfdde",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "鱼女仆小满",
+      "url": "https://space.bilibili.com/3747574481685179"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "url": "https://www.bilibili.com/video/BV1V8sm6sEQU/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1V8sm6sEQU",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:34:31.725Z",
+  "scope": "Official Bilibili metadata verifies uploader, publication and likes. Linked credits follow the uploader description, platform song tags and published source records.",
+  "metadata": {
+    "bvid": "BV1V8sm6sEQU",
+    "title": "大肥鱼吹泡泡【DeepSeek娘】",
+    "owner": {
+      "name": "-矿骡-",
+      "mid": 253513239
+    },
+    "pubdate": 1794987541,
+    "duration": 16
+  },
+  "descriptionSha256": "3968568d1ad6b4a99292d9a84c2d93040c8c8124f2a6f9a57bad3cce11522162",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "-矿骡-",
+      "url": "https://space.bilibili.com/253513239"
+    }
+  ]
+}

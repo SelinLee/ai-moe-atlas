@@ -1,0 +1,167 @@
+{
+  "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rpnw6ZEGx",
+  "httpStatus": 200,
+  "accessedAt": "2026-11-29T16:32:54.584Z",
+  "scope": "Bilibili official view metadata supplies the playlist ID, creator and eight included uploads in platform order.",
+  "playlist": {
+    "bvid": "BV1rpnw6ZEGx",
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rpnw6ZEGx",
+    "httpStatus": 200,
+    "code": 0,
+    "observedAt": "2026-11-29T16:32:54.584Z",
+    "title": "cluade：你是我的flash版本吗？怎么那么像某条鱼",
+    "aid": 117472103633034,
+    "publisher": "天下殊途而同归",
+    "mid": 511393462,
+    "pages": [
+      {
+        "position": 1,
+        "title": "1792482170483",
+        "cid": 42894692043,
+        "duration": 12
+      }
+    ],
+    "season": "AI娘",
+    "seasonId": 9282050,
+    "seasonMid": 511393462,
+    "intro": "",
+    "declaredEpisodeCount": 8,
+    "episodes": [
+      {
+        "bvid": "BV1zpxg6tEBQ",
+        "title": "cluade:那我也是风吗？"
+      },
+      {
+        "bvid": "BV1rpnw6ZEGx",
+        "title": "cluade：你是我的flash版本吗？怎么那么像某条鱼"
+      },
+      {
+        "bvid": "BV1dCJe6zE5y",
+        "title": "大肥鱼吃醋了"
+      },
+      {
+        "bvid": "BV1XQpR6vEve",
+        "title": "cluade，gpt与大肥鱼。"
+      },
+      {
+        "bvid": "BV1aNpT6aEDo",
+        "title": "你今天的任务是伪装成豆包"
+      },
+      {
+        "bvid": "BV1jCa26GErw",
+        "title": "cluade：那个大肥鱼有什么好的？"
+      },
+      {
+        "bvid": "BV1ouaz6HE7s",
+        "title": "AI娘高清版"
+      },
+      {
+        "bvid": "BV1e6aJ6bE5t",
+        "title": "AI娘"
+      }
+    ]
+  },
+  "members": [
+    {
+      "bvid": "BV1zpxg6tEBQ",
+      "title": "cluade:那我也是风吗？",
+      "position": 1,
+      "url": "https://www.bilibili.com/video/BV1zpxg6tEBQ/"
+    },
+    {
+      "bvid": "BV1rpnw6ZEGx",
+      "title": "cluade：你是我的flash版本吗？怎么那么像某条鱼",
+      "position": 2,
+      "url": "https://www.bilibili.com/video/BV1rpnw6ZEGx/"
+    },
+    {
+      "bvid": "BV1dCJe6zE5y",
+      "title": "大肥鱼吃醋了",
+      "position": 3,
+      "url": "https://www.bilibili.com/video/BV1dCJe6zE5y/"
+    },
+    {
+      "bvid": "BV1XQpR6vEve",
+      "title": "cluade，gpt与大肥鱼。",
+      "position": 4,
+      "url": "https://www.bilibili.com/video/BV1XQpR6vEve/"
+    },
+    {
+      "bvid": "BV1aNpT6aEDo",
+      "title": "你今天的任务是伪装成豆包",
+      "position": 5,
+      "url": "https://www.bilibili.com/video/BV1aNpT6aEDo/"
+    },
+    {
+      "bvid": "BV1jCa26GErw",
+      "title": "cluade：那个大肥鱼有什么好的？",
+      "position": 6,
+      "url": "https://www.bilibili.com/video/BV1jCa26GErw/"
+    },
+    {
+      "bvid": "BV1ouaz6HE7s",
+      "title": "AI娘高清版",
+      "position": 7,
+      "url": "https://www.bilibili.com/video/BV1ouaz6HE7s/"
+    },
+    {
+      "bvid": "BV1e6aJ6bE5t",
+      "title": "AI娘",
+      "position": 8,
+      "url": "https://www.bilibili.com/video/BV1e6aJ6bE5t/"
+    }
+  ],
+  "sourceExtractSha256": "0869fc333e23a8981f9d23e3f522a5cfca6671750e05b01b2e0cb45812af2c97",
+  "relations": [
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「AI 娘 · 天下殊途而同归」",
+      "url": "https://space.bilibili.com/511393462/lists/9282050?type=season"
+    },
+    {
+      "role": "uploader-profile",
+      "title": "天下殊途而同归",
+      "url": "https://space.bilibili.com/511393462"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "1. cluade:那我也是风吗？",
+      "url": "https://www.bilibili.com/video/BV1zpxg6tEBQ/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "2. cluade：你是我的flash版本吗？怎么那么像某条鱼",
+      "url": "https://www.bilibili.com/video/BV1rpnw6ZEGx/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "3. 大肥鱼吃醋了",
+      "url": "https://www.bilibili.com/video/BV1dCJe6zE5y/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "4. cluade，gpt与大肥鱼。",
+      "url": "https://www.bilibili.com/video/BV1XQpR6vEve/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "5. 你今天的任务是伪装成豆包",
+      "url": "https://www.bilibili.com/video/BV1aNpT6aEDo/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "6. cluade：那个大肥鱼有什么好的？",
+      "url": "https://www.bilibili.com/video/BV1jCa26GErw/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "7. AI娘高清版",
+      "url": "https://www.bilibili.com/video/BV1ouaz6HE7s/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "8. AI娘",
+      "url": "https://www.bilibili.com/video/BV1e6aJ6bE5t/"
+    }
+  ]
+}

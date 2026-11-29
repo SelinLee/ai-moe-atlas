@@ -1,0 +1,26 @@
+{
+  "url": "https://www.bilibili.com/video/BV1XB1LzhEdn/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XB1LzhEdn",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:34:25.514Z",
+  "scope": "Official Bilibili metadata verifies uploader, publication and likes. Linked credits follow the uploader description, platform song tags and published source records.",
+  "metadata": {
+    "bvid": "BV1XB1LzhEdn",
+    "title": "小肥鱼的大手，好温暖",
+    "owner": {
+      "name": "鱼女仆小满",
+      "mid": 3747574481685179
+    },
+    "pubdate": 1795943706,
+    "duration": 16
+  },
+  "descriptionSha256": "ec18b357d7fc3cf26ac94240dfe6782e3015341384c708328ea1111cd7e72e12",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "鱼女仆小满",
+      "url": "https://space.bilibili.com/3747574481685179"
+    }
+  ]
+}

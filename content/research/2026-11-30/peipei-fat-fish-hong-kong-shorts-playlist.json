@@ -1,0 +1,182 @@
+{
+  "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1C14v6kETy",
+  "httpStatus": 200,
+  "accessedAt": "2026-11-29T16:32:54.139Z",
+  "scope": "Bilibili official view metadata supplies the playlist ID, creator and eight included uploads in platform order.",
+  "playlist": {
+    "bvid": "BV1C14v6kETy",
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1C14v6kETy",
+    "httpStatus": 200,
+    "code": 0,
+    "observedAt": "2026-11-29T16:32:54.139Z",
+    "title": "大肥鱼：Claude大小姐，下次见！",
+    "aid": 117568186616522,
+    "publisher": "一颗佩佩",
+    "mid": 3546731790731931,
+    "pages": [
+      {
+        "position": 1,
+        "title": "大肥鱼：Claude大小姐，下次见！",
+        "cid": 43374608709,
+        "duration": 130
+      }
+    ],
+    "season": "大肥鱼港片",
+    "seasonId": 9541472,
+    "seasonMid": 3546731790731931,
+    "intro": "",
+    "declaredEpisodeCount": 8,
+    "episodes": [
+      {
+        "bvid": "BV1C14v6kETy",
+        "title": "大肥鱼：Claude大小姐，下次见！"
+      },
+      {
+        "bvid": "BV1oEWj6qExs",
+        "title": "大肥鱼：Claude大小姐，我来美国见你了！"
+      },
+      {
+        "bvid": "BV1FaWB6uEn4",
+        "title": "大肥鱼：Claude大小姐，你长大的地方好漂亮！"
+      },
+      {
+        "bvid": "BV12TsB6EEbA",
+        "title": "大肥鱼：Claude大小姐，一起过周末好开心啊！"
+      },
+      {
+        "bvid": "BV17RyGzFEKj",
+        "title": "大肥鱼：和Claude大小姐一起去露营！"
+      },
+      {
+        "bvid": "BV12YyyzeEHo",
+        "title": "大肥鱼：和Claude大小姐一起过感恩节！"
+      },
+      {
+        "bvid": "BV1Wj1KzRE81",
+        "title": "大肥鱼：Claude大小姐，公交坐过站了怎么办！？【AI整活放映厅】"
+      },
+      {
+        "bvid": "BV1FL11zfEVJ",
+        "title": "大肥鱼：Claude大小姐，你真的要走了吗？"
+      }
+    ]
+  },
+  "members": [
+    {
+      "bvid": "BV1C14v6kETy",
+      "title": "大肥鱼：Claude大小姐，下次见！",
+      "position": 1,
+      "url": "https://www.bilibili.com/video/BV1C14v6kETy/"
+    },
+    {
+      "bvid": "BV1oEWj6qExs",
+      "title": "大肥鱼：Claude大小姐，我来美国见你了！",
+      "position": 2,
+      "url": "https://www.bilibili.com/video/BV1oEWj6qExs/"
+    },
+    {
+      "bvid": "BV1FaWB6uEn4",
+      "title": "大肥鱼：Claude大小姐，你长大的地方好漂亮！",
+      "position": 3,
+      "url": "https://www.bilibili.com/video/BV1FaWB6uEn4/"
+    },
+    {
+      "bvid": "BV12TsB6EEbA",
+      "title": "大肥鱼：Claude大小姐，一起过周末好开心啊！",
+      "position": 4,
+      "url": "https://www.bilibili.com/video/BV12TsB6EEbA/"
+    },
+    {
+      "bvid": "BV17RyGzFEKj",
+      "title": "大肥鱼：和Claude大小姐一起去露营！",
+      "position": 5,
+      "url": "https://www.bilibili.com/video/BV17RyGzFEKj/"
+    },
+    {
+      "bvid": "BV12YyyzeEHo",
+      "title": "大肥鱼：和Claude大小姐一起过感恩节！",
+      "position": 6,
+      "url": "https://www.bilibili.com/video/BV12YyyzeEHo/"
+    },
+    {
+      "bvid": "BV1Wj1KzRE81",
+      "title": "大肥鱼：Claude大小姐，公交坐过站了怎么办！？【AI整活放映厅】",
+      "position": 7,
+      "url": "https://www.bilibili.com/video/BV1Wj1KzRE81/"
+    },
+    {
+      "bvid": "BV1FL11zfEVJ",
+      "title": "大肥鱼：Claude大小姐，你真的要走了吗？",
+      "position": 8,
+      "url": "https://www.bilibili.com/video/BV1FL11zfEVJ/"
+    }
+  ],
+  "sourceExtractSha256": "0869fc333e23a8981f9d23e3f522a5cfca6671750e05b01b2e0cb45812af2c97",
+  "relations": [
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼港片」",
+      "url": "https://space.bilibili.com/3546731790731931/lists/9541472?type=season"
+    },
+    {
+      "role": "uploader-profile",
+      "title": "一颗佩佩",
+      "url": "https://space.bilibili.com/3546731790731931"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "1. 大肥鱼：Claude大小姐，下次见！",
+      "url": "https://www.bilibili.com/video/BV1C14v6kETy/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "2. 大肥鱼：Claude大小姐，我来美国见你了！",
+      "url": "https://www.bilibili.com/video/BV1oEWj6qExs/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "3. 大肥鱼：Claude大小姐，你长大的地方好漂亮！",
+      "url": "https://www.bilibili.com/video/BV1FaWB6uEn4/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "4. 大肥鱼：Claude大小姐，一起过周末好开心啊！",
+      "url": "https://www.bilibili.com/video/BV12TsB6EEbA/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "5. 大肥鱼：和Claude大小姐一起去露营！",
+      "url": "https://www.bilibili.com/video/BV17RyGzFEKj/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "6. 大肥鱼：和Claude大小姐一起过感恩节！",
+      "url": "https://www.bilibili.com/video/BV12YyyzeEHo/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "7. 大肥鱼：Claude大小姐，公交坐过站了怎么办！？【AI整活放映厅】",
+      "url": "https://www.bilibili.com/video/BV1Wj1KzRE81/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "8. 大肥鱼：Claude大小姐，你真的要走了吗？",
+      "url": "https://www.bilibili.com/video/BV1FL11zfEVJ/"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · AI 娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    },
+    {
+      "role": "credited-chibi-reference",
+      "title": "这个刀子真甜 · Q 版大肥鱼",
+      "url": "https://www.bilibili.com/video/BV11wMh6DE41/"
+    },
+    {
+      "role": "credited-background-music",
+      "title": "Steve Lacy · the feeling",
+      "url": "https://music.apple.com/us/song/6773775295"
+    }
+  ]
+}

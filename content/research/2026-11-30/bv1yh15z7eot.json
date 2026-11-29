@@ -1,0 +1,52 @@
+{
+  "url": "https://www.bilibili.com/video/BV1yh15z7Eot/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yh15z7Eot",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:34:16.120Z",
+  "scope": "Official Bilibili metadata verifies uploader, publication and likes. Linked credits follow the uploader description, platform song tags and published source records.",
+  "metadata": {
+    "bvid": "BV1yh15z7Eot",
+    "title": "大肥鱼开源她的机箱啦！本地部署大肥鱼机箱细节展示！",
+    "owner": {
+      "name": "星澈羽_Official",
+      "mid": 3546789177198739
+    },
+    "pubdate": 1795922856,
+    "duration": 144
+  },
+  "descriptionSha256": "666f2fee7c664c680d1275dce30799b763a4fba8e8ca4fb21ab48f9a58348f58",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "星澈羽_Official",
+      "url": "https://space.bilibili.com/3546789177198739"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · AI 娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    },
+    {
+      "role": "same-uploader-build-video",
+      "title": "星澈羽_Official · 本地部署大肥鱼演示",
+      "url": "https://www.bilibili.com/video/BV1ZU4J6sEzT/"
+    }
+  ],
+  "tags": {
+    "url": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1yh15z7Eot",
+    "observedAt": "2026-11-29T16:37:52.583Z",
+    "names": [
+      "UP动画剧场",
+      "可爱",
+      "搞笑",
+      "本地部署",
+      "updream",
+      "updream大肥鱼挑战",
+      "二创",
+      "鲸鱼娘",
+      "大肥鱼",
+      "AI娘"
+    ]
+  }
+}

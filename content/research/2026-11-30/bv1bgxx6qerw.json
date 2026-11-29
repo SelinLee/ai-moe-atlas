@@ -1,0 +1,26 @@
+{
+  "url": "https://www.bilibili.com/video/BV1bgxx6QErw/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bgxx6QErw",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:34:33.291Z",
+  "scope": "Official Bilibili metadata verifies uploader, publication and likes. Linked credits follow the uploader description, platform song tags and published source records.",
+  "metadata": {
+    "bvid": "BV1bgxx6QErw",
+    "title": "【大肥鱼小动画】我的deepseek似乎不想当大肥鱼",
+    "owner": {
+      "name": "牢蛋和零零鲸的共研社",
+      "mid": 295262755
+    },
+    "pubdate": 1793511260,
+    "duration": 140
+  },
+  "descriptionSha256": "62d735c883a3d5686b4b2d0186abc7eaa7e11ad1b7674b96625d6df4f3154a6d",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "牢蛋和零零鲸的共研社",
+      "url": "https://space.bilibili.com/295262755"
+    }
+  ]
+}

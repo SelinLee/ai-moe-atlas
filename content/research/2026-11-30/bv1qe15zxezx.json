@@ -1,0 +1,26 @@
+{
+  "url": "https://www.bilibili.com/video/BV1QE15zxEZX/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1QE15zxEZX",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:34:27.072Z",
+  "scope": "Official Bilibili metadata verifies uploader, publication and likes. Linked credits follow the uploader description, platform song tags and published source records.",
+  "metadata": {
+    "bvid": "BV1QE15zxEZX",
+    "title": "野生大肥鱼第一次吃上热饭，从此不再是野生了！？",
+    "owner": {
+      "name": "鱼女仆小满",
+      "mid": 3747574481685179
+    },
+    "pubdate": 1795920267,
+    "duration": 61
+  },
+  "descriptionSha256": "abb25e6d777d4485b2028d21d21555efdf0c59194b3d6340c4b1094338a61469",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "鱼女仆小满",
+      "url": "https://space.bilibili.com/3747574481685179"
+    }
+  ]
+}

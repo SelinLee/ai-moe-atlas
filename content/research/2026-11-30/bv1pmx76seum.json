@@ -1,0 +1,26 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Pmx76sEum/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Pmx76sEum",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:34:25.476Z",
+  "scope": "Official Bilibili metadata verifies uploader, publication and likes. Linked credits follow the uploader description, platform song tags and published source records.",
+  "metadata": {
+    "bvid": "BV1Pmx76sEum",
+    "title": "自动闯祸鲸鱼娘",
+    "owner": {
+      "name": "让我康康洋",
+      "mid": 1628098195
+    },
+    "pubdate": 1793221200,
+    "duration": 110
+  },
+  "descriptionSha256": "8e4cf21130d9aac88e7f5de9362327e380ab5a4d299456d47cce2990f94e94bc",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "让我康康洋",
+      "url": "https://space.bilibili.com/1628098195"
+    }
+  ]
+}

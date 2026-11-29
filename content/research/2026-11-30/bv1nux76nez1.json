@@ -1,0 +1,42 @@
+{
+  "url": "https://www.bilibili.com/video/BV1nux76nEZ1/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1nux76nEZ1",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:34:23.923Z",
+  "scope": "Official Bilibili metadata verifies uploader, publication and likes. Linked credits follow the uploader description, platform song tags and published source records.",
+  "metadata": {
+    "bvid": "BV1nux76nEZ1",
+    "title": "关于疯狂星期四，而大肥鱼被迫去打工这件事—动画MV［炸鸡快走开，我要白米饭！］",
+    "owner": {
+      "name": "偷一口米饭",
+      "mid": 253323116
+    },
+    "pubdate": 1793228400,
+    "duration": 129
+  },
+  "descriptionSha256": "7fddc95a46ff1aeeea18b063a6c967851ef7082f4d73ff74e1780a40ae85d12d",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "偷一口米饭",
+      "url": "https://space.bilibili.com/253323116"
+    }
+  ],
+  "tags": {
+    "url": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1nux76nEZ1",
+    "observedAt": "2026-11-29T16:37:49.674Z",
+    "names": [
+      "UP动画剧场",
+      "二次元",
+      "updream",
+      "deepseek鲸鱼娘",
+      "哦鲸鲸",
+      "updream大肥鱼挑战",
+      "updream蓝色大肥鱼挑战",
+      "鲸鱼娘",
+      "大肥鱼",
+      "KFC疯狂星期四"
+    ]
+  }
+}

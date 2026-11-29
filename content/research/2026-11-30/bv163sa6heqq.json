@@ -1,0 +1,26 @@
+{
+  "url": "https://www.bilibili.com/video/BV163sa6HEqQ/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV163sa6HEqQ",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:34:19.251Z",
+  "scope": "Official Bilibili metadata verifies uploader, publication and likes. Linked credits follow the uploader description, platform song tags and published source records.",
+  "metadata": {
+    "bvid": "BV163sa6HEqQ",
+    "title": "发现一只雪地肥鱼",
+    "owner": {
+      "name": "我真的会喜欢你",
+      "mid": 1125005479
+    },
+    "pubdate": 1795112067,
+    "duration": 12
+  },
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "我真的会喜欢你",
+      "url": "https://space.bilibili.com/1125005479"
+    }
+  ]
+}

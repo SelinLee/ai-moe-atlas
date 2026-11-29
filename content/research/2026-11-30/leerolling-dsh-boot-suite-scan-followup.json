@@ -1,0 +1,53 @@
+{
+  "url": "https://github.com/LeeRolling/dsh-boot-suite/blob/429afec812cedb6ae087e451627d1272e9a99acf/README.md",
+  "httpStatus": 200,
+  "accessedAt": "2026-11-29T16:34:05.037Z",
+  "scope": "Five binaries were verified against pinned Git blob IDs and SHA-256. FFprobe identified dimensions, codecs, timing and audio. The upstream 720p and suite 1440p frames were compared at matched dimensions. The template NOTICE hash identifies the 720p file.",
+  "originalProjectEvidence": {
+    "path": "content/research/2026-11-30/leerolling-dsh-boot-suite.json",
+    "sha256": "1bed22dbdd87c59beb63c1d6bede03249c24397b2d51909f19f47be80da83ae4",
+    "kind": "browser-metadata-extract"
+  },
+  "scanEvidence": {
+    "path": "content/research/2026-11-30/dsh-whale-scan-pinned-versions.json",
+    "sha256": "d80aa2d0e029668eb0da0f624768ac3c5414a0ca3284e6f0393915b39ba94384",
+    "kind": "browser-metadata-extract"
+  },
+  "relations": [
+    {
+      "role": "project-code-license",
+      "title": "MIT · LICENSE",
+      "url": "https://github.com/LeeRolling/dsh-boot-suite/blob/429afec812cedb6ae087e451627d1272e9a99acf/LICENSE"
+    },
+    {
+      "role": "legacy-plugin-documentation",
+      "title": "dsh-chat-wallpaper · README",
+      "url": "https://github.com/LeeRolling/dsh-chat-wallpaper/blob/17b4dc32094e1ae1527e935a68d9d528f07c2224/README.md"
+    },
+    {
+      "role": "legacy-plugin-demo",
+      "title": "黑色大肥鱼启动 · Bilibili",
+      "url": "https://www.bilibili.com/video/BV1wspE6EE8b/"
+    },
+    {
+      "role": "credited-startup-author",
+      "title": "沈宏宏 · dsh-startup-screen",
+      "url": "https://github.com/6shenhonghong9/dsh-startup-screen"
+    },
+    {
+      "role": "credited-bundled-media",
+      "title": "NativeDog1 · dsh-boot-animation",
+      "url": "https://github.com/NativeDog1/dsh-boot-animation"
+    },
+    {
+      "role": "scan-template-notice",
+      "title": "鲸鱼娘扫描 · 固定版 NOTICE",
+      "url": "https://github.com/LeeRolling/dsh-boot-suite/blob/429afec812cedb6ae087e451627d1272e9a99acf/templates/whale-girl-scan/NOTICE.md"
+    },
+    {
+      "role": "scan-upscale-source",
+      "title": "1catmint1 · Pinned 8K upscale",
+      "url": "https://github.com/1catmint1/dsh-boot-animation-8k/blob/46d952f647dea0d78aac9057664c882ed97c54ef/README.md"
+    }
+  ]
+}

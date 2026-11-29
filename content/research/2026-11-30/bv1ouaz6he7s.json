@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1ouaz6HE7s/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ouaz6HE7s",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:34:14.558Z",
+  "scope": "Official Bilibili metadata verifies uploader, publication and likes. Linked credits follow the uploader description, platform song tags and published source records.",
+  "metadata": {
+    "bvid": "BV1ouaz6HE7s",
+    "title": "AI娘高清版",
+    "owner": {
+      "name": "天下殊途而同归",
+      "mid": 511393462
+    },
+    "pubdate": 1790840961,
+    "duration": 57
+  },
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "天下殊途而同归",
+      "url": "https://space.bilibili.com/511393462"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「AI 娘 · 天下殊途而同归」",
+      "url": "https://space.bilibili.com/511393462/lists/9282050?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9282050,
+    "title": "AI娘",
+    "position": 7,
+    "listedTitle": "AI娘高清版",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rpnw6ZEGx"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "url": "https://www.bilibili.com/video/BV17RyGzFEKj/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV17RyGzFEKj",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:34:09.836Z",
+  "scope": "Official Bilibili metadata verifies uploader, publication and likes. Linked credits follow the uploader description, platform song tags and published source records.",
+  "metadata": {
+    "bvid": "BV17RyGzFEKj",
+    "title": "大肥鱼：和Claude大小姐一起去露营！",
+    "owner": {
+      "name": "一颗佩佩",
+      "mid": 3546731790731931
+    },
+    "pubdate": 1795335630,
+    "duration": 201
+  },
+  "descriptionSha256": "75401cfa19082e32bf1f8ded18f42f900c14ed7131619945bf9d836fdc732dc2",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "一颗佩佩",
+      "url": "https://space.bilibili.com/3546731790731931"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · AI 娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    },
+    {
+      "role": "credited-chibi-reference",
+      "title": "这个刀子真甜 · Q 版大肥鱼",
+      "url": "https://www.bilibili.com/video/BV11wMh6DE41/"
+    },
+    {
+      "role": "credited-soundtrack",
+      "title": "Steve Lacy · the feeling",
+      "url": "https://music.apple.com/us/song/6773775295"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼港片」",
+      "url": "https://space.bilibili.com/3546731790731931/lists/9541472?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9541472,
+    "title": "大肥鱼港片",
+    "position": 5,
+    "listedTitle": "大肥鱼：和Claude大小姐一起去露营！",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1C14v6kETy"
+  },
+  "tags": {
+    "url": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV17RyGzFEKj",
+    "observedAt": "2026-11-29T16:37:51.130Z",
+    "names": [
+      "发现《the feeling》",
+      "AI影视二创官",
+      "王家卫",
+      "动画",
+      "氛围感",
+      "claude",
+      "AI影视",
+      "updream",
+      "露营",
+      "大肥鱼",
+      "DeepSeek"
+    ]
+  },
+  "soundtrackRelease": {
+    "url": "https://music.apple.com/us/song/6773775295",
+    "finalUrl": "https://music.apple.com/us/song/the-feeling/6773775295",
+    "httpStatus": 200,
+    "title": "‎the feeling - Song with Lyrics by Steve Lacy - Apple Music",
+    "observedAt": "2026-11-29T16:39:03.803Z",
+    "containsIdentity": true,
+    "htmlSha256": "fd07190fe39b821475194f4e7bcc391507d10c2389d8112a9c18d746f3208e93",
+    "renderedTextSha256": "4422d710c14c7c40182f622537655aede00a13c190a39a4c4f58976c506f7abd",
+    "relevantLinks": []
+  }
+}
