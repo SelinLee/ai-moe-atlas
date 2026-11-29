@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1uQpT6cEKU/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1uQpT6cEKU",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:45:14.713Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1uQpT6cEKU",
+    "title": "第49集l用户问晚上吃什么？大肥鱼消耗了半天token得出结论：吃饭",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1791331276,
+    "duration": 35
+  },
+  "descriptionSha256": "ef9886f6608c620e43f95c6235c2e02bc8e13a065b8462282b049e71f9d21962",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 28,
+    "listedTitle": "第49集l用户问晚上吃什么？大肥鱼消耗了半天token得出结论：吃饭",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

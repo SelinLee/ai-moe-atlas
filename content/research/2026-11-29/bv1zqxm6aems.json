@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1ZQxm6AEMS/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ZQxm6AEMS",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:47:17.256Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1ZQxm6AEMS",
+    "title": "众人拉起水底巨物，上钩是一只在线求收养的大肥鱼",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1793752633,
+    "duration": 61
+  },
+  "descriptionSha256": "bdfb743609f2dcfbb143b44c5a6c9e880195710ecc9606745644f84f2d0303ca",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 164,
+    "listedTitle": "众人拉起水底巨物，上钩是一只在线求收养的大肥鱼",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

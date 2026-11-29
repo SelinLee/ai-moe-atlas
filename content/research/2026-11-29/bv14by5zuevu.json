@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV14By5zUEVU/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV14By5zUEVU",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:37:38.483Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV14By5zUEVU",
+    "title": "晚安小鱼以及早安小鱼",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1795350844,
+    "duration": 31
+  },
+  "descriptionSha256": "dc7f62b595e3fe77ce578921041e8443087f864b7bc8b4a0a6fe676456a0afd3",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 225,
+    "listedTitle": "晚安小鱼以及早安小鱼",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

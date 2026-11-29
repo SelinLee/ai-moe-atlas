@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV15Gpf6UEwZ/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV15Gpf6UEwZ",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:45:40.019Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV15Gpf6UEwZ",
+    "title": "第75集|沉浸式AI选人，请挑选你将要带回家的AI角色",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1791851670,
+    "duration": 35
+  },
+  "descriptionSha256": "a11b2fc52b405443429effab6428ee8f712ca2fe8671e5e148f78da3db613f75",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 54,
+    "listedTitle": "第75集|沉浸式AI选人，请挑选你将要带回家的AI角色",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

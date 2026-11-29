@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1jnnX6wEk2/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jnnX6wEk2",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:46:38.654Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1jnnX6wEk2",
+    "title": "星星哪有你好看,我想看的一直是你,星空露台的心动告白",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1792973985,
+    "duration": 16
+  },
+  "descriptionSha256": "be6ee1eb2799c04cd250a53bc7c301be04e8f7689c9a8e7366aa20d511f3dff1",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 121,
+    "listedTitle": "星星哪有你好看,我想看的一直是你,星空露台的心动告白",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

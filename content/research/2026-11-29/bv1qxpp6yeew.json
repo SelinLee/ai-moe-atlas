@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1QXpp6yEew/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1QXpp6yEew",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:45:26.219Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1QXpp6yEew",
+    "title": "第60集l世界可以重启，白饭不能停",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1791508491,
+    "duration": 35
+  },
+  "descriptionSha256": "65bcab7b1d72fd0db1c262e73c1472826186cd65d9ae6aa52208c6d004cdeb20",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 39,
+    "listedTitle": "第60集l世界可以重启，白饭不能停",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

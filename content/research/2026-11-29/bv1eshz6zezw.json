@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1eSHz6ZEzw/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1eSHz6ZEzw",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:45:05.242Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1eSHz6ZEzw",
+    "title": "第36集l把活转包给 GPT，大肥鱼躺着梦里干饭",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1791076457,
+    "duration": 36
+  },
+  "descriptionSha256": "d179be8d8798536a024919e4a5d6fd98e0ecfb7cd980e82d6ea15fc586748a31",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 15,
+    "listedTitle": "第36集l把活转包给 GPT，大肥鱼躺着梦里干饭",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

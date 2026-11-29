@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV149a96mEbG/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV149a96mEbG",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:44:55.759Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV149a96mEbG",
+    "title": "第19集l让大肥鱼模拟 AI 对话，上演大型翻车现场",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1790727160,
+    "duration": 31
+  },
+  "descriptionSha256": "f8eafdb194af205c26196eed3ed9f1435c37e6cef4a3031ace9795201bfafa99",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 4,
+    "listedTitle": "第19集l让大肥鱼模拟 AI 对话，上演大型翻车现场",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

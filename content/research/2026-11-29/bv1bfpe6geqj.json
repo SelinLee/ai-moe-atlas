@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1bfpe6gEQj/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bfpe6gEQj",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:45:27.975Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1bfpe6gEQj",
+    "title": "第62集l体重拆分大法！只要分开称，就不算胖",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1791592928,
+    "duration": 35
+  },
+  "descriptionSha256": "7421647b62f35d232a9b0dd50386d00a1e8ba5d38c018277ed76fbaa5c56b9b0",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 41,
+    "listedTitle": "第62集l体重拆分大法！只要分开称，就不算胖",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

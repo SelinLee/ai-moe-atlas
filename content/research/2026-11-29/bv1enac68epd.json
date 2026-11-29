@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1enaC68EPD/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1enaC68EPD",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:44:59.447Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1enaC68EPD",
+    "title": "第29集l大肥鱼假装不会读图，结果当场被抓包",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1790901482,
+    "duration": 31
+  },
+  "descriptionSha256": "c76cd4660ee294fc76eebec52e2b777527d9824ba0965f8582158dd6793939c6",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 8,
+    "listedTitle": "第29集l大肥鱼假装不会读图，结果当场被抓包",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

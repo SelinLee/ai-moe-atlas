@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1sSsV6CEEE/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1sSsV6CEEE",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:37:56.688Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1sSsV6CEEE",
+    "title": "小鲸鱼，那就好好告个别吧【AI MV大赛】",
+    "owner": {
+      "name": "掌控时光之龙",
+      "mid": 320911654
+    },
+    "pubdate": 1794660221,
+    "duration": 330
+  },
+  "descriptionSha256": "3a84e6345eedaf6da88e6cf3212d6874d7015c1d3318e08416c1ff2d86b9d225",
+  "playlist": {
+    "id": 9573596,
+    "title": "小鱼女仆",
+    "orderedPosition": 2,
+    "listedTitle": "大肥鱼，那就好好告个别吧",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1KfWV6CEeW"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "掌控时光之龙",
+      "url": "https://space.bilibili.com/320911654"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「小鱼女仆」",
+      "url": "https://space.bilibili.com/320911654/lists/9573596?type=season"
+    }
+  ]
+}

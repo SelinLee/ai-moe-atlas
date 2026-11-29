@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV11DyrzsE7U/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV11DyrzsE7U",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:37:44.311Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV11DyrzsE7U",
+    "title": "广东肠粉的饮料到底是什么？",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1795612713,
+    "duration": 31
+  },
+  "descriptionSha256": "6fb4a6e3d27775890df14bb4da33443bb8e1d97aec1518efd5937c26c5f32ae6",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 234,
+    "listedTitle": "广东肠粉的饮料到底是什么？",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

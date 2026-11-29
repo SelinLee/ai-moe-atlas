@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1FLyDz3EXj/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1FLyDz3EXj",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:37:38.325Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1FLyDz3EXj",
+    "title": "女儿一路长大，大肥鱼妈妈却一直十八岁",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1795435427,
+    "duration": 31
+  },
+  "descriptionSha256": "8137fedf9a1ecdcd6be3a110fc548abc64373251c6a19b99b20c21607ddb512c",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 226,
+    "listedTitle": "女儿一路长大，大肥鱼妈妈却一直十八岁",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1wnWo6bEjz/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wnWo6bEjz",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:40:23.351Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1wnWo6bEjz",
+    "title": "大家一起来玩球把",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1794500782,
+    "duration": 31
+  },
+  "descriptionSha256": "947525112bc6f883758300bb0c551463b2b98576f64a9cda1cafb2eb3a251c5f",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 195,
+    "listedTitle": "大家一起来玩球把",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1bzxh6MEzr/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bzxh6MEzr",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:47:11.692Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1bzxh6MEzr",
+    "title": "大肥鱼和GPT的变身秀翻车，被claude暴击",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1793582108,
+    "duration": 16
+  },
+  "descriptionSha256": "63c231aa2e207e582f41e0dc92700eacdce42de3ff06a9f01754f6f47f6cf287",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 159,
+    "listedTitle": "大肥鱼和GPT的变身秀翻车，被claude暴击",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

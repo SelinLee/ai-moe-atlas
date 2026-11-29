@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV17RH16UEAP/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV17RH16UEAP",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:45:18.552Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV17RH16UEAP",
+    "title": "第53集l大肥鱼来科普啦，教你快速判断识别AI灰度测试",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1791409715,
+    "duration": 36
+  },
+  "descriptionSha256": "2328fa40820b9a0e1dff9c190964373ec49cf7a1a0b8cdd97fce4449ba850977",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 32,
+    "listedTitle": "第53集l大肥鱼来科普啦，教你快速判断识别AI灰度测试",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

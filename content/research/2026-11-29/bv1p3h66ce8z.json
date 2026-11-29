@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1P3H66CE8Z/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1P3H66CE8Z",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:45:03.324Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1P3H66CE8Z",
+    "title": "第34集l大肥鱼之歌，Let Me Go",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1791073906,
+    "duration": 36
+  },
+  "descriptionSha256": "2bef9312728753ca22650091e565d1d7e4cffe36a65169cd09777e1a66aa5a42",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 13,
+    "listedTitle": "第34集l大肥鱼之歌，Let Me Go",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

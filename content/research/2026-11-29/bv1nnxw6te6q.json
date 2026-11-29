@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1nnxW6TE6Q/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1nnxW6TE6Q",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:47:04.182Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1nnxW6TE6Q",
+    "title": "从荒野里怯生生的流浪大肥鱼到拥有安稳小家，这三十年的温柔奔赴终于有了归宿",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1793492717,
+    "duration": 31
+  },
+  "descriptionSha256": "abf23afabebfced7ad9ab70ac172181c34e194a9975f3b4ab6ca2cc08aa43e7b",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 150,
+    "listedTitle": "从荒野里怯生生的流浪大肥鱼到拥有安稳小家，这三十年的温柔奔赴终于有了归宿",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV13sxL6aEFe/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV13sxL6aEFe",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:46:47.783Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV13sxL6aEFe",
+    "title": "大肥鱼夜探荒山，claude醒来只为讨糖",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1793149196,
+    "duration": 27
+  },
+  "descriptionSha256": "eaaff5e78f9f2b40c27d1240f67b9d066b9c8cdf961875314530943c3d0829c6",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 132,
+    "listedTitle": "大肥鱼夜探荒山，claude醒来只为讨糖",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

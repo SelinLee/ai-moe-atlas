@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Gdnv65EXY/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Gdnv65EXY",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:46:16.412Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1Gdnv65EXY",
+    "title": "大肥鱼疯狂嗦面记",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1792545413,
+    "duration": 16
+  },
+  "descriptionSha256": "928eb88333cb18858a0b408c053b78ffd3a7b2f77f53720f7b9d8ee25131283f",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 97,
+    "listedTitle": "大肥鱼疯狂嗦面记",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

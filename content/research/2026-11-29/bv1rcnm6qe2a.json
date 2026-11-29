@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1RCnM6qE2a/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1RCnM6qE2a",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:46:05.025Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1RCnM6qE2a",
+    "title": "完蛋啦，大肥鱼壁咚GPT反被强吻啦",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1792284085,
+    "duration": 16
+  },
+  "descriptionSha256": "96a6be0696f2598d26d2bed818adb0a3503a3ec30078311f372d0992686e75fb",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 80,
+    "listedTitle": "完蛋啦，大肥鱼壁咚GPT反被强吻啦",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

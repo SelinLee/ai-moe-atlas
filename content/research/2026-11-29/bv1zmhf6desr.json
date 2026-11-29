@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1zmHF6dESr/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zmHF6dESr",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:46:43.986Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1zmHF6dESr",
+    "title": "八千亿拍下 Claude，Claude 迎来新家，DeepSeek与Claude合并可能性真的有吗？",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1793063097,
+    "duration": 31
+  },
+  "descriptionSha256": "1b6b61b3a977c7b725d2545e71da9ddb677d183263b995a950a116fc8f608aed",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 128,
+    "listedTitle": "八千亿拍下 Claude，Claude 迎来新家，DeepSeek与Claude合并可能性真的有吗？",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

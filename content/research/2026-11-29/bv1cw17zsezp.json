@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1cW17zSEzP/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1cW17zSEzP",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:37:48.137Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1cW17zSEzP",
+    "title": "好的，下次还敢",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1795696820,
+    "duration": 31
+  },
+  "descriptionSha256": "7b1e189c7da911ceb5b86d9f58d38db0b905ac585c53100949fad3dd01071410",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 237,
+    "listedTitle": "好的，下次还敢",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

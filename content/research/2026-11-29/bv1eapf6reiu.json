@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1EApf6REiU/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1EApf6REiU",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:45:38.118Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1EApf6REiU",
+    "title": "第73集|战斗系大肥鱼:一剑开天门，对战大肥龙",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1791850098,
+    "duration": 35
+  },
+  "descriptionSha256": "4e0427b7c4e00636bdae8a2e2fe4d99a15ea987350273a209fa87f4b2bc4a6ad",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 52,
+    "listedTitle": "第73集|战斗系大肥鱼:一剑开天门，对战大肥龙",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

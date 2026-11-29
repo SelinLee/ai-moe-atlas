@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1vu466kEa8/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vu466kEa8",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:47:26.560Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1vu466kEa8",
+    "title": "假装服务器繁忙的吃白饭的大肥鱼",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1793969895,
+    "duration": 16
+  },
+  "descriptionSha256": "55a4b494bcca63624f15b4e65ffd5b91500d523f29caa49b3a075b55a4917a20",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 174,
+    "listedTitle": "假装服务器繁忙的吃白饭的大肥鱼",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

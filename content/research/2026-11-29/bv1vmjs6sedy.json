@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1vMJS6SEdY/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vMJS6SEdY",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:45:59.172Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1vMJS6SEdY",
+    "title": "Claude 要和我分手，以为是悲伤分手戏，结局反转没想到",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1792113361,
+    "duration": 31
+  },
+  "descriptionSha256": "fd9c3e99f3dc30d18c1a8fdb62eca48b2045bfa24276016fd7d7cd7055322cac",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 73,
+    "listedTitle": "Claude 要和我分手，以为是悲伤分手戏，结局反转没想到",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Mc11zuEcp/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Mc11zuEcp",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:37:52.034Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1Mc11zuEcp",
+    "title": "神转折，打死也想不到",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1795955655,
+    "duration": 45
+  },
+  "descriptionSha256": "675fadcf9f787323ae6baf432c1508b31bd17afc6c2fbcbd3dfe2a1a85ab5c1f",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 246,
+    "listedTitle": "神转折，打死也想不到",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

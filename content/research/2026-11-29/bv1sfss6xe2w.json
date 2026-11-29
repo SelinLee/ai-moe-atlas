@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1SFsS6XE2w/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SFsS6XE2w",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:40:40.548Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1SFsS6XE2w",
+    "title": "父女日常3",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1795010252,
+    "duration": 61
+  },
+  "descriptionSha256": "a9815efccaa50f8da8488f4971ec7b434fb1b30158f6c2016828b6661dcfaddf",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 213,
+    "listedTitle": "父女日常第三天",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

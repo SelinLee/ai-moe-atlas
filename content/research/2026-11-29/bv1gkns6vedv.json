@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1gkns6VEdv/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1gkns6VEdv",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:46:23.759Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1gkns6VEdv",
+    "title": "Claude与大肥鱼暖阳下相拥小憩，接住对方小小的不安",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1792713257,
+    "duration": 31
+  },
+  "descriptionSha256": "bf6c0ab6ffea44e89bda1865b6ea1df546884958f4d9072334a9976a9908b6cb",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 104,
+    "listedTitle": "Claude与大肥鱼暖阳下相拥小憩，接住对方小小的不安",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

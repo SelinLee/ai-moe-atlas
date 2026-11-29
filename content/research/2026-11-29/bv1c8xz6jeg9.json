@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1c8xz6jEg9/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1c8xz6jEg9",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:47:00.689Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1c8xz6jEg9",
+    "title": "大肥鱼励志减肥的一天，是不是你的减肥日常？立志减脂、抵抗诱惑，最后妥协",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1793405389,
+    "duration": 28
+  },
+  "descriptionSha256": "0ef90349274a6547205e11bc6c349f0e129862af429d243258bf0cacd3ee50bd",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 146,
+    "listedTitle": "大肥鱼励志减肥的一天，是不是你的减肥日常？立志减脂、抵抗诱惑，最后妥协",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

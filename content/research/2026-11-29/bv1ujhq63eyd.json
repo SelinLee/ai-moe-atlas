@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1UjhQ63EYd/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1UjhQ63EYd",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:44:53.794Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1UjhQ63EYd",
+    "title": "第8集l地下城遇到雌小鬼商人，99% off 1%？",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1790384095,
+    "duration": 31
+  },
+  "descriptionSha256": "b354b975df8a2231e8e10e6cfe6bc7295345a476a9fb312f2f30886106c71559",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 1,
+    "listedTitle": "第8集l地下城遇到雌小鬼商人，99% off 1%？",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

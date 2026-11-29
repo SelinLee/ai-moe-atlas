@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Z8pD6PEXb/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Z8pD6PEXb",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:45:33.688Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1Z8pD6PEXb",
+    "title": "第69集l猜猜我在想什么？妹妹一句告白直接暴击",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1791766096,
+    "duration": 31
+  },
+  "descriptionSha256": "7d81e3e318f63e406660197c940da2887a46cfafbb116854836e1f9da050a110",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 48,
+    "listedTitle": "第69集l猜猜我在想什么？妹妹一句告白直接暴击",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

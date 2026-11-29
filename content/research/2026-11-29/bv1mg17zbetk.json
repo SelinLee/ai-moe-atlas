@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Mg17zbETk/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Mg17zbETk",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:37:46.206Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1Mg17zbETk",
+    "title": "玩真心话大冒险为什么会亲亲？",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1795697468,
+    "duration": 88
+  },
+  "descriptionSha256": "e5e3808e32f2453724301877f819453f4fd8e9ddf99d8ac90a3682547ecc7ed4",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 235,
+    "listedTitle": "玩真心话大冒险为什么会亲亲？",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

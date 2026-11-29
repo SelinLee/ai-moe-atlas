@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Fqpp6dE7W/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Fqpp6dE7W",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:45:24.311Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1Fqpp6dE7W",
+    "title": "第58集l当亲眼看见喜欢的人，站在别人身旁",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1791505866,
+    "duration": 35
+  },
+  "descriptionSha256": "00b3c4490a69f739b468167af6ea6d9d68ba9930f0d54577ce434d9f9be11eb1",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 37,
+    "listedTitle": "第58集l当亲眼看见喜欢的人，站在别人身旁",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

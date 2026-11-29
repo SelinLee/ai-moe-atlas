@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1a7pf6LEnX/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1a7pf6LEnX",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:45:39.849Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1a7pf6LEnX",
+    "title": "第74集|战斗系大肥鱼：徒手拔树当金箍棒用，对战大肥龙",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1791850967,
+    "duration": 35
+  },
+  "descriptionSha256": "710b7a390748523464c6f2eba34131db84f334224c331531a9c04ae530c0054c",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 53,
+    "listedTitle": "第74集|战斗系大肥鱼：徒手拔树当金箍棒用，对战大肥龙",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

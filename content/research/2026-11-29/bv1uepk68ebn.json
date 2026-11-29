@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1uepk68EbN/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1uepk68EbN",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:45:43.943Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1uepk68EbN",
+    "title": "大肥鱼在游戏中的表现",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1791938576,
+    "duration": 16
+  },
+  "descriptionSha256": "ff8efc3fd80c431d9ec6359f2501f74c95491c90870c89ec89237e5cc64a11fb",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 58,
+    "listedTitle": "大肥鱼在游戏中的表现",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

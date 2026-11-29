@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1M8HF6uErq/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1M8HF6uErq",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:46:43.893Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1M8HF6uErq",
+    "title": "同一场资本面前，却两份截然不同的答卷，资本的天平：Claude与DeepSeek",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1793062056,
+    "duration": 29
+  },
+  "descriptionSha256": "4599aa569793ea144af08a12d06005610669bbd632ae93b2de2a78b919cc2e11",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 127,
+    "listedTitle": "同一场资本面前，却两份截然不同的答卷，资本的天平：Claude与DeepSeek",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

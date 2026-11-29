@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV14nHU6zEPm/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV14nHU6zEPm",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:45:20.310Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV14nHU6zEPm",
+    "title": "第55集l大模型测评现场翻车,大肥鱼给自己放水了",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1791418337,
+    "duration": 32
+  },
+  "descriptionSha256": "167203d4879ee8a46e9111bd25bafc7f366e5f503bc7c7f37fdc01e2d0408e5a",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 34,
+    "listedTitle": "第55集l大模型测评现场翻车,大肥鱼给自己放水了",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

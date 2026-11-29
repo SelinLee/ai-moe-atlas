@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1dCpp6DErR/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1dCpp6DErR",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:45:22.410Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1dCpp6DErR",
+    "title": "第57集l大肥鱼：剧情看完了，修 bug 的事放明天",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1791504727,
+    "duration": 36
+  },
+  "descriptionSha256": "57f0f3e50c3e8a6185dfa624cad42da415f6fc7e2ae9b8af07adf4bf36dc40ec",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 36,
+    "listedTitle": "第57集l大肥鱼：剧情看完了，修 bug 的事放明天",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

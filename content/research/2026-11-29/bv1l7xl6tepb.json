@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1L7xL6TEpB/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1L7xL6TEpB",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:46:49.750Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1L7xL6TEpB",
+    "title": "本来是让大肥鱼写小说设定，最后怎么我反倒成了听话的那个？",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1793150317,
+    "duration": 16
+  },
+  "descriptionSha256": "7f45f2483553bbfb9a03d4004e4a4df7dcc274edec9af7df5e45456b6d563bb7",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 134,
+    "listedTitle": "本来是让大肥鱼写小说设定，最后怎么我反倒成了听话的那个？",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

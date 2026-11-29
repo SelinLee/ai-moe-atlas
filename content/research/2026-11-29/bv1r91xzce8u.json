@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1R91xzcE8U/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1R91xzcE8U",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:37:56.685Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1R91xzcE8U",
+    "title": "【肥鱼TV】老姐你真好55555",
+    "owner": {
+      "name": "忧郁大王999_",
+      "mid": 2021687799
+    },
+    "pubdate": 1795775743,
+    "duration": 214
+  },
+  "descriptionSha256": "ee3476cfdfffb5930a0d565bb1861312a086634409b11d301fdc4a031fee7c79",
+  "playlist": {
+    "id": 9621856,
+    "title": "肥鱼TV",
+    "orderedPosition": 5,
+    "listedTitle": "【肥鱼TV】老姐你真好55555",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1NL1Lz7EVA"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "忧郁大王999_",
+      "url": "https://space.bilibili.com/2021687799"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「肥鱼TV」",
+      "url": "https://space.bilibili.com/2021687799/lists/9621856?type=season"
+    }
+  ]
+}

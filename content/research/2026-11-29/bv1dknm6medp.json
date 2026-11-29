@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1dknM6MEDp/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1dknM6MEDp",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:46:04.877Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1dknM6MEDp",
+    "title": "GPT在MC世界破防日记，被苦力怕弄抑郁了，最终决定还是种土豆，MC 拟人短片",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1792283134,
+    "duration": 45
+  },
+  "descriptionSha256": "d072cf0fc9bf4529a4ab676df62f475afdc0ab9b21e3a3b2a17d92fb3824624d",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 79,
+    "listedTitle": "GPT在MC世界破防日记，被苦力怕弄抑郁了，最终决定还是种土豆，MC 拟人短片",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

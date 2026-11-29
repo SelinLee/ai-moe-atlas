@@ -1,0 +1,108 @@
+{
+  "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1NL1Lz7EVA",
+  "httpStatus": 200,
+  "accessedAt": "2026-11-29T15:36:57.984Z",
+  "scope": "Bilibili’s official view endpoint exposes the uploader’s collection ID and the full ordered member list. Collection order is kept independently of numbers in original video titles.",
+  "playlist": {
+    "bvid": "BV1NL1Lz7EVA",
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1NL1Lz7EVA",
+    "httpStatus": 200,
+    "code": 0,
+    "observedAt": "2026-11-29T15:36:57.984Z",
+    "title": "【肥鱼TV】大饭桶猜想？？!",
+    "aid": 117699216675194,
+    "publisher": "忧郁大王999_",
+    "mid": 2021687799,
+    "season": "肥鱼TV",
+    "seasonId": 9621856,
+    "seasonMid": 2021687799,
+    "intro": "",
+    "declaredEpisodeCount": 6,
+    "episodes": [
+      {
+        "bvid": "BV1DhyWzLEtH",
+        "title": "【肥鱼TV】两条大肥鱼？？？"
+      },
+      {
+        "bvid": "BV1ThyhzbEgx",
+        "title": "【肥鱼TV】姐姐来了！！！"
+      },
+      {
+        "bvid": "BV15FypzmE6n",
+        "title": "【肥鱼TV】两条木头鱼！！！"
+      },
+      {
+        "bvid": "BV1kZs46yEq3",
+        "title": "【肥鱼TV】变色鱼？？！"
+      },
+      {
+        "bvid": "BV1R91xzcE8U",
+        "title": "【肥鱼TV】老姐你真好55555"
+      },
+      {
+        "bvid": "BV1NL1Lz7EVA",
+        "title": "【肥鱼TV】大饭桶猜想？？!"
+      }
+    ]
+  },
+  "publicUrl": "https://space.bilibili.com/2021687799/lists/9621856?type=season",
+  "observedPublicPages": [
+    {
+      "url": "https://space.bilibili.com/2021687799/lists/9621856?type=season",
+      "finalUrl": "https://space.bilibili.com/2021687799/lists/9621856?type=season",
+      "httpStatus": 412,
+      "observedAt": "2026-11-29T15:48:12.464Z",
+      "title": "出错啦! - bilibili.com"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1NL1Lz7EVA/",
+      "finalUrl": "https://www.bilibili.com/video/BV1NL1Lz7EVA/",
+      "httpStatus": 412,
+      "observedAt": "2026-11-29T15:48:15.306Z",
+      "title": "出错啦! - bilibili.com"
+    }
+  ],
+  "rawCollectionExtractSha256": "79a957d53c9a4fb620e267f758426be4b7535e148e7b3bb7f04cbc0383a2d4a3",
+  "relations": [
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「肥鱼TV」",
+      "url": "https://space.bilibili.com/2021687799/lists/9621856?type=season"
+    },
+    {
+      "role": "uploader-profile",
+      "title": "忧郁大王999_",
+      "url": "https://space.bilibili.com/2021687799"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "1. 【肥鱼TV】两条大肥鱼？？？",
+      "url": "https://www.bilibili.com/video/BV1DhyWzLEtH/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "2. 【肥鱼TV】姐姐来了！！！",
+      "url": "https://www.bilibili.com/video/BV1ThyhzbEgx/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "3. 【肥鱼TV】两条木头鱼！！！",
+      "url": "https://www.bilibili.com/video/BV15FypzmE6n/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "4. 【肥鱼TV】变色鱼？？！",
+      "url": "https://www.bilibili.com/video/BV1kZs46yEq3/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "5. 【肥鱼TV】老姐你真好55555",
+      "url": "https://www.bilibili.com/video/BV1R91xzcE8U/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "6. 【肥鱼TV】大饭桶猜想？？!",
+      "url": "https://www.bilibili.com/video/BV1NL1Lz7EVA/"
+    }
+  ]
+}

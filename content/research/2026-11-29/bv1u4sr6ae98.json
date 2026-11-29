@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1u4sr6AE98/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1u4sr6AE98",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:40:36.816Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1u4sr6AE98",
+    "title": "大肥鱼和Claude的甜蜜约会日记",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1794917955,
+    "duration": 52
+  },
+  "descriptionSha256": "3c95963761137b6572ead0fb9a06df744b3b81473947f65ea13ee0741d1a3abd",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 210,
+    "listedTitle": "大肥鱼和Claude的甜蜜约会日记",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

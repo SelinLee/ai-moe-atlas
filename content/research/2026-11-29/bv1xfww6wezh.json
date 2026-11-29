@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1XFWw6WEZh/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XFWw6WEZh",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:45:41.924Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1XFWw6WEZh",
+    "title": "第77集|家里有只超级可爱的大肥鱼",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1791853527,
+    "duration": 35
+  },
+  "descriptionSha256": "7129282e46d7ef47bca948d88583babde7bd64ec9d8cf7518a836be900f92d3c",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 56,
+    "listedTitle": "第77集|家里有只超级可爱的大肥鱼",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

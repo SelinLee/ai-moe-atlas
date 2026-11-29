@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV18wxW6JE6v/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV18wxW6JE6v",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:47:07.862Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV18wxW6JE6v",
+    "title": "基于目前全网绝大多数大肥鱼的结局，也许只是一段程序，但对小鱼来说，那就是全部的一生",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1793495750,
+    "duration": 28
+  },
+  "descriptionSha256": "1cdcce118dd81a65c7ed86c4743b1eee6f4a4bf6f6d54628bbbd00e2a16d4828",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 154,
+    "listedTitle": "基于目前全网绝大多数大肥鱼的结局，也许只是一段程序，但对小鱼来说，那就是全部的一生",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

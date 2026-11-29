@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1HNxL6LEMa/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1HNxL6LEMa",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:46:47.632Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1HNxL6LEMa",
+    "title": "被GPT和claued联手捉弄的大肥鱼忽悠成崽啦",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1793148287,
+    "duration": 30
+  },
+  "descriptionSha256": "7a0a8627d303f10a12dbaeab8da9814c80fbba7adcba784ee7a30f3ecdbb1ae1",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 131,
+    "listedTitle": "被GPT和claued联手捉弄的大肥鱼忽悠成崽啦",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

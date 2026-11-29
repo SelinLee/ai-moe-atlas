@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1B3xP6rEKW/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1B3xP6rEKW",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:46:58.770Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1B3xP6rEKW",
+    "title": "GPT与大肥鱼的深夜秘密，没想到早被人发现了，半夜偷吃红烧肉翻车现场",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1793323808,
+    "duration": 26
+  },
+  "descriptionSha256": "e8a746f3bc46652dc508151dd2708b6ba649d532f047aae387c3d71701fbf60e",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 144,
+    "listedTitle": "GPT与大肥鱼的深夜秘密，没想到早被人发现了，半夜偷吃红烧肉翻车现场",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

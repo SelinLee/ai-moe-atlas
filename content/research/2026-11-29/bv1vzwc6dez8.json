@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1VZWc6dEZ8/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1VZWc6dEZ8",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:45:41.924Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1VZWc6dEZ8",
+    "title": "第76集|这就是来到现实世界的大肥鱼吗？",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1791852730,
+    "duration": 31
+  },
+  "descriptionSha256": "3eaff2fe137f2ca82183b24e50a3854f6edc08fe8eb2ebcc856b18e8edc020ca",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 55,
+    "listedTitle": "第76集|这就是来到现实世界的大肥鱼吗？",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

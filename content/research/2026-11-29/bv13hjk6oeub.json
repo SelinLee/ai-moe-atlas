@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV13HJk6oEUB/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV13HJk6oEUB",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:45:53.519Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV13HJk6oEUB",
+    "title": "大肥鱼今日宕机实录改编，下午终于复活了",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1792046040,
+    "duration": 31
+  },
+  "descriptionSha256": "6900c2515ae4371307493a7fe3513530db95ec9e280abf6ae71ced2d27ac4d3c",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 68,
+    "listedTitle": "大肥鱼今日宕机实录改编，下午终于复活了",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

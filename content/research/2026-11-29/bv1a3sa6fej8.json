@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1a3sA6fEJ8/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1a3sA6fEJ8",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:40:33.102Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1a3sA6fEJ8",
+    "title": "选择大肥鱼还是选择claude",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1794832289,
+    "duration": 31
+  },
+  "descriptionSha256": "c6bc47934a86fa8272f80e35a3c7ab13869def19338f7ec426d1a9bb5b8def1c",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 206,
+    "listedTitle": "选择大肥鱼还是选择claude",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

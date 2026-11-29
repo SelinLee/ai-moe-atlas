@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1L7nj6tEGD/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1L7nj6tEGD",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:46:08.658Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1L7nj6tEGD",
+    "title": "大肥鱼调皮欺负GPT黑历史被反杀",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1792375593,
+    "duration": 16
+  },
+  "descriptionSha256": "e0e9c035eeec3f425e5db03aec902f825cb0c1dc690b17f90e670eb363530672",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 86,
+    "listedTitle": "大肥鱼调皮欺负GPT黑历史被反杀",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1f1Hn6mEo5/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1f1Hn6mEo5",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:45:08.977Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1f1Hn6mEo5",
+    "title": "第40集l想干掉卡巴斯基的大肥鱼",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1791160179,
+    "duration": 34
+  },
+  "descriptionSha256": "125f95567eeb66de6f52e8d1642053e85e4f67dd58c6b5c5b70d25941c593124",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 19,
+    "listedTitle": "第40集l想干掉卡巴斯基的大肥鱼",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

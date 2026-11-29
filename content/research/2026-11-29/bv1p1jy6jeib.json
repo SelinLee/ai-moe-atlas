@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1p1JY6JEib/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1p1JY6JEib",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:46:01.107Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1p1JY6JEib",
+    "title": "大肥鱼山海公路滑板速降，沿海下坡，腾空旋转超燃",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1792196845,
+    "duration": 31
+  },
+  "descriptionSha256": "be3595bd140caaf87d263a215369bdce161642b8df058efae3f16f2d4f1f943a",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 75,
+    "listedTitle": "大肥鱼山海公路滑板速降，沿海下坡，腾空旋转超燃",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

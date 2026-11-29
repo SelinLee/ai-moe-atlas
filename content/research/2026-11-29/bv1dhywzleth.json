@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1DhyWzLEtH/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1DhyWzLEtH",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:37:53.590Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1DhyWzLEtH",
+    "title": "【肥鱼TV】两条大肥鱼？？？",
+    "owner": {
+      "name": "忧郁大王999_",
+      "mid": 2021687799
+    },
+    "pubdate": 1795168975,
+    "duration": 243
+  },
+  "descriptionSha256": "551c860de83f7826a66543345c3a4f3dcd305ebe4298ed3ec17d688ea39b4d33",
+  "playlist": {
+    "id": 9621856,
+    "title": "肥鱼TV",
+    "orderedPosition": 1,
+    "listedTitle": "【肥鱼TV】两条大肥鱼？？？",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1NL1Lz7EVA"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "忧郁大王999_",
+      "url": "https://space.bilibili.com/2021687799"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「肥鱼TV」",
+      "url": "https://space.bilibili.com/2021687799/lists/9621856?type=season"
+    }
+  ]
+}

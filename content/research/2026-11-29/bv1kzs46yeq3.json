@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1kZs46yEq3/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kZs46yEq3",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:37:55.138Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1kZs46yEq3",
+    "title": "【肥鱼TV】变色鱼？？！",
+    "owner": {
+      "name": "忧郁大王999_",
+      "mid": 2021687799
+    },
+    "pubdate": 1795051854,
+    "duration": 294
+  },
+  "descriptionSha256": "181744834fb1674cf45cdc41cb1496ff13be6308308d77edba279157847f3d43",
+  "playlist": {
+    "id": 9621856,
+    "title": "肥鱼TV",
+    "orderedPosition": 4,
+    "listedTitle": "【肥鱼TV】变色鱼？？！",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1NL1Lz7EVA"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "忧郁大王999_",
+      "url": "https://space.bilibili.com/2021687799"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「肥鱼TV」",
+      "url": "https://space.bilibili.com/2021687799/lists/9621856?type=season"
+    }
+  ]
+}

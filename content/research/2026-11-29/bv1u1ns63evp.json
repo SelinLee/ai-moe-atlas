@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1u1ns63EvP/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1u1ns63EvP",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:46:25.495Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1u1ns63EvP",
+    "title": "让大肥鱼清理后台，认真干活却一不小心把自己删掉了",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1792715863,
+    "duration": 27
+  },
+  "descriptionSha256": "55e41f6e10cbe264b7f1016110855a827fe9ea98f201fd782fda9014d82d1077",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 108,
+    "listedTitle": "让大肥鱼清理后台，认真干活却一不小心把自己删掉了",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

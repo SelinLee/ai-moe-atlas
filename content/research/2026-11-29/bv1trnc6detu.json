@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1trnC6dEtU/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1trnC6dEtU",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:46:19.894Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1trnC6dEtU",
+    "title": "期待用户中的claude，大肥鱼表示这是梦",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1792631350,
+    "duration": 23
+  },
+  "descriptionSha256": "231e08c3fec1d6a8f3a37954d19b72dbc91e1e1ca9b1fe75f1fc2f6f729d350b",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 100,
+    "listedTitle": "期待用户中的claude，大肥鱼表示这是梦",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

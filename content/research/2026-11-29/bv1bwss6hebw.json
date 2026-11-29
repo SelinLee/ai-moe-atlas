@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1bwsS6HEBW/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bwsS6HEBW",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:40:38.533Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1bwsS6HEBW",
+    "title": "大肥鱼本来满心期待分配到文学院，结果被分院帽强行分配到计算机学院",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1795008931,
+    "duration": 51
+  },
+  "descriptionSha256": "d8217b307c4e3720b3e44ce35e16efd4a975a6a965dd221a1eb53770c8db5ec1",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 211,
+    "listedTitle": "大肥鱼本来满心期待分配到文学院，结果被分院帽强行分配到计算机学院",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

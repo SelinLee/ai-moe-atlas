@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1ZhpD6YExS/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ZhpD6YExS",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:45:33.707Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1ZhpD6YExS",
+    "title": "第68集l请问谁是谁的妈妈，谁又是谁的爸爸",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1791764975,
+    "duration": 65
+  },
+  "descriptionSha256": "dab536f012c40e6c6588094f99710c7bf69752f95c76a1f2cd30c5175ada686e",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 47,
+    "listedTitle": "第68集l请问谁是谁的妈妈，谁又是谁的爸爸",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

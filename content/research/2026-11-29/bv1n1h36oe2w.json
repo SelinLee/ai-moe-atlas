@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1n1H36oE2W/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1n1H36oE2W",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:46:32.914Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1n1H36oE2W",
+    "title": "当你发现，自己比不上身边所有人，我到底，还能做什么呢？",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1792888815,
+    "duration": 32
+  },
+  "descriptionSha256": "14be81b3d7c4f4dd905246201cb3e72bd228ed2fb1edb701ec797091f373a230",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 116,
+    "listedTitle": "当你发现，自己比不上身边所有人，我到底，还能做什么呢？",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

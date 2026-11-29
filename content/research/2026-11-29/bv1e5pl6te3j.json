@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1e5pL6tE3j/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1e5pL6tE3j",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:45:31.782Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV1e5pL6tE3j",
+    "title": "第67集l和我聊了半年的网恋女友，见面完全是另一个人",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1791683202,
+    "duration": 33
+  },
+  "descriptionSha256": "ada1f0c9844d1430c2779a24edf03776d17d6d427fc9aa4a26e79eff3d37bbeb",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 46,
+    "listedTitle": "第67集l和我聊了半年的网恋女友，见面完全是另一个人",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}

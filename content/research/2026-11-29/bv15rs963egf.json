@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV15rs963Egf/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV15rs963Egf",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:46:51.533Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative like count. The uploader’s collection identifies the position. The position in the collection can differ from episode numbers in titles.",
+  "metadata": {
+    "bvid": "BV15rs963Egf",
+    "title": "大肥鱼：袜子不臭，不信你闻一下嘛",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1793222681,
+    "duration": 16
+  },
+  "descriptionSha256": "be4ee5322ba6aa59e4ff4d9eb7b0fa96b64244508f67f2aafb92baae733db1d6",
+  "playlist": {
+    "id": 9205735,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 136,
+    "listedTitle": "大肥鱼：袜子不臭，不信你闻一下嘛",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef"
+  },
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼」",
+      "url": "https://space.bilibili.com/9126506/lists/9205735?type=season"
+    }
+  ]
+}
