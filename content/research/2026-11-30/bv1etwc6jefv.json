@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV1EtWC6jEFv/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1EtWC6jEFv",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:19:18.476Z",
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication time and cumulative likes. Creative references are attributed to the uploader or published rights holder.",
+  "metadata": {
+    "bvid": "BV1EtWC6jEFv",
+    "title": "#25 同一个号同一天：视频底下全藏，动态底下全通",
+    "owner": {
+      "name": "饭团鱼电台",
+      "mid": 1440973696
+    },
+    "pubdate": 1794625678,
+    "duration": 106
+  },
+  "descriptionSha256": "fef9b41506eb38351bbe951ad4cbbc68abbdf9c9de825e0ddf835c14e9602d82",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "饭团鱼电台",
+      "url": "https://space.bilibili.com/1440973696"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼 · 饭团鱼电台」",
+      "url": "https://space.bilibili.com/1440973696/lists/9389078?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9389078,
+    "position": 32,
+    "listedTitle": "杂谈 #25｜同一个号同一天：视频底下全藏，动态底下全通",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SHnH6FEsR"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Hyxi6uEz4/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Hyxi6uEz4",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:21:52.456Z",
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication time and cumulative likes. Creative references are attributed to the uploader or published rights holder.",
+  "metadata": {
+    "bvid": "BV1Hyxi6uEz4",
+    "title": "大肥鱼一个喷嚏，把自己打成了纸箱人",
+    "owner": {
+      "name": "Kanasuke_",
+      "mid": 3546761083751172
+    },
+    "pubdate": 1793401200,
+    "duration": 31
+  },
+  "descriptionSha256": "b3e8c87823c4d1c65b49ea338ee42c359e8f89f79f77dec6f7738d5dc78c2cf7",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "Kanasuke_",
+      "url": "https://space.bilibili.com/3546761083751172"
+    },
+    {
+      "role": "credited-character-design",
+      "title": "ZipZipPipe · 角色参考",
+      "url": "https://space.bilibili.com/4168597"
+    },
+    {
+      "role": "credited-character-origin",
+      "title": "上善无形 · 溟月",
+      "url": "https://www.bilibili.com/opus/1231977657712771073"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV1qsyDzPEqd/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1qsyDzPEqd",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:19:26.324Z",
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication time and cumulative likes. Creative references are attributed to the uploader or published rights holder.",
+  "metadata": {
+    "bvid": "BV1qsyDzPEqd",
+    "title": "#34 官方制裁大肥鱼？真的假的",
+    "owner": {
+      "name": "饭团鱼电台",
+      "mid": 1440973696
+    },
+    "pubdate": 1795428819,
+    "duration": 194
+  },
+  "descriptionSha256": "40cf2a322f3906fc7e26509baa5ac09c50c1a4943102b161d67464b21bc41bda",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "饭团鱼电台",
+      "url": "https://space.bilibili.com/1440973696"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼 · 饭团鱼电台」",
+      "url": "https://space.bilibili.com/1440973696/lists/9389078?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9389078,
+    "position": 41,
+    "listedTitle": "#34 官方制裁大肥鱼？真的假的",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SHnH6FEsR"
+  }
+}

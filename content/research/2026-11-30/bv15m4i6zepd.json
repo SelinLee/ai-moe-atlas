@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV15M4i6ZEPD/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV15M4i6ZEPD",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:19:10.162Z",
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication time and cumulative likes. Creative references are attributed to the uploader or published rights holder.",
+  "metadata": {
+    "bvid": "BV15M4i6ZEPD",
+    "title": "#17 如果我只有二十块钱，让自己活下去",
+    "owner": {
+      "name": "饭团鱼电台",
+      "mid": 1440973696
+    },
+    "pubdate": 1793944572,
+    "duration": 178
+  },
+  "descriptionSha256": "a1d91d120526a9243786be3410bfebf2f0ef0a2386eabbe3e1745658f4c313ce",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "饭团鱼电台",
+      "url": "https://space.bilibili.com/1440973696"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼 · 饭团鱼电台」",
+      "url": "https://space.bilibili.com/1440973696/lists/9389078?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9389078,
+    "position": 22,
+    "listedTitle": "杂谈 #17｜如果我只有二十块钱，让自己活下去，我会怎么做？",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SHnH6FEsR"
+  }
+}

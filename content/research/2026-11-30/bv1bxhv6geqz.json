@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV1bXHv6gEqz/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bXHv6gEqz",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:17:45.566Z",
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication time and cumulative likes. Creative references are attributed to the uploader or published rights holder.",
+  "metadata": {
+    "bvid": "BV1bXHv6gEqz",
+    "title": "大肥鱼学做操",
+    "owner": {
+      "name": "邦多利素世",
+      "mid": 3546863001143933
+    },
+    "pubdate": 1791047479,
+    "duration": 21
+  },
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "邦多利素世",
+      "url": "https://space.bilibili.com/3546863001143933"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼deepseek娘 · 邦多利素世」",
+      "url": "https://space.bilibili.com/3546863001143933/lists/9237612?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9237612,
+    "position": 33,
+    "listedTitle": "大肥鱼学做操",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wpak6gE3F"
+  }
+}

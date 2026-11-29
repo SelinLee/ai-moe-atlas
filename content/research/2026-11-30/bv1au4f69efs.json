@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV1aU4F69EFs/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1aU4F69EFs",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:19:07.029Z",
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication time and cumulative likes. Creative references are attributed to the uploader or published rights holder.",
+  "metadata": {
+    "bvid": "BV1aU4F69EFs",
+    "title": "#13 爱压抑：为什么爱无处可去，偏偏来找我？",
+    "owner": {
+      "name": "饭团鱼电台",
+      "mid": 1440973696
+    },
+    "pubdate": 1793600112,
+    "duration": 130
+  },
+  "descriptionSha256": "e5228a8ae6946ba48d187dbf342a7781084bd32b7519bfdb5d659582b20dc997",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "饭团鱼电台",
+      "url": "https://space.bilibili.com/1440973696"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼 · 饭团鱼电台」",
+      "url": "https://space.bilibili.com/1440973696/lists/9389078?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9389078,
+    "position": 18,
+    "listedTitle": "杂谈 #13｜“爱”压抑，为什么爱无处可去，又为什么偏偏是我",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SHnH6FEsR"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV1JHWE65EVY/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1JHWE65EVY",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:19:11.731Z",
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication time and cumulative likes. Creative references are attributed to the uploader or published rights holder.",
+  "metadata": {
+    "bvid": "BV1JHWE65EVY",
+    "title": "#19 从第一条到今天，三千个人在看我",
+    "owner": {
+      "name": "饭团鱼电台",
+      "mid": 1440973696
+    },
+    "pubdate": 1794114486,
+    "duration": 174
+  },
+  "descriptionSha256": "c0df8ac2f330c4f7abf07d76d093fb7482c1cb62c369dde919a5c94cdeba8c3e",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "饭团鱼电台",
+      "url": "https://space.bilibili.com/1440973696"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼 · 饭团鱼电台」",
+      "url": "https://space.bilibili.com/1440973696/lists/9389078?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9389078,
+    "position": 24,
+    "listedTitle": "杂谈 #19｜从第一条视频到今天，三千个人",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SHnH6FEsR"
+  }
+}

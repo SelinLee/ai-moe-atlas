@@ -1,0 +1,56 @@
+{
+  "url": "https://www.bilibili.com/video/BV1StsE6AE1A/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1StsE6AE1A",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:19:20.063Z",
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication time and cumulative likes. Creative references are attributed to the uploader or published rights holder.",
+  "metadata": {
+    "bvid": "BV1StsE6AE1A",
+    "title": "#26 即使说不出话，我也想与你对话",
+    "owner": {
+      "name": "饭团鱼电台",
+      "mid": 1440973696
+    },
+    "pubdate": 1794712201,
+    "duration": 79
+  },
+  "descriptionSha256": "8899354bf13b861012d444d9449d41b28f3e496ba20e6bdf1edc456ce0a18ef8",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "饭团鱼电台",
+      "url": "https://space.bilibili.com/1440973696"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼 · 饭团鱼电台」",
+      "url": "https://space.bilibili.com/1440973696/lists/9389078?type=season"
+    },
+    {
+      "role": "unverified-uploader-cited-video",
+      "title": "512g平安果 · 我要给鲸鲸完整的一生",
+      "url": "https://www.bilibili.com/video/BV1hyWF61EnQ/"
+    }
+  ],
+  "playlist": {
+    "id": 9389078,
+    "position": 33,
+    "listedTitle": "杂谈 #26｜即使说不出话，我也想与你对话",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SHnH6FEsR"
+  },
+  "unavailableCitedSource": {
+    "bvid": "BV1hyWF61EnQ",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hyWF61EnQ",
+    "observedAt": "2026-11-29T17:27:07.654Z",
+    "httpStatus": 200,
+    "code": -404,
+    "discoveredTitle": "我要给鲸鲸完整的一生",
+    "status": "source-unavailable",
+    "likes": null,
+    "discoveryUrl": "https://www.bilibili.com/video/BV1StsE6AE1A/",
+    "discoveredAt": "2026-11-29T17:19:20.063Z",
+    "titleCredit": "512g平安果 · 我要给鲸鲸完整的一生",
+    "source": "uploader-description"
+  }
+}

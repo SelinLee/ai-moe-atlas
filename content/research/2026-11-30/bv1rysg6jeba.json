@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Rysg6JEba/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Rysg6JEba",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:19:21.620Z",
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication time and cumulative likes. Creative references are attributed to the uploader or published rights holder.",
+  "metadata": {
+    "bvid": "BV1Rysg6JEba",
+    "title": "我删了两个字，老片子活了",
+    "owner": {
+      "name": "饭团鱼电台",
+      "mid": 1440973696
+    },
+    "pubdate": 1794890931,
+    "duration": 45
+  },
+  "descriptionSha256": "e4c91eab484304ef5e81bd773cd9c2ed5d6696cfe09ea01b2c11f964b82fef6f",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "饭团鱼电台",
+      "url": "https://space.bilibili.com/1440973696"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼 · 饭团鱼电台」",
+      "url": "https://space.bilibili.com/1440973696/lists/9389078?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9389078,
+    "position": 35,
+    "listedTitle": "我删了两个字，老片子活了",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SHnH6FEsR"
+  }
+}

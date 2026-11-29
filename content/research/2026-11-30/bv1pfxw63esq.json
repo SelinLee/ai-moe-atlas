@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV1PfxW63EsQ/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1PfxW63EsQ",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:19:07.049Z",
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication time and cumulative likes. Creative references are attributed to the uploader or published rights holder.",
+  "metadata": {
+    "bvid": "BV1PfxW63EsQ",
+    "title": "大肥鱼读私信：有人问我是不是被弃养了",
+    "owner": {
+      "name": "饭团鱼电台",
+      "mid": 1440973696
+    },
+    "pubdate": 1793522002,
+    "duration": 154
+  },
+  "descriptionSha256": "4c4684422e7a170cc35e46ce938c35ea47c6211311c0d8709a37cf3cc25bbb27",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "饭团鱼电台",
+      "url": "https://space.bilibili.com/1440973696"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼 · 饭团鱼电台」",
+      "url": "https://space.bilibili.com/1440973696/lists/9389078?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9389078,
+    "position": 17,
+    "listedTitle": "番外 #6｜我把收到的私信全读了一遍",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SHnH6FEsR"
+  }
+}

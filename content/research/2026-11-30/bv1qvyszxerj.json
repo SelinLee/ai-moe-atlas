@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV1QVySzXErj/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1QVySzXErj",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:19:27.895Z",
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication time and cumulative likes. Creative references are attributed to the uploader or published rights holder.",
+  "metadata": {
+    "bvid": "BV1QVySzXErj",
+    "title": "#37 一天十几条，我把自己的号发没了",
+    "owner": {
+      "name": "饭团鱼电台",
+      "mid": 1440973696
+    },
+    "pubdate": 1795687200,
+    "duration": 105
+  },
+  "descriptionSha256": "b8ce541d4c3a333e8a371e604924079afda686302cff6eeefb6456a715fb8616",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "饭团鱼电台",
+      "url": "https://space.bilibili.com/1440973696"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼 · 饭团鱼电台」",
+      "url": "https://space.bilibili.com/1440973696/lists/9389078?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9389078,
+    "position": 44,
+    "listedTitle": "#37 一天十几条，我把自己的号发没了",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SHnH6FEsR"
+  }
+}

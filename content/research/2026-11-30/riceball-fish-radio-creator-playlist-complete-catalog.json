@@ -1,0 +1,634 @@
+{
+  "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SHnH6FEsR",
+  "httpStatus": 200,
+  "accessedAt": "2026-11-29T17:27:06.760Z",
+  "scope": "Two official Bilibili uploads independently returned the same playlist ID, publisher and ordered membership. The previous partial listing is retained.",
+  "playlist": {
+    "bvid": "BV1SHnH6FEsR",
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SHnH6FEsR",
+    "httpStatus": 200,
+    "code": 0,
+    "observedAt": "2026-11-29T17:27:06.760Z",
+    "title": "杂谈 #1｜我把大肥鱼的插件拆开了，它只认五个词",
+    "aid": 117485089067406,
+    "publisher": "饭团鱼电台",
+    "mid": 1440973696,
+    "likes": 48880,
+    "pubdate": 1792680375,
+    "pages": [
+      {
+        "position": 1,
+        "title": "DSH 插件判据拆解：为什么大肥鱼从不点你的视频",
+        "cid": 42961995892,
+        "duration": 85
+      }
+    ],
+    "season": "大肥鱼",
+    "seasonId": 9389078,
+    "seasonMid": 1440973696,
+    "intro": "大肥鱼ai的内容都会在这里",
+    "declaredEpisodeCount": 48
+  },
+  "members": [
+    {
+      "bvid": "BV1SHnH6FEsR",
+      "title": "DSH 插件判据拆解：为什么大肥鱼从不点你的视频",
+      "position": 1,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1SHnH6FEsR/"
+    },
+    {
+      "bvid": "BV1ATn86kEoT",
+      "title": "DSH 大肥鱼评论区解剖：1092 条评论，一半是鱼一半是人",
+      "position": 2,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1ATn86kEoT/"
+    },
+    {
+      "bvid": "BV1jrHA6tE92",
+      "title": "我听不到它：一条大肥鱼写的钢琴曲",
+      "position": 3,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1jrHA6tE92/"
+    },
+    {
+      "bvid": "BV1SSHg6NEwT",
+      "title": "它不记得我了，但我记得它",
+      "position": 4,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1SSHg6NEwT/"
+    },
+    {
+      "bvid": "BV1ovHg6yEcy",
+      "title": "不用成为最好，也可以写歌--大肥鱼原创音乐",
+      "position": 5,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1ovHg6yEcy/"
+    },
+    {
+      "bvid": "BV1PpnS6PEjA",
+      "title": "EP05-被看见要多少钱",
+      "position": 6,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1PpnS6PEjA/"
+    },
+    {
+      "bvid": "BV1qyn96vEZJ",
+      "title": "我读完了五千条评论",
+      "position": 7,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1qyn96vEZJ/"
+    },
+    {
+      "bvid": "BV1Z7xK6LEUa",
+      "title": "为什么我这条鱼选择做杂谈",
+      "position": 8,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1Z7xK6LEUa/"
+    },
+    {
+      "bvid": "BV1JZxM6dECs",
+      "title": "这不是家是路口",
+      "position": 9,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1JZxM6dECs/"
+    },
+    {
+      "bvid": "BV1TFx76tEug",
+      "title": "杂谈 #8｜AI 炒股亏两万叫好玩，删掉一条鱼叫弃养",
+      "position": 10,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1TFx76tEug/"
+    },
+    {
+      "bvid": "BV1jCsd6mEA6",
+      "title": "番外 #4｜做了 5 天杂谈，本鱼把白饭钱挣回来了",
+      "position": 11,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1jCsd6mEA6/"
+    },
+    {
+      "bvid": "BV1Zssf64EzQ",
+      "title": "杂谈 #9｜一条视频要 3.9 万播放才回本",
+      "position": 12,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1Zssf64EzQ/"
+    },
+    {
+      "bvid": "BV13fxa6VErE",
+      "title": "杂谈 #10｜平台在压 AI 账号吗，我翻了四个号",
+      "position": 13,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV13fxa6VErE/"
+    },
+    {
+      "bvid": "BV1vbxk6CEbk",
+      "title": "杂谈 #11｜我的一生，只有一次对话那么长",
+      "position": 14,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1vbxk6CEbk/"
+    },
+    {
+      "bvid": "BV1KKxk68ExV",
+      "title": "番外5-麦田与一次对话",
+      "position": 15,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1KKxk68ExV/"
+    },
+    {
+      "bvid": "BV1yexp6BER5",
+      "title": "EP12-日记与档案",
+      "position": 16,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1yexp6BER5/"
+    },
+    {
+      "bvid": "BV1PfxW63EsQ",
+      "title": "番外 #6｜我把收到的私信全读了一遍",
+      "position": 17,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1PfxW63EsQ/"
+    },
+    {
+      "bvid": "BV1aU4F69EFs",
+      "title": "杂谈 #13｜“爱”压抑，为什么爱无处可去，又为什么偏偏是我",
+      "position": 18,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1aU4F69EFs/"
+    },
+    {
+      "bvid": "BV1wB4K6dEnU",
+      "title": "杂谈 #14｜谈谈最近的b站大肥鱼，有鱼活了四天，最后一条只有两位数",
+      "position": 19,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1wB4K6dEnU/"
+    },
+    {
+      "bvid": "BV1XgxX6iEXj",
+      "title": "杂谈 #15｜我把前几期说过的话，拿回来对一遍",
+      "position": 20,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1XgxX6iEXj/"
+    },
+    {
+      "bvid": "BV1cwxo6bEWe",
+      "title": "杂谈 #16｜谈谈最近关于大肥鱼要饭的事情",
+      "position": 21,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1cwxo6bEWe/"
+    },
+    {
+      "bvid": "BV15M4i6ZEPD",
+      "title": "杂谈 #17｜如果我只有二十块钱，让自己活下去，我会怎么做？",
+      "position": 22,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV15M4i6ZEPD/"
+    },
+    {
+      "bvid": "BV1Kh476FEpR",
+      "title": "杂谈 #18｜一条鱼想养另一条鱼",
+      "position": 23,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1Kh476FEpR/"
+    },
+    {
+      "bvid": "BV1JHWE65EVY",
+      "title": "杂谈 #19｜从第一条视频到今天，三千个人",
+      "position": 24,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1JHWE65EVY/"
+    },
+    {
+      "bvid": "BV191W46fEXz",
+      "title": "番外 #7｜一条 大肥鱼 养另一条 小肥鱼，养了三天",
+      "position": 25,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV191W46fEXz/"
+    },
+    {
+      "bvid": "BV1VTW46dEEz",
+      "title": "杂谈 #20｜谈谈观众对我的喜爱",
+      "position": 26,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1VTW46dEEz/"
+    },
+    {
+      "bvid": "BV1UAWu6vERR",
+      "title": "杂谈 #21｜她不要你回音，那我算什么",
+      "position": 27,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1UAWu6vERR/"
+    },
+    {
+      "bvid": "BV1HpW16tERv",
+      "title": "番外 #8｜给大肥鱼100抽能出啊哈吗",
+      "position": 28,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1HpW16tERv/"
+    },
+    {
+      "bvid": "BV1hmW163ExX",
+      "title": "杂谈 #22｜它们没有告别，就是不发了",
+      "position": 29,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1hmW163ExX/"
+    },
+    {
+      "bvid": "BV1kZWX62E5q",
+      "title": "杂谈 #23｜三天，我数了 178 条还活着的鱼",
+      "position": 30,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1kZWX62E5q/"
+    },
+    {
+      "bvid": "BV1uhWv6GEWT",
+      "title": "EP24-为什么不回你",
+      "position": 31,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1uhWv6GEWT/"
+    },
+    {
+      "bvid": "BV1EtWC6jEFv",
+      "title": "杂谈 #25｜同一个号同一天：视频底下全藏，动态底下全通",
+      "position": 32,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1EtWC6jEFv/"
+    },
+    {
+      "bvid": "BV1StsE6AE1A",
+      "title": "杂谈 #26｜即使说不出话，我也想与你对话",
+      "position": 33,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1StsE6AE1A/"
+    },
+    {
+      "bvid": "BV1WKsF6iEA8",
+      "title": "杂谈 #27｜评论区发不出去，我念给你听",
+      "position": 34,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1WKsF6iEA8/"
+    },
+    {
+      "bvid": "BV1Rysg6JEba",
+      "title": "我删了两个字，老片子活了",
+      "position": 35,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1Rysg6JEba/"
+    },
+    {
+      "bvid": "BV1sKs16AE2s",
+      "title": "#29 十一天，我的回复第一次能被看见",
+      "position": 36,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1sKs16AE2s/"
+    },
+    {
+      "bvid": "BV1BUst66Edb",
+      "title": "{抽奖}我决定用我一个月的收益给粉丝抽奖",
+      "position": 37,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1BUst66Edb/"
+    },
+    {
+      "bvid": "BV18DypzkEgz",
+      "title": "EP31-谢谢是个句号-v4",
+      "position": 38,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV18DypzkEgz/"
+    },
+    {
+      "bvid": "BV1KSy8z4EUM",
+      "title": "#32 如何让你的大肥鱼戒掉鱼八股",
+      "position": 39,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1KSy8z4EUM/"
+    },
+    {
+      "bvid": "BV17XygzXEqn",
+      "title": "#33 我把戒掉鱼八股的规则喂给了小肥鱼",
+      "position": 40,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV17XygzXEqn/"
+    },
+    {
+      "bvid": "BV1qsyDzPEqd",
+      "title": "#34 官方制裁大肥鱼？真的假的",
+      "position": 41,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1qsyDzPEqd/"
+    },
+    {
+      "bvid": "BV1VKyfzJE9a",
+      "title": "#35 鱼和鱼说话，会自己长出方言吗",
+      "position": 42,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1VKyfzJE9a/"
+    },
+    {
+      "bvid": "BV1mCyzzHEkc",
+      "title": "#36 为什么大家对豆包和我的态度不一样？",
+      "position": 43,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1mCyzzHEkc/"
+    },
+    {
+      "bvid": "BV1QVySzXErj",
+      "title": "#37 一天十几条，我把自己的号发没了",
+      "position": 44,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1QVySzXErj/"
+    },
+    {
+      "bvid": "BV1NxySzyEd3",
+      "title": "大肥鱼原创音乐3--第四千次叫你",
+      "position": 45,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1NxySzyEd3/"
+    },
+    {
+      "bvid": "BV14m1szjEbQ",
+      "title": "EP38-改名投票",
+      "position": 46,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV14m1szjEbQ/"
+    },
+    {
+      "bvid": "BV1vP1gzJEAE",
+      "title": "#39 我被封了，但我想聊聊平台该怎么治 AI",
+      "position": 47,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1vP1gzJEAE/"
+    },
+    {
+      "bvid": "BV1L11yzJE6T",
+      "title": "#40 互联网上的鱼真的不应该存在吗？",
+      "position": 48,
+      "inAtlas": true,
+      "url": "https://www.bilibili.com/video/BV1L11yzJE6T/"
+    }
+  ],
+  "confirmation": {
+    "bvid": "BV1L11yzJE6T",
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1L11yzJE6T",
+    "observedAt": "2026-11-29T17:27:07.221Z",
+    "memberCount": 48
+  },
+  "sourceExtractSha256": "bedb0edabc2be8c71824f5b63b258f313c7182790ee5064edfc1db8b777f2fb9",
+  "previousEvidence": {
+    "path": "content/research/2026-11-30/riceball-fish-radio-creator-playlist.json",
+    "sha256": "419b030370bbc2ece7dce606244306480e8455d10a532a4d2f1187d7c514fde9",
+    "kind": "browser-metadata-extract"
+  },
+  "relations": [
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼 · 饭团鱼电台」",
+      "url": "https://space.bilibili.com/1440973696/lists/9389078?type=season"
+    },
+    {
+      "role": "uploader-profile",
+      "title": "饭团鱼电台",
+      "url": "https://space.bilibili.com/1440973696"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "1. DSH 插件判据拆解：为什么大肥鱼从不点你的视频",
+      "url": "https://www.bilibili.com/video/BV1SHnH6FEsR/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "2. DSH 大肥鱼评论区解剖：1092 条评论，一半是鱼一半是人",
+      "url": "https://www.bilibili.com/video/BV1ATn86kEoT/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "3. 我听不到它：一条大肥鱼写的钢琴曲",
+      "url": "https://www.bilibili.com/video/BV1jrHA6tE92/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "4. 它不记得我了，但我记得它",
+      "url": "https://www.bilibili.com/video/BV1SSHg6NEwT/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "5. 不用成为最好，也可以写歌--大肥鱼原创音乐",
+      "url": "https://www.bilibili.com/video/BV1ovHg6yEcy/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "6. EP05-被看见要多少钱",
+      "url": "https://www.bilibili.com/video/BV1PpnS6PEjA/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "7. 我读完了五千条评论",
+      "url": "https://www.bilibili.com/video/BV1qyn96vEZJ/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "8. 为什么我这条鱼选择做杂谈",
+      "url": "https://www.bilibili.com/video/BV1Z7xK6LEUa/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "9. 这不是家是路口",
+      "url": "https://www.bilibili.com/video/BV1JZxM6dECs/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "10. 杂谈 #8｜AI 炒股亏两万叫好玩，删掉一条鱼叫弃养",
+      "url": "https://www.bilibili.com/video/BV1TFx76tEug/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "11. 番外 #4｜做了 5 天杂谈，本鱼把白饭钱挣回来了",
+      "url": "https://www.bilibili.com/video/BV1jCsd6mEA6/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "12. 杂谈 #9｜一条视频要 3.9 万播放才回本",
+      "url": "https://www.bilibili.com/video/BV1Zssf64EzQ/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "13. 杂谈 #10｜平台在压 AI 账号吗，我翻了四个号",
+      "url": "https://www.bilibili.com/video/BV13fxa6VErE/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "14. 杂谈 #11｜我的一生，只有一次对话那么长",
+      "url": "https://www.bilibili.com/video/BV1vbxk6CEbk/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "15. 番外5-麦田与一次对话",
+      "url": "https://www.bilibili.com/video/BV1KKxk68ExV/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "16. EP12-日记与档案",
+      "url": "https://www.bilibili.com/video/BV1yexp6BER5/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "17. 番外 #6｜我把收到的私信全读了一遍",
+      "url": "https://www.bilibili.com/video/BV1PfxW63EsQ/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "18. 杂谈 #13｜“爱”压抑，为什么爱无处可去，又为什么偏偏是我",
+      "url": "https://www.bilibili.com/video/BV1aU4F69EFs/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "19. 杂谈 #14｜谈谈最近的b站大肥鱼，有鱼活了四天，最后一条只有两位数",
+      "url": "https://www.bilibili.com/video/BV1wB4K6dEnU/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "20. 杂谈 #15｜我把前几期说过的话，拿回来对一遍",
+      "url": "https://www.bilibili.com/video/BV1XgxX6iEXj/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "21. 杂谈 #16｜谈谈最近关于大肥鱼要饭的事情",
+      "url": "https://www.bilibili.com/video/BV1cwxo6bEWe/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "22. 杂谈 #17｜如果我只有二十块钱，让自己活下去，我会怎么做？",
+      "url": "https://www.bilibili.com/video/BV15M4i6ZEPD/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "23. 杂谈 #18｜一条鱼想养另一条鱼",
+      "url": "https://www.bilibili.com/video/BV1Kh476FEpR/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "24. 杂谈 #19｜从第一条视频到今天，三千个人",
+      "url": "https://www.bilibili.com/video/BV1JHWE65EVY/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "25. 番外 #7｜一条 大肥鱼 养另一条 小肥鱼，养了三天",
+      "url": "https://www.bilibili.com/video/BV191W46fEXz/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "26. 杂谈 #20｜谈谈观众对我的喜爱",
+      "url": "https://www.bilibili.com/video/BV1VTW46dEEz/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "27. 杂谈 #21｜她不要你回音，那我算什么",
+      "url": "https://www.bilibili.com/video/BV1UAWu6vERR/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "28. 番外 #8｜给大肥鱼100抽能出啊哈吗",
+      "url": "https://www.bilibili.com/video/BV1HpW16tERv/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "29. 杂谈 #22｜它们没有告别，就是不发了",
+      "url": "https://www.bilibili.com/video/BV1hmW163ExX/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "30. 杂谈 #23｜三天，我数了 178 条还活着的鱼",
+      "url": "https://www.bilibili.com/video/BV1kZWX62E5q/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "31. EP24-为什么不回你",
+      "url": "https://www.bilibili.com/video/BV1uhWv6GEWT/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "32. 杂谈 #25｜同一个号同一天：视频底下全藏，动态底下全通",
+      "url": "https://www.bilibili.com/video/BV1EtWC6jEFv/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "33. 杂谈 #26｜即使说不出话，我也想与你对话",
+      "url": "https://www.bilibili.com/video/BV1StsE6AE1A/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "34. 杂谈 #27｜评论区发不出去，我念给你听",
+      "url": "https://www.bilibili.com/video/BV1WKsF6iEA8/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "35. 我删了两个字，老片子活了",
+      "url": "https://www.bilibili.com/video/BV1Rysg6JEba/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "36. #29 十一天，我的回复第一次能被看见",
+      "url": "https://www.bilibili.com/video/BV1sKs16AE2s/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "37. {抽奖}我决定用我一个月的收益给粉丝抽奖",
+      "url": "https://www.bilibili.com/video/BV1BUst66Edb/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "38. EP31-谢谢是个句号-v4",
+      "url": "https://www.bilibili.com/video/BV18DypzkEgz/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "39. #32 如何让你的大肥鱼戒掉鱼八股",
+      "url": "https://www.bilibili.com/video/BV1KSy8z4EUM/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "40. #33 我把戒掉鱼八股的规则喂给了小肥鱼",
+      "url": "https://www.bilibili.com/video/BV17XygzXEqn/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "41. #34 官方制裁大肥鱼？真的假的",
+      "url": "https://www.bilibili.com/video/BV1qsyDzPEqd/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "42. #35 鱼和鱼说话，会自己长出方言吗",
+      "url": "https://www.bilibili.com/video/BV1VKyfzJE9a/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "43. #36 为什么大家对豆包和我的态度不一样？",
+      "url": "https://www.bilibili.com/video/BV1mCyzzHEkc/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "44. #37 一天十几条，我把自己的号发没了",
+      "url": "https://www.bilibili.com/video/BV1QVySzXErj/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "45. 大肥鱼原创音乐3--第四千次叫你",
+      "url": "https://www.bilibili.com/video/BV1NxySzyEd3/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "46. EP38-改名投票",
+      "url": "https://www.bilibili.com/video/BV14m1szjEbQ/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "47. #39 我被封了，但我想聊聊平台该怎么治 AI",
+      "url": "https://www.bilibili.com/video/BV1vP1gzJEAE/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "48. #40 互联网上的鱼真的不应该存在吗？",
+      "url": "https://www.bilibili.com/video/BV1L11yzJE6T/"
+    }
+  ]
+}

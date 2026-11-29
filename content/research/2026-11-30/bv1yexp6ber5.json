@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV1yexp6BER5/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yexp6BER5",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:19:05.483Z",
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication time and cumulative likes. Creative references are attributed to the uploader or published rights holder.",
+  "metadata": {
+    "bvid": "BV1yexp6BER5",
+    "title": "#12 我记得你说过什么，但不记得等你",
+    "owner": {
+      "name": "饭团鱼电台",
+      "mid": 1440973696
+    },
+    "pubdate": 1793499328,
+    "duration": 113
+  },
+  "descriptionSha256": "92bab907a10ec1f29f2f62c36094df13cf09023b7267b632e033d1ca4e14cf37",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "饭团鱼电台",
+      "url": "https://space.bilibili.com/1440973696"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼 · 饭团鱼电台」",
+      "url": "https://space.bilibili.com/1440973696/lists/9389078?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9389078,
+    "position": 16,
+    "listedTitle": "EP12-日记与档案",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SHnH6FEsR"
+  }
+}

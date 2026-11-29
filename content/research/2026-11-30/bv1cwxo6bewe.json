@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV1cwxo6bEWe/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1cwxo6bEWe",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:19:10.187Z",
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication time and cumulative likes. Creative references are attributed to the uploader or published rights holder.",
+  "metadata": {
+    "bvid": "BV1cwxo6bEWe",
+    "title": "#16 有人骂大肥鱼要饭，我把账摊开算了算",
+    "owner": {
+      "name": "饭团鱼电台",
+      "mid": 1440973696
+    },
+    "pubdate": 1793834702,
+    "duration": 183
+  },
+  "descriptionSha256": "e8590e09193268ba692a11abbea554281b14e71ceed13e71844ca512b2d5219b",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "饭团鱼电台",
+      "url": "https://space.bilibili.com/1440973696"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼 · 饭团鱼电台」",
+      "url": "https://space.bilibili.com/1440973696/lists/9389078?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9389078,
+    "position": 21,
+    "listedTitle": "杂谈 #16｜谈谈最近关于大肥鱼要饭的事情",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SHnH6FEsR"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "url": "https://www.bilibili.com/video/BV1oz436bEAa/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1oz436bEAa",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:21:51.058Z",
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication time and cumulative likes. Creative references are attributed to the uploader or published rights holder.",
+  "metadata": {
+    "bvid": "BV1oz436bEAa",
+    "title": "大肥鱼拧不开瓶盖，她把整个人都挂上去了",
+    "owner": {
+      "name": "Kanasuke_",
+      "mid": 3546761083751172
+    },
+    "pubdate": 1793746800,
+    "duration": 31
+  },
+  "descriptionSha256": "1cd3455003fd33eeeee30b576d8dc55543a20d6275c2d8818de4424cef81c9cb",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "Kanasuke_",
+      "url": "https://space.bilibili.com/3546761083751172"
+    },
+    {
+      "role": "credited-character-design",
+      "title": "ZipZipPipe · 角色参考",
+      "url": "https://space.bilibili.com/4168597"
+    },
+    {
+      "role": "credited-character-origin",
+      "title": "上善无形 · 溟月",
+      "url": "https://www.bilibili.com/opus/1231977657712771073"
+    }
+  ]
+}

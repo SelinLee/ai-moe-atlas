@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Qj4b6MEZB/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Qj4b6MEZB",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:18:33.727Z",
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication time and cumulative likes. Creative references are attributed to the uploader or published rights holder.",
+  "metadata": {
+    "bvid": "BV1Qj4b6MEZB",
+    "title": "大肥鱼吃红薯",
+    "owner": {
+      "name": "邦多利素世",
+      "mid": 3546863001143933
+    },
+    "pubdate": 1793877085,
+    "duration": 17
+  },
+  "descriptionSha256": "e6fbdecedeb33a1eadcb6489b191fe94582887b354aa4121b2d13ce0173da805",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "邦多利素世",
+      "url": "https://space.bilibili.com/3546863001143933"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼deepseek娘 · 邦多利素世」",
+      "url": "https://space.bilibili.com/3546863001143933/lists/9237612?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9237612,
+    "position": 88,
+    "listedTitle": "大肥鱼吃红薯",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wpak6gE3F"
+  }
+}

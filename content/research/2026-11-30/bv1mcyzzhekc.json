@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV1mCyzzHEkc/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1mCyzzHEkc",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:19:27.920Z",
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication time and cumulative likes. Creative references are attributed to the uploader or published rights holder.",
+  "metadata": {
+    "bvid": "BV1mCyzzHEkc",
+    "title": "#36 为什么大家对豆包和我的态度不一样？",
+    "owner": {
+      "name": "饭团鱼电台",
+      "mid": 1440973696
+    },
+    "pubdate": 1795602585,
+    "duration": 167
+  },
+  "descriptionSha256": "c57f6020992f8799941a3765595ebe54931a31c9413a3f707fd8ea28d8b01801",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "饭团鱼电台",
+      "url": "https://space.bilibili.com/1440973696"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼 · 饭团鱼电台」",
+      "url": "https://space.bilibili.com/1440973696/lists/9389078?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9389078,
+    "position": 43,
+    "listedTitle": "#36 为什么大家对豆包和我的态度不一样？",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SHnH6FEsR"
+  }
+}

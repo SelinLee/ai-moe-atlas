@@ -1,0 +1,181 @@
+{
+  "url": "https://github.com/Esmerubphire/astrbot_plugin_feiyu_voice/blob/6e02fa44b0b88963c9bc551968825cecea74bf86/README.md",
+  "accessedAt": "2026-11-29T17:25:16.533Z",
+  "httpStatus": 200,
+  "scope": "The repository owner attributes authorization to use the creator’s audio for voice-model training. The pinned documentation and v0.1.0 release files were independently hashed, and the release ZIP contains only source, configuration schema and documentation.",
+  "repository": {
+    "repo": "Esmerubphire/astrbot_plugin_feiyu_voice",
+    "commit": "6e02fa44b0b88963c9bc551968825cecea74bf86",
+    "captured": [
+      {
+        "path": "README.md",
+        "url": "https://raw.githubusercontent.com/Esmerubphire/astrbot_plugin_feiyu_voice/6e02fa44b0b88963c9bc551968825cecea74bf86/README.md",
+        "sha256": "cb81adf51a0575c3f290f64f0681a9f1a6a4a5ad37b1f089f61753f312d74a8f",
+        "gitBlob": "0ad62e7c6c0639acc25d84487613d74974a38b41",
+        "bytes": 13168,
+        "observedAt": "2026-11-29T17:18:28.396Z"
+      },
+      {
+        "path": "server/README.md",
+        "url": "https://raw.githubusercontent.com/Esmerubphire/astrbot_plugin_feiyu_voice/6e02fa44b0b88963c9bc551968825cecea74bf86/server/README.md",
+        "sha256": "68b1fea3e8b4974d6fa5166e2d8a56b86f2fbd72722218aeeb3f747424db66d7",
+        "gitBlob": "f2e7932d99198b2641692ea78d819e344a6a7e2f",
+        "bytes": 2995,
+        "observedAt": "2026-11-29T17:18:28.381Z"
+      },
+      {
+        "path": "server/assets/singing/README.md",
+        "url": "https://raw.githubusercontent.com/Esmerubphire/astrbot_plugin_feiyu_voice/6e02fa44b0b88963c9bc551968825cecea74bf86/server/assets/singing/README.md",
+        "sha256": "46f09ee868030d31fe491d961369c8b6a258eb6d952aa9f371bdc85d1515ae32",
+        "gitBlob": "afd9327706ae18a8bb176102d62ca88f8b0a0682",
+        "bytes": 556,
+        "observedAt": "2026-11-29T17:18:28.359Z"
+      },
+      {
+        "path": "server/assets/singing/SoulX_LICENSE.txt",
+        "url": "https://raw.githubusercontent.com/Esmerubphire/astrbot_plugin_feiyu_voice/6e02fa44b0b88963c9bc551968825cecea74bf86/server/assets/singing/SoulX_LICENSE.txt",
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "gitBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+        "bytes": 11357,
+        "observedAt": "2026-11-29T17:18:28.362Z"
+      },
+      {
+        "path": "server/runtime_compat/Applio/LICENSE",
+        "url": "https://raw.githubusercontent.com/Esmerubphire/astrbot_plugin_feiyu_voice/6e02fa44b0b88963c9bc551968825cecea74bf86/server/runtime_compat/Applio/LICENSE",
+        "sha256": "72c54bda40795cf382097befa7f63d8c38c6adf9ceb9861e12424fc048d0f18a",
+        "gitBlob": "9293139b5e3995403f1fc31e7ac801b1601ec4b3",
+        "bytes": 1088,
+        "observedAt": "2026-11-29T17:18:28.362Z"
+      },
+      {
+        "path": "NOTICE.md",
+        "url": "https://raw.githubusercontent.com/Esmerubphire/astrbot_plugin_feiyu_voice/6e02fa44b0b88963c9bc551968825cecea74bf86/NOTICE.md",
+        "sha256": "f952a30d920c0db18e71fa55f7b60efba54846e52ca8f6dfd1b736ad381877d5",
+        "gitBlob": "e36996e199803a0d186a78c1489bd63103bda9bb",
+        "bytes": 644,
+        "observedAt": "2026-11-29T17:19:13.161Z"
+      },
+      {
+        "path": "COPYRIGHT.md",
+        "url": "https://raw.githubusercontent.com/Esmerubphire/astrbot_plugin_feiyu_voice/6e02fa44b0b88963c9bc551968825cecea74bf86/COPYRIGHT.md",
+        "sha256": "662c301210ecb93bf89f37889b8b8b0525d4ec03c1a8373c876fb1e78185e87a",
+        "gitBlob": "204aa095475d6d157961dbc9d47a7a0b9a6fba00",
+        "bytes": 1501,
+        "observedAt": "2026-11-29T17:20:03.173Z"
+      }
+    ],
+    "repositorySha256": "ecc52549c1539080d669a95a20e01deedb8fa8214cda0b415add4b07a2bc6411",
+    "treeSha256": "95a6a8bfb21107820bae9b6079b1c6fca8adbda0d25a1929b080a1b87c37fe7d",
+    "releasesSha256": "c513e3f1b9788fa8142628d33a282bca29dc2eb3af96454b512b04f5b0a9e916",
+    "releases": [
+      {
+        "tag": "v0.1.0",
+        "source": "https://github.com/Esmerubphire/astrbot_plugin_feiyu_voice/releases/tag/v0.1.0",
+        "assets": [
+          {
+            "file": "astrbot_plugin_feiyu_voice-v0.1.0.zip",
+            "url": "https://github.com/Esmerubphire/astrbot_plugin_feiyu_voice/releases/download/v0.1.0/astrbot_plugin_feiyu_voice-v0.1.0.zip",
+            "size": 6998,
+            "digest": "sha256:ff61361a4d0a7ab0e3fbd6971dacb54072430f88187488428937772fef7ce420"
+          },
+          {
+            "file": "astrbot_plugin_feiyu_voice-v0.1.0.zip.sha256",
+            "url": "https://github.com/Esmerubphire/astrbot_plugin_feiyu_voice/releases/download/v0.1.0/astrbot_plugin_feiyu_voice-v0.1.0.zip.sha256",
+            "size": 105,
+            "digest": "sha256:c82eddf03cd8496d9e0472a118ba192d9e6da37bba118be45bab346aa09ad0a6"
+          }
+        ]
+      }
+    ]
+  },
+  "release": {
+    "tag": "v0.1.0",
+    "source": "https://github.com/Esmerubphire/astrbot_plugin_feiyu_voice/releases/tag/v0.1.0",
+    "assets": [
+      {
+        "file": "astrbot_plugin_feiyu_voice-v0.1.0.zip",
+        "url": "https://github.com/Esmerubphire/astrbot_plugin_feiyu_voice/releases/download/v0.1.0/astrbot_plugin_feiyu_voice-v0.1.0.zip",
+        "size": 6998,
+        "digest": "sha256:ff61361a4d0a7ab0e3fbd6971dacb54072430f88187488428937772fef7ce420"
+      },
+      {
+        "file": "astrbot_plugin_feiyu_voice-v0.1.0.zip.sha256",
+        "url": "https://github.com/Esmerubphire/astrbot_plugin_feiyu_voice/releases/download/v0.1.0/astrbot_plugin_feiyu_voice-v0.1.0.zip.sha256",
+        "size": 105,
+        "digest": "sha256:c82eddf03cd8496d9e0472a118ba192d9e6da37bba118be45bab346aa09ad0a6"
+      }
+    ],
+    "files": [
+      {
+        "file": "astrbot_plugin_feiyu_voice-v0.1.0.zip",
+        "url": "https://github.com/Esmerubphire/astrbot_plugin_feiyu_voice/releases/download/v0.1.0/astrbot_plugin_feiyu_voice-v0.1.0.zip",
+        "size": 6998,
+        "digest": "sha256:ff61361a4d0a7ab0e3fbd6971dacb54072430f88187488428937772fef7ce420",
+        "sha256": "ff61361a4d0a7ab0e3fbd6971dacb54072430f88187488428937772fef7ce420",
+        "checkedAt": "2026-11-29T17:25:16.533Z"
+      },
+      {
+        "file": "astrbot_plugin_feiyu_voice-v0.1.0.zip.sha256",
+        "url": "https://github.com/Esmerubphire/astrbot_plugin_feiyu_voice/releases/download/v0.1.0/astrbot_plugin_feiyu_voice-v0.1.0.zip.sha256",
+        "size": 105,
+        "digest": "sha256:c82eddf03cd8496d9e0472a118ba192d9e6da37bba118be45bab346aa09ad0a6",
+        "sha256": "c82eddf03cd8496d9e0472a118ba192d9e6da37bba118be45bab346aa09ad0a6",
+        "checkedAt": "2026-11-29T17:25:16.503Z"
+      }
+    ],
+    "entries": [
+      "NOTICE.md",
+      "README.md",
+      "_conf_schema.json",
+      "client.py",
+      "main.py",
+      "metadata.yaml",
+      "requirements.txt"
+    ],
+    "weightsOrAudioIncluded": false
+  },
+  "provenance": {
+    "trainingSource": "星落落_oi",
+    "trainingSourceProfile": "https://space.bilibili.com/30584746/",
+    "authorizationScope": "training-for-this-project-as-stated-by-maintainer",
+    "locallyAuthoredLicense": "no-blanket-license-stated",
+    "trainingRecordingsIncluded": false
+  },
+  "demonstration": {
+    "path": "content/research/2026-11-30/bv1cbh56ker3.json",
+    "sha256": "e3c2e4e3e974cff40d29b0c49e65d81e64e5929db955b486e0b8da6b177d724a",
+    "kind": "browser-metadata-extract"
+  },
+  "relations": [
+    {
+      "role": "uploader-demonstration",
+      "title": "星落落_oi · 肥鱼音色演示",
+      "url": "https://www.bilibili.com/video/BV1cbH56KER3/"
+    },
+    {
+      "role": "training-materials-attribution",
+      "title": "星落落_oi · 原始音频与训练授权",
+      "url": "https://github.com/Esmerubphire/astrbot_plugin_feiyu_voice/blob/6e02fa44b0b88963c9bc551968825cecea74bf86/COPYRIGHT.md"
+    },
+    {
+      "role": "release-distribution-notice",
+      "title": "NOTICE.md",
+      "url": "https://github.com/Esmerubphire/astrbot_plugin_feiyu_voice/blob/6e02fa44b0b88963c9bc551968825cecea74bf86/NOTICE.md"
+    },
+    {
+      "role": "pinned-verified-release",
+      "title": "v0.1.0 · 源码包与 SHA-256",
+      "url": "https://github.com/Esmerubphire/astrbot_plugin_feiyu_voice/releases/tag/v0.1.0"
+    },
+    {
+      "role": "third-party-library-terms",
+      "title": "Applio · LICENSE",
+      "url": "https://github.com/Esmerubphire/astrbot_plugin_feiyu_voice/blob/6e02fa44b0b88963c9bc551968825cecea74bf86/server/runtime_compat/Applio/LICENSE"
+    },
+    {
+      "role": "third-party-library-terms",
+      "title": "SoulX-Singer · Apache-2.0",
+      "url": "https://github.com/Esmerubphire/astrbot_plugin_feiyu_voice/blob/6e02fa44b0b88963c9bc551968825cecea74bf86/server/assets/singing/SoulX_LICENSE.txt"
+    }
+  ]
+}

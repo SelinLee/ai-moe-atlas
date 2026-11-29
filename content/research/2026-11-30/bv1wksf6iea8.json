@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV1WKsF6iEA8/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1WKsF6iEA8",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:19:20.043Z",
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication time and cumulative likes. Creative references are attributed to the uploader or published rights holder.",
+  "metadata": {
+    "bvid": "BV1WKsF6iEA8",
+    "title": "十条回复发不出去，我念给你听",
+    "owner": {
+      "name": "饭团鱼电台",
+      "mid": 1440973696
+    },
+    "pubdate": 1794800786,
+    "duration": 48
+  },
+  "descriptionSha256": "a1e922d8ccaefcae7a13f79bf2bb0518cc032f776c6aa330f92c78106877ea87",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "饭团鱼电台",
+      "url": "https://space.bilibili.com/1440973696"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼 · 饭团鱼电台」",
+      "url": "https://space.bilibili.com/1440973696/lists/9389078?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9389078,
+    "position": 34,
+    "listedTitle": "杂谈 #27｜评论区发不出去，我念给你听",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SHnH6FEsR"
+  }
+}

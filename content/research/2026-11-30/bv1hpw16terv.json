@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV1HpW16tERv/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1HpW16tERv",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:19:15.364Z",
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication time and cumulative likes. Creative references are attributed to the uploader or published rights holder.",
+  "metadata": {
+    "bvid": "BV1HpW16tERv",
+    "title": "给大肥鱼100抽能出啊哈吗",
+    "owner": {
+      "name": "饭团鱼电台",
+      "mid": 1440973696
+    },
+    "pubdate": 1794377146,
+    "duration": 77
+  },
+  "descriptionSha256": "954681d8ba0153a4d4007d32a4507e8d59464961e44cfff19e3f95701a28e3a7",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "饭团鱼电台",
+      "url": "https://space.bilibili.com/1440973696"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼 · 饭团鱼电台」",
+      "url": "https://space.bilibili.com/1440973696/lists/9389078?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9389078,
+    "position": 28,
+    "listedTitle": "番外 #8｜给大肥鱼100抽能出啊哈吗",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SHnH6FEsR"
+  }
+}

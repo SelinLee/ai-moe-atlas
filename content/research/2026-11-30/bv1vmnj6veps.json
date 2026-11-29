@@ -1,0 +1,42 @@
+{
+  "url": "https://www.bilibili.com/video/BV1VmnJ6vEpS/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1VmnJ6vEpS",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:18:21.774Z",
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication time and cumulative likes. Creative references are attributed to the uploader or published rights holder.",
+  "metadata": {
+    "bvid": "BV1VmnJ6vEpS",
+    "title": "大肥鱼殴打屏幕半分钟",
+    "owner": {
+      "name": "邦多利素世",
+      "mid": 3546863001143933
+    },
+    "pubdate": 1792402010,
+    "duration": 30
+  },
+  "descriptionSha256": "8fc788ecd98a8c531fcde6090d8d9784055f3da805fbbddf245c783c4d78f62f",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "邦多利素世",
+      "url": "https://space.bilibili.com/3546863001143933"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼deepseek娘 · 邦多利素世」",
+      "url": "https://space.bilibili.com/3546863001143933/lists/9237612?type=season"
+    },
+    {
+      "role": "credited-character-design",
+      "title": "ZipZipPipe · 角色参考",
+      "url": "https://space.bilibili.com/4168597"
+    }
+  ],
+  "playlist": {
+    "id": 9237612,
+    "position": 75,
+    "listedTitle": "大肥鱼殴打屏幕半分钟",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wpak6gE3F"
+  }
+}

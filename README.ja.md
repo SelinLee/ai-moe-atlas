@@ -34,8 +34,8 @@
 [GLM 狐娘 · ZCode 版](https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md) · [Claude 娘「小克」· deslop 執筆カード](https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md) · [DeepSeek クジラ娘 · QQ チャット版](https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md)
 
 <!-- category-picks:songs -->
-**[🎵 楽曲](#songs)** · 296 曲\
-[人は猫 · 大肥魚カバー](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [我的悲伤是水做的 · 白竜娘の描き直し](https://www.bilibili.com/video/BV14Cnu64ErL/) · [At Last I See You · 星落落_oi のアニメ MV](https://www.bilibili.com/video/BV1zYac6HEa4/)
+**[🎵 楽曲](#songs)** · 297 曲\
+[人は猫 · 大肥魚カバー](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [我的悲伤是水做的 · 白竜娘の描き直し](https://www.bilibili.com/video/BV14Cnu64ErL/) · [魚の麦畑 · 飯団魚ラジオ](https://www.bilibili.com/video/BV1KKxk68ExV/)
 
 <!-- category-picks:stickers -->
 **[🗨️ スタンプとリアクション画像](#stickers)** · 15 件\
@@ -50,16 +50,16 @@
 [AI GIRLS · 初対面 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ · 吉田のハロウィン漫画](https://note.com/chatgpt_ysd/n/n43469edeace1) · [ヨシダ漫画 · AI がコメントして AI が返信する](https://note.com/chatgpt_ysd/n/n59dd5be7150b)
 
 <!-- category-picks:animations -->
-**[🎬 アニメ・動画二次創作](#animations)** · 2123 件\
-[チャット画面が彼女の世界のすべてだったら](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大きな魚のシェア生活 · 第2期1〜6話まとめ](https://www.bilibili.com/video/BV14F1uzPEPH/) · [大きな魚が帰りを待っている](https://www.bilibili.com/video/BV19pHi6UE1C/)
+**[🎬 アニメ・動画二次創作](#animations)** · 2244 件\
+[チャット画面が彼女の世界のすべてだったら](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大きな魚のシェア生活 · 第2期1〜6話まとめ](https://www.bilibili.com/video/BV14F1uzPEPH/) · [大きな魚がこっそり帰宅](https://www.bilibili.com/video/BV1BHH76BEYY/)
 
 <!-- category-picks:desktop-pets -->
-**[🐾 ペット・インタラクティブ作品](#desktop-pets)** · 266 プロジェクト\
-[dsh-TUI · ピクセルクジラ Deepy](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D コーディングペット](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [M78 星雲 · 大きな魚のウェブペット](https://sbzyc.com/static/fish-pet/NOTICE.html)
+**[🐾 ペット・インタラクティブ作品](#desktop-pets)** · 267 プロジェクト\
+[dsh-TUI · ピクセルクジラ Deepy](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D コーディングペット](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [肥魚ボイス · AstrBot 音声プラグイン](https://github.com/Esmerubphire/astrbot_plugin_feiyu_voice/blob/6e02fa44b0b88963c9bc551968825cecea74bf86/README.md)
 
 <!-- category-picks:sources -->
 **[📚 作者の作品と出典](#sources)** · 356 件\
-[上善无形 · クジラ娘の原作](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini ファミリー集合絵](https://www.bilibili.com/opus/1273349110528737288) · [大きな魚の一生 · 投稿者シリーズ](https://space.bilibili.com/30584746/lists/8943838?type=season)
+[上善无形 · クジラ娘の原作](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini ファミリー集合絵](https://www.bilibili.com/opus/1273349110528737288) · [邦多利素世 · 大きな魚のシリーズ](https://space.bilibili.com/3546863001143933/lists/9237612?type=season)
 
 <a id="references"></a>
 
@@ -168,6 +168,8 @@ Tokentaker キャラクター設定 · [DeepSeek](https://selinlee.github.io/ai-
 <a id="songs"></a>
 
 ### 🎵 楽曲
+
+飯団魚ラジオのオリジナルピアノ曲「魚の麦畑」を追加し、同じ投稿者の既存曲とあわせて掲載。 [魚の麦畑](https://selinlee.github.io/ai-moe-atlas/ja/songs/#a-fish-wheat-field) · [私には聞こえない](https://selinlee.github.io/ai-moe-atlas/ja/songs/#i-cant-hear-it)
 
 21曲を追加し、既存9曲に二次創作版を追加。ソロ、ミックス、アニメ MV を曲ごとにまとめ、カバーは確認した原曲へ案内。 [At Last I See You · 2つの版](https://selinlee.github.io/ai-moe-atlas/ja/songs/#at-last-i-see-you) · [Daisy Crown · 中国語版](https://selinlee.github.io/ai-moe-atlas/ja/songs/#daisy-crown) · [十年 · 原曲とカバー](https://selinlee.github.io/ai-moe-atlas/ja/songs/#eason-chan-ten-years) · [我听不到它 · オリジナルピアノ曲](https://selinlee.github.io/ai-moe-atlas/ja/songs/#i-cant-hear-it) · [Let Me Go · 各バージョン](https://selinlee.github.io/ai-moe-atlas/ja/songs/#let-me-go)
 
@@ -352,6 +354,8 @@ Workfine の制作回顧、カワムラ と Ali の AI 4コマなど、作者の
 
 ### 🎬 アニメ・動画二次創作
 
+二次創作121本を追加し、既存68本の累計いいねを更新。邦多利素世 と飯団魚ラジオのシリーズを全件掲載。候補17件は確認待ち。 [邦多利素世 · 全95本](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8C%E5%A4%A7%E8%82%A5%E9%B1%BCdeepseek%E5%A8%98%20%C2%B7%20%E9%82%A6%E5%A4%9A%E5%88%A9%E7%B4%A0%E4%B8%96%E3%80%8D) · [飯団魚ラジオ · 全48本](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8C%E5%A4%A7%E8%82%A5%E9%B1%BC%20%C2%B7%20%E9%A5%AD%E5%9B%A2%E9%B1%BC%E7%94%B5%E5%8F%B0%E3%80%8D) · [Kanasuke_ · ロボット掃除機の短編](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1e7xb6yeba) · [いいね観測記録](content/research/2026-11-30/bilibili-cumulative-likes-november-30-bandoli-and-riceball.json)
+
 二次創作72本を追加し、既存56本の累計いいねを更新。星落落_oi のシリーズから46本がランク入り。候補16件は確認待ち。 [星落落_oi · 大きな魚の一生](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8C%E5%A4%A7%E8%82%A5%E9%B1%BC%E5%AE%8C%E6%95%B4%E7%9A%84%E4%B8%80%E7%94%9F%20%C2%B7%20%E6%98%9F%E8%90%BD%E8%90%BD%E3%80%8D) · [飯団魚ラジオ · 13本](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8C%E5%A4%A7%E8%82%A5%E9%B1%BC%20%C2%B7%20%E9%A5%AD%E5%9B%A2%E9%B1%BC%E7%94%B5%E5%8F%B0%E3%80%8D) · [邦多利素世 · 13本](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8C%E5%A4%A7%E8%82%A5%E9%B1%BCdeepseek%E5%A8%98%20%C2%B7%20%E9%82%A6%E5%A4%9A%E5%88%A9%E7%B4%A0%E4%B8%96%E3%80%8D) · [いいね観測記録](content/research/2026-11-30/bilibili-cumulative-likes-november-30-xingluoluo-and-fan-music.json)
 
 二次創作33件を追加し、既存63件の累計いいねを更新。候補16件は確認待ち。 [小さな魚 · 全24本](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8C%E5%B0%8F%E8%82%A5%E9%B1%BC%20%C2%B7%20%E6%88%91%E7%9C%9F%E7%9A%84%E4%BC%9A%E5%96%9C%E6%AC%A2%E4%BD%A0%E3%80%8D) · [星澈総合学園 · 大きな魚編](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8C%E6%98%9F%E6%BE%88%E7%BB%BC%E5%90%88%E5%AD%A6%E5%9B%AD%E3%80%8D) · [家有苍満 · 全5本](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8C%E5%AE%B6%E6%9C%89%E8%8B%8D%E6%BB%A1%E3%80%8D) · [いいね観測記録](content/research/2026-11-30/bilibili-cumulative-likes-november-30-little-fat-fish-and-xingche.json)
@@ -467,6 +471,8 @@ Claude の短編やインタラクティブ動画、カバーを含む27件を�
 
 ### 🐾 ペット・インタラクティブ作品
 
+音声モデル学習の許諾記録、各コンポーネントのライセンス、v0.1.0 ソース ZIP の SHA-256 を照合。 [固定版と利用条件](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#esmerubphire-feiyu-voice)
+
 ウェブペットの公開素材説明と変換マニフェストを掲載。記載の Git コミットで上流 WebM 15本を照合。 [ウェブペットと上流素材](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#m78-whale-girl-web-pet)
 
 Tamagent と Pixie を追加し、スプライトシート7枚を照合。Tamagent のオリジナルペット5匹には個別に CC0 1.0 が付く。 [Tamagent](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#lukamaga-tamagent) · [Pixie](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#chris8510-pixie)
@@ -528,7 +534,7 @@ dsh-TUI、Table Fridge、BigFatFish など5件を追加。dsh-TUI は Star 8,353
 | 9 | [デスクトップ大きな魚 · dsh-pet-indesktop](https://github.com/MerZlin/dsh-pet-indesktop/blob/34d810b1eadd98d00e7cb9b3b51428a45b5bf03e/README.md) | [3,396](https://github.com/MerZlin/dsh-pet-indesktop) |
 | 10 | [Claude Desktop Buddy · 公式ハードウェア例](https://github.com/anthropics/claude-desktop-buddy/blob/a280c6421931431ba6905aee9d2b50b2bfd8c103/README.md) | [2,733](https://github.com/anthropics/claude-desktop-buddy) |
 
-[ペット・インタラクティブ作品の全順位を見る](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive) · [Star 数の確認記録](content/research/2026-11-30/github-interactive-stars-november-30-tamagent-and-pixie.json)
+[ペット・インタラクティブ作品の全順位を見る](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive) · [Star 数の確認記録](content/research/2026-11-30/github-interactive-stars-november-30-feiyu-voice.json)
 
 <!-- interactive-ranking:end -->
 
@@ -573,6 +579,8 @@ Hermes ペットと macOS スプライト版などを固定版の資料ととも
 <a id="sources"></a>
 
 ### 📚 作者の作品と出典
+
+2つのシリーズを Bilibili の掲載順で収録。「恋鱼不行」が参照する「わたなれ」第6話と、短編の楽曲出典を追加。 [邦多利素世 · 掲載順](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#bandoli-soyo-fat-fish-creator-playlist) · [飯団魚ラジオ · 掲載順](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#riceball-fish-radio-creator-playlist) · [恋鱼不行 · 原作の出典](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1vz4368ebf)
 
 投稿者4人のシリーズを掲載順で整理。壁紙、スタンプ、イラストの原投稿も出典に掲載。 [星落落_oi · 全47本](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#xingluoluo-fat-fish-life-playlist) · [この大きな魚め · 全14本](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#jingjing-owner-you-fat-fish-playlist) · [飯団魚ラジオ · 投稿者シリーズ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#riceball-fish-radio-creator-playlist) · [邦多利素世 · 投稿者シリーズ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#bandoli-soyo-fat-fish-creator-playlist)
 

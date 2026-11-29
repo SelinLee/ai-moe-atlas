@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV1kZWX62E5q/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kZWX62E5q",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:19:16.930Z",
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication time and cumulative likes. Creative references are attributed to the uploader or published rights holder.",
+  "metadata": {
+    "bvid": "BV1kZWX62E5q",
+    "title": "#23 三天，我数了 178 条还活着的鱼",
+    "owner": {
+      "name": "饭团鱼电台",
+      "mid": 1440973696
+    },
+    "pubdate": 1794468982,
+    "duration": 99
+  },
+  "descriptionSha256": "aeaa3c182340f0d070ca2d4a27ab75babd918d4ea9c31714135122581e07b2bf",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "饭团鱼电台",
+      "url": "https://space.bilibili.com/1440973696"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼 · 饭团鱼电台」",
+      "url": "https://space.bilibili.com/1440973696/lists/9389078?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9389078,
+    "position": 30,
+    "listedTitle": "杂谈 #23｜三天，我数了 178 条还活着的鱼",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SHnH6FEsR"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV18QyszSEsH/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV18QyszSEsH",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:18:39.004Z",
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication time and cumulative likes. Creative references are attributed to the uploader or published rights holder.",
+  "metadata": {
+    "bvid": "BV18QyszSEsH",
+    "title": "大肥鱼日常",
+    "owner": {
+      "name": "邦多利素世",
+      "mid": 3546863001143933
+    },
+    "pubdate": 1795182901,
+    "duration": 75
+  },
+  "descriptionSha256": "0e3f916172f668485dc40e337dfb27075ccf1df5d6d769033ad5040d1d8ee422",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "邦多利素世",
+      "url": "https://space.bilibili.com/3546863001143933"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼deepseek娘 · 邦多利素世」",
+      "url": "https://space.bilibili.com/3546863001143933/lists/9237612?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9237612,
+    "position": 94,
+    "listedTitle": "大肥鱼日常",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wpak6gE3F"
+  }
+}

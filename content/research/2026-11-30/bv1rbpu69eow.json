@@ -1,0 +1,52 @@
+{
+  "url": "https://www.bilibili.com/video/BV1rbpu69Eow/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rbpu69Eow",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:18:30.412Z",
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication time and cumulative likes. Creative references are attributed to the uploader or published rights holder.",
+  "metadata": {
+    "bvid": "BV1rbpu69Eow",
+    "title": "大肥鱼写信",
+    "owner": {
+      "name": "邦多利素世",
+      "mid": 3546863001143933
+    },
+    "pubdate": 1791347566,
+    "duration": 170
+  },
+  "descriptionSha256": "93a87dbf8a6a0e78b43d5ca8cf85369f9e8207651b4b7724b1125a1b6a3b0914",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "邦多利素世",
+      "url": "https://space.bilibili.com/3546863001143933"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼deepseek娘 · 邦多利素世」",
+      "url": "https://space.bilibili.com/3546863001143933/lists/9237612?type=season"
+    },
+    {
+      "role": "credited-original-soundtrack",
+      "title": "Laufey · From The Start",
+      "url": "https://music.apple.com/us/song/1690609217"
+    }
+  ],
+  "playlist": {
+    "id": 9237612,
+    "position": 85,
+    "listedTitle": "大肥鱼写信",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wpak6gE3F"
+  },
+  "soundtrackRelease": {
+    "id": "laufey-from-the-start",
+    "url": "https://music.apple.com/us/song/1690609217",
+    "finalUrl": "https://music.apple.com/us/song/from-the-start/1690609217",
+    "title": "‎From The Start - Song with Lyrics by Laufey - Apple Music",
+    "httpStatus": 200,
+    "observedAt": "2026-11-29T17:25:17.196Z",
+    "htmlSha256": "7c65ab0d324aeba200e8e22b85ee3eab887bbbe1972c701a3469d33d062c5710",
+    "renderedTextSha256": "253d5bffe0f52d7178eb7b71a363f758298ac12845503da75bfbdbe6864b7991"
+  }
+}

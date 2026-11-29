@@ -1,0 +1,36 @@
+{
+  "url": "https://www.bilibili.com/video/BV1E7xb6yEBa/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1E7xb6yEBa",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:21:51.489Z",
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication time and cumulative likes. Creative references are attributed to the uploader or published rights holder.",
+  "metadata": {
+    "bvid": "BV1E7xb6yEBa",
+    "title": "大肥鱼大战扫地机器人怪兽",
+    "owner": {
+      "name": "Kanasuke_",
+      "mid": 3546761083751172
+    },
+    "pubdate": 1793540317,
+    "duration": 31
+  },
+  "descriptionSha256": "187a74ff8236d11e945e7792ec3a0da9d06d75e2eacd0d785677793f74027723",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "Kanasuke_",
+      "url": "https://space.bilibili.com/3546761083751172"
+    },
+    {
+      "role": "credited-character-design",
+      "title": "ZipZipPipe · 角色参考",
+      "url": "https://space.bilibili.com/4168597"
+    },
+    {
+      "role": "credited-character-origin",
+      "title": "上善无形 · 溟月",
+      "url": "https://www.bilibili.com/opus/1231977657712771073"
+    }
+  ]
+}

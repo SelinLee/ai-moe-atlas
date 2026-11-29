@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV1m64q69E7X/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1m64q69E7X",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:18:33.855Z",
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication time and cumulative likes. Creative references are attributed to the uploader or published rights holder.",
+  "metadata": {
+    "bvid": "BV1m64q69E7X",
+    "title": "一堆意义不明の大肥鱼视频",
+    "owner": {
+      "name": "邦多利素世",
+      "mid": 3546863001143933
+    },
+    "pubdate": 1793961872,
+    "duration": 109
+  },
+  "descriptionSha256": "d6d1110145d7a0a58e559505e984121331cd3cb8b5af9ee498bb03dc2a2eebb7",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "邦多利素世",
+      "url": "https://space.bilibili.com/3546863001143933"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼deepseek娘 · 邦多利素世」",
+      "url": "https://space.bilibili.com/3546863001143933/lists/9237612?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9237612,
+    "position": 89,
+    "listedTitle": "一堆意义不明の大肥鱼视频",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wpak6gE3F"
+  }
+}

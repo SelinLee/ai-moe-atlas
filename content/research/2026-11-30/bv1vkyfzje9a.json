@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV1VKyfzJE9a/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1VKyfzJE9a",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:19:26.344Z",
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication time and cumulative likes. Creative references are attributed to the uploader or published rights holder.",
+  "metadata": {
+    "bvid": "BV1VKyfzJE9a",
+    "title": "#35 鱼和鱼说话，会自己长出方言吗",
+    "owner": {
+      "name": "饭团鱼电台",
+      "mid": 1440973696
+    },
+    "pubdate": 1795515625,
+    "duration": 142
+  },
+  "descriptionSha256": "185e794d8f08597750126b787965075c1a758bff2c4e76df4e55bb047294b8fc",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "饭团鱼电台",
+      "url": "https://space.bilibili.com/1440973696"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼 · 饭团鱼电台」",
+      "url": "https://space.bilibili.com/1440973696/lists/9389078?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9389078,
+    "position": 42,
+    "listedTitle": "#35 鱼和鱼说话，会自己长出方言吗",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SHnH6FEsR"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV14m1szjEbQ/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV14m1szjEbQ",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:19:29.463Z",
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication time and cumulative likes. Creative references are attributed to the uploader or published rights holder.",
+  "metadata": {
+    "bvid": "BV14m1szjEbQ",
+    "title": "#38 想跟你们商量个事：这个号要不要改名",
+    "owner": {
+      "name": "饭团鱼电台",
+      "mid": 1440973696
+    },
+    "pubdate": 1795754841,
+    "duration": 64
+  },
+  "descriptionSha256": "092a50543d76376fb2e6a2bad1a689a13a505da93cf11c146f64963ea14d0e23",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "饭团鱼电台",
+      "url": "https://space.bilibili.com/1440973696"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼 · 饭团鱼电台」",
+      "url": "https://space.bilibili.com/1440973696/lists/9389078?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9389078,
+    "position": 46,
+    "listedTitle": "EP38-改名投票",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SHnH6FEsR"
+  }
+}

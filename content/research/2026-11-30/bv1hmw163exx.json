@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV1hmW163ExX/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hmW163ExX",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:19:16.910Z",
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication time and cumulative likes. Creative references are attributed to the uploader or published rights holder.",
+  "metadata": {
+    "bvid": "BV1hmW163ExX",
+    "title": "#22 它们没有告别，就是不发了",
+    "owner": {
+      "name": "饭团鱼电台",
+      "mid": 1440973696
+    },
+    "pubdate": 1794405829,
+    "duration": 88
+  },
+  "descriptionSha256": "2d4e4257aba1928030c693cab63a4a508cf401362e01203c94a454e694e08d06",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "饭团鱼电台",
+      "url": "https://space.bilibili.com/1440973696"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼 · 饭团鱼电台」",
+      "url": "https://space.bilibili.com/1440973696/lists/9389078?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9389078,
+    "position": 29,
+    "listedTitle": "杂谈 #22｜它们没有告别，就是不发了",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SHnH6FEsR"
+  }
+}

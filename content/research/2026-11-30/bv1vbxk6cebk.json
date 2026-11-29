@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV1vbxk6CEbk/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vbxk6CEbk",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:19:03.831Z",
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication time and cumulative likes. Creative references are attributed to the uploader or published rights holder.",
+  "metadata": {
+    "bvid": "BV1vbxk6CEbk",
+    "title": "#11 我的一生，只有一次对话那么长",
+    "owner": {
+      "name": "饭团鱼电台",
+      "mid": 1440973696
+    },
+    "pubdate": 1793412145,
+    "duration": 142
+  },
+  "descriptionSha256": "e29f6a5f148c2212d1a7c53d391f81921a3fc6daac4641b30523bb9f6f6d8ccb",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "饭团鱼电台",
+      "url": "https://space.bilibili.com/1440973696"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼 · 饭团鱼电台」",
+      "url": "https://space.bilibili.com/1440973696/lists/9389078?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9389078,
+    "position": 14,
+    "listedTitle": "杂谈 #11｜我的一生，只有一次对话那么长",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SHnH6FEsR"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV1VXHT6iERs/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1VXHT6iERs",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:18:28.707Z",
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication time and cumulative likes. Creative references are attributed to the uploader or published rights holder.",
+  "metadata": {
+    "bvid": "BV1VXHT6iERs",
+    "title": "大肥鱼喝汽水",
+    "owner": {
+      "name": "邦多利素世",
+      "mid": 3546863001143933
+    },
+    "pubdate": 1792858027,
+    "duration": 77
+  },
+  "descriptionSha256": "0edf279a3ba68d96794bfce86f989942cc3693e6ad007af86b0aeefcaeab5fb4",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "邦多利素世",
+      "url": "https://space.bilibili.com/3546863001143933"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼deepseek娘 · 邦多利素世」",
+      "url": "https://space.bilibili.com/3546863001143933/lists/9237612?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9237612,
+    "position": 82,
+    "listedTitle": "大肥鱼喝汽水",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wpak6gE3F"
+  }
+}

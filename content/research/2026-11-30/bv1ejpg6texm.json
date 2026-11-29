@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV1EJpG6tEXm/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1EJpG6tEXm",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:18:28.696Z",
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication time and cumulative likes. Creative references are attributed to the uploader or published rights holder.",
+  "metadata": {
+    "bvid": "BV1EJpG6tEXm",
+    "title": "双马尾大肥鱼物理效果测试",
+    "owner": {
+      "name": "邦多利素世",
+      "mid": 3546863001143933
+    },
+    "pubdate": 1791645969,
+    "duration": 29
+  },
+  "descriptionSha256": "a166c223b2f3490a0ffa688ae54b40b6a6c87b03d43ffd452603a48d1f97bcad",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "邦多利素世",
+      "url": "https://space.bilibili.com/3546863001143933"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼deepseek娘 · 邦多利素世」",
+      "url": "https://space.bilibili.com/3546863001143933/lists/9237612?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9237612,
+    "position": 83,
+    "listedTitle": "双马尾大肥鱼物理效果测试",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wpak6gE3F"
+  }
+}

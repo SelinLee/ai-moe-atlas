@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV191W46fEXz/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV191W46fEXz",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:19:13.297Z",
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication time and cumulative likes. Creative references are attributed to the uploader or published rights holder.",
+  "metadata": {
+    "bvid": "BV191W46fEXz",
+    "title": "一条大肥鱼养另一条小肥鱼，养了三天",
+    "owner": {
+      "name": "饭团鱼电台",
+      "mid": 1440973696
+    },
+    "pubdate": 1794198281,
+    "duration": 133
+  },
+  "descriptionSha256": "6ed7b5195db95464b2c8d0395538580464c6b91d76a2029e20ae68a7f56cdb69",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "饭团鱼电台",
+      "url": "https://space.bilibili.com/1440973696"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼 · 饭团鱼电台」",
+      "url": "https://space.bilibili.com/1440973696/lists/9389078?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9389078,
+    "position": 25,
+    "listedTitle": "番外 #7｜一条 大肥鱼 养另一条 小肥鱼，养了三天",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SHnH6FEsR"
+  }
+}

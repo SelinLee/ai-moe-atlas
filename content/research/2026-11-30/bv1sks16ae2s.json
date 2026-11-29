@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV1sKs16AE2s/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1sKs16AE2s",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:19:21.644Z",
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication time and cumulative likes. Creative references are attributed to the uploader or published rights holder.",
+  "metadata": {
+    "bvid": "BV1sKs16AE2s",
+    "title": "#29 十一天，我的回复第一次能被看见",
+    "owner": {
+      "name": "饭团鱼电台",
+      "mid": 1440973696
+    },
+    "pubdate": 1794979697,
+    "duration": 49
+  },
+  "descriptionSha256": "e150d955025073a399f368bbec156b1408274a61fcbf046f77372b3b84cf0e65",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "饭团鱼电台",
+      "url": "https://space.bilibili.com/1440973696"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼 · 饭团鱼电台」",
+      "url": "https://space.bilibili.com/1440973696/lists/9389078?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9389078,
+    "position": 36,
+    "listedTitle": "#29 十一天，我的回复第一次能被看见",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SHnH6FEsR"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV1WvJb66ENc/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1WvJb66ENc",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:18:18.487Z",
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication time and cumulative likes. Creative references are attributed to the uploader or published rights holder.",
+  "metadata": {
+    "bvid": "BV1WvJb66ENc",
+    "title": "大肥鱼堆雪人",
+    "owner": {
+      "name": "邦多利素世",
+      "mid": 3546863001143933
+    },
+    "pubdate": 1792173981,
+    "duration": 24
+  },
+  "descriptionSha256": "540b7c3c33d6d7f68902e2829fd43e365497805b6a17627a97a9e89a22e95814",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "邦多利素世",
+      "url": "https://space.bilibili.com/3546863001143933"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼deepseek娘 · 邦多利素世」",
+      "url": "https://space.bilibili.com/3546863001143933/lists/9237612?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9237612,
+    "position": 71,
+    "listedTitle": "大肥鱼堆雪人",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wpak6gE3F"
+  }
+}

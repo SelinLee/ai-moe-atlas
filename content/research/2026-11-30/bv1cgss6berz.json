@@ -1,0 +1,52 @@
+{
+  "url": "https://www.bilibili.com/video/BV1cGss6BERz/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1cGss6BERz",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:18:37.140Z",
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication time and cumulative likes. Creative references are attributed to the uploader or published rights holder.",
+  "metadata": {
+    "bvid": "BV1cGss6BERz",
+    "title": "大肥鱼日常",
+    "owner": {
+      "name": "邦多利素世",
+      "mid": 3546863001143933
+    },
+    "pubdate": 1794756048,
+    "duration": 129
+  },
+  "descriptionSha256": "91169450de9f5444f6cd837e0e8d27d262c689d8b961936d0ff486846f316555",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "邦多利素世",
+      "url": "https://space.bilibili.com/3546863001143933"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼deepseek娘 · 邦多利素世」",
+      "url": "https://space.bilibili.com/3546863001143933/lists/9237612?type=season"
+    },
+    {
+      "role": "credited-original-soundtrack",
+      "title": "Falcom Sound Team jdk · 異郷の空",
+      "url": "https://www.falcom.co.jp/music-data/sen-ost"
+    }
+  ],
+  "playlist": {
+    "id": 9237612,
+    "position": 93,
+    "listedTitle": "大肥鱼日常",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wpak6gE3F"
+  },
+  "soundtrackRelease": {
+    "id": "falcom-foreign-sky",
+    "url": "https://www.falcom.co.jp/music-data/sen-ost",
+    "finalUrl": "https://www.falcom.co.jp/music-data/sen-ost",
+    "title": "英雄伝説 閃の軌跡 オリジナルサウンドトラック | 日本ファルコム 公式サイト",
+    "httpStatus": 200,
+    "observedAt": "2026-11-29T17:25:18.211Z",
+    "htmlSha256": "7dbd01bba8423fc0d120b5a03f732f4baffdeec8253be6591031b4312803e1a9",
+    "renderedTextSha256": "e52364f60abb8160574c801c09d9531239f9ec21ac9a5979c19080868d57bd31"
+  }
+}

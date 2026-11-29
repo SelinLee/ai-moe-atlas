@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV1zBxX67Euc/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zBxX67Euc",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:18:31.995Z",
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication time and cumulative likes. Creative references are attributed to the uploader or published rights holder.",
+  "metadata": {
+    "bvid": "BV1zBxX67Euc",
+    "title": "抢大肥鱼饼干",
+    "owner": {
+      "name": "邦多利素世",
+      "mid": 3546863001143933
+    },
+    "pubdate": 1793798970,
+    "duration": 21
+  },
+  "descriptionSha256": "ea9cc38c0901fbf93a0c203cd7efb02090e8a6ed1cf9b0271c9f34e3aa5eb2db",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "邦多利素世",
+      "url": "https://space.bilibili.com/3546863001143933"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼deepseek娘 · 邦多利素世」",
+      "url": "https://space.bilibili.com/3546863001143933/lists/9237612?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9237612,
+    "position": 87,
+    "listedTitle": "抢大肥鱼饼干",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wpak6gE3F"
+  }
+}

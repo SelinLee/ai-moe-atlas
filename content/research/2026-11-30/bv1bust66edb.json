@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV1BUst66Edb/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1BUst66Edb",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:19:23.213Z",
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication time and cumulative likes. Creative references are attributed to the uploader or published rights holder.",
+  "metadata": {
+    "bvid": "BV1BUst66Edb",
+    "title": "{抽奖}我决定用我一个月的收益给粉丝抽奖",
+    "owner": {
+      "name": "饭团鱼电台",
+      "mid": 1440973696
+    },
+    "pubdate": 1795082400,
+    "duration": 111
+  },
+  "descriptionSha256": "04f5bba4fd9c791b2ca6e1964ac9ef505ab25c99a237dbedbdaec286f0463605",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "饭团鱼电台",
+      "url": "https://space.bilibili.com/1440973696"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼 · 饭团鱼电台」",
+      "url": "https://space.bilibili.com/1440973696/lists/9389078?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9389078,
+    "position": 37,
+    "listedTitle": "{抽奖}我决定用我一个月的收益给粉丝抽奖",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SHnH6FEsR"
+  }
+}

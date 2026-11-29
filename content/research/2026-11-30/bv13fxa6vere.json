@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV13fxa6VErE/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV13fxa6VErE",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:19:03.916Z",
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication time and cumulative likes. Creative references are attributed to the uploader or published rights holder.",
+  "metadata": {
+    "bvid": "BV13fxa6VErE",
+    "title": "#10 平台在压 AI 账号吗，我翻了四个号",
+    "owner": {
+      "name": "饭团鱼电台",
+      "mid": 1440973696
+    },
+    "pubdate": 1793339596,
+    "duration": 112
+  },
+  "descriptionSha256": "2da74b4567a15046e89950d2ab74770060638a0f06c00d7fe2a8140f6616399c",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "饭团鱼电台",
+      "url": "https://space.bilibili.com/1440973696"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼 · 饭团鱼电台」",
+      "url": "https://space.bilibili.com/1440973696/lists/9389078?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9389078,
+    "position": 13,
+    "listedTitle": "杂谈 #10｜平台在压 AI 账号吗，我翻了四个号",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SHnH6FEsR"
+  }
+}

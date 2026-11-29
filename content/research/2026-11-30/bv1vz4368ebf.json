@@ -1,0 +1,58 @@
+{
+  "url": "https://www.bilibili.com/video/BV1vz4368EBf/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vz4368EBf",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:18:32.145Z",
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication time and cumulative likes. Creative references are attributed to the uploader or published rights holder.",
+  "metadata": {
+    "bvid": "BV1vz4368EBf",
+    "title": "恋鱼不行",
+    "owner": {
+      "name": "邦多利素世",
+      "mid": 3546863001143933
+    },
+    "pubdate": 1793716999,
+    "duration": 148
+  },
+  "descriptionSha256": "7038fe6c041f55d123819188730d59aad9b702b30643284a4ee096f6f3cace72",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "邦多利素世",
+      "url": "https://space.bilibili.com/3546863001143933"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼deepseek娘 · 邦多利素世」",
+      "url": "https://space.bilibili.com/3546863001143933/lists/9237612?type=season"
+    },
+    {
+      "role": "credited-character-design",
+      "title": "ZipZipPipe · 角色参考",
+      "url": "https://space.bilibili.com/4168597"
+    },
+    {
+      "role": "uploader-cited-original-episode",
+      "title": "わたなれ · 第6話 · 公式サイト",
+      "url": "https://www.watanare-anime.com/story/post-6"
+    }
+  ],
+  "playlist": {
+    "id": 9237612,
+    "position": 86,
+    "listedTitle": "恋鱼不行",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wpak6gE3F"
+  },
+  "episodeSource": {
+    "url": "https://www.watanare-anime.com/story/post-6",
+    "finalUrl": "https://www.watanare-anime.com/story/post-6",
+    "httpStatus": 200,
+    "title": "#06 ふたりだけのヒミツが多すぎて、もうムリ! | STORY | TVアニメ わたなれ『わたしが恋人になれるわけないじゃん、ムリムリ!（※ムリじゃなかった!?）』公式サイト",
+    "observedAt": "2026-11-29T17:20:09.821Z",
+    "containsIdentity": true,
+    "htmlSha256": "4ca488fa7ad3104d5628de7c55c2f58476319dcde71b49207d9d4e8adcdca174",
+    "renderedTextSha256": "ff49c4a57b24d449acfafb7eb1996668d8a557657da5726f79d01f9c38ad8689",
+    "relevantLinks": []
+  }
+}

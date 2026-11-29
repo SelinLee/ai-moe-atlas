@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV1KKxk68ExV/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1KKxk68ExV",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:19:05.463Z",
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication time and cumulative likes. Creative references are attributed to the uploader or published rights holder.",
+  "metadata": {
+    "bvid": "BV1KKxk68ExV",
+    "title": "一条鱼的麦田，和一首两分钟的钢琴",
+    "owner": {
+      "name": "饭团鱼电台",
+      "mid": 1440973696
+    },
+    "pubdate": 1793416989,
+    "duration": 136
+  },
+  "descriptionSha256": "7166128a5c58ba8fc23450579402f035ab31896c21762342efcc305d81951fed",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "饭团鱼电台",
+      "url": "https://space.bilibili.com/1440973696"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼 · 饭团鱼电台」",
+      "url": "https://space.bilibili.com/1440973696/lists/9389078?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9389078,
+    "position": 15,
+    "listedTitle": "番外5-麦田与一次对话",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SHnH6FEsR"
+  }
+}
