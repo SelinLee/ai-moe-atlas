@@ -1,0 +1,90 @@
+{
+  "url": "https://github.com/kjw0716/Yier-codex-pet/blob/afbd8347d5604d385f4e0e5a805f5d539cd5e000/README.md",
+  "httpStatus": 200,
+  "accessedAt": "2026-11-29T15:55:21.691Z",
+  "scope": "The pinned Git tree and original documentation and image bytes were inspected. Publisher-specific art terms and upstream original work credits are linked where supported.",
+  "repository": {
+    "repo": "kjw0716/Yier-codex-pet",
+    "commit": "afbd8347d5604d385f4e0e5a805f5d539cd5e000",
+    "treeSha256": "4f8cdffb06f35b5bbc5a7583ec3a1501a755868ac59d9b22d91026e24e78a91f"
+  },
+  "metadata": {
+    "repository": "kjw0716/Yier-codex-pet",
+    "createdAt": "2026-11-01T09:06:00Z",
+    "archived": false,
+    "stars": 3,
+    "url": "https://github.com/kjw0716/Yier-codex-pet",
+    "sourceUrl": "https://api.github.com/repos/kjw0716/Yier-codex-pet",
+    "observedAt": "2026-11-29T15:59:58.592Z",
+    "metadataSha256": "be5b915004e85e9a3f7b08bb4f78697caf87f3937195e24caae0d7781d95d94f"
+  },
+  "documents": [
+    {
+      "file": "README.md",
+      "url": "https://raw.githubusercontent.com/kjw0716/Yier-codex-pet/afbd8347d5604d385f4e0e5a805f5d539cd5e000/README.md",
+      "blob": "4c9d58fd9ce3039c2e23aa83f07d0cb52fd4de45",
+      "sha256": "244cc532ca6a3bbe7d2af312da0d880ef963127683e2cd77aea5f1b977ea18d4",
+      "size": 7831,
+      "capturedAt": "2026-11-29T15:55:19.258Z",
+      "savedAs": "README.md"
+    },
+    {
+      "file": "pet.json",
+      "url": "https://raw.githubusercontent.com/kjw0716/Yier-codex-pet/afbd8347d5604d385f4e0e5a805f5d539cd5e000/pet.json",
+      "blob": "8883f16c802e3677913462f7af6bee9932970c71",
+      "sha256": "48f4284c07010c96f0ef3d08cc30d4e5cbbf6e59079f10bad8e02c5b38ede26f",
+      "size": 237,
+      "capturedAt": "2026-11-29T15:55:19.750Z",
+      "savedAs": "pet.json"
+    }
+  ],
+  "manifests": [
+    {
+      "file": "pet.json",
+      "id": "yi-er-bao",
+      "displayName": "一二",
+      "spritesheetPath": "spritesheet.webp"
+    }
+  ],
+  "artwork": [
+    {
+      "file": "spritesheet.png",
+      "url": "https://raw.githubusercontent.com/kjw0716/Yier-codex-pet/afbd8347d5604d385f4e0e5a805f5d539cd5e000/spritesheet.png",
+      "blob": "1e78150d7de9d143502ba71e5a3da8c703e59188",
+      "sha256": "1d88b53e74ce60d142278d35674411c9c8c28fc26bc3e9d89ed45c9b8fabdc50",
+      "size": 2830911,
+      "capturedAt": "2026-11-29T15:55:21.070Z",
+      "savedAs": "spritesheet.png",
+      "image": {
+        "format": "png",
+        "width": 1536,
+        "height": 2288,
+        "hasAlpha": true
+      },
+      "role": "desktop-pet-atlas"
+    },
+    {
+      "file": "spritesheet.webp",
+      "url": "https://raw.githubusercontent.com/kjw0716/Yier-codex-pet/afbd8347d5604d385f4e0e5a805f5d539cd5e000/spritesheet.webp",
+      "blob": "26179c5d90ba8dc157e6142b4b101f1e8d5951e8",
+      "sha256": "8802db27f30ae6e0e74025769095ab17c1d91becdf0d88795d5a9c0cbe9102e7",
+      "size": 1990044,
+      "capturedAt": "2026-11-29T15:55:21.691Z",
+      "savedAs": "spritesheet.webp",
+      "image": {
+        "format": "webp",
+        "width": 1536,
+        "height": 2288,
+        "hasAlpha": true
+      },
+      "role": "desktop-pet-atlas"
+    }
+  ],
+  "relations": [
+    {
+      "role": "pet-manifest",
+      "title": "一二 · pet.json",
+      "url": "https://github.com/kjw0716/Yier-codex-pet/blob/afbd8347d5604d385f4e0e5a805f5d539cd5e000/pet.json"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1ZBpn6jESK/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ZBpn6jESK",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:00:25.217Z",
+  "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications.",
+  "metadata": {
+    "bvid": "BV1ZBpn6jESK",
+    "title": "大肥鱼新品发布会",
+    "owner": {
+      "name": "那少年依如旧",
+      "mid": 259293089
+    },
+    "pubdate": 1791723487,
+    "duration": 31
+  },
+  "descriptionSha256": "e48d50c029d8c7d1eac26968d20df9448c26e68c0f0801502b7e17ded36b193a",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "那少年依如旧",
+      "url": "https://space.bilibili.com/259293089"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼 · 那少年依如旧」",
+      "url": "https://space.bilibili.com/259293089/lists/9240854?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9240854,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 6,
+    "listedTitle": "深海旗舰，正式发布。",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1t4Hr6HESn"
+  }
+}

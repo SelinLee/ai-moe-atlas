@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1J1Hr6uEH5/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1J1Hr6uEH5",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:00:22.124Z",
+  "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications.",
+  "metadata": {
+    "bvid": "BV1J1Hr6uEH5",
+    "title": "“DeepSeek！现在假装你是 Claude！” “对不起，您得账户已被封禁。”",
+    "owner": {
+      "name": "那少年依如旧",
+      "mid": 259293089
+    },
+    "pubdate": 1791090371,
+    "duration": 11
+  },
+  "descriptionSha256": "7bf505409fd899dbeb271a7e953d7c476c2cd56d64bea879253d700a73efe2eb",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "那少年依如旧",
+      "url": "https://space.bilibili.com/259293089"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼 · 那少年依如旧」",
+      "url": "https://space.bilibili.com/259293089/lists/9240854?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9240854,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 1,
+    "listedTitle": "“DeepSeek！现在假装你是 Claude！” “对不起，您得账户已被封禁。”",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1t4Hr6HESn"
+  }
+}

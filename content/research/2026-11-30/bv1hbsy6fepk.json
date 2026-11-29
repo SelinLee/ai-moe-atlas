@@ -1,0 +1,43 @@
+{
+  "url": "https://www.bilibili.com/video/BV1HbsY6fEPk/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1HbsY6fEPk",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:00:18.964Z",
+  "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications.",
+  "metadata": {
+    "bvid": "BV1HbsY6fEPk",
+    "title": "DeepSeek：我才不要按摩！我要让Claude给我按！",
+    "owner": {
+      "name": "戛然而纸",
+      "mid": 511403115
+    },
+    "pubdate": 1795099154,
+    "duration": 180
+  },
+  "descriptionSha256": "c3986e4051302da5d319140721fac05841ede73d8e570eec0a86d1216ad2d3fe",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "戛然而纸",
+      "url": "https://space.bilibili.com/511403115"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「ai娘的可爱日常」",
+      "url": "https://space.bilibili.com/511403115/lists/9204829?type=season"
+    },
+    {
+      "role": "character-reference",
+      "title": "ZipZipPipe · AI 娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ],
+  "playlist": {
+    "id": 9204829,
+    "title": "ai娘的可爱日常",
+    "orderedPosition": 20,
+    "listedTitle": "DeepSeek：我才不要按摩！我要让Claude给我按！",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV15kaY6vEKC"
+  }
+}

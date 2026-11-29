@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1kF1jzjEM9/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kF1jzjEM9",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:00:20.538Z",
+  "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications.",
+  "metadata": {
+    "bvid": "BV1kF1jzjEM9",
+    "title": "DeepSeek：坏蛋Claude又欺负我…",
+    "owner": {
+      "name": "戛然而纸",
+      "mid": 511403115
+    },
+    "pubdate": 1795937395,
+    "duration": 199
+  },
+  "descriptionSha256": "8ac0450e1ff801d41b57a8871dd135c7040cd509d18d40f3af57a4ac926885da",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "戛然而纸",
+      "url": "https://space.bilibili.com/511403115"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「ai娘的可爱日常」",
+      "url": "https://space.bilibili.com/511403115/lists/9204829?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9204829,
+    "title": "ai娘的可爱日常",
+    "orderedPosition": 23,
+    "listedTitle": "DeepSeek：坏蛋Claude又欺负我…",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV15kaY6vEKC"
+  }
+}

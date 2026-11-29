@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1t4Hr6HESn/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1t4Hr6HESn",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:00:06.463Z",
+  "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications.",
+  "metadata": {
+    "bvid": "BV1t4Hr6HESn",
+    "title": "\"家人们，谁懂啊，捡到一只大肥鱼\"",
+    "owner": {
+      "name": "那少年依如旧",
+      "mid": 259293089
+    },
+    "pubdate": 1791093186,
+    "duration": 11
+  },
+  "descriptionSha256": "de6130ea38ef0e7d0d63bd5d6950597bedd6884283b79019a99e0d52a8dd39ef",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "那少年依如旧",
+      "url": "https://space.bilibili.com/259293089"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼 · 那少年依如旧」",
+      "url": "https://space.bilibili.com/259293089/lists/9240854?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9240854,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 2,
+    "listedTitle": "\"家人们，谁懂啊，捡到一只大肥鱼\"",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1t4Hr6HESn"
+  }
+}

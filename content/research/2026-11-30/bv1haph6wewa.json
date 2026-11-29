@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1haph6wEWA/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1haph6wEWA",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:00:23.689Z",
+  "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications.",
+  "metadata": {
+    "bvid": "BV1haph6wEWA",
+    "title": "圣诞礼物是……大肥鱼？！",
+    "owner": {
+      "name": "那少年依如旧",
+      "mid": 259293089
+    },
+    "pubdate": 1791557938,
+    "duration": 63
+  },
+  "descriptionSha256": "ca6b56c8a4a81d852842adc87674fe3be7eaee7efa5da3229c5a503bd260f722",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "那少年依如旧",
+      "url": "https://space.bilibili.com/259293089"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼 · 那少年依如旧」",
+      "url": "https://space.bilibili.com/259293089/lists/9240854?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9240854,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 4,
+    "listedTitle": "圣诞礼物是……大肥鱼？！",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1t4Hr6HESn"
+  }
+}

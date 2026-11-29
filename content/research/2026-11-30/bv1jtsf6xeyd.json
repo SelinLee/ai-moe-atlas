@@ -1,0 +1,81 @@
+{
+  "url": "https://www.bilibili.com/video/BV1jtsf6xEYd/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jtsf6xEYd",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:00:26.757Z",
+  "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications.",
+  "metadata": {
+    "bvid": "BV1jtsf6xEYd",
+    "title": "KFC💟疯狂星期四 V我50！！20261029",
+    "owner": {
+      "name": "那少年依如旧",
+      "mid": 259293089
+    },
+    "pubdate": 1793276232,
+    "duration": 11
+  },
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "那少年依如旧",
+      "url": "https://space.bilibili.com/259293089"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼 · 那少年依如旧」",
+      "url": "https://space.bilibili.com/259293089/lists/9240854?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9240854,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 8,
+    "listedTitle": "KFC💟疯狂星期四 V我50！！20261029",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1t4Hr6HESn"
+  },
+  "officialTags": {
+    "bvid": "BV1jtsf6xEYd",
+    "url": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1jtsf6xEYd",
+    "httpStatus": 200,
+    "code": 0,
+    "observedAt": "2026-11-29T16:02:36.207Z",
+    "title": "KFC💟疯狂星期四 V我50！！20261029",
+    "tags": [
+      "DeepSeek鲸鱼娘",
+      "搞笑",
+      "AI",
+      "KFC",
+      "原创",
+      "Deepseek",
+      "肯德基",
+      "鲸鱼娘",
+      "大肥鱼",
+      "VIVO50"
+    ],
+    "related": [
+      {
+        "bvid": "BV1hJYF6KEsR",
+        "title": "努力的大肥鱼"
+      },
+      {
+        "bvid": "BV13FWR6NExm",
+        "title": "鲸贩子，小肥鱼在劫难逃"
+      },
+      {
+        "bvid": "BV17YJa6zEHQ",
+        "title": "整蛊一只肥鱼？"
+      },
+      {
+        "bvid": "BV1mCnu64EeN",
+        "title": "Claude：大肥鱼你现在不是我的家人了"
+      },
+      {
+        "bvid": "BV11nnQ6GErd",
+        "title": "又是吃大白饭的一天"
+      }
+    ],
+    "collectionId": 9240854
+  }
+}

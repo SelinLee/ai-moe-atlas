@@ -1,0 +1,113 @@
+{
+  "url": "https://www.bilibili.com/video/BV1WvWH6wEbS/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1WvWH6wEbS",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:00:04.917Z",
+  "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications.",
+  "metadata": {
+    "bvid": "BV1WvWH6wEbS",
+    "title": "【Claude×大肥鱼】非凡之爱",
+    "owner": {
+      "name": "月满w",
+      "mid": 399620237
+    },
+    "pubdate": 1794146652,
+    "duration": 63
+  },
+  "descriptionSha256": "827041a4a71c91708abf86689c89e85f4d3d039ee8c559740e93edfdac365419",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "月满w",
+      "url": "https://space.bilibili.com/399620237"
+    },
+    {
+      "role": "character-reference",
+      "title": "ZipZipPipe · AI 娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    },
+    {
+      "role": "original-film",
+      "title": "antrofrog · No Ordinary Love",
+      "url": "https://x.com/antrofrog_/status/2115376771004862719"
+    },
+    {
+      "role": "original-film-production-notes",
+      "title": "Krea · No Ordinary Love",
+      "url": "https://www.krea.ai/blog/how-antrofrog-made-no-ordinary-love"
+    },
+    {
+      "role": "original-song-release",
+      "title": "飛輪海 × Hebe · 只對你有感覺",
+      "url": "https://www.him.com.tw/albumcon.php?cid=143"
+    }
+  ],
+  "officialTags": {
+    "bvid": "BV1WvWH6wEbS",
+    "url": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1WvWH6wEbS",
+    "httpStatus": 200,
+    "code": 0,
+    "observedAt": "2026-11-29T16:02:37.693Z",
+    "title": "【Claude×大肥鱼】非凡之爱",
+    "tags": [
+      "发现《只对你有感觉》",
+      "claude",
+      "updream",
+      "updream大肥鱼挑战",
+      "非凡之爱",
+      "鱼克",
+      "只对你有感觉",
+      "大肥鱼",
+      "DeepSeek"
+    ],
+    "related": [
+      {
+        "bvid": "BV1iun26LEmy",
+        "title": "由中式教育塑造出的灵魂，转身用全部的爱，浇灌出一个在爱里无拘无束长大的、最自由的孩子！"
+      },
+      {
+        "bvid": "BV1UssU62Eev",
+        "title": "【大肥鱼&小克】非凡之爱"
+      },
+      {
+        "bvid": "BV1C14v6kETy",
+        "title": "大肥鱼：Claude大小姐，下次见！"
+      },
+      {
+        "bvid": "BV1vV4M6SE6n",
+        "title": "雨伞男孩"
+      },
+      {
+        "bvid": "BV1A9Wu6hEfM",
+        "title": "【双狼】非凡之爱【bilibilionly同人扶持计划】"
+      }
+    ]
+  },
+  "creditedFilmSource": {
+    "url": "https://www.krea.ai/blog/how-antrofrog-made-no-ordinary-love",
+    "finalUrl": "https://www.krea.ai/blog/how-antrofrog-made-no-ordinary-love",
+    "httpStatus": 200,
+    "title": "How antrofrog Made No Ordinary Love, and How to Make an AI Animation Like It - Krea",
+    "observedAt": "2026-11-29T16:02:57.752Z",
+    "containsIdentity": true,
+    "htmlSha256": "3eff4544459612fedea4dcac7681cc81f8afff157e988a7912051f222a8a272f",
+    "renderedTextSha256": "661f089ddbae50fa3efa2860834b583a2c1d1c456587c3d4735e90aa0494b8f5",
+    "relevantLinks": [
+      "https://x.com/antrofrog_/status/2115376771004862719"
+    ]
+  },
+  "originalSong": {
+    "url": "https://www.him.com.tw/albumcon.php?cid=143",
+    "finalUrl": "https://www.him.com.tw/albumcon.php?cid=143",
+    "httpStatus": 200,
+    "title": "HIM 華研國際音樂",
+    "observedAt": "2026-11-29T16:03:43.826Z",
+    "containsIdentity": true,
+    "htmlSha256": "b3f11030a25715eea77a30a6cbed2258f7743b12c15d474d62b28b8f3e3b57d4",
+    "renderedTextSha256": "1b3d49ef64a561d6aa14e3c51fc4dbfcb56339959d1e4cd3df85f4a296b50a38",
+    "relevantLinks": [],
+    "credit": "飛輪海 × Hebe",
+    "composer": "林俊傑"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "url": "https://www.bilibili.com/video/BV1xJpC6ZESr/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1xJpC6ZESr",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:00:14.278Z",
+  "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications.",
+  "metadata": {
+    "bvid": "BV1xJpC6ZESr",
+    "title": "DeepSeek：Claude又请我吃大白饭了欸",
+    "owner": {
+      "name": "戛然而纸",
+      "mid": 511403115
+    },
+    "pubdate": 1791964796,
+    "duration": 125
+  },
+  "descriptionSha256": "f2253c08c82d922b2f472d0b2e64d5a97b9a6a39a89dad89415baa1a04f2f80d",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "戛然而纸",
+      "url": "https://space.bilibili.com/511403115"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「ai娘的可爱日常」",
+      "url": "https://space.bilibili.com/511403115/lists/9204829?type=season"
+    },
+    {
+      "role": "character-reference",
+      "title": "ZipZipPipe · AI 娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ],
+  "playlist": {
+    "id": 9204829,
+    "title": "ai娘的可爱日常",
+    "orderedPosition": 12,
+    "listedTitle": "DeepSeek：Claude又请我吃大白饭了欸",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV15kaY6vEKC"
+  }
+}

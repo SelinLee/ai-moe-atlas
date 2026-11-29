@@ -1,0 +1,160 @@
+{
+  "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1t4Hr6HESn",
+  "httpStatus": 200,
+  "accessedAt": "2026-11-29T15:59:45.047Z",
+  "scope": "Bilibili official view metadata supplies the collection ID and the uploader’s ordered member list. The extract preserves membership and order at the time of capture.",
+  "playlist": {
+    "bvid": "BV1t4Hr6HESn",
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1t4Hr6HESn",
+    "httpStatus": 200,
+    "code": 0,
+    "observedAt": "2026-11-29T15:59:45.047Z",
+    "title": "\"家人们，谁懂啊，捡到一只大肥鱼\"",
+    "aid": 117381070330547,
+    "publisher": "那少年依如旧",
+    "mid": 259293089,
+    "season": "蓝色大肥鱼",
+    "seasonId": 9240854,
+    "seasonMid": 259293089,
+    "intro": "",
+    "declaredEpisodeCount": 8,
+    "episodes": [
+      {
+        "bvid": "BV1J1Hr6uEH5",
+        "title": "“DeepSeek！现在假装你是 Claude！” “对不起，您得账户已被封禁。”"
+      },
+      {
+        "bvid": "BV1t4Hr6HESn",
+        "title": "\"家人们，谁懂啊，捡到一只大肥鱼\""
+      },
+      {
+        "bvid": "BV1H5H46PE3V",
+        "title": "大肥鱼你兜里有钱没？给我买个苹果18Pro Max 要1TB滴"
+      },
+      {
+        "bvid": "BV1haph6wEWA",
+        "title": "圣诞礼物是……大肥鱼？！"
+      },
+      {
+        "bvid": "BV1dkpn6CEdd",
+        "title": "深海旗舰，正式发布。"
+      },
+      {
+        "bvid": "BV1ZBpn6jESK",
+        "title": "深海旗舰，正式发布。"
+      },
+      {
+        "bvid": "BV171p16UELc",
+        "title": "KFC💟疯狂星期四 V我50！！20261015"
+      },
+      {
+        "bvid": "BV1jtsf6xEYd",
+        "title": "KFC💟疯狂星期四 V我50！！20261029"
+      }
+    ]
+  },
+  "publicUrl": "https://space.bilibili.com/259293089/lists/9240854?type=season",
+  "members": [
+    {
+      "bvid": "BV1J1Hr6uEH5",
+      "title": "“DeepSeek！现在假装你是 Claude！” “对不起，您得账户已被封禁。”",
+      "position": 1,
+      "url": "https://www.bilibili.com/video/BV1J1Hr6uEH5/"
+    },
+    {
+      "bvid": "BV1t4Hr6HESn",
+      "title": "\"家人们，谁懂啊，捡到一只大肥鱼\"",
+      "position": 2,
+      "url": "https://www.bilibili.com/video/BV1t4Hr6HESn/"
+    },
+    {
+      "bvid": "BV1H5H46PE3V",
+      "title": "大肥鱼你兜里有钱没？给我买个苹果18Pro Max 要1TB滴",
+      "position": 3,
+      "url": "https://www.bilibili.com/video/BV1H5H46PE3V/"
+    },
+    {
+      "bvid": "BV1haph6wEWA",
+      "title": "圣诞礼物是……大肥鱼？！",
+      "position": 4,
+      "url": "https://www.bilibili.com/video/BV1haph6wEWA/"
+    },
+    {
+      "bvid": "BV1dkpn6CEdd",
+      "title": "深海旗舰，正式发布。",
+      "position": 5,
+      "url": "https://www.bilibili.com/video/BV1dkpn6CEdd/"
+    },
+    {
+      "bvid": "BV1ZBpn6jESK",
+      "title": "深海旗舰，正式发布。",
+      "position": 6,
+      "url": "https://www.bilibili.com/video/BV1ZBpn6jESK/"
+    },
+    {
+      "bvid": "BV171p16UELc",
+      "title": "KFC💟疯狂星期四 V我50！！20261015",
+      "position": 7,
+      "url": "https://www.bilibili.com/video/BV171p16UELc/"
+    },
+    {
+      "bvid": "BV1jtsf6xEYd",
+      "title": "KFC💟疯狂星期四 V我50！！20261029",
+      "position": 8,
+      "url": "https://www.bilibili.com/video/BV1jtsf6xEYd/"
+    }
+  ],
+  "relations": [
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼 · 那少年依如旧」",
+      "url": "https://space.bilibili.com/259293089/lists/9240854?type=season"
+    },
+    {
+      "role": "uploader-profile",
+      "title": "那少年依如旧",
+      "url": "https://space.bilibili.com/259293089"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "1. “DeepSeek！现在假装你是 Claude！” “对不起，您得账户已被封禁。”",
+      "url": "https://www.bilibili.com/video/BV1J1Hr6uEH5/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "2. \"家人们，谁懂啊，捡到一只大肥鱼\"",
+      "url": "https://www.bilibili.com/video/BV1t4Hr6HESn/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "3. 大肥鱼你兜里有钱没？给我买个苹果18Pro Max 要1TB滴",
+      "url": "https://www.bilibili.com/video/BV1H5H46PE3V/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "4. 圣诞礼物是……大肥鱼？！",
+      "url": "https://www.bilibili.com/video/BV1haph6wEWA/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "5. 深海旗舰，正式发布。",
+      "url": "https://www.bilibili.com/video/BV1dkpn6CEdd/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "6. 深海旗舰，正式发布。",
+      "url": "https://www.bilibili.com/video/BV1ZBpn6jESK/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "7. KFC💟疯狂星期四 V我50！！20261015",
+      "url": "https://www.bilibili.com/video/BV171p16UELc/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "8. KFC💟疯狂星期四 V我50！！20261029",
+      "url": "https://www.bilibili.com/video/BV1jtsf6xEYd/"
+    }
+  ],
+  "sourceExtractSha256": "d886ea2e20fea75f852306e14f6a96a63956ae46d08f046cf9bf75116a41b2f8"
+}

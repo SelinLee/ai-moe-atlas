@@ -1,0 +1,43 @@
+{
+  "url": "https://www.bilibili.com/video/BV1obs46eEGW/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1obs46eEGW",
+  "httpStatus": 200,
+  "accessedAt": "2026-11-29T15:59:51.370Z",
+  "scope": "The same official uploader MID, BV ID and publication time verify the account rename. The earlier attribution is preserved.",
+  "metadata": {
+    "bvid": "BV1obs46eEGW",
+    "title": "大肥鱼也是美人鱼，DeepSeek✖Claude《美人鱼》大肥鱼无限片场【AI MV 大赛】",
+    "owner": {
+      "name": "一依_oi",
+      "mid": 27926763
+    },
+    "pubdate": 1795056909
+  },
+  "uploaderNameHistory": {
+    "publisherId": 27926763,
+    "previous": "是劲劲子",
+    "current": "一依_oi",
+    "previousEvidence": {
+      "path": "content/research/2026-11-20/bv1obs46eegw.json",
+      "sha256": "2b5205725ade8dc79bf77dbd5407fbd772787f23cf5077476560274f4e736b76",
+      "kind": "browser-metadata-extract"
+    }
+  },
+  "relations": [
+    {
+      "role": "original-music",
+      "title": "林俊杰 · JJ Lin · 美人鱼",
+      "url": "https://music.apple.com/us/song/1071753633"
+    },
+    {
+      "role": "platform-music-match",
+      "title": "林俊杰 · 美人鱼 (Bilibili)",
+      "url": "https://music.bilibili.com/pc/music-detail?music_id=MA414011530376445866&cid=43728047659&aid=117640831965928&na_close_hide=1"
+    },
+    {
+      "role": "uploader-profile",
+      "title": "一依_oi",
+      "url": "https://space.bilibili.com/27926763"
+    }
+  ]
+}

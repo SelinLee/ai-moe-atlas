@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1GwpD6WEAF/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1GwpD6WEAF",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:00:12.709Z",
+  "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications.",
+  "metadata": {
+    "bvid": "BV1GwpD6WEAF",
+    "title": "DeepSeek：我们真的要吃免费鸡蛋吗",
+    "owner": {
+      "name": "戛然而纸",
+      "mid": 511403115
+    },
+    "pubdate": 1791770000,
+    "duration": 129
+  },
+  "descriptionSha256": "2bbce28447674b07bc05b8afbc0675f66c03cb42a07d49770923620b34805130",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "戛然而纸",
+      "url": "https://space.bilibili.com/511403115"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「ai娘的可爱日常」",
+      "url": "https://space.bilibili.com/511403115/lists/9204829?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9204829,
+    "title": "ai娘的可爱日常",
+    "orderedPosition": 11,
+    "listedTitle": "DeepSeek：我们真的要吃免费鸡蛋吗",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV15kaY6vEKC"
+  }
+}

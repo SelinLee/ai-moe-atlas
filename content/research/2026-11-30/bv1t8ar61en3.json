@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1t8ar61En3/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1t8ar61En3",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:00:09.569Z",
+  "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications.",
+  "metadata": {
+    "bvid": "BV1t8ar61En3",
+    "title": "DeepSeek你这个大肥鱼，我是怕你吃胖了～",
+    "owner": {
+      "name": "戛然而纸",
+      "mid": 511403115
+    },
+    "pubdate": 1790904600,
+    "duration": 155
+  },
+  "descriptionSha256": "d0ab1c2b6d3012545ea6d6d81db1cce3eacd91ad0861cbff17c24024e430ceea",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "戛然而纸",
+      "url": "https://space.bilibili.com/511403115"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「ai娘的可爱日常」",
+      "url": "https://space.bilibili.com/511403115/lists/9204829?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9204829,
+    "title": "ai娘的可爱日常",
+    "orderedPosition": 5,
+    "listedTitle": "DeepSeek你这个大肥鱼，我是怕你吃胖了～",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV15kaY6vEKC"
+  }
+}

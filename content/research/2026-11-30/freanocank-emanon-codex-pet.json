@@ -1,0 +1,79 @@
+{
+  "url": "https://github.com/freanocank/emanon-codex-pet/blob/9b69e5f31965f044b747096237b4a6dfac6143cd/README.md",
+  "httpStatus": 200,
+  "accessedAt": "2026-11-29T15:55:20.620Z",
+  "scope": "The pinned Git tree and original documentation and image bytes were inspected. Publisher-specific art terms and upstream original work credits are linked where supported.",
+  "repository": {
+    "repo": "freanocank/emanon-codex-pet",
+    "commit": "9b69e5f31965f044b747096237b4a6dfac6143cd",
+    "treeSha256": "d8ed6873fcac87adfa162cf792131213961a714c450ef62a666dd341efef90b3"
+  },
+  "metadata": {
+    "repository": "freanocank/emanon-codex-pet",
+    "createdAt": "2026-11-21T18:28:55Z",
+    "archived": false,
+    "stars": 0,
+    "url": "https://github.com/freanocank/emanon-codex-pet",
+    "sourceUrl": "https://api.github.com/repos/freanocank/emanon-codex-pet",
+    "observedAt": "2026-11-29T15:59:58.641Z",
+    "metadataSha256": "da9af7f8f0b04d2cedec1e62509526d742d3673e430389b4553688af17a51cca"
+  },
+  "documents": [
+    {
+      "file": "README.md",
+      "url": "https://raw.githubusercontent.com/freanocank/emanon-codex-pet/9b69e5f31965f044b747096237b4a6dfac6143cd/README.md",
+      "blob": "baf23b1795d57d407b1b97e9e11b7139332547b9",
+      "sha256": "461a8f24b2de23457cddbe6a4b9856cc513f45feae0f088a98a40488205b4454",
+      "size": 1728,
+      "capturedAt": "2026-11-29T15:55:19.200Z",
+      "savedAs": "README.md"
+    },
+    {
+      "file": "emanon/pet.json",
+      "url": "https://raw.githubusercontent.com/freanocank/emanon-codex-pet/9b69e5f31965f044b747096237b4a6dfac6143cd/emanon/pet.json",
+      "blob": "ca120b408966310306f0281d586b33b1decbb95b",
+      "sha256": "1bacddb078427bbee08e7050c9c60f5ca8f03a47348ee7ff0afd82e4bea6bec9",
+      "size": 260,
+      "capturedAt": "2026-11-29T15:55:19.672Z",
+      "savedAs": "emanon--pet.json"
+    }
+  ],
+  "manifests": [
+    {
+      "file": "emanon/pet.json",
+      "id": "emanon",
+      "displayName": "爱玛侬",
+      "spritesheetPath": "spritesheet.webp"
+    }
+  ],
+  "artwork": [
+    {
+      "file": "emanon/spritesheet.webp",
+      "url": "https://raw.githubusercontent.com/freanocank/emanon-codex-pet/9b69e5f31965f044b747096237b4a6dfac6143cd/emanon/spritesheet.webp",
+      "blob": "c0813042688230e1d1ad46290c2128fb3f61e00e",
+      "sha256": "754f0ca8d4bdba6d136e9c030bb3be148726f603ee61cded7682455ef2eadc89",
+      "size": 638052,
+      "capturedAt": "2026-11-29T15:55:20.620Z",
+      "savedAs": "emanon--spritesheet.webp",
+      "image": {
+        "format": "webp",
+        "width": 1536,
+        "height": 2288,
+        "hasAlpha": true
+      },
+      "role": "desktop-pet-atlas"
+    }
+  ],
+  "relations": [
+    {
+      "role": "pet-manifest",
+      "title": "爱玛侬 · pet.json",
+      "url": "https://github.com/freanocank/emanon-codex-pet/blob/9b69e5f31965f044b747096237b4a6dfac6143cd/emanon/pet.json"
+    },
+    {
+      "role": "original-work",
+      "title": "『おもいでエマノン』· 徳間書店の漫画版",
+      "url": "https://bookwalker.jp/de9e83e41b-bd9c-4d2a-9aa9-7285209fb872/"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "url": "https://www.bilibili.com/video/BV1dkpn6CEdd/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1dkpn6CEdd",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:00:23.669Z",
+  "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications.",
+  "metadata": {
+    "bvid": "BV1dkpn6CEdd",
+    "title": "深海旗舰，正式发布。",
+    "owner": {
+      "name": "那少年依如旧",
+      "mid": 259293089
+    },
+    "pubdate": 1791721598,
+    "duration": 31
+  },
+  "descriptionSha256": "b1b27264fec7b3043f353f4eab58cef6a0abc827e398677ec6d49ca2371cfb3f",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "那少年依如旧",
+      "url": "https://space.bilibili.com/259293089"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼 · 那少年依如旧」",
+      "url": "https://space.bilibili.com/259293089/lists/9240854?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9240854,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 5,
+    "listedTitle": "深海旗舰，正式发布。",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1t4Hr6HESn"
+  },
+  "officialTags": {
+    "bvid": "BV1dkpn6CEdd",
+    "url": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1dkpn6CEdd",
+    "httpStatus": 200,
+    "code": 0,
+    "observedAt": "2026-11-29T16:02:39.160Z",
+    "title": "深海旗舰，正式发布。",
+    "tags": [
+      "发现《3 Strikes》",
+      "DeepSeek鲸鱼娘",
+      "AI",
+      "科幻",
+      "短片",
+      "原创",
+      "Deepseek",
+      "鲸鱼娘",
+      "大肥鱼"
+    ],
+    "related": [
+      {
+        "bvid": "BV1kcn56hEG9",
+        "title": "DeepSeek和豆包的宿命凝视，谁才是国产最强Ai"
+      },
+      {
+        "bvid": "BV11Gpq6uEPJ",
+        "title": "小鲸鱼好可爱"
+      },
+      {
+        "bvid": "BV1REbp68ExT",
+        "title": "钓到一大串蓝色大肥鱼了！"
+      },
+      {
+        "bvid": "BV1HG4x65EPa",
+        "title": "大肥鱼也是刷上赛博抖音了"
+      },
+      {
+        "bvid": "BV184ar6mE3w",
+        "title": "深海仙境+鲛人泪化珠+族灭认主+海啸反杀:深海里她忍着不哭，一滴泪落下去，整片海开始认她为主，本片为剧情演绎 纯属虚构 含AI辅助美术"
+      }
+    ],
+    "collectionId": 9240854
+  }
+}

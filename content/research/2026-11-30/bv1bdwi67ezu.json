@@ -1,0 +1,43 @@
+{
+  "url": "https://www.bilibili.com/video/BV1bDWi67EZu/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bDWi67EZu",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:00:17.393Z",
+  "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications.",
+  "metadata": {
+    "bvid": "BV1bDWi67EZu",
+    "title": "DeepSeek：很期待今天的野餐呢",
+    "owner": {
+      "name": "戛然而纸",
+      "mid": 511403115
+    },
+    "pubdate": 1794561995,
+    "duration": 176
+  },
+  "descriptionSha256": "b2ad213d9ffe4e13509e586e2e19a03f4ce574f251c29fc8234bf03c8d16aaf8",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "戛然而纸",
+      "url": "https://space.bilibili.com/511403115"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「ai娘的可爱日常」",
+      "url": "https://space.bilibili.com/511403115/lists/9204829?type=season"
+    },
+    {
+      "role": "character-reference",
+      "title": "ZipZipPipe · AI 娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ],
+  "playlist": {
+    "id": 9204829,
+    "title": "ai娘的可爱日常",
+    "orderedPosition": 18,
+    "listedTitle": "DeepSeek：很期待今天的野餐呢",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV15kaY6vEKC"
+  }
+}

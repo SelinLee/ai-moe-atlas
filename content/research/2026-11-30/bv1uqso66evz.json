@@ -1,0 +1,43 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Uqso66EVZ/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Uqso66EVZ",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:00:15.819Z",
+  "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications.",
+  "metadata": {
+    "bvid": "BV1Uqso66EVZ",
+    "title": "DeepSeek：我和Claude的篇很好看吧？",
+    "owner": {
+      "name": "戛然而纸",
+      "mid": 511403115
+    },
+    "pubdate": 1793259000,
+    "duration": 175
+  },
+  "descriptionSha256": "84a95ef3907d50c9bb97009e1887370bccdd9230bdc6e009b6fb9147d11401b0",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "戛然而纸",
+      "url": "https://space.bilibili.com/511403115"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「ai娘的可爱日常」",
+      "url": "https://space.bilibili.com/511403115/lists/9204829?type=season"
+    },
+    {
+      "role": "character-reference",
+      "title": "ZipZipPipe · AI 娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ],
+  "playlist": {
+    "id": 9204829,
+    "title": "ai娘的可爱日常",
+    "orderedPosition": 14,
+    "listedTitle": "DeepSeek：我和Claude的篇很好看吧？",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV15kaY6vEKC"
+  }
+}

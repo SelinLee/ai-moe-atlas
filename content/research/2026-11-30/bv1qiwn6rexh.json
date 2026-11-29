@@ -1,0 +1,53 @@
+{
+  "url": "https://www.bilibili.com/video/BV1QiWn6rEXh/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1QiWn6rEXh",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:00:07.985Z",
+  "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications.",
+  "metadata": {
+    "bvid": "BV1QiWn6rEXh",
+    "title": "【AI机娘】克劳德大小姐潜入港口狙杀敌军",
+    "owner": {
+      "name": "-闪电提丰批-",
+      "mid": 4922745
+    },
+    "pubdate": 1794161642,
+    "duration": 88
+  },
+  "descriptionSha256": "afc10b070de9acb34bc2c5c089c0313732eec579faad38ad95835d4d47f5ec6a",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "-闪电提丰批-",
+      "url": "https://space.bilibili.com/4922745"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「AI大模型机娘」",
+      "url": "https://space.bilibili.com/4922745/lists/9505739?type=season"
+    },
+    {
+      "role": "mecha-design-showcase",
+      "title": "-闪电提丰批- · AI 机娘原设",
+      "url": "https://www.bilibili.com/video/BV1eix26sE59/"
+    },
+    {
+      "role": "character-original",
+      "title": "上善无形 · 鲸鱼娘原作",
+      "url": "https://www.bilibili.com/opus/1231977657712771073"
+    },
+    {
+      "role": "character-reference",
+      "title": "ZipZipPipe · AI 娘化",
+      "url": "https://www.bilibili.com/video/BV1tE9XBbErS/"
+    }
+  ],
+  "playlist": {
+    "id": 9505739,
+    "title": "AI大模型机娘",
+    "orderedPosition": 4,
+    "listedTitle": "【AI机娘】克劳德大小姐潜入港口狙杀敌军",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1eix26sE59"
+  }
+}

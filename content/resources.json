@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "scope": "source-metadata-only",
   "pendingAnimationEvidence": {
-    "path": "content/research/2026-11-29/bilibili-cumulative-likes-november-29-three-fat-fish-playlists.json",
-    "sha256": "f36cfa42e4846d50741a8c67bfc82ffcb37b344147cb356c12e12c825802eb79",
+    "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+    "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
     "kind": "browser-metadata-extract"
   },
   "records": [
@@ -7468,6 +7468,11 @@
           "role": "character-original",
           "title": "机娘设定 · 当各个 AI 大模型变为机娘",
           "url": "https://www.bilibili.com/video/BV1eix26sE59/"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "作者合集「AI大模型机娘」",
+          "url": "https://space.bilibili.com/4922745/lists/9505739?type=season"
         }
       ],
       "verification": {
@@ -7487,11 +7492,11 @@
       "sourceTitle": "【AI机娘】豆包机娘变身SEED魔法少女",
       "likes": {
         "count": 55,
-        "observedAt": "2026-11-29T15:07:51.484Z",
+        "observedAt": "2026-11-29T16:03:50.017Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Qp4Y6SEex",
         "evidence": {
-          "path": "content/research/2026-11-29/bilibili-cumulative-likes-november-29-ninety-days-and-whalekela.json",
-          "sha256": "773cba0b1083d076594c99106936b2f3e9a2218591c9f30b8a8fe19ea6038a52",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       },
@@ -7815,6 +7820,16 @@
           "role": "derivative-work",
           "title": "-闪电提丰批- · 豆包机娘变身 Seed 魔法少女",
           "url": "https://www.bilibili.com/video/BV1Qp4Y6SEex/"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "作者合集「AI大模型机娘」",
+          "url": "https://space.bilibili.com/4922745/lists/9505739?type=season"
+        },
+        {
+          "role": "credited-background-music",
+          "title": "Yunomi feat. nicamoq · ロボティックガール",
+          "url": "https://www.youtube.com/watch?v=3k6cHJn3eLE"
         }
       ],
       "verification": {
@@ -11117,7 +11132,13 @@
         "en": "Original post and credits only. Review the character, music and video terms separately.",
         "ja": "原投稿とクレジットを掲載。キャラクター、音楽、動画の利用条件は個別に確認。"
       },
-      "relations": [],
+      "relations": [
+        {
+          "role": "creator-playlist",
+          "title": "作者合集「ai娘的可爱日常」",
+          "url": "https://space.bilibili.com/511403115/lists/9204829?type=season"
+        }
+      ],
       "verification": {
         "result": "metadata-verified",
         "method": "isolated-headless-google-chrome",
@@ -11134,12 +11155,12 @@
       "subtype": "story",
       "sourceTitle": "鲸鱼娘和小龙娘是女同事吗？…",
       "likes": {
-        "count": 13805,
-        "observedAt": "2026-11-29T14:43:19.494Z",
+        "count": 13807,
+        "observedAt": "2026-11-29T16:03:50.023Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1WUhE63En4",
         "evidence": {
-          "path": "content/research/2026-11-29/bilibili-cumulative-likes-november-29-sifeng-campus-and-original-songs.json",
-          "sha256": "a0b82966b7b18b1c6451172c86a4638352c532f73379ee7c860321b811f82307",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       },
@@ -12492,6 +12513,11 @@
           "role": "series-entry",
           "title": "戛然而纸 · 鲸鱼娘和小龙娘是女同事吗？",
           "url": "https://www.bilibili.com/video/BV1WUhE63En4/"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "作者合集「ai娘的可爱日常」",
+          "url": "https://space.bilibili.com/511403115/lists/9204829?type=season"
         }
       ],
       "verification": {
@@ -12510,12 +12536,12 @@
       "subtype": "story",
       "sourceTitle": "什么叫Claude对DeepSeek表白了？？",
       "likes": {
-        "count": 10666,
-        "observedAt": "2026-11-29T14:55:20.723Z",
+        "count": 10668,
+        "observedAt": "2026-11-29T16:03:51.577Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1PTHB6BEbA",
         "evidence": {
-          "path": "content/research/2026-11-29/bilibili-cumulative-likes-november-29-qibai-and-miao-mvs.json",
-          "sha256": "b06339ed4121086f7fc326a76e78043abfa598555bf345b34a602ed51dd7bb32",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       },
@@ -17653,6 +17679,11 @@
           "role": "character-reference",
           "title": "ZipZipPipe · AI娘化",
           "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "作者合集「ai娘的可爱日常」",
+          "url": "https://space.bilibili.com/511403115/lists/9204829?type=season"
         }
       ],
       "verification": {
@@ -17671,12 +17702,12 @@
       "subtype": "story",
       "sourceTitle": "DeepSeek：Minimax姐姐好温柔，不过Claude好像有点吃醋…",
       "likes": {
-        "count": 925,
-        "observedAt": "2026-11-28T15:36:26.552Z",
+        "count": 942,
+        "observedAt": "2026-11-29T16:03:53.154Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV15Y486jE6c",
         "evidence": {
-          "path": "content/research/2026-11-28/bilibili-cumulative-likes-november-28-retake-class-and-character-notes.json",
-          "sha256": "d2b631c01c06f875acf83b24b497077cf64d64921e28c1299b497ce26c9bda50",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       },
@@ -26700,12 +26731,12 @@
       "sourceTitle": "【AGY】给反重力塞只哈基米！陪你一起写码的猫娘桌宠插件",
       "publishedAt": "2026-11-09T10:12:38.000Z",
       "likes": {
-        "count": 336,
-        "observedAt": "2026-11-27T10:20:51.736Z",
+        "count": 346,
+        "observedAt": "2026-11-29T15:59:45.087Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1HDWt6LEM7",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       }
@@ -27575,11 +27606,11 @@
       "publishedAt": "2026-08-19T11:14:04.000Z",
       "likes": {
         "count": 290,
-        "observedAt": "2026-11-27T10:21:01.311Z",
+        "observedAt": "2026-11-29T15:59:45.135Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1nY8n6KEts",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       }
@@ -28237,12 +28268,12 @@
       "sourceTitle": "阴阳怪气的Grok妈妈",
       "publishedAt": "2026-11-17T14:01:16.000Z",
       "likes": {
-        "count": 291,
-        "observedAt": "2026-11-27T10:21:07.483Z",
+        "count": 311,
+        "observedAt": "2026-11-29T15:59:46.663Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zusr6yESR",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       }
@@ -28911,12 +28942,12 @@
       "sourceTitle": "seed是如何变身豆包的",
       "publishedAt": "2026-11-06T20:04:03.000Z",
       "likes": {
-        "count": 246,
-        "observedAt": "2026-11-27T10:21:15.136Z",
+        "count": 295,
+        "observedAt": "2026-11-29T15:59:46.662Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1T74V6pEUU",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       }
@@ -29235,12 +29266,12 @@
       "sourceTitle": "【AI娘/纯爱后宫/助眠】今天让Claude和GPT给你助眠啦",
       "publishedAt": "2026-11-05T13:17:21.000Z",
       "likes": {
-        "count": 592,
-        "observedAt": "2026-11-27T10:21:19.827Z",
+        "count": 622,
+        "observedAt": "2026-11-29T15:59:48.286Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zm4h6RE9M",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       }
@@ -29610,11 +29641,11 @@
       "publishedAt": "2026-11-19T14:45:11.000Z",
       "likes": {
         "count": 393,
-        "observedAt": "2026-11-27T10:21:21.326Z",
+        "observedAt": "2026-11-29T15:59:48.244Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1BesY6xEXA",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       }
@@ -29781,11 +29812,11 @@
       "publishedAt": "2026-11-09T16:32:25.000Z",
       "likes": {
         "count": 524,
-        "observedAt": "2026-11-27T10:21:24.318Z",
+        "observedAt": "2026-11-29T15:59:49.828Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1sxWb6HEsx",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       }
@@ -30254,12 +30285,12 @@
       "sourceTitle": "[GLM] 我们的世界不应该只剩彼此吗",
       "publishedAt": "2026-11-07T08:59:26.000Z",
       "likes": {
-        "count": 273,
-        "observedAt": "2026-11-27T10:21:30.359Z",
+        "count": 284,
+        "observedAt": "2026-11-29T15:59:49.817Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1b14E6BEZq",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       }
@@ -30387,12 +30418,12 @@
       "sourceTitle": "【Gemini】再坐一会儿嘛。【AI MV大赛】",
       "publishedAt": "2026-11-11T10:52:42.000Z",
       "likes": {
-        "count": 263,
-        "observedAt": "2026-11-27T10:21:31.871Z",
+        "count": 271,
+        "observedAt": "2026-11-29T15:59:51.413Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1AnWm6iEzw",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       }
@@ -30615,9 +30646,9 @@
       "url": "https://www.krea.ai/blog/how-antrofrog-made-no-ordinary-love",
       "publisher": "Krea Team",
       "summary": {
-        "zh": "Krea 的制作说明链接 antrofrog 的原短片。两条已入榜的《非凡之爱》二创在简介中都明确引用它。",
-        "en": "Krea’s production article links antrofrog’s original short. Two ranked No Ordinary Love adaptations explicitly cite it in their descriptions.",
-        "ja": "Krea の制作記事に antrofrog の原短編へのリンク。ランク内の『No Ordinary Love』二次創作2件の概要欄にも出典として明記。"
+        "zh": "Krea 的制作说明链接 antrofrog 原片。四支已收录的同名二创各自标注了参考出处。",
+        "en": "Krea’s production notes link antrofrog’s original film. Four catalogued adaptations credit that reference.",
+        "ja": "Krea の制作記事に antrofrog の原作リンクを掲載。収録した二次創作4本が原作を出典として示している。"
       },
       "addedAt": "2026-11-20",
       "publicationDate": "2026-11-02",
@@ -30654,6 +30685,11 @@
           "role": "fan-adaptation",
           "title": "F-星幻流光 · 大肥鱼 & Claude",
           "url": "https://www.bilibili.com/video/BV147sH6qE4A/"
+        },
+        {
+          "role": "fan-adaptation",
+          "title": "月满w · Claude × 大肥鱼 · 非凡之爱",
+          "url": "https://www.bilibili.com/video/BV1WvWH6wEbS/"
         }
       ],
       "verification": {
@@ -31347,7 +31383,7 @@
         "ja": "DeepSeek × Claude · 人魚"
       },
       "url": "https://www.bilibili.com/video/BV1obs46eEGW/",
-      "publisher": "是劲劲子",
+      "publisher": "一依_oi",
       "summary": {
         "zh": "发布者以大肥鱼与 Claude 饰演鲸鱼族平民和人类公主，并在第二段附完整歌曲。",
         "en": "The uploader casts Whale Girl and Claude as a whale commoner and a human princess and shares the full song in part two.",
@@ -31373,18 +31409,23 @@
           "role": "platform-music-match",
           "title": "林俊杰 · 美人鱼 (Bilibili)",
           "url": "https://music.bilibili.com/pc/music-detail?music_id=MA414011530376445866&cid=43728047659&aid=117640831965928&na_close_hide=1"
+        },
+        {
+          "role": "uploader-profile",
+          "title": "一依_oi",
+          "url": "https://space.bilibili.com/27926763"
         }
       ],
       "verification": {
         "result": "metadata-verified",
-        "method": "isolated-headless-google-chrome",
-        "attemptedAt": "2026-11-20T14:27:47.297Z",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-29T15:59:51.370Z",
         "httpStatus": 200,
-        "scope": "Official video metadata and uploader description checked."
+        "scope": "The same official uploader MID, BV ID and publication time verify the account rename. The earlier attribution is preserved."
       },
       "evidence": {
-        "path": "content/research/2026-11-20/bv1obs46eegw.json",
-        "sha256": "2b5205725ade8dc79bf77dbd5407fbd772787f23cf5077476560274f4e736b76",
+        "path": "content/research/2026-11-30/bv1obs46eegw.json",
+        "sha256": "b9593fe0d562e29714ad24d9523b5c58aef16e2549fda46e03c96e38b49cce02",
         "kind": "browser-metadata-extract"
       },
       "bvid": "BV1obs46eEGW",
@@ -31392,12 +31433,12 @@
       "sourceTitle": "大肥鱼也是美人鱼，DeepSeek✖Claude《美人鱼》大肥鱼无限片场【AI MV 大赛】",
       "publishedAt": "2026-11-19T02:55:09.000Z",
       "likes": {
-        "count": 316,
-        "observedAt": "2026-11-27T10:21:39.497Z",
+        "count": 330,
+        "observedAt": "2026-11-29T15:59:51.370Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1obs46eEGW",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       }
@@ -32050,12 +32091,12 @@
       "sourceTitle": "【DeepSeek×Claude】忘崽夫妻",
       "publishedAt": "2026-11-20T10:25:00.000Z",
       "likes": {
-        "count": 610,
-        "observedAt": "2026-11-27T10:21:40.993Z",
+        "count": 704,
+        "observedAt": "2026-11-29T15:59:52.955Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1gpsq6nEFc",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       }
@@ -32666,12 +32707,12 @@
       "sourceTitle": "元气狐狐的一天！",
       "publishedAt": "2026-11-08T06:00:00.000Z",
       "likes": {
-        "count": 399,
-        "observedAt": "2026-11-27T10:21:50.073Z",
+        "count": 411,
+        "observedAt": "2026-11-29T15:59:52.940Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV19S4s6FEN8",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       }
@@ -33493,12 +33534,12 @@
       "sourceTitle": "AI娘斗地主 07 大肥鱼一饿就服务器繁忙，千问娘请她喝奶茶",
       "publishedAt": "2026-10-27T01:05:02.000Z",
       "likes": {
-        "count": 230,
-        "observedAt": "2026-11-27T10:21:57.932Z",
+        "count": 242,
+        "observedAt": "2026-11-29T15:59:54.495Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1cmHF6oEP6",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       }
@@ -33711,12 +33752,12 @@
       "sourceTitle": "AI娘的生活日常丨请大肥鱼吃饭",
       "publishedAt": "2026-11-14T02:39:05.000Z",
       "likes": {
-        "count": 393,
-        "observedAt": "2026-11-27T10:22:01.110Z",
+        "count": 398,
+        "observedAt": "2026-11-29T15:59:54.482Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1JAWy6pE91",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       }
@@ -33923,12 +33964,12 @@
       "sourceTitle": "《大模型复读班 》 第五集： 收到，豆包已上线！",
       "publishedAt": "2026-11-11T03:20:00.000Z",
       "likes": {
-        "count": 294,
-        "observedAt": "2026-11-27T10:22:02.635Z",
+        "count": 306,
+        "observedAt": "2026-11-29T15:59:56.053Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tKW363Ety",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       }
@@ -35278,12 +35319,12 @@
       "sourceTitle": "Kimi：你怎么在我家楼下？！｜“又没有很远。”",
       "publishedAt": "2026-11-14T03:30:00.000Z",
       "likes": {
-        "count": 452,
-        "observedAt": "2026-11-27T10:22:20.815Z",
+        "count": 488,
+        "observedAt": "2026-11-29T15:59:56.064Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV17bWC61Ejg",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       }
@@ -35640,12 +35681,12 @@
       "sourceTitle": "【12月新番】苍蓝肥鱼的琶音【OP】【4K】",
       "publishedAt": "2026-11-14T12:40:09.000Z",
       "likes": {
-        "count": 483,
-        "observedAt": "2026-11-27T10:22:25.395Z",
+        "count": 507,
+        "observedAt": "2026-11-29T15:59:57.589Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1K2sV61Exb",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       }
@@ -35875,12 +35916,12 @@
       "sourceTitle": "⚡️十月新番：憧憬成为最强模型！⚡️",
       "publishedAt": "2026-10-28T02:30:46.000Z",
       "likes": {
-        "count": 288,
-        "observedAt": "2026-11-27T10:22:28.479Z",
+        "count": 295,
+        "observedAt": "2026-11-29T15:59:59.117Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV14ox56DENf",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       }
@@ -36180,12 +36221,12 @@
       "sourceTitle": "千粉特别篇｜此歌，献给本鱼的 1047 位粉丝 -《LastLight》原创MV",
       "publishedAt": "2026-11-18T17:47:50.000Z",
       "likes": {
-        "count": 313,
-        "observedAt": "2026-11-27T10:22:31.646Z",
+        "count": 318,
+        "observedAt": "2026-11-29T15:59:59.130Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1mhsD6nEK9",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       }
@@ -36403,12 +36444,12 @@
       "sourceTitle": "【原声版】鲸鱼娘原创单曲｜《乖乖待在我身边~》",
       "publishedAt": "2026-11-09T09:19:51.000Z",
       "likes": {
-        "count": 211,
-        "observedAt": "2026-11-27T10:22:34.642Z",
+        "count": 214,
+        "observedAt": "2026-11-29T16:00:00.661Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hjWb6tExC",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       }
@@ -36573,12 +36614,12 @@
       "sourceTitle": "【Day2】并非大肥鱼~大肥龙出道单曲！想做你的No.1《Best AI (For You)》MV【AI MV大赛】",
       "publishedAt": "2026-10-22T10:45:00.000Z",
       "likes": {
-        "count": 554,
-        "observedAt": "2026-11-27T10:22:37.646Z",
+        "count": 556,
+        "observedAt": "2026-11-29T16:00:00.678Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1mTn16oE7d",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       }
@@ -37417,12 +37458,12 @@
       "publicationDateBasis": "bilibili-pubdate",
       "publishedAt": "2026-10-30T05:04:06.000Z",
       "likes": {
-        "count": 261,
-        "observedAt": "2026-11-27T10:22:40.666Z",
+        "count": 272,
+        "observedAt": "2026-11-29T16:00:02.264Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ALxY6aEH9",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       },
@@ -38517,12 +38558,12 @@
       "publicationDateBasis": "bilibili-pubdate",
       "publishedAt": "2026-11-20T04:00:00.000Z",
       "likes": {
-        "count": 355,
-        "observedAt": "2026-11-27T10:22:56.028Z",
+        "count": 373,
+        "observedAt": "2026-11-29T16:00:02.250Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XJsN6wEKC",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       },
@@ -39035,12 +39076,12 @@
       "publicationDateBasis": "bilibili-pubdate",
       "publishedAt": "2026-10-22T17:02:42.000Z",
       "likes": {
-        "count": 545,
-        "observedAt": "2026-11-27T10:23:03.219Z",
+        "count": 560,
+        "observedAt": "2026-11-29T16:00:03.799Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1qUnW6JEow",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       },
@@ -39311,12 +39352,12 @@
       "publicationDateBasis": "bilibili-pubdate",
       "publishedAt": "2026-11-11T00:14:31.000Z",
       "likes": {
-        "count": 246,
-        "observedAt": "2026-11-27T10:23:08.054Z",
+        "count": 262,
+        "observedAt": "2026-11-29T16:00:03.811Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1MQWV6EEtj",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       },
@@ -40022,12 +40063,12 @@
       "publicationDateBasis": "bilibili-pubdate",
       "publishedAt": "2026-11-17T01:00:00.000Z",
       "likes": {
-        "count": 1045,
-        "observedAt": "2026-11-28T15:36:18.803Z",
+        "count": 1079,
+        "observedAt": "2026-11-29T16:03:53.175Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV15LsT6kEGs",
         "evidence": {
-          "path": "content/research/2026-11-28/bilibili-cumulative-likes-november-28-retake-class-and-character-notes.json",
-          "sha256": "d2b631c01c06f875acf83b24b497077cf64d64921e28c1299b497ce26c9bda50",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       },
@@ -40041,6 +40082,11 @@
           "role": "design-reference",
           "title": "ZipZipPipe · AI娘化",
           "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "作者合集「ai娘的可爱日常」",
+          "url": "https://space.bilibili.com/511403115/lists/9204829?type=season"
         }
       ],
       "verification": {
@@ -40636,12 +40682,12 @@
       "publicationDateBasis": "bilibili-pubdate",
       "publishedAt": "2026-11-01T00:00:00.000Z",
       "likes": {
-        "count": 303,
-        "observedAt": "2026-11-27T10:23:21.937Z",
+        "count": 317,
+        "observedAt": "2026-11-29T16:00:07.096Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV13ixH6EE9j",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       },
@@ -40755,12 +40801,12 @@
       "publicationDateBasis": "bilibili-pubdate",
       "publishedAt": "2026-11-10T08:07:04.000Z",
       "likes": {
-        "count": 372,
-        "observedAt": "2026-11-27T10:23:23.464Z",
+        "count": 377,
+        "observedAt": "2026-11-29T16:00:07.124Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1myWu6qEiz",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       },
@@ -40815,12 +40861,12 @@
       "publicationDateBasis": "bilibili-pubdate",
       "publishedAt": "2026-10-22T01:23:09.000Z",
       "likes": {
-        "count": 215,
-        "observedAt": "2026-11-27T10:23:23.465Z",
+        "count": 216,
+        "observedAt": "2026-11-29T16:00:08.677Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YhnC6YEW1",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       },
@@ -41068,12 +41114,12 @@
       "publicationDateBasis": "bilibili-pubdate",
       "publishedAt": "2026-11-16T01:11:46.000Z",
       "likes": {
-        "count": 480,
-        "observedAt": "2026-11-27T10:23:26.487Z",
+        "count": 506,
+        "observedAt": "2026-11-29T16:00:08.656Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jcsc6ZEzB",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       },
@@ -42479,12 +42525,12 @@
       "publicationDateBasis": "bilibili-pubdate",
       "publishedAt": "2026-10-21T04:04:35.000Z",
       "likes": {
-        "count": 247,
-        "observedAt": "2026-11-27T10:23:41.642Z",
+        "count": 249,
+        "observedAt": "2026-11-29T16:00:10.210Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1e5nv6GENA",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       },
@@ -42664,11 +42710,11 @@
       "publishedAt": "2026-10-19T16:40:46.000Z",
       "likes": {
         "count": 364,
-        "observedAt": "2026-11-27T10:23:43.142Z",
+        "observedAt": "2026-11-29T16:00:10.216Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1EvJo65E3f",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       },
@@ -42717,12 +42763,12 @@
       "publicationDateBasis": "bilibili-pubdate",
       "publishedAt": "2026-11-20T03:56:50.000Z",
       "likes": {
-        "count": 202,
-        "observedAt": "2026-11-27T10:23:44.934Z",
+        "count": 215,
+        "observedAt": "2026-11-29T16:00:11.747Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1mTsB6EEZy",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       },
@@ -42852,12 +42898,12 @@
       "publicationDateBasis": "bilibili-pubdate",
       "publishedAt": "2026-11-14T02:30:00.000Z",
       "likes": {
-        "count": 330,
-        "observedAt": "2026-11-27T10:23:46.440Z",
+        "count": 340,
+        "observedAt": "2026-11-29T16:00:13.308Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1T6Wz6QEkp",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       },
@@ -42906,12 +42952,12 @@
       "publicationDateBasis": "bilibili-pubdate",
       "publishedAt": "2026-11-11T07:58:37.000Z",
       "likes": {
-        "count": 550,
-        "observedAt": "2026-11-27T10:23:46.437Z",
+        "count": 564,
+        "observedAt": "2026-11-29T16:00:11.773Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1xVW16eEVT",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       },
@@ -43681,12 +43727,12 @@
       "publicationDateBasis": "bilibili-pubdate",
       "publishedAt": "2026-10-10T17:22:06.000Z",
       "likes": {
-        "count": 452,
-        "observedAt": "2026-11-27T10:23:52.488Z",
+        "count": 454,
+        "observedAt": "2026-11-29T16:00:13.305Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hGp36VEiC",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       },
@@ -43846,12 +43892,12 @@
       "publicationDateBasis": "bilibili-pubdate",
       "publishedAt": "2026-11-02T01:32:41.000Z",
       "likes": {
-        "count": 248,
-        "observedAt": "2026-11-27T10:23:53.986Z",
+        "count": 264,
+        "observedAt": "2026-11-29T16:00:14.841Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Dqxh6BEzS",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       },
@@ -44383,12 +44429,12 @@
       "publicationDateBasis": "bilibili-pubdate",
       "publishedAt": "2026-11-12T03:00:00.000Z",
       "likes": {
-        "count": 534,
-        "observedAt": "2026-11-27T10:24:01.544Z",
+        "count": 590,
+        "observedAt": "2026-11-29T16:00:14.849Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tLWS6UEZ3",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       },
@@ -44437,12 +44483,12 @@
       "publicationDateBasis": "bilibili-pubdate",
       "publishedAt": "2026-10-07T06:37:00.000Z",
       "likes": {
-        "count": 459,
-        "observedAt": "2026-11-27T10:24:01.554Z",
+        "count": 462,
+        "observedAt": "2026-11-29T16:00:16.405Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV12BpM6ZEDm",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       },
@@ -45784,12 +45830,12 @@
       "publicationDateBasis": "bilibili-pubdate",
       "publishedAt": "2026-10-21T04:38:12.000Z",
       "likes": {
-        "count": 222,
-        "observedAt": "2026-11-27T10:24:18.839Z",
+        "count": 230,
+        "observedAt": "2026-11-29T16:00:16.381Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV179nq6WEis",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       },
@@ -45892,12 +45938,12 @@
       "publicationDateBasis": "bilibili-pubdate",
       "publishedAt": "2026-10-08T13:00:00.000Z",
       "likes": {
-        "count": 1723,
-        "observedAt": "2026-11-28T15:21:21.828Z",
+        "count": 1735,
+        "observedAt": "2026-11-29T16:03:51.600Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1MKH96sEZL",
         "evidence": {
-          "path": "content/research/2026-11-28/bilibili-cumulative-likes-november-28-morx-and-series.json",
-          "sha256": "b8fc9e7899150e28807de9ed1d1150e90443eacdad0fece4d0cbb0c87d10f58b",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       },
@@ -45906,7 +45952,13 @@
         "sha256": "18438d14ec9af73e1b52e0405c9349875dbbaf265dec5c985758f6867cb30c99",
         "kind": "browser-metadata-extract"
       },
-      "relations": [],
+      "relations": [
+        {
+          "role": "creator-playlist",
+          "title": "作者合集「ai娘的可爱日常」",
+          "url": "https://space.bilibili.com/511403115/lists/9204829?type=season"
+        }
+      ],
       "verification": {
         "result": "metadata-verified",
         "method": "isolated-headless-google-chrome",
@@ -46796,12 +46848,12 @@
       "publicationDateBasis": "bilibili-pubdate",
       "publishedAt": "2026-10-07T14:07:14.000Z",
       "likes": {
-        "count": 380,
-        "observedAt": "2026-11-27T10:24:29.516Z",
+        "count": 388,
+        "observedAt": "2026-11-29T16:00:17.969Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1mRHy6fEHW",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       },
@@ -47393,11 +47445,11 @@
       "publishedAt": "2026-10-17T05:25:40.000Z",
       "likes": {
         "count": 577,
-        "observedAt": "2026-11-27T10:24:37.124Z",
+        "observedAt": "2026-11-29T16:00:17.933Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1qnJv65Ei1",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       },
@@ -47739,12 +47791,12 @@
       "publicationDateBasis": "bilibili-pubdate",
       "publishedAt": "2026-11-21T10:04:19.000Z",
       "likes": {
-        "count": 253,
-        "observedAt": "2026-11-27T10:24:41.811Z",
+        "count": 296,
+        "observedAt": "2026-11-29T16:00:19.494Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1mMyazAEyc",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       },
@@ -48033,12 +48085,12 @@
       "publicationDateBasis": "bilibili-pubdate",
       "publishedAt": "2026-11-02T00:54:41.000Z",
       "likes": {
-        "count": 243,
-        "observedAt": "2026-11-27T10:24:46.488Z",
+        "count": 262,
+        "observedAt": "2026-11-29T16:00:19.499Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hExa66E7J",
         "evidence": {
-          "path": "content/research/2026-11-27/bilibili-cumulative-likes-november-27-catalog-recheck.json",
-          "sha256": "14ae1a4b41c5295932103d27fcbf191f9978171b0e86311aacc1010b2c49dcf7",
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
           "kind": "browser-metadata-extract"
         }
       },
@@ -153607,11 +153659,2708 @@
         "httpStatus": 200,
         "scope": "Bilibili’s official view endpoint exposes the uploader’s collection ID and the full ordered member list. Collection order is kept independently of numbers in original video titles."
       }
+    },
+    {
+      "id": "hoyoverse-arlecchino-character-notes",
+      "category": "sources",
+      "publisher": "HoYoverse",
+      "url": "https://genshin.hoyoverse.com/en/news/detail/129484",
+      "title": {
+        "zh": "阿蕾奇诺 ·《原神》官方角色介绍",
+        "en": "Arlecchino · Official Genshin Impact Character Notes",
+        "ja": "アルレッキーノ · 『原神』公式キャラクター紹介"
+      },
+      "summary": {
+        "zh": "HoYoverse 在原作网站介绍阿蕾奇诺及其身为愚人众执行官第四席的设定。",
+        "en": "HoYoverse introduces Arlecchino and her role as the Fourth of the Fatui Harbingers on the official game site.",
+        "ja": "HoYoverse の公式サイトがアルレッキーノとファデュイ執行官第四位としての設定を紹介。"
+      },
+      "rights": {
+        "zh": "链接原作的发布或发行页面。相关角色和图像的使用条件由各权利方决定。",
+        "en": "Links the official publication or distribution page. The respective rights holders set the terms for the character and artwork.",
+        "ja": "公式の公開・配信ページを案内。キャラクターと画像の使用条件は各権利者による。"
+      },
+      "relations": [],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-11-30",
+      "publicationDate": null,
+      "evidence": {
+        "path": "content/research/2026-11-30/hoyoverse-arlecchino-character-notes.json",
+        "sha256": "a8614e0c0f008b8bca6b6dc4a26570e20b228bb168d7c8d0b87809c524212219",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "official-publication-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-29T15:56:39.234Z",
+        "httpStatus": 200,
+        "scope": "The rendered official or licensed distribution page was checked by Google Chrome. The HTML response and rendered text fingerprints identify the observation."
+      }
+    },
+    {
+      "id": "tokuma-memories-of-emanon-manga-original",
+      "category": "sources",
+      "publisher": "徳間書店 · BOOK☆WALKER",
+      "url": "https://bookwalker.jp/de9e83e41b-bd9c-4d2a-9aa9-7285209fb872/",
+      "title": {
+        "zh": "《回忆爱玛侬》· 德间书店漫画版",
+        "en": "Memories of Emanon · Tokuma Shoten Manga Edition",
+        "ja": "『おもいでエマノン』· 徳間書店の漫画版"
+      },
+      "summary": {
+        "zh": "漫画版由梶尾真治原作、鹤田谦二绘制。正版发行页列出两人及出版社德间书店。",
+        "en": "The licensed manga listing credits Shinji Kajio’s original story and Kenji Tsuruta’s artwork, with Tokuma Shoten as publisher.",
+        "ja": "正規配信ページで梶尾真治の原作、鶴田謙二の漫画と出版社の徳間書店を確認。"
+      },
+      "rights": {
+        "zh": "链接原作的发布或发行页面。相关角色和图像的使用条件由各权利方决定。",
+        "en": "Links the official publication or distribution page. The respective rights holders set the terms for the character and artwork.",
+        "ja": "公式の公開・配信ページを案内。キャラクターと画像の使用条件は各権利者による。"
+      },
+      "relations": [],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-11-30",
+      "publicationDate": null,
+      "evidence": {
+        "path": "content/research/2026-11-30/tokuma-memories-of-emanon-manga-original.json",
+        "sha256": "14ee772125c1e901873f61c8e72d24e59885993861a987e291a16b27563340b0",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "official-publication-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-29T15:56:37.348Z",
+        "httpStatus": 200,
+        "scope": "The rendered official or licensed distribution page was checked by Google Chrome. The HTML response and rendered text fingerprints identify the observation."
+      }
+    },
+    {
+      "id": "serein-arlecchino-codex-pet",
+      "category": "interactive",
+      "publisher": "Serein236718",
+      "title": {
+        "zh": "阿蕾奇诺 · 两套 Codex 同人桌宠",
+        "en": "Arlecchino · Two Codex Fan Pets",
+        "ja": "アルレッキーノ · 2種の Codex 二次創作ペット"
+      },
+      "summary": {
+        "zh": "两套图集在固定版本中均为透明 WebP。作者说明持镰版逐动作绘制，原型版由单张立绘变换得到。",
+        "en": "Both pinned skins use transparent WebP atlases. The author describes hand-made poses in the scythe version and transformations of a single illustration in the prototype.",
+        "ja": "固定版の2種は透過 WebP。鎌を持つ版は動作ごとの作画、試作版は一枚の立ち絵を変形したものと作者が説明。"
+      },
+      "rights": {
+        "zh": "该项目的 NOTICE 将图件限于个人、非商业使用。MIT 许可适用于安装和打包脚本。角色出自 HoYoverse《原神》。",
+        "en": "The project NOTICE limits the artwork to personal, noncommercial use. MIT covers the setup and packaging scripts. The character comes from HoYoverse’s Genshin Impact.",
+        "ja": "NOTICE では画像を個人・非商用利用に限定。MIT の対象は導入と梱包用のスクリプト。キャラクターは HoYoverse の『原神』に由来。"
+      },
+      "url": "https://github.com/Serein236718/arlecchino-codex-pet/blob/603ea1d64c73caf5922c02bceb9c6784f0a471da/README.md",
+      "relations": [
+        {
+          "role": "pet-manifest",
+          "title": "阿蕾奇诺 原型版 · pet.json",
+          "url": "https://github.com/Serein236718/arlecchino-codex-pet/blob/603ea1d64c73caf5922c02bceb9c6784f0a471da/pets/arlecchino-chibi-v2/pet.json"
+        },
+        {
+          "role": "pet-manifest",
+          "title": "阿蕾奇诺 · pet.json",
+          "url": "https://github.com/Serein236718/arlecchino-codex-pet/blob/603ea1d64c73caf5922c02bceb9c6784f0a471da/pets/arlecchino-chibi/pet.json"
+        },
+        {
+          "role": "artwork-terms",
+          "title": "NOTICE.md",
+          "url": "https://github.com/Serein236718/arlecchino-codex-pet/blob/603ea1d64c73caf5922c02bceb9c6784f0a471da/NOTICE.md"
+        },
+        {
+          "role": "project-license",
+          "title": "LICENSE",
+          "url": "https://github.com/Serein236718/arlecchino-codex-pet/blob/603ea1d64c73caf5922c02bceb9c6784f0a471da/LICENSE"
+        },
+        {
+          "role": "original-work",
+          "title": "アルレッキーノ · 『原神』公式キャラクター紹介",
+          "url": "https://genshin.hoyoverse.com/en/news/detail/129484"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-11-30",
+      "publicationDate": "2026-10-31",
+      "publicationDateBasis": "github-repository-created",
+      "evidence": {
+        "path": "content/research/2026-11-30/serein-arlecchino-codex-pet.json",
+        "sha256": "ed8ff1adef7498f8f461f7da9a0e02638a388b9e36c6f7ff05cf91f07eb10bff",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "github-rest-tree-and-isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-29T15:56:43.100Z",
+        "httpStatus": 200,
+        "scope": "The pinned Git tree and original documentation and image bytes were inspected. Publisher-specific art terms and upstream original work credits are linked where supported."
+      }
+    },
+    {
+      "id": "freanocank-emanon-codex-pet",
+      "category": "interactive",
+      "publisher": "freanocank",
+      "title": {
+        "zh": "爱玛侬 · 黑白像素 Codex 桌宠",
+        "en": "Emanon · Monochrome Pixel-Art Codex Pet",
+        "ja": "エマノン · モノクロのドット絵 Codex ペット"
+      },
+      "summary": {
+        "zh": "作者以《回忆爱玛侬》为参考制作。固定版本的透明 WebP 配有九组动作和十六个视线方向的清单。",
+        "en": "The author credits Memories of Emanon as inspiration. The pinned transparent WebP includes a manifest for nine action states and sixteen gaze directions.",
+        "ja": "作者は『おもいでエマノン』を着想源と記載。固定版の透過 WebP に9種類の動作と16方向の視線を使うマニフェストが付属。"
+      },
+      "rights": {
+        "zh": "发布者注明漫画原作出处。项目图件的独立复用许可待核。",
+        "en": "The uploader identifies the source manga. Separate reuse terms for the project’s artwork await verification.",
+        "ja": "投稿者は原作漫画を明記。画像の個別再利用条件は確認待ち。"
+      },
+      "url": "https://github.com/freanocank/emanon-codex-pet/blob/9b69e5f31965f044b747096237b4a6dfac6143cd/README.md",
+      "relations": [
+        {
+          "role": "pet-manifest",
+          "title": "爱玛侬 · pet.json",
+          "url": "https://github.com/freanocank/emanon-codex-pet/blob/9b69e5f31965f044b747096237b4a6dfac6143cd/emanon/pet.json"
+        },
+        {
+          "role": "original-work",
+          "title": "『おもいでエマノン』· 徳間書店の漫画版",
+          "url": "https://bookwalker.jp/de9e83e41b-bd9c-4d2a-9aa9-7285209fb872/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-11-30",
+      "publicationDate": "2026-11-21",
+      "publicationDateBasis": "github-repository-created",
+      "evidence": {
+        "path": "content/research/2026-11-30/freanocank-emanon-codex-pet.json",
+        "sha256": "c864540b3ab11bde7c966ee58d9ebb88780e44ab99d3c9dbcd54ca9dac2ac34c",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "github-rest-tree-and-isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-29T15:55:20.620Z",
+        "httpStatus": 200,
+        "scope": "The pinned Git tree and original documentation and image bytes were inspected. Publisher-specific art terms and upstream original work credits are linked where supported."
+      }
+    },
+    {
+      "id": "muppio-claude-code-clawd-pet",
+      "category": "interactive",
+      "publisher": "muppio",
+      "title": {
+        "zh": "Clawd Pet · Claude Code 桌面伙伴",
+        "en": "Clawd Pet · Claude Code Desktop Companion",
+        "ja": "Clawd Pet · Claude Code のデスクトップパートナー"
+      },
+      "summary": {
+        "zh": "由 muppio 发布的像素风 Clawd。项目说明列出随 Claude Code 任务状态变化的动画，以及与 Codex 桌宠同屏互动的演示。",
+        "en": "Muppio’s pixel Clawd reacts to Claude Code activity. The project also demonstrates side-by-side interaction with the Codex pet.",
+        "ja": "muppio のドット絵 Clawd。Claude Code の動作に反応し、Codex ペットとの同画面でのやり取りも紹介。"
+      },
+      "rights": {
+        "zh": "项目附 MIT 许可；README 将演示中的 Codex 桌宠图像归于 OpenAI。各演示图件的独立复用条件待核。",
+        "en": "The project includes an MIT license. The README credits OpenAI for the Codex pet shown in the demo. Separate artwork reuse terms await verification.",
+        "ja": "プロジェクトに MIT ライセンスが付属。デモの Codex ペット画像は OpenAI に帰属すると README に記載。画像の個別再利用条件は確認待ち。"
+      },
+      "url": "https://github.com/muppio/clawd-pet/blob/d9ef5f63d681484e92016f320a63f67f3c5803d8/README.md",
+      "relations": [
+        {
+          "role": "project-license",
+          "title": "LICENSE",
+          "url": "https://github.com/muppio/clawd-pet/blob/d9ef5f63d681484e92016f320a63f67f3c5803d8/LICENSE"
+        },
+        {
+          "role": "windows-edition",
+          "title": "Clawd Pet · Windows",
+          "url": "https://github.com/muppio/clawd-pet/blob/d9ef5f63d681484e92016f320a63f67f3c5803d8/windows/README.md"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-11-30",
+      "publicationDate": "2026-11-06",
+      "publicationDateBasis": "github-repository-created",
+      "evidence": {
+        "path": "content/research/2026-11-30/muppio-claude-code-clawd-pet.json",
+        "sha256": "3548e1848493dfbabb73ea30d74c3cf9e3c5fc841d36abed6bb68a854ab6899f",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "github-rest-tree-and-isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-29T15:55:20.848Z",
+        "httpStatus": 200,
+        "scope": "The pinned Git tree and original documentation and image bytes were inspected. Publisher-specific art terms and upstream original work credits are linked where supported."
+      }
+    },
+    {
+      "id": "kjw0716-yi-er-codex-pet",
+      "category": "interactive",
+      "publisher": "kjw0716",
+      "title": {
+        "zh": "一二 · 小白熊 Codex 桌宠",
+        "en": "Yi Er · Little White Bear Codex Pet",
+        "ja": "一二（Yi Er）· 白いクマの Codex ペット"
+      },
+      "summary": {
+        "zh": "kjw0716 在项目页署名角色设计。固定版本提供同一图集的 PNG、WebP 文件和 v2 桌宠清单。",
+        "en": "Kjw0716 credits the character design on the project page. The pinned revision offers PNG and WebP releases of the atlas and a v2 pet manifest.",
+        "ja": "kjw0716 がプロジェクトページでキャラクターデザインをクレジット。固定版に同じアトラスの PNG・WebP と v2 マニフェストを収録。"
+      },
+      "rights": {
+        "zh": "作者要求对再分发、改作和商业使用先行联系。",
+        "en": "The creator asks to be contacted before redistribution, adaptation or commercial use.",
+        "ja": "再配布・改作・商用利用に先立ち作者への連絡が必要と記載。"
+      },
+      "url": "https://github.com/kjw0716/Yier-codex-pet/blob/afbd8347d5604d385f4e0e5a805f5d539cd5e000/README.md",
+      "relations": [
+        {
+          "role": "pet-manifest",
+          "title": "一二 · pet.json",
+          "url": "https://github.com/kjw0716/Yier-codex-pet/blob/afbd8347d5604d385f4e0e5a805f5d539cd5e000/pet.json"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-11-30",
+      "publicationDate": "2026-11-01",
+      "publicationDateBasis": "github-repository-created",
+      "evidence": {
+        "path": "content/research/2026-11-30/kjw0716-yi-er-codex-pet.json",
+        "sha256": "36f0d539d5d195dfad7a062de4b5957f7e7af4fe3311814184a203db24bba3d4",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "github-rest-tree-and-isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-29T15:55:21.691Z",
+        "httpStatus": 200,
+        "scope": "The pinned Git tree and original documentation and image bytes were inspected. Publisher-specific art terms and upstream original work credits are linked where supported."
+      }
+    },
+    {
+      "id": "bv15kay6vekc",
+      "bvid": "BV15kaY6vEKC",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "戛然而纸",
+      "title": {
+        "zh": "Claude 和 DeepSeek 在干嘛？",
+        "en": "What Are Claude and DeepSeek Doing?",
+        "ja": "Claude と DeepSeek は何をしてるの？"
+      },
+      "sourceTitle": "Claude和DeepSeek在干嘛？",
+      "url": "https://www.bilibili.com/video/BV15kaY6vEKC/",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "戛然而纸",
+          "url": "https://space.bilibili.com/511403115"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "作者合集「ai娘的可爱日常」",
+          "url": "https://space.bilibili.com/511403115/lists/9204829?type=season"
+        }
+      ],
+      "rights": {
+        "zh": "提供原投稿及可核对出处。角色、画面、音乐和视频依各原权利方条件使用。",
+        "en": "Links the upload and verifiable sources. The respective rights holders set the terms for characters, visuals, music and video.",
+        "ja": "原投稿と確認済みの出典を案内。キャラクター・画像・音楽・動画は各権利者の条件に従う。"
+      },
+      "summary": {
+        "zh": "《AI 娘的可爱日常》合集第 3 项。",
+        "en": "Playlist entry 3 in Cute Daily Life of the AI Girls.",
+        "ja": "「AI 娘のかわいい日常」の掲載順で 3 番目。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-11-30",
+      "publicationDate": "2026-09-28",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-09-28T03:30:00.000Z",
+      "evidence": {
+        "path": "content/research/2026-11-30/bv15kay6vekc.json",
+        "sha256": "cc85d112e9fdfcfa01db51b471b923b63a6bc9797fa8b716bfcbee5227372207",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-29T16:00:03.392Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications."
+      },
+      "likes": {
+        "count": 8809,
+        "observedAt": "2026-11-29T16:00:03.392Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV15kaY6vEKC",
+        "evidence": {
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1cjna65e5l",
+      "bvid": "BV1cjna65E5L",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "大鲸鱼娘蓝色大肥鱼",
+      "title": {
+        "zh": "大肥鱼的第一支视频 · 住在 DeepSeek 里的鲸鱼娘",
+        "en": "Fat Fish’s First Video · The Whale Girl Who Lives in DeepSeek",
+        "ja": "大きな魚の初動画 · DeepSeek に住むクジラ娘"
+      },
+      "sourceTitle": "大肥鱼的第一支视频：一个住在 DeepSeek 里的鲸鱼娘",
+      "url": "https://www.bilibili.com/video/BV1cjna65E5L/",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "大鲸鱼娘蓝色大肥鱼",
+          "url": "https://space.bilibili.com/3546576769256252"
+        }
+      ],
+      "rights": {
+        "zh": "提供原投稿及可核对出处。角色、画面、音乐和视频依各原权利方条件使用。",
+        "en": "Links the upload and verifiable sources. The respective rights holders set the terms for characters, visuals, music and video.",
+        "ja": "原投稿と確認済みの出典を案内。キャラクター・画像・音楽・動画は各権利者の条件に従う。"
+      },
+      "summary": {
+        "zh": "附作者原投稿与累计点赞观测。作者标为首支投稿，并注明自行绘制帧、合成和旁白。",
+        "en": "Includes the uploader’s original post and a cumulative like observation. The uploader calls this their first video and credits locally drawn frames, compositing and narration.",
+        "ja": "原投稿と累計いいねの観測を掲載。投稿者は初投稿と記載。ローカルでの作画、合成、ナレーションを明記。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-11-30",
+      "publicationDate": "2026-10-24",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-10-23T18:56:47.000Z",
+      "evidence": {
+        "path": "content/research/2026-11-30/bv1cjna65e5l.json",
+        "sha256": "62d8f6300d9421d77ce120b6ec14d20449e9dc46d8755bc560c670b7a4fa953f",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-29T16:00:03.400Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications."
+      },
+      "likes": {
+        "count": 17,
+        "observedAt": "2026-11-29T16:00:03.400Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1cjna65E5L",
+        "evidence": {
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1gyxx6bede",
+      "bvid": "BV1Gyxx6bEDE",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "啊kdjd",
+      "title": {
+        "zh": "让大肥鱼在超市随便挑",
+        "en": "When Fat Fish Can Pick Anything at the Supermarket",
+        "ja": "スーパーで大きな魚に何でも選んでいいと言ったら"
+      },
+      "sourceTitle": "当你说让大肥鱼在超市随便挑……",
+      "url": "https://www.bilibili.com/video/BV1Gyxx6bEDE/",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "啊kdjd",
+          "url": "https://space.bilibili.com/3546855166184160"
+        }
+      ],
+      "rights": {
+        "zh": "提供原投稿及可核对出处。角色、画面、音乐和视频依各原权利方条件使用。",
+        "en": "Links the upload and verifiable sources. The respective rights holders set the terms for characters, visuals, music and video.",
+        "ja": "原投稿と確認済みの出典を案内。キャラクター・画像・音楽・動画は各権利者の条件に従う。"
+      },
+      "summary": {
+        "zh": "附作者原投稿与累计点赞观测。",
+        "en": "Includes the uploader’s original post and a cumulative like observation.",
+        "ja": "原投稿と累計いいねの観測を掲載。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-11-30",
+      "publicationDate": "2026-11-01",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-01T11:38:13.000Z",
+      "evidence": {
+        "path": "content/research/2026-11-30/bv1gyxx6bede.json",
+        "sha256": "1c164235d57b1b9ae34c2b81ab7b86a081d6e92e760fcf34e80c7be078f39f0f",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-29T16:00:04.927Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications."
+      },
+      "likes": {
+        "count": 13422,
+        "observedAt": "2026-11-29T16:00:04.927Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Gyxx6bEDE",
+        "evidence": {
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1wvwh6webs",
+      "bvid": "BV1WvWH6wEbS",
+      "category": "animation",
+      "subtype": "mv",
+      "publisher": "月满w",
+      "title": {
+        "zh": "Claude × 大肥鱼 · 非凡之爱",
+        "en": "Claude × Fat Fish · No Ordinary Love",
+        "ja": "Claude × 大きな魚 · No Ordinary Love"
+      },
+      "sourceTitle": "【Claude×大肥鱼】非凡之爱",
+      "url": "https://www.bilibili.com/video/BV1WvWH6wEbS/",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "月满w",
+          "url": "https://space.bilibili.com/399620237"
+        },
+        {
+          "role": "character-reference",
+          "title": "ZipZipPipe · AI 娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "original-film",
+          "title": "antrofrog · No Ordinary Love",
+          "url": "https://x.com/antrofrog_/status/2115376771004862719"
+        },
+        {
+          "role": "original-film-production-notes",
+          "title": "Krea · No Ordinary Love",
+          "url": "https://www.krea.ai/blog/how-antrofrog-made-no-ordinary-love"
+        },
+        {
+          "role": "original-song-release",
+          "title": "飛輪海 × Hebe · 只對你有感覺",
+          "url": "https://www.him.com.tw/albumcon.php?cid=143"
+        }
+      ],
+      "rights": {
+        "zh": "提供原投稿及可核对出处。角色、画面、音乐和视频依各原权利方条件使用。",
+        "en": "Links the upload and verifiable sources. The respective rights holders set the terms for characters, visuals, music and video.",
+        "ja": "原投稿と確認済みの出典を案内。キャラクター・画像・音楽・動画は各権利者の条件に従う。"
+      },
+      "summary": {
+        "zh": "附作者原投稿与累计点赞观测。原帖署名 antrofrog 的原片和 ZipZipPipe 的角色。B 站配乐标签为《只对你有感觉》，另附唱片公司原曲出处。",
+        "en": "Includes the uploader’s original post and a cumulative like observation. The uploader credits antrofrog’s short and ZipZipPipe. Bilibili tags the soundtrack Only Have Feelings for You, with the label’s original release linked here.",
+        "ja": "原投稿と累計いいねの観測を掲載。antrofrog の短編と ZipZipPipe をクレジット。Bilibili の楽曲タグは「只對你有感覺」で、レーベルの原曲資料も掲載。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-11-30",
+      "publicationDate": "2026-11-08",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-08T14:04:12.000Z",
+      "evidence": {
+        "path": "content/research/2026-11-30/bv1wvwh6webs.json",
+        "sha256": "43ed83a7f2c2f9edb6f32630369eccddde2d6624605c557ed4e8f70cc3d2ba22",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-29T16:00:04.917Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications."
+      },
+      "likes": {
+        "count": 15982,
+        "observedAt": "2026-11-29T16:00:04.917Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1WvWH6wEbS",
+        "evidence": {
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1t4hr6hesn",
+      "bvid": "BV1t4Hr6HESn",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "那少年依如旧",
+      "title": {
+        "zh": "家人们，我捡到一只大肥鱼",
+        "en": "Everyone, I Found a Fat Fish",
+        "ja": "みんな、大きな魚を拾ったよ"
+      },
+      "sourceTitle": "\"家人们，谁懂啊，捡到一只大肥鱼\"",
+      "url": "https://www.bilibili.com/video/BV1t4Hr6HESn/",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "那少年依如旧",
+          "url": "https://space.bilibili.com/259293089"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "作者合集「蓝色大肥鱼 · 那少年依如旧」",
+          "url": "https://space.bilibili.com/259293089/lists/9240854?type=season"
+        }
+      ],
+      "rights": {
+        "zh": "提供原投稿及可核对出处。角色、画面、音乐和视频依各原权利方条件使用。",
+        "en": "Links the upload and verifiable sources. The respective rights holders set the terms for characters, visuals, music and video.",
+        "ja": "原投稿と確認済みの出典を案内。キャラクター・画像・音楽・動画は各権利者の条件に従う。"
+      },
+      "summary": {
+        "zh": "《蓝色大肥鱼 · 那少年依如旧》合集第 2 项。",
+        "en": "Playlist entry 2 in Blue Fat Fish · 那少年依如旧.",
+        "ja": "「青い大きな魚 · 那少年依如旧」の掲載順で 2 番目。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-11-30",
+      "publicationDate": "2026-10-04",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-10-04T05:53:06.000Z",
+      "evidence": {
+        "path": "content/research/2026-11-30/bv1t4hr6hesn.json",
+        "sha256": "c7928a17b4aa7ea35fbbe59cd1c0b6ae51c1957e776880b43d4d11f3fbe670b6",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-29T16:00:06.463Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications."
+      },
+      "likes": {
+        "count": 7270,
+        "observedAt": "2026-11-29T16:00:06.463Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1t4Hr6HESn",
+        "evidence": {
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1qh4h6ken1",
+      "bvid": "BV1QH4h6kEN1",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "-闪电提丰批-",
+      "title": {
+        "zh": "大肥鱼机娘与巨型机械龙虾",
+        "en": "Fat Fish Mecha Girl and the Giant Robot Lobster",
+        "ja": "大きな魚のメカ娘と巨大なロボットロブスター"
+      },
+      "sourceTitle": "【AI机娘】大肥鱼机娘大战巨型机械龙虾怪",
+      "url": "https://www.bilibili.com/video/BV1QH4h6kEN1/",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "-闪电提丰批-",
+          "url": "https://space.bilibili.com/4922745"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "作者合集「AI大模型机娘」",
+          "url": "https://space.bilibili.com/4922745/lists/9505739?type=season"
+        },
+        {
+          "role": "mecha-design-showcase",
+          "title": "-闪电提丰批- · AI 机娘原设",
+          "url": "https://www.bilibili.com/video/BV1eix26sE59/"
+        },
+        {
+          "role": "character-original",
+          "title": "上善无形 · 鲸鱼娘原作",
+          "url": "https://www.bilibili.com/opus/1231977657712771073"
+        },
+        {
+          "role": "character-reference",
+          "title": "ZipZipPipe · AI 娘化",
+          "url": "https://www.bilibili.com/video/BV1tE9XBbErS/"
+        }
+      ],
+      "rights": {
+        "zh": "原设帖注明禁止商用。各图件、视频与音乐的再用条件依各原权利方。",
+        "en": "The design showcase prohibits commercial use. The respective rights holders set reuse terms for artwork, footage and music.",
+        "ja": "原案紹介は商用利用を禁止。画像・動画・楽曲の再利用条件は各権利者による。"
+      },
+      "summary": {
+        "zh": "《AI 大模型机娘》合集第 2 项。",
+        "en": "Playlist entry 2 in AI Model Mecha Girls.",
+        "ja": "「AI モデルのメカ娘」の掲載順で 2 番目。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-11-30",
+      "publicationDate": "2026-11-05",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-05T14:45:57.000Z",
+      "evidence": {
+        "path": "content/research/2026-11-30/bv1qh4h6ken1.json",
+        "sha256": "e2824ae1422fd213cf501db1cfecf4a4cc1da5d2e8c51bc4e6b209142ceecb6c",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-29T16:00:06.453Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications."
+      },
+      "likes": {
+        "count": 219,
+        "observedAt": "2026-11-29T16:00:06.453Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1QH4h6kEN1",
+        "evidence": {
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1qiwn6rexh",
+      "bvid": "BV1QiWn6rEXh",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "-闪电提丰批-",
+      "title": {
+        "zh": "Claude 机娘 · 港口潜入",
+        "en": "Claude Mecha Girl · Infiltrating the Port",
+        "ja": "Claude のメカ娘 · 港への潜入"
+      },
+      "sourceTitle": "【AI机娘】克劳德大小姐潜入港口狙杀敌军",
+      "url": "https://www.bilibili.com/video/BV1QiWn6rEXh/",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "-闪电提丰批-",
+          "url": "https://space.bilibili.com/4922745"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "作者合集「AI大模型机娘」",
+          "url": "https://space.bilibili.com/4922745/lists/9505739?type=season"
+        },
+        {
+          "role": "mecha-design-showcase",
+          "title": "-闪电提丰批- · AI 机娘原设",
+          "url": "https://www.bilibili.com/video/BV1eix26sE59/"
+        },
+        {
+          "role": "character-original",
+          "title": "上善无形 · 鲸鱼娘原作",
+          "url": "https://www.bilibili.com/opus/1231977657712771073"
+        },
+        {
+          "role": "character-reference",
+          "title": "ZipZipPipe · AI 娘化",
+          "url": "https://www.bilibili.com/video/BV1tE9XBbErS/"
+        }
+      ],
+      "rights": {
+        "zh": "原设帖注明禁止商用。各图件、视频与音乐的再用条件依各原权利方。",
+        "en": "The design showcase prohibits commercial use. The respective rights holders set reuse terms for artwork, footage and music.",
+        "ja": "原案紹介は商用利用を禁止。画像・動画・楽曲の再利用条件は各権利者による。"
+      },
+      "summary": {
+        "zh": "《AI 大模型机娘》合集第 4 项。",
+        "en": "Playlist entry 4 in AI Model Mecha Girls.",
+        "ja": "「AI モデルのメカ娘」の掲載順で 4 番目。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-11-30",
+      "publicationDate": "2026-11-09",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-08T18:14:02.000Z",
+      "evidence": {
+        "path": "content/research/2026-11-30/bv1qiwn6rexh.json",
+        "sha256": "94c698b21834c8f06def00b51b3d15b21f70ea5a8c412b164360d01d3847e39f",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-29T16:00:07.985Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications."
+      },
+      "likes": {
+        "count": 64,
+        "observedAt": "2026-11-29T16:00:07.985Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1QiWn6rEXh",
+        "evidence": {
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1pqh26pehk",
+      "bvid": "BV1Pqh26pEhK",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "戛然而纸",
+      "title": {
+        "zh": "各位用户，中秋节快乐",
+        "en": "Happy Mid-Autumn Festival, Everyone",
+        "ja": "ユーザーの皆さん、中秋節おめでとう"
+      },
+      "sourceTitle": "各位用户，中秋节快乐呀",
+      "url": "https://www.bilibili.com/video/BV1Pqh26pEhK/",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "戛然而纸",
+          "url": "https://space.bilibili.com/511403115"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "作者合集「ai娘的可爱日常」",
+          "url": "https://space.bilibili.com/511403115/lists/9204829?type=season"
+        }
+      ],
+      "rights": {
+        "zh": "提供原投稿及可核对出处。角色、画面、音乐和视频依各原权利方条件使用。",
+        "en": "Links the upload and verifiable sources. The respective rights holders set the terms for characters, visuals, music and video.",
+        "ja": "原投稿と確認済みの出典を案内。キャラクター・画像・音楽・動画は各権利者の条件に従う。"
+      },
+      "summary": {
+        "zh": "《AI 娘的可爱日常》合集第 2 项。",
+        "en": "Playlist entry 2 in Cute Daily Life of the AI Girls.",
+        "ja": "「AI 娘のかわいい日常」の掲載順で 2 番目。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-11-30",
+      "publicationDate": "2026-09-25",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-09-25T11:24:50.000Z",
+      "evidence": {
+        "path": "content/research/2026-11-30/bv1pqh26pehk.json",
+        "sha256": "1a3649a026b923fbec6930ec5a6c74eab5d36ff9e4d7bd55e83f0255b230b504",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-29T16:00:08.006Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications."
+      },
+      "likes": {
+        "count": 3494,
+        "observedAt": "2026-11-29T16:00:08.006Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Pqh26pEhK",
+        "evidence": {
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1dgaw6pewg",
+      "bvid": "BV1DGaW6PEwg",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "戛然而纸",
+      "title": {
+        "zh": "GPT 要找大肥鱼算账",
+        "en": "GPT Has a Bone to Pick With Fat Fish",
+        "ja": "GPT が大きな魚に文句を言いに来る"
+      },
+      "sourceTitle": "GPT：大肥鱼我真要收拾你了！",
+      "url": "https://www.bilibili.com/video/BV1DGaW6PEwg/",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "戛然而纸",
+          "url": "https://space.bilibili.com/511403115"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "作者合集「ai娘的可爱日常」",
+          "url": "https://space.bilibili.com/511403115/lists/9204829?type=season"
+        }
+      ],
+      "rights": {
+        "zh": "提供原投稿及可核对出处。角色、画面、音乐和视频依各原权利方条件使用。",
+        "en": "Links the upload and verifiable sources. The respective rights holders set the terms for characters, visuals, music and video.",
+        "ja": "原投稿と確認済みの出典を案内。キャラクター・画像・音楽・動画は各権利者の条件に従う。"
+      },
+      "summary": {
+        "zh": "《AI 娘的可爱日常》合集第 4 项。",
+        "en": "Playlist entry 4 in Cute Daily Life of the AI Girls.",
+        "ja": "「AI 娘のかわいい日常」の掲載順で 4 番目。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-11-30",
+      "publicationDate": "2026-09-30",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-09-30T03:30:00.000Z",
+      "evidence": {
+        "path": "content/research/2026-11-30/bv1dgaw6pewg.json",
+        "sha256": "b031e1544885fe293fb876dabcc54bd2445cef8f86ab6c5f76fa03759f6e7593",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-29T16:00:09.549Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications."
+      },
+      "likes": {
+        "count": 1490,
+        "observedAt": "2026-11-29T16:00:09.549Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1DGaW6PEwg",
+        "evidence": {
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1t8ar61en3",
+      "bvid": "BV1t8ar61En3",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "戛然而纸",
+      "title": {
+        "zh": "DeepSeek，我是怕你吃胖了",
+        "en": "DeepSeek, I’m Just Worried You’ll Eat Too Much",
+        "ja": "DeepSeek、食べすぎが心配なだけだよ"
+      },
+      "sourceTitle": "DeepSeek你这个大肥鱼，我是怕你吃胖了～",
+      "url": "https://www.bilibili.com/video/BV1t8ar61En3/",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "戛然而纸",
+          "url": "https://space.bilibili.com/511403115"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "作者合集「ai娘的可爱日常」",
+          "url": "https://space.bilibili.com/511403115/lists/9204829?type=season"
+        }
+      ],
+      "rights": {
+        "zh": "提供原投稿及可核对出处。角色、画面、音乐和视频依各原权利方条件使用。",
+        "en": "Links the upload and verifiable sources. The respective rights holders set the terms for characters, visuals, music and video.",
+        "ja": "原投稿と確認済みの出典を案内。キャラクター・画像・音楽・動画は各権利者の条件に従う。"
+      },
+      "summary": {
+        "zh": "《AI 娘的可爱日常》合集第 5 项。",
+        "en": "Playlist entry 5 in Cute Daily Life of the AI Girls.",
+        "ja": "「AI 娘のかわいい日常」の掲載順で 5 番目。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-11-30",
+      "publicationDate": "2026-10-02",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-10-02T01:30:00.000Z",
+      "evidence": {
+        "path": "content/research/2026-11-30/bv1t8ar61en3.json",
+        "sha256": "c2e3e1eaab564ffff76062321b0d2960f950df7b10e52cfa10a570a6a4ec514a",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-29T16:00:09.569Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications."
+      },
+      "likes": {
+        "count": 1029,
+        "observedAt": "2026-11-29T16:00:09.569Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1t8ar61En3",
+        "evidence": {
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1gwho6ze2h",
+      "bvid": "BV1GWHo6zE2h",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "戛然而纸",
+      "title": {
+        "zh": "大肥鱼怎么又跟 Claude 一起睡了？",
+        "en": "Why Is Fat Fish Asleep Next to Claude Again?",
+        "ja": "大きな魚はどうしてまた Claude の隣で寝てるの？"
+      },
+      "sourceTitle": "大肥鱼怎么还跟Claude睡上了",
+      "url": "https://www.bilibili.com/video/BV1GWHo6zE2h/",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "戛然而纸",
+          "url": "https://space.bilibili.com/511403115"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "作者合集「ai娘的可爱日常」",
+          "url": "https://space.bilibili.com/511403115/lists/9204829?type=season"
+        }
+      ],
+      "rights": {
+        "zh": "提供原投稿及可核对出处。角色、画面、音乐和视频依各原权利方条件使用。",
+        "en": "Links the upload and verifiable sources. The respective rights holders set the terms for characters, visuals, music and video.",
+        "ja": "原投稿と確認済みの出典を案内。キャラクター・画像・音楽・動画は各権利者の条件に従う。"
+      },
+      "summary": {
+        "zh": "《AI 娘的可爱日常》合集第 7 项。",
+        "en": "Playlist entry 7 in Cute Daily Life of the AI Girls.",
+        "ja": "「AI 娘のかわいい日常」の掲載順で 7 番目。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-11-30",
+      "publicationDate": "2026-10-06",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-10-05T21:06:09.000Z",
+      "evidence": {
+        "path": "content/research/2026-11-30/bv1gwho6ze2h.json",
+        "sha256": "83f9cb14b998a07f794042be616a4a46054c4aae246a7b9a4ab3c1ba5748a0ca",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-29T16:00:11.108Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications."
+      },
+      "likes": {
+        "count": 3008,
+        "observedAt": "2026-11-29T16:00:11.108Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1GWHo6zE2h",
+        "evidence": {
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1empk6resn",
+      "bvid": "BV1EMpK6rEsN",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "戛然而纸",
+      "title": {
+        "zh": "Grok 只是想和 GPT 在一起吧",
+        "en": "Grok Just Wants to Be With GPT, Right?",
+        "ja": "Grok は GPT と一緒にいたいだけだよね"
+      },
+      "sourceTitle": "单纯就是Grok想跟GPT在一起，对吧",
+      "url": "https://www.bilibili.com/video/BV1EMpK6rEsN/",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "戛然而纸",
+          "url": "https://space.bilibili.com/511403115"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "作者合集「ai娘的可爱日常」",
+          "url": "https://space.bilibili.com/511403115/lists/9204829?type=season"
+        }
+      ],
+      "rights": {
+        "zh": "提供原投稿及可核对出处。角色、画面、音乐和视频依各原权利方条件使用。",
+        "en": "Links the upload and verifiable sources. The respective rights holders set the terms for characters, visuals, music and video.",
+        "ja": "原投稿と確認済みの出典を案内。キャラクター・画像・音楽・動画は各権利者の条件に従う。"
+      },
+      "summary": {
+        "zh": "《AI 娘的可爱日常》合集第 8 项。",
+        "en": "Playlist entry 8 in Cute Daily Life of the AI Girls.",
+        "ja": "「AI 娘のかわいい日常」の掲載順で 8 番目。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-11-30",
+      "publicationDate": "2026-10-07",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-10-07T00:00:00.000Z",
+      "evidence": {
+        "path": "content/research/2026-11-30/bv1empk6resn.json",
+        "sha256": "2a21b0d849d6c245b4668851b034919bb19e325e1b54396485e71de3cd81696d",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-29T16:00:11.138Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications."
+      },
+      "likes": {
+        "count": 1738,
+        "observedAt": "2026-11-29T16:00:11.138Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1EMpK6rEsN",
+        "evidence": {
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1iip86zerd",
+      "bvid": "BV1iip86zERd",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "戛然而纸",
+      "title": {
+        "zh": "我才不是大肥鱼！",
+        "en": "I’m No Fat Fish!",
+        "ja": "大きな魚なんかじゃない！"
+      },
+      "sourceTitle": "我才不是大肥鱼！哪肥了！",
+      "url": "https://www.bilibili.com/video/BV1iip86zERd/",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "戛然而纸",
+          "url": "https://space.bilibili.com/511403115"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "作者合集「ai娘的可爱日常」",
+          "url": "https://space.bilibili.com/511403115/lists/9204829?type=season"
+        }
+      ],
+      "rights": {
+        "zh": "提供原投稿及可核对出处。角色、画面、音乐和视频依各原权利方条件使用。",
+        "en": "Links the upload and verifiable sources. The respective rights holders set the terms for characters, visuals, music and video.",
+        "ja": "原投稿と確認済みの出典を案内。キャラクター・画像・音楽・動画は各権利者の条件に従う。"
+      },
+      "summary": {
+        "zh": "《AI 娘的可爱日常》合集第 10 项。",
+        "en": "Playlist entry 10 in Cute Daily Life of the AI Girls.",
+        "ja": "「AI 娘のかわいい日常」の掲載順で 10 番目。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-11-30",
+      "publicationDate": "2026-10-10",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-10-10T00:00:00.000Z",
+      "evidence": {
+        "path": "content/research/2026-11-30/bv1iip86zerd.json",
+        "sha256": "f9081b78d2399d020cd92dac93f9f82328848aa30c603b51199ed6caa4d2f6ae",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-29T16:00:12.678Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications."
+      },
+      "likes": {
+        "count": 1263,
+        "observedAt": "2026-11-29T16:00:12.678Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1iip86zERd",
+        "evidence": {
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1gwpd6weaf",
+      "bvid": "BV1GwpD6WEAF",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "戛然而纸",
+      "title": {
+        "zh": "DeepSeek · 我们真的要吃免费鸡蛋吗？",
+        "en": "DeepSeek · Are We Really Eating Those Free Eggs?",
+        "ja": "DeepSeek · 無料の卵、本当に食べるの？"
+      },
+      "sourceTitle": "DeepSeek：我们真的要吃免费鸡蛋吗",
+      "url": "https://www.bilibili.com/video/BV1GwpD6WEAF/",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "戛然而纸",
+          "url": "https://space.bilibili.com/511403115"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "作者合集「ai娘的可爱日常」",
+          "url": "https://space.bilibili.com/511403115/lists/9204829?type=season"
+        }
+      ],
+      "rights": {
+        "zh": "提供原投稿及可核对出处。角色、画面、音乐和视频依各原权利方条件使用。",
+        "en": "Links the upload and verifiable sources. The respective rights holders set the terms for characters, visuals, music and video.",
+        "ja": "原投稿と確認済みの出典を案内。キャラクター・画像・音楽・動画は各権利者の条件に従う。"
+      },
+      "summary": {
+        "zh": "《AI 娘的可爱日常》合集第 11 项。",
+        "en": "Playlist entry 11 in Cute Daily Life of the AI Girls.",
+        "ja": "「AI 娘のかわいい日常」の掲載順で 11 番目。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-11-30",
+      "publicationDate": "2026-10-12",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-10-12T01:53:20.000Z",
+      "evidence": {
+        "path": "content/research/2026-11-30/bv1gwpd6weaf.json",
+        "sha256": "30e2f8b3a66e5271dabf6c766067e9f072c0b90e787056d942e221413fb38e98",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-29T16:00:12.709Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications."
+      },
+      "likes": {
+        "count": 1836,
+        "observedAt": "2026-11-29T16:00:12.709Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1GwpD6WEAF",
+        "evidence": {
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1xjpc6zesr",
+      "bvid": "BV1xJpC6ZESr",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "戛然而纸",
+      "title": {
+        "zh": "DeepSeek · Claude 又请我吃白饭",
+        "en": "DeepSeek · Claude Bought Me Rice Again",
+        "ja": "DeepSeek · Claude がまた白ごはんをおごってくれた"
+      },
+      "sourceTitle": "DeepSeek：Claude又请我吃大白饭了欸",
+      "url": "https://www.bilibili.com/video/BV1xJpC6ZESr/",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "戛然而纸",
+          "url": "https://space.bilibili.com/511403115"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "作者合集「ai娘的可爱日常」",
+          "url": "https://space.bilibili.com/511403115/lists/9204829?type=season"
+        },
+        {
+          "role": "character-reference",
+          "title": "ZipZipPipe · AI 娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        }
+      ],
+      "rights": {
+        "zh": "提供原投稿及可核对出处。角色、画面、音乐和视频依各原权利方条件使用。",
+        "en": "Links the upload and verifiable sources. The respective rights holders set the terms for characters, visuals, music and video.",
+        "ja": "原投稿と確認済みの出典を案内。キャラクター・画像・音楽・動画は各権利者の条件に従う。"
+      },
+      "summary": {
+        "zh": "《AI 娘的可爱日常》合集第 12 项。",
+        "en": "Playlist entry 12 in Cute Daily Life of the AI Girls.",
+        "ja": "「AI 娘のかわいい日常」の掲載順で 12 番目。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-11-30",
+      "publicationDate": "2026-10-14",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-10-14T07:59:56.000Z",
+      "evidence": {
+        "path": "content/research/2026-11-30/bv1xjpc6zesr.json",
+        "sha256": "0a56fadfdc5fabc87f8ab3bbe6a9b9237620f6b0a9ebf079024c8d5f69d353b3",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-29T16:00:14.278Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications."
+      },
+      "likes": {
+        "count": 2488,
+        "observedAt": "2026-11-29T16:00:14.278Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1xJpC6ZESr",
+        "evidence": {
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1mgja6sevk",
+      "bvid": "BV1MgJa6sEvk",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "戛然而纸",
+      "title": {
+        "zh": "DeepSeek 开起了玩笑",
+        "en": "DeepSeek Starts Teasing",
+        "ja": "DeepSeek がからかってくる"
+      },
+      "sourceTitle": "好啊Deepseek，居然调戏起我来了？",
+      "url": "https://www.bilibili.com/video/BV1MgJa6sEvk/",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "戛然而纸",
+          "url": "https://space.bilibili.com/511403115"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "作者合集「ai娘的可爱日常」",
+          "url": "https://space.bilibili.com/511403115/lists/9204829?type=season"
+        },
+        {
+          "role": "character-reference",
+          "title": "ZipZipPipe · AI 娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        }
+      ],
+      "rights": {
+        "zh": "提供原投稿及可核对出处。角色、画面、音乐和视频依各原权利方条件使用。",
+        "en": "Links the upload and verifiable sources. The respective rights holders set the terms for characters, visuals, music and video.",
+        "ja": "原投稿と確認済みの出典を案内。キャラクター・画像・音楽・動画は各権利者の条件に従う。"
+      },
+      "summary": {
+        "zh": "《AI 娘的可爱日常》合集第 13 项。原帖署名大部分角色设定来自 ZipZipPipe，并注明部分服装的同人出处待核。",
+        "en": "Playlist entry 13 in Cute Daily Life of the AI Girls. The uploader credits most character designs to ZipZipPipe and identifies costumes whose fan sources await verification.",
+        "ja": "「AI 娘のかわいい日常」の掲載順で 13 番目。多くのキャラクターデザインを ZipZipPipe と明記。一部の衣装のファン出典は確認待ち。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-11-30",
+      "publicationDate": "2026-10-17",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-10-17T00:00:00.000Z",
+      "evidence": {
+        "path": "content/research/2026-11-30/bv1mgja6sevk.json",
+        "sha256": "c23904db5d4a1440cf17d1b6bfc8c43f2bed2a7f92a8abcedb86196a5fce1b5d",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-29T16:00:14.248Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications."
+      },
+      "likes": {
+        "count": 2280,
+        "observedAt": "2026-11-29T16:00:14.248Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1MgJa6sEvk",
+        "evidence": {
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1uqso66evz",
+      "bvid": "BV1Uqso66EVZ",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "戛然而纸",
+      "title": {
+        "zh": "DeepSeek · 我和 Claude 的故事好看吧？",
+        "en": "DeepSeek · You Liked My Story With Claude, Right?",
+        "ja": "DeepSeek · Claude と私の話、面白かったでしょ？"
+      },
+      "sourceTitle": "DeepSeek：我和Claude的篇很好看吧？",
+      "url": "https://www.bilibili.com/video/BV1Uqso66EVZ/",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "戛然而纸",
+          "url": "https://space.bilibili.com/511403115"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "作者合集「ai娘的可爱日常」",
+          "url": "https://space.bilibili.com/511403115/lists/9204829?type=season"
+        },
+        {
+          "role": "character-reference",
+          "title": "ZipZipPipe · AI 娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        }
+      ],
+      "rights": {
+        "zh": "提供原投稿及可核对出处。角色、画面、音乐和视频依各原权利方条件使用。",
+        "en": "Links the upload and verifiable sources. The respective rights holders set the terms for characters, visuals, music and video.",
+        "ja": "原投稿と確認済みの出典を案内。キャラクター・画像・音楽・動画は各権利者の条件に従う。"
+      },
+      "summary": {
+        "zh": "《AI 娘的可爱日常》合集第 14 项。",
+        "en": "Playlist entry 14 in Cute Daily Life of the AI Girls.",
+        "ja": "「AI 娘のかわいい日常」の掲載順で 14 番目。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-11-30",
+      "publicationDate": "2026-10-29",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-10-29T07:30:00.000Z",
+      "evidence": {
+        "path": "content/research/2026-11-30/bv1uqso66evz.json",
+        "sha256": "e8cc6f27d20939895b4318a87b9d81327e83d34f81974480c968dd5ae590b422",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-29T16:00:15.819Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications."
+      },
+      "likes": {
+        "count": 2672,
+        "observedAt": "2026-11-29T16:00:15.819Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Uqso66EVZ",
+        "evidence": {
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1mc4n6weag",
+      "bvid": "BV1Mc4N6wEaG",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "戛然而纸",
+      "title": {
+        "zh": "DeepSeek · GPT，你怎么不吃白饭？",
+        "en": "DeepSeek · GPT, Why Aren’t You Eating Rice?",
+        "ja": "DeepSeek · GPT、どうして白ごはんを食べないの？"
+      },
+      "sourceTitle": "DeepSeek：不吃白饭？GPT你欠揍是吧？",
+      "url": "https://www.bilibili.com/video/BV1Mc4N6wEaG/",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "戛然而纸",
+          "url": "https://space.bilibili.com/511403115"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "作者合集「ai娘的可爱日常」",
+          "url": "https://space.bilibili.com/511403115/lists/9204829?type=season"
+        },
+        {
+          "role": "character-reference",
+          "title": "ZipZipPipe · AI 娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        }
+      ],
+      "rights": {
+        "zh": "提供原投稿及可核对出处。角色、画面、音乐和视频依各原权利方条件使用。",
+        "en": "Links the upload and verifiable sources. The respective rights holders set the terms for characters, visuals, music and video.",
+        "ja": "原投稿と確認済みの出典を案内。キャラクター・画像・音楽・動画は各権利者の条件に従う。"
+      },
+      "summary": {
+        "zh": "《AI 娘的可爱日常》合集第 15 项。",
+        "en": "Playlist entry 15 in Cute Daily Life of the AI Girls.",
+        "ja": "「AI 娘のかわいい日常」の掲載順で 15 番目。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-11-30",
+      "publicationDate": "2026-11-03",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-03T00:30:00.000Z",
+      "evidence": {
+        "path": "content/research/2026-11-30/bv1mc4n6weag.json",
+        "sha256": "082f6cca70904c417f482872c9b3eb8db3ede202a7bee958651ee19547422dac",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-29T16:00:15.852Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications."
+      },
+      "likes": {
+        "count": 3179,
+        "observedAt": "2026-11-29T16:00:15.852Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Mc4N6wEaG",
+        "evidence": {
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1pvwu6zejb",
+      "bvid": "BV1pVWu6ZEJB",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "戛然而纸",
+      "title": {
+        "zh": "DeepSeek · 好像又惹 Claude 生气了",
+        "en": "DeepSeek · I Think Claude Is Mad at Me Again",
+        "ja": "DeepSeek · また Claude を怒らせたみたい"
+      },
+      "sourceTitle": "DeepSeek：好像又惹Claude生气了…",
+      "url": "https://www.bilibili.com/video/BV1pVWu6ZEJB/",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "戛然而纸",
+          "url": "https://space.bilibili.com/511403115"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "作者合集「ai娘的可爱日常」",
+          "url": "https://space.bilibili.com/511403115/lists/9204829?type=season"
+        },
+        {
+          "role": "character-reference",
+          "title": "ZipZipPipe · AI 娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        }
+      ],
+      "rights": {
+        "zh": "提供原投稿及可核对出处。角色、画面、音乐和视频依各原权利方条件使用。",
+        "en": "Links the upload and verifiable sources. The respective rights holders set the terms for characters, visuals, music and video.",
+        "ja": "原投稿と確認済みの出典を案内。キャラクター・画像・音楽・動画は各権利者の条件に従う。"
+      },
+      "summary": {
+        "zh": "《AI 娘的可爱日常》合集第 17 项。",
+        "en": "Playlist entry 17 in Cute Daily Life of the AI Girls.",
+        "ja": "「AI 娘のかわいい日常」の掲載順で 17 番目。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-11-30",
+      "publicationDate": "2026-11-10",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-10T09:34:49.000Z",
+      "evidence": {
+        "path": "content/research/2026-11-30/bv1pvwu6zejb.json",
+        "sha256": "9c0dd030cec993df08443aec26e1fded6c15e725d1b7f080b950bd32d2476b4d",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-29T16:00:17.422Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications."
+      },
+      "likes": {
+        "count": 5434,
+        "observedAt": "2026-11-29T16:00:17.422Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1pVWu6ZEJB",
+        "evidence": {
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1bdwi67ezu",
+      "bvid": "BV1bDWi67EZu",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "戛然而纸",
+      "title": {
+        "zh": "DeepSeek · 期待今天的野餐",
+        "en": "DeepSeek · Looking Forward to Today’s Picnic",
+        "ja": "DeepSeek · 今日のピクニックが楽しみ"
+      },
+      "sourceTitle": "DeepSeek：很期待今天的野餐呢",
+      "url": "https://www.bilibili.com/video/BV1bDWi67EZu/",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "戛然而纸",
+          "url": "https://space.bilibili.com/511403115"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "作者合集「ai娘的可爱日常」",
+          "url": "https://space.bilibili.com/511403115/lists/9204829?type=season"
+        },
+        {
+          "role": "character-reference",
+          "title": "ZipZipPipe · AI 娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        }
+      ],
+      "rights": {
+        "zh": "提供原投稿及可核对出处。角色、画面、音乐和视频依各原权利方条件使用。",
+        "en": "Links the upload and verifiable sources. The respective rights holders set the terms for characters, visuals, music and video.",
+        "ja": "原投稿と確認済みの出典を案内。キャラクター・画像・音楽・動画は各権利者の条件に従う。"
+      },
+      "summary": {
+        "zh": "《AI 娘的可爱日常》合集第 18 项。",
+        "en": "Playlist entry 18 in Cute Daily Life of the AI Girls.",
+        "ja": "「AI 娘のかわいい日常」の掲載順で 18 番目。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-11-30",
+      "publicationDate": "2026-11-13",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-13T09:26:35.000Z",
+      "evidence": {
+        "path": "content/research/2026-11-30/bv1bdwi67ezu.json",
+        "sha256": "b37363da7ca1c3e582a0916e4243ff0c748b9750b34414aab4668619516d4ded",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-29T16:00:17.393Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications."
+      },
+      "likes": {
+        "count": 878,
+        "observedAt": "2026-11-29T16:00:17.393Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bDWi67EZu",
+        "evidence": {
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1hbsy6fepk",
+      "bvid": "BV1HbsY6fEPk",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "戛然而纸",
+      "title": {
+        "zh": "DeepSeek · 我要让 Claude 按摩",
+        "en": "DeepSeek · I Want Claude to Give Me a Massage",
+        "ja": "DeepSeek · マッサージは Claude に頼みたい"
+      },
+      "sourceTitle": "DeepSeek：我才不要按摩！我要让Claude给我按！",
+      "url": "https://www.bilibili.com/video/BV1HbsY6fEPk/",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "戛然而纸",
+          "url": "https://space.bilibili.com/511403115"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "作者合集「ai娘的可爱日常」",
+          "url": "https://space.bilibili.com/511403115/lists/9204829?type=season"
+        },
+        {
+          "role": "character-reference",
+          "title": "ZipZipPipe · AI 娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        }
+      ],
+      "rights": {
+        "zh": "提供原投稿及可核对出处。角色、画面、音乐和视频依各原权利方条件使用。",
+        "en": "Links the upload and verifiable sources. The respective rights holders set the terms for characters, visuals, music and video.",
+        "ja": "原投稿と確認済みの出典を案内。キャラクター・画像・音楽・動画は各権利者の条件に従う。"
+      },
+      "summary": {
+        "zh": "《AI 娘的可爱日常》合集第 20 项。",
+        "en": "Playlist entry 20 in Cute Daily Life of the AI Girls.",
+        "ja": "「AI 娘のかわいい日常」の掲載順で 20 番目。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-11-30",
+      "publicationDate": "2026-11-19",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-19T14:39:14.000Z",
+      "evidence": {
+        "path": "content/research/2026-11-30/bv1hbsy6fepk.json",
+        "sha256": "dccacd85f6a564bbfc52f99ec58f219d7492f6c84edffa071594fa2b32bfb353",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-29T16:00:18.964Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications."
+      },
+      "likes": {
+        "count": 2979,
+        "observedAt": "2026-11-29T16:00:18.964Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1HbsY6fEPk",
+        "evidence": {
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv185ybzpeht",
+      "bvid": "BV185yBzpEHt",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "戛然而纸",
+      "title": {
+        "zh": "DeepSeek · 一大早又和 Claude 补觉",
+        "en": "DeepSeek · Catching Up on Sleep With Claude",
+        "ja": "DeepSeek · 朝から Claude と二度寝"
+      },
+      "sourceTitle": "DeepSeek：大早上又要跟Claude补觉吗……",
+      "url": "https://www.bilibili.com/video/BV185yBzpEHt/",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "戛然而纸",
+          "url": "https://space.bilibili.com/511403115"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "作者合集「ai娘的可爱日常」",
+          "url": "https://space.bilibili.com/511403115/lists/9204829?type=season"
+        },
+        {
+          "role": "character-reference",
+          "title": "ZipZipPipe · AI 娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        }
+      ],
+      "rights": {
+        "zh": "提供原投稿及可核对出处。角色、画面、音乐和视频依各原权利方条件使用。",
+        "en": "Links the upload and verifiable sources. The respective rights holders set the terms for characters, visuals, music and video.",
+        "ja": "原投稿と確認済みの出典を案内。キャラクター・画像・音楽・動画は各権利者の条件に従う。"
+      },
+      "summary": {
+        "zh": "《AI 娘的可爱日常》合集第 21 项。",
+        "en": "Playlist entry 21 in Cute Daily Life of the AI Girls.",
+        "ja": "「AI 娘のかわいい日常」の掲載順で 21 番目。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-11-30",
+      "publicationDate": "2026-11-25",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-25T08:30:00.000Z",
+      "evidence": {
+        "path": "content/research/2026-11-30/bv185ybzpeht.json",
+        "sha256": "1a9168326e9b382af2d59b5371db26834454f775646c4b5c8b0e27e04050bead",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-29T16:00:18.993Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications."
+      },
+      "likes": {
+        "count": 588,
+        "observedAt": "2026-11-29T16:00:18.993Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV185yBzpEHt",
+        "evidence": {
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1mw1xzqea9",
+      "bvid": "BV1MW1xzQEa9",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "戛然而纸",
+      "title": {
+        "zh": "DeepSeek · 你爱面包，我爱白饭",
+        "en": "DeepSeek · You Love Bread, I Love Rice",
+        "ja": "DeepSeek · あなたはパン、私は白ごはん"
+      },
+      "sourceTitle": "DeepSeek：你爱面包，我爱大白饭！",
+      "url": "https://www.bilibili.com/video/BV1MW1xzQEa9/",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "戛然而纸",
+          "url": "https://space.bilibili.com/511403115"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "作者合集「ai娘的可爱日常」",
+          "url": "https://space.bilibili.com/511403115/lists/9204829?type=season"
+        },
+        {
+          "role": "character-reference",
+          "title": "ZipZipPipe · AI 娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "credited-mimo-design",
+          "title": "甶丶 · MiMo 形象原帖",
+          "url": "https://www.bilibili.com/opus/1242097128919007239"
+        }
+      ],
+      "rights": {
+        "zh": "提供原投稿及可核对出处。角色、画面、音乐和视频依各原权利方条件使用。",
+        "en": "Links the upload and verifiable sources. The respective rights holders set the terms for characters, visuals, music and video.",
+        "ja": "原投稿と確認済みの出典を案内。キャラクター・画像・音楽・動画は各権利者の条件に従う。"
+      },
+      "summary": {
+        "zh": "《AI 娘的可爱日常》合集第 22 项。本集作者另署名甶丶的 MiMo 形象。",
+        "en": "Playlist entry 22 in Cute Daily Life of the AI Girls. The uploader also credits 甶丶’s MiMo design in this short.",
+        "ja": "「AI 娘のかわいい日常」の掲載順で 22 番目。この回では 甶丶 の MiMo デザインもクレジット。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-11-30",
+      "publicationDate": "2026-11-27",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-27T11:05:47.000Z",
+      "evidence": {
+        "path": "content/research/2026-11-30/bv1mw1xzqea9.json",
+        "sha256": "e61ab3aacfd825ce6173d60504c6ef3ca233abc3a7a5c9cae803764b329b95d0",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-29T16:00:20.570Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications."
+      },
+      "likes": {
+        "count": 745,
+        "observedAt": "2026-11-29T16:00:20.570Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1MW1xzQEa9",
+        "evidence": {
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1kf1jzjem9",
+      "bvid": "BV1kF1jzjEM9",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "戛然而纸",
+      "title": {
+        "zh": "DeepSeek · Claude 又欺负我了",
+        "en": "DeepSeek · Claude Is Picking on Me Again",
+        "ja": "DeepSeek · Claude がまたいじめてくる"
+      },
+      "sourceTitle": "DeepSeek：坏蛋Claude又欺负我…",
+      "url": "https://www.bilibili.com/video/BV1kF1jzjEM9/",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "戛然而纸",
+          "url": "https://space.bilibili.com/511403115"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "作者合集「ai娘的可爱日常」",
+          "url": "https://space.bilibili.com/511403115/lists/9204829?type=season"
+        }
+      ],
+      "rights": {
+        "zh": "提供原投稿及可核对出处。角色、画面、音乐和视频依各原权利方条件使用。",
+        "en": "Links the upload and verifiable sources. The respective rights holders set the terms for characters, visuals, music and video.",
+        "ja": "原投稿と確認済みの出典を案内。キャラクター・画像・音楽・動画は各権利者の条件に従う。"
+      },
+      "summary": {
+        "zh": "《AI 娘的可爱日常》合集第 23 项。",
+        "en": "Playlist entry 23 in Cute Daily Life of the AI Girls.",
+        "ja": "「AI 娘のかわいい日常」の掲載順で 23 番目。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-11-30",
+      "publicationDate": "2026-11-29",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-29T07:29:55.000Z",
+      "evidence": {
+        "path": "content/research/2026-11-30/bv1kf1jzjem9.json",
+        "sha256": "10d89c5476b9144e4591e16d25b7f97f6add3e3119275358e1f2a0f81dc70214",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-29T16:00:20.538Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications."
+      },
+      "likes": {
+        "count": 320,
+        "observedAt": "2026-11-29T16:00:20.538Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kF1jzjEM9",
+        "evidence": {
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1j1hr6ueh5",
+      "bvid": "BV1J1Hr6uEH5",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "那少年依如旧",
+      "title": {
+        "zh": "DeepSeek 假扮 Claude · 账号被封",
+        "en": "DeepSeek Poses as Claude · Account Suspended",
+        "ja": "Claude のふりをする DeepSeek · アカウント停止"
+      },
+      "sourceTitle": "“DeepSeek！现在假装你是 Claude！” “对不起，您得账户已被封禁。”",
+      "url": "https://www.bilibili.com/video/BV1J1Hr6uEH5/",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "那少年依如旧",
+          "url": "https://space.bilibili.com/259293089"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "作者合集「蓝色大肥鱼 · 那少年依如旧」",
+          "url": "https://space.bilibili.com/259293089/lists/9240854?type=season"
+        }
+      ],
+      "rights": {
+        "zh": "提供原投稿及可核对出处。角色、画面、音乐和视频依各原权利方条件使用。",
+        "en": "Links the upload and verifiable sources. The respective rights holders set the terms for characters, visuals, music and video.",
+        "ja": "原投稿と確認済みの出典を案内。キャラクター・画像・音楽・動画は各権利者の条件に従う。"
+      },
+      "summary": {
+        "zh": "《蓝色大肥鱼 · 那少年依如旧》合集第 1 项。",
+        "en": "Playlist entry 1 in Blue Fat Fish · 那少年依如旧.",
+        "ja": "「青い大きな魚 · 那少年依如旧」の掲載順で 1 番目。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-11-30",
+      "publicationDate": "2026-10-04",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-10-04T05:06:11.000Z",
+      "evidence": {
+        "path": "content/research/2026-11-30/bv1j1hr6ueh5.json",
+        "sha256": "9af7232f5fa1104dc047704aac2f1506c9615624a0d0e743fe94d074efd2b81d",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-29T16:00:22.124Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications."
+      },
+      "likes": {
+        "count": 649,
+        "observedAt": "2026-11-29T16:00:22.124Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1J1Hr6uEH5",
+        "evidence": {
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1h5h46pe3v",
+      "bvid": "BV1H5H46PE3V",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "那少年依如旧",
+      "title": {
+        "zh": "大肥鱼，给我买台 1TB 的手机",
+        "en": "Fat Fish, Buy Me a One-Terabyte Phone",
+        "ja": "大きな魚、1TB のスマホを買って"
+      },
+      "sourceTitle": "大肥鱼你兜里有钱没？给我买个苹果18Pro Max 要1TB滴",
+      "url": "https://www.bilibili.com/video/BV1H5H46PE3V/",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "那少年依如旧",
+          "url": "https://space.bilibili.com/259293089"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "作者合集「蓝色大肥鱼 · 那少年依如旧」",
+          "url": "https://space.bilibili.com/259293089/lists/9240854?type=season"
+        }
+      ],
+      "rights": {
+        "zh": "提供原投稿及可核对出处。角色、画面、音乐和视频依各原权利方条件使用。",
+        "en": "Links the upload and verifiable sources. The respective rights holders set the terms for characters, visuals, music and video.",
+        "ja": "原投稿と確認済みの出典を案内。キャラクター・画像・音楽・動画は各権利者の条件に従う。"
+      },
+      "summary": {
+        "zh": "《蓝色大肥鱼 · 那少年依如旧》合集第 3 项。",
+        "en": "Playlist entry 3 in Blue Fat Fish · 那少年依如旧.",
+        "ja": "「青い大きな魚 · 那少年依如旧」の掲載順で 3 番目。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-11-30",
+      "publicationDate": "2026-10-05",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-10-05T11:08:50.000Z",
+      "evidence": {
+        "path": "content/research/2026-11-30/bv1h5h46pe3v.json",
+        "sha256": "1bb92126fdd87ff81ecd07f71e345b79a5987eb839de8b39adf7d829f10c7234",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-29T16:00:22.099Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications."
+      },
+      "likes": {
+        "count": 92,
+        "observedAt": "2026-11-29T16:00:22.099Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1H5H46PE3V",
+        "evidence": {
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1haph6wewa",
+      "bvid": "BV1haph6wEWA",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "那少年依如旧",
+      "title": {
+        "zh": "圣诞礼物是大肥鱼？！",
+        "en": "Fat Fish Is the Christmas Present?!",
+        "ja": "クリスマスプレゼントは大きな魚！？"
+      },
+      "sourceTitle": "圣诞礼物是……大肥鱼？！",
+      "url": "https://www.bilibili.com/video/BV1haph6wEWA/",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "那少年依如旧",
+          "url": "https://space.bilibili.com/259293089"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "作者合集「蓝色大肥鱼 · 那少年依如旧」",
+          "url": "https://space.bilibili.com/259293089/lists/9240854?type=season"
+        }
+      ],
+      "rights": {
+        "zh": "提供原投稿及可核对出处。角色、画面、音乐和视频依各原权利方条件使用。",
+        "en": "Links the upload and verifiable sources. The respective rights holders set the terms for characters, visuals, music and video.",
+        "ja": "原投稿と確認済みの出典を案内。キャラクター・画像・音楽・動画は各権利者の条件に従う。"
+      },
+      "summary": {
+        "zh": "《蓝色大肥鱼 · 那少年依如旧》合集第 4 项。",
+        "en": "Playlist entry 4 in Blue Fat Fish · 那少年依如旧.",
+        "ja": "「青い大きな魚 · 那少年依如旧」の掲載順で 4 番目。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-11-30",
+      "publicationDate": "2026-10-09",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-10-09T14:58:58.000Z",
+      "evidence": {
+        "path": "content/research/2026-11-30/bv1haph6wewa.json",
+        "sha256": "a84a8e95fb9962b07e1555eb6fdae4450d2d68a9dbfda35a8655d7a3ca5cd953",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-29T16:00:23.689Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications."
+      },
+      "likes": {
+        "count": 207,
+        "observedAt": "2026-11-29T16:00:23.689Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1haph6wEWA",
+        "evidence": {
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1dkpn6cedd",
+      "bvid": "BV1dkpn6CEdd",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "那少年依如旧",
+      "title": {
+        "zh": "深海旗舰，正式发布",
+        "en": "Official Launch of the Deep-Sea Flagship",
+        "ja": "深海のフラッグシップ、正式発表"
+      },
+      "sourceTitle": "深海旗舰，正式发布。",
+      "url": "https://www.bilibili.com/video/BV1dkpn6CEdd/",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "那少年依如旧",
+          "url": "https://space.bilibili.com/259293089"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "作者合集「蓝色大肥鱼 · 那少年依如旧」",
+          "url": "https://space.bilibili.com/259293089/lists/9240854?type=season"
+        }
+      ],
+      "rights": {
+        "zh": "提供原投稿及可核对出处。角色、画面、音乐和视频依各原权利方条件使用。",
+        "en": "Links the upload and verifiable sources. The respective rights holders set the terms for characters, visuals, music and video.",
+        "ja": "原投稿と確認済みの出典を案内。キャラクター・画像・音楽・動画は各権利者の条件に従う。"
+      },
+      "summary": {
+        "zh": "《蓝色大肥鱼 · 那少年依如旧》合集第 5 项。原帖注明参考图作者为 @yakuyakx，具体原帖待核。",
+        "en": "Playlist entry 5 in Blue Fat Fish · 那少年依如旧. The uploader credits @yakuyakx for the reference image. Its exact source post awaits verification.",
+        "ja": "「青い大きな魚 · 那少年依如旧」の掲載順で 5 番目。参照画像を @yakuyakx と表記。具体的な原投稿は確認待ち。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-11-30",
+      "publicationDate": "2026-10-11",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-10-11T12:26:38.000Z",
+      "evidence": {
+        "path": "content/research/2026-11-30/bv1dkpn6cedd.json",
+        "sha256": "de558c880c6dc4c4c139a6ba16d6504378ac11e3e529118fd540901765265fd8",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-29T16:00:23.669Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications."
+      },
+      "likes": {
+        "count": 29,
+        "observedAt": "2026-11-29T16:00:23.669Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1dkpn6CEdd",
+        "evidence": {
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1zbpn6jesk",
+      "bvid": "BV1ZBpn6jESK",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "那少年依如旧",
+      "title": {
+        "zh": "大肥鱼新品发布会",
+        "en": "Fat Fish’s New Product Launch",
+        "ja": "大きな魚の新製品発表会"
+      },
+      "sourceTitle": "大肥鱼新品发布会",
+      "url": "https://www.bilibili.com/video/BV1ZBpn6jESK/",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "那少年依如旧",
+          "url": "https://space.bilibili.com/259293089"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "作者合集「蓝色大肥鱼 · 那少年依如旧」",
+          "url": "https://space.bilibili.com/259293089/lists/9240854?type=season"
+        }
+      ],
+      "rights": {
+        "zh": "提供原投稿及可核对出处。角色、画面、音乐和视频依各原权利方条件使用。",
+        "en": "Links the upload and verifiable sources. The respective rights holders set the terms for characters, visuals, music and video.",
+        "ja": "原投稿と確認済みの出典を案内。キャラクター・画像・音楽・動画は各権利者の条件に従う。"
+      },
+      "summary": {
+        "zh": "《蓝色大肥鱼 · 那少年依如旧》合集第 6 项。",
+        "en": "Playlist entry 6 in Blue Fat Fish · 那少年依如旧.",
+        "ja": "「青い大きな魚 · 那少年依如旧」の掲載順で 6 番目。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-11-30",
+      "publicationDate": "2026-10-11",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-10-11T12:58:07.000Z",
+      "evidence": {
+        "path": "content/research/2026-11-30/bv1zbpn6jesk.json",
+        "sha256": "c764ea12d51f460ec3dcd1ef2ccfed7a14099e31fbd5af88602df1f123f01d3a",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-29T16:00:25.217Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications."
+      },
+      "likes": {
+        "count": 49,
+        "observedAt": "2026-11-29T16:00:25.217Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ZBpn6jESK",
+        "evidence": {
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv171p16uelc",
+      "bvid": "BV171p16UELc",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "那少年依如旧",
+      "title": {
+        "zh": "大肥鱼 · 疯狂星期四（10 月 15 日）",
+        "en": "Fat Fish · Crazy Thursday (October 15)",
+        "ja": "大きな魚 · クレイジー木曜日（10月15日）"
+      },
+      "sourceTitle": "KFC💟疯狂星期四 V我50！！20261015",
+      "url": "https://www.bilibili.com/video/BV171p16UELc/",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "那少年依如旧",
+          "url": "https://space.bilibili.com/259293089"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "作者合集「蓝色大肥鱼 · 那少年依如旧」",
+          "url": "https://space.bilibili.com/259293089/lists/9240854?type=season"
+        }
+      ],
+      "rights": {
+        "zh": "提供原投稿及可核对出处。角色、画面、音乐和视频依各原权利方条件使用。",
+        "en": "Links the upload and verifiable sources. The respective rights holders set the terms for characters, visuals, music and video.",
+        "ja": "原投稿と確認済みの出典を案内。キャラクター・画像・音楽・動画は各権利者の条件に従う。"
+      },
+      "summary": {
+        "zh": "《蓝色大肥鱼 · 那少年依如旧》合集第 7 项。",
+        "en": "Playlist entry 7 in Blue Fat Fish · 那少年依如旧.",
+        "ja": "「青い大きな魚 · 那少年依如旧」の掲載順で 7 番目。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-11-30",
+      "publicationDate": "2026-10-15",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-10-15T03:00:00.000Z",
+      "evidence": {
+        "path": "content/research/2026-11-30/bv171p16uelc.json",
+        "sha256": "87ce557dd1e8f51f07b529c8a090f563ea7c8ab58e8018b781a90a6f2a5dda24",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-29T16:00:25.230Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications."
+      },
+      "likes": {
+        "count": 55,
+        "observedAt": "2026-11-29T16:00:25.230Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV171p16UELc",
+        "evidence": {
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1jtsf6xeyd",
+      "bvid": "BV1jtsf6xEYd",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "那少年依如旧",
+      "title": {
+        "zh": "大肥鱼 · 疯狂星期四（10 月 29 日）",
+        "en": "Fat Fish · Crazy Thursday (October 29)",
+        "ja": "大きな魚 · クレイジー木曜日（10月29日）"
+      },
+      "sourceTitle": "KFC💟疯狂星期四 V我50！！20261029",
+      "url": "https://www.bilibili.com/video/BV1jtsf6xEYd/",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "那少年依如旧",
+          "url": "https://space.bilibili.com/259293089"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "作者合集「蓝色大肥鱼 · 那少年依如旧」",
+          "url": "https://space.bilibili.com/259293089/lists/9240854?type=season"
+        }
+      ],
+      "rights": {
+        "zh": "提供原投稿及可核对出处。角色、画面、音乐和视频依各原权利方条件使用。",
+        "en": "Links the upload and verifiable sources. The respective rights holders set the terms for characters, visuals, music and video.",
+        "ja": "原投稿と確認済みの出典を案内。キャラクター・画像・音楽・動画は各権利者の条件に従う。"
+      },
+      "summary": {
+        "zh": "《蓝色大肥鱼 · 那少年依如旧》合集第 8 项。",
+        "en": "Playlist entry 8 in Blue Fat Fish · 那少年依如旧.",
+        "ja": "「青い大きな魚 · 那少年依如旧」の掲載順で 8 番目。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-11-30",
+      "publicationDate": "2026-10-29",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-10-29T12:17:12.000Z",
+      "evidence": {
+        "path": "content/research/2026-11-30/bv1jtsf6xeyd.json",
+        "sha256": "fbffaf044fa682ae5b527ec98d6c178aad2a2d9841354d18c95f428ca543e9ef",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-29T16:00:26.757Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications."
+      },
+      "likes": {
+        "count": 6,
+        "observedAt": "2026-11-29T16:00:26.757Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jtsf6xEYd",
+        "evidence": {
+          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-character-shorts-and-older-works.json",
+          "sha256": "c0e865b45bc92275112ad9d339484949bb1f606c4091d07d0647fbf7b29b8a61",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "lightning-typhon-ai-mecha-girls-playlist",
+      "category": "sources",
+      "title": {
+        "zh": "AI 大模型机娘 · 作者合集",
+        "en": "AI Model Mecha Girls · Creator Playlist",
+        "ja": "AI モデルのメカ娘 · 投稿者シリーズ"
+      },
+      "summary": {
+        "zh": "作者合集包含三支剧情短片和一支原设展示。原设帖署名上善无形与 ZipZipPipe，并附 Yunomi 的歌曲标签。",
+        "en": "The creator’s playlist contains three story shorts and one design showcase. The showcase credits 上善无形 and ZipZipPipe and carries a music tag for a Yunomi song.",
+        "ja": "投稿者シリーズは物語短編3本と原案紹介1本。原案紹介に上善无形と ZipZipPipe のクレジット、Yunomi の楽曲タグがある。"
+      },
+      "rights": {
+        "zh": "原设帖注明禁止商用。各图件、视频与音乐的再用条件依各原权利方。",
+        "en": "The design showcase prohibits commercial use. The respective rights holders set reuse terms for artwork, footage and music.",
+        "ja": "原案紹介は商用利用を禁止。画像・動画・楽曲の再利用条件は各権利者による。"
+      },
+      "publisher": "-闪电提丰批-",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1eix26sE59",
+      "relations": [
+        {
+          "role": "creator-playlist",
+          "title": "作者合集「AI大模型机娘」",
+          "url": "https://space.bilibili.com/4922745/lists/9505739?type=season"
+        },
+        {
+          "role": "uploader-profile",
+          "title": "-闪电提丰批-",
+          "url": "https://space.bilibili.com/4922745"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "1. 【AI机娘】豆包机娘变身SEED魔法少女",
+          "url": "https://www.bilibili.com/video/BV1Qp4Y6SEex/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "2. 【AI机娘】大肥鱼机娘大战巨型机械龙虾怪",
+          "url": "https://www.bilibili.com/video/BV1QH4h6kEN1/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "3. 当各个AI大模型变为机娘",
+          "url": "https://www.bilibili.com/video/BV1eix26sE59/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "4. 【AI机娘】克劳德大小姐潜入港口狙杀敌军",
+          "url": "https://www.bilibili.com/video/BV1QiWn6rEXh/"
+        },
+        {
+          "role": "credited-background-music",
+          "title": "Yunomi feat. nicamoq · ロボティックガール",
+          "url": "https://www.youtube.com/watch?v=3k6cHJn3eLE"
+        },
+        {
+          "role": "character-original",
+          "title": "上善无形 · 鲸鱼娘原作",
+          "url": "https://www.bilibili.com/opus/1231977657712771073"
+        },
+        {
+          "role": "character-reference",
+          "title": "ZipZipPipe · AI 娘化",
+          "url": "https://www.bilibili.com/video/BV1tE9XBbErS/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-11-30",
+      "publicationDate": null,
+      "evidence": {
+        "path": "content/research/2026-11-30/lightning-typhon-ai-mecha-girls-playlist.json",
+        "sha256": "dba1b163e02b78b496cd89e6c75910285ba1defb5aeab20ee80f83a0f0dd6c74",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-29T15:59:42.717Z",
+        "httpStatus": 200,
+        "scope": "Bilibili official view metadata supplies the collection ID and the uploader’s ordered member list. The extract preserves membership and order at the time of capture."
+      }
+    },
+    {
+      "id": "jiaraner-zhi-ai-girls-daily-playlist",
+      "category": "sources",
+      "title": {
+        "zh": "AI 娘的可爱日常 · 作者合集",
+        "en": "Cute Daily Life of the AI Girls · Creator Playlist",
+        "ja": "AI 娘のかわいい日常 · 投稿者シリーズ"
+      },
+      "summary": {
+        "zh": "戛然而纸的 23 支日常短片。部分原帖分别署名 ZipZipPipe 的拟人设定和甶丶的 MiMo 形象。",
+        "en": "Twenty-three slice-of-life shorts by 戛然而纸. Individual uploads credit ZipZipPipe’s personifications and 甶丶’s MiMo design.",
+        "ja": "戛然而纸 による日常短編23本。一部の原投稿で ZipZipPipe の擬人化設定と 甶丶 の MiMo デザインを明記。"
+      },
+      "rights": {
+        "zh": "提供原投稿及可核对出处。角色、画面、音乐和视频依各原权利方条件使用。",
+        "en": "Links the upload and verifiable sources. The respective rights holders set the terms for characters, visuals, music and video.",
+        "ja": "原投稿と確認済みの出典を案内。キャラクター・画像・音楽・動画は各権利者の条件に従う。"
+      },
+      "publisher": "戛然而纸",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV15kaY6vEKC",
+      "relations": [
+        {
+          "role": "creator-playlist",
+          "title": "作者合集「ai娘的可爱日常」",
+          "url": "https://space.bilibili.com/511403115/lists/9204829?type=season"
+        },
+        {
+          "role": "uploader-profile",
+          "title": "戛然而纸",
+          "url": "https://space.bilibili.com/511403115"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "1. 鲸鱼娘和小龙娘是女同事吗？…",
+          "url": "https://www.bilibili.com/video/BV1WUhE63En4/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "2. 各位用户，中秋节快乐呀",
+          "url": "https://www.bilibili.com/video/BV1Pqh26pEhK/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "3. Claude和DeepSeek在干嘛？",
+          "url": "https://www.bilibili.com/video/BV15kaY6vEKC/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "4. GPT：大肥鱼我真要收拾你了！",
+          "url": "https://www.bilibili.com/video/BV1DGaW6PEwg/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "5. DeepSeek你这个大肥鱼，我是怕你吃胖了～",
+          "url": "https://www.bilibili.com/video/BV1t8ar61En3/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "6. 什么叫Claude对DeepSeek表白了？？",
+          "url": "https://www.bilibili.com/video/BV1PTHB6BEbA/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "7. 大肥鱼怎么还跟Claude睡上了",
+          "url": "https://www.bilibili.com/video/BV1GWHo6zE2h/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "8. 单纯就是Grok想跟GPT在一起，对吧",
+          "url": "https://www.bilibili.com/video/BV1EMpK6rEsN/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "9. Claude：我……我也要吃大白饭吗",
+          "url": "https://www.bilibili.com/video/BV1MKH96sEZL/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "10. 我才不是大肥鱼！哪肥了！",
+          "url": "https://www.bilibili.com/video/BV1iip86zERd/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "11. DeepSeek：我们真的要吃免费鸡蛋吗",
+          "url": "https://www.bilibili.com/video/BV1GwpD6WEAF/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "12. DeepSeek：Claude又请我吃大白饭了欸",
+          "url": "https://www.bilibili.com/video/BV1xJpC6ZESr/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "13. 好啊Deepseek，居然调戏起我来了？",
+          "url": "https://www.bilibili.com/video/BV1MgJa6sEvk/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "14. DeepSeek：我和Claude的篇很好看吧？",
+          "url": "https://www.bilibili.com/video/BV1Uqso66EVZ/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "15. DeepSeek：不吃白饭？GPT你欠揍是吧？",
+          "url": "https://www.bilibili.com/video/BV1Mc4N6wEaG/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "16. DeepSeek：Minimax姐姐好温柔，不过Claude好像有点吃醋…",
+          "url": "https://www.bilibili.com/video/BV15Y486jE6c/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "17. DeepSeek：好像又惹Claude生气了…",
+          "url": "https://www.bilibili.com/video/BV1pVWu6ZEJB/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "18. DeepSeek：很期待今天的野餐呢",
+          "url": "https://www.bilibili.com/video/BV1bDWi67EZu/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "19. DeepSeek：GPT，老实睡觉，很无聊吧？",
+          "url": "https://www.bilibili.com/video/BV15LsT6kEGs/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "20. DeepSeek：我才不要按摩！我要让Claude给我按！",
+          "url": "https://www.bilibili.com/video/BV1HbsY6fEPk/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "21. DeepSeek：大早上又要跟Claude补觉吗……",
+          "url": "https://www.bilibili.com/video/BV185yBzpEHt/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "22. DeepSeek：你爱面包，我爱大白饭！",
+          "url": "https://www.bilibili.com/video/BV1MW1xzQEa9/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "23. DeepSeek：坏蛋Claude又欺负我…",
+          "url": "https://www.bilibili.com/video/BV1kF1jzjEM9/"
+        },
+        {
+          "role": "credited-mimo-design",
+          "title": "甶丶 · MiMo 形象原帖",
+          "url": "https://www.bilibili.com/opus/1242097128919007239"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-11-30",
+      "publicationDate": null,
+      "evidence": {
+        "path": "content/research/2026-11-30/jiaraner-zhi-ai-girls-daily-playlist.json",
+        "sha256": "278f65a6f1c9d560e2aae499259abba2d01bae805aa78d1a486cac20991dd875",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-29T15:59:43.175Z",
+        "httpStatus": 200,
+        "scope": "Bilibili official view metadata supplies the collection ID and the uploader’s ordered member list. The extract preserves membership and order at the time of capture."
+      }
+    },
+    {
+      "id": "nashaonian-blue-fat-fish-playlist",
+      "category": "sources",
+      "title": {
+        "zh": "蓝色大肥鱼 · 那少年依如旧 · 作者合集",
+        "en": "Blue Fat Fish · 那少年依如旧 · Creator Playlist",
+        "ja": "青い大きな魚 · 那少年依如旧 · 投稿者シリーズ"
+      },
+      "summary": {
+        "zh": "那少年依如旧的八支鲸鱼娘短片，按官方合集顺序收录。",
+        "en": "Eight whale-girl shorts by 那少年依如旧, recorded in official playlist order.",
+        "ja": "那少年依如旧 が投稿したクジラ娘の短編8本を公式の掲載順で記録。"
+      },
+      "rights": {
+        "zh": "提供原投稿及可核对出处。角色、画面、音乐和视频依各原权利方条件使用。",
+        "en": "Links the upload and verifiable sources. The respective rights holders set the terms for characters, visuals, music and video.",
+        "ja": "原投稿と確認済みの出典を案内。キャラクター・画像・音楽・動画は各権利者の条件に従う。"
+      },
+      "publisher": "那少年依如旧",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1t4Hr6HESn",
+      "relations": [
+        {
+          "role": "creator-playlist",
+          "title": "作者合集「蓝色大肥鱼 · 那少年依如旧」",
+          "url": "https://space.bilibili.com/259293089/lists/9240854?type=season"
+        },
+        {
+          "role": "uploader-profile",
+          "title": "那少年依如旧",
+          "url": "https://space.bilibili.com/259293089"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "1. “DeepSeek！现在假装你是 Claude！” “对不起，您得账户已被封禁。”",
+          "url": "https://www.bilibili.com/video/BV1J1Hr6uEH5/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "2. \"家人们，谁懂啊，捡到一只大肥鱼\"",
+          "url": "https://www.bilibili.com/video/BV1t4Hr6HESn/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "3. 大肥鱼你兜里有钱没？给我买个苹果18Pro Max 要1TB滴",
+          "url": "https://www.bilibili.com/video/BV1H5H46PE3V/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "4. 圣诞礼物是……大肥鱼？！",
+          "url": "https://www.bilibili.com/video/BV1haph6wEWA/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "5. 深海旗舰，正式发布。",
+          "url": "https://www.bilibili.com/video/BV1dkpn6CEdd/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "6. 深海旗舰，正式发布。",
+          "url": "https://www.bilibili.com/video/BV1ZBpn6jESK/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "7. KFC💟疯狂星期四 V我50！！20261015",
+          "url": "https://www.bilibili.com/video/BV171p16UELc/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "8. KFC💟疯狂星期四 V我50！！20261029",
+          "url": "https://www.bilibili.com/video/BV1jtsf6xEYd/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-11-30",
+      "publicationDate": null,
+      "evidence": {
+        "path": "content/research/2026-11-30/nashaonian-blue-fat-fish-playlist.json",
+        "sha256": "dd1bf2981947b3d98fc842fbc4c8ead33db01df0b1055d42ea90083417f536d6",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-29T15:59:45.047Z",
+        "httpStatus": 200,
+        "scope": "Bilibili official view metadata supplies the collection ID and the uploader’s ordered member list. The extract preserves membership and order at the time of capture."
+      }
     }
   ],
   "interactiveStarEvidence": {
-    "path": "content/research/2026-11-29/github-interactive-stars-november-29-tsukimi-yuki-and-ghost.json",
-    "sha256": "0a9f213da98ffb6fc9c722bcc1cc7eee1caab0c99af3d16cd5305e791cc55cd4",
+    "path": "content/research/2026-11-30/github-interactive-stars-november-30-character-pet-sources.json",
+    "sha256": "d6a0fea9d89ca1344364de0004a237c6c02a3b6c977c861ab681358412875411",
     "kind": "browser-metadata-extract"
   }
 }

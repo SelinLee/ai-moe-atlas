@@ -1,0 +1,81 @@
+{
+  "url": "https://github.com/muppio/clawd-pet/blob/d9ef5f63d681484e92016f320a63f67f3c5803d8/README.md",
+  "httpStatus": 200,
+  "accessedAt": "2026-11-29T15:55:20.848Z",
+  "scope": "The pinned Git tree and original documentation and image bytes were inspected. Publisher-specific art terms and upstream original work credits are linked where supported.",
+  "repository": {
+    "repo": "muppio/clawd-pet",
+    "commit": "d9ef5f63d681484e92016f320a63f67f3c5803d8",
+    "treeSha256": "5fc56b31c89d09f0f98596f91e62ae82bd34102abce48303ada3b60d78157077"
+  },
+  "metadata": {
+    "repository": "muppio/clawd-pet",
+    "createdAt": "2026-11-06T06:35:00Z",
+    "archived": false,
+    "stars": 1,
+    "url": "https://github.com/muppio/clawd-pet",
+    "sourceUrl": "https://api.github.com/repos/muppio/clawd-pet",
+    "observedAt": "2026-11-29T15:59:58.612Z",
+    "metadataSha256": "e5f416951a89d9b23d4b3a7c06ae4ce64fe39cc9b5ba884c48e632e691b982ed"
+  },
+  "documents": [
+    {
+      "file": "LICENSE",
+      "url": "https://raw.githubusercontent.com/muppio/clawd-pet/d9ef5f63d681484e92016f320a63f67f3c5803d8/LICENSE",
+      "blob": "7354b5bda31c420b61867c4d9723df2764f037a0",
+      "sha256": "d9ad160d8525d3d03da6169e0e854eb094e9634159b454718ff7d7841fec9c83",
+      "size": 1063,
+      "capturedAt": "2026-11-29T15:55:19.599Z",
+      "savedAs": "LICENSE"
+    },
+    {
+      "file": "README.md",
+      "url": "https://raw.githubusercontent.com/muppio/clawd-pet/d9ef5f63d681484e92016f320a63f67f3c5803d8/README.md",
+      "blob": "91c0190aa350ac850a2e6ce43ccb617f9d27ea45",
+      "sha256": "7457b530575cf970fdd595e1ba83a9c355b05e9942cd6fcfb9f39ee7e789bfcf",
+      "size": 10752,
+      "capturedAt": "2026-11-29T15:55:19.756Z",
+      "savedAs": "README.md"
+    },
+    {
+      "file": "windows/README.md",
+      "url": "https://raw.githubusercontent.com/muppio/clawd-pet/d9ef5f63d681484e92016f320a63f67f3c5803d8/windows/README.md",
+      "blob": "c62235a2991e80877e2ce2d217bc8109982c200c",
+      "sha256": "16950c568a1b576eaa8a61c06a02db3741d90d5552f3bcca7381460af4e52c7f",
+      "size": 4811,
+      "capturedAt": "2026-11-29T15:55:20.848Z",
+      "savedAs": "windows--README.md"
+    }
+  ],
+  "manifests": [],
+  "artwork": [
+    {
+      "file": "docs/codex-pet.webp",
+      "url": "https://raw.githubusercontent.com/muppio/clawd-pet/d9ef5f63d681484e92016f320a63f67f3c5803d8/docs/codex-pet.webp",
+      "blob": "5936060a5d4c6fb87d11ca31d24c9d53e1cdff8c",
+      "sha256": "13a5a3cb5f92da3e2e8e3e798e70d73d5c6a6b321059f74be2f35ccee796c531",
+      "size": 112508,
+      "capturedAt": "2026-11-29T15:55:20.402Z",
+      "savedAs": "docs--codex-pet.webp",
+      "image": {
+        "format": "webp",
+        "width": 1152,
+        "height": 780,
+        "hasAlpha": true
+      },
+      "role": "credited-project-demo"
+    }
+  ],
+  "relations": [
+    {
+      "role": "project-license",
+      "title": "LICENSE",
+      "url": "https://github.com/muppio/clawd-pet/blob/d9ef5f63d681484e92016f320a63f67f3c5803d8/LICENSE"
+    },
+    {
+      "role": "windows-edition",
+      "title": "Clawd Pet · Windows",
+      "url": "https://github.com/muppio/clawd-pet/blob/d9ef5f63d681484e92016f320a63f67f3c5803d8/windows/README.md"
+    }
+  ]
+}

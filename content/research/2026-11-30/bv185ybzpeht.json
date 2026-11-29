@@ -1,0 +1,43 @@
+{
+  "url": "https://www.bilibili.com/video/BV185yBzpEHt/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV185yBzpEHt",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:00:18.993Z",
+  "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications.",
+  "metadata": {
+    "bvid": "BV185yBzpEHt",
+    "title": "DeepSeek：大早上又要跟Claude补觉吗……",
+    "owner": {
+      "name": "戛然而纸",
+      "mid": 511403115
+    },
+    "pubdate": 1795595400,
+    "duration": 182
+  },
+  "descriptionSha256": "fcfd30b29b34b40f834ee03b33e2ba129ecb9d6a4787d1caa59f863909bba73d",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "戛然而纸",
+      "url": "https://space.bilibili.com/511403115"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「ai娘的可爱日常」",
+      "url": "https://space.bilibili.com/511403115/lists/9204829?type=season"
+    },
+    {
+      "role": "character-reference",
+      "title": "ZipZipPipe · AI 娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ],
+  "playlist": {
+    "id": 9204829,
+    "title": "ai娘的可爱日常",
+    "orderedPosition": 21,
+    "listedTitle": "DeepSeek：大早上又要跟Claude补觉吗……",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV15kaY6vEKC"
+  }
+}

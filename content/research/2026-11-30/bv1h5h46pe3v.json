@@ -1,0 +1,38 @@
+{
+  "url": "https://www.bilibili.com/video/BV1H5H46PE3V/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1H5H46PE3V",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:00:22.099Z",
+  "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications.",
+  "metadata": {
+    "bvid": "BV1H5H46PE3V",
+    "title": "大肥鱼你兜里有钱没？给我买个苹果18Pro Max 要1TB滴",
+    "owner": {
+      "name": "那少年依如旧",
+      "mid": 259293089
+    },
+    "pubdate": 1791198530,
+    "duration": 11
+  },
+  "descriptionSha256": "08605fc76cb55e6ab4ab7ecbb98f1927dbc4ceb0e318a4202a2ceb7f21156a46",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "那少年依如旧",
+      "url": "https://space.bilibili.com/259293089"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「蓝色大肥鱼 · 那少年依如旧」",
+      "url": "https://space.bilibili.com/259293089/lists/9240854?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9240854,
+    "title": "蓝色大肥鱼",
+    "orderedPosition": 3,
+    "listedTitle": "大肥鱼你兜里有钱没？给我买个苹果18Pro Max 要1TB滴",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1t4Hr6HESn"
+  }
+}

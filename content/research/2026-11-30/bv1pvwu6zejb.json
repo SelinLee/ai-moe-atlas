@@ -1,0 +1,43 @@
+{
+  "url": "https://www.bilibili.com/video/BV1pVWu6ZEJB/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1pVWu6ZEJB",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T16:00:17.422Z",
+  "scope": "Official Bilibili view metadata verifies the uploader, publication and likes. Credited relationships follow the uploader description, official playlist and linked original publications.",
+  "metadata": {
+    "bvid": "BV1pVWu6ZEJB",
+    "title": "DeepSeek：好像又惹Claude生气了…",
+    "owner": {
+      "name": "戛然而纸",
+      "mid": 511403115
+    },
+    "pubdate": 1794303289,
+    "duration": 194
+  },
+  "descriptionSha256": "afe9c50bb33137f5e86870cc39a1381a3688abe031935884d483f45d04e44017",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "戛然而纸",
+      "url": "https://space.bilibili.com/511403115"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「ai娘的可爱日常」",
+      "url": "https://space.bilibili.com/511403115/lists/9204829?type=season"
+    },
+    {
+      "role": "character-reference",
+      "title": "ZipZipPipe · AI 娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ],
+  "playlist": {
+    "id": 9204829,
+    "title": "ai娘的可爱日常",
+    "orderedPosition": 17,
+    "listedTitle": "DeepSeek：好像又惹Claude生气了…",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV15kaY6vEKC"
+  }
+}
