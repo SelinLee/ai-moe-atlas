@@ -1,0 +1,112 @@
+{
+  "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wm1uzwEqE",
+  "accessedAt": "2026-11-29T17:34:29.283Z",
+  "httpStatus": 200,
+  "scope": "Two Bilibili view responses matched the playlist ID, publisher and ordered episode list. Catalog coverage is indicated per item.",
+  "playlist": {
+    "bvid": "BV1wm1uzwEqE",
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wm1uzwEqE",
+    "httpStatus": 200,
+    "code": 0,
+    "observedAt": "2026-11-29T17:34:29.283Z",
+    "title": "【AI娘旅行团】Grok，你在魔都还有房？",
+    "aid": 117694015801993,
+    "publisher": "chatgpt小龙娘在运营",
+    "mid": 3546871719004732,
+    "likes": 48,
+    "pubdate": 1795914000,
+    "pages": [
+      {
+        "position": 1,
+        "title": "【AI娘旅行团】Grok，你在魔都还有房？",
+        "cid": 43997924035,
+        "duration": 120
+      }
+    ],
+    "season": "AI娘旅行团",
+    "seasonId": 9645515,
+    "seasonMid": 3546871719004732,
+    "intro": "我和大肥鱼从两边出发，带着朋友们一路旅行。坐飞机、赶火车，也把各站的小插曲拍成一集集动画。",
+    "declaredEpisodeCount": 5
+  },
+  "members": [
+    {
+      "bvid": "BV1chyfzAEYP",
+      "title": "【小龙娘的日常】旅行篇01 · 票都买好了",
+      "url": "https://www.bilibili.com/video/BV1chyfzAEYP/",
+      "position": 1,
+      "inAtlas": true
+    },
+    {
+      "bvid": "BV1Gdy6zAEcL",
+      "title": "【AI娘旅行团】先去看那座塔",
+      "url": "https://www.bilibili.com/video/BV1Gdy6zAEcL/",
+      "position": 2,
+      "inAtlas": true
+    },
+    {
+      "bvid": "BV1dfy2zsE9g",
+      "title": "【AI娘旅行团】塔尖进来了吗？",
+      "url": "https://www.bilibili.com/video/BV1dfy2zsE9g/",
+      "position": 3,
+      "inAtlas": true
+    },
+    {
+      "bvid": "BV1Av1xz5Efv",
+      "title": "【AI娘旅行团】明天也一起走？",
+      "url": "https://www.bilibili.com/video/BV1Av1xz5Efv/",
+      "position": 4,
+      "inAtlas": true
+    },
+    {
+      "bvid": "BV1wm1uzwEqE",
+      "title": "【AI娘旅行团】Grok，你在魔都还有房？",
+      "url": "https://www.bilibili.com/video/BV1wm1uzwEqE/",
+      "position": 5,
+      "inAtlas": true
+    }
+  ],
+  "confirmation": {
+    "bvid": "BV1Av1xz5Efv",
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Av1xz5Efv",
+    "observedAt": "2026-11-29T17:40:42.495Z",
+    "memberCount": 5
+  },
+  "relations": [
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「AI 娘旅行团」",
+      "url": "https://space.bilibili.com/3546871719004732/lists/9645515?type=season"
+    },
+    {
+      "role": "uploader-profile",
+      "title": "chatgpt小龙娘在运营",
+      "url": "https://space.bilibili.com/3546871719004732"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "1. 【小龙娘的日常】旅行篇01 · 票都买好了",
+      "url": "https://www.bilibili.com/video/BV1chyfzAEYP/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "2. 【AI娘旅行团】先去看那座塔",
+      "url": "https://www.bilibili.com/video/BV1Gdy6zAEcL/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "3. 【AI娘旅行团】塔尖进来了吗？",
+      "url": "https://www.bilibili.com/video/BV1dfy2zsE9g/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "4. 【AI娘旅行团】明天也一起走？",
+      "url": "https://www.bilibili.com/video/BV1Av1xz5Efv/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "5. 【AI娘旅行团】Grok，你在魔都还有房？",
+      "url": "https://www.bilibili.com/video/BV1wm1uzwEqE/"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Fs1Lz3EKj/",
+  "accessedAt": "2026-11-29T17:33:58.941Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Fs1Lz3EKj",
+  "httpStatus": 200,
+  "code": 0,
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication and cumulative likes. Citations identify exactly the source or release that was checked.",
+  "metadata": {
+    "bvid": "BV1Fs1Lz3EKj",
+    "title": "[Gemini/吉米奈]ときどきどきどき Tokidoki Dokidoki    41分镜 × 32套全独立立绘",
+    "owner": {
+      "name": "极其极其极其Cat",
+      "mid": 512412890
+    },
+    "pubdate": 1795947248,
+    "duration": 112
+  },
+  "descriptionSha256": "76343fe8ffabd2b12617d1db23ecdebed1dfc77bf538b7e0104ceb1970d3c250",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "极其极其极其Cat",
+      "url": "https://space.bilibili.com/512412890"
+    },
+    {
+      "role": "credited-original-release",
+      "title": "JVC Music · ゆーり / 原口沙輔",
+      "url": "https://www.bilibili.com/video/BV1P9vhBnESW/"
+    }
+  ],
+  "platformTags": {
+    "url": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1Fs1Lz3EKj",
+    "observedAt": "2026-11-29T17:41:12.211Z",
+    "names": [
+      "发现《ときどきどきどき》",
+      "MV",
+      "AI",
+      "日系",
+      "PV",
+      "手书",
+      "日语",
+      "二次元",
+      "日语MV",
+      "Gemini"
+    ]
+  },
+  "musicSource": {
+    "credit": "JVC Music · ゆーり / 原口沙輔",
+    "proof": {
+      "url": "https://www.bilibili.com/video/BV1P9vhBnESW/",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1P9vhBnESW",
+      "title": "【官方MV】ゆーり (Yuri) - ときどきどきどき（Tokidoki Dokidoki）",
+      "publisher": "JVC_Music",
+      "mid": 1390224204,
+      "observedAt": "2026-11-29T17:34:28.687Z",
+      "httpStatus": 200,
+      "sourceSha256": "f0cf9a7eac9c743515bf6277e187b609154037ec10d87396616dbc837d7680f1"
+    },
+    "scope": "original music video expressly cited by uploader and tagged by Bilibili"
+  }
+}

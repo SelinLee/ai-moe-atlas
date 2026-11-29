@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV1qc4P6GEKr/",
+  "accessedAt": "2026-11-29T17:35:09.164Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1qc4P6GEKr",
+  "httpStatus": 200,
+  "code": 0,
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication and cumulative likes. Citations identify exactly the source or release that was checked.",
+  "metadata": {
+    "bvid": "BV1qc4P6GEKr",
+    "title": "震惊！某知名AI大模型竟对无辜黄色吉祥物痛下毒脚！",
+    "owner": {
+      "name": "晨曦归来梦见兮",
+      "mid": 451214
+    },
+    "pubdate": 1793632802,
+    "duration": 20
+  },
+  "descriptionSha256": "1c2fb9ab5363ab9b9ddec5d8b06561e304898c609f1d1dfbe1d6a348e3a39391",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "晨曦归来梦见兮",
+      "url": "https://space.bilibili.com/451214"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「AI 娘化 · 晨曦归来梦见兮」",
+      "url": "https://space.bilibili.com/451214/lists/9679506?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9679506,
+    "position": 3,
+    "listedTitle": "震惊！某知名AI大模型竟对无辜黄色吉祥物痛下毒脚！",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Y11MzCEPv"
+  }
+}

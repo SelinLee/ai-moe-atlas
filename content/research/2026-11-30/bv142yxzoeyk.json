@@ -1,0 +1,62 @@
+{
+  "url": "https://www.bilibili.com/video/BV142yXzoEyk/",
+  "accessedAt": "2026-11-29T17:41:44.635Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV142yXzoEyk",
+  "httpStatus": 200,
+  "code": 0,
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication and cumulative likes. Citations identify exactly the source or release that was checked.",
+  "metadata": {
+    "bvid": "BV142yXzoEyk",
+    "title": "Mistral娘 × 娜维娅：法式伞一转，从枫丹甜品露台直切阳光游艇高定",
+    "owner": {
+      "name": "穿睡衣的小白白",
+      "mid": 10706217
+    },
+    "pubdate": 1795917600,
+    "duration": 28
+  },
+  "descriptionSha256": "f7e97285c003d753c550743316ce994ced3d82ae4ad2894bdee1f777ad184f9e",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "穿睡衣的小白白",
+      "url": "https://space.bilibili.com/10706217"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「AI 娘吃瓜与整活剧场」",
+      "url": "https://space.bilibili.com/10706217/lists/9523631?type=season"
+    },
+    {
+      "role": "credited-character-design",
+      "title": "ZipZipPipe · mistral",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    },
+    {
+      "role": "credited-original-release",
+      "title": "HOYO-MiX · Largo alla donzella",
+      "url": "https://music.apple.com/us/song/1790106355"
+    }
+  ],
+  "playlist": {
+    "id": 9523631,
+    "position": 13,
+    "listedTitle": "Mistral娘 × 娜维娅：法式伞一转，从枫丹甜品露台直切阳光游艇高定",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XRyQzaEKS"
+  },
+  "musicSource": {
+    "credit": "HOYO-MiX · Largo alla donzella",
+    "proof": {
+      "url": "https://music.apple.com/us/song/1790106355",
+      "finalUrl": "https://music.apple.com/us/song/largo-alla-donzella/1790106355",
+      "httpStatus": 200,
+      "title": "‎Largo alla donzella - Song with Lyrics by HOYO-MiX - Apple Music",
+      "observedAt": "2026-11-29T17:43:02.748Z",
+      "containsIdentity": true,
+      "htmlSha256": "8b00b0a1391945c5fee2ad1381194eddb1dc861e31b6511e7082daafc7f32f49",
+      "renderedTextSha256": "9ff2cfa23caeab845bdeb7f6b28b1d35315f4b1523e9a73aa9ee861c04bf0278",
+      "relevantLinks": []
+    },
+    "scope": "uploader’s soundtrack credit matched to label release"
+  }
+}

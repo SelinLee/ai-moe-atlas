@@ -1,0 +1,42 @@
+{
+  "url": "https://www.bilibili.com/video/BV1cp14zGEVq/",
+  "accessedAt": "2026-11-29T17:41:47.771Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1cp14zGEVq",
+  "httpStatus": 200,
+  "code": 0,
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication and cumulative likes. Citations identify exactly the source or release that was checked.",
+  "metadata": {
+    "bvid": "BV1cp14zGEVq",
+    "title": "Gemini娘变装目白麦昆！草地围场一跃登台，贵族决胜服直切偶像打歌装",
+    "owner": {
+      "name": "穿睡衣的小白白",
+      "mid": 10706217
+    },
+    "pubdate": 1795949400,
+    "duration": 32
+  },
+  "descriptionSha256": "8bede596a40aa963fa7e94bcf3000ae3d36b9628891615cfc84a2d7e45915950",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "穿睡衣的小白白",
+      "url": "https://space.bilibili.com/10706217"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「AI 娘吃瓜与整活剧场」",
+      "url": "https://space.bilibili.com/10706217/lists/9523631?type=season"
+    },
+    {
+      "role": "credited-character-design",
+      "title": "ZipZipPipe · gemini",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ],
+  "playlist": {
+    "id": 9523631,
+    "position": 17,
+    "listedTitle": "Gemini娘变装目白麦昆！草地围场一跃登台，贵族决胜服直切偶像打歌装",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XRyQzaEKS"
+  }
+}

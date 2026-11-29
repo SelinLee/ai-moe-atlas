@@ -1,0 +1,52 @@
+{
+  "url": "https://www.bilibili.com/video/BV19o1NzBEkw/",
+  "accessedAt": "2026-11-29T17:41:41.506Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV19o1NzBEkw",
+  "httpStatus": 200,
+  "code": 0,
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication and cumulative likes. Citations identify exactly the source or release that was checked.",
+  "metadata": {
+    "bvid": "BV19o1NzBEkw",
+    "title": "【AI娘名著大乱炖 Ep4】红楼梦：黛玉进贾府，免费额度每天只能说三句！",
+    "owner": {
+      "name": "北极甜虾-剑心犹在-",
+      "mid": 27336544
+    },
+    "pubdate": 1795844186,
+    "duration": 204
+  },
+  "descriptionSha256": "888c9fcc382bd8ccb2586083ca8a6f70f9ad1ebcbe92e96ac1ea23631d30baa3",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "北极甜虾-剑心犹在-",
+      "url": "https://space.bilibili.com/27336544"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「AI 娘名著大乱炖」",
+      "url": "https://space.bilibili.com/27336544/lists/9638830?type=season"
+    },
+    {
+      "role": "credited-character-design",
+      "title": "ZipZipPipe · AI 娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    },
+    {
+      "role": "credited-original-design",
+      "title": "上善无形 · 溟月",
+      "url": "https://www.bilibili.com/opus/1231977657712771073"
+    },
+    {
+      "role": "credited-chibi-reference",
+      "title": "这个刀子真甜 · Q 版大肥鱼",
+      "url": "https://www.bilibili.com/video/BV11wMh6DE41/"
+    }
+  ],
+  "playlist": {
+    "id": 9638830,
+    "position": 4,
+    "listedTitle": "【AI娘名著大乱炖 Ep4】红楼梦：黛玉进贾府，免费额度每天只能说三句！",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wr1NzSENy"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Rd1NzuENV/",
+  "accessedAt": "2026-11-29T17:41:41.521Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Rd1NzuENV",
+  "httpStatus": 200,
+  "code": 0,
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication and cumulative likes. Citations identify exactly the source or release that was checked.",
+  "metadata": {
+    "bvid": "BV1Rd1NzuENV",
+    "title": "【AI娘名著大乱炖 Ep5】特别篇·AI娘春晚：豆包独家冠名，零点倒数永远到不了！",
+    "owner": {
+      "name": "北极甜虾-剑心犹在-",
+      "mid": 27336544
+    },
+    "pubdate": 1795844634,
+    "duration": 196
+  },
+  "descriptionSha256": "c3d9cd2f490834725cb2ba5d1919f5b98ea0b60fb91c78290a81e593ad9b21d6",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "北极甜虾-剑心犹在-",
+      "url": "https://space.bilibili.com/27336544"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「AI 娘名著大乱炖」",
+      "url": "https://space.bilibili.com/27336544/lists/9638830?type=season"
+    },
+    {
+      "role": "credited-character-design",
+      "title": "ZipZipPipe · AI 娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    },
+    {
+      "role": "credited-original-design",
+      "title": "上善无形 · 溟月",
+      "url": "https://www.bilibili.com/opus/1231977657712771073"
+    },
+    {
+      "role": "credited-chibi-reference",
+      "title": "这个刀子真甜 · Q 版大肥鱼",
+      "url": "https://www.bilibili.com/video/BV11wMh6DE41/"
+    }
+  ],
+  "playlist": {
+    "id": 9638830,
+    "position": 5,
+    "listedTitle": "【AI娘名著大乱炖 Ep5】特别篇·AI娘春晚：豆包独家冠名，零点倒数永远到不了！",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wr1NzSENy"
+  }
+}

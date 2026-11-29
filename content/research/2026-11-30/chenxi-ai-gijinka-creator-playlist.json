@@ -1,0 +1,124 @@
+{
+  "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Y11MzCEPv",
+  "accessedAt": "2026-11-29T17:34:29.745Z",
+  "httpStatus": 200,
+  "scope": "Two Bilibili view responses matched the playlist ID, publisher and ordered episode list. Catalog coverage is indicated per item.",
+  "playlist": {
+    "bvid": "BV1Y11MzCEPv",
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Y11MzCEPv",
+    "httpStatus": 200,
+    "code": 0,
+    "observedAt": "2026-11-29T17:34:29.745Z",
+    "title": "Qwen娘同人变官方形象？降临！Qwen娘参上！赛博修仙的算力少女",
+    "aid": 117694955324161,
+    "publisher": "晨曦归来梦见兮",
+    "mid": 451214,
+    "likes": 35,
+    "pubdate": 1795882513,
+    "pages": [
+      {
+        "position": 1,
+        "title": "TG-2026-11-29-000343815",
+        "cid": 44003889108,
+        "duration": 39
+      }
+    ],
+    "season": "AI娘化",
+    "seasonId": 9679506,
+    "seasonMid": 451214,
+    "intro": "",
+    "declaredEpisodeCount": 6
+  },
+  "members": [
+    {
+      "bvid": "BV1Y11MzCEPv",
+      "title": "Qwen娘同人变官方形象？降临！Qwen娘参上！赛博修仙的算力少女",
+      "url": "https://www.bilibili.com/video/BV1Y11MzCEPv/",
+      "position": 1,
+      "inAtlas": true
+    },
+    {
+      "bvid": "BV19413zpEaS",
+      "title": "蓝色大肥鱼，登场！你的专属“蓝鲸女仆”已上线！",
+      "url": "https://www.bilibili.com/video/BV19413zpEaS/",
+      "position": 2,
+      "inAtlas": true
+    },
+    {
+      "bvid": "BV1qc4P6GEKr",
+      "title": "震惊！某知名AI大模型竟对无辜黄色吉祥物痛下毒脚！",
+      "url": "https://www.bilibili.com/video/BV1qc4P6GEKr/",
+      "position": 3,
+      "inAtlas": true
+    },
+    {
+      "bvid": "BV1fEnn6VEAh",
+      "title": "没吃饱喵～再来一碗！某知名蓝色大肥鱼在线猛吃token，就吃白饭咋么了？",
+      "url": "https://www.bilibili.com/video/BV1fEnn6VEAh/",
+      "position": 4,
+      "inAtlas": true
+    },
+    {
+      "bvid": "BV1FUWA66ErQ",
+      "title": "✨“您的专属蓝色大肥鱼已上线，请问需要做些什么？”",
+      "url": "https://www.bilibili.com/video/BV1FUWA66ErQ/",
+      "position": 5,
+      "inAtlas": true
+    },
+    {
+      "bvid": "BV19iY56SEEA",
+      "title": "这下真的是蓝色大肥鱼了，主人主人，白饭我还没吃饱喵～",
+      "url": "https://www.bilibili.com/video/BV19iY56SEEA/",
+      "position": 6,
+      "inAtlas": true
+    }
+  ],
+  "confirmation": {
+    "bvid": "BV19413zpEaS",
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV19413zpEaS",
+    "observedAt": "2026-11-29T17:40:42.873Z",
+    "memberCount": 6
+  },
+  "relations": [
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「AI 娘化 · 晨曦归来梦见兮」",
+      "url": "https://space.bilibili.com/451214/lists/9679506?type=season"
+    },
+    {
+      "role": "uploader-profile",
+      "title": "晨曦归来梦见兮",
+      "url": "https://space.bilibili.com/451214"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "1. Qwen娘同人变官方形象？降临！Qwen娘参上！赛博修仙的算力少女",
+      "url": "https://www.bilibili.com/video/BV1Y11MzCEPv/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "2. 蓝色大肥鱼，登场！你的专属“蓝鲸女仆”已上线！",
+      "url": "https://www.bilibili.com/video/BV19413zpEaS/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "3. 震惊！某知名AI大模型竟对无辜黄色吉祥物痛下毒脚！",
+      "url": "https://www.bilibili.com/video/BV1qc4P6GEKr/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "4. 没吃饱喵～再来一碗！某知名蓝色大肥鱼在线猛吃token，就吃白饭咋么了？",
+      "url": "https://www.bilibili.com/video/BV1fEnn6VEAh/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "5. ✨“您的专属蓝色大肥鱼已上线，请问需要做些什么？”",
+      "url": "https://www.bilibili.com/video/BV1FUWA66ErQ/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "6. 这下真的是蓝色大肥鱼了，主人主人，白饭我还没吃饱喵～",
+      "url": "https://www.bilibili.com/video/BV19iY56SEEA/"
+    }
+  ]
+}

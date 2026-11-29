@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV1fEnn6VEAh/",
+  "accessedAt": "2026-11-29T17:35:09.154Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fEnn6VEAh",
+  "httpStatus": 200,
+  "code": 0,
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication and cumulative likes. Citations identify exactly the source or release that was checked.",
+  "metadata": {
+    "bvid": "BV1fEnn6VEAh",
+    "title": "没吃饱喵～再来一碗！某知名蓝色大肥鱼在线猛吃token，就吃白饭咋么了？",
+    "owner": {
+      "name": "晨曦归来梦见兮",
+      "mid": 451214
+    },
+    "pubdate": 1792400945,
+    "duration": 29
+  },
+  "descriptionSha256": "63aa89205ba5b9a097906ecea55309e1caeb9e67a57eb3c1e63061f2330bfff5",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "晨曦归来梦见兮",
+      "url": "https://space.bilibili.com/451214"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「AI 娘化 · 晨曦归来梦见兮」",
+      "url": "https://space.bilibili.com/451214/lists/9679506?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9679506,
+    "position": 4,
+    "listedTitle": "没吃饱喵～再来一碗！某知名蓝色大肥鱼在线猛吃token，就吃白饭咋么了？",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Y11MzCEPv"
+  }
+}

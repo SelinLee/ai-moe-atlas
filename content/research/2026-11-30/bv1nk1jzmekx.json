@@ -1,0 +1,31 @@
+{
+  "url": "https://www.bilibili.com/video/BV1nk1jzmEkX/",
+  "accessedAt": "2026-11-29T17:34:03.576Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1nk1jzmEkX",
+  "httpStatus": 200,
+  "code": 0,
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication and cumulative likes. Citations identify exactly the source or release that was checked.",
+  "metadata": {
+    "bvid": "BV1nk1jzmEkX",
+    "title": "【ASMR】“今天就到这里吧，我给你扇一会儿”｜Qwen千问娘折扇·竹帘与丝带·40分钟双耳·无人声",
+    "owner": {
+      "name": "桧木H1nOKl",
+      "mid": 88425632
+    },
+    "pubdate": 1795779000,
+    "duration": 2421
+  },
+  "descriptionSha256": "a89813c3068ba8a9c4ff11a60959c25ac7216e34054fde27daa1d2c89e6b4221",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "桧木H1nOKl",
+      "url": "https://space.bilibili.com/88425632"
+    },
+    {
+      "role": "credited-character-design",
+      "title": "ZipZipPipe · qwen",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ]
+}

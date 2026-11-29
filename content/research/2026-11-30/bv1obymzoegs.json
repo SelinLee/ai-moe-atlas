@@ -1,0 +1,67 @@
+{
+  "url": "https://www.bilibili.com/video/BV1oBymzoEgS/",
+  "accessedAt": "2026-11-29T17:41:46.209Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1oBymzoEgS",
+  "httpStatus": 200,
+  "code": 0,
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication and cumulative likes. Citations identify exactly the source or release that was checked.",
+  "metadata": {
+    "bvid": "BV1oBymzoEgS",
+    "title": "大肥鱼Cos芙宁娜！歌剧院偷吃蛋糕被聚光灯抓包×踏水高能变装，今晚主角归我啦",
+    "owner": {
+      "name": "穿睡衣的小白白",
+      "mid": 10706217
+    },
+    "pubdate": 1795657210,
+    "duration": 36
+  },
+  "descriptionSha256": "7b58ebb4a362820b404a4bc7533f1a1b2deeb57117f95f5aad50459cac9408c5",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "穿睡衣的小白白",
+      "url": "https://space.bilibili.com/10706217"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「AI 娘吃瓜与整活剧场」",
+      "url": "https://space.bilibili.com/10706217/lists/9523631?type=season"
+    },
+    {
+      "role": "credited-character-design",
+      "title": "ZipZipPipe · deepseek",
+      "url": "https://www.bilibili.com/video/BV1tE9XBbErS/"
+    },
+    {
+      "role": "credited-original-design",
+      "title": "上善无形 · 溟月",
+      "url": "https://www.bilibili.com/opus/1231977657712771073"
+    },
+    {
+      "role": "credited-original-release",
+      "title": "HOYO-MiX · Se mettre sur son trente-et-un !",
+      "url": "https://open.spotify.com/intl-fr/track/1193qECKuBt1IshFEibWJ2"
+    }
+  ],
+  "playlist": {
+    "id": 9523631,
+    "position": 14,
+    "listedTitle": "大肥鱼Cos芙宁娜！歌剧院偷吃蛋糕被聚光灯抓包×踏水高能变装，今晚主角归我啦",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XRyQzaEKS"
+  },
+  "musicSource": {
+    "credit": "HOYO-MiX · Se mettre sur son trente-et-un !",
+    "proof": {
+      "url": "https://open.spotify.com/intl-fr/track/1193qECKuBt1IshFEibWJ2",
+      "finalUrl": "https://open.spotify.com/track/1193qECKuBt1IshFEibWJ2",
+      "httpStatus": 200,
+      "title": "Se mettre sur son trente-et-un ! - song and lyrics by HOYO-MiX | Spotify",
+      "observedAt": "2026-11-29T17:43:03.602Z",
+      "containsIdentity": true,
+      "htmlSha256": "5fa727490a64dcc981f29174f555b1e7ce73967320e37a37b600f3b2142b757b",
+      "renderedTextSha256": "69db586072f9b447f01573ebf20184fee2f46acb19566d720763f86626d9b1ff",
+      "relevantLinks": []
+    },
+    "scope": "uploader’s soundtrack credit matched to label release"
+  }
+}

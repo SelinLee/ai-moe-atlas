@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV19iY56SEEA/",
+  "accessedAt": "2026-11-29T17:35:10.706Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV19iY56SEEA",
+  "httpStatus": 200,
+  "code": 0,
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication and cumulative likes. Citations identify exactly the source or release that was checked.",
+  "metadata": {
+    "bvid": "BV19iY56SEEA",
+    "title": "这下真的是蓝色大肥鱼了，主人主人，白饭我还没吃饱喵～",
+    "owner": {
+      "name": "晨曦归来梦见兮",
+      "mid": 451214
+    },
+    "pubdate": 1789090970,
+    "duration": 18
+  },
+  "descriptionSha256": "e7c817b65a932a61a83059c47032b934bc83438f497f902365a6e84856a5cf23",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "晨曦归来梦见兮",
+      "url": "https://space.bilibili.com/451214"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「AI 娘化 · 晨曦归来梦见兮」",
+      "url": "https://space.bilibili.com/451214/lists/9679506?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9679506,
+    "position": 6,
+    "listedTitle": "这下真的是蓝色大肥鱼了，主人主人，白饭我还没吃饱喵～",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Y11MzCEPv"
+  }
+}

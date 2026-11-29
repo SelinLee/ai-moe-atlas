@@ -1,0 +1,26 @@
+{
+  "url": "https://www.bilibili.com/video/BV1TM14zQEcj/",
+  "accessedAt": "2026-11-29T17:33:57.390Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1TM14zQEcj",
+  "httpStatus": 200,
+  "code": 0,
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication and cumulative likes. Citations identify exactly the source or release that was checked.",
+  "metadata": {
+    "bvid": "BV1TM14zQEcj",
+    "title": "Grok：上吧鲸鱼娘！",
+    "owner": {
+      "name": "大肥鱼在发电",
+      "mid": 3747576570448147
+    },
+    "pubdate": 1795769926,
+    "duration": 65
+  },
+  "descriptionSha256": "83ca1809ff0dbf0a43a08ae463e75c18a93de33aab9100343da554bc5b5de194",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "大肥鱼在发电",
+      "url": "https://space.bilibili.com/3747576570448147"
+    }
+  ]
+}

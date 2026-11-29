@@ -1,0 +1,47 @@
+{
+  "url": "https://www.bilibili.com/video/BV1UP14zWEzh/",
+  "accessedAt": "2026-11-29T17:41:46.230Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1UP14zWEzh",
+  "httpStatus": 200,
+  "code": 0,
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication and cumulative likes. Citations identify exactly the source or release that was checked.",
+  "metadata": {
+    "bvid": "BV1UP14zWEzh",
+    "title": "大肥鱼居家版《巧克力小猫》！白毛绒开衫配鲸鱼耳猫爪舞，一镜到底丝滑直出",
+    "owner": {
+      "name": "穿睡衣的小白白",
+      "mid": 10706217
+    },
+    "pubdate": 1795777200,
+    "duration": 12
+  },
+  "descriptionSha256": "084b9fa63fa21d6a09e25b03739463803096b4a661b2bf421114288ce79451de",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "穿睡衣的小白白",
+      "url": "https://space.bilibili.com/10706217"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「AI 娘吃瓜与整活剧场」",
+      "url": "https://space.bilibili.com/10706217/lists/9523631?type=season"
+    },
+    {
+      "role": "credited-character-design",
+      "title": "ZipZipPipe · deepseek",
+      "url": "https://www.bilibili.com/video/BV1tE9XBbErS/"
+    },
+    {
+      "role": "credited-original-design",
+      "title": "上善无形 · 溟月",
+      "url": "https://www.bilibili.com/opus/1231977657712771073"
+    }
+  ],
+  "playlist": {
+    "id": 9523631,
+    "position": 15,
+    "listedTitle": "大肥鱼居家版《巧克力小猫》！白毛绒开衫配鲸鱼耳猫爪舞，一镜到底丝滑直出",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XRyQzaEKS"
+  }
+}

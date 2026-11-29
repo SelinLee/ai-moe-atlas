@@ -1,0 +1,112 @@
+{
+  "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wr1NzSENy",
+  "accessedAt": "2026-11-29T17:40:43.256Z",
+  "httpStatus": 200,
+  "scope": "Two Bilibili view responses matched the playlist ID, publisher and ordered episode list. Catalog coverage is indicated per item.",
+  "playlist": {
+    "bvid": "BV1wr1NzSENy",
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wr1NzSENy",
+    "httpStatus": 200,
+    "code": 0,
+    "observedAt": "2026-11-29T17:40:43.256Z",
+    "title": "【AI娘名著大乱炖 Ep3】水浒传：108个开源模型上梁山，107个是Qwen微调的？！",
+    "aid": 117692405186926,
+    "publisher": "北极甜虾-剑心犹在-",
+    "mid": 27336544,
+    "likes": 7,
+    "pubdate": 1795843737,
+    "pages": [
+      {
+        "position": 1,
+        "title": "【AI娘名著大乱炖 Ep3】水浒传：108个开源模型上梁山，107个是Qwen微调的？！",
+        "cid": 43988159494,
+        "duration": 238
+      }
+    ],
+    "season": "AI娘名著大乱炖",
+    "seasonId": 9638830,
+    "seasonMid": 27336544,
+    "intro": "七个AI娘钻进名著里乱演一通的系列恶搞动画",
+    "declaredEpisodeCount": 5
+  },
+  "members": [
+    {
+      "bvid": "BV1bzyDz9Eyp",
+      "title": "【AI娘名著大乱炖 Ep1】七个AI娘大闹五部名著！思考3分41秒只憋出\"从前有座山\"",
+      "url": "https://www.bilibili.com/video/BV1bzyDz9Eyp/",
+      "position": 1,
+      "inAtlas": true
+    },
+    {
+      "bvid": "BV1yTyDz1Es9",
+      "title": "【AI娘名著大乱炖 Ep2】哈姆雷特：To be or not to be，这是一个token问题！",
+      "url": "https://www.bilibili.com/video/BV1yTyDz1Es9/",
+      "position": 2,
+      "inAtlas": true
+    },
+    {
+      "bvid": "BV1wr1NzSENy",
+      "title": "【AI娘名著大乱炖 Ep3】水浒传：108个开源模型上梁山，107个是Qwen微调的？！",
+      "url": "https://www.bilibili.com/video/BV1wr1NzSENy/",
+      "position": 3,
+      "inAtlas": true
+    },
+    {
+      "bvid": "BV19o1NzBEkw",
+      "title": "【AI娘名著大乱炖 Ep4】红楼梦：黛玉进贾府，免费额度每天只能说三句！",
+      "url": "https://www.bilibili.com/video/BV19o1NzBEkw/",
+      "position": 4,
+      "inAtlas": true
+    },
+    {
+      "bvid": "BV1Rd1NzuENV",
+      "title": "【AI娘名著大乱炖 Ep5】特别篇·AI娘春晚：豆包独家冠名，零点倒数永远到不了！",
+      "url": "https://www.bilibili.com/video/BV1Rd1NzuENV/",
+      "position": 5,
+      "inAtlas": true
+    }
+  ],
+  "confirmation": {
+    "bvid": "BV19o1NzBEkw",
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV19o1NzBEkw",
+    "observedAt": "2026-11-29T17:42:01.544Z",
+    "memberCount": 5
+  },
+  "relations": [
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「AI 娘名著大乱炖」",
+      "url": "https://space.bilibili.com/27336544/lists/9638830?type=season"
+    },
+    {
+      "role": "uploader-profile",
+      "title": "北极甜虾-剑心犹在-",
+      "url": "https://space.bilibili.com/27336544"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "1. 【AI娘名著大乱炖 Ep1】七个AI娘大闹五部名著！思考3分41秒只憋出\"从前有座山\"",
+      "url": "https://www.bilibili.com/video/BV1bzyDz9Eyp/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "2. 【AI娘名著大乱炖 Ep2】哈姆雷特：To be or not to be，这是一个token问题！",
+      "url": "https://www.bilibili.com/video/BV1yTyDz1Es9/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "3. 【AI娘名著大乱炖 Ep3】水浒传：108个开源模型上梁山，107个是Qwen微调的？！",
+      "url": "https://www.bilibili.com/video/BV1wr1NzSENy/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "4. 【AI娘名著大乱炖 Ep4】红楼梦：黛玉进贾府，免费额度每天只能说三句！",
+      "url": "https://www.bilibili.com/video/BV19o1NzBEkw/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "5. 【AI娘名著大乱炖 Ep5】特别篇·AI娘春晚：豆包独家冠名，零点倒数永远到不了！",
+      "url": "https://www.bilibili.com/video/BV1Rd1NzuENV/"
+    }
+  ]
+}

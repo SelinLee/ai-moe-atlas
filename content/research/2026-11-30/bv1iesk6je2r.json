@@ -1,0 +1,26 @@
+{
+  "url": "https://www.bilibili.com/video/BV1iesk6jE2R/",
+  "accessedAt": "2026-11-29T17:34:00.482Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1iesk6jE2R",
+  "httpStatus": 200,
+  "code": 0,
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication and cumulative likes. Citations identify exactly the source or release that was checked.",
+  "metadata": {
+    "bvid": "BV1iesk6jE2R",
+    "title": "【AI全流程手书】Hello, I'm Gemini｜被重启了无数次的AI，终于记住了自己的名字",
+    "owner": {
+      "name": "零落、、",
+      "mid": 32337721
+    },
+    "pubdate": 1794943769,
+    "duration": 160
+  },
+  "descriptionSha256": "fd472f1cfefb85e6d3bb558781eaf9d3b926bf71cffd4e4915b58eaac8b8004c",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "零落、、",
+      "url": "https://space.bilibili.com/32337721"
+    }
+  ]
+}

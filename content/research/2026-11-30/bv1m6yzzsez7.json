@@ -1,0 +1,26 @@
+{
+  "url": "https://www.bilibili.com/video/BV1M6yzzsEZ7/",
+  "accessedAt": "2026-11-29T17:34:03.568Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1M6yzzsEZ7",
+  "httpStatus": 200,
+  "code": 0,
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication and cumulative likes. Citations identify exactly the source or release that was checked.",
+  "metadata": {
+    "bvid": "BV1M6yzzsEZ7",
+    "title": "千问QWEN为自己设计的战斗形态及战斗技能",
+    "owner": {
+      "name": "wohhhmomomo",
+      "mid": 1202155042
+    },
+    "pubdate": 1795601918,
+    "duration": 264
+  },
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "wohhhmomomo",
+      "url": "https://space.bilibili.com/1202155042"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "url": "https://www.bilibili.com/video/BV1kDse6YEPH/",
+  "accessedAt": "2026-11-29T17:41:43.071Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kDse6YEPH",
+  "httpStatus": 200,
+  "code": 0,
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication and cumulative likes. Citations identify exactly the source or release that was checked.",
+  "metadata": {
+    "bvid": "BV1kDse6YEPH",
+    "title": "臣妾要告发大肥鱼私通",
+    "owner": {
+      "name": "穿睡衣的小白白",
+      "mid": 10706217
+    },
+    "pubdate": 1795140000,
+    "duration": 204
+  },
+  "descriptionSha256": "30ef14104911548a6959196723c6d0ed8671501293ac6d419f6aa30c6c8aac40",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "穿睡衣的小白白",
+      "url": "https://space.bilibili.com/10706217"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「AI 娘吃瓜与整活剧场」",
+      "url": "https://space.bilibili.com/10706217/lists/9523631?type=season"
+    },
+    {
+      "role": "credited-character-design",
+      "title": "ZipZipPipe · AI 娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    },
+    {
+      "role": "credited-original-design",
+      "title": "上善无形 · 溟月",
+      "url": "https://www.bilibili.com/opus/1231977657712771073"
+    }
+  ],
+  "playlist": {
+    "id": 9523631,
+    "position": 6,
+    "listedTitle": "臣妾要告发大肥鱼私通",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XRyQzaEKS"
+  }
+}

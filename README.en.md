@@ -34,8 +34,8 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [GLM the fox · ZCode](https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md) · [Claude “Xiao Ke” · deslop writing card](https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md) · [DeepSeek whale girl · QQ chat](https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md)
 
 <!-- category-picks:songs -->
-**[🎵 Songs](#songs)** · 297 tracks\
-[Humans Are Cats · Fat Fish cover](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [My Sorrow Is Made of Water · White Dragon Girl redraw](https://www.bilibili.com/video/BV14Cnu64ErL/) · [A Fish’s Wheat Field · Riceball Fish Radio](https://www.bilibili.com/video/BV1KKxk68ExV/)
+**[🎵 Songs](#songs)** · 300 tracks\
+[Humans Are Cats · Fat Fish cover](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [My Sorrow Is Made of Water · White Dragon Girl redraw](https://www.bilibili.com/video/BV14Cnu64ErL/) · [Hello, I’m Gemini · Original Animated PV](https://www.bilibili.com/video/BV1iesk6jE2R/)
 
 <!-- category-picks:stickers -->
 **[🗨️ Stickers & reaction images](#stickers)** · 15 entries\
@@ -50,16 +50,16 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [AI GIRLS · First Meeting · Original Comic](https://www.bilibili.com/video/BV15Npa6zE44/) · [Kawamura · Yoshida’s Halloween](https://note.com/chatgpt_ysd/n/n43469edeace1) · [Yoshida Comic · When AI Comments and Replies](https://note.com/chatgpt_ysd/n/n59dd5be7150b)
 
 <!-- category-picks:animations -->
-**[🎬 Animation & fan videos](#animations)** · 2244 records\
-[What If the Chat Window Were Her Whole World?](https://www.bilibili.com/video/BV1xCai6aE9g/) · [Fat Fish’s Shared Apartment · Season 2 compilation](https://www.bilibili.com/video/BV14F1uzPEPH/) · [Fat Fish Sneaks Home](https://www.bilibili.com/video/BV1BHH76BEYY/)
+**[🎬 Animation & fan videos](#animations)** · 2271 records\
+[What If the Chat Window Were Her Whole World?](https://www.bilibili.com/video/BV1xCai6aE9g/) · [Fat Fish’s Shared Apartment · Season 2 compilation](https://www.bilibili.com/video/BV14F1uzPEPH/) · [AI Girls on Tour · Grok Has a Place in Shanghai?](https://www.bilibili.com/video/BV1wm1uzwEqE/)
 
 <!-- category-picks:desktop-pets -->
-**[🐾 Pets & interactive projects](#desktop-pets)** · 267 projects\
-[dsh-TUI · Deepy the Pixel Whale](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D coding companion](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Feiyu Voice · AstrBot Voice Plugin](https://github.com/Esmerubphire/astrbot_plugin_feiyu_voice/blob/6e02fa44b0b88963c9bc551968825cecea74bf86/README.md)
+**[🐾 Pets & interactive projects](#desktop-pets)** · 269 projects\
+[dsh-TUI · Deepy the Pixel Whale](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D coding companion](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [DSH Desktop Pet · ming’s Companion](https://github.com/Mng12345/dsh-desktop-pet-codex/blob/5ed0739e34090115499e0c409d796b9a8cf5fc7e/README.md)
 
 <!-- category-picks:sources -->
-**[📚 Creator works & sources](#sources)** · 356 sources\
-[Shangshan · Whale Girl original](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini family illustration](https://www.bilibili.com/opus/1273349110528737288) · [邦多利素世 · Fat Fish Playlist](https://space.bilibili.com/3546863001143933/lists/9237612?type=season)
+**[📚 Creator works & sources](#sources)** · 360 sources\
+[Shangshan · Whale Girl original](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini family illustration](https://www.bilibili.com/opus/1273349110528737288) · [AI Girls on Tour · Creator Playlist](https://space.bilibili.com/3546871719004732/lists/9645515?type=season)
 
 <a id="references"></a>
 
@@ -168,6 +168,8 @@ Compare how different authors write a character’s voice and reactions. Both ZC
 <a id="songs"></a>
 
 ### 🎵 Songs
+
+Added three tracks with links to JVC’s original music video, PinocchioP’s release listing and the original Hello, I’m Gemini PV. [Tokidoki Dokidoki](https://selinlee.github.io/ai-moe-atlas/en/songs/#tokidoki-dokidoki) · [Super Superhero](https://selinlee.github.io/ai-moe-atlas/en/songs/#super-superhero-pinocchiop) · [Hello, I’m Gemini](https://selinlee.github.io/ai-moe-atlas/en/songs/#hello-im-gemini)
 
 Added A Fish’s Wheat Field, an original piano piece by Riceball Fish Radio, alongside the creator’s earlier compositions. [A Fish’s Wheat Field](https://selinlee.github.io/ai-moe-atlas/en/songs/#a-fish-wheat-field) · [I Can’t Hear It](https://selinlee.github.io/ai-moe-atlas/en/songs/#i-cant-hear-it)
 
@@ -354,6 +356,8 @@ Six Gemini side stories by 萤火之森QWQ have been verified, including the cre
 
 ### 🎬 Animation & fan videos
 
+Added 27 fan videos and refreshed 57 cumulative like counts. Seventeen candidates await verification. [AI Girls on Tour · Five Shorts](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8CAI%20%E5%A8%98%E6%97%85%E8%A1%8C%E5%9B%A2%E3%80%8D) · [AI Gijinka · Six Shorts](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8CAI%20%E5%A8%98%E5%8C%96%20%C2%B7%20%E6%99%A8%E6%9B%A6%E5%BD%92%E6%9D%A5%E6%A2%A6%E8%A7%81%E5%85%AE%E3%80%8D) · [AI Girls Remix the Classics · Five Episodes](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8CAI%20%E5%A8%98%E5%90%8D%E8%91%97%E5%A4%A7%E4%B9%B1%E7%82%96%E3%80%8D) · [Xiaobaibai · Thirteen Fan Videos](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8CAI%20%E5%A8%98%E5%90%83%E7%93%9C%E4%B8%8E%E6%95%B4%E6%B4%BB%E5%89%A7%E5%9C%BA%E3%80%8D) · [Like Snapshot](content/research/2026-11-30/bilibili-cumulative-likes-november-30-ai-girls-travel-and-gemini.json)
+
 Added 121 fan videos and refreshed 68 cumulative like counts. Both creator playlists are now fully listed. Seventeen candidates await verification. [邦多利素世 · All 95 Uploads](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8C%E5%A4%A7%E8%82%A5%E9%B1%BCdeepseek%E5%A8%98%20%C2%B7%20%E9%82%A6%E5%A4%9A%E5%88%A9%E7%B4%A0%E4%B8%96%E3%80%8D) · [Riceball Fish Radio · All 48 Uploads](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8C%E5%A4%A7%E8%82%A5%E9%B1%BC%20%C2%B7%20%E9%A5%AD%E5%9B%A2%E9%B1%BC%E7%94%B5%E5%8F%B0%E3%80%8D) · [Kanasuke_ · Robot Vacuum Short](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1e7xb6yeba) · [Like Snapshot](content/research/2026-11-30/bilibili-cumulative-likes-november-30-bandoli-and-riceball.json)
 
 Added 72 fan videos and refreshed 56 cumulative like counts. The ranking includes 46 uploads from 星落落_oi’s playlist. Sixteen candidates await verification. [The Complete Life of Fat Fish](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8C%E5%A4%A7%E8%82%A5%E9%B1%BC%E5%AE%8C%E6%95%B4%E7%9A%84%E4%B8%80%E7%94%9F%20%C2%B7%20%E6%98%9F%E8%90%BD%E8%90%BD%E3%80%8D) · [Riceball Fish Radio · 13 Uploads](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8C%E5%A4%A7%E8%82%A5%E9%B1%BC%20%C2%B7%20%E9%A5%AD%E5%9B%A2%E9%B1%BC%E7%94%B5%E5%8F%B0%E3%80%8D) · [邦多利素世 · 13 Shorts](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8C%E5%A4%A7%E8%82%A5%E9%B1%BCdeepseek%E5%A8%98%20%C2%B7%20%E9%82%A6%E5%A4%9A%E5%88%A9%E7%B4%A0%E4%B8%96%E3%80%8D) · [Like Snapshot](content/research/2026-11-30/bilibili-cumulative-likes-november-30-xingluoluo-and-fan-music.json)
@@ -471,6 +475,8 @@ Two serials expanded · [冬冰 · AI Relay Station Apartment (23 episodes)](htt
 
 ### 🐾 Pets & interactive projects
 
+Verified ming’s 35 images and the MIT terms covering those exact files. All four SuperPrintf sheets decode to the same pixels. The author’s artwork statement is linked. [ming’s Companion and Artwork Terms](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#mng12345-dsh-desktop-pet-codex) · [SuperPrintf’s Whale Girl Companion Pack](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#superprintf-deepseek-whale-girl-pet)
+
 Verified the documented training authorization, separate component licenses and SHA-256 of the v0.1.0 source ZIP. [Pinned Version and Rights Sources](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#esmerubphire-feiyu-voice)
 
 Added the web pet’s public asset notice and conversion manifest. Fifteen upstream WebM clips were verified at the cited Git commit. [Web Pet and Upstream Assets](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#m78-whale-girl-web-pet)
@@ -534,7 +540,7 @@ The top ten by each project’s last verified GitHub star count. Ties use reposi
 | 9 | [Fat Fish on Desktop · dsh-pet-indesktop](https://github.com/MerZlin/dsh-pet-indesktop/blob/34d810b1eadd98d00e7cb9b3b51428a45b5bf03e/README.md) | [3,396](https://github.com/MerZlin/dsh-pet-indesktop) |
 | 10 | [Claude Desktop Buddy · Official Hardware Example](https://github.com/anthropics/claude-desktop-buddy/blob/a280c6421931431ba6905aee9d2b50b2bfd8c103/README.md) | [2,733](https://github.com/anthropics/claude-desktop-buddy) |
 
-[Open the full pets and interactive projects ranking](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive) · [Star count snapshot](content/research/2026-11-30/github-interactive-stars-november-30-feiyu-voice.json)
+[Open the full pets and interactive projects ranking](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive) · [Star count snapshot](content/research/2026-11-30/github-interactive-stars-november-30-ming-and-superprintf.json)
 
 <!-- interactive-ranking:end -->
 
@@ -579,6 +585,8 @@ The LFS hashes for all 106 Whale Girl animations in the pinned seven-character p
 <a id="sources"></a>
 
 ### 📚 Creator works & sources
+
+Four playlists are documented in the creators’ order. The uploader’s claim of official recognition for Qwen Girl awaits a primary source from the brand. [Tour · Playlist Order](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#ai-girls-travel-party-creator-playlist) · [AI Gijinka · Playlist Order](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#chenxi-ai-gijinka-creator-playlist) · [Literary Remixes · Playlist Order](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#ai-girls-literary-remixes-playlist) · [Skit Theatre · Entries 5–17](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#xiaobaibai-ai-girls-skits-playlist) · [Qwen Girl · Source Status](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1y11mzcepv)
 
 Both playlists follow Bilibili’s episode order. The Watanare parody now links to the cited sixth episode, and soundtrack credits link to their sources. [邦多利素世 · Playlist Order](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#bandoli-soyo-fat-fish-creator-playlist) · [Riceball Fish Radio · Playlist Order](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#riceball-fish-radio-creator-playlist) · [Watanare Parody · Episode Source](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1vz4368ebf)
 

@@ -1,0 +1,53 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Y11MzCEPv/",
+  "accessedAt": "2026-11-29T17:34:02.017Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Y11MzCEPv",
+  "httpStatus": 200,
+  "code": 0,
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication and cumulative likes. Citations identify exactly the source or release that was checked.",
+  "metadata": {
+    "bvid": "BV1Y11MzCEPv",
+    "title": "Qwen娘同人变官方形象？降临！Qwen娘参上！赛博修仙的算力少女",
+    "owner": {
+      "name": "晨曦归来梦见兮",
+      "mid": 451214
+    },
+    "pubdate": 1795882513,
+    "duration": 39
+  },
+  "descriptionSha256": "ac509d8238776797231c1a0de8464916253c2d75b388882a5da32c42d02b45f3",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "晨曦归来梦见兮",
+      "url": "https://space.bilibili.com/451214"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「AI 娘化 · 晨曦归来梦见兮」",
+      "url": "https://space.bilibili.com/451214/lists/9679506?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9679506,
+    "position": 1,
+    "listedTitle": "Qwen娘同人变官方形象？降临！Qwen娘参上！赛博修仙的算力少女",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Y11MzCEPv"
+  },
+  "platformTags": {
+    "url": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1Y11MzCEPv",
+    "observedAt": "2026-11-29T17:41:14.513Z",
+    "names": [
+      "发现《大美江湖》",
+      "古风",
+      "cosplay",
+      "通义千问",
+      "Qwen",
+      "Qwen娘",
+      "大模型",
+      "AI绘画"
+    ]
+  },
+  "uploaderClaim": "official-recognition",
+  "directBrandAuthorization": "unconfirmed"
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://www.bilibili.com/video/BV19413zpEaS/",
+  "accessedAt": "2026-11-29T17:35:07.604Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV19413zpEaS",
+  "httpStatus": 200,
+  "code": 0,
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication and cumulative likes. Citations identify exactly the source or release that was checked.",
+  "metadata": {
+    "bvid": "BV19413zpEaS",
+    "title": "蓝色大肥鱼，登场！你的专属“蓝鲸女仆”已上线！",
+    "owner": {
+      "name": "晨曦归来梦见兮",
+      "mid": 451214
+    },
+    "pubdate": 1795883455,
+    "duration": 39
+  },
+  "descriptionSha256": "e64f8f8d846e0dcdb7b2f0ac80d5c9071b6dda7d8e61859c7a5d55aa9abbf707",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "晨曦归来梦见兮",
+      "url": "https://space.bilibili.com/451214"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「AI 娘化 · 晨曦归来梦见兮」",
+      "url": "https://space.bilibili.com/451214/lists/9679506?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 9679506,
+    "position": 2,
+    "listedTitle": "蓝色大肥鱼，登场！你的专属“蓝鲸女仆”已上线！",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Y11MzCEPv"
+  }
+}

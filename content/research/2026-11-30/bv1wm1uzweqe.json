@@ -1,0 +1,72 @@
+{
+  "url": "https://www.bilibili.com/video/BV1wm1uzwEqE/",
+  "accessedAt": "2026-11-29T17:33:55.831Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wm1uzwEqE",
+  "httpStatus": 200,
+  "code": 0,
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication and cumulative likes. Citations identify exactly the source or release that was checked.",
+  "metadata": {
+    "bvid": "BV1wm1uzwEqE",
+    "title": "【AI娘旅行团】Grok，你在魔都还有房？",
+    "owner": {
+      "name": "chatgpt小龙娘在运营",
+      "mid": 3546871719004732
+    },
+    "pubdate": 1795914000,
+    "duration": 120
+  },
+  "descriptionSha256": "6b2e391c2258f52165bafb325aa2e3e11cdc44630b7854555de9c1a32397ed1e",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "chatgpt小龙娘在运营",
+      "url": "https://space.bilibili.com/3546871719004732"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「AI 娘旅行团」",
+      "url": "https://space.bilibili.com/3546871719004732/lists/9645515?type=season"
+    },
+    {
+      "role": "credited-character-design",
+      "title": "ZipZipPipe · gpt",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    },
+    {
+      "role": "credited-original-release",
+      "title": "Scott Buckley · Simplicity",
+      "url": "https://www.scottbuckley.com.au/library/simplicity/"
+    },
+    {
+      "role": "original-track-license",
+      "title": "Simplicity · CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "role": "credited-sound-effects",
+      "title": "効果音ラボ",
+      "url": "https://soundeffect-lab.info/sound/various/various2.html"
+    }
+  ],
+  "playlist": {
+    "id": 9645515,
+    "position": 5,
+    "listedTitle": "【AI娘旅行团】Grok，你在魔都还有房？",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wm1uzwEqE"
+  },
+  "musicSource": {
+    "credit": "Scott Buckley · Simplicity",
+    "proof": {
+      "url": "https://www.scottbuckley.com.au/library/simplicity/",
+      "finalUrl": "https://www.scottbuckley.com.au/library/simplicity/",
+      "httpStatus": 200,
+      "title": "Simplicity - Scott Buckley - Creative Commons Music Library",
+      "observedAt": "2026-11-29T17:34:49.824Z",
+      "containsIdentity": true,
+      "htmlSha256": "d5986e4c4477d4a12e672b30ef66f2f20876708ea055cbebd139a6f0c2a31b62",
+      "renderedTextSha256": "d628f48fa732047052e3829c45f52a019c14c8bf3e5cb501dd9dde6605474edc",
+      "relevantLinks": []
+    },
+    "scope": "title-matched, uploader-credited, artist-published CC BY 4.0"
+  }
+}

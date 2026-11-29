@@ -1,0 +1,42 @@
+{
+  "url": "https://www.bilibili.com/video/BV1FCy9zUEVD/",
+  "accessedAt": "2026-11-29T17:41:44.657Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1FCy9zUEVD",
+  "httpStatus": 200,
+  "code": 0,
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication and cumulative likes. Citations identify exactly the source or release that was checked.",
+  "metadata": {
+    "bvid": "BV1FCy9zUEVD",
+    "title": "Qwen娘Cos长离！离火浴凰变装「桂枝宁芙」高燃卡点，原皮还是夏装今晚选哪套",
+    "owner": {
+      "name": "穿睡衣的小白白",
+      "mid": 10706217
+    },
+    "pubdate": 1795831200,
+    "duration": 38
+  },
+  "descriptionSha256": "3ea8fdaeeeab9323be0a10d6f4f5ecacbd17bcb8697e4f77111e94f990b9ce49",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "穿睡衣的小白白",
+      "url": "https://space.bilibili.com/10706217"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「AI 娘吃瓜与整活剧场」",
+      "url": "https://space.bilibili.com/10706217/lists/9523631?type=season"
+    },
+    {
+      "role": "credited-character-design",
+      "title": "ZipZipPipe · qwen",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ],
+  "playlist": {
+    "id": 9523631,
+    "position": 12,
+    "listedTitle": "Qwen娘Cos长离！离火浴凰变装「桂枝宁芙」高燃卡点，原皮还是夏装今晚选哪套",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XRyQzaEKS"
+  }
+}

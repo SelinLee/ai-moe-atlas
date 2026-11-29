@@ -1,0 +1,42 @@
+{
+  "url": "https://www.bilibili.com/video/BV1h51yz6EUJ/",
+  "accessedAt": "2026-11-29T17:33:58.947Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1h51yz6EUJ",
+  "httpStatus": 200,
+  "code": 0,
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication and cumulative likes. Citations identify exactly the source or release that was checked.",
+  "metadata": {
+    "bvid": "BV1h51yz6EUJ",
+    "title": "《猫猫就是要夸！》—— 用纯代码手搓 51 个分镜，献给所有温柔夸夸 AI 的人【Gemini娘原创MV】",
+    "owner": {
+      "name": "极其极其极其Cat",
+      "mid": 512412890
+    },
+    "pubdate": 1795958465,
+    "duration": 186
+  },
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "极其极其极其Cat",
+      "url": "https://space.bilibili.com/512412890"
+    }
+  ],
+  "platformTags": {
+    "url": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1h51yz6EUJ",
+    "observedAt": "2026-11-29T17:41:11.332Z",
+    "names": [
+      "MV",
+      "可爱",
+      "音乐",
+      "PV",
+      "猫猫",
+      "AI",
+      "谷歌",
+      "Deepseek",
+      "Gemini",
+      "大肥鱼"
+    ]
+  }
+}

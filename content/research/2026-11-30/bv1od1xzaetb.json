@@ -1,0 +1,63 @@
+{
+  "url": "https://www.bilibili.com/video/BV1oD1xzAETB/",
+  "accessedAt": "2026-11-29T17:34:00.474Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1oD1xzAETB",
+  "httpStatus": 200,
+  "code": 0,
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication and cumulative likes. Citations identify exactly the source or release that was checked.",
+  "metadata": {
+    "bvid": "BV1oD1xzAETB",
+    "title": "【超主人公】但是Gemini版",
+    "owner": {
+      "name": "极其极其极其Cat",
+      "mid": 512412890
+    },
+    "pubdate": 1795773061,
+    "duration": 181
+  },
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "极其极其极其Cat",
+      "url": "https://space.bilibili.com/512412890"
+    },
+    {
+      "role": "credited-original-release",
+      "title": "ピノキオピー · 超主人公",
+      "url": "https://pinocchiop.com/underworld/"
+    }
+  ],
+  "platformTags": {
+    "url": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1oD1xzAETB",
+    "observedAt": "2026-11-29T17:41:10.680Z",
+    "names": [
+      "发现《超主人公》",
+      "手书",
+      "二次元",
+      "初音未来",
+      "MV",
+      "音乐",
+      "PV",
+      "超主人公",
+      "ピノキオピー_",
+      "OC",
+      "Gemini"
+    ]
+  },
+  "musicSource": {
+    "credit": "ピノキオピー · 超主人公",
+    "proof": {
+      "url": "https://pinocchiop.com/underworld/",
+      "finalUrl": "https://pinocchiop.com/underworld/",
+      "httpStatus": 200,
+      "title": "ピノキオピー 7th Full Album『UNDERWORLD』",
+      "observedAt": "2026-11-29T17:41:09.009Z",
+      "containsIdentity": true,
+      "htmlSha256": "b12e6276de27fc94b275aca36c9180088bcf9a4324162ecc1bac8daceea6e389",
+      "renderedTextSha256": "3288af53175ff4904e9d046d876b79e983df88470cee6032b6feede6999c431e",
+      "relevantLinks": []
+    },
+    "scope": "Bilibili song tag matched to the artist’s tracklist"
+  }
+}

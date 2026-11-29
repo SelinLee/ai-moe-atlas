@@ -1,0 +1,76 @@
+{
+  "url": "https://www.bilibili.com/video/BV1XRyQzaEKS/",
+  "accessedAt": "2026-11-29T17:33:55.854Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XRyQzaEKS",
+  "httpStatus": 200,
+  "code": 0,
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication and cumulative likes. Citations identify exactly the source or release that was checked.",
+  "metadata": {
+    "bvid": "BV1XRyQzaEKS",
+    "title": "Kimi娘Cos曳尔沐！手机来电敲屏×千年虫Y2K变装卡点，原皮还是268今晚选哪套",
+    "owner": {
+      "name": "穿睡衣的小白白",
+      "mid": 10706217
+    },
+    "pubdate": 1795744800,
+    "duration": 39
+  },
+  "descriptionSha256": "6641cf71f3b6ae025d154484a4c2070cd50a44b88d4a74bd6c9594a6a7acbe0e",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "穿睡衣的小白白",
+      "url": "https://space.bilibili.com/10706217"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「AI 娘吃瓜与整活剧场」",
+      "url": "https://space.bilibili.com/10706217/lists/9523631?type=season"
+    },
+    {
+      "role": "credited-character-design",
+      "title": "ZipZipPipe · kimi",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    },
+    {
+      "role": "official-game-version-announcement",
+      "title": "《异环》1.5 · 官方更新公告",
+      "url": "https://nte.perfectworld.com/cn/article/news/gamenews/20261109/264946.html"
+    }
+  ],
+  "playlist": {
+    "id": 9523631,
+    "position": 11,
+    "listedTitle": "Kimi娘Cos曳尔沐！手机来电敲屏×千年虫Y2K变装卡点，原皮还是268今晚选哪套",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XRyQzaEKS"
+  },
+  "platformTags": {
+    "url": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1XRyQzaEKS",
+    "observedAt": "2026-11-29T17:41:12.860Z",
+    "names": [
+      "异环1.5版本二创征集",
+      "AI动画",
+      "二次元变装",
+      "异环",
+      "异环二创",
+      "曳尔沐",
+      "Kimi娘",
+      "千年虫之谜",
+      "破次元",
+      "卡点",
+      "Cosplay"
+    ]
+  },
+  "officialVersionNotice": {
+    "url": "https://nte.perfectworld.com/cn/article/news/gamenews/20261109/264946.html",
+    "finalUrl": "https://nte.perfectworld.com/cn/article/news/gamenews/20261109/264946.html",
+    "httpStatus": 200,
+    "title": "1.5版本「致电，空想迷数」更新公告-",
+    "observedAt": "2026-11-29T17:41:09.418Z",
+    "containsIdentity": true,
+    "htmlSha256": "5155caa2606b9f5b9e3970b2204848d668cfbc19fc8d04d3d45781eee5532c3c",
+    "renderedTextSha256": "a866f8df998590ff555aa49ecafb72e3572ff2e65691a58b86ec3ab77f554f67",
+    "relevantLinks": []
+  },
+  "exactSoundtrackRelease": "unconfirmed"
+}

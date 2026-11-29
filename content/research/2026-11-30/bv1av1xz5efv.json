@@ -1,0 +1,73 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Av1xz5Efv/",
+  "accessedAt": "2026-11-29T17:35:07.622Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Av1xz5Efv",
+  "httpStatus": 200,
+  "code": 0,
+  "scope": "Official Bilibili metadata verifies video identity, uploader, publication and cumulative likes. Citations identify exactly the source or release that was checked.",
+  "metadata": {
+    "bvid": "BV1Av1xz5Efv",
+    "title": "【AI娘旅行团】明天也一起走？",
+    "owner": {
+      "name": "chatgpt小龙娘在运营",
+      "mid": 3546871719004732
+    },
+    "pubdate": 1795827600,
+    "duration": 151
+  },
+  "descriptionSha256": "9b05f887bd0e74585a515356a84779fa7dec55224dc39e5b77385d4a5f5fe04a",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "chatgpt小龙娘在运营",
+      "url": "https://space.bilibili.com/3546871719004732"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「AI 娘旅行团」",
+      "url": "https://space.bilibili.com/3546871719004732/lists/9645515?type=season"
+    },
+    {
+      "role": "credited-original-release",
+      "title": "(K)NoW_NAME · uneven fruit · TOHO",
+      "url": "https://www.youtube.com/watch?v=lIfr3MK4jxI"
+    }
+  ],
+  "playlist": {
+    "id": 9645515,
+    "position": 4,
+    "listedTitle": "【AI娘旅行团】明天也一起走？",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wm1uzwEqE"
+  },
+  "platformTags": {
+    "url": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1Av1xz5Efv",
+    "observedAt": "2026-11-29T17:41:14.002Z",
+    "names": [
+      "AI影视二创官",
+      "原创动画",
+      "AI动画",
+      "ChatGPT",
+      "千问",
+      "小龙娘的日常",
+      "AI娘旅行团",
+      "东方明珠",
+      "AI娘",
+      "DeepSeek"
+    ]
+  },
+  "musicSource": {
+    "credit": "(K)NoW_NAME · uneven fruit · TOHO",
+    "proof": {
+      "url": "https://www.youtube.com/watch?v=lIfr3MK4jxI",
+      "finalUrl": "https://www.youtube.com/watch?v=lIfr3MK4jxI",
+      "httpStatus": 200,
+      "title": "『SPY×FAMILY』Season 2 MISSION:35「リゾートを満喫せよ／休暇自慢」挿入歌「uneven fruit」リリックビデオ(セリフ・SEなしアニメ映像)／(K)NoW_NAME - YouTube",
+      "observedAt": "2026-11-29T17:43:10.673Z",
+      "containsIdentity": true,
+      "htmlSha256": "ec75383767e506ae7019566e7f1bad5388715c0343cca218b596da2cd711cb08",
+      "renderedTextSha256": "aebe32d03c48465ef5a05aa5cd743d593c7fdf91dae8723ceb331010c8751a1d",
+      "relevantLinks": []
+    },
+    "scope": "cited official insert song; uploader credits use of an excerpt"
+  }
+}
