@@ -1,0 +1,48 @@
+{
+  "url": "https://www.bilibili.com/video/BV1GQsd6GETS/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1GQsd6GETS",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T14:41:33.251Z",
+  "scope": "Bilibili official metadata verifies the upload, publisher and cumulative likes. The official playlist separately verifies its placement.",
+  "metadata": {
+    "bvid": "BV1GQsd6GETS",
+    "title": "最司凤的一集",
+    "owner": {
+      "name": "喏喏不糯糯",
+      "mid": 3546923493493081
+    },
+    "pubdate": 1793233620,
+    "duration": 64
+  },
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "喏喏不糯糯",
+      "url": "https://space.bilibili.com/3546923493493081"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "大肥鱼的司凤校园 · Bilibili playlist data",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Mf1gzkEew"
+    },
+    {
+      "role": "related-series-episode",
+      "title": "这下大肥鱼可惨了",
+      "url": "https://www.bilibili.com/video/BV1J3xL63Enn/"
+    },
+    {
+      "role": "related-series-episode",
+      "title": "大肥鱼这下玩大了",
+      "url": "https://www.bilibili.com/video/BV1T7xz6sEC7/"
+    }
+  ],
+  "playlistEvidence": {
+    "path": "content/research/2026-11-29/sifeng-campus-official-playlist.json",
+    "sha256": "2678f9847a75b7538d2d9795ba156d1bbd051e7cb3ca1aa36977f498fc214d15",
+    "kind": "browser-metadata-extract"
+  },
+  "playlistPosition": 2,
+  "statedEpisode": null
+}

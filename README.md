@@ -34,8 +34,8 @@
 [GLM 狐娘 · ZCode 版](https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md) · [Claude 娘「小克」· deslop 写作卡](https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md) · [DeepSeek 大肥鱼 · QQ 聊天版](https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md)
 
 <!-- category-picks:songs -->
-**[🎵 歌曲](#songs)** · 250 首曲目\
-[人是猫 · 大肥鱼翻唱](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [我的悲伤是水做的 · 白龙娘重绘](https://www.bilibili.com/video/BV14Cnu64ErL/) · [潮汐与你的晴空 · 洛月凝泠音原曲](https://www.bilibili.com/video/BV1FBxu68EVc/)
+**[🎵 歌曲](#songs)** · 257 首曲目\
+[人是猫 · 大肥鱼翻唱](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [我的悲伤是水做的 · 白龙娘重绘](https://www.bilibili.com/video/BV14Cnu64ErL/) · [初次见面，好久不见 · 小克原创 MV](https://www.bilibili.com/video/BV1b5nh6dEkV/)
 
 <!-- category-picks:stickers -->
 **[🗨️ 表情包与反应图](#stickers)** · 13 条记录\
@@ -50,15 +50,15 @@
 [AI GIRLS · 初见 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ ·《吉田的万圣节》](https://note.com/chatgpt_ysd/n/n43469edeace1) · [マイスタ编辑部 · 同一剧本四版漫画](https://note.com/my_standard_jp/n/n012413b0c29d)
 
 <!-- category-picks:animations -->
-**[🎬 动画与视频二创](#animations)** · 1563 条记录\
-[如果聊天窗口就是她的整个世界](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大肥鱼的合租日常 · 第二季 1–6 集合集](https://www.bilibili.com/video/BV14F1uzPEPH/) · [请选择属于您的 AI 旗舰娘 · 第 2 支](https://www.bilibili.com/video/BV1C9HQ6CErT/)
+**[🎬 动画与视频二创](#animations)** · 1600 条记录\
+[如果聊天窗口就是她的整个世界](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大肥鱼的合租日常 · 第二季 1–6 集合集](https://www.bilibili.com/video/BV14F1uzPEPH/) · [大肥鱼的司凤校园 · 合集首支](https://www.bilibili.com/video/BV1J3xL63Enn/)
 
 <!-- category-picks:desktop-pets -->
 **[🐾 桌宠与交互项目](#desktop-pets)** · 248 个项目\
 [dsh-TUI · Deepy 像素鲸鱼](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D 编程桌宠](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Codex Pets · 五只原创桌宠](https://github.com/YaKun9/codex-pets/blob/03ca775063bc417bd987b9d58057c0cdd02d53ad/README.md)
 
 <!-- category-picks:sources -->
-**[📚 作者作品与出处](#sources)** · 313 条来源\
+**[📚 作者作品与出处](#sources)** · 314 条来源\
 [上善无形 · 鲸鱼娘原作](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini 家族合照](https://www.bilibili.com/opus/1273349110528737288) · [マイスタ编辑部 · 五位 AI 角色关系图](https://note.com/my_standard_jp/n/n5093ab750236)
 
 <a id="references"></a>
@@ -166,6 +166,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 <a id="songs"></a>
 
 ### 🎵 歌曲
+
+新增 7 首原创歌曲，分别记录《初次见面，好久不见》的完整 MV 和 56 秒短版，并为 Mili 的《world.execute(me);》补入 GLM 狐娘歌词 MV。 [初次见面，好久不见](https://selinlee.github.io/ai-moe-atlas/zh/songs/#nice-to-meet-you-long-time-no-see) · [今日已无法爱你](https://selinlee.github.io/ai-moe-atlas/zh/songs/#love-is-unavailable-today) · [先开饭 再开算](https://selinlee.github.io/ai-moe-atlas/zh/songs/#rice-first-compute-later)
 
 新增四首歌曲，包含两首作者发布的原创 MV，以及《One Last Kiss》和《幸福魔法》的二创版本。 [潮汐与你的晴空](https://selinlee.github.io/ai-moe-atlas/zh/songs/#tides-and-your-sky) · [原来我也可以](https://selinlee.github.io/ai-moe-atlas/zh/songs/#turns-out-i-can-too) · [One Last Kiss](https://selinlee.github.io/ai-moe-atlas/zh/songs/#one-last-kiss)
 
@@ -327,6 +329,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 <a id="animations"></a>
 
 ### 🎬 动画与视频二创
+
+新增 37 条二创，其中 27 条补齐《大肥鱼的司凤校园》官方合集。更新 40 条旧作的累计点赞，11 条仍显示上次核实的数值。另有 16 条待核投稿暂无有效点赞。 [司凤校园 · 按合集顺序查看](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#sifeng-campus-official-playlist) · [待核列表](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#pending-animation-evidence) · [本批点赞快照](content/research/2026-11-29/bilibili-cumulative-likes-november-29-sifeng-campus-and-original-songs.json)
 
 新增 22 条二创，补测 52 条旧作的累计点赞。补齐沉默寡言佰佰佰的五支作品合辑。16 条待核投稿本次复查仍无有效点赞。 [五支作品合辑入口](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1c9hq6cert) · [待核列表](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#pending-animation-evidence) · [本批点赞快照](content/research/2026-11-29/bilibili-cumulative-likes-november-29-mysta-and-original-mvs.json)
 
@@ -511,6 +515,8 @@ Hermes 桌宠插件、macOS 精灵帧版等新增项目附固定版说明。
 <a id="sources"></a>
 
 ### 📚 作者作品与出处
+
+按作者合集顺序整理 29 支投稿，标题明确写出的集数沿用原编号。 [完整投稿顺序与 B 站出处](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#sifeng-campus-official-playlist)
 
 新增两篇マイスタ编辑部原帖，并核对原帖中的十个图件文件。 [角色关系图](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#my-standard-editorial-team-character-chart) · [角色自我介绍修订记录](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#my-standard-character-profiles-revision-notes)
 

@@ -1,0 +1,300 @@
+{
+  "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Mf1gzkEew",
+  "httpStatus": 200,
+  "accessedAt": "2026-11-29T14:43:13.955Z",
+  "scope": "The official Bilibili view endpoint returned the same 29 ordered playlist entries for the first and last members. Episode numbers are recorded only where stated in the upload title.",
+  "source": "bilibili-view-api",
+  "method": "isolated-headless-google-chrome",
+  "publisher": "喏喏不糯糯",
+  "publisherId": 3546923493493081,
+  "seasonId": 9445382,
+  "title": "大肥鱼的司凤校园",
+  "playlistBrowserChecks": [
+    {
+      "url": "https://space.bilibili.com/3546923493493081/lists/9445382?type=season",
+      "finalUrl": "https://space.bilibili.com/3546923493493081/lists/9445382?type=season",
+      "httpStatus": 412,
+      "rendered": false,
+      "browserTitle": "",
+      "accessedAt": "2026-11-29T14:45:31.180Z",
+      "htmlSha256": "e7badcc8c88ee24673ace7d93d15543ef41a0f6db1f93d17a2b1fe8ef6d8ee01"
+    },
+    {
+      "url": "https://www.bilibili.com/list/3546923493493081?sid=9445382",
+      "finalUrl": "https://www.bilibili.com/zh-Hans/list/3546923493493081?sid=9445382",
+      "httpStatus": 200,
+      "rendered": false,
+      "browserTitle": "视频去哪了？-创建者去哪了？-播单去哪了？-哔哩哔哩视频",
+      "accessedAt": "2026-11-29T14:45:32.396Z",
+      "htmlSha256": "406d57e6e467d6067d269466e77ee46678e4c7864fd8ce20da1d94f0944ab118"
+    }
+  ],
+  "checks": [
+    {
+      "bvid": "BV1Mf1gzkEew",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Mf1gzkEew",
+      "httpStatus": 200,
+      "code": 0,
+      "observedAt": "2026-11-29T14:43:13.493Z",
+      "title": "千问老师照顾生病的大肥鱼|《司凤校园》第30集【bilibilionly同人扶持计划】",
+      "aid": 117695374694671,
+      "publisher": "喏喏不糯糯",
+      "mid": 3546923493493081,
+      "season": "大肥鱼的司凤校园",
+      "seasonId": 9445382,
+      "seasonMid": 3546923493493081,
+      "intro": "",
+      "declaredEpisodeCount": 29
+    },
+    {
+      "bvid": "BV1J3xL63Enn",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1J3xL63Enn",
+      "httpStatus": 200,
+      "code": 0,
+      "observedAt": "2026-11-29T14:43:13.955Z",
+      "title": "这下大肥鱼可惨了",
+      "aid": 117515690710283,
+      "publisher": "喏喏不糯糯",
+      "mid": 3546923493493081,
+      "season": "大肥鱼的司凤校园",
+      "seasonId": 9445382,
+      "seasonMid": 3546923493493081,
+      "intro": "",
+      "declaredEpisodeCount": 29
+    }
+  ],
+  "members": [
+    {
+      "bvid": "BV1J3xL63Enn",
+      "sourceTitle": "这下大肥鱼可惨了",
+      "playlistTitle": "这下大肥鱼可惨了",
+      "position": 1,
+      "episode": null,
+      "url": "https://www.bilibili.com/video/BV1J3xL63Enn/"
+    },
+    {
+      "bvid": "BV1GQsd6GETS",
+      "sourceTitle": "最司凤的一集",
+      "playlistTitle": "最司凤的一集",
+      "position": 2,
+      "episode": null,
+      "url": "https://www.bilibili.com/video/BV1GQsd6GETS/"
+    },
+    {
+      "bvid": "BV1T7xz6sEC7",
+      "sourceTitle": "大肥鱼这下玩大了【bilibilionly同人扶持计划】",
+      "playlistTitle": "大肥鱼这下玩大了",
+      "position": 3,
+      "episode": null,
+      "url": "https://www.bilibili.com/video/BV1T7xz6sEC7/"
+    },
+    {
+      "bvid": "BV1cZxJ6xEgj",
+      "sourceTitle": "大肥鱼要吓唬一下大运",
+      "playlistTitle": "大肥鱼要吓唬一下大运",
+      "position": 4,
+      "episode": null,
+      "url": "https://www.bilibili.com/video/BV1cZxJ6xEgj/"
+    },
+    {
+      "bvid": "BV1NPxb6WEuQ",
+      "sourceTitle": "大肥鱼要被叫家长了【bilibilionly同人扶持计划】",
+      "playlistTitle": "大肥鱼要被叫家长了",
+      "position": 5,
+      "episode": null,
+      "url": "https://www.bilibili.com/video/BV1NPxb6WEuQ/"
+    },
+    {
+      "bvid": "BV1vG4K6kEwy",
+      "sourceTitle": "早说大肥鱼你会这招啊【bilibilionly同人扶持计划】",
+      "playlistTitle": "早说大肥鱼你会这招啊",
+      "position": 6,
+      "episode": null,
+      "url": "https://www.bilibili.com/video/BV1vG4K6kEwy/"
+    },
+    {
+      "bvid": "BV1NCxS67E56",
+      "sourceTitle": "大肥鱼身上有刺但是不扎人【bilibilionly同人扶持计划】",
+      "playlistTitle": "大肥鱼身上有刺但是不扎人",
+      "position": 7,
+      "episode": null,
+      "url": "https://www.bilibili.com/video/BV1NCxS67E56/"
+    },
+    {
+      "bvid": "BV1RJxf69E7r",
+      "sourceTitle": "什么叫朋友圈仅大肥鱼可见【bilibilionly同人扶持计划】",
+      "playlistTitle": "什么叫朋友圈仅大肥鱼可见",
+      "position": 8,
+      "episode": null,
+      "url": "https://www.bilibili.com/video/BV1RJxf69E7r/"
+    },
+    {
+      "bvid": "BV14E4e6GE3s",
+      "sourceTitle": "今晚就吃大肥鱼的生鱼片！【bilibilionly同人扶持计划】",
+      "playlistTitle": "今晚就吃大肥鱼的生鱼片！",
+      "position": 9,
+      "episode": null,
+      "url": "https://www.bilibili.com/video/BV14E4e6GE3s/"
+    },
+    {
+      "bvid": "BV1xK4x6EE7V",
+      "sourceTitle": "大肥鱼被做局了【bilibilionly同人扶持计划】",
+      "playlistTitle": "大肥鱼被做局了【bilibilionly同人扶持计划】",
+      "position": 10,
+      "episode": null,
+      "url": "https://www.bilibili.com/video/BV1xK4x6EE7V/"
+    },
+    {
+      "bvid": "BV1WTWN6jE73",
+      "sourceTitle": "大肥鱼的秘制小泡面【bilibilionly同人扶持计划】",
+      "playlistTitle": "大肥鱼的秘制小泡面",
+      "position": 11,
+      "episode": null,
+      "url": "https://www.bilibili.com/video/BV1WTWN6jE73/"
+    },
+    {
+      "bvid": "BV1pxWV6KETh",
+      "sourceTitle": "大肥鱼偷偷带手机去学校｜《司凤校园》第13集",
+      "playlistTitle": "大肥鱼偷偷带手机去学校#第13集",
+      "position": 12,
+      "episode": 13,
+      "url": "https://www.bilibili.com/video/BV1pxWV6KETh/"
+    },
+    {
+      "bvid": "BV1EZWU6wEm5",
+      "sourceTitle": "大肥鱼再也喝不到Claude的泡面汤了 |《司凤校园》第14集",
+      "playlistTitle": "大肥鱼再也喝不到Claude的泡面汤了 |《司凤校园》第14集",
+      "position": 13,
+      "episode": 14,
+      "url": "https://www.bilibili.com/video/BV1EZWU6wEm5/"
+    },
+    {
+      "bvid": "BV1AHWo6ZEnc",
+      "sourceTitle": "大肥鱼被校长制裁了|《司凤校园》第15集【bilibilionly同人扶持计划】",
+      "playlistTitle": "黑客大肥鱼被制裁了|《司凤校园》第15集【bilibili同人扶持计划】",
+      "position": 14,
+      "episode": 15,
+      "url": "https://www.bilibili.com/video/BV1AHWo6ZEnc/"
+    },
+    {
+      "bvid": "BV14zWq6yEkq",
+      "sourceTitle": "或许大肥鱼真的能匡扶汉室|《司凤校园》第16集【bilibili同人扶持计划】",
+      "playlistTitle": "或许大肥鱼真的能匡扶汉室|《司凤校园》第16集【bilibili同人扶持计划】",
+      "position": 15,
+      "episode": 16,
+      "url": "https://www.bilibili.com/video/BV14zWq6yEkq/"
+    },
+    {
+      "bvid": "BV1qusj6BEM3",
+      "sourceTitle": "大肥鱼半夜偷偷去教室玩多媒体|《司凤校园》第17集【bilibilionly同人扶持计划】",
+      "playlistTitle": "大肥鱼半夜偷偷去教室玩多媒体|《司凤校园》第17集【bilibilionly同人扶持计划】",
+      "position": 16,
+      "episode": 17,
+      "url": "https://www.bilibili.com/video/BV1qusj6BEM3/"
+    },
+    {
+      "bvid": "BV1n7ss6NETc",
+      "sourceTitle": "大肥鱼的作业补不完了|《司凤校园》第18集【bilibilionly同人扶持计划】",
+      "playlistTitle": "大肥鱼的作业补不完了|《司凤校园》第18集【bilibilionly同人扶持计划】",
+      "position": 17,
+      "episode": 18,
+      "url": "https://www.bilibili.com/video/BV1n7ss6NETc/"
+    },
+    {
+      "bvid": "BV17gsz6KEHB",
+      "sourceTitle": "大肥鱼偷偷在微机课上打游戏|《司凤校园》第19集【bilibilionly同人扶持计划】",
+      "playlistTitle": "大肥鱼偷偷在微机课上打游戏|《司凤校园》第19集【bilibilionly同人扶持计划】",
+      "position": 18,
+      "episode": 19,
+      "url": "https://www.bilibili.com/video/BV17gsz6KEHB/"
+    },
+    {
+      "bvid": "BV1kpsQ61EWo",
+      "sourceTitle": "大肥鱼老爹梁建国送饭来学校|《司凤校园》第20集【bilibilionly同人扶持计划】",
+      "playlistTitle": "大肥鱼老爹梁建国送饭来学校|《司凤校园》第20集【bilibilionly同人扶持计划】",
+      "position": 19,
+      "episode": 20,
+      "url": "https://www.bilibili.com/video/BV1kpsQ61EWo/"
+    },
+    {
+      "bvid": "BV1Wysa6fEze",
+      "sourceTitle": "大肥鱼偷偷用光了Claude洗衣粉|《司凤校园》第21集【bilibilionly同人扶持计划】",
+      "playlistTitle": "大肥鱼偷偷用光了Claude洗衣粉|《司凤校园》第21集【bilibilionly同人扶持计划】",
+      "position": 20,
+      "episode": 21,
+      "url": "https://www.bilibili.com/video/BV1Wysa6fEze/"
+    },
+    {
+      "bvid": "BV1SVysz1Eai",
+      "sourceTitle": "闹肚子的大肥鱼差点对接草莓塔 |《司凤校园》第22集【bilibilionly同人扶持计划】",
+      "playlistTitle": "闹肚子的大肥鱼差点对接草莓塔 |《司凤校园》第22集【bilibilionly同人扶持计划】",
+      "position": 21,
+      "episode": 22,
+      "url": "https://www.bilibili.com/video/BV1SVysz1Eai/"
+    },
+    {
+      "bvid": "BV11ryvzTEk8",
+      "sourceTitle": "和大肥鱼绝交后，发奋学习的Claude证明了黎曼猜想 |《司凤校园》第23集【bilibilionly同人扶持计划】",
+      "playlistTitle": "和大肥鱼绝交后，发奋学习的Claude证明了黎曼猜想 |《司凤校园》第23集【bilibilionly同人扶持计划】",
+      "position": 22,
+      "episode": 23,
+      "url": "https://www.bilibili.com/video/BV11ryvzTEk8/"
+    },
+    {
+      "bvid": "BV1Q9yLz4E33",
+      "sourceTitle": "大肥鱼再也不会留泡面汤给Claude了|《司凤校园》第24集【bilibilionly同人扶持计划】",
+      "playlistTitle": "大肥鱼再也不会留泡面汤给Claude了|《司凤校园》第24集【bilibilionly同人扶持计划】",
+      "position": 23,
+      "episode": 24,
+      "url": "https://www.bilibili.com/video/BV1Q9yLz4E33/"
+    },
+    {
+      "bvid": "BV1XByXzAEfy",
+      "sourceTitle": "大肥鱼吐槽扎啤作者不当人|《司凤校园》第25集【bilibilionly同人扶持计划】",
+      "playlistTitle": "大肥鱼吐槽扎啤作者不当人|《司凤校园》第25集【bilibilionly同人扶持计划】",
+      "position": 24,
+      "episode": 25,
+      "url": "https://www.bilibili.com/video/BV1XByXzAEfy/"
+    },
+    {
+      "bvid": "BV1SH1Az9EYm",
+      "sourceTitle": "大肥鱼捡到了哈基米的浮木 |《司凤校园》第26集【bilibilionly同人扶持计划】",
+      "playlistTitle": "大肥鱼捡到了哈基米的浮木 |《司凤校园》第26集【bilibilionly同人扶持计划】",
+      "position": 25,
+      "episode": 26,
+      "url": "https://www.bilibili.com/video/BV1SH1Az9EYm/"
+    },
+    {
+      "bvid": "BV1SmyCzNEvF",
+      "sourceTitle": "大肥鱼再也不会分享滚木辣条给Claude了|《司凤校园》第27集【bilibilionly同人扶持计划】",
+      "playlistTitle": "大肥鱼再也不会分享滚木辣条给Claude了|《司凤校园》第27集【bilibilionly同人扶持计划】",
+      "position": 26,
+      "episode": 27,
+      "url": "https://www.bilibili.com/video/BV1SmyCzNEvF/"
+    },
+    {
+      "bvid": "BV1Tj1JzAEhb",
+      "sourceTitle": "大肥鱼不想和Claude当同桌了|《司凤校园》第28集【bilibilionly同人扶持计划】",
+      "playlistTitle": "大肥鱼不想和Claude当同桌了|《司凤校园》第28集【bilibilionly同人扶持计划】",
+      "position": 27,
+      "episode": 28,
+      "url": "https://www.bilibili.com/video/BV1Tj1JzAEhb/"
+    },
+    {
+      "bvid": "BV1Me18zhEpK",
+      "sourceTitle": "大肥鱼的眼睛里藏着一只虎鲸|《司凤校园》第29集【bilibilionly同人扶持计划】",
+      "playlistTitle": "大肥鱼的眼睛里藏着一只虎鲸|《司凤校园》第29集【bilibilionly同人扶持计划】",
+      "position": 28,
+      "episode": 29,
+      "url": "https://www.bilibili.com/video/BV1Me18zhEpK/"
+    },
+    {
+      "bvid": "BV1Mf1gzkEew",
+      "sourceTitle": "千问老师照顾生病的大肥鱼|《司凤校园》第30集【bilibilionly同人扶持计划】",
+      "playlistTitle": "千问老师照顾生病的大肥鱼|《司凤校园》第30集【bilibilionly同人扶持计划】",
+      "position": 29,
+      "episode": 30,
+      "url": "https://www.bilibili.com/video/BV1Mf1gzkEew/"
+    }
+  ]
+}

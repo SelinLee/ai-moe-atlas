@@ -1,0 +1,48 @@
+{
+  "url": "https://www.bilibili.com/video/BV14E4e6GE3s/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV14E4e6GE3s",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T14:41:40.051Z",
+  "scope": "Bilibili official metadata verifies the upload, publisher and cumulative likes. The official playlist separately verifies its placement.",
+  "metadata": {
+    "bvid": "BV14E4e6GE3s",
+    "title": "今晚就吃大肥鱼的生鱼片！【bilibilionly同人扶持计划】",
+    "owner": {
+      "name": "喏喏不糯糯",
+      "mid": 3546923493493081
+    },
+    "pubdate": 1793934000,
+    "duration": 57
+  },
+  "descriptionSha256": "1785b1a6b8400e50d340df6fb9b8e755a7d46f2827f486e30300f3b96ae9c462",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "喏喏不糯糯",
+      "url": "https://space.bilibili.com/3546923493493081"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "大肥鱼的司凤校园 · Bilibili playlist data",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Mf1gzkEew"
+    },
+    {
+      "role": "related-series-episode",
+      "title": "什么叫朋友圈仅大肥鱼可见",
+      "url": "https://www.bilibili.com/video/BV1RJxf69E7r/"
+    },
+    {
+      "role": "related-series-episode",
+      "title": "大肥鱼被做局了【bilibilionly同人扶持计划】",
+      "url": "https://www.bilibili.com/video/BV1xK4x6EE7V/"
+    }
+  ],
+  "playlistEvidence": {
+    "path": "content/research/2026-11-29/sifeng-campus-official-playlist.json",
+    "sha256": "2678f9847a75b7538d2d9795ba156d1bbd051e7cb3ca1aa36977f498fc214d15",
+    "kind": "browser-metadata-extract"
+  },
+  "playlistPosition": 9,
+  "statedEpisode": null
+}

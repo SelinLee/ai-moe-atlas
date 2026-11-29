@@ -1,0 +1,48 @@
+{
+  "url": "https://www.bilibili.com/video/BV1AHWo6ZEnc/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1AHWo6ZEnc",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T14:41:43.370Z",
+  "scope": "Bilibili official metadata verifies the upload, publisher and cumulative likes. The official playlist separately verifies its placement.",
+  "metadata": {
+    "bvid": "BV1AHWo6ZEnc",
+    "title": "大肥鱼被校长制裁了|《司凤校园》第15集【bilibilionly同人扶持计划】",
+    "owner": {
+      "name": "喏喏不糯糯",
+      "mid": 3546923493493081
+    },
+    "pubdate": 1794538800,
+    "duration": 87
+  },
+  "descriptionSha256": "a5a741f35cf14c24fe0c1fad2c06445628131bb5b0e1dcc8ebacbcbb70fae81b",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "喏喏不糯糯",
+      "url": "https://space.bilibili.com/3546923493493081"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "大肥鱼的司凤校园 · Bilibili playlist data",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Mf1gzkEew"
+    },
+    {
+      "role": "related-series-episode",
+      "title": "大肥鱼再也喝不到Claude的泡面汤了 |《司凤校园》第14集",
+      "url": "https://www.bilibili.com/video/BV1EZWU6wEm5/"
+    },
+    {
+      "role": "related-series-episode",
+      "title": "或许大肥鱼真的能匡扶汉室|《司凤校园》第16集【bilibili同人扶持计划】",
+      "url": "https://www.bilibili.com/video/BV14zWq6yEkq/"
+    }
+  ],
+  "playlistEvidence": {
+    "path": "content/research/2026-11-29/sifeng-campus-official-playlist.json",
+    "sha256": "2678f9847a75b7538d2d9795ba156d1bbd051e7cb3ca1aa36977f498fc214d15",
+    "kind": "browser-metadata-extract"
+  },
+  "playlistPosition": 14,
+  "statedEpisode": 15
+}

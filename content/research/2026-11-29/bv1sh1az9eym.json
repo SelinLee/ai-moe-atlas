@@ -1,0 +1,48 @@
+{
+  "url": "https://www.bilibili.com/video/BV1SH1Az9EYm/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SH1Az9EYm",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T14:40:07.409Z",
+  "scope": "Bilibili official metadata verifies the upload, publisher and cumulative likes. The official playlist separately verifies its placement.",
+  "metadata": {
+    "bvid": "BV1SH1Az9EYm",
+    "title": "大肥鱼捡到了哈基米的浮木 |《司凤校园》第26集【bilibilionly同人扶持计划】",
+    "owner": {
+      "name": "喏喏不糯糯",
+      "mid": 3546923493493081
+    },
+    "pubdate": 1795575600,
+    "duration": 80
+  },
+  "descriptionSha256": "cbe32278564948534ab7e36e9b6951baad2b12d6027b86dea629a27f2309c7ca",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "喏喏不糯糯",
+      "url": "https://space.bilibili.com/3546923493493081"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "大肥鱼的司凤校园 · Bilibili playlist data",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Mf1gzkEew"
+    },
+    {
+      "role": "related-series-episode",
+      "title": "大肥鱼吐槽扎啤作者不当人|《司凤校园》第25集【bilibilionly同人扶持计划】",
+      "url": "https://www.bilibili.com/video/BV1XByXzAEfy/"
+    },
+    {
+      "role": "related-series-episode",
+      "title": "大肥鱼再也不会分享滚木辣条给Claude了|《司凤校园》第27集【bilibilionly同人扶持计划】",
+      "url": "https://www.bilibili.com/video/BV1SmyCzNEvF/"
+    }
+  ],
+  "playlistEvidence": {
+    "path": "content/research/2026-11-29/sifeng-campus-official-playlist.json",
+    "sha256": "2678f9847a75b7538d2d9795ba156d1bbd051e7cb3ca1aa36977f498fc214d15",
+    "kind": "browser-metadata-extract"
+  },
+  "playlistPosition": 25,
+  "statedEpisode": 26
+}

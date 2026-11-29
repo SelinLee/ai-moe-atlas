@@ -34,8 +34,8 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [GLM the fox · ZCode](https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md) · [Claude “Xiao Ke” · deslop writing card](https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md) · [DeepSeek whale girl · QQ chat](https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md)
 
 <!-- category-picks:songs -->
-**[🎵 Songs](#songs)** · 250 tracks\
-[Humans Are Cats · Fat Fish cover](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [My Sorrow Is Made of Water · White Dragon Girl redraw](https://www.bilibili.com/video/BV14Cnu64ErL/) · [Tides and Your Sky · Original MV](https://www.bilibili.com/video/BV1FBxu68EVc/)
+**[🎵 Songs](#songs)** · 257 tracks\
+[Humans Are Cats · Fat Fish cover](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [My Sorrow Is Made of Water · White Dragon Girl redraw](https://www.bilibili.com/video/BV14Cnu64ErL/) · [Nice to Meet You, Long Time No See · Original MV](https://www.bilibili.com/video/BV1b5nh6dEkV/)
 
 <!-- category-picks:stickers -->
 **[🗨️ Stickers & reaction images](#stickers)** · 13 entries\
@@ -50,15 +50,15 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [AI GIRLS · First Meeting · Original Comic](https://www.bilibili.com/video/BV15Npa6zE44/) · [Kawamura · Yoshida’s Halloween](https://note.com/chatgpt_ysd/n/n43469edeace1) · [My Standard · One Script, Four Comics](https://note.com/my_standard_jp/n/n012413b0c29d)
 
 <!-- category-picks:animations -->
-**[🎬 Animation & fan videos](#animations)** · 1563 records\
-[What If the Chat Window Were Her Whole World?](https://www.bilibili.com/video/BV1xCai6aE9g/) · [Fat Fish’s Shared Apartment · Season 2 compilation](https://www.bilibili.com/video/BV14F1uzPEPH/) · [Choose Your Flagship AI Girl · Part 2](https://www.bilibili.com/video/BV1C9HQ6CErT/)
+**[🎬 Animation & fan videos](#animations)** · 1600 records\
+[What If the Chat Window Were Her Whole World?](https://www.bilibili.com/video/BV1xCai6aE9g/) · [Fat Fish’s Shared Apartment · Season 2 compilation](https://www.bilibili.com/video/BV14F1uzPEPH/) · [Fat Fish’s Sifeng School · First Playlist Entry](https://www.bilibili.com/video/BV1J3xL63Enn/)
 
 <!-- category-picks:desktop-pets -->
 **[🐾 Pets & interactive projects](#desktop-pets)** · 248 projects\
 [dsh-TUI · Deepy the Pixel Whale](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D coding companion](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Codex Pets · Five Original Pets](https://github.com/YaKun9/codex-pets/blob/03ca775063bc417bd987b9d58057c0cdd02d53ad/README.md)
 
 <!-- category-picks:sources -->
-**[📚 Creator works & sources](#sources)** · 313 sources\
+**[📚 Creator works & sources](#sources)** · 314 sources\
 [Shangshan · Whale Girl original](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini family illustration](https://www.bilibili.com/opus/1273349110528737288) · [My Standard · Five AI Characters and Their Roles](https://note.com/my_standard_jp/n/n5093ab750236)
 
 <a id="references"></a>
@@ -166,6 +166,8 @@ Compare how different authors write a character’s voice and reactions. Both ZC
 <a id="songs"></a>
 
 ### 🎵 Songs
+
+Added seven original songs. The complete MV and 56-second cut of Nice to Meet You, Long Time No See are listed together, plus a GLM fox-girl lyric MV for Mili’s `world.execute(me);`. [Nice to Meet You, Long Time No See](https://selinlee.github.io/ai-moe-atlas/en/songs/#nice-to-meet-you-long-time-no-see) · [Love Is Unavailable Today](https://selinlee.github.io/ai-moe-atlas/en/songs/#love-is-unavailable-today) · [Rice First, Compute Later](https://selinlee.github.io/ai-moe-atlas/en/songs/#rice-first-compute-later)
 
 Added four tracks, including two creator-released original MVs and fan versions of One Last Kiss and Happiness Magic. [Tides and Your Sky](https://selinlee.github.io/ai-moe-atlas/en/songs/#tides-and-your-sky) · [Turns Out I Can Too](https://selinlee.github.io/ai-moe-atlas/en/songs/#turns-out-i-can-too) · [One Last Kiss](https://selinlee.github.io/ai-moe-atlas/en/songs/#one-last-kiss)
 
@@ -327,6 +329,8 @@ Six Gemini side stories by 萤火之森QWQ have been verified, including the cre
 <a id="animations"></a>
 
 ### 🎬 Animation & fan videos
+
+Added 37 fan works, including the 27 uploads that complete the creator’s Sifeng School playlist. Refreshed 40 cumulative like counts. Eleven older uploads retain their last verified counts, and 16 pending uploads still lack valid counts. [Sifeng School in Playlist Order](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#sifeng-campus-official-playlist) · [Pending Uploads](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#pending-animation-evidence) · [Like Snapshot](content/research/2026-11-29/bilibili-cumulative-likes-november-29-sifeng-campus-and-original-songs.json)
 
 Added 22 fan works and refreshed 52 cumulative like counts. Completed 沉默寡言佰佰佰’s five-upload playlist. Sixteen pending uploads were rechecked and still await valid counts. [Five-Upload Collection](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1c9hq6cert) · [Pending Uploads](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#pending-animation-evidence) · [Like Snapshot](content/research/2026-11-29/bilibili-cumulative-likes-november-29-mysta-and-original-mvs.json)
 
@@ -511,6 +515,8 @@ The LFS hashes for all 106 Whale Girl animations in the pinned seven-character p
 <a id="sources"></a>
 
 ### 📚 Creator works & sources
+
+Lists 29 uploads in the creator’s playlist order and preserves episode numbers stated in the titles. [Complete Playlist Order and Bilibili Sources](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#sifeng-campus-official-playlist)
 
 Added two creator posts by the My Standard editorial team and verified ten image files from those posts. [Editorial Character Chart](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#my-standard-editorial-team-character-chart) · [Profile Revision Notes](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#my-standard-character-profiles-revision-notes)
 

@@ -34,8 +34,8 @@
 [GLM 狐娘 · ZCode 版](https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md) · [Claude 娘「小克」· deslop 執筆カード](https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md) · [DeepSeek クジラ娘 · QQ チャット版](https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md)
 
 <!-- category-picks:songs -->
-**[🎵 楽曲](#songs)** · 250 曲\
-[人は猫 · 大肥魚カバー](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [我的悲伤是水做的 · 白竜娘の描き直し](https://www.bilibili.com/video/BV14Cnu64ErL/) · [潮汐与你的晴空 · オリジナル MV](https://www.bilibili.com/video/BV1FBxu68EVc/)
+**[🎵 楽曲](#songs)** · 257 曲\
+[人は猫 · 大肥魚カバー](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [我的悲伤是水做的 · 白竜娘の描き直し](https://www.bilibili.com/video/BV14Cnu64ErL/) · [はじめまして、お久しぶり · オリジナル MV](https://www.bilibili.com/video/BV1b5nh6dEkV/)
 
 <!-- category-picks:stickers -->
 **[🗨️ スタンプとリアクション画像](#stickers)** · 13 件\
@@ -50,15 +50,15 @@
 [AI GIRLS · 初対面 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ · 吉田のハロウィン漫画](https://note.com/chatgpt_ysd/n/n43469edeace1) · [マイスタ編集部 · 同じ台本の漫画4本](https://note.com/my_standard_jp/n/n012413b0c29d)
 
 <!-- category-picks:animations -->
-**[🎬 アニメ・動画二次創作](#animations)** · 1563 件\
-[チャット画面が彼女の世界のすべてだったら](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大きな魚のシェア生活 · 第2期1〜6話まとめ](https://www.bilibili.com/video/BV14F1uzPEPH/) · [あなたの旗艦 AI 娘を選んで · 第2弾](https://www.bilibili.com/video/BV1C9HQ6CErT/)
+**[🎬 アニメ・動画二次創作](#animations)** · 1600 件\
+[チャット画面が彼女の世界のすべてだったら](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大きな魚のシェア生活 · 第2期1〜6話まとめ](https://www.bilibili.com/video/BV14F1uzPEPH/) · [大きな魚の司鳳学園 · シリーズ最初の投稿](https://www.bilibili.com/video/BV1J3xL63Enn/)
 
 <!-- category-picks:desktop-pets -->
 **[🐾 ペット・インタラクティブ作品](#desktop-pets)** · 248 プロジェクト\
 [dsh-TUI · ピクセルクジラ Deepy](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D コーディングペット](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Codex Pets · オリジナルペット5体](https://github.com/YaKun9/codex-pets/blob/03ca775063bc417bd987b9d58057c0cdd02d53ad/README.md)
 
 <!-- category-picks:sources -->
-**[📚 作者の作品と出典](#sources)** · 313 件\
+**[📚 作者の作品と出典](#sources)** · 314 件\
 [上善无形 · クジラ娘の原作](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini ファミリー集合絵](https://www.bilibili.com/opus/1273349110528737288) · [マイスタ編集部 · AI キャラクター5体の相関図](https://note.com/my_standard_jp/n/n5093ab750236)
 
 <a id="references"></a>
@@ -166,6 +166,8 @@ Tokentaker キャラクター設定 · [DeepSeek](https://selinlee.github.io/ai-
 <a id="songs"></a>
 
 ### 🎵 楽曲
+
+オリジナル曲7曲を追加。「はじめまして、お久しぶり」の完全版 MV と56秒版をまとめ、Mili の「world.execute(me);」に GLM 狐娘の歌詞 MV を追加。 [はじめまして、お久しぶり](https://selinlee.github.io/ai-moe-atlas/ja/songs/#nice-to-meet-you-long-time-no-see) · [今日はもう愛せない](https://selinlee.github.io/ai-moe-atlas/ja/songs/#love-is-unavailable-today) · [まずごはん、それから計算](https://selinlee.github.io/ai-moe-atlas/ja/songs/#rice-first-compute-later)
 
 作者公開のオリジナル MV 2本と、「One Last Kiss」「幸福魔法」の二次創作版を含む4曲を追加。 [潮汐与你的晴空](https://selinlee.github.io/ai-moe-atlas/ja/songs/#tides-and-your-sky) · [原来我也可以](https://selinlee.github.io/ai-moe-atlas/ja/songs/#turns-out-i-can-too) · [One Last Kiss](https://selinlee.github.io/ai-moe-atlas/ja/songs/#one-last-kiss)
 
@@ -327,6 +329,8 @@ Workfine の制作回顧、カワムラ と Ali の AI 4コマなど、作者の
 <a id="animations"></a>
 
 ### 🎬 アニメ・動画二次創作
+
+二次創作37件を追加し、そのうち27件で『大きな魚の司鳳学園』の公式シリーズを補完。既存40件の累計いいねを更新し、11件は前回確認できた数値を掲載。確認待ちの16件は今回も有効な数値を取得できなかった。 [司鳳学園 · シリーズ掲載順](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#sifeng-campus-official-playlist) · [確認待ちの投稿](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#pending-animation-evidence) · [いいね観測記録](content/research/2026-11-29/bilibili-cumulative-likes-november-29-sifeng-campus-and-original-songs.json)
 
 二次創作22件を追加し、既存52件の累計いいねを再計測。沉默寡言佰佰佰のシリーズ全5本を収録。確認待ちの16件は今回も有効ないいね数を取得できなかった。 [全5本の作品集](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1c9hq6cert) · [確認待ちの投稿](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#pending-animation-evidence) · [いいね観測記録](content/research/2026-11-29/bilibili-cumulative-likes-november-29-mysta-and-original-mvs.json)
 
@@ -511,6 +515,8 @@ Hermes ペットと macOS スプライト版などを固定版の資料ととも
 <a id="sources"></a>
 
 ### 📚 作者の作品と出典
+
+投稿者の掲載順で29本を記録。題名に記載された話数はそのまま使用。 [全投稿の掲載順と Bilibili の出典](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#sifeng-campus-official-playlist)
 
 マイスタ編集部の公開記事2本を追加し、掲載画像10点のファイルを照合。 [キャラクター相関図](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#my-standard-editorial-team-character-chart) · [自己紹介の改稿記録](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#my-standard-character-profiles-revision-notes)
 
