@@ -1,0 +1,201 @@
+{
+  "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1C714zyEpw",
+  "httpStatus": 200,
+  "accessedAt": "2026-11-29T15:01:23.553Z",
+  "scope": "Bilibili’s official view metadata reports the uploader, collection identifier and ordered member list. Where the films credit songs, the matched distributor listing and uploader attribution are recorded.",
+  "playlist": {
+    "bvid": "BV1C714zyEpw",
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1C714zyEpw",
+    "httpStatus": 200,
+    "code": 0,
+    "observedAt": "2026-11-29T15:01:23.553Z",
+    "title": "再见的意思是你好｜第三集 《小克 再见！》",
+    "aid": 117687673952565,
+    "publisher": "有鲷鱼烧吃吗",
+    "mid": 693260785,
+    "season": "D克小短片",
+    "seasonId": 9611434,
+    "seasonMid": 693260785,
+    "intro": "",
+    "declaredEpisodeCount": 3,
+    "episodes": [
+      {
+        "bvid": "BV1X3s26mEGp",
+        "title": "“那我们就不要变成这首歌”｜D克小短片第一集 《最佳损友》"
+      },
+      {
+        "bvid": "BV1pRsi6BE3g",
+        "title": "大肥鱼和Claude大小姐的一日vlog｜第二集 《尾班船》"
+      },
+      {
+        "bvid": "BV1C714zyEpw",
+        "title": "小克 再见！"
+      }
+    ]
+  },
+  "members": [
+    {
+      "bvid": "BV1X3s26mEGp",
+      "title": "“那我们就不要变成这首歌”｜D克小短片第一集 《最佳损友》",
+      "position": 1,
+      "url": "https://www.bilibili.com/video/BV1X3s26mEGp/",
+      "sourceTitle": "“那我们就不要变成这首歌”｜第一集 《最佳损友》"
+    },
+    {
+      "bvid": "BV1pRsi6BE3g",
+      "title": "大肥鱼和Claude大小姐的一日vlog｜第二集 《尾班船》",
+      "position": 2,
+      "url": "https://www.bilibili.com/video/BV1pRsi6BE3g/",
+      "sourceTitle": "大肥鱼和Claude大小姐的一日vlog｜第二集 《尾班船》"
+    },
+    {
+      "bvid": "BV1C714zyEpw",
+      "title": "小克 再见！",
+      "position": 3,
+      "url": "https://www.bilibili.com/video/BV1C714zyEpw/",
+      "sourceTitle": "再见的意思是你好｜第三集 《小克 再见！》"
+    }
+  ],
+  "relations": [
+    {
+      "role": "ordered-playlist-entry",
+      "title": "1. “那我们就不要变成这首歌”｜D克小短片第一集 《最佳损友》",
+      "url": "https://www.bilibili.com/video/BV1X3s26mEGp/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "2. 大肥鱼和Claude大小姐的一日vlog｜第二集 《尾班船》",
+      "url": "https://www.bilibili.com/video/BV1pRsi6BE3g/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "3. 小克 再见！",
+      "url": "https://www.bilibili.com/video/BV1C714zyEpw/"
+    },
+    {
+      "role": "credited-background-music",
+      "title": "陳奕迅 · 最佳損友",
+      "url": "https://music.apple.com/hk/album/%E6%9C%80%E4%BD%B3%E6%90%8D%E5%8F%8B/1442912707?i=1442913348"
+    },
+    {
+      "role": "credited-background-music",
+      "title": "王菲 · 夢中人",
+      "url": "https://music.apple.com/hk/album/%E5%A4%A2%E4%B8%AD%E4%BA%BA/1443302914?i=1443303431"
+    },
+    {
+      "role": "credited-background-music",
+      "title": "陳奕迅 · 落花流水",
+      "url": "https://music.apple.com/hk/album/%E8%90%BD%E8%8A%B1%E6%B5%81%E6%B0%B4/1442912707?i=1442913410"
+    },
+    {
+      "role": "credited-background-music",
+      "title": "陳奕迅 · 歲月如歌",
+      "url": "https://music.apple.com/hk/album/%E6%AD%B2%E6%9C%88%E5%A6%82%E6%AD%8C/542676848?i=542677437"
+    },
+    {
+      "role": "uploader-profile",
+      "title": "有鲷鱼烧吃吗",
+      "url": "https://space.bilibili.com/693260785"
+    }
+  ],
+  "soundtracks": {
+    "tracks": [
+      {
+        "bvid": "BV1X3s26mEGp",
+        "track": {
+          "artistName": "陳奕迅",
+          "trackName": "最佳損友",
+          "trackId": 1442913348,
+          "trackViewUrl": "https://music.apple.com/hk/album/%E6%9C%80%E4%BD%B3%E6%90%8D%E5%8F%8B/1442912707?i=1442913348&uo=4",
+          "collectionName": "Life Continues",
+          "collectionViewUrl": "https://music.apple.com/hk/album/%E6%9C%80%E4%BD%B3%E6%90%8D%E5%8F%8B/1442912707?i=1442913348&uo=4",
+          "releaseDate": "2006-02-18T12:00:00Z"
+        },
+        "releaseUrl": "https://music.apple.com/hk/album/%E6%9C%80%E4%BD%B3%E6%90%8D%E5%8F%8B/1442912707?i=1442913348",
+        "distributorEvidence": {
+          "url": "https://itunes.apple.com/search?term=%E9%99%B3%E5%A5%95%E8%BF%85+%E6%9C%80%E4%BD%B3%E6%90%8D%E5%8F%8B&entity=song&country=hk&limit=20",
+          "httpStatus": 200,
+          "observedAt": "2026-11-29T15:02:02.891Z",
+          "bodySha256": "bea5bcc6f2f62dee8fe33b0b7909892ac88d6ecb9a50bd09d8f1c3d23c615825"
+        }
+      },
+      {
+        "bvid": "BV1pRsi6BE3g",
+        "track": {
+          "artistName": "王菲",
+          "trackName": "夢中人",
+          "trackId": 1443303431,
+          "trackViewUrl": "https://music.apple.com/hk/album/%E5%A4%A2%E4%B8%AD%E4%BA%BA/1443302914?i=1443303431&uo=4",
+          "collectionName": "胡思亂想",
+          "collectionViewUrl": "https://music.apple.com/hk/album/%E5%A4%A2%E4%B8%AD%E4%BA%BA/1443302914?i=1443303431&uo=4",
+          "releaseDate": "1994-06-29T12:00:00Z"
+        },
+        "releaseUrl": "https://music.apple.com/hk/album/%E5%A4%A2%E4%B8%AD%E4%BA%BA/1443302914?i=1443303431",
+        "distributorEvidence": {
+          "url": "https://itunes.apple.com/search?term=%E7%8E%8B%E8%8F%B2+%E5%A4%A2%E4%B8%AD%E4%BA%BA&entity=song&country=hk&limit=25",
+          "httpStatus": 200,
+          "observedAt": "2026-11-29T15:05:24.412Z",
+          "bodySha256": "0fd935282d3a5691895aa481066922e78cece13ee901ab393d750d8dc81a69e0"
+        }
+      },
+      {
+        "bvid": "BV1pRsi6BE3g",
+        "track": {
+          "artistName": "陳奕迅",
+          "trackName": "落花流水",
+          "trackId": 1442913410,
+          "trackViewUrl": "https://music.apple.com/hk/album/%E8%90%BD%E8%8A%B1%E6%B5%81%E6%B0%B4/1442912707?i=1442913410&uo=4",
+          "collectionName": "Life Continues",
+          "collectionViewUrl": "https://music.apple.com/hk/album/%E8%90%BD%E8%8A%B1%E6%B5%81%E6%B0%B4/1442912707?i=1442913410&uo=4",
+          "releaseDate": "2006-02-18T12:00:00Z"
+        },
+        "releaseUrl": "https://music.apple.com/hk/album/%E8%90%BD%E8%8A%B1%E6%B5%81%E6%B0%B4/1442912707?i=1442913410",
+        "distributorEvidence": {
+          "url": "https://itunes.apple.com/search?term=%E9%99%B3%E5%A5%95%E8%BF%85+%E8%90%BD%E8%8A%B1%E6%B5%81%E6%B0%B4&entity=song&country=hk&limit=25",
+          "httpStatus": 200,
+          "observedAt": "2026-11-29T15:05:24.295Z",
+          "bodySha256": "b2fb6d6e4a8736aa9b35df4754e72b637311cfbadbc1326815901cd4e3b578fb"
+        }
+      },
+      {
+        "bvid": "BV1C714zyEpw",
+        "track": {
+          "artistName": "陳奕迅",
+          "trackName": "歲月如歌",
+          "trackId": 542677437,
+          "trackViewUrl": "https://music.apple.com/hk/album/%E6%AD%B2%E6%9C%88%E5%A6%82%E6%AD%8C/542676848?i=542677437&uo=4",
+          "collectionName": "Live for Today",
+          "collectionViewUrl": "https://music.apple.com/hk/album/%E6%AD%B2%E6%9C%88%E5%A6%82%E6%AD%8C/542676848?i=542677437&uo=4",
+          "releaseDate": "2003-07-22T12:00:00Z"
+        },
+        "releaseUrl": "https://music.apple.com/hk/album/%E6%AD%B2%E6%9C%88%E5%A6%82%E6%AD%8C/542676848?i=542677437",
+        "distributorEvidence": {
+          "url": "https://itunes.apple.com/search?term=%E9%99%B3%E5%A5%95%E8%BF%85+%E6%AD%B2%E6%9C%88%E5%A6%82%E6%AD%8C&entity=song&country=hk&limit=20",
+          "httpStatus": 200,
+          "observedAt": "2026-11-29T15:02:02.938Z",
+          "bodySha256": "dd6bc48324beb9ba8219acb1606081c3fad69aabb25555be370fa1bf35389efc"
+        }
+      }
+    ],
+    "uploaderDescriptions": [
+      {
+        "bvid": "BV1X3s26mEGp",
+        "descriptionSha256": "eebb2761667219b6a0d5bb7cab2a3553eadf4f4a55f5a4544327865b3c087904",
+        "observedAt": "2026-11-29T15:01:40.045Z"
+      },
+      {
+        "bvid": "BV1pRsi6BE3g",
+        "descriptionSha256": "6f3e8ec2f780893d9f582da8df8202b5ae3a0c8d5480a1483b1e8c5dd4e06920",
+        "observedAt": "2026-11-29T15:03:59.860Z"
+      },
+      {
+        "bvid": "BV1C714zyEpw",
+        "retainedDescriptionEvidence": {
+          "path": "content/research/2026-11-29/bv1c714zyepw.json",
+          "sha256": "eac5e942413825ccb6b7984d5c3e52249a10610e85343abebaf364da16fedd3e",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    ]
+  }
+}

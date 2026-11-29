@@ -1,0 +1,47 @@
+{
+  "url": "https://www.bilibili.com/video/BV1X3s26mEGp/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1X3s26mEGp",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:01:40.045Z",
+  "scope": "Bilibili official view metadata verifies the upload, uploader and cumulative likes. Attributions follow the original upload description.",
+  "metadata": {
+    "bvid": "BV1X3s26mEGp",
+    "title": "“那我们就不要变成这首歌”｜第一集 《最佳损友》",
+    "owner": {
+      "name": "有鲷鱼烧吃吗",
+      "mid": 693260785
+    },
+    "pubdate": 1794971841,
+    "duration": 168
+  },
+  "descriptionSha256": "eebb2761667219b6a0d5bb7cab2a3553eadf4f4a55f5a4544327865b3c087904",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "有鲷鱼烧吃吗",
+      "url": "https://space.bilibili.com/693260785"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "D克小短片 · Bilibili playlist data",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1C714zyEpw"
+    },
+    {
+      "role": "related-series-episode",
+      "title": "大肥鱼和Claude大小姐的一日vlog｜第二集 《尾班船》",
+      "url": "https://www.bilibili.com/video/BV1pRsi6BE3g/"
+    },
+    {
+      "role": "credited-background-music",
+      "title": "陳奕迅 · 最佳損友",
+      "url": "https://music.apple.com/hk/album/%E6%9C%80%E4%BD%B3%E6%90%8D%E5%8F%8B/1442912707?i=1442913348"
+    }
+  ],
+  "playlistEvidence": {
+    "path": "content/research/2026-11-29/dk-short-films-official-playlist.json",
+    "sha256": "62c2515a6e03be6d9cb18b6a65b3f22d2d24b6100076252e1d31c42c76c1a41d",
+    "kind": "browser-metadata-extract"
+  },
+  "playlistPosition": 1
+}

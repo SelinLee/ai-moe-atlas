@@ -1,0 +1,42 @@
+{
+  "url": "https://www.bilibili.com/video/BV1qjyWzREt5/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1qjyWzREt5",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T15:01:40.189Z",
+  "scope": "Bilibili official view metadata verifies the upload, uploader and cumulative likes. Attributions follow the original upload description.",
+  "metadata": {
+    "bvid": "BV1qjyWzREt5",
+    "title": "大肥鱼这下可玩大了~",
+    "owner": {
+      "name": "软乎乎-_-",
+      "mid": 3493085224896657
+    },
+    "pubdate": 1795167139,
+    "duration": 29
+  },
+  "descriptionSha256": "4e89fbc64fb5bacd2a4a8dfb61e25aeaf3d5781b922577aa0a62ff139a69cca6",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "软乎乎-_-",
+      "url": "https://space.bilibili.com/3493085224896657"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "鲸克拉？！ · Bilibili playlist data",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Sx1NzfEMM"
+    },
+    {
+      "role": "related-series-episode",
+      "title": "大肥鱼这下可玩大了~（2）",
+      "url": "https://www.bilibili.com/video/BV13dyBzsE2j/"
+    }
+  ],
+  "playlistEvidence": {
+    "path": "content/research/2026-11-29/whalekela-official-playlist.json",
+    "sha256": "f85cc0e4d937927c6f2e254ddf641b8d847b807c782af070ecad9cb52c28b2bd",
+    "kind": "browser-metadata-extract"
+  },
+  "playlistPosition": 1
+}

@@ -1,0 +1,113 @@
+{
+  "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Sx1NzfEMM",
+  "httpStatus": 200,
+  "accessedAt": "2026-11-29T15:01:23.994Z",
+  "scope": "Bilibili’s official view metadata reports the uploader, collection identifier and ordered member list. Where the films credit songs, the matched distributor listing and uploader attribution are recorded.",
+  "playlist": {
+    "bvid": "BV1Sx1NzfEMM",
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Sx1NzfEMM",
+    "httpStatus": 200,
+    "code": 0,
+    "observedAt": "2026-11-29T15:01:23.994Z",
+    "title": "大肥鱼这下可玩大了～（4）",
+    "aid": 117692774227691,
+    "publisher": "软乎乎-_-",
+    "mid": 3493085224896657,
+    "season": "鲸克拉？！",
+    "seasonId": 9651126,
+    "seasonMid": 3493085224896657,
+    "intro": "大肥鱼和小克的日常生活",
+    "declaredEpisodeCount": 5,
+    "episodes": [
+      {
+        "bvid": "BV1qjyWzREt5",
+        "title": "大肥鱼这下可玩大了~"
+      },
+      {
+        "bvid": "BV13dyBzsE2j",
+        "title": "大肥鱼这下可玩大了~（2）"
+      },
+      {
+        "bvid": "BV1VS1HzEEgN",
+        "title": "大肥鱼这下可玩大了～（3）"
+      },
+      {
+        "bvid": "BV1Sx1NzfEMM",
+        "title": "大肥鱼这下可玩大了～（4）"
+      },
+      {
+        "bvid": "BV1EN15zKExf",
+        "title": "大肥鱼这下可玩大了～（5）"
+      }
+    ]
+  },
+  "members": [
+    {
+      "bvid": "BV1qjyWzREt5",
+      "title": "大肥鱼这下可玩大了~",
+      "position": 1,
+      "url": "https://www.bilibili.com/video/BV1qjyWzREt5/",
+      "sourceTitle": "大肥鱼这下可玩大了~"
+    },
+    {
+      "bvid": "BV13dyBzsE2j",
+      "title": "大肥鱼这下可玩大了~（2）",
+      "position": 2,
+      "url": "https://www.bilibili.com/video/BV13dyBzsE2j/",
+      "sourceTitle": "大肥鱼这下可玩大了~（2）"
+    },
+    {
+      "bvid": "BV1VS1HzEEgN",
+      "title": "大肥鱼这下可玩大了～（3）",
+      "position": 3,
+      "url": "https://www.bilibili.com/video/BV1VS1HzEEgN/",
+      "sourceTitle": "大肥鱼这下可玩大了～（3）"
+    },
+    {
+      "bvid": "BV1Sx1NzfEMM",
+      "title": "大肥鱼这下可玩大了～（4）",
+      "position": 4,
+      "url": "https://www.bilibili.com/video/BV1Sx1NzfEMM/",
+      "sourceTitle": "大肥鱼这下可玩大了～（4）"
+    },
+    {
+      "bvid": "BV1EN15zKExf",
+      "title": "大肥鱼这下可玩大了～（5）",
+      "position": 5,
+      "url": "https://www.bilibili.com/video/BV1EN15zKExf/",
+      "sourceTitle": "大肥鱼这下可玩大了～（5）"
+    }
+  ],
+  "relations": [
+    {
+      "role": "ordered-playlist-entry",
+      "title": "1. 大肥鱼这下可玩大了~",
+      "url": "https://www.bilibili.com/video/BV1qjyWzREt5/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "2. 大肥鱼这下可玩大了~（2）",
+      "url": "https://www.bilibili.com/video/BV13dyBzsE2j/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "3. 大肥鱼这下可玩大了～（3）",
+      "url": "https://www.bilibili.com/video/BV1VS1HzEEgN/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "4. 大肥鱼这下可玩大了～（4）",
+      "url": "https://www.bilibili.com/video/BV1Sx1NzfEMM/"
+    },
+    {
+      "role": "ordered-playlist-entry",
+      "title": "5. 大肥鱼这下可玩大了～（5）",
+      "url": "https://www.bilibili.com/video/BV1EN15zKExf/"
+    },
+    {
+      "role": "uploader-profile",
+      "title": "软乎乎-_-",
+      "url": "https://space.bilibili.com/3493085224896657"
+    }
+  ]
+}

@@ -34,8 +34,8 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [GLM the fox · ZCode](https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md) · [Claude “Xiao Ke” · deslop writing card](https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md) · [DeepSeek whale girl · QQ chat](https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md)
 
 <!-- category-picks:songs -->
-**[🎵 Songs](#songs)** · 262 tracks\
-[Humans Are Cats · Fat Fish cover](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [My Sorrow Is Made of Water · White Dragon Girl redraw](https://www.bilibili.com/video/BV14Cnu64ErL/) · [Double Image · Miao Ximiao’s Original MV](https://www.bilibili.com/video/BV12MsB6mEvW/)
+**[🎵 Songs](#songs)** · 264 tracks\
+[Humans Are Cats · Fat Fish cover](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [My Sorrow Is Made of Water · White Dragon Girl redraw](https://www.bilibili.com/video/BV14Cnu64ErL/) · [Bad Girl Grok · Original Fan Song](https://www.bilibili.com/video/BV1vVWH6jEe5/)
 
 <!-- category-picks:stickers -->
 **[🗨️ Stickers & reaction images](#stickers)** · 13 entries\
@@ -50,15 +50,15 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [AI GIRLS · First Meeting · Original Comic](https://www.bilibili.com/video/BV15Npa6zE44/) · [Kawamura · Yoshida’s Halloween](https://note.com/chatgpt_ysd/n/n43469edeace1) · [My Standard · One Script, Four Comics](https://note.com/my_standard_jp/n/n012413b0c29d)
 
 <!-- category-picks:animations -->
-**[🎬 Animation & fan videos](#animations)** · 1621 records\
-[What If the Chat Window Were Her Whole World?](https://www.bilibili.com/video/BV1xCai6aE9g/) · [Fat Fish’s Shared Apartment · Season 2 compilation](https://www.bilibili.com/video/BV14F1uzPEPH/) · [Goodbye Means Hello · Episode 3](https://www.bilibili.com/video/BV1C714zyEpw/)
+**[🎬 Animation & fan videos](#animations)** · 1643 records\
+[What If the Chat Window Were Her Whole World?](https://www.bilibili.com/video/BV1xCai6aE9g/) · [Fat Fish’s Shared Apartment · Season 2 compilation](https://www.bilibili.com/video/BV14F1uzPEPH/) · [Ninety Days · Episode 1 · Best Bad Friends](https://www.bilibili.com/video/BV1X3s26mEGp/)
 
 <!-- category-picks:desktop-pets -->
 **[🐾 Pets & interactive projects](#desktop-pets)** · 251 projects\
 [dsh-TUI · Deepy the Pixel Whale](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D coding companion](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Qibai · Windows Dragon-Girl Companion](https://github.com/Al111vin/Codex-desktop-Pet/blob/a52ca11b3112769725c68ea34ccda3f8f36db7b1/README.md)
 
 <!-- category-picks:sources -->
-**[📚 Creator works & sources](#sources)** · 315 sources\
+**[📚 Creator works & sources](#sources)** · 317 sources\
 [Shangshan · Whale Girl original](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini family illustration](https://www.bilibili.com/opus/1273349110528737288) · [Miao Ximiao · Creator Profile](https://space.bilibili.com/3707030481143963)
 
 <a id="references"></a>
@@ -168,6 +168,8 @@ Compare how different authors write a character’s voice and reactions. Both ZC
 <a id="songs"></a>
 
 ### 🎵 Songs
+
+Added Bad Girl Grok and the Island Villa Days demo. The Ninety Days playlist links to release pages for the four credited songs. [Bad Girl Grok](https://selinlee.github.io/ai-moe-atlas/en/songs/#bad-girl-grok) · [Island Villa Days](https://selinlee.github.io/ai-moe-atlas/en/songs/#island-villa-days-demo)
 
 Added five songs, including Double Image by Miao Ximiao, Little Deep by Torasemide and A Whale’s Pastorale by 伏生花. [Double Image](https://selinlee.github.io/ai-moe-atlas/en/songs/#double-image-miao-ximiao) · [Little Deep · Her Confession](https://selinlee.github.io/ai-moe-atlas/en/songs/#little-deep-her-confession) · [A Whale’s Pastorale](https://selinlee.github.io/ai-moe-atlas/en/songs/#whales-pastorale)
 
@@ -333,6 +335,8 @@ Six Gemini side stories by 萤火之森QWQ have been verified, including the cre
 <a id="animations"></a>
 
 ### 🎬 Animation & fan videos
+
+Added 22 fan works and refreshed 51 cumulative like counts. Completed the original Bilibili playlist order for eight D-Ke Shorts and Whalekela?! uploads. Sixteen pending uploads still lack valid counts. [Ninety Days · Three Episodes and Music](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#dk-short-films-official-playlist) · [Whalekela?! · Five Uploads](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#whalekela-official-playlist) · [Like Snapshot](content/research/2026-11-29/bilibili-cumulative-likes-november-29-ninety-days-and-whalekela.json)
 
 Added 21 fan works and refreshed 46 cumulative like counts. Recorded public-page status for two pending uploads that still lack valid counts. [Goodbye, Claude](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1c714zyepw) · [Pending Uploads](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#pending-animation-evidence) · [Like Snapshot](content/research/2026-11-29/bilibili-cumulative-likes-november-29-qibai-and-miao-mvs.json)
 

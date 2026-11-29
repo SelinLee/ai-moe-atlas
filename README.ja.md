@@ -34,8 +34,8 @@
 [GLM 狐娘 · ZCode 版](https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md) · [Claude 娘「小克」· deslop 執筆カード](https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md) · [DeepSeek クジラ娘 · QQ チャット版](https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md)
 
 <!-- category-picks:songs -->
-**[🎵 楽曲](#songs)** · 262 曲\
-[人は猫 · 大肥魚カバー](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [我的悲伤是水做的 · 白竜娘の描き直し](https://www.bilibili.com/video/BV14Cnu64ErL/) · [重影 · 苗汐妙のオリジナル MV](https://www.bilibili.com/video/BV12MsB6mEvW/)
+**[🎵 楽曲](#songs)** · 264 曲\
+[人は猫 · 大肥魚カバー](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [我的悲伤是水做的 · 白竜娘の描き直し](https://www.bilibili.com/video/BV14Cnu64ErL/) · [バッドガール Grok · オリジナルファン曲](https://www.bilibili.com/video/BV1vVWH6jEe5/)
 
 <!-- category-picks:stickers -->
 **[🗨️ スタンプとリアクション画像](#stickers)** · 13 件\
@@ -50,15 +50,15 @@
 [AI GIRLS · 初対面 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ · 吉田のハロウィン漫画](https://note.com/chatgpt_ysd/n/n43469edeace1) · [マイスタ編集部 · 同じ台本の漫画4本](https://note.com/my_standard_jp/n/n012413b0c29d)
 
 <!-- category-picks:animations -->
-**[🎬 アニメ・動画二次創作](#animations)** · 1621 件\
-[チャット画面が彼女の世界のすべてだったら](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大きな魚のシェア生活 · 第2期1〜6話まとめ](https://www.bilibili.com/video/BV14F1uzPEPH/) · [さようならはこんにちは · 第3話](https://www.bilibili.com/video/BV1C714zyEpw/)
+**[🎬 アニメ・動画二次創作](#animations)** · 1643 件\
+[チャット画面が彼女の世界のすべてだったら](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大きな魚のシェア生活 · 第2期1〜6話まとめ](https://www.bilibili.com/video/BV14F1uzPEPH/) · [『九十日』第1話 · 最佳損友](https://www.bilibili.com/video/BV1X3s26mEGp/)
 
 <!-- category-picks:desktop-pets -->
 **[🐾 ペット・インタラクティブ作品](#desktop-pets)** · 251 プロジェクト\
 [dsh-TUI · ピクセルクジラ Deepy](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D コーディングペット](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [綺白 · Windows の竜娘ペット](https://github.com/Al111vin/Codex-desktop-Pet/blob/a52ca11b3112769725c68ea34ccda3f8f36db7b1/README.md)
 
 <!-- category-picks:sources -->
-**[📚 作者の作品と出典](#sources)** · 315 件\
+**[📚 作者の作品と出典](#sources)** · 317 件\
 [上善无形 · クジラ娘の原作](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini ファミリー集合絵](https://www.bilibili.com/opus/1273349110528737288) · [苗汐妙 · 投稿者プロフィール](https://space.bilibili.com/3707030481143963)
 
 <a id="references"></a>
@@ -168,6 +168,8 @@ Tokentaker キャラクター設定 · [DeepSeek](https://selinlee.github.io/ai-
 <a id="songs"></a>
 
 ### 🎵 楽曲
+
+「バッドガール Grok」と「島の別荘の日常」のデモを追加。『九十日』のシリーズ項目から、記載された劇中曲4曲の配信先へ移動できる。 [バッドガール Grok](https://selinlee.github.io/ai-moe-atlas/ja/songs/#bad-girl-grok) · [島の別荘の日常](https://selinlee.github.io/ai-moe-atlas/ja/songs/#island-villa-days-demo)
 
 苗汐妙の「重影」、Torasemide の「Little Deep」、伏生花 の「クジラの牧歌」など5曲を追加。 [重影](https://selinlee.github.io/ai-moe-atlas/ja/songs/#double-image-miao-ximiao) · [Little Deep · 彼女の告白](https://selinlee.github.io/ai-moe-atlas/ja/songs/#little-deep-her-confession) · [クジラの牧歌](https://selinlee.github.io/ai-moe-atlas/ja/songs/#whales-pastorale)
 
@@ -333,6 +335,8 @@ Workfine の制作回顧、カワムラ と Ali の AI 4コマなど、作者の
 <a id="animations"></a>
 
 ### 🎬 アニメ・動画二次創作
+
+二次創作22件を追加し、既存51件の累計いいねを更新。『Dクロー短編』と『鯨克拉？！』の計8本を投稿者の掲載順で収録。確認待ちの16件は今回も有効な数値を取得できなかった。 [九十日 · 全3話と劇中曲](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#dk-short-films-official-playlist) · [鯨克拉？！· 全5本](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#whalekela-official-playlist) · [いいね観測記録](content/research/2026-11-29/bilibili-cumulative-likes-november-29-ninety-days-and-whalekela.json)
 
 二次創作21件を追加し、既存46件の累計いいねを更新。有効な数値を取得できなかった確認待ち2件について公開ページの状況を記録。 [小クロー、さようなら](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1c714zyepw) · [確認待ちの投稿](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#pending-animation-evidence) · [いいね観測記録](content/research/2026-11-29/bilibili-cumulative-likes-november-29-qibai-and-miao-mvs.json)
 

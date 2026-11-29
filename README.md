@@ -34,8 +34,8 @@
 [GLM 狐娘 · ZCode 版](https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md) · [Claude 娘「小克」· deslop 写作卡](https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md) · [DeepSeek 大肥鱼 · QQ 聊天版](https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md)
 
 <!-- category-picks:songs -->
-**[🎵 歌曲](#songs)** · 262 首曲目\
-[人是猫 · 大肥鱼翻唱](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [我的悲伤是水做的 · 白龙娘重绘](https://www.bilibili.com/video/BV14Cnu64ErL/) · [重影 · 苗汐妙原创 MV](https://www.bilibili.com/video/BV12MsB6mEvW/)
+**[🎵 歌曲](#songs)** · 264 首曲目\
+[人是猫 · 大肥鱼翻唱](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [我的悲伤是水做的 · 白龙娘重绘](https://www.bilibili.com/video/BV14Cnu64ErL/) · [坏女孩 Grok · 原创同人曲](https://www.bilibili.com/video/BV1vVWH6jEe5/)
 
 <!-- category-picks:stickers -->
 **[🗨️ 表情包与反应图](#stickers)** · 13 条记录\
@@ -50,15 +50,15 @@
 [AI GIRLS · 初见 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ ·《吉田的万圣节》](https://note.com/chatgpt_ysd/n/n43469edeace1) · [マイスタ编辑部 · 同一剧本四版漫画](https://note.com/my_standard_jp/n/n012413b0c29d)
 
 <!-- category-picks:animations -->
-**[🎬 动画与视频二创](#animations)** · 1621 条记录\
-[如果聊天窗口就是她的整个世界](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大肥鱼的合租日常 · 第二季 1–6 集合集](https://www.bilibili.com/video/BV14F1uzPEPH/) · [再见的意思是你好 · 第 3 集](https://www.bilibili.com/video/BV1C714zyEpw/)
+**[🎬 动画与视频二创](#animations)** · 1643 条记录\
+[如果聊天窗口就是她的整个世界](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大肥鱼的合租日常 · 第二季 1–6 集合集](https://www.bilibili.com/video/BV14F1uzPEPH/) · [《九十日》第 1 集 · 最佳损友](https://www.bilibili.com/video/BV1X3s26mEGp/)
 
 <!-- category-picks:desktop-pets -->
 **[🐾 桌宠与交互项目](#desktop-pets)** · 251 个项目\
 [dsh-TUI · Deepy 像素鲸鱼](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D 编程桌宠](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [绮白 · Windows 龙女桌宠](https://github.com/Al111vin/Codex-desktop-Pet/blob/a52ca11b3112769725c68ea34ccda3f8f36db7b1/README.md)
 
 <!-- category-picks:sources -->
-**[📚 作者作品与出处](#sources)** · 315 条来源\
+**[📚 作者作品与出处](#sources)** · 317 条来源\
 [上善无形 · 鲸鱼娘原作](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini 家族合照](https://www.bilibili.com/opus/1273349110528737288) · [鲸鱼娘苗汐妙 · 作者主页](https://space.bilibili.com/3707030481143963)
 
 <a id="references"></a>
@@ -168,6 +168,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 <a id="songs"></a>
 
 ### 🎵 歌曲
+
+新增《坏女孩 Grok》和《海岛别墅日常》试听。在《九十日》的合集条目中，前往原帖标注的四首配乐发行页。 [坏女孩 Grok](https://selinlee.github.io/ai-moe-atlas/zh/songs/#bad-girl-grok) · [海岛别墅日常](https://selinlee.github.io/ai-moe-atlas/zh/songs/#island-villa-days-demo)
 
 新增 5 首作品，包含苗汐妙的《重影》、Torasemide 的《Little Deep · 她的自白》和伏生花的《鲸鱼的牧歌》。 [重影](https://selinlee.github.io/ai-moe-atlas/zh/songs/#double-image-miao-ximiao) · [Little Deep · 她的自白](https://selinlee.github.io/ai-moe-atlas/zh/songs/#little-deep-her-confession) · [鲸鱼的牧歌](https://selinlee.github.io/ai-moe-atlas/zh/songs/#whales-pastorale)
 
@@ -333,6 +335,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 <a id="animations"></a>
 
 ### 🎬 动画与视频二创
+
+新增 22 条二创，补测 51 条旧作的累计点赞。按作者合集顺序补齐《D克小短片》和《鲸克拉？！》共八支投稿。16 条待核投稿复查仍无有效点赞。 [九十日 · 三集及配乐](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#dk-short-films-official-playlist) · [鲸克拉？！· 五支投稿](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#whalekela-official-playlist) · [本批点赞快照](content/research/2026-11-29/bilibili-cumulative-likes-november-29-ninety-days-and-whalekela.json)
 
 新增 21 条二创，补测 46 条旧作的累计点赞。为两条仍缺有效点赞的投稿补记公开页面状态。 [小克再见](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1c714zyepw) · [待核列表](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#pending-animation-evidence) · [本批点赞快照](content/research/2026-11-29/bilibili-cumulative-likes-november-29-qibai-and-miao-mvs.json)
 
