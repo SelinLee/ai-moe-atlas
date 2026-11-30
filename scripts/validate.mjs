@@ -1,4 +1,5 @@
 import { readFile,readdir,access } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
 import { assertSource,sha256 } from './lib/policy.mjs';
 import { assertUsageReview } from '../src/lib/usage-policy.mjs';
 import { assertCandidateReport } from './lib/candidates.mjs';
@@ -12,14 +13,19 @@ console.log(`Validated ${interactiveStars.length} ranked GitHub Star observation
 
 const categoryArtworkLicenses=new Set([
   'https://creativecommons.org/licenses/by-nc-sa/4.0/',
+  'https://creativecommons.org/licenses/by-nc/4.0/',
   'https://creativecommons.org/licenses/by/4.0/',
   'https://creativecommons.org/publicdomain/zero/1.0/',
+  'https://opensource.org/license/mit/',
 ]);
 const categoryArtwork=JSON.parse(await readFile('content/category-preview-artwork.json','utf8'));
 if (categoryArtwork.schemaVersion !== 1 || categoryArtwork.scope !== 'noncommercial-category-display') {
   throw new Error('Invalid category artwork scope');
 }
-for (const {id,target,credit,source,terms,license,original,preview,notices=[]} of categoryArtwork.assets) {
+const coverTargets=new Set();
+const coverAssets=new Map();
+for (const asset of categoryArtwork.assets) {
+  const {id,target,credit,source,terms,license,original,preview,notices=[]}=asset;
   const {commit,sourceSha256,format} = source;
   if (!/^[a-z0-9-]+$/.test(id) || !/^[a-f0-9]{40}$/.test(commit) ||
       !['webp','png'].includes(format) || !source.rawUrl.endsWith(`.${format}`) ||
@@ -27,17 +33,27 @@ for (const {id,target,credit,source,terms,license,original,preview,notices=[]} o
       !terms.includes(`/blob/${commit}/`)) {
     throw new Error(`Category artwork must retain pinned sources: ${id}`);
   }
-  if (!credit?.trim() || !resources.records.some(record => record.id === target) ||
+  if (coverAssets.has(id) || coverTargets.has(target) || !credit?.trim() || !resources.records.some(record => record.id === target) ||
       !categoryArtworkLicenses.has(license) ||
       preview.parentSha256 !== sourceSha256 || original.sha256 !== sourceSha256) {
     throw new Error(`Category artwork attribution or provenance mismatch: ${id}`);
   }
+  coverTargets.add(target);
+  coverAssets.set(id,asset);
   for (const [name,file] of [['original',original],['preview',preview]]) {
     const extension = name === 'original' ? format : 'webp';
     const path = `category-previews/${id}/${name}.${extension}`;
-    if (file.path !== path || sha256(await readFile(`public/${path}`)) !== file.sha256) {
+    const bytes=await readFile(`public/${path}`);
+    if (file.path !== path || sha256(bytes) !== file.sha256) {
       throw new Error(`Category artwork file mismatch: ${id}/${name}`);
     }
+    if (name === 'original' && (bytes.length !== source.bytes ||
+        createHash('sha1').update(`blob ${bytes.length}\0`).update(bytes).digest('hex') !== source.gitBlobSha1)) {
+      throw new Error(`Category artwork differs from the upstream Git blob: ${id}`);
+    }
+  }
+  if (license === 'https://opensource.org/license/mit/' && !notices.some(n=>n.path.endsWith('/LICENSE'))) {
+    throw new Error(`Missing artwork license notice: ${id}`);
   }
   const noticePaths = ['NOTICE.md','LICENSE'].map(name=>`category-previews/${id}/${name}`);
   for (const {path,sha256:expectedHash} of notices) {
@@ -54,6 +70,19 @@ for(const file of [...directoryCovers.assets, directoryCovers.mascot.reference, 
 
 const reviews=JSON.parse(await readFile('content/reviews/artwork-uses.json','utf8'));
 const chars=JSON.parse(await readFile('content/characters.json','utf8'));
+for (const link of categoryArtwork.linkedCovers) {
+  const record=resources.records.find(r=>r.id===link.target);
+  const character=chars.find(c=>c.id===link.character);
+  const asset=coverAssets.get(link.asset);
+  const matchesArtwork=asset && link.evidence.startsWith(asset.source.url.split('/blob/')[0]+'/blob/'+asset.source.commit+'/');
+  const matchesPortrait=character?.preview && [character.source,character.originalPublication].includes(link.evidence) &&
+    reviews.find(r=>r.characterId===character.id)?.uses.featured.decision==='allowed';
+  if (!record || coverTargets.has(link.target) || Boolean(link.asset) === Boolean(link.character) ||
+      ![record.url,...record.relations.map(r=>r.url)].includes(link.evidence) || !(matchesArtwork || matchesPortrait)) {
+    throw new Error(`Missing or ambiguous artwork evidence for ${link.target}`);
+  }
+  coverTargets.add(link.target);
+}
 const songs=JSON.parse(await readFile('content/songs.json','utf8'));
 const songVersions=new Map(resources.records.map(record=>[record.id,record.url]));
 const displayableSongImages=chars.filter(character=>reviews.find(review=>review.characterId===character.id)?.uses.featured.decision==='allowed');

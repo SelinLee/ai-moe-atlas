@@ -76,6 +76,12 @@ Four Whale Girl images and one Claude silhouette are displayed noncommercially u
 [nyankomint-art]: https://github.com/Nyankomintsu/world-execute-me-lyric-mv/blob/93ac63775ee58b33ff102167514f2603a48940cc/CREDITS.md
 [preview-art]: content/category-preview-artwork.json
 
+项目封面取自各自发布的素材。Malou、毛毛、Pixel Duck、福宝、Chapssari、布布、Aetherbite、娜斯佳和 OpenCode 像素鲸展示单个动作帧。ming 的桌宠使用项目基础立绘，氵六青的 Live2D 使用模型包图标。逐图记录保留作者署名、原文件、适用许可及裁边、缩放和编码步骤。[封面与来源记录][preview-art]
+
+Malou, Maomao, Pixel Duck, Fubao, Chapssari, Bubu, Aetherbite, Nastya and the OpenCode pixel whale each use one published animation frame. The ming desktop pet uses its base portrait. The Live2D project uses the icon from 氵六青’s model package. Each record identifies the creator, original file, artwork license and preview edits. [Cover credits and source files][preview-art]
+
+Malou、毛毛、Pixel Duck、福宝、Chapssari、布布、Aetherbite、ナスチャ、OpenCode のドット絵のクジラは、各作者が公開したアニメーションの1コマを使用しています。ming のデスクトップペットは基本立ち絵、氵六青の Live2D はモデル付属のアイコンです。各画像に作者、原本、ライセンス、切り出しや縮小などの加工内容を記録しています。[カバーのクレジットと原本][preview-art]
+
 ## Directory cover illustrations
 
 默认封面的鲸鱼娘配图以 SelinLee 的 Q 版三视图为参考生成。上善无形为原设作者，ZipZipPipe 为女仆版设计者。配图采用 CC BY-NC-SA 4.0，另记录生成与缩图过程。Pitter 桌宠采用 CC BY 4.0，Tamagent 的 Byte 帧采用 CC0 1.0，取自两位作者各自发布的素材。[三视图及署名](docs/CHIBI.zh.md) · [生成记录][cover-graphics] · [原素材、许可与处理记录][preview-art]

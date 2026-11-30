@@ -31,6 +31,13 @@ export type SearchResult = {
 
 const portraits = new Map(characters.filter(c => c.preview && canUse(c.id, 'featured')).map(c => [c.id, c]));
 const projectImages = new Map(categoryArtwork.assets.map(a => [a.target, a]));
+const artworkById = new Map(categoryArtwork.assets.map(a => [a.id, a]));
+const linkedPortraits = new Map<string, string>();
+for (const link of categoryArtwork.linkedCovers) {
+  if (link.character) linkedPortraits.set(link.target, link.character);
+  const asset = link.asset && artworkById.get(link.asset);
+  if (asset) projectImages.set(link.target, asset);
+}
 
 const sourceKey = (url: string) => url.replace(/\/$/, '');
 const portraitsByPublication = new Map<string, Set<string>>();
@@ -56,6 +63,18 @@ function portrait(id: string | undefined, kind: string, lang: Locale): SearchRes
     credit: `${kind} · ${c.attribution.map(a => a.name).join(' → ')}`,
     source: path(`${lang}/characters/${c.id}/`),
   };
+}
+
+export function resourceCover(resource: {id: string; url: string}, lang: Locale): SearchResult['image'] {
+  const n = navigation[lang];
+  const artwork = projectImages.get(resource.id);
+  if (artwork) return {
+    src: path(artwork.preview.path),
+    credit: `${artwork.preview.kind === 'frame' ? n.spriteFrame : n.projectArt} · ${artwork.credit}`,
+    source: artwork.terms,
+  };
+  const character = linkedPortraits.get(resource.id);
+  return character ? portrait(character, n.productionArt, lang) : portrait(exactPortrait(resource.url), n.artCredit, lang);
 }
 
 export function directoryIndex(lang: Locale) {
@@ -157,7 +176,6 @@ export function directoryIndex(lang: Locale) {
     if (rig) groups.push('rigs');
     if (comic) groups.push('comics');
     groups.push(r.category);
-    const artwork = projectImages.get(r.id);
     let mediaLabel;
     if (comic) mediaLabel = [comic.sequence && rs.comicSequence(comic.sequence), comic.episode && rs.comicEpisode(comic.episode)].filter(Boolean).join(' · ') || undefined;
     else if (rig) mediaLabel = rigFormats[rig.format as keyof typeof rigFormats];
@@ -176,11 +194,7 @@ export function directoryIndex(lang: Locale) {
         comic?.series, comic?.episode && rs.comicEpisode(comic.episode), comic?.sequence && rs.comicSequence(comic.sequence), ...(sticker?.characters ?? []),
         ...(sticker?.tags ?? []).map(tag => rs.stickerTags[tag as keyof typeof rs.stickerTags]),
       ].filter(Boolean).join(' '),
-      image: artwork ? {
-        src: path(artwork.preview.path),
-        credit: `${n.projectArt} · ${artwork.credit}`,
-        source: artwork.terms,
-      } : portrait(exactPortrait(r.url), n.artCredit, lang),
+      image: resourceCover(r, lang),
       mediaLabel,
       coverType: r.subtype,
       ranking: r.likes && animationRanks.has(r.id) ? {
@@ -203,4 +217,4 @@ export function directoryIndex(lang: Locale) {
   return [...highlights, ...rows.filter(row => !highlights.has(row))];
 }
 
-export const directoryIndexURL = (lang: Locale) => path(`${lang}/collection/index.json?v=4`);
+export const directoryIndexURL = (lang: Locale) => path(`${lang}/collection/index.json?v=5`);

@@ -18,8 +18,12 @@ const n = navigation[lang], s = portalText[lang], rs = resourceText[lang];
 const directory = path(`${lang}/collection/`);
 const channels: Category[] = ['interactive','characters','animation','songs','comics','stickers','rigs','personas','sources'];
 const shown = new Set(recent.map(row => row.sourceHref));
+const companionPicks = ['crosspet', 'cllongkun-maomao-shiba-codex-pet', 'yakun9-original-codex-pets']
+  .map(id => rows.find(row => row.href.endsWith('#' + id) && row.image))
+  .filter((row): row is SearchResult => !!row);
 const shelves = channels.map(category => {
-  const candidates = rows.filter(row => row.categories[0] === category);
+  const group = rows.filter(row => row.categories[0] === category);
+  const candidates = category === 'interactive' ? [...companionPicks, ...group] : group;
   const picks: SearchResult[] = [];
   // Prefer different creators within each row, retaining directory order for the rest.
   const authors = new Set<string>();

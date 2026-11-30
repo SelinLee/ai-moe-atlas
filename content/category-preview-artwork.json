@@ -268,6 +268,500 @@
           "sha256": "68eed5db6bc0988415e99c769c4ec52b0929c406c511abd81eb6b869c1ce9439"
         }
       ]
+    },
+    {
+      "id": "malou",
+      "target": "mysebbe-malou-codex-pet",
+      "credit": "Malou Codex Pet by mySebbe · CC BY-NC 4.0",
+      "usage": "First pose from the project’s published malou sprite sheet.",
+      "source": {
+        "url": "https://github.com/mySebbe/malou-codex-pet/blob/2d26709b57f12e155304a97ced3638ce7be9e48a/dist/malou/spritesheet.webp",
+        "rawUrl": "https://raw.githubusercontent.com/mySebbe/malou-codex-pet/2d26709b57f12e155304a97ced3638ce7be9e48a/dist/malou/spritesheet.webp",
+        "commit": "2d26709b57f12e155304a97ced3638ce7be9e48a",
+        "path": "dist/malou/spritesheet.webp",
+        "gitBlobSha1": "8a2bee460d8df56f63de7ab6d3ec28a00f48aff2",
+        "httpStatus": 200,
+        "accessedAt": "2026-11-28T15:49:16.864Z",
+        "sourceSha256": "08330293f421dbd864e908ea9c23ece1fc9eb065e6126ac62b55f7602241b6c0",
+        "bytes": 3158814,
+        "width": 1536,
+        "height": 2288,
+        "format": "webp",
+        "hasAlpha": true
+      },
+      "terms": "https://github.com/mySebbe/malou-codex-pet/blob/2d26709b57f12e155304a97ced3638ce7be9e48a/LICENSE.md",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "original": {
+        "path": "category-previews/malou/original.webp",
+        "sha256": "08330293f421dbd864e908ea9c23ece1fc9eb065e6126ac62b55f7602241b6c0"
+      },
+      "notices": [
+        {
+          "path": "category-previews/malou/NOTICE.md",
+          "sha256": "fff869bcb273ffb4c89625b3ada43e35f4c50247fc1721d6fd634678ff9781fe"
+        }
+      ],
+      "preview": {
+        "path": "category-previews/malou/preview.webp",
+        "sha256": "383bfb1361d8c8017043fffc232302313e5b10d759941398b6ac210de86b37c8",
+        "parentSha256": "08330293f421dbd864e908ea9c23ece1fc9eb065e6126ac62b55f7602241b6c0",
+        "width": 184,
+        "height": 208,
+        "kind": "frame",
+        "process": "Extract the first 192 × 208 pose at (0, 0). Remove transparent margins to (4, 0, 184, 208). Encode as lossless WebP."
+      }
+    },
+    {
+      "id": "maomao",
+      "target": "cllongkun-maomao-shiba-codex-pet",
+      "credit": "Maomao Codex Pet by cllongkun · CC BY 4.0",
+      "usage": "First pose from the project’s published maomao sprite sheet.",
+      "source": {
+        "url": "https://github.com/cllongkun/maomao-codex-pet/blob/a69278b7382bd782dac6c1352d499d63240a6b11/pet/spritesheet.webp",
+        "rawUrl": "https://raw.githubusercontent.com/cllongkun/maomao-codex-pet/a69278b7382bd782dac6c1352d499d63240a6b11/pet/spritesheet.webp",
+        "commit": "a69278b7382bd782dac6c1352d499d63240a6b11",
+        "path": "pet/spritesheet.webp",
+        "gitBlobSha1": "2776005b4c4b05110d38a1f65dcff91c38078b46",
+        "httpStatus": 200,
+        "accessedAt": "2026-11-28T16:08:07.680Z",
+        "sourceSha256": "191f54df1f1ecf078877c57f87c8e1525019c61537c9a91ac06a95c690ea5275",
+        "bytes": 2290518,
+        "width": 1536,
+        "height": 2288,
+        "format": "webp",
+        "hasAlpha": true
+      },
+      "terms": "https://github.com/cllongkun/maomao-codex-pet/blob/a69278b7382bd782dac6c1352d499d63240a6b11/LICENSE-ASSETS.md",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "original": {
+        "path": "category-previews/maomao/original.webp",
+        "sha256": "191f54df1f1ecf078877c57f87c8e1525019c61537c9a91ac06a95c690ea5275"
+      },
+      "notices": [
+        {
+          "path": "category-previews/maomao/NOTICE.md",
+          "sha256": "33c8f421900d8313cea3778c36f0f087d3222f3aad0b0628a11b54a4bcd54256"
+        }
+      ],
+      "preview": {
+        "path": "category-previews/maomao/preview.webp",
+        "sha256": "bca020db736f372b2165012a3f9d515c290dc8128664b2972c8aba0a860a1012",
+        "parentSha256": "191f54df1f1ecf078877c57f87c8e1525019c61537c9a91ac06a95c690ea5275",
+        "width": 156,
+        "height": 153,
+        "kind": "frame",
+        "process": "Extract the first 192 × 208 pose at (0, 0). Remove transparent margins to (18, 43, 156, 153). Encode as lossless WebP."
+      }
+    },
+    {
+      "id": "pixel-duck",
+      "target": "flamur-pixel-duck-codex-pet",
+      "credit": "Pixel Duck by Flamur Maliqi · CC BY 4.0",
+      "usage": "First pose from the project’s published pixel-duck sprite sheet.",
+      "source": {
+        "url": "https://github.com/FlamurMaliqi/codex-pixel-duck/blob/a66352a68e2955a2800ac8a05344eeeecb9a32b3/spritesheet.webp",
+        "rawUrl": "https://raw.githubusercontent.com/FlamurMaliqi/codex-pixel-duck/a66352a68e2955a2800ac8a05344eeeecb9a32b3/spritesheet.webp",
+        "commit": "a66352a68e2955a2800ac8a05344eeeecb9a32b3",
+        "path": "spritesheet.webp",
+        "gitBlobSha1": "40effcb8e5e7c08de5868d9fe1cd9f33d2903ed5",
+        "httpStatus": 200,
+        "accessedAt": "2026-11-28T16:08:06.965Z",
+        "sourceSha256": "88ca26717528fe1d01fcba2a649cc5633e40ea886e3b028ffab25654787a87da",
+        "bytes": 169480,
+        "width": 1536,
+        "height": 1872,
+        "format": "webp",
+        "hasAlpha": true
+      },
+      "terms": "https://github.com/FlamurMaliqi/codex-pixel-duck/blob/a66352a68e2955a2800ac8a05344eeeecb9a32b3/ASSET-NOTICE.md",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "original": {
+        "path": "category-previews/pixel-duck/original.webp",
+        "sha256": "88ca26717528fe1d01fcba2a649cc5633e40ea886e3b028ffab25654787a87da"
+      },
+      "notices": [
+        {
+          "path": "category-previews/pixel-duck/NOTICE.md",
+          "sha256": "3007a4b6e9009569950332a99db432534a66011bec916715e5bf71612315bad1"
+        }
+      ],
+      "preview": {
+        "path": "category-previews/pixel-duck/preview.webp",
+        "sha256": "a303ee4aeafa1369791d16bf919f09ca6f2ab25e0e7a4b1ecdfcf38fd2de6a20",
+        "parentSha256": "88ca26717528fe1d01fcba2a649cc5633e40ea886e3b028ffab25654787a87da",
+        "width": 160,
+        "height": 186,
+        "kind": "frame",
+        "process": "Extract the first 192 × 208 pose at (0, 0). Remove transparent margins to (29, 11, 160, 186). Encode as lossless WebP."
+      }
+    },
+    {
+      "id": "fubao",
+      "target": "rayshineren-fubao-codex-pet",
+      "credit": "福宝（Fubao）by RayshineRen · CC BY 4.0",
+      "usage": "First pose from the project’s published fubao sprite sheet.",
+      "source": {
+        "url": "https://github.com/RayshineRen/fubao-codex-pet/blob/fe2d9eea14a1215500001938403ee23dbb512989/spritesheet.webp",
+        "rawUrl": "https://raw.githubusercontent.com/RayshineRen/fubao-codex-pet/fe2d9eea14a1215500001938403ee23dbb512989/spritesheet.webp",
+        "commit": "fe2d9eea14a1215500001938403ee23dbb512989",
+        "path": "spritesheet.webp",
+        "gitBlobSha1": "170c1f3f373d2c8054dcf64697faf0d32c7e0a6f",
+        "httpStatus": 200,
+        "accessedAt": "2026-11-28T16:29:23.008Z",
+        "sourceSha256": "2bb7d82af617d78b0c2080081f7d6b75832b069411618912155ee8fc406dd6e3",
+        "bytes": 2814846,
+        "width": 1536,
+        "height": 2288,
+        "format": "webp",
+        "hasAlpha": true
+      },
+      "terms": "https://github.com/RayshineRen/fubao-codex-pet/blob/fe2d9eea14a1215500001938403ee23dbb512989/README.md",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "original": {
+        "path": "category-previews/fubao/original.webp",
+        "sha256": "2bb7d82af617d78b0c2080081f7d6b75832b069411618912155ee8fc406dd6e3"
+      },
+      "notices": [
+        {
+          "path": "category-previews/fubao/NOTICE.md",
+          "sha256": "aeed6107685b5b021f0351dde3a08de3c423f140c337f5154a0ac0eb740b427b"
+        }
+      ],
+      "preview": {
+        "path": "category-previews/fubao/preview.webp",
+        "sha256": "aff818c04b6ecf7fd8c9555a25907494a1e04660e6d8fe2f35d386194af3fdc5",
+        "parentSha256": "2bb7d82af617d78b0c2080081f7d6b75832b069411618912155ee8fc406dd6e3",
+        "width": 148,
+        "height": 198,
+        "kind": "frame",
+        "process": "Extract the first 192 × 208 pose at (0, 0). Remove transparent margins to (22, 5, 148, 198). Encode as lossless WebP."
+      }
+    },
+    {
+      "id": "chapssari",
+      "target": "yeony-paws-on-codex-pets",
+      "credit": "Chapssari pet art by Yeony Park · CC BY-NC 4.0",
+      "usage": "First pose from the project’s published chapssari sprite sheet.",
+      "source": {
+        "url": "https://github.com/yeony-park/paws-on-codex/blob/c4f9fd3de7ffbcfafc686f1274ec55724d2a75bb/plugins/paws-on-codex/pets/chapssari/spritesheet.webp",
+        "rawUrl": "https://raw.githubusercontent.com/yeony-park/paws-on-codex/c4f9fd3de7ffbcfafc686f1274ec55724d2a75bb/plugins/paws-on-codex/pets/chapssari/spritesheet.webp",
+        "commit": "c4f9fd3de7ffbcfafc686f1274ec55724d2a75bb",
+        "path": "plugins/paws-on-codex/pets/chapssari/spritesheet.webp",
+        "gitBlobSha1": "0f54eb8126c9edff850d4aa19e4a6b7a94230f3e",
+        "httpStatus": 200,
+        "accessedAt": "2026-11-28T16:46:26.220Z",
+        "sourceSha256": "cd0f661e9b5a4e220f7a8231955a711597543197f022ac6f26adfd2e1fc980a6",
+        "bytes": 2421720,
+        "width": 1536,
+        "height": 2288,
+        "format": "webp",
+        "hasAlpha": true
+      },
+      "terms": "https://github.com/yeony-park/paws-on-codex/blob/c4f9fd3de7ffbcfafc686f1274ec55724d2a75bb/plugins/paws-on-codex/pets/chapssari/distribution.json",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "original": {
+        "path": "category-previews/chapssari/original.webp",
+        "sha256": "cd0f661e9b5a4e220f7a8231955a711597543197f022ac6f26adfd2e1fc980a6"
+      },
+      "notices": [
+        {
+          "path": "category-previews/chapssari/NOTICE.md",
+          "sha256": "91779041b30a16c863e5cfffd8dbe70034e0daae422199ca756aa81046d04998"
+        }
+      ],
+      "preview": {
+        "path": "category-previews/chapssari/preview.webp",
+        "sha256": "3017b21304aef976549de5b3003a2c9d645368df9f71c2f4911bf37657ac368f",
+        "parentSha256": "cd0f661e9b5a4e220f7a8231955a711597543197f022ac6f26adfd2e1fc980a6",
+        "width": 182,
+        "height": 188,
+        "kind": "frame",
+        "process": "Extract the first 192 × 208 pose at (0, 0). Remove transparent margins to (5, 10, 182, 188). Encode as lossless WebP."
+      }
+    },
+    {
+      "id": "bubu",
+      "target": "yakun9-original-codex-pets",
+      "credit": "布布 / Bubu · xxhh0822 · CC BY-NC-SA 4.0",
+      "usage": "First pose from the project’s published bubu sprite sheet.",
+      "source": {
+        "url": "https://github.com/YaKun9/codex-pets/blob/03ca775063bc417bd987b9d58057c0cdd02d53ad/original-bubu-codebrew-bear/spritesheet.webp",
+        "rawUrl": "https://raw.githubusercontent.com/YaKun9/codex-pets/03ca775063bc417bd987b9d58057c0cdd02d53ad/original-bubu-codebrew-bear/spritesheet.webp",
+        "commit": "03ca775063bc417bd987b9d58057c0cdd02d53ad",
+        "path": "original-bubu-codebrew-bear/spritesheet.webp",
+        "gitBlobSha1": "7609655dcddb3ec0f93833ee999d19455295cf88",
+        "httpStatus": 200,
+        "accessedAt": "2026-11-28T16:46:25.994Z",
+        "sourceSha256": "20c82a9e88e9561ab3a6f632d8eed1cca5df755fcb500ccdf9a4b576e69e1334",
+        "bytes": 2387290,
+        "width": 1536,
+        "height": 2288,
+        "format": "webp",
+        "hasAlpha": true
+      },
+      "terms": "https://github.com/YaKun9/codex-pets/blob/03ca775063bc417bd987b9d58057c0cdd02d53ad/original-bubu-codebrew-bear/LICENSE.md",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "original": {
+        "path": "category-previews/bubu/original.webp",
+        "sha256": "20c82a9e88e9561ab3a6f632d8eed1cca5df755fcb500ccdf9a4b576e69e1334"
+      },
+      "notices": [
+        {
+          "path": "category-previews/bubu/NOTICE.md",
+          "sha256": "0aa86fa6ff2aaf508fc9d64a02e7672d6b6580e44ab6ff51aa33603a2757972c"
+        }
+      ],
+      "preview": {
+        "path": "category-previews/bubu/preview.webp",
+        "sha256": "2f40ad86f2047e3ae8fe4324aa91ed8dfde529adb54888acb46f781c8bf32116",
+        "parentSha256": "20c82a9e88e9561ab3a6f632d8eed1cca5df755fcb500ccdf9a4b576e69e1334",
+        "width": 182,
+        "height": 196,
+        "kind": "frame",
+        "process": "Extract the first 192 × 208 pose at (0, 0). Remove transparent margins to (5, 6, 182, 196). Encode as lossless WebP."
+      }
+    },
+    {
+      "id": "aetherbite",
+      "target": "senyo-codex-pets-v2-creator-collection",
+      "credit": "Aetherbite · Senyo · CC BY 4.0",
+      "usage": "First pose from the project’s published aetherbite sprite sheet.",
+      "source": {
+        "url": "https://github.com/senyo888/codex-pets/blob/d725e324b44b583cd484423551fe286919edbec6/pets/aetherbite/spritesheet.webp",
+        "rawUrl": "https://raw.githubusercontent.com/senyo888/codex-pets/d725e324b44b583cd484423551fe286919edbec6/pets/aetherbite/spritesheet.webp",
+        "commit": "d725e324b44b583cd484423551fe286919edbec6",
+        "path": "pets/aetherbite/spritesheet.webp",
+        "gitBlobSha1": "78c29db445523a5f21c08f84daaaf7f97d4290ae",
+        "httpStatus": 200,
+        "accessedAt": "2026-11-28T15:23:42.386Z",
+        "sourceSha256": "18ce2adf6e4b30c42b1943cd32398757014d26c729b7f3a63e4d969abed40346",
+        "bytes": 3802836,
+        "width": 1536,
+        "height": 2288,
+        "format": "webp",
+        "hasAlpha": true
+      },
+      "terms": "https://github.com/senyo888/codex-pets/blob/d725e324b44b583cd484423551fe286919edbec6/pets/aetherbite/README.md",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "original": {
+        "path": "category-previews/aetherbite/original.webp",
+        "sha256": "18ce2adf6e4b30c42b1943cd32398757014d26c729b7f3a63e4d969abed40346"
+      },
+      "notices": [
+        {
+          "path": "category-previews/aetherbite/NOTICE.md",
+          "sha256": "42574abd40edb355ef4463869652685a61e9043bc74bf48b9ea84a20bee61bc0"
+        }
+      ],
+      "preview": {
+        "path": "category-previews/aetherbite/preview.webp",
+        "sha256": "179225f43b6d8de1d08d4ee1283dfaef3fa3f90ff2037006f2244db4984cdc34",
+        "parentSha256": "18ce2adf6e4b30c42b1943cd32398757014d26c729b7f3a63e4d969abed40346",
+        "width": 159,
+        "height": 198,
+        "kind": "frame",
+        "process": "Extract the first 192 × 208 pose at (0, 0). Remove transparent margins to (16, 5, 159, 198). Encode as lossless WebP."
+      }
+    },
+    {
+      "id": "nastya",
+      "target": "signalight-dsh-codex-nastya",
+      "credit": "Nastya · Signalight · CC BY-NC 4.0",
+      "usage": "First pose from the project’s published nastya sprite sheet.",
+      "source": {
+        "url": "https://github.com/Signalight/codex-to-dsh-pet/blob/e2ee746b53cca4b1509b65f8916f6c5127914019/packages/dsh-codex-pet/assets/nastya/spritesheet.webp",
+        "rawUrl": "https://raw.githubusercontent.com/Signalight/codex-to-dsh-pet/e2ee746b53cca4b1509b65f8916f6c5127914019/packages/dsh-codex-pet/assets/nastya/spritesheet.webp",
+        "commit": "e2ee746b53cca4b1509b65f8916f6c5127914019",
+        "path": "packages/dsh-codex-pet/assets/nastya/spritesheet.webp",
+        "gitBlobSha1": "7591efeded239db1834e484d63128404f99b1b78",
+        "httpStatus": 200,
+        "accessedAt": "2026-11-28T16:46:25.858Z",
+        "sourceSha256": "a92252eb30fe06c02f99132fb01f0f1f510766113aa9f68b3d69e0ba67e8c235",
+        "bytes": 1842798,
+        "width": 1536,
+        "height": 2288,
+        "format": "webp",
+        "hasAlpha": true
+      },
+      "terms": "https://github.com/Signalight/codex-to-dsh-pet/blob/e2ee746b53cca4b1509b65f8916f6c5127914019/LEGAL.md",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "original": {
+        "path": "category-previews/nastya/original.webp",
+        "sha256": "a92252eb30fe06c02f99132fb01f0f1f510766113aa9f68b3d69e0ba67e8c235"
+      },
+      "notices": [
+        {
+          "path": "category-previews/nastya/NOTICE.md",
+          "sha256": "39fdb632d51b098d6829d926a2d334fdf52b075ffa48bc0d3d0e55802caffb28"
+        }
+      ],
+      "preview": {
+        "path": "category-previews/nastya/preview.webp",
+        "sha256": "3920ce50238199fe8d02f604b86a0b20585974b28d53386aafd1e2624571c2c6",
+        "parentSha256": "a92252eb30fe06c02f99132fb01f0f1f510766113aa9f68b3d69e0ba67e8c235",
+        "width": 101,
+        "height": 198,
+        "kind": "frame",
+        "process": "Extract the first 192 × 208 pose at (0, 0). Remove transparent margins to (45, 5, 101, 198). Encode as lossless WebP."
+      }
+    },
+    {
+      "id": "ming-codex",
+      "target": "mng12345-dsh-desktop-pet-codex",
+      "credit": "© 2026 ming · MIT",
+      "usage": "Base portrait published in the plugin.",
+      "source": {
+        "url": "https://github.com/Mng12345/dsh-desktop-pet-codex/blob/5ed0739e34090115499e0c409d796b9a8cf5fc7e/pet-app/public/pet.png",
+        "rawUrl": "https://raw.githubusercontent.com/Mng12345/dsh-desktop-pet-codex/5ed0739e34090115499e0c409d796b9a8cf5fc7e/pet-app/public/pet.png",
+        "commit": "5ed0739e34090115499e0c409d796b9a8cf5fc7e",
+        "path": "pet-app/public/pet.png",
+        "gitBlobSha1": "37f8c76344d39d08cc691521ddf872be5bfb56c1",
+        "httpStatus": 200,
+        "accessedAt": "2026-11-29T17:40:26.575Z",
+        "sourceSha256": "d8d6c079edfb9ea73a0083272b2020c76ed0a4454d443f160d218eda43cc8230",
+        "bytes": 265974,
+        "width": 320,
+        "height": 320,
+        "format": "png",
+        "hasAlpha": true
+      },
+      "terms": "https://github.com/Mng12345/dsh-desktop-pet-codex/blob/5ed0739e34090115499e0c409d796b9a8cf5fc7e/LICENSE",
+      "license": "https://opensource.org/license/mit/",
+      "original": {
+        "path": "category-previews/ming-codex/original.png",
+        "sha256": "d8d6c079edfb9ea73a0083272b2020c76ed0a4454d443f160d218eda43cc8230"
+      },
+      "notices": [
+        {
+          "path": "category-previews/ming-codex/LICENSE",
+          "sha256": "0930425638ec90a90b9e63b749afb0c6cf3cddc00e4f5f0c50e3ddc553037175"
+        }
+      ],
+      "preview": {
+        "path": "category-previews/ming-codex/preview.webp",
+        "sha256": "d324b7d2280b3a8378312d645326ac0aabb85d4048a3ae099cb1cf347433dd46",
+        "parentSha256": "d8d6c079edfb9ea73a0083272b2020c76ed0a4454d443f160d218eda43cc8230",
+        "width": 320,
+        "height": 320,
+        "kind": "still",
+        "process": "Remove transparent margins to (0, 0, 320, 320). Encode as lossless WebP."
+      }
+    },
+    {
+      "id": "andersen-whale-model",
+      "target": "andersen-whale-live2d",
+      "credit": "上善无形 → ZipZipPipe → 氵六青 · CC BY-NC-SA 4.0",
+      "usage": "Original icon distributed in the Live2D model directory.",
+      "source": {
+        "url": "https://github.com/Andersen216/dsh-whale-girl-live2d/blob/f977bef508690e75ba6535cd8f4ce18e7f6ba9b0/assets/model/icon.png",
+        "rawUrl": "https://raw.githubusercontent.com/Andersen216/dsh-whale-girl-live2d/f977bef508690e75ba6535cd8f4ce18e7f6ba9b0/assets/model/icon.png",
+        "commit": "f977bef508690e75ba6535cd8f4ce18e7f6ba9b0",
+        "path": "assets/model/icon.png",
+        "gitBlobSha1": "38d395692eb89565c8eff44593dcc73bd107d874",
+        "httpStatus": 200,
+        "accessedAt": "2026-11-30T19:14:11.419Z",
+        "sourceSha256": "764fb55b5661eaa06733f47f53fb842b00a349edaac7513c4ad4761248f927cb",
+        "bytes": 90633,
+        "width": 268,
+        "height": 268,
+        "format": "png",
+        "hasAlpha": true
+      },
+      "terms": "https://github.com/Andersen216/dsh-whale-girl-live2d/blob/f977bef508690e75ba6535cd8f4ce18e7f6ba9b0/NOTICE.md",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "original": {
+        "path": "category-previews/andersen-whale-model/original.png",
+        "sha256": "764fb55b5661eaa06733f47f53fb842b00a349edaac7513c4ad4761248f927cb"
+      },
+      "notices": [
+        {
+          "path": "category-previews/andersen-whale-model/NOTICE.md",
+          "sha256": "4061aba792ca744ac6ec148d03116a5d601d6c7268bf1f1c6c5f0c00ae60980e"
+        }
+      ],
+      "preview": {
+        "path": "category-previews/andersen-whale-model/preview.webp",
+        "sha256": "ce70755b4b215816b792f68c8fef0228688b6b4bd26ee7d52b1c16c582ece10e",
+        "parentSha256": "764fb55b5661eaa06733f47f53fb842b00a349edaac7513c4ad4761248f927cb",
+        "width": 268,
+        "height": 268,
+        "kind": "still",
+        "process": "Remove transparent margins to (0, 0, 268, 268). Encode as lossless WebP."
+      }
+    },
+    {
+      "id": "opencode-whale-idle",
+      "target": "opencode-dafeiyu-pixel-whale",
+      "credit": "49vxn / opencode-dafeiyu · CC BY-NC-SA 4.0",
+      "usage": "Idle frame from the project’s pixel whale sprite set.",
+      "source": {
+        "url": "https://github.com/49vxn/opencode-dafeiyu/blob/17034e94ff2f182ded00ede14e88ebd3254c25dc/widget/assets/frames/idle/idle-00.png",
+        "rawUrl": "https://raw.githubusercontent.com/49vxn/opencode-dafeiyu/17034e94ff2f182ded00ede14e88ebd3254c25dc/widget/assets/frames/idle/idle-00.png",
+        "commit": "17034e94ff2f182ded00ede14e88ebd3254c25dc",
+        "path": "widget/assets/frames/idle/idle-00.png",
+        "gitBlobSha1": "dbc18066630d91ffaa715c23805708f0fe78867c",
+        "httpStatus": 200,
+        "accessedAt": "2026-11-30T19:14:11.451Z",
+        "sourceSha256": "381c3566f02f0516d0e0a5a03ff0f7efe9481d48a058367245c071da38255e1f",
+        "bytes": 921,
+        "width": 64,
+        "height": 64,
+        "format": "png",
+        "hasAlpha": true
+      },
+      "terms": "https://github.com/49vxn/opencode-dafeiyu/blob/17034e94ff2f182ded00ede14e88ebd3254c25dc/LICENSE.md",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "original": {
+        "path": "category-previews/opencode-whale-idle/original.png",
+        "sha256": "381c3566f02f0516d0e0a5a03ff0f7efe9481d48a058367245c071da38255e1f"
+      },
+      "notices": [
+        {
+          "path": "category-previews/opencode-whale-idle/NOTICE.md",
+          "sha256": "d691fa3b5601c07e5fb7723dcdb280cc1bb3d9ef5b432b34210821a0bc391e12"
+        }
+      ],
+      "preview": {
+        "path": "category-previews/opencode-whale-idle/preview.webp",
+        "sha256": "72c77be0190f39bdb463f3e251a543fc0bdcf502d1be0b59607032a225d5b9c6",
+        "parentSha256": "381c3566f02f0516d0e0a5a03ff0f7efe9481d48a058367245c071da38255e1f",
+        "width": 312,
+        "height": 198,
+        "kind": "frame",
+        "process": "Remove transparent margins to (2, 29, 52, 33). Enlarge 6× with nearest-neighbor sampling. Encode as lossless WebP."
+      }
+    }
+  ],
+  "linkedCovers": [
+    {
+      "target": "crosspet-artwork-terms",
+      "asset": "crosspet-whale",
+      "evidence": "https://github.com/lokicorvus/crosspet/blob/8954eb8f7f69fcfb8d35e9deceeb78e10c804402/characters/LICENSE.md"
+    },
+    {
+      "target": "nyankomint-lyric-mv-source",
+      "asset": "nyankomint-claude-silhouette",
+      "evidence": "https://github.com/Nyankomintsu/world-execute-me-lyric-mv/blob/93ac63775ee58b33ff102167514f2603a48940cc/README.md"
+    },
+    {
+      "target": "misaka-dsh-pv-artwork-source",
+      "asset": "misaka-dsh-whale",
+      "evidence": "https://github.com/MisakaZentai/world-execute-me-dsh-pv/blob/a598092a1b1db91fa43961a81269353d13419f6f/README.md"
+    },
+    {
+      "target": "metsh-dsh-task-mascot",
+      "character": "metsh-claude-task-mascot",
+      "evidence": "https://github.com/sherconan/dsh-task-mascot/blob/9f9bbe12b93aa722937f7024889899ce19f3c7cd/assets/packs/claude/thinking.png"
+    },
+    {
+      "target": "school-op-copilot-artwork-source",
+      "character": "school-op-copilot",
+      "evidence": "https://github.com/lshhhhhhh/ai-school-op/blob/379e83eebe0f5c34eefa81ca4ef8203c1c54ae64/cast/designs/copilot.png"
+    },
+    {
+      "target": "bv1nfag6xehq",
+      "character": "school-op-copilot",
+      "evidence": "https://github.com/lshhhhhhh/ai-school-op/blob/379e83eebe0f5c34eefa81ca4ef8203c1c54ae64/cast/README.md"
     }
   ]
 }

@@ -5,6 +5,7 @@ import assert from 'node:assert/strict';
 const origin = process.env.ATLAS_TEST_URL ?? 'http://127.0.0.1:4322/ai-moe-atlas';
 const reviews = JSON.parse(await readFile('content/reviews/artwork-uses.json', 'utf8'));
 const collections = JSON.parse(await readFile('content/resource-collections.json', 'utf8'));
+const covers = JSON.parse(await readFile('content/category-preview-artwork.json', 'utf8'));
 const browser = await chromium.launch({ channel:'chrome', headless:true });
 try {
   const page = await browser.newPage({viewport:{width:390,height:844}});
@@ -111,6 +112,22 @@ try {
     }
     assert.equal(index.find(row=>row.href.endsWith('#persona-glm-zcode')).image, undefined);
     assert.equal(index.find(row=>row.href.endsWith('/songs/#humans-are-cats')).image, undefined);
+    for (const {target,preview,terms} of covers.assets) {
+      const row = index.find(row => row.href.endsWith('#'+target));
+      assert.ok(row?.image?.src.endsWith('/'+preview.path),target);
+      assert.equal(row.image.source,terms,target);
+      const dimensions = await page.evaluate(async src => {
+        const img = new Image();
+        img.src = src;
+        await img.decode();
+        return [img.naturalWidth, img.naturalHeight];
+      },row.image.src);
+      assert.deepEqual(dimensions,[preview.width,preview.height],target);
+    }
+    for (const {target,asset,character} of covers.linkedCovers) {
+      const row = index.find(row => row.href.endsWith('#'+target));
+      assert.ok(row?.image?.src.includes(asset ? '/category-previews/'+asset+'/' : '/collected/'+character+'/'),target);
+    }
     assert.ok(index.find(row=>row.href.endsWith('#lukamaga-tamagent')).image.src.includes('/tamagent-byte/'));
     assert.ok(index.find(row=>row.href.endsWith('#pitter-gpt-reasoning-desktop-pet')).image.src.includes('/pitter-gpt-high/'));
     assert.ok(index.find(row=>row.href.endsWith('#qinv-gemini-pro-pixiv-source')).image.src.includes('/qinv-gemini-pro/'));

@@ -156,6 +156,7 @@ try{
   await page.goto(`${origin}/${lang}/`);
   await openCategory('songs');
   assert.ok(page.url().endsWith(`/${lang}/songs/`));
+  await page.locator('[data-song]').first().waitFor({state:'attached'});
   assert.deepEqual(await page.locator('[data-song]').evaluateAll(cards=>cards.map(card=>card.id)),rankedSongs.map(({song})=>song.id));
   const [firstSong]=rankedSongs;
   const firstSongRanking=page.locator('#'+firstSong.song.id+' [data-song-ranking]');
@@ -240,7 +241,15 @@ try{
   }
   const exactPublication=visibleAnimations.first().locator(`time[datetime="${ranked[0].publishedAt}"]`);
   assert.equal(await exactPublication.innerText(),beijingTime.format(new Date(ranked[0].publishedAt)));
-  assert.equal(await page.locator('.resource-list img,.resource-list video,.resource-list iframe').count(),0);
+  assert.equal(await page.locator('.resource-list video,.resource-list iframe').count(),0);
+  const directory = await (await page.request.get(`${origin}/${lang}/collection/index.json`)).json();
+  const approvedCovers = directory.filter(row=>row.image && row.href.includes('/resources/?category='))
+    .map(row=>[row.href.split('#').pop(),row.image.src,row.image.credit,row.image.source]).sort();
+  const detailCovers = await page.locator('.resource-list img').evaluateAll(images=>images.map(img=>{
+    const credit = img.closest('figure').querySelector('figcaption a');
+    return [img.closest('article').id,img.getAttribute('src'),credit.textContent,credit.getAttribute('href')];
+  }).sort());
+  assert.deepEqual(detailCovers,approvedCovers);
   await page.locator('#resource-search').fill('ＱＷＥＮ ＭＶ');
   assert.ok(await page.locator('#bv1k1sv6jera').isVisible());
   assert.ok(await page.locator('#bv1qzwp6vehw').isHidden());
