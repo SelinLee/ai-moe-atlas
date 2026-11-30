@@ -1,4 +1,5 @@
 import type { SearchResult } from '../lib/directory';
+import { renderCard } from './resource-card';
 import { normalizeSearch } from '../lib/search-text';
 
 const form = document.querySelector<HTMLFormElement>('.directory-form')!;
@@ -8,6 +9,7 @@ const list = area.querySelector('ul')!;
 const status = area.querySelector('[role=status]')!;
 const title = document.getElementById('directory-title')!;
 const categoryPage = document.querySelector<HTMLAnchorElement>('#directory-category-page')!;
+const chartLink = document.querySelector<HTMLAnchorElement>('#directory-chart')!;
 const more = document.querySelector<HTMLButtonElement>('#directory-more')!;
 const retry = document.querySelector<HTMLButtonElement>('#directory-retry')!;
 const clear = document.querySelector<HTMLAnchorElement>('#directory-clear')!;
@@ -15,12 +17,12 @@ const tabs = [...document.querySelectorAll<HTMLAnchorElement>('.directory-sideba
 const scopes = new Map(tabs.map(tab => [tab.dataset.scope!, {
   label: tab.getAttribute('aria-label') ?? tab.textContent.trim(),
   page: tab.href,
-  icon: tab.querySelector('svg')!,
+  short: tab.querySelector('.scope-short')?.textContent,
 }]));
 const cardTemplate = document.querySelector<HTMLTemplateElement>('#directory-card-template')!;
 const pageSize = Number(area.dataset.pageSize);
 let index: Promise<SearchResult[]> | undefined;
-let category = '', revision = 0;
+let category = '', revision = 0, ranked = false;
 let matches: SearchResult[] = [], shown = list.children.length;
 
 function loadIndex() {
@@ -33,9 +35,10 @@ function loadIndex() {
   });
 }
 
-function urlFor(scope: string, query: string) {
+function urlFor(scope: string, query: string, sortByLikes = ranked) {
   const url = new URL(form.action);
   if (scope) url.searchParams.set('category', scope);
+  if (scope === 'animation' && sortByLikes) url.searchParams.set('sort', 'likes');
   if (query.trim()) url.searchParams.set('q', query.trim());
   return url;
 }
@@ -44,42 +47,8 @@ function appendResults() {
   const batch = matches.slice(shown, shown + pageSize);
   const fragment = document.createDocumentFragment();
   for (const row of batch) {
-    const item = cardTemplate.content.firstElementChild!.cloneNode(true) as HTMLLIElement;
     const kind = category || row.categories[0];
-    item.dataset.kind = kind;
-    const media = item.querySelector('.directory-art')!;
-    const credit = item.querySelector<HTMLAnchorElement>('.directory-credit')!;
-    if (row.image) {
-      item.dataset.picture = '';
-      const image = document.createElement('img');
-      image.alt = '';
-      image.width = 256;
-      image.height = 160;
-      image.loading = 'lazy';
-      image.decoding = 'async';
-      image.src = row.image.src;
-      media.append(image);
-      credit.href = row.image.source;
-      credit.textContent = row.image.credit;
-      credit.hidden = false;
-    } else {
-      media.append(scopes.get(kind)!.icon.cloneNode(true));
-    }
-    if (row.mediaLabel) {
-      const label = document.createElement('span');
-      label.textContent = row.mediaLabel;
-      media.append(label);
-    }
-    const target = new URL(row.href, location.href);
-    if (category && target.searchParams.has('category')) target.searchParams.set('category', category);
-    item.querySelector<HTMLAnchorElement>('.directory-entry')!.href = target.href;
-    item.querySelector('strong')!.textContent = row.title;
-    item.querySelector('.directory-byline')!.textContent = [!category && scopes.get(kind)?.label, row.by].filter(Boolean).join(' · ');
-    const action = item.querySelector<HTMLAnchorElement>('.directory-action')!;
-    action.href = row.action.href;
-    action.textContent = row.action.label;
-    if (row.action.download) action.download = '';
-    fragment.append(item);
+    fragment.append(renderCard(cardTemplate, row, kind, scopes.get(kind)!.short!, area.dataset.likes!));
   }
   list.append(fragment);
   shown += batch.length;
@@ -91,10 +60,14 @@ async function refresh(keepFirstPage = false) {
   const params = new URLSearchParams(location.search);
   category = params.get('category') ?? '';
   if (!scopes.has(category)) category = '';
+  ranked = category === 'animation' && params.get('sort') === 'likes';
   box.value = (params.get('q') ?? '').slice(0, box.maxLength);
   const query = normalizeSearch(box.value.trim());
   const current = scopes.get(category)!;
-  title.textContent = current.label;
+  title.textContent = ranked ? area.dataset.chart! : current.label;
+  chartLink.hidden = category !== 'animation';
+  chartLink.href = urlFor('animation', box.value, !ranked).href;
+  chartLink.textContent = ranked ? area.dataset.allVideos! : area.dataset.chart!;
   categoryPage.hidden = !category;
   categoryPage.href = current.page;
   clear.hidden = !query;
@@ -120,7 +93,9 @@ async function refresh(keepFirstPage = false) {
     const terms = query.split(/\s+/).filter(Boolean);
     matches = rows.filter(row =>
       (!category || row.categories.some(c => c === category)) && terms.every(term => row.keywords.includes(term)));
-    if (query) {
+    if (ranked) {
+      matches = matches.filter(row => row.ranking).sort((a,b) => a.ranking!.place - b.ranking!.place);
+    } else if (query) {
       const rank = (row: SearchResult) => {
         const name = normalizeSearch(row.title);
         return name === query ? 0 : name.includes(query) ? 1 : 2;
@@ -128,6 +103,7 @@ async function refresh(keepFirstPage = false) {
       matches.sort((a, b) => rank(a) - rank(b));
     }
     status.textContent = matches.length ? `${matches.length} ${area.dataset.units}` : area.dataset.empty!;
+    if (ranked && matches.length) status.textContent += ' · ' + area.dataset.snapshot;
     appendResults();
   } catch {
     if (request !== revision) return;
@@ -152,6 +128,11 @@ for (const tab of tabs) {
 form.addEventListener('submit', event => {
   event.preventDefault();
   navigate(urlFor(category, box.value));
+});
+chartLink.addEventListener('click', event => {
+  if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  event.preventDefault();
+  navigate(urlFor('animation', box.value, !ranked));
 });
 clear.addEventListener('click', event => {
   if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;

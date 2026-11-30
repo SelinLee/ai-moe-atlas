@@ -1,7 +1,7 @@
 import emotes from '../../public/generated/doodle-emotes-v1/manifest.json';
 import projectChannels from '../../content/project-video-channels.json';
 import { characters, entityName } from './data';
-import { resources, stickerEntries, rigEntries, rigFormats, comicEntries, categories, type Category } from './resources';
+import { resources, animationRanks, stickerEntries, rigEntries, rigFormats, comicEntries, categories, type Category } from './resources';
 import { chibiCollection } from './chibi';
 import { referenceCollection } from './references';
 import doodles from '../../public/generated/rough-doodle-v1/manifest.json';
@@ -22,6 +22,9 @@ export type SearchResult = {
   keywords: string;
   image?: { src: string; credit: string; source: string };
   mediaLabel?: string;
+  ranking?: { place: number; count: number; observedAt: string };
+  sourceHref: string;
+  // Older clients of the public JSON index use this secondary action.
   action: { label: string; href: string; download?: boolean };
 };
 
@@ -58,7 +61,7 @@ export function directoryIndex(lang: Locale) {
   const rs = resourceText[lang];
   const rows: SearchResult[] = characters.map(c => ({
     title: c.name[lang],
-    by: [!portraits.has(c.id) && c.author, c.downloadable && (c.licenseLabel?.[lang] ?? c.license)].filter(Boolean).join(' · '),
+    by: c.author,
     categories: ['characters'],
     image: portrait(c.id, n.artCredit, lang),
     href: path(`${lang}/characters/${c.id}/`),
@@ -69,6 +72,7 @@ export function directoryIndex(lang: Locale) {
     action: c.downloadable
       ? { label: n.pack, href: path(`packs/${c.id}.zip`), download: true }
       : { label: s.viewSource, href: c.source },
+    sourceHref: c.sourceStatus === 'creator-published' && c.originalPublication ? c.originalPublication : c.source,
   }));
   for (const song of songs) {
     rows.push({
@@ -82,22 +86,23 @@ export function directoryIndex(lang: Locale) {
         credit: `${rs.songs[song.image.kind as 'productionArt' | 'characterReference']} · ${song.image.credit}`,
         source: song.image.source,
       },
-      action: { label: rs.songs.original, href: song.original.url },
+      action: {label:rs.songs.original, href:song.original.url},
+      sourceHref: song.original.url,
     });
   }
   const series = [
-    [chibiCollection, n.chibi, 'chibi'],
-    [referenceCollection, n.v5, 'references'],
-    [doodles, n.doodle, 'doodle'],
+    [chibiCollection, n.chibi, 'chibi', 'a3b0e05ddfb54d91961ee7f3c8ad57578a5332e1'],
+    [referenceCollection, n.v5, 'references', 'b9611ab416f0d38aa0d42937aa22fe176aaa2b20'],
+    [doodles, n.doodle, 'doodle', '39101acd3ae252359e75d0ad25dc653682a220af'],
   ] as const;
-  for (const [collection, label, route] of series) {
+  for (const [collection, label, route, revision] of series) {
     for (const sheet of collection.assets) {
       const canShowSheet = sheet.rights.status === 'upstream-sharealike-statement' && sheet.rights.license === 'CC-BY-NC-SA-4.0';
       const credit = sheet.attribution.map(a => a.name).join(' → ');
-      const href = route === 'doodle' ? `${repo}/blob/main/docs/DOODLE.${lang}.md` : path(`${lang}/${route}/#${sheet.id}`);
+      const href = route === 'doodle' ? `${repo}/blob/889e2cc17f5f3da3a064c3dfe627a55c68ac1b05/docs/DOODLE.${lang}.md` : path(`${lang}/${route}/#${sheet.id}`);
       rows.push({
         title: `${sheet.name[lang]} · ${label}`,
-        by: canShowSheet ? 'CC BY-NC-SA 4.0' : credit,
+        by: 'SelinLee',
         categories: ['references'],
         keywords: ['SelinLee ai-moe-atlas', sheet.id, sheet.characterId, ...Object.values(sheet.name)].join(' '),
         href,
@@ -106,7 +111,8 @@ export function directoryIndex(lang: Locale) {
           credit: `${n.generatedArt} · ${credit}`,
           source: href,
         } : undefined,
-        action: { label: n.viewImage, href: path(sheet.original.path) },
+        action: {label:n.viewImage, href:path(sheet.original.path)},
+        sourceHref: `${repo}/blob/${revision}/public/${sheet.original.path}`,
       });
     }
   }
@@ -122,7 +128,8 @@ export function directoryIndex(lang: Locale) {
         image: character.rights.license === 'CC-BY-NC-SA-4.0' ? {
           src: path(emote.preview.path), credit: `${n.generatedArt} · ${credit}`, source: href,
         } : undefined,
-        action: { label: emote.name[lang]+' (PNG)', href: path(emote.image.path) },
+        action: {label:emote.name[lang]+' (PNG)', href:path(emote.image.path)},
+        sourceHref: `${repo}/blob/9f9f5351ba4652a25da716a9c194a4ee146588d2/public/${emote.image.path}`,
       });
     }
   }
@@ -133,7 +140,8 @@ export function directoryIndex(lang: Locale) {
       categories: ['references'],
       href: channel.url,
       keywords: [...Object.values(channel.title), channel.url].join(' '),
-      action: { label: rs.visit, href: channel.url },
+      action: {label:rs.visit, href:channel.url},
+      sourceHref: channel.url,
     });
   }
   for (const r of resources) {
@@ -149,7 +157,7 @@ export function directoryIndex(lang: Locale) {
     let mediaLabel;
     if (comic) mediaLabel = [comic.sequence && rs.comicSequence(comic.sequence), comic.episode && rs.comicEpisode(comic.episode)].filter(Boolean).join(' · ') || undefined;
     else if (rig) mediaLabel = rigFormats[rig.format as keyof typeof rigFormats];
-    else if (!artwork && r.category === 'animation' && r.subtype) {
+    else if (r.category === 'animation' && r.subtype) {
       const seconds = r.durationSeconds;
       const duration = seconds ? `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, '0')}` : '';
       mediaLabel = [rs.types[r.subtype as keyof typeof rs.types], duration].filter(Boolean).join(' · ');
@@ -170,12 +178,16 @@ export function directoryIndex(lang: Locale) {
         source: artwork.terms,
       } : portrait(personaPortraits[r.id], rs.songs.characterReference, lang),
       mediaLabel,
-      action: { label: r.category === 'personas' ? rs.persona.original : rs.visit, href: r.url },
+      ranking: r.likes && animationRanks.has(r.id) ? {
+        place: animationRanks.get(r.id)!, count: r.likes.count, observedAt: r.likes.observedAt,
+      } : undefined,
+      action: {label:r.category === 'personas' ? rs.persona.original : rs.visit, href:r.url},
+      sourceHref: r.url,
     });
   }
   for (const row of rows) {
     const labels = row.categories.map(c => rs.category[c].title);
-    row.keywords = searchText([row.title, row.by, row.image?.credit, row.keywords, ...labels].join(' '));
+    row.keywords = searchText([row.title, row.by, row.image?.credit, row.sourceHref, row.keywords, ...labels].join(' '));
   }
   const comicOrder = (row: SearchResult) => comicEntries.get(row.href.split('#').at(-1) ?? '')?.order ?? Number.MAX_SAFE_INTEGER;
   rows.sort((a, b) => categories.indexOf(a.categories[0]) - categories.indexOf(b.categories[0])
@@ -185,3 +197,5 @@ export function directoryIndex(lang: Locale) {
   const highlights = new Set(categories.filter(c => c !== 'comics').map(c => rows.find(row => row.categories[0] === c && row.image)).filter(row => row !== undefined));
   return [...highlights, ...rows.filter(row => !highlights.has(row))];
 }
+
+export const directoryIndexURL = (lang: Locale) => path(`${lang}/collection/index.json?v=2`);

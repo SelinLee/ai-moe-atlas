@@ -13,10 +13,9 @@ import { path, repo } from '../../lib/paths';
 import { discoveryText } from '../../lib/discovery-text';
 import { canUse, useReview } from '../../lib/usage';
 import { baselines } from '../../lib/baselines';
-import DirectorySearch from '../../components/DirectorySearch.astro';
-import ResourceCategories from '../../components/ResourceCategories.astro';
+import DiscoveryFeed from '../../components/DiscoveryFeed.astro';
+import projectChannels from '../../../content/project-video-channels.json';
 import {resourceText} from '../../lib/resource-text';
-import {rankedAnimations,beijingTime,verificationLabel} from '../../lib/resources';
 export function getStaticPaths(){return locales.map(lang=>({params:{lang}}));}
 const lang = Astro.params.lang as 'zh'|'en'|'ja';const s=t(lang);
 const readyIds=baselines.filter(b=>b.state==='ready').map(b=>b.character!.id);
@@ -30,12 +29,17 @@ const displayCount=characters.filter(c=>c.preview&&canUse(c.id,'featured')).leng
 const orderedCharacters=[...characters].sort((a,b)=>rank(a)-rank(b));
 ---
 <Layout lang={lang} title={s.atlas} description={d.intro}>
-  <section class="page-heading resource-home-heading"><div><h1>{rs.homeTitle}</h1><p class="lead">{rs.homeIntro}</p></div></section>
-  <DirectorySearch lang={lang}/>
-  <ResourceCategories lang={lang}/>
-  <section class="animation-latest" aria-labelledby="latest-animation-title"><div class="section-title"><div><h2 id="latest-animation-title">{rs.latest}</h2><p>{rs.latestIntro}</p></div><a class="text-link" href={path(`${lang}/resources/?category=animation`)}>{rs.allAnimations} ↗</a></div><div class="animation-preview-grid">{rankedAnimations.slice(0,3).map((r,i)=><a class="animation-preview" href={path(`${lang}/resources/?category=animation#${r.id}`)}><span class="animation-preview-type"><Icon name="play" size={16}/>{rs.types[r.subtype as keyof typeof rs.types]}</span><h3>{r.title[lang]}</h3><p><strong>#{i+1} · {r.likes!.count.toLocaleString(lang)} {rs.likes}</strong> · <time datetime={r.likes!.observedAt}>{beijingTime.format(new Date(r.likes!.observedAt))}</time></p><p>{r.publisher}</p><span class:list={['resource-verification',{partial:r.verification?.result==='partial-response'||r.verification?.result==='blocked'}]}>{verificationLabel(r,lang)}</span></a>)}</div></section>
+  <h1 class="visually-hidden">{rs.homeTitle}</h1>
+  <DiscoveryFeed {lang}/>
+  <div class="atlas-archive">
   <section class="reference-quicklinks" id="reference-resources" aria-labelledby="reference-resources-title">
     <div class="section-title"><div><h2 id="reference-resources-title">{rs.referenceTitle}</h2><p>{rs.referenceIntro}</p></div></div>
+    <nav class="project-work-links" aria-label={rs.referenceTitle}>
+      <a href={path(`${lang}/chibi/`)}>{rs.chibi}</a>
+      <a href={`${repo}/blob/889e2cc17f5f3da3a064c3dfe627a55c68ac1b05/docs/DOODLE.${lang}.md`}>{rs.doodle}</a>
+      <a href={path(`${lang}/emotes/`)}>{rs.emotes}</a>
+      {projectChannels.map(channel => <a href={channel.url}>{channel.title[lang]} ↗</a>)}
+    </nav>
     <div class="file-links">
       <a href={path(`${lang}/references/`)}>{rs.v5}</a>
       <a href={`${repo}/blob/main/public/generated/README.md#${lang}`}>{rs.projectGuide} ↗</a>
@@ -54,5 +58,6 @@ const orderedCharacters=[...characters].sort((a,b)=>rank(a)-rank(b));
     <div class="character-grid">{orderedCharacters.map(c=><CharacterCard character={c} lang={lang}/>)}</div>
     <div class="empty-state" id="empty-state" hidden><Icon name="search" size={40}/><h2>{s.empty}</h2><p>{s.emptyHint}</p><button class="button secondary" id="clear-filters">{s.clear}</button></div>
   </section>
+  </div>
 </Layout>
 <script>import '../../scripts/catalog';</script>

@@ -32,16 +32,18 @@ try{
  for(const lang of ['zh','en','ja']){
   const response=await page.goto(`${origin}/${lang}/`,{waitUntil:'networkidle'});assert.equal(response.status(),200);
   assert.equal(await page.locator('[data-category-link]').count(),10);
-  const [project,characters]=await page.locator('[data-category-link]').evaluateAll(links=>links.slice(0,2).map(link=>({
-   key:link.dataset.categoryLink, top:link.getBoundingClientRect().top, bottom:link.getBoundingClientRect().bottom,
-  })));
-  assert.deepEqual([project.key,characters.key],['references','characters']);
-  assert.ok(project.bottom<=characters.top);
-  await page.locator('[data-category-link="references"]').click();
+  const leaderboard=await page.locator('.portal-chart ol a').evaluateAll(links=>links.map(a=>a.href));
+  assert.deepEqual(leaderboard,ranked.slice(0,5).map(r=>r.url));
+  async function openCategory(key){
+    await page.locator(`[data-category-link="${key}"]`).click();
+    await page.waitForFunction(c=>document.querySelector('.directory-sidebar [aria-current="true"]')?.dataset.scope===c,key);
+    await page.locator('#directory-category-page').click();
+  }
+  await openCategory('references');
   const projectWorks=page.locator('#reference-resources');
   const entries=await page.locator('.project-work-links a').evaluateAll(links=>links.map(link=>link.href));
   assert.deepEqual(entries, [
-   `${origin}/${lang}/chibi/`, `https://github.com/SelinLee/ai-moe-atlas/blob/main/docs/DOODLE.${lang}.md`, `${origin}/${lang}/emotes/`,
+   `${origin}/${lang}/chibi/`, `https://github.com/SelinLee/ai-moe-atlas/blob/889e2cc17f5f3da3a064c3dfe627a55c68ac1b05/docs/DOODLE.${lang}.md`, `${origin}/${lang}/emotes/`,
    ...projectChannels.map(channel=>channel.url),
   ]);
   assert.equal(await projectWorks.locator(`a[href$="/README.md#${lang}"]`).count(),1);
@@ -87,7 +89,7 @@ try{
   await page.screenshot({path:`.qa/resources-home-${lang}-desktop.png`});
   const visibleRecords=page.locator('[data-resource-category]:visible');
   for(const [category, entries] of Object.entries(collections)){
-   await page.locator(`[data-category-link="${category}"]`).click();
+   await openCategory(category);
    await page.waitForFunction(c=>document.querySelector("#resource-category")?.value===c, category);
    const ids=await visibleRecords.evaluateAll(cards=>cards.map(card=>card.id));
    const expectedIds=entries.map(entry=>entry.id);
@@ -124,7 +126,7 @@ try{
   }
   const personaLink=page.locator('[data-category-link="personas"]');
   assert.equal(await personaLink.locator('strong').innerText(),String(personas.length));
-  await personaLink.click();
+  await openCategory('personas');
   await page.waitForFunction(()=>document.querySelector('#resource-category')?.value==='personas');
   assert.equal(await page.locator('[data-resource-category]:visible').count(),personas.length);
   for(const record of personas){
@@ -151,7 +153,7 @@ try{
   await write.click();
   assert.equal(await page.evaluate(()=>window.getSelection().toString().trim()),expected.trim());
   await page.goto(`${origin}/${lang}/`);
-  await page.locator('[data-category-link="songs"]').click();
+  await openCategory('songs');
   assert.ok(page.url().endsWith(`/${lang}/songs/`));
   assert.deepEqual(await page.locator('[data-song]').evaluateAll(cards=>cards.map(card=>card.id)),rankedSongs.map(({song})=>song.id));
   const [firstSong]=rankedSongs;
@@ -168,7 +170,7 @@ try{
   assert.ok(page.url().endsWith('/songs/'));
   assert.equal(await page.locator('[data-song]').count(),songs.length);
   await page.goto(`${origin}/${lang}/`);
-  await page.locator('[data-category-link="animation"]').click();
+  await openCategory('animation');
   await page.waitForSelector('[data-resource-category="sources"][hidden]',{state:'attached'});
   assert.equal(await page.locator('[data-resource-category]:visible').count(),animationCount);
   assert.equal(await page.locator('#resource-count').innerText(),String(animationCount));

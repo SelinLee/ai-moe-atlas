@@ -16,6 +16,20 @@ try {
     })));
     assert.equal(await page.locator('.site-nav a').count(), 3);
     assert.equal(await page.locator('a[href*="/studio/"]').count(), 0);
+    const picks = page.locator('[data-recommendations] .feed-grid .directory-entry');
+    const sources = () => picks.evaluateAll(links => links.map(a => a.href));
+    const before = await sources();
+    await page.locator('[data-shuffle]').click();
+    await page.locator('[data-recommendations] [role=status]').filter({hasText:/./}).waitFor({state:'attached'});
+    const after = await sources();
+    assert.equal(new Set(after).size, 4);
+    assert.ok(after.every(url => url.startsWith('https://') && !before.includes(url)));
+    const current = page.locator('.spotlight-slide:visible .spotlight-source');
+    const first = await current.getAttribute('href');
+    await page.locator('[data-step="1"]').click();
+    assert.notEqual(await current.getAttribute('href'), first);
+    await page.locator('[data-step="-1"]').click();
+    assert.equal(await current.getAttribute('href'), first);
     await page.locator('.site-nav a[href$="/collection/"]').click();
     const sidebar = page.locator('.directory-sidebar');
     const tab = key => sidebar.locator(`[data-scope="${key}"]`);
@@ -61,7 +75,10 @@ try {
       assert.equal(await results.count(), Math.min(count, 30));
       await checkPreviews(index.filter(row=>row.categories.includes(key)));
       assert.equal(await tab(key).getAttribute('aria-current'), 'true');
-      assert.equal(await page.locator('#directory-category-page').evaluate(a=>a.href), href);
+      assert.equal(new URL(href).searchParams.get('category'), key);
+      assert.equal(new URL(href).pathname, new URL(root + '/collection/').pathname);
+      const primaryLinks = await results.locator('.directory-entry').evaluateAll(links => links.map(a => a.href));
+      assert.deepEqual(primaryLinks, index.filter(row => row.categories.includes(key)).slice(0,30).map(row => row.sourceHref));
       assert.equal(Number.parseInt(await page.locator('#directory-results [role=status]').innerText()), count);
       if (key === 'comics') {
         const comicRows = index.filter(row => row.categories.includes('comics'));
@@ -77,10 +94,20 @@ try {
           assert.ok(await results.count() > shown);
         }
         assert.equal(await results.count(), comicRows.length);
-        assert.deepEqual(await results.locator('.directory-entry').evaluateAll(nodes => nodes.map(a => new URL(a.href).hash.slice(1))), collections.comics.map(row => row.id));
+        assert.deepEqual(await results.locator('.directory-entry').evaluateAll(nodes => nodes.map(a => a.href)), comicRows.map(row => row.sourceHref));
       }
 
     }
+    await tab('animation').click();
+    await page.locator('#directory-chart').click();
+    const ordered = index.filter(row => row.ranking).sort((a,b) => a.ranking.place - b.ranking.place);
+    await page.waitForFunction(() => document.querySelector('#directory-title').textContent === document.querySelector('#directory-results').dataset.chart);
+    await results.first().waitFor();
+    assert.deepEqual(await results.locator('.directory-entry').evaluateAll(links => links.map(a => a.href)), ordered.slice(0,30).map(row=>row.sourceHref));
+    assert.equal(await results.first().locator('time').getAttribute('datetime'), ordered[0].ranking.observedAt);
+    assert.equal(new URL(page.url()).searchParams.get('sort'),'likes');
+    await tab('songs').click();
+    assert.equal(new URL(page.url()).searchParams.has('sort'),false);
     assert.ok(await page.evaluate(()=>window.directoryDocument===document));
     await box.fill('ＺＣｏｄｅ');
     await tab('personas').click();
@@ -105,11 +132,10 @@ try {
     await page.goto(root + '/');
     await box.fill('shangshan');
     await box.press('Enter');
-    const zip = results.locator('a[download][href$="/shangshan-whale.zip"]');
-    await zip.waitFor();
-    const download = page.waitForEvent('download');
-    await zip.click();
-    assert.equal((await download).suggestedFilename(),'shangshan-whale.zip');
+    const whale = results.filter({has:page.locator('a[href$="/characters/shangshan-whale/"]')});
+    await whale.first().waitFor();
+    assert.equal(await whale.first().locator('.directory-entry').getAttribute('href'), 'https://www.bilibili.com/opus/1231977657712771073');
+    assert.equal(await results.locator('a[download]').count(),0);
     assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth > innerWidth + 1), false);
     for (const [query, hash] of [['',''], ['?asset=deep-whale-maid&pose=sleepy','#deep-whale-maid--sleepy'], ['?asset=unknown','']]) {
       await page.goto(root + '/studio/' + query, {waitUntil:'commit'});
@@ -119,7 +145,7 @@ try {
   }
   const root = origin + '/zh/collection/';
   await page.goto(root);
-  const indexUrl = new URL('index.json', root).href;
+  const indexUrl = new URL(await page.locator('#directory-results').getAttribute('data-index'), root).href;
   let count = 0;
   let release;
   const gate = new Promise(resolve => {release = resolve;});

@@ -1,0 +1,149 @@
+---
+import Icon from './Icon.astro';
+import DirectoryCard from './DirectoryCard.astro';
+import ResourceCategories from './ResourceCategories.astro';
+import { directoryIndex, directoryIndexURL } from '../lib/directory';
+import { rankedAnimations, categories, resources, beijingTime } from '../lib/resources';
+import { portalText } from '../lib/portal-text';
+import { navigation } from '../lib/navigation';
+import { path } from '../lib/paths';
+import { characters } from '../lib/data';
+import { canUse } from '../lib/usage';
+import type { Locale } from '../lib/i18n';
+
+const { lang } = Astro.props as { lang: Locale };
+const s = portalText[lang];
+const directory = path(`${lang}/collection/`);
+const rows = directoryIndex(lang);
+const spotlights = ['deep-whale-maid', 'metsh-claude-task-mascot', 'deep-whale-orca'].flatMap((id, i) => {
+  const c = characters.find(character => character.id === id);
+  return c?.preview && canUse(id, 'featured') ? [{ character: c, copy: s.features[i], theme: ['tide','amber','orchid'][i] }] : [];
+});
+const chart = rankedAnimations.slice(0, 5);
+const observed = chart.map(r => new Date(r.likes!.observedAt)).sort((a,b) => a.valueOf()-b.valueOf());
+const dates = new Intl.DateTimeFormat(lang, {timeZone:'Asia/Shanghai', year:'numeric', month:'short', day:'numeric'});
+const chartDates = observed.length ? dates.formatRange(observed[0], observed[observed.length-1]) : '';
+const number = new Intl.NumberFormat(lang, { notation: 'compact', maximumFractionDigits: 1 });
+const indexByEntry = new Map(rows.map(row => [row.href.split('#').at(-1), row]));
+const recent = resources.filter(r => r.addedAt).sort((a,b) =>
+  b.addedAt!.localeCompare(a.addedAt!) || (b.publicationDate ?? '').localeCompare(a.publicationDate ?? '') || a.id.localeCompare(b.id)
+).flatMap(record => indexByEntry.get(record.id) ?? []).slice(0,4);
+
+// Keep the homepage light. Each channel contributes both illustrated and link-only entries to the draw.
+const pool = categories.flatMap(category => {
+  const group = rows.filter(row => row.categories[0] === category);
+  const sample = (withImage: boolean) => {
+    const entries = group.filter(row => !!row.image === withImage);
+    const count = Math.min(entries.length, 8);
+    return Array.from({length:count}, (_, i) => entries[Math.floor(i * entries.length / count)]);
+  };
+  return [...sample(true), ...sample(false)];
+});
+const seed = pool.map(({keywords, action, ...card}) => card);
+const initial = categories.flatMap(category => pool.find(row => row.categories[0] === category && row.image) ?? []).slice(0,4);
+---
+<ResourceCategories lang={lang}/>
+<div class="portal-feed">
+  {spotlights.length > 0 && <section class="spotlight" aria-label={s.spotlight} data-spotlight>
+    {spotlights.map(({character:c, copy, theme}, i) => <article class="spotlight-slide" data-theme={theme} hidden={i !== 0}>
+      <div class="spotlight-orbit" aria-hidden="true"></div>
+      <div class="spotlight-visual"><img src={path(c.preview!)} alt={c.name[lang]} width="380" height="380" loading={i === 0 ? 'eager' : 'lazy'} fetchpriority={i === 0 ? 'high' : 'auto'}/></div>
+      <div class="spotlight-content">
+        <span class="spotlight-label"><Icon name="sparkle" size={16}/>{s.spotlight}</span>
+        <h2>{copy[0]}<span>{copy[1]}</span></h2>
+        <p>{copy[2]}</p>
+        <a class="spotlight-source" href={c.source} target="_blank" rel="noopener noreferrer">{s.source}<Icon name="external" size={14}/></a>
+      </div>
+      <a class="spotlight-credit" href={path(`${lang}/characters/${c.id}/`)} title={s.record}>{c.attribution.map(a => a.name).join(' · ')}</a>
+    </article>)}
+    {spotlights.length > 1 && <div class="spotlight-controls" hidden>
+      <button data-step="-1" aria-label={s.previous}><Icon name="left" size={15}/></button>
+      <span aria-live="polite"><b>1</b> / {spotlights.length}</span>
+      <button data-step="1" aria-label={s.next}><Icon name="right" size={15}/></button>
+    </div>}
+  </section>}
+  <section class="portal-chart" aria-labelledby="chart-title">
+    <div class="feed-heading"><h2 id="chart-title"><Icon name="flame" size={24}/>{s.ranking}</h2><a href={directory+'?category=animation&sort=likes'}>{s.fullRanking}<Icon name="right" size={13}/></a></div>
+    <p>{s.snapshot} · {chartDates}</p>
+    <ol>{chart.map((r,i) => <li><a href={r.url} target="_blank" rel="noopener noreferrer" title={r.title[lang]}>
+      <span class="chart-number" aria-hidden="true">{String(i+1).padStart(2,'0')}</span>
+      <strong>{r.title[lang]}</strong>
+      <span class="chart-count" aria-label={`${r.likes!.count.toLocaleString(lang)} ${s.likes}`} title={`${r.likes!.count.toLocaleString(lang)} ${s.likes} · ${beijingTime.format(new Date(r.likes!.observedAt))} UTC+8`}><Icon name="heart" size={12}/>{number.format(r.likes!.count)}</span>
+    </a></li>)}</ol>
+  </section>
+<section class="feed-section" aria-labelledby="picks-title" data-recommendations data-index={directoryIndexURL(lang)} data-likes={s.likes} data-labels={JSON.stringify(navigation[lang].shortCategory)}>
+  <div class="feed-heading"><h2 id="picks-title"><Icon name="shuffle" size={25}/>{s.picks}</h2><button class="shuffle-button" data-shuffle hidden><Icon name="shuffle" size={15}/>{s.shuffle}</button></div>
+  <ul class="feed-grid">{initial.map(row => <DirectoryCard {row} {lang}/>)}</ul>
+  <span class="visually-hidden" role="status"></span>
+  <template id="pick-card-template"><DirectoryCard {lang}/></template>
+  <script type="application/json" id="pick-seed" set:html={JSON.stringify(seed).replaceAll('<','\\u003c')}></script>
+</section>
+{recent.length > 0 && <section class="feed-section feed-recent" aria-labelledby="recent-title">
+  <div class="feed-heading"><h2 id="recent-title"><Icon name="clock" size={24}/>{s.recent}</h2><a href={directory}>{s.all}<Icon name="right" size={14}/></a></div>
+  <ul class="feed-grid">{recent.map(row => <DirectoryCard {row} {lang}/>)}</ul>
+</section>}
+</div>
+<script>
+  import { renderCard, type CardData } from '../scripts/resource-card';
+
+  const spot = document.querySelector<HTMLElement>('[data-spotlight]');
+  if (spot) {
+    const slides = [...spot.querySelectorAll<HTMLElement>('.spotlight-slide')];
+    const controls = spot.querySelector<HTMLElement>('.spotlight-controls');
+    let current = 0;
+    if (controls) {
+      controls.hidden = false;
+      for (const button of controls.querySelectorAll<HTMLButtonElement>('button')) {
+        button.addEventListener('click', () => {
+          slides[current].hidden = true;
+          current = (current + Number(button.dataset.step) + slides.length) % slides.length;
+          slides[current].hidden = false;
+          controls.querySelector('b')!.textContent = String(current + 1);
+        });
+      }
+    }
+  }
+
+  const picks = document.querySelector<HTMLElement>('[data-recommendations]')!;
+  const template = picks.querySelector<HTMLTemplateElement>('template')!;
+  const seed: CardData[] = JSON.parse(picks.querySelector('#pick-seed')!.textContent!);
+  const labels: Record<string,string> = JSON.parse(picks.dataset.labels!);
+  let fullIndex: CardData[] | undefined;
+  const list = picks.querySelector('ul')!;
+  const shuffle = picks.querySelector<HTMLButtonElement>('[data-shuffle]')!;
+  const status = picks.querySelector<HTMLElement>('[role=status]')!;
+  function draw(pool: CardData[]) {
+    const previous = new Set([...list.querySelectorAll<HTMLAnchorElement>('.directory-entry')].map(a => a.href));
+    const candidates = pool.filter(row => !previous.has(row.sourceHref))
+      .map(row => ({row, order: Math.random()})).sort((a,b) => a.order-b.order).map(({row}) => row);
+    const chosen: CardData[] = [];
+    for (let i = 0; i < 4; i++) {
+      const available = candidates.filter(row => !chosen.some(c => c.sourceHref === row.sourceHref));
+      const fresh = available.filter(row => !chosen.some(c => c.categories[0] === row.categories[0]));
+      const newArt = (row: CardData) => row.image && !chosen.some(c => c.image?.src === row.image!.src);
+      const next = (i < 3 ? fresh.find(newArt) : fresh[0]) ?? fresh[0] ?? available[0];
+      if (next) chosen.push(next);
+    }
+    if (chosen.length) list.replaceChildren(...chosen.map(row =>
+      renderCard(template, row, row.categories[0], labels[row.categories[0]], picks.dataset.likes!)));
+  }
+  if (seed.length > list.children.length) {
+    draw(seed);
+    shuffle.hidden = false;
+    shuffle.addEventListener('click', async () => {
+      shuffle.disabled = true;
+      try {
+        if (!fullIndex) {
+          const response = await fetch(picks.dataset.index!);
+          if (response.ok) fullIndex = await response.json();
+        }
+      } catch {
+        // The preloaded cross-section also works when the full index is offline.
+      } finally {
+        draw(fullIndex ?? seed);
+        status.textContent = [...list.querySelectorAll('strong')].map(el => el.textContent).join(' · ');
+        shuffle.disabled = false;
+      }
+    });
+  }
+</script>

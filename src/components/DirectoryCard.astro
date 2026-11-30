@@ -1,19 +1,27 @@
 ---
-import Icon from './Icon.astro';
 import type { SearchResult } from '../lib/directory';
-import { categoryIcons } from '../lib/resources';
-const { row, categoryLabel } = Astro.props as { row?: SearchResult; categoryLabel?: string };
+import { navigation } from '../lib/navigation';
+import { portalText } from '../lib/portal-text';
+import { sourcePlatform } from '../lib/source-platform';
+import type { Locale } from '../lib/i18n';
+const { row, lang } = Astro.props as { row?: SearchResult; lang: Locale };
 const category = row?.categories[0];
 ---
 <li class="directory-card" data-kind={category} data-picture={row?.image ? '' : undefined}>
-  <a class="directory-entry" href={row?.href}>
-    <span class="directory-art">
-      {row?.image ? <img src={row.image.src} alt="" width="256" height="160" loading="lazy" decoding="async"/> : category && <Icon name={categoryIcons[category]} size={42}/>}
-      {row?.mediaLabel && <span>{row.mediaLabel}</span>}
+  <a class="directory-entry" href={row?.sourceHref} target="_blank" rel="noopener noreferrer">
+    <span class="directory-art" aria-hidden="true">
+      {row?.image && <img src={row.image.src} alt="" width="320" height="180" loading="lazy" decoding="async"/>}
+      <span class="cover-title" hidden={!!row?.image}>{row?.title}</span>
+      <span class="cover-category">{category && navigation[lang].shortCategory[category]}</span>
+      <span class="cover-platform">{row && sourcePlatform(row.sourceHref)}</span>
+      <span class="cover-format" hidden={!row?.mediaLabel}>{row?.mediaLabel}</span>
     </span>
     <strong>{row?.title}</strong>
   </a>
-  <small class="directory-byline">{[categoryLabel, row?.by].filter(Boolean).join(' · ')}</small>
-  <a class="directory-credit" href={row?.image?.source} hidden={!row?.image}>{row?.image?.credit}</a>
-  <a class="directory-action" href={row?.action.href} download={row?.action.download}>{row?.action.label}</a>
+  <small class="directory-byline">{row?.by}</small>
+  <small class="card-metric" hidden={!row?.ranking}>{row?.ranking && <><span>♥ {row.ranking.count.toLocaleString(lang)} {portalText[lang].likes}</span> · <time datetime={row.ranking.observedAt}>{new Intl.DateTimeFormat('en-CA', {timeZone:'Asia/Shanghai'}).format(new Date(row.ranking.observedAt))}</time></>}</small>
+  <div class="card-links">
+    <a class="directory-action" href={row?.href} hidden={row && row.href === row.sourceHref}>{portalText[lang].details}</a>
+    <a class="directory-credit" href={row?.image?.source} hidden={!row?.image}>{row?.image?.credit}</a>
+  </div>
 </li>
