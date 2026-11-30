@@ -45,7 +45,19 @@ try {
         item.querySelector('img').getAttribute('src'), item.querySelector('.directory-credit').textContent,
         item.querySelector('.directory-credit').getAttribute('href'),
       ])),expected);
-      assert.equal(await page.locator('.directory-card:not([data-picture]) img').count(),0);
+      const defaults = page.locator('.directory-list .directory-card:not([data-picture])');
+      assert.equal(await defaults.count(), Math.min(30, rows.length) - expected.length);
+      for (const item of await defaults.evaluateAll(cards => cards.map(card => ({
+        graphic: card.querySelector('.cover-prop').getAttribute('src'),
+        mascot: card.querySelector('.cover-mascot').getAttribute('src'),
+        reference: card.querySelector('.directory-cover-credit').getAttribute('href'),
+        label: card.querySelector('.cover-default').textContent,
+      })))) {
+        assert.match(item.graphic, /\/cover-graphics\/[a-z]+\.webp$/);
+        assert.match(item.mascot, /\/cover-graphics\/whale-maid\.webp$/);
+        assert.ok(item.reference.endsWith('/chibi/#deepseek'));
+        assert.ok(item.label.trim());
+      }
     }
     await checkPreviews(index);
     assert.ok(await results.first().locator('img').evaluate(async image => {
@@ -57,7 +69,9 @@ try {
       assert.ok(allowsUse(reviews,id,'featured'),id);
     }
     assert.ok(index.find(row=>row.href.endsWith('#persona-glm-zcode')).image.src.includes('/collected/zipzippipe-glm/'));
-    assert.ok(index.some(row=>row.image?.src.includes('/category-previews/')));
+    assert.ok(index.find(row=>row.href.endsWith('#lukamaga-tamagent')).image.src.includes('/tamagent-byte/'));
+    assert.ok(index.find(row=>row.href.endsWith('#pitter-gpt-reasoning-desktop-pet')).image.src.includes('/pitter-gpt-high/'));
+    assert.ok(index.find(row=>row.href.endsWith('#qinv-gemini-pro-pixiv-source')).image.src.includes('/qinv-gemini-pro/'));
     for (const width of [1280, 390, 320]) {
       await page.setViewportSize({width, height:844});
       const left = await sidebar.boundingBox(), right = await page.locator('#directory-results').boundingBox();

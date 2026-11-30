@@ -76,6 +76,17 @@ Four Whale Girl images and one Claude silhouette are displayed noncommercially u
 [nyankomint-art]: https://github.com/Nyankomintsu/world-execute-me-lyric-mv/blob/93ac63775ee58b33ff102167514f2603a48940cc/CREDITS.md
 [preview-art]: content/category-preview-artwork.json
 
+## Directory cover illustrations
+
+默认封面的鲸鱼娘配图以 SelinLee 的 Q 版三视图为参考生成。上善无形为原设作者，ZipZipPipe 为女仆版设计者。配图采用 CC BY-NC-SA 4.0，另记录生成与缩图过程。Pitter 桌宠采用 CC BY 4.0，Tamagent 的 Byte 帧采用 CC0 1.0，取自两位作者各自发布的素材。[三视图及署名](docs/CHIBI.zh.md) · [生成记录][cover-graphics] · [原素材、许可与处理记录][preview-art]
+
+The default Whale Girl illustration is an AI-assisted adaptation of SelinLee's chibi turnaround. Original design by 上善无形, maid design by ZipZipPipe. The illustration is shared under CC BY-NC-SA 4.0. GPT Desktop Pet's preview uses Pitter and contributors' CC BY 4.0 artwork. Byte's preview is a frame from the Tamagent contributors' CC0 1.0 sprite sheet. [Turnaround and credits](docs/CHIBI.en.md) · [Generation record][cover-graphics] · [Source files, licenses and processing][preview-art]
+
+共通カバーのクジラ娘は SelinLee のちびキャラ三面図をもとに生成した派生イラストです。原案は上善无形、メイド版は ZipZipPipe。CC BY-NC-SA 4.0 を適用します。GPT Desktop Pet は Pitter と共同制作者の CC BY 4.0 の原画を使用し、Byte は Tamagent 制作者による CC0 1.0 のシートから1コマを使用しています。[三面図とクレジット](docs/CHIBI.ja.md) · [生成記録][cover-graphics] · [素材、ライセンスと加工記録][preview-art]
+
+[cover-graphics]: content/directory-cover-graphics.json
+
+
 ## ai-models-v5 · 2026-10-08
 
 按用户指定，主页展示六张既有生成派生参考页。它们单独存放于 `public/generated/ai-models-v5/`，不属于作者原图采集包。此展示选择不是新增的上游许可；五款角色的改编许可仍未确认，DeepSeek 保留上游 CC BY-NC-SA 4.0 声明。署名、非商用与适用的相同方式共享条件继续有效。[完整说明](docs/REFERENCES.zh.md)。

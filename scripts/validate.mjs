@@ -10,6 +10,11 @@ assertResourceCollections(JSON.parse(await readFile('content/resource-collection
 console.log(`Validated ${resourceCount} resource records, localized metadata, prompt permissions and retained evidence hashes.`);
 console.log(`Validated ${interactiveStars.length} ranked GitHub Star observations.`);
 
+const categoryArtworkLicenses=new Set([
+  'https://creativecommons.org/licenses/by-nc-sa/4.0/',
+  'https://creativecommons.org/licenses/by/4.0/',
+  'https://creativecommons.org/publicdomain/zero/1.0/',
+]);
 const categoryArtwork=JSON.parse(await readFile('content/category-preview-artwork.json','utf8'));
 if (categoryArtwork.schemaVersion !== 1 || categoryArtwork.scope !== 'noncommercial-category-display') {
   throw new Error('Invalid category artwork scope');
@@ -23,7 +28,7 @@ for (const {id,target,credit,source,terms,license,original,preview,notices=[]} o
     throw new Error(`Category artwork must retain pinned sources: ${id}`);
   }
   if (!credit?.trim() || !resources.records.some(record => record.id === target) ||
-      license !== 'https://creativecommons.org/licenses/by-nc-sa/4.0/' ||
+      !categoryArtworkLicenses.has(license) ||
       preview.parentSha256 !== sourceSha256 || original.sha256 !== sourceSha256) {
     throw new Error(`Category artwork attribution or provenance mismatch: ${id}`);
   }
@@ -40,6 +45,11 @@ for (const {id,target,credit,source,terms,license,original,preview,notices=[]} o
       throw new Error(`Category artwork notice mismatch: ${id}`);
     }
   }
+}
+
+const directoryCovers=JSON.parse(await readFile('content/directory-cover-graphics.json','utf8'));
+for(const file of [...directoryCovers.assets, directoryCovers.mascot.reference, directoryCovers.mascot.preview]){
+  if(sha256(await readFile(`public/${file.path}`))!==file.sha256)throw new Error(`Directory cover hash mismatch: ${file.path}`);
 }
 
 const reviews=JSON.parse(await readFile('content/reviews/artwork-uses.json','utf8'));

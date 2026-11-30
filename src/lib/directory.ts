@@ -22,6 +22,7 @@ export type SearchResult = {
   keywords: string;
   image?: { src: string; credit: string; source: string };
   mediaLabel?: string;
+  coverType?: string;
   ranking?: { place: number; count: number; observedAt: string };
   sourceHref: string;
   // Older clients of the public JSON index use this secondary action.
@@ -45,14 +46,36 @@ const personaPortraits: Record<string, string> = {
 const portraits = new Map(characters.filter(c => c.preview && canUse(c.id, 'featured')).map(c => [c.id, c]));
 const projectImages = new Map(categoryArtwork.assets.map(a => [a.target, a]));
 
-function portrait(id: string, kind: string, lang: Locale): SearchResult['image'] {
-  const c = portraits.get(id);
+const sourceKey = (url: string) => url.replace(/\/$/, '');
+const portraitsByPublication = new Map<string, Set<string>>();
+for (const c of portraits.values()) {
+  const publications = c.sourceStatus === 'creator-published' ? [c.source, c.originalPublication] : [c.source];
+  for (const url of publications) {
+    const key = sourceKey(url);
+    const ids = portraitsByPublication.get(key) ?? new Set<string>();
+    ids.add(c.id);
+    portraitsByPublication.set(key, ids);
+  }
+}
+function exactPortrait(url: string) {
+  const ids = portraitsByPublication.get(sourceKey(url));
+  return ids?.size === 1 ? ids.values().next().value : undefined;
+}
+
+function portrait(id: string | undefined, kind: string, lang: Locale): SearchResult['image'] {
+  const c = id ? portraits.get(id) : undefined;
   if (!c?.preview) return;
   return {
     src: path(c.preview),
     credit: `${kind} · ${c.attribution.map(a => a.name).join(' → ')}`,
     source: path(`${lang}/characters/${c.id}/`),
   };
+}
+
+function portraitFromResource(id: string, url: string, lang: Locale) {
+  const original = exactPortrait(url);
+  if (original) return portrait(original, navigation[lang].artCredit, lang);
+  return portrait(personaPortraits[id], resourceText[lang].songs.characterReference, lang);
 }
 
 export function directoryIndex(lang: Locale) {
@@ -176,8 +199,9 @@ export function directoryIndex(lang: Locale) {
         src: path(artwork.preview.path),
         credit: `${n.projectArt} · ${artwork.credit}`,
         source: artwork.terms,
-      } : portrait(personaPortraits[r.id], rs.songs.characterReference, lang),
+      } : portraitFromResource(r.id, r.url, lang),
       mediaLabel,
+      coverType: r.subtype,
       ranking: r.likes && animationRanks.has(r.id) ? {
         place: animationRanks.get(r.id)!, count: r.likes.count, observedAt: r.likes.observedAt,
       } : undefined,
@@ -198,4 +222,4 @@ export function directoryIndex(lang: Locale) {
   return [...highlights, ...rows.filter(row => !highlights.has(row))];
 }
 
-export const directoryIndexURL = (lang: Locale) => path(`${lang}/collection/index.json?v=2`);
+export const directoryIndexURL = (lang: Locale) => path(`${lang}/collection/index.json?v=3`);

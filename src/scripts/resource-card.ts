@@ -1,3 +1,4 @@
+import { coverDesign } from '../lib/cover-design';
 import { sourcePlatform } from '../lib/source-platform';
 import type { SearchResult } from '../lib/directory';
 
@@ -7,21 +8,25 @@ const date = new Intl.DateTimeFormat('en-CA', {timeZone:'Asia/Shanghai'});
 export function renderCard(cardTemplate: HTMLTemplateElement, row: CardData, kind: string, categoryLabel: string, likesLabel: string) {
   const item = cardTemplate.content.firstElementChild!.cloneNode(true) as HTMLLIElement;
   item.dataset.kind = kind;
-  const media = item.querySelector('.directory-art')!;
+  const image = item.querySelector<HTMLImageElement>('.cover-resource')!;
   const credit = item.querySelector<HTMLAnchorElement>('.directory-credit')!;
   if (row.image) {
     item.dataset.picture = '';
-    const image = document.createElement('img');
-    image.alt = '';
-    image.width = 256;
-    image.height = 160;
-    image.loading = 'lazy';
-    image.decoding = 'async';
+    item.querySelector('.cover-scene')!.remove();
     image.src = row.image.src;
-    media.prepend(image);
+    image.hidden = false;
     credit.href = row.image.source;
     credit.textContent = row.image.credit;
     credit.hidden = false;
+  } else {
+    image.remove();
+    const design = coverDesign(row);
+    item.dataset.palette = String(design.palette);
+    item.dataset.layout = String(design.layout);
+    item.querySelector<HTMLImageElement>('.cover-prop')!.src = design.graphic;
+    item.querySelector<HTMLElement>('.cover-scene')!.hidden = false;
+    item.querySelector<HTMLElement>('.cover-default')!.hidden = false;
+    item.querySelector<HTMLElement>('.directory-cover-credit')!.hidden = false;
   }
   const coverTitle = item.querySelector<HTMLElement>('.cover-title')!;
   coverTitle.hidden = !!row.image;

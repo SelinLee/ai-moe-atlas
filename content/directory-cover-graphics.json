@@ -1,0 +1,134 @@
+{
+  "kind": "generated-site-graphics",
+  "generator": "OpenAI ImageGen",
+  "description": "A transparent atlas of nine editorial illustrations of media objects. Used only as generic directory covers.",
+  "source": {
+    "width": 1254,
+    "height": 1254,
+    "sha256": "0c6ca4f69f315c15384170e52d6a21892657b9fdb828f0e4d5ea6c53f8cc6361"
+  },
+  "processing": "Extract the nine individual sprites, scale proportionally and encode as WebP with transparency.",
+  "assets": [
+    {
+      "name": "film",
+      "path": "cover-graphics/film.webp",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 423,
+        "height": 411
+      },
+      "sha256": "739151710182a1fdae3ef0a183f630cbb1563db15ac3a36489e009b7cd037432"
+    },
+    {
+      "name": "vinyl",
+      "path": "cover-graphics/vinyl.webp",
+      "crop": {
+        "left": 423,
+        "top": 0,
+        "width": 419,
+        "height": 411
+      },
+      "sha256": "cc0afb64f44848aded114513d5b03bad4ae7622345e853e70152a2e33ea55027"
+    },
+    {
+      "name": "game",
+      "path": "cover-graphics/game.webp",
+      "crop": {
+        "left": 842,
+        "top": 0,
+        "width": 412,
+        "height": 411
+      },
+      "sha256": "ba6d482586de470a1f6c7db40ead85a095d26ef7947fef5ad9d65ea7878572d0"
+    },
+    {
+      "name": "headphones",
+      "path": "cover-graphics/headphones.webp",
+      "crop": {
+        "left": 0,
+        "top": 411,
+        "width": 423,
+        "height": 398
+      },
+      "sha256": "9a81a676905d755c567c22f54f6b0ffd527b25abc2234580ccc32969b4c7d28a"
+    },
+    {
+      "name": "comic",
+      "path": "cover-graphics/comic.webp",
+      "crop": {
+        "left": 423,
+        "top": 411,
+        "width": 419,
+        "height": 398
+      },
+      "sha256": "04e228c37eaf08ba46bec27510949d8bc72118e0a3aa354cb3808f907bf98057"
+    },
+    {
+      "name": "stickers",
+      "path": "cover-graphics/stickers.webp",
+      "crop": {
+        "left": 842,
+        "top": 411,
+        "width": 412,
+        "height": 398
+      },
+      "sha256": "0ba50b2bc3a84feb1c943f7fc141eb1ffeec1dc7fa98db5ec2a6bf83f10b2047"
+    },
+    {
+      "name": "desktop",
+      "path": "cover-graphics/desktop.webp",
+      "crop": {
+        "left": 0,
+        "top": 809,
+        "width": 423,
+        "height": 445
+      },
+      "sha256": "5240c23de05c9b65f3654914e8544cbf90bbf592188337030b42dfcec7a5f9aa"
+    },
+    {
+      "name": "rig",
+      "path": "cover-graphics/rig.webp",
+      "crop": {
+        "left": 423,
+        "top": 809,
+        "width": 419,
+        "height": 445
+      },
+      "sha256": "a17639909a91eb7e270967e3bb2de7ef3458a998850f9e2266d8146cb80b63e2"
+    },
+    {
+      "name": "archives",
+      "path": "cover-graphics/archives.webp",
+      "crop": {
+        "left": 842,
+        "top": 809,
+        "width": 412,
+        "height": 445
+      },
+      "sha256": "bbd757c31b13002ebc65fd2c96f0fd07bd21017ead8a017eb55c60d7ac62c994"
+    }
+  ],
+  "mascot": {
+    "name": "DeepSeek Whale Girl — waving sticker",
+    "kind": "generated-adaptation",
+    "generatedAt": "2026-11-30",
+    "prompt": "Use case: stylized concept. Create one production-ready transparent chibi sticker of EXACTLY the same blue-haired DeepSeek whale maid seen in the supplied creator's turnaround sheet. The sheet is the character ID and proportion reference; show only the FRONT view at a tiny flattering three-quarter angle, not a sheet. Hard requirements from the reference: navy to cornflower gradient flowing long hair and curled front ahoge, scalloped white maid headband, very large blue eyes, navy maid dress with white collar and cuffs, white bib apron with the same small blue whale silhouette, side blue bow, wide blue whale tail visible clearly on the right, black shoes, super-short two-head-tall silhouette. Slight joyful wave with her left hand, other hand stays near her apron, same bright closed or gently open smile. Crisp professional 2D clean-line anime cel shading, exact blue and white hues, large clear silhouette at 100px. No props, no other character, no new costume/features, no logos, no text, no floor shadow. Full body centered with 8% padding, isolated real transparent background, no checkerboard. This is a faithful badge for a link directory's default covers.",
+    "reference": {
+      "path": "generated/super-chibi-v1/deepseek/preview.webp",
+      "sha256": "c2bffe5fac002fc52ebc804e18055a448313b2d58e4f1a8d873969fc81787f83"
+    },
+    "credit": [
+      "SelinLee",
+      "上善无形",
+      "ZipZipPipe"
+    ],
+    "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "originalSha256": "6723c91f8ffd133776596b3b09e3d7c1871cca518094d4dca2fb5824d6b02055",
+    "preview": {
+      "path": "cover-graphics/whale-maid.webp",
+      "sha256": "ef6dca0dba892887c387d0b026a1755027cffd95582e241b3475b3cd56c2a2e5",
+      "processing": "Proportional downscaling to 320 px and WebP encoding with transparency."
+    }
+  }
+}

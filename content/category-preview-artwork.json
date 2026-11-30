@@ -186,6 +186,88 @@
           "sha256": "5ded6ceb3b1d03c64c8c43943b17756243e1ea9861336822c685ae3f74e16541"
         }
       ]
+    },
+    {
+      "id": "pitter-gpt-high",
+      "target": "pitter-gpt-reasoning-desktop-pet",
+      "credit": "Pitter and contributors · CC BY 4.0",
+      "usage": "High idle character illustration published as part of GPT Desktop Pet.",
+      "source": {
+        "url": "https://github.com/zxcvb130710-rgb/codex-desktop-pet/blob/05636f4c731615c18b590d04783f49d7a2829558/assets/high-idle.png",
+        "rawUrl": "https://raw.githubusercontent.com/zxcvb130710-rgb/codex-desktop-pet/05636f4c731615c18b590d04783f49d7a2829558/assets/high-idle.png",
+        "commit": "05636f4c731615c18b590d04783f49d7a2829558",
+        "path": "assets/high-idle.png",
+        "gitBlobSha1": "fb2ee598dc171708cc367d61437c97502767872d",
+        "httpStatus": 200,
+        "accessedAt": "2026-11-28T13:59:28.867Z",
+        "sourceSha256": "b21d28297ce2c484152a6b56e484a2ba1f1fb26356ce6e60040273fe8d007287",
+        "bytes": 2232989,
+        "width": 1194,
+        "height": 1317,
+        "format": "png",
+        "hasAlpha": true
+      },
+      "terms": "https://github.com/zxcvb130710-rgb/codex-desktop-pet/blob/05636f4c731615c18b590d04783f49d7a2829558/ASSET_LICENSE.md",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "original": {
+        "path": "category-previews/pitter-gpt-high/original.png",
+        "sha256": "b21d28297ce2c484152a6b56e484a2ba1f1fb26356ce6e60040273fe8d007287"
+      },
+      "preview": {
+        "path": "category-previews/pitter-gpt-high/preview.webp",
+        "sha256": "2cb1376aecc4bab27072e855daac68220f045001d2f41197ccfe4d6e1170a921",
+        "parentSha256": "b21d28297ce2c484152a6b56e484a2ba1f1fb26356ce6e60040273fe8d007287",
+        "width": 320,
+        "height": 320,
+        "process": "Scale proportionally, pad with transparency and encode as WebP. No cropping."
+      },
+      "notices": [
+        {
+          "path": "category-previews/pitter-gpt-high/LICENSE",
+          "sha256": "73c18b45cdfac8972866aefecb1121de01800c19993d86bc34aa1e1dbb6d3a85"
+        }
+      ]
+    },
+    {
+      "id": "tamagent-byte",
+      "target": "lukamaga-tamagent",
+      "credit": "Tamagent contributors · Byte · CC0 1.0",
+      "usage": "First idle frame of Byte, an original built-in Tamagent pet. The source sprite sheet is preserved.",
+      "source": {
+        "url": "https://github.com/lukamaga/tamagent/blob/fc160c64f9440d530e16b22638e6932093880e5c/pets/byte/spritesheet.webp",
+        "rawUrl": "https://raw.githubusercontent.com/lukamaga/tamagent/fc160c64f9440d530e16b22638e6932093880e5c/pets/byte/spritesheet.webp",
+        "commit": "fc160c64f9440d530e16b22638e6932093880e5c",
+        "path": "pets/byte/spritesheet.webp",
+        "gitBlobSha1": "b77ec82d0f7de310239855b8d9662a2783a5f760",
+        "httpStatus": 200,
+        "accessedAt": "2026-11-29T16:51:27.158Z",
+        "sourceSha256": "eca50153835085b5220252541efe18b42d590be3a931d66bece1f31946d84f2d",
+        "bytes": 10070,
+        "width": 1536,
+        "height": 2288,
+        "format": "webp",
+        "hasAlpha": true
+      },
+      "terms": "https://github.com/lukamaga/tamagent/blob/fc160c64f9440d530e16b22638e6932093880e5c/pets/byte/LICENSE.md",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "original": {
+        "path": "category-previews/tamagent-byte/original.webp",
+        "sha256": "eca50153835085b5220252541efe18b42d590be3a931d66bece1f31946d84f2d"
+      },
+      "preview": {
+        "path": "category-previews/tamagent-byte/preview.webp",
+        "sha256": "d27fa0afee185d2a6319c1c00e7d72a6f83c927bbcb543baf8cd51d946891ed0",
+        "parentSha256": "eca50153835085b5220252541efe18b42d590be3a931d66bece1f31946d84f2d",
+        "width": 320,
+        "height": 320,
+        "process": "Extract the first idle frame (0, 0, 192, 208), then scale proportionally with nearest-neighbor sampling, pad with transparency and encode as WebP."
+      },
+      "notices": [
+        {
+          "path": "category-previews/tamagent-byte/LICENSE",
+          "sha256": "68eed5db6bc0988415e99c769c4ec52b0929c406c511abd81eb6b869c1ce9439"
+        }
+      ]
     }
   ]
 }
