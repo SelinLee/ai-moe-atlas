@@ -1,0 +1,49 @@
+{
+  "url": "https://www.bilibili.com/video/BV1UY4g6yEcy/",
+  "accessedAt": "2026-11-30T18:41:24.653Z",
+  "httpStatus": 200,
+  "scope": "Official video metadata verifies publication and uploader. Design and music attribution follow the uploader’s credits. Usage terms are unconfirmed.",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1UY4g6yEcy",
+  "descriptionSha256": "9bd2a27c57d6097fdb4e20a3fd30a07908a5084c0cf63453c97f2b6a4d849443",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "Claude大小姐在运营",
+      "url": "https://space.bilibili.com/3747572619414174"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "【睡前童话】",
+      "url": "https://space.bilibili.com/3747572619414174/lists/9395058?type=season"
+    }
+  ],
+  "citedPublications": [],
+  "detailResponse": {
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1UY4g6yEcy",
+    "observedAt": "2026-11-30T18:43:39.829Z",
+    "httpStatus": 200,
+    "sha256": "f2e0836b39fda3535fe19160f439483403270659e1297867f5d6d46471e6716d"
+  },
+  "parts": [
+    {
+      "position": 1,
+      "title": "英文版",
+      "duration": 718
+    },
+    {
+      "position": 2,
+      "title": "中文版",
+      "duration": 825
+    }
+  ],
+  "metadata": {
+    "bvid": "BV1UY4g6yEcy",
+    "title": "【睡前童话·第五夜】绒布小兔子",
+    "owner": {
+      "name": "Claude大小姐在运营",
+      "mid": 3747572619414174
+    },
+    "pubdate": 1793707200,
+    "duration": 1543
+  }
+}

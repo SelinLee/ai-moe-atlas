@@ -1,0 +1,44 @@
+{
+  "url": "https://www.bilibili.com/video/BV1f5pM65EnE/",
+  "accessedAt": "2026-11-30T18:41:27.744Z",
+  "httpStatus": 200,
+  "scope": "Official video metadata verifies publication and uploader. Design and music attribution follow the uploader’s credits. Usage terms are unconfirmed.",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1f5pM65EnE",
+  "descriptionSha256": "e735a7b1cf4ffed4b0728780eb6a94594029555ad242b988d378f6b2dfa9f37f",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "海拉鲁刺客兄弟会成员",
+      "url": "https://space.bilibili.com/500998488"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "！？Deep？！",
+      "url": "https://space.bilibili.com/500998488/lists/9316068?type=season"
+    }
+  ],
+  "citedPublications": [],
+  "detailResponse": {
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1f5pM65EnE",
+    "observedAt": "2026-11-30T18:43:44.160Z",
+    "httpStatus": 200,
+    "sha256": "e8e1f758c627db46ddb56d0f0c93a054a9f80189e79d413cca0c0af498e5d362"
+  },
+  "parts": [
+    {
+      "position": 1,
+      "title": "圈地自萌，但是跑马圈地？DeepSeek形象之争×《圈》",
+      "duration": 165
+    }
+  ],
+  "metadata": {
+    "bvid": "BV1f5pM65EnE",
+    "title": "圈地自萌，但是跑马圈地？DeepSeek形象之争×《圈》",
+    "owner": {
+      "name": "海拉鲁刺客兄弟会成员",
+      "mid": 500998488
+    },
+    "pubdate": 1791359109,
+    "duration": 165
+  }
+}

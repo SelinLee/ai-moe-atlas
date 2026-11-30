@@ -1,0 +1,64 @@
+{
+  "url": "https://www.bilibili.com/video/BV1j8xy6QEjG/",
+  "accessedAt": "2026-11-30T18:41:32.347Z",
+  "httpStatus": 200,
+  "scope": "Official video metadata verifies publication and uploader. Design and music attribution follow the uploader’s credits. Usage terms are unconfirmed.",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1j8xy6QEjG",
+  "descriptionSha256": "127104d20076c242982e52bbb28c26ae3081a2d88c724b5267bb1a752d2eb947",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "海拉鲁刺客兄弟会成员",
+      "url": "https://space.bilibili.com/500998488"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "！？Deep？！",
+      "url": "https://space.bilibili.com/500998488/lists/9316068?type=season"
+    },
+    {
+      "role": "cited-repost",
+      "title": "时之飞翔 · 強風オールバック",
+      "url": "https://www.bilibili.com/video/BV1aj411y7o6/"
+    },
+    {
+      "role": "credited-original-release",
+      "title": "ゆこぴ · 強風オールバック",
+      "url": "https://www.youtube.com/watch?v=D6DVTLvOupE"
+    }
+  ],
+  "citedPublications": [
+    {
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1aj411y7o6",
+      "observedAt": "2026-11-30T18:43:55.390Z",
+      "httpStatus": 200,
+      "sha256": "41f33f04edd38ba8875953447df10e38d2e9445ffcfc6fd68957a6b7052adc20",
+      "bvid": "BV1aj411y7o6",
+      "publisher": "时之飞翔",
+      "sourceTitle": "【歌愛ユキ】强风大背头原版-強風オールバック【Yukopi（ゆこぴ）】"
+    }
+  ],
+  "detailResponse": {
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1j8xy6QEjG",
+    "observedAt": "2026-11-30T18:43:49.336Z",
+    "httpStatus": 200,
+    "sha256": "41c9a732b609e0f5d786e234ca1e4c53f7a48a7b89b64643bf20bee292866c40"
+  },
+  "parts": [
+    {
+      "position": 1,
+      "title": "【强风飞机耳】Gemini的强风大背头",
+      "duration": 137
+    }
+  ],
+  "metadata": {
+    "bvid": "BV1j8xy6QEjG",
+    "title": "【强风飞机耳】Gemini的强风大背头",
+    "owner": {
+      "name": "海拉鲁刺客兄弟会成员",
+      "mid": 500998488
+    },
+    "pubdate": 1793457674,
+    "duration": 137
+  }
+}

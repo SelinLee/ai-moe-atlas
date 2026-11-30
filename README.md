@@ -34,32 +34,32 @@
 [GLM 狐娘 · ZCode 版](https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md) · [Claude 娘「小克」· deslop 写作卡](https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md) · [DeepSeek 大肥鱼 · QQ 聊天版](https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md)
 
 <!-- category-picks:songs -->
-**[🎵 歌曲](#songs)** · 300 首曲目\
-[人是猫 · 大肥鱼翻唱](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [我的悲伤是水做的 · 白龙娘重绘](https://www.bilibili.com/video/BV14Cnu64ErL/) · [Hello, I’m Gemini · 原创手书 PV](https://www.bilibili.com/video/BV1iesk6jE2R/)
+**[🎵 歌曲](#songs)** · 303 首曲目\
+[人是猫 · 大肥鱼翻唱](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [我的悲伤是水做的 · 白龙娘重绘](https://www.bilibili.com/video/BV14Cnu64ErL/) · [DeepSeek 与 GPT · 催眠师](https://www.bilibili.com/video/BV1a84G6sEu6/)
 
 <!-- category-picks:stickers -->
-**[🗨️ 表情包与反应图](#stickers)** · 15 条记录\
-[雾雪 · 大肥鱼与 GPT 娘表情包原发布](https://www.bilibili.com/video/BV13xnt6QE6s/) · [Gemini 猫娘 · 表情包与无猫耳差分](https://www.bilibili.com/opus/1264669110489317411) · [鲸鲸表情包 · 第二期](https://www.bilibili.com/video/BV1v9pi6HE83/)
+**[🗨️ 表情包与反应图](#stickers)** · 16 条记录\
+[雾雪 · 大肥鱼与 GPT 娘表情包原发布](https://www.bilibili.com/video/BV13xnt6QE6s/) · [Gemini 猫娘 · 表情包与无猫耳差分](https://www.bilibili.com/opus/1264669110489317411) · [GPT 娘 · QQ 机器人表情](https://www.bilibili.com/video/BV1PCJy6nEm3/)
 
 <!-- category-picks:rigs -->
 **[🧩 可动模型与绑定](#rigs)** · 12 条记录\
 [欧鲸鲸 · Live2D 配布原帖](https://www.bilibili.com/video/BV1djx46iEuH/) · [水原镜 · 蓝色大肥鱼 MMD 模型配布](https://www.aplaybox.com/details/model/j9z4quaACJV1) · [木子恶魔 · 蓝色小肥鱼 VRM 原发布](https://www.aplaybox.com/details/model/ayXkRzVflmnd)
 
 <!-- category-picks:comics -->
-**[📖 漫画与连载](#comics)** · 97 篇作品\
-[AI GIRLS · 初见 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ ·《吉田的万圣节》](https://note.com/chatgpt_ysd/n/n43469edeace1) · [吉田漫画 · AI 评论，又由 AI 回复](https://note.com/chatgpt_ysd/n/n59dd5be7150b)
+**[📖 漫画与连载](#comics)** · 99 篇作品\
+[AI GIRLS · 初见 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ ·《吉田的万圣节》](https://note.com/chatgpt_ysd/n/n43469edeace1) · [カワムラ · Gemini 的自主决定权](https://note.com/chatgpt_ysd/n/na1af2456310d)
 
 <!-- category-picks:animations -->
-**[🎬 动画与视频二创](#animations)** · 2271 条记录\
-[如果聊天窗口就是她的整个世界](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大肥鱼的合租日常 · 第二季 1–6 集合集](https://www.bilibili.com/video/BV14F1uzPEPH/) · [AI 娘旅行团 · Grok 在上海还有房？](https://www.bilibili.com/video/BV1wm1uzwEqE/)
+**[🎬 动画与视频二创](#animations)** · 2288 条记录\
+[如果聊天窗口就是她的整个世界](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大肥鱼的合租日常 · 第二季 1–6 集合集](https://www.bilibili.com/video/BV14F1uzPEPH/) · [第十一夜 · 不情愿的龙](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
-**[🐾 桌宠与交互项目](#desktop-pets)** · 269 个项目\
-[dsh-TUI · Deepy 像素鲸鱼](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D 编程桌宠](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [DSH Desktop Pet · ming 的桌宠](https://github.com/Mng12345/dsh-desktop-pet-codex/blob/5ed0739e34090115499e0c409d796b9a8cf5fc7e/README.md)
+**[🐾 桌宠与交互项目](#desktop-pets)** · 270 个项目\
+[dsh-TUI · Deepy 像素鲸鱼](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D 编程桌宠](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Kimi 娘 · Windows 任务提醒桌宠](https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md)
 
 <!-- category-picks:sources -->
-**[📚 作者作品与出处](#sources)** · 360 条来源\
-[上善无形 · 鲸鱼娘原作](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini 家族合照](https://www.bilibili.com/opus/1273349110528737288) · [AI 娘旅行团 · 作者合集](https://space.bilibili.com/3546871719004732/lists/9645515?type=season)
+**[📚 作者作品与出处](#sources)** · 366 条来源\
+[上善无形 · 鲸鱼娘原作](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini 家族合照](https://www.bilibili.com/opus/1273349110528737288) · [カワムラ · ヨシコ出图对照](https://note.com/chatgpt_ysd/n/n8f944ccfc36e)
 
 <a id="references"></a>
 
@@ -169,6 +169,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 
 ### 🎵 歌曲
 
+鲸鱼娘的《Token is Mine》连回真島ゆろ的原曲。Gemini 版《强风大背头》同时注明投稿者引用的 B 站转载和ゆこぴ的原版 MV。 [Time is Mine](https://selinlee.github.io/ai-moe-atlas/zh/songs/#time-is-mine) · [强风大背头](https://selinlee.github.io/ai-moe-atlas/zh/songs/#powerful-wind-slicked-back-hair)
+
 新增三首曲目，分别链接 JVC 原版 MV、ピノキオピー发行目录和《Hello, I’m Gemini》的原创 PV。 [ときどきどきどき](https://selinlee.github.io/ai-moe-atlas/zh/songs/#tokidoki-dokidoki) · [超主人公](https://selinlee.github.io/ai-moe-atlas/zh/songs/#super-superhero-pinocchiop) · [Hello, I’m Gemini](https://selinlee.github.io/ai-moe-atlas/zh/songs/#hello-im-gemini)
 
 新增饭团鱼电台的原创钢琴曲《一条鱼的麦田》，与该作者此前的原创曲并列。 [一条鱼的麦田](https://selinlee.github.io/ai-moe-atlas/zh/songs/#a-fish-wheat-field) · [我听不到它](https://selinlee.github.io/ai-moe-atlas/zh/songs/#i-cant-hear-it)
@@ -227,11 +229,11 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 
 | 曲目 | 原曲 / 原唱 | 二创代表 | B 站点赞 |
 | --- | --- | --- | ---: |
-| [人是猫](https://selinlee.github.io/ai-moe-atlas/zh/songs/#humans-are-cats) | 张卡斯 · 洛天依 | 大肥鱼翻唱《人是猫》真完整版 | 468,234 |
-| [雨爱](https://selinlee.github.io/ai-moe-atlas/zh/songs/#rainie-love) | 楊丞琳 · Rainie Yang | 雨爱 · 司凤版 · 大鲸鱼翻唱 | 250,955 |
-| [Trouble Maker](https://selinlee.github.io/ai-moe-atlas/zh/songs/#trouble-maker-duo) | Trouble Maker · HyunA &amp; Jang Hyun-seung | 奶龙与豆包《Trouble Maker》· Token 没啦 | 246,442 |
-| [One Last Kiss](https://selinlee.github.io/ai-moe-atlas/zh/songs/#one-last-kiss) | 宇多田ヒカル | 大肥鱼翻唱《One Last Kiss》 | 182,296 |
-| [Let Me Go · 大肥鱼摸鱼歌](https://selinlee.github.io/ai-moe-atlas/zh/songs/#let-me-go) | 星落落_oi | 大肥鱼单曲《Let Me Go》动画 PV | 134,546 |
+| [人是猫](https://selinlee.github.io/ai-moe-atlas/zh/songs/#humans-are-cats) | 张卡斯 · 洛天依 | 大肥鱼翻唱《人是猫》真完整版 | 469,361 |
+| [One Last Kiss](https://selinlee.github.io/ai-moe-atlas/zh/songs/#one-last-kiss) | 宇多田ヒカル | 大肥鱼翻唱《One Last Kiss》 | 271,357 |
+| [雨爱](https://selinlee.github.io/ai-moe-atlas/zh/songs/#rainie-love) | 楊丞琳 · Rainie Yang | 雨爱 · 司凤版 · 大鲸鱼翻唱 | 252,005 |
+| [Trouble Maker](https://selinlee.github.io/ai-moe-atlas/zh/songs/#trouble-maker-duo) | Trouble Maker · HyunA &amp; Jang Hyun-seung | 奶龙与豆包《Trouble Maker》· Token 没啦 | 246,717 |
+| [Let Me Go · 大肥鱼摸鱼歌](https://selinlee.github.io/ai-moe-atlas/zh/songs/#let-me-go) | 星落落_oi | 大肥鱼单曲《Let Me Go》动画 PV | 134,941 |
 | [说谎的马卡龙](https://selinlee.github.io/ai-moe-atlas/zh/songs/#usotsuki-macaron) | 暴飲暴食P feat. 重音テト | 大肥鱼翻唱《说谎的马卡龙》 | 119,030 |
 | [world.execute(me);](https://selinlee.github.io/ai-moe-atlas/zh/songs/#world-execute-me) | Mili | 如果聊天窗口就是她的整个世界 | 112,978 |
 | [烂奇迹](https://selinlee.github.io/ai-moe-atlas/zh/songs/#rotting-miracle) | 杨羊烊Koi | 大肥鱼翻唱《烂奇迹》 | 103,890 |
@@ -356,6 +358,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 
 ### 🎬 动画与视频二创
 
+《睡前童话》已收齐十一夜，可以按作者顺序从第一夜读到 GPT 出演的《不情愿的龙》。 [十一夜目录](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#claude-bedtime-tales-playlist) · [点赞观测记录](content/research/2026-12-01/bilibili-cumulative-likes-bedtime-tales-and-deep.json)
+
 新增 27 条二创，刷新 57 条旧作点赞。17 条候选仍待核。 [AI 娘旅行团 · 5 支](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8CAI%20%E5%A8%98%E6%97%85%E8%A1%8C%E5%9B%A2%E3%80%8D) · [AI 娘化 · 6 支](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8CAI%20%E5%A8%98%E5%8C%96%20%C2%B7%20%E6%99%A8%E6%9B%A6%E5%BD%92%E6%9D%A5%E6%A2%A6%E8%A7%81%E5%85%AE%E3%80%8D) · [AI 娘名著大乱炖 · 5 支](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8CAI%20%E5%A8%98%E5%90%8D%E8%91%97%E5%A4%A7%E4%B9%B1%E7%82%96%E3%80%8D) · [小白白 · 13 支角色二创](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8CAI%20%E5%A8%98%E5%90%83%E7%93%9C%E4%B8%8E%E6%95%B4%E6%B4%BB%E5%89%A7%E5%9C%BA%E3%80%8D) · [本批点赞快照](content/research/2026-11-30/bilibili-cumulative-likes-november-30-ai-girls-travel-and-gemini.json)
 
 新增 121 条二创，刷新 68 条旧作点赞。邦多利素世与饭团鱼电台的两组合集已补齐。17 条候选点赞待核。 [邦多利素世 · 全 95 支](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8C%E5%A4%A7%E8%82%A5%E9%B1%BCdeepseek%E5%A8%98%20%C2%B7%20%E9%82%A6%E5%A4%9A%E5%88%A9%E7%B4%A0%E4%B8%96%E3%80%8D) · [饭团鱼电台 · 全 48 支](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation&q=%E4%BD%9C%E8%80%85%E5%90%88%E9%9B%86%E3%80%8C%E5%A4%A7%E8%82%A5%E9%B1%BC%20%C2%B7%20%E9%A5%AD%E5%9B%A2%E9%B1%BC%E7%94%B5%E5%8F%B0%E3%80%8D) · [Kanasuke_ · 扫地机器人短片](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1e7xb6yeba) · [本批点赞快照](content/research/2026-11-30/bilibili-cumulative-likes-november-30-bandoli-and-riceball.json)
@@ -416,22 +420,22 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 
 这里列出 B 站官方累计点赞前十名。同赞按发布日期、BV 号排序。每条数据附官方链接和观测时刻。
 
-[打开在线完整榜单](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation) · [点赞观测证据](content/research/) · [历史快照](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#like-evidence)
+[打开在线完整榜单](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation) · [点赞观测证据](content/research/2026-12-01/bilibili-cumulative-likes-bedtime-tales-and-deep.json) · [历史快照](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#like-evidence)
 
 [看最新投稿](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation&sort=recent) · [看 MV](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation&type=mv) · [看剧情短片](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation&type=story) · [看舞蹈](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation&type=dance) · [待核点赞的候选](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#pending-animation-evidence)
 
 | 排名 | 作品 | 发布者 | 累计点赞（北京时间） |
 | ---: | --- | --- | ---: |
-| 1 | [大肥鱼翻唱《人是猫》真完整版](https://www.bilibili.com/video/BV1fYpn6SEk9/) | 星落落_oi | [468,234](https://api.bilibili.com/x/web-interface/view?bvid=BV1fYpn6SEk9) · 2026-11-30 01:07:10 |
-| 2 | [大肥鱼翻唱《人是猫》完整版](https://www.bilibili.com/video/BV1XXHD6sEe7/) | 星落落_oi | [379,017](https://api.bilibili.com/x/web-interface/view?bvid=BV1XXHD6sEe7) · 2026-11-30 01:07:09 |
-| 3 | [大肥鱼，你怎么穿着 Claude 的衣服](https://www.bilibili.com/video/BV1LBnb6aERV/) | 以尘动画 | [332,883](https://api.bilibili.com/x/web-interface/view?bvid=BV1LBnb6aERV) · 2026-11-29 23:48:10 |
-| 4 | [饿了好几个小时的大肥鱼](https://www.bilibili.com/video/BV1GsWv6jErZ/) | 东洋雪莲 | [319,564](https://api.bilibili.com/x/web-interface/view?bvid=BV1GsWv6jErZ) · 2026-11-29 23:48:11 |
-| 5 | [新宿决战 · DeepSeek 娘对豆包](https://www.bilibili.com/video/BV1dsai6CErz/) | 明末召唤师 | [256,525](https://api.bilibili.com/x/web-interface/view?bvid=BV1dsai6CErz) · 2026-11-29 23:48:11 |
-| 6 | [雨爱 · 司凤版 · 大鲸鱼翻唱](https://www.bilibili.com/video/BV1Baxj61ESa/) | 美味的肥鱼饭团 | [250,955](https://api.bilibili.com/x/web-interface/view?bvid=BV1Baxj61ESa) · 2026-11-29 23:48:13 |
-| 7 | [奶龙与豆包《Trouble Maker》· Token 没啦](https://www.bilibili.com/video/BV1stsZ6iESz/) | 青时晚 | [246,442](https://api.bilibili.com/x/web-interface/view?bvid=BV1stsZ6iESz) · 2026-11-29 23:48:13 |
-| 8 | [大肥鱼：自由美利鲸](https://www.bilibili.com/video/BV1YdxR6CE79/) | 真誠最高 | [241,952](https://api.bilibili.com/x/web-interface/view?bvid=BV1YdxR6CE79) · 2026-11-29 23:48:15 |
-| 9 | [DeepSeek 娘 Cos · 说不痛苦那是假的](https://www.bilibili.com/video/BV1izsg6XEG6/) | 婉O呐 | [234,224](https://api.bilibili.com/x/web-interface/view?bvid=BV1izsg6XEG6) · 2026-11-29 23:48:15 |
-| 10 | [大肥鱼 · 炸盆子](https://www.bilibili.com/video/BV15X3n6mEWy/) | 蒙德砍壬 | [221,278](https://api.bilibili.com/x/web-interface/view?bvid=BV15X3n6mEWy) · 2026-11-29 23:48:16 |
+| 1 | [大肥鱼翻唱《人是猫》真完整版](https://www.bilibili.com/video/BV1fYpn6SEk9/) | 星落落_oi | [469,361](https://api.bilibili.com/x/web-interface/view?bvid=BV1fYpn6SEk9) · 2026-12-01 02:41:24 |
+| 2 | [大肥鱼翻唱《人是猫》完整版](https://www.bilibili.com/video/BV1XXHD6sEe7/) | 星落落_oi | [379,267](https://api.bilibili.com/x/web-interface/view?bvid=BV1XXHD6sEe7) · 2026-12-01 02:41:24 |
+| 3 | [大肥鱼，你怎么穿着 Claude 的衣服](https://www.bilibili.com/video/BV1LBnb6aERV/) | 以尘动画 | [333,209](https://api.bilibili.com/x/web-interface/view?bvid=BV1LBnb6aERV) · 2026-12-01 02:41:26 |
+| 4 | [饿了好几个小时的大肥鱼](https://www.bilibili.com/video/BV1GsWv6jErZ/) | 东洋雪莲 | [321,242](https://api.bilibili.com/x/web-interface/view?bvid=BV1GsWv6jErZ) · 2026-12-01 02:41:26 |
+| 5 | [大肥鱼翻唱《One Last Kiss》](https://www.bilibili.com/video/BV1iR1TzmEis/) | 星落落_oi | [271,357](https://api.bilibili.com/x/web-interface/view?bvid=BV1iR1TzmEis) · 2026-12-01 02:41:37 |
+| 6 | [新宿决战 · DeepSeek 娘对豆包](https://www.bilibili.com/video/BV1dsai6CErz/) | 明末召唤师 | [256,804](https://api.bilibili.com/x/web-interface/view?bvid=BV1dsai6CErz) · 2026-12-01 02:41:27 |
+| 7 | [雨爱 · 司凤版 · 大鲸鱼翻唱](https://www.bilibili.com/video/BV1Baxj61ESa/) | 美味的肥鱼饭团 | [252,005](https://api.bilibili.com/x/web-interface/view?bvid=BV1Baxj61ESa) · 2026-12-01 02:41:27 |
+| 8 | [奶龙与豆包《Trouble Maker》· Token 没啦](https://www.bilibili.com/video/BV1stsZ6iESz/) | 青时晚 | [246,717](https://api.bilibili.com/x/web-interface/view?bvid=BV1stsZ6iESz) · 2026-12-01 02:41:29 |
+| 9 | [大肥鱼：自由美利鲸](https://www.bilibili.com/video/BV1YdxR6CE79/) | 真誠最高 | [243,074](https://api.bilibili.com/x/web-interface/view?bvid=BV1YdxR6CE79) · 2026-12-01 02:41:29 |
+| 10 | [DeepSeek 娘 Cos · 说不痛苦那是假的](https://www.bilibili.com/video/BV1izsg6XEG6/) | 婉O呐 | [238,309](https://api.bilibili.com/x/web-interface/view?bvid=BV1izsg6XEG6) · 2026-12-01 02:41:30 |
 
 <!-- animation-ranking:end -->
 
@@ -529,18 +533,18 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 
 | 排名 | 项目 | GitHub Star |
 | ---: | --- | ---: |
-| 1 | [cc-haha · 任务状态桌宠](https://github.com/NanmiCoder/cc-haha/blob/4f1e07aa38a90ee2270c3c6043f07a121a78d46a/README.md) | [15,628](https://github.com/NanmiCoder/cc-haha) |
-| 2 | [dsh-TUI · Deepy 像素鲸鱼](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) | [8,419](https://github.com/ccch1mneyyy/dsh-TUI) |
-| 3 | [小鲸鱼 · DeepSeek 余额挂件](https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget/blob/5247dd6813d6e4430728f39ccc63d43cda046022/README.md) | [7,501](https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget) |
-| 4 | [Clawd on Desk · 鲸鱼娘主题](https://github.com/rullerzhou-afk/clawd-on-desk/blob/323da9f17a9872e1b1ceca6c9c9783e0eaa83a72/README.zh-CN.md) | [6,838](https://github.com/rullerzhou-afk/clawd-on-desk) |
-| 5 | [DSH Pet · 大肥鱼动画桌宠](https://github.com/PC2005-cloud/dsh-pet/blob/29a5af50f60a63caeeace66a514f47ed3198d0fa/README.md) | [6,835](https://github.com/PC2005-cloud/dsh-pet) |
-| 6 | [Petdex · 动画桌宠目录与工具](https://github.com/crafter-station/petdex/blob/146ed0b86fc930ee81d48f7f6b1dc1e2be1e8135/README.md) | [4,384](https://github.com/crafter-station/petdex) |
-| 7 | [Coopanion · 桌宠与形象包宿主](https://github.com/Pal-AI-Lab/Coopanion/blob/5ac91144b1f1d2aeca2f0a79972d65fa2d4f2c03/README_zh.md) | [3,954](https://github.com/Pal-AI-Lab/Coopanion) |
-| 8 | [EchoBird · 随用量成长的 Token 桌宠](https://github.com/edison7009/EchoBird/blob/c03838cc49678e038a3ead5b0c77863be14a5cfc/README.md) | [3,602](https://github.com/edison7009/EchoBird) |
-| 9 | [桌面大肥鱼 · dsh-pet-indesktop](https://github.com/MerZlin/dsh-pet-indesktop/blob/34d810b1eadd98d00e7cb9b3b51428a45b5bf03e/README.md) | [3,396](https://github.com/MerZlin/dsh-pet-indesktop) |
-| 10 | [Claude Desktop Buddy · 官方硬件示例](https://github.com/anthropics/claude-desktop-buddy/blob/a280c6421931431ba6905aee9d2b50b2bfd8c103/README.md) | [2,733](https://github.com/anthropics/claude-desktop-buddy) |
+| 1 | [cc-haha · 任务状态桌宠](https://github.com/NanmiCoder/cc-haha/blob/4f1e07aa38a90ee2270c3c6043f07a121a78d46a/README.md) | [15,656](https://github.com/NanmiCoder/cc-haha) |
+| 2 | [dsh-TUI · Deepy 像素鲸鱼](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) | [8,470](https://github.com/ccch1mneyyy/dsh-TUI) |
+| 3 | [小鲸鱼 · DeepSeek 余额挂件](https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget/blob/5247dd6813d6e4430728f39ccc63d43cda046022/README.md) | [7,507](https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget) |
+| 4 | [DSH Pet · 大肥鱼动画桌宠](https://github.com/PC2005-cloud/dsh-pet/blob/29a5af50f60a63caeeace66a514f47ed3198d0fa/README.md) | [6,884](https://github.com/PC2005-cloud/dsh-pet) |
+| 5 | [Clawd on Desk · 鲸鱼娘主题](https://github.com/rullerzhou-afk/clawd-on-desk/blob/323da9f17a9872e1b1ceca6c9c9783e0eaa83a72/README.zh-CN.md) | [6,843](https://github.com/rullerzhou-afk/clawd-on-desk) |
+| 6 | [Petdex · 动画桌宠目录与工具](https://github.com/crafter-station/petdex/blob/146ed0b86fc930ee81d48f7f6b1dc1e2be1e8135/README.md) | [4,386](https://github.com/crafter-station/petdex) |
+| 7 | [Coopanion · 桌宠与形象包宿主](https://github.com/Pal-AI-Lab/Coopanion/blob/5ac91144b1f1d2aeca2f0a79972d65fa2d4f2c03/README_zh.md) | [3,964](https://github.com/Pal-AI-Lab/Coopanion) |
+| 8 | [EchoBird · 随用量成长的 Token 桌宠](https://github.com/edison7009/EchoBird/blob/c03838cc49678e038a3ead5b0c77863be14a5cfc/README.md) | [3,605](https://github.com/edison7009/EchoBird) |
+| 9 | [桌面大肥鱼 · dsh-pet-indesktop](https://github.com/MerZlin/dsh-pet-indesktop/blob/34d810b1eadd98d00e7cb9b3b51428a45b5bf03e/README.md) | [3,401](https://github.com/MerZlin/dsh-pet-indesktop) |
+| 10 | [Claude Desktop Buddy · 官方硬件示例](https://github.com/anthropics/claude-desktop-buddy/blob/a280c6421931431ba6905aee9d2b50b2bfd8c103/README.md) | [2,734](https://github.com/anthropics/claude-desktop-buddy) |
 
-[查看完整桌宠与交互项目榜](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive) · [Star 核对记录](content/research/2026-11-30/github-interactive-stars-november-30-ming-and-superprintf.json)
+[查看完整桌宠与交互项目榜](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive) · [Star 核对记录](content/research/2026-12-01/github-interactive-stars-kimi-work-companion.json)
 
 <!-- interactive-ranking:end -->
 
@@ -585,6 +589,8 @@ Hermes 桌宠插件、macOS 精灵帧版等新增项目附固定版说明。
 <a id="sources"></a>
 
 ### 📚 作者作品与出处
+
+カワムラ记录了ヨシコ的花饰和波点领带在不同姿势下的变化。原文注明与 PixAI 合作。另收录「！？Deep？！」的八篇作品，按投稿者顺序排列。 [ヨシコ · 作者原文](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#kawamura-yoshiko-image-comparison) · [！？Deep？！ · 合集](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#deep-character-remixes-playlist)
 
 整理四组作者合集，保留原顺序。千问娘「转为官方形象」目前为投稿者说法，品牌方出处待核。 [旅行团 · 原顺序](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#ai-girls-travel-party-creator-playlist) · [AI 娘化 · 原顺序](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#chenxi-ai-gijinka-creator-playlist) · [名著大乱炖 · 原顺序](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#ai-girls-literary-remixes-playlist) · [整活剧场 · 第 5–17 支](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#xiaobaibai-ai-girls-skits-playlist) · [千问娘 · 出处状态](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1y11mzcepv)
 

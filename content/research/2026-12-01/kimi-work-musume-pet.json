@@ -1,0 +1,168 @@
+{
+  "url": "https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md",
+  "accessedAt": "2026-11-30T18:49:30.087Z",
+  "httpStatus": 200,
+  "scope": "Traced two credited character references across three pinned repositories. The sprite sheet, three state previews, the upstream portrait and associated documents were verified against Git blob IDs and SHA-256.",
+  "materials": [
+    {
+      "repository": "lokicorvus/crosspet",
+      "commit": "50691433a7da3a23fdba9a780f7e94378b377f4a",
+      "treeSha256": "e7296d2d8ab163a8601e0744dce85431b3bb1bb4e1a0e4ca74c4d3b5887c548d",
+      "files": [
+        {
+          "path": "characters/LICENSE.md",
+          "url": "https://raw.githubusercontent.com/lokicorvus/crosspet/50691433a7da3a23fdba9a780f7e94378b377f4a/characters/LICENSE.md",
+          "observedAt": "2026-11-30T18:49:23.441Z",
+          "blob": "8013d86e2a41f3c2c0412501c26a767094fb4ac8",
+          "sha256": "267494adb8c8feee9d94304fbf5897cd41fcbedbcb1070987a04df5d5cc8abe8",
+          "bytes": 2801
+        },
+        {
+          "path": "characters/kimi/portrait.webp",
+          "url": "https://raw.githubusercontent.com/lokicorvus/crosspet/50691433a7da3a23fdba9a780f7e94378b377f4a/characters/kimi/portrait.webp",
+          "observedAt": "2026-11-30T18:49:25.004Z",
+          "blob": "bb6188a289e1e50e46120ffbd45b69b75d4686d7",
+          "sha256": "f3211e579c4d8c2a440fd5d22c622b285973851037b4326ab76103720b2412bd",
+          "bytes": 98298,
+          "format": "webp",
+          "width": 512,
+          "height": 768,
+          "frames": 1
+        }
+      ]
+    },
+    {
+      "repository": "izayoi-sanson/Kimi-musume-pet",
+      "commit": "c38e55efb8a4d31a75997600d31f7e9f14a82fea",
+      "treeSha256": "2d1b8e368d5df7d14bb58edd739b9b0157a0a93d96a146b512c280b447ea8516",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/izayoi-sanson/Kimi-musume-pet/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md",
+          "observedAt": "2026-11-30T18:49:25.501Z",
+          "blob": "47a41302dca5afb56587215bde6458371066f5db",
+          "sha256": "a29599e27f53247c237dc578fbc7f5c45fd87b59397e5a6739d9486abd98153b",
+          "bytes": 13308
+        },
+        {
+          "path": "01-idle-static.png",
+          "url": "https://raw.githubusercontent.com/izayoi-sanson/Kimi-musume-pet/c38e55efb8a4d31a75997600d31f7e9f14a82fea/01-idle-static.png",
+          "observedAt": "2026-11-30T18:49:26.190Z",
+          "blob": "41ed881ee1f54e8db13a45d9ca5fb586b7336a08",
+          "sha256": "5d637fc3620608c3cf96be8e0c421f8b7f5263ec01c4488ef0628751f0ebadbb",
+          "bytes": 117159,
+          "format": "png",
+          "width": 256,
+          "height": 288,
+          "frames": 1
+        },
+        {
+          "path": "02-working.gif",
+          "url": "https://raw.githubusercontent.com/izayoi-sanson/Kimi-musume-pet/c38e55efb8a4d31a75997600d31f7e9f14a82fea/02-working.gif",
+          "observedAt": "2026-11-30T18:49:27.125Z",
+          "blob": "03bd2c4b114205fbb509cadc02a43099a701f008",
+          "sha256": "202a6dd6252c2504be565665fd489b21ee7b80276f99f8e62c03bf0346b4123a",
+          "bytes": 952433,
+          "format": "gif",
+          "width": 256,
+          "height": 288,
+          "frames": 28
+        },
+        {
+          "path": "03-dragging.gif",
+          "url": "https://raw.githubusercontent.com/izayoi-sanson/Kimi-musume-pet/c38e55efb8a4d31a75997600d31f7e9f14a82fea/03-dragging.gif",
+          "observedAt": "2026-11-30T18:49:27.642Z",
+          "blob": "18dfc64353b2a7c3125de502c67ad7b5ac41a613",
+          "sha256": "f91b650c64b2e4b7e06752137909854a5b66b41822126699428a7062ef7fc265",
+          "bytes": 632538,
+          "format": "gif",
+          "width": 256,
+          "height": 288,
+          "frames": 24
+        },
+        {
+          "path": "assets/pets/kimi-musume-pet-static/pet.json",
+          "url": "https://raw.githubusercontent.com/izayoi-sanson/Kimi-musume-pet/c38e55efb8a4d31a75997600d31f7e9f14a82fea/assets/pets/kimi-musume-pet-static/pet.json",
+          "observedAt": "2026-11-30T18:49:28.042Z",
+          "blob": "27aeec74c4c70e45198729359cf2f46617f3256a",
+          "sha256": "60074804a88989d92e5af65e1ce68df4f62430fc207b2ae32c415e51ea58283b",
+          "bytes": 1420
+        },
+        {
+          "path": "assets/pets/kimi-musume-pet-static/spritesheet.png",
+          "url": "https://raw.githubusercontent.com/izayoi-sanson/Kimi-musume-pet/c38e55efb8a4d31a75997600d31f7e9f14a82fea/assets/pets/kimi-musume-pet-static/spritesheet.png",
+          "observedAt": "2026-11-30T18:49:29.169Z",
+          "blob": "a13b1ce5fe7fde9be34917da425d12905b69fb4d",
+          "sha256": "a73c7177c8b1294f8ebb8fcdebd134ab162aed7bb6b7838506c78dc0bc9ea229",
+          "bytes": 5982440,
+          "format": "png",
+          "width": 2048,
+          "height": 2304,
+          "frames": 1
+        }
+      ]
+    },
+    {
+      "repository": "hunmer/aboutme-pets",
+      "commit": "df864c0c7db75857854740b301f6677e50d0b29c",
+      "treeSha256": "26308af6dddb7f110d12a13e090ff44ca83dbe299db02860a5f77ee024a9d6c1",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/hunmer/aboutme-pets/df864c0c7db75857854740b301f6677e50d0b29c/README.md",
+          "observedAt": "2026-11-30T18:49:29.661Z",
+          "blob": "add0ecee2b9a11bf179c45630b842b2b0d257488",
+          "sha256": "03f9cca9f434d494db11f3d285857a4aaa31b118bb77a98b49087bc87b6f31c8",
+          "bytes": 6425
+        },
+        {
+          "path": "pets/kimi/actions.json",
+          "url": "https://raw.githubusercontent.com/hunmer/aboutme-pets/df864c0c7db75857854740b301f6677e50d0b29c/pets/kimi/actions.json",
+          "observedAt": "2026-11-30T18:49:30.087Z",
+          "blob": "88f67b4f39d46267fef966fa93c89b73a58e9681",
+          "sha256": "ea31c1ab83fc5c1dc52c60e630b04a3d08b24c4aca99e675df89257535415783",
+          "bytes": 42576
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "role": "plugin-artwork-statement",
+      "title": "kimi-work-musumePet · 许可与声明",
+      "url": "https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md#许可与声明"
+    },
+    {
+      "role": "derived-spritesheet",
+      "title": "kimi-work-musumePet · Sprite Sheet",
+      "url": "https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/assets/pets/kimi-musume-pet-static/spritesheet.png"
+    },
+    {
+      "role": "credited-action-pack",
+      "title": "hunmer · Kimi",
+      "url": "https://github.com/hunmer/aboutme-pets/blob/df864c0c7db75857854740b301f6677e50d0b29c/pets/kimi/actions.json"
+    },
+    {
+      "role": "upstream-attribution",
+      "title": "hunmer · aboutme-pets",
+      "url": "https://github.com/hunmer/aboutme-pets/blob/df864c0c7db75857854740b301f6677e50d0b29c/README.md"
+    },
+    {
+      "role": "upstream-artwork-terms",
+      "title": "CrossPet · CC BY-NC-SA 4.0",
+      "url": "https://github.com/lokicorvus/crosspet/blob/50691433a7da3a23fdba9a780f7e94378b377f4a/characters/LICENSE.md"
+    },
+    {
+      "role": "upstream-portrait",
+      "title": "CrossPet · Kimi",
+      "url": "https://github.com/lokicorvus/crosspet/blob/50691433a7da3a23fdba9a780f7e94378b377f4a/characters/kimi/portrait.webp"
+    },
+    {
+      "role": "credited-character-design",
+      "title": "ZipZipPipe · Kimi",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ],
+  "whaleStickerSource": "exact artwork and redistribution terms unconfirmed",
+  "localReview": "Git blob and SHA-256 checks and image metadata inspection. No program executed or third-party image distributed."
+}

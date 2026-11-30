@@ -1,0 +1,44 @@
+{
+  "url": "https://www.bilibili.com/video/BV1WAWA63EHb/",
+  "accessedAt": "2026-11-30T18:41:29.278Z",
+  "httpStatus": 200,
+  "scope": "Official video metadata verifies publication and uploader. Design and music attribution follow the uploader’s credits. Usage terms are unconfirmed.",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1WAWA63EHb",
+  "descriptionSha256": "c2effd11e8ae11d26ec243a709695d99e91b8d2280f5cc18a320b5f31274f146",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "海拉鲁刺客兄弟会成员",
+      "url": "https://space.bilibili.com/500998488"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "！？Deep？！",
+      "url": "https://space.bilibili.com/500998488/lists/9316068?type=season"
+    }
+  ],
+  "citedPublications": [],
+  "detailResponse": {
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1WAWA63EHb",
+    "observedAt": "2026-11-30T18:43:45.018Z",
+    "httpStatus": 200,
+    "sha256": "eb334ad71ace3a3f3120aff5f64e9e002fcfe377a763bc6c1ec5df48fcd73847"
+  },
+  "parts": [
+    {
+      "position": 1,
+      "title": "这照片是你吗",
+      "duration": 30
+    }
+  ],
+  "metadata": {
+    "bvid": "BV1WAWA63EHb",
+    "title": "这照片是你吗",
+    "owner": {
+      "name": "海拉鲁刺客兄弟会成员",
+      "mid": 500998488
+    },
+    "pubdate": 1791879950,
+    "duration": 30
+  }
+}

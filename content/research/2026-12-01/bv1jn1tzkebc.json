@@ -1,0 +1,34 @@
+{
+  "url": "https://www.bilibili.com/video/BV1JN1tzkEbc/",
+  "accessedAt": "2026-11-29T17:50:13.965Z",
+  "httpStatus": 200,
+  "scope": "Official video metadata verifies publication and uploader. Design and music attribution follow the uploader’s credits. Usage terms are unconfirmed.",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1JN1tzkEbc",
+  "descriptionSha256": "cae59d769f4ce39ea27d8e4c095fbebbc81ac98f2dc8d4a0ac9d0179184b400f",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "super小孔520",
+      "url": "https://space.bilibili.com/1187172245"
+    }
+  ],
+  "citedPublications": [],
+  "captureSha256": "f917ae5c8d3cfa4d571414d32f049b27e101de186cecdc2ff28ac52e627ab273",
+  "laterUnavailableResponse": {
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1JN1tzkEbc",
+    "observedAt": "2026-11-30T18:43:36.945Z",
+    "httpStatus": 200,
+    "sha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26"
+  },
+  "laterApiCode": 62002,
+  "metadata": {
+    "bvid": "BV1JN1tzkEbc",
+    "title": "跟龙娘聊两句谁不迷糊呀(。 •ω -)ε・ ｡)",
+    "owner": {
+      "name": "super小孔520",
+      "mid": 1187172245
+    },
+    "pubdate": 1795796312,
+    "duration": 12
+  }
+}

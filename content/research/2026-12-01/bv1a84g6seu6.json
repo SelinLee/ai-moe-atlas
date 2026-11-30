@@ -1,0 +1,69 @@
+{
+  "url": "https://www.bilibili.com/video/BV1a84G6sEu6/",
+  "accessedAt": "2026-11-30T18:41:33.874Z",
+  "httpStatus": 200,
+  "scope": "Official video metadata verifies publication and uploader. Design and music attribution follow the uploader’s credits. Usage terms are unconfirmed.",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1a84G6sEu6",
+  "descriptionSha256": "d46440e21671ba7404dbaa29a0207b154af0005cc85b2d23b120f779e5085bcd",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "海拉鲁刺客兄弟会成员",
+      "url": "https://space.bilibili.com/500998488"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "！？Deep？！",
+      "url": "https://space.bilibili.com/500998488/lists/9316068?type=season"
+    },
+    {
+      "role": "credited-character-design",
+      "title": "ZipZipPipe · DeepSeek",
+      "url": "https://www.bilibili.com/video/BV1tE9XBbErS/"
+    },
+    {
+      "role": "credited-character-design",
+      "title": "ZipZipPipe · GPT",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    },
+    {
+      "role": "credited-original-release",
+      "title": "サツキ · メズマライザー",
+      "url": "https://www.bilibili.com/video/BV15J4m1A7qy/"
+    }
+  ],
+  "citedPublications": [
+    {
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV15J4m1A7qy",
+      "observedAt": "2026-11-30T18:43:56.243Z",
+      "httpStatus": 200,
+      "sha256": "58f4a1caa2e7f8bb115d06efba5105df3bba499da3b2dc4ebc22c21d4f4de29f",
+      "bvid": "BV15J4m1A7qy",
+      "publisher": "サツキ_Official",
+      "sourceTitle": "【官方投稿】メズマライザー / 初音ミク・重音テトSV"
+    }
+  ],
+  "detailResponse": {
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1a84G6sEu6",
+    "observedAt": "2026-11-30T18:43:50.205Z",
+    "httpStatus": 200,
+    "sha256": "9e9484134b77453d9eb321862f431690d64864e7d1e31c774a243c4b64e4f598"
+  },
+  "parts": [
+    {
+      "position": 1,
+      "title": "【上下文催眠师】DeepSeek和ChatGPT的Mesmerizer",
+      "duration": 158
+    }
+  ],
+  "metadata": {
+    "bvid": "BV1a84G6sEu6",
+    "title": "【上下文催眠师】DeepSeek和ChatGPT的Mesmerizer",
+    "owner": {
+      "name": "海拉鲁刺客兄弟会成员",
+      "mid": 500998488
+    },
+    "pubdate": 1793711448,
+    "duration": 158
+  }
+}

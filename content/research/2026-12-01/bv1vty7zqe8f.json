@@ -1,0 +1,52 @@
+{
+  "url": "https://www.bilibili.com/video/BV1vTy7zqE8F/",
+  "accessedAt": "2026-11-30T18:41:23.117Z",
+  "httpStatus": 200,
+  "scope": "Official video metadata verifies publication and uploader. Design and music attribution follow the uploader’s credits. Usage terms are unconfirmed.",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vTy7zqE8F",
+  "descriptionSha256": "c7b4805072eafcd6185b6fd9938f6f833eb2bae245f56e71bb15c8d8ffc6832a",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "马德里公社-Valeri",
+      "url": "https://space.bilibili.com/15450222"
+    },
+    {
+      "role": "credited-composition",
+      "title": "乃紫 · 全方向美少女",
+      "url": "https://linkco.re/DA0X1A4p?lang=ja"
+    }
+  ],
+  "citedPublications": [
+    {
+      "url": "https://linkco.re/DA0X1A4p?lang=ja",
+      "observedAt": "2026-11-30T18:43:33.009Z",
+      "httpStatus": 200,
+      "sha256": "31dca8c53c279ac3d8831222371158a4c944e901b3a33a9756f38a71c1585593",
+      "pageTitle": "全方向美少女 by 乃紫 | TuneCore Japan"
+    }
+  ],
+  "detailResponse": {
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vTy7zqE8F",
+    "observedAt": "2026-11-30T18:43:38.045Z",
+    "httpStatus": 200,
+    "sha256": "c0a119e8389fbc0e8d4dacb8abc7064a8956335c67cf84e32a61b0aae2ab732c"
+  },
+  "parts": [
+    {
+      "position": 1,
+      "title": "完了！克劳德无敌了！GPT龙娘好像不太高兴",
+      "duration": 56
+    }
+  ],
+  "metadata": {
+    "bvid": "BV1vTy7zqE8F",
+    "title": "完了！克劳德无敌了！GPT龙娘好像不太高兴",
+    "owner": {
+      "name": "马德里公社-Valeri",
+      "mid": 15450222
+    },
+    "pubdate": 1795358761,
+    "duration": 56
+  }
+}

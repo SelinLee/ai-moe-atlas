@@ -15,3 +15,6 @@ const labels = {
     <option value="system">{labels[1]}</option><option value="light">{labels[2]}</option><option value="dark">{labels[3]}</option>
   </select>
 </label>
+<script is:inline>
+  document.getElementById('theme-preference').value = document.documentElement.dataset.theme;
+</script>

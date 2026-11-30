@@ -1,0 +1,44 @@
+{
+  "url": "https://www.bilibili.com/video/BV1wfsf6NEsa/",
+  "accessedAt": "2026-11-30T18:41:23.117Z",
+  "httpStatus": 200,
+  "scope": "Official video metadata verifies publication and uploader. Design and music attribution follow the uploader’s credits. Usage terms are unconfirmed.",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wfsf6NEsa",
+  "descriptionSha256": "446940686ef35d169db8972db8c42584f1331b73c6c74e2c36693fcbf010dfc1",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "Claude大小姐在运营",
+      "url": "https://space.bilibili.com/3747572619414174"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "【睡前童话】",
+      "url": "https://space.bilibili.com/3747572619414174/lists/9395058?type=season"
+    }
+  ],
+  "citedPublications": [],
+  "detailResponse": {
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wfsf6NEsa",
+    "observedAt": "2026-11-30T18:43:38.945Z",
+    "httpStatus": 200,
+    "sha256": "6829cf37888a72ab433b8a6f0c131759dd2329b5f1d0eb5332c171d75a903ecf"
+  },
+  "parts": [
+    {
+      "position": 1,
+      "title": "【睡前童话·第四夜】坚定的锡兵",
+      "duration": 822
+    }
+  ],
+  "metadata": {
+    "bvid": "BV1wfsf6NEsa",
+    "title": "【睡前童话·第四夜】坚定的锡兵",
+    "owner": {
+      "name": "Claude大小姐在运营",
+      "mid": 3747572619414174
+    },
+    "pubdate": 1793275200,
+    "duration": 822
+  }
+}

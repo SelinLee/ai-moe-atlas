@@ -1,0 +1,27 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "contextUrl": "https://www.bilibili.com/zh-Hans",
+  "contextHttpStatus": 200,
+  "metric": "total-likes",
+  "source": "bilibili-view-api",
+  "field": "data.stat.like",
+  "scope": "selected-catalog-and-candidates",
+  "capturedAt": "2026-11-29T17:50:26.693Z",
+  "videos": [
+    {
+      "bvid": "BV1JN1tzkEbc",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1JN1tzkEbc",
+      "observedAt": "2026-11-29T17:50:13.965Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "跟龙娘聊两句谁不迷糊呀(。 •ω -)ε・ ｡)",
+      "publisher": "super小孔520",
+      "publisherId": 1187172245,
+      "publicationDate": "2026-11-28",
+      "pubdate": 1795796312,
+      "likes": 2
+    }
+  ],
+  "pendingCandidates": [],
+  "refreshFailures": []
+}

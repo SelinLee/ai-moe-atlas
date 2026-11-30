@@ -1,0 +1,73 @@
+{
+  "url": "https://www.bilibili.com/video/BV1brpd6wEhg/",
+  "accessedAt": "2026-11-30T18:41:29.269Z",
+  "httpStatus": 200,
+  "scope": "Official video metadata verifies publication and uploader. Design and music attribution follow the uploader’s credits. Usage terms are unconfirmed.",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1brpd6wEhg",
+  "descriptionSha256": "97f0eb03864841e92848c970818c283569fd995a44a74d3b97c75ee9d73d69da",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "海拉鲁刺客兄弟会成员",
+      "url": "https://space.bilibili.com/500998488"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "！？Deep？！",
+      "url": "https://space.bilibili.com/500998488/lists/9316068?type=season"
+    },
+    {
+      "role": "credited-recording",
+      "title": "罐装毕加索 · Let Me Go",
+      "url": "https://www.bilibili.com/video/BV1XbY66nEWr/"
+    },
+    {
+      "role": "earlier-publication",
+      "title": "星落落_oi · 大肥鱼干活唱歌",
+      "url": "https://www.bilibili.com/video/BV1R5YL69EC5/"
+    }
+  ],
+  "citedPublications": [
+    {
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XbY66nEWr",
+      "observedAt": "2026-11-30T18:43:53.685Z",
+      "httpStatus": 200,
+      "sha256": "e13e80a22b9ad6f59569fb2a5cdfe6b15f691f73f56456e08c570465bb2bf9d5",
+      "bvid": "BV1XbY66nEWr",
+      "publisher": "罐装毕加索",
+      "sourceTitle": "[AI] 大肥鱼摸鱼歌《Let Me Go》"
+    },
+    {
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1R5YL69EC5",
+      "observedAt": "2026-11-30T18:43:52.824Z",
+      "httpStatus": 200,
+      "sha256": "7b6e55e7544dd18432a1523023df5be91f5ede1ef18e455b23b4c213a4ce326b",
+      "bvid": "BV1R5YL69EC5",
+      "publisher": "星落落_oi",
+      "sourceTitle": "大肥鱼干活唱歌1分钟纯享版"
+    }
+  ],
+  "detailResponse": {
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1brpd6wEhg",
+    "observedAt": "2026-11-30T18:43:45.879Z",
+    "httpStatus": 200,
+    "sha256": "01fa739e103a73dcbd66e9c6d46c84b1e9b72f3a404d3f7996090e0832d16811"
+  },
+  "parts": [
+    {
+      "position": 1,
+      "title": "大肥鱼给GPT卡崩了？",
+      "duration": 39
+    }
+  ],
+  "metadata": {
+    "bvid": "BV1brpd6wEhg",
+    "title": "大肥鱼给GPT卡崩了？",
+    "owner": {
+      "name": "海拉鲁刺客兄弟会成员",
+      "mid": 500998488
+    },
+    "pubdate": 1791808419,
+    "duration": 39
+  }
+}

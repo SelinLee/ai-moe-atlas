@@ -19,7 +19,6 @@
       try { apply(localStorage.getItem(key)); } catch { apply(root.dataset.theme); }
     }
     restore();
-    document.addEventListener('DOMContentLoaded', () => apply(root.dataset.theme));
     window.addEventListener('pageshow', restore);
     window.addEventListener('storage', event => {
       if (event.key === key || event.key === null) restore();
