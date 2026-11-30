@@ -1,5 +1,6 @@
 export const portalText = {
   zh: {
+    viewAll: '查看全部',
     channels: '频道', spotlight: '角色精选', source: '查看原作', record: '图鉴档案', details: '条目详情',
     ranking: '动画热榜', fullRanking: '完整榜单', unrankedView: '全部动画', snapshot: '按 B 站累计点赞快照排序', likes: '点赞',
     picks: '随机推荐', shuffle: '换一批', recent: '近期收录', all: '全部资源',
@@ -13,6 +14,7 @@ export const portalText = {
     ],
   },
   en: {
+    viewAll: 'View all',
     channels: 'Channels', spotlight: 'Character spotlight', source: 'Open original', record: 'Character record', details: 'Entry details',
     ranking: 'Animation chart', fullRanking: 'Full chart', unrankedView: 'All videos', snapshot: 'Ranked by recorded Bilibili likes', likes: 'likes',
     picks: 'Random picks', shuffle: 'Shuffle', recent: 'Recently added', all: 'All resources',
@@ -26,6 +28,7 @@ export const portalText = {
     ],
   },
   ja: {
+    viewAll: 'すべて見る',
     channels: 'カテゴリ', spotlight: '注目キャラクター', source: '原作を見る', record: '図鑑の記録', details: '項目の詳細',
     ranking: '動画ランキング', fullRanking: 'ランキング一覧', unrankedView: 'すべての動画', snapshot: 'Bilibili の累計いいね観測値順', likes: 'いいね',
     picks: 'ランダムおすすめ', shuffle: '入れ替える', recent: '新着資料', all: 'すべての資料',

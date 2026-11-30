@@ -145,7 +145,7 @@ New Gemini family and coding tool designs · [Gemini 4 Argon](https://selinlee.g
 
 Tokentaker character designs · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/en/characters/linguanus-tokentaker-deepseek/) · [GPT](https://selinlee.github.io/ai-moe-atlas/en/characters/linguanus-tokentaker-chatgpt/) · [Claude](https://selinlee.github.io/ai-moe-atlas/en/characters/linguanus-tokentaker-claude/) · [Gemini](https://selinlee.github.io/ai-moe-atlas/en/characters/linguanus-tokentaker-gemini/) · [Verification of all 33 submission images](content/research/2026-11-25/linguanus-tokentaker-submission-and-pinned-artwork.json)
 
-[Filter online](https://selinlee.github.io/ai-moe-atlas/en/#catalog) · [Trilingual character records](content/characters.json) · [AI product index](content/entities.json)
+[Filter online](https://selinlee.github.io/ai-moe-atlas/en/catalog/) · [Trilingual character records](content/characters.json) · [AI product index](content/entities.json)
 
 New character entries · [Jev Girl · ZipZipPipe](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-jev/) · [Gemini Flash submission](https://selinlee.github.io/ai-moe-atlas/en/characters/qinv-gemini-flash/) (three PNGs verified; conflicting title/license description remains unresolved, source link only).
 

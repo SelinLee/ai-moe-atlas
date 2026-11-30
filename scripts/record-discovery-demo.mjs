@@ -9,7 +9,7 @@ try {
     const context=await browser.newContext({viewport:{width:1200,height:820},permissions:['clipboard-read','clipboard-write']});
     const page=await context.newPage();
     // Source-only pixel entry: the capture does not republish third-party artwork.
-    await page.goto(`${origin}/${lang}/?style=pixel#catalog`);
+    await page.goto(`${origin}/${lang}/catalog/?style=pixel#catalog`);
     const capture=async index=>{
       await page.locator('#catalog').scrollIntoViewIfNeeded();
       await page.screenshot({path:`.qa/demo/${lang}-${index}.png`});

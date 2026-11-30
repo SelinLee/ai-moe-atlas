@@ -16,6 +16,44 @@ try {
     })));
     assert.equal(await page.locator('.site-nav a').count(), 3);
     assert.equal(await page.locator('a[href*="/studio/"]').count(), 0);
+    const theme = page.locator('#theme-preference');
+    const surface = () => page.locator('.site-header').evaluate(el => getComputedStyle(el).backgroundColor);
+    assert.equal(await theme.inputValue(), 'system');
+    await page.emulateMedia({colorScheme:'light'});
+    const light = await surface();
+    await page.emulateMedia({colorScheme:'dark'});
+    const dark = await surface();
+    assert.notEqual(light, dark);
+    await theme.selectOption('light');
+    assert.equal(await surface(), light);
+    await page.reload();
+    assert.equal(await theme.inputValue(), 'light');
+    assert.equal(await surface(), light);
+    await theme.selectOption('dark');
+    await page.emulateMedia({colorScheme:'light'});
+    assert.equal(await surface(), dark);
+    const shelves = page.locator('.home-channels section');
+    assert.equal(await shelves.count(), 12);
+    assert.equal(await page.locator('.atlas-archive, main [data-card]').count(), 0);
+    for (const width of [320, 390, 800, 1440]) {
+      await page.setViewportSize({width, height:844});
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1), false);
+      for (const shelf of await shelves.all()) {
+        await shelf.scrollIntoViewIfNeeded();
+        const cards = shelf.locator('.directory-entry');
+        assert.ok(await cards.count() >= 4);
+        assert.ok(await cards.evaluateAll(links => links.every(a => a.href.startsWith('https://'))));
+        const cols = await shelf.locator('.feed-grid').evaluate(grid => getComputedStyle(grid).gridTemplateColumns.split(' ').length);
+        assert.equal(cols, width <= 790 ? 2 : 4);
+      }
+    }
+    assert.equal(await page.locator('#identities .cover-resource').count(), 6);
+    assert.equal(await page.locator('#chibi .cover-resource').count(), 7);
+    await page.locator('#featured .directory-action').first().click();
+    assert.equal(await theme.inputValue(), 'dark');
+    assert.equal(await page.locator('html').evaluate(el => getComputedStyle(el).colorScheme), 'dark');
+    await page.goBack();
+    await page.setViewportSize({width:390, height:844});
     const picks = page.locator('[data-recommendations] .feed-grid .directory-entry');
     const sources = () => picks.evaluateAll(links => links.map(a => a.href));
     const before = await sources();
@@ -31,6 +69,9 @@ try {
     await page.locator('[data-step="-1"]').click();
     assert.equal(await current.getAttribute('href'), first);
     await page.locator('.site-nav a[href$="/collection/"]').click();
+    assert.equal(await theme.inputValue(), 'dark');
+    await theme.selectOption('system');
+    assert.equal(await surface(), light);
     const sidebar = page.locator('.directory-sidebar');
     const tab = key => sidebar.locator(`[data-scope="${key}"]`);
     const results = page.locator('.directory-list li');

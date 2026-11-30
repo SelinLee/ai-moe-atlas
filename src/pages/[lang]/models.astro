@@ -20,6 +20,6 @@ const counts = Object.fromEntries(['ready','candidate','missing'].map(state=>[st
   {c?.preview&&<a href={path(`${lang}/characters/${c.id}/`)}><img class="baseline-preview" src={path(c.preview)} alt={c.name[lang]} width="256" height="256"/></a>}
   {c&&<><h3>{state==='ready'?b.selected:b.proposed}</h3><a class="text-link" href={path(`${lang}/characters/${c.id}/`)}>{c.name[lang]}</a><p>{c.description[lang]}</p></>}
   <h3>{b.next}</h3><p>{selection.nextAction[lang]}</p>
-  <div class="button-row">{c&&<a class="button secondary" href={c.source} target="_blank" rel="noopener noreferrer">{s.viewSource} ↗</a>}<a class="button secondary" href={path(`${lang}/?model=${e.id}`)}>{s.explore} →</a></div>
+  <div class="button-row">{c&&<a class="button secondary" href={c.source} target="_blank" rel="noopener noreferrer">{s.viewSource} ↗</a>}<a class="button secondary" href={path(`${lang}/catalog/?model=${e.id}`)}>{s.explore} →</a></div>
  </article>)}</div>
 </Layout>

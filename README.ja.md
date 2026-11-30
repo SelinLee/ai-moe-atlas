@@ -145,7 +145,7 @@ Gemini ファミリーとコーディングツールの新規項目 · [Gemini 4
 
 Tokentaker キャラクター設定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/ja/characters/linguanus-tokentaker-deepseek/) · [GPT](https://selinlee.github.io/ai-moe-atlas/ja/characters/linguanus-tokentaker-chatgpt/) · [Claude](https://selinlee.github.io/ai-moe-atlas/ja/characters/linguanus-tokentaker-claude/) · [Gemini](https://selinlee.github.io/ai-moe-atlas/ja/characters/linguanus-tokentaker-gemini/) · [投稿画像33枚の照合](content/research/2026-11-25/linguanus-tokentaker-submission-and-pinned-artwork.json)
 
-[オンラインで絞り込む](https://selinlee.github.io/ai-moe-atlas/ja/#catalog) · [三言語のキャラクター資料](content/characters.json) · [AI 製品一覧](content/entities.json)
+[オンラインで絞り込む](https://selinlee.github.io/ai-moe-atlas/ja/catalog/) · [三言語のキャラクター資料](content/characters.json) · [AI 製品一覧](content/entities.json)
 
 新規キャラクター · [Jev 娘 · ZipZipPipe](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-jev/) · [Gemini Flash 投稿画像](https://selinlee.github.io/ai-moe-atlas/ja/characters/qinv-gemini-flash/)（PNG 3枚を照合。題名と許可本文の相違は未確認、原投稿へのリンクのみ）。
 

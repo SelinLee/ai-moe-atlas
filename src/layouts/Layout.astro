@@ -1,6 +1,8 @@
 ---
 import '../styles/global.css';
 import '../styles/portal.css';
+import ThemeInit from '../components/ThemeInit.astro';
+import ThemePreference from '../components/ThemePreference.astro';
 import DirectorySearch from '../components/DirectorySearch.astro';
 import { t, locales, htmlLang, languageNames, type Locale } from '../lib/i18n';
 import { path, repo } from '../lib/paths';
@@ -19,8 +21,9 @@ const section = ['references/', 'chibi/', 'models/'].includes(route) ? 'resource
 <html lang={htmlLang[lang]}>
   <head>
     <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
-    <title>{title} · {s.brand}</title><meta name="description" content={description ?? s.intro}/>
-    <meta name="theme-color" content={portal ? '#13171d' : '#166b50'}/><link rel="icon" type="image/svg+xml" href={path('favicon.svg')}/>
+    <title>{title === s.brand ? title : `${title} · ${s.brand}`}</title><meta name="description" content={description ?? s.intro}/>
+    <ThemeInit/>
+    <link rel="icon" type="image/svg+xml" href={path('favicon.svg')}/>
     <link rel="canonical" href={pageURL}/>
     {locales.map(l => <link rel="alternate" hreflang={htmlLang[l]} href={new URL(path(`${l}/${route}`), Astro.site)}/>)}
     <meta property="og:title" content={`${title} · ${s.brand}`}/><meta property="og:description" content={description ?? s.intro}/><meta property="og:type" content="website"/>
@@ -37,7 +40,10 @@ const section = ['references/', 'chibi/', 'models/'].includes(route) ? 'resource
           {nav.map(item => <a href={path(`${lang}/${item.url}`)} aria-current={section===item.key ? (route===item.url?'page':'location') : undefined}>{item.label}</a>)}
         </nav>
         {portal && <DirectorySearch lang={lang}/>}
+        <div class="site-preferences">
         <nav class="language-switch" aria-label="Language">{locales.map(l => <a href={path(`${l}/${route}`)} lang={htmlLang[l]} hreflang={htmlLang[l]} aria-current={lang===l ? 'true':undefined} class:list={{selected:lang===l}}>{languageNames[l]}</a>)}</nav>
+        <ThemePreference {lang}/>
+        </div>
       </div>
     </header>
     <main id="main"><slot/></main>

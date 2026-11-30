@@ -73,7 +73,7 @@ export const resourceCounts:Record<Category,number>={
   sources:resources.filter(r=>r.category==='sources').length,
 };
 export function categoryURL(category:Category,lang:Locale){
-  if(category==='characters')return path(`${lang}/#catalog`);
+  if(category==='characters')return path(`${lang}/catalog/`);
   if(category==='songs')return path(`${lang}/songs/`);
   if(category==='references')return path(`${lang}/#reference-resources`);
   return path(`${lang}/resources/?category=${category}`);

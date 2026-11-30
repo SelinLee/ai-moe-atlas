@@ -1,0 +1,89 @@
+---
+import DirectoryCard from './DirectoryCard.astro';
+import Icon from './Icon.astro';
+import { navigation } from '../lib/navigation';
+import { portalText } from '../lib/portal-text';
+import { resourceText } from '../lib/resource-text';
+import { discoveryText } from '../lib/discovery-text';
+import { path, repo } from '../lib/paths';
+import { categoryIcons, type Category } from '../lib/resources';
+import { referenceCollection, referenceText } from '../lib/references';
+import { chibiCollection, chibiText } from '../lib/chibi';
+import projectChannels from '../../content/project-video-channels.json';
+import type { SearchResult } from '../lib/directory';
+import type { Locale } from '../lib/i18n';
+
+const { lang, rows, recent } = Astro.props as { lang: Locale; rows: SearchResult[]; recent: SearchResult[] };
+const n = navigation[lang], s = portalText[lang], rs = resourceText[lang];
+const directory = path(`${lang}/collection/`);
+const channels: Category[] = ['interactive','characters','animation','songs','comics','stickers','rigs','personas','sources'];
+const shown = new Set(recent.map(row => row.sourceHref));
+const shelves = channels.map(category => {
+  const candidates = rows.filter(row => row.categories[0] === category);
+  const picks: SearchResult[] = [];
+  // Prefer different creators within each row, retaining directory order for the rest.
+  const authors = new Set<string>();
+  const distinct = candidates.filter(row => {
+    if (authors.has(row.by) || shown.has(row.sourceHref)) return false;
+    authors.add(row.by);
+    return true;
+  });
+  for (const row of [...distinct, ...candidates]) {
+    if (shown.has(row.sourceHref)) continue;
+    shown.add(row.sourceHref);
+    picks.push(row);
+    if (picks.length === 4) break;
+  }
+  return { category, picks };
+});
+
+const project = rows.filter(row => row.categories[0] === 'references');
+const doodleGuide = `${repo}/blob/889e2cc17f5f3da3a064c3dfe627a55c68ac1b05/docs/DOODLE.${lang}.md`;
+const creations = [
+  project.find(row => row.href === doodleGuide && row.image),
+  project.find(row => row.href.includes('/emotes/#') && row.image),
+  ...projectChannels.map(channel => project.find(row => row.sourceHref === channel.url)),
+].filter((row): row is SearchResult => !!row);
+
+const albums = [
+  { id:'chibi', route:'chibi', collection:chibiCollection, title:n.chibi, badge:chibiText[lang].badge },
+  { id:'identities', route:'references', collection:referenceCollection, title:n.v5, badge:referenceText[lang].badge },
+].map(({id, route, collection, title, badge}) => ({
+  id, title, href:path(`${lang}/${route}/`),
+  // Both sets of project sheets have an explicit homepage display request.
+  cards:collection.assets.map(sheet => {
+    const href = path(`${lang}/${route}/#${sheet.id}`);
+    const row = project.find(row => row.href === href)!;
+    const authors = sheet.attribution.map(a => a.name).join(' → ') || chibiText[lang].unknown;
+    return {...row, image:{src:path(sheet.preview.path), credit:`${badge} · ${authors}`, source:href}};
+  }),
+}));
+---
+<div class="home-channels">
+  {shelves.filter(shelf => shelf.picks.length).map(({category, picks}) =>
+    <section id={category === 'characters' ? 'featured' : `home-${category}`} aria-labelledby={`heading-${category}`}>
+      <div class="feed-heading">
+        <h2 id={`heading-${category}`}><Icon name={categoryIcons[category]} size={23}/>{n.shortCategory[category]}</h2>
+        <div class="shelf-links">
+          {category === 'characters' && <a id="catalog" href={path(`${lang}/catalog/`)}>{discoveryText[lang].catalog}</a>}
+          <a href={directory + '?category=' + category}>{s.viewAll}<Icon name="right" size={14}/></a>
+        </div>
+      </div>
+      <ul class="feed-grid">{picks.map(row => <DirectoryCard {lang} {row}/>)}</ul>
+    </section>
+  )}
+  <section id="reference-resources" aria-labelledby="heading-creations">
+    <div class="feed-heading"><h2 id="heading-creations"><Icon name="assets" size={23}/>{rs.referenceTitle}</h2><a href={directory+'?category=references'}>{s.viewAll}<Icon name="right" size={14}/></a></div>
+    <ul class="feed-grid">{creations.map(row => <DirectoryCard {lang} {row}/>)}</ul>
+    <nav class="shelf-links project-links" aria-label={rs.referenceTitle}>
+      <a href={path(`${lang}/chibi/`)}>{rs.chibi}</a><a href={doodleGuide}>{rs.doodle}</a><a href={path(`${lang}/emotes/`)}>{rs.emotes}</a>
+      <a href={path(`${lang}/references/`)}>{rs.v5}</a><a href={`${repo}/blob/main/public/generated/README.md#${lang}`}>{rs.projectGuide}</a>
+    </nav>
+  </section>
+  {albums.map(({id, title, href, cards}) =>
+    <section id={id} aria-labelledby={`heading-${id}`}>
+      <div class="feed-heading"><h2 id={`heading-${id}`}><Icon name="assets" size={23}/>{title}</h2><a href={href}>{s.viewAll}<Icon name="right" size={14}/></a></div>
+      <ul class="feed-grid">{cards.map(row => <DirectoryCard {lang} {row}/>)}</ul>
+    </section>
+  )}
+</div>

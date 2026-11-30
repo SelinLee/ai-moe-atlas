@@ -1,6 +1,7 @@
 ---
 import Icon from './Icon.astro';
 import DirectoryCard from './DirectoryCard.astro';
+import HomeChannels from './HomeChannels.astro';
 import ResourceCategories from './ResourceCategories.astro';
 import { directoryIndex, directoryIndexURL } from '../lib/directory';
 import { rankedAnimations, categories, resources, beijingTime } from '../lib/resources';
@@ -83,6 +84,7 @@ const initial = categories.flatMap(category => pool.find(row => row.categories[0
   <ul class="feed-grid">{recent.map(row => <DirectoryCard {row} {lang}/>)}</ul>
 </section>}
 </div>
+<HomeChannels {lang} {rows} {recent}/>
 <script>
   import { renderCard, type CardData } from '../scripts/resource-card';
 

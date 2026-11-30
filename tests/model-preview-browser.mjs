@@ -81,7 +81,7 @@ async function checkInteractivePreview() {
     await page.locator('[data-model-load]').click();
     await page.waitForFunction(() => document.querySelector('[data-model-preview]')?.dataset.state === 'ready', undefined, { timeout:45000 });
     // Other detail routes and the AI-family /models index keep their existing semantics.
-    await page.goto(`${origin}/${lang}/`);
+    await page.goto(`${origin}/${lang}/catalog/`);
     assert.ok(await page.locator('.model-highlight').count() >= 1);
     assert.equal(await page.locator('model-viewer').count(), 0);
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1), false);

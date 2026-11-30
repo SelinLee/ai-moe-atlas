@@ -20,7 +20,7 @@ page.on('response',r=>{if(r.url().startsWith(origin)&&r.status()>=400)errors.pus
 try {
  for(const [lang,htmlLang] of [['zh','zh-CN'],['en','en'],['ja','ja']]){
   console.log(`Checking ${lang} routes and downloads`);
-  for(const route of ['', 'references/','chibi/', 'assets/','models/','collection/','contribute/',...chars.map(c=>`characters/${c.id}/`)]){
+  for(const route of ['', 'catalog/', 'references/','chibi/', 'assets/','models/','collection/','contribute/',...chars.map(c=>`characters/${c.id}/`)]){
    const response=await page.goto(`${origin}/${lang}/${route}`,{waitUntil:'domcontentloaded'});assert.equal(response.status(),200);assert.equal(await page.locator('html').getAttribute('lang'),htmlLang);
    assert.ok((await page.locator('h1').textContent()).trim());
    const canonical=await page.locator('link[rel="canonical"]').getAttribute('href');
@@ -155,7 +155,7 @@ try {
   assert.equal(await page.locator('main a[download], .detail-art img').count(),0);
   await page.goto(`${origin}/${lang}/characters/zipzippipe-chatgpt/`,{waitUntil:'domcontentloaded'});
   assert.equal(await page.locator('.observation-panel a').getAttribute('href'),'https://www.bilibili.com/video/BV14phK66Ejw/');
-  await page.goto(`${origin}/${lang}/`,{waitUntil:'domcontentloaded'});
+  await page.goto(`${origin}/${lang}/catalog/`,{waitUntil:'domcontentloaded'});
   await page.locator('#search').fill('ZipZipPipe');
   const expectedCreatorMatches=chars.filter(c=>[c.author,...Object.values(c.name),...Object.values(c.description)]
     .some(text=>text.toLowerCase().includes('zipzippipe'))).map(c=>c.id).sort();
@@ -193,20 +193,22 @@ try {
   await page.locator('#search').pressSequentially('Clawd');
   await page.goBack({waitUntil:'domcontentloaded'});assert.equal(await page.locator('#search').inputValue(),'');
   await page.goForward({waitUntil:'domcontentloaded'});assert.equal(await page.locator('#search').inputValue(),'Clawd');
-  await page.goto(`${origin}/${lang}/?model=bad&style=bad&kind=bad`);assert.equal(new URL(page.url()).search,'');
-  assert.equal(await page.locator('.featured-card').count(),8);
-  assert.equal(await page.locator('[data-reference]').count(),6);
-  assert.equal(await page.locator('[data-chibi]').count(),7);
-  await page.locator('[data-chibi="gemini"] .chibi-art').click();
+  await page.goto(`${origin}/${lang}/?model=bad&style=bad&kind=bad`);
+  await page.waitForURL(`${origin}/${lang}/catalog/`);
+  await page.goto(`${origin}/${lang}/`);
+  assert.equal(await page.locator('#featured .directory-card').count(),4);
+  assert.equal(await page.locator('#identities .directory-card[data-picture]').count(),6);
+  assert.equal(await page.locator('#chibi .directory-card[data-picture]').count(),7);
+  await page.locator('#chibi .directory-action[href$="/chibi/#gemini"]').click();
   assert.ok(page.url().endsWith(`/${lang}/chibi/#gemini`));
   assert.equal(await page.locator('[data-chibi-record]').count(),7);
   assert.ok((await page.locator('#gemini > a').getAttribute('href')).endsWith('turnaround-v2.png'));
   await page.goto(`${origin}/${lang}/`);
-  await page.locator('.legacy-references > summary').click();
-  await page.locator('[data-reference="openai"] .identity-art').click();
+  await page.locator('#identities .directory-action[href$="/references/#openai"]').click();
   assert.ok(page.url().endsWith(`/${lang}/references/#openai`));
   assert.equal(await page.locator('[data-reference-record]').count(),6);
   await page.goto(`${origin}/${lang}/`);
+  await page.locator('a[href$="/catalog/"]').click();
   await context.grantPermissions(['clipboard-read','clipboard-write']);
   await page.locator('#copy-results').click();assert.equal(await page.evaluate(()=>navigator.clipboard.readText()),page.url());
   await page.evaluate(()=>Object.defineProperty(navigator.clipboard,'writeText',{configurable:true,value:()=>Promise.reject(new Error('Denied'))}));

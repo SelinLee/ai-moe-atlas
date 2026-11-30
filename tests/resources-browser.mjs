@@ -41,12 +41,13 @@ try{
   }
   await openCategory('references');
   const projectWorks=page.locator('#reference-resources');
-  const entries=await page.locator('.project-work-links a').evaluateAll(links=>links.map(link=>link.href));
+  const entries=await projectWorks.locator('.project-links a').evaluateAll(links=>links.map(link=>link.href));
   assert.deepEqual(entries, [
    `${origin}/${lang}/chibi/`, `https://github.com/SelinLee/ai-moe-atlas/blob/889e2cc17f5f3da3a064c3dfe627a55c68ac1b05/docs/DOODLE.${lang}.md`, `${origin}/${lang}/emotes/`,
-   ...projectChannels.map(channel=>channel.url),
+   `${origin}/${lang}/references/`, `https://github.com/SelinLee/ai-moe-atlas/blob/main/public/generated/README.md#${lang}`,
   ]);
   assert.equal(await projectWorks.locator(`a[href$="/README.md#${lang}"]`).count(),1);
+  for (const channel of projectChannels) assert.ok(await projectWorks.locator(`.directory-entry[href="${channel.url}"]`).isVisible());
   const galleryPage=await context.newPage();
   await galleryPage.goto(`${origin}/${lang}/emotes/`);
   const sets=galleryPage.locator('.emote-set');
