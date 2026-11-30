@@ -68,7 +68,8 @@ try {
       const id = row.href.split('/').at(-2);
       assert.ok(allowsUse(reviews,id,'featured'),id);
     }
-    assert.ok(index.find(row=>row.href.endsWith('#persona-glm-zcode')).image.src.includes('/collected/zipzippipe-glm/'));
+    assert.equal(index.find(row=>row.href.endsWith('#persona-glm-zcode')).image, undefined);
+    assert.equal(index.find(row=>row.href.endsWith('/songs/#humans-are-cats')).image, undefined);
     assert.ok(index.find(row=>row.href.endsWith('#lukamaga-tamagent')).image.src.includes('/tamagent-byte/'));
     assert.ok(index.find(row=>row.href.endsWith('#pitter-gpt-reasoning-desktop-pet')).image.src.includes('/pitter-gpt-high/'));
     assert.ok(index.find(row=>row.href.endsWith('#qinv-gemini-pro-pixiv-source')).image.src.includes('/qinv-gemini-pro/'));

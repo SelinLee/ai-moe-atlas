@@ -29,20 +29,6 @@ export type SearchResult = {
   action: { label: string; href: string; download?: boolean };
 };
 
-// These portraits identify the character described by a text card. Each caption links to the art separately.
-const personaPortraits: Record<string, string> = {
-  'persona-glm-zcode': 'zipzippipe-glm',
-  'persona-glm-deslop': 'zipzippipe-glm',
-  'persona-gemini-zcode': 'zipzippipe-gemini',
-  'persona-claude-deslop': 'zipzippipe-claude',
-  'persona-gpt-deslop': 'zipzippipe-chatgpt',
-  'persona-gpt-coopanion': 'zipzippipe-chatgpt',
-  'persona-deepseek-astrbot': 'shangshan-whale',
-  'persona-deepseek-fanpack': 'shangshan-whale',
-  'persona-deepseek-linsport-coding': 'shangshan-whale',
-  'persona-deepseek-linsport-teaching': 'shangshan-whale',
-  'persona-deepseek-zexuan-qq': 'shangshan-whale',
-};
 const portraits = new Map(characters.filter(c => c.preview && canUse(c.id, 'featured')).map(c => [c.id, c]));
 const projectImages = new Map(categoryArtwork.assets.map(a => [a.target, a]));
 
@@ -72,12 +58,6 @@ function portrait(id: string | undefined, kind: string, lang: Locale): SearchRes
   };
 }
 
-function portraitFromResource(id: string, url: string, lang: Locale) {
-  const original = exactPortrait(url);
-  if (original) return portrait(original, navigation[lang].artCredit, lang);
-  return portrait(personaPortraits[id], resourceText[lang].songs.characterReference, lang);
-}
-
 export function directoryIndex(lang: Locale) {
   const n = navigation[lang];
   const s = t(lang);
@@ -104,11 +84,12 @@ export function directoryIndex(lang: Locale) {
       categories: ['songs'],
       href: path(`${lang}/songs/#${song.id}`),
       keywords: [...Object.values(song.title), song.original.url, ...song.versions.map(v => v.id)].join(' '),
-      image: song.image && {
+      // A song-group illustration may come from a different performance.
+      image: song.image && sourceKey(song.image.source) === sourceKey(song.original.url) ? {
         src: path(song.image.path),
         credit: `${rs.songs[song.image.kind as 'productionArt' | 'characterReference']} · ${song.image.credit}`,
         source: song.image.source,
-      },
+      } : undefined,
       action: {label:rs.songs.original, href:song.original.url},
       sourceHref: song.original.url,
     });
@@ -199,7 +180,7 @@ export function directoryIndex(lang: Locale) {
         src: path(artwork.preview.path),
         credit: `${n.projectArt} · ${artwork.credit}`,
         source: artwork.terms,
-      } : portraitFromResource(r.id, r.url, lang),
+      } : portrait(exactPortrait(r.url), n.artCredit, lang),
       mediaLabel,
       coverType: r.subtype,
       ranking: r.likes && animationRanks.has(r.id) ? {
@@ -222,4 +203,4 @@ export function directoryIndex(lang: Locale) {
   return [...highlights, ...rows.filter(row => !highlights.has(row))];
 }
 
-export const directoryIndexURL = (lang: Locale) => path(`${lang}/collection/index.json?v=3`);
+export const directoryIndexURL = (lang: Locale) => path(`${lang}/collection/index.json?v=4`);
