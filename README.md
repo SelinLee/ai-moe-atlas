@@ -632,6 +632,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 
 为 MiMo 女仆兔娘、ApprenTice 的 Gemini Q 版猫娘改绘和 Shuyu Yin 的 Suno 圣诞拟人补上出处配图。MiMo 档案图与投稿附件逐字节一致，档案署名 @Immyxxr。原榜第 1001–1100 名有 98 条点赞更新，另 2 条保留上次有效数值。17 条候选仍待可核验数据。 [配图与出处](content/research/2026-12-02/mimo-gemini-and-suno-artwork-links.json) · [点赞快照](content/research/2026-12-02/bilibili-cumulative-likes-ranks-1001-1100.json)
 
+为四个已有出处补上图件链接。包括小鱼鲸鱼娘的全身自画像、Gangban 作品集的《双子猫娘的星空礼裙》、@linguanus 的 Tokentaker 鲸鱼娘投稿配图，以及苗汐妙《重影》的原投稿封面。原榜第 1101–1200 名有 99 条点赞更新，另 1 条保留上次有效数值。17 条候选仍待可核验数据。 [配图与出处](content/research/2026-12-02/four-source-covers-portraits-portfolio-and-mv.json) · [点赞快照](content/research/2026-12-02/bilibili-cumulative-likes-ranks-1101-1200.json)
+
 新增 LingChat 等 3 个项目，并将棉花糖词条更新到 v1.0.0 的独立渲染舞台。 [LingChat](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#lingchat-interactive-story-companion) · [棉花糖 v1.0.0](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#dsh-desktop-petbox)
 
 新增 8 个桌宠及宿主，复核排名靠前的 15 个项目。Sumikko Mascot、chibi-mcp 和初音未来桌宠均附图件条件。 [Sumikko · 同捆角色条款](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#sumikko-mascot-character-parts) · [chibi-mcp · 角色图条款](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#chibi-mcp-local-machine-mood)

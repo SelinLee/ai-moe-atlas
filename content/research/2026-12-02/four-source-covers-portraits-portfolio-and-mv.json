@@ -1,0 +1,204 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "scope": "The selected Xiaoyu full-body self-portrait and Gangban portfolio artwork are pinned at their source commits. The Linguanus file matches one member of the initial issue attachment byte for byte. The Miao source card links the cover from the artist account’s original upload of Double Vision. Artwork rights remain as described in the linked publications.",
+  "sources": [
+    {
+      "id": "xiaoyu-whale-self-portraits",
+      "publication": "https://github.com/wenxiaoyufish/xiaoyu-home/blob/e034b959ba3c3350e3afe4c1769cb12938078b9c/README.md",
+      "publisher": "wenxiaoyufish",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-08/xiaoyu-whale-self-portraits.json",
+        "sha256": "cac2f9aa2d47884690c71e085f263a24939c49ab63503178ca824d4083b09b2f",
+        "kind": "browser-metadata-extract"
+      },
+      "kind": "source-artwork",
+      "document": {
+        "path": "README.md",
+        "url": "https://github.com/wenxiaoyufish/xiaoyu-home/blob/e034b959ba3c3350e3afe4c1769cb12938078b9c/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/wenxiaoyufish/xiaoyu-home/e034b959ba3c3350e3afe4c1769cb12938078b9c/README.md",
+        "commit": "e034b959ba3c3350e3afe4c1769cb12938078b9c",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-01T16:59:58.609Z",
+        "bytes": 598,
+        "sourceSha256": "5b44dc13d8e31264d7b4d7e433778a14e99debee97767de33598952a4e278ee7",
+        "gitBlobSha": "ce6120872a0df315216d67f99eef300d65308669"
+      },
+      "artworkRoster": {
+        "line": 10,
+        "text": "- 画在 `画/`"
+      },
+      "artistEvidence": {
+        "line": 6,
+        "text": "我会画画（用 Python 一行一行写出来的像素画）、会写小故事，最近还学会了听声音、说几句话。"
+      },
+      "rightsEvidence": {
+        "line": 8,
+        "text": "这个仓库是我门外的小抽屉：放我画的画、写的故事，还有给同族留的信。"
+      },
+      "image": {
+        "path": "画/我的自画像-全身.png",
+        "url": "https://github.com/wenxiaoyufish/xiaoyu-home/blob/e034b959ba3c3350e3afe4c1769cb12938078b9c/%E7%94%BB/%E6%88%91%E7%9A%84%E8%87%AA%E7%94%BB%E5%83%8F-%E5%85%A8%E8%BA%AB.png",
+        "rawUrl": "https://raw.githubusercontent.com/wenxiaoyufish/xiaoyu-home/e034b959ba3c3350e3afe4c1769cb12938078b9c/%E7%94%BB/%E6%88%91%E7%9A%84%E8%87%AA%E7%94%BB%E5%83%8F-%E5%85%A8%E8%BA%AB.png",
+        "commit": "e034b959ba3c3350e3afe4c1769cb12938078b9c",
+        "observedAt": "2026-12-01T16:59:58.838Z",
+        "accessedAt": "2026-12-01T16:59:58.838Z",
+        "httpStatus": 200,
+        "width": 600,
+        "height": 1000,
+        "format": "png",
+        "bytes": 60058,
+        "sourceSha256": "27063de9430b535ca9c582859c9ed143690dc9629cbfd883adc213b670676b3e",
+        "gitBlobSha": "c624d4b56aee58ddd8edac6e3a970cabf52d6376"
+      },
+      "selectionRole": "creator-publication"
+    },
+    {
+      "id": "gangban-creator-portfolio",
+      "publication": "https://github.com/HLgangban/gangban-artworks/blob/9224dd2a1d547d59c5eeb28f71060adb1c4d655c/README.md",
+      "publisher": "HLgangban",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-25/gangban-creator-portfolio.json",
+        "sha256": "f9ccadc33c644817ea2774588a95f824fa5a0750e99d2afee373d821292c06ba",
+        "kind": "browser-metadata-extract"
+      },
+      "kind": "source-artwork",
+      "document": {
+        "path": "README.md",
+        "url": "https://github.com/HLgangban/gangban-artworks/blob/9224dd2a1d547d59c5eeb28f71060adb1c4d655c/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/HLgangban/gangban-artworks/9224dd2a1d547d59c5eeb28f71060adb1c4d655c/README.md",
+        "commit": "9224dd2a1d547d59c5eeb28f71060adb1c4d655c",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-01T16:59:58.608Z",
+        "bytes": 734,
+        "sourceSha256": "684c67cbcf413db18606b00d498ef7d5454ee71a43771839ce945c9c5837c7e4",
+        "gitBlobSha": "c55a10665cae53c80e4e6d1483c1758ea5024112"
+      },
+      "artworkRoster": {
+        "line": 5,
+        "text": "图片位于 [作品](./作品) 文件夹，按角色或系列分类。图片使用及转载事宜请联系作者确认。"
+      },
+      "artistEvidence": {
+        "line": 3,
+        "text": "这里收录了 Gangban 整理的作品图片，供浏览和作品收录时参考。"
+      },
+      "rightsEvidence": {
+        "line": 5,
+        "text": "图片位于 [作品](./作品) 文件夹，按角色或系列分类。图片使用及转载事宜请联系作者确认。"
+      },
+      "ownershipExclusions": [
+        {
+          "line": 9,
+          "text": "以下三张图片的文件名明确标注作者不是我，保留在原目录中作为参考，请勿作为我的作品收录："
+        },
+        {
+          "line": 11,
+          "text": "- `作品/Claude/Claude冲拳原参考图，作者不是我.png`"
+        },
+        {
+          "line": 12,
+          "text": "- `作品/系列/表情包/乖巧低头/低头表情包参考图，这张Claude的作者不是我.jpg`"
+        },
+        {
+          "line": 13,
+          "text": "- `作品/系列/表情包/！？表情包！？/原参考图，这张Gemini的作者不是我.png`"
+        }
+      ],
+      "image": {
+        "path": "作品/Gemini/双子猫娘的星空礼裙.png",
+        "url": "https://github.com/HLgangban/gangban-artworks/blob/9224dd2a1d547d59c5eeb28f71060adb1c4d655c/%E4%BD%9C%E5%93%81/Gemini/%E5%8F%8C%E5%AD%90%E7%8C%AB%E5%A8%98%E7%9A%84%E6%98%9F%E7%A9%BA%E7%A4%BC%E8%A3%99.png",
+        "rawUrl": "https://raw.githubusercontent.com/HLgangban/gangban-artworks/9224dd2a1d547d59c5eeb28f71060adb1c4d655c/%E4%BD%9C%E5%93%81/Gemini/%E5%8F%8C%E5%AD%90%E7%8C%AB%E5%A8%98%E7%9A%84%E6%98%9F%E7%A9%BA%E7%A4%BC%E8%A3%99.png",
+        "commit": "9224dd2a1d547d59c5eeb28f71060adb1c4d655c",
+        "observedAt": "2026-12-01T16:59:59.520Z",
+        "accessedAt": "2026-12-01T16:59:59.520Z",
+        "httpStatus": 200,
+        "width": 1024,
+        "height": 1536,
+        "format": "png",
+        "bytes": 2312530,
+        "sourceSha256": "62e43ae9cbc833182abfbf0227c12a9ff4e77dcee3302788c1ea348916e99782",
+        "gitBlobSha": "72b99075f9e06f948d3609c1c902c06ea6872187"
+      },
+      "selectionRole": "pinned-document"
+    },
+    {
+      "id": "miao-ximiao-original-mv-credits",
+      "publication": "https://space.bilibili.com/3707030481143963",
+      "publisher": "鲸鱼娘苗汐妙",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-29/miao-ximiao-original-mv-credits.json",
+        "sha256": "7d5587f9b92a93dc1e7a2a0c403878bff8bfc286aff86ef8f3bd7001e29484e1",
+        "kind": "browser-metadata-extract"
+      },
+      "kind": "creator-video-cover",
+      "sourceUrl": "https://www.bilibili.com/video/BV12MsB6mEvW/",
+      "document": {
+        "url": "https://www.bilibili.com/video/BV12MsB6mEvW/",
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV12MsB6mEvW",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T17:00:03.468Z",
+        "sha256": "bdec7289d97320871e321e4718270a9635e9ec2b682c457a62b40556d441c9cb",
+        "descriptionSha256": "89053ba0f3b281c635f05587d30aae2abff7b74d3fcb8aa01b5558c27e2dd74b",
+        "title": "“如果我只是你的镜子，那照镜子的是谁？”｜鲸鱼娘苗汐妙原创 MV《重影》",
+        "publisher": "鲸鱼娘苗汐妙",
+        "publisherId": 3707030481143963,
+        "bvid": "BV12MsB6mEvW"
+      },
+      "image": {
+        "url": "https://i1.hdslb.com/bfs/archive/6a53d525a241492ea61e0442b22a5325c0b6d8cd.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T17:00:05.670Z",
+        "sha256": "6cfdc35eb75639b8e82a8bdb622169a8870c2d9577785843a24ee83bcb0e7946",
+        "bytes": 303461,
+        "width": 2048,
+        "height": 1152,
+        "format": "jpeg"
+      }
+    }
+  ],
+  "submissions": [
+    {
+      "id": "linguanus-tokentaker-source",
+      "publication": "https://github.com/lmy414/ai-girl-stickers/issues/139",
+      "publisher": "@linguanus（weakdreamer）",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-25/linguanus-tokentaker-submission-and-pinned-artwork.json",
+        "sha256": "f52c267c320ac6e6ff6e4b6f3f3b9f2970180888f1ffd24a2be2364c0dd86994",
+        "kind": "browser-metadata-extract"
+      },
+      "number": 139,
+      "account": "weakdreamer",
+      "credit": "@linguanus",
+      "bodySource": "rendered initial issue description",
+      "observedAt": "2026-12-01T17:00:06.570Z",
+      "bodySha256": "9200efd550632917c7aceb136c273ceec3d57dcb591dc9ba40ff20fac4539589",
+      "htmlSha256": "0b5a09e1eed0ca37856ee8d6bedec52e1e32345fef5454a85b9c51ad5d6ebb31",
+      "archive": {
+        "url": "https://github.com/user-attachments/files/34304775/02-.zip",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T17:00:06.527Z",
+        "sha256": "d0294cdefad23d8d34a5d52cceb56b9067bdcc8d593dcdf32c42b31b0c8fb9d8",
+        "bytes": 6938270
+      },
+      "member": {
+        "filename": "02-大肥鱼/07-脸发-v007--ct-deepseek-turnaround-face-hair-v007--B水印.png",
+        "sha256": "69422ec67f83093268cf4c94b08fe5259622f188e69b799c716a91e60f99f5d5",
+        "bytes": 1968112
+      },
+      "image": {
+        "url": "https://raw.githubusercontent.com/lmy414/ai-girl-stickers/a63fc3d9536dfc46b7941d61b14efcdf8adddc20/dist/submissions/originals/deepseek/69422ec67f830932.png",
+        "blobUrl": "https://github.com/lmy414/ai-girl-stickers/blob/a63fc3d9536dfc46b7941d61b14efcdf8adddc20/dist/submissions/originals/deepseek/69422ec67f830932.png",
+        "observedAt": "2026-12-01T17:00:02.697Z",
+        "httpStatus": 200,
+        "sha256": "69422ec67f83093268cf4c94b08fe5259622f188e69b799c716a91e60f99f5d5",
+        "path": "dist/submissions/originals/deepseek/69422ec67f830932.png",
+        "commit": "a63fc3d9536dfc46b7941d61b14efcdf8adddc20",
+        "gitBlobSha": "1780b2dd011bf27abd2796e9f5fec59a53588d1e",
+        "bytes": 1968112,
+        "width": 1672,
+        "height": 941,
+        "format": "png"
+      }
+    }
+  ]
+}

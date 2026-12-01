@@ -184,13 +184,48 @@ function isGithubImagePath(assetPath, preview) {
   } catch { return false; }
 }
 
+function matchesGithubIssueArchive(cover, record, repository, original, submission) {
+  const archive=original.artworks?.find(group=>group.url===cover.attachmentUrl);
+  const member=archive?.files.find(entry=>entry.filename===submission?.member?.filename);
+  const pinned=member?.pinned;
+  const image=submission?.image;
+  const inspected=submission?.archive;
+  const assetPath=pinned?.path?.split('/').map(encodeURIComponent).join('/');
+  return record.usage==='source-only' && original.url===record.url &&
+    original.submission?.url===record.url && original.submission.number===cover.number &&
+    original.submission.author===cover.account && submission?.id===record.id &&
+    submission.publisher===record.publisher && submission.account===cover.account && submission.number===cover.number &&
+    Boolean(submission.credit) && submission.credit===original.creditedName && record.publisher.includes(submission.credit) &&
+    submission.bodySource==='rendered initial issue description' &&
+    digestPattern.test(submission.bodySha256) && digestPattern.test(submission.htmlSha256) &&
+    submission.earlierEvidence?.path===record.evidence.path && submission.earlierEvidence.sha256===record.evidence.sha256 &&
+    submission.observedAt===cover.observedAt &&
+    archive && inspected?.url===archive.url && inspected.httpStatus===200 &&
+    inspected.sha256===archive.sourceSha256 && digestPattern.test(inspected.sha256) && inspected.bytes===archive.bytes &&
+    Number.isFinite(Date.parse(inspected.observedAt)) &&
+    member?.sourceSha256===cover.sha256 && member.bytes===cover.bytes &&
+    member.width===cover.width && member.height===cover.height &&
+    submission.member.sha256===cover.sha256 && submission.member.bytes===cover.bytes &&
+    pinned && pinned.commit===original.pinnedCommit && /^[a-f0-9]{40}$/.test(pinned.commit) &&
+    /^[a-f0-9]{40}$/.test(pinned.gitBlobSha) && isGithubImagePath(assetPath,false) &&
+    pinned.url===`https://github.com/${repository}/blob/${pinned.commit}/${assetPath}` &&
+    record.relations.some(link=>link.role==='pinned-artwork-example' && link.url===pinned.url) &&
+    cover.imageUrl===`https://raw.githubusercontent.com/${repository}/${pinned.commit}/${assetPath}` &&
+    pinned.rawUrl===cover.imageUrl && pinned.sourceSha256===cover.sha256 &&
+    image?.url===cover.imageUrl && image.blobUrl===pinned.url && image.commit===pinned.commit &&
+    image.path===pinned.path && image.gitBlobSha===pinned.gitBlobSha &&
+    image.httpStatus===cover.imageHttpStatus && Number.isFinite(Date.parse(image.observedAt)) &&
+    image.sha256===cover.sha256 && image.bytes===cover.bytes && image.width===cover.width && image.height===cover.height;
+}
+
 for (const cover of uploadCovers.githubIssueImages) {
   const record=recordsByUrl.get(cover.publication);
   const issue=cover.publication.match(/^https:\/\/github\.com\/([\w.-]+\/[\w.-]+)\/issues\/([1-9]\d*)$/);
   const attachmentUrl=cover.attachmentUrl??cover.imageUrl;
+  const archiveAttachment=/^https:\/\/github\.com\/user-attachments\/files\/[1-9]\d*\/[\w.-]+\.zip$/i.test(attachmentUrl);
   if (record?.category!=='sources' || !issue || cover.number!==Number(issue[2]) ||
       coverPublications.has(cover.publication) || cover.imageHttpStatus!==200 ||
-      !/^https:\/\/github\.com\/user-attachments\/assets\/[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/i.test(attachmentUrl) ||
+      (!archiveAttachment && !/^https:\/\/github\.com\/user-attachments\/assets\/[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/i.test(attachmentUrl)) ||
       !/^[a-z0-9-]+$/i.test(cover.account) || !digestPattern.test(cover.sha256) ||
       ![cover.width,cover.height,cover.bytes].every(value=>Number.isSafeInteger(value)&&value>0) ||
       !Number.isFinite(Date.parse(cover.observedAt))) {
@@ -199,6 +234,14 @@ for (const cover of uploadCovers.githubIssueImages) {
   const original=await readEvidence(record.evidence,resourceRoot);
   const proof=await readEvidence(cover.attachmentEvidence,resourceRoot);
   const submission=proof.submissions?.find(row=>row.publication===cover.publication);
+  if (archiveAttachment) {
+    if (proof.method!=='isolated-headless-google-chrome' ||
+        !matchesGithubIssueArchive(cover,record,issue[1],original,submission)) {
+      throw new Error('GitHub archive image differs from the retained submission: '+cover.publication);
+    }
+    coverPublications.add(cover.publication);
+    continue;
+  }
   const author=original.authorAccount ?? original.creatorAccount ?? original.author ??
     original.issue?.author ?? original.issue?.username;
   const renderedIssue=submission?.bodySource==='rendered initial issue description' &&
@@ -306,14 +349,23 @@ async function matchesGithubSourceArtwork(cover, record) {
   const retainedDocument=hasRetainedFile(original,[document.rawUrl],document.sourceSha256,document.gitBlobSha,!artwork);
   const retainedImage=hasRetainedFile(original,[image.rawUrl],cover.sha256,cover.imageGitBlob,true);
   if (artwork) {
-    const roster=source.artworkRoster?.text?.match(/^- \[[^\]\n]+\]\((\.\/[\w-]+\/)\)/)?.[1];
+    const rosterText=source.artworkRoster?.text;
+    const roster=rosterText?.match(/\[[^\]\n]+\]\(\.\/([\p{L}\p{N}_-]+)\/?\)/u)?.[1] ??
+      rosterText?.match(/`([\p{L}\p{N}_-]+)\/`/u)?.[1];
     if (roster && retainedDocument && retainedImage && !cover.sourceUrl && encodedDocument===documentPath) {
-      const folder=new URL(roster,document.rawUrl).href;
+      const folder=new URL(encodeURIComponent(roster)+'/',document.rawUrl).href;
+      const relation=record.relations.find(link=>link.url===image.url && link.role===(
+        source.selectionRole??'creator-file'
+      ));
+      const notes=source.rightsEvidence??source.licenseEvidence;
+      const authorship=relation?.role==='creator-file'
+        ? source.artistEvidence?.text.includes(record.publisher) && notes?.text.includes('CC BY-NC-SA 4.0')
+        : ['creator-publication','pinned-document'].includes(relation?.role) &&
+          source.artistEvidence?.text.trim() && source.rightsEvidence?.text.trim() &&
+          !source.ownershipExclusions?.some(row=>row.text.includes('`'+image.path+'`'));
       return image.rawUrl.startsWith(folder) && image.url===blobRoot+cover.assetPath &&
-        record.relations.some(link=>link.role==='creator-file' && link.url===image.url) &&
-        [source.artworkRoster,source.artistEvidence,source.licenseEvidence].every(row=>Number.isSafeInteger(row?.line) && row.line>0) &&
-        source.artistEvidence?.text.includes(record.publisher) &&
-        source.licenseEvidence?.text.includes('CC BY-NC-SA 4.0');
+        [source.artworkRoster,source.artistEvidence,notes].every(row=>Number.isSafeInteger(row?.line) && row.line>0) &&
+        Boolean(authorship);
     }
     const identicalReference=source.identicalReferenceUrl;
     const retainedReference=identicalReference?.startsWith(rawRoot) &&
@@ -534,11 +586,20 @@ async function matchesProjectPublication(cover, record) {
     const retained=await readEvidence(record.evidence,resourceRoot);
     const creator=retained.creatorPost;
     const video=recordsByUrl.get(cover.sourceUrl);
-    return cover.sourceRole==='creator-publication' && source.document.url===cover.sourceUrl &&
+    const profile=`https://space.bilibili.com/${cover.publisherId}`;
+    const creatorVideo=cover.sourceRole==='creator-publication' && creator?.url===cover.sourceUrl &&
+      creator.bvid===cover.bvid && creator.publisher===cover.publisher && creator.profile===profile;
+    const originalMv=cover.sourceRole==='original-mv' && record.url===profile && retained.url===profile &&
+      retained.publisher===cover.publisher && retained.publisherId===cover.publisherId &&
+      retained.miaoUpload?.bvid===cover.bvid &&
+      retained.miaoUpload.requestUrl===`https://api.bilibili.com/x/web-interface/view?bvid=${cover.bvid}` &&
+      digestPattern.test(retained.miaoUpload.descriptionSha256) &&
+      source.document.descriptionSha256===retained.miaoUpload.descriptionSha256;
+    return (creatorVideo || originalMv) && source.document.url===cover.sourceUrl &&
       source.earlierEvidence?.path===record.evidence.path && source.earlierEvidence.sha256===record.evidence.sha256 &&
       video?.category==='animation' && video.bvid===cover.bvid && video.publisher===cover.publisher &&
-      creator?.url===cover.sourceUrl && creator.bvid===cover.bvid && creator.publisher===cover.publisher &&
-      creator.profile===`https://space.bilibili.com/${cover.publisherId}` &&
+      source.document.bvid===cover.bvid && source.document.publisher===cover.publisher &&
+      source.document.publisherId===cover.publisherId &&
       source.document.requestUrl===`https://api.bilibili.com/x/web-interface/view/detail?bvid=${cover.bvid}` &&
       source.document.observedAt===cover.observedAt && source.document.httpStatus===cover.httpStatus &&
       source.image.observedAt===cover.imageObservedAt && source.image.httpStatus===cover.imageHttpStatus &&
