@@ -272,6 +272,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 
 ### 🗨️ 表情包与反应图
 
+Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀与北宅 · EmoteLab 大肥鱼表情](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#achong-fat-fish-emotelab-workshop)
+
 小克躲进帽子、挥着钳子打招呼。Ninon 在原投稿中公开了八格表情和单独的终端立绘，两幅作品均注明 CC BY-NC 4.0。[八格表情原帖](https://github.com/lmy414/ai-girl-stickers/issues/120) · [终端立绘原帖](https://github.com/lmy414/ai-girl-stickers/issues/130)
 
 补录同一作者发布的两组鲸鲸表情。 [表情包目录](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers) · [鲸鲸表情包 · 第二期](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#bv1v9pi6he83)

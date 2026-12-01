@@ -272,6 +272,8 @@ Eleven tracks join the directory, including Fat Fish’s You There?, Claude Girl
 
 ### 🗨️ Stickers & reaction images
 
+The Steam Workshop entry links to the cover published by 阿翀与北宅-. [Achong · EmoteLab Fat Fish Emotes](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#achong-fat-fish-emotelab-workshop)
+
 Coco hides in her hood and waves a claw in Ninon’s eight-expression sheet. Ninon also published a separate portrait of Coco stepping out of a terminal. Both posts specify CC BY-NC 4.0. [Expression sheet](https://github.com/lmy414/ai-girl-stickers/issues/120) · [Terminal portrait](https://github.com/lmy414/ai-girl-stickers/issues/130)
 
 Added two whale sticker sets from the same creator. [Sticker Directory](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers) · [Whale Stickers · Set 2](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#bv1v9pi6he83)

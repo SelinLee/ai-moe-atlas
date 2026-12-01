@@ -113,6 +113,26 @@ for (const cover of uploadCovers.githubCovers) {
   }
   coverPublications.add(cover.publication);
 }
+for (const cover of uploadCovers.steamCovers) {
+  const record=recordsByUrl.get(cover.publication);
+  const image=cover.imageUrl.match(/^https:\/\/images\.steamusercontent\.com\/ugc\/\d+\/([A-F0-9]{40})\/$/);
+  if (!record || !/^https:\/\/steamcommunity\.com\/sharedfiles\/filedetails\/\?id=\d+$/.test(cover.publication) ||
+      !image || cover.sha1!==image[1].toLowerCase() || coverPublications.has(cover.publication) ||
+      cover.shareImage?.split('?')[0]!==cover.imageUrl ||
+      cover.previewImage?.split('?')[0]!==cover.imageUrl ||
+      cover.httpStatus!==200 || cover.imageHttpStatus!==200 ||
+      !digestPattern.test(cover.sha256) || !digestPattern.test(cover.htmlSha256) ||
+      ![cover.width,cover.height,cover.bytes].every(value=>Number.isSafeInteger(value)&&value>0) ||
+      !Number.isFinite(Date.parse(cover.observedAt)) || !(Date.parse(cover.imageObservedAt)>=Date.parse(cover.observedAt))) {
+    throw new Error('Invalid Steam Workshop cover evidence: '+cover.publication);
+  }
+  const observation=JSON.parse(await readFile(record.evidence.path,'utf8'));
+  if (observation.url!==record.url || observation.workshopTitle!==cover.title ||
+      observation.author?.split('\n')[0]!==cover.publisher) {
+    throw new Error('Steam cover differs from the retained workshop item: '+cover.publication);
+  }
+  coverPublications.add(cover.publication);
+}
 console.log(`Validated ${coverPublications.size} external links to original upload covers.`);
 
 const categoryArtworkLicenses=new Set([
