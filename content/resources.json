@@ -3,8 +3,8 @@
   "updatedAt": "2026-12-01",
   "scope": "source-metadata-only",
   "pendingAnimationEvidence": {
-    "path": "content/research/2026-12-01/bilibili-cumulative-likes-song-cover-recheck.json",
-    "sha256": "72507c1fe66e82ca8f5755db475d7154bd9786aa6e74889f6fa9289b2b11add2",
+    "path": "content/research/2026-12-01/bilibili-cumulative-likes-two-rice-shorts.json",
+    "sha256": "e333b98bba48bd2316225adb373f9d0a610e207d5a55cfbebc55cd641decd5fd",
     "kind": "browser-metadata-extract"
   },
   "records": [
@@ -183795,6 +183795,124 @@
         "httpStatus": 200,
         "attemptedAt": "2026-11-30T18:49:30.087Z",
         "scope": "Traced two credited character references across three pinned repositories. The sprite sheet, three state previews, the upstream portrait and associated documents were verified against Git blob IDs and SHA-256."
+      }
+    },
+    {
+      "id": "bv13snj6xera",
+      "bvid": "BV13snj6XEra",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "Claude 不要欺负大肥鱼呀",
+        "en": "Claude, Don’t Pick On the Big Fat Fish",
+        "ja": "Claude、ダーフェイユーをいじめないで"
+      },
+      "url": "https://www.bilibili.com/video/BV13snj6XEra/",
+      "publisher": "阿滴指南",
+      "sourceTitle": "Claude不要欺负大肥鱼呀",
+      "summary": {
+        "zh": "Claude 娘和大肥鱼同框的 31 秒同人短片，原封面以电脑桌和一碗白饭为背景。",
+        "en": "A 31-second fan short with Claude and the Big Fat Fish. The upload cover shows a computer desk and a bowl of rice.",
+        "ja": "Claude 娘とダーフェイユーが共演する31秒の二次創作。投稿カバーにはパソコン机と白ごはんの茶碗が写っています。"
+      },
+      "rights": {
+        "zh": "链接至 B 站投稿及平台封面。原角色与改编素材的具体授权仍待核对。",
+        "en": "Links to the Bilibili upload and its cover. Specific artwork permissions for the original designs and adaptations remain unverified.",
+        "ja": "Bilibili の投稿とカバーを案内。原案とアレンジ素材の個別の許諾は確認待ちです。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "阿滴指南",
+          "url": "https://space.bilibili.com/5328517"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-10-19",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-10-19T00:38:22.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv13snj6xera.json",
+        "sha256": "e1d49f3476a8c5efe566f86b26f7a1497fb62a1a3922a76c50f92351d9769012",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T10:01:59.959Z",
+        "httpStatus": 200,
+        "scope": "The official view response confirms the uploader, video identity, publication time, length, cover and cumulative likes. The description provides no artwork credit."
+      },
+      "likes": {
+        "count": 43,
+        "observedAt": "2026-12-01T10:01:59.959Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV13snj6XEra",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-two-rice-shorts.json",
+          "sha256": "e333b98bba48bd2316225adb373f9d0a610e207d5a55cfbebc55cd641decd5fd",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1dwhh6zepd",
+      "bvid": "BV1DwHh6ZEPd",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "Claude · 好的，我现在是吃白饭的蓝色大肥鱼",
+        "en": "Claude · I’m the Blue Rice-Eating Fish Now",
+        "ja": "Claude · はい、今は白ごはんを食べる青いダーフェイユーです"
+      },
+      "url": "https://www.bilibili.com/video/BV1DwHh6ZEPd/",
+      "publisher": "北京圆脸",
+      "sourceTitle": "claude:好的，我现在是吃白饭的蓝色大肥鱼",
+      "summary": {
+        "zh": "北京圆脸发布的 41 秒同人短片。原封面里的角色结合蓝发、橙色花饰和大碗白饭。",
+        "en": "A 41-second fan short uploaded by 北京圆脸. The cover shows a blue-haired character with an orange flower and a bowl of rice.",
+        "ja": "北京圆脸が投稿した41秒の二次創作。投稿カバーには青い髪、オレンジの花飾り、白ごはんの茶碗が描かれています。"
+      },
+      "rights": {
+        "zh": "链接至 B 站投稿及平台封面。原角色与改编素材的具体授权仍待核对。",
+        "en": "Links to the Bilibili upload and its cover. Specific artwork permissions for the original designs and adaptations remain unverified.",
+        "ja": "Bilibili の投稿とカバーを案内。原案とアレンジ素材の個別の許諾は確認待ちです。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "北京圆脸",
+          "url": "https://space.bilibili.com/3546584220437108"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-10-03",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-10-03T03:04:54.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv1dwhh6zepd.json",
+        "sha256": "7f04002e4f46727ca3f9705b54617fa05cf21daf002fa46881ad740a80285fb2",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T10:01:59.959Z",
+        "httpStatus": 200,
+        "scope": "The official view response confirms the uploader, video identity, publication time, length, cover and cumulative likes. The description provides no artwork credit."
+      },
+      "likes": {
+        "count": 4189,
+        "observedAt": "2026-12-01T10:01:59.959Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1DwHh6ZEPd",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-two-rice-shorts.json",
+          "sha256": "e333b98bba48bd2316225adb373f9d0a610e207d5a55cfbebc55cd641decd5fd",
+          "kind": "browser-metadata-extract"
+        }
       }
     }
   ],

@@ -50,7 +50,7 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [AI GIRLS · First Meeting · Original Comic](https://www.bilibili.com/video/BV15Npa6zE44/) · [Kawamura · Yoshida’s Halloween](https://note.com/chatgpt_ysd/n/n43469edeace1) · [Kawamura · Gemini’s Right to Decide](https://note.com/chatgpt_ysd/n/na1af2456310d)
 
 <!-- category-picks:animations -->
-**[🎬 Animation & fan videos](#animations)** · 2288 records\
+**[🎬 Animation & fan videos](#animations)** · 2290 records\
 [What If the Chat Window Were Her Whole World?](https://www.bilibili.com/video/BV1xCai6aE9g/) · [Fat Fish’s Shared Apartment · Season 2 compilation](https://www.bilibili.com/video/BV14F1uzPEPH/) · [Night Eleven · The Reluctant Dragon](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
@@ -571,6 +571,8 @@ The top ten by each project’s last verified GitHub star count. Ties use reposi
 [Open the full pets and interactive projects ranking](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive) · [Star count snapshot](content/research/2026-12-01/github-interactive-stars-kimi-work-companion.json)
 
 <!-- interactive-ranking:end -->
+
+153 existing desktop pets and interactive projects now link to a cover or preview published by the project. [CrossPet](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#crosspet) · [Sumikko · character actions](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#sumikko-mascot-character-parts) · [Kimi Girl · idle portrait](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#kimi-work-musume-pet) · [Cover review](content/research/2026-12-01/github-interactive-cover-review.json)
 
 Added LingChat and two other projects and updated Marshmallow to the standalone stage described in v1.0.0. [LingChat](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#lingchat-interactive-story-companion) · [Marshmallow v1.0.0](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#dsh-desktop-petbox)
 

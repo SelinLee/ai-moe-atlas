@@ -108,15 +108,34 @@ for (const row of uploadCovers.notePending) {
   }
   pendingNotePublications.add(row.publication);
 }
+function githubCoverDeclarationMatches(cover, rawRoot) {
+  const declaration=cover.imageDeclaration;
+  if (declaration===`- \`${cover.assetPath}\`：封面`) return true;
+  const source=declaration?.match(/<img\b[^>]*?\bsrc\s*=\s*["']([^"']+)["']/i)?.[1] ??
+    declaration?.match(/^!\[[^\]\n]*\]\(\s*<?([^<>\s()]+)>?(?:\s+"[^"\n]*")?\s*\)$/)?.[1];
+  return Boolean(source && URL.canParse(source,rawRoot) && new URL(source,rawRoot).href===cover.imageUrl);
+}
+
+function hasRetainedReadme(value, publication, rawReadme, cover) {
+  if (!value || typeof value!=='object') return false;
+  if ([value.url,value.rawUrl].some(url=>url===publication || url===rawReadme) &&
+      (value.sourceSha256 ?? value.sha256)===cover.readmeSha256) {
+    const blob=value.gitBlobSha ?? value.gitBlob ?? value.blob;
+    return blob===undefined || blob===cover.readmeGitBlob;
+  }
+  return Object.values(value).some(entry=>hasRetainedReadme(entry,publication,rawReadme,cover));
+}
+
 for (const cover of uploadCovers.githubCovers) {
   const record=recordsByUrl.get(cover.publication);
-  const match=cover.publication.match(/^https:\/\/github\.com\/([a-zA-Z0-9_.-]+\/[a-zA-Z0-9_.-]+)\/blob\/([0-9a-f]{40})\/README\.md$/);
-  const [repository,commit]=match?.slice(1) ?? [];
+  const match=cover.publication.match(/^https:\/\/github\.com\/([a-zA-Z0-9_.-]+\/[a-zA-Z0-9_.-]+)\/blob\/([0-9a-f]{40})\/(README(?:[._-][a-zA-Z0-9_-]+)?\.md)$/);
+  const [repository,commit,readmePath]=match?.slice(1) ?? [];
+  const rawRoot=`https://raw.githubusercontent.com/${repository}/${commit}/`;
   if (!record || !commit || coverPublications.has(cover.publication) || cover.commit!==commit ||
       cover.publisher!==record.publisher || cover.imageHttpStatus!==200 ||
-      !/^(?:[a-zA-Z0-9_-]+\/)*[a-zA-Z0-9_-]+\.(png|jpe?g|webp)$/.test(cover.assetPath) ||
-      cover.imageUrl!==`https://raw.githubusercontent.com/${repository}/${commit}/${cover.assetPath}` ||
-      !(cover.imageDeclaration?.includes(`<img src="${cover.assetPath}"`) || cover.imageDeclaration==='- `'+cover.assetPath+'`：封面') ||
+      !/^(?:[a-zA-Z0-9_.-]+\/)*[a-zA-Z0-9_.-]+\.(png|jpe?g|webp|gif)$/i.test(cover.assetPath) ||
+      cover.assetPath.split('/').some(segment=>segment==='.' || segment==='..') ||
+      cover.imageUrl!==rawRoot+cover.assetPath || !githubCoverDeclarationMatches(cover,rawRoot) ||
       ![cover.readmeGitBlob,cover.imageGitBlob].every(value=>/^[0-9a-f]{40}$/.test(value)) ||
       !digestPattern.test(cover.sha256) || !digestPattern.test(cover.readmeSha256) ||
       ![cover.width,cover.height,cover.bytes].every(value=>Number.isSafeInteger(value)&&value>0) ||
@@ -124,8 +143,7 @@ for (const cover of uploadCovers.githubCovers) {
     throw new Error('Invalid GitHub upload cover evidence: '+cover.publication);
   }
   const observation=JSON.parse(await readFile(record.evidence.path,'utf8'));
-  if (observation.pinnedDocument?.url!==record.url || observation.pinnedDocument?.commit!==commit ||
-      observation.pinnedDocument?.sourceSha256!==cover.readmeSha256) {
+  if (!hasRetainedReadme(observation,record.url,rawRoot+readmePath,cover)) {
     throw new Error('GitHub cover differs from the retained project README: '+cover.publication);
   }
   coverPublications.add(cover.publication);
