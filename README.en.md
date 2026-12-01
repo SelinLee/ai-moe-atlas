@@ -50,7 +50,7 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [AI GIRLS · First Meeting · Original Comic](https://www.bilibili.com/video/BV15Npa6zE44/) · [Kawamura · Yoshida’s Halloween](https://note.com/chatgpt_ysd/n/n43469edeace1) · [Kawamura · Gemini’s Right to Decide](https://note.com/chatgpt_ysd/n/na1af2456310d)
 
 <!-- category-picks:animations -->
-**[🎬 Animation & fan videos](#animations)** · 2309 records\
+**[🎬 Animation & fan videos](#animations)** · 2318 records\
 [What If the Chat Window Were Her Whole World?](https://www.bilibili.com/video/BV1xCai6aE9g/) · [Fat Fish’s Shared Apartment · Season 2 compilation](https://www.bilibili.com/video/BV14F1uzPEPH/) · [Night Eleven · The Reluctant Dragon](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
@@ -577,6 +577,8 @@ The top ten by each project’s last verified GitHub star count. Ties use reposi
 This batch adds previews for 15 existing pet projects and original covers for 44 note.com articles. [Deepy · terminal demo](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#dsh-tui-deepy-pixel-whale) · [Fat Fish · Android overlay](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#merzlin-dsh-pet-indesktop) · [Green_Thursday · Claude design comparison](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#green-thursday-claude-character-comparison) · [Cover review](content/research/2026-12-01/project-previews-and-note-cover-review.json)
 
 Added project previews for 26 existing companions and catalogued two new projects with pinned images and provenance statements. [Andersen · Whale Girl idle preview](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#andersen-whale-live2d) · [Agent Pets · Jingge pixel animation](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#easton-mei-agent-pets) · [Bailong · Live2D companion](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#jyfjyta-bailong-live2d-desktop-pet) · [Preview and article image verification](content/research/2026-12-01/desktop-previews-and-note-illustrations-review.json)
+
+Ten projects now link to the covers of their public demos. Petdex links to its official site cover. Each entry also links to the source. [Miss Whale · companion demo](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#thviva-miss-whale) · [LingChat · interactive story demo](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#lingchat-interactive-story-companion) · [Petdex · official site cover](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#petdex-animated-pet-gallery) · [Cover source review](content/research/2026-12-01/desktop-external-preview-review.json)
 
 Added LingChat and two other projects and updated Marshmallow to the standalone stage described in v1.0.0. [LingChat](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#lingchat-interactive-story-companion) · [Marshmallow v1.0.0](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#dsh-desktop-petbox)
 

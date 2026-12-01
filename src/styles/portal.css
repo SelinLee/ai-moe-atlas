@@ -146,10 +146,10 @@
 .portal .directory-entry strong { margin: 9px 0 0; font-size: 1rem; font-weight: 650; line-height: 1.45; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
 .portal .directory-entry:hover strong { color: var(--aqua); text-decoration: none; }
 .portal .directory-entry:hover .directory-art { box-shadow: 0 0 0 2px var(--aqua); }
-.portal .directory-byline, .portal .directory-credit, .portal .directory-action, .portal .directory-cover-credit, .portal .card-links .upload-cover-link { margin: 0; padding: 0; line-height: 1.45; font-size: .78rem; font-weight: 400; }
+.portal .directory-byline, .portal .directory-credit, .portal .directory-action, .portal .directory-cover-credit, .portal .card-links :is(.upload-cover-link, .cover-source-link) { margin: 0; padding: 0; line-height: 1.45; font-size: .78rem; font-weight: 400; }
 .portal .directory-byline { color: light-dark(#4d6156, #bfcbce); margin-top: 5px; }
 .portal .card-links { display: flex; flex-wrap: wrap; align-items: baseline; gap: 1px 9px; margin-top: 3px; }
-.portal .directory-credit, .portal .directory-action, .portal .directory-cover-credit, .portal .card-links .upload-cover-link { color: light-dark(#52685c, #a8b6bb); text-decoration: none; display: inline; }
+.portal .directory-credit, .portal .directory-action, .portal .directory-cover-credit, .portal .card-links :is(.upload-cover-link, .cover-source-link) { color: light-dark(#52685c, #a8b6bb); text-decoration: none; display: inline; }
 .portal .card-links a:hover { color: var(--aqua); text-decoration: underline; }
 .portal .directory-action::after { content: none; }
 .portal .directory-heading { margin: 26px 0 18px; }

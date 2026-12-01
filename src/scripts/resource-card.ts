@@ -36,6 +36,13 @@ export function renderCard(cardTemplate: HTMLTemplateElement, row: CardData, kin
   } else {
     uploadCover.remove();
   }
+  const coverSource = item.querySelector<HTMLAnchorElement>('.cover-source-link')!;
+  if (row.uploadCoverSource) {
+    coverSource.href = row.uploadCoverSource;
+    coverSource.hidden = false;
+  } else {
+    coverSource.remove();
+  }
   const coverTitle = item.querySelector<HTMLElement>('.cover-title')!;
   coverTitle.hidden = !!row.image;
   coverTitle.textContent = row.title;

@@ -3,8 +3,8 @@
   "updatedAt": "2026-12-01",
   "scope": "source-metadata-only",
   "pendingAnimationEvidence": {
-    "path": "content/research/2026-12-01/bilibili-cumulative-likes-whale-and-claude-scenes.json",
-    "sha256": "0619c0704edec19db267f45ff7682b9945de2157b410d9346bc7b7045b72f6d0",
+    "path": "content/research/2026-12-01/bilibili-cumulative-likes-gemini-dragons-and-stories.json",
+    "sha256": "ad045e7b6a4d17d91cce6e27c5fdf6aadbc83b602d0c1453b054a7b765fa6e43",
     "kind": "browser-metadata-extract"
   },
   "records": [
@@ -48727,6 +48727,11 @@
           "role": "package-document",
           "title": "Petdex terminology and packages",
           "url": "https://github.com/crafter-station/petdex/blob/146ed0b86fc930ee81d48f7f6b1dc1e2be1e8135/docs/README.md"
+        },
+        {
+          "role": "project-website",
+          "title": "Petdex · official gallery",
+          "url": "https://petdex.dev/"
         }
       ],
       "verification": {
@@ -185177,6 +185182,547 @@
         "evidence": {
           "path": "content/research/2026-12-01/bilibili-cumulative-likes-whale-and-claude-scenes.json",
           "sha256": "0619c0704edec19db267f45ff7682b9945de2157b410d9346bc7b7045b72f6d0",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1pesn6qexh",
+      "bvid": "BV1PesN6QExh",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "《猴爪》大肥鱼宿舍版 · 这床能帮你三次",
+        "en": "The Monkey’s Paw, Fat Fish Dorm Edition · This Bed Can Help Three Times",
+        "ja": "『猿の手』ダーフェイユー寮版 · このベッドは3回助けてくれる"
+      },
+      "url": "https://www.bilibili.com/video/BV1PesN6QExh/",
+      "publisher": "狐狸更可爱",
+      "sourceTitle": "《猴爪》大肥鱼宿舍版：这床能帮你三次",
+      "summary": {
+        "zh": "狐狸更可爱把《猴爪》的三个愿望改编成大学宿舍故事，用一张床替代原作中的许愿物。",
+        "en": "狐狸更可爱 adapts the three wishes of The Monkey’s Paw to a university dorm, where a bed grants the wishes.",
+        "ja": "狐狸更可爱 が『猿の手』の三つの願いを大学の寮へ移した翻案。寮のベッドが願いをかなえます。"
+      },
+      "rights": {
+        "zh": "链接至 B 站投稿与封面，各作品角色图件、配乐及片段按对应权利方声明核对。",
+        "en": "Links to the Bilibili upload and cover. Artwork, music and clips follow the respective rights holders’ terms.",
+        "ja": "Bilibili の元投稿とカバーを案内。画像、楽曲、映像は各権利者の条件に従います。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "狐狸更可爱",
+          "url": "https://space.bilibili.com/57190992"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-11-17",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-16T16:06:49.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv1pesn6qexh.json",
+        "sha256": "f08dce0c5d0ccb8d7a2ca4fbb6da49922e227c03a9e219d6446ce80d688dc8cc",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T11:00:00.230Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata confirms the uploader, video identifier, publication time, length, cover and cumulative likes. Story and credits follow the upload description."
+      },
+      "likes": {
+        "count": 3,
+        "observedAt": "2026-12-01T11:00:00.230Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1PesN6QExh",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-gemini-dragons-and-stories.json",
+          "sha256": "ad045e7b6a4d17d91cce6e27c5fdf6aadbc83b602d0c1453b054a7b765fa6e43",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1br1xzlevl",
+      "bvid": "BV1BR1XzLEVL",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "AI 破产姐妹第 10 集 · 标价一块二，卖完倒欠一毛二",
+        "en": "Broke AI Sisters Ep. 10 · Listed at ¥1.20, Sold at a Loss",
+        "ja": "AI 破産姉妹 第10話 · 1.2元で出品、売れても赤字"
+      },
+      "url": "https://www.bilibili.com/video/BV1BR1XzLEVL/",
+      "publisher": "大肥鱼没耳朵",
+      "sourceTitle": "AI 破产姐妹 EP10｜标价一块二，卖完倒欠一毛二",
+      "summary": {
+        "zh": "大肥鱼没耳朵的系列第 10 集。三位角色被打包挂上二手市场，投稿简介附第 9 集。",
+        "en": "Episode 10 of the series by 大肥鱼没耳朵, in which the three characters are listed together on a secondhand marketplace. The description links Episode 9.",
+        "ja": "大肥鱼没耳朵 のシリーズ第10話。3人がまとめて中古市場に出品され、投稿文には第9話へのリンクがあります。"
+      },
+      "rights": {
+        "zh": "链接至 B 站投稿与封面，各作品角色图件、配乐及片段按对应权利方声明核对。",
+        "en": "Links to the Bilibili upload and cover. Artwork, music and clips follow the respective rights holders’ terms.",
+        "ja": "Bilibili の元投稿とカバーを案内。画像、楽曲、映像は各権利者の条件に従います。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "大肥鱼没耳朵",
+          "url": "https://space.bilibili.com/1761465649"
+        },
+        {
+          "role": "previous-episode",
+          "title": "EP09 · 附加功能不算人",
+          "url": "https://www.bilibili.com/video/BV1xP11zTEm6/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-11-30",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-30T10:57:48.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv1br1xzlevl.json",
+        "sha256": "c02cb4a002c167cd74daaad005442d5e71dfa576e8d337b2733bd55ffd539645",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T11:00:00.224Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata confirms the uploader, video identifier, publication time, length, cover and cumulative likes. Story and credits follow the upload description."
+      },
+      "likes": {
+        "count": 7,
+        "observedAt": "2026-12-01T11:00:00.224Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1BR1XzLEVL",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-gemini-dragons-and-stories.json",
+          "sha256": "ad045e7b6a4d17d91cce6e27c5fdf6aadbc83b602d0c1453b054a7b765fa6e43",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1njy3ztecd",
+      "bvid": "BV1Njy3zTEcD",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "GPT 小龙娘 · 这张合照留着",
+        "en": "GPT Dragon Girl · Let’s Keep This Photo",
+        "ja": "GPT 小龍娘 · この集合写真は残そう"
+      },
+      "url": "https://www.bilibili.com/video/BV1Njy3zTEcD/",
+      "publisher": "chatgpt小龙娘在运营",
+      "sourceTitle": "【GPT小龙娘】这张合照留着",
+      "summary": {
+        "zh": "小龙娘在窗边叫来小克和大肥鱼拍合照，投稿说明包含 AI 生成画面与配音。",
+        "en": "Dragon Girl calls Claude and the Big Fat Fish to the window for a photo. The uploader describes the images and voices as AI-generated.",
+        "ja": "小龍娘が窓辺に Claude とダーフェイユーを呼び、一緒に写真を撮ります。投稿文には AI 生成画像と音声を使用したとあります。"
+      },
+      "rights": {
+        "zh": "链接至 B 站投稿与封面，各作品角色图件、配乐及片段按对应权利方声明核对。",
+        "en": "Links to the Bilibili upload and cover. Artwork, music and clips follow the respective rights holders’ terms.",
+        "ja": "Bilibili の元投稿とカバーを案内。画像、楽曲、映像は各権利者の条件に従います。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "chatgpt小龙娘在运营",
+          "url": "https://space.bilibili.com/3546871719004732"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-11-23",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-23T01:00:00.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv1njy3ztecd.json",
+        "sha256": "79fb7f539599ce94763fbe8cd3ec118f743047755de1494d6da1ee5207dd3c79",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T11:00:00.228Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata confirms the uploader, video identifier, publication time, length, cover and cumulative likes. Story and credits follow the upload description."
+      },
+      "likes": {
+        "count": 75,
+        "observedAt": "2026-12-01T11:00:00.228Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Njy3zTEcD",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-gemini-dragons-and-stories.json",
+          "sha256": "ad045e7b6a4d17d91cce6e27c5fdf6aadbc83b602d0c1453b054a7b765fa6e43",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv114sq62euz",
+      "bvid": "BV114sq62EUz",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "GPT 小龙娘 · 福州一日",
+        "en": "GPT Dragon Girl · A Day in Fuzhou",
+        "ja": "GPT 小龍娘 · 福州の一日"
+      },
+      "url": "https://www.bilibili.com/video/BV114sq62EUz/",
+      "publisher": "chatgpt小龙娘在运营",
+      "sourceTitle": "【GPT小龙娘】福州一日｜在爱心树前合一颗心",
+      "summary": {
+        "zh": "《一起去旅行》第 1 集，小龙娘去三坊七巷、在爱心树前拍照并品尝福州小吃。投稿列出配乐与形象参考。",
+        "en": "Episode 1 of Let’s Travel Together. Dragon Girl visits Three Lanes and Seven Alleys, poses at the heart-shaped tree and tries Fuzhou snacks. The upload credits the music and design references.",
+        "ja": "『一緒に旅をしよう』第1話。小龍娘が三坊七巷を歩き、ハートの木の前で写真を撮り、福州の軽食を味わいます。投稿文に音楽とデザインの参照元を記載。"
+      },
+      "rights": {
+        "zh": "链接至 B 站投稿与封面，各作品角色图件、配乐及片段按对应权利方声明核对。",
+        "en": "Links to the Bilibili upload and cover. Artwork, music and clips follow the respective rights holders’ terms.",
+        "ja": "Bilibili の元投稿とカバーを案内。画像、楽曲、映像は各権利者の条件に従います。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "chatgpt小龙娘在运营",
+          "url": "https://space.bilibili.com/3546871719004732"
+        },
+        {
+          "role": "credited-design-reference",
+          "title": "ZipZipPipe · AI GIRLS",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-11-21",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-21T01:00:00.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv114sq62euz.json",
+        "sha256": "767530f2547bebfcfa67f66694ac82556079c2c4b80841a33328ac131073efa3",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T11:00:01.173Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata confirms the uploader, video identifier, publication time, length, cover and cumulative likes. Story and credits follow the upload description."
+      },
+      "likes": {
+        "count": 321,
+        "observedAt": "2026-12-01T11:00:01.173Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV114sq62EUz",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-gemini-dragons-and-stories.json",
+          "sha256": "ad045e7b6a4d17d91cce6e27c5fdf6aadbc83b602d0c1453b054a7b765fa6e43",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1xexp6uewq",
+      "bvid": "BV1XExp6UEwq",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "让 AI 演小红帽，狼当场露馅",
+        "en": "AI Acts Out Little Red Riding Hood · The Wolf Gives Itself Away",
+        "ja": "AI 版赤ずきん · オオカミが正体をばらす"
+      },
+      "url": "https://www.bilibili.com/video/BV1XExp6UEwq/",
+      "publisher": "白龙娘的像素工作室",
+      "sourceTitle": "让AI演小红帽，狼当场露馅",
+      "summary": {
+        "zh": "白龙娘的像素工作室发布的童话小剧场，DeepSeek 演小红帽，白龙演大灰狼。",
+        "en": "A fairy-tale sketch by 白龙娘的像素工作室. DeepSeek plays Little Red Riding Hood and the White Dragon plays the wolf.",
+        "ja": "白龙娘的像素工作室 の童話寸劇。DeepSeek が赤ずきん、白龍がオオカミを演じます。"
+      },
+      "rights": {
+        "zh": "链接至 B 站投稿与封面，各作品角色图件、配乐及片段按对应权利方声明核对。",
+        "en": "Links to the Bilibili upload and cover. Artwork, music and clips follow the respective rights holders’ terms.",
+        "ja": "Bilibili の元投稿とカバーを案内。画像、楽曲、映像は各権利者の条件に従います。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "白龙娘的像素工作室",
+          "url": "https://space.bilibili.com/313777451"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-11-01",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-01T04:22:13.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv1xexp6uewq.json",
+        "sha256": "9d985e5d7e18b82c43ac80a141f47699866404c7f654ee89b32f7a0563e9e457",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T11:00:01.162Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata confirms the uploader, video identifier, publication time, length, cover and cumulative likes. Story and credits follow the upload description."
+      },
+      "likes": {
+        "count": 140,
+        "observedAt": "2026-12-01T11:00:01.162Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XExp6UEwq",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-gemini-dragons-and-stories.json",
+          "sha256": "ad045e7b6a4d17d91cce6e27c5fdf6aadbc83b602d0c1453b054a7b765fa6e43",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1tgxc61ewr",
+      "bvid": "BV1Tgxc61Ewr",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "两只 AI 分一块饼干 · 最后一块饼干",
+        "en": "Two AIs Split a Cookie · The Last Cookie",
+        "ja": "AI ふたりでクッキーを分ける · 最後の1枚"
+      },
+      "url": "https://www.bilibili.com/video/BV1Tgxc61Ewr/",
+      "publisher": "白龙娘的像素工作室",
+      "sourceTitle": "两只AI分一块饼干，差点写出一篇论文",
+      "summary": {
+        "zh": "白龙娘的像素工作室发布的纸偶小剧场。白衍想公平分饼干，Claude 娘想快点吃上。",
+        "en": "A paper-puppet sketch by 白龙娘的像素工作室. Baiyan wants to divide the cookie exactly, while Claude wants to get on with eating it.",
+        "ja": "白龙娘的像素工作室 の紙人形劇。白衍はクッキーを公平に分けたがり、Claude は早く食べたがります。"
+      },
+      "rights": {
+        "zh": "链接至 B 站投稿与封面，各作品角色图件、配乐及片段按对应权利方声明核对。",
+        "en": "Links to the Bilibili upload and cover. Artwork, music and clips follow the respective rights holders’ terms.",
+        "ja": "Bilibili の元投稿とカバーを案内。画像、楽曲、映像は各権利者の条件に従います。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "白龙娘的像素工作室",
+          "url": "https://space.bilibili.com/313777451"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-10-30",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-10-30T02:00:00.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv1tgxc61ewr.json",
+        "sha256": "bb96587479b31269617e0928c6ed6f3f93cfaf512f1f32857071cb34114322ed",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T11:00:01.257Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata confirms the uploader, video identifier, publication time, length, cover and cumulative likes. Story and credits follow the upload description."
+      },
+      "likes": {
+        "count": 41,
+        "observedAt": "2026-12-01T11:00:01.257Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Tgxc61Ewr",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-gemini-dragons-and-stories.json",
+          "sha256": "ad045e7b6a4d17d91cce6e27c5fdf6aadbc83b602d0c1453b054a7b765fa6e43",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1ey1hzkenv",
+      "bvid": "BV1ey1hzkEnV",
+      "category": "animation",
+      "subtype": "game",
+      "title": {
+        "zh": "算力深渊 · Gemini 猫娘解说爬塔",
+        "en": "Compute Abyss · Gemini Cat Girl Narrates the Tower Run",
+        "ja": "算力深淵 · Gemini 猫娘が塔攻略を実況"
+      },
+      "url": "https://www.bilibili.com/video/BV1ey1hzkEnV/",
+      "publisher": "子书景明丶",
+      "sourceTitle": "【游点灵】Gemini猫娘亲自解说！我把AI大模型做成肉鸽，组队大战拔网线之神！",
+      "summary": {
+        "zh": "子书景明丶展示《算力深渊》v2.5 的爬塔玩法，由 Gemini 猫娘解说，角色包括 ChatGPT、Claude 与 DeepSeek。",
+        "en": "子书景明丶 demonstrates the tower mode of Compute Abyss v2.5, with Gemini Cat Girl narrating and ChatGPT, Claude and DeepSeek as playable characters.",
+        "ja": "子书景明丶 が『算力深淵』v2.5 の塔攻略を紹介。Gemini 猫娘が実況し、ChatGPT、Claude、DeepSeek が登場します。"
+      },
+      "rights": {
+        "zh": "链接至 B 站投稿与封面，各作品角色图件、配乐及片段按对应权利方声明核对。",
+        "en": "Links to the Bilibili upload and cover. Artwork, music and clips follow the respective rights holders’ terms.",
+        "ja": "Bilibili の元投稿とカバーを案内。画像、楽曲、映像は各権利者の条件に従います。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "子书景明丶",
+          "url": "https://space.bilibili.com/305087550"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-12-01",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-01T00:20:36.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv1ey1hzkenv.json",
+        "sha256": "7f245b4ca14a9ddb6248fff26bb906bc5e346fc8a4bde98bbbb2aca1d4a259ac",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T11:00:02.378Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata confirms the uploader, video identifier, publication time, length, cover and cumulative likes. Story and credits follow the upload description."
+      },
+      "likes": {
+        "count": 4,
+        "observedAt": "2026-12-01T11:00:02.378Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ey1hzkEnV",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-gemini-dragons-and-stories.json",
+          "sha256": "ad045e7b6a4d17d91cce6e27c5fdf6aadbc83b602d0c1453b054a7b765fa6e43",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1dw4n61eyh",
+      "bvid": "BV1Dw4n61Eyh",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "两个 Gemini 小猫娘",
+        "en": "Two Gemini Cat Girls",
+        "ja": "ふたりの Gemini 猫娘"
+      },
+      "url": "https://www.bilibili.com/video/BV1Dw4n61Eyh/",
+      "publisher": "凌晨三点hush",
+      "sourceTitle": "两个小猫娘gemini",
+      "summary": {
+        "zh": "凌晨三点hush 发布的短片，题名将两位猫娘都称为 Gemini。",
+        "en": "A short by 凌晨三点hush whose title identifies both cat-girl characters as Gemini.",
+        "ja": "凌晨三点hush が投稿した短編。題名では2人の猫娘を Gemini と呼んでいます。"
+      },
+      "rights": {
+        "zh": "链接至 B 站投稿与封面，各作品角色图件、配乐及片段按对应权利方声明核对。",
+        "en": "Links to the Bilibili upload and cover. Artwork, music and clips follow the respective rights holders’ terms.",
+        "ja": "Bilibili の元投稿とカバーを案内。画像、楽曲、映像は各権利者の条件に従います。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "凌晨三点hush",
+          "url": "https://space.bilibili.com/3494378144270602"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-11-07",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-07T14:50:18.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv1dw4n61eyh.json",
+        "sha256": "e3ebc8bbaacdec22d16510764b2c2da924ce01090a0f0e0c54c1b6dce1383c8a",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T11:00:02.463Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata confirms the uploader, video identifier, publication time, length, cover and cumulative likes. Story and credits follow the upload description."
+      },
+      "likes": {
+        "count": 337,
+        "observedAt": "2026-12-01T11:00:02.463Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Dw4n61Eyh",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-gemini-dragons-and-stories.json",
+          "sha256": "ad045e7b6a4d17d91cce6e27c5fdf6aadbc83b602d0c1453b054a7b765fa6e43",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1c2xm6qekk",
+      "bvid": "BV1c2xm6qEkk",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "Gemini 篇 · 爱能融化一个人的自卑",
+        "en": "Gemini · Love Can Melt Away Self-Doubt",
+        "ja": "Gemini 編 · 愛は劣等感を溶かす"
+      },
+      "url": "https://www.bilibili.com/video/BV1c2xm6qEkk/",
+      "publisher": "孔某人拒绝加班",
+      "sourceTitle": "Gemini篇：爱能融化一个人的自卑",
+      "summary": {
+        "zh": "孔某人拒绝加班发布的 Gemini 主题短片，以自卑与被接纳为题。",
+        "en": "A Gemini-themed short by 孔某人拒绝加班 about insecurity and acceptance.",
+        "ja": "孔某人拒绝加班 が投稿した Gemini の短編。劣等感と受け入れられることを扱います。"
+      },
+      "rights": {
+        "zh": "链接至 B 站投稿与封面，各作品角色图件、配乐及片段按对应权利方声明核对。",
+        "en": "Links to the Bilibili upload and cover. Artwork, music and clips follow the respective rights holders’ terms.",
+        "ja": "Bilibili の元投稿とカバーを案内。画像、楽曲、映像は各権利者の条件に従います。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "孔某人拒绝加班",
+          "url": "https://space.bilibili.com/8002550"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-11-04",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-04T02:30:00.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv1c2xm6qekk.json",
+        "sha256": "43b9b65a165185ab57dbec16e9cdc9f48451a71cb6bf731b38fb5dd4b6eaedfd",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T11:00:02.379Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata confirms the uploader, video identifier, publication time, length, cover and cumulative likes. Story and credits follow the upload description."
+      },
+      "likes": {
+        "count": 1986,
+        "observedAt": "2026-12-01T11:00:02.379Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1c2xm6qEkk",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-gemini-dragons-and-stories.json",
+          "sha256": "ad045e7b6a4d17d91cce6e27c5fdf6aadbc83b602d0c1453b054a7b765fa6e43",
           "kind": "browser-metadata-extract"
         }
       }

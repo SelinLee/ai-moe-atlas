@@ -3,15 +3,18 @@ import type { Locale } from './i18n';
 import { navigation } from './navigation';
 
 export const uploadCoverByPublication = new Map(
-  [...evidence.covers, ...evidence.bilibiliPostImages, ...evidence.noteCovers, ...evidence.githubCovers, ...evidence.steamCovers, ...evidence.youtubeCovers, ...evidence.appleMusicCovers, ...evidence.niconicoCovers, ...evidence.musicPageCovers].map(cover => [cover.publication, cover.imageUrl] as const),
+  [...evidence.covers, ...evidence.bilibiliPostImages, ...evidence.noteCovers, ...evidence.githubCovers, ...evidence.projectExternalPreviews, ...evidence.steamCovers, ...evidence.youtubeCovers, ...evidence.appleMusicCovers, ...evidence.niconicoCovers, ...evidence.musicPageCovers].map(cover => [cover.publication, cover.imageUrl] as const),
 );
 
-const coverLabels = new Map<string, 'postAttachment' | 'projectPreview' | 'releaseCover'>([
+export const projectCoverSources = new Map(evidence.projectExternalPreviews.map(cover => [cover.publication, cover.sourceUrl] as const));
+
+const coverLabels = new Map<string, 'postAttachment' | 'projectPreview' | 'demoCover' | 'releaseCover'>([
   ...evidence.bilibiliPostImages.map(cover => [cover.publication, 'postAttachment'] as const),
   ...evidence.noteCovers.filter(cover => 'kind' in cover && cover.kind === 'article-figure')
     .map(cover => [cover.publication, 'postAttachment'] as const),
   ...evidence.githubCovers.filter(cover => 'kind' in cover && cover.kind === 'project-preview')
     .map(cover => [cover.publication, 'projectPreview'] as const),
+  ...evidence.projectExternalPreviews.map(cover => [cover.publication, cover.sourceKind === 'bilibili-demo' ? 'demoCover' : 'projectPreview'] as const),
   ...[...evidence.appleMusicCovers, ...evidence.musicPageCovers.filter(cover => cover.coverKind === 'release')]
     .map(cover => [cover.publication, 'releaseCover'] as const),
 ]);

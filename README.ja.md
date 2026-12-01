@@ -50,7 +50,7 @@
 [AI GIRLS · 初対面 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ · 吉田のハロウィン漫画](https://note.com/chatgpt_ysd/n/n43469edeace1) · [カワムラ · Gemini の自己決定権](https://note.com/chatgpt_ysd/n/na1af2456310d)
 
 <!-- category-picks:animations -->
-**[🎬 アニメ・動画二次創作](#animations)** · 2309 件\
+**[🎬 アニメ・動画二次創作](#animations)** · 2318 件\
 [チャット画面が彼女の世界のすべてだったら](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大きな魚のシェア生活 · 第2期1〜6話まとめ](https://www.bilibili.com/video/BV14F1uzPEPH/) · [第11夜 · 嫌々ながらの竜](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
@@ -577,6 +577,8 @@ dsh-TUI、Table Fridge、BigFatFish など5件を追加。dsh-TUI は Star 8,353
 登録済みのペット15件にプロジェクトのプレビューを、note.com の作者記事44件に元のカバーを追加。 [Deepy · ターミナルのデモ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#dsh-tui-deepy-pixel-whale) · [ダーフェイユー · Android オーバーレイ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#merzlin-dsh-pet-indesktop) · [Green_Thursday · Claude キャラ比較](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#green-thursday-claude-character-comparison) · [カバー確認記録](content/research/2026-12-01/project-previews-and-note-cover-review.json)
 
 登録済みのペット26件にプレビューを追加。固定版の画像と出典表示を確認した新規プロジェクト2件も収録しました。 [Andersen · クジラ娘の待機画像](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#andersen-whale-live2d) · [Agent Pets · 鯨歌のドット絵アニメ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#easton-mei-agent-pets) · [小白龍 · Live2D ペット](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#jyfjyta-bailong-live2d-desktop-pet) · [プレビューと記事画像の確認記録](content/research/2026-12-01/desktop-previews-and-note-illustrations-review.json)
+
+10件のプロジェクトに公開デモのカバーを追加。Petdex は公式サイトのカバーを案内します。各項目に出典リンクも付けました。 [Miss Whale · 育成デモ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#thviva-miss-whale) · [LingChat · インタラクティブストーリーのデモ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#lingchat-interactive-story-companion) · [Petdex · 公式サイトのカバー](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#petdex-animated-pet-gallery) · [カバー出典の確認記録](content/research/2026-12-01/desktop-external-preview-review.json)
 
 LingChat など3件を追加。棉花糖の項目を独自描画ステージの v1.0.0 へ更新。 [LingChat](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#lingchat-interactive-story-companion) · [棉花糖 v1.0.0](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#dsh-desktop-petbox)
 

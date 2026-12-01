@@ -206,6 +206,39 @@ for (const cover of uploadCovers.githubCovers) {
   }
   coverPublications.add(cover.publication);
 }
+for (const cover of uploadCovers.projectExternalPreviews) {
+  const record=recordsByUrl.get(cover.publication);
+  if (record?.category!=='interactive' || coverPublications.has(cover.publication) ||
+      !record.relations.some(link=>link.url===cover.sourceUrl && link.role===cover.sourceRole) ||
+      cover.httpStatus!==200 || cover.imageHttpStatus!==200 || !cover.title?.trim() ||
+      !digestPattern.test(cover.sourceSha256) || !digestPattern.test(cover.sha256) ||
+      ![cover.width,cover.height,cover.bytes].every(value=>Number.isSafeInteger(value)&&value>0) ||
+      !(Date.parse(cover.imageObservedAt)>=Date.parse(cover.observedAt))) {
+    throw new Error('Invalid external project preview: '+cover.publication);
+  }
+  if (cover.sourceKind==='bilibili-demo') {
+    const demoRoles=['creator-demo','uploader-demo','uploader-demonstration','project-announcement','linked-public-demo','related-video-demonstration','creator-video'];
+    if (!demoRoles.includes(cover.sourceRole) || !/^BV[0-9A-Za-z]{10}$/.test(cover.bvid) ||
+        cover.sourceUrl!==`https://www.bilibili.com/video/${cover.bvid}/` ||
+        cover.metadataUrl!==`https://api.bilibili.com/x/web-interface/view?bvid=${cover.bvid}` ||
+        cover.code!==0 || !cover.publisher?.trim() || !Number.isSafeInteger(cover.publisherId) || cover.publisherId<=0 ||
+        !/^https:\/\/i\d+\.hdslb\.com\/bfs\/archive\/[a-f0-9]{40}\.(png|jpe?g|webp)$/.test(cover.imageUrl) ||
+        !(Date.parse(cover.observedAt)>=Date.parse(cover.publishedAt))) {
+      throw new Error('Invalid Bilibili demonstration cover: '+cover.publication);
+    }
+  } else {
+    const site=URL.parse(cover.sourceUrl);
+    const image=URL.parse(cover.imageUrl);
+    if (cover.sourceKind!=='official-website' || cover.sourceRole!=='project-website' ||
+        site?.protocol!=='https:' || image?.origin!==site.origin || image.username || image.password ||
+        cover.canonical!==cover.sourceUrl || cover.declaredImage!==cover.imageUrl ||
+        cover.declaredRepository!==record.url.split('/blob/')[0]) {
+      throw new Error('Invalid official project website cover: '+cover.publication);
+    }
+  }
+  coverPublications.add(cover.publication);
+}
+
 for (const cover of uploadCovers.steamCovers) {
   const record=recordsByUrl.get(cover.publication);
   const image=cover.imageUrl.match(/^https:\/\/images\.steamusercontent\.com\/ugc\/\d+\/([A-F0-9]{40})\/$/);
