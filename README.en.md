@@ -298,6 +298,8 @@ Find chat stickers, paired reactions and expression variants by character or moo
 
 ### 🧩 Rigged models
 
+These three rig entries link to the preview images published in the pinned project versions. [GPT Dragon Girl · Live2D work companion](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#gpt-dragon-live2d-companion) · [DSH Live2D Pet · Whale Maid](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#brony-whale-maid-live2d) · [Claude Girl · 2.5D Rigged Desktop Pet](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#deanzhang-claude-2-5d-desktop-pet)
+
 Added the Oujingjing Live2D release. The creator credits the original and adapted designs and the rigger, and prohibits resale and separate redistribution. [Original release and terms](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#zhenyan-oujingjing-live2d-release)
 
 Verified two Live2D releases. Cubefox’s Workshop listing specifies personal use and recommends credit. [Cubefox · Workshop and terms](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#cubefox-chibi-fatfish-live2d-release) · [这李果子 · release and demo](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#li-guozi-fatfish-model-distribution)

@@ -91,6 +91,28 @@ for (const row of uploadCovers.notePending) {
   }
   pendingNotePublications.add(row.publication);
 }
+for (const cover of uploadCovers.githubCovers) {
+  const record=recordsByUrl.get(cover.publication);
+  const match=cover.publication.match(/^https:\/\/github\.com\/([a-zA-Z0-9_.-]+\/[a-zA-Z0-9_.-]+)\/blob\/([0-9a-f]{40})\/README\.md$/);
+  const [repository,commit]=match?.slice(1) ?? [];
+  if (!record || !commit || coverPublications.has(cover.publication) || cover.commit!==commit ||
+      cover.publisher!==record.publisher || cover.imageHttpStatus!==200 ||
+      !/^(?:[a-zA-Z0-9_-]+\/)*[a-zA-Z0-9_-]+\.(png|jpe?g|webp)$/.test(cover.assetPath) ||
+      cover.imageUrl!==`https://raw.githubusercontent.com/${repository}/${commit}/${cover.assetPath}` ||
+      !(cover.imageDeclaration?.includes(`<img src="${cover.assetPath}"`) || cover.imageDeclaration==='- `'+cover.assetPath+'`：封面') ||
+      ![cover.readmeGitBlob,cover.imageGitBlob].every(value=>/^[0-9a-f]{40}$/.test(value)) ||
+      !digestPattern.test(cover.sha256) || !digestPattern.test(cover.readmeSha256) ||
+      ![cover.width,cover.height,cover.bytes].every(value=>Number.isSafeInteger(value)&&value>0) ||
+      !Number.isFinite(Date.parse(cover.imageObservedAt))) {
+    throw new Error('Invalid GitHub upload cover evidence: '+cover.publication);
+  }
+  const observation=JSON.parse(await readFile(record.evidence.path,'utf8'));
+  if (observation.pinnedDocument?.url!==record.url || observation.pinnedDocument?.commit!==commit ||
+      observation.pinnedDocument?.sourceSha256!==cover.readmeSha256) {
+    throw new Error('GitHub cover differs from the retained project README: '+cover.publication);
+  }
+  coverPublications.add(cover.publication);
+}
 console.log(`Validated ${coverPublications.size} external links to original upload covers.`);
 
 const categoryArtworkLicenses=new Set([

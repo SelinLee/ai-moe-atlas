@@ -298,6 +298,8 @@ GPT 白竜娘と Claude のチャットスタンプを追加。 [GPT 白竜娘](
 
 ### 🧩 可動モデルとリギング
 
+以下の3件から、各プロジェクトの固定バージョンで公開されたプレビュー画像を開けます。 [GPT ドラゴン娘 · Live2D 作業コンパニオン](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#gpt-dragon-live2d-companion) · [DSH Live2D Pet · メイドクジラ娘](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#brony-whale-maid-live2d) · [Claude 娘 · 2.5D 自動リグのデスクトップペット](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#deanzhang-claude-2-5d-desktop-pet)
+
 欧鲸鲸 Live2D の配布を追加しました。原文はキャラ原案・二次デザイン・モデラーを明記し、転売と別途再配布を禁じています。 [作者配布と利用条件](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#zhenyan-oujingjing-live2d-release)
 
 Live2D の配布を2件確認。Cubefox の工房では個人使用に限り、クレジットを推奨しています。 [Cubefox · 工房と利用条件](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#cubefox-chibi-fatfish-live2d-release) · [这李果子 · 配布と実演](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#li-guozi-fatfish-model-distribution)

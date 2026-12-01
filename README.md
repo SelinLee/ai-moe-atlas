@@ -298,6 +298,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 
 ### 🧩 可动模型与绑定
 
+这三个可动模型条目可打开项目固定版本中的原预览图。 [GPT 龙娘 · Live2D 工作伴侣](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#gpt-dragon-live2d-companion) · [DSH Live2D Pet · 女仆鲸鱼娘](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#brony-whale-maid-live2d) · [Claude 娘 · 2.5D 自动绑定桌宠](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#deanzhang-claude-2-5d-desktop-pet)
+
 新增欧鲸鲸 Live2D 配布，原帖分别标注角色原案、二次设计与模型作者，也列出禁止转售和另行分发的条件。 [原发布与使用条件](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#zhenyan-oujingjing-live2d-release)
 
 核到两条 Live2D 模型配布。Cubefox 的工房注明仅供个人使用，建议署名。 [Cubefox · 工房与使用条件](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#cubefox-chibi-fatfish-live2d-release) · [这李果子 · 配布与演示](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#li-guozi-fatfish-model-distribution)

@@ -1,0 +1,30 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "scope": "Platform model pages and specified cover URLs; direct navigation returned HTTP 403 for both image resources.",
+  "checks": [
+    {
+      "publication": "https://www.aplaybox.com/details/model/j9z4quaACJV1",
+      "modelId": "j9z4quaACJV1",
+      "publisher": "水原镜",
+      "title": "蓝色大肥鱼MMD模型",
+      "imageUrl": "https://oss.aplaybox.com/uploads/works/covers/20260830/83971fc20ad0eae8404b76b334654a1d.jpg",
+      "observedAt": "2026-12-01T07:24:19.870Z",
+      "snapshotUrl": "https://api.aplaybox.com/api/web/v1/work/getWorkDetails",
+      "snapshotSha256": "a4bd1cd9e892963c96af640a28dece3ab2033df281f0372d57913900f45e2d28",
+      "imageHttpStatus": 403,
+      "imageObservedAt": "2026-12-01T07:25:22.491Z"
+    },
+    {
+      "publication": "https://www.aplaybox.com/details/model/ayXkRzVflmnd",
+      "modelId": "ayXkRzVflmnd",
+      "publisher": "木子恶魔",
+      "title": "【MZEM】蓝色小肥鱼 Deepseek 鲸鱼娘",
+      "imageUrl": "https://oss.aplaybox.com/uploads/works/covers/20261006/3352f388e911c7b2d1eb2fd82990b670.jpg",
+      "observedAt": "2026-12-01T07:24:19.871Z",
+      "snapshotUrl": "https://api.aplaybox.com/api/web/v1/work/getWorkDetails",
+      "snapshotSha256": "bf8f9a6160e00211000b3c208838db84ba7d4e8781495a5cebf1c1cd3b64bb86",
+      "imageHttpStatus": 403,
+      "imageObservedAt": "2026-12-01T07:25:21.055Z"
+    }
+  ]
+}
