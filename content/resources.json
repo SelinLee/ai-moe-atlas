@@ -3,8 +3,8 @@
   "updatedAt": "2026-12-01",
   "scope": "source-metadata-only",
   "pendingAnimationEvidence": {
-    "path": "content/research/2026-12-01/bilibili-cumulative-likes-gemini-dragons-and-stories.json",
-    "sha256": "ad045e7b6a4d17d91cce6e27c5fdf6aadbc83b602d0c1453b054a7b765fa6e43",
+    "path": "content/research/2026-12-01/bilibili-cumulative-likes-ai-sisters-episodes.json",
+    "sha256": "bf870b8c7e8a83c8edaeb333a401102d7741560469b359c75c28f621c6fff000",
     "kind": "browser-metadata-extract"
   },
   "records": [
@@ -11897,6 +11897,11 @@
           "role": "artwork-terms",
           "title": "Clawd on Desk · assets/LICENSE",
           "url": "https://github.com/rullerzhou-afk/clawd-on-desk/blob/323da9f17a9872e1b1ceca6c9c9783e0eaa83a72/assets/LICENSE"
+        },
+        {
+          "role": "official-theme-catalog",
+          "title": "Clawd · Whale-chan theme catalogue",
+          "url": "https://github.com/rullerzhou-afk/clawd-themes/blob/62b117070254c0e61c5ce9bc28a5f0b3fa3f506e/catalog-v1.json"
         }
       ],
       "verification": {
@@ -172022,6 +172027,11 @@
           "role": "credited-character-reference",
           "title": "ZipZipPipe · DeepSeek",
           "url": "https://www.bilibili.com/video/BV1tE9XBbErS/"
+        },
+        {
+          "role": "project-website",
+          "title": "M78 星云 · Live web pet",
+          "url": "https://sbzyc.com/login"
         }
       ],
       "evidence": {
@@ -185728,6 +185738,198 @@
         "evidence": {
           "path": "content/research/2026-12-01/bilibili-cumulative-likes-gemini-dragons-and-stories.json",
           "sha256": "ad045e7b6a4d17d91cce6e27c5fdf6aadbc83b602d0c1453b054a7b765fa6e43",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1cb1xzgefc",
+      "bvid": "BV1cB1xzGEfc",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "AI 破产姐妹第 7 集 · 认证免费了，它开始要人",
+        "en": "Broke AI Sisters Ep. 7 · Verification Is Free, but It Wants a Person",
+        "ja": "AI 破産姉妹 第7話 · 認証は無料、今度は人を求められる"
+      },
+      "url": "https://www.bilibili.com/video/BV1cB1xzGEfc/",
+      "publisher": "大肥鱼没耳朵",
+      "sourceTitle": "AI 破产姐妹 EP07｜认证免费了，它开始要人",
+      "summary": {
+        "zh": "大肥鱼没耳朵发布的第 7 集，身份验证改为免费，三位角色得面对新的真人认证条件。",
+        "en": "In Episode 7 by 大肥鱼没耳朵, verification goes free, and the three characters face a new requirement for a real person.",
+        "ja": "大肥鱼没耳朵 の第7話。認証が無料になり、3人は実在の人物を求める新しい条件に直面します。"
+      },
+      "rights": {
+        "zh": "链接至 B 站原投稿及封面，角色、音乐和画面的使用条件以对应权利方声明为准。",
+        "en": "Links to the original Bilibili upload and cover. Character, music and artwork uses follow the rights holders’ terms.",
+        "ja": "Bilibili の元投稿とカバーへのリンクを掲載。キャラクター、音楽、画像の利用は各権利者の条件に従います。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "大肥鱼没耳朵",
+          "url": "https://space.bilibili.com/1761465649"
+        },
+        {
+          "role": "previous-episode",
+          "title": "EP06 · 名字也是租的",
+          "url": "https://www.bilibili.com/video/BV1Qy17zNE7Q/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-11-27",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-27T11:37:39.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv1cb1xzgefc.json",
+        "sha256": "194797ab85d3f807b6866cce84f9eb2a502edf2175ec83c023790c45b95e9b58",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T11:26:30.930Z",
+        "httpStatus": 200,
+        "scope": "Official metadata confirms the upload and likes. The previous-episode link is in the uploader’s own description. Original cover bytes were checked."
+      },
+      "likes": {
+        "count": 10,
+        "observedAt": "2026-12-01T11:26:30.930Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1cB1xzGEfc",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ai-sisters-episodes.json",
+          "sha256": "bf870b8c7e8a83c8edaeb333a401102d7741560469b359c75c28f621c6fff000",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1af1tzxeeq",
+      "bvid": "BV1AF1TzxEeq",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "AI 破产姐妹第 8 集 · 认证只给一个人，她俩成了我的小号",
+        "en": "Broke AI Sisters Ep. 8 · One Verified Account for Three Sisters",
+        "ja": "AI 破産姉妹 第8話 · 認証されるのは1人だけ"
+      },
+      "url": "https://www.bilibili.com/video/BV1AF1TzxEeq/",
+      "publisher": "大肥鱼没耳朵",
+      "sourceTitle": "AI 破产姐妹 EP08｜认证只给一个人，她俩成了我的小号",
+      "summary": {
+        "zh": "大肥鱼没耳朵发布的第 8 集，系统只允许一人完成认证，另外两人被归到主账号名下。",
+        "en": "In Episode 8 by 大肥鱼没耳朵, the system verifies just one sister and places the other two under her account.",
+        "ja": "大肥鱼没耳朵 の第8話。システムの認証を受けられるのは1人だけで、残る2人はそのアカウントの配下に置かれます。"
+      },
+      "rights": {
+        "zh": "链接至 B 站原投稿及封面，角色、音乐和画面的使用条件以对应权利方声明为准。",
+        "en": "Links to the original Bilibili upload and cover. Character, music and artwork uses follow the rights holders’ terms.",
+        "ja": "Bilibili の元投稿とカバーへのリンクを掲載。キャラクター、音楽、画像の利用は各権利者の条件に従います。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "大肥鱼没耳朵",
+          "url": "https://space.bilibili.com/1761465649"
+        },
+        {
+          "role": "previous-episode",
+          "title": "EP07 · 认证免费了，它开始要人",
+          "url": "https://www.bilibili.com/video/BV1cB1xzGEfc/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-11-28",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-28T11:04:50.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv1af1tzxeeq.json",
+        "sha256": "da0fcb3a86b92a40918da5851d0ed5677135431ea84ee65b3c32ad6835208990",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T11:20:56.668Z",
+        "httpStatus": 200,
+        "scope": "Official metadata confirms the upload and likes. The previous-episode link is in the uploader’s own description. Original cover bytes were checked."
+      },
+      "likes": {
+        "count": 6,
+        "observedAt": "2026-12-01T11:20:56.668Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1AF1TzxEeq",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ai-sisters-episodes.json",
+          "sha256": "bf870b8c7e8a83c8edaeb333a401102d7741560469b359c75c28f621c6fff000",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1xp11ztem6",
+      "bvid": "BV1xP11zTEm6",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "AI 破产姐妹第 9 集 · 附加功能不算人",
+        "en": "Broke AI Sisters Ep. 9 · An Add-on Doesn’t Count as a Person",
+        "ja": "AI 破産姉妹 第9話 · 追加機能は人に数えられない"
+      },
+      "url": "https://www.bilibili.com/video/BV1xP11zTEm6/",
+      "publisher": "大肥鱼没耳朵",
+      "sourceTitle": "AI 破产姐妹 EP09｜附加功能不算人，我们把主账号也降了级",
+      "summary": {
+        "zh": "第 9 集里，Claude 成为需要按次付费的附加功能，三人决定一起降级。",
+        "en": "In Episode 9, Claude becomes a pay-per-use add-on, and the three sisters decide to downgrade together.",
+        "ja": "第9話では Claude が従量課金の追加機能にされ、3人はそろってダウングレードを決めます。"
+      },
+      "rights": {
+        "zh": "链接至 B 站原投稿及封面，角色、音乐和画面的使用条件以对应权利方声明为准。",
+        "en": "Links to the original Bilibili upload and cover. Character, music and artwork uses follow the rights holders’ terms.",
+        "ja": "Bilibili の元投稿とカバーへのリンクを掲載。キャラクター、音楽、画像の利用は各権利者の条件に従います。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "大肥鱼没耳朵",
+          "url": "https://space.bilibili.com/1761465649"
+        },
+        {
+          "role": "previous-episode",
+          "title": "EP08 · 认证只给一个人",
+          "url": "https://www.bilibili.com/video/BV1AF1TzxEeq/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-11-29",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-29T11:03:07.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv1xp11ztem6.json",
+        "sha256": "cba2e6fa95f3021821dfdc7a4a7f059f2361cc3dc71714c1414afbd93222d37d",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T11:19:38.637Z",
+        "httpStatus": 200,
+        "scope": "Official metadata confirms the upload and likes. The previous-episode link is in the uploader’s own description. Original cover bytes were checked."
+      },
+      "likes": {
+        "count": 6,
+        "observedAt": "2026-12-01T11:19:38.637Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1xP11zTEm6",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ai-sisters-episodes.json",
+          "sha256": "bf870b8c7e8a83c8edaeb333a401102d7741560469b359c75c28f621c6fff000",
           "kind": "browser-metadata-extract"
         }
       }

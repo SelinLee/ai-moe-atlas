@@ -221,6 +221,45 @@ async function matchesProjectPublication(cover, record) {
       source.document.url===cover.sourceUrl && source.declaration===cover.imageUrl;
   }
 
+  if (cover.sourceKind==='creator-published-demo') {
+    return cover.sourceRole==='creator-development-notes' && notePublication.test(cover.sourceUrl) &&
+      source.document.url===cover.sourceUrl && source.document.link===record.url &&
+      source.declaration?.split('?')[0]===cover.imageUrl && Boolean(source.caption?.trim()) &&
+      /^https:\/\/assets\.st-note\.com\/production\/uploads\/images\/\d+\/picture_pc_[a-f0-9]+\.gif$/.test(cover.imageUrl);
+  }
+
+  if (cover.sourceKind==='github-linked-theme-preview') {
+    const catalog=cover.sourceUrl.match(/^https:\/\/github\.com\/([\w.-]+\/[\w.-]+)\/blob\/([a-f0-9]{40})\/catalog-v1\.json$/);
+    const slug=source.theme?.id;
+    return cover.sourceRole==='official-theme-catalog' && catalog?.[1].split('/')[0]===record.publisher &&
+      source.document.url===cover.sourceUrl && source.document.commit===catalog[2] &&
+      /^[a-f0-9]{40}$/.test(source.document.gitBlob) && /^[a-z0-9-]+$/.test(slug) &&
+      source.theme.preview.sha256===cover.sha256 && source.theme.preview.bytes===cover.bytes &&
+      source.image.assetPath===`themes/${slug}/preview.webp` && /^[a-f0-9]{40}$/.test(source.image.gitBlob) &&
+      cover.imageUrl===`https://raw.githubusercontent.com/${catalog[1]}/${catalog[2]}/${source.image.assetPath}`;
+  }
+
+  if (cover.sourceKind==='creator-published-opening-artwork' || cover.sourceKind==='host-published-idle-animation') {
+    const site=URL.parse(cover.sourceUrl);
+    const media=URL.parse(cover.imageUrl);
+    if (site?.protocol!=='https:' || media?.origin!==site.origin || media.username || media.password || media.hash ||
+        site.origin!==new URL(record.url).origin || source.document.url!==cover.sourceUrl) return false;
+    if (cover.sourceKind==='creator-published-opening-artwork') {
+      const script=URL.parse(source.bundle?.url);
+      return cover.sourceRole==='project-publication' && cover.sourceUrl===record.url && !media.search &&
+        /^\/art\/[\w.-]+\.(png|jpe?g|webp)$/.test(media.pathname) &&
+        source.declaration===media.pathname && script?.origin===site.origin &&
+        !script.username && !script.password && digestPattern.test(source.bundle.sha256) &&
+        record.relations.some(link=>link.role==='creator-publication' && link.url===source.creatorNote?.url) &&
+        digestPattern.test(source.creatorNote?.sha256);
+    }
+    const manifest=source.manifest;
+    return cover.sourceRole==='project-website' && /^\/static\/fish-pet\/idle\.webp$/.test(media.pathname) &&
+      /^\?v=\d+$/.test(media.search) && record.relations.some(link=>link.role==='downstream-conversion-manifest' && link.url===manifest?.url) &&
+      digestPattern.test(manifest.sha256) && manifest.entry.sha256===cover.sha256 && manifest.entry.bytes===cover.bytes &&
+      source.scripts.some(script=>URL.parse(script.url)?.origin===site.origin && digestPattern.test(script.sha256));
+  }
+
   const pinned=record.url.match(/^(https:\/\/github\.com\/[\w.-]+\/[\w.-]+)\/blob\/([0-9a-f]{40})\/(?:[\w.-]+\/)*README(?:[._-][\w-]+)?\.md$/);
   if (!pinned || source.document.url!==record.url || source.document.commit!==pinned[2] ||
       !/^[0-9a-f]{40}$/.test(source.document.gitBlob) || !source.declaration.includes(cover.imageUrl)) return false;
@@ -263,7 +302,8 @@ for (const cover of uploadCovers.projectExternalPreviews) {
         !(Date.parse(cover.observedAt)>=Date.parse(cover.publishedAt))) {
       throw new Error('Invalid Bilibili demonstration cover: '+cover.publication);
     }
-  } else if (['itch-page','github-readme-image','github-release-image'].includes(cover.sourceKind)) {
+  } else if (['itch-page','github-readme-image','github-release-image','creator-published-demo',
+      'creator-published-opening-artwork','host-published-idle-animation','github-linked-theme-preview'].includes(cover.sourceKind)) {
     if (!await matchesProjectPublication(cover,record)) {
       throw new Error('Project preview differs from its retained publication: '+cover.publication);
     }

@@ -16,6 +16,10 @@ const projectPreviewLabels = {
   'itch-page': 'projectCover',
   'github-readme-image': 'projectPreview',
   'github-release-image': 'coverFile',
+  'creator-published-demo': 'projectPreview',
+  'creator-published-opening-artwork': 'projectPreview',
+  'host-published-idle-animation': 'projectPreview',
+  'github-linked-theme-preview': 'projectPreview',
 } as const;
 
 type CoverLabel = (typeof projectPreviewLabels)[keyof typeof projectPreviewLabels] | 'postAttachment' | 'releaseCover';

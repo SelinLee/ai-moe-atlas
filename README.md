@@ -50,7 +50,7 @@
 [AI GIRLS · 初见 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ ·《吉田的万圣节》](https://note.com/chatgpt_ysd/n/n43469edeace1) · [カワムラ · Gemini 的自主决定权](https://note.com/chatgpt_ysd/n/na1af2456310d)
 
 <!-- category-picks:animations -->
-**[🎬 动画与视频二创](#animations)** · 2318 条记录\
+**[🎬 动画与视频二创](#animations)** · 2321 条记录\
 [如果聊天窗口就是她的整个世界](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大肥鱼的合租日常 · 第二季 1–6 集合集](https://www.bilibili.com/video/BV14F1uzPEPH/) · [第十一夜 · 不情愿的龙](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
@@ -581,6 +581,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 为 10 个项目补上公开演示封面，另补 Petdex 官网封面。条目同时列出封面出处。 [Miss Whale · 养成演示](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#thviva-miss-whale) · [凌语 · 互动剧情演示](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#lingchat-interactive-story-companion) · [Petdex · 官网封面](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#petdex-animated-pet-gallery) · [封面出处核对记录](content/research/2026-12-01/desktop-external-preview-review.json)
 
 为 6 个已收录项目补上封面和预览图，包括腾讯 QQ 的原视频、开发者发布的游戏封面及 GitHub 项目图件。 [QQ · 大肥鱼](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#tencent-qq-whale-pet) · [绳跃有个肥鱼 · 游戏封面](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#gelass-whale-rope-game) · [白龙桌宠 · 发布封面](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#silvzhou-white-dragon-desktop-pet) · [核对记录](content/research/2026-12-01/desktop-original-cover-review.json)
+
+为 6 个已收录项目补上作者演示、游戏开场画或正式发布的项目预览。 [AI 学园 · 作者演示](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#tanu-ai-academy-browser-novel) · [Clawd · 鲸鱼娘主题预览](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#clawd-on-desk-whale-theme) · [M78 · 大肥鱼待机动画](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#m78-whale-girl-web-pet) · [核对记录](content/research/2026-12-01/desktop-in-game-cover-review.json)
 
 新增 LingChat 等 3 个项目，并将棉花糖词条更新到 v1.0.0 的独立渲染舞台。 [LingChat](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#lingchat-interactive-story-companion) · [棉花糖 v1.0.0](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#dsh-desktop-petbox)
 

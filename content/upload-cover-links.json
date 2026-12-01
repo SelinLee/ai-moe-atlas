@@ -43215,6 +43215,60 @@
       "bytes": 59762,
       "width": 1080,
       "height": 607
+    },
+    {
+      "publication": "https://www.bilibili.com/video/BV1cB1xzGEfc/",
+      "bvid": "BV1cB1xzGEfc",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1cB1xzGEfc",
+      "httpStatus": 200,
+      "code": 0,
+      "observedAt": "2026-12-01T11:26:30.930Z",
+      "publisherId": 1761465649,
+      "publisher": "大肥鱼没耳朵",
+      "title": "AI 破产姐妹 EP07｜认证免费了，它开始要人",
+      "pubdate": 1795779459,
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/fb81deb233ce4cffc7d207cbc2b47e6b2d4d3953.png",
+      "imageObservedAt": "2026-12-01T11:26:51.542Z",
+      "sha256": "4cdb0005281ba44613c3227424367e5e1add0e5474ab1e2ca0a369b18e72bcf8",
+      "bytes": 1110430,
+      "width": 1146,
+      "height": 717
+    },
+    {
+      "publication": "https://www.bilibili.com/video/BV1AF1TzxEeq/",
+      "bvid": "BV1AF1TzxEeq",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1AF1TzxEeq",
+      "httpStatus": 200,
+      "code": 0,
+      "observedAt": "2026-12-01T11:20:56.668Z",
+      "publisherId": 1761465649,
+      "publisher": "大肥鱼没耳朵",
+      "title": "AI 破产姐妹 EP08｜认证只给一个人，她俩成了我的小号",
+      "pubdate": 1795863890,
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/ea28731f07f296a5e9407f6d5865936d122d59cd.png",
+      "imageObservedAt": "2026-12-01T11:23:05.628Z",
+      "sha256": "23c876f163f5c93bc09c3b3f3bd141fd3e4ceb4383c2116b63414d164dbe9941",
+      "bytes": 1107842,
+      "width": 1146,
+      "height": 717
+    },
+    {
+      "publication": "https://www.bilibili.com/video/BV1xP11zTEm6/",
+      "bvid": "BV1xP11zTEm6",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1xP11zTEm6",
+      "httpStatus": 200,
+      "code": 0,
+      "observedAt": "2026-12-01T11:19:38.637Z",
+      "publisherId": 1761465649,
+      "publisher": "大肥鱼没耳朵",
+      "title": "AI 破产姐妹 EP09｜附加功能不算人，我们把主账号也降了级",
+      "pubdate": 1795950187,
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/973ad9ec8c6ca8395eb747100580aa2aeca025c4.png",
+      "imageObservedAt": "2026-12-01T11:32:58.794Z",
+      "sha256": "f1d756456bf46904beff3496bcde00058cffd2fdb59c5e07edee0dc7d89ef608",
+      "bytes": 1068008,
+      "width": 1146,
+      "height": 717
     }
   ],
   "pending": [
@@ -48457,6 +48511,46 @@
       "readmeSha256": "3dfeed1028f385bc5e4e97e00ca49a5f88a2486ecf05967f798404cc130d3079",
       "readmeGitBlob": "fd088449b228b5ea648c92443304b83d9a6be1fc",
       "imageDeclaration": "![桌面预览海报](docs/media/cover.png)"
+    },
+    {
+      "publication": "https://github.com/Lothario-C/MimoPet/blob/49c9194e9b36fd149d1555760b3295fa125fa894/README.md",
+      "publisher": "Lothario-C",
+      "kind": "project-preview",
+      "imageUrl": "https://raw.githubusercontent.com/Lothario-C/MimoPet/49c9194e9b36fd149d1555760b3295fa125fa894/docs/screenshot.png",
+      "assetPath": "docs/screenshot.png",
+      "commit": "49c9194e9b36fd149d1555760b3295fa125fa894",
+      "imageGitBlob": "8730114845a2379a7eadecbdcb4f056a44766f48",
+      "sha256": "d99cb807a38f12aac789daf367a7711a902859305b81f5420f4292a3d603935a",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-01T11:24:48.807Z",
+      "bytes": 89855,
+      "width": 368,
+      "height": 478,
+      "previewEvidence": {
+        "path": "content/research/2026-12-01/desktop-in-game-cover-review.json",
+        "sha256": "322b5d3e8aab63c479a3003c3c36100d634a219b1d562cf51e9f11a42d16bcf5",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "publication": "https://github.com/Ivel10Go/claude-mascot/blob/680cd600f73a30c6ee3c126a565c13536cda5a2b/README.md",
+      "publisher": "Ivel10Go",
+      "kind": "project-preview",
+      "imageUrl": "https://raw.githubusercontent.com/Ivel10Go/claude-mascot/680cd600f73a30c6ee3c126a565c13536cda5a2b/docs/anims/hero.svg",
+      "assetPath": "docs/anims/hero.svg",
+      "commit": "680cd600f73a30c6ee3c126a565c13536cda5a2b",
+      "imageGitBlob": "d5490eb4453b62c79e0ede09b4979de24f831fec",
+      "sha256": "a5932ba71848ed2e7890aeedc70cb0b63a7979345e7b46b5af2cccb499ea80f5",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-01T11:24:48.675Z",
+      "bytes": 99547,
+      "width": 672,
+      "height": 135,
+      "previewEvidence": {
+        "path": "content/research/2026-12-01/desktop-in-game-cover-review.json",
+        "sha256": "322b5d3e8aab63c479a3003c3c36100d634a219b1d562cf51e9f11a42d16bcf5",
+        "kind": "browser-metadata-extract"
+      }
     }
   ],
   "steamCovers": [
@@ -53259,6 +53353,94 @@
       "previewEvidence": {
         "path": "content/research/2026-12-01/desktop-original-cover-review.json",
         "sha256": "2b5b4e55167d32a20f8d00975d1e2dcf6dd28367b6ab763a2f3a2c2cc324b88c",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "publication": "https://tanu-ai.blog/tool/etc/ai-gakuen.html",
+      "sourceUrl": "https://note.com/tank_ai/n/n2547f56fb04a",
+      "sourceKind": "creator-published-demo",
+      "sourceRole": "creator-development-notes",
+      "title": "バイブコーディングでビジュアルノベルを作る：AI擬人化学園ストーリー制作記｜たぬ｜生成AIを使い倒す人",
+      "sourceSha256": "ec2a2484d2d92a6ef2d5207696af2faf4ed66df48b8993a4934c3d8945b9024b",
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/253897862/picture_pc_78a3cbf40bc2ca35b5df1daaf6e2f6bd.gif",
+      "sha256": "45a39df3d60f047bfbe83fc61d28063188be502011ebdcff18efa81ccc5e10d4",
+      "bytes": 3572445,
+      "width": 427,
+      "height": 236,
+      "observedAt": "2026-12-01T11:22:11.982Z",
+      "imageObservedAt": "2026-12-01T11:23:08.318Z",
+      "httpStatus": 200,
+      "imageHttpStatus": 200,
+      "previewEvidence": {
+        "path": "content/research/2026-12-01/desktop-in-game-cover-review.json",
+        "sha256": "322b5d3e8aab63c479a3003c3c36100d634a219b1d562cf51e9f11a42d16bcf5",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "publication": "https://sora-halloween.nenkoro.chatgpt.site/",
+      "sourceUrl": "https://sora-halloween.nenkoro.chatgpt.site/",
+      "sourceKind": "creator-published-opening-artwork",
+      "sourceRole": "project-publication",
+      "title": "月夜のカボチャ庭園｜そらちゃん失業日記 ハロウィン",
+      "sourceSha256": "05b3cad9c62b348428e47c52d22d10723c7575f8caf7970597746086e0df275e",
+      "imageUrl": "https://sora-halloween.nenkoro.chatgpt.site/art/halloween-garden-ruin-v1.webp",
+      "sha256": "998f0ca08b18eec373b1fd75c2624bd0eb63a16d95b534631a7b279dcc0544df",
+      "bytes": 607046,
+      "width": 1536,
+      "height": 1024,
+      "observedAt": "2026-12-01T11:22:28.635Z",
+      "imageObservedAt": "2026-12-01T11:23:57.681Z",
+      "httpStatus": 200,
+      "imageHttpStatus": 200,
+      "previewEvidence": {
+        "path": "content/research/2026-12-01/desktop-in-game-cover-review.json",
+        "sha256": "322b5d3e8aab63c479a3003c3c36100d634a219b1d562cf51e9f11a42d16bcf5",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "publication": "https://sbzyc.com/static/fish-pet/NOTICE.html",
+      "sourceUrl": "https://sbzyc.com/login",
+      "sourceKind": "host-published-idle-animation",
+      "sourceRole": "project-website",
+      "title": "M78 星云 · 大肥鱼网页桌宠",
+      "sourceSha256": "79ba145cf31a8f8a9b0e520f24db28eb7582703eb29e559401850b4b8cd282b4",
+      "imageUrl": "https://sbzyc.com/static/fish-pet/idle.webp?v=3",
+      "sha256": "475dbef546393e712b31f114bc6437b23eedcf96d241facea08f3132e680f293",
+      "bytes": 1984164,
+      "width": 240,
+      "height": 270,
+      "observedAt": "2026-12-01T11:26:12.234Z",
+      "imageObservedAt": "2026-12-01T11:26:12.234Z",
+      "httpStatus": 200,
+      "imageHttpStatus": 200,
+      "previewEvidence": {
+        "path": "content/research/2026-12-01/desktop-in-game-cover-review.json",
+        "sha256": "322b5d3e8aab63c479a3003c3c36100d634a219b1d562cf51e9f11a42d16bcf5",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "publication": "https://github.com/rullerzhou-afk/clawd-on-desk/blob/323da9f17a9872e1b1ceca6c9c9783e0eaa83a72/README.zh-CN.md",
+      "sourceUrl": "https://github.com/rullerzhou-afk/clawd-themes/blob/62b117070254c0e61c5ce9bc28a5f0b3fa3f506e/catalog-v1.json",
+      "sourceKind": "github-linked-theme-preview",
+      "sourceRole": "official-theme-catalog",
+      "title": "Clawd on Desk · 鲸鱼娘主题",
+      "sourceSha256": "81614bd0820d51b1f4045fa0fa260fa36a5f8de512b4715788f9c8f04ba01dde",
+      "imageUrl": "https://raw.githubusercontent.com/rullerzhou-afk/clawd-themes/62b117070254c0e61c5ce9bc28a5f0b3fa3f506e/themes/whale-chan/preview.webp",
+      "sha256": "3aa15b6546c04dbc49bfa5b67548b044d0151f668928fdeb25a060f52500472e",
+      "bytes": 74002,
+      "width": 300,
+      "height": 300,
+      "observedAt": "2026-12-01T11:30:29.367Z",
+      "imageObservedAt": "2026-12-01T11:30:29.714Z",
+      "httpStatus": 200,
+      "imageHttpStatus": 200,
+      "previewEvidence": {
+        "path": "content/research/2026-12-01/desktop-in-game-cover-review.json",
+        "sha256": "322b5d3e8aab63c479a3003c3c36100d634a219b1d562cf51e9f11a42d16bcf5",
         "kind": "browser-metadata-extract"
       }
     }

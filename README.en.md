@@ -50,7 +50,7 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [AI GIRLS · First Meeting · Original Comic](https://www.bilibili.com/video/BV15Npa6zE44/) · [Kawamura · Yoshida’s Halloween](https://note.com/chatgpt_ysd/n/n43469edeace1) · [Kawamura · Gemini’s Right to Decide](https://note.com/chatgpt_ysd/n/na1af2456310d)
 
 <!-- category-picks:animations -->
-**[🎬 Animation & fan videos](#animations)** · 2318 records\
+**[🎬 Animation & fan videos](#animations)** · 2321 records\
 [What If the Chat Window Were Her Whole World?](https://www.bilibili.com/video/BV1xCai6aE9g/) · [Fat Fish’s Shared Apartment · Season 2 compilation](https://www.bilibili.com/video/BV14F1uzPEPH/) · [Night Eleven · The Reluctant Dragon](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
@@ -581,6 +581,8 @@ Added project previews for 26 existing companions and catalogued two new project
 Ten projects now link to the covers of their public demos. Petdex links to its official site cover. Each entry also links to the source. [Miss Whale · companion demo](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#thviva-miss-whale) · [LingChat · interactive story demo](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#lingchat-interactive-story-companion) · [Petdex · official site cover](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#petdex-animated-pet-gallery) · [Cover source review](content/research/2026-12-01/desktop-external-preview-review.json)
 
 Six existing projects now link to cover artwork or previews from QQ’s original video, the game developer’s page, and project maintainers on GitHub. [QQ · Whale pet](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#tencent-qq-whale-pet) · [Whale Rope Game · game cover](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#gelass-whale-rope-game) · [White Dragon Desktop Pet · release cover](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#silvzhou-white-dragon-desktop-pet) · [Cover review](content/research/2026-12-01/desktop-original-cover-review.json)
+
+Six existing projects now link to creator demos, opening artwork, or published project previews. [AI Academy · creator demo](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#tanu-ai-academy-browser-novel) · [Clawd · Whale-chan theme preview](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#clawd-on-desk-whale-theme) · [M78 · whale pet idle animation](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#m78-whale-girl-web-pet) · [Source review](content/research/2026-12-01/desktop-in-game-cover-review.json)
 
 Added LingChat and two other projects and updated Marshmallow to the standalone stage described in v1.0.0. [LingChat](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#lingchat-interactive-story-companion) · [Marshmallow v1.0.0](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#dsh-desktop-petbox)
 
