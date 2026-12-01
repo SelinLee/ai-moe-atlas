@@ -8,6 +8,8 @@ export const uploadCoverByPublication = new Map(
 
 const coverLabels = new Map<string, 'postAttachment' | 'projectPreview' | 'releaseCover'>([
   ...evidence.bilibiliPostImages.map(cover => [cover.publication, 'postAttachment'] as const),
+  ...evidence.noteCovers.filter(cover => 'kind' in cover && cover.kind === 'article-figure')
+    .map(cover => [cover.publication, 'postAttachment'] as const),
   ...evidence.githubCovers.filter(cover => 'kind' in cover && cover.kind === 'project-preview')
     .map(cover => [cover.publication, 'projectPreview'] as const),
   ...[...evidence.appleMusicCovers, ...evidence.musicPageCovers.filter(cover => cover.coverKind === 'release')]

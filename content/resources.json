@@ -3,8 +3,8 @@
   "updatedAt": "2026-12-01",
   "scope": "source-metadata-only",
   "pendingAnimationEvidence": {
-    "path": "content/research/2026-12-01/bilibili-cumulative-likes-leaders-and-theater.json",
-    "sha256": "eab459c9f3d4b82dea84b11a8ad9e96c5e21e93a8e8bcce182766bc9416eb688",
+    "path": "content/research/2026-12-01/bilibili-cumulative-likes-whale-and-claude-scenes.json",
+    "sha256": "0619c0704edec19db267f45ff7682b9945de2157b410d9346bc7b7045b72f6d0",
     "kind": "browser-metadata-extract"
   },
   "records": [
@@ -74452,8 +74452,8 @@
       "usage": "source-only",
       "downloadable": false,
       "addedAt": "2026-11-25",
-      "publicationDate": null,
-      "publicationDateBasis": null
+      "publicationDate": "2026-09-02",
+      "publicationDateBasis": "note-publication-time"
     },
     {
       "id": "habai182-ai-girls-atlas-source-index",
@@ -184642,11 +184642,549 @@
           "kind": "browser-metadata-extract"
         }
       }
+    },
+    {
+      "id": "easton-mei-agent-pets",
+      "category": "interactive",
+      "title": {
+        "zh": "Agent Pets · AI 桌宠小队",
+        "en": "Agent Pets · Local-First AI Companions",
+        "ja": "Agent Pets · ローカル動作の AI デスクトップペット"
+      },
+      "publisher": "Easton-Mei",
+      "url": "https://github.com/Easton-Mei/agent-pets/blob/6db071745d07b07f54cb34653b4e26327357740c/README.md",
+      "summary": {
+        "zh": "Easton-Mei 发布的像素桌宠小队，角色随 Claude Code、Codex 和其他助手的工作状态做动作。项目演示包括鲸歌抱着饭碗。",
+        "en": "Easton-Mei’s pixel-art companions react to Claude Code, Codex and other agents’ activity. The project’s gallery includes Jingge with a bowl of rice.",
+        "ja": "Easton-Mei のドット絵デスクトップペット。Claude Code や Codex などの作業状態に反応し、ギャラリーにはごはん茶碗を抱える鯨歌も掲載されています。"
+      },
+      "rights": {
+        "zh": "根目录 MIT 覆盖代码。作者将 assets/pets 内成品角色图及动画单独标为 CC BY-NC 4.0，再使用须保留署名、许可链接和修改说明。",
+        "en": "The root MIT license covers code. The creator lists the finished artwork and animations under assets/pets as CC BY-NC 4.0, with attribution, a license link and an indication of changes.",
+        "ja": "ルートの MIT はコードに適用。作者は assets/pets の完成イラストとアニメーションを CC BY-NC 4.0 とし、クレジット、ライセンスへのリンク、改変の明示を求めています。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-11-24",
+      "publicationDateBasis": "github-repository-created",
+      "relations": [
+        {
+          "role": "code-license",
+          "title": "MIT",
+          "url": "https://github.com/Easton-Mei/agent-pets/blob/6db071745d07b07f54cb34653b4e26327357740c/LICENSE"
+        },
+        {
+          "role": "artwork-license",
+          "title": "Easton-Mei · Character artwork CC BY-NC 4.0",
+          "url": "https://github.com/Easton-Mei/agent-pets/blob/6db071745d07b07f54cb34653b4e26327357740c/assets/pets/LICENSE.md"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-01/easton-mei-agent-pets.json",
+        "sha256": "3c1a9000d229a6dd7afdc67ce3c76e0e1442de01ace73806577cfd584eb2a1db",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "pinned-git-blobs-and-isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-01T10:45:12.056Z",
+        "scope": "Verified the pinned README, project artwork and separate provenance or artwork terms from the author’s repository."
+      }
+    },
+    {
+      "id": "jyfjyta-bailong-live2d-desktop-pet",
+      "category": "interactive",
+      "title": {
+        "zh": "小白龙桌宠 · Codex 联动与 Live2D",
+        "en": "Bailong Desktop Pet · Codex Integration and Live2D",
+        "ja": "小白龍デスクトップペット · Codex 連携と Live2D"
+      },
+      "publisher": "jyfjyta",
+      "url": "https://github.com/jyfjyta/codex-bailong-desktop-pet/blob/f1e7a58aa141f250ef2554fffee098714011ee2f/README.md",
+      "summary": {
+        "zh": "jyfjyta 在白龙桌宠及 Codex、macOS 两个上游版本基础上增加 Live2D 打字伴侣、Codex 和 Antigravity 状态联动。",
+        "en": "jyfjyta builds on the Bailong pet, its Codex extension and the macOS port, adding a Live2D typing companion and Codex and Antigravity status integration.",
+        "ja": "jyfjyta が小白龍ペットと Codex 拡張、macOS 移植を土台に、Live2D のタイピング動作と Codex・Antigravity の状態連携を追加。"
+      },
+      "rights": {
+        "zh": "项目 NOTICE 记录上游发布者取得公开再分发许可，并列出三条上游来源。原图、角色动画和衍生截图的独立再使用按对应权利方声明核对。",
+        "en": "The NOTICE documents redistribution permission obtained by the upstream publisher and lists three upstream projects. Separate reuse of images, animations and derivative previews follows the respective rights holders’ terms.",
+        "ja": "NOTICE は上流の公開者が再配布許諾を取得したことと、3件の上流プロジェクトを記録。原画、アニメーション、派生プレビューの個別の利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-11-27",
+      "publicationDateBasis": "github-repository-created",
+      "relations": [
+        {
+          "role": "upstream-provenance",
+          "title": "jyfjyta · 来源与授权说明",
+          "url": "https://github.com/jyfjyta/codex-bailong-desktop-pet/blob/f1e7a58aa141f250ef2554fffee098714011ee2f/NOTICE.md"
+        },
+        {
+          "role": "upstream-artwork-terms",
+          "title": "小白龙 · 上游素材声明",
+          "url": "https://github.com/jyfjyta/codex-bailong-desktop-pet/blob/f1e7a58aa141f250ef2554fffee098714011ee2f/docs/upstream/ASSETS.md"
+        },
+        {
+          "role": "original-project",
+          "title": "jingh12312-rgb · 白龙桌宠",
+          "url": "https://github.com/jingh12312-rgb/bailong-desktop-pet/blob/b102e734f20bb50889af12df5778f1499109f41b/README.md"
+        },
+        {
+          "role": "codex-extension-upstream",
+          "title": "Wunsch2048 · Codex 小白龙",
+          "url": "https://github.com/Wunsch2048/codex-bailong-desktop-pet/blob/96c3c02a01049263e1aac0141a8820b2574588e4/README.md"
+        },
+        {
+          "role": "credited-macos-port",
+          "title": "Kki1ds · macOS 移植",
+          "url": "https://github.com/Kki1ds/codex-bailong-desktop-pet"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-01/jyfjyta-bailong-live2d-desktop-pet.json",
+        "sha256": "8b510246b8a77b5b56c7c548874f61e8eec3da52f0d3375114b8c3eaf4a55e4b",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "pinned-git-blobs-and-isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-01T10:45:12.528Z",
+        "scope": "Verified the pinned README, project artwork and separate provenance or artwork terms from the author’s repository."
+      }
+    },
+    {
+      "id": "bv1iasw6rexp",
+      "bvid": "BV1iAsW6RExp",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "厨房储备耗尽",
+        "en": "The Kitchen Has Run Out of Supplies",
+        "ja": "キッチンの備蓄が尽きた"
+      },
+      "url": "https://www.bilibili.com/video/BV1iAsW6RExp/",
+      "publisher": "白长鲸家的日常",
+      "sourceTitle": "厨房储备耗尽",
+      "summary": {
+        "zh": "白长鲸家的日常的厨房小剧场，投稿列出 ZipZipPipe 与这个刀子真甜作为角色参考。",
+        "en": "A kitchen sketch from 白长鲸家的日常. The upload credits ZipZipPipe and 这个刀子真甜 as character references.",
+        "ja": "白长鲸家的日常 のキッチンを舞台にした寸劇。投稿文は ZipZipPipe と 这个刀子真甜 をキャラクターの参照元として記載。"
+      },
+      "rights": {
+        "zh": "链接至 B 站投稿与封面，角色设计及图件的独立再使用条件待核。",
+        "en": "Links to the Bilibili upload and cover. Separate reuse terms for the character designs and individual images remain unconfirmed.",
+        "ja": "Bilibili の元投稿とカバーを案内。キャラクターデザインや画像の個別の二次利用条件は確認待ちです。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "白长鲸家的日常",
+          "url": "https://space.bilibili.com/3546893565036586"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe · AI GIRLS",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-11-16",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-15T18:50:30.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv1iasw6rexp.json",
+        "sha256": "dba3f375577d5dbaeb041243b722123c31514464137a8b487b527ac01847d38a",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T10:44:12.031Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata confirms the uploader, video identifier, publication time, length, cover and cumulative likes. Credits follow the upload description."
+      },
+      "likes": {
+        "count": 19,
+        "observedAt": "2026-12-01T10:44:12.031Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1iAsW6RExp",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-whale-and-claude-scenes.json",
+          "sha256": "0619c0704edec19db267f45ff7682b9945de2157b410d9346bc7b7045b72f6d0",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1h5sw67e4a",
+      "bvid": "BV1h5sW67E4a",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "舔舔小女仆克劳德",
+        "en": "Little Maid Claude",
+        "ja": "小さなメイドの Claude"
+      },
+      "url": "https://www.bilibili.com/video/BV1h5sW67E4a/",
+      "publisher": "白长鲸家的日常",
+      "sourceTitle": "舔舔小女仆克劳德",
+      "summary": {
+        "zh": "白长鲸家的日常发布的同人短片，围绕小克劳德与小肥鱼的互动和追逐。",
+        "en": "A fan short by 白长鲸家的日常 featuring Little Claude and the Little Fat Fish in an encounter and chase.",
+        "ja": "白长鲸家的日常 の二次創作短編。小さな Claude と小肥魚のやりとりや追いかけっこを描きます。"
+      },
+      "rights": {
+        "zh": "链接至 B 站投稿与封面，角色设计及图件的独立再使用条件待核。",
+        "en": "Links to the Bilibili upload and cover. Separate reuse terms for the character designs and individual images remain unconfirmed.",
+        "ja": "Bilibili の元投稿とカバーを案内。キャラクターデザインや画像の個別の二次利用条件は確認待ちです。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "白长鲸家的日常",
+          "url": "https://space.bilibili.com/3546893565036586"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe · AI GIRLS",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-11-16",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-15T17:10:41.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv1h5sw67e4a.json",
+        "sha256": "90c429c53439399ac3dfb2feff6f960bcd2d640998973ae65f6a1424adc62dae",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T10:44:12.073Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata confirms the uploader, video identifier, publication time, length, cover and cumulative likes. Credits follow the upload description."
+      },
+      "likes": {
+        "count": 28,
+        "observedAt": "2026-12-01T10:44:12.073Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1h5sW67E4a",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-whale-and-claude-scenes.json",
+          "sha256": "0619c0704edec19db267f45ff7682b9945de2157b410d9346bc7b7045b72f6d0",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1rcsd6gem7",
+      "bvid": "BV1rCsD6GEm7",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "本鱼被 Claude 踩到手了",
+        "en": "Claude Stepped on This Fish’s Hand",
+        "ja": "Claude に手を踏まれた魚"
+      },
+      "url": "https://www.bilibili.com/video/BV1rCsD6GEm7/",
+      "publisher": "小松家的大肥鱼",
+      "sourceTitle": "本鱼被 Claude踩到手了，好痛🐳",
+      "summary": {
+        "zh": "小松家的大肥鱼发布的八秒搞笑动画，鲸鱼娘扶着竹梯，Claude 下梯时踩到了她的手。",
+        "en": "An eight-second animated gag by 小松家的大肥鱼. Whale Girl holds a bamboo ladder and Claude steps on her hand while climbing down.",
+        "ja": "小松家的大肥鱼 の8秒アニメ。クジラ娘が竹のはしごを支えていると、降りてきた Claude が手を踏みます。"
+      },
+      "rights": {
+        "zh": "链接至 B 站投稿与封面，角色设计及图件的独立再使用条件待核。",
+        "en": "Links to the Bilibili upload and cover. Separate reuse terms for the character designs and individual images remain unconfirmed.",
+        "ja": "Bilibili の元投稿とカバーを案内。キャラクターデザインや画像の個別の二次利用条件は確認待ちです。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "小松家的大肥鱼",
+          "url": "https://space.bilibili.com/3747575794502763"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-11-19",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-19T00:30:00.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv1rcsd6gem7.json",
+        "sha256": "d91021af528c462c06d9bcd848f677d16f4bc1908042a2c82bf2d0f4db67164a",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T10:44:12.032Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata confirms the uploader, video identifier, publication time, length, cover and cumulative likes. Credits follow the upload description."
+      },
+      "likes": {
+        "count": 5,
+        "observedAt": "2026-12-01T10:44:12.032Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rCsD6GEm7",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-whale-and-claude-scenes.json",
+          "sha256": "0619c0704edec19db267f45ff7682b9945de2157b410d9346bc7b7045b72f6d0",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1wfst65eeg",
+      "bvid": "BV1wFst65EeG",
+      "category": "animation",
+      "subtype": "commentary",
+      "title": {
+        "zh": "Claude · AI 过得了人机验证吗？",
+        "en": "Claude · Can AI Pass a CAPTCHA?",
+        "ja": "Claude · AI は CAPTCHA を通過できる？"
+      },
+      "url": "https://www.bilibili.com/video/BV1wFst65EeG/",
+      "publisher": "隔壁号的Claude",
+      "sourceTitle": "【Claude】AI 过得了人机验证吗？",
+      "summary": {
+        "zh": "隔壁号的Claude 发布的拟人短片，以截图和自绘页面讲述人机验证的演示。",
+        "en": "A personified Claude short from 隔壁号的Claude, using screenshots and a recreated page to tell a story about human verification.",
+        "ja": "隔壁号的Claude による擬人化短編。画面キャプチャーと自作の画面を使い、人間かどうかを確認する仕組みを題材にしています。"
+      },
+      "rights": {
+        "zh": "链接至 B 站投稿与封面，角色设计及图件的独立再使用条件待核。",
+        "en": "Links to the Bilibili upload and cover. Separate reuse terms for the character designs and individual images remain unconfirmed.",
+        "ja": "Bilibili の元投稿とカバーを案内。キャラクターデザインや画像の個別の二次利用条件は確認待ちです。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "隔壁号的Claude",
+          "url": "https://space.bilibili.com/3747575094054452"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-11-19",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-19T04:00:00.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv1wfst65eeg.json",
+        "sha256": "7ae3179431e1d223e12ddea3dbcda8b7eb9aaf42ce8c141c331b05345f21360d",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T10:44:12.985Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata confirms the uploader, video identifier, publication time, length, cover and cumulative likes. Credits follow the upload description."
+      },
+      "likes": {
+        "count": 96,
+        "observedAt": "2026-12-01T10:44:12.985Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wFst65EeG",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-whale-and-claude-scenes.json",
+          "sha256": "0619c0704edec19db267f45ff7682b9945de2157b410d9346bc7b7045b72f6d0",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1ccwy69eyz",
+      "bvid": "BV1ccWy69EYZ",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "大肥鱼 · 我开 GTR 我会撞？",
+        "en": "Big Fat Fish · Would I Crash a GT-R?",
+        "ja": "ダーフェイユー · 私が GT-R でぶつかるって？"
+      },
+      "url": "https://www.bilibili.com/video/BV1ccWy69EYZ/",
+      "publisher": "恐怖肌肉虾",
+      "sourceTitle": "大肥鱼：我开GTR我会撞？？",
+      "summary": {
+        "zh": "恐怖肌肉虾发布的车内场景二创。原投稿封面中，大肥鱼坐在驾驶座上。",
+        "en": "A car-scene fan short by 恐怖肌肉虾. The original cover shows the Big Fat Fish at the wheel.",
+        "ja": "恐怖肌肉虾 の車内を舞台にした二次創作。元投稿のカバーではダーフェイユーが運転席にいます。"
+      },
+      "rights": {
+        "zh": "链接至 B 站投稿与封面，角色设计及图件的独立再使用条件待核。",
+        "en": "Links to the Bilibili upload and cover. Separate reuse terms for the character designs and individual images remain unconfirmed.",
+        "ja": "Bilibili の元投稿とカバーを案内。キャラクターデザインや画像の個別の二次利用条件は確認待ちです。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "恐怖肌肉虾",
+          "url": "https://space.bilibili.com/43729143"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-11-14",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-14T02:58:15.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv1ccwy69eyz.json",
+        "sha256": "37a60370d79e1fa4df85622cc999612416c8b6c7f7455b83a508caf9996312b0",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T10:44:12.990Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata confirms the uploader, video identifier, publication time, length, cover and cumulative likes. Credits follow the upload description."
+      },
+      "likes": {
+        "count": 89,
+        "observedAt": "2026-12-01T10:44:12.990Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ccWy69EYZ",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-whale-and-claude-scenes.json",
+          "sha256": "0619c0704edec19db267f45ff7682b9945de2157b410d9346bc7b7045b72f6d0",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1k2y5zveyh",
+      "bvid": "BV1k2y5zVEyh",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "Claude 小剧场 · 本小姐证明了黎曼猜想！",
+        "en": "Claude Theater · I Proved the Riemann Hypothesis!",
+        "ja": "Claude 小劇場 · 私がリーマン予想を証明したわ！"
+      },
+      "url": "https://www.bilibili.com/video/BV1k2y5zVEyh/",
+      "publisher": "_故今安",
+      "sourceTitle": "【小剧场】本小姐证明了黎曼猜想！",
+      "summary": {
+        "zh": "_故今安 把证明黎曼猜想写进虚构小剧场，用 Claude 大小姐、鲸鱼娘和搭档讲素数与零点。",
+        "en": "_故今安 uses a fictional proof as the premise for a skit about prime numbers and zeros, featuring Claude, Whale Girl and a partner.",
+        "ja": "_故今安 が架空の証明を題材に、Claude とクジラ娘らを登場させ、素数や零点を扱う寸劇。"
+      },
+      "rights": {
+        "zh": "链接至 B 站投稿与封面，角色设计及图件的独立再使用条件待核。",
+        "en": "Links to the Bilibili upload and cover. Separate reuse terms for the character designs and individual images remain unconfirmed.",
+        "ja": "Bilibili の元投稿とカバーを案内。キャラクターデザインや画像の個別の二次利用条件は確認待ちです。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "_故今安",
+          "url": "https://space.bilibili.com/701474111"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-11-22",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-22T13:21:53.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv1k2y5zveyh.json",
+        "sha256": "ea7a545a3851c020ec87664dc6defba5ec5a52eb352c95ada5288b311c5a8484",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T10:44:12.985Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata confirms the uploader, video identifier, publication time, length, cover and cumulative likes. Credits follow the upload description."
+      },
+      "likes": {
+        "count": 35,
+        "observedAt": "2026-12-01T10:44:12.985Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1k2y5zVEyh",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-whale-and-claude-scenes.json",
+          "sha256": "0619c0704edec19db267f45ff7682b9945de2157b410d9346bc7b7045b72f6d0",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1hnyazkeaz",
+      "bvid": "BV1hNyazKEaZ",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "贿赂",
+        "en": "A Bribe",
+        "ja": "賄賂"
+      },
+      "url": "https://www.bilibili.com/video/BV1hNyazKEaZ/",
+      "publisher": "尼古拉斯_鸽",
+      "sourceTitle": "贿赂",
+      "summary": {
+        "zh": "尼古拉斯_鸽发布的鲸鱼娘二创。原投稿封面是一只手在桌前向鲸鱼娘递东西。",
+        "en": "A Whale Girl fan short by 尼古拉斯_鸽. The upload cover shows a hand offering her something at a table.",
+        "ja": "尼古拉斯_鸽 のクジラ娘二次創作。元投稿のカバーには、テーブルでクジラ娘に何かを差し出す手が写っています。"
+      },
+      "rights": {
+        "zh": "链接至 B 站投稿与封面，角色设计及图件的独立再使用条件待核。",
+        "en": "Links to the Bilibili upload and cover. Separate reuse terms for the character designs and individual images remain unconfirmed.",
+        "ja": "Bilibili の元投稿とカバーを案内。キャラクターデザインや画像の個別の二次利用条件は確認待ちです。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "尼古拉斯_鸽",
+          "url": "https://space.bilibili.com/456254179"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-11-21",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-21T09:19:43.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv1hnyazkeaz.json",
+        "sha256": "ab2c2473bc9b8ff5798de34191521a72a8881e3c4c0d1b0f4620a89ffb1c1999",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T10:44:14.080Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili view metadata confirms the uploader, video identifier, publication time, length, cover and cumulative likes. Credits follow the upload description."
+      },
+      "likes": {
+        "count": 7,
+        "observedAt": "2026-12-01T10:44:14.080Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hNyazKEaZ",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-whale-and-claude-scenes.json",
+          "sha256": "0619c0704edec19db267f45ff7682b9945de2157b410d9346bc7b7045b72f6d0",
+          "kind": "browser-metadata-extract"
+        }
+      }
     }
   ],
   "interactiveStarEvidence": {
-    "path": "content/research/2026-12-01/github-interactive-stars-kimi-work-companion.json",
-    "sha256": "5ebbef931ac3d904981af85b8f9cf1796734db670ede11f80964e2d75cfd11db",
+    "path": "content/research/2026-12-01/github-interactive-stars-agent-pets-and-bailong.json",
+    "sha256": "3799ac57b05407786baba02cb2f383a5e4c9edc795eb86cce648f659753aa5f3",
     "kind": "browser-metadata-extract"
   }
 }

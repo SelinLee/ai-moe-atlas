@@ -1,0 +1,30 @@
+{
+  "url": "https://www.bilibili.com/video/BV1k2y5zVEyh/",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-01T10:44:12.985Z",
+  "scope": "Official Bilibili view metadata confirms the uploader, video identifier, publication time, length, cover and cumulative likes. Credits follow the upload description.",
+  "officialVideo": {
+    "bvid": "BV1k2y5zVEyh",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1k2y5zVEyh",
+    "observedAt": "2026-12-01T10:44:12.985Z",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "【小剧场】本小姐证明了黎曼猜想！",
+    "publisher": "_故今安",
+    "publisherId": 701474111,
+    "pubdate": 1795353713,
+    "likes": 35,
+    "publicationDate": "2026-11-22",
+    "sourceSha256": "26df6223dd0e1e72aab6a6684e9ea372f1b4101aa916ce6d535051c90574e6d0",
+    "description": "本小姐熬夜证明了黎曼猜想！素数为什么忽近忽远？零点为什么都站在一条线上？大小姐用一双过膝袜讲明白。\n出演：Claude大小姐、DeepSeek鲸鱼娘（大肥鱼）、搭档\n画面：MiniMax H3 参考图生视频/首尾帧（自训 MOSS LoRA 定装图）；配音：VoxCPM2 自训声线\n形象参考 Claude Desktop 娘化主题（Inanis404）；鲸鱼娘形象参考 deepseek-whale-girl 社区开源素材\n非官方同人，画面和声音由AI生成。黎曼猜想至今尚未被证明。",
+    "duration": 124,
+    "coverUrl": "https://i0.hdslb.com/bfs/archive/9649589cfd96d2923c3896d5c0d5de42f07478b5.jpg"
+  },
+  "coverSha256": "e6dff9be79687d0e8669817457898e450673ab764a009ea7e9ff0b7d8c335e28",
+  "discovery": {
+    "url": "https://search.bilibili.com/zh-Hans/all?keyword=Claude%E5%A8%98%20%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%B0%8F%E5%89%A7%E5%9C%BA&order=pubdate",
+    "observedAt": "2026-12-01T10:16:24.429Z",
+    "httpStatus": 200,
+    "htmlSha256": "039cdd6a025305d82791039ec6df84d703898da883d4028a36718b27c12b5c3d"
+  }
+}

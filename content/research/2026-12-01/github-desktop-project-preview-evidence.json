@@ -1,0 +1,658 @@
+{
+  "method": "isolated-headless-google-chrome-and-github-git-blobs",
+  "scope": "Visually reviewed images published in each project’s pinned repository. README and image Git blobs were checked separately.",
+  "projects": [
+    {
+      "id": "oc-claw-desktop-pet",
+      "publication": "https://github.com/rainnoon/oc-claw/blob/4667c8c082cecf7e38440dfc2f6f89f7a9b6cc90/README.md",
+      "publisher": "rainnoon",
+      "previousEvidence": "content/research/2026-11-21/oc-claw-desktop-pet.json",
+      "observedAt": "2026-12-01T10:40:54.525Z",
+      "document": {
+        "url": "https://github.com/rainnoon/oc-claw/blob/4667c8c082cecf7e38440dfc2f6f89f7a9b6cc90/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/rainnoon/oc-claw/4667c8c082cecf7e38440dfc2f6f89f7a9b6cc90/README.md",
+        "sha256": "60663539081bb35976351c3a657e407f5940b5ac69163de12ec2c6359fd0284a",
+        "gitBlob": "0fbdba165dfcdda7e1d652586ad37de627b28bc9",
+        "bytes": 4871,
+        "declaredInReadme": false
+      },
+      "artwork": {
+        "url": "https://raw.githubusercontent.com/rainnoon/oc-claw/4667c8c082cecf7e38440dfc2f6f89f7a9b6cc90/frontend/public/assets/builtin/doro.codex-pet/spritesheet.webp",
+        "commit": "4667c8c082cecf7e38440dfc2f6f89f7a9b6cc90",
+        "gitBlob": "a398894166381adb3738719c1e035625a937c2f1",
+        "sha256": "19fc33bd9db76740749bb02ec0fbdeeaac755706fb581e093326fcdb0d9a3abe",
+        "bytes": 2387612,
+        "treeSha256": "f69d53c88b32aab156622c6b1db15f35c43127288aff07a04e5477cd75f5293d",
+        "treeObservedAt": "2026-12-01T10:35:33.161Z",
+        "observedAt": "2026-12-01T10:36:16.682Z"
+      }
+    },
+    {
+      "id": "leerolling-dsh-boot-suite",
+      "publication": "https://github.com/LeeRolling/dsh-boot-suite/blob/429afec812cedb6ae087e451627d1272e9a99acf/README.md",
+      "publisher": "LeeRolling",
+      "previousEvidence": "content/research/2026-11-30/leerolling-dsh-boot-suite-scan-followup.json",
+      "observedAt": "2026-12-01T10:40:59.936Z",
+      "document": {
+        "url": "https://github.com/LeeRolling/dsh-boot-suite/blob/429afec812cedb6ae087e451627d1272e9a99acf/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/LeeRolling/dsh-boot-suite/429afec812cedb6ae087e451627d1272e9a99acf/README.md",
+        "sha256": "6778ea8d672c0dc6f7e6cfc503d47fdc13eb4555e24bd7f9f327538227837ddb",
+        "gitBlob": "7cf122b415666218f3dc615a159f78b43201e630",
+        "bytes": 16423,
+        "declaredInReadme": true
+      },
+      "artwork": {
+        "url": "https://raw.githubusercontent.com/LeeRolling/dsh-boot-suite/429afec812cedb6ae087e451627d1272e9a99acf/docs/hero.png",
+        "commit": "429afec812cedb6ae087e451627d1272e9a99acf",
+        "gitBlob": "1184b1de9b23ced81d07b0610d8fb133dd93394a",
+        "sha256": "3c488c41717c77cf21736f8cbf48780756904c97d0419d9b37f80ba7c22a5796",
+        "bytes": 709360,
+        "treeSha256": "c0c9de9295a482d6c4e703197861d4fcc37536804a3a1275c5999ee8e9c31f59",
+        "treeObservedAt": "2026-12-01T10:35:34.457Z",
+        "observedAt": "2026-12-01T10:36:16.284Z"
+      }
+    },
+    {
+      "id": "andersen-whale-live2d",
+      "publication": "https://github.com/Andersen216/dsh-whale-girl-live2d/blob/f977bef508690e75ba6535cd8f4ce18e7f6ba9b0/README.md",
+      "publisher": "Andersen216",
+      "previousEvidence": "content/research/2026-11-08/andersen-whale-live2d.json",
+      "observedAt": "2026-12-01T10:41:00.059Z",
+      "document": {
+        "url": "https://github.com/Andersen216/dsh-whale-girl-live2d/blob/f977bef508690e75ba6535cd8f4ce18e7f6ba9b0/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/Andersen216/dsh-whale-girl-live2d/f977bef508690e75ba6535cd8f4ce18e7f6ba9b0/README.md",
+        "sha256": "c8263fbbbf9d08099fa1f4cb3965e586009504de5f12e722827f6da0c8879be7",
+        "gitBlob": "fe2e152df3bb749015f50163ddab767c21573615",
+        "bytes": 33803,
+        "declaredInReadme": true
+      },
+      "artwork": {
+        "url": "https://raw.githubusercontent.com/Andersen216/dsh-whale-girl-live2d/f977bef508690e75ba6535cd8f4ce18e7f6ba9b0/docs/screenshots/01-%E5%BE%85%E6%9C%BA.jpg",
+        "commit": "f977bef508690e75ba6535cd8f4ce18e7f6ba9b0",
+        "gitBlob": "a8f3f83ecfaa76d12c91374db6a1468a9b4222d5",
+        "sha256": "65533a73ec6a846350a7fb5835bdfa6e18673c9b6032e7831d6fa6bad70c6b12",
+        "bytes": 127175,
+        "treeSha256": "18c8b910c9de88aba4b5c86987371c7c309ad90ffe43f8a11f08d5be9c0da66d",
+        "treeObservedAt": "2026-12-01T10:35:34.622Z",
+        "observedAt": "2026-12-01T10:36:15.748Z"
+      }
+    },
+    {
+      "id": "inhami-codex-dragon-girl",
+      "publication": "https://github.com/InhamiRei/Codex-DragonGirl/blob/7995f6846f6ae9252338626e05ad11cd2af7a8c0/README.md",
+      "publisher": "InhamiRei",
+      "previousEvidence": "content/research/2026-11-20/inhami-codex-dragon-girl.json",
+      "observedAt": "2026-12-01T10:40:59.964Z",
+      "document": {
+        "url": "https://github.com/InhamiRei/Codex-DragonGirl/blob/7995f6846f6ae9252338626e05ad11cd2af7a8c0/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/InhamiRei/Codex-DragonGirl/7995f6846f6ae9252338626e05ad11cd2af7a8c0/README.md",
+        "sha256": "b8e68c165142c1af6d1a03846cd467d2d191b92ef1cf2788d9598c2c9412a1b2",
+        "gitBlob": "d888eddb231600f7d06cc46e3eb853b232e0fd98",
+        "bytes": 16637,
+        "declaredInReadme": true
+      },
+      "artwork": {
+        "url": "https://raw.githubusercontent.com/InhamiRei/Codex-DragonGirl/7995f6846f6ae9252338626e05ad11cd2af7a8c0/assets/readme/banner.png",
+        "commit": "7995f6846f6ae9252338626e05ad11cd2af7a8c0",
+        "gitBlob": "b210d7209ce67abfb7a4ad7304f963d96872b545",
+        "sha256": "a2c534eb402d87f5495151d2c8fa502453694305c13fb704e338fa5581c78ff4",
+        "bytes": 1962164,
+        "treeSha256": "647d0f0491d713009194261f02585dcd33965f33e584fe7ecb650c6bd243a0f3",
+        "treeObservedAt": "2026-12-01T10:35:36.198Z",
+        "observedAt": "2026-12-01T10:36:18.420Z"
+      }
+    },
+    {
+      "id": "luweiyabo-whale-pet",
+      "publication": "https://github.com/luweiyabo/dsh-whale-pet/blob/0bc1bc42a3e89b9bfa157a3f7ef429380ddafcee/README.md",
+      "publisher": "luweiyabo",
+      "previousEvidence": "content/research/2026-11-18/luweiyabo-whale-pet.json",
+      "observedAt": "2026-12-01T10:41:00.055Z",
+      "document": {
+        "url": "https://github.com/luweiyabo/dsh-whale-pet/blob/0bc1bc42a3e89b9bfa157a3f7ef429380ddafcee/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/luweiyabo/dsh-whale-pet/0bc1bc42a3e89b9bfa157a3f7ef429380ddafcee/README.md",
+        "sha256": "1a63b7221d9812f30f9c6978a6c6ec7e17b19c54db587a711d07ff8217401218",
+        "gitBlob": "2fc9c108c34b7ef9a521418a986c3f7217da4cc2",
+        "bytes": 33322,
+        "declaredInReadme": true
+      },
+      "artwork": {
+        "url": "https://raw.githubusercontent.com/luweiyabo/dsh-whale-pet/0bc1bc42a3e89b9bfa157a3f7ef429380ddafcee/docs/images/screenshots/action-browser.png",
+        "commit": "0bc1bc42a3e89b9bfa157a3f7ef429380ddafcee",
+        "gitBlob": "484b7ad6609f1a99d3933c596a93767c8fdcb6e4",
+        "sha256": "ff205857304d2942b4eaa440425d9a6f5b7ac85ba3e3081d11b866bba4c6e43e",
+        "bytes": 372490,
+        "treeSha256": "3cacc18d23a3e7864ad22e9a21aa163632b31a81891c36d95b79076ee3b03be3",
+        "treeObservedAt": "2026-12-01T10:35:36.444Z",
+        "observedAt": "2026-12-01T10:36:17.987Z"
+      }
+    },
+    {
+      "id": "hhxk-browser-ai-work-pet",
+      "publication": "https://github.com/hhxk233/ai-work-pet/blob/61a0a8a389f9ffbc8e34d539f09b299f810ec868/README.md",
+      "publisher": "hhxk233",
+      "previousEvidence": "content/research/2026-11-27/hhxk-browser-ai-work-pet.json",
+      "observedAt": "2026-12-01T10:41:01.333Z",
+      "document": {
+        "url": "https://github.com/hhxk233/ai-work-pet/blob/61a0a8a389f9ffbc8e34d539f09b299f810ec868/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/hhxk233/ai-work-pet/61a0a8a389f9ffbc8e34d539f09b299f810ec868/README.md",
+        "sha256": "e6170c4d0881cd5f463385b9ec227b3c8db3bf9275bb875d25f1097d5a636860",
+        "gitBlob": "2dc180e3a836901eaf7cc5d716ff96b28d797136",
+        "bytes": 9641,
+        "declaredInReadme": false
+      },
+      "artwork": {
+        "url": "https://raw.githubusercontent.com/hhxk233/ai-work-pet/61a0a8a389f9ffbc8e34d539f09b299f810ec868/legacy/v04/previews/rig-preview.jpg",
+        "commit": "61a0a8a389f9ffbc8e34d539f09b299f810ec868",
+        "gitBlob": "e2647adf802cf6b458fa9925be4669cddef00269",
+        "sha256": "51cf7f25f49013cdb2dd3bf59339a99038871dca67a80abe8a7fca64c0032e81",
+        "bytes": 61646,
+        "treeSha256": "a0f30b95a862defd51bce240945827f8773c71c4f47338a4d388a80fdc942832",
+        "treeObservedAt": "2026-12-01T10:35:42.964Z",
+        "observedAt": "2026-12-01T10:36:18.738Z"
+      }
+    },
+    {
+      "id": "dsh-desktop-petbox",
+      "publication": "https://github.com/HoppoChan0721/dsh-desktop-petbox/blob/14980d33159a70078aa277ad82a96042e7bd7bab/README.md",
+      "publisher": "HoppoChan0721",
+      "previousEvidence": "content/research/2026-11-27/marshmallow-live2d-petbox-v100.json",
+      "observedAt": "2026-12-01T10:41:01.321Z",
+      "document": {
+        "url": "https://github.com/HoppoChan0721/dsh-desktop-petbox/blob/14980d33159a70078aa277ad82a96042e7bd7bab/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/HoppoChan0721/dsh-desktop-petbox/14980d33159a70078aa277ad82a96042e7bd7bab/README.md",
+        "sha256": "e7c7c987196f65fbb86b48020afc2d9613a078ab2796ff438c08e88a549a4970",
+        "gitBlob": "5051bedc96d73632a3ab75b661f47c52f2addc87",
+        "bytes": 6565,
+        "declaredInReadme": false
+      },
+      "artwork": {
+        "url": "https://raw.githubusercontent.com/HoppoChan0721/dsh-desktop-petbox/14980d33159a70078aa277ad82a96042e7bd7bab/docs/preview-settings.png",
+        "commit": "14980d33159a70078aa277ad82a96042e7bd7bab",
+        "gitBlob": "386acd31482101c21b903d731ac920fe90552cec",
+        "sha256": "6f4bf37bbcff8ff4468468eb6927b50b14ca03389ab3d6458c6b207a0613a855",
+        "bytes": 200242,
+        "treeSha256": "634287793314c7c043d8681f84fc9cfb2f4423625e6e649a646a374362252cbf",
+        "treeObservedAt": "2026-12-01T10:35:42.818Z",
+        "observedAt": "2026-12-01T10:36:20.105Z"
+      }
+    },
+    {
+      "id": "zhiyou-deepseek-desk-pet",
+      "publication": "https://github.com/zhiyou-conder/deepseek-pet/blob/84eca205a2e2eb9df4403ca3023e0f4dc2b274ce/README.md",
+      "publisher": "zhiyou-conder",
+      "previousEvidence": "content/research/2026-11-27/zhiyou-deepseek-desk-pet.json",
+      "observedAt": "2026-12-01T10:41:01.436Z",
+      "document": {
+        "url": "https://github.com/zhiyou-conder/deepseek-pet/blob/84eca205a2e2eb9df4403ca3023e0f4dc2b274ce/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/zhiyou-conder/deepseek-pet/84eca205a2e2eb9df4403ca3023e0f4dc2b274ce/README.md",
+        "sha256": "d3a2ac36319d45ad650000fa051624d8ba3abc898323fe0d826fa7e6b2b45c45",
+        "gitBlob": "7fe59aa5959778cb3be8e3d0d7f5e76073e551f0",
+        "bytes": 6115,
+        "declaredInReadme": false
+      },
+      "artwork": {
+        "url": "https://raw.githubusercontent.com/zhiyou-conder/deepseek-pet/84eca205a2e2eb9df4403ca3023e0f4dc2b274ce/%E6%A1%8C%E5%AE%A0/cutout_preview.png",
+        "commit": "84eca205a2e2eb9df4403ca3023e0f4dc2b274ce",
+        "gitBlob": "9c2bb172ee01b0676547c94eb12b148f5c755c6c",
+        "sha256": "e0630745e2cdb6647d4036996b549398d414e2ae8743a7df559d559f78c6d647",
+        "bytes": 451374,
+        "treeSha256": "50681a954bcd2d69bf65c455244fab2281245091566e1f9dce05a5c15abc1f21",
+        "treeObservedAt": "2026-12-01T10:35:42.681Z",
+        "observedAt": "2026-12-01T10:36:19.035Z"
+      }
+    },
+    {
+      "id": "blue-fish-deskpet",
+      "publication": "https://github.com/himoew/DeepSeekPet/blob/24f533c40eb5fc212e5754915ff57b6e04178026/DeepSeekPet/README.md",
+      "publisher": "himoew",
+      "previousEvidence": "content/research/2026-11-08/blue-fish-deskpet.json",
+      "observedAt": "2026-12-01T10:41:03.004Z",
+      "document": {
+        "url": "https://github.com/himoew/DeepSeekPet/blob/24f533c40eb5fc212e5754915ff57b6e04178026/DeepSeekPet/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/himoew/DeepSeekPet/24f533c40eb5fc212e5754915ff57b6e04178026/DeepSeekPet/README.md",
+        "sha256": "f9459370c8ab1702f1f056c5bb9198d2fac6e4b749dc62b3e62f81f072810248",
+        "gitBlob": "596af5886a01ffeee67e8203a36af41106682a47",
+        "bytes": 61618,
+        "declaredInReadme": false
+      },
+      "artwork": {
+        "url": "https://raw.githubusercontent.com/himoew/DeepSeekPet/24f533c40eb5fc212e5754915ff57b6e04178026/_surface-preview.png",
+        "commit": "24f533c40eb5fc212e5754915ff57b6e04178026",
+        "gitBlob": "83036469f7fe122e5dad205c69f3801867d17754",
+        "sha256": "d4379e34fc07d6342ebcf7f97348cd527d3585d61139feb16c6079c3e3a2edc6",
+        "bytes": 216097,
+        "treeSha256": "fe9824ac0b7970237c9cb5a59251043fbd27667a8fa9b25c84840df00ff51eb5",
+        "treeObservedAt": "2026-12-01T10:35:42.950Z",
+        "observedAt": "2026-12-01T10:36:20.079Z"
+      }
+    },
+    {
+      "id": "shenliuyu18-dafeiyu-desktop-pet",
+      "publication": "https://github.com/shenliuyu18/dafeiyu-pet/blob/d672165e822b374e6d6648f81ba3a0644f4f678d/README.md",
+      "publisher": "shenliuyu18",
+      "previousEvidence": "content/research/2026-11-26/shenliuyu18-dafeiyu-desktop-pet.json",
+      "observedAt": "2026-12-01T10:41:02.876Z",
+      "document": {
+        "url": "https://github.com/shenliuyu18/dafeiyu-pet/blob/d672165e822b374e6d6648f81ba3a0644f4f678d/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/shenliuyu18/dafeiyu-pet/d672165e822b374e6d6648f81ba3a0644f4f678d/README.md",
+        "sha256": "2e57bba7c3f3d8c9dbe5212867bace428fba79b4bf2077cd7739eb60bdeb1447",
+        "gitBlob": "6302d136799fcf6d005e716ae73be6c0a050b12f",
+        "bytes": 30772,
+        "declaredInReadme": false
+      },
+      "artwork": {
+        "url": "https://raw.githubusercontent.com/shenliuyu18/dafeiyu-pet/d672165e822b374e6d6648f81ba3a0644f4f678d/web/assets/hero-fish-girl.jpg",
+        "commit": "d672165e822b374e6d6648f81ba3a0644f4f678d",
+        "gitBlob": "6c5c96c4848dd9618221ed36a1954b3e1d9fabb9",
+        "sha256": "0661fefc2d318b95c8faf0bb946263e705e2db92bf27f4ab5dd2292bb9c4e113",
+        "bytes": 93727,
+        "treeSha256": "7d844c0f21e8f782c91cfd7a00b9df58200d8c9846df69ccd71606464464e354",
+        "treeObservedAt": "2026-12-01T10:35:44.639Z",
+        "observedAt": "2026-12-01T10:36:19.252Z"
+      }
+    },
+    {
+      "id": "chenthreegold-whale-pixel-pet",
+      "publication": "https://github.com/chenthreegold/deepseek-whale-pet/blob/332e0a6d2e585d521e886bd4ea0c87e8a8e06c44/README.md",
+      "publisher": "chenthreegold",
+      "previousEvidence": "content/research/2026-11-18/chenthreegold-whale-pixel-pet.json",
+      "observedAt": "2026-12-01T10:41:02.678Z",
+      "document": {
+        "url": "https://github.com/chenthreegold/deepseek-whale-pet/blob/332e0a6d2e585d521e886bd4ea0c87e8a8e06c44/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/chenthreegold/deepseek-whale-pet/332e0a6d2e585d521e886bd4ea0c87e8a8e06c44/README.md",
+        "sha256": "2eb1d32b6d13d8c10f20ca7b9bd0b0155a695fed22c65628253c3bba6690d58c",
+        "gitBlob": "9f9459451084b81c16696d2ebd2558a8aefcf114",
+        "bytes": 3564,
+        "declaredInReadme": false
+      },
+      "artwork": {
+        "url": "https://raw.githubusercontent.com/chenthreegold/deepseek-whale-pet/332e0a6d2e585d521e886bd4ea0c87e8a8e06c44/assets/eyes_preview.png",
+        "commit": "332e0a6d2e585d521e886bd4ea0c87e8a8e06c44",
+        "gitBlob": "4a322c848a64b6f109fe6f1ab3852e3760ec532e",
+        "sha256": "14342aa690cba25c5787a5325611ee66713a38e8f0caccd1e075e46f75e543db",
+        "bytes": 14876,
+        "treeSha256": "57c7b8835bc811eb1f2a825dd326c41ef8a1b935f4653bc605e7e7eb751e3626",
+        "treeObservedAt": "2026-12-01T10:35:44.257Z",
+        "observedAt": "2026-12-01T10:36:20.518Z"
+      }
+    },
+    {
+      "id": "poker-whale-window-pet",
+      "publication": "https://github.com/pokerface-1224/deepseek-whale-girl-pet/blob/c7a0a01b80c5826b1a8a7829d943db6adc7d5a4b/README.md",
+      "publisher": "pokerface-1224",
+      "previousEvidence": "content/research/2026-11-08/poker-whale-window-pet.json",
+      "observedAt": "2026-12-01T10:41:02.681Z",
+      "document": {
+        "url": "https://github.com/pokerface-1224/deepseek-whale-girl-pet/blob/c7a0a01b80c5826b1a8a7829d943db6adc7d5a4b/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/pokerface-1224/deepseek-whale-girl-pet/c7a0a01b80c5826b1a8a7829d943db6adc7d5a4b/README.md",
+        "sha256": "3d6f32963a809966aee7a42369993546fd6616a2c10866b848a629bbae7af91e",
+        "gitBlob": "49807cccd701d5b3093069e5e89f4423110caf9d",
+        "bytes": 6302,
+        "declaredInReadme": false
+      },
+      "artwork": {
+        "url": "https://raw.githubusercontent.com/pokerface-1224/deepseek-whale-girl-pet/c7a0a01b80c5826b1a8a7829d943db6adc7d5a4b/desktop-pet/preview/Bored.png",
+        "commit": "c7a0a01b80c5826b1a8a7829d943db6adc7d5a4b",
+        "gitBlob": "b64260d0e2034becc8dbcf4cc6ed2921e88343c9",
+        "sha256": "8d8bb79f41261301d40cd8567f724d40708a7be63d0bced2dddf88a9cc39f014",
+        "bytes": 65671,
+        "treeSha256": "6877c7fff2c96f4574098c95769ae88ded9f025e085cebc293fb5e1fe38cc87e",
+        "treeObservedAt": "2026-12-01T10:35:47.105Z",
+        "observedAt": "2026-12-01T10:36:20.633Z"
+      }
+    },
+    {
+      "id": "shiliumi-bigfish-macos",
+      "publication": "https://github.com/Shiliumi/bigfish/blob/323b099ef345c467eba6e4508dbf24da74dc3c2a/README.md",
+      "publisher": "Shiliumi",
+      "previousEvidence": "content/research/2026-11-21/shiliumi-bigfish-macos.json",
+      "observedAt": "2026-12-01T10:41:04.342Z",
+      "document": {
+        "url": "https://github.com/Shiliumi/bigfish/blob/323b099ef345c467eba6e4508dbf24da74dc3c2a/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/Shiliumi/bigfish/323b099ef345c467eba6e4508dbf24da74dc3c2a/README.md",
+        "sha256": "cd675a4498cef5114072988a5934db836c11a6dfda92caca54b95440ea0add3c",
+        "gitBlob": "7e72a5887b778ba4d1f819e43d95d388b101cbd6",
+        "bytes": 48918,
+        "declaredInReadme": false
+      },
+      "artwork": {
+        "url": "https://raw.githubusercontent.com/Shiliumi/bigfish/323b099ef345c467eba6e4508dbf24da74dc3c2a/ui/public/pet/celebrate-poster.png",
+        "commit": "323b099ef345c467eba6e4508dbf24da74dc3c2a",
+        "gitBlob": "215824c0a37d6c768ca9f06c65cd9540c657dea9",
+        "sha256": "ec45ff477dfe731311b0f042005522509b0f2fc0d267900eb33cb7b1850cc4de",
+        "bytes": 320183,
+        "treeSha256": "f5b0a503e2c37ceb46360d0d8c24927328c6beda68b2a52d6a0848190fba80c2",
+        "treeObservedAt": "2026-12-01T10:35:48.321Z",
+        "observedAt": "2026-12-01T10:36:20.752Z"
+      }
+    },
+    {
+      "id": "xiyan-whale-gallery-desktop",
+      "publication": "https://github.com/xiyan1314/daifeiyu-desktop-pet/blob/39de7e54b967d4ed2839afe7b28b112d5f848d09/README.md",
+      "publisher": "xiyan1314",
+      "previousEvidence": "content/research/2026-11-28/xiyan-whale-gallery-desktop.json",
+      "observedAt": "2026-12-01T10:41:04.426Z",
+      "document": {
+        "url": "https://github.com/xiyan1314/daifeiyu-desktop-pet/blob/39de7e54b967d4ed2839afe7b28b112d5f848d09/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/xiyan1314/daifeiyu-desktop-pet/39de7e54b967d4ed2839afe7b28b112d5f848d09/README.md",
+        "sha256": "0f62f75809e9538023e74b293b7d296ae96e856bac897f2bcb36fb522401373c",
+        "gitBlob": "504f28823501f083627a4b3f2678c16188bd7f28",
+        "bytes": 25043,
+        "declaredInReadme": true
+      },
+      "artwork": {
+        "url": "https://raw.githubusercontent.com/xiyan1314/daifeiyu-desktop-pet/39de7e54b967d4ed2839afe7b28b112d5f848d09/gallery/official_abyss_preview.png",
+        "commit": "39de7e54b967d4ed2839afe7b28b112d5f848d09",
+        "gitBlob": "cc2153975fd643f52c23abeba1ee3ce75e5ec0b1",
+        "sha256": "801ec08913cf325d6fc8ba5c462ab0ca284159a94a8c72a9bb5e3dbee88f62c9",
+        "bytes": 30711,
+        "treeSha256": "077d926726301115e3d80b85f1d46986840f6a0e564ccf82d7dd850eee84470e",
+        "treeObservedAt": "2026-12-01T10:35:49.073Z",
+        "observedAt": "2026-12-01T10:36:21.630Z"
+      }
+    },
+    {
+      "id": "iamlinxuhan-plasmoid-whale-pet",
+      "publication": "https://github.com/iamlinxuhan/plasmoid-deepseek-pet/blob/61488aa5231fe61dd84bf909d11dfb12ad011fc8/README.md",
+      "publisher": "iamlinxuhan",
+      "previousEvidence": "content/research/2026-11-26/iamlinxuhan-plasmoid-whale-pet.json",
+      "observedAt": "2026-12-01T10:41:04.267Z",
+      "document": {
+        "url": "https://github.com/iamlinxuhan/plasmoid-deepseek-pet/blob/61488aa5231fe61dd84bf909d11dfb12ad011fc8/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/iamlinxuhan/plasmoid-deepseek-pet/61488aa5231fe61dd84bf909d11dfb12ad011fc8/README.md",
+        "sha256": "c7ba400a4753c02bc8d0486b4f367d399e2104b196f40cbb589fd36f9ca59912",
+        "gitBlob": "105667cee50aa506907f3870a40b5cc1cba55294",
+        "bytes": 9492,
+        "declaredInReadme": false
+      },
+      "artwork": {
+        "url": "https://raw.githubusercontent.com/iamlinxuhan/plasmoid-deepseek-pet/61488aa5231fe61dd84bf909d11dfb12ad011fc8/store/covers/deepseek-pet-cover-16x9.png",
+        "commit": "61488aa5231fe61dd84bf909d11dfb12ad011fc8",
+        "gitBlob": "64c32ea93c9f41024a2e58561262ddc8c2affa27",
+        "sha256": "d413ceffd6b4fbc1f2006e5ba9428859f0307873bec9f156707b94b61d7246f1",
+        "bytes": 700849,
+        "treeSha256": "ff7cfa4536f9335251ba33ac58afdea0856c14a648932faa02bbf9cd39b7be09",
+        "treeObservedAt": "2026-12-01T10:35:49.868Z",
+        "observedAt": "2026-12-01T10:36:25.273Z"
+      }
+    },
+    {
+      "id": "pocket-harness-whale",
+      "publication": "https://github.com/regrevia/pocket-harness/blob/05fd2ebeb909baff03faf56f4acc6f5c52a5780a/README.md",
+      "publisher": "regrevia",
+      "previousEvidence": "content/research/2026-11-08/pocket-harness-whale.json",
+      "observedAt": "2026-12-01T10:41:05.582Z",
+      "document": {
+        "url": "https://github.com/regrevia/pocket-harness/blob/05fd2ebeb909baff03faf56f4acc6f5c52a5780a/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/regrevia/pocket-harness/05fd2ebeb909baff03faf56f4acc6f5c52a5780a/README.md",
+        "sha256": "dd05adb18bf703fc356efe60bd2531c3e8ffb17ce66fa04011e96a29989fff2b",
+        "gitBlob": "fa972498f9fbe2a1319a9b521d001693b8251828",
+        "bytes": 7831,
+        "declaredInReadme": false
+      },
+      "artwork": {
+        "url": "https://raw.githubusercontent.com/regrevia/pocket-harness/05fd2ebeb909baff03faf56f4acc6f5c52a5780a/assets/pet-hero.png",
+        "commit": "05fd2ebeb909baff03faf56f4acc6f5c52a5780a",
+        "gitBlob": "c1454fc45d814f10b65cdc4b867f128e884ee807",
+        "sha256": "4608054a5f0e4b9c2521d169327b597540322be19555d4f4efb26d104d31e3a2",
+        "bytes": 783448,
+        "treeSha256": "0bac202ab880d318b339c07324d27687b0ff7cdced32fc9aff91dfcad3cb1f7a",
+        "treeObservedAt": "2026-12-01T10:35:52.776Z",
+        "observedAt": "2026-12-01T10:36:23.831Z"
+      }
+    },
+    {
+      "id": "shitmof-android-fat-fish",
+      "publication": "https://github.com/shitmof/lanse-dafeiyu/blob/e75df1ba829d647f6ce133d03a625893efcabae2/README.md",
+      "publisher": "shitmof",
+      "previousEvidence": "content/research/2026-11-21/shitmof-android-fat-fish.json",
+      "observedAt": "2026-12-01T10:41:05.730Z",
+      "document": {
+        "url": "https://github.com/shitmof/lanse-dafeiyu/blob/e75df1ba829d647f6ce133d03a625893efcabae2/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/shitmof/lanse-dafeiyu/e75df1ba829d647f6ce133d03a625893efcabae2/README.md",
+        "sha256": "338d10a8dbb45dea025b19c0ddb677aea6aef7f4dbe5567245bb8a5dd076fdc3",
+        "gitBlob": "2b46d63f317b3ab42103d419e87bd5e8c2501f5c",
+        "bytes": 6786,
+        "declaredInReadme": false
+      },
+      "artwork": {
+        "url": "https://raw.githubusercontent.com/shitmof/lanse-dafeiyu/e75df1ba829d647f6ce133d03a625893efcabae2/docs/screenshots/home.png",
+        "commit": "e75df1ba829d647f6ce133d03a625893efcabae2",
+        "gitBlob": "b64847916e0e6a23a91f45c06c62893589bf3f83",
+        "sha256": "a2ac348c74d6637325cf3f3239ab763e29e62cb611840d15772754c28b13c531",
+        "bytes": 199251,
+        "treeSha256": "01d4d30c1230eaad8cfda767062b7b2e6e3d656eee47137b3d49230ba0dce837",
+        "treeObservedAt": "2026-12-01T10:35:52.342Z",
+        "observedAt": "2026-12-01T10:36:23.811Z"
+      }
+    },
+    {
+      "id": "tangcaolizhi-dsh-pet-frames",
+      "publication": "https://github.com/tangcaolizhi/DeepSeek/blob/919cae3bd8cf7ce7238ec0987e1076a926e73d2f/README.md",
+      "publisher": "tangcaolizhi",
+      "previousEvidence": "content/research/2026-11-27/tangcaolizhi-dsh-pet-frames.json",
+      "observedAt": "2026-12-01T10:41:06.621Z",
+      "document": {
+        "url": "https://github.com/tangcaolizhi/DeepSeek/blob/919cae3bd8cf7ce7238ec0987e1076a926e73d2f/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/tangcaolizhi/DeepSeek/919cae3bd8cf7ce7238ec0987e1076a926e73d2f/README.md",
+        "sha256": "aa9ba5210bbb5075ac6c350df765dad114b0bbd574995024c421906a79f50097",
+        "gitBlob": "11b01d0d402a6685c533073e00c9a3aa1110db59",
+        "bytes": 15925,
+        "declaredInReadme": false
+      },
+      "artwork": {
+        "url": "https://raw.githubusercontent.com/tangcaolizhi/DeepSeek/919cae3bd8cf7ce7238ec0987e1076a926e73d2f/dsh-pet-deepseek-girl/assets/spritesheet.webp",
+        "commit": "919cae3bd8cf7ce7238ec0987e1076a926e73d2f",
+        "gitBlob": "7b4ce1c8b5c7b8134b4f92106a33d4352985c724",
+        "sha256": "8cf848071bd1be761fe3584cfd98bb002e3bad2be32f25249be59feb575d3767",
+        "bytes": 2698068,
+        "treeSha256": "c536618749295b47122f70c113bbbcd67ddd9fe656ac858b1c3f4feddea4157d",
+        "treeObservedAt": "2026-12-01T10:35:52.455Z",
+        "observedAt": "2026-12-01T10:36:24.181Z"
+      }
+    },
+    {
+      "id": "uknownperson-clawd-pixel-pet",
+      "publication": "https://github.com/UknownPerson/clawd-pixel-codex-pet/blob/902a659d49c91d24040254c76c81e2b5fe6261c1/README.md",
+      "publisher": "UknownPerson",
+      "previousEvidence": "content/research/2026-11-27/uknownperson-clawd-pixel-pet.json",
+      "observedAt": "2026-12-01T10:41:06.874Z",
+      "document": {
+        "url": "https://github.com/UknownPerson/clawd-pixel-codex-pet/blob/902a659d49c91d24040254c76c81e2b5fe6261c1/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/UknownPerson/clawd-pixel-codex-pet/902a659d49c91d24040254c76c81e2b5fe6261c1/README.md",
+        "sha256": "cfb01b6464bdf4d309edd879e82718733b13351cf7df272126c51b3ecc85f1ab",
+        "gitBlob": "30998c239d1209596b29361fc69f779fba1bea64",
+        "bytes": 1908,
+        "declaredInReadme": true
+      },
+      "artwork": {
+        "url": "https://raw.githubusercontent.com/UknownPerson/clawd-pixel-codex-pet/902a659d49c91d24040254c76c81e2b5fe6261c1/preview.png",
+        "commit": "902a659d49c91d24040254c76c81e2b5fe6261c1",
+        "gitBlob": "2a4e8879c90a1245804ef42e51d5c0f68a2da706",
+        "sha256": "c6cdf639f68bf2c3f11827f32d4b4ceeea3dcaaaf58c56e0d5853ab28163d443",
+        "bytes": 18687,
+        "treeSha256": "746e9d47aa532a709937b9b8e077449a04efa33a1bea92de7a656d196c500ec0",
+        "treeObservedAt": "2026-12-01T10:35:53.298Z",
+        "observedAt": "2026-12-01T10:36:24.178Z"
+      }
+    },
+    {
+      "id": "cnbprd-whale-girl-3d-pet",
+      "publication": "https://github.com/cnbprd/WhaleGirlPet/blob/7db57f59bef8bd95daca387832451991e2343152/README.md",
+      "publisher": "cnbprd",
+      "previousEvidence": "content/research/2026-11-27/cnbprd-whale-girl-3d-pet.json",
+      "observedAt": "2026-12-01T10:41:07.093Z",
+      "document": {
+        "url": "https://github.com/cnbprd/WhaleGirlPet/blob/7db57f59bef8bd95daca387832451991e2343152/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/cnbprd/WhaleGirlPet/7db57f59bef8bd95daca387832451991e2343152/README.md",
+        "sha256": "e3642426626471194fc4ec3510b2d888285e76c6fe2b3451bd0a22f959b4e4f1",
+        "gitBlob": "59e9b30c042c82273ca780979914df5d4834a95d",
+        "bytes": 14356,
+        "declaredInReadme": false
+      },
+      "artwork": {
+        "url": "https://raw.githubusercontent.com/cnbprd/WhaleGirlPet/7db57f59bef8bd95daca387832451991e2343152/docs/anim_v311_preview.png",
+        "commit": "7db57f59bef8bd95daca387832451991e2343152",
+        "gitBlob": "c5d7bb8276212216824feaa886cb875cf61c0f28",
+        "sha256": "6954b557ccf98a34f5f919c668bb94b99070f47187e958c0820d10466c2b106c",
+        "bytes": 297663,
+        "treeSha256": "558ebfd13103cd0e3f8e498ad2e85840e71ffc1f83d71f5f4cd38ff3039d6486",
+        "treeObservedAt": "2026-12-01T10:35:54.128Z",
+        "observedAt": "2026-12-01T10:36:25.200Z"
+      }
+    },
+    {
+      "id": "dayun-dsti-whale-personality-quiz",
+      "publication": "https://github.com/dayun-cloud/DSTI/blob/c381a558bfb51e22129055f626cc9d787a8f45fd/README.md",
+      "publisher": "dayun-cloud",
+      "previousEvidence": "content/research/2026-11-25/dayun-dsti-whale-personality-quiz.json",
+      "observedAt": "2026-12-01T10:41:07.474Z",
+      "document": {
+        "url": "https://github.com/dayun-cloud/DSTI/blob/c381a558bfb51e22129055f626cc9d787a8f45fd/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/dayun-cloud/DSTI/c381a558bfb51e22129055f626cc9d787a8f45fd/README.md",
+        "sha256": "eb07f9ca96f61e2a7340ca1af475ba3357b96f9261272e28aad7c5d38227ee4d",
+        "gitBlob": "d7f11994db80399b72311c45a3d74df8914d210b",
+        "bytes": 2844,
+        "declaredInReadme": false
+      },
+      "artwork": {
+        "url": "https://raw.githubusercontent.com/dayun-cloud/DSTI/c381a558bfb51e22129055f626cc9d787a8f45fd/src/assets/images/hero-mascot.webp",
+        "commit": "c381a558bfb51e22129055f626cc9d787a8f45fd",
+        "gitBlob": "3ad885b5404d5c788d24e0470ad5b8b996ca0695",
+        "sha256": "d01795461dd370f2a3831705f40de91caf703d015879ff0d632ea99654427332",
+        "bytes": 127068,
+        "treeSha256": "91c82d10eaddeaaec59d6a7c58cb6aa8a48c5aa27ea7470ab8d7d82500531d50",
+        "treeObservedAt": "2026-12-01T10:35:55.122Z",
+        "observedAt": "2026-12-01T10:36:24.916Z"
+      }
+    },
+    {
+      "id": "flynn-claudia-desktop-pet-mac",
+      "publication": "https://github.com/FLynn1213/claudia-pet-mac/blob/0b87dbdfd1c364f001068997b0e689c9e558fac4/mac/README.md",
+      "publisher": "FLynn1213",
+      "previousEvidence": "content/research/2026-11-26/flynn-claudia-desktop-pet-mac.json",
+      "observedAt": "2026-12-01T10:41:08.603Z",
+      "document": {
+        "url": "https://github.com/FLynn1213/claudia-pet-mac/blob/0b87dbdfd1c364f001068997b0e689c9e558fac4/mac/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/FLynn1213/claudia-pet-mac/0b87dbdfd1c364f001068997b0e689c9e558fac4/mac/README.md",
+        "sha256": "25dc4385f3de3da11d12dc3d37dabf7ab7d261662cad7113b424bfc79fc1df50",
+        "gitBlob": "262225274aaeda50c3eb2801487ddc2830babeaf",
+        "bytes": 5393,
+        "declaredInReadme": false
+      },
+      "artwork": {
+        "url": "https://raw.githubusercontent.com/FLynn1213/claudia-pet-mac/0b87dbdfd1c364f001068997b0e689c9e558fac4/characters/claude/portrait-card.webp",
+        "commit": "0b87dbdfd1c364f001068997b0e689c9e558fac4",
+        "gitBlob": "0d0ca6dd7826cb615af13005b381b54a977544c5",
+        "sha256": "2266cdc21f1e18f86e2a3041e22962b5b84ad945450323711f08819f1cadec7a",
+        "bytes": 38862,
+        "treeSha256": "fce32cc86144b36b984a9d136522f0aaf81d4601dc5926f998bc359faef6ce41",
+        "treeObservedAt": "2026-12-01T10:35:55.839Z",
+        "observedAt": "2026-12-01T10:36:25.484Z"
+      }
+    },
+    {
+      "id": "chibi-mcp-local-machine-mood",
+      "publication": "https://github.com/soccz/chibi-mcp/blob/b92d3574152081210b1a82471d074715e811e09f/README.md",
+      "publisher": "soccz",
+      "previousEvidence": "content/research/2026-11-27/chibi-mcp-local-machine-mood.json",
+      "observedAt": "2026-12-01T10:41:08.368Z",
+      "document": {
+        "url": "https://github.com/soccz/chibi-mcp/blob/b92d3574152081210b1a82471d074715e811e09f/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/soccz/chibi-mcp/b92d3574152081210b1a82471d074715e811e09f/README.md",
+        "sha256": "078f3f37a0ee8c3c267bc4cc5a78848d3961380799db40602f54e2df47a02568",
+        "gitBlob": "bf032a1a0c98009dafa16620c73562d3e964b6fa",
+        "bytes": 17455,
+        "declaredInReadme": true
+      },
+      "artwork": {
+        "url": "https://raw.githubusercontent.com/soccz/chibi-mcp/b92d3574152081210b1a82471d074715e811e09f/docs/screenshots/option-showcase.png",
+        "commit": "b92d3574152081210b1a82471d074715e811e09f",
+        "gitBlob": "57625f91e5100703b364c166f6a9624212a4e730",
+        "sha256": "3e9fa5dc50e522434ef74436f3460d6cc0bd9e479cf15b0fab0279ae6e1f84f4",
+        "bytes": 119024,
+        "treeSha256": "63350d7ddeabd161a220015a8c6f535d30dda787898611dab89e45424c2f173c",
+        "treeObservedAt": "2026-12-01T10:35:58.214Z",
+        "observedAt": "2026-12-01T10:36:25.987Z"
+      }
+    },
+    {
+      "id": "wxheart-gpt-dragon-pet",
+      "publication": "https://github.com/wxheart2002/GPT-Dragon-Pet/blob/7958411b30bdb698abc092e4174901d7ddb47806/README.md",
+      "publisher": "wxheart2002",
+      "previousEvidence": "content/research/2026-11-20/wxheart-gpt-dragon-pet.json",
+      "observedAt": "2026-12-01T10:41:08.416Z",
+      "document": {
+        "url": "https://github.com/wxheart2002/GPT-Dragon-Pet/blob/7958411b30bdb698abc092e4174901d7ddb47806/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/wxheart2002/GPT-Dragon-Pet/7958411b30bdb698abc092e4174901d7ddb47806/README.md",
+        "sha256": "7cb6f2e22d38626d43c5b35d7e24e6465fa8e837e659ec6502226e9e6f35f392",
+        "gitBlob": "6c3eb57705ed7d146e3ab6d432a518fcea8e3df7",
+        "bytes": 8138,
+        "declaredInReadme": false
+      },
+      "artwork": {
+        "url": "https://raw.githubusercontent.com/wxheart2002/GPT-Dragon-Pet/7958411b30bdb698abc092e4174901d7ddb47806/docs/preview/gentle-actions-preview.png",
+        "commit": "7958411b30bdb698abc092e4174901d7ddb47806",
+        "gitBlob": "e6649218c1f701550a7c013a9886dbd2fd91c22c",
+        "sha256": "5d6ba362a00050ae52472684fc3c57ec2c066ba1ea773c10ac6778be24ccd7b7",
+        "bytes": 631445,
+        "treeSha256": "7f26b45a98bb1ed78979fde7207512899556e50b4d3623fcc6ed2afd9263e3ee",
+        "treeObservedAt": "2026-12-01T10:35:58.752Z",
+        "observedAt": "2026-12-01T10:36:27.148Z"
+      }
+    },
+    {
+      "id": "voyid-whale-codex-sprite-adaptation",
+      "publication": "https://github.com/voyid/codex-pet-deepseek-whale/blob/0be8e52c5fa493d268e6930c8cce30225a1ac5a3/README.md",
+      "publisher": "voyid",
+      "previousEvidence": "content/research/2026-11-27/voyid-whale-codex-sprite-adaptation.json",
+      "observedAt": "2026-12-01T10:42:09.465Z",
+      "document": {
+        "url": "https://github.com/voyid/codex-pet-deepseek-whale/blob/0be8e52c5fa493d268e6930c8cce30225a1ac5a3/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/voyid/codex-pet-deepseek-whale/0be8e52c5fa493d268e6930c8cce30225a1ac5a3/README.md",
+        "sha256": "8d950f764bb13948c91ddd703f209dd2599d918e084bb939e7ae55fba4257ee5",
+        "gitBlob": "6338d62c2ca597e7e141ac8544d2d82a476bf731",
+        "bytes": 5176,
+        "declaredInReadme": true,
+        "method": "GitHub Contents API pinned response decoded from base64"
+      },
+      "artwork": {
+        "url": "https://raw.githubusercontent.com/voyid/codex-pet-deepseek-whale/0be8e52c5fa493d268e6930c8cce30225a1ac5a3/assets/preview-animated.gif",
+        "commit": "0be8e52c5fa493d268e6930c8cce30225a1ac5a3",
+        "gitBlob": "4dab208c2495d14e1807d496da6543811752bfa7",
+        "sha256": "b41086e9acd00b3b0bed73390a73dcbfcf4e5d5a89e86121e62a7ddaac727566",
+        "bytes": 540809,
+        "treeSha256": "780eb89bee1b7d3d4fb34d091a13b5d0b822884add7fbb6a0b4911b0b8463552",
+        "treeObservedAt": "2026-12-01T10:35:48.651Z",
+        "observedAt": "2026-12-01T10:36:21.850Z"
+      }
+    },
+    {
+      "id": "pcyblurf-dsh-fish-buddy",
+      "publication": "https://github.com/PCYBlurF/dsh-fish-buddy/blob/890322b2d346fdb20a2a441a1b87d742c0f806aa/README.md",
+      "publisher": "PCYBlurF",
+      "previousEvidence": "content/research/2026-11-27/pcyblurf-dsh-fish-buddy.json",
+      "observedAt": "2026-12-01T10:42:10.909Z",
+      "document": {
+        "url": "https://github.com/PCYBlurF/dsh-fish-buddy/blob/890322b2d346fdb20a2a441a1b87d742c0f806aa/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/PCYBlurF/dsh-fish-buddy/890322b2d346fdb20a2a441a1b87d742c0f806aa/README.md",
+        "sha256": "ed4288d88ed31390e88c240a110924d408a5ff963942f118b8c1c0c8b8987708",
+        "gitBlob": "2ccc153ea31194105b1cd76dd63ec74fd00334fb",
+        "bytes": 15418,
+        "declaredInReadme": false,
+        "method": "GitHub Contents API pinned response decoded from base64"
+      },
+      "artwork": {
+        "url": "https://raw.githubusercontent.com/PCYBlurF/dsh-fish-buddy/890322b2d346fdb20a2a441a1b87d742c0f806aa/promo/cover-v0.1.22.png",
+        "commit": "890322b2d346fdb20a2a441a1b87d742c0f806aa",
+        "gitBlob": "d1a518a5a8b8efd76f756a7a3acfa276e7a63cdb",
+        "sha256": "65359fada868e862874cf3c6401e1441832f887c47482dec3a5635147f99cc45",
+        "bytes": 2035359,
+        "treeSha256": "3fce2826a2a507d9044f7d9b7a153d7059ccdb33f14d470ccc679ecaa5f0b806",
+        "treeObservedAt": "2026-12-01T10:35:52.128Z",
+        "observedAt": "2026-12-01T10:36:23.508Z"
+      }
+    }
+  ]
+}
