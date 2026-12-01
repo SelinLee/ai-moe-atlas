@@ -493,6 +493,20 @@ for (const cover of uploadCovers.githubCovers) {
     if (!matches) {
       throw new Error('GitHub preview differs from the retained project artwork: '+cover.publication);
     }
+    if (preview && cover.imageDeclaration!==undefined) {
+      const document=source.document;
+      const earlier=await readEvidence(record.evidence,resourceRoot);
+      if (observation.method!=='isolated-headless-google-chrome' ||
+          source.earlierEvidence?.path!==record.evidence.path || source.earlierEvidence.sha256!==record.evidence.sha256 ||
+          document?.url!==record.url || document.rawUrl!==rawReadme ||
+          document.commit!==commit || document.httpStatus!==200 ||
+          !/^[a-f0-9]{40}$/.test(document.gitBlobSha) || !digestPattern.test(document.sha256) ||
+          !hasRetainedFile(earlier,[rawReadme],document.sha256,document.gitBlobSha) ||
+          !Number.isSafeInteger(source.declaration?.line) || source.declaration.line<=0 ||
+          source.declaration.text!==cover.imageDeclaration || !githubCoverDeclarationMatches(cover,rawReadme)) {
+        throw new Error('GitHub preview differs from the retained README declaration: '+cover.publication);
+      }
+    }
     if (icon || cover.sourceUrl!==undefined) {
       const document=source?.document;
       const declaration=source?.declaration;
@@ -647,6 +661,43 @@ async function matchesProjectPublication(cover, record) {
     const retained=await readEvidence(record.evidence,resourceRoot);
     const creator=retained.creatorPost;
     const video=recordsByUrl.get(cover.sourceUrl);
+    const document=source.document;
+    const image=source.image;
+    if (document.url!==cover.sourceUrl ||
+        source.earlierEvidence?.path!==record.evidence.path || source.earlierEvidence.sha256!==record.evidence.sha256 ||
+        document.bvid!==cover.bvid || document.publisher!==cover.publisher || document.publisherId!==cover.publisherId ||
+        document.requestUrl!==`https://api.bilibili.com/x/web-interface/view/detail?bvid=${cover.bvid}` ||
+        document.observedAt!==cover.observedAt || document.httpStatus!==cover.httpStatus ||
+        image.observedAt!==cover.imageObservedAt || image.httpStatus!==cover.imageHttpStatus) return false;
+
+    if (cover.sourceRole==='original-competition-video' || cover.sourceRole==='model-original-release') {
+      const imageId=cover.imageUrl.match(/^https:\/\/i\d+\.hdslb\.com\/bfs\/archive\/([a-f0-9]{40})\.(?:png|jpe?g|webp)$/)?.[1];
+      if (document.code!==0 || document.declaredImage!==cover.imageUrl || document.title!==cover.title ||
+          !imageId || image.sha1!==imageId || image.width!==cover.width || image.height!==cover.height ||
+          cover.sourceUrl!==`https://www.bilibili.com/video/${cover.bvid}/`) return false;
+    }
+    if (cover.sourceRole==='original-competition-video') {
+      const original=retained.originalVideo;
+      return original?.url===cover.sourceUrl && original.bvid===cover.bvid && original.publisher===cover.publisher &&
+        original.publisherId===cover.publisherId && original.title===document.title;
+    }
+    if (cover.sourceRole==='model-original-release') {
+      const pack=retained.archiveTerms;
+      const linked=source.linkedRelease;
+      if (video?.category!=='sources' || video.publisher!==cover.publisher ||
+          !video.relations.some(link=>link.role==='packaged-terms' && link.url===record.url) ||
+          linked?.originalRecord!==video.id || linked.originalEvidence?.path!==video.evidence.path ||
+          linked.originalEvidence.sha256!==video.evidence.sha256 ||
+          pack?.releaseUrl!==record.url || linked.releaseUrl!==pack.releaseUrl ||
+          linked.archiveUrl!==pack.archiveUrl || linked.archiveSha256!==pack.archiveSha256 ||
+          !digestPattern.test(linked.archiveSha256) || !matchesRegisteredVideoCover(cover)) return false;
+      const original=await readEvidence(video.evidence,resourceRoot);
+      return original.url===cover.sourceUrl && original.archiveTerms?.archiveUrl===pack.archiveUrl &&
+        original.archiveTerms.archiveSha256===pack.archiveSha256 &&
+        original.metadata?.bvid===cover.bvid && original.metadata.owner?.mid===cover.publisherId &&
+        original.metadata.owner.name===cover.publisher && original.metadata.title===document.title;
+    }
+
     const profile=`https://space.bilibili.com/${cover.publisherId}`;
     const creatorVideo=cover.sourceRole==='creator-publication' && creator?.url===cover.sourceUrl &&
       creator.bvid===cover.bvid && creator.publisher===cover.publisher && creator.profile===profile;
@@ -662,14 +713,8 @@ async function matchesProjectPublication(cover, record) {
       row.bvid===cover.bvid && row.title===source.document.title &&
       row.publisher===cover.publisher && row.publisherId===cover.publisherId && row.httpStatus===200 &&
       row.query===`https://api.bilibili.com/x/web-interface/view?bvid=${cover.bvid}` && digestPattern.test(row.bodySha256));
-    return (creatorVideo || originalMv || uploaderVideo || verifiedVideo) && source.document.url===cover.sourceUrl &&
-      source.earlierEvidence?.path===record.evidence.path && source.earlierEvidence.sha256===record.evidence.sha256 &&
+    return (creatorVideo || originalMv || uploaderVideo || verifiedVideo) &&
       video?.category==='animation' && video.bvid===cover.bvid && video.publisher===cover.publisher &&
-      source.document.bvid===cover.bvid && source.document.publisher===cover.publisher &&
-      source.document.publisherId===cover.publisherId &&
-      source.document.requestUrl===`https://api.bilibili.com/x/web-interface/view/detail?bvid=${cover.bvid}` &&
-      source.document.observedAt===cover.observedAt && source.document.httpStatus===cover.httpStatus &&
-      source.image.observedAt===cover.imageObservedAt && source.image.httpStatus===cover.imageHttpStatus &&
       matchesRegisteredVideoCover(cover);
   }
 

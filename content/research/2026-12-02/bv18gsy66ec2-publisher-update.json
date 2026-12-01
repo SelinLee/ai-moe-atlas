@@ -1,0 +1,26 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-01T17:43:52.751Z",
+  "url": "https://www.bilibili.com/video/BV18GsY66EC2/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV18GsY66EC2",
+  "code": 0,
+  "metadata": {
+    "bvid": "BV18GsY66EC2",
+    "title": "和AI娘们来一场说走就走的旅行吧",
+    "owner": {
+      "name": "高锰酸猫",
+      "mid": 38332483
+    },
+    "pubdate": 1795097822,
+    "duration": 198
+  },
+  "previousEvidence": {
+    "path": "content/research/2026-11-22/bv18gsy66ec2-publisher-update.json",
+    "sha256": "e8debb43c3c9c185fd552ac3973fc53464b6912e98f29dcdfe3a8bc04937fff0",
+    "kind": "browser-metadata-extract"
+  },
+  "previousPublisher": "猫猫鱼团",
+  "sourceSha256": "0e5a5eb1dd446c0cda4bfb3e6b006f496e736c26941528fcd2a3a0038774e20a",
+  "descriptionSha256": "fdc04e62e8654d51c327c0a1c93979f2b6b08e4beb40e7d84e4e01ced0b4e5ec"
+}

@@ -638,6 +638,8 @@ MiMo のウサギメイド、ApprenTice の Gemini ちび猫娘の改変画、Sh
 
 既存の出典4件に画像リンクを追加しました。ZipZipPipe のクジラ娘のアーカイブ画像、風霜秋雨の「对不起，我不记得了」と冬冰の「为什么你能带个盆进来」の原投稿カバー、Microsoft の公式発表記事に掲載された Mico の画像です。前回1301〜1400位の100件はすべて累計いいね数を更新しました。候補17件は確認待ちです。 [画像と出典](content/research/2026-12-02/archive-frame-mv-and-official-launch-covers.json) · [いいねの観測記録](content/research/2026-12-02/bilibili-cumulative-likes-ranks-1301-1400.json)
 
+既存の出典3件に画像リンクを追加しました。青い大肥魚アーカイブのヘッダー、AI 娘アリーナ第7話の原投稿カバー、神宫凉子の DeepSeek-chan Live2D 公開動画の原投稿カバーです。前回1401〜1500位の累計いいね数をすべて更新し、同一のアカウント ID から高锰酸猫の現在の表示名も確認しました。候補17件は確認待ちです。 [画像と出典](content/research/2026-12-02/archive-header-arena-and-live2d-covers.json) · [いいねの観測記録](content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json) · [投稿者名の確認](content/research/2026-12-02/bv18gsy66ec2-publisher-update.json)
+
 LingChat など3件を追加。棉花糖の項目を独自描画ステージの v1.0.0 へ更新。 [LingChat](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#lingchat-interactive-story-companion) · [棉花糖 v1.0.0](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#dsh-desktop-petbox)
 
 デスクトップマスコットとホストを8件追加し、上位15件を再確認。すみっこマスコット、chibi-mcp、初音ミクの画像条件を案内。 [すみっこ · 同梱キャラクター](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#sumikko-mascot-character-parts) · [chibi-mcp · 画像利用条件](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#chibi-mcp-local-machine-mood)

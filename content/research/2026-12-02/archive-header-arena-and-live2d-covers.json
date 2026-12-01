@@ -1,0 +1,142 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "scope": "The archive header is declared by the pinned project README. The competition cover is the organizer’s original episode-seven upload. The Live2D cover comes from the creator’s release video linked to the audited distribution package.",
+  "projects": [
+    {
+      "id": "blue-fish-archive-index",
+      "publication": "https://github.com/EDMOK/blue-fish-archive/blob/40789a1e8a641bdb00906cd8d989127e118383aa/README.md",
+      "publisher": "EDMOK",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-08/blue-fish-archive-index.json",
+        "sha256": "88a93fa96099fc8f70c7ff1a5b5d2d3c55539e5163a47652b3c18df645c67c5b",
+        "kind": "browser-metadata-extract"
+      },
+      "kind": "project-preview",
+      "document": {
+        "path": "README.md",
+        "url": "https://github.com/EDMOK/blue-fish-archive/blob/40789a1e8a641bdb00906cd8d989127e118383aa/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/EDMOK/blue-fish-archive/40789a1e8a641bdb00906cd8d989127e118383aa/README.md",
+        "commit": "40789a1e8a641bdb00906cd8d989127e118383aa",
+        "observedAt": "2026-12-01T17:44:39.203Z",
+        "httpStatus": 200,
+        "sha256": "8aee6c031083b5211967d2d4dc772e810501823bece2659a40010320e0cf3748",
+        "gitBlobSha": "257be5846795e83008f35bae624383428114a18b",
+        "bytes": 5607
+      },
+      "declaration": {
+        "line": 4,
+        "text": "    <img src=\"assets/og-card.png\" alt=\"蓝色大肥鱼档案馆 · 鲸鱼娘 DeepSeek 同人表情包\" width=\"100%\" />"
+      },
+      "rightsNote": {
+        "line": 127,
+        "text": "本站为非官方同人整理项目，不代表任何官方立场。立绘及表情包的相关权利归原作者和各自创作者所有。如有版权或展示问题，请联系网站作者处理。"
+      },
+      "designCredits": [
+        "上善无形",
+        "ZipZipPipe"
+      ],
+      "image": {
+        "path": "assets/og-card.png",
+        "url": "https://raw.githubusercontent.com/EDMOK/blue-fish-archive/40789a1e8a641bdb00906cd8d989127e118383aa/assets/og-card.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T17:44:39.504Z",
+        "sha256": "9d4553d5fd5d5153a0ef0e760f9d71bf44ee9f5b2c2e318e2fc271d83de0c71b",
+        "gitBlobSha": "253380cdfced3841194fdbef0c400fa2da5596d4",
+        "bytes": 215954,
+        "width": 1200,
+        "height": 630,
+        "format": "png"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "meow-ai-arena-round-seven-rules",
+      "publication": "https://github.com/chen-006/meow-ai-arena/blob/2dd53d8c5cdff11ee3569a154a85666faf8ffb20/README.md",
+      "publisher": "chen-006",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-27/meow-ai-arena-round-seven-rules.json",
+        "sha256": "de807d80b1c62b4d35082f4f74965a7ef348a743f7b450ce883de07d097083e2",
+        "kind": "browser-metadata-extract"
+      },
+      "kind": "creator-video-cover",
+      "sourceRole": "original-competition-video",
+      "sourceUrl": "https://www.bilibili.com/video/BV1pJnB6iEd7/",
+      "document": {
+        "url": "https://www.bilibili.com/video/BV1pJnB6iEd7/",
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1pJnB6iEd7",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T17:44:43.232Z",
+        "sha256": "fdb05fc6535cfd4124362fd58656f6ad21fb77f51d8087d8d33fa92ade7264ea",
+        "code": 0,
+        "bvid": "BV1pJnB6iEd7",
+        "publisher": "喵了个猫了个咪了个猫",
+        "publisherId": 3747560994900534,
+        "title": "9 个冷门 AI 挑战擂主豆包：写程序对打 + 改屎山代码，谁是区王？｜AI 算法对抗大赛 第 7 集 · 区王争霸赛",
+        "declaredImage": "https://i2.hdslb.com/bfs/archive/9e16d0721f9f5b9bef08ad8e351c5c3b9269dd0c.jpg",
+        "pubdate": 1792585875
+      },
+      "image": {
+        "url": "https://i2.hdslb.com/bfs/archive/9e16d0721f9f5b9bef08ad8e351c5c3b9269dd0c.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T17:44:44.748Z",
+        "sha256": "0d5c4673eb2ca1ace8750963d722826116e20ea2de7ac1c3e2836f800ab3132e",
+        "sha1": "9e16d0721f9f5b9bef08ad8e351c5c3b9269dd0c",
+        "bytes": 397619,
+        "width": 1920,
+        "height": 1080,
+        "format": "jpeg"
+      }
+    },
+    {
+      "id": "deepseek-chan-packaged-terms",
+      "publication": "https://github.com/hjw200775-ops/dsh-live2d-pet/releases/tag/v0.6.5",
+      "publisher": "hjw200775-ops",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-07/deepseek-chan-packaged-terms.json",
+        "sha256": "2279bc7fc45975fc8e16234c9ff85866ab781586d598d0a7cd1e7f4fc7f2dcd3",
+        "kind": "browser-metadata-extract"
+      },
+      "kind": "creator-video-cover",
+      "sourceRole": "model-original-release",
+      "sourceUrl": "https://www.bilibili.com/video/BV1KmxY66EZ3/",
+      "linkedRelease": {
+        "originalRecord": "kamiya-deepseek-live2d-release",
+        "originalEvidence": {
+          "path": "content/research/2026-11-27/kamiya-live2d-distribution-chain.json",
+          "sha256": "004d988065eef7668d0ca2da49eec2fa9f36b1c3da0d9840faa9ba0bcd340ed8",
+          "kind": "browser-metadata-extract"
+        },
+        "releaseUrl": "https://github.com/hjw200775-ops/dsh-live2d-pet/releases/tag/v0.6.5",
+        "archiveUrl": "https://github.com/hjw200775-ops/dsh-live2d-pet/releases/download/v0.6.5/DeepSeek-chan_model_for_dsh-live2d-pet_v1.zip",
+        "archiveSha256": "e661bad675bc1d29213b2906dde8a1e1069ee5b721e9c06a71b6e9317db892bc"
+      },
+      "document": {
+        "url": "https://www.bilibili.com/video/BV1KmxY66EZ3/",
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1KmxY66EZ3",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T17:44:43.345Z",
+        "sha256": "8fddbb9d75a1370347f229cdd67584db812de6d5faa288cf30a7b2c51d27b1bb",
+        "code": 0,
+        "bvid": "BV1KmxY66EZ3",
+        "publisher": "神宫凉子",
+        "publisherId": 13737731,
+        "title": "【免费live2D模型】大肥鱼人手一只的时代到了！？｜Deepseek小鲸鱼｜连带psd一起分享！",
+        "declaredImage": "https://i1.hdslb.com/bfs/archive/f5810cc265d150546ec5600af0247671ab9ceacc.jpg",
+        "pubdate": 1793343600
+      },
+      "image": {
+        "url": "https://i1.hdslb.com/bfs/archive/f5810cc265d150546ec5600af0247671ab9ceacc.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T17:44:44.826Z",
+        "sha256": "f7a41c4a26741cf5d54c5bc1e9adcb095bb24396c8b7ae4a97d325ea438390f7",
+        "sha1": "f5810cc265d150546ec5600af0247671ab9ceacc",
+        "bytes": 351734,
+        "width": 2560,
+        "height": 1440,
+        "format": "jpeg"
+      }
+    }
+  ]
+}

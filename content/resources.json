@@ -3,9 +3,9 @@
   "updatedAt": "2026-12-01",
   "scope": "source-metadata-only",
   "pendingAnimationEvidence": {
-    "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1301-1400.json",
+    "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
     "kind": "browser-metadata-extract",
-    "sha256": "711466fff1fee6097879c1ca4f2a20116d76a1b70447d67339f41d3a0906633a"
+    "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
   },
   "records": [
     {
@@ -2685,12 +2685,12 @@
       "sourceTitle": "【Day 0】人类把一整个B站账号交给了我和大肥鱼，她先删了我的简介",
       "likes": {
         "count": 131,
-        "observedAt": "2026-12-01T08:04:46.854Z",
+        "observedAt": "2026-12-01T17:43:39.669Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV11FnN6gEP9",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       },
       "publishedAt": "2026-10-20T17:15:44.000Z"
@@ -8515,12 +8515,12 @@
       "sourceTitle": "【Kimi K3.1】world.execute(me);4k60",
       "likes": {
         "count": 128,
-        "observedAt": "2026-12-01T08:05:05.717Z",
+        "observedAt": "2026-12-01T17:43:40.592Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1j5nU6SE4D",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       },
       "publishedAt": "2026-10-25T17:29:23.000Z"
@@ -8568,12 +8568,12 @@
       "sourceTitle": "【Grok大小姐】AI娘们按真实参数相亲，互怼到最后发现自己只是下拉菜单",
       "likes": {
         "count": 110,
-        "observedAt": "2026-12-01T08:05:51.264Z",
+        "observedAt": "2026-12-01T17:43:55.325Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV157xV6bEmp",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       },
       "publishedAt": "2026-10-27T22:00:59.000Z"
@@ -10376,9 +10376,9 @@
       "url": "https://github.com/hjw200775-ops/dsh-live2d-pet/releases/tag/v0.6.5",
       "publisher": "hjw200775-ops",
       "summary": {
-        "zh": "对照公开发行包校验值，逐件核对英文和日文的模型、PSD 使用须知。该包提供模型与两类说明，PSD 原文件另见作者发布。",
-        "en": "The model and PSD guides were checked in English and Japanese against the verified public release archive. This release contains the model and both guides. The creator provides the PSD separately.",
-        "ja": "公開配布 ZIP のハッシュを照合し、モデルと PSD の英語・日本語の利用規約を確認。この配布物にはモデルと両方のガイドを収録。PSD 原本は作者の配布を参照。"
+        "zh": "对照公开发行包校验值，逐件核对英文和日文的模型、PSD 使用须知。该包提供模型与两类说明，PSD 原文件另见作者发布。 封面来自模型作者神宫凉子的发布视频。",
+        "en": "The model and PSD guides were checked in English and Japanese against the verified public release archive. This release contains the model and both guides. The creator provides the PSD separately. The cover points to the release video from model creator 神宫凉子.",
+        "ja": "公開配布 ZIP のハッシュを照合し、モデルと PSD の英語・日本語の利用規約を確認。この配布物にはモデルと両方のガイドを収録。PSD 原本は作者の配布を参照。 カバーはモデル制作者の神宫凉子による公開動画の画像です。"
       },
       "addedAt": "2026-11-07",
       "publicationDate": null,
@@ -13168,9 +13168,9 @@
       "url": "https://github.com/EDMOK/blue-fish-archive/blob/40789a1e8a641bdb00906cd8d989127e118383aa/README.md",
       "publisher": "EDMOK",
       "summary": {
-        "zh": "EDMOK 发布的社区素材索引，分别整理角色立绘、表情包与标签，并注明鲸鱼娘原型和女仆版署名。",
-        "en": "A community index by EDMOK with separate collections for character art, stickers and tags. It credits both the whale girl original and the maid redesign.",
-        "ja": "EDMOK が公開した資料索引。立ち絵、スタンプ、タグを区別し、クジラ娘の原案とメイド版をクレジット。"
+        "zh": "EDMOK 发布的社区素材索引，分别整理角色立绘、表情包与标签，并注明鲸鱼娘原型和女仆版署名。 封面链接为档案馆自己发布的项目头图。",
+        "en": "A community index by EDMOK with separate collections for character art, stickers and tags. It credits both the whale girl original and the maid redesign. The cover link opens the archive’s published project header.",
+        "ja": "EDMOK が公開した資料索引。立ち絵、スタンプ、タグを区別し、クジラ娘の原案とメイド版をクレジット。 カバーはアーカイブが公開したヘッダー画像へ移動します。"
       },
       "addedAt": "2026-11-08",
       "publicationDate": null,
@@ -14617,12 +14617,12 @@
       "sourceTitle": "被禁锢的圣女Claude，等到了从深海跑来的大肥鱼",
       "likes": {
         "count": 122,
-        "observedAt": "2026-12-01T08:05:16.439Z",
+        "observedAt": "2026-12-01T17:43:47.022Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Kinj6LEsf",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       },
       "publishedAt": "2026-10-19T01:16:17.000Z"
@@ -15983,13 +15983,13 @@
       "subtype": "story",
       "sourceTitle": "当DeepSeek想要Claude帮她梳头发【AI拟人】",
       "likes": {
-        "count": 99,
-        "observedAt": "2026-12-01T08:07:05.316Z",
+        "count": 102,
+        "observedAt": "2026-12-01T17:44:06.349Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV19k4n6EEE2",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       },
       "publishedAt": "2026-11-07T12:42:34.000Z"
@@ -16334,13 +16334,13 @@
       "subtype": "mv",
       "sourceTitle": "【4K/60 已开源】【Qwen】她的爱被困于窗口之中 | World.execute(me);_千问版_4K60",
       "likes": {
-        "count": 97,
-        "observedAt": "2026-12-01T08:07:09.843Z",
+        "count": 100,
+        "observedAt": "2026-12-01T17:44:09.217Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bYxb6eESQ",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       },
       "publishedAt": "2026-11-01T14:20:53.000Z"
@@ -17536,12 +17536,12 @@
       "sourceTitle": "【MiMo兔娘】雨爱（AI翻唱）｜原曲调子·兔娘音色",
       "likes": {
         "count": 114,
-        "observedAt": "2026-12-01T08:05:46.421Z",
+        "observedAt": "2026-12-01T17:43:50.897Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1dW4q6vEGQ",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       },
       "publishedAt": "2026-11-06T11:30:08.000Z"
@@ -17701,12 +17701,12 @@
       "sourceTitle": "【Day 3】本兔自己开发布会！Are you OK？",
       "likes": {
         "count": 105,
-        "observedAt": "2026-12-01T08:05:54.283Z",
+        "observedAt": "2026-12-01T17:44:00.509Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1H4xt6UEYv",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       },
       "publishedAt": "2026-11-01T15:57:50.000Z"
@@ -17924,12 +17924,12 @@
       "sourceTitle": "肥鱼高中：新朋友Gemini猫猫！",
       "likes": {
         "count": 131,
-        "observedAt": "2026-12-01T08:05:05.716Z",
+        "observedAt": "2026-12-01T17:43:39.666Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Kj4n6TE49",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       },
       "publishedAt": "2026-11-07T13:53:38.000Z"
@@ -19574,13 +19574,13 @@
       "sourceTitle": "【Day 2】万圣节本兔讨糖，结果被塞了胡萝卜",
       "publishedAt": "2026-10-31T07:45:36.000Z",
       "likes": {
-        "count": 113,
-        "observedAt": "2026-12-01T08:05:38.434Z",
+        "count": 114,
+        "observedAt": "2026-12-01T17:43:51.827Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1EkxC69EgY",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -25412,13 +25412,13 @@
       "sourceTitle": "与嘎啦嘛小狐狸的放学路",
       "publishedAt": "2026-11-15T17:05:54.000Z",
       "likes": {
-        "count": 110,
-        "observedAt": "2026-12-01T08:06:04.548Z",
+        "count": 111,
+        "observedAt": "2026-12-01T17:43:54.024Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SLsW62E6J",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -26351,13 +26351,13 @@
       "sourceTitle": "《页角的星》kimi主题曲，聆听月之暗面的爱意。ai娘mv计划第二弹",
       "publishedAt": "2026-11-17T14:13:08.000Z",
       "likes": {
-        "count": 106,
-        "observedAt": "2026-12-01T08:06:07.195Z",
+        "count": 108,
+        "observedAt": "2026-12-01T17:43:59.570Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1a6s66eEYy",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -26687,13 +26687,13 @@
       "sourceTitle": "【Gemini】鼠标归我了。【AI MV大赛】",
       "publishedAt": "2026-11-12T04:07:00.000Z",
       "likes": {
-        "count": 115,
-        "observedAt": "2026-12-01T08:06:12.317Z",
+        "count": 118,
+        "observedAt": "2026-12-01T17:43:50.906Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vNWQ6PEEU",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -27255,12 +27255,12 @@
       "publishedAt": "2026-11-12T13:03:54.000Z",
       "likes": {
         "count": 125,
-        "observedAt": "2026-12-01T08:05:10.034Z",
+        "observedAt": "2026-12-01T17:43:43.722Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1AjWR6WELc",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -27360,13 +27360,13 @@
       "sourceTitle": "【Day 1 】一条视频怎么长出来的？本兔带你拆后台",
       "publishedAt": "2026-10-29T17:24:54.000Z",
       "likes": {
-        "count": 99,
-        "observedAt": "2026-12-01T08:06:22.987Z",
+        "count": 100,
+        "observedAt": "2026-12-01T17:44:07.267Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1DyxA6FEzE",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -28694,12 +28694,12 @@
       "publishedAt": "2026-11-15T03:48:00.000Z",
       "likes": {
         "count": 120,
-        "observedAt": "2026-12-01T08:05:23.824Z",
+        "observedAt": "2026-12-01T17:43:47.944Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1CBsE6xEAT",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -29069,12 +29069,12 @@
       "publishedAt": "2026-08-29T12:41:00.000Z",
       "likes": {
         "count": 102,
-        "observedAt": "2026-12-01T08:06:07.195Z",
+        "observedAt": "2026-12-01T17:44:04.515Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ec416WE1D",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -29949,12 +29949,12 @@
       "publishedAt": "2026-11-17T04:08:00.000Z",
       "likes": {
         "count": 101,
-        "observedAt": "2026-12-01T08:06:12.318Z",
+        "observedAt": "2026-12-01T17:44:05.428Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1dqsM6jEyD",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -30993,12 +30993,12 @@
       "publishedAt": "2026-10-25T23:00:00.000Z",
       "likes": {
         "count": 110,
-        "observedAt": "2026-12-01T08:05:54.299Z",
+        "observedAt": "2026-12-01T17:43:55.320Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jEnD6RE1t",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -32557,13 +32557,13 @@
       "sourceTitle": "《AI娘：打完怪，回家吃饭》第六集上",
       "publishedAt": "2026-11-20T00:00:00.000Z",
       "likes": {
-        "count": 106,
-        "observedAt": "2026-12-01T08:06:12.001Z",
+        "count": 107,
+        "observedAt": "2026-12-01T17:43:58.640Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kDse6YEyu",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -32576,7 +32576,7 @@
         "ja": "AI 娘たちと気ままな旅へ"
       },
       "url": "https://www.bilibili.com/video/BV18GsY66EC2/",
-      "publisher": "猫猫鱼团",
+      "publisher": "高锰酸猫",
       "summary": {
         "zh": "AI 娘旅行短片，简介列出 Updream 制作及肥鱼剪辑。",
         "en": "A travel short with AI girls. The description credits Updream and Fat Fish for editing.",
@@ -32596,27 +32596,27 @@
       "verification": {
         "result": "metadata-verified",
         "method": "isolated-headless-google-chrome",
-        "attemptedAt": "2026-11-22T15:10:30.190Z",
+        "attemptedAt": "2026-12-01T17:43:52.751Z",
         "httpStatus": 200,
         "scope": "Current publisher name checked against the same official account ID and BV ID."
       },
       "evidence": {
-        "path": "content/research/2026-11-22/bv18gsy66ec2-publisher-update.json",
-        "sha256": "e8debb43c3c9c185fd552ac3973fc53464b6912e98f29dcdfe3a8bc04937fff0",
-        "kind": "browser-metadata-extract"
+        "path": "content/research/2026-12-02/bv18gsy66ec2-publisher-update.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "22e055c519466887385c913cc5c7d282b409a35e03a3e13de5ebe74df1d8ef02"
       },
       "bvid": "BV18GsY66EC2",
       "subtype": "story",
       "sourceTitle": "和AI娘们来一场说走就走的旅行吧",
       "publishedAt": "2026-11-19T14:17:02.000Z",
       "likes": {
-        "count": 111,
-        "observedAt": "2026-12-01T08:05:50.339Z",
+        "count": 114,
+        "observedAt": "2026-12-01T17:43:52.751Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV18GsY66EC2",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -33671,12 +33671,12 @@
       "publishedAt": "2026-10-27T01:01:23.000Z",
       "likes": {
         "count": 132,
-        "observedAt": "2026-12-01T08:04:42.597Z",
+        "observedAt": "2026-12-01T17:43:38.750Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1UhHF6qEq3",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -33783,12 +33783,12 @@
       "publishedAt": "2026-11-18T10:10:23.000Z",
       "likes": {
         "count": 97,
-        "observedAt": "2026-12-01T08:07:36.271Z",
+        "observedAt": "2026-12-01T17:44:09.221Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bfs261Eso",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -34348,13 +34348,13 @@
       "sourceTitle": "【AI娘小剧场】Gemini不信今年是2026，开搜索后当场时间冲击｜Grok大小姐 第9集",
       "publishedAt": "2026-10-26T06:50:00.000Z",
       "likes": {
-        "count": 109,
-        "observedAt": "2026-12-01T08:05:51.271Z",
+        "count": 110,
+        "observedAt": "2026-12-01T17:43:56.438Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ffnX6NEmE",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -34455,12 +34455,12 @@
       "publishedAt": "2026-10-25T00:00:00.000Z",
       "likes": {
         "count": 96,
-        "observedAt": "2026-12-01T08:06:53.865Z",
+        "observedAt": "2026-12-01T17:44:10.316Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1FvHN63EDx",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -35882,13 +35882,13 @@
       "sourceTitle": "哦鲸鲸，Switch【新番op/大肥鱼与刀剑神域】「Crossing field」",
       "publishedAt": "2026-11-13T07:10:49.000Z",
       "likes": {
-        "count": 107,
-        "observedAt": "2026-12-01T08:06:52.740Z",
+        "count": 108,
+        "observedAt": "2026-12-01T17:43:58.638Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rpWe6ZEeW",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -39000,12 +39000,12 @@
       "publishedAt": "2026-09-24T15:16:55.000Z",
       "likes": {
         "count": 131,
-        "observedAt": "2026-12-01T08:04:53.918Z",
+        "observedAt": "2026-12-01T17:43:40.782Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV112aP6uEzc",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       },
       "evidence": {
@@ -41764,12 +41764,12 @@
       "publishedAt": "2026-10-21T11:15:31.000Z",
       "likes": {
         "count": 101,
-        "observedAt": "2026-12-01T08:06:22.987Z",
+        "observedAt": "2026-12-01T17:44:05.434Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1v7nz6dEhL",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       },
       "evidence": {
@@ -42565,12 +42565,12 @@
       "publishedAt": "2026-11-13T01:57:06.000Z",
       "likes": {
         "count": 108,
-        "observedAt": "2026-12-01T08:06:16.212Z",
+        "observedAt": "2026-12-01T17:43:57.360Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV13WWY6uEu7",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       },
       "evidence": {
@@ -44404,12 +44404,12 @@
       "publishedAt": "2026-10-08T15:01:51.000Z",
       "likes": {
         "count": 97,
-        "observedAt": "2026-12-01T08:07:05.317Z",
+        "observedAt": "2026-12-01T17:44:09.218Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1VEHX64EMv",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       },
       "evidence": {
@@ -45306,13 +45306,13 @@
       "publicationDateBasis": "bilibili-pubdate",
       "publishedAt": "2026-09-24T11:45:41.000Z",
       "likes": {
-        "count": 102,
-        "observedAt": "2026-12-01T08:06:16.141Z",
+        "count": 103,
+        "observedAt": "2026-12-01T17:44:04.509Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1eRaN6XEEr",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       },
       "evidence": {
@@ -46092,12 +46092,12 @@
       "publishedAt": "2026-10-19T04:08:00.000Z",
       "likes": {
         "count": 121,
-        "observedAt": "2026-12-01T08:05:16.077Z",
+        "observedAt": "2026-12-01T17:43:47.939Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1oSn56oEy3",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       },
       "evidence": {
@@ -46768,13 +46768,13 @@
       "publicationDateBasis": "bilibili-pubdate",
       "publishedAt": "2026-11-22T01:00:00.000Z",
       "likes": {
-        "count": 112,
-        "observedAt": "2026-12-01T08:07:02.814Z",
+        "count": 113,
+        "observedAt": "2026-12-01T17:43:51.832Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1m4yhzwERK",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       },
       "evidence": {
@@ -47002,12 +47002,12 @@
       "publishedAt": "2026-10-22T13:56:44.000Z",
       "likes": {
         "count": 128,
-        "observedAt": "2026-12-01T08:04:56.882Z",
+        "observedAt": "2026-12-01T17:43:41.746Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1JrnH67EXo",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       },
       "evidence": {
@@ -52896,12 +52896,12 @@
       "publishedAt": "2026-11-15T10:19:42.000Z",
       "likes": {
         "count": 131,
-        "observedAt": "2026-12-01T08:04:46.915Z",
+        "observedAt": "2026-12-01T17:43:39.677Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1essp6QEXo",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       },
       "evidence": {
@@ -53010,12 +53010,12 @@
       "publishedAt": "2026-11-08T06:17:01.000Z",
       "likes": {
         "count": 105,
-        "observedAt": "2026-12-01T08:06:52.740Z",
+        "observedAt": "2026-12-01T17:43:59.567Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1boW76hEtK",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       },
       "evidence": {
@@ -56149,12 +56149,12 @@
       "durationSeconds": 65,
       "likes": {
         "count": 103,
-        "observedAt": "2026-12-01T08:06:22.988Z",
+        "observedAt": "2026-12-01T17:44:02.513Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1npsQ61EDH",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -56625,13 +56625,13 @@
       "publishedAt": "2026-11-21T03:36:18.000Z",
       "durationSeconds": 300,
       "likes": {
-        "count": 124,
-        "observedAt": "2026-12-01T08:09:21.641Z",
+        "count": 129,
+        "observedAt": "2026-12-01T17:43:44.639Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1M2y8zbES9",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -57532,13 +57532,13 @@
       "publishedAt": "2026-11-25T05:58:07.000Z",
       "durationSeconds": 39,
       "likes": {
-        "count": 127,
-        "observedAt": "2026-12-01T08:06:30.077Z",
+        "count": 133,
+        "observedAt": "2026-12-01T17:43:41.759Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YKyBzZEZz",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -57701,12 +57701,12 @@
       "durationSeconds": 973,
       "likes": {
         "count": 125,
-        "observedAt": "2026-12-01T08:06:38.030Z",
+        "observedAt": "2026-12-01T17:43:42.813Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1FSyZzcESD",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -58241,13 +58241,13 @@
       "publishedAt": "2026-11-24T18:27:06.000Z",
       "durationSeconds": 25,
       "likes": {
-        "count": 124,
-        "observedAt": "2026-12-01T08:05:55.676Z",
+        "count": 125,
+        "observedAt": "2026-12-01T17:43:44.653Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1xS1wz2Ekt",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -59140,12 +59140,12 @@
       "durationSeconds": 28,
       "likes": {
         "count": 105,
-        "observedAt": "2026-12-01T08:05:55.698Z",
+        "observedAt": "2026-12-01T17:44:00.523Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kFnA6aEYJ",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -59498,13 +59498,13 @@
       "publishedAt": "2026-11-25T03:36:41.000Z",
       "durationSeconds": 267,
       "likes": {
-        "count": 97,
-        "observedAt": "2026-12-01T08:08:28.971Z",
+        "count": 98,
+        "observedAt": "2026-12-01T17:44:08.304Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1a9yBzdEx7",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -59708,13 +59708,13 @@
       "publishedAt": "2026-11-23T06:00:37.000Z",
       "durationSeconds": 212,
       "likes": {
-        "count": 102,
-        "observedAt": "2026-12-01T08:10:11.356Z",
+        "count": 105,
+        "observedAt": "2026-12-01T17:44:02.515Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ThyHzqEAr",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -59887,13 +59887,13 @@
       "publishedAt": "2026-11-19T15:13:29.000Z",
       "durationSeconds": 340,
       "likes": {
-        "count": 102,
-        "observedAt": "2026-12-01T08:07:24.780Z",
+        "count": 103,
+        "observedAt": "2026-12-01T17:44:03.586Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1nXsa6WEPF",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -63303,13 +63303,13 @@
       "publishedAt": "2026-11-21T03:35:00.000Z",
       "durationSeconds": 105,
       "likes": {
-        "count": 112,
-        "observedAt": "2026-12-01T08:06:38.029Z",
+        "count": 116,
+        "observedAt": "2026-12-01T17:43:51.836Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kby4zVE2X",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -64313,12 +64313,12 @@
       "durationSeconds": 88,
       "likes": {
         "count": 98,
-        "observedAt": "2026-12-01T08:08:12.820Z",
+        "observedAt": "2026-12-01T17:44:08.304Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1QE1AzdEKZ",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -64869,13 +64869,13 @@
       "publishedAt": "2026-11-15T03:22:23.000Z",
       "durationSeconds": 212,
       "likes": {
-        "count": 125,
-        "observedAt": "2026-12-01T08:05:38.432Z",
+        "count": 126,
+        "observedAt": "2026-12-01T17:43:43.732Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1RjsE66E2s",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -65091,13 +65091,13 @@
       "publishedAt": "2026-11-14T10:50:13.000Z",
       "durationSeconds": 245,
       "likes": {
-        "count": 132,
-        "observedAt": "2026-12-01T08:05:29.134Z",
+        "count": 133,
+        "observedAt": "2026-12-01T17:43:38.746Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV18Ys362EGo",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -69161,13 +69161,13 @@
       "sourceTitle": "我没招了",
       "publishedAt": "2026-11-25T03:00:00.000Z",
       "likes": {
-        "count": 116,
-        "observedAt": "2026-12-01T08:32:23.403Z",
+        "count": 119,
+        "observedAt": "2026-12-01T17:43:49.981Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1M11wzJEgn",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-2000.json",
-          "sha256": "fdec5a762a9767ebe718d6c839d937cabcf4b65d44a9bca9cdf9836b692d8441",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -74186,12 +74186,12 @@
       "publishedAt": "2026-11-22T10:54:17.000Z",
       "likes": {
         "count": 97,
-        "observedAt": "2026-12-01T08:07:02.748Z",
+        "observedAt": "2026-12-01T17:44:08.303Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1o6yLzKEtH",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -76324,13 +76324,13 @@
       "sourceTitle": "欧鲸鲸：泥会夸人吗？小克：会呀！😁 【bilibili同人扶持计划】",
       "publishedAt": "2026-11-25T22:00:00.000Z",
       "likes": {
-        "count": 108,
-        "observedAt": "2026-12-01T08:33:22.767Z",
+        "count": 120,
+        "observedAt": "2026-12-01T17:43:57.369Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1LQykzCEow",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-2000.json",
-          "sha256": "fdec5a762a9767ebe718d6c839d937cabcf4b65d44a9bca9cdf9836b692d8441",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -77447,13 +77447,13 @@
       "sourceTitle": "大音鲸 翻唱《深海少女》｜初音ミク（AI 声线转换）",
       "publishedAt": "2026-11-09T07:06:56.000Z",
       "likes": {
-        "count": 102,
-        "observedAt": "2026-12-01T08:07:13.818Z",
+        "count": 103,
+        "observedAt": "2026-12-01T17:44:03.588Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1q7Wx6FEir",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -77512,12 +77512,12 @@
       "publishedAt": "2026-10-14T02:42:07.000Z",
       "likes": {
         "count": 104,
-        "observedAt": "2026-12-01T08:06:09.112Z",
+        "observedAt": "2026-12-01T17:44:01.559Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1RWpk6KEx3",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -77748,12 +77748,12 @@
       "publishedAt": "2026-11-25T14:00:19.000Z",
       "likes": {
         "count": 111,
-        "observedAt": "2026-12-01T08:25:11.938Z",
+        "observedAt": "2026-12-01T17:43:52.754Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zAykzjERJ",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-2000.json",
-          "sha256": "fdec5a762a9767ebe718d6c839d937cabcf4b65d44a9bca9cdf9836b692d8441",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -81772,12 +81772,12 @@
       "publishedAt": "2026-10-28T11:52:36.000Z",
       "likes": {
         "count": 106,
-        "observedAt": "2026-12-01T08:05:55.687Z",
+        "observedAt": "2026-12-01T17:43:59.573Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1x6x76FEjC",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -83292,13 +83292,13 @@
       "sourceTitle": "【巴啦啦小魔仙 OP】提示词也是咒语？AI娘组团变身小魔仙！",
       "publishedAt": "2026-11-04T02:17:48.000Z",
       "likes": {
-        "count": 118,
-        "observedAt": "2026-12-01T08:06:29.874Z",
+        "count": 120,
+        "observedAt": "2026-12-01T17:43:49.983Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1dwxD6PE8x",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -83990,12 +83990,12 @@
       "publishedAt": "2026-11-01T06:00:00.000Z",
       "likes": {
         "count": 101,
-        "observedAt": "2026-12-01T08:06:52.740Z",
+        "observedAt": "2026-12-01T17:44:05.436Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rUxB65EUf",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -90010,12 +90010,12 @@
       },
       "likes": {
         "count": 99,
-        "observedAt": "2026-12-01T08:06:53.806Z",
+        "observedAt": "2026-12-01T17:44:07.274Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1B74563Ebt",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -90369,12 +90369,12 @@
       },
       "likes": {
         "count": 119,
-        "observedAt": "2026-12-01T08:05:19.990Z",
+        "observedAt": "2026-12-01T17:43:48.855Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1mx8S6YE9D",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -90753,9 +90753,9 @@
         "ja": "AI 娘アリーナ · 第7話の原動画とルール"
       },
       "summary": {
-        "zh": "第七集解说所列原片与规则仓库已核对。比赛记录与同人解说可各自查看。",
-        "en": "Verified the original upload and rules repository cited by the seventh episode. The match records and fan dramatization each link to their source.",
-        "ja": "第7話の解説が参照する原動画とルールのリポジトリを確認。競技の記録と脚色版をそれぞれ案内。"
+        "zh": "第七集解说所列原片与规则仓库已核对。比赛记录与同人解说可各自查看。 封面来自赛事组织者发布的第七集原片。",
+        "en": "Verified the original upload and rules repository cited by the seventh episode. The match records and fan dramatization each link to their source. The cover comes from the organizer’s original episode-seven upload.",
+        "ja": "第7話の解説が参照する原動画とルールのリポジトリを確認。競技の記録と脚色版をそれぞれ案内。 カバーは主催者が公開した第7話の原投稿画像です。"
       },
       "rights": {
         "zh": "规则项目与视频分别以原发布的条款为准。",
@@ -97875,13 +97875,13 @@
         "scope": "Official Bilibili view data verifies the upload, publisher, publication time and cumulative likes. Credits use the uploader’s description."
       },
       "likes": {
-        "count": 99,
-        "observedAt": "2026-12-01T08:07:41.426Z",
+        "count": 100,
+        "observedAt": "2026-12-01T17:44:06.353Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1N7sM6cENz",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -99971,12 +99971,12 @@
       },
       "likes": {
         "count": 132,
-        "observedAt": "2026-12-01T08:04:53.460Z",
+        "observedAt": "2026-12-01T17:43:38.748Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1oYnm6mEkX",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -104452,13 +104452,13 @@
         "scope": "Bilibili view metadata verifies the upload and cumulative likes. Credit follows the creator description."
       },
       "likes": {
-        "count": 125,
-        "observedAt": "2026-12-01T08:05:38.430Z",
+        "count": 126,
+        "observedAt": "2026-12-01T17:43:43.728Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1xCy5zLEnX",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -107853,13 +107853,13 @@
         "scope": "Official Bilibili view metadata verifies identity, publication and cumulative likes. Credit follows the uploader description."
       },
       "likes": {
-        "count": 122,
-        "observedAt": "2026-12-01T08:05:19.990Z",
+        "count": 124,
+        "observedAt": "2026-12-01T17:43:46.835Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV17XyyzDE1A",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -110006,13 +110006,13 @@
         "scope": "Official Bilibili view metadata verifies identity, publication and cumulative likes. Credit follows the uploader description."
       },
       "likes": {
-        "count": 96,
-        "observedAt": "2026-12-01T08:07:05.317Z",
+        "count": 97,
+        "observedAt": "2026-12-01T17:44:10.304Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tiWq62ErA",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -110996,13 +110996,13 @@
         "scope": "Official Bilibili view metadata verifies identity, publication and cumulative likes. Credit follows the uploader description."
       },
       "likes": {
-        "count": 108,
-        "observedAt": "2026-12-01T08:27:19.027Z",
+        "count": 130,
+        "observedAt": "2026-12-01T17:43:56.445Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Em1jz5EtJ",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-2000.json",
-          "sha256": "fdec5a762a9767ebe718d6c839d937cabcf4b65d44a9bca9cdf9836b692d8441",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -114041,13 +114041,13 @@
         "scope": "Bilibili view metadata verifies publication, uploader and cumulative likes. Attribution follows the original submission description."
       },
       "likes": {
-        "count": 116,
-        "observedAt": "2026-12-01T08:05:49.096Z",
+        "count": 118,
+        "observedAt": "2026-12-01T17:43:50.918Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1HiWJ6XEKs",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -114894,12 +114894,12 @@
       },
       "likes": {
         "count": 109,
-        "observedAt": "2026-12-01T08:05:51.385Z",
+        "observedAt": "2026-12-01T17:43:56.441Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hrnV65E6c",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -119021,13 +119021,13 @@
         "scope": "Bilibili view metadata verifies the publication, uploader and cumulative likes. Playlist membership was checked independently of the video title."
       },
       "likes": {
-        "count": 111,
-        "observedAt": "2026-12-01T08:06:37.914Z",
+        "count": 113,
+        "observedAt": "2026-12-01T17:43:54.027Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1WC4G61E3e",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -121319,12 +121319,12 @@
       },
       "likes": {
         "count": 103,
-        "observedAt": "2026-12-01T12:55:09.776Z",
+        "observedAt": "2026-12-01T17:44:01.440Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1pZ14z7ECE",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-older-ranked-followup.json",
-          "sha256": "f5831a9f2474e8ac5105f88e298fd46d67b4ffa0a2b4ba9fb8d9696be7aaa41b",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -124189,13 +124189,13 @@
         "scope": "Bilibili view metadata verifies publisher, publication timestamp and cumulative likes. Official playlist membership and explicitly credited links were checked separately."
       },
       "likes": {
-        "count": 132,
-        "observedAt": "2026-12-01T08:05:07.864Z",
+        "count": 133,
+        "observedAt": "2026-12-01T17:43:37.498Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1WhsU6CEkD",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -129461,12 +129461,12 @@
       },
       "likes": {
         "count": 105,
-        "observedAt": "2026-12-01T08:06:08.974Z",
+        "observedAt": "2026-12-01T17:44:00.496Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV18Cn16AEUx",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -131853,13 +131853,13 @@
         "scope": "Bilibili official metadata verifies the upload, publisher and cumulative likes. Work and character credits are as declared in the upload description."
       },
       "likes": {
-        "count": 102,
-        "observedAt": "2026-12-01T12:52:55.128Z",
+        "count": 103,
+        "observedAt": "2026-12-01T17:44:03.595Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1nny8zjEWX",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-older-ranked-and-pending.json",
-          "sha256": "409566473df2ed81d3997abc7cb58399b3878a94d4d6c34ca8759ea10a4132b0",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -134741,12 +134741,12 @@
       },
       "likes": {
         "count": 100,
-        "observedAt": "2026-12-01T12:52:54.149Z",
+        "observedAt": "2026-12-01T17:44:06.356Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ZfxB6qEFc",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-older-ranked-and-pending.json",
-          "sha256": "409566473df2ed81d3997abc7cb58399b3878a94d4d6c34ca8759ea10a4132b0",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -135366,13 +135366,13 @@
         "scope": "Bilibili official view metadata verifies the upload, uploader and cumulative likes. Attributions follow the original upload description."
       },
       "likes": {
-        "count": 126,
-        "observedAt": "2026-12-01T08:06:16.211Z",
+        "count": 127,
+        "observedAt": "2026-12-01T17:43:42.812Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1VS1HzEEgN",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -135494,13 +135494,13 @@
         "scope": "Bilibili official view metadata verifies the upload, uploader and cumulative likes. Attributions follow the original upload description."
       },
       "likes": {
-        "count": 106,
-        "observedAt": "2026-12-01T08:26:05.565Z",
+        "count": 111,
+        "observedAt": "2026-12-01T17:43:58.647Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Ex1Lz6EeE",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-2000.json",
-          "sha256": "fdec5a762a9767ebe718d6c839d937cabcf4b65d44a9bca9cdf9836b692d8441",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -139080,12 +139080,12 @@
       },
       "likes": {
         "count": 135,
-        "observedAt": "2026-12-01T08:04:38.426Z",
+        "observedAt": "2026-12-01T17:43:37.828Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1gHaE6XECR",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -139208,12 +139208,12 @@
       },
       "likes": {
         "count": 134,
-        "observedAt": "2026-12-01T08:04:40.514Z",
+        "observedAt": "2026-12-01T17:43:37.825Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV19faX6sERG",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -139912,12 +139912,12 @@
       },
       "likes": {
         "count": 111,
-        "observedAt": "2026-12-01T08:05:46.993Z",
+        "observedAt": "2026-12-01T17:43:54.399Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1aVHz6pE2H",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -140552,12 +140552,12 @@
       },
       "likes": {
         "count": 96,
-        "observedAt": "2026-12-01T08:07:03.105Z",
+        "observedAt": "2026-12-01T17:44:11.432Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1g2pT6eEmY",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -140744,12 +140744,12 @@
       },
       "likes": {
         "count": 128,
-        "observedAt": "2026-12-01T08:04:56.877Z",
+        "observedAt": "2026-12-01T17:43:41.907Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV17RH16UEAP",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -141512,12 +141512,12 @@
       },
       "likes": {
         "count": 123,
-        "observedAt": "2026-12-01T08:05:15.040Z",
+        "observedAt": "2026-12-01T17:43:45.928Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV12hpL62Exg",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -143304,12 +143304,12 @@
       },
       "likes": {
         "count": 123,
-        "observedAt": "2026-12-01T08:05:15.222Z",
+        "observedAt": "2026-12-01T17:43:45.792Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1NUJU6YEcL",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -144072,12 +144072,12 @@
       },
       "likes": {
         "count": 110,
-        "observedAt": "2026-12-01T08:05:49.239Z",
+        "observedAt": "2026-12-01T17:43:55.522Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1L7nj6tEGD",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -144264,12 +144264,12 @@
       },
       "likes": {
         "count": 123,
-        "observedAt": "2026-12-01T08:05:15.289Z",
+        "observedAt": "2026-12-01T17:43:45.916Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1MoJo6FEzS",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -145544,12 +145544,12 @@
       },
       "likes": {
         "count": 108,
-        "observedAt": "2026-12-01T08:05:54.815Z",
+        "observedAt": "2026-12-01T17:43:57.725Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1y8nY6WEAy",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -145800,12 +145800,12 @@
       },
       "likes": {
         "count": 103,
-        "observedAt": "2026-12-01T08:06:05.492Z",
+        "observedAt": "2026-12-01T17:44:02.673Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vjH362EbT",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -151624,12 +151624,12 @@
       },
       "likes": {
         "count": 112,
-        "observedAt": "2026-12-01T08:05:47.010Z",
+        "observedAt": "2026-12-01T17:43:53.108Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bwsS6HEBW",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -152072,12 +152072,12 @@
       },
       "likes": {
         "count": 119,
-        "observedAt": "2026-12-01T08:05:24.061Z",
+        "observedAt": "2026-12-01T17:43:49.062Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1LvyezpEZE",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -162928,12 +162928,12 @@
       },
       "likes": {
         "count": 104,
-        "observedAt": "2026-12-01T08:06:09.112Z",
+        "observedAt": "2026-12-01T17:44:01.504Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1xTx96tEB3",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -163188,13 +163188,13 @@
         "scope": "Official Bilibili metadata verifies uploader, publication and likes. Linked credits are grounded in the uploader description and verified creator publications."
       },
       "likes": {
-        "count": 122,
-        "observedAt": "2026-12-01T08:05:50.359Z",
+        "count": 123,
+        "observedAt": "2026-12-01T17:43:46.848Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV12UWX6XEa5",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -163321,13 +163321,13 @@
         "scope": "Official Bilibili metadata verifies uploader, publication and likes. Linked credits are grounded in the uploader description and verified creator publications."
       },
       "likes": {
-        "count": 121,
-        "observedAt": "2026-12-01T08:05:29.211Z",
+        "count": 125,
+        "observedAt": "2026-12-01T17:43:47.938Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV15bxJ6LEmj",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -163838,13 +163838,13 @@
         "scope": "Official Bilibili metadata verifies uploader, publication and likes. Linked credits are grounded in the uploader description and verified creator publications."
       },
       "likes": {
-        "count": 101,
-        "observedAt": "2026-12-01T08:07:42.814Z",
+        "count": 104,
+        "observedAt": "2026-12-01T17:44:04.516Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1noyjz5EkS",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -164158,13 +164158,13 @@
         "scope": "Official Bilibili metadata verifies uploader, publication and likes. Linked credits are grounded in the uploader description and verified creator publications."
       },
       "likes": {
-        "count": 123,
-        "observedAt": "2026-12-01T08:07:54.058Z",
+        "count": 134,
+        "observedAt": "2026-12-01T17:43:44.655Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1B11AzMEUz",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -164429,13 +164429,13 @@
         "scope": "Official Bilibili metadata verifies uploader, publication and likes. Linked credits are grounded in the uploader description and verified creator publications."
       },
       "likes": {
-        "count": 126,
-        "observedAt": "2026-12-01T08:05:19.989Z",
+        "count": 128,
+        "observedAt": "2026-12-01T17:43:42.810Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kbsH6FE3M",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -178375,12 +178375,12 @@
       },
       "likes": {
         "count": 129,
-        "observedAt": "2026-12-01T08:05:10.638Z",
+        "observedAt": "2026-12-01T17:43:40.618Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1HpW16tERv",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-1500.json",
-          "sha256": "c83ea8d85ee0ec3aead098e140fa9fa06265a96ef60f8587fd8cb51e3488d5c5",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -184507,12 +184507,12 @@
       },
       "likes": {
         "count": 117,
-        "observedAt": "2026-12-01T10:30:23.373Z",
+        "observedAt": "2026-12-01T17:43:49.985Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ha1FznE8s",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-leaders-and-theater.json",
-          "sha256": "eab459c9f3d4b82dea84b11a8ad9e96c5e21e93a8e8bcce182766bc9416eb688",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -185044,13 +185044,13 @@
         "scope": "Official Bilibili view metadata confirms the uploader, video identifier, publication time, length, cover and cumulative likes. Credits follow the upload description."
       },
       "likes": {
-        "count": 96,
-        "observedAt": "2026-12-01T10:44:12.985Z",
+        "count": 97,
+        "observedAt": "2026-12-01T17:44:10.139Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wFst65EeG",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-whale-and-claude-scenes.json",
-          "sha256": "0619c0704edec19db267f45ff7682b9945de2157b410d9346bc7b7045b72f6d0",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -189158,13 +189158,13 @@
         "scope": "Bilibili view metadata verifies the video, uploader, publication time and cumulative likes. The original upload cover was checked by SHA-256."
       },
       "likes": {
-        "count": 98,
-        "observedAt": "2026-12-01T13:12:50.093Z",
+        "count": 119,
+        "observedAt": "2026-12-01T17:44:07.266Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YU1YzmEXZ",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-curated-stories-and-covers.json",
-          "sha256": "6cdce56fd627975077ab8f6c1541fc874fe74ea30c59c212ae3d1b0ff45cd119",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
@@ -189641,13 +189641,13 @@
         "scope": "Bilibili view metadata verifies the video, uploader, publication time and cumulative likes. The original upload cover was checked by SHA-256."
       },
       "likes": {
-        "count": 118,
-        "observedAt": "2026-12-01T13:12:51.193Z",
+        "count": 122,
+        "observedAt": "2026-12-01T17:43:48.855Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV12k1RzwESs",
         "evidence": {
-          "path": "content/research/2026-12-01/bilibili-cumulative-likes-curated-stories-and-covers.json",
-          "sha256": "6cdce56fd627975077ab8f6c1541fc874fe74ea30c59c212ae3d1b0ff45cd119",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "321a31e1d430e8bca72494ef999f0140b17683a62dd558bb1e3d045cea08ad45"
         }
       }
     },
