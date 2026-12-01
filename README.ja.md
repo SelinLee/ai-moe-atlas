@@ -318,6 +318,8 @@ Mao绒绒家园 と 狐宫静 の Live2D 原投稿を追加し、神宫凉子 �
 
 ### 📖 漫画と連載
 
+「初対面」と「連絡先」の各項目には、萤火之森QWQによる元の投稿のカバー画像とアニメ版へのリンクがあります。 [AI GIRLS · 初対面 · 原作漫画](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#ai-girls-first-meeting-original) · [『AI GIRLS』日常編 · 連絡先の原作](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#ai-girls-contact-details-original)
+
 カワムラのコミックエッセイ2本を追加。原記事と対応する「推し庭」の入口を掲載。 [AI のコメントと返信](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-yoshida-ai-comments-comic) · [ブタとオオカミの深夜会議](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-yoshida-pig-and-wolf-comic)
 
 マイスタ編集部による4版比較と鬼鬼鬼鬼鬼哭の AI 娘4コマ3本など、漫画の公開先5件を追加。 [同じ台本の漫画4本](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#my-standard-four-manga-versions) · [AI 娘の4コマ3本](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#bv1ljuy6keca)

@@ -1151,6 +1151,52 @@
         "kind": "still",
         "process": "Preserve the complete published image. Fit proportionally within 720 × 512 without enlargement and encode as lossless WebP."
       }
+    },
+    {
+      "id": "nathannt-default-mascot",
+      "target": "nathannt-llm-mascot",
+      "credit": "NathanNT · MIT",
+      "usage": "The first idle pose of the default mascot, which NathanNT identifies separately as original MIT-licensed artwork.",
+      "source": {
+        "url": "https://github.com/NathanNT/llm-mascot/blob/a6a5029f43844498ce6cf83ba51b040aa7250cd5/assets/mascot-default.png",
+        "rawUrl": "https://raw.githubusercontent.com/NathanNT/llm-mascot/a6a5029f43844498ce6cf83ba51b040aa7250cd5/assets/mascot-default.png",
+        "path": "assets/mascot-default.png",
+        "commit": "a6a5029f43844498ce6cf83ba51b040aa7250cd5",
+        "gitBlobSha1": "b86dcbbb982ca2d24d98db57fb570876fc430ce5",
+        "bytes": 558118,
+        "sourceSha256": "406edf845b27dab5928f074fc700cac6914bba14a39799f5be111c9041097e01",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-01T06:48:06.435Z",
+        "width": 1536,
+        "height": 1872,
+        "format": "png",
+        "hasAlpha": true
+      },
+      "terms": "https://github.com/NathanNT/llm-mascot/blob/a6a5029f43844498ce6cf83ba51b040aa7250cd5/NOTICE.md",
+      "license": "https://opensource.org/license/mit/",
+      "original": {
+        "path": "category-previews/nathannt-default-mascot/original.png",
+        "sha256": "406edf845b27dab5928f074fc700cac6914bba14a39799f5be111c9041097e01"
+      },
+      "notices": [
+        {
+          "path": "category-previews/nathannt-default-mascot/NOTICE.md",
+          "sha256": "b67a44c5ab8387ee064af81053d7fe699d919433464d9d0869a22e1c4cc4fcfa"
+        },
+        {
+          "path": "category-previews/nathannt-default-mascot/LICENSE",
+          "sha256": "9e2f3c1caa2366d9c852c9aaa660ec75ecde50cde53d3cf869dd701db2eb3144"
+        }
+      ],
+      "preview": {
+        "path": "category-previews/nathannt-default-mascot/preview.webp",
+        "sha256": "68b9a6b0196df7a179ff16b8af0cb0671578c0030df245546cc4f61f728689bf",
+        "parentSha256": "406edf845b27dab5928f074fc700cac6914bba14a39799f5be111c9041097e01",
+        "width": 126,
+        "height": 158,
+        "kind": "frame",
+        "process": "Extract the first 192 × 208 cell. Crop transparent margins to (41, 50, 126, 158). Encode as lossless WebP."
+      }
     }
   ],
   "linkedCovers": [

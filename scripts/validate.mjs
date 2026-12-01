@@ -15,14 +15,27 @@ const uploadCovers=JSON.parse(await readFile('content/upload-cover-links.json','
 if (uploadCovers.usage !== 'external-link-only' || uploadCovers.method !== 'isolated-headless-google-chrome') {
   throw new Error('Invalid upload cover evidence scope');
 }
-const recordsByBvid=new Map(resources.records.filter(r=>r.bvid).map(r=>[r.bvid,r]));
+const recordsByUrl=new Map(resources.records.map(r=>[r.url,r]));
+async function uploadMatchesRecord(cover, record) {
+  if (!record || !/^BV[a-zA-Z0-9]{10}$/.test(cover.bvid) || record.url!==`https://www.bilibili.com/video/${cover.bvid}/`) return false;
+  if (record.category==='animation') {
+    return record.bvid===cover.bvid && cover.title===record.sourceTitle && Date.parse(record.publishedAt)===cover.pubdate*1000;
+  }
+  const post=JSON.parse(await readFile(record.evidence.path,'utf8'));
+  const original=post.officialVideo ?? post.metadata ?? post;
+  const creatorId=original.publisherId ?? original.owner?.mid ?? original.creatorId ??
+    Number(original.creatorProfile?.match(/^https:\/\/space\.bilibili\.com\/(\d+)$/)?.[1]);
+  const samePublication=original.pubdate ? original.pubdate===cover.pubdate :
+    original.title?.replace(/_哔哩哔哩_bilibili$/, '')===cover.title;
+  return post.url===record.url && original.bvid===cover.bvid && creatorId===cover.publisherId && samePublication;
+}
 const coverPublications=new Set();
 for (const cover of uploadCovers.covers) {
-  const record=recordsByBvid.get(cover.bvid);
-  if (!record || record.url!==cover.publication || coverPublications.has(record.url) ||
-      cover.snapshotUrl!=='https://api.bilibili.com/x/web-interface/view?bvid='+record.bvid ||
-      cover.httpStatus!==200 || cover.code!==0 || cover.title!==record.sourceTitle || !cover.publisher?.trim() ||
-      !Number.isSafeInteger(cover.publisherId) || cover.publisherId<=0 || Date.parse(record.publishedAt)!==cover.pubdate*1000 ||
+  const record=recordsByUrl.get(cover.publication);
+  if (!(await uploadMatchesRecord(cover,record)) || coverPublications.has(record.url) ||
+      cover.snapshotUrl!=='https://api.bilibili.com/x/web-interface/view?bvid='+cover.bvid ||
+      cover.httpStatus!==200 || cover.code!==0 || !cover.title?.trim() || !cover.publisher?.trim() ||
+      !Number.isSafeInteger(cover.publisherId) || cover.publisherId<=0 || !Number.isSafeInteger(cover.pubdate) || cover.pubdate<=0 ||
       !/^https:\/\/i\d+\.hdslb\.com\/bfs\/archive\/[a-f0-9]{40}\.(png|jpe?g|webp)$/.test(cover.imageUrl) ||
       !/^[a-f0-9]{64}$/.test(cover.sha256) || ![cover.width,cover.height,cover.bytes].every(x=>Number.isSafeInteger(x)&&x>0) ||
       !(Date.parse(cover.imageObservedAt)>=Date.parse(cover.observedAt) && Date.parse(cover.observedAt)>=cover.pubdate*1000)) {
@@ -32,7 +45,7 @@ for (const cover of uploadCovers.covers) {
 }
 const pendingCoverIds=new Set();
 for (const row of uploadCovers.pending) {
-  const record=recordsByBvid.get(row.bvid);
+  const record=recordsByUrl.get(`https://www.bilibili.com/video/${row.bvid}/`);
   const placeholder=row.reason==='platform-placeholder' && row.httpStatus===200 && row.code===0 &&
     /^https:\/\/i\d+\.hdslb\.com\/bfs\/archive\/transparent\.png$/.test(row.returnedImageUrl);
   const unavailable=row.reason==='source-unavailable' && Number.isInteger(row.httpStatus) &&

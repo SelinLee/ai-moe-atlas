@@ -318,6 +318,8 @@ Browse creators’ releases by format and check modeling or rigging credits and 
 
 ### 📖 Comics & serials
 
+The entries for First Meeting and Contact Details link to the original comic covers posted by 萤火之森QWQ and to their animated adaptations. [AI GIRLS · First Meeting · Original Comic](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#ai-girls-first-meeting-original) · [AI GIRLS Daily Life · Contact Details Original](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#ai-girls-contact-details-original)
+
 Added two comic essays by Kawamura with their original posts and associated Oshi-niwa links. [When AI Comments and Replies](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#kawamura-yoshida-ai-comments-comic) · [The Pig and Wolf’s Late-Night Meeting](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#kawamura-yoshida-pig-and-wolf-comic)
 
 Added five comic sources, including My Standard’s four takes on one script and three AI-girl four-panel comics by 鬼鬼鬼鬼鬼哭. [One Script, Four Comics](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#my-standard-four-manga-versions) · [Three AI Girl Four-Panel Comics](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#bv1ljuy6keca)
