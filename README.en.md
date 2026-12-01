@@ -169,6 +169,8 @@ Compare how different authors write a character’s voice and reactions. Both ZC
 
 ### 🎵 Songs
 
+Open release artwork published by the artist or label from these song entries. [Heart Pie Dancehall](https://selinlee.github.io/ai-moe-atlas/en/songs/#heart-pie-dancehall) · [NIGHT DANCER](https://selinlee.github.io/ai-moe-atlas/en/songs/#night-dancer-imase) · [Matasaburō](https://selinlee.github.io/ai-moe-atlas/en/songs/#matasaburou-yorushika)
+
 Open the original Niconico upload cover from these song entries. [phony](https://selinlee.github.io/ai-moe-atlas/en/songs/#phony) · [Happy Halloween](https://selinlee.github.io/ai-moe-atlas/en/songs/#happy-halloween) · [Unknown Mother-Goose](https://selinlee.github.io/ai-moe-atlas/en/songs/#unknown-mother-goose)
 
 Song entries sourced from Apple Music link to the cover of the associated single or album. [Big Fish](https://selinlee.github.io/ai-moe-atlas/en/songs/#big-fish) · [crossing field](https://selinlee.github.io/ai-moe-atlas/en/songs/#crossing-field) · [APT.](https://selinlee.github.io/ai-moe-atlas/en/songs/#apt-rose)

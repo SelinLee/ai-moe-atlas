@@ -8,7 +8,7 @@ const reviews = JSON.parse(await readFile('content/reviews/artwork-uses.json', '
 const collections = JSON.parse(await readFile('content/resource-collections.json', 'utf8'));
 const covers = JSON.parse(await readFile('content/category-preview-artwork.json', 'utf8'));
 const uploadEvidence = JSON.parse(await readFile('content/upload-cover-links.json', 'utf8'));
-const coversByPublication = new Map([...uploadEvidence.covers, ...uploadEvidence.noteCovers, ...uploadEvidence.githubCovers, ...uploadEvidence.steamCovers, ...uploadEvidence.youtubeCovers, ...uploadEvidence.appleMusicCovers, ...uploadEvidence.niconicoCovers].map(c => [c.publication, c.imageUrl]));
+const coversByPublication = new Map([...uploadEvidence.covers, ...uploadEvidence.noteCovers, ...uploadEvidence.githubCovers, ...uploadEvidence.steamCovers, ...uploadEvidence.youtubeCovers, ...uploadEvidence.appleMusicCovers, ...uploadEvidence.niconicoCovers, ...uploadEvidence.musicPageCovers].map(c => [c.publication, c.imageUrl]));
 const browser = await chromium.launch({ channel:'chrome', headless:true });
 try {
   const page = await browser.newPage({viewport:{width:390,height:844}});

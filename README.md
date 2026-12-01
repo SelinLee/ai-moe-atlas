@@ -169,6 +169,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 
 ### 🎵 歌曲
 
+可从歌曲条目打开唱片公司或艺人公布的发行封面。 [愛包ダンスホール](https://selinlee.github.io/ai-moe-atlas/zh/songs/#heart-pie-dancehall) · [NIGHT DANCER](https://selinlee.github.io/ai-moe-atlas/zh/songs/#night-dancer-imase) · [又三郎](https://selinlee.github.io/ai-moe-atlas/zh/songs/#matasaburou-yorushika)
+
 这些歌曲可从条目打开 Niconico 原投稿封面。 [phony](https://selinlee.github.io/ai-moe-atlas/zh/songs/#phony) · [Happy Halloween](https://selinlee.github.io/ai-moe-atlas/zh/songs/#happy-halloween) · [Unknown Mother-Goose](https://selinlee.github.io/ai-moe-atlas/zh/songs/#unknown-mother-goose)
 
 Apple Music 曲目现在可从歌曲条目打开对应单曲或专辑的发行封面。 [大鱼](https://selinlee.github.io/ai-moe-atlas/zh/songs/#big-fish) · [crossing field](https://selinlee.github.io/ai-moe-atlas/zh/songs/#crossing-field) · [APT.](https://selinlee.github.io/ai-moe-atlas/zh/songs/#apt-rose)

@@ -215,6 +215,33 @@ for (const cover of uploadCovers.niconicoCovers) {
   }
   coverPublications.add(cover.publication);
 }
+const stableMusicUrl=value=>{
+  const url=new URL(value);
+  const sensitiveQuery=[...url.searchParams.keys()].some(key=>/token|password|auth|credential|signature|x-amz|api[_-]?key/i.test(key));
+  if(url.protocol==='https:' && !url.username && !url.password && !url.hash && !sensitiveQuery) return url;
+};
+const musicSourceHost=url=>url.hostname.replace(/^www\./,'');
+const normalizeDeclaredMusicImage=value=>value.replace(/^http:/,'https:').replace(/^https:\/\/www\./,'https://');
+for(const cover of uploadCovers.musicPageCovers) {
+  const publication=stableMusicUrl(cover.publication);
+  const document=stableMusicUrl(cover.documentUrl);
+  const image=stableMusicUrl(cover.imageUrl);
+  const listedSongs=songs.filter(song=>song.original.url===cover.publication).map(song=>song.id);
+  const coveredSongs=new Set(cover.songIds);
+  if(!publication || !document || musicSourceHost(document)!==musicSourceHost(publication) || !image ||
+      !listedSongs.length || listedSongs.length!==cover.songIds.length || listedSongs.some(id=>!coveredSongs.has(id)) ||
+      coverPublications.has(cover.publication) || !['release','upload'].includes(cover.coverKind) ||
+      !['page-image','image-srcset','structured-image','open-graph-image'].includes(cover.declaredVia) ||
+      !cover.pageTitle?.trim() || !cover.title?.trim() || !cover.publisher?.trim() ||
+      normalizeDeclaredMusicImage(cover.declaredImage)!==normalizeDeclaredMusicImage(cover.imageUrl) ||
+      cover.httpStatus!==200 || cover.imageHttpStatus!==200 ||
+      !digestPattern.test(cover.htmlSha256) || !digestPattern.test(cover.sha256) ||
+      ![cover.width,cover.height,cover.bytes].every(value=>Number.isSafeInteger(value)&&value>0) ||
+      !(Date.parse(cover.imageObservedAt)>=Date.parse(cover.observedAt))) {
+    throw new Error('Invalid music publication cover evidence: '+cover.publication);
+  }
+  coverPublications.add(cover.publication);
+}
 console.log(`Validated ${coverPublications.size} external links to upload and release covers.`);
 
 const categoryArtworkLicenses=new Set([
