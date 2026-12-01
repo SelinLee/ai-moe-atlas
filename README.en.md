@@ -608,6 +608,8 @@ Refreshed cumulative likes for the previous ranks 81–160 and two indexed works
 
 Added source links for five existing pet entries, including the Clauddy test screenshot, Golden Chibi idle animation and three project icons. [Artwork evidence](content/research/2026-12-01/desktop-project-published-previews-and-icons.json)
 
+Added publication image links for the existing Mico, Space Bunny and No Ordinary Love source entries. All 90 videos previously ranked 161–250 have updated cumulative likes. [Publication image evidence](content/research/2026-12-01/publisher-article-artwork-mico-space-bunny-antrofrog.json) · [Like snapshot](content/research/2026-12-01/bilibili-cumulative-likes-ranks-161-250.json)
+
 Added LingChat and two other projects and updated Marshmallow to the standalone stage described in v1.0.0. [LingChat](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#lingchat-interactive-story-companion) · [Marshmallow v1.0.0](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#dsh-desktop-petbox)
 
 Added eight pet projects and hosts and rechecked 15 leading repositories. Source terms cover Sumikko Mascot, chibi-mcp and the Hatsune Miku mascot. [Sumikko · bundled characters](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#sumikko-mascot-character-parts) · [chibi-mcp · character art terms](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#chibi-mcp-local-machine-mood)

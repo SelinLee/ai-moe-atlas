@@ -1,0 +1,143 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "scope": "The publisher’s article declares each linked image. Exact received source bytes match the measured dimensions and stored SHA-256.",
+  "sources": [
+    {
+      "id": "microsoft-mico-official-original",
+      "publication": "https://news.microsoft.com/source/emea/features/ia-centrada-en-las-personas/?lang=es",
+      "publisher": "Microsoft",
+      "sourceUrl": "https://news.microsoft.com/source/emea/features/ia-centrada-en-las-personas/?lang=es",
+      "kind": "publisher-article-image",
+      "document": {
+        "url": "https://news.microsoft.com/source/emea/features/ia-centrada-en-las-personas/?lang=es",
+        "httpStatus": 200,
+        "sha256": "c8c97ffc39188871ec02312ac01037140d354f161a218955ed28ff7ea877cb77",
+        "observedAt": "2026-12-01T14:17:14.061Z",
+        "title": "IA centrada en las personas - Source EMEA"
+      },
+      "declaration": {
+        "kind": "body-image",
+        "url": "https://news.microsoft.com/source/emea/wp-content/uploads/2025/10/Mico-1-scaled.jpg",
+        "section": "Personalizado especialmente para ti",
+        "character": "Mico"
+      },
+      "title": "Copilot Mico",
+      "image": {
+        "url": "https://news.microsoft.com/source/emea/wp-content/uploads/2025/10/Mico-1-scaled.jpg",
+        "finalUrl": "https://sourceemea.thesourcemediaassets.com/2025/10/Mico-1-scaled.jpg",
+        "sha256": "452e62ec755415c8b61f39a13dde46d3733d84271bd59e229dc3918c1547647d",
+        "bytes": 209278,
+        "width": 2560,
+        "height": 1440,
+        "format": "jpeg",
+        "observedAt": "2026-12-01T14:17:26.880Z",
+        "httpStatus": 200
+      },
+      "creators": [
+        "Microsoft"
+      ],
+      "usage": "external-link-only",
+      "artworkTerms": "Original character illustration from the launch article. Reuse terms for the artwork are unconfirmed.",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-26/microsoft-mico-official-original.json",
+        "sha256": "1e7af3b570fd51f16d10b5f67a04de6078815fc9a5680f0684f89d54a0ec256a",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "minimax-space-bunny-official-launch",
+      "publication": "https://www.minimax.io/blog/minimax-m31f",
+      "publisher": "MiniMax",
+      "sourceUrl": "https://www.minimax.io/blog/minimax-m31f",
+      "kind": "publisher-article-image",
+      "document": {
+        "url": "https://www.minimax.io/blog/minimax-m31f",
+        "httpStatus": 200,
+        "sha256": "5f0fda19e8b58b9e62dd1d677a4d7241889b077655c3712c22187547ca5b6111",
+        "observedAt": "2026-12-01T14:17:05.246Z",
+        "title": "MiniMax M3.1 Flash: Redefining Agent Performance and Cost - MiniMax Research | MiniMax"
+      },
+      "declaration": {
+        "kind": "social-image",
+        "url": "https://file.cdn.minimax.io/public/bc2536f3-7fc2-4037-93e3-256ab44c0599.jpg?x-oss-process=image/format,webp",
+        "metadata": [
+          "og:image",
+          "twitter:image"
+        ],
+        "identity": "MiniMax identifies Space Bunny as an early version of M3.1 Flash."
+      },
+      "title": "MiniMax M3.1 Flash",
+      "image": {
+        "url": "https://file.cdn.minimax.io/public/bc2536f3-7fc2-4037-93e3-256ab44c0599.jpg?x-oss-process=image/format,webp",
+        "finalUrl": "https://file.cdn.minimax.io/public/bc2536f3-7fc2-4037-93e3-256ab44c0599.jpg?x-oss-process=image/format,webp",
+        "sha256": "43d14a055b6e8620275f34278f62cd0486ef1f770bc6967643671f007a7278bd",
+        "bytes": 74656,
+        "width": 1800,
+        "height": 766,
+        "format": "webp",
+        "observedAt": "2026-12-01T14:17:07.534Z",
+        "httpStatus": 200
+      },
+      "original": {
+        "url": "https://file.cdn.minimax.io/public/bc2536f3-7fc2-4037-93e3-256ab44c0599.jpg",
+        "sha256": "f786898f94a20d9b8458dd6d0baf9cffe9785e43eb96442b5ac1aaa28c782779",
+        "width": 1800,
+        "height": 766,
+        "bytes": 905650,
+        "observedAt": "2026-12-01T14:10:05.779Z"
+      },
+      "creators": [
+        "MiniMax"
+      ],
+      "usage": "external-link-only",
+      "artworkTerms": "This is the launch article’s promotional image with the rabbit in a space helmet. The image is linked to its publication CDN. No artwork reuse grant was identified.",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-27/minimax-space-bunny-official-launch.json",
+        "sha256": "a46799d577c2348d9097b806bd1226fa5223664e5ec7c2ecb210f95f13a95a32",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "antrofrog-no-ordinary-love-notes",
+      "publication": "https://www.krea.ai/blog/how-antrofrog-made-no-ordinary-love",
+      "publisher": "Krea Team",
+      "sourceUrl": "https://www.krea.ai/blog/how-antrofrog-made-no-ordinary-love",
+      "kind": "publisher-article-image",
+      "document": {
+        "url": "https://www.krea.ai/blog/how-antrofrog-made-no-ordinary-love",
+        "httpStatus": 200,
+        "sha256": "8c94a0534d40dcc0f224277f734e323c949491d89f7ecc92b3cc15f5ead1f6ff",
+        "observedAt": "2026-12-01T14:16:57.582Z",
+        "title": "How antrofrog Made No Ordinary Love, and How to Make an AI Animation Like It - Krea"
+      },
+      "declaration": {
+        "kind": "body-image",
+        "url": "https://s.krea.ai/blog-posts/no-ordinary-love/nol-two-umbrellas.webp",
+        "section": "The film in six beats",
+        "attribution": "Frame from No Ordinary Love by antrofrog."
+      },
+      "title": "No Ordinary Love",
+      "image": {
+        "url": "https://s.krea.ai/blog-posts/no-ordinary-love/nol-two-umbrellas.webp",
+        "finalUrl": "https://s.krea.ai/blog-posts/no-ordinary-love/nol-two-umbrellas.webp",
+        "sha256": "295b95351ba25e36aac1bf5d76c0ab4f40fb5a7137472b71cca8ab32c4a65956",
+        "bytes": 83172,
+        "width": 1920,
+        "height": 1080,
+        "format": "webp",
+        "observedAt": "2026-12-01T14:17:00.151Z",
+        "httpStatus": 200
+      },
+      "creators": [
+        "antrofrog"
+      ],
+      "usage": "external-link-only",
+      "artworkTerms": "Krea credits the frame to antrofrog and links the film and credits. The linked frame does not grant reuse of the film imagery or the Sade recording.",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-23/no-ordinary-love-original-and-fan-source-links.json",
+        "sha256": "5e50356243285f09cb8b8230e38f52b3a44125369dab3217c86545ad15d64c7e",
+        "kind": "browser-metadata-extract"
+      }
+    }
+  ]
+}

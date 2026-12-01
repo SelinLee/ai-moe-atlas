@@ -608,6 +608,8 @@ dsh-TUI、Table Fridge、BigFatFish など5件を追加。dsh-TUI は Star 8,353
 
 既存ペット5件に画像の出典を追加しました。Clauddy のテスト画像、Golden Chibi の待機アニメ、プロジェクトアイコン3点を収録しています。 [画像の確認記録](content/research/2026-12-01/desktop-project-published-previews-and-icons.json)
 
+Mico、Space Bunny、No Ordinary Love の既存出典に公開記事の画像を追加。前回161〜250位の90件すべてで累計いいね数を更新しました。 [公開画像の確認記録](content/research/2026-12-01/publisher-article-artwork-mico-space-bunny-antrofrog.json) · [いいねの観測記録](content/research/2026-12-01/bilibili-cumulative-likes-ranks-161-250.json)
+
 LingChat など3件を追加。棉花糖の項目を独自描画ステージの v1.0.0 へ更新。 [LingChat](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#lingchat-interactive-story-companion) · [棉花糖 v1.0.0](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#dsh-desktop-petbox)
 
 デスクトップマスコットとホストを8件追加し、上位15件を再確認。すみっこマスコット、chibi-mcp、初音ミクの画像条件を案内。 [すみっこ · 同梱キャラクター](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#sumikko-mascot-character-parts) · [chibi-mcp · 画像利用条件](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#chibi-mcp-local-machine-mood)

@@ -608,6 +608,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 
 补齐 5 个已收录桌宠的源图链接，含 Clauddy 测试截图、Golden Chibi 待机动画和三个项目图标。 [图件核对](content/research/2026-12-01/desktop-project-published-previews-and-icons.json)
 
+补齐 Mico、Space Bunny 和《No Ordinary Love》已有出处条目的发布配图。复查原榜第 161–250 名，90 条均取得新的累计点赞。 [发布图件核验](content/research/2026-12-01/publisher-article-artwork-mico-space-bunny-antrofrog.json) · [点赞快照](content/research/2026-12-01/bilibili-cumulative-likes-ranks-161-250.json)
+
 新增 LingChat 等 3 个项目，并将棉花糖词条更新到 v1.0.0 的独立渲染舞台。 [LingChat](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#lingchat-interactive-story-companion) · [棉花糖 v1.0.0](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#dsh-desktop-petbox)
 
 新增 8 个桌宠及宿主，复核排名靠前的 15 个项目。Sumikko Mascot、chibi-mcp 和初音未来桌宠均附图件条件。 [Sumikko · 同捆角色条款](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#sumikko-mascot-character-parts) · [chibi-mcp · 角色图条款](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#chibi-mcp-local-machine-mood)

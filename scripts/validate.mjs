@@ -301,12 +301,38 @@ for (const cover of uploadCovers.githubCovers) {
   coverPublications.add(cover.publication);
 }
 
+const publisherArticleImageOrigins = new Map([
+  ['https://news.microsoft.com', ['https://news.microsoft.com', 'https://sourceemea.thesourcemediaassets.com']],
+  ['https://www.minimax.io', ['https://file.cdn.minimax.io']],
+  ['https://www.krea.ai', ['https://s.krea.ai']],
+]);
+
 async function matchesProjectPublication(cover, record) {
   const evidence=await readEvidence(cover.previewEvidence,resourceRoot);
   const source=evidence.sources.find(row=>row.publication===record.url);
   if (!source || source.publisher!==record.publisher || source.sourceUrl!==cover.sourceUrl ||
       source.kind!==cover.sourceKind || source.document.sha256!==cover.sourceSha256 ||
       source.image.url!==cover.imageUrl || source.image.sha256!==cover.sha256 || source.image.bytes!==cover.bytes) return false;
+
+  if (cover.sourceKind==='publisher-article-image') {
+    const page=URL.parse(record.url);
+    const allowed=publisherArticleImageOrigins.get(page?.origin);
+    const declared=URL.parse(cover.imageUrl);
+    const final=URL.parse(source.image.finalUrl);
+    const declaration=source.declaration;
+    const mediaAllowed=image=>allowed?.includes(image?.origin) && !image.username && !image.password && !image.hash &&
+      /\.(jpe?g|png|webp)$/i.test(image.pathname) &&
+      (!image.search || (image.origin==='https://file.cdn.minimax.io' && image.search==='?x-oss-process=image/format,webp'));
+    return mediaAllowed(declared) && mediaAllowed(final) &&
+      cover.publisher===record.publisher && source.earlierEvidence?.path===record.evidence.path &&
+      source.earlierEvidence.sha256===record.evidence.sha256 &&
+      source.document.url===record.url && source.document.httpStatus===cover.httpStatus &&
+      source.document.observedAt===cover.observedAt && source.image.httpStatus===cover.imageHttpStatus &&
+      source.image.observedAt===cover.imageObservedAt && source.image.width===cover.width && source.image.height===cover.height &&
+      declaration?.url===cover.imageUrl && (declaration.kind==='body-image' ||
+        (declaration.kind==='social-image' && Array.isArray(declaration.metadata) &&
+          declaration.metadata.includes('og:image') && declaration.metadata.includes('twitter:image')));
+  }
 
   if (cover.sourceKind==='itch-page') {
     return cover.sourceRole==='project-publication' && cover.sourceUrl===record.url &&
@@ -379,8 +405,11 @@ for (const cover of uploadCovers.projectExternalPreviews) {
   const record=recordsByUrl.get(cover.publication);
   const distributionDemo=cover.sourceKind==='bilibili-demo' && cover.sourceRole==='distribution-video' &&
     record?.category==='sources' && resourceCollections.rigs.some(rig=>rig.id===record.id);
-  if ((record?.category!=='interactive' && !distributionDemo) || coverPublications.has(cover.publication) ||
-      !(cover.sourceRole==='project-publication' && cover.sourceUrl===record.url) &&
+  const publisherArtwork=cover.sourceKind==='publisher-article-image' && cover.sourceRole==='source-publication' &&
+    record?.category==='sources' && record.usage==='source-only' && cover.sourceUrl===record.url;
+  if ((cover.sourceKind==='publisher-article-image' ? !publisherArtwork : record?.category!=='interactive' && !distributionDemo) ||
+      coverPublications.has(cover.publication) ||
+      !publisherArtwork && !(cover.sourceRole==='project-publication' && cover.sourceUrl===record.url) &&
         !record.relations.some(link=>link.url===cover.sourceUrl && link.role===cover.sourceRole) ||
       cover.httpStatus!==200 || cover.imageHttpStatus!==200 || !cover.title?.trim() ||
       !digestPattern.test(cover.sourceSha256) || !digestPattern.test(cover.sha256) ||
@@ -416,7 +445,7 @@ for (const cover of uploadCovers.projectExternalPreviews) {
         throw new Error('Model cover differs from the retained creator distribution video: '+cover.publication);
       }
     }
-  } else if (['itch-page','github-readme-image','github-release-image','creator-published-demo',
+  } else if (['publisher-article-image','itch-page','github-readme-image','github-release-image','creator-published-demo',
       'creator-published-opening-artwork','host-published-idle-animation','github-linked-theme-preview'].includes(cover.sourceKind)) {
     if (!await matchesProjectPublication(cover,record)) {
       throw new Error('Project preview differs from its retained publication: '+cover.publication);

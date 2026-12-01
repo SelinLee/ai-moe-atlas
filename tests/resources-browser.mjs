@@ -268,6 +268,16 @@ try{
   const directory = await (await page.request.get(`${origin}/${lang}/collection/index.json`)).json();
   const detailCoverLinks=await page.locator('.resource-list .upload-cover-link').evaluateAll(links=>links.map(a=>[a.closest('article').id,a.href]).sort());
   assert.deepEqual(detailCoverLinks,[...registry.records,...remainingLeads].filter(r=>uploadCoverTargets.has(r.url)).map(r=>[r.id,uploadCoverTargets.get(r.url)]).sort());
+  const articleImageLabel={zh:'发布配图',en:'Publication image',ja:'公開記事の画像'}[lang];
+  for (const cover of uploadEvidence.projectExternalPreviews.filter(entry=>entry.sourceKind==='publisher-article-image')) {
+    const resource=registry.records.find(record=>record.url===cover.publication);
+    const card=page.locator('#'+resource.id);
+    assert.equal(await card.locator('.upload-cover-link').textContent(),articleImageLabel+' ↗');
+    assert.equal(await card.locator('.cover-source-link').count(),0);
+    const row=directory.find(entry=>entry.sourceHref===cover.publication);
+    assert.equal(row.uploadCoverLabel,articleImageLabel);
+    assert.equal(row.uploadCoverSource,undefined);
+  }
   const approvedCovers = directory.filter(row=>row.image && row.href.includes('/resources/?category='))
     .map(row=>[row.href.split('#').pop(),row.image.src,row.image.credit,row.image.source]).sort();
   const detailCovers = await page.locator('.resource-list img').evaluateAll(images=>images.map(img=>{
