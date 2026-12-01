@@ -549,12 +549,54 @@ function matchesRegisteredVideoCover(cover) {
     original.bytes===cover.bytes;
 }
 
+async function matchesPinnedGalleryImage(cover, record, source) {
+  const {archiveUrl, galleryUrl, document, archiveReadme, catalogued, image, creatorEvidence, creatorImage}=source;
+  const isArchive=cover.sourceRole==='creator-gallery' && record.url===archiveUrl && cover.sourceUrl===galleryUrl;
+  const isGallery=cover.sourceRole==='verified-archive-copy' && record.url===galleryUrl && cover.sourceUrl===archiveUrl;
+  const archive=recordsByUrl.get(archiveUrl);
+  const gallery=recordsByUrl.get(galleryUrl);
+  const pinned=archiveUrl.match(/^https:\/\/github\.com\/([\w.-]+\/[\w.-]+)\/blob\/([a-f0-9]{40})\/README\.md$/);
+  const artwork=galleryUrl.match(/^https:\/\/www\.pixiv\.net\/artworks\/([1-9]\d*)$/)?.[1];
+  if ((!isArchive && !isGallery) || !pinned || !artwork || archive?.category!=='sources' || gallery?.category!=='sources' ||
+      cover.publisher!==record.publisher || source.id!==record.id ||
+      source.earlierEvidence?.path!==record.evidence.path || source.earlierEvidence.sha256!==record.evidence.sha256) return false;
+  const [,repository,commit]=pinned;
+  const rawRoot=`https://raw.githubusercontent.com/${repository}/${commit}/`;
+  const archiveEvidence=await readEvidence(archive.evidence,resourceRoot);
+  const galleryEvidence=await readEvidence(gallery.evidence,resourceRoot);
+  if (archiveEvidence.pinnedDocument?.commit!==commit || archiveReadme.url!==rawRoot+'README.md' ||
+      !hasRetainedFile(archiveEvidence,[archiveReadme.url],archiveReadme.sha256,archiveReadme.gitBlobSha) ||
+      document.url!==rawRoot+'data/assets.json' || !/^[a-f0-9]{40}$/.test(document.gitBlobSha) ||
+      document.httpStatus!==cover.httpStatus || document.observedAt!==cover.observedAt ||
+      catalogued.source_url!==galleryUrl || cover.imageUrl!==rawRoot+catalogued.path ||
+      !isGithubImagePath(catalogued.path,false) || !Array.isArray(catalogued.creators) ||
+      !catalogued.creators.some(credit=>credit.startsWith(gallery.publisher)) ||
+      catalogued.sha256!==cover.sha256 || catalogued.bytes!==cover.bytes ||
+      catalogued.width!==cover.width || catalogued.height!==cover.height ||
+      image.httpStatus!==cover.imageHttpStatus || image.observedAt!==cover.imageObservedAt ||
+      image.width!==cover.width || image.height!==cover.height || !/^[a-f0-9]{40}$/.test(image.gitBlobSha) ||
+      galleryEvidence.pageUrl!==galleryUrl || galleryEvidence.author!==gallery.publisher ||
+      galleryEvidence.previousGalleryEvidence?.path!==creatorEvidence.path ||
+      galleryEvidence.previousGalleryEvidence.sha256!==creatorEvidence.sha256) return false;
+  const original=await readEvidence(creatorEvidence,resourceRoot);
+  const position=creatorImage.position;
+  const originalUrl=URL.parse(creatorImage.url);
+  return original.url===galleryUrl && original.author===gallery.publisher && original.authorId===galleryEvidence.authorId &&
+    Number.isSafeInteger(position) && position>0 && originalUrl?.origin==='https://i.pximg.net' &&
+    originalUrl.pathname.startsWith('/img-original/') && originalUrl.pathname.endsWith(`/${artwork}_p${position-1}.jpg`) &&
+    original.files?.some(file=>file.position===position && file.url===creatorImage.url && file.httpStatus===200 &&
+      file.accessedAt===creatorImage.accessedAt && file.sourceSha256===cover.sha256 && file.bytes===cover.bytes &&
+      file.width===cover.width && file.height===cover.height);
+}
+
 async function matchesProjectPublication(cover, record) {
   const evidence=await readEvidence(cover.previewEvidence,resourceRoot);
   const source=evidence.sources.find(row=>row.publication===record.url);
   if (!source || source.publisher!==record.publisher || source.sourceUrl!==cover.sourceUrl ||
       source.kind!==cover.sourceKind || source.document.sha256!==cover.sourceSha256 ||
       source.image.url!==cover.imageUrl || source.image.sha256!==cover.sha256 || source.image.bytes!==cover.bytes) return false;
+
+  if (cover.sourceKind==='pinned-gallery-image') return matchesPinnedGalleryImage(cover,record,source);
 
   if (cover.sourceKind==='archive-publication-image') {
     const archive='https://xn--pssy23gqgbz2d718b.com';
@@ -670,7 +712,7 @@ async function matchesProjectPublication(cover, record) {
         document.observedAt!==cover.observedAt || document.httpStatus!==cover.httpStatus ||
         image.observedAt!==cover.imageObservedAt || image.httpStatus!==cover.imageHttpStatus) return false;
 
-    if (cover.sourceRole==='original-competition-video' || cover.sourceRole==='model-original-release') {
+    if (['original-competition-video','model-original-release','video-original'].includes(cover.sourceRole)) {
       const imageId=cover.imageUrl.match(/^https:\/\/i\d+\.hdslb\.com\/bfs\/archive\/([a-f0-9]{40})\.(?:png|jpe?g|webp)$/)?.[1];
       if (document.code!==0 || document.declaredImage!==cover.imageUrl || document.title!==cover.title ||
           !imageId || image.sha1!==imageId || image.width!==cover.width || image.height!==cover.height ||
@@ -680,6 +722,20 @@ async function matchesProjectPublication(cover, record) {
       const original=retained.originalVideo;
       return original?.url===cover.sourceUrl && original.bvid===cover.bvid && original.publisher===cover.publisher &&
         original.publisherId===cover.publisherId && original.title===document.title;
+    }
+    if (cover.sourceRole==='video-original') {
+      const linked=source.linkedProduction;
+      const readme=linked?.readme;
+      if (video?.category!=='animation' || video.bvid!==cover.bvid || video.publisher!==cover.publisher ||
+          linked?.videoEvidence?.path!==video.evidence.path || linked.videoEvidence.sha256!==video.evidence.sha256 ||
+          !readme || readme.url!==retained.pinnedDocument?.rawUrl || readme.commit!==retained.pinnedDocument.commit ||
+          readme.sha256!==retained.pinnedDocument.sourceSha256 || !/^[a-f0-9]{40}$/.test(readme.gitBlobSha) ||
+          !matchesRegisteredVideoCover(cover)) return false;
+      const original=await readEvidence(video.evidence,resourceRoot);
+      return original.url===cover.sourceUrl && original.metadata?.bvid===cover.bvid &&
+        original.metadata.owner?.mid===cover.publisherId && original.metadata.owner.name===cover.publisher &&
+        original.metadata.title===document.title &&
+        original.credits?.some(link=>link.role==='production-source' && link.url===record.url);
     }
     if (cover.sourceRole==='model-original-release') {
       const pack=retained.archiveTerms;
@@ -830,7 +886,7 @@ for (const cover of uploadCovers.projectExternalPreviews) {
   const record=recordsByUrl.get(cover.publication);
   const distributionDemo=cover.sourceKind==='bilibili-demo' && cover.sourceRole==='distribution-video' &&
     record?.category==='sources' && resourceCollections.rigs.some(rig=>rig.id===record.id);
-  const sourceArtwork=['publisher-article-image','creator-video-cover','collection-video-cover','bilibili-season-cover','archive-publication-image'].includes(cover.sourceKind);
+  const sourceArtwork=['publisher-article-image','creator-video-cover','collection-video-cover','bilibili-season-cover','archive-publication-image','pinned-gallery-image'].includes(cover.sourceKind);
   const matchingCategory=sourceArtwork ? record?.category==='sources' && record.usage==='source-only' :
     record?.category==='interactive' || distributionDemo;
   const directPublication=['source-publication','project-publication'].includes(cover.sourceRole) && cover.sourceUrl===record?.url;
@@ -871,7 +927,7 @@ for (const cover of uploadCovers.projectExternalPreviews) {
         throw new Error('Model cover differs from the retained creator distribution video: '+cover.publication);
       }
     }
-  } else if (['publisher-article-image','creator-video-cover','collection-video-cover','bilibili-season-cover','archive-publication-image','itch-page','github-readme-image','github-release-image','creator-published-demo',
+  } else if (['publisher-article-image','creator-video-cover','collection-video-cover','bilibili-season-cover','archive-publication-image','pinned-gallery-image','itch-page','github-readme-image','github-release-image','creator-published-demo',
       'creator-published-opening-artwork','host-published-idle-animation','github-linked-theme-preview'].includes(cover.sourceKind)) {
     if (!await matchesProjectPublication(cover,record)) {
       throw new Error('Project preview differs from its retained publication: '+cover.publication);

@@ -1,0 +1,228 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "scope": "Public external image links. The Flash cover is the uploader’s declared image. Two GitHub archive copies match previously retained Pixiv originals by SHA-256. Existing upstream terms still apply.",
+  "sources": [
+    {
+      "id": "world-execute-flash-artwork-source",
+      "publication": "https://github.com/mokongnuo/world-execute-me-flash/blob/d2bef4b0a490a2692dd745b38a3a241d0b9bd66d/README.md",
+      "publisher": "mokongnuo",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-08/world-execute-flash-artwork-source.json",
+        "sha256": "47ec9f67518bd0ef362abfb07d334b4a0f2b26730974a472790eb464eb2da90d",
+        "kind": "browser-metadata-extract"
+      },
+      "kind": "creator-video-cover",
+      "sourceRole": "video-original",
+      "sourceUrl": "https://www.bilibili.com/video/BV1ARpZ6wEB7/",
+      "linkedProduction": {
+        "videoEvidence": {
+          "path": "content/research/2026-11-08/bv1arpz6web7.json",
+          "sha256": "15a8ef41d3af356a7a07bc7183814fbc4f183b7d195a8434d70bfdc779718302",
+          "kind": "browser-metadata-extract"
+        },
+        "readme": {
+          "url": "https://raw.githubusercontent.com/mokongnuo/world-execute-me-flash/d2bef4b0a490a2692dd745b38a3a241d0b9bd66d/README.md",
+          "commit": "d2bef4b0a490a2692dd745b38a3a241d0b9bd66d",
+          "sha256": "acd16ae614fb48c3ea574a0c318a1ca69d610bbe00d00f14118f77671db6ef83",
+          "gitBlobSha": "47dc955133fb138250abeb1e992acbf14d23bcb9"
+        }
+      },
+      "document": {
+        "url": "https://www.bilibili.com/video/BV1ARpZ6wEB7/",
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1ARpZ6wEB7",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T17:57:33.394Z",
+        "sha256": "af0e3af4d55300a02de800835e11c21ab961a17faa12473b0d0d52e2bd64678c",
+        "code": 0,
+        "bvid": "BV1ARpZ6wEB7",
+        "publisher": "默空诺",
+        "publisherId": 1901981447,
+        "title": "大肥鱼吃了我3亿token做出来的—九位AI娘化｜world.execute(me)【DeepSeek V4.1 Flash】",
+        "declaredImage": "https://i1.hdslb.com/bfs/archive/58cf71e902b5d622f02a203568324d2d1f4b0389.jpg",
+        "pubdate": 1791822008
+      },
+      "image": {
+        "url": "https://i1.hdslb.com/bfs/archive/58cf71e902b5d622f02a203568324d2d1f4b0389.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T17:57:35.858Z",
+        "sha256": "2eaf3a5fe17ad112a59cffa18eccf20b4188548e92919589eb10c54a9d4497c3",
+        "sha1": "58cf71e902b5d622f02a203568324d2d1f4b0389",
+        "bytes": 303950,
+        "width": 1598,
+        "height": 899,
+        "format": "jpeg"
+      }
+    },
+    {
+      "id": "zipzippipe-pixiv-ai-girls-gallery",
+      "publication": "https://www.pixiv.net/artworks/148186519",
+      "publisher": "ZipZipPipe",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-27/zipzippipe-pixiv-three-gallery-portraits-and-terms.json",
+        "sha256": "37b2bdb5d42bd0cbad0527adbd04e3ba1cc67db8bb848bdba3edb0cb1ca02ac6",
+        "kind": "browser-metadata-extract"
+      },
+      "kind": "pinned-gallery-image",
+      "sourceRole": "verified-archive-copy",
+      "sourceUrl": "https://github.com/HABAI182/ai-girls-atlas/blob/702e9ed1459220f3b712039586649548bd64654f/README.md",
+      "archiveUrl": "https://github.com/HABAI182/ai-girls-atlas/blob/702e9ed1459220f3b712039586649548bd64654f/README.md",
+      "galleryUrl": "https://www.pixiv.net/artworks/148186519",
+      "document": {
+        "url": "https://raw.githubusercontent.com/HABAI182/ai-girls-atlas/702e9ed1459220f3b712039586649548bd64654f/data/assets.json",
+        "observedAt": "2026-12-01T17:49:36.550Z",
+        "httpStatus": 200,
+        "sha256": "8791cbea455deb7b7d59441f05dca39cccae4f08aebb8585651f8af24430bb49",
+        "bytes": 141725,
+        "gitBlobSha": "a2525a4867caa661304b3c859250ac5f789aead0"
+      },
+      "archiveReadme": {
+        "url": "https://raw.githubusercontent.com/HABAI182/ai-girls-atlas/702e9ed1459220f3b712039586649548bd64654f/README.md",
+        "observedAt": "2026-12-01T17:49:36.435Z",
+        "httpStatus": 200,
+        "sha256": "b688283f88d435fd21f084b65213d53dc246e6b837e519aa2043e256442d082c",
+        "bytes": 5479,
+        "gitBlobSha": "e78bf4b87fe10654b6efbb434c1d050ae584bf85"
+      },
+      "archiveCredits": {
+        "url": "https://raw.githubusercontent.com/HABAI182/ai-girls-atlas/702e9ed1459220f3b712039586649548bd64654f/THIRD_PARTY_NOTICES.md",
+        "observedAt": "2026-12-01T17:49:36.510Z",
+        "httpStatus": 200,
+        "sha256": "305c785b1f4f7e06ff85e1cca3820b121a1115f1002e6e0d123e9d9f3b2cfba4",
+        "bytes": 67535,
+        "gitBlobSha": "ee878e2464401737911b6e72ae83783998fc0533"
+      },
+      "catalogued": {
+        "id": "zipzippipe-pixiv-148186519-p00",
+        "path": "assets/zipzippipe/deepseek/normal-zipzippipe-pixiv-148186519-p00.jpg",
+        "source_url": "https://www.pixiv.net/artworks/148186519",
+        "creators": [
+          "上善无形（角色原型）",
+          "ZipZipPipe（女仆二次设计）"
+        ],
+        "sha256": "73264faff3511347b1b9668d5d937cbb3f2402f8bb03cc158fc8a81bfc2d077c",
+        "bytes": 1825859,
+        "width": 1152,
+        "height": 2048
+      },
+      "image": {
+        "url": "https://raw.githubusercontent.com/HABAI182/ai-girls-atlas/702e9ed1459220f3b712039586649548bd64654f/assets/zipzippipe/deepseek/normal-zipzippipe-pixiv-148186519-p00.jpg",
+        "observedAt": "2026-12-01T17:49:38.012Z",
+        "httpStatus": 200,
+        "sha256": "73264faff3511347b1b9668d5d937cbb3f2402f8bb03cc158fc8a81bfc2d077c",
+        "bytes": 1825859,
+        "gitBlobSha": "2241fb69a9f37c2836b2c6ae442311e2c79b6fe0",
+        "width": 1152,
+        "height": 2048
+      },
+      "creatorEvidence": {
+        "path": "content/research/2026-11-23/zipzippipe-pixiv-first-gallery-rwkv.json",
+        "sha256": "8cb4cefcb9cfa4a43aa44ee0de094986cde82b1e25628049b2bc2705920e3e56",
+        "kind": "browser-metadata-extract"
+      },
+      "creatorImage": {
+        "position": 1,
+        "url": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p0.jpg",
+        "width": 1152,
+        "height": 2048,
+        "format": "jpeg",
+        "httpStatus": 200,
+        "accessedAt": "2026-11-22T16:10:39.052Z",
+        "bytes": 1825859,
+        "sourceSha256": "73264faff3511347b1b9668d5d937cbb3f2402f8bb03cc158fc8a81bfc2d077c"
+      },
+      "upstreamArchive": {
+        "url": "https://raw.githubusercontent.com/shuaizenge/ai-girls/71defe761164407514c1db9bac582d74eab4cdac/characters/deepseek/adult/zipzippipe-pixiv-148186519-p00.jpg",
+        "observedAt": "2026-12-01T17:49:38.215Z",
+        "httpStatus": 200,
+        "sha256": "73264faff3511347b1b9668d5d937cbb3f2402f8bb03cc158fc8a81bfc2d077c",
+        "bytes": 1825859,
+        "gitBlobSha": "2241fb69a9f37c2836b2c6ae442311e2c79b6fe0"
+      }
+    },
+    {
+      "id": "habai182-ai-girls-atlas-source-index",
+      "publication": "https://github.com/HABAI182/ai-girls-atlas/blob/702e9ed1459220f3b712039586649548bd64654f/README.md",
+      "publisher": "HABAI182",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-25/habai182-ai-girls-atlas-source-index.json",
+        "sha256": "3cae99334d6366dd7856311cabb09983eb75ef7a12ed3f24d870fe521dd293fd",
+        "kind": "browser-metadata-extract"
+      },
+      "kind": "pinned-gallery-image",
+      "sourceRole": "creator-gallery",
+      "sourceUrl": "https://www.pixiv.net/artworks/148186519",
+      "archiveUrl": "https://github.com/HABAI182/ai-girls-atlas/blob/702e9ed1459220f3b712039586649548bd64654f/README.md",
+      "galleryUrl": "https://www.pixiv.net/artworks/148186519",
+      "document": {
+        "url": "https://raw.githubusercontent.com/HABAI182/ai-girls-atlas/702e9ed1459220f3b712039586649548bd64654f/data/assets.json",
+        "observedAt": "2026-12-01T17:54:10.912Z",
+        "httpStatus": 200,
+        "sha256": "8791cbea455deb7b7d59441f05dca39cccae4f08aebb8585651f8af24430bb49",
+        "bytes": 141725,
+        "gitBlobSha": "a2525a4867caa661304b3c859250ac5f789aead0"
+      },
+      "archiveReadme": {
+        "url": "https://raw.githubusercontent.com/HABAI182/ai-girls-atlas/702e9ed1459220f3b712039586649548bd64654f/README.md",
+        "observedAt": "2026-12-01T17:54:10.858Z",
+        "httpStatus": 200,
+        "sha256": "b688283f88d435fd21f084b65213d53dc246e6b837e519aa2043e256442d082c",
+        "bytes": 5479,
+        "gitBlobSha": "e78bf4b87fe10654b6efbb434c1d050ae584bf85"
+      },
+      "archiveCredits": {
+        "url": "https://raw.githubusercontent.com/HABAI182/ai-girls-atlas/702e9ed1459220f3b712039586649548bd64654f/THIRD_PARTY_NOTICES.md",
+        "observedAt": "2026-12-01T17:54:10.931Z",
+        "httpStatus": 200,
+        "sha256": "305c785b1f4f7e06ff85e1cca3820b121a1115f1002e6e0d123e9d9f3b2cfba4",
+        "bytes": 67535,
+        "gitBlobSha": "ee878e2464401737911b6e72ae83783998fc0533"
+      },
+      "catalogued": {
+        "id": "zipzippipe-pixiv-148186519-p04",
+        "path": "assets/zipzippipe/gemini/normal-zipzippipe-pixiv-148186519-p04.jpg",
+        "source_url": "https://www.pixiv.net/artworks/148186519",
+        "creators": [
+          "ZipZipPipe"
+        ],
+        "sha256": "1353cf80c62b1841f0b59671a693aef945a297c586c9ad32f1a36efc5e3e15ab",
+        "bytes": 9087735,
+        "width": 3072,
+        "height": 5504
+      },
+      "image": {
+        "url": "https://raw.githubusercontent.com/HABAI182/ai-girls-atlas/702e9ed1459220f3b712039586649548bd64654f/assets/zipzippipe/gemini/normal-zipzippipe-pixiv-148186519-p04.jpg",
+        "observedAt": "2026-12-01T17:54:13.334Z",
+        "httpStatus": 200,
+        "sha256": "1353cf80c62b1841f0b59671a693aef945a297c586c9ad32f1a36efc5e3e15ab",
+        "bytes": 9087735,
+        "gitBlobSha": "a4e5f8404978d9121682c8761a7a22163d3bc194",
+        "width": 3072,
+        "height": 5504
+      },
+      "creatorEvidence": {
+        "path": "content/research/2026-11-23/zipzippipe-pixiv-first-gallery-rwkv.json",
+        "sha256": "8cb4cefcb9cfa4a43aa44ee0de094986cde82b1e25628049b2bc2705920e3e56",
+        "kind": "browser-metadata-extract"
+      },
+      "creatorImage": {
+        "position": 5,
+        "url": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p4.jpg",
+        "width": 3072,
+        "height": 5504,
+        "format": "jpeg",
+        "httpStatus": 200,
+        "accessedAt": "2026-11-22T16:10:43.927Z",
+        "bytes": 9087735,
+        "sourceSha256": "1353cf80c62b1841f0b59671a693aef945a297c586c9ad32f1a36efc5e3e15ab"
+      },
+      "upstreamArchive": {
+        "url": "https://raw.githubusercontent.com/shuaizenge/ai-girls/71defe761164407514c1db9bac582d74eab4cdac/characters/gemini/adult/zipzippipe-pixiv-148186519-p04.jpg",
+        "observedAt": "2026-12-01T17:54:14.527Z",
+        "httpStatus": 200,
+        "sha256": "1353cf80c62b1841f0b59671a693aef945a297c586c9ad32f1a36efc5e3e15ab",
+        "bytes": 9087735,
+        "gitBlobSha": "a4e5f8404978d9121682c8761a7a22163d3bc194"
+      }
+    }
+  ]
+}

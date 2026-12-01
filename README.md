@@ -640,6 +640,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 
 为 3 个已有出处补上配图链接，包括蓝色大肥鱼档案馆头图、AI 娘竞技场第七集原投稿封面，以及神宫凉子的 DeepSeek-chan Live2D 原投稿封面。原榜第 1401–1500 名的累计点赞全部更新，并按同一账号 ID 更新了高锰酸猫的当前显示名。17 条候选仍待可核验数据。 [配图与出处](content/research/2026-12-02/archive-header-arena-and-live2d-covers.json) · [点赞快照](content/research/2026-12-02/bilibili-cumulative-likes-ranks-1401-1500.json) · [署名核对](content/research/2026-12-02/bv18gsy66ec2-publisher-update.json)
 
+为 3 个已收录出处补齐封面链接，包括《world.execute(me)》Flash 版原投稿、ZipZipPipe 原始图集和 HABAI182 作者资料索引。后两张档案图的 SHA-256 分别与 Pixiv 原图一致。原榜第 1501–1600 名中 95 条已更新，5 条保留上次观测值，另有 17 条候选仍待核实。 [封面核验](content/research/2026-12-02/pixiv-gallery-archive-and-flash-covers.json) · [点赞快照](content/research/2026-12-02/bilibili-cumulative-likes-ranks-1501-1600.json)
+
 新增 LingChat 等 3 个项目，并将棉花糖词条更新到 v1.0.0 的独立渲染舞台。 [LingChat](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#lingchat-interactive-story-companion) · [棉花糖 v1.0.0](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#dsh-desktop-petbox)
 
 新增 8 个桌宠及宿主，复核排名靠前的 15 个项目。Sumikko Mascot、chibi-mcp 和初音未来桌宠均附图件条件。 [Sumikko · 同捆角色条款](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#sumikko-mascot-character-parts) · [chibi-mcp · 角色图条款](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#chibi-mcp-local-machine-mood)
