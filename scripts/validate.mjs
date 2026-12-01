@@ -133,6 +133,25 @@ for (const cover of uploadCovers.steamCovers) {
   }
   coverPublications.add(cover.publication);
 }
+const songs=JSON.parse(await readFile('content/songs.json','utf8'));
+const songPublications=new Set(songs.map(song=>song.original.url));
+for (const cover of uploadCovers.youtubeCovers) {
+  const videoId=cover.publication.match(/^https:\/\/www\.youtube\.com\/watch\?v=([a-zA-Z0-9_-]{11})$/)?.[1];
+  const image=cover.imageUrl.match(/^https:\/\/(?:i\.ytimg|img\.youtube)\.com\/vi\/([a-zA-Z0-9_-]{11})\/(?:hqdefault|sddefault|maxresdefault)\.jpg$/);
+  const snapshotUrl='https://www.youtube.com/oembed?'+new URLSearchParams({url:cover.publication,format:'json'});
+  const publisherUrl=/^https:\/\/www\.youtube\.com\/(?:@(?:[a-zA-Z0-9_.-]|%[a-fA-F0-9]{2})+|channel\/UC[a-zA-Z0-9_-]{22}|user\/[a-zA-Z0-9_.-]+|c\/[a-zA-Z0-9_.-]+)$/;
+  if (!videoId || cover.videoId!==videoId || image?.[1]!==videoId ||
+      !songPublications.has(cover.publication) || coverPublications.has(cover.publication) ||
+      !cover.title?.trim() || !cover.publisher?.trim() || !publisherUrl.test(cover.publisherUrl) ||
+      cover.snapshotUrl!==snapshotUrl || cover.httpStatus!==200 || cover.imageHttpStatus!==200 ||
+      !digestPattern.test(cover.sha256) || !digestPattern.test(cover.sourceSha256) ||
+      ![cover.width,cover.height,cover.bytes].every(value=>Number.isSafeInteger(value)&&value>0) ||
+      cover.width<480 || cover.height<270 ||
+      !Number.isFinite(Date.parse(cover.observedAt)) || !(Date.parse(cover.imageObservedAt)>=Date.parse(cover.observedAt))) {
+    throw new Error('Invalid YouTube song cover evidence: '+cover.publication);
+  }
+  coverPublications.add(cover.publication);
+}
 console.log(`Validated ${coverPublications.size} external links to original upload covers.`);
 
 const categoryArtworkLicenses=new Set([
@@ -236,7 +255,6 @@ for (const link of categoryArtwork.linkedCovers) {
   }
   coverTargets.add(link.target);
 }
-const songs=JSON.parse(await readFile('content/songs.json','utf8'));
 const songVersions=new Map(resources.records.map(record=>[record.id,record.url]));
 const displayableSongImages=chars.filter(character=>reviews.find(review=>review.characterId===character.id)?.uses.featured.decision==='allowed');
 const songImages=new Set([...displayableSongImages.map(character=>character.preview),...categoryArtwork.assets.map(asset=>asset.preview.path)]);

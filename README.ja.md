@@ -169,6 +169,8 @@ Tokentaker キャラクター設定 · [DeepSeek](https://selinlee.github.io/ai-
 
 ### 🎵 楽曲
 
+以下の楽曲項目から、YouTube の元の投稿のカバー画像を開けます。 [world.execute(me);](https://selinlee.github.io/ai-moe-atlas/ja/songs/#world-execute-me) · [雨愛](https://selinlee.github.io/ai-moe-atlas/ja/songs/#rainie-love) · [夜に駆ける](https://selinlee.github.io/ai-moe-atlas/ja/songs/#racing-into-the-night)
+
 各曲の「元の投稿のカバー画像」から、Bilibili に投稿された画像を開けます。 [そばにいて](https://selinlee.github.io/ai-moe-atlas/ja/songs/#stay-by-my-side-whale) · [白ごはんと夢](https://selinlee.github.io/ai-moe-atlas/ja/songs/#rice-and-dreams)
 
 クジラ娘の「Token is Mine」から真島ゆろの原曲へ、「強風オールバック」の Gemini 版からは引用された Bilibili 再投稿とゆこぴ自身の MV へ移れます。 [Time is Mine](https://selinlee.github.io/ai-moe-atlas/ja/songs/#time-is-mine) · [強風オールバック](https://selinlee.github.io/ai-moe-atlas/ja/songs/#powerful-wind-slicked-back-hair)

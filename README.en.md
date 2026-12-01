@@ -169,6 +169,8 @@ Compare how different authors write a character’s voice and reactions. Both ZC
 
 ### 🎵 Songs
 
+These song entries link to the covers of their original YouTube uploads. [world.execute(me);](https://selinlee.github.io/ai-moe-atlas/en/songs/#world-execute-me) · [Rainie Love](https://selinlee.github.io/ai-moe-atlas/en/songs/#rainie-love) · [Racing into the Night](https://selinlee.github.io/ai-moe-atlas/en/songs/#racing-into-the-night)
+
 Open the original Bilibili cover from each song entry. [Stay by My Side](https://selinlee.github.io/ai-moe-atlas/en/songs/#stay-by-my-side-whale) · [Rice and Dreams](https://selinlee.github.io/ai-moe-atlas/en/songs/#rice-and-dreams)
 
 Whale Girl’s Token is Mine links to Yuro Mashima’s original. Gemini’s Powerful Wind links both to the cited Bilibili repost and to Yukopi’s own video. [Time is Mine](https://selinlee.github.io/ai-moe-atlas/en/songs/#time-is-mine) · [Powerful Wind](https://selinlee.github.io/ai-moe-atlas/en/songs/#powerful-wind-slicked-back-hair)

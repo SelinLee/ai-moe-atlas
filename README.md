@@ -169,6 +169,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 
 ### 🎵 歌曲
 
+这几首歌曲已补上 YouTube 原发布的封面，可从歌曲条目打开。 [world.execute(me);](https://selinlee.github.io/ai-moe-atlas/zh/songs/#world-execute-me) · [雨爱](https://selinlee.github.io/ai-moe-atlas/zh/songs/#rainie-love) · [夜に駆ける](https://selinlee.github.io/ai-moe-atlas/zh/songs/#racing-into-the-night)
+
 这些曲目的「原投稿封面」可直接打开 B 站原图。 [乖乖待在我身边](https://selinlee.github.io/ai-moe-atlas/zh/songs/#stay-by-my-side-whale) · [白饭与梦](https://selinlee.github.io/ai-moe-atlas/zh/songs/#rice-and-dreams)
 
 鲸鱼娘的《Token is Mine》连回真島ゆろ的原曲。Gemini 版《强风大背头》同时注明投稿者引用的 B 站转载和ゆこぴ的原版 MV。 [Time is Mine](https://selinlee.github.io/ai-moe-atlas/zh/songs/#time-is-mine) · [强风大背头](https://selinlee.github.io/ai-moe-atlas/zh/songs/#powerful-wind-slicked-back-hair)
