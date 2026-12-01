@@ -27,6 +27,7 @@ const coverAssets=new Map();
 for (const asset of categoryArtwork.assets) {
   const {id,target,credit,source,terms,license,original,preview,notices=[]}=asset;
   const {commit,sourceSha256,format} = source;
+  const platformCover=source.platform==='bilibili';
   let verifiedCreatorPost=false;
   if (source.creatorAttachment) {
     const record=resources.records.find(r=>r.id===target);
@@ -37,10 +38,26 @@ for (const asset of categoryArtwork.assets) {
       notices.some(n=>n.path===`category-previews/${id}/NOTICE.md` && n.sha256===post.bodySha256);
     if (!verifiedCreatorPost) throw new Error(`Unverified submission artwork: ${id}`);
   }
-  if (!/^[a-z0-9-]+$/.test(id) || !/^[a-f0-9]{40}$/.test(commit) ||
-      !['webp','png','jpg'].includes(format) || !source.rawUrl.endsWith(`.${format}`) ||
-      !source.url.includes(`/blob/${commit}/`) || !source.rawUrl.includes(`/${commit}/`) ||
-      !(terms.includes(`/blob/${commit}/`) || verifiedCreatorPost)) {
+  if (!/^[a-z0-9-]+$/.test(id) || !['webp','png','jpg'].includes(format) || !source.rawUrl.endsWith(`.${format}`)) {
+    throw new Error(`Invalid cover file: ${id}`);
+  }
+  if (platformCover) {
+    const record=resources.records.find(r=>r.id===target);
+    const evidenceBytes=await readFile(source.evidence.path);
+    const capture=JSON.parse(evidenceBytes);
+    const post=JSON.parse(await readFile(record.evidence.path,'utf8'));
+    if (sha256(evidenceBytes)!==source.evidence.sha256 || capture.video!==record.bvid ||
+        source.url!==record.url || terms!==record.url || capture.url!==post.requestUrl ||
+        capture.status!==200 || capture.code!==0 || capture.owner.mid!==post.metadata.owner.mid ||
+        sha256(capture.credits)!==post.descriptionSha256 || license!=='https://creativecommons.org/licenses/by-nc-sa/4.0/' ||
+        !capture.credits.includes('CC BY-NC-SA 4.0') || capture.imageUrl!==source.rawUrl ||
+        capture.cover.replace(/^http:/,'https:')!==source.rawUrl ||
+        !/^https:\/\/i\d+\.hdslb\.com\/bfs\/archive\/[a-f0-9]{40}\.(png|jpg|webp)$/.test(source.rawUrl) ||
+        capture.sha256!==sourceSha256 || capture.bytes!==source.bytes) {
+      throw new Error(`Invalid creator or cover evidence: ${id}`);
+    }
+  } else if (!/^[a-f0-9]{40}$/.test(commit) || !source.url.includes(`/blob/${commit}/`) ||
+      !source.rawUrl.includes(`/${commit}/`) || !(terms.includes(`/blob/${commit}/`) || verifiedCreatorPost)) {
     throw new Error(`Category artwork must retain pinned sources: ${id}`);
   }
   if (coverAssets.has(id) || coverTargets.has(target) || !credit?.trim() || !resources.records.some(record => record.id === target) ||
@@ -57,9 +74,11 @@ for (const asset of categoryArtwork.assets) {
     if (file.path !== path || sha256(bytes) !== file.sha256) {
       throw new Error(`Category artwork file mismatch: ${id}/${name}`);
     }
-    if (name === 'original' && (bytes.length !== source.bytes ||
-        createHash('sha1').update(`blob ${bytes.length}\0`).update(bytes).digest('hex') !== source.gitBlobSha1)) {
-      throw new Error(`Category artwork differs from the upstream Git blob: ${id}`);
+    if (name === 'original') {
+      const digest=createHash('sha1');
+      if (!platformCover) digest.update(`blob ${bytes.length}\0`);
+      const expected=platformCover ? new URL(source.rawUrl).pathname.split('/').pop().split('.')[0] : source.gitBlobSha1;
+      if (bytes.length!==source.bytes || digest.update(bytes).digest('hex')!==expected) throw new Error(`Original cover differs from source: ${id}`);
     }
   }
   if (license === 'https://opensource.org/license/mit/' && !notices.some(n=>n.path.endsWith('/LICENSE'))) {

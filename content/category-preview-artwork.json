@@ -984,6 +984,43 @@
           "sha256": "66bf038b1f9dc692a998c0c61e5a81e66abbbf61fcdf0f071c11c09bc28cba21"
         }
       ]
+    },
+    {
+      "id": "juzi-gemini-video-cover",
+      "target": "bv1tpx968ejb",
+      "credit": "遇見橘子Juzi · GPT-Image-2.5 Sunburst · CC BY-NC-SA 4.0",
+      "usage": "The creator’s posted cover for the Gemini design video. The upload description licenses the generated character artwork.",
+      "source": {
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1tPx968Ejb/",
+        "rawUrl": "https://i0.hdslb.com/bfs/archive/4f194f202a5ef059bcd148ebeb663ff1073f6e15.jpg",
+        "accessedAt": "2026-12-01T05:56:30.790Z",
+        "bytes": 497706,
+        "sourceSha256": "6516de1c788af90e8b499de0d64774c4e5a3f506c436d3d26027ba59c77b4c61",
+        "width": 2560,
+        "height": 1440,
+        "hasAlpha": false,
+        "format": "jpg",
+        "evidence": {
+          "path": "content/research/2026-12-01/gemini-juzi-cover.json",
+          "sha256": "acfc075f0b6e6193aba37545ff63298ae736dc91ff24144b2e3cb1f21d981044"
+        }
+      },
+      "terms": "https://www.bilibili.com/video/BV1tPx968Ejb/",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "original": {
+        "path": "category-previews/juzi-gemini-video-cover/original.jpg",
+        "sha256": "6516de1c788af90e8b499de0d64774c4e5a3f506c436d3d26027ba59c77b4c61"
+      },
+      "preview": {
+        "path": "category-previews/juzi-gemini-video-cover/preview.webp",
+        "sha256": "775aa27d5919f0a55032d1f2b7387a29f081d0993071bb1ad59ec15526ce2ec2",
+        "parentSha256": "6516de1c788af90e8b499de0d64774c4e5a3f506c436d3d26027ba59c77b4c61",
+        "width": 720,
+        "height": 405,
+        "kind": "still",
+        "process": "Resize proportionally to 720 pixels wide and encode as WebP. Preserve the full composition and embedded title."
+      }
     }
   ],
   "linkedCovers": [
