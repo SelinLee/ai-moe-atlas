@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFile,mkdir} from 'node:fs/promises';
 import {readInteractiveStars,readPendingAnimationCandidates} from '../scripts/lib/resources.mjs';
+import {readLikeArchive} from '../scripts/lib/like-archive.mjs';
 import {repo} from '../src/lib/repo.mjs';
 import {byPublicationTime,beijingTime} from '../src/lib/animation-ranking.mjs';
 import {rankSongsByLikes} from '../src/lib/song-ranking.mjs';
@@ -23,6 +24,15 @@ const currentSnapshot=JSON.parse(await readFile(registry.pendingAnimationEvidenc
 const animationCount=registry.records.filter(r=>r.category==='animation').length;
 const ranked=registry.records.filter(r=>r.likes).sort((a,b)=>
   b.likes.count-a.likes.count||b.publicationDate.localeCompare(a.publicationDate)||a.id.localeCompare(b.id));
+const failureHistory=(await readLikeArchive(new URL('../',import.meta.url)))
+  .flatMap(archive=>archive.refreshFailures.map(failure=>({...failure,route:archive.route,archivedAt:archive.capturedAt})))
+  .sort((a,b)=>Date.parse(a.observedAt)-Date.parse(b.observedAt)||
+    Date.parse(a.archivedAt)-Date.parse(b.archivedAt)||b.route.localeCompare(a.route));
+const latestFailureByBvid=new Map(failureHistory.map(failure=>[failure.bvid,failure]));
+const unresolvedFailures=ranked.flatMap(record=>{
+  const failure=latestFailureByBvid.get(record.bvid);
+  return failure && Date.parse(failure.observedAt)>Date.parse(record.likes.observedAt) ? [failure] : [];
+});
 const interactiveCount=registry.records.filter(r=>r.category==='interactive').length;
 const personas=registry.records.filter(r=>r.category==='personas');
 const projectChannels=JSON.parse(await readFile('content/project-video-channels.json','utf8'));
@@ -107,7 +117,7 @@ try{
     assert.deepEqual(await visibleRecords.evaluateAll(cards=>cards.map(card=>card.id)),['kiriyuki-nekowhale-sticker-source']);
    }
    if(category==='rigs'){
-    for(const format of ['mmd','vrm','2.5d','live2d']){
+    for(const format of ['mmd','vrm','warudo','vrchat','2.5d','live2d']){
      const button=page.locator(`[data-resource-type-filter="${format}"]`);
      await button.click();
      assert.equal(new URL(page.url()).searchParams.get('type'),format);
@@ -244,10 +254,12 @@ try{
   assert.equal(createHash('sha256').update(await savedResponse.body()).digest('hex'),ranked[0].likes.evidence.sha256);
   const snapshot=await savedResponse.json();
   assert.equal(snapshot.videos.find(row=>row.bvid===ranked[0].bvid).likes,ranked[0].likes.count);
-  for(const failure of currentSnapshot.refreshFailures??[]){
+  assert.equal(await page.locator('[data-like-refresh-failure]').count(),unresolvedFailures.length);
+  for(const failure of unresolvedFailures){
     const notice=page.locator('#'+failure.bvid.toLowerCase()+' [data-like-refresh-failure]');
     assert.equal(await notice.locator('time').getAttribute('datetime'),failure.observedAt);
     assert.equal(await notice.locator('time').innerText(),beijingTime.format(new Date(failure.observedAt)));
+    assert.equal(await notice.locator('a').evaluate(link=>link.href),origin+'/'+failure.route);
     assert.ok(await notice.isVisible());
   }
   const exactPublication=visibleAnimations.first().locator(`time[datetime="${ranked[0].publishedAt}"]`);

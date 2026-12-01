@@ -1,0 +1,72 @@
+{
+  "url": "https://www.bilibili.com/video/BV1WNt86bEyu/",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-01T13:20:53.410Z",
+  "scope": "The creator’s Bilibili publication identifies this model format, credits and usage terms. The original cover bytes match the platform declaration.",
+  "officialVideo": {
+    "bvid": "BV1WNt86bEyu",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1WNt86bEyu",
+    "title": "【免费3D模型】蓝色大肥鱼【Warudo实时渲染】",
+    "publisherId": 319625783,
+    "publisher": "水原镜",
+    "pubdate": 1788181469,
+    "sourceSha256": "d4c24fc4eccdd0d7a8934e9fe122a03b54efe2c5381b0db0345993bf2a8af82b"
+  },
+  "descriptionSha256": "eb0cd1eb709a3e38afa5de1d316676cb0d212880499c0db6b72ee507e14006a0",
+  "format": "warudo",
+  "declaredTerms": [
+    "仅供个人娱乐，可以游玩或者录视频，禁止作为自己的形象直播使用。",
+    "※借物表见视频末※"
+  ],
+  "cover": {
+    "url": "https://i2.hdslb.com/bfs/archive/d8350847996843fdb518b94e738e37d445e95dae.jpg",
+    "observedAt": "2026-12-01T13:20:56.830Z",
+    "sha256": "fbc848204140c8a8298a89644bc80d6b34d10e5cdb02c1c3a87642fdb0f2b4c3",
+    "bytes": 198821,
+    "width": 2337,
+    "height": 1314
+  },
+  "creatorFormatCrossLinks": {
+    "source": "https://www.bilibili.com/video/BV1Tgxv6CE1Z/",
+    "sourceSha256": "837550dc87c6a285470f280abe011263c93853ba7cfd42634328cc2476e65062",
+    "observedAt": "2026-12-01T13:18:50.229Z",
+    "bvids": [
+      "BV1tD4X6AE7Q",
+      "BV1Tgxv6CE1Z",
+      "BV1WNt86bEyu",
+      "BV1VjtZ6REKk"
+    ]
+  },
+  "relatedWarudoVideo": {
+    "bvid": "BV1Letm6YEdz",
+    "sha256": "1b147a1478379457899d67857c18734fa7910f16d0b008eeab50790198499c7b",
+    "title": "🐳蓝色大肥鱼的兔子洞🐳",
+    "observedAt": "2026-12-01T13:29:02.791Z"
+  },
+  "workshop": {
+    "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3792169576",
+    "httpStatus": 200,
+    "finalUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3792169576",
+    "observedAt": "2026-12-01T13:29:53.299Z",
+    "htmlSha256": "a950113591593fdecb58f5211b374b9e75af1177485b1a812a8d6ce3550c51f3",
+    "title": "蓝色大肥鱼（Big Fat Blue Fish）",
+    "author": "Mzkagami",
+    "workshop": "Warudo",
+    "links": [
+      {
+        "title": "Warudo",
+        "href": "https://steamcommunity.com/app/2079120"
+      },
+      {
+        "title": "Workshop",
+        "href": "https://steamcommunity.com/app/2079120/workshop/"
+      },
+      {
+        "title": "Mzkagami's Workshop",
+        "href": "https://steamcommunity.com/profiles/76561198295126772/myworkshopfiles/?appid=2079120"
+      }
+    ],
+    "description": "Model by：MzkagamiCommercial use is prohibited.仅供个人娱乐，禁止商业使用",
+    "preview": "https://images.steamusercontent.com/ugc/12143919973111993335/BDE4A1DE0F675F5D74A1D80CF0CBC81ACD3865F8/?imw=512&&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false"
+  }
+}

@@ -42,7 +42,7 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [雾雪 · original Fat Fish and GPT-girl sticker publication](https://www.bilibili.com/video/BV13xnt6QE6s/) · [Gemini Cat Girl · Reactions and Earless Variants](https://www.bilibili.com/opus/1264669110489317411) · [GPT Girl · QQ Bot Stickers](https://www.bilibili.com/video/BV1PCJy6nEm3/)
 
 <!-- category-picks:rigs -->
-**[🧩 Rigged models](#rigs)** · 12 entries\
+**[🧩 Rigged models](#rigs)** · 15 entries\
 [Oujingjing · Live2D original release](https://www.bilibili.com/video/BV1djx46iEuH/) · [水原镜 · Blue Fat Fish MMD distribution](https://www.aplaybox.com/details/model/j9z4quaACJV1) · [木子恶魔 · Blue Fat Fish VRM original release](https://www.aplaybox.com/details/model/ayXkRzVflmnd)
 
 <!-- category-picks:comics -->
@@ -50,7 +50,7 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [AI GIRLS · First Meeting · Original Comic](https://www.bilibili.com/video/BV15Npa6zE44/) · [Kawamura · Yoshida’s Halloween](https://note.com/chatgpt_ysd/n/n43469edeace1) · [Kawamura · Gemini’s Right to Decide](https://note.com/chatgpt_ysd/n/na1af2456310d)
 
 <!-- category-picks:animations -->
-**[🎬 Animation & fan videos](#animations)** · 2374 records\
+**[🎬 Animation & fan videos](#animations)** · 2375 records\
 [What If the Chat Window Were Her Whole World?](https://www.bilibili.com/video/BV1xCai6aE9g/) · [Fat Fish’s Shared Apartment · Season 2 compilation](https://www.bilibili.com/video/BV14F1uzPEPH/) · [Night Eleven · The Reluctant Dragon](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
@@ -58,7 +58,7 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [dsh-TUI · Deepy the Pixel Whale](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D coding companion](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Kimi Girl · Windows Task Companion](https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md)
 
 <!-- category-picks:sources -->
-**[📚 Creator works & sources](#sources)** · 368 sources\
+**[📚 Creator works & sources](#sources)** · 371 sources\
 [Shangshan · Whale Girl original](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini family illustration](https://www.bilibili.com/opus/1273349110528737288) · [Kawamura · Drawing Yoshiko](https://note.com/chatgpt_ysd/n/n8f944ccfc36e)
 
 <a id="references"></a>
@@ -241,16 +241,16 @@ The top ten tracks by the highest total likes on a listed version. Observation t
 
 | Track | Original | Featured fan version | Bilibili likes |
 | --- | --- | --- | ---: |
-| [Humans Are Cats](https://selinlee.github.io/ai-moe-atlas/en/songs/#humans-are-cats) | 张卡斯 · 洛天依 | Fat Fish Covers “Humans Are Cats” — Extended Edition | 469,562 |
+| [Humans Are Cats](https://selinlee.github.io/ai-moe-atlas/en/songs/#humans-are-cats) | 张卡斯 · 洛天依 | Fat Fish Covers “Humans Are Cats” — Extended Edition | 469,604 |
 | [One Last Kiss](https://selinlee.github.io/ai-moe-atlas/en/songs/#one-last-kiss) | 宇多田ヒカル | Fat Fish Covers One Last Kiss | 271,357 |
-| [Rainie Love](https://selinlee.github.io/ai-moe-atlas/en/songs/#rainie-love) | 楊丞琳 · Rainie Yang | Rainie Love · Sifeng Version · Big Whale Cover | 252,342 |
-| [Trouble Maker](https://selinlee.github.io/ai-moe-atlas/en/songs/#trouble-maker-duo) | Trouble Maker · HyunA &amp; Jang Hyun-seung | Nailo and Doubao “Trouble Maker” · Out of Tokens | 246,830 |
-| [Let Me Go · Fat Fish’s Slacking Song](https://selinlee.github.io/ai-moe-atlas/en/songs/#let-me-go) | 星落落_oi | Fat Fish Single “Let Me Go” · Animated PV | 135,108 |
-| [Usotsuki Macaron](https://selinlee.github.io/ai-moe-atlas/en/songs/#usotsuki-macaron) | 暴飲暴食P feat. 重音テト | Fat Fish Covers Usotsuki Macaron | 120,727 |
-| [world.execute(me);](https://selinlee.github.io/ai-moe-atlas/en/songs/#world-execute-me) | Mili | What If the Chat Window Were Her Whole World? | 113,094 |
-| [Rotten Miracle](https://selinlee.github.io/ai-moe-atlas/en/songs/#rotting-miracle) | 杨羊烊Koi | Fat Fish Covers Rotten Miracle | 106,242 |
-| [A Well-Matched Love · Mashup](https://selinlee.github.io/ai-moe-atlas/en/songs/#well-matched-love-mashup) | 砼棃 | A Fool’s Love.md · Hand-Drawn Fat Fish | 88,452 |
-| [My Sorrow Is Made of Water](https://selinlee.github.io/ai-moe-atlas/en/songs/#my-sorrow-is-made-of-water) | ChiliChill · 洛天依 | Fat Fish’s Soft Cover of My Sorrow Is Made of Water | 83,023 |
+| [Rainie Love](https://selinlee.github.io/ai-moe-atlas/en/songs/#rainie-love) | 楊丞琳 · Rainie Yang | Rainie Love · Sifeng Version · Big Whale Cover | 252,456 |
+| [Trouble Maker](https://selinlee.github.io/ai-moe-atlas/en/songs/#trouble-maker-duo) | Trouble Maker · HyunA &amp; Jang Hyun-seung | Nailo and Doubao “Trouble Maker” · Out of Tokens | 246,853 |
+| [Let Me Go · Fat Fish’s Slacking Song](https://selinlee.github.io/ai-moe-atlas/en/songs/#let-me-go) | 星落落_oi | Fat Fish Single “Let Me Go” · Animated PV | 135,132 |
+| [Usotsuki Macaron](https://selinlee.github.io/ai-moe-atlas/en/songs/#usotsuki-macaron) | 暴飲暴食P feat. 重音テト | Fat Fish Covers Usotsuki Macaron | 120,774 |
+| [world.execute(me);](https://selinlee.github.io/ai-moe-atlas/en/songs/#world-execute-me) | Mili | What If the Chat Window Were Her Whole World? | 113,103 |
+| [Rotten Miracle](https://selinlee.github.io/ai-moe-atlas/en/songs/#rotting-miracle) | 杨羊烊Koi | Fat Fish Covers Rotten Miracle | 106,306 |
+| [A Well-Matched Love · Mashup](https://selinlee.github.io/ai-moe-atlas/en/songs/#well-matched-love-mashup) | 砼棃 | A Fool’s Love.md · Hand-Drawn Fat Fish | 88,497 |
+| [My Sorrow Is Made of Water](https://selinlee.github.io/ai-moe-atlas/en/songs/#my-sorrow-is-made-of-water) | ChiliChill · 洛天依 | Fat Fish’s Soft Cover of My Sorrow Is Made of Water | 83,047 |
 
 [Open the full song ranking and all versions](https://selinlee.github.io/ai-moe-atlas/en/songs/) · [Like observation evidence](content/research/)
 
@@ -448,16 +448,16 @@ The top ten by Bilibili’s official cumulative likes. Ties use publication date
 
 | Rank | Work | Uploader | Total likes (Beijing time) |
 | ---: | --- | --- | ---: |
-| 1 | [Fat Fish Covers “Humans Are Cats” — Extended Edition](https://www.bilibili.com/video/BV1fYpn6SEk9/) | 星落落_oi | [469,562](https://api.bilibili.com/x/web-interface/view?bvid=BV1fYpn6SEk9) · 2026-12-01 19:48:39 |
-| 2 | [Fat Fish Covers “Humans Are Cats”](https://www.bilibili.com/video/BV1XXHD6sEe7/) | 星落落_oi | [379,395](https://api.bilibili.com/x/web-interface/view?bvid=BV1XXHD6sEe7) · 2026-12-01 19:48:39 |
-| 3 | [Fat Fish, why are you wearing Claude’s clothes?](https://www.bilibili.com/video/BV1LBnb6aERV/) | 以尘动画 | [333,373](https://api.bilibili.com/x/web-interface/view?bvid=BV1LBnb6aERV) · 2026-12-01 19:48:39 |
-| 4 | [Whale Girl After Hours Without Food](https://www.bilibili.com/video/BV1GsWv6jErZ/) | 东洋雪莲 | [322,104](https://api.bilibili.com/x/web-interface/view?bvid=BV1GsWv6jErZ) · 2026-12-01 19:48:40 |
+| 1 | [Fat Fish Covers “Humans Are Cats” — Extended Edition](https://www.bilibili.com/video/BV1fYpn6SEk9/) | 星落落_oi | [469,604](https://api.bilibili.com/x/web-interface/view?bvid=BV1fYpn6SEk9) · 2026-12-01 21:27:34 |
+| 2 | [Fat Fish Covers “Humans Are Cats”](https://www.bilibili.com/video/BV1XXHD6sEe7/) | 星落落_oi | [379,427](https://api.bilibili.com/x/web-interface/view?bvid=BV1XXHD6sEe7) · 2026-12-01 21:27:34 |
+| 3 | [Fat Fish, why are you wearing Claude’s clothes?](https://www.bilibili.com/video/BV1LBnb6aERV/) | 以尘动画 | [333,387](https://api.bilibili.com/x/web-interface/view?bvid=BV1LBnb6aERV) · 2026-12-01 21:27:34 |
+| 4 | [Whale Girl After Hours Without Food](https://www.bilibili.com/video/BV1GsWv6jErZ/) | 东洋雪莲 | [322,229](https://api.bilibili.com/x/web-interface/view?bvid=BV1GsWv6jErZ) · 2026-12-01 21:27:35 |
 | 5 | [Fat Fish Covers One Last Kiss](https://www.bilibili.com/video/BV1iR1TzmEis/) | 星落落_oi | [271,357](https://api.bilibili.com/x/web-interface/view?bvid=BV1iR1TzmEis) · 2026-12-01 02:41:37 |
-| 6 | [Shinjuku Showdown: DeepSeek vs. Doubao](https://www.bilibili.com/video/BV1dsai6CErz/) | 明末召唤师 | [256,973](https://api.bilibili.com/x/web-interface/view?bvid=BV1dsai6CErz) · 2026-12-01 19:48:40 |
-| 7 | [Rainie Love · Sifeng Version · Big Whale Cover](https://www.bilibili.com/video/BV1Baxj61ESa/) | 美味的肥鱼饭团 | [252,342](https://api.bilibili.com/x/web-interface/view?bvid=BV1Baxj61ESa) · 2026-12-01 19:48:41 |
-| 8 | [Nailo and Doubao “Trouble Maker” · Out of Tokens](https://www.bilibili.com/video/BV1stsZ6iESz/) | 青时晚 | [246,830](https://api.bilibili.com/x/web-interface/view?bvid=BV1stsZ6iESz) · 2026-12-01 19:48:42 |
-| 9 | [Fat Fish: The Free American Whale](https://www.bilibili.com/video/BV1YdxR6CE79/) | 真誠最高 | [243,650](https://api.bilibili.com/x/web-interface/view?bvid=BV1YdxR6CE79) · 2026-12-01 19:48:41 |
-| 10 | [DeepSeek Girl Cosplay Short](https://www.bilibili.com/video/BV1izsg6XEG6/) | 婉O呐 | [240,212](https://api.bilibili.com/x/web-interface/view?bvid=BV1izsg6XEG6) · 2026-12-01 19:48:43 |
+| 6 | [Shinjuku Showdown: DeepSeek vs. Doubao](https://www.bilibili.com/video/BV1dsai6CErz/) | 明末召唤师 | [257,005](https://api.bilibili.com/x/web-interface/view?bvid=BV1dsai6CErz) · 2026-12-01 21:27:35 |
+| 7 | [Rainie Love · Sifeng Version · Big Whale Cover](https://www.bilibili.com/video/BV1Baxj61ESa/) | 美味的肥鱼饭团 | [252,456](https://api.bilibili.com/x/web-interface/view?bvid=BV1Baxj61ESa) · 2026-12-01 21:27:36 |
+| 8 | [Nailo and Doubao “Trouble Maker” · Out of Tokens](https://www.bilibili.com/video/BV1stsZ6iESz/) | 青时晚 | [246,853](https://api.bilibili.com/x/web-interface/view?bvid=BV1stsZ6iESz) · 2026-12-01 21:27:36 |
+| 9 | [Fat Fish: The Free American Whale](https://www.bilibili.com/video/BV1YdxR6CE79/) | 真誠最高 | [243,766](https://api.bilibili.com/x/web-interface/view?bvid=BV1YdxR6CE79) · 2026-12-01 21:27:36 |
+| 10 | [DeepSeek Girl Cosplay Short](https://www.bilibili.com/video/BV1izsg6XEG6/) | 婉O呐 | [240,554](https://api.bilibili.com/x/web-interface/view?bvid=BV1izsg6XEG6) · 2026-12-01 21:27:37 |
 
 <!-- animation-ranking:end -->
 
@@ -599,6 +599,10 @@ Rechecked 125 ranked videos and 17 pending candidates. Updated likes for 100 vid
 Added 水原镜’s MMD distribution-video cover, the bundled white-and-purple dragon artwork from the macOS port, and Claudia’s project icon. Each entry links to its cover source. [水原镜 · MMD distribution video](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#mizuhara-fat-fish-mmd) · [Claudia · project icon](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#kirito-claudia-desktop-pet) · [Artwork review](content/research/2026-12-01/model-demo-and-desktop-artwork-review.json)
 
 Added 16 fan videos with cumulative likes and original covers, including the first two episodes of Survive, Blue Whale Girl! and A Whale’s Journey. Added two creator sources and linked Reina Ueda’s original recording of “Literature” through the official Lantis music video. [Survive, Blue Whale Girl! · Episode 1](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1k9yazae1h) · [Literature](https://selinlee.github.io/ai-moe-atlas/en/songs/#literature-reina-ueda) · [Like snapshot](content/research/2026-12-01/bilibili-cumulative-likes-curated-stories-and-covers.json)
+
+Added Mizuhara Kagami’s Big Fat Blue Fish releases for VRM, Warudo and VRChat, each with its original cover, source and terms. The existing seawhilt pet now links to the QCYTSN balance preview used in its README. [VRM](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#mizuhara-fat-fish-vrm) · [Warudo](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#mizuhara-fat-fish-warudo) · [VRChat](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#mizuhara-fat-fish-vrchat) · [Desktop preview review](content/research/2026-12-01/seawhilt-shared-upstream-preview.json)
+
+Rechecked the top 80 ranked videos. Updated 78 readings and kept the last verified likes for two entries. Mizuhara Kagami’s Warudo video “Blue Whale Girl’s Rabbit Hole” is now linked to the song. [Like snapshot](content/research/2026-12-01/bilibili-cumulative-likes-leading-ranks-recheck.json) · [Rabbit Hole](https://selinlee.github.io/ai-moe-atlas/en/songs/#rabbit-hole-deco27)
 
 Added LingChat and two other projects and updated Marshmallow to the standalone stage described in v1.0.0. [LingChat](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#lingchat-interactive-story-companion) · [Marshmallow v1.0.0](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#dsh-desktop-petbox)
 

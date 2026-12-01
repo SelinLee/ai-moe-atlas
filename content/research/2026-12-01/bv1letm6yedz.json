@@ -1,0 +1,52 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Letm6YEdz/",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-01T13:29:02.791Z",
+  "scope": "Bilibili view metadata verifies the publisher, video and cumulative likes. The original cover bytes were checked by SHA-256. Bilibili’s detected song tag identifies the linked composition.",
+  "officialVideo": {
+    "bvid": "BV1Letm6YEdz",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Letm6YEdz",
+    "observedAt": "2026-12-01T13:29:02.791Z",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "🐳蓝色大肥鱼的兔子洞🐳",
+    "publisher": "水原镜",
+    "publisherId": 319625783,
+    "pubdate": 1788596072,
+    "publicationDate": "2026-09-05",
+    "likes": 1030,
+    "sourceSha256": "1b147a1478379457899d67857c18734fa7910f16d0b008eeab50790198499c7b",
+    "duration": 164,
+    "coverUrl": "https://i1.hdslb.com/bfs/archive/1ca0354ee9a0aaed8fcaf1c880b4bac817e23ffd.jpg"
+  },
+  "descriptionSha256": "18078999879d1690ece561264e4a127e53356b9ae25df96363c748517946c1f3",
+  "originalCover": {
+    "url": "https://i1.hdslb.com/bfs/archive/1ca0354ee9a0aaed8fcaf1c880b4bac817e23ffd.jpg",
+    "imageObservedAt": "2026-12-01T13:29:06.484Z",
+    "sha256": "68489646e87da2548de0e9a224132af9442084fc460d50df7e60ae4ffbdeffb5",
+    "bytes": 49863,
+    "width": 863,
+    "height": 485
+  },
+  "songTitleEvidence": {
+    "url": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1Letm6YEdz",
+    "bvid": "BV1Letm6YEdz",
+    "httpStatus": 200,
+    "code": 0,
+    "observedAt": "2026-12-01T13:31:31.231Z",
+    "sourceSha256": "87f303bb5a3bebedc80c851b47001c91756f890b829d83d7460f439e61af664f",
+    "title": "🐳蓝色大肥鱼的兔子洞🐳",
+    "videoId": "BV1Letm6YEdz",
+    "publisher": "水原镜",
+    "tags": [
+      "发现《ラビットホール》",
+      "萌",
+      "可爱",
+      "3D",
+      "MMD",
+      "deepseek",
+      "蓝色大肥鱼",
+      "兔子洞"
+    ]
+  }
+}

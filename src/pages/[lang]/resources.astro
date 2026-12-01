@@ -21,7 +21,15 @@ const interactiveRanks=new Map(starRecords.map((record,index)=>[record.id,{...re
 const archiveByPath=new Map(archives.map(archive=>[archive.path,archive]));
 const pendingArchive=archiveByPath.get(registry.pendingAnimationEvidence?.path);
 const sourceStatus=(httpStatus:number)=>[412,429].includes(httpStatus)?s.pendingAnimation.endpointRestricted:s.pendingAnimation.sourceUnavailable;
-const refreshFailures=new Map(pendingArchive?.refreshFailures.map(row=>[row.bvid,row]));
+const refreshFailures=new Map<string,{observedAt:string;httpStatus:number;route:string}>();
+for(const archive of archives){
+  for(const failure of archive.refreshFailures){
+    const previous=refreshFailures.get(failure.bvid);
+    if(!previous || Date.parse(failure.observedAt)>Date.parse(previous.observedAt)){
+      refreshFailures.set(failure.bvid,{...failure,route:archive.route});
+    }
+  }
+}
 const pendingMusicSources=resources.filter(record=>record.category==='sources')
   .flatMap(record=>record.relations.filter(link=>link.role==='pending-animation-title-reference')
     .map(link=>({candidate:link.url,record})));
@@ -105,7 +113,8 @@ const pendingMusicSources=resources.filter(record=>record.category==='sources')
     {ordered.map(r=>{
       const cover=resourceCover(r,lang);
       const saved=r.likes?.evidence&&archiveByPath.get(r.likes.evidence.path);
-      const latestFailure=r.bvid&&refreshFailures.get(r.bvid);
+      const failure=r.bvid&&refreshFailures.get(r.bvid);
+      const latestFailure=failure&&r.likes&&Date.parse(failure.observedAt)>Date.parse(r.likes.observedAt)?failure:undefined;
       const stars=interactiveRanks.get(r.id);
       const sticker=stickerEntries.get(r.id);
       const rig=rigEntries.get(r.id);
@@ -140,7 +149,7 @@ const pendingMusicSources=resources.filter(record=>record.category==='sources')
       {r.category==='animation'&&<p class="resource-byline">{r.likes
         ? <><strong>#{animationRanks.get(r.id)} · {r.likes.count.toLocaleString(lang)} {s.likes}</strong> · <time datetime={r.likes.observedAt}>{beijingTime.format(new Date(r.likes.observedAt))}</time>{saved&&<> · <a class="text-link" href={path(saved.route)}>{s.snapshot}</a></>} · <a class="text-link" href={r.likes.sourceUrl} target="_blank" rel="noopener noreferrer">{s.liveLikes} ↗</a></>
         : s.unranked}</p>}
-      {latestFailure&&<p class="resource-byline" data-like-refresh-failure>{s.previousLikes} · <time datetime={latestFailure.observedAt}>{beijingTime.format(new Date(latestFailure.observedAt))}</time> · {sourceStatus(latestFailure.httpStatus)}</p>}
+      {latestFailure&&<p class="resource-byline" data-like-refresh-failure>{s.previousLikes} · <time datetime={latestFailure.observedAt}>{beijingTime.format(new Date(latestFailure.observedAt))}</time> · {sourceStatus(latestFailure.httpStatus)} · <a class="text-link" href={path(latestFailure.route)}>{s.snapshot}</a></p>}
       {r.category==='interactive'&&<p class="resource-byline" data-star-observation={stars?.stars}>{stars
         ? <><strong>#{stars.rank} · {stars.stars.toLocaleString(lang)} GitHub Stars</strong> · <time datetime={stars.observedAt}>{beijingTime.format(new Date(stars.observedAt))}</time> · <a class="text-link" href={stars.sourceUrl} target="_blank" rel="noopener noreferrer">{s.interactiveStars.source} ↗</a></>
         : s.interactiveStars.unranked}</p>}

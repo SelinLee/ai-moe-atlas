@@ -126,7 +126,7 @@ export function assertResourceCollections(collections, records) {
     }
   }
   for (const {id, format} of collections.rigs) {
-    if (!['live2d','mmd','vrm','2.5d'].includes(format)) throw new Error('Invalid rig format: ' + id);
+    if (!['live2d','mmd','vrm','warudo','vrchat','2.5d'].includes(format)) throw new Error('Invalid rig format: ' + id);
   }
   const lastSequences = new Map();
   for (const {id, series, episode, sequence, adaptation} of collections.comics) {
