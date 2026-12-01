@@ -1,0 +1,36 @@
+{
+  "url": "https://www.bilibili.com/opus/1231977657712771073",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-01T14:20:26.223Z",
+  "scope": "The public post identifies the author and both images. The selected portrait matches the retained exact source bytes. The artwork-specific CC BY-NC-SA 4.0 statement is from the retained creator page evidence.",
+  "postId": "1231977657712771073",
+  "requestUrl": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1231977657712771073",
+  "bodySha256": "1daa1006a60c37a9c270da81e72a2551687a7be0071b7da976f5fe766582e40a",
+  "author": "上善无形",
+  "authorId": 4456176,
+  "pubdate": 1785680551,
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/new_dyn/3c682551e90b44b1a02c01ed337b22884456176.png",
+    "httpStatus": 200,
+    "observedAt": "2026-12-01T14:20:39.468Z",
+    "sha256": "527b8911e690686424415991ffeb2f9e979b5f2b87b4c56640599ec9928d9940",
+    "bytes": 1372289,
+    "width": 1024,
+    "height": 1280,
+    "format": "png"
+  },
+  "retainedArtwork": {
+    "url": "https://i0.hdslb.com/bfs/new_dyn/3c682551e90b44b1a02c01ed337b22884456176.png",
+    "sha256": "527b8911e690686424415991ffeb2f9e979b5f2b87b4c56640599ec9928d9940",
+    "asset": "shangshan-whale/portrait"
+  },
+  "rightsEvidence": {
+    "url": "https://www.bilibili.com/opus/1231977657712771073",
+    "author": "上善无形",
+    "observedAt": "2026-09-28",
+    "method": "isolated Google Chrome public page",
+    "permissionText": "鲸鱼娘形象，此内容遵守CC BY-NC-SA 4.0协议。",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "sha256": "5b7cb7fcd7494451ab0e25b09391d2cf3f017a71845a6e9f1447f75edbdd8ce8"
+  }
+}

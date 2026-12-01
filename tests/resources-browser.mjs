@@ -278,6 +278,16 @@ try{
     assert.equal(row.uploadCoverLabel,articleImageLabel);
     assert.equal(row.uploadCoverSource,undefined);
   }
+  const creatorVideoCoverLabel={zh:'作者投稿封面',en:'Creator’s video cover',ja:'作者の動画カバー'}[lang];
+  for (const cover of uploadEvidence.projectExternalPreviews.filter(entry=>entry.sourceKind==='creator-video-cover')) {
+    const resource=registry.records.find(record=>record.url===cover.publication);
+    const card=page.locator('#'+resource.id);
+    assert.equal(await card.locator('.upload-cover-link').textContent(),creatorVideoCoverLabel+' ↗');
+    assert.equal(await card.locator('.cover-source-link').getAttribute('href'),cover.sourceUrl);
+    const row=directory.find(entry=>entry.sourceHref===cover.publication);
+    assert.equal(row.uploadCoverLabel,creatorVideoCoverLabel);
+    assert.equal(row.uploadCoverSource,cover.sourceUrl);
+  }
   const approvedCovers = directory.filter(row=>row.image && row.href.includes('/resources/?category='))
     .map(row=>[row.href.split('#').pop(),row.image.src,row.image.credit,row.image.source]).sort();
   const detailCovers = await page.locator('.resource-list img').evaluateAll(images=>images.map(img=>{

@@ -323,7 +323,8 @@ async function matchesProjectPublication(cover, record) {
     const mediaAllowed=image=>allowed?.includes(image?.origin) && !image.username && !image.password && !image.hash &&
       /\.(jpe?g|png|webp)$/i.test(image.pathname) &&
       (!image.search || (image.origin==='https://file.cdn.minimax.io' && image.search==='?x-oss-process=image/format,webp'));
-    return mediaAllowed(declared) && mediaAllowed(final) &&
+    return cover.sourceRole==='source-publication' && cover.sourceUrl===record.url &&
+      mediaAllowed(declared) && mediaAllowed(final) &&
       cover.publisher===record.publisher && source.earlierEvidence?.path===record.evidence.path &&
       source.earlierEvidence.sha256===record.evidence.sha256 &&
       source.document.url===record.url && source.document.httpStatus===cover.httpStatus &&
@@ -332,6 +333,23 @@ async function matchesProjectPublication(cover, record) {
       declaration?.url===cover.imageUrl && (declaration.kind==='body-image' ||
         (declaration.kind==='social-image' && Array.isArray(declaration.metadata) &&
           declaration.metadata.includes('og:image') && declaration.metadata.includes('twitter:image')));
+  }
+
+  if (cover.sourceKind==='creator-video-cover') {
+    const retained=await readEvidence(record.evidence,resourceRoot);
+    const creator=retained.creatorPost;
+    const video=recordsByUrl.get(cover.sourceUrl);
+    const original=uploadCovers.covers.find(entry=>entry.publication===cover.sourceUrl);
+    return cover.sourceRole==='creator-publication' && source.document.url===cover.sourceUrl &&
+      source.earlierEvidence?.path===record.evidence.path && source.earlierEvidence.sha256===record.evidence.sha256 &&
+      video?.category==='animation' && video.bvid===cover.bvid && video.publisher===cover.publisher &&
+      creator?.url===cover.sourceUrl && creator.bvid===cover.bvid && creator.publisher===cover.publisher &&
+      creator.profile===`https://space.bilibili.com/${cover.publisherId}` &&
+      source.document.requestUrl===`https://api.bilibili.com/x/web-interface/view/detail?bvid=${cover.bvid}` &&
+      source.document.observedAt===cover.observedAt && source.document.httpStatus===cover.httpStatus &&
+      source.image.observedAt===cover.imageObservedAt && source.image.httpStatus===cover.imageHttpStatus &&
+      original?.imageUrl===cover.imageUrl && original.sha256===cover.sha256 && original.publisherId===cover.publisherId &&
+      original.width===cover.width && original.height===cover.height && original.bytes===cover.bytes;
   }
 
   if (cover.sourceKind==='itch-page') {
@@ -405,11 +423,12 @@ for (const cover of uploadCovers.projectExternalPreviews) {
   const record=recordsByUrl.get(cover.publication);
   const distributionDemo=cover.sourceKind==='bilibili-demo' && cover.sourceRole==='distribution-video' &&
     record?.category==='sources' && resourceCollections.rigs.some(rig=>rig.id===record.id);
-  const publisherArtwork=cover.sourceKind==='publisher-article-image' && cover.sourceRole==='source-publication' &&
-    record?.category==='sources' && record.usage==='source-only' && cover.sourceUrl===record.url;
-  if ((cover.sourceKind==='publisher-article-image' ? !publisherArtwork : record?.category!=='interactive' && !distributionDemo) ||
-      coverPublications.has(cover.publication) ||
-      !publisherArtwork && !(cover.sourceRole==='project-publication' && cover.sourceUrl===record.url) &&
+  const sourceArtwork=['publisher-article-image','creator-video-cover'].includes(cover.sourceKind);
+  const matchingCategory=sourceArtwork ? record?.category==='sources' && record.usage==='source-only' :
+    record?.category==='interactive' || distributionDemo;
+  const directPublication=['source-publication','project-publication'].includes(cover.sourceRole) && cover.sourceUrl===record?.url;
+  if (!matchingCategory || coverPublications.has(cover.publication) ||
+      !directPublication &&
         !record.relations.some(link=>link.url===cover.sourceUrl && link.role===cover.sourceRole) ||
       cover.httpStatus!==200 || cover.imageHttpStatus!==200 || !cover.title?.trim() ||
       !digestPattern.test(cover.sourceSha256) || !digestPattern.test(cover.sha256) ||
@@ -445,7 +464,7 @@ for (const cover of uploadCovers.projectExternalPreviews) {
         throw new Error('Model cover differs from the retained creator distribution video: '+cover.publication);
       }
     }
-  } else if (['publisher-article-image','itch-page','github-readme-image','github-release-image','creator-published-demo',
+  } else if (['publisher-article-image','creator-video-cover','itch-page','github-readme-image','github-release-image','creator-published-demo',
       'creator-published-opening-artwork','host-published-idle-animation','github-linked-theme-preview'].includes(cover.sourceKind)) {
     if (!await matchesProjectPublication(cover,record)) {
       throw new Error('Project preview differs from its retained publication: '+cover.publication);

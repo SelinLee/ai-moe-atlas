@@ -44709,6 +44709,24 @@
       "bytes": 49863,
       "width": 863,
       "height": 485
+    },
+    {
+      "publication": "https://www.bilibili.com/video/BV1tD4X6AE7Q/",
+      "bvid": "BV1tD4X6AE7Q",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tD4X6AE7Q",
+      "httpStatus": 200,
+      "code": 0,
+      "observedAt": "2026-12-01T12:57:59.668Z",
+      "publisherId": 319625783,
+      "publisher": "水原镜",
+      "title": "【MMD模型配布】蓝色大肥鱼",
+      "pubdate": 1788078600,
+      "imageUrl": "https://i1.hdslb.com/bfs/archive/2d67228514605c6b5969087b9eed1c8c796608dc.jpg",
+      "imageObservedAt": "2026-12-01T14:20:47.279Z",
+      "sha256": "7ff384ede47eb006325676c8d4d3299fe8647c18fa4628d8b03cf6a1a817a6f0",
+      "bytes": 46758,
+      "width": 871,
+      "height": 490
     }
   ],
   "pending": [
@@ -54899,6 +54917,29 @@
       "height": 2592,
       "bytes": 3351228,
       "previousDigest": "55f107f625de193ea2993aaa6f3d9e81a5dd96d1d4029bcff0cc99ad39a24003"
+    },
+    {
+      "publication": "https://www.bilibili.com/opus/1231977657712771073",
+      "postId": "1231977657712771073",
+      "requestUrl": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1231977657712771073",
+      "source": "bilibili-opus-detail",
+      "author": "上善无形",
+      "authorId": 4456176,
+      "pubdate": 1785680551,
+      "position": 1,
+      "observedAt": "2026-12-01T14:20:26.223Z",
+      "httpStatus": 200,
+      "code": 0,
+      "bodySha256": "1daa1006a60c37a9c270da81e72a2551687a7be0071b7da976f5fe766582e40a",
+      "declaredImage": "http://i0.hdslb.com/bfs/new_dyn/3c682551e90b44b1a02c01ed337b22884456176.png",
+      "imageUrl": "https://i0.hdslb.com/bfs/new_dyn/3c682551e90b44b1a02c01ed337b22884456176.png",
+      "imageObservedAt": "2026-12-01T14:20:39.468Z",
+      "imageHttpStatus": 200,
+      "sha256": "527b8911e690686424415991ffeb2f9e979b5f2b87b4c56640599ec9928d9940",
+      "bytes": 1372289,
+      "width": 1024,
+      "height": 1280,
+      "previousDigest": "527b8911e690686424415991ffeb2f9e979b5f2b87b4c56640599ec9928d9940"
     }
   ],
   "projectExternalPreviews": [
@@ -55444,6 +55485,31 @@
       "previewEvidence": {
         "path": "content/research/2026-12-01/publisher-article-artwork-mico-space-bunny-antrofrog.json",
         "sha256": "253df0a7e888e0da26af042566fbfbbe24db33c40f6330e0f4fda53cbf58e6d0",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "publication": "https://xn--pssy23gqgbz2d718b.com/works/other202611130007.html",
+      "sourceUrl": "https://www.bilibili.com/video/BV1jEnD6RE1t/",
+      "sourceKind": "creator-video-cover",
+      "sourceRole": "creator-publication",
+      "bvid": "BV1jEnD6RE1t",
+      "title": "【原创角色PV】Meta 的 AI 还没有 AI 娘？Muse 娘来了！",
+      "publisher": "识知不失智",
+      "publisherId": 6348099,
+      "sourceSha256": "2ab5536b3b907aa81968e57383b30111444c711d44e7a50a88837c14d5ec150e",
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/0f2d6e6505fdcda334f7612928d6ab15237e6dd5.jpg",
+      "sha256": "330d9b7350b9346dbf6794f71dd15b003e87ce002b19ca1402b23b6fa53e4be4",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 209654,
+      "observedAt": "2026-12-01T14:20:48.237Z",
+      "imageObservedAt": "2026-12-01T14:20:49.032Z",
+      "httpStatus": 200,
+      "imageHttpStatus": 200,
+      "previewEvidence": {
+        "path": "content/research/2026-12-01/muse-design-archive-creator-video-cover.json",
+        "sha256": "6ae480a38acbcb82639d9768558fa1c0801ef012c5c27992c33f858d86ad099b",
         "kind": "browser-metadata-extract"
       }
     }

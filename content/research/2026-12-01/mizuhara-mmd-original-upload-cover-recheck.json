@@ -1,0 +1,53 @@
+{
+  "url": "https://www.bilibili.com/video/BV1tD4X6AE7Q/",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-01T14:20:44.766Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1tD4X6AE7Q",
+  "sourceSha256": "87b3377a339d811c52b42e29010fafc8806ceeff81fde9f203071d90bfd5df2b",
+  "scope": "The public Bilibili distribution upload verifies the uploader, credits and declared license. The source thumbnail matches the already-verified image. The Aplaybox model distribution has its own indexed terms.",
+  "officialVideo": {
+    "bvid": "BV1tD4X6AE7Q",
+    "title": "【MMD模型配布】蓝色大肥鱼",
+    "publisher": "水原镜",
+    "publisherId": 319625783,
+    "pubdate": 1788078600,
+    "descriptionSha256": "051393a5b70e1b6b3658b4c7ed869505edeaa79b8cc5fab150cd788c4e118fb4"
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/2d67228514605c6b5969087b9eed1c8c796608dc.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-01T14:20:47.279Z",
+    "sha256": "7ff384ede47eb006325676c8d4d3299fe8647c18fa4628d8b03cf6a1a817a6f0",
+    "bytes": 46758,
+    "width": 871,
+    "height": 490,
+    "format": "jpeg"
+  },
+  "previousCover": {
+    "evidence": {
+      "kind": "browser-metadata-extract",
+      "path": "content/research/2026-12-01/model-demo-and-desktop-artwork-review.json",
+      "sha256": "1f530b93fc7012a27ee07d1df2f204034574534ee4dbb1f2810c424574429b7c"
+    },
+    "url": "https://i1.hdslb.com/bfs/archive/2d67228514605c6b5969087b9eed1c8c796608dc.jpg",
+    "sha256": "7ff384ede47eb006325676c8d4d3299fe8647c18fa4628d8b03cf6a1a817a6f0"
+  },
+  "attribution": {
+    "modeling": "水原镜",
+    "conversionAndRigging": "耶栗Yaki",
+    "rendering": "夏紫瞳",
+    "characterDesign": [
+      "上善无形",
+      "ZipZipPipe"
+    ]
+  },
+  "rights": {
+    "uploaderDeclaredLicense": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "modelDistribution": "https://www.aplaybox.com/details/model/j9z4quaACJV1",
+    "modelEvidence": {
+      "path": "content/research/2026-11-07/mizuhara-fat-fish-mmd.json",
+      "sha256": "909a856b35409651e98b159bdbd2efd461471babe9e10667af47a3e63eeba65e",
+      "kind": "browser-metadata-extract"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "scope": "The archive links to the creator’s promotional video. Its upload cover matches the official Bilibili metadata and the catalogued original-cover record.",
+  "sources": [
+    {
+      "publication": "https://xn--pssy23gqgbz2d718b.com/works/other202611130007.html",
+      "publisher": "蓝色大肥鱼",
+      "sourceUrl": "https://www.bilibili.com/video/BV1jEnD6RE1t/",
+      "kind": "creator-video-cover",
+      "document": {
+        "url": "https://www.bilibili.com/video/BV1jEnD6RE1t/",
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1jEnD6RE1t",
+        "sha256": "2ab5536b3b907aa81968e57383b30111444c711d44e7a50a88837c14d5ec150e",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T14:20:48.237Z",
+        "title": "【原创角色PV】Meta 的 AI 还没有 AI 娘？Muse 娘来了！",
+        "publisher": "识知不失智",
+        "publisherId": 6348099,
+        "bvid": "BV1jEnD6RE1t"
+      },
+      "image": {
+        "url": "https://i0.hdslb.com/bfs/archive/0f2d6e6505fdcda334f7612928d6ab15237e6dd5.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T14:20:49.032Z",
+        "sha256": "330d9b7350b9346dbf6794f71dd15b003e87ce002b19ca1402b23b6fa53e4be4",
+        "bytes": 209654,
+        "width": 1920,
+        "height": 1080,
+        "format": "jpeg"
+      },
+      "earlierEvidence": {
+        "path": "content/research/2026-11-20/muse-girl-archive-and-rights.json",
+        "sha256": "15efc96b1e38c81ff0a6853628b4060325e0fd78cb3459cf6a6735c11c2eb1f2",
+        "kind": "browser-metadata-extract"
+      },
+      "rights": {
+        "creatorIllustrationAndDesignLicense": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Muse 娘原创设定 by （识知不失智）",
+        "thirdParty": [
+          "Muse",
+          "Meta",
+          "Llama",
+          "Jolly"
+        ],
+        "previewUse": "external-link-only"
+      }
+    }
+  ]
+}
