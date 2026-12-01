@@ -1,6 +1,7 @@
 ---
 import UploadCoverLink from '../../components/UploadCoverLink.astro';
-import { uploadCoverByPublication } from '../../lib/upload-covers';
+import { projectPreviewPublications, uploadCoverByPublication } from '../../lib/upload-covers';
+import {navigation} from '../../lib/navigation';
 import Layout from '../../layouts/Layout.astro';
 import PersonaPrompt from '../../components/PersonaPrompt.astro';
 import {locales,type Locale} from '../../lib/i18n';
@@ -157,7 +158,7 @@ const pendingMusicSources=resources.filter(record=>record.category==='sources')
         <h3>{s.rights}</h3><p>{r.rights[lang]}</p>
         {r.relations.length>0&&<><h3>{s.relations}</h3><ul>{r.relations.map(link=><li><a class="text-link" href={link.url} target="_blank" rel="noopener noreferrer">{link.title} ↗</a></li>)}</ul></>}
       </details>
-      <UploadCoverLink href={uploadCoverByPublication.get(r.url)} lang={lang}/>
+      <UploadCoverLink href={uploadCoverByPublication.get(r.url)} lang={lang} label={projectPreviewPublications.has(r.url) ? navigation[lang].projectPreview : undefined}/>
       <a class="text-link resource-original" href={r.url} target="_blank" rel="noopener noreferrer">{r.category==='personas'?s.persona.original:s.visit} ↗</a>
     </article>})}
   </div>

@@ -50,7 +50,7 @@
 [AI GIRLS · 初対面 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ · 吉田のハロウィン漫画](https://note.com/chatgpt_ysd/n/n43469edeace1) · [カワムラ · Gemini の自己決定権](https://note.com/chatgpt_ysd/n/na1af2456310d)
 
 <!-- category-picks:animations -->
-**[🎬 アニメ・動画二次創作](#animations)** · 2290 件\
+**[🎬 アニメ・動画二次創作](#animations)** · 2297 件\
 [チャット画面が彼女の世界のすべてだったら](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大きな魚のシェア生活 · 第2期1〜6話まとめ](https://www.bilibili.com/video/BV14F1uzPEPH/) · [第11夜 · 嫌々ながらの竜](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
@@ -573,6 +573,8 @@ dsh-TUI、Table Fridge、BigFatFish など5件を追加。dsh-TUI は Star 8,353
 <!-- interactive-ranking:end -->
 
 登録済みのデスクトップペット・インタラクティブ作品153件に、プロジェクトが公開したカバーやプレビューへのリンクを追加。 [CrossPet](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#crosspet) · [すみっこ · キャラクター動作](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#sumikko-mascot-character-parts) · [Kimi 娘 · 待機時の立ち絵](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#kimi-work-musume-pet) · [カバー確認記録](content/research/2026-12-01/github-interactive-cover-review.json)
+
+登録済みのペット15件にプロジェクトのプレビューを、note.com の作者記事44件に元のカバーを追加。 [Deepy · ターミナルのデモ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#dsh-tui-deepy-pixel-whale) · [ダーフェイユー · Android オーバーレイ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#merzlin-dsh-pet-indesktop) · [Green_Thursday · Claude キャラ比較](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#green-thursday-claude-character-comparison) · [カバー確認記録](content/research/2026-12-01/project-previews-and-note-cover-review.json)
 
 LingChat など3件を追加。棉花糖の項目を独自描画ステージの v1.0.0 へ更新。 [LingChat](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#lingchat-interactive-story-companion) · [棉花糖 v1.0.0](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#dsh-desktop-petbox)
 

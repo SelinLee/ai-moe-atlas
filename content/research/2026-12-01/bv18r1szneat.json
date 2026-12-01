@@ -1,0 +1,30 @@
+{
+  "url": "https://www.bilibili.com/video/BV18r1sznEaT/",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-01T10:17:46.841Z",
+  "scope": "The official view response confirms the uploader, video identity, publication time, duration, cover and cumulative likes. Credits follow the upload description.",
+  "officialVideo": {
+    "bvid": "BV18r1sznEaT",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV18r1sznEaT",
+    "observedAt": "2026-12-01T10:17:46.841Z",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "Claude思考人生中....",
+    "publisher": "宵烨yyyyy",
+    "publisherId": 401732693,
+    "pubdate": 1795755818,
+    "likes": 13,
+    "publicationDate": "2026-11-27",
+    "sourceSha256": "2a657009be96ce6a2cf9270ff7905f8bdddf19ea7282b964b412c5d371693690",
+    "duration": 49,
+    "description": "肥鱼小克的小故事",
+    "coverUrl": "https://i2.hdslb.com/bfs/archive/043ea190f437576656c66fba0877572fd87b6afb.jpg"
+  },
+  "coverSha256": "4a4d02f7cdbef89d95d2b75ac58eefa534b474a65ab57932ef4e14501849338e",
+  "discovery": {
+    "url": "https://search.bilibili.com/zh-Hans/all?keyword=Claude%E5%A8%98%20%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%B0%8F%E5%89%A7%E5%9C%BA&order=pubdate",
+    "observedAt": "2026-12-01T10:16:24.429Z",
+    "httpStatus": 200,
+    "htmlSha256": "039cdd6a025305d82791039ec6df84d703898da883d4028a36718b27c12b5c3d"
+  }
+}

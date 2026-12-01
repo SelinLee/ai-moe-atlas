@@ -50,7 +50,7 @@
 [AI GIRLS · 初见 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ ·《吉田的万圣节》](https://note.com/chatgpt_ysd/n/n43469edeace1) · [カワムラ · Gemini 的自主决定权](https://note.com/chatgpt_ysd/n/na1af2456310d)
 
 <!-- category-picks:animations -->
-**[🎬 动画与视频二创](#animations)** · 2290 条记录\
+**[🎬 动画与视频二创](#animations)** · 2297 条记录\
 [如果聊天窗口就是她的整个世界](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大肥鱼的合租日常 · 第二季 1–6 集合集](https://www.bilibili.com/video/BV14F1uzPEPH/) · [第十一夜 · 不情愿的龙](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
@@ -573,6 +573,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 <!-- interactive-ranking:end -->
 
 153 个已收录的桌宠与交互项目补上了作者发布的封面或效果图。 [CrossPet](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#crosspet) · [Sumikko · 角色动作](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#sumikko-mascot-character-parts) · [Kimi 娘 · 待机立绘](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#kimi-work-musume-pet) · [封面核对记录](content/research/2026-12-01/github-interactive-cover-review.json)
+
+15 个已收录的桌宠项目补上项目预览，44 篇 note.com 作者原帖补上封面。 [Deepy · 终端演示](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#dsh-tui-deepy-pixel-whale) · [肥鱼 · Android 悬浮预览](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#merzlin-dsh-pet-indesktop) · [绿色星期四 · Claude 角色对照](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#green-thursday-claude-character-comparison) · [核对记录](content/research/2026-12-01/project-previews-and-note-cover-review.json)
 
 新增 LingChat 等 3 个项目，并将棉花糖词条更新到 v1.0.0 的独立渲染舞台。 [LingChat](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#lingchat-interactive-story-companion) · [棉花糖 v1.0.0](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#dsh-desktop-petbox)
 

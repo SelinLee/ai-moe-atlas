@@ -5,7 +5,7 @@ const localized=x=>['zh','en','ja'].every(l=>typeof x?.[l]==='string'&&x[l].trim
 const https=x=>{try{const u=new URL(x);return u.protocol==='https:'&&!u.username&&!u.password;}catch{return false;}};
 const sha256=b=>createHash('sha256').update(b).digest('hex');
 
-async function readEvidence(evidence,root){
+export async function readEvidence(evidence,root){
   if(!/^content\/research\/\d{4}-\d{2}-\d{2}\/[a-z0-9]+(?:-[a-z0-9]+)*\.json$/.test(evidence?.path)||evidence.kind!=='browser-metadata-extract')throw new Error('Invalid resource evidence path');
   const bytes=await readFile(new URL(evidence.path,root));
   if(sha256(bytes)!==evidence.sha256)throw new Error('Resource evidence hash mismatch');

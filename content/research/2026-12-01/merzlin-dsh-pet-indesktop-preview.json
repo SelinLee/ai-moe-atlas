@@ -1,0 +1,26 @@
+{
+  "publication": "https://github.com/MerZlin/dsh-pet-indesktop/blob/34d810b1eadd98d00e7cb9b3b51428a45b5bf03e/README.md",
+  "method": "isolated-headless-google-chrome-and-github-git-blobs",
+  "artwork": {
+    "url": "https://raw.githubusercontent.com/MerZlin/dsh-pet-indesktop/34d810b1eadd98d00e7cb9b3b51428a45b5bf03e/docs/screenshots/android-pet/overlay-clock.png",
+    "commit": "34d810b1eadd98d00e7cb9b3b51428a45b5bf03e",
+    "path": "docs/screenshots/android-pet/overlay-clock.png",
+    "gitBlob": "6e0831231a98b4d5fcfeb563a9020b1a355ce96b",
+    "sha256": "98dc1247b3fa08978a23eb671d6c22932c4d3cadbb385ba7e117336975d35b5a",
+    "observedAt": "2026-12-01T10:14:49.019Z"
+  },
+  "source": {
+    "url": "https://github.com/MerZlin/dsh-pet-indesktop/blob/34d810b1eadd98d00e7cb9b3b51428a45b5bf03e/README.md",
+    "commit": "34d810b1eadd98d00e7cb9b3b51428a45b5bf03e",
+    "readmeSha256": "0dc28c0fd11736e47fd5808aee94a255137aae4fbeb47261f7c6dbc53dc975a0",
+    "gitBlob": "3927f6848a93e0bbc28e0a6a4982dd9dd4e0602a",
+    "declaration": "安装、功能边界和构建步骤见 [Android 说明](docs/ANDROID.md)，实际验证范围见",
+    "relatedGuide": {
+      "url": "https://github.com/MerZlin/dsh-pet-indesktop/blob/34d810b1eadd98d00e7cb9b3b51428a45b5bf03e/docs/ANDROID.md",
+      "gitBlob": "a6cb0681d5b57cad90df952b4f734814e14e554a",
+      "sha256": "cf32ffc47a2cddf5f281342df56ca92ed29dc05d700e7ba55ad83f68c30b1be5",
+      "title": "# Android 悬浮桌宠"
+    },
+    "relationship": "The README links the Android guide. The pinned project tree publishes the screenshot under docs/screenshots/android-pet/."
+  }
+}

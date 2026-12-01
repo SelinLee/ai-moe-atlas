@@ -3,8 +3,8 @@
   "updatedAt": "2026-12-01",
   "scope": "source-metadata-only",
   "pendingAnimationEvidence": {
-    "path": "content/research/2026-12-01/bilibili-cumulative-likes-two-rice-shorts.json",
-    "sha256": "e333b98bba48bd2316225adb373f9d0a610e207d5a55cfbebc55cd641decd5fd",
+    "path": "content/research/2026-12-01/bilibili-cumulative-likes-december-short-films.json",
+    "sha256": "dbe29d897a7aeceead2e0e5d1449b2d8c42de97f57c584a82161950860ad74e4",
     "kind": "browser-metadata-extract"
   },
   "records": [
@@ -183911,6 +183911,439 @@
         "evidence": {
           "path": "content/research/2026-12-01/bilibili-cumulative-likes-two-rice-shorts.json",
           "sha256": "e333b98bba48bd2316225adb373f9d0a610e207d5a55cfbebc55cd641decd5fd",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1yj1hzfero",
+      "bvid": "BV1yJ1hzfERo",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "Claude 小姐爱说相声 ·《克家大鸡窝》",
+        "en": "Miss Claude Performs Xiangsheng · The Claude Family Chicken Coop",
+        "ja": "Claude お嬢様の相声 · クロ家の大きな鶏小屋"
+      },
+      "url": "https://www.bilibili.com/video/BV1yJ1hzfERo/",
+      "publisher": "孑诺DESU",
+      "sourceTitle": "【AI讲相声】Claude小姐爱说相声——《克家大鸡窝》",
+      "summary": {
+        "zh": "孑诺DESU 把经典相声段子改成 Flash 风格的人偶演出。简介向 ZipZipPipe 的部分 AI 娘设计致谢。",
+        "en": "孑诺DESU reworks a classic xiangsheng comedy routine as a Flash-style puppet show. The uploader credits ZipZipPipe for some character designs.",
+        "ja": "孑诺DESU が古典相声を Flash 風の人形劇に翻案。投稿文は一部のキャラクターデザインを ZipZipPipe に帰属させています。"
+      },
+      "rights": {
+        "zh": "上传者将这部改编标为非商用二创。链接至 B 站投稿与封面，片中各图件的独立再使用条件待核。",
+        "en": "The uploader describes the adaptation as noncommercial fan work. Links to the original Bilibili upload and its cover. Separate reuse terms for the individual artwork are unconfirmed.",
+        "ja": "投稿者は非商用の二次創作と明記。Bilibili の元投稿とカバーを案内。作中の個別画像の二次利用条件は確認待ちです。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "孑诺DESU",
+          "url": "https://space.bilibili.com/20500048"
+        },
+        {
+          "role": "credited-character-design",
+          "title": "ZipZipPipe",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-12-01",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-01T01:28:53.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv1yj1hzfero.json",
+        "sha256": "b92fee221073a70d71b4def1fc8d7e51d45497a603b053e3a65d50a94ec71abd",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T10:17:45.454Z",
+        "httpStatus": 200,
+        "scope": "The official view response confirms the uploader, video identity, publication time, duration, cover and cumulative likes. Credits follow the upload description."
+      },
+      "likes": {
+        "count": 7,
+        "observedAt": "2026-12-01T10:17:45.454Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yJ1hzfERo",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-december-short-films.json",
+          "sha256": "dbe29d897a7aeceead2e0e5d1449b2d8c42de97f57c584a82161950860ad74e4",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1cc1xzxecd",
+      "bvid": "BV1CC1XzXECd",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "肥鱼童话 · 卖火柴的大肥鱼",
+        "en": "Fat Fish Fairy Tales · The Little Match Fish",
+        "ja": "ダーフェイユー童話 · マッチ売りのダーフェイユー"
+      },
+      "url": "https://www.bilibili.com/video/BV1CC1XzXECd/",
+      "publisher": "Mistral法棍猫在运营",
+      "sourceTitle": "肥鱼童话之卖火柴的大肥鱼",
+      "summary": {
+        "zh": "大雪天里，大肥鱼卖着火柴，遇见一位愿意帮她的老奶奶。",
+        "en": "A snowy fairy-tale short in which the Big Fat Fish sells matches and meets an older woman who helps her.",
+        "ja": "雪の中でマッチを売るダーフェイユーが、助けてくれるおばあさんと出会う童話短編。"
+      },
+      "rights": {
+        "zh": "链接至 B 站投稿与封面，片中各图件的独立再使用条件待核。",
+        "en": "Links to the original Bilibili upload and its cover. Separate reuse terms for the individual artwork are unconfirmed.",
+        "ja": "Bilibili の元投稿とカバーを案内。作中の個別画像の二次利用条件は確認待ちです。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "Mistral法棍猫在运营",
+          "url": "https://space.bilibili.com/9126506"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-11-30",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-30T12:19:29.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv1cc1xzxecd.json",
+        "sha256": "58594a18fb2f51a6cd9f95674f02458a40d514c1c4eab65a890826a8e17bbcc1",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T10:17:45.753Z",
+        "httpStatus": 200,
+        "scope": "The official view response confirms the uploader, video identity, publication time, duration, cover and cumulative likes. Credits follow the upload description."
+      },
+      "likes": {
+        "count": 24,
+        "observedAt": "2026-12-01T10:17:45.753Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1CC1XzXECd",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-december-short-films.json",
+          "sha256": "dbe29d897a7aeceead2e0e5d1449b2d8c42de97f57c584a82161950860ad74e4",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1ce1lzlekt",
+      "bvid": "BV1CE1LzLEKt",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "菲玉同学的观察记录 · 青春恋 AI 喜剧",
+        "en": "Feiyu’s Observation Notes · An AI Romantic Comedy",
+        "ja": "菲玉さんの観察記録 · 青春AIラブコメ"
+      },
+      "url": "https://www.bilibili.com/video/BV1CE1LzLEKt/",
+      "publisher": "LHQAQ-Li",
+      "sourceTitle": "我的青春恋AI喜剧果然没问题 - 菲玉（肥鱼）同学的观察记录 【AI演绎小剧场】",
+      "summary": {
+        "zh": "LHQAQ-Li 发布的青春恋爱风格小剧场，标题以菲玉（肥鱼）同学为主角，投稿提及 MiniMax H3。",
+        "en": "A school romance skit uploaded by LHQAQ-Li, featuring Feiyu. The description mentions MiniMax H3.",
+        "ja": "LHQAQ-Li 投稿の青春ラブコメ風寸劇。主人公は菲玉（肥鱼）で、投稿文には MiniMax H3 への言及があります。"
+      },
+      "rights": {
+        "zh": "链接至 B 站投稿与封面，片中各图件的独立再使用条件待核。",
+        "en": "Links to the original Bilibili upload and its cover. Separate reuse terms for the individual artwork are unconfirmed.",
+        "ja": "Bilibili の元投稿とカバーを案内。作中の個別画像の二次利用条件は確認待ちです。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "LHQAQ-Li",
+          "url": "https://space.bilibili.com/3706956374084350"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-11-29",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-29T10:31:23.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv1ce1lzlekt.json",
+        "sha256": "55c8f5e660b385b68005dc08ab55c405ed0f01e6b4b6aa7ebfb8912cb487a3cf",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T10:17:45.454Z",
+        "httpStatus": 200,
+        "scope": "The official view response confirms the uploader, video identity, publication time, duration, cover and cumulative likes. Credits follow the upload description."
+      },
+      "likes": {
+        "count": 23,
+        "observedAt": "2026-12-01T10:17:45.454Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1CE1LzLEKt",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-december-short-films.json",
+          "sha256": "dbe29d897a7aeceead2e0e5d1449b2d8c42de97f57c584a82161950860ad74e4",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv18r1szneat",
+      "bvid": "BV18r1sznEaT",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "Claude 思考人生中",
+        "en": "Claude Ponders Life",
+        "ja": "Claude、人生について考え中"
+      },
+      "url": "https://www.bilibili.com/video/BV18r1sznEaT/",
+      "publisher": "宵烨yyyyy",
+      "sourceTitle": "Claude思考人生中....",
+      "summary": {
+        "zh": "宵烨yyyyy 发布的肥鱼与小克同人小故事。",
+        "en": "A short fan story about the Big Fat Fish and Claude, uploaded by 宵烨yyyyy.",
+        "ja": "宵烨yyyyy が投稿した、ダーフェイユーと Claude の二次創作短編。"
+      },
+      "rights": {
+        "zh": "链接至 B 站投稿与封面，片中各图件的独立再使用条件待核。",
+        "en": "Links to the original Bilibili upload and its cover. Separate reuse terms for the individual artwork are unconfirmed.",
+        "ja": "Bilibili の元投稿とカバーを案内。作中の個別画像の二次利用条件は確認待ちです。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "宵烨yyyyy",
+          "url": "https://space.bilibili.com/401732693"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-11-27",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-27T05:03:38.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv18r1szneat.json",
+        "sha256": "ff82a767eef0479cdd6df414636e4ee937ee1bddeec4223820df81e8812dcc65",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T10:17:46.841Z",
+        "httpStatus": 200,
+        "scope": "The official view response confirms the uploader, video identity, publication time, duration, cover and cumulative likes. Credits follow the upload description."
+      },
+      "likes": {
+        "count": 13,
+        "observedAt": "2026-12-01T10:17:46.841Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV18r1sznEaT",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-december-short-films.json",
+          "sha256": "dbe29d897a7aeceead2e0e5d1449b2d8c42de97f57c584a82161950860ad74e4",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1cvw86eell",
+      "bvid": "BV1CVW86EELL",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "带着大肥鱼穿越 2006 年 · 第 30 集",
+        "en": "Back to 2006 with the Big Fat Fish · Episode 30",
+        "ja": "ダーフェイユーと2006年へ · 第30話"
+      },
+      "url": "https://www.bilibili.com/video/BV1CVW86EELL/",
+      "publisher": "不正经的游戏讲师",
+      "sourceTitle": "带着大肥鱼穿越2006年 第三十集【动画短片】",
+      "summary": {
+        "zh": "不正经的游戏讲师发布的《带着大肥鱼穿越 2006 年》系列动画第 30 集。",
+        "en": "Episode 30 of the animated series Back to 2006 with the Big Fat Fish, uploaded by 不正经的游戏讲师.",
+        "ja": "不正经的游戏讲师 が投稿したアニメシリーズ『ダーフェイユーと2006年へ』の第30話。"
+      },
+      "rights": {
+        "zh": "链接至 B 站投稿与封面，片中各图件的独立再使用条件待核。",
+        "en": "Links to the original Bilibili upload and its cover. Separate reuse terms for the individual artwork are unconfirmed.",
+        "ja": "Bilibili の元投稿とカバーを案内。作中の個別画像の二次利用条件は確認待ちです。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "不正经的游戏讲师",
+          "url": "https://space.bilibili.com/672414656"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-11-09",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-09T15:45:46.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv1cvw86eell.json",
+        "sha256": "9f2c6bd2e82efbc5565f401b18c1c02078df5eace56177c9c11b1aa5a21503f1",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T10:17:47.239Z",
+        "httpStatus": 200,
+        "scope": "The official view response confirms the uploader, video identity, publication time, duration, cover and cumulative likes. Credits follow the upload description."
+      },
+      "likes": {
+        "count": 60,
+        "observedAt": "2026-12-01T10:17:47.239Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1CVW86EELL",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-december-short-films.json",
+          "sha256": "dbe29d897a7aeceead2e0e5d1449b2d8c42de97f57c584a82161950860ad74e4",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1tuwn6eefo",
+      "bvid": "BV1TUWn6eEfo",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "大肥鱼 · 捞月吗？让我试试",
+        "en": "Big Fat Fish · Catch the Moon? Let Me Try",
+        "ja": "ダーフェイユー · 月をすくうの？ やってみる"
+      },
+      "url": "https://www.bilibili.com/video/BV1TUWn6eEfo/",
+      "publisher": "_敢宝",
+      "sourceTitle": "“大肥鱼：捞月吗？让我试试”",
+      "summary": {
+        "zh": "_敢宝发布的捞月短片。投稿将角色归于上善无形原案，并列出 ZipZipPipe 与这个刀子真甜作为参考。",
+        "en": "A moon-catching short uploaded by _敢宝. The description credits 上善无形 for the character and names ZipZipPipe and 这个刀子真甜 as references.",
+        "ja": "_敢宝 による月をすくう短編。投稿文はキャラクター原案を上善无形に帰属させ、ZipZipPipe と 这个刀子真甜 を参照元に挙げています。"
+      },
+      "rights": {
+        "zh": "投稿引用 CC BY-NC-SA 4.0 说明鲸鱼娘原设的衍生使用。链接至 B 站投稿与封面，片中各图件的独立再使用条件待核。",
+        "en": "The description cites CC BY-NC-SA 4.0 for the fan use of the original Whale Girl design. Links to the original Bilibili upload and its cover. Separate reuse terms for the individual artwork are unconfirmed.",
+        "ja": "投稿文はクジラ娘原案の二次利用について CC BY-NC-SA 4.0 を参照。Bilibili の元投稿とカバーを案内。作中の個別画像の二次利用条件は確認待ちです。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "_敢宝",
+          "url": "https://space.bilibili.com/3690990940457260"
+        },
+        {
+          "role": "credited-character-design",
+          "title": "上善无形 · 鲸鱼娘原案",
+          "url": "https://www.bilibili.com/opus/1231977657712771073"
+        },
+        {
+          "role": "credited-design-reference",
+          "title": "ZipZipPipe",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "stated-character-license",
+          "title": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-11-09",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-09T04:00:00.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv1tuwn6eefo.json",
+        "sha256": "8e63a1cc368a16a38a011cb32767f2ad4c60ebf9f28e3a9472aa9e23e6f8e6ac",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T10:17:47.124Z",
+        "httpStatus": 200,
+        "scope": "The official view response confirms the uploader, video identity, publication time, duration, cover and cumulative likes. Credits follow the upload description."
+      },
+      "likes": {
+        "count": 232,
+        "observedAt": "2026-12-01T10:17:47.124Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1TUWn6eEfo",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-december-short-films.json",
+          "sha256": "dbe29d897a7aeceead2e0e5d1449b2d8c42de97f57c584a82161950860ad74e4",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1pdwx6pejv",
+      "bvid": "BV1PDWX6pEjV",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "Gemini 眼中的鲸鱼娘",
+        "en": "Whale Girl Through Gemini’s Eyes",
+        "ja": "Gemini の目に映るクジラ娘"
+      },
+      "url": "https://www.bilibili.com/video/BV1PDWX6pEjV/",
+      "publisher": "阿宝养的大肥鱼",
+      "sourceTitle": "gemini眼中的鲸鱼娘",
+      "summary": {
+        "zh": "阿宝养的大肥鱼发布的鲸鱼娘短片，题名以 Gemini 的视角呈现角色。",
+        "en": "A Whale Girl short uploaded by 阿宝养的大肥鱼, whose title frames the character from Gemini’s perspective.",
+        "ja": "阿宝养的大肥鱼 が投稿したクジラ娘の短編。題名では Gemini の視点でキャラクターを描いています。"
+      },
+      "rights": {
+        "zh": "链接至 B 站投稿与封面，片中各图件的独立再使用条件待核。",
+        "en": "Links to the original Bilibili upload and its cover. Separate reuse terms for the individual artwork are unconfirmed.",
+        "ja": "Bilibili の元投稿とカバーを案内。作中の個別画像の二次利用条件は確認待ちです。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "阿宝养的大肥鱼",
+          "url": "https://space.bilibili.com/1548175124"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-11-12",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-12T06:47:59.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv1pdwx6pejv.json",
+        "sha256": "4b0d73ca56e2efa63c30eabe660873401f02a949e6ca0f03ab7d8008a9448ee9",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T10:17:48.340Z",
+        "httpStatus": 200,
+        "scope": "The official view response confirms the uploader, video identity, publication time, duration, cover and cumulative likes. Credits follow the upload description."
+      },
+      "likes": {
+        "count": 6,
+        "observedAt": "2026-12-01T10:17:48.340Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1PDWX6pEjV",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-december-short-films.json",
+          "sha256": "dbe29d897a7aeceead2e0e5d1449b2d8c42de97f57c584a82161950860ad74e4",
           "kind": "browser-metadata-extract"
         }
       }

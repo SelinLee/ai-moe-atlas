@@ -1,0 +1,30 @@
+{
+  "url": "https://www.bilibili.com/video/BV1CC1XzXECd/",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-01T10:17:45.753Z",
+  "scope": "The official view response confirms the uploader, video identity, publication time, duration, cover and cumulative likes. Credits follow the upload description.",
+  "officialVideo": {
+    "bvid": "BV1CC1XzXECd",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1CC1XzXECd",
+    "observedAt": "2026-12-01T10:17:45.753Z",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "肥鱼童话之卖火柴的大肥鱼",
+    "publisher": "Mistral法棍猫在运营",
+    "publisherId": 9126506,
+    "pubdate": 1796041169,
+    "likes": 24,
+    "publicationDate": "2026-11-30",
+    "sourceSha256": "5a0571a43c1801224c3463279c97e25ea39dd747997be769b4601d057a37acac",
+    "duration": 54,
+    "description": "大雪天里，卖火柴的大肥鱼遇见能帮助她的老奶奶。",
+    "coverUrl": "https://i1.hdslb.com/bfs/archive/b551dd8448bc66e24851c9eb732d89a0eaa52b89.jpg"
+  },
+  "coverSha256": "50ea069e00ff2edbb124a78ebfc4f4587fef667fc2849350e76eccab02240578",
+  "discovery": {
+    "url": "https://search.bilibili.com/zh-Hans/all?keyword=Claude%E5%A8%98%20%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%B0%8F%E5%89%A7%E5%9C%BA&order=pubdate",
+    "observedAt": "2026-12-01T10:16:24.429Z",
+    "httpStatus": 200,
+    "htmlSha256": "039cdd6a025305d82791039ec6df84d703898da883d4028a36718b27c12b5c3d"
+  }
+}

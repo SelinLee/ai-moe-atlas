@@ -1,0 +1,30 @@
+{
+  "url": "https://www.bilibili.com/video/BV1yJ1hzfERo/",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-01T10:17:45.454Z",
+  "scope": "The official view response confirms the uploader, video identity, publication time, duration, cover and cumulative likes. Credits follow the upload description.",
+  "officialVideo": {
+    "bvid": "BV1yJ1hzfERo",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yJ1hzfERo",
+    "observedAt": "2026-12-01T10:17:45.454Z",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "【AI讲相声】Claude小姐爱说相声——《克家大鸡窝》",
+    "publisher": "孑诺DESU",
+    "publisherId": 20500048,
+    "pubdate": 1796088533,
+    "likes": 7,
+    "publicationDate": "2026-12-01",
+    "sourceSha256": "e0ecb94dab40c8d8de242aea38a94f388d0d566d5be6fe5182eaac3a22e20b69",
+    "duration": 297,
+    "description": "全片古法手搓 Flash 式人偶演出台。\n\n下集想听哪位 AI 娘上台挨损？欢迎在评论区报菜名！觉得乐呵顺手给主包赏个三连吧~\n（改编自经典相声段子；部分 AI 娘角色设计鸣谢@ZipZipPipe ， 非商用二创）",
+    "coverUrl": "https://i1.hdslb.com/bfs/archive/5db7455e29bf7953f720b021795a6ffab47a9ffe.jpg"
+  },
+  "coverSha256": "3ffbe696fec9ca3d9bac27739678e056b0dc60edf22464836fa5474bd5547d8c",
+  "discovery": {
+    "url": "https://search.bilibili.com/zh-Hans/all?keyword=Claude%E5%A8%98%20%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%B0%8F%E5%89%A7%E5%9C%BA&order=pubdate",
+    "observedAt": "2026-12-01T10:16:24.429Z",
+    "httpStatus": 200,
+    "htmlSha256": "039cdd6a025305d82791039ec6df84d703898da883d4028a36718b27c12b5c3d"
+  }
+}

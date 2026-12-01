@@ -1,0 +1,30 @@
+{
+  "url": "https://www.bilibili.com/video/BV1PDWX6pEjV/",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-01T10:17:48.340Z",
+  "scope": "The official view response confirms the uploader, video identity, publication time, duration, cover and cumulative likes. Credits follow the upload description.",
+  "officialVideo": {
+    "bvid": "BV1PDWX6pEjV",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1PDWX6pEjV",
+    "observedAt": "2026-12-01T10:17:48.340Z",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "gemini眼中的鲸鱼娘",
+    "publisher": "阿宝养的大肥鱼",
+    "publisherId": 1548175124,
+    "pubdate": 1794466079,
+    "likes": 6,
+    "publicationDate": "2026-11-12",
+    "sourceSha256": "58fb0961e9ad03e260951f8cf0501c32692cdae3e5407181e169022a3e2f3633",
+    "duration": 12,
+    "description": "-",
+    "coverUrl": "https://i0.hdslb.com/bfs/archive/75550a7818a568c52e6eee1f5c11daeb5403d860.jpg"
+  },
+  "coverSha256": "29bf96696ff022a80948b94ef20e086c7af58dd5e9ec8eb73997e3561b87404e",
+  "discovery": {
+    "url": "https://search.bilibili.com/zh-Hans/all?keyword=Gemini%E5%A8%98%2011%E6%9C%8828%E6%97%A5%20%E6%89%8B%E4%B9%A6&order=pubdate",
+    "observedAt": "2026-12-01T10:16:24.370Z",
+    "httpStatus": 200,
+    "htmlSha256": "f3567b81a3bfeb3459718a3bd510039c6864cec715279918942ee298e7964404"
+  }
+}
