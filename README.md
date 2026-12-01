@@ -318,6 +318,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 
 ### 📖 漫画与连载
 
+カワムラ等作者在 note.com 发布的漫画，已补上原帖里的封面链接。 [ChatGPT 的吉田 · 万圣节 AI 术语漫画](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-yoshida-halloween-ai-terms) · [Gemini 的自主决定权 · 吉田系列附录漫画](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-gemini-self-determination-comic)
+
 《初见》和《联系方式》的漫画条目都附有萤火之森QWQ的原投稿封面，也可点「查看动画改编」跳到对应版本。 [AI GIRLS · 初见 · 原作漫画](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#ai-girls-first-meeting-original) · [《AI GIRLS》日常篇 · 联系方式原作](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#ai-girls-contact-details-original)
 
 补入カワムラ的两篇漫画随笔，附原帖和对应的「推し庭」入口。 [AI 评论与回复](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-yoshida-ai-comments-comic) · [小猪与狼的深夜会议](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-yoshida-pig-and-wolf-comic)

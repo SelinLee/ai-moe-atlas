@@ -57,6 +57,40 @@ for (const row of uploadCovers.pending) {
   }
   pendingCoverIds.add(row.bvid);
 }
+const notePublication = /^(https:\/\/note\.com\/[a-zA-Z0-9_]+)\/n\/n[0-9a-f]+$/;
+const noteImage = /^https:\/\/assets\.st-note\.com\/production\/uploads\/images\/\d+\/rectangle_large_type_2_[0-9a-f]+\.(jpe?g|png|webp)$/;
+const digestPattern = /^[0-9a-f]{64}$/;
+for (const cover of uploadCovers.noteCovers) {
+  const record=recordsByUrl.get(cover.publication);
+  if (!record || coverPublications.has(cover.publication) ||
+      cover.publication.match(notePublication)?.[1]!==cover.publisherUrl ||
+      !cover.publisher?.trim() || !cover.title?.trim() ||
+      cover.httpStatus!==200 || cover.imageHttpStatus!==200 ||
+      !noteImage.test(cover.imageUrl) ||
+      cover.shareImage?.split('?')[0]!==cover.imageUrl ||
+      cover.headerImage?.split('?')[0]!==cover.imageUrl ||
+      !digestPattern.test(cover.htmlSha256) || !digestPattern.test(cover.sha256) ||
+      ![cover.width,cover.height,cover.bytes].every(value=>Number.isSafeInteger(value)&&value>0) ||
+      !(Date.parse(cover.imageObservedAt)>=Date.parse(cover.observedAt) && Date.parse(cover.observedAt)>=Date.parse(cover.publishedAt))) {
+    throw new Error('Invalid note.com upload cover evidence: '+cover.publication);
+  }
+  const observation=JSON.parse(await readFile(record.evidence.path,'utf8'));
+  if (observation.url!==record.url || Date.parse(observation.publishedAt ?? observation.publicationTime)!==Date.parse(cover.publishedAt)) {
+    throw new Error('Note.com cover differs from retained comic publication: '+cover.publication);
+  }
+  coverPublications.add(cover.publication);
+}
+const pendingNotePublications=new Set();
+for (const row of uploadCovers.notePending) {
+  if (!recordsByUrl.has(row.publication) || !notePublication.test(row.publication) ||
+      coverPublications.has(row.publication) || pendingNotePublications.has(row.publication) ||
+      row.httpStatus!==200 || row.reason!=='no-published-header' || !row.title?.trim() ||
+      !Number.isFinite(Date.parse(row.observedAt)) || !digestPattern.test(row.htmlSha256) ||
+      noteImage.test(row.structuredImage)) {
+    throw new Error('Invalid pending note.com cover: '+row.publication);
+  }
+  pendingNotePublications.add(row.publication);
+}
 console.log(`Validated ${coverPublications.size} external links to original upload covers.`);
 
 const categoryArtworkLicenses=new Set([

@@ -7,8 +7,8 @@ const origin = process.env.ATLAS_TEST_URL ?? 'http://127.0.0.1:4322/ai-moe-atlas
 const reviews = JSON.parse(await readFile('content/reviews/artwork-uses.json', 'utf8'));
 const collections = JSON.parse(await readFile('content/resource-collections.json', 'utf8'));
 const covers = JSON.parse(await readFile('content/category-preview-artwork.json', 'utf8'));
-const uploadLinks = JSON.parse(await readFile('content/upload-cover-links.json', 'utf8')).covers;
-const coversByPublication = new Map(uploadLinks.map(c => [c.publication, c.imageUrl]));
+const uploadEvidence = JSON.parse(await readFile('content/upload-cover-links.json', 'utf8'));
+const coversByPublication = new Map([...uploadEvidence.covers, ...uploadEvidence.noteCovers].map(c => [c.publication, c.imageUrl]));
 const browser = await chromium.launch({ channel:'chrome', headless:true });
 try {
   const page = await browser.newPage({viewport:{width:390,height:844}});

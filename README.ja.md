@@ -318,6 +318,8 @@ Mao绒绒家园 と 狐宫静 の Live2D 原投稿を追加し、神宫凉子 �
 
 ### 📖 漫画と連載
 
+カワムラさんたちが note.com で公開した漫画に、各記事のカバー画像へのリンクを追加しました。 [ChatGPT のヨシダ · ハロウィン AI用語漫画](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-yoshida-halloween-ai-terms) · [Gemini の自己決定権 · ヨシダの付録漫画](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-gemini-self-determination-comic)
+
 「初対面」と「連絡先」の各項目には、萤火之森QWQによる元の投稿のカバー画像とアニメ版へのリンクがあります。 [AI GIRLS · 初対面 · 原作漫画](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#ai-girls-first-meeting-original) · [『AI GIRLS』日常編 · 連絡先の原作](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#ai-girls-contact-details-original)
 
 カワムラのコミックエッセイ2本を追加。原記事と対応する「推し庭」の入口を掲載。 [AI のコメントと返信](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-yoshida-ai-comments-comic) · [ブタとオオカミの深夜会議](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-yoshida-pig-and-wolf-comic)
