@@ -1,0 +1,24 @@
+{
+  "url": "https://www.bilibili.com/video/BV12517zdE47/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV12517zdE47",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-01T08:39:30.088Z",
+  "scope": "Bilibili view metadata confirms the current title and uploader for the same BV, account ID and publication time. Earlier evidence retains the original credits and source links.",
+  "metadata": {
+    "bvid": "BV12517zdE47",
+    "title": "喜欢你 要浪漫定义～｜大肥鱼翻唱《暖色呓语》",
+    "owner": {
+      "mid": 3690995870862161,
+      "name": "我不是只吃大白饭"
+    },
+    "pubdate": 1795695345
+  },
+  "priorUploader": "我不是只吃大白饭",
+  "priorTitle": "大肥鱼翻唱《暖色呓语》｜喜欢你 要浪漫定义～",
+  "priorEvidence": {
+    "path": "content/research/2026-11-27/bv12517zde47.json",
+    "sha256": "8586c079fef01fc2ae5fc3ffef066fde3c85de35bf81ef1ef196c7aa239fdbd8",
+    "kind": "browser-metadata-extract"
+  }
+}

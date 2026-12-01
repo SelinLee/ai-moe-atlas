@@ -48,11 +48,16 @@ for (const row of uploadCovers.pending) {
   const record=recordsByUrl.get(`https://www.bilibili.com/video/${row.bvid}/`);
   const placeholder=row.reason==='platform-placeholder' && row.httpStatus===200 && row.code===0 &&
     /^https:\/\/i\d+\.hdslb\.com\/bfs\/archive\/transparent\.png$/.test(row.returnedImageUrl);
+  const blankImage=row.reason==='blank-cdn-image' && row.httpStatus===200 && row.code===0 &&
+    /^https:\/\/i\d+\.hdslb\.com\/bfs\/archive\/[a-f0-9]{40}\.png$/.test(row.returnedImageUrl) &&
+    /^[a-f0-9]{64}$/.test(row.imageSha256) &&
+    [row.width,row.height,row.bytes].every(value=>Number.isSafeInteger(value)&&value>0) &&
+    Date.parse(row.imageObservedAt)>=Date.parse(row.observedAt);
   const unavailable=row.reason==='source-unavailable' && Number.isInteger(row.httpStatus) &&
     (row.httpStatus!==200 || (Number.isInteger(row.code) && row.code!==0));
   if (!record || coverPublications.has(record.url) || pendingCoverIds.has(row.bvid) ||
       row.snapshotUrl!=='https://api.bilibili.com/x/web-interface/view?bvid='+row.bvid ||
-      !Number.isFinite(Date.parse(row.observedAt)) || !(placeholder || unavailable)) {
+      !Number.isFinite(Date.parse(row.observedAt)) || !(placeholder || blankImage || unavailable)) {
     throw new Error('Invalid pending upload cover: '+row.bvid);
   }
   pendingCoverIds.add(row.bvid);
@@ -185,7 +190,7 @@ for (const cover of uploadCovers.appleMusicCovers) {
   }
   coverPublications.add(cover.publication);
 }
-console.log(`Validated ${coverPublications.size} external links to original upload covers.`);
+console.log(`Validated ${coverPublications.size} external links to upload and release covers.`);
 
 const categoryArtworkLicenses=new Set([
   'https://creativecommons.org/licenses/by-nc-sa/4.0/',

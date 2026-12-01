@@ -1,0 +1,24 @@
+{
+  "url": "https://www.bilibili.com/video/BV1E6yBzvEqW/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1E6yBzvEqW",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-01T08:38:44.954Z",
+  "scope": "Bilibili view metadata confirms the current title and uploader for the same BV, account ID and publication time. Earlier evidence retains the original credits and source links.",
+  "metadata": {
+    "bvid": "BV1E6yBzvEqW",
+    "title": "这首歌还能再战10年，大肥鱼翻唱《火花》大肥鱼无限片场【AI MV 大赛】",
+    "owner": {
+      "mid": 27926763,
+      "name": "一依_oi"
+    },
+    "pubdate": 1795583186
+  },
+  "priorUploader": "是劲劲子",
+  "priorTitle": "这首歌还能再战10年，大肥鱼翻唱《火花》大肥鱼无限片场【AI MV 大赛】",
+  "priorEvidence": {
+    "path": "content/research/2026-11-25/bv1e6ybzveqw.json",
+    "sha256": "c387b67d38f112c53ffe281f3de4740c758eed99bfd7bd82bc10b0f557a42e7b",
+    "kind": "browser-metadata-extract"
+  }
+}

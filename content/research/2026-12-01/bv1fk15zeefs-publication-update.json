@@ -1,0 +1,24 @@
+{
+  "url": "https://www.bilibili.com/video/BV1fK15zeEFS/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fK15zeEFS",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-01T08:44:29.403Z",
+  "scope": "Bilibili view metadata confirms the current title and uploader for the same BV, account ID and publication time. Earlier evidence retains the original credits and source links.",
+  "metadata": {
+    "bvid": "BV1fK15zeEFS",
+    "title": "“惊天大案！大肥鱼外包千问和Claude结果被当场抓包！”",
+    "owner": {
+      "mid": 667306964,
+      "name": "初夏旳雨"
+    },
+    "pubdate": 1795926457
+  },
+  "priorUploader": "初夏旳雨",
+  "priorTitle": "外包翻车！千问与 Claude 被迫打工！",
+  "priorEvidence": {
+    "path": "content/research/2026-11-29/bv1fk15zeefs.json",
+    "sha256": "b021ac0dd4e2efe3fca9e21467fa11f35062cf68908c1944065e97e3175b9566",
+    "kind": "browser-metadata-extract"
+  }
+}
