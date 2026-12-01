@@ -155,7 +155,10 @@ function githubCoverDeclarationMatches(cover, rawReadme) {
   if (declaration===`- \`${cover.assetPath}\`：封面`) return true;
   const source=declaration?.match(/<img\b[^>]*?\bsrc\s*=\s*["']([^"']+)["']/i)?.[1] ??
     declaration?.match(/^!\[[^\]\n]*\]\(\s*<?([^<>\s()]+)>?(?:\s+"[^"\n]*")?\s*\)$/)?.[1] ??
-    (cover.kind==='source-artwork' ? declaration?.match(/^\|\s+\[[^\]\n]+\]\(([^<>\s()]+)\)\s*\|/)?.[1] : undefined);
+    (cover.kind==='source-artwork' ? (
+      declaration?.match(/^\|\s+\[[^\]\n]+\]\(([^<>\s()]+)\)\s*\|/)?.[1] ??
+      declaration?.match(/^\|\s+`([^<>\s`]+)`\s*\|/)?.[1]
+    ) : undefined);
   return Boolean(source && URL.canParse(source,rawReadme) && new URL(source,rawReadme).href===cover.imageUrl);
 }
 
@@ -313,10 +316,27 @@ async function matchesGithubSourceArtwork(cover, record) {
       credits.httpStatus===200 && /^[a-f0-9]{40}$/.test(credits.gitBlobSha) &&
       digestPattern.test(credits.sourceSha256) && Number.isSafeInteger(credits.line) && credits.line>0 &&
       Boolean(credits.creditedArtist?.trim() && credits.license?.trim() && credits.scope?.trim());
+    const terms=source.publicationTerms;
+    const termsPath=terms?.path?.split('/').map(encodeURIComponent).join('/');
+    const retainedTerms=terms?.rawUrl===rawRoot+termsPath && terms.url===blobRoot+termsPath &&
+      terms.commit===commit && terms.httpStatus===200 && /^[a-f0-9]{40}$/.test(terms.gitBlobSha) &&
+      digestPattern.test(terms.sourceSha256) &&
+      hasRetainedFile(original,[terms.rawUrl],terms.sourceSha256,terms.gitBlobSha);
+    const index=source.releaseIndex;
+    const linkedPath=index?.declaration?.text?.match(/\[[^\]\n]+\]\(([^<>\s()]+\/)\)/)?.[1];
+    const folder=linkedPath && URL.parse(linkedPath,index.rawUrl);
+    const documentedRelease=retainedTerms && index?.rawUrl===rawRoot+documentPath &&
+      index.url===record.url && /^[a-f0-9]{40}$/.test(index.gitBlobSha) &&
+      Number.isSafeInteger(index.declaration?.line) && index.declaration.line>0 &&
+      hasRetainedFile(original,[index.rawUrl],index.sourceSha256,index.gitBlobSha) &&
+      folder && !folder.search && !folder.hash && folder.href.startsWith(rawRoot) && folder.href!==rawRoot &&
+      document.rawUrl===folder.href+'README.md' &&
+      image.rawUrl.startsWith(folder.href) && terms.rawUrl.startsWith(folder.href);
     const publicationMatches=cover.sourceUrl===undefined || (cover.sourceUrl!==record.url &&
-      /\.(md|html)$/i.test(document.path) && retainedDocument);
-    return publicationMatches && (retainedImage || retainedReference || creditedCover) &&
-      (retainedDocument || (original.pinnedArchive?.repository===repository && original.pinnedArchive.commit===commit)) &&
+      /\.(md|html)$/i.test(document.path) && (retainedDocument || documentedRelease));
+    return publicationMatches && (retainedImage || retainedReference || creditedCover || retainedTerms) &&
+      (retainedDocument || documentedRelease ||
+        (original.pinnedArchive?.repository===repository && original.pinnedArchive.commit===commit)) &&
       /^[1-9]\d*$/.test(String(source.declaration?.line)) && source.declaration.text===cover.imageDeclaration &&
       githubCoverDeclarationMatches(cover,document.rawUrl);
   }

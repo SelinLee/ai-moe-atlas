@@ -628,6 +628,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 
 补上甶丶的 LongCat 科技侧三视图和 MFavorever 的 Antigravity Gemini 桌宠项目图标。图标由固定版本的插件清单指定。原榜第 801–900 名的 100 条累计点赞均已复查更新。 [图件、出处与哈希](content/research/2026-12-02/longcat-reference-and-gemini-widget-icon.json) · [点赞快照](content/research/2026-12-02/bilibili-cumulative-likes-ranks-801-900.json)
 
+为 7 个已有制作与设定出处补上图件，包括《Let Me Go, Code》、GPT × Codex 的《Wrap Me in Plastic》、千问版《world.execute(me);》及鲸鱼娘参考图。千问版选用作者交付清单中的 4K 原尺寸封面。原榜第 901–1000 名有 98 条点赞更新，另 2 条保留上次有效数值。 [配图、归属与使用条件](content/research/2026-12-02/creator-project-covers-and-release-materials.json) · [点赞快照](content/research/2026-12-02/bilibili-cumulative-likes-ranks-901-1000.json)
+
 新增 LingChat 等 3 个项目，并将棉花糖词条更新到 v1.0.0 的独立渲染舞台。 [LingChat](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#lingchat-interactive-story-companion) · [棉花糖 v1.0.0](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#dsh-desktop-petbox)
 
 新增 8 个桌宠及宿主，复核排名靠前的 15 个项目。Sumikko Mascot、chibi-mcp 和初音未来桌宠均附图件条件。 [Sumikko · 同捆角色条款](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#sumikko-mascot-character-parts) · [chibi-mcp · 角色图条款](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#chibi-mcp-local-machine-mood)

@@ -1,0 +1,443 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "scope": "Artwork and previews are declared in the pinned publications. The accompanying artwork terms, original image bytes and Git blob IDs were retained. The Qwen edition uses the original 4K PNG named in its own deliverables; the inherited README image is recorded for comparison. The index and generated adaptations retain their existing attribution.",
+  "sources": [
+    {
+      "id": "xiaoweigen-dafeiyu-sheets",
+      "publication": "https://github.com/xiaoweigen/deepseek-dafeiyu-assets/blob/7e7a888845877b30314d36a7f274dc3bd6f330b1/README.md",
+      "publisher": "xiaoweigen",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-07/xiaoweigen-dafeiyu-sheets.json",
+        "sha256": "4d285857bfc2e9b2b99c97ec80d1029a59c5e8439bce67223f4944e62aae1a31",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://github.com/xiaoweigen/deepseek-dafeiyu-assets/blob/7e7a888845877b30314d36a7f274dc3bd6f330b1/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/xiaoweigen/deepseek-dafeiyu-assets/7e7a888845877b30314d36a7f274dc3bd6f330b1/README.md",
+        "path": "README.md",
+        "commit": "7e7a888845877b30314d36a7f274dc3bd6f330b1",
+        "sourceSha256": "d133a120ba4edd54bf5e0194a4f3b1a157314d3ab469b3f44108b3742b596ff2",
+        "gitBlobSha": "f4b23ae231b25b18cc0ae08b3c1839b10547ee7b",
+        "bytes": 4632,
+        "httpStatus": 200,
+        "accessedAt": "2026-12-01T16:26:23.320Z"
+      },
+      "declaration": {
+        "line": 15,
+        "text": "![基础造型六视图](images/base-six-views.png)"
+      },
+      "image": {
+        "url": "https://github.com/xiaoweigen/deepseek-dafeiyu-assets/blob/7e7a888845877b30314d36a7f274dc3bd6f330b1/images/base-six-views.png",
+        "rawUrl": "https://raw.githubusercontent.com/xiaoweigen/deepseek-dafeiyu-assets/7e7a888845877b30314d36a7f274dc3bd6f330b1/images/base-six-views.png",
+        "path": "images/base-six-views.png",
+        "commit": "7e7a888845877b30314d36a7f274dc3bd6f330b1",
+        "sourceSha256": "451fccc6f5ce644d65ba4d63981a94745bc38dff8a51679e33528f853942f259",
+        "gitBlobSha": "1207dc3c8592e14c1957e7a26656fdcf598f4e05",
+        "bytes": 1647623,
+        "httpStatus": 200,
+        "accessedAt": "2026-12-01T16:27:23.912Z",
+        "width": 1536,
+        "height": 1024,
+        "format": "png"
+      },
+      "publicationTerms": {
+        "url": "https://github.com/xiaoweigen/deepseek-dafeiyu-assets/blob/7e7a888845877b30314d36a7f274dc3bd6f330b1/NOTICE.md",
+        "rawUrl": "https://raw.githubusercontent.com/xiaoweigen/deepseek-dafeiyu-assets/7e7a888845877b30314d36a7f274dc3bd6f330b1/NOTICE.md",
+        "path": "NOTICE.md",
+        "commit": "7e7a888845877b30314d36a7f274dc3bd6f330b1",
+        "sourceSha256": "583770973bd0e3ecce8d6e885a69dcfd4e3c109748d9b6e58676b862fa6b11bf",
+        "gitBlobSha": "5fb1dc191558cde1249ded0cef73039ae3fdb895",
+        "bytes": 5468,
+        "httpStatus": 200,
+        "accessedAt": "2026-12-01T16:32:26.216Z"
+      }
+    },
+    {
+      "id": "let-me-go-code-mv-notes",
+      "publication": "https://github.com/beidou070/let-me-go-code-mv/blob/9cfba6f73e31390b442734a3fa3e7651c78244ae/README.md",
+      "publisher": "beidou070",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-07/let-me-go-code-mv-notes.json",
+        "sha256": "1c5706b7ff97005aacee95a0ad16b9adba234c0413347ef0e854f846bb87fbae",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://github.com/beidou070/let-me-go-code-mv/blob/9cfba6f73e31390b442734a3fa3e7651c78244ae/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/beidou070/let-me-go-code-mv/9cfba6f73e31390b442734a3fa3e7651c78244ae/README.md",
+        "path": "README.md",
+        "commit": "9cfba6f73e31390b442734a3fa3e7651c78244ae",
+        "sourceSha256": "ca73c33a542029fe5b23ff5f3e7dff3a25545279988b817f9553a3385954a212",
+        "gitBlobSha": "9bb609a21c7b06ee3f0592ecc7b63dece61471d9",
+        "bytes": 5548,
+        "httpStatus": 200,
+        "accessedAt": "2026-12-01T16:26:23.322Z"
+      },
+      "declaration": {
+        "line": 9,
+        "text": "![投稿封面](docs/cover.png)"
+      },
+      "image": {
+        "url": "https://github.com/beidou070/let-me-go-code-mv/blob/9cfba6f73e31390b442734a3fa3e7651c78244ae/docs/cover.png",
+        "rawUrl": "https://raw.githubusercontent.com/beidou070/let-me-go-code-mv/9cfba6f73e31390b442734a3fa3e7651c78244ae/docs/cover.png",
+        "path": "docs/cover.png",
+        "commit": "9cfba6f73e31390b442734a3fa3e7651c78244ae",
+        "sourceSha256": "9f3e4bfc7cf93c0004fbb9acd45c0652b9735416bddc79b9a667590d48c4ecee",
+        "gitBlobSha": "d7edde499f71eb1d95abd3f46f021e17b49075b6",
+        "bytes": 1788242,
+        "httpStatus": 200,
+        "accessedAt": "2026-12-01T16:27:23.908Z",
+        "width": 1672,
+        "height": 941,
+        "format": "png"
+      },
+      "publicationTerms": {
+        "url": "https://github.com/beidou070/let-me-go-code-mv/blob/9cfba6f73e31390b442734a3fa3e7651c78244ae/THIRD_PARTY_NOTICES.md",
+        "rawUrl": "https://raw.githubusercontent.com/beidou070/let-me-go-code-mv/9cfba6f73e31390b442734a3fa3e7651c78244ae/THIRD_PARTY_NOTICES.md",
+        "path": "THIRD_PARTY_NOTICES.md",
+        "commit": "9cfba6f73e31390b442734a3fa3e7651c78244ae",
+        "sourceSha256": "3c79010a36d602ce1aaf5ad65715b9aff24d1a1b1df881044ab06b2bbe234b35",
+        "gitBlobSha": "1c988a025958a25bb6c340f2fac51869f8b77830",
+        "bytes": 1437,
+        "httpStatus": 200,
+        "accessedAt": "2026-12-01T16:32:26.253Z"
+      }
+    },
+    {
+      "id": "wrap-me-in-plastic-gpt-pv-sources",
+      "publication": "https://github.com/yifanchen12/wrap-me-in-plastic-gpt-codex-pv/blob/c6d0c0acd1ca31d21cd193a008c2bd249cf8dd2f/README.md",
+      "publisher": "yifanchen12",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-07/wrap-me-in-plastic-gpt-pv-sources.json",
+        "sha256": "5cf54ba19cbabbc13617e7cfbfd1f2c6edd69b5daf3a81b8361c0efc7873033d",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://github.com/yifanchen12/wrap-me-in-plastic-gpt-codex-pv/blob/c6d0c0acd1ca31d21cd193a008c2bd249cf8dd2f/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/yifanchen12/wrap-me-in-plastic-gpt-codex-pv/c6d0c0acd1ca31d21cd193a008c2bd249cf8dd2f/README.md",
+        "path": "README.md",
+        "commit": "c6d0c0acd1ca31d21cd193a008c2bd249cf8dd2f",
+        "sourceSha256": "381baf661397a92ccb978b78435c84b9b08bf7e13a882dae6cf830474bf56443",
+        "gitBlobSha": "6457cca05ed320c0be7d790fb1324d302bb9411f",
+        "bytes": 5959,
+        "httpStatus": 200,
+        "accessedAt": "2026-12-01T16:26:23.337Z"
+      },
+      "declaration": {
+        "line": 7,
+        "text": "![封面](docs/gpt-cover.png)"
+      },
+      "image": {
+        "url": "https://github.com/yifanchen12/wrap-me-in-plastic-gpt-codex-pv/blob/c6d0c0acd1ca31d21cd193a008c2bd249cf8dd2f/docs/gpt-cover.png",
+        "rawUrl": "https://raw.githubusercontent.com/yifanchen12/wrap-me-in-plastic-gpt-codex-pv/c6d0c0acd1ca31d21cd193a008c2bd249cf8dd2f/docs/gpt-cover.png",
+        "path": "docs/gpt-cover.png",
+        "commit": "c6d0c0acd1ca31d21cd193a008c2bd249cf8dd2f",
+        "sourceSha256": "ea58c458f21e11664c99aa0d5e0a9f6f1bdca011d60ac792227b3dced0935df0",
+        "gitBlobSha": "1a00a80a0264cf6f192e63aa7c7a8b008a382586",
+        "bytes": 2351930,
+        "httpStatus": 200,
+        "accessedAt": "2026-12-01T16:27:24.452Z",
+        "width": 1672,
+        "height": 941,
+        "format": "png"
+      },
+      "publicationTerms": {
+        "url": "https://github.com/yifanchen12/wrap-me-in-plastic-gpt-codex-pv/blob/c6d0c0acd1ca31d21cd193a008c2bd249cf8dd2f/NOTICE.md",
+        "rawUrl": "https://raw.githubusercontent.com/yifanchen12/wrap-me-in-plastic-gpt-codex-pv/c6d0c0acd1ca31d21cd193a008c2bd249cf8dd2f/NOTICE.md",
+        "path": "NOTICE.md",
+        "commit": "c6d0c0acd1ca31d21cd193a008c2bd249cf8dd2f",
+        "sourceSha256": "cfd21f68c82557d4dca7706029aef7e80e8ef41bed8e9bfbd187d62aeb5acfa2",
+        "gitBlobSha": "93c2dc2c7e20007fee22f5ff8d3610261dfaeefc",
+        "bytes": 7508,
+        "httpStatus": 200,
+        "accessedAt": "2026-12-01T16:32:26.253Z"
+      }
+    },
+    {
+      "id": "neko-whalechan-design-kit",
+      "publication": "https://github.com/Neko3000/deepseek-whalechan/blob/bb8182a0092004c4a9525254f96aeaf74874b9a9/README.zh.md",
+      "publisher": "Neko3000",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-08/neko-whalechan-design-kit.json",
+        "sha256": "77af28a5a97686976b72f6780ceb6af9f2f3024cf53e8a028a14375c7d478e26",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://github.com/Neko3000/deepseek-whalechan/blob/bb8182a0092004c4a9525254f96aeaf74874b9a9/README.zh.md",
+        "rawUrl": "https://raw.githubusercontent.com/Neko3000/deepseek-whalechan/bb8182a0092004c4a9525254f96aeaf74874b9a9/README.zh.md",
+        "path": "README.zh.md",
+        "commit": "bb8182a0092004c4a9525254f96aeaf74874b9a9",
+        "sourceSha256": "5b00046463a5a6234b2b89a4255d0adc3f3d6309df3767992000e499d5c27cae",
+        "gitBlobSha": "c9d3234f6399fc6d22fd9a5a45e51afcfa3a6135",
+        "bytes": 33070,
+        "httpStatus": 200,
+        "accessedAt": "2026-12-01T16:26:23.863Z"
+      },
+      "declaration": {
+        "line": 126,
+        "text": "<img src=\"assets/readme/cn/character-samples/whalechan-character-overview-reference-sheet.webp\" alt=\"Whale-chan character overview\" width=\"32%\">"
+      },
+      "image": {
+        "url": "https://github.com/Neko3000/deepseek-whalechan/blob/bb8182a0092004c4a9525254f96aeaf74874b9a9/assets/readme/cn/character-samples/whalechan-character-overview-reference-sheet.webp",
+        "rawUrl": "https://raw.githubusercontent.com/Neko3000/deepseek-whalechan/bb8182a0092004c4a9525254f96aeaf74874b9a9/assets/readme/cn/character-samples/whalechan-character-overview-reference-sheet.webp",
+        "path": "assets/readme/cn/character-samples/whalechan-character-overview-reference-sheet.webp",
+        "commit": "bb8182a0092004c4a9525254f96aeaf74874b9a9",
+        "sourceSha256": "2fb1972dcb2140262f6ced0a4aae9946f7e70706ac0b7f933f9c8bc2b5491913",
+        "gitBlobSha": "2df661594c3056c9e70ddc489ece5667cf64fd92",
+        "bytes": 263228,
+        "httpStatus": 200,
+        "accessedAt": "2026-12-01T16:27:25.068Z",
+        "width": 1448,
+        "height": 1086,
+        "format": "webp"
+      },
+      "publicationTerms": {
+        "url": "https://github.com/Neko3000/deepseek-whalechan/blob/bb8182a0092004c4a9525254f96aeaf74874b9a9/THIRD-PARTY-NOTICES.md",
+        "rawUrl": "https://raw.githubusercontent.com/Neko3000/deepseek-whalechan/bb8182a0092004c4a9525254f96aeaf74874b9a9/THIRD-PARTY-NOTICES.md",
+        "path": "THIRD-PARTY-NOTICES.md",
+        "commit": "bb8182a0092004c4a9525254f96aeaf74874b9a9",
+        "sourceSha256": "2529f49c4d45ae7411a8c9057cbab188d6210c7f651f0476ced587d08c1a5a77",
+        "gitBlobSha": "675afd1f227cc11d15fffcf0e1725397b99bea00",
+        "bytes": 4869,
+        "httpStatus": 200,
+        "accessedAt": "2026-12-01T16:32:26.651Z"
+      }
+    },
+    {
+      "id": "qwen-lyric-mv-production",
+      "publication": "https://github.com/Fy66666-fy/world-execute-me-qwen/blob/810d1e85e52a7460a93765bdab20eaffa2f2ab76/README.md",
+      "publisher": "Fy66666-fy",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-08/qwen-lyric-mv-production.json",
+        "sha256": "d61f25a0c2acfd59ce1f2af99c4ae4d2eec4cc9f0770a1d6cc57dae4b1cb1cb8",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://github.com/Fy66666-fy/world-execute-me-qwen/blob/810d1e85e52a7460a93765bdab20eaffa2f2ab76/deliverables/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/Fy66666-fy/world-execute-me-qwen/810d1e85e52a7460a93765bdab20eaffa2f2ab76/deliverables/README.md",
+        "path": "deliverables/README.md",
+        "commit": "810d1e85e52a7460a93765bdab20eaffa2f2ab76",
+        "sourceSha256": "6fc082fc5b2eafb2bd617ea6469d8c8fd9dfe31fa0c23745ce5cce745f835c4f",
+        "gitBlobSha": "df256dbf11d0681b98a959e8d71746c3f614fd6f",
+        "bytes": 1268,
+        "httpStatus": 200,
+        "accessedAt": "2026-12-01T16:35:06.196Z"
+      },
+      "declaration": {
+        "line": 7,
+        "text": "| `cover/cover_16x9.png` | 封面 3840×2160（原图） |"
+      },
+      "image": {
+        "url": "https://github.com/Fy66666-fy/world-execute-me-qwen/blob/810d1e85e52a7460a93765bdab20eaffa2f2ab76/deliverables/cover/cover_16x9.png",
+        "rawUrl": "https://raw.githubusercontent.com/Fy66666-fy/world-execute-me-qwen/810d1e85e52a7460a93765bdab20eaffa2f2ab76/deliverables/cover/cover_16x9.png",
+        "path": "deliverables/cover/cover_16x9.png",
+        "commit": "810d1e85e52a7460a93765bdab20eaffa2f2ab76",
+        "sourceSha256": "e4dd4b50f2499ec007bef5fc8e5a0b218020c7de0fc904251b22449c69d95430",
+        "gitBlobSha": "8df0a1c7b53c5c1f5901968cb06830a4e528acd0",
+        "bytes": 11156117,
+        "httpStatus": 200,
+        "accessedAt": "2026-12-01T16:30:32.005Z",
+        "width": 3840,
+        "height": 2160,
+        "format": "png"
+      },
+      "publicationTerms": {
+        "url": "https://github.com/Fy66666-fy/world-execute-me-qwen/blob/810d1e85e52a7460a93765bdab20eaffa2f2ab76/deliverables/%E5%8F%91%E5%B8%83%E5%A3%B0%E6%98%8E.md",
+        "rawUrl": "https://raw.githubusercontent.com/Fy66666-fy/world-execute-me-qwen/810d1e85e52a7460a93765bdab20eaffa2f2ab76/deliverables/%E5%8F%91%E5%B8%83%E5%A3%B0%E6%98%8E.md",
+        "path": "deliverables/发布声明.md",
+        "commit": "810d1e85e52a7460a93765bdab20eaffa2f2ab76",
+        "sourceSha256": "c83c803357ff63d8b0e125fefe061db77b6aa9c11dca37af1e6d307898deb8ee",
+        "gitBlobSha": "bdbd600a81f8470937a1f43b9959562369744165",
+        "bytes": 2591,
+        "httpStatus": 200,
+        "accessedAt": "2026-12-01T16:32:26.618Z"
+      },
+      "releaseIndex": {
+        "url": "https://github.com/Fy66666-fy/world-execute-me-qwen/blob/810d1e85e52a7460a93765bdab20eaffa2f2ab76/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/Fy66666-fy/world-execute-me-qwen/810d1e85e52a7460a93765bdab20eaffa2f2ab76/README.md",
+        "path": "README.md",
+        "commit": "810d1e85e52a7460a93765bdab20eaffa2f2ab76",
+        "sourceSha256": "8d3480bca4c745c6a6b13c1f98fed12ba260c7d3ebea6e17dec14a892903767c",
+        "gitBlobSha": "107065e3eb3df023765b5b1c5c736aaccf9580eb",
+        "bytes": 36201,
+        "httpStatus": 200,
+        "accessedAt": "2026-12-01T16:26:23.891Z",
+        "declaration": {
+          "line": 11,
+          "text": "[`deliverables/`](deliverables/)"
+        }
+      },
+      "comparison": {
+        "inheritedReadmeImage": {
+          "url": "https://raw.githubusercontent.com/Fy66666-fy/world-execute-me-qwen/810d1e85e52a7460a93765bdab20eaffa2f2ab76/docs/images/cover.jpg",
+          "sha256": "dc10ab82015c14b3fd360293451d54d6815a556e0c33a83021ff18bc4ff28123"
+        },
+        "creatorVideo": {
+          "endpoint": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bYxb6eESQ",
+          "sha256": "e8d6c66a22cb0ed6c3a6a6338b9b60e7bc91b6df98a97ba25b278d4a4116be28",
+          "status": 200,
+          "code": 0,
+          "title": "【4K/60 已开源】【Qwen】她的爱被困于窗口之中 | World.execute(me);_千问版_4K60",
+          "publisher": "念_阙",
+          "publisherId": 1672766912,
+          "cover": "http://i1.hdslb.com/bfs/archive/0324a793abd9151f624e1f3ac93cd29565b41dae.jpg"
+        },
+        "videoPlatformCover": {
+          "url": "https://i1.hdslb.com/bfs/archive/0324a793abd9151f624e1f3ac93cd29565b41dae.jpg",
+          "sha256": "cbe22e940d77279e08820c9eb4c500006c9ac0bdb285cd8c9e4a344c93c8ab4f",
+          "bytes": 131957,
+          "width": 1280,
+          "height": 720,
+          "httpStatus": 200
+        },
+        "releaseVariants": [
+          {
+            "url": "https://github.com/Fy66666-fy/world-execute-me-qwen/blob/810d1e85e52a7460a93765bdab20eaffa2f2ab76/deliverables/cover/cover_1280x720.jpg",
+            "rawUrl": "https://raw.githubusercontent.com/Fy66666-fy/world-execute-me-qwen/810d1e85e52a7460a93765bdab20eaffa2f2ab76/deliverables/cover/cover_1280x720.jpg",
+            "asset": "cover_1280x720.jpg",
+            "sha256": "17e27d00e1ec30855b38149fc967c996459f34a416bda65d2b3ebc74a84baae1",
+            "gitBlobSha": "6d75a17a9e50ee45368d7095ede91094fed1d698",
+            "httpStatus": 200,
+            "bytes": 298952,
+            "width": 1280,
+            "height": 720,
+            "format": "jpeg",
+            "observedAt": "2026-12-01T16:30:30.440Z",
+            "matchesBilibili": false,
+            "equalsInherited": false
+          },
+          {
+            "url": "https://github.com/Fy66666-fy/world-execute-me-qwen/blob/810d1e85e52a7460a93765bdab20eaffa2f2ab76/deliverables/cover/cover_16x9.png",
+            "rawUrl": "https://raw.githubusercontent.com/Fy66666-fy/world-execute-me-qwen/810d1e85e52a7460a93765bdab20eaffa2f2ab76/deliverables/cover/cover_16x9.png",
+            "asset": "cover_16x9.png",
+            "sha256": "e4dd4b50f2499ec007bef5fc8e5a0b218020c7de0fc904251b22449c69d95430",
+            "gitBlobSha": "8df0a1c7b53c5c1f5901968cb06830a4e528acd0",
+            "httpStatus": 200,
+            "bytes": 11156117,
+            "width": 3840,
+            "height": 2160,
+            "format": "png",
+            "observedAt": "2026-12-01T16:30:32.005Z",
+            "matchesBilibili": false,
+            "equalsInherited": false
+          },
+          {
+            "url": "https://github.com/Fy66666-fy/world-execute-me-qwen/blob/810d1e85e52a7460a93765bdab20eaffa2f2ab76/deliverables/cover/cover_1920x1080.jpg",
+            "rawUrl": "https://raw.githubusercontent.com/Fy66666-fy/world-execute-me-qwen/810d1e85e52a7460a93765bdab20eaffa2f2ab76/deliverables/cover/cover_1920x1080.jpg",
+            "asset": "cover_1920x1080.jpg",
+            "sha256": "f995604e58455d1884d2e8d7b0084a46cb1875c662d346edff427163490ecb3a",
+            "gitBlobSha": "6fcdfffc61cb5dda20b444dd4ae67fe2f87b3f54",
+            "httpStatus": 200,
+            "bytes": 577906,
+            "width": 1920,
+            "height": 1080,
+            "format": "jpeg",
+            "observedAt": "2026-12-01T16:30:30.462Z",
+            "matchesBilibili": false,
+            "equalsInherited": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "opscar-claude-lady-generated-art",
+      "publication": "https://github.com/opsCar/claude-daxiaojie-assets/blob/a7e01f61af5e7963c1616cca8bd4101ec5d959d1/README.md",
+      "publisher": "opsCar",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-23/opscar-claude-lady-generated-art.json",
+        "sha256": "028cead67df837e9910709f9fce054b1172cd45a5766a74df1e6eea80e535d97",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://github.com/opsCar/claude-daxiaojie-assets/blob/a7e01f61af5e7963c1616cca8bd4101ec5d959d1/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/opsCar/claude-daxiaojie-assets/a7e01f61af5e7963c1616cca8bd4101ec5d959d1/README.md",
+        "path": "README.md",
+        "commit": "a7e01f61af5e7963c1616cca8bd4101ec5d959d1",
+        "sourceSha256": "66bf038b1f9dc692a998c0c61e5a81e66abbbf61fcdf0f071c11c09bc28cba21",
+        "gitBlobSha": "0b051572e054aaca235c8bbe50eb3b9ec6b8859c",
+        "bytes": 4028,
+        "httpStatus": 200,
+        "accessedAt": "2026-12-01T16:26:23.869Z"
+      },
+      "declaration": {
+        "line": 9,
+        "text": "![Q 版表情包一览](preview/chibi.jpg)"
+      },
+      "image": {
+        "url": "https://github.com/opsCar/claude-daxiaojie-assets/blob/a7e01f61af5e7963c1616cca8bd4101ec5d959d1/preview/chibi.jpg",
+        "rawUrl": "https://raw.githubusercontent.com/opsCar/claude-daxiaojie-assets/a7e01f61af5e7963c1616cca8bd4101ec5d959d1/preview/chibi.jpg",
+        "path": "preview/chibi.jpg",
+        "commit": "a7e01f61af5e7963c1616cca8bd4101ec5d959d1",
+        "sourceSha256": "02738d8b6e399a5189a1b6c91a0c2d231337628fae1a411d817ac96af2d71d1c",
+        "gitBlobSha": "0f5b864cddaa3c0d210ba2f666a183060bb90882",
+        "bytes": 666009,
+        "httpStatus": 200,
+        "accessedAt": "2026-12-01T16:27:25.396Z",
+        "width": 1536,
+        "height": 1280,
+        "format": "jpeg"
+      },
+      "publicationTerms": {
+        "url": "https://github.com/opsCar/claude-daxiaojie-assets/blob/a7e01f61af5e7963c1616cca8bd4101ec5d959d1/LICENSE",
+        "rawUrl": "https://raw.githubusercontent.com/opsCar/claude-daxiaojie-assets/a7e01f61af5e7963c1616cca8bd4101ec5d959d1/LICENSE",
+        "path": "LICENSE",
+        "commit": "a7e01f61af5e7963c1616cca8bd4101ec5d959d1",
+        "sourceSha256": "e66c269d4819aaab34b49ef5220c4ddab6756f21bb5180761a4eb8561f2b7bbd",
+        "gitBlobSha": "7cdbe0b482f604a06a0988dad8877ae8d9257f7d",
+        "bytes": 20850,
+        "httpStatus": 200,
+        "accessedAt": "2026-12-01T16:32:26.684Z"
+      }
+    },
+    {
+      "id": "model-muses-source-index",
+      "publication": "https://github.com/saya-ch/model-muses/blob/510a508070b8ce9b9fca217f0c2d7484e1a025a6/README.md",
+      "publisher": "saya-ch",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-25/model-muses-source-index.json",
+        "sha256": "05f58c43a05e7349eae09ed76288a4ac800077a93b2f2f6a61843e2ca620d244",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://github.com/saya-ch/model-muses/blob/510a508070b8ce9b9fca217f0c2d7484e1a025a6/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/saya-ch/model-muses/510a508070b8ce9b9fca217f0c2d7484e1a025a6/README.md",
+        "path": "README.md",
+        "commit": "510a508070b8ce9b9fca217f0c2d7484e1a025a6",
+        "sourceSha256": "b605ef9eff5e06dec53769b667726a96ebe215f466c6fb56aedfd3b626b00c3e",
+        "gitBlobSha": "45ec9b03b523bcc58898f842d0f32be6c7fcf3ab",
+        "bytes": 38137,
+        "httpStatus": 200,
+        "accessedAt": "2026-12-01T16:26:24.332Z"
+      },
+      "declaration": {
+        "line": 3,
+        "text": "<img src=\"assets/cover-ai-synth.png\" width=\"880\">"
+      },
+      "image": {
+        "url": "https://github.com/saya-ch/model-muses/blob/510a508070b8ce9b9fca217f0c2d7484e1a025a6/assets/cover-ai-synth.png",
+        "rawUrl": "https://raw.githubusercontent.com/saya-ch/model-muses/510a508070b8ce9b9fca217f0c2d7484e1a025a6/assets/cover-ai-synth.png",
+        "path": "assets/cover-ai-synth.png",
+        "commit": "510a508070b8ce9b9fca217f0c2d7484e1a025a6",
+        "sourceSha256": "3658b22ea16d4f1ea751187876b986921381e40d40ac51a0d8fcaac2c16f9ee3",
+        "gitBlobSha": "5d3d88b975f2cc6f29f4b44f67842ccb45ddf686",
+        "bytes": 3182631,
+        "httpStatus": 200,
+        "accessedAt": "2026-12-01T16:27:28.855Z",
+        "width": 1774,
+        "height": 887,
+        "format": "png"
+      },
+      "publicationTerms": {
+        "url": "https://github.com/saya-ch/model-muses/blob/510a508070b8ce9b9fca217f0c2d7484e1a025a6/docs/%E6%9D%A5%E6%BA%90%E4%B8%8E%E7%89%88%E6%9D%83.md",
+        "rawUrl": "https://raw.githubusercontent.com/saya-ch/model-muses/510a508070b8ce9b9fca217f0c2d7484e1a025a6/docs/%E6%9D%A5%E6%BA%90%E4%B8%8E%E7%89%88%E6%9D%83.md",
+        "path": "docs/来源与版权.md",
+        "commit": "510a508070b8ce9b9fca217f0c2d7484e1a025a6",
+        "sourceSha256": "65ca1bffef495a817fbf15d4a8a092892a8b08e5dd5946b30af4c4a597f11931",
+        "gitBlobSha": "45e0f719c5faaa2b6b198d9de3551a23e5c823b3",
+        "bytes": 58429,
+        "httpStatus": 200,
+        "accessedAt": "2026-12-01T16:32:27.129Z"
+      }
+    }
+  ]
+}
