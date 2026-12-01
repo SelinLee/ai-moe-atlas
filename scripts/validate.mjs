@@ -241,8 +241,52 @@ for (const cover of uploadCovers.hatenaPostImages) {
   coverPublications.add(cover.publication);
 }
 
+async function matchesGithubCharacterSheet(cover, record) {
+  const pinned=cover.publication.match(/^https:\/\/github\.com\/([\w.-]+\/[\w.-]+)\/blob\/([a-f0-9]{40})\/(.+\.md)$/);
+  if (!pinned || record?.category!=='sources' || record.usage!=='source-only' ||
+      cover.publisher!==record.publisher || cover.commit!==pinned[2] ||
+      cover.sourceUrl!==undefined || cover.storage!==undefined ||
+      !isGithubImagePath(cover.assetPath,false) || cover.imageHttpStatus!==200 ||
+      ![cover.bytes,cover.width,cover.height].every(value=>Number.isSafeInteger(value) && value>0) ||
+      !Number.isFinite(Date.parse(cover.imageObservedAt))) return false;
+
+  const [,repository,commit,documentPath]=pinned;
+  const rawRoot=`https://raw.githubusercontent.com/${repository}/${commit}/`;
+  const proof=await readEvidence(cover.previewEvidence,resourceRoot);
+  const source=proof.sources?.find(entry=>entry.publication===record.url);
+  const document=source?.document;
+  const image=source?.image;
+  if (proof.method!=='isolated-headless-google-chrome' || source?.id!==record.id ||
+      source.publisher!==record.publisher || source.earlierEvidence?.path!==record.evidence.path ||
+      source.earlierEvidence?.sha256!==record.evidence.sha256 || document?.url!==record.url ||
+      document?.rawUrl!==rawRoot+documentPath || document.commit!==commit || document.httpStatus!==200 ||
+      !/^[a-f0-9]{40}$/.test(document.gitBlobSha) || !digestPattern.test(document.sourceSha256) ||
+      image?.rawUrl!==rawRoot+cover.assetPath || image.rawUrl!==cover.imageUrl || image.commit!==commit ||
+      image.httpStatus!==200 || image.accessedAt!==cover.imageObservedAt ||
+      !/^[a-f0-9]{40}$/.test(cover.imageGitBlob) || image.gitBlobSha!==cover.imageGitBlob ||
+      !digestPattern.test(cover.sha256) || image.sourceSha256!==cover.sha256 ||
+      image.bytes!==cover.bytes || image.width!==cover.width || image.height!==cover.height) return false;
+
+  const parent=document.path.slice(0,document.path.lastIndexOf('/')+1);
+  const original=await readEvidence(record.evidence,resourceRoot);
+  return Boolean(parent && image.path.startsWith(parent) &&
+    document.path.split('/').map(encodeURIComponent).join('/')===documentPath &&
+    image.path.split('/').map(encodeURIComponent).join('/')===cover.assetPath &&
+    source.artworkRoster?.text===`- \`${image.path.slice(parent.length)}\`` &&
+    source.licenseEvidence?.text.includes(record.publisher) && source.licenseEvidence.text.includes('CC BY-NC-SA 4.0') &&
+    hasRetainedFile(original,[document.rawUrl],document.sourceSha256,document.gitBlobSha,true) &&
+    hasRetainedFile(original,[image.rawUrl],cover.sha256,cover.imageGitBlob,true));
+}
+
 for (const cover of uploadCovers.githubCovers) {
   const record=recordsByUrl.get(cover.publication);
+  if (cover.kind==='character-sheet') {
+    if (coverPublications.has(cover.publication) || !await matchesGithubCharacterSheet(cover,record)) {
+      throw new Error('GitHub character sheet differs from the retained original artwork: '+cover.publication);
+    }
+    coverPublications.add(cover.publication);
+    continue;
+  }
   const match=cover.publication.match(/^https:\/\/github\.com\/([a-zA-Z0-9_.-]+\/[a-zA-Z0-9_.-]+)\/blob\/([0-9a-f]{40})\/((?:[a-zA-Z0-9_.-]+\/)*README(?:[._-][a-zA-Z0-9_-]+)?\.md)$/);
   const [repository,commit,readmePath]=match?.slice(1) ?? [];
   const rawRoot=`https://raw.githubusercontent.com/${repository}/${commit}/`;

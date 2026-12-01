@@ -29,7 +29,7 @@ const projectPreviewLabels = {
   'github-linked-theme-preview': 'projectPreview',
 } as const;
 
-type CoverLabel = (typeof projectPreviewLabels)[keyof typeof projectPreviewLabels] | 'postAttachment' | 'releaseCover' | 'projectIcon';
+type CoverLabel = (typeof projectPreviewLabels)[keyof typeof projectPreviewLabels] | 'postAttachment' | 'releaseCover' | 'projectIcon' | 'characterSheet';
 
 const coverLabels = new Map<string, CoverLabel>([
   ...[...evidence.bilibiliPostImages, ...evidence.githubIssueImages, ...evidence.hatenaPostImages].map(cover => [cover.publication, 'postAttachment'] as const),
@@ -39,6 +39,8 @@ const coverLabels = new Map<string, CoverLabel>([
     .map(cover => [cover.publication, 'projectPreview'] as const),
   ...evidence.githubCovers.filter(cover => 'kind' in cover && cover.kind === 'project-icon')
     .map(cover => [cover.publication, 'projectIcon'] as const),
+  ...evidence.githubCovers.filter(cover => 'kind' in cover && cover.kind === 'character-sheet')
+    .map(cover => [cover.publication, 'characterSheet'] as const),
   ...evidence.projectExternalPreviews.map(cover => [cover.publication, projectPreviewLabels[cover.sourceKind as keyof typeof projectPreviewLabels]] as const),
   ...[...evidence.appleMusicCovers, ...evidence.musicPageCovers.filter(cover => cover.coverKind === 'release')]
     .map(cover => [cover.publication, 'releaseCover'] as const),

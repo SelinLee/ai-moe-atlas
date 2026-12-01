@@ -616,6 +616,8 @@ Added video cover links to 23 existing Bilibili collection entries, each pointin
 
 Added image links to the existing GCORES birthday MV, the Memories of Emanon manga edition and yamamemo’s Copilot pilot design. All 80 videos previously ranked 421–500 have new cumulative like counts. [Artwork evidence](content/research/2026-12-01/publisher-artwork-gcores-emanon-yamamemo.json) · [Like snapshot](content/research/2026-12-01/bilibili-cumulative-likes-ranks-421-500.json)
 
+Added original turnarounds to 甶丶’s designs for Codex, Muse, Nemotron, MAI, MiniMax, WorkBuddy, Hunyuan, Ant Ling and Unisound. Each link opens the file at a fixed revision of the creator’s repository. [Artwork and license evidence](content/research/2026-12-01/fuh-pinned-character-setting-sheets.json)
+
 Added LingChat and two other projects and updated Marshmallow to the standalone stage described in v1.0.0. [LingChat](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#lingchat-interactive-story-companion) · [Marshmallow v1.0.0](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#dsh-desktop-petbox)
 
 Added eight pet projects and hosts and rechecked 15 leading repositories. Source terms cover Sumikko Mascot, chibi-mcp and the Hatsune Miku mascot. [Sumikko · bundled characters](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#sumikko-mascot-character-parts) · [chibi-mcp · character art terms](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#chibi-mcp-local-machine-mood)

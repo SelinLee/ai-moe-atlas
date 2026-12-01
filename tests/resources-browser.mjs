@@ -278,6 +278,16 @@ try{
     assert.equal(row.uploadCoverLabel,articleImageLabel);
     assert.equal(row.uploadCoverSource,undefined);
   }
+  const characterSheetLabel={zh:'原作设定图',en:'Original character sheet',ja:'作者公開の設定画'}[lang];
+  for (const cover of uploadEvidence.githubCovers.filter(entry=>entry.kind==='character-sheet')) {
+    const resource=registry.records.find(record=>record.url===cover.publication);
+    const card=page.locator('#'+resource.id);
+    assert.equal(await card.locator('.upload-cover-link').textContent(),characterSheetLabel+' ↗');
+    assert.equal(await card.locator('.cover-source-link').count(),0);
+    const row=directory.find(entry=>entry.sourceHref===cover.publication);
+    assert.equal(row.uploadCoverLabel,characterSheetLabel);
+    assert.equal(row.uploadCoverSource,undefined);
+  }
   const linkedVideoCoverLabels={
     'creator-video-cover':{zh:'作者投稿封面',en:'Creator’s video cover',ja:'作者の動画カバー'},
     'collection-video-cover':{zh:'合集内作品封面',en:'Collection video cover',ja:'合集内作品のカバー'},
