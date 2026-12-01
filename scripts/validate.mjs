@@ -4,6 +4,7 @@ import { assertSource,sha256 } from './lib/policy.mjs';
 import { assertUsageReview } from '../src/lib/usage-policy.mjs';
 import { assertCandidateReport } from './lib/candidates.mjs';
 import { assertResources, assertResourceCollections, readEvidence, readInteractiveStars } from './lib/resources.mjs';
+import { likesObservedDate } from '../src/lib/animation-ranking.mjs';
 const resources=JSON.parse(await readFile('content/resources.json','utf8'));
 const resourceRoot=new URL('../',import.meta.url);
 const [resourceCount,interactiveStars]=await Promise.all([assertResources(resources,resourceRoot),readInteractiveStars(resources,resourceRoot)]);
@@ -75,6 +76,34 @@ for (const row of uploadCovers.pending) {
   }
   pendingCoverIds.add(row.bvid);
 }
+const bilibiliPostImage=/^https:\/\/i\d+\.hdslb\.com\/bfs\/(?:new_dyn|album|article)\/[a-zA-Z0-9_.-]+\.(png|jpe?g|webp)$/;
+for (const cover of uploadCovers.bilibiliPostImages) {
+  const record=recordsByUrl.get(cover.publication);
+  const article=cover.source==='bilibili-opus-article';
+  const declaration=cover.declaredImage?.replace(/^(?:https?:)?\/\//,'https://');
+  const original=article ? declaration?.split('@')[0] : declaration;
+  if (!record || record.category!=='sources' || coverPublications.has(cover.publication) ||
+      !/^[1-9]\d*$/.test(cover.postId) || cover.publication!==`https://www.bilibili.com/opus/${cover.postId}` ||
+      cover.requestUrl!==`https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=${cover.postId}` ||
+      cover.author!==record.publisher || ![cover.authorId,cover.pubdate,cover.position].every(value=>Number.isSafeInteger(value)&&value>0) ||
+      cover.httpStatus!==200 || cover.code!==0 || cover.imageHttpStatus!==200 ||
+      (article ? cover.sourceDocument!==cover.publication || !digestPattern.test(cover.sourceDocumentSha256) : cover.source!=='bilibili-opus-detail') ||
+      !bilibiliPostImage.test(cover.imageUrl) || original!==cover.imageUrl ||
+      !digestPattern.test(cover.bodySha256) || !digestPattern.test(cover.sha256) ||
+      ![cover.width,cover.height,cover.bytes].every(value=>Number.isSafeInteger(value)&&value>0) ||
+      !(Date.parse(cover.imageObservedAt)>=Date.parse(cover.observedAt) && Date.parse(cover.observedAt)>=cover.pubdate*1000) ||
+      (record.publicationDate && likesObservedDate.format(new Date(cover.pubdate*1000))!==record.publicationDate)) {
+    throw new Error('Invalid Bilibili post image evidence: '+cover.publication);
+  }
+  if (cover.previousDigest!==undefined) {
+    const earlier=await readEvidence(record.evidence,resourceRoot);
+    if (cover.previousDigest!==cover.sha256 || !hasRetainedFile(earlier,[cover.imageUrl],cover.sha256)) {
+      throw new Error('Bilibili post image differs from the retained artwork: '+cover.publication);
+    }
+  }
+  coverPublications.add(cover.publication);
+}
+
 const notePublication = /^(https:\/\/note\.com\/[a-zA-Z0-9_]+)\/n\/n[0-9a-f]+$/;
 const noteImage = /^https:\/\/assets\.st-note\.com\/production\/uploads\/images\/\d+\/rectangle_large_type_2_[0-9a-f]+\.(jpe?g|png|webp)$/;
 for (const cover of uploadCovers.noteCovers) {
@@ -120,14 +149,14 @@ function githubCoverDeclarationMatches(cover, rawReadme) {
   return Boolean(source && URL.canParse(source,rawReadme) && new URL(source,rawReadme).href===cover.imageUrl);
 }
 
-function hasRetainedGitFile(value, urls, expectedDigest, expectedBlob, requireBlob=false) {
+function hasRetainedFile(value, urls, expectedDigest, expectedBlob, requireBlob=false) {
   if (!value || typeof value!=='object') return false;
-  if ([value.url,value.rawUrl].some(url=>urls.includes(url)) &&
+  if ([value.url,value.rawUrl,value.imageUrl].some(url=>urls.includes(url)) &&
       (value.sourceSha256 ?? value.sha256)===expectedDigest) {
     const blob=value.gitBlobSha ?? value.gitBlob ?? value.blobSha ?? value.blob;
     return blob===expectedBlob || (blob===undefined && !requireBlob);
   }
-  return Object.values(value).some(entry=>hasRetainedGitFile(entry,urls,expectedDigest,expectedBlob,requireBlob));
+  return Object.values(value).some(entry=>hasRetainedFile(entry,urls,expectedDigest,expectedBlob,requireBlob));
 }
 
 function isGithubImagePath(assetPath, preview) {
@@ -161,12 +190,12 @@ for (const cover of uploadCovers.githubCovers) {
   const observation=await readEvidence(cover.previewEvidence ?? record.evidence,resourceRoot);
   if (preview) {
     if ((cover.previewEvidence && observation.publication!==record.url) ||
-        !hasRetainedGitFile(observation,[cover.imageUrl],cover.sha256,cover.imageGitBlob,true)) {
+        !hasRetainedFile(observation,[cover.imageUrl],cover.sha256,cover.imageGitBlob,true)) {
       throw new Error('GitHub preview differs from the retained project artwork: '+cover.publication);
     }
   } else if (cover.previewEvidence || !githubCoverDeclarationMatches(cover,rawReadme) ||
       !/^[0-9a-f]{40}$/.test(cover.readmeGitBlob) || !digestPattern.test(cover.readmeSha256) ||
-      !hasRetainedGitFile(observation,[record.url,rawReadme],cover.readmeSha256,cover.readmeGitBlob)) {
+      !hasRetainedFile(observation,[record.url,rawReadme],cover.readmeSha256,cover.readmeGitBlob)) {
     throw new Error('GitHub cover differs from the retained project README: '+cover.publication);
   }
   coverPublications.add(cover.publication);

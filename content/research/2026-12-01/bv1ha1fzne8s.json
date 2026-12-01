@@ -1,0 +1,30 @@
+{
+  "url": "https://www.bilibili.com/video/BV1ha1FznE8s/",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-01T10:30:23.373Z",
+  "scope": "Official Bilibili view metadata confirms the uploader, video identifier, publication time, length, cover and cumulative likes. The summary follows the upload.",
+  "officialVideo": {
+    "bvid": "BV1ha1FznE8s",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ha1FznE8s",
+    "observedAt": "2026-12-01T10:30:23.373Z",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "这张不要发",
+    "publisher": "槐米沐",
+    "publisherId": 129438642,
+    "pubdate": 1795537976,
+    "likes": 117,
+    "publicationDate": "2026-11-25",
+    "sourceSha256": "b4d4bd830fab7394accc84c7fc42f9521062ac3be5c4eb7577f6b4c6bf27d9aa",
+    "description": "小克：拍一张，崩一张\n大肥鱼：你就不能好好照一张吗?\n小克：？",
+    "duration": 81,
+    "coverUrl": "https://i1.hdslb.com/bfs/archive/0dcb78cdf33cfaefda66281db50cc36856178671.jpg"
+  },
+  "coverSha256": "d2d987c288f50c5e33ff9ce821fc34cd52c1c74ace3591a339c07d3c63131991",
+  "discovery": {
+    "url": "https://search.bilibili.com/zh-Hans/all?keyword=Claude%E5%A8%98%20%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%B0%8F%E5%89%A7%E5%9C%BA&order=pubdate",
+    "observedAt": "2026-12-01T10:16:24.429Z",
+    "httpStatus": 200,
+    "htmlSha256": "039cdd6a025305d82791039ec6df84d703898da883d4028a36718b27c12b5c3d"
+  }
+}

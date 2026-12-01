@@ -1,6 +1,6 @@
 ---
 import UploadCoverLink from '../../components/UploadCoverLink.astro';
-import { musicCoverSourceByPublication, releaseCoverPublications, uploadCoverByPublication } from '../../lib/upload-covers';
+import { musicCoverSourceByPublication } from '../../lib/upload-covers';
 import Layout from '../../layouts/Layout.astro';
 import { locales, type Locale } from '../../lib/i18n';
 import { path } from '../../lib/paths';
@@ -41,7 +41,7 @@ const rankedSongs = rankSongsByLikes(songs, records);
       <h2>{song.title[lang]}</h2>
       <p>
         <a class="text-link" href={song.original.url} data-song-original>{labels.original} ↗</a> · {song.original.credit}
-        <UploadCoverLink href={uploadCoverByPublication.get(song.original.url)} lang={lang} label={releaseCoverPublications.has(song.original.url) ? navigation[lang].releaseCover : undefined}/>
+        <UploadCoverLink publication={song.original.url} lang={lang}/>
         {musicCoverSourceByPublication.has(song.original.url) && <a class="text-link song-cover-source" href={musicCoverSourceByPublication.get(song.original.url)} data-song-cover-source>{navigation[lang].coverSource} ↗</a>}
       </p>
       {leading && <p class="resource-byline" data-song-ranking>

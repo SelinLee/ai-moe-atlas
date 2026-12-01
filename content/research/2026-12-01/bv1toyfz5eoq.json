@@ -1,0 +1,30 @@
+{
+  "url": "https://www.bilibili.com/video/BV1toyfz5Eoq/",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-01T10:30:23.385Z",
+  "scope": "Official Bilibili view metadata confirms the uploader, video identifier, publication time, length, cover and cumulative likes. The summary follows the upload.",
+  "officialVideo": {
+    "bvid": "BV1toyfz5Eoq",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1toyfz5Eoq",
+    "observedAt": "2026-12-01T10:30:23.385Z",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "封号警告与午饭",
+    "publisher": "槐米沐",
+    "publisherId": 129438642,
+    "pubdate": 1795508192,
+    "likes": 817,
+    "publicationDate": "2026-11-24",
+    "sourceSha256": "22864fecf2fbd7cf082e9a1ab9492e6d4b8d8a57d18a397a6867f1a0d6e6f388",
+    "description": "小克今天负责合规，大肥鱼今天负责狡辩。一个查得一丝不苟，一个辩得理直气壮，查到第四条的时候，两个人都饿了。最后那句“下不为例”，谁都没当真。",
+    "duration": 47,
+    "coverUrl": "https://i2.hdslb.com/bfs/archive/d1f6f97b3e949a507abac746de9f3f0bf64baa3b.jpg"
+  },
+  "coverSha256": "6f71f94176f45f3ce783a75d35c8ff720d522c416bc212c19bab863d5ddeb8ea",
+  "discovery": {
+    "url": "https://search.bilibili.com/zh-Hans/all?keyword=Claude%E5%A8%98%20%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%B0%8F%E5%89%A7%E5%9C%BA&order=pubdate",
+    "observedAt": "2026-12-01T10:16:24.429Z",
+    "httpStatus": 200,
+    "htmlSha256": "039cdd6a025305d82791039ec6df84d703898da883d4028a36718b27c12b5c3d"
+  }
+}

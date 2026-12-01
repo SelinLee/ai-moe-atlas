@@ -1,7 +1,10 @@
 ---
 import type { Locale } from '../lib/i18n';
 import { navigation } from '../lib/navigation';
+import { uploadCoverByPublication, uploadCoverLabelFor } from '../lib/upload-covers';
 
-const { href, lang, label, template = false } = Astro.props as { href?: string; lang: Locale; label?: string; template?: boolean };
+const { href, publication, lang, label, template = false } = Astro.props as { href?: string; publication?: string; lang: Locale; label?: string; template?: boolean };
+const target = publication ? uploadCoverByPublication.get(publication) : href;
+const defaultLabel = publication ? uploadCoverLabelFor(publication, lang) : undefined;
 ---
-{(href || template) && <a class="upload-cover-link text-link" href={href} hidden={!href} target="_blank" rel="noopener noreferrer">{label ?? navigation[lang].uploadCover} ↗</a>}
+{(target || template) && <a class="upload-cover-link text-link" href={target} hidden={!target} target="_blank" rel="noopener noreferrer">{label ?? defaultLabel ?? navigation[lang].uploadCover} ↗</a>}

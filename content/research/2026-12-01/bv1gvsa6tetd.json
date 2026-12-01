@@ -1,0 +1,30 @@
+{
+  "url": "https://www.bilibili.com/video/BV1GVsA6tEtD/",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-01T10:30:24.368Z",
+  "scope": "Official Bilibili view metadata confirms the uploader, video identifier, publication time, length, cover and cumulative likes. The summary follows the upload.",
+  "officialVideo": {
+    "bvid": "BV1GVsA6tEtD",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1GVsA6tEtD",
+    "observedAt": "2026-12-01T10:30:24.368Z",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "【米鲸小剧场】claude说放只猫来都比我流量高……",
+    "publisher": "米鲸爱吃小米",
+    "publisherId": 3747576027286653,
+    "pubdate": 1794832119,
+    "likes": 8,
+    "publicationDate": "2026-11-16",
+    "sourceSha256": "fc60b8344ff09f56a87df7b924df585df56bb71e0dd0700a9da447ab476aea20",
+    "description": "今天无事发生，偷懒中…\n看看豆喵流量是不是真比我高……",
+    "duration": 33,
+    "coverUrl": "https://i2.hdslb.com/bfs/archive/836576b4bba9e5b2def2dec43954b1278d6f5b5b.jpg"
+  },
+  "coverSha256": "973d95663b978296c9d83828b5975f54eb3bddb8dfba3d74165b08ddcf56ad45",
+  "discovery": {
+    "url": "https://search.bilibili.com/zh-Hans/all?keyword=Claude%E5%A8%98%20%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%B0%8F%E5%89%A7%E5%9C%BA&order=pubdate",
+    "observedAt": "2026-12-01T10:16:24.429Z",
+    "httpStatus": 200,
+    "htmlSha256": "039cdd6a025305d82791039ec6df84d703898da883d4028a36718b27c12b5c3d"
+  }
+}
