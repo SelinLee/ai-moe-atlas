@@ -1,0 +1,433 @@
+{
+  "method": "isolated-headless-google-chrome-and-github-git-blob-verification",
+  "scope": "Original project publication artwork and owner-published project previews. External links only.",
+  "projects": {
+    "covered": 216,
+    "total": 272,
+    "outstanding": [
+      {
+        "id": "dsh-whale",
+        "publication": "https://github.com/DawnVerge/dsh-whale/blob/140a7b9379fe6ca4c6e7d98998853aa930d656f3/README.md",
+        "reason": "readme-unavailable"
+      },
+      {
+        "id": "dsh-live2d-pet",
+        "publication": "https://github.com/hjw200775-ops/dsh-live2d-pet/blob/e4752c2cadd561ee2ae1804d81d1a410458a8f2c/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "clawd-on-desk-whale-theme",
+        "publication": "https://github.com/rullerzhou-afk/clawd-on-desk/blob/323da9f17a9872e1b1ceca6c9c9783e0eaa83a72/README.zh-CN.md",
+        "reason": "candidate-not-selected"
+      },
+      {
+        "id": "zui-dsh-whale-overlay",
+        "publication": "https://github.com/zuishi2006-pixel/dsh-whale-pet/blob/89e06e73abcb2dbc8e846b449ded33d4970a1173/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "kujira-persona-pet",
+        "publication": "https://github.com/Tests4gptplay/dsh-kujira-persona/blob/7540e90c48cbacf2e4b2d95e4b1eec8239b33e3d/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "passport-whale-pet",
+        "publication": "https://github.com/jiashuxue/ai-passport-whale-pet/blob/f8c1ee8fb32979934deb7e8da65433abef5e2924/README.zh_CN.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "whale-recipe-interaction",
+        "publication": "https://github.com/et766675769-source/dsh-whale-recipe/blob/4afb01038034c4fcd0db5edaab7e9c163fd031a3/README.md",
+        "reason": "candidate-not-selected"
+      },
+      {
+        "id": "aibie-whale-desktop-pet",
+        "publication": "https://github.com/Aibie07/whale-girl-desktop-pet/blob/584b11f8d654ffcdf675e1ea38801f01c73c8bed/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "ryanffy-whale-balance-pet",
+        "publication": "https://github.com/RYANFFY/deepseek-dafeiyu-pet/blob/d2c2ee80dc6b9db4676b5edb57fa8d25d62d9c2a/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "mimo-pet-toolbox",
+        "publication": "https://github.com/Lothario-C/MimoPet/blob/49c9194e9b36fd149d1555760b3295fa125fa894/README.md",
+        "reason": "candidate-not-selected"
+      },
+      {
+        "id": "pengchujin-doubao-pet",
+        "publication": "https://github.com/pengchujin/doubao-desktop-pet/blob/c5e2a709e0b5d53d42c6e2195ba27f0c2d7e3b5f/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "baili-codex-companion",
+        "publication": "https://github.com/chenyi380/baili-codex/blob/6231dc24e686f06f0f9ca69cf8246e3fd5930f33/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "dsh-dafeiyu-life",
+        "publication": "https://github.com/minedalang/dsh-dafeiyu-life/blob/4b9d16b7f384fca9a65b0b70d4757deccda518a9/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "joseph-blue-bailong-native-macos",
+        "publication": "https://github.com/Joseph-Blue/bailong-desktop-pet-mac-swift/blob/99e5d57ede7c3a269caa61e92242f65d0ede014d/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "seven-character-ai-desktop-pet",
+        "publication": "https://github.com/Houraiji9/ai-pet-7in1/blob/08f2c6f3b2771f2c65ff4d6c14c8dfecba9647bc/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "zhanggui-qwen-desktop-pet",
+        "publication": "https://github.com/quiet-ledger-99/ZhangguiPet/blob/7bb977a16f39f01dcda418583cc401a47882b569/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "mingtianyou-dragon-task-pet",
+        "publication": "https://github.com/Mingtianyou/gptdragon-desktop-pet/blob/2892cbf724ed9d58619ff6f2c3e8e927be56f3bd/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "orbit-dsh-whale-companion-bridge",
+        "publication": "https://github.com/Ikaros-521/orbit-plugin-dsh-pet/blob/f620ff523c088865b58d3982c9d25d07a8cd9f2b/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "zcode-persona-modes-gijinka",
+        "publication": "https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "yucode-hermes-dsh-pet",
+        "publication": "https://github.com/yucode-kk/dsh-pet/blob/b25125555f36126e8b3932c915919e8e52a09a29/README.md",
+        "reason": "candidate-not-selected"
+      },
+      {
+        "id": "mrbakerboy-deepseek-macos-pet",
+        "publication": "https://github.com/MrBakerBoy/deepseek-desktop-pet/blob/51a6bfc17fb13ad37475dab56a4a460f11ff9981/README.md",
+        "reason": "readme-unavailable"
+      },
+      {
+        "id": "yunxi-gemini-antigravity-companion",
+        "publication": "https://github.com/YunXi0305/gemini-desktop-pet/blob/c065be6e8c217e2f1a1684aa2963dbdb9178c2c1/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "hhhzxyhhh-kimi-blue-ball-pet",
+        "publication": "https://github.com/hhhzxyhhh/kimi-desktop-pet/blob/6ef7f1b03254b63e21221edcf728cc34ed55dafc/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "zi-dsh-pet-to-family",
+        "publication": "https://github.com/zi-O1/dsh-pet-to-family/blob/b035e47178d3ebbc80245ddc5a2787eba4f84e71/README.md",
+        "reason": "candidate-not-selected"
+      },
+      {
+        "id": "nikaicheng-xiaoke-desktop-pet",
+        "publication": "https://github.com/nikaicheng66-cloud/claude-desktop-pet/blob/f5ac6afa65fb016e41cc36d564e625621781f4ea/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "kirito-claudia-desktop-pet",
+        "publication": "https://github.com/kirito1207/claudia-pet/blob/f955f848489d8e40d1f6c57504a3e2b7342173f4/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "jiangchen-dafeiyu-pi-desktop",
+        "publication": "https://github.com/jiangchen528/dafeiyu-pet-pidesktop/blob/b277919a1293a334d32579618917328ca773f173/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "zeroszhang-deepseek-desktop-lite",
+        "publication": "https://github.com/ZerosZhang/deepseek-pet/blob/9b708b64a300820c382d37967f05d3bf4c7e79f7/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "mfavorever-antigravity-gemini-widget",
+        "publication": "https://github.com/MFavorever/antigravity-gemini-widget/blob/b88fe21c3dcb786f74c6935333d5de179f4422d8/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "rattlesdike-codex-dragon-pet",
+        "publication": "https://github.com/rattlesdike/codex-dragon-pet-share/blob/da96d7432be873926e10a16fbd7005291518becb/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "nishenzhishun-codex-dragon-macos",
+        "publication": "https://github.com/nishenzhishun/codex-dragon-pet-macos/blob/97886c7fdb70eb33c83da88f78e1ea3f67b58360/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "ivel10go-claude-mascot",
+        "publication": "https://github.com/Ivel10Go/claude-mascot/blob/680cd600f73a30c6ee3c126a565c13536cda5a2b/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "renatoaug-clauddy",
+        "publication": "https://github.com/renatoaug/claude-usage-monitor/blob/42e82f1631e0ad71921532fd4d367f9eca2dfcd6/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "phoiex-aaaagent",
+        "publication": "https://github.com/phoiex/AAAAGENT/blob/2b8863d8f39e6e6fa57de61757528b982b5e870b/README.md",
+        "reason": "candidate-not-selected"
+      },
+      {
+        "id": "c-ling-dsh-plugin-pet",
+        "publication": "https://github.com/c-ling/dsh-plugin-pet/blob/672c068626a460268cc3e5514e9ff912dc5630a6/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "polaris-codex-pet",
+        "publication": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "dujun-ai-desktop-pet",
+        "publication": "https://github.com/dujun015-design/ai-desktop-pet/blob/b75ed824e799bc957cda4095c8b66e5fbe4ce75c/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "seawhilt-dafeiyu-shared-agent-pet",
+        "publication": "https://github.com/seawhilt/dafeiyu/blob/c38122adce7699e21912f4d77cde30b5d908b246/README.md",
+        "reason": "candidate-not-selected"
+      },
+      {
+        "id": "alps-link-four-whale-forms",
+        "publication": "https://github.com/Alps-Link/deepseek-whale-Desktop-pet/blob/be287ab1170c5ffebae181cd6bfc1735edf67102/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "minedalang-dafeiyu-openclaw",
+        "publication": "https://github.com/minedalang/dafeiyu/blob/fb440b6ef48997873eec91fe8110a1a66065a375/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "c2006l-dafeiyu-local-companion",
+        "publication": "https://github.com/C2006L/dafeiyu/blob/7ca2bb30f977e01c52198e27cff1e9264c92c755/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "lcyyun-deepseek-chan-companion",
+        "publication": "https://github.com/lcyyun/deepseek-chan-companion/blob/b6f2d58d8a7faecce05bb4e41a633e3ecf6a591b/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "hibikid-bigfatfish-codex-desktop",
+        "publication": "https://github.com/hibikid/BigFatFish/blob/8008cb340fe84815e83c2ffe445f660622b4eb39/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "teambotics-deskbuddy-cloudling",
+        "publication": "https://github.com/Teambotics-OSS/deskbuddy/blob/a1fff1137ded1ed503403f4880fe3fddd78a5dd3/README.md",
+        "reason": "candidate-not-selected"
+      },
+      {
+        "id": "ikentrock-deskpet-cross-platform",
+        "publication": "https://github.com/ikentrock/deskpet/blob/12722887a45a57677f429c9eb1b2fd4ea4bed4bf/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "sereinmono-dsh-text-pet-host",
+        "publication": "https://github.com/sereinmono/dsh-desktop-pet/blob/955cbcebbdb280c20f76d267b12fc0fbf28b13ea/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "colinsnake-anime-dragon-whale-pets",
+        "publication": "https://github.com/colinSnake/anime-desktop-pets/blob/0d6b02562034445e7b801359d187acc367152e31/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "qw-dafeiyu-sticker-search",
+        "publication": "https://github.com/qw823091677/dafeiyu-stickers/blob/b6ba1361dd2bde0f2bdf3c45adae8ce2ff34be7e/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "kestre-fat-fish-desktop-mod",
+        "publication": "https://github.com/Kestre-l/dafeiyu-pet-mod/blob/f74fc04508a47a2e999d74e33ff9697b65b1091e/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "mizuki-live2d-fat-fish-shell",
+        "publication": "https://github.com/mizuki5101/dsh-dafyfish-pet/blob/c22bf4bd7263ee0d9a08405296bcef3d56c52b99/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "minedalang-dafeiyu-for-dsh",
+        "publication": "https://github.com/minedalang/dafeiyu-for-dsh/blob/3d17610b8019c2c9cc7d09db06f870e57714a689/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "tanu-ai-academy-browser-novel",
+        "publication": "https://tanu-ai.blog/tool/etc/ai-gakuen.html",
+        "reason": "no-pinned-github-readme"
+      },
+      {
+        "id": "kawamura-yoshida-oshi-niwa",
+        "publication": "https://oshi-niwa.hasyamo.workers.dev/play?game=g_f6kmesm5svp4&entry=e_bmk27ywmh3we",
+        "reason": "no-pinned-github-readme"
+      },
+      {
+        "id": "nenkoro-sora-halloween-garden",
+        "publication": "https://sora-halloween.nenkoro.chatgpt.site/",
+        "reason": "no-pinned-github-readme"
+      },
+      {
+        "id": "nativedog-dsh-boot-animation",
+        "publication": "https://github.com/NativeDog1/dsh-boot-animation/blob/24c711296cb4af2618fef4f65e81346a660fc67b/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "m78-whale-girl-web-pet",
+        "publication": "https://sbzyc.com/static/fish-pet/NOTICE.html",
+        "reason": "no-pinned-github-readme"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "dsh-nekowhale-stickers",
+      "publication": "https://github.com/Loping151/dsh-nekowhale-stickers/blob/b7b58c0ff347d639fabe87d90d6716c4b3cad185/README.md",
+      "publisher": "Loping151",
+      "kind": "github-readme-image",
+      "sourceUrl": "https://github.com/Loping151/dsh-nekowhale-stickers/blob/b7b58c0ff347d639fabe87d90d6716c4b3cad185/README.md",
+      "image": {
+        "url": "https://kiriyuki.com/meme/kit/nekowhale/hero.jpg",
+        "sha256": "39c476f75c2edd0158f0e2d400f1d80273fd29d14be5f55d0857bdcd82194c0d",
+        "bytes": 347993,
+        "width": 2400,
+        "height": 1000,
+        "observedAt": "2026-12-01T11:03:50.011Z"
+      },
+      "document": {
+        "url": "https://github.com/Loping151/dsh-nekowhale-stickers/blob/b7b58c0ff347d639fabe87d90d6716c4b3cad185/README.md",
+        "commit": "b7b58c0ff347d639fabe87d90d6716c4b3cad185",
+        "gitBlob": "6cdc647d8d104d581ee805f78ccfd7c9b1f7c943",
+        "sha256": "6f6148ea8b61b3f5def6479289d7f1ed8cc1e70bc0818f525186c40ff93c8df7",
+        "verifiedAt": "2026-12-01T11:10:10.889Z"
+      },
+      "declaration": "<img src=\"https://kiriyuki.com/meme/kit/nekowhale/hero.jpg\""
+    },
+    {
+      "id": "copiwaifu-live2d",
+      "publication": "https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md",
+      "publisher": "Panzer-Jack",
+      "kind": "github-readme-image",
+      "sourceUrl": "https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md",
+      "image": {
+        "url": "https://github.com/user-attachments/assets/bc2bead0-5c3b-4d61-9924-5c61455d9ce0",
+        "sha256": "3e05ddcc385b1c4eeb96a8c226fee4481073ac4978f67a8794a98654f604c983",
+        "bytes": 4967331,
+        "width": 3024,
+        "height": 1648,
+        "observedAt": "2026-12-01T11:03:53.561Z"
+      },
+      "document": {
+        "url": "https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md",
+        "commit": "ce56b4cdae67e6a31e02ba4cb2e0159121664bd5",
+        "gitBlob": "54de5042abc01dba14416579ae3f3ff8b65eb5b6",
+        "sha256": "88f163cc2dea3d53b2a6d30693ddbdfa545f5a6a875d56723fe9be079beb40e7",
+        "verifiedAt": "2026-12-01T11:10:12.241Z"
+      },
+      "declaration": "https://github.com/user-attachments/assets/bc2bead0-5c3b-4d61-9924-5c61455d9ce0"
+    },
+    {
+      "id": "yanghuai-codex-whale-public",
+      "publication": "https://github.com/Yang-huai406/Codex-Whale-Public/blob/4a7ec1240de82527f2222b4af5202fa7b2ad731b/README.md",
+      "publisher": "Yang-huai406",
+      "kind": "github-readme-image",
+      "sourceUrl": "https://github.com/Yang-huai406/Codex-Whale-Public/blob/4a7ec1240de82527f2222b4af5202fa7b2ad731b/README.md",
+      "image": {
+        "url": "https://github.com/user-attachments/assets/809ec643-07eb-4aa8-af4d-5a7c0f08b0a0",
+        "sha256": "6d6297cb0cbaad5824bc19684da81ed12dc1e8a532ba41cdf2ffb0bc79e2b739",
+        "bytes": 847934,
+        "width": 2048,
+        "height": 1080,
+        "observedAt": "2026-12-01T11:03:54.080Z"
+      },
+      "document": {
+        "url": "https://github.com/Yang-huai406/Codex-Whale-Public/blob/4a7ec1240de82527f2222b4af5202fa7b2ad731b/README.md",
+        "commit": "4a7ec1240de82527f2222b4af5202fa7b2ad731b",
+        "gitBlob": "6744b83d4f3386a0d98b59001ffe6e3a3af988e7",
+        "sha256": "94b72186aa2790f378d661fe17bc22dda21fcb4046eb22bee109218ed7d50dfe",
+        "verifiedAt": "2026-12-01T11:10:13.730Z"
+      },
+      "declaration": "https://github.com/user-attachments/assets/809ec643-07eb-4aa8-af4d-5a7c0f08b0a0"
+    },
+    {
+      "id": "silvzhou-white-dragon-desktop-pet",
+      "publication": "https://github.com/SiLvZhou/WhiteDragon-Desktop-Pet/blob/3193d0506565bd2a153ec3c39a9acc7402980a9d/README.md",
+      "publisher": "SiLvZhou",
+      "kind": "github-release-image",
+      "sourceUrl": "https://github.com/SiLvZhou/WhiteDragon-Desktop-Pet/releases/tag/v0.1.1",
+      "image": {
+        "url": "https://github.com/SiLvZhou/WhiteDragon-Desktop-Pet/releases/download/v0.1.1/codex-gpt-dragon-hero.png",
+        "sha256": "88836462c2111240c66d30597b65e01b5d1653d10d8e829a6770ce2f6fc31ae2",
+        "bytes": 1788589,
+        "width": 1672,
+        "height": 941,
+        "observedAt": "2026-12-01T11:05:16.456Z"
+      },
+      "document": {
+        "url": "https://github.com/SiLvZhou/WhiteDragon-Desktop-Pet/blob/3193d0506565bd2a153ec3c39a9acc7402980a9d/README.md",
+        "commit": "3193d0506565bd2a153ec3c39a9acc7402980a9d",
+        "gitBlob": "12f6af5f6c490fd984c33d1288db8ac753be17f0",
+        "sha256": "4e72eb265b27097d9dd7e1cf0defb5541cfe81fab9cd470aef441145d78bef5f",
+        "verifiedAt": "2026-12-01T11:10:15.238Z"
+      },
+      "declaration": "![Codex&GPT龙娘：首页主视觉](https://github.com/SiLvZhou/WhiteDragon-Desktop-Pet/releases/download/v0.1.1/codex-gpt-dragon-hero.png)",
+      "release": {
+        "url": "https://github.com/SiLvZhou/WhiteDragon-Desktop-Pet/releases/tag/v0.1.1",
+        "tag": "v0.1.1",
+        "asset": "codex-gpt-dragon-hero.png",
+        "digest": "sha256:88836462c2111240c66d30597b65e01b5d1653d10d8e829a6770ce2f6fc31ae2"
+      }
+    },
+    {
+      "id": "gelass-whale-rope-game",
+      "publication": "https://gelass.itch.io/shengyueyougefeiyu",
+      "publisher": "gelass",
+      "kind": "itch-page",
+      "sourceUrl": "https://gelass.itch.io/shengyueyougefeiyu",
+      "image": {
+        "url": "https://img.itch.zone/aW1nLzMxNzY0ODY3LmpwZw==/original/OCn2ZC.jpg",
+        "sha256": "64f8afe8250d08f4d6541a2c6eeac3b89f75e6c4eca37c219823cbef9adb4574",
+        "bytes": 361869,
+        "width": 1036,
+        "height": 1148,
+        "observedAt": "2026-12-01T11:04:35.670Z"
+      },
+      "document": {
+        "url": "https://gelass.itch.io/shengyueyougefeiyu",
+        "sha256": "7ee19b29319b9312e7978ab1e7d231f7b5beabd1de5d0551b25be39f2f7880a0",
+        "observedAt": "2026-12-01T11:04:33.541Z"
+      },
+      "declaration": "https://img.itch.zone/aW1nLzMxNzY0ODY3LmpwZw==/original/OCn2ZC.jpg"
+    },
+    {
+      "id": "tencent-qq-whale-pet",
+      "publication": "https://www.bilibili.com/video/BV17rxT6UEpH/",
+      "publisher": "腾讯QQ",
+      "kind": "creator-video-cover",
+      "sourceUrl": "https://www.bilibili.com/video/BV17rxT6UEpH/",
+      "image": {
+        "url": "https://i1.hdslb.com/bfs/archive/3baa309f0db6cce72b9c69f2bd9266dae12f34e9.jpg",
+        "sha256": "1407ba62b4f19a08b5976f1bb61cd183d314622b35dd48ca14e94066e211c494",
+        "bytes": 59762,
+        "width": 1080,
+        "height": 607,
+        "observedAt": "2026-12-01T11:04:25.251Z"
+      },
+      "document": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV17rxT6UEpH",
+        "sha256": "59fd8bed82d2d78f9858e972a6d8a8c4d16239e84493a99c3ace740f3d2cef45",
+        "observedAt": "2026-12-01T11:04:18.690Z",
+        "bvid": "BV17rxT6UEpH",
+        "publisherId": 396691357
+      }
+    }
+  ]
+}

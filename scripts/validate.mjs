@@ -206,10 +206,47 @@ for (const cover of uploadCovers.githubCovers) {
   }
   coverPublications.add(cover.publication);
 }
+
+async function matchesProjectPublication(cover, record) {
+  const evidence=await readEvidence(cover.previewEvidence,resourceRoot);
+  const source=evidence.sources.find(row=>row.publication===record.url);
+  if (!source || source.publisher!==record.publisher || source.sourceUrl!==cover.sourceUrl ||
+      source.kind!==cover.sourceKind || source.document.sha256!==cover.sourceSha256 ||
+      source.image.url!==cover.imageUrl || source.image.sha256!==cover.sha256 || source.image.bytes!==cover.bytes) return false;
+
+  if (cover.sourceKind==='itch-page') {
+    return cover.sourceRole==='project-publication' && cover.sourceUrl===record.url &&
+      URL.parse(cover.sourceUrl)?.hostname===`${record.publisher}.itch.io` &&
+      /^https:\/\/img\.itch\.zone\/[A-Za-z0-9_=+-]+\/original\/[A-Za-z0-9_.-]+\.(jpe?g|png|webp)$/i.test(cover.imageUrl) &&
+      source.document.url===cover.sourceUrl && source.declaration===cover.imageUrl;
+  }
+
+  const pinned=record.url.match(/^(https:\/\/github\.com\/[\w.-]+\/[\w.-]+)\/blob\/([0-9a-f]{40})\/(?:[\w.-]+\/)*README(?:[._-][\w-]+)?\.md$/);
+  if (!pinned || source.document.url!==record.url || source.document.commit!==pinned[2] ||
+      !/^[0-9a-f]{40}$/.test(source.document.gitBlob) || !source.declaration.includes(cover.imageUrl)) return false;
+
+  if (cover.sourceKind==='github-release-image') {
+    const release=source.release;
+    return cover.sourceRole==='cover-release' && Boolean(release && /^[\w.-]+$/.test(release.tag) &&
+      cover.sourceUrl===`${pinned[1]}/releases/tag/${release.tag}` && release.url===cover.sourceUrl &&
+      /^[\w.-]+\.(jpe?g|png|webp)$/i.test(release.asset) &&
+      cover.imageUrl===`${pinned[1]}/releases/download/${release.tag}/${release.asset}` &&
+      release.digest===`sha256:${cover.sha256}`);
+  }
+
+  const image=URL.parse(cover.imageUrl);
+  return cover.sourceRole==='project-publication' && cover.sourceUrl===record.url && image?.protocol==='https:' &&
+    !image.username && !image.password && !image.search && !image.hash && (
+      /\.(jpe?g|png|webp|gif)$/i.test(image.pathname) ||
+      (image.origin==='https://github.com' && /^\/user-attachments\/assets\/[0-9a-f-]{36}$/i.test(image.pathname))
+    );
+}
+
 for (const cover of uploadCovers.projectExternalPreviews) {
   const record=recordsByUrl.get(cover.publication);
   if (record?.category!=='interactive' || coverPublications.has(cover.publication) ||
-      !record.relations.some(link=>link.url===cover.sourceUrl && link.role===cover.sourceRole) ||
+      !(cover.sourceRole==='project-publication' && cover.sourceUrl===record.url) &&
+        !record.relations.some(link=>link.url===cover.sourceUrl && link.role===cover.sourceRole) ||
       cover.httpStatus!==200 || cover.imageHttpStatus!==200 || !cover.title?.trim() ||
       !digestPattern.test(cover.sourceSha256) || !digestPattern.test(cover.sha256) ||
       ![cover.width,cover.height,cover.bytes].every(value=>Number.isSafeInteger(value)&&value>0) ||
@@ -225,6 +262,10 @@ for (const cover of uploadCovers.projectExternalPreviews) {
         !/^https:\/\/i\d+\.hdslb\.com\/bfs\/archive\/[a-f0-9]{40}\.(png|jpe?g|webp)$/.test(cover.imageUrl) ||
         !(Date.parse(cover.observedAt)>=Date.parse(cover.publishedAt))) {
       throw new Error('Invalid Bilibili demonstration cover: '+cover.publication);
+    }
+  } else if (['itch-page','github-readme-image','github-release-image'].includes(cover.sourceKind)) {
+    if (!await matchesProjectPublication(cover,record)) {
+      throw new Error('Project preview differs from its retained publication: '+cover.publication);
     }
   } else {
     const site=URL.parse(cover.sourceUrl);

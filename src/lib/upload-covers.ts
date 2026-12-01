@@ -6,15 +6,27 @@ export const uploadCoverByPublication = new Map(
   [...evidence.covers, ...evidence.bilibiliPostImages, ...evidence.noteCovers, ...evidence.githubCovers, ...evidence.projectExternalPreviews, ...evidence.steamCovers, ...evidence.youtubeCovers, ...evidence.appleMusicCovers, ...evidence.niconicoCovers, ...evidence.musicPageCovers].map(cover => [cover.publication, cover.imageUrl] as const),
 );
 
-export const projectCoverSources = new Map(evidence.projectExternalPreviews.map(cover => [cover.publication, cover.sourceUrl] as const));
+export const projectCoverSources = new Map(evidence.projectExternalPreviews
+  .filter(cover => cover.sourceUrl !== cover.publication)
+  .map(cover => [cover.publication, cover.sourceUrl] as const));
 
-const coverLabels = new Map<string, 'postAttachment' | 'projectPreview' | 'demoCover' | 'releaseCover'>([
+const projectPreviewLabels = {
+  'bilibili-demo': 'demoCover',
+  'official-website': 'projectPreview',
+  'itch-page': 'projectCover',
+  'github-readme-image': 'projectPreview',
+  'github-release-image': 'coverFile',
+} as const;
+
+type CoverLabel = (typeof projectPreviewLabels)[keyof typeof projectPreviewLabels] | 'postAttachment' | 'releaseCover';
+
+const coverLabels = new Map<string, CoverLabel>([
   ...evidence.bilibiliPostImages.map(cover => [cover.publication, 'postAttachment'] as const),
   ...evidence.noteCovers.filter(cover => 'kind' in cover && cover.kind === 'article-figure')
     .map(cover => [cover.publication, 'postAttachment'] as const),
   ...evidence.githubCovers.filter(cover => 'kind' in cover && cover.kind === 'project-preview')
     .map(cover => [cover.publication, 'projectPreview'] as const),
-  ...evidence.projectExternalPreviews.map(cover => [cover.publication, cover.sourceKind === 'bilibili-demo' ? 'demoCover' : 'projectPreview'] as const),
+  ...evidence.projectExternalPreviews.map(cover => [cover.publication, projectPreviewLabels[cover.sourceKind as keyof typeof projectPreviewLabels]] as const),
   ...[...evidence.appleMusicCovers, ...evidence.musicPageCovers.filter(cover => cover.coverKind === 'release')]
     .map(cover => [cover.publication, 'releaseCover'] as const),
 ]);

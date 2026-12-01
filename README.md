@@ -580,6 +580,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 
 为 10 个项目补上公开演示封面，另补 Petdex 官网封面。条目同时列出封面出处。 [Miss Whale · 养成演示](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#thviva-miss-whale) · [凌语 · 互动剧情演示](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#lingchat-interactive-story-companion) · [Petdex · 官网封面](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#petdex-animated-pet-gallery) · [封面出处核对记录](content/research/2026-12-01/desktop-external-preview-review.json)
 
+为 6 个已收录项目补上封面和预览图，包括腾讯 QQ 的原视频、开发者发布的游戏封面及 GitHub 项目图件。 [QQ · 大肥鱼](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#tencent-qq-whale-pet) · [绳跃有个肥鱼 · 游戏封面](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#gelass-whale-rope-game) · [白龙桌宠 · 发布封面](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#silvzhou-white-dragon-desktop-pet) · [核对记录](content/research/2026-12-01/desktop-original-cover-review.json)
+
 新增 LingChat 等 3 个项目，并将棉花糖词条更新到 v1.0.0 的独立渲染舞台。 [LingChat](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#lingchat-interactive-story-companion) · [棉花糖 v1.0.0](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#dsh-desktop-petbox)
 
 新增 8 个桌宠及宿主，复核排名靠前的 15 个项目。Sumikko Mascot、chibi-mcp 和初音未来桌宠均附图件条件。 [Sumikko · 同捆角色条款](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#sumikko-mascot-character-parts) · [chibi-mcp · 角色图条款](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#chibi-mcp-local-machine-mood)

@@ -580,6 +580,8 @@ dsh-TUI、Table Fridge、BigFatFish など5件を追加。dsh-TUI は Star 8,353
 
 10件のプロジェクトに公開デモのカバーを追加。Petdex は公式サイトのカバーを案内します。各項目に出典リンクも付けました。 [Miss Whale · 育成デモ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#thviva-miss-whale) · [LingChat · インタラクティブストーリーのデモ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#lingchat-interactive-story-companion) · [Petdex · 公式サイトのカバー](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#petdex-animated-pet-gallery) · [カバー出典の確認記録](content/research/2026-12-01/desktop-external-preview-review.json)
 
+収録済みの6件にカバー画像とプレビューを追加。QQ の元動画、開発者のゲームページ、GitHub の公開資料を確認しました。 [QQ · クジラのペット](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#tencent-qq-whale-pet) · [クジラの縄跳びゲーム · ゲームカバー](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#gelass-whale-rope-game) · [白竜デスクトップペット · リリースのカバー](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#silvzhou-white-dragon-desktop-pet) · [確認記録](content/research/2026-12-01/desktop-original-cover-review.json)
+
 LingChat など3件を追加。棉花糖の項目を独自描画ステージの v1.0.0 へ更新。 [LingChat](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#lingchat-interactive-story-companion) · [棉花糖 v1.0.0](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#dsh-desktop-petbox)
 
 デスクトップマスコットとホストを8件追加し、上位15件を再確認。すみっこマスコット、chibi-mcp、初音ミクの画像条件を案内。 [すみっこ · 同梱キャラクター](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#sumikko-mascot-character-parts) · [chibi-mcp · 画像利用条件](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#chibi-mcp-local-machine-mood)
