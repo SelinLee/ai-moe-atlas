@@ -604,6 +604,10 @@ dsh-TUI、Table Fridge、BigFatFish など5件を追加。dsh-TUI は Star 8,353
 
 動画ランキングの上位80件を再照会し、78件の累計いいね数を更新しました。2件には前回の確認値を掲載しています。水原镜 の Warudo 動画「青いクジラ娘のラビットホール」も収録し、楽曲ページに追加しました。 [いいねの観測記録](content/research/2026-12-01/bilibili-cumulative-likes-leading-ranks-recheck.json) · [ラビットホール](https://selinlee.github.io/ai-moe-atlas/ja/songs/#rabbit-hole-deco27)
 
+前回81〜160位の作品と、カバー未確認の既存作品2件の累計いいね数を更新しました。候補17件は確認待ちで、既存25件には前回の確認値を掲載しています。 [いいねの観測記録](content/research/2026-12-01/bilibili-cumulative-likes-ranks-81-160-and-missing-covers.json)
+
+既存ペット5件に画像の出典を追加しました。Clauddy のテスト画像、Golden Chibi の待機アニメ、プロジェクトアイコン3点を収録しています。 [画像の確認記録](content/research/2026-12-01/desktop-project-published-previews-and-icons.json)
+
 LingChat など3件を追加。棉花糖の項目を独自描画ステージの v1.0.0 へ更新。 [LingChat](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#lingchat-interactive-story-companion) · [棉花糖 v1.0.0](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#dsh-desktop-petbox)
 
 デスクトップマスコットとホストを8件追加し、上位15件を再確認。すみっこマスコット、chibi-mcp、初音ミクの画像条件を案内。 [すみっこ · 同梱キャラクター](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#sumikko-mascot-character-parts) · [chibi-mcp · 画像利用条件](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#chibi-mcp-local-machine-mood)

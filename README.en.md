@@ -604,6 +604,10 @@ Added Mzkagami’s Big Fat Blue Fish releases for VRM, Warudo and VRChat, each w
 
 Rechecked the top 80 ranked videos. Updated 78 readings and kept the last verified likes for two entries. Mzkagami’s Warudo video “Blue Whale Girl’s Rabbit Hole” is now linked to the song. [Like snapshot](content/research/2026-12-01/bilibili-cumulative-likes-leading-ranks-recheck.json) · [Rabbit Hole](https://selinlee.github.io/ai-moe-atlas/en/songs/#rabbit-hole-deco27)
 
+Refreshed cumulative likes for the previous ranks 81–160 and two indexed works with missing covers. Seventeen candidates still await verification, and 25 ranked videos retain their last verified counts. [Like snapshot](content/research/2026-12-01/bilibili-cumulative-likes-ranks-81-160-and-missing-covers.json)
+
+Added source links for five existing pet entries, including the Clauddy test screenshot, Golden Chibi idle animation and three project icons. [Artwork evidence](content/research/2026-12-01/desktop-project-published-previews-and-icons.json)
+
 Added LingChat and two other projects and updated Marshmallow to the standalone stage described in v1.0.0. [LingChat](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#lingchat-interactive-story-companion) · [Marshmallow v1.0.0](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#dsh-desktop-petbox)
 
 Added eight pet projects and hosts and rechecked 15 leading repositories. Source terms cover Sumikko Mascot, chibi-mcp and the Hatsune Miku mascot. [Sumikko · bundled characters](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#sumikko-mascot-character-parts) · [chibi-mcp · character art terms](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#chibi-mcp-local-machine-mood)

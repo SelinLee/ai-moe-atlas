@@ -1,0 +1,297 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "scope": "Publisher-supplied source artwork and documented package icons for existing pet records. Commit-pinned bytes were verified against each Git blob and hashed.",
+  "projects": [
+    {
+      "id": "renatoaug-clauddy",
+      "publication": "https://github.com/renatoaug/claude-usage-monitor/blob/42e82f1631e0ad71921532fd4d367f9eca2dfcd6/README.md",
+      "publisher": "renatoaug",
+      "commit": "42e82f1631e0ad71921532fd4d367f9eca2dfcd6",
+      "kind": "project-preview",
+      "document": {
+        "path": "README.md",
+        "url": "https://github.com/renatoaug/claude-usage-monitor/blob/42e82f1631e0ad71921532fd4d367f9eca2dfcd6/README.md",
+        "gitBlob": "27f04b377fabf8927577378b4f2e28df23938545",
+        "sha256": "91d72e5340193bfaf63f3b30ea9988dc10474473f5bb2aed082e4a71a2cf4fb0",
+        "bytes": 4142,
+        "observedAt": "2026-12-01T14:04:27.342Z",
+        "httpStatus": 200,
+        "rawUrl": "https://raw.githubusercontent.com/renatoaug/claude-usage-monitor/42e82f1631e0ad71921532fd4d367f9eca2dfcd6/README.md"
+      },
+      "declaration": {
+        "line": 56,
+        "text": "The snapshot gallery renders every screen state into `native/tests/snapshots/`; after an intended visual change, `UPDATE_SNAPSHOTS=1 cargo test --release` rewrites it. At the root, `bun run test` tests the npm launcher, and `bun install` turns on a pre-commit hook that formats it. CI runs all of it on every pull request."
+      },
+      "image": {
+        "path": "native/tests/snapshots/astronaut-pet-only.png",
+        "url": "https://raw.githubusercontent.com/renatoaug/claude-usage-monitor/42e82f1631e0ad71921532fd4d367f9eca2dfcd6/native/tests/snapshots/astronaut-pet-only.png",
+        "gitBlob": "611ef64040b7e0f5923c6bce8d83c3f42e7cf8a4",
+        "sha256": "d22a65b48f20371bbd19092f38126df892955e3f37b83c7374ab1710d9978dd4",
+        "bytes": 43394,
+        "observedAt": "2026-12-01T14:04:28.918Z",
+        "httpStatus": 200,
+        "width": 560,
+        "height": 356,
+        "frames": 1
+      },
+      "artworkTerms": [
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/renatoaug/claude-usage-monitor/blob/42e82f1631e0ad71921532fd4d367f9eca2dfcd6/LICENSE",
+          "gitBlob": "f2d44efe040fd1bf69a0c11794daf686087652f8",
+          "sha256": "074c183618a696af216f671d7e733b03d07daa3cd47a7ed960b2f59254bfef4e",
+          "bytes": 1071,
+          "observedAt": "2026-12-01T14:04:30.558Z",
+          "httpStatus": 200,
+          "rawUrl": "https://raw.githubusercontent.com/renatoaug/claude-usage-monitor/42e82f1631e0ad71921532fd4d367f9eca2dfcd6/LICENSE"
+        }
+      ],
+      "supportingDocuments": [
+        {
+          "path": "native/src/screens/snapshots.rs",
+          "url": "https://github.com/renatoaug/claude-usage-monitor/blob/42e82f1631e0ad71921532fd4d367f9eca2dfcd6/native/src/screens/snapshots.rs",
+          "gitBlob": "43b4caa68a62cf6488d2d723def515906035e331",
+          "sha256": "ab835af26b0e3627123853e3cfd4eaf5d8c304761ad60c1b24fadb99dae59765",
+          "bytes": 28210,
+          "observedAt": "2026-12-01T14:06:21.097Z",
+          "httpStatus": 200,
+          "rawUrl": "https://raw.githubusercontent.com/renatoaug/claude-usage-monitor/42e82f1631e0ad71921532fd4d367f9eca2dfcd6/native/src/screens/snapshots.rs"
+        }
+      ],
+      "usage": "external-link-only",
+      "scope": "The maintainer publishes a snapshot gallery in the pinned repository. The case astronaut-pet-only is rendered by the project’s snapshot tests using fixture data, including the usage percentage. The atlas links to the snapshot at source."
+    },
+    {
+      "id": "dujun-ai-desktop-pet",
+      "publication": "https://github.com/dujun015-design/ai-desktop-pet/blob/b75ed824e799bc957cda4095c8b66e5fbe4ce75c/README.md",
+      "publisher": "dujun015-design",
+      "commit": "b75ed824e799bc957cda4095c8b66e5fbe4ce75c",
+      "kind": "project-preview",
+      "document": {
+        "path": "README.md",
+        "url": "https://github.com/dujun015-design/ai-desktop-pet/blob/b75ed824e799bc957cda4095c8b66e5fbe4ce75c/README.md",
+        "gitBlob": "97b1b946db409aaa1cf0737a0bb579e24f1d93e5",
+        "sha256": "d8691abc0a3a94570ef288359ee17590e993b79640b487e9f455d81cfc35ae63",
+        "bytes": 2781,
+        "observedAt": "2026-12-01T14:04:27.190Z",
+        "httpStatus": 200,
+        "rawUrl": "https://raw.githubusercontent.com/dujun015-design/ai-desktop-pet/b75ed824e799bc957cda4095c8b66e5fbe4ce75c/README.md"
+      },
+      "declaration": {
+        "line": 71,
+        "text": "- Golden Chibi 皮肤：由用户 jun 提供的本地/生成表情素材，经 Codex 裁剪、抠图、切帧、压缩并适配为桌宠 GIF。"
+      },
+      "image": {
+        "path": "assets/skins/golden-chibi/idle.gif",
+        "url": "https://raw.githubusercontent.com/dujun015-design/ai-desktop-pet/b75ed824e799bc957cda4095c8b66e5fbe4ce75c/assets/skins/golden-chibi/idle.gif",
+        "gitBlob": "56ac6dcf18f874bec6f4e1d8679d4e7422b989c3",
+        "sha256": "002e92b928cef88f4da31aa8d3dc4110fa86275ab9821ce75e711045331299b6",
+        "bytes": 69385,
+        "observedAt": "2026-12-01T14:04:28.254Z",
+        "httpStatus": 200,
+        "width": 300,
+        "height": 300,
+        "frames": 5
+      },
+      "artworkTerms": [
+        {
+          "path": "assets/skins/golden-chibi/manifest.json",
+          "url": "https://github.com/dujun015-design/ai-desktop-pet/blob/b75ed824e799bc957cda4095c8b66e5fbe4ce75c/assets/skins/golden-chibi/manifest.json",
+          "gitBlob": "d585938faf7e0ee3c20b005a66d81a86fd437e0e",
+          "sha256": "d222ecaf80ab45599e92550eb7577fa631929e2de953ce380e2baab8340a0b43",
+          "bytes": 243,
+          "observedAt": "2026-12-01T14:04:27.567Z",
+          "httpStatus": 200,
+          "rawUrl": "https://raw.githubusercontent.com/dujun015-design/ai-desktop-pet/b75ed824e799bc957cda4095c8b66e5fbe4ce75c/assets/skins/golden-chibi/manifest.json"
+        },
+        {
+          "path": "README.md",
+          "url": "https://github.com/dujun015-design/ai-desktop-pet/blob/b75ed824e799bc957cda4095c8b66e5fbe4ce75c/README.md",
+          "gitBlob": "97b1b946db409aaa1cf0737a0bb579e24f1d93e5",
+          "sha256": "d8691abc0a3a94570ef288359ee17590e993b79640b487e9f455d81cfc35ae63",
+          "bytes": 2781,
+          "observedAt": "2026-12-01T14:04:27.190Z",
+          "httpStatus": 200,
+          "rawUrl": "https://raw.githubusercontent.com/dujun015-design/ai-desktop-pet/b75ed824e799bc957cda4095c8b66e5fbe4ce75c/README.md"
+        }
+      ],
+      "supportingDocuments": [
+        {
+          "path": "renderer.js",
+          "url": "https://github.com/dujun015-design/ai-desktop-pet/blob/b75ed824e799bc957cda4095c8b66e5fbe4ce75c/renderer.js",
+          "gitBlob": "765bc4080f8cd1f824e46fac480515acf862ddee",
+          "sha256": "035e821795d09177f9f6656fd6a02a7968ac6674c7123ba3b84014923c1ba6e6",
+          "bytes": 13680,
+          "observedAt": "2026-12-01T14:06:26.995Z",
+          "httpStatus": 200,
+          "rawUrl": "https://raw.githubusercontent.com/dujun015-design/ai-desktop-pet/b75ed824e799bc957cda4095c8b66e5fbe4ce75c/renderer.js"
+        }
+      ],
+      "usage": "external-link-only",
+      "scope": "The project README and skin manifest document Golden Chibi. The publisher credits jun and Codex, describing the idle GIF as an adaptation of supplied local and generated images. The atlas links to the published file."
+    },
+    {
+      "id": "pengchujin-doubao-pet",
+      "publication": "https://github.com/pengchujin/doubao-desktop-pet/blob/c5e2a709e0b5d53d42c6e2195ba27f0c2d7e3b5f/README.md",
+      "publisher": "pengchujin",
+      "commit": "c5e2a709e0b5d53d42c6e2195ba27f0c2d7e3b5f",
+      "kind": "project-icon",
+      "document": {
+        "path": "package.json",
+        "url": "https://github.com/pengchujin/doubao-desktop-pet/blob/c5e2a709e0b5d53d42c6e2195ba27f0c2d7e3b5f/package.json",
+        "gitBlob": "4405ff2a69b024ba3a0a5b2c6e2b43830633a13e",
+        "sha256": "9f9002ffc4d62b34c14c29aa43d6f6fbe96d619ba3dd5923074d4cb81e38e6c0",
+        "bytes": 1408,
+        "observedAt": "2026-12-01T14:04:26.173Z",
+        "httpStatus": 200,
+        "rawUrl": "https://raw.githubusercontent.com/pengchujin/doubao-desktop-pet/c5e2a709e0b5d53d42c6e2195ba27f0c2d7e3b5f/package.json"
+      },
+      "declaration": {
+        "field": "build.mac.icon",
+        "value": "build/icon.png"
+      },
+      "image": {
+        "path": "build/icon.png",
+        "url": "https://raw.githubusercontent.com/pengchujin/doubao-desktop-pet/c5e2a709e0b5d53d42c6e2195ba27f0c2d7e3b5f/build/icon.png",
+        "gitBlob": "5ca85ee4a1503f14e112eecf6edfd9b0ade79cfb",
+        "sha256": "2fcd6e1f898ce9f3e4f030db9959600f4e2f06d4cc558f5954817384cba203e2",
+        "bytes": 782689,
+        "observedAt": "2026-12-01T14:04:27.261Z",
+        "httpStatus": 200,
+        "width": 1024,
+        "height": 1024,
+        "frames": 1
+      },
+      "artworkTerms": [
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/pengchujin/doubao-desktop-pet/blob/c5e2a709e0b5d53d42c6e2195ba27f0c2d7e3b5f/LICENSE",
+          "gitBlob": "4cec4ee355a54271d06034fb661cffd14432e6d6",
+          "sha256": "cb77d791da468f1ac31ff4ad9176ffa8833de3c4b91efc1d6e0a259da37e8c29",
+          "bytes": 1067,
+          "observedAt": "2026-12-01T14:04:27.623Z",
+          "httpStatus": 200,
+          "rawUrl": "https://raw.githubusercontent.com/pengchujin/doubao-desktop-pet/c5e2a709e0b5d53d42c6e2195ba27f0c2d7e3b5f/LICENSE"
+        }
+      ],
+      "supportingDocuments": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/pengchujin/doubao-desktop-pet/blob/c5e2a709e0b5d53d42c6e2195ba27f0c2d7e3b5f/README.md",
+          "gitBlob": "40c85ccdbfb60518a9b1d1592672abc48621cd53",
+          "sha256": "4f8a02c1deba89bc7de637ce54913c4148443d7b58d666da5bc192df49868959",
+          "bytes": 7350,
+          "observedAt": "2026-12-01T14:04:27.950Z",
+          "httpStatus": 200,
+          "rawUrl": "https://raw.githubusercontent.com/pengchujin/doubao-desktop-pet/c5e2a709e0b5d53d42c6e2195ba27f0c2d7e3b5f/README.md"
+        }
+      ],
+      "usage": "external-link-only",
+      "scope": "Both macOS and Windows packaging declare the same project icon. The README credits Petdex’s doubao-4 as inspiration for the project. The documentation does not separately name the icon artist or grant icon reuse."
+    },
+    {
+      "id": "kujira-persona-pet",
+      "publication": "https://github.com/Tests4gptplay/dsh-kujira-persona/blob/7540e90c48cbacf2e4b2d95e4b1eec8239b33e3d/README.md",
+      "publisher": "Tests4gptplay",
+      "commit": "7540e90c48cbacf2e4b2d95e4b1eec8239b33e3d",
+      "kind": "project-icon",
+      "document": {
+        "path": "package.json",
+        "url": "https://github.com/Tests4gptplay/dsh-kujira-persona/blob/7540e90c48cbacf2e4b2d95e4b1eec8239b33e3d/package.json",
+        "gitBlob": "3a31dbb664b1d3ff7241927550d5359c3d3fc1bb",
+        "sha256": "497b988e37cdbf1ab57307adb979e52320b1464b222eb81e33eabc92a76de6c5",
+        "bytes": 8656,
+        "observedAt": "2026-12-01T14:04:26.128Z",
+        "httpStatus": 200,
+        "rawUrl": "https://raw.githubusercontent.com/Tests4gptplay/dsh-kujira-persona/7540e90c48cbacf2e4b2d95e4b1eec8239b33e3d/package.json"
+      },
+      "declaration": {
+        "field": "exports./icon",
+        "value": "./icon.svg"
+      },
+      "image": {
+        "path": "icon.svg",
+        "url": "https://raw.githubusercontent.com/Tests4gptplay/dsh-kujira-persona/7540e90c48cbacf2e4b2d95e4b1eec8239b33e3d/icon.svg",
+        "gitBlob": "cd51f4f302a6be5dee4467161ccfbcaa6f73a50b",
+        "sha256": "5ae90104806ae730f4c745899f99e5fc7b0b57d0f24da0a6afcadd151ee016f8",
+        "bytes": 637,
+        "observedAt": "2026-12-01T14:04:26.485Z",
+        "httpStatus": 200,
+        "width": 64,
+        "height": 64,
+        "frames": 1
+      },
+      "artworkTerms": [
+        {
+          "path": "pet/NOTICE.md",
+          "url": "https://github.com/Tests4gptplay/dsh-kujira-persona/blob/7540e90c48cbacf2e4b2d95e4b1eec8239b33e3d/pet/NOTICE.md",
+          "gitBlob": "d4bfffbdaa191b2c772bf24e695a8bf01ffd406b",
+          "sha256": "d870ff550217ae923fc7a5dddd87844d7df036e83d37c6de0385410c6f8c0f23",
+          "bytes": 1901,
+          "observedAt": "2026-12-01T14:04:26.841Z",
+          "httpStatus": 200,
+          "rawUrl": "https://raw.githubusercontent.com/Tests4gptplay/dsh-kujira-persona/7540e90c48cbacf2e4b2d95e4b1eec8239b33e3d/pet/NOTICE.md"
+        }
+      ],
+      "usage": "external-link-only",
+      "scope": "The pinned package manifest explicitly exports icon.svg. This is the Kujira plugin mark. The pet notice separately documents AI-generated character sheets and lists their design references."
+    },
+    {
+      "id": "mizuki-live2d-fat-fish-shell",
+      "publication": "https://github.com/mizuki5101/dsh-dafyfish-pet/blob/c22bf4bd7263ee0d9a08405296bcef3d56c52b99/README.md",
+      "publisher": "mizuki5101",
+      "commit": "c22bf4bd7263ee0d9a08405296bcef3d56c52b99",
+      "kind": "project-icon",
+      "document": {
+        "path": "pet-plugin/assets/model/README.md",
+        "url": "https://github.com/mizuki5101/dsh-dafyfish-pet/blob/c22bf4bd7263ee0d9a08405296bcef3d56c52b99/pet-plugin/assets/model/README.md",
+        "gitBlob": "c0f25f3d899fff4a153c5713f8f0847848e16068",
+        "sha256": "d6cea752b046ae30ca1d5029dc386d92a8e28a3b5ce05cb7991739799a16111f",
+        "bytes": 2592,
+        "observedAt": "2026-12-01T14:04:26.251Z",
+        "httpStatus": 200,
+        "rawUrl": "https://raw.githubusercontent.com/mizuki5101/dsh-dafyfish-pet/c22bf4bd7263ee0d9a08405296bcef3d56c52b99/pet-plugin/assets/model/README.md"
+      },
+      "declaration": {
+        "line": 34,
+        "text": "| `icon.png` | 托盘/页面用的小图标 |"
+      },
+      "image": {
+        "path": "pet-plugin/assets/model/icon.png",
+        "url": "https://raw.githubusercontent.com/mizuki5101/dsh-dafyfish-pet/c22bf4bd7263ee0d9a08405296bcef3d56c52b99/pet-plugin/assets/model/icon.png",
+        "gitBlob": "38d395692eb89565c8eff44593dcc73bd107d874",
+        "sha256": "764fb55b5661eaa06733f47f53fb842b00a349edaac7513c4ad4761248f927cb",
+        "bytes": 90633,
+        "observedAt": "2026-12-01T14:04:26.926Z",
+        "httpStatus": 200,
+        "width": 268,
+        "height": 268,
+        "frames": 1
+      },
+      "artworkTerms": [
+        {
+          "path": "NOTICE.md",
+          "url": "https://github.com/mizuki5101/dsh-dafyfish-pet/blob/c22bf4bd7263ee0d9a08405296bcef3d56c52b99/NOTICE.md",
+          "gitBlob": "335bae0dd1f3904278e3bbca7bd842c99655f3e7",
+          "sha256": "6074131d7f2f44f4cfd6e271602328206ba9d11c6e72ecaba1b5621e143fe364",
+          "bytes": 2249,
+          "observedAt": "2026-12-01T14:04:29.499Z",
+          "httpStatus": 200,
+          "rawUrl": "https://raw.githubusercontent.com/mizuki5101/dsh-dafyfish-pet/c22bf4bd7263ee0d9a08405296bcef3d56c52b99/NOTICE.md"
+        },
+        {
+          "path": "CREDITS.md",
+          "url": "https://github.com/mizuki5101/dsh-dafyfish-pet/blob/c22bf4bd7263ee0d9a08405296bcef3d56c52b99/CREDITS.md",
+          "gitBlob": "66bbffa478155c4d8ad4282cd74e7c37f3c74ec4",
+          "sha256": "f286413b10d4ac9470407110bf5824fc9d38e1812b56b8da0eb7f6f333e6d84e",
+          "bytes": 2353,
+          "observedAt": "2026-12-01T14:04:29.140Z",
+          "httpStatus": 200,
+          "rawUrl": "https://raw.githubusercontent.com/mizuki5101/dsh-dafyfish-pet/c22bf4bd7263ee0d9a08405296bcef3d56c52b99/CREDITS.md"
+        }
+      ],
+      "usage": "external-link-only",
+      "scope": "The pinned model-subfolder README identifies this file as a tray/page icon. It links to Mao绒绒家园’s separately distributed Live2D model. The model license does not establish icon reuse permissions. The project icon stays a source link."
+    }
+  ]
+}
