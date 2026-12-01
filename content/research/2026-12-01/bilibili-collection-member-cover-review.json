@@ -1,0 +1,812 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "scope": "The retained creator collection orders identify the chosen indexed works. Each link opens the individual upload cover whose bytes were checked against the earlier Bilibili cover observation.",
+  "sources": [
+    {
+      "id": "sifeng-campus-official-playlist",
+      "publication": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Mf1gzkEew",
+      "publisher": "喏喏不糯糯",
+      "sourceUrl": "https://www.bilibili.com/video/BV1J3xL63Enn/",
+      "kind": "collection-video-cover",
+      "document": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Mf1gzkEew",
+        "observedAt": "2026-11-29T14:43:13.955Z",
+        "sha256": "2678f9847a75b7538d2d9795ba156d1bbd051e7cb3ca1aa36977f498fc214d15",
+        "httpStatus": 200
+      },
+      "image": {
+        "url": "https://i1.hdslb.com/bfs/archive/3ee3b465e58407a91cef6b8817d1401a73c9785e.jpg",
+        "observedAt": "2026-12-01T14:42:54.789Z",
+        "httpStatus": 200,
+        "sha256": "eb558a3cbe75d9816e9186a7c4223a0987d53d16bae6ea083b6ba7b360e83791",
+        "bytes": 86466,
+        "width": 981,
+        "height": 552
+      },
+      "seasonId": 9445382,
+      "member": {
+        "bvid": "BV1J3xL63Enn",
+        "title": "这下大肥鱼可惨了",
+        "publisher": "喏喏不糯糯",
+        "publisherId": 3546923493493081,
+        "position": 1
+      },
+      "proof": {
+        "path": "content/research/2026-11-29/sifeng-campus-official-playlist.json",
+        "sha256": "2678f9847a75b7538d2d9795ba156d1bbd051e7cb3ca1aa36977f498fc214d15",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "dk-short-films-official-playlist",
+      "publication": "https://api.bilibili.com/x/web-interface/view?bvid=BV1C714zyEpw",
+      "publisher": "有鲷鱼烧吃吗",
+      "sourceUrl": "https://www.bilibili.com/video/BV1X3s26mEGp/",
+      "kind": "collection-video-cover",
+      "document": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1C714zyEpw",
+        "observedAt": "2026-11-29T15:01:23.553Z",
+        "sha256": "62c2515a6e03be6d9cb18b6a65b3f22d2d24b6100076252e1d31c42c76c1a41d",
+        "httpStatus": 200
+      },
+      "image": {
+        "url": "https://i0.hdslb.com/bfs/archive/8a8ffc43a16e87e059fb34da4f5627438bff9f77.jpg",
+        "observedAt": "2026-12-01T14:42:54.956Z",
+        "httpStatus": 200,
+        "sha256": "1f93e731ff9d1e2d353a39ec00186beedf937044501edfb75517afbdae5abc37",
+        "bytes": 137840,
+        "width": 1146,
+        "height": 644
+      },
+      "seasonId": 9611434,
+      "member": {
+        "bvid": "BV1X3s26mEGp",
+        "title": "“那我们就不要变成这首歌”｜第一集 《最佳损友》",
+        "publisher": "有鲷鱼烧吃吗",
+        "publisherId": 693260785,
+        "position": 1
+      },
+      "proof": {
+        "path": "content/research/2026-11-29/dk-short-films-official-playlist.json",
+        "sha256": "62c2515a6e03be6d9cb18b6a65b3f22d2d24b6100076252e1d31c42c76c1a41d",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "whalekela-official-playlist",
+      "publication": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Sx1NzfEMM",
+      "publisher": "软乎乎-_-",
+      "sourceUrl": "https://www.bilibili.com/video/BV1qjyWzREt5/",
+      "kind": "collection-video-cover",
+      "document": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Sx1NzfEMM",
+        "observedAt": "2026-11-29T15:01:23.994Z",
+        "sha256": "f85cc0e4d937927c6f2e254ddf641b8d847b807c782af070ecad9cb52c28b2bd",
+        "httpStatus": 200
+      },
+      "image": {
+        "url": "https://i1.hdslb.com/bfs/archive/d2d813702b1aaf76699b5da1e820394141a6481b.jpg",
+        "observedAt": "2026-12-01T14:42:54.713Z",
+        "httpStatus": 200,
+        "sha256": "d02381337127921f64da6ecaa4ad910de66db0be634429c5875ea4f2804ea761",
+        "bytes": 46782,
+        "width": 634,
+        "height": 357
+      },
+      "seasonId": 9651126,
+      "member": {
+        "bvid": "BV1qjyWzREt5",
+        "title": "大肥鱼这下可玩大了~",
+        "publisher": "软乎乎-_-",
+        "publisherId": 3493085224896657,
+        "position": 1
+      },
+      "proof": {
+        "path": "content/research/2026-11-29/whalekela-official-playlist.json",
+        "sha256": "f85cc0e4d937927c6f2e254ddf641b8d847b807c782af070ecad9cb52c28b2bd",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "mistral-blue-fat-fish-official-playlist",
+      "publication": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef",
+      "publisher": "Mistral法棍猫在运营",
+      "sourceUrl": "https://www.bilibili.com/video/BV1UjhQ63EYd/",
+      "kind": "collection-video-cover",
+      "document": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ik1yzHEef",
+        "observedAt": "2026-11-29T15:36:56.677Z",
+        "sha256": "e7e31183fb7acfb2f80f427ce96ffead20aa1c6255cfdabe660c922b6d7271aa",
+        "httpStatus": 200
+      },
+      "image": {
+        "url": "https://i1.hdslb.com/bfs/archive/56f8ef7e61f3959ab54e99a32b815b5c6b13bb7d.jpg",
+        "observedAt": "2026-12-01T14:42:55.718Z",
+        "httpStatus": 200,
+        "sha256": "198cbd669913d2c682d9c1038314b85ad01cb433d312d24fbf033504e7df0b64",
+        "bytes": 172109,
+        "width": 1920,
+        "height": 1080
+      },
+      "seasonId": 9205735,
+      "member": {
+        "bvid": "BV1UjhQ63EYd",
+        "title": "第8集l地下城遇到雌小鬼商人，99% off 1%？",
+        "publisher": "Mistral法棍猫在运营",
+        "publisherId": 9126506,
+        "position": 1
+      },
+      "proof": {
+        "path": "content/research/2026-11-29/mistral-blue-fat-fish-official-playlist.json",
+        "sha256": "e7e31183fb7acfb2f80f427ce96ffead20aa1c6255cfdabe660c922b6d7271aa",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "fat-fish-tv-official-playlist",
+      "publication": "https://api.bilibili.com/x/web-interface/view?bvid=BV1NL1Lz7EVA",
+      "publisher": "忧郁大王999_",
+      "sourceUrl": "https://www.bilibili.com/video/BV1DhyWzLEtH/",
+      "kind": "collection-video-cover",
+      "document": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1NL1Lz7EVA",
+        "observedAt": "2026-11-29T15:36:57.984Z",
+        "sha256": "959cc9824d8ca4f9f0070d7e6e03f5e3cea41070224ef6665c1689336f4eb7aa",
+        "httpStatus": 200
+      },
+      "image": {
+        "url": "https://i1.hdslb.com/bfs/archive/f9cc962e165fc94b6231da4d9822b6eb310ea4c1.jpg",
+        "observedAt": "2026-12-01T14:42:56.259Z",
+        "httpStatus": 200,
+        "sha256": "53d6acdadb8a85d0c4580ec47a2f5b6af97c046b8681a12d803ce3a77850d105",
+        "bytes": 209061,
+        "width": 1920,
+        "height": 1080
+      },
+      "seasonId": 9621856,
+      "member": {
+        "bvid": "BV1DhyWzLEtH",
+        "title": "【肥鱼TV】两条大肥鱼？？？",
+        "publisher": "忧郁大王999_",
+        "publisherId": 2021687799,
+        "position": 1
+      },
+      "proof": {
+        "path": "content/research/2026-11-29/fat-fish-tv-official-playlist.json",
+        "sha256": "959cc9824d8ca4f9f0070d7e6e03f5e3cea41070224ef6665c1689336f4eb7aa",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "little-fish-maid-official-playlist",
+      "publication": "https://api.bilibili.com/x/web-interface/view?bvid=BV1KfWV6CEeW",
+      "publisher": "掌控时光之龙",
+      "sourceUrl": "https://www.bilibili.com/video/BV1KfWV6CEeW/",
+      "kind": "collection-video-cover",
+      "document": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1KfWV6CEeW",
+        "observedAt": "2026-11-29T15:36:58.518Z",
+        "sha256": "7a433302a8f0d3181fb3b869f54f08606c7dba0338f9ea580ec89b03a153635d",
+        "httpStatus": 200
+      },
+      "image": {
+        "url": "https://i0.hdslb.com/bfs/archive/a3b31bcc912683a59ffb950d066b8a4de88c75d7.jpg",
+        "observedAt": "2026-12-01T14:42:57.138Z",
+        "httpStatus": 200,
+        "sha256": "b8e470c2e75962bc8923004776ee357766ba89b0f473b974fe908c7e8f83223d",
+        "bytes": 430126,
+        "width": 2560,
+        "height": 1440
+      },
+      "seasonId": 9573596,
+      "member": {
+        "bvid": "BV1KfWV6CEeW",
+        "title": "小鲸鱼×GPT合唱《穿过屏幕拥抱你》超治愈原创词曲【AI MV大赛】",
+        "publisher": "掌控时光之龙",
+        "publisherId": 320911654,
+        "position": 1
+      },
+      "proof": {
+        "path": "content/research/2026-11-29/little-fish-maid-official-playlist.json",
+        "sha256": "7a433302a8f0d3181fb3b869f54f08606c7dba0338f9ea580ec89b03a153635d",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "lightning-typhon-ai-mecha-girls-playlist",
+      "publication": "https://api.bilibili.com/x/web-interface/view?bvid=BV1eix26sE59",
+      "publisher": "-闪电提丰批-",
+      "sourceUrl": "https://www.bilibili.com/video/BV1Qp4Y6SEex/",
+      "kind": "collection-video-cover",
+      "document": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1eix26sE59",
+        "observedAt": "2026-11-29T15:59:42.717Z",
+        "sha256": "dba1b163e02b78b496cd89e6c75910285ba1defb5aeab20ee80f83a0f0dd6c74",
+        "httpStatus": 200
+      },
+      "image": {
+        "url": "https://i2.hdslb.com/bfs/archive/654f06f79d03161b702f67e0b7a12dbfded78a8e.jpg",
+        "observedAt": "2026-12-01T14:42:57.973Z",
+        "httpStatus": 200,
+        "sha256": "489cbb801a7d68d93a9eda83bf8a6f5e2834479f9d3bc3ad06e28fa3ed621d12",
+        "bytes": 309045,
+        "width": 2560,
+        "height": 1440
+      },
+      "seasonId": 9505739,
+      "member": {
+        "bvid": "BV1Qp4Y6SEex",
+        "title": "【AI机娘】豆包机娘变身SEED魔法少女",
+        "publisher": "-闪电提丰批-",
+        "publisherId": 4922745,
+        "position": 1
+      },
+      "proof": {
+        "path": "content/research/2026-11-30/lightning-typhon-ai-mecha-girls-playlist.json",
+        "sha256": "dba1b163e02b78b496cd89e6c75910285ba1defb5aeab20ee80f83a0f0dd6c74",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "jiaraner-zhi-ai-girls-daily-playlist",
+      "publication": "https://api.bilibili.com/x/web-interface/view?bvid=BV15kaY6vEKC",
+      "publisher": "戛然而纸",
+      "sourceUrl": "https://www.bilibili.com/video/BV1WUhE63En4/",
+      "kind": "collection-video-cover",
+      "document": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV15kaY6vEKC",
+        "observedAt": "2026-11-29T15:59:43.175Z",
+        "sha256": "278f65a6f1c9d560e2aae499259abba2d01bae805aa78d1a486cac20991dd875",
+        "httpStatus": 200
+      },
+      "image": {
+        "url": "https://i2.hdslb.com/bfs/archive/4a30217c8873ed85c46bf00c99527b07bc7563ad.jpg",
+        "observedAt": "2026-12-01T14:42:57.940Z",
+        "httpStatus": 200,
+        "sha256": "09bdda514d748a276f16470b9d2a2c08a3a83e4b8443fa709dc288fb84e77090",
+        "bytes": 489083,
+        "width": 2560,
+        "height": 1439
+      },
+      "seasonId": 9204829,
+      "member": {
+        "bvid": "BV1WUhE63En4",
+        "title": "鲸鱼娘和小龙娘是女同事吗？…",
+        "publisher": "戛然而纸",
+        "publisherId": 511403115,
+        "position": 1
+      },
+      "proof": {
+        "path": "content/research/2026-11-30/jiaraner-zhi-ai-girls-daily-playlist.json",
+        "sha256": "278f65a6f1c9d560e2aae499259abba2d01bae805aa78d1a486cac20991dd875",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "nashaonian-blue-fat-fish-playlist",
+      "publication": "https://api.bilibili.com/x/web-interface/view?bvid=BV1t4Hr6HESn",
+      "publisher": "那少年依如旧",
+      "sourceUrl": "https://www.bilibili.com/video/BV1J1Hr6uEH5/",
+      "kind": "collection-video-cover",
+      "document": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1t4Hr6HESn",
+        "observedAt": "2026-11-29T15:59:45.047Z",
+        "sha256": "dd1bf2981947b3d98fc842fbc4c8ead33db01df0b1055d42ea90083417f536d6",
+        "httpStatus": 200
+      },
+      "image": {
+        "url": "https://i1.hdslb.com/bfs/archive/0e33e53a4c2faaaf6354feef2868a503ce3d34f8.jpg",
+        "observedAt": "2026-12-01T14:42:58.387Z",
+        "httpStatus": 200,
+        "sha256": "022a2438528b44b784144c8ab042b98eb9d93cf6a427b5d84bc776a9efa33109",
+        "bytes": 74568,
+        "width": 720,
+        "height": 405
+      },
+      "seasonId": 9240854,
+      "member": {
+        "bvid": "BV1J1Hr6uEH5",
+        "title": "“DeepSeek！现在假装你是 Claude！” “对不起，您得账户已被封禁。”",
+        "publisher": "那少年依如旧",
+        "publisherId": 259293089,
+        "position": 1
+      },
+      "proof": {
+        "path": "content/research/2026-11-30/nashaonian-blue-fat-fish-playlist.json",
+        "sha256": "dd1bf2981947b3d98fc842fbc4c8ead33db01df0b1055d42ea90083417f536d6",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "zhenyue-fat-fish-fantastic-voyage-playlist",
+      "publication": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ZVpJ6yEdy",
+      "publisher": "真月无敌海星",
+      "sourceUrl": "https://www.bilibili.com/video/BV1winG6fEJP/",
+      "kind": "collection-video-cover",
+      "document": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ZVpJ6yEdy",
+        "observedAt": "2026-11-29T16:16:52.186Z",
+        "sha256": "3f9c9a4b5b428b05563d0aa4577e8434cb44754fa864d8a2b230e87c1d7ddf5f",
+        "httpStatus": 200
+      },
+      "image": {
+        "url": "https://i0.hdslb.com/bfs/archive/0cd525eb9bf3af6abf03b65e075d5debe2eaa418.jpg",
+        "observedAt": "2026-12-01T14:42:59.426Z",
+        "httpStatus": 200,
+        "sha256": "76e3a5f56bbd2289247c65ab7749e835236217629c77c1f41f4428816187a0db",
+        "bytes": 63094,
+        "width": 1080,
+        "height": 607
+      },
+      "seasonId": 9303115,
+      "member": {
+        "bvid": "BV1winG6fEJP",
+        "title": "大肥鱼的奇幻漂流前传",
+        "publisher": "真月无敌海星",
+        "publisherId": 18200231,
+        "position": 1
+      },
+      "proof": {
+        "path": "content/research/2026-11-30/zhenyue-fat-fish-fantastic-voyage-playlist.json",
+        "sha256": "3f9c9a4b5b428b05563d0aa4577e8434cb44754fa864d8a2b230e87c1d7ddf5f",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "peipei-fat-fish-hong-kong-shorts-playlist",
+      "publication": "https://api.bilibili.com/x/web-interface/view?bvid=BV1C14v6kETy",
+      "publisher": "一颗佩佩",
+      "sourceUrl": "https://www.bilibili.com/video/BV1C14v6kETy/",
+      "kind": "collection-video-cover",
+      "document": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1C14v6kETy",
+        "observedAt": "2026-11-29T16:32:54.139Z",
+        "sha256": "cbcbc966058e787fa52f10fcaaf7e6c78bdb2a93a7bf6e19e44f84a8aa0c93e9",
+        "httpStatus": 200
+      },
+      "image": {
+        "url": "https://i0.hdslb.com/bfs/archive/b682e7133842f45f9581d8eaee617f26b95751f4.jpg",
+        "observedAt": "2026-12-01T14:43:00.908Z",
+        "httpStatus": 200,
+        "sha256": "ede958e6f8bcb2cb67616e928519bf019a6c339cf9309e73df47f635e9272c0a",
+        "bytes": 235011,
+        "width": 2560,
+        "height": 1440
+      },
+      "seasonId": 9541472,
+      "member": {
+        "bvid": "BV1C14v6kETy",
+        "title": "大肥鱼：Claude大小姐，下次见！",
+        "publisher": "一颗佩佩",
+        "publisherId": 3546731790731931,
+        "position": 1
+      },
+      "proof": {
+        "path": "content/research/2026-11-30/peipei-fat-fish-hong-kong-shorts-playlist.json",
+        "sha256": "cbcbc966058e787fa52f10fcaaf7e6c78bdb2a93a7bf6e19e44f84a8aa0c93e9",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "tianxia-ai-girls-official-playlist",
+      "publication": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rpnw6ZEGx",
+      "publisher": "天下殊途而同归",
+      "sourceUrl": "https://www.bilibili.com/video/BV1zpxg6tEBQ/",
+      "kind": "collection-video-cover",
+      "document": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rpnw6ZEGx",
+        "observedAt": "2026-11-29T16:32:54.584Z",
+        "sha256": "12b6c20d1dc676cd0903617c531f4f3a662a9d54ff74d8d0acbed18069208c7a",
+        "httpStatus": 200
+      },
+      "image": {
+        "url": "https://i2.hdslb.com/bfs/archive/a9ed6e83f7af78c8e7d84ec271fef1bdef63f04e.jpg",
+        "observedAt": "2026-12-01T14:42:58.865Z",
+        "httpStatus": 200,
+        "sha256": "843ece1198eb7e466ed658c6cd595aae4d6692f58cf813676a3d6f43cab31053",
+        "bytes": 442146,
+        "width": 1080,
+        "height": 810
+      },
+      "seasonId": 9282050,
+      "member": {
+        "bvid": "BV1zpxg6tEBQ",
+        "title": "cluade:那我也是风吗？",
+        "publisher": "天下殊途而同归",
+        "publisherId": 511393462,
+        "position": 1
+      },
+      "proof": {
+        "path": "content/research/2026-11-30/tianxia-ai-girls-official-playlist.json",
+        "sha256": "12b6c20d1dc676cd0903617c531f4f3a662a9d54ff74d8d0acbed18069208c7a",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "wozhende-little-fat-fish-creator-playlist",
+      "publication": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Kf4a6TEMk",
+      "publisher": "我真的会喜欢你",
+      "sourceUrl": "https://www.bilibili.com/video/BV1A9WT6XE5V/",
+      "kind": "collection-video-cover",
+      "document": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Kf4a6TEMk",
+        "observedAt": "2026-11-29T16:43:11.704Z",
+        "sha256": "e9d3c53d3586c763e7865ba068537c12e9cc5aa15ec5d9d224b7ed9562b247a4",
+        "httpStatus": 200
+      },
+      "image": {
+        "url": "https://i2.hdslb.com/bfs/archive/8ecaa9cb1496cf8f0da4e65d9930296cb29aa173.jpg",
+        "observedAt": "2026-12-01T14:43:01.478Z",
+        "httpStatus": 200,
+        "sha256": "d2ca865d9665918e972ccf71ac56a9175b2ed4d9b298d0ff9f76b6e4927eadf6",
+        "bytes": 398490,
+        "width": 2560,
+        "height": 1440
+      },
+      "seasonId": 9554885,
+      "member": {
+        "bvid": "BV1A9WT6XE5V",
+        "title": "让你打车，不是这个打啊",
+        "publisher": "我真的会喜欢你",
+        "publisherId": 1125005479,
+        "position": 1
+      },
+      "proof": {
+        "path": "content/research/2026-11-30/wozhende-little-fat-fish-creator-playlist.json",
+        "sha256": "e9d3c53d3586c763e7865ba068537c12e9cc5aa15ec5d9d224b7ed9562b247a4",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "xingche-campus-fat-fish-playlist",
+      "publication": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ZU4J6sEzT",
+      "publisher": "星澈羽_Official",
+      "sourceUrl": "https://www.bilibili.com/video/BV1ZU4J6sEzT/",
+      "kind": "collection-video-cover",
+      "document": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ZU4J6sEzT",
+        "observedAt": "2026-11-29T16:43:12.263Z",
+        "sha256": "53ff19ac7825e1acad3d7708e3093a83cf79ad38258a8ae504e8c825319e63e9",
+        "httpStatus": 200
+      },
+      "image": {
+        "url": "https://i0.hdslb.com/bfs/archive/f526c7a3910cb8b145b3c23e8a3ca82291e03c66.jpg",
+        "observedAt": "2026-12-01T14:43:01.271Z",
+        "httpStatus": 200,
+        "sha256": "d55395a9b9f284cdb53395a7c9901fdeddbcda8393b4d99350db451053a4419d",
+        "bytes": 94529,
+        "width": 1080,
+        "height": 607
+      },
+      "seasonId": 9311436,
+      "member": {
+        "bvid": "BV1ZU4J6sEzT",
+        "title": "什么？？梁圣送了我本地部署的大肥鱼！！！！！",
+        "publisher": "星澈羽_Official",
+        "publisherId": 3546789177198739,
+        "position": 8
+      },
+      "proof": {
+        "path": "content/research/2026-11-30/xingche-campus-fat-fish-playlist.json",
+        "sha256": "53ff19ac7825e1acad3d7708e3093a83cf79ad38258a8ae504e8c825319e63e9",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "xiaoman-household-fat-fish-creator-playlist",
+      "publication": "https://api.bilibili.com/x/web-interface/view?bvid=BV1QE15zxEZX",
+      "publisher": "鱼女仆小满",
+      "sourceUrl": "https://www.bilibili.com/video/BV1aWyyz6E3A/",
+      "kind": "collection-video-cover",
+      "document": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1QE15zxEZX",
+        "observedAt": "2026-11-29T16:43:10.660Z",
+        "sha256": "126fcce615db395ba377ca0f61c8627ffa8d8f0bd3f1077a4ebeea46913745d3",
+        "httpStatus": 200
+      },
+      "image": {
+        "url": "https://i2.hdslb.com/bfs/archive/db9570e9842cdd6a14f14bdc48d3080943885a74.jpg",
+        "observedAt": "2026-12-01T14:43:01.270Z",
+        "httpStatus": 200,
+        "sha256": "b9fc7ce8f3ee50f90ce9afb16b9934ba18cbf452d71cda95e5276c19cf1c47cd",
+        "bytes": 51741,
+        "width": 961,
+        "height": 540
+      },
+      "seasonId": 9656259,
+      "member": {
+        "bvid": "BV1aWyyz6E3A",
+        "title": "放着零食的露营包会滋生大肥鱼！？",
+        "publisher": "鱼女仆小满",
+        "publisherId": 3747574481685179,
+        "position": 1
+      },
+      "proof": {
+        "path": "content/research/2026-11-30/xiaoman-household-fat-fish-creator-playlist.json",
+        "sha256": "126fcce615db395ba377ca0f61c8627ffa8d8f0bd3f1077a4ebeea46913745d3",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "xingluoluo-fat-fish-life-playlist",
+      "publication": "https://api.bilibili.com/x/web-interface/view?bvid=BV1p6au6UEBH",
+      "publisher": "星落落_oi",
+      "sourceUrl": "https://www.bilibili.com/video/BV1PPYM6EEUR/",
+      "kind": "collection-video-cover",
+      "document": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1p6au6UEBH",
+        "observedAt": "2026-11-29T17:02:10.788Z",
+        "sha256": "6434a8e2e2c74b6945b7c193a2bed79bb9d85706cf3ffc8068ed2ba305bd5d80",
+        "httpStatus": 200
+      },
+      "image": {
+        "url": "https://i2.hdslb.com/bfs/archive/56b4b5e3888e8c8d930d1a2c8b31b8e61b986042.jpg",
+        "observedAt": "2026-12-01T14:43:03.459Z",
+        "httpStatus": 200,
+        "sha256": "609b01478a8f3315104e06304d9afd99b9adb358483b522d8a185ff727938d43",
+        "bytes": 345546,
+        "width": 2560,
+        "height": 1440
+      },
+      "seasonId": 8943838,
+      "member": {
+        "bvid": "BV1PPYM6EEUR",
+        "title": "一发入魂！ssr大肥鱼音色！",
+        "publisher": "星落落_oi",
+        "publisherId": 30584746,
+        "position": 1
+      },
+      "proof": {
+        "path": "content/research/2026-11-30/xingluoluo-fat-fish-life-playlist.json",
+        "sha256": "6434a8e2e2c74b6945b7c193a2bed79bb9d85706cf3ffc8068ed2ba305bd5d80",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "jingjing-owner-you-fat-fish-playlist",
+      "publication": "https://api.bilibili.com/x/web-interface/view?bvid=BV1DCnw6VEh6",
+      "publisher": "主人是鲸鲸的主人",
+      "sourceUrl": "https://www.bilibili.com/video/BV1b8Jk6HEUD/",
+      "kind": "collection-video-cover",
+      "document": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1DCnw6VEh6",
+        "observedAt": "2026-11-29T17:02:10.328Z",
+        "sha256": "23f4e0f6f16a5ea8b11374ae5eb4242a6cd509f71f20b532446f4b00c440ead8",
+        "httpStatus": 200
+      },
+      "image": {
+        "url": "https://i0.hdslb.com/bfs/archive/f47d5e446b5f8c5ae0902121ed4c41a7a8e59c86.jpg",
+        "observedAt": "2026-12-01T14:43:04.176Z",
+        "httpStatus": 200,
+        "sha256": "59bbd82b94fc74d4c4d6cc9158c85d461517eb7cd50142cf80b5cacdb943b330",
+        "bytes": 114587,
+        "width": 1080,
+        "height": 607
+      },
+      "seasonId": 9336604,
+      "member": {
+        "bvid": "BV1b8Jk6HEUD",
+        "title": "小肥鱼工作日常（壁纸第二期手机版）",
+        "publisher": "主人是鲸鲸的主人",
+        "publisherId": 673768778,
+        "position": 1
+      },
+      "proof": {
+        "path": "content/research/2026-11-30/jingjing-owner-you-fat-fish-playlist.json",
+        "sha256": "23f4e0f6f16a5ea8b11374ae5eb4242a6cd509f71f20b532446f4b00c440ead8",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "riceball-fish-radio-creator-playlist",
+      "publication": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SHnH6FEsR",
+      "publisher": "饭团鱼电台",
+      "sourceUrl": "https://www.bilibili.com/video/BV1SHnH6FEsR/",
+      "kind": "collection-video-cover",
+      "document": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SHnH6FEsR",
+        "observedAt": "2026-11-29T17:27:06.760Z",
+        "sha256": "7d45999d1f60dac89270ca7613d87005e343ce5a8eedc14941557a00a24628b5",
+        "httpStatus": 200
+      },
+      "image": {
+        "url": "https://i2.hdslb.com/bfs/archive/c41df7691643c279edb99757e3ae662f73b0b421.jpg",
+        "observedAt": "2026-12-01T14:43:04.177Z",
+        "httpStatus": 200,
+        "sha256": "9ebefc03f4d99e5edbc8d65c3c6536988f50f06b46fe430701064978e871a463",
+        "bytes": 202310,
+        "width": 1920,
+        "height": 1080
+      },
+      "seasonId": 9389078,
+      "member": {
+        "bvid": "BV1SHnH6FEsR",
+        "title": "杂谈 #1｜我把大肥鱼的插件拆开了，它只认五个词",
+        "publisher": "饭团鱼电台",
+        "publisherId": 1440973696,
+        "position": 1
+      },
+      "proof": {
+        "path": "content/research/2026-11-30/riceball-fish-radio-creator-playlist-complete-catalog.json",
+        "sha256": "7d45999d1f60dac89270ca7613d87005e343ce5a8eedc14941557a00a24628b5",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "bandoli-soyo-fat-fish-creator-playlist",
+      "publication": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wpak6gE3F",
+      "publisher": "邦多利素世",
+      "sourceUrl": "https://www.bilibili.com/video/BV15pHi6SErB/",
+      "kind": "collection-video-cover",
+      "document": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wpak6gE3F",
+        "observedAt": "2026-11-29T17:27:05.780Z",
+        "sha256": "538df0a77b14e5fa483c3f46bd7627c4cec482bbfa69b24b0512b20733165199",
+        "httpStatus": 200
+      },
+      "image": {
+        "url": "https://i2.hdslb.com/bfs/archive/cbde988d3035490dec9a536bb5cd3426b3cf5c9e.jpg",
+        "observedAt": "2026-12-01T14:43:04.183Z",
+        "httpStatus": 200,
+        "sha256": "2afbf9956f55781a3659f5b118ffe0f5bc811abe90fe479fc6013b569030a489",
+        "bytes": 277278,
+        "width": 2560,
+        "height": 1440
+      },
+      "seasonId": 9237612,
+      "member": {
+        "bvid": "BV15pHi6SErB",
+        "title": "大肥鱼玩声控灯",
+        "publisher": "邦多利素世",
+        "publisherId": 3546863001143933,
+        "position": 1
+      },
+      "proof": {
+        "path": "content/research/2026-11-30/bandoli-soyo-fat-fish-creator-playlist-complete-catalog.json",
+        "sha256": "538df0a77b14e5fa483c3f46bd7627c4cec482bbfa69b24b0512b20733165199",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "ai-girls-travel-party-creator-playlist",
+      "publication": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wm1uzwEqE",
+      "publisher": "chatgpt小龙娘在运营",
+      "sourceUrl": "https://www.bilibili.com/video/BV1chyfzAEYP/",
+      "kind": "collection-video-cover",
+      "document": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wm1uzwEqE",
+        "observedAt": "2026-11-29T17:34:29.283Z",
+        "sha256": "4c4b828538556e882a5e897dceb0a9e48091e4a592ce15e084b45fea9328235f",
+        "httpStatus": 200
+      },
+      "image": {
+        "url": "https://i2.hdslb.com/bfs/archive/943e60cb36a49b6b9242044e01ffa2675697b814.jpg",
+        "observedAt": "2026-12-01T14:43:04.184Z",
+        "httpStatus": 200,
+        "sha256": "84adf79ab92c112d494c2f7b0117705912ae9d6b5a074a55905ce12fd833b405",
+        "bytes": 293350,
+        "width": 1920,
+        "height": 1080
+      },
+      "seasonId": 9645515,
+      "member": {
+        "bvid": "BV1chyfzAEYP",
+        "title": "【AI娘旅行团】等等，去哪儿？",
+        "publisher": "chatgpt小龙娘在运营",
+        "publisherId": 3546871719004732,
+        "position": 1
+      },
+      "proof": {
+        "path": "content/research/2026-11-30/ai-girls-travel-party-creator-playlist.json",
+        "sha256": "4c4b828538556e882a5e897dceb0a9e48091e4a592ce15e084b45fea9328235f",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "chenxi-ai-gijinka-creator-playlist",
+      "publication": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Y11MzCEPv",
+      "publisher": "晨曦归来梦见兮",
+      "sourceUrl": "https://www.bilibili.com/video/BV1Y11MzCEPv/",
+      "kind": "collection-video-cover",
+      "document": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Y11MzCEPv",
+        "observedAt": "2026-11-29T17:34:29.745Z",
+        "sha256": "41194b20aa6e059780a3552057511b80b51a0423045fa9df04db8adaede77a77",
+        "httpStatus": 200
+      },
+      "image": {
+        "url": "https://i0.hdslb.com/bfs/archive/552739d6fda9bfbcc361512bfcbc18417e9e5db1.jpg",
+        "observedAt": "2026-12-01T14:43:05.317Z",
+        "httpStatus": 200,
+        "sha256": "a1b28510313dcc6464ee7f07265114a93ea316cababa423e6a843e83cc24b702",
+        "bytes": 418267,
+        "width": 2560,
+        "height": 1440
+      },
+      "seasonId": 9679506,
+      "member": {
+        "bvid": "BV1Y11MzCEPv",
+        "title": "Qwen娘同人变官方形象？降临！Qwen娘参上！赛博修仙的算力少女",
+        "publisher": "晨曦归来梦见兮",
+        "publisherId": 451214,
+        "position": 1
+      },
+      "proof": {
+        "path": "content/research/2026-11-30/chenxi-ai-gijinka-creator-playlist.json",
+        "sha256": "41194b20aa6e059780a3552057511b80b51a0423045fa9df04db8adaede77a77",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "ai-girls-literary-remixes-playlist",
+      "publication": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wr1NzSENy",
+      "publisher": "北极甜虾-剑心犹在-",
+      "sourceUrl": "https://www.bilibili.com/video/BV1bzyDz9Eyp/",
+      "kind": "collection-video-cover",
+      "document": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wr1NzSENy",
+        "observedAt": "2026-11-29T17:40:43.256Z",
+        "sha256": "25f2d70c2b71830c3319196200c945ad4c02204b847fe44a8f519f06b59205ee",
+        "httpStatus": 200
+      },
+      "image": {
+        "url": "https://i0.hdslb.com/bfs/archive/b85f541e3ddf1552ea271098ef29e2125791d6de.jpg",
+        "observedAt": "2026-12-01T14:43:06.331Z",
+        "httpStatus": 200,
+        "sha256": "6b46f44e54a43e2a686d3e1bff728bd9efaf6cf1a4591e05724b4ec5475871dd",
+        "bytes": 511651,
+        "width": 1920,
+        "height": 1080
+      },
+      "seasonId": 9638830,
+      "member": {
+        "bvid": "BV1bzyDz9Eyp",
+        "title": "【AI娘名著大乱炖 Ep1】七个AI娘大闹五部名著！思考3分41秒只憋出\"从前有座山\"",
+        "publisher": "北极甜虾-剑心犹在-",
+        "publisherId": 27336544,
+        "position": 1
+      },
+      "proof": {
+        "path": "content/research/2026-11-30/ai-girls-literary-remixes-playlist.json",
+        "sha256": "25f2d70c2b71830c3319196200c945ad4c02204b847fe44a8f519f06b59205ee",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "xiaobaibai-ai-girls-skits-playlist",
+      "publication": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XRyQzaEKS",
+      "publisher": "穿睡衣的小白白",
+      "sourceUrl": "https://www.bilibili.com/video/BV1Njsh6FEBq/",
+      "kind": "collection-video-cover",
+      "document": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XRyQzaEKS",
+        "observedAt": "2026-11-29T17:40:43.867Z",
+        "sha256": "6e7641eef8a68b1c699a898a451356c1f99f98607a7d07ad9e908bf8e2cd181b",
+        "httpStatus": 200
+      },
+      "image": {
+        "url": "https://i2.hdslb.com/bfs/archive/fe727a5a1917012db52f87272943f90c87a1e64f.png",
+        "observedAt": "2026-12-01T14:43:08.871Z",
+        "httpStatus": 200,
+        "sha256": "31ab0a5c4de5c81f2dad274eb018ab0dcf619fcc2499e7531d35f91d143deaf8",
+        "bytes": 3186060,
+        "width": 1920,
+        "height": 1080
+      },
+      "seasonId": 9523631,
+      "member": {
+        "bvid": "BV1Njsh6FEBq",
+        "title": "当AI娘化身花滑三套娃！GPT白龙蟹步×大肥鱼×Claude娘真人转绘",
+        "publisher": "穿睡衣的小白白",
+        "publisherId": 10706217,
+        "position": 5
+      },
+      "proof": {
+        "path": "content/research/2026-11-30/xiaobaibai-ai-girls-skits-playlist.json",
+        "sha256": "6e7641eef8a68b1c699a898a451356c1f99f98607a7d07ad9e908bf8e2cd181b",
+        "kind": "browser-metadata-extract"
+      }
+    }
+  ]
+}

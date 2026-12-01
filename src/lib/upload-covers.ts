@@ -17,6 +17,7 @@ export const projectCoverSources = new Map<string, string>([
 const projectPreviewLabels = {
   'publisher-article-image': 'articleImage',
   'creator-video-cover': 'creatorVideoCover',
+  'collection-video-cover': 'collectionVideoCover',
   'bilibili-demo': 'demoCover',
   'official-website': 'projectPreview',
   'itch-page': 'projectCover',
