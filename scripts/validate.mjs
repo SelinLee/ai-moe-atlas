@@ -190,6 +190,25 @@ for (const cover of uploadCovers.appleMusicCovers) {
   }
   coverPublications.add(cover.publication);
 }
+for (const cover of uploadCovers.niconicoCovers) {
+  const publication=cover.publication.match(/^https:\/\/www\.nicovideo\.jp\/watch\/(sm(\d+))$/);
+  const image=cover.imageUrl.match(/^https:\/\/nicovideo\.cdn\.nimg\.jp\/thumbnails\/(\d+)\/(\d+)(?:\.\d+)?(\.[LM])?$/);
+  const size=image?.[3]==='.L' ? 'large' : image?.[3]==='.M' ? 'middle' : 'normal';
+  const publisherId=cover.publisherType==='user' ? /^[1-9]\d*$/.test(cover.publisherId) :
+    cover.publisherType==='channel' && /^ch[1-9]\d*$/.test(cover.publisherId);
+  if (!publication || cover.videoId!==publication[1] || !songPublications.has(cover.publication) ||
+      coverPublications.has(cover.publication) || cover.canonical!==cover.publication || cover.shareUrl!==cover.publication ||
+      !cover.title?.trim() || cover.sourceTitle!==cover.title || !publisherId || !cover.publisher?.trim() ||
+      cover.publisherUrl!==`https://www.nicovideo.jp/${cover.publisherType}/${cover.publisherId}` ||
+      image?.[1]!==publication[2] || image?.[2]!==publication[2] || cover.selectedSize!==size ||
+      cover.declared?.[size]!==cover.imageUrl || cover.httpStatus!==200 || cover.imageHttpStatus!==200 ||
+      !digestPattern.test(cover.htmlSha256) || !digestPattern.test(cover.sha256) ||
+      ![cover.width,cover.height,cover.bytes].every(value=>Number.isSafeInteger(value)&&value>0) ||
+      !(Date.parse(cover.imageObservedAt)>=Date.parse(cover.observedAt) && Date.parse(cover.observedAt)>=Date.parse(cover.publishedAt))) {
+    throw new Error('Invalid Niconico upload cover evidence: '+cover.publication);
+  }
+  coverPublications.add(cover.publication);
+}
 console.log(`Validated ${coverPublications.size} external links to upload and release covers.`);
 
 const categoryArtworkLicenses=new Set([

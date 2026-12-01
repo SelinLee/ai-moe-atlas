@@ -169,6 +169,8 @@ Compare how different authors write a character’s voice and reactions. Both ZC
 
 ### 🎵 Songs
 
+Open the original Niconico upload cover from these song entries. [phony](https://selinlee.github.io/ai-moe-atlas/en/songs/#phony) · [Happy Halloween](https://selinlee.github.io/ai-moe-atlas/en/songs/#happy-halloween) · [Unknown Mother-Goose](https://selinlee.github.io/ai-moe-atlas/en/songs/#unknown-mother-goose)
+
 Song entries sourced from Apple Music link to the cover of the associated single or album. [Big Fish](https://selinlee.github.io/ai-moe-atlas/en/songs/#big-fish) · [crossing field](https://selinlee.github.io/ai-moe-atlas/en/songs/#crossing-field) · [APT.](https://selinlee.github.io/ai-moe-atlas/en/songs/#apt-rose)
 
 These song entries link to the covers of their original YouTube uploads. [world.execute(me);](https://selinlee.github.io/ai-moe-atlas/en/songs/#world-execute-me) · [Rainie Love](https://selinlee.github.io/ai-moe-atlas/en/songs/#rainie-love) · [Racing into the Night](https://selinlee.github.io/ai-moe-atlas/en/songs/#racing-into-the-night)
