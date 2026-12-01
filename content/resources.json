@@ -33246,9 +33246,9 @@
         "ja": "白璃 · Codex 起動アニメとデスクトップペット"
       },
       "summary": {
-        "zh": "项目包含白璃的二维合成启动动画和 Q 版桌宠。素材声明列出白璃参考、音乐片段和第三方组件。",
-        "en": "The project includes a composited 2D startup animation and chibi desktop pet. Its asset notice lists the Baili reference, music excerpt and third-party components.",
-        "ja": "白璃の2D合成による起動アニメとちびキャラのペットを収録。素材文書にキャラクター参考、楽曲の抜粋、第三者コンポーネントを記載。"
+        "zh": "项目包含白璃的二维合成启动动画和 Q 版桌宠。预览链接指向发布者用参考形象生成的启动动画制作样张，素材声明另列白璃参考和音乐片段的使用范围。",
+        "en": "A composited 2D startup animation and chibi Baili desktop pet. The preview links to a production image generated from the character reference and listed in the runtime notes. A separate notice covers the Baili reference and music excerpt.",
+        "ja": "白璃の2D合成の起動アニメとちびキャラのペット。プレビューはキャラクターの参考画像から生成した制作用見本で、白璃の参考素材と楽曲抜粋の条件は別の文書に記載。"
       },
       "rights": {
         "zh": "MIT 用于原始代码和文档。随包音乐片段和白璃素材的分发范围依发布者的独立声明。",
@@ -41529,9 +41529,9 @@
         "ja": "白竜娘 · macOS ネイティブ移植"
       },
       "summary": {
-        "zh": "Joseph Blue 使用 Swift 和 AppKit 重写 Windows 白龙娘桌宠。架构文档把行为参考固定到原版 v0.5.1。",
-        "en": "Joseph Blue rewrites the Windows White Dragon Girl pet in Swift and AppKit. The architecture notes pin the behavior reference to upstream v0.5.1.",
-        "ja": "Joseph Blue が Windows 用の白竜娘ペットを Swift と AppKit で書き直した版。挙動の参照元を v0.5.1 に固定。"
+        "zh": "Joseph Blue 使用 Swift 和 AppKit 重写 Windows 白龙娘桌宠。项目预览展示白龙娘和任务气泡，架构文档把行为参考固定到原版 v0.5.1。",
+        "en": "Joseph Blue’s Swift and AppKit port of the Windows pet. Its project preview shows White Dragon Girl with a task bubble. The architecture notes pin upstream v0.5.1.",
+        "ja": "Joseph Blue による Windows 向けペットの Swift／AppKit 移植版。公開プレビューには白竜娘とタスク吹き出しがあり、挙動の参照元は v0.5.1。"
       },
       "rights": {
         "zh": "移植者声明原作者同意素材修复与反哺。上游角色动画的其他商用或再分发授权待核，第三方图标许可单列。",
@@ -100909,9 +100909,9 @@
       },
       "url": "https://github.com/Teambotics-OSS/deskbuddy/blob/a1fff1137ded1ed503403f4880fe3fddd78a5dd3/README.md",
       "summary": {
-        "zh": "从 Clawd on Desk 分出的像素桌宠，随编程助手状态变化。云宝说明记录了多种动作状态。",
-        "en": "A Clawd on Desk fork with animated coding-agent states. The Cloudling notes document the motion states.",
-        "ja": "Clawd on Desk から派生したドット絵ペット。コーディング支援の状態に応じて動き、Cloudling の資料に各アニメを記載。"
+        "zh": "Clawd on Desk 的分支，桌宠随编程助手状态变化。预览是鹿鹿创作的云宝待机动画，原项目文档也展示三花猫的动作。",
+        "en": "A Clawd on Desk fork with animated coding-agent states. The preview shows Cloudling’s idle animation by 鹿鹿. The project also documents Calico’s animations.",
+        "ja": "Clawd on Desk から派生したペットで、コーディング支援の状態に応じて動く。プレビューは鹿鹿が制作した Cloudling の待機アニメで、プロジェクトには三毛猫の動作も掲載されている。"
       },
       "rights": {
         "zh": "代码是 AGPL-3.0。云宝、三花猫和同捆图件按各自说明，云宝与三花猫署名鹿鹿，保留权利。",

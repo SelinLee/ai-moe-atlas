@@ -1,0 +1,40 @@
+{
+  "id": "baili-codex-companion",
+  "publication": "https://github.com/chenyi380/baili-codex/blob/6231dc24e686f06f0f9ca69cf8246e3fd5930f33/README.md",
+  "publisher": "chenyi380",
+  "commit": "6231dc24e686f06f0f9ca69cf8246e3fd5930f33",
+  "observedAt": "2026-12-01T13:52:52.412Z",
+  "document": {
+    "path": "skills/codex-white-dragon-animation/assets/runtime/README.md",
+    "url": "https://github.com/chenyi380/baili-codex/blob/6231dc24e686f06f0f9ca69cf8246e3fd5930f33/skills/codex-white-dragon-animation/assets/runtime/README.md",
+    "rawUrl": "https://raw.githubusercontent.com/chenyi380/baili-codex/6231dc24e686f06f0f9ca69cf8246e3fd5930f33/skills/codex-white-dragon-animation/assets/runtime/README.md",
+    "gitBlob": "28e4631ac5ec029422b35d3fc81d8f2f8d018e4a",
+    "sha256": "b7c72c152b173c495fed1c3eab6c698600a1df71fd04ffe8f200f71f04623877",
+    "bytes": 5579
+  },
+  "declaration": {
+    "line": 16,
+    "text": "显现素材是 `assets/style-contours.png` 和 `assets/style-material.png`，对应已确认样张；公开包不包含私人制作记录或原参考文件。标题文字由代码单独合成，不依赖生成图中文字。"
+  },
+  "image": {
+    "path": "skills/codex-white-dragon-animation/assets/runtime/assets/style-material.png",
+    "url": "https://raw.githubusercontent.com/chenyi380/baili-codex/6231dc24e686f06f0f9ca69cf8246e3fd5930f33/skills/codex-white-dragon-animation/assets/runtime/assets/style-material.png",
+    "bytes": 2386702,
+    "sha256": "860bb4b0e4d37c5164bfa1c9074692ac97965620804fdfcb163237ff0a65a30b",
+    "gitBlob": "e3f0c78d4342e2dbaa991e5a542666a9fc60b570",
+    "observedAt": "2026-12-01T13:52:52.412Z",
+    "width": 1672,
+    "height": 941,
+    "httpStatus": 200
+  },
+  "artworkTerms": {
+    "role": "artwork-and-music-notice",
+    "title": "ASSET-NOTICE.md",
+    "url": "https://github.com/chenyi380/baili-codex/blob/6231dc24e686f06f0f9ca69cf8246e3fd5930f33/ASSET-NOTICE.md",
+    "rawUrl": "https://raw.githubusercontent.com/chenyi380/baili-codex/6231dc24e686f06f0f9ca69cf8246e3fd5930f33/ASSET-NOTICE.md",
+    "gitBlob": "94b6f448116de281d4d345a3f8cf790d2b7d2fa8",
+    "bytes": 2421,
+    "sha256": "94a21d33cbeca79e668f5b9fdedfd8e6ff10d4e02f233af67bdf08389c2739fa"
+  },
+  "scope": "The maintainer’s pinned runtime README names this published file as one of the confirmed reference samples used in the 2D startup animation. The publication describes it as a generated production sample. The atlas links to the file at source."
+}
