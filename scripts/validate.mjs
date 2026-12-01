@@ -368,6 +368,29 @@ async function matchesProjectPublication(cover, record) {
       source.kind!==cover.sourceKind || source.document.sha256!==cover.sourceSha256 ||
       source.image.url!==cover.imageUrl || source.image.sha256!==cover.sha256 || source.image.bytes!==cover.bytes) return false;
 
+  if (cover.sourceKind==='archive-publication-image') {
+    const archive='https://xn--pssy23gqgbz2d718b.com';
+    const images='https://img.xn--pssy23gqgbz2d718b.com';
+    const asset=`${cover.sha256.slice(0,2)}/${cover.sha256}`;
+    const {document,declaration,image}=source;
+    if (cover.sourceRole!=='source-publication' || cover.sourceUrl!==record.url ||
+        !/^https:\/\/xn--pssy23gqgbz2d718b\.com\/works\/[a-z]+\d+\.html$/.test(record.url) ||
+        !['.jpg','.png'].some(ext=>cover.imageUrl===images+'/originals/'+asset+ext) ||
+        cover.publisher!==record.publisher || source.id!==record.id ||
+        source.earlierEvidence?.path!==record.evidence.path || source.earlierEvidence.sha256!==record.evidence.sha256 ||
+        document.url!==record.url || document.httpStatus!==cover.httpStatus || document.observedAt!==cover.observedAt ||
+        !document.facts?.author?.texts?.length || !document.facts?.credit?.texts?.length ||
+        !document.facts?.license?.url?.startsWith(archive+'/about#') ||
+        declaration?.kind!=='archive-original-link' || declaration.url!==cover.imageUrl ||
+        declaration.bodyPreview!==images+'/display/'+asset+'.webp' || !declaration.alt?.trim() ||
+        !['og:image','twitter:image'].every(name=>declaration.metadata?.includes(name)) ||
+        image.finalUrl!==cover.imageUrl || image.httpStatus!==cover.imageHttpStatus ||
+        image.observedAt!==cover.imageObservedAt || image.width!==cover.width || image.height!==cover.height) return false;
+    const previous=await readEvidence(record.evidence,resourceRoot);
+    const retainedImage=previous.file??previous.original??previous.standingPortrait;
+    return !retainedImage || retainedImage.sourceSha256===cover.sha256;
+  }
+
   if (cover.sourceKind==='publisher-article-image') {
     const page=URL.parse(record.url);
     const allowed=publisherArticleImageOrigins.get(page?.origin);
@@ -500,7 +523,7 @@ for (const cover of uploadCovers.projectExternalPreviews) {
   const record=recordsByUrl.get(cover.publication);
   const distributionDemo=cover.sourceKind==='bilibili-demo' && cover.sourceRole==='distribution-video' &&
     record?.category==='sources' && resourceCollections.rigs.some(rig=>rig.id===record.id);
-  const sourceArtwork=['publisher-article-image','creator-video-cover','collection-video-cover'].includes(cover.sourceKind);
+  const sourceArtwork=['publisher-article-image','creator-video-cover','collection-video-cover','archive-publication-image'].includes(cover.sourceKind);
   const matchingCategory=sourceArtwork ? record?.category==='sources' && record.usage==='source-only' :
     record?.category==='interactive' || distributionDemo;
   const directPublication=['source-publication','project-publication'].includes(cover.sourceRole) && cover.sourceUrl===record?.url;
@@ -541,7 +564,7 @@ for (const cover of uploadCovers.projectExternalPreviews) {
         throw new Error('Model cover differs from the retained creator distribution video: '+cover.publication);
       }
     }
-  } else if (['publisher-article-image','creator-video-cover','collection-video-cover','itch-page','github-readme-image','github-release-image','creator-published-demo',
+  } else if (['publisher-article-image','creator-video-cover','collection-video-cover','archive-publication-image','itch-page','github-readme-image','github-release-image','creator-published-demo',
       'creator-published-opening-artwork','host-published-idle-animation','github-linked-theme-preview'].includes(cover.sourceKind)) {
     if (!await matchesProjectPublication(cover,record)) {
       throw new Error('Project preview differs from its retained publication: '+cover.publication);

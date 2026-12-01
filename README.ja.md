@@ -618,6 +618,8 @@ Bilibili の既存合集23件に作品カバーを追加し、各作品の投稿
 
 甶丶による Codex、Muse、Nemotron、MAI、MiniMax、WorkBuddy、混元、Ant Ling、Unisound の設定に、作者公開の三面図へのリンクを追加しました。各リンクは作者のリポジトリの特定のコミットに固定しています。 [三面図と利用条件の確認記録](content/research/2026-12-01/fuh-pinned-character-setting-sheets.json)
 
+藍色大肥魚のアーカイブから、MiMo のデザイン2件、ちびクジラ娘、Perplexity 娘、Claude の橙白ドレスに原寸画像へのリンクを追加しました。前回501〜600位のうち99件のいいね数を更新し、1件は前回の確認値を保持しています。再確認した候補17件は引き続き件数を確認できていません。 [画像とクレジット](content/research/2026-12-01/blue-fat-fish-archive-artwork-links.json) · [いいねの観測記録](content/research/2026-12-01/bilibili-cumulative-likes-ranks-501-600.json)
+
 LingChat など3件を追加。棉花糖の項目を独自描画ステージの v1.0.0 へ更新。 [LingChat](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#lingchat-interactive-story-companion) · [棉花糖 v1.0.0](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#dsh-desktop-petbox)
 
 デスクトップマスコットとホストを8件追加し、上位15件を再確認。すみっこマスコット、chibi-mcp、初音ミクの画像条件を案内。 [すみっこ · 同梱キャラクター](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#sumikko-mascot-character-parts) · [chibi-mcp · 画像利用条件](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#chibi-mcp-local-machine-mood)

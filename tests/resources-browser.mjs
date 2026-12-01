@@ -268,14 +268,18 @@ try{
   const directory = await (await page.request.get(`${origin}/${lang}/collection/index.json`)).json();
   const detailCoverLinks=await page.locator('.resource-list .upload-cover-link').evaluateAll(links=>links.map(a=>[a.closest('article').id,a.href]).sort());
   assert.deepEqual(detailCoverLinks,[...registry.records,...remainingLeads].filter(r=>uploadCoverTargets.has(r.url)).map(r=>[r.id,uploadCoverTargets.get(r.url)]).sort());
-  const articleImageLabel={zh:'发布配图',en:'Publication image',ja:'公開記事の画像'}[lang];
-  for (const cover of uploadEvidence.projectExternalPreviews.filter(entry=>entry.sourceKind==='publisher-article-image')) {
+  const publicationImageLabels={
+    'publisher-article-image':{zh:'发布配图',en:'Publication image',ja:'公開記事の画像'},
+    'archive-publication-image':{zh:'档案配图',en:'Archive image',ja:'アーカイブ画像'},
+  };
+  for (const cover of uploadEvidence.projectExternalPreviews.filter(entry=>Object.hasOwn(publicationImageLabels,entry.sourceKind))) {
+    const label=publicationImageLabels[cover.sourceKind][lang];
     const resource=registry.records.find(record=>record.url===cover.publication);
     const card=page.locator('#'+resource.id);
-    assert.equal(await card.locator('.upload-cover-link').textContent(),articleImageLabel+' ↗');
+    assert.equal(await card.locator('.upload-cover-link').textContent(),label+' ↗');
     assert.equal(await card.locator('.cover-source-link').count(),0);
     const row=directory.find(entry=>entry.sourceHref===cover.publication);
-    assert.equal(row.uploadCoverLabel,articleImageLabel);
+    assert.equal(row.uploadCoverLabel,label);
     assert.equal(row.uploadCoverSource,undefined);
   }
   const characterSheetLabel={zh:'原作设定图',en:'Original character sheet',ja:'作者公開の設定画'}[lang];
