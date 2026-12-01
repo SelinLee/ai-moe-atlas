@@ -183,10 +183,11 @@ function isGithubImagePath(assetPath, preview) {
 
 for (const cover of uploadCovers.githubIssueImages) {
   const record=recordsByUrl.get(cover.publication);
-  const issue=cover.publication.match(/^https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/issues\/([1-9]\d*)$/);
-  if (record?.category!=='sources' || !issue || cover.number!==Number(issue[1]) ||
+  const issue=cover.publication.match(/^https:\/\/github\.com\/([\w.-]+\/[\w.-]+)\/issues\/([1-9]\d*)$/);
+  const attachmentUrl=cover.attachmentUrl??cover.imageUrl;
+  if (record?.category!=='sources' || !issue || cover.number!==Number(issue[2]) ||
       coverPublications.has(cover.publication) || cover.imageHttpStatus!==200 ||
-      !/^https:\/\/github\.com\/user-attachments\/assets\/[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/i.test(cover.imageUrl) ||
+      !/^https:\/\/github\.com\/user-attachments\/assets\/[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/i.test(attachmentUrl) ||
       !/^[a-z0-9-]+$/i.test(cover.account) || !digestPattern.test(cover.sha256) ||
       ![cover.width,cover.height,cover.bytes].every(value=>Number.isSafeInteger(value)&&value>0) ||
       !Number.isFinite(Date.parse(cover.observedAt))) {
@@ -202,18 +203,32 @@ for (const cover of uploadCovers.githubIssueImages) {
   const legacy=renderedIssue ? original.submissions?.find(row=>row.url===record.url &&
     row.id===cover.number && row.creator===record.publisher) : undefined;
   const recordedAuthor=author?.toLowerCase()===cover.account.toLowerCase() || (!author && Boolean(legacy));
-  const pinnedIssueImage=renderedIssue && original.issue?.attachmentUrl===cover.imageUrl &&
+  const pinnedIssueImage=renderedIssue && original.issue?.attachmentUrl===attachmentUrl &&
     original.issue.attachmentSha256===original.pinned?.sourceSha256 ? original.pinned : undefined;
   const retained=[original.rawAttachment,...(original.files??[]),...(original.attachments??[])]
-    .find(image=>image?.url===cover.imageUrl || (renderedIssue && image?.originalUrl===cover.imageUrl)) ??
+    .find(image=>image?.url===attachmentUrl || (renderedIssue && image?.originalUrl===attachmentUrl)) ??
     pinnedIssueImage ?? legacy?.assets?.find(image=>image.sourceSha256===cover.sha256);
   if (original.url!==cover.publication || !recordedAuthor ||
       (retained?.sourceSha256??retained?.sha256)!==cover.sha256 || retained.bytes!==cover.bytes ||
       retained.width!==cover.width || retained.height!==cover.height ||
       submission?.account!==cover.account || submission.number!==cover.number || submission.observedAt!==cover.observedAt ||
       submission.priorEvidence?.sha256!==record.evidence.sha256 || !digestPattern.test(submission.bodySha256) ||
-      submission.image?.url!==cover.imageUrl || submission.image.sha256!==cover.sha256) {
+      submission.image?.url!==attachmentUrl || submission.image.sha256!==cover.sha256) {
     throw new Error('GitHub attachment differs from the retained submission: '+cover.publication);
+  }
+  if (cover.attachmentUrl!==undefined) {
+    const pinned=pinnedIssueImage;
+    const display=submission.pinnedDelivery;
+    const assetPath=pinned?.path?.split('/').map(encodeURIComponent).join('/');
+    if (!pinned || pinned.repo!==issue[1] || !/^[a-f0-9]{40}$/.test(pinned.commit) ||
+        !/^[a-f0-9]{40}$/.test(pinned.gitBlobSha) || !isGithubImagePath(assetPath,false) ||
+        cover.imageUrl!==`https://raw.githubusercontent.com/${pinned.repo}/${pinned.commit}/${assetPath}` ||
+        pinned.rawUrl!==cover.imageUrl || pinned.sourceSha256!==cover.sha256 ||
+        display?.url!==cover.imageUrl || display.commit!==pinned.commit || display.path!==pinned.path ||
+        display.sha256!==cover.sha256 || display.gitBlobSha!==pinned.gitBlobSha ||
+        display.bytes!==cover.bytes || display.httpStatus!==200 || !Number.isFinite(Date.parse(display.observedAt))) {
+      throw new Error('Pinned GitHub attachment differs from the source image: '+cover.publication);
+    }
   }
   coverPublications.add(cover.publication);
 }
