@@ -305,6 +305,9 @@ const publisherArticleImageOrigins = new Map([
   ['https://news.microsoft.com', ['https://news.microsoft.com', 'https://sourceemea.thesourcemediaassets.com']],
   ['https://www.minimax.io', ['https://file.cdn.minimax.io']],
   ['https://www.krea.ai', ['https://s.krea.ai']],
+  ['https://www.gcores.com', ['https://image.gcores.com']],
+  ['https://bookwalker.jp', ['https://c.bookwalker.jp']],
+  ['https://zenn.dev', ['https://static.zenn.studio']],
 ]);
 
 function matchesRegisteredVideoCover(cover) {
@@ -327,9 +330,17 @@ async function matchesProjectPublication(cover, record) {
     const declared=URL.parse(cover.imageUrl);
     const final=URL.parse(source.image.finalUrl);
     const declaration=source.declaration;
+    const documentImage=URL.parse(declaration?.url);
     const mediaAllowed=image=>allowed?.includes(image?.origin) && !image.username && !image.password && !image.hash &&
       /\.(jpe?g|png|webp)$/i.test(image.pathname) &&
-      (!image.search || (image.origin==='https://file.cdn.minimax.io' && image.search==='?x-oss-process=image/format,webp'));
+      (!image.search || (image.origin==='https://file.cdn.minimax.io' && image.search==='?x-oss-process=image/format,webp') ||
+        (image.origin==='https://static.zenn.studio' && /^\?sha=[a-f0-9]{40}$/.test(image.search)));
+    const originalGcoresImage=declared?.origin==='https://image.gcores.com' && !declared.search &&
+      documentImage?.origin===declared.origin && documentImage.pathname===declared.pathname &&
+      documentImage.search==='?x-oss-process=image/resize,limit_1,m_fill,w_200,h_200/quality,q_90/format,webp' &&
+      !documentImage.username && !documentImage.password && !documentImage.hash;
+    const bookJacket=page?.origin==='https://bookwalker.jp' && declared?.origin==='https://c.bookwalker.jp' &&
+      /^\/\d+\/t_\d+x\d+\.jpg$/.test(declared.pathname);
     return cover.sourceRole==='source-publication' && cover.sourceUrl===record.url &&
       mediaAllowed(declared) && mediaAllowed(final) &&
       cover.publisher===record.publisher && source.earlierEvidence?.path===record.evidence.path &&
@@ -337,9 +348,9 @@ async function matchesProjectPublication(cover, record) {
       source.document.url===record.url && source.document.httpStatus===cover.httpStatus &&
       source.document.observedAt===cover.observedAt && source.image.httpStatus===cover.imageHttpStatus &&
       source.image.observedAt===cover.imageObservedAt && source.image.width===cover.width && source.image.height===cover.height &&
-      declaration?.url===cover.imageUrl && (declaration.kind==='body-image' ||
+      (declaration?.url===cover.imageUrl || originalGcoresImage) && (declaration.kind==='body-image' ||
         (declaration.kind==='social-image' && Array.isArray(declaration.metadata) &&
-          declaration.metadata.includes('og:image') && declaration.metadata.includes('twitter:image')));
+          declaration.metadata.includes('og:image') && (declaration.metadata.includes('twitter:image') || bookJacket)));
   }
 
   if (cover.sourceKind==='creator-video-cover') {

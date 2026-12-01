@@ -614,6 +614,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 
 为 23 个已有 B 站合集补上合集内作品封面，封面出处直接打开对应投稿。复查原榜第 331–420 名，88 条更新累计点赞，2 条保留上次有效值。 [司凤校园](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#sifeng-campus-official-playlist) · [肥鱼 TV](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fat-fish-tv-official-playlist) · [你这大肥鱼](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#jingjing-owner-you-fat-fish-playlist) · [图件核对](content/research/2026-12-01/bilibili-collection-member-cover-review.json) · [点赞快照](content/research/2026-12-01/bilibili-cumulative-likes-ranks-331-420.json)
 
+补齐机核生日 MV、《回忆爱玛侬》漫画版和 yamamemo 的 Copilot 飞行员设定三项已有出处的配图。原榜第 421–500 名的 80 条累计点赞均已更新。 [图件核对](content/research/2026-12-01/publisher-artwork-gcores-emanon-yamamemo.json) · [点赞快照](content/research/2026-12-01/bilibili-cumulative-likes-ranks-421-500.json)
+
 新增 LingChat 等 3 个项目，并将棉花糖词条更新到 v1.0.0 的独立渲染舞台。 [LingChat](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#lingchat-interactive-story-companion) · [棉花糖 v1.0.0](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#dsh-desktop-petbox)
 
 新增 8 个桌宠及宿主，复核排名靠前的 15 个项目。Sumikko Mascot、chibi-mcp 和初音未来桌宠均附图件条件。 [Sumikko · 同捆角色条款](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#sumikko-mascot-character-parts) · [chibi-mcp · 角色图条款](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#chibi-mcp-local-machine-mood)

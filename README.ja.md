@@ -614,6 +614,8 @@ Mico、Space Bunny、No Ordinary Love の既存出典に公開記事の画像を
 
 Bilibili の既存合集23件に作品カバーを追加し、各作品の投稿先を案内します。前回331〜420位を再確認し、88件の累計いいね数を更新。2件には前回の確認値を掲載しています。 [司鳳学園](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#sifeng-campus-official-playlist) · [肥魚 TV](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fat-fish-tv-official-playlist) · [この大きな魚](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#jingjing-owner-you-fat-fish-playlist) · [画像の確認記録](content/research/2026-12-01/bilibili-collection-member-cover-review.json) · [いいねの観測記録](content/research/2026-12-01/bilibili-cumulative-likes-ranks-331-420.json)
 
+機核の誕生日 MV、漫画版「おもいでエマノン」、yamamemo の Copilot パイロット設定の出典に画像を追加。前回421〜500位の80件すべてで累計いいね数を更新しました。 [画像の確認記録](content/research/2026-12-01/publisher-artwork-gcores-emanon-yamamemo.json) · [いいねの観測記録](content/research/2026-12-01/bilibili-cumulative-likes-ranks-421-500.json)
+
 LingChat など3件を追加。棉花糖の項目を独自描画ステージの v1.0.0 へ更新。 [LingChat](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#lingchat-interactive-story-companion) · [棉花糖 v1.0.0](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#dsh-desktop-petbox)
 
 デスクトップマスコットとホストを8件追加し、上位15件を再確認。すみっこマスコット、chibi-mcp、初音ミクの画像条件を案内。 [すみっこ · 同梱キャラクター](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#sumikko-mascot-character-parts) · [chibi-mcp · 画像利用条件](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#chibi-mcp-local-machine-mood)
