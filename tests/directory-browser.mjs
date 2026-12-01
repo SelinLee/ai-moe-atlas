@@ -54,6 +54,8 @@ try {
     assert.equal(await page.locator('#identities .cover-resource').count(), 6);
     assert.equal(await page.locator('#chibi .cover-resource').count(), 7);
     await page.locator('#featured .directory-action').first().click();
+    await page.waitForLoadState('domcontentloaded');
+    await page.waitForFunction(() => document.querySelector('#theme-preference')?.value === 'dark');
     assert.equal(await theme.inputValue(), 'dark');
     assert.equal(await page.locator('html').evaluate(el => getComputedStyle(el).colorScheme), 'dark');
     await page.goBack();
@@ -202,7 +204,7 @@ try {
     await page.goBack();
     await results.locator('a[href$="#persona-glm-zcode"]').waitFor();
     assert.equal(await tab('personas').getAttribute('aria-current'),'true');
-    await page.reload();
+    await page.reload({waitUntil:'domcontentloaded'});
     await results.locator('a[href$="#persona-glm-zcode"]').waitFor();
     await page.locator('#directory-clear').click();
     assert.equal(new URL(page.url()).searchParams.get('category'),'personas');

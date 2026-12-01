@@ -1,0 +1,108 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "scope": "Bilibili season metadata identifies each playlist, owner, ordered members, and cover URL. The image bytes were retained and visually checked. Neither image was transformed. The saved source entries carry the existing artwork terms.",
+  "sources": [
+    {
+      "id": "claude-bedtime-tales-playlist",
+      "publication": "https://space.bilibili.com/3747572619414174/lists/9395058?type=season",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-01/claude-bedtime-tales-playlist.json",
+        "sha256": "34ce7318833626aceb8cdb1ee286adad37ea6b5cbb7762b8b876800e0eaaf826"
+      },
+      "document": {
+        "url": "https://api.bilibili.com/x/polymer/web-space/seasons_archives_list?mid=3747572619414174&season_id=9395058&page_num=1&page_size=30",
+        "httpStatus": 200,
+        "sha256": "c63c6d73f3040346d0897cb32f97c5b61fe9571ca22cce54dfd843f408075f85",
+        "observedAt": "2026-12-01T15:22:34.793Z",
+        "members": [
+          "BV1Dnnc6gE19",
+          "BV1Uant62ERe",
+          "BV1ZKnd6MENi",
+          "BV1wfsf6NEsa",
+          "BV1UY4g6yEcy",
+          "BV1M34n66EYZ",
+          "BV1t9W16TE7p",
+          "BV1LUsA6eE83",
+          "BV1a8yxz9Eet",
+          "BV1RAyfznEX9",
+          "BV1B51XzkEVV"
+        ],
+        "meta": {
+          "category": 0,
+          "cover": "https://archive.biliimg.com/bfs/archive/552b054abf516a158198c15a8a49c08f3336adf0.jpg",
+          "description": "",
+          "mid": 3747572619414174,
+          "name": "合集·【睡前童话】",
+          "ptime": 1796045973,
+          "season_id": 9395058,
+          "total": 11,
+          "title": "【睡前童话】"
+        },
+        "code": 0
+      },
+      "image": {
+        "url": "https://archive.biliimg.com/bfs/archive/552b054abf516a158198c15a8a49c08f3336adf0.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T15:23:07.124Z",
+        "sha256": "24653255e6ae2b52e2ccb3ada858247bbf492ae0fe89251b4266019f8bb8d2ef",
+        "bytes": 453718,
+        "width": 1920,
+        "height": 1440,
+        "sha1": "552b054abf516a158198c15a8a49c08f3336adf0"
+      },
+      "sourceUrl": "https://space.bilibili.com/3747572619414174/lists/9395058?type=season",
+      "kind": "bilibili-season-cover",
+      "publisher": "Claude大小姐在运营"
+    },
+    {
+      "id": "deep-character-remixes-playlist",
+      "publication": "https://space.bilibili.com/500998488/lists/9316068?type=season",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-01/deep-character-remixes-playlist.json",
+        "sha256": "8e8fdc09e61a9a7910e094ac7ab21be019914013f71cea075eeb51ef665f5a41"
+      },
+      "document": {
+        "url": "https://api.bilibili.com/x/polymer/web-space/seasons_archives_list?mid=500998488&season_id=9316068&page_num=1&page_size=30",
+        "httpStatus": 200,
+        "sha256": "de9637c93064c7737a2094de17059bcd7e5eb37ea4e5a5c890fa850b054b6583",
+        "observedAt": "2026-12-01T15:22:35.241Z",
+        "members": [
+          "BV1WAWA63EHb",
+          "BV1brpd6wEhg",
+          "BV1f5pM65EnE",
+          "BV1PCJy6nEm3",
+          "BV1s2Jv64EMb",
+          "BV1KRsQ69EBb",
+          "BV1j8xy6QEjG",
+          "BV1a84G6sEu6"
+        ],
+        "meta": {
+          "category": 0,
+          "cover": "https://archive.biliimg.com/bfs/archive/c5adb0d7f4872c05ee53d82e92486d210afb5733.jpg",
+          "description": "大肥鱼相关",
+          "mid": 500998488,
+          "name": "合集·！？Deep？！",
+          "ptime": 1793711448,
+          "season_id": 9316068,
+          "total": 8,
+          "title": "！？Deep？！"
+        },
+        "code": 0
+      },
+      "image": {
+        "url": "https://archive.biliimg.com/bfs/archive/c5adb0d7f4872c05ee53d82e92486d210afb5733.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T15:23:13.104Z",
+        "sha256": "f8f3a0856bcb813ba9286568c2b2a6125bb31c1d23a1b2eb2959e93d691da54d",
+        "bytes": 1209177,
+        "width": 2354,
+        "height": 1329,
+        "sha1": "c5adb0d7f4872c05ee53d82e92486d210afb5733"
+      },
+      "sourceUrl": "https://space.bilibili.com/500998488/lists/9316068?type=season",
+      "kind": "bilibili-season-cover",
+      "publisher": "海拉鲁刺客兄弟会成员"
+    }
+  ]
+}

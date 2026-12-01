@@ -435,6 +435,30 @@ async function matchesProjectPublication(cover, record) {
       matchesRegisteredVideoCover(cover);
   }
 
+  if (cover.sourceKind==='bilibili-season-cover') {
+    const match=record.url.match(/^https:\/\/space\.bilibili\.com\/([1-9]\d*)\/lists\/([1-9]\d*)\?type=season$/);
+    if (!match) return false;
+    const [,owner,season]=match;
+    const {document,image}=source;
+    const meta=document.meta;
+    const original=await readEvidence(record.evidence,resourceRoot);
+    const members=original.members?.map(member=>member.bvid);
+    const asset=cover.imageUrl.match(/^https:\/\/archive\.biliimg\.com\/bfs\/archive\/([a-f0-9]{40})\.jpg$/);
+    return cover.sourceRole==='source-publication' && cover.sourceUrl===record.url &&
+      cover.publisher===record.publisher && original.creator===record.publisher &&
+      cover.publisherId===Number(owner) && cover.seasonId===Number(season) &&
+      original.url===record.url && original.playlistId===cover.seasonId &&
+      source.earlierEvidence?.path===record.evidence.path && source.earlierEvidence.sha256===record.evidence.sha256 &&
+      document.url===`https://api.bilibili.com/x/polymer/web-space/seasons_archives_list?mid=${owner}&season_id=${season}&page_num=1&page_size=30` &&
+      document.httpStatus===cover.httpStatus && document.code===0 && document.observedAt===cover.observedAt &&
+      meta?.mid===cover.publisherId && meta?.season_id===cover.seasonId && meta?.title===cover.title &&
+      Array.isArray(document.members) && members?.length===document.members.length &&
+      members.length===meta.total && members.every((bvid,i)=>bvid===document.members[i]) &&
+      meta.cover===cover.imageUrl && Boolean(asset) && image.sha1===asset[1] &&
+      image.httpStatus===cover.imageHttpStatus && image.observedAt===cover.imageObservedAt &&
+      image.width===cover.width && image.height===cover.height;
+  }
+
   if (cover.sourceKind==='collection-video-cover') {
     const retained=await readEvidence(record.evidence,resourceRoot);
     const publisherId=retained.publisherId ?? retained.playlist?.seasonMid ?? retained.playlist?.mid;
@@ -523,7 +547,7 @@ for (const cover of uploadCovers.projectExternalPreviews) {
   const record=recordsByUrl.get(cover.publication);
   const distributionDemo=cover.sourceKind==='bilibili-demo' && cover.sourceRole==='distribution-video' &&
     record?.category==='sources' && resourceCollections.rigs.some(rig=>rig.id===record.id);
-  const sourceArtwork=['publisher-article-image','creator-video-cover','collection-video-cover','archive-publication-image'].includes(cover.sourceKind);
+  const sourceArtwork=['publisher-article-image','creator-video-cover','collection-video-cover','bilibili-season-cover','archive-publication-image'].includes(cover.sourceKind);
   const matchingCategory=sourceArtwork ? record?.category==='sources' && record.usage==='source-only' :
     record?.category==='interactive' || distributionDemo;
   const directPublication=['source-publication','project-publication'].includes(cover.sourceRole) && cover.sourceUrl===record?.url;
@@ -564,7 +588,7 @@ for (const cover of uploadCovers.projectExternalPreviews) {
         throw new Error('Model cover differs from the retained creator distribution video: '+cover.publication);
       }
     }
-  } else if (['publisher-article-image','creator-video-cover','collection-video-cover','archive-publication-image','itch-page','github-readme-image','github-release-image','creator-published-demo',
+  } else if (['publisher-article-image','creator-video-cover','collection-video-cover','bilibili-season-cover','archive-publication-image','itch-page','github-readme-image','github-release-image','creator-published-demo',
       'creator-published-opening-artwork','host-published-idle-animation','github-linked-theme-preview'].includes(cover.sourceKind)) {
     if (!await matchesProjectPublication(cover,record)) {
       throw new Error('Project preview differs from its retained publication: '+cover.publication);

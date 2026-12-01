@@ -19,6 +19,7 @@ const projectPreviewLabels = {
   'archive-publication-image': 'archiveImage',
   'creator-video-cover': 'creatorVideoCover',
   'collection-video-cover': 'collectionVideoCover',
+  'bilibili-season-cover': 'seasonCover',
   'bilibili-demo': 'demoCover',
   'official-website': 'projectPreview',
   'itch-page': 'projectCover',

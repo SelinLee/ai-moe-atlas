@@ -620,6 +620,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 
 为蓝色大肥鱼档案的两项 MiMo 设定、Q 版鲸鱼娘、Perplexity 娘与 Claude 橘白礼服补上原尺寸档案配图。原榜第 501–600 名的 99 条点赞已更新，1 条保留上次有效数值。17 个待核候选复查后仍无可核对的点赞。 [配图与署名](content/research/2026-12-01/blue-fat-fish-archive-artwork-links.json) · [点赞快照](content/research/2026-12-01/bilibili-cumulative-likes-ranks-501-600.json)
 
+《睡前童话》和《！？Deep？！》已补上 B 站合集封面。合集分别收录 11 支和 8 支作品。 [合集封面核对](content/research/2026-12-01/bilibili-two-creator-season-covers.json)
+
 新增 LingChat 等 3 个项目，并将棉花糖词条更新到 v1.0.0 的独立渲染舞台。 [LingChat](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#lingchat-interactive-story-companion) · [棉花糖 v1.0.0](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#dsh-desktop-petbox)
 
 新增 8 个桌宠及宿主，复核排名靠前的 15 个项目。Sumikko Mascot、chibi-mcp 和初音未来桌宠均附图件条件。 [Sumikko · 同捆角色条款](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#sumikko-mascot-character-parts) · [chibi-mcp · 角色图条款](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#chibi-mcp-local-machine-mood)

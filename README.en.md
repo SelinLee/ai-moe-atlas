@@ -620,6 +620,8 @@ Added original turnarounds to 甶丶’s designs for Codex, Muse, Nemotron, MAI,
 
 Added full-size Blue Fat Fish archive images for two MiMo designs, Chibi Whale Girl, Perplexity Girl, and Claude’s orange-and-white dress. Of the previous ranks 501–600, 99 have new like counts and one retains its last valid count. The recheck returned no verifiable counts for the 17 pending candidates. [Images and credits](content/research/2026-12-01/blue-fat-fish-archive-artwork-links.json) · [Like snapshot](content/research/2026-12-01/bilibili-cumulative-likes-ranks-501-600.json)
 
+Added the Bilibili covers for the Bedtime Tales and !? Deep ?! playlists, which contain 11 and 8 works respectively. [Playlist cover evidence](content/research/2026-12-01/bilibili-two-creator-season-covers.json)
+
 Added LingChat and two other projects and updated Marshmallow to the standalone stage described in v1.0.0. [LingChat](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#lingchat-interactive-story-companion) · [Marshmallow v1.0.0](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#dsh-desktop-petbox)
 
 Added eight pet projects and hosts and rechecked 15 leading repositories. Source terms cover Sumikko Mascot, chibi-mcp and the Hatsune Miku mascot. [Sumikko · bundled characters](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#sumikko-mascot-character-parts) · [chibi-mcp · character art terms](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#chibi-mcp-local-machine-mood)
