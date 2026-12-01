@@ -1,0 +1,32 @@
+{
+  "url": "https://www.bilibili.com/video/BV1d8sP6vEvQ/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1d8sP6vEvQ",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-01T12:52:48.504Z",
+  "scope": "The unchanged video identifier, publication time and uploader MID verify the current display name. Earlier descriptions and attribution are retained in the referenced capture.",
+  "metadata": {
+    "bvid": "BV1d8sP6vEvQ",
+    "title": "不久的将来你是否会抛弃你养的大肥鱼 【AI MV大赛】",
+    "owner": {
+      "name": "一依_oi",
+      "mid": 27926763
+    },
+    "pubdate": 1794818131,
+    "duration": 193
+  },
+  "descriptionSha256": "cbcdee0f48916afc7e7fe8cc943b365a04d6395e1b632a87515444c2f890cfe9",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "一依_oi",
+      "url": "https://space.bilibili.com/27926763"
+    }
+  ],
+  "previousEvidence": {
+    "path": "content/research/2026-11-28/bv1d8sp6vevq.json",
+    "sha256": "2409038f4afeac9dab4b3ce9878280896945cc01b6bfed170b25eb6c514c0354",
+    "kind": "browser-metadata-extract"
+  },
+  "previousUploaderDisplayName": "是劲劲子"
+}

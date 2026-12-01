@@ -592,6 +592,10 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 
 核实汐未央、星落落_oi 和双叶吸咖喱的 28 条二创，复核 25 条已收录作品的累计点赞。 [汐未央 · 鲸鱼娘的小本本](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1cs18znel8) · [点赞快照](content/research/2026-12-01/bilibili-cumulative-likes-creator-collections-and-rankings.json)
 
+后续两批为 10 个已收录的作者出处补上原帖配图，其中包括 せんぴび 博客中的两张设定图。 [せんぴび · ぷれきし](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#senpibi-perplexity-prekishi-original) · [GitHub 原帖核对](content/research/2026-12-01/further-creator-submission-images.json) · [GitHub 与博客原图核对](content/research/2026-12-01/github-and-hatena-original-artwork-review.json)
+
+复查 125 条已入榜作品和 17 条缺数候选。100 条作品获得新点赞，25 条沿用上次有效观测，17 条候选仍待核。按账号 ID 核实了 3 位投稿者的新显示名。 [首轮复查](content/research/2026-12-01/bilibili-cumulative-likes-older-ranked-and-pending.json) · [后续复查](content/research/2026-12-01/bilibili-cumulative-likes-older-ranked-followup.json)
+
 新增 LingChat 等 3 个项目，并将棉花糖词条更新到 v1.0.0 的独立渲染舞台。 [LingChat](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#lingchat-interactive-story-companion) · [棉花糖 v1.0.0](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#dsh-desktop-petbox)
 
 新增 8 个桌宠及宿主，复核排名靠前的 15 个项目。Sumikko Mascot、chibi-mcp 和初音未来桌宠均附图件条件。 [Sumikko · 同捆角色条款](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#sumikko-mascot-character-parts) · [chibi-mcp · 角色图条款](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#chibi-mcp-local-machine-mood)

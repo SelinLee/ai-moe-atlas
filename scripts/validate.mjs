@@ -207,6 +207,39 @@ for (const cover of uploadCovers.githubIssueImages) {
   coverPublications.add(cover.publication);
 }
 
+const hatenaArticle = /^https:\/\/([a-z0-9-]+)\.hatenablog\.com\/entry\/\d{4}\/\d{2}\/\d{2}\/\d{6}$/;
+const hatenaImage = /^https:\/\/cdn-ak\.f\.st-hatena\.com\/images\/fotolife\/([a-z0-9])\/([a-z0-9-]+)\/\d{8}\/\d{14}\.(?:png|jpe?g|webp)$/;
+for (const cover of uploadCovers.hatenaPostImages) {
+  const record = recordsByUrl.get(cover.publication);
+  const account = cover.publication.match(hatenaArticle)?.[1];
+  const image = cover.imageUrl.match(hatenaImage);
+  if (record?.category !== 'sources' || !account || image?.[2] !== account || image[1] !== account[0] ||
+      coverPublications.has(cover.publication) || cover.publisher !== record.publisher ||
+      !digestPattern.test(cover.sha256) || !Number.isFinite(Date.parse(cover.observedAt)) ||
+      ![cover.width, cover.height, cover.bytes].every(value => Number.isSafeInteger(value) && value > 0)) {
+    throw new Error('Invalid Hatena article image: ' + cover.publication);
+  }
+  const original = await readEvidence(record.evidence, resourceRoot);
+  const proof = await readEvidence(cover.attachmentEvidence, resourceRoot);
+  const article = proof.articles?.find(row => row.publication === cover.publication);
+  const retained = [original.file, ...(original.files ?? [])].find(file => file?.url === cover.imageUrl);
+  const credited = (original.attribution ?? original.credit ?? []).some(entry =>
+    entry.name === cover.publisher && entry.publication === cover.publication &&
+    entry.url === new URL('/', cover.publication).href);
+  if (original.url !== cover.publication || !credited || retained?.sourceSha256 !== cover.sha256 ||
+      retained.width !== cover.width || retained.height !== cover.height || retained.bytes !== cover.bytes ||
+      article?.publisher !== cover.publisher || article.observedAt !== cover.observedAt ||
+      article.priorEvidence?.sha256 !== record.evidence.sha256 || article.document?.url !== cover.publication ||
+      article.document.httpStatus !== 200 || !digestPattern.test(article.document.sha256) ||
+      ![article.document.declaration?.src, article.document.declaration?.source].includes(cover.imageUrl) ||
+      article.image?.url !== cover.imageUrl || article.image.httpStatus !== 200 ||
+      article.image.sha256 !== cover.sha256 || article.image.width !== cover.width ||
+      article.image.height !== cover.height || article.image.bytes !== cover.bytes) {
+    throw new Error('Hatena image differs from its retained original article: ' + cover.publication);
+  }
+  coverPublications.add(cover.publication);
+}
+
 for (const cover of uploadCovers.githubCovers) {
   const record=recordsByUrl.get(cover.publication);
   const match=cover.publication.match(/^https:\/\/github\.com\/([a-zA-Z0-9_.-]+\/[a-zA-Z0-9_.-]+)\/blob\/([0-9a-f]{40})\/((?:[a-zA-Z0-9_.-]+\/)*README(?:[._-][a-zA-Z0-9_-]+)?\.md)$/);

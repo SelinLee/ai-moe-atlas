@@ -12,7 +12,7 @@ const leads=JSON.parse(await readFile('content/leads.json','utf8'));
 const songs=JSON.parse(await readFile('content/songs.json','utf8'));
 const collections=JSON.parse(await readFile('content/resource-collections.json','utf8'));
 const uploadEvidence=JSON.parse(await readFile('content/upload-cover-links.json','utf8'));
-const uploadCoverTargets=new Map([...uploadEvidence.covers,...uploadEvidence.bilibiliPostImages, ...uploadEvidence.githubIssueImages,...uploadEvidence.noteCovers, ...uploadEvidence.githubCovers, ...uploadEvidence.projectExternalPreviews, ...uploadEvidence.steamCovers, ...uploadEvidence.youtubeCovers, ...uploadEvidence.appleMusicCovers, ...uploadEvidence.niconicoCovers, ...uploadEvidence.musicPageCovers].map(cover=>[cover.publication,cover.imageUrl]));
+const uploadCoverTargets=new Map([...uploadEvidence.covers,...uploadEvidence.bilibiliPostImages, ...uploadEvidence.githubIssueImages,...uploadEvidence.hatenaPostImages,...uploadEvidence.noteCovers, ...uploadEvidence.githubCovers, ...uploadEvidence.projectExternalPreviews, ...uploadEvidence.steamCovers, ...uploadEvidence.youtubeCovers, ...uploadEvidence.appleMusicCovers, ...uploadEvidence.niconicoCovers, ...uploadEvidence.musicPageCovers].map(cover=>[cover.publication,cover.imageUrl]));
 const songCoverSources=new Map([...uploadEvidence.musicPageCovers,...uploadEvidence.youtubeCovers]
  .filter(cover=>cover.documentUrl && cover.documentUrl!==cover.publication)
  .map(cover=>[cover.publication,cover.documentUrl]));
@@ -359,8 +359,10 @@ try{
   const archive=page.locator('#like-evidence[open]');
   await archive.waitFor({state:'visible'});
   assert.ok(await archive.locator('a[href$="/2026-11-07/bilibili-cumulative-likes.json"]').isVisible());
-  assert.ok((await archive.locator('code').first().innerText()).includes(registry.pendingAnimationEvidence.sha256));
-  if(currentSnapshot.scope)assert.ok(await archive.locator(`[data-capture-scope="${currentSnapshot.scope}"]`).first().isVisible());
+  const pendingArchiveRoute=registry.pendingAnimationEvidence.path.replace('content/research/','/evidence/likes/');
+  const pendingArchiveRow=archive.locator('li').filter({has:page.locator(`a[href$="${pendingArchiveRoute}"]`)});
+  assert.ok((await pendingArchiveRow.locator('code').innerText()).includes(registry.pendingAnimationEvidence.sha256));
+  if(currentSnapshot.scope)assert.equal(await pendingArchiveRow.getAttribute('data-capture-scope'),currentSnapshot.scope);
   for(const width of [390,768]){
    await page.setViewportSize({width,height:844});
    for(const route of ['', 'songs/', 'resources/?category=personas','resources/?category=animation&type=mv','resources/?category=interactive',...Object.keys(collections).map(category=>`resources/?category=${category}`)]){

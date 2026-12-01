@@ -3,7 +3,7 @@ import type { Locale } from './i18n';
 import { navigation } from './navigation';
 
 export const uploadCoverByPublication = new Map(
-  [...evidence.covers, ...evidence.bilibiliPostImages, ...evidence.githubIssueImages, ...evidence.noteCovers, ...evidence.githubCovers, ...evidence.projectExternalPreviews, ...evidence.steamCovers, ...evidence.youtubeCovers, ...evidence.appleMusicCovers, ...evidence.niconicoCovers, ...evidence.musicPageCovers].map(cover => [cover.publication, cover.imageUrl] as const),
+  [...evidence.covers, ...evidence.bilibiliPostImages, ...evidence.githubIssueImages, ...evidence.hatenaPostImages, ...evidence.noteCovers, ...evidence.githubCovers, ...evidence.projectExternalPreviews, ...evidence.steamCovers, ...evidence.youtubeCovers, ...evidence.appleMusicCovers, ...evidence.niconicoCovers, ...evidence.musicPageCovers].map(cover => [cover.publication, cover.imageUrl] as const),
 );
 
 export const projectCoverSources = new Map<string, string>([
@@ -29,7 +29,7 @@ const projectPreviewLabels = {
 type CoverLabel = (typeof projectPreviewLabels)[keyof typeof projectPreviewLabels] | 'postAttachment' | 'releaseCover' | 'projectIcon';
 
 const coverLabels = new Map<string, CoverLabel>([
-  ...[...evidence.bilibiliPostImages, ...evidence.githubIssueImages].map(cover => [cover.publication, 'postAttachment'] as const),
+  ...[...evidence.bilibiliPostImages, ...evidence.githubIssueImages, ...evidence.hatenaPostImages].map(cover => [cover.publication, 'postAttachment'] as const),
   ...evidence.noteCovers.filter(cover => 'kind' in cover && cover.kind === 'article-figure')
     .map(cover => [cover.publication, 'postAttachment'] as const),
   ...evidence.githubCovers.filter(cover => 'kind' in cover && cover.kind === 'project-preview')

@@ -592,6 +592,10 @@ Eight existing creator submissions now link to their original images, and four d
 
 Verified 28 uploads from official collections by Xi Weiyang, 星落落_oi and 双叶吸咖喱 and refreshed cumulative likes for 25 existing entries. [Xi Weiyang · Whale Girl’s Notebook](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1cs18znel8) · [Like snapshot](content/research/2026-12-01/bilibili-cumulative-likes-creator-collections-and-rankings.json)
 
+Two rounds added original image links to ten existing creator records, including two character designs from せんぴび’s blog. [せんぴび · Prekishi](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#senpibi-perplexity-prekishi-original) · [GitHub submission review](content/research/2026-12-01/further-creator-submission-images.json) · [GitHub and blog artwork review](content/research/2026-12-01/github-and-hatena-original-artwork-review.json)
+
+Rechecked 125 ranked videos and 17 pending candidates. Updated likes for 100 videos and kept the last verified readings for 25. The 17 candidates still await figures. Verified three updated uploader display names by account ID. [Initial recheck](content/research/2026-12-01/bilibili-cumulative-likes-older-ranked-and-pending.json) · [Follow-up recheck](content/research/2026-12-01/bilibili-cumulative-likes-older-ranked-followup.json)
+
 Added LingChat and two other projects and updated Marshmallow to the standalone stage described in v1.0.0. [LingChat](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#lingchat-interactive-story-companion) · [Marshmallow v1.0.0](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#dsh-desktop-petbox)
 
 Added eight pet projects and hosts and rechecked 15 leading repositories. Source terms cover Sumikko Mascot, chibi-mcp and the Hatsune Miku mascot. [Sumikko · bundled characters](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#sumikko-mascot-character-parts) · [chibi-mcp · character art terms](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#chibi-mcp-local-machine-mood)

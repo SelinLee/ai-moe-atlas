@@ -592,6 +592,10 @@ dsh-TUI、Table Fridge、BigFatFish など5件を追加。dsh-TUI は Star 8,353
 
 汐未央、星落落_oi、双叶吸咖喱の公式コレクションから28件を確認し、収録済み25件の累計いいね数を更新しました。 [汐未央 · クジラ娘のメモ帳](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1cs18znel8) · [いいね記録](content/research/2026-12-01/bilibili-cumulative-likes-creator-collections-and-rankings.json)
 
+2回の更新で収録済みの作者資料10件に元投稿の画像リンクを追加しました。せんぴびのブログにあるキャラクター設定画2点も含みます。 [せんぴび · ぷれきし](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#senpibi-perplexity-prekishi-original) · [GitHub 投稿確認](content/research/2026-12-01/further-creator-submission-images.json) · [GitHub とブログの画像確認](content/research/2026-12-01/github-and-hatena-original-artwork-review.json)
+
+ランキング掲載済み125件と確認待ち17件を再照会しました。100件の累計いいね数を更新し、25件は前回確認できた値を掲載しています。確認待ち17件は引き続き集計待ちです。投稿者3名の新しい表示名をアカウント ID で照合しました。 [初回の再照会](content/research/2026-12-01/bilibili-cumulative-likes-older-ranked-and-pending.json) · [追加の再照会](content/research/2026-12-01/bilibili-cumulative-likes-older-ranked-followup.json)
+
 LingChat など3件を追加。棉花糖の項目を独自描画ステージの v1.0.0 へ更新。 [LingChat](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#lingchat-interactive-story-companion) · [棉花糖 v1.0.0](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#dsh-desktop-petbox)
 
 デスクトップマスコットとホストを8件追加し、上位15件を再確認。すみっこマスコット、chibi-mcp、初音ミクの画像条件を案内。 [すみっこ · 同梱キャラクター](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#sumikko-mascot-character-parts) · [chibi-mcp · 画像利用条件](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#chibi-mcp-local-machine-mood)
