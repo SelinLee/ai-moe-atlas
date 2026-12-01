@@ -11,6 +11,27 @@ assertResourceCollections(JSON.parse(await readFile('content/resource-collection
 console.log(`Validated ${resourceCount} resource records, localized metadata, prompt permissions and retained evidence hashes.`);
 console.log(`Validated ${interactiveStars.length} ranked GitHub Star observations.`);
 
+const uploadCovers=JSON.parse(await readFile('content/upload-cover-links.json','utf8'));
+if (uploadCovers.usage !== 'external-link-only' || uploadCovers.method !== 'isolated-headless-google-chrome') {
+  throw new Error('Invalid upload cover evidence scope');
+}
+const recordsByBvid=new Map(resources.records.filter(r=>r.bvid).map(r=>[r.bvid,r]));
+const coverPublications=new Set();
+for (const cover of uploadCovers.covers) {
+  const record=recordsByBvid.get(cover.bvid);
+  if (!record || record.url!==cover.publication || coverPublications.has(record.url) ||
+      cover.snapshotUrl!=='https://api.bilibili.com/x/web-interface/view?bvid='+record.bvid ||
+      cover.httpStatus!==200 || cover.code!==0 || cover.title!==record.sourceTitle || !cover.publisher?.trim() ||
+      !Number.isSafeInteger(cover.publisherId) || cover.publisherId<=0 || Date.parse(record.publishedAt)!==cover.pubdate*1000 ||
+      !/^https:\/\/i\d+\.hdslb\.com\/bfs\/archive\/[a-f0-9]{40}\.(png|jpe?g|webp)$/.test(cover.imageUrl) ||
+      !/^[a-f0-9]{64}$/.test(cover.sha256) || ![cover.width,cover.height,cover.bytes].every(x=>Number.isSafeInteger(x)&&x>0) ||
+      !(Date.parse(cover.imageObservedAt)>=Date.parse(cover.observedAt) && Date.parse(cover.observedAt)>=cover.pubdate*1000)) {
+    throw new Error('Invalid original upload cover evidence: '+cover.bvid);
+  }
+  coverPublications.add(record.url);
+}
+console.log(`Validated ${coverPublications.size} external links to original upload covers.`);
+
 const categoryArtworkLicenses=new Set([
   'https://creativecommons.org/licenses/by-nc-sa/4.0/',
   'https://creativecommons.org/licenses/by-nc/4.0/',

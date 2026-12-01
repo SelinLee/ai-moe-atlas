@@ -28,6 +28,13 @@ export function renderCard(cardTemplate: HTMLTemplateElement, row: CardData, kin
     item.querySelector<HTMLElement>('.cover-default')!.hidden = false;
     item.querySelector<HTMLElement>('.directory-cover-credit')!.hidden = false;
   }
+  const uploadCover = item.querySelector<HTMLAnchorElement>('.upload-cover-link')!;
+  if (row.uploadCover) {
+    uploadCover.href = row.uploadCover;
+    uploadCover.hidden = false;
+  } else {
+    uploadCover.remove();
+  }
   const coverTitle = item.querySelector<HTMLElement>('.cover-title')!;
   coverTitle.hidden = !!row.image;
   coverTitle.textContent = row.title;

@@ -169,6 +169,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 
 ### 🎵 歌曲
 
+这些曲目的「原投稿封面」可直接打开 B 站原图。 [乖乖待在我身边](https://selinlee.github.io/ai-moe-atlas/zh/songs/#stay-by-my-side-whale) · [白饭与梦](https://selinlee.github.io/ai-moe-atlas/zh/songs/#rice-and-dreams)
+
 鲸鱼娘的《Token is Mine》连回真島ゆろ的原曲。Gemini 版《强风大背头》同时注明投稿者引用的 B 站转载和ゆこぴ的原版 MV。 [Time is Mine](https://selinlee.github.io/ai-moe-atlas/zh/songs/#time-is-mine) · [强风大背头](https://selinlee.github.io/ai-moe-atlas/zh/songs/#powerful-wind-slicked-back-hair)
 
 新增三首曲目，分别链接 JVC 原版 MV、ピノキオピー发行目录和《Hello, I’m Gemini》的原创 PV。 [ときどきどきどき](https://selinlee.github.io/ai-moe-atlas/zh/songs/#tokidoki-dokidoki) · [超主人公](https://selinlee.github.io/ai-moe-atlas/zh/songs/#super-superhero-pinocchiop) · [Hello, I’m Gemini](https://selinlee.github.io/ai-moe-atlas/zh/songs/#hello-im-gemini)
@@ -233,7 +235,7 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 | [One Last Kiss](https://selinlee.github.io/ai-moe-atlas/zh/songs/#one-last-kiss) | 宇多田ヒカル | 大肥鱼翻唱《One Last Kiss》 | 271,357 |
 | [雨爱](https://selinlee.github.io/ai-moe-atlas/zh/songs/#rainie-love) | 楊丞琳 · Rainie Yang | 雨爱 · 司凤版 · 大鲸鱼翻唱 | 252,163 |
 | [Trouble Maker](https://selinlee.github.io/ai-moe-atlas/zh/songs/#trouble-maker-duo) | Trouble Maker · HyunA &amp; Jang Hyun-seung | 奶龙与豆包《Trouble Maker》· Token 没啦 | 246,772 |
-| [Let Me Go · 大肥鱼摸鱼歌](https://selinlee.github.io/ai-moe-atlas/zh/songs/#let-me-go) | 星落落_oi | 大肥鱼单曲《Let Me Go》动画 PV | 134,941 |
+| [Let Me Go · 大肥鱼摸鱼歌](https://selinlee.github.io/ai-moe-atlas/zh/songs/#let-me-go) | 星落落_oi | 大肥鱼单曲《Let Me Go》动画 PV | 135,041 |
 | [说谎的马卡龙](https://selinlee.github.io/ai-moe-atlas/zh/songs/#usotsuki-macaron) | 暴飲暴食P feat. 重音テト | 大肥鱼翻唱《说谎的马卡龙》 | 119,030 |
 | [world.execute(me);](https://selinlee.github.io/ai-moe-atlas/zh/songs/#world-execute-me) | Mili | 如果聊天窗口就是她的整个世界 | 112,978 |
 | [烂奇迹](https://selinlee.github.io/ai-moe-atlas/zh/songs/#rotting-miracle) | 杨羊烊Koi | 大肥鱼翻唱《烂奇迹》 | 103,890 |

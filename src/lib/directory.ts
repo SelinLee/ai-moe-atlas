@@ -5,6 +5,7 @@ import { resources, animationRanks, stickerEntries, rigEntries, rigFormats, comi
 import { chibiCollection } from './chibi';
 import { referenceCollection } from './references';
 import doodles from '../../public/generated/rough-doodle-v1/manifest.json';
+import { uploadCoverByPublication } from './upload-covers';
 import songs from '../../content/songs.json';
 import categoryArtwork from '../../content/category-preview-artwork.json';
 import { canUse } from './usage';
@@ -20,6 +21,7 @@ export type SearchResult = {
   categories: Category[];
   href: string;
   keywords: string;
+  uploadCover?: string;
   image?: { src: string; credit: string; source: string };
   mediaLabel?: string;
   coverType?: string;
@@ -110,6 +112,7 @@ export function directoryIndex(lang: Locale) {
         source: song.image.source,
       } : undefined,
       action: {label:rs.songs.original, href:song.original.url},
+      uploadCover: uploadCoverByPublication.get(song.original.url),
       sourceHref: song.original.url,
     });
   }
@@ -201,6 +204,7 @@ export function directoryIndex(lang: Locale) {
         place: animationRanks.get(r.id)!, count: r.likes.count, observedAt: r.likes.observedAt,
       } : undefined,
       action: {label:r.category === 'personas' ? rs.persona.original : rs.visit, href:r.url},
+      uploadCover: uploadCoverByPublication.get(r.url),
       sourceHref: r.url,
     });
   }
@@ -217,4 +221,4 @@ export function directoryIndex(lang: Locale) {
   return [...highlights, ...rows.filter(row => !highlights.has(row))];
 }
 
-export const directoryIndexURL = (lang: Locale) => path(`${lang}/collection/index.json?v=5`);
+export const directoryIndexURL = (lang: Locale) => path(`${lang}/collection/index.json?v=6`);

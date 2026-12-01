@@ -6,6 +6,8 @@ const origin = process.env.ATLAS_TEST_URL ?? 'http://127.0.0.1:4322/ai-moe-atlas
 const reviews = JSON.parse(await readFile('content/reviews/artwork-uses.json', 'utf8'));
 const collections = JSON.parse(await readFile('content/resource-collections.json', 'utf8'));
 const covers = JSON.parse(await readFile('content/category-preview-artwork.json', 'utf8'));
+const uploadLinks = JSON.parse(await readFile('content/upload-cover-links.json', 'utf8')).covers;
+const coversByPublication = new Map(uploadLinks.map(c => [c.publication, c.imageUrl]));
 const browser = await chromium.launch({ channel:'chrome', headless:true });
 try {
   const page = await browser.newPage({viewport:{width:390,height:844}});
@@ -78,9 +80,14 @@ try {
     const results = page.locator('.directory-list li');
     const box = page.locator('[name="q"]');
     const index = await (await page.request.get(root + '/collection/index.json')).json();
+    for (const row of index) assert.equal(row.uploadCover, coversByPublication.get(row.sourceHref));
+    assert.ok(index.some(row=>row.categories.includes('songs') && row.uploadCover));
     assert.deepEqual(await sidebar.locator('a').evaluateAll(links => links.map(a => a.dataset.scope)), ['', ...home.map(c => c.key)]);
     assert.equal(await results.count(),30);
     async function checkPreviews(rows) {
+      const coverTargets = rows.slice(0,30).map(row=>coversByPublication.get(row.sourceHref)).filter(Boolean);
+      assert.deepEqual(await results.locator('.upload-cover-link:visible').evaluateAll(links=>links.map(a=>a.href)), coverTargets);
+      assert.equal(await results.locator('img[src*="hdslb.com"]').count(),0);
       const expected = rows.slice(0,30).filter(row=>row.image).map(row=>[row.image.src,row.image.credit,row.image.source]);
       const cards = page.locator('.directory-card[data-picture]');
       assert.deepEqual(await cards.evaluateAll(items=>items.map(item=>[

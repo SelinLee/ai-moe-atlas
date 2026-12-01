@@ -169,6 +169,8 @@ Compare how different authors write a character’s voice and reactions. Both ZC
 
 ### 🎵 Songs
 
+Open the original Bilibili cover from each song entry. [Stay by My Side](https://selinlee.github.io/ai-moe-atlas/en/songs/#stay-by-my-side-whale) · [Rice and Dreams](https://selinlee.github.io/ai-moe-atlas/en/songs/#rice-and-dreams)
+
 Whale Girl’s Token is Mine links to Yuro Mashima’s original. Gemini’s Powerful Wind links both to the cited Bilibili repost and to Yukopi’s own video. [Time is Mine](https://selinlee.github.io/ai-moe-atlas/en/songs/#time-is-mine) · [Powerful Wind](https://selinlee.github.io/ai-moe-atlas/en/songs/#powerful-wind-slicked-back-hair)
 
 Added three tracks with links to JVC’s original music video, PinocchioP’s release listing and the original Hello, I’m Gemini PV. [Tokidoki Dokidoki](https://selinlee.github.io/ai-moe-atlas/en/songs/#tokidoki-dokidoki) · [Super Superhero](https://selinlee.github.io/ai-moe-atlas/en/songs/#super-superhero-pinocchiop) · [Hello, I’m Gemini](https://selinlee.github.io/ai-moe-atlas/en/songs/#hello-im-gemini)
@@ -233,7 +235,7 @@ The top ten tracks by the highest total likes on a listed version. Observation t
 | [One Last Kiss](https://selinlee.github.io/ai-moe-atlas/en/songs/#one-last-kiss) | 宇多田ヒカル | Fat Fish Covers One Last Kiss | 271,357 |
 | [Rainie Love](https://selinlee.github.io/ai-moe-atlas/en/songs/#rainie-love) | 楊丞琳 · Rainie Yang | Rainie Love · Sifeng Version · Big Whale Cover | 252,163 |
 | [Trouble Maker](https://selinlee.github.io/ai-moe-atlas/en/songs/#trouble-maker-duo) | Trouble Maker · HyunA &amp; Jang Hyun-seung | Nailo and Doubao “Trouble Maker” · Out of Tokens | 246,772 |
-| [Let Me Go · Fat Fish’s Slacking Song](https://selinlee.github.io/ai-moe-atlas/en/songs/#let-me-go) | 星落落_oi | Fat Fish Single “Let Me Go” · Animated PV | 134,941 |
+| [Let Me Go · Fat Fish’s Slacking Song](https://selinlee.github.io/ai-moe-atlas/en/songs/#let-me-go) | 星落落_oi | Fat Fish Single “Let Me Go” · Animated PV | 135,041 |
 | [Usotsuki Macaron](https://selinlee.github.io/ai-moe-atlas/en/songs/#usotsuki-macaron) | 暴飲暴食P feat. 重音テト | Fat Fish Covers Usotsuki Macaron | 119,030 |
 | [world.execute(me);](https://selinlee.github.io/ai-moe-atlas/en/songs/#world-execute-me) | Mili | What If the Chat Window Were Her Whole World? | 112,978 |
 | [Rotten Miracle](https://selinlee.github.io/ai-moe-atlas/en/songs/#rotting-miracle) | 杨羊烊Koi | Fat Fish Covers Rotten Miracle | 103,890 |

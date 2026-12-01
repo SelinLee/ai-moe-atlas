@@ -169,6 +169,8 @@ Tokentaker キャラクター設定 · [DeepSeek](https://selinlee.github.io/ai-
 
 ### 🎵 楽曲
 
+各曲の「元の投稿のカバー画像」から、Bilibili に投稿された画像を開けます。 [そばにいて](https://selinlee.github.io/ai-moe-atlas/ja/songs/#stay-by-my-side-whale) · [白ごはんと夢](https://selinlee.github.io/ai-moe-atlas/ja/songs/#rice-and-dreams)
+
 クジラ娘の「Token is Mine」から真島ゆろの原曲へ、「強風オールバック」の Gemini 版からは引用された Bilibili 再投稿とゆこぴ自身の MV へ移れます。 [Time is Mine](https://selinlee.github.io/ai-moe-atlas/ja/songs/#time-is-mine) · [強風オールバック](https://selinlee.github.io/ai-moe-atlas/ja/songs/#powerful-wind-slicked-back-hair)
 
 3曲を追加。JVC の公式 MV、ピノキオピーの発売情報、「Hello, I’m Gemini」のオリジナル PV へ案内。 [ときどきどきどき](https://selinlee.github.io/ai-moe-atlas/ja/songs/#tokidoki-dokidoki) · [超主人公](https://selinlee.github.io/ai-moe-atlas/ja/songs/#super-superhero-pinocchiop) · [Hello, I’m Gemini](https://selinlee.github.io/ai-moe-atlas/ja/songs/#hello-im-gemini)
@@ -233,7 +235,7 @@ Kimi 娘のオリジナルロック MV を追加。「雨愛」のクジラ版�
 | [One Last Kiss](https://selinlee.github.io/ai-moe-atlas/ja/songs/#one-last-kiss) | 宇多田ヒカル | 大きな魚が「One Last Kiss」をカバー | 271,357 |
 | [雨愛](https://selinlee.github.io/ai-moe-atlas/ja/songs/#rainie-love) | 楊丞琳 · Rainie Yang | 雨愛 · 司鳳版 · 大きなクジラのカバー | 252,163 |
 | [Trouble Maker](https://selinlee.github.io/ai-moe-atlas/ja/songs/#trouble-maker-duo) | Trouble Maker · HyunA &amp; Jang Hyun-seung | ナイロンと豆包「Trouble Maker」· トークン切れ | 246,772 |
-| [Let Me Go · 大きな魚のサボり歌](https://selinlee.github.io/ai-moe-atlas/ja/songs/#let-me-go) | 星落落_oi | 大きな魚のシングル「Let Me Go」アニメ PV | 134,941 |
+| [Let Me Go · 大きな魚のサボり歌](https://selinlee.github.io/ai-moe-atlas/ja/songs/#let-me-go) | 星落落_oi | 大きな魚のシングル「Let Me Go」アニメ PV | 135,041 |
 | [うそつきマカロン](https://selinlee.github.io/ai-moe-atlas/ja/songs/#usotsuki-macaron) | 暴飲暴食P feat. 重音テト | 大きな魚が「うそつきマカロン」をカバー | 119,030 |
 | [world.execute(me);](https://selinlee.github.io/ai-moe-atlas/ja/songs/#world-execute-me) | Mili | チャット画面が彼女の世界のすべてだったら | 112,978 |
 | [烂奇迹](https://selinlee.github.io/ai-moe-atlas/ja/songs/#rotting-miracle) | 杨羊烊Koi | 大きな魚が歌う「烂奇迹」 | 103,890 |

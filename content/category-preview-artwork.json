@@ -1021,6 +1021,52 @@
         "kind": "still",
         "process": "Resize proportionally to 720 pixels wide and encode as WebP. Preserve the full composition and embedded title."
       }
+    },
+    {
+      "id": "xmemo-geometric-example",
+      "target": "xmemo-pet-pomodoro",
+      "credit": "Xmemo · Geometric Placeholder · CC0 1.0",
+      "usage": "Nine animation states of the geometric example pack distributed with the focus timer.",
+      "source": {
+        "url": "https://github.com/Xmemo/codex-pet-pomodoro/blob/4aa0ca0e1015828d713e61dc8c30ca959b700ef7/examples/example-pet/spritesheet.png",
+        "rawUrl": "https://raw.githubusercontent.com/Xmemo/codex-pet-pomodoro/4aa0ca0e1015828d713e61dc8c30ca959b700ef7/examples/example-pet/spritesheet.png",
+        "commit": "4aa0ca0e1015828d713e61dc8c30ca959b700ef7",
+        "path": "examples/example-pet/spritesheet.png",
+        "gitBlobSha1": "80446182d4f2d6e191509d1356197103b94df5ed",
+        "httpStatus": 200,
+        "accessedAt": "2026-11-29T16:18:29.857Z",
+        "sourceSha256": "6f4285f1be5788ace1c30570c346538db9beda4a8f116a8bc14f44a535c8e25b",
+        "bytes": 43925,
+        "width": 1536,
+        "height": 1872,
+        "format": "png",
+        "hasAlpha": true
+      },
+      "terms": "https://github.com/Xmemo/codex-pet-pomodoro/blob/4aa0ca0e1015828d713e61dc8c30ca959b700ef7/examples/example-pet/LICENSE",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "original": {
+        "path": "category-previews/xmemo-geometric-example/original.png",
+        "sha256": "6f4285f1be5788ace1c30570c346538db9beda4a8f116a8bc14f44a535c8e25b"
+      },
+      "notices": [
+        {
+          "path": "category-previews/xmemo-geometric-example/LICENSE",
+          "sha256": "6d96d2545b95d32b0b2afa45814c2d8496e613aeefd3445849b7386ed3b9d38c"
+        },
+        {
+          "path": "category-previews/xmemo-geometric-example/NOTICE.md",
+          "sha256": "d0ed80152fa4974a61b91a248c87ebcbc95ab7b10ecd9ccea6de25fe5996ed7a"
+        }
+      ],
+      "preview": {
+        "path": "category-previews/xmemo-geometric-example/preview.webp",
+        "sha256": "df05a03248d4624b0c4bb9401ff5f5dcc8c4f042ea9561d49cd13c9b6d5f81a0",
+        "parentSha256": "6f4285f1be5788ace1c30570c346538db9beda4a8f116a8bc14f44a535c8e25b",
+        "width": 576,
+        "height": 624,
+        "kind": "still",
+        "process": "Take the first 192 × 208 cell from each of the nine animation rows, preserving its transparent canvas. Arrange the cells in source order in a 3 × 3 grid and encode as lossless WebP."
+      }
     }
   ],
   "linkedCovers": [

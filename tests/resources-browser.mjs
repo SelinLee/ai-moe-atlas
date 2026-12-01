@@ -11,6 +11,8 @@ const registry=JSON.parse(await readFile('content/resources.json','utf8'));
 const leads=JSON.parse(await readFile('content/leads.json','utf8'));
 const songs=JSON.parse(await readFile('content/songs.json','utf8'));
 const collections=JSON.parse(await readFile('content/resource-collections.json','utf8'));
+const uploadCovers=JSON.parse(await readFile('content/upload-cover-links.json','utf8')).covers;
+const uploadCoverTargets=new Map(uploadCovers.map(cover=>[cover.publication,cover.imageUrl]));
 const rankedSongs=rankSongsByLikes(songs,new Map(registry.records.map(record=>[record.id,record])));
 const pending=await readPendingAnimationCandidates(registry,new URL('../',import.meta.url));
 const starRecords=await readInteractiveStars(registry,new URL('../',import.meta.url));
@@ -158,6 +160,8 @@ try{
   assert.ok(page.url().endsWith(`/${lang}/songs/`));
   await page.locator('[data-song]').first().waitFor({state:'attached'});
   assert.deepEqual(await page.locator('[data-song]').evaluateAll(cards=>cards.map(card=>card.id)),rankedSongs.map(({song})=>song.id));
+  const songCovers=await page.locator('[data-song] .upload-cover-link').evaluateAll(links=>links.map(a=>[a.closest('article').id,a.href]).sort());
+  assert.deepEqual(songCovers,songs.filter(song=>uploadCoverTargets.has(song.original.url)).map(song=>[song.id,uploadCoverTargets.get(song.original.url)]).sort());
   const [firstSong]=rankedSongs;
   const firstSongRanking=page.locator('#'+firstSong.song.id+' [data-song-ranking]');
   assert.equal(await firstSongRanking.locator('time').innerText(),beijingTime.format(new Date(firstSong.leading.likes.observedAt)));
@@ -243,6 +247,8 @@ try{
   assert.equal(await exactPublication.innerText(),beijingTime.format(new Date(ranked[0].publishedAt)));
   assert.equal(await page.locator('.resource-list video,.resource-list iframe').count(),0);
   const directory = await (await page.request.get(`${origin}/${lang}/collection/index.json`)).json();
+  const detailCoverLinks=await page.locator('.resource-list .upload-cover-link').evaluateAll(links=>links.map(a=>[a.closest('article').id,a.href]).sort());
+  assert.deepEqual(detailCoverLinks,[...registry.records,...remainingLeads].filter(r=>uploadCoverTargets.has(r.url)).map(r=>[r.id,uploadCoverTargets.get(r.url)]).sort());
   const approvedCovers = directory.filter(row=>row.image && row.href.includes('/resources/?category='))
     .map(row=>[row.href.split('#').pop(),row.image.src,row.image.credit,row.image.source]).sort();
   const detailCovers = await page.locator('.resource-list img').evaluateAll(images=>images.map(img=>{
