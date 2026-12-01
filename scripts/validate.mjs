@@ -27,10 +27,20 @@ const coverAssets=new Map();
 for (const asset of categoryArtwork.assets) {
   const {id,target,credit,source,terms,license,original,preview,notices=[]}=asset;
   const {commit,sourceSha256,format} = source;
+  let verifiedCreatorPost=false;
+  if (source.creatorAttachment) {
+    const record=resources.records.find(r=>r.id===target);
+    const post=JSON.parse(await readFile(record.evidence.path,'utf8'));
+    verifiedCreatorPost=record.url===terms && post.url===terms && post.authorAccount &&
+      post.termsDeclarations.includes('CC BY-NC 4.0') && license==='https://creativecommons.org/licenses/by-nc/4.0/' &&
+      post.files.some(f=>f.url===source.creatorAttachment && f.sourceSha256===sourceSha256) &&
+      notices.some(n=>n.path===`category-previews/${id}/NOTICE.md` && n.sha256===post.bodySha256);
+    if (!verifiedCreatorPost) throw new Error(`Unverified submission artwork: ${id}`);
+  }
   if (!/^[a-z0-9-]+$/.test(id) || !/^[a-f0-9]{40}$/.test(commit) ||
-      !['webp','png'].includes(format) || !source.rawUrl.endsWith(`.${format}`) ||
+      !['webp','png','jpg'].includes(format) || !source.rawUrl.endsWith(`.${format}`) ||
       !source.url.includes(`/blob/${commit}/`) || !source.rawUrl.includes(`/${commit}/`) ||
-      !terms.includes(`/blob/${commit}/`)) {
+      !(terms.includes(`/blob/${commit}/`) || verifiedCreatorPost)) {
     throw new Error(`Category artwork must retain pinned sources: ${id}`);
   }
   if (coverAssets.has(id) || coverTargets.has(target) || !credit?.trim() || !resources.records.some(record => record.id === target) ||

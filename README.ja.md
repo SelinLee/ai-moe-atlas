@@ -270,6 +270,8 @@ Kimi 娘のオリジナルロック MV を追加。「雨愛」のクジラ版�
 
 ### 🗨️ スタンプとリアクション画像
 
+フードに隠れたり、ハサミを振って挨拶したりする小克（Coco）。Ninon は8種類の表情と、端末から飛び出す立ち絵をそれぞれ CC BY-NC 4.0 で公開しています。[表情集の原投稿](https://github.com/lmy414/ai-girl-stickers/issues/120) · [立ち絵の原投稿](https://github.com/lmy414/ai-girl-stickers/issues/130)
+
 同じ投稿者によるクジラのスタンプ2組を追加。 [スタンプ一覧](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers) · [クジラちゃんのスタンプ · 第2弾](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#bv1v9pi6he83)
 
 ステッカー索引を2件追加しました。手を振る元画像と固定版のハッシュ、および Blue Fish Archive の原画像1点を照合しました。 [動く・静止ステッカー索引](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#wedfkewn-blue-fat-fish-sticker-pack) · [出典とハッシュ付きのステッカー検索](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#qw-dafeiyu-sticker-search)

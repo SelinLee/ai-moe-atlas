@@ -13048,9 +13048,9 @@
       "usage": "source-only",
       "downloadable": false,
       "rights": {
-        "zh": "11 段鲸鱼娘动画按 CC BY-NC-SA 4.0 发布。角色原案、女仆版与设定图的署名见素材专用声明。",
-        "en": "The eleven whale girl animations use CC BY-NC-SA 4.0. The artwork notice credits the original design, the maid redesign and the reference sheets.",
-        "ja": "クジラ娘のアニメーション11点は CC BY-NC-SA 4.0。原案、メイド版、設定画の出典は素材専用規約に記載。"
+        "zh": "11 段鲸鱼娘动画按 CC BY-NC-SA 4.0 发布。角色原案、女仆版与设定图的署名见素材专用声明。 狼人杀封面由项目方生成，单独列为 CC BY-NC-SA 4.0。",
+        "en": "The eleven whale girl animations use CC BY-NC-SA 4.0. The artwork notice credits the original design, the maid redesign and the reference sheets. The project lists its generated Werewolf cover under CC BY-NC-SA 4.0 in the game artwork credits.",
+        "ja": "クジラ娘のアニメーション11点は CC BY-NC-SA 4.0。原案、メイド版、設定画の出典は素材専用規約に記載。 人狼ゲームの表紙はプロジェクトが生成し、ゲーム画像の説明で CC BY-NC-SA 4.0 を明記しています。"
       },
       "relations": [
         {
@@ -13067,6 +13067,11 @@
           "role": "artwork-terms",
           "title": "DSH Game · 鲸鱼娘动画许可",
           "url": "https://github.com/luckui/dsh-game/blob/a0cf8afa4bf90baf52b3067abe0530175e57f0b9/packages/dsh-game/assets/dafeiyu/LICENSE.md"
+        },
+        {
+          "role": "artwork-terms",
+          "title": "DSH Game · 狼人杀 / Werewolf",
+          "url": "https://github.com/luckui/dsh-game/blob/a0cf8afa4bf90baf52b3067abe0530175e57f0b9/packages/dsh-game/assets/werewolf/README.md"
         }
       ],
       "verification": {

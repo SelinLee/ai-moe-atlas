@@ -730,6 +730,260 @@
         "kind": "frame",
         "process": "Remove transparent margins to (2, 29, 52, 33). Enlarge 6× with nearest-neighbor sampling. Encode as lossless WebP."
       }
+    },
+    {
+      "id": "coco-expressions",
+      "target": "ninon-coco-design-submission",
+      "credit": "Ninon · Coco · CC BY-NC 4.0",
+      "usage": "Ninon’s eight-expression sheet. The creator credits GPT generation and a friend’s hairclip retouch. The cover shows the upper-left expression.",
+      "source": {
+        "url": "https://github.com/lmy414/ai-girl-stickers/blob/e4f7babbdbafdc16b3ad31f3816b174daed6adc1/dist/submissions/originals/other/9c609573d775d110.png",
+        "rawUrl": "https://raw.githubusercontent.com/lmy414/ai-girl-stickers/e4f7babbdbafdc16b3ad31f3816b174daed6adc1/dist/submissions/originals/other/9c609573d775d110.png",
+        "path": "dist/submissions/originals/other/9c609573d775d110.png",
+        "commit": "e4f7babbdbafdc16b3ad31f3816b174daed6adc1",
+        "gitBlobSha1": "309d988ff0caeb2239a3f69b81541631a0c8fc67",
+        "bytes": 2108649,
+        "sourceSha256": "9c609573d775d11072bbb9d96eda53a62867ff20ac05e22e71c108a448d90697",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-01T05:52:19.084Z",
+        "creatorAttachment": "https://github.com/user-attachments/assets/1d6f8f4c-549b-4870-ac3c-987dcc502a81",
+        "width": 1536,
+        "height": 1024,
+        "format": "png",
+        "hasAlpha": false
+      },
+      "terms": "https://github.com/lmy414/ai-girl-stickers/issues/120",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "original": {
+        "path": "category-previews/coco-expressions/original.png",
+        "sha256": "9c609573d775d11072bbb9d96eda53a62867ff20ac05e22e71c108a448d90697"
+      },
+      "preview": {
+        "path": "category-previews/coco-expressions/preview.webp",
+        "sha256": "f088a6d1c124997276d2aef24fe71c588a7b6ef77b260801abd316a5133e12b7",
+        "parentSha256": "9c609573d775d11072bbb9d96eda53a62867ff20ac05e22e71c108a448d90697",
+        "width": 384,
+        "height": 480,
+        "kind": "still",
+        "process": "Extract the upper-left expression (0, 0, 384, 480). Resize proportionally within 720 × 480 without enlargement and encode as WebP."
+      },
+      "notices": [
+        {
+          "path": "category-previews/coco-expressions/NOTICE.md",
+          "sha256": "13ce79266c66be62231aa5afe3730ae508ca99800f50a911dbe05f3beacb24e0"
+        }
+      ]
+    },
+    {
+      "id": "coco-terminal",
+      "target": "ninon-coco-terminal-portrait-source",
+      "credit": "Ninon · Coco · CC BY-NC 4.0",
+      "usage": "Ninon’s terminal portrait, posted by the creator with credit for GPT generation and a friend’s hairclip retouch.",
+      "source": {
+        "url": "https://github.com/lmy414/ai-girl-stickers/blob/e4f7babbdbafdc16b3ad31f3816b174daed6adc1/dist/submissions/originals/other/a09253e32320f9fe.png",
+        "rawUrl": "https://raw.githubusercontent.com/lmy414/ai-girl-stickers/e4f7babbdbafdc16b3ad31f3816b174daed6adc1/dist/submissions/originals/other/a09253e32320f9fe.png",
+        "path": "dist/submissions/originals/other/a09253e32320f9fe.png",
+        "commit": "e4f7babbdbafdc16b3ad31f3816b174daed6adc1",
+        "gitBlobSha1": "cb54d822fce435850ff798738edc0e37bfbc99ac",
+        "bytes": 1449515,
+        "sourceSha256": "a09253e32320f9fe12ff0c8248cbcdae40ebe20e57f798531140ba57c592b302",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-01T05:52:19.806Z",
+        "creatorAttachment": "https://github.com/user-attachments/assets/1f0306fc-f01b-443c-8914-118869f7fade",
+        "width": 1024,
+        "height": 1536,
+        "format": "png",
+        "hasAlpha": false
+      },
+      "terms": "https://github.com/lmy414/ai-girl-stickers/issues/130",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "original": {
+        "path": "category-previews/coco-terminal/original.png",
+        "sha256": "a09253e32320f9fe12ff0c8248cbcdae40ebe20e57f798531140ba57c592b302"
+      },
+      "preview": {
+        "path": "category-previews/coco-terminal/preview.webp",
+        "sha256": "5cc6915f7ab12b125ada056cf954f2d403b0354a8b7b1490faf9f84879b292ca",
+        "parentSha256": "a09253e32320f9fe12ff0c8248cbcdae40ebe20e57f798531140ba57c592b302",
+        "width": 320,
+        "height": 480,
+        "kind": "still",
+        "process": "Resize proportionally within 720 × 480 without enlargement and encode as WebP."
+      },
+      "notices": [
+        {
+          "path": "category-previews/coco-terminal/NOTICE.md",
+          "sha256": "f47d775632c8f9960da8b8b7f82a1cb72ef9878205fd213f90330ecd93fe6493"
+        }
+      ]
+    },
+    {
+      "id": "dsh-werewolf-cover",
+      "target": "dsh-game-ai-werewolf",
+      "credit": "luckui / DSH Game · CC BY-NC-SA 4.0",
+      "usage": "The published Werewolf game cover. The artwork README identifies it as a text-prompted AI-generated illustration.",
+      "source": {
+        "url": "https://github.com/luckui/dsh-game/blob/a0cf8afa4bf90baf52b3067abe0530175e57f0b9/packages/dsh-game/assets/werewolf/cover.jpg",
+        "rawUrl": "https://raw.githubusercontent.com/luckui/dsh-game/a0cf8afa4bf90baf52b3067abe0530175e57f0b9/packages/dsh-game/assets/werewolf/cover.jpg",
+        "path": "packages/dsh-game/assets/werewolf/cover.jpg",
+        "commit": "a0cf8afa4bf90baf52b3067abe0530175e57f0b9",
+        "gitBlobSha1": "7678addcf99f48bb5b38aff781a8af16dd106e97",
+        "bytes": 360659,
+        "sourceSha256": "19e4c89ab984a10ade95dfc52e040bea5b76ceec6c1cb47f16b4b2dbfbb801a6",
+        "httpStatus": 200,
+        "accessedAt": "2026-11-30T19:50:55.435Z",
+        "width": 1600,
+        "height": 533,
+        "format": "jpg",
+        "hasAlpha": false
+      },
+      "terms": "https://github.com/luckui/dsh-game/blob/a0cf8afa4bf90baf52b3067abe0530175e57f0b9/packages/dsh-game/assets/werewolf/README.md",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "original": {
+        "path": "category-previews/dsh-werewolf-cover/original.jpg",
+        "sha256": "19e4c89ab984a10ade95dfc52e040bea5b76ceec6c1cb47f16b4b2dbfbb801a6"
+      },
+      "preview": {
+        "path": "category-previews/dsh-werewolf-cover/preview.webp",
+        "sha256": "8b617f7690dce9adb0ee47749a72d76d43d8d8b2443d45a79ccd842f06ae7923",
+        "parentSha256": "19e4c89ab984a10ade95dfc52e040bea5b76ceec6c1cb47f16b4b2dbfbb801a6",
+        "width": 720,
+        "height": 240,
+        "kind": "still",
+        "process": "Resize proportionally within 720 × 480 without enlargement and encode as WebP."
+      },
+      "notices": [
+        {
+          "path": "category-previews/dsh-werewolf-cover/NOTICE.md",
+          "sha256": "c5d1688cc28f2c77d96d8a9947ce68e017fd7af3bb4e0e69a1ef92ade11592d2"
+        }
+      ]
+    },
+    {
+      "id": "air-whale-mealtime",
+      "target": "air-whale-maid-companion",
+      "credit": "上善无形 → ZipZipPipe → keleus/deepseek-pet → air / AIR-pixel · CC BY-NC-SA 4.0",
+      "usage": "Mealtime pose from the ten published desktop pet illustrations.",
+      "source": {
+        "url": "https://github.com/AIR-pixel/deepseek-whale-maid-pet/blob/e3c8f451ff38839b11eee7a435b3f36898bd5ee0/assets/pet/eat.webp",
+        "rawUrl": "https://raw.githubusercontent.com/AIR-pixel/deepseek-whale-maid-pet/e3c8f451ff38839b11eee7a435b3f36898bd5ee0/assets/pet/eat.webp",
+        "path": "assets/pet/eat.webp",
+        "commit": "e3c8f451ff38839b11eee7a435b3f36898bd5ee0",
+        "gitBlobSha1": "b43a3a42d2f3a867c6883be82d0645e5282e089a",
+        "bytes": 54414,
+        "sourceSha256": "bfedbd3d5143086460f8bfb2a2e34d8c310f7935ee5541eeeaee207fb84c5f20",
+        "httpStatus": 200,
+        "accessedAt": "2026-11-30T19:50:53.548Z",
+        "width": 403,
+        "height": 512,
+        "format": "webp",
+        "hasAlpha": true
+      },
+      "terms": "https://github.com/AIR-pixel/deepseek-whale-maid-pet/blob/e3c8f451ff38839b11eee7a435b3f36898bd5ee0/LICENSE-ASSETS",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "original": {
+        "path": "category-previews/air-whale-mealtime/original.webp",
+        "sha256": "bfedbd3d5143086460f8bfb2a2e34d8c310f7935ee5541eeeaee207fb84c5f20"
+      },
+      "preview": {
+        "path": "category-previews/air-whale-mealtime/preview.webp",
+        "sha256": "eadd4cbf029e1fe7eceeb81b063ae920e4b6ae0750717a2ff8ade30f6f6a2afc",
+        "parentSha256": "bfedbd3d5143086460f8bfb2a2e34d8c310f7935ee5541eeeaee207fb84c5f20",
+        "width": 378,
+        "height": 480,
+        "kind": "still",
+        "process": "Resize proportionally within 720 × 480 without enlargement and encode as WebP."
+      },
+      "notices": [
+        {
+          "path": "category-previews/air-whale-mealtime/NOTICE.md",
+          "sha256": "441a92092c5ce8a1c18a166b4740263c579b5261b1d784e7da7fbd0640383efa"
+        }
+      ]
+    },
+    {
+      "id": "poker-whale-daydreaming",
+      "target": "poker-whale-window-pet",
+      "credit": "上善无形 → ZipZipPipe → pokerface-1224 · CC BY-NC-SA 4.0",
+      "usage": "The Daydreaming illustration distributed with the window pet.",
+      "source": {
+        "url": "https://github.com/pokerface-1224/deepseek-whale-girl-pet/blob/c7a0a01b80c5826b1a8a7829d943db6adc7d5a4b/desktop-pet/art/daydreaming.png",
+        "rawUrl": "https://raw.githubusercontent.com/pokerface-1224/deepseek-whale-girl-pet/c7a0a01b80c5826b1a8a7829d943db6adc7d5a4b/desktop-pet/art/daydreaming.png",
+        "path": "desktop-pet/art/daydreaming.png",
+        "commit": "c7a0a01b80c5826b1a8a7829d943db6adc7d5a4b",
+        "gitBlobSha1": "bd23b2fcd7000e20949ee49c96741cb1f30905b3",
+        "bytes": 1431000,
+        "sourceSha256": "22718ba687dda76480f7620b6dff1ecf7a534de2208bf438f601cb67cf4895ca",
+        "httpStatus": 200,
+        "accessedAt": "2026-11-30T19:50:54.970Z",
+        "width": 1312,
+        "height": 1199,
+        "format": "png",
+        "hasAlpha": true
+      },
+      "terms": "https://github.com/pokerface-1224/deepseek-whale-girl-pet/blob/c7a0a01b80c5826b1a8a7829d943db6adc7d5a4b/LICENSE",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "original": {
+        "path": "category-previews/poker-whale-daydreaming/original.png",
+        "sha256": "22718ba687dda76480f7620b6dff1ecf7a534de2208bf438f601cb67cf4895ca"
+      },
+      "preview": {
+        "path": "category-previews/poker-whale-daydreaming/preview.webp",
+        "sha256": "c8ceb27533a57904c4b2758e3d68719c6bfee9b70ef54482519eb25c92bc1593",
+        "parentSha256": "22718ba687dda76480f7620b6dff1ecf7a534de2208bf438f601cb67cf4895ca",
+        "width": 525,
+        "height": 480,
+        "kind": "still",
+        "process": "Resize proportionally within 720 × 480 without enlargement and encode as WebP."
+      },
+      "notices": [
+        {
+          "path": "category-previews/poker-whale-daydreaming/NOTICE.md",
+          "sha256": "ef41c9657f31118b67ab9579dd8f50a0b3d28bb200552ef22d59b5202cda4c0f"
+        }
+      ]
+    },
+    {
+      "id": "claude-lady-greeting",
+      "target": "opscar-claude-lady-generated-art",
+      "credit": "Claude大小姐的日记本（github.com/opsCar/claude-daxiaojie-assets）· ZipZipPipe（胖次狐）· lmy414/ai-chan-sheets · CC BY-NC-SA 4.0",
+      "usage": "The AI-generated greeting portrait published by Claude大小姐的日记本. Original design by ZipZipPipe and model sheets by lmy414/ai-chan-sheets.",
+      "source": {
+        "url": "https://github.com/opsCar/claude-daxiaojie-assets/blob/a7e01f61af5e7963c1616cca8bd4101ec5d959d1/full-body/pose_1_greet.png",
+        "rawUrl": "https://raw.githubusercontent.com/opsCar/claude-daxiaojie-assets/a7e01f61af5e7963c1616cca8bd4101ec5d959d1/full-body/pose_1_greet.png",
+        "path": "full-body/pose_1_greet.png",
+        "commit": "a7e01f61af5e7963c1616cca8bd4101ec5d959d1",
+        "gitBlobSha1": "875241732f37e9e7e54421bc8f174d40d18b9adf",
+        "bytes": 2382853,
+        "sourceSha256": "76c1e333d17f8cec29e52ac033bb74a5bdc8f0ad00fc4e23b9e6a9294861e48e",
+        "httpStatus": 200,
+        "accessedAt": "2026-11-30T19:50:57.420Z",
+        "width": 1024,
+        "height": 1536,
+        "format": "png",
+        "hasAlpha": true
+      },
+      "terms": "https://github.com/opsCar/claude-daxiaojie-assets/blob/a7e01f61af5e7963c1616cca8bd4101ec5d959d1/README.md",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "original": {
+        "path": "category-previews/claude-lady-greeting/original.png",
+        "sha256": "76c1e333d17f8cec29e52ac033bb74a5bdc8f0ad00fc4e23b9e6a9294861e48e"
+      },
+      "preview": {
+        "path": "category-previews/claude-lady-greeting/preview.webp",
+        "sha256": "15fab44e57c68e37b9b6ace655269fe05f1b5729c6470262fbaad12ddb1052e0",
+        "parentSha256": "76c1e333d17f8cec29e52ac033bb74a5bdc8f0ad00fc4e23b9e6a9294861e48e",
+        "width": 320,
+        "height": 480,
+        "kind": "still",
+        "process": "Resize proportionally within 720 × 480 without enlargement and encode as WebP."
+      },
+      "notices": [
+        {
+          "path": "category-previews/claude-lady-greeting/NOTICE.md",
+          "sha256": "66bf038b1f9dc692a998c0c61e5a81e66abbbf61fcdf0f071c11c09bc28cba21"
+        }
+      ]
     }
   ],
   "linkedCovers": [
