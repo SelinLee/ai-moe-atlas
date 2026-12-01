@@ -1,0 +1,39 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Jc1qzTE9t/",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-01T13:12:50.279Z",
+  "scope": "Bilibili view metadata verifies the video, uploader, publication time and cumulative likes. The original upload cover was checked by SHA-256.",
+  "officialVideo": {
+    "bvid": "BV1Jc1qzTE9t",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Jc1qzTE9t",
+    "observedAt": "2026-12-01T13:12:50.279Z",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "大肥鱼发现了秘密绘本，慌忙只能藏起来",
+    "publisher": "Mistral法棍猫在运营",
+    "publisherId": 9126506,
+    "pubdate": 1796129026,
+    "publicationDate": "2026-12-01",
+    "likes": 5,
+    "sourceSha256": "b04eb3388934bdeec169805583d49d26bbd93e1cdc722fb78711fcbdeccab7aa",
+    "duration": 49,
+    "coverUrl": "https://i0.hdslb.com/bfs/archive/e227da4141df78bf311438d27e1a192afda66ca0.jpg"
+  },
+  "descriptionSha256": "1abd2c3ee6d0f3ee7f53d1012f28cbf401ba8eb7f8c73e729022f0c87f21c8a0",
+  "cover": {
+    "url": "https://i0.hdslb.com/bfs/archive/e227da4141df78bf311438d27e1a192afda66ca0.jpg",
+    "sha256": "8ff262ad92f408f74cd08539f594d8ce04d360c818f9f407d7c83914b277a24c",
+    "bytes": 79761,
+    "width": 1080,
+    "height": 607,
+    "observedAt": "2026-12-01T13:13:45.867Z"
+  },
+  "discovery": [
+    {
+      "url": "https://search.bilibili.com/zh-Hans/all?keyword=DeepSeek%20Claude%20%E5%B0%8F%E5%89%A7%E5%9C%BA&order=pubdate",
+      "observedAt": "2026-12-01T13:12:18.131Z",
+      "htmlSha256": "4018bb01182d786a754314ba0ebc93313af25ea70aaee671e2e43a392cbf17ed"
+    }
+  ],
+  "credits": []
+}

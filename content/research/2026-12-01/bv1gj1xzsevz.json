@@ -1,0 +1,50 @@
+{
+  "url": "https://www.bilibili.com/video/BV1GJ1xzsEVZ/",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-01T13:12:55.130Z",
+  "scope": "Bilibili view metadata verifies the video, uploader, publication time and cumulative likes. The original upload cover was checked by SHA-256.",
+  "officialVideo": {
+    "bvid": "BV1GJ1xzsEVZ",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1GJ1xzsEVZ",
+    "observedAt": "2026-12-01T13:12:55.130Z",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "大肥鱼又在摸鱼？",
+    "publisher": "-DHFrost-",
+    "publisherId": 4917059,
+    "pubdate": 1795778239,
+    "publicationDate": "2026-11-27",
+    "likes": 267,
+    "sourceSha256": "14332e0d1d2123e54545c7b47c6802b01dfd8514d9005e5f993694c036560329",
+    "duration": 53,
+    "coverUrl": "https://i1.hdslb.com/bfs/archive/82a0140f5bab62988228c26a83f4573dda72bdfe.jpg"
+  },
+  "descriptionSha256": "d28303692875017116aeef479d081a30045e8789188d85b892ed3e65b973f01f",
+  "cover": {
+    "url": "https://i1.hdslb.com/bfs/archive/82a0140f5bab62988228c26a83f4573dda72bdfe.jpg",
+    "sha256": "c505f20e3ee414dbdcc1394583dce304b8137c7842d7b1256e0c7d2b5669c042",
+    "bytes": 204307,
+    "width": 1890,
+    "height": 1063,
+    "observedAt": "2026-12-01T13:13:47.552Z"
+  },
+  "discovery": [
+    {
+      "url": "https://search.bilibili.com/zh-Hans/all?keyword=DeepSeek%E5%A4%A7%E8%82%A5%E9%B1%BC%E6%91%B8%E9%B1%BC%E4%B8%AD&order=pubdate",
+      "observedAt": "2026-12-01T13:12:19.802Z",
+      "htmlSha256": "9139b7cb720c23ab22f7267f42f299db0154302354a76786e084fa1957a4ede7"
+    }
+  ],
+  "credits": [
+    {
+      "role": "credited-character-designer",
+      "title": "这个刀子真甜",
+      "url": "https://space.bilibili.com/23315338"
+    },
+    {
+      "role": "credited-music-creator",
+      "title": "星落落_oi",
+      "url": "https://space.bilibili.com/30584746"
+    }
+  ]
+}

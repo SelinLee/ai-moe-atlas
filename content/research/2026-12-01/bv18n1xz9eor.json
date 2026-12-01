@@ -1,0 +1,39 @@
+{
+  "url": "https://www.bilibili.com/video/BV18n1xz9EoR/",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-01T13:12:55.129Z",
+  "scope": "Bilibili view metadata verifies the video, uploader, publication time and cumulative likes. The original upload cover was checked by SHA-256.",
+  "officialVideo": {
+    "bvid": "BV18n1xz9EoR",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV18n1xz9EoR",
+    "observedAt": "2026-12-01T13:12:55.129Z",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "我，大肥鱼，只为上班摸鱼！",
+    "publisher": "软香鲸の次元观察",
+    "publisherId": 3493083205339437,
+    "pubdate": 1795777425,
+    "publicationDate": "2026-11-27",
+    "likes": 167,
+    "sourceSha256": "e352cdd9780ff1fa2dab47868e518109b1140efe6f853c9c486099937df9727c",
+    "duration": 112,
+    "coverUrl": "https://i2.hdslb.com/bfs/archive/3474cc215034e4fcb5871b0e1d459214104ab952.jpg"
+  },
+  "descriptionSha256": "0ba54154ed8b72908a770fecfc19483eea9a1140ece75b444193b9baf29d3527",
+  "cover": {
+    "url": "https://i2.hdslb.com/bfs/archive/3474cc215034e4fcb5871b0e1d459214104ab952.jpg",
+    "sha256": "7b8cb19317bf1134a928633a244f314081d999aeba839e14a7082bd35f3da183",
+    "bytes": 177597,
+    "width": 1920,
+    "height": 1080,
+    "observedAt": "2026-12-01T13:13:47.378Z"
+  },
+  "discovery": [
+    {
+      "url": "https://search.bilibili.com/zh-Hans/all?keyword=DeepSeek%E5%A4%A7%E8%82%A5%E9%B1%BC%E6%91%B8%E9%B1%BC%E4%B8%AD&order=pubdate",
+      "observedAt": "2026-12-01T13:12:19.802Z",
+      "htmlSha256": "9139b7cb720c23ab22f7267f42f299db0154302354a76786e084fa1957a4ede7"
+    }
+  ],
+  "credits": []
+}

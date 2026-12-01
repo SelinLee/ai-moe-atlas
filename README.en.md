@@ -34,7 +34,7 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [GLM the fox · ZCode](https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md) · [Claude “Xiao Ke” · deslop writing card](https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md) · [DeepSeek whale girl · QQ chat](https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md)
 
 <!-- category-picks:songs -->
-**[🎵 Songs](#songs)** · 303 tracks\
+**[🎵 Songs](#songs)** · 304 tracks\
 [Humans Are Cats · Fat Fish cover](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [My Sorrow Is Made of Water · White Dragon Girl redraw](https://www.bilibili.com/video/BV14Cnu64ErL/) · [DeepSeek and GPT · Mesmerizer](https://www.bilibili.com/video/BV1a84G6sEu6/)
 
 <!-- category-picks:stickers -->
@@ -50,7 +50,7 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [AI GIRLS · First Meeting · Original Comic](https://www.bilibili.com/video/BV15Npa6zE44/) · [Kawamura · Yoshida’s Halloween](https://note.com/chatgpt_ysd/n/n43469edeace1) · [Kawamura · Gemini’s Right to Decide](https://note.com/chatgpt_ysd/n/na1af2456310d)
 
 <!-- category-picks:animations -->
-**[🎬 Animation & fan videos](#animations)** · 2358 records\
+**[🎬 Animation & fan videos](#animations)** · 2374 records\
 [What If the Chat Window Were Her Whole World?](https://www.bilibili.com/video/BV1xCai6aE9g/) · [Fat Fish’s Shared Apartment · Season 2 compilation](https://www.bilibili.com/video/BV14F1uzPEPH/) · [Night Eleven · The Reluctant Dragon](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
@@ -58,7 +58,7 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [dsh-TUI · Deepy the Pixel Whale](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D coding companion](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Kimi Girl · Windows Task Companion](https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md)
 
 <!-- category-picks:sources -->
-**[📚 Creator works & sources](#sources)** · 366 sources\
+**[📚 Creator works & sources](#sources)** · 368 sources\
 [Shangshan · Whale Girl original](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini family illustration](https://www.bilibili.com/opus/1273349110528737288) · [Kawamura · Drawing Yoshiko](https://note.com/chatgpt_ysd/n/n8f944ccfc36e)
 
 <a id="references"></a>
@@ -595,6 +595,10 @@ Verified 28 uploads from official collections by Xi Weiyang, 星落落_oi and �
 Two rounds added original image links to ten existing creator records, including two character designs from せんぴび’s blog. [せんぴび · Prekishi](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#senpibi-perplexity-prekishi-original) · [GitHub submission review](content/research/2026-12-01/further-creator-submission-images.json) · [GitHub and blog artwork review](content/research/2026-12-01/github-and-hatena-original-artwork-review.json)
 
 Rechecked 125 ranked videos and 17 pending candidates. Updated likes for 100 videos and kept the last verified readings for 25. The 17 candidates still await figures. Verified three updated uploader display names by account ID. [Initial recheck](content/research/2026-12-01/bilibili-cumulative-likes-older-ranked-and-pending.json) · [Follow-up recheck](content/research/2026-12-01/bilibili-cumulative-likes-older-ranked-followup.json)
+
+Added 水原镜’s MMD distribution-video cover, the bundled white-and-purple dragon artwork from the macOS port, and Claudia’s project icon. Each entry links to its cover source. [水原镜 · MMD distribution video](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#mizuhara-fat-fish-mmd) · [Claudia · project icon](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#kirito-claudia-desktop-pet) · [Artwork review](content/research/2026-12-01/model-demo-and-desktop-artwork-review.json)
+
+Added 16 fan videos with cumulative likes and original covers, including the first two episodes of Survive, Blue Whale Girl! and A Whale’s Journey. Added two creator sources and linked Reina Ueda’s original recording of “Literature” through the official Lantis music video. [Survive, Blue Whale Girl! · Episode 1](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1k9yazae1h) · [Literature](https://selinlee.github.io/ai-moe-atlas/en/songs/#literature-reina-ueda) · [Like snapshot](content/research/2026-12-01/bilibili-cumulative-likes-curated-stories-and-covers.json)
 
 Added LingChat and two other projects and updated Marshmallow to the standalone stage described in v1.0.0. [LingChat](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#lingchat-interactive-story-companion) · [Marshmallow v1.0.0](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#dsh-desktop-petbox)
 

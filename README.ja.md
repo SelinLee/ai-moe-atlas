@@ -34,7 +34,7 @@
 [GLM 狐娘 · ZCode 版](https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md) · [Claude 娘「小克」· deslop 執筆カード](https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md) · [DeepSeek クジラ娘 · QQ チャット版](https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md)
 
 <!-- category-picks:songs -->
-**[🎵 楽曲](#songs)** · 303 曲\
+**[🎵 楽曲](#songs)** · 304 曲\
 [人は猫 · 大肥魚カバー](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [我的悲伤是水做的 · 白竜娘の描き直し](https://www.bilibili.com/video/BV14Cnu64ErL/) · [DeepSeek と GPT · メズマライザー](https://www.bilibili.com/video/BV1a84G6sEu6/)
 
 <!-- category-picks:stickers -->
@@ -50,7 +50,7 @@
 [AI GIRLS · 初対面 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ · 吉田のハロウィン漫画](https://note.com/chatgpt_ysd/n/n43469edeace1) · [カワムラ · Gemini の自己決定権](https://note.com/chatgpt_ysd/n/na1af2456310d)
 
 <!-- category-picks:animations -->
-**[🎬 アニメ・動画二次創作](#animations)** · 2358 件\
+**[🎬 アニメ・動画二次創作](#animations)** · 2374 件\
 [チャット画面が彼女の世界のすべてだったら](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大きな魚のシェア生活 · 第2期1〜6話まとめ](https://www.bilibili.com/video/BV14F1uzPEPH/) · [第11夜 · 嫌々ながらの竜](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
@@ -58,7 +58,7 @@
 [dsh-TUI · ピクセルクジラ Deepy](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D コーディングペット](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Kimi 娘 · Windows タスク通知ペット](https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md)
 
 <!-- category-picks:sources -->
-**[📚 作者の作品と出典](#sources)** · 366 件\
+**[📚 作者の作品と出典](#sources)** · 368 件\
 [上善无形 · クジラ娘の原作](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini ファミリー集合絵](https://www.bilibili.com/opus/1273349110528737288) · [カワムラ · ヨシコの描き比べ](https://note.com/chatgpt_ysd/n/n8f944ccfc36e)
 
 <a id="references"></a>
@@ -595,6 +595,10 @@ dsh-TUI、Table Fridge、BigFatFish など5件を追加。dsh-TUI は Star 8,353
 2回の更新で収録済みの作者資料10件に元投稿の画像リンクを追加しました。せんぴびのブログにあるキャラクター設定画2点も含みます。 [せんぴび · ぷれきし](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#senpibi-perplexity-prekishi-original) · [GitHub 投稿確認](content/research/2026-12-01/further-creator-submission-images.json) · [GitHub とブログの画像確認](content/research/2026-12-01/github-and-hatena-original-artwork-review.json)
 
 ランキング掲載済み125件と確認待ち17件を再照会しました。100件の累計いいね数を更新し、25件は前回確認できた値を掲載しています。確認待ち17件は引き続き集計待ちです。投稿者3名の新しい表示名をアカウント ID で照合しました。 [初回の再照会](content/research/2026-12-01/bilibili-cumulative-likes-older-ranked-and-pending.json) · [追加の再照会](content/research/2026-12-01/bilibili-cumulative-likes-older-ranked-followup.json)
+
+水原镜の MMD 配布デモ、macOS 移植版の白紫の龍娘、Claudia のアイコンに画像リンクを追加しました。各項目からカバー画像の出典も確認できます。 [水原镜 · MMD 配布デモ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#mizuhara-fat-fish-mmd) · [Claudia · アイコン](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#kirito-claudia-desktop-pet) · [画像の確認記録](content/research/2026-12-01/model-demo-and-desktop-artwork-review.json)
+
+「生き残れ、青いクジラ娘！」の第1話と第2話、「魔魚の旅」を含む二次創作動画16件に、累計いいね数と元投稿のカバー画像を追加しました。作者資料2件を収録し、「リテラチュア」では上田麗奈の原曲をランティス公式 MV で案内しています。 [生き残れ、青いクジラ娘！ 第1話](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1k9yazae1h) · [リテラチュア](https://selinlee.github.io/ai-moe-atlas/ja/songs/#literature-reina-ueda) · [いいねの観測記録](content/research/2026-12-01/bilibili-cumulative-likes-curated-stories-and-covers.json)
 
 LingChat など3件を追加。棉花糖の項目を独自描画ステージの v1.0.0 へ更新。 [LingChat](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#lingchat-interactive-story-companion) · [棉花糖 v1.0.0](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#dsh-desktop-petbox)
 

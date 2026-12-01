@@ -1,0 +1,42 @@
+{
+  "url": "https://www.bilibili.com/video/BV1K9yazaE1H/",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-01T13:14:15.359Z",
+  "scope": "Bilibili view metadata verifies the video, uploader, publication time and cumulative likes. The original upload cover was checked by SHA-256.",
+  "officialVideo": {
+    "bvid": "BV1K9yazaE1H",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1K9yazaE1H",
+    "observedAt": "2026-12-01T13:14:15.359Z",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "梁子，你没有心...《求生吧！蓝色大肥鱼》第一集【自制AI动画】",
+    "publisher": "忘了退货",
+    "publisherId": 3493270426486789,
+    "pubdate": 1795244756,
+    "publicationDate": "2026-11-21",
+    "likes": 20133,
+    "sourceSha256": "6ef777d0d3eb14255778ee9353503b232fed25309c352b66bb2169ca42f2ea3c",
+    "duration": 815,
+    "coverUrl": "https://i0.hdslb.com/bfs/archive/5575552f16333c32689bfc5a949c54ce39e47829.jpg"
+  },
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "cover": {
+    "url": "https://i0.hdslb.com/bfs/archive/5575552f16333c32689bfc5a949c54ce39e47829.jpg",
+    "sha256": "ba8840752bd63cc763d82475711e8515186aa131af6fe29667066954393886ae",
+    "bytes": 151855,
+    "width": 1920,
+    "height": 1080,
+    "observedAt": "2026-12-01T13:14:19.514Z"
+  },
+  "discovery": [],
+  "creatorCollection": {
+    "url": "https://space.bilibili.com/3493270426486789/lists/9630696?type=season",
+    "id": 9630696,
+    "title": "求生吧！蓝色大肥鱼",
+    "listedTitle": "梁子，你没有心...《求生吧！蓝色大肥鱼》第一集【自制AI动画】",
+    "sourceRequest": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jk1gzWEhy",
+    "observedAt": "2026-12-01T13:13:51.169Z",
+    "sourceSha256": "688dccebe5232768ea2730c2528a08f64ef91a8247265916c4e3122a16b03ed9"
+  },
+  "credits": []
+}

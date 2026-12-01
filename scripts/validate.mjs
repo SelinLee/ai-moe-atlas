@@ -8,7 +8,8 @@ import { likesObservedDate } from '../src/lib/animation-ranking.mjs';
 const resources=JSON.parse(await readFile('content/resources.json','utf8'));
 const resourceRoot=new URL('../',import.meta.url);
 const [resourceCount,interactiveStars]=await Promise.all([assertResources(resources,resourceRoot),readInteractiveStars(resources,resourceRoot)]);
-assertResourceCollections(JSON.parse(await readFile('content/resource-collections.json','utf8')),resources.records);
+const resourceCollections=JSON.parse(await readFile('content/resource-collections.json','utf8'));
+assertResourceCollections(resourceCollections,resources.records);
 console.log(`Validated ${resourceCount} resource records, localized metadata, prompt permissions and retained evidence hashes.`);
 console.log(`Validated ${interactiveStars.length} ranked GitHub Star observations.`);
 
@@ -255,7 +256,7 @@ for (const cover of uploadCovers.githubCovers) {
       coverPublications.has(cover.publication) || cover.commit!==commit ||
       cover.publisher!==record.publisher || cover.imageHttpStatus!==200 ||
       (cover.kind!==undefined && !documented) || !isGithubImagePath(cover.assetPath,documented) ||
-      (cover.sourceUrl!==undefined && !icon) ||
+      (cover.sourceUrl!==undefined && !documented) ||
       (cover.storage!==undefined && (!lfs || !preview)) || cover.imageUrl!==imageRoot+cover.assetPath ||
       !/^[0-9a-f]{40}$/.test(cover.imageGitBlob) || !digestPattern.test(cover.sha256) ||
       ![cover.width,cover.height,cover.bytes].every(value=>Number.isSafeInteger(value)&&value>0) ||
@@ -277,13 +278,13 @@ for (const cover of uploadCovers.githubCovers) {
     if (!matches) {
       throw new Error('GitHub preview differs from the retained project artwork: '+cover.publication);
     }
-    if (icon) {
+    if (icon || cover.sourceUrl!==undefined) {
       const document=source?.document;
       const blobRoot=`https://github.com/${repository}/blob/${commit}/`;
       if (!cover.previewEvidence || !document || !/^(?:[\w-]+\/)*[\w.-]+\.(md|py)$/i.test(document.path) ||
           cover.sourceUrl!==blobRoot+document.path || document.rawUrl!==rawRoot+document.path ||
           !/^[a-f0-9]{40}$/.test(document.gitBlob) || !digestPattern.test(document.sha256)) {
-        throw new Error('GitHub project icon needs a pinned source document: '+cover.publication);
+        throw new Error('GitHub project artwork needs a pinned source document: '+cover.publication);
       }
     }
   } else if (cover.previewEvidence || !githubCoverDeclarationMatches(cover,rawReadme) ||
@@ -370,7 +371,9 @@ async function matchesProjectPublication(cover, record) {
 
 for (const cover of uploadCovers.projectExternalPreviews) {
   const record=recordsByUrl.get(cover.publication);
-  if (record?.category!=='interactive' || coverPublications.has(cover.publication) ||
+  const distributionDemo=cover.sourceKind==='bilibili-demo' && cover.sourceRole==='distribution-video' &&
+    record?.category==='sources' && resourceCollections.rigs.some(rig=>rig.id===record.id);
+  if ((record?.category!=='interactive' && !distributionDemo) || coverPublications.has(cover.publication) ||
       !(cover.sourceRole==='project-publication' && cover.sourceUrl===record.url) &&
         !record.relations.some(link=>link.url===cover.sourceUrl && link.role===cover.sourceRole) ||
       cover.httpStatus!==200 || cover.imageHttpStatus!==200 || !cover.title?.trim() ||
@@ -381,13 +384,31 @@ for (const cover of uploadCovers.projectExternalPreviews) {
   }
   if (cover.sourceKind==='bilibili-demo') {
     const demoRoles=['creator-demo','uploader-demo','uploader-demonstration','project-announcement','linked-public-demo','related-video-demonstration','creator-video'];
-    if (!demoRoles.includes(cover.sourceRole) || !/^BV[0-9A-Za-z]{10}$/.test(cover.bvid) ||
+    if ((!demoRoles.includes(cover.sourceRole) && !distributionDemo) || !/^BV[0-9A-Za-z]{10}$/.test(cover.bvid) ||
         cover.sourceUrl!==`https://www.bilibili.com/video/${cover.bvid}/` ||
         cover.metadataUrl!==`https://api.bilibili.com/x/web-interface/view?bvid=${cover.bvid}` ||
         cover.code!==0 || !cover.publisher?.trim() || !Number.isSafeInteger(cover.publisherId) || cover.publisherId<=0 ||
         !/^https:\/\/i\d+\.hdslb\.com\/bfs\/archive\/[a-f0-9]{40}\.(png|jpe?g|webp)$/.test(cover.imageUrl) ||
         !(Date.parse(cover.observedAt)>=Date.parse(cover.publishedAt))) {
       throw new Error('Invalid Bilibili demonstration cover: '+cover.publication);
+    }
+    if (distributionDemo) {
+      const retained=await readEvidence(record.evidence,resourceRoot);
+      const linked=retained.linkedVideo;
+      const proof=await readEvidence(cover.previewEvidence,resourceRoot);
+      const source=proof.distributionVideo;
+      if (retained.url!==record.url || linked?.bvid!==cover.bvid || linked.publisher!==record.publisher ||
+          linked.requestUrl!==cover.metadataUrl || source?.publication!==record.url ||
+          source.publisher!==linked.publisher || source.method!=='isolated-headless-google-chrome' ||
+          source.sourceUrl!==cover.sourceUrl || source.metadataUrl!==cover.metadataUrl || source.bvid!==cover.bvid ||
+          source.publisherId!==cover.publisherId || source.publishedAt!==cover.publishedAt ||
+          source.observedAt!==cover.observedAt || source.sourceSha256!==cover.sourceSha256 ||
+          source.originalEvidence?.sha256!==record.evidence.sha256 ||
+          source.image?.url!==cover.imageUrl || source.image.sha256!==cover.sha256 ||
+          source.image.observedAt!==cover.imageObservedAt ||
+          source.image.bytes!==cover.bytes || source.image.width!==cover.width || source.image.height!==cover.height) {
+        throw new Error('Model cover differs from the retained creator distribution video: '+cover.publication);
+      }
     }
   } else if (['itch-page','github-readme-image','github-release-image','creator-published-demo',
       'creator-published-opening-artwork','host-published-idle-animation','github-linked-theme-preview'].includes(cover.sourceKind)) {

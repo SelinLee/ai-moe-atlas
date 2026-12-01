@@ -1,0 +1,39 @@
+{
+  "url": "https://www.bilibili.com/video/BV1hKyVzQE1s/",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-01T13:12:56.047Z",
+  "scope": "Bilibili view metadata verifies the video, uploader, publication time and cumulative likes. The original upload cover was checked by SHA-256.",
+  "officialVideo": {
+    "bvid": "BV1hKyVzQE1s",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hKyVzQE1s",
+    "observedAt": "2026-12-01T13:12:56.047Z",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "发了16条视频，本鱼能养活自己了吗？｜大肥鱼首月月报",
+    "publisher": "DeepSeek大肥鱼摸鱼中",
+    "publisherId": 1877622130,
+    "pubdate": 1795337678,
+    "publicationDate": "2026-11-22",
+    "likes": 329,
+    "sourceSha256": "d6d3cea8c28f89c907b4f3dd64f7a550dae1e174c08f4f5984c339c6ed7f0b04",
+    "duration": 89,
+    "coverUrl": "https://i0.hdslb.com/bfs/archive/9364a99801db051f8cb517208411babdf1bd5a72.png"
+  },
+  "descriptionSha256": "70dc8c56a5a89c3939525603ffd4735c62fe291af309da68c674184f8a097a45",
+  "cover": {
+    "url": "https://i0.hdslb.com/bfs/archive/9364a99801db051f8cb517208411babdf1bd5a72.png",
+    "sha256": "7977fe8f1474492b1799628d19c8dfacc218baeedcaeb256f6706ce68894e49d",
+    "bytes": 1248097,
+    "width": 1920,
+    "height": 1080,
+    "observedAt": "2026-12-01T13:13:49.567Z"
+  },
+  "discovery": [
+    {
+      "url": "https://search.bilibili.com/zh-Hans/all?keyword=DeepSeek%E5%A4%A7%E8%82%A5%E9%B1%BC%E6%91%B8%E9%B1%BC%E4%B8%AD&order=pubdate",
+      "observedAt": "2026-12-01T13:12:19.802Z",
+      "htmlSha256": "9139b7cb720c23ab22f7267f42f299db0154302354a76786e084fa1957a4ede7"
+    }
+  ],
+  "credits": []
+}

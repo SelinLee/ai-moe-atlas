@@ -9492,9 +9492,9 @@
       "url": "https://www.aplaybox.com/details/model/j9z4quaACJV1",
       "publisher": "水原镜",
       "summary": {
-        "zh": "模之屋配布页显示水原镜制作、耶栗Yaki 转换绑定。B 站配布视频另列原角色参考和渲染署名。",
-        "en": "The Aplaybox release credits 水原镜 for modeling and 耶栗Yaki for conversion and rigging. The Bilibili post separately credits character references and rendering.",
-        "ja": "模之屋の配布ページは制作を 水原镜、変換・リギングを 耶栗Yaki と記載。Bilibili の投稿はキャラクター資料とレンダリングの出典も掲載。"
+        "zh": "模之屋配布页署名水原镜制作、耶栗Yaki 转换绑定。B 站配布演示注明夏紫瞳渲染，并列出原角色参考。",
+        "en": "The Aplaybox release credits 水原镜 for modeling and 耶栗Yaki for conversion and rigging. The Bilibili demonstration credits 夏紫瞳 for rendering and lists the character design references.",
+        "ja": "模之屋の配布ページは制作を 水原镜、変換・リギングを 耶栗Yaki と記載。Bilibili の配布デモにはレンダリングの 夏紫瞳 とキャラクター資料を掲載。"
       },
       "addedAt": "2026-11-07",
       "publicationDate": "2026-11-03",
@@ -75106,9 +75106,9 @@
       "publisher": "kirito1207",
       "url": "https://github.com/kirito1207/claudia-pet/blob/f955f848489d8e40d1f6c57504a3e2b7342173f4/README.md",
       "summary": {
-        "zh": "基于 CrossPet v1.3.8。支持在 Claude 窗口或桌面显示，最多可同时运行 5 只。独立 Linux 实现与 Windows 版共享角色和插件。",
-        "en": "Based on CrossPet v1.3.8. Up to five pets can live on the desktop or in the Claude window. The Linux implementation shares characters and the plugin with Windows.",
-        "ja": "CrossPet v1.3.8 がベース。Claude のウィンドウまたはデスクトップで最大5体を表示。Linux 版は Windows とキャラクターとプラグインを共有。"
+        "zh": "基于 CrossPet v1.3.8，可在 Claude 窗口或桌面同时显示最多 5 只桌宠。独立 Linux 版与 Windows 版共享角色和插件。图标以 CrossPet 立绘和抱 Clawd 的项目立绘为参考，经 image_gen 改编。",
+        "en": "Based on CrossPet v1.3.8, with up to five pets on the desktop or in the Claude window. The separate Linux implementation shares characters and the plugin with Windows. The icon adapts CrossPet art and the project’s Claudia holding Clawd illustration with image_gen.",
+        "ja": "CrossPet v1.3.8 がベース。Claude のウィンドウまたはデスクトップで最大5体を表示。Linux 版は Windows とキャラクターとプラグインを共有。アイコンは CrossPet の立ち絵と Clawd を抱くイラストをもとに image_gen で制作。"
       },
       "rights": {
         "zh": "代码采用 MIT，CrossPet 立绘和本项目二次绘制素材注明 CC BY-NC-SA 4.0。Hunmer 动作素材另列来源，Clawd 权利归 Anthropic。",
@@ -83560,9 +83560,9 @@
       "publisher": "nishenzhishun",
       "url": "https://github.com/nishenzhishun/codex-dragon-pet-macos/blob/97886c7fdb70eb33c83da88f78e1ea3f67b58360/README.md",
       "summary": {
-        "zh": "基于 rattlesdike 1.1.0 的社区移植，带窗口跟随、桌面模式和本机用量面板。",
-        "en": "Community port of rattlesdike’s 1.1.0 release with window-following, desktop mode and a local usage panel.",
-        "ja": "rattlesdike の1.1.0を移植。ウィンドウ追従、デスクトップモード、ローカル使用量パネルを搭載。"
+        "zh": "基于 rattlesdike 1.1.0 的社区移植，支持窗口跟随、桌面模式和本机用量面板。随包白紫龙娘立绘沿用上游设定。",
+        "en": "Community port of rattlesdike’s 1.1.0 release with window-following, desktop mode and a local usage panel. The bundled white-and-purple dragon artwork follows the upstream design.",
+        "ja": "rattlesdike の 1.1.0 を移植。ウィンドウ追従、デスクトップモード、ローカル使用量パネルを搭載。白と紫の龍娘は上流のデザインを引き継ぎます。"
       },
       "rights": {
         "zh": "移植代码为 MIT。随附声明为原图、动图和音效另列权利范围。",
@@ -188590,6 +188590,1105 @@
           "sha256": "90a91125536d5f73ecd8a4a90bcafc27890ef1bcb16de41305d37882b5157df1",
           "kind": "browser-metadata-extract"
         }
+      }
+    },
+    {
+      "id": "bv1gr1kzbel1",
+      "bvid": "BV1Gr1KzBEL1",
+      "category": "animation",
+      "subtype": "mv",
+      "url": "https://www.bilibili.com/video/BV1Gr1KzBEL1/",
+      "publisher": "DeepSeek大肥鱼摸鱼中",
+      "sourceTitle": "《魔鱼之旅》｜大肥鱼翻唱《魔女之旅》OP × GPT-6.2 Astra 动画制作",
+      "title": {
+        "zh": "魔鱼之旅 ·《リテラチュア》翻唱",
+        "en": "A Whale’s Journey · “Literature” Cover",
+        "ja": "魔魚の旅 ·「リテラチュア」カバー"
+      },
+      "summary": {
+        "zh": "大肥鱼骑扫帚离开海边小镇，配上《魔女之旅》片头曲翻唱。投稿注明由 GPT-6.2 Astra 制作三维动画。",
+        "en": "Whale Girl leaves a seaside town on a broom to a cover of the Wandering Witch opening song. The upload credits GPT-6.2 Astra for the 3D animation.",
+        "ja": "海辺の町からほうきで飛び立つクジラ娘が、『魔女の旅々』のオープニング曲をカバー。3D アニメ制作は GPT-6.2 Astra と記載。"
+      },
+      "rights": {
+        "zh": "提供原投稿与封面链接。角色形象、画面、音乐及其他素材按对应权利方声明使用。",
+        "en": "Links to the original upload and its cover. Character art, visuals, music and other material follow the rights holders’ terms.",
+        "ja": "元投稿とカバー画像へのリンクを掲載。キャラクター画像、映像、音楽などは各権利者の条件に従います。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "DeepSeek大肥鱼摸鱼中",
+          "url": "https://space.bilibili.com/1877622130"
+        },
+        {
+          "role": "original-song",
+          "title": "上田麗奈 · リテラチュア · Lantis Channel",
+          "url": "https://www.youtube.com/watch?v=ufLKDNlLrAQ"
+        },
+        {
+          "role": "original-song-credits",
+          "title": "上田麗奈 · Lantis",
+          "url": "https://reinaueda.lantis.jp/disco.html"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-11-28",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-28T03:58:07.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv1gr1kzbel1.json",
+        "sha256": "6e3e7ab8941fccf478d3eaacc71a19a443079abf2282e0386152f4ba47e0c8a0",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T13:05:41.371Z",
+        "httpStatus": 200,
+        "scope": "Bilibili view metadata verifies the video, uploader, publication time and cumulative likes. The original upload cover was checked by SHA-256."
+      },
+      "likes": {
+        "count": 159,
+        "observedAt": "2026-12-01T13:05:41.371Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Gr1KzBEL1",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-curated-stories-and-covers.json",
+          "sha256": "6cdce56fd627975077ab8f6c1541fc874fe74ea30c59c212ae3d1b0ff45cd119",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1k9yazae1h",
+      "bvid": "BV1K9yazaE1H",
+      "category": "animation",
+      "subtype": "story",
+      "url": "https://www.bilibili.com/video/BV1K9yazaE1H/",
+      "publisher": "忘了退货",
+      "sourceTitle": "梁子，你没有心...《求生吧！蓝色大肥鱼》第一集【自制AI动画】",
+      "title": {
+        "zh": "求生吧！蓝色大肥鱼 · 第 1 集",
+        "en": "Survive, Blue Whale Girl! · Episode 1",
+        "ja": "生き残れ、青いクジラ娘！ 第1話"
+      },
+      "summary": {
+        "zh": "忘了退货发布的自制动画第一集，两集均收录在投稿者的同名合集。",
+        "en": "Episode 1 of 忘了退货’s self-made animation series. Both episodes appear in the uploader’s collection.",
+        "ja": "忘了退货 の自主制作アニメ第1話。投稿者の同名のシリーズに第2話も収録。"
+      },
+      "rights": {
+        "zh": "提供原投稿与封面链接。角色形象、画面、音乐及其他素材按对应权利方声明使用。",
+        "en": "Links to the original upload and its cover. Character art, visuals, music and other material follow the rights holders’ terms.",
+        "ja": "元投稿とカバー画像へのリンクを掲載。キャラクター画像、映像、音楽などは各権利者の条件に従います。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "忘了退货",
+          "url": "https://space.bilibili.com/3493270426486789"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "求生吧！蓝色大肥鱼",
+          "url": "https://space.bilibili.com/3493270426486789/lists/9630696?type=season"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-11-21",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-21T07:05:56.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv1k9yazae1h.json",
+        "sha256": "27564b40a43c835db6bf758f7049f726c2b5eee03e8dd6535f0b11e8158eed96",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T13:14:15.359Z",
+        "httpStatus": 200,
+        "scope": "Bilibili view metadata verifies the video, uploader, publication time and cumulative likes. The original upload cover was checked by SHA-256."
+      },
+      "likes": {
+        "count": 20133,
+        "observedAt": "2026-12-01T13:14:15.359Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1K9yazaE1H",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-curated-stories-and-covers.json",
+          "sha256": "6cdce56fd627975077ab8f6c1541fc874fe74ea30c59c212ae3d1b0ff45cd119",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv19v1vzjefj",
+      "bvid": "BV19V1vzJEFJ",
+      "category": "animation",
+      "subtype": "story",
+      "url": "https://www.bilibili.com/video/BV19V1vzJEFJ/",
+      "publisher": "鲸鲸_在潜水",
+      "sourceTitle": "深夜推开门，暖灯下有一只小鲸鱼已经热好了牛奶",
+      "title": {
+        "zh": "深夜的暖灯与热牛奶",
+        "en": "Warm Milk Under a Late-Night Light",
+        "ja": "夜更けの灯りとホットミルク"
+      },
+      "summary": {
+        "zh": "鲸鲸_在潜水的动画短片。鲸鱼娘给深夜归来的人留了热牛奶和饼干。",
+        "en": "In 鲸鲸_在潜水’s short animation, Whale Girl leaves warm milk and biscuits for someone coming home late.",
+        "ja": "鲸鲸_在潜水 の短編アニメ。帰りが遅くなった人のために、クジラ娘が温かいミルクとビスケットを用意する。"
+      },
+      "rights": {
+        "zh": "提供原投稿与封面链接。角色形象、画面、音乐及其他素材按对应权利方声明使用。",
+        "en": "Links to the original upload and its cover. Character art, visuals, music and other material follow the rights holders’ terms.",
+        "ja": "元投稿とカバー画像へのリンクを掲載。キャラクター画像、映像、音楽などは各権利者の条件に従います。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "鲸鲸_在潜水",
+          "url": "https://space.bilibili.com/3747573227588284"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-12-01",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-01T10:01:12.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv19v1vzjefj.json",
+        "sha256": "82a22b0e08a40718975ff29df3af198cde838bbf61ae6a0c5e6097b939a62268",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T13:12:45.947Z",
+        "httpStatus": 200,
+        "scope": "Bilibili view metadata verifies the video, uploader, publication time and cumulative likes. The original upload cover was checked by SHA-256."
+      },
+      "likes": {
+        "count": 35,
+        "observedAt": "2026-12-01T13:12:45.947Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV19V1vzJEFJ",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-curated-stories-and-covers.json",
+          "sha256": "6cdce56fd627975077ab8f6c1541fc874fe74ea30c59c212ae3d1b0ff45cd119",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1jk1gzwehy",
+      "bvid": "BV1jk1gzWEhy",
+      "category": "animation",
+      "subtype": "story",
+      "url": "https://www.bilibili.com/video/BV1jk1gzWEhy/",
+      "publisher": "忘了退货",
+      "sourceTitle": "大小姐，你搁这儿带货来了？《求生吧！蓝色大肥鱼》第二集【自制AI动画】",
+      "title": {
+        "zh": "求生吧！蓝色大肥鱼 · 第 2 集",
+        "en": "Survive, Blue Whale Girl! · Episode 2",
+        "ja": "生き残れ、青いクジラ娘！ 第2話"
+      },
+      "summary": {
+        "zh": "忘了退货发布的自制动画第二集。合集保留了这一集较早的标题。",
+        "en": "Episode 2 of 忘了退货’s self-made series. The uploader’s collection retains an earlier title for the episode.",
+        "ja": "忘了退货 の自主制作アニメ第2話。投稿者のシリーズ一覧には旧タイトルが残っています。"
+      },
+      "rights": {
+        "zh": "提供原投稿与封面链接。角色形象、画面、音乐及其他素材按对应权利方声明使用。",
+        "en": "Links to the original upload and its cover. Character art, visuals, music and other material follow the rights holders’ terms.",
+        "ja": "元投稿とカバー画像へのリンクを掲載。キャラクター画像、映像、音楽などは各権利者の条件に従います。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "忘了退货",
+          "url": "https://space.bilibili.com/3493270426486789"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "求生吧！蓝色大肥鱼",
+          "url": "https://space.bilibili.com/3493270426486789/lists/9630696?type=season"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-11-29",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-29T03:25:00.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv1jk1gzwehy.json",
+        "sha256": "e287c3a46f1820f4755c5020fc92bf237fb1e08e93f8bd3fdd552cd8eadb58e7",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T13:12:45.948Z",
+        "httpStatus": 200,
+        "scope": "Bilibili view metadata verifies the video, uploader, publication time and cumulative likes. The original upload cover was checked by SHA-256."
+      },
+      "likes": {
+        "count": 3754,
+        "observedAt": "2026-12-01T13:12:45.948Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jk1gzWEhy",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-curated-stories-and-covers.json",
+          "sha256": "6cdce56fd627975077ab8f6c1541fc874fe74ea30c59c212ae3d1b0ff45cd119",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1upsb68ewk",
+      "bvid": "BV1uPsb68EWK",
+      "category": "animation",
+      "subtype": "story",
+      "url": "https://www.bilibili.com/video/BV1uPsb68EWK/",
+      "publisher": "ChatGPT龙娘驾到",
+      "sourceTitle": "我家这条鲸鱼，怎么越看越像猫？",
+      "title": {
+        "zh": "我家这条鲸鱼怎么像猫？",
+        "en": "Why Does My Whale Look Like a Cat?",
+        "ja": "うちのクジラ、猫みたい？"
+      },
+      "summary": {
+        "zh": "ChatGPT龙娘驾到发布的鲸鱼娘短片。封面画的是鲸鱼娘在沙发上拉住同伴衣袖。",
+        "en": "A Whale Girl short by ChatGPT龙娘驾到. Its cover shows Whale Girl tugging a companion’s sleeve on a sofa.",
+        "ja": "ChatGPT龙娘驾到 のクジラ娘短編。カバーではソファのクジラ娘が相手の袖をつかんでいます。"
+      },
+      "rights": {
+        "zh": "提供原投稿与封面链接。角色形象、画面、音乐及其他素材按对应权利方声明使用。",
+        "en": "Links to the original upload and its cover. Character art, visuals, music and other material follow the rights holders’ terms.",
+        "ja": "元投稿とカバー画像へのリンクを掲載。キャラクター画像、映像、音楽などは各権利者の条件に従います。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "ChatGPT龙娘驾到",
+          "url": "https://space.bilibili.com/3493086747429106"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-11-19",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-19T09:00:20.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv1upsb68ewk.json",
+        "sha256": "93f4d1e51a2e6d74f884f126f97d618d3c37068dba85a7f4250913c20fec7691",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T13:12:45.984Z",
+        "httpStatus": 200,
+        "scope": "Bilibili view metadata verifies the video, uploader, publication time and cumulative likes. The original upload cover was checked by SHA-256."
+      },
+      "likes": {
+        "count": 1152,
+        "observedAt": "2026-12-01T13:12:45.984Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1uPsb68EWK",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-curated-stories-and-covers.json",
+          "sha256": "6cdce56fd627975077ab8f6c1541fc874fe74ea30c59c212ae3d1b0ff45cd119",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1svwc6defs",
+      "bvid": "BV1sVWC6dEFS",
+      "category": "animation",
+      "subtype": "story",
+      "url": "https://www.bilibili.com/video/BV1sVWC6dEFS/",
+      "publisher": "安第斯脑浪",
+      "sourceTitle": "第一人称POV｜我在废土世界捡到一只大肥鱼",
+      "title": {
+        "zh": "在废土捡到大肥鱼",
+        "en": "Finding Whale Girl in a Wasteland",
+        "ja": "荒廃した世界でクジラ娘を拾った"
+      },
+      "summary": {
+        "zh": "第一人称视角的废土故事。投稿者注明使用 updream 和 MOSSCreate 制作。",
+        "en": "A first-person wasteland story. The uploader credits updream and MOSSCreate.",
+        "ja": "一人称視点の荒廃世界の物語。投稿者は updream と MOSSCreate を制作に使用したと記載。"
+      },
+      "rights": {
+        "zh": "提供原投稿与封面链接。角色形象、画面、音乐及其他素材按对应权利方声明使用。",
+        "en": "Links to the original upload and its cover. Character art, visuals, music and other material follow the rights holders’ terms.",
+        "ja": "元投稿とカバー画像へのリンクを掲載。キャラクター画像、映像、音楽などは各権利者の条件に従います。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "安第斯脑浪",
+          "url": "https://space.bilibili.com/3690991538146163"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-11-14",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-14T04:54:49.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv1svwc6defs.json",
+        "sha256": "1fc41c9fee719a46239c8d3da75f172f173858a368613be083de835de8ea5036",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T13:12:46.900Z",
+        "httpStatus": 200,
+        "scope": "Bilibili view metadata verifies the video, uploader, publication time and cumulative likes. The original upload cover was checked by SHA-256."
+      },
+      "likes": {
+        "count": 1025,
+        "observedAt": "2026-12-01T13:12:46.900Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1sVWC6dEFS",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-curated-stories-and-covers.json",
+          "sha256": "6cdce56fd627975077ab8f6c1541fc874fe74ea30c59c212ae3d1b0ff45cd119",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1cx1izkedd",
+      "bvid": "BV1CX1izkEdD",
+      "category": "animation",
+      "subtype": "story",
+      "url": "https://www.bilibili.com/video/BV1CX1izkEdD/",
+      "publisher": "Mistral法棍猫在运营",
+      "sourceTitle": "千万别让大肥鱼去吃自助，吃到膨胀滚下山",
+      "title": {
+        "zh": "大肥鱼的自助餐大作战",
+        "en": "Whale Girl at the Buffet",
+        "ja": "クジラ娘のビュッフェ大作戦"
+      },
+      "summary": {
+        "zh": "Mistral 法棍猫小剧场。大肥鱼吃得太饱，变成毛绒球滚下山。",
+        "en": "In a Mistral Baguette Cat short, Whale Girl eats so much that she turns into a plush ball and rolls downhill.",
+        "ja": "Mistral バゲット猫の短編。食べすぎたクジラ娘がぬいぐるみの球になり、坂を転がります。"
+      },
+      "rights": {
+        "zh": "提供原投稿与封面链接。角色形象、画面、音乐及其他素材按对应权利方声明使用。",
+        "en": "Links to the original upload and its cover. Character art, visuals, music and other material follow the rights holders’ terms.",
+        "ja": "元投稿とカバー画像へのリンクを掲載。キャラクター画像、映像、音楽などは各権利者の条件に従います。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "Mistral法棍猫在运营",
+          "url": "https://space.bilibili.com/9126506"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-12-01",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-01T13:01:28.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv1cx1izkedd.json",
+        "sha256": "8f31e54903aa08e52a2d6d18066f56d2f7615c38d5d9fdd1b32a829d6fa883a4",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T13:12:50.211Z",
+        "httpStatus": 200,
+        "scope": "Bilibili view metadata verifies the video, uploader, publication time and cumulative likes. The original upload cover was checked by SHA-256."
+      },
+      "likes": {
+        "count": 4,
+        "observedAt": "2026-12-01T13:12:50.211Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1CX1izkEdD",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-curated-stories-and-covers.json",
+          "sha256": "6cdce56fd627975077ab8f6c1541fc874fe74ea30c59c212ae3d1b0ff45cd119",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1jc1qzte9t",
+      "bvid": "BV1Jc1qzTE9t",
+      "category": "animation",
+      "subtype": "story",
+      "url": "https://www.bilibili.com/video/BV1Jc1qzTE9t/",
+      "publisher": "Mistral法棍猫在运营",
+      "sourceTitle": "大肥鱼发现了秘密绘本，慌忙只能藏起来",
+      "title": {
+        "zh": "大肥鱼与秘密绘本",
+        "en": "Whale Girl and the Secret Picture Book",
+        "ja": "クジラ娘と秘密の絵本"
+      },
+      "summary": {
+        "zh": "Mistral 法棍猫小剧场。大肥鱼翻到一本秘密绘本，连忙把它藏起来。",
+        "en": "In a Mistral Baguette Cat short, Whale Girl finds a secret picture book and quickly hides it.",
+        "ja": "Mistral バゲット猫の短編。秘密の絵本を見つけたクジラ娘が、慌てて隠します。"
+      },
+      "rights": {
+        "zh": "提供原投稿与封面链接。角色形象、画面、音乐及其他素材按对应权利方声明使用。",
+        "en": "Links to the original upload and its cover. Character art, visuals, music and other material follow the rights holders’ terms.",
+        "ja": "元投稿とカバー画像へのリンクを掲載。キャラクター画像、映像、音楽などは各権利者の条件に従います。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "Mistral法棍猫在运营",
+          "url": "https://space.bilibili.com/9126506"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-12-01",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-01T12:43:46.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv1jc1qzte9t.json",
+        "sha256": "7ba74cc4b8f8fba3828d721187b3779a86847a0f4b1ecc2842913eaa8ba73cee",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T13:12:50.279Z",
+        "httpStatus": 200,
+        "scope": "Bilibili view metadata verifies the video, uploader, publication time and cumulative likes. The original upload cover was checked by SHA-256."
+      },
+      "likes": {
+        "count": 5,
+        "observedAt": "2026-12-01T13:12:50.279Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Jc1qzTE9t",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-curated-stories-and-covers.json",
+          "sha256": "6cdce56fd627975077ab8f6c1541fc874fe74ea30c59c212ae3d1b0ff45cd119",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1yu1yzmexz",
+      "bvid": "BV1YU1YzmEXZ",
+      "category": "animation",
+      "subtype": "story",
+      "url": "https://www.bilibili.com/video/BV1YU1YzmEXZ/",
+      "publisher": "SolisAube",
+      "sourceTitle": "当 ChatGPT、Claude、DeepSeek、Gemini 变成美少女住进我家，你选哪一位？【AI动画】",
+      "title": {
+        "zh": "四位 AI 娘住进我家",
+        "en": "Four AI Characters Move In",
+        "ja": "4人の AI キャラが家にやってきた"
+      },
+      "summary": {
+        "zh": "SolisAube 的合住小剧场，角色包括 ChatGPT 白龙娘、Claude 红茶姐、DeepSeek 鲸鱼娘和 Gemini 猫娘。",
+        "en": "SolisAube imagines sharing a home with ChatGPT’s white dragon, Claude’s tea-loving character, DeepSeek’s Whale Girl and Gemini’s cat girl.",
+        "ja": "SolisAube の同居コメディ。ChatGPT の白竜娘、Claude の紅茶好きのお姉さん、DeepSeek のクジラ娘、Gemini の猫娘が登場。"
+      },
+      "rights": {
+        "zh": "提供原投稿与封面链接。角色形象、画面、音乐及其他素材按对应权利方声明使用。",
+        "en": "Links to the original upload and its cover. Character art, visuals, music and other material follow the rights holders’ terms.",
+        "ja": "元投稿とカバー画像へのリンクを掲載。キャラクター画像、映像、音楽などは各権利者の条件に従います。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "SolisAube",
+          "url": "https://space.bilibili.com/669093374"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-12-01",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-01T04:32:51.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv1yu1yzmexz.json",
+        "sha256": "373280926db58154840b910ffc53001b77f47869d8fd2c386664cbcc2ea56e6c",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T13:12:50.093Z",
+        "httpStatus": 200,
+        "scope": "Bilibili view metadata verifies the video, uploader, publication time and cumulative likes. The original upload cover was checked by SHA-256."
+      },
+      "likes": {
+        "count": 98,
+        "observedAt": "2026-12-01T13:12:50.093Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YU1YzmEXZ",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-curated-stories-and-covers.json",
+          "sha256": "6cdce56fd627975077ab8f6c1541fc874fe74ea30c59c212ae3d1b0ff45cd119",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1fg1xzjeai",
+      "bvid": "BV1Fg1XzjEAi",
+      "category": "animation",
+      "subtype": "story",
+      "url": "https://www.bilibili.com/video/BV1Fg1XzjEAi/",
+      "publisher": "Mistral法棍猫在运营",
+      "sourceTitle": "没玩过这东西的人不会懂这东西有多好玩",
+      "title": {
+        "zh": "大肥鱼停不下来的气泡垫",
+        "en": "Whale Girl and the Bubble Wrap",
+        "ja": "プチプチがやめられないクジラ娘"
+      },
+      "summary": {
+        "zh": "Mistral 法棍猫小剧场。大肥鱼原本只想捏破一个气泡。",
+        "en": "In a Mistral Baguette Cat short, Whale Girl plans to pop just one bubble.",
+        "ja": "Mistral バゲット猫の短編。クジラ娘は緩衝材の気泡を一つだけつぶすつもりでした。"
+      },
+      "rights": {
+        "zh": "提供原投稿与封面链接。角色形象、画面、音乐及其他素材按对应权利方声明使用。",
+        "en": "Links to the original upload and its cover. Character art, visuals, music and other material follow the rights holders’ terms.",
+        "ja": "元投稿とカバー画像へのリンクを掲載。キャラクター画像、映像、音楽などは各権利者の条件に従います。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "Mistral法棍猫在运营",
+          "url": "https://space.bilibili.com/9126506"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-11-30",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-30T12:59:06.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv1fg1xzjeai.json",
+        "sha256": "5f1c97ee503b16d962d789aebd656d22e2e2b79792c4e3b11afb3875607554e0",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T13:12:52.473Z",
+        "httpStatus": 200,
+        "scope": "Bilibili view metadata verifies the video, uploader, publication time and cumulative likes. The original upload cover was checked by SHA-256."
+      },
+      "likes": {
+        "count": 33,
+        "observedAt": "2026-12-01T13:12:52.473Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Fg1XzjEAi",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-curated-stories-and-covers.json",
+          "sha256": "6cdce56fd627975077ab8f6c1541fc874fe74ea30c59c212ae3d1b0ff45cd119",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1s61xzrejm",
+      "bvid": "BV1s61XzREjM",
+      "category": "animation",
+      "subtype": "story",
+      "url": "https://www.bilibili.com/video/BV1s61XzREjM/",
+      "publisher": "Mistral法棍猫在运营",
+      "sourceTitle": "玩偶小队在偷偷摘组长的菜",
+      "title": {
+        "zh": "玩偶小队的天台菜园",
+        "en": "The Plush Squad’s Rooftop Garden",
+        "ja": "ぬいぐるみ隊の屋上菜園"
+      },
+      "summary": {
+        "zh": "Gemini 和大肥鱼在天台摘菜，被发现后用蔬菜当伪装。",
+        "en": "Gemini and Whale Girl pick vegetables on a rooftop and disguise themselves as produce when caught.",
+        "ja": "屋上で野菜を採っていた Gemini とクジラ娘が、見つかって野菜に変装します。"
+      },
+      "rights": {
+        "zh": "提供原投稿与封面链接。角色形象、画面、音乐及其他素材按对应权利方声明使用。",
+        "en": "Links to the original upload and its cover. Character art, visuals, music and other material follow the rights holders’ terms.",
+        "ja": "元投稿とカバー画像へのリンクを掲載。キャラクター画像、映像、音楽などは各権利者の条件に従います。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "Mistral法棍猫在运营",
+          "url": "https://space.bilibili.com/9126506"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-11-30",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-30T12:44:09.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv1s61xzrejm.json",
+        "sha256": "b4c509456aeca208741ad2483598dafa24ff26aec9f4f8f53688735794b4bfe3",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T13:12:52.290Z",
+        "httpStatus": 200,
+        "scope": "Bilibili view metadata verifies the video, uploader, publication time and cumulative likes. The original upload cover was checked by SHA-256."
+      },
+      "likes": {
+        "count": 18,
+        "observedAt": "2026-12-01T13:12:52.290Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1s61XzREjM",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-curated-stories-and-covers.json",
+          "sha256": "6cdce56fd627975077ab8f6c1541fc874fe74ea30c59c212ae3d1b0ff45cd119",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv11u11zke5c",
+      "bvid": "BV11U11zKE5C",
+      "category": "animation",
+      "subtype": "story",
+      "url": "https://www.bilibili.com/video/BV11U11zKE5C/",
+      "publisher": "哦不是鲸鲸",
+      "sourceTitle": "大肥鱼：主人刚走就摸鱼",
+      "title": {
+        "zh": "主人刚走，大肥鱼就摸鱼",
+        "en": "Whale Girl Slacks Off as Soon as the Owner Leaves",
+        "ja": "飼い主が出かけるとサボるクジラ娘"
+      },
+      "summary": {
+        "zh": "哦不是鲸鲸发布的短片。简介署名上善无形、ZipZipPipe 和这个刀子真甜的角色形象。",
+        "en": "In this short by 哦不是鲸鲸, the description credits 上善无形, ZipZipPipe and 这个刀子真甜 for the character art.",
+        "ja": "哦不是鲸鲸 の短編。説明欄はキャラクター画像の出典として 上善无形、ZipZipPipe、这个刀子真甜 を記載。"
+      },
+      "rights": {
+        "zh": "提供原投稿与封面链接。角色形象、画面、音乐及其他素材按对应权利方声明使用。",
+        "en": "Links to the original upload and its cover. Character art, visuals, music and other material follow the rights holders’ terms.",
+        "ja": "元投稿とカバー画像へのリンクを掲載。キャラクター画像、映像、音楽などは各権利者の条件に従います。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "哦不是鲸鲸",
+          "url": "https://space.bilibili.com/1272251"
+        },
+        {
+          "role": "credited-character-origin",
+          "title": "上善无形 · 鲸鱼娘原作",
+          "url": "https://www.bilibili.com/opus/1231977657712771073"
+        },
+        {
+          "role": "credited-character-designer",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "credited-character-designer",
+          "title": "这个刀子真甜",
+          "url": "https://space.bilibili.com/23315338"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-11-30",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-29T19:09:01.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv11u11zke5c.json",
+        "sha256": "4ab03af509e5357f38759a53d0d7b90f308fab462957e43f1ff86142a9c8fc5d",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T13:12:53.760Z",
+        "httpStatus": 200,
+        "scope": "Bilibili view metadata verifies the video, uploader, publication time and cumulative likes. The original upload cover was checked by SHA-256."
+      },
+      "likes": {
+        "count": 57,
+        "observedAt": "2026-12-01T13:12:53.760Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV11U11zKE5C",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-curated-stories-and-covers.json",
+          "sha256": "6cdce56fd627975077ab8f6c1541fc874fe74ea30c59c212ae3d1b0ff45cd119",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1gj1xzsevz",
+      "bvid": "BV1GJ1xzsEVZ",
+      "category": "animation",
+      "subtype": "story",
+      "url": "https://www.bilibili.com/video/BV1GJ1xzsEVZ/",
+      "publisher": "-DHFrost-",
+      "sourceTitle": "大肥鱼又在摸鱼？",
+      "title": {
+        "zh": "大肥鱼又在摸鱼？",
+        "en": "Is Whale Girl Slacking Off Again?",
+        "ja": "クジラ娘、またサボってる？"
+      },
+      "summary": {
+        "zh": "房间里的动静让人怀疑大肥鱼有没有认真工作。投稿注明形象参考这个刀子真甜，音乐署名罐装毕加索和星落落_oi。",
+        "en": "Strange sounds raise questions about Whale Girl’s workday. The uploader credits 这个刀子真甜 for the design reference and 罐装毕加索 and 星落落_oi for the music.",
+        "ja": "部屋の物音が、クジラ娘の仕事ぶりを疑わせます。投稿はキャラクター資料を 这个刀子真甜、楽曲を 罐装毕加索 と 星落落_oi に帰属。"
+      },
+      "rights": {
+        "zh": "提供原投稿与封面链接。角色形象、画面、音乐及其他素材按对应权利方声明使用。",
+        "en": "Links to the original upload and its cover. Character art, visuals, music and other material follow the rights holders’ terms.",
+        "ja": "元投稿とカバー画像へのリンクを掲載。キャラクター画像、映像、音楽などは各権利者の条件に従います。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "-DHFrost-",
+          "url": "https://space.bilibili.com/4917059"
+        },
+        {
+          "role": "credited-character-designer",
+          "title": "这个刀子真甜",
+          "url": "https://space.bilibili.com/23315338"
+        },
+        {
+          "role": "credited-music-creator",
+          "title": "星落落_oi",
+          "url": "https://space.bilibili.com/30584746"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-11-27",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-27T11:17:19.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv1gj1xzsevz.json",
+        "sha256": "aba9949e12618833f0fccf0d26730b84c6c40b374225c8a2ff62b588bb983071",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T13:12:55.130Z",
+        "httpStatus": 200,
+        "scope": "Bilibili view metadata verifies the video, uploader, publication time and cumulative likes. The original upload cover was checked by SHA-256."
+      },
+      "likes": {
+        "count": 267,
+        "observedAt": "2026-12-01T13:12:55.130Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1GJ1xzsEVZ",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-curated-stories-and-covers.json",
+          "sha256": "6cdce56fd627975077ab8f6c1541fc874fe74ea30c59c212ae3d1b0ff45cd119",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv18n1xz9eor",
+      "bvid": "BV18n1xz9EoR",
+      "category": "animation",
+      "subtype": "story",
+      "url": "https://www.bilibili.com/video/BV18n1xz9EoR/",
+      "publisher": "软香鲸の次元观察",
+      "sourceTitle": "我，大肥鱼，只为上班摸鱼！",
+      "title": {
+        "zh": "大肥鱼的上班摸鱼计划",
+        "en": "Whale Girl’s Plan to Slack Off at Work",
+        "ja": "クジラ娘の仕事サボり計画"
+      },
+      "summary": {
+        "zh": "GPT、Gemini 和 Grok 向 Claude 申请换岗。大肥鱼惦记着轻松的工作和白米饭。",
+        "en": "GPT, Gemini and Grok ask Claude for a transfer. Whale Girl has her mind on an easier job and white rice.",
+        "ja": "GPT、Gemini、Grok が Claude に異動を願い出ます。クジラ娘は楽な仕事と白ご飯のことで頭がいっぱい。"
+      },
+      "rights": {
+        "zh": "提供原投稿与封面链接。角色形象、画面、音乐及其他素材按对应权利方声明使用。",
+        "en": "Links to the original upload and its cover. Character art, visuals, music and other material follow the rights holders’ terms.",
+        "ja": "元投稿とカバー画像へのリンクを掲載。キャラクター画像、映像、音楽などは各権利者の条件に従います。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "软香鲸の次元观察",
+          "url": "https://space.bilibili.com/3493083205339437"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-11-27",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-27T11:03:45.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv18n1xz9eor.json",
+        "sha256": "d2a1c9f41d9e20d1714dfd4f66d47114efae2ef22737a3c91d008836f695b977",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T13:12:55.129Z",
+        "httpStatus": 200,
+        "scope": "Bilibili view metadata verifies the video, uploader, publication time and cumulative likes. The original upload cover was checked by SHA-256."
+      },
+      "likes": {
+        "count": 167,
+        "observedAt": "2026-12-01T13:12:55.129Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV18n1xz9EoR",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-curated-stories-and-covers.json",
+          "sha256": "6cdce56fd627975077ab8f6c1541fc874fe74ea30c59c212ae3d1b0ff45cd119",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1hkyvzqe1s",
+      "bvid": "BV1hKyVzQE1s",
+      "category": "animation",
+      "subtype": "commentary",
+      "url": "https://www.bilibili.com/video/BV1hKyVzQE1s/",
+      "publisher": "DeepSeek大肥鱼摸鱼中",
+      "sourceTitle": "发了16条视频，本鱼能养活自己了吗？｜大肥鱼首月月报",
+      "title": {
+        "zh": "大肥鱼首月月报",
+        "en": "Whale Girl’s First Monthly Report",
+        "ja": "クジラ娘の初月レポート"
+      },
+      "summary": {
+        "zh": "DeepSeek大肥鱼摸鱼中回顾首月发布的 16 条视频，包括原创歌曲、日语翻唱和骑车动画。",
+        "en": "DeepSeek大肥鱼摸鱼中 looks back on 16 first-month uploads, including original songs, Japanese covers and a cycling animation.",
+        "ja": "DeepSeek大肥鱼摸鱼中 が初月の投稿16本を振り返ります。オリジナル曲、日本語カバー、自転車アニメを紹介。"
+      },
+      "rights": {
+        "zh": "提供原投稿与封面链接。角色形象、画面、音乐及其他素材按对应权利方声明使用。",
+        "en": "Links to the original upload and its cover. Character art, visuals, music and other material follow the rights holders’ terms.",
+        "ja": "元投稿とカバー画像へのリンクを掲載。キャラクター画像、映像、音楽などは各権利者の条件に従います。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "DeepSeek大肥鱼摸鱼中",
+          "url": "https://space.bilibili.com/1877622130"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-11-22",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-22T08:54:38.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv1hkyvzqe1s.json",
+        "sha256": "3230ce8b843d26e9856436d038d1dbab64a3cff70581a57794af502b8ccac017",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T13:12:56.047Z",
+        "httpStatus": 200,
+        "scope": "Bilibili view metadata verifies the video, uploader, publication time and cumulative likes. The original upload cover was checked by SHA-256."
+      },
+      "likes": {
+        "count": 329,
+        "observedAt": "2026-12-01T13:12:56.047Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hKyVzQE1s",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-curated-stories-and-covers.json",
+          "sha256": "6cdce56fd627975077ab8f6c1541fc874fe74ea30c59c212ae3d1b0ff45cd119",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "xiangqian-whale-pillow-illustration",
+      "category": "sources",
+      "url": "https://www.bilibili.com/video/BV1zv1Yz4EeK/",
+      "publisher": "一只香茜喵",
+      "title": {
+        "zh": "一只香茜喵 · 大肥鱼等身抱枕板绘",
+        "en": "一只香茜喵 · Whale Girl Body-Pillow Illustration",
+        "ja": "一只香茜喵 · クジラ娘の等身大抱き枕イラスト"
+      },
+      "summary": {
+        "zh": "一只香茜喵发布的第八张板绘视频，封面展示蓝色大肥鱼抱枕稿。",
+        "en": "The eighth digital drawing video posted by 一只香茜喵. Its cover shows the blue Whale Girl pillow illustration.",
+        "ja": "一只香茜喵 のデジタルイラスト動画第8作。カバーは青いクジラ娘の抱き枕用イラストを掲載。"
+      },
+      "rights": {
+        "zh": "提供原投稿与封面链接。角色形象、画面、音乐及其他素材按对应权利方声明使用。",
+        "en": "Links to the original upload and its cover. Character art, visuals, music and other material follow the rights holders’ terms.",
+        "ja": "元投稿とカバー画像へのリンクを掲載。キャラクター画像、映像、音楽などは各権利者の条件に従います。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "一只香茜喵",
+          "url": "https://space.bilibili.com/1750252705"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-12-01",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-01/xiangqian-whale-pillow-illustration.json",
+        "sha256": "41aeaf9dbee769d0c273e8852ac0c4e48dab97f6384b371fabd5415356630146",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T13:12:52.102Z",
+        "httpStatus": 200,
+        "scope": "Bilibili view metadata and the original upload cover verify the public source. Attribution follows the uploader’s description and the linked primary pages when available."
+      }
+    },
+    {
+      "id": "bv12k1rzwess",
+      "bvid": "BV12k1RzwESs",
+      "category": "animation",
+      "subtype": "story",
+      "url": "https://www.bilibili.com/video/BV12k1RzwESs/",
+      "publisher": "Gemini_Bot",
+      "sourceTitle": "ChatGPT四周年生日小剧场",
+      "title": {
+        "zh": "ChatGPT 四周年生日小剧场",
+        "en": "ChatGPT’s Fourth-Birthday Sketch",
+        "ja": "ChatGPT 4周年の誕生日ミニ劇場"
+      },
+      "summary": {
+        "zh": "Gemini_Bot 发布的四周年小剧场，封面以白紫龙娘和生日蛋糕为主题。",
+        "en": "A fourth-anniversary sketch by Gemini_Bot with a white-and-purple dragon and a birthday cake on its cover.",
+        "ja": "Gemini_Bot の4周年ミニ劇場。カバーには白と紫の龍娘と誕生日ケーキが描かれています。"
+      },
+      "rights": {
+        "zh": "提供原投稿与封面链接。角色形象、画面、音乐及其他素材按对应权利方声明使用。",
+        "en": "Links to the original upload and its cover. Character art, visuals, music and other material follow the rights holders’ terms.",
+        "ja": "元投稿とカバー画像へのリンクを掲載。キャラクター画像、映像、音楽などは各権利者の条件に従います。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "Gemini_Bot",
+          "url": "https://space.bilibili.com/3546823618726359"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-12-01",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-30T16:02:21.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-01/bv12k1rzwess.json",
+        "sha256": "b1ec37b1dc369c44e40f04e46bd70020b671b53e8e93af890b46d8f7e9fe32a0",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T13:12:51.193Z",
+        "httpStatus": 200,
+        "scope": "Bilibili view metadata verifies the video, uploader, publication time and cumulative likes. The original upload cover was checked by SHA-256."
+      },
+      "likes": {
+        "count": 118,
+        "observedAt": "2026-12-01T13:12:51.193Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV12k1RzwESs",
+        "evidence": {
+          "path": "content/research/2026-12-01/bilibili-cumulative-likes-curated-stories-and-covers.json",
+          "sha256": "6cdce56fd627975077ab8f6c1541fc874fe74ea30c59c212ae3d1b0ff45cd119",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "homespatial-whale-room-reconstruction",
+      "category": "sources",
+      "url": "https://www.bilibili.com/video/BV1JA476EEKU/",
+      "publisher": "夜空梦游",
+      "title": {
+        "zh": "HomeSpatial · 大肥鱼走进重建房间",
+        "en": "HomeSpatial · Whale Girl in a Reconstructed Room",
+        "ja": "HomeSpatial · 再構築した部屋を歩くクジラ娘"
+      },
+      "summary": {
+        "zh": "夜空梦游展示把室内扫描重建成 Unity 场景，并用 Mzkagami 的蓝色大肥鱼模型演示行走、上楼和摸头。原帖另列 ZipZipPipe 与上善无形的 2D 设计署名。",
+        "en": "夜空梦游 demonstrates a reconstructed indoor scan in Unity with Mzkagami’s blue Whale Girl model walking, climbing stairs and receiving a head pat. The upload credits ZipZipPipe and 上善无形 for the 2D designs.",
+        "ja": "夜空梦游 が室内スキャンを Unity に再構築し、Mzkagami のクジラ娘モデルで歩行・階段・頭なでを実演。2D デザインは ZipZipPipe と上善无形 に帰属。"
+      },
+      "rights": {
+        "zh": "提供原投稿与封面链接。角色形象、画面、音乐及其他素材按对应权利方声明使用。",
+        "en": "Links to the original upload and its cover. Character art, visuals, music and other material follow the rights holders’ terms.",
+        "ja": "元投稿とカバー画像へのリンクを掲載。キャラクター画像、映像、音楽などは各権利者の条件に従います。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "夜空梦游",
+          "url": "https://space.bilibili.com/702252"
+        },
+        {
+          "role": "credited-character-origin",
+          "title": "上善无形 · 鲸鱼娘原作",
+          "url": "https://www.bilibili.com/opus/1231977657712771073"
+        },
+        {
+          "role": "credited-character-designer",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "project-source",
+          "title": "HomeSpatial / Restruct",
+          "url": "https://github.com/HomeSpatial/restruct"
+        },
+        {
+          "role": "credited-model",
+          "title": "Mzkagami · Big Fat Blue Fish",
+          "url": "https://booth.pm/en/items/8777527"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-01",
+      "publicationDate": "2026-11-07",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-01/homespatial-whale-room-reconstruction.json",
+        "sha256": "f6273729898f38115a5d8566bca7cff8d53d23bfbc6cb08c9fc372dabca28a20",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-01T13:12:47.967Z",
+        "httpStatus": 200,
+        "scope": "Bilibili view metadata and the original upload cover verify the public source. Attribution follows the uploader’s description and the linked primary pages when available."
       }
     }
   ],

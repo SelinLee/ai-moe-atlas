@@ -1,0 +1,39 @@
+{
+  "url": "https://www.bilibili.com/video/BV1s61XzREjM/",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-01T13:12:52.290Z",
+  "scope": "Bilibili view metadata verifies the video, uploader, publication time and cumulative likes. The original upload cover was checked by SHA-256.",
+  "officialVideo": {
+    "bvid": "BV1s61XzREjM",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1s61XzREjM",
+    "observedAt": "2026-12-01T13:12:52.290Z",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "玩偶小队在偷偷摘组长的菜",
+    "publisher": "Mistral法棍猫在运营",
+    "publisherId": 9126506,
+    "pubdate": 1796042649,
+    "publicationDate": "2026-11-30",
+    "likes": 18,
+    "sourceSha256": "629a7f079d7b5fb79ad30ec880190dd1777b50229afe3497e155a4fa7936c2d9",
+    "duration": 53,
+    "coverUrl": "https://i1.hdslb.com/bfs/archive/217a71b3fa3c2c701b86bb0e77ab69f5fca4a244.jpg"
+  },
+  "descriptionSha256": "662eeeed27b788caaf8b7b5b62c87fdceab30caba34b3c77042a59ee6a2088bd",
+  "cover": {
+    "url": "https://i1.hdslb.com/bfs/archive/217a71b3fa3c2c701b86bb0e77ab69f5fca4a244.jpg",
+    "sha256": "f8c5ce1e047466668c274384380ce400a2bb0c846a4a20913182608b8ef10329",
+    "bytes": 81931,
+    "width": 1080,
+    "height": 607,
+    "observedAt": "2026-12-01T13:13:46.419Z"
+  },
+  "discovery": [
+    {
+      "url": "https://search.bilibili.com/zh-Hans/all?keyword=DeepSeek%20Claude%20%E5%B0%8F%E5%89%A7%E5%9C%BA&order=pubdate",
+      "observedAt": "2026-12-01T13:12:18.131Z",
+      "htmlSha256": "4018bb01182d786a754314ba0ebc93313af25ea70aaee671e2e43a392cbf17ed"
+    }
+  ],
+  "credits": []
+}

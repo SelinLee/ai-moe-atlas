@@ -1,0 +1,39 @@
+{
+  "url": "https://www.bilibili.com/video/BV1sVWC6dEFS/",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-01T13:12:46.900Z",
+  "scope": "Bilibili view metadata verifies the video, uploader, publication time and cumulative likes. The original upload cover was checked by SHA-256.",
+  "officialVideo": {
+    "bvid": "BV1sVWC6dEFS",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1sVWC6dEFS",
+    "observedAt": "2026-12-01T13:12:46.900Z",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "第一人称POV｜我在废土世界捡到一只大肥鱼",
+    "publisher": "安第斯脑浪",
+    "publisherId": 3690991538146163,
+    "pubdate": 1794632089,
+    "publicationDate": "2026-11-14",
+    "likes": 1025,
+    "sourceSha256": "cc8dfe68049b0ed3ad5d527e096f6569280d0f21a702f4944b9154b755a65fb2",
+    "duration": 116,
+    "coverUrl": "https://i1.hdslb.com/bfs/archive/d39ea01f376447eb6a175fce3ceb741a471ca3dc.jpg"
+  },
+  "descriptionSha256": "8bb97249a4edf940f11e14e83e472edb6a8d8730ee9ae491946cceb9142a0448",
+  "cover": {
+    "url": "https://i1.hdslb.com/bfs/archive/d39ea01f376447eb6a175fce3ceb741a471ca3dc.jpg",
+    "sha256": "578f222e04496c79c77cd4532b2121c88322019fc3ce5280ff2056ef4a33670c",
+    "bytes": 632061,
+    "width": 2560,
+    "height": 1440,
+    "observedAt": "2026-12-01T13:13:45.550Z"
+  },
+  "discovery": [
+    {
+      "url": "https://search.bilibili.com/zh-Hans/all?keyword=%E9%B2%B8%E9%B1%BC%E5%A8%98%20%E5%8A%A8%E7%94%BB%20%E4%BA%8C%E5%88%9B&order=pubdate",
+      "observedAt": "2026-12-01T13:12:15.172Z",
+      "htmlSha256": "08fe697b60c4c2eb57de79a2f3bc792ad76be749f7a693253f86623a6314292a"
+    }
+  ],
+  "credits": []
+}

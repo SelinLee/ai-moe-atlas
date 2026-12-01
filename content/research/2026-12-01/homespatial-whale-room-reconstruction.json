@@ -1,0 +1,103 @@
+{
+  "url": "https://www.bilibili.com/video/BV1JA476EEKU/",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-01T13:12:47.967Z",
+  "scope": "Bilibili view metadata and the original upload cover verify the public source. Attribution follows the uploader’s description and the linked primary pages when available.",
+  "officialVideo": {
+    "bvid": "BV1JA476EEKU",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1JA476EEKU",
+    "observedAt": "2026-12-01T13:12:47.967Z",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "把真实房间扫描变成结构化3D场景，再放只大肥鱼进去爬楼梯 ｜HomeSpatial 结构化重建实验",
+    "publisher": "夜空梦游",
+    "publisherId": 702252,
+    "pubdate": 1794027290,
+    "publicationDate": "2026-11-07",
+    "likes": 5,
+    "sourceSha256": "eecb084b0a78cc7bb8692eadd26bc9166451a0bb9baa7d171710cddd4d475b28",
+    "duration": 88,
+    "coverUrl": "https://i0.hdslb.com/bfs/archive/f50834ca7f5051afc45c4430198a2af9f9546598.jpg"
+  },
+  "descriptionSha256": "96998232d0f909935ab370dfe0fe3c9f43a1bd1886cfbc2f12b210a9cc17ebc6",
+  "cover": {
+    "url": "https://i0.hdslb.com/bfs/archive/f50834ca7f5051afc45c4430198a2af9f9546598.jpg",
+    "sha256": "9ae219bb613094fda3c3f0b5df08505067f00dfb86f7b40f54221924685bf5d1",
+    "bytes": 135646,
+    "width": 1672,
+    "height": 940,
+    "observedAt": "2026-12-01T13:13:49.905Z"
+  },
+  "discovery": [
+    {
+      "url": "https://search.bilibili.com/zh-Hans/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E4%B8%89%E7%BB%B4%20%E7%BF%BB%E5%94%B1&order=pubdate",
+      "observedAt": "2026-12-01T13:12:16.597Z",
+      "htmlSha256": "b69e112f6fb7f23cdc123c0d8d351993e85df0af48129d8f508fffe9541c4f04"
+    }
+  ],
+  "supportingSources": [
+    {
+      "url": "https://booth.pm/en/items/8777527",
+      "finalUrl": "https://booth.pm/en/items/8777527",
+      "httpStatus": 200,
+      "observedAt": "2026-12-01T13:14:14.908Z",
+      "htmlSha256": "f6a0164b6c169956fdb82f0f1c26ad7ed38a84f3fea2e4205111d9374bf022ca",
+      "title": "【FREE 3D Model】Big Fat Blue Fish / 【無料3Dモデル】青くて太ったお魚 / 「蓝色大肥鱼」 - Mzkagami - BOOTH",
+      "canonical": "https://booth.pm/ja/items/8777527",
+      "headings": [
+        "【FREE 3D Model】Big Fat Blue Fish / 【無料3Dモデル】青くて太ったお魚 / 「蓝色大肥鱼」",
+        "【Warudo】",
+        "【VRC】",
+        "Terms of use"
+      ],
+      "credits": [
+        "Mzkagami",
+        "BigFatBlueFish-Warudo_Mzkagami",
+        "BigFatBlueFish-Warudo_Mzkagami.zip",
+        "BigFatBlueFish_v1.1_Mzkagami",
+        "BigFatBlueFish_v1.1_Mzkagami.zip",
+        "Model Author: Mzkagami",
+        "2D Design: ZipZipPipe, 上善无形",
+        "X：@mzkagami",
+        "Email: mzkagami@zohomail.cn",
+        "Mzkagami",
+        "Mzkagami",
+        "Mzkagami",
+        "Mzkagami",
+        "Mzkagami",
+        "Mzkagami"
+      ]
+    },
+    {
+      "url": "https://github.com/HomeSpatial/restruct",
+      "finalUrl": "https://github.com/HomeSpatial/restruct",
+      "httpStatus": 200,
+      "observedAt": "2026-12-01T13:14:20.665Z",
+      "htmlSha256": "6818e51b8490a4bad822ac1416fc9784d10e5850c197147259bfa183af326608",
+      "title": "GitHub - HomeSpatial/restruct: Tools for turning indoor scans into editable, structured 3D scenes. · GitHub",
+      "headings": [
+        "Navigation Menu",
+        "Repository navigation",
+        "About",
+        "Latest commit"
+      ],
+      "credits": [
+        "HomeSpatial",
+        "Use Python 3.11–3.12. Install Blender separately; the current integration validation uses 5.1.2. After cloning HomeSpatial/restruct, run these commands from the repository root:",
+        "The project is Restruct, the Python distribution is homespatial-restruct, the command is restruct, and the Python module is indoor_recon. Install from source for now; there is no PyPI release of this project. The existing restruct package on PyPI is a different project."
+      ]
+    }
+  ],
+  "credits": [
+    {
+      "role": "credited-character-origin",
+      "title": "上善无形 · 鲸鱼娘原作",
+      "url": "https://www.bilibili.com/opus/1231977657712771073"
+    },
+    {
+      "role": "credited-character-designer",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    }
+  ]
+}

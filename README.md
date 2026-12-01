@@ -34,7 +34,7 @@
 [GLM 狐娘 · ZCode 版](https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md) · [Claude 娘「小克」· deslop 写作卡](https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md) · [DeepSeek 大肥鱼 · QQ 聊天版](https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md)
 
 <!-- category-picks:songs -->
-**[🎵 歌曲](#songs)** · 303 首曲目\
+**[🎵 歌曲](#songs)** · 304 首曲目\
 [人是猫 · 大肥鱼翻唱](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [我的悲伤是水做的 · 白龙娘重绘](https://www.bilibili.com/video/BV14Cnu64ErL/) · [DeepSeek 与 GPT · 催眠师](https://www.bilibili.com/video/BV1a84G6sEu6/)
 
 <!-- category-picks:stickers -->
@@ -50,7 +50,7 @@
 [AI GIRLS · 初见 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ ·《吉田的万圣节》](https://note.com/chatgpt_ysd/n/n43469edeace1) · [カワムラ · Gemini 的自主决定权](https://note.com/chatgpt_ysd/n/na1af2456310d)
 
 <!-- category-picks:animations -->
-**[🎬 动画与视频二创](#animations)** · 2358 条记录\
+**[🎬 动画与视频二创](#animations)** · 2374 条记录\
 [如果聊天窗口就是她的整个世界](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大肥鱼的合租日常 · 第二季 1–6 集合集](https://www.bilibili.com/video/BV14F1uzPEPH/) · [第十一夜 · 不情愿的龙](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
@@ -58,7 +58,7 @@
 [dsh-TUI · Deepy 像素鲸鱼](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D 编程桌宠](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Kimi 娘 · Windows 任务提醒桌宠](https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md)
 
 <!-- category-picks:sources -->
-**[📚 作者作品与出处](#sources)** · 366 条来源\
+**[📚 作者作品与出处](#sources)** · 368 条来源\
 [上善无形 · 鲸鱼娘原作](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini 家族合照](https://www.bilibili.com/opus/1273349110528737288) · [カワムラ · ヨシコ出图对照](https://note.com/chatgpt_ysd/n/n8f944ccfc36e)
 
 <a id="references"></a>
@@ -595,6 +595,10 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 后续两批为 10 个已收录的作者出处补上原帖配图，其中包括 せんぴび 博客中的两张设定图。 [せんぴび · ぷれきし](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#senpibi-perplexity-prekishi-original) · [GitHub 原帖核对](content/research/2026-12-01/further-creator-submission-images.json) · [GitHub 与博客原图核对](content/research/2026-12-01/github-and-hatena-original-artwork-review.json)
 
 复查 125 条已入榜作品和 17 条缺数候选。100 条作品获得新点赞，25 条沿用上次有效观测，17 条候选仍待核。按账号 ID 核实了 3 位投稿者的新显示名。 [首轮复查](content/research/2026-12-01/bilibili-cumulative-likes-older-ranked-and-pending.json) · [后续复查](content/research/2026-12-01/bilibili-cumulative-likes-older-ranked-followup.json)
+
+为水原镜的 MMD 模型补上配布演示封面，为 GPT 白紫龙娘 macOS 移植版和 Claudia 桌宠补上随包立绘与项目图标。三项均可查看封面出处。 [水原镜 · MMD 配布演示](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#mizuhara-fat-fish-mmd) · [Claudia · 桌宠图标](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#kirito-claudia-desktop-pet) · [图件核对](content/research/2026-12-01/model-demo-and-desktop-artwork-review.json)
+
+补录 16 条附累计点赞和原封面的二创，包括《求生吧！蓝色大肥鱼》前两集和《魔鱼之旅》。另补两条创作出处，歌曲页通过 Lantis 官方 MV 链接到上田麗奈的《リテラチュア》原曲。 [《求生吧！蓝色大肥鱼》第 1 集](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1k9yazae1h) · [《リテラチュア》](https://selinlee.github.io/ai-moe-atlas/zh/songs/#literature-reina-ueda) · [点赞快照](content/research/2026-12-01/bilibili-cumulative-likes-curated-stories-and-covers.json)
 
 新增 LingChat 等 3 个项目，并将棉花糖词条更新到 v1.0.0 的独立渲染舞台。 [LingChat](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#lingchat-interactive-story-companion) · [棉花糖 v1.0.0](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#dsh-desktop-petbox)
 

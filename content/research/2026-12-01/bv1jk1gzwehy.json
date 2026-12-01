@@ -1,0 +1,48 @@
+{
+  "url": "https://www.bilibili.com/video/BV1jk1gzWEhy/",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-01T13:12:45.948Z",
+  "scope": "Bilibili view metadata verifies the video, uploader, publication time and cumulative likes. The original upload cover was checked by SHA-256.",
+  "officialVideo": {
+    "bvid": "BV1jk1gzWEhy",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jk1gzWEhy",
+    "observedAt": "2026-12-01T13:12:45.948Z",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "大小姐，你搁这儿带货来了？《求生吧！蓝色大肥鱼》第二集【自制AI动画】",
+    "publisher": "忘了退货",
+    "publisherId": 3493270426486789,
+    "pubdate": 1795922700,
+    "publicationDate": "2026-11-29",
+    "likes": 3754,
+    "sourceSha256": "9f1cca81c57c84e6b392ca191214d7bda559d2c83290c8a46c7eb4425b970317",
+    "duration": 757,
+    "coverUrl": "https://i2.hdslb.com/bfs/archive/2946e2cd5af55c241e90bc5eaf0fcac7b5dc3f53.jpg"
+  },
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "cover": {
+    "url": "https://i2.hdslb.com/bfs/archive/2946e2cd5af55c241e90bc5eaf0fcac7b5dc3f53.jpg",
+    "sha256": "711dd0dfefdc6b08b1ff5c983559cf5e9b724fd112b6cd72d3884cc34f050d12",
+    "bytes": 129403,
+    "width": 1590,
+    "height": 894,
+    "observedAt": "2026-12-01T13:13:41.748Z"
+  },
+  "discovery": [
+    {
+      "url": "https://search.bilibili.com/zh-Hans/all?keyword=%E9%B2%B8%E9%B1%BC%E5%A8%98%20%E5%8A%A8%E7%94%BB%20%E4%BA%8C%E5%88%9B&order=pubdate",
+      "observedAt": "2026-12-01T13:12:15.172Z",
+      "htmlSha256": "08fe697b60c4c2eb57de79a2f3bc792ad76be749f7a693253f86623a6314292a"
+    }
+  ],
+  "creatorCollection": {
+    "url": "https://space.bilibili.com/3493270426486789/lists/9630696?type=season",
+    "id": 9630696,
+    "title": "求生吧！蓝色大肥鱼",
+    "listedTitle": "还不快说谢谢千姐(￣y▽￣)~*《求生吧！蓝色大肥鱼》第二集【自制AI动画】",
+    "sourceRequest": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jk1gzWEhy",
+    "observedAt": "2026-12-01T13:13:51.169Z",
+    "sourceSha256": "688dccebe5232768ea2730c2528a08f64ef91a8247265916c4e3122a16b03ed9"
+  },
+  "credits": []
+}

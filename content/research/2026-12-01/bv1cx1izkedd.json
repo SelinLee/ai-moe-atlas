@@ -1,0 +1,39 @@
+{
+  "url": "https://www.bilibili.com/video/BV1CX1izkEdD/",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-01T13:12:50.211Z",
+  "scope": "Bilibili view metadata verifies the video, uploader, publication time and cumulative likes. The original upload cover was checked by SHA-256.",
+  "officialVideo": {
+    "bvid": "BV1CX1izkEdD",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1CX1izkEdD",
+    "observedAt": "2026-12-01T13:12:50.211Z",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "千万别让大肥鱼去吃自助，吃到膨胀滚下山",
+    "publisher": "Mistral法棍猫在运营",
+    "publisherId": 9126506,
+    "pubdate": 1796130088,
+    "publicationDate": "2026-12-01",
+    "likes": 4,
+    "sourceSha256": "5abbd2244769d5e86d24c855d30ce78bbf1a1e95b671f2e76dcd7b90660d7b6a",
+    "duration": 57,
+    "coverUrl": "https://i0.hdslb.com/bfs/archive/a3d4049b743fdd114a3d86f7de54dbf4b1233e7b.jpg"
+  },
+  "descriptionSha256": "04a16425b26c82ba15c7887b83c2e4dde889be9c8ae9f69d0e1c90b10e1f6434",
+  "cover": {
+    "url": "https://i0.hdslb.com/bfs/archive/a3d4049b743fdd114a3d86f7de54dbf4b1233e7b.jpg",
+    "sha256": "f5f3538b018c309cf137e1c3c489de774b4769de9e35e10f06359163caa44541",
+    "bytes": 36013,
+    "width": 1080,
+    "height": 607,
+    "observedAt": "2026-12-01T13:13:45.531Z"
+  },
+  "discovery": [
+    {
+      "url": "https://search.bilibili.com/zh-Hans/all?keyword=DeepSeek%20Claude%20%E5%B0%8F%E5%89%A7%E5%9C%BA&order=pubdate",
+      "observedAt": "2026-12-01T13:12:18.131Z",
+      "htmlSha256": "4018bb01182d786a754314ba0ebc93313af25ea70aaee671e2e43a392cbf17ed"
+    }
+  ],
+  "credits": []
+}

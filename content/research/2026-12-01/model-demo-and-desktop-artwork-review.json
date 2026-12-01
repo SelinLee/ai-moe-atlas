@@ -1,0 +1,122 @@
+{
+  "scope": "Original published preview links for one collected model and two collected desktop projects. File hashes identify the published renditions. The record retains each creator credit and its artwork-specific usage terms.",
+  "distributionVideo": {
+    "method": "isolated-headless-google-chrome",
+    "publication": "https://www.aplaybox.com/details/model/j9z4quaACJV1",
+    "sourceUrl": "https://www.bilibili.com/video/BV1tD4X6AE7Q/",
+    "publisher": "水原镜",
+    "publisherId": 319625783,
+    "bvid": "BV1tD4X6AE7Q",
+    "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tD4X6AE7Q",
+    "title": "【MMD模型配布】蓝色大肥鱼",
+    "sourceSha256": "3f93fb807f57ab9a50a28ffafe7754a6d2129ef039a508a2d856c836dff6a428",
+    "descriptionSha256": "051393a5b70e1b6b3658b4c7ed869505edeaa79b8cc5fab150cd788c4e118fb4",
+    "observedAt": "2026-12-01T12:57:59.668Z",
+    "publishedAt": "2026-08-30T08:30:00.000Z",
+    "originalEvidence": {
+      "path": "content/research/2026-11-07/mizuhara-fat-fish-mmd.json",
+      "sha256": "909a856b35409651e98b159bdbd2efd461471babe9e10667af47a3e63eeba65e",
+      "kind": "browser-metadata-extract"
+    },
+    "credits": {
+      "model": "水原镜",
+      "conversionAndRigging": "耶栗Yaki",
+      "videoRendering": "夏紫瞳",
+      "characterDesignReferences": [
+        "ZipZipPipe",
+        "上善无形"
+      ]
+    },
+    "image": {
+      "url": "https://i1.hdslb.com/bfs/archive/2d67228514605c6b5969087b9eed1c8c796608dc.jpg",
+      "sha256": "7ff384ede47eb006325676c8d4d3299fe8647c18fa4628d8b03cf6a1a817a6f0",
+      "bytes": 46758,
+      "width": 871,
+      "height": 490,
+      "observedAt": "2026-12-01T12:58:23.719Z"
+    }
+  },
+  "projects": [
+    {
+      "id": "nishenzhishun-codex-dragon-macos",
+      "publication": "https://github.com/nishenzhishun/codex-dragon-pet-macos/blob/97886c7fdb70eb33c83da88f78e1ea3f67b58360/README.md",
+      "publisher": "nishenzhishun",
+      "commit": "97886c7fdb70eb33c83da88f78e1ea3f67b58360",
+      "kind": "project-preview",
+      "observedAt": "2026-12-01T13:02:44.224Z",
+      "document": {
+        "path": "README-CODEX-DRAGON.md",
+        "url": "https://github.com/nishenzhishun/codex-dragon-pet-macos/blob/97886c7fdb70eb33c83da88f78e1ea3f67b58360/README-CODEX-DRAGON.md",
+        "rawUrl": "https://raw.githubusercontent.com/nishenzhishun/codex-dragon-pet-macos/97886c7fdb70eb33c83da88f78e1ea3f67b58360/README-CODEX-DRAGON.md",
+        "gitBlob": "e35a1ccc40d92e2dba093915212515d714500e77",
+        "sha256": "b545f9409ee719b746c83b39fd397f800b64ed40ffc66fc7b0c98f2f81afc0e0"
+      },
+      "declaration": "- 最终图片：`assets/gpt-dragon.png`，1254 x 1254，带透明通道。新版更大头、更圆脸、粗紫色勾线；旧版保留在 `assets/gpt-dragon-v1.png`。",
+      "image": {
+        "path": "assets/gpt-dragon.png",
+        "url": "https://raw.githubusercontent.com/nishenzhishun/codex-dragon-pet-macos/97886c7fdb70eb33c83da88f78e1ea3f67b58360/assets/gpt-dragon.png",
+        "gitBlob": "3ead234c9a5fb378bc320d1f21c76526b9153f42",
+        "sha256": "9b1d14519c775d471041f24b3c429654d4bf3217839cbbf85190c9ccbd2fa706",
+        "bytes": 1361190,
+        "width": 1254,
+        "height": 1254
+      },
+      "originalEvidence": {
+        "path": "content/research/2026-11-27/nishenzhishun-codex-dragon-macos.json",
+        "sha256": "366815ffa76b354ae9462a7b738d2f09577ade2bf6b1bb22396e8d0ae71f9d70",
+        "kind": "browser-metadata-extract"
+      },
+      "upstream": [
+        {
+          "role": "direct-upstream-release",
+          "title": "rattlesdike · v1.1.0",
+          "url": "https://github.com/rattlesdike/codex-dragon-pet-share/releases/tag/v1.1.0"
+        }
+      ],
+      "note": "The macOS README credits the Windows v1.1.0 release by rattlesdike. The pinned release documentation identifies the bundled white-and-purple dragon rendition. Artwork rights follow the supplied notices."
+    },
+    {
+      "id": "kirito-claudia-desktop-pet",
+      "publication": "https://github.com/kirito1207/claudia-pet/blob/f955f848489d8e40d1f6c57504a3e2b7342173f4/README.md",
+      "publisher": "kirito1207",
+      "commit": "f955f848489d8e40d1f6c57504a3e2b7342173f4",
+      "kind": "project-icon",
+      "observedAt": "2026-12-01T13:03:30.108Z",
+      "document": {
+        "path": "icon/README.md",
+        "url": "https://github.com/kirito1207/claudia-pet/blob/f955f848489d8e40d1f6c57504a3e2b7342173f4/icon/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/kirito1207/claudia-pet/f955f848489d8e40d1f6c57504a3e2b7342173f4/icon/README.md",
+        "gitBlob": "c75f2ea2036ba266ca5d0c3f2af00f17aa1b7d3a",
+        "sha256": "c5fbd1fb07d5c5ec5df08742b69bb7755e7528835126861f55051de623ea4cb4"
+      },
+      "declaration": "- AppIcon.png：透明原图。",
+      "image": {
+        "path": "icon/AppIcon.png",
+        "url": "https://raw.githubusercontent.com/kirito1207/claudia-pet/f955f848489d8e40d1f6c57504a3e2b7342173f4/icon/AppIcon.png",
+        "gitBlob": "33a2317d54d573f8a5d773b7f367ae2974af2c24",
+        "sha256": "c0be579cc4ca70b9fd848314972a465ca32d74d3451a929f486df6bfade98fcb",
+        "bytes": 2132321,
+        "width": 1254,
+        "height": 1254
+      },
+      "originalEvidence": {
+        "path": "content/research/2026-11-26/kirito-claudia-desktop-pet.json",
+        "sha256": "34079b3e74c07239d69a9af84c348308eb66b358eebeab0e2336a5476bce8168",
+        "kind": "browser-metadata-extract"
+      },
+      "upstream": [
+        {
+          "role": "upstream",
+          "title": "CrossPet",
+          "url": "https://github.com/lokicorvus/crosspet"
+        },
+        {
+          "role": "upstream-animation",
+          "title": "aboutme-pets",
+          "url": "https://github.com/hunmer/aboutme-pets"
+        }
+      ],
+      "note": "The pinned icon documentation credits the CrossPet character and the project’s Claudia holding Clawd illustration as references. It records an image_gen adaptation and CC BY-NC-SA 4.0 for the icon."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "url": "https://www.bilibili.com/video/BV12k1RzwESs/",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-01T13:12:51.193Z",
+  "scope": "Bilibili view metadata verifies the video, uploader, publication time and cumulative likes. The original upload cover was checked by SHA-256.",
+  "officialVideo": {
+    "bvid": "BV12k1RzwESs",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV12k1RzwESs",
+    "observedAt": "2026-12-01T13:12:51.193Z",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "ChatGPT四周年生日小剧场",
+    "publisher": "Gemini_Bot",
+    "publisherId": 3546823618726359,
+    "pubdate": 1796054541,
+    "publicationDate": "2026-12-01",
+    "likes": 118,
+    "sourceSha256": "ea470f3bb8f38f8b482370bfd166cbc3d4028513741ba691ecb00adc4981616d",
+    "duration": 115,
+    "coverUrl": "https://i1.hdslb.com/bfs/archive/a175dc90a135e54fdd1f20e54ad20c09e8f1dcb9.jpg"
+  },
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "cover": {
+    "url": "https://i1.hdslb.com/bfs/archive/a175dc90a135e54fdd1f20e54ad20c09e8f1dcb9.jpg",
+    "sha256": "73d40be2bfccf01c39c3c79159f862519502d3497d1d59bd773cca2efd0e0034",
+    "bytes": 358914,
+    "width": 1920,
+    "height": 1080,
+    "observedAt": "2026-12-01T13:13:48.514Z"
+  },
+  "discovery": [
+    {
+      "url": "https://search.bilibili.com/zh-Hans/all?keyword=DeepSeek%20Claude%20%E5%B0%8F%E5%89%A7%E5%9C%BA&order=pubdate",
+      "observedAt": "2026-12-01T13:12:18.131Z",
+      "htmlSha256": "4018bb01182d786a754314ba0ebc93313af25ea70aaee671e2e43a392cbf17ed"
+    }
+  ],
+  "credits": []
+}

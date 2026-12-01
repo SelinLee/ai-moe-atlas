@@ -1,0 +1,39 @@
+{
+  "url": "https://www.bilibili.com/video/BV1uPsb68EWK/",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-01T13:12:45.984Z",
+  "scope": "Bilibili view metadata verifies the video, uploader, publication time and cumulative likes. The original upload cover was checked by SHA-256.",
+  "officialVideo": {
+    "bvid": "BV1uPsb68EWK",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1uPsb68EWK",
+    "observedAt": "2026-12-01T13:12:45.984Z",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "我家这条鲸鱼，怎么越看越像猫？",
+    "publisher": "ChatGPT龙娘驾到",
+    "publisherId": 3493086747429106,
+    "pubdate": 1795078820,
+    "publicationDate": "2026-11-19",
+    "likes": 1152,
+    "sourceSha256": "b9fc1476c4d4bfd5fd82a1dc06459a19d5f5b7183d9f21d156a429c121c1d9fd",
+    "duration": 45,
+    "coverUrl": "https://i2.hdslb.com/bfs/archive/622dc9c474403e80cee81faedd4ce727e9d28737.jpg"
+  },
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "cover": {
+    "url": "https://i2.hdslb.com/bfs/archive/622dc9c474403e80cee81faedd4ce727e9d28737.jpg",
+    "sha256": "1eba9ab27de343d31fb7f5c624831f212ca7b04501c78fe939cacc84b4f3b2d8",
+    "bytes": 824269,
+    "width": 2560,
+    "height": 1440,
+    "observedAt": "2026-12-01T13:13:44.193Z"
+  },
+  "discovery": [
+    {
+      "url": "https://search.bilibili.com/zh-Hans/all?keyword=%E9%B2%B8%E9%B1%BC%E5%A8%98%20%E5%8A%A8%E7%94%BB%20%E4%BA%8C%E5%88%9B&order=pubdate",
+      "observedAt": "2026-12-01T13:12:15.172Z",
+      "htmlSha256": "08fe697b60c4c2eb57de79a2f3bc792ad76be749f7a693253f86623a6314292a"
+    }
+  ],
+  "credits": []
+}

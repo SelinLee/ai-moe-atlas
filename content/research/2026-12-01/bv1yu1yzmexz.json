@@ -1,0 +1,39 @@
+{
+  "url": "https://www.bilibili.com/video/BV1YU1YzmEXZ/",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-01T13:12:50.093Z",
+  "scope": "Bilibili view metadata verifies the video, uploader, publication time and cumulative likes. The original upload cover was checked by SHA-256.",
+  "officialVideo": {
+    "bvid": "BV1YU1YzmEXZ",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YU1YzmEXZ",
+    "observedAt": "2026-12-01T13:12:50.093Z",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "当 ChatGPT、Claude、DeepSeek、Gemini 变成美少女住进我家，你选哪一位？【AI动画】",
+    "publisher": "SolisAube",
+    "publisherId": 669093374,
+    "pubdate": 1796099571,
+    "publicationDate": "2026-12-01",
+    "likes": 98,
+    "sourceSha256": "2f1b5aeb567e09abda72ec4a42c6ab3979a05ccf4eea65181997442e1f14d0ff",
+    "duration": 51,
+    "coverUrl": "https://i1.hdslb.com/bfs/archive/a5f6cf589c7a7cdd3cca0fd0e2ad852a6a27957e.jpg"
+  },
+  "descriptionSha256": "a1b8923d7bfb386f296be37a19ae6f9fad2133a9cd89bac7b19a64ed32aa4f33",
+  "cover": {
+    "url": "https://i1.hdslb.com/bfs/archive/a5f6cf589c7a7cdd3cca0fd0e2ad852a6a27957e.jpg",
+    "sha256": "4d65b3cebd6d2860a8e1ee4ae43a2aa7664716caa6e029adc16aeb3350a75359",
+    "bytes": 355470,
+    "width": 1448,
+    "height": 814,
+    "observedAt": "2026-12-01T13:13:46.796Z"
+  },
+  "discovery": [
+    {
+      "url": "https://search.bilibili.com/zh-Hans/all?keyword=DeepSeek%20Claude%20%E5%B0%8F%E5%89%A7%E5%9C%BA&order=pubdate",
+      "observedAt": "2026-12-01T13:12:18.131Z",
+      "htmlSha256": "4018bb01182d786a754314ba0ebc93313af25ea70aaee671e2e43a392cbf17ed"
+    }
+  ],
+  "credits": []
+}

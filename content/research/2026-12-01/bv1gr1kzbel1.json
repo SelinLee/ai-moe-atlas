@@ -1,0 +1,106 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Gr1KzBEL1/",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-01T13:05:41.371Z",
+  "scope": "Bilibili view metadata verifies the video, uploader, publication time and cumulative likes. The original upload cover was checked by SHA-256.",
+  "officialVideo": {
+    "bvid": "BV1Gr1KzBEL1",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Gr1KzBEL1",
+    "observedAt": "2026-12-01T13:05:41.371Z",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "《魔鱼之旅》｜大肥鱼翻唱《魔女之旅》OP × GPT-6.2 Astra 动画制作",
+    "publisher": "DeepSeek大肥鱼摸鱼中",
+    "publisherId": 1877622130,
+    "pubdate": 1795838287,
+    "publicationDate": "2026-11-28",
+    "likes": 159,
+    "sourceSha256": "69e4e3e4f5b9f9513416a76b3c9af6fafc80bd947f9e18535fbf6233198d5a02",
+    "duration": 241,
+    "coverUrl": "https://i2.hdslb.com/bfs/archive/25b305a473f815eceba7a01af4fd4ca168985875.png"
+  },
+  "descriptionSha256": "e8253cc0ee08c5dc6dee803342c2e3e67c8906f71c8ffb94cd2a2f92188223a2",
+  "cover": {
+    "url": "https://i2.hdslb.com/bfs/archive/25b305a473f815eceba7a01af4fd4ca168985875.png",
+    "sha256": "3d32698de416a6325e022c57981f7911f72e9e906ed4a283a8e3abeb00cd3fb2",
+    "bytes": 2399132,
+    "width": 1664,
+    "height": 936,
+    "observedAt": "2026-12-01T13:05:58.574Z"
+  },
+  "discovery": [
+    {
+      "url": "https://search.bilibili.com/zh-Hans/all?keyword=DeepSeek%E5%A4%A7%E8%82%A5%E9%B1%BC%E6%91%B8%E9%B1%BC%E4%B8%AD&order=pubdate",
+      "observedAt": "2026-12-01T13:12:19.802Z",
+      "htmlSha256": "9139b7cb720c23ab22f7267f42f299db0154302354a76786e084fa1957a4ede7"
+    }
+  ],
+  "songSource": {
+    "songId": "literature-reina-ueda",
+    "title": "リテラチュア",
+    "artist": "上田麗奈",
+    "lyricsAndComposition": "RIRIKO",
+    "arrangement": "伊藤 賢",
+    "releaseDate": "2020-10-21",
+    "originalMusic": {
+      "publication": "https://www.youtube.com/watch?v=ufLKDNlLrAQ",
+      "videoId": "ufLKDNlLrAQ",
+      "snapshotUrl": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DufLKDNlLrAQ&format=json",
+      "observedAt": "2026-12-01T13:10:32.840Z",
+      "httpStatus": 200,
+      "sourceSha256": "ac0a488d79319d4e377b106504f6793c05ee61b270544ef88acad36c38df61a8",
+      "title": "上田麗奈「リテラチュア」 MUSIC VIDEO",
+      "publisher": "Lantis Channel",
+      "publisherUrl": "https://www.youtube.com/@Lantis",
+      "imageUrl": "https://i.ytimg.com/vi/ufLKDNlLrAQ/hqdefault.jpg",
+      "imageObservedAt": "2026-12-01T13:10:34.479Z",
+      "imageHttpStatus": 200,
+      "sha256": "f06a661d347d9f2cd5464f4d2e092ebfc08edf0f4fd60c6783e61a9bc45c912d",
+      "bytes": 8076,
+      "width": 480,
+      "height": 360
+    },
+    "sourcePages": [
+      {
+        "url": "https://reinaueda.lantis.jp/info.html",
+        "finalUrl": "https://reinaueda.lantis.jp/info.html",
+        "title": "上田麗奈 Lantis Official Site",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T13:12:12.093Z",
+        "htmlSha256": "80d63f4c3f50dd556ab2744ee8299c0e4baa23a3403b2b5e603777d33aa2995b",
+        "lines": [],
+        "officialVideo": [
+          "https://www.youtube.com/embed/ufLKDNlLrAQ?rel=0"
+        ]
+      },
+      {
+        "url": "https://reinaueda.lantis.jp/disco.html",
+        "finalUrl": "https://reinaueda.lantis.jp/disco.html",
+        "title": "上田麗奈 Lantis Official Site",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T13:06:36.119Z",
+        "htmlSha256": "fe7a6c443412976702753f81f95e914621c198ed2e7f3cd0dc55ffcf514f7311",
+        "lines": [
+          "作詞・作曲：RIRIKO　編曲：Saku",
+          "2020.10.21 2ndSingle「リテラチュア」",
+          "作詞・作曲：RIRIKO　編曲：伊藤 賢"
+        ],
+        "officialVideo": []
+      },
+      {
+        "url": "https://majotabi.jp/",
+        "finalUrl": "https://majotabi.jp/",
+        "title": "TVアニメ『魔女の旅々』公式サイト",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T13:06:38.853Z",
+        "htmlSha256": "9b4a700ac48d074803526719a62d5a29985ac036e85d5996b777bb9c9bd9b857",
+        "lines": [
+          "「リテラチュア」",
+          "上田麗奈（ランティス）"
+        ],
+        "officialVideo": []
+      }
+    ]
+  },
+  "credits": []
+}
