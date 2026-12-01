@@ -630,6 +630,8 @@ Bilibili の合集「おやすみ前のおとぎ話」と「！？Deep？！」�
 
 「Let Me Go, Code」、GPT × Codex の「Wrap Me in Plastic」、千問版「world.execute(me);」、クジラ娘の参考画像など、既存の制作・設定出典7件に画像を追加しました。千問版には作者の公開素材に掲載された原寸 4K カバーを採用しました。前回901〜1000位のうち98件の累計いいね数を更新し、2件は前回の確認値を保持しています。 [画像・クレジット・利用条件](content/research/2026-12-02/creator-project-covers-and-release-materials.json) · [いいねの観測記録](content/research/2026-12-02/bilibili-cumulative-likes-ranks-901-1000.json)
 
+MiMo のウサギメイド、ApprenTice の Gemini ちび猫娘の改変画、Shuyu Yin のクリスマス版 Suno 擬人化に出典画像を追加しました。MiMo のアーカイブ画像は投稿の添付画像とバイト単位で一致し、@Immyxxr の署名を確認しました。前回1001〜1100位のうち98件の累計いいね数を更新し、2件は前回の確認値を保持しています。候補17件は確認待ちです。 [画像と出典](content/research/2026-12-02/mimo-gemini-and-suno-artwork-links.json) · [いいねの観測記録](content/research/2026-12-02/bilibili-cumulative-likes-ranks-1001-1100.json)
+
 LingChat など3件を追加。棉花糖の項目を独自描画ステージの v1.0.0 へ更新。 [LingChat](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#lingchat-interactive-story-companion) · [棉花糖 v1.0.0](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#dsh-desktop-petbox)
 
 デスクトップマスコットとホストを8件追加し、上位15件を再確認。すみっこマスコット、chibi-mcp、初音ミクの画像条件を案内。 [すみっこ · 同梱キャラクター](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#sumikko-mascot-character-parts) · [chibi-mcp · 画像利用条件](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#chibi-mcp-local-machine-mood)

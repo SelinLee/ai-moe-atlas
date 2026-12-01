@@ -280,10 +280,13 @@ try{
     const resource=registry.records.find(record=>record.url===cover.publication);
     const card=page.locator('#'+resource.id);
     assert.equal(await card.locator('.upload-cover-link').textContent(),label+' ↗');
-    assert.equal(await card.locator('.cover-source-link').count(),0);
+    const source=cover.sourceUrl===cover.publication ? undefined : cover.sourceUrl;
+    const sourceLink=card.locator('.cover-source-link');
+    assert.equal(await sourceLink.count(),source ? 1 : 0);
+    if (source) assert.equal(await sourceLink.getAttribute('href'),source);
     const row=directory.find(entry=>entry.sourceHref===cover.publication);
     assert.equal(row.uploadCoverLabel,label);
-    assert.equal(row.uploadCoverSource,undefined);
+    assert.equal(row.uploadCoverSource,source);
   }
   const pinnedArtworkLabels={
     'character-sheet':{zh:'原作设定图',en:'Original character sheet',ja:'作者公開の設定画'},

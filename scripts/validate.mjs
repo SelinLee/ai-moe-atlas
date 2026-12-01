@@ -306,6 +306,15 @@ async function matchesGithubSourceArtwork(cover, record) {
   const retainedDocument=hasRetainedFile(original,[document.rawUrl],document.sourceSha256,document.gitBlobSha,!artwork);
   const retainedImage=hasRetainedFile(original,[image.rawUrl],cover.sha256,cover.imageGitBlob,true);
   if (artwork) {
+    const roster=source.artworkRoster?.text?.match(/^- \[[^\]\n]+\]\((\.\/[\w-]+\/)\)/)?.[1];
+    if (roster && retainedDocument && retainedImage && !cover.sourceUrl && encodedDocument===documentPath) {
+      const folder=new URL(roster,document.rawUrl).href;
+      return image.rawUrl.startsWith(folder) && image.url===blobRoot+cover.assetPath &&
+        record.relations.some(link=>link.role==='creator-file' && link.url===image.url) &&
+        [source.artworkRoster,source.artistEvidence,source.licenseEvidence].every(row=>Number.isSafeInteger(row?.line) && row.line>0) &&
+        source.artistEvidence?.text.includes(record.publisher) &&
+        source.licenseEvidence?.text.includes('CC BY-NC-SA 4.0');
+    }
     const identicalReference=source.identicalReferenceUrl;
     const retainedReference=identicalReference?.startsWith(rawRoot) &&
       isGithubImagePath(identicalReference.slice(rawRoot.length),false) &&
@@ -423,6 +432,7 @@ const publisherArticleImageOrigins = new Map([
   ['https://www.gcores.com', ['https://image.gcores.com']],
   ['https://bookwalker.jp', ['https://c.bookwalker.jp']],
   ['https://zenn.dev', ['https://static.zenn.studio']],
+  ['https://pixai.art', ['https://images-ng.pixai.art']],
 ]);
 
 function matchesRegisteredVideoCover(cover) {
@@ -444,12 +454,15 @@ async function matchesProjectPublication(cover, record) {
     const images='https://img.xn--pssy23gqgbz2d718b.com';
     const asset=`${cover.sha256.slice(0,2)}/${cover.sha256}`;
     const {document,declaration,image}=source;
-    if (cover.sourceRole!=='source-publication' || cover.sourceUrl!==record.url ||
-        !/^https:\/\/xn--pssy23gqgbz2d718b\.com\/works\/[a-z]+\d+\.html$/.test(record.url) ||
+    const direct=cover.sourceRole==='source-publication' && cover.sourceUrl===record.url;
+    const issueArchive=cover.sourceRole==='secondary-index' &&
+      /^https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/issues\/[1-9]\d*$/.test(record.url);
+    if ((!direct && !issueArchive) ||
+        !/^https:\/\/xn--pssy23gqgbz2d718b\.com\/works\/[a-z]+\d+\.html$/.test(cover.sourceUrl) ||
         !['.jpg','.png'].some(ext=>cover.imageUrl===images+'/originals/'+asset+ext) ||
         cover.publisher!==record.publisher || source.id!==record.id ||
         source.earlierEvidence?.path!==record.evidence.path || source.earlierEvidence.sha256!==record.evidence.sha256 ||
-        document.url!==record.url || document.httpStatus!==cover.httpStatus || document.observedAt!==cover.observedAt ||
+        document.url!==cover.sourceUrl || document.httpStatus!==cover.httpStatus || document.observedAt!==cover.observedAt ||
         !document.facts?.author?.texts?.length || !document.facts?.credit?.texts?.length ||
         !document.facts?.license?.url?.startsWith(archive+'/about#') ||
         declaration?.kind!=='archive-original-link' || declaration.url!==cover.imageUrl ||
@@ -458,6 +471,19 @@ async function matchesProjectPublication(cover, record) {
         image.finalUrl!==cover.imageUrl || image.httpStatus!==cover.imageHttpStatus ||
         image.observedAt!==cover.imageObservedAt || image.width!==cover.width || image.height!==cover.height) return false;
     const previous=await readEvidence(record.evidence,resourceRoot);
+    if (issueArchive) {
+      const submission=source.submission;
+      const attachment=submission?.image;
+      return previous.url===record.url && Boolean(previous.indexedArtworkCredit) &&
+        document.facts.credit.texts.includes('@'+previous.indexedArtworkCredit) &&
+        submission?.publication===record.url && submission.account===previous.submitter &&
+        submission.bodySource==='rendered initial issue description' &&
+        digestPattern.test(submission.bodySha256) && digestPattern.test(submission.htmlSha256) &&
+        /^https:\/\/github\.com\/user-attachments\/assets\/[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/i.test(attachment?.url) &&
+        attachment.httpStatus===200 && Number.isFinite(Date.parse(attachment.observedAt)) &&
+        attachment.sha256===cover.sha256 && attachment.bytes===cover.bytes &&
+        attachment.width===cover.width && attachment.height===cover.height;
+    }
     const retainedImage=previous.file??previous.original??previous.standingPortrait;
     return !retainedImage || retainedImage.sourceSha256===cover.sha256;
   }
@@ -469,8 +495,21 @@ async function matchesProjectPublication(cover, record) {
     const final=URL.parse(source.image.finalUrl);
     const declaration=source.declaration;
     const documentImage=URL.parse(declaration?.url);
+    const pixai=page?.origin==='https://pixai.art';
+    if (pixai) {
+      const previous=await readEvidence(record.evidence,resourceRoot);
+      const creator=source.document.creator;
+      const retained=previous.picture;
+      if (previous.url!==record.url || !/^\/artwork\/\d+$/.test(page.pathname) ||
+          creator?.name!==record.publisher || creator.name!==previous.sourceCreator?.name ||
+          creator.url!==previous.sourceCreator?.url || declaration?.kind!=='body-image' ||
+          declaration.url!==cover.imageUrl || source.image.finalUrl!==cover.imageUrl ||
+          !/^https:\/\/images-ng\.pixai\.art\/gi\/orig\/[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/i.test(cover.imageUrl) ||
+          retained?.url!==cover.imageUrl || retained.sourceSha256!==cover.sha256 ||
+          retained.bytes!==cover.bytes || retained.width!==cover.width || retained.height!==cover.height) return false;
+    }
     const mediaAllowed=image=>allowed?.includes(image?.origin) && !image.username && !image.password && !image.hash &&
-      /\.(jpe?g|png|webp)$/i.test(image.pathname) &&
+      (pixai || /\.(jpe?g|png|webp)$/i.test(image.pathname)) &&
       (!image.search || (image.origin==='https://file.cdn.minimax.io' && image.search==='?x-oss-process=image/format,webp') ||
         (image.origin==='https://static.zenn.studio' && /^\?sha=[a-f0-9]{40}$/.test(image.search)));
     const originalGcoresImage=declared?.origin==='https://image.gcores.com' && !declared.search &&
