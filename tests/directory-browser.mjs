@@ -75,6 +75,8 @@ try {
     await page.locator('[data-step="-1"]').click();
     assert.equal(await current.getAttribute('href'), first);
     await page.locator('.site-nav a[href$="/collection/"]').click();
+    await page.waitForURL(root + '/collection/');
+    await page.waitForFunction(() => document.querySelector('#theme-preference')?.value === 'dark');
     assert.equal(await theme.inputValue(), 'dark');
     await theme.selectOption('system');
     assert.equal(await surface(), light);

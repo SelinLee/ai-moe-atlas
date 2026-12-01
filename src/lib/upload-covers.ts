@@ -12,6 +12,8 @@ export const projectCoverSources = new Map<string, string>([
     .map(cover => [cover.publication, cover.sourceUrl] as const),
   ...evidence.githubCovers.flatMap(cover => 'sourceUrl' in cover && cover.sourceUrl
     ? [[cover.publication, cover.sourceUrl] as const] : []),
+  ...evidence.bilibiliPostImages.flatMap(cover => 'sourceUrl' in cover && cover.sourceUrl
+    ? [[cover.publication, cover.sourceUrl] as const] : []),
 ]);
 
 const projectPreviewLabels = {

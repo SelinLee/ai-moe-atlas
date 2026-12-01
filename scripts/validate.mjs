@@ -85,21 +85,26 @@ for (const row of uploadCovers.pending) {
 const bilibiliPostImage=/^https:\/\/i\d+\.hdslb\.com\/bfs\/(?:new_dyn|album|article)\/[a-zA-Z0-9_.-]+\.(png|jpe?g|webp)$/;
 for (const cover of uploadCovers.bilibiliPostImages) {
   const record=recordsByUrl.get(cover.publication);
+  const linked=cover.sourceUrl!==undefined;
+  const sourceUrl=cover.sourceUrl??cover.publication;
   const article=cover.source==='bilibili-opus-article';
   const declaration=cover.declaredImage?.replace(/^(?:https?:)?\/\//,'https://');
   const original=article ? declaration?.split('@')[0] : declaration;
   if (!record || record.category!=='sources' || coverPublications.has(cover.publication) ||
-      !/^[1-9]\d*$/.test(cover.postId) || cover.publication!==`https://www.bilibili.com/opus/${cover.postId}` ||
+      !/^[1-9]\d*$/.test(cover.postId) || sourceUrl!==`https://www.bilibili.com/opus/${cover.postId}` ||
       cover.requestUrl!==`https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=${cover.postId}` ||
-      cover.author!==record.publisher || ![cover.authorId,cover.pubdate,cover.position].every(value=>Number.isSafeInteger(value)&&value>0) ||
+      (!linked && cover.author!==record.publisher) || ![cover.authorId,cover.pubdate,cover.position].every(value=>Number.isSafeInteger(value)&&value>0) ||
       cover.httpStatus!==200 || cover.code!==0 || cover.imageHttpStatus!==200 ||
       (article ? cover.sourceDocument!==cover.publication || !digestPattern.test(cover.sourceDocumentSha256) : cover.source!=='bilibili-opus-detail') ||
       !bilibiliPostImage.test(cover.imageUrl) || original!==cover.imageUrl ||
       !digestPattern.test(cover.bodySha256) || !digestPattern.test(cover.sha256) ||
       ![cover.width,cover.height,cover.bytes].every(value=>Number.isSafeInteger(value)&&value>0) ||
       !(Date.parse(cover.imageObservedAt)>=Date.parse(cover.observedAt) && Date.parse(cover.observedAt)>=cover.pubdate*1000) ||
-      (record.publicationDate && likesObservedDate.format(new Date(cover.pubdate*1000))!==record.publicationDate)) {
+      (!linked && record.publicationDate && likesObservedDate.format(new Date(cover.pubdate*1000))!==record.publicationDate)) {
     throw new Error('Invalid Bilibili post image evidence: '+cover.publication);
+  }
+  if (linked && !await matchesLinkedPostArtwork(cover,record)) {
+    throw new Error('Bilibili post image differs from the linked creator publication: '+cover.publication);
   }
   if (cover.previousDigest!==undefined) {
     const earlier=await readEvidence(record.evidence,resourceRoot);
@@ -159,7 +164,11 @@ function githubCoverDeclarationMatches(cover, rawReadme) {
       declaration?.match(/^\|\s+\[[^\]\n]+\]\(([^<>\s()]+)\)\s*\|/)?.[1] ??
       declaration?.match(/^\|\s+`([^<>\s`]+)`\s*\|/)?.[1]
     ) : undefined);
-  return Boolean(source && URL.canParse(source,rawReadme) && new URL(source,rawReadme).href===cover.imageUrl);
+  const listedFiles=cover.kind==='source-artwork' && declaration?.startsWith('- [')
+    ? Array.from(declaration.matchAll(/\[[^\]\n]+\]\(([^<>\s()]+)\)/g),match=>match[1])
+    : [];
+  return [source,...listedFiles].some(file=>file && URL.canParse(file,rawReadme) &&
+    new URL(file,rawReadme).href===cover.imageUrl);
 }
 
 function hasRetainedFile(value, urls, expectedDigest, expectedBlob, requireBlob=false) {
@@ -170,6 +179,38 @@ function hasRetainedFile(value, urls, expectedDigest, expectedBlob, requireBlob=
     return blob===expectedBlob || (blob===undefined && !requireBlob);
   }
   return Object.values(value).some(entry=>hasRetainedFile(entry,urls,expectedDigest,expectedBlob,requireBlob));
+}
+
+async function matchesLinkedPostArtwork(cover, record) {
+  if (record.usage!=='source-only' || cover.source!=='bilibili-opus-detail' ||
+      !record.relations.some(link=>link.role==='creator-publication' && link.url===cover.sourceUrl)) return false;
+  const earlier=await readEvidence(record.evidence,resourceRoot);
+  const proof=await readEvidence(cover.attachmentEvidence,resourceRoot);
+  const source=proof.sources?.find(row=>row.id===record.id && row.publication===record.url);
+  const post=source?.creatorPost;
+  const index=source?.galleryIndex;
+  const archive=source?.cataloguedArchive;
+  const selected=post?.imageMatches?.find(item=>item.url===cover.imageUrl);
+  const declaredArchive=index?.declaration?.text.match(/^- \[[^\]\n]+\]\((https:\/\/[^()\s]+)\)/)?.[1];
+  return proof.method==='isolated-headless-google-chrome' && source?.publisher===record.publisher &&
+    source.earlierEvidence?.path===record.evidence.path && source.earlierEvidence.sha256===record.evidence.sha256 &&
+    index?.httpStatus===200 && index.documentPath==='gallery/README.md' &&
+    index.commit===earlier.pinnedDocument?.commit &&
+    record.relations.some(link=>link.role==='character-reference-index' && link.url===index.url) &&
+    /^[a-f0-9]{40}$/.test(index.gitBlobSha) && digestPattern.test(index.sha256) &&
+    hasRetainedFile(earlier,[index.rawUrl],index.sha256,index.gitBlobSha) &&
+    Number.isSafeInteger(index.declaration.line) && index.declaration.line>0 &&
+    archive?.url && declaredArchive===archive.url &&
+    earlier.archiveItems?.some(item=>item.url===archive.url && item.sha256===archive.sha256) &&
+    source.document.url===archive.url && source.document.httpStatus===200 &&
+    source.document.facts.source.url===cover.sourceUrl &&
+    source.document.facts.author.texts.includes(cover.author) &&
+    post?.url===cover.sourceUrl && post.requestUrl===cover.requestUrl &&
+    post.sha256===cover.bodySha256 && post.httpStatus===cover.httpStatus && post.code===cover.code &&
+    post.publisher===cover.author && post.publisherId===cover.authorId && post.pubdate===cover.pubdate &&
+    post.observedAt===cover.observedAt && selected?.position===cover.position &&
+    selected.declaredImage===cover.declaredImage && selected.imageObservedAt===cover.imageObservedAt &&
+    selected.sha256===cover.sha256 && selected.width===cover.width && selected.height===cover.height && selected.bytes===cover.bytes;
 }
 
 function isGithubImagePath(assetPath, preview) {
@@ -360,7 +401,7 @@ async function matchesGithubSourceArtwork(cover, record) {
       const notes=source.rightsEvidence??source.licenseEvidence;
       const authorship=relation?.role==='creator-file'
         ? source.artistEvidence?.text.includes(record.publisher) && notes?.text.includes('CC BY-NC-SA 4.0')
-        : ['creator-publication','pinned-document'].includes(relation?.role) &&
+        : ['creator-publication','pinned-document','production-artwork'].includes(relation?.role) &&
           source.artistEvidence?.text.trim() && source.rightsEvidence?.text.trim() &&
           !source.ownershipExclusions?.some(row=>row.text.includes('`'+image.path+'`'));
       return image.rawUrl.startsWith(folder) && image.url===blobRoot+cover.assetPath &&

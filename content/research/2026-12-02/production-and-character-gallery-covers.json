@@ -1,0 +1,309 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "scope": "Four existing entries link the cartoon’s pinned cover, the pet makers’ published frame overview, the GPT Image stand pose in the video production repository, and the GLM artwork in ZipZipPipe’s public post. The gallery archive and creator-post renditions are documented separately with source hashes and credit.",
+  "sources": [
+    {
+      "id": "kirill-claude-versus-codex-cartoon-source",
+      "kind": "source-artwork",
+      "publication": "https://github.com/kirillshsh/claude-vs-codex/blob/0a73cb3451c1154cc3ad3639417274eb895ca9ea/README.md",
+      "publisher": "kirillshsh",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-27/kirill-claude-versus-codex-cartoon-source.json",
+        "sha256": "18f708997d62c86b74b6c5d91b0998829b540c6e4898306476b670740e11e524",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "path": "README.md",
+        "rawUrl": "https://raw.githubusercontent.com/kirillshsh/claude-vs-codex/0a73cb3451c1154cc3ad3639417274eb895ca9ea/README.md",
+        "url": "https://github.com/kirillshsh/claude-vs-codex/blob/0a73cb3451c1154cc3ad3639417274eb895ca9ea/README.md",
+        "commit": "0a73cb3451c1154cc3ad3639417274eb895ca9ea",
+        "sourceSha256": "7056c210e22278e0a101afa2e77c452772fc5589fabf1dbe25fb09470f7f6e06",
+        "gitBlobSha": "b732c45bf6a917900f4dcb8237c5631a81af2468",
+        "accessedAt": "2026-12-01T17:13:54.033Z",
+        "httpStatus": 200,
+        "bytes": 6090
+      },
+      "image": {
+        "path": "cover.jpg",
+        "rawUrl": "https://raw.githubusercontent.com/kirillshsh/claude-vs-codex/0a73cb3451c1154cc3ad3639417274eb895ca9ea/cover.jpg",
+        "url": "https://github.com/kirillshsh/claude-vs-codex/blob/0a73cb3451c1154cc3ad3639417274eb895ca9ea/cover.jpg",
+        "commit": "0a73cb3451c1154cc3ad3639417274eb895ca9ea",
+        "sourceSha256": "fc42b0c964d5ac332c763a393b65af4e083e090896dd76d12def1486669c69c4",
+        "gitBlobSha": "20113f7be748d1c70f98dfb88a5878b2fb02aab8",
+        "accessedAt": "2026-12-01T17:13:54.588Z",
+        "httpStatus": 200,
+        "bytes": 564207,
+        "width": 1920,
+        "height": 1080,
+        "format": "jpeg"
+      },
+      "declaration": {
+        "line": 5,
+        "text": "![cover](cover.jpg)"
+      },
+      "credits": {
+        "path": "CREDITS.md",
+        "rawUrl": "https://raw.githubusercontent.com/kirillshsh/claude-vs-codex/0a73cb3451c1154cc3ad3639417274eb895ca9ea/CREDITS.md",
+        "url": "https://github.com/kirillshsh/claude-vs-codex/blob/0a73cb3451c1154cc3ad3639417274eb895ca9ea/CREDITS.md",
+        "commit": "0a73cb3451c1154cc3ad3639417274eb895ca9ea",
+        "sourceSha256": "92f838c5cd94a2bdcee5bfd13d1218d31f7756f082903845f90cc0fc37e16733",
+        "gitBlobSha": "bb312e9034a285039c78c9b573cd54ed55a8492a",
+        "accessedAt": "2026-12-01T17:13:54.879Z",
+        "httpStatus": 200,
+        "bytes": 6037,
+        "appliesTo": "cover.jpg",
+        "line": 5,
+        "text": "- **Clawd** is the Claude Code mascot, © Anthropic. **The Codex pet** is © OpenAI.",
+        "creditedArtist": "Anthropic (Clawd) and OpenAI (Codex pet)",
+        "license": "Character rights documented separately from the cover, code and soundtrack terms.",
+        "scope": "The published cover documents the fan cartoon by kirillshsh. Character credits come from the project credits file."
+      }
+    },
+    {
+      "id": "tq-dragon-whale-sprites-source",
+      "kind": "source-artwork",
+      "publication": "https://github.com/tqlearning/ai-girl-chatgpt-pets/blob/3afe14603b40e24c75e87e097cbfee1bfc10290d/README.md",
+      "publisher": "tqlearning",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-08/tq-dragon-whale-sprites-source.json",
+        "sha256": "9fc6e850feac270971b67d5f6cf0c51b1cfb24c047e51152e0070b10a8417b08",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "path": "README.md",
+        "rawUrl": "https://raw.githubusercontent.com/tqlearning/ai-girl-chatgpt-pets/3afe14603b40e24c75e87e097cbfee1bfc10290d/README.md",
+        "url": "https://github.com/tqlearning/ai-girl-chatgpt-pets/blob/3afe14603b40e24c75e87e097cbfee1bfc10290d/README.md",
+        "commit": "3afe14603b40e24c75e87e097cbfee1bfc10290d",
+        "sourceSha256": "70509401e153186226da5cc71215d26faec7dc251c35c99383f073cb58dee283",
+        "gitBlobSha": "1714a275b2bdd2bd4f0141afea11949f2ecd71d8",
+        "accessedAt": "2026-12-01T17:13:53.985Z",
+        "httpStatus": 200,
+        "bytes": 4176
+      },
+      "image": {
+        "path": "assets/deepseek-whale/previews/contact-sheet.png",
+        "rawUrl": "https://raw.githubusercontent.com/tqlearning/ai-girl-chatgpt-pets/3afe14603b40e24c75e87e097cbfee1bfc10290d/assets/deepseek-whale/previews/contact-sheet.png",
+        "url": "https://github.com/tqlearning/ai-girl-chatgpt-pets/blob/3afe14603b40e24c75e87e097cbfee1bfc10290d/assets/deepseek-whale/previews/contact-sheet.png",
+        "commit": "3afe14603b40e24c75e87e097cbfee1bfc10290d",
+        "sourceSha256": "ba8294723d7bd43068de16e7987b67ec4f84e8c6dc7940b35698e1c4ef66d481",
+        "gitBlobSha": "7284c35d1725307a89afcff7b418b1bc5261a2b5",
+        "accessedAt": "2026-12-01T17:13:54.439Z",
+        "httpStatus": 200,
+        "bytes": 641987,
+        "width": 768,
+        "height": 1386,
+        "format": "png"
+      },
+      "declaration": {
+        "line": 31,
+        "text": "- [干饭动画](assets/deepseek-whale/previews/working.gif) · [16 方向预览](assets/deepseek-whale/previews/look-directions.gif) · [全部帧一览](assets/deepseek-whale/previews/contact-sheet.png)"
+      },
+      "publicationTerms": {
+        "path": "RIGHTS.md",
+        "rawUrl": "https://raw.githubusercontent.com/tqlearning/ai-girl-chatgpt-pets/3afe14603b40e24c75e87e097cbfee1bfc10290d/RIGHTS.md",
+        "url": "https://github.com/tqlearning/ai-girl-chatgpt-pets/blob/3afe14603b40e24c75e87e097cbfee1bfc10290d/RIGHTS.md",
+        "commit": "3afe14603b40e24c75e87e097cbfee1bfc10290d",
+        "sourceSha256": "64445d921be6b0d43bc37fd0a32627c6b87d5d99aa82475cd2939329e65a1706",
+        "gitBlobSha": "85081896b6c3d3a9aa12649cbe84ea124ef396de",
+        "accessedAt": "2026-12-01T17:13:54.717Z",
+        "httpStatus": 200,
+        "bytes": 2255,
+        "declaration": {
+          "line": 10,
+          "text": "2. **本次生成的精灵图与预览**：属于基于上述形象重新生成、加工和整理的二创素材。本说明不保证这些内容可以避开第三方权利要求，也不将其重新许可为 MIT、CC0、CC BY 或其他开放许可证。"
+        }
+      },
+      "artworkCredits": {
+        "path": "ATTRIBUTION.md",
+        "rawUrl": "https://raw.githubusercontent.com/tqlearning/ai-girl-chatgpt-pets/3afe14603b40e24c75e87e097cbfee1bfc10290d/ATTRIBUTION.md",
+        "url": "https://github.com/tqlearning/ai-girl-chatgpt-pets/blob/3afe14603b40e24c75e87e097cbfee1bfc10290d/ATTRIBUTION.md",
+        "commit": "3afe14603b40e24c75e87e097cbfee1bfc10290d",
+        "sourceSha256": "7b963db41ef11fda88490e0dd8107730f7c08fb6702310aeb240eed5bb7c1797",
+        "gitBlobSha": "33ded81c489e4846feada7f76893f1b0b277ee62",
+        "accessedAt": "2026-12-01T17:13:54.738Z",
+        "httpStatus": 200,
+        "bytes": 1280,
+        "declaration": {
+          "line": 5,
+          "text": "本项目参考社区流传的 GPT龙娘与 DeepSeek鲸娘形象。以下社区整理页面将该套 AI 娘形象归于 **ZipZipPipe**，并链接到作者主页："
+        }
+      }
+    },
+    {
+      "id": "unknown-mother-goose-claude-production",
+      "kind": "source-artwork",
+      "publication": "https://github.com/entropy622/unknown-mother-goose-claude/blob/6140afffa15bec4d741001bf6bc3a63383bee714/README.md",
+      "publisher": "entropy622",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-23/unknown-mother-goose-claude-production.json",
+        "sha256": "08d9ab24ccf1e1191bbe417b2c881ec592f6db357cf805b7b23e8cd22e9dd242",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "path": "README.md",
+        "rawUrl": "https://raw.githubusercontent.com/entropy622/unknown-mother-goose-claude/6140afffa15bec4d741001bf6bc3a63383bee714/README.md",
+        "url": "https://github.com/entropy622/unknown-mother-goose-claude/blob/6140afffa15bec4d741001bf6bc3a63383bee714/README.md",
+        "commit": "6140afffa15bec4d741001bf6bc3a63383bee714",
+        "sourceSha256": "67d556109864afcfce7e8906d636cb8e1625a3b19e337186bada27b3636bcb57",
+        "gitBlobSha": "03fb033232d744d45306b196eb7712bc48e577ab",
+        "accessedAt": "2026-12-01T17:13:53.865Z",
+        "httpStatus": 200,
+        "bytes": 2026
+      },
+      "image": {
+        "path": "assets/raw/c01_stand_front.png",
+        "rawUrl": "https://raw.githubusercontent.com/entropy622/unknown-mother-goose-claude/6140afffa15bec4d741001bf6bc3a63383bee714/assets/raw/c01_stand_front.png",
+        "url": "https://github.com/entropy622/unknown-mother-goose-claude/blob/6140afffa15bec4d741001bf6bc3a63383bee714/assets/raw/c01_stand_front.png",
+        "commit": "6140afffa15bec4d741001bf6bc3a63383bee714",
+        "sourceSha256": "39e4d242fbdade53355d907946dc2f9435129ab39424a86b043c0457b9db24b1",
+        "gitBlobSha": "c840645359262842a98ee24750f66bc830a2b73e",
+        "accessedAt": "2026-12-01T17:13:54.791Z",
+        "httpStatus": 200,
+        "bytes": 2119971,
+        "width": 1024,
+        "height": 1536,
+        "format": "png"
+      },
+      "selectionRole": "production-artwork",
+      "artworkRoster": {
+        "line": 24,
+        "text": "- `assets/` generated illustrations and prompts"
+      },
+      "artistEvidence": {
+        "line": 7,
+        "text": "(design by zipzippipe), illustrated with GPT Image via Codex."
+      },
+      "rightsEvidence": {
+        "line": 7,
+        "text": "(design by zipzippipe), illustrated with GPT Image via Codex."
+      },
+      "treatment": "GPT Image stand pose as published in the production repository. The credited character design and video illustration are documented in its README."
+    },
+    {
+      "id": "glm-niang-kit-design-sources",
+      "kind": "linked-bilibili-post-image",
+      "publication": "https://github.com/tingyumian662/glm-niang-kit/blob/2fc1cedd12b4e52a681e864c6d49e741fc7c2523/README.md",
+      "sourceUrl": "https://www.bilibili.com/opus/1239259160558698497",
+      "publisher": "tingyumian662",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-08/glm-niang-kit-design-sources.json",
+        "sha256": "35259a37b0445ace37ddee9d90bad0c5f1a943dc8b6ce0c9ab847b111466219c",
+        "kind": "browser-metadata-extract"
+      },
+      "galleryIndex": {
+        "url": "https://github.com/tingyumian662/glm-niang-kit/blob/2fc1cedd12b4e52a681e864c6d49e741fc7c2523/gallery/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/tingyumian662/glm-niang-kit/2fc1cedd12b4e52a681e864c6d49e741fc7c2523/gallery/README.md",
+        "commit": "2fc1cedd12b4e52a681e864c6d49e741fc7c2523",
+        "sourceSha256": "df6f82d8c77ecbc5ac54c15efd9c6871f0114316395fb034fb4f8a7865f6693f",
+        "sha256": "df6f82d8c77ecbc5ac54c15efd9c6871f0114316395fb034fb4f8a7865f6693f",
+        "gitBlobSha": "1e34370ae733d944e7012c0a3860efc8d1d1e916",
+        "httpStatus": 200,
+        "documentPath": "gallery/README.md",
+        "declaration": {
+          "line": 22,
+          "text": "- [GLM娘全身立绘：狐耳狐尾与 Z 标黑书](https://xn--pssy23gqgbz2d718b.com/works/glm202610170001.html) · 角色原案 **ZipZipPipe**（[B站空间](https://space.bilibili.com/4168597)）"
+        }
+      },
+      "cataloguedArchive": {
+        "url": "https://xn--pssy23gqgbz2d718b.com/works/glm202610170001.html",
+        "httpStatus": 200,
+        "accessedAt": "2026-11-07T17:01:18.635Z",
+        "title": "《GLM 娘全身立绘：狐耳狐尾与 Z 标黑书》GLM娘立绘 - 阔耳狐 AI娘二创 | 蓝色大肥鱼",
+        "sha256": "c66d723ea1296590c1b1e399960590f78d114d06be63df43ce37c5e6cac4cd21"
+      },
+      "document": {
+        "url": "https://xn--pssy23gqgbz2d718b.com/works/glm202610170001.html",
+        "sha256": "620fe1c27727c6b2ef9db012b01f8124c90e30bf2f472f3ed31d6c87899c5c64",
+        "title": "《GLM 娘全身立绘：狐耳狐尾与 Z 标黑书》GLM娘立绘 - GLM · GLM娘 | 蓝色大肥鱼",
+        "observedAt": "2026-12-01T17:13:56.230Z",
+        "httpStatus": 200,
+        "facts": {
+          "author": {
+            "texts": [
+              "ZipZipPipe"
+            ]
+          },
+          "credit": {
+            "texts": [
+              "—"
+            ]
+          },
+          "source": {
+            "texts": [
+              "网络收录",
+              "查看原始来源"
+            ],
+            "url": "https://www.bilibili.com/opus/1239259160558698497"
+          },
+          "sourceNote": {
+            "texts": [
+              "B 站 UP 主 ZipZipPipe（胖次狐）创作的 AI 娘角色图。"
+            ]
+          },
+          "license": {
+            "texts": [
+              "暂未标注",
+              "授权说明",
+              "角色原案：ZipZipPipe（B 站 https://space.bilibili.com/4168597）· 非商业同人展示 · 原作者未公开授权条款，可应要求下架。",
+              "图片版权归原作者 ZipZipPipe 所有。"
+            ],
+            "url": "https://xn--pssy23gqgbz2d718b.com/about#license-unknown"
+          },
+          "specs": {
+            "texts": [
+              "PNG · 1152 × 2048 · 2.6 MB"
+            ]
+          }
+        }
+      },
+      "declaration": {
+        "kind": "archive-original-link",
+        "url": "https://img.xn--pssy23gqgbz2d718b.com/originals/38/38a53dbfa1d851dd3c33212a2da09573f1f26508b5a09064476d775add9f1a8b.png",
+        "bodyPreview": "https://img.xn--pssy23gqgbz2d718b.com/display/38/38a53dbfa1d851dd3c33212a2da09573f1f26508b5a09064476d775add9f1a8b.webp",
+        "metadata": [
+          "og:image",
+          "twitter:image"
+        ],
+        "alt": "GLM 娘全身立绘：狐耳狐尾与 Z 标黑书 — 一幅白底的全身立绘。智谱 GLM 娘留着黑色长发，头顶一对宽大的狐耳，身后垂着蓬松的白尖狐尾。她身穿黑白洋装，领口系蓝色缎带，裙摆层层叠叠缀着荷叶边；双手抱着一本黑色书册，封面上印着 Z 字标记，脚踩白色系带短靴。"
+      },
+      "image": {
+        "url": "https://img.xn--pssy23gqgbz2d718b.com/originals/38/38a53dbfa1d851dd3c33212a2da09573f1f26508b5a09064476d775add9f1a8b.png",
+        "finalUrl": "https://img.xn--pssy23gqgbz2d718b.com/originals/38/38a53dbfa1d851dd3c33212a2da09573f1f26508b5a09064476d775add9f1a8b.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T17:13:57.939Z",
+        "sha256": "38a53dbfa1d851dd3c33212a2da09573f1f26508b5a09064476d775add9f1a8b",
+        "bytes": 2713595,
+        "width": 1152,
+        "height": 2048,
+        "format": "png"
+      },
+      "creatorPost": {
+        "url": "https://www.bilibili.com/opus/1239259160558698497",
+        "requestUrl": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1239259160558698497",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-01T17:15:41.162Z",
+        "sha256": "2bfff366e877857d0b5303dfc7d138d10526d675c03cb41327fe4d0dd1b7e098",
+        "publisher": "ZipZipPipe",
+        "publisherId": 4168597,
+        "imageMatches": [
+          {
+            "url": "https://i0.hdslb.com/bfs/new_dyn/f51fff40de2d6eaa5a73d177f7bbfa794168597.png",
+            "sha256": "6e3060c6499c789c60de12b50124b595bc1ef31fdcab1e6af40e1f0415e4a495",
+            "width": 3840,
+            "height": 2160,
+            "bytes": 8248269,
+            "identical": false,
+            "position": 1,
+            "declaredImage": "http://i0.hdslb.com/bfs/new_dyn/f51fff40de2d6eaa5a73d177f7bbfa794168597.png",
+            "imageObservedAt": "2026-12-01T17:16:24.533Z"
+          }
+        ],
+        "pubdate": 1787375908
+      },
+      "archiveSourceUrl": "https://xn--pssy23gqgbz2d718b.com/works/glm202610170001.html",
+      "comparison": "The gallery quotes a full-body archive rendition. The verified ZipZipPipe post shows the same GLM character in a different pose and a library scene. The direct link uses the creator-post file at 3840 × 2160."
+    }
+  ]
+}

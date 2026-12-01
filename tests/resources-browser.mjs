@@ -52,7 +52,10 @@ try{
   async function openCategory(key){
     await page.locator(`[data-category-link="${key}"]`).click();
     await page.waitForFunction(c=>document.querySelector('.directory-sidebar [aria-current="true"]')?.dataset.scope===c,key);
-    await page.locator('#directory-category-page').click();
+    const link=page.locator('#directory-category-page');
+    const destination=await link.evaluate(anchor=>anchor.href);
+    await link.click();
+    await page.waitForURL(destination);
   }
   await openCategory('references');
   const projectWorks=page.locator('#reference-resources');
@@ -270,6 +273,16 @@ try{
   const directory = await (await page.request.get(`${origin}/${lang}/collection/index.json`)).json();
   const detailCoverLinks=await page.locator('.resource-list .upload-cover-link').evaluateAll(links=>links.map(a=>[a.closest('article').id,a.href]).sort());
   assert.deepEqual(detailCoverLinks,[...registry.records,...remainingLeads].filter(r=>uploadCoverTargets.has(r.url)).map(r=>[r.id,uploadCoverTargets.get(r.url)]).sort());
+  for (const cover of uploadEvidence.bilibiliPostImages.filter(entry=>entry.sourceUrl)) {
+    const resource=registry.records.find(record=>record.url===cover.publication);
+    const card=page.locator('#'+resource.id);
+    const label={zh:'原帖配图',en:'Original post image',ja:'元投稿の添付画像'}[lang];
+    assert.equal(await card.locator('.upload-cover-link').textContent(),label+' ↗');
+    assert.equal(await card.locator('.cover-source-link').getAttribute('href'),cover.sourceUrl);
+    const row=directory.find(entry=>entry.sourceHref===cover.publication);
+    assert.equal(row.uploadCoverLabel,label);
+    assert.equal(row.uploadCoverSource,cover.sourceUrl);
+  }
   const publicationImageLabels={
     'publisher-article-image':{zh:'发布配图',en:'Publication image',ja:'公開記事の画像'},
     'archive-publication-image':{zh:'档案配图',en:'Archive image',ja:'アーカイブ画像'},
