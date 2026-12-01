@@ -169,6 +169,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 
 ### 🎵 歌曲
 
+封面来自另一发行页或官方 MV 时，歌曲条目会列出封面出处。 [死ぬのがいいわ](https://selinlee.github.io/ai-moe-atlas/zh/songs/#shinunoga-e-wa) · [不可思议的病历](https://selinlee.github.io/ai-moe-atlas/zh/songs/#fukashigi-no-carte) · [For River · 去月球](https://selinlee.github.io/ai-moe-atlas/zh/songs/#for-river-to-the-moon)
+
 可从歌曲条目打开唱片公司或艺人公布的发行封面。 [愛包ダンスホール](https://selinlee.github.io/ai-moe-atlas/zh/songs/#heart-pie-dancehall) · [NIGHT DANCER](https://selinlee.github.io/ai-moe-atlas/zh/songs/#night-dancer-imase) · [又三郎](https://selinlee.github.io/ai-moe-atlas/zh/songs/#matasaburou-yorushika)
 
 这些歌曲可从条目打开 Niconico 原投稿封面。 [phony](https://selinlee.github.io/ai-moe-atlas/zh/songs/#phony) · [Happy Halloween](https://selinlee.github.io/ai-moe-atlas/zh/songs/#happy-halloween) · [Unknown Mother-Goose](https://selinlee.github.io/ai-moe-atlas/zh/songs/#unknown-mother-goose)

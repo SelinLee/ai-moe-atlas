@@ -15,6 +15,9 @@ const uploadCovers=JSON.parse(await readFile('content/upload-cover-links.json','
 const songs=JSON.parse(await readFile('content/songs.json','utf8'));
 const songPublications=new Set(songs.map(song=>song.original.url));
 const digestPattern = /^[0-9a-f]{64}$/;
+const songsAt=publication=>songs.filter(song=>song.original.url===publication).map(song=>song.id);
+const tracksMatch=(tracks,songIds)=>Array.isArray(tracks) && tracks.length===songIds.length &&
+  songIds.every(id=>tracks.some(track=>track.songId===id && track.title?.trim()));
 if (uploadCovers.usage !== 'external-link-only' || uploadCovers.method !== 'isolated-headless-google-chrome') {
   throw new Error('Invalid upload cover evidence scope');
 }
@@ -66,6 +69,7 @@ for (const row of uploadCovers.pending) {
     (row.httpStatus!==200 || (Number.isInteger(row.code) && row.code!==0));
   if (!record || coverPublications.has(record.url) || pendingCoverIds.has(row.bvid) ||
       row.snapshotUrl!=='https://api.bilibili.com/x/web-interface/view?bvid='+row.bvid ||
+      (row.sourceSha256!==undefined && !digestPattern.test(row.sourceSha256)) ||
       !Number.isFinite(Date.parse(row.observedAt)) || !(placeholder || blankImage || unavailable)) {
     throw new Error('Invalid pending upload cover: '+row.bvid);
   }
@@ -147,12 +151,14 @@ for (const cover of uploadCovers.steamCovers) {
   coverPublications.add(cover.publication);
 }
 for (const cover of uploadCovers.youtubeCovers) {
-  const videoId=cover.publication.match(/^https:\/\/www\.youtube\.com\/watch\?v=([a-zA-Z0-9_-]{11})$/)?.[1];
+  const source=cover.documentUrl??cover.publication;
+  const videoId=source.match(/^https:\/\/www\.youtube\.com\/watch\?v=([a-zA-Z0-9_-]{11})$/)?.[1];
   const image=cover.imageUrl.match(/^https:\/\/(?:i\.ytimg|img\.youtube)\.com\/vi\/([a-zA-Z0-9_-]{11})\/(?:hqdefault|sddefault|maxresdefault)\.jpg$/);
-  const snapshotUrl='https://www.youtube.com/oembed?'+new URLSearchParams({url:cover.publication,format:'json'});
+  const snapshotUrl='https://www.youtube.com/oembed?'+new URLSearchParams({url:source,format:'json'});
   const publisherUrl=/^https:\/\/www\.youtube\.com\/(?:@(?:[a-zA-Z0-9_.-]|%[a-fA-F0-9]{2})+|channel\/UC[a-zA-Z0-9_-]{22}|user\/[a-zA-Z0-9_.-]+|c\/[a-zA-Z0-9_.-]+)$/;
   if (!videoId || cover.videoId!==videoId || image?.[1]!==videoId ||
       !songPublications.has(cover.publication) || coverPublications.has(cover.publication) ||
+      (cover.documentUrl!==undefined && !tracksMatch(cover.tracks,songsAt(cover.publication))) ||
       !cover.title?.trim() || !cover.publisher?.trim() || !publisherUrl.test(cover.publisherUrl) ||
       cover.snapshotUrl!==snapshotUrl || cover.httpStatus!==200 || cover.imageHttpStatus!==200 ||
       !digestPattern.test(cover.sha256) || !digestPattern.test(cover.sourceSha256) ||
@@ -226,9 +232,17 @@ for(const cover of uploadCovers.musicPageCovers) {
   const publication=stableMusicUrl(cover.publication);
   const document=stableMusicUrl(cover.documentUrl);
   const image=stableMusicUrl(cover.imageUrl);
-  const listedSongs=songs.filter(song=>song.original.url===cover.publication).map(song=>song.id);
+  const listedSongs=songsAt(cover.publication);
   const coveredSongs=new Set(cover.songIds);
-  if(!publication || !document || musicSourceHost(document)!==musicSourceHost(publication) || !image ||
+  const matchedTracks=tracksMatch(cover.tracks,listedSongs);
+  const trackEvidence=cover.trackEvidence;
+  const validTrackEvidence=!trackEvidence || (
+    stableMusicUrl(trackEvidence.url) && trackEvidence.httpStatus===200 &&
+    digestPattern.test(trackEvidence.sha256) && Number.isFinite(Date.parse(trackEvidence.observedAt))
+  );
+  if(!publication || !document || !image ||
+      (musicSourceHost(document)!==musicSourceHost(publication) && !matchedTracks) ||
+      (cover.tracks!==undefined && !matchedTracks) || !validTrackEvidence ||
       !listedSongs.length || listedSongs.length!==cover.songIds.length || listedSongs.some(id=>!coveredSongs.has(id)) ||
       coverPublications.has(cover.publication) || !['release','upload'].includes(cover.coverKind) ||
       !['page-image','image-srcset','structured-image','open-graph-image'].includes(cover.declaredVia) ||

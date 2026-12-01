@@ -1,0 +1,35 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "contextUrl": "https://www.bilibili.com/zh-Hans",
+  "contextHttpStatus": 200,
+  "capturedAt": "2026-12-01T09:34:39.580Z",
+  "metric": "total-likes",
+  "source": "bilibili-view-api",
+  "field": "data.stat.like",
+  "scope": "selected-catalog-and-candidates",
+  "videos": [
+    {
+      "bvid": "BV1h8yxz9ENV",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1h8yxz9ENV",
+      "observedAt": "2026-12-01T09:34:39.580Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "鲸昭｜蓝色奇迹（大肥鱼原创·AI声音合成）",
+      "publisher": "鲸昭不睡",
+      "publisherId": 3461581006440740,
+      "pubdate": 1795219200,
+      "likes": 10,
+      "publicationDate": "2026-11-21"
+    }
+  ],
+  "pendingCandidates": [],
+  "refreshFailures": [
+    {
+      "bvid": "BV1tV1MzvEuq",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tV1MzvEuq",
+      "observedAt": "2026-12-01T09:34:39.564Z",
+      "httpStatus": 200,
+      "code": 62002
+    }
+  ]
+}

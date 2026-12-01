@@ -169,6 +169,8 @@ Tokentaker キャラクター設定 · [DeepSeek](https://selinlee.github.io/ai-
 
 ### 🎵 楽曲
 
+別の公式ページで確認したジャケットには、楽曲項目に出典リンクがあります。 [死ぬのがいいわ](https://selinlee.github.io/ai-moe-atlas/ja/songs/#shinunoga-e-wa) · [不可思議のカルテ](https://selinlee.github.io/ai-moe-atlas/ja/songs/#fukashigi-no-carte) · [For River · To the Moon](https://selinlee.github.io/ai-moe-atlas/ja/songs/#for-river-to-the-moon)
+
 以下の楽曲項目から、アーティストやレーベルの公式ジャケットを開けます。 [愛包ダンスホール](https://selinlee.github.io/ai-moe-atlas/ja/songs/#heart-pie-dancehall) · [NIGHT DANCER](https://selinlee.github.io/ai-moe-atlas/ja/songs/#night-dancer-imase) · [又三郎](https://selinlee.github.io/ai-moe-atlas/ja/songs/#matasaburou-yorushika)
 
 以下の楽曲項目から、ニコニコ動画の元の投稿のカバー画像を開けます。 [フォニイ](https://selinlee.github.io/ai-moe-atlas/ja/songs/#phony) · [Happy Halloween](https://selinlee.github.io/ai-moe-atlas/ja/songs/#happy-halloween) · [アンノウン・マザーグース](https://selinlee.github.io/ai-moe-atlas/ja/songs/#unknown-mother-goose)

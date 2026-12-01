@@ -42665,7 +42665,7 @@
       "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1h8yxz9ENV",
       "httpStatus": 200,
       "code": 0,
-      "observedAt": "2026-12-01T06:13:51.103Z",
+      "observedAt": "2026-12-01T09:34:39.580Z",
       "reason": "platform-placeholder",
       "returnedImageUrl": "https://i0.hdslb.com/bfs/archive/transparent.png",
       "publicPage": {
@@ -42675,7 +42675,8 @@
         "observedAt": "2026-12-01T06:34:12.029Z",
         "responseSha256": "e7badcc8c88ee24673ace7d93d15543ef41a0f6db1f93d17a2b1fe8ef6d8ee01",
         "ogImage": null
-      }
+      },
+      "sourceSha256": "af4d9751180e02c9b90592a1763eb4b08f150d310cf7a17da33e54bfbce70eb7"
     },
     {
       "bvid": "BV1iR1TzmEis",
@@ -42690,8 +42691,9 @@
       "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tV1MzvEuq",
       "httpStatus": 200,
       "code": 62002,
-      "observedAt": "2026-12-01T06:14:14.867Z",
-      "reason": "source-unavailable"
+      "observedAt": "2026-12-01T09:34:39.564Z",
+      "reason": "source-unavailable",
+      "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26"
     },
     {
       "bvid": "BV1ei4865Ewc",
@@ -43643,6 +43645,32 @@
     }
   ],
   "youtubeCovers": [
+    {
+      "publication": "https://music.taiwanmobile.com/mi/Song/song?albumId=070626&contentId=120489&fromPageId=2107&songId=0000541249",
+      "videoId": "kcLY0elFoQg",
+      "documentUrl": "https://www.youtube.com/watch?v=kcLY0elFoQg",
+      "snapshotUrl": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DkcLY0elFoQg&format=json",
+      "title": "李玟 CoCo Lee - 想你的365天",
+      "publisher": "cocoleeVEVO",
+      "publisherUrl": "https://www.youtube.com/@cocoleeVEVO",
+      "observedAt": "2026-12-01T09:38:33.316Z",
+      "httpStatus": 200,
+      "sourceSha256": "ec7968af7a2d76e9110a7d595d344c138d0750ee4da60df40f9ca3e2b7b7874a",
+      "imageUrl": "https://i.ytimg.com/vi/kcLY0elFoQg/hqdefault.jpg",
+      "imageObservedAt": "2026-12-01T09:38:34.387Z",
+      "imageHttpStatus": 200,
+      "sha256": "4677e041993d61539c9bd400f2f284db060ecdc3c7d558962e7886d02d3df822",
+      "bytes": 15136,
+      "width": 480,
+      "height": 360,
+      "tracks": [
+        {
+          "songId": "thinking-of-you-365-days",
+          "title": "想你的365天",
+          "artist": "李玟"
+        }
+      ]
+    },
     {
       "publication": "https://www.youtube.com/watch?v=0Uhh62MUEic",
       "videoId": "0Uhh62MUEic",
@@ -45954,6 +45982,182 @@
   ],
   "musicPageCovers": [
     {
+      "publication": "https://avex.jp/aaa/discography/detail.php?id=1004458",
+      "documentUrl": "https://music.apple.com/us/album/%E6%81%8B%E9%9F%B3%E3%81%A8%E9%9B%A8%E7%A9%BA-ep/1011787191",
+      "httpStatus": 200,
+      "observedAt": "2026-12-01T09:34:40.997Z",
+      "htmlSha256": "17d6050ab751e00d58b8e7b2059fa116adf1f3fc2ad2e7310bcd334f0342ce3b",
+      "songIds": [
+        "koioto-to-amazora"
+      ],
+      "pageTitle": "‎恋音と雨空 - EP - Album by AAA - Apple Music",
+      "title": "恋音と雨空 - EP",
+      "publisher": "AAA / avex",
+      "coverKind": "release",
+      "declaredImage": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5e/ae/a7/5eaea775-d11c-037f-4835-a2c15dc8758e/dj.gcabqwbd.jpg/632x632bb.webp",
+      "declaredVia": "image-srcset",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5e/ae/a7/5eaea775-d11c-037f-4835-a2c15dc8758e/dj.gcabqwbd.jpg/632x632bb.webp",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-01T09:36:08.879Z",
+      "sha256": "fd93d416e37a5af85d38a09d2768b68d2baa0516595c4e3478b445ed5609c643",
+      "bytes": 36906,
+      "width": 632,
+      "height": 632,
+      "tracks": [
+        {
+          "songId": "koioto-to-amazora",
+          "title": "恋音と雨空",
+          "artist": "AAA",
+          "trackId": 1011787193
+        }
+      ],
+      "trackEvidence": {
+        "url": "https://itunes.apple.com/lookup?id=1011787191&country=US&entity=song&limit=200",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T09:36:26.751Z",
+        "sha256": "2d703c1132c85ef0360196077cdda619c62e0ea46195350ea77c079e2b7a0add"
+      }
+    },
+    {
+      "publication": "https://blog.piapro.net/2022/06/q2206171.html",
+      "documentUrl": "https://karent.jp/cd/magical10th",
+      "httpStatus": 200,
+      "observedAt": "2026-12-01T09:34:42.891Z",
+      "htmlSha256": "37c19577c360aff6136400fd219b9539c7a1f7c28e925cabfd835d86c1b88212",
+      "songIds": [
+        "future-eve"
+      ],
+      "pageTitle": "初音ミク「マジカルミライ」10th Anniversary OFFICIAL ALBUM | KARENT",
+      "title": "初音ミク「マジカルミライ」10th Anniversary OFFICIAL ALBUM",
+      "publisher": "KARENT / Crypton Future Media",
+      "coverKind": "release",
+      "declaredImage": "https://karent.jp/images/cd/cdmagical10th/jacket.png",
+      "declaredVia": "page-image",
+      "imageCaption": "初音ミク「マジカルミライ」10th Anniversary OFFICIAL ALBUM",
+      "artworkCredit": "KEI",
+      "imageUrl": "https://karent.jp/images/cd/cdmagical10th/jacket.png",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-01T09:36:06.611Z",
+      "sha256": "d10ac053e11e5308439e044083cfca6d48413d2982ea316632f0db647ea0c9b6",
+      "bytes": 138323,
+      "width": 900,
+      "height": 900,
+      "tracks": [
+        {
+          "songId": "future-eve",
+          "title": "フューチャー・イヴ"
+        }
+      ]
+    },
+    {
+      "publication": "https://charlotte-anime.jp/music/ed/",
+      "documentUrl": "https://music.apple.com/jp/album/bravely-you-%E7%81%BC%E3%81%91%E8%90%BD%E3%81%A1%E3%81%AA%E3%81%84%E7%BF%BC-ep/1047176678",
+      "httpStatus": 200,
+      "observedAt": "2026-12-01T09:34:40.970Z",
+      "htmlSha256": "1ef64f07c1e612b034dd36cce91dfa5b8521c7bfe521a2a2ab5c4ba0391eef64",
+      "songIds": [
+        "wings-that-wont-burn-away"
+      ],
+      "pageTitle": "‎Bravely You / 灼け落ちない翼 - EP - VISUAL ARTS / Keyのアルバム - Apple Music",
+      "title": "Bravely You / 灼け落ちない翼 - EP",
+      "publisher": "VISUAL ARTS / Key",
+      "coverKind": "release",
+      "declaredImage": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/56/bc/e8/56bce8e6-254a-b40c-283f-fe32ab160a25/4933032008583_cover.png/632x632bb.webp",
+      "declaredVia": "image-srcset",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/56/bc/e8/56bce8e6-254a-b40c-283f-fe32ab160a25/4933032008583_cover.png/632x632bb.webp",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-01T09:36:08.296Z",
+      "sha256": "6e1ac95607a2ec10b2fd39d39db23ec00ceba9d5323aed03a8a5d877278f6132",
+      "bytes": 43768,
+      "width": 632,
+      "height": 632,
+      "tracks": [
+        {
+          "songId": "wings-that-wont-burn-away",
+          "title": "灼け落ちない翼",
+          "artist": "多田 葵 & VISUAL ARTS / Key",
+          "trackId": 1047177245
+        }
+      ],
+      "trackEvidence": {
+        "url": "https://itunes.apple.com/lookup?id=1047176678&country=JP&entity=song&limit=200",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T09:36:26.771Z",
+        "sha256": "abfa14cc40510a4bc64e704eeeb085ea9c60b4419196ab4be0c19beac697e2ed"
+      }
+    },
+    {
+      "publication": "https://freebirdgames.bandcamp.com/album/to-the-moon-ost",
+      "documentUrl": "https://store.steampowered.com/app/206450/To_the_Moon_Soundtrack/",
+      "httpStatus": 200,
+      "observedAt": "2026-12-01T09:31:25.330Z",
+      "htmlSha256": "aa10527bd36374ec2cd581352ae2204b646eb8d3af38b199b782c4ed74b147cc",
+      "songIds": [
+        "take-me-anywhere-to-the-moon",
+        "for-river-to-the-moon"
+      ],
+      "pageTitle": "Steam 上的 To the Moon Soundtrack",
+      "title": "To the Moon Soundtrack",
+      "publisher": "Freebird Games",
+      "coverKind": "release",
+      "declaredImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/206450/capsule_616x353.jpg?t=1581628052",
+      "declaredVia": "page-image",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/206450/capsule_616x353.jpg?t=1581628052",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-01T09:36:04.255Z",
+      "sha256": "e3adb1acfa3d20ff5b9e98fd4956130f63ec525a0b30896f0d5ff37fd3679c12",
+      "bytes": 44867,
+      "width": 616,
+      "height": 353,
+      "tracks": [
+        {
+          "songId": "take-me-anywhere-to-the-moon",
+          "title": "Take Me Anywhere"
+        },
+        {
+          "songId": "for-river-to-the-moon",
+          "title": "For River - Piano (Sarah & Tommy's Version)"
+        }
+      ]
+    },
+    {
+      "publication": "https://fujiikaze.com/music/help-ever-hurt-never/",
+      "documentUrl": "https://music.apple.com/jp/album/help-ever-hurt-never/1505498769",
+      "httpStatus": 200,
+      "observedAt": "2026-12-01T09:34:36.297Z",
+      "htmlSha256": "58bddacc1110073e379cb8750dbd73b46e0c9fda407e9da05e6bd9ae84b86375",
+      "songIds": [
+        "shinunoga-e-wa"
+      ],
+      "pageTitle": "‎HELP EVER HURT NEVER - 藤井 風のアルバム - Apple Music",
+      "title": "HELP EVER HURT NEVER",
+      "publisher": "藤井 風 / HEHN RECORDS",
+      "coverKind": "release",
+      "declaredImage": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/96/4e/5b/964e5b6e-4766-63ba-7e50-9f8a5bd0569e/20UMGIM17280.rgb.jpg/632x632bb.webp",
+      "declaredVia": "image-srcset",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/96/4e/5b/964e5b6e-4766-63ba-7e50-9f8a5bd0569e/20UMGIM17280.rgb.jpg/632x632bb.webp",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-01T09:36:07.078Z",
+      "sha256": "70d5ab3427f7e1d7e79d0a4b908a02783295f9a8f00ffa35e475f773a9a77009",
+      "bytes": 17202,
+      "width": 632,
+      "height": 632,
+      "tracks": [
+        {
+          "songId": "shinunoga-e-wa",
+          "title": "死ぬのがいいわ",
+          "artist": "藤井 風",
+          "trackId": 1505498792
+        }
+      ],
+      "trackEvidence": {
+        "url": "https://itunes.apple.com/lookup?id=1505498769&country=JP&entity=song&limit=200",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T09:36:25.174Z",
+        "sha256": "574b0e01b93a15d2aef161966cdd55b16637fc33fb58cdb0dbd5f23c4c334286"
+      }
+    },
+    {
       "publication": "https://girls-last-tour.com/products/music.html",
       "documentUrl": "https://girls-last-tour.com/products/music.html",
       "httpStatus": 200,
@@ -46022,6 +46226,43 @@
       "bytes": 40443,
       "width": 400,
       "height": 400
+    },
+    {
+      "publication": "https://key.visualarts.gr.jp/product/air/qa/",
+      "documentUrl": "https://music.apple.com/jp/album/air-original-soundtrack/818439884",
+      "httpStatus": 200,
+      "observedAt": "2026-12-01T09:34:36.443Z",
+      "htmlSha256": "fe53ef13bdbd7dd99ec3a6512708bda556ea7e4dc881d84346e266a0c1e87a47",
+      "songIds": [
+        "tori-no-uta-air"
+      ],
+      "pageTitle": "‎Air Original Soundtrack - VISUAL ARTS / Keyのアルバム - Apple Music",
+      "title": "Air Original Soundtrack",
+      "publisher": "VISUAL ARTS / Key",
+      "coverKind": "release",
+      "declaredImage": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/e4/69/aa/e469aafe-5d04-469f-7bd3-cb7853b28dbb/4933032002475_cover.png/632x632bb.webp",
+      "declaredVia": "image-srcset",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/e4/69/aa/e469aafe-5d04-469f-7bd3-cb7853b28dbb/4933032002475_cover.png/632x632bb.webp",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-01T09:36:07.251Z",
+      "sha256": "10ffe2471a9f195a88fa12bfe20ada37eb030f935b725030a98df04a1fa846e1",
+      "bytes": 46330,
+      "width": 632,
+      "height": 632,
+      "tracks": [
+        {
+          "songId": "tori-no-uta-air",
+          "title": "鳥の詩",
+          "artist": "Lia & VISUAL ARTS / Key",
+          "trackId": 818439887
+        }
+      ],
+      "trackEvidence": {
+        "url": "https://itunes.apple.com/lookup?id=818439884&country=JP&entity=song&limit=200",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T09:36:25.773Z",
+        "sha256": "ca8626f8fa73572f9aab104add0457932f5db028891bee237f65691074a4057a"
+      }
     },
     {
       "publication": "https://linkco.re/qtdsRpsS?lang=ja",
@@ -46166,6 +46407,41 @@
       "height": 1500
     },
     {
+      "publication": "https://open.spotify.com/album/2PLAldSlxQ7CI9TVN6iPF0",
+      "documentUrl": "https://open.spotify.com/album/2PLAldSlxQ7CI9TVN6iPF0",
+      "httpStatus": 200,
+      "observedAt": "2026-12-01T09:36:25.156Z",
+      "htmlSha256": "93f9b8a8e527e175305cbd8e53a4a59aed5a0263150b153973603c0e5206c756",
+      "songIds": [
+        "wake-up-your-ears"
+      ],
+      "pageTitle": "Listen to 金海心 精选 - EP by 金海心 | Spotify",
+      "title": "金海心 精选 - EP",
+      "publisher": "金海心 / Spotify",
+      "coverKind": "release",
+      "declaredImage": "https://i.scdn.co/image/ab67616d0000b2733fe424b86ca18b65eb0b22a6",
+      "declaredVia": "open-graph-image",
+      "imageUrl": "https://i.scdn.co/image/ab67616d0000b2733fe424b86ca18b65eb0b22a6",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-01T09:37:48.950Z",
+      "sha256": "c47b6b75117a3e420da684688c566d6ff4277e4571d151acf0741bde672fd76e",
+      "bytes": 131874,
+      "width": 640,
+      "height": 640,
+      "trackEvidence": {
+        "url": "https://open.spotify.com/embed/album/2PLAldSlxQ7CI9TVN6iPF0",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T09:37:48.251Z",
+        "sha256": "3ff7be97cb767a4ef83a6503acea7dcbf55a1b2784dcfdaa3d9e383265639b98"
+      },
+      "tracks": [
+        {
+          "songId": "wake-up-your-ears",
+          "title": "把耳朵叫醒"
+        }
+      ]
+    },
+    {
       "publication": "https://open.spotify.com/album/34OXATNlyM574Pzx34y3ui",
       "documentUrl": "https://open.spotify.com/album/34OXATNlyM574Pzx34y3ui",
       "httpStatus": 200,
@@ -46211,6 +46487,36 @@
       "bytes": 158875,
       "width": 797,
       "height": 600
+    },
+    {
+      "publication": "https://pinocchiop.com/news/780",
+      "documentUrl": "https://pinocchiop.com/discography/744",
+      "httpStatus": 200,
+      "observedAt": "2026-12-01T09:32:35.713Z",
+      "htmlSha256": "357eacfeca799f6f2bd85bd79a8dcd7a2d5b04d49d8e4c4826f30fb2f9966423",
+      "songIds": [
+        "hey-hey-hey-pinocchio"
+      ],
+      "pageTitle": "5th Full Album 『ラヴ』（21.8.11 / MUI-0001） | ピノキオピー オフィシャルウェブサイト",
+      "title": "ラヴ",
+      "publisher": "ピノキオピー",
+      "coverKind": "release",
+      "declaredImage": "https://pinocchiop.com/wp-content/uploads/2021/05/%E3%83%A9%E3%82%A6%E3%82%99_%E3%82%B7%E3%82%99%E3%83%A3%E3%82%B1_%E5%B7%AE%E6%9B%BF%E7%89%88.jpg",
+      "declaredVia": "page-image",
+      "edition": "MUI-0001",
+      "imageUrl": "https://pinocchiop.com/wp-content/uploads/2021/05/%E3%83%A9%E3%82%A6%E3%82%99_%E3%82%B7%E3%82%99%E3%83%A3%E3%82%B1_%E5%B7%AE%E6%9B%BF%E7%89%88.jpg",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-01T09:36:06.777Z",
+      "sha256": "e803bb50cd9254fe4937a8c45ccebf823072de3f8b2a48d5e3a96bd7cd967b3d",
+      "bytes": 172578,
+      "width": 2215,
+      "height": 2215,
+      "tracks": [
+        {
+          "songId": "hey-hey-hey-pinocchio",
+          "title": "ねぇねぇねぇ。"
+        }
+      ]
     },
     {
       "publication": "https://pinocchiop.com/underworld/",
@@ -46329,6 +46635,43 @@
       "height": 800
     },
     {
+      "publication": "https://sr.mihoyo.com/news/160771?type=news",
+      "documentUrl": "https://music.apple.com/us/album/ripples-of-past-reverie-honkai-star-rail-cyrene/1850409281",
+      "httpStatus": 200,
+      "observedAt": "2026-12-01T09:34:39.708Z",
+      "htmlSha256": "7e7316abf7b10058a247a4563896b8fcf382bc8dfa5012f9d97008e8f77b42a2",
+      "songIds": [
+        "ripples-of-past-reverie"
+      ],
+      "pageTitle": "‎Ripples of Past Reverie (Honkai: Star Rail Cyrene Animated Short Single) - EP - Album by HOYO-MiX - Apple Music",
+      "title": "Ripples of Past Reverie (Honkai: Star Rail Cyrene Animated Short Single) - EP",
+      "publisher": "HOYO-MiX",
+      "coverKind": "release",
+      "declaredImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/78/a9/fc/78a9fc9e-e457-d776-fcd9-ffc5a29de2b5/199806310540.jpg/632x632bb.webp",
+      "declaredVia": "image-srcset",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/78/a9/fc/78a9fc9e-e457-d776-fcd9-ffc5a29de2b5/199806310540.jpg/632x632bb.webp",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-01T09:36:07.541Z",
+      "sha256": "ce594a54fac4c8a674d8a2ce845cd0a7e6a914ae41430d5ede654f02595d1d71",
+      "bytes": 46110,
+      "width": 632,
+      "height": 632,
+      "tracks": [
+        {
+          "songId": "ripples-of-past-reverie",
+          "title": "Ripples of Past Reverie (Chinese Ver.)",
+          "artist": "HOYO-MiX & Angela Chang",
+          "trackId": 1850409308
+        }
+      ],
+      "trackEvidence": {
+        "url": "https://itunes.apple.com/lookup?id=1850409281&country=US&entity=song&limit=200",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T09:36:25.524Z",
+        "sha256": "854344f8ec65854c8cd7bda642bfd3073fb4a729e128db8e7e1633b8d6e8f212"
+      }
+    },
+    {
       "publication": "https://store.steampowered.com/app/1638240/Sword_and_Fairy_5_Prequel_OST/?l=schinese",
       "documentUrl": "https://store.steampowered.com/app/1638240/Sword_and_Fairy_5_Prequel_OST/?l=schinese",
       "httpStatus": 200,
@@ -46376,6 +46719,74 @@
       "height": 380
     },
     {
+      "publication": "https://www.aniplex.co.jp/lineup/bakemonogatari/products/detail/?id=1145",
+      "documentUrl": "https://music.apple.com/jp/album/%E6%AD%8C%E7%89%A9%E8%AA%9E-special-edition/1535798229",
+      "httpStatus": 200,
+      "observedAt": "2026-12-01T09:34:42.654Z",
+      "htmlSha256": "56d6db1311aae37a79838927bb36e743a6ec49a526255c18c66e060ed698780d",
+      "songIds": [
+        "renai-circulation"
+      ],
+      "pageTitle": "‎歌物語 Special Edition - 物語シリーズのアルバム - Apple Music",
+      "title": "歌物語 Special Edition",
+      "publisher": "物語シリーズ / Aniplex",
+      "coverKind": "release",
+      "declaredImage": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/55/3f/f1/553ff15f-c6f5-9a37-cec0-5b7f5b0137e6/jacket_ANXX00880B00Z_550.jpg/632x632bb.webp",
+      "declaredVia": "image-srcset",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/55/3f/f1/553ff15f-c6f5-9a37-cec0-5b7f5b0137e6/jacket_ANXX00880B00Z_550.jpg/632x632bb.webp",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-01T09:36:08.610Z",
+      "sha256": "53fbbd69f2b6014e58043d491d277d8e85d1b18f6e88f2535819d1673a7118af",
+      "bytes": 32680,
+      "width": 632,
+      "height": 632,
+      "tracks": [
+        {
+          "songId": "renai-circulation",
+          "title": "恋愛サーキュレーション",
+          "artist": "物語シリーズ",
+          "trackId": 1535798233
+        }
+      ],
+      "trackEvidence": {
+        "url": "https://itunes.apple.com/lookup?id=1535798229&country=JP&entity=song&limit=200",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T09:36:27.181Z",
+        "sha256": "cf8aa8fc63124c829ebd3752511335238c1ccb8bc0fe70073dfadb789c792b78"
+      }
+    },
+    {
+      "publication": "https://www.aniplex.co.jp/news/detail/?id=47970",
+      "documentUrl": "https://online.aniplex.co.jp/itemPtGJaXcZ.html",
+      "httpStatus": 200,
+      "observedAt": "2026-12-01T09:34:41.283Z",
+      "htmlSha256": "65773f2810a30adba2d9d5ad88407c129dbac731785c44245d0e8678a9034876",
+      "songIds": [
+        "fukashigi-no-carte"
+      ],
+      "pageTitle": "不可思議のカルテ",
+      "title": "不可思議のカルテ",
+      "publisher": "Aniplex",
+      "coverKind": "release",
+      "declaredImage": "https://online.aniplex.co.jp/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw5a596659/items/items3000/3327/contents/11559.jpg",
+      "declaredVia": "page-image",
+      "imageCaption": "不可思議のカルテ",
+      "edition": "SVWC-70368",
+      "imageUrl": "https://online.aniplex.co.jp/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw5a596659/items/items3000/3327/contents/11559.jpg",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-01T09:37:49.494Z",
+      "sha256": "344fae627568a55107a811c97c6620c429bd58c32ac269ffc5b7ace59009adb2",
+      "bytes": 353601,
+      "width": 600,
+      "height": 600,
+      "tracks": [
+        {
+          "songId": "fukashigi-no-carte",
+          "title": "不可思議のカルテ"
+        }
+      ]
+    },
+    {
       "publication": "https://www.fate-sn.com/ubw/music/",
       "documentUrl": "https://www.fate-sn.com/ubw/music/",
       "httpStatus": 200,
@@ -46399,6 +46810,57 @@
       "bytes": 11428,
       "width": 180,
       "height": 153
+    },
+    {
+      "publication": "https://www.fwinc.co.jp/manosaba_CD/haishin",
+      "documentUrl": "https://music.apple.com/us/album/%E9%AD%94%E6%B3%95%E5%B0%91%E5%A5%B3%E3%83%8E%E9%AD%94%E5%A5%B3%E8%A3%81%E5%88%A4-%E3%82%B3%E3%83%B3%E3%83%97%E3%83%AA%E3%83%BC%E3%83%88%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%E3%82%B5%E3%82%A6%E3%83%B3%E3%83%89%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF/1842095381",
+      "httpStatus": 200,
+      "observedAt": "2026-12-01T09:34:39.072Z",
+      "htmlSha256": "81bb2caf857282bc9c2901f9bb00c6c6bbb7ba5fcd9540512dd9707aea1284f7",
+      "songIds": [
+        "lavi-bavellabion",
+        "madear-madear",
+        "bloom-manosaba"
+      ],
+      "pageTitle": "‎Magical Girl Witch Trials Complete Original Sound Track - Album by Yusuke Kondo - Apple Music",
+      "title": "Magical Girl Witch Trials Complete Original Sound Track",
+      "publisher": "Frontier Works / Acacia",
+      "coverKind": "release",
+      "declaredImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/be/cc/d1/beccd119-d0e9-18f9-90de-d5f25e923234/4580798297746_Cover.jpg/632x632bb.webp",
+      "declaredVia": "image-srcset",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/be/cc/d1/beccd119-d0e9-18f9-90de-d5f25e923234/4580798297746_Cover.jpg/632x632bb.webp",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-01T09:36:08.196Z",
+      "sha256": "fdfec7ece286a20775772763ae5bde46e3cd8774cd7da338377922e399b8bdfb",
+      "bytes": 36010,
+      "width": 632,
+      "height": 632,
+      "tracks": [
+        {
+          "songId": "lavi-bavellabion",
+          "title": "LaVI-Bavellabion",
+          "artist": "Nana Mikitani",
+          "trackId": 1842095393
+        },
+        {
+          "songId": "madear-madear",
+          "title": "MAdEaR MAdEaR",
+          "artist": "Haru Shinonome",
+          "trackId": 1842096372
+        },
+        {
+          "songId": "bloom-manosaba",
+          "title": "bloom",
+          "artist": "Nana Mikitani",
+          "trackId": 1842096363
+        }
+      ],
+      "trackEvidence": {
+        "url": "https://itunes.apple.com/lookup?id=1842095381&country=US&entity=song&limit=200",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T09:36:26.444Z",
+        "sha256": "efec59f3b523894d3c44f597c862521f5eea6a7b39e9f5301c4129a38584b2d0"
+      }
     },
     {
       "publication": "https://www.him.com.tw/albumcon.php?cid=143",
@@ -46445,6 +46907,37 @@
       "bytes": 191318,
       "width": 3000,
       "height": 3000
+    },
+    {
+      "publication": "https://www.joysound.com/web/search/song/410230",
+      "documentUrl": "https://www.cdjapan.co.jp/product/DGMA-10001",
+      "httpStatus": 200,
+      "observedAt": "2026-12-01T09:36:25.666Z",
+      "htmlSha256": "d1a22a892e07d817b94ffc0d86c9c8d744df665cdfda526baba13e8578f7b323",
+      "songIds": [
+        "oborozuki-minato"
+      ],
+      "pageTitle": "CDJapan : magnet -favorites plus- minato (Ryusei P) feat. Hatsune Miku CD Album",
+      "title": "magnet -favorites plus-",
+      "publisher": "minato / CDJapan",
+      "coverKind": "release",
+      "declaredImage": "https://st.cdjapan.co.jp/pictures/l/11/26/DGMA-10001.jpg?v=1",
+      "declaredVia": "page-image",
+      "imageCaption": "product image 1",
+      "edition": "DGMA-10001",
+      "imageUrl": "https://st.cdjapan.co.jp/pictures/l/11/26/DGMA-10001.jpg?v=1",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-01T09:37:48.612Z",
+      "sha256": "7dd78772c263295baf067cba8acda4719c82160ebe76c829c4bcd7274b361f69",
+      "bytes": 60043,
+      "width": 500,
+      "height": 442,
+      "tracks": [
+        {
+          "songId": "oborozuki-minato",
+          "title": "朧月"
+        }
+      ]
     },
     {
       "publication": "https://www.jvcmusic.co.jp/-/Linkall/VE3WT-10625.html",
@@ -46517,6 +47010,73 @@
       "edition": "通常盤・CD+DVD盤"
     },
     {
+      "publication": "https://www.qobuz.com/us-en/album/-/h1b9f19uzjloa",
+      "documentUrl": "https://music.apple.com/gb/album/%E5%AD%B8%E8%B2%93%E5%8F%AB-single/1606688981",
+      "httpStatus": 200,
+      "observedAt": "2026-12-01T09:34:37.106Z",
+      "htmlSha256": "8fefc109dd5d9785fad6bc357a66c2df3655a5285fafe40ca73aa6995b22018e",
+      "songIds": [
+        "learn-to-meow"
+      ],
+      "pageTitle": "‎學貓叫 - Single - Album by 小潘潘 & Cheney. F - Apple Music",
+      "title": "學貓叫 - Single",
+      "publisher": "小潘潘 & Cheney. F",
+      "coverKind": "release",
+      "declaredImage": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f4/cc/0e/f4cc0ec0-19b8-b3a3-cb6e-6b94bbf532dd/697794440879.jpg/632x632bb.webp",
+      "declaredVia": "image-srcset",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f4/cc/0e/f4cc0ec0-19b8-b3a3-cb6e-6b94bbf532dd/697794440879.jpg/632x632bb.webp",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-01T09:36:05.991Z",
+      "sha256": "b283c559b4f03597f6be83a4df1230bbb84fa7133c13e55da08983a091d5cdcc",
+      "bytes": 31040,
+      "width": 632,
+      "height": 632,
+      "tracks": [
+        {
+          "songId": "learn-to-meow",
+          "title": "學貓叫",
+          "artist": "小潘潘 & Cheney. F",
+          "trackId": 1606689096
+        }
+      ],
+      "trackEvidence": {
+        "url": "https://itunes.apple.com/lookup?id=1606688981&country=GB&entity=song&limit=200",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T09:36:25.166Z",
+        "sha256": "050302731b278ce3822f762e8153cd787ae2a442ed4aac44f94b163417761ba2"
+      }
+    },
+    {
+      "publication": "https://www.sonymusic.co.jp/artist/garnidelia/info/470896",
+      "documentUrl": "https://www.sonymusic.co.jp/artist/garnidelia/info/470590",
+      "httpStatus": 200,
+      "observedAt": "2026-12-01T09:32:31.999Z",
+      "htmlSha256": "f016c21d9c77c3ce0754192da345024edb13c6084e975e39299ccb893b19cf9d",
+      "songIds": [
+        "gokuraku-jodo"
+      ],
+      "pageTitle": "8月17日発売、new single「約束 -Promise code-」期間生産限定盤のジャケット写真公開！ | GARNiDELiA | ソニーミュージックオフィシャルサイト",
+      "title": "約束 -Promise code-",
+      "publisher": "GARNiDELiA / Sony Music",
+      "coverKind": "release",
+      "declaredImage": "https://www.sonymusic.co.jp/img/common/artist_image/70007000/70007036/images/yakusoku_anime.JK_web.jpg",
+      "declaredVia": "page-image",
+      "edition": "期間生産限定盤",
+      "imageUrl": "https://www.sonymusic.co.jp/img/common/artist_image/70007000/70007036/images/yakusoku_anime.JK_web.jpg",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-01T09:36:04.756Z",
+      "sha256": "77514b6ff83280201ed16076e184acebb4c1bf381f4a9f03aa6287a4609ff6fc",
+      "bytes": 121976,
+      "width": 880,
+      "height": 784,
+      "tracks": [
+        {
+          "songId": "gokuraku-jodo",
+          "title": "極楽浄土"
+        }
+      ]
+    },
+    {
       "publication": "https://www.touhou-music.jp/introduce/10th-anniversary-bad-apple-feat-nomico/",
       "documentUrl": "https://www.touhou-music.jp/introduce/10th-anniversary-bad-apple-feat-nomico/",
       "httpStatus": 200,
@@ -46539,6 +47099,36 @@
       "bytes": 158780,
       "width": 1024,
       "height": 1024
+    },
+    {
+      "publication": "https://www.watanare-anime.com/music/",
+      "documentUrl": "https://www.sonymusic.co.jp/artist/nanaoakari/info/575468",
+      "httpStatus": 200,
+      "observedAt": "2026-12-01T09:32:33.338Z",
+      "htmlSha256": "0355661dd660d8e49fac3cac944e6a1ccf1395df6ab7759e78eccd1d383f3e41",
+      "songIds": [
+        "murimuri-evolution"
+      ],
+      "pageTitle": "ナナヲアカリ、7月23日発売の“わたなれ”オープニングテーマ「ムリムリ進化論」の収録内容が発表！アニメ描き下ろしジャケットが公開！！ そして、「ムリムリ進化論」MVを本日、7月14日（月）21時にプレミア公開決定！！ | ナナヲアカリ | ソニーミュージックオフィシャルサイト",
+      "title": "ムリムリ進化論",
+      "publisher": "ナナヲアカリ / Sony Music",
+      "coverKind": "release",
+      "declaredImage": "https://www.sonymusic.co.jp/img/common/artist_image/70008000/70008304/images/murimuri_DG_H1_ol_RGB.jpg",
+      "declaredVia": "page-image",
+      "edition": "期間生産限定盤 CD+BD",
+      "imageUrl": "https://www.sonymusic.co.jp/img/common/artist_image/70008000/70008304/images/murimuri_DG_H1_ol_RGB.jpg",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-01T09:36:04.588Z",
+      "sha256": "b40c476a6b0c310903d783ee4bdd0e1b941716e8aa7eae67ebc33dbe0fd8ed41",
+      "bytes": 182708,
+      "width": 880,
+      "height": 1182,
+      "tracks": [
+        {
+          "songId": "murimuri-evolution",
+          "title": "ムリムリ進化論"
+        }
+      ]
     },
     {
       "publication": "https://www.yuuhei-satellite.jp/wp/364",
@@ -46609,6 +47199,43 @@
       "bytes": 2960812,
       "width": 1969,
       "height": 1969
+    },
+    {
+      "publication": "https://zenless.hoyoverse.com/en-us/news/161671",
+      "documentUrl": "https://music.apple.com/us/album/tiny-giant-single/1866513276",
+      "httpStatus": 200,
+      "observedAt": "2026-12-01T09:34:37.709Z",
+      "htmlSha256": "31ec85705e00ab6b03511a1294d690320b0ca13ce32e727c0ab0bbcc92c07f14",
+      "songIds": [
+        "tiny-giant-zenless-zone-zero"
+      ],
+      "pageTitle": "‎Tiny Giant - Single - Album by Sān-Z, HOYO-MiX & Ashley Alisha - Apple Music",
+      "title": "Tiny Giant - Single",
+      "publisher": "Sān-Z / HOYO-MiX",
+      "coverKind": "release",
+      "declaredImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8e/63/99/8e639972-f779-b10e-58c0-02875ff1e451/cover.jpg/632x632bb.webp",
+      "declaredVia": "image-srcset",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8e/63/99/8e639972-f779-b10e-58c0-02875ff1e451/cover.jpg/632x632bb.webp",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-01T09:36:07.875Z",
+      "sha256": "9ea6c014c38f6766299f019b6181d3684e84eeec5b4446de24945c99cd67b8ae",
+      "bytes": 53704,
+      "width": 632,
+      "height": 632,
+      "tracks": [
+        {
+          "songId": "tiny-giant-zenless-zone-zero",
+          "title": "Tiny Giant",
+          "artist": "Sān-Z, HOYO-MiX & Ashley Alisha",
+          "trackId": 1866513467
+        }
+      ],
+      "trackEvidence": {
+        "url": "https://itunes.apple.com/lookup?id=1866513276&country=US&entity=song&limit=200",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T09:36:26.065Z",
+        "sha256": "9eb6241adf627cdd26ff18e36b2d641d99bb15c41c278dbf0393344b8aff85e5"
+      }
     }
   ]
 }

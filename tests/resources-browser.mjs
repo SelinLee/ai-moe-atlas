@@ -13,6 +13,9 @@ const songs=JSON.parse(await readFile('content/songs.json','utf8'));
 const collections=JSON.parse(await readFile('content/resource-collections.json','utf8'));
 const uploadEvidence=JSON.parse(await readFile('content/upload-cover-links.json','utf8'));
 const uploadCoverTargets=new Map([...uploadEvidence.covers,...uploadEvidence.noteCovers, ...uploadEvidence.githubCovers, ...uploadEvidence.steamCovers, ...uploadEvidence.youtubeCovers, ...uploadEvidence.appleMusicCovers, ...uploadEvidence.niconicoCovers, ...uploadEvidence.musicPageCovers].map(cover=>[cover.publication,cover.imageUrl]));
+const songCoverSources=new Map([...uploadEvidence.musicPageCovers,...uploadEvidence.youtubeCovers]
+ .filter(cover=>cover.documentUrl && cover.documentUrl!==cover.publication)
+ .map(cover=>[cover.publication,cover.documentUrl]));
 const rankedSongs=rankSongsByLikes(songs,new Map(registry.records.map(record=>[record.id,record])));
 const pending=await readPendingAnimationCandidates(registry,new URL('../',import.meta.url));
 const starRecords=await readInteractiveStars(registry,new URL('../',import.meta.url));
@@ -169,6 +172,10 @@ try{
   for(const song of songs){
    const card=page.locator('#'+song.id);
    assert.equal(await card.locator('[data-song-original]').getAttribute('href'),song.original.url);
+   const coverSource=songCoverSources.get(song.original.url);
+   const sourceLink=card.locator('[data-song-cover-source]');
+   assert.equal(await sourceLink.count(),coverSource?1:0);
+   if(coverSource)assert.equal(await sourceLink.getAttribute('href'),coverSource);
    assert.deepEqual(await card.locator('[data-song-version]').evaluateAll(links=>links.map(link=>link.href)),
     song.versions.map(version=>registry.records.find(record=>record.id===version.id).url));
   }

@@ -169,6 +169,8 @@ Compare how different authors write a character’s voice and reactions. Both ZC
 
 ### 🎵 Songs
 
+Song entries also link to the cover source when it comes from a separate release page. [Shinunoga E-Wa](https://selinlee.github.io/ai-moe-atlas/en/songs/#shinunoga-e-wa) · [Fukashigi no Carte](https://selinlee.github.io/ai-moe-atlas/en/songs/#fukashigi-no-carte) · [For River · To the Moon](https://selinlee.github.io/ai-moe-atlas/en/songs/#for-river-to-the-moon)
+
 Open release artwork published by the artist or label from these song entries. [Heart Pie Dancehall](https://selinlee.github.io/ai-moe-atlas/en/songs/#heart-pie-dancehall) · [NIGHT DANCER](https://selinlee.github.io/ai-moe-atlas/en/songs/#night-dancer-imase) · [Matasaburō](https://selinlee.github.io/ai-moe-atlas/en/songs/#matasaburou-yorushika)
 
 Open the original Niconico upload cover from these song entries. [phony](https://selinlee.github.io/ai-moe-atlas/en/songs/#phony) · [Happy Halloween](https://selinlee.github.io/ai-moe-atlas/en/songs/#happy-halloween) · [Unknown Mother-Goose](https://selinlee.github.io/ai-moe-atlas/en/songs/#unknown-mother-goose)
