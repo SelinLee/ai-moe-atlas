@@ -12,27 +12,36 @@ console.log(`Validated ${resourceCount} resource records, localized metadata, pr
 console.log(`Validated ${interactiveStars.length} ranked GitHub Star observations.`);
 
 const uploadCovers=JSON.parse(await readFile('content/upload-cover-links.json','utf8'));
+const songs=JSON.parse(await readFile('content/songs.json','utf8'));
+const songPublications=new Set(songs.map(song=>song.original.url));
+const digestPattern = /^[0-9a-f]{64}$/;
 if (uploadCovers.usage !== 'external-link-only' || uploadCovers.method !== 'isolated-headless-google-chrome') {
   throw new Error('Invalid upload cover evidence scope');
 }
 const recordsByUrl=new Map(resources.records.map(r=>[r.url,r]));
 async function uploadMatchesRecord(cover, record) {
-  if (!record || !/^BV[a-zA-Z0-9]{10}$/.test(cover.bvid) || record.url!==`https://www.bilibili.com/video/${cover.bvid}/`) return false;
   if (record.category==='animation') {
     return record.bvid===cover.bvid && cover.title===record.sourceTitle && Date.parse(record.publishedAt)===cover.pubdate*1000;
   }
   const post=JSON.parse(await readFile(record.evidence.path,'utf8'));
-  const original=post.officialVideo ?? post.metadata ?? post;
-  const creatorId=original.publisherId ?? original.owner?.mid ?? original.creatorId ??
+  const original=post.officialVideo ?? post.metadata ?? post.original ?? post;
+  const creatorId=original.publisherId ?? original.owner?.mid ?? original.creatorId ?? original.uploaderId ??
     Number(original.creatorProfile?.match(/^https:\/\/space\.bilibili\.com\/(\d+)$/)?.[1]);
-  const samePublication=original.pubdate ? original.pubdate===cover.pubdate :
+  const publicationTime=original.pubdate ?? (original.publishedAt ? Date.parse(original.publishedAt)/1000 : undefined);
+  const samePublication=publicationTime!==undefined ? publicationTime===cover.pubdate :
     original.title?.replace(/_哔哩哔哩_bilibili$/, '')===cover.title;
   return post.url===record.url && original.bvid===cover.bvid && creatorId===cover.publisherId && samePublication;
 }
 const coverPublications=new Set();
 for (const cover of uploadCovers.covers) {
   const record=recordsByUrl.get(cover.publication);
-  if (!(await uploadMatchesRecord(cover,record)) || coverPublications.has(record.url) ||
+  const songSource=songPublications.has(cover.publication) &&
+    digestPattern.test(cover.sourceSha256) && digestPattern.test(cover.descriptionSha256) &&
+    cover.publisherUrl===`https://space.bilibili.com/${cover.publisherId}` &&
+    cover.declaredImage?.replace(/^http:/,'https:')===cover.imageUrl;
+  if (!/^BV[a-zA-Z0-9]{10}$/.test(cover.bvid) || cover.publication!==`https://www.bilibili.com/video/${cover.bvid}/` ||
+      !(record ? await uploadMatchesRecord(cover,record) : songSource) ||
+      (cover.sourceSha256!==undefined && !songSource) || coverPublications.has(cover.publication) ||
       cover.snapshotUrl!=='https://api.bilibili.com/x/web-interface/view?bvid='+cover.bvid ||
       cover.httpStatus!==200 || cover.code!==0 || !cover.title?.trim() || !cover.publisher?.trim() ||
       !Number.isSafeInteger(cover.publisherId) || cover.publisherId<=0 || !Number.isSafeInteger(cover.pubdate) || cover.pubdate<=0 ||
@@ -41,7 +50,7 @@ for (const cover of uploadCovers.covers) {
       !(Date.parse(cover.imageObservedAt)>=Date.parse(cover.observedAt) && Date.parse(cover.observedAt)>=cover.pubdate*1000)) {
     throw new Error('Invalid original upload cover evidence: '+cover.bvid);
   }
-  coverPublications.add(record.url);
+  coverPublications.add(cover.publication);
 }
 const pendingCoverIds=new Set();
 for (const row of uploadCovers.pending) {
@@ -64,7 +73,6 @@ for (const row of uploadCovers.pending) {
 }
 const notePublication = /^(https:\/\/note\.com\/[a-zA-Z0-9_]+)\/n\/n[0-9a-f]+$/;
 const noteImage = /^https:\/\/assets\.st-note\.com\/production\/uploads\/images\/\d+\/rectangle_large_type_2_[0-9a-f]+\.(jpe?g|png|webp)$/;
-const digestPattern = /^[0-9a-f]{64}$/;
 for (const cover of uploadCovers.noteCovers) {
   const record=recordsByUrl.get(cover.publication);
   if (!record || coverPublications.has(cover.publication) ||
@@ -138,8 +146,6 @@ for (const cover of uploadCovers.steamCovers) {
   }
   coverPublications.add(cover.publication);
 }
-const songs=JSON.parse(await readFile('content/songs.json','utf8'));
-const songPublications=new Set(songs.map(song=>song.original.url));
 for (const cover of uploadCovers.youtubeCovers) {
   const videoId=cover.publication.match(/^https:\/\/www\.youtube\.com\/watch\?v=([a-zA-Z0-9_-]{11})$/)?.[1];
   const image=cover.imageUrl.match(/^https:\/\/(?:i\.ytimg|img\.youtube)\.com\/vi\/([a-zA-Z0-9_-]{11})\/(?:hqdefault|sddefault|maxresdefault)\.jpg$/);

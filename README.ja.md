@@ -175,7 +175,7 @@ Apple Music を出典とする楽曲項目から、収録シングルやアル�
 
 以下の楽曲項目から、YouTube の元の投稿のカバー画像を開けます。 [world.execute(me);](https://selinlee.github.io/ai-moe-atlas/ja/songs/#world-execute-me) · [雨愛](https://selinlee.github.io/ai-moe-atlas/ja/songs/#rainie-love) · [夜に駆ける](https://selinlee.github.io/ai-moe-atlas/ja/songs/#racing-into-the-night)
 
-各曲の「元の投稿のカバー画像」から、Bilibili に投稿された画像を開けます。 [そばにいて](https://selinlee.github.io/ai-moe-atlas/ja/songs/#stay-by-my-side-whale) · [白ごはんと夢](https://selinlee.github.io/ai-moe-atlas/ja/songs/#rice-and-dreams)
+各曲の「元の投稿のカバー画像」から、Bilibili に投稿された画像を開けます。 [そばにいて](https://selinlee.github.io/ai-moe-atlas/ja/songs/#stay-by-my-side-whale) · [白ごはんと夢](https://selinlee.github.io/ai-moe-atlas/ja/songs/#rice-and-dreams) · [人は猫](https://selinlee.github.io/ai-moe-atlas/ja/songs/#humans-are-cats) · [影色舞](https://selinlee.github.io/ai-moe-atlas/ja/songs/#silhouette-dance)
 
 クジラ娘の「Token is Mine」から真島ゆろの原曲へ、「強風オールバック」の Gemini 版からは引用された Bilibili 再投稿とゆこぴ自身の MV へ移れます。 [Time is Mine](https://selinlee.github.io/ai-moe-atlas/ja/songs/#time-is-mine) · [強風オールバック](https://selinlee.github.io/ai-moe-atlas/ja/songs/#powerful-wind-slicked-back-hair)
 
