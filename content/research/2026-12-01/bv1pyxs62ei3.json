@@ -1,0 +1,34 @@
+{
+  "url": "https://www.bilibili.com/video/BV1PyxS62Ei3/",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-01T12:19:20.599Z",
+  "scope": "The platform view API matched the publisher and the entry in its official collection. Original cover bytes and cumulative likes were checked.",
+  "officialVideo": {
+    "bvid": "BV1PyxS62Ei3",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1PyxS62Ei3",
+    "observedAt": "2026-12-01T12:19:20.599Z",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "7点50，大肥鱼催你上早八",
+    "publisher": "双叶吸咖喱",
+    "publisherId": 3069153,
+    "pubdate": 1793786400,
+    "likes": 121716,
+    "publicationDate": "2026-11-04",
+    "sourceSha256": "1570ba80810524eea4fcc544491d050189e99d1233c8705c0241edcae010620f",
+    "duration": 165,
+    "coverUrl": "https://i2.hdslb.com/bfs/archive/18c14a814cc1e3860a772d4f318d2b5eddbbe3cf.jpg"
+  },
+  "descriptionSha256": "435c4740da7a4d7951afdb2f9e85eeb484a9633ddc5eeb775f9fa9806c2acd12",
+  "coverSha256": "463dbc51a0bd4d7c9d903a6dc506856911b8d98cd4d7161a089c728359eec873",
+  "coverObservedAt": "2026-12-01T12:19:34.203Z",
+  "creatorCollection": {
+    "url": "https://space.bilibili.com/3069153/lists/9491862?type=season",
+    "id": 9491862,
+    "title": "双叶与鱼与大学生活",
+    "listedTitle": "7点50，大肥鱼催你上早八",
+    "sourceRequest": "https://api.bilibili.com/x/web-interface/view?bvid=BV1f414zBEJ5",
+    "observedAt": "2026-12-01T12:18:29.963Z",
+    "sourceSha256": "d5f48be129ad787083389e58731422b92ca802df920f6ad248bbeabb292a1499"
+  }
+}

@@ -12,7 +12,7 @@ const leads=JSON.parse(await readFile('content/leads.json','utf8'));
 const songs=JSON.parse(await readFile('content/songs.json','utf8'));
 const collections=JSON.parse(await readFile('content/resource-collections.json','utf8'));
 const uploadEvidence=JSON.parse(await readFile('content/upload-cover-links.json','utf8'));
-const uploadCoverTargets=new Map([...uploadEvidence.covers,...uploadEvidence.bilibiliPostImages,...uploadEvidence.noteCovers, ...uploadEvidence.githubCovers, ...uploadEvidence.projectExternalPreviews, ...uploadEvidence.steamCovers, ...uploadEvidence.youtubeCovers, ...uploadEvidence.appleMusicCovers, ...uploadEvidence.niconicoCovers, ...uploadEvidence.musicPageCovers].map(cover=>[cover.publication,cover.imageUrl]));
+const uploadCoverTargets=new Map([...uploadEvidence.covers,...uploadEvidence.bilibiliPostImages, ...uploadEvidence.githubIssueImages,...uploadEvidence.noteCovers, ...uploadEvidence.githubCovers, ...uploadEvidence.projectExternalPreviews, ...uploadEvidence.steamCovers, ...uploadEvidence.youtubeCovers, ...uploadEvidence.appleMusicCovers, ...uploadEvidence.niconicoCovers, ...uploadEvidence.musicPageCovers].map(cover=>[cover.publication,cover.imageUrl]));
 const songCoverSources=new Map([...uploadEvidence.musicPageCovers,...uploadEvidence.youtubeCovers]
  .filter(cover=>cover.documentUrl && cover.documentUrl!==cover.publication)
  .map(cover=>[cover.publication,cover.documentUrl]));

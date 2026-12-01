@@ -179,6 +179,34 @@ function isGithubImagePath(assetPath, preview) {
   } catch { return false; }
 }
 
+for (const cover of uploadCovers.githubIssueImages) {
+  const record=recordsByUrl.get(cover.publication);
+  const issue=cover.publication.match(/^https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/issues\/([1-9]\d*)$/);
+  if (record?.category!=='sources' || !issue || cover.number!==Number(issue[1]) ||
+      coverPublications.has(cover.publication) || cover.imageHttpStatus!==200 ||
+      !/^https:\/\/github\.com\/user-attachments\/assets\/[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/i.test(cover.imageUrl) ||
+      !/^[a-z0-9-]+$/i.test(cover.account) || !digestPattern.test(cover.sha256) ||
+      ![cover.width,cover.height,cover.bytes].every(value=>Number.isSafeInteger(value)&&value>0) ||
+      !Number.isFinite(Date.parse(cover.observedAt))) {
+    throw new Error('Invalid GitHub issue attachment: '+cover.publication);
+  }
+  const original=await readEvidence(record.evidence,resourceRoot);
+  const author=original.authorAccount ?? original.creatorAccount ?? original.author;
+  const retained=[original.rawAttachment,...(original.files??[]),...(original.attachments??[])]
+    .find(image=>image?.url===cover.imageUrl);
+  const proof=await readEvidence(cover.attachmentEvidence,resourceRoot);
+  const submission=proof.submissions?.find(row=>row.publication===cover.publication);
+  if (original.url!==cover.publication || author?.toLowerCase()!==cover.account.toLowerCase() ||
+      retained?.sourceSha256!==cover.sha256 || retained.bytes!==cover.bytes ||
+      retained.width!==cover.width || retained.height!==cover.height ||
+      submission?.account!==cover.account || submission.number!==cover.number || submission.observedAt!==cover.observedAt ||
+      submission.priorEvidence?.sha256!==record.evidence.sha256 || !digestPattern.test(submission.bodySha256) ||
+      submission.image?.url!==cover.imageUrl || submission.image.sha256!==cover.sha256) {
+    throw new Error('GitHub attachment differs from the retained submission: '+cover.publication);
+  }
+  coverPublications.add(cover.publication);
+}
+
 for (const cover of uploadCovers.githubCovers) {
   const record=recordsByUrl.get(cover.publication);
   const match=cover.publication.match(/^https:\/\/github\.com\/([a-zA-Z0-9_.-]+\/[a-zA-Z0-9_.-]+)\/blob\/([0-9a-f]{40})\/((?:[a-zA-Z0-9_.-]+\/)*README(?:[._-][a-zA-Z0-9_-]+)?\.md)$/);
@@ -186,12 +214,15 @@ for (const cover of uploadCovers.githubCovers) {
   const rawRoot=`https://raw.githubusercontent.com/${repository}/${commit}/`;
   const rawReadme=rawRoot+readmePath;
   const preview=cover.kind==='project-preview';
+  const icon=cover.kind==='project-icon';
+  const documented=preview || icon;
   const lfs=cover.storage==='git-lfs';
   const imageRoot=lfs ? `https://media.githubusercontent.com/media/${repository}/${commit}/` : rawRoot;
   if (!record || !commit || readmePath.split('/').some(segment=>segment==='.' || segment==='..') ||
       coverPublications.has(cover.publication) || cover.commit!==commit ||
       cover.publisher!==record.publisher || cover.imageHttpStatus!==200 ||
-      (cover.kind!==undefined && !preview) || !isGithubImagePath(cover.assetPath,preview) ||
+      (cover.kind!==undefined && !documented) || !isGithubImagePath(cover.assetPath,documented) ||
+      (cover.sourceUrl!==undefined && !icon) ||
       (cover.storage!==undefined && (!lfs || !preview)) || cover.imageUrl!==imageRoot+cover.assetPath ||
       !/^[0-9a-f]{40}$/.test(cover.imageGitBlob) || !digestPattern.test(cover.sha256) ||
       ![cover.width,cover.height,cover.bytes].every(value=>Number.isSafeInteger(value)&&value>0) ||
@@ -199,7 +230,7 @@ for (const cover of uploadCovers.githubCovers) {
     throw new Error('Invalid GitHub upload cover evidence: '+cover.publication);
   }
   const observation=await readEvidence(cover.previewEvidence ?? record.evidence,resourceRoot);
-  if (preview) {
+  if (documented) {
     const source=cover.previewEvidence && observation.publication!==record.url
       ? observation.projects?.find(project=>project.publication===record.url)
       : observation;
@@ -212,6 +243,15 @@ for (const cover of uploadCovers.githubCovers) {
     const matches=lfs ? matchesLfs : hasRetainedFile(source,[cover.imageUrl],cover.sha256,cover.imageGitBlob,true);
     if (!matches) {
       throw new Error('GitHub preview differs from the retained project artwork: '+cover.publication);
+    }
+    if (icon) {
+      const document=source?.document;
+      const blobRoot=`https://github.com/${repository}/blob/${commit}/`;
+      if (!cover.previewEvidence || !document || !/^(?:[\w-]+\/)*[\w.-]+\.(md|py)$/i.test(document.path) ||
+          cover.sourceUrl!==blobRoot+document.path || document.rawUrl!==rawRoot+document.path ||
+          !/^[a-f0-9]{40}$/.test(document.gitBlob) || !digestPattern.test(document.sha256)) {
+        throw new Error('GitHub project icon needs a pinned source document: '+cover.publication);
+      }
     }
   } else if (cover.previewEvidence || !githubCoverDeclarationMatches(cover,rawReadme) ||
       !/^[0-9a-f]{40}$/.test(cover.readmeGitBlob) || !digestPattern.test(cover.readmeSha256) ||

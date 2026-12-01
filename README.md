@@ -50,7 +50,7 @@
 [AI GIRLS · 初见 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ ·《吉田的万圣节》](https://note.com/chatgpt_ysd/n/n43469edeace1) · [カワムラ · Gemini 的自主决定权](https://note.com/chatgpt_ysd/n/na1af2456310d)
 
 <!-- category-picks:animations -->
-**[🎬 动画与视频二创](#animations)** · 2330 条记录\
+**[🎬 动画与视频二创](#animations)** · 2358 条记录\
 [如果聊天窗口就是她的整个世界](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大肥鱼的合租日常 · 第二季 1–6 集合集](https://www.bilibili.com/video/BV14F1uzPEPH/) · [第十一夜 · 不情愿的龙](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
@@ -246,11 +246,11 @@ Apple Music 曲目现在可从歌曲条目打开对应单曲或专辑的发行�
 | [雨爱](https://selinlee.github.io/ai-moe-atlas/zh/songs/#rainie-love) | 楊丞琳 · Rainie Yang | 雨爱 · 司凤版 · 大鲸鱼翻唱 | 252,342 |
 | [Trouble Maker](https://selinlee.github.io/ai-moe-atlas/zh/songs/#trouble-maker-duo) | Trouble Maker · HyunA &amp; Jang Hyun-seung | 奶龙与豆包《Trouble Maker》· Token 没啦 | 246,830 |
 | [Let Me Go · 大肥鱼摸鱼歌](https://selinlee.github.io/ai-moe-atlas/zh/songs/#let-me-go) | 星落落_oi | 大肥鱼单曲《Let Me Go》动画 PV | 135,108 |
-| [说谎的马卡龙](https://selinlee.github.io/ai-moe-atlas/zh/songs/#usotsuki-macaron) | 暴飲暴食P feat. 重音テト | 大肥鱼翻唱《说谎的马卡龙》 | 120,563 |
-| [world.execute(me);](https://selinlee.github.io/ai-moe-atlas/zh/songs/#world-execute-me) | Mili | 如果聊天窗口就是她的整个世界 | 113,077 |
-| [烂奇迹](https://selinlee.github.io/ai-moe-atlas/zh/songs/#rotting-miracle) | 杨羊烊Koi | 大肥鱼翻唱《烂奇迹》 | 106,004 |
-| [般配之爱 · 拼接版](https://selinlee.github.io/ai-moe-atlas/zh/songs/#well-matched-love-mashup) | 砼棃 | 笨蛋的爱.md · 大肥鱼手绘版 | 88,287 |
-| [我的悲伤是水做的](https://selinlee.github.io/ai-moe-atlas/zh/songs/#my-sorrow-is-made-of-water) | ChiliChill · 洛天依 | 大肥鱼轻声翻唱《我的悲伤是水做的》 | 82,968 |
+| [说谎的马卡龙](https://selinlee.github.io/ai-moe-atlas/zh/songs/#usotsuki-macaron) | 暴飲暴食P feat. 重音テト | 大肥鱼翻唱《说谎的马卡龙》 | 120,727 |
+| [world.execute(me);](https://selinlee.github.io/ai-moe-atlas/zh/songs/#world-execute-me) | Mili | 如果聊天窗口就是她的整个世界 | 113,094 |
+| [烂奇迹](https://selinlee.github.io/ai-moe-atlas/zh/songs/#rotting-miracle) | 杨羊烊Koi | 大肥鱼翻唱《烂奇迹》 | 106,242 |
+| [般配之爱 · 拼接版](https://selinlee.github.io/ai-moe-atlas/zh/songs/#well-matched-love-mashup) | 砼棃 | 笨蛋的爱.md · 大肥鱼手绘版 | 88,452 |
+| [我的悲伤是水做的](https://selinlee.github.io/ai-moe-atlas/zh/songs/#my-sorrow-is-made-of-water) | ChiliChill · 洛天依 | 大肥鱼轻声翻唱《我的悲伤是水做的》 | 83,023 |
 
 [打开完整歌曲榜与全部版本](https://selinlee.github.io/ai-moe-atlas/zh/songs/) · [点赞观测证据](content/research/)
 
@@ -587,6 +587,10 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 补齐 8 个已收录 B 站条目的原投稿封面，以及 AAAAGENT 和七合一桌宠的作者预览。 [ZipZipPipe · AI 娘结算画面](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#zipzippipe-ai-girls-results-source) · [AAAAGENT · 鲸鱼娘设计](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#phoiex-aaaagent) · [七合一桌宠 · Claude 待机](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#seven-character-ai-desktop-pet) · [封面核对记录](content/research/2026-12-01/original-submission-and-desktop-preview-review.json)
 
 13 个已收录的 B 站条目补上原投稿封面，4 个互动项目补上项目文档中的预览。 [ZipZipPipe · 文心娘封面](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#zipzippipe-ernie-cover-source) · [風-隐 · GPT 白龙娘演示](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#feng-yin-white-dragon-desktop-demo) · [AI Passport · 像素小鲸初版](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#passport-whale-pet) · [核对记录](content/research/2026-12-01/creator-cover-and-documentation-preview-review.json)
+
+8 个已收录的投稿条目补上原帖配图，4 个桌宠条目补上项目图标。 [Ninon · Claude 女仆设定](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#ninon-maid-claude-sheet) · [奶油 · 鲸鱼娘婚服](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#naiyoucreamy-whale-wedding-original) · [BigFatFish · 启动器图标](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#hibikid-bigfatfish-codex-desktop) · [图件核对记录](content/research/2026-12-01/creator-attachments-and-project-icons-review.json)
+
+核实汐未央、星落落_oi 和双叶吸咖喱的 28 条二创，复核 25 条已收录作品的累计点赞。 [汐未央 · 鲸鱼娘的小本本](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1cs18znel8) · [点赞快照](content/research/2026-12-01/bilibili-cumulative-likes-creator-collections-and-rankings.json)
 
 新增 LingChat 等 3 个项目，并将棉花糖词条更新到 v1.0.0 的独立渲染舞台。 [LingChat](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#lingchat-interactive-story-companion) · [棉花糖 v1.0.0](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#dsh-desktop-petbox)
 

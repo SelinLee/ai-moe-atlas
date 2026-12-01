@@ -3,12 +3,16 @@ import type { Locale } from './i18n';
 import { navigation } from './navigation';
 
 export const uploadCoverByPublication = new Map(
-  [...evidence.covers, ...evidence.bilibiliPostImages, ...evidence.noteCovers, ...evidence.githubCovers, ...evidence.projectExternalPreviews, ...evidence.steamCovers, ...evidence.youtubeCovers, ...evidence.appleMusicCovers, ...evidence.niconicoCovers, ...evidence.musicPageCovers].map(cover => [cover.publication, cover.imageUrl] as const),
+  [...evidence.covers, ...evidence.bilibiliPostImages, ...evidence.githubIssueImages, ...evidence.noteCovers, ...evidence.githubCovers, ...evidence.projectExternalPreviews, ...evidence.steamCovers, ...evidence.youtubeCovers, ...evidence.appleMusicCovers, ...evidence.niconicoCovers, ...evidence.musicPageCovers].map(cover => [cover.publication, cover.imageUrl] as const),
 );
 
-export const projectCoverSources = new Map(evidence.projectExternalPreviews
-  .filter(cover => cover.sourceUrl !== cover.publication)
-  .map(cover => [cover.publication, cover.sourceUrl] as const));
+export const projectCoverSources = new Map<string, string>([
+  ...evidence.projectExternalPreviews
+    .filter(cover => cover.sourceUrl !== cover.publication)
+    .map(cover => [cover.publication, cover.sourceUrl] as const),
+  ...evidence.githubCovers.flatMap(cover => 'sourceUrl' in cover && cover.sourceUrl
+    ? [[cover.publication, cover.sourceUrl] as const] : []),
+]);
 
 const projectPreviewLabels = {
   'bilibili-demo': 'demoCover',
@@ -22,14 +26,16 @@ const projectPreviewLabels = {
   'github-linked-theme-preview': 'projectPreview',
 } as const;
 
-type CoverLabel = (typeof projectPreviewLabels)[keyof typeof projectPreviewLabels] | 'postAttachment' | 'releaseCover';
+type CoverLabel = (typeof projectPreviewLabels)[keyof typeof projectPreviewLabels] | 'postAttachment' | 'releaseCover' | 'projectIcon';
 
 const coverLabels = new Map<string, CoverLabel>([
-  ...evidence.bilibiliPostImages.map(cover => [cover.publication, 'postAttachment'] as const),
+  ...[...evidence.bilibiliPostImages, ...evidence.githubIssueImages].map(cover => [cover.publication, 'postAttachment'] as const),
   ...evidence.noteCovers.filter(cover => 'kind' in cover && cover.kind === 'article-figure')
     .map(cover => [cover.publication, 'postAttachment'] as const),
   ...evidence.githubCovers.filter(cover => 'kind' in cover && cover.kind === 'project-preview')
     .map(cover => [cover.publication, 'projectPreview'] as const),
+  ...evidence.githubCovers.filter(cover => 'kind' in cover && cover.kind === 'project-icon')
+    .map(cover => [cover.publication, 'projectIcon'] as const),
   ...evidence.projectExternalPreviews.map(cover => [cover.publication, projectPreviewLabels[cover.sourceKind as keyof typeof projectPreviewLabels]] as const),
   ...[...evidence.appleMusicCovers, ...evidence.musicPageCovers.filter(cover => cover.coverKind === 'release')]
     .map(cover => [cover.publication, 'releaseCover'] as const),

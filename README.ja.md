@@ -50,7 +50,7 @@
 [AI GIRLS · 初対面 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ · 吉田のハロウィン漫画](https://note.com/chatgpt_ysd/n/n43469edeace1) · [カワムラ · Gemini の自己決定権](https://note.com/chatgpt_ysd/n/na1af2456310d)
 
 <!-- category-picks:animations -->
-**[🎬 アニメ・動画二次創作](#animations)** · 2330 件\
+**[🎬 アニメ・動画二次創作](#animations)** · 2358 件\
 [チャット画面が彼女の世界のすべてだったら](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大きな魚のシェア生活 · 第2期1〜6話まとめ](https://www.bilibili.com/video/BV14F1uzPEPH/) · [第11夜 · 嫌々ながらの竜](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
@@ -246,11 +246,11 @@ Kimi 娘のオリジナルロック MV を追加。「雨愛」のクジラ版�
 | [雨愛](https://selinlee.github.io/ai-moe-atlas/ja/songs/#rainie-love) | 楊丞琳 · Rainie Yang | 雨愛 · 司鳳版 · 大きなクジラのカバー | 252,342 |
 | [Trouble Maker](https://selinlee.github.io/ai-moe-atlas/ja/songs/#trouble-maker-duo) | Trouble Maker · HyunA &amp; Jang Hyun-seung | ナイロンと豆包「Trouble Maker」· トークン切れ | 246,830 |
 | [Let Me Go · 大きな魚のサボり歌](https://selinlee.github.io/ai-moe-atlas/ja/songs/#let-me-go) | 星落落_oi | 大きな魚のシングル「Let Me Go」アニメ PV | 135,108 |
-| [うそつきマカロン](https://selinlee.github.io/ai-moe-atlas/ja/songs/#usotsuki-macaron) | 暴飲暴食P feat. 重音テト | 大きな魚が「うそつきマカロン」をカバー | 120,563 |
-| [world.execute(me);](https://selinlee.github.io/ai-moe-atlas/ja/songs/#world-execute-me) | Mili | チャット画面が彼女の世界のすべてだったら | 113,077 |
-| [烂奇迹](https://selinlee.github.io/ai-moe-atlas/ja/songs/#rotting-miracle) | 杨羊烊Koi | 大きな魚が歌う「烂奇迹」 | 106,004 |
-| [お似合いの愛 · マッシュアップ](https://selinlee.github.io/ai-moe-atlas/ja/songs/#well-matched-love-mashup) | 砼棃 | おばかの愛.md · 大きな魚の手描き版 | 88,287 |
-| [私の悲しみは水でできている](https://selinlee.github.io/ai-moe-atlas/ja/songs/#my-sorrow-is-made-of-water) | ChiliChill · 洛天依 | 大きな魚が「我的悲伤是水做的」をそっとカバー | 82,968 |
+| [うそつきマカロン](https://selinlee.github.io/ai-moe-atlas/ja/songs/#usotsuki-macaron) | 暴飲暴食P feat. 重音テト | 大きな魚が「うそつきマカロン」をカバー | 120,727 |
+| [world.execute(me);](https://selinlee.github.io/ai-moe-atlas/ja/songs/#world-execute-me) | Mili | チャット画面が彼女の世界のすべてだったら | 113,094 |
+| [烂奇迹](https://selinlee.github.io/ai-moe-atlas/ja/songs/#rotting-miracle) | 杨羊烊Koi | 大きな魚が歌う「烂奇迹」 | 106,242 |
+| [お似合いの愛 · マッシュアップ](https://selinlee.github.io/ai-moe-atlas/ja/songs/#well-matched-love-mashup) | 砼棃 | おばかの愛.md · 大きな魚の手描き版 | 88,452 |
+| [私の悲しみは水でできている](https://selinlee.github.io/ai-moe-atlas/ja/songs/#my-sorrow-is-made-of-water) | ChiliChill · 洛天依 | 大きな魚が「我的悲伤是水做的」をそっとカバー | 83,023 |
 
 [楽曲の全順位とすべてのバージョンを見る](https://selinlee.github.io/ai-moe-atlas/ja/songs/) · [いいね数の観測記録](content/research/)
 
@@ -587,6 +587,10 @@ dsh-TUI、Table Fridge、BigFatFish など5件を追加。dsh-TUI は Star 8,353
 収録済みの Bilibili 投稿8件に元のカバー画像へのリンクを追加しました。AAAAGENT と7キャラ入りのデスクトップペットには作者公開のプレビューを掲載しています。 [ZipZipPipe · AI 娘のリザルト画面](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#zipzippipe-ai-girls-results-source) · [AAAAGENT · クジラ娘のデザイン](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#phoiex-aaaagent) · [7キャラ入りデスクトップペット · Claude の待機アニメ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#seven-character-ai-desktop-pet) · [カバー画像の確認記録](content/research/2026-12-01/original-submission-and-desktop-preview-review.json)
 
 収録済みの Bilibili 投稿13件に元のカバー画像へのリンクを、インタラクティブ作品4件にプロジェクト文書のプレビューを追加しました。 [ZipZipPipe · ERNIE 娘のカバー](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#zipzippipe-ernie-cover-source) · [風-隐 · GPT 白竜娘のデモ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#feng-yin-white-dragon-desktop-demo) · [AI Passport · 初期のドット絵](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#passport-whale-pet) · [確認記録](content/research/2026-12-01/creator-cover-and-documentation-preview-review.json)
+
+収録済みの投稿8件に元の添付画像へのリンクを、デスクトップペット4件にプロジェクトのアイコンを追加しました。 [Ninon · Claude のメイド衣装設定](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#ninon-maid-claude-sheet) · [奶油 · クジラ娘の婚礼衣装](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#naiyoucreamy-whale-wedding-original) · [BigFatFish · ランチャーアイコン](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#hibikid-bigfatfish-codex-desktop) · [画像の確認記録](content/research/2026-12-01/creator-attachments-and-project-icons-review.json)
+
+汐未央、星落落_oi、双叶吸咖喱の公式コレクションから28件を確認し、収録済み25件の累計いいね数を更新しました。 [汐未央 · クジラ娘のメモ帳](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1cs18znel8) · [いいね記録](content/research/2026-12-01/bilibili-cumulative-likes-creator-collections-and-rankings.json)
 
 LingChat など3件を追加。棉花糖の項目を独自描画ステージの v1.0.0 へ更新。 [LingChat](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#lingchat-interactive-story-companion) · [棉花糖 v1.0.0](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#dsh-desktop-petbox)
 

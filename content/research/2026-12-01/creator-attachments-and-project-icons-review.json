@@ -1,0 +1,617 @@
+{
+  "scope": "Original attachments on creator submissions and accurately documented project icons. Artwork-specific terms and upstream attribution stay with each entry. External links only.",
+  "coverage": {
+    "covered": 232,
+    "total": 272,
+    "outstanding": [
+      {
+        "id": "dsh-whale",
+        "publication": "https://github.com/DawnVerge/dsh-whale/blob/140a7b9379fe6ca4c6e7d98998853aa930d656f3/README.md",
+        "reason": "readme-unavailable"
+      },
+      {
+        "id": "dsh-live2d-pet",
+        "publication": "https://github.com/hjw200775-ops/dsh-live2d-pet/blob/e4752c2cadd561ee2ae1804d81d1a410458a8f2c/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "zui-dsh-whale-overlay",
+        "publication": "https://github.com/zuishi2006-pixel/dsh-whale-pet/blob/89e06e73abcb2dbc8e846b449ded33d4970a1173/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "kujira-persona-pet",
+        "publication": "https://github.com/Tests4gptplay/dsh-kujira-persona/blob/7540e90c48cbacf2e4b2d95e4b1eec8239b33e3d/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "aibie-whale-desktop-pet",
+        "publication": "https://github.com/Aibie07/whale-girl-desktop-pet/blob/584b11f8d654ffcdf675e1ea38801f01c73c8bed/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "ryanffy-whale-balance-pet",
+        "publication": "https://github.com/RYANFFY/deepseek-dafeiyu-pet/blob/d2c2ee80dc6b9db4676b5edb57fa8d25d62d9c2a/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "pengchujin-doubao-pet",
+        "publication": "https://github.com/pengchujin/doubao-desktop-pet/blob/c5e2a709e0b5d53d42c6e2195ba27f0c2d7e3b5f/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "baili-codex-companion",
+        "publication": "https://github.com/chenyi380/baili-codex/blob/6231dc24e686f06f0f9ca69cf8246e3fd5930f33/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "dsh-dafeiyu-life",
+        "publication": "https://github.com/minedalang/dsh-dafeiyu-life/blob/4b9d16b7f384fca9a65b0b70d4757deccda518a9/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "joseph-blue-bailong-native-macos",
+        "publication": "https://github.com/Joseph-Blue/bailong-desktop-pet-mac-swift/blob/99e5d57ede7c3a269caa61e92242f65d0ede014d/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "zhanggui-qwen-desktop-pet",
+        "publication": "https://github.com/quiet-ledger-99/ZhangguiPet/blob/7bb977a16f39f01dcda418583cc401a47882b569/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "mingtianyou-dragon-task-pet",
+        "publication": "https://github.com/Mingtianyou/gptdragon-desktop-pet/blob/2892cbf724ed9d58619ff6f2c3e8e927be56f3bd/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "orbit-dsh-whale-companion-bridge",
+        "publication": "https://github.com/Ikaros-521/orbit-plugin-dsh-pet/blob/f620ff523c088865b58d3982c9d25d07a8cd9f2b/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "zcode-persona-modes-gijinka",
+        "publication": "https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "mrbakerboy-deepseek-macos-pet",
+        "publication": "https://github.com/MrBakerBoy/deepseek-desktop-pet/blob/51a6bfc17fb13ad37475dab56a4a460f11ff9981/README.md",
+        "reason": "readme-unavailable"
+      },
+      {
+        "id": "yunxi-gemini-antigravity-companion",
+        "publication": "https://github.com/YunXi0305/gemini-desktop-pet/blob/c065be6e8c217e2f1a1684aa2963dbdb9178c2c1/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "hhhzxyhhh-kimi-blue-ball-pet",
+        "publication": "https://github.com/hhhzxyhhh/kimi-desktop-pet/blob/6ef7f1b03254b63e21221edcf728cc34ed55dafc/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "nikaicheng-xiaoke-desktop-pet",
+        "publication": "https://github.com/nikaicheng66-cloud/claude-desktop-pet/blob/f5ac6afa65fb016e41cc36d564e625621781f4ea/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "kirito-claudia-desktop-pet",
+        "publication": "https://github.com/kirito1207/claudia-pet/blob/f955f848489d8e40d1f6c57504a3e2b7342173f4/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "jiangchen-dafeiyu-pi-desktop",
+        "publication": "https://github.com/jiangchen528/dafeiyu-pet-pidesktop/blob/b277919a1293a334d32579618917328ca773f173/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "zeroszhang-deepseek-desktop-lite",
+        "publication": "https://github.com/ZerosZhang/deepseek-pet/blob/9b708b64a300820c382d37967f05d3bf4c7e79f7/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "mfavorever-antigravity-gemini-widget",
+        "publication": "https://github.com/MFavorever/antigravity-gemini-widget/blob/b88fe21c3dcb786f74c6935333d5de179f4422d8/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "rattlesdike-codex-dragon-pet",
+        "publication": "https://github.com/rattlesdike/codex-dragon-pet-share/blob/da96d7432be873926e10a16fbd7005291518becb/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "nishenzhishun-codex-dragon-macos",
+        "publication": "https://github.com/nishenzhishun/codex-dragon-pet-macos/blob/97886c7fdb70eb33c83da88f78e1ea3f67b58360/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "renatoaug-clauddy",
+        "publication": "https://github.com/renatoaug/claude-usage-monitor/blob/42e82f1631e0ad71921532fd4d367f9eca2dfcd6/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "c-ling-dsh-plugin-pet",
+        "publication": "https://github.com/c-ling/dsh-plugin-pet/blob/672c068626a460268cc3e5514e9ff912dc5630a6/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "polaris-codex-pet",
+        "publication": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "dujun-ai-desktop-pet",
+        "publication": "https://github.com/dujun015-design/ai-desktop-pet/blob/b75ed824e799bc957cda4095c8b66e5fbe4ce75c/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "seawhilt-dafeiyu-shared-agent-pet",
+        "publication": "https://github.com/seawhilt/dafeiyu/blob/c38122adce7699e21912f4d77cde30b5d908b246/README.md",
+        "reason": "candidate-not-selected"
+      },
+      {
+        "id": "alps-link-four-whale-forms",
+        "publication": "https://github.com/Alps-Link/deepseek-whale-Desktop-pet/blob/be287ab1170c5ffebae181cd6bfc1735edf67102/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "c2006l-dafeiyu-local-companion",
+        "publication": "https://github.com/C2006L/dafeiyu/blob/7ca2bb30f977e01c52198e27cff1e9264c92c755/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "lcyyun-deepseek-chan-companion",
+        "publication": "https://github.com/lcyyun/deepseek-chan-companion/blob/b6f2d58d8a7faecce05bb4e41a633e3ecf6a591b/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "teambotics-deskbuddy-cloudling",
+        "publication": "https://github.com/Teambotics-OSS/deskbuddy/blob/a1fff1137ded1ed503403f4880fe3fddd78a5dd3/README.md",
+        "reason": "candidate-not-selected"
+      },
+      {
+        "id": "ikentrock-deskpet-cross-platform",
+        "publication": "https://github.com/ikentrock/deskpet/blob/12722887a45a57677f429c9eb1b2fd4ea4bed4bf/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "sereinmono-dsh-text-pet-host",
+        "publication": "https://github.com/sereinmono/dsh-desktop-pet/blob/955cbcebbdb280c20f76d267b12fc0fbf28b13ea/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "qw-dafeiyu-sticker-search",
+        "publication": "https://github.com/qw823091677/dafeiyu-stickers/blob/b6ba1361dd2bde0f2bdf3c45adae8ce2ff34be7e/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "kestre-fat-fish-desktop-mod",
+        "publication": "https://github.com/Kestre-l/dafeiyu-pet-mod/blob/f74fc04508a47a2e999d74e33ff9697b65b1091e/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "mizuki-live2d-fat-fish-shell",
+        "publication": "https://github.com/mizuki5101/dsh-dafyfish-pet/blob/c22bf4bd7263ee0d9a08405296bcef3d56c52b99/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "kawamura-yoshida-oshi-niwa",
+        "publication": "https://oshi-niwa.hasyamo.workers.dev/play?game=g_f6kmesm5svp4&entry=e_bmk27ywmh3we",
+        "reason": "no-pinned-github-readme"
+      },
+      {
+        "id": "nativedog-dsh-boot-animation",
+        "publication": "https://github.com/NativeDog1/dsh-boot-animation/blob/24c711296cb4af2618fef4f65e81346a660fc67b/README.md",
+        "reason": "no-pinned-raster-declaration"
+      }
+    ]
+  },
+  "submissions": [
+    {
+      "id": "ninon-coco-design-submission",
+      "publication": "https://github.com/lmy414/ai-girl-stickers/issues/120",
+      "number": 120,
+      "publisher": "Ninon",
+      "account": "ninondev",
+      "createdAt": "2026-10-13T09:57:49Z",
+      "issueUpdatedAt": "2026-10-13T16:33:18Z",
+      "observedAt": "2026-12-01T12:09:38.348Z",
+      "bodySha256": "13ce79266c66be62231aa5afe3730ae508ca99800f50a911dbe05f3beacb24e0",
+      "rights": {
+        "zh": "作者在该投稿中声明 CC BY-NC 4.0，并记录 GPT 生成及发夹修整。图鉴提供作者署名和原投稿。",
+        "en": "The creator declares CC BY-NC 4.0 and documents GPT generation and hairclip retouching. The atlas credits and links to the submission.",
+        "ja": "作者は CC BY-NC 4.0 を明記し、GPT 生成とヘアクリップの修正を記録。図鑑では署名と原投稿を掲載。"
+      },
+      "priorEvidence": {
+        "path": "content/research/2026-11-22/ninon-coco-design-submission.json",
+        "sha256": "04d57546fe880b8d61c2d081643e43490967f5f7a6e8c9668157d178c3446cbc",
+        "kind": "browser-metadata-extract"
+      },
+      "image": {
+        "url": "https://github.com/user-attachments/assets/132632fc-7cfa-405e-889f-4e255a92cf1d",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1845563,
+        "sha256": "0f4bec70f3fc60dbf672f3d9637014a3de696cf369919873670624014d0a67fb"
+      }
+    },
+    {
+      "id": "shiho320-claude-account-comic",
+      "publication": "https://github.com/lmy414/ai-girl-stickers/issues/121",
+      "number": 121,
+      "publisher": "Shiho320",
+      "account": "Shiho320",
+      "createdAt": "2026-10-13T16:52:03Z",
+      "issueUpdatedAt": "2026-10-14T01:20:28Z",
+      "observedAt": "2026-12-01T12:10:30.409Z",
+      "bodySha256": "681b8007cfeaad0def844d2a63be7787e111da97eaff58662ca77146bec70d15",
+      "rights": {
+        "zh": "作者同意原收录站审核后收录；独立转载与改编条件待核。",
+        "en": "Uploader consents to the receiving archive’s review and listing; independent republication/adaptation terms remain open.",
+        "ja": "投稿者は受入サイトの審査・掲載に同意。別サイト再配布・改変条件は確認待ち。"
+      },
+      "priorEvidence": {
+        "path": "content/research/2026-11-25/shiho320-claude-account-comic.json",
+        "sha256": "c30650987c6f36a3ffbf763257f982aa0d06119fb6fbea53dd675dccf02b6080",
+        "kind": "browser-metadata-extract"
+      },
+      "image": {
+        "url": "https://github.com/user-attachments/assets/94294b4a-5a8b-4407-91cd-ceaf578f98ff",
+        "width": 2016,
+        "height": 3584,
+        "bytes": 7991052,
+        "sha256": "0aec11503a360538d2cda7bfc385779655f3e3401a9efc4fffcbce70adabc660"
+      }
+    },
+    {
+      "id": "ninon-maid-claude-sheet",
+      "publication": "https://github.com/lmy414/ai-girl-stickers/issues/123",
+      "number": 123,
+      "publisher": "Ninon",
+      "account": "ninondev",
+      "createdAt": "2026-10-16T06:16:49Z",
+      "issueUpdatedAt": "2026-10-16T16:25:00Z",
+      "observedAt": "2026-12-01T12:09:40.681Z",
+      "bodySha256": "8279bade8b7644345dad59a27ed42e4fc79db455ca50aa29c7051ff0f7845ada",
+      "rights": {
+        "zh": "投稿声明允许蓝色大肥鱼核实后收录。附件与此前记录的哈希一致。图鉴提供原投稿链接，公开再利用条件待确认。",
+        "en": "Ninon’s submission permits collection by Blue Fat Fish. The attachment matches the earlier record. This atlas links to the original submission. Public reuse terms await confirmation.",
+        "ja": "投稿は藍色大肥魚での収録を許可。添付ファイルは前回の記録と一致。図鑑は原投稿にリンク。公開再利用の条件は確認待ち。"
+      },
+      "priorEvidence": {
+        "path": "content/research/2026-11-23/ninon-claude-maid-source-recheck.json",
+        "sha256": "f50390d121da002a107db002d957d4cbd54003287b048017ebe5405557e10bcc",
+        "kind": "browser-metadata-extract"
+      },
+      "image": {
+        "url": "https://github.com/user-attachments/assets/4b73dae3-0f10-4c63-9923-98065cfefafc",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2692633,
+        "sha256": "c18e77a7833649e33d0204af7896dfbf3883fc0a3c73f85905e8c2ce546a83b3"
+      }
+    },
+    {
+      "id": "ninon-claude-formal-dress-sheet",
+      "publication": "https://github.com/lmy414/ai-girl-stickers/issues/124",
+      "number": 124,
+      "publisher": "Ninon",
+      "account": "ninondev",
+      "createdAt": "2026-10-16T06:19:49Z",
+      "issueUpdatedAt": "2026-10-17T04:24:59Z",
+      "observedAt": "2026-12-01T12:09:49.526Z",
+      "bodySha256": "e83614fb3f9a07e233a859e3bb04000bae5573582a295921c2b943b05f9e71f5",
+      "rights": {
+        "zh": "投稿声明允许蓝色大肥鱼核实后收录。附件与此前记录的哈希一致。图鉴提供原投稿链接，公开再利用条件待确认。",
+        "en": "Ninon’s submission permits collection by Blue Fat Fish. The attachment matches the earlier record. This atlas links to the original submission. Public reuse terms await confirmation.",
+        "ja": "投稿は藍色大肥魚での収録を許可。添付ファイルは前回の記録と一致。図鑑は原投稿にリンク。公開再利用の条件は確認待ち。"
+      },
+      "priorEvidence": {
+        "path": "content/research/2026-11-23/ninon-claude-orange-dress-source-recheck.json",
+        "sha256": "4c65b11ce59de76a6d03b30568b4f10d88ce51ea5cf362fda9c15d432d7cbe8e",
+        "kind": "browser-metadata-extract"
+      },
+      "image": {
+        "url": "https://github.com/user-attachments/assets/c3aef19e-d5c9-41d7-9cb6-41d0516ccce3",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2121127,
+        "sha256": "62a841e162cbd71aa1a4cce8d7175832a4ce7c9d991db0079181f5ad9c92a5f3"
+      }
+    },
+    {
+      "id": "naiyoucreamy-whale-wedding-original",
+      "publication": "https://github.com/lmy414/ai-girl-stickers/issues/125",
+      "number": 125,
+      "publisher": "奶油",
+      "account": "naiyoucreamy",
+      "createdAt": "2026-10-17T06:43:29Z",
+      "issueUpdatedAt": "2026-10-17T16:27:12Z",
+      "observedAt": "2026-12-01T12:10:04.804Z",
+      "bodySha256": "bb8533d1d065b748e19a7ad4996cdf828911c17ef6b2102e020ff881e648b848",
+      "rights": {
+        "zh": "作者在投稿写明 CC0；既有社区鲸鱼娘设计的上游权利仍需另查。图鉴只提供来源链接。",
+        "en": "Uploader marks CC0; underlying rights in the familiar community whale-girl design require separate review. Atlas links to the source only.",
+        "ja": "投稿者は CC0 と記載。既存クジラ娘原型の権利は別途確認。図鑑は出典のみ掲載。"
+      },
+      "priorEvidence": {
+        "path": "content/research/2026-11-25/naiyoucreamy-whale-wedding-original.json",
+        "sha256": "3266b4602974618f3bf20d464c5901c78005bc41552d0025f2f39d0fdc1fed28",
+        "kind": "browser-metadata-extract"
+      },
+      "image": {
+        "url": "https://github.com/user-attachments/assets/290daae6-49e1-43f5-8394-e9ef3c90055f",
+        "width": 768,
+        "height": 1376,
+        "bytes": 254484,
+        "sha256": "affbde65b034c8bbe7691a4a403227ed279cad52edbf51fc03a05a86da91bd7a"
+      }
+    },
+    {
+      "id": "naiyoucreamy-whale-cooking-original",
+      "publication": "https://github.com/lmy414/ai-girl-stickers/issues/126",
+      "number": 126,
+      "publisher": "奶油",
+      "account": "naiyoucreamy",
+      "createdAt": "2026-10-17T06:44:58Z",
+      "issueUpdatedAt": "2026-10-17T16:27:15Z",
+      "observedAt": "2026-12-01T12:10:10.816Z",
+      "bodySha256": "3f3e4f6d274fedd991e5cd13cedfedc3ed4a7989b6b9eb588e5b8c6e46a4e945",
+      "rights": {
+        "zh": "作者在投稿写明 CC0；既有社区角色设计的上游权利仍需另查，仅链接原作。",
+        "en": "Uploader marks CC0; underlying community-character design rights require separate review. Source link only.",
+        "ja": "投稿者は CC0 と記載。既存キャラクター原型の権利は別途確認し出典のみ掲載。"
+      },
+      "priorEvidence": {
+        "path": "content/research/2026-11-25/naiyoucreamy-whale-cooking-original.json",
+        "sha256": "a169f02c6ea06ba1b3c601895a434af8b718bc4455caf047d59e0195ae5629a1",
+        "kind": "browser-metadata-extract"
+      },
+      "image": {
+        "url": "https://github.com/user-attachments/assets/0a47d46f-7002-41b5-adc1-8c2b3da45b21",
+        "width": 768,
+        "height": 1376,
+        "bytes": 185452,
+        "sha256": "6097a1fc4a1de9c667f7d90f3938f3f514b6b2e437797a7b4f5096a389b157de"
+      }
+    },
+    {
+      "id": "shiho320-minimax-space-bunny-source",
+      "publication": "https://github.com/lmy414/ai-girl-stickers/issues/129",
+      "number": 129,
+      "publisher": "Shiho320",
+      "account": "Shiho320",
+      "createdAt": "2026-10-20T00:22:10Z",
+      "issueUpdatedAt": "2026-10-20T04:23:25Z",
+      "observedAt": "2026-12-01T12:09:54.486Z",
+      "bodySha256": "3a940251ad13605d9f60bbbede7db36fee858b9479f2c03b6948b353f312e64f",
+      "rights": {
+        "zh": "投稿确认授权接收站核实后收录，逐件再利用条款待核。",
+        "en": "The submission allows the receiving archive to collect the work after review. File-specific reuse terms remain open.",
+        "ja": "投稿先が確認後に収録することを許可。ファイル別の再利用条件は確認待ち。"
+      },
+      "priorEvidence": {
+        "path": "content/research/2026-11-22/shiho320-minimax-space-bunny-source.json",
+        "sha256": "a00076dd0481bbcd3b3fa63ff35c7e7f761c7507f92668bc93bcbac8c7a7cbbe",
+        "kind": "browser-metadata-extract"
+      },
+      "image": {
+        "url": "https://github.com/user-attachments/assets/33b88b4b-f07a-44be-b049-3bc4197a136e",
+        "width": 2016,
+        "height": 3584,
+        "bytes": 9317633,
+        "sha256": "6e26b232cc814f58f98d13da828fc12e0b3742e8e143c77fbcb593dbf91adeff"
+      }
+    },
+    {
+      "id": "qinv-gemini-school-uniform-source",
+      "publication": "https://github.com/lmy414/ai-girl-stickers/issues/141",
+      "number": 141,
+      "publisher": "我已经有杰米奈了",
+      "account": "Qinv-collab",
+      "createdAt": "2026-11-20T05:20:53Z",
+      "issueUpdatedAt": "2026-11-29T10:10:07Z",
+      "observedAt": "2026-12-01T12:10:20.449Z",
+      "bodySha256": "2aff410c2a7874e66b5e3d9f879670e57631c5b524e936f637354b1ebb2125be",
+      "rights": {
+        "zh": "投稿确认授权接收站核实后收录，逐件再利用条款待核。",
+        "en": "The submission allows the receiving archive to collect the work after review. File-specific reuse terms remain open.",
+        "ja": "投稿先が確認後に収録することを許可。ファイル別の再利用条件は確認待ち。"
+      },
+      "priorEvidence": {
+        "path": "content/research/2026-11-22/qinv-gemini-school-uniform-source.json",
+        "sha256": "ee86683edfaf7eab0dab25fecf46dde1afc40e77a7d895fcef5ff2353c6a7c8a",
+        "kind": "browser-metadata-extract"
+      },
+      "image": {
+        "url": "https://github.com/user-attachments/assets/1bed38cf-7927-4fd3-b5d4-fb09fb1eedf2",
+        "width": 1037,
+        "height": 1516,
+        "bytes": 2125555,
+        "sha256": "a359acbfc19751b2cf40afc1b4b6d31a023274f7149a5ce58c69dfd18e1f77ae"
+      }
+    }
+  ],
+  "projects": [
+    {
+      "id": "hibikid-bigfatfish-codex-desktop",
+      "publication": "https://github.com/hibikid/BigFatFish/blob/8008cb340fe84815e83c2ffe445f660622b4eb39/README.md",
+      "commit": "8008cb340fe84815e83c2ffe445f660622b4eb39",
+      "publisher": "hibikid",
+      "document": {
+        "path": "PROVENANCE.md",
+        "url": "https://github.com/hibikid/BigFatFish/blob/8008cb340fe84815e83c2ffe445f660622b4eb39/PROVENANCE.md",
+        "rawUrl": "https://raw.githubusercontent.com/hibikid/BigFatFish/8008cb340fe84815e83c2ffe445f660622b4eb39/PROVENANCE.md",
+        "gitBlob": "a524644ec9fe3c850e45248bb0c91b42622f2ce2",
+        "sha256": "0fa6d72648254357c2cf78c905bd8a6f4b6a3566b8f19152470ba49821d3dcc7"
+      },
+      "documents": [
+        {
+          "path": "PROVENANCE.md",
+          "url": "https://github.com/hibikid/BigFatFish/blob/8008cb340fe84815e83c2ffe445f660622b4eb39/PROVENANCE.md",
+          "rawUrl": "https://raw.githubusercontent.com/hibikid/BigFatFish/8008cb340fe84815e83c2ffe445f660622b4eb39/PROVENANCE.md",
+          "gitBlob": "a524644ec9fe3c850e45248bb0c91b42622f2ce2",
+          "sha256": "0fa6d72648254357c2cf78c905bd8a6f4b6a3566b8f19152470ba49821d3dcc7"
+        },
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "url": "https://github.com/hibikid/BigFatFish/blob/8008cb340fe84815e83c2ffe445f660622b4eb39/THIRD_PARTY_NOTICES.md",
+          "rawUrl": "https://raw.githubusercontent.com/hibikid/BigFatFish/8008cb340fe84815e83c2ffe445f660622b4eb39/THIRD_PARTY_NOTICES.md",
+          "gitBlob": "872aa20482d927d48a82f0a93f119ae655093e62",
+          "sha256": "634e6707ddd6acc73aa42a09975e12e82281cfaf993eca6b1ddb81483bf637fc"
+        },
+        {
+          "path": "scripts/build-launcher.ps1",
+          "url": "https://github.com/hibikid/BigFatFish/blob/8008cb340fe84815e83c2ffe445f660622b4eb39/scripts/build-launcher.ps1",
+          "rawUrl": "https://raw.githubusercontent.com/hibikid/BigFatFish/8008cb340fe84815e83c2ffe445f660622b4eb39/scripts/build-launcher.ps1",
+          "gitBlob": "7362e6b09b1235471b4b7a4d624e74b0e5f16300",
+          "sha256": "4998617b5c4ebdd500a1be932977b1545a378fae55637b665a1dc2848edd6f8a"
+        }
+      ],
+      "image": {
+        "url": "https://raw.githubusercontent.com/hibikid/BigFatFish/8008cb340fe84815e83c2ffe445f660622b4eb39/assets/whale-launcher-icon.png",
+        "path": "assets/whale-launcher-icon.png",
+        "gitBlob": "ced7848898ec2845850b594a7801e8463e27aa28",
+        "bytes": 1379671,
+        "sha256": "843cf8103aacfd5ea423fbf7a877f468970dc2df47be640b0d8c6396af762659",
+        "width": 1254,
+        "height": 1254,
+        "observedAt": "2026-12-01T12:07:18.130Z"
+      },
+      "review": "Pinned launcher icon; compared with the icon bundled in the repository’s published macOS launcher. The project gives upstream attribution and excludes images from the code license.",
+      "bundledComparison": {
+        "id": "hibikid-bigfatfish-codex-desktop",
+        "commit": "8008cb340fe84815e83c2ffe445f660622b4eb39",
+        "documentedIcon": {
+          "url": "https://raw.githubusercontent.com/hibikid/BigFatFish/8008cb340fe84815e83c2ffe445f660622b4eb39/%E5%90%AF%E5%8A%A8%E6%A1%8C%E9%9D%A2%E6%8C%82%E4%BB%B6.app/Contents/Resources/WhaleLauncher.icns",
+          "sha256": "a74344e070ef2967681df0db97c915deb836fedd3a9c76239fdc9a75a510cb7c",
+          "blob": "29b9d26f30d06a31f5e5aa2136edb87b2379a1f0",
+          "bytes": 1784861
+        },
+        "comparedAt": "2026-12-01T12:10:12.526Z",
+        "normalizedAbsoluteError": 0.002400893690809657,
+        "comparison": "Both images compared after compositing on white and downscaling to 140×140."
+      }
+    },
+    {
+      "id": "colinsnake-anime-dragon-whale-pets",
+      "publication": "https://github.com/colinSnake/anime-desktop-pets/blob/0d6b02562034445e7b801359d187acc367152e31/README.md",
+      "commit": "0d6b02562034445e7b801359d187acc367152e31",
+      "publisher": "colinSnake",
+      "document": {
+        "path": "THIRD_PARTY_NOTICES.md",
+        "url": "https://github.com/colinSnake/anime-desktop-pets/blob/0d6b02562034445e7b801359d187acc367152e31/THIRD_PARTY_NOTICES.md",
+        "rawUrl": "https://raw.githubusercontent.com/colinSnake/anime-desktop-pets/0d6b02562034445e7b801359d187acc367152e31/THIRD_PARTY_NOTICES.md",
+        "gitBlob": "1a28df10c8bd741305dcaafb1eb22702f744c6d2",
+        "sha256": "359239d58a21cd5985f34d758f8041378050c203017486a2856a89c5a29ec117"
+      },
+      "documents": [
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "url": "https://github.com/colinSnake/anime-desktop-pets/blob/0d6b02562034445e7b801359d187acc367152e31/THIRD_PARTY_NOTICES.md",
+          "rawUrl": "https://raw.githubusercontent.com/colinSnake/anime-desktop-pets/0d6b02562034445e7b801359d187acc367152e31/THIRD_PARTY_NOTICES.md",
+          "gitBlob": "1a28df10c8bd741305dcaafb1eb22702f744c6d2",
+          "sha256": "359239d58a21cd5985f34d758f8041378050c203017486a2856a89c5a29ec117"
+        },
+        {
+          "path": "docs/ui-desgin.md",
+          "url": "https://github.com/colinSnake/anime-desktop-pets/blob/0d6b02562034445e7b801359d187acc367152e31/docs/ui-desgin.md",
+          "rawUrl": "https://raw.githubusercontent.com/colinSnake/anime-desktop-pets/0d6b02562034445e7b801359d187acc367152e31/docs/ui-desgin.md",
+          "gitBlob": "04980c4923a1473101f351e946d8db7b673b2f79",
+          "sha256": "e853e45c813acb64d9d056d0220b81a080f03d3fdc644e9fe21498ac72032073"
+        }
+      ],
+      "image": {
+        "url": "https://raw.githubusercontent.com/colinSnake/anime-desktop-pets/0d6b02562034445e7b801359d187acc367152e31/resources/branding/app-icon.png",
+        "path": "resources/branding/app-icon.png",
+        "gitBlob": "efb312620e3f3724df50256e0dade480594e9d51",
+        "bytes": 606037,
+        "sha256": "d7fcdc0404100b3acf95c442f7f19a77a43b06b9396dee368bc5c72cad3b723d",
+        "width": 1024,
+        "height": 1024,
+        "observedAt": "2026-12-01T12:07:25.590Z"
+      },
+      "review": "The maintainer identifies the PNG as their locally created geometric workspace icon."
+    },
+    {
+      "id": "minedalang-dafeiyu-for-dsh",
+      "publication": "https://github.com/minedalang/dafeiyu-for-dsh/blob/3d17610b8019c2c9cc7d09db06f870e57714a689/README.md",
+      "commit": "3d17610b8019c2c9cc7d09db06f870e57714a689",
+      "publisher": "minedalang",
+      "document": {
+        "path": "scripts/make_icon.py",
+        "url": "https://github.com/minedalang/dafeiyu-for-dsh/blob/3d17610b8019c2c9cc7d09db06f870e57714a689/scripts/make_icon.py",
+        "rawUrl": "https://raw.githubusercontent.com/minedalang/dafeiyu-for-dsh/3d17610b8019c2c9cc7d09db06f870e57714a689/scripts/make_icon.py",
+        "gitBlob": "9924db1e0032744d48b53bca84edd5fa622f79a3",
+        "sha256": "bd820f515eabc0e35e4e3dedc2dbcbf86dade6e7096f9eb1584c6424310382bd"
+      },
+      "documents": [
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "url": "https://github.com/minedalang/dafeiyu-for-dsh/blob/3d17610b8019c2c9cc7d09db06f870e57714a689/THIRD_PARTY_NOTICES.md",
+          "rawUrl": "https://raw.githubusercontent.com/minedalang/dafeiyu-for-dsh/3d17610b8019c2c9cc7d09db06f870e57714a689/THIRD_PARTY_NOTICES.md",
+          "gitBlob": "bd4501175c404b05113ae2c75c381003c62b10b4",
+          "sha256": "4e9d14d78fdae087c4d547c6cd91f3effdd5e70d66606c46082fe1b4a7d7c65f"
+        },
+        {
+          "path": "scripts/make_icon.py",
+          "url": "https://github.com/minedalang/dafeiyu-for-dsh/blob/3d17610b8019c2c9cc7d09db06f870e57714a689/scripts/make_icon.py",
+          "rawUrl": "https://raw.githubusercontent.com/minedalang/dafeiyu-for-dsh/3d17610b8019c2c9cc7d09db06f870e57714a689/scripts/make_icon.py",
+          "gitBlob": "9924db1e0032744d48b53bca84edd5fa622f79a3",
+          "sha256": "bd820f515eabc0e35e4e3dedc2dbcbf86dade6e7096f9eb1584c6424310382bd"
+        }
+      ],
+      "image": {
+        "url": "https://raw.githubusercontent.com/minedalang/dafeiyu-for-dsh/3d17610b8019c2c9cc7d09db06f870e57714a689/assets/icon-preview.png",
+        "path": "assets/icon-preview.png",
+        "gitBlob": "ba528cd21266873bfd5ec0ca3b4540af9cfe31f3",
+        "bytes": 89042,
+        "sha256": "e82392f5fe0dd174b68dac6c036490dde5e4d9607c91c78e34194c98bdb65f13",
+        "width": 256,
+        "height": 256,
+        "observedAt": "2026-12-01T12:06:43.438Z"
+      },
+      "review": "Preview of the app icon extracted from the credited upstream whale idle animation."
+    },
+    {
+      "id": "minedalang-dafeiyu-openclaw",
+      "publication": "https://github.com/minedalang/dafeiyu/blob/fb440b6ef48997873eec91fe8110a1a66065a375/README.md",
+      "commit": "fb440b6ef48997873eec91fe8110a1a66065a375",
+      "publisher": "minedalang",
+      "document": {
+        "path": "scripts/make_icon.py",
+        "url": "https://github.com/minedalang/dafeiyu/blob/fb440b6ef48997873eec91fe8110a1a66065a375/scripts/make_icon.py",
+        "rawUrl": "https://raw.githubusercontent.com/minedalang/dafeiyu/fb440b6ef48997873eec91fe8110a1a66065a375/scripts/make_icon.py",
+        "gitBlob": "9924db1e0032744d48b53bca84edd5fa622f79a3",
+        "sha256": "bd820f515eabc0e35e4e3dedc2dbcbf86dade6e7096f9eb1584c6424310382bd"
+      },
+      "documents": [
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "url": "https://github.com/minedalang/dafeiyu/blob/fb440b6ef48997873eec91fe8110a1a66065a375/THIRD_PARTY_NOTICES.md",
+          "rawUrl": "https://raw.githubusercontent.com/minedalang/dafeiyu/fb440b6ef48997873eec91fe8110a1a66065a375/THIRD_PARTY_NOTICES.md",
+          "gitBlob": "bd4501175c404b05113ae2c75c381003c62b10b4",
+          "sha256": "4e9d14d78fdae087c4d547c6cd91f3effdd5e70d66606c46082fe1b4a7d7c65f"
+        },
+        {
+          "path": "scripts/make_icon.py",
+          "url": "https://github.com/minedalang/dafeiyu/blob/fb440b6ef48997873eec91fe8110a1a66065a375/scripts/make_icon.py",
+          "rawUrl": "https://raw.githubusercontent.com/minedalang/dafeiyu/fb440b6ef48997873eec91fe8110a1a66065a375/scripts/make_icon.py",
+          "gitBlob": "9924db1e0032744d48b53bca84edd5fa622f79a3",
+          "sha256": "bd820f515eabc0e35e4e3dedc2dbcbf86dade6e7096f9eb1584c6424310382bd"
+        }
+      ],
+      "image": {
+        "url": "https://raw.githubusercontent.com/minedalang/dafeiyu/fb440b6ef48997873eec91fe8110a1a66065a375/assets/icon-preview.png",
+        "path": "assets/icon-preview.png",
+        "gitBlob": "ba528cd21266873bfd5ec0ca3b4540af9cfe31f3",
+        "bytes": 89042,
+        "sha256": "e82392f5fe0dd174b68dac6c036490dde5e4d9607c91c78e34194c98bdb65f13",
+        "width": 256,
+        "height": 256,
+        "observedAt": "2026-12-01T12:06:47.165Z"
+      },
+      "review": "Preview of the app icon extracted from the credited upstream whale idle animation."
+    }
+  ]
+}

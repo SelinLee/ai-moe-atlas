@@ -7,7 +7,7 @@ export const navigation = {
     spriteFrame: '动作帧预览', productionArt: '制作设定图',
     shortCategory: {characters:'角色', personas:'性格提示词', songs:'歌曲', references:'本项目创作', stickers:'表情包', rigs:'可动模型', comics:'漫画', animation:'动画视频', interactive:'桌宠互动', sources:'作者出处'},
     more: '显示更多结果', loading: '正在查找…', failure: '搜索索引加载失败，请重试。', retry: '重试',
-    uploadCover: '原投稿封面', postAttachment: '原帖配图', releaseCover: '发行封面', projectPreview: '项目预览', projectCover: '项目封面', coverFile: '封面文件', demoCover: '演示封面', coverSource: '封面出处', viewImage: '查看参考图', pack: '下载 ZIP', packs: '选择素材包', chibi: 'Q 版三视图', v5: 'v5 形象参考', doodle: '涂鸦与提示词',
+    uploadCover: '原投稿封面', postAttachment: '原帖配图', releaseCover: '发行封面', projectPreview: '项目预览', projectIcon: '项目图标', projectCover: '项目封面', coverFile: '封面文件', demoCover: '演示封面', coverSource: '封面出处', viewImage: '查看参考图', pack: '下载 ZIP', packs: '选择素材包', chibi: 'Q 版三视图', v5: 'v5 形象参考', doodle: '涂鸦与提示词',
   },
   en: {
     home: 'Home', directory: 'Resource search', downloads: 'Downloads', nav: 'Main navigation',
@@ -17,7 +17,7 @@ export const navigation = {
     spriteFrame: 'Sprite frame', productionArt: 'Production artwork',
     shortCategory: {characters:'Characters', personas:'Prompts', songs:'Songs', references:'Project creations', stickers:'Stickers', rigs:'Rigs', comics:'Comics', animation:'Videos', interactive:'Interactive', sources:'Sources'},
     more: 'Show more results', loading: 'Searching…', failure: 'The search index could not be loaded.', retry: 'Retry',
-    uploadCover: 'Original upload cover', postAttachment: 'Original post image', releaseCover: 'Release cover', projectPreview: 'Project preview', projectCover: 'Project cover', coverFile: 'Cover file', demoCover: 'Demo cover', coverSource: 'Cover source', viewImage: 'View reference image', pack: 'Download ZIP', packs: 'Choose an asset pack', chibi: 'Chibi turnaround', v5: 'v5 reference sheet', doodle: 'Doodle and prompt',
+    uploadCover: 'Original upload cover', postAttachment: 'Original post image', releaseCover: 'Release cover', projectPreview: 'Project preview', projectIcon: 'Project icon', projectCover: 'Project cover', coverFile: 'Cover file', demoCover: 'Demo cover', coverSource: 'Cover source', viewImage: 'View reference image', pack: 'Download ZIP', packs: 'Choose an asset pack', chibi: 'Chibi turnaround', v5: 'v5 reference sheet', doodle: 'Doodle and prompt',
   },
   ja: {
     home: 'ホーム', directory: '資料検索', downloads: '素材ダウンロード', nav: 'メインナビゲーション',
@@ -27,6 +27,6 @@ export const navigation = {
     spriteFrame: 'アニメーションの1コマ', productionArt: '制作設定画',
     shortCategory: {characters:'キャラ', personas:'性格プロンプト', songs:'楽曲', references:'制作作品', stickers:'スタンプ', rigs:'可動モデル', comics:'漫画', animation:'動画', interactive:'ペット・ゲーム', sources:'作者・出典'},
     more: 'さらに表示', loading: '検索中…', failure: '検索データを読み込めませんでした。', retry: '再試行',
-    uploadCover: '元の投稿のカバー画像', postAttachment: '元投稿の添付画像', releaseCover: 'リリースのジャケット', projectPreview: 'プロジェクトのプレビュー', projectCover: 'プロジェクトのカバー', coverFile: 'カバー画像ファイル', demoCover: 'デモ動画のカバー', coverSource: 'カバー画像の出典', viewImage: '参照画像を見る', pack: 'ZIP をダウンロード', packs: '素材パックを選ぶ', chibi: 'ちびキャラ三面図', v5: 'v5 キャラクター設定画', doodle: '落書きとプロンプト',
+    uploadCover: '元の投稿のカバー画像', postAttachment: '元投稿の添付画像', releaseCover: 'リリースのジャケット', projectPreview: 'プロジェクトのプレビュー', projectIcon: 'プロジェクトのアイコン', projectCover: 'プロジェクトのカバー', coverFile: 'カバー画像ファイル', demoCover: 'デモ動画のカバー', coverSource: 'カバー画像の出典', viewImage: '参照画像を見る', pack: 'ZIP をダウンロード', packs: '素材パックを選ぶ', chibi: 'ちびキャラ三面図', v5: 'v5 キャラクター設定画', doodle: '落書きとプロンプト',
   },
 };
