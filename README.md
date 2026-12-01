@@ -636,6 +636,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 
 为 4 个已有出处补上配图链接，包括《Claude vs Codex》制作封面、DeepSeek 鲸娘桌宠动作帧总览、《アンノウン・マザーグース》制作仓库公开的生成站姿图，以及 ZipZipPipe 在原动态发布的 GLM 娘 4K 横版图。原榜第 1201–1300 名的累计点赞全部更新，17 条候选仍待可核验数据。 [配图与出处](content/research/2026-12-02/production-and-character-gallery-covers.json) · [点赞快照](content/research/2026-12-02/bilibili-cumulative-likes-ranks-1201-1300.json)
 
+为 4 个已有出处补上配图链接，包括 ZipZipPipe 鲸娘档案截帧、风霜秋雨《对不起，我不记得了》的原投稿封面、冬冰《为什么你能带个盆进来》的原投稿封面，以及微软发布稿中的 Mico 配图。原榜第 1301–1400 名的累计点赞全部更新，17 条候选仍待可核验数据。 [配图与出处](content/research/2026-12-02/archive-frame-mv-and-official-launch-covers.json) · [点赞快照](content/research/2026-12-02/bilibili-cumulative-likes-ranks-1301-1400.json)
+
 新增 LingChat 等 3 个项目，并将棉花糖词条更新到 v1.0.0 的独立渲染舞台。 [LingChat](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#lingchat-interactive-story-companion) · [棉花糖 v1.0.0](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#dsh-desktop-petbox)
 
 新增 8 个桌宠及宿主，复核排名靠前的 15 个项目。Sumikko Mascot、chibi-mcp 和初音未来桌宠均附图件条件。 [Sumikko · 同捆角色条款](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#sumikko-mascot-character-parts) · [chibi-mcp · 角色图条款](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#chibi-mcp-local-machine-mood)

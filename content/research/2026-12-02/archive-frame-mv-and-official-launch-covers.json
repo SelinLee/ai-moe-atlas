@@ -1,0 +1,185 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "scope": "A pinned Whale Girl clip frame matches the earlier archive byte for byte. Two entries link upload covers declared by the creators of their related Bilibili originals. The Mico migration entry links the historical illustration from Microsoft’s launch article. Each source retains its existing artwork terms and attribution.",
+  "sources": [
+    {
+      "id": "zipzippipe-may-chibi-frame-index",
+      "publication": "https://github.com/HABAI182/ai-girls-atlas/blob/21fa0746ab6cdee2f19c0c99828f87e063b13565/characters/deepseek/README.md",
+      "publisher": "HABAI182",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-08/zipzippipe-may-chibi-frame-index.json",
+        "sha256": "1aac0f545210715c219186750117ed1067f987b0913f5130f82edf15a41359da",
+        "kind": "browser-metadata-extract"
+      },
+      "kind": "source-artwork",
+      "document": {
+        "url": "https://github.com/HABAI182/ai-girls-atlas/blob/21fa0746ab6cdee2f19c0c99828f87e063b13565/characters/deepseek/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/HABAI182/ai-girls-atlas/21fa0746ab6cdee2f19c0c99828f87e063b13565/characters/deepseek/README.md",
+        "commit": "21fa0746ab6cdee2f19c0c99828f87e063b13565",
+        "sourceSha256": "601e8016441f9fd69f4d9fa99b691a24ddbd508e3dba8dd7108612c3047220db",
+        "path": "characters/deepseek/README.md",
+        "httpStatus": 200,
+        "gitBlobSha": "9fde0dfbbff583debdf79c2d126280754aaafdef",
+        "accessedAt": "2026-12-01T17:24:02.468Z",
+        "bytes": 18771
+      },
+      "image": {
+        "url": "https://github.com/HABAI182/ai-girls-atlas/blob/21fa0746ab6cdee2f19c0c99828f87e063b13565/assets/zipzippipe/deepseek/video-frame-zipzippipe-BV1tE9XBbErS-05s.png",
+        "rawUrl": "https://raw.githubusercontent.com/HABAI182/ai-girls-atlas/21fa0746ab6cdee2f19c0c99828f87e063b13565/assets/zipzippipe/deepseek/video-frame-zipzippipe-BV1tE9XBbErS-05s.png",
+        "commit": "21fa0746ab6cdee2f19c0c99828f87e063b13565",
+        "path": "assets/zipzippipe/deepseek/video-frame-zipzippipe-BV1tE9XBbErS-05s.png",
+        "gitBlobSha1": "7a7787255b4c3f8ce73b2cd85ac6412a75c544cb",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-01T17:24:03.833Z",
+        "sourceSha256": "cbcd4b58b2115b8dbc7ece8271026841928be7ac594705693357ade8e8baacef",
+        "bytes": 712701,
+        "width": 720,
+        "height": 1280,
+        "format": "png",
+        "hasAlpha": false,
+        "gitBlobSha": "7a7787255b4c3f8ce73b2cd85ac6412a75c544cb"
+      },
+      "declaration": {
+        "line": 30,
+        "text": "| [作者原版Q版展示截帧](../../assets/zipzippipe/deepseek/video-frame-zipzippipe-BV1tE9XBbErS-05s.png) | video-frame / zipzippipe | CC-BY-NC-SA-4.0 |"
+      },
+      "upstreamArchive": {
+        "url": "https://raw.githubusercontent.com/shuaizenge/ai-girls/71defe761164407514c1db9bac582d74eab4cdac/characters/deepseek/chibi/zipzippipe-BV1tE9XBbErS-05s.png",
+        "observedAt": "2026-12-01T17:24:04.405Z",
+        "sha256": "cbcd4b58b2115b8dbc7ece8271026841928be7ac594705693357ade8e8baacef",
+        "bytes": 712701,
+        "gitBlobSha": "7a7787255b4c3f8ce73b2cd85ac6412a75c544cb"
+      },
+      "originalVideo": "https://www.bilibili.com/video/BV1tE9XBbErS/",
+      "archiveTimestampSeconds": 5,
+      "credits": [
+        "上善无形（角色原型）",
+        "ZipZipPipe（女仆二次设计）"
+      ],
+      "scope": "Pinned archive frame as indexed. The prior repository copy is byte-identical. The timestamp is the archive’s attribution."
+    },
+    {
+      "id": "pfz14-deepseek-mv-production-art",
+      "publication": "https://github.com/pfz14/picsforvideo/blob/bfcf607a9c82e7b426fcf246a00e235579ace961/BV1qUnW6JEow-%E5%AF%B9%E4%B8%8D%E8%B5%B7%E6%88%91%E4%B8%8D%E8%AE%B0%E5%BE%97%E4%BA%86/README.md",
+      "publisher": "风霜秋雨",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-21/pfz14-production-art-personal-viewing.json",
+        "sha256": "403c3c53155a2b16f6b4feb6b21e55a650d9ae6e98af339524ca7bc82bb7112f",
+        "kind": "browser-metadata-extract"
+      },
+      "kind": "creator-video-cover",
+      "sourceUrl": "https://www.bilibili.com/video/BV1qUnW6JEow/",
+      "sourceRole": "uploader-video",
+      "document": {
+        "url": "https://www.bilibili.com/video/BV1qUnW6JEow/",
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1qUnW6JEow",
+        "observedAt": "2026-12-01T17:33:03.746Z",
+        "httpStatus": 200,
+        "sha256": "8a9a280a1719a495324b28c112687f2df43e3975c15abf38e95f54f5ae0236ea",
+        "title": "ds娘同人曲《对不起，我不记得了》",
+        "publisher": "风霜秋雨",
+        "publisherId": 472150,
+        "bvid": "BV1qUnW6JEow"
+      },
+      "image": {
+        "url": "https://i0.hdslb.com/bfs/archive/62fb25991e5f3897ae2c51abb5ad7e6f034327c7.jpg",
+        "observedAt": "2026-12-01T17:33:05.316Z",
+        "httpStatus": 200,
+        "sha256": "363b0b08f914dd1909139b112ee9b5bc1a8dfa8973fd9027b80d13fd916c6f59",
+        "bytes": 355810,
+        "width": 1672,
+        "height": 940,
+        "format": "jpeg"
+      }
+    },
+    {
+      "id": "leto-winter-ice-desktop-personas",
+      "publication": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/README.md",
+      "publisher": "leto0309",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-21/leto-desktop-personas-winter-series.json",
+        "sha256": "9b1bb209eacca222c4612c83f75335211cbe8278def3915cce8cc947726c156a",
+        "kind": "browser-metadata-extract"
+      },
+      "kind": "creator-video-cover",
+      "sourceUrl": "https://www.bilibili.com/video/BV1QqaB6VEgc/",
+      "sourceRole": "original-video",
+      "document": {
+        "url": "https://www.bilibili.com/video/BV1QqaB6VEgc/",
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1QqaB6VEgc",
+        "observedAt": "2026-12-01T17:33:03.720Z",
+        "httpStatus": 200,
+        "sha256": "b2002dbf7ecbd27aeefec5c21e5258e000215e5b16245637cc3a6fcae608fa04",
+        "title": "为什么你能带个盆进来",
+        "publisher": "冬冰",
+        "publisherId": 44748304,
+        "bvid": "BV1QqaB6VEgc"
+      },
+      "image": {
+        "url": "https://i1.hdslb.com/bfs/archive/3068cfbf0222c016e0ee4510a75330f457721810.jpg",
+        "observedAt": "2026-12-01T17:33:05.296Z",
+        "httpStatus": 200,
+        "sha256": "3931cb20963511e20011e0e8fe2ad4a51cb54f14383d59a9537b271438a04f22",
+        "bytes": 186866,
+        "width": 1920,
+        "height": 1080,
+        "format": "jpeg"
+      }
+    },
+    {
+      "id": "microsoft-mico-status",
+      "publication": "https://support.microsoft.com/en-us/microsoft-365-copilot/frequently-asked-questions-about-retired-copilot-features",
+      "publisher": "Microsoft",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-06/microsoft-mico-status.json",
+        "sha256": "5fc43c717a4b1ce2b5c35851e50acdf505a8588cd2d44f7c57e88a1713a2de1f",
+        "kind": "browser-metadata-extract"
+      },
+      "kind": "publisher-article-image",
+      "sourceUrl": "https://news.microsoft.com/source/emea/features/ia-centrada-en-las-personas/?lang=es",
+      "sourceRole": "official-launch-publication",
+      "support": {
+        "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/frequently-asked-questions-about-retired-copilot-features",
+        "finalUrl": "https://support.microsoft.com/en-us/microsoft-365-copilot/frequently-asked-questions-about-retired-copilot-features",
+        "httpStatus": 200,
+        "sha256": "6381fb7aaa9170878bbfa86fcc9b4750892b296acf51df9e3fd0f0207f4f1672",
+        "statusNotes": [
+          "Mico, the animated character in Copilot Voice, is moving to Learn Live."
+        ]
+      },
+      "document": {
+        "url": "https://news.microsoft.com/source/emea/features/ia-centrada-en-las-personas/?lang=es",
+        "finalUrl": "https://news.microsoft.com/source/emea/features/ia-centrada-en-las-personas/?lang=es",
+        "httpStatus": 200,
+        "sha256": "c8c97ffc39188871ec02312ac01037140d354f161a218955ed28ff7ea877cb77",
+        "observedAt": "2026-12-01T17:34:01.670Z",
+        "title": "IA centrada en las personas - Source EMEA"
+      },
+      "declaration": {
+        "kind": "body-image",
+        "url": "https://news.microsoft.com/source/emea/wp-content/uploads/2025/10/Mico-1-scaled.jpg",
+        "observedSrc": "https://news.microsoft.com/source/emea/wp-content/uploads/2025/10/Mico-1-scaled.jpg",
+        "alt": "",
+        "caption": "",
+        "character": "Mico"
+      },
+      "registeredCoverEvidence": {
+        "path": "content/research/2026-12-01/publisher-article-artwork-mico-space-bunny-antrofrog.json",
+        "sha256": "253df0a7e888e0da26af042566fbfbbe24db33c40f6330e0f4fda53cbf58e6d0",
+        "kind": "browser-metadata-extract"
+      },
+      "image": {
+        "url": "https://news.microsoft.com/source/emea/wp-content/uploads/2025/10/Mico-1-scaled.jpg",
+        "finalUrl": "https://sourceemea.thesourcemediaassets.com/2025/10/Mico-1-scaled.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T17:34:01.671Z",
+        "sha256": "452e62ec755415c8b61f39a13dde46d3733d84271bd59e229dc3918c1547647d",
+        "bytes": 209278,
+        "width": 2560,
+        "height": 1440,
+        "format": "jpeg"
+      }
+    }
+  ]
+}

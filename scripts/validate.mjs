@@ -582,7 +582,28 @@ async function matchesProjectPublication(cover, record) {
   }
 
   if (cover.sourceKind==='publisher-article-image') {
-    const page=URL.parse(record.url);
+    const direct=cover.sourceRole==='source-publication' && cover.sourceUrl===record.url;
+    const launch=cover.sourceRole==='official-launch-publication' &&
+      URL.parse(record.url)?.origin==='https://support.microsoft.com' &&
+      URL.parse(cover.sourceUrl)?.origin==='https://news.microsoft.com' && record.publisher==='Microsoft';
+    if (!direct && !launch) return false;
+    if (launch) {
+      const retained=await readEvidence(record.evidence,resourceRoot);
+      const original=uploadCovers.projectExternalPreviews.find(row=>row.publication===cover.sourceUrl &&
+        row.sourceRole==='source-publication' && row.sourceKind===cover.sourceKind);
+      const support=source.support;
+      if (retained.url!==record.url || support?.url!==record.url || support.httpStatus!==200 ||
+          URL.parse(support.finalUrl)?.origin!=='https://support.microsoft.com' || !digestPattern.test(support.sha256) ||
+          !support.statusNotes?.some(text=>text.includes('Mico') && text.includes('Learn Live')) ||
+          original?.publisher!==record.publisher || original.imageUrl!==cover.imageUrl ||
+          original.sha256!==cover.sha256 || original.bytes!==cover.bytes ||
+          original.width!==cover.width || original.height!==cover.height ||
+          source.registeredCoverEvidence?.path!==original.previewEvidence.path ||
+          source.registeredCoverEvidence.sha256!==original.previewEvidence.sha256 ||
+          source.declaration?.kind!=='body-image' || source.declaration.character!=='Mico' ||
+          ![cover.imageUrl,source.image.finalUrl].includes(source.declaration.observedSrc)) return false;
+    }
+    const page=URL.parse(cover.sourceUrl);
     const allowed=publisherArticleImageOrigins.get(page?.origin);
     const declared=URL.parse(cover.imageUrl);
     const final=URL.parse(source.image.finalUrl);
@@ -611,11 +632,10 @@ async function matchesProjectPublication(cover, record) {
       !documentImage.username && !documentImage.password && !documentImage.hash;
     const bookJacket=page?.origin==='https://bookwalker.jp' && declared?.origin==='https://c.bookwalker.jp' &&
       /^\/\d+\/t_\d+x\d+\.jpg$/.test(declared.pathname);
-    return cover.sourceRole==='source-publication' && cover.sourceUrl===record.url &&
-      mediaAllowed(declared) && mediaAllowed(final) &&
+    return mediaAllowed(declared) && mediaAllowed(final) &&
       cover.publisher===record.publisher && source.earlierEvidence?.path===record.evidence.path &&
       source.earlierEvidence.sha256===record.evidence.sha256 &&
-      source.document.url===record.url && source.document.httpStatus===cover.httpStatus &&
+      source.document.url===cover.sourceUrl && source.document.httpStatus===cover.httpStatus &&
       source.document.observedAt===cover.observedAt && source.image.httpStatus===cover.imageHttpStatus &&
       source.image.observedAt===cover.imageObservedAt && source.image.width===cover.width && source.image.height===cover.height &&
       (declaration?.url===cover.imageUrl || originalGcoresImage) && (declaration.kind==='body-image' ||
@@ -636,7 +656,13 @@ async function matchesProjectPublication(cover, record) {
       retained.miaoUpload.requestUrl===`https://api.bilibili.com/x/web-interface/view?bvid=${cover.bvid}` &&
       digestPattern.test(retained.miaoUpload.descriptionSha256) &&
       source.document.descriptionSha256===retained.miaoUpload.descriptionSha256;
-    return (creatorVideo || originalMv) && source.document.url===cover.sourceUrl &&
+    const uploaderVideo=cover.sourceRole==='uploader-video' && record.publisher===cover.publisher &&
+      retained.publisher===cover.publisher && retained.referenceVideo===cover.sourceUrl;
+    const verifiedVideo=cover.sourceRole==='original-video' && retained.verifiedPublications?.some(row=>
+      row.bvid===cover.bvid && row.title===source.document.title &&
+      row.publisher===cover.publisher && row.publisherId===cover.publisherId && row.httpStatus===200 &&
+      row.query===`https://api.bilibili.com/x/web-interface/view?bvid=${cover.bvid}` && digestPattern.test(row.bodySha256));
+    return (creatorVideo || originalMv || uploaderVideo || verifiedVideo) && source.document.url===cover.sourceUrl &&
       source.earlierEvidence?.path===record.evidence.path && source.earlierEvidence.sha256===record.evidence.sha256 &&
       video?.category==='animation' && video.bvid===cover.bvid && video.publisher===cover.publisher &&
       source.document.bvid===cover.bvid && source.document.publisher===cover.publisher &&
