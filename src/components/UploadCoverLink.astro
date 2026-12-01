@@ -2,6 +2,6 @@
 import type { Locale } from '../lib/i18n';
 import { navigation } from '../lib/navigation';
 
-const { href, lang, template = false } = Astro.props as { href?: string; lang: Locale; template?: boolean };
+const { href, lang, label, template = false } = Astro.props as { href?: string; lang: Locale; label?: string; template?: boolean };
 ---
-{(href || template) && <a class="upload-cover-link text-link" href={href} hidden={!href} target="_blank" rel="noopener noreferrer">{navigation[lang].uploadCover} ↗</a>}
+{(href || template) && <a class="upload-cover-link text-link" href={href} hidden={!href} target="_blank" rel="noopener noreferrer">{label ?? navigation[lang].uploadCover} ↗</a>}

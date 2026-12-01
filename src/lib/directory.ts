@@ -6,7 +6,7 @@ import { resources, animationRanks, stickerEntries, rigEntries, rigFormats, comi
 import { chibiCollection } from './chibi';
 import { referenceCollection } from './references';
 import doodles from '../../public/generated/rough-doodle-v1/manifest.json';
-import { uploadCoverByPublication } from './upload-covers';
+import { releaseCoverPublications, uploadCoverByPublication } from './upload-covers';
 import songs from '../../content/songs.json';
 import categoryArtwork from '../../content/category-preview-artwork.json';
 import { canUse } from './usage';
@@ -23,6 +23,7 @@ export type SearchResult = {
   href: string;
   keywords: string;
   uploadCover?: string;
+  uploadCoverLabel?: string;
   image?: { src: string; credit: string; source: string };
   mediaLabel?: string;
   coverType?: string;
@@ -209,6 +210,7 @@ export function directoryIndex(lang: Locale) {
   }
   for (const row of rows) {
     row.uploadCover = uploadCoverByPublication.get(row.sourceHref);
+    if (releaseCoverPublications.has(row.sourceHref)) row.uploadCoverLabel = n.releaseCover;
     const labels = row.categories.map(c => rs.category[c].title);
     row.keywords = searchText([row.title, row.by, row.image?.credit, row.sourceHref, row.keywords, ...labels].join(' '));
   }

@@ -152,6 +152,39 @@ for (const cover of uploadCovers.youtubeCovers) {
   }
   coverPublications.add(cover.publication);
 }
+const applePublicationPattern=/^https:\/\/music\.apple\.com\/([a-z]{2})\/(song|album)\/(?:[^/?#]+\/)?(\d+)(?:\?l=[A-Za-z-]+)?$/;
+const appleArtPattern=/^(https:\/\/is\d+(?:-ssl)?\.mzstatic\.com\/image\/thumb\/(?:Music|Features)\d*\/[a-zA-Z0-9%_.~/-]+)\/([1-9]\d{2,3})x([1-9]\d{2,3})[a-zA-Z0-9_.-]+\.(?:jpe?g|png|webp)$/;
+for (const cover of uploadCovers.appleMusicCovers) {
+  const publication=cover.publication.match(applePublicationPattern);
+  const album=cover.albumUrl.match(applePublicationPattern);
+  const lookup=cover.snapshotUrl.match(/^https:\/\/itunes\.apple\.com\/lookup\?id=([0-9]+(?:,[0-9]+)*)&country=([A-Z]{2})$/);
+  const lookupArt=cover.lookupArt.match(appleArtPattern);
+  const image=cover.imageUrl.match(appleArtPattern);
+  const pageIdentity=cover.artworkPage?.match(applePublicationPattern)?.slice(1).join(':');
+  const fromReleasePage=Boolean(pageIdentity &&
+      pageIdentity===publication?.slice(1).join(':') &&
+      cover.albumArtDeclared?.match(appleArtPattern)?.[1]===image?.[1] &&
+      digestPattern.test(cover.htmlSha256) &&
+      Date.parse(cover.imageObservedAt)>=Date.parse(cover.pageObservedAt));
+  const observedAt=fromReleasePage ? cover.pageObservedAt : cover.observedAt;
+  if (!publication || !songPublications.has(cover.publication) || coverPublications.has(cover.publication) ||
+      cover.store!==publication[1] || cover.releaseKind!==publication[2] || String(cover.recordId)!==publication[3] ||
+      album?.[1]!==cover.store || album?.[2]!=='album' || album?.[3]!==String(cover.albumId) ||
+      (cover.releaseKind==='album' ? cover.albumId!==cover.recordId || cover.trackUrl!==null :
+        cover.trackUrl?.split('?')[0]!==cover.albumUrl || new URL(cover.trackUrl).searchParams.get('i')!==String(cover.recordId)) ||
+      !lookup?.[1].split(',').includes(String(cover.recordId)) || lookup[2]!==cover.store.toUpperCase() ||
+      cover.httpStatus!==200 || cover.imageHttpStatus!==200 || !cover.title?.trim() || !cover.albumTitle?.trim() ||
+      !cover.publisher?.trim() || !Number.isSafeInteger(cover.artistId) || cover.artistId<=0 ||
+      !image || image[2]!==image[3] || lookupArt?.[1]!==image[1] || lookupArt?.[2]!=='100' || lookupArt?.[3]!=='100' ||
+      (fromReleasePage ? Math.min(cover.width,cover.height)<270 : cover.imageUrl!==cover.lookupArt) ||
+      ![cover.width,cover.height,cover.bytes].every(value=>Number.isSafeInteger(value)&&value>0) ||
+      Math.max(cover.width,cover.height)!==Number(image[2]) ||
+      !digestPattern.test(cover.sha256) || !digestPattern.test(cover.sourceSha256) ||
+      !Number.isFinite(Date.parse(cover.observedAt)) || !(Date.parse(cover.imageObservedAt)>=Date.parse(observedAt))) {
+    throw new Error('Invalid Apple Music release cover evidence: '+cover.publication);
+  }
+  coverPublications.add(cover.publication);
+}
 console.log(`Validated ${coverPublications.size} external links to original upload covers.`);
 
 const categoryArtworkLicenses=new Set([

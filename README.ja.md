@@ -169,6 +169,8 @@ Tokentaker キャラクター設定 · [DeepSeek](https://selinlee.github.io/ai-
 
 ### 🎵 楽曲
 
+Apple Music を出典とする楽曲項目から、収録シングルやアルバムのジャケットを開けます。 [大魚](https://selinlee.github.io/ai-moe-atlas/ja/songs/#big-fish) · [crossing field](https://selinlee.github.io/ai-moe-atlas/ja/songs/#crossing-field) · [APT.](https://selinlee.github.io/ai-moe-atlas/ja/songs/#apt-rose)
+
 以下の楽曲項目から、YouTube の元の投稿のカバー画像を開けます。 [world.execute(me);](https://selinlee.github.io/ai-moe-atlas/ja/songs/#world-execute-me) · [雨愛](https://selinlee.github.io/ai-moe-atlas/ja/songs/#rainie-love) · [夜に駆ける](https://selinlee.github.io/ai-moe-atlas/ja/songs/#racing-into-the-night)
 
 各曲の「元の投稿のカバー画像」から、Bilibili に投稿された画像を開けます。 [そばにいて](https://selinlee.github.io/ai-moe-atlas/ja/songs/#stay-by-my-side-whale) · [白ごはんと夢](https://selinlee.github.io/ai-moe-atlas/ja/songs/#rice-and-dreams)

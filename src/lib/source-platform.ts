@@ -1,6 +1,7 @@
 const platforms: Record<string, string> = {
   'bilibili.com': 'Bilibili', 'b23.tv': 'Bilibili', 'github.com': 'GitHub', 'pixiv.net': 'pixiv',
   'huggingface.co': 'Hugging Face', 'douyin.com': '抖音', 'youtube.com': 'YouTube', 'youtu.be': 'YouTube',
+  'music.apple.com': 'Apple Music',
   'store.steampowered.com': 'Steam', 'steamcommunity.com': 'Steam', 'aplaybox.com': '模之屋',
 };
 

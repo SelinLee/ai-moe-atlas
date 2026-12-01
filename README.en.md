@@ -169,6 +169,8 @@ Compare how different authors write a character’s voice and reactions. Both ZC
 
 ### 🎵 Songs
 
+Song entries sourced from Apple Music link to the cover of the associated single or album. [Big Fish](https://selinlee.github.io/ai-moe-atlas/en/songs/#big-fish) · [crossing field](https://selinlee.github.io/ai-moe-atlas/en/songs/#crossing-field) · [APT.](https://selinlee.github.io/ai-moe-atlas/en/songs/#apt-rose)
+
 These song entries link to the covers of their original YouTube uploads. [world.execute(me);](https://selinlee.github.io/ai-moe-atlas/en/songs/#world-execute-me) · [Rainie Love](https://selinlee.github.io/ai-moe-atlas/en/songs/#rainie-love) · [Racing into the Night](https://selinlee.github.io/ai-moe-atlas/en/songs/#racing-into-the-night)
 
 Open the original Bilibili cover from each song entry. [Stay by My Side](https://selinlee.github.io/ai-moe-atlas/en/songs/#stay-by-my-side-whale) · [Rice and Dreams](https://selinlee.github.io/ai-moe-atlas/en/songs/#rice-and-dreams)

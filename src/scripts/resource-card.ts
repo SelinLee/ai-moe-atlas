@@ -31,6 +31,7 @@ export function renderCard(cardTemplate: HTMLTemplateElement, row: CardData, kin
   const uploadCover = item.querySelector<HTMLAnchorElement>('.upload-cover-link')!;
   if (row.uploadCover) {
     uploadCover.href = row.uploadCover;
+    if (row.uploadCoverLabel) uploadCover.textContent = row.uploadCoverLabel + ' ↗';
     uploadCover.hidden = false;
   } else {
     uploadCover.remove();

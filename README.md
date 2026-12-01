@@ -169,6 +169,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 
 ### 🎵 歌曲
 
+Apple Music 曲目现在可从歌曲条目打开对应单曲或专辑的发行封面。 [大鱼](https://selinlee.github.io/ai-moe-atlas/zh/songs/#big-fish) · [crossing field](https://selinlee.github.io/ai-moe-atlas/zh/songs/#crossing-field) · [APT.](https://selinlee.github.io/ai-moe-atlas/zh/songs/#apt-rose)
+
 这几首歌曲已补上 YouTube 原发布的封面，可从歌曲条目打开。 [world.execute(me);](https://selinlee.github.io/ai-moe-atlas/zh/songs/#world-execute-me) · [雨爱](https://selinlee.github.io/ai-moe-atlas/zh/songs/#rainie-love) · [夜に駆ける](https://selinlee.github.io/ai-moe-atlas/zh/songs/#racing-into-the-night)
 
 这些曲目的「原投稿封面」可直接打开 B 站原图。 [乖乖待在我身边](https://selinlee.github.io/ai-moe-atlas/zh/songs/#stay-by-my-side-whale) · [白饭与梦](https://selinlee.github.io/ai-moe-atlas/zh/songs/#rice-and-dreams)

@@ -32,7 +32,7 @@ const text = portalText[lang];
   <small class="card-metric" hidden={!row?.ranking}>{row?.ranking && <><span>♥ {row.ranking.count.toLocaleString(lang)} {portalText[lang].likes}</span> · <time datetime={row.ranking.observedAt}>{new Intl.DateTimeFormat('en-CA', {timeZone:'Asia/Shanghai'}).format(new Date(row.ranking.observedAt))}</time></>}</small>
   <div class="card-links">
     <a class="directory-action" href={row?.href} hidden={row && row.href === row.sourceHref}>{portalText[lang].details}</a>
-    <UploadCoverLink href={row?.uploadCover} lang={lang} template={!row}/>
+    <UploadCoverLink href={row?.uploadCover} lang={lang} label={row?.uploadCoverLabel} template={!row}/>
     <a class="directory-credit" href={row?.image?.source} hidden={!row?.image}>{row?.image?.credit}</a>
     <a class="directory-cover-credit" href={path(`${lang}/chibi/#deepseek`)} title={text.attribution} hidden={!fallback}>{text.mascotCredit}</a>
   </div>

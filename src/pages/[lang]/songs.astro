@@ -1,9 +1,10 @@
 ---
 import UploadCoverLink from '../../components/UploadCoverLink.astro';
-import { uploadCoverByPublication } from '../../lib/upload-covers';
+import { releaseCoverPublications, uploadCoverByPublication } from '../../lib/upload-covers';
 import Layout from '../../layouts/Layout.astro';
 import { locales, type Locale } from '../../lib/i18n';
 import { path } from '../../lib/paths';
+import { navigation } from '../../lib/navigation';
 import { resourceText } from '../../lib/resource-text';
 import { beijingTime, resources } from '../../lib/resources';
 import { rankSongsByLikes } from '../../lib/song-ranking.mjs';
@@ -38,7 +39,7 @@ const rankedSongs = rankSongsByLikes(songs, records);
         <figcaption>{labels[song.image.kind as 'characterReference' | 'productionArt']} · <a class="text-link" href={song.image.source}>{song.image.credit}</a></figcaption>
       </figure>}
       <h2>{song.title[lang]}</h2>
-      <p><a class="text-link" href={song.original.url} data-song-original>{labels.original} ↗</a> · {song.original.credit} <UploadCoverLink href={uploadCoverByPublication.get(song.original.url)} lang={lang}/></p>
+      <p><a class="text-link" href={song.original.url} data-song-original>{labels.original} ↗</a> · {song.original.credit} <UploadCoverLink href={uploadCoverByPublication.get(song.original.url)} lang={lang} label={releaseCoverPublications.has(song.original.url) ? navigation[lang].releaseCover : undefined}/></p>
       {leading && <p class="resource-byline" data-song-ranking>
         {labels.rankingVersion} · <a class="text-link" href={path(`${lang}/resources/?category=animation#${leading.id}`)}>{leading.title[lang]}</a>
         {' · '}<strong>{leading.likes.count.toLocaleString(lang)} {s.likes}</strong>
