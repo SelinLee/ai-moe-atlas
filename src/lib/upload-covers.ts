@@ -20,6 +20,7 @@ const projectPreviewLabels = {
   'publisher-article-image': 'articleImage',
   'archive-publication-image': 'archiveImage',
   'pinned-gallery-image': 'archiveImage',
+  'direct-artwork-file': 'sourceArtwork',
   'creator-video-cover': 'creatorVideoCover',
   'collection-video-cover': 'collectionVideoCover',
   'bilibili-season-cover': 'seasonCover',

@@ -1,0 +1,208 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "scope": "Public source images linked directly. Six files are pinned to GitHub commits and one is hosted by the original publisher. Credits and terms are preserved in the earlier records.",
+  "sources": [
+    {
+      "id": "ernie-standalone-archive-reference",
+      "publication": "https://github.com/lmy414/ai-chan-sheets/blob/a39fa58bee85a79cfd4323b30afa4b64b2f8e75e/%E5%8F%82%E8%80%83%E5%8E%9F%E5%9B%BE/04_%E6%96%87%E5%BF%83%E4%B8%80%E8%A8%80%E5%A8%98/%E6%88%91%E7%9A%84%E6%94%B6%E8%97%8F_%E8%93%9D%E5%8F%91%E8%BD%AE%E6%A4%85%E5%B0%91%E5%A5%B3.png",
+      "publisher": "蓝色大肥鱼（lmy414）",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-23/zipzippipe-ernie-pixiv-page-twelve.json",
+        "sha256": "6d0862f120f5dd0adbf6db1a51e4ff3a62e5dbcb603d8643601cc38f2374064c",
+        "kind": "browser-metadata-extract"
+      },
+      "image": {
+        "url": "https://raw.githubusercontent.com/lmy414/ai-chan-sheets/a39fa58bee85a79cfd4323b30afa4b64b2f8e75e/%E5%8F%82%E8%80%83%E5%8E%9F%E5%9B%BE/04_%E6%96%87%E5%BF%83%E4%B8%80%E8%A8%80%E5%A8%98/%E6%88%91%E7%9A%84%E6%94%B6%E8%97%8F_%E8%93%9D%E5%8F%91%E8%BD%AE%E6%A4%85%E5%B0%91%E5%A5%B3.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T18:07:33.770Z",
+        "mime": "image/png",
+        "sha256": "2b70040fb101eeea8434dd1d071f569d6e4c42ff37579af3873fae13531a51b0",
+        "bytes": 3463703,
+        "gitBlobSha": "c8f13a38ccbf5445deb7c0002818614c8a731041",
+        "width": 1143,
+        "height": 2048
+      },
+      "kind": "direct-artwork-file",
+      "sourceUrl": "https://github.com/lmy414/ai-chan-sheets/blob/a39fa58bee85a79cfd4323b30afa4b64b2f8e75e/%E5%8F%82%E8%80%83%E5%8E%9F%E5%9B%BE/04_%E6%96%87%E5%BF%83%E4%B8%80%E8%A8%80%E5%A8%98/%E6%88%91%E7%9A%84%E6%94%B6%E8%97%8F_%E8%93%9D%E5%8F%91%E8%BD%AE%E6%A4%85%E5%B0%91%E5%A5%B3.png",
+      "document": {
+        "url": "https://github.com/lmy414/ai-chan-sheets/blob/a39fa58bee85a79cfd4323b30afa4b64b2f8e75e/%E5%8F%82%E8%80%83%E5%8E%9F%E5%9B%BE/04_%E6%96%87%E5%BF%83%E4%B8%80%E8%A8%80%E5%A8%98/%E6%88%91%E7%9A%84%E6%94%B6%E8%97%8F_%E8%93%9D%E5%8F%91%E8%BD%AE%E6%A4%85%E5%B0%91%E5%A5%B3.png",
+        "observedAt": "2026-11-22T16:38:35.854Z",
+        "httpStatus": 200,
+        "sha256": "2b70040fb101eeea8434dd1d071f569d6e4c42ff37579af3873fae13531a51b0"
+      }
+    },
+    {
+      "id": "larcgpt-gemma-original",
+      "publication": "https://github.com/larcgpt/ai-model-musume/blob/8899faddadb58f639722eb1db2e1e6458893246b/Gemma/Gemma_Main_1.png",
+      "publisher": "larcgpt",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-25/larcgpt-gemma-original.json",
+        "sha256": "9c5c7fa953cedcac8bc3492fd3b67c1a175a9af83533dfdac96c88525dd75983",
+        "kind": "browser-metadata-extract"
+      },
+      "image": {
+        "url": "https://raw.githubusercontent.com/larcgpt/ai-model-musume/8899faddadb58f639722eb1db2e1e6458893246b/Gemma/Gemma_Main_1.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T18:07:33.715Z",
+        "mime": "image/png",
+        "sha256": "5c0ccc536ce1c38e23e15388a3f471cd40280e098f6a494d7c8d6d8b2ed9e860",
+        "bytes": 2545408,
+        "gitBlobSha": "3493f032a4ec6a0d84451867e7ef2ca540398292",
+        "width": 1024,
+        "height": 1536
+      },
+      "kind": "direct-artwork-file",
+      "sourceUrl": "https://github.com/larcgpt/ai-model-musume/blob/8899faddadb58f639722eb1db2e1e6458893246b/Gemma/Gemma_Main_1.png",
+      "document": {
+        "url": "https://github.com/larcgpt/ai-model-musume/blob/8899faddadb58f639722eb1db2e1e6458893246b/Gemma/Gemma_Main_1.png",
+        "observedAt": "2026-11-25T10:23:58.357Z",
+        "httpStatus": 200,
+        "sha256": "5c0ccc536ce1c38e23e15388a3f471cd40280e098f6a494d7c8d6d8b2ed9e860"
+      }
+    },
+    {
+      "id": "larcgpt-gpt-oss-original",
+      "publication": "https://github.com/larcgpt/ai-model-musume/blob/8899faddadb58f639722eb1db2e1e6458893246b/ChatGPT_GPT-OSS/ChatGPT_GPT-OSS_Main_1.png",
+      "publisher": "larcgpt",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-25/larcgpt-gpt-oss-original.json",
+        "sha256": "a0ab4525fcdfeceebce52e5cb7fd1f5fb96bef71aeac1982335083dbf8af4859",
+        "kind": "browser-metadata-extract"
+      },
+      "image": {
+        "url": "https://raw.githubusercontent.com/larcgpt/ai-model-musume/8899faddadb58f639722eb1db2e1e6458893246b/ChatGPT_GPT-OSS/ChatGPT_GPT-OSS_Main_1.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T18:07:33.655Z",
+        "mime": "image/png",
+        "sha256": "6da1f5957d731d962b6c02a2e7a0125d123b54e9742258ac639e74f57d72250e",
+        "bytes": 2499627,
+        "gitBlobSha": "1a2ef8ef29e0dd0efacc9601d1c8ab0a0f65ecd2",
+        "width": 1024,
+        "height": 1536
+      },
+      "kind": "direct-artwork-file",
+      "sourceUrl": "https://github.com/larcgpt/ai-model-musume/blob/8899faddadb58f639722eb1db2e1e6458893246b/ChatGPT_GPT-OSS/ChatGPT_GPT-OSS_Main_1.png",
+      "document": {
+        "url": "https://github.com/larcgpt/ai-model-musume/blob/8899faddadb58f639722eb1db2e1e6458893246b/ChatGPT_GPT-OSS/ChatGPT_GPT-OSS_Main_1.png",
+        "observedAt": "2026-11-25T10:23:59.162Z",
+        "httpStatus": 200,
+        "sha256": "6da1f5957d731d962b6c02a2e7a0125d123b54e9742258ac639e74f57d72250e"
+      }
+    },
+    {
+      "id": "school-op-cohere-original",
+      "publication": "https://github.com/lshhhhhhh/ai-school-op/blob/379e83eebe0f5c34eefa81ca4ef8203c1c54ae64/cast/designs/cohere.png",
+      "publisher": "lshhhhhhh",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-26/school-op-cohere-original.json",
+        "sha256": "0032e69c1ed95a16df0709786abd7ec8b16f5e7849345be29657aee27940fb5c",
+        "kind": "browser-metadata-extract"
+      },
+      "image": {
+        "url": "https://raw.githubusercontent.com/lshhhhhhh/ai-school-op/379e83eebe0f5c34eefa81ca4ef8203c1c54ae64/cast/designs/cohere.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T18:07:33.607Z",
+        "mime": "image/png",
+        "sha256": "1290cd9f1d324322b11eb8c3a0106dff175cd70080ecb49c14ecaa3247b542da",
+        "bytes": 1591925,
+        "gitBlobSha": "11988e31cf362a43170009be4de7630081d15fd8",
+        "width": 1024,
+        "height": 1536
+      },
+      "kind": "direct-artwork-file",
+      "sourceUrl": "https://github.com/lshhhhhhh/ai-school-op/blob/379e83eebe0f5c34eefa81ca4ef8203c1c54ae64/cast/designs/cohere.png",
+      "document": {
+        "url": "https://github.com/lshhhhhhh/ai-school-op/blob/379e83eebe0f5c34eefa81ca4ef8203c1c54ae64/cast/designs/cohere.png",
+        "observedAt": "2026-11-26T05:17:32.854Z",
+        "httpStatus": 200,
+        "sha256": "1290cd9f1d324322b11eb8c3a0106dff175cd70080ecb49c14ecaa3247b542da"
+      }
+    },
+    {
+      "id": "school-op-spark-original",
+      "publication": "https://github.com/lshhhhhhh/ai-school-op/blob/379e83eebe0f5c34eefa81ca4ef8203c1c54ae64/cast/designs/spark.png",
+      "publisher": "lshhhhhhh",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-26/school-op-spark-original.json",
+        "sha256": "2b109a726188217dd683ef93d268971f4f241b5bca461387648f356354b53180",
+        "kind": "browser-metadata-extract"
+      },
+      "image": {
+        "url": "https://raw.githubusercontent.com/lshhhhhhh/ai-school-op/379e83eebe0f5c34eefa81ca4ef8203c1c54ae64/cast/designs/spark.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T18:07:33.951Z",
+        "mime": "image/png",
+        "sha256": "0176235df456f8ed1331d1d115c616650904cba55fb14b60a27e7f5476446e94",
+        "bytes": 1573987,
+        "gitBlobSha": "eeb573d77f95e5a4859164da458b421358f65577",
+        "width": 1024,
+        "height": 1536
+      },
+      "kind": "direct-artwork-file",
+      "sourceUrl": "https://github.com/lshhhhhhh/ai-school-op/blob/379e83eebe0f5c34eefa81ca4ef8203c1c54ae64/cast/designs/spark.png",
+      "document": {
+        "url": "https://github.com/lshhhhhhh/ai-school-op/blob/379e83eebe0f5c34eefa81ca4ef8203c1c54ae64/cast/designs/spark.png",
+        "observedAt": "2026-11-26T05:19:34.691Z",
+        "httpStatus": 200,
+        "sha256": "0176235df456f8ed1331d1d115c616650904cba55fb14b60a27e7f5476446e94"
+      }
+    },
+    {
+      "id": "metsh-claude-task-mascot-original",
+      "publication": "https://github.com/sherconan/dsh-task-mascot/blob/9f9bbe12b93aa722937f7024889899ce19f3c7cd/assets/packs/claude/thinking.png",
+      "publisher": "metsh",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-26/metsh-claude-task-mascot-original.json",
+        "sha256": "bc55c40c0aea0b3302680026318716c02ad4d5bb0f627297baf9083a4077d058",
+        "kind": "browser-metadata-extract"
+      },
+      "image": {
+        "url": "https://raw.githubusercontent.com/sherconan/dsh-task-mascot/9f9bbe12b93aa722937f7024889899ce19f3c7cd/assets/packs/claude/thinking.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T18:07:32.297Z",
+        "mime": "image/png",
+        "sha256": "35529b50fec3efb34c77c28f2577d9680fb5edecd111642358974f6a3c6d8443",
+        "bytes": 18416,
+        "gitBlobSha": "b942a984e98912dead14865e9238b00b3447c965",
+        "width": 256,
+        "height": 256
+      },
+      "kind": "direct-artwork-file",
+      "sourceUrl": "https://github.com/sherconan/dsh-task-mascot/blob/9f9bbe12b93aa722937f7024889899ce19f3c7cd/assets/packs/claude/thinking.png",
+      "document": {
+        "url": "https://github.com/sherconan/dsh-task-mascot/blob/9f9bbe12b93aa722937f7024889899ce19f3c7cd/assets/packs/claude/thinking.png",
+        "observedAt": "2026-11-26T05:38:54.588Z",
+        "httpStatus": 200,
+        "sha256": "35529b50fec3efb34c77c28f2577d9680fb5edecd111642358974f6a3c6d8443"
+      }
+    },
+    {
+      "id": "anthropic-clawd-pixel-original",
+      "publication": "https://claude.ai/images/clawd/core/Clawd-Still.png",
+      "publisher": "Anthropic",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-27/anthropic-clawd-pixel-original.json",
+        "sha256": "84c23ceb2e67116483617b5e26c229c1c88a7fd7e407c47b0ce8a24f2b2c9e95",
+        "kind": "browser-metadata-extract"
+      },
+      "image": {
+        "url": "https://claude.ai/images/clawd/core/Clawd-Still.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T18:07:32.518Z",
+        "mime": "image/png",
+        "sha256": "595609a13c6ff6b16bac4f10bd10f46b6a437a0dde0fd3a30e202b5dc2ba59dc",
+        "bytes": 92184,
+        "width": 2750,
+        "height": 1850
+      },
+      "kind": "direct-artwork-file",
+      "sourceUrl": "https://claude.ai/images/clawd/core/Clawd-Still.png",
+      "document": {
+        "url": "https://claude.ai/images/clawd/core/Clawd-Still.png",
+        "observedAt": "2026-11-27T10:02:59.758Z",
+        "httpStatus": 200,
+        "sha256": "595609a13c6ff6b16bac4f10bd10f46b6a437a0dde0fd3a30e202b5dc2ba59dc"
+      }
+    }
+  ]
+}

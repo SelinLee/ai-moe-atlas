@@ -287,6 +287,7 @@ try{
     'publisher-article-image':{zh:'发布配图',en:'Publication image',ja:'公開記事の画像'},
     'archive-publication-image':{zh:'档案配图',en:'Archive image',ja:'アーカイブ画像'},
     'pinned-gallery-image':{zh:'档案配图',en:'Archive image',ja:'アーカイブ画像'},
+    'direct-artwork-file':{zh:'出处配图',en:'Source artwork',ja:'出典の画像'},
     'bilibili-season-cover':{zh:'合集封面',en:'Playlist cover',ja:'合集のカバー'},
   };
   for (const cover of uploadEvidence.projectExternalPreviews.filter(entry=>Object.hasOwn(publicationImageLabels,entry.sourceKind))) {
