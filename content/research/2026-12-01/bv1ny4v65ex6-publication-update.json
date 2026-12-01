@@ -1,0 +1,24 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Ny4v65Ex6/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Ny4v65Ex6",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-01T08:54:45.437Z",
+  "scope": "Bilibili view metadata confirms the current title and uploader for the same BV, account ID and publication time. Earlier evidence retains the original credits and source links.",
+  "metadata": {
+    "bvid": "BV1Ny4v65Ex6",
+    "title": "DeepSeek 对上 GPT，大模型圣杯战争开打了！｜《COMPUTE / ZERO》中日双版PV",
+    "owner": {
+      "mid": 66455370,
+      "name": "Phenytoin_PHT"
+    },
+    "pubdate": 1793948592
+  },
+  "priorUploader": "Leonie_Mech",
+  "priorTitle": "DeepSeek 对上 GPT，大模型圣杯战争开打了！｜《COMPUTE / ZERO》中日双版PV",
+  "priorEvidence": {
+    "path": "content/research/2026-11-08/bv1ny4v65ex6.json",
+    "sha256": "62e2e44f73bf2989a84e364f263c708679e800e6fdb33e77bceefa1fa0df8769",
+    "kind": "browser-metadata-extract"
+  }
+}
