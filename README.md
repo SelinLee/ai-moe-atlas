@@ -624,6 +624,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 
 补上甶丶的 MiMo 三视图、AAAAGENT 鲸鱼娘女仆设定、QYQCAMIAO 修复版图标参考，以及 MX1951、YAKUYAKX 和辰楹相关的三张投稿配图。原榜第 601–700 名中，99 条累计点赞已更新，1 条保留上次有效数值。 [配图与归属核对](content/research/2026-12-01/github-source-and-submission-artwork.json) · [点赞快照](content/research/2026-12-01/bilibili-cumulative-likes-ranks-601-700.json)
 
+12 月 2 日｜补上《AI 校园 OP》的 Copilot 老师设定图、Nyankomint 的《world.execute(me);》制作封面和 TreapGoGo 页面使用的 Q 版鲸鱼娘三视图。复查原榜第 701–800 名，100 条累计点赞均已更新，17 个候选再次查询后仍待核。 [配图与署名](content/research/2026-12-02/pinned-production-artwork-and-credits.json) · [点赞快照](content/research/2026-12-02/bilibili-cumulative-likes-ranks-701-800.json)
+
 新增 LingChat 等 3 个项目，并将棉花糖词条更新到 v1.0.0 的独立渲染舞台。 [LingChat](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#lingchat-interactive-story-companion) · [棉花糖 v1.0.0](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#dsh-desktop-petbox)
 
 新增 8 个桌宠及宿主，复核排名靠前的 15 个项目。Sumikko Mascot、chibi-mcp 和初音未来桌宠均附图件条件。 [Sumikko · 同捆角色条款](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#sumikko-mascot-character-parts) · [chibi-mcp · 角色图条款](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#chibi-mcp-local-machine-mood)

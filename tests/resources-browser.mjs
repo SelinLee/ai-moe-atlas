@@ -294,10 +294,12 @@ try{
     const resource=registry.records.find(record=>record.url===cover.publication);
     const card=page.locator('#'+resource.id);
     assert.equal(await card.locator('.upload-cover-link').textContent(),label+' ↗');
-    assert.equal(await card.locator('.cover-source-link').count(),0);
+    const sourceLink=card.locator('.cover-source-link');
+    assert.equal(await sourceLink.count(),cover.sourceUrl ? 1 : 0);
+    if (cover.sourceUrl) assert.equal(await sourceLink.getAttribute('href'),cover.sourceUrl);
     const row=directory.find(entry=>entry.sourceHref===cover.publication);
     assert.equal(row.uploadCoverLabel,label);
-    assert.equal(row.uploadCoverSource,undefined);
+    assert.equal(row.uploadCoverSource,cover.sourceUrl);
   }
   const linkedVideoCoverLabels={
     'creator-video-cover':{zh:'作者投稿封面',en:'Creator’s video cover',ja:'作者の動画カバー'},

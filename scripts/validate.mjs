@@ -163,7 +163,7 @@ function hasRetainedFile(value, urls, expectedDigest, expectedBlob, requireBlob=
   if (!value || typeof value!=='object') return false;
   if ([value.url,value.rawUrl,value.imageUrl].some(url=>urls.includes(url)) &&
       (value.sourceSha256 ?? value.sha256)===expectedDigest) {
-    const blob=value.gitBlobSha ?? value.gitBlob ?? value.blobSha ?? value.blob;
+    const blob=value.gitBlobSha ?? value.gitBlobSha1 ?? value.gitBlob ?? value.blobSha ?? value.blob;
     return blob===expectedBlob || (blob===undefined && !requireBlob);
   }
   return Object.values(value).some(entry=>hasRetainedFile(entry,urls,expectedDigest,expectedBlob,requireBlob));
@@ -268,23 +268,25 @@ for (const cover of uploadCovers.hatenaPostImages) {
 
 async function matchesGithubSourceArtwork(cover, record) {
   const pinned=cover.publication.match(/^https:\/\/github\.com\/([\w.-]+\/[\w.-]+)\/blob\/([a-f0-9]{40})\/(.+\.md)$/);
+  const artwork=cover.kind==='source-artwork';
   if (!pinned || record?.category!=='sources' || record.usage!=='source-only' ||
       cover.publisher!==record.publisher || cover.commit!==pinned[2] ||
-      cover.sourceUrl!==undefined || cover.storage!==undefined ||
+      (!artwork && cover.sourceUrl!==undefined) || cover.storage!==undefined ||
       !isGithubImagePath(cover.assetPath,false) || cover.imageHttpStatus!==200 ||
       ![cover.bytes,cover.width,cover.height].every(value=>Number.isSafeInteger(value) && value>0) ||
       !Number.isFinite(Date.parse(cover.imageObservedAt))) return false;
 
   const [,repository,commit,documentPath]=pinned;
   const rawRoot=`https://raw.githubusercontent.com/${repository}/${commit}/`;
+  const blobRoot=`https://github.com/${repository}/blob/${commit}/`;
   const proof=await readEvidence(cover.previewEvidence,resourceRoot);
   const source=proof.sources?.find(entry=>entry.publication===record.url);
   const document=source?.document;
   const image=source?.image;
   if (proof.method!=='isolated-headless-google-chrome' || source?.id!==record.id ||
       source.publisher!==record.publisher || source.earlierEvidence?.path!==record.evidence.path ||
-      source.earlierEvidence?.sha256!==record.evidence.sha256 || document?.url!==record.url ||
-      document?.rawUrl!==rawRoot+documentPath || document.commit!==commit || document.httpStatus!==200 ||
+      source.earlierEvidence?.sha256!==record.evidence.sha256 ||
+      document?.url!==(cover.sourceUrl??record.url) || document.commit!==commit || document.httpStatus!==200 ||
       !/^[a-f0-9]{40}$/.test(document.gitBlobSha) || !digestPattern.test(document.sourceSha256) ||
       image?.rawUrl!==rawRoot+cover.assetPath || image.rawUrl!==cover.imageUrl || image.commit!==commit ||
       image.httpStatus!==200 || image.accessedAt!==cover.imageObservedAt ||
@@ -293,17 +295,33 @@ async function matchesGithubSourceArtwork(cover, record) {
       image.bytes!==cover.bytes || image.width!==cover.width || image.height!==cover.height) return false;
 
   const original=await readEvidence(record.evidence,resourceRoot);
-  if (document.path.split('/').map(encodeURIComponent).join('/')!==documentPath ||
-      image.path.split('/').map(encodeURIComponent).join('/')!==cover.assetPath ||
-      !hasRetainedFile(original,[image.rawUrl],cover.sha256,cover.imageGitBlob,true)) return false;
-  const retainedDocument=hasRetainedFile(original,[document.rawUrl],document.sourceSha256,document.gitBlobSha,true);
-  if (cover.kind==='source-artwork') {
-    return (retainedDocument || (original.pinnedArchive?.repository===repository && original.pinnedArchive.commit===commit)) &&
+  const documentSegments=document.path.split('/');
+  const encodedDocument=documentSegments.map(encodeURIComponent).join('/');
+  if (documentSegments.some(part=>!part || part==='.' || part==='..') ||
+      document.url!==blobRoot+encodedDocument || document.rawUrl!==rawRoot+encodedDocument ||
+      image.path.split('/').map(encodeURIComponent).join('/')!==cover.assetPath) return false;
+  const retainedDocument=hasRetainedFile(original,[document.rawUrl],document.sourceSha256,document.gitBlobSha,!artwork);
+  const retainedImage=hasRetainedFile(original,[image.rawUrl],cover.sha256,cover.imageGitBlob,true);
+  if (artwork) {
+    const identicalReference=source.identicalReferenceUrl;
+    const retainedReference=identicalReference?.startsWith(rawRoot) &&
+      isGithubImagePath(identicalReference.slice(rawRoot.length),false) &&
+      hasRetainedFile(original,[identicalReference],cover.sha256,cover.imageGitBlob,true);
+    const credits=source.credits;
+    const creditedCover=encodedDocument===documentPath && credits?.path==='CREDITS.md' && credits.commit===commit &&
+      credits.rawUrl===rawRoot+'CREDITS.md' && credits.appliesTo===image.path &&
+      credits.httpStatus===200 && /^[a-f0-9]{40}$/.test(credits.gitBlobSha) &&
+      digestPattern.test(credits.sourceSha256) && Number.isSafeInteger(credits.line) && credits.line>0 &&
+      Boolean(credits.creditedArtist?.trim() && credits.license?.trim() && credits.scope?.trim());
+    const publicationMatches=cover.sourceUrl===undefined || (cover.sourceUrl!==record.url &&
+      /\.(md|html)$/i.test(document.path) && retainedDocument);
+    return publicationMatches && (retainedImage || retainedReference || creditedCover) &&
+      (retainedDocument || (original.pinnedArchive?.repository===repository && original.pinnedArchive.commit===commit)) &&
       /^[1-9]\d*$/.test(String(source.declaration?.line)) && source.declaration.text===cover.imageDeclaration &&
       githubCoverDeclarationMatches(cover,document.rawUrl);
   }
   const parent=document.path.slice(0,document.path.lastIndexOf('/')+1);
-  return Boolean(parent && image.path.startsWith(parent) &&
+  return Boolean(retainedImage && encodedDocument===documentPath && parent && image.path.startsWith(parent) &&
     source.artworkRoster?.text===`- \`${image.path.slice(parent.length)}\`` &&
     source.licenseEvidence?.text.includes(record.publisher) && source.licenseEvidence.text.includes('CC BY-NC-SA 4.0') &&
     retainedDocument);
