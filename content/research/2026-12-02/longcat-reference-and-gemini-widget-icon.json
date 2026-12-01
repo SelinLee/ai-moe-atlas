@@ -1,0 +1,94 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "scope": "LongCat is the technology-side character turnaround listed by the creator, including the labeled attachment components. The Gemini widget logo is the artwork declared in the pinned plugin manifest. The surrounding README records the conditions on character references and audio excerpts. All original bytes are retained as served.",
+  "sources": [
+    {
+      "id": "fuh-longcat-pinned-setting",
+      "publication": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/longcat/%E8%AE%BE%E5%AE%9A.md",
+      "publisher": "甶丶",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-27/fuzhu-mimo-diandian-and-longcat-file-review.json",
+        "sha256": "d0e7002d2e1083af2dead94588a9a10a7eb516259ac795331553acd051b0f9e7",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "path": "角色/longcat/设定.md",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/longcat/%E8%AE%BE%E5%AE%9A.md",
+        "rawUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/longcat/%E8%AE%BE%E5%AE%9A.md",
+        "sourceSha256": "a3b378fdb6a0b0b3cf48eb83632d3bcf7cb182d4bcd3dcfcedf053a99b3d6806",
+        "gitBlobSha": "7ca4934b41536b0be6511817eefccd263dabcf20",
+        "bytes": 898,
+        "commit": "8ab02ec9823d9da92b5616452c3e84d86f5aa8db",
+        "accessedAt": "2026-12-01T16:24:33.518Z",
+        "httpStatus": 200
+      },
+      "licenseEvidence": {
+        "line": 3,
+        "text": "> 角色设计与立绘：**@甶丶**　许可：**CC BY-NC-SA 4.0**（署名 — 非商业性使用 — 相同方式共享）"
+      },
+      "artworkRoster": {
+        "line": 30,
+        "text": "- `02_三视图/lcb_三视图_含部件.png`"
+      },
+      "image": {
+        "path": "角色/longcat/02_三视图/lcb_三视图_含部件.png",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/longcat/02_%E4%B8%89%E8%A7%86%E5%9B%BE/lcb_%E4%B8%89%E8%A7%86%E5%9B%BE_%E5%90%AB%E9%83%A8%E4%BB%B6.png",
+        "rawUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/longcat/02_%E4%B8%89%E8%A7%86%E5%9B%BE/lcb_%E4%B8%89%E8%A7%86%E5%9B%BE_%E5%90%AB%E9%83%A8%E4%BB%B6.png",
+        "sourceSha256": "8b165565444d5f9f4b2ce9562bcf048154c264f6f4a1b7339f379824edb52caa",
+        "gitBlobSha": "c44356bfffaca842ab4813ca38020d0fcf8a9edc",
+        "bytes": 9624416,
+        "commit": "8ab02ec9823d9da92b5616452c3e84d86f5aa8db",
+        "accessedAt": "2026-12-01T16:24:35.316Z",
+        "httpStatus": 200,
+        "width": 3628,
+        "height": 3410
+      }
+    }
+  ],
+  "projects": [
+    {
+      "id": "mfavorever-antigravity-gemini-widget",
+      "publication": "https://github.com/MFavorever/antigravity-gemini-widget/blob/b88fe21c3dcb786f74c6935333d5de179f4422d8/README.md",
+      "publisher": "MFavorever",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-26/mfavorever-antigravity-gemini-widget.json",
+        "sha256": "50d81e473c358b02538fdacf1fabcee90de1c55dc71ff5957ea0fd8e7a0e3154",
+        "kind": "browser-metadata-extract"
+      },
+      "commit": "b88fe21c3dcb786f74c6935333d5de179f4422d8",
+      "document": {
+        "url": "https://github.com/MFavorever/antigravity-gemini-widget/blob/b88fe21c3dcb786f74c6935333d5de179f4422d8/plugin.json",
+        "sha256": "e5250096d51cacabda64e4edd6f8c88a402ee1d8e9e14b1a79f50f92bd462856",
+        "gitBlob": "ad08591685db2e9e3ca35b44717121785272aa3d",
+        "bytes": 564,
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T16:24:33.520Z",
+        "path": "plugin.json",
+        "rawUrl": "https://raw.githubusercontent.com/MFavorever/antigravity-gemini-widget/b88fe21c3dcb786f74c6935333d5de179f4422d8/plugin.json",
+        "commit": "b88fe21c3dcb786f74c6935333d5de179f4422d8"
+      },
+      "declaration": {
+        "field": "logo",
+        "value": "assets/logo.png"
+      },
+      "image": {
+        "url": "https://raw.githubusercontent.com/MFavorever/antigravity-gemini-widget/b88fe21c3dcb786f74c6935333d5de179f4422d8/assets/logo.png",
+        "sha256": "5f48a67ee7033ee797bcb62efdb1a40dee045344f5631269ce21c53195a0774c",
+        "gitBlob": "224e75956e4e95b189d37badd67135dca09dedad",
+        "bytes": 76680,
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T16:24:33.891Z",
+        "path": "assets/logo.png",
+        "width": 256,
+        "height": 256
+      },
+      "terms": {
+        "url": "https://github.com/MFavorever/antigravity-gemini-widget/blob/b88fe21c3dcb786f74c6935333d5de179f4422d8/README.md",
+        "sha256": "6be4776f3f425c029f162bc34641d639e1c0409ada4f43ebb2c9c29eafd8edfe",
+        "line": 98,
+        "scope": "Personal learning, technical exchange and desktop decoration demonstrations. The project excludes commercial use of character references and audio excerpts."
+      }
+    }
+  ]
+}

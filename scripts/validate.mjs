@@ -375,12 +375,14 @@ for (const cover of uploadCovers.githubCovers) {
       const document=source?.document;
       const declaration=source?.declaration;
       const blobRoot=`https://github.com/${repository}/blob/${commit}/`;
-      const declaredPackageIcon=icon && /^(?:[\w-]+\/)*package\.json$/.test(document?.path) &&
-        ['build.mac.icon','build.win.icon','exports./icon'].includes(declaration?.field) &&
+      const packageIcon=/^(?:[\w-]+\/)*package\.json$/.test(document?.path) &&
+        ['build.mac.icon','build.win.icon','exports./icon'].includes(declaration?.field);
+      const pluginIcon=document?.path==='plugin.json' && declaration?.field==='logo';
+      const declaredIcon=icon && (packageIcon || pluginIcon) &&
         typeof declaration.value==='string' && URL.canParse(declaration.value,document.rawUrl) &&
         new URL(declaration.value,document.rawUrl).href===cover.imageUrl;
       if (!cover.previewEvidence || !document ||
-          !(/^(?:[\w-]+\/)*[\w.-]+\.(md|py)$/i.test(document.path) || declaredPackageIcon) ||
+          !(/^(?:[\w-]+\/)*[\w.-]+\.(md|py)$/i.test(document.path) || declaredIcon) ||
           cover.sourceUrl!==blobRoot+document.path || document.rawUrl!==rawRoot+document.path ||
           !/^[a-f0-9]{40}$/.test(document.gitBlob) || !digestPattern.test(document.sha256)) {
         throw new Error('GitHub project artwork needs a pinned source document: '+cover.publication);

@@ -626,6 +626,8 @@ Bilibili の合集「おやすみ前のおとぎ話」と「！？Deep？！」�
 
 12月2日 · 「AI 学園 OP」の Copilot 先生の設定画、Nyankomint の「world.execute(me);」制作カバー、TreapGoGo のサイトに掲載されたちびクジラ娘の三面図を追加しました。前回701〜800位の累計いいね数100件を更新しました。候補17件は再確認後も件数の確認待ちです。 [画像とクレジット](content/research/2026-12-02/pinned-production-artwork-and-credits.json) · [いいねの観測記録](content/research/2026-12-02/bilibili-cumulative-likes-ranks-701-800.json)
 
+甶丶の LongCat テクノロジー側の三面図と、MFavorever の Antigravity Gemini デスクトップペットのアイコンを追加しました。アイコンの出典はコミットを固定したプラグイン設定です。前回801〜900位の累計いいね数100件を更新しました。 [画像・出典・ハッシュ](content/research/2026-12-02/longcat-reference-and-gemini-widget-icon.json) · [いいねの観測記録](content/research/2026-12-02/bilibili-cumulative-likes-ranks-801-900.json)
+
 LingChat など3件を追加。棉花糖の項目を独自描画ステージの v1.0.0 へ更新。 [LingChat](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#lingchat-interactive-story-companion) · [棉花糖 v1.0.0](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#dsh-desktop-petbox)
 
 デスクトップマスコットとホストを8件追加し、上位15件を再確認。すみっこマスコット、chibi-mcp、初音ミクの画像条件を案内。 [すみっこ · 同梱キャラクター](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#sumikko-mascot-character-parts) · [chibi-mcp · 画像利用条件](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#chibi-mcp-local-machine-mood)
