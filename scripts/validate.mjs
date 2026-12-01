@@ -181,11 +181,13 @@ for (const cover of uploadCovers.githubCovers) {
   const rawRoot=`https://raw.githubusercontent.com/${repository}/${commit}/`;
   const rawReadme=rawRoot+readmePath;
   const preview=cover.kind==='project-preview';
+  const lfs=cover.storage==='git-lfs';
+  const imageRoot=lfs ? `https://media.githubusercontent.com/media/${repository}/${commit}/` : rawRoot;
   if (!record || !commit || readmePath.split('/').some(segment=>segment==='.' || segment==='..') ||
       coverPublications.has(cover.publication) || cover.commit!==commit ||
       cover.publisher!==record.publisher || cover.imageHttpStatus!==200 ||
       (cover.kind!==undefined && !preview) || !isGithubImagePath(cover.assetPath,preview) ||
-      cover.imageUrl!==rawRoot+cover.assetPath ||
+      (cover.storage!==undefined && (!lfs || !preview)) || cover.imageUrl!==imageRoot+cover.assetPath ||
       !/^[0-9a-f]{40}$/.test(cover.imageGitBlob) || !digestPattern.test(cover.sha256) ||
       ![cover.width,cover.height,cover.bytes].every(value=>Number.isSafeInteger(value)&&value>0) ||
       !Number.isFinite(Date.parse(cover.imageObservedAt))) {
@@ -196,7 +198,14 @@ for (const cover of uploadCovers.githubCovers) {
     const source=cover.previewEvidence && observation.publication!==record.url
       ? observation.projects?.find(project=>project.publication===record.url)
       : observation;
-    if (!hasRetainedFile(source,[cover.imageUrl],cover.sha256,cover.imageGitBlob,true)) {
+    const pointer=source?.pointer;
+    const image=source?.image;
+    const matchesLfs=pointer?.url===rawRoot+cover.assetPath && pointer.gitBlob===cover.imageGitBlob &&
+      digestPattern.test(pointer.sha256) && pointer.oid===`sha256:${cover.sha256}` && pointer.size===cover.bytes &&
+      image?.url===cover.imageUrl && image.sha256===cover.sha256 && image.bytes===cover.bytes &&
+      image.width===cover.width && image.height===cover.height;
+    const matches=lfs ? matchesLfs : hasRetainedFile(source,[cover.imageUrl],cover.sha256,cover.imageGitBlob,true);
+    if (!matches) {
       throw new Error('GitHub preview differs from the retained project artwork: '+cover.publication);
     }
   } else if (cover.previewEvidence || !githubCoverDeclarationMatches(cover,rawReadme) ||

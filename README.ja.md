@@ -50,7 +50,7 @@
 [AI GIRLS · 初対面 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ · 吉田のハロウィン漫画](https://note.com/chatgpt_ysd/n/n43469edeace1) · [カワムラ · Gemini の自己決定権](https://note.com/chatgpt_ysd/n/na1af2456310d)
 
 <!-- category-picks:animations -->
-**[🎬 アニメ・動画二次創作](#animations)** · 2321 件\
+**[🎬 アニメ・動画二次創作](#animations)** · 2328 件\
 [チャット画面が彼女の世界のすべてだったら](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大きな魚のシェア生活 · 第2期1〜6話まとめ](https://www.bilibili.com/video/BV14F1uzPEPH/) · [第11夜 · 嫌々ながらの竜](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
@@ -241,10 +241,10 @@ Kimi 娘のオリジナルロック MV を追加。「雨愛」のクジラ版�
 
 | 楽曲 | 原曲・原唱 | 代表的な二次創作 | Bilibili のいいね |
 | --- | --- | --- | ---: |
-| [人は猫](https://selinlee.github.io/ai-moe-atlas/ja/songs/#humans-are-cats) | 张卡斯 · 洛天依 | 大きな魚が歌う「人是猫」拡張版 | 469,546 |
+| [人は猫](https://selinlee.github.io/ai-moe-atlas/ja/songs/#humans-are-cats) | 张卡斯 · 洛天依 | 大きな魚が歌う「人是猫」拡張版 | 469,562 |
 | [One Last Kiss](https://selinlee.github.io/ai-moe-atlas/ja/songs/#one-last-kiss) | 宇多田ヒカル | 大きな魚が「One Last Kiss」をカバー | 271,357 |
-| [雨愛](https://selinlee.github.io/ai-moe-atlas/ja/songs/#rainie-love) | 楊丞琳 · Rainie Yang | 雨愛 · 司鳳版 · 大きなクジラのカバー | 252,273 |
-| [Trouble Maker](https://selinlee.github.io/ai-moe-atlas/ja/songs/#trouble-maker-duo) | Trouble Maker · HyunA &amp; Jang Hyun-seung | ナイロンと豆包「Trouble Maker」· トークン切れ | 246,819 |
+| [雨愛](https://selinlee.github.io/ai-moe-atlas/ja/songs/#rainie-love) | 楊丞琳 · Rainie Yang | 雨愛 · 司鳳版 · 大きなクジラのカバー | 252,342 |
+| [Trouble Maker](https://selinlee.github.io/ai-moe-atlas/ja/songs/#trouble-maker-duo) | Trouble Maker · HyunA &amp; Jang Hyun-seung | ナイロンと豆包「Trouble Maker」· トークン切れ | 246,830 |
 | [Let Me Go · 大きな魚のサボり歌](https://selinlee.github.io/ai-moe-atlas/ja/songs/#let-me-go) | 星落落_oi | 大きな魚のシングル「Let Me Go」アニメ PV | 135,041 |
 | [うそつきマカロン](https://selinlee.github.io/ai-moe-atlas/ja/songs/#usotsuki-macaron) | 暴飲暴食P feat. 重音テト | 大きな魚が「うそつきマカロン」をカバー | 120,563 |
 | [world.execute(me);](https://selinlee.github.io/ai-moe-atlas/ja/songs/#world-execute-me) | Mili | チャット画面が彼女の世界のすべてだったら | 113,077 |
@@ -448,16 +448,16 @@ Bilibili 公式の累計いいね数の上位10件。同数の場合は公開日
 
 | 順位 | 作品 | 投稿者 | 累計いいね（北京時間） |
 | ---: | --- | --- | ---: |
-| 1 | [大きな魚が歌う「人是猫」拡張版](https://www.bilibili.com/video/BV1fYpn6SEk9/) | 星落落_oi | [469,546](https://api.bilibili.com/x/web-interface/view?bvid=BV1fYpn6SEk9) · 2026-12-01 18:30:09 |
-| 2 | [大きな魚が歌う「人是猫」完全版](https://www.bilibili.com/video/BV1XXHD6sEe7/) | 星落落_oi | [379,382](https://api.bilibili.com/x/web-interface/view?bvid=BV1XXHD6sEe7) · 2026-12-01 18:30:09 |
-| 3 | [大きな魚、なぜClaudeの服を着ているの？](https://www.bilibili.com/video/BV1LBnb6aERV/) | 以尘动画 | [333,354](https://api.bilibili.com/x/web-interface/view?bvid=BV1LBnb6aERV) · 2026-12-01 18:30:09 |
-| 4 | [何時間もお腹を空かせたクジラ娘](https://www.bilibili.com/video/BV1GsWv6jErZ/) | 东洋雪莲 | [322,017](https://api.bilibili.com/x/web-interface/view?bvid=BV1GsWv6jErZ) · 2026-12-01 18:30:09 |
+| 1 | [大きな魚が歌う「人是猫」拡張版](https://www.bilibili.com/video/BV1fYpn6SEk9/) | 星落落_oi | [469,562](https://api.bilibili.com/x/web-interface/view?bvid=BV1fYpn6SEk9) · 2026-12-01 19:48:39 |
+| 2 | [大きな魚が歌う「人是猫」完全版](https://www.bilibili.com/video/BV1XXHD6sEe7/) | 星落落_oi | [379,395](https://api.bilibili.com/x/web-interface/view?bvid=BV1XXHD6sEe7) · 2026-12-01 19:48:39 |
+| 3 | [大きな魚、なぜClaudeの服を着ているの？](https://www.bilibili.com/video/BV1LBnb6aERV/) | 以尘动画 | [333,373](https://api.bilibili.com/x/web-interface/view?bvid=BV1LBnb6aERV) · 2026-12-01 19:48:39 |
+| 4 | [何時間もお腹を空かせたクジラ娘](https://www.bilibili.com/video/BV1GsWv6jErZ/) | 东洋雪莲 | [322,104](https://api.bilibili.com/x/web-interface/view?bvid=BV1GsWv6jErZ) · 2026-12-01 19:48:40 |
 | 5 | [大きな魚が「One Last Kiss」をカバー](https://www.bilibili.com/video/BV1iR1TzmEis/) | 星落落_oi | [271,357](https://api.bilibili.com/x/web-interface/view?bvid=BV1iR1TzmEis) · 2026-12-01 02:41:37 |
-| 6 | [新宿決戦 · DeepSeek 娘対豆包](https://www.bilibili.com/video/BV1dsai6CErz/) | 明末召唤师 | [256,935](https://api.bilibili.com/x/web-interface/view?bvid=BV1dsai6CErz) · 2026-12-01 18:30:09 |
-| 7 | [雨愛 · 司鳳版 · 大きなクジラのカバー](https://www.bilibili.com/video/BV1Baxj61ESa/) | 美味的肥鱼饭团 | [252,273](https://api.bilibili.com/x/web-interface/view?bvid=BV1Baxj61ESa) · 2026-12-01 18:30:10 |
-| 8 | [ナイロンと豆包「Trouble Maker」· トークン切れ](https://www.bilibili.com/video/BV1stsZ6iESz/) | 青时晚 | [246,819](https://api.bilibili.com/x/web-interface/view?bvid=BV1stsZ6iESz) · 2026-12-01 18:30:11 |
-| 9 | [大きな魚：自由のアメリクジラ](https://www.bilibili.com/video/BV1YdxR6CE79/) | 真誠最高 | [243,569](https://api.bilibili.com/x/web-interface/view?bvid=BV1YdxR6CE79) · 2026-12-01 18:30:10 |
-| 10 | [DeepSeek 娘のコスプレ短編](https://www.bilibili.com/video/BV1izsg6XEG6/) | 婉O呐 | [239,917](https://api.bilibili.com/x/web-interface/view?bvid=BV1izsg6XEG6) · 2026-12-01 18:30:12 |
+| 6 | [新宿決戦 · DeepSeek 娘対豆包](https://www.bilibili.com/video/BV1dsai6CErz/) | 明末召唤师 | [256,973](https://api.bilibili.com/x/web-interface/view?bvid=BV1dsai6CErz) · 2026-12-01 19:48:40 |
+| 7 | [雨愛 · 司鳳版 · 大きなクジラのカバー](https://www.bilibili.com/video/BV1Baxj61ESa/) | 美味的肥鱼饭团 | [252,342](https://api.bilibili.com/x/web-interface/view?bvid=BV1Baxj61ESa) · 2026-12-01 19:48:41 |
+| 8 | [ナイロンと豆包「Trouble Maker」· トークン切れ](https://www.bilibili.com/video/BV1stsZ6iESz/) | 青时晚 | [246,830](https://api.bilibili.com/x/web-interface/view?bvid=BV1stsZ6iESz) · 2026-12-01 19:48:42 |
+| 9 | [大きな魚：自由のアメリクジラ](https://www.bilibili.com/video/BV1YdxR6CE79/) | 真誠最高 | [243,650](https://api.bilibili.com/x/web-interface/view?bvid=BV1YdxR6CE79) · 2026-12-01 19:48:41 |
+| 10 | [DeepSeek 娘のコスプレ短編](https://www.bilibili.com/video/BV1izsg6XEG6/) | 婉O呐 | [240,212](https://api.bilibili.com/x/web-interface/view?bvid=BV1izsg6XEG6) · 2026-12-01 19:48:43 |
 
 <!-- animation-ranking:end -->
 
@@ -583,6 +583,8 @@ dsh-TUI、Table Fridge、BigFatFish など5件を追加。dsh-TUI は Star 8,353
 収録済みの6件にカバー画像とプレビューを追加。QQ の元動画、開発者のゲームページ、GitHub の公開資料を確認しました。 [QQ · クジラのペット](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#tencent-qq-whale-pet) · [クジラの縄跳びゲーム · ゲームカバー](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#gelass-whale-rope-game) · [白竜デスクトップペット · リリースのカバー](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#silvzhou-white-dragon-desktop-pet) · [確認記録](content/research/2026-12-01/desktop-original-cover-review.json)
 
 収録済みの6件に作者のデモ、ゲームの冒頭イラスト、公開プレビューを追加しました。 [AI 学園 · 作者のデモ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#tanu-ai-academy-browser-novel) · [Clawd · クジラ娘テーマのプレビュー](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#clawd-on-desk-whale-theme) · [M78 · クジラ娘の待機アニメ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#m78-whale-girl-web-pet) · [出典の確認記録](content/research/2026-12-01/desktop-in-game-cover-review.json)
+
+収録済みの Bilibili 投稿8件に元のカバー画像へのリンクを追加しました。AAAAGENT と7キャラ入りのデスクトップペットには作者公開のプレビューを掲載しています。 [ZipZipPipe · AI 娘のリザルト画面](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#zipzippipe-ai-girls-results-source) · [AAAAGENT · クジラ娘のデザイン](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#phoiex-aaaagent) · [7キャラ入りデスクトップペット · Claude の待機アニメ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#seven-character-ai-desktop-pet) · [カバー画像の確認記録](content/research/2026-12-01/original-submission-and-desktop-preview-review.json)
 
 LingChat など3件を追加。棉花糖の項目を独自描画ステージの v1.0.0 へ更新。 [LingChat](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#lingchat-interactive-story-companion) · [棉花糖 v1.0.0](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#dsh-desktop-petbox)
 
