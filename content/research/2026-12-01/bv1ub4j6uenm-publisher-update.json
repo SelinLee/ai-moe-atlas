@@ -1,0 +1,23 @@
+{
+  "url": "https://www.bilibili.com/video/BV1ub4J6uEnM/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ub4J6uEnM",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-01T08:05:16.018Z",
+  "scope": "Bilibili view metadata confirms the current uploader name for the same BV, account ID and publication time. Earlier evidence retains the original credits and source links.",
+  "metadata": {
+    "bvid": "BV1ub4J6uEnM",
+    "title": "【翻唱】Qwen角色主题曲-千问帮我",
+    "owner": {
+      "mid": 53934765,
+      "name": "悲悯南瓜喵"
+    },
+    "pubdate": 1794034711
+  },
+  "priorUploader": "微笑的暖意",
+  "priorEvidence": {
+    "path": "content/research/2026-11-23/bv1ub4j6uenm.json",
+    "sha256": "b446be4c4022d3950285b08a794ffbe4b54dad68ed09d70c88832025606ed96f",
+    "kind": "browser-metadata-extract"
+  }
+}

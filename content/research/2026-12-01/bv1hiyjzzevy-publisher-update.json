@@ -1,0 +1,23 @@
+{
+  "url": "https://www.bilibili.com/video/BV1hiyjzZEvy/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hiyjzZEvy",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-01T08:04:06.851Z",
+  "scope": "Bilibili view metadata confirms the current uploader name for the same BV, account ID and publication time. Earlier evidence retains the original credits and source links.",
+  "metadata": {
+    "bvid": "BV1hiyjzZEvy",
+    "title": "GLM的日常",
+    "owner": {
+      "mid": 3546893565036586,
+      "name": "白长鲸家的日常"
+    },
+    "pubdate": 1795363894
+  },
+  "priorUploader": "长鲸日常",
+  "priorEvidence": {
+    "path": "content/research/2026-11-27/bv1hiyjzzevy.json",
+    "sha256": "e44f54520e1b0431a2ea6ea53168740cfc6adaf1a2ea345e351c55c68c2fc802",
+    "kind": "browser-metadata-extract"
+  }
+}
