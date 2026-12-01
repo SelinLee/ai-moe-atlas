@@ -1,0 +1,195 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "scope": "Three image files declared in pinned GitHub source documents and three original GitHub issue attachments. The asset links and verified hashes were retained together with the existing attribution and rights evidence. Issue hashes cover the rendered initial description, and its structural image references were matched to the stable attachment URLs. All six image files matched the existing evidence byte for byte. Image files were not transformed.",
+  "sources": [
+    {
+      "id": "mimo-turnaround",
+      "publication": "https://github.com/shuaizenge/ai-girls/blob/dcd69f5f4f2dff1a9c0031e82deb49e0fe949c76/characters/mimo/README.md",
+      "publisher": "shuaizenge",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-22/fuh-mimo-author-submission.json",
+        "sha256": "083c78cab963ac5bc3da6aef231efb35c4028a233e6a480e89c43e72917e281b",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://github.com/shuaizenge/ai-girls/blob/dcd69f5f4f2dff1a9c0031e82deb49e0fe949c76/characters/mimo/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/shuaizenge/ai-girls/dcd69f5f4f2dff1a9c0031e82deb49e0fe949c76/characters/mimo/README.md",
+        "path": "characters/mimo/README.md",
+        "sourceSha256": "9f76c720b8a62526e4424b31cad85fc6961b6a32d69b7d6a7afb87c55b572f19",
+        "gitBlobSha": "047802059b8006b7617aab8e6543e36078228477",
+        "bytes": 1681,
+        "httpStatus": 200,
+        "commit": "dcd69f5f4f2dff1a9c0031e82deb49e0fe949c76"
+      },
+      "declaration": {
+        "text": "| [作者三视图](turnarounds/fuh-bilibili-1242097128919007239-02.png) | 1536×1024 / adult / turnaround | [同一动态](https://www.bilibili.com/opus/1242097128919007239) |",
+        "line": 12
+      },
+      "image": {
+        "rawUrl": "https://raw.githubusercontent.com/shuaizenge/ai-girls/dcd69f5f4f2dff1a9c0031e82deb49e0fe949c76/characters/mimo/turnarounds/fuh-bilibili-1242097128919007239-02.png",
+        "path": "characters/mimo/turnarounds/fuh-bilibili-1242097128919007239-02.png",
+        "sourceSha256": "8c0df2f399316d00978e39d5620d056a1d880c4a80bd863d776d2e4d527c56ee",
+        "gitBlobSha": "9b256627cb429e53833cb5e78b0b885a0d326773",
+        "bytes": 1776826,
+        "httpStatus": 200,
+        "accessedAt": "2026-12-01T15:39:43.567Z",
+        "width": 1536,
+        "height": 1024,
+        "commit": "dcd69f5f4f2dff1a9c0031e82deb49e0fe949c76"
+      }
+    },
+    {
+      "id": "phoiex-aaaagent-whale-art",
+      "publication": "https://github.com/phoiex/AAAAGENT/blob/2b8863d8f39e6e6fa57de61757528b982b5e870b/assets/original-design/README.md",
+      "publisher": "phoiex",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-27/phoiex-aaaagent-whale-art.json",
+        "sha256": "ac5af97511188690d317ff26f0efb8958c21b105ded239b25e4dd8c9bf79efb8",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://github.com/phoiex/AAAAGENT/blob/2b8863d8f39e6e6fa57de61757528b982b5e870b/assets/original-design/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/phoiex/AAAAGENT/2b8863d8f39e6e6fa57de61757528b982b5e870b/assets/original-design/README.md",
+        "path": "assets/original-design/README.md",
+        "sourceSha256": "d10f84b49c0ba10cc91a61bc781baa14429e9ddb54f0be804c7a367576c79e57",
+        "gitBlobSha": "907f7380426e1a618e0f585f11c03c601ef1335c",
+        "bytes": 4112,
+        "httpStatus": 200,
+        "commit": "2b8863d8f39e6e6fa57de61757528b982b5e870b"
+      },
+      "declaration": {
+        "text": "<img src=\"whale-transparent.png\" width=\"280\" alt=\"鲸鱼娘女仆透明设计稿，未完成 Live2D 绑定\" />",
+        "line": 7
+      },
+      "image": {
+        "rawUrl": "https://raw.githubusercontent.com/phoiex/AAAAGENT/2b8863d8f39e6e6fa57de61757528b982b5e870b/assets/original-design/whale-transparent.png",
+        "path": "assets/original-design/whale-transparent.png",
+        "sourceSha256": "03084e4961d5380ce07855f5f6e99f8b6f4e149b58796aa2dc5849fe9adfb09e",
+        "gitBlobSha": "2c6da67eb2d34ab8b0884e17bdd717616c44b648",
+        "bytes": 1372345,
+        "httpStatus": 200,
+        "accessedAt": "2026-12-01T15:39:43.567Z",
+        "width": 1117,
+        "height": 1858,
+        "commit": "2b8863d8f39e6e6fa57de61757528b982b5e870b"
+      }
+    },
+    {
+      "id": "fornarwhal-whale-girl-icon",
+      "publication": "https://github.com/fornarwhal/deepseek-whale-girl-icon/blob/bc2ac790e6f6a0cbc88879c56383b6f08ed3ef83/README.md",
+      "publisher": "fornarwhal",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-25/fornarwhal-whale-icon-originals.json",
+        "sha256": "f20991786f44ed3bacdb7b37eb4287b01d02bbd14be6f794a35bb0238b6c6948",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://github.com/fornarwhal/deepseek-whale-girl-icon/blob/bc2ac790e6f6a0cbc88879c56383b6f08ed3ef83/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/fornarwhal/deepseek-whale-girl-icon/bc2ac790e6f6a0cbc88879c56383b6f08ed3ef83/README.md",
+        "path": "README.md",
+        "sourceSha256": "0f39ca25ce49cd878b0c4aeaa0998e6fda0c60215099c4f737d6488eaaacf40a",
+        "gitBlobSha": "eb7369bddd0206c2ff0b2746e25fedc5a1d481c5",
+        "bytes": 942,
+        "httpStatus": 200,
+        "commit": "bc2ac790e6f6a0cbc88879c56383b6f08ed3ef83"
+      },
+      "declaration": {
+        "text": "![鲸鱼娘改进版](improved-1.png)",
+        "line": 3
+      },
+      "image": {
+        "rawUrl": "https://raw.githubusercontent.com/fornarwhal/deepseek-whale-girl-icon/bc2ac790e6f6a0cbc88879c56383b6f08ed3ef83/improved-1.png",
+        "path": "improved-1.png",
+        "sourceSha256": "782a4a775692b060da4c05c329f861fcb38a9fe41d6082913e16caa5f73c116d",
+        "gitBlobSha": "ec477ca7f148c3fa37aee2e13e80581e08ea241d",
+        "bytes": 816515,
+        "httpStatus": 200,
+        "accessedAt": "2026-12-01T15:39:40.662Z",
+        "width": 984,
+        "height": 984,
+        "commit": "bc2ac790e6f6a0cbc88879c56383b6f08ed3ef83"
+      }
+    }
+  ],
+  "submissions": [
+    {
+      "id": "mx1951-qwen-cc0-original",
+      "publication": "https://github.com/lmy414/ai-girl-stickers/issues/16",
+      "account": "MX1951",
+      "number": 16,
+      "publisher": "MX1951",
+      "priorEvidence": {
+        "path": "content/research/2026-11-23/mx1951-qwen-cc0-attachment-and-archive.json",
+        "sha256": "b1a68e513217ab1a9658e519d07c1a68d6f98bfcb3b024413431f72355d44c54",
+        "kind": "browser-metadata-extract"
+      },
+      "observedAt": "2026-12-01T15:38:41.359Z",
+      "htmlSha256": "41b3a022d2ccb1b81725ccc3c540691b3ddffa1630fb14855b9f3b53fbe42229",
+      "bodySha256": "2a383d3ac5c716fad68eb040ff842130df646f0291e282493048e5e767af5092",
+      "bodySource": "rendered initial issue description",
+      "image": {
+        "url": "https://github.com/user-attachments/assets/61041243-8913-448f-866a-475e9b5d9ab9",
+        "sha256": "edaa5762921b7f427c35afd94e14181a6317008993d1b21474565f37eb73e4bc",
+        "bytes": 1182809,
+        "width": 941,
+        "height": 1672,
+        "format": "png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T15:39:48.034Z"
+      }
+    },
+    {
+      "id": "yakuyakx-cyber-barnacle-artwork-and-credits",
+      "publication": "https://github.com/TreapGoGo/deepseek-whale-girl/issues/32",
+      "account": "z1306451904zzxxhh-dot",
+      "number": 32,
+      "publisher": "YAKUYAKX",
+      "priorEvidence": {
+        "path": "content/research/2026-11-30/yakuyakx-cyber-barnacle-artwork-and-credits.json",
+        "sha256": "0455296e0fd6beac164a3ed800a2fe77782666eee5a32b0f6a8401875b24e28e",
+        "kind": "browser-metadata-extract"
+      },
+      "observedAt": "2026-12-01T15:38:41.359Z",
+      "htmlSha256": "975b11fa0e51d9bed3a7f0ec2d5213c56ff4f0e61e06256449d05ed4fcfb08f9",
+      "bodySha256": "25b39fb075ba16341113c6937697db8f35889f96c50266c3dd5dce4150ef57cc",
+      "bodySource": "rendered initial issue description",
+      "image": {
+        "url": "https://github.com/user-attachments/assets/08d23860-ac3c-46a5-95de-e29791d9494a",
+        "sha256": "2522fde763a40a2ab7fafbf522af4afa32f6161c23653200e0a56ef2a79de9a0",
+        "bytes": 2220478,
+        "width": 1672,
+        "height": 941,
+        "format": "png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T15:39:52.738Z"
+      }
+    },
+    {
+      "id": "chenying-q-whale-derivatives",
+      "publication": "https://github.com/TreapGoGo/deepseek-whale-girl/issues/48",
+      "account": "chenying114514",
+      "number": 48,
+      "publisher": "辰楹",
+      "priorEvidence": {
+        "path": "content/research/2026-11-20/chenying-whale-girl-designs.json",
+        "sha256": "d8b1e2787bab5faf62230ad33ad780aae31ff41fba67b12bc8d592009c874022",
+        "kind": "browser-metadata-extract"
+      },
+      "observedAt": "2026-12-01T15:38:41.356Z",
+      "htmlSha256": "c2e1b3729c1f9d4ad28106990dd5dbc61d8e578a123219cf78d80e2d76585169",
+      "bodySha256": "696c4216b9d12118ad1d4c2421077768f99121db5e3e461adb288f2184ba3efd",
+      "bodySource": "rendered initial issue description",
+      "image": {
+        "url": "https://github.com/user-attachments/assets/c7bf1346-d2e1-418e-9991-d63e1ebe84da",
+        "sha256": "ecf2339ed4cbbec34956d7bec1e1073ebb91003194364f757d493093900d1ed6",
+        "bytes": 4196352,
+        "width": 1760,
+        "height": 2400,
+        "format": "png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T15:39:48.901Z"
+      }
+    }
+  ]
+}

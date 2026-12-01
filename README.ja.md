@@ -622,6 +622,8 @@ Bilibili の既存合集23件に作品カバーを追加し、各作品の投稿
 
 Bilibili の合集「おやすみ前のおとぎ話」と「！？Deep？！」にカバー画像へのリンクを追加しました。収録作品はそれぞれ11本と8本です。 [合集カバーの確認記録](content/research/2026-12-01/bilibili-two-creator-season-covers.json)
 
+甶丶の MiMo 三面図、AAAAGENT のクジラ娘メイド設定、QYQCAMIAO が修復したアイコン用画像、MX1951・YAKUYAKX・辰楹の作品を掲載した投稿3件に画像リンクを追加しました。前回601〜700位のうち99件の累計いいね数を更新し、1件は前回の確認値を保持しています。 [画像とクレジット](content/research/2026-12-01/github-source-and-submission-artwork.json) · [いいねの観測記録](content/research/2026-12-01/bilibili-cumulative-likes-ranks-601-700.json)
+
 LingChat など3件を追加。棉花糖の項目を独自描画ステージの v1.0.0 へ更新。 [LingChat](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#lingchat-interactive-story-companion) · [棉花糖 v1.0.0](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#dsh-desktop-petbox)
 
 デスクトップマスコットとホストを8件追加し、上位15件を再確認。すみっこマスコット、chibi-mcp、初音ミクの画像条件を案内。 [すみっこ · 同梱キャラクター](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#sumikko-mascot-character-parts) · [chibi-mcp · 画像利用条件](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#chibi-mcp-local-machine-mood)

@@ -285,14 +285,18 @@ try{
     assert.equal(row.uploadCoverLabel,label);
     assert.equal(row.uploadCoverSource,undefined);
   }
-  const characterSheetLabel={zh:'原作设定图',en:'Original character sheet',ja:'作者公開の設定画'}[lang];
-  for (const cover of uploadEvidence.githubCovers.filter(entry=>entry.kind==='character-sheet')) {
+  const pinnedArtworkLabels={
+    'character-sheet':{zh:'原作设定图',en:'Original character sheet',ja:'作者公開の設定画'},
+    'source-artwork':{zh:'出处配图',en:'Source artwork',ja:'出典の画像'},
+  };
+  for (const cover of uploadEvidence.githubCovers.filter(entry=>Object.hasOwn(pinnedArtworkLabels,entry.kind))) {
+    const label=pinnedArtworkLabels[cover.kind][lang];
     const resource=registry.records.find(record=>record.url===cover.publication);
     const card=page.locator('#'+resource.id);
-    assert.equal(await card.locator('.upload-cover-link').textContent(),characterSheetLabel+' ↗');
+    assert.equal(await card.locator('.upload-cover-link').textContent(),label+' ↗');
     assert.equal(await card.locator('.cover-source-link').count(),0);
     const row=directory.find(entry=>entry.sourceHref===cover.publication);
-    assert.equal(row.uploadCoverLabel,characterSheetLabel);
+    assert.equal(row.uploadCoverLabel,label);
     assert.equal(row.uploadCoverSource,undefined);
   }
   const linkedVideoCoverLabels={

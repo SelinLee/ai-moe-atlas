@@ -154,7 +154,8 @@ function githubCoverDeclarationMatches(cover, rawReadme) {
   const declaration=cover.imageDeclaration;
   if (declaration===`- \`${cover.assetPath}\`：封面`) return true;
   const source=declaration?.match(/<img\b[^>]*?\bsrc\s*=\s*["']([^"']+)["']/i)?.[1] ??
-    declaration?.match(/^!\[[^\]\n]*\]\(\s*<?([^<>\s()]+)>?(?:\s+"[^"\n]*")?\s*\)$/)?.[1];
+    declaration?.match(/^!\[[^\]\n]*\]\(\s*<?([^<>\s()]+)>?(?:\s+"[^"\n]*")?\s*\)$/)?.[1] ??
+    (cover.kind==='source-artwork' ? declaration?.match(/^\|\s+\[[^\]\n]+\]\(([^<>\s()]+)\)\s*\|/)?.[1] : undefined);
   return Boolean(source && URL.canParse(source,rawReadme) && new URL(source,rawReadme).href===cover.imageUrl);
 }
 
@@ -192,13 +193,22 @@ for (const cover of uploadCovers.githubIssueImages) {
     throw new Error('Invalid GitHub issue attachment: '+cover.publication);
   }
   const original=await readEvidence(record.evidence,resourceRoot);
-  const author=original.authorAccount ?? original.creatorAccount ?? original.author;
-  const retained=[original.rawAttachment,...(original.files??[]),...(original.attachments??[])]
-    .find(image=>image?.url===cover.imageUrl);
   const proof=await readEvidence(cover.attachmentEvidence,resourceRoot);
   const submission=proof.submissions?.find(row=>row.publication===cover.publication);
-  if (original.url!==cover.publication || author?.toLowerCase()!==cover.account.toLowerCase() ||
-      retained?.sourceSha256!==cover.sha256 || retained.bytes!==cover.bytes ||
+  const author=original.authorAccount ?? original.creatorAccount ?? original.author ??
+    original.issue?.author ?? original.issue?.username;
+  const renderedIssue=submission?.bodySource==='rendered initial issue description' &&
+    submission.id===record.id && submission.publisher===record.publisher && digestPattern.test(submission.htmlSha256);
+  const legacy=renderedIssue ? original.submissions?.find(row=>row.url===record.url &&
+    row.id===cover.number && row.creator===record.publisher) : undefined;
+  const recordedAuthor=author?.toLowerCase()===cover.account.toLowerCase() || (!author && Boolean(legacy));
+  const pinnedIssueImage=renderedIssue && original.issue?.attachmentUrl===cover.imageUrl &&
+    original.issue.attachmentSha256===original.pinned?.sourceSha256 ? original.pinned : undefined;
+  const retained=[original.rawAttachment,...(original.files??[]),...(original.attachments??[])]
+    .find(image=>image?.url===cover.imageUrl || (renderedIssue && image?.originalUrl===cover.imageUrl)) ??
+    pinnedIssueImage ?? legacy?.assets?.find(image=>image.sourceSha256===cover.sha256);
+  if (original.url!==cover.publication || !recordedAuthor ||
+      (retained?.sourceSha256??retained?.sha256)!==cover.sha256 || retained.bytes!==cover.bytes ||
       retained.width!==cover.width || retained.height!==cover.height ||
       submission?.account!==cover.account || submission.number!==cover.number || submission.observedAt!==cover.observedAt ||
       submission.priorEvidence?.sha256!==record.evidence.sha256 || !digestPattern.test(submission.bodySha256) ||
@@ -241,7 +251,7 @@ for (const cover of uploadCovers.hatenaPostImages) {
   coverPublications.add(cover.publication);
 }
 
-async function matchesGithubCharacterSheet(cover, record) {
+async function matchesGithubSourceArtwork(cover, record) {
   const pinned=cover.publication.match(/^https:\/\/github\.com\/([\w.-]+\/[\w.-]+)\/blob\/([a-f0-9]{40})\/(.+\.md)$/);
   if (!pinned || record?.category!=='sources' || record.usage!=='source-only' ||
       cover.publisher!==record.publisher || cover.commit!==pinned[2] ||
@@ -267,22 +277,28 @@ async function matchesGithubCharacterSheet(cover, record) {
       !digestPattern.test(cover.sha256) || image.sourceSha256!==cover.sha256 ||
       image.bytes!==cover.bytes || image.width!==cover.width || image.height!==cover.height) return false;
 
-  const parent=document.path.slice(0,document.path.lastIndexOf('/')+1);
   const original=await readEvidence(record.evidence,resourceRoot);
+  if (document.path.split('/').map(encodeURIComponent).join('/')!==documentPath ||
+      image.path.split('/').map(encodeURIComponent).join('/')!==cover.assetPath ||
+      !hasRetainedFile(original,[image.rawUrl],cover.sha256,cover.imageGitBlob,true)) return false;
+  const retainedDocument=hasRetainedFile(original,[document.rawUrl],document.sourceSha256,document.gitBlobSha,true);
+  if (cover.kind==='source-artwork') {
+    return (retainedDocument || (original.pinnedArchive?.repository===repository && original.pinnedArchive.commit===commit)) &&
+      /^[1-9]\d*$/.test(String(source.declaration?.line)) && source.declaration.text===cover.imageDeclaration &&
+      githubCoverDeclarationMatches(cover,document.rawUrl);
+  }
+  const parent=document.path.slice(0,document.path.lastIndexOf('/')+1);
   return Boolean(parent && image.path.startsWith(parent) &&
-    document.path.split('/').map(encodeURIComponent).join('/')===documentPath &&
-    image.path.split('/').map(encodeURIComponent).join('/')===cover.assetPath &&
     source.artworkRoster?.text===`- \`${image.path.slice(parent.length)}\`` &&
     source.licenseEvidence?.text.includes(record.publisher) && source.licenseEvidence.text.includes('CC BY-NC-SA 4.0') &&
-    hasRetainedFile(original,[document.rawUrl],document.sourceSha256,document.gitBlobSha,true) &&
-    hasRetainedFile(original,[image.rawUrl],cover.sha256,cover.imageGitBlob,true));
+    retainedDocument);
 }
 
 for (const cover of uploadCovers.githubCovers) {
   const record=recordsByUrl.get(cover.publication);
-  if (cover.kind==='character-sheet') {
-    if (coverPublications.has(cover.publication) || !await matchesGithubCharacterSheet(cover,record)) {
-      throw new Error('GitHub character sheet differs from the retained original artwork: '+cover.publication);
+  if (cover.kind==='character-sheet' || cover.kind==='source-artwork') {
+    if (coverPublications.has(cover.publication) || !await matchesGithubSourceArtwork(cover,record)) {
+      throw new Error('GitHub source artwork differs from the retained declaration: '+cover.publication);
     }
     coverPublications.add(cover.publication);
     continue;
