@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import { chromium } from 'playwright';
 import { readFile } from 'node:fs/promises';
 import { allowsUse } from '../src/lib/usage-policy.mjs';
@@ -80,6 +81,8 @@ try {
     const results = page.locator('.directory-list li');
     const box = page.locator('[name="q"]');
     const index = await (await page.request.get(root + '/collection/index.json')).json();
+    const indexUrl = new URL(await page.locator('#directory-results').getAttribute('data-index'), root);
+    assert.equal(indexUrl.searchParams.get('v'), createHash('sha256').update(JSON.stringify(index)).digest('hex').slice(0,16));
     for (const row of index) assert.equal(row.uploadCover, coversByPublication.get(row.sourceHref));
     assert.ok(index.some(row=>row.categories.includes('songs') && row.uploadCover));
     assert.deepEqual(await sidebar.locator('a').evaluateAll(links => links.map(a => a.dataset.scope)), ['', ...home.map(c => c.key)]);

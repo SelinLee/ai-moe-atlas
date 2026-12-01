@@ -30,6 +30,20 @@ for (const cover of uploadCovers.covers) {
   }
   coverPublications.add(record.url);
 }
+const pendingCoverIds=new Set();
+for (const row of uploadCovers.pending) {
+  const record=recordsByBvid.get(row.bvid);
+  const placeholder=row.reason==='platform-placeholder' && row.httpStatus===200 && row.code===0 &&
+    /^https:\/\/i\d+\.hdslb\.com\/bfs\/archive\/transparent\.png$/.test(row.returnedImageUrl);
+  const unavailable=row.reason==='source-unavailable' && Number.isInteger(row.httpStatus) &&
+    (row.httpStatus!==200 || (Number.isInteger(row.code) && row.code!==0));
+  if (!record || coverPublications.has(record.url) || pendingCoverIds.has(row.bvid) ||
+      row.snapshotUrl!=='https://api.bilibili.com/x/web-interface/view?bvid='+row.bvid ||
+      !Number.isFinite(Date.parse(row.observedAt)) || !(placeholder || unavailable)) {
+    throw new Error('Invalid pending upload cover: '+row.bvid);
+  }
+  pendingCoverIds.add(row.bvid);
+}
 console.log(`Validated ${coverPublications.size} external links to original upload covers.`);
 
 const categoryArtworkLicenses=new Set([

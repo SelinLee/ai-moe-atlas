@@ -25,7 +25,7 @@ const pageSize = 30;
         <Icon name={categoryIcons[key]} size={18}/><span class="scope-full">{rs.category[key].title}</span><span class="scope-short">{n.shortCategory[key]}</span>
       </a>)}
     </nav>
-    <section id="directory-results" aria-labelledby="directory-title" data-index={directoryIndexURL(lang)}
+    <section id="directory-results" aria-labelledby="directory-title" data-index={directoryIndexURL(lang, rows)}
       data-likes={portalText[lang].likes} data-chart={portalText[lang].ranking} data-all-videos={portalText[lang].unrankedView} data-snapshot={portalText[lang].snapshot}
       data-page-size={pageSize} data-total={rows.length} data-units={rs.results} data-empty={rs.empty} data-loading={n.loading} data-failure={n.failure}>
       <div class="directory-panel-heading">

@@ -236,11 +236,11 @@ The top ten tracks by the highest total likes on a listed version. Observation t
 | [Rainie Love](https://selinlee.github.io/ai-moe-atlas/en/songs/#rainie-love) | 楊丞琳 · Rainie Yang | Rainie Love · Sifeng Version · Big Whale Cover | 252,163 |
 | [Trouble Maker](https://selinlee.github.io/ai-moe-atlas/en/songs/#trouble-maker-duo) | Trouble Maker · HyunA &amp; Jang Hyun-seung | Nailo and Doubao “Trouble Maker” · Out of Tokens | 246,772 |
 | [Let Me Go · Fat Fish’s Slacking Song](https://selinlee.github.io/ai-moe-atlas/en/songs/#let-me-go) | 星落落_oi | Fat Fish Single “Let Me Go” · Animated PV | 135,041 |
-| [Usotsuki Macaron](https://selinlee.github.io/ai-moe-atlas/en/songs/#usotsuki-macaron) | 暴飲暴食P feat. 重音テト | Fat Fish Covers Usotsuki Macaron | 119,030 |
-| [world.execute(me);](https://selinlee.github.io/ai-moe-atlas/en/songs/#world-execute-me) | Mili | What If the Chat Window Were Her Whole World? | 112,978 |
-| [Rotten Miracle](https://selinlee.github.io/ai-moe-atlas/en/songs/#rotting-miracle) | 杨羊烊Koi | Fat Fish Covers Rotten Miracle | 103,890 |
-| [A Well-Matched Love · Mashup](https://selinlee.github.io/ai-moe-atlas/en/songs/#well-matched-love-mashup) | 砼棃 | A Fool’s Love.md · Hand-Drawn Fat Fish | 87,656 |
-| [My Sorrow Is Made of Water](https://selinlee.github.io/ai-moe-atlas/en/songs/#my-sorrow-is-made-of-water) | ChiliChill · 洛天依 | Fat Fish’s Soft Cover of My Sorrow Is Made of Water | 82,507 |
+| [Usotsuki Macaron](https://selinlee.github.io/ai-moe-atlas/en/songs/#usotsuki-macaron) | 暴飲暴食P feat. 重音テト | Fat Fish Covers Usotsuki Macaron | 120,563 |
+| [world.execute(me);](https://selinlee.github.io/ai-moe-atlas/en/songs/#world-execute-me) | Mili | What If the Chat Window Were Her Whole World? | 113,077 |
+| [Rotten Miracle](https://selinlee.github.io/ai-moe-atlas/en/songs/#rotting-miracle) | 杨羊烊Koi | Fat Fish Covers Rotten Miracle | 106,004 |
+| [A Well-Matched Love · Mashup](https://selinlee.github.io/ai-moe-atlas/en/songs/#well-matched-love-mashup) | 砼棃 | A Fool’s Love.md · Hand-Drawn Fat Fish | 88,287 |
+| [My Sorrow Is Made of Water](https://selinlee.github.io/ai-moe-atlas/en/songs/#my-sorrow-is-made-of-water) | ChiliChill · 洛天依 | Fat Fish’s Soft Cover of My Sorrow Is Made of Water | 82,968 |
 
 [Open the full song ranking and all versions](https://selinlee.github.io/ai-moe-atlas/en/songs/) · [Like observation evidence](content/research/)
 
@@ -482,6 +482,8 @@ Two serials expanded · [冬冰 · AI Relay Station Apartment (23 episodes)](htt
 <a id="desktop-pets"></a>
 
 ### 🐾 Pets & interactive projects
+
+See four poses from the Whale Girl pet pack and the icon shipped with the Mao connector. [Whale Girl poses](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#deepseek-chan-fanpack-pet) · [Mao plugin icon](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#mao-live2d-connector)
 
 Verified ming’s 35 images and the MIT terms covering those exact files. All four SuperPrintf sheets decode to the same pixels. The author’s artwork statement is linked. [ming’s Companion and Artwork Terms](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#mng12345-dsh-desktop-pet-codex) · [SuperPrintf’s Whale Girl Companion Pack](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#superprintf-deepseek-whale-girl-pet)
 

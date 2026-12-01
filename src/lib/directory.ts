@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import emotes from '../../public/generated/doodle-emotes-v1/manifest.json';
 import projectChannels from '../../content/project-video-channels.json';
 import { characters, entityName } from './data';
@@ -112,7 +113,6 @@ export function directoryIndex(lang: Locale) {
         source: song.image.source,
       } : undefined,
       action: {label:rs.songs.original, href:song.original.url},
-      uploadCover: uploadCoverByPublication.get(song.original.url),
       sourceHref: song.original.url,
     });
   }
@@ -204,11 +204,11 @@ export function directoryIndex(lang: Locale) {
         place: animationRanks.get(r.id)!, count: r.likes.count, observedAt: r.likes.observedAt,
       } : undefined,
       action: {label:r.category === 'personas' ? rs.persona.original : rs.visit, href:r.url},
-      uploadCover: uploadCoverByPublication.get(r.url),
       sourceHref: r.url,
     });
   }
   for (const row of rows) {
+    row.uploadCover = uploadCoverByPublication.get(row.sourceHref);
     const labels = row.categories.map(c => rs.category[c].title);
     row.keywords = searchText([row.title, row.by, row.image?.credit, row.sourceHref, row.keywords, ...labels].join(' '));
   }
@@ -221,4 +221,7 @@ export function directoryIndex(lang: Locale) {
   return [...highlights, ...rows.filter(row => !highlights.has(row))];
 }
 
-export const directoryIndexURL = (lang: Locale) => path(`${lang}/collection/index.json?v=6`);
+export function directoryIndexURL(lang: Locale, rows: SearchResult[]) {
+  const revision = createHash('sha256').update(JSON.stringify(rows)).digest('hex').slice(0, 16);
+  return path(`${lang}/collection/index.json?v=${revision}`);
+}

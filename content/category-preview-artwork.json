@@ -1067,6 +1067,90 @@
         "kind": "still",
         "process": "Take the first 192 × 208 cell from each of the nine animation rows, preserving its transparent canvas. Arrange the cells in source order in a 3 × 3 grid and encode as lossless WebP."
       }
+    },
+    {
+      "id": "deepseek-fanpack-poses",
+      "target": "deepseek-chan-fanpack-pet",
+      "credit": "上善无形 · ZipZipPipe · xxnb0 / deepseek-chan-fanpack (AI) · CC BY-NC-SA 4.0",
+      "usage": "The project’s AI-assisted preview of four poses, credited to the design chain in its pet-specific notice.",
+      "source": {
+        "url": "https://github.com/xxnb0/deepseek-chan-fanpack/blob/ab55439a67e66424f4e1117c8951c2b0052360b0/assets/pets/chatgpt/previews/four-stills.png",
+        "rawUrl": "https://raw.githubusercontent.com/xxnb0/deepseek-chan-fanpack/ab55439a67e66424f4e1117c8951c2b0052360b0/assets/pets/chatgpt/previews/four-stills.png",
+        "path": "assets/pets/chatgpt/previews/four-stills.png",
+        "commit": "ab55439a67e66424f4e1117c8951c2b0052360b0",
+        "gitBlobSha1": "0c03ece578fc545eaf2fecee385ac0235d4f60f8",
+        "bytes": 145961,
+        "sourceSha256": "f410013d0650a9fab8767ce35d4b8c1fff10b16662f8ca3557052e6ef1d825e3",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-01T06:30:34.476Z",
+        "width": 768,
+        "height": 248,
+        "format": "png",
+        "hasAlpha": false
+      },
+      "terms": "https://github.com/xxnb0/deepseek-chan-fanpack/blob/ab55439a67e66424f4e1117c8951c2b0052360b0/assets/pets/chatgpt/NOTICE.md",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "original": {
+        "path": "category-previews/deepseek-fanpack-poses/original.png",
+        "sha256": "f410013d0650a9fab8767ce35d4b8c1fff10b16662f8ca3557052e6ef1d825e3"
+      },
+      "notices": [
+        {
+          "path": "category-previews/deepseek-fanpack-poses/NOTICE.md",
+          "sha256": "97989a32770beacb0c0dfffc73d46f86fe4360f986f318d3da25a1dc32edb26c"
+        }
+      ],
+      "preview": {
+        "path": "category-previews/deepseek-fanpack-poses/preview.webp",
+        "sha256": "e43504ef04c879a8f99f4d54f6849b16a406d6da26c84a1224271d2622d5636f",
+        "parentSha256": "f410013d0650a9fab8767ce35d4b8c1fff10b16662f8ca3557052e6ef1d825e3",
+        "width": 720,
+        "height": 233,
+        "kind": "still",
+        "process": "Preserve the complete published image. Fit proportionally within 720 × 512 without enlargement and encode as lossless WebP."
+      }
+    },
+    {
+      "id": "mao-live2d-plugin-icon",
+      "target": "mao-live2d-connector",
+      "credit": "上善无形 · ZipZipPipe · 氵六青 · xkk6663 · CC BY-NC-SA 4.0",
+      "usage": "The connector’s own published plugin icon, listed separately in its provenance notice.",
+      "source": {
+        "url": "https://github.com/xkk6663/dsh-live2d-mao/blob/21b9db21d0abfc974fe88b155517563d155e9c51/packages/dsh-live2d-mao/icon.png",
+        "rawUrl": "https://raw.githubusercontent.com/xkk6663/dsh-live2d-mao/21b9db21d0abfc974fe88b155517563d155e9c51/packages/dsh-live2d-mao/icon.png",
+        "path": "packages/dsh-live2d-mao/icon.png",
+        "commit": "21b9db21d0abfc974fe88b155517563d155e9c51",
+        "gitBlobSha1": "8909ab80d29e464ca2abefa838c8a29558435c67",
+        "bytes": 143581,
+        "sourceSha256": "7027a8737225e854c9ccd5011fbb8aada81ec75e6a83243cda47418f6f606a58",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-01T06:30:37.811Z",
+        "width": 256,
+        "height": 256,
+        "format": "png",
+        "hasAlpha": true
+      },
+      "terms": "https://github.com/xkk6663/dsh-live2d-mao/blob/21b9db21d0abfc974fe88b155517563d155e9c51/packages/dsh-live2d-mao/PROVENANCE.md",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "original": {
+        "path": "category-previews/mao-live2d-plugin-icon/original.png",
+        "sha256": "7027a8737225e854c9ccd5011fbb8aada81ec75e6a83243cda47418f6f606a58"
+      },
+      "notices": [
+        {
+          "path": "category-previews/mao-live2d-plugin-icon/NOTICE.md",
+          "sha256": "75563838c10c41811494b1fcd048d579a116254d46e4fb832f2f88174c2a3883"
+        }
+      ],
+      "preview": {
+        "path": "category-previews/mao-live2d-plugin-icon/preview.webp",
+        "sha256": "2e4c93d462bf46360f9bc4afe3d47549ba3ba3b75a762e3e9e7c0cacdcad0a73",
+        "parentSha256": "7027a8737225e854c9ccd5011fbb8aada81ec75e6a83243cda47418f6f606a58",
+        "width": 256,
+        "height": 256,
+        "kind": "still",
+        "process": "Preserve the complete published image. Fit proportionally within 720 × 512 without enlargement and encode as lossless WebP."
+      }
     }
   ],
   "linkedCovers": [

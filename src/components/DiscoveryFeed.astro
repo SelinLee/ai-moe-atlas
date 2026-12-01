@@ -72,7 +72,7 @@ const initial = categories.flatMap(category => pool.find(row => row.categories[0
       <span class="chart-count" aria-label={`${r.likes!.count.toLocaleString(lang)} ${s.likes}`} title={`${r.likes!.count.toLocaleString(lang)} ${s.likes} · ${beijingTime.format(new Date(r.likes!.observedAt))} UTC+8`}><Icon name="heart" size={12}/>{number.format(r.likes!.count)}</span>
     </a></li>)}</ol>
   </section>
-<section class="feed-section" aria-labelledby="picks-title" data-recommendations data-index={directoryIndexURL(lang)} data-likes={s.likes} data-labels={JSON.stringify(navigation[lang].shortCategory)}>
+<section class="feed-section" aria-labelledby="picks-title" data-recommendations data-index={directoryIndexURL(lang, rows)} data-likes={s.likes} data-labels={JSON.stringify(navigation[lang].shortCategory)}>
   <div class="feed-heading"><h2 id="picks-title"><Icon name="shuffle" size={25}/>{s.picks}</h2><button class="shuffle-button" data-shuffle hidden><Icon name="shuffle" size={15}/>{s.shuffle}</button></div>
   <ul class="feed-grid">{initial.map(row => <DirectoryCard {row} {lang}/>)}</ul>
   <span class="visually-hidden" role="status"></span>
