@@ -50,7 +50,7 @@
 [AI GIRLS · 初见 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ ·《吉田的万圣节》](https://note.com/chatgpt_ysd/n/n43469edeace1) · [カワムラ · Gemini 的自主决定权](https://note.com/chatgpt_ysd/n/na1af2456310d)
 
 <!-- category-picks:animations -->
-**[🎬 动画与视频二创](#animations)** · 2328 条记录\
+**[🎬 动画与视频二创](#animations)** · 2330 条记录\
 [如果聊天窗口就是她的整个世界](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大肥鱼的合租日常 · 第二季 1–6 集合集](https://www.bilibili.com/video/BV14F1uzPEPH/) · [第十一夜 · 不情愿的龙](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
@@ -245,7 +245,7 @@ Apple Music 曲目现在可从歌曲条目打开对应单曲或专辑的发行�
 | [One Last Kiss](https://selinlee.github.io/ai-moe-atlas/zh/songs/#one-last-kiss) | 宇多田ヒカル | 大肥鱼翻唱《One Last Kiss》 | 271,357 |
 | [雨爱](https://selinlee.github.io/ai-moe-atlas/zh/songs/#rainie-love) | 楊丞琳 · Rainie Yang | 雨爱 · 司凤版 · 大鲸鱼翻唱 | 252,342 |
 | [Trouble Maker](https://selinlee.github.io/ai-moe-atlas/zh/songs/#trouble-maker-duo) | Trouble Maker · HyunA &amp; Jang Hyun-seung | 奶龙与豆包《Trouble Maker》· Token 没啦 | 246,830 |
-| [Let Me Go · 大肥鱼摸鱼歌](https://selinlee.github.io/ai-moe-atlas/zh/songs/#let-me-go) | 星落落_oi | 大肥鱼单曲《Let Me Go》动画 PV | 135,041 |
+| [Let Me Go · 大肥鱼摸鱼歌](https://selinlee.github.io/ai-moe-atlas/zh/songs/#let-me-go) | 星落落_oi | 大肥鱼单曲《Let Me Go》动画 PV | 135,108 |
 | [说谎的马卡龙](https://selinlee.github.io/ai-moe-atlas/zh/songs/#usotsuki-macaron) | 暴飲暴食P feat. 重音テト | 大肥鱼翻唱《说谎的马卡龙》 | 120,563 |
 | [world.execute(me);](https://selinlee.github.io/ai-moe-atlas/zh/songs/#world-execute-me) | Mili | 如果聊天窗口就是她的整个世界 | 113,077 |
 | [烂奇迹](https://selinlee.github.io/ai-moe-atlas/zh/songs/#rotting-miracle) | 杨羊烊Koi | 大肥鱼翻唱《烂奇迹》 | 106,004 |
@@ -585,6 +585,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 为 6 个已收录项目补上作者演示、游戏开场画或正式发布的项目预览。 [AI 学园 · 作者演示](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#tanu-ai-academy-browser-novel) · [Clawd · 鲸鱼娘主题预览](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#clawd-on-desk-whale-theme) · [M78 · 大肥鱼待机动画](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#m78-whale-girl-web-pet) · [核对记录](content/research/2026-12-01/desktop-in-game-cover-review.json)
 
 补齐 8 个已收录 B 站条目的原投稿封面，以及 AAAAGENT 和七合一桌宠的作者预览。 [ZipZipPipe · AI 娘结算画面](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#zipzippipe-ai-girls-results-source) · [AAAAGENT · 鲸鱼娘设计](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#phoiex-aaaagent) · [七合一桌宠 · Claude 待机](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#seven-character-ai-desktop-pet) · [封面核对记录](content/research/2026-12-01/original-submission-and-desktop-preview-review.json)
+
+13 个已收录的 B 站条目补上原投稿封面，4 个互动项目补上项目文档中的预览。 [ZipZipPipe · 文心娘封面](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#zipzippipe-ernie-cover-source) · [風-隐 · GPT 白龙娘演示](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#feng-yin-white-dragon-desktop-demo) · [AI Passport · 像素小鲸初版](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#passport-whale-pet) · [核对记录](content/research/2026-12-01/creator-cover-and-documentation-preview-review.json)
 
 新增 LingChat 等 3 个项目，并将棉花糖词条更新到 v1.0.0 的独立渲染舞台。 [LingChat](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#lingchat-interactive-story-companion) · [棉花糖 v1.0.0](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#dsh-desktop-petbox)
 

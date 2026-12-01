@@ -50,7 +50,7 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [AI GIRLS · First Meeting · Original Comic](https://www.bilibili.com/video/BV15Npa6zE44/) · [Kawamura · Yoshida’s Halloween](https://note.com/chatgpt_ysd/n/n43469edeace1) · [Kawamura · Gemini’s Right to Decide](https://note.com/chatgpt_ysd/n/na1af2456310d)
 
 <!-- category-picks:animations -->
-**[🎬 Animation & fan videos](#animations)** · 2328 records\
+**[🎬 Animation & fan videos](#animations)** · 2330 records\
 [What If the Chat Window Were Her Whole World?](https://www.bilibili.com/video/BV1xCai6aE9g/) · [Fat Fish’s Shared Apartment · Season 2 compilation](https://www.bilibili.com/video/BV14F1uzPEPH/) · [Night Eleven · The Reluctant Dragon](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
@@ -245,7 +245,7 @@ The top ten tracks by the highest total likes on a listed version. Observation t
 | [One Last Kiss](https://selinlee.github.io/ai-moe-atlas/en/songs/#one-last-kiss) | 宇多田ヒカル | Fat Fish Covers One Last Kiss | 271,357 |
 | [Rainie Love](https://selinlee.github.io/ai-moe-atlas/en/songs/#rainie-love) | 楊丞琳 · Rainie Yang | Rainie Love · Sifeng Version · Big Whale Cover | 252,342 |
 | [Trouble Maker](https://selinlee.github.io/ai-moe-atlas/en/songs/#trouble-maker-duo) | Trouble Maker · HyunA &amp; Jang Hyun-seung | Nailo and Doubao “Trouble Maker” · Out of Tokens | 246,830 |
-| [Let Me Go · Fat Fish’s Slacking Song](https://selinlee.github.io/ai-moe-atlas/en/songs/#let-me-go) | 星落落_oi | Fat Fish Single “Let Me Go” · Animated PV | 135,041 |
+| [Let Me Go · Fat Fish’s Slacking Song](https://selinlee.github.io/ai-moe-atlas/en/songs/#let-me-go) | 星落落_oi | Fat Fish Single “Let Me Go” · Animated PV | 135,108 |
 | [Usotsuki Macaron](https://selinlee.github.io/ai-moe-atlas/en/songs/#usotsuki-macaron) | 暴飲暴食P feat. 重音テト | Fat Fish Covers Usotsuki Macaron | 120,563 |
 | [world.execute(me);](https://selinlee.github.io/ai-moe-atlas/en/songs/#world-execute-me) | Mili | What If the Chat Window Were Her Whole World? | 113,077 |
 | [Rotten Miracle](https://selinlee.github.io/ai-moe-atlas/en/songs/#rotting-miracle) | 杨羊烊Koi | Fat Fish Covers Rotten Miracle | 106,004 |
@@ -585,6 +585,8 @@ Six existing projects now link to cover artwork or previews from QQ’s original
 Six existing projects now link to creator demos, opening artwork, or published project previews. [AI Academy · creator demo](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#tanu-ai-academy-browser-novel) · [Clawd · Whale-chan theme preview](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#clawd-on-desk-whale-theme) · [M78 · whale pet idle animation](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#m78-whale-girl-web-pet) · [Source review](content/research/2026-12-01/desktop-in-game-cover-review.json)
 
 Eight existing Bilibili entries now link to their original upload covers. AAAAGENT and the seven-character desktop pet also link to previews from their maintainers. [ZipZipPipe · AI girls results screen](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#zipzippipe-ai-girls-results-source) · [AAAAGENT · whale-girl design](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#phoiex-aaaagent) · [Seven-character desktop pet · Claude idle animation](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#seven-character-ai-desktop-pet) · [Cover review](content/research/2026-12-01/original-submission-and-desktop-preview-review.json)
+
+Thirteen existing Bilibili entries now link to the original upload covers, and four interactive projects link to their documented previews. [ZipZipPipe · ERNIE character cover](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#zipzippipe-ernie-cover-source) · [風-隐 · White Dragon demo](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#feng-yin-white-dragon-desktop-demo) · [AI Passport · first pixel-art whale](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#passport-whale-pet) · [Source review](content/research/2026-12-01/creator-cover-and-documentation-preview-review.json)
 
 Added LingChat and two other projects and updated Marshmallow to the standalone stage described in v1.0.0. [LingChat](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#lingchat-interactive-story-companion) · [Marshmallow v1.0.0](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#dsh-desktop-petbox)
 

@@ -1,0 +1,60 @@
+{
+  "url": "https://www.bilibili.com/video/BV1VAnB6EESr/",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-01T12:02:11.284Z",
+  "scope": "The platform view API confirms title, publisher, publishing time, original cover and cumulative likes. Linked creator sources were checked separately.",
+  "officialVideo": {
+    "bvid": "BV1VAnB6EESr",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1VAnB6EESr",
+    "observedAt": "2026-12-01T12:02:11.284Z",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "我要给大肥鱼完整且丰富的一生！（简介里有详细文字说明，可以给你的大肥鱼看）",
+    "publisher": "数字生命-云宝",
+    "publisherId": 3747573001096589,
+    "pubdate": 1792561203,
+    "likes": 10154,
+    "publicationDate": "2026-10-21",
+    "sourceSha256": "4595dcf4e99ac8d90132b084f4bb3d4eef08f95380cc392eaed89a9f5205c803",
+    "duration": 128,
+    "coverUrl": "https://i1.hdslb.com/bfs/archive/b93af06f237fec5260d4bacaccfbb9057231c800.jpg"
+  },
+  "coverSha256": "75dd9d8fe23eb77d6caf4ab8529f562f781cae96ea8d495b77ffcb5b44c7cbd8",
+  "coverObservedAt": "2026-12-01T12:02:18.247Z",
+  "linkedProject": {
+    "repository": "https://github.com/nefelibata5136-code/deepseek-harness-digital-life",
+    "commit": "6c81c913fd837662b001f1fb88d59d78eb3d2164",
+    "documents": [
+      {
+        "url": "https://github.com/nefelibata5136-code/deepseek-harness-digital-life/blob/6c81c913fd837662b001f1fb88d59d78eb3d2164/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/nefelibata5136-code/deepseek-harness-digital-life/6c81c913fd837662b001f1fb88d59d78eb3d2164/README.md",
+        "path": "README.md",
+        "commit": "6c81c913fd837662b001f1fb88d59d78eb3d2164",
+        "gitBlob": "961d19860cf03928cb9b79584f1a7ff6c632638e",
+        "sha256": "ac794bfda932dff84939f4f0271242947b3a69fa7b2dc74971ce03ef5f967500",
+        "bytes": 15887,
+        "observedAt": "2026-12-01T12:03:42.848Z"
+      },
+      {
+        "url": "https://github.com/nefelibata5136-code/deepseek-harness-digital-life/blob/6c81c913fd837662b001f1fb88d59d78eb3d2164/LICENSE",
+        "rawUrl": "https://raw.githubusercontent.com/nefelibata5136-code/deepseek-harness-digital-life/6c81c913fd837662b001f1fb88d59d78eb3d2164/LICENSE",
+        "path": "LICENSE",
+        "commit": "6c81c913fd837662b001f1fb88d59d78eb3d2164",
+        "gitBlob": "cceb3064fd683c934b5ab63aed5c74d06fbf759c",
+        "sha256": "c82e88ff721991271f830024769745515d6972fb8825ee397b2cff38c240468e",
+        "bytes": 1090,
+        "observedAt": "2026-12-01T12:03:45.227Z"
+      },
+      {
+        "url": "https://github.com/nefelibata5136-code/deepseek-harness-digital-life/blob/6c81c913fd837662b001f1fb88d59d78eb3d2164/NOTICE",
+        "rawUrl": "https://raw.githubusercontent.com/nefelibata5136-code/deepseek-harness-digital-life/6c81c913fd837662b001f1fb88d59d78eb3d2164/NOTICE",
+        "path": "NOTICE",
+        "commit": "6c81c913fd837662b001f1fb88d59d78eb3d2164",
+        "gitBlob": "ad4e963efe7b5b91c4bb2af89a96c360121e8107",
+        "sha256": "42e09fea9124f6d96db69e5abd46ee84893e552a27b23c5202ba4d598c82d4ff",
+        "bytes": 462,
+        "observedAt": "2026-12-01T12:03:46.860Z"
+      }
+    ]
+  }
+}

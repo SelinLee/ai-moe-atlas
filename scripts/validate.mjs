@@ -27,14 +27,19 @@ async function uploadMatchesRecord(cover, record) {
   if (record.category==='animation') {
     return record.bvid===cover.bvid && cover.title===record.sourceTitle && Date.parse(record.publishedAt)===cover.pubdate*1000;
   }
-  const post=JSON.parse(await readFile(record.evidence.path,'utf8'));
-  const original=post.officialVideo ?? post.metadata ?? post.original ?? post;
+  const post=await readEvidence(record.evidence,resourceRoot);
+  const original=post.officialVideo ?? post.observedVideo ?? post.metadata ?? post.original ?? post;
+  const identity=post.sourceIdentity;
   const creatorId=original.publisherId ?? original.owner?.mid ?? original.creatorId ?? original.uploaderId ??
-    Number(original.creatorProfile?.match(/^https:\/\/space\.bilibili\.com\/(\d+)$/)?.[1]);
-  const publicationTime=original.pubdate ?? (original.publishedAt ? Date.parse(original.publishedAt)/1000 : undefined);
+    identity?.mid ?? Number(original.creatorProfile?.match(/^https:\/\/space\.bilibili\.com\/(\d+)$/)?.[1]);
+  const publishedAt=original.publishedAt ?? identity?.publishedAt;
+  const publicationTime=original.pubdate ?? (publishedAt ? Date.parse(publishedAt)/1000 : undefined);
   const samePublication=publicationTime!==undefined ? publicationTime===cover.pubdate :
     original.title?.replace(/_哔哩哔哩_bilibili$/, '')===cover.title;
-  return post.url===record.url && original.bvid===cover.bvid && creatorId===cover.publisherId && samePublication;
+  const recordedId=original.bvid ?? identity?.id;
+  const matchesVideo=recordedId!==undefined ? recordedId===cover.bvid :
+    post.code===0 && post.requestUrl===cover.snapshotUrl;
+  return post.url===record.url && matchesVideo && creatorId===cover.publisherId && samePublication;
 }
 const coverPublications=new Set();
 for (const cover of uploadCovers.covers) {

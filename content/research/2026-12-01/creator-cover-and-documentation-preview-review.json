@@ -1,0 +1,675 @@
+{
+  "scope": "Official Bilibili submission covers and pinned artwork identified by maintainers’ project documentation. Upstream credit and the status of generated or earlier previews are retained. External links only.",
+  "coverage": {
+    "covered": 228,
+    "total": 272,
+    "outstanding": [
+      {
+        "id": "dsh-whale",
+        "publication": "https://github.com/DawnVerge/dsh-whale/blob/140a7b9379fe6ca4c6e7d98998853aa930d656f3/README.md",
+        "reason": "readme-unavailable"
+      },
+      {
+        "id": "dsh-live2d-pet",
+        "publication": "https://github.com/hjw200775-ops/dsh-live2d-pet/blob/e4752c2cadd561ee2ae1804d81d1a410458a8f2c/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "zui-dsh-whale-overlay",
+        "publication": "https://github.com/zuishi2006-pixel/dsh-whale-pet/blob/89e06e73abcb2dbc8e846b449ded33d4970a1173/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "kujira-persona-pet",
+        "publication": "https://github.com/Tests4gptplay/dsh-kujira-persona/blob/7540e90c48cbacf2e4b2d95e4b1eec8239b33e3d/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "aibie-whale-desktop-pet",
+        "publication": "https://github.com/Aibie07/whale-girl-desktop-pet/blob/584b11f8d654ffcdf675e1ea38801f01c73c8bed/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "ryanffy-whale-balance-pet",
+        "publication": "https://github.com/RYANFFY/deepseek-dafeiyu-pet/blob/d2c2ee80dc6b9db4676b5edb57fa8d25d62d9c2a/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "pengchujin-doubao-pet",
+        "publication": "https://github.com/pengchujin/doubao-desktop-pet/blob/c5e2a709e0b5d53d42c6e2195ba27f0c2d7e3b5f/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "baili-codex-companion",
+        "publication": "https://github.com/chenyi380/baili-codex/blob/6231dc24e686f06f0f9ca69cf8246e3fd5930f33/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "dsh-dafeiyu-life",
+        "publication": "https://github.com/minedalang/dsh-dafeiyu-life/blob/4b9d16b7f384fca9a65b0b70d4757deccda518a9/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "joseph-blue-bailong-native-macos",
+        "publication": "https://github.com/Joseph-Blue/bailong-desktop-pet-mac-swift/blob/99e5d57ede7c3a269caa61e92242f65d0ede014d/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "zhanggui-qwen-desktop-pet",
+        "publication": "https://github.com/quiet-ledger-99/ZhangguiPet/blob/7bb977a16f39f01dcda418583cc401a47882b569/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "mingtianyou-dragon-task-pet",
+        "publication": "https://github.com/Mingtianyou/gptdragon-desktop-pet/blob/2892cbf724ed9d58619ff6f2c3e8e927be56f3bd/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "orbit-dsh-whale-companion-bridge",
+        "publication": "https://github.com/Ikaros-521/orbit-plugin-dsh-pet/blob/f620ff523c088865b58d3982c9d25d07a8cd9f2b/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "zcode-persona-modes-gijinka",
+        "publication": "https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "mrbakerboy-deepseek-macos-pet",
+        "publication": "https://github.com/MrBakerBoy/deepseek-desktop-pet/blob/51a6bfc17fb13ad37475dab56a4a460f11ff9981/README.md",
+        "reason": "readme-unavailable"
+      },
+      {
+        "id": "yunxi-gemini-antigravity-companion",
+        "publication": "https://github.com/YunXi0305/gemini-desktop-pet/blob/c065be6e8c217e2f1a1684aa2963dbdb9178c2c1/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "hhhzxyhhh-kimi-blue-ball-pet",
+        "publication": "https://github.com/hhhzxyhhh/kimi-desktop-pet/blob/6ef7f1b03254b63e21221edcf728cc34ed55dafc/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "nikaicheng-xiaoke-desktop-pet",
+        "publication": "https://github.com/nikaicheng66-cloud/claude-desktop-pet/blob/f5ac6afa65fb016e41cc36d564e625621781f4ea/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "kirito-claudia-desktop-pet",
+        "publication": "https://github.com/kirito1207/claudia-pet/blob/f955f848489d8e40d1f6c57504a3e2b7342173f4/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "jiangchen-dafeiyu-pi-desktop",
+        "publication": "https://github.com/jiangchen528/dafeiyu-pet-pidesktop/blob/b277919a1293a334d32579618917328ca773f173/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "zeroszhang-deepseek-desktop-lite",
+        "publication": "https://github.com/ZerosZhang/deepseek-pet/blob/9b708b64a300820c382d37967f05d3bf4c7e79f7/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "mfavorever-antigravity-gemini-widget",
+        "publication": "https://github.com/MFavorever/antigravity-gemini-widget/blob/b88fe21c3dcb786f74c6935333d5de179f4422d8/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "rattlesdike-codex-dragon-pet",
+        "publication": "https://github.com/rattlesdike/codex-dragon-pet-share/blob/da96d7432be873926e10a16fbd7005291518becb/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "nishenzhishun-codex-dragon-macos",
+        "publication": "https://github.com/nishenzhishun/codex-dragon-pet-macos/blob/97886c7fdb70eb33c83da88f78e1ea3f67b58360/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "renatoaug-clauddy",
+        "publication": "https://github.com/renatoaug/claude-usage-monitor/blob/42e82f1631e0ad71921532fd4d367f9eca2dfcd6/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "c-ling-dsh-plugin-pet",
+        "publication": "https://github.com/c-ling/dsh-plugin-pet/blob/672c068626a460268cc3e5514e9ff912dc5630a6/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "polaris-codex-pet",
+        "publication": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "dujun-ai-desktop-pet",
+        "publication": "https://github.com/dujun015-design/ai-desktop-pet/blob/b75ed824e799bc957cda4095c8b66e5fbe4ce75c/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "seawhilt-dafeiyu-shared-agent-pet",
+        "publication": "https://github.com/seawhilt/dafeiyu/blob/c38122adce7699e21912f4d77cde30b5d908b246/README.md",
+        "reason": "candidate-not-selected"
+      },
+      {
+        "id": "alps-link-four-whale-forms",
+        "publication": "https://github.com/Alps-Link/deepseek-whale-Desktop-pet/blob/be287ab1170c5ffebae181cd6bfc1735edf67102/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "minedalang-dafeiyu-openclaw",
+        "publication": "https://github.com/minedalang/dafeiyu/blob/fb440b6ef48997873eec91fe8110a1a66065a375/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "c2006l-dafeiyu-local-companion",
+        "publication": "https://github.com/C2006L/dafeiyu/blob/7ca2bb30f977e01c52198e27cff1e9264c92c755/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "lcyyun-deepseek-chan-companion",
+        "publication": "https://github.com/lcyyun/deepseek-chan-companion/blob/b6f2d58d8a7faecce05bb4e41a633e3ecf6a591b/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "hibikid-bigfatfish-codex-desktop",
+        "publication": "https://github.com/hibikid/BigFatFish/blob/8008cb340fe84815e83c2ffe445f660622b4eb39/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "teambotics-deskbuddy-cloudling",
+        "publication": "https://github.com/Teambotics-OSS/deskbuddy/blob/a1fff1137ded1ed503403f4880fe3fddd78a5dd3/README.md",
+        "reason": "candidate-not-selected"
+      },
+      {
+        "id": "ikentrock-deskpet-cross-platform",
+        "publication": "https://github.com/ikentrock/deskpet/blob/12722887a45a57677f429c9eb1b2fd4ea4bed4bf/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "sereinmono-dsh-text-pet-host",
+        "publication": "https://github.com/sereinmono/dsh-desktop-pet/blob/955cbcebbdb280c20f76d267b12fc0fbf28b13ea/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "colinsnake-anime-dragon-whale-pets",
+        "publication": "https://github.com/colinSnake/anime-desktop-pets/blob/0d6b02562034445e7b801359d187acc367152e31/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "qw-dafeiyu-sticker-search",
+        "publication": "https://github.com/qw823091677/dafeiyu-stickers/blob/b6ba1361dd2bde0f2bdf3c45adae8ce2ff34be7e/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "kestre-fat-fish-desktop-mod",
+        "publication": "https://github.com/Kestre-l/dafeiyu-pet-mod/blob/f74fc04508a47a2e999d74e33ff9697b65b1091e/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "mizuki-live2d-fat-fish-shell",
+        "publication": "https://github.com/mizuki5101/dsh-dafyfish-pet/blob/c22bf4bd7263ee0d9a08405296bcef3d56c52b99/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "minedalang-dafeiyu-for-dsh",
+        "publication": "https://github.com/minedalang/dafeiyu-for-dsh/blob/3d17610b8019c2c9cc7d09db06f870e57714a689/README.md",
+        "reason": "no-pinned-raster-declaration"
+      },
+      {
+        "id": "kawamura-yoshida-oshi-niwa",
+        "publication": "https://oshi-niwa.hasyamo.workers.dev/play?game=g_f6kmesm5svp4&entry=e_bmk27ywmh3we",
+        "reason": "no-pinned-github-readme"
+      },
+      {
+        "id": "nativedog-dsh-boot-animation",
+        "publication": "https://github.com/NativeDog1/dsh-boot-animation/blob/24c711296cb4af2618fef4f65e81346a660fc67b/README.md",
+        "reason": "no-pinned-raster-declaration"
+      }
+    ]
+  },
+  "submissions": [
+    {
+      "id": "bv1b8jk6heud",
+      "publication": "https://www.bilibili.com/video/BV1b8Jk6HEUD/",
+      "bvid": "BV1b8Jk6HEUD",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1b8Jk6HEUD",
+      "httpStatus": 200,
+      "code": 0,
+      "observedAt": "2026-12-01T11:51:59.915Z",
+      "publisherId": 673768778,
+      "publisher": "主人是鲸鲸的主人",
+      "title": "小肥鱼工作日常（壁纸第二期手机版）",
+      "pubdate": 1792048753,
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/f47d5e446b5f8c5ae0902121ed4c41a7a8e59c86.jpg",
+      "imageObservedAt": "2026-12-01T11:52:11.711Z",
+      "sha256": "59bbd82b94fc74d4c4d6cc9158c85d461517eb7cd50142cf80b5cacdb943b330",
+      "bytes": 114587,
+      "width": 1080,
+      "height": 607,
+      "sourceSha256": "ff9fefd1387a2ad75116f5e73208a3bb4598c1d1c9479bb939e7c2596286a300",
+      "previousEvidence": {
+        "path": "content/research/2026-11-30/bv1b8jk6heud.json",
+        "sha256": "7c08af5b1ce9d3c9ec65cf067607be83a520c9b0014bfdf2509a30fa73d68665",
+        "kind": "browser-metadata-extract"
+      },
+      "identityComparedUsing": "retained official video metadata"
+    },
+    {
+      "id": "bv1gsjk6regq",
+      "publication": "https://www.bilibili.com/video/BV1GsJk6REGq/",
+      "bvid": "BV1GsJk6REGq",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1GsJk6REGq",
+      "httpStatus": 200,
+      "code": 0,
+      "observedAt": "2026-12-01T11:51:59.912Z",
+      "publisherId": 673768778,
+      "publisher": "主人是鲸鲸的主人",
+      "title": "小肥鱼工作日常（壁纸第二期）",
+      "pubdate": 1792048637,
+      "imageUrl": "https://i1.hdslb.com/bfs/archive/c4d0055b771971d69d909bcdb3a1e1a4a00ac662.jpg",
+      "imageObservedAt": "2026-12-01T11:52:12.149Z",
+      "sha256": "a91ac5bce9db575cf2eece0dccd9b6b04f495dba3d8516a964925aaef57e35f2",
+      "bytes": 250141,
+      "width": 1920,
+      "height": 1080,
+      "sourceSha256": "1ce43d99e453072c030f327e9ca3ef50cd0a70741065917ad687c638d7eb170b",
+      "previousEvidence": {
+        "path": "content/research/2026-11-30/bv1gsjk6regq.json",
+        "sha256": "1d6d7927cdf9b5050b5cf12914b07efe132768652c571c11d7a99a55f5bb356f",
+        "kind": "browser-metadata-extract"
+      },
+      "identityComparedUsing": "retained official video metadata"
+    },
+    {
+      "id": "bv1ekp16des5",
+      "publication": "https://www.bilibili.com/video/BV1Ekp16DES5/",
+      "bvid": "BV1Ekp16DES5",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Ekp16DES5",
+      "httpStatus": 200,
+      "code": 0,
+      "observedAt": "2026-12-01T11:51:59.915Z",
+      "publisherId": 673768778,
+      "publisher": "主人是鲸鲸的主人",
+      "title": "哦！鲸鲸我对不起你qwq",
+      "pubdate": 1791972888,
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/bf000ef7bb6ec0493b4e4213aa9737fca66fd92f.jpg",
+      "imageObservedAt": "2026-12-01T11:52:12.855Z",
+      "sha256": "e58beea0b51cb148a72a929abbad07cb7b54fbc328148c8f07e0f8b477947794",
+      "bytes": 629617,
+      "width": 1920,
+      "height": 1080,
+      "sourceSha256": "0c068db3ee263e7a449584596e80665c57e3f3a39c1c52c49e774108f44ae5e2",
+      "previousEvidence": {
+        "path": "content/research/2026-11-30/bv1ekp16des5.json",
+        "sha256": "eb4a8b4a9e9fcc26421687a2431b06c1e59e3fc4de849d33661b746f2107bffe",
+        "kind": "browser-metadata-extract"
+      },
+      "identityComparedUsing": "retained official video metadata"
+    },
+    {
+      "id": "bv1ibpz6feve",
+      "publication": "https://www.bilibili.com/video/BV1iBpz6FEVE/",
+      "bvid": "BV1iBpz6FEVE",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1iBpz6FEVE",
+      "httpStatus": 200,
+      "code": 0,
+      "observedAt": "2026-12-01T11:52:01.829Z",
+      "publisherId": 673768778,
+      "publisher": "主人是鲸鲸的主人",
+      "title": "没有这么好看的鱼😭",
+      "pubdate": 1791903721,
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/520883c7c0f8066eda58d65761b9cceb708f81be.jpg",
+      "imageObservedAt": "2026-12-01T11:52:13.753Z",
+      "sha256": "ddd088f4e1b5e53b025ab132ebfe12cf896defab1b122ff65c2192970cdb7d16",
+      "bytes": 176549,
+      "width": 1080,
+      "height": 607,
+      "sourceSha256": "20b8a074bd2ad26d5c6ff8f440ef11de8d7265f714a23f22f3bb018a6680d6d6",
+      "previousEvidence": {
+        "path": "content/research/2026-11-30/bv1ibpz6feve.json",
+        "sha256": "62a5a9fd8b652a3530e5bb051ad792381bc1c2f88d7c7ceaf78c0848c62de7ad",
+        "kind": "browser-metadata-extract"
+      },
+      "identityComparedUsing": "retained official video metadata"
+    },
+    {
+      "id": "bv1ebjo6gegy",
+      "publication": "https://www.bilibili.com/video/BV1EBJo6GEGy/",
+      "bvid": "BV1EBJo6GEGy",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1EBJo6GEGy",
+      "httpStatus": 200,
+      "code": 0,
+      "observedAt": "2026-12-01T11:52:01.913Z",
+      "publisherId": 673768778,
+      "publisher": "主人是鲸鲸的主人",
+      "title": "才…才不给你听",
+      "pubdate": 1792426480,
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/b3b19f7831350a70052de91de6b68456c9d872fd.jpg",
+      "imageObservedAt": "2026-12-01T11:52:14.599Z",
+      "sha256": "553a8e96eb75724980bada859b2fedc7d773c94740977bb6cc5f3fdd5cd4040f",
+      "bytes": 605890,
+      "width": 1920,
+      "height": 1080,
+      "sourceSha256": "323328459cf8dbd676ecd7ca5ddb05293ddfc8ac997c5703a6b8eb10f0407e02",
+      "previousEvidence": {
+        "path": "content/research/2026-11-30/bv1ebjo6gegy.json",
+        "sha256": "19e40f55dcb153b486affe7ac3bed1fcef798fb29a20709f32929de49cd1d51b",
+        "kind": "browser-metadata-extract"
+      },
+      "identityComparedUsing": "retained official video metadata"
+    },
+    {
+      "id": "bv1yonw6ee3r",
+      "publication": "https://www.bilibili.com/video/BV1yonw6eE3r/",
+      "bvid": "BV1yonw6eE3r",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yonw6eE3r",
+      "httpStatus": 200,
+      "code": 0,
+      "observedAt": "2026-12-01T11:52:03.001Z",
+      "publisherId": 673768778,
+      "publisher": "主人是鲸鲸的主人",
+      "title": "青春肥鱼少女不会梦到超帅up",
+      "pubdate": 1792504288,
+      "imageUrl": "https://i1.hdslb.com/bfs/archive/e5bea266d7c7f04ed8581bfa8fc28a8d8836d6ee.jpg",
+      "imageObservedAt": "2026-12-01T11:52:14.833Z",
+      "sha256": "84bda5dd3747f17b44e8601e9567dcf43209ed27ab6cd590614bd3b3d699db23",
+      "bytes": 720880,
+      "width": 1920,
+      "height": 1080,
+      "sourceSha256": "067fbe918291ff58a8892e9596b7260446921bd9f0d9a337c8f08e4c6791524e",
+      "previousEvidence": {
+        "path": "content/research/2026-11-30/bv1yonw6ee3r.json",
+        "sha256": "1bb0639d0e848429279b52e4109c1a49042c1cea47fe2115e174b701ad39f884",
+        "kind": "browser-metadata-extract"
+      },
+      "identityComparedUsing": "retained official video metadata"
+    },
+    {
+      "id": "bv1kwna6ce7w",
+      "publication": "https://www.bilibili.com/video/BV1kwnA6cE7w/",
+      "bvid": "BV1kwnA6cE7w",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kwnA6cE7w",
+      "httpStatus": 200,
+      "code": 0,
+      "observedAt": "2026-12-01T11:52:02.997Z",
+      "publisherId": 673768778,
+      "publisher": "主人是鲸鲸的主人",
+      "title": "关于邻家天使肥鱼把我惯成废人这件事",
+      "pubdate": 1792504489,
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/447797033a9afa4e7dca54fcb8c41044c1a425a3.jpg",
+      "imageObservedAt": "2026-12-01T11:52:16.981Z",
+      "sha256": "bb7d8c095e1b2b86d41a875f4d77e9fdd87b8643b6bf5d479274298b055d864d",
+      "bytes": 731491,
+      "width": 1920,
+      "height": 1080,
+      "sourceSha256": "75c56dc90977f48753a8fbc1bbb61c969f71d7a46527b0fe82e97002e8897366",
+      "previousEvidence": {
+        "path": "content/research/2026-11-30/bv1kwna6ce7w.json",
+        "sha256": "cd24a70070bf262b54abc137b69d9780d4d6825414ca542df3f02661cc640b90",
+        "kind": "browser-metadata-extract"
+      },
+      "identityComparedUsing": "retained official video metadata"
+    },
+    {
+      "id": "bv1abwx6qevh",
+      "publication": "https://www.bilibili.com/video/BV1abWx6QEVh/",
+      "bvid": "BV1abWx6QEVh",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1abWx6QEVh",
+      "httpStatus": 200,
+      "code": 0,
+      "observedAt": "2026-12-01T11:52:03.002Z",
+      "publisherId": 673768778,
+      "publisher": "主人是鲸鲸的主人",
+      "title": "随便画点",
+      "pubdate": 1794209868,
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/8d523542c24402cd5c79b67915a943c11e22bc9b.jpg",
+      "imageObservedAt": "2026-12-01T11:52:18.127Z",
+      "sha256": "2a2e1eee22c3b4877444c574cbeeffff7e6e65d0cbba5f15f8c30b101b3a3227",
+      "bytes": 754644,
+      "width": 1920,
+      "height": 1080,
+      "sourceSha256": "dce8b6fcdb133df018835bbc51ec3dd8bc950ca1c1a0d2139576f473aa51a4df",
+      "previousEvidence": {
+        "path": "content/research/2026-11-30/bv1abwx6qevh.json",
+        "sha256": "df2a6cd82540f3c0c2851a3a335bb29467e3ec183030aaf25b45b35ad8d426a4",
+        "kind": "browser-metadata-extract"
+      },
+      "identityComparedUsing": "retained official video metadata"
+    },
+    {
+      "id": "zipzippipe-ernie-cover-source",
+      "publication": "https://www.bilibili.com/video/BV1mwRzBdEzk/",
+      "bvid": "BV1mwRzBdEzk",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1mwRzBdEzk",
+      "httpStatus": 200,
+      "code": 0,
+      "observedAt": "2026-12-01T11:52:04.543Z",
+      "publisherId": 4168597,
+      "publisher": "ZipZipPipe",
+      "title": "AI娘的日常（大概?）",
+      "pubdate": 1777910286,
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/bf25d407fb858aae0d57981cfa6d41f9187e9c71.jpg",
+      "imageObservedAt": "2026-12-01T11:52:18.023Z",
+      "sha256": "feb9a0fd0d48043d1d26e6dbd11f5ddb7658f3e769b9f66645b955343cf8010a",
+      "bytes": 532833,
+      "width": 2560,
+      "height": 1440,
+      "sourceSha256": "6baa99e3ac192f397f43d7a84045f093c83a648d8f9332475e56253958e2011a",
+      "previousEvidence": {
+        "path": "content/research/2026-11-22/zipzippipe-ernie-cover-source-file-verification.json",
+        "sha256": "c1d246091752002313ce3b98dbb6dcfad4706fb06ea98bfe3aa6198dac5567e4",
+        "kind": "browser-metadata-extract"
+      },
+      "identityComparedUsing": "sourceIdentity"
+    },
+    {
+      "id": "yongchun-dj-vocal-reference",
+      "publication": "https://www.bilibili.com/video/BV1j3ZKBpE3e/",
+      "bvid": "BV1j3ZKBpE3e",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1j3ZKBpE3e",
+      "httpStatus": 200,
+      "code": 0,
+      "observedAt": "2026-12-01T11:52:04.543Z",
+      "publisherId": 1060544882,
+      "publisher": "东洋雪莲",
+      "title": "⚡“花踌躇柳轻叹 敢问情何以堪”《咏春DJ》⚡/AI東 雪蓮",
+      "pubdate": 1771215166,
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/74e2d1c72800ab3df6c76e51493a1e3b55ada100.jpg",
+      "imageObservedAt": "2026-12-01T11:52:23.222Z",
+      "sha256": "7b28a7d9e781177447578a3e25d3a9f6a952debd871eb516c70117efec3af5a7",
+      "bytes": 569718,
+      "width": 2560,
+      "height": 1440,
+      "sourceSha256": "82be3c1f2276db90e5b3436ce7642c5a4eee9db4f997073281c9f7d0a5ef32c7",
+      "previousEvidence": {
+        "path": "content/research/2026-11-25/yongchun-ai-voice-reference.json",
+        "sha256": "0f760c627f5dc4b1c14d0be880f302160ef4d85ba93ce0b236943d23ce3dbc7c",
+        "kind": "browser-metadata-extract"
+      },
+      "identityComparedUsing": "observedVideo"
+    },
+    {
+      "id": "sanguihua-ano-hana-source-video",
+      "publication": "https://www.bilibili.com/video/BV1QBDSYZEZH/",
+      "bvid": "BV1QBDSYZEZH",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1QBDSYZEZH",
+      "httpStatus": 200,
+      "code": 0,
+      "observedAt": "2026-12-01T11:52:04.540Z",
+      "publisherId": 351098096,
+      "publisher": "三桂花鱼",
+      "title": "【𝟒𝐊 𝐇𝐢𝐑𝐞𝐬】《未闻花名》主题曲 secret base～君がくれたもの～",
+      "pubdate": 1730972259,
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/918e8cde07b3c41e071b03a250ce57ab9471a355.jpg",
+      "imageObservedAt": "2026-12-01T11:52:19.913Z",
+      "sha256": "c6e892f23d4bdb694d800024c31daa0fb271d51c8b902fb246915e9e528234ef",
+      "bytes": 79365,
+      "width": 1126,
+      "height": 717,
+      "sourceSha256": "4c948df3941925471c458f7e278de8472e07db16cd5940300ac4fc208c3f9d72",
+      "previousEvidence": {
+        "path": "content/research/2026-11-28/sanguihua-ano-hana-source-video.json",
+        "sha256": "e5627a191dee2ebf06a92c81dad610543e48ead47f45f377ff18e1c480bc6ddb",
+        "kind": "browser-metadata-extract"
+      },
+      "identityComparedUsing": "requestUrl with title and publisher"
+    },
+    {
+      "id": "feng-yin-white-dragon-desktop-demo",
+      "publication": "https://www.bilibili.com/video/BV1vwJ16MEQ5/",
+      "bvid": "BV1vwJ16MEQ5",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vwJ16MEQ5",
+      "httpStatus": 200,
+      "code": 0,
+      "observedAt": "2026-12-01T11:52:05.553Z",
+      "publisherId": 290239611,
+      "publisher": "風-隐",
+      "title": "GPT动态白龙娘桌宠分享（更新中）",
+      "pubdate": 1792056266,
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/97570378b6e396145b57a0e2c00bc9e1f339714e.jpg",
+      "imageObservedAt": "2026-12-01T11:52:20.177Z",
+      "sha256": "1948042c322f107bafc4cb1a9da14e01e850dee1e3752f04dd39f29a3594e42a",
+      "bytes": 197778,
+      "width": 1920,
+      "height": 1080,
+      "sourceSha256": "a08c2c9d1376b3e9c3ea308e38732333f065b0165b786fa800ebb259a23a2d58",
+      "previousEvidence": {
+        "path": "content/research/2026-11-28/feng-yin-white-dragon-desktop-demo.json",
+        "sha256": "ad2f9e2886fde45c1ba624eeca8a10f687e55696a8c77f7a2ce4ef0b20e95c92",
+        "kind": "browser-metadata-extract"
+      },
+      "identityComparedUsing": "requestUrl with title and publisher"
+    },
+    {
+      "id": "bv1v9pi6heeh",
+      "publication": "https://www.bilibili.com/video/BV1v9pi6HEEH/",
+      "bvid": "BV1v9pi6HEEH",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1v9pi6HEEH",
+      "httpStatus": 200,
+      "code": 0,
+      "observedAt": "2026-12-01T12:05:16.745Z",
+      "publisherId": 673768778,
+      "publisher": "主人是鲸鲸的主人",
+      "title": "大肥鱼壁纸-1🐳",
+      "pubdate": 1791898260,
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/deec7a3f7c9faf6130584c44278e9586347b3463.jpg",
+      "imageObservedAt": "2026-12-01T12:05:20.633Z",
+      "sha256": "b304d3c88634b0846ce440c129714698b34f76d3f5b505d2a56a050f04c0adf6",
+      "bytes": 531608,
+      "width": 1920,
+      "height": 1080,
+      "sourceSha256": "9ba03ce1c491dde2595ebb09a70d1c3d45ecee5d0cb80410d7359ee3d1b1bd57",
+      "previousEvidence": {
+        "path": "content/research/2026-11-30/bv1v9pi6heeh.json",
+        "sha256": "7dfa5c40cc19f99c85428caca8e1d4d4f6338fdea6e8d0d346619816c3a77a70",
+        "kind": "browser-metadata-extract"
+      },
+      "identityComparedUsing": "retained official video metadata and the exact case-sensitive publication ID"
+    }
+  ],
+  "projects": [
+    {
+      "id": "passport-whale-pet",
+      "publication": "https://github.com/jiashuxue/ai-passport-whale-pet/blob/f8c1ee8fb32979934deb7e8da65433abef5e2924/README.zh_CN.md",
+      "publisher": "jiashuxue",
+      "commit": "f8c1ee8fb32979934deb7e8da65433abef5e2924",
+      "document": {
+        "path": "assets/README.zh_CN.md",
+        "url": "https://raw.githubusercontent.com/jiashuxue/ai-passport-whale-pet/f8c1ee8fb32979934deb7e8da65433abef5e2924/assets/README.zh_CN.md",
+        "gitBlob": "7522bc7e18ef83d8d64ed7f231d3dcec3af219cf",
+        "sha256": "04de5baa1bc24aeba6219f39851bbb2439abf7095e14313a78c461e2116e7ad5",
+        "bytes": 3463,
+        "observedAt": "2026-12-01T11:53:11.701Z"
+      },
+      "image": {
+        "path": "assets/images/whale_pet/preview.png",
+        "url": "https://raw.githubusercontent.com/jiashuxue/ai-passport-whale-pet/f8c1ee8fb32979934deb7e8da65433abef5e2924/assets/images/whale_pet/preview.png",
+        "gitBlob": "c775d96f550500dcb46b174fb71ec368ea8c678c",
+        "sha256": "c35b51e2af8a473fb44e92b7486d133229976eda60ebec1567c3ee9f63057e3e",
+        "bytes": 7788,
+        "observedAt": "2026-12-01T11:53:12.507Z",
+        "width": 888,
+        "height": 376,
+        "format": "png"
+      },
+      "review": "Publisher-documented first pixel-art version; the current firmware uses separately documented converted frames."
+    },
+    {
+      "id": "whale-recipe-interaction",
+      "publication": "https://github.com/et766675769-source/dsh-whale-recipe/blob/4afb01038034c4fcd0db5edaab7e9c163fd031a3/README.md",
+      "publisher": "et766675769-source",
+      "commit": "4afb01038034c4fcd0db5edaab7e9c163fd031a3",
+      "document": {
+        "path": "README.md",
+        "url": "https://raw.githubusercontent.com/et766675769-source/dsh-whale-recipe/4afb01038034c4fcd0db5edaab7e9c163fd031a3/README.md",
+        "gitBlob": "44fd9e99e11448283ed132d7acdc3dcd3c957b1b",
+        "sha256": "c19187f85aa698e5494a5788ba921f6a43ec4b3bae9f1ac58cbff0242a4c190c",
+        "bytes": 2605,
+        "observedAt": "2026-12-01T11:53:11.266Z"
+      },
+      "image": {
+        "path": "docs/preview.png",
+        "url": "https://raw.githubusercontent.com/et766675769-source/dsh-whale-recipe/4afb01038034c4fcd0db5edaab7e9c163fd031a3/docs/preview.png",
+        "gitBlob": "c3a2bf9f945ab35487d05896bd839a966c9b6d34",
+        "sha256": "2d37ea41c326519604928147fd2029433adce8b73a82cfdf692660f7b1e81dd2",
+        "bytes": 1495691,
+        "observedAt": "2026-12-01T11:53:13.038Z",
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+      },
+      "review": "Maintainer-published sample of the project’s generated recipe artwork."
+    },
+    {
+      "id": "zi-dsh-pet-to-family",
+      "publication": "https://github.com/zi-O1/dsh-pet-to-family/blob/b035e47178d3ebbc80245ddc5a2787eba4f84e71/README.md",
+      "publisher": "zi-O1",
+      "commit": "b035e47178d3ebbc80245ddc5a2787eba4f84e71",
+      "document": {
+        "path": "README.md",
+        "url": "https://raw.githubusercontent.com/zi-O1/dsh-pet-to-family/b035e47178d3ebbc80245ddc5a2787eba4f84e71/README.md",
+        "gitBlob": "21d05e10fee3f36b13545d176bf364ff9302b909",
+        "sha256": "fed117f18573f19c617aaed695e67063ab4226a464d06b072528d8bd60aaedfe",
+        "bytes": 62535,
+        "observedAt": "2026-12-01T11:53:11.461Z"
+      },
+      "image": {
+        "path": "dsh-pet/assets/preview/daiji-huxi-xiuxian.gif",
+        "url": "https://raw.githubusercontent.com/zi-O1/dsh-pet-to-family/b035e47178d3ebbc80245ddc5a2787eba4f84e71/dsh-pet/assets/preview/daiji-huxi-xiuxian.gif",
+        "gitBlob": "f6fb7cca1bd6e32f80174ce7679fc5ae5554bc2f",
+        "sha256": "ab23562dafea476fd136909e4405b90150c7e9434a9e9d2ed4cb73d9f33ddce9",
+        "bytes": 630669,
+        "observedAt": "2026-12-01T11:53:13.348Z",
+        "width": 220,
+        "height": 124,
+        "format": "gif"
+      },
+      "review": "Original project documentation shows the inherited whale idle loop and links the upstream CC BY-NC-SA statement."
+    },
+    {
+      "id": "yucode-hermes-dsh-pet",
+      "publication": "https://github.com/yucode-kk/dsh-pet/blob/b25125555f36126e8b3932c915919e8e52a09a29/README.md",
+      "publisher": "yucode-kk",
+      "commit": "b25125555f36126e8b3932c915919e8e52a09a29",
+      "document": {
+        "path": "README.md",
+        "url": "https://raw.githubusercontent.com/yucode-kk/dsh-pet/b25125555f36126e8b3932c915919e8e52a09a29/README.md",
+        "gitBlob": "19b51de947eebc48e0ac74b4b42112033a2385dd",
+        "sha256": "56b3d6fe1a6a99806fec646450d3e2df5aaae9cae75d63082fb3d250b33c5e45",
+        "bytes": 30321,
+        "observedAt": "2026-12-01T11:53:11.304Z"
+      },
+      "image": {
+        "path": "dsh-pet/assets/preview/daiji-huxi-xiuxian.gif",
+        "url": "https://raw.githubusercontent.com/yucode-kk/dsh-pet/b25125555f36126e8b3932c915919e8e52a09a29/dsh-pet/assets/preview/daiji-huxi-xiuxian.gif",
+        "gitBlob": "f6fb7cca1bd6e32f80174ce7679fc5ae5554bc2f",
+        "sha256": "ab23562dafea476fd136909e4405b90150c7e9434a9e9d2ed4cb73d9f33ddce9",
+        "bytes": 630669,
+        "observedAt": "2026-12-01T11:53:13.449Z",
+        "width": 220,
+        "height": 124,
+        "format": "gif"
+      },
+      "review": "Original project documentation shows the inherited whale idle loop and links the upstream CC BY-NC-SA statement."
+    }
+  ]
+}

@@ -50,7 +50,7 @@
 [AI GIRLS · 初対面 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ · 吉田のハロウィン漫画](https://note.com/chatgpt_ysd/n/n43469edeace1) · [カワムラ · Gemini の自己決定権](https://note.com/chatgpt_ysd/n/na1af2456310d)
 
 <!-- category-picks:animations -->
-**[🎬 アニメ・動画二次創作](#animations)** · 2328 件\
+**[🎬 アニメ・動画二次創作](#animations)** · 2330 件\
 [チャット画面が彼女の世界のすべてだったら](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大きな魚のシェア生活 · 第2期1〜6話まとめ](https://www.bilibili.com/video/BV14F1uzPEPH/) · [第11夜 · 嫌々ながらの竜](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
@@ -245,7 +245,7 @@ Kimi 娘のオリジナルロック MV を追加。「雨愛」のクジラ版�
 | [One Last Kiss](https://selinlee.github.io/ai-moe-atlas/ja/songs/#one-last-kiss) | 宇多田ヒカル | 大きな魚が「One Last Kiss」をカバー | 271,357 |
 | [雨愛](https://selinlee.github.io/ai-moe-atlas/ja/songs/#rainie-love) | 楊丞琳 · Rainie Yang | 雨愛 · 司鳳版 · 大きなクジラのカバー | 252,342 |
 | [Trouble Maker](https://selinlee.github.io/ai-moe-atlas/ja/songs/#trouble-maker-duo) | Trouble Maker · HyunA &amp; Jang Hyun-seung | ナイロンと豆包「Trouble Maker」· トークン切れ | 246,830 |
-| [Let Me Go · 大きな魚のサボり歌](https://selinlee.github.io/ai-moe-atlas/ja/songs/#let-me-go) | 星落落_oi | 大きな魚のシングル「Let Me Go」アニメ PV | 135,041 |
+| [Let Me Go · 大きな魚のサボり歌](https://selinlee.github.io/ai-moe-atlas/ja/songs/#let-me-go) | 星落落_oi | 大きな魚のシングル「Let Me Go」アニメ PV | 135,108 |
 | [うそつきマカロン](https://selinlee.github.io/ai-moe-atlas/ja/songs/#usotsuki-macaron) | 暴飲暴食P feat. 重音テト | 大きな魚が「うそつきマカロン」をカバー | 120,563 |
 | [world.execute(me);](https://selinlee.github.io/ai-moe-atlas/ja/songs/#world-execute-me) | Mili | チャット画面が彼女の世界のすべてだったら | 113,077 |
 | [烂奇迹](https://selinlee.github.io/ai-moe-atlas/ja/songs/#rotting-miracle) | 杨羊烊Koi | 大きな魚が歌う「烂奇迹」 | 106,004 |
@@ -585,6 +585,8 @@ dsh-TUI、Table Fridge、BigFatFish など5件を追加。dsh-TUI は Star 8,353
 収録済みの6件に作者のデモ、ゲームの冒頭イラスト、公開プレビューを追加しました。 [AI 学園 · 作者のデモ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#tanu-ai-academy-browser-novel) · [Clawd · クジラ娘テーマのプレビュー](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#clawd-on-desk-whale-theme) · [M78 · クジラ娘の待機アニメ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#m78-whale-girl-web-pet) · [出典の確認記録](content/research/2026-12-01/desktop-in-game-cover-review.json)
 
 収録済みの Bilibili 投稿8件に元のカバー画像へのリンクを追加しました。AAAAGENT と7キャラ入りのデスクトップペットには作者公開のプレビューを掲載しています。 [ZipZipPipe · AI 娘のリザルト画面](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#zipzippipe-ai-girls-results-source) · [AAAAGENT · クジラ娘のデザイン](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#phoiex-aaaagent) · [7キャラ入りデスクトップペット · Claude の待機アニメ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#seven-character-ai-desktop-pet) · [カバー画像の確認記録](content/research/2026-12-01/original-submission-and-desktop-preview-review.json)
+
+収録済みの Bilibili 投稿13件に元のカバー画像へのリンクを、インタラクティブ作品4件にプロジェクト文書のプレビューを追加しました。 [ZipZipPipe · ERNIE 娘のカバー](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#zipzippipe-ernie-cover-source) · [風-隐 · GPT 白竜娘のデモ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#feng-yin-white-dragon-desktop-demo) · [AI Passport · 初期のドット絵](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#passport-whale-pet) · [確認記録](content/research/2026-12-01/creator-cover-and-documentation-preview-review.json)
 
 LingChat など3件を追加。棉花糖の項目を独自描画ステージの v1.0.0 へ更新。 [LingChat](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#lingchat-interactive-story-companion) · [棉花糖 v1.0.0](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#dsh-desktop-petbox)
 
