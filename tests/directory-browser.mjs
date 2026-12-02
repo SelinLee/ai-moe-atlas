@@ -8,7 +8,7 @@ const reviews = JSON.parse(await readFile('content/reviews/artwork-uses.json', '
 const collections = JSON.parse(await readFile('content/resource-collections.json', 'utf8'));
 const covers = JSON.parse(await readFile('content/category-preview-artwork.json', 'utf8'));
 const uploadEvidence = JSON.parse(await readFile('content/upload-cover-links.json', 'utf8'));
-const coversByPublication = new Map([...uploadEvidence.covers, ...uploadEvidence.bilibiliPostImages, ...uploadEvidence.githubIssueImages, ...uploadEvidence.hatenaPostImages, ...uploadEvidence.noteCovers, ...uploadEvidence.githubCovers, ...uploadEvidence.projectExternalPreviews, ...uploadEvidence.steamCovers, ...uploadEvidence.youtubeCovers, ...uploadEvidence.appleMusicCovers, ...uploadEvidence.niconicoCovers, ...uploadEvidence.musicPageCovers].map(c => [c.publication, c.linkUrl ?? c.imageUrl]));
+const coversByPublication = new Map([...uploadEvidence.covers, ...uploadEvidence.bilibiliPostImages, ...uploadEvidence.githubIssueImages, ...uploadEvidence.hatenaPostImages, ...uploadEvidence.noteCovers, ...uploadEvidence.githubCovers, ...uploadEvidence.projectExternalPreviews, ...uploadEvidence.steamCovers, ...uploadEvidence.youtubeCovers, ...uploadEvidence.appleMusicCovers, ...uploadEvidence.niconicoCovers, ...uploadEvidence.musicPageCovers, ...uploadEvidence.characterCovers].map(c => [c.publication, c.linkUrl ?? c.imageUrl]));
 const browser = await chromium.launch({ channel:'chrome', headless:true });
 try {
   const page = await browser.newPage({viewport:{width:390,height:844}});
@@ -89,6 +89,28 @@ try {
     assert.equal(indexUrl.searchParams.get('v'), createHash('sha256').update(JSON.stringify(index)).digest('hex').slice(0,16));
     for (const row of index) assert.equal(row.uploadCover, coversByPublication.get(row.sourceHref));
     assert.ok(index.some(row=>row.categories.includes('songs') && row.uploadCover));
+    const artworkPage = await browser.newPage({ viewport:{width:390,height:844} });
+    try {
+      await artworkPage.goto(root + '/catalog/');
+      const coverKinds = new Map();
+      for (const cover of uploadEvidence.characterCovers) {
+        const row = index.find(row => row.categories.includes('characters') && row.sourceHref === cover.publication);
+        const card = artworkPage.locator('.character-card').filter({ has: artworkPage.locator(`h2 a[href="${row.href}"]`) });
+        assert.equal(await card.locator('.upload-cover-link').getAttribute('href'), cover.imageUrl);
+        assert.equal(await card.locator('.upload-cover-link').innerText(), row.uploadCoverLabel + ' ↗');
+        assert.equal(await card.locator('img').count(), 0);
+        coverKinds.set(cover.kind, row);
+      }
+      for (const row of coverKinds.values()) {
+        await artworkPage.goto(new URL(row.href, root).href);
+        const link = artworkPage.locator('.detail-hero .upload-cover-link');
+        assert.equal(await link.getAttribute('href'), row.uploadCover);
+        assert.equal(await link.getAttribute('target'), '_blank');
+        assert.equal(await artworkPage.locator('.detail-hero img').count(), 0);
+      }
+    } finally {
+      await artworkPage.close();
+    }
     assert.deepEqual(await sidebar.locator('a').evaluateAll(links => links.map(a => a.dataset.scope)), ['', ...home.map(c => c.key)]);
     assert.equal(await results.count(),30);
     async function checkPreviews(rows) {

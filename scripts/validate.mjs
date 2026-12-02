@@ -1343,6 +1343,103 @@ for(const file of [...directoryCovers.assets, directoryCovers.mascot.reference, 
 
 const reviews=JSON.parse(await readFile('content/reviews/artwork-uses.json','utf8'));
 const chars=JSON.parse(await readFile('content/characters.json','utf8'));
+
+function matchesCharacterProjectPreview(cover, character) {
+  const project=recordsByUrl.get(cover.sourceUrl);
+  const preview=uploadCovers.githubCovers.find(entry=>entry.publication===cover.sourceUrl);
+  return !cover.evidence && project?.category==='interactive' && project.id===character.id &&
+    project.publisher===character.author && preview?.publisher===character.author &&
+    cover.sourceUrl.startsWith(`${character.originalPublication}/blob/${preview.commit}/`) &&
+    ['imageUrl','imageObservedAt','imageHttpStatus','sha256','bytes','width','height']
+      .every(key=>cover[key]===preview[key]);
+}
+
+async function matchesCharacterArtwork(cover, character) {
+  const proof=await readEvidence(cover.evidence,resourceRoot);
+  const source=proof.sources?.find(entry=>entry.characterId===character.id);
+  const image=source?.image;
+  if (proof.method!=='isolated-headless-google-chrome' || proof.usage!=='external-link-only' ||
+      source?.publication!==cover.publication || source.sourceUrl!==cover.sourceUrl ||
+      source.publisher!==cover.publisher || source.kind!==cover.kind || image?.url!==cover.imageUrl ||
+      image.httpStatus!==cover.imageHttpStatus || image.observedAt!==cover.imageObservedAt ||
+      !['sha256','bytes','width','height'].every(key=>cover[key]===image[key])) return false;
+  const doc=source.document;
+  if (doc?.httpStatus!==200 || !digestPattern.test(doc.sha256) ||
+      !(Date.parse(image.observedAt)>=Date.parse(doc.observedAt))) return false;
+
+  if (cover.kind==='creator-article-art') {
+    const section=source.section;
+    const alternate=source.equivalentPng;
+    const validAlternate=!alternate || (alternate.requestUrl===image.url && alternate.accept===image.accept &&
+      alternate.httpStatus===200 && alternate.format==='png' && alternate.sha256!==image.sha256 &&
+      digestPattern.test(alternate.sha256) && digestPattern.test(image.pixelSha256) &&
+      alternate.pixelSha256===image.pixelSha256 && alternate.width===image.width && alternate.height===image.height &&
+      Number.isSafeInteger(alternate.bytes) && alternate.bytes>0 && Date.parse(alternate.observedAt)>=Date.parse(image.observedAt));
+    const imagePattern=/^https:\/\/static\.zenn\.studio\/user-upload\/deployed-images\/[a-f0-9]+\.png\?sha=[a-f0-9]{40}$/;
+    return cover.sourceUrl===undefined && doc.url.startsWith(`https://zenn.dev/${character.author}/articles/`) &&
+      character.authorUrl===`https://zenn.dev/${doc.authorAccount}` && doc.authorAccount===character.author &&
+      Number.isSafeInteger(doc.authorId) && doc.authorId>0 && doc.title?.trim() &&
+      character.id===`${doc.authorAccount}-${section?.id}` && cover.publication===`${doc.url}#${section.id}` &&
+      section.heading?.toLowerCase()===section.id && digestPattern.test(section.sha256) &&
+      section.label==='SDキャラクター' && section.orderedImages?.length===2 &&
+      new Set(section.orderedImages).size===2 && section.orderedImages.every(url=>imagePattern.test(url)) &&
+      image.url===section.orderedImages[0] && image.format==='png' && image.accept==='image/png' && validAlternate;
+  }
+
+  const earlier=await readEvidence(source.sourceEvidence,resourceRoot);
+  const commit=source.commit;
+  if (!/^[a-f0-9]{40}$/.test(commit) || !/^[a-f0-9]{40}$/.test(doc.gitBlobSha) ||
+      !/^[a-f0-9]{40}$/.test(image.gitBlobSha)) return false;
+  if (cover.kind==='project-sprite-sheet') {
+    const repo=source.repository;
+    const folder=source.folder;
+    const model=character.id.match(/^openpet-([a-z0-9-]+)$/)?.[1];
+    const path=`${model}/spritesheet.webp`;
+    const rawRoot=`https://raw.githubusercontent.com/${repo?.slice('https://github.com/'.length)}/${commit}/`;
+    return model && typeof repo==='string' && repo.startsWith(`${character.authorUrl}/`) &&
+      earlier.publisher===character.author && earlier.pinnedDocument?.commit===commit &&
+      doc.publication===earlier.url && doc.url===earlier.pinnedDocument.rawUrl &&
+      doc.sha256===earlier.pinnedDocument.sourceSha256 && doc.url.startsWith(rawRoot) &&
+      cover.publication===`${repo}/tree/main/${model}` && cover.sourceUrl===`${repo}/tree/${commit}/${model}` &&
+      folder?.url===cover.sourceUrl && folder.httpStatus===200 && digestPattern.test(folder.sha256) &&
+      Number.isFinite(Date.parse(folder.observedAt)) && Number.isSafeInteger(doc.declaration?.line) &&
+      doc.declaration.line>0 && doc.declaration.text.includes(`(./${path})`) &&
+      source.manifest?.url===`${rawRoot}${model}/pet.json` && source.manifest.httpStatus===200 &&
+      /^[a-f0-9]{40}$/.test(source.manifest.gitBlobSha) && digestPattern.test(source.manifest.sha256) &&
+      source.manifest.spritesheetPath==='spritesheet.webp' && source.manifest.displayName?.toLowerCase()===model &&
+      image.path===path && image.url===rawRoot+path;
+  }
+  if (cover.kind==='creator-sketch') {
+    const repo=earlier.html_url;
+    const original=earlier.files?.find(file=>file.url===image.publication);
+    return cover.sourceUrl===undefined && repo?.startsWith(`${character.authorUrl}/`) && earlier.commit===commit &&
+      doc.publication===cover.publication && cover.publication.startsWith(`${repo}/blob/${commit}/`) &&
+      hasRetainedFile(earlier,[doc.url],doc.sha256,doc.gitBlobSha,true) &&
+      earlier.relations?.some(link=>link.role==='creator-original-artwork' && link.url===image.publication) &&
+      original?.commit===commit && isGithubImagePath(original.path,false) &&
+      image.url===original.rawUrl && image.bytes===original.bytes &&
+      image.sha256===original.sourceSha256 && image.gitBlobSha===original.gitBlobSha &&
+      doc.declaration?.text===`- \`${original.path}\`` && Number.isSafeInteger(doc.declaration.line) &&
+      doc.declaration.line>0 && doc.authorship?.text.includes('original hand-drawn sketch');
+  }
+  return false;
+}
+
+for (const cover of uploadCovers.characterCovers) {
+  const character=chars.find(entry=>entry.id===cover.characterId);
+  if (!character || character.license!=='source-only' || character.preview || character.downloadable ||
+      character.originalPublication!==cover.publication || character.author!==cover.publisher ||
+      coverPublications.has(cover.publication) || cover.imageHttpStatus!==200 ||
+      !digestPattern.test(cover.sha256) || !Number.isFinite(Date.parse(cover.imageObservedAt)) ||
+      ![cover.width,cover.height,cover.bytes].every(value=>Number.isSafeInteger(value)&&value>0) ||
+      !(cover.kind==='linked-project-preview' ? matchesCharacterProjectPreview(cover,character) :
+        await matchesCharacterArtwork(cover,character))) {
+    throw new Error(`Invalid link-only character artwork: ${cover.characterId}`);
+  }
+  coverPublications.add(cover.publication);
+}
+console.log(`Validated ${uploadCovers.characterCovers.length} link-only character artwork sources.`);
+
 for (const link of categoryArtwork.linkedCovers) {
   const record=resources.records.find(r=>r.id===link.target);
   const character=chars.find(c=>c.id===link.character);

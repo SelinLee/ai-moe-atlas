@@ -4,7 +4,9 @@ import { path } from '../lib/paths';
 import { entityName } from '../lib/data';
 import { characterModel } from '../lib/models';
 import { modelText } from '../lib/model-text';
+import { uploadCoverByPublication } from '../lib/upload-covers';
 import Icon from './Icon.astro';
+import UploadCoverLink from './UploadCoverLink.astro';
 const { character:c, lang } = Astro.props;
 const s = t(lang as Locale);
 const model = characterModel(c.id);
@@ -15,5 +17,10 @@ const model = characterModel(c.id);
     {c.preview ? <img src={path(c.preview)} width="512" height="512" alt={c.name[lang]} loading="lazy"/> : <div class="source-art"><Icon name="book" size={38}/><strong>{entityName(c.entity)}</strong><span>{c.author}</span></div>}
     <span class="art-badge">{c.downloadable ? <Icon name="download" size={13}/> : <Icon name="external" size={13}/>} {c.downloadable ? s.downloadable : s.sourceOnly}</span>
   </a>
-  <div class="card-body"><div class="card-title"><h2><a href={path(`${lang}/characters/${c.id}/`)}>{c.name[lang]}</a></h2><span class="model-label">{entityName(c.entity).split(' / ')[0]}</span></div><p>{c.description[lang]}</p><div class="card-meta"><span>{c.official?s.official:s.unofficial} · {s[c.style as 'clay'|'anime'|'pixel'|'mascot']}</span><a href={path(`${lang}/characters/${c.id}/`)} aria-label={`${s.details}: ${c.name[lang]}`}><Icon name="arrow" size={17}/></a></div></div>
+  <div class="card-body">
+    <div class="card-title"><h2><a href={path(`${lang}/characters/${c.id}/`)}>{c.name[lang]}</a></h2><span class="model-label">{entityName(c.entity).split(' / ')[0]}</span></div>
+    <p>{c.description[lang]}</p>
+    {!c.preview && uploadCoverByPublication.has(c.originalPublication) && <div class="file-links"><UploadCoverLink publication={c.originalPublication} lang={lang}/></div>}
+    <div class="card-meta"><span>{c.official?s.official:s.unofficial} · {s[c.style as 'clay'|'anime'|'pixel'|'mascot']}</span><a href={path(`${lang}/characters/${c.id}/`)} aria-label={`${s.details}: ${c.name[lang]}`}><Icon name="arrow" size={17}/></a></div>
+  </div>
 </article>

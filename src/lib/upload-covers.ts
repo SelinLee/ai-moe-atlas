@@ -3,7 +3,7 @@ import type { Locale } from './i18n';
 import { navigation } from './navigation';
 
 export const uploadCoverByPublication = new Map(
-  [...evidence.covers, ...evidence.bilibiliPostImages, ...evidence.githubIssueImages, ...evidence.hatenaPostImages, ...evidence.noteCovers, ...evidence.githubCovers, ...evidence.projectExternalPreviews, ...evidence.steamCovers, ...evidence.youtubeCovers, ...evidence.appleMusicCovers, ...evidence.niconicoCovers, ...evidence.musicPageCovers]
+  [...evidence.covers, ...evidence.bilibiliPostImages, ...evidence.githubIssueImages, ...evidence.hatenaPostImages, ...evidence.noteCovers, ...evidence.githubCovers, ...evidence.projectExternalPreviews, ...evidence.steamCovers, ...evidence.youtubeCovers, ...evidence.appleMusicCovers, ...evidence.niconicoCovers, ...evidence.musicPageCovers, ...evidence.characterCovers]
     .map(cover => [cover.publication, 'linkUrl' in cover ? cover.linkUrl : cover.imageUrl] as const),
 );
 
@@ -14,6 +14,8 @@ export const projectCoverSources = new Map<string, string>([
   ...evidence.githubCovers.flatMap(cover => 'sourceUrl' in cover && cover.sourceUrl
     ? [[cover.publication, cover.sourceUrl] as const] : []),
   ...evidence.bilibiliPostImages.flatMap(cover => 'sourceUrl' in cover && cover.sourceUrl
+    ? [[cover.publication, cover.sourceUrl] as const] : []),
+  ...evidence.characterCovers.flatMap(cover => 'sourceUrl' in cover && cover.sourceUrl
     ? [[cover.publication, cover.sourceUrl] as const] : []),
 ]);
 
@@ -39,7 +41,16 @@ const projectPreviewLabels = {
   'github-linked-theme-preview': 'projectPreview',
 } as const;
 
-type CoverLabel = (typeof projectPreviewLabels)[keyof typeof projectPreviewLabels] | 'postAttachment' | 'releaseCover' | 'projectIcon' | 'characterSheet' | 'sourceArtwork';
+const characterCoverLabels = {
+  'project-sprite-sheet': 'spriteSheet',
+  'creator-article-art': 'sourceArtwork',
+  'creator-sketch': 'originalSketch',
+  'linked-project-preview': 'projectPreview',
+} as const;
+
+type CoverLabel = (typeof projectPreviewLabels)[keyof typeof projectPreviewLabels] |
+  (typeof characterCoverLabels)[keyof typeof characterCoverLabels] |
+  'postAttachment' | 'releaseCover' | 'projectIcon' | 'characterSheet' | 'sourceArtwork';
 
 const coverLabels = new Map<string, CoverLabel>([
   ...[...evidence.bilibiliPostImages, ...evidence.githubIssueImages, ...evidence.hatenaPostImages].map(cover => [cover.publication, 'postAttachment'] as const),
@@ -54,6 +65,7 @@ const coverLabels = new Map<string, CoverLabel>([
   ...evidence.githubCovers.filter(cover => 'kind' in cover && cover.kind === 'source-artwork')
     .map(cover => [cover.publication, 'sourceArtwork'] as const),
   ...evidence.projectExternalPreviews.map(cover => [cover.publication, projectPreviewLabels[cover.sourceKind as keyof typeof projectPreviewLabels]] as const),
+  ...evidence.characterCovers.map(cover => [cover.publication, characterCoverLabels[cover.kind as keyof typeof characterCoverLabels]] as const),
   ...[...evidence.appleMusicCovers, ...evidence.musicPageCovers.filter(cover => cover.coverKind === 'release')]
     .map(cover => [cover.publication, 'releaseCover'] as const),
 ]);
