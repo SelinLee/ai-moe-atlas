@@ -18574,17 +18574,17 @@
       "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Rb1VzfE5H",
       "httpStatus": 200,
       "code": 0,
-      "observedAt": "2026-12-01T08:39:16.741Z",
+      "observedAt": "2026-12-02T07:53:17.177Z",
       "publisherId": 3402435,
       "publisher": "电波扩散",
-      "title": "再见了，Claude",
+      "title": "与Claude大小姐的一日约会",
       "pubdate": 1795928512,
-      "imageUrl": "https://i0.hdslb.com/bfs/archive/367d56724e24d5c142147a0dfd77c2bbe07299e6.jpg",
-      "imageObservedAt": "2026-12-01T08:43:07.041Z",
-      "sha256": "62005907b259688955f3d06a09022c4a00d1092c894db4f3b8d97c2d0fca8062",
-      "bytes": 191491,
-      "width": 1884,
-      "height": 1060
+      "imageUrl": "https://i1.hdslb.com/bfs/archive/3f4f1103398e9803c64de41a85fd4ab9a99d1c5f.jpg",
+      "imageObservedAt": "2026-12-02T07:56:32.958Z",
+      "sha256": "2fd0ccd92b37c29f252e803548542e3dae3e6622cc7d478eafcfd9f4a617b6da",
+      "bytes": 149483,
+      "width": 1920,
+      "height": 1080
     },
     {
       "publication": "https://www.bilibili.com/video/BV1RcyfzQEcH/",
@@ -57599,6 +57599,75 @@
         "path": "content/research/2026-12-02/official-edition-and-character-artwork.json",
         "kind": "browser-metadata-extract",
         "sha256": "754ced11cd94ae5b4704f82217adb1032d4226a3f2dd304267c6f642db59bb57"
+      }
+    },
+    {
+      "publication": "https://anxmusic.lnk.to/AjH3Y4",
+      "sourceUrl": "https://anxmusic.lnk.to/AjH3Y4",
+      "sourceRole": "source-publication",
+      "sourceKind": "publisher-release-cover",
+      "imageUrl": "https://linkstorage.linkfire.com/medialinks/images/31391dba-20f8-4473-9268-85e20a266af9/artwork-440x440.jpg",
+      "publisher": "結束バンド",
+      "title": "忘れてやらない",
+      "httpStatus": 200,
+      "observedAt": "2026-12-02T07:17:52.933Z",
+      "sourceSha256": "28c5aa5f4cfb8925b5028743f0782ab3eea54d01c52ac0e81d1a3d4ef09ed2e0",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-02T07:17:57.714Z",
+      "sha256": "f6b5c6c9f5caef67aeca77527bbc880a49e3ab74dc241cb999ad83f5edea0a21",
+      "width": 440,
+      "height": 440,
+      "bytes": 162336,
+      "previewEvidence": {
+        "path": "content/research/2026-12-02/release-and-original-game-covers.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "3fff5f400b04d308f0fe0b9875878f43d26089d2a01a298279f890f136db7d3e"
+      }
+    },
+    {
+      "publication": "https://majotabi.jp/",
+      "sourceUrl": "https://majotabi.jp/",
+      "sourceRole": "source-publication",
+      "sourceKind": "publisher-release-cover",
+      "imageUrl": "https://majotabi.jp/assets/music/op-b.jpg",
+      "publisher": "魔女の旅々製作委員会",
+      "title": "リテラチュア",
+      "httpStatus": 200,
+      "observedAt": "2026-12-02T07:18:44.050Z",
+      "sourceSha256": "b7c78dce3509c18b827b07392d27966568c91430ba4b32abc1362a4668210e25",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-02T07:18:46.908Z",
+      "sha256": "4866627d78ca7cef00d74aa718d6f9db49766be2f11333d55f1f9d6fc3370389",
+      "width": 800,
+      "height": 792,
+      "bytes": 171352,
+      "previewEvidence": {
+        "path": "content/research/2026-12-02/release-and-original-game-covers.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "3fff5f400b04d308f0fe0b9875878f43d26089d2a01a298279f890f136db7d3e"
+      }
+    },
+    {
+      "publication": "https://chaim-videogames.itch.io/mikun-pop#post-15508543",
+      "sourceUrl": "https://chaim-videogames.itch.io/mikun-pop#post-15508543",
+      "sourceRole": "source-publication",
+      "sourceKind": "publisher-article-image",
+      "imageUrl": "https://img.itch.zone/aW1nLzI0MDI4ODYucG5n/original/Y9QNAW.png",
+      "publisher": "Chaim Vester",
+      "title": "Miku'n POP - Vocaloid by Chaim Vester",
+      "httpStatus": 200,
+      "observedAt": "2026-12-02T07:53:47.054Z",
+      "sourceSha256": "90af5e0000ae5d811010c87ff5bf9979e8d4d3563e533c43ec7db0c798adc6bf",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-02T07:54:20.562Z",
+      "sha256": "0156b247c733e5a3fc7007404afedd12c286f334874f03b0d0d3900a161797fd",
+      "width": 1000,
+      "height": 370,
+      "bytes": 527902,
+      "previewEvidence": {
+        "path": "content/research/2026-12-02/release-and-original-game-covers.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "3fff5f400b04d308f0fe0b9875878f43d26089d2a01a298279f890f136db7d3e"
       }
     }
   ],

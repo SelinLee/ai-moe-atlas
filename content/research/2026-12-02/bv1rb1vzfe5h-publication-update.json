@@ -1,0 +1,71 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1Rb1VzfE5H/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1Rb1VzfE5H",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-02T07:56:32.957Z",
+  "scope": "Bilibili official view and view detail responses agree on the current title, duration, publisher account, publication time and declared image.",
+  "metadata": {
+    "bvid": "BV1Rb1VzfE5H",
+    "title": "与Claude大小姐的一日约会",
+    "owner": {
+      "name": "电波扩散",
+      "mid": 3402435
+    },
+    "pubdate": 1795928512,
+    "duration": 120,
+    "aid": 117697958380966,
+    "cid": 44088101296
+  },
+  "previous": {
+    "evidence": {
+      "path": "content/research/2026-11-29/bv1rb1vzfe5h.json",
+      "sha256": "031ab7853b88cefdc39190395aaa2b078ab11e197b4cc72fef588e8d2504e97c",
+      "kind": "browser-metadata-extract"
+    },
+    "likesEvidence": {
+      "path": "content/research/2026-12-01/bilibili-cumulative-likes-ranked-cover-review-2000.json",
+      "sha256": "fdec5a762a9767ebe718d6c839d937cabcf4b65d44a9bca9cdf9836b692d8441",
+      "kind": "browser-metadata-extract"
+    },
+    "title": "再见了，Claude",
+    "duration": 147,
+    "cover": {
+      "publication": "https://www.bilibili.com/video/BV1Rb1VzfE5H/",
+      "bvid": "BV1Rb1VzfE5H",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Rb1VzfE5H",
+      "httpStatus": 200,
+      "code": 0,
+      "observedAt": "2026-12-01T08:39:16.741Z",
+      "publisherId": 3402435,
+      "publisher": "电波扩散",
+      "title": "再见了，Claude",
+      "pubdate": 1795928512,
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/367d56724e24d5c142147a0dfd77c2bbe07299e6.jpg",
+      "imageObservedAt": "2026-12-01T08:43:07.041Z",
+      "sha256": "62005907b259688955f3d06a09022c4a00d1092c894db4f3b8d97c2d0fca8062",
+      "bytes": 191491,
+      "width": 1884,
+      "height": 1060
+    }
+  },
+  "officialResponse": {
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1Rb1VzfE5H",
+    "httpStatus": 200,
+    "sha256": "1088ebb953070202c248e23a35d1327960abab41feb4360c03ba962e10629f11"
+  },
+  "pageCheck": {
+    "url": "https://www.bilibili.com/video/BV1Rb1VzfE5H/",
+    "publicationPageHttpStatus": 412
+  },
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "cover": {
+    "url": "https://i1.hdslb.com/bfs/archive/3f4f1103398e9803c64de41a85fd4ab9a99d1c5f.jpg",
+    "sha256": "2fd0ccd92b37c29f252e803548542e3dae3e6622cc7d478eafcfd9f4a617b6da",
+    "bytes": 149483,
+    "width": 1920,
+    "height": 1080,
+    "observedAt": "2026-12-02T07:56:32.958Z"
+  }
+}

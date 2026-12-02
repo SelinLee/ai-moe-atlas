@@ -1,0 +1,123 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "scope": "External image links to the official distribution page, the anime edition listed by the production committee, and the original itch.io publisher cover. The itch.io image appears in the game page header. The linked reply concerns sprite use.",
+  "sources": [
+    {
+      "id": "pending-track-never-forget",
+      "publication": "https://anxmusic.lnk.to/AjH3Y4",
+      "publisher": "結束バンド",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-27/pending-track-never-forget.json",
+        "sha256": "fb872e284c06d7157c9fc548a2205cace8f9b3fba2e820b35ab19608a9e4e781",
+        "kind": "browser-metadata-extract"
+      },
+      "kind": "publisher-release-cover",
+      "sourceUrl": "https://anxmusic.lnk.to/AjH3Y4",
+      "sourceRole": "source-publication",
+      "document": {
+        "title": "結束バンド",
+        "httpStatus": 200,
+        "observedAt": "2026-12-02T07:17:52.933Z",
+        "sha256": "28c5aa5f4cfb8925b5028743f0782ab3eea54d01c52ac0e81d1a3d4ef09ed2e0",
+        "observedUrl": "https://anxmusic.lnk.to/AjH3Y4",
+        "url": "https://anxmusic.lnk.to/AjH3Y4"
+      },
+      "image": {
+        "url": "https://linkstorage.linkfire.com/medialinks/images/31391dba-20f8-4473-9268-85e20a266af9/artwork-440x440.jpg",
+        "sha256": "f6b5c6c9f5caef67aeca77527bbc880a49e3ab74dc241cb999ad83f5edea0a21",
+        "width": 440,
+        "height": 440,
+        "bytes": 162336,
+        "httpStatus": 200,
+        "observedAt": "2026-12-02T07:17:57.714Z",
+        "finalUrl": "https://linkstorage.linkfire.com/medialinks/images/31391dba-20f8-4473-9268-85e20a266af9/artwork-440x440.jpg"
+      },
+      "declaration": {
+        "observedSrc": "https://linkstorage.linkfire.com/medialinks/images/31391dba-20f8-4473-9268-85e20a266af9/artwork-440x440.jpg",
+        "track": "忘れてやらない",
+        "releaseText": "結束バンド\n「忘れてやらない」",
+        "kind": "body-image",
+        "url": "https://linkstorage.linkfire.com/medialinks/images/31391dba-20f8-4473-9268-85e20a266af9/artwork-440x440.jpg"
+      }
+    },
+    {
+      "id": "pending-track-literature",
+      "publication": "https://majotabi.jp/",
+      "publisher": "魔女の旅々製作委員会",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-27/pending-track-literature.json",
+        "sha256": "52bbccdac26e413a0e6f69add2e05f93e2da3812b853d595175d2ae51c3d40d6",
+        "kind": "browser-metadata-extract"
+      },
+      "kind": "publisher-release-cover",
+      "sourceUrl": "https://majotabi.jp/",
+      "sourceRole": "source-publication",
+      "document": {
+        "title": "TVアニメ『魔女の旅々』公式サイト",
+        "httpStatus": 200,
+        "observedAt": "2026-12-02T07:18:44.050Z",
+        "sha256": "b7c78dce3509c18b827b07392d27966568c91430ba4b32abc1362a4668210e25",
+        "observedUrl": "https://majotabi.jp/#Music",
+        "url": "https://majotabi.jp/"
+      },
+      "image": {
+        "url": "https://majotabi.jp/assets/music/op-b.jpg",
+        "sha256": "4866627d78ca7cef00d74aa718d6f9db49766be2f11333d55f1f9d6fc3370389",
+        "width": 800,
+        "height": 792,
+        "bytes": 171352,
+        "httpStatus": 200,
+        "observedAt": "2026-12-02T07:18:46.908Z",
+        "finalUrl": "https://majotabi.jp/assets/music/op-b.jpg"
+      },
+      "declaration": {
+        "observedSrc": "./assets/music/op-b.jpg",
+        "track": "リテラチュア",
+        "catalogueNumber": "LACM-24029",
+        "edition": "アニメ盤",
+        "releaseText": "「リテラチュア」\n上田麗奈（ランティス）\nリテラチュア\n[アニメ盤]\nリテラチュア\n[アニメ盤]\n品番：LACM-24029",
+        "kind": "body-image",
+        "url": "https://majotabi.jp/assets/music/op-b.jpg"
+      }
+    },
+    {
+      "id": "mikun-pop-original-sprite-discussion",
+      "publication": "https://chaim-videogames.itch.io/mikun-pop#post-15508543",
+      "publisher": "Chaim Vester",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-27/mikun-pop-original-sprite-discussion.json",
+        "sha256": "b8feaaea28b0dbbda4e0320c57e30157690d5c78abfe22ce9be9c83e4da9515d",
+        "kind": "browser-metadata-extract"
+      },
+      "kind": "publisher-article-image",
+      "sourceUrl": "https://chaim-videogames.itch.io/mikun-pop#post-15508543",
+      "sourceRole": "source-publication",
+      "document": {
+        "title": "Miku'n POP - Vocaloid by Chaim Vester",
+        "httpStatus": 200,
+        "observedAt": "2026-12-02T07:53:47.054Z",
+        "sha256": "90af5e0000ae5d811010c87ff5bf9979e8d4d3563e533c43ec7db0c798adc6bf",
+        "url": "https://chaim-videogames.itch.io/mikun-pop#post-15508543"
+      },
+      "image": {
+        "url": "https://img.itch.zone/aW1nLzI0MDI4ODYucG5n/original/Y9QNAW.png",
+        "sha256": "0156b247c733e5a3fc7007404afedd12c286f334874f03b0d0d3900a161797fd",
+        "observedAt": "2026-12-02T07:54:20.562Z",
+        "httpStatus": 200,
+        "width": 1000,
+        "height": 370,
+        "format": "png",
+        "bytes": 527902,
+        "finalUrl": "https://img.itch.zone/aW1nLzI0MDI4ODYucG5n/original/Y9QNAW.png"
+      },
+      "declaration": {
+        "observedSrc": "https://img.itch.zone/aW1nLzI0MDI4ODYucG5n/original/Y9QNAW.png",
+        "alt": "Miku'n POP - Vocaloid",
+        "withinReply": false,
+        "replyAnchor": "#post-15508543",
+        "kind": "body-image",
+        "url": "https://img.itch.zone/aW1nLzI0MDI4ODYucG5n/original/Y9QNAW.png"
+      }
+    }
+  ]
+}

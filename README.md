@@ -648,6 +648,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 
 为 3 个已收录出处添加配图直链，包括 TBS 公布的《町かどタンジェント》唱片封面、AniTone Music 公布的《S・M・L☆》联动版封面，以及 HoYoverse 的阿蕾奇诺官方角色介绍首图。原榜第 1701–1800 名中，97 条累计点赞已更新，3 条保留上次观测值。17 条候选仍待核实，其中 2 条的平台返回码由 −404 变为 62012。 [配图核验](content/research/2026-12-02/official-edition-and-character-artwork.json) · [点赞快照](content/research/2026-12-02/bilibili-cumulative-likes-ranks-1701-1800.json)
 
+补齐 3 个已有出处的封面，包括结束乐队《忘れてやらない》的发行图、上田丽奈《リテラチュア》的动画版封面，以及 Chaim Vester 原游戏的发布封面。原榜第 1801–2000 名中，198 条更新累计点赞，2 条保留上次观测值，17 条候选仍待核实。电波扩散的同一投稿现题为《与Claude大小姐的一日约会》，已更新封面并保存原题与旧图记录。 [封面核验](content/research/2026-12-02/release-and-original-game-covers.json) · [点赞快照](content/research/2026-12-02/bilibili-cumulative-likes-ranks-1801-2000.json) · [投稿变更](content/research/2026-12-02/bv1rb1vzfe5h-publication-update.json)
+
 新增 LingChat 等 3 个项目，并将棉花糖词条更新到 v1.0.0 的独立渲染舞台。 [LingChat](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#lingchat-interactive-story-companion) · [棉花糖 v1.0.0](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#dsh-desktop-petbox)
 
 新增 8 个桌宠及宿主，复核排名靠前的 15 个项目。Sumikko Mascot、chibi-mcp 和初音未来桌宠均附图件条件。 [Sumikko · 同捆角色条款](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#sumikko-mascot-character-parts) · [chibi-mcp · 角色图条款](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#chibi-mcp-local-machine-mood)

@@ -546,6 +546,9 @@ const publisherArticleImageOrigins = new Map([
   ['https://www.tbs.co.jp', ['https://www.tbs.co.jp']],
   ['https://music.ani-tone.com', ['https://music.ani-tone.com']],
   ['https://genshin.hoyoverse.com', ['https://fastcdn.hoyoverse.com']],
+  ['https://anxmusic.lnk.to', ['https://linkstorage.linkfire.com']],
+  ['https://majotabi.jp', ['https://majotabi.jp']],
+  ['https://chaim-videogames.itch.io', ['https://img.itch.zone']],
 ]);
 
 const publisherReleaseCovers=new Map([
@@ -553,6 +556,8 @@ const publisherReleaseCovers=new Map([
   ['https://yagakimi.com/products/music.html','https://yagakimi.com/assets/music/op.png'],
   ['https://www.tbs.co.jp/anime/machikado/1st/goods/cd.html','https://www.tbs.co.jp/anime/machikado/1st/goods/img/cd_img_01.jpg'],
   ['https://music.ani-tone.com/release/YZPB-5032/','https://music.ani-tone.com/wp/wp-content/uploads/2016/08/YZPB5032X.jpg'],
+  ['https://anxmusic.lnk.to/AjH3Y4','https://linkstorage.linkfire.com/medialinks/images/31391dba-20f8-4473-9268-85e20a266af9/artwork-440x440.jpg'],
+  ['https://majotabi.jp/','https://majotabi.jp/assets/music/op-b.jpg'],
 ]);
 
 function matchesRegisteredVideoCover(cover) {
@@ -730,6 +735,15 @@ async function matchesProjectPublication(cover, record) {
           earlier.title!==source.document.title || !declared?.pathname.startsWith(`/content-v2/hk4e/${article}/`) ||
           declaration?.kind!=='body-image' || declaration.position!==1 || !declaration.sectionText?.trim() ||
           declaration.observedSrc!==cover.imageUrl || source.image.finalUrl!==cover.imageUrl) return false;
+    }
+    if (page?.origin==='https://chaim-videogames.itch.io') {
+      const earlier=await readEvidence(record.evidence,resourceRoot);
+      if (!direct || page.pathname!=='/mikun-pop' || page.hash!=='#post-15508543' ||
+          earlier.authorReply?.url!==record.url || earlier.authorReply.anchorVerified!==true ||
+          earlier.authorReply.title!==source.document.title || declaration?.kind!=='body-image' ||
+          declaration.alt!=="Miku'n POP - Vocaloid" || declaration.withinReply!==false ||
+          declaration.observedSrc!==cover.imageUrl || source.image.finalUrl!==cover.imageUrl ||
+          !/^\/[\w=-]+\/original\/[\w-]+\.png$/.test(declared?.pathname)) return false;
     }
     if (cover.sourceKind==='publisher-model-preview') {
       const earlier=await readEvidence(record.evidence,resourceRoot);
