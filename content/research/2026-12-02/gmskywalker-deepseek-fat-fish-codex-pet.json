@@ -1,0 +1,101 @@
+{
+  "method": "pinned-git-blobs-and-isolated-headless-google-chrome",
+  "url": "https://github.com/gmskywalker/deepseek-fat-fish-codex-pet/blob/277403bcc97e4c23e612c84a27ac4ee81fab99d8/README.md",
+  "publisher": "gmskywalker",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-02T08:30:56.226Z",
+  "commit": "277403bcc97e4c23e612c84a27ac4ee81fab99d8",
+  "pinnedDocument": {
+    "path": "README.md",
+    "url": "https://github.com/gmskywalker/deepseek-fat-fish-codex-pet/blob/277403bcc97e4c23e612c84a27ac4ee81fab99d8/README.md",
+    "rawUrl": "https://raw.githubusercontent.com/gmskywalker/deepseek-fat-fish-codex-pet/277403bcc97e4c23e612c84a27ac4ee81fab99d8/README.md",
+    "commit": "277403bcc97e4c23e612c84a27ac4ee81fab99d8",
+    "sourceSha256": "193f15bbd22b371b3b9a62f5f21ead7b95fba570ec526520514e76b921e86487",
+    "gitBlobSha": "63235f3f3bc736d082c6035528170b77846d17a4",
+    "httpStatus": 200,
+    "bytes": 3806
+  },
+  "files": [
+    {
+      "path": "assets/idle.gif",
+      "url": "https://raw.githubusercontent.com/gmskywalker/deepseek-fat-fish-codex-pet/277403bcc97e4c23e612c84a27ac4ee81fab99d8/assets/idle.gif",
+      "httpStatus": 200,
+      "observedAt": "2026-12-02T09:11:55.681Z",
+      "sha256": "2aac13662dbb1e36d5aa889eb13b1959af4a006c013b3ba807126c2d6a4c89b3",
+      "gitBlobSha": "65f188c424b53dcaa075c69444fe8c4c4a033eb8",
+      "bytes": 206222,
+      "format": "gif",
+      "width": 384,
+      "height": 416,
+      "pages": 6,
+      "publication": "https://github.com/gmskywalker/deepseek-fat-fish-codex-pet/blob/277403bcc97e4c23e612c84a27ac4ee81fab99d8/assets/idle.gif"
+    },
+    {
+      "path": "deepseek-fat-fish/pet.json",
+      "url": "https://raw.githubusercontent.com/gmskywalker/deepseek-fat-fish-codex-pet/277403bcc97e4c23e612c84a27ac4ee81fab99d8/deepseek-fat-fish/pet.json",
+      "httpStatus": 200,
+      "observedAt": "2026-12-02T09:11:49.608Z",
+      "sha256": "eb87d0300b64a160d1b5f916678856fc59c700c4318a1beb347fa4afacfee519",
+      "gitBlobSha": "d801a86c5314bd6867df98b55f9364cbba52f8b6",
+      "bytes": 225,
+      "relevantLines": [],
+      "publication": "https://github.com/gmskywalker/deepseek-fat-fish-codex-pet/blob/277403bcc97e4c23e612c84a27ac4ee81fab99d8/deepseek-fat-fish/pet.json"
+    }
+  ],
+  "repository": {
+    "repository": "gmskywalker/deepseek-fat-fish-codex-pet",
+    "sourceUrl": "https://api.github.com/repos/gmskywalker/deepseek-fat-fish-codex-pet",
+    "publicUrl": "https://github.com/gmskywalker/deepseek-fat-fish-codex-pet",
+    "observedAt": "2026-12-02T09:19:18.671Z",
+    "httpStatus": 200,
+    "sha256": "831710f2e7ccc03de779c9e54cd0aeda74804fc9e5dd4e1ae628f0bdb1ec1adc",
+    "createdAt": "2026-08-12T05:21:05Z",
+    "stars": 97,
+    "archived": false
+  },
+  "readmeMedia": [
+    {
+      "i": 7,
+      "text": "<img src=\"assets/idle.gif\" alt=\"deepseek-fat-fish idle animation\" width=\"170\">"
+    },
+    {
+      "i": 8,
+      "text": "<img src=\"assets/hover.gif\" alt=\"deepseek-fat-fish hover animation\" width=\"170\">"
+    },
+    {
+      "i": 9,
+      "text": "<img src=\"assets/working.gif\" alt=\"deepseek-fat-fish working animation\" width=\"170\">"
+    },
+    {
+      "i": 10,
+      "text": "<img src=\"assets/success.gif\" alt=\"deepseek-fat-fish success animation\" width=\"170\">"
+    },
+    {
+      "i": 17,
+      "text": "| ![Idle](assets/idle.gif) | ![Hover](assets/hover.gif) | ![Working](assets/working.gif) | ![Success](assets/success.gif) |"
+    },
+    {
+      "i": 39,
+      "text": "└── spritesheet.webp"
+    },
+    {
+      "i": 61,
+      "text": "- `deepseek-fat-fish/spritesheet.webp`：Codex V2 无损 RGBA 动画图集。"
+    },
+    {
+      "i": 62,
+      "text": "- `assets/*.gif`：从最终图集直接导出的 README 预览，不参与安装。"
+    }
+  ],
+  "readmeTerms": [
+    {
+      "i": 67,
+      "text": "## Fan Work Notice / 同人作品声明"
+    },
+    {
+      "i": 71,
+      "text": "本项目为非官方、非商业同人桌宠，与 DeepSeek、OpenAI、Codex 及其他权利方无隶属或授权关系。名称、标识及可识别形象的相关权利归各自权利方所有。本仓库仅用于个人桌面定制与技术学习，不授予对任何底层知识产权的商业使用权。"
+    }
+  ],
+  "scope": "Pinned public project documentation and image files checked byte-for-byte. The project code and published executable were not run."
+}

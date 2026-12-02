@@ -1,0 +1,104 @@
+{
+  "method": "pinned-git-blobs-and-isolated-headless-google-chrome",
+  "url": "https://github.com/wraven68/deepseek-harness-pet/blob/727554719360d58c49a16d3f4a4cc736ec95b4d8/README.md",
+  "publisher": "wraven68",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-02T08:30:56.229Z",
+  "commit": "727554719360d58c49a16d3f4a4cc736ec95b4d8",
+  "pinnedDocument": {
+    "path": "README.md",
+    "url": "https://github.com/wraven68/deepseek-harness-pet/blob/727554719360d58c49a16d3f4a4cc736ec95b4d8/README.md",
+    "rawUrl": "https://raw.githubusercontent.com/wraven68/deepseek-harness-pet/727554719360d58c49a16d3f4a4cc736ec95b4d8/README.md",
+    "commit": "727554719360d58c49a16d3f4a4cc736ec95b4d8",
+    "sourceSha256": "8fd8881b09a2022c4b9bb7eb3e40cfc0884bcbf0223431eba248df1795524489",
+    "gitBlobSha": "e950acb62b5300c70d1548c41c07f06611d71343",
+    "httpStatus": 200,
+    "bytes": 2696
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/wraven68/deepseek-harness-pet/727554719360d58c49a16d3f4a4cc736ec95b4d8/LICENSE",
+      "httpStatus": 200,
+      "observedAt": "2026-12-02T09:11:49.468Z",
+      "sha256": "baf4e8b50eed5a94a291f1996a6648f6b2878d26c22c0204f66481585ac8b48a",
+      "gitBlobSha": "47f8fe03c8addb6b656c656e9d9c5936784b1350",
+      "bytes": 1065,
+      "relevantLines": [
+        {
+          "line": 1,
+          "text": "MIT License"
+        },
+        {
+          "line": 8,
+          "text": "to use, copy, modify, merge, publish, distribute, sublicense, and/or sell"
+        }
+      ],
+      "publication": "https://github.com/wraven68/deepseek-harness-pet/blob/727554719360d58c49a16d3f4a4cc736ec95b4d8/LICENSE"
+    },
+    {
+      "path": "ASSET_PLAN.md",
+      "url": "https://raw.githubusercontent.com/wraven68/deepseek-harness-pet/727554719360d58c49a16d3f4a4cc736ec95b4d8/ASSET_PLAN.md",
+      "httpStatus": 200,
+      "observedAt": "2026-12-02T09:11:56.248Z",
+      "sha256": "2b9193cf7d8e3ca8952d56bcd072240a794fb4fd58366b203f4f74d233253d59",
+      "gitBlobSha": "17a6f6b9743f9257d9571c3130616be0786af389",
+      "bytes": 2319,
+      "relevantLines": [],
+      "publication": "https://github.com/wraven68/deepseek-harness-pet/blob/727554719360d58c49a16d3f4a4cc736ec95b4d8/ASSET_PLAN.md"
+    },
+    {
+      "path": "assets/selected/01_idle_open.png",
+      "url": "https://raw.githubusercontent.com/wraven68/deepseek-harness-pet/727554719360d58c49a16d3f4a4cc736ec95b4d8/assets/selected/01_idle_open.png",
+      "sha256": "691758401789a082c7759278fed29769432d4e7d77eeaffb55480e05c3dd879c",
+      "width": 1024,
+      "height": 2048,
+      "bytes": 1989607,
+      "httpStatus": 200,
+      "observedAt": "2026-12-02T09:16:03.472Z",
+      "gitBlobSha": "c2d16cdd17a7c68ddf67c47074d476cecb9d5967",
+      "publication": "https://github.com/wraven68/deepseek-harness-pet/blob/727554719360d58c49a16d3f4a4cc736ec95b4d8/assets/selected/01_idle_open.png"
+    }
+  ],
+  "repository": {
+    "repository": "wraven68/deepseek-harness-pet",
+    "sourceUrl": "https://api.github.com/repos/wraven68/deepseek-harness-pet",
+    "publicUrl": "https://github.com/wraven68/deepseek-harness-pet",
+    "observedAt": "2026-12-02T09:19:22.017Z",
+    "httpStatus": 200,
+    "sha256": "1c830498f798a1beb6b28fe307283e91d8413dc6ce556229566955c361d3ae38",
+    "createdAt": "2026-08-14T17:08:11Z",
+    "stars": 25,
+    "archived": false,
+    "license": "MIT"
+  },
+  "readmeMedia": [],
+  "readmeTerms": [],
+  "selectedTree": {
+    "repository": "wraven68/deepseek-harness-pet",
+    "commit": "727554719360d58c49a16d3f4a4cc736ec95b4d8",
+    "folder": "https://github.com/wraven68/deepseek-harness-pet/tree/727554719360d58c49a16d3f4a4cc736ec95b4d8/assets/selected",
+    "httpStatus": 200,
+    "observedAt": "2026-12-02T09:15:58.986Z",
+    "sha256": "ab267c7eef646c5f688675925602034f5bcf226f96c1886b5cedd5bbac68c4ba",
+    "paths": [
+      "assets/selected/01_idle_open.png",
+      "assets/selected/02_idle_blink.png",
+      "assets/selected/03_working.png",
+      "assets/selected/04_complete.png",
+      "assets/selected/05_resting.png"
+    ],
+    "image": {
+      "path": "assets/selected/01_idle_open.png",
+      "url": "https://raw.githubusercontent.com/wraven68/deepseek-harness-pet/727554719360d58c49a16d3f4a4cc736ec95b4d8/assets/selected/01_idle_open.png",
+      "sha256": "691758401789a082c7759278fed29769432d4e7d77eeaffb55480e05c3dd879c",
+      "width": 1024,
+      "height": 2048,
+      "bytes": 1989607,
+      "httpStatus": 200,
+      "observedAt": "2026-12-02T09:16:03.472Z",
+      "gitBlobSha": "c2d16cdd17a7c68ddf67c47074d476cecb9d5967"
+    }
+  },
+  "scope": "Pinned public project documentation and image files checked byte-for-byte. The project code and published executable were not run."
+}

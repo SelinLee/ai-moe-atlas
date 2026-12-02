@@ -1,0 +1,160 @@
+{
+  "method": "pinned-git-blobs-and-isolated-headless-google-chrome",
+  "url": "https://github.com/fvfpq/deepfish-desktop-pet-android/blob/8bc532801c985819e1efdfb305bd5ecef6baeb83/README.md",
+  "publisher": "fvfpq",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-02T08:30:56.233Z",
+  "commit": "8bc532801c985819e1efdfb305bd5ecef6baeb83",
+  "pinnedDocument": {
+    "path": "README.md",
+    "url": "https://github.com/fvfpq/deepfish-desktop-pet-android/blob/8bc532801c985819e1efdfb305bd5ecef6baeb83/README.md",
+    "rawUrl": "https://raw.githubusercontent.com/fvfpq/deepfish-desktop-pet-android/8bc532801c985819e1efdfb305bd5ecef6baeb83/README.md",
+    "commit": "8bc532801c985819e1efdfb305bd5ecef6baeb83",
+    "sourceSha256": "6b9c4a4c1c009316b776f837c4a53c8d327cc3f196caf3c2f62a22af501760c7",
+    "gitBlobSha": "decdb2413b9618b3315f0f583ca34ade1167cec4",
+    "httpStatus": 200,
+    "bytes": 10163
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/fvfpq/deepfish-desktop-pet-android/8bc532801c985819e1efdfb305bd5ecef6baeb83/LICENSE",
+      "httpStatus": 200,
+      "observedAt": "2026-12-02T09:11:49.159Z",
+      "sha256": "bafd0875fcabab7c8601725db04f5251526701e391394aaa53815633757a357e",
+      "gitBlobSha": "586faabf092a5c37a790bd5a729fff2573cec782",
+      "bytes": 1116,
+      "relevantLines": [
+        {
+          "line": 1,
+          "text": "MIT License"
+        },
+        {
+          "line": 9,
+          "text": "to use, copy, modify, merge, publish, distribute, sublicense, and/or sell"
+        }
+      ],
+      "publication": "https://github.com/fvfpq/deepfish-desktop-pet-android/blob/8bc532801c985819e1efdfb305bd5ecef6baeb83/LICENSE"
+    },
+    {
+      "path": "app/src/main/assets/character.png",
+      "url": "https://raw.githubusercontent.com/fvfpq/deepfish-desktop-pet-android/8bc532801c985819e1efdfb305bd5ecef6baeb83/app/src/main/assets/character.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-02T09:11:49.502Z",
+      "sha256": "0eb377eb3d33dab1cb7cf9c9df770186e7baf1b49b99963be311717a5d734385",
+      "gitBlobSha": "9f7464eeae0b0de11323429c7e677dab619ac83e",
+      "bytes": 148915,
+      "format": "png",
+      "width": 255,
+      "height": 340,
+      "pages": 1,
+      "publication": "https://github.com/fvfpq/deepfish-desktop-pet-android/blob/8bc532801c985819e1efdfb305bd5ecef6baeb83/app/src/main/assets/character.png"
+    },
+    {
+      "path": "app/src/main/assets/frames/frame-neutral.png",
+      "url": "https://raw.githubusercontent.com/fvfpq/deepfish-desktop-pet-android/8bc532801c985819e1efdfb305bd5ecef6baeb83/app/src/main/assets/frames/frame-neutral.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-02T09:11:49.735Z",
+      "sha256": "ffb2db2d0f2de4b59a10bbfeff8ba2de076b410878f2939a4345f0f9eb106e02",
+      "gitBlobSha": "140054c0aaba4937b2c8a88c12cb31a42af16153",
+      "bytes": 491498,
+      "format": "png",
+      "width": 768,
+      "height": 832,
+      "pages": 1,
+      "publication": "https://github.com/fvfpq/deepfish-desktop-pet-android/blob/8bc532801c985819e1efdfb305bd5ecef6baeb83/app/src/main/assets/frames/frame-neutral.png"
+    }
+  ],
+  "repository": {
+    "repository": "fvfpq/deepfish-desktop-pet-android",
+    "sourceUrl": "https://api.github.com/repos/fvfpq/deepfish-desktop-pet-android",
+    "publicUrl": "https://github.com/fvfpq/deepfish-desktop-pet-android",
+    "observedAt": "2026-12-02T09:19:16.651Z",
+    "httpStatus": 200,
+    "sha256": "b7951e8fc9c94f86789050b8052ab3d5d12b5f36bc55f0f4cedead95467166c7",
+    "createdAt": "2026-08-09T04:38:53Z",
+    "stars": 13,
+    "archived": false,
+    "license": "MIT"
+  },
+  "readmeMedia": [
+    {
+      "i": 150,
+      "text": "│     │  ├─ character.png     # 主立绘"
+    }
+  ],
+  "readmeTerms": [
+    {
+      "i": 3,
+      "text": "基于 [deepfish-desktop-pet](https://github.com/Dolphin2026-stl/deepfish-desktop-pet) 移植的 Android 8.0+ 桌宠应用。沿用原项目全部帧动画素材与行为逻辑，使用原生 Kotlin 实现透明悬浮窗桌宠，并扩展了聊天与模型接入能力。"
+    },
+    {
+      "i": 5,
+      "text": "> 社区二创，不隶属于 DeepSeek 官方。角色立绘来自原项目素材，如需公开分发请确认你拥有对应素材的使用与再授权权利。"
+    },
+    {
+      "i": 49,
+      "text": "3. 打开应用，点击「授予悬浮窗权限」，按系统指引完成授权"
+    },
+    {
+      "i": 148,
+      "text": "│     ├─ AndroidManifest.xml  # 权限与组件声明"
+    },
+    {
+      "i": 151,
+      "text": "│     │  └─ frames/           # 31 张整帧 PNG 动画素材"
+    },
+    {
+      "i": 214,
+      "text": "## 许可"
+    },
+    {
+      "i": 216,
+      "text": "- 代码：MIT License（见 `LICENSE`）"
+    },
+    {
+      "i": 217,
+      "text": "- 角色立绘：素材权利归原项目作者，不随源码自动授权"
+    }
+  ],
+  "scope": "Pinned public project documentation and image files checked byte-for-byte. The project code and published executable were not run.",
+  "portraitComparison": {
+    "upstream": "https://github.com/Dolphin2026-stl/deepfish-desktop-pet/blob/770908170a6a0fd765e92102a249d490cf91a275/README.md",
+    "credit": {
+      "line": 3,
+      "text": "基于 [deepfish-desktop-pet](https://github.com/Dolphin2026-stl/deepfish-desktop-pet) 移植的 Android 8.0+ 桌宠应用。沿用原项目全部帧动画素材与行为逻辑，使用原生 Kotlin 实现透明悬浮窗桌宠，并扩展了聊天与模型接入能力。"
+    },
+    "publishedPortrait": {
+      "path": "assets/character.png",
+      "url": "https://raw.githubusercontent.com/Dolphin2026-stl/deepfish-desktop-pet/770908170a6a0fd765e92102a249d490cf91a275/assets/character.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-02T09:11:55.651Z",
+      "sha256": "0eb377eb3d33dab1cb7cf9c9df770186e7baf1b49b99963be311717a5d734385",
+      "gitBlobSha": "9f7464eeae0b0de11323429c7e677dab619ac83e",
+      "bytes": 148915,
+      "format": "png",
+      "width": 255,
+      "height": 340,
+      "pages": 1,
+      "publication": "https://github.com/Dolphin2026-stl/deepfish-desktop-pet/blob/770908170a6a0fd765e92102a249d490cf91a275/assets/character.png"
+    },
+    "portPortrait": {
+      "path": "app/src/main/assets/character.png",
+      "url": "https://raw.githubusercontent.com/fvfpq/deepfish-desktop-pet-android/8bc532801c985819e1efdfb305bd5ecef6baeb83/app/src/main/assets/character.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-02T09:11:49.502Z",
+      "sha256": "0eb377eb3d33dab1cb7cf9c9df770186e7baf1b49b99963be311717a5d734385",
+      "gitBlobSha": "9f7464eeae0b0de11323429c7e677dab619ac83e",
+      "bytes": 148915,
+      "format": "png",
+      "width": 255,
+      "height": 340,
+      "pages": 1,
+      "publication": "https://github.com/fvfpq/deepfish-desktop-pet-android/blob/8bc532801c985819e1efdfb305bd5ecef6baeb83/app/src/main/assets/character.png"
+    },
+    "samePortraitBytes": true,
+    "upstreamIdle": "3588c88035a0b8f9d4e292046f4567ddbcc1abc788b312ac423eec66b336bc79",
+    "portIdle": "ffb2db2d0f2de4b59a10bbfeff8ba2de076b410878f2939a4345f0f9eb106e02",
+    "sameIdleBytes": false
+  }
+}

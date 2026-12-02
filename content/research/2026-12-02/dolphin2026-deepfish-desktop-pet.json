@@ -1,0 +1,113 @@
+{
+  "method": "pinned-git-blobs-and-isolated-headless-google-chrome",
+  "url": "https://github.com/Dolphin2026-stl/deepfish-desktop-pet/blob/770908170a6a0fd765e92102a249d490cf91a275/README.md",
+  "publisher": "Dolphin2026-stl",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-02T09:11:14.097Z",
+  "commit": "770908170a6a0fd765e92102a249d490cf91a275",
+  "pinnedDocument": {
+    "path": "README.md",
+    "url": "https://github.com/Dolphin2026-stl/deepfish-desktop-pet/blob/770908170a6a0fd765e92102a249d490cf91a275/README.md",
+    "rawUrl": "https://raw.githubusercontent.com/Dolphin2026-stl/deepfish-desktop-pet/770908170a6a0fd765e92102a249d490cf91a275/README.md",
+    "commit": "770908170a6a0fd765e92102a249d490cf91a275",
+    "sourceSha256": "482103ed5374921549f1029b262411cdf8c6fc91ea4397b3a6da23b27f0252f3",
+    "gitBlobSha": "a28431d4a557bcec8260bcf0f67510ef81ed7fbd",
+    "httpStatus": 200,
+    "bytes": 7277
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/Dolphin2026-stl/deepfish-desktop-pet/770908170a6a0fd765e92102a249d490cf91a275/LICENSE",
+      "httpStatus": 200,
+      "observedAt": "2026-12-02T09:11:49.482Z",
+      "sha256": "0390bb414690e2e912c30fb92af6a6d79d4b43a5b00e5157ddb42fb9afefc249",
+      "gitBlobSha": "5d4fba669f0941d7d5a712ea9db1aee6b206dca0",
+      "bytes": 1064,
+      "relevantLines": [
+        {
+          "line": 1,
+          "text": "MIT License"
+        },
+        {
+          "line": 8,
+          "text": "to use, copy, modify, merge, publish, distribute, sublicense, and/or sell"
+        }
+      ],
+      "publication": "https://github.com/Dolphin2026-stl/deepfish-desktop-pet/blob/770908170a6a0fd765e92102a249d490cf91a275/LICENSE"
+    },
+    {
+      "path": "assets/character.png",
+      "url": "https://raw.githubusercontent.com/Dolphin2026-stl/deepfish-desktop-pet/770908170a6a0fd765e92102a249d490cf91a275/assets/character.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-02T09:11:55.651Z",
+      "sha256": "0eb377eb3d33dab1cb7cf9c9df770186e7baf1b49b99963be311717a5d734385",
+      "gitBlobSha": "9f7464eeae0b0de11323429c7e677dab619ac83e",
+      "bytes": 148915,
+      "format": "png",
+      "width": 255,
+      "height": 340,
+      "pages": 1,
+      "publication": "https://github.com/Dolphin2026-stl/deepfish-desktop-pet/blob/770908170a6a0fd765e92102a249d490cf91a275/assets/character.png"
+    },
+    {
+      "path": "assets/frames/frame-neutral.png",
+      "url": "https://raw.githubusercontent.com/Dolphin2026-stl/deepfish-desktop-pet/770908170a6a0fd765e92102a249d490cf91a275/assets/frames/frame-neutral.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-02T09:11:50.236Z",
+      "sha256": "3588c88035a0b8f9d4e292046f4567ddbcc1abc788b312ac423eec66b336bc79",
+      "gitBlobSha": "ea27925df21a7b28693d980e7046870fd383a719",
+      "bytes": 285683,
+      "format": "png",
+      "width": 438,
+      "height": 495,
+      "pages": 1,
+      "publication": "https://github.com/Dolphin2026-stl/deepfish-desktop-pet/blob/770908170a6a0fd765e92102a249d490cf91a275/assets/frames/frame-neutral.png"
+    }
+  ],
+  "repository": {
+    "repository": "Dolphin2026-stl/deepfish-desktop-pet",
+    "sourceUrl": "https://api.github.com/repos/Dolphin2026-stl/deepfish-desktop-pet",
+    "publicUrl": "https://github.com/Dolphin2026-stl/deepfish-desktop-pet",
+    "observedAt": "2026-12-02T09:19:11.670Z",
+    "httpStatus": 200,
+    "sha256": "3b77d6e299e0783a2ccd8696a024ab6d95ec0faa7336444f331ff0b989c2204b",
+    "createdAt": "2026-08-06T12:00:14Z",
+    "stars": 12,
+    "archived": false,
+    "license": "MIT"
+  },
+  "readmeMedia": [
+    {
+      "i": 115,
+      "text": "运行时会在 `assets/frames/` 中切换同尺寸、同锚点的透明 PNG，避免表情和道具随姿势发生错位。`frame-neutral.png` 是待机图，`frame-blink.png` 仅闭合双眼用于自然眨眼，`frame-walk.png` 与 `frame-walk-b.png` 组成变速散步循环，其余 `frame-<动作>.png` 对应行为目录中的动作名称。替换角色时应成套重绘这些帧，并保持每张画布尺寸和脚底锚点一致；`assets/character.png` 保留为原始立绘与托盘图标来源。"
+    },
+    {
+      "i": 120,
+      "text": "python scripts\\prepare-generated-frame.py input.jpg assets\\frames\\frame-ciallo.png --alternate-output assets\\frames\\frame-ciallo-b.png"
+    }
+  ],
+  "readmeTerms": [
+    {
+      "i": 5,
+      "text": "> 本项目是社区二创，不隶属于、也不代表 DeepSeek 官方。仓库中的角色立绘来自项目发起者提供的创作素材；如需公开分发，请确认你拥有对应素材的使用与再授权权利。"
+    },
+    {
+      "i": 113,
+      "text": "## 更换角色素材"
+    },
+    {
+      "i": 117,
+      "text": "新动作素材应先生成完整角色白底图，确认脸、双手、头发、裙摆、鲸尾和双脚都完整，再转换为项目帧。开发依赖为 Pillow 和 NumPy："
+    },
+    {
+      "i": 145,
+      "text": "## 许可"
+    },
+    {
+      "i": 147,
+      "text": "源代码使用 [MIT License](./LICENSE)。角色立绘不因源代码许可自动获得再授权；公开发布前请单独确认素材权利。"
+    }
+  ],
+  "scope": "Pinned public project documentation and image files checked byte-for-byte. The project code and published executable were not run."
+}

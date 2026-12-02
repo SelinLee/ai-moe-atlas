@@ -51160,6 +51160,27 @@
         "sha256": "32290022bffc538772400a55f2a07f503ad31568ea5864d25c4052f64792e4cd",
         "kind": "browser-metadata-extract"
       }
+    },
+    {
+      "publication": "https://github.com/gmskywalker/deepseek-fat-fish-codex-pet/blob/277403bcc97e4c23e612c84a27ac4ee81fab99d8/README.md",
+      "commit": "277403bcc97e4c23e612c84a27ac4ee81fab99d8",
+      "publisher": "gmskywalker",
+      "assetPath": "assets/idle.gif",
+      "imageUrl": "https://raw.githubusercontent.com/gmskywalker/deepseek-fat-fish-codex-pet/277403bcc97e4c23e612c84a27ac4ee81fab99d8/assets/idle.gif",
+      "imageGitBlob": "65f188c424b53dcaa075c69444fe8c4c4a033eb8",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-02T09:11:55.681Z",
+      "sha256": "2aac13662dbb1e36d5aa889eb13b1959af4a006c013b3ba807126c2d6a4c89b3",
+      "bytes": 206222,
+      "width": 384,
+      "height": 416,
+      "imageDeclaration": "<img src=\"assets/idle.gif\" alt=\"deepseek-fat-fish idle animation\" width=\"170\">",
+      "kind": "project-preview",
+      "previewEvidence": {
+        "path": "content/research/2026-12-02/pinned-desktop-pet-portraits-and-idle-previews.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "ca25199f32096b932bbe656ffc84773acce50b6342fb6391da835bd4c30d9719"
+      }
     }
   ],
   "steamCovers": [
@@ -57902,6 +57923,98 @@
         "path": "content/research/2026-12-02/project-model-releases-and-archive-sticker-covers.json",
         "kind": "browser-metadata-extract",
         "sha256": "7e97cee53f6576b2e316a8cd0b865ac12b58a19594e3822cf43b674987289b69"
+      }
+    },
+    {
+      "publication": "https://github.com/Dolphin2026-stl/deepfish-desktop-pet/blob/770908170a6a0fd765e92102a249d490cf91a275/README.md",
+      "sourceUrl": "https://github.com/Dolphin2026-stl/deepfish-desktop-pet/blob/770908170a6a0fd765e92102a249d490cf91a275/README.md",
+      "sourceRole": "project-publication",
+      "sourceKind": "pinned-project-artwork",
+      "publisher": "Dolphin2026-stl",
+      "title": "蓝色大肥鱼 · Windows 桌宠",
+      "httpStatus": 200,
+      "observedAt": "2026-12-02T09:11:14.097Z",
+      "sourceSha256": "482103ed5374921549f1029b262411cdf8c6fc91ea4397b3a6da23b27f0252f3",
+      "imageUrl": "https://raw.githubusercontent.com/Dolphin2026-stl/deepfish-desktop-pet/770908170a6a0fd765e92102a249d490cf91a275/assets/character.png",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-02T09:11:55.651Z",
+      "sha256": "0eb377eb3d33dab1cb7cf9c9df770186e7baf1b49b99963be311717a5d734385",
+      "bytes": 148915,
+      "width": 255,
+      "height": 340,
+      "previewEvidence": {
+        "path": "content/research/2026-12-02/pinned-desktop-pet-portraits-and-idle-previews.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "ca25199f32096b932bbe656ffc84773acce50b6342fb6391da835bd4c30d9719"
+      }
+    },
+    {
+      "publication": "https://github.com/fvfpq/deepfish-desktop-pet-android/blob/8bc532801c985819e1efdfb305bd5ecef6baeb83/README.md",
+      "sourceUrl": "https://github.com/Dolphin2026-stl/deepfish-desktop-pet/blob/770908170a6a0fd765e92102a249d490cf91a275/README.md",
+      "sourceRole": "upstream-desktop-project",
+      "sourceKind": "pinned-project-artwork",
+      "publisher": "Dolphin2026-stl",
+      "title": "蓝色大肥鱼 · Android 移植版",
+      "httpStatus": 200,
+      "observedAt": "2026-12-02T09:11:14.097Z",
+      "sourceSha256": "482103ed5374921549f1029b262411cdf8c6fc91ea4397b3a6da23b27f0252f3",
+      "imageUrl": "https://raw.githubusercontent.com/Dolphin2026-stl/deepfish-desktop-pet/770908170a6a0fd765e92102a249d490cf91a275/assets/character.png",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-02T09:11:55.651Z",
+      "sha256": "0eb377eb3d33dab1cb7cf9c9df770186e7baf1b49b99963be311717a5d734385",
+      "bytes": 148915,
+      "width": 255,
+      "height": 340,
+      "previewEvidence": {
+        "path": "content/research/2026-12-02/pinned-desktop-pet-portraits-and-idle-previews.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "ca25199f32096b932bbe656ffc84773acce50b6342fb6391da835bd4c30d9719"
+      }
+    },
+    {
+      "publication": "https://github.com/wraven68/deepseek-harness-pet/blob/727554719360d58c49a16d3f4a4cc736ec95b4d8/README.md",
+      "sourceUrl": "https://github.com/wraven68/deepseek-harness-pet/blob/727554719360d58c49a16d3f4a4cc736ec95b4d8/ASSET_PLAN.md",
+      "sourceRole": "asset-plan",
+      "sourceKind": "generated-project-artwork",
+      "publisher": "wraven68",
+      "title": "大肥鱼 · Windows Harness 任务桌宠",
+      "httpStatus": 200,
+      "observedAt": "2026-12-02T09:11:56.248Z",
+      "sourceSha256": "2b9193cf7d8e3ca8952d56bcd072240a794fb4fd58366b203f4f74d233253d59",
+      "imageUrl": "https://raw.githubusercontent.com/wraven68/deepseek-harness-pet/727554719360d58c49a16d3f4a4cc736ec95b4d8/assets/selected/01_idle_open.png",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-02T09:16:03.472Z",
+      "sha256": "691758401789a082c7759278fed29769432d4e7d77eeaffb55480e05c3dd879c",
+      "bytes": 1989607,
+      "width": 1024,
+      "height": 2048,
+      "previewEvidence": {
+        "path": "content/research/2026-12-02/pinned-desktop-pet-portraits-and-idle-previews.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "ca25199f32096b932bbe656ffc84773acce50b6342fb6391da835bd4c30d9719"
+      }
+    },
+    {
+      "publication": "https://github.com/zuishi2006-pixel/dsh-whale-pet/blob/89e06e73abcb2dbc8e846b449ded33d4970a1173/README.md",
+      "sourceUrl": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/README.md",
+      "sourceRole": "artwork-source",
+      "sourceKind": "pinned-project-artwork",
+      "publisher": "Sutera-Diffusus",
+      "title": "鲸鱼娘 · DSH 网页语音浮层",
+      "httpStatus": 200,
+      "observedAt": "2026-12-02T09:12:36.146Z",
+      "sourceSha256": "d8043df93bce542f84b4dada8e1d807d1055a1137af671f210ac8bd727bf5964",
+      "imageUrl": "https://raw.githubusercontent.com/Sutera-Diffusus/dsh-whale-musume/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-idle-cute.webp",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-02T09:13:58.599Z",
+      "sha256": "4197b84f4d298a5ea02d22c4a92a503ffa0528e62c0bba6c563e481cbe7b8047",
+      "bytes": 191986,
+      "width": 512,
+      "height": 512,
+      "previewEvidence": {
+        "path": "content/research/2026-12-02/pinned-desktop-pet-portraits-and-idle-previews.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "ca25199f32096b932bbe656ffc84773acce50b6342fb6391da835bd4c30d9719"
       }
     }
   ],

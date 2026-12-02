@@ -41,6 +41,8 @@ const projectPreviewLabels = {
   'github-linked-theme-preview': 'projectPreview',
   'upstream-model-cover': 'upstreamModelCover',
   'indexed-archive-sticker': 'archiveImage',
+  'pinned-project-artwork': 'sourceArtwork',
+  'generated-project-artwork': 'generatedArt',
 } as const;
 
 const characterCoverLabels = {

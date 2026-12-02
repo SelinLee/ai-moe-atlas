@@ -1,0 +1,357 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "dolphin2026-deepfish-desktop-pet",
+      "publication": "https://github.com/Dolphin2026-stl/deepfish-desktop-pet/blob/770908170a6a0fd765e92102a249d490cf91a275/README.md",
+      "publisher": "Dolphin2026-stl",
+      "kind": "pinned-project-artwork",
+      "sourceRole": "project-publication",
+      "sourceUrl": "https://github.com/Dolphin2026-stl/deepfish-desktop-pet/blob/770908170a6a0fd765e92102a249d490cf91a275/README.md",
+      "sourcePublisher": "Dolphin2026-stl",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-02/dolphin2026-deepfish-desktop-pet.json",
+        "sha256": "08a86c1cdd99dcd37ff4354e15a378384d8b8b931143e478f8c6bac56f6c00b8",
+        "kind": "browser-metadata-extract"
+      },
+      "sourceEvidence": {
+        "path": "content/research/2026-12-02/dolphin2026-deepfish-desktop-pet.json",
+        "sha256": "08a86c1cdd99dcd37ff4354e15a378384d8b8b931143e478f8c6bac56f6c00b8",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://github.com/Dolphin2026-stl/deepfish-desktop-pet/blob/770908170a6a0fd765e92102a249d490cf91a275/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/Dolphin2026-stl/deepfish-desktop-pet/770908170a6a0fd765e92102a249d490cf91a275/README.md",
+        "path": "README.md",
+        "commit": "770908170a6a0fd765e92102a249d490cf91a275",
+        "httpStatus": 200,
+        "observedAt": "2026-12-02T09:11:14.097Z",
+        "sha256": "482103ed5374921549f1029b262411cdf8c6fc91ea4397b3a6da23b27f0252f3",
+        "gitBlobSha": "a28431d4a557bcec8260bcf0f67510ef81ed7fbd",
+        "declaration": {
+          "line": 115,
+          "text": "运行时会在 `assets/frames/` 中切换同尺寸、同锚点的透明 PNG，避免表情和道具随姿势发生错位。`frame-neutral.png` 是待机图，`frame-blink.png` 仅闭合双眼用于自然眨眼，`frame-walk.png` 与 `frame-walk-b.png` 组成变速散步循环，其余 `frame-<动作>.png` 对应行为目录中的动作名称。替换角色时应成套重绘这些帧，并保持每张画布尺寸和脚底锚点一致；`assets/character.png` 保留为原始立绘与托盘图标来源。"
+        }
+      },
+      "image": {
+        "path": "assets/character.png",
+        "url": "https://raw.githubusercontent.com/Dolphin2026-stl/deepfish-desktop-pet/770908170a6a0fd765e92102a249d490cf91a275/assets/character.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-02T09:11:55.651Z",
+        "sha256": "0eb377eb3d33dab1cb7cf9c9df770186e7baf1b49b99963be311717a5d734385",
+        "gitBlobSha": "9f7464eeae0b0de11323429c7e677dab619ac83e",
+        "bytes": 148915,
+        "format": "png",
+        "width": 255,
+        "height": 340,
+        "pages": 1,
+        "publication": "https://github.com/Dolphin2026-stl/deepfish-desktop-pet/blob/770908170a6a0fd765e92102a249d490cf91a275/assets/character.png"
+      }
+    },
+    {
+      "id": "fvfpq-deepfish-android-port",
+      "publication": "https://github.com/fvfpq/deepfish-desktop-pet-android/blob/8bc532801c985819e1efdfb305bd5ecef6baeb83/README.md",
+      "publisher": "fvfpq",
+      "kind": "pinned-project-artwork",
+      "sourceRole": "upstream-desktop-project",
+      "sourceUrl": "https://github.com/Dolphin2026-stl/deepfish-desktop-pet/blob/770908170a6a0fd765e92102a249d490cf91a275/README.md",
+      "sourcePublisher": "Dolphin2026-stl",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-02/fvfpq-deepfish-android-port.json",
+        "sha256": "0a03cbd257ccf20a9915cefd12770446d49ae5956858894321e176da38068dc0",
+        "kind": "browser-metadata-extract"
+      },
+      "sourceEvidence": {
+        "path": "content/research/2026-12-02/dolphin2026-deepfish-desktop-pet.json",
+        "sha256": "08a86c1cdd99dcd37ff4354e15a378384d8b8b931143e478f8c6bac56f6c00b8",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://github.com/Dolphin2026-stl/deepfish-desktop-pet/blob/770908170a6a0fd765e92102a249d490cf91a275/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/Dolphin2026-stl/deepfish-desktop-pet/770908170a6a0fd765e92102a249d490cf91a275/README.md",
+        "path": "README.md",
+        "commit": "770908170a6a0fd765e92102a249d490cf91a275",
+        "httpStatus": 200,
+        "observedAt": "2026-12-02T09:11:14.097Z",
+        "sha256": "482103ed5374921549f1029b262411cdf8c6fc91ea4397b3a6da23b27f0252f3",
+        "gitBlobSha": "a28431d4a557bcec8260bcf0f67510ef81ed7fbd",
+        "declaration": {
+          "line": 115,
+          "text": "运行时会在 `assets/frames/` 中切换同尺寸、同锚点的透明 PNG，避免表情和道具随姿势发生错位。`frame-neutral.png` 是待机图，`frame-blink.png` 仅闭合双眼用于自然眨眼，`frame-walk.png` 与 `frame-walk-b.png` 组成变速散步循环，其余 `frame-<动作>.png` 对应行为目录中的动作名称。替换角色时应成套重绘这些帧，并保持每张画布尺寸和脚底锚点一致；`assets/character.png` 保留为原始立绘与托盘图标来源。"
+        }
+      },
+      "image": {
+        "path": "assets/character.png",
+        "url": "https://raw.githubusercontent.com/Dolphin2026-stl/deepfish-desktop-pet/770908170a6a0fd765e92102a249d490cf91a275/assets/character.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-02T09:11:55.651Z",
+        "sha256": "0eb377eb3d33dab1cb7cf9c9df770186e7baf1b49b99963be311717a5d734385",
+        "gitBlobSha": "9f7464eeae0b0de11323429c7e677dab619ac83e",
+        "bytes": 148915,
+        "format": "png",
+        "width": 255,
+        "height": 340,
+        "pages": 1,
+        "publication": "https://github.com/Dolphin2026-stl/deepfish-desktop-pet/blob/770908170a6a0fd765e92102a249d490cf91a275/assets/character.png"
+      },
+      "copy": {
+        "file": {
+          "path": "app/src/main/assets/character.png",
+          "url": "https://raw.githubusercontent.com/fvfpq/deepfish-desktop-pet-android/8bc532801c985819e1efdfb305bd5ecef6baeb83/app/src/main/assets/character.png",
+          "httpStatus": 200,
+          "observedAt": "2026-12-02T09:11:49.502Z",
+          "sha256": "0eb377eb3d33dab1cb7cf9c9df770186e7baf1b49b99963be311717a5d734385",
+          "gitBlobSha": "9f7464eeae0b0de11323429c7e677dab619ac83e",
+          "bytes": 148915,
+          "format": "png",
+          "width": 255,
+          "height": 340,
+          "pages": 1,
+          "publication": "https://github.com/fvfpq/deepfish-desktop-pet-android/blob/8bc532801c985819e1efdfb305bd5ecef6baeb83/app/src/main/assets/character.png"
+        },
+        "document": {
+          "url": "https://github.com/fvfpq/deepfish-desktop-pet-android/blob/8bc532801c985819e1efdfb305bd5ecef6baeb83/README.md",
+          "rawUrl": "https://raw.githubusercontent.com/fvfpq/deepfish-desktop-pet-android/8bc532801c985819e1efdfb305bd5ecef6baeb83/README.md",
+          "path": "README.md",
+          "commit": "8bc532801c985819e1efdfb305bd5ecef6baeb83",
+          "httpStatus": 200,
+          "observedAt": "2026-12-02T08:30:56.233Z",
+          "sha256": "6b9c4a4c1c009316b776f837c4a53c8d327cc3f196caf3c2f62a22af501760c7",
+          "gitBlobSha": "decdb2413b9618b3315f0f583ca34ade1167cec4",
+          "declaration": {
+            "line": 3,
+            "text": "基于 [deepfish-desktop-pet](https://github.com/Dolphin2026-stl/deepfish-desktop-pet) 移植的 Android 8.0+ 桌宠应用。沿用原项目全部帧动画素材与行为逻辑，使用原生 Kotlin 实现透明悬浮窗桌宠，并扩展了聊天与模型接入能力。"
+          }
+        },
+        "declaredFile": {
+          "line": 150,
+          "text": "│     │  ├─ character.png     # 主立绘"
+        }
+      }
+    },
+    {
+      "id": "wraven68-deepseek-harness-pet",
+      "publication": "https://github.com/wraven68/deepseek-harness-pet/blob/727554719360d58c49a16d3f4a4cc736ec95b4d8/README.md",
+      "publisher": "wraven68",
+      "kind": "generated-project-artwork",
+      "sourceRole": "asset-plan",
+      "sourceUrl": "https://github.com/wraven68/deepseek-harness-pet/blob/727554719360d58c49a16d3f4a4cc736ec95b4d8/ASSET_PLAN.md",
+      "sourcePublisher": "wraven68",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-02/wraven68-deepseek-harness-pet.json",
+        "sha256": "112fc1bb21f428460c097e32bd8d3570d3f854b1fb609b5539512c3996e8ccc9",
+        "kind": "browser-metadata-extract"
+      },
+      "sourceEvidence": {
+        "path": "content/research/2026-12-02/wraven68-deepseek-harness-pet.json",
+        "sha256": "112fc1bb21f428460c097e32bd8d3570d3f854b1fb609b5539512c3996e8ccc9",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://github.com/wraven68/deepseek-harness-pet/blob/727554719360d58c49a16d3f4a4cc736ec95b4d8/ASSET_PLAN.md",
+        "rawUrl": "https://raw.githubusercontent.com/wraven68/deepseek-harness-pet/727554719360d58c49a16d3f4a4cc736ec95b4d8/ASSET_PLAN.md",
+        "path": "ASSET_PLAN.md",
+        "sha256": "2b9193cf7d8e3ca8952d56bcd072240a794fb4fd58366b203f4f74d233253d59",
+        "gitBlobSha": "17a6f6b9743f9257d9571c3130616be0786af389",
+        "httpStatus": 200,
+        "observedAt": "2026-12-02T09:11:56.248Z",
+        "commit": "727554719360d58c49a16d3f4a4cc736ec95b4d8",
+        "declaration": {
+          "line": 18,
+          "text": "| `01_idle_open` | 无活跃任务 | 温和微笑，正面轻站 | 主待机图，做轻微漂浮与呼吸缩放 |"
+        }
+      },
+      "image": {
+        "path": "assets/selected/01_idle_open.png",
+        "url": "https://raw.githubusercontent.com/wraven68/deepseek-harness-pet/727554719360d58c49a16d3f4a4cc736ec95b4d8/assets/selected/01_idle_open.png",
+        "sha256": "691758401789a082c7759278fed29769432d4e7d77eeaffb55480e05c3dd879c",
+        "width": 1024,
+        "height": 2048,
+        "bytes": 1989607,
+        "httpStatus": 200,
+        "observedAt": "2026-12-02T09:16:03.472Z",
+        "gitBlobSha": "c2d16cdd17a7c68ddf67c47074d476cecb9d5967",
+        "publication": "https://github.com/wraven68/deepseek-harness-pet/blob/727554719360d58c49a16d3f4a4cc736ec95b4d8/assets/selected/01_idle_open.png"
+      },
+      "generated": {
+        "selection": {
+          "line": 38,
+          "text": "先用同一张用户参考图做单参考编辑，依次生成 5 个状态。生成完统一目检；合格图会复制到 `assets/selected`，代码阶段只读取该目录。"
+        },
+        "tree": {
+          "repository": "wraven68/deepseek-harness-pet",
+          "commit": "727554719360d58c49a16d3f4a4cc736ec95b4d8",
+          "folder": "https://github.com/wraven68/deepseek-harness-pet/tree/727554719360d58c49a16d3f4a4cc736ec95b4d8/assets/selected",
+          "httpStatus": 200,
+          "observedAt": "2026-12-02T09:15:58.986Z",
+          "sha256": "ab267c7eef646c5f688675925602034f5bcf226f96c1886b5cedd5bbac68c4ba",
+          "paths": [
+            "assets/selected/01_idle_open.png",
+            "assets/selected/02_idle_blink.png",
+            "assets/selected/03_working.png",
+            "assets/selected/04_complete.png",
+            "assets/selected/05_resting.png"
+          ],
+          "image": {
+            "path": "assets/selected/01_idle_open.png",
+            "url": "https://raw.githubusercontent.com/wraven68/deepseek-harness-pet/727554719360d58c49a16d3f4a4cc736ec95b4d8/assets/selected/01_idle_open.png",
+            "sha256": "691758401789a082c7759278fed29769432d4e7d77eeaffb55480e05c3dd879c",
+            "width": 1024,
+            "height": 2048,
+            "bytes": 1989607,
+            "httpStatus": 200,
+            "observedAt": "2026-12-02T09:16:03.472Z",
+            "gitBlobSha": "c2d16cdd17a7c68ddf67c47074d476cecb9d5967"
+          }
+        }
+      }
+    },
+    {
+      "id": "zui-dsh-whale-overlay",
+      "publication": "https://github.com/zuishi2006-pixel/dsh-whale-pet/blob/89e06e73abcb2dbc8e846b449ded33d4970a1173/README.md",
+      "publisher": "zuishi2006-pixel",
+      "kind": "pinned-project-artwork",
+      "sourceRole": "artwork-source",
+      "sourceUrl": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/README.md",
+      "sourcePublisher": "Sutera-Diffusus",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-08/zui-dsh-whale-overlay.json",
+        "sha256": "1bb79c3d42b279ec7ce704e4ba903120658ff97c30a86f674a7aff9ca2e9e6f2",
+        "kind": "browser-metadata-extract"
+      },
+      "sourceEvidence": {
+        "path": "content/research/2026-11-08/dsh-whale-musume.json",
+        "sha256": "4089ff85c5fd9e818acd6d679cca9b553acf114137313ba7d34a685b6c927746",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/Sutera-Diffusus/dsh-whale-musume/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/README.md",
+        "path": "README.md",
+        "sha256": "d8043df93bce542f84b4dada8e1d807d1055a1137af671f210ac8bd727bf5964",
+        "gitBlobSha": "c25477b10fc313eb89cfe857037adbf098bc839e",
+        "httpStatus": 200,
+        "observedAt": "2026-12-02T09:12:36.146Z",
+        "commit": "df31dd9c3e8cd8d7b371930deb928bba6b1988c6",
+        "declaration": {
+          "line": 200,
+          "text": "- **无构建步骤**：仓库里的 `assets/` 就是运行产物，装入即用\r"
+        }
+      },
+      "image": {
+        "url": "https://raw.githubusercontent.com/Sutera-Diffusus/dsh-whale-musume/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-idle-cute.webp",
+        "path": "assets/generated/dsh-whale-state-idle-cute.webp",
+        "sha256": "4197b84f4d298a5ea02d22c4a92a503ffa0528e62c0bba6c563e481cbe7b8047",
+        "httpStatus": 200,
+        "observedAt": "2026-12-02T09:13:58.599Z",
+        "bytes": 191986,
+        "width": 512,
+        "height": 512,
+        "blob": "70591576c021b25f79e6ede7602231d9ae2c229d",
+        "downstream": "assets/dsh-whale-state-idle-cute.webp",
+        "gitBlobSha": "70591576c021b25f79e6ede7602231d9ae2c229d"
+      },
+      "tree": {
+        "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/tree/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated",
+        "httpStatus": 200,
+        "sha256": "eaaa6c937d800cf1586619c7060f33958faa4107a7482cab7ee2913ebbf34c75",
+        "asset": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-idle-cute.webp"
+      },
+      "copy": {
+        "file": {
+          "path": "assets/dsh-whale-state-idle-cute.webp",
+          "url": "https://raw.githubusercontent.com/zuishi2006-pixel/dsh-whale-pet/89e06e73abcb2dbc8e846b449ded33d4970a1173/assets/dsh-whale-state-idle-cute.webp",
+          "httpStatus": 200,
+          "observedAt": "2026-12-02T09:12:36.822Z",
+          "sha256": "4197b84f4d298a5ea02d22c4a92a503ffa0528e62c0bba6c563e481cbe7b8047",
+          "gitBlobSha": "70591576c021b25f79e6ede7602231d9ae2c229d",
+          "width": 512,
+          "height": 512,
+          "bytes": 191986
+        },
+        "document": {
+          "url": "https://github.com/zuishi2006-pixel/dsh-whale-pet/blob/89e06e73abcb2dbc8e846b449ded33d4970a1173/README.md",
+          "rawUrl": "https://raw.githubusercontent.com/zuishi2006-pixel/dsh-whale-pet/89e06e73abcb2dbc8e846b449ded33d4970a1173/README.md",
+          "path": "README.md",
+          "sha256": "3f55fafbfab22178111567e29aa6ac70cc5d6f5f5e0e00e0945ab04072b5cb6b",
+          "gitBlobSha": "d02e5fa38209223519a46560841686c5ee040a72",
+          "httpStatus": 200,
+          "observedAt": "2026-12-02T09:12:36.024Z",
+          "commit": "89e06e73abcb2dbc8e846b449ded33d4970a1173",
+          "declaration": {
+            "line": 15,
+            "text": "- 立绘素材取自 DeepSeek 社区开源项目 [dsh-whale-musume](https://github.com/Sutera-Diffusus/dsh-whale-musume)（MIT License），不自行重新设计形象。"
+          }
+        },
+        "notice": {
+          "url": "https://github.com/zuishi2006-pixel/dsh-whale-pet/blob/89e06e73abcb2dbc8e846b449ded33d4970a1173/NOTICE",
+          "rawUrl": "https://raw.githubusercontent.com/zuishi2006-pixel/dsh-whale-pet/89e06e73abcb2dbc8e846b449ded33d4970a1173/NOTICE",
+          "path": "NOTICE",
+          "sha256": "9521e459beff487fcb70b43f716a22af4ec9b56896ccf3d1e109fdd27752ea72",
+          "gitBlobSha": "f75e74e737c22c65b16b04ca5dba38e3f6c22459",
+          "httpStatus": 200,
+          "observedAt": "2026-12-02T09:12:36.086Z",
+          "commit": "89e06e73abcb2dbc8e846b449ded33d4970a1173",
+          "declaration": {
+            "line": 12,
+            "text": "   本插件仅复用其鲸鱼娘立绘（assets/generated/dsh-whale-state-*.webp），"
+          }
+        },
+        "runtime": {
+          "url": "https://github.com/zuishi2006-pixel/dsh-whale-pet/blob/89e06e73abcb2dbc8e846b449ded33d4970a1173/lib/client.js",
+          "rawUrl": "https://raw.githubusercontent.com/zuishi2006-pixel/dsh-whale-pet/89e06e73abcb2dbc8e846b449ded33d4970a1173/lib/client.js",
+          "path": "lib/client.js",
+          "sha256": "3184f5ae906a350ed2b8ba801659c708c7aa43e6f3ec45daf0b6201f70b6deab",
+          "gitBlobSha": "f97b3ae975c307b3a3bed0992b5ca5e3ec94416f",
+          "httpStatus": 200,
+          "observedAt": "2026-12-02T09:12:36.062Z",
+          "commit": "89e06e73abcb2dbc8e846b449ded33d4970a1173",
+          "declaration": {
+            "line": 30,
+            "text": "      idle: ASSET + \"dsh-whale-state-idle-cute.webp\","
+          }
+        }
+      }
+    }
+  ],
+  "projects": [
+    {
+      "id": "gmskywalker-deepseek-fat-fish-codex-pet",
+      "publication": "https://github.com/gmskywalker/deepseek-fat-fish-codex-pet/blob/277403bcc97e4c23e612c84a27ac4ee81fab99d8/README.md",
+      "publisher": "gmskywalker",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-02/gmskywalker-deepseek-fat-fish-codex-pet.json",
+        "sha256": "6316691d4ac5381fa6857aa6b164a08519d72e89ed505e74203f1d7901de3c96",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://github.com/gmskywalker/deepseek-fat-fish-codex-pet/blob/277403bcc97e4c23e612c84a27ac4ee81fab99d8/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/gmskywalker/deepseek-fat-fish-codex-pet/277403bcc97e4c23e612c84a27ac4ee81fab99d8/README.md",
+        "commit": "277403bcc97e4c23e612c84a27ac4ee81fab99d8",
+        "path": "README.md",
+        "httpStatus": 200,
+        "sha256": "193f15bbd22b371b3b9a62f5f21ead7b95fba570ec526520514e76b921e86487",
+        "gitBlobSha": "63235f3f3bc736d082c6035528170b77846d17a4"
+      },
+      "declaration": {
+        "line": 7,
+        "text": "<img src=\"assets/idle.gif\" alt=\"deepseek-fat-fish idle animation\" width=\"170\">"
+      },
+      "image": {
+        "path": "assets/idle.gif",
+        "url": "https://raw.githubusercontent.com/gmskywalker/deepseek-fat-fish-codex-pet/277403bcc97e4c23e612c84a27ac4ee81fab99d8/assets/idle.gif",
+        "httpStatus": 200,
+        "observedAt": "2026-12-02T09:11:55.681Z",
+        "sha256": "2aac13662dbb1e36d5aa889eb13b1959af4a006c013b3ba807126c2d6a4c89b3",
+        "gitBlobSha": "65f188c424b53dcaa075c69444fe8c4c4a033eb8",
+        "bytes": 206222,
+        "format": "gif",
+        "width": 384,
+        "height": 416,
+        "pages": 6,
+        "publication": "https://github.com/gmskywalker/deepseek-fat-fish-codex-pet/blob/277403bcc97e4c23e612c84a27ac4ee81fab99d8/assets/idle.gif"
+      }
+    }
+  ]
+}

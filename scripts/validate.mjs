@@ -744,6 +744,81 @@ function matchesIndexedArchiveSticker(cover, record, source, earlier) {
     credit.text.includes('selfMade: true') && credit.text.includes('CC BY-NC-SA 4.0');
 }
 
+async function matchesPinnedProjectArtwork(cover, record, source, evidence) {
+  const { document, image, copy, generated, tree }=source;
+  const derived=cover.sourceKind==='generated-project-artwork';
+  const origin=derived ? record : recordsByUrl.get(cover.sourceUrl);
+  const sourcePin=cover.sourceUrl.match(/^https:\/\/github\.com\/([\w.-]+\/[\w.-]+)\/blob\/([a-f0-9]{40})\/(README|ASSET_PLAN)\.md$/);
+  const projectPin=record.url.match(/^https:\/\/github\.com\/([\w.-]+\/[\w.-]+)\/blob\/([a-f0-9]{40})\/README\.md$/);
+  if (evidence.method!=='isolated-headless-google-chrome' || evidence.usage!=='external-link-only' ||
+      source.id!==record.id || record.usage!=='source-only' || source.sourceRole!==cover.sourceRole ||
+      source.earlierEvidence?.path!==record.evidence.path || source.earlierEvidence.sha256!==record.evidence.sha256 ||
+      !origin || origin.publisher!==cover.publisher || origin.publisher!==source.sourcePublisher ||
+      source.sourceEvidence?.path!==origin.evidence.path || source.sourceEvidence.sha256!==origin.evidence.sha256 ||
+      !sourcePin || !projectPin || document.url!==cover.sourceUrl || document.commit!==sourcePin[2] ||
+      document.httpStatus!==cover.httpStatus || document.observedAt!==cover.observedAt ||
+      image.httpStatus!==cover.imageHttpStatus || image.observedAt!==cover.imageObservedAt ||
+      image.width!==cover.width || image.height!==cover.height || !isGithubImagePath(image.path,false) ||
+      !/^[a-f0-9]{40}$/.test(image.gitBlobSha)) return false;
+  const [,repo,commit,docName]=sourcePin;
+  const sourceRaw=`https://raw.githubusercontent.com/${repo}/${commit}/`;
+  const sourceBlob=`https://github.com/${repo}/blob/${commit}/`;
+  const observedSource=await readEvidence(origin.evidence,resourceRoot);
+  const cites=(row,text)=>Number.isSafeInteger(row?.line) && row.line>0 && row.text?.includes(text);
+  if (document.path!==`${docName}.md` || document.rawUrl!==sourceRaw+document.path ||
+      image.url!==sourceRaw+image.path || !/^[a-f0-9]{40}$/.test(document.gitBlobSha) ||
+      !hasRetainedFile(observedSource,[document.rawUrl],document.sha256,document.gitBlobSha)) return false;
+  const retainedImage=hasRetainedFile(observedSource,[image.url],image.sha256,image.gitBlobSha,true);
+  if (derived) {
+    const selection=generated?.tree;
+    const selected=selection?.image;
+    return cover.sourceRole==='asset-plan' && docName==='ASSET_PLAN' && repo===projectPin[1] && commit===projectPin[2] &&
+      retainedImage && image.path==='assets/selected/01_idle_open.png' &&
+      cites(document.declaration,'`01_idle_open`') && cites(generated.selection,'参考图') &&
+      cites(generated.selection,'assets/selected') &&
+      selection.folder===`https://github.com/${repo}/tree/${commit}/assets/selected` && selection.commit===commit &&
+      selection.httpStatus===200 && digestPattern.test(selection.sha256) && selection.paths.includes(image.path) &&
+      selected?.url===image.url && selected.sha256===image.sha256 && selected.gitBlobSha===image.gitBlobSha;
+  }
+  if (docName!=='README') return false;
+  if (cover.sourceRole==='project-publication') {
+    return origin===record && retainedImage && cites(document.declaration,`\`${image.path}\``);
+  }
+  if (origin===record || !copy?.file || !copy.document) return false;
+  const earlier=await readEvidence(record.evidence,resourceRoot);
+  const localRaw=`https://raw.githubusercontent.com/${projectPin[1]}/${projectPin[2]}/`;
+  const localBlob=`https://github.com/${projectPin[1]}/blob/${projectPin[2]}/`;
+  const localFile=copy.file;
+  if (copy.document.url!==record.url || copy.document.rawUrl!==localRaw+'README.md' ||
+      copy.document.commit!==projectPin[2] || copy.document.httpStatus!==200 ||
+      !/^[a-f0-9]{40}$/.test(copy.document.gitBlobSha) ||
+      !hasRetainedFile(earlier,[copy.document.rawUrl],copy.document.sha256,copy.document.gitBlobSha) ||
+      !cites(copy.document.declaration,`https://github.com/${repo}`) ||
+      !isGithubImagePath(localFile.path,false) || localFile.url!==localRaw+localFile.path || localFile.httpStatus!==200 ||
+      !['sha256','gitBlobSha','bytes','width','height'].every(field=>localFile[field]===image[field])) return false;
+  if (cover.sourceRole==='upstream-desktop-project') {
+    const comparison=earlier.portraitComparison;
+    return retainedImage && cites(document.declaration,`\`${image.path}\``) &&
+      cites(copy.declaredFile,localFile.path.split('/').at(-1)) &&
+      hasRetainedFile(earlier,[localFile.url],image.sha256,image.gitBlobSha,true) && comparison?.upstream===origin.url &&
+      comparison.samePortraitBytes===true && comparison.sameIdleBytes===false && comparison.upstreamIdle!==comparison.portIdle;
+  }
+  if (cover.sourceRole!=='artwork-source') return false;
+  const filename=image.path.split('/').at(-1);
+  const notice=copy.notice;
+  const runtime=copy.runtime;
+  return tree?.url===`https://github.com/${repo}/tree/${commit}/assets/generated` && tree.httpStatus===200 &&
+    digestPattern.test(tree.sha256) && tree.asset===sourceBlob+image.path &&
+    image.path===`assets/generated/${filename}` && localFile.path===`assets/${filename}` &&
+    notice?.rawUrl===localRaw+'NOTICE' && notice.httpStatus===200 &&
+    /^[a-f0-9]{40}$/.test(notice.gitBlobSha) && hasRetainedFile(earlier,[notice.rawUrl],notice.sha256,notice.gitBlobSha) &&
+    record.relations.some(link=>link.url===localBlob+'NOTICE' && link.role==='asset-notice') &&
+    cites(notice.declaration,'assets/generated/dsh-whale-state-*.webp') &&
+    runtime?.rawUrl===localRaw+'lib/client.js' && runtime.httpStatus===200 &&
+    /^[a-f0-9]{40}$/.test(runtime.gitBlobSha) && digestPattern.test(runtime.sha256) &&
+    cites(runtime.declaration,`idle: ASSET + "${filename}"`);
+}
+
 async function matchesProjectPublication(cover, record) {
   const evidence=await readEvidence(cover.previewEvidence,resourceRoot);
   const source=evidence.sources.find(row=>row.publication===record.url);
@@ -754,6 +829,9 @@ async function matchesProjectPublication(cover, record) {
   if (cover.sourceKind==='pinned-gallery-image') return matchesPinnedGalleryImage(cover,record,source);
   if (cover.sourceKind==='direct-artwork-file') return matchesDirectArtworkFile(cover,record,source);
   if (cover.sourceKind==='pixiv-publisher-preview') return matchesPixivPublisherPreview(cover,record,source);
+  if (['pinned-project-artwork','generated-project-artwork'].includes(cover.sourceKind)) {
+    return matchesPinnedProjectArtwork(cover,record,source,evidence);
+  }
   if (['upstream-model-cover','indexed-archive-sticker'].includes(cover.sourceKind)) {
     const { document, image, earlierEvidence }=source;
     if (evidence.method!=='isolated-headless-google-chrome' || evidence.usage!=='external-link-only' ||
@@ -1178,7 +1256,7 @@ for (const cover of uploadCovers.projectExternalPreviews) {
     }
   } else if (['publisher-article-image','publisher-release-cover','publisher-model-preview','pixiv-publisher-preview','creator-video-cover','collection-video-cover','bilibili-season-cover','archive-publication-image','pinned-gallery-image','direct-artwork-file','itch-page','github-readme-image','github-release-image','creator-published-demo',
       'creator-published-opening-artwork','host-published-idle-animation','github-linked-theme-preview','upstream-model-cover',
-      'indexed-archive-sticker'].includes(cover.sourceKind)) {
+      'indexed-archive-sticker','pinned-project-artwork','generated-project-artwork'].includes(cover.sourceKind)) {
     if (!await matchesProjectPublication(cover,record)) {
       throw new Error('Project preview differs from its retained publication: '+cover.publication);
     }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "scope": "source-metadata-only",
   "pendingAnimationEvidence": {
     "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-top-702-recheck.json",
@@ -190227,11 +190227,206 @@
         "sha256": "0d0d114f08f1767543744e9439ed1d4191a8ece8a8cbec25b07fc062db0b3ae4",
         "kind": "browser-metadata-extract"
       }
+    },
+    {
+      "id": "dolphin2026-deepfish-desktop-pet",
+      "category": "interactive",
+      "title": {
+        "zh": "蓝色大肥鱼 · Windows 桌宠",
+        "en": "Blue Fat Fish · Windows Desktop Pet",
+        "ja": "青い大肥魚 · Windows デスクトップペット"
+      },
+      "publisher": "Dolphin2026-stl",
+      "url": "https://github.com/Dolphin2026-stl/deepfish-desktop-pet/blob/770908170a6a0fd765e92102a249d490cf91a275/README.md",
+      "summary": {
+        "zh": "Dolphin2026-stl 发布的 Windows 桌宠，带本地作息、喂食和散步。固定版文档将 31 张动作帧与主立绘分开。",
+        "en": "Dolphin2026-stl’s Windows companion has a daily schedule, feeding and walking. The pinned README distinguishes its 31 animation frames from the main portrait.",
+        "ja": "Dolphin2026-stl が公開した Windows ペット。生活リズム、餌やり、散歩に対応し、固定版の資料は31枚のアニメーションフレームと主立ち絵を区別しています。"
+      },
+      "rights": {
+        "zh": "代码采用 MIT。项目说明主立绘来自发起者提供的素材，图件单独按相应权利核对。",
+        "en": "The software is MIT-licensed. The README credits the project initiator for providing the portrait assets and calls for separate artwork permissions.",
+        "ja": "コードは MIT。主立ち絵の素材提供はプロジェクト発起人で、画像の利用条件は個別に確認が必要です。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-02",
+      "publicationDate": "2026-08-06",
+      "publicationDateBasis": "github-repository-created",
+      "relations": [
+        {
+          "role": "code-license",
+          "title": "Dolphin2026-stl · MIT",
+          "url": "https://github.com/Dolphin2026-stl/deepfish-desktop-pet/blob/770908170a6a0fd765e92102a249d490cf91a275/LICENSE"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-02/dolphin2026-deepfish-desktop-pet.json",
+        "sha256": "08a86c1cdd99dcd37ff4354e15a378384d8b8b931143e478f8c6bac56f6c00b8",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "pinned-git-blobs-and-isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-02T09:11:14.097Z",
+        "scope": "Pinned public project documentation and image files checked byte-for-byte. The project code and published executable were not run."
+      }
+    },
+    {
+      "id": "fvfpq-deepfish-android-port",
+      "category": "interactive",
+      "title": {
+        "zh": "蓝色大肥鱼 · Android 移植版",
+        "en": "Blue Fat Fish · Android Port",
+        "ja": "青い大肥魚 · Android 移植版"
+      },
+      "publisher": "fvfpq",
+      "url": "https://github.com/fvfpq/deepfish-desktop-pet-android/blob/8bc532801c985819e1efdfb305bd5ecef6baeb83/README.md",
+      "summary": {
+        "zh": "fvfpq 将 Dolphin2026-stl 的 Windows 桌宠移植到 Android，使用 Kotlin 实现悬浮窗。主立绘逐字节匹配桌面版，所比对的待机帧为不同版本。",
+        "en": "fvfpq’s Kotlin port of Dolphin2026-stl’s Windows pet uses an Android overlay. Its main portrait matches the desktop file byte for byte. The checked idle frames are different versions.",
+        "ja": "Dolphin2026-stl の Windows ペットを fvfpq が Kotlin で Android に移植。主立ち絵はデスクトップ版と完全に一致し、照合した待機フレームは別バージョンです。"
+      },
+      "rights": {
+        "zh": "移植版代码采用 MIT。主立绘沿用上游项目素材，公开复用需按相应图件的条件核对。",
+        "en": "The Android code is MIT-licensed. The portrait comes from the upstream project, with public reuse governed by artwork-specific terms.",
+        "ja": "移植版コードは MIT。主立ち絵は上流プロジェクトの素材で、公開利用は画像ごとの条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-02",
+      "publicationDate": "2026-08-09",
+      "publicationDateBasis": "github-repository-created",
+      "relations": [
+        {
+          "role": "code-license",
+          "title": "fvfpq · MIT",
+          "url": "https://github.com/fvfpq/deepfish-desktop-pet-android/blob/8bc532801c985819e1efdfb305bd5ecef6baeb83/LICENSE"
+        },
+        {
+          "role": "upstream-desktop-project",
+          "title": "Dolphin2026-stl · Windows desktop project",
+          "url": "https://github.com/Dolphin2026-stl/deepfish-desktop-pet/blob/770908170a6a0fd765e92102a249d490cf91a275/README.md"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-02/fvfpq-deepfish-android-port.json",
+        "sha256": "0a03cbd257ccf20a9915cefd12770446d49ae5956858894321e176da38068dc0",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "pinned-git-blobs-and-isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-02T08:30:56.233Z",
+        "scope": "Pinned public project documentation and image files checked byte-for-byte. The project code and published executable were not run."
+      }
+    },
+    {
+      "id": "gmskywalker-deepseek-fat-fish-codex-pet",
+      "category": "interactive",
+      "title": {
+        "zh": "大肥鱼 · Codex 四态桌宠",
+        "en": "Fat Fish · Four-state Codex Pet",
+        "ja": "大肥魚 · Codex の4状態ペット"
+      },
+      "publisher": "gmskywalker",
+      "url": "https://github.com/gmskywalker/deepseek-fat-fish-codex-pet/blob/277403bcc97e4c23e612c84a27ac4ee81fab99d8/README.md",
+      "summary": {
+        "zh": "gmskywalker 发布的 Codex 桌宠。固定版 README 展示待机、悬停、工作和完成四种状态，并提供 Codex 角色清单。",
+        "en": "gmskywalker’s Codex pet. The pinned README shows idle, hover, working and success animations and documents its Codex pet manifest.",
+        "ja": "gmskywalker が公開した Codex ペット。固定版 README には待機・ホバー・作業中・完了の4状態と Codex 用マニフェストが掲載されています。"
+      },
+      "rights": {
+        "zh": "作者将项目标为非官方、非商业同人桌宠，列出个人桌面定制和技术学习用途。独立图件的再分发许可待核。",
+        "en": "The publisher describes this as an unofficial noncommercial fan pet for personal desktop customization and technical study. Separate artwork redistribution permissions remain unverified.",
+        "ja": "作者は個人のデスクトップ設定と技術学習向けの非公式・非営利ファン作品と明記。画像の個別再配布許諾は確認待ちです。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-02",
+      "publicationDate": "2026-08-12",
+      "publicationDateBasis": "github-repository-created",
+      "relations": [
+        {
+          "role": "fan-work-notice",
+          "title": "gmskywalker · Fan Work Notice",
+          "url": "https://github.com/gmskywalker/deepseek-fat-fish-codex-pet/blob/277403bcc97e4c23e612c84a27ac4ee81fab99d8/README.md#fan-work-notice--同人作品声明"
+        },
+        {
+          "role": "pet-manifest",
+          "title": "gmskywalker · Codex pet.json",
+          "url": "https://github.com/gmskywalker/deepseek-fat-fish-codex-pet/blob/277403bcc97e4c23e612c84a27ac4ee81fab99d8/deepseek-fat-fish/pet.json"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-02/gmskywalker-deepseek-fat-fish-codex-pet.json",
+        "sha256": "6316691d4ac5381fa6857aa6b164a08519d72e89ed505e74203f1d7901de3c96",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "pinned-git-blobs-and-isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-02T08:30:56.226Z",
+        "scope": "Pinned public project documentation and image files checked byte-for-byte. The project code and published executable were not run."
+      }
+    },
+    {
+      "id": "wraven68-deepseek-harness-pet",
+      "category": "interactive",
+      "title": {
+        "zh": "大肥鱼 · Windows Harness 任务桌宠",
+        "en": "Fat Fish · Windows Harness Task Pet",
+        "ja": "大肥魚 · Windows Harness タスクペット"
+      },
+      "publisher": "wraven68",
+      "url": "https://github.com/wraven68/deepseek-harness-pet/blob/727554719360d58c49a16d3f4a4cc736ec95b4d8/README.md",
+      "summary": {
+        "zh": "wraven68 发布的 Windows 桌宠，从本地 Harness 会话日志显示任务状态。公开待机图属于项目按参考图生成、筛选的角色派生素材。",
+        "en": "wraven68’s Windows pet displays task progress from local Harness session logs. The published idle image is a selected derivative generated from a supplied reference.",
+        "ja": "wraven68 の Windows ペット。ローカルの Harness 会話ログからタスク進捗を表示し、待機画像は提供された参照画像を基に生成・選定した派生素材です。"
+      },
+      "rights": {
+        "zh": "代码采用 MIT。美术计划记录参考图生成流程，参考图的独立公开出处及成品图再分发许可待核。",
+        "en": "The software is MIT-licensed. The art plan documents generation from a supplied reference. The reference’s public source and separate artwork redistribution terms remain unverified.",
+        "ja": "コードは MIT。素材計画は参照画像を用いた生成工程を記録。参照画像の公開出典と完成画像の再配布許諾は確認待ちです。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-02",
+      "publicationDate": "2026-08-15",
+      "publicationDateBasis": "github-repository-created",
+      "relations": [
+        {
+          "role": "code-license",
+          "title": "wraven68 · MIT",
+          "url": "https://github.com/wraven68/deepseek-harness-pet/blob/727554719360d58c49a16d3f4a4cc736ec95b4d8/LICENSE"
+        },
+        {
+          "role": "asset-plan",
+          "title": "wraven68 · ASSET_PLAN.md",
+          "url": "https://github.com/wraven68/deepseek-harness-pet/blob/727554719360d58c49a16d3f4a4cc736ec95b4d8/ASSET_PLAN.md"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-02/wraven68-deepseek-harness-pet.json",
+        "sha256": "112fc1bb21f428460c097e32bd8d3570d3f854b1fb609b5539512c3996e8ccc9",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "pinned-git-blobs-and-isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-02T08:30:56.229Z",
+        "scope": "Pinned public project documentation and image files checked byte-for-byte. The project code and published executable were not run."
+      }
     }
   ],
   "interactiveStarEvidence": {
-    "path": "content/research/2026-12-01/github-interactive-stars-agent-pets-and-bailong.json",
-    "sha256": "3799ac57b05407786baba02cb2f383a5e4c9edc795eb86cce648f659753aa5f3",
+    "path": "content/research/2026-12-02/github-interactive-stars-four-desktop-projects.json",
+    "sha256": "c0f5110eb220c547c7bed7bd81677152af76b12d4dada9ff153487f55e8b4d2a",
     "kind": "browser-metadata-extract"
   }
 }
