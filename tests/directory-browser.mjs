@@ -5,6 +5,9 @@ import { allowsUse } from '../src/lib/usage-policy.mjs';
 import assert from 'node:assert/strict';
 const origin = process.env.ATLAS_TEST_URL ?? 'http://127.0.0.1:4322/ai-moe-atlas';
 const reviews = JSON.parse(await readFile('content/reviews/artwork-uses.json', 'utf8'));
+const {records} = JSON.parse(await readFile('content/resources.json', 'utf8'));
+const intakeDates = records.map(r => r.addedAt).filter(Boolean).sort().reverse();
+const recentSources = new Set(records.filter(r => r.addedAt && r.addedAt >= intakeDates[Math.min(3, intakeDates.length - 1)]).map(r => r.url));
 const collections = JSON.parse(await readFile('content/resource-collections.json', 'utf8'));
 const covers = JSON.parse(await readFile('content/category-preview-artwork.json', 'utf8'));
 const uploadEvidence = JSON.parse(await readFile('content/upload-cover-links.json', 'utf8'));
@@ -12,6 +15,13 @@ const coversByPublication = new Map([...uploadEvidence.covers, ...uploadEvidence
 const browser = await chromium.launch({ channel:'chrome', headless:true });
 try {
   const page = await browser.newPage({viewport:{width:390,height:844}});
+  await page.addInitScript(() => {
+    const value = sessionStorage.getItem('home-test-random');
+    if (value !== null) Math.random = () => Number(value);
+  });
+  const readShelves = () => page.locator('.home-channels section').evaluateAll(sections =>
+    Object.fromEntries(sections.map(section => [section.dataset.homeShelf ?? section.id,
+      [...section.querySelectorAll('.directory-entry')].map(a => a.href)])));
   for (const lang of ['zh','en','ja']) {
     const root = `${origin}/${lang}`;
     await page.goto(root + '/');
@@ -30,14 +40,28 @@ try {
     assert.notEqual(light, dark);
     await theme.selectOption('light');
     assert.equal(await surface(), light);
-    await page.reload();
+    await page.evaluate(() => sessionStorage.setItem('home-test-random', '0'));
+    await page.reload({waitUntil:'networkidle'});
+    const firstDraw = await readShelves();
+    await page.evaluate(() => sessionStorage.setItem('home-test-random', '0.999999'));
+    await page.reload({waitUntil:'networkidle'});
+    await page.evaluate(() => sessionStorage.removeItem('home-test-random'));
+    const secondDraw = await readShelves();
+    assert.deepEqual(Object.keys(secondDraw), ['recent', 'interactive', 'characters', 'animation', 'songs', 'comics',
+      'stickers', 'rigs', 'personas', 'sources', 'references', 'chibi', 'identities']);
+    for (const [key, links] of Object.entries(secondDraw)) {
+      assert.notDeepEqual(links, firstDraw[key], `Reload should vary ${key}`);
+      if (key === 'chibi' || key === 'identities') assert.deepEqual(new Set(links), new Set(firstDraw[key]));
+      else assert.equal(links.length, 4);
+    }
+    assert.equal(new Set(Object.values(secondDraw).flat()).size, Object.values(secondDraw).flat().length);
+    assert.equal(await page.locator('[data-recommendations], #picks-title').count(), 0);
     assert.equal(await theme.inputValue(), 'light');
     assert.equal(await surface(), light);
     await theme.selectOption('dark');
     await page.emulateMedia({colorScheme:'light'});
     assert.equal(await surface(), dark);
     const shelves = page.locator('.home-channels section');
-    assert.equal(await shelves.count(), 12);
     assert.equal(await page.locator('.atlas-archive, main [data-card]').count(), 0);
     for (const width of [320, 390, 800, 1440]) {
       await page.setViewportSize({width, height:844});
@@ -60,14 +84,6 @@ try {
     assert.equal(await page.locator('html').evaluate(el => getComputedStyle(el).colorScheme), 'dark');
     await page.goBack();
     await page.setViewportSize({width:390, height:844});
-    const picks = page.locator('[data-recommendations] .feed-grid .directory-entry');
-    const sources = () => picks.evaluateAll(links => links.map(a => a.href));
-    const before = await sources();
-    await page.locator('[data-shuffle]').click();
-    await page.locator('[data-recommendations] [role=status]').filter({hasText:/./}).waitFor({state:'attached'});
-    const after = await sources();
-    assert.equal(new Set(after).size, 4);
-    assert.ok(after.every(url => url.startsWith('https://') && !before.includes(url)));
     const current = page.locator('.spotlight-slide:visible .spotlight-source');
     const first = await current.getAttribute('href');
     await page.locator('[data-step="1"]').click();
@@ -85,6 +101,15 @@ try {
     const results = page.locator('.directory-list li');
     const box = page.locator('[name="q"]');
     const index = await (await page.request.get(root + '/collection/index.json')).json();
+    for (const [shelf, links] of Object.entries(secondDraw)) {
+      const category = ['chibi', 'identities'].includes(shelf) ? 'references' : shelf;
+      const candidates = shelf === 'recent' ? recentSources :
+        new Set(index.filter(row => row.categories[0] === category).map(row => row.sourceHref));
+      assert.ok(links.every(source => candidates.has(source)), `Each card belongs in ${shelf}`);
+      if (shelf === category && candidates.size > links.length) {
+        assert.notDeepEqual(new Set(links), new Set(firstDraw[shelf]), `Reload draws other entries in ${shelf}`);
+      }
+    }
     const indexUrl = new URL(await page.locator('#directory-results').getAttribute('data-index'), root);
     assert.equal(indexUrl.searchParams.get('v'), createHash('sha256').update(JSON.stringify(index)).digest('hex').slice(0,16));
     for (const row of index) assert.equal(row.uploadCover, coversByPublication.get(row.sourceHref));

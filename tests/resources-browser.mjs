@@ -63,9 +63,9 @@ try{
   assert.deepEqual(entries, [
    `${origin}/${lang}/chibi/`, `https://github.com/SelinLee/ai-moe-atlas/blob/889e2cc17f5f3da3a064c3dfe627a55c68ac1b05/docs/DOODLE.${lang}.md`, `${origin}/${lang}/emotes/`,
    `${origin}/${lang}/references/`, `https://github.com/SelinLee/ai-moe-atlas/blob/main/public/generated/README.md#${lang}`,
+   ...projectChannels.map(channel=>channel.url),
   ]);
   assert.equal(await projectWorks.locator(`a[href$="/README.md#${lang}"]`).count(),1);
-  for (const channel of projectChannels) assert.ok(await projectWorks.locator(`.directory-entry[href="${channel.url}"]`).isVisible());
   const galleryPage=await context.newPage();
   await galleryPage.goto(`${origin}/${lang}/emotes/`);
   const sets=galleryPage.locator('.emote-set');

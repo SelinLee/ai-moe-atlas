@@ -83,10 +83,7 @@
 .portal-chart li strong { font-size: .93rem; font-weight: 550; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
 .portal-chart li a:hover strong { color: var(--aqua); }
 .chart-count { color: light-dark(#526459, #bcc1c6); display: inline-flex; align-items: center; gap: 4px; font-size: .79rem; font-variant-numeric: tabular-nums; }
-.feed-section { grid-column: 1 / -1; min-width: 0; }
 .feed-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: clamp(12px,1.55vw,24px); margin: 15px 0 0; padding: 0; list-style: none; }
-.shuffle-button { display: inline-flex; align-items: center; gap: 7px; border: 1px solid light-dark(#c9d8d0, #46515a); border-radius: 7px; padding: 5px 12px; background: light-dark(#ffffff, #252d33); color: var(--type); font-size: .85rem; }
-.shuffle-button:hover { color: var(--aqua); border-color: light-dark(#699783, #70998d); }
 .portal .directory-card { --paper: #a3d5c1; --ink: #254d46; display: block; color: var(--type); background: none; border: 0; border-radius: 9px; min-width: 0; }
 .portal .directory-card[data-kind="songs"], .portal .directory-card[data-kind="rigs"] { --paper: #d4bbe8; --ink: #513c6b; }
 .portal .directory-card[data-kind="characters"], .portal .directory-card[data-kind="comics"] { --paper: #f3c397; --ink: #654330; }
@@ -186,10 +183,6 @@
 }
 @media(max-width: 790px) {
   .portal-feed { grid-template-columns: 1fr; row-gap: 24px; }
-  .spotlight { order: 1; }
-  [data-recommendations] { order: 2; }
-  .portal-chart { order: 3; }
-  .feed-recent { order: 4; }
   .spotlight-slide { min-height: 270px; }
   .spotlight-visual { width: 46%; }
   .spotlight-content h2 { font-size: 2.3rem; }

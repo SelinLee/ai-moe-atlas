@@ -6,49 +6,31 @@ import { portalText } from '../lib/portal-text';
 import { resourceText } from '../lib/resource-text';
 import { discoveryText } from '../lib/discovery-text';
 import { path, repo } from '../lib/paths';
-import { categoryIcons, type Category } from '../lib/resources';
+import { categoryIcons } from '../lib/resources';
+import { homeBatchCount, homeCategories, homeShelfPools } from '../lib/home-shelves';
+import { pickHomeCards } from '../lib/home-cards';
 import { referenceCollection, referenceText } from '../lib/references';
 import { chibiCollection, chibiText } from '../lib/chibi';
 import projectChannels from '../../content/project-video-channels.json';
 import type { SearchResult } from '../lib/directory';
 import type { Locale } from '../lib/i18n';
 
-const { lang, rows, recent } = Astro.props as { lang: Locale; rows: SearchResult[]; recent: SearchResult[] };
+const { lang, rows } = Astro.props as { lang: Locale; rows: SearchResult[] };
 const n = navigation[lang], s = portalText[lang], rs = resourceText[lang];
 const directory = path(`${lang}/collection/`);
-const channels: Category[] = ['interactive','characters','animation','songs','comics','stickers','rigs','personas','sources'];
-const shown = new Set(recent.map(row => row.sourceHref));
-const companionPicks = ['crosspet', 'cllongkun-maomao-shiba-codex-pet', 'yakun9-original-codex-pets']
-  .map(id => rows.find(row => row.href.endsWith('#' + id) && row.image))
-  .filter((row): row is SearchResult => !!row);
-const shelves = channels.map(category => {
-  const group = rows.filter(row => row.categories[0] === category);
-  const candidates = category === 'interactive' ? [...companionPicks, ...group] : group;
-  const picks: SearchResult[] = [];
-  // Prefer different creators within each row, retaining directory order for the rest.
-  const authors = new Set<string>();
-  const distinct = candidates.filter(row => {
-    if (authors.has(row.by) || shown.has(row.sourceHref)) return false;
-    authors.add(row.by);
-    return true;
-  });
-  for (const row of [...distinct, ...candidates]) {
-    if (shown.has(row.sourceHref)) continue;
-    shown.add(row.sourceHref);
-    picks.push(row);
-    if (picks.length === 4) break;
-  }
-  return { category, picks };
-});
-
+const pools = homeShelfPools(lang, rows);
+const seen = new Set<string>();
+const recent = pickHomeCards(pools.recent, seen);
+const sectionIds: Partial<Record<typeof homeCategories[number], string>> = {characters: 'featured', references: 'reference-resources'};
+const shelves = homeCategories.map(category => ({
+  category,
+  id: sectionIds[category] ?? `home-${category}`,
+  heading: category === 'references' ? 'heading-creations' : `heading-${category}`,
+  title: category === 'references' ? rs.referenceTitle : n.shortCategory[category],
+  picks: pickHomeCards(pools[category], seen),
+}));
 const project = rows.filter(row => row.categories[0] === 'references');
 const doodleGuide = `${repo}/blob/889e2cc17f5f3da3a064c3dfe627a55c68ac1b05/docs/DOODLE.${lang}.md`;
-const creations = [
-  project.find(row => row.href === doodleGuide && row.image),
-  project.find(row => row.href.includes('/emotes/#') && row.image),
-  ...projectChannels.map(channel => project.find(row => row.sourceHref === channel.url)),
-].filter((row): row is SearchResult => !!row);
-
 const albums = [
   { id:'chibi', route:'chibi', collection:chibiCollection, title:n.chibi, badge:chibiText[lang].badge },
   { id:'identities', route:'references', collection:referenceCollection, title:n.v5, badge:referenceText[lang].badge },
@@ -63,31 +45,65 @@ const albums = [
   }),
 }));
 ---
-<div class="home-channels">
-  {shelves.filter(shelf => shelf.picks.length).map(({category, picks}) =>
-    <section id={category === 'characters' ? 'featured' : `home-${category}`} aria-labelledby={`heading-${category}`}>
+<div class="home-channels" data-batches={homeBatchCount} data-base={path(`${lang}/home/`)} data-likes={s.likes} data-labels={JSON.stringify(n.shortCategory)}>
+  {recent.length > 0 && <section data-home-shelf="recent" aria-labelledby="recent-title">
+    <div class="feed-heading"><h2 id="recent-title"><Icon name="clock" size={24}/>{s.recent}</h2><a href={directory}>{s.all}<Icon name="right" size={14}/></a></div>
+    <ul class="feed-grid">{recent.map(row => <DirectoryCard {lang} {row}/>)}</ul>
+  </section>}
+  {shelves.filter(shelf => shelf.picks.length).map(({category, id, heading, title, picks}) =>
+    <section data-home-shelf={category} {id} aria-labelledby={heading}>
       <div class="feed-heading">
-        <h2 id={`heading-${category}`}><Icon name={categoryIcons[category]} size={23}/>{n.shortCategory[category]}</h2>
+        <h2 id={heading}><Icon name={categoryIcons[category]} size={23}/>{title}</h2>
         <div class="shelf-links">
           {category === 'characters' && <a id="catalog" href={path(`${lang}/catalog/`)}>{discoveryText[lang].catalog}</a>}
           <a href={directory + '?category=' + category}>{s.viewAll}<Icon name="right" size={14}/></a>
         </div>
       </div>
       <ul class="feed-grid">{picks.map(row => <DirectoryCard {lang} {row}/>)}</ul>
+      {category === 'references' && <nav class="shelf-links project-links" aria-label={rs.referenceTitle}>
+        <a href={path(`${lang}/chibi/`)}>{rs.chibi}</a><a href={doodleGuide}>{rs.doodle}</a><a href={path(`${lang}/emotes/`)}>{rs.emotes}</a>
+        <a href={path(`${lang}/references/`)}>{rs.v5}</a><a href={`${repo}/blob/main/public/generated/README.md#${lang}`}>{rs.projectGuide}</a>
+        {projectChannels.map(channel => <a href={channel.url} target="_blank" rel="noopener noreferrer">{channel.title[lang]}</a>)}
+      </nav>}
     </section>
   )}
-  <section id="reference-resources" aria-labelledby="heading-creations">
-    <div class="feed-heading"><h2 id="heading-creations"><Icon name="assets" size={23}/>{rs.referenceTitle}</h2><a href={directory+'?category=references'}>{s.viewAll}<Icon name="right" size={14}/></a></div>
-    <ul class="feed-grid">{creations.map(row => <DirectoryCard {lang} {row}/>)}</ul>
-    <nav class="shelf-links project-links" aria-label={rs.referenceTitle}>
-      <a href={path(`${lang}/chibi/`)}>{rs.chibi}</a><a href={doodleGuide}>{rs.doodle}</a><a href={path(`${lang}/emotes/`)}>{rs.emotes}</a>
-      <a href={path(`${lang}/references/`)}>{rs.v5}</a><a href={`${repo}/blob/main/public/generated/README.md#${lang}`}>{rs.projectGuide}</a>
-    </nav>
-  </section>
   {albums.map(({id, title, href, cards}) =>
     <section id={id} aria-labelledby={`heading-${id}`}>
       <div class="feed-heading"><h2 id={`heading-${id}`}><Icon name="assets" size={23}/>{title}</h2><a href={href}>{s.viewAll}<Icon name="right" size={14}/></a></div>
-      <ul class="feed-grid">{cards.map(row => <DirectoryCard {lang} {row}/>)}</ul>
+      <ul class="feed-grid" data-home-album>{cards.map(row => <DirectoryCard {lang} {row}/>)}</ul>
     </section>
   )}
+  <template><DirectoryCard {lang}/></template>
 </div>
+<script>
+  import { pickHomeCards, shuffled } from '../lib/home-cards';
+  import { renderCard, type CardData } from '../scripts/resource-card';
+
+  const home = document.querySelector<HTMLElement>('.home-channels')!;
+  for (const album of home.querySelectorAll('[data-home-album]')) {
+    album.replaceChildren(...shuffled([...album.children]));
+  }
+
+  async function drawShelves() {
+    const batch = Math.floor(Math.random() * Number(home.dataset.batches));
+    let pools: Record<string, CardData[]>;
+    try {
+      const response = await fetch(`${home.dataset.base}${batch}.json`);
+      if (!response.ok) return;
+      pools = await response.json();
+    } catch {
+      // The server-rendered cards are already usable offline.
+      return;
+    }
+    const labels = JSON.parse(home.dataset.labels!);
+    const template = home.querySelector('template')!;
+    const seen = new Set<string>();
+    for (const shelf of home.querySelectorAll<HTMLElement>('[data-home-shelf]')) {
+      const picks = pickHomeCards(shuffled(pools[shelf.dataset.homeShelf!] ?? []), seen);
+      if (!picks.length) continue;
+      const cards = picks.map(row => renderCard(template, row, row.categories[0], labels[row.categories[0]], home.dataset.likes!));
+      shelf.querySelector('ul')!.replaceChildren(...cards);
+    }
+  }
+  void drawShelves();
+</script>
