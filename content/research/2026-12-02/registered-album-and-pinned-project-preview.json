@@ -1,0 +1,98 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "scope": "Link-only. The project preview comes from its pinned README. The Charlotte opening links to the label’s EP through a verified Lia track on the same release that supplies the registered ending theme jacket.",
+  "projects": [
+    {
+      "id": "dsh-dafeiyu-life",
+      "publication": "https://github.com/minedalang/dsh-dafeiyu-life/blob/4b9d16b7f384fca9a65b0b70d4757deccda518a9/README.md",
+      "publisher": "minedalang",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-20/dsh-dafeiyu-life.json",
+        "sha256": "9cb6f2e55086eaa10a991ad3611ba7be0b9a1b0fe6b46ab625c7c1bca66e9494",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://github.com/minedalang/dsh-dafeiyu-life/blob/4b9d16b7f384fca9a65b0b70d4757deccda518a9/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/minedalang/dsh-dafeiyu-life/4b9d16b7f384fca9a65b0b70d4757deccda518a9/README.md",
+        "path": "README.md",
+        "commit": "4b9d16b7f384fca9a65b0b70d4757deccda518a9",
+        "httpStatus": 200,
+        "observedAt": "2026-12-02T08:34:56.192Z",
+        "sha256": "95b696bb46be46f45cd947b3a62bc752a2a9b38885290621f378150140903515",
+        "gitBlobSha": "6121b0fcf65953dc5501eb08ca27bd8bd9743d0e"
+      },
+      "declaration": {
+        "line": 37,
+        "text": "![大肥鱼自主成长体系：已有能力与 2.9.x 未实现规划](docs/architecture/assets/dafeiyu-growth-blueprint.svg)"
+      },
+      "image": {
+        "url": "https://raw.githubusercontent.com/minedalang/dsh-dafeiyu-life/4b9d16b7f384fca9a65b0b70d4757deccda518a9/docs/architecture/assets/dafeiyu-growth-blueprint.svg",
+        "assetPath": "docs/architecture/assets/dafeiyu-growth-blueprint.svg",
+        "httpStatus": 200,
+        "sha256": "bacbca9c63e74b2df11f1867aacf1a3ab01ec0dac33ba23e3525a597134a6565",
+        "gitBlobSha": "c4819083c19eecea0f2713d56dba182ff6577dd0",
+        "bytes": 6690,
+        "width": 1060,
+        "height": 690,
+        "observedAt": "2026-12-02T08:35:47.099Z"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "pending-track-charlotte-opening",
+      "publication": "https://charlotte-anime.jp/music/op/",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-27/pending-track-charlotte-opening.json",
+        "sha256": "6502ab84e5f49168fa6e1a777bc97d39defb541fb5625c0a3ab221fc05ce6923",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://music.apple.com/jp/album/bravely-you-%E7%81%BC%E3%81%91%E8%90%BD%E3%81%A1%E3%81%AA%E3%81%84%E7%BF%BC-ep/1047176678",
+        "httpStatus": 200,
+        "observedAt": "2026-12-02T08:36:36.498Z",
+        "sha256": "3664d4e68d82f6e73b4a352bd5c041e1c99a807628743c57c8cb5dd5eb5f93ac",
+        "title": "‎Bravely You / 灼け落ちない翼 - EP - VISUAL ARTS / Keyのアルバム - Apple Music",
+        "rawSrcset": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/56/bc/e8/56bce8e6-254a-b40c-283f-fe32ab160a25/4933032008583_cover.png/296x296bb.webp 296w,https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/56/bc/e8/56bce8e6-254a-b40c-283f-fe32ab160a25/4933032008583_cover.png/316x316bb.webp 316w,https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/56/bc/e8/56bce8e6-254a-b40c-283f-fe32ab160a25/4933032008583_cover.png/592x592bb.webp 592w,https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/56/bc/e8/56bce8e6-254a-b40c-283f-fe32ab160a25/4933032008583_cover.png/632x632bb.webp 632w",
+        "albumMeta": [
+          {
+            "name": "Bravely You / 灼け落ちない翼 - EP",
+            "byArtist": [
+              {
+                "@type": "MusicGroup",
+                "url": "https://music.apple.com/jp/artist/visual-arts-key/1756671934",
+                "name": "VISUAL ARTS / Key"
+              }
+            ]
+          }
+        ],
+        "links": []
+      },
+      "tracklist": {
+        "url": "https://itunes.apple.com/lookup?id=1047176678&country=JP&entity=song&limit=200",
+        "httpStatus": 200,
+        "observedAt": "2026-12-02T08:36:43.558Z",
+        "sha256": "abfa14cc40510a4bc64e704eeeb085ea9c60b4419196ab4be0c19beac697e2ed",
+        "track": {
+          "title": "Bravely You",
+          "artist": "Lia & VISUAL ARTS / Key",
+          "trackId": 1047177065,
+          "albumId": 1047176678
+        }
+      },
+      "image": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/56/bc/e8/56bce8e6-254a-b40c-283f-fe32ab160a25/4933032008583_cover.png/632x632bb.webp",
+        "httpStatus": 200,
+        "observedAt": "2026-12-02T08:36:45.404Z",
+        "sha256": "6e1ac95607a2ec10b2fd39d39db23ec00ceba9d5323aed03a8a5d877278f6132",
+        "bytes": 43768,
+        "width": 632,
+        "height": 632
+      },
+      "publisher": "Charlotte 製作委員会",
+      "sourceUrl": "https://music.apple.com/jp/album/bravely-you-%E7%81%BC%E3%81%91%E8%90%BD%E3%81%A1%E3%81%AA%E3%81%84%E7%BF%BC-ep/1047176678",
+      "kind": "publisher-release-cover",
+      "registeredRelease": "https://charlotte-anime.jp/music/ed/"
+    }
+  ]
+}

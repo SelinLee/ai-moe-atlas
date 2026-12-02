@@ -663,6 +663,32 @@ async function matchesPixivPublisherPreview(cover, record, source) {
     Date.parse(downloadCheck.checkedAt)>=Date.parse(image.observedAt);
 }
 
+async function matchesRegisteredAlbumCover(cover, record, source) {
+  const { document, earlierEvidence, image, tracklist }=source;
+  const album=uploadCovers.musicPageCovers.find(entry=>entry.coverKind==='release' &&
+    entry.publication===source.registeredRelease && entry.documentUrl===cover.sourceUrl && entry.imageUrl===cover.imageUrl);
+  if (!album || source.id!==record.id || cover.publisher!==record.publisher ||
+      earlierEvidence?.path!==record.evidence.path || earlierEvidence.sha256!==record.evidence.sha256 ||
+      album.sha256!==cover.sha256 || album.bytes!==cover.bytes || album.width!==cover.width || album.height!==cover.height ||
+      cover.title!==album.title || document.url!==cover.sourceUrl || document.httpStatus!==cover.httpStatus ||
+      document.observedAt!==cover.observedAt || !document.title?.includes(album.title) ||
+      !document.albumMeta?.some(entry=>entry.name===album.title && entry.byArtist?.some(artist=>artist.name===album.publisher)) ||
+      !document.rawSrcset?.split(',').some(entry=>entry.trim().split(/\s+/)[0]===cover.imageUrl) ||
+      image.httpStatus!==cover.imageHttpStatus || image.observedAt!==cover.imageObservedAt ||
+      image.width!==cover.width || image.height!==cover.height) return false;
+  const track=tracklist?.track;
+  const albumId=Number(URL.parse(cover.sourceUrl)?.pathname.split('/').pop());
+  const firstArtist=track?.artist?.split(' & ')[0];
+  if (!Number.isSafeInteger(albumId) || albumId<=0 || track?.albumId!==albumId ||
+      !Number.isSafeInteger(track.trackId) || track.trackId<=0 || !track.title?.trim() || !firstArtist ||
+      tracklist.url!==album.trackEvidence?.url || tracklist.sha256!==album.trackEvidence?.sha256 ||
+      tracklist.httpStatus!==200 || !(Date.parse(tracklist.observedAt)>=Date.parse(document.observedAt))) return false;
+  const earlier=await readEvidence(record.evidence,resourceRoot);
+  const official=earlier.officialRelease;
+  return official?.url===record.url && official.matches?.some(value=>value===track.title || value===`「${track.title}」`) &&
+    official.matches.includes(firstArtist) && album.title.includes(track.title);
+}
+
 async function matchesProjectPublication(cover, record) {
   const evidence=await readEvidence(cover.previewEvidence,resourceRoot);
   const source=evidence.sources.find(row=>row.publication===record.url);
@@ -673,6 +699,9 @@ async function matchesProjectPublication(cover, record) {
   if (cover.sourceKind==='pinned-gallery-image') return matchesPinnedGalleryImage(cover,record,source);
   if (cover.sourceKind==='direct-artwork-file') return matchesDirectArtworkFile(cover,record,source);
   if (cover.sourceKind==='pixiv-publisher-preview') return matchesPixivPublisherPreview(cover,record,source);
+  if (cover.sourceKind==='publisher-release-cover' && cover.sourceRole==='album-release') {
+    return matchesRegisteredAlbumCover(cover,record,source);
+  }
 
   if (cover.sourceKind==='archive-publication-image') {
     const archive='https://xn--pssy23gqgbz2d718b.com';
