@@ -840,7 +840,7 @@ async function matchesProjectPublication(cover, record) {
         document.observedAt!==cover.observedAt || document.httpStatus!==cover.httpStatus ||
         image.observedAt!==cover.imageObservedAt || image.httpStatus!==cover.imageHttpStatus) return false;
 
-    if (['original-competition-video','model-original-release','video-original'].includes(cover.sourceRole)) {
+    if (['original-competition-video','model-original-release','video-original','indexed-video'].includes(cover.sourceRole)) {
       const imageId=cover.imageUrl.match(/^https:\/\/i\d+\.hdslb\.com\/bfs\/archive\/([a-f0-9]{40})\.(?:png|jpe?g|webp)$/)?.[1];
       if (document.code!==0 || document.declaredImage!==cover.imageUrl || document.title!==cover.title ||
           !imageId || image.sha1!==imageId || image.width!==cover.width || image.height!==cover.height ||
@@ -850,6 +850,27 @@ async function matchesProjectPublication(cover, record) {
       const original=retained.originalVideo;
       return original?.url===cover.sourceUrl && original.bvid===cover.bvid && original.publisher===cover.publisher &&
         original.publisherId===cover.publisherId && original.title===document.title;
+    }
+    if (cover.sourceRole==='indexed-video') {
+      const series=retained.series;
+      const index=series?.indexDocument;
+      const linked=source.indexedVideo;
+      if (video?.category!=='sources' || video.publisher!==cover.publisher || !matchesRegisteredVideoCover(cover) ||
+          linked?.originalEvidence?.path!==video.evidence.path || linked.originalEvidence.sha256!==video.evidence.sha256 ||
+          linked.sourceUrl!==cover.sourceUrl || linked.index?.url!==index?.url ||
+          linked.index?.sourceSha256!==index?.sourceSha256 || linked.index?.gitBlobSha!==index?.gitBlobSha ||
+          !digestPattern.test(index?.sourceSha256) || !/^[a-f0-9]{40}$/.test(index?.gitBlobSha) ||
+          !record.relations.some(link=>link.role==='pinned-series-index' && link.url===index.url) ||
+          series.author?.mid!==cover.publisherId || series.author.name!==cover.publisher ||
+          linked.seasonId!==series.season?.id) return false;
+      const original=await readEvidence(video.evidence,resourceRoot);
+      const official=original.officialVideo;
+      const episode=original.sourceSeries?.indexEpisode;
+      return original.url===cover.sourceUrl && official?.bvid===cover.bvid && official.title===cover.title &&
+        official.publisherId===cover.publisherId && official.publisher===cover.publisher && official.pubdate===document.pubdate &&
+        original.sourceSeries?.indexDocument?.sourceSha256===index.sourceSha256 &&
+        original.sourceSeries?.season?.id===linked.seasonId && episode?.bvid===cover.bvid &&
+        episode.order===linked.order && episode.title===document.title && episode.pubdate===document.pubdate;
     }
     if (cover.sourceRole==='video-original') {
       const linked=source.linkedProduction;
