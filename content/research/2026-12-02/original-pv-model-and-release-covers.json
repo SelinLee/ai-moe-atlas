@@ -1,0 +1,216 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "scope": "External links to the original Bilibili uploader’s image, the Aplaybox creator page’s first model preview, and two official release jackets. Source image bytes were retained privately. Aplaybox returned HTTP 403 for direct image navigation, while the creator page loaded the same image.",
+  "sources": [
+    {
+      "id": "misaka-dsh-pv-artwork-source",
+      "publication": "https://github.com/MisakaZentai/world-execute-me-dsh-pv/blob/a598092a1b1db91fa43961a81269353d13419f6f/README.md",
+      "publisher": "MisakaZentai",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-08/misaka-dsh-pv-artwork-source.json",
+        "sha256": "6e132684ab1450cda978be1c839198c783ae051ea88b183d98a3d61b2313e96f",
+        "kind": "browser-metadata-extract"
+      },
+      "kind": "creator-video-cover",
+      "sourceUrl": "https://www.bilibili.com/video/BV1xCai6aE9g/",
+      "sourceRole": "video-original",
+      "document": {
+        "url": "https://www.bilibili.com/video/BV1xCai6aE9g/",
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1xCai6aE9g",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T18:21:44.701Z",
+        "code": 0,
+        "bvid": "BV1xCai6aE9g",
+        "publisher": "西西弗斯的风车",
+        "publisherId": 6992634,
+        "title": "【4K】如果聊天窗口就是她的整个世界 —— world.execute(me)",
+        "declaredImage": "https://i2.hdslb.com/bfs/archive/c7a2c5026f5d78541b52f4df01ee3dfcc17b0b49.jpg",
+        "sha256": "cdfe7605a197a64e100137d86030961cbe28483f1159e429cd35a26166fb57e8"
+      },
+      "image": {
+        "url": "https://i2.hdslb.com/bfs/archive/c7a2c5026f5d78541b52f4df01ee3dfcc17b0b49.jpg",
+        "sha256": "203af93097c849a105d9119719edc97eca77088eec432201295c0208c54222bc",
+        "sha1": "c7a2c5026f5d78541b52f4df01ee3dfcc17b0b49",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T18:21:46.553Z",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 344243
+      },
+      "linkedProduction": {
+        "videoEvidence": {
+          "path": "content/research/2026-11-07/bv1xcai6ae9g.json",
+          "sha256": "d83a823b3af8e0efe9f1fcdcb2d7585a55e7f86fa26be13b2aa3c2a051ecdda6",
+          "kind": "browser-metadata-extract"
+        },
+        "readme": {
+          "url": "https://raw.githubusercontent.com/MisakaZentai/world-execute-me-dsh-pv/a598092a1b1db91fa43961a81269353d13419f6f/README.md",
+          "commit": "a598092a1b1db91fa43961a81269353d13419f6f",
+          "sha256": "2308b951a90ce7a1332fb454d1545c7b62704a08fad05cf5859584a961d13288",
+          "gitBlobSha": "c86056f861b3fcee7400bb2835280e31bcfe2a57",
+          "videoDeclaration": {
+            "line": 11,
+            "text": "- 成片：[B 站 BV1xCai6aE9g](https://www.bilibili.com/video/BV1xCai6aE9g/)（原舞者版；开源重建差异见下文）"
+          }
+        }
+      }
+    },
+    {
+      "id": "blue-fat-fish-vrm",
+      "publication": "https://www.aplaybox.com/details/model/ayXkRzVflmnd",
+      "publisher": "木子恶魔",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-07/blue-fat-fish-vrm.json",
+        "sha256": "3e5a74248cab66b6a2736a186a372d07ea6533addf8c74f8149ab4c2b6f80a9c",
+        "kind": "browser-metadata-extract"
+      },
+      "kind": "publisher-model-preview",
+      "sourceUrl": "https://www.aplaybox.com/details/model/ayXkRzVflmnd",
+      "sourceRole": "source-publication",
+      "document": {
+        "title": "【MZEM】蓝色小肥鱼 Deepseek 鲸鱼娘",
+        "artist": {
+          "name": "木子恶魔",
+          "selector": ".UserNameVipInfo .hover_mouse"
+        },
+        "images": [
+          {
+            "url": "https://oss.aplaybox.com/uploads/works/previews/20261006/748a1ccb1f5ace61df7e95606dfd9d97.jpg",
+            "width": 1900,
+            "height": 1069
+          },
+          {
+            "url": "https://oss.aplaybox.com/uploads/works/previews/20261006/bd4cd591de82a0185de0c09fd8367b12.jpg",
+            "width": 673,
+            "height": 379
+          }
+        ],
+        "text": [
+          "发布于 2026-10-07 14:41:31",
+          "制作全流程：本人",
+          "使用本模型制作内容发布请署名"
+        ],
+        "url": "https://www.aplaybox.com/details/model/ayXkRzVflmnd",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T18:22:46.255Z",
+        "sha256": "7adb1aaee783cd77e239de6d7987ae43b510eb2f7519e818ac200ea0169d7f44"
+      },
+      "image": {
+        "url": "https://oss.aplaybox.com/uploads/works/previews/20261006/748a1ccb1f5ace61df7e95606dfd9d97.jpg",
+        "finalUrl": "https://oss.aplaybox.com/uploads/works/previews/20261006/748a1ccb1f5ace61df7e95606dfd9d97.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T18:22:46.322Z",
+        "mime": "image/avif",
+        "sha256": "6f1d5bce3c2b28b8760666f7c8ca3dc5a094efd7ab24b93ebab4fb7a4cbdedc6",
+        "bytes": 119938,
+        "width": 1900,
+        "height": 1069
+      },
+      "declaration": {
+        "kind": "body-image",
+        "url": "https://oss.aplaybox.com/uploads/works/previews/20261006/748a1ccb1f5ace61df7e95606dfd9d97.jpg",
+        "selector": "#carouselDetails .el-carousel__item img",
+        "position": 1
+      },
+      "previewAccess": {
+        "pageUrl": "https://www.aplaybox.com/details/model/ayXkRzVflmnd",
+        "pageStatus": 200,
+        "direct": {
+          "mode": "fresh-navigation",
+          "url": "https://oss.aplaybox.com/uploads/works/previews/20261006/748a1ccb1f5ace61df7e95606dfd9d97.jpg",
+          "status": 403,
+          "observedAt": "2026-12-02T07:03:52.606Z",
+          "mime": "text/html; charset=UTF-8",
+          "sha256": "1c03ccef0b623ea049310454cc739cfad5e26be10d7767a7698d086c4397409c",
+          "bytes": 492
+        },
+        "embedded": {
+          "url": "https://oss.aplaybox.com/uploads/works/previews/20261006/748a1ccb1f5ace61df7e95606dfd9d97.jpg",
+          "status": 200,
+          "observedAt": "2026-12-02T07:04:14.662Z",
+          "mime": "image/avif",
+          "sha256": "6f1d5bce3c2b28b8760666f7c8ca3dc5a094efd7ab24b93ebab4fb7a4cbdedc6",
+          "bytes": 119938,
+          "width": 1900,
+          "height": 1069
+        }
+      }
+    },
+    {
+      "id": "pending-track-blend-s",
+      "publication": "https://blend-s.jp/music/",
+      "publisher": "ブレンド・S製作委員会",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-27/pending-track-blend-s.json",
+        "sha256": "6aebb6fa1686c84dd398d07dde1955494e8853cc83090fa720101a554bf62b03",
+        "kind": "browser-metadata-extract"
+      },
+      "kind": "publisher-release-cover",
+      "sourceUrl": "https://blend-s.jp/music/",
+      "sourceRole": "source-publication",
+      "document": {
+        "url": "https://blend-s.jp/music/",
+        "title": "MUSIC | アニメ「ブレンド・S」公式サイト",
+        "httpStatus": 200,
+        "sha256": "e64bc5eeae910517d6c3f1dfb2b32a5f8f7ce9a14274e6af62f2c274c6a14d79",
+        "observedAt": "2026-12-01T18:12:24.879Z"
+      },
+      "image": {
+        "url": "https://blend-s.jp/assets/img/music/img_jk.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T18:12:50.818Z",
+        "mime": "image/jpeg",
+        "sha256": "dcbcc0cf89fc6ab357bb16b5c40f5e33c3387ef8f43fed478650409b72ca43fe",
+        "bytes": 218074,
+        "width": 500,
+        "height": 440,
+        "finalUrl": "https://blend-s.jp/assets/img/music/img_jk.jpg"
+      },
+      "declaration": {
+        "kind": "body-image",
+        "url": "https://blend-s.jp/assets/img/music/img_jk.jpg",
+        "observedSrc": "../assets/img/music/img_jk.jpg",
+        "track": "ぼなぺてぃーと♡Ｓ",
+        "releaseText": "ぼなぺてぃーと♡Ｓ／デタラメなマイナスとプラスにおけるブレンド考\n2017年11月22日(水)発売"
+      }
+    },
+    {
+      "id": "pending-track-kimi-ni-furete",
+      "publication": "https://yagakimi.com/products/music.html",
+      "publisher": "やがて君になる製作委員会",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-27/pending-track-kimi-ni-furete.json",
+        "sha256": "c1a53f892f61c3e67fcc08f77ffa5bbf5d2ed963029cc76f4bface0252eacf95",
+        "kind": "browser-metadata-extract"
+      },
+      "kind": "publisher-release-cover",
+      "sourceUrl": "https://yagakimi.com/products/music.html",
+      "sourceRole": "source-publication",
+      "document": {
+        "url": "https://yagakimi.com/products/music.html",
+        "title": "音楽商品｜TVアニメ「やがて君になる」公式サイト",
+        "httpStatus": 200,
+        "sha256": "3e345458a561cd219115254dec605915ba724fb6ca9b1bb0f6f896ad9def5316",
+        "observedAt": "2026-12-01T18:12:23.027Z"
+      },
+      "image": {
+        "url": "https://yagakimi.com/assets/music/op.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T18:12:50.667Z",
+        "mime": "image/png",
+        "sha256": "88debdf19d600985ffac5dd261702c0ed0a40e915dede636c02530fbb0b9a000",
+        "bytes": 178324,
+        "width": 375,
+        "height": 375,
+        "finalUrl": "https://yagakimi.com/assets/music/op.png"
+      },
+      "declaration": {
+        "kind": "body-image",
+        "url": "https://yagakimi.com/assets/music/op.png",
+        "observedSrc": "../assets/music/op.png",
+        "track": "君にふれて",
+        "releaseText": "安月名 莉子\n\n「君にふれて」\n\nZMCZ-12648\n¥1,200＋税\nアニメ描き下ろしジャケット仕様\n\n2018.11.28（水）発売\n\n「君にふれて」\n作詞・作曲：ボンジュール鈴木\n編曲：鈴木Daichi秀行\n「rise」\n「君にふれて」instrumental\n「rise」instrumental\n\n\n\n表題曲「君にふれて」は、シンガーソングライターのボンジュール鈴木が楽曲提供。TVアニメ"
+      }
+    }
+  ]
+}

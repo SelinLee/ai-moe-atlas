@@ -13,7 +13,7 @@ const leads=JSON.parse(await readFile('content/leads.json','utf8'));
 const songs=JSON.parse(await readFile('content/songs.json','utf8'));
 const collections=JSON.parse(await readFile('content/resource-collections.json','utf8'));
 const uploadEvidence=JSON.parse(await readFile('content/upload-cover-links.json','utf8'));
-const uploadCoverTargets=new Map([...uploadEvidence.covers,...uploadEvidence.bilibiliPostImages, ...uploadEvidence.githubIssueImages,...uploadEvidence.hatenaPostImages,...uploadEvidence.noteCovers, ...uploadEvidence.githubCovers, ...uploadEvidence.projectExternalPreviews, ...uploadEvidence.steamCovers, ...uploadEvidence.youtubeCovers, ...uploadEvidence.appleMusicCovers, ...uploadEvidence.niconicoCovers, ...uploadEvidence.musicPageCovers].map(cover=>[cover.publication,cover.imageUrl]));
+const uploadCoverTargets=new Map([...uploadEvidence.covers,...uploadEvidence.bilibiliPostImages, ...uploadEvidence.githubIssueImages,...uploadEvidence.hatenaPostImages,...uploadEvidence.noteCovers, ...uploadEvidence.githubCovers, ...uploadEvidence.projectExternalPreviews, ...uploadEvidence.steamCovers, ...uploadEvidence.youtubeCovers, ...uploadEvidence.appleMusicCovers, ...uploadEvidence.niconicoCovers, ...uploadEvidence.musicPageCovers].map(cover=>[cover.publication,cover.linkUrl??cover.imageUrl]));
 const songCoverSources=new Map([...uploadEvidence.musicPageCovers,...uploadEvidence.youtubeCovers]
  .filter(cover=>cover.documentUrl && cover.documentUrl!==cover.publication)
  .map(cover=>[cover.publication,cover.documentUrl]));
@@ -285,6 +285,8 @@ try{
   }
   const publicationImageLabels={
     'publisher-article-image':{zh:'发布配图',en:'Publication image',ja:'公開記事の画像'},
+    'publisher-release-cover':{zh:'发行封面',en:'Release cover',ja:'リリースのジャケット'},
+    'publisher-model-preview':{zh:'项目预览',en:'Project preview',ja:'プロジェクトのプレビュー'},
     'archive-publication-image':{zh:'档案配图',en:'Archive image',ja:'アーカイブ画像'},
     'pinned-gallery-image':{zh:'档案配图',en:'Archive image',ja:'アーカイブ画像'},
     'direct-artwork-file':{zh:'出处配图',en:'Source artwork',ja:'出典の画像'},

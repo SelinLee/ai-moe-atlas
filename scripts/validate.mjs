@@ -540,6 +540,14 @@ const publisherArticleImageOrigins = new Map([
   ['https://bookwalker.jp', ['https://c.bookwalker.jp']],
   ['https://zenn.dev', ['https://static.zenn.studio']],
   ['https://pixai.art', ['https://images-ng.pixai.art']],
+  ['https://www.aplaybox.com', ['https://oss.aplaybox.com']],
+  ['https://blend-s.jp', ['https://blend-s.jp']],
+  ['https://yagakimi.com', ['https://yagakimi.com']],
+]);
+
+const publisherReleaseCovers=new Map([
+  ['https://blend-s.jp/music/','https://blend-s.jp/assets/img/music/img_jk.jpg'],
+  ['https://yagakimi.com/products/music.html','https://yagakimi.com/assets/music/op.png'],
 ]);
 
 function matchesRegisteredVideoCover(cover) {
@@ -666,7 +674,7 @@ async function matchesProjectPublication(cover, record) {
     return !retainedImage || retainedImage.sourceSha256===cover.sha256;
   }
 
-  if (cover.sourceKind==='publisher-article-image') {
+  if (['publisher-article-image','publisher-release-cover','publisher-model-preview'].includes(cover.sourceKind)) {
     const direct=cover.sourceRole==='source-publication' && cover.sourceUrl===record.url;
     const launch=cover.sourceRole==='official-launch-publication' &&
       URL.parse(record.url)?.origin==='https://support.microsoft.com' &&
@@ -695,6 +703,37 @@ async function matchesProjectPublication(cover, record) {
     const declaration=source.declaration;
     const documentImage=URL.parse(declaration?.url);
     const pixai=page?.origin==='https://pixai.art';
+    if (cover.sourceKind==='publisher-release-cover') {
+      const earlier=await readEvidence(record.evidence,resourceRoot);
+      const release=earlier.officialRelease;
+      const track=declaration?.track?.normalize('NFKC');
+      if (!direct || !track || publisherReleaseCovers.get(record.url)!==cover.imageUrl ||
+          earlier.url!==record.url || release?.url!==record.url || source.document.title!==release.title ||
+          !release.matches?.some(line=>line.normalize('NFKC').includes(track)) ||
+          !declaration.releaseText?.normalize('NFKC').includes(track) ||
+          URL.parse(declaration.observedSrc,record.url)?.href!==cover.imageUrl ||
+          declaration.kind!=='body-image' || source.image.finalUrl!==cover.imageUrl) return false;
+    }
+    if (cover.sourceKind==='publisher-model-preview') {
+      const earlier=await readEvidence(record.evidence,resourceRoot);
+      const {artist,text,images}=source.document;
+      const access=source.previewAccess;
+      if (!direct || page?.origin!=='https://www.aplaybox.com' || !/^\/details\/model\/[A-Za-z0-9]+$/.test(page.pathname) ||
+          cover.linkUrl!==`${record.url}#carouselDetails` || access?.pageUrl!==record.url || access.pageStatus!==200 ||
+          access.direct?.url!==cover.imageUrl || access.direct.status!==403 || !digestPattern.test(access.direct.sha256) ||
+          !Number.isFinite(Date.parse(access.direct.observedAt)) ||
+          access.embedded?.url!==cover.imageUrl || access.embedded.status!==200 || access.embedded.sha256!==cover.sha256 ||
+          access.embedded.width!==cover.width || access.embedded.height!==cover.height || access.embedded.bytes!==cover.bytes ||
+          !Number.isFinite(Date.parse(access.embedded.observedAt)) || earlier.url!==record.url ||
+          earlier.title!==source.document.title || artist?.name!==record.publisher || artist.name!==earlier.creator ||
+          artist.selector!=='.UserNameVipInfo .hover_mouse' ||
+          !text?.some(line=>line.startsWith('发布于 ') && line.includes(earlier.publicationDate)) ||
+          !text.some(line=>line.includes('署名')) || declaration?.kind!=='body-image' || declaration.position!==1 ||
+          declaration.selector!=='#carouselDetails .el-carousel__item img' ||
+          images?.[0]?.url!==cover.imageUrl || images[0].width!==cover.width || images[0].height!==cover.height ||
+          !/^\/uploads\/works\/previews\/\d{8}\/[a-f0-9]{32}\.jpg$/.test(declared?.pathname) ||
+          !['image/avif','image/jpeg','image/webp'].includes(source.image.mime) || source.image.finalUrl!==cover.imageUrl) return false;
+    }
     if (pixai) {
       const previous=await readEvidence(record.evidence,resourceRoot);
       const creator=source.document.creator;
@@ -761,10 +800,13 @@ async function matchesProjectPublication(cover, record) {
           readme.sha256!==retained.pinnedDocument.sourceSha256 || !/^[a-f0-9]{40}$/.test(readme.gitBlobSha) ||
           !matchesRegisteredVideoCover(cover)) return false;
       const original=await readEvidence(video.evidence,resourceRoot);
+      const declaration=readme.videoDeclaration;
+      const projectLinksVideo=Number.isSafeInteger(declaration?.line) && declaration.line>0 &&
+        declaration.text?.includes(`](${cover.sourceUrl})`);
       return original.url===cover.sourceUrl && original.metadata?.bvid===cover.bvid &&
         original.metadata.owner?.mid===cover.publisherId && original.metadata.owner.name===cover.publisher &&
         original.metadata.title===document.title &&
-        original.credits?.some(link=>link.role==='production-source' && link.url===record.url);
+        (projectLinksVideo || original.credits?.some(link=>link.role==='production-source' && link.url===record.url));
     }
     if (cover.sourceRole==='model-original-release') {
       const pack=retained.archiveTerms;
@@ -915,11 +957,12 @@ for (const cover of uploadCovers.projectExternalPreviews) {
   const record=recordsByUrl.get(cover.publication);
   const distributionDemo=cover.sourceKind==='bilibili-demo' && cover.sourceRole==='distribution-video' &&
     record?.category==='sources' && resourceCollections.rigs.some(rig=>rig.id===record.id);
-  const sourceArtwork=['publisher-article-image','creator-video-cover','collection-video-cover','bilibili-season-cover','archive-publication-image','pinned-gallery-image','direct-artwork-file'].includes(cover.sourceKind);
+  const sourceArtwork=['publisher-article-image','publisher-release-cover','publisher-model-preview','creator-video-cover','collection-video-cover','bilibili-season-cover','archive-publication-image','pinned-gallery-image','direct-artwork-file'].includes(cover.sourceKind);
   const matchingCategory=sourceArtwork ? record?.category==='sources' && record.usage==='source-only' :
     record?.category==='interactive' || distributionDemo;
   const directPublication=['source-publication','project-publication'].includes(cover.sourceRole) && cover.sourceUrl===record?.url;
   if (!matchingCategory || coverPublications.has(cover.publication) ||
+      (cover.linkUrl!==undefined && cover.sourceKind!=='publisher-model-preview') ||
       !directPublication &&
         !record.relations.some(link=>link.url===cover.sourceUrl && link.role===cover.sourceRole) ||
       cover.httpStatus!==200 || cover.imageHttpStatus!==200 || !cover.title?.trim() ||
@@ -956,7 +999,7 @@ for (const cover of uploadCovers.projectExternalPreviews) {
         throw new Error('Model cover differs from the retained creator distribution video: '+cover.publication);
       }
     }
-  } else if (['publisher-article-image','creator-video-cover','collection-video-cover','bilibili-season-cover','archive-publication-image','pinned-gallery-image','direct-artwork-file','itch-page','github-readme-image','github-release-image','creator-published-demo',
+  } else if (['publisher-article-image','publisher-release-cover','publisher-model-preview','creator-video-cover','collection-video-cover','bilibili-season-cover','archive-publication-image','pinned-gallery-image','direct-artwork-file','itch-page','github-readme-image','github-release-image','creator-published-demo',
       'creator-published-opening-artwork','host-published-idle-animation','github-linked-theme-preview'].includes(cover.sourceKind)) {
     if (!await matchesProjectPublication(cover,record)) {
       throw new Error('Project preview differs from its retained publication: '+cover.publication);

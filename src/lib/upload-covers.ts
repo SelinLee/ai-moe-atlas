@@ -3,7 +3,8 @@ import type { Locale } from './i18n';
 import { navigation } from './navigation';
 
 export const uploadCoverByPublication = new Map(
-  [...evidence.covers, ...evidence.bilibiliPostImages, ...evidence.githubIssueImages, ...evidence.hatenaPostImages, ...evidence.noteCovers, ...evidence.githubCovers, ...evidence.projectExternalPreviews, ...evidence.steamCovers, ...evidence.youtubeCovers, ...evidence.appleMusicCovers, ...evidence.niconicoCovers, ...evidence.musicPageCovers].map(cover => [cover.publication, cover.imageUrl] as const),
+  [...evidence.covers, ...evidence.bilibiliPostImages, ...evidence.githubIssueImages, ...evidence.hatenaPostImages, ...evidence.noteCovers, ...evidence.githubCovers, ...evidence.projectExternalPreviews, ...evidence.steamCovers, ...evidence.youtubeCovers, ...evidence.appleMusicCovers, ...evidence.niconicoCovers, ...evidence.musicPageCovers]
+    .map(cover => [cover.publication, 'linkUrl' in cover ? cover.linkUrl : cover.imageUrl] as const),
 );
 
 export const projectCoverSources = new Map<string, string>([
@@ -18,6 +19,8 @@ export const projectCoverSources = new Map<string, string>([
 
 const projectPreviewLabels = {
   'publisher-article-image': 'articleImage',
+  'publisher-release-cover': 'releaseCover',
+  'publisher-model-preview': 'projectPreview',
   'archive-publication-image': 'archiveImage',
   'pinned-gallery-image': 'archiveImage',
   'direct-artwork-file': 'sourceArtwork',
