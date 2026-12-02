@@ -34,7 +34,7 @@
 [GLM 狐娘 · ZCode 版](https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md) · [Claude 娘「小克」· deslop 写作卡](https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md) · [DeepSeek 大肥鱼 · QQ 聊天版](https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md)
 
 <!-- category-picks:songs -->
-**[🎵 歌曲](#songs)** · 304 首曲目\
+**[🎵 歌曲](#songs)** · 306 首曲目\
 [人是猫 · 大肥鱼翻唱](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [我的悲伤是水做的 · 白龙娘重绘](https://www.bilibili.com/video/BV14Cnu64ErL/) · [DeepSeek 与 GPT · 催眠师](https://www.bilibili.com/video/BV1a84G6sEu6/)
 
 <!-- category-picks:stickers -->
@@ -50,7 +50,7 @@
 [AI GIRLS · 初见 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ ·《吉田的万圣节》](https://note.com/chatgpt_ysd/n/n43469edeace1) · [カワムラ · Gemini 的自主决定权](https://note.com/chatgpt_ysd/n/na1af2456310d)
 
 <!-- category-picks:animations -->
-**[🎬 动画与视频二创](#animations)** · 2375 条记录\
+**[🎬 动画与视频二创](#animations)** · 2389 条记录\
 [如果聊天窗口就是她的整个世界](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大肥鱼的合租日常 · 第二季 1–6 集合集](https://www.bilibili.com/video/BV14F1uzPEPH/) · [第十一夜 · 不情愿的龙](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
@@ -652,7 +652,9 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 
 为 ZipZipPipe 的后续图集和 Gemini Pro ver1.00 补上 Pixiv 预览文件链接。两个链接均由 Pixiv 作品页声明，点击保存平台提供的 1200×630 JPG。原榜第 2001–2375 名中，371 条已更新累计点赞，4 条保留上次观测值，17 条候选仍待核实。 [预览核验](content/research/2026-12-02/pixiv-gallery-preview-files.json) · [点赞快照](content/research/2026-12-02/bilibili-cumulative-likes-ranks-2001-2375.json)
 
-补齐两个出处的配图。大肥鱼贴纸目录链接固定提交中实际展示的贴纸，《AI GIRLS》资料索引链接萤火之森QWQ 的原投稿封面。按 BV 号补查今天余下的 700 条榜单记录，691 条更新，9 条保留上次观测值。12 月 2 日共核对 2,375 条已上榜记录，其中 2,346 条取得当日点赞，29 条沿用最近一次可核验的数值。另有 17 条候选待核实。 [配图核验](content/research/2026-12-02/pinned-catalog-and-index-video-covers.json) · [点赞快照](content/research/2026-12-02/bilibili-cumulative-likes-ranks-top-702-recheck.json)
+补齐两个出处的配图。大肥鱼贴纸目录链接固定提交中实际展示的贴纸，《AI GIRLS》资料索引链接萤火之森QWQ 的原投稿封面。按 BV 号补查今天余下的 700 条榜单记录，691 条更新，9 条保留上次观测值。在这一轮中，12 月 2 日共核对 2,375 条已上榜记录，其中 2,346 条取得当日点赞，29 条沿用最近一次可核验的数值。另有 17 条候选待核实。 [配图核验](content/research/2026-12-02/pinned-catalog-and-index-video-covers.json) · [点赞快照](content/research/2026-12-02/bilibili-cumulative-likes-ranks-top-702-recheck.json)
+
+12 月 2 日晚间新增 14 条可核对的动画与二创投稿，每条附累计点赞、观测时刻和封面。榜单现有 2,389 条，其中 2,360 条为当日观测，29 条沿用最近一次核验数值，另有 18 条候选待核。歌曲目录补上《怪物》《動く、動く》原曲发行封套，并把 Roozenlz 的动画 PV 归入《Let Me Go》。 [候选核验](content/research/2026-12-02/december-2-animation-discovery-review.json) · [点赞快照](content/research/2026-12-02/bilibili-cumulative-likes-december-2-animation-discovery.json) · [原曲出处与封套](content/research/2026-12-02/kaibutsu-and-ugoku-ugoku-release-covers.json)
 
 新增 LingChat 等 3 个项目，并将棉花糖词条更新到 v1.0.0 的独立渲染舞台。 [LingChat](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#lingchat-interactive-story-companion) · [棉花糖 v1.0.0](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#dsh-desktop-petbox)
 

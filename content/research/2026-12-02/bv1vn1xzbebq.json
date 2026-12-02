@@ -1,0 +1,56 @@
+{
+  "url": "https://www.bilibili.com/video/BV1vn1XzBEbq/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-02T09:23:39.524Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vn1XzBEbq",
+  "method": "isolated-headless-google-chrome",
+  "metadata": {
+    "bvid": "BV1vn1XzBEbq",
+    "title": "带着大肥鱼穿越2006年 第六十七集【动画短片】",
+    "owner": {
+      "name": "不正经的游戏讲师",
+      "mid": 672414656
+    },
+    "pubdate": 1796045148,
+    "duration": 61
+  },
+  "sourceSha256": "336e5a76fb28eb4025a72a10a82d1aa5036c26b2dff749c8b774d368ad389150",
+  "descriptionSha256": "a3a42bb6fff1bd2b7cd3c1804f9ca6d324f6ac9d5abfd6f87e100e2277a12632",
+  "relations": [
+    {
+      "role": "same-series",
+      "title": "带着大肥鱼穿越 2006 年 · 第 57 集",
+      "url": "https://www.bilibili.com/video/BV1vU1cztEsf/"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "这个刀子真甜",
+      "url": "https://space.bilibili.com/23315338"
+    },
+    {
+      "role": "credited-character-designer",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    },
+    {
+      "role": "credited-original-designer",
+      "title": "上善无形",
+      "url": "https://space.bilibili.com/4456176"
+    }
+  ],
+  "creditedVideos": [],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/801681a10036a66889b27ca3e42fd5517636bf76.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-02T09:24:19.951Z",
+    "sha256": "3f7d98fdc03601f6489ccfba43fd75db820879df20f1b57131e5a96ed29d533f",
+    "sha1": "801681a10036a66889b27ca3e42fd5517636bf76",
+    "bytes": 461110,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "constant": false
+  },
+  "scope": "Official upload metadata, cumulative likes, publisher and the posted cover were verified. Artwork terms follow the creator and cited sources."
+}

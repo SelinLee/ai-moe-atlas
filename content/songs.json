@@ -11,7 +11,7 @@
     "title": {"zh": "Let Me Go · 大肥鱼摸鱼歌", "en": "Let Me Go · Fat Fish’s Slacking Song", "ja": "Let Me Go · 大きな魚のサボり歌"},
     "original": {"credit": "星落落_oi", "url": "https://www.bilibili.com/video/BV13SYr6dEiQ/"},
     "image": {"path": "collected/shangshan-whale/portrait/preview.webp", "kind": "characterReference", "credit": "上善无形", "source": "https://www.bilibili.com/opus/1231977657712771073"},
-    "versions": [{"id": "let-me-go-music-source", "type": "arrangement"}, {"id": "bv1xm4i6oegk", "type": "mv"}, {"id": "bv19j4y6qerj", "type": "mv"}, {"id": "bv1c7h16jehj", "type": "mv"}, {"id": "bv1qhn46bebc", "type": "mv"}, {"id": "bv1exnv6je1j", "type": "mv"}, {"id": "bv1mthc6leba", "type": "mv"}, {"id": "bv1tepx6nen9", "type": "mv"}, {"id": "bv1o5sr6me6f", "type": "arrangement"}, {"id": "bv1pueu6cefg", "type": "mv"}, {"id": "bv1m9n46cewk", "type": "cover"}, {"id": "bv1hxnq6nedc", "type": "mv"}, {"id": "bv13syr6deiq", "type": "original-mv"}, {"id": "bv1xyee6wez8", "type": "arrangement"}, {"id": "bv19ben6iejt", "type": "arrangement"}, {"id": "bv13ues6jemv", "type": "remix"}, {"id": "bv1gaea6meyj", "type": "arrangement"}, {"id": "bv1freb6ierc", "type": "mv"}, {"id": "bv1p6au6uebh", "type": "arrangement"}]
+    "versions": [{"id": "let-me-go-music-source", "type": "arrangement"}, {"id": "bv1xm4i6oegk", "type": "mv"}, {"id": "bv19j4y6qerj", "type": "mv"}, {"id": "bv1c7h16jehj", "type": "mv"}, {"id": "bv1qhn46bebc", "type": "mv"}, {"id": "bv1exnv6je1j", "type": "mv"}, {"id": "bv1mthc6leba", "type": "mv"}, {"id": "bv1tepx6nen9", "type": "mv"}, {"id": "bv1o5sr6me6f", "type": "arrangement"}, {"id": "bv1pueu6cefg", "type": "mv"}, {"id": "bv1m9n46cewk", "type": "cover"}, {"id": "bv1hxnq6nedc", "type": "mv"}, {"id": "bv13syr6deiq", "type": "original-mv"}, {"id": "bv1xyee6wez8", "type": "arrangement"}, {"id": "bv19ben6iejt", "type": "arrangement"}, {"id": "bv13ues6jemv", "type": "remix"}, {"id": "bv1gaea6meyj", "type": "arrangement"}, {"id": "bv1freb6ierc", "type": "mv"}, {"id": "bv1p6au6uebh", "type": "arrangement"}, {"id": "bv1v11yzsewy", "type": "mv"}]
   },
   {
     "id": "world-execute-me",
@@ -1902,5 +1902,41 @@
     "title": {"zh": "リテラチュア ·《魔女之旅》片头曲", "en": "Literature · Wandering Witch Opening", "ja": "リテラチュア"},
     "original": {"credit": "上田麗奈 · Reina Ueda", "url": "https://www.youtube.com/watch?v=ufLKDNlLrAQ"},
     "versions": [{"id": "bv1gr1kzbel1", "type": "cover"}]
+  },
+  {
+    "id": "kaibutsu-yoasobi",
+    "title": {
+      "zh": "怪物 · YOASOBI",
+      "en": "Monster · YOASOBI",
+      "ja": "怪物 · YOASOBI"
+    },
+    "original": {
+      "credit": "YOASOBI · Ayase",
+      "url": "https://music.apple.com/jp/album/%E6%80%AA%E7%89%A9-single/1544083976"
+    },
+    "versions": [
+      {
+        "id": "bv1n6yzzteyy",
+        "type": "cover"
+      }
+    ]
+  },
+  {
+    "id": "ugoku-ugoku-girls-last-tour",
+    "title": {
+      "zh": "動く、動く · 少女终末旅行",
+      "en": "Ugoku, Ugoku · Girls’ Last Tour",
+      "ja": "動く、動く · 少女終末旅行"
+    },
+    "original": {
+      "credit": "水瀬いのり · 久保ユリカ · 毛蟹",
+      "url": "https://music.apple.com/jp/album/tv%E3%82%A2%E3%83%8B%E3%83%A1-%E5%B0%91%E5%A5%B3%E7%B5%82%E6%9C%AB%E6%97%85%E8%A1%8C-%E3%82%AA%E3%83%BC%E3%83%97%E3%83%8B%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E-%E5%8B%95%E3%81%8F-%E5%8B%95%E3%81%8F-ep/1305659046"
+    },
+    "versions": [
+      {
+        "id": "bv1a2sk6meu4",
+        "type": "cover"
+      }
+    ]
   }
 ]

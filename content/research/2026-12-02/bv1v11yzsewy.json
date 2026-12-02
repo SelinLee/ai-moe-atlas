@@ -1,0 +1,49 @@
+{
+  "url": "https://www.bilibili.com/video/BV1v11YzSEWy/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-02T09:23:44.536Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1v11YzSEWy",
+  "method": "isolated-headless-google-chrome",
+  "metadata": {
+    "bvid": "BV1v11YzSEWy",
+    "title": "歌姬大肥鱼单曲 - Let Me Go 动画PV 【AI MV大赛】",
+    "owner": {
+      "name": "Roozenlz",
+      "mid": 88704593
+    },
+    "pubdate": 1796096959,
+    "duration": 126
+  },
+  "sourceSha256": "5952ecd026a24174d57ae94d188fc5116670a40d276bfb4f6f629fa03c6a7a47",
+  "descriptionSha256": "8d9d10a52ecc80bcbd56ea023c9a99e0fbeb24fe40abc55c0e6e496aeb621174",
+  "relations": [
+    {
+      "role": "credited-arrangement",
+      "title": "罐装毕加索",
+      "url": "https://www.bilibili.com/video/BV1XbY66nEWr/"
+    },
+    {
+      "role": "original-song",
+      "title": "星落落_oi",
+      "url": "https://www.bilibili.com/video/BV13SYr6dEiQ/"
+    }
+  ],
+  "creditedVideos": [
+    "BV1XbY66nEWr",
+    "BV13SYr6dEiQ"
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/e92022c610acb23fdbf2f56030c1d628a6679836.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-02T09:24:26.918Z",
+    "sha256": "33530bb71bbdfaf83be87115448269fd35687cb5ebb4ab6023158a3393b2aed9",
+    "sha1": "e92022c610acb23fdbf2f56030c1d628a6679836",
+    "bytes": 98106,
+    "width": 1080,
+    "height": 607,
+    "format": "jpeg",
+    "constant": false
+  },
+  "scope": "Official upload metadata, cumulative likes, publisher and the posted cover were verified. Artwork terms follow the creator and cited sources."
+}

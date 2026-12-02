@@ -1,0 +1,41 @@
+{
+  "url": "https://www.bilibili.com/video/BV1N6yZzTEYY/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-02T09:23:50.781Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1N6yZzTEYY",
+  "method": "isolated-headless-google-chrome",
+  "metadata": {
+    "bvid": "BV1N6yZzTEYY",
+    "title": "怪物｜YOASOBI「动物狂想曲」OP【大肥鱼 · AI翻唱】",
+    "owner": {
+      "name": "小肥鱼丶安安",
+      "mid": 3493144981145736
+    },
+    "pubdate": 1795519894,
+    "duration": 205
+  },
+  "sourceSha256": "05590aee6372eee4372f366aaf9dcfeffa64cd31783be710d18f14a18aa64bb4",
+  "descriptionSha256": "c92b4d771d336347b7f4802471e6c9f8fbb34dd83ec091d19c57a7ac65fc6310",
+  "relations": [
+    {
+      "role": "verified-song-release",
+      "title": "YOASOBI · Ayase",
+      "url": "https://music.apple.com/jp/album/%E6%80%AA%E7%89%A9-single/1544083976"
+    }
+  ],
+  "creditedVideos": [],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/fb56e6846d6856d856163510a52041853a0aa08e.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-02T09:24:28.968Z",
+    "sha256": "66606eca90fd0e71298a317caa7bee937d9375a7b248e02524200883da855f2c",
+    "sha1": "fb56e6846d6856d856163510a52041853a0aa08e",
+    "bytes": 162702,
+    "width": 1146,
+    "height": 644,
+    "format": "jpeg",
+    "constant": false
+  },
+  "scope": "Official upload metadata, cumulative likes, publisher and the posted cover were verified. Artwork terms follow the creator and cited sources."
+}

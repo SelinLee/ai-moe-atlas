@@ -3,9 +3,9 @@
   "updatedAt": "2026-12-02",
   "scope": "source-metadata-only",
   "pendingAnimationEvidence": {
-    "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-top-702-recheck.json",
+    "path": "content/research/2026-12-02/bilibili-cumulative-likes-december-2-animation-discovery.json",
     "kind": "browser-metadata-extract",
-    "sha256": "e6135f6ad46d38420d3c5adf651dda1f3aef09b21438c9a3b692185d43060916"
+    "sha256": "b85e05bcbf5d25895880fa3ee11e41583f3db1ce536f787f7fca403ffefb3e04"
   },
   "records": [
     {
@@ -190421,6 +190421,888 @@
         "httpStatus": 200,
         "attemptedAt": "2026-12-02T08:30:56.229Z",
         "scope": "Pinned public project documentation and image files checked byte-for-byte. The project code and published executable were not run."
+      }
+    },
+    {
+      "id": "bv1sm1bz9ev2",
+      "bvid": "BV1Sm1Bz9EV2",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "大肥鱼的日常大冒险 EP03 · 深夜洗衣房",
+        "en": "Fat Fish’s Daily Adventure EP03 · Midnight Laundromat",
+        "ja": "大肥魚の日常大冒険 EP03 · 深夜のコインランドリー"
+      },
+      "sourceTitle": "大肥鱼的日常大冒险 EP03：深夜洗衣房",
+      "publisher": "哦鲸鲸开拍中",
+      "url": "https://www.bilibili.com/video/BV1Sm1Bz9EV2/",
+      "summary": {
+        "zh": "第三集设在深夜的投币洗衣房。发布者注明全片是 AI 生成的虚构同人短片。",
+        "en": "Episode 3 takes place in a late-night laundromat. The uploader describes it as an AI-generated fictional fan short.",
+        "ja": "第3話は深夜のコインランドリーが舞台。投稿者は AI 生成の架空のファン短編と記載しています。"
+      },
+      "rights": {
+        "zh": "提供作者投稿与配图出处，图件和音频的使用按原发布者与对应权利人的条件核对。",
+        "en": "Links to the original upload and cover. Reuse of artwork and audio follows the publisher’s and rights holders’ applicable terms.",
+        "ja": "元の投稿とカバーの出典を案内。画像と音声の利用は、投稿者と各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-02",
+      "publicationDate": "2026-12-02",
+      "publishedAt": "2026-12-01T18:13:06.000Z",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "哦鲸鲸开拍中",
+          "url": "https://space.bilibili.com/3707062869559595"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-02/bv1sm1bz9ev2.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "b241212447a2775ea29325eda533fb42ed0c035e9097d63a59b43bb24caf02ba"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome-bilibili-view",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-02T09:23:37.233Z",
+        "scope": "Official upload metadata, cumulative likes, publisher and the posted cover were verified. Artwork terms follow the creator and cited sources."
+      },
+      "likes": {
+        "count": 8,
+        "observedAt": "2026-12-02T09:23:37.233Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Sm1Bz9EV2",
+        "evidence": {
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-december-2-animation-discovery.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "b85e05bcbf5d25895880fa3ee11e41583f3db1ce536f787f7fca403ffefb3e04"
+        }
+      }
+    },
+    {
+      "id": "bv1vn1dzjeca",
+      "bvid": "BV1vN1dzjEca",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "大肥鱼 · 学新技能",
+        "en": "Fat Fish · Learning a New Skill",
+        "ja": "大肥魚 · 新しい技の練習"
+      },
+      "sourceTitle": "学点新技能非得让我给她拍#大肥鱼动画",
+      "publisher": "todearuuu",
+      "url": "https://www.bilibili.com/video/BV1vN1dzjEca/",
+      "summary": {
+        "zh": "todearuuu 投稿的大肥鱼动画短片，时长 16 秒。",
+        "en": "A 16-second Fat Fish animation short uploaded by todearuuu.",
+        "ja": "todearuuu が投稿した16秒の大肥魚アニメ短編です。"
+      },
+      "rights": {
+        "zh": "提供作者投稿与配图出处，图件和音频的使用按原发布者与对应权利人的条件核对。",
+        "en": "Links to the original upload and cover. Reuse of artwork and audio follows the publisher’s and rights holders’ applicable terms.",
+        "ja": "元の投稿とカバーの出典を案内。画像と音声の利用は、投稿者と各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-02",
+      "publicationDate": "2026-11-30",
+      "publishedAt": "2026-11-30T14:51:54.000Z",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "todearuuu",
+          "url": "https://space.bilibili.com/1764362935"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-02/bv1vn1dzjeca.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "4ac61db3612c4033a441137511c38f16c3c098c251c832b524cf7d5677499172"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome-bilibili-view",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-02T09:23:38.174Z",
+        "scope": "Official upload metadata, cumulative likes, publisher and the posted cover were verified. Artwork terms follow the creator and cited sources."
+      },
+      "likes": {
+        "count": 14,
+        "observedAt": "2026-12-02T09:23:38.174Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vN1dzjEca",
+        "evidence": {
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-december-2-animation-discovery.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "b85e05bcbf5d25895880fa3ee11e41583f3db1ce536f787f7fca403ffefb3e04"
+        }
+      }
+    },
+    {
+      "id": "bv1vn1xzbebq",
+      "bvid": "BV1vn1XzBEbq",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "带着大肥鱼穿越2006年 · 第67集",
+        "en": "Back to 2006 With Fat Fish · Episode 67",
+        "ja": "大肥魚と2006年へ · 第67話"
+      },
+      "sourceTitle": "带着大肥鱼穿越2006年 第六十七集【动画短片】",
+      "publisher": "不正经的游戏讲师",
+      "url": "https://www.bilibili.com/video/BV1vn1XzBEbq/",
+      "summary": {
+        "zh": "不正经的游戏讲师发布的系列动画第 67 集。简介署名这个刀子真甜、ZipZipPipe、上善无形为角色形象参考来源。",
+        "en": "Episode 67 of the series by 不正经的游戏讲师. The description credits 这个刀子真甜, ZipZipPipe and 上善无形 as character references.",
+        "ja": "不正经的游戏讲师のシリーズ第67話。説明欄はキャラクターの参照元に这个刀子真甜、ZipZipPipe、上善无形を挙げています。"
+      },
+      "rights": {
+        "zh": "提供作者投稿与配图出处，图件和音频的使用按原发布者与对应权利人的条件核对。",
+        "en": "Links to the original upload and cover. Reuse of artwork and audio follows the publisher’s and rights holders’ applicable terms.",
+        "ja": "元の投稿とカバーの出典を案内。画像と音声の利用は、投稿者と各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-02",
+      "publicationDate": "2026-11-30",
+      "publishedAt": "2026-11-30T13:25:48.000Z",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "不正经的游戏讲师",
+          "url": "https://space.bilibili.com/672414656"
+        },
+        {
+          "role": "same-series",
+          "title": "带着大肥鱼穿越 2006 年 · 第 57 集",
+          "url": "https://www.bilibili.com/video/BV1vU1cztEsf/"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "这个刀子真甜",
+          "url": "https://space.bilibili.com/23315338"
+        },
+        {
+          "role": "credited-character-designer",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "credited-original-designer",
+          "title": "上善无形",
+          "url": "https://space.bilibili.com/4456176"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-02/bv1vn1xzbebq.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "43edb6207d9512bb534a80b4f145d10366833e65745553764d3e0181026c6c85"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome-bilibili-view",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-02T09:23:39.524Z",
+        "scope": "Official upload metadata, cumulative likes, publisher and the posted cover were verified. Artwork terms follow the creator and cited sources."
+      },
+      "likes": {
+        "count": 39,
+        "observedAt": "2026-12-02T09:23:39.524Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vn1XzBEbq",
+        "evidence": {
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-december-2-animation-discovery.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "b85e05bcbf5d25895880fa3ee11e41583f3db1ce536f787f7fca403ffefb3e04"
+        }
+      }
+    },
+    {
+      "id": "bv1s61xzreey",
+      "bvid": "BV1s61XzREEy",
+      "category": "animation",
+      "subtype": "commentary",
+      "title": {
+        "zh": "大肥鱼的动画工厂",
+        "en": "Fat Fish’s Animation Factory",
+        "ja": "大肥魚のアニメ工場"
+      },
+      "sourceTitle": "大肥鱼给自己搭的动画工厂૧(●´৺`●)૭，鲸鲸真是太棒了",
+      "publisher": "爱丽丝的小白兔",
+      "url": "https://www.bilibili.com/video/BV1s61XzREEy/",
+      "summary": {
+        "zh": "爱丽丝的小白兔上传的 79 秒视频，投稿以大肥鱼的动画工厂为题。",
+        "en": "A 79-second upload by 爱丽丝的小白兔 titled Fat Fish’s Animation Factory.",
+        "ja": "爱丽丝的小白兔が「大肥魚のアニメ工場」と題して投稿した79秒の動画です。"
+      },
+      "rights": {
+        "zh": "提供作者投稿与配图出处，图件和音频的使用按原发布者与对应权利人的条件核对。",
+        "en": "Links to the original upload and cover. Reuse of artwork and audio follows the publisher’s and rights holders’ applicable terms.",
+        "ja": "元の投稿とカバーの出典を案内。画像と音声の利用は、投稿者と各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-02",
+      "publicationDate": "2026-11-30",
+      "publishedAt": "2026-11-30T12:47:42.000Z",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "爱丽丝的小白兔",
+          "url": "https://space.bilibili.com/11096547"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-02/bv1s61xzreey.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "9ab77b1bcabde244c5042da8170fb901669cddfdac6a440b8d2780e5cdff45e3"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome-bilibili-view",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-02T09:23:40.394Z",
+        "scope": "Official upload metadata, cumulative likes, publisher and the posted cover were verified. Artwork terms follow the creator and cited sources."
+      },
+      "likes": {
+        "count": 34,
+        "observedAt": "2026-12-02T09:23:40.394Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1s61XzREEy",
+        "evidence": {
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-december-2-animation-discovery.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "b85e05bcbf5d25895880fa3ee11e41583f3db1ce536f787f7fca403ffefb3e04"
+        }
+      }
+    },
+    {
+      "id": "bv1v11yzsewy",
+      "bvid": "BV1v11YzSEWy",
+      "category": "animation",
+      "subtype": "mv",
+      "title": {
+        "zh": "歌姬大肥鱼 · Let Me Go 动画 PV",
+        "en": "Fat Fish Singer · Let Me Go Animated PV",
+        "ja": "歌姫大肥魚 · Let Me Go アニメ PV"
+      },
+      "sourceTitle": "歌姬大肥鱼单曲 - Let Me Go 动画PV 【AI MV大赛】",
+      "publisher": "Roozenlz",
+      "url": "https://www.bilibili.com/video/BV1v11YzSEWy/",
+      "summary": {
+        "zh": "Roozenlz 发布的《Let Me Go》动画 PV。简介把配乐改编追溯至罐装毕加索，并署名星落落_oi 的原作。",
+        "en": "Roozenlz’s animated PV for Let Me Go. The description traces the arrangement to 罐装毕加索 and the original to 星落落_oi.",
+        "ja": "Roozenlz の「Let Me Go」アニメ PV。説明欄は編曲を罐装毕加索、原曲を星落落_oi とクレジットしています。"
+      },
+      "rights": {
+        "zh": "提供作者投稿与配图出处，图件和音频的使用按原发布者与对应权利人的条件核对。",
+        "en": "Links to the original upload and cover. Reuse of artwork and audio follows the publisher’s and rights holders’ applicable terms.",
+        "ja": "元の投稿とカバーの出典を案内。画像と音声の利用は、投稿者と各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-02",
+      "publicationDate": "2026-12-01",
+      "publishedAt": "2026-12-01T03:49:19.000Z",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "Roozenlz",
+          "url": "https://space.bilibili.com/88704593"
+        },
+        {
+          "role": "credited-arrangement",
+          "title": "罐装毕加索",
+          "url": "https://www.bilibili.com/video/BV1XbY66nEWr/"
+        },
+        {
+          "role": "original-song",
+          "title": "星落落_oi",
+          "url": "https://www.bilibili.com/video/BV13SYr6dEiQ/"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-02/bv1v11yzsewy.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "b2e9a68ec8e154da9e0883ae287d0fcbe73d3ec6456bc35474c09d9bcc83aa8b"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome-bilibili-view",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-02T09:23:44.536Z",
+        "scope": "Official upload metadata, cumulative likes, publisher and the posted cover were verified. Artwork terms follow the creator and cited sources."
+      },
+      "likes": {
+        "count": 11,
+        "observedAt": "2026-12-02T09:23:44.536Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1v11YzSEWy",
+        "evidence": {
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-december-2-animation-discovery.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "b85e05bcbf5d25895880fa3ee11e41583f3db1ce536f787f7fca403ffefb3e04"
+        }
+      }
+    },
+    {
+      "id": "bv1zh1szpeqs",
+      "bvid": "BV1Zh1SzPEQs",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "AI 娘的工作日常 · 蓝色大肥鱼下班",
+        "en": "AI Girls at Work · Fat Fish Clocks Out",
+        "ja": "AI 娘の仕事日常 · 青い大肥魚の退勤"
+      },
+      "sourceTitle": "AI娘的工作日常，蓝色大肥鱼偷偷的下个班吧",
+      "publisher": "喵影Coco",
+      "url": "https://www.bilibili.com/video/BV1Zh1SzPEQs/",
+      "summary": {
+        "zh": "喵影Coco 上传的 AI 娘工作日常短片，主题为蓝色大肥鱼下班。",
+        "en": "A short by 喵影Coco about the AI girls at work, with Blue Fat Fish clocking out.",
+        "ja": "喵影Coco が公開した AI 娘の仕事日常短編。青い大肥魚の退勤をテーマにしています。"
+      },
+      "rights": {
+        "zh": "提供作者投稿与配图出处，图件和音频的使用按原发布者与对应权利人的条件核对。",
+        "en": "Links to the original upload and cover. Reuse of artwork and audio follows the publisher’s and rights holders’ applicable terms.",
+        "ja": "元の投稿とカバーの出典を案内。画像と音声の利用は、投稿者と各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-02",
+      "publicationDate": "2026-12-01",
+      "publishedAt": "2026-12-01T02:15:00.000Z",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "喵影Coco",
+          "url": "https://space.bilibili.com/302307851"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-02/bv1zh1szpeqs.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "c82476348aeffe43588518037be8840c86d830c12d2fa21231c882ba871cdc27"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome-bilibili-view",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-02T09:23:45.380Z",
+        "scope": "Official upload metadata, cumulative likes, publisher and the posted cover were verified. Artwork terms follow the creator and cited sources."
+      },
+      "likes": {
+        "count": 15,
+        "observedAt": "2026-12-02T09:23:45.380Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Zh1SzPEQs",
+        "evidence": {
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-december-2-animation-discovery.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "b85e05bcbf5d25895880fa3ee11e41583f3db1ce536f787f7fca403ffefb3e04"
+        }
+      }
+    },
+    {
+      "id": "bv1h91ezpe8z",
+      "bvid": "BV1H91ezPE8Z",
+      "category": "animation",
+      "subtype": "op",
+      "title": {
+        "zh": "翼·年代记 × AI 娘",
+        "en": "Tsubasa Chronicle × AI Girls",
+        "ja": "ツバサ・クロニクル × AI 娘"
+      },
+      "sourceTitle": "【翼年代记OP】ai娘",
+      "publisher": "灵猫_喵喵",
+      "url": "https://www.bilibili.com/video/BV1H91ezPE8Z/",
+      "summary": {
+        "zh": "灵猫_喵喵以《翼·年代记》为题发布的同人短片。标题标为 OP，简介引用 OP／ED 合集中使用的 ED 素材，并署名 ZipZipPipe 的角色形象。",
+        "en": "灵猫_喵喵’s Tsubasa Chronicle fan short. The title says OP. The description cites ED footage from an OP/ED compilation and credits ZipZipPipe’s character designs.",
+        "ja": "灵猫_喵喵による『ツバサ・クロニクル』のファン短編。投稿タイトルは OP、説明欄は OP・ED 集の ED 素材を参照し、キャラクターを ZipZipPipe とクレジットしています。"
+      },
+      "rights": {
+        "zh": "提供作者投稿与配图出处，图件和音频的使用按原发布者与对应权利人的条件核对。",
+        "en": "Links to the original upload and cover. Reuse of artwork and audio follows the publisher’s and rights holders’ applicable terms.",
+        "ja": "元の投稿とカバーの出典を案内。画像と音声の利用は、投稿者と各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-02",
+      "publicationDate": "2026-12-01",
+      "publishedAt": "2026-12-01T09:49:09.000Z",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "灵猫_喵喵",
+          "url": "https://space.bilibili.com/213822603"
+        },
+        {
+          "role": "uploader-cited-footage",
+          "title": "「翼·年代记」OP/ED全收录（1080P+蓝光典藏版）",
+          "url": "https://www.bilibili.com/video/BV1yz411B7BW/"
+        },
+        {
+          "role": "credited-character-designer",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-02/bv1h91ezpe8z.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "b25f7ba0e2058d3c68c27bb61a69cf6189ac1b975e840a4ef1ac66dbed374863"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome-bilibili-view",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-02T09:23:46.294Z",
+        "scope": "Official upload metadata, cumulative likes, publisher and the posted cover were verified. Artwork terms follow the creator and cited sources."
+      },
+      "likes": {
+        "count": 13,
+        "observedAt": "2026-12-02T09:23:46.294Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1H91ezPE8Z",
+        "evidence": {
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-december-2-animation-discovery.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "b85e05bcbf5d25895880fa3ee11e41583f3db1ce536f787f7fca403ffefb3e04"
+        }
+      }
+    },
+    {
+      "id": "bv1c81yz8euj",
+      "bvid": "BV1C81yz8EUj",
+      "category": "animation",
+      "subtype": "op",
+      "title": {
+        "zh": "胆大党 OP × 梁圣与 AI 娘",
+        "en": "Dandadan OP × Liang and AI Girls",
+        "ja": "ダンダダン OP × 梁聖と AI 娘"
+      },
+      "sourceTitle": "胆大党OP x 梁圣&AI娘",
+      "publisher": "雷神盗火",
+      "url": "https://www.bilibili.com/video/BV1C81yz8EUj/",
+      "summary": {
+        "zh": "雷神盗火发布的《胆大党》片头同人改编，简介将角色形象出处署名为 ZipZipPipe。",
+        "en": "雷神盗火’s fan adaptation of the Dandadan opening. The description credits ZipZipPipe for the character designs.",
+        "ja": "雷神盗火による『ダンダダン』OP のファンアレンジ。説明欄はキャラクターデザインを ZipZipPipe とクレジットしています。"
+      },
+      "rights": {
+        "zh": "提供作者投稿与配图出处，图件和音频的使用按原发布者与对应权利人的条件核对。",
+        "en": "Links to the original upload and cover. Reuse of artwork and audio follows the publisher’s and rights holders’ applicable terms.",
+        "ja": "元の投稿とカバーの出典を案内。画像と音声の利用は、投稿者と各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-02",
+      "publicationDate": "2026-11-29",
+      "publishedAt": "2026-11-29T13:56:54.000Z",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "雷神盗火",
+          "url": "https://space.bilibili.com/17811689"
+        },
+        {
+          "role": "credited-character-designer",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-02/bv1c81yz8euj.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "eb0090c536bb1a1affb3bc626f86b08e9b01ad2d1e9e32d2cee844f628ccaaa0"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome-bilibili-view",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-02T09:23:47.965Z",
+        "scope": "Official upload metadata, cumulative likes, publisher and the posted cover were verified. Artwork terms follow the creator and cited sources."
+      },
+      "likes": {
+        "count": 14,
+        "observedAt": "2026-12-02T09:23:47.965Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1C81yz8EUj",
+        "evidence": {
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-december-2-animation-discovery.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "b85e05bcbf5d25895880fa3ee11e41583f3db1ce536f787f7fca403ffefb3e04"
+        }
+      }
+    },
+    {
+      "id": "bv1ztykzcezq",
+      "bvid": "BV1ZTykzCEzq",
+      "category": "animation",
+      "subtype": "op",
+      "title": {
+        "zh": "AI の彼方 · 境界的彼方 OP 描改",
+        "en": "Beyond the AI · Beyond the Boundary OP Redraw",
+        "ja": "AI の彼方 · 境界の彼方 OP トレス"
+      },
+      "sourceTitle": "AIの彼方  ai娘op描改",
+      "publisher": "桃莉鸭",
+      "url": "https://www.bilibili.com/video/BV1ZTykzCEzq/",
+      "summary": {
+        "zh": "桃莉鸭发布的《境界的彼方》片头描改，简介署名 ZipZipPipe 的 AI 娘形象。",
+        "en": "桃莉鸭’s redraw of the Beyond the Boundary opening. The description credits ZipZipPipe’s AI-girl designs.",
+        "ja": "桃莉鸭 による『境界の彼方』OP のトレス作品。説明欄は AI 娘のデザインを ZipZipPipe とクレジットしています。"
+      },
+      "rights": {
+        "zh": "提供作者投稿与配图出处，图件和音频的使用按原发布者与对应权利人的条件核对。",
+        "en": "Links to the original upload and cover. Reuse of artwork and audio follows the publisher’s and rights holders’ applicable terms.",
+        "ja": "元の投稿とカバーの出典を案内。画像と音声の利用は、投稿者と各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-02",
+      "publicationDate": "2026-11-25",
+      "publishedAt": "2026-11-25T12:38:14.000Z",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "桃莉鸭",
+          "url": "https://space.bilibili.com/1513368379"
+        },
+        {
+          "role": "credited-character-designer",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-02/bv1ztykzcezq.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "27866351719aa5d3009c38ab9c648faf5cd7ad9b2fe85844edb2b2b548074d38"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome-bilibili-view",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-02T09:23:49.953Z",
+        "scope": "Official upload metadata, cumulative likes, publisher and the posted cover were verified. Artwork terms follow the creator and cited sources."
+      },
+      "likes": {
+        "count": 79,
+        "observedAt": "2026-12-02T09:23:49.953Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ZTykzCEzq",
+        "evidence": {
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-december-2-animation-discovery.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "b85e05bcbf5d25895880fa3ee11e41583f3db1ce536f787f7fca403ffefb3e04"
+        }
+      }
+    },
+    {
+      "id": "bv1n6yzzteyy",
+      "bvid": "BV1N6yZzTEYY",
+      "category": "animation",
+      "subtype": "mv",
+      "title": {
+        "zh": "大肥鱼翻唱 · 怪物",
+        "en": "Fat Fish Cover · Monster",
+        "ja": "大肥魚カバー · 怪物"
+      },
+      "sourceTitle": "怪物｜YOASOBI「动物狂想曲」OP【大肥鱼 · AI翻唱】",
+      "publisher": "小肥鱼丶安安",
+      "url": "https://www.bilibili.com/video/BV1N6yZzTEYY/",
+      "summary": {
+        "zh": "小肥鱼丶安安发布的 AI 翻唱 MV，画面采用贴纸手账风格。原曲由 YOASOBI 演唱、Ayase 词曲创作。",
+        "en": "小肥鱼丶安安’s AI cover MV uses a sticker scrapbook style. The original is performed by YOASOBI and written by Ayase.",
+        "ja": "小肥鱼丶安安による、ステッカー手帳風の AI カバー MV。原曲は YOASOBI が歌い、Ayase が作詞・作曲しています。"
+      },
+      "rights": {
+        "zh": "提供作者投稿与配图出处，图件和音频的使用按原发布者与对应权利人的条件核对。",
+        "en": "Links to the original upload and cover. Reuse of artwork and audio follows the publisher’s and rights holders’ applicable terms.",
+        "ja": "元の投稿とカバーの出典を案内。画像と音声の利用は、投稿者と各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-02",
+      "publicationDate": "2026-11-24",
+      "publishedAt": "2026-11-24T11:31:34.000Z",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "小肥鱼丶安安",
+          "url": "https://space.bilibili.com/3493144981145736"
+        },
+        {
+          "role": "verified-song-release",
+          "title": "YOASOBI · Ayase",
+          "url": "https://music.apple.com/jp/album/%E6%80%AA%E7%89%A9-single/1544083976"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-02/bv1n6yzzteyy.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "0f7799af502220498256185c116ac7205e3b4599e86999612bae4b9701f560a4"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome-bilibili-view",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-02T09:23:50.781Z",
+        "scope": "Official upload metadata, cumulative likes, publisher and the posted cover were verified. Artwork terms follow the creator and cited sources."
+      },
+      "likes": {
+        "count": 40,
+        "observedAt": "2026-12-02T09:23:50.781Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1N6yZzTEYY",
+        "evidence": {
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-december-2-animation-discovery.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "b85e05bcbf5d25895880fa3ee11e41583f3db1ce536f787f7fca403ffefb3e04"
+        }
+      }
+    },
+    {
+      "id": "bv1kbyszvecj",
+      "bvid": "BV1kbyszvEcj",
+      "category": "animation",
+      "subtype": "op",
+      "title": {
+        "zh": "大肥鱼 · 假面骑士 Myth 片头剪辑",
+        "en": "Fat Fish · Kamen Rider Myth Opening Edit",
+        "ja": "大肥魚 · 仮面ライダー Myth OP 編集"
+      },
+      "sourceTitle": "大肥鱼5毛钱剪的假面骑士myth的op",
+      "publisher": "梦于黎明前清醒",
+      "url": "https://www.bilibili.com/video/BV1kbyszvEcj/",
+      "summary": {
+        "zh": "梦于黎明前清醒上传的片头剪辑，投稿标题将作品标为大肥鱼与假面骑士 Myth 的二创。",
+        "en": "An opening edit uploaded by 梦于黎明前清醒 and titled as a Fat Fish and Kamen Rider Myth fan work.",
+        "ja": "梦于黎明前清醒の OP 編集。投稿タイトルは大肥魚と仮面ライダー Myth のファン作品としています。"
+      },
+      "rights": {
+        "zh": "提供作者投稿与配图出处，图件和音频的使用按原发布者与对应权利人的条件核对。",
+        "en": "Links to the original upload and cover. Reuse of artwork and audio follows the publisher’s and rights holders’ applicable terms.",
+        "ja": "元の投稿とカバーの出典を案内。画像と音声の利用は、投稿者と各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-02",
+      "publicationDate": "2026-11-20",
+      "publishedAt": "2026-11-20T14:58:30.000Z",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "梦于黎明前清醒",
+          "url": "https://space.bilibili.com/2132851788"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-02/bv1kbyszvecj.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "24950e256398b2cbcee168136aa123560ad98ca60f82b320e2ce404be52e407f"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome-bilibili-view",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-02T09:23:51.606Z",
+        "scope": "Official upload metadata, cumulative likes, publisher and the posted cover were verified. Artwork terms follow the creator and cited sources."
+      },
+      "likes": {
+        "count": 3,
+        "observedAt": "2026-12-02T09:23:51.606Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kbyszvEcj",
+        "evidence": {
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-december-2-animation-discovery.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "b85e05bcbf5d25895880fa3ee11e41583f3db1ce536f787f7fca403ffefb3e04"
+        }
+      }
+    },
+    {
+      "id": "bv14usq6seda",
+      "bvid": "BV14usQ6sEda",
+      "category": "animation",
+      "subtype": "op",
+      "title": {
+        "zh": "星之终途 OP · 大肥鱼版",
+        "en": "Stella of the End OP · Fat Fish Version",
+        "ja": "終のステラ OP · 大肥魚版"
+      },
+      "sourceTitle": "星之终途op 但是女主是大肥鱼",
+      "publisher": "鸦羽的日常荒废",
+      "url": "https://www.bilibili.com/video/BV14usQ6sEda/",
+      "summary": {
+        "zh": "鸦羽的日常荒废发布的《星之终途》片头替换二创。简介链接 Key 官方发布的 OP Movie。",
+        "en": "鸦羽的日常荒废’s character replacement of the Stella of the End opening. The description links Key’s official opening video.",
+        "ja": "鸦羽的日常荒废による『終のステラ』OP のキャラクター差し替え作品。説明欄は Key 公式の OP Movie へリンクしています。"
+      },
+      "rights": {
+        "zh": "提供作者投稿与配图出处，图件和音频的使用按原发布者与对应权利人的条件核对。",
+        "en": "Links to the original upload and cover. Reuse of artwork and audio follows the publisher’s and rights holders’ applicable terms.",
+        "ja": "元の投稿とカバーの出典を案内。画像と音声の利用は、投稿者と各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-02",
+      "publicationDate": "2026-11-19",
+      "publishedAt": "2026-11-19T01:30:00.000Z",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "鸦羽的日常荒废",
+          "url": "https://space.bilibili.com/588915604"
+        },
+        {
+          "role": "official-opening-footage",
+          "title": "Key『星之终途（終のステラ）』OP Movie",
+          "url": "https://www.bilibili.com/video/BV1Ya411T7dN/"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-02/bv14usq6seda.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "3de28071da26f39e5bd27afc058202445c27ba3deb2f9601cc55eba16abad481"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome-bilibili-view",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-02T09:23:52.428Z",
+        "scope": "Official upload metadata, cumulative likes, publisher and the posted cover were verified. Artwork terms follow the creator and cited sources."
+      },
+      "likes": {
+        "count": 47,
+        "observedAt": "2026-12-02T09:23:52.428Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV14usQ6sEda",
+        "evidence": {
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-december-2-animation-discovery.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "b85e05bcbf5d25895880fa3ee11e41583f3db1ce536f787f7fca403ffefb3e04"
+        }
+      }
+    },
+    {
+      "id": "bv1a2sk6meu4",
+      "bvid": "BV1a2sk6MEu4",
+      "category": "animation",
+      "subtype": "mv",
+      "title": {
+        "zh": "大肥鱼翻唱 · 動く、動く",
+        "en": "Fat Fish Cover · Ugoku, Ugoku",
+        "ja": "大肥魚カバー · 動く、動く"
+      },
+      "sourceTitle": "【大肥鱼翻唱】動く、動く｜「就算世界只剩两个人，也还是想往前走」（少女终末旅行 OP）",
+      "publisher": "深水区的小鲸鱼",
+      "url": "https://www.bilibili.com/video/BV1a2sk6MEu4/",
+      "summary": {
+        "zh": "深水区的小鲸鱼发布的《少女终末旅行》片头曲翻唱，简介注明大肥鱼音色来源为星落落_oi。",
+        "en": "深水区的小鲸鱼’s cover of the Girls’ Last Tour opening. The description credits 星落落_oi for the voice used for Fat Fish.",
+        "ja": "深水区的小鲸鱼 による『少女終末旅行』OP カバー。説明欄は大肥魚の音色の出典に星落落_oi を挙げています。"
+      },
+      "rights": {
+        "zh": "提供作者投稿与配图出处，图件和音频的使用按原发布者与对应权利人的条件核对。",
+        "en": "Links to the original upload and cover. Reuse of artwork and audio follows the publisher’s and rights holders’ applicable terms.",
+        "ja": "元の投稿とカバーの出典を案内。画像と音声の利用は、投稿者と各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-02",
+      "publicationDate": "2026-11-18",
+      "publishedAt": "2026-11-17T17:45:01.000Z",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "深水区的小鲸鱼",
+          "url": "https://space.bilibili.com/3747576293624805"
+        },
+        {
+          "role": "credited-voice-source",
+          "title": "星落落_oi",
+          "url": "https://space.bilibili.com/30584746"
+        },
+        {
+          "role": "verified-song-release",
+          "title": "水瀬いのり · 久保ユリカ · 毛蟹",
+          "url": "https://music.apple.com/jp/album/tv%E3%82%A2%E3%83%8B%E3%83%A1-%E5%B0%91%E5%A5%B3%E7%B5%82%E6%9C%AB%E6%97%85%E8%A1%8C-%E3%82%AA%E3%83%BC%E3%83%97%E3%83%8B%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E-%E5%8B%95%E3%81%8F-%E5%8B%95%E3%81%8F-ep/1305659046"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-02/bv1a2sk6meu4.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "6542b6dfbe144ed82dcc6f5e55032bbc7aa5bc194bfc50930ac997d7a411e870"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome-bilibili-view",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-02T09:23:53.283Z",
+        "scope": "Official upload metadata, cumulative likes, publisher and the posted cover were verified. Artwork terms follow the creator and cited sources."
+      },
+      "likes": {
+        "count": 31,
+        "observedAt": "2026-12-02T09:23:53.283Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1a2sk6MEu4",
+        "evidence": {
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-december-2-animation-discovery.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "b85e05bcbf5d25895880fa3ee11e41583f3db1ce536f787f7fca403ffefb3e04"
+        }
+      }
+    },
+    {
+      "id": "bv136sb6oejm",
+      "bvid": "BV136sB6oEjM",
+      "category": "animation",
+      "subtype": "mv",
+      "title": {
+        "zh": "大肥鱼翻唱 · 魔剑美神 OP",
+        "en": "Fat Fish Cover · Slayers Opening",
+        "ja": "大肥魚カバー · スレイヤーズ OP"
+      },
+      "sourceTitle": "（大肥鱼歌单）DeepSeek 大肥鱼｜《魔剑美神OP》翻唱",
+      "publisher": "有只电饭锅",
+      "url": "https://www.bilibili.com/video/BV136sB6oEjM/",
+      "summary": {
+        "zh": "有只电饭锅发布的大肥鱼翻唱。投稿标题标为《魔剑美神》OP，具体曲名待核。",
+        "en": "有只电饭锅’s Fat Fish cover. The upload title identifies a Slayers opening, with the exact track still to be verified.",
+        "ja": "有只电饭锅 による大肥魚カバー。投稿タイトルには『スレイヤーズ』OP とあり、曲名は確認待ちです。"
+      },
+      "rights": {
+        "zh": "提供作者投稿与配图出处，图件和音频的使用按原发布者与对应权利人的条件核对。",
+        "en": "Links to the original upload and cover. Reuse of artwork and audio follows the publisher’s and rights holders’ applicable terms.",
+        "ja": "元の投稿とカバーの出典を案内。画像と音声の利用は、投稿者と各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-02",
+      "publicationDate": "2026-11-17",
+      "publishedAt": "2026-11-17T11:04:57.000Z",
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "有只电饭锅",
+          "url": "https://space.bilibili.com/5737197"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-02/bv136sb6oejm.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "9ad8ab559e115040ef1b2aa91889e0f9d590f07e49bf0c577a8eed6af61bce61"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome-bilibili-view",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-02T09:23:54.335Z",
+        "scope": "Official upload metadata, cumulative likes, publisher and the posted cover were verified. Artwork terms follow the creator and cited sources."
+      },
+      "likes": {
+        "count": 38,
+        "observedAt": "2026-12-02T09:23:54.335Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV136sB6oEjM",
+        "evidence": {
+          "path": "content/research/2026-12-02/bilibili-cumulative-likes-december-2-animation-discovery.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "b85e05bcbf5d25895880fa3ee11e41583f3db1ce536f787f7fca403ffefb3e04"
+        }
       }
     }
   ],

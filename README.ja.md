@@ -34,7 +34,7 @@
 [GLM 狐娘 · ZCode 版](https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md) · [Claude 娘「小克」· deslop 執筆カード](https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md) · [DeepSeek クジラ娘 · QQ チャット版](https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md)
 
 <!-- category-picks:songs -->
-**[🎵 楽曲](#songs)** · 304 曲\
+**[🎵 楽曲](#songs)** · 306 曲\
 [人は猫 · 大肥魚カバー](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [我的悲伤是水做的 · 白竜娘の描き直し](https://www.bilibili.com/video/BV14Cnu64ErL/) · [DeepSeek と GPT · メズマライザー](https://www.bilibili.com/video/BV1a84G6sEu6/)
 
 <!-- category-picks:stickers -->
@@ -50,7 +50,7 @@
 [AI GIRLS · 初対面 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ · 吉田のハロウィン漫画](https://note.com/chatgpt_ysd/n/n43469edeace1) · [カワムラ · Gemini の自己決定権](https://note.com/chatgpt_ysd/n/na1af2456310d)
 
 <!-- category-picks:animations -->
-**[🎬 アニメ・動画二次創作](#animations)** · 2375 件\
+**[🎬 アニメ・動画二次創作](#animations)** · 2389 件\
 [チャット画面が彼女の世界のすべてだったら](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大きな魚のシェア生活 · 第2期1〜6話まとめ](https://www.bilibili.com/video/BV14F1uzPEPH/) · [第11夜 · 嫌々ながらの竜](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
@@ -652,7 +652,9 @@ MiMo のウサギメイド、ApprenTice の Gemini ちび猫娘の改変画、Sh
 
 ZipZipPipe の追加作品集と Gemini Pro ver1.00 に Pixiv プレビュー画像ファイルへのリンクを追加しました。作品ページが指定する Pixiv 提供の1200×630 JPEG を保存できます。前回2001〜2375位のうち371件の累計いいね数を更新し、4件は前回の観測値を掲載しています。候補17件は確認待ちです。 [プレビューの確認記録](content/research/2026-12-02/pixiv-gallery-preview-files.json) · [いいねの観測記録](content/research/2026-12-02/bilibili-cumulative-likes-ranks-2001-2375.json)
 
-出典2件に画像リンクを追加しました。大肥魚ステッカーのカタログは固定コミットに掲載された画像へ、AI GIRLS の資料索引は萤火之森QWQ の原投稿カバーへリンクしています。この日の残り700件を BV ID で確認し、691件のいいね数を更新しました。9件は以前の観測値を掲載しています。12月2日にランキング掲載の2,375件をすべて確認し、2,346件で当日の値を取得しました。29件は直近に確認できた値を掲載し、候補17件は確認待ちです。 [画像の確認記録](content/research/2026-12-02/pinned-catalog-and-index-video-covers.json) · [いいねの観測記録](content/research/2026-12-02/bilibili-cumulative-likes-ranks-top-702-recheck.json)
+出典2件に画像リンクを追加しました。大肥魚ステッカーのカタログは固定コミットに掲載された画像へ、AI GIRLS の資料索引は萤火之森QWQ の原投稿カバーへリンクしています。この日の残り700件を BV ID で確認し、691件のいいね数を更新しました。9件は以前の観測値を掲載しています。この確認時点で、12月2日にランキング掲載の2,375件をすべて確認し、2,346件で当日の値を取得しました。29件は直近に確認できた値を掲載し、候補17件は確認待ちです。 [画像の確認記録](content/research/2026-12-02/pinned-catalog-and-index-video-covers.json) · [いいねの観測記録](content/research/2026-12-02/bilibili-cumulative-likes-ranks-top-702-recheck.json)
+
+12月2日夜の更新で、累計いいね数・観測時刻・元投稿のカバーを確認できた二次創作動画を14件追加しました。ランキングは2,389件で、2,360件は当日観測、29件は直近に確認した値です。候補18件は確認待ちです。楽曲一覧に『怪物』『動く、動く』の原曲ジャケットを追加し、Roozenlz のアニメ PV を「Let Me Go」に紐付けました。 [候補の確認記録](content/research/2026-12-02/december-2-animation-discovery-review.json) · [いいねの観測記録](content/research/2026-12-02/bilibili-cumulative-likes-december-2-animation-discovery.json) · [原曲とジャケット](content/research/2026-12-02/kaibutsu-and-ugoku-ugoku-release-covers.json)
 
 LingChat など3件を追加。棉花糖の項目を独自描画ステージの v1.0.0 へ更新。 [LingChat](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#lingchat-interactive-story-companion) · [棉花糖 v1.0.0](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#dsh-desktop-petbox)
 

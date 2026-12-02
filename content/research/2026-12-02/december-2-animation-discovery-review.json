@@ -1,0 +1,331 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "scope": "Verification and selection using official Bilibili responses and retained creator source metadata.",
+  "snapshot": {
+    "path": "content/research/2026-12-02/bilibili-cumulative-likes-december-2-animation-discovery.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "b85e05bcbf5d25895880fa3ee11e41583f3db1ce536f787f7fca403ffefb3e04"
+  },
+  "priorPending": {
+    "path": "content/research/2026-12-02/bilibili-cumulative-likes-ranks-top-702-recheck.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "e6135f6ad46d38420d3c5adf651dda1f3aef09b21438c9a3b692185d43060916"
+  },
+  "songEvidence": {
+    "path": "content/research/2026-12-02/kaibutsu-and-ugoku-ugoku-release-covers.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "f6a2f36dc8591c5c38484992c248c3aec042fc8a9857a271989fe7316e9f7e71"
+  },
+  "searches": [
+    {
+      "term": "蓝色大肥鱼 动画",
+      "url": "https://search.bilibili.com/zh-Hans/all?keyword=%E8%93%9D%E8%89%B2%E5%A4%A7%E8%82%A5%E9%B1%BC+%E5%8A%A8%E7%94%BB&order=pubdate",
+      "httpStatus": 200,
+      "observedAt": "2026-12-02T09:23:33.357Z",
+      "sha256": "624675c49e73c9789eee277d932578c53444843ca6ebeab893b2172131baf64e",
+      "cardCount": 84
+    },
+    {
+      "term": "AI娘 二创",
+      "url": "https://search.bilibili.com/zh-Hans/all?keyword=AI%E5%A8%98+%E4%BA%8C%E5%88%9B&order=pubdate",
+      "httpStatus": 200,
+      "observedAt": "2026-12-02T09:23:33.459Z",
+      "sha256": "eea30170260e968e79a3c05c1c69d6602d4160337b1958b2542bb04d6f31dc7f",
+      "cardCount": 84
+    },
+    {
+      "term": "大肥鱼 OP",
+      "url": "https://search.bilibili.com/zh-Hans/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC+OP&order=pubdate",
+      "httpStatus": 200,
+      "observedAt": "2026-12-02T09:23:33.332Z",
+      "sha256": "c17a0dba2de1ac774a7842d4afbda9d44a53860e3376da9c00a702aa117e8a27",
+      "cardCount": 84
+    }
+  ],
+  "citations": [
+    {
+      "candidate": "BV1H91ezPE8Z",
+      "cited": "BV1yz411B7BW",
+      "candidateMetadataSha256": "9494063f716af4f7c900e263571da0bd63f7f04f3aa2ec0c52d3250cf628ecf8",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yz411B7BW",
+      "httpStatus": 200,
+      "code": 0,
+      "sha256": "78e66e22ba0f9ed50333912fc0e6a0477ce5944bec48e9c93891f55d18460443",
+      "observedAt": "2026-12-02T09:28:11.451Z",
+      "metadata": {
+        "title": "「翼·年代记」OP/ED全收录（1080P+蓝光典藏版）",
+        "publisher": "時空管理局機動六科",
+        "publisherId": 195099,
+        "pubdate": 1587330631,
+        "descriptionSha256": "ea05b7c69096aa454eb982a05b8ee0db9c16e18b1eb710e3a2052d1301d7ec26"
+      }
+    },
+    {
+      "candidate": "BV14usQ6sEda",
+      "cited": "BV1Ya411T7dN",
+      "candidateMetadataSha256": "d4ea70cd7496e769155b3ee4efd7c1de43a2a4612745db37fe1bef5753f37325",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Ya411T7dN",
+      "httpStatus": 200,
+      "code": 0,
+      "sha256": "e1f657b13b4d7d54dda077b792b53274567150e7eaf0597218c3d2fec60d1935",
+      "observedAt": "2026-12-02T09:28:11.991Z",
+      "metadata": {
+        "title": "Key『星之终途（終のステラ）』OP Movie",
+        "publisher": "Key公式",
+        "publisherId": 477655087,
+        "pubdate": 1659181200,
+        "descriptionSha256": "1104b359e7c9f132cf781c6e58bf62bbd09b8368b4707afb0f70ef55d2e167ea"
+      }
+    }
+  ],
+  "reviewed": [
+    {
+      "bvid": "BV1Sm1Bz9EV2",
+      "searchTitle": "大肥鱼的日常大冒险 EP03：深夜洗衣房",
+      "requestedAt": "2026-12-02T09:23:37.233Z",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Sm1Bz9EV2",
+      "httpStatus": 200,
+      "code": 0,
+      "sourceSha256": "0edfb76934045317bc17de679e015df1eb88ca003d342af4de660a69a01b576e",
+      "decision": {
+        "status": "included",
+        "category": "animation",
+        "type": "story"
+      }
+    },
+    {
+      "bvid": "BV1vN1dzjEca",
+      "searchTitle": "学点新技能非得让我给她拍#大肥鱼动画",
+      "requestedAt": "2026-12-02T09:23:38.174Z",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vN1dzjEca",
+      "httpStatus": 200,
+      "code": 0,
+      "sourceSha256": "9a3f4229c399f11228ff51062574581f7b72c9ae1d52e7b9f04a7dadb45dc87d",
+      "decision": {
+        "status": "included",
+        "category": "animation",
+        "type": "story"
+      }
+    },
+    {
+      "bvid": "BV1vn1XzBEbq",
+      "searchTitle": "带着大肥鱼穿越2006年 第六十七集【动画短片】",
+      "requestedAt": "2026-12-02T09:23:39.524Z",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vn1XzBEbq",
+      "httpStatus": 200,
+      "code": 0,
+      "sourceSha256": "336e5a76fb28eb4025a72a10a82d1aa5036c26b2dff749c8b774d368ad389150",
+      "decision": {
+        "status": "included",
+        "category": "animation",
+        "type": "story"
+      }
+    },
+    {
+      "bvid": "BV1s61XzREEy",
+      "searchTitle": "大肥鱼给自己搭的动画工厂૧(●´৺`●)૭，鲸鲸真是太棒了",
+      "requestedAt": "2026-12-02T09:23:40.394Z",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1s61XzREEy",
+      "httpStatus": 200,
+      "code": 0,
+      "sourceSha256": "86059ad8084137334b25b2b2b2d05b99d4e5c65c659405f9100282882da4ad4d",
+      "decision": {
+        "status": "included",
+        "category": "animation",
+        "type": "commentary"
+      }
+    },
+    {
+      "bvid": "BV14719z8E7D",
+      "searchTitle": "【一次性看爽】近期爆火的大肥鱼动画合集（共20集）",
+      "requestedAt": "2026-12-02T09:23:41.232Z",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV14719z8E7D",
+      "httpStatus": 200,
+      "code": 0,
+      "sourceSha256": "20f496543ee8c8dba0335f4f4d1179e455a460614b6d9f0ca5c91634dc03d478",
+      "decision": {
+        "status": "held",
+        "reason": "Compilation with no individual creator attribution in the upload description."
+      }
+    },
+    {
+      "bvid": "BV1Me1rzcE5W",
+      "searchTitle": "全网吓哭！12月2号千问娘被阿里收编！二创一跃大小姐，AI圈娘化一夜变天！鲸鱼娘单开族谱，豆包还在母胎吃奶！",
+      "requestedAt": "2026-12-02T09:23:42.314Z",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Me1rzcE5W",
+      "httpStatus": 200,
+      "code": 0,
+      "sourceSha256": "2e80b9409fa226d761bcb772172ab7c8ffc8910d630148d85a41590b16f3b579",
+      "decision": {
+        "status": "held",
+        "reason": "News commentary led by an unverified brand claim."
+      }
+    },
+    {
+      "bvid": "BV1xg1iz3E1H",
+      "searchTitle": "Ai动态壁纸 | Deepseek鲸鱼娘 /可直接下载［二创动态壁纸］",
+      "requestedAt": "2026-12-02T09:23:43.694Z",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1xg1iz3E1H",
+      "httpStatus": 200,
+      "code": 0,
+      "sourceSha256": "2ce9924a55740c7175544522543c1bf70c54328b0990ab93f9707410b2425d6e",
+      "decision": {
+        "status": "held",
+        "reason": "Wallpaper asset lead requires an artwork-specific source and rights review."
+      }
+    },
+    {
+      "bvid": "BV1v11YzSEWy",
+      "searchTitle": "歌姬大肥鱼单曲 - Let Me Go 动画PV 【AI MV大赛】",
+      "requestedAt": "2026-12-02T09:23:44.536Z",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1v11YzSEWy",
+      "httpStatus": 200,
+      "code": 0,
+      "sourceSha256": "5952ecd026a24174d57ae94d188fc5116670a40d276bfb4f6f629fa03c6a7a47",
+      "decision": {
+        "status": "included",
+        "category": "animation",
+        "type": "mv"
+      }
+    },
+    {
+      "bvid": "BV1Zh1SzPEQs",
+      "searchTitle": "AI娘的工作日常，蓝色大肥鱼偷偷的下个班吧",
+      "requestedAt": "2026-12-02T09:23:45.380Z",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Zh1SzPEQs",
+      "httpStatus": 200,
+      "code": 0,
+      "sourceSha256": "a22233a6960f92e32c7a4c81681d504bff5bec6dbcb98afddaa620201208fa76",
+      "decision": {
+        "status": "included",
+        "category": "animation",
+        "type": "story"
+      }
+    },
+    {
+      "bvid": "BV1H91ezPE8Z",
+      "searchTitle": "【翼年代记OP】ai娘",
+      "requestedAt": "2026-12-02T09:23:46.294Z",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1H91ezPE8Z",
+      "httpStatus": 200,
+      "code": 0,
+      "sourceSha256": "9494063f716af4f7c900e263571da0bd63f7f04f3aa2ec0c52d3250cf628ecf8",
+      "decision": {
+        "status": "included",
+        "category": "animation",
+        "type": "op"
+      }
+    },
+    {
+      "bvid": "BV1RN1dzjEUW",
+      "searchTitle": "【OP复刻】大肥鱼也要当埃罗芒阿老师！",
+      "requestedAt": "2026-12-02T09:23:47.137Z",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1RN1dzjEUW",
+      "httpStatus": 200,
+      "code": -404,
+      "sourceSha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a",
+      "decision": {
+        "status": "unranked",
+        "reason": "Official metadata request returned -404."
+      }
+    },
+    {
+      "bvid": "BV1C81yz8EUj",
+      "searchTitle": "胆大党OP x 梁圣&AI娘",
+      "requestedAt": "2026-12-02T09:23:47.965Z",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1C81yz8EUj",
+      "httpStatus": 200,
+      "code": 0,
+      "sourceSha256": "830efeba9283b60a30f74ff970e8136caa0cafaa66549d1a9a08966b403f9abb",
+      "decision": {
+        "status": "included",
+        "category": "animation",
+        "type": "op"
+      }
+    },
+    {
+      "bvid": "BV1ZTykzCEzq",
+      "searchTitle": "AIの彼方  ai娘op描改",
+      "requestedAt": "2026-12-02T09:23:49.953Z",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ZTykzCEzq",
+      "httpStatus": 200,
+      "code": 0,
+      "sourceSha256": "68b2ebc94bc0904a3bd80fe0fb3b289248b71da1741c86c9d50e587170601830",
+      "decision": {
+        "status": "included",
+        "category": "animation",
+        "type": "op"
+      }
+    },
+    {
+      "bvid": "BV1N6yZzTEYY",
+      "searchTitle": "怪物｜YOASOBI「动物狂想曲」OP【大肥鱼 · AI翻唱】",
+      "requestedAt": "2026-12-02T09:23:50.781Z",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1N6yZzTEYY",
+      "httpStatus": 200,
+      "code": 0,
+      "sourceSha256": "05590aee6372eee4372f366aaf9dcfeffa64cd31783be710d18f14a18aa64bb4",
+      "decision": {
+        "status": "included",
+        "category": "animation",
+        "type": "mv"
+      }
+    },
+    {
+      "bvid": "BV1kbyszvEcj",
+      "searchTitle": "大肥鱼5毛钱剪的假面骑士myth的op",
+      "requestedAt": "2026-12-02T09:23:51.606Z",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kbyszvEcj",
+      "httpStatus": 200,
+      "code": 0,
+      "sourceSha256": "7cb827134fb8525898f137a8cbff37998993b6426aa41c2f088df51af57f5f2d",
+      "decision": {
+        "status": "included",
+        "category": "animation",
+        "type": "op"
+      }
+    },
+    {
+      "bvid": "BV14usQ6sEda",
+      "searchTitle": "星之终途op 但是女主是大肥鱼",
+      "requestedAt": "2026-12-02T09:23:52.428Z",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV14usQ6sEda",
+      "httpStatus": 200,
+      "code": 0,
+      "sourceSha256": "d4ea70cd7496e769155b3ee4efd7c1de43a2a4612745db37fe1bef5753f37325",
+      "decision": {
+        "status": "included",
+        "category": "animation",
+        "type": "op"
+      }
+    },
+    {
+      "bvid": "BV1a2sk6MEu4",
+      "searchTitle": "【大肥鱼翻唱】動く、動く｜「就算世界只剩两个人，也还是想往前走」（少女终末旅行 OP）",
+      "requestedAt": "2026-12-02T09:23:53.283Z",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1a2sk6MEu4",
+      "httpStatus": 200,
+      "code": 0,
+      "sourceSha256": "dd1d8fb9d114546321259013b2638fa04e85bec689eab76fccbe2936fa022be9",
+      "decision": {
+        "status": "included",
+        "category": "animation",
+        "type": "mv"
+      }
+    },
+    {
+      "bvid": "BV136sB6oEjM",
+      "searchTitle": "（大肥鱼歌单）DeepSeek 大肥鱼｜《魔剑美神OP》翻唱",
+      "requestedAt": "2026-12-02T09:23:54.335Z",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV136sB6oEjM",
+      "httpStatus": 200,
+      "code": 0,
+      "sourceSha256": "25e4fcdfb2fb2e156047788ce8698fe87a89b1864c4a071775f5c9b74e63dff9",
+      "decision": {
+        "status": "included",
+        "category": "animation",
+        "type": "mv"
+      }
+    }
+  ]
+}

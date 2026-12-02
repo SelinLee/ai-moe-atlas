@@ -1,0 +1,48 @@
+{
+  "url": "https://www.bilibili.com/video/BV1H91ezPE8Z/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-02T09:23:46.294Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1H91ezPE8Z",
+  "method": "isolated-headless-google-chrome",
+  "metadata": {
+    "bvid": "BV1H91ezPE8Z",
+    "title": "【翼年代记OP】ai娘",
+    "owner": {
+      "name": "灵猫_喵喵",
+      "mid": 213822603
+    },
+    "pubdate": 1796118549,
+    "duration": 102
+  },
+  "sourceSha256": "9494063f716af4f7c900e263571da0bd63f7f04f3aa2ec0c52d3250cf628ecf8",
+  "descriptionSha256": "b0d7a5d8e151803c7e3bae043068f99aa0241128a49c3c923aeabbb519dde75e",
+  "relations": [
+    {
+      "role": "uploader-cited-footage",
+      "title": "「翼·年代记」OP/ED全收录（1080P+蓝光典藏版）",
+      "url": "https://www.bilibili.com/video/BV1yz411B7BW/"
+    },
+    {
+      "role": "credited-character-designer",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    }
+  ],
+  "creditedVideos": [
+    "BV1yz411B7BW"
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/b19bff227710d874e514d9288b59cac035389e8b.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-02T09:24:27.962Z",
+    "sha256": "6ee6e0288802d27fd83afbef999a84f8e3b904c22c92211af8282c31280095a7",
+    "sha1": "b19bff227710d874e514d9288b59cac035389e8b",
+    "bytes": 252685,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "constant": false
+  },
+  "scope": "Official upload metadata, cumulative likes, publisher and the posted cover were verified. Artwork terms follow the creator and cited sources."
+}

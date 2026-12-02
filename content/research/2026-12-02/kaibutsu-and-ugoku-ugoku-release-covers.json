@@ -1,0 +1,72 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "catalogueSongId": "kaibutsu-yoasobi",
+      "fanVersion": "BV1N6yZzTEYY",
+      "release": {
+        "url": "https://music.apple.com/jp/album/%E6%80%AA%E7%89%A9-single/1544083976",
+        "httpStatus": 200,
+        "observedAt": "2026-12-02T09:26:42.367Z",
+        "htmlSha256": "7d969f541d5714c6a8ff87b817dea41359104b12b221677c1a4a40e7b5f7b255",
+        "title": "‎怪物 - Single - YOASOBIのアルバム - Apple Music",
+        "declaredImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/ab/2c/9eab2c24-8289-1bd7-548d-e6b871fcf169/195497732630.jpg/632x632bb.webp"
+      },
+      "trackLookup": {
+        "url": "https://itunes.apple.com/lookup?id=1544083976&country=JP&entity=song&limit=200",
+        "httpStatus": 200,
+        "sha256": "aa1e7ccde5f4f98ebf3880fa0a7d6684525ecd736c94754981cc90973cf5150b",
+        "trackId": 1544083979,
+        "collectionId": 1544083976,
+        "title": "怪物",
+        "artist": "YOASOBI",
+        "collectionName": "怪物 - Single",
+        "trackType": "song",
+        "artistId": 1490256993
+      },
+      "image": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/ab/2c/9eab2c24-8289-1bd7-548d-e6b871fcf169/195497732630.jpg/632x632bb.webp",
+        "httpStatus": 200,
+        "observedAt": "2026-12-02T09:26:43.975Z",
+        "sha256": "49f74ab2d6e3e74f21a2d0f55559d8dd27d9b75d6056f3c2700290e4906a6bb0",
+        "bytes": 14978,
+        "width": 632,
+        "height": 632
+      }
+    },
+    {
+      "catalogueSongId": "ugoku-ugoku-girls-last-tour",
+      "fanVersion": "BV1a2sk6MEu4",
+      "release": {
+        "url": "https://music.apple.com/jp/album/tv%E3%82%A2%E3%83%8B%E3%83%A1-%E5%B0%91%E5%A5%B3%E7%B5%82%E6%9C%AB%E6%97%85%E8%A1%8C-%E3%82%AA%E3%83%BC%E3%83%97%E3%83%8B%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E-%E5%8B%95%E3%81%8F-%E5%8B%95%E3%81%8F-ep/1305659046",
+        "httpStatus": 200,
+        "observedAt": "2026-12-02T09:26:42.361Z",
+        "htmlSha256": "fda2c17a8aaf0f3a74aa9a854253e1fc65fccd40baf8f5635151d4970032302e",
+        "title": "‎TVアニメ「少女終末旅行」オープニングテーマ「動く、動く」 - EP - チト(CV:水瀬いのり)、ユーリ(CV:久保ユリカ)のアルバム - Apple Music",
+        "declaredImage": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ae/cd/d8/aecdd846-62ac-6e50-6642-f3d6f1ebf98f/JK_ZMCZ-11749.jpg/632x632bb.webp"
+      },
+      "trackLookup": {
+        "url": "https://itunes.apple.com/lookup?id=1305659046&country=JP&entity=song&limit=200",
+        "httpStatus": 200,
+        "sha256": "e1064204f94094fc5946d22d4b7ac50de60d1b0fe4d738230dbcd573a6c3113e",
+        "trackId": 1305659452,
+        "collectionId": 1305659046,
+        "title": "動く、動く",
+        "artist": "チト(CV:水瀬いのり)、ユーリ(CV:久保ユリカ)",
+        "collectionName": "TVアニメ「少女終末旅行」オープニングテーマ「動く、動く」 - EP",
+        "trackType": "song",
+        "artistId": 1305659446
+      },
+      "image": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ae/cd/d8/aecdd846-62ac-6e50-6642-f3d6f1ebf98f/JK_ZMCZ-11749.jpg/632x632bb.webp",
+        "httpStatus": 200,
+        "observedAt": "2026-12-02T09:26:44.896Z",
+        "sha256": "6a701cc7977c807644f56df8f10cb33a7f1c4c7204b99b57fa4a6c18f74dd63d",
+        "bytes": 35624,
+        "width": 632,
+        "height": 632
+      }
+    }
+  ]
+}

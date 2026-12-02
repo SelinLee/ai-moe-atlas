@@ -34,7 +34,7 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [GLM the fox · ZCode](https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md) · [Claude “Xiao Ke” · deslop writing card](https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md) · [DeepSeek whale girl · QQ chat](https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md)
 
 <!-- category-picks:songs -->
-**[🎵 Songs](#songs)** · 304 tracks\
+**[🎵 Songs](#songs)** · 306 tracks\
 [Humans Are Cats · Fat Fish cover](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [My Sorrow Is Made of Water · White Dragon Girl redraw](https://www.bilibili.com/video/BV14Cnu64ErL/) · [DeepSeek and GPT · Mesmerizer](https://www.bilibili.com/video/BV1a84G6sEu6/)
 
 <!-- category-picks:stickers -->
@@ -50,7 +50,7 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [AI GIRLS · First Meeting · Original Comic](https://www.bilibili.com/video/BV15Npa6zE44/) · [Kawamura · Yoshida’s Halloween](https://note.com/chatgpt_ysd/n/n43469edeace1) · [Kawamura · Gemini’s Right to Decide](https://note.com/chatgpt_ysd/n/na1af2456310d)
 
 <!-- category-picks:animations -->
-**[🎬 Animation & fan videos](#animations)** · 2375 records\
+**[🎬 Animation & fan videos](#animations)** · 2389 records\
 [What If the Chat Window Were Her Whole World?](https://www.bilibili.com/video/BV1xCai6aE9g/) · [Fat Fish’s Shared Apartment · Season 2 compilation](https://www.bilibili.com/video/BV14F1uzPEPH/) · [Night Eleven · The Reluctant Dragon](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
@@ -652,7 +652,9 @@ Added three cover links for the distribution artwork of Kessoku Band’s “Neve
 
 Added Pixiv preview file links for ZipZipPipe’s follow-up gallery and Gemini Pro ver1.00. Both links come from the artwork pages and save 1200×630 JPEG previews supplied by Pixiv. Of the previous ranks 2001–2375, 371 have updated cumulative likes and four keep earlier observations. Seventeen candidates still await verification. [Preview evidence](content/research/2026-12-02/pixiv-gallery-preview-files.json) · [Like snapshot](content/research/2026-12-02/bilibili-cumulative-likes-ranks-2001-2375.json)
 
-Added two artwork links. The Fat Fish sticker catalogue links a sticker shown at the pinned commit. The AI GIRLS index links the cover of 萤火之森QWQ’s original upload. The final 700 ranked uploads were checked by BV ID. Of these, 691 have updated counts and nine keep earlier observations. On December 2, all 2,375 ranked uploads were checked. The atlas shows 2,346 counts from that day and 29 earlier verified counts. Seventeen candidates still await verification. [Artwork evidence](content/research/2026-12-02/pinned-catalog-and-index-video-covers.json) · [Like snapshot](content/research/2026-12-02/bilibili-cumulative-likes-ranks-top-702-recheck.json)
+Added two artwork links. The Fat Fish sticker catalogue links a sticker shown at the pinned commit. The AI GIRLS index links the cover of 萤火之森QWQ’s original upload. The final 700 ranked uploads were checked by BV ID. Of these, 691 have updated counts and nine keep earlier observations. At the end of this pass, all 2,375 ranked uploads had been checked on December 2. The atlas shows 2,346 counts from that day and 29 earlier verified counts. Seventeen candidates still await verification. [Artwork evidence](content/research/2026-12-02/pinned-catalog-and-index-video-covers.json) · [Like snapshot](content/research/2026-12-02/bilibili-cumulative-likes-ranks-top-702-recheck.json)
+
+The December 2 evening update adds 14 fan videos with official cumulative likes, observation times and covers. The ranking has 2,389 entries, with 2,360 observations from December 2 and 29 earlier verified counts. Eighteen candidates await verification. The song directory adds the original release covers for Monster and Ugoku, Ugoku and links Roozenlz’s animated PV to Let Me Go. [Candidate review](content/research/2026-12-02/december-2-animation-discovery-review.json) · [Like snapshot](content/research/2026-12-02/bilibili-cumulative-likes-december-2-animation-discovery.json) · [Original releases and covers](content/research/2026-12-02/kaibutsu-and-ugoku-ugoku-release-covers.json)
 
 Added LingChat and two other projects and updated Marshmallow to the standalone stage described in v1.0.0. [LingChat](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#lingchat-interactive-story-companion) · [Marshmallow v1.0.0](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#dsh-desktop-petbox)
 
