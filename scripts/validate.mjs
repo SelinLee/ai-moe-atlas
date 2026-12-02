@@ -689,6 +689,61 @@ async function matchesRegisteredAlbumCover(cover, record, source) {
     official.matches.includes(firstArtist) && album.title.includes(track.title);
 }
 
+async function matchesUpstreamModelCover(cover, record, source, earlier) {
+  const { document, image, model, projectDocument: readme }=source;
+  const video=recordsByUrl.get(cover.sourceUrl);
+  const pin=record.url.match(/^https:\/\/github\.com\/([\w.-]+\/[\w.-]+)\/blob\/([a-f0-9]{40})\/README\.md$/);
+  const asset=cover.imageUrl.match(/^https:\/\/i\d+\.hdslb\.com\/bfs\/archive\/([a-f0-9]{40})\.jpg$/);
+  if (!['model-original-release','model-author-release'].includes(cover.sourceRole) ||
+      video?.category!=='sources' || model?.sourceRecordId!==video.id || model.creator!==video.publisher ||
+      model.creator!==cover.publisher || model.sourceEvidence?.path!==video.evidence.path ||
+      model.sourceEvidence.sha256!==video.evidence.sha256 || !pin ||
+      readme?.publication!==record.url || readme.commit!==pin[2] || readme.httpStatus!==200 ||
+      readme.url!==`https://raw.githubusercontent.com/${pin[1]}/${pin[2]}/README.md` ||
+      !/^[a-f0-9]{40}$/.test(readme.gitBlobSha) || !hasRetainedFile(earlier,[readme.url],readme.sha256,readme.gitBlobSha) ||
+      !Number.isSafeInteger(readme.credit?.line) || readme.credit.line<=0 ||
+      !model.name?.trim() || !Number.isSafeInteger(readme.modelName?.line) || readme.modelName.line<=0 ||
+      !readme.modelName.text?.includes(model.name) ||
+      !readme.credit.text?.includes(model.creator) || !document.creatorCredit?.includes(model.creator) ||
+      (model.rigging && (!readme.credit.text.includes(model.rigging) || !document.riggingCredit?.includes(model.rigging))) ||
+      !asset || image.sha1!==asset[1] || document.coverMismatch!==false || document.code!==0 ||
+      cover.sourceUrl!==`https://www.bilibili.com/video/${cover.bvid}/` || document.bvid!==cover.bvid ||
+      document.requestUrl!==`https://api.bilibili.com/x/web-interface/view/detail?bvid=${cover.bvid}` ||
+      document.title!==cover.title || document.publisher!==cover.publisher || document.publisherId!==cover.publisherId ||
+      document.declaredImage!==cover.imageUrl || !matchesRegisteredVideoCover(cover)) return false;
+  const original=await readEvidence(video.evidence,resourceRoot);
+  return original.url===cover.sourceUrl && original.code===0 && original.metadata?.bvid===cover.bvid &&
+    original.metadata.title===cover.title && original.metadata.owner?.name===cover.publisher &&
+    original.metadata.owner.mid===cover.publisherId && original.metadata.pubdate===document.pubdate;
+}
+
+function matchesIndexedArchiveSticker(cover, record, source, earlier) {
+  const { index, sourceTerms, document, image }=source;
+  const repo=record.url.match(/^https:\/\/github\.com\/([\w.-]+\/[\w.-]+)\/blob\/([a-f0-9]{40})\/README\.md$/);
+  const sample=index?.sample;
+  const original=document.sample;
+  if (cover.sourceRole!=='archive-artwork-publication' || !repo || !sample || !original ||
+      document.requestUrl!=='https://fisharchive.cc/stickers/index.json' || cover.sourceUrl!=='https://fisharchive.cc/gallery' ||
+      !/^[a-z0-9-]+$/.test(sample.id) || cover.imageUrl!==`https://fisharchive.cc/media/${sample.id}.png` ||
+      sample.selfMade!==true || original.selfMade!==true || original.original!==cover.imageUrl ||
+      sample.source?.original!==cover.imageUrl || sample.source.page!==cover.sourceUrl || original.page!==cover.sourceUrl ||
+      original.alt!==cover.title || sample.caption!==cover.title || !original.credit?.includes('蓝色大肥鱼档案馆') ||
+      original.width!==sample.archiveSize?.width || original.height!==sample.archiveSize?.height ||
+      sample.width!==image.width || sample.height!==image.height || sample.bytes!==image.bytes || sample.sha256!==image.sha256 ||
+      earlier.sampleObservation?.id!==sample.id || earlier.sampleObservation.url!==image.url ||
+      earlier.sampleObservation.expectedSha256!==image.sha256 || earlier.sampleObservation.matches!==true) return false;
+  const blobRoot=`https://github.com/${repo[1]}/blob/${repo[2]}/`;
+  const rawRoot=`https://raw.githubusercontent.com/${repo[1]}/${repo[2]}/`;
+  const isPinned=(snapshot,path,role)=>snapshot?.url===rawRoot+path && snapshot.httpStatus===200 &&
+    /^[a-f0-9]{40}$/.test(snapshot.gitBlobSha) && hasRetainedFile(earlier,[snapshot.url],snapshot.sha256,snapshot.gitBlobSha,true) &&
+    record.relations.some(link=>link.role===role && link.url===blobRoot+path);
+  const credit=sourceTerms?.declaration;
+  return isPinned(index,'data/index.json','asset-index') && isPinned(sourceTerms,'CREDITS.md','asset-specific-terms') &&
+    sourceTerms.author?.name===cover.publisher && Number.isSafeInteger(credit?.line) && credit.line>0 &&
+    credit.text?.includes(`\`${sample.id}\``) && credit.text.includes(cover.publisher) &&
+    credit.text.includes('selfMade: true') && credit.text.includes('CC BY-NC-SA 4.0');
+}
+
 async function matchesProjectPublication(cover, record) {
   const evidence=await readEvidence(cover.previewEvidence,resourceRoot);
   const source=evidence.sources.find(row=>row.publication===record.url);
@@ -699,6 +754,18 @@ async function matchesProjectPublication(cover, record) {
   if (cover.sourceKind==='pinned-gallery-image') return matchesPinnedGalleryImage(cover,record,source);
   if (cover.sourceKind==='direct-artwork-file') return matchesDirectArtworkFile(cover,record,source);
   if (cover.sourceKind==='pixiv-publisher-preview') return matchesPixivPublisherPreview(cover,record,source);
+  if (['upstream-model-cover','indexed-archive-sticker'].includes(cover.sourceKind)) {
+    const { document, image, earlierEvidence }=source;
+    if (evidence.method!=='isolated-headless-google-chrome' || evidence.usage!=='external-link-only' ||
+        record.usage!=='source-only' || source.id!==record.id || source.sourceRole!==cover.sourceRole ||
+        earlierEvidence?.path!==record.evidence.path || earlierEvidence.sha256!==record.evidence.sha256 ||
+        document.url!==cover.sourceUrl || document.httpStatus!==cover.httpStatus || document.observedAt!==cover.observedAt ||
+        image.httpStatus!==cover.imageHttpStatus || image.observedAt!==cover.imageObservedAt ||
+        image.width!==cover.width || image.height!==cover.height) return false;
+    const earlier=await readEvidence(record.evidence,resourceRoot);
+    return cover.sourceKind==='upstream-model-cover' ? matchesUpstreamModelCover(cover,record,source,earlier) :
+      matchesIndexedArchiveSticker(cover,record,source,earlier);
+  }
   if (cover.sourceKind==='publisher-release-cover' && cover.sourceRole==='album-release') {
     return matchesRegisteredAlbumCover(cover,record,source);
   }
@@ -1110,7 +1177,8 @@ for (const cover of uploadCovers.projectExternalPreviews) {
       }
     }
   } else if (['publisher-article-image','publisher-release-cover','publisher-model-preview','pixiv-publisher-preview','creator-video-cover','collection-video-cover','bilibili-season-cover','archive-publication-image','pinned-gallery-image','direct-artwork-file','itch-page','github-readme-image','github-release-image','creator-published-demo',
-      'creator-published-opening-artwork','host-published-idle-animation','github-linked-theme-preview'].includes(cover.sourceKind)) {
+      'creator-published-opening-artwork','host-published-idle-animation','github-linked-theme-preview','upstream-model-cover',
+      'indexed-archive-sticker'].includes(cover.sourceKind)) {
     if (!await matchesProjectPublication(cover,record)) {
       throw new Error('Project preview differs from its retained publication: '+cover.publication);
     }

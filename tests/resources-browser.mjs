@@ -289,6 +289,8 @@ try{
     'publisher-model-preview':{zh:'项目预览',en:'Project preview',ja:'プロジェクトのプレビュー'},
     'pixiv-publisher-preview':{zh:'Pixiv 预览文件',en:'Pixiv preview file',ja:'Pixiv プレビュー画像ファイル'},
     'archive-publication-image':{zh:'档案配图',en:'Archive image',ja:'アーカイブ画像'},
+    'indexed-archive-sticker':{zh:'档案配图',en:'Archive image',ja:'アーカイブ画像'},
+    'upstream-model-cover':{zh:'上游模型封面',en:'Upstream model cover',ja:'元モデルのカバー'},
     'pinned-gallery-image':{zh:'档案配图',en:'Archive image',ja:'アーカイブ画像'},
     'direct-artwork-file':{zh:'出处配图',en:'Source artwork',ja:'出典の画像'},
     'bilibili-season-cover':{zh:'合集封面',en:'Playlist cover',ja:'合集のカバー'},

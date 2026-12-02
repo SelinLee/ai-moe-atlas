@@ -39,6 +39,8 @@ const projectPreviewLabels = {
   'creator-published-opening-artwork': 'projectPreview',
   'host-published-idle-animation': 'projectPreview',
   'github-linked-theme-preview': 'projectPreview',
+  'upstream-model-cover': 'upstreamModelCover',
+  'indexed-archive-sticker': 'archiveImage',
 } as const;
 
 const characterCoverLabels = {

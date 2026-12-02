@@ -1,0 +1,313 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "dsh-live2d-pet",
+      "publication": "https://github.com/hjw200775-ops/dsh-live2d-pet/blob/e4752c2cadd561ee2ae1804d81d1a410458a8f2c/README.md",
+      "publisher": "hjw200775-ops",
+      "kind": "upstream-model-cover",
+      "sourceUrl": "https://www.bilibili.com/video/BV1KmxY66EZ3/",
+      "sourceRole": "model-original-release",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-07/dsh-live2d-pet.json",
+        "sha256": "0b38f86cd05928b91158cf526a42ca8d0262a868d5627b932327a60740edc3a2",
+        "kind": "browser-metadata-extract"
+      },
+      "projectDocument": {
+        "url": "https://raw.githubusercontent.com/hjw200775-ops/dsh-live2d-pet/e4752c2cadd561ee2ae1804d81d1a410458a8f2c/README.md",
+        "httpStatus": 200,
+        "observedAt": "2026-12-02T08:55:15.137Z",
+        "sha256": "f2b88cafcc576c8cd741f86178d14c4704663f89e5022e1a0acbb171c32ddd42",
+        "gitBlobSha": "23c630fd0f3ba377bb6f8e9cb0b94d5219086cfc",
+        "publication": "https://github.com/hjw200775-ops/dsh-live2d-pet/blob/e4752c2cadd561ee2ae1804d81d1a410458a8f2c/README.md",
+        "commit": "e4752c2cadd561ee2ae1804d81d1a410458a8f2c",
+        "credit": {
+          "line": 7,
+          "text": "> 模型 **DeepSeek-chan** 由 [Kamiya Ryoko](https://vgen.co/KAMIYA)（神宫凉子）绘制并免费发布、霓虹猫_NeonNeko 绑定，本仓库已在作者许可下把模型放进 GitHub Release 附件。"
+        },
+        "modelName": {
+          "line": 1,
+          "text": "# DSH DeepSeek-chan Live2D"
+        }
+      },
+      "model": {
+        "name": "DeepSeek-chan",
+        "creator": "神宫凉子",
+        "rigging": "霓虹猫_NeonNeko",
+        "sourceRecordId": "kamiya-deepseek-live2d-release",
+        "sourceEvidence": {
+          "path": "content/research/2026-11-27/kamiya-live2d-distribution-chain.json",
+          "sha256": "004d988065eef7668d0ca2da49eec2fa9f36b1c3da0d9840faa9ba0bcd340ed8",
+          "kind": "browser-metadata-extract"
+        }
+      },
+      "document": {
+        "url": "https://www.bilibili.com/video/BV1KmxY66EZ3/",
+        "code": 0,
+        "httpStatus": 200,
+        "observedAt": "2026-12-02T08:55:35.473Z",
+        "sha256": "1e88cd0728bf86b19548fb0bfb28789a793324169aaf05c96ad9338ef4b302d6",
+        "descriptionSha256": "407ce10fb3c3151876275c07fdcd0adb900fe891043c7fb1b4066d5be09f4ad4",
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1KmxY66EZ3",
+        "bvid": "BV1KmxY66EZ3",
+        "title": "【免费live2D模型】大肥鱼人手一只的时代到了！？｜Deepseek小鲸鱼｜连带psd一起分享！",
+        "publisher": "神宫凉子",
+        "publisherId": 13737731,
+        "pubdate": 1793343600,
+        "declaredImage": "https://i1.hdslb.com/bfs/archive/f5810cc265d150546ec5600af0247671ab9ceacc.jpg",
+        "creatorCredit": "Artist：@神宫凉子  ",
+        "riggingCredit": "Rigger：@霓虹猫_NeonNeko  ",
+        "coverMismatch": false
+      },
+      "image": {
+        "url": "https://i1.hdslb.com/bfs/archive/f5810cc265d150546ec5600af0247671ab9ceacc.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-02T08:55:36.203Z",
+        "width": 2560,
+        "height": 1440,
+        "bytes": 351734,
+        "sha256": "f7a41c4a26741cf5d54c5bc1e9adcb095bb24396c8b7ae4a97d325ea438390f7",
+        "sha1": "f5810cc265d150546ec5600af0247671ab9ceacc"
+      }
+    },
+    {
+      "id": "lcyyun-deepseek-chan-companion",
+      "publication": "https://github.com/lcyyun/deepseek-chan-companion/blob/b6f2d58d8a7faecce05bb4e41a633e3ecf6a591b/README.md",
+      "publisher": "lcyyun",
+      "kind": "upstream-model-cover",
+      "sourceUrl": "https://www.bilibili.com/video/BV1KmxY66EZ3/",
+      "sourceRole": "model-author-release",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-27/lcyyun-deepseek-chan-companion.json",
+        "sha256": "f78a7f12ec1e7360408cefe63bba353dcab60393777fa2140398a012f08e9541",
+        "kind": "browser-metadata-extract"
+      },
+      "projectDocument": {
+        "url": "https://raw.githubusercontent.com/lcyyun/deepseek-chan-companion/b6f2d58d8a7faecce05bb4e41a633e3ecf6a591b/README.md",
+        "httpStatus": 200,
+        "observedAt": "2026-12-02T08:55:15.127Z",
+        "sha256": "a74a7cec979da9fd0a639a9415c6d63b66d50a4563c717f56a87bf44f2cb173a",
+        "gitBlobSha": "6d15097ff6864ee9887ffecbb1526021e72eac0b",
+        "publication": "https://github.com/lcyyun/deepseek-chan-companion/blob/b6f2d58d8a7faecce05bb4e41a633e3ecf6a591b/README.md",
+        "commit": "b6f2d58d8a7faecce05bb4e41a633e3ecf6a591b",
+        "credit": {
+          "line": 173,
+          "text": "模型附带许可允许个人内容创作，禁止擅自重新分发完整模型。平台与模型分开分发；完整使用范围以模型父目录的使用须知为准。公开作品署名：原画及拆分 **神宫凉子**；Live2D 建模 **霓虹猫_NeonNeko**；模型来源 **神宫凉子免费配布模型**。"
+        },
+        "modelName": {
+          "line": 1,
+          "text": "# 大肥鱼 · DeepSeek-chan 桌面伙伴"
+        }
+      },
+      "model": {
+        "name": "DeepSeek-chan",
+        "creator": "神宫凉子",
+        "rigging": "霓虹猫_NeonNeko",
+        "sourceRecordId": "kamiya-deepseek-live2d-release",
+        "sourceEvidence": {
+          "path": "content/research/2026-11-27/kamiya-live2d-distribution-chain.json",
+          "sha256": "004d988065eef7668d0ca2da49eec2fa9f36b1c3da0d9840faa9ba0bcd340ed8",
+          "kind": "browser-metadata-extract"
+        }
+      },
+      "document": {
+        "url": "https://www.bilibili.com/video/BV1KmxY66EZ3/",
+        "code": 0,
+        "httpStatus": 200,
+        "observedAt": "2026-12-02T08:55:35.473Z",
+        "sha256": "1e88cd0728bf86b19548fb0bfb28789a793324169aaf05c96ad9338ef4b302d6",
+        "descriptionSha256": "407ce10fb3c3151876275c07fdcd0adb900fe891043c7fb1b4066d5be09f4ad4",
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1KmxY66EZ3",
+        "bvid": "BV1KmxY66EZ3",
+        "title": "【免费live2D模型】大肥鱼人手一只的时代到了！？｜Deepseek小鲸鱼｜连带psd一起分享！",
+        "publisher": "神宫凉子",
+        "publisherId": 13737731,
+        "pubdate": 1793343600,
+        "declaredImage": "https://i1.hdslb.com/bfs/archive/f5810cc265d150546ec5600af0247671ab9ceacc.jpg",
+        "creatorCredit": "Artist：@神宫凉子  ",
+        "riggingCredit": "Rigger：@霓虹猫_NeonNeko  ",
+        "coverMismatch": false
+      },
+      "image": {
+        "url": "https://i1.hdslb.com/bfs/archive/f5810cc265d150546ec5600af0247671ab9ceacc.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-02T08:55:36.203Z",
+        "width": 2560,
+        "height": 1440,
+        "bytes": 351734,
+        "sha256": "f7a41c4a26741cf5d54c5bc1e9adcb095bb24396c8b7ae4a97d325ea438390f7",
+        "sha1": "f5810cc265d150546ec5600af0247671ab9ceacc"
+      }
+    },
+    {
+      "id": "alps-link-four-whale-forms",
+      "publication": "https://github.com/Alps-Link/deepseek-whale-Desktop-pet/blob/be287ab1170c5ffebae181cd6bfc1735edf67102/README.md",
+      "publisher": "Alps-Link",
+      "kind": "upstream-model-cover",
+      "sourceUrl": "https://www.bilibili.com/video/BV1yvaT65EGk/",
+      "sourceRole": "model-author-release",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-27/alps-link-four-whale-forms.json",
+        "sha256": "8d69173706fd1b83530533885214d8027fd336eeffb313107b90f2f9e899e113",
+        "kind": "browser-metadata-extract"
+      },
+      "projectDocument": {
+        "url": "https://raw.githubusercontent.com/Alps-Link/deepseek-whale-Desktop-pet/be287ab1170c5ffebae181cd6bfc1735edf67102/README.md",
+        "httpStatus": 200,
+        "observedAt": "2026-12-02T08:55:15.328Z",
+        "sha256": "90ea1eae7d012cdb2667a7a084379e417f418f6ffe28fb706108d34979bfad80",
+        "gitBlobSha": "b755064967bc07f8e5bd2023a270433bb68b72fa",
+        "publication": "https://github.com/Alps-Link/deepseek-whale-Desktop-pet/blob/be287ab1170c5ffebae181cd6bfc1735edf67102/README.md",
+        "commit": "be287ab1170c5ffebae181cd6bfc1735edf67102",
+        "credit": {
+          "line": 83,
+          "text": "    **小肥鱼** —— 模型制作 **狐宫静**（素材自带《使用说明》：公开免费皮套）。"
+        },
+        "modelName": {
+          "line": 3,
+          "text": "一只住在桌面上的 Live2D 桌宠：**大肥鱼**（**四套形象**随时切换 —— Q肥鱼 / 中肥鱼 / 成年肥鱼 / 小肥鱼）。"
+        }
+      },
+      "model": {
+        "name": "小肥鱼",
+        "creator": "狐宫静",
+        "sourceRecordId": "hugongjing-whale-live2d-original",
+        "sourceEvidence": {
+          "path": "content/research/2026-11-27/hugongjing-whale-live2d-original.json",
+          "sha256": "41ec2a23ef1efd35ef59c7ece97cd68f5ed71280ff9edb388f602b65f36842c0",
+          "kind": "browser-metadata-extract"
+        }
+      },
+      "document": {
+        "url": "https://www.bilibili.com/video/BV1yvaT65EGk/",
+        "code": 0,
+        "httpStatus": 200,
+        "observedAt": "2026-12-02T08:55:31.415Z",
+        "sha256": "b6b4fcb418e728e33b635dd122b8c0013b8f8f4e53dddd648d1acffab7236046",
+        "descriptionSha256": "82f04eb42ba309eaa9be24cf1bc3591acbe0c70a595fc224d1a8f0fcde8e132f",
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1yvaT65EGk",
+        "bvid": "BV1yvaT65EGk",
+        "title": "【免费公皮】蓝色大肥鱼不止会卖萌，还自带“滑动变祖器”？！",
+        "publisher": "狐宫静",
+        "publisherId": 261589131,
+        "pubdate": 1790298000,
+        "declaredImage": "https://i1.hdslb.com/bfs/archive/85414ea2ebc525fe657ccc8be52d5230a6f4300c.jpg",
+        "creatorCredit": "🔧 建模：狐宫静",
+        "coverMismatch": false
+      },
+      "image": {
+        "url": "https://i1.hdslb.com/bfs/archive/85414ea2ebc525fe657ccc8be52d5230a6f4300c.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-02T08:55:34.539Z",
+        "width": 1448,
+        "height": 814,
+        "bytes": 247684,
+        "sha256": "30d3716054c8889a1fbf60a7e90eab9a0537e478b2987ad03e6f9552628a9240",
+        "sha1": "85414ea2ebc525fe657ccc8be52d5230a6f4300c"
+      }
+    },
+    {
+      "id": "qw-dafeiyu-sticker-search",
+      "publication": "https://github.com/qw823091677/dafeiyu-stickers/blob/b6ba1361dd2bde0f2bdf3c45adae8ce2ff34be7e/README.md",
+      "publisher": "qw823091677",
+      "kind": "indexed-archive-sticker",
+      "sourceRole": "archive-artwork-publication",
+      "sourceUrl": "https://fisharchive.cc/gallery",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-28/qw-dafeiyu-sticker-search.json",
+        "sha256": "78a9139082d3196d62f1ed45bd4abfca9c5fdf553a7f1992588c1043f4715693",
+        "kind": "browser-metadata-extract"
+      },
+      "sourceTerms": {
+        "url": "https://raw.githubusercontent.com/qw823091677/dafeiyu-stickers/b6ba1361dd2bde0f2bdf3c45adae8ce2ff34be7e/CREDITS.md",
+        "httpStatus": 200,
+        "observedAt": "2026-12-02T08:55:15.156Z",
+        "sha256": "37517b93749888a968fe7b288bf16782f349d4fc64fc706a0079766d9b1f6f32",
+        "gitBlobSha": "61fbdee83d9c37d7031221cf22994c4d6b525923",
+        "declaration": {
+          "text": "索引里 `selfMade: true` 的 5 张（`deepseek-dui-zhe-diannao-tu-she`、`deepseek-jushou-dazhaohu`、`deepseek-liezui-xiao`、`deepseek-piezui`、`deepseek-woquan-ya-ya`）为**站长自作**，作者 EDMOK，依 CC BY-NC-SA 4.0 使用。",
+          "line": 15
+        },
+        "author": {
+          "role": "archive",
+          "label": "蓝色大肥鱼档案馆（网站作者 / 整理）",
+          "name": "EDMOK",
+          "url": "https://space.bilibili.com/291892724"
+        }
+      },
+      "index": {
+        "url": "https://raw.githubusercontent.com/qw823091677/dafeiyu-stickers/b6ba1361dd2bde0f2bdf3c45adae8ce2ff34be7e/data/index.json",
+        "httpStatus": 200,
+        "observedAt": "2026-12-02T08:55:15.449Z",
+        "sha256": "73f010a3a9c4dc8358c72a595f4a39eb592509e207a9be5474e6112f250fc686",
+        "gitBlobSha": "85fadb77bb2390fb7c10edf257a213a449f80a08",
+        "sample": {
+          "id": "deepseek-dui-zhe-diannao-tu-she",
+          "file": "deepseek-dui-zhe-diannao-tu-she.png",
+          "caption": "鲸鱼娘盯着电脑吐舌傻乐，摸鱼进度条悄悄加载中",
+          "tags": [
+            "开心",
+            "卖萌",
+            "摸鱼"
+          ],
+          "groups": [
+            "情绪",
+            "社交",
+            "日常"
+          ],
+          "selfMade": true,
+          "width": 1254,
+          "height": 1254,
+          "archiveSize": {
+            "width": 480,
+            "height": 480
+          },
+          "orientation": "square",
+          "mime": "image/png",
+          "bytes": 2071242,
+          "animated": false,
+          "sha256": "e46e1ca079dee4cf0e973d5498e70cf510d3c05052de4bb985179a144e1febe8",
+          "source": {
+            "page": "https://fisharchive.cc/gallery",
+            "original": "https://fisharchive.cc/media/deepseek-dui-zhe-diannao-tu-she.png",
+            "preview": "https://fisharchive.cc/previews/deepseek-dui-zhe-diannao-tu-she.webp",
+            "large": "https://fisharchive.cc/large/deepseek-dui-zhe-diannao-tu-she.webp"
+          }
+        }
+      },
+      "document": {
+        "url": "https://fisharchive.cc/gallery",
+        "httpStatus": 200,
+        "observedAt": "2026-12-02T08:58:26.491Z",
+        "sha256": "a4a352973df2872de2ab9e89312a5cae75c60e7f1b3f6328d9040f04a6904947",
+        "sample": {
+          "alt": "鲸鱼娘盯着电脑吐舌傻乐，摸鱼进度条悄悄加载中",
+          "tags": [
+            "开心",
+            "卖萌",
+            "摸鱼"
+          ],
+          "page": "https://fisharchive.cc/gallery",
+          "credit": "蓝色大肥鱼档案馆 · https://fisharchive.cc/gallery",
+          "selfMade": true,
+          "width": 480,
+          "height": 480,
+          "original": "https://fisharchive.cc/media/deepseek-dui-zhe-diannao-tu-she.png",
+          "preview": "https://fisharchive.cc/previews/deepseek-dui-zhe-diannao-tu-she.webp",
+          "large": "https://fisharchive.cc/large/deepseek-dui-zhe-diannao-tu-she.webp"
+        },
+        "requestUrl": "https://fisharchive.cc/stickers/index.json"
+      },
+      "image": {
+        "url": "https://fisharchive.cc/media/deepseek-dui-zhe-diannao-tu-she.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-02T08:58:28.648Z",
+        "sha256": "e46e1ca079dee4cf0e973d5498e70cf510d3c05052de4bb985179a144e1febe8",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 2071242
+      }
+    }
+  ]
+}
