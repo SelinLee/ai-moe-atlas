@@ -646,6 +646,8 @@ MiMo のウサギメイド、ApprenTice の Gemini ちび猫娘の改変画、Sh
 
 既存の出典3件にカバー画像への直接リンクを追加しました。Misaka の DSH ファン PV 索引が参照する原投稿と、「ぼなぺてぃーと♡S」「君にふれて」の公式ジャケットです。木子恶魔の青い小肥魚モデルは、作者公開ページのプレビューにリンクしています。前回1601〜1700位のうち99件のいいね数を更新し、1件は前回の観測値を掲載しています。候補17件は確認待ちです。 [カバーの確認記録](content/research/2026-12-02/original-pv-model-and-release-covers.json) · [いいねの観測記録](content/research/2026-12-02/bilibili-cumulative-likes-ranks-1601-1700.json)
 
+既存の出典3件に画像への直接リンクを追加しました。TBS 公開の「町かどタンジェント」のジャケット、AniTone Music 公開の「S・M・L☆」コラボ盤のジャケット、HoYoverse 公式のアルレッキーノ紹介記事の最初の画像です。前回1701〜1800位のうち97件のいいね数を更新し、3件は前回の観測値を掲載しています。候補17件は確認待ちで、うち2件の応答コードが −404 から 62012 に変わりました。 [画像の確認記録](content/research/2026-12-02/official-edition-and-character-artwork.json) · [いいねの観測記録](content/research/2026-12-02/bilibili-cumulative-likes-ranks-1701-1800.json)
+
 LingChat など3件を追加。棉花糖の項目を独自描画ステージの v1.0.0 へ更新。 [LingChat](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#lingchat-interactive-story-companion) · [棉花糖 v1.0.0](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#dsh-desktop-petbox)
 
 デスクトップマスコットとホストを8件追加し、上位15件を再確認。すみっこマスコット、chibi-mcp、初音ミクの画像条件を案内。 [すみっこ · 同梱キャラクター](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#sumikko-mascot-character-parts) · [chibi-mcp · 画像利用条件](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#chibi-mcp-local-machine-mood)

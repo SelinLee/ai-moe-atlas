@@ -1,0 +1,122 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "scope": "External image links for the two publisher-listed song editions and the first image in the official Notes on Arlecchino article. Source image bytes were retained privately.",
+  "sources": [
+    {
+      "id": "pending-track-machikado-tangent",
+      "publication": "https://www.tbs.co.jp/anime/machikado/1st/goods/cd.html",
+      "publisher": "TBS テレビ",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-27/pending-track-machikado-tangent.json",
+        "sha256": "6fcc09801ebe469cfa155fd7c2275493967aca3fdd3579b42fe6e86e1e2f51b2",
+        "kind": "browser-metadata-extract"
+      },
+      "kind": "publisher-release-cover",
+      "sourceUrl": "https://www.tbs.co.jp/anime/machikado/1st/goods/cd.html",
+      "sourceRole": "source-publication",
+      "document": {
+        "title": "TVアニメ「まちカドまぞく」公式ホームページ｜TBSテレビ",
+        "sha256": "ce30f374ff88d84bef76a1ccaba0397f5eaea5f719355fb90a671c05ec1f876e",
+        "observedAt": "2026-12-02T07:04:30.696Z",
+        "url": "https://www.tbs.co.jp/anime/machikado/1st/goods/cd.html",
+        "httpStatus": 200
+      },
+      "image": {
+        "url": "https://www.tbs.co.jp/anime/machikado/1st/goods/img/cd_img_01.jpg",
+        "mime": "image/jpeg",
+        "sha256": "0e53f5464b713eca1eda7006a7775c8717f3db38180d0ea0172ef8d7b2840dc7",
+        "width": 540,
+        "height": 533,
+        "bytes": 142920,
+        "observedAt": "2026-12-02T07:06:10.245Z",
+        "httpStatus": 200,
+        "finalUrl": "https://www.tbs.co.jp/anime/machikado/1st/goods/img/cd_img_01.jpg"
+      },
+      "declaration": {
+        "observedSrc": "img/cd_img_01.jpg",
+        "track": "町かどタンジェント",
+        "catalogueNumber": "PCCG.01808",
+        "releaseText": "発売日：2019年8月7日（水）\n価格：1,250円（税抜）\n品番：PCCG.01808\nレーベル：ポニーキャニオン\n\n収録楽曲：\n1. 町かどタンジェント\n作詞・作曲・編曲：辻林美穂\n2. よいまちカンターレ\n作詞：伊藤いづも／作曲・編曲：藤本功一\n3. 町かどタンジェント（instrumental）\n4. よいまちカンターレ（inst",
+        "kind": "body-image",
+        "url": "https://www.tbs.co.jp/anime/machikado/1st/goods/img/cd_img_01.jpg"
+      }
+    },
+    {
+      "id": "pending-track-noucome-opening",
+      "publication": "https://noucome.jp/goods/page-cd.html",
+      "publisher": "のうコメ製作委員会",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-27/pending-track-noucome-opening.json",
+        "sha256": "45770fe436be4131df6e55d747bca0e21afd560efa3dd6cef0b2f384879c65e8",
+        "kind": "browser-metadata-extract"
+      },
+      "kind": "publisher-release-cover",
+      "sourceUrl": "https://music.ani-tone.com/release/YZPB-5032/",
+      "sourceRole": "label-release",
+      "document": {
+        "title": "S・M・L☆ のうコメコラボ盤 – AniTone Music",
+        "sha256": "6557474f968475d407131a21d3dd5b0234d139ad26df7af299d3e5da262dda0b",
+        "observedAt": "2026-12-02T07:04:27.510Z",
+        "url": "https://music.ani-tone.com/release/YZPB-5032/",
+        "httpStatus": 200
+      },
+      "image": {
+        "url": "https://music.ani-tone.com/wp/wp-content/uploads/2016/08/YZPB5032X.jpg",
+        "mime": "image/jpeg",
+        "sha256": "fc5dd98b241419ce38b3ecf6f6229f273a7a7669e4c9f3dd95627bd3bde4c640",
+        "width": 400,
+        "height": 400,
+        "bytes": 113163,
+        "observedAt": "2026-12-02T07:06:09.465Z",
+        "httpStatus": 200,
+        "finalUrl": "https://music.ani-tone.com/wp/wp-content/uploads/2016/08/YZPB5032X.jpg"
+      },
+      "declaration": {
+        "observedSrc": "https://music.ani-tone.com/wp/wp-content/uploads/2016/08/YZPB5032X.jpg",
+        "track": "S・M・L☆",
+        "catalogueNumber": "YZPB-5032",
+        "releaseText": "S・M・L☆ のうコメコラボ盤\nYZPB-5032",
+        "kind": "body-image",
+        "url": "https://music.ani-tone.com/wp/wp-content/uploads/2016/08/YZPB5032X.jpg"
+      }
+    },
+    {
+      "id": "hoyoverse-arlecchino-character-notes",
+      "publication": "https://genshin.hoyoverse.com/en/news/detail/129484",
+      "publisher": "HoYoverse",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-30/hoyoverse-arlecchino-character-notes.json",
+        "sha256": "a8614e0c0f008b8bca6b6dc4a26570e20b228bb168d7c8d0b87809c524212219",
+        "kind": "browser-metadata-extract"
+      },
+      "kind": "publisher-article-image",
+      "sourceUrl": "https://genshin.hoyoverse.com/en/news/detail/129484",
+      "sourceRole": "source-publication",
+      "document": {
+        "title": "Secrets can be sharper than a knife. Innocent curiosity can lead to dangerous places. | Notes on Arlecchino",
+        "sha256": "ef6824f5c9b4fb1aab0e0e4d3e7790c5463cc7bcfb69f1fe5bcc5b058675c13c",
+        "observedAt": "2026-12-02T07:04:49.648Z",
+        "url": "https://genshin.hoyoverse.com/en/news/detail/129484",
+        "httpStatus": 200
+      },
+      "image": {
+        "url": "https://fastcdn.hoyoverse.com/content-v2/hk4e/129484/f531f84c67cdce9f017058870af82c04_5760598035088402463.jpg",
+        "mime": "image/jpeg",
+        "sha256": "fc3c68a18a033a8875afadeb5d987134f671bd0fc902b69fe13ff9b29e8e4e15",
+        "width": 1200,
+        "height": 675,
+        "bytes": 690312,
+        "observedAt": "2026-12-02T07:06:09.713Z",
+        "httpStatus": 200,
+        "finalUrl": "https://fastcdn.hoyoverse.com/content-v2/hk4e/129484/f531f84c67cdce9f017058870af82c04_5760598035088402463.jpg"
+      },
+      "declaration": {
+        "observedSrc": "https://fastcdn.hoyoverse.com/content-v2/hk4e/129484/f531f84c67cdce9f017058870af82c04_5760598035088402463.jpg",
+        "position": 1,
+        "sectionText": "Hello, Traveler! Here are some notes about The Fourth of the Fatui Harbingers — \"The Knave\" Arlecchino. Let's check them out together!\n\nVisit Genshin Impact's official so",
+        "kind": "body-image",
+        "url": "https://fastcdn.hoyoverse.com/content-v2/hk4e/129484/f531f84c67cdce9f017058870af82c04_5760598035088402463.jpg"
+      }
+    }
+  ]
+}

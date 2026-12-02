@@ -543,11 +543,16 @@ const publisherArticleImageOrigins = new Map([
   ['https://www.aplaybox.com', ['https://oss.aplaybox.com']],
   ['https://blend-s.jp', ['https://blend-s.jp']],
   ['https://yagakimi.com', ['https://yagakimi.com']],
+  ['https://www.tbs.co.jp', ['https://www.tbs.co.jp']],
+  ['https://music.ani-tone.com', ['https://music.ani-tone.com']],
+  ['https://genshin.hoyoverse.com', ['https://fastcdn.hoyoverse.com']],
 ]);
 
 const publisherReleaseCovers=new Map([
   ['https://blend-s.jp/music/','https://blend-s.jp/assets/img/music/img_jk.jpg'],
   ['https://yagakimi.com/products/music.html','https://yagakimi.com/assets/music/op.png'],
+  ['https://www.tbs.co.jp/anime/machikado/1st/goods/cd.html','https://www.tbs.co.jp/anime/machikado/1st/goods/img/cd_img_01.jpg'],
+  ['https://music.ani-tone.com/release/YZPB-5032/','https://music.ani-tone.com/wp/wp-content/uploads/2016/08/YZPB5032X.jpg'],
 ]);
 
 function matchesRegisteredVideoCover(cover) {
@@ -679,7 +684,8 @@ async function matchesProjectPublication(cover, record) {
     const launch=cover.sourceRole==='official-launch-publication' &&
       URL.parse(record.url)?.origin==='https://support.microsoft.com' &&
       URL.parse(cover.sourceUrl)?.origin==='https://news.microsoft.com' && record.publisher==='Microsoft';
-    if (!direct && !launch) return false;
+    const labelRelease=cover.sourceKind==='publisher-release-cover' && cover.sourceRole==='label-release';
+    if (!direct && !launch && !labelRelease) return false;
     if (launch) {
       const retained=await readEvidence(record.evidence,resourceRoot);
       const original=uploadCovers.projectExternalPreviews.find(row=>row.publication===cover.sourceUrl &&
@@ -705,14 +711,25 @@ async function matchesProjectPublication(cover, record) {
     const pixai=page?.origin==='https://pixai.art';
     if (cover.sourceKind==='publisher-release-cover') {
       const earlier=await readEvidence(record.evidence,resourceRoot);
-      const release=earlier.officialRelease;
+      const release=labelRelease ? earlier.secondaryRelease : earlier.officialRelease;
       const track=declaration?.track?.normalize('NFKC');
-      if (!direct || !track || publisherReleaseCovers.get(record.url)!==cover.imageUrl ||
-          earlier.url!==record.url || release?.url!==record.url || source.document.title!==release.title ||
+      if ((!direct && !labelRelease) || !track || publisherReleaseCovers.get(cover.sourceUrl)!==cover.imageUrl ||
+          earlier.url!==record.url || earlier.officialRelease?.url!==record.url ||
+          release?.url!==cover.sourceUrl || source.document.title!==release.title ||
           !release.matches?.some(line=>line.normalize('NFKC').includes(track)) ||
           !declaration.releaseText?.normalize('NFKC').includes(track) ||
-          URL.parse(declaration.observedSrc,record.url)?.href!==cover.imageUrl ||
+          URL.parse(declaration.observedSrc,cover.sourceUrl)?.href!==cover.imageUrl ||
           declaration.kind!=='body-image' || source.image.finalUrl!==cover.imageUrl) return false;
+      if (labelRelease && (!page.pathname.endsWith(`/${declaration.catalogueNumber}/`) ||
+          !declaration.releaseText.includes(declaration.catalogueNumber))) return false;
+    }
+    if (page?.origin==='https://genshin.hoyoverse.com') {
+      const earlier=await readEvidence(record.evidence,resourceRoot);
+      const article=page.pathname.match(/^\/en\/news\/detail\/([1-9]\d*)$/)?.[1];
+      if (!direct || !article || earlier.url!==record.url || earlier.publisher!==record.publisher ||
+          earlier.title!==source.document.title || !declared?.pathname.startsWith(`/content-v2/hk4e/${article}/`) ||
+          declaration?.kind!=='body-image' || declaration.position!==1 || !declaration.sectionText?.trim() ||
+          declaration.observedSrc!==cover.imageUrl || source.image.finalUrl!==cover.imageUrl) return false;
     }
     if (cover.sourceKind==='publisher-model-preview') {
       const earlier=await readEvidence(record.evidence,resourceRoot);
