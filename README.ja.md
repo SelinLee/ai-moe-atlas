@@ -650,6 +650,8 @@ MiMo のウサギメイド、ApprenTice の Gemini ちび猫娘の改変画、Sh
 
 既存の出典3件に画像への直接リンクを追加しました。結束バンド「忘れてやらない」の配信画像、上田麗奈「リテラチュア」のアニメ盤ジャケット、Chaim Vester の原ゲーム公開ページのカバーです。前回1801〜2000位のうち198件のいいね数を更新し、2件は前回の観測値を掲載しています。候補17件は確認待ちです。电波扩散の同じ投稿は現在「Claude お嬢様との一日デート」と題され、以前の題名とカバーを更新記録に残しました。 [カバーの確認記録](content/research/2026-12-02/release-and-original-game-covers.json) · [いいねの観測記録](content/research/2026-12-02/bilibili-cumulative-likes-ranks-1801-2000.json) · [投稿の更新記録](content/research/2026-12-02/bv1rb1vzfe5h-publication-update.json)
 
+ZipZipPipe の追加作品集と Gemini Pro ver1.00 に Pixiv プレビュー画像ファイルへのリンクを追加しました。作品ページが指定する Pixiv 提供の1200×630 JPEG を保存できます。前回2001〜2375位のうち371件の累計いいね数を更新し、4件は前回の観測値を掲載しています。候補17件は確認待ちです。 [プレビューの確認記録](content/research/2026-12-02/pixiv-gallery-preview-files.json) · [いいねの観測記録](content/research/2026-12-02/bilibili-cumulative-likes-ranks-2001-2375.json)
+
 LingChat など3件を追加。棉花糖の項目を独自描画ステージの v1.0.0 へ更新。 [LingChat](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#lingchat-interactive-story-companion) · [棉花糖 v1.0.0](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#dsh-desktop-petbox)
 
 デスクトップマスコットとホストを8件追加し、上位15件を再確認。すみっこマスコット、chibi-mcp、初音ミクの画像条件を案内。 [すみっこ · 同梱キャラクター](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#sumikko-mascot-character-parts) · [chibi-mcp · 画像利用条件](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#chibi-mcp-local-machine-mood)

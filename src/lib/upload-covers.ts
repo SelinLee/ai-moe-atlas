@@ -21,6 +21,7 @@ const projectPreviewLabels = {
   'publisher-article-image': 'articleImage',
   'publisher-release-cover': 'releaseCover',
   'publisher-model-preview': 'projectPreview',
+  'pixiv-publisher-preview': 'pixivPreviewFile',
   'archive-publication-image': 'archiveImage',
   'pinned-gallery-image': 'archiveImage',
   'direct-artwork-file': 'sourceArtwork',

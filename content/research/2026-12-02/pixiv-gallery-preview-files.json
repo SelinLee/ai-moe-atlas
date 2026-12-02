@@ -1,0 +1,104 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "scope": "Pixiv supplies cropped JPEG preview files in the artwork pages’ Open Graph metadata. Headless Chrome checks matched the displayed creator, download filename and preview bytes. The original images and their verification records remain archived separately.",
+  "sources": [
+    {
+      "id": "zipzippipe-updates",
+      "publication": "https://www.pixiv.net/artworks/150718881",
+      "publisher": "ZipZipPipe",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-23/zipzippipe-comfyui-labelled-page-five.json",
+        "sha256": "e3718d176a0d43dfae22b7a9f2503773ff79dccd988491a5535710f0a393fcaa",
+        "kind": "browser-metadata-extract"
+      },
+      "kind": "pixiv-publisher-preview",
+      "sourceUrl": "https://www.pixiv.net/artworks/150718881",
+      "sourceRole": "source-publication",
+      "document": {
+        "url": "https://www.pixiv.net/artworks/150718881",
+        "observedAt": "2026-12-02T08:06:29.131Z",
+        "sha256": "0b8df8dfbb6b2503a55fba867c508c5f877ba2985eea05dc248101e81a9c733e",
+        "title": "#ai少女 一些更新 - ZipZipPipe的插画 - pixiv",
+        "openGraphImage": "https://embed.pixiv.net/artwork.php?illust_id=150718881&mdate=1791697909",
+        "httpStatus": 200
+      },
+      "image": {
+        "url": "https://embed.pixiv.net/artwork.php?illust_id=150718881&mdate=1791697909",
+        "status": 200,
+        "mime": "image/jpeg",
+        "contentDisposition": "attachment; filename=\"150718881.jpg\"; filename*=UTF-8''150718881.jpg",
+        "sha256": "76f84c377b482118410aff79ae3e55b72737af83578ee0793b9aa89f7e8fa135",
+        "bytes": 108908,
+        "observedAt": "2026-12-02T08:07:23.206Z",
+        "width": 1200,
+        "height": 630,
+        "format": "jpeg",
+        "httpStatus": 200
+      },
+      "originalAccess": {
+        "status": 403,
+        "finalUrl": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p4.jpg",
+        "httpType": "text/html",
+        "sha256": "25fb23868ebf48348f9e438e00cb9b9d9b3a054f32482a781c762cc4f9cc6393",
+        "bytes": 548,
+        "observedAt": "2026-12-02T08:06:15.568Z"
+      },
+      "downloadCheck": {
+        "id": "zipzippipe-updates",
+        "url": "https://embed.pixiv.net/artwork.php?illust_id=150718881&mdate=1791697909",
+        "filename": "150718881.jpg",
+        "sha256": "76f84c377b482118410aff79ae3e55b72737af83578ee0793b9aa89f7e8fa135",
+        "checkedAt": "2026-12-02T08:08:52.248Z"
+      }
+    },
+    {
+      "id": "qinv-gemini-pro-pixiv-source",
+      "publication": "https://www.pixiv.net/artworks/150323370",
+      "publisher": "我已经有杰米奈了",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-22/qinv-gemini-pro-pixiv-and-submission.json",
+        "sha256": "ce098e954b5ba66ed61601c0c04223814b12bfc504f70696bc288aa875f5202e",
+        "kind": "browser-metadata-extract"
+      },
+      "kind": "pixiv-publisher-preview",
+      "sourceUrl": "https://www.pixiv.net/artworks/150323370",
+      "sourceRole": "source-publication",
+      "document": {
+        "url": "https://www.pixiv.net/artworks/150323370",
+        "observedAt": "2026-12-02T08:06:33.218Z",
+        "sha256": "aca3f8867554f19d0ad1b75088c9490dc9375957f7b3fbe05471a7b734d339eb",
+        "title": "#Gemini Gemini Pro ver1.00 - 我已经有杰米奈了的插画 - pixiv",
+        "openGraphImage": "https://embed.pixiv.net/artwork.php?illust_id=150323370&mdate=1790843001",
+        "httpStatus": 200
+      },
+      "image": {
+        "url": "https://embed.pixiv.net/artwork.php?illust_id=150323370&mdate=1790843001",
+        "status": 200,
+        "mime": "image/jpeg",
+        "contentDisposition": "attachment; filename=\"150323370.jpg\"; filename*=UTF-8''150323370.jpg",
+        "sha256": "0196fd03cb3780ee18908e4fbc0caeb5c45bda17af51cd21af25358dfc98e742",
+        "bytes": 99286,
+        "observedAt": "2026-12-02T08:07:24.747Z",
+        "width": 1200,
+        "height": 630,
+        "format": "jpeg",
+        "httpStatus": 200
+      },
+      "originalAccess": {
+        "status": 403,
+        "finalUrl": "https://i.pximg.net/img-original/img/2026/10/01/17/23/21/150323370_p0.jpg",
+        "httpType": "text/html",
+        "sha256": "25fb23868ebf48348f9e438e00cb9b9d9b3a054f32482a781c762cc4f9cc6393",
+        "bytes": 548,
+        "observedAt": "2026-12-02T08:06:18.773Z"
+      },
+      "downloadCheck": {
+        "id": "qinv-gemini-pro-pixiv-source",
+        "url": "https://embed.pixiv.net/artwork.php?illust_id=150323370&mdate=1790843001",
+        "filename": "150323370.jpg",
+        "sha256": "0196fd03cb3780ee18908e4fbc0caeb5c45bda17af51cd21af25358dfc98e742",
+        "checkedAt": "2026-12-02T08:08:52.326Z"
+      }
+    }
+  ]
+}

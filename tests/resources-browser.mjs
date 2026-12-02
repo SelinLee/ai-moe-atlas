@@ -287,6 +287,7 @@ try{
     'publisher-article-image':{zh:'发布配图',en:'Publication image',ja:'公開記事の画像'},
     'publisher-release-cover':{zh:'发行封面',en:'Release cover',ja:'リリースのジャケット'},
     'publisher-model-preview':{zh:'项目预览',en:'Project preview',ja:'プロジェクトのプレビュー'},
+    'pixiv-publisher-preview':{zh:'Pixiv 预览文件',en:'Pixiv preview file',ja:'Pixiv プレビュー画像ファイル'},
     'archive-publication-image':{zh:'档案配图',en:'Archive image',ja:'アーカイブ画像'},
     'pinned-gallery-image':{zh:'档案配图',en:'Archive image',ja:'アーカイブ画像'},
     'direct-artwork-file':{zh:'出处配图',en:'Source artwork',ja:'出典の画像'},

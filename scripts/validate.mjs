@@ -635,6 +635,34 @@ async function matchesDirectArtworkFile(cover, record, source) {
       file.httpStatus===document.httpStatus && file.accessedAt===document.observedAt);
 }
 
+async function matchesPixivPublisherPreview(cover, record, source) {
+  const artworkId=record.url.match(/^https:\/\/www\.pixiv\.net\/artworks\/([1-9]\d*)$/)?.[1];
+  const preview=URL.parse(cover.imageUrl);
+  const {document,image,downloadCheck,originalAccess}=source;
+  if (!artworkId || preview?.origin!=='https://embed.pixiv.net' || preview.pathname!=='/artwork.php' ||
+      preview.username || preview.password || preview.hash ||
+      !new RegExp('^\\?illust_id='+artworkId+'&mdate=\\d{10}$').test(preview.search) ||
+      cover.sourceRole!=='source-publication' || cover.sourceUrl!==record.url || cover.publisher!==record.publisher ||
+      source.id!==record.id || source.earlierEvidence?.path!==record.evidence.path ||
+      source.earlierEvidence.sha256!==record.evidence.sha256 || document.url!==record.url ||
+      document.httpStatus!==cover.httpStatus || document.observedAt!==cover.observedAt ||
+      document.openGraphImage!==cover.imageUrl || !document.title?.includes(record.publisher)) return false;
+  const retained=await readEvidence(record.evidence,resourceRoot);
+  const creator=retained.pixiv ?? await readEvidence({kind:'browser-metadata-extract',...retained.previousEvidence},resourceRoot);
+  const original=retained.pixiv?.original ?? retained.original;
+  const filename=artworkId+'.jpg';
+  return retained.url===record.url && creator.url===record.url && creator.author===record.publisher &&
+    /^[1-9]\d*$/.test(creator.authorId) && document.title.includes(creator.title) &&
+    original?.url===originalAccess?.finalUrl && originalAccess?.status===403 &&
+    digestPattern.test(original?.sourceSha256) && image.sha256!==original.sourceSha256 &&
+    digestPattern.test(originalAccess.sha256) && Number.isFinite(Date.parse(originalAccess.observedAt)) &&
+    image.httpStatus===cover.imageHttpStatus && image.observedAt===cover.imageObservedAt &&
+    image.width===cover.width && image.height===cover.height && image.mime==='image/jpeg' && image.format==='jpeg' &&
+    image.contentDisposition===`attachment; filename="${filename}"; filename*=UTF-8''${filename}` &&
+    downloadCheck?.url===cover.imageUrl && downloadCheck.filename===filename && downloadCheck.sha256===cover.sha256 &&
+    Date.parse(downloadCheck.checkedAt)>=Date.parse(image.observedAt);
+}
+
 async function matchesProjectPublication(cover, record) {
   const evidence=await readEvidence(cover.previewEvidence,resourceRoot);
   const source=evidence.sources.find(row=>row.publication===record.url);
@@ -644,6 +672,7 @@ async function matchesProjectPublication(cover, record) {
 
   if (cover.sourceKind==='pinned-gallery-image') return matchesPinnedGalleryImage(cover,record,source);
   if (cover.sourceKind==='direct-artwork-file') return matchesDirectArtworkFile(cover,record,source);
+  if (cover.sourceKind==='pixiv-publisher-preview') return matchesPixivPublisherPreview(cover,record,source);
 
   if (cover.sourceKind==='archive-publication-image') {
     const archive='https://xn--pssy23gqgbz2d718b.com';
@@ -988,7 +1017,7 @@ for (const cover of uploadCovers.projectExternalPreviews) {
   const record=recordsByUrl.get(cover.publication);
   const distributionDemo=cover.sourceKind==='bilibili-demo' && cover.sourceRole==='distribution-video' &&
     record?.category==='sources' && resourceCollections.rigs.some(rig=>rig.id===record.id);
-  const sourceArtwork=['publisher-article-image','publisher-release-cover','publisher-model-preview','creator-video-cover','collection-video-cover','bilibili-season-cover','archive-publication-image','pinned-gallery-image','direct-artwork-file'].includes(cover.sourceKind);
+  const sourceArtwork=['publisher-article-image','publisher-release-cover','publisher-model-preview','pixiv-publisher-preview','creator-video-cover','collection-video-cover','bilibili-season-cover','archive-publication-image','pinned-gallery-image','direct-artwork-file'].includes(cover.sourceKind);
   const matchingCategory=sourceArtwork ? record?.category==='sources' && record.usage==='source-only' :
     record?.category==='interactive' || distributionDemo;
   const directPublication=['source-publication','project-publication'].includes(cover.sourceRole) && cover.sourceUrl===record?.url;
@@ -1030,7 +1059,7 @@ for (const cover of uploadCovers.projectExternalPreviews) {
         throw new Error('Model cover differs from the retained creator distribution video: '+cover.publication);
       }
     }
-  } else if (['publisher-article-image','publisher-release-cover','publisher-model-preview','creator-video-cover','collection-video-cover','bilibili-season-cover','archive-publication-image','pinned-gallery-image','direct-artwork-file','itch-page','github-readme-image','github-release-image','creator-published-demo',
+  } else if (['publisher-article-image','publisher-release-cover','publisher-model-preview','pixiv-publisher-preview','creator-video-cover','collection-video-cover','bilibili-season-cover','archive-publication-image','pinned-gallery-image','direct-artwork-file','itch-page','github-readme-image','github-release-image','creator-published-demo',
       'creator-published-opening-artwork','host-published-idle-animation','github-linked-theme-preview'].includes(cover.sourceKind)) {
     if (!await matchesProjectPublication(cover,record)) {
       throw new Error('Project preview differs from its retained publication: '+cover.publication);
