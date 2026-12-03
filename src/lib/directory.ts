@@ -9,6 +9,7 @@ import doodles from '../../public/generated/rough-doodle-v1/manifest.json';
 import { projectCoverSources, uploadCoverByPublication, uploadCoverLabelFor } from './upload-covers';
 import songs from '../../content/songs.json';
 import categoryArtwork from '../../content/category-preview-artwork.json';
+import douyinCovers from '../../content/douyin-work-covers.json';
 import { canUse } from './usage';
 import { path, repo } from './paths';
 import { navigation } from './navigation';
@@ -36,6 +37,7 @@ export type SearchResult = {
 
 const portraits = new Map(characters.filter(c => c.preview && canUse(c.id, 'featured')).map(c => [c.id, c]));
 const projectImages = new Map(categoryArtwork.assets.map(a => [a.target, a]));
+const videoCovers = new Map(douyinCovers.covers.map(cover => [cover.publication, cover.preview.path]));
 const artworkById = new Map(categoryArtwork.assets.map(a => [a.id, a]));
 const linkedPortraits = new Map<string, string>();
 for (const link of categoryArtwork.linkedCovers) {
@@ -72,6 +74,8 @@ function portrait(id: string | undefined, kind: string, lang: Locale): SearchRes
 
 export function resourceCover(resource: {id: string; url: string}, lang: Locale): SearchResult['image'] {
   const n = navigation[lang];
+  const videoCover = videoCovers.get(resource.url);
+  if (videoCover) return { src: path(videoCover), credit: `${n.projectCover} · ${douyinCovers.publisher}`, source: resource.url };
   const artwork = projectImages.get(resource.id);
   if (artwork) return {
     src: path(artwork.preview.path),
@@ -195,7 +199,7 @@ export function directoryIndex(lang: Locale) {
       categories: groups,
       href: path(`${lang}/resources/?category=${groups[0]}#${r.id}`),
       keywords: [
-        ...Object.values(r.title), r.sourceTitle, r.bvid, r.id, r.summary[lang], rig?.format,
+        ...Object.values(r.title), r.sourceTitle, r.bvid, r.awemeId && '抖音 Douyin', r.id, r.summary[lang], rig?.format,
         comic?.series, comic?.episode && rs.comicEpisode(comic.episode), comic?.sequence && rs.comicSequence(comic.sequence), ...(sticker?.characters ?? []),
         ...(sticker?.tags ?? []).map(tag => rs.stickerTags[tag as keyof typeof rs.stickerTags]),
       ].filter(Boolean).join(' '),

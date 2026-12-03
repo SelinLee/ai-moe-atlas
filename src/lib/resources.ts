@@ -27,7 +27,7 @@ type Localized={zh:string;en:string;ja:string};
 export type Resource={
   id:string;category:'animation'|'interactive'|'personas'|'sources';title:Localized;url:string;publisher:string;
   summary:Localized;rights:Localized;publicationDate:string|null;publishedAt?:string;addedAt?:string;sourceTitle?:string;
-  verification?:{result:string;scope:string};bvid?:string;subtype?:string;durationSeconds?:number|null;
+  verification?:{result:string;scope:string};bvid?:string;awemeId?:string;subtype?:string;durationSeconds?:number|null;
   likes?:{count:number;observedAt:string;sourceUrl:string;evidence?:{path:string;sha256:string}};
   promptArchive?:{path:string;bodyStartLine:number;license:string;licensePath:string};
   relations:{title:string;url:string;role:string}[];

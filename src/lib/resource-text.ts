@@ -1,5 +1,6 @@
 export const resourceText = {
   zh: {
+    douyinWorks:'SelinLee 的抖音作品', videoCoverCredit:'横版封面由 SelinLee 制作。大肥鱼原设为上善无形，女仆版、GPT 和 Claude 的社区形象来自 ZipZipPipe。',
     homeTitle:'AI 萌化百科', homeIntro:'查角色、找素材、看动画二创。从你感兴趣的分类开始。',
     categories:'按分类浏览', directory:'资源分类', directoryIntro:'查找动画、交互项目、角色性格提示词和作者原作，查看出处与使用条件。',
     persona:{original:'查看完整中文提示词',body:'查看与复制中文正文',copy:'复制提示词',copied:'已复制',manual:'请选中下方正文复制。',verified:'已核对提示词原文',scope:'已核对这个版本的提示词原文和项目使用说明。性格描述来自卡片发布者。',terms:'文本许可'},
@@ -38,6 +39,7 @@ export const resourceText = {
     },
   },
   en: {
+    douyinWorks:'SelinLee’s Douyin videos', videoCoverCredit:'Landscape covers by SelinLee. 上善无形 created the original Big Fish design. ZipZipPipe designed the maid version and the community depictions of GPT and Claude.',
     homeTitle:'AI Moe Atlas',homeIntro:'Find characters, collect assets and explore animated fan works. Start with a category.',
     categories:'Browse by category',directory:'Resource directory',directoryIntro:'Find animated fan works, interactive projects, character prompts and creator publications with their sources and usage terms.',
     persona:{original:'Read the full Chinese prompt',body:'Read and copy the Chinese prompt',copy:'Copy prompt',copied:'Copied',manual:'Select and copy the text below.',verified:'Prompt text checked',scope:'The prompt and project terms were checked for this version. The characterization follows the card publisher’s interpretation.',terms:'Text license'},
@@ -76,6 +78,7 @@ export const resourceText = {
     },
   },
   ja: {
+    douyinWorks:'SelinLee の抖音作品', videoCoverCredit:'横長のカバーは SelinLee 制作。大肥魚の原案は上善无形、メイド版と GPT、Claude のコミュニティデザインは ZipZipPipe。',
     homeTitle:'AI 萌え図鑑',homeIntro:'キャラクター、素材、アニメ二次創作。気になる分類から探せます。',
     categories:'分類から探す',directory:'リソース分類',directoryIntro:'動画、インタラクティブ作品、キャラクターの性格プロンプト、作者の原作を出典・利用条件とともに探せます。',
     persona:{original:'中国語のプロンプト全文を読む',body:'中国語の本文を表示・コピー',copy:'プロンプトをコピー',copied:'コピーしました',manual:'下の本文を選択してコピーしてください。',verified:'プロンプト原文を確認済み',scope:'この版の原文とプロジェクトの利用条件を確認しました。性格の説明はカード公開者の解釈に基づきます。',terms:'本文のライセンス'},

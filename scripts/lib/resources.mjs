@@ -144,6 +144,24 @@ export function assertResourceCollections(collections, records) {
   }
 }
 
+function checkAnimation(record, snapshot) {
+  if (!['op','mv','story','commentary','dance','game'].includes(record.subtype)) throw new Error('Invalid video subtype');
+  if (record.awemeId === undefined) {
+    if (!/^BV[0-9A-Za-z]{10}$/.test(record.bvid) || !record.url.includes(record.bvid)) throw new Error('Video record requires its BV ID');
+    return;
+  }
+  const video = snapshot.videos?.find(row => row.awemeId === record.awemeId);
+  if (typeof record.awemeId !== 'string' || !/^\d{19}$/.test(record.awemeId) || record.bvid || record.likes ||
+      record.url !== 'https://www.douyin.com/video/' + record.awemeId || video?.url !== record.url ||
+      snapshot.source !== 'douyin-public-profile-posts' || snapshot.publisher !== record.publisher ||
+      !/^https:\/\/www\.douyin\.com\/user\/[\w-]+$/.test(snapshot.url) || !/^[a-f0-9]{64}$/.test(snapshot.sourceSha256) ||
+      !record.relations.some(link => link.role === 'publisher-profile' && link.url === snapshot.url) ||
+      !record.sourceTitle || !(video.caption === record.sourceTitle || video.caption.startsWith(record.sourceTitle+' ')) ||
+      (video.durationSeconds ?? null) !== record.durationSeconds) {
+    throw new Error('Douyin video must match its retained publisher, post and caption');
+  }
+}
+
 export async function assertResources(registry,root){
   if(registry.schemaVersion!==1||registry.scope!=='source-metadata-only'||!/^\d{4}-\d{2}-\d{2}$/.test(registry.updatedAt)||!Array.isArray(registry.records))throw new Error('Invalid resource registry');
   await readPendingAnimationCandidates(registry, root);
@@ -158,8 +176,8 @@ export async function assertResources(registry,root){
     const v=r.verification;
     if(!['metadata-verified','index-verified','partial-response','blocked'].includes(v?.result)||!v.method?.includes('google-chrome')||!Number.isInteger(v.httpStatus)||!v.scope?.trim()||!Number.isFinite(Date.parse(v.attemptedAt)))throw new Error('Missing resource verification scope');
     if(['metadata-verified','index-verified'].includes(v.result)&&v.httpStatus!==200)throw new Error('Restricted source cannot claim verified metadata');
-    if(r.category==='animation'&&(!/^BV[0-9A-Za-z]{10}$/.test(r.bvid)||!r.url.includes(r.bvid)||!['op','mv','story','commentary','dance','game'].includes(r.subtype)))throw new Error('Video record requires its BV ID and subtype');
     const snapshot=await readEvidence(r.evidence,root);
+    if(r.category==='animation')checkAnimation(r,snapshot);
     if(r.category==='personas')await checkPersona(r,snapshot,root);
     else if(r.promptArchive)throw new Error('Only persona records may archive prompt text');
     if(snapshot.httpStatus!==v.httpStatus||snapshot.accessedAt!==v.attemptedAt)throw new Error('Resource evidence disagrees with verification');

@@ -14,7 +14,7 @@ if (supplied.some(id => !/^BV[0-9A-Za-z]{10}$/.test(id))) {
 
 const root = new URL('../', import.meta.url);
 const registry = JSON.parse(await readFile(new URL('content/resources.json', root), 'utf8'));
-const ids = new Set(registry.records.filter(record => record.category === 'animation').map(record => record.bvid));
+const ids = new Set(registry.records.filter(record => record.category === 'animation' && record.bvid).map(record => record.bvid));
 const selectedVideos = [...new Set(supplied)];
 if (videosOnly && (!selectedVideos.length || selectedVideos.some(id => !ids.has(id)))) {
   throw new Error('--videos-only requires at least one cataloged BV ID');

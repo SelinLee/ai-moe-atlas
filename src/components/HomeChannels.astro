@@ -63,6 +63,7 @@ const albums = [
       {category === 'references' && <nav class="shelf-links project-links" aria-label={rs.referenceTitle}>
         <a href={path(`${lang}/chibi/`)}>{rs.chibi}</a><a href={doodleGuide}>{rs.doodle}</a><a href={path(`${lang}/emotes/`)}>{rs.emotes}</a>
         <a href={path(`${lang}/references/`)}>{rs.v5}</a><a href={`${repo}/blob/main/public/generated/README.md#${lang}`}>{rs.projectGuide}</a>
+        <a href={path(`${lang}/douyin/`)}>{rs.douyinWorks}</a>
         {projectChannels.map(channel => <a href={channel.url} target="_blank" rel="noopener noreferrer">{channel.title[lang]}</a>)}
       </nav>}
     </section>

@@ -50,7 +50,7 @@
 [AI GIRLS · 初见 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ ·《吉田的万圣节》](https://note.com/chatgpt_ysd/n/n43469edeace1) · [カワムラ · Gemini 的自主决定权](https://note.com/chatgpt_ysd/n/na1af2456310d)
 
 <!-- category-picks:animations -->
-**[🎬 动画与视频二创](#animations)** · 2389 条记录\
+**[🎬 动画与视频二创](#animations)** · 2406 条记录\
 [如果聊天窗口就是她的整个世界](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大肥鱼的合租日常 · 第二季 1–6 集合集](https://www.bilibili.com/video/BV14F1uzPEPH/) · [第十一夜 · 不情愿的龙](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
@@ -67,7 +67,7 @@
 
 SelinLee 基于社区已有角色形象，用 AI 制作三视图、参考图、涂鸦头像和表情包。使用各图时，沿用对应原作的共享条件。视频所用画面和音乐的来源见各作品说明。 [来源、署名与使用规范](public/generated/README.md#zh)
 
-[7 套 Q 版三视图](#chibi-gallery) · [6 套常规比例与 Q 版参考](#v5-gallery) · [7 张角色涂鸦与提示词](#doodle-gallery) · [84 张涂鸦表情](https://selinlee.github.io/ai-moe-atlas/zh/emotes/)
+[7 套 Q 版三视图](#chibi-gallery) · [6 套常规比例与 Q 版参考](#v5-gallery) · [7 张角色涂鸦与提示词](#doodle-gallery) · [84 张涂鸦表情](https://selinlee.github.io/ai-moe-atlas/zh/emotes/) · [SelinLee 的抖音作品](https://selinlee.github.io/ai-moe-atlas/zh/douyin/)
 
 <a id="characters"></a>
 

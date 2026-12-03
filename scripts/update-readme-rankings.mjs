@@ -29,7 +29,7 @@ const directoryCounts = {
 const [pendingCandidates, interactiveStars] = await Promise.all([
   readPendingAnimationCandidates(registry, root), readInteractiveStars(registry, root),
 ]);
-const animations = records.filter(record => record.category === 'animation');
+const animations = records.filter(record => record.category === 'animation' && record.bvid);
 const ranked = animations.filter(record => record.likes).sort(byCumulativeLikes);
 const byId = new Map(records.map(record => [record.id, record]));
 const rankedSongs = rankSongsByLikes(songs, byId)

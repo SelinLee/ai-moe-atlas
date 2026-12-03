@@ -10,6 +10,22 @@ const resourceRoot=new URL('../',import.meta.url);
 const [resourceCount,interactiveStars]=await Promise.all([assertResources(resources,resourceRoot),readInteractiveStars(resources,resourceRoot)]);
 const resourceCollections=JSON.parse(await readFile('content/resource-collections.json','utf8'));
 assertResourceCollections(resourceCollections,resources.records);
+const douyinGallery=JSON.parse(await readFile('content/douyin-work-covers.json','utf8'));
+const galleryProfile=JSON.parse(await readFile('content/project-video-channels.json','utf8'))
+  .find(channel=>new URL(channel.url).hostname==='www.douyin.com')?.url;
+const seenCovers=new Set();
+for(const cover of douyinGallery.covers){
+  const work=resources.records.find(record=>record.awemeId===cover.id);
+  if(!work || seenCovers.has(cover.id) || cover.publication!==work.url || cover.productionTitle!==work.sourceTitle ||
+    work.publisher!==douyinGallery.publisher || douyinGallery.profile!==galleryProfile ||
+    !work.relations.some(link=>link.role==='publisher-profile' && link.url===galleryProfile) ||
+    !/^[a-f0-9]{64}$/.test(cover.source.sha256) || !/^[a-f0-9]{64}$/.test(cover.projectFileSha256) ||
+    cover.preview.path!==`douyin-covers/${work.awemeId}.webp` ||
+    sha256(await readFile('public/'+cover.preview.path))!==cover.preview.sha256){
+    throw new Error('Invalid project video cover: '+cover.id);
+  }
+  seenCovers.add(cover.id);
+}
 console.log(`Validated ${resourceCount} resource records, localized metadata, prompt permissions and retained evidence hashes.`);
 console.log(`Validated ${interactiveStars.length} ranked GitHub Star observations.`);
 

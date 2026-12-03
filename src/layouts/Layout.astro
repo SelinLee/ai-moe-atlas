@@ -13,7 +13,7 @@ const pageURL = new URL(path(`${lang}/${route}`), Astro.site);
 const coverId = route.startsWith('characters/') ? route.split('/')[1] : 'index';
 const imageURL = new URL(path(`og/${lang}/${coverId}.png`), Astro.site);
 const n = navigation[lang];
-const portal = route === '' || route === 'collection/';
+const portal = route === '' || route === 'collection/' || route === 'douyin/';
 const nav = [{key:'atlas',url:'',label:n.home},{key:'resources',url:'collection/',label:n.directory},{key:'assets',url:'assets/',label:n.downloads}];
 const section = ['references/', 'chibi/', 'models/'].includes(route) ? 'resources' : active;
 ---

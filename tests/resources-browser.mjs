@@ -63,10 +63,16 @@ try{
   assert.deepEqual(entries, [
    `${origin}/${lang}/chibi/`, `https://github.com/SelinLee/ai-moe-atlas/blob/889e2cc17f5f3da3a064c3dfe627a55c68ac1b05/docs/DOODLE.${lang}.md`, `${origin}/${lang}/emotes/`,
    `${origin}/${lang}/references/`, `https://github.com/SelinLee/ai-moe-atlas/blob/main/public/generated/README.md#${lang}`,
+   `${origin}/${lang}/douyin/`,
    ...projectChannels.map(channel=>channel.url),
   ]);
   assert.equal(await projectWorks.locator(`a[href$="/README.md#${lang}"]`).count(),1);
   const galleryPage=await context.newPage();
+  await galleryPage.goto(`${origin}/${lang}/douyin/`);
+  const posts=registry.records.filter(r=>r.awemeId && r.relations.some(link=>projectChannels.some(channel=>channel.url===link.url)));
+  assert.ok(posts.length>0);
+  assert.deepEqual(await galleryPage.locator('.directory-entry').evaluateAll(links=>links.map(a=>[a.href,a.querySelector('strong').textContent])),
+    posts.map(r=>[r.url,r.title[lang]]));
   await galleryPage.goto(`${origin}/${lang}/emotes/`);
   const sets=galleryPage.locator('.emote-set');
   assert.equal(await sets.count(),7);

@@ -50,7 +50,7 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [AI GIRLS · First Meeting · Original Comic](https://www.bilibili.com/video/BV15Npa6zE44/) · [Kawamura · Yoshida’s Halloween](https://note.com/chatgpt_ysd/n/n43469edeace1) · [Kawamura · Gemini’s Right to Decide](https://note.com/chatgpt_ysd/n/na1af2456310d)
 
 <!-- category-picks:animations -->
-**[🎬 Animation & fan videos](#animations)** · 2389 records\
+**[🎬 Animation & fan videos](#animations)** · 2406 records\
 [What If the Chat Window Were Her Whole World?](https://www.bilibili.com/video/BV1xCai6aE9g/) · [Fat Fish’s Shared Apartment · Season 2 compilation](https://www.bilibili.com/video/BV14F1uzPEPH/) · [Night Eleven · The Reluctant Dragon](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
@@ -67,7 +67,7 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 
 SelinLee used AI to make turnarounds, character sheets, doodle avatars and emotes from community designs. Each image carries its source artwork’s sharing terms. See individual videos for visual and music credits. [Sources, credits and usage terms](public/generated/README.md#en)
 
-[7 chibi turnarounds](#chibi-gallery) · [6 standard and chibi sheets](#v5-gallery) · [7 doodles and prompt templates](#doodle-gallery) · [84 doodle emotes](https://selinlee.github.io/ai-moe-atlas/en/emotes/)
+[7 chibi turnarounds](#chibi-gallery) · [6 standard and chibi sheets](#v5-gallery) · [7 doodles and prompt templates](#doodle-gallery) · [84 doodle emotes](https://selinlee.github.io/ai-moe-atlas/en/emotes/) · [SelinLee’s Douyin videos](https://selinlee.github.io/ai-moe-atlas/en/douyin/)
 
 <a id="characters"></a>
 

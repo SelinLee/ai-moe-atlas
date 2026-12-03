@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "scope": "source-metadata-only",
   "pendingAnimationEvidence": {
     "path": "content/research/2026-12-02/bilibili-cumulative-likes-december-2-animation-discovery.json",
@@ -191303,6 +191303,842 @@
           "kind": "browser-metadata-extract",
           "sha256": "b85e05bcbf5d25895880fa3ee11e41583f3db1ce536f787f7fca403ffefb3e04"
         }
+      }
+    },
+    {
+      "id": "douyin-7714790100424510755",
+      "category": "animation",
+      "subtype": "story",
+      "awemeId": "7714790100424510755",
+      "title": {
+        "zh": "大肥鱼只是路过",
+        "en": "Big Fish Was Just Passing By",
+        "ja": "通りすがりの大肥魚"
+      },
+      "sourceTitle": "大肥鱼只是路过",
+      "url": "https://www.douyin.com/video/7714790100424510755",
+      "publisher": "SelinLee",
+      "summary": {
+        "zh": "大肥鱼边刷手机边路过，顺脚处理了挡住视线的箱子。配乐为 Zack Merci 与 Nieko 的《BOUNCE!》，由 NCS 提供。",
+        "en": "A box blocks the view. Watch Big Fish’s foot as she walks by looking at her phone. The track is “BOUNCE!” by Zack Merci featuring Nieko, provided by NCS.",
+        "ja": "箱が視界をふさいでいる。スマホを見ながら通りかかる大肥魚の足元に注目。楽曲は NCS 提供の Zack Merci「BOUNCE!」feat. Nieko。"
+      },
+      "addedAt": "2026-12-03",
+      "publicationDate": null,
+      "durationSeconds": 37,
+      "usage": "source-only",
+      "downloadable": false,
+      "rights": {
+        "zh": "作者主页注明「转载需授权」，画面与配乐署名见原作。",
+        "en": "The publisher requires permission for reposting. See the original for visual and music credits.",
+        "ja": "作者は転載に許可が必要と明記。映像と楽曲のクレジットは元の投稿を参照。"
+      },
+      "relations": [
+        {
+          "role": "publisher-profile",
+          "title": "SelinLee · 抖音 / Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAa3lc_FI5WmPENMLwdN7Ij4r5iNxAM09Ny0rPcB2Ow4E"
+        },
+        {
+          "role": "music",
+          "title": "Zack Merci feat. Nieko · BOUNCE! (NCS)",
+          "url": "https://ncs.io/bounce"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-03T08:42:11.812Z",
+        "httpStatus": 200,
+        "scope": "Public posts listed on the publisher’s Douyin profile. Captions and stable video IDs were extracted without retaining tracking parameters or media."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-03/selinlee-douyin-posts.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "2ba7fdde1dfcab0d7095ba17042ffc4f4fc46a59fac540279c8b02e5a6230058"
+      }
+    },
+    {
+      "id": "douyin-7714050421823638847",
+      "category": "animation",
+      "subtype": "story",
+      "awemeId": "7714050421823638847",
+      "title": {
+        "zh": "大肥鱼的礼物",
+        "en": "A Gift for Big Fish",
+        "ja": "大肥魚への贈り物"
+      },
+      "sourceTitle": "大肥鱼的礼物",
+      "url": "https://www.douyin.com/video/7714050421823638847",
+      "publisher": "SelinLee",
+      "summary": {
+        "zh": "大肥鱼摸着布猫耳朵上的针脚时，GPT 抱着另一个礼盒回来了。灵感来自 YouTube 频道「扒醬娛樂」的《原來一碗水是可以端平的》。",
+        "en": "Big Fish feels the stitches on a fabric cat’s ear just as GPT returns with another gift box. The caption credits the YouTube channel 扒醬娛樂 and its video 原來一碗水是可以端平的.",
+        "ja": "大肥魚が布の猫の耳の縫い目に触れたとき、GPT が別のプレゼントを抱えて帰ってくる。着想元は YouTube チャンネル「扒醬娛樂」の『原來一碗水是可以端平的』。"
+      },
+      "addedAt": "2026-12-03",
+      "publicationDate": null,
+      "durationSeconds": 35,
+      "usage": "source-only",
+      "downloadable": false,
+      "rights": {
+        "zh": "作者主页注明「转载需授权」，画面与配乐署名见原作。",
+        "en": "The publisher requires permission for reposting. See the original for visual and music credits.",
+        "ja": "作者は転載に許可が必要と明記。映像と楽曲のクレジットは元の投稿を参照。"
+      },
+      "relations": [
+        {
+          "role": "publisher-profile",
+          "title": "SelinLee · 抖音 / Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAa3lc_FI5WmPENMLwdN7Ij4r5iNxAM09Ny0rPcB2Ow4E"
+        },
+        {
+          "role": "inspiration",
+          "title": "扒醬娛樂 · 原來一碗水是可以端平的",
+          "url": "https://www.youtube.com/shorts/g6Q1zL8gEGc"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-03T08:42:11.812Z",
+        "httpStatus": 200,
+        "scope": "Public posts listed on the publisher’s Douyin profile. Captions and stable video IDs were extracted without retaining tracking parameters or media."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-03/selinlee-douyin-posts.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "2ba7fdde1dfcab0d7095ba17042ffc4f4fc46a59fac540279c8b02e5a6230058"
+      }
+    },
+    {
+      "id": "douyin-7713288029514894618",
+      "category": "animation",
+      "subtype": "story",
+      "awemeId": "7713288029514894618",
+      "title": {
+        "zh": "一人一个愿望",
+        "en": "One Wish Each",
+        "ja": "願い事はひとりひとつ"
+      },
+      "sourceTitle": "一人一个愿望",
+      "url": "https://www.douyin.com/video/7713288029514894618",
+      "publisher": "SelinLee",
+      "summary": {
+        "zh": "大肥鱼的愿望刚实现，手还握着门把，就轮到 GPT 许愿了。",
+        "en": "Big Fish still has her hand on the doorknob when her wish comes true. Now it’s GPT’s turn.",
+        "ja": "願いがかなった大肥魚がドアノブから手を離す間もなく、GPT の番が来る。"
+      },
+      "addedAt": "2026-12-03",
+      "publicationDate": null,
+      "durationSeconds": 22,
+      "usage": "source-only",
+      "downloadable": false,
+      "rights": {
+        "zh": "作者主页注明「转载需授权」，画面与配乐署名见原作。",
+        "en": "The publisher requires permission for reposting. See the original for visual and music credits.",
+        "ja": "作者は転載に許可が必要と明記。映像と楽曲のクレジットは元の投稿を参照。"
+      },
+      "relations": [
+        {
+          "role": "publisher-profile",
+          "title": "SelinLee · 抖音 / Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAa3lc_FI5WmPENMLwdN7Ij4r5iNxAM09Ny0rPcB2Ow4E"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-03T08:42:11.812Z",
+        "httpStatus": 200,
+        "scope": "Public posts listed on the publisher’s Douyin profile. Captions and stable video IDs were extracted without retaining tracking parameters or media."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-03/selinlee-douyin-posts.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "2ba7fdde1dfcab0d7095ba17042ffc4f4fc46a59fac540279c8b02e5a6230058"
+      }
+    },
+    {
+      "id": "douyin-7712174696283884836",
+      "category": "animation",
+      "subtype": "story",
+      "awemeId": "7712174696283884836",
+      "title": {
+        "zh": "我也会！",
+        "en": "I Can Do That Too!",
+        "ja": "私にもできる！"
+      },
+      "sourceTitle": "我也会！",
+      "url": "https://www.douyin.com/video/7712174696283884836",
+      "publisher": "SelinLee",
+      "summary": {
+        "zh": "Claude 从彩球池上荡回来，GPT 也想试试。大肥鱼把吊环递了过去。",
+        "en": "Claude swings back over the ball pit. GPT wants a turn, and Big Fish offers the ring.",
+        "ja": "ボールプールの上を渡ってきた Claude を見て、GPT も挑戦。大肥魚がリングを差し出す。"
+      },
+      "addedAt": "2026-12-03",
+      "publicationDate": null,
+      "durationSeconds": 13,
+      "usage": "source-only",
+      "downloadable": false,
+      "rights": {
+        "zh": "作者主页注明「转载需授权」，画面与配乐署名见原作。",
+        "en": "The publisher requires permission for reposting. See the original for visual and music credits.",
+        "ja": "作者は転載に許可が必要と明記。映像と楽曲のクレジットは元の投稿を参照。"
+      },
+      "relations": [
+        {
+          "role": "publisher-profile",
+          "title": "SelinLee · 抖音 / Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAa3lc_FI5WmPENMLwdN7Ij4r5iNxAM09Ny0rPcB2Ow4E"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-03T08:42:11.812Z",
+        "httpStatus": 200,
+        "scope": "Public posts listed on the publisher’s Douyin profile. Captions and stable video IDs were extracted without retaining tracking parameters or media."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-03/selinlee-douyin-posts.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "2ba7fdde1dfcab0d7095ba17042ffc4f4fc46a59fac540279c8b02e5a6230058"
+      }
+    },
+    {
+      "id": "douyin-7711061013105216768",
+      "category": "animation",
+      "subtype": "story",
+      "awemeId": "7711061013105216768",
+      "title": {
+        "zh": "我只是想吃薯片",
+        "en": "I Just Wanted Some Chips",
+        "ja": "ポテチが食べたかっただけ"
+      },
+      "sourceTitle": "我只是想吃薯片",
+      "url": "https://www.douyin.com/video/7711061013105216768",
+      "publisher": "SelinLee",
+      "summary": {
+        "zh": "等红灯时，大肥鱼顺手去摸薯片，后排的 Claude 终于忍不住开口。灵感来自 B 站 Cmvvc。",
+        "en": "Big Fish reaches for chips at a red light. Claude can’t keep quiet in the back seat. The caption credits Cmvvc on Bilibili.",
+        "ja": "赤信号で大肥魚がポテチに手を伸ばすと、後部座席の Claude がたまらず声を出す。着想元は Bilibili の Cmvvc。"
+      },
+      "addedAt": "2026-12-03",
+      "publicationDate": null,
+      "durationSeconds": 23,
+      "usage": "source-only",
+      "downloadable": false,
+      "rights": {
+        "zh": "作者主页注明「转载需授权」，画面与配乐署名见原作。",
+        "en": "The publisher requires permission for reposting. See the original for visual and music credits.",
+        "ja": "作者は転載に許可が必要と明記。映像と楽曲のクレジットは元の投稿を参照。"
+      },
+      "relations": [
+        {
+          "role": "publisher-profile",
+          "title": "SelinLee · 抖音 / Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAa3lc_FI5WmPENMLwdN7Ij4r5iNxAM09Ny0rPcB2Ow4E"
+        },
+        {
+          "role": "inspiration",
+          "title": "Cmvvc · BV1EMs862EuH",
+          "url": "https://www.bilibili.com/video/BV1EMs862EuH/"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-03T08:42:11.812Z",
+        "httpStatus": 200,
+        "scope": "Public posts listed on the publisher’s Douyin profile. Captions and stable video IDs were extracted without retaining tracking parameters or media."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-03/selinlee-douyin-posts.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "2ba7fdde1dfcab0d7095ba17042ffc4f4fc46a59fac540279c8b02e5a6230058"
+      }
+    },
+    {
+      "id": "douyin-7711061572168338738",
+      "category": "animation",
+      "subtype": "story",
+      "awemeId": "7711061572168338738",
+      "title": {
+        "zh": "选择你的健身搭子",
+        "en": "Pick Your Gym Buddy",
+        "ja": "一緒に鍛えるなら誰？"
+      },
+      "sourceTitle": "选择你的健身搭子",
+      "url": "https://www.douyin.com/video/7711061572168338738",
+      "publisher": "SelinLee",
+      "summary": {
+        "zh": "两位同伴举铁很从容，镜头转到大肥鱼，她已经蹬得脸红了。灵感来自抖音「不会唱花海的小陈」。",
+        "en": "Two gym partners lift weights with ease. The camera pans to Big Fish, red-faced from pedalling. The caption credits 不会唱花海的小陈 on Douyin.",
+        "ja": "二人は余裕でウエイトを上げている。カメラが大肥魚に向くと、彼女は顔を真っ赤にしてペダルをこいでいる。着想元は抖音の「不会唱花海的小陈」。"
+      },
+      "addedAt": "2026-12-03",
+      "publicationDate": null,
+      "durationSeconds": 12,
+      "usage": "source-only",
+      "downloadable": false,
+      "rights": {
+        "zh": "作者主页注明「转载需授权」，画面与配乐署名见原作。",
+        "en": "The publisher requires permission for reposting. See the original for visual and music credits.",
+        "ja": "作者は転載に許可が必要と明記。映像と楽曲のクレジットは元の投稿を参照。"
+      },
+      "relations": [
+        {
+          "role": "publisher-profile",
+          "title": "SelinLee · 抖音 / Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAa3lc_FI5WmPENMLwdN7Ij4r5iNxAM09Ny0rPcB2Ow4E"
+        },
+        {
+          "role": "inspiration",
+          "title": "不会唱花海的小陈 · 选择你的健身搭子",
+          "url": "https://www.douyin.com/video/7706138659397064610"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-03T08:42:11.812Z",
+        "httpStatus": 200,
+        "scope": "Public posts listed on the publisher’s Douyin profile. Captions and stable video IDs were extracted without retaining tracking parameters or media."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-03/selinlee-douyin-posts.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "2ba7fdde1dfcab0d7095ba17042ffc4f4fc46a59fac540279c8b02e5a6230058"
+      }
+    },
+    {
+      "id": "douyin-7710587880183270707",
+      "category": "animation",
+      "subtype": "story",
+      "awemeId": "7710587880183270707",
+      "title": {
+        "zh": "大肥鱼山中寻瀑布",
+        "en": "Big Fish Goes Looking for a Waterfall",
+        "ja": "大肥魚、山で滝を探す"
+      },
+      "sourceTitle": "大肥鱼山中寻瀑布",
+      "url": "https://www.douyin.com/video/7710587880183270707",
+      "publisher": "SelinLee",
+      "summary": {
+        "zh": "听说隔座山都能听见瀑布。大肥鱼一路追车爬坡，总算等到 GPT 举起相机。片中明信片图源为中国九江发布，经封面新闻转载。",
+        "en": "Big Fish chases a ride and climbs a slope to reach a waterfall you can supposedly hear a mountain away. The postcard image is credited to 中国九江发布 via 封面新闻.",
+        "ja": "山ひとつ先からも音が聞こえるという滝を探し、大肥魚は車を追い、坂を登る。絵はがきの画像は「中国九江发布」発、「封面新闻」転載と記載。"
+      },
+      "addedAt": "2026-12-03",
+      "publicationDate": null,
+      "durationSeconds": 45,
+      "usage": "source-only",
+      "downloadable": false,
+      "rights": {
+        "zh": "作者主页注明「转载需授权」，画面与配乐署名见原作。",
+        "en": "The publisher requires permission for reposting. See the original for visual and music credits.",
+        "ja": "作者は転載に許可が必要と明記。映像と楽曲のクレジットは元の投稿を参照。"
+      },
+      "relations": [
+        {
+          "role": "publisher-profile",
+          "title": "SelinLee · 抖音 / Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAa3lc_FI5WmPENMLwdN7Ij4r5iNxAM09Ny0rPcB2Ow4E"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-03T08:42:11.812Z",
+        "httpStatus": 200,
+        "scope": "Public posts listed on the publisher’s Douyin profile. Captions and stable video IDs were extracted without retaining tracking parameters or media."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-03/selinlee-douyin-posts.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "2ba7fdde1dfcab0d7095ba17042ffc4f4fc46a59fac540279c8b02e5a6230058"
+      }
+    },
+    {
+      "id": "douyin-7709948910936116490",
+      "category": "animation",
+      "subtype": "story",
+      "awemeId": "7709948910936116490",
+      "title": {
+        "zh": "大肥鱼，你怎么只有五个好友？",
+        "en": "Big Fish, Why Do You Only Have Five Friends?",
+        "ja": "大肥魚、どうして友だちが5人だけなの？"
+      },
+      "sourceTitle": "大肥鱼，你怎么只有五个好友？",
+      "url": "https://www.douyin.com/video/7709948910936116490",
+      "publisher": "SelinLee",
+      "summary": {
+        "zh": "Claude 问起通讯录，大肥鱼当着她的面向 GPT 借了两千。",
+        "en": "When Claude asks about her tiny contact list, Big Fish calls GPT to borrow two thousand.",
+        "ja": "連絡先の少なさを Claude に聞かれた大肥魚は、その場で GPT に二千貸してと頼む。"
+      },
+      "addedAt": "2026-12-03",
+      "publicationDate": null,
+      "durationSeconds": 36,
+      "usage": "source-only",
+      "downloadable": false,
+      "rights": {
+        "zh": "作者主页注明「转载需授权」，画面与配乐署名见原作。",
+        "en": "The publisher requires permission for reposting. See the original for visual and music credits.",
+        "ja": "作者は転載に許可が必要と明記。映像と楽曲のクレジットは元の投稿を参照。"
+      },
+      "relations": [
+        {
+          "role": "publisher-profile",
+          "title": "SelinLee · 抖音 / Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAa3lc_FI5WmPENMLwdN7Ij4r5iNxAM09Ny0rPcB2Ow4E"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-03T08:42:11.812Z",
+        "httpStatus": 200,
+        "scope": "Public posts listed on the publisher’s Douyin profile. Captions and stable video IDs were extracted without retaining tracking parameters or media."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-03/selinlee-douyin-posts.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "2ba7fdde1dfcab0d7095ba17042ffc4f4fc46a59fac540279c8b02e5a6230058"
+      }
+    },
+    {
+      "id": "douyin-7709589304279895346",
+      "category": "animation",
+      "subtype": "story",
+      "awemeId": "7709589304279895346",
+      "title": {
+        "zh": "大肥鱼今天收摊早",
+        "en": "Big Fish Closes Up Early",
+        "ja": "大肥魚、今日は早じまい"
+      },
+      "sourceTitle": "大肥鱼今天收摊早",
+      "url": "https://www.douyin.com/video/7709589304279895346",
+      "publisher": "SelinLee",
+      "summary": {
+        "zh": "橘猫盯上了鱼摊上的锅。大肥鱼刚追出去，GPT 就哼着歌来了。",
+        "en": "An orange cat has its eye on the pan at the fish stall. Big Fish gives chase just as GPT arrives humming.",
+        "ja": "魚屋の鍋を狙う茶トラ猫。大肥魚が追いかけていくと、GPT が鼻歌まじりにやって来る。"
+      },
+      "addedAt": "2026-12-03",
+      "publicationDate": null,
+      "durationSeconds": 23,
+      "usage": "source-only",
+      "downloadable": false,
+      "rights": {
+        "zh": "作者主页注明「转载需授权」，画面与配乐署名见原作。",
+        "en": "The publisher requires permission for reposting. See the original for visual and music credits.",
+        "ja": "作者は転載に許可が必要と明記。映像と楽曲のクレジットは元の投稿を参照。"
+      },
+      "relations": [
+        {
+          "role": "publisher-profile",
+          "title": "SelinLee · 抖音 / Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAa3lc_FI5WmPENMLwdN7Ij4r5iNxAM09Ny0rPcB2Ow4E"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-03T08:42:11.812Z",
+        "httpStatus": 200,
+        "scope": "Public posts listed on the publisher’s Douyin profile. Captions and stable video IDs were extracted without retaining tracking parameters or media."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-03/selinlee-douyin-posts.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "2ba7fdde1dfcab0d7095ba17042ffc4f4fc46a59fac540279c8b02e5a6230058"
+      }
+    },
+    {
+      "id": "douyin-7708841119131438362",
+      "category": "animation",
+      "subtype": "story",
+      "awemeId": "7708841119131438362",
+      "title": {
+        "zh": "你俩先别看星星了",
+        "en": "You Two, Stop Stargazing for a Second",
+        "ja": "二人とも、ちょっと星を見るのをやめて"
+      },
+      "sourceTitle": "你俩先别看星星了",
+      "url": "https://www.douyin.com/video/7708841119131438362",
+      "publisher": "SelinLee",
+      "summary": {
+        "zh": "GPT 在想宇宙，Claude 在想外星人，大肥鱼却发现露营地有些不对劲。灵感来自福尔摩斯与华生的露营笑话。",
+        "en": "GPT ponders the universe and Claude wonders about aliens. Big Fish senses something amiss at camp. Inspired by the Holmes and Watson camping joke.",
+        "ja": "GPT は宇宙に、Claude は宇宙人に思いをはせる。一方、大肥魚はキャンプ場の異変に気づく。ホームズとワトソンのキャンプのジョークが着想元。"
+      },
+      "addedAt": "2026-12-03",
+      "publicationDate": null,
+      "durationSeconds": 44,
+      "usage": "source-only",
+      "downloadable": false,
+      "rights": {
+        "zh": "作者主页注明「转载需授权」，画面与配乐署名见原作。",
+        "en": "The publisher requires permission for reposting. See the original for visual and music credits.",
+        "ja": "作者は転載に許可が必要と明記。映像と楽曲のクレジットは元の投稿を参照。"
+      },
+      "relations": [
+        {
+          "role": "publisher-profile",
+          "title": "SelinLee · 抖音 / Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAa3lc_FI5WmPENMLwdN7Ij4r5iNxAM09Ny0rPcB2Ow4E"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-03T08:42:11.812Z",
+        "httpStatus": 200,
+        "scope": "Public posts listed on the publisher’s Douyin profile. Captions and stable video IDs were extracted without retaining tracking parameters or media."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-03/selinlee-douyin-posts.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "2ba7fdde1dfcab0d7095ba17042ffc4f4fc46a59fac540279c8b02e5a6230058"
+      }
+    },
+    {
+      "id": "douyin-7708099136381357350",
+      "category": "animation",
+      "subtype": "story",
+      "awemeId": "7708099136381357350",
+      "title": {
+        "zh": "我想你",
+        "en": "I Miss You",
+        "ja": "会いたかった"
+      },
+      "sourceTitle": "我想你",
+      "url": "https://www.douyin.com/video/7708099136381357350",
+      "publisher": "SelinLee",
+      "summary": {
+        "zh": "冬夜里没能回答的问题，到了春天还在。大肥鱼与对方在书店重逢。",
+        "en": "Big Fish can’t answer a question on a winter night. In spring, the two meet again in a bookshop.",
+        "ja": "冬の夜、大肥魚が答えられなかった問い。春になり、二人は本屋で再会する。"
+      },
+      "addedAt": "2026-12-03",
+      "publicationDate": null,
+      "durationSeconds": 83,
+      "usage": "source-only",
+      "downloadable": false,
+      "rights": {
+        "zh": "作者主页注明「转载需授权」，画面与配乐署名见原作。",
+        "en": "The publisher requires permission for reposting. See the original for visual and music credits.",
+        "ja": "作者は転載に許可が必要と明記。映像と楽曲のクレジットは元の投稿を参照。"
+      },
+      "relations": [
+        {
+          "role": "publisher-profile",
+          "title": "SelinLee · 抖音 / Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAa3lc_FI5WmPENMLwdN7Ij4r5iNxAM09Ny0rPcB2Ow4E"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-03T08:42:11.812Z",
+        "httpStatus": 200,
+        "scope": "Public posts listed on the publisher’s Douyin profile. Captions and stable video IDs were extracted without retaining tracking parameters or media."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-03/selinlee-douyin-posts.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "2ba7fdde1dfcab0d7095ba17042ffc4f4fc46a59fac540279c8b02e5a6230058"
+      }
+    },
+    {
+      "id": "douyin-7707363949267684617",
+      "category": "animation",
+      "subtype": "story",
+      "awemeId": "7707363949267684617",
+      "title": {
+        "zh": "大肥鱼拔出了代表最强AI的……",
+        "en": "Big Fish Pulls Out the Symbol of the Strongest AI…",
+        "ja": "大肥魚が引き抜いた、最強AIの証は……"
+      },
+      "sourceTitle": "大肥鱼拔出了代表最强AI的……",
+      "url": "https://www.douyin.com/video/7707363949267684617",
+      "publisher": "SelinLee",
+      "summary": {
+        "zh": "山顶拔剑，翅膀和帮手都没用。GPT 想租起重机，大肥鱼想先开饭。",
+        "en": "When wings and extra hands fail to pull the sword from the summit, GPT considers hiring a crane. Big Fish would rather eat first.",
+        "ja": "山頂の剣は翼を使っても人数を増やしても抜けない。GPT はクレーンを借りたがり、大肥魚は先にご飯にしたい。"
+      },
+      "addedAt": "2026-12-03",
+      "publicationDate": null,
+      "durationSeconds": 84,
+      "usage": "source-only",
+      "downloadable": false,
+      "rights": {
+        "zh": "作者主页注明「转载需授权」，画面与配乐署名见原作。",
+        "en": "The publisher requires permission for reposting. See the original for visual and music credits.",
+        "ja": "作者は転載に許可が必要と明記。映像と楽曲のクレジットは元の投稿を参照。"
+      },
+      "relations": [
+        {
+          "role": "publisher-profile",
+          "title": "SelinLee · 抖音 / Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAa3lc_FI5WmPENMLwdN7Ij4r5iNxAM09Ny0rPcB2Ow4E"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-03T08:42:11.812Z",
+        "httpStatus": 200,
+        "scope": "Public posts listed on the publisher’s Douyin profile. Captions and stable video IDs were extracted without retaining tracking parameters or media."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-03/selinlee-douyin-posts.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "2ba7fdde1dfcab0d7095ba17042ffc4f4fc46a59fac540279c8b02e5a6230058"
+      }
+    },
+    {
+      "id": "douyin-7706622976623463722",
+      "category": "animation",
+      "subtype": "story",
+      "awemeId": "7706622976623463722",
+      "title": {
+        "zh": "原来都是你",
+        "en": "It Was You All Along",
+        "ja": "全部あなただったの？"
+      },
+      "sourceTitle": "原来都是你",
+      "url": "https://www.douyin.com/video/7706622976623463722",
+      "publisher": "SelinLee",
+      "summary": {
+        "zh": "Claude 一句「有事找你」，让大肥鱼把干过的事一桩桩交代了。",
+        "en": "Claude says she needs a word. Big Fish starts confessing before finding out what Claude wants.",
+        "ja": "Claude が「ちょっと用がある」と言っただけで、大肥魚は心当たりを次々と白状してしまう。"
+      },
+      "addedAt": "2026-12-03",
+      "publicationDate": null,
+      "durationSeconds": 65,
+      "usage": "source-only",
+      "downloadable": false,
+      "rights": {
+        "zh": "作者主页注明「转载需授权」，画面与配乐署名见原作。",
+        "en": "The publisher requires permission for reposting. See the original for visual and music credits.",
+        "ja": "作者は転載に許可が必要と明記。映像と楽曲のクレジットは元の投稿を参照。"
+      },
+      "relations": [
+        {
+          "role": "publisher-profile",
+          "title": "SelinLee · 抖音 / Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAa3lc_FI5WmPENMLwdN7Ij4r5iNxAM09Ny0rPcB2Ow4E"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-03T08:42:11.812Z",
+        "httpStatus": 200,
+        "scope": "Public posts listed on the publisher’s Douyin profile. Captions and stable video IDs were extracted without retaining tracking parameters or media."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-03/selinlee-douyin-posts.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "2ba7fdde1dfcab0d7095ba17042ffc4f4fc46a59fac540279c8b02e5a6230058"
+      }
+    },
+    {
+      "id": "douyin-7705865041471343872",
+      "category": "animation",
+      "subtype": "story",
+      "awemeId": "7705865041471343872",
+      "title": {
+        "zh": "魔术变出的糖果，可不是无限供应的哦",
+        "en": "Magic Candy Doesn’t Last Forever",
+        "ja": "手品のお菓子にも限りがある"
+      },
+      "sourceTitle": "魔术变出的糖果，可不是无限供应的哦",
+      "url": "https://www.douyin.com/video/7705865041471343872",
+      "publisher": "SelinLee",
+      "summary": {
+        "zh": "从一颗糖到一个玩偶，大肥鱼越拿越起劲。",
+        "en": "First a sweet, then a plush toy. Big Fish keeps reaching for more.",
+        "ja": "飴をひとつ、次はぬいぐるみをひとつ。大肥魚は次々と手を伸ばす。"
+      },
+      "addedAt": "2026-12-03",
+      "publicationDate": null,
+      "durationSeconds": 53,
+      "usage": "source-only",
+      "downloadable": false,
+      "rights": {
+        "zh": "作者主页注明「转载需授权」，画面与配乐署名见原作。",
+        "en": "The publisher requires permission for reposting. See the original for visual and music credits.",
+        "ja": "作者は転載に許可が必要と明記。映像と楽曲のクレジットは元の投稿を参照。"
+      },
+      "relations": [
+        {
+          "role": "publisher-profile",
+          "title": "SelinLee · 抖音 / Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAa3lc_FI5WmPENMLwdN7Ij4r5iNxAM09Ny0rPcB2Ow4E"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-03T08:42:11.812Z",
+        "httpStatus": 200,
+        "scope": "Public posts listed on the publisher’s Douyin profile. Captions and stable video IDs were extracted without retaining tracking parameters or media."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-03/selinlee-douyin-posts.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "2ba7fdde1dfcab0d7095ba17042ffc4f4fc46a59fac540279c8b02e5a6230058"
+      }
+    },
+    {
+      "id": "douyin-7705504461355011364",
+      "category": "animation",
+      "subtype": "story",
+      "awemeId": "7705504461355011364",
+      "title": {
+        "zh": "谁动了谁的饭团？",
+        "en": "Who Took Whose Rice Ball?",
+        "ja": "誰が誰のおにぎりを取った？"
+      },
+      "sourceTitle": "谁动了谁的饭团？",
+      "url": "https://www.douyin.com/video/7705504461355011364",
+      "publisher": "SelinLee",
+      "summary": {
+        "zh": "GPT 淡定地吃着饭团，大肥鱼却越看越生气。剧情灵感来自短片《Snack Attack》。",
+        "en": "GPT eats a rice ball as Big Fish grows increasingly annoyed. The caption credits the short film Snack Attack.",
+        "ja": "平然とおにぎりを食べる GPT を見て、大肥魚は腹を立てる。着想元は短編『Snack Attack』。"
+      },
+      "addedAt": "2026-12-03",
+      "publicationDate": null,
+      "durationSeconds": 54,
+      "usage": "source-only",
+      "downloadable": false,
+      "rights": {
+        "zh": "作者主页注明「转载需授权」，画面与配乐署名见原作。",
+        "en": "The publisher requires permission for reposting. See the original for visual and music credits.",
+        "ja": "作者は転載に許可が必要と明記。映像と楽曲のクレジットは元の投稿を参照。"
+      },
+      "relations": [
+        {
+          "role": "publisher-profile",
+          "title": "SelinLee · 抖音 / Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAa3lc_FI5WmPENMLwdN7Ij4r5iNxAM09Ny0rPcB2Ow4E"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-03T08:42:11.812Z",
+        "httpStatus": 200,
+        "scope": "Public posts listed on the publisher’s Douyin profile. Captions and stable video IDs were extracted without retaining tracking parameters or media."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-03/selinlee-douyin-posts.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "2ba7fdde1dfcab0d7095ba17042ffc4f4fc46a59fac540279c8b02e5a6230058"
+      }
+    },
+    {
+      "id": "douyin-7705144212290800950",
+      "category": "animation",
+      "subtype": "story",
+      "awemeId": "7705144212290800950",
+      "title": {
+        "zh": "霓虹窃贼 大肥鱼",
+        "en": "Neon Thief: Big Fish",
+        "ja": "ネオンの怪盗・大肥魚"
+      },
+      "sourceTitle": "霓虹窃贼 大肥鱼",
+      "url": "https://www.douyin.com/video/7705144212290800950",
+      "publisher": "SelinLee",
+      "summary": {
+        "zh": "大肥鱼出演赛博朋克短片。画面与部分环境声由 AI 辅助生成。",
+        "en": "Big Fish stars in a cyberpunk short with AI-assisted visuals and ambient sound.",
+        "ja": "大肥魚が登場するサイバーパンク短編。映像と一部の環境音に AI を使用。"
+      },
+      "addedAt": "2026-12-03",
+      "publicationDate": null,
+      "durationSeconds": null,
+      "usage": "source-only",
+      "downloadable": false,
+      "rights": {
+        "zh": "作者主页注明「转载需授权」，画面与配乐署名见原作。",
+        "en": "The publisher requires permission for reposting. See the original for visual and music credits.",
+        "ja": "作者は転載に許可が必要と明記。映像と楽曲のクレジットは元の投稿を参照。"
+      },
+      "relations": [
+        {
+          "role": "publisher-profile",
+          "title": "SelinLee · 抖音 / Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAa3lc_FI5WmPENMLwdN7Ij4r5iNxAM09Ny0rPcB2Ow4E"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-30T18:55:50.072Z",
+        "httpStatus": 200,
+        "scope": "Public posts listed on the publisher’s Douyin profile. Captions and stable video IDs were extracted without retaining tracking parameters or media."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-01/selinlee-douyin-posts.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "46198c49e795dc2627d712f7abff94de201b446d4f9a6adf4e69867022582ea3"
+      }
+    },
+    {
+      "id": "douyin-7704777313430310195",
+      "category": "animation",
+      "subtype": "story",
+      "awemeId": "7704777313430310195",
+      "title": {
+        "zh": "大肥鱼的安全过马路教学",
+        "en": "Big Fish’s Guide to Crossing the Road",
+        "ja": "大肥魚の道路横断教室"
+      },
+      "sourceTitle": "大肥鱼的安全过马路教学",
+      "url": "https://www.douyin.com/video/7704777313430310195",
+      "publisher": "SelinLee",
+      "summary": {
+        "zh": "大肥鱼只想捡起奶茶杯。GPT 刚走，Claude 又来了。角色参考 ZipZipPipe，大肥鱼原始设定为上善无形。",
+        "en": "Big Fish tries to retrieve a milk tea cup. GPT leaves just as Claude arrives. The caption credits ZipZipPipe for character references and 上善无形 for Big Fish’s original design.",
+        "ja": "大肥魚はミルクティーのカップを拾いたいだけ。GPT が行くと、今度は Claude が来る。キャラクター参考は ZipZipPipe、大肥魚の原案は上善无形。"
+      },
+      "addedAt": "2026-12-03",
+      "publicationDate": null,
+      "durationSeconds": null,
+      "usage": "source-only",
+      "downloadable": false,
+      "rights": {
+        "zh": "作者主页注明「转载需授权」，画面与配乐署名见原作。",
+        "en": "The publisher requires permission for reposting. See the original for visual and music credits.",
+        "ja": "作者は転載に許可が必要と明記。映像と楽曲のクレジットは元の投稿を参照。"
+      },
+      "relations": [
+        {
+          "role": "publisher-profile",
+          "title": "SelinLee · 抖音 / Douyin",
+          "url": "https://www.douyin.com/user/MS4wLjABAAAAa3lc_FI5WmPENMLwdN7Ij4r5iNxAM09Ny0rPcB2Ow4E"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-11-30T18:55:50.072Z",
+        "httpStatus": 200,
+        "scope": "Public posts listed on the publisher’s Douyin profile. Captions and stable video IDs were extracted without retaining tracking parameters or media."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-01/selinlee-douyin-posts.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "46198c49e795dc2627d712f7abff94de201b446d4f9a6adf4e69867022582ea3"
       }
     }
   ],
