@@ -87,7 +87,8 @@ for (const [file, lang, directory, timeline, galleries] of layouts) {
    characters: characters.length,
    personas: directEntryLinks.personas.size,
    songs: songs.length,
-   references: chibi.assets.length + references.assets.length + doodles.assets.length + emotes.imageCount + projectChannels.length,
+   references: chibi.assets.length + references.assets.length + doodles.assets.length + emotes.characters.length + projectChannels.length +
+    records.filter(r=>r.awemeId && r.relations.some(link=>link.role==='publisher-profile' && projectChannels.some(channel=>channel.url===link.url))).length,
    ...Object.fromEntries(Object.entries(collections).map(([category, entries]) => [category, entries.length])),
    animations: records.filter(record => record.category === 'animation').length,
    'desktop-pets': records.filter(record => record.category === 'interactive').length,
@@ -105,7 +106,7 @@ for (const [file, lang, directory, timeline, galleries] of layouts) {
    if (category === 'references') {
     assert.deepEqual(targets, [
      `https://selinlee.github.io/ai-moe-atlas/${lang}/chibi/`, `docs/DOODLE.${lang}.md`, `https://selinlee.github.io/ai-moe-atlas/${lang}/emotes/`,
-     ...projectChannels.map(channel=>channel.url),
+     `https://selinlee.github.io/ai-moe-atlas/${lang}/douyin/`, ...projectChannels.map(channel=>channel.url),
     ]);
     assert.ok(categorySections.includes(`(public/generated/README.md#${lang})`));
     continue;

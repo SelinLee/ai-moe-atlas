@@ -6,6 +6,7 @@ const platforms: Record<string, string> = {
 };
 
 export function sourcePlatform(url: string) {
+  if (url.startsWith('/')) return 'AI Moe Atlas';
   const host = new URL(url).hostname.replace(/^www\./, '');
   return platforms[host] ?? platforms[host.split('.').slice(-2).join('.')] ?? host;
 }

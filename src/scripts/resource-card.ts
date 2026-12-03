@@ -51,7 +51,9 @@ export function renderCard(cardTemplate: HTMLTemplateElement, row: CardData, kin
   const format = item.querySelector<HTMLElement>('.cover-format')!;
   format.hidden = !row.mediaLabel;
   format.textContent = row.mediaLabel ?? '';
-  item.querySelector<HTMLAnchorElement>('.directory-entry')!.href = row.sourceHref;
+  const primary = item.querySelector<HTMLAnchorElement>('.directory-entry')!;
+  primary.href = row.sourceHref;
+  if (row.sourceHref.startsWith('/')) primary.removeAttribute('target');
   item.querySelector('strong')!.textContent = row.title;
   item.querySelector('.directory-byline')!.textContent = row.by;
   if (row.ranking) {
@@ -63,11 +65,11 @@ export function renderCard(cardTemplate: HTMLTemplateElement, row: CardData, kin
     metric.hidden = false;
   }
   const target = new URL(row.href, location.href);
-  if (target.origin === location.origin && target.searchParams.has('category')) {
+  if (kind !== 'references' && target.origin === location.origin && target.searchParams.has('category')) {
     target.searchParams.set('category', kind);
   }
   const action = item.querySelector<HTMLAnchorElement>('.directory-action')!;
   action.href = target.href;
-  action.hidden = target.href === row.sourceHref;
+  action.hidden = target.href === primary.href;
   return item;
 }

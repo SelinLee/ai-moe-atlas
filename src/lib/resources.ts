@@ -12,6 +12,7 @@ import { path } from './paths';
 import { resourceText } from './resource-text';
 import { byCumulativeLikes } from './animation-ranking.mjs';
 import { unlistedSourceLeads } from './source-leads.mjs';
+import { isProjectDouyinWork } from './project-videos.mjs';
 import type { Locale } from './i18n';
 
 export { byPublicationDate, byPublicationTime, likesObservedDate, beijingTime } from './animation-ranking.mjs';
@@ -52,6 +53,7 @@ const sourceRecords:Resource[]=unlistedSourceLeads(external,leads).map(l=>({
   publicationDate:null,relations:[],
 }));
 export const resources:Resource[]=[...external,...sourceRecords];
+export const projectDouyinWorks = external.filter(isProjectDouyinWork);
 export const stickerEntries=new Map(collections.stickers.map(entry=>[entry.id,entry]));
 export const rigEntries=new Map(collections.rigs.map(entry=>[entry.id,entry]));
 export const comicEntries=new Map(collections.comics.map((entry,index)=>[entry.id,{...entry,order:index}]));
@@ -68,7 +70,7 @@ export const resourceCounts:Record<Category,number>={
   characters:characters.length,songs:songs.length,
   personas:resources.filter(r=>r.category==='personas').length,
   stickers:stickerEntries.size,rigs:rigEntries.size,comics:comicEntries.size,
-  references:chibi.assets.length+references.assets.length+doodles.assets.length+emotes.imageCount+projectChannels.length,
+  references:chibi.assets.length+references.assets.length+doodles.assets.length+emotes.characters.length+projectChannels.length+projectDouyinWorks.length,
   animation:animations.length,interactive:resources.filter(r=>r.category==='interactive').length,
   sources:resources.filter(r=>r.category==='sources').length,
 };

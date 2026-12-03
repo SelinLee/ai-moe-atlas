@@ -27,7 +27,7 @@ const shelves = homeCategories.map(category => ({
   id: sectionIds[category] ?? `home-${category}`,
   heading: category === 'references' ? 'heading-creations' : `heading-${category}`,
   title: category === 'references' ? rs.referenceTitle : n.shortCategory[category],
-  picks: pickHomeCards(pools[category], seen),
+  picks: pickHomeCards(pools[category], seen, category),
 }));
 const project = rows.filter(row => row.categories[0] === 'references');
 const doodleGuide = `${repo}/blob/889e2cc17f5f3da3a064c3dfe627a55c68ac1b05/docs/DOODLE.${lang}.md`;
@@ -59,7 +59,7 @@ const albums = [
           <a href={directory + '?category=' + category}>{s.viewAll}<Icon name="right" size={14}/></a>
         </div>
       </div>
-      <ul class="feed-grid">{picks.map(row => <DirectoryCard {lang} {row}/>)}</ul>
+      <ul class="feed-grid">{picks.map(row => <DirectoryCard {lang} {row} {category}/>)}</ul>
       {category === 'references' && <nav class="shelf-links project-links" aria-label={rs.referenceTitle}>
         <a href={path(`${lang}/chibi/`)}>{rs.chibi}</a><a href={doodleGuide}>{rs.doodle}</a><a href={path(`${lang}/emotes/`)}>{rs.emotes}</a>
         <a href={path(`${lang}/references/`)}>{rs.v5}</a><a href={`${repo}/blob/main/public/generated/README.md#${lang}`}>{rs.projectGuide}</a>
@@ -100,9 +100,12 @@ const albums = [
     const template = home.querySelector('template')!;
     const seen = new Set<string>();
     for (const shelf of home.querySelectorAll<HTMLElement>('[data-home-shelf]')) {
-      const picks = pickHomeCards(shuffled(pools[shelf.dataset.homeShelf!] ?? []), seen);
+      const picks = pickHomeCards(shuffled(pools[shelf.dataset.homeShelf!] ?? []), seen, shelf.dataset.homeShelf);
       if (!picks.length) continue;
-      const cards = picks.map(row => renderCard(template, row, row.categories[0], labels[row.categories[0]], home.dataset.likes!));
+      const cards = picks.map(row => {
+        const kind = shelf.dataset.homeShelf === 'recent' ? row.categories[0] : shelf.dataset.homeShelf!;
+        return renderCard(template, row, kind, labels[kind], home.dataset.likes!);
+      });
       shelf.querySelector('ul')!.replaceChildren(...cards);
     }
   }

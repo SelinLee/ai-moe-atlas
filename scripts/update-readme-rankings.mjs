@@ -3,6 +3,7 @@ import { beijingTime, byCumulativeLikes } from '../src/lib/animation-ranking.mjs
 import { rankSongsByLikes } from '../src/lib/song-ranking.mjs';
 import { readInteractiveStars, readPendingAnimationCandidates } from './lib/resources.mjs';
 import { unlistedSourceLeads } from '../src/lib/source-leads.mjs';
+import { isProjectDouyinWork } from '../src/lib/project-videos.mjs';
 
 const root = new URL('../', import.meta.url);
 const registry = JSON.parse(await readFile(new URL('content/resources.json', root), 'utf8'));
@@ -20,7 +21,7 @@ const directoryCounts = {
   characters: characters.length,
   personas: records.filter(record => record.category === 'personas').length,
   songs: songs.length,
-  references: chibi.assets.length + references.assets.length + doodles.assets.length + emotes.imageCount + projectChannels.length,
+  references: chibi.assets.length + references.assets.length + doodles.assets.length + emotes.characters.length + projectChannels.length + records.filter(isProjectDouyinWork).length,
   ...Object.fromEntries(Object.entries(collections).map(([category, entries]) => [category, entries.length])),
   animations: records.filter(record => record.category === 'animation').length,
   'desktop-pets': records.filter(record => record.category === 'interactive').length,

@@ -1,4 +1,5 @@
 import { resources } from './resources';
+import channels from '../../content/project-video-channels.json';
 import { path } from './paths';
 import type { SearchResult } from './directory';
 import type { Locale } from './i18n';
@@ -18,8 +19,9 @@ export function homeShelfPools(lang: Locale, rows: SearchResult[]) {
   for (const category of homeCategories) {
     pools[category] = rows.filter(row => row.categories[0] === category);
   }
-  // The albums have their own complete galleries, and the video channels have permanent links.
-  pools.references = pools.references.filter(row => row.href !== row.sourceHref &&
+  // These sheets have dedicated homepage galleries. Channel profiles have permanent links.
+  pools.references = rows.filter(row => row.categories.includes('references') &&
+    !channels.some(channel => channel.url === row.sourceHref) &&
     !row.href.startsWith(path(`${lang}/chibi/`)) && !row.href.startsWith(path(`${lang}/references/`)));
   return pools;
 }

@@ -7,9 +7,17 @@ export function shuffled<T>(items: readonly T[]): T[] {
   return copy;
 }
 
-export function pickHomeCards<T extends { sourceHref: string; by: string }>(candidates: T[], seen: Set<string>) {
+export function pickHomeCards<T extends { sourceHref: string; by: string; categories: string[] }>(candidates: T[], seen: Set<string>, shelf?: string) {
   const picks: T[] = [];
-  const authors = new Set<string>();
+  if (shelf === 'references') {
+    const available = candidates.filter(row => !seen.has(row.sourceHref));
+    const video = available.find(row => row.categories.includes('animation'));
+    const album = available.find(row => row.sourceHref.includes('/emotes/#'));
+    if (video) picks.push(video);
+    if (album) picks.push(album);
+    for (const row of picks) seen.add(row.sourceHref);
+  }
+  const authors = new Set(picks.map(row => row.by));
   for (const differentAuthors of [true, false]) {
     for (const row of candidates) {
       if (seen.has(row.sourceHref) || (differentAuthors && authors.has(row.by))) continue;

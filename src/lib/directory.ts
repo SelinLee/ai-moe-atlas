@@ -14,6 +14,7 @@ import { canUse } from './usage';
 import { path, repo } from './paths';
 import { navigation } from './navigation';
 import { resourceText } from './resource-text';
+import { isProjectDouyinWork } from './project-videos.mjs';
 import { t, type Locale } from './i18n';
 import { searchText } from './search-text';
 
@@ -150,20 +151,20 @@ export function directoryIndex(lang: Locale) {
   }
   for (const character of emotes.characters) {
     const credit = character.attribution.map(a => a.name).join(' → ');
-    for (const emote of character.emotes) {
-      const href = path(`${lang}/emotes/#${character.id}-${emote.id}`);
-      rows.push({
-        title: `${character.name[lang]} · ${emote.name[lang]}`,
-        by: [rs.emotes, emotes.creator, credit].filter(Boolean).join(' · '),
-        categories: ['references'], href,
-        keywords: ['ai-moe-atlas', ...Object.values(character.name), ...Object.values(emote.name), emote.id].join(' '),
-        image: character.rights.license === 'CC-BY-NC-SA-4.0' ? {
-          src: path(emote.preview.path), credit: `${n.generatedArt} · ${credit}`, source: href,
-        } : undefined,
-        action: {label:emote.name[lang]+' (PNG)', href:path(emote.image.path)},
-        sourceHref: `${repo}/blob/9f9f5351ba4652a25da716a9c194a4ee146588d2/public/${emote.image.path}`,
-      });
-    }
+    const href = path(`${lang}/emotes/#${character.id}`);
+    const title = `${character.name[lang]} · ${rs.emoteSet}`;
+    rows.push({
+      title, by: [emotes.creator, credit].filter(Boolean).join(' · '),
+      categories: ['references'], href, sourceHref: href,
+      keywords: ['ai-moe-atlas', rs.emotes, character.id, ...Object.values(character.name),
+        ...character.emotes.flatMap(emote => [emote.id, ...Object.values(emote.name)])].join(' '),
+      mediaLabel: rs.emoteCount(character.emotes.length),
+      image: character.rights.license === 'CC-BY-NC-SA-4.0' ? {
+        src: path(`generated/doodle-emotes-v1/wechat/${character.id}/banner-750x400.jpg`),
+        credit: `${n.generatedArt} · ${credit}`, source: href,
+      } : undefined,
+      action: {label:title, href},
+    });
   }
   for (const channel of projectChannels) {
     rows.push({
@@ -185,6 +186,7 @@ export function directoryIndex(lang: Locale) {
     if (rig) groups.push('rigs');
     if (comic) groups.push('comics');
     groups.push(r.category);
+    if (isProjectDouyinWork(r)) groups.push('references');
     let mediaLabel;
     if (comic) mediaLabel = [comic.sequence && rs.comicSequence(comic.sequence), comic.episode && rs.comicEpisode(comic.episode)].filter(Boolean).join(' · ') || undefined;
     else if (rig) mediaLabel = rigFormats[rig.format as keyof typeof rigFormats];

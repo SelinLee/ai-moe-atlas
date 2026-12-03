@@ -3,18 +3,15 @@ import Layout from '../../layouts/Layout.astro';
 import DirectoryCard from '../../components/DirectoryCard.astro';
 import { directoryIndex } from '../../lib/directory';
 import { locales, type Locale } from '../../lib/i18n';
-import { resources } from '../../lib/resources';
+import { projectDouyinWorks as works } from '../../lib/resources';
+import { projectDouyinChannel as channel } from '../../lib/project-videos.mjs';
 import { resourceText } from '../../lib/resource-text';
 import { path } from '../../lib/paths';
-import channels from '../../../content/project-video-channels.json';
 
 export function getStaticPaths() { return locales.map(lang => ({params: {lang}})); }
 const lang = Astro.params.lang as Locale;
 const text = resourceText[lang];
-const channel = channels.find(channel => new URL(channel.url).hostname === 'www.douyin.com')!;
 const cards = new Map(directoryIndex(lang).map(row => [row.sourceHref, row]));
-const works = resources.filter(work => work.awemeId &&
-  work.relations.some(link => link.role === 'publisher-profile' && link.url === channel.url));
 ---
 <Layout {lang} title={text.douyinWorks} active="resources" route="douyin/">
   <header class="page-heading">

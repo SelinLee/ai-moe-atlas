@@ -9,6 +9,8 @@ const {records} = JSON.parse(await readFile('content/resources.json', 'utf8'));
 const intakeDates = records.map(r => r.addedAt).filter(Boolean).sort().reverse();
 const recentSources = new Set(records.filter(r => r.addedAt && r.addedAt >= intakeDates[Math.min(3, intakeDates.length - 1)]).map(r => r.url));
 const collections = JSON.parse(await readFile('content/resource-collections.json', 'utf8'));
+const emotes = JSON.parse(await readFile('public/generated/doodle-emotes-v1/manifest.json', 'utf8'));
+const channels = JSON.parse(await readFile('content/project-video-channels.json', 'utf8'));
 const covers = JSON.parse(await readFile('content/category-preview-artwork.json', 'utf8'));
 const uploadEvidence = JSON.parse(await readFile('content/upload-cover-links.json', 'utf8'));
 const coversByPublication = new Map([...uploadEvidence.covers, ...uploadEvidence.bilibiliPostImages, ...uploadEvidence.githubIssueImages, ...uploadEvidence.hatenaPostImages, ...uploadEvidence.noteCovers, ...uploadEvidence.githubCovers, ...uploadEvidence.projectExternalPreviews, ...uploadEvidence.steamCovers, ...uploadEvidence.youtubeCovers, ...uploadEvidence.appleMusicCovers, ...uploadEvidence.niconicoCovers, ...uploadEvidence.musicPageCovers, ...uploadEvidence.characterCovers].map(c => [c.publication, c.linkUrl ?? c.imageUrl]));
@@ -70,7 +72,8 @@ try {
         await shelf.scrollIntoViewIfNeeded();
         const cards = shelf.locator('.directory-entry');
         assert.ok(await cards.count() >= 4);
-        assert.ok(await cards.evaluateAll(links => links.every(a => a.href.startsWith('https://'))));
+        assert.ok(await cards.evaluateAll(links => links.every(a => a.protocol === 'https:' ||
+          (a.origin === location.origin && a.pathname.endsWith('/emotes/') && a.hash))));
         const cols = await shelf.locator('.feed-grid').evaluate(grid => getComputedStyle(grid).gridTemplateColumns.split(' ').length);
         assert.equal(cols, width <= 790 ? 2 : 4);
       }
@@ -101,10 +104,29 @@ try {
     const results = page.locator('.directory-list li');
     const box = page.locator('[name="q"]');
     const index = await (await page.request.get(root + '/collection/index.json')).json();
+    const projectRows = index.filter(row => row.categories.includes('references'));
+    const albums = projectRows.filter(row => row.href.includes('/emotes/#'));
+    assert.deepEqual(albums.map(row => row.href.split('#')[1]).sort(), emotes.characters.map(c => c.id).sort());
+    for (const {id, emotes: expressions} of emotes.characters) {
+      const album = albums.find(row => row.href.endsWith('#'+id));
+      assert.equal(album.sourceHref, album.href);
+      assert.ok(expressions.every(e => album.keywords.includes(e.id)));
+    }
+    const posts = records.filter(r => r.awemeId && r.relations.some(link => link.role === 'publisher-profile' && channels.some(c => c.url === link.url)));
+    for (const post of posts) {
+      const matches = index.filter(row => row.sourceHref === post.url);
+      assert.equal(matches.length, 1);
+      assert.deepEqual(matches[0].categories, ['animation', 'references']);
+    }
+    for (const draw of [firstDraw, secondDraw]) {
+      assert.ok(draw.references.some(url => posts.some(post => post.url === url)));
+      assert.ok(draw.references.some(url => albums.some(row => new URL(row.href,root).href === url)));
+    }
     for (const [shelf, links] of Object.entries(secondDraw)) {
       const category = ['chibi', 'identities'].includes(shelf) ? 'references' : shelf;
       const candidates = shelf === 'recent' ? recentSources :
-        new Set(index.filter(row => row.categories[0] === category).map(row => row.sourceHref));
+        new Set(index.filter(row => category === 'references' ? row.categories.includes(category) : row.categories[0] === category)
+          .map(row => new URL(row.sourceHref,root).href));
       assert.ok(links.every(source => candidates.has(source)), `Each card belongs in ${shelf}`);
       if (shelf === category && candidates.size > links.length) {
         assert.notDeepEqual(new Set(links), new Set(firstDraw[shelf]), `Reload draws other entries in ${shelf}`);
@@ -212,7 +234,7 @@ try {
       assert.equal(new URL(href).searchParams.get('category'), key);
       assert.equal(new URL(href).pathname, new URL(root + '/collection/').pathname);
       const primaryLinks = await results.locator('.directory-entry').evaluateAll(links => links.map(a => a.href));
-      assert.deepEqual(primaryLinks, index.filter(row => row.categories.includes(key)).slice(0,30).map(row => row.sourceHref));
+      assert.deepEqual(primaryLinks, index.filter(row => row.categories.includes(key)).slice(0,30).map(row => new URL(row.sourceHref,root).href));
       assert.equal(Number.parseInt(await page.locator('#directory-results [role=status]').innerText()), count);
       if (key === 'comics') {
         const comicRows = index.filter(row => row.categories.includes('comics'));
