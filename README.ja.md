@@ -2,11 +2,15 @@
 
 [中文](README.md) · [English](README.en.md) · [日本語](README.ja.md)
 
-出典のある AI 擬人化キャラクター、素材、二次創作を集めています。分類から探したり、下のかわいいキャラクターたちをご覧ください。
+**[オンライン図鑑を開く →](https://selinlee.github.io/ai-moe-atlas/ja/)**　キャラクター名や作者名で、AI の擬人化イラストやスタンプ、デスクトップペット、アニメを探せます。
+
+[![AI 萌え図鑑を開く。カテゴリ一覧、クジラ娘の特集、動画ランキングを掲載](docs/screenshots/home-ja.webp)](https://selinlee.github.io/ai-moe-atlas/ja/)
+
+<sub>画面内の[クジラ娘](https://selinlee.github.io/ai-moe-atlas/ja/characters/deep-whale-maid/) · 上善无形 → ZipZipPipe → Small-tailqwq · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)</sub>
 
 <a id="assets"></a>
 
-[オンライン図鑑を開く](https://selinlee.github.io/ai-moe-atlas/ja/) · [素材パックを見る](https://selinlee.github.io/ai-moe-atlas/ja/assets/) · [すべての資料を検索](https://selinlee.github.io/ai-moe-atlas/ja/collection/)
+[すべての資料を検索](https://selinlee.github.io/ai-moe-atlas/ja/collection/) · [素材パックを見る](https://selinlee.github.io/ai-moe-atlas/ja/assets/)
 
 <p align="center">
   <a href="public/generated/rough-doodle-v1/openai/doodle-v1.png"><img src="public/generated/rough-doodle-v1/openai/preview.webp" width="84" alt="GPT"></a>

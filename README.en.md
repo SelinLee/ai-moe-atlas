@@ -2,11 +2,15 @@
 
 [中文](README.md) · [English](README.en.md) · [日本語](README.ja.md)
 
-Explore AI character designs, usable assets and community fan works with traceable sources. Pick a category, or meet the characters below.
+**[Explore the online atlas →](https://selinlee.github.io/ai-moe-atlas/en/)** Search by character or creator to discover AI character designs, stickers, desktop pets and animations.
+
+[![Open AI Moe Atlas to browse categories, the Whale Girl spotlight and the animation chart](docs/screenshots/home-en.webp)](https://selinlee.github.io/ai-moe-atlas/en/)
+
+<sub>[Whale Girl](https://selinlee.github.io/ai-moe-atlas/en/characters/deep-whale-maid/) in the screenshot · 上善无形 → ZipZipPipe → Small-tailqwq · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)</sub>
 
 <a id="assets"></a>
 
-[Open the character atlas](https://selinlee.github.io/ai-moe-atlas/en/) · [Download asset packs](https://selinlee.github.io/ai-moe-atlas/en/assets/) · [Search all resources](https://selinlee.github.io/ai-moe-atlas/en/collection/)
+[Search all resources](https://selinlee.github.io/ai-moe-atlas/en/collection/) · [Download asset packs](https://selinlee.github.io/ai-moe-atlas/en/assets/)
 
 <p align="center">
   <a href="public/generated/rough-doodle-v1/openai/doodle-v1.png"><img src="public/generated/rough-doodle-v1/openai/preview.webp" width="84" alt="GPT"></a>

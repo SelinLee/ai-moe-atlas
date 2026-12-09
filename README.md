@@ -2,11 +2,15 @@
 
 [中文](README.md) · [English](README.en.md) · [日本語](README.ja.md)
 
-收集有出处的 AI 拟人角色、可用素材和社区二创。先选一个分类，或向下看看可爱的角色们。
+**[进入在线图鉴 →](https://selinlee.github.io/ai-moe-atlas/zh/)**　按角色或作者搜索，看看不同创作者笔下的 AI 形象，逛逛表情包、桌宠和动画。
+
+[![打开 AI 萌化百科在线图鉴，浏览分类、鲸鱼娘精选和动画热榜](docs/screenshots/home-zh.webp)](https://selinlee.github.io/ai-moe-atlas/zh/)
+
+<sub>截图中的[鲸鱼娘](https://selinlee.github.io/ai-moe-atlas/zh/characters/deep-whale-maid/) · 上善无形 → ZipZipPipe → Small-tailqwq · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)</sub>
 
 <a id="assets"></a>
 
-[打开在线图鉴](https://selinlee.github.io/ai-moe-atlas/zh/) · [下载素材包](https://selinlee.github.io/ai-moe-atlas/zh/assets/) · [检索全部资源](https://selinlee.github.io/ai-moe-atlas/zh/collection/)
+[检索全部资源](https://selinlee.github.io/ai-moe-atlas/zh/collection/) · [下载素材包](https://selinlee.github.io/ai-moe-atlas/zh/assets/)
 
 <p align="center">
   <a href="public/generated/rough-doodle-v1/openai/doodle-v1.png"><img src="public/generated/rough-doodle-v1/openai/preview.webp" width="84" alt="GPT"></a>

@@ -12,6 +12,7 @@ const read = path => readFile(new URL(path, root), 'utf8');
 const chibi=JSON.parse(await read('public/generated/super-chibi-v1/manifest.json'));
 const references=JSON.parse(await read('public/generated/ai-models-v5/manifest.json'));
 const doodles=JSON.parse(await read('public/generated/rough-doodle-v1/manifest.json'));
+const {screenshots}=JSON.parse(await read('docs/screenshots/manifest.json'));
 const emotes = JSON.parse(await read('public/generated/doodle-emotes-v1/manifest.json'));
 const projectChannels=JSON.parse(await read('content/project-video-channels.json'));
 const registry=JSON.parse(await read('content/resources.json'));
@@ -137,6 +138,11 @@ for (const [file, lang, directory, timeline, galleries] of layouts) {
   for (const route of ['', 'assets/', 'collection/']) {
    assert.ok(intro.includes(`(https://selinlee.github.io/ai-moe-atlas/${lang}/${route})`));
   }
+  const preview = screenshots[lang];
+  const path = `docs/screenshots/${preview.file}`;
+  assert.equal(preview.url, `https://selinlee.github.io/ai-moe-atlas/${lang}/`);
+  assert.ok(intro.includes(`](${path})](${preview.url})`), 'Screenshot links to the localized homepage');
+  assert.equal(createHash('sha256').update(await readFile(new URL(path,root))).digest('hex'), preview.sha256);
   assert.match(intro, /<img src="public\/generated\/rough-doodle-v1\//);
   const gallery = markdown.slice(galleryStart);
   assert.ok(gallery.indexOf('super-chibi-v1')<gallery.indexOf('ai-models-v5'),'Chibi sheets are the primary visual');
