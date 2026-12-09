@@ -84,6 +84,10 @@ try{
     assert.equal(await banner.evaluate(link=>link.href),url);
     const image=await banner.locator('img').evaluate(async img=>{
       img.loading='eager';
+      if(!img.complete)await new Promise((resolve,reject)=>{
+        img.addEventListener('load',resolve,{once:true});
+        img.addEventListener('error',()=>reject(new Error(`Cannot load ${img.src}`)),{once:true});
+      });
       await img.decode();
       return {src:img.currentSrc,width:img.naturalWidth,height:img.naturalHeight,alt:img.alt};
     });
@@ -93,6 +97,10 @@ try{
   }
   await galleryPage.locator('.emote-grid img').evaluateAll(images=>Promise.all(images.map(async image=>{
     image.loading='eager';
+    if(!image.complete)await new Promise((resolve,reject)=>{
+      image.addEventListener('load',resolve,{once:true});
+      image.addEventListener('error',()=>reject(new Error(`Cannot load ${image.src}`)),{once:true});
+    });
     await image.decode();
     if(image.naturalWidth!==192)throw Error('Invalid emote preview');
   })));

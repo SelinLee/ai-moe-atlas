@@ -47,8 +47,17 @@ try {
     const firstDraw = await readShelves();
     await page.evaluate(() => sessionStorage.setItem('home-test-random', '0.999999'));
     await page.reload({waitUntil:'networkidle'});
-    await page.evaluate(() => sessionStorage.removeItem('home-test-random'));
     const secondDraw = await readShelves();
+    const samePicks = (left, right) => left.length === right.length && left.every(url => right.includes(url));
+    let extraDraw;
+    if (Object.entries(secondDraw).some(([shelf, links]) =>
+      !['chibi', 'identities'].includes(shelf) && samePicks(links, firstDraw[shelf]))) {
+      // Author diversity can keep the same cards in the first two draws.
+      await page.evaluate(() => sessionStorage.setItem('home-test-random', '0.5'));
+      await page.reload({waitUntil:'networkidle'});
+      extraDraw = await readShelves();
+    }
+    await page.evaluate(() => sessionStorage.removeItem('home-test-random'));
     assert.deepEqual(Object.keys(secondDraw), ['recent', 'interactive', 'characters', 'animation', 'songs', 'comics',
       'stickers', 'rigs', 'personas', 'sources', 'references', 'chibi', 'identities']);
     for (const [key, links] of Object.entries(secondDraw)) {
@@ -128,8 +137,10 @@ try {
         new Set(index.filter(row => category === 'references' ? row.categories.includes(category) : row.categories[0] === category)
           .map(row => new URL(row.sourceHref,root).href));
       assert.ok(links.every(source => candidates.has(source)), `Each card belongs in ${shelf}`);
-      if (shelf === category && candidates.size > links.length) {
-        assert.notDeepEqual(new Set(links), new Set(firstDraw[shelf]), `Reload draws other entries in ${shelf}`);
+      if (shelf === category && candidates.size > links.length && samePicks(links, firstDraw[shelf])) {
+        assert.equal(extraDraw[shelf].length, links.length);
+        assert.ok(extraDraw[shelf].every(source => candidates.has(source)), `Each card belongs in ${shelf}`);
+        assert.ok(!samePicks(extraDraw[shelf], firstDraw[shelf]), `Reload draws other entries in ${shelf}`);
       }
     }
     const indexUrl = new URL(await page.locator('#directory-results').getAttribute('data-index'), root);
