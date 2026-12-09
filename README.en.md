@@ -26,7 +26,7 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [Character turnarounds](https://selinlee.github.io/ai-moe-atlas/en/chibi/) · [Doodle avatars](docs/DOODLE.en.md) · [Doodle emotes](https://selinlee.github.io/ai-moe-atlas/en/emotes/) · [SelinLee’s Douyin videos](https://selinlee.github.io/ai-moe-atlas/en/douyin/) · [AI fan videos on Douyin](https://www.douyin.com/user/MS4wLjABAAAAa3lc_FI5WmPENMLwdN7Ij4r5iNxAM09Ny0rPcB2Ow4E) · [AI fan videos on Bilibili](https://space.bilibili.com/3706970263521942)
 
 <!-- category-picks:characters -->
-**[🎨 Character atlas](#characters)** · 158 entries\
+**[🎨 Character atlas](#characters)** · 159 entries\
 [GPT · ZipZipPipe](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-chatgpt/) · [Gemini Pro · Portrait and expressions](https://selinlee.github.io/ai-moe-atlas/en/characters/qinv-gemini-pro/) · [Qibai · Codex Dragon-Girl Pet](https://selinlee.github.io/ai-moe-atlas/en/characters/qibai-codex-dragon-girl/)
 
 <!-- category-picks:personas -->
@@ -58,7 +58,7 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [dsh-TUI · Deepy the Pixel Whale](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D coding companion](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Kimi Girl · Windows Task Companion](https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md)
 
 <!-- category-picks:sources -->
-**[📚 Creator works & sources](#sources)** · 371 sources\
+**[📚 Creator works & sources](#sources)** · 372 sources\
 [Shangshan · Whale Girl original](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini family illustration](https://www.bilibili.com/opus/1273349110528737288) · [Kawamura · Drawing Yoshiko](https://note.com/chatgpt_ysd/n/n8f944ccfc36e)
 
 <a id="references"></a>
@@ -72,6 +72,8 @@ SelinLee used AI to make turnarounds, character sheets, doodle avatars and emote
 <a id="characters"></a>
 
 ### 🎨 Character atlas
+
+Meet Miemie, a fan-made sheep girl inspired by Meta Muse. MK-21 and Miemie (Muse) shared a full-body portrait, a character sheet and a static Live2D base. [Miemie · Meta Muse](https://selinlee.github.io/ai-moe-atlas/en/characters/mk21-muse-miemie/) · [CC BY 4.0](https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/LICENSE)
 
 Added Qibai’s character entry and checked the animated preview and artwork manifest at the exact revision. [Qibai · Character Source](https://selinlee.github.io/ai-moe-atlas/en/characters/qibai-codex-dragon-girl/)
 

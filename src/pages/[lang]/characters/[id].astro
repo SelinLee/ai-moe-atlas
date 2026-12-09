@@ -20,7 +20,7 @@ const b=baselineText[lang];
 const manifest=c.downloadable?JSON.parse(await readFile(`public/collected/${c.id}/manifest.json`,'utf8')):null;
 const licenseLabel='licenseLabel' in c?c.licenseLabel[lang]:c.license;
 const usageLabel=manifest?.source.rights.commercial===true?licenseLabel:s.noncommercial;
-const credit=c.attribution.map(a=>`${a.name} — ${a.url}`).join('\n')+`\n${c.source}\n${c.license}`;
+const credit=[...c.attribution.map(a=>`${a.name} — ${a.url}`),c.source,c.license,c.licenseUrl].filter(Boolean).join('\n');
 const roles={zh:{'original-character':'原角色作者','secondary-design':'二创设计','published-adaptation':'素材发布与加工',publisher:'发布者'},en:{'original-character':'Original character creator','secondary-design':'Derivative designer','published-adaptation':'Asset publisher / adapter',publisher:'Publisher'},ja:{'original-character':'キャラクター原作者','secondary-design':'二次デザイン','published-adaptation':'素材公開・加工',publisher:'公開者'}}[lang];
 ---
 <Layout lang={lang} title={c.name[lang]} description={c.description[lang]} route={`characters/${c.id}/`}>

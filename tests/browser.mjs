@@ -106,6 +106,14 @@ try {
   const museCard=page.locator('[data-card]:visible');
   assert.equal(await museCard.count(),chars.filter(c=>c.entity==='muse').length);
   assert.ok(await museCard.locator('a[href$="/characters/fuh-muse-dual-forms/"]').first().isVisible());
+  await museCard.locator('a[href$="/characters/mk21-muse-miemie/"]').first().click();
+  const miemieCredit=await page.locator('#credit').innerText();
+  assert.ok(miemieCredit.includes('MK-21 与咩咩 (Muse)'));
+  assert.ok(miemieCredit.includes('https://github.com/Me109K4C3/miemie-persona'));
+  assert.ok(miemieCredit.includes('https://creativecommons.org/licenses/by/4.0/'));
+  assert.equal(await page.locator('a[download][href$="/original.png"]').count(),3);
+  assert.ok(await page.locator('a[download][href$="/packs/mk21-muse-miemie.zip"]').isVisible());
+  await page.goto(`${origin}/${lang}/?model=muse`,{waitUntil:'domcontentloaded'});
   await museCard.locator('a[href$="/characters/shizhi-muse/"]').first().click();
   assert.ok(await page.locator('a[href="https://www.bilibili.com/video/BV1jEnD6RE1t/"]').first().isVisible());
   assert.ok(await page.locator('a[href="https://creativecommons.org/licenses/by/4.0/"]').isVisible());

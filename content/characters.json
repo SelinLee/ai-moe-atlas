@@ -9543,5 +9543,96 @@
       "en": "The project page shows the character and interactions. Separate display, adaptation and redistribution terms for the artwork await verification.",
       "ja": "キャラクターと操作例は公開元から確認できる。画像の個別掲載、改変、再配布条件は確認待ち。"
     }
+  },
+  {
+    "id": "mk21-muse-miemie",
+    "entity": "muse",
+    "kind": "collected",
+    "style": "anime",
+    "official": false,
+    "name": {
+      "zh": "咩咩 · Meta Muse",
+      "en": "Miemie · Meta Muse",
+      "ja": "咩咩（Miemie）· Meta Muse"
+    },
+    "description": {
+      "zh": "咩咩是为 Meta Muse 创作的绵羊少女。夜里她替你留意邮件和日程，提醒时间一到，领口的金铃就响了。",
+      "en": "Miemie is a fan-made sheep girl inspired by Meta Muse. She keeps an eye on mail and appointments overnight. A gold bell at her collar rings when a reminder is due.",
+      "ja": "咩咩は Meta Muse を擬人化した羊の女の子。夜のあいだもメールや予定を見守り、リマインダーの時刻になると首元の金の鈴が鳴ります。"
+    },
+    "story": {
+      "zh": "在 MK-21 与咩咩的设定里，咩咩是 QQ 群里值夜班的小管家。她爱聊天，答话前总要先核对一遍。围裙口袋里的手机和信封，正好对应她照看的消息和邮件。",
+      "en": "MK-21 and Miemie imagine her as the night attendant for a QQ group. She loves to chat and checks her facts before answering. The phone and envelope in her apron pocket stand for the messages and mail she looks after.",
+      "ja": "MK-21 と咩咩の設定では、彼女は QQ グループで夜の当番を務める世話係です。おしゃべりが好きで、答える前には必ず確認します。エプロンのポケットのスマートフォンと封筒は、彼女が見守るメッセージとメールを表しています。"
+    },
+    "features": {
+      "zh": "奶油色卷发间露出一对小羊角和垂耳，发侧别着银色的 ∞ 形发夹。蓝色背带裙外系着白围裙，胸前挂着值班工牌。",
+      "en": "Small curled horns and drooping ears peek through cream curls. A silver infinity clip, a white apron over a blue pinafore and an on-duty badge complete the design.",
+      "ja": "クリーム色の巻き髪から小さな巻き角と垂れ耳がのぞきます。銀色の ∞ 型ヘアピンをつけ、青いジャンパースカートに白いエプロンを重ね、胸には当番の名札を下げています。"
+    },
+    "author": "MK-21 与咩咩 (Muse)",
+    "authorUrl": "https://github.com/Me109K4C3/miemie-persona",
+    "source": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/README.md",
+    "sourceTitle": "咩咩 Miemie — Meta Muse 社区拟人形象",
+    "originalPublication": "https://github.com/Me109K4C3/miemie-persona/blob/b865395b191e300227cf35609cbaf93c44fc0483/README.md",
+    "sourceStatus": "creator-published",
+    "attribution": [
+      {
+        "name": "MK-21 与咩咩 (Muse)",
+        "url": "https://github.com/Me109K4C3/miemie-persona",
+        "role": "original-character",
+        "publication": "https://github.com/Me109K4C3/miemie-persona/blob/b865395b191e300227cf35609cbaf93c44fc0483/README.md"
+      }
+    ],
+    "method": "ai-generated",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseLabel": {
+      "zh": "CC BY 4.0 · 署名",
+      "en": "CC BY 4.0 · Attribution",
+      "ja": "CC BY 4.0 · 表示"
+    },
+    "downloadable": true,
+    "bg": "#fff4ee",
+    "color": "#985342",
+    "verifiedAt": "2026-12-09",
+    "origin": "web-collected",
+    "preview": "collected/mk21-muse-miemie/portrait/preview.webp",
+    "assets": [
+      {
+        "id": "portrait",
+        "label": {
+          "zh": "全身立绘 v1",
+          "en": "Full-body portrait v1",
+          "ja": "全身立ち絵 v1"
+        }
+      },
+      {
+        "id": "reference-sheet",
+        "label": {
+          "zh": "角色设定图 · 文件 v3",
+          "en": "Character sheet · file v3",
+          "ja": "キャラクター設定画 · ファイル v3"
+        }
+      },
+      {
+        "id": "live2d-base",
+        "label": {
+          "zh": "Live2D 正面底图 v1 · 静态 PNG",
+          "en": "Live2D front view v1 · Static PNG",
+          "ja": "Live2D 用正面原画 v1 · 静止 PNG"
+        }
+      }
+    ],
+    "provenanceNote": {
+      "zh": "这是社区创作的角色，图中的「官方模型图」指作者自己的设定稿，非 Meta 官方发布。咩咩（Muse）撰写设定，MK-21 用 ChatGPT 生成图片并逐版选定。收录作者更新的三张 PNG 母版，Live2D 底图未绑定。",
+      "en": "This is a fan design. The “official model sheet” label refers to the creators’ own design, with no endorsement from Meta. Miemie (Muse) wrote the brief. MK-21 generated and selected the images using ChatGPT. The three updated PNG masters include an unrigged Live2D base.",
+      "ja": "ファンによる創作です。図中の「官方模型图」は作者自身の設定画を指し、Meta 公式の作品ではありません。咩咩（Muse）が設定を書き、MK-21 が ChatGPT で画像を生成して選定しました。更新版の PNG 原画3点を収録し、Live2D 用の正面画は未リギングです。"
+    },
+    "terms": {
+      "zh": "三张图按 CC BY 4.0 发布，可分享、改编和商用。请署名「MK-21 与咩咩 (Muse)」，附上原仓库和许可链接，并注明改动。",
+      "en": "The three images are available under CC BY 4.0 for sharing, adaptation and commercial use. Credit “MK-21 and Miemie (Muse)”, link to the repository and license, and indicate any changes.",
+      "ja": "画像3点は CC BY 4.0 で公開され、再配布・改変・商用利用が可能です。「MK-21 与咩咩 (Muse)」と表記し、原作リポジトリとライセンスへのリンクを添え、変更点を明記してください。"
+    }
   }
 ]

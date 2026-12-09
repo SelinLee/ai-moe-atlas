@@ -1,0 +1,169 @@
+{
+  "id": "mk21-muse-miemie",
+  "characterId": "mk21-muse-miemie",
+  "repository": "Me109K4C3/miemie-persona",
+  "revision": "8d91ee4f8b10e60f0128e01fb3ba72f652753cc9",
+  "pageUrl": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/README.md",
+  "originalPublication": "https://github.com/Me109K4C3/miemie-persona/blob/b865395b191e300227cf35609cbaf93c44fc0483/README.md",
+  "collectedAt": "2026-12-09",
+  "attribution": [
+    {
+      "name": "MK-21 与咩咩 (Muse)",
+      "url": "https://github.com/Me109K4C3/miemie-persona",
+      "role": "original-character",
+      "publication": "https://github.com/Me109K4C3/miemie-persona/blob/b865395b191e300227cf35609cbaf93c44fc0483/README.md"
+    }
+  ],
+  "provenanceStatus": "creator-published-github-file",
+  "creation": {
+    "design": "MK-21 与咩咩 (Muse)",
+    "settingBy": "咩咩 (Muse)",
+    "imageTool": "ChatGPT",
+    "artDirectionAndSelection": "MK-21",
+    "settingUrl": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/miemie-character-setting.md",
+    "firstPublished": "2026-12-07"
+  },
+  "rights": {
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "scope": "artwork",
+    "display": true,
+    "redistribute": true,
+    "modify": true,
+    "commercial": true,
+    "evidenceUrl": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/LICENSE",
+    "reviewedBy": "AI Moe Atlas source review",
+    "reviewedAt": "2026-12-09",
+    "terms": {
+      "zh": "三张图按 CC BY 4.0 发布，可分享、改编和商用。请署名「MK-21 与咩咩 (Muse)」，附上原仓库和许可链接，并注明改动。",
+      "en": "The three images are available under CC BY 4.0 for sharing, adaptation and commercial use. Credit “MK-21 and Miemie (Muse)”, link to the repository and license, and indicate any changes.",
+      "ja": "画像3点は CC BY 4.0 で公開され、再配布・改変・商用利用が可能です。「MK-21 与咩咩 (Muse)」と表記し、原作リポジトリとライセンスへのリンクを添え、変更点を明記してください。"
+    }
+  },
+  "evidenceFiles": [
+    "LICENSE",
+    "README.md"
+  ],
+  "evidenceSnapshots": [
+    {
+      "url": "https://github.com/SelinLee/ai-moe-atlas/issues/4#issuecomment-7483051193",
+      "publisher": "Me109K4C3",
+      "postedAt": "2026-12-07T13:10:00Z",
+      "revision": "52c9c198c07b82279d954c0b26028ffadd26d735",
+      "scope": "The contributor replaced the initial link-only request with CC BY 4.0 for the character design and images. The LICENSE and README blobs are unchanged in the PNG master revision.",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "MK-21 与咩咩 (Muse)",
+      "originalPublication": "https://github.com/Me109K4C3/miemie-persona/blob/b865395b191e300227cf35609cbaf93c44fc0483/README.md",
+      "relatedPublication": {
+        "url": "https://www.bilibili.com/video/BV1GrkQzsEau/",
+        "bvid": "BV1GrkQzsEau",
+        "submittedUrl": "https://b23.tv/96nbKAd",
+        "reportedBy": "https://github.com/SelinLee/ai-moe-atlas/issues/4#issuecomment-7482463279",
+        "status": "contributor-reported-link-only"
+      }
+    }
+  ],
+  "files": [
+    {
+      "id": "portrait",
+      "path": "miemie-tachie-v1.png",
+      "sha256": "3a930a2f122a9e942aae56571b393661c96d89e584cbae676fe556ce9fd0adba",
+      "label": {
+        "zh": "全身立绘 v1",
+        "en": "Full-body portrait v1",
+        "ja": "全身立ち絵 v1"
+      }
+    },
+    {
+      "id": "reference-sheet",
+      "path": "miemie-reference-sheet-v3.png",
+      "sha256": "1b1f4bae1a9c0458dd8ee9de656ab5a3c5f2395b62470119a505ffb59bff4901",
+      "label": {
+        "zh": "角色设定图 · 文件 v3",
+        "en": "Character sheet · file v3",
+        "ja": "キャラクター設定画 · ファイル v3"
+      }
+    },
+    {
+      "id": "live2d-base",
+      "path": "miemie-live2d-base-v1.png",
+      "sha256": "97158c79ec25643ee3b4588c6f7de442e79a23e7e3f45a957e7c1ba2118fbd96",
+      "label": {
+        "zh": "Live2D 正面底图 v1 · 静态 PNG",
+        "en": "Live2D front view v1 · Static PNG",
+        "ja": "Live2D 用正面原画 v1 · 静止 PNG"
+      }
+    }
+  ],
+  "retrievedAt": "2026-12-09T13:04:43.120Z",
+  "evidence": [
+    {
+      "sourceUrl": "https://raw.githubusercontent.com/Me109K4C3/miemie-persona/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/LICENSE",
+      "localPath": "collected/mk21-muse-miemie/evidence/LICENSE.txt",
+      "sha256": "6775684bb731d65606bf44f6af919627e1c7b8cda542f207fe4f83d8114ca78c"
+    },
+    {
+      "sourceUrl": "https://raw.githubusercontent.com/Me109K4C3/miemie-persona/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/README.md",
+      "localPath": "collected/mk21-muse-miemie/evidence/README.md.txt",
+      "sha256": "156eb85c784fb560462501c4dce167861c5b4ccc1bbf6d73e3819bc2e9a95181"
+    },
+    {
+      "sourceUrl": "https://github.com/SelinLee/ai-moe-atlas/issues/4#issuecomment-7483051193",
+      "localPath": "collected/mk21-muse-miemie/evidence/source-statement-1.json",
+      "sha256": "38c56be52c29ed39a29f64a3cf403ebbf248b53c8521b88f84960c2b220d1182"
+    }
+  ],
+  "originals": [
+    {
+      "id": "portrait",
+      "path": "miemie-tachie-v1.png",
+      "sha256": "3a930a2f122a9e942aae56571b393661c96d89e584cbae676fe556ce9fd0adba",
+      "label": {
+        "zh": "全身立绘 v1",
+        "en": "Full-body portrait v1",
+        "ja": "全身立ち絵 v1"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/Me109K4C3/miemie-persona/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/miemie-tachie-v1.png",
+      "sourcePage": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/miemie-tachie-v1.png",
+      "localPath": "collected/mk21-muse-miemie/portrait/original.png",
+      "width": 1024,
+      "height": 1536,
+      "alpha": false,
+      "bytes": 1463566
+    },
+    {
+      "id": "reference-sheet",
+      "path": "miemie-reference-sheet-v3.png",
+      "sha256": "1b1f4bae1a9c0458dd8ee9de656ab5a3c5f2395b62470119a505ffb59bff4901",
+      "label": {
+        "zh": "角色设定图 · 文件 v3",
+        "en": "Character sheet · file v3",
+        "ja": "キャラクター設定画 · ファイル v3"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/Me109K4C3/miemie-persona/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/miemie-reference-sheet-v3.png",
+      "sourcePage": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/miemie-reference-sheet-v3.png",
+      "localPath": "collected/mk21-muse-miemie/reference-sheet/original.png",
+      "width": 1448,
+      "height": 1086,
+      "alpha": false,
+      "bytes": 2267013
+    },
+    {
+      "id": "live2d-base",
+      "path": "miemie-live2d-base-v1.png",
+      "sha256": "97158c79ec25643ee3b4588c6f7de442e79a23e7e3f45a957e7c1ba2118fbd96",
+      "label": {
+        "zh": "Live2D 正面底图 v1 · 静态 PNG",
+        "en": "Live2D front view v1 · Static PNG",
+        "ja": "Live2D 用正面原画 v1 · 静止 PNG"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/Me109K4C3/miemie-persona/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/miemie-live2d-base-v1.png",
+      "sourcePage": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/miemie-live2d-base-v1.png",
+      "localPath": "collected/mk21-muse-miemie/live2d-base/original.png",
+      "width": 1024,
+      "height": 1536,
+      "alpha": false,
+      "bytes": 1389061
+    }
+  ]
+}

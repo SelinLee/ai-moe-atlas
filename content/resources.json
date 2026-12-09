@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-09",
   "scope": "source-metadata-only",
   "pendingAnimationEvidence": {
     "path": "content/research/2026-12-02/bilibili-cumulative-likes-december-2-animation-discovery.json",
@@ -192139,6 +192139,71 @@
         "path": "content/research/2026-12-01/selinlee-douyin-posts.json",
         "kind": "browser-metadata-extract",
         "sha256": "46198c49e795dc2627d712f7abff94de201b446d4f9a6adf4e69867022582ea3"
+      }
+    },
+    {
+      "id": "mk21-muse-miemie-original",
+      "category": "sources",
+      "title": {
+        "zh": "咩咩 · Meta Muse",
+        "en": "Miemie · Meta Muse",
+        "ja": "咩咩（Miemie）· Meta Muse"
+      },
+      "publisher": "MK-21 与咩咩 (Muse)",
+      "url": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/README.md",
+      "summary": {
+        "zh": "MK-21 与咩咩共同创作的 Meta Muse 拟人形象。原仓库提供角色设定、全身立绘和 Live2D 静态底图。",
+        "en": "MK-21 and Miemie’s fan interpretation of Meta Muse. The repository includes the character sheet, a full-body portrait and a static Live2D base.",
+        "ja": "MK-21 と咩咩による Meta Muse の擬人化作品。原作リポジトリには設定画、全身立ち絵、Live2D 用の正面原画があります。"
+      },
+      "rights": {
+        "zh": "三张图按 CC BY 4.0 发布，可分享、改编和商用。请署名「MK-21 与咩咩 (Muse)」，附上原仓库和许可链接，并注明改动。",
+        "en": "The three images are available under CC BY 4.0 for sharing, adaptation and commercial use. Credit “MK-21 and Miemie (Muse)”, link to the repository and license, and indicate any changes.",
+        "ja": "画像3点は CC BY 4.0 で公開され、再配布・改変・商用利用が可能です。「MK-21 与咩咩 (Muse)」と表記し、原作リポジトリとライセンスへのリンクを添え、変更点を明記してください。"
+      },
+      "evidence": {
+        "path": "content/research/2026-12-09/mk21-muse-miemie.json",
+        "sha256": "a656cc0fedf1ab06aa490df1b5743b3bb933078cc969c1df60b59a7148ae5aa1",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "original-publication",
+          "title": "咩咩 Miemie · 2026-12-07",
+          "url": "https://github.com/Me109K4C3/miemie-persona/blob/b865395b191e300227cf35609cbaf93c44fc0483/README.md"
+        },
+        {
+          "role": "character-setting",
+          "title": "miemie-character-setting.md",
+          "url": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/miemie-character-setting.md"
+        },
+        {
+          "role": "artwork-license",
+          "title": "CC BY 4.0",
+          "url": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/LICENSE"
+        },
+        {
+          "role": "rights-update",
+          "title": "GitHub #4 · CC BY 4.0",
+          "url": "https://github.com/SelinLee/ai-moe-atlas/issues/4#issuecomment-7483051193"
+        },
+        {
+          "role": "related-publication",
+          "title": "Bilibili · BV1GrkQzsEau",
+          "url": "https://www.bilibili.com/video/BV1GrkQzsEau/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-09",
+      "publicationDate": "2026-12-07",
+      "publicationDateBasis": "creator-readme",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-09T13:02:56.106Z",
+        "httpStatus": 200,
+        "scope": "The pinned creator README and LICENSE cover the three updated PNG masters under CC BY 4.0. Original bytes match the Git blobs. The Bilibili link is supplemental and outside this license review."
       }
     }
   ],
