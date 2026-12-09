@@ -1,0 +1,139 @@
+{
+  "url": "https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/assets/deepy/README.md",
+  "publisher": "ccch1mneyyy",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-09T13:34:19.604Z",
+  "pinnedDocument": {
+    "path": "assets/deepy/README.md",
+    "url": "https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/assets/deepy/README.md",
+    "rawUrl": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-TUI/bf8a23c717c7b066190ceb39420cb80614fbc184/assets/deepy/README.md",
+    "finalUrl": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-TUI/bf8a23c717c7b066190ceb39420cb80614fbc184/assets/deepy/README.md",
+    "httpStatus": 200,
+    "sourceSha256": "a40c6e4182b35822757637f44a8c70d573078fe89796fe5dc01d4eda09bc1b81",
+    "gitBlobSha": "15ecc4e08bc0e6e152ad6b096df6077c14b20b49",
+    "bytes": 2754,
+    "commit": "bf8a23c717c7b066190ceb39420cb80614fbc184",
+    "accessedAt": "2026-12-09T13:34:19.604Z"
+  },
+  "previousEvidence": {
+    "path": "content/research/2026-11-27/dsh-tui-deepy-pixel-frames.json",
+    "sha256": "e5651bc48e3f1ae540e59d542c278ae7248f5ca43f4c46f0ab33290a9e927f6b",
+    "kind": "browser-metadata-extract"
+  },
+  "files": [
+    {
+      "rawUrl": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-TUI/bf8a23c717c7b066190ceb39420cb80614fbc184/assets/deepy/frames.json",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-09T13:36:57.189Z",
+      "gitBlobSha": "fd291c8991ee19c96ef8c60b29c07653fe42eb52",
+      "sourceSha256": "48fecd5f89e8e565e306e179c8c8db9749bcf3b5e99569de4e83b315f49c2d14",
+      "bytes": 274236,
+      "size": [
+        42,
+        30
+      ],
+      "animations": [
+        {
+          "key": "idle",
+          "frameCount": 9
+        },
+        {
+          "key": "idle-look",
+          "frameCount": 12
+        },
+        {
+          "key": "idle-spout",
+          "frameCount": 11
+        },
+        {
+          "key": "thinking",
+          "frameCount": 17
+        },
+        {
+          "key": "typing",
+          "frameCount": 10
+        },
+        {
+          "key": "music",
+          "frameCount": 8
+        },
+        {
+          "key": "conducting",
+          "frameCount": 12
+        },
+        {
+          "key": "building",
+          "frameCount": 11
+        },
+        {
+          "key": "error",
+          "frameCount": 8
+        },
+        {
+          "key": "happy",
+          "frameCount": 9
+        },
+        {
+          "key": "notification",
+          "frameCount": 8
+        },
+        {
+          "key": "compacting",
+          "frameCount": 11
+        },
+        {
+          "key": "carrying",
+          "frameCount": 8
+        },
+        {
+          "key": "sleeping",
+          "frameCount": 6
+        },
+        {
+          "key": "waking",
+          "frameCount": 10
+        },
+        {
+          "key": "poke-left",
+          "frameCount": 10
+        },
+        {
+          "key": "poke-right",
+          "frameCount": 10
+        },
+        {
+          "key": "tickle",
+          "frameCount": 12
+        },
+        {
+          "key": "drag",
+          "frameCount": 8
+        },
+        {
+          "key": "swim",
+          "frameCount": 8
+        }
+      ],
+      "url": "https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/assets/deepy/frames.json",
+      "path": "assets/deepy/frames.json",
+      "commit": "bf8a23c717c7b066190ceb39420cb80614fbc184"
+    }
+  ],
+  "fileTree": {
+    "method": "GitHub REST tree for the pinned commit",
+    "commit": "bf8a23c717c7b066190ceb39420cb80614fbc184",
+    "files": [
+      {
+        "path": "assets/deepy/README.md",
+        "gitBlobSha": "15ecc4e08bc0e6e152ad6b096df6077c14b20b49",
+        "bytes": 2754
+      },
+      {
+        "path": "assets/deepy/frames.json",
+        "gitBlobSha": "fd291c8991ee19c96ef8c60b29c07653fe42eb52",
+        "bytes": 274236
+      }
+    ]
+  },
+  "scope": "The pinned Deepy frame data contains twenty 42 × 30 pixel animations. The same commit has no stand-alone images under assets/deepy. The atlas links the original frame data and the maintainer’s documentation."
+}

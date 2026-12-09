@@ -664,6 +664,10 @@ The December 2 evening update adds 14 fan videos with official cumulative likes,
 
 Five existing projects now link to their artwork. The links include idle and front-view sprites for two Fat Fish pets, the Gemini pet’s idle portrait, the Kimi blue-ball application icon, and an upstream screenshot bundled with the local Whale Girl companion. [Image sources and verification](content/research/2026-12-09/pinned-desktop-project-previews.json)
 
+Two existing sources now link to the published artwork. CrossPet’s attribution entry links to the five-character roster featuring the GLM fox maid. Miemie’s source entry links to the character sheet published by MK-21 and Miemie under CC BY 4.0. [CrossPet artwork terms](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#crosspet-artwork-terms) · [Miemie’s original publication](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#mk21-muse-miemie-original) · [Image and license evidence](content/research/2026-12-09/crosspet-and-miemie-source-artwork.json)
+
+Deepy’s source entry now links to the pinned frame data for 20 animations at 42 × 30 pixels. [Deepy frame verification](content/research/2026-12-09/deepy-pinned-frame-data.json)
+
 Added LingChat and two other projects and updated Marshmallow to the standalone stage described in v1.0.0. [LingChat](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#lingchat-interactive-story-companion) · [Marshmallow v1.0.0](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#dsh-desktop-petbox)
 
 Added eight pet projects and hosts and rechecked 15 leading repositories. Source terms cover Sumikko Mascot, chibi-mcp and the Hatsune Miku mascot. [Sumikko · bundled characters](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#sumikko-mascot-character-parts) · [chibi-mcp · character art terms](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#chibi-mcp-local-machine-mood)

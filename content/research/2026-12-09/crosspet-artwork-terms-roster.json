@@ -1,0 +1,80 @@
+{
+  "url": "https://github.com/lokicorvus/crosspet/blob/8954eb8f7f69fcfb8d35e9deceeb78e10c804402/characters/LICENSE.md",
+  "publisher": "lokicorvus",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-09T13:34:20.563Z",
+  "pinnedDocument": {
+    "path": "characters/LICENSE.md",
+    "url": "https://github.com/lokicorvus/crosspet/blob/8954eb8f7f69fcfb8d35e9deceeb78e10c804402/characters/LICENSE.md",
+    "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/8954eb8f7f69fcfb8d35e9deceeb78e10c804402/characters/LICENSE.md",
+    "finalUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/8954eb8f7f69fcfb8d35e9deceeb78e10c804402/characters/LICENSE.md",
+    "httpStatus": 200,
+    "sourceSha256": "71cc20b54d02adfde5f008d821b1790554b353b7f2bc8449001f72fce794e17d",
+    "gitBlobSha": "af21f76f68d613ade14b35a5c08c30c8b957324f",
+    "bytes": 2420,
+    "commit": "8954eb8f7f69fcfb8d35e9deceeb78e10c804402",
+    "accessedAt": "2026-12-09T13:34:20.563Z"
+  },
+  "historicalEvidence": {
+    "path": "content/research/2026-11-07/crosspet-artwork-terms.json",
+    "sha256": "da0b75013823dc7153646d57a5489988a1ac7d378c9ff39610d1fe20f5204035",
+    "kind": "browser-metadata-extract"
+  },
+  "relatedDocuments": [
+    {
+      "path": "README.md",
+      "url": "https://github.com/lokicorvus/crosspet/blob/8954eb8f7f69fcfb8d35e9deceeb78e10c804402/README.md",
+      "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/8954eb8f7f69fcfb8d35e9deceeb78e10c804402/README.md",
+      "finalUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/8954eb8f7f69fcfb8d35e9deceeb78e10c804402/README.md",
+      "httpStatus": 200,
+      "sourceSha256": "8ffe4369a2140f0df4d0f9ffe11bde318b9161c12f309e2ff59d421020181b32",
+      "gitBlobSha": "8a216ac2a1887cc869e9480974ef1a50d7a33f4b",
+      "bytes": 31900,
+      "commit": "8954eb8f7f69fcfb8d35e9deceeb78e10c804402",
+      "accessedAt": "2026-12-09T13:34:20.206Z"
+    }
+  ],
+  "files": [
+    {
+      "path": "docs/images/characters.webp",
+      "url": "https://github.com/lokicorvus/crosspet/blob/8954eb8f7f69fcfb8d35e9deceeb78e10c804402/docs/images/characters.webp",
+      "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/8954eb8f7f69fcfb8d35e9deceeb78e10c804402/docs/images/characters.webp",
+      "finalUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/8954eb8f7f69fcfb8d35e9deceeb78e10c804402/docs/images/characters.webp",
+      "httpStatus": 200,
+      "sourceSha256": "1a3a5f7aab160c27baf9b7056e77d300f2c84ccc43ff43476b5a46b99bf96a5f",
+      "gitBlobSha": "f10c788b3f3a9a6d45400d19ab571056fc849356",
+      "bytes": 119434,
+      "commit": "8954eb8f7f69fcfb8d35e9deceeb78e10c804402",
+      "accessedAt": "2026-12-09T13:34:21.190Z",
+      "width": 1998,
+      "height": 562
+    }
+  ],
+  "findings": {
+    "declaredLicense": "CC BY-NC-SA 4.0",
+    "declaredPaths": [
+      "characters/",
+      "docs/prompts/",
+      "docs/images/"
+    ],
+    "crossPetGlmDesignCredit": "ZipZipPipe",
+    "separateVideoVariant": "BV1iDeQ6fEFi authorship unresolved",
+    "rosterPublished": {
+      "line": 15,
+      "text": "![Claude、GPT、DeepSeek、Gemini、GLM 五个角色，名牌下显示各自的额度和余额](docs/images/characters.webp)"
+    },
+    "crossCredit": {
+      "line": 20,
+      "text": "| GLM | 黑狐狸女仆：B 站 **ZipZipPipe**（「心机涨价狐」的性格和专属动作是 CrossPet 的二创） |"
+    },
+    "crossScope": {
+      "line": 3,
+      "text": "本目录（`characters/`）以及 `docs/prompts/`、`docs/images/` 中的角色立绘、角色设定与生图提示词，采用"
+    },
+    "crossTerms": {
+      "line": 4,
+      "text": "**[知识共享 署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)**。"
+    }
+  },
+  "scope": "The pinned project README publishes the five-character roster. The separately pinned artwork terms cover the documentation image directory and credit ZipZipPipe for the GLM black-fox maid design. The historical evidence remains linked. The atlas links the publisher-hosted roster."
+}

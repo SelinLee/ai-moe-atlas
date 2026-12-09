@@ -4065,19 +4065,24 @@
           "role": "separate-variant",
           "title": "宝藏小树林 · GLM 狐娘",
           "url": "https://www.bilibili.com/video/BV1iDeQ6fEFi/"
+        },
+        {
+          "role": "project-roster-publication",
+          "title": "CrossPet · README.md",
+          "url": "https://github.com/lokicorvus/crosspet/blob/8954eb8f7f69fcfb8d35e9deceeb78e10c804402/README.md"
         }
       ],
       "verification": {
         "result": "metadata-verified",
         "method": "isolated-headless-google-chrome",
-        "attemptedAt": "2026-11-07T14:23:16.537Z",
+        "attemptedAt": "2026-12-09T13:34:20.563Z",
         "httpStatus": 200,
-        "scope": "Pinned project documentation and linked terms checked. No artwork or binaries downloaded."
+        "scope": "Matched the pinned license and roster bytes and checked the GLM design credit and image-directory license scope."
       },
       "evidence": {
-        "path": "content/research/2026-11-07/crosspet-artwork-terms.json",
-        "sha256": "da0b75013823dc7153646d57a5489988a1ac7d378c9ff39610d1fe20f5204035",
-        "kind": "browser-metadata-extract"
+        "path": "content/research/2026-12-09/crosspet-artwork-terms-roster.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "de378338e9066fc00c7ac49e463c54ac2094d310a22a0d3c7027d21d961d59ac"
       }
     },
     {
@@ -99271,9 +99276,9 @@
         "ja": "Deepy · ドット絵アニメ素材説明"
       },
       "summary": {
-        "zh": "Deepy 的终端像素套件说明列出动作名称及帧格式。鲸娘版另记为由用户提供的 GIF 转换。",
-        "en": "Deepy’s terminal sprite notes list animation states and frame format. The Whale Girl variant credits user-supplied GIFs.",
-        "ja": "Deepy のターミナル素材説明に状態アニメとフレーム形式を記載。クジラ娘版には利用者提供の GIF をクレジット。"
+        "zh": "固定版本的帧数据包含 20 组 42 × 30 像素动画，附帧时长和状态名。鲸娘版另记为由用户提供的 GIF 转换。",
+        "en": "The pinned frame data contains 20 animations at 42 × 30 pixels, with timing and state names. The Whale Girl variant credits user-supplied GIFs.",
+        "ja": "固定版のフレームデータに42×30ピクセルのアニメーション20種、表示時間、状態名を収録。クジラ娘版には利用者提供の GIF をクレジット。"
       },
       "rights": {
         "zh": "提供维护者素材说明入口。两套图件的单独转载条件仍待核。",
@@ -99292,6 +99297,11 @@
           "role": "related-creator-documentation",
           "title": "Whale Girl · GIF conversion notes",
           "url": "https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/assets/whaleGirl/README.md"
+        },
+        {
+          "role": "pinned-frame-data",
+          "title": "Deepy · frames.json",
+          "url": "https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/assets/deepy/frames.json"
         }
       ],
       "usage": "source-only",
@@ -99299,16 +99309,16 @@
       "addedAt": "2026-11-27",
       "publicationDate": null,
       "evidence": {
-        "path": "content/research/2026-11-27/dsh-tui-deepy-pixel-frames.json",
-        "sha256": "e5651bc48e3f1ae540e59d542c278ae7248f5ca43f4c46f0ab33290a9e927f6b",
+        "path": "content/research/2026-12-09/deepy-pinned-frame-data.json",
+        "sha256": "05b3b5383c17e3620bd002585734539997b752098a3ac44f92e3be4f1868975a",
         "kind": "browser-metadata-extract"
       },
       "verification": {
         "result": "metadata-verified",
         "method": "github-rest-tree-and-isolated-headless-google-chrome",
-        "attemptedAt": "2026-11-27T12:33:54.326Z",
+        "attemptedAt": "2026-12-09T13:34:19.604Z",
         "httpStatus": 200,
-        "scope": "Creator asset documentation identifies Deepy and its pixel animation states. Related Whale Girl notes credit user-supplied GIFs. Artwork use beyond the project is unconfirmed."
+        "scope": "The pinned Deepy frame data contains twenty 42 × 30 pixel animations. The same commit has no stand-alone images under assets/deepy. The atlas links the original frame data and the maintainer’s documentation."
       }
     },
     {
@@ -192191,6 +192201,11 @@
           "role": "related-publication",
           "title": "Bilibili · BV1GrkQzsEau",
           "url": "https://www.bilibili.com/video/BV1GrkQzsEau/"
+        },
+        {
+          "role": "creator-reference-sheet",
+          "title": "miemie-reference-sheet-v3.png",
+          "url": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/miemie-reference-sheet-v3.png"
         }
       ],
       "usage": "source-only",

@@ -1,0 +1,134 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "crosspet-artwork-terms",
+      "publication": "https://github.com/lokicorvus/crosspet/blob/8954eb8f7f69fcfb8d35e9deceeb78e10c804402/characters/LICENSE.md",
+      "publisher": "lokicorvus",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-09/crosspet-artwork-terms-roster.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "de378338e9066fc00c7ac49e463c54ac2094d310a22a0d3c7027d21d961d59ac"
+      },
+      "previousEvidence": {
+        "path": "content/research/2026-11-07/crosspet-artwork-terms.json",
+        "sha256": "da0b75013823dc7153646d57a5489988a1ac7d378c9ff39610d1fe20f5204035",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "path": "README.md",
+        "url": "https://github.com/lokicorvus/crosspet/blob/8954eb8f7f69fcfb8d35e9deceeb78e10c804402/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/8954eb8f7f69fcfb8d35e9deceeb78e10c804402/README.md",
+        "finalUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/8954eb8f7f69fcfb8d35e9deceeb78e10c804402/README.md",
+        "httpStatus": 200,
+        "sourceSha256": "8ffe4369a2140f0df4d0f9ffe11bde318b9161c12f309e2ff59d421020181b32",
+        "gitBlobSha": "8a216ac2a1887cc869e9480974ef1a50d7a33f4b",
+        "bytes": 31900,
+        "commit": "8954eb8f7f69fcfb8d35e9deceeb78e10c804402",
+        "accessedAt": "2026-12-09T13:34:20.206Z"
+      },
+      "image": {
+        "path": "docs/images/characters.webp",
+        "url": "https://github.com/lokicorvus/crosspet/blob/8954eb8f7f69fcfb8d35e9deceeb78e10c804402/docs/images/characters.webp",
+        "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/8954eb8f7f69fcfb8d35e9deceeb78e10c804402/docs/images/characters.webp",
+        "finalUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/8954eb8f7f69fcfb8d35e9deceeb78e10c804402/docs/images/characters.webp",
+        "httpStatus": 200,
+        "sourceSha256": "1a3a5f7aab160c27baf9b7056e77d300f2c84ccc43ff43476b5a46b99bf96a5f",
+        "gitBlobSha": "f10c788b3f3a9a6d45400d19ab571056fc849356",
+        "bytes": 119434,
+        "commit": "8954eb8f7f69fcfb8d35e9deceeb78e10c804402",
+        "accessedAt": "2026-12-09T13:34:21.190Z",
+        "width": 1998,
+        "height": 562
+      },
+      "declaration": {
+        "line": 15,
+        "text": "![Claude、GPT、DeepSeek、Gemini、GLM 五个角色，名牌下显示各自的额度和余额](docs/images/characters.webp)"
+      },
+      "license": {
+        "path": "characters/LICENSE.md",
+        "url": "https://github.com/lokicorvus/crosspet/blob/8954eb8f7f69fcfb8d35e9deceeb78e10c804402/characters/LICENSE.md",
+        "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/8954eb8f7f69fcfb8d35e9deceeb78e10c804402/characters/LICENSE.md",
+        "finalUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/8954eb8f7f69fcfb8d35e9deceeb78e10c804402/characters/LICENSE.md",
+        "httpStatus": 200,
+        "sourceSha256": "71cc20b54d02adfde5f008d821b1790554b353b7f2bc8449001f72fce794e17d",
+        "gitBlobSha": "af21f76f68d613ade14b35a5c08c30c8b957324f",
+        "bytes": 2420,
+        "commit": "8954eb8f7f69fcfb8d35e9deceeb78e10c804402",
+        "accessedAt": "2026-12-09T13:34:20.563Z"
+      },
+      "crossCredit": {
+        "line": 20,
+        "text": "| GLM | 黑狐狸女仆：B 站 **ZipZipPipe**（「心机涨价狐」的性格和专属动作是 CrossPet 的二创） |"
+      },
+      "crossScope": {
+        "line": 3,
+        "text": "本目录（`characters/`）以及 `docs/prompts/`、`docs/images/` 中的角色立绘、角色设定与生图提示词，采用"
+      },
+      "crossTerms": {
+        "line": 4,
+        "text": "**[知识共享 署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)**。"
+      },
+      "processing": "Verified a pinned Git blob and native WebP dimensions. This entry links the publisher’s unchanged file."
+    },
+    {
+      "id": "mk21-muse-miemie-original",
+      "publication": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/README.md",
+      "publisher": "MK-21 与咩咩 (Muse)",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-09/mk21-muse-miemie.json",
+        "sha256": "a656cc0fedf1ab06aa490df1b5743b3bb933078cc969c1df60b59a7148ae5aa1",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "path": "README.md",
+        "url": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/Me109K4C3/miemie-persona/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/README.md",
+        "sourceSha256": "156eb85c784fb560462501c4dce167861c5b4ccc1bbf6d73e3819bc2e9a95181",
+        "gitBlobSha": "30effee13ebd3441d69fa9198ac0e1d4f9580ef0",
+        "bytes": 2905,
+        "commit": "8d91ee4f8b10e60f0128e01fb3ba72f652753cc9",
+        "accessedAt": "2026-12-09T13:02:56.106Z",
+        "httpStatus": 200
+      },
+      "image": {
+        "path": "miemie-reference-sheet-v3.png",
+        "url": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/miemie-reference-sheet-v3.png",
+        "rawUrl": "https://raw.githubusercontent.com/Me109K4C3/miemie-persona/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/miemie-reference-sheet-v3.png",
+        "sourceSha256": "1b1f4bae1a9c0458dd8ee9de656ab5a3c5f2395b62470119a505ffb59bff4901",
+        "gitBlobSha": "dc17892036b2efe930ef1b350beb3a000cce7d2b",
+        "bytes": 2267013,
+        "commit": "8d91ee4f8b10e60f0128e01fb3ba72f652753cc9",
+        "accessedAt": "2026-12-09T13:03:56.562Z",
+        "width": 1448,
+        "height": 1086,
+        "httpStatus": 200
+      },
+      "declaration": {
+        "line": 5,
+        "text": "![角色设定图](miemie-reference-sheet-v3.png)"
+      },
+      "artworkCredit": {
+        "line": 38,
+        "text": "- 设定：咩咩（Muse）与 MK-21 共同创作；美术：由设定稿经 GPT 生图生成、经 MK-21 逐版验收定稿（2026-12-07）。"
+      },
+      "artworkTerms": {
+        "path": "LICENSE",
+        "url": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/LICENSE",
+        "rawUrl": "https://raw.githubusercontent.com/Me109K4C3/miemie-persona/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/LICENSE",
+        "sourceSha256": "6775684bb731d65606bf44f6af919627e1c7b8cda542f207fe4f83d8114ca78c",
+        "gitBlobSha": "65c6cc5d8599e6e5ce98bbf9e5c8d41d5f65a764",
+        "bytes": 793,
+        "commit": "8d91ee4f8b10e60f0128e01fb3ba72f652753cc9",
+        "accessedAt": "2026-12-09T13:02:55.871Z"
+      },
+      "creatorTermsStatement": "https://github.com/SelinLee/ai-moe-atlas/issues/4#issuecomment-7483051193",
+      "verifiedLocalOriginal": {
+        "path": "public/collected/mk21-muse-miemie/reference-sheet/original.png",
+        "sha256": "1b1f4bae1a9c0458dd8ee9de656ab5a3c5f2395b62470119a505ffb59bff4901"
+      },
+      "processing": "Checked the creator-published sheet against the previously archived master and pinned Git blob. The creator identifies the artwork as GPT-generated from the character design, with the final version reviewed by MK-21."
+    }
+  ]
+}
