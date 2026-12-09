@@ -658,6 +658,8 @@ ZipZipPipe の追加作品集と Gemini Pro ver1.00 に Pixiv プレビュー画
 
 12月2日夜の更新で、累計いいね数・観測時刻・元投稿のカバーを確認できた二次創作動画を14件追加しました。ランキングは2,389件で、2,360件は当日観測、29件は直近に確認した値です。候補18件は確認待ちです。楽曲一覧に『怪物』『動く、動く』の原曲ジャケットを追加し、Roozenlz のアニメ PV を「Let Me Go」に紐付けました。 [候補の確認記録](content/research/2026-12-02/december-2-animation-discovery-review.json) · [いいねの観測記録](content/research/2026-12-02/bilibili-cumulative-likes-december-2-animation-discovery.json) · [原曲とジャケット](content/research/2026-12-02/kaibutsu-and-ugoku-ugoku-release-covers.json)
 
+収録済みの5プロジェクトに画像リンクを追加。大きな魚のデスクトップペット2件の待機・正面画像、Gemini ペットの立ち絵、Kimi の青い球のアプリアイコン、ローカル版クジラ娘に同梱された上流プロジェクトの動作画面を掲載。 [画像の出典と確認記録](content/research/2026-12-09/pinned-desktop-project-previews.json)
+
 LingChat など3件を追加。棉花糖の項目を独自描画ステージの v1.0.0 へ更新。 [LingChat](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#lingchat-interactive-story-companion) · [棉花糖 v1.0.0](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#dsh-desktop-petbox)
 
 デスクトップマスコットとホストを8件追加し、上位15件を再確認。すみっこマスコット、chibi-mcp、初音ミクの画像条件を案内。 [すみっこ · 同梱キャラクター](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#sumikko-mascot-character-parts) · [chibi-mcp · 画像利用条件](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#chibi-mcp-local-machine-mood)

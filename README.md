@@ -658,6 +658,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 
 12 月 2 日晚间新增 14 条可核对的动画与二创投稿，每条附累计点赞、观测时刻和封面。榜单现有 2,389 条，其中 2,360 条为当日观测，29 条沿用最近一次核验数值，另有 18 条候选待核。歌曲目录补上《怪物》《動く、動く》原曲发行封套，并把 Roozenlz 的动画 PV 归入《Let Me Go》。 [候选核验](content/research/2026-12-02/december-2-animation-discovery-review.json) · [点赞快照](content/research/2026-12-02/bilibili-cumulative-likes-december-2-animation-discovery.json) · [原曲出处与封套](content/research/2026-12-02/kaibutsu-and-ugoku-ugoku-release-covers.json)
 
+为五个已收录项目补齐配图链接，包括两款大肥鱼桌宠的待机和正面图、Gemini 桌宠立绘、Kimi 蓝球应用图标，以及本地鲸鱼娘桌宠所附的上游运行截图。 [配图出处与核验](content/research/2026-12-09/pinned-desktop-project-previews.json)
+
 新增 LingChat 等 3 个项目，并将棉花糖词条更新到 v1.0.0 的独立渲染舞台。 [LingChat](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#lingchat-interactive-story-companion) · [棉花糖 v1.0.0](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#dsh-desktop-petbox)
 
 新增 8 个桌宠及宿主，复核排名靠前的 15 个项目。Sumikko Mascot、chibi-mcp 和初音未来桌宠均附图件条件。 [Sumikko · 同捆角色条款](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#sumikko-mascot-character-parts) · [chibi-mcp · 角色图条款](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#chibi-mcp-local-machine-mood)

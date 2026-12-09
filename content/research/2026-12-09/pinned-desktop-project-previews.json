@@ -1,0 +1,439 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "projects": [
+    {
+      "id": "kestre-fat-fish-desktop-mod",
+      "publication": "https://github.com/Kestre-l/dafeiyu-pet-mod/blob/f74fc04508a47a2e999d74e33ff9697b65b1091e/README.md",
+      "publisher": "Kestre-l",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-28/kestre-fat-fish-desktop-mod.json",
+        "sha256": "289e5ceb1e8ecf8f01d1eca628103130a8d8bc06a3ae53144286ad24d3497414",
+        "kind": "browser-metadata-extract"
+      },
+      "artworkTerms": {
+        "zh": "仓库的代码附 MIT，角色与交互素材按各自署名和原发布条件。",
+        "en": "The repository includes MIT for its code. Character and interaction assets follow their own credits and releases.",
+        "ja": "コードは MIT。キャラやインタラクション素材は各クレジットと原公開先の条件を参照。"
+      },
+      "kind": "project-preview",
+      "context": "The pinned pose manifest lists idle and its left-facing orientation. The runtime loads the dafeiyu pose files. This is the fork’s bundled idle sprite. Credit the publisher as the repository maintainer. The illustration’s original authorship and redistribution terms remain unconfirmed.",
+      "document": {
+        "path": "README.md",
+        "url": "https://github.com/Kestre-l/dafeiyu-pet-mod/blob/f74fc04508a47a2e999d74e33ff9697b65b1091e/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/Kestre-l/dafeiyu-pet-mod/f74fc04508a47a2e999d74e33ff9697b65b1091e/README.md",
+        "httpStatus": 200,
+        "observedAt": "2026-12-09T13:12:28.149Z",
+        "bytes": 38300,
+        "sha256": "cf1b34dcc9be13350a45b12ee14eb52917bea273d6ae6fc4db278398214f4002",
+        "gitBlobSha": "1255f72e87587a520d6be0e96e06e4e8b0580027",
+        "treeGitBlobSha": "1255f72e87587a520d6be0e96e06e4e8b0580027",
+        "commit": "f74fc04508a47a2e999d74e33ff9697b65b1091e",
+        "gitBlob": "1255f72e87587a520d6be0e96e06e4e8b0580027"
+      },
+      "readme": {
+        "path": "README.md",
+        "url": "https://github.com/Kestre-l/dafeiyu-pet-mod/blob/f74fc04508a47a2e999d74e33ff9697b65b1091e/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/Kestre-l/dafeiyu-pet-mod/f74fc04508a47a2e999d74e33ff9697b65b1091e/README.md",
+        "httpStatus": 200,
+        "observedAt": "2026-12-09T13:12:28.149Z",
+        "bytes": 38300,
+        "sha256": "cf1b34dcc9be13350a45b12ee14eb52917bea273d6ae6fc4db278398214f4002",
+        "gitBlobSha": "1255f72e87587a520d6be0e96e06e4e8b0580027",
+        "treeGitBlobSha": "1255f72e87587a520d6be0e96e06e4e8b0580027",
+        "commit": "f74fc04508a47a2e999d74e33ff9697b65b1091e"
+      },
+      "declarations": [
+        {
+          "file": {
+            "path": "sprites/dafeiyu-manifest.json",
+            "url": "https://github.com/Kestre-l/dafeiyu-pet-mod/blob/f74fc04508a47a2e999d74e33ff9697b65b1091e/sprites/dafeiyu-manifest.json",
+            "rawUrl": "https://raw.githubusercontent.com/Kestre-l/dafeiyu-pet-mod/f74fc04508a47a2e999d74e33ff9697b65b1091e/sprites/dafeiyu-manifest.json",
+            "httpStatus": 200,
+            "observedAt": "2026-12-09T13:12:29.657Z",
+            "bytes": 798,
+            "sha256": "d85aa8b4000ac6762f86b8163d2ab16a767dbfab34872df1b9a6bb8823b1bcd0",
+            "gitBlobSha": "f6582684d7692da1e3ba930b710c657dedb51fe2",
+            "treeGitBlobSha": "f6582684d7692da1e3ba930b710c657dedb51fe2",
+            "commit": "f74fc04508a47a2e999d74e33ff9697b65b1091e"
+          },
+          "line": 25,
+          "text": "\"idle\": \"left\","
+        },
+        {
+          "file": {
+            "path": "桌宠.py",
+            "url": "https://github.com/Kestre-l/dafeiyu-pet-mod/blob/f74fc04508a47a2e999d74e33ff9697b65b1091e/%E6%A1%8C%E5%AE%A0.py",
+            "rawUrl": "https://raw.githubusercontent.com/Kestre-l/dafeiyu-pet-mod/f74fc04508a47a2e999d74e33ff9697b65b1091e/%E6%A1%8C%E5%AE%A0.py",
+            "httpStatus": 200,
+            "observedAt": "2026-12-09T13:12:30.454Z",
+            "bytes": 491357,
+            "sha256": "92b73cff9e6e2a861537dc78263769779bfeaaf7c062afd1d7c9a8389ef8b06f",
+            "gitBlobSha": "10c3a39c9c045b48fccd30408ca76b864141ccee",
+            "treeGitBlobSha": "10c3a39c9c045b48fccd30408ca76b864141ccee",
+            "commit": "f74fc04508a47a2e999d74e33ff9697b65b1091e"
+          },
+          "line": 5909,
+          "text": "# Q版鲸鱼娘姿势皮肤：加载 dafeiyu-*.png（按当前高度缩放）"
+        }
+      ],
+      "image": {
+        "path": "sprites/dafeiyu-idle.png",
+        "url": "https://github.com/Kestre-l/dafeiyu-pet-mod/blob/f74fc04508a47a2e999d74e33ff9697b65b1091e/sprites/dafeiyu-idle.png",
+        "rawUrl": "https://raw.githubusercontent.com/Kestre-l/dafeiyu-pet-mod/f74fc04508a47a2e999d74e33ff9697b65b1091e/sprites/dafeiyu-idle.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-09T13:12:28.983Z",
+        "bytes": 101660,
+        "sha256": "1e979086c8ebca0be368ade78c75ac55c2d87eb62639e5d38c15c339f5b32411",
+        "gitBlobSha": "1ec4b302c7d9657298c4265b239f5cfda2793c95",
+        "treeGitBlobSha": "1ec4b302c7d9657298c4265b239f5cfda2793c95",
+        "commit": "f74fc04508a47a2e999d74e33ff9697b65b1091e",
+        "width": 503,
+        "height": 620,
+        "format": "png"
+      },
+      "processing": "Verified the pinned Git blob and decoded image dimensions. The referenced file remains unmodified."
+    },
+    {
+      "id": "ryanffy-whale-balance-pet",
+      "publication": "https://github.com/RYANFFY/deepseek-dafeiyu-pet/blob/d2c2ee80dc6b9db4676b5edb57fa8d25d62d9c2a/README.md",
+      "publisher": "RYANFFY",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-18/ryanffy-whale-balance-pet.json",
+        "sha256": "6aec99332747c75bf21c3364f14aac8eda42eb6ee93d7aa09ab7e3bb3f1989b2",
+        "kind": "browser-metadata-extract"
+      },
+      "artworkTerms": {
+        "zh": "项目列出 MIT。挂件与音效出处有说明，三视图的逐件权利及再分发条件待核。",
+        "en": "The repository lists MIT and credits the widget artwork and sounds. The three-view sheets’ individual rights and redistribution terms still need checking.",
+        "ja": "MIT を掲げ、ウィジェット画像と効果音の出典を記載。三面図の個別の権利と再配布条件は確認待ち。"
+      },
+      "kind": "project-preview",
+      "context": "The pinned README describes the front, side and back poses. The selected source is the bundled 255 × 340 front view. The README’s widget credits concern the separate cut-out image and audio, not this three-view art. The front illustration’s original authorship and redistribution terms remain unconfirmed.",
+      "document": {
+        "path": "README.md",
+        "url": "https://github.com/RYANFFY/deepseek-dafeiyu-pet/blob/d2c2ee80dc6b9db4676b5edb57fa8d25d62d9c2a/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/RYANFFY/deepseek-dafeiyu-pet/d2c2ee80dc6b9db4676b5edb57fa8d25d62d9c2a/README.md",
+        "httpStatus": 200,
+        "observedAt": "2026-12-09T13:12:28.659Z",
+        "bytes": 38300,
+        "sha256": "cf1b34dcc9be13350a45b12ee14eb52917bea273d6ae6fc4db278398214f4002",
+        "gitBlobSha": "1255f72e87587a520d6be0e96e06e4e8b0580027",
+        "treeGitBlobSha": "1255f72e87587a520d6be0e96e06e4e8b0580027",
+        "commit": "d2c2ee80dc6b9db4676b5edb57fa8d25d62d9c2a",
+        "gitBlob": "1255f72e87587a520d6be0e96e06e4e8b0580027"
+      },
+      "readme": {
+        "path": "README.md",
+        "url": "https://github.com/RYANFFY/deepseek-dafeiyu-pet/blob/d2c2ee80dc6b9db4676b5edb57fa8d25d62d9c2a/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/RYANFFY/deepseek-dafeiyu-pet/d2c2ee80dc6b9db4676b5edb57fa8d25d62d9c2a/README.md",
+        "httpStatus": 200,
+        "observedAt": "2026-12-09T13:12:28.659Z",
+        "bytes": 38300,
+        "sha256": "cf1b34dcc9be13350a45b12ee14eb52917bea273d6ae6fc4db278398214f4002",
+        "gitBlobSha": "1255f72e87587a520d6be0e96e06e4e8b0580027",
+        "treeGitBlobSha": "1255f72e87587a520d6be0e96e06e4e8b0580027",
+        "commit": "d2c2ee80dc6b9db4676b5edb57fa8d25d62d9c2a"
+      },
+      "declarations": [
+        {
+          "file": {
+            "path": "README.md",
+            "url": "https://github.com/RYANFFY/deepseek-dafeiyu-pet/blob/d2c2ee80dc6b9db4676b5edb57fa8d25d62d9c2a/README.md",
+            "rawUrl": "https://raw.githubusercontent.com/RYANFFY/deepseek-dafeiyu-pet/d2c2ee80dc6b9db4676b5edb57fa8d25d62d9c2a/README.md",
+            "httpStatus": 200,
+            "observedAt": "2026-12-09T13:12:28.659Z",
+            "bytes": 38300,
+            "sha256": "cf1b34dcc9be13350a45b12ee14eb52917bea273d6ae6fc4db278398214f4002",
+            "gitBlobSha": "1255f72e87587a520d6be0e96e06e4e8b0580027",
+            "treeGitBlobSha": "1255f72e87587a520d6be0e96e06e4e8b0580027",
+            "commit": "d2c2ee80dc6b9db4676b5edb57fa8d25d62d9c2a"
+          },
+          "line": 27,
+          "text": "基于三视图素材（正面 / 侧面 / 背面），用 Python + PySide6 实现，无边框透明窗口；"
+        }
+      ],
+      "image": {
+        "path": "sprites/正面.png",
+        "url": "https://github.com/RYANFFY/deepseek-dafeiyu-pet/blob/d2c2ee80dc6b9db4676b5edb57fa8d25d62d9c2a/sprites/%E6%AD%A3%E9%9D%A2.png",
+        "rawUrl": "https://raw.githubusercontent.com/RYANFFY/deepseek-dafeiyu-pet/d2c2ee80dc6b9db4676b5edb57fa8d25d62d9c2a/sprites/%E6%AD%A3%E9%9D%A2.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-09T13:12:29.557Z",
+        "bytes": 152590,
+        "sha256": "d2960fb24e13222b64467cd82e594bbe755bde15121677fcbd873f48bb0e0812",
+        "gitBlobSha": "6613f9afe2a7267abbb3236033bcf11f471d7b0b",
+        "treeGitBlobSha": "6613f9afe2a7267abbb3236033bcf11f471d7b0b",
+        "commit": "d2c2ee80dc6b9db4676b5edb57fa8d25d62d9c2a",
+        "width": 255,
+        "height": 340,
+        "format": "png"
+      },
+      "processing": "Verified the pinned Git blob and decoded image dimensions. The referenced file remains unmodified."
+    },
+    {
+      "id": "yunxi-gemini-antigravity-companion",
+      "publication": "https://github.com/YunXi0305/gemini-desktop-pet/blob/c065be6e8c217e2f1a1684aa2963dbdb9178c2c1/README.md",
+      "publisher": "YunXi0305",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-25/yunxi-gemini-antigravity-companion.json",
+        "sha256": "19b2f453bd40ed6458891e3ac0b0e54fd69c75a581ee4f264a931361ee30e29e",
+        "kind": "browser-metadata-extract"
+      },
+      "artworkTerms": {
+        "zh": "代码项目 MIT，README 单列立绘和音效归原作者所有，限个人学习与开源陪伴用途；逐件原作者仍待核。",
+        "en": "MIT project; README reserves portrait/audio rights to their respective creators for personal learning and open companion use. Artwork-specific authors remain unverified.",
+        "ja": "プロジェクト MIT。立ち絵・音声は各作者の権利とし、個人学習・オープンな陪伴用途と記載。画像別作者は未確認。"
+      },
+      "kind": "project-preview",
+      "context": "The pinned README names idle.png as the standing pose. It reserves the artwork and audio rights to their respective creators and describes personal learning and companion use. The artist’s name is unverified.",
+      "document": {
+        "path": "README.md",
+        "url": "https://github.com/YunXi0305/gemini-desktop-pet/blob/c065be6e8c217e2f1a1684aa2963dbdb9178c2c1/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/YunXi0305/gemini-desktop-pet/c065be6e8c217e2f1a1684aa2963dbdb9178c2c1/README.md",
+        "httpStatus": 200,
+        "observedAt": "2026-12-09T13:12:28.874Z",
+        "bytes": 7139,
+        "sha256": "063e2cf51a0e2d838553208293fdd781e600d9d57aad26e198253b6c39ed247a",
+        "gitBlobSha": "0845f0c39d14c9dfa4df12bff6b0f6bff8dac73f",
+        "treeGitBlobSha": "0845f0c39d14c9dfa4df12bff6b0f6bff8dac73f",
+        "commit": "c065be6e8c217e2f1a1684aa2963dbdb9178c2c1",
+        "gitBlob": "0845f0c39d14c9dfa4df12bff6b0f6bff8dac73f"
+      },
+      "readme": {
+        "path": "README.md",
+        "url": "https://github.com/YunXi0305/gemini-desktop-pet/blob/c065be6e8c217e2f1a1684aa2963dbdb9178c2c1/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/YunXi0305/gemini-desktop-pet/c065be6e8c217e2f1a1684aa2963dbdb9178c2c1/README.md",
+        "httpStatus": 200,
+        "observedAt": "2026-12-09T13:12:28.874Z",
+        "bytes": 7139,
+        "sha256": "063e2cf51a0e2d838553208293fdd781e600d9d57aad26e198253b6c39ed247a",
+        "gitBlobSha": "0845f0c39d14c9dfa4df12bff6b0f6bff8dac73f",
+        "treeGitBlobSha": "0845f0c39d14c9dfa4df12bff6b0f6bff8dac73f",
+        "commit": "c065be6e8c217e2f1a1684aa2963dbdb9178c2c1"
+      },
+      "declarations": [
+        {
+          "file": {
+            "path": "README.md",
+            "url": "https://github.com/YunXi0305/gemini-desktop-pet/blob/c065be6e8c217e2f1a1684aa2963dbdb9178c2c1/README.md",
+            "rawUrl": "https://raw.githubusercontent.com/YunXi0305/gemini-desktop-pet/c065be6e8c217e2f1a1684aa2963dbdb9178c2c1/README.md",
+            "httpStatus": 200,
+            "observedAt": "2026-12-09T13:12:28.874Z",
+            "bytes": 7139,
+            "sha256": "063e2cf51a0e2d838553208293fdd781e600d9d57aad26e198253b6c39ed247a",
+            "gitBlobSha": "0845f0c39d14c9dfa4df12bff6b0f6bff8dac73f",
+            "treeGitBlobSha": "0845f0c39d14c9dfa4df12bff6b0f6bff8dac73f",
+            "commit": "c065be6e8c217e2f1a1684aa2963dbdb9178c2c1"
+          },
+          "line": 120,
+          "text": "│   ├── idle.png        # 端庄温柔站立形态"
+        },
+        {
+          "file": {
+            "path": "README.md",
+            "url": "https://github.com/YunXi0305/gemini-desktop-pet/blob/c065be6e8c217e2f1a1684aa2963dbdb9178c2c1/README.md",
+            "rawUrl": "https://raw.githubusercontent.com/YunXi0305/gemini-desktop-pet/c065be6e8c217e2f1a1684aa2963dbdb9178c2c1/README.md",
+            "httpStatus": 200,
+            "observedAt": "2026-12-09T13:12:28.874Z",
+            "bytes": 7139,
+            "sha256": "063e2cf51a0e2d838553208293fdd781e600d9d57aad26e198253b6c39ed247a",
+            "gitBlobSha": "0845f0c39d14c9dfa4df12bff6b0f6bff8dac73f",
+            "treeGitBlobSha": "0845f0c39d14c9dfa4df12bff6b0f6bff8dac73f",
+            "commit": "c065be6e8c217e2f1a1684aa2963dbdb9178c2c1"
+          },
+          "line": 143,
+          "text": "本项目基于 [MIT License](LICENSE) 开源发布。立绘与音效素材版权归原作者所有，仅供个人学习与开源陪伴使用。"
+        }
+      ],
+      "image": {
+        "path": "assets/idle.png",
+        "url": "https://github.com/YunXi0305/gemini-desktop-pet/blob/c065be6e8c217e2f1a1684aa2963dbdb9178c2c1/assets/idle.png",
+        "rawUrl": "https://raw.githubusercontent.com/YunXi0305/gemini-desktop-pet/c065be6e8c217e2f1a1684aa2963dbdb9178c2c1/assets/idle.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-09T13:12:31.824Z",
+        "bytes": 1139261,
+        "sha256": "2ed8a901d4fee470df2b11465f7b55c10d4ccf822023b115556f888b0022e53a",
+        "gitBlobSha": "2df4290f17a5ffacf9ded297c00baeb9bad1f7ed",
+        "treeGitBlobSha": "2df4290f17a5ffacf9ded297c00baeb9bad1f7ed",
+        "commit": "c065be6e8c217e2f1a1684aa2963dbdb9178c2c1",
+        "width": 764,
+        "height": 1024,
+        "format": "png"
+      },
+      "processing": "Verified the pinned Git blob and decoded image dimensions. The referenced file remains unmodified."
+    },
+    {
+      "id": "hhhzxyhhh-kimi-blue-ball-pet",
+      "publication": "https://github.com/hhhzxyhhh/kimi-desktop-pet/blob/6ef7f1b03254b63e21221edcf728cc34ed55dafc/README.md",
+      "publisher": "hhhzxyhhh",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-25/hhhzxyhhh-kimi-blue-ball-pet.json",
+        "sha256": "c193ac1a964f28d7f3c66df85862a02d8aca0ef05bbcc52db9eed4dc8b9eeb91",
+        "kind": "browser-metadata-extract"
+      },
+      "artworkTerms": {
+        "zh": "固定版 README 声明非官方粉丝作品，未找到仓库许可证文件；仅链接原项目。",
+        "en": "Pinned README identifies it as unofficial fan work. No repository license file found; links only.",
+        "ja": "固定 README は非公式ファン作品と明記。リポジトリの許可ファイル未確認。出典のみ掲載。"
+      },
+      "kind": "project-icon",
+      "context": "The project build uses the packaged blue ball application icon. The pinned README documents the SVG-to-raster icon step. The project describes itself as a fan work.",
+      "document": {
+        "path": "package.json",
+        "url": "https://github.com/hhhzxyhhh/kimi-desktop-pet/blob/6ef7f1b03254b63e21221edcf728cc34ed55dafc/package.json",
+        "rawUrl": "https://raw.githubusercontent.com/hhhzxyhhh/kimi-desktop-pet/6ef7f1b03254b63e21221edcf728cc34ed55dafc/package.json",
+        "httpStatus": 200,
+        "observedAt": "2026-12-09T13:12:29.094Z",
+        "bytes": 1068,
+        "sha256": "7ac1a78839ff4df485a6384aedfec697e7ad3c56e38659d0da26e57103aa0f27",
+        "gitBlobSha": "4560239dda0f870c54da36643f9a1dd55eadfb75",
+        "treeGitBlobSha": "4560239dda0f870c54da36643f9a1dd55eadfb75",
+        "commit": "6ef7f1b03254b63e21221edcf728cc34ed55dafc",
+        "gitBlob": "4560239dda0f870c54da36643f9a1dd55eadfb75"
+      },
+      "readme": {
+        "path": "README.md",
+        "url": "https://github.com/hhhzxyhhh/kimi-desktop-pet/blob/6ef7f1b03254b63e21221edcf728cc34ed55dafc/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/hhhzxyhhh/kimi-desktop-pet/6ef7f1b03254b63e21221edcf728cc34ed55dafc/README.md",
+        "httpStatus": 200,
+        "observedAt": "2026-12-09T13:12:28.059Z",
+        "bytes": 9933,
+        "sha256": "f31c07214271f432375f05c4cd84328b51ad716c2edace8ac682688462efecdf",
+        "gitBlobSha": "c22b7e7088cfa4c15faff79cc9fdde23a5abee73",
+        "treeGitBlobSha": "c22b7e7088cfa4c15faff79cc9fdde23a5abee73",
+        "commit": "6ef7f1b03254b63e21221edcf728cc34ed55dafc"
+      },
+      "declaration": {
+        "field": "build.mac.icon",
+        "value": "assets/icon.png",
+        "alsoUsedBy": "build.win.icon"
+      },
+      "declarations": [
+        {
+          "file": {
+            "path": "README.md",
+            "url": "https://github.com/hhhzxyhhh/kimi-desktop-pet/blob/6ef7f1b03254b63e21221edcf728cc34ed55dafc/README.md",
+            "rawUrl": "https://raw.githubusercontent.com/hhhzxyhhh/kimi-desktop-pet/6ef7f1b03254b63e21221edcf728cc34ed55dafc/README.md",
+            "httpStatus": 200,
+            "observedAt": "2026-12-09T13:12:28.059Z",
+            "bytes": 9933,
+            "sha256": "f31c07214271f432375f05c4cd84328b51ad716c2edace8ac682688462efecdf",
+            "gitBlobSha": "c22b7e7088cfa4c15faff79cc9fdde23a5abee73",
+            "treeGitBlobSha": "c22b7e7088cfa4c15faff79cc9fdde23a5abee73",
+            "commit": "6ef7f1b03254b63e21221edcf728cc34ed55dafc"
+          },
+          "line": 119,
+          "text": "| `gen-icon.cjs` | 图标生成（从 SVG 离屏栅格化出 `assets/`） |"
+        }
+      ],
+      "image": {
+        "path": "assets/icon.png",
+        "url": "https://github.com/hhhzxyhhh/kimi-desktop-pet/blob/6ef7f1b03254b63e21221edcf728cc34ed55dafc/assets/icon.png",
+        "rawUrl": "https://raw.githubusercontent.com/hhhzxyhhh/kimi-desktop-pet/6ef7f1b03254b63e21221edcf728cc34ed55dafc/assets/icon.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-09T13:12:28.707Z",
+        "bytes": 55218,
+        "sha256": "12707b15924f198b2289befcfc405c0aed124355d712fe8d70d20ef1b4171912",
+        "gitBlobSha": "88f6c96ebf8e5eac1f09d50afd0cf2acf26626e9",
+        "treeGitBlobSha": "88f6c96ebf8e5eac1f09d50afd0cf2acf26626e9",
+        "commit": "6ef7f1b03254b63e21221edcf728cc34ed55dafc",
+        "width": 512,
+        "height": 512,
+        "format": "png"
+      },
+      "processing": "Verified the pinned Git blob and decoded image dimensions. The referenced file remains unmodified."
+    },
+    {
+      "id": "c2006l-dafeiyu-local-companion",
+      "publication": "https://github.com/C2006L/dafeiyu/blob/7ca2bb30f977e01c52198e27cff1e9264c92c755/README.md",
+      "publisher": "C2006L",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-27/c2006l-dafeiyu-local-companion.json",
+        "sha256": "65ccfdba9ee1b63548abf892541af0e9df4d2980efe3d20f5090437a3c25f247",
+        "kind": "browser-metadata-extract"
+      },
+      "artworkTerms": {
+        "zh": "仓库和随附上游代码包含 MIT 许可。README 说明角色和台词源自社区二创，记录固定来源文档。",
+        "en": "Repository and bundled upstream code include MIT licenses. The README credits community art and lines; the atlas links the pinned source documentation.",
+        "ja": "リポジトリと同梱上流コードに MIT を収録。README は画像と台詞をコミュニティ作品に帰属させ、図鑑は固定版文書を案内。"
+      },
+      "kind": "project-preview",
+      "context": "This screenshot comes from the upstream PC2005-cloud/dsh-pet documentation as bundled at the local companion’s pinned commit. The shipping project identifies that subtree as vendored. The precise upstream commit is unconfirmed. The screenshot is labeled as a bundled upstream demonstration.",
+      "document": {
+        "path": "dsh-pet-ref/README.md",
+        "url": "https://github.com/C2006L/dafeiyu/blob/7ca2bb30f977e01c52198e27cff1e9264c92c755/dsh-pet-ref/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/C2006L/dafeiyu/7ca2bb30f977e01c52198e27cff1e9264c92c755/dsh-pet-ref/README.md",
+        "httpStatus": 200,
+        "observedAt": "2026-12-09T13:12:30.038Z",
+        "bytes": 40466,
+        "sha256": "a9cecd32b1f8f3465d4e23cc782ad785788148c0417cf003277f99ccb801527c",
+        "gitBlobSha": "9e15f321f5865747884b3da9f038eb098ff2b2b5",
+        "treeGitBlobSha": "9e15f321f5865747884b3da9f038eb098ff2b2b5",
+        "commit": "7ca2bb30f977e01c52198e27cff1e9264c92c755",
+        "gitBlob": "9e15f321f5865747884b3da9f038eb098ff2b2b5"
+      },
+      "readme": {
+        "path": "README.md",
+        "url": "https://github.com/C2006L/dafeiyu/blob/7ca2bb30f977e01c52198e27cff1e9264c92c755/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/C2006L/dafeiyu/7ca2bb30f977e01c52198e27cff1e9264c92c755/README.md",
+        "httpStatus": 200,
+        "observedAt": "2026-12-09T13:12:28.278Z",
+        "bytes": 17835,
+        "sha256": "bc2794d03d96d2e07aa8a3fa556374b57705f075a432b3cf49f9b3bbb8229b6c",
+        "gitBlobSha": "665ca435b01a131d950e877fa74432be05778c55",
+        "treeGitBlobSha": "665ca435b01a131d950e877fa74432be05778c55",
+        "commit": "7ca2bb30f977e01c52198e27cff1e9264c92c755"
+      },
+      "declarations": [
+        {
+          "file": {
+            "path": "dsh-pet-ref/README.md",
+            "url": "https://github.com/C2006L/dafeiyu/blob/7ca2bb30f977e01c52198e27cff1e9264c92c755/dsh-pet-ref/README.md",
+            "rawUrl": "https://raw.githubusercontent.com/C2006L/dafeiyu/7ca2bb30f977e01c52198e27cff1e9264c92c755/dsh-pet-ref/README.md",
+            "httpStatus": 200,
+            "observedAt": "2026-12-09T13:12:30.038Z",
+            "bytes": 40466,
+            "sha256": "a9cecd32b1f8f3465d4e23cc782ad785788148c0417cf003277f99ccb801527c",
+            "gitBlobSha": "9e15f321f5865747884b3da9f038eb098ff2b2b5",
+            "treeGitBlobSha": "9e15f321f5865747884b3da9f038eb098ff2b2b5",
+            "commit": "7ca2bb30f977e01c52198e27cff1e9264c92c755"
+          },
+          "line": 228,
+          "text": "<img src=\"assets/screenshots/dsh-pet-running-1.png\" width=\"380\" alt=\"dsh-pet 运行效果 1\" title=\"dsh-pet 运行效果 1\">"
+        },
+        {
+          "file": {
+            "path": "README.md",
+            "url": "https://github.com/C2006L/dafeiyu/blob/7ca2bb30f977e01c52198e27cff1e9264c92c755/README.md",
+            "rawUrl": "https://raw.githubusercontent.com/C2006L/dafeiyu/7ca2bb30f977e01c52198e27cff1e9264c92c755/README.md",
+            "httpStatus": 200,
+            "observedAt": "2026-12-09T13:12:28.278Z",
+            "bytes": 17835,
+            "sha256": "bc2794d03d96d2e07aa8a3fa556374b57705f075a432b3cf49f9b3bbb8229b6c",
+            "gitBlobSha": "665ca435b01a131d950e877fa74432be05778c55",
+            "treeGitBlobSha": "665ca435b01a131d950e877fa74432be05778c55",
+            "commit": "7ca2bb30f977e01c52198e27cff1e9264c92c755"
+          },
+          "line": 100,
+          "text": "第二版代码位于 `dsh-pet-ref/`，是上游项目 [PC2005-cloud/dsh-pet](https://github.com/PC2005-cloud/dsh-pet) 的**整仓拷贝（vendored）**，本地定制版本为 **0.2.12**（见 `dsh-pet-ref/dsh-pet/package.json`）。"
+        }
+      ],
+      "image": {
+        "path": "dsh-pet-ref/assets/screenshots/dsh-pet-running-1.png",
+        "url": "https://github.com/C2006L/dafeiyu/blob/7ca2bb30f977e01c52198e27cff1e9264c92c755/dsh-pet-ref/assets/screenshots/dsh-pet-running-1.png",
+        "rawUrl": "https://raw.githubusercontent.com/C2006L/dafeiyu/7ca2bb30f977e01c52198e27cff1e9264c92c755/dsh-pet-ref/assets/screenshots/dsh-pet-running-1.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-09T13:12:29.642Z",
+        "bytes": 352712,
+        "sha256": "2b101f3bcf23988fcbfc591085c56e6aa9dbbfa047418cb5c7ce06da623e7b42",
+        "gitBlobSha": "d2d18227cfafe374217c169fb891834b679de2e6",
+        "treeGitBlobSha": "d2d18227cfafe374217c169fb891834b679de2e6",
+        "commit": "7ca2bb30f977e01c52198e27cff1e9264c92c755",
+        "width": 2492,
+        "height": 1415,
+        "format": "png"
+      },
+      "processing": "Verified the pinned Git blob and decoded image dimensions. The referenced file remains unmodified."
+    }
+  ]
+}
