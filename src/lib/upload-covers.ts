@@ -36,6 +36,7 @@ const projectPreviewLabels = {
   'github-readme-image': 'projectPreview',
   'github-release-image': 'coverFile',
   'creator-published-demo': 'projectPreview',
+  'creator-article-cover': 'creatorArticleCover',
   'creator-published-opening-artwork': 'projectPreview',
   'host-published-idle-animation': 'projectPreview',
   'github-linked-theme-preview': 'projectPreview',

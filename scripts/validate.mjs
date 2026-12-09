@@ -529,7 +529,7 @@ for (const cover of uploadCovers.githubCovers) {
       const blobRoot=`https://github.com/${repository}/blob/${commit}/`;
       const packageIcon=/^(?:[\w-]+\/)*package\.json$/.test(document?.path) &&
         ['build.mac.icon','build.win.icon','exports./icon'].includes(declaration?.field);
-      const pluginIcon=document?.path==='plugin.json' && declaration?.field==='logo';
+      const pluginIcon=document?.path==='plugin.json' && ['logo','icon'].includes(declaration?.field);
       const declaredIcon=icon && (packageIcon || pluginIcon) &&
         typeof declaration.value==='string' && URL.canParse(declaration.value,document.rawUrl) &&
         new URL(declaration.value,document.rawUrl).href===cover.imageUrl;
@@ -1171,6 +1171,29 @@ async function matchesProjectPublication(cover, record) {
       /^https:\/\/assets\.st-note\.com\/production\/uploads\/images\/\d+\/picture_pc_[a-f0-9]+\.gif$/.test(cover.imageUrl);
   }
 
+  if (cover.sourceKind==='creator-article-cover') {
+    const article=recordsByUrl.get(cover.sourceUrl);
+    const registered=uploadCovers.noteCovers.find(row=>row.publication===cover.sourceUrl);
+    const {document,image,earlierEvidence}=source;
+    if (evidence.method!=='isolated-headless-google-chrome' || evidence.usage!=='external-link-only' ||
+        cover.sourceRole!=='creator-publication' || cover.publisher!==record.publisher || article?.publisher!==record.publisher ||
+        !registered || !noteImage.test(cover.imageUrl) ||
+        earlierEvidence?.path!==record.evidence.path || earlierEvidence.sha256!==record.evidence.sha256 ||
+        document.url!==article.url || document.canonical!==article.url || document.finalUrl!==article.url ||
+        document.httpStatus!==cover.httpStatus || document.observedAt!==cover.observedAt ||
+        !document.links?.some(link=>link.href===record.url && link.text.trim()) ||
+        document.shareImage!==registered.shareImage || document.headerImage!==registered.headerImage ||
+        document.sha256!==registered.htmlSha256 || image.finalUrl!==registered.imageUrl ||
+        image.httpStatus!==cover.imageHttpStatus || image.observedAt!==cover.imageObservedAt ||
+        !['imageUrl','imageObservedAt','imageHttpStatus','sha256','width','height','bytes'].every(key=>registered[key]===cover[key]) ||
+        image.width!==cover.width || image.height!==cover.height) return false;
+
+    const [projectEvidence,articleEvidence]=await Promise.all([readEvidence(record.evidence,resourceRoot),readEvidence(article.evidence,resourceRoot)]);
+    return articleEvidence.creator===registered.publisherUrl && articleEvidence.linkedInteractivePage?.url===record.url &&
+      projectEvidence.pages?.some(page=>page.post===article.url && page.url===record.url) &&
+      articleEvidence.artwork?.some(artwork=>artwork.url===image.url && artwork.sha256===image.sha256 && artwork.bytes===image.bytes);
+  }
+
   if (cover.sourceKind==='github-linked-theme-preview') {
     const catalog=cover.sourceUrl.match(/^https:\/\/github\.com\/([\w.-]+\/[\w.-]+)\/blob\/([a-f0-9]{40})\/catalog-v1\.json$/);
     const slug=source.theme?.id;
@@ -1270,7 +1293,7 @@ for (const cover of uploadCovers.projectExternalPreviews) {
         throw new Error('Model cover differs from the retained creator distribution video: '+cover.publication);
       }
     }
-  } else if (['publisher-article-image','publisher-release-cover','publisher-model-preview','pixiv-publisher-preview','creator-video-cover','collection-video-cover','bilibili-season-cover','archive-publication-image','pinned-gallery-image','direct-artwork-file','itch-page','github-readme-image','github-release-image','creator-published-demo',
+  } else if (['publisher-article-image','publisher-release-cover','publisher-model-preview','pixiv-publisher-preview','creator-video-cover','collection-video-cover','bilibili-season-cover','archive-publication-image','pinned-gallery-image','direct-artwork-file','itch-page','github-readme-image','github-release-image','creator-published-demo','creator-article-cover',
       'creator-published-opening-artwork','host-published-idle-animation','github-linked-theme-preview','upstream-model-cover',
       'indexed-archive-sticker','pinned-project-artwork','generated-project-artwork'].includes(cover.sourceKind)) {
     if (!await matchesProjectPublication(cover,record)) {

@@ -299,6 +299,7 @@ try{
   }
   const publicationImageLabels={
     'publisher-article-image':{zh:'发布配图',en:'Publication image',ja:'公開記事の画像'},
+    'creator-article-cover':{zh:'作者文章封面',en:'Creator’s article cover',ja:'作者記事のカバー'},
     'publisher-release-cover':{zh:'发行封面',en:'Release cover',ja:'リリースのジャケット'},
     'publisher-model-preview':{zh:'项目预览',en:'Project preview',ja:'プロジェクトのプレビュー'},
     'pixiv-publisher-preview':{zh:'Pixiv 预览文件',en:'Pixiv preview file',ja:'Pixiv プレビュー画像ファイル'},

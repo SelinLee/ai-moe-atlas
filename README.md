@@ -664,6 +664,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 
 为五个已收录项目补齐配图链接，包括两款大肥鱼桌宠的待机和正面图、Gemini 桌宠立绘、Kimi 蓝球应用图标，以及本地鲸鱼娘桌宠所附的上游运行截图。 [配图出处与核验](content/research/2026-12-09/pinned-desktop-project-previews.json)
 
+《推し庭》的条目补上作者文章封面，Orbit 鲸鱼娘插件和小克手机遥控补上固定版本的项目图标。 [《推し庭》](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#kawamura-yoshida-oshi-niwa) · [Orbit 鲸鱼娘插件](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#orbit-dsh-whale-companion-bridge) · [小克手机遥控](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#nikaicheng-xiaoke-desktop-pet) · [封面与图标出处](content/research/2026-12-09/oshi-niwa-and-pet-icon-credits.json)
+
 为两个已收录出处补上原图链接。CrossPet 的立绘授权条目可查看含 GLM 黑狐女仆的五人合照。咩咩条目可打开 MK-21 与咩咩发布的 CC BY 4.0 角色设定图。 [CrossPet 立绘授权](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#crosspet-artwork-terms) · [咩咩原作出处](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#mk21-muse-miemie-original) · [配图与授权核验](content/research/2026-12-09/crosspet-and-miemie-source-artwork.json)
 
 Deepy 的素材说明已补上固定版本的帧数据链接，核对了 20 组 42 × 30 像素动画。 [Deepy 帧数据核验](content/research/2026-12-09/deepy-pinned-frame-data.json)

@@ -664,6 +664,8 @@ ZipZipPipe の追加作品集と Gemini Pro ver1.00 に Pixiv プレビュー画
 
 収録済みの5プロジェクトに画像リンクを追加。大きな魚のデスクトップペット2件の待機・正面画像、Gemini ペットの立ち絵、Kimi の青い球のアプリアイコン、ローカル版クジラ娘に同梱された上流プロジェクトの動作画面を掲載。 [画像の出典と確認記録](content/research/2026-12-09/pinned-desktop-project-previews.json)
 
+推し庭に作者記事のカバーへのリンクを追加。Orbit クジラ娘プラグインと小克のスマートフォン用リモコンには、固定コミットのアイコンへのリンクを追加。 [推し庭](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#kawamura-yoshida-oshi-niwa) · [Orbit クジラ娘プラグイン](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#orbit-dsh-whale-companion-bridge) · [小克のスマートフォン用リモコン](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#nikaicheng-xiaoke-desktop-pet) · [カバーとアイコンの出典](content/research/2026-12-09/oshi-niwa-and-pet-icon-credits.json)
+
 収録済みの出典2件に公開画像へのリンクを追加。CrossPet のクレジット項目から GLM の黒狐メイドを含む5人の集合画像を、咩咩の出典項目から MK-21 と咩咩が CC BY 4.0 で公開した設定画を確認できます。 [CrossPet の立ち絵利用条件](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#crosspet-artwork-terms) · [咩咩の原作出典](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#mk21-muse-miemie-original) · [画像と許諾の確認記録](content/research/2026-12-09/crosspet-and-miemie-source-artwork.json)
 
 Deepy の出典項目に42×30ピクセルのアニメーション20種を収めた固定版フレームデータへのリンクを追加。 [Deepy フレームデータの確認記録](content/research/2026-12-09/deepy-pinned-frame-data.json)
