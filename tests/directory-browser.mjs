@@ -19,11 +19,27 @@ try {
   const page = await browser.newPage({viewport:{width:390,height:844}});
   await page.addInitScript(() => {
     const value = sessionStorage.getItem('home-test-random');
-    if (value !== null) Math.random = () => Number(value);
+    if (value === null) return;
+
+    Math.random = () => Number(value);
+    const observer = new MutationObserver(changes => {
+      if (changes.some(change => change.removedNodes.length && change.addedNodes.length &&
+        change.target.matches?.('[data-home-shelf="recent"] .feed-grid'))) {
+        document.documentElement.dataset.homeTestDrawn = 'true';
+        observer.disconnect();
+      }
+    });
+    observer.observe(document, {childList:true, subtree:true});
   });
   const readShelves = () => page.locator('.home-channels section').evaluateAll(sections =>
     Object.fromEntries(sections.map(section => [section.dataset.homeShelf ?? section.id,
       [...section.querySelectorAll('.directory-entry')].map(a => a.href)])));
+  const drawShelves = async seed => {
+    await page.evaluate(value => sessionStorage.setItem('home-test-random', value), seed);
+    await page.reload({waitUntil:'domcontentloaded'});
+    await page.waitForFunction(() => document.documentElement.dataset.homeTestDrawn === 'true');
+    return readShelves();
+  };
   for (const lang of ['zh','en','ja']) {
     const root = `${origin}/${lang}`;
     await page.goto(root + '/');
@@ -42,20 +58,14 @@ try {
     assert.notEqual(light, dark);
     await theme.selectOption('light');
     assert.equal(await surface(), light);
-    await page.evaluate(() => sessionStorage.setItem('home-test-random', '0'));
-    await page.reload({waitUntil:'networkidle'});
-    const firstDraw = await readShelves();
-    await page.evaluate(() => sessionStorage.setItem('home-test-random', '0.999999'));
-    await page.reload({waitUntil:'networkidle'});
-    const secondDraw = await readShelves();
+    const firstDraw = await drawShelves('0');
+    const secondDraw = await drawShelves('0.999999');
     const samePicks = (left, right) => left.length === right.length && left.every(url => right.includes(url));
     let extraDraw;
     if (Object.entries(secondDraw).some(([shelf, links]) =>
       !['chibi', 'identities'].includes(shelf) && samePicks(links, firstDraw[shelf]))) {
       // Author diversity can keep the same cards in the first two draws.
-      await page.evaluate(() => sessionStorage.setItem('home-test-random', '0.5'));
-      await page.reload({waitUntil:'networkidle'});
-      extraDraw = await readShelves();
+      extraDraw = await drawShelves('0.5');
     }
     await page.evaluate(() => sessionStorage.removeItem('home-test-random'));
     assert.deepEqual(Object.keys(secondDraw), ['recent', 'interactive', 'characters', 'animation', 'songs', 'comics',
