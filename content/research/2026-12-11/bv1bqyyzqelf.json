@@ -1,0 +1,50 @@
+{
+  "url": "https://www.bilibili.com/video/BV1BQyYzQELF/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:04:38.617Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1BQyYzQELF",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1BQyYzQELF",
+    "title": "小小狐是好狐狐！",
+    "owner": {
+      "name": "白长鲸家的日常",
+      "mid": 3546893565036586
+    },
+    "pubdate": 1795270847,
+    "duration": 16
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Kimi%E5%A8%98%20GLM%20%E5%B0%8F%E7%8B%90%E7%8B%B8%20%E5%8A%A8%E7%94%BB&order=click",
+    "observedAt": "2026-12-11T09:01:31.100Z",
+    "httpStatus": 200,
+    "htmlSha256": "36bb27458ae204ea5914d0deb71d5af40c89fc8449f530f568679633e53ad0bc",
+    "indexedTitle": "小小狐是好狐狐！",
+    "indexedPublisher": "白长鲸家的日常"
+  },
+  "sourceSha256": "9e7214b5b6176d7acbefa21d5b9caaef6401a8f96e6386a019fdd2db51e1a3d5",
+  "descriptionSha256": "e99b7dd44d1763e05f4accacd7e13a8a67a887c274ffe489018774cea5421524",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    },
+    {
+      "publisherId": 23315338,
+      "name": "这个刀子真甜"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/7426981f07e896ddb8e253c7c4b9ed3ca318fe46.jpg",
+    "observedAt": "2026-12-11T09:04:40.049Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 701993,
+    "sha256": "5a171349c534ba6d0d6354cde4cd6abbca32899d1f133ca57c520616d2d10cee"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

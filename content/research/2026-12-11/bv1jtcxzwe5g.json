@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1JtCxzwE5g/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:04:07.192Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1JtCxzwE5g",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1JtCxzwE5g",
+    "title": "大肥鱼做蛋炒饭 肥鱼厨房",
+    "owner": {
+      "name": "不幼稚的小鱼鱼",
+      "mid": 3493124865264164
+    },
+    "pubdate": 1796975650,
+    "duration": 61
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T09:01:14.857Z",
+    "httpStatus": 200,
+    "htmlSha256": "b2dbf7142c96c480fb04237b262008f13b10f14000edb284cd3c58c4c183a8f6",
+    "indexedTitle": "大肥鱼做蛋炒饭 肥鱼厨房",
+    "indexedPublisher": "不幼稚的小鱼鱼"
+  },
+  "sourceSha256": "62bd2f13db2be0c0619615af5ca68f02c2a1fd844903ca881d9936d27dc79ea1",
+  "descriptionSha256": "28a4bfc383f5fb4820e37bcc6fee65e4cba9a670032dd3c0064c79dfff950854",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/b8f749346a2ba7de69dbe40b8bc1f1358846f7f7.png",
+    "observedAt": "2026-12-11T09:04:10.906Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "png",
+    "usable": true,
+    "bytes": 991218,
+    "sha256": "06acda4b89a56e97010e5a7b9b8ac23096fbc9a582cbbf59ca88f28eca11ac90"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

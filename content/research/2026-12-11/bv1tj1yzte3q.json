@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1tJ1yzTE3Q/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:04:26.301Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tJ1yzTE3Q",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1tJ1yzTE3Q",
+    "title": "千问娘被官方认领了，我还没有",
+    "owner": {
+      "name": "大肥鱼不是肥鱼",
+      "mid": 3493122268989739
+    },
+    "pubdate": 1795958432,
+    "duration": 56
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%8D%83%E9%97%AE%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E6%A1%8C%E5%AE%A0&order=pubdate",
+    "observedAt": "2026-12-11T09:01:22.376Z",
+    "httpStatus": 200,
+    "htmlSha256": "d04d227799bd6aacc16a251b0ef1d99321f0657230b7b96e1e98cd23bb187293",
+    "indexedTitle": "千问娘被官方认领了，我还没有",
+    "indexedPublisher": "大肥鱼不是肥鱼"
+  },
+  "sourceSha256": "439671a2abf4d44fd853e80067cb0737e52c4b2fa5d1dcdbc602f9c8c29a7f14",
+  "descriptionSha256": "86e370bf37379da55bbf24eeb38d82038c7bd0b80123d13300df1f9454f352e8",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/2da198ace8ba6a31976754114a57ae924c51aaf8.png",
+    "observedAt": "2026-12-11T09:04:27.134Z",
+    "httpStatus": 200,
+    "width": 1146,
+    "height": 717,
+    "format": "png",
+    "usable": true,
+    "bytes": 584085,
+    "sha256": "7caa9de6a9bad5e2e0cfafa1c22eb6e3f9895543ff8c6189f1f41985024feb4c"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

@@ -1,0 +1,46 @@
+{
+  "url": "https://www.bilibili.com/video/BV1bgk9zWENM/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:04:32.504Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bgk9zWENM",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1bgk9zWENM",
+    "title": "【Gemini】把猫薄荷拉满会发生什么？",
+    "owner": {
+      "name": "Gemini运行中",
+      "mid": 1121378877
+    },
+    "pubdate": 1796662619,
+    "duration": 20
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Gemini%E7%8C%AB%E5%A8%98%20%E6%89%8B%E4%B9%A6&order=pubdate",
+    "observedAt": "2026-12-11T09:01:26.931Z",
+    "httpStatus": 200,
+    "htmlSha256": "fa17e474302c7a2ebd918cac4f8eb6821842cfff5233a4850a87b5b19597e136",
+    "indexedTitle": "【Gemini】把猫薄荷拉满会发生什么？",
+    "indexedPublisher": "Gemini运行中"
+  },
+  "sourceSha256": "9fb2581325d43beab6843344512ce9243ed41ab08a84cfd76dcea8fc8b96daf0",
+  "descriptionSha256": "06a743394df16e8ab0e667a8b76517c0bf2270a846cd998afcd6890a25033b00",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 25361968,
+      "name": "烤肉玉米卷"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/10273a41efb722487b6fe13b77df4d0195162f19.png",
+    "observedAt": "2026-12-11T09:04:33.461Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "png",
+    "usable": true,
+    "bytes": 857525,
+    "sha256": "9105fab5c243494733e94a5c26f45d2ddfc23afb64baa79a8af991bf7c6710ed"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

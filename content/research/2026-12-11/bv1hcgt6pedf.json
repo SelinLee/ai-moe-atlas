@@ -1,0 +1,47 @@
+{
+  "url": "https://www.bilibili.com/video/BV1HCgT6pEDF/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:04:55.035Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1HCgT6pEDF",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1HCgT6pEDF",
+    "title": "【ds开源桌宠】蓝色大肥鱼！我允许你偷懒了吗？做个桌宠监督自己工作吧！",
+    "owner": {
+      "name": "栩栩如枫",
+      "mid": 340229442
+    },
+    "pubdate": 1786735023,
+    "duration": 65
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=DeepSeek%20%E6%A1%8C%E5%AE%A0%20%E6%8F%92%E4%BB%B6%20%E6%BC%94%E7%A4%BA&order=click",
+    "observedAt": "2026-12-11T09:01:39.484Z",
+    "httpStatus": 200,
+    "htmlSha256": "412b051e7ec95d0c827dfc99b1de0d6adb6ef751875346353e975147ea059962",
+    "indexedTitle": "【ds开源桌宠】蓝色大肥鱼！我允许你偷懒了吗？做个桌宠监督自己工作吧！",
+    "indexedPublisher": "栩栩如枫"
+  },
+  "sourceSha256": "7a838d2dbff80ba71fc2e04501a51099bb838c6857ae3f890431139206ea22de",
+  "descriptionSha256": "1814c6b52948f7227c459feb81caea9f6e108ab0d876f6553e323244b21bf37f",
+  "verifiedPublicReferences": [
+    {
+      "role": "linked-project-documentation",
+      "title": "wraven68/deepseek-harness-pet · README",
+      "url": "https://github.com/wraven68/deepseek-harness-pet/blob/727554719360d58c49a16d3f4a4cc736ec95b4d8/README.md"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/33d53bc22cadf4130f438ef72cc06a975ab205ba.jpg",
+    "observedAt": "2026-12-11T09:04:55.657Z",
+    "httpStatus": 200,
+    "width": 1672,
+    "height": 940,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 309050,
+    "sha256": "8cc2d492d3b2c71d66e5adcd82969643de5ee83cf8af76f0f71649c0a8223d3e"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

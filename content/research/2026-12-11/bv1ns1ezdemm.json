@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1nS1EzDEMm/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:04:42.449Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1nS1EzDEMm",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1nS1EzDEMm",
+    "title": "意气风发啊！小狐狸",
+    "owner": {
+      "name": "阿亮今年必发财",
+      "mid": 2757067
+    },
+    "pubdate": 1795711106,
+    "duration": 29
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Kimi%E5%A8%98%20GLM%20%E5%B0%8F%E7%8B%90%E7%8B%B8%20%E5%8A%A8%E7%94%BB&order=click",
+    "observedAt": "2026-12-11T09:01:31.100Z",
+    "httpStatus": 200,
+    "htmlSha256": "36bb27458ae204ea5914d0deb71d5af40c89fc8449f530f568679633e53ad0bc",
+    "indexedTitle": "意气风发啊！小狐狸",
+    "indexedPublisher": "阿亮今年必发财"
+  },
+  "sourceSha256": "1450bac15b7fbe81f7c851809850b9cc547d9d3f4f6f960dfe44703073250f49",
+  "descriptionSha256": "e0c8afb402d054ff7a9ecd06feeb520a52a3fb5b37b19c75b4294a483331d4e0",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/f86e148da3b0b59c55f39422302ef85441395c46.jpg",
+    "observedAt": "2026-12-11T09:04:43.242Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1439,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 377967,
+    "sha256": "3876786287d83f06314585310a9e7809093c80c30490c3ebcafc185fab61ebb8"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

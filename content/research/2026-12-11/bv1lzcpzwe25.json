@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1LZCPzwE25/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:04:32.502Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1LZCPzwE25",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1LZCPzwE25",
+    "title": "🐱哈基米Gemini：捡到猫耳直接跳nya~🐾",
+    "owner": {
+      "name": "银龙咕咕",
+      "mid": 3546945798801895
+    },
+    "pubdate": 1796491781,
+    "duration": 28
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Gemini%E7%8C%AB%E5%A8%98%20%E6%89%8B%E4%B9%A6&order=pubdate",
+    "observedAt": "2026-12-11T09:01:26.931Z",
+    "httpStatus": 200,
+    "htmlSha256": "fa17e474302c7a2ebd918cac4f8eb6821842cfff5233a4850a87b5b19597e136",
+    "indexedTitle": "🐱哈基米Gemini：捡到猫耳直接跳nya~🐾",
+    "indexedPublisher": "银龙咕咕"
+  },
+  "sourceSha256": "a2076149be2ba978c9f463424208ceb4b9798db92167d2684484bec3af62b798",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/b2513c6fe29ee4d42c792887f219f9b4fae67b72.jpg",
+    "observedAt": "2026-12-11T09:04:33.935Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 189683,
+    "sha256": "02aab0afbc2929b9d480a8dc6376bb25ca1ed317946a03e534ada9f098da0ba7"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1eZyYzmEvd/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:04:19.452Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1eZyYzmEvd",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1eZyYzmEvd",
+    "title": "【Claude单曲】别催，Claude 大小姐正在想！｜《Let Me Think First》动画 MV",
+    "owner": {
+      "name": "一尤Purs",
+      "mid": 15308004
+    },
+    "pubdate": 1795265977,
+    "duration": 187
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%20%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E6%89%8B%E4%B9%A6%20%E5%8E%9F%E5%88%9B&order=pubdate",
+    "observedAt": "2026-12-11T09:01:18.441Z",
+    "httpStatus": 200,
+    "htmlSha256": "754bc98c223019631ae9c5e5491f60bda2fd2f3da2d0f9fadc2f3dba6266f052",
+    "indexedTitle": "【Claude单曲】别催，Claude 大小姐正在想！｜《Let Me Think First》动画 MV",
+    "indexedPublisher": "一尤Purs"
+  },
+  "sourceSha256": "a724002d3952e2aa9a10f916547d700f7632499fefdf465f7f494c3a66ac1682",
+  "descriptionSha256": "4a0d2f8a95a166a946642cf2129e7c6c4bf34fee8b2d33696cb28e1d0219d964",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/6c48e9fcf522e7bd6c262447789efaa785f1b8c5.jpg",
+    "observedAt": "2026-12-11T09:04:20.152Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 402507,
+    "sha256": "1d79ab47b743b99c530a55919c3e163ab9f1c5a116f1edf828243d3ce85c63b7"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

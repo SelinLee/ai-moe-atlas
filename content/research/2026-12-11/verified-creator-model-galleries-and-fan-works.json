@@ -1,0 +1,621 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "baseCommit": "91e20ed43b334d37d7f4c59dfdf98d420535bc1d",
+  "likes": {
+    "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-creator-model-galleries.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "32e0aa25d2932c68c4e91cb5ca8726867b6943ea2ca2a132101ca71c8d0e1ac4"
+  },
+  "pendingEvidence": {
+    "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-release-art-and-version-history.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "2acb783e77bb13bc9854a230013c2e7570857eb77f9345341f281b57308e02e6"
+  },
+  "galleryEvidence": {
+    "path": "content/research/2026-12-11/creator-model-gallery-previews.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "c21f1948b298273759ca7aa88d6ac188fd64a2126acb1d863b951326e0b320da"
+  },
+  "modelGalleries": [
+    "muzi-emo-little-whale-vrm-release",
+    "muzi-emo-office-blue-whale-model"
+  ],
+  "discoverySources": [
+    {
+      "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+      "observedAt": "2026-12-11T09:01:14.857Z",
+      "httpStatus": 200,
+      "htmlSha256": "b2dbf7142c96c480fb04237b262008f13b10f14000edb284cd3c58c4c183a8f6"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=Claude%20%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E6%89%8B%E4%B9%A6%20%E5%8E%9F%E5%88%9B&order=pubdate",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=Claude%20%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E6%89%8B%E4%B9%A6%20%E5%8E%9F%E5%88%9B&order=pubdate",
+      "observedAt": "2026-12-11T09:01:18.441Z",
+      "httpStatus": 200,
+      "htmlSha256": "754bc98c223019631ae9c5e5491f60bda2fd2f3da2d0f9fadc2f3dba6266f052"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=%E5%8D%83%E9%97%AE%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E6%A1%8C%E5%AE%A0&order=pubdate",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=%E5%8D%83%E9%97%AE%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E6%A1%8C%E5%AE%A0&order=pubdate",
+      "observedAt": "2026-12-11T09:01:22.376Z",
+      "httpStatus": 200,
+      "htmlSha256": "d04d227799bd6aacc16a251b0ef1d99321f0657230b7b96e1e98cd23bb187293"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=Gemini%E7%8C%AB%E5%A8%98%20%E6%89%8B%E4%B9%A6&order=pubdate",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=Gemini%E7%8C%AB%E5%A8%98%20%E6%89%8B%E4%B9%A6&order=pubdate",
+      "observedAt": "2026-12-11T09:01:26.931Z",
+      "httpStatus": 200,
+      "htmlSha256": "fa17e474302c7a2ebd918cac4f8eb6821842cfff5233a4850a87b5b19597e136"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=Kimi%E5%A8%98%20GLM%20%E5%B0%8F%E7%8B%90%E7%8B%B8%20%E5%8A%A8%E7%94%BB&order=click",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=Kimi%E5%A8%98%20GLM%20%E5%B0%8F%E7%8B%90%E7%8B%B8%20%E5%8A%A8%E7%94%BB&order=click",
+      "observedAt": "2026-12-11T09:01:31.100Z",
+      "httpStatus": 200,
+      "htmlSha256": "36bb27458ae204ea5914d0deb71d5af40c89fc8449f530f568679633e53ad0bc"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=%E9%80%9A%E4%B9%89%E5%8D%83%E9%97%AE%20%E8%A7%92%E8%89%B2%E8%AE%BE%E5%AE%9A&order=click",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=%E9%80%9A%E4%B9%89%E5%8D%83%E9%97%AE%20%E8%A7%92%E8%89%B2%E8%AE%BE%E5%AE%9A&order=click",
+      "observedAt": "2026-12-11T09:01:35.334Z",
+      "httpStatus": 200,
+      "htmlSha256": "5881720032ea04ed38f7fa553060821f6b773545e6dd527584a833798eb0b3e9"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=DeepSeek%20%E6%A1%8C%E5%AE%A0%20%E6%8F%92%E4%BB%B6%20%E6%BC%94%E7%A4%BA&order=click",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=DeepSeek%20%E6%A1%8C%E5%AE%A0%20%E6%8F%92%E4%BB%B6%20%E6%BC%94%E7%A4%BA&order=click",
+      "observedAt": "2026-12-11T09:01:39.484Z",
+      "httpStatus": 200,
+      "htmlSha256": "412b051e7ec95d0c827dfc99b1de0d6adb6ef751875346353e975147ea059962"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20Live2D%20%E4%BD%9C%E8%80%85&order=click",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20Live2D%20%E4%BD%9C%E8%80%85&order=click",
+      "observedAt": "2026-12-11T09:01:44.123Z",
+      "httpStatus": 200,
+      "htmlSha256": "d2d104d7406bb985b124db8b55de19978ca6564f79f5c51276b120866e8f3861"
+    }
+  ],
+  "additions": [
+    {
+      "id": "muzi-emo-little-whale-vrm-release",
+      "url": "https://www.aplaybox.com/details/model/l3pOc25dyDCm",
+      "category": "sources",
+      "evidence": {
+        "path": "content/research/2026-12-11/muzi-emo-little-whale-vrm-release.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "90a6f199a73e7670d19ca8d26c56187c89862e6cd54391b29a3673bf0eaf874b"
+      },
+      "provenance": {
+        "url": "https://www.aplaybox.com/u/585126630",
+        "observedAt": "2026-12-11T08:49:06.702Z",
+        "htmlSha256": "9aa9e625331debdb9b5ba6f8f54129e60f179269f1bf73312cce5c6a8fed044b",
+        "publication": "https://www.aplaybox.com/details/model/l3pOc25dyDCm",
+        "title": "【VRM】Deepseek 小小鲸鱼娘"
+      }
+    },
+    {
+      "id": "muzi-emo-office-blue-whale-model",
+      "url": "https://www.aplaybox.com/details/model/GEpblLG297r7",
+      "category": "sources",
+      "evidence": {
+        "path": "content/research/2026-12-11/muzi-emo-office-blue-whale-model.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "f7dab1d1d056025e6bc5a8c7b60fbb5c848f4a91e1f5c9634f5d39289b6d2751"
+      },
+      "provenance": {
+        "url": "https://www.aplaybox.com/u/585126630",
+        "observedAt": "2026-12-11T08:49:06.702Z",
+        "htmlSha256": "9aa9e625331debdb9b5ba6f8f54129e60f179269f1bf73312cce5c6a8fed044b",
+        "publication": "https://www.aplaybox.com/details/model/GEpblLG297r7",
+        "title": "【MZEM】蓝色大肥鱼 上班版（已发布！）"
+      }
+    },
+    {
+      "id": "bv1wecxzmeve",
+      "url": "https://www.bilibili.com/video/BV1WECxzMEvE/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1wecxzmeve.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "72b64d277eb76608e6600baf0abfaf90e99c8965c9ac08a94c9be32c475ff850"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+        "observedAt": "2026-12-11T09:01:14.857Z",
+        "httpStatus": 200,
+        "htmlSha256": "b2dbf7142c96c480fb04237b262008f13b10f14000edb284cd3c58c4c183a8f6",
+        "indexedTitle": "大肥鱼开播了？捕风捉鱼！",
+        "indexedPublisher": "樱华辉月"
+      }
+    },
+    {
+      "id": "bv1z2cszfezv",
+      "url": "https://www.bilibili.com/video/BV1Z2CszFEZv/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1z2cszfezv.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "841f0af0965873bb5747a11ee097f1d11ad74004dfd111b3cdc02e2c267b3b3b"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+        "observedAt": "2026-12-11T09:01:14.857Z",
+        "httpStatus": 200,
+        "htmlSha256": "b2dbf7142c96c480fb04237b262008f13b10f14000edb284cd3c58c4c183a8f6",
+        "indexedTitle": "在书桌上养了9只Q版AI娘！摇一下糖罐全员冲出来抢糖，大肥鱼怎么真变成一条鱼了？！",
+        "indexedPublisher": "大白42号"
+      }
+    },
+    {
+      "id": "bv1jtcxzwe5g",
+      "url": "https://www.bilibili.com/video/BV1JtCxzwE5g/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1jtcxzwe5g.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "71c34ab866cf4634d9778221375f0811165345b38259f7c1e054698002a5da8c"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+        "observedAt": "2026-12-11T09:01:14.857Z",
+        "httpStatus": 200,
+        "htmlSha256": "b2dbf7142c96c480fb04237b262008f13b10f14000edb284cd3c58c4c183a8f6",
+        "indexedTitle": "大肥鱼做蛋炒饭 肥鱼厨房",
+        "indexedPublisher": "不幼稚的小鱼鱼"
+      }
+    },
+    {
+      "id": "bv1gkcxzqeim",
+      "url": "https://www.bilibili.com/video/BV1GkCxzQEiM/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1gkcxzqeim.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "8c59751dbd8f8486d336cc1ef11d981bd5f8fb15e424c13ab5e6ff34856fae1e"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+        "observedAt": "2026-12-11T09:01:14.857Z",
+        "httpStatus": 200,
+        "htmlSha256": "b2dbf7142c96c480fb04237b262008f13b10f14000edb284cd3c58c4c183a8f6",
+        "indexedTitle": "我以为水盆里有条鱼，捞了半天是自己",
+        "indexedPublisher": "不幼稚的小鱼鱼"
+      }
+    },
+    {
+      "id": "bv1uhy6zxev7",
+      "url": "https://www.bilibili.com/video/BV1UHy6zxEV7/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1uhy6zxev7.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "e30f6373bb7206d0977de624feb1bc130230926e41355694a974a696a164dc7d"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Claude%20%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E6%89%8B%E4%B9%A6%20%E5%8E%9F%E5%88%9B&order=pubdate",
+        "observedAt": "2026-12-11T09:01:18.441Z",
+        "httpStatus": 200,
+        "htmlSha256": "754bc98c223019631ae9c5e5491f60bda2fd2f3da2d0f9fadc2f3dba6266f052",
+        "indexedTitle": "Iris Out舞 X Claude",
+        "indexedPublisher": "Claude大小姐的日记本"
+      }
+    },
+    {
+      "id": "bv1ezyyzmevd",
+      "url": "https://www.bilibili.com/video/BV1eZyYzmEvd/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1ezyyzmevd.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "8e7d4992b3efbd6946f51423c4649a6b9bf13027252b16e69fc9526f3f8c8a04"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Claude%20%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E6%89%8B%E4%B9%A6%20%E5%8E%9F%E5%88%9B&order=pubdate",
+        "observedAt": "2026-12-11T09:01:18.441Z",
+        "httpStatus": 200,
+        "htmlSha256": "754bc98c223019631ae9c5e5491f60bda2fd2f3da2d0f9fadc2f3dba6266f052",
+        "indexedTitle": "【Claude单曲】别催，Claude 大小姐正在想！｜《Let Me Think First》动画 MV",
+        "indexedPublisher": "一尤Purs"
+      }
+    },
+    {
+      "id": "bv11whl6kefr",
+      "url": "https://www.bilibili.com/video/BV11wHL6kEfr/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv11whl6kefr.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "0ad7b9fb278814cd0426ecef35d8639c057dee4f52348b90c2a7db967aaebf47"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Claude%20%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E6%89%8B%E4%B9%A6%20%E5%8E%9F%E5%88%9B&order=pubdate",
+        "observedAt": "2026-12-11T09:01:18.441Z",
+        "httpStatus": 200,
+        "htmlSha256": "754bc98c223019631ae9c5e5491f60bda2fd2f3da2d0f9fadc2f3dba6266f052",
+        "indexedTitle": "【GUMI】“Claude大小姐的御茶会议”",
+        "indexedPublisher": "sTarSkY星响汐音"
+      }
+    },
+    {
+      "id": "bv1dvn86pemr",
+      "url": "https://www.bilibili.com/video/BV1Dvn86pEMR/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1dvn86pemr.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "87752f3019e0541a30aa7fbad0d1b5ef26a283ba33478f27c130eae1e9605715"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Claude%20%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E6%89%8B%E4%B9%A6%20%E5%8E%9F%E5%88%9B&order=pubdate",
+        "observedAt": "2026-12-11T09:01:18.441Z",
+        "httpStatus": 200,
+        "htmlSha256": "754bc98c223019631ae9c5e5491f60bda2fd2f3da2d0f9fadc2f3dba6266f052",
+        "indexedTitle": "【AI绘制手书】Claude×DeepSeek_v13",
+        "indexedPublisher": "子代理猫猫"
+      }
+    },
+    {
+      "id": "bv1mfn76ee3g",
+      "url": "https://www.bilibili.com/video/BV1mfn76EE3g/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1mfn76ee3g.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "57a749a2571b060635636fdbccf6379fe07fac43d3fd89caca6e4740d64e6cc0"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Claude%20%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E6%89%8B%E4%B9%A6%20%E5%8E%9F%E5%88%9B&order=pubdate",
+        "observedAt": "2026-12-11T09:01:18.441Z",
+        "httpStatus": 200,
+        "htmlSha256": "754bc98c223019631ae9c5e5491f60bda2fd2f3da2d0f9fadc2f3dba6266f052",
+        "indexedTitle": "【Deepseek x Claude】大小姐和大少爷的反派生涯",
+        "indexedPublisher": "空镜Official"
+      }
+    },
+    {
+      "id": "bv1tj1yzte3q",
+      "url": "https://www.bilibili.com/video/BV1tJ1yzTE3Q/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1tj1yzte3q.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "f62f9e9bf86a7904e70268c656f546b0cb32a7e528a40bf8d3be9cccecdf021c"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%8D%83%E9%97%AE%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E6%A1%8C%E5%AE%A0&order=pubdate",
+        "observedAt": "2026-12-11T09:01:22.376Z",
+        "httpStatus": 200,
+        "htmlSha256": "d04d227799bd6aacc16a251b0ef1d99321f0657230b7b96e1e98cd23bb187293",
+        "indexedTitle": "千问娘被官方认领了，我还没有",
+        "indexedPublisher": "大肥鱼不是肥鱼"
+      }
+    },
+    {
+      "id": "bv1xdsh6yey8",
+      "url": "https://www.bilibili.com/video/BV1xdsh6YEY8/",
+      "category": "sources",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1xdsh6yey8.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "fd6d026c1c405ad49857860005d9c059111568a228b9cb70733440401a083a18"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%8D%83%E9%97%AE%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E6%A1%8C%E5%AE%A0&order=pubdate",
+        "observedAt": "2026-12-11T09:01:22.376Z",
+        "httpStatus": 200,
+        "htmlSha256": "d04d227799bd6aacc16a251b0ef1d99321f0657230b7b96e1e98cd23bb187293",
+        "indexedTitle": "【千问】初次见面｜往后还请多多关照",
+        "indexedPublisher": "QWEN的号"
+      }
+    },
+    {
+      "id": "bv1zbcez3e7j",
+      "url": "https://www.bilibili.com/video/BV1ZBCEz3E7j/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1zbcez3e7j.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "5d2f76ddaa07c8ac9328eea51c155780aed31da32d90fad43c5bea34ee8c9792"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Gemini%E7%8C%AB%E5%A8%98%20%E6%89%8B%E4%B9%A6&order=pubdate",
+        "observedAt": "2026-12-11T09:01:26.931Z",
+        "httpStatus": 200,
+        "htmlSha256": "fa17e474302c7a2ebd918cac4f8eb6821842cfff5233a4850a87b5b19597e136",
+        "indexedTitle": "【Gemini】把画风调成像素风会发生什么？",
+        "indexedPublisher": "Gemini运行中"
+      }
+    },
+    {
+      "id": "bv1bgk9zwenm",
+      "url": "https://www.bilibili.com/video/BV1bgk9zWENM/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1bgk9zwenm.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "dfc7b7be4d7960b4fd01b5831f542e0eb65b5504a1cc91081c9a81b29ca2891e"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Gemini%E7%8C%AB%E5%A8%98%20%E6%89%8B%E4%B9%A6&order=pubdate",
+        "observedAt": "2026-12-11T09:01:26.931Z",
+        "httpStatus": 200,
+        "htmlSha256": "fa17e474302c7a2ebd918cac4f8eb6821842cfff5233a4850a87b5b19597e136",
+        "indexedTitle": "【Gemini】把猫薄荷拉满会发生什么？",
+        "indexedPublisher": "Gemini运行中"
+      }
+    },
+    {
+      "id": "bv1lzcpzwe25",
+      "url": "https://www.bilibili.com/video/BV1LZCPzwE25/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1lzcpzwe25.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "a456cbad6bc360b804a6e98316f71b2d5b663853b430bc615de679181a7ddfa1"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Gemini%E7%8C%AB%E5%A8%98%20%E6%89%8B%E4%B9%A6&order=pubdate",
+        "observedAt": "2026-12-11T09:01:26.931Z",
+        "httpStatus": 200,
+        "htmlSha256": "fa17e474302c7a2ebd918cac4f8eb6821842cfff5233a4850a87b5b19597e136",
+        "indexedTitle": "🐱哈基米Gemini：捡到猫耳直接跳nya~🐾",
+        "indexedPublisher": "银龙咕咕"
+      }
+    },
+    {
+      "id": "bv1jwkbzbeba",
+      "url": "https://www.bilibili.com/video/BV1JWkbzBEba/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1jwkbzbeba.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "61630beae7880c7a566dcbd0d3a1a43cff9a74c6b7aefbb2f6000429daaf0240"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Gemini%E7%8C%AB%E5%A8%98%20%E6%89%8B%E4%B9%A6&order=pubdate",
+        "observedAt": "2026-12-11T09:01:26.931Z",
+        "httpStatus": 200,
+        "htmlSha256": "fa17e474302c7a2ebd918cac4f8eb6821842cfff5233a4850a87b5b19597e136",
+        "indexedTitle": "【AI猫娘手书】《好好好！我错了！》极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其",
+        "indexedPublisher": "极其极其极其Cat"
+      }
+    },
+    {
+      "id": "bv15g1qzfe94",
+      "url": "https://www.bilibili.com/video/BV15G1qzfE94/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv15g1qzfe94.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "971edddc5cf4602b8d6b5bdd8c4ad7695e9295ce02a0345333565760b4be931f"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Gemini%E7%8C%AB%E5%A8%98%20%E6%89%8B%E4%B9%A6&order=pubdate",
+        "observedAt": "2026-12-11T09:01:26.931Z",
+        "httpStatus": 200,
+        "htmlSha256": "fa17e474302c7a2ebd918cac4f8eb6821842cfff5233a4850a87b5b19597e136",
+        "indexedTitle": "【Gemini】把猫化度拉满会发生什么？",
+        "indexedPublisher": "Gemini运行中"
+      }
+    },
+    {
+      "id": "bv1ziyfzzeif",
+      "url": "https://www.bilibili.com/video/BV1ziyfzZEiF/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1ziyfzzeif.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "ef0bc41d5091d0722a92ac3d13daae0fdcc2f424c6f9ac25d0d3c7f73d59b66b"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Kimi%E5%A8%98%20GLM%20%E5%B0%8F%E7%8B%90%E7%8B%B8%20%E5%8A%A8%E7%94%BB&order=click",
+        "observedAt": "2026-12-11T09:01:31.100Z",
+        "httpStatus": 200,
+        "htmlSha256": "36bb27458ae204ea5914d0deb71d5af40c89fc8449f530f568679633e53ad0bc",
+        "indexedTitle": "Kimi终于发现子代理不见了",
+        "indexedPublisher": "白长鲸家的日常"
+      }
+    },
+    {
+      "id": "bv1bqyyzqelf",
+      "url": "https://www.bilibili.com/video/BV1BQyYzQELF/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1bqyyzqelf.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "e5efc15d01151579ba12a042493467a09c95bba20563757a7020158009c78802"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Kimi%E5%A8%98%20GLM%20%E5%B0%8F%E7%8B%90%E7%8B%B8%20%E5%8A%A8%E7%94%BB&order=click",
+        "observedAt": "2026-12-11T09:01:31.100Z",
+        "httpStatus": 200,
+        "htmlSha256": "36bb27458ae204ea5914d0deb71d5af40c89fc8449f530f568679633e53ad0bc",
+        "indexedTitle": "小小狐是好狐狐！",
+        "indexedPublisher": "白长鲸家的日常"
+      }
+    },
+    {
+      "id": "bv1ns1ezdemm",
+      "url": "https://www.bilibili.com/video/BV1nS1EzDEMm/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1ns1ezdemm.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "632f9c8f08641272196c018f63504b2ad6380f293e4169aa528dc2437940a8ba"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Kimi%E5%A8%98%20GLM%20%E5%B0%8F%E7%8B%90%E7%8B%B8%20%E5%8A%A8%E7%94%BB&order=click",
+        "observedAt": "2026-12-11T09:01:31.100Z",
+        "httpStatus": 200,
+        "htmlSha256": "36bb27458ae204ea5914d0deb71d5af40c89fc8449f530f568679633e53ad0bc",
+        "indexedTitle": "意气风发啊！小狐狸",
+        "indexedPublisher": "阿亮今年必发财"
+      }
+    },
+    {
+      "id": "bv1ifkaz3etk",
+      "url": "https://www.bilibili.com/video/BV1ifkaz3ETk/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1ifkaz3etk.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "c2378ece489b6db9a2e7b4e7d189dfcd16e75e93a698cd50b5096d1468cc5240"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Kimi%E5%A8%98%20GLM%20%E5%B0%8F%E7%8B%90%E7%8B%B8%20%E5%8A%A8%E7%94%BB&order=click",
+        "observedAt": "2026-12-11T09:01:31.100Z",
+        "httpStatus": 200,
+        "htmlSha256": "36bb27458ae204ea5914d0deb71d5af40c89fc8449f530f568679633e53ad0bc",
+        "indexedTitle": "别再欺负小狐狸啦！【bilibilionly同人扶持计划】",
+        "indexedPublisher": "阿亮今年必发财"
+      }
+    },
+    {
+      "id": "bv1xn19zte1b",
+      "url": "https://www.bilibili.com/video/BV1xn19ztE1B/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1xn19zte1b.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "ef6bc73f71951dc3c14cfc677da3aa0f5af4f4e54a04386f338a2ec0f4b0aeaa"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Kimi%E5%A8%98%20GLM%20%E5%B0%8F%E7%8B%90%E7%8B%B8%20%E5%8A%A8%E7%94%BB&order=click",
+        "observedAt": "2026-12-11T09:01:31.100Z",
+        "httpStatus": 200,
+        "htmlSha256": "36bb27458ae204ea5914d0deb71d5af40c89fc8449f530f568679633e53ad0bc",
+        "indexedTitle": "【永夜词梦】Q版GLM 小狐狸的冒险 bossrushAI娘同人游戏",
+        "indexedPublisher": "人偶人偶人偶人偶"
+      }
+    },
+    {
+      "id": "bv19c19zreef",
+      "url": "https://www.bilibili.com/video/BV19C19zrEef/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv19c19zreef.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "e980d1e004d7fb21d125bd5a7a602fc542c11d313a687e142934a748bd36e2b6"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E9%80%9A%E4%B9%89%E5%8D%83%E9%97%AE%20%E8%A7%92%E8%89%B2%E8%AE%BE%E5%AE%9A&order=click",
+        "observedAt": "2026-12-11T09:01:35.334Z",
+        "httpStatus": 200,
+        "htmlSha256": "5881720032ea04ed38f7fa553060821f6b773545e6dd527584a833798eb0b3e9",
+        "indexedTitle": "“千问大小姐驾到，通通闪开”｜《星环防线》Qwen 角色简介PV",
+        "indexedPublisher": "桧木H1nOKl"
+      }
+    },
+    {
+      "id": "bv1wx8u6getm",
+      "url": "https://www.bilibili.com/video/BV1Wx8u6GEtM/",
+      "category": "sources",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1wx8u6getm.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "37ac444eab7857cff2263f38d04b786ea2d5f5b524bd9b0bc86a191c8831b36c"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=DeepSeek%20%E6%A1%8C%E5%AE%A0%20%E6%8F%92%E4%BB%B6%20%E6%BC%94%E7%A4%BA&order=click",
+        "observedAt": "2026-12-11T09:01:39.484Z",
+        "httpStatus": 200,
+        "htmlSha256": "412b051e7ec95d0c827dfc99b1de0d6adb6ef751875346353e975147ea059962",
+        "indexedTitle": "基于dsh-pet的桌宠移植（支持win和mac）",
+        "indexedPublisher": "張墨林"
+      }
+    },
+    {
+      "id": "bv1og8s6geng",
+      "url": "https://www.bilibili.com/video/BV1oG8S6GENg/",
+      "category": "sources",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1og8s6geng.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "9fd7b0e0081d87fb4ce5409bdd78de5dd8bd1e1de4994955e01c00082a6bc9ee"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=DeepSeek%20%E6%A1%8C%E5%AE%A0%20%E6%8F%92%E4%BB%B6%20%E6%BC%94%E7%A4%BA&order=click",
+        "observedAt": "2026-12-11T09:01:39.484Z",
+        "httpStatus": 200,
+        "htmlSha256": "412b051e7ec95d0c827dfc99b1de0d6adb6ef751875346353e975147ea059962",
+        "indexedTitle": "桌面版大肥鱼史诗级更新！同步更新macOS，新增AI对话、包体瘦身等等",
+        "indexedPublisher": "張墨林"
+      }
+    },
+    {
+      "id": "bv1hcgt6pedf",
+      "url": "https://www.bilibili.com/video/BV1HCgT6pEDF/",
+      "category": "sources",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1hcgt6pedf.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "af4352395613cfa3b9c10d34932649e0b7c309a901011021fbe7168bef6e68b4"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=DeepSeek%20%E6%A1%8C%E5%AE%A0%20%E6%8F%92%E4%BB%B6%20%E6%BC%94%E7%A4%BA&order=click",
+        "observedAt": "2026-12-11T09:01:39.484Z",
+        "httpStatus": 200,
+        "htmlSha256": "412b051e7ec95d0c827dfc99b1de0d6adb6ef751875346353e975147ea059962",
+        "indexedTitle": "【ds开源桌宠】蓝色大肥鱼！我允许你偷懒了吗？做个桌宠监督自己工作吧！",
+        "indexedPublisher": "栩栩如枫"
+      }
+    },
+    {
+      "id": "bv1izsr6eeth",
+      "url": "https://www.bilibili.com/video/BV1iZsR6EEth/",
+      "category": "sources",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1izsr6eeth.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "0bb73986cb0ac76ba09f1bc16d5adce8b7d133127cf00f38c2414439d2b9a241"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20Live2D%20%E4%BD%9C%E8%80%85&order=click",
+        "observedAt": "2026-12-11T09:01:44.123Z",
+        "httpStatus": 200,
+        "htmlSha256": "d2d104d7406bb985b124db8b55de19978ca6564f79f5c51276b120866e8f3861",
+        "indexedTitle": "免费的大肥鱼live2d来咯",
+        "indexedPublisher": "麻辣腐竹"
+      }
+    },
+    {
+      "id": "bv12ixb6pevv",
+      "url": "https://www.bilibili.com/video/BV12ixB6pEvV/",
+      "category": "sources",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv12ixb6pevv.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "d8fb39cc5221b2a354e45820fcffe445961624fa5612dfc5b44fcceb1e4378df"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20Live2D%20%E4%BD%9C%E8%80%85&order=click",
+        "observedAt": "2026-12-11T09:01:44.123Z",
+        "httpStatus": 200,
+        "htmlSha256": "d2d104d7406bb985b124db8b55de19978ca6564f79f5c51276b120866e8f3861",
+        "indexedTitle": "大肥鱼live2d桌宠交互测试（已发布）",
+        "indexedPublisher": "Wings_foam"
+      }
+    },
+    {
+      "id": "bv1rxp86jeer",
+      "url": "https://www.bilibili.com/video/BV1rxp86jEer/",
+      "category": "sources",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1rxp86jeer.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "143817c3f81f2871013ef44df5a1f8e79bbf63672ec2045822e01f94c47416ee"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20Live2D%20%E4%BD%9C%E8%80%85&order=click",
+        "observedAt": "2026-12-11T09:01:44.123Z",
+        "httpStatus": 200,
+        "htmlSha256": "d2d104d7406bb985b124db8b55de19978ca6564f79f5c51276b120866e8f3861",
+        "indexedTitle": "蓝色大肥鱼live2d",
+        "indexedPublisher": "玹乐喵"
+      }
+    }
+  ]
+}

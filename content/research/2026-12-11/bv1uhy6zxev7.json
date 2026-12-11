@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1UHy6zxEV7/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:04:15.834Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1UHy6zxEV7",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1UHy6zxEV7",
+    "title": "Iris Out舞 X Claude",
+    "owner": {
+      "name": "Claude大小姐的日记本",
+      "mid": 10848422
+    },
+    "pubdate": 1795600300,
+    "duration": 17
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%20%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E6%89%8B%E4%B9%A6%20%E5%8E%9F%E5%88%9B&order=pubdate",
+    "observedAt": "2026-12-11T09:01:18.441Z",
+    "httpStatus": 200,
+    "htmlSha256": "754bc98c223019631ae9c5e5491f60bda2fd2f3da2d0f9fadc2f3dba6266f052",
+    "indexedTitle": "Iris Out舞 X Claude",
+    "indexedPublisher": "Claude大小姐的日记本"
+  },
+  "sourceSha256": "a47682139c23069d04139db93049dd9ac858a0bc6b9f318f15270ed71b65897c",
+  "descriptionSha256": "275d2fab09b0654c437844a56fbeb9e2322c54462980a530f243e7784fa5adae",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/1fc3bbdd3da4d1e01e26e79a915e15de90758b0b.jpg",
+    "observedAt": "2026-12-11T09:04:17.706Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 474186,
+    "sha256": "c4f4dec5f706109d3492b18c616660b8dc2f0e4f21d515da5d7bfad733829275"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

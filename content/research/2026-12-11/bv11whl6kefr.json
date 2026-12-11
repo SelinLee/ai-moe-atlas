@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV11wHL6kEfr/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:04:19.450Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV11wHL6kEfr",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV11wHL6kEfr",
+    "title": "【GUMI】“Claude大小姐的御茶会议”",
+    "owner": {
+      "name": "sTarSkY星响汐音",
+      "mid": 281035322
+    },
+    "pubdate": 1792921431,
+    "duration": 260
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%20%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E6%89%8B%E4%B9%A6%20%E5%8E%9F%E5%88%9B&order=pubdate",
+    "observedAt": "2026-12-11T09:01:18.441Z",
+    "httpStatus": 200,
+    "htmlSha256": "754bc98c223019631ae9c5e5491f60bda2fd2f3da2d0f9fadc2f3dba6266f052",
+    "indexedTitle": "【GUMI】“Claude大小姐的御茶会议”",
+    "indexedPublisher": "sTarSkY星响汐音"
+  },
+  "sourceSha256": "cd388c630dfc949555052ec70a5bf814db06a79c02ed29dc519af95ee88bb99b",
+  "descriptionSha256": "f5ea2b779c7d2d824230701c8d46dd9e26592faee422556f885e3decec380b56",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/99a128434106ad04fe292934501efc230f6eecaf.jpg",
+    "observedAt": "2026-12-11T09:04:20.773Z",
+    "httpStatus": 200,
+    "width": 1440,
+    "height": 810,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 191999,
+    "sha256": "8c6be0a9537836e2ea7463d67c045f961429d947ddaa1cf0065acd49f54bb1eb"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

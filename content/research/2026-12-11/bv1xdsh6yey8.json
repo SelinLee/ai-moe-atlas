@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1xdsh6YEY8/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:04:26.309Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1xdsh6YEY8",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1xdsh6YEY8",
+    "title": "【千问】初次见面｜往后还请多多关照",
+    "owner": {
+      "name": "QWEN的号",
+      "mid": 2145419823
+    },
+    "pubdate": 1795082861,
+    "duration": 35
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%8D%83%E9%97%AE%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E6%A1%8C%E5%AE%A0&order=pubdate",
+    "observedAt": "2026-12-11T09:01:22.376Z",
+    "httpStatus": 200,
+    "htmlSha256": "d04d227799bd6aacc16a251b0ef1d99321f0657230b7b96e1e98cd23bb187293",
+    "indexedTitle": "【千问】初次见面｜往后还请多多关照",
+    "indexedPublisher": "QWEN的号"
+  },
+  "sourceSha256": "54e264886ea53bb1ece06d0c419c9e9b3a7ea6ea4d1a77c9daced5bcc93c9561",
+  "descriptionSha256": "e5534551f9d84b5a18bd9bddd3ea606efdfc110106d69595d414eccdc7f6b036",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/9e3741f10bbd5d734b1f98323e503e2c010369d4.jpg",
+    "observedAt": "2026-12-11T09:04:27.761Z",
+    "httpStatus": 200,
+    "width": 1280,
+    "height": 720,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 52893,
+    "sha256": "c0eec47164cd97092f247a6a4757c76e8b32e97f64b0ed0c50ae671d47b93659"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

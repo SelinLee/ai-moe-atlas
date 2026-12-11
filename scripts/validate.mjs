@@ -1044,6 +1044,8 @@ async function matchesProjectPublication(cover, record) {
       const earlier=await readEvidence(record.evidence,resourceRoot);
       const {artist,text,images}=source.document;
       const access=source.previewAccess;
+      const position=declaration?.position;
+      const slide=images?.[position-1];
       if (!direct || page?.origin!=='https://www.aplaybox.com' || !/^\/details\/model\/[A-Za-z0-9]+$/.test(page.pathname) ||
           cover.linkUrl!==`${record.url}#carouselDetails` || access?.pageUrl!==record.url || access.pageStatus!==200 ||
           access.direct?.url!==cover.imageUrl || access.direct.status!==403 || !digestPattern.test(access.direct.sha256) ||
@@ -1054,9 +1056,9 @@ async function matchesProjectPublication(cover, record) {
           earlier.title!==source.document.title || artist?.name!==record.publisher || artist.name!==earlier.creator ||
           artist.selector!=='.UserNameVipInfo .hover_mouse' ||
           !text?.some(line=>line.startsWith('发布于 ') && line.includes(earlier.publicationDate)) ||
-          !text.some(line=>line.includes('署名')) || declaration?.kind!=='body-image' || declaration.position!==1 ||
+          !text.some(line=>line.includes('署名')) || declaration?.kind!=='body-image' || !Number.isSafeInteger(position) || position<1 ||
           declaration.selector!=='#carouselDetails .el-carousel__item img' ||
-          images?.[0]?.url!==cover.imageUrl || images[0].width!==cover.width || images[0].height!==cover.height ||
+          slide?.url!==cover.imageUrl || slide.width!==cover.width || slide.height!==cover.height ||
           !/^\/uploads\/works\/previews\/\d{8}\/[a-f0-9]{32}\.jpg$/.test(declared?.pathname) ||
           !['image/avif','image/jpeg','image/webp'].includes(source.image.mime) || source.image.finalUrl!==cover.imageUrl) return false;
     }

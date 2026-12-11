@@ -1,0 +1,50 @@
+{
+  "url": "https://www.bilibili.com/video/BV1ziyfzZEiF/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:04:38.602Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ziyfzZEiF",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1ziyfzZEiF",
+    "title": "Kimi终于发现子代理不见了",
+    "owner": {
+      "name": "白长鲸家的日常",
+      "mid": 3546893565036586
+    },
+    "pubdate": 1795510362,
+    "duration": 26
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Kimi%E5%A8%98%20GLM%20%E5%B0%8F%E7%8B%90%E7%8B%B8%20%E5%8A%A8%E7%94%BB&order=click",
+    "observedAt": "2026-12-11T09:01:31.100Z",
+    "httpStatus": 200,
+    "htmlSha256": "36bb27458ae204ea5914d0deb71d5af40c89fc8449f530f568679633e53ad0bc",
+    "indexedTitle": "Kimi终于发现子代理不见了",
+    "indexedPublisher": "白长鲸家的日常"
+  },
+  "sourceSha256": "35bdd281266a300248d88047527f0b619bb0b49caafe26b956a2ea2dab4daea7",
+  "descriptionSha256": "5d602975b2001e1def39236bf6b79a4de6fa7bd9c697edc7a10a063bc322fe1a",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    },
+    {
+      "publisherId": 23315338,
+      "name": "这个刀子真甜"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/4a04b627692c17d724fe3118a93d651c7cca7736.jpg",
+    "observedAt": "2026-12-11T09:04:39.205Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 437181,
+    "sha256": "802e28b9ba653f6b3a306f5480832512c546d41de50d0dcd49f04c17d8bd1862"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

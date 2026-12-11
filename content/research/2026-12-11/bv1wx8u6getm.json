@@ -1,0 +1,47 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Wx8u6GEtM/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:04:48.752Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Wx8u6GEtM",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1Wx8u6GEtM",
+    "title": "基于dsh-pet的桌宠移植（支持win和mac）",
+    "owner": {
+      "name": "張墨林",
+      "mid": 293026389
+    },
+    "pubdate": 1787048715,
+    "duration": 108
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=DeepSeek%20%E6%A1%8C%E5%AE%A0%20%E6%8F%92%E4%BB%B6%20%E6%BC%94%E7%A4%BA&order=click",
+    "observedAt": "2026-12-11T09:01:39.484Z",
+    "httpStatus": 200,
+    "htmlSha256": "412b051e7ec95d0c827dfc99b1de0d6adb6ef751875346353e975147ea059962",
+    "indexedTitle": "基于dsh-pet的桌宠移植（支持win和mac）",
+    "indexedPublisher": "張墨林"
+  },
+  "sourceSha256": "78917400e92fb628445b786bd4db14573f8577783a8e9b0db0c8399afc3096bb",
+  "descriptionSha256": "89183c8af1592c33ffad37a13746a4d42dad635ced6a6db066d5b79a19ca8d88",
+  "verifiedPublicReferences": [
+    {
+      "role": "upstream-project",
+      "title": "PC2005-cloud/dsh-pet · README",
+      "url": "https://github.com/PC2005-cloud/dsh-pet/blob/29a5af50f60a63caeeace66a514f47ed3198d0fa/README.md"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/6bfdbb66e886d38c6a33663584c1aea379ce2c80.jpg",
+    "observedAt": "2026-12-11T09:04:49.616Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 846452,
+    "sha256": "388108dbfdbbd3a78ddf9a28c72d8fe0cacd71b854dc670831c60660061b55be"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

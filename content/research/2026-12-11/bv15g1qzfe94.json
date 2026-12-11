@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV15G1qzfE94/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:04:35.683Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV15G1qzfE94",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV15G1qzfE94",
+    "title": "【Gemini】把猫化度拉满会发生什么？",
+    "owner": {
+      "name": "Gemini运行中",
+      "mid": 1121378877
+    },
+    "pubdate": 1796131084,
+    "duration": 21
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Gemini%E7%8C%AB%E5%A8%98%20%E6%89%8B%E4%B9%A6&order=pubdate",
+    "observedAt": "2026-12-11T09:01:26.931Z",
+    "httpStatus": 200,
+    "htmlSha256": "fa17e474302c7a2ebd918cac4f8eb6821842cfff5233a4850a87b5b19597e136",
+    "indexedTitle": "【Gemini】把猫化度拉满会发生什么？",
+    "indexedPublisher": "Gemini运行中"
+  },
+  "sourceSha256": "70e5bf466878f48c581a5b706865eb0e7a587b5d4993b3fffebcfe8549515f08",
+  "descriptionSha256": "9f1479756f99704315ef0a3de04670a5065e3e57cc93434138ec3aaf70723b3a",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/68fba7538607b1334848c1b04557cf29857320f9.png",
+    "observedAt": "2026-12-11T09:04:36.850Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "png",
+    "usable": true,
+    "bytes": 899587,
+    "sha256": "0d038c2f074e854219b08428559ef25ec14fcab79cc179c723a4297aec3d0785"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

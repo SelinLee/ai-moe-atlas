@@ -1,0 +1,46 @@
+{
+  "url": "https://www.bilibili.com/video/BV1ZBCEz3E7j/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:04:29.499Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ZBCEz3E7j",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1ZBCEz3E7j",
+    "title": "【Gemini】把画风调成像素风会发生什么？",
+    "owner": {
+      "name": "Gemini运行中",
+      "mid": 1121378877
+    },
+    "pubdate": 1796908729,
+    "duration": 21
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Gemini%E7%8C%AB%E5%A8%98%20%E6%89%8B%E4%B9%A6&order=pubdate",
+    "observedAt": "2026-12-11T09:01:26.931Z",
+    "httpStatus": 200,
+    "htmlSha256": "fa17e474302c7a2ebd918cac4f8eb6821842cfff5233a4850a87b5b19597e136",
+    "indexedTitle": "【Gemini】把画风调成像素风会发生什么？",
+    "indexedPublisher": "Gemini运行中"
+  },
+  "sourceSha256": "39eb66391013808c7f822a259055bc3970a411606a85631e5be537a0a5652c1c",
+  "descriptionSha256": "0faa33bca2e73ee97f3f483784da750f9f0569de2111fb115ae5ae0c30f6e652",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 1056101010,
+      "name": "小星珀今天想去哪"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/63aa47c14f0d6740ef48e06776e2640705c752cd.png",
+    "observedAt": "2026-12-11T09:04:30.729Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "png",
+    "usable": true,
+    "bytes": 654916,
+    "sha256": "9b83eb3ccd891a1cd6ef434627941fbc7eb9bed6cfb2be7c04c98ccaea0a46ce"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

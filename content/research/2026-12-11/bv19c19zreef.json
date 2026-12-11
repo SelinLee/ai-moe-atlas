@@ -1,0 +1,50 @@
+{
+  "url": "https://www.bilibili.com/video/BV19C19zrEef/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:04:45.574Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV19C19zrEef",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV19C19zrEef",
+    "title": "“千问大小姐驾到，通通闪开”｜《星环防线》Qwen 角色简介PV",
+    "owner": {
+      "name": "桧木H1nOKl",
+      "mid": 88425632
+    },
+    "pubdate": 1796104800,
+    "duration": 18
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E9%80%9A%E4%B9%89%E5%8D%83%E9%97%AE%20%E8%A7%92%E8%89%B2%E8%AE%BE%E5%AE%9A&order=click",
+    "observedAt": "2026-12-11T09:01:35.334Z",
+    "httpStatus": 200,
+    "htmlSha256": "5881720032ea04ed38f7fa553060821f6b773545e6dd527584a833798eb0b3e9",
+    "indexedTitle": "“千问大小姐驾到，通通闪开”｜《星环防线》Qwen 角色简介PV",
+    "indexedPublisher": "桧木H1nOKl"
+  },
+  "sourceSha256": "db2c6fe621deb033fe0453d1a596243ebd94efe261f8a15c53ecb9d57c69d5c3",
+  "descriptionSha256": "0feda63f89843ef4686c759c597e72200ae3f16b7d7a6eb5f551672540c4f434",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    },
+    {
+      "publisherId": 88425632,
+      "name": "桧木H1nOKl"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/4d9b6861cecc1e992558650178440292cf347078.jpg",
+    "observedAt": "2026-12-11T09:04:46.991Z",
+    "httpStatus": 200,
+    "width": 1280,
+    "height": 720,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 492925,
+    "sha256": "6d750fc995c415f3f67bda5a62633233b8640de210e0e1ed3abd2528e08203b1"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

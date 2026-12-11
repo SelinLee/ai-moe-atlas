@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1GkCxzQEiM/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:04:12.640Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1GkCxzQEiM",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1GkCxzQEiM",
+    "title": "我以为水盆里有条鱼，捞了半天是自己",
+    "owner": {
+      "name": "不幼稚的小鱼鱼",
+      "mid": 3493124865264164
+    },
+    "pubdate": 1796972080,
+    "duration": 31
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T09:01:14.857Z",
+    "httpStatus": 200,
+    "htmlSha256": "b2dbf7142c96c480fb04237b262008f13b10f14000edb284cd3c58c4c183a8f6",
+    "indexedTitle": "我以为水盆里有条鱼，捞了半天是自己",
+    "indexedPublisher": "不幼稚的小鱼鱼"
+  },
+  "sourceSha256": "4a5fd6f8e203b1c6b1eb75c86cf575949a8154abdeb71577dc2f0d93a9a643ad",
+  "descriptionSha256": "07490a6f1913745c44251b88cc2461b0c07560a768810876cb290588e3dbce24",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/a10edb790c5a52a594ee0e225c7831108f59adc0.png",
+    "observedAt": "2026-12-11T09:04:13.422Z",
+    "httpStatus": 200,
+    "width": 1280,
+    "height": 720,
+    "format": "png",
+    "usable": true,
+    "bytes": 816538,
+    "sha256": "f09aa5458fac63065ddc5be926b29252ebaaec2c483a36a2d78742fcab34818e"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}
