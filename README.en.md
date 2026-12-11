@@ -54,11 +54,11 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [AI GIRLS · First Meeting · Original Comic](https://www.bilibili.com/video/BV15Npa6zE44/) · [Kawamura · Yoshida’s Halloween](https://note.com/chatgpt_ysd/n/n43469edeace1) · [Kawamura · Gemini’s Right to Decide](https://note.com/chatgpt_ysd/n/na1af2456310d)
 
 <!-- category-picks:animations -->
-**[🎬 Animation & fan videos](#animations)** · 2411 records\
+**[🎬 Animation & fan videos](#animations)** · 2412 records\
 [What If the Chat Window Were Her Whole World?](https://www.bilibili.com/video/BV1xCai6aE9g/) · [Fat Fish’s Shared Apartment · Season 2 compilation](https://www.bilibili.com/video/BV14F1uzPEPH/) · [Night Eleven · The Reluctant Dragon](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
-**[🐾 Pets & interactive projects](#desktop-pets)** · 280 projects\
+**[🐾 Pets & interactive projects](#desktop-pets)** · 281 projects\
 [dsh-TUI · Deepy the Pixel Whale](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D coding companion](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Kimi Girl · Windows Task Companion](https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md)
 
 <!-- category-picks:sources -->
@@ -466,6 +466,8 @@ The top ten by Bilibili’s official cumulative likes. Ties use publication date
 | 10 | [Fat Fish: The Free American Whale](https://www.bilibili.com/video/BV1YdxR6CE79/) | 真誠最高 | [247,766](https://api.bilibili.com/x/web-interface/view?bvid=BV1YdxR6CE79) · 2026-12-11 12:21:56 |
 
 <!-- animation-ranking:end -->
+
+Rechecked previous ranks 1191–1750, updating 548 cumulative like counts and keeping 12 earlier observations. Hibernation links to its upload and cover. Dremig’s Codex v2 project includes the Whale Girl and Xuelong sheets and the record of Xuelong’s contribution. [Like snapshot](content/research/2026-12-11/bilibili-cumulative-likes-ranks-1191-1750.json) · [Upload review](content/research/2026-12-11/ranks-1191-1750-and-source-review.json) · [Pet sheets and provenance](content/research/2026-12-11/dremig-whale-xuelong-sprite-provenance.json)
 
 Rechecked previous ranks 641–1190, updating 544 cumulative like counts and keeping 6 earlier observations. The catalog adds richray666’s Codex v2 Whale Girl and ljy20060120’s usage pet, with checked sprite sheets, project previews and usage terms. The Little Fat Fish Turnaround has a dedicated archive entry and image link alongside the Douyin publication lead. [Like snapshot](content/research/2026-12-11/bilibili-cumulative-likes-ranks-641-1190.json) · [Pet previews and provenance](content/research/2026-12-11/whale-codex-v2-preview-provenance.json) · [Turnaround archive](content/research/2026-12-11/dao-chibi-archive-original-link.json)
 

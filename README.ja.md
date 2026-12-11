@@ -54,11 +54,11 @@
 [AI GIRLS · 初対面 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ · 吉田のハロウィン漫画](https://note.com/chatgpt_ysd/n/n43469edeace1) · [カワムラ · Gemini の自己決定権](https://note.com/chatgpt_ysd/n/na1af2456310d)
 
 <!-- category-picks:animations -->
-**[🎬 アニメ・動画二次創作](#animations)** · 2411 件\
+**[🎬 アニメ・動画二次創作](#animations)** · 2412 件\
 [チャット画面が彼女の世界のすべてだったら](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大きな魚のシェア生活 · 第2期1〜6話まとめ](https://www.bilibili.com/video/BV14F1uzPEPH/) · [第11夜 · 嫌々ながらの竜](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
-**[🐾 ペット・インタラクティブ作品](#desktop-pets)** · 280 プロジェクト\
+**[🐾 ペット・インタラクティブ作品](#desktop-pets)** · 281 プロジェクト\
 [dsh-TUI · ピクセルクジラ Deepy](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D コーディングペット](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Kimi 娘 · Windows タスク通知ペット](https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md)
 
 <!-- category-picks:sources -->
@@ -466,6 +466,8 @@ Bilibili 公式の累計いいね数の上位10件。同数の場合は公開日
 | 10 | [大きな魚：自由のアメリクジラ](https://www.bilibili.com/video/BV1YdxR6CE79/) | 真誠最高 | [247,766](https://api.bilibili.com/x/web-interface/view?bvid=BV1YdxR6CE79) · 2026-12-11 12:21:56 |
 
 <!-- animation-ranking:end -->
+
+前回の1191〜1750位を再確認し、548 件の累計いいね数を更新しました。12 件は前回の確認値を掲載しています。『冬眠』の投稿とカバー、Dremig の Codex v2 クジラ娘・雪珑のシートと雪珑の提供記録を追加しました。 [いいね数の観測記録](content/research/2026-12-11/bilibili-cumulative-likes-ranks-1191-1750.json) · [投稿の確認記録](content/research/2026-12-11/ranks-1191-1750-and-source-review.json) · [ペットのシートと出典](content/research/2026-12-11/dremig-whale-xuelong-sprite-provenance.json)
 
 前回の641〜1190位を再確認し、544 件の累計いいね数を更新しました。6 件は前回の確認値を掲載しています。richray666 の Codex v2 クジラ娘と ljy20060120 の利用量ペットを収録し、スプライトシート、プレビュー、利用条件を確認しました。『小さな大肥魚の三面図』にはアーカイブ項目と画像リンクを追加し、抖音の投稿候補も掲載しています。 [いいね数の観測記録](content/research/2026-12-11/bilibili-cumulative-likes-ranks-641-1190.json) · [ペットの画像と出典](content/research/2026-12-11/whale-codex-v2-preview-provenance.json) · [三面図の資料](content/research/2026-12-11/dao-chibi-archive-original-link.json)
 

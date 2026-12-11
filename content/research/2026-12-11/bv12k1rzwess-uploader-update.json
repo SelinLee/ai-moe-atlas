@@ -1,0 +1,27 @@
+{
+  "url": "https://www.bilibili.com/video/BV12k1RzwESs/",
+  "method": "isolated-headless-google-chrome",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV12k1RzwESs",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-11T05:06:48.776Z",
+  "metadata": {
+    "bvid": "BV12k1RzwESs",
+    "title": "ChatGPT四周年生日小剧场",
+    "owner": {
+      "name": "Gemini-Official",
+      "mid": 3546823618726359
+    },
+    "pubdate": 1796054541,
+    "duration": 115
+  },
+  "sourceSha256": "cbd7b07bc4754f02f3ee067ea0e0d0ed055f2ca29bdd359cdcb535045f404070",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "previousEvidence": {
+    "path": "content/research/2026-12-01/bv12k1rzwess.json",
+    "sha256": "b1ec37b1dc369c44e40f04e46bd70020b671b53e8e93af890b46d8f7e9fe32a0",
+    "kind": "browser-metadata-extract"
+  },
+  "previousPublisher": "Gemini_Bot",
+  "scope": "Official upload metadata and the account’s display name were checked by stable publisher ID."
+}

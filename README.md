@@ -54,11 +54,11 @@
 [AI GIRLS · 初见 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ ·《吉田的万圣节》](https://note.com/chatgpt_ysd/n/n43469edeace1) · [カワムラ · Gemini 的自主决定权](https://note.com/chatgpt_ysd/n/na1af2456310d)
 
 <!-- category-picks:animations -->
-**[🎬 动画与视频二创](#animations)** · 2411 条记录\
+**[🎬 动画与视频二创](#animations)** · 2412 条记录\
 [如果聊天窗口就是她的整个世界](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大肥鱼的合租日常 · 第二季 1–6 集合集](https://www.bilibili.com/video/BV14F1uzPEPH/) · [第十一夜 · 不情愿的龙](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
-**[🐾 桌宠与交互项目](#desktop-pets)** · 280 个项目\
+**[🐾 桌宠与交互项目](#desktop-pets)** · 281 个项目\
 [dsh-TUI · Deepy 像素鲸鱼](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D 编程桌宠](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Kimi 娘 · Windows 任务提醒桌宠](https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md)
 
 <!-- category-picks:sources -->
@@ -466,6 +466,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 | 10 | [大肥鱼：自由美利鲸](https://www.bilibili.com/video/BV1YdxR6CE79/) | 真誠最高 | [247,766](https://api.bilibili.com/x/web-interface/view?bvid=BV1YdxR6CE79) · 2026-12-11 12:21:56 |
 
 <!-- animation-ranking:end -->
+
+复查原榜第 1191–1750 名，548 条更新累计点赞，12 条沿用此前核验值。《冬眠》二创已收录原投稿和封面。Dremig 的 Codex v2 项目收录鲸鱼娘与雪珑两套精灵图，并附雪珑的贡献记录。 [点赞快照](content/research/2026-12-11/bilibili-cumulative-likes-ranks-1191-1750.json) · [投稿核验](content/research/2026-12-11/ranks-1191-1750-and-source-review.json) · [桌宠图集与出处](content/research/2026-12-11/dremig-whale-xuelong-sprite-provenance.json)
 
 复查原榜第 641–1190 名，544 条更新累计点赞，6 条沿用此前核验值。收录 richray666 的 Codex v2 鲸鱼娘与 ljy20060120 的用量桌宠，核对两版精灵图、项目预览和使用条件。另为《小肥鱼三视图》补上独立档案条目和原图链接，保留抖音发布线索。 [点赞快照](content/research/2026-12-11/bilibili-cumulative-likes-ranks-641-1190.json) · [桌宠配图与出处](content/research/2026-12-11/whale-codex-v2-preview-provenance.json) · [三视图档案](content/research/2026-12-11/dao-chibi-archive-original-link.json)
 

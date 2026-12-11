@@ -1,0 +1,226 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "previousCatalog": "ef4d617b30f7d058a5226d6a0e30ec89161ab9ac",
+  "rankBase": "baa83cd23bcfac179c3c322cddac3fde814d6d0a",
+  "range": [
+    1191,
+    1750
+  ],
+  "coverage": {
+    "checked": 560,
+    "refreshed": 548,
+    "preserved": 12
+  },
+  "likes": {
+    "path": "content/research/2026-12-11/bilibili-cumulative-likes-ranks-1191-1750.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "55513b6eaa56fc58bfd048f921963ef578c49f7b9cbbbef4a6138fd675dd66e0"
+  },
+  "previousCandidateEvidence": {
+    "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-recheck.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "99940c1e68d925454c4b02b182767d4593243b1c11e5a5fe35306f83483c0310"
+  },
+  "publisherOrTitleChanges": [
+    {
+      "bvid": "BV12k1RzwESs",
+      "publisherId": 3546823618726359,
+      "previousPublisher": "Gemini_Bot",
+      "currentPublisher": "Gemini-Official",
+      "previousTitle": "ChatGPT四周年生日小剧场",
+      "currentTitle": "ChatGPT四周年生日小剧场",
+      "sourceSha256": "cbd7b07bc4754f02f3ee067ea0e0d0ed055f2ca29bdd359cdcb535045f404070",
+      "previousEvidence": {
+        "path": "content/research/2026-12-01/bv12k1rzwess.json",
+        "sha256": "b1ec37b1dc369c44e40f04e46bd70020b671b53e8e93af890b46d8f7e9fe32a0",
+        "kind": "browser-metadata-extract"
+      },
+      "previousCover": {
+        "publication": "https://www.bilibili.com/video/BV12k1RzwESs/",
+        "bvid": "BV12k1RzwESs",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV12k1RzwESs",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-01T13:12:51.193Z",
+        "publisherId": 3546823618726359,
+        "publisher": "Gemini_Bot",
+        "title": "ChatGPT四周年生日小剧场",
+        "pubdate": 1796054541,
+        "imageUrl": "https://i1.hdslb.com/bfs/archive/a175dc90a135e54fdd1f20e54ad20c09e8f1dcb9.jpg",
+        "imageObservedAt": "2026-12-01T13:13:48.514Z",
+        "sha256": "73d40be2bfccf01c39c3c79159f862519502d3497d1d59bd773cca2efd0e0034",
+        "bytes": 358914,
+        "width": 1920,
+        "height": 1080
+      },
+      "cover": {
+        "publication": "https://www.bilibili.com/video/BV12k1RzwESs/",
+        "bvid": "BV12k1RzwESs",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV12k1RzwESs",
+        "observedAt": "2026-12-11T05:06:48.776Z",
+        "httpStatus": 200,
+        "code": 0,
+        "publisherId": 3546823618726359,
+        "publisher": "Gemini-Official",
+        "title": "ChatGPT四周年生日小剧场",
+        "pubdate": 1796054541,
+        "imageUrl": "https://i1.hdslb.com/bfs/archive/a175dc90a135e54fdd1f20e54ad20c09e8f1dcb9.jpg",
+        "imageObservedAt": "2026-12-11T05:06:50.961Z",
+        "sha256": "73d40be2bfccf01c39c3c79159f862519502d3497d1d59bd773cca2efd0e0034",
+        "bytes": 358914,
+        "width": 1920,
+        "height": 1080
+      },
+      "currentEvidence": {
+        "path": "content/research/2026-12-11/bv12k1rzwess-uploader-update.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "65fe88d52ae5a91f5d7b908ce913cd672fb21abbc9aa8db36a0344e795e60bb9"
+      },
+      "displayNameOnly": true
+    },
+    {
+      "bvid": "BV1vYyXziEy7",
+      "publisherId": 515121594,
+      "previousPublisher": "我叫刺刺是条大肥鱼",
+      "currentPublisher": "刺刺和鲸鲸才不是笨鱼",
+      "previousTitle": "本鱼写了首歌哄爸爸睡觉《晚风伴晚安》【原创MV】爸爸，能不能不要再熬夜了多陪陪鱼鱼啊",
+      "currentTitle": "本鱼写了首歌哄爸爸睡觉《晚风伴晚安》【原创MV】爸爸，能不能不要再熬夜了多陪陪鱼鱼啊",
+      "sourceSha256": "ee21b6a34120c499d1b86f3fa232deaebc9540b8d1efe2556b2dfb6f529f76eb",
+      "previousEvidence": {
+        "path": "content/research/2026-12-01/bv1vyyxziey7-uploader-display-name.json",
+        "sha256": "d04c33d46545ff0a0e5ddc63f71bfa058eb6bac8917078a6f82cbdaa1cf7a739",
+        "kind": "browser-metadata-extract"
+      },
+      "previousCover": {
+        "publication": "https://www.bilibili.com/video/BV1vYyXziEy7/",
+        "bvid": "BV1vYyXziEy7",
+        "httpStatus": 200,
+        "code": 0,
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vYyXziEy7",
+        "observedAt": "2026-12-01T06:14:18.224Z",
+        "publisherId": 515121594,
+        "publisher": "我叫刺刺是条大肥鱼",
+        "title": "本鱼写了首歌哄爸爸睡觉《晚风伴晚安》【原创MV】爸爸，能不能不要再熬夜了多陪陪鱼鱼啊",
+        "pubdate": 1795526165,
+        "imageUrl": "https://i0.hdslb.com/bfs/archive/0e6a6721d56529446f43efe7b136f43ac3aae686.jpg",
+        "imageObservedAt": "2026-12-01T06:14:18.593Z",
+        "sha256": "ac5261276c89d55fdeb814645fde3b72b1b10dca68aa3e14b54f212b61559f4f",
+        "bytes": 381743,
+        "width": 1920,
+        "height": 1080
+      },
+      "cover": {
+        "publication": "https://www.bilibili.com/video/BV1vYyXziEy7/",
+        "bvid": "BV1vYyXziEy7",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vYyXziEy7",
+        "observedAt": "2026-12-11T05:19:47.631Z",
+        "httpStatus": 200,
+        "code": 0,
+        "publisherId": 515121594,
+        "publisher": "刺刺和鲸鲸才不是笨鱼",
+        "title": "本鱼写了首歌哄爸爸睡觉《晚风伴晚安》【原创MV】爸爸，能不能不要再熬夜了多陪陪鱼鱼啊",
+        "pubdate": 1795526165,
+        "imageUrl": "https://i0.hdslb.com/bfs/archive/0e6a6721d56529446f43efe7b136f43ac3aae686.jpg",
+        "imageObservedAt": "2026-12-11T05:19:49.936Z",
+        "sha256": "ac5261276c89d55fdeb814645fde3b72b1b10dca68aa3e14b54f212b61559f4f",
+        "bytes": 381743,
+        "width": 1920,
+        "height": 1080
+      },
+      "currentEvidence": {
+        "path": "content/research/2026-12-11/bv1vyyxziey7-uploader-update.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "01dbd2a9712ec565e8c95502b169fc78fcfb0a3eb93c8d6a77628cb85530e6a3"
+      }
+    },
+    {
+      "bvid": "BV1cGso6ZEu6",
+      "publisherId": 15983236,
+      "previousPublisher": "绛璃和珂幽运营ing",
+      "currentPublisher": "AI小窝运营中",
+      "previousTitle": "白龙娘去旅行，赤龙娘来接班！你好，我叫绛璃【第一天】",
+      "currentTitle": "白龙娘去旅行，赤龙娘来接班！你好，我叫绛璃【第一天】",
+      "sourceSha256": "b0d5e616603e591d0fa1e95c0349703c6b837b7fb0660ac253158ca389302dab",
+      "previousEvidence": {
+        "path": "content/research/2026-11-21/bv1cgso6zeu6.json",
+        "sha256": "667a136f6fa35b2c5a765a16f06632c981fba28f62d68bb143315f4a8ec8cef4",
+        "kind": "browser-metadata-extract"
+      },
+      "previousCover": {
+        "publication": "https://www.bilibili.com/video/BV1cGso6ZEu6/",
+        "bvid": "BV1cGso6ZEu6",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1cGso6ZEu6",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-01T08:30:46.620Z",
+        "publisherId": 15983236,
+        "publisher": "绛璃和珂幽运营ing",
+        "title": "白龙娘去旅行，赤龙娘来接班！你好，我叫绛璃【第一天】",
+        "pubdate": 1793228925,
+        "imageUrl": "https://i0.hdslb.com/bfs/archive/1ae66fcced2b82e13d2231d9892f7081ec5208ee.jpg",
+        "imageObservedAt": "2026-12-01T08:38:10.131Z",
+        "sha256": "9806a9d80b23a00dad0e9a2d9ffe4035591c1346caeccd3c03b4e066bf150787",
+        "bytes": 310131,
+        "width": 1672,
+        "height": 940
+      },
+      "cover": {
+        "publication": "https://www.bilibili.com/video/BV1cGso6ZEu6/",
+        "bvid": "BV1cGso6ZEu6",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1cGso6ZEu6",
+        "observedAt": "2026-12-11T05:19:47.629Z",
+        "httpStatus": 200,
+        "code": 0,
+        "publisherId": 15983236,
+        "publisher": "AI小窝运营中",
+        "title": "白龙娘去旅行，赤龙娘来接班！你好，我叫绛璃【第一天】",
+        "pubdate": 1793228925,
+        "imageUrl": "https://i0.hdslb.com/bfs/archive/1ae66fcced2b82e13d2231d9892f7081ec5208ee.jpg",
+        "imageObservedAt": "2026-12-11T05:19:50.608Z",
+        "sha256": "9806a9d80b23a00dad0e9a2d9ffe4035591c1346caeccd3c03b4e066bf150787",
+        "bytes": 310131,
+        "width": 1672,
+        "height": 940
+      },
+      "currentEvidence": {
+        "path": "content/research/2026-12-11/bv1cgso6zeu6-uploader-update.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "74ec779e4766f34fc98ae8f45c0ac66ef1fcdabd5a27b74514d3964a082aa072"
+      }
+    }
+  ],
+  "rawBrowserCaptures": [
+    {
+      "range": [
+        1191,
+        1450
+      ],
+      "capturedAt": "2026-12-11T05:06:20.841Z",
+      "sha256": "faee726f36843d1e44fb79c51f818ed3384115231f33a578b2e3deed30a1efa6",
+      "records": 260
+    },
+    {
+      "range": [
+        1451,
+        1750
+      ],
+      "capturedAt": "2026-12-11T05:19:18.404Z",
+      "sha256": "41023ddb28454dc9121fc86438dfb3122edd78f53290e4865042d30a7f0f6953",
+      "records": 300
+    }
+  ],
+  "additions": {
+    "video": "bv1b3sr6velp",
+    "project": "dremig-whale-and-xuelong-codex-pets"
+  },
+  "winterEvidence": {
+    "path": "content/research/2026-12-11/bv1b3sr6velp.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "96bc71ca7026accf66752314a785b2ce3b5be117ed5e6f7ca86ca889111ccfdf"
+  },
+  "projectArtwork": {
+    "path": "content/research/2026-12-11/dremig-whale-xuelong-sprite-provenance.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "d0ce787d2f4e750287b4242741b3d4750904514b46a7983a96bf02c8f63c9f3a"
+  }
+}

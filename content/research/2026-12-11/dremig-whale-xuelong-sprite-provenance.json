@@ -1,0 +1,93 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "projects": [
+    {
+      "id": "dremig-whale-and-xuelong-codex-pets",
+      "publication": "https://github.com/Dremig/codex-deepseek-whale-chan/blob/0454fcf787a570c0c5c94bc3c0d58b85b5498975/README.md",
+      "publisher": "Dremig",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-11/dremig-whale-and-xuelong-codex-pets.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "97eb218530384e426f4810337bba6a61dfa3537001d28193d5d6b4de53ff3cbe"
+      },
+      "document": {
+        "path": "README.md",
+        "commit": "0454fcf787a570c0c5c94bc3c0d58b85b5498975",
+        "url": "https://github.com/Dremig/codex-deepseek-whale-chan/blob/0454fcf787a570c0c5c94bc3c0d58b85b5498975/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/Dremig/codex-deepseek-whale-chan/0454fcf787a570c0c5c94bc3c0d58b85b5498975/README.md",
+        "httpStatus": 200,
+        "observedAt": "2026-12-11T05:04:00.493Z",
+        "bytes": 2835,
+        "sha256": "b1fb88c47e236d1ed7d7eb12cf69772226c6243d2830603b9ef8d44c7b9eb905",
+        "gitBlob": "0ab8c6e81827318bc53c07e0e8428f23456a3409",
+        "gitBlobSha": "0ab8c6e81827318bc53c07e0e8428f23456a3409"
+      },
+      "declaration": {
+        "line": 13,
+        "text": "![DeepSeek Whale-chan animation spritesheet](pets/deepseek-whale-chan/spritesheet.webp)"
+      },
+      "image": {
+        "path": "pets/deepseek-whale-chan/spritesheet.webp",
+        "commit": "0454fcf787a570c0c5c94bc3c0d58b85b5498975",
+        "url": "https://github.com/Dremig/codex-deepseek-whale-chan/blob/0454fcf787a570c0c5c94bc3c0d58b85b5498975/pets/deepseek-whale-chan/spritesheet.webp",
+        "rawUrl": "https://raw.githubusercontent.com/Dremig/codex-deepseek-whale-chan/0454fcf787a570c0c5c94bc3c0d58b85b5498975/pets/deepseek-whale-chan/spritesheet.webp",
+        "httpStatus": 200,
+        "observedAt": "2026-12-11T05:04:02.515Z",
+        "bytes": 2512104,
+        "sha256": "dce18ff68945e7a867c1311117cda3065ca2a52440c65a2beef7a1bbbc6f6ff5",
+        "gitBlob": "37cd3a6148be9567e9fd2732e10c154578dbf76f",
+        "format": "webp",
+        "width": 1536,
+        "height": 2288
+      },
+      "additionalSheet": {
+        "image": {
+          "path": "pets/xuelong-dragon/spritesheet.webp",
+          "commit": "0454fcf787a570c0c5c94bc3c0d58b85b5498975",
+          "url": "https://github.com/Dremig/codex-deepseek-whale-chan/blob/0454fcf787a570c0c5c94bc3c0d58b85b5498975/pets/xuelong-dragon/spritesheet.webp",
+          "rawUrl": "https://raw.githubusercontent.com/Dremig/codex-deepseek-whale-chan/0454fcf787a570c0c5c94bc3c0d58b85b5498975/pets/xuelong-dragon/spritesheet.webp",
+          "httpStatus": 200,
+          "observedAt": "2026-12-11T05:04:03.679Z",
+          "bytes": 2735430,
+          "sha256": "a63f2d272019cbf06f6a6beb00dbc154abacc639e9524281fb1fa4b1d6ed03fc",
+          "gitBlob": "06108e87bd2c8983f7064b116dd7ae2d1d56c1b0",
+          "format": "webp",
+          "width": 1536,
+          "height": 2288
+        },
+        "declaration": {
+          "line": 20,
+          "text": "![Xuelong animation spritesheet](pets/xuelong-dragon/spritesheet.webp)"
+        }
+      },
+      "xuelongContribution": {
+        "readmeCredit": {
+          "line": 8,
+          "text": "| Xuelong (雪珑) | `xuelong-dragon` | An original dragon character with white hair, violet eyes, twin horns, wings, and a coiled, scaled tail. Contributed by [@xihucuyudaichi](https://github.com/xihucuyudaichi). |"
+        },
+        "initialCommit": {
+          "url": "https://github.com/Dremig/codex-deepseek-whale-chan/commit/85f0b90ac582b6ef41e191cbecc8b8044b59e0f9",
+          "author": {
+            "displayName": "xihucuyudaichi",
+            "id": 184029935,
+            "login": "Lafivibe",
+            "profile": "https://github.com/Lafivibe"
+          },
+          "date": "2026-09-24T03:23:35Z",
+          "files": [
+            "README.md",
+            "pets/xuelong-dragon/pet.json",
+            "pets/xuelong-dragon/spritesheet.webp"
+          ],
+          "sha": "85f0b90ac582b6ef41e191cbecc8b8044b59e0f9"
+        },
+        "currentProfile": {
+          "html_url": "https://github.com/Lafivibe",
+          "id": 184029935,
+          "login": "Lafivibe"
+        }
+      }
+    }
+  ]
+}
