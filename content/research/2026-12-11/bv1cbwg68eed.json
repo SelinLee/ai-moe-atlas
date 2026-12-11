@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1CBWg68EED/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:03:19.701Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1CBWg68EED",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1CBWg68EED",
+    "title": "Claude小姐献唱《请叫我的名字》昭和渣男之歌【AI MV大赛】",
+    "owner": {
+      "name": "ACity_莫铃",
+      "mid": 690796
+    },
+    "pubdate": 1794325868,
+    "duration": 140
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%E5%A4%A7%E5%B0%8F%E5%A7%90&order=click",
+    "observedAt": "2026-12-11T07:58:36.631Z",
+    "httpStatus": 200,
+    "htmlSha256": "86a463fc18cb65abc9abba0fa07d988620185da4cc4ec618399bf51069c6dbb0",
+    "indexedTitle": "Claude小姐献唱《请叫我的名字》昭和渣男之歌【AI MV大赛】",
+    "indexedPublisher": "ACity_莫铃"
+  },
+  "sourceSha256": "8bb17d7829c3063103f54c29b035cbb049b70e214a1f84aaf8b611ed12ef177b",
+  "descriptionSha256": "06785eefe4b0b7e7fa732154a82d557aae59b57e7f17cac726bddea6d687eb8a",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/354f0394eba12b3acda194e03da6b4241124aef5.jpg",
+    "observedAt": "2026-12-11T08:03:24.201Z",
+    "httpStatus": 200,
+    "width": 1672,
+    "height": 940,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 184417,
+    "sha256": "0748693fb3fb939ac15122b311754bb145523bc7ae4c0738e6bfdfd10a115214"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

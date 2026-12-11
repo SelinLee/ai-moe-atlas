@@ -1,0 +1,50 @@
+{
+  "url": "https://www.bilibili.com/video/BV11MkSzuEii/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:52:55.541Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV11MkSzuEii",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV11MkSzuEii",
+    "title": "大肥鱼：“被气泡顶到了……嗝儿～”",
+    "owner": {
+      "name": "Yukyra",
+      "mid": 3747582195011300
+    },
+    "pubdate": 1796607444,
+    "duration": 92
+  },
+  "discovery": {
+    "url": "https://explain.nul-een.com/?post=4491",
+    "observedAt": "2026-12-11T07:51:40.701Z",
+    "httpStatus": 200,
+    "htmlSha256": "baec84253c092a2483f34d752793fedbd993d81ae157e0ee09cb9e7bf2d033ba",
+    "indexedTitle": "排行第六十三：大肥鱼：“被气泡顶到了……嗝儿～”",
+    "indexedPublisher": "Yukyra"
+  },
+  "sourceSha256": "0f27b4d5df652fb22fa62dfaa1a7309063751dbbfd5cbf4bffc454e3abfabf82",
+  "descriptionSha256": "33405a62d0e7d6836029df9489b77bd81f58585eee58921dff6cc32e22aa2862",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 22143683,
+      "name": "Y悠嗖O"
+    },
+    {
+      "publisherId": 23315338,
+      "name": "这个刀子真甜"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/3038b7cbcd20257d761c9776937d0ac436c528d8.jpg",
+    "observedAt": "2026-12-11T07:52:57.477Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 207135,
+    "sha256": "9218590edb32606fb3f413d9eab936ff040fc5bd55dd2218a1fb258b44d27aad"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

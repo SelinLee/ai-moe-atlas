@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1ckn26XEr5/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:01:32.077Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ckn26XEr5",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1ckn26XEr5",
+    "title": "伪装成克劳德小姐的大肥鱼~",
+    "owner": {
+      "name": "taya11",
+      "mid": 3546816456952364
+    },
+    "pubdate": 1792669911,
+    "duration": 91
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%E5%A4%A7%E5%B0%8F%E5%A7%90&order=click",
+    "observedAt": "2026-12-11T07:58:36.631Z",
+    "httpStatus": 200,
+    "htmlSha256": "86a463fc18cb65abc9abba0fa07d988620185da4cc4ec618399bf51069c6dbb0",
+    "indexedTitle": "伪装成克劳德小姐的大肥鱼~",
+    "indexedPublisher": "taya11"
+  },
+  "sourceSha256": "b219ac41e9ac56c5fcf9f23946869181adc45a4dfc901722b3bfc91ff6d64e8e",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/8dc5c0d51f95852e859a006d6d2d8281ef018dc3.jpg",
+    "observedAt": "2026-12-11T08:01:32.401Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 165849,
+    "sha256": "8a30a67248921cceb806c4aab6e99a2e06b445dbe9ba9e654ec20b42b5e58a37"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

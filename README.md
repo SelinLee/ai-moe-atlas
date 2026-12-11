@@ -54,11 +54,11 @@
 [AI GIRLS · 初见 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ ·《吉田的万圣节》](https://note.com/chatgpt_ysd/n/n43469edeace1) · [カワムラ · Gemini 的自主决定权](https://note.com/chatgpt_ysd/n/na1af2456310d)
 
 <!-- category-picks:animations -->
-**[🎬 动画与视频二创](#animations)** · 2587 条记录\
+**[🎬 动画与视频二创](#animations)** · 2617 条记录\
 [如果聊天窗口就是她的整个世界](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大肥鱼的合租日常 · 第二季 1–6 集合集](https://www.bilibili.com/video/BV14F1uzPEPH/) · [第十一夜 · 不情愿的龙](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
-**[🐾 桌宠与交互项目](#desktop-pets)** · 290 个项目\
+**[🐾 桌宠与交互项目](#desktop-pets)** · 292 个项目\
 [dsh-TUI · Deepy 像素鲸鱼](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D 编程桌宠](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Kimi 娘 · Windows 任务提醒桌宠](https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md)
 
 <!-- category-picks:sources -->
@@ -458,14 +458,16 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 | 2 | [大肥鱼翻唱《人是猫》完整版](https://www.bilibili.com/video/BV1XXHD6sEe7/) | 星落落_oi | [381,128](https://api.bilibili.com/x/web-interface/view?bvid=BV1XXHD6sEe7) · 2026-12-11 14:50:23 |
 | 3 | [大肥鱼，你怎么穿着 Claude 的衣服](https://www.bilibili.com/video/BV1LBnb6aERV/) | 以尘动画 | [335,570](https://api.bilibili.com/x/web-interface/view?bvid=BV1LBnb6aERV) · 2026-12-11 14:50:23 |
 | 4 | [饿了好几个小时的大肥鱼](https://www.bilibili.com/video/BV1GsWv6jErZ/) | 东洋雪莲 | [332,770](https://api.bilibili.com/x/web-interface/view?bvid=BV1GsWv6jErZ) · 2026-12-11 14:50:26 |
-| 5 | [大肥鱼翻唱《One Last Kiss》](https://www.bilibili.com/video/BV1iR1TzmEis/) | 星落落_oi | [271,357](https://api.bilibili.com/x/web-interface/view?bvid=BV1iR1TzmEis) · 2026-12-01 02:41:37 |
-| 6 | [DeepSeek 娘 Cos · 说不痛苦那是假的](https://www.bilibili.com/video/BV1izsg6XEG6/) | 婉O呐 | [263,777](https://api.bilibili.com/x/web-interface/view?bvid=BV1izsg6XEG6) · 2026-12-11 14:50:28 |
-| 7 | [雨爱 · 司凤版 · 大鲸鱼翻唱](https://www.bilibili.com/video/BV1Baxj61ESa/) | 美味的肥鱼饭团 | [259,495](https://api.bilibili.com/x/web-interface/view?bvid=BV1Baxj61ESa) · 2026-12-11 14:50:28 |
-| 8 | [新宿决战 · DeepSeek 娘对豆包](https://www.bilibili.com/video/BV1dsai6CErz/) | 明末召唤师 | [259,435](https://api.bilibili.com/x/web-interface/view?bvid=BV1dsai6CErz) · 2026-12-11 14:50:30 |
-| 9 | [奶龙与豆包《Trouble Maker》· Token 没啦](https://www.bilibili.com/video/BV1stsZ6iESz/) | 青时晚 | [248,823](https://api.bilibili.com/x/web-interface/view?bvid=BV1stsZ6iESz) · 2026-12-11 14:50:30 |
-| 10 | [大肥鱼：自由美利鲸](https://www.bilibili.com/video/BV1YdxR6CE79/) | 真誠最高 | [247,805](https://api.bilibili.com/x/web-interface/view?bvid=BV1YdxR6CE79) · 2026-12-11 14:50:33 |
+| 5 | [大肥鱼吃完白饭胜利结算 · Minecraft 版](https://www.bilibili.com/video/BV1J91nzdEqA/) | AeXiaohu | [307,736](https://api.bilibili.com/x/web-interface/view?bvid=BV1J91nzdEqA) · 2026-12-11 16:01:09 |
+| 6 | [小睦遇到一只跟她很像的大肥鱼](https://www.bilibili.com/video/BV1Yg4i6xEEt/) | 东洋雪莲 | [306,187](https://api.bilibili.com/x/web-interface/view?bvid=BV1Yg4i6xEEt) · 2026-12-11 16:03:07 |
+| 7 | [大肥鱼翻唱《One Last Kiss》](https://www.bilibili.com/video/BV1iR1TzmEis/) | 星落落_oi | [271,357](https://api.bilibili.com/x/web-interface/view?bvid=BV1iR1TzmEis) · 2026-12-01 02:41:37 |
+| 8 | [DeepSeek 娘 Cos · 说不痛苦那是假的](https://www.bilibili.com/video/BV1izsg6XEG6/) | 婉O呐 | [263,777](https://api.bilibili.com/x/web-interface/view?bvid=BV1izsg6XEG6) · 2026-12-11 14:50:28 |
+| 9 | [雨爱 · 司凤版 · 大鲸鱼翻唱](https://www.bilibili.com/video/BV1Baxj61ESa/) | 美味的肥鱼饭团 | [259,495](https://api.bilibili.com/x/web-interface/view?bvid=BV1Baxj61ESa) · 2026-12-11 14:50:28 |
+| 10 | [新宿决战 · DeepSeek 娘对豆包](https://www.bilibili.com/video/BV1dsai6CErz/) | 明末召唤师 | [259,435](https://api.bilibili.com/x/web-interface/view?bvid=BV1dsai6CErz) · 2026-12-11 14:50:30 |
 
 <!-- animation-ranking:end -->
+
+补收 30 条二创，包括《大肥鱼吃完白饭胜利结算》的原投稿与 Minecraft 版，以及东洋雪莲的小睦和大肥鱼短片。新增稽子awa 的 DSH 插件和《吐梨邦》桌宠演示。 [点赞快照](content/research/2026-12-11/bilibili-cumulative-likes-december-11-hot-fan-works-and-pending-sources.json) · [来源核验](content/research/2026-12-11/verified-hot-fan-works-and-pending-sources.json)
 
 白紫 GPT 龙娘 Windows 桌宠补上与发行包中字节一致的立绘，出处链接到固定版本的 macOS 移植项目。收录 37 条二创与 4 篇カワムラ原帖，复核 4 条已有记录的累计点赞。新增 Blender 模型筛选，首项为 ThyiaKaya 的鲸鱼女仆模型，附分发条款与演示。歌曲目录加入《星光不设防》《喵喵霓虹》《天狼星的心脏》和《偶像》。 [点赞快照](content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json) · [来源核验](content/research/2026-12-11/verified-dragon-shared-art-and-fan-works.json)
 

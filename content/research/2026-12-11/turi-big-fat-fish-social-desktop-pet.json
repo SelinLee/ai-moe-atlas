@@ -1,0 +1,47 @@
+{
+  "url": "https://www.bilibili.com/video/BV1k6xe6PEW4/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:01:42.727Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1k6xe6PEW4",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1k6xe6PEW4",
+    "title": "我做了个能社交的桌面大肥鱼！10000只蓝色大肥鱼开party【B站AI创造公开赛】",
+    "owner": {
+      "name": "图灵的猫",
+      "mid": 371846699
+    },
+    "pubdate": 1793357889,
+    "duration": 136
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E6%A1%8C%E5%AE%A0%20%E6%BC%94%E7%A4%BA&order=click",
+    "observedAt": "2026-12-11T07:58:44.426Z",
+    "httpStatus": 200,
+    "htmlSha256": "4b7dd7c4799e2cb92f46aeb872923257e92fa0110dfa74f7231e58134a5204fa",
+    "indexedTitle": "我做了个能社交的桌面大肥鱼！10000只蓝色大肥鱼开party【B站AI创造公开赛】",
+    "indexedPublisher": "图灵的猫"
+  },
+  "sourceSha256": "321ecb13c9d119c1500ad157dbcda3cb62654e83d01599439132dbcff4c84c6f",
+  "descriptionSha256": "78c3cf648fe3bb15d9bac4489dd1a5125617f29d4c0a7978f03de725e791ce1b",
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-linked-beta-site",
+      "title": "吐梨邦 · turi.creaibo.com",
+      "url": "https://turi.creaibo.com/"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/3806c65661ec11e95066095bfed63c9fb1fcf59b.jpg",
+    "observedAt": "2026-12-11T08:01:43.750Z",
+    "httpStatus": 200,
+    "width": 1691,
+    "height": 953,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 1149705,
+    "sha256": "7bf995e827ecbbc5f27910e9842e0477b3162f8252fa6ef9e74b953a1b4427c8"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

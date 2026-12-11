@@ -1,0 +1,47 @@
+{
+  "url": "https://www.bilibili.com/video/BV1qDykz5Ez5/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:01:22.717Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1qDykz5Ez5",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1qDykz5Ez5",
+    "title": "叠甲小白龙",
+    "owner": {
+      "name": "漫花噬雪",
+      "mid": 35618274
+    },
+    "pubdate": 1795606933,
+    "duration": 412
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=GPT%E7%99%BD%E9%BE%99%E5%A8%98&order=click",
+    "observedAt": "2026-12-11T07:58:33.005Z",
+    "httpStatus": 200,
+    "htmlSha256": "90c6e5bf904236f494439a577dcfcb6a48a5b1f12a577c3f17bb7240e953bf75",
+    "indexedTitle": "叠甲小白龙",
+    "indexedPublisher": "漫花噬雪"
+  },
+  "sourceSha256": "f706910a6070e3928795dc85e1a8d29ec4b612bd1314a8b26426b4c7cf76c60b",
+  "descriptionSha256": "1a83f5cbf6a291988c5288b832ac3d28e81c4ceb4e8d8d2b5d01c07ec6500997",
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-cited-inspiration",
+      "title": "故障极其猫~~~",
+      "url": "https://b23.tv/UMXBYTZ"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/e43160e59d2c482cedd2d3017f6d4b5dcd1b2a4d.jpg",
+    "observedAt": "2026-12-11T08:01:24.803Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 633794,
+    "sha256": "4db9efa22df56e72e49bdb315ac887a4e1b2656aa23980d48b20c7b3a772de3f"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

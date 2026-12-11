@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1pwh26jEHL/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:01:22.721Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1pwh26jEHL",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1pwh26jEHL",
+    "title": "让GPT自己写的吃白饭的大白龙",
+    "owner": {
+      "name": "持花不是安诺",
+      "mid": 349415462
+    },
+    "pubdate": 1790337192,
+    "duration": 48
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=GPT%E7%99%BD%E9%BE%99%E5%A8%98&order=click",
+    "observedAt": "2026-12-11T07:58:33.005Z",
+    "httpStatus": 200,
+    "htmlSha256": "90c6e5bf904236f494439a577dcfcb6a48a5b1f12a577c3f17bb7240e953bf75",
+    "indexedTitle": "让GPT自己写的吃白饭的大白龙",
+    "indexedPublisher": "持花不是安诺"
+  },
+  "sourceSha256": "6d02bb26a9537c83ed7044a4a34de25a27e9147a13bd0b5ddf2300eee3974585",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/d79557faa8ece544e7c2ee981538ba41da88653a.jpg",
+    "observedAt": "2026-12-11T08:01:25.405Z",
+    "httpStatus": 200,
+    "width": 1091,
+    "height": 614,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 64716,
+    "sha256": "aba802b1a583ad063ece6a62c7410e3396bc5016c419fa66416a87e073b26782"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

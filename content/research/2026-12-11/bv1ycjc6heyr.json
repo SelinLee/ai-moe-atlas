@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1YCJC6hEYr/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:01:20.133Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YCJC6hEYr",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1YCJC6hEYr",
+    "title": "气出鲸叫",
+    "owner": {
+      "name": "oi鲸鲸",
+      "mid": 3546853958224413
+    },
+    "pubdate": 1792036471,
+    "duration": 31
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E9%B2%B8%E9%B1%BC%E5%A8%98&order=click",
+    "observedAt": "2026-12-11T07:58:28.538Z",
+    "httpStatus": 200,
+    "htmlSha256": "75f513468daa9d40cff3c3e76149ab5fdcbd1466da8017a314eb3dd2c26f4c89",
+    "indexedTitle": "气出鲸叫",
+    "indexedPublisher": "oi鲸鲸"
+  },
+  "sourceSha256": "ad46f7d6977421f247596d8c0cc00e91654757da94968c5749ccf51de3ad2e86",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/a9e4a76fde556d4cb3266236179fd72f7f9ff64d.jpg",
+    "observedAt": "2026-12-11T08:01:20.622Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 280827,
+    "sha256": "c02ea3ddb1140d62c0979c9edd540e817397885b6b6c517c01c9e04b44ed1ebd"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

@@ -1,0 +1,47 @@
+{
+  "url": "https://www.bilibili.com/video/BV1rxWi6eE4c/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:01:34.681Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rxWi6eE4c",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1rxWi6eE4c",
+    "title": "【互动视频】Claude大小姐要攻略我？",
+    "owner": {
+      "name": "Claude大小姐的日记本",
+      "mid": 10848422
+    },
+    "pubdate": 1794566450,
+    "duration": 3753
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%E5%A4%A7%E5%B0%8F%E5%A7%90&order=click",
+    "observedAt": "2026-12-11T07:58:36.631Z",
+    "httpStatus": 200,
+    "htmlSha256": "86a463fc18cb65abc9abba0fa07d988620185da4cc4ec618399bf51069c6dbb0",
+    "indexedTitle": "【互动视频】Claude大小姐要攻略我？",
+    "indexedPublisher": "Claude大小姐的日记本"
+  },
+  "sourceSha256": "00524298fe5e6ad8334622b4e6e34457d7e51bf7f1cc34d55bbc8c7eb18cab8f",
+  "descriptionSha256": "9a4445ce7a3d17979d2cab9a3a308cec29bbbe33655a8758c496a2e126e9cb70",
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-cited-design-archive",
+      "title": "lmy414/ai-chan-sheets",
+      "url": "https://github.com/lmy414/ai-chan-sheets"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/f9151d6fb7688163230be38afb79095b11eed705.jpg",
+    "observedAt": "2026-12-11T08:01:35.085Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 472558,
+    "sha256": "6cd639c3bd26033c489efdbdeb1407617e5a17dcbce9a68cd3ffec3f0d2355c0"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

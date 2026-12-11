@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1vHp96TEkg/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:01:20.145Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vHp96TEkg",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1vHp96TEkg",
+    "title": "小肥鱼这个生闷气",
+    "owner": {
+      "name": "末儿克丝Morx",
+      "mid": 72589033
+    },
+    "pubdate": 1791803129,
+    "duration": 60
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E9%B2%B8%E9%B1%BC%E5%A8%98&order=click",
+    "observedAt": "2026-12-11T07:58:28.538Z",
+    "httpStatus": 200,
+    "htmlSha256": "75f513468daa9d40cff3c3e76149ab5fdcbd1466da8017a314eb3dd2c26f4c89",
+    "indexedTitle": "小肥鱼这个生闷气",
+    "indexedPublisher": "末儿克丝Morx"
+  },
+  "sourceSha256": "e47af22151c60e11da6798d01f3334d910bab8dde803e0008e7b96eb7c14dfa3",
+  "descriptionSha256": "3e220eab17eb6371c29559baa23ebde92c9aa9a2eac8721d2a3828249e9d878c",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/44caefd76a37de86e9654667ce55fee9138cb07d.jpg",
+    "observedAt": "2026-12-11T08:01:20.982Z",
+    "httpStatus": 200,
+    "width": 720,
+    "height": 405,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 38156,
+    "sha256": "c0e747713252f934155ceb4713ab60bfc69185e206f29454bee2f9868dee1049"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

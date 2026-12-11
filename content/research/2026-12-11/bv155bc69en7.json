@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV155bC69En7/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:01:14.762Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV155bC69En7",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV155bC69En7",
+    "title": "肥鱼...........老了",
+    "owner": {
+      "name": "黑猫勇者",
+      "mid": 69180811
+    },
+    "pubdate": 1786804500,
+    "duration": 38
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98&order=click",
+    "observedAt": "2026-12-11T07:58:24.685Z",
+    "httpStatus": 200,
+    "htmlSha256": "5c0ad35387e4a9cd6f29dcaa2de9afd733c6e936ad820edd1eb23f64da253354",
+    "indexedTitle": "肥鱼...........老了",
+    "indexedPublisher": "黑猫勇者"
+  },
+  "sourceSha256": "4a2c5cf53d212de108abf7d5d4d673feb7aca9e60a1ec63f0228e8e5c7816f32",
+  "descriptionSha256": "1ca188016e8886866a0ff2c65dd0ea518f62b45f9d2bcc167e5d1d5d924ec474",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/186c0002bece6573e47a43aa8bdf04ae87ec41e9.jpg",
+    "observedAt": "2026-12-11T08:01:15.082Z",
+    "httpStatus": 200,
+    "width": 1280,
+    "height": 720,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 118015,
+    "sha256": "bb371b6fa53ddeed16dfb45238e4f82c93a1f3d0b46ef17a8cf147bba71b436c"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

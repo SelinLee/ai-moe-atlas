@@ -1,0 +1,46 @@
+{
+  "url": "https://www.bilibili.com/video/BV1g1Jr6pE6b/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:01:37.319Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1g1Jr6pE6b",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1g1Jr6pE6b",
+    "title": "当你给不同的ai娘戴上猫耳",
+    "owner": {
+      "name": "中分_背带裤",
+      "mid": 3706939525564443
+    },
+    "pubdate": 1792023327,
+    "duration": 61
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Gemini%E5%A8%98&order=click",
+    "observedAt": "2026-12-11T07:58:40.812Z",
+    "httpStatus": 200,
+    "htmlSha256": "c610a634bb2f0b0962d6a86ad5601cb7f4efa27dd52ff3a87a6ab71a70e4b20c",
+    "indexedTitle": "当你给不同的ai娘戴上猫耳",
+    "indexedPublisher": "中分_背带裤"
+  },
+  "sourceSha256": "d9ab979c38ce26c62a1c539aad6187cded58e9008e486faa46316d57dbe00b22",
+  "descriptionSha256": "d0484d85afb5edec3abd26089a0ff20dc777c21fc7a13fce0a71b5b4df5e78ae",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/8cab75692ffca8d271d846775e56baa30e4f8c8b.jpg",
+    "observedAt": "2026-12-11T08:01:38.456Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 434224,
+    "sha256": "0c04385180094206e6c538d71b63897c38261eea6cb901e3d5a64daa664c9d1c"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

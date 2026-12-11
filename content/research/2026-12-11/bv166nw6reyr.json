@@ -1,0 +1,50 @@
+{
+  "url": "https://www.bilibili.com/video/BV166nW6REyR/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:03:07.193Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV166nW6REyR",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV166nW6REyR",
+    "title": "“大肥鱼适合做女朋友吗？”",
+    "owner": {
+      "name": "学姐圆",
+      "mid": 30502823
+    },
+    "pubdate": 1792720800,
+    "duration": 196
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC&order=click",
+    "observedAt": "2026-12-11T07:58:19.483Z",
+    "httpStatus": 200,
+    "htmlSha256": "e97d3bb5b6fa835e2113998b458851f8a108c5aa15e73fd3468fef9835c16202",
+    "indexedTitle": "“大肥鱼适合做女朋友吗？”",
+    "indexedPublisher": "学姐圆"
+  },
+  "sourceSha256": "96c37d725fa46afba3421bc6ba13f3b2b105b05b00e91ba6e6d91c5e5fdb6506",
+  "descriptionSha256": "f3d9fe99c3a25b1194e5e80aa699bf9cc383553b8f68cca3bbbdbdb1523226e6",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 23315338,
+      "name": "这个刀子真甜"
+    },
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/cc5783635e45012faf732896e538d3062f5a1913.jpg",
+    "observedAt": "2026-12-11T08:03:17.962Z",
+    "httpStatus": 200,
+    "width": 1163,
+    "height": 654,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 108711,
+    "sha256": "b7809f2fd8854f6e3c427ead9e6b9e619698c1d0c906bbd2a1c3a0c99083146b"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

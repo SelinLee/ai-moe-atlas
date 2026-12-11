@@ -1,0 +1,52 @@
+{
+  "url": "https://www.bilibili.com/video/BV1JcnZ6nEDH/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:01:34.665Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1JcnZ6nEDH",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1JcnZ6nEDH",
+    "title": "来自ai娘的压迫感小曲",
+    "owner": {
+      "name": "钛合金猫娘",
+      "mid": 148027412
+    },
+    "pubdate": 1793021286,
+    "duration": 13
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Gemini%E5%A8%98&order=click",
+    "observedAt": "2026-12-11T07:58:40.812Z",
+    "httpStatus": 200,
+    "htmlSha256": "c610a634bb2f0b0962d6a86ad5601cb7f4efa27dd52ff3a87a6ab71a70e4b20c",
+    "indexedTitle": "来自ai娘的压迫感小曲",
+    "indexedPublisher": "钛合金猫娘"
+  },
+  "sourceSha256": "cd4108f21625fa2eee6e4918a50fac92deba692b58e91b70f199cccea2aaed2c",
+  "descriptionSha256": "be600f66a204e373fe89999087cdf3a523e3828552345b1785fd2ffa19fec591",
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    },
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "上善无形",
+      "url": "https://space.bilibili.com/4456176"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/a20737819abadc4bf0dec504cc2d188e28cb7096.jpg",
+    "observedAt": "2026-12-11T08:01:35.529Z",
+    "httpStatus": 200,
+    "width": 1832,
+    "height": 1030,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 230887,
+    "sha256": "1f51142c2f8b820beb9978a3d161f1fa82ac32cde41a60183d6ad5501590c1c6"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

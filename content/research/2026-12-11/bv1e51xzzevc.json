@@ -1,0 +1,54 @@
+{
+  "url": "https://www.bilibili.com/video/BV1e51xzZEvc/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:01:12.089Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1e51xzZEvc",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1e51xzZEvc",
+    "title": "回家晚了一点，把小睦和大肥鱼饿坏了",
+    "owner": {
+      "name": "东洋雪莲",
+      "mid": 1060544882
+    },
+    "pubdate": 1795780800,
+    "duration": 99
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98&order=click",
+    "observedAt": "2026-12-11T07:58:24.685Z",
+    "httpStatus": 200,
+    "htmlSha256": "5c0ad35387e4a9cd6f29dcaa2de9afd733c6e936ad820edd1eb23f64da253354",
+    "indexedTitle": "回家晚了一点，把小睦和大肥鱼饿坏了",
+    "indexedPublisher": "东洋雪莲"
+  },
+  "sourceSha256": "a6da5503ac7ad8de868fb2f04670236732e2509a46aa5974a6c03e8b9fd49893",
+  "descriptionSha256": "8f8108dee318b0f12a7885a27a6f4ae990ce6858acdcd38f2444a4478972a065",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 71923484,
+      "name": "小陈的脚凑凑的"
+    },
+    {
+      "publisherId": 22143683,
+      "name": "Y悠嗖O"
+    },
+    {
+      "publisherId": 23315338,
+      "name": "这个刀子真甜"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/fdea2b380d15ba20dd52716237d47eb5efba0ff5.jpg",
+    "observedAt": "2026-12-11T08:01:13.013Z",
+    "httpStatus": 200,
+    "width": 1586,
+    "height": 892,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 137690,
+    "sha256": "1c0c453f41ed3ffb84ffb514c0d07ff84654a1a2c2407181aace6850f557b64e"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

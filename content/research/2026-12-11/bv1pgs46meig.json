@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Pgs46mEig/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:01:40.231Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Pgs46mEig",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1Pgs46mEig",
+    "title": "最近的gemini",
+    "owner": {
+      "name": "何不焚河",
+      "mid": 17858438
+    },
+    "pubdate": 1795060007,
+    "duration": 74
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Gemini%E5%A8%98&order=click",
+    "observedAt": "2026-12-11T07:58:40.812Z",
+    "httpStatus": 200,
+    "htmlSha256": "c610a634bb2f0b0962d6a86ad5601cb7f4efa27dd52ff3a87a6ab71a70e4b20c",
+    "indexedTitle": "最近的gemini",
+    "indexedPublisher": "何不焚河"
+  },
+  "sourceSha256": "62dd9ef81f67dedef3e42866d1507f69cbd2b7b626bfdd09d19ef18e951cba9f",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/356a3daabdd6390f7c0163b87ec1a5aba302b40e.jpg",
+    "observedAt": "2026-12-11T08:01:40.648Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 285000,
+    "sha256": "d5cdffe50dc7d2b14f4bf524a68e36847515a3ee7c71c1f104f17e980a3c703c"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

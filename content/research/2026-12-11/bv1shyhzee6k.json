@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1SHyhzeE6k/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:01:17.260Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SHyhzeE6k",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1SHyhzeE6k",
+    "title": "大肥鱼：“你这个大变态一百分嘛~”偷看浏览记录的鲸",
+    "owner": {
+      "name": "织-梦-机",
+      "mid": 325822449
+    },
+    "pubdate": 1795231440,
+    "duration": 60
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E9%B2%B8%E9%B1%BC%E5%A8%98&order=click",
+    "observedAt": "2026-12-11T07:58:28.538Z",
+    "httpStatus": 200,
+    "htmlSha256": "75f513468daa9d40cff3c3e76149ab5fdcbd1466da8017a314eb3dd2c26f4c89",
+    "indexedTitle": "大肥鱼：“你这个大变态一百分嘛~”偷看浏览记录的鲸",
+    "indexedPublisher": "织-梦-机"
+  },
+  "sourceSha256": "b27186bec43bd367274c3dbed49466dd306e2f31a41a2f6ebb96d196b8812b8c",
+  "descriptionSha256": "eed6b901d9c4eaf27be88b479a487f4ff4aebcc3c9bf7e2e13c278c0e044830d",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/6e04073728a043191ca640d82fb10ab3a199b41f.jpg",
+    "observedAt": "2026-12-11T08:01:17.800Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 110392,
+    "sha256": "6a7eae211ca488a42d3f1f5e9c410b9905beff45b4671639e744f2937fc8bbac"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

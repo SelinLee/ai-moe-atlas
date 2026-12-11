@@ -1,0 +1,47 @@
+{
+  "url": "https://www.bilibili.com/video/BV1ucxy6rE5X/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:01:32.075Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ucxy6rE5X",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1ucxy6rE5X",
+    "title": "第一集＂Claude大小姐不会捡到野生肥鱼＂【AI全民制作人】",
+    "owner": {
+      "name": "柚笺Reverie",
+      "mid": 340584229
+    },
+    "pubdate": 1793425534,
+    "duration": 89
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%E5%A4%A7%E5%B0%8F%E5%A7%90&order=click",
+    "observedAt": "2026-12-11T07:58:36.631Z",
+    "httpStatus": 200,
+    "htmlSha256": "86a463fc18cb65abc9abba0fa07d988620185da4cc4ec618399bf51069c6dbb0",
+    "indexedTitle": "第一集＂Claude大小姐不会捡到野生肥鱼＂【AI全民制作人】",
+    "indexedPublisher": "柚笺Reverie"
+  },
+  "sourceSha256": "e76a505810f5114b7c97b2a5a95d62cbcaceba8028f7c080e0a4c5d837ef057f",
+  "descriptionSha256": "6b38694557f9146dea8a39827e7c645352263b6571cee76c6d923332acb8ae39",
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-linked-next-episode",
+      "title": "柚笺Reverie · 第二集",
+      "url": "https://b23.tv/A9VEWzB"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/aeb121f653de087d5d710e001505565929bcf1db.jpg",
+    "observedAt": "2026-12-11T08:01:32.881Z",
+    "httpStatus": 200,
+    "width": 2540,
+    "height": 1429,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 305605,
+    "sha256": "ca1094657885e7dcb69b3845a111b5d70cac4b6d88600b15734e3fd16a6ef9cc"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

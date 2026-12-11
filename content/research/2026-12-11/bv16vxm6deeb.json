@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV16VxM6dEeb/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:01:04.154Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV16VxM6dEeb",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV16VxM6dEeb",
+    "title": "可观测宇宙最可爱的古风大肥鱼",
+    "owner": {
+      "name": "VKmich16",
+      "mid": 1836020534
+    },
+    "pubdate": 1793085921,
+    "duration": 47
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC&order=click",
+    "observedAt": "2026-12-11T07:58:19.483Z",
+    "httpStatus": 200,
+    "htmlSha256": "e97d3bb5b6fa835e2113998b458851f8a108c5aa15e73fd3468fef9835c16202",
+    "indexedTitle": "可观测宇宙最可爱的古风大肥鱼",
+    "indexedPublisher": "VKmich16"
+  },
+  "sourceSha256": "4151308a4a61c554f1961de15bd5e2576de2e6004a5b83072ab1c2f704e6ce51",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/f1a5e16be8bb9547fbc76d8842180cff5565075a.jpg",
+    "observedAt": "2026-12-11T08:01:07.302Z",
+    "httpStatus": 200,
+    "width": 1137,
+    "height": 640,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 145936,
+    "sha256": "64216698d04665bc16a1ba4a11aa3108434c7433ec604a8450d65d3379a0b1f1"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

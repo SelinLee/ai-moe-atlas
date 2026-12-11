@@ -1,0 +1,66 @@
+{
+  "url": "https://www.bilibili.com/video/BV1LQ7j6WEyD/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:01:14.770Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1LQ7j6WEyD",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1LQ7j6WEyD",
+    "title": "🐋DeepSeek不是罪过~🐋",
+    "owner": {
+      "name": "uulumine゛",
+      "mid": 285041722
+    },
+    "pubdate": 1782511736,
+    "duration": 56
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98&order=click",
+    "observedAt": "2026-12-11T07:58:24.685Z",
+    "httpStatus": 200,
+    "htmlSha256": "5c0ad35387e4a9cd6f29dcaa2de9afd733c6e936ad820edd1eb23f64da253354",
+    "indexedTitle": "🐋DeepSeek不是罪过~🐋",
+    "indexedPublisher": "uulumine゛"
+  },
+  "sourceSha256": "9ff4896bf61c770497709f4b6d835b70ed2dfce55530f1c331cf70df08efb119",
+  "descriptionSha256": "f3a3fa06b77d20b0a3bff8d128bcc5a081b7b3d424a31e3d12cae0f095fe10d9",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    },
+    {
+      "publisherId": 576752213,
+      "name": "看欧尼麦看的"
+    },
+    {
+      "publisherId": 1060544882,
+      "name": "东洋雪莲"
+    }
+  ],
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    },
+    {
+      "role": "uploader-cited-motion-reference",
+      "title": "Teshlatte ·【千夏】",
+      "url": "https://www.bilibili.com/video/BV1yQALzCEYE/"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/17f655abee0170c27a5f42aecac14dd8ddbc256c.jpg",
+    "observedAt": "2026-12-11T08:01:15.499Z",
+    "httpStatus": 200,
+    "width": 1671,
+    "height": 939,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 171293,
+    "sha256": "c3517ad0cb55e6e8b67c411b8e692a92837e7bf2eafff38cde475d0fd8f1c181"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

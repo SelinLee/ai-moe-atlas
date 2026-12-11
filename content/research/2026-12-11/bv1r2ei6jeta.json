@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1R2ei6jEta/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:01:12.097Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1R2ei6jEta",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1R2ei6jEta",
+    "title": "当各个AI帮你干活时belike：",
+    "owner": {
+      "name": "逆望喵",
+      "mid": 385199353
+    },
+    "pubdate": 1789900683,
+    "duration": 120
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98&order=click",
+    "observedAt": "2026-12-11T07:58:24.685Z",
+    "httpStatus": 200,
+    "htmlSha256": "5c0ad35387e4a9cd6f29dcaa2de9afd733c6e936ad820edd1eb23f64da253354",
+    "indexedTitle": "当各个AI帮你干活时belike：",
+    "indexedPublisher": "逆望喵"
+  },
+  "sourceSha256": "cbe9065adb03a19c9615c62d76a7a479fbee7e64e0778f6989dd1a80deabdb36",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/5bd2526b6eeb061f10cb445439d2d7c8a08ca992.jpg",
+    "observedAt": "2026-12-11T08:01:12.599Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 469993,
+    "sha256": "7a4086278f7789562fae8dcd3aea417f9775e017e35338105567da42e14361de"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

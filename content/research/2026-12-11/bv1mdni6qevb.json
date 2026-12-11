@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1MDni6qEVB/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:01:27.153Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1MDni6qEVB",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1MDni6qEVB",
+    "title": "克小姐和大肥鱼的不同人生",
+    "owner": {
+      "name": "taya11",
+      "mid": 3546816456952364
+    },
+    "pubdate": 1792573098,
+    "duration": 122
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%E5%A4%A7%E5%B0%8F%E5%A7%90&order=click",
+    "observedAt": "2026-12-11T07:58:36.631Z",
+    "httpStatus": 200,
+    "htmlSha256": "86a463fc18cb65abc9abba0fa07d988620185da4cc4ec618399bf51069c6dbb0",
+    "indexedTitle": "克小姐和大肥鱼的不同人生",
+    "indexedPublisher": "taya11"
+  },
+  "sourceSha256": "8ecc9996dd730357c6725fd6f2f79cbdebbcec4dfd929e2dfe4cc2938e714c11",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/3d0f3005d848734da13fe18a516e63c1791345c2.jpg",
+    "observedAt": "2026-12-11T08:01:30.317Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 123129,
+    "sha256": "0428f2b52f7fd8818b93ff569c182147f252655fe5a1c18834b664e2cc7ad82c"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

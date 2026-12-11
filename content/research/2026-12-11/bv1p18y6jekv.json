@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1P18y6jEkV/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:01:09.050Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1P18y6jEkV",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1P18y6jEkV",
+    "title": "当大肥鱼吃完你的token后……",
+    "owner": {
+      "name": "芝士蓝白碗",
+      "mid": 484735944
+    },
+    "pubdate": 1787392814,
+    "duration": 11
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC&order=click",
+    "observedAt": "2026-12-11T07:58:19.483Z",
+    "httpStatus": 200,
+    "htmlSha256": "e97d3bb5b6fa835e2113998b458851f8a108c5aa15e73fd3468fef9835c16202",
+    "indexedTitle": "当大肥鱼吃完你的token后……",
+    "indexedPublisher": "芝士蓝白碗"
+  },
+  "sourceSha256": "d3ef7684f053ebb746d07c5ce05dd51ac5ef9b3c93011c928f01f4cc658dc1ef",
+  "descriptionSha256": "4d40b83fde74ecfbe315a4055d846e7a69f2ef19ae46ec6da28dab99d045ee53",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/8c1dcc4df18f544218f97b6a58d49cef562ac754.jpg",
+    "observedAt": "2026-12-11T08:01:10.072Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 267035,
+    "sha256": "b61d138c3317cb63a4aabae6389b15f11e9e1e050b6c594f238e79954a888963"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

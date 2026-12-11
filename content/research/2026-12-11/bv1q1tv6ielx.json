@@ -1,0 +1,46 @@
+{
+  "url": "https://www.bilibili.com/video/BV1q1tv6iELX/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:01:04.181Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1q1tv6iELX",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1q1tv6iELX",
+    "title": "完了，家里遭蓝色大肥鱼了",
+    "owner": {
+      "name": "中分_背带裤",
+      "mid": 3706939525564443
+    },
+    "pubdate": 1788484036,
+    "duration": 31
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC&order=click",
+    "observedAt": "2026-12-11T07:58:19.483Z",
+    "httpStatus": 200,
+    "htmlSha256": "e97d3bb5b6fa835e2113998b458851f8a108c5aa15e73fd3468fef9835c16202",
+    "indexedTitle": "完了，家里遭蓝色大肥鱼了",
+    "indexedPublisher": "中分_背带裤"
+  },
+  "sourceSha256": "67f07d7daad3580a63e36195cfaec0ef51d670e5c7fc52b7f0c5df925c08093c",
+  "descriptionSha256": "c40124ed3b416323c35f0d6911679044f660ff282d715cf9288c3c469bb71a48",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 23315338,
+      "name": "这个刀子真甜"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/473f30f9e97b8105cb3e509bcccaf742ede2ccc0.jpg",
+    "observedAt": "2026-12-11T08:01:06.763Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 310169,
+    "sha256": "e9db5017ed675884fc06c553dde532a40a45111b4aab247d20ea3212212982dc"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

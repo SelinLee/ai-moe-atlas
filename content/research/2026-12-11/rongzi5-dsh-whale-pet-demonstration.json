@@ -1,0 +1,57 @@
+{
+  "url": "https://www.bilibili.com/video/BV1yHb261EUT/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:01:40.241Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yHb261EUT",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1yHb261EUT",
+    "title": "[dsh插件]大肥鱼桌宠",
+    "owner": {
+      "name": "稽子awa",
+      "mid": 199839784
+    },
+    "pubdate": 1786813787,
+    "duration": 89
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E6%A1%8C%E5%AE%A0%20%E6%BC%94%E7%A4%BA&order=click",
+    "observedAt": "2026-12-11T07:58:44.426Z",
+    "httpStatus": 200,
+    "htmlSha256": "4b7dd7c4799e2cb92f46aeb872923257e92fa0110dfa74f7231e58134a5204fa",
+    "indexedTitle": "[dsh插件]大肥鱼桌宠",
+    "indexedPublisher": "稽子awa"
+  },
+  "sourceSha256": "0085e3ad559bac8a38d3c4a27bed0db027a609ef4b757603d70b037193b41803",
+  "descriptionSha256": "f5e80797e5a0a33dcfb0624f3f9619cb59a81fe2ec129ad92f3b77b9359bb560",
+  "verifiedPublicReferences": [
+    {
+      "role": "pinned-project-documentation",
+      "title": "rongzi5/dsh-whale-pet · README.zh.md",
+      "url": "https://github.com/rongzi5/dsh-whale-pet/blob/59db6591091648732149f3e3943ef3a3172bdabc/README.zh.md"
+    },
+    {
+      "role": "code-license",
+      "title": "rongzi5/dsh-whale-pet · LICENSE",
+      "url": "https://github.com/rongzi5/dsh-whale-pet/blob/59db6591091648732149f3e3943ef3a3172bdabc/LICENSE"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/47212b13d76158eed75969ed6140c256faa26282.jpg",
+    "observedAt": "2026-12-11T08:01:40.993Z",
+    "httpStatus": 200,
+    "width": 391,
+    "height": 220,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 4429,
+    "sha256": "582a1a7ca3c52bc1c8fcffbe774329f169e035a77fbeb5fa7045b9b7c27e183c"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload.",
+  "pinnedProject": {
+    "path": "content/research/2026-12-11/rongzi5-whale-pet-pinned-source.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "9c9b0755e32cb3852f9fac9cc530316b81864da51517e9f28bc762eab99bf9a4"
+  }
+}

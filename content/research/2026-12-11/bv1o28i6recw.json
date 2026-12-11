@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1o28i6rEcw/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:01:17.275Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1o28i6rEcw",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1o28i6rEcw",
+    "title": "哦鲸鲸正在攻击不给她喂食token的用户",
+    "owner": {
+      "name": "魔王的紫色话筒",
+      "mid": 457814016
+    },
+    "pubdate": 1787313024,
+    "duration": 11
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E9%B2%B8%E9%B1%BC%E5%A8%98&order=click",
+    "observedAt": "2026-12-11T07:58:28.538Z",
+    "httpStatus": 200,
+    "htmlSha256": "75f513468daa9d40cff3c3e76149ab5fdcbd1466da8017a314eb3dd2c26f4c89",
+    "indexedTitle": "哦鲸鲸正在攻击不给她喂食token的用户",
+    "indexedPublisher": "魔王的紫色话筒"
+  },
+  "sourceSha256": "db9c662b204cf11e0d3df85a147aa2842f2b72c82716fb67b5d5708bbddf10e5",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/a84a95cbada01c4857f1ed18723ca14c61b774ac.jpg",
+    "observedAt": "2026-12-11T08:01:18.387Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 285903,
+    "sha256": "384380a2d7d6d0a813992142d0a3b96da922de954a9f1299023f85868a1676d9"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}
