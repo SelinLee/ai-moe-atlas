@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1ALCczPE99/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:26:18.653Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ALCczPE99",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1ALCczPE99",
+    "title": "我才不是小傻龙【AI整活放映厅】",
+    "owner": {
+      "name": "土豆AX",
+      "mid": 510979050
+    },
+    "pubdate": 1796726723,
+    "duration": 61
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%B0%8F%E5%82%BB%E9%BE%99&order=pubdate",
+    "observedAt": "2026-12-11T05:58:41.581Z",
+    "httpStatus": 200,
+    "htmlSha256": "deed978fe0eeeb249f7710459e6da148a814603497e2116136d30cb385b40704",
+    "indexedTitle": "我才不是小傻龙【AI整活放映厅】",
+    "indexedPublisher": "土豆AX"
+  },
+  "sourceSha256": "44593c95b2fd37bcec4db71c2b2a42030c1f8cbf51fd2ac45e2564e3188006d1",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/a65a3c9977320a7187547d0363bc4d6dbb2d2015.jpg",
+    "observedAt": "2026-12-11T06:26:19.379Z",
+    "httpStatus": 200,
+    "width": 1918,
+    "height": 1079,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 146874,
+    "sha256": "e57e1e8fdcf5881f36768f6406e7fe6017f2510687208a629edb5df357c6107b"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1b5CEzZEYH/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:26:06.447Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1b5CEzZEYH",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1b5CEzZEYH",
+    "title": "Claude大小姐想开启病娇模式，但失败了",
+    "owner": {
+      "name": "啵啵鲜奶猫",
+      "mid": 3348756
+    },
+    "pubdate": 1796911521,
+    "duration": 35
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%20%E5%A4%A7%E5%B0%8F%E5%A7%90&order=pubdate",
+    "observedAt": "2026-12-11T05:58:37.536Z",
+    "httpStatus": 200,
+    "htmlSha256": "1b688f07042e52f1cfd44ae6f9c1dac6c8cfd6311453087e57ecb267edfdf31a",
+    "indexedTitle": "Claude大小姐想开启病娇模式，但失败了",
+    "indexedPublisher": "啵啵鲜奶猫"
+  },
+  "sourceSha256": "aef18f238a614edc7e0132a104904a4c208588fde635732cb4dc767f41508c47",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/f691e7d90571baf714fe39d541b5c9a1e1be259a.jpg",
+    "observedAt": "2026-12-11T06:26:07.113Z",
+    "httpStatus": 200,
+    "width": 992,
+    "height": 558,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 127636,
+    "sha256": "869057205b09fda4ac75c71b9e5cbba4aa22f1c66656ea5cc1e771e881a93636"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

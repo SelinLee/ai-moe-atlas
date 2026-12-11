@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1ayCjzbEuz/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:26:37.764Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ayCjzbEuz",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1ayCjzbEuz",
+    "title": "大肥鱼的呼噜声太大，吵到Claude娘和ChatGPT娘睡不着",
+    "owner": {
+      "name": "古城酱要变成光",
+      "mid": 13270936
+    },
+    "pubdate": 1796898010,
+    "duration": 46
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E7%99%BD%E9%BE%99%E5%A8%98&order=pubdate",
+    "observedAt": "2026-12-11T05:58:53.088Z",
+    "httpStatus": 200,
+    "htmlSha256": "d0f8ba1f7c948dfe5191badc1a148656f3cbf1ac78e4caa75662d2e4bb4355e4",
+    "indexedTitle": "大肥鱼的呼噜声太大，吵到Claude娘和ChatGPT娘睡不着",
+    "indexedPublisher": "古城酱要变成光"
+  },
+  "sourceSha256": "8afb59653ea3a3fceb3326a4a42389b05f7cd0246c88f63cb4719ea364540a0c",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/a2a358875e5021af1e0e19037f7318f0b5f42f02.jpg",
+    "observedAt": "2026-12-11T06:26:39.910Z",
+    "httpStatus": 200,
+    "width": 1280,
+    "height": 720,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 175872,
+    "sha256": "1b52135abcf683baa2b23b3f4cebd843fbe0a75a12e4373137ab84dc7b94a744"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

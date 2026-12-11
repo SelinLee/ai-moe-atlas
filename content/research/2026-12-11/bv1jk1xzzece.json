@@ -1,0 +1,46 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Jk1xzzECE/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:26:31.652Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Jk1xzzECE",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1Jk1xzzECE",
+    "title": "千问娘穿红白巫女服跳《八重摇》！紫发麻花辫一镜还原名场面",
+    "owner": {
+      "name": "穿睡衣的小白白",
+      "mid": 10706217
+    },
+    "pubdate": 1796381400,
+    "duration": 12
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%8D%83%E9%97%AE%E5%A8%98%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T05:58:45.421Z",
+    "httpStatus": 200,
+    "htmlSha256": "107727a574a6541151b813c01d2af82eff730c61fe13363b1c4918cf0e8eded0",
+    "indexedTitle": "千问娘穿红白巫女服跳《八重摇》！紫发麻花辫一镜还原名场面",
+    "indexedPublisher": "穿睡衣的小白白"
+  },
+  "sourceSha256": "ddfe531556cac1aa240f30694d04a372a87bec520d3f6596f21430d452d9b76c",
+  "descriptionSha256": "ac5e246e48145681ecba4fe0ef94fb767cfe67bc17085449fda7fefb43d283f7",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/5ce90393bda2e1696a0991490417eb6e57dc2069.png",
+    "observedAt": "2026-12-11T06:26:34.820Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "png",
+    "usable": true,
+    "bytes": 2631858,
+    "sha256": "dae50ce2032525e223b48446f18fcf2d80c337595a7e0e0dc38d3fcfea0d02be"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

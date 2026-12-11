@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1NRCxzCEoS/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:25:41.636Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1NRCxzCEoS",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1NRCxzCEoS",
+    "title": "大肥鱼番外5",
+    "owner": {
+      "name": "小小鱼不肥z",
+      "mid": 3546579612993966
+    },
+    "pubdate": 1796965967,
+    "duration": 151
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T05:58:30.485Z",
+    "httpStatus": 200,
+    "htmlSha256": "5d3e5fde10f5728bd31cf8258d9460f626747e067548b78c52ecb2d2565d313e",
+    "indexedTitle": "大肥鱼番外5",
+    "indexedPublisher": "小小鱼不肥z"
+  },
+  "sourceSha256": "7e8d1f918f36bbcedca5a4c82aaa8bf6d65939291223808bfbe1659a7b06f085",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/9e19554bf15d99ce561e46d67172efa161a37844.jpg",
+    "observedAt": "2026-12-11T06:25:48.271Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 440056,
+    "sha256": "484259cb4b51cace3cf375a4bb8529b05a3c1c1a1f2779d3e39bd62e1c4c994d"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

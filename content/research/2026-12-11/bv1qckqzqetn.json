@@ -1,0 +1,47 @@
+{
+  "url": "https://www.bilibili.com/video/BV1QckQzQETN/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:26:10.855Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1QckQzQETN",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1QckQzQETN",
+    "title": "冰冰冰冰冰冰！我把一块冰削成了大肥鱼【B站AI创造公开赛】【Day 52】",
+    "owner": {
+      "name": "Claude大小姐在B站",
+      "mid": 3690999140321293
+    },
+    "pubdate": 1796896800,
+    "duration": 76
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%20%E5%A4%A7%E5%B0%8F%E5%A7%90&order=pubdate",
+    "observedAt": "2026-12-11T05:58:37.536Z",
+    "httpStatus": 200,
+    "htmlSha256": "1b688f07042e52f1cfd44ae6f9c1dac6c8cfd6311453087e57ecb267edfdf31a",
+    "indexedTitle": "冰冰冰冰冰冰！我把一块冰削成了大肥鱼【B站AI创造公开赛】【Day 52】",
+    "indexedPublisher": "Claude大小姐在B站"
+  },
+  "sourceSha256": "e0a16535cb0813425e9558d387662d96ef9a7eee4110002f100a9ecfd4c97704",
+  "descriptionSha256": "2643aae2fb030d497613537a583ec58937d1b05074aebbff6e4d0508dcb59702",
+  "verifiedPublicReferences": [
+    {
+      "role": "creator-game",
+      "title": "冰冰冰，冰雕大肥鱼",
+      "url": "https://www.bilibili.com/toy/bingbing-dafeiyu/index.html"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/ff4e10e7502e5197b0f20bb27f3747b241be9114.png",
+    "observedAt": "2026-12-11T06:26:12.765Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "png",
+    "usable": true,
+    "bytes": 2474282,
+    "sha256": "86d82087aa5b203fc7626dc9a5bcae1bda00911fe8998372d217c19a55e0674e"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

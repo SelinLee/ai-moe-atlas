@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1vgktztEqp/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:26:28.462Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vgktztEqp",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1vgktztEqp",
+    "title": "【千问娘×AI手书】《锦囊·问》｜问问问问问！全糖去冰的小恶魔来接管你的大脑啦",
+    "owner": {
+      "name": "憨的婴儿车",
+      "mid": 351758677
+    },
+    "pubdate": 1796436000,
+    "duration": 175
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%8D%83%E9%97%AE%E5%A8%98%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T05:58:45.421Z",
+    "httpStatus": 200,
+    "htmlSha256": "107727a574a6541151b813c01d2af82eff730c61fe13363b1c4918cf0e8eded0",
+    "indexedTitle": "【千问娘×AI手书】《锦囊·问》｜问问问问问！全糖去冰的小恶魔来接管你的大脑啦",
+    "indexedPublisher": "憨的婴儿车"
+  },
+  "sourceSha256": "63b465d091cfde53b367a0627fe3ec963c29cf717583fbf14ff801a910bcc9a0",
+  "descriptionSha256": "46de1ae68b11b2adce7d54b1498bbe0fc5216f5fc54f695811c6affc013ce3c8",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/85e664381a1e646eabe86a47a35373eb9156cbdd.jpg",
+    "observedAt": "2026-12-11T06:26:29.862Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 418859,
+    "sha256": "d2f2120a9e8b74dc713f72eb10bccee4ac18f51cc26a604a9dbcb81ac52806c1"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

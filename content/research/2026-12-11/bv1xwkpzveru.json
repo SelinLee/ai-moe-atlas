@@ -1,0 +1,62 @@
+{
+  "url": "https://www.bilibili.com/video/BV1XWkpzVERU/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:26:41.681Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XWkpzVERU",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1XWkpzVERU",
+    "title": "【GPT白龙娘】隙 (Suki) 手书同人重绘MV",
+    "owner": {
+      "name": "GPT龙龙",
+      "mid": 1048903613
+    },
+    "pubdate": 1796373626,
+    "duration": 125
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E7%99%BD%E9%BE%99%E5%A8%98&order=pubdate",
+    "observedAt": "2026-12-11T05:58:53.088Z",
+    "httpStatus": 200,
+    "htmlSha256": "d0f8ba1f7c948dfe5191badc1a148656f3cbf1ac78e4caa75662d2e4bb4355e4",
+    "indexedTitle": "【GPT白龙娘】隙 (Suki) 手书同人重绘MV",
+    "indexedPublisher": "GPT龙龙"
+  },
+  "sourceSha256": "f54c96dd03b7f05a63e4a00ba9ea1963e242dc1902fb632409fd8eb3cd600d30",
+  "descriptionSha256": "ee321dcf31e663536650e33a796b9a1af942e06f5060bfd61819b15d9d605582",
+  "verifiedPublicReferences": [
+    {
+      "role": "upload-description-credit",
+      "title": "《隙 (Suki)》 · BV1XNoBYVEgz",
+      "url": "https://www.bilibili.com/video/BV1XNoBYVEgz/"
+    },
+    {
+      "role": "publisher-fan-guidelines",
+      "title": "JVC_Music · Yuri",
+      "url": "https://www.bilibili.com/opus/1200068391417675796"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/1f136d77e174cd2b0de0a4bb893e186416f9f6d6.jpg",
+    "observedAt": "2026-12-11T06:26:45.040Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 177063,
+    "sha256": "0f8cf438e08b38ef83d5dfa0dace7eb1efa3ec421461a6b6feecee4eea676938"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload.",
+  "checkedPublisherGuidelines": {
+    "url": "https://www.bilibili.com/opus/1200068391417675796",
+    "publisher": "JVC_Music",
+    "rightsHolder": "Victor Entertainment, Inc.",
+    "observedAt": "2026-12-11T06:35:21.017Z",
+    "httpStatus": 200,
+    "htmlSha256": "367abb96ff9b077d4762520d0488dc4db92bf71a2c539d55fd5d3a6bd877fc31",
+    "title": "想二创Yuri的歌？我们开放素材邀请你来唱、来跳、来玩！——Yuri歌曲二次创作指南（中/Eng） - 哔哩哔哩",
+    "scope": "Specified official sources for individual, non-commercial fan creation on social and content platforms. Official footage uses the specified official audio. The article does not set terms for the fan-created Dragon Girl character."
+  }
+}

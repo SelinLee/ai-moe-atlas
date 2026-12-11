@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1x9C5zyEHW/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:25:57.276Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1x9C5zyEHW",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1x9C5zyEHW",
+    "title": "大肥鱼，有尾巴就不能躺着刷手机咯",
+    "owner": {
+      "name": "小龙娘开机了",
+      "mid": 490267321
+    },
+    "pubdate": 1796959200,
+    "duration": 26
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T05:58:30.485Z",
+    "httpStatus": 200,
+    "htmlSha256": "5d3e5fde10f5728bd31cf8258d9460f626747e067548b78c52ecb2d2565d313e",
+    "indexedTitle": "大肥鱼，有尾巴就不能躺着刷手机咯",
+    "indexedPublisher": "小龙娘开机了"
+  },
+  "sourceSha256": "9cb7445cb243e1b0a7d0651e8d8028ce58d108d2425459e7860312c26cd50c96",
+  "descriptionSha256": "66e2f72626d032d530834e4d373df910d0b1314a58a962838bc3f3cac28d3ce3",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/724666cba14f2dcfb58fcb78f9c3243d2c73f9c4.jpg",
+    "observedAt": "2026-12-11T06:25:58.510Z",
+    "httpStatus": 200,
+    "width": 1664,
+    "height": 936,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 304134,
+    "sha256": "601162763f7c10ae50e1a60c19f7afe8272cede32397d54c073d44eb275128b3"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

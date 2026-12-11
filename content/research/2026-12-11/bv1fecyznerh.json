@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1fECYznErH/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:26:24.500Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fECYznErH",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1fECYznErH",
+    "title": "挑战偷喝奶茶不被千问娘发现",
+    "owner": {
+      "name": "蒼蕪Shizuku",
+      "mid": 3546687645681905
+    },
+    "pubdate": 1796775743,
+    "duration": 11
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%8D%83%E9%97%AE%E5%A8%98%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T05:58:45.421Z",
+    "httpStatus": 200,
+    "htmlSha256": "107727a574a6541151b813c01d2af82eff730c61fe13363b1c4918cf0e8eded0",
+    "indexedTitle": "挑战偷喝奶茶不被千问娘发现",
+    "indexedPublisher": "蒼蕪Shizuku"
+  },
+  "sourceSha256": "ce6b3a69ff955107ebd1f26594024dc9bfe1bdc5f874fae71a254707ad5de771",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/83e8118fee9d9a609b41d13f6cc29edaa1a0d959.jpg",
+    "observedAt": "2026-12-11T06:26:26.683Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 345340,
+    "sha256": "4fdea18d0a4a572508e132efb9334e569b8e7320d5b7daea842cf14e80e28b0e"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

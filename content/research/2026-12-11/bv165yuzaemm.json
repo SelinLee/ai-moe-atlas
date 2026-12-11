@@ -1,0 +1,46 @@
+{
+  "url": "https://www.bilibili.com/video/BV165yUzAEmM/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:26:21.633Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV165yUzAEmM",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV165yUzAEmM",
+    "title": "小傻龙：“人，我的鱼把小刻的零食偷吃光了…”",
+    "owner": {
+      "name": "小陈的脚凑凑的",
+      "mid": 71923484
+    },
+    "pubdate": 1795685335,
+    "duration": 80
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%B0%8F%E5%82%BB%E9%BE%99&order=pubdate",
+    "observedAt": "2026-12-11T05:58:41.581Z",
+    "httpStatus": 200,
+    "htmlSha256": "deed978fe0eeeb249f7710459e6da148a814603497e2116136d30cb385b40704",
+    "indexedTitle": "小傻龙：“人，我的鱼把小刻的零食偷吃光了…”",
+    "indexedPublisher": "小陈的脚凑凑的"
+  },
+  "sourceSha256": "57b7b21597a439eefa34abb73a3dc09df5add6f18c029696c9bfb10da06fbab4",
+  "descriptionSha256": "76b398b3bc0c21b0ff43060394bcf6a7be5c0eafb8d6bdd95edffd8feae8d4ca",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 397822530,
+      "name": "唐可可为什么是神"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/5517ba2603b1fabbc412db24cc1ac1d41f0e14ae.jpg",
+    "observedAt": "2026-12-11T06:26:22.204Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 151172,
+    "sha256": "54e19bc550006d35c89e32dcf43fb03c8dc32bc3c690c647347433f011243018"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

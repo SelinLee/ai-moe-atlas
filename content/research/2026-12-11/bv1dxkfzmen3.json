@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1dxkfzmEN3/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:26:31.636Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1dxkfzmEN3",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1dxkfzmEN3",
+    "title": "【十二月新番】03/Sakana～大肥鱼",
+    "owner": {
+      "name": "G小姐不高兴",
+      "mid": 3747583400872963
+    },
+    "pubdate": 1796706766,
+    "duration": 75
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E6%96%B0%E7%95%AA&order=pubdate",
+    "observedAt": "2026-12-11T05:58:49.572Z",
+    "httpStatus": 200,
+    "htmlSha256": "91de04e6b092cee33b0d817090805913100b5287899fb2efb1d0c7c0e3e9bf2b",
+    "indexedTitle": "【十二月新番】03/Sakana～大肥鱼",
+    "indexedPublisher": "G小姐不高兴"
+  },
+  "sourceSha256": "2baf5528d8490a5380b71a05b55f5e85cddc1001dc2dc2843ca88094424a5b43",
+  "descriptionSha256": "fabe5564c31f1323e36293e758e368bbf4359cd13a1a34dcb476be4f4a5ca1a8",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/9e54f2e54c14fd97e92e5d40dab6be98f16b1c47.jpg",
+    "observedAt": "2026-12-11T06:26:35.975Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 449160,
+    "sha256": "1a012976cb2d50b6e699fccdbea75b2684999d7c56ede5dba075586f07562591"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

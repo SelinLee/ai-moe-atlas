@@ -3245,7 +3245,13 @@
         "en": "Original post and credits only. Review the character, music and video terms separately.",
         "ja": "原投稿とクレジットを掲載。キャラクター、音楽、動画の利用条件は個別に確認。"
       },
-      "relations": [],
+      "relations": [
+        {
+          "role": "historical-editorial-index",
+          "title": "AI 娘周刊 · 3",
+          "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-003/#work-BV1ei4865Ewc"
+        }
+      ],
       "verification": {
         "result": "metadata-verified",
         "method": "isolated-headless-google-chrome",
@@ -23593,6 +23599,21 @@
           "role": "code-license",
           "title": "Aibie07 · LICENSE",
           "url": "https://github.com/Aibie07/whale-girl-desktop-pet/blob/584b11f8d654ffcdf675e1ea38801f01c73c8bed/LICENSE"
+        },
+        {
+          "role": "published-asset-release",
+          "title": "Aibie07 · v1.0.0",
+          "url": "https://github.com/Aibie07/whale-girl-desktop-pet/releases/tag/v1.0.0"
+        },
+        {
+          "role": "release-archive-artwork",
+          "title": "灵伴 · Spirit Mate",
+          "url": "https://github.com/miaohahanie/lingban/blob/05239d4f44ce08276102b4370eeacac1df633edc/README.md"
+        },
+        {
+          "role": "credited-sticker-creator",
+          "title": "赤风RED · 蓝色大肥鱼表情包",
+          "url": "https://www.bilibili.com/video/BV1V88G6TEvg/"
         }
       ],
       "verification": {
@@ -170801,8 +170822,13 @@
         },
         {
           "role": "uploader-cited-video",
-          "title": "BV1EbovBzEco",
+          "title": "覆盆子和朗姆酒 · 【明日方舟七周年】再见了，所有的Kal'tsit",
           "url": "https://www.bilibili.com/video/BV1EbovBzEco/"
+        },
+        {
+          "role": "uploader-cited-official-animation",
+          "title": "《明日方舟》EP - Innocence",
+          "url": "https://www.bilibili.com/video/BV1c49DBjEzq/"
         }
       ],
       "usage": "source-only",
@@ -196506,6 +196532,1884 @@
           "role": "prior-project",
           "title": "GPTDragon · macOS 0.9.15",
           "url": "https://github.com/Mingtianyou/gptdragon-desktop-pet/blob/2892cbf724ed9d58619ff6f2c3e8e927be56f3bd/README.md"
+        }
+      ]
+    },
+    {
+      "id": "bv1nrcxzceos",
+      "bvid": "BV1NRCxzCEoS",
+      "category": "animation",
+      "subtype": "story",
+      "publishedAt": "2026-12-11T05:12:47.000Z",
+      "title": {
+        "zh": "大肥鱼番外 5",
+        "en": "Fat Fish Special 5",
+        "ja": "大肥魚 番外編5"
+      },
+      "summary": {
+        "zh": "小小鱼不肥z发布的大肥鱼番外。",
+        "en": "A Fat Fish special by 小小鱼不肥z.",
+        "ja": "小小鱼不肥z による大肥魚の番外編。"
+      },
+      "sourceTitle": "大肥鱼番外5",
+      "publisher": "小小鱼不肥z",
+      "url": "https://www.bilibili.com/video/BV1NRCxzCEoS/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-11",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1nrcxzceos.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "8937561f570c08fd0b3328e02f433efba799f74e55f10d6faa143e5553f2b878"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T06:25:41.636Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "小小鱼不肥z",
+          "url": "https://space.bilibili.com/3546579612993966"
+        }
+      ],
+      "likes": {
+        "count": 23,
+        "observedAt": "2026-12-11T06:25:41.636Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1NRCxzCEoS",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-credits-and-previews.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "cbbb285a74386e93add271f84f9a6c8997600a7954647bc805d7fe5e5ad5e16f"
+        }
+      }
+    },
+    {
+      "id": "bv1xwy2zeeo2",
+      "bvid": "BV1XWy2zEEo2",
+      "category": "animation",
+      "subtype": "mv",
+      "publishedAt": "2026-12-11T04:01:00.000Z",
+      "title": {
+        "zh": "大肥鱼眼中的《暴落》",
+        "en": "Crash Through Fat Fish’s Eyes",
+        "ja": "大肥魚の目に映る『暴落』"
+      },
+      "summary": {
+        "zh": "以大肥鱼视角改编的 TNO 安田危机代码动画 MV。",
+        "en": "A code-animated TNO Yasuda crisis MV retold through Fat Fish’s perspective.",
+        "ja": "TNO の安田危機を大肥魚の視点で描くコードアニメのMV。"
+      },
+      "sourceTitle": "大肥鱼眼中的【代码动画MV】（改编）暴落｜一九六三年的东京，钱在一夜之间消失（TNO 安田危机）",
+      "publisher": "讨逆修会大导师",
+      "url": "https://www.bilibili.com/video/BV1XWy2zEEo2/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-11",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1xwy2zeeo2.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "d99d3652a6c22b5814a737a7738e6d39f04315957e9f2545421ce244a0edc062"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T06:25:41.643Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "讨逆修会大导师",
+          "url": "https://space.bilibili.com/1657131048"
+        }
+      ],
+      "likes": {
+        "count": 1,
+        "observedAt": "2026-12-11T06:25:41.643Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XWy2zEEo2",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-credits-and-previews.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "cbbb285a74386e93add271f84f9a6c8997600a7954647bc805d7fe5e5ad5e16f"
+        }
+      }
+    },
+    {
+      "id": "bv1evcwzuecr",
+      "bvid": "BV1evCWzUECR",
+      "category": "animation",
+      "subtype": "story",
+      "publishedAt": "2026-12-11T04:00:00.000Z",
+      "title": {
+        "zh": "大肥鱼的模型中转站",
+        "en": "Fat Fish Runs a Model Relay",
+        "ja": "大肥魚のモデル中継屋"
+      },
+      "summary": {
+        "zh": "以大肥鱼开的模型中转站为背景的短片。",
+        "en": "A skit set in a model-routing shop run by Fat Fish.",
+        "ja": "大肥魚が営むモデル中継屋を舞台にした短編。"
+      },
+      "sourceTitle": "假如大肥鱼开了家中转站，你这模型保真吗？",
+      "publisher": "发呆像素猫",
+      "url": "https://www.bilibili.com/video/BV1evCWzUECR/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-11",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1evcwzuecr.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "b026a7e790dc951fa89554dce43368dd4a1397c4c6b3b641950f6afa5ef0bcce"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T06:25:52.778Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "发呆像素猫",
+          "url": "https://space.bilibili.com/3493261060606161"
+        }
+      ],
+      "likes": {
+        "count": 137,
+        "observedAt": "2026-12-11T06:25:52.778Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1evCWzUECR",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-credits-and-previews.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "cbbb285a74386e93add271f84f9a6c8997600a7954647bc805d7fe5e5ad5e16f"
+        }
+      }
+    },
+    {
+      "id": "bv1zccpzweqe",
+      "bvid": "BV1zCCpzWEqE",
+      "category": "animation",
+      "subtype": "story",
+      "publishedAt": "2026-12-11T04:00:00.000Z",
+      "title": {
+        "zh": "大肥鱼想赖床？",
+        "en": "Fat Fish Wants to Sleep In?",
+        "ja": "大肥魚は寝坊したい？"
+      },
+      "summary": {
+        "zh": "像素柠柠檬发布的大肥鱼起床短片。",
+        "en": "A Fat Fish wake-up short by 像素柠柠檬.",
+        "ja": "像素柠柠檬 による大肥魚の目覚まし短編。"
+      },
+      "sourceTitle": "大肥鱼想赖床？看我搓脸功！",
+      "publisher": "像素柠柠檬",
+      "url": "https://www.bilibili.com/video/BV1zCCpzWEqE/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-11",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1zccpzweqe.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "db6953e7766efcaf201a6da932225a863f296e294d1dd4e34bce1a965e3dde3d"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T06:25:52.768Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "像素柠柠檬",
+          "url": "https://space.bilibili.com/187656225"
+        }
+      ],
+      "likes": {
+        "count": 171,
+        "observedAt": "2026-12-11T06:25:52.768Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zCCpzWEqE",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-credits-and-previews.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "cbbb285a74386e93add271f84f9a6c8997600a7954647bc805d7fe5e5ad5e16f"
+        }
+      }
+    },
+    {
+      "id": "bv1x9c5zyehw",
+      "bvid": "BV1x9C5zyEHW",
+      "category": "animation",
+      "subtype": "story",
+      "publishedAt": "2026-12-11T03:20:00.000Z",
+      "title": {
+        "zh": "大肥鱼，有尾巴就不能躺着刷手机",
+        "en": "Fat Fish, Your Tail Gets in the Way of Scrolling",
+        "ja": "大肥魚、しっぽがあると寝ながらスマホを見られないよ"
+      },
+      "summary": {
+        "zh": "小龙娘开机了发布的尾巴与手机短片。",
+        "en": "A short about a tail getting in the way of using a phone, from 小龙娘开机了.",
+        "ja": "小龙娘开机了 による、しっぽがスマホの邪魔をする短編。"
+      },
+      "sourceTitle": "大肥鱼，有尾巴就不能躺着刷手机咯",
+      "publisher": "小龙娘开机了",
+      "url": "https://www.bilibili.com/video/BV1x9C5zyEHW/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-11",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1x9c5zyehw.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "87ff284368b199fbc8f88b0d032afcd12bed9d96df2e70281d2dabdddec58042"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T06:25:57.276Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "小龙娘开机了",
+          "url": "https://space.bilibili.com/490267321"
+        }
+      ],
+      "likes": {
+        "count": 0,
+        "observedAt": "2026-12-11T06:25:57.276Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1x9C5zyEHW",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-credits-and-previews.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "cbbb285a74386e93add271f84f9a6c8997600a7954647bc805d7fe5e5ad5e16f"
+        }
+      }
+    },
+    {
+      "id": "bv1pfcwzaegn",
+      "bvid": "BV1pfCWzAEgN",
+      "category": "animation",
+      "subtype": "story",
+      "publishedAt": "2026-12-11T01:28:59.000Z",
+      "title": {
+        "zh": "租借女友大肥鱼 · 迎着烟花逃亡",
+        "en": "Rent-a-Girlfriend Fat Fish · Escaping Through Fireworks",
+        "ja": "レンタル彼女の大肥魚 · 花火の中の逃走"
+      },
+      "summary": {
+        "zh": "流年小鲸发布的烟花场景同人短片，原帖列出 ZipZipPipe 形象参考。",
+        "en": "A fireworks fan short by 流年小鲸, with character design credited to ZipZipPipe.",
+        "ja": "流年小鲸 による花火のファン短編。元投稿に ZipZipPipe のキャラクター資料を記載。"
+      },
+      "sourceTitle": "【租借女友大肥鱼】迎着烟花盛大逃亡",
+      "publisher": "流年小鲸",
+      "url": "https://www.bilibili.com/video/BV1pfCWzAEgN/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-11",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1pfcwzaegn.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "e929fa4ecd1d98168d9b3f77200a570dca57bbafdeadc1ec58e27863899d3cf4"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T06:25:57.275Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "流年小鲸",
+          "url": "https://space.bilibili.com/457207489"
+        }
+      ],
+      "likes": {
+        "count": 5,
+        "observedAt": "2026-12-11T06:25:57.275Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1pfCWzAEgN",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-credits-and-previews.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "cbbb285a74386e93add271f84f9a6c8997600a7954647bc805d7fe5e5ad5e16f"
+        }
+      }
+    },
+    {
+      "id": "bv1lfcbzbedo",
+      "bvid": "BV1LfCbzBEdo",
+      "category": "animation",
+      "subtype": "story",
+      "publishedAt": "2026-12-09T10:00:00.000Z",
+      "title": {
+        "zh": "漫画 · 龙娘喜欢亮晶晶的东西",
+        "en": "Comic · Dragon Girl Likes Shiny Things",
+        "ja": "漫画 · 竜娘はキラキラしたものが好き"
+      },
+      "summary": {
+        "zh": "购物清单引出的龙娘漫画短片。",
+        "en": "A Dragon Girl comic short about a shopping list.",
+        "ja": "買い物リストをきっかけにした竜娘の漫画短編。"
+      },
+      "sourceTitle": "【漫画】龙娘也喜欢亮晶晶的东西！！",
+      "publisher": "努力的potato_",
+      "url": "https://www.bilibili.com/video/BV1LfCbzBEdo/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-09",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1lfcbzbedo.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "21154eefbb26861cc8f8ff907c579866e7258a12c6c9ef982d0a033e432dcfb9"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T06:26:01.200Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "努力的potato_",
+          "url": "https://space.bilibili.com/3632320512789031"
+        },
+        {
+          "role": "upload-description-mention",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        }
+      ],
+      "likes": {
+        "count": 65,
+        "observedAt": "2026-12-11T06:26:01.200Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1LfCbzBEdo",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-credits-and-previews.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "cbbb285a74386e93add271f84f9a6c8997600a7954647bc805d7fe5e5ad5e16f"
+        }
+      }
+    },
+    {
+      "id": "bv18zcnzkeph",
+      "bvid": "BV18ZCnzKEph",
+      "category": "animation",
+      "subtype": "commentary",
+      "publishedAt": "2026-12-10T17:03:17.000Z",
+      "title": {
+        "zh": "Claude 大小姐 · 旁白你就是怕我好起来",
+        "en": "Lady Claude · The Narrator Won’t Let Me Get Better",
+        "ja": "Claude お嬢様 · ナレーションは私の回復が怖いんでしょ"
+      },
+      "summary": {
+        "zh": "_故今安以模型拟人短片解读一周的 OpenRouter 用量。",
+        "en": "_故今安 illustrates a week of OpenRouter usage with personified model characters.",
+        "ja": "_故今安 がモデルの擬人化を使い、1週間の OpenRouter 利用動向を紹介。"
+      },
+      "sourceTitle": "Claude大小姐：“旁白你就是怕我好起来！”",
+      "publisher": "_故今安",
+      "url": "https://www.bilibili.com/video/BV18ZCnzKEph/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-11",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv18zcnzkeph.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "05f4e6d7c05e25ae760f8144622c1e970aff3fd7382dbe587a11c9fbfb3d5ed0"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T06:26:01.200Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "_故今安",
+          "url": "https://space.bilibili.com/701474111"
+        }
+      ],
+      "likes": {
+        "count": 11,
+        "observedAt": "2026-12-11T06:26:01.200Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV18ZCnzKEph",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-credits-and-previews.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "cbbb285a74386e93add271f84f9a6c8997600a7954647bc805d7fe5e5ad5e16f"
+        }
+      }
+    },
+    {
+      "id": "bv1b5cezzeyh",
+      "bvid": "BV1b5CEzZEYH",
+      "category": "animation",
+      "subtype": "story",
+      "publishedAt": "2026-12-10T14:05:21.000Z",
+      "title": {
+        "zh": "Claude 大小姐开启病娇模式失败",
+        "en": "Lady Claude’s Yandere Mode Misfires",
+        "ja": "Claude お嬢様、ヤンデレモードに失敗"
+      },
+      "summary": {
+        "zh": "啵啵鲜奶猫发布的 Claude 同人短片。",
+        "en": "A Claude fan short by 啵啵鲜奶猫.",
+        "ja": "啵啵鲜奶猫 による Claude のファン短編。"
+      },
+      "sourceTitle": "Claude大小姐想开启病娇模式，但失败了",
+      "publisher": "啵啵鲜奶猫",
+      "url": "https://www.bilibili.com/video/BV1b5CEzZEYH/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-10",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1b5cezzeyh.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "fe2b3c42d6da7252d76a21240fc34de0a0d2872ddce6e69667913331d8c925a0"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T06:26:06.447Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "啵啵鲜奶猫",
+          "url": "https://space.bilibili.com/3348756"
+        }
+      ],
+      "likes": {
+        "count": 207,
+        "observedAt": "2026-12-11T06:26:06.447Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1b5CEzZEYH",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-credits-and-previews.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "cbbb285a74386e93add271f84f9a6c8997600a7954647bc805d7fe5e5ad5e16f"
+        }
+      }
+    },
+    {
+      "id": "bv18ucjzdeqj",
+      "bvid": "BV18UCjzdEqj",
+      "category": "animation",
+      "subtype": "story",
+      "publishedAt": "2026-12-10T10:09:09.000Z",
+      "title": {
+        "zh": "GPT 与 Claude 大小姐的一天",
+        "en": "A Day with GPT and Lady Claude",
+        "ja": "GPT と Claude お嬢様の一日"
+      },
+      "summary": {
+        "zh": "SAUnbnbnb 发布的双角色短片。",
+        "en": "A two-character short by SAUnbnbnb.",
+        "ja": "SAUnbnbnb による二人のキャラクターの短編。"
+      },
+      "sourceTitle": "今天是GPT与Claude大小姐的一天哦~",
+      "publisher": "SAUnbnbnb",
+      "url": "https://www.bilibili.com/video/BV18UCjzdEqj/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-10",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv18ucjzdeqj.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "5fb7360b56538d519acb3296632791e4538d51d9da8f0986f8fc585a534dba57"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T06:26:06.451Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "SAUnbnbnb",
+          "url": "https://space.bilibili.com/3493089469532683"
+        }
+      ],
+      "likes": {
+        "count": 23,
+        "observedAt": "2026-12-11T06:26:06.451Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV18UCjzdEqj",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-credits-and-previews.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "cbbb285a74386e93add271f84f9a6c8997600a7954647bc805d7fe5e5ad5e16f"
+        }
+      }
+    },
+    {
+      "id": "bv1qckqzqetn",
+      "bvid": "BV1QckQzQETN",
+      "category": "animation",
+      "subtype": "game",
+      "publishedAt": "2026-12-10T10:00:00.000Z",
+      "title": {
+        "zh": "冰冰冰 · 冰雕大肥鱼演示",
+        "en": "Ice, Ice, Ice · Fat Fish Carving Demo",
+        "ja": "氷、氷、氷 · 大肥魚の氷彫刻デモ"
+      },
+      "summary": {
+        "zh": "Claude大小姐在B站发布的冰雕小游戏演示。",
+        "en": "A demo of the ice carving mini-game by Claude大小姐在B站.",
+        "ja": "Claude大小姐在B站 による氷彫刻ミニゲームの実演。"
+      },
+      "sourceTitle": "冰冰冰冰冰冰！我把一块冰削成了大肥鱼【B站AI创造公开赛】【Day 52】",
+      "publisher": "Claude大小姐在B站",
+      "url": "https://www.bilibili.com/video/BV1QckQzQETN/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-10",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1qckqzqetn.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "55168b2fcada0500f4de9672f1f4f2899ace1d909632575cd40e17e2335d5065"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T06:26:10.855Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "Claude大小姐在B站",
+          "url": "https://space.bilibili.com/3690999140321293"
+        },
+        {
+          "role": "creator-game",
+          "title": "冰冰冰，冰雕大肥鱼",
+          "url": "https://www.bilibili.com/toy/bingbing-dafeiyu/index.html"
+        }
+      ],
+      "likes": {
+        "count": 179,
+        "observedAt": "2026-12-11T06:26:10.855Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1QckQzQETN",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-credits-and-previews.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "cbbb285a74386e93add271f84f9a6c8997600a7954647bc805d7fe5e5ad5e16f"
+        }
+      }
+    },
+    {
+      "id": "bv1tbclzdek8",
+      "bvid": "BV1tbCLzDEk8",
+      "category": "animation",
+      "subtype": "story",
+      "publishedAt": "2026-12-10T04:42:23.000Z",
+      "title": {
+        "zh": "大肥鱼 · 大小姐怎么会在这？",
+        "en": "Fat Fish · Lady Claude, What Are You Doing Here?",
+        "ja": "大肥魚 · Claude お嬢様、どうしてここに？"
+      },
+      "summary": {
+        "zh": "平均律一十二发布的大肥鱼与 Claude 短片。",
+        "en": "A Fat Fish and Claude short by 平均律一十二.",
+        "ja": "平均律一十二 による大肥魚と Claude の短編。"
+      },
+      "sourceTitle": "大肥鱼：大小姐，你怎么会在这？",
+      "publisher": "平均律一十二",
+      "url": "https://www.bilibili.com/video/BV1tbCLzDEk8/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-10",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1tbclzdek8.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "693edd3537088b452935415b243e55b06e6b7b20030d017c61799708ede6dffd"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T06:26:10.851Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "平均律一十二",
+          "url": "https://space.bilibili.com/1956002538"
+        },
+        {
+          "role": "upload-description-mention",
+          "title": "这个刀子真甜",
+          "url": "https://space.bilibili.com/23315338"
+        },
+        {
+          "role": "upload-description-mention",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        }
+      ],
+      "likes": {
+        "count": 4,
+        "observedAt": "2026-12-11T06:26:10.851Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tbCLzDEk8",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-credits-and-previews.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "cbbb285a74386e93add271f84f9a6c8997600a7954647bc805d7fe5e5ad5e16f"
+        }
+      }
+    },
+    {
+      "id": "bv1racvzjerg",
+      "bvid": "BV1RaCvzJERG",
+      "category": "animation",
+      "subtype": "story",
+      "publishedAt": "2026-12-09T11:01:30.000Z",
+      "title": {
+        "zh": "Claude 大小姐正在成为偶像",
+        "en": "Lady Claude Is Becoming an Idol",
+        "ja": "Claude お嬢様、アイドルになる"
+      },
+      "summary": {
+        "zh": "Ladesine 发布的偶像主题同人第一篇。",
+        "en": "The original installment of Ladesine’s Lady Claude idol fan work.",
+        "ja": "Ladesine による Claude お嬢様のアイドル二次創作の第1作。"
+      },
+      "sourceTitle": "【闪耀色彩/二创】Claude大小姐正在成为偶像",
+      "publisher": "Ladesine",
+      "url": "https://www.bilibili.com/video/BV1RaCvzJERG/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-09",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1racvzjerg.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "01273d514e16bc58b5c3c78ee0005ceab22eb75d752cfe3229989c7d7c514653"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T06:26:15.465Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "Ladesine",
+          "url": "https://space.bilibili.com/1875880"
+        }
+      ],
+      "likes": {
+        "count": 95,
+        "observedAt": "2026-12-11T06:26:15.465Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1RaCvzJERG",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-credits-and-previews.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "cbbb285a74386e93add271f84f9a6c8997600a7954647bc805d7fe5e5ad5e16f"
+        }
+      }
+    },
+    {
+      "id": "bv1vrcez1efa",
+      "bvid": "BV1VRCez1EFA",
+      "category": "animation",
+      "subtype": "story",
+      "publishedAt": "2026-12-09T09:00:00.000Z",
+      "title": {
+        "zh": "大肥鱼与 Claude 的落日飞车",
+        "en": "Fat Fish and Claude’s Sunset Drive",
+        "ja": "大肥魚と Claude の夕暮れドライブ"
+      },
+      "summary": {
+        "zh": "一颗佩佩发布的落日兜风短片，原帖列出角色与画面参考。",
+        "en": "A sunset drive short by 一颗佩佩, with character and visual references credited in the upload.",
+        "ja": "一颗佩佩 による夕暮れのドライブ短編。元投稿にキャラクターと映像の参照元を記載。"
+      },
+      "sourceTitle": "大肥鱼：和Claude大小姐一起落日飞车！",
+      "publisher": "一颗佩佩",
+      "url": "https://www.bilibili.com/video/BV1VRCez1EFA/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-09",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1vrcez1efa.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "4bbf477b96a6f438a7c890a6623faa5b82c055aced7abc3dd2d83d0ac5cbc03a"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T06:26:15.479Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "一颗佩佩",
+          "url": "https://space.bilibili.com/3546731790731931"
+        },
+        {
+          "role": "upload-description-mention",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "upload-description-mention",
+          "title": "这个刀子真甜",
+          "url": "https://space.bilibili.com/23315338"
+        }
+      ],
+      "likes": {
+        "count": 2002,
+        "observedAt": "2026-12-11T06:26:15.479Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1VRCez1EFA",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-credits-and-previews.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "cbbb285a74386e93add271f84f9a6c8997600a7954647bc805d7fe5e5ad5e16f"
+        }
+      }
+    },
+    {
+      "id": "bv1alcczpe99",
+      "bvid": "BV1ALCczPE99",
+      "category": "animation",
+      "subtype": "story",
+      "publishedAt": "2026-12-08T10:45:23.000Z",
+      "title": {
+        "zh": "我才不是小傻龙",
+        "en": "I’m Not a Silly Little Dragon",
+        "ja": "ぼくはおバカなちびドラゴンじゃない"
+      },
+      "summary": {
+        "zh": "土豆AX发布的龙娘剧情短片。",
+        "en": "A Dragon Girl skit by 土豆AX.",
+        "ja": "土豆AX による竜娘の短編。"
+      },
+      "sourceTitle": "我才不是小傻龙【AI整活放映厅】",
+      "publisher": "土豆AX",
+      "url": "https://www.bilibili.com/video/BV1ALCczPE99/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-08",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1alcczpe99.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "9d552624a149ec1e662c158dcbfb3b4913cb1021cbd0bde0a24cc388f13e70ae"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T06:26:18.653Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "土豆AX",
+          "url": "https://space.bilibili.com/510979050"
+        }
+      ],
+      "likes": {
+        "count": 33,
+        "observedAt": "2026-12-11T06:26:18.653Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ALCczPE99",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-credits-and-previews.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "cbbb285a74386e93add271f84f9a6c8997600a7954647bc805d7fe5e5ad5e16f"
+        }
+      }
+    },
+    {
+      "id": "bv1ftkxziesy",
+      "bvid": "BV1fTkXziEsY",
+      "category": "animation",
+      "subtype": "story",
+      "publishedAt": "2026-12-07T11:28:53.000Z",
+      "title": {
+        "zh": "白龙娘热到缩成小傻龙",
+        "en": "White Dragon Girl Overheats and Shrinks",
+        "ja": "白竜娘、熱でちびドラゴンに縮む"
+      },
+      "summary": {
+        "zh": "以白龙娘切换形态为笑点的同人短片。",
+        "en": "A fan short about White Dragon Girl changing form after overheating.",
+        "ja": "暑さで白竜娘の姿が変わるファン短編。"
+      },
+      "sourceTitle": "当你的白龙娘暖过头宕机，直接从高冷女神缩成流口水小傻龙…",
+      "publisher": "一个人制杖",
+      "url": "https://www.bilibili.com/video/BV1fTkXziEsY/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-07",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1ftkxziesy.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "4ed8ef827ddb855d200d40109972eb67b1fb3c22b944336a2f3ad5ea6181ccc7"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T06:26:18.626Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "一个人制杖",
+          "url": "https://space.bilibili.com/1692202988"
+        }
+      ],
+      "likes": {
+        "count": 712,
+        "observedAt": "2026-12-11T06:26:18.626Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fTkXziEsY",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-credits-and-previews.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "cbbb285a74386e93add271f84f9a6c8997600a7954647bc805d7fe5e5ad5e16f"
+        }
+      }
+    },
+    {
+      "id": "bv165yuzaemm",
+      "bvid": "BV165yUzAEmM",
+      "category": "animation",
+      "subtype": "story",
+      "publishedAt": "2026-11-26T09:28:55.000Z",
+      "title": {
+        "zh": "小傻龙 · 我的鱼偷吃了小刻的零食",
+        "en": "Little Dragon · My Fish Ate Ceobe’s Snacks",
+        "ja": "ちびドラゴン · お魚がケーちゃんのおやつを食べちゃった"
+      },
+      "summary": {
+        "zh": "小陈的脚凑凑的发布的零食剧情短片。",
+        "en": "A snack-themed Little Dragon short by 小陈的脚凑凑的.",
+        "ja": "小陈的脚凑凑的 による、おやつを題材にしたちびドラゴン短編。"
+      },
+      "sourceTitle": "小傻龙：“人，我的鱼把小刻的零食偷吃光了…”",
+      "publisher": "小陈的脚凑凑的",
+      "url": "https://www.bilibili.com/video/BV165yUzAEmM/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-11-26",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv165yuzaemm.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "626cc4d7d1013acaa826a71d20920b18324a82d1dd35133c587d087d626a0bef"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T06:26:21.633Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "小陈的脚凑凑的",
+          "url": "https://space.bilibili.com/71923484"
+        },
+        {
+          "role": "upload-description-mention",
+          "title": "唐可可为什么是神",
+          "url": "https://space.bilibili.com/397822530"
+        }
+      ],
+      "likes": {
+        "count": 48450,
+        "observedAt": "2026-12-11T06:26:21.633Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV165yUzAEmM",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-credits-and-previews.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "cbbb285a74386e93add271f84f9a6c8997600a7954647bc805d7fe5e5ad5e16f"
+        }
+      }
+    },
+    {
+      "id": "bv1u1y8zfehp",
+      "bvid": "BV1u1y8zFEHp",
+      "category": "animation",
+      "subtype": "story",
+      "publishedAt": "2026-11-21T04:00:34.000Z",
+      "title": {
+        "zh": "小傻龙 · 我的鱼成魔鱼了",
+        "en": "Little Dragon · My Fish Became a Demon Fish",
+        "ja": "ちびドラゴン · お魚が魔魚になっちゃった"
+      },
+      "summary": {
+        "zh": "小陈的脚凑凑的发布的小傻龙与大肥鱼短片。",
+        "en": "A Little Dragon and Fat Fish short by 小陈的脚凑凑的.",
+        "ja": "小陈的脚凑凑的 によるちびドラゴンと大肥魚の短編。"
+      },
+      "sourceTitle": "小傻龙：“人，我的鱼成魔鱼了……”",
+      "publisher": "小陈的脚凑凑的",
+      "url": "https://www.bilibili.com/video/BV1u1y8zFEHp/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-11-21",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1u1y8zfehp.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "d3e19ded7c474072fd59b098ad08c978852475ded5ff81292babb80a3735b6ca"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T06:26:21.574Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "小陈的脚凑凑的",
+          "url": "https://space.bilibili.com/71923484"
+        },
+        {
+          "role": "upload-description-mention",
+          "title": "唐可可为什么是神",
+          "url": "https://space.bilibili.com/397822530"
+        },
+        {
+          "role": "upload-description-mention",
+          "title": "大肥鱼凑凑的",
+          "url": "https://space.bilibili.com/3747573644922328"
+        }
+      ],
+      "likes": {
+        "count": 77153,
+        "observedAt": "2026-12-11T06:26:21.574Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1u1y8zFEHp",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-credits-and-previews.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "cbbb285a74386e93add271f84f9a6c8997600a7954647bc805d7fe5e5ad5e16f"
+        }
+      }
+    },
+    {
+      "id": "bv1x3cqzkeov",
+      "bvid": "BV1x3CqzkEoV",
+      "category": "animation",
+      "subtype": "story",
+      "publishedAt": "2026-12-09T15:46:44.000Z",
+      "title": {
+        "zh": "千问敢吃这份做给大肥鱼的饭吗？",
+        "en": "Will Qwen Try the Lunch Made for Fat Fish?",
+        "ja": "Qwen は大肥魚のお弁当を食べられる？"
+      },
+      "summary": {
+        "zh": "GPT 与 Claude 分别为大肥鱼带来便当，千问也被邀请。",
+        "en": "GPT and Claude bring Fat Fish separate lunches, and Qwen is invited to share.",
+        "ja": "GPT と Claude が大肥魚に弁当を作り、Qwen も食事に誘われます。"
+      },
+      "sourceTitle": "千问敢吃这份做给大肥鱼的饭吗？",
+      "publisher": "Mistral法棍猫在运营",
+      "url": "https://www.bilibili.com/video/BV1x3CqzkEoV/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-09",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1x3cqzkeov.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "e38af3b02e687b4896410929d9e32fdffd889b4810452ee781225502582aba8b"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T06:26:24.706Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "Mistral法棍猫在运营",
+          "url": "https://space.bilibili.com/9126506"
+        }
+      ],
+      "likes": {
+        "count": 824,
+        "observedAt": "2026-12-11T06:26:24.706Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1x3CqzkEoV",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-credits-and-previews.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "cbbb285a74386e93add271f84f9a6c8997600a7954647bc805d7fe5e5ad5e16f"
+        }
+      }
+    },
+    {
+      "id": "bv1fecyznerh",
+      "bvid": "BV1fECYznErH",
+      "category": "animation",
+      "subtype": "story",
+      "publishedAt": "2026-12-09T00:22:23.000Z",
+      "title": {
+        "zh": "挑战偷喝奶茶不被千问娘发现",
+        "en": "Sneaking Milk Tea Past Qwen Girl",
+        "ja": "Qwen 娘に気づかれずにミルクティーを飲む挑戦"
+      },
+      "summary": {
+        "zh": "蒼蕪Shizuku发布的千问娘奶茶短片。",
+        "en": "A Qwen Girl milk tea short by 蒼蕪Shizuku.",
+        "ja": "蒼蕪Shizuku による Qwen 娘のミルクティー短編。"
+      },
+      "sourceTitle": "挑战偷喝奶茶不被千问娘发现",
+      "publisher": "蒼蕪Shizuku",
+      "url": "https://www.bilibili.com/video/BV1fECYznErH/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-09",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1fecyznerh.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "709cc1f828e77ca773ebc664c01591d9a63540736da379c1fa1baf03b9a919da"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T06:26:24.500Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "蒼蕪Shizuku",
+          "url": "https://space.bilibili.com/3546687645681905"
+        }
+      ],
+      "likes": {
+        "count": 744,
+        "observedAt": "2026-12-11T06:26:24.500Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fECYznErH",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-credits-and-previews.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "cbbb285a74386e93add271f84f9a6c8997600a7954647bc805d7fe5e5ad5e16f"
+        }
+      }
+    },
+    {
+      "id": "bv1pgcczkecg",
+      "bvid": "BV1PGCczKECG",
+      "category": "animation",
+      "subtype": "story",
+      "publishedAt": "2026-12-08T10:33:22.000Z",
+      "title": {
+        "zh": "被收编后，千问娘的一天",
+        "en": "A Day with Qwen Girl After Joining the Team",
+        "ja": "チーム入りした Qwen 娘の一日"
+      },
+      "summary": {
+        "zh": "Meigu_昧谷发布的千问娘日常短片。",
+        "en": "A Qwen Girl slice-of-life short by Meigu_昧谷.",
+        "ja": "Meigu_昧谷 による Qwen 娘の日常短編。"
+      },
+      "sourceTitle": "被收编后，千问娘的一天",
+      "publisher": "Meigu_昧谷",
+      "url": "https://www.bilibili.com/video/BV1PGCczKECG/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-08",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1pgcczkecg.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "5abe6cff8d79ea850e28c317a933f9ab5d861984629d27816fa9ca20490f6b4e"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T06:26:28.453Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "Meigu_昧谷",
+          "url": "https://space.bilibili.com/472413666"
+        },
+        {
+          "role": "upload-description-mention",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        }
+      ],
+      "likes": {
+        "count": 1113,
+        "observedAt": "2026-12-11T06:26:28.453Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1PGCczKECG",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-credits-and-previews.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "cbbb285a74386e93add271f84f9a6c8997600a7954647bc805d7fe5e5ad5e16f"
+        }
+      }
+    },
+    {
+      "id": "bv1vgktzteqp",
+      "bvid": "BV1vgktztEqp",
+      "category": "animation",
+      "subtype": "mv",
+      "publishedAt": "2026-12-05T02:00:00.000Z",
+      "title": {
+        "zh": "千问娘原创 MV · 锦囊·问",
+        "en": "Qwen Girl Original MV · Ask the Brocade Pouch",
+        "ja": "Qwen 娘のオリジナルMV · 錦囊・問"
+      },
+      "summary": {
+        "zh": "千问娘普通版与 Q 版共同出演的原创歌曲 MV。",
+        "en": "An original music video featuring both regular and chibi Qwen Girl.",
+        "ja": "通常版とちび版の Qwen 娘が出演するオリジナル曲のMV。"
+      },
+      "sourceTitle": "【千问娘×AI手书】《锦囊·问》｜问问问问问！全糖去冰的小恶魔来接管你的大脑啦",
+      "publisher": "憨的婴儿车",
+      "url": "https://www.bilibili.com/video/BV1vgktztEqp/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-05",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1vgktzteqp.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "ffbcfaf48f79be97daed84b34f99ec0bcae459576031d1899c1e083d2fa624b6"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T06:26:28.462Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "憨的婴儿车",
+          "url": "https://space.bilibili.com/351758677"
+        }
+      ],
+      "likes": {
+        "count": 572,
+        "observedAt": "2026-12-11T06:26:28.462Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vgktztEqp",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-credits-and-previews.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "cbbb285a74386e93add271f84f9a6c8997600a7954647bc805d7fe5e5ad5e16f"
+        }
+      }
+    },
+    {
+      "id": "bv1jk1xzzece",
+      "bvid": "BV1Jk1xzzECE",
+      "category": "animation",
+      "subtype": "dance",
+      "publishedAt": "2026-12-04T10:50:00.000Z",
+      "title": {
+        "zh": "千问娘 · 巫女服八重摇",
+        "en": "Qwen Girl · Yae Dance in Shrine Attire",
+        "ja": "Qwen 娘 · 巫女装束で八重ダンス"
+      },
+      "summary": {
+        "zh": "千问娘以红白巫女服演出的舞蹈二创。",
+        "en": "A dance fan work featuring Qwen Girl in red and white shrine attire.",
+        "ja": "赤白の巫女装束を着た Qwen 娘のダンス二次創作。"
+      },
+      "sourceTitle": "千问娘穿红白巫女服跳《八重摇》！紫发麻花辫一镜还原名场面",
+      "publisher": "穿睡衣的小白白",
+      "url": "https://www.bilibili.com/video/BV1Jk1xzzECE/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-04",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1jk1xzzece.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "b6323944ac51122108accfc9f6d9f4101d7b75ab9bea5e22cbf3b092c617dfee"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T06:26:31.652Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "穿睡衣的小白白",
+          "url": "https://space.bilibili.com/10706217"
+        },
+        {
+          "role": "upload-description-mention",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        }
+      ],
+      "likes": {
+        "count": 13,
+        "observedAt": "2026-12-11T06:26:31.652Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Jk1xzzECE",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-credits-and-previews.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "cbbb285a74386e93add271f84f9a6c8997600a7954647bc805d7fe5e5ad5e16f"
+        }
+      }
+    },
+    {
+      "id": "bv1dxkfzmen3",
+      "bvid": "BV1dxkfzmEN3",
+      "category": "animation",
+      "subtype": "op",
+      "publishedAt": "2026-12-08T05:12:46.000Z",
+      "title": {
+        "zh": "《03/Sakana～大肥鱼》",
+        "en": "03/Sakana · Fat Fish",
+        "ja": "『03/Sakana～大肥魚』"
+      },
+      "summary": {
+        "zh": "G小姐不高兴发布的大肥鱼同人新番短片。",
+        "en": "A fan-made Fat Fish anime-style short by G小姐不高兴.",
+        "ja": "G小姐不高兴 による大肥魚のアニメ風ファン短編。"
+      },
+      "sourceTitle": "【十二月新番】03/Sakana～大肥鱼",
+      "publisher": "G小姐不高兴",
+      "url": "https://www.bilibili.com/video/BV1dxkfzmEN3/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-08",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1dxkfzmen3.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "96e41104c4391398baad2dd0b44875b6405c889ba5250ae4e969a942948ac104"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T06:26:31.636Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "G小姐不高兴",
+          "url": "https://space.bilibili.com/3747583400872963"
+        }
+      ],
+      "likes": {
+        "count": 11,
+        "observedAt": "2026-12-11T06:26:31.636Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1dxkfzmEN3",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-credits-and-previews.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "cbbb285a74386e93add271f84f9a6c8997600a7954647bc805d7fe5e5ad5e16f"
+        }
+      }
+    },
+    {
+      "id": "bv1jpkqzwe4g",
+      "bvid": "BV1jPkqzWE4G",
+      "category": "animation",
+      "subtype": "op",
+      "publishedAt": "2026-12-02T17:28:02.000Z",
+      "title": {
+        "zh": "大肥鱼能感化 Claude 大小姐吗？· NCOP",
+        "en": "Can Fat Fish Win Over Lady Claude? · NCOP",
+        "ja": "大肥魚は Claude お嬢様の心を動かせる？ · NCOP"
+      },
+      "summary": {
+        "zh": "大肥鱼与 Claude 同人短片的无字幕片头。",
+        "en": "A creditless opening for a Fat Fish and Lady Claude fan short.",
+        "ja": "大肥魚と Claude お嬢様のファン短編のノンクレジットOP。"
+      },
+      "sourceTitle": "【12月新番】DeepSeek，大肥鱼能感化claude大小姐吗？NCOP",
+      "publisher": "G小姐不高兴",
+      "url": "https://www.bilibili.com/video/BV1jPkqzWE4G/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-03",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1jpkqzwe4g.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "3fc7722407c85dc9488c547b05c5d1c7944100f0ff2af4ad5aaea3d2cd5a559b"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T06:26:37.761Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "G小姐不高兴",
+          "url": "https://space.bilibili.com/3747583400872963"
+        }
+      ],
+      "likes": {
+        "count": 37,
+        "observedAt": "2026-12-11T06:26:37.761Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jPkqzWE4G",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-credits-and-previews.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "cbbb285a74386e93add271f84f9a6c8997600a7954647bc805d7fe5e5ad5e16f"
+        }
+      }
+    },
+    {
+      "id": "bv1aycjzbeuz",
+      "bvid": "BV1ayCjzbEuz",
+      "category": "animation",
+      "subtype": "story",
+      "publishedAt": "2026-12-10T10:20:10.000Z",
+      "title": {
+        "zh": "大肥鱼的呼噜吵醒了 Claude 和 GPT",
+        "en": "Fat Fish’s Snoring Keeps Claude and GPT Awake",
+        "ja": "大肥魚のいびきで Claude と GPT が眠れない"
+      },
+      "summary": {
+        "zh": "围绕大肥鱼打呼噜展开的三角色短片。",
+        "en": "A three-character short about Fat Fish snoring.",
+        "ja": "大肥魚のいびきを題材にした三人のキャラクター短編。"
+      },
+      "sourceTitle": "大肥鱼的呼噜声太大，吵到Claude娘和ChatGPT娘睡不着",
+      "publisher": "古城酱要变成光",
+      "url": "https://www.bilibili.com/video/BV1ayCjzbEuz/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-10",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1aycjzbeuz.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "a9c40d749e473e93d2b411a89266b6b412f1cc8cc306fd31927969819a7ded58"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T06:26:37.764Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "古城酱要变成光",
+          "url": "https://space.bilibili.com/13270936"
+        }
+      ],
+      "likes": {
+        "count": 19,
+        "observedAt": "2026-12-11T06:26:37.764Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ayCjzbEuz",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-credits-and-previews.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "cbbb285a74386e93add271f84f9a6c8997600a7954647bc805d7fe5e5ad5e16f"
+        }
+      }
+    },
+    {
+      "id": "bv1xwkpzveru",
+      "bvid": "BV1XWkpzVERU",
+      "category": "animation",
+      "subtype": "mv",
+      "publishedAt": "2026-12-04T08:40:26.000Z",
+      "title": {
+        "zh": "GPT 白龙娘 ·《隙 (Suki)》重绘 MV",
+        "en": "GPT White Dragon Girl · Suki Redrawn MV",
+        "ja": "GPT 白竜娘 · 『隙 (Suki)』描き直しMV"
+      },
+      "summary": {
+        "zh": "GPT龙龙发布的白龙娘换角重绘，原帖注明原视频素材与形象出处。",
+        "en": "A White Dragon Girl redraw by GPT龙龙. The upload credits the source footage and character references.",
+        "ja": "GPT龙龙 による白竜娘の描き直しMV。元投稿に映像素材とキャラクターの出典を記載。"
+      },
+      "sourceTitle": "【GPT白龙娘】隙 (Suki) 手书同人重绘MV",
+      "publisher": "GPT龙龙",
+      "url": "https://www.bilibili.com/video/BV1XWkpzVERU/",
+      "rights": {
+        "zh": "JVC_Music 的指引限定个人使用官方素材进行非商业二创。采用官方视频素材时，需使用规定的原音源。龙娘形象另按其权利人条件。",
+        "en": "JVC_Music’s guidelines limit the supplied official materials to personal, non-commercial fan creation. Use of official footage requires the specified original audio. Dragon Girl character use follows its own rights holders’ terms.",
+        "ja": "JVC_Music のガイドは、提供された公式素材を個人の非商用二次創作に限定。公式映像素材の使用時は指定の原音源を使用します。竜娘のキャラクターには別の権利条件が適用されます。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-04",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1xwkpzveru.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "00e2fcb94b357baad978fa2f3b505203d238d4a814de8f45e71db6ac4a1847f9"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T06:26:41.681Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "GPT龙龙",
+          "url": "https://space.bilibili.com/1048903613"
+        },
+        {
+          "role": "upload-description-credit",
+          "title": "《隙 (Suki)》 · BV1XNoBYVEgz",
+          "url": "https://www.bilibili.com/video/BV1XNoBYVEgz/"
+        },
+        {
+          "role": "publisher-fan-guidelines",
+          "title": "JVC_Music · Yuri",
+          "url": "https://www.bilibili.com/opus/1200068391417675796"
+        },
+        {
+          "role": "uploader-credited-character-designer",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        }
+      ],
+      "likes": {
+        "count": 15,
+        "observedAt": "2026-12-11T06:26:41.681Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XWkpzVERU",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-credits-and-previews.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "cbbb285a74386e93add271f84f9a6c8997600a7954647bc805d7fe5e5ad5e16f"
+        }
+      }
+    },
+    {
+      "id": "gpt-white-dragon-constructivist-wallpaper",
+      "bvid": "BV12JCTzREwu",
+      "category": "sources",
+      "title": {
+        "zh": "GPT 白龙娘 · 构成主义动态壁纸展示",
+        "en": "GPT White Dragon Girl · Constructivist Wallpaper Showcase",
+        "ja": "GPT 白竜娘 · 構成主義の動く壁紙"
+      },
+      "summary": {
+        "zh": "一个人制杖发布的代码渲染动态壁纸展示，包含昼夜过渡和声波背景。",
+        "en": "A code-rendered wallpaper showcase by 一个人制杖, featuring day-to-night transitions and an audio waveform backdrop.",
+        "ja": "一个人制杖 によるコード描画の動く壁紙。昼夜の切り替えと音の波形の背景を紹介。"
+      },
+      "sourceTitle": "【纯代码渲染】仅2.2MB！我给GPT白龙娘做了张构成主义动态壁纸｜2K 60fps 昼夜扫屏+全背景声波",
+      "publisher": "一个人制杖",
+      "url": "https://www.bilibili.com/video/BV12JCTzREwu/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-06",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/gpt-white-dragon-constructivist-wallpaper.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "ee345d05cac326536b6c4050670820ea8f9fcf5ea46640f82854fb8ca55cba0c"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T06:26:41.669Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "一个人制杖",
+          "url": "https://space.bilibili.com/1692202988"
+        }
+      ]
+    },
+    {
+      "id": "claude-lady-ice-carving-toy",
+      "category": "interactive",
+      "publisher": "Claude大小姐在B站",
+      "url": "https://www.bilibili.com/toy/bingbing-dafeiyu/index.html",
+      "sourceTitle": "冰冰冰，冰雕大肥鱼",
+      "title": {
+        "zh": "冰冰冰 · 冰雕大肥鱼",
+        "en": "Ice, Ice, Ice · Carve Fat Fish",
+        "ja": "氷、氷、氷 · 大肥魚の氷彫刻"
+      },
+      "summary": {
+        "zh": "Claude大小姐在B站发布的冰雕互动项目，原演示介绍如何按订单削出小鱼、圆球和皇冠。",
+        "en": "An ice-carving project by Claude大小姐在B站. The demo shows how to carve a fish, orb or crown to match an order.",
+        "ja": "Claude大小姐在B站 による氷彫刻のインタラクティブ作品。実演では注文に合わせて魚、球、王冠を彫ります。"
+      },
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": null,
+      "evidence": {
+        "path": "content/research/2026-12-11/claude-lady-ice-carving-toy.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "6d62dcee2e343c0bed96d89e95b68497c5aa29c49e6f7fd117206d1a52e84b88"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T06:31:25.314Z",
+        "scope": "Public Bilibili Toy page and the same account’s demonstration cross-checked. Its linked image comes from the creator’s demonstration."
+      },
+      "relations": [
+        {
+          "role": "creator-demo",
+          "title": "Claude大小姐在B站 · BV1QckQzQETN",
+          "url": "https://www.bilibili.com/video/BV1QckQzQETN/"
+        },
+        {
+          "role": "creator-profile",
+          "title": "Claude大小姐在B站",
+          "url": "https://space.bilibili.com/3690999140321293"
+        }
+      ]
+    },
+    {
+      "id": "sundusk-dsh-mac-pet",
+      "category": "interactive",
+      "publisher": "sundusk",
+      "url": "https://github.com/sundusk/dsh-mac-pet/blob/e5df49ae17008e1533cfd1bccbc67e22378dab77/README.md",
+      "title": {
+        "zh": "DSH Mac Pet · 像素鲸鱼娘",
+        "en": "DSH Mac Pet · Pixel Whale Girl",
+        "ja": "DSH Mac Pet · ドット絵のクジラ娘"
+      },
+      "summary": {
+        "zh": "macOS 桌宠通过桥接插件显示 DeepSeek Harness 会话状态。作者公开了应用导出的 512×512 待机预览。",
+        "en": "A macOS pet bridged to DeepSeek Harness session state. The project publishes a 512×512 idle preview exported from the app.",
+        "ja": "DeepSeek Harness の状態をブリッジで表示する macOS ペット。作者がアプリから書き出した512×512の待機プレビューを公開。"
+      },
+      "rights": {
+        "zh": "仓库标注 MIT。菜单栏鱼形标志另有第三方说明，像素鲸鱼娘配图按原出处链接。",
+        "en": "The repository lists MIT. The menu bar fish mark has a separate third-party notice. The pixel Whale Girl artwork is linked at its source.",
+        "ja": "リポジトリには MIT の記載があります。メニューバーの魚形マークには別の第三者素材の告知があります。クジラ娘の画像は出典へリンク。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": null,
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T06:26:22.917Z",
+        "scope": "Canonical repository, pinned app-exported preview and scoped third-party notice verified. The menu bar mark has a separate notice. No redistribution permission for the portrait is inferred from the repository license."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-11/sundusk-dsh-mac-pet.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "a8302411728724dbd139924474f1300ee71d41cc161f0d8f33e12f1f1cbda114"
+      },
+      "relations": [
+        {
+          "role": "code-license",
+          "title": "MIT · LICENSE",
+          "url": "https://github.com/sundusk/dsh-mac-pet/blob/e5df49ae17008e1533cfd1bccbc67e22378dab77/LICENSE"
+        },
+        {
+          "role": "third-party-notice",
+          "title": "ThirdPartyNotices.txt",
+          "url": "https://github.com/sundusk/dsh-mac-pet/blob/e5df49ae17008e1533cfd1bccbc67e22378dab77/Resources/ThirdPartyNotices.txt"
+        }
+      ]
+    },
+    {
+      "id": "miaohahanie-lingban-spirit-mate",
+      "category": "interactive",
+      "publisher": "miaohahanie",
+      "url": "https://github.com/miaohahanie/lingban/blob/05239d4f44ce08276102b4370eeacac1df633edc/README.md",
+      "title": {
+        "zh": "灵伴 · 大肥鱼桌面陪伴",
+        "en": "Spirit Mate · Fat Fish Desktop Companion",
+        "ja": "Spirit Mate · 大肥魚デスクトップペット"
+      },
+      "summary": {
+        "zh": "带日程和专注提醒的桌面伴侣。动作清单把所链接的 GIF 用于休息场景。",
+        "en": "A desktop companion with scheduling and focus reminders. Its animation manifest uses the linked GIF for breaks.",
+        "ja": "予定や集中の通知を備えたデスクトップペット。アニメーション一覧ではリンク先のGIFを休憩に使用。"
+      },
+      "rights": {
+        "zh": "仓库分别列出 MIT 代码许可和表情素材的 CC BY-NC-SA 4.0 声明，并注明原型、二创形象与表情制作署名。图鉴提供原文件链接。",
+        "en": "The repository lists MIT for code and states CC BY-NC-SA 4.0 for its stickers. It credits the prototype, personification and sticker maker. The atlas links the published file.",
+        "ja": "リポジトリはコードに MIT、スタンプに CC BY-NC-SA 4.0 と記載し、原型・擬人化・スタンプ制作の出典を明記。図鑑は公開ファイルへ案内。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": null,
+      "evidence": {
+        "path": "content/research/2026-12-11/miaohahanie-lingban-spirit-mate.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "4bd8435d0696a85fde2a82b8678d7878d2d1369508d810738340eaaa70c8ab21"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T06:14:48.254Z",
+        "scope": "The pinned code license, separate asset notice, exact animation entry and credited creators were checked. The project’s statement is reported as its own claim. The linked GIF stays at its publication source."
+      },
+      "relations": [
+        {
+          "role": "code-license",
+          "title": "LICENSE-CODE",
+          "url": "https://github.com/miaohahanie/lingban/blob/05239d4f44ce08276102b4370eeacac1df633edc/LICENSE-CODE"
+        },
+        {
+          "role": "stated-artwork-terms",
+          "title": "LICENSE-ASSETS",
+          "url": "https://github.com/miaohahanie/lingban/blob/05239d4f44ce08276102b4370eeacac1df633edc/LICENSE-ASSETS"
+        },
+        {
+          "role": "animation-manifest",
+          "title": "manifest.json",
+          "url": "https://github.com/miaohahanie/lingban/blob/05239d4f44ce08276102b4370eeacac1df633edc/resources/pet-anims/manifest.json"
+        },
+        {
+          "role": "credited-original-character",
+          "title": "上善无形 · 溟月",
+          "url": "https://space.bilibili.com/4456176"
+        },
+        {
+          "role": "credited-personification",
+          "title": "ZipZipPipe · 鲸鱼娘",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "credited-sticker-creator",
+          "title": "赤风RED · 蓝色大肥鱼表情包",
+          "url": "https://www.bilibili.com/video/BV1V88G6TEvg/"
         }
       ]
     }

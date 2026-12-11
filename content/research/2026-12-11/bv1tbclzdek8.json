@@ -1,0 +1,50 @@
+{
+  "url": "https://www.bilibili.com/video/BV1tbCLzDEk8/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:26:10.851Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tbCLzDEk8",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1tbCLzDEk8",
+    "title": "大肥鱼：大小姐，你怎么会在这？",
+    "owner": {
+      "name": "平均律一十二",
+      "mid": 1956002538
+    },
+    "pubdate": 1796877743,
+    "duration": 31
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%20%E5%A4%A7%E5%B0%8F%E5%A7%90&order=pubdate",
+    "observedAt": "2026-12-11T05:58:37.536Z",
+    "httpStatus": 200,
+    "htmlSha256": "1b688f07042e52f1cfd44ae6f9c1dac6c8cfd6311453087e57ecb267edfdf31a",
+    "indexedTitle": "大肥鱼：大小姐，你怎么会在这？",
+    "indexedPublisher": "平均律一十二"
+  },
+  "sourceSha256": "611bf0319a568b96da5537cc67be9eb0c4928deeae6bfbf955d435b678bedfac",
+  "descriptionSha256": "b94c55639dfce55dc3b21a5c24973d3c0715cb82f3d7db8f8a495d6370ae86f5",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 23315338,
+      "name": "这个刀子真甜"
+    },
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/9f3c6e502d20c6e54af14926a46e82ab2a72165b.jpg",
+    "observedAt": "2026-12-11T06:26:13.494Z",
+    "httpStatus": 200,
+    "width": 1706,
+    "height": 960,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 183840,
+    "sha256": "5924a4f27b2c3f1aef20247db4436853a71e86f9dd75a9a206055070b677226c"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

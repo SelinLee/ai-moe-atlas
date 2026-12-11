@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1fTkXziEsY/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:26:18.626Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fTkXziEsY",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1fTkXziEsY",
+    "title": "当你的白龙娘暖过头宕机，直接从高冷女神缩成流口水小傻龙…",
+    "owner": {
+      "name": "一个人制杖",
+      "mid": 1692202988
+    },
+    "pubdate": 1796642933,
+    "duration": 87
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%B0%8F%E5%82%BB%E9%BE%99&order=pubdate",
+    "observedAt": "2026-12-11T05:58:41.581Z",
+    "httpStatus": 200,
+    "htmlSha256": "deed978fe0eeeb249f7710459e6da148a814603497e2116136d30cb385b40704",
+    "indexedTitle": "当你的白龙娘暖过头宕机，直接从高冷女神缩成流口水小傻龙…",
+    "indexedPublisher": "一个人制杖"
+  },
+  "sourceSha256": "0e1c819a857fb660063cd19767ef3c7870842dc26c68bca293c291f4e5466501",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/16dda7a1457f7147bfe642913f4979fba06ce38b.jpg",
+    "observedAt": "2026-12-11T06:26:19.789Z",
+    "httpStatus": 200,
+    "width": 1090,
+    "height": 613,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 83051,
+    "sha256": "6099cafc695a01dc2ffc5121b42035669c7cb0de45d0bffc37000c7c62052390"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

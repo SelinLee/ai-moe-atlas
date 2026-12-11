@@ -1,0 +1,46 @@
+{
+  "url": "https://www.bilibili.com/video/BV1PGCczKECG/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:26:28.453Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1PGCczKECG",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1PGCczKECG",
+    "title": "被收编后，千问娘的一天",
+    "owner": {
+      "name": "Meigu_昧谷",
+      "mid": 472413666
+    },
+    "pubdate": 1796726002,
+    "duration": 80
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%8D%83%E9%97%AE%E5%A8%98%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T05:58:45.421Z",
+    "httpStatus": 200,
+    "htmlSha256": "107727a574a6541151b813c01d2af82eff730c61fe13363b1c4918cf0e8eded0",
+    "indexedTitle": "被收编后，千问娘的一天",
+    "indexedPublisher": "Meigu_昧谷"
+  },
+  "sourceSha256": "5890bd75d3812200b6b6edf76b98cc9d585b626e0b7ec0874d87b332d834189d",
+  "descriptionSha256": "875d881c47809d4c148921f635ab46534d7974731103e44e48894e942fd4d38c",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/be604d8085a0ce2ab56dab8b5775585471d52b02.jpg",
+    "observedAt": "2026-12-11T06:26:29.105Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 174528,
+    "sha256": "fab2a89b5889259ef35af65eaed0f25736fd395eef42ed8b5ef5500d1a4ba6cf"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

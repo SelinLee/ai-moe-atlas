@@ -809,6 +809,27 @@ async function matchesPinnedProjectArtwork(cover, record, source, evidence) {
   if (cover.sourceRole==='project-publication') {
     return origin===record && retainedImage && cites(document.declaration,`\`${image.path}\``);
   }
+  if (cover.sourceRole==='release-archive-artwork' && origin!==record) {
+    const { archive, member, projectReadme, manifest }=source;
+    const earlier=await readEvidence(record.evidence,resourceRoot);
+    const projectRoot=`https://github.com/${projectPin[1]}`;
+    const projectRaw=`https://raw.githubusercontent.com/${projectPin[1]}/${projectPin[2]}/README.md`;
+    const filename=manifest?.entry?.file;
+    const encodedName=typeof filename==='string' && encodeURIComponent(filename);
+    return retainedImage && encodedName && image.path===`resources/pet-anims/${encodedName}` &&
+      manifest.rawUrl===sourceRaw+'resources/pet-anims/manifest.json' && manifest.httpStatus===200 &&
+      hasRetainedFile(observedSource,[manifest.rawUrl],manifest.sha256,manifest.gitBlob,true) &&
+      cites(document.declaration,'resources/pet-anims/manifest.json') &&
+      projectReadme?.url===record.url && projectReadme.rawUrl===projectRaw && projectReadme.commit===projectPin[2] &&
+      hasRetainedFile(earlier,[projectRaw],projectReadme.sha256,projectReadme.gitBlobSha) &&
+      archive?.tag==='v1.0.0' && archive.release===`${projectRoot}/releases/tag/${archive.tag}` &&
+      archive.url===`${projectRoot}/releases/download/${archive.tag}/assets.tar.gz` &&
+      cites(projectReadme.declaration,archive.url) &&
+      digestPattern.test(archive.sha256) && archive.sha256===archive.publishedSha256 &&
+      Number.isSafeInteger(archive.bytes) && archive.bytes>0 &&
+      member?.path?.startsWith('蓝色大肥鱼表情包/') && member.path.endsWith('.gif') &&
+      member.sha256===image.sha256 && member.bytes===image.bytes;
+  }
   if (cover.sourceRole==='upstream-attribution' && origin!==record) {
     const { archive, projectReadme, upstreamLicense }=source;
     const earlier=await readEvidence(record.evidence,resourceRoot);

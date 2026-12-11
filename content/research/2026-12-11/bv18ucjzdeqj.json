@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV18UCjzdEqj/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:26:06.451Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV18UCjzdEqj",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV18UCjzdEqj",
+    "title": "今天是GPT与Claude大小姐的一天哦~",
+    "owner": {
+      "name": "SAUnbnbnb",
+      "mid": 3493089469532683
+    },
+    "pubdate": 1796897349,
+    "duration": 22
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%20%E5%A4%A7%E5%B0%8F%E5%A7%90&order=pubdate",
+    "observedAt": "2026-12-11T05:58:37.536Z",
+    "httpStatus": 200,
+    "htmlSha256": "1b688f07042e52f1cfd44ae6f9c1dac6c8cfd6311453087e57ecb267edfdf31a",
+    "indexedTitle": "今天是GPT与Claude大小姐的一天哦~",
+    "indexedPublisher": "SAUnbnbnb"
+  },
+  "sourceSha256": "1562141b236fbd1b429866d33790c11c93ec4e15020971fc730786dc626dfb33",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/cc1985544c1877c668eaae4ec7f119d26e3bf0f9.jpg",
+    "observedAt": "2026-12-11T06:26:09.079Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 597006,
+    "sha256": "ffae485807120542cb742f4e6398af1d6fd608495143932edc419bcf2f07ec96"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

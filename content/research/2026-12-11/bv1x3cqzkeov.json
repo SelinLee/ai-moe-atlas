@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1x3CqzkEoV/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:26:24.706Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1x3CqzkEoV",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1x3CqzkEoV",
+    "title": "千问敢吃这份做给大肥鱼的饭吗？",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1796831204,
+    "duration": 30
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%8D%83%E9%97%AE%E5%A8%98%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T05:58:45.421Z",
+    "httpStatus": 200,
+    "htmlSha256": "107727a574a6541151b813c01d2af82eff730c61fe13363b1c4918cf0e8eded0",
+    "indexedTitle": "千问敢吃这份做给大肥鱼的饭吗？",
+    "indexedPublisher": "Mistral法棍猫在运营"
+  },
+  "sourceSha256": "3cd757b6a046e07bd9c85b998b0cf94ca07f05af2edcbf0ad00945dc693e2e0c",
+  "descriptionSha256": "ad3f47b40d90181dc2037a6f36b500ce97b8590ec54e86b9a5b14189b997b66a",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/4157e49efe844e6ce881a8115da7934f0649d165.jpg",
+    "observedAt": "2026-12-11T06:26:25.545Z",
+    "httpStatus": 200,
+    "width": 1080,
+    "height": 607,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 76600,
+    "sha256": "d5c27061aa3b44b34b5bbc515a8635e1a2e6a2aeb37dfe64c12b734d1519640b"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

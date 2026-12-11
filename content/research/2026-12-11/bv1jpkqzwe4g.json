@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1jPkqzWE4G/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:26:37.761Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jPkqzWE4G",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1jPkqzWE4G",
+    "title": "【12月新番】DeepSeek，大肥鱼能感化claude大小姐吗？NCOP",
+    "owner": {
+      "name": "G小姐不高兴",
+      "mid": 3747583400872963
+    },
+    "pubdate": 1796232482,
+    "duration": 97
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E6%96%B0%E7%95%AA&order=pubdate",
+    "observedAt": "2026-12-11T05:58:49.572Z",
+    "httpStatus": 200,
+    "htmlSha256": "91de04e6b092cee33b0d817090805913100b5287899fb2efb1d0c7c0e3e9bf2b",
+    "indexedTitle": "【12月新番】DeepSeek，大肥鱼能感化claude大小姐吗？NCOP",
+    "indexedPublisher": "G小姐不高兴"
+  },
+  "sourceSha256": "546341fd92a0e813cfa5a0f93af3beb20939271d2ba4ee90b0001abefd939a6b",
+  "descriptionSha256": "dc54e7e1a2b929141941c41ffd65301a1d416d550a667f61d35f86eb88bd83a0",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/60dc7267ce85dc17c6f6213c5e00e170bd8e2c14.jpg",
+    "observedAt": "2026-12-11T06:26:39.295Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 446586,
+    "sha256": "8350ebb41c1f749c30ddc0bbe72958538bcafe01410e550714ee2799441ea7d5"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

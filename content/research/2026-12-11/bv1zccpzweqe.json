@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1zCCpzWEqE/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:25:52.768Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zCCpzWEqE",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1zCCpzWEqE",
+    "title": "大肥鱼想赖床？看我搓脸功！",
+    "owner": {
+      "name": "像素柠柠檬",
+      "mid": 187656225
+    },
+    "pubdate": 1796961600,
+    "duration": 90
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T05:58:30.485Z",
+    "httpStatus": 200,
+    "htmlSha256": "5d3e5fde10f5728bd31cf8258d9460f626747e067548b78c52ecb2d2565d313e",
+    "indexedTitle": "大肥鱼想赖床？看我搓脸功！",
+    "indexedPublisher": "像素柠柠檬"
+  },
+  "sourceSha256": "95bafe0eaad50c9b422636d034899acdb8e6a208a6780dcf1210c69a659a60de",
+  "descriptionSha256": "64b27898a3609c9b41013dac159fa7c3d0040d6edd78e04d75872474936253f1",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/bc14a37a149fe53b52b2f91884ea842267e4d473.jpg",
+    "observedAt": "2026-12-11T06:25:54.973Z",
+    "httpStatus": 200,
+    "width": 1080,
+    "height": 607,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 57693,
+    "sha256": "2ff506aeb764690e64aa3de05f0b249a76a46e16d70e19acea77f20d79e6d50e"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

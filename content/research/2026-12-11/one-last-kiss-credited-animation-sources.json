@@ -1,0 +1,82 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "original": {
+    "bvid": "BV1iR1TzmEis",
+    "historicalObservation": "2026-11-30T18:41:37.636Z",
+    "previousCount": 271357,
+    "historicalExtractSha256": "e5e7efe4d8a6d1fa653f97b828c246dc5b2b64b05f6320ab0762dc93ee0f37f4",
+    "historicalDescriptionSha256": "69afe486e695c9ade64665af9ddf55ea23b7346ece8ce30dcce46b29f7a82621",
+    "mentionedPublications": [
+      "BV1EbovBzEco",
+      "BV1c49DBjEzq"
+    ]
+  },
+  "observations": [
+    {
+      "bvid": "BV1iR1TzmEis",
+      "publication": "https://www.bilibili.com/video/BV1iR1TzmEis/",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1iR1TzmEis",
+      "httpStatus": 200,
+      "code": 62002,
+      "observedAt": "2026-12-11T06:10:17.719Z",
+      "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26"
+    },
+    {
+      "bvid": "BV1EbovBzEco",
+      "publication": "https://www.bilibili.com/video/BV1EbovBzEco/",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1EbovBzEco",
+      "httpStatus": 200,
+      "code": 0,
+      "observedAt": "2026-12-11T06:10:17.733Z",
+      "sourceSha256": "cddb5bd044c4dd3332859837ec31927d3b955cf039c48284e6fec60d6ddb5667",
+      "title": "【明日方舟七周年】再见了，所有的Kal'tsit",
+      "publisher": "覆盆子和朗姆酒",
+      "publisherId": 29278342,
+      "image": {
+        "url": "https://i0.hdslb.com/bfs/archive/81252eb682012f24f808a0dd55ff7aa2f13122e8.jpg",
+        "observedAt": "2026-12-11T06:10:20.374Z",
+        "httpStatus": 200,
+        "width": 2560,
+        "height": 1440,
+        "format": "jpeg",
+        "usable": true,
+        "bytes": 341972,
+        "sha256": "4b0a1a8727cf6b48f950e211aa2fc1586151090a06589102ed9c5098ec18fb53"
+      }
+    },
+    {
+      "bvid": "BV1c49DBjEzq",
+      "publication": "https://www.bilibili.com/video/BV1c49DBjEzq/",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1c49DBjEzq",
+      "httpStatus": 200,
+      "code": 0,
+      "observedAt": "2026-12-11T06:10:22.101Z",
+      "sourceSha256": "37145e1fc42fa5e58dfecf488c24ca7fa32d2b2ce2e34f2e39df425464acc41b",
+      "title": "《明日方舟》EP - Innocence",
+      "publisher": "明日方舟",
+      "publisherId": 161775300,
+      "image": {
+        "url": "https://i1.hdslb.com/bfs/archive/c40532396b24fc7ae8fd32960cf176b846c3f0dd.jpg",
+        "observedAt": "2026-12-11T06:10:25.118Z",
+        "httpStatus": 200,
+        "width": 1920,
+        "height": 1080,
+        "format": "jpeg",
+        "usable": true,
+        "bytes": 286168,
+        "sha256": "55994a97ff8d210d10087ac7d36e3438804086d2f4f12e8d6d9d43ae77b38305"
+      }
+    }
+  ],
+  "decision": "Treat the other two publications as credit links only. Their artwork and counts refer to different uploads. The unavailable fan upload retains its last independently verified score.",
+  "earlierCatalogEvidence": {
+    "path": "content/research/2026-11-30/bv1ir1tzmeis.json",
+    "sha256": "8b8d132c80dbd363a78603664a159c91ddc68567789b6bf828334518fc26ffe2",
+    "kind": "browser-metadata-extract"
+  },
+  "previousLikeEvidence": {
+    "path": "content/research/2026-12-01/bilibili-cumulative-likes-bedtime-tales-and-deep.json",
+    "sha256": "59e7efff76eba9c42ec9218385803a25c10613ddfcde16d75bfbc1bed059948c",
+    "kind": "browser-metadata-extract"
+  }
+}

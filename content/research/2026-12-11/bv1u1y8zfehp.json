@@ -1,0 +1,50 @@
+{
+  "url": "https://www.bilibili.com/video/BV1u1y8zFEHp/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:26:21.574Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1u1y8zFEHp",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1u1y8zFEHp",
+    "title": "小傻龙：“人，我的鱼成魔鱼了……”",
+    "owner": {
+      "name": "小陈的脚凑凑的",
+      "mid": 71923484
+    },
+    "pubdate": 1795233634,
+    "duration": 84
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%B0%8F%E5%82%BB%E9%BE%99&order=pubdate",
+    "observedAt": "2026-12-11T05:58:41.581Z",
+    "httpStatus": 200,
+    "htmlSha256": "deed978fe0eeeb249f7710459e6da148a814603497e2116136d30cb385b40704",
+    "indexedTitle": "小傻龙：“人，我的鱼成魔鱼了……”",
+    "indexedPublisher": "小陈的脚凑凑的"
+  },
+  "sourceSha256": "ff703fc127dd10ae90a9b5113d136535c5d6d3ac706762a07b49e39cfadd53d0",
+  "descriptionSha256": "c45b18845939ad15456c6f9aac3a8c35c044b4ca810bbda1a314000a1a345b0f",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 397822530,
+      "name": "唐可可为什么是神"
+    },
+    {
+      "publisherId": 3747573644922328,
+      "name": "大肥鱼凑凑的"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/6b8979265c0776637fa9d6a2e7aa652c1f475c3b.jpg",
+    "observedAt": "2026-12-11T06:26:22.730Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 158036,
+    "sha256": "263863cad4cf7e0b64c3f4e1c024fc9b1334d570979fc3bf87d591b583d0610d"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

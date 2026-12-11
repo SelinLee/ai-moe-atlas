@@ -1,0 +1,46 @@
+{
+  "url": "https://www.bilibili.com/video/BV1LfCbzBEdo/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:26:01.200Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1LfCbzBEdo",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1LfCbzBEdo",
+    "title": "【漫画】龙娘也喜欢亮晶晶的东西！！",
+    "owner": {
+      "name": "努力的potato_",
+      "mid": 3632320512789031
+    },
+    "pubdate": 1796810400,
+    "duration": 170
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E5%89%A7%E6%83%85&order=pubdate",
+    "observedAt": "2026-12-11T05:58:34.076Z",
+    "httpStatus": 200,
+    "htmlSha256": "d2e79d0e16258f3f1d6efe2ee9f65c354588e2c8bd3ca0e13f458e72a18a87e4",
+    "indexedTitle": "【漫画】龙娘也喜欢亮晶晶的东西！！",
+    "indexedPublisher": "努力的potato_"
+  },
+  "sourceSha256": "04429609505e2862b42325da087c6328f61fb9b1b9b33185fafe30c19d6fc7ab",
+  "descriptionSha256": "02c2e013930423924a0c260cf69e87cb1cfd5f9d3f2b35e9f0bcee303a35faaa",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/7aec06f4c81a19963c61393818fb3f6b19d42cb4.jpg",
+    "observedAt": "2026-12-11T06:26:02.549Z",
+    "httpStatus": 200,
+    "width": 1586,
+    "height": 892,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 243510,
+    "sha256": "0aff22a8db0ae18c9808469e9601646cb3335658d2e0fa68bc80591525bbed69"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

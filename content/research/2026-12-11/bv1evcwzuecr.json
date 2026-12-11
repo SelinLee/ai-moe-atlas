@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1evCWzUECR/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:25:52.778Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1evCWzUECR",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1evCWzUECR",
+    "title": "假如大肥鱼开了家中转站，你这模型保真吗？",
+    "owner": {
+      "name": "发呆像素猫",
+      "mid": 3493261060606161
+    },
+    "pubdate": 1796961600,
+    "duration": 30
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T05:58:30.485Z",
+    "httpStatus": 200,
+    "htmlSha256": "5d3e5fde10f5728bd31cf8258d9460f626747e067548b78c52ecb2d2565d313e",
+    "indexedTitle": "假如大肥鱼开了家中转站，你这模型保真吗？",
+    "indexedPublisher": "发呆像素猫"
+  },
+  "sourceSha256": "1133bacf0b826ba75720fda51f45643511c4552872a187e8fbb7d9b5b6cebb7e",
+  "descriptionSha256": "6acc3b128559f03c6b5db857479137e164a1367f6bad2ed342050d1d20b20fff",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/03bcfc1267fac402e8998e745633157c7db19a21.jpg",
+    "observedAt": "2026-12-11T06:25:53.335Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 239908,
+    "sha256": "3c362c0015396717143538b73eb8dac4c13b6659e2f2931d9396115840f201e4"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

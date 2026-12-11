@@ -1,0 +1,114 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "aibie-whale-desktop-pet",
+      "publication": "https://github.com/Aibie07/whale-girl-desktop-pet/blob/584b11f8d654ffcdf675e1ea38801f01c73c8bed/README.md",
+      "publisher": "Aibie07",
+      "kind": "pinned-project-artwork",
+      "sourceRole": "release-archive-artwork",
+      "sourceUrl": "https://github.com/miaohahanie/lingban/blob/05239d4f44ce08276102b4370eeacac1df633edc/README.md",
+      "sourcePublisher": "miaohahanie",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-18/aibie-whale-desktop-pet.json",
+        "sha256": "796ce4d3716f6c9be682790dd605f6adf77c496bc7ca7b5ef1c9ebe6d9cd3738",
+        "kind": "browser-metadata-extract"
+      },
+      "sourceEvidence": {
+        "path": "content/research/2026-12-11/miaohahanie-lingban-spirit-mate.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "4bd8435d0696a85fde2a82b8678d7878d2d1369508d810738340eaaa70c8ab21"
+      },
+      "document": {
+        "path": "README.md",
+        "rawUrl": "https://raw.githubusercontent.com/miaohahanie/lingban/05239d4f44ce08276102b4370eeacac1df633edc/README.md",
+        "httpStatus": 200,
+        "observedAt": "2026-12-11T06:14:48.254Z",
+        "bytes": 6237,
+        "sha256": "36616382a5f41e1164e7bdb186d2fea016da573394948b8a147a15f4eb4c7b41",
+        "gitBlob": "289eee5aea4332e0c9a14424b3c0978a9e10f096",
+        "url": "https://github.com/miaohahanie/lingban/blob/05239d4f44ce08276102b4370eeacac1df633edc/README.md",
+        "commit": "05239d4f44ce08276102b4370eeacac1df633edc",
+        "gitBlobSha": "289eee5aea4332e0c9a14424b3c0978a9e10f096",
+        "declaration": {
+          "line": 104,
+          "text": "完整清单见 `resources/pet-anims/manifest.json`。"
+        }
+      },
+      "image": {
+        "path": "resources/pet-anims/%E4%BC%91%E6%81%AFing.gif",
+        "rawUrl": "https://raw.githubusercontent.com/miaohahanie/lingban/05239d4f44ce08276102b4370eeacac1df633edc/resources/pet-anims/%E4%BC%91%E6%81%AFing.gif",
+        "httpStatus": 200,
+        "observedAt": "2026-12-11T06:16:20.744Z",
+        "bytes": 1703829,
+        "sha256": "7806d99f6e48513d36925671d0b023e5b63b0ebb00b5f9a6413ff276aae698a1",
+        "gitBlob": "2793f7c3fc2b6c7c7a8877d6a58e3e64b822e9d6",
+        "format": "gif",
+        "width": 500,
+        "height": 500,
+        "url": "https://raw.githubusercontent.com/miaohahanie/lingban/05239d4f44ce08276102b4370eeacac1df633edc/resources/pet-anims/%E4%BC%91%E6%81%AFing.gif",
+        "commit": "05239d4f44ce08276102b4370eeacac1df633edc",
+        "gitBlobSha": "2793f7c3fc2b6c7c7a8877d6a58e3e64b822e9d6"
+      },
+      "manifest": {
+        "path": "resources/pet-anims/manifest.json",
+        "rawUrl": "https://raw.githubusercontent.com/miaohahanie/lingban/05239d4f44ce08276102b4370eeacac1df633edc/resources/pet-anims/manifest.json",
+        "httpStatus": 200,
+        "observedAt": "2026-12-11T06:16:18.977Z",
+        "bytes": 4603,
+        "sha256": "34ecd20b7085a2eb4df936de6399b34ab2421f0240f41350b0382a4532fa27e0",
+        "gitBlob": "f1f51a31d382638139f30827ff64f42aa7e3436d",
+        "url": "https://github.com/miaohahanie/lingban/blob/05239d4f44ce08276102b4370eeacac1df633edc/resources/pet-anims/manifest.json",
+        "entry": {
+          "file": "休息ing.gif",
+          "assetId": "break_resting"
+        }
+      },
+      "projectReadme": {
+        "commit": "584b11f8d654ffcdf675e1ea38801f01c73c8bed",
+        "url": "https://github.com/Aibie07/whale-girl-desktop-pet/blob/584b11f8d654ffcdf675e1ea38801f01c73c8bed/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/Aibie07/whale-girl-desktop-pet/584b11f8d654ffcdf675e1ea38801f01c73c8bed/README.md",
+        "sourceSha256": "b48f4455c6296661600302aaf542f01ad1745c4ff939744ec5dc1ddc612df746",
+        "sha256": "b48f4455c6296661600302aaf542f01ad1745c4ff939744ec5dc1ddc612df746",
+        "gitBlobSha": "87d88e0b416b129176794a8243f1324410ed71e3",
+        "declaration": {
+          "line": 53,
+          "text": "- 下载地址默认为 `https://github.com/Aibie07/whale-girl-desktop-pet/releases/download/v1.0.0/assets.tar.gz`；"
+        }
+      },
+      "archive": {
+        "release": "https://github.com/Aibie07/whale-girl-desktop-pet/releases/tag/v1.0.0",
+        "observedAt": "2026-12-11T06:28:07.366476+00:00",
+        "tag": "v1.0.0",
+        "url": "https://github.com/Aibie07/whale-girl-desktop-pet/releases/download/v1.0.0/assets.tar.gz",
+        "publishedSha256": "ff6f02228f451dc74dcd2f190e20967c5172059e63c363cd40fbd8f008d275d2",
+        "sha256": "ff6f02228f451dc74dcd2f190e20967c5172059e63c363cd40fbd8f008d275d2",
+        "bytes": 494138524
+      },
+      "member": {
+        "path": "蓝色大肥鱼表情包/蓝色大肥鱼_打游戏_2026-08-18-14-13-01.gif",
+        "sha256": "7806d99f6e48513d36925671d0b023e5b63b0ebb00b5f9a6413ff276aae698a1",
+        "bytes": 1703829
+      },
+      "credits": [
+        {
+          "role": "credited-original-character",
+          "title": "上善无形 · 溟月",
+          "url": "https://space.bilibili.com/4456176"
+        },
+        {
+          "role": "credited-personification",
+          "title": "ZipZipPipe · 鲸鱼娘",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "credited-sticker-creator",
+          "title": "赤风RED · 蓝色大肥鱼表情包",
+          "url": "https://www.bilibili.com/video/BV1V88G6TEvg/"
+        }
+      ],
+      "scope": "The complete Aibie release archive matched its published SHA-256. The linked Spirit Mate GIF is byte-identical to the named Aibie sticker member. Their filenames and usage contexts differ. This is a sticker sample and does not stand for the plugin’s default skin."
+    }
+  ]
+}

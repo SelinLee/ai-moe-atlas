@@ -1,0 +1,50 @@
+{
+  "url": "https://www.bilibili.com/video/BV1VRCez1EFA/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:26:15.479Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1VRCez1EFA",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1VRCez1EFA",
+    "title": "大肥鱼：和Claude大小姐一起落日飞车！",
+    "owner": {
+      "name": "一颗佩佩",
+      "mid": 3546731790731931
+    },
+    "pubdate": 1796806800,
+    "duration": 145
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%20%E5%A4%A7%E5%B0%8F%E5%A7%90&order=pubdate",
+    "observedAt": "2026-12-11T05:58:37.536Z",
+    "httpStatus": 200,
+    "htmlSha256": "1b688f07042e52f1cfd44ae6f9c1dac6c8cfd6311453087e57ecb267edfdf31a",
+    "indexedTitle": "大肥鱼：和Claude大小姐一起落日飞车！",
+    "indexedPublisher": "一颗佩佩"
+  },
+  "sourceSha256": "86de9b46ac94f0dfff3140072d368333e7f8901ba8690d70ccb9711c11f04ac9",
+  "descriptionSha256": "606982f50e43dd3d3602f8c08cdd9a4dbafe3fbb70cad64fc098b87931ad8f61",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    },
+    {
+      "publisherId": 23315338,
+      "name": "这个刀子真甜"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/254a053cbf22725f7267f19969b339e5c959ac58.jpg",
+    "observedAt": "2026-12-11T06:26:16.859Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 338971,
+    "sha256": "a7b52705bd3573abf27035aeba5238d26a5dfabddb8db85b9dd75d2891c96fa8"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}
