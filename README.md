@@ -38,7 +38,7 @@
 [GLM 狐娘 · ZCode 版](https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md) · [Claude 娘「小克」· deslop 写作卡](https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md) · [DeepSeek 大肥鱼 · QQ 聊天版](https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md)
 
 <!-- category-picks:songs -->
-**[🎵 歌曲](#songs)** · 308 首曲目\
+**[🎵 歌曲](#songs)** · 309 首曲目\
 [人是猫 · 大肥鱼翻唱](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [我的悲伤是水做的 · 白龙娘重绘](https://www.bilibili.com/video/BV14Cnu64ErL/) · [DeepSeek 与 GPT · 催眠师](https://www.bilibili.com/video/BV1a84G6sEu6/)
 
 <!-- category-picks:stickers -->
@@ -54,15 +54,15 @@
 [AI GIRLS · 初见 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ ·《吉田的万圣节》](https://note.com/chatgpt_ysd/n/n43469edeace1) · [カワムラ · Gemini 的自主决定权](https://note.com/chatgpt_ysd/n/na1af2456310d)
 
 <!-- category-picks:animations -->
-**[🎬 动画与视频二创](#animations)** · 2491 条记录\
+**[🎬 动画与视频二创](#animations)** · 2515 条记录\
 [如果聊天窗口就是她的整个世界](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大肥鱼的合租日常 · 第二季 1–6 集合集](https://www.bilibili.com/video/BV14F1uzPEPH/) · [第十一夜 · 不情愿的龙](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
-**[🐾 桌宠与交互项目](#desktop-pets)** · 286 个项目\
+**[🐾 桌宠与交互项目](#desktop-pets)** · 287 个项目\
 [dsh-TUI · Deepy 像素鲸鱼](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D 编程桌宠](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Kimi 娘 · Windows 任务提醒桌宠](https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md)
 
 <!-- category-picks:sources -->
-**[📚 作者作品与出处](#sources)** · 376 条来源\
+**[📚 作者作品与出处](#sources)** · 380 条来源\
 [上善无形 · 鲸鱼娘原作](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini 家族合照](https://www.bilibili.com/opus/1273349110528737288) · [カワムラ · ヨシコ出图对照](https://note.com/chatgpt_ysd/n/n8f944ccfc36e)
 
 <a id="references"></a>
@@ -247,10 +247,10 @@ Apple Music 曲目现在可从歌曲条目打开对应单曲或专辑的发行�
 
 | 曲目 | 原曲 / 原唱 | 二创代表 | B 站点赞 |
 | --- | --- | --- | ---: |
-| [人是猫](https://selinlee.github.io/ai-moe-atlas/zh/songs/#humans-are-cats) | 张卡斯 · 洛天依 | 大肥鱼翻唱《人是猫》真完整版 | 472,765 |
+| [人是猫](https://selinlee.github.io/ai-moe-atlas/zh/songs/#humans-are-cats) | 张卡斯 · 洛天依 | 大肥鱼翻唱《人是猫》真完整版 | 472,799 |
 | [One Last Kiss](https://selinlee.github.io/ai-moe-atlas/zh/songs/#one-last-kiss) | 宇多田ヒカル | 大肥鱼翻唱《One Last Kiss》 | 271,357 |
-| [雨爱](https://selinlee.github.io/ai-moe-atlas/zh/songs/#rainie-love) | 楊丞琳 · Rainie Yang | 雨爱 · 司凤版 · 大鲸鱼翻唱 | 259,433 |
-| [Trouble Maker](https://selinlee.github.io/ai-moe-atlas/zh/songs/#trouble-maker-duo) | Trouble Maker · HyunA &amp; Jang Hyun-seung | 奶龙与豆包《Trouble Maker》· Token 没啦 | 248,812 |
+| [雨爱](https://selinlee.github.io/ai-moe-atlas/zh/songs/#rainie-love) | 楊丞琳 · Rainie Yang | 雨爱 · 司凤版 · 大鲸鱼翻唱 | 259,495 |
+| [Trouble Maker](https://selinlee.github.io/ai-moe-atlas/zh/songs/#trouble-maker-duo) | Trouble Maker · HyunA &amp; Jang Hyun-seung | 奶龙与豆包《Trouble Maker》· Token 没啦 | 248,823 |
 | [Let Me Go · 大肥鱼摸鱼歌](https://selinlee.github.io/ai-moe-atlas/zh/songs/#let-me-go) | 星落落_oi | 大肥鱼单曲《Let Me Go》动画 PV | 137,307 |
 | [说谎的马卡龙](https://selinlee.github.io/ai-moe-atlas/zh/songs/#usotsuki-macaron) | 暴飲暴食P feat. 重音テト | 大肥鱼翻唱《说谎的马卡龙》 | 124,216 |
 | [world.execute(me);](https://selinlee.github.io/ai-moe-atlas/zh/songs/#world-execute-me) | Mili | 如果聊天窗口就是她的整个世界 | 113,700 |
@@ -454,18 +454,20 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 
 | 排名 | 作品 | 发布者 | 累计点赞（北京时间） |
 | ---: | --- | --- | ---: |
-| 1 | [大肥鱼翻唱《人是猫》真完整版](https://www.bilibili.com/video/BV1fYpn6SEk9/) | 星落落_oi | [472,765](https://api.bilibili.com/x/web-interface/view?bvid=BV1fYpn6SEk9) · 2026-12-11 12:21:49 |
-| 2 | [大肥鱼翻唱《人是猫》完整版](https://www.bilibili.com/video/BV1XXHD6sEe7/) | 星落落_oi | [381,114](https://api.bilibili.com/x/web-interface/view?bvid=BV1XXHD6sEe7) · 2026-12-11 12:21:49 |
-| 3 | [大肥鱼，你怎么穿着 Claude 的衣服](https://www.bilibili.com/video/BV1LBnb6aERV/) | 以尘动画 | [335,546](https://api.bilibili.com/x/web-interface/view?bvid=BV1LBnb6aERV) · 2026-12-11 12:21:50 |
-| 4 | [饿了好几个小时的大肥鱼](https://www.bilibili.com/video/BV1GsWv6jErZ/) | 东洋雪莲 | [332,698](https://api.bilibili.com/x/web-interface/view?bvid=BV1GsWv6jErZ) · 2026-12-11 12:21:50 |
+| 1 | [大肥鱼翻唱《人是猫》真完整版](https://www.bilibili.com/video/BV1fYpn6SEk9/) | 星落落_oi | [472,799](https://api.bilibili.com/x/web-interface/view?bvid=BV1fYpn6SEk9) · 2026-12-11 14:50:20 |
+| 2 | [大肥鱼翻唱《人是猫》完整版](https://www.bilibili.com/video/BV1XXHD6sEe7/) | 星落落_oi | [381,128](https://api.bilibili.com/x/web-interface/view?bvid=BV1XXHD6sEe7) · 2026-12-11 14:50:23 |
+| 3 | [大肥鱼，你怎么穿着 Claude 的衣服](https://www.bilibili.com/video/BV1LBnb6aERV/) | 以尘动画 | [335,570](https://api.bilibili.com/x/web-interface/view?bvid=BV1LBnb6aERV) · 2026-12-11 14:50:23 |
+| 4 | [饿了好几个小时的大肥鱼](https://www.bilibili.com/video/BV1GsWv6jErZ/) | 东洋雪莲 | [332,770](https://api.bilibili.com/x/web-interface/view?bvid=BV1GsWv6jErZ) · 2026-12-11 14:50:26 |
 | 5 | [大肥鱼翻唱《One Last Kiss》](https://www.bilibili.com/video/BV1iR1TzmEis/) | 星落落_oi | [271,357](https://api.bilibili.com/x/web-interface/view?bvid=BV1iR1TzmEis) · 2026-12-01 02:41:37 |
-| 6 | [DeepSeek 娘 Cos · 说不痛苦那是假的](https://www.bilibili.com/video/BV1izsg6XEG6/) | 婉O呐 | [263,563](https://api.bilibili.com/x/web-interface/view?bvid=BV1izsg6XEG6) · 2026-12-11 12:21:56 |
-| 7 | [雨爱 · 司凤版 · 大鲸鱼翻唱](https://www.bilibili.com/video/BV1Baxj61ESa/) | 美味的肥鱼饭团 | [259,433](https://api.bilibili.com/x/web-interface/view?bvid=BV1Baxj61ESa) · 2026-12-11 12:21:54 |
-| 8 | [新宿决战 · DeepSeek 娘对豆包](https://www.bilibili.com/video/BV1dsai6CErz/) | 明末召唤师 | [259,420](https://api.bilibili.com/x/web-interface/view?bvid=BV1dsai6CErz) · 2026-12-11 12:21:52 |
-| 9 | [奶龙与豆包《Trouble Maker》· Token 没啦](https://www.bilibili.com/video/BV1stsZ6iESz/) | 青时晚 | [248,812](https://api.bilibili.com/x/web-interface/view?bvid=BV1stsZ6iESz) · 2026-12-11 12:21:54 |
-| 10 | [大肥鱼：自由美利鲸](https://www.bilibili.com/video/BV1YdxR6CE79/) | 真誠最高 | [247,766](https://api.bilibili.com/x/web-interface/view?bvid=BV1YdxR6CE79) · 2026-12-11 12:21:56 |
+| 6 | [DeepSeek 娘 Cos · 说不痛苦那是假的](https://www.bilibili.com/video/BV1izsg6XEG6/) | 婉O呐 | [263,777](https://api.bilibili.com/x/web-interface/view?bvid=BV1izsg6XEG6) · 2026-12-11 14:50:28 |
+| 7 | [雨爱 · 司凤版 · 大鲸鱼翻唱](https://www.bilibili.com/video/BV1Baxj61ESa/) | 美味的肥鱼饭团 | [259,495](https://api.bilibili.com/x/web-interface/view?bvid=BV1Baxj61ESa) · 2026-12-11 14:50:28 |
+| 8 | [新宿决战 · DeepSeek 娘对豆包](https://www.bilibili.com/video/BV1dsai6CErz/) | 明末召唤师 | [259,435](https://api.bilibili.com/x/web-interface/view?bvid=BV1dsai6CErz) · 2026-12-11 14:50:30 |
+| 9 | [奶龙与豆包《Trouble Maker》· Token 没啦](https://www.bilibili.com/video/BV1stsZ6iESz/) | 青时晚 | [248,823](https://api.bilibili.com/x/web-interface/view?bvid=BV1stsZ6iESz) · 2026-12-11 14:50:30 |
+| 10 | [大肥鱼：自由美利鲸](https://www.bilibili.com/video/BV1YdxR6CE79/) | 真誠最高 | [247,805](https://api.bilibili.com/x/web-interface/view?bvid=BV1YdxR6CE79) · 2026-12-11 14:50:33 |
 
 <!-- animation-ranking:end -->
+
+为已收录的掌柜台桌宠补上发布账号的演示封面，并给横版设定图补全项目接入千问娘生成预览。新增 ZipZipPipe 的 GitLab 娘原帖和 MiniMax Code 桌宠，收录 24 条二创并复核榜首十条。歌曲目录加入《把未来写成诗行》，并补入《恋爱循环》与《千本樱》的二创版本。 [掌柜台封面出处](content/research/2026-12-11/zhanggui-creator-demo-cover.json) · [点赞快照](content/research/2026-12-11/bilibili-cumulative-likes-december-11-qwen-and-character-updates.json) · [来源核验](content/research/2026-12-11/verified-qwen-pet-and-character-works.json)
 
 从 B 站最新搜索结果核实 27 条二创的累计点赞和原封面，《锦囊·问》加入歌曲目录。为已收录的 Aibie07 鲸鱼娘插件补上表情样本，核对发布包内文件与灵伴公开 GIF 字节一致。新增 DSH Mac Pet、灵伴、冰雕大肥鱼小游戏和白龙娘动态壁纸展示。补全《One Last Kiss》的动画来源，5 条无法取得官方数据的旧视频继续标记为待补封面。 [点赞快照](content/research/2026-12-11/bilibili-cumulative-likes-december-11-credits-and-previews.json) · [来源核验](content/research/2026-12-11/verified-related-works-and-desktop-art-review.json) · [Aibie 表情样本](content/research/2026-12-11/aibie-sticker-identical-release-artwork.json)
 

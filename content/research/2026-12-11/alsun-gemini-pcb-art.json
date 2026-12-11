@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1FtCNzrEyc/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:50:16.644Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1FtCNzrEyc",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1FtCNzrEyc",
+    "title": "[开源PCB]没有实体？那给Gemini娘做块板",
+    "owner": {
+      "name": "Alsun梦游",
+      "mid": 1549613069
+    },
+    "pubdate": 1796516042,
+    "duration": 228
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Gemini%E5%A8%98%20%E4%BA%8C%E5%88%9B&order=pubdate",
+    "observedAt": "2026-12-11T06:47:01.153Z",
+    "httpStatus": 200,
+    "htmlSha256": "2b0ea852096bae6259ea6e920169c571beddc2e4bc9caa6e80b46ac9a125d9a4",
+    "indexedTitle": "[开源PCB]没有实体？那给Gemini娘做块板",
+    "indexedPublisher": "Alsun梦游"
+  },
+  "sourceSha256": "c0382e4e4985c1739a85c7621b40cd978b7b0a62cc4715e5539671a54e223375",
+  "descriptionSha256": "7d3ceb428cd94439ff7bdf57bcb2f8689dd479373757b4767e6d7301286b1428",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/ff5052a7ab87b7e6859ad0762987a524103f7908.jpg",
+    "observedAt": "2026-12-11T06:50:17.978Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 243368,
+    "sha256": "3d4b29099026da76923cdf812a08cac0fb182e54cabd6a5bc089a1379c00ef54"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

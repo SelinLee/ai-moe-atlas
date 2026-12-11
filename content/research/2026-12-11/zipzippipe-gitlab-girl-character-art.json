@@ -1,0 +1,49 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/opus/1237770103999692803",
+  "accessedAt": "2026-12-11T06:53:50.414Z",
+  "httpStatus": 200,
+  "code": 0,
+  "requestUrl": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1237770103999692803",
+  "sourceSha256": "ba8aa84dce4b364b46d71c66a2eead7dd930593c74b9e3d345392129c852cf79",
+  "post": {
+    "id": "1237770103999692803",
+    "publisher": "ZipZipPipe",
+    "publisherId": 4168597,
+    "pubdate": 1787029210,
+    "pageStatus": 200,
+    "htmlSha256": "c32f63c171c31719a9b9357ae8980219da45f2fdcfb5c6c7c9f95c30b34d3662"
+  },
+  "image": {
+    "position": 2,
+    "declaredImage": "http://i0.hdslb.com/bfs/new_dyn/3471cee54c53d93a19a143f986e1312f4168597.png",
+    "url": "https://i0.hdslb.com/bfs/new_dyn/3471cee54c53d93a19a143f986e1312f4168597.png",
+    "width": 1152,
+    "height": 2048,
+    "bytes": 1615537,
+    "format": "png",
+    "sha256": "756102d8d101cfb4e6ec2952d8921f15e481e8537038bcdf66eb5a4e4f439866",
+    "observedAt": "2026-12-11T06:53:58.138Z",
+    "httpStatus": 200,
+    "filename": "gitlab-post-image-2.png"
+  },
+  "matchedArchive": {
+    "url": "https://aigengtu.com/zh/meme/3017",
+    "observedAt": "2026-12-11T06:46:57.179Z",
+    "httpStatus": 200,
+    "htmlSha256": "951469d860b19a5b2da528e8d7d6f4b156ec1c969ad7a8305abbfc69af0e442a",
+    "original": "https://www.bilibili.com/opus/1237770103999692803",
+    "credit": "角色原案：ZipZipPipe（B 站 https://space.bilibili.com/4168597）· 非商业",
+    "file": {
+      "url": "https://img.aigengtu.com/meme/3017.png",
+      "finalUrl": "https://img.aigengtu.com/meme/3017.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-11T06:54:33.360Z",
+      "sha256": "756102d8d101cfb4e6ec2952d8921f15e481e8537038bcdf66eb5a4e4f439866",
+      "width": 1152,
+      "height": 2048,
+      "bytes": 1615537
+    }
+  },
+  "scope": "The indexed GitLab Girl file is byte-identical to the second image of ZipZipPipe’s original three-image Bilibili post. The third-party index is cited for the character label and the stated noncommercial scope."
+}

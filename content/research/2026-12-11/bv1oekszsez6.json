@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1oEkszsEZ6/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:49:41.223Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1oEkszsEZ6",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1oEkszsEZ6",
+    "title": "【新衣服展示】千问大小姐与grok大小姐的演绎PLAY?",
+    "owner": {
+      "name": "等琪宝回家的屑舰长",
+      "mid": 19248728
+    },
+    "pubdate": 1796383149,
+    "duration": 105
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Grok%E5%B0%8F%E5%A7%90&order=pubdate",
+    "observedAt": "2026-12-11T06:46:32.926Z",
+    "httpStatus": 200,
+    "htmlSha256": "f00a4221d406c24e6c6ccf137c6ae51f6becfcdf1cee42c1cce76278cb34e670",
+    "indexedTitle": "【新衣服展示】千问大小姐与grok大小姐的演绎PLAY?",
+    "indexedPublisher": "等琪宝回家的屑舰长"
+  },
+  "sourceSha256": "777745e46468a7957186c0c1ecdf376abcc76e9551446c6a2e5cb402032593d1",
+  "descriptionSha256": "0235e855f5d3862ec4ffc825efee43e7ecdd8a561e4da77659b514df45bab9ec",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/9a5106262700bf5623b198eba9d1c8f861952f8d.jpg",
+    "observedAt": "2026-12-11T06:49:43.002Z",
+    "httpStatus": 200,
+    "width": 2304,
+    "height": 1296,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 489914,
+    "sha256": "ad5e6ab92599ac5836c68e8c43e77b5ad0eb6a4ad9e6ae3fa4864017c0bc8d66"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

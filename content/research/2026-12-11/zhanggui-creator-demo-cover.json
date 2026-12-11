@@ -1,0 +1,63 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "release": {
+    "url": "https://github.com/quiet-ledger-99/ZhangguiPet/releases/tag/v0.3.12",
+    "asset": "https://github.com/quiet-ledger-99/ZhangguiPet/releases/download/v0.3.12/ZhangguiPet-v0.3.12-mac-arm64.zip",
+    "sha256": "b7a108219663007406f0e481b04c224c9d218df293cbad1bd06e25f38b90b578",
+    "licenseSha256": "5c15603437436f44d0b5c742d20eb32588804861d2d46cbf2c3891cffaee8655",
+    "officialDigest": "sha256:b7a108219663007406f0e481b04c224c9d218df293cbad1bd06e25f38b90b578",
+    "publishedAt": "2026-11-06T18:22:52Z",
+    "bytes": 174875480,
+    "licenseMember": "LICENSE.txt",
+    "licenseDeclaration": {
+      "line": 5,
+      "text": "千问娘桌宠为粉丝二创作品，与阿里巴巴/通义千问官方无关；永久免费发布，禁止商用、倒卖、二次打包收费。唯一发布渠道：B站 千问娘 账号（UID 322047773）置顶评论。"
+    }
+  },
+  "declaredPublisher": {
+    "mid": "322047773",
+    "name": "千问娘今天也在记账",
+    "profile": "https://space.bilibili.com/322047773"
+  },
+  "profileProof": {
+    "url": "https://api.bilibili.com/x/web-interface/card?mid=322047773&photo=false",
+    "observedAt": "2026-12-11T06:42:43.192Z",
+    "sha256": "521e880f36ae107105697f3522d5a00fd673e1e24e9af9f1b953298f705b66b4",
+    "httpStatus": 200,
+    "code": 0
+  },
+  "demo": {
+    "bvid": "BV12cHV6vEcb",
+    "url": "https://www.bilibili.com/video/BV12cHV6vEcb/",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV12cHV6vEcb",
+    "observedAt": "2026-12-11T06:43:30.255Z",
+    "verifiedPublisher": "千问娘今天也在记账",
+    "publisherId": 322047773,
+    "sourceTitle": "【Day 4 · No.2】掌柜台桌宠，今天免费放出来",
+    "sourceSha256": "7bdcfe6ab0d1c1f85ae45c05549bf4dd49a68d139d0d2a4a803fcf1efcc34a65",
+    "descriptionSha256": "9f81e7ebe7e3172bf1bcba9cfb56ca77735028890d0e7dadeb80ef64a37867a3",
+    "image": {
+      "url": "https://i0.hdslb.com/bfs/archive/31e3a2735b22adce9f861955c4f605ef8df04057.jpg",
+      "observedAt": "2026-12-11T06:43:32.233Z",
+      "httpStatus": 200,
+      "width": 1920,
+      "height": 1200,
+      "format": "jpeg",
+      "usable": true,
+      "bytes": 439597,
+      "sha256": "167806c0c87a68bc6befcb5e2aa68ed65510937ea9fe68252a7727de962769bf"
+    },
+    "publishedAt": "2026-10-25T06:15:01.000Z",
+    "httpStatus": 200,
+    "code": 0
+  },
+  "scope": "The release package names the Bilibili account as its publication channel. That same account posted the specific Zhanggui Pet demonstration. Its declared cover is tied to that upload.",
+  "url": "https://github.com/quiet-ledger-99/ZhangguiPet/blob/7bb977a16f39f01dcda418583cc401a47882b569/README.md",
+  "earlierEvidence": {
+    "path": "content/research/2026-11-22/zhanggui-qwen-desktop-pet.json",
+    "sha256": "c30e9acd6b6a3160b1d317295186576f04e4f75e3c6406d56b2703b106e610cd",
+    "kind": "browser-metadata-extract"
+  },
+  "accessedAt": "2026-12-11T06:43:30.255Z",
+  "httpStatus": 200
+}

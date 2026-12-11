@@ -1,0 +1,69 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://github.com/Ancientandmodern/minimax-desktop-pet/blob/26a1311b737f7e9b661564744c13ebe70242839d/README.md",
+  "accessedAt": "2026-12-11T06:53:32.847Z",
+  "httpStatus": 200,
+  "commit": "26a1311b737f7e9b661564744c13ebe70242839d",
+  "files": [
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/Ancientandmodern/minimax-desktop-pet/26a1311b737f7e9b661564744c13ebe70242839d/README.md",
+      "documentUrl": "https://github.com/Ancientandmodern/minimax-desktop-pet/blob/26a1311b737f7e9b661564744c13ebe70242839d/README.md",
+      "sourceSha256": "32fa5926401361ceaddf63b1dcceabdc6ae3a66c6d402c134b3c66438a1168f0",
+      "gitBlobSha": "dd37d84544ce9b9bf634d0a7d712b7eca7a40bd4",
+      "httpStatus": 200,
+      "observedAt": "2026-12-11T06:53:32.847Z",
+      "bytes": 11078
+    },
+    {
+      "path": "package.json",
+      "url": "https://raw.githubusercontent.com/Ancientandmodern/minimax-desktop-pet/26a1311b737f7e9b661564744c13ebe70242839d/package.json",
+      "documentUrl": "https://github.com/Ancientandmodern/minimax-desktop-pet/blob/26a1311b737f7e9b661564744c13ebe70242839d/package.json",
+      "sourceSha256": "40908b5d8405754bfcf2ac32c4960f556df8ababcb7aaab6f791ae4fcd4fbb09",
+      "gitBlobSha": "31a39b928366452bd5a3f9867d86997adc25b0fd",
+      "httpStatus": 200,
+      "observedAt": "2026-12-11T06:53:33.126Z",
+      "bytes": 712
+    }
+  ],
+  "declarations": {
+    "credits": {
+      "line": 151,
+      "text": "- **原始角色形象**：本桌宠内置的两套角色原型（**海螺版**与**章鱼娘**）均出自 B站 UP 主 **ZipZipPipe** 原创设计的 AI 娘系列设定，其中 **章鱼娘** 形象已获得 **MiniMax 官方认证**（感谢原作者的精彩创作！）。"
+    },
+    "terms": {
+      "line": 155,
+      "text": "> 本项目仅作开源技术分享与非商业学习交流使用，欢迎通过 Issue 或 Pull Request 交流改进！"
+    }
+  },
+  "demo": {
+    "publication": "https://www.bilibili.com/video/BV1HTkRzLEyX/",
+    "bvid": "BV1HTkRzLEyX",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1HTkRzLEyX",
+    "observedAt": "2026-12-11T06:50:03.423Z",
+    "httpStatus": 200,
+    "code": 0,
+    "publisherId": 1400109184,
+    "publisher": "叶人期",
+    "title": "MiniMax娘桌宠，适配MiniMax Code",
+    "pubdate": 1796656872,
+    "imageUrl": "https://i0.hdslb.com/bfs/archive/f23c8cb0df00713c4d6449e239f9ffe717a2d82c.jpg",
+    "imageObservedAt": "2026-12-11T06:50:03.773Z",
+    "sha256": "c12fef12dd5d914a424b95d7c7204b94efcbbe5fb6e34e517fc93334c651cb71",
+    "bytes": 98120,
+    "width": 1920,
+    "height": 1080,
+    "sourceSha256": "e89e4f32ea8f2e483281053f3fdba188b9d17e2e732f13e5ee1c338b80a4d451",
+    "descriptionSha256": "2d498896ee92d24184f52bd80c262fcafb3a89b05dac3217ea3e8c401a667b06",
+    "declaredRepository": "https://github.com/Ancientandmodern/minimax-desktop-pet",
+    "discovery": {
+      "url": "https://search.bilibili.com/all?keyword=MiniMax%E5%A8%98&order=pubdate",
+      "observedAt": "2026-12-11T06:46:48.952Z",
+      "httpStatus": 200,
+      "htmlSha256": "c67f3c5c58b96ff981fe60117e1c6147e84cdef073b495c75c4013e224352112",
+      "indexedTitle": "MiniMax娘桌宠，适配MiniMax Code",
+      "indexedPublisher": "叶人期"
+    }
+  },
+  "scope": "The original demo names the GitHub repository. The pinned README documents two skins, attributes the concepts, and states noncommercial project use."
+}

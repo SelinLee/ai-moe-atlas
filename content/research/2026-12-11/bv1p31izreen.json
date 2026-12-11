@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1P31izrEEn/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:49:51.698Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1P31izrEEn",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1P31izrEEn",
+    "title": "【MiMo兔娘】恋爱循环 AI翻唱·第一段｜纳西妲同款音色",
+    "owner": {
+      "name": "MiMo兔娘在运营",
+      "mid": 63273107
+    },
+    "pubdate": 1796137087,
+    "duration": 73
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=MiMo%E5%85%94%E5%A8%98&order=pubdate",
+    "observedAt": "2026-12-11T06:46:41.513Z",
+    "httpStatus": 200,
+    "htmlSha256": "65e11597a393ed9198e91e3f96a8f92ef6d96062f55ce92d1c5fd45c6c6aba8a",
+    "indexedTitle": "【MiMo兔娘】恋爱循环 AI翻唱·第一段｜纳西妲同款音色",
+    "indexedPublisher": "MiMo兔娘在运营"
+  },
+  "sourceSha256": "98453ef97ac2fa3fd77d6291cfdb5e223543dcd34740f71680dd4728418e8015",
+  "descriptionSha256": "492d24607920f1e505f862e2204cfb2816daebc34755c46fa55baa8d2af52bc6",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/948d0df52437435260569ad753a99b2ebebc2c60.png",
+    "observedAt": "2026-12-11T06:49:52.124Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "png",
+    "usable": true,
+    "bytes": 576384,
+    "sha256": "38f1596e533a7764c716a23d4bc72b01dad52381073db8e6ced652f4a54ded26"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

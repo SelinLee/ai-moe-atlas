@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1caCuzsECJ/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:49:54.404Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1caCuzsECJ",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1caCuzsECJ",
+    "title": "迷你豆包的橘子保卫战!",
+    "owner": {
+      "name": "超时空JAZZ",
+      "mid": 398414932
+    },
+    "pubdate": 1796545130,
+    "duration": 31
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E8%B1%86%E5%8C%85%E5%A8%98%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T06:46:45.028Z",
+    "httpStatus": 200,
+    "htmlSha256": "ca0ab6a766ef98d6648741e2d1b0a91146334e7172a94b31849be70de62d61db",
+    "indexedTitle": "迷你豆包的橘子保卫战!",
+    "indexedPublisher": "超时空JAZZ"
+  },
+  "sourceSha256": "1aec313f74f7b4b9acce29f19f75b2357a45f975c8ae32254872ac74573d8587",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/e56a29e86d35605ecbaa14dc214c31ab90b4ecb8.jpg",
+    "observedAt": "2026-12-11T06:49:55.783Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 268461,
+    "sha256": "6433a0b622fd243155b6041cc9bb96e23b5890b4bbd85baca4b0e94a3936858a"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

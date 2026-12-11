@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV12CCYzPEfs/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:50:00.903Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV12CCYzPEfs",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV12CCYzPEfs",
+    "title": "MiniMax小姐对你心动",
+    "owner": {
+      "name": "穿透式攻势防御",
+      "mid": 355007637
+    },
+    "pubdate": 1796771799,
+    "duration": 164
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=MiniMax%E5%A8%98&order=pubdate",
+    "observedAt": "2026-12-11T06:46:48.952Z",
+    "httpStatus": 200,
+    "htmlSha256": "c67f3c5c58b96ff981fe60117e1c6147e84cdef073b495c75c4013e224352112",
+    "indexedTitle": "MiniMax小姐对你心动",
+    "indexedPublisher": "穿透式攻势防御"
+  },
+  "sourceSha256": "e0b988d59c82a175a5a175988aafdba4c83fab77519b60186d4b96fe1f130b5c",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/6712da676c13d601f41b07d855f59a7497e5f525.jpg",
+    "observedAt": "2026-12-11T06:50:01.679Z",
+    "httpStatus": 200,
+    "width": 1672,
+    "height": 940,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 339119,
+    "sha256": "5d68fa022bbfb721370468e7d0721eb56f89987ee724404e46b140722c9a14c6"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

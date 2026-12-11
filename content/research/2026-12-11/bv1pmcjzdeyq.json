@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1pMCJzDEYQ/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:50:13.439Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1pMCJzDEYQ",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1pMCJzDEYQ",
+    "title": "偷看 Gemini 电脑屏幕，结果满屏都是《防被换掉作战方案》！？【AI娘日常】",
+    "owner": {
+      "name": "一个人制杖",
+      "mid": 1692202988
+    },
+    "pubdate": 1796903640,
+    "duration": 40
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Gemini%E5%A8%98%20%E4%BA%8C%E5%88%9B&order=pubdate",
+    "observedAt": "2026-12-11T06:47:01.153Z",
+    "httpStatus": 200,
+    "htmlSha256": "2b0ea852096bae6259ea6e920169c571beddc2e4bc9caa6e80b46ac9a125d9a4",
+    "indexedTitle": "偷看 Gemini 电脑屏幕，结果满屏都是《防被换掉作战方案》！？【AI娘日常】",
+    "indexedPublisher": "一个人制杖"
+  },
+  "sourceSha256": "ff50ed76aefc7623528386e554ed297eab12c4fb76f87d0075f75fd876ed5402",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/766f83c30c1a98e735ec307edbe4814345ca6f83.jpg",
+    "observedAt": "2026-12-11T06:50:13.860Z",
+    "httpStatus": 200,
+    "width": 1200,
+    "height": 675,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 122459,
+    "sha256": "85e6aa815d042cb7b4ff966c333130bb5a36ae8869ed2c2321939a707a0f1fee"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

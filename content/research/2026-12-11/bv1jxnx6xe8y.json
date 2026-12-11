@@ -1,0 +1,47 @@
+{
+  "url": "https://www.bilibili.com/video/BV1jXnx6xE8y/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:50:10.031Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jXnx6xE8y",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1jXnx6xE8y",
+    "title": "【科普向】《法国总统为Mistral酱振臂高呼！Le Chat小店开张十四天就有一百万客人（隔壁的白龙酱好像有点在意的样子）》",
+    "owner": {
+      "name": "Muto_66",
+      "mid": 15475629
+    },
+    "pubdate": 1792733623,
+    "duration": 33
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Mistral%20%E5%A8%98&order=pubdate",
+    "observedAt": "2026-12-11T06:46:57.264Z",
+    "httpStatus": 200,
+    "htmlSha256": "7bea26154a15f1f6271c78989ef96cb95871ced4833ccde4d315874ca727de48",
+    "indexedTitle": "【科普向】《法国总统为Mistral酱振臂高呼！Le Chat小店开张十四天就有一百万客人（隔壁的白龙酱好像有点在意的样子）》",
+    "indexedPublisher": "Muto_66"
+  },
+  "sourceSha256": "27dddaccb5b037d1e05bf76e47e720abf02ac032fc1a8bce3706dd2546f348c8",
+  "descriptionSha256": "2ec25f18b6e7f07670bbb8e47d7d5874d19435c65073bbb94455b773dc6714f9",
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/a0772938e5aece566260595ed5d2206d3b58ff00.jpg",
+    "observedAt": "2026-12-11T06:50:10.867Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 369592,
+    "sha256": "280dc1b6a9cbb46de0151c6fafbff8b18dc5d086b945bc92e7b193cbf4af75c5"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

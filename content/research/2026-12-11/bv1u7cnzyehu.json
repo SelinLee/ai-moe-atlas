@@ -1,0 +1,53 @@
+{
+  "url": "https://www.bilibili.com/video/BV1U7CnzYEHU/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:49:57.706Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1U7CnzYEHU",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1U7CnzYEHU",
+    "title": "【MiniMax M4】千本樱2D版",
+    "owner": {
+      "name": "在下_小Q",
+      "mid": 22673233
+    },
+    "pubdate": 1796947200,
+    "duration": 253
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=MiniMax%E5%A8%98&order=pubdate",
+    "observedAt": "2026-12-11T06:46:48.952Z",
+    "httpStatus": 200,
+    "htmlSha256": "c67f3c5c58b96ff981fe60117e1c6147e84cdef073b495c75c4013e224352112",
+    "indexedTitle": "【MiniMax M4】千本樱2D版",
+    "indexedPublisher": "在下_小Q"
+  },
+  "sourceSha256": "7928b3c9a1272773e32f641d9f2a95e381364ef9de0eb78a6b35c53c92bef9e2",
+  "descriptionSha256": "e95dbabd491cb86c6da14b54dd04a88579b1385f87cfcc70fc4a885fb42e0559",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    }
+  ],
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/ddcb3105e8ce47c8fc70bcdd266f85f6a8a80c04.jpg",
+    "observedAt": "2026-12-11T06:49:58.060Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 298696,
+    "sha256": "9582fbd6156dd82997c8d2e9bf837ec36f60abb41d5bd2066886dfd399cac36f"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

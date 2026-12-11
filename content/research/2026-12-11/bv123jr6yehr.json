@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV123Jr6yEHr/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:50:10.012Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV123Jr6yEHr",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV123Jr6yEHr",
+    "title": "逛街的两小只遇到了Mistral开的面包店！",
+    "owner": {
+      "name": "橘子-糖喵",
+      "mid": 491331110
+    },
+    "pubdate": 1792027978,
+    "duration": 16
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Mistral%20%E5%A8%98&order=pubdate",
+    "observedAt": "2026-12-11T06:46:57.264Z",
+    "httpStatus": 200,
+    "htmlSha256": "7bea26154a15f1f6271c78989ef96cb95871ced4833ccde4d315874ca727de48",
+    "indexedTitle": "逛街的两小只遇到了Mistral开的面包店！",
+    "indexedPublisher": "橘子-糖喵"
+  },
+  "sourceSha256": "76b30f92433f31871a2c841a8562325c98c0502323a94f5610609a4060cde3ed",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/2ef69106d838ceaa6ebbcc5ce7821ecf29d338d0.jpg",
+    "observedAt": "2026-12-11T06:50:11.705Z",
+    "httpStatus": 200,
+    "width": 720,
+    "height": 540,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 232444,
+    "sha256": "dd7d61d16d700d0c3675cba26fe788ae2bd21111bb884fcfcd35824c3fbb80e4"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

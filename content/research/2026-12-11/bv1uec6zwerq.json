@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1UeC6zWERQ/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:49:51.695Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1UeC6zWERQ",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1UeC6zWERQ",
+    "title": "最豆幻想（豆包VSGPT）AI少女格斗",
+    "owner": {
+      "name": "吃面包的威廉",
+      "mid": 3690995348670690
+    },
+    "pubdate": 1796862863,
+    "duration": 16
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E8%B1%86%E5%8C%85%E5%A8%98%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T06:46:45.028Z",
+    "httpStatus": 200,
+    "htmlSha256": "ca0ab6a766ef98d6648741e2d1b0a91146334e7172a94b31849be70de62d61db",
+    "indexedTitle": "最豆幻想（豆包VSGPT）AI少女格斗",
+    "indexedPublisher": "吃面包的威廉"
+  },
+  "sourceSha256": "31b36312a4ef486fb442bb420e221ec1a9632a2a1053262fbce478af357c4fb5",
+  "descriptionSha256": "ce721ec26781758cfb468f8d385ac3cb5682dd275185473bb1c1e08d1a058e73",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/7f1dcd5734b661621d0d8d92139ea26b2df62880.jpg",
+    "observedAt": "2026-12-11T06:49:52.647Z",
+    "httpStatus": 200,
+    "width": 1280,
+    "height": 720,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 54317,
+    "sha256": "7655c8fb0cc7e1a48353603776cad6dacf97753a54308e6c1b531c125a57a658"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

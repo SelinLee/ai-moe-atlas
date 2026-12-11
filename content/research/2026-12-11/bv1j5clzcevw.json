@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1j5CLzcEvw/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:49:37.934Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1j5CLzcEvw",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1j5CLzcEvw",
+    "title": "【HappyWan】Grok大小姐的隐藏任务",
+    "owner": {
+      "name": "长期素食忘不掉",
+      "mid": 84933179
+    },
+    "pubdate": 1796881173,
+    "duration": 90
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Grok%E5%B0%8F%E5%A7%90&order=pubdate",
+    "observedAt": "2026-12-11T06:46:32.926Z",
+    "httpStatus": 200,
+    "htmlSha256": "f00a4221d406c24e6c6ccf137c6ae51f6becfcdf1cee42c1cce76278cb34e670",
+    "indexedTitle": "【HappyWan】Grok大小姐的隐藏任务",
+    "indexedPublisher": "长期素食忘不掉"
+  },
+  "sourceSha256": "a0dceb6d7071189916e920f390ef3b9c54eb4054ab05b4e7dc2765c5dc380f9d",
+  "descriptionSha256": "c747d1be54362de3e30281df7ae1ea2be6b6834fe6a00d9e0437943c9ed2d30c",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/42313b8eebdb51746e2c6c18f9eb943d713fd056.jpg",
+    "observedAt": "2026-12-11T06:49:39.478Z",
+    "httpStatus": 200,
+    "width": 1280,
+    "height": 720,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 99662,
+    "sha256": "751e21bf58dfaf36b960b1ce57c4f7b9da5a4339b5a430c1ad77a265ae7a8cb8"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

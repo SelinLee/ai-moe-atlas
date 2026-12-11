@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1wckXzkE2x/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:49:41.220Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wckXzkE2x",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1wckXzkE2x",
+    "title": "Grok大小姐的最终幻想《火星油门踩到底》MV",
+    "owner": {
+      "name": "吃面包的威廉",
+      "mid": 3690995348670690
+    },
+    "pubdate": 1796644497,
+    "duration": 289
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Grok%E5%B0%8F%E5%A7%90&order=pubdate",
+    "observedAt": "2026-12-11T06:46:32.926Z",
+    "httpStatus": 200,
+    "htmlSha256": "f00a4221d406c24e6c6ccf137c6ae51f6becfcdf1cee42c1cce76278cb34e670",
+    "indexedTitle": "Grok大小姐的最终幻想《火星油门踩到底》MV",
+    "indexedPublisher": "吃面包的威廉"
+  },
+  "sourceSha256": "e01494cade5686ead1488cfd40a3fe2affffa8dacf91777ba78e0a60f0d5ec39",
+  "descriptionSha256": "2d1ad0dbeae9d22873bcd381fbfdb2eb4008010fd592777489caf34f5d56abe9",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/c7a1feb89552514aec01cebe35c4aa21b1313709.jpg",
+    "observedAt": "2026-12-11T06:49:42.142Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 515160,
+    "sha256": "229aec6006c0ddd531666f9c435abbd5f112ee23e07b731bc2aba58c6ace21e0"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

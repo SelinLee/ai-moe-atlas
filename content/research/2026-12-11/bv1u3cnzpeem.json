@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1u3CNzpEEm/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:50:16.819Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1u3CNzpEEm",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1u3CNzpEEm",
+    "title": "你的 Gemini 正在极其开心地荡秋千",
+    "owner": {
+      "name": "烧猫定食",
+      "mid": 10761692
+    },
+    "pubdate": 1796518060,
+    "duration": 16
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Gemini%E5%A8%98%20%E4%BA%8C%E5%88%9B&order=pubdate",
+    "observedAt": "2026-12-11T06:47:01.153Z",
+    "httpStatus": 200,
+    "htmlSha256": "2b0ea852096bae6259ea6e920169c571beddc2e4bc9caa6e80b46ac9a125d9a4",
+    "indexedTitle": "你的 Gemini 正在极其开心地荡秋千",
+    "indexedPublisher": "烧猫定食"
+  },
+  "sourceSha256": "eb746f042cbe7cb05c7b57b668c05824cb5aaeb467579eb39a7e7885a945f336",
+  "descriptionSha256": "7c23af7cedf32ada221af6f29fc96820285b8f0de4f39dc61c1d3d0bbaba5d7f",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/687a044584f30860904091605bbed544997f9bde.jpg",
+    "observedAt": "2026-12-11T06:50:17.577Z",
+    "httpStatus": 200,
+    "width": 1440,
+    "height": 810,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 168543,
+    "sha256": "62011b0346e39dd349ed0abc4ad556a3f24539a3dd0165d2a3ac37ae21c033ab"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

@@ -1,0 +1,47 @@
+{
+  "url": "https://www.bilibili.com/video/BV1YJ1jzYEFC/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:50:06.743Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YJ1jzYEFC",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1YJ1jzYEFC",
+    "title": "【科普向】Mistral:《封印了三百年的古卷，其实是张欠条》",
+    "owner": {
+      "name": "Muto_66",
+      "mid": 15475629
+    },
+    "pubdate": 1795933710,
+    "duration": 35
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Mistral%20%E5%A8%98&order=pubdate",
+    "observedAt": "2026-12-11T06:46:57.264Z",
+    "httpStatus": 200,
+    "htmlSha256": "7bea26154a15f1f6271c78989ef96cb95871ced4833ccde4d315874ca727de48",
+    "indexedTitle": "【科普向】Mistral:《封印了三百年的古卷，其实是张欠条》",
+    "indexedPublisher": "Muto_66"
+  },
+  "sourceSha256": "572c795c09c821d9194aecdfbc8c6bdadb192b54d1dc5591d0bf1d1aa69f70de",
+  "descriptionSha256": "17ad7aa9b01dc5c1d1baf74fb71072234a8193d50366bf9bfbf5b56be58650b2",
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/20fad5628d06b56647f17341c085bd1ee4c52371.jpg",
+    "observedAt": "2026-12-11T06:50:08.258Z",
+    "httpStatus": 200,
+    "width": 1440,
+    "height": 810,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 290877,
+    "sha256": "cb5a931f9a37299ec74c89ba380ef804619730786479bc1275153c8e7b43a30b"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

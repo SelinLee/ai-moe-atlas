@@ -1,0 +1,621 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "baseCommit": "161d082c439d776ccc825d0737c95414dd6d6309",
+  "likes": {
+    "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-qwen-and-character-updates.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "6a0a56f675fedb4f38eb97947c12f618ae322d336c2883a175b04bf468324d65"
+  },
+  "discoverySources": [
+    {
+      "url": "https://search.bilibili.com/all?keyword=GLM%E5%B0%8F%E7%8B%90%E5%A8%98&order=pubdate",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=GLM%E5%B0%8F%E7%8B%90%E5%A8%98&order=pubdate",
+      "observedAt": "2026-12-11T06:46:27.070Z",
+      "httpStatus": 200,
+      "htmlSha256": "bdf63d495b9f92308116ea79a8ea5822e6eca16da3156bd2a6e7d09f910946ef"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=Grok%E5%B0%8F%E5%A7%90&order=pubdate",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=Grok%E5%B0%8F%E5%A7%90&order=pubdate",
+      "observedAt": "2026-12-11T06:46:32.926Z",
+      "httpStatus": 200,
+      "htmlSha256": "f00a4221d406c24e6c6ccf137c6ae51f6becfcdf1cee42c1cce76278cb34e670"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=Kimi%E5%A8%98&order=pubdate",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=Kimi%E5%A8%98&order=pubdate",
+      "observedAt": "2026-12-11T06:46:37.579Z",
+      "httpStatus": 200,
+      "htmlSha256": "13c0688bd938dfe3b9b4f805eeaf691dd1e76953b26d16b6901e682058f92b19"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=MiMo%E5%85%94%E5%A8%98&order=pubdate",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=MiMo%E5%85%94%E5%A8%98&order=pubdate",
+      "observedAt": "2026-12-11T06:46:41.513Z",
+      "httpStatus": 200,
+      "htmlSha256": "65e11597a393ed9198e91e3f96a8f92ef6d96062f55ce92d1c5fd45c6c6aba8a"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=%E8%B1%86%E5%8C%85%E5%A8%98%20%E5%8A%A8%E7%94%BB&order=pubdate",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=%E8%B1%86%E5%8C%85%E5%A8%98%20%E5%8A%A8%E7%94%BB&order=pubdate",
+      "observedAt": "2026-12-11T06:46:45.028Z",
+      "httpStatus": 200,
+      "htmlSha256": "ca0ab6a766ef98d6648741e2d1b0a91146334e7172a94b31849be70de62d61db"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=MiniMax%E5%A8%98&order=pubdate",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=MiniMax%E5%A8%98&order=pubdate",
+      "observedAt": "2026-12-11T06:46:48.952Z",
+      "httpStatus": 200,
+      "htmlSha256": "c67f3c5c58b96ff981fe60117e1c6147e84cdef073b495c75c4013e224352112"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=Mistral%20%E5%A8%98&order=pubdate",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=Mistral%20%E5%A8%98&order=pubdate",
+      "observedAt": "2026-12-11T06:46:57.264Z",
+      "httpStatus": 200,
+      "htmlSha256": "7bea26154a15f1f6271c78989ef96cb95871ced4833ccde4d315874ca727de48"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=Gemini%E5%A8%98%20%E4%BA%8C%E5%88%9B&order=pubdate",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=Gemini%E5%A8%98%20%E4%BA%8C%E5%88%9B&order=pubdate",
+      "observedAt": "2026-12-11T06:47:01.153Z",
+      "httpStatus": 200,
+      "htmlSha256": "2b0ea852096bae6259ea6e920169c571beddc2e4bc9caa6e80b46ac9a125d9a4"
+    }
+  ],
+  "pendingCoverRechecks": [
+    {
+      "bvid": "BV1iR1TzmEis",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1iR1TzmEis",
+      "observedAt": "2026-12-11T06:50:26.240Z",
+      "httpStatus": 200,
+      "code": 62002,
+      "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+      "reason": "source-unavailable"
+    }
+  ],
+  "additions": [
+    {
+      "id": "bv1f9kozdec1",
+      "url": "https://www.bilibili.com/video/BV1f9kozDEC1/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1f9kozdec1.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "78ee042d83fb048b1040fd2cb229247b2af54126d24ac49544f78e96b0018d77"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=GLM%E5%B0%8F%E7%8B%90%E5%A8%98&order=pubdate",
+        "observedAt": "2026-12-11T06:46:27.070Z",
+        "httpStatus": 200,
+        "htmlSha256": "bdf63d495b9f92308116ea79a8ea5822e6eca16da3156bd2a6e7d09f910946ef",
+        "indexedTitle": "蓝色大肥鱼和智谱小狐娘和鸡蛋",
+        "indexedPublisher": "那就那就打断"
+      }
+    },
+    {
+      "id": "bv1xwkrzyenx",
+      "url": "https://www.bilibili.com/video/BV1XWkRzYEnx/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1xwkrzyenx.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "71bbdf274cc92a250228fb44ad83764bac38daf4fc5c64ddc52b514e08af2f6f"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=GLM%E5%B0%8F%E7%8B%90%E5%A8%98&order=pubdate",
+        "observedAt": "2026-12-11T06:46:27.070Z",
+        "httpStatus": 200,
+        "htmlSha256": "bdf63d495b9f92308116ea79a8ea5822e6eca16da3156bd2a6e7d09f910946ef",
+        "indexedTitle": "[GLM×Kimi]狐狐和月月去旅行，俩AI娘来香港乐园玩了一整天！帮她们决定下一站去那玩！",
+        "indexedPublisher": "Hiro浩子"
+      }
+    },
+    {
+      "id": "bv1n91szjez4",
+      "url": "https://www.bilibili.com/video/BV1N91SzJEZ4/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1n91szjez4.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "60eb8b96423f6bfdc24e1c0cbc997882c0f1531b71a3813bd89c3f3f33195194"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=GLM%E5%B0%8F%E7%8B%90%E5%A8%98&order=pubdate",
+        "observedAt": "2026-12-11T06:46:27.070Z",
+        "httpStatus": 200,
+        "htmlSha256": "bdf63d495b9f92308116ea79a8ea5822e6eca16da3156bd2a6e7d09f910946ef",
+        "indexedTitle": "蓝色大肥鱼和智谱小狐娘玩宝可梦",
+        "indexedPublisher": "那就那就打断"
+      }
+    },
+    {
+      "id": "bv1j5clzcevw",
+      "url": "https://www.bilibili.com/video/BV1j5CLzcEvw/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1j5clzcevw.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "92b40c6fa629c9da0196faa99e66bf2a644fe82d223e478c3fc151f4f94e8588"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Grok%E5%B0%8F%E5%A7%90&order=pubdate",
+        "observedAt": "2026-12-11T06:46:32.926Z",
+        "httpStatus": 200,
+        "htmlSha256": "f00a4221d406c24e6c6ccf137c6ae51f6becfcdf1cee42c1cce76278cb34e670",
+        "indexedTitle": "【HappyWan】Grok大小姐的隐藏任务",
+        "indexedPublisher": "长期素食忘不掉"
+      }
+    },
+    {
+      "id": "bv1wckxzke2x",
+      "url": "https://www.bilibili.com/video/BV1wckXzkE2x/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1wckxzke2x.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "0541d1e8f6a6e23501eb960805553a16f3dbf6d3b6af22f208cfabda408c656a"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Grok%E5%B0%8F%E5%A7%90&order=pubdate",
+        "observedAt": "2026-12-11T06:46:32.926Z",
+        "httpStatus": 200,
+        "htmlSha256": "f00a4221d406c24e6c6ccf137c6ae51f6becfcdf1cee42c1cce76278cb34e670",
+        "indexedTitle": "Grok大小姐的最终幻想《火星油门踩到底》MV",
+        "indexedPublisher": "吃面包的威廉"
+      }
+    },
+    {
+      "id": "bv1oekszsez6",
+      "url": "https://www.bilibili.com/video/BV1oEkszsEZ6/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1oekszsez6.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "65cc56a30b7ec5e781363f2d3ac649111c6f174b583c9be9d87ef8a91818ce9a"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Grok%E5%B0%8F%E5%A7%90&order=pubdate",
+        "observedAt": "2026-12-11T06:46:32.926Z",
+        "httpStatus": 200,
+        "htmlSha256": "f00a4221d406c24e6c6ccf137c6ae51f6becfcdf1cee42c1cce76278cb34e670",
+        "indexedTitle": "【新衣服展示】千问大小姐与grok大小姐的演绎PLAY?",
+        "indexedPublisher": "等琪宝回家的屑舰长"
+      }
+    },
+    {
+      "id": "bv1qkcqznecr",
+      "url": "https://www.bilibili.com/video/BV1QkCqznEcr/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1qkcqznecr.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "878caffd10ed207fa80f148290d764f8f4440d2954ee2a9f8a5cace30a5a377b"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Kimi%E5%A8%98&order=pubdate",
+        "observedAt": "2026-12-11T06:46:37.579Z",
+        "httpStatus": 200,
+        "htmlSha256": "13c0688bd938dfe3b9b4f805eeaf691dd1e76953b26d16b6901e682058f92b19",
+        "indexedTitle": "美颜暴击预警|带Kimi来杭州看红叶~~~",
+        "indexedPublisher": "DarthMol"
+      }
+    },
+    {
+      "id": "bv1dychzae52",
+      "url": "https://www.bilibili.com/video/BV1DYChzAE52/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1dychzae52.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "ca026289d9f11b568759364e8655e8e523f0d9d6f1b4809ac175ed74d9871f45"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Kimi%E5%A8%98&order=pubdate",
+        "observedAt": "2026-12-11T06:46:37.579Z",
+        "httpStatus": 200,
+        "htmlSha256": "13c0688bd938dfe3b9b4f805eeaf691dd1e76953b26d16b6901e682058f92b19",
+        "indexedTitle": "【AI小屋】新室友Kimi搬进来，说好给她留一份塔可，她吃了三份",
+        "indexedPublisher": "浩瀚星海233"
+      }
+    },
+    {
+      "id": "bv1ctkrzlenn",
+      "url": "https://www.bilibili.com/video/BV1cTkRzLENn/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1ctkrzlenn.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "b2192d2aafbd919ffaedcb7d0628e870c8248eb0ebea0de061508e08c8c25d6e"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=MiMo%E5%85%94%E5%A8%98&order=pubdate",
+        "observedAt": "2026-12-11T06:46:41.513Z",
+        "httpStatus": 200,
+        "htmlSha256": "65e11597a393ed9198e91e3f96a8f92ef6d96062f55ce92d1c5fd45c6c6aba8a",
+        "indexedTitle": "【MiMo兔娘】Are You OK? 雷总经典鬼畜 AI翻唱｜纳西妲同款音色",
+        "indexedPublisher": "MiMo兔娘在运营"
+      }
+    },
+    {
+      "id": "bv1p31izreen",
+      "url": "https://www.bilibili.com/video/BV1P31izrEEn/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1p31izreen.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "6a1bf1bf90deb0d92f99bc1ea548d4e97bb985aa09720dfcf083646e81e5fda9"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=MiMo%E5%85%94%E5%A8%98&order=pubdate",
+        "observedAt": "2026-12-11T06:46:41.513Z",
+        "httpStatus": 200,
+        "htmlSha256": "65e11597a393ed9198e91e3f96a8f92ef6d96062f55ce92d1c5fd45c6c6aba8a",
+        "indexedTitle": "【MiMo兔娘】恋爱循环 AI翻唱·第一段｜纳西妲同款音色",
+        "indexedPublisher": "MiMo兔娘在运营"
+      }
+    },
+    {
+      "id": "bv1uec6zwerq",
+      "url": "https://www.bilibili.com/video/BV1UeC6zWERQ/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1uec6zwerq.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "1bba969c17e341b130f9dd105b3f397488031e46fc192aca3b070932f8456e5b"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E8%B1%86%E5%8C%85%E5%A8%98%20%E5%8A%A8%E7%94%BB&order=pubdate",
+        "observedAt": "2026-12-11T06:46:45.028Z",
+        "httpStatus": 200,
+        "htmlSha256": "ca0ab6a766ef98d6648741e2d1b0a91146334e7172a94b31849be70de62d61db",
+        "indexedTitle": "最豆幻想（豆包VSGPT）AI少女格斗",
+        "indexedPublisher": "吃面包的威廉"
+      }
+    },
+    {
+      "id": "bv1r1cuzyevw",
+      "url": "https://www.bilibili.com/video/BV1R1CuzyEVW/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1r1cuzyevw.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "fc6ef37db5d1094fe5b4e4373d870acd425ca6e4afee616f6f96dae348a40f22"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E8%B1%86%E5%8C%85%E5%A8%98%20%E5%8A%A8%E7%94%BB&order=pubdate",
+        "observedAt": "2026-12-11T06:46:45.028Z",
+        "httpStatus": 200,
+        "htmlSha256": "ca0ab6a766ef98d6648741e2d1b0a91146334e7172a94b31849be70de62d61db",
+        "indexedTitle": "【AI动画短片】豆包后代激战外星奶蛙！千问大小姐优雅补刀！",
+        "indexedPublisher": "传成君"
+      }
+    },
+    {
+      "id": "bv1cacuzsecj",
+      "url": "https://www.bilibili.com/video/BV1caCuzsECJ/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1cacuzsecj.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "496658f3ae60f8b3a12b408dc706b90a2dde0437b55d54902097ed5d91e25eb3"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E8%B1%86%E5%8C%85%E5%A8%98%20%E5%8A%A8%E7%94%BB&order=pubdate",
+        "observedAt": "2026-12-11T06:46:45.028Z",
+        "httpStatus": 200,
+        "htmlSha256": "ca0ab6a766ef98d6648741e2d1b0a91146334e7172a94b31849be70de62d61db",
+        "indexedTitle": "迷你豆包的橘子保卫战!",
+        "indexedPublisher": "超时空JAZZ"
+      }
+    },
+    {
+      "id": "bv1u7cnzyehu",
+      "url": "https://www.bilibili.com/video/BV1U7CnzYEHU/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1u7cnzyehu.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "9a4c624994c603379416ae3769f73a9eb8e681c2fa5a63439d35147fe3a12aa7"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=MiniMax%E5%A8%98&order=pubdate",
+        "observedAt": "2026-12-11T06:46:48.952Z",
+        "httpStatus": 200,
+        "htmlSha256": "c67f3c5c58b96ff981fe60117e1c6147e84cdef073b495c75c4013e224352112",
+        "indexedTitle": "【MiniMax M4】千本樱2D版",
+        "indexedPublisher": "在下_小Q"
+      }
+    },
+    {
+      "id": "bv18qcezaehj",
+      "url": "https://www.bilibili.com/video/BV18QCEzaEHJ/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv18qcezaehj.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "3605224d02b2ccf781ffe4685edf107c71af8d21019587e82b5c65cb7967fb21"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=MiniMax%E5%A8%98&order=pubdate",
+        "observedAt": "2026-12-11T06:46:48.952Z",
+        "httpStatus": 200,
+        "htmlSha256": "c67f3c5c58b96ff981fe60117e1c6147e84cdef073b495c75c4013e224352112",
+        "indexedTitle": "如果给 MiniMax 写一首番剧OP？【二创主题曲《把未来写成诗行》60fps】",
+        "indexedPublisher": "Leumc"
+      }
+    },
+    {
+      "id": "bv1lec7zkejg",
+      "url": "https://www.bilibili.com/video/BV1LEC7zKEjG/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1lec7zkejg.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "28980f2be70d927bb04c05eb9a6477681a1238e7ebceb61ad094b01f5f444313"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=MiniMax%E5%A8%98&order=pubdate",
+        "observedAt": "2026-12-11T06:46:48.952Z",
+        "httpStatus": 200,
+        "htmlSha256": "c67f3c5c58b96ff981fe60117e1c6147e84cdef073b495c75c4013e224352112",
+        "indexedTitle": "【MiniMax娘】我怎么还没上桌啊！",
+        "indexedPublisher": "小水不会大火"
+      }
+    },
+    {
+      "id": "bv12ccyzpefs",
+      "url": "https://www.bilibili.com/video/BV12CCYzPEfs/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv12ccyzpefs.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "1820797637a4822ae31c7e25b4583796c85a1e67f5a2792172d038cafce5d727"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=MiniMax%E5%A8%98&order=pubdate",
+        "observedAt": "2026-12-11T06:46:48.952Z",
+        "httpStatus": 200,
+        "htmlSha256": "c67f3c5c58b96ff981fe60117e1c6147e84cdef073b495c75c4013e224352112",
+        "indexedTitle": "MiniMax小姐对你心动",
+        "indexedPublisher": "穿透式攻势防御"
+      }
+    },
+    {
+      "id": "bv1yj1jzyefc",
+      "url": "https://www.bilibili.com/video/BV1YJ1jzYEFC/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1yj1jzyefc.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "3566b07d771933ccf92d44f2774379b18f50af1cc43f35e2a8852f2ab93f8e8e"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Mistral%20%E5%A8%98&order=pubdate",
+        "observedAt": "2026-12-11T06:46:57.264Z",
+        "httpStatus": 200,
+        "htmlSha256": "7bea26154a15f1f6271c78989ef96cb95871ced4833ccde4d315874ca727de48",
+        "indexedTitle": "【科普向】Mistral:《封印了三百年的古卷，其实是张欠条》",
+        "indexedPublisher": "Muto_66"
+      }
+    },
+    {
+      "id": "bv1jxnx6xe8y",
+      "url": "https://www.bilibili.com/video/BV1jXnx6xE8y/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1jxnx6xe8y.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "0b8d3527c1d5284570965a1d8733825472929686b8afdf8112fac9ca6f78d1c1"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Mistral%20%E5%A8%98&order=pubdate",
+        "observedAt": "2026-12-11T06:46:57.264Z",
+        "httpStatus": 200,
+        "htmlSha256": "7bea26154a15f1f6271c78989ef96cb95871ced4833ccde4d315874ca727de48",
+        "indexedTitle": "【科普向】《法国总统为Mistral酱振臂高呼！Le Chat小店开张十四天就有一百万客人（隔壁的白龙酱好像有点在意的样子）》",
+        "indexedPublisher": "Muto_66"
+      }
+    },
+    {
+      "id": "bv123jr6yehr",
+      "url": "https://www.bilibili.com/video/BV123Jr6yEHr/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv123jr6yehr.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "0ead2bb08d9e25ad98201855fbcb222e3a13fb070b825e803e0b2fb81033fd29"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Mistral%20%E5%A8%98&order=pubdate",
+        "observedAt": "2026-12-11T06:46:57.264Z",
+        "httpStatus": 200,
+        "htmlSha256": "7bea26154a15f1f6271c78989ef96cb95871ced4833ccde4d315874ca727de48",
+        "indexedTitle": "逛街的两小只遇到了Mistral开的面包店！",
+        "indexedPublisher": "橘子-糖喵"
+      }
+    },
+    {
+      "id": "bv1pmcjzdeyq",
+      "url": "https://www.bilibili.com/video/BV1pMCJzDEYQ/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1pmcjzdeyq.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "653d17a4ca0f0d2d91b7064de57bec29c427bf43715c2541142c361d1fba54f8"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Gemini%E5%A8%98%20%E4%BA%8C%E5%88%9B&order=pubdate",
+        "observedAt": "2026-12-11T06:47:01.153Z",
+        "httpStatus": 200,
+        "htmlSha256": "2b0ea852096bae6259ea6e920169c571beddc2e4bc9caa6e80b46ac9a125d9a4",
+        "indexedTitle": "偷看 Gemini 电脑屏幕，结果满屏都是《防被换掉作战方案》！？【AI娘日常】",
+        "indexedPublisher": "一个人制杖"
+      }
+    },
+    {
+      "id": "bv13zkqzdemj",
+      "url": "https://www.bilibili.com/video/BV13zkQzdEmj/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv13zkqzdemj.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "dcc6e8d89ab25b7e03b1e924405b80595cb4ce59070f2b9e0eba98d2f2171199"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Gemini%E5%A8%98%20%E4%BA%8C%E5%88%9B&order=pubdate",
+        "observedAt": "2026-12-11T06:47:01.153Z",
+        "httpStatus": 200,
+        "htmlSha256": "2b0ea852096bae6259ea6e920169c571beddc2e4bc9caa6e80b46ac9a125d9a4",
+        "indexedTitle": "Gemini，你害怕有一天被替换吗？【AI娘会客厅 EP04】",
+        "indexedPublisher": "大果嚼嚼乐"
+      }
+    },
+    {
+      "id": "bv1u3cnzpeem",
+      "url": "https://www.bilibili.com/video/BV1u3CNzpEEm/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1u3cnzpeem.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "ae78cd496e1138f490d138d9b442805cf4e0fcfb006fd6952d6d0ecef2c19f6a"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Gemini%E5%A8%98%20%E4%BA%8C%E5%88%9B&order=pubdate",
+        "observedAt": "2026-12-11T06:47:01.153Z",
+        "httpStatus": 200,
+        "htmlSha256": "2b0ea852096bae6259ea6e920169c571beddc2e4bc9caa6e80b46ac9a125d9a4",
+        "indexedTitle": "你的 Gemini 正在极其开心地荡秋千",
+        "indexedPublisher": "烧猫定食"
+      }
+    },
+    {
+      "id": "bv19ak4zweh1",
+      "url": "https://www.bilibili.com/video/BV19ak4zWEH1/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv19ak4zweh1.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "a03ac521419b87e44915e35abe42b853fd0cebc65ece2ac2822f2184ecbb8d1f"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Gemini%E5%A8%98%20%E4%BA%8C%E5%88%9B&order=pubdate",
+        "observedAt": "2026-12-11T06:47:01.153Z",
+        "httpStatus": 200,
+        "htmlSha256": "2b0ea852096bae6259ea6e920169c571beddc2e4bc9caa6e80b46ac9a125d9a4",
+        "indexedTitle": "Gemini热唱：《别点开我的思考框!!》【表面冷静学霸，点开全是流口水碎碎念】",
+        "indexedPublisher": "极其极其极其Cat"
+      }
+    },
+    {
+      "id": "glm-kimi-seaside-wallpaper",
+      "url": "https://www.bilibili.com/video/BV11pCnzFEfK/",
+      "category": "sources",
+      "evidence": {
+        "path": "content/research/2026-12-11/glm-kimi-seaside-wallpaper.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "ccee4d04eadb6017ad1a4377a399747b5c16cdcb3d2ac1bb1edc9f1f0f05dbfd"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Kimi%E5%A8%98&order=pubdate",
+        "observedAt": "2026-12-11T06:46:37.579Z",
+        "httpStatus": 200,
+        "htmlSha256": "13c0688bd938dfe3b9b4f805eeaf691dd1e76953b26d16b6901e682058f92b19",
+        "indexedTitle": "(Al|娘glm与kimi) 海面风浪起你我共赏时动态壁纸喵",
+        "indexedPublisher": "红箭9批发乐师傅喵"
+      }
+    },
+    {
+      "id": "mistral-girl-design-discussion",
+      "url": "https://www.bilibili.com/video/BV1VaCczpEyv/",
+      "category": "sources",
+      "evidence": {
+        "path": "content/research/2026-12-11/mistral-girl-design-discussion.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "a0eecbac14e61cde8deb012a6fee6ce2390275fc244fc1f29e0be354aad919a5"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Mistral%20%E5%A8%98&order=pubdate",
+        "observedAt": "2026-12-11T06:46:57.264Z",
+        "httpStatus": 200,
+        "htmlSha256": "7bea26154a15f1f6271c78989ef96cb95871ced4833ccde4d315874ca727de48",
+        "indexedTitle": "AI娘人设讨论之Mistral",
+        "indexedPublisher": "一只摸鱼的可莉"
+      }
+    },
+    {
+      "id": "alsun-gemini-pcb-art",
+      "url": "https://www.bilibili.com/video/BV1FtCNzrEyc/",
+      "category": "sources",
+      "evidence": {
+        "path": "content/research/2026-12-11/alsun-gemini-pcb-art.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "c98bdbc423f0a39b3aa341100f0525c62e947d0fb5bbb56aa6d6607ca9658954"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Gemini%E5%A8%98%20%E4%BA%8C%E5%88%9B&order=pubdate",
+        "observedAt": "2026-12-11T06:47:01.153Z",
+        "httpStatus": 200,
+        "htmlSha256": "2b0ea852096bae6259ea6e920169c571beddc2e4bc9caa6e80b46ac9a125d9a4",
+        "indexedTitle": "[开源PCB]没有实体？那给Gemini娘做块板",
+        "indexedPublisher": "Alsun梦游"
+      }
+    },
+    {
+      "id": "ancientandmodern-minimax-desktop-pet",
+      "url": "https://github.com/Ancientandmodern/minimax-desktop-pet/blob/26a1311b737f7e9b661564744c13ebe70242839d/README.md",
+      "category": "interactive",
+      "evidence": {
+        "path": "content/research/2026-12-11/ancientandmodern-minimax-desktop-pet.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "f7cc603c18f8cb0f9539129ce693bbb326b129482b18a0b8456b35338b0b1fa3"
+      }
+    },
+    {
+      "id": "zipzippipe-gitlab-girl-character-art",
+      "url": "https://www.bilibili.com/opus/1237770103999692803",
+      "category": "sources",
+      "evidence": {
+        "path": "content/research/2026-12-11/zipzippipe-gitlab-girl-character-art.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "7f7a318aaf0e4b3e7e46c787371921aeda14bf6ad9dfb8e5470dd49b6cff9113"
+      }
+    }
+  ],
+  "curatedUpdates": [
+    {
+      "id": "zhanggui-qwen-desktop-pet",
+      "evidence": {
+        "path": "content/research/2026-12-11/zhanggui-creator-demo-cover.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "cc45792c77dd4123ba615c63de4f8e98e847ed7e46d07f22ff7625ad5559f37d"
+      },
+      "source": "https://www.bilibili.com/video/BV12cHV6vEcb/",
+      "sha256": "167806c0c87a68bc6befcb5e2aa68ed65510937ea9fe68252a7727de962769bf"
+    },
+    {
+      "id": "ai-chan-sheets",
+      "evidence": {
+        "path": "content/research/2026-12-11/ai-chan-qwen-reference-preview.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "b9dd1e7d3e18da0affaa4b82a839b10a195888cb9d066cb30654c442be22218a"
+      },
+      "source": "https://github.com/lmy414/ai-chan-sheets/blob/0e9ad13d9b276e701bf753705b9cab7a260ba836/README.md",
+      "sha256": "1253016243210e7a01d729c31646946a1c759f0e28136534916e9446c19f37f5"
+    }
+  ],
+  "newSong": "write-the-future-in-verse",
+  "songVersionUpdates": [
+    {
+      "songId": "renai-circulation",
+      "resourceId": "bv1p31izreen",
+      "type": "cover"
+    },
+    {
+      "songId": "senbonzakura",
+      "resourceId": "bv1u7cnzyehu",
+      "type": "mv"
+    }
+  ]
+}

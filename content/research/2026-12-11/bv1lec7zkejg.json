@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1LEC7zKEjG/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:50:00.905Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1LEC7zKEjG",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1LEC7zKEjG",
+    "title": "【MiniMax娘】我怎么还没上桌啊！",
+    "owner": {
+      "name": "小水不会大火",
+      "mid": 13464242
+    },
+    "pubdate": 1796893253,
+    "duration": 202
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=MiniMax%E5%A8%98&order=pubdate",
+    "observedAt": "2026-12-11T06:46:48.952Z",
+    "httpStatus": 200,
+    "htmlSha256": "c67f3c5c58b96ff981fe60117e1c6147e84cdef073b495c75c4013e224352112",
+    "indexedTitle": "【MiniMax娘】我怎么还没上桌啊！",
+    "indexedPublisher": "小水不会大火"
+  },
+  "sourceSha256": "114ed5626dd4de2c7dc326c923f89a5a524bb624acb189516534368327e1b3cb",
+  "descriptionSha256": "280ae0ebb114498061e60fc753a2049b9403ccdfce62b91d2a2491e931a1fe61",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/75c8bc2a414d8554e17fdf4a3d25587929e47cc1.jpg",
+    "observedAt": "2026-12-11T06:50:01.285Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 167458,
+    "sha256": "37ea05138e4085191695f4869cfc2b9662085d8e8d01e1b7bebfb9b65d2e94be"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

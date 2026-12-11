@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1DYChzAE52/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:49:48.375Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1DYChzAE52",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1DYChzAE52",
+    "title": "【AI小屋】新室友Kimi搬进来，说好给她留一份塔可，她吃了三份",
+    "owner": {
+      "name": "浩瀚星海233",
+      "mid": 448238032
+    },
+    "pubdate": 1796755515,
+    "duration": 76
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Kimi%E5%A8%98&order=pubdate",
+    "observedAt": "2026-12-11T06:46:37.579Z",
+    "httpStatus": 200,
+    "htmlSha256": "13c0688bd938dfe3b9b4f805eeaf691dd1e76953b26d16b6901e682058f92b19",
+    "indexedTitle": "【AI小屋】新室友Kimi搬进来，说好给她留一份塔可，她吃了三份",
+    "indexedPublisher": "浩瀚星海233"
+  },
+  "sourceSha256": "605c7992cbd4648a6ee435ac2496ee24121a08c0861f941f6b0c8a342cca77d8",
+  "descriptionSha256": "80de2022627b040b2196bad27d4190254be3f8c1a3a35b19d469cf78d4d13fe0",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/5b9d4a4cc84723ee1e90a0d9536a6180faf648f4.jpg",
+    "observedAt": "2026-12-11T06:49:49.381Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 172360,
+    "sha256": "bdb937805989c35a20575a250aa57a9d649e4091acde94ddddc8b9577ab30f63"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

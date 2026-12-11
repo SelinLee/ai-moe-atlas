@@ -1,0 +1,53 @@
+{
+  "url": "https://www.bilibili.com/video/BV18QCEzaEHJ/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:49:57.706Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV18QCEzaEHJ",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV18QCEzaEHJ",
+    "title": "如果给 MiniMax 写一首番剧OP？【二创主题曲《把未来写成诗行》60fps】",
+    "owner": {
+      "name": "Leumc",
+      "mid": 646923831
+    },
+    "pubdate": 1796909511,
+    "duration": 197
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=MiniMax%E5%A8%98&order=pubdate",
+    "observedAt": "2026-12-11T06:46:48.952Z",
+    "httpStatus": 200,
+    "htmlSha256": "c67f3c5c58b96ff981fe60117e1c6147e84cdef073b495c75c4013e224352112",
+    "indexedTitle": "如果给 MiniMax 写一首番剧OP？【二创主题曲《把未来写成诗行》60fps】",
+    "indexedPublisher": "Leumc"
+  },
+  "sourceSha256": "85a7847ba42f674312505c135149588ef596c874094b542e3e993aa1c5223bf8",
+  "descriptionSha256": "7a4e8c467345424566208b99f46b926b7c71d442e5dc0251d7206f0d45bc8fd5",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    }
+  ],
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/dc21639260dfd2cee17307a26cd91a405655a8a4.jpg",
+    "observedAt": "2026-12-11T06:49:59.125Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 838112,
+    "sha256": "3f4a0a434f6f4b4c8f8e1f89bf997670d8dde6eab3c063fb5016d2ab584fd241"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

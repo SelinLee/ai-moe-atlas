@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1R1CuzyEVW/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:49:54.395Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1R1CuzyEVW",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1R1CuzyEVW",
+    "title": "【AI动画短片】豆包后代激战外星奶蛙！千问大小姐优雅补刀！",
+    "owner": {
+      "name": "传成君",
+      "mid": 23332211
+    },
+    "pubdate": 1796547431,
+    "duration": 207
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E8%B1%86%E5%8C%85%E5%A8%98%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T06:46:45.028Z",
+    "httpStatus": 200,
+    "htmlSha256": "ca0ab6a766ef98d6648741e2d1b0a91146334e7172a94b31849be70de62d61db",
+    "indexedTitle": "【AI动画短片】豆包后代激战外星奶蛙！千问大小姐优雅补刀！",
+    "indexedPublisher": "传成君"
+  },
+  "sourceSha256": "a9c42d439107e5fcf04aa43118639cd3e66fe69e555664f69e4e04abc8c42752",
+  "descriptionSha256": "a1b0acf33dee99e1f5a0f8a812265160c1c5d9d8cd3a94ebaef9e76200f9dcca",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/3fdb8e41f3156665ea7cce4383c22fa4102cc334.jpg",
+    "observedAt": "2026-12-11T06:49:54.965Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 964347,
+    "sha256": "9316060fb99d21c968d8ac90dd1ba1c8a2e2ae4f60f8a36f0a642bdee879658a"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

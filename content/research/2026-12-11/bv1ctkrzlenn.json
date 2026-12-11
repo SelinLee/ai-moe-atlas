@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1cTkRzLENn/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:49:48.376Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1cTkRzLENn",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1cTkRzLENn",
+    "title": "【MiMo兔娘】Are You OK? 雷总经典鬼畜 AI翻唱｜纳西妲同款音色",
+    "owner": {
+      "name": "MiMo兔娘在运营",
+      "mid": 63273107
+    },
+    "pubdate": 1796656823,
+    "duration": 133
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=MiMo%E5%85%94%E5%A8%98&order=pubdate",
+    "observedAt": "2026-12-11T06:46:41.513Z",
+    "httpStatus": 200,
+    "htmlSha256": "65e11597a393ed9198e91e3f96a8f92ef6d96062f55ce92d1c5fd45c6c6aba8a",
+    "indexedTitle": "【MiMo兔娘】Are You OK? 雷总经典鬼畜 AI翻唱｜纳西妲同款音色",
+    "indexedPublisher": "MiMo兔娘在运营"
+  },
+  "sourceSha256": "9a9f640ed74199dc72e5560cdc05f66c10e2037f9ea8ef86a2263920f0412534",
+  "descriptionSha256": "d26288903e343d531635ac33726dbf98a29a66b2a12bb47951ef4a7e60ef493a",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/1a53dbac6b44ec696fd202baa58af7ce63457111.png",
+    "observedAt": "2026-12-11T06:49:49.920Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "png",
+    "usable": true,
+    "bytes": 500155,
+    "sha256": "a6a471cb493f9028bb59a9d53dea1e6928705dc40c99ac9c4bc827a8f6ac2a0d"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV19ak4zWEH1/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:50:19.715Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV19ak4zWEH1",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV19ak4zWEH1",
+    "title": "Gemini热唱：《别点开我的思考框!!》【表面冷静学霸，点开全是流口水碎碎念】",
+    "owner": {
+      "name": "极其极其极其Cat",
+      "mid": 512412890
+    },
+    "pubdate": 1796398819,
+    "duration": 110
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Gemini%E5%A8%98%20%E4%BA%8C%E5%88%9B&order=pubdate",
+    "observedAt": "2026-12-11T06:47:01.153Z",
+    "httpStatus": 200,
+    "htmlSha256": "2b0ea852096bae6259ea6e920169c571beddc2e4bc9caa6e80b46ac9a125d9a4",
+    "indexedTitle": "Gemini热唱：《别点开我的思考框!!》【表面冷静学霸，点开全是流口水碎碎念】",
+    "indexedPublisher": "极其极其极其Cat"
+  },
+  "sourceSha256": "bbae52513e2a0000ce683e81d7e7ee94dd6391fc8b8511f46b34ed359001977c",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/ac5bfee5c414a5584511a0c5a0f8710c67adb4ab.jpg",
+    "observedAt": "2026-12-11T06:50:20.567Z",
+    "httpStatus": 200,
+    "width": 1600,
+    "height": 900,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 239224,
+    "sha256": "279e568fbcb951e7096ee414b01db104e98a7daef08d5f15454a9df333039270"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

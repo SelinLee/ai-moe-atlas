@@ -1,0 +1,54 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://github.com/lmy414/ai-chan-sheets/blob/0e9ad13d9b276e701bf753705b9cab7a260ba836/README.md",
+  "accessedAt": "2026-12-11T06:53:33.422Z",
+  "httpStatus": 200,
+  "commit": "0e9ad13d9b276e701bf753705b9cab7a260ba836",
+  "files": [
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/lmy414/ai-chan-sheets/0e9ad13d9b276e701bf753705b9cab7a260ba836/README.md",
+      "documentUrl": "https://github.com/lmy414/ai-chan-sheets/blob/0e9ad13d9b276e701bf753705b9cab7a260ba836/README.md",
+      "sourceSha256": "2fb7148aff36fb1ff4a151a5ff610d704cdf26f1a15cf370f962751967b7c758",
+      "gitBlobSha": "9d800bd6913d857423d550d5001bb851fbc662c0",
+      "httpStatus": 200,
+      "observedAt": "2026-12-11T06:53:33.422Z",
+      "bytes": 11782
+    },
+    {
+      "path": "版权与授权.md",
+      "url": "https://raw.githubusercontent.com/lmy414/ai-chan-sheets/0e9ad13d9b276e701bf753705b9cab7a260ba836/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md",
+      "documentUrl": "https://github.com/lmy414/ai-chan-sheets/blob/0e9ad13d9b276e701bf753705b9cab7a260ba836/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md",
+      "sourceSha256": "48c12f3fcba8ee75b8faaf52e3280438b119cb91d2a322ed18ea0b78114171e1",
+      "gitBlobSha": "ef322fac67affefd62c7b48d3472203db6c0cb9a",
+      "httpStatus": 200,
+      "observedAt": "2026-12-11T06:53:33.688Z",
+      "bytes": 3404
+    },
+    {
+      "path": "设定图/05_通义千问娘_Qwen/完整设定图_浏览预览.jpg",
+      "url": "https://raw.githubusercontent.com/lmy414/ai-chan-sheets/0e9ad13d9b276e701bf753705b9cab7a260ba836/%E8%AE%BE%E5%AE%9A%E5%9B%BE/05_%E9%80%9A%E4%B9%89%E5%8D%83%E9%97%AE%E5%A8%98_Qwen/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg",
+      "documentUrl": "https://github.com/lmy414/ai-chan-sheets/blob/0e9ad13d9b276e701bf753705b9cab7a260ba836/%E8%AE%BE%E5%AE%9A%E5%9B%BE/05_%E9%80%9A%E4%B9%89%E5%8D%83%E9%97%AE%E5%A8%98_Qwen/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg",
+      "sourceSha256": "1253016243210e7a01d729c31646946a1c759f0e28136534916e9446c19f37f5",
+      "gitBlobSha": "236892c6a26f5f678b3a1268efa756b7c51b5e1e",
+      "httpStatus": 200,
+      "observedAt": "2026-12-11T06:53:36.862Z",
+      "bytes": 1306032,
+      "width": 4200,
+      "height": 2150,
+      "format": "jpeg"
+    }
+  ],
+  "earlierEvidence": {
+    "path": "content/research/2026-11-07/ai-chan-sheets.json",
+    "sha256": "160b82407a2e9dfb42299ab26cb6eb5f9ba797d5c33f7859f13b5b8bb9fdf842",
+    "kind": "browser-metadata-extract"
+  },
+  "usage": "external-link-only",
+  "workType": "generated-project-adaptation",
+  "imageDeclaration": {
+    "line": 26,
+    "text": "<img src=\"设定图/05_通义千问娘_Qwen/完整设定图_浏览预览.jpg\" alt=\"Qwen 横版完整设定图\" width=\"100%\">"
+  },
+  "scope": "The pinned README identifies the linked Qwen sheet as a generated project adaptation. The same revision has artwork-specific attribution and terms."
+}

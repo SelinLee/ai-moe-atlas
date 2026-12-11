@@ -1,0 +1,47 @@
+{
+  "url": "https://www.bilibili.com/video/BV1XWkRzYEnx/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:49:26.144Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XWkRzYEnx",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1XWkRzYEnx",
+    "title": "[GLM×Kimi]狐狐和月月去旅行，俩AI娘来香港乐园玩了一整天！帮她们决定下一站去那玩！",
+    "owner": {
+      "name": "Hiro浩子",
+      "mid": 25625333
+    },
+    "pubdate": 1796682576,
+    "duration": 94
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=GLM%E5%B0%8F%E7%8B%90%E5%A8%98&order=pubdate",
+    "observedAt": "2026-12-11T06:46:27.070Z",
+    "httpStatus": 200,
+    "htmlSha256": "bdf63d495b9f92308116ea79a8ea5822e6eca16da3156bd2a6e7d09f910946ef",
+    "indexedTitle": "[GLM×Kimi]狐狐和月月去旅行，俩AI娘来香港乐园玩了一整天！帮她们决定下一站去那玩！",
+    "indexedPublisher": "Hiro浩子"
+  },
+  "sourceSha256": "bb24cb26393c84f3ab1ceae296351eaf9b00d21426744d56a5fd80ef847d0ef2",
+  "descriptionSha256": "895f87d9b2f73afa1d93f20cb968fc4b85603e9d87e66be4fd8f82e179b584a4",
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/bc2b1f374814c09c36ec8b597fabe9300ebe23de.jpg",
+    "observedAt": "2026-12-11T06:49:31.237Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 356413,
+    "sha256": "650cead613054e89ac27d339c22c6feb444c99e4ea161112f289aac315184a45"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

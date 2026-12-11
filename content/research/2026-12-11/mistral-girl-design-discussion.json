@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1VaCczpEyv/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:50:03.445Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1VaCczpEyv",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1VaCczpEyv",
+    "title": "AI娘人设讨论之Mistral",
+    "owner": {
+      "name": "一只摸鱼的可莉",
+      "mid": 1773141484
+    },
+    "pubdate": 1796719672,
+    "duration": 172
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Mistral%20%E5%A8%98&order=pubdate",
+    "observedAt": "2026-12-11T06:46:57.264Z",
+    "httpStatus": 200,
+    "htmlSha256": "7bea26154a15f1f6271c78989ef96cb95871ced4833ccde4d315874ca727de48",
+    "indexedTitle": "AI娘人设讨论之Mistral",
+    "indexedPublisher": "一只摸鱼的可莉"
+  },
+  "sourceSha256": "41a8b780c4b96c1087c32afc3d036c76ad1a2d311f2208c7a911cf0d2edb6f49",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/e6e806838ed05de050e57886a608e4ae059a9c0f.jpg",
+    "observedAt": "2026-12-11T06:50:04.450Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 406727,
+    "sha256": "85e414b4093d61c105c9d7964bad684a21be8de61c35a58f40439c743c90fa08"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

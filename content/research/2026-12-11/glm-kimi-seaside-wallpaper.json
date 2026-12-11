@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV11pCnzFEfK/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:49:44.751Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV11pCnzFEfK",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV11pCnzFEfK",
+    "title": "(Al|娘glm与kimi) 海面风浪起你我共赏时动态壁纸喵",
+    "owner": {
+      "name": "红箭9批发乐师傅喵",
+      "mid": 1605403717
+    },
+    "pubdate": 1796924015,
+    "duration": 11
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Kimi%E5%A8%98&order=pubdate",
+    "observedAt": "2026-12-11T06:46:37.579Z",
+    "httpStatus": 200,
+    "htmlSha256": "13c0688bd938dfe3b9b4f805eeaf691dd1e76953b26d16b6901e682058f92b19",
+    "indexedTitle": "(Al|娘glm与kimi) 海面风浪起你我共赏时动态壁纸喵",
+    "indexedPublisher": "红箭9批发乐师傅喵"
+  },
+  "sourceSha256": "c31a4eb778ec1d1178a8a08f283c430e402d13706b648fc98c1c7dcdb0212667",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/46280fceb99b13c615d47781005df4a0196c519b.jpg",
+    "observedAt": "2026-12-11T06:49:45.740Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 2229440,
+    "sha256": "b6d7c5707ed8386df78c9066cea9f9fe56c87805f90f084b6a0e3df8ddc7474f"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

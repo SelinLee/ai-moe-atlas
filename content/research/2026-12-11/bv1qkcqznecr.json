@@ -1,0 +1,57 @@
+{
+  "url": "https://www.bilibili.com/video/BV1QkCqznEcr/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:49:44.733Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1QkCqznEcr",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1QkCqznEcr",
+    "title": "美颜暴击预警|带Kimi来杭州看红叶~~~",
+    "owner": {
+      "name": "DarthMol",
+      "mid": 1526118741
+    },
+    "pubdate": 1796826092,
+    "duration": 42
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Kimi%E5%A8%98&order=pubdate",
+    "observedAt": "2026-12-11T06:46:37.579Z",
+    "httpStatus": 200,
+    "htmlSha256": "13c0688bd938dfe3b9b4f805eeaf691dd1e76953b26d16b6901e682058f92b19",
+    "indexedTitle": "美颜暴击预警|带Kimi来杭州看红叶~~~",
+    "indexedPublisher": "DarthMol"
+  },
+  "sourceSha256": "bc387fb2d948dd075a053407801c07e7ca6db943adb195462b35c2cbebc7d796",
+  "descriptionSha256": "4ba0a68cdc3178772eecc975632903be4974e204c7f6a6db970c66cc22d25e37",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    },
+    {
+      "publisherId": 606229,
+      "name": "阿卡狸Ahkari"
+    }
+  ],
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/b18be85b1ff775bbac45bff1b74bb9f522ff5489.jpg",
+    "observedAt": "2026-12-11T06:49:46.355Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 232098,
+    "sha256": "8bb2597fc11c25e9ac103a337be4e24e7c2553191ad2aa2c8e6c1bcd50ca17d6"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}
