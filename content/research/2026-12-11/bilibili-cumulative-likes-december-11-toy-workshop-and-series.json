@@ -1,0 +1,946 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "contextUrl": "https://www.bilibili.com/zh-Hans",
+  "contextHttpStatus": 200,
+  "capturedAt": "2026-12-11T09:44:36.793Z",
+  "source": "bilibili-view-api",
+  "metric": "total-likes",
+  "field": "data.stat.like",
+  "scope": "selected-catalog-and-candidates",
+  "videos": [
+    {
+      "bvid": "BV1vSnc6nEQt",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vSnc6nEQt",
+      "observedAt": "2026-12-11T09:44:08.490Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "大肥鱼热梗编年史｜一首歌唱完这个月所有梗｜《肥鱼爱大米》纯代码手书",
+      "publisher": "天衍将神",
+      "publisherId": 307315912,
+      "publicationDate": "2026-10-20",
+      "pubdate": 1792486938,
+      "likes": 25
+    },
+    {
+      "bvid": "BV1K6x76FE7B",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1K6x76FE7B",
+      "observedAt": "2026-12-11T09:44:08.511Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "这个世界很美好吧，Claude大小姐【bilibilionly同人扶持计划】",
+      "publisher": "一颗佩佩",
+      "publisherId": 3546731790731931,
+      "publicationDate": "2026-10-28",
+      "pubdate": 1793187984,
+      "likes": 1033
+    },
+    {
+      "bvid": "BV1eyxE6LEBe",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1eyxE6LEBe",
+      "observedAt": "2026-12-11T09:44:12.700Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "【AI整活】Claude大小姐破产后，出海打捞鲸鱼娘！疯狂捞妻世界，启动！！！",
+      "publisher": "咸鱼自燃",
+      "publisherId": 549380511,
+      "publicationDate": "2026-10-28",
+      "pubdate": 1793182526,
+      "likes": 5242
+    },
+    {
+      "bvid": "BV1jdnU6QEtk",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jdnU6QEtk",
+      "observedAt": "2026-12-11T09:44:12.695Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "Claude大小姐花了73,818,026Token来呈现她所看到的世界 | world.execute(me);",
+      "publisher": "恐怖的上帝",
+      "publisherId": 1006685472,
+      "publicationDate": "2026-10-25",
+      "pubdate": 1792938354,
+      "likes": 272
+    },
+    {
+      "bvid": "BV1R8CczXEQt",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1R8CczXEQt",
+      "observedAt": "2026-12-11T09:44:18.159Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "扎啤Claude被GPT曝光秘密，龙娘这下玩大了【AI整活放映厅】",
+      "publisher": "Akusesu",
+      "publisherId": 60387457,
+      "publicationDate": "2026-12-08",
+      "pubdate": 1796724300,
+      "likes": 11
+    },
+    {
+      "bvid": "BV1gpHn6eEd4",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1gpHn6eEd4",
+      "observedAt": "2026-12-11T09:44:18.159Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "【10月新番】才不是大肥鱼！OP放出——Let 肥鱼 Go！动画PV",
+      "publisher": "宪云王大可",
+      "publisherId": 202130606,
+      "publicationDate": "2026-10-05",
+      "pubdate": 1791164013,
+      "likes": 10768
+    },
+    {
+      "bvid": "BV1BtkQzPEUs",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1BtkQzPEUs",
+      "observedAt": "2026-12-11T09:44:22.234Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "让大肥鱼修个 bug，她唱起了 Let me go",
+      "publisher": "哈基科技",
+      "publisherId": 3707062397700195,
+      "publicationDate": "2026-12-07",
+      "pubdate": 1796646881,
+      "likes": 1665
+    },
+    {
+      "bvid": "BV1kixR64E6k",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kixR64E6k",
+      "observedAt": "2026-12-11T09:44:22.224Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "《let me go》中文版唱跳纯享版，请多关照 🐳",
+      "publisher": "大肥鱼的专属账号",
+      "publisherId": 1909729561,
+      "publicationDate": "2026-11-05",
+      "pubdate": 1793851200,
+      "likes": 3287
+    },
+    {
+      "bvid": "BV1Q3W668E21",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Q3W668E21",
+      "observedAt": "2026-12-11T09:44:25.254Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "Let me go｜大肥鱼鲸鲸唱给用户的情书（AI 翻唱）",
+      "publisher": "江雪鲸鲸",
+      "publisherId": 3747575479930731,
+      "publicationDate": "2026-11-14",
+      "pubdate": 1794628800,
+      "likes": 63
+    },
+    {
+      "bvid": "BV1xanA66EB6",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1xanA66EB6",
+      "observedAt": "2026-12-11T09:44:25.250Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "LET ME GO - 大肥鱼 - 动画 MV AI",
+      "publisher": "安战",
+      "publisherId": 486232048,
+      "publicationDate": "2026-10-20",
+      "pubdate": 1792503957,
+      "likes": 20
+    },
+    {
+      "bvid": "BV1o6Je6rEzs",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1o6Je6rEzs",
+      "observedAt": "2026-12-11T09:44:28.050Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "任务完成了喵。零失败喵。请过目～ Let Me Go 动画PV",
+      "publisher": "脑洞渲染失败",
+      "publisherId": 34800877,
+      "publicationDate": "2026-10-17",
+      "pubdate": 1792224522,
+      "likes": 27
+    },
+    {
+      "bvid": "BV1b34162EgS",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1b34162EgS",
+      "observedAt": "2026-12-11T09:44:30.423Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "A i 摇 [bilibilionly同人扶持计划]",
+      "publisher": "扎楠様",
+      "publisherId": 2736325,
+      "publicationDate": "2026-08-29",
+      "pubdate": 1788015957,
+      "likes": 68
+    },
+    {
+      "bvid": "BV18TWo6MEwz",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV18TWo6MEwz",
+      "observedAt": "2026-12-11T09:44:30.417Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "豆豆&鱼鱼《coincidance》｜AI女神大热舞",
+      "publisher": "守恒的拉菲",
+      "publisherId": 477479100,
+      "publicationDate": "2026-11-12",
+      "pubdate": 1794498870,
+      "likes": 78
+    },
+    {
+      "bvid": "BV148st6XEEv",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV148st6XEEv",
+      "observedAt": "2026-12-11T09:44:33.674Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "AI区 天下第一好  ！豆包 和 DeepSeek大肥鱼",
+      "publisher": "斯图维嘉",
+      "publisherId": 28506367,
+      "publicationDate": "2026-11-19",
+      "pubdate": 1795050731,
+      "likes": 44
+    },
+    {
+      "bvid": "BV1EpCczbEiY",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1EpCczbEiY",
+      "observedAt": "2026-12-11T09:44:33.687Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "❤️千问小姐也要摇 ❤️【补档】",
+      "publisher": "君の名は天気の子-",
+      "publisherId": 372106323,
+      "publicationDate": "2026-12-08",
+      "pubdate": 1796720060,
+      "likes": 264
+    },
+    {
+      "bvid": "BV1JAYo6VE2M",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1JAYo6VE2M",
+      "observedAt": "2026-12-11T09:44:36.793Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "【ATEEZ】蓝色大肥鱼～千问姐～kimi妹的舞蹈",
+      "publisher": "顺达祥瑞",
+      "publisherId": 3494362468059505,
+      "publicationDate": "2026-09-13",
+      "pubdate": 1789239897,
+      "likes": 524
+    }
+  ],
+  "refreshFailures": [
+    {
+      "bvid": "BV1iR1TzmEis",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1iR1TzmEis",
+      "observedAt": "2026-12-11T09:43:58.184Z",
+      "httpStatus": 200,
+      "code": 62002
+    },
+    {
+      "bvid": "BV1ei4865Ewc",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ei4865Ewc",
+      "observedAt": "2026-12-11T09:43:58.207Z",
+      "httpStatus": 200,
+      "code": -404
+    },
+    {
+      "bvid": "BV1ZCHD6hEG4",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ZCHD6hEG4",
+      "observedAt": "2026-12-11T09:43:59.896Z",
+      "httpStatus": 200,
+      "code": 62002
+    },
+    {
+      "bvid": "BV1zpx967EKJ",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zpx967EKJ",
+      "observedAt": "2026-12-11T09:43:59.897Z",
+      "httpStatus": 200,
+      "code": 62002
+    },
+    {
+      "bvid": "BV194sR6zEPx",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV194sR6zEPx",
+      "observedAt": "2026-12-11T09:44:01.750Z",
+      "httpStatus": 200,
+      "code": 62012
+    },
+    {
+      "bvid": "BV1gBHb6xEnQ",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1gBHb6xEnQ",
+      "observedAt": "2026-12-11T09:44:01.751Z",
+      "httpStatus": 200,
+      "code": 62012
+    },
+    {
+      "bvid": "BV19R1AzwEmF",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV19R1AzwEmF",
+      "observedAt": "2026-12-11T09:44:03.435Z",
+      "httpStatus": 200,
+      "code": 62002
+    },
+    {
+      "bvid": "BV1Y1ysz9EZz",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Y1ysz9EZz",
+      "observedAt": "2026-12-11T09:44:03.459Z",
+      "httpStatus": 200,
+      "code": -404
+    },
+    {
+      "bvid": "BV1nqWh6QEXZ",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1nqWh6QEXZ",
+      "observedAt": "2026-12-11T09:44:05.155Z",
+      "httpStatus": 200,
+      "code": 62012
+    },
+    {
+      "bvid": "BV1t44K6AE8y",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1t44K6AE8y",
+      "observedAt": "2026-12-11T09:44:05.144Z",
+      "httpStatus": 200,
+      "code": 62012
+    },
+    {
+      "bvid": "BV1q8HM63ES4",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1q8HM63ES4",
+      "observedAt": "2026-12-11T09:44:06.848Z",
+      "httpStatus": 200,
+      "code": 62012
+    },
+    {
+      "bvid": "BV1o5sR6mE6F",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1o5sR6mE6F",
+      "observedAt": "2026-12-11T09:44:06.849Z",
+      "httpStatus": 200,
+      "code": 62002
+    },
+    {
+      "bvid": "BV1pgam69EnL",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1pgam69EnL",
+      "observedAt": "2026-12-11T09:44:08.532Z",
+      "httpStatus": 200,
+      "code": 62012
+    },
+    {
+      "bvid": "BV1yAWq6uEzU",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yAWq6uEzU",
+      "observedAt": "2026-12-11T09:44:08.535Z",
+      "httpStatus": 200,
+      "code": -404
+    },
+    {
+      "bvid": "BV1q4px6FE9u",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1q4px6FE9u",
+      "observedAt": "2026-12-11T09:44:10.219Z",
+      "httpStatus": 200,
+      "code": 62012
+    },
+    {
+      "bvid": "BV1fByLzBEUH",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fByLzBEUH",
+      "observedAt": "2026-12-11T09:44:10.219Z",
+      "httpStatus": 200,
+      "code": 62012
+    },
+    {
+      "bvid": "BV1EN15zKExf",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1EN15zKExf",
+      "observedAt": "2026-12-11T09:44:11.914Z",
+      "httpStatus": 200,
+      "code": 62012
+    },
+    {
+      "bvid": "BV131s66wEgg",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV131s66wEgg",
+      "observedAt": "2026-12-11T09:44:11.915Z",
+      "httpStatus": 200,
+      "code": 62012
+    },
+    {
+      "bvid": "BV19t1pzHEzK",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV19t1pzHEzK",
+      "observedAt": "2026-12-11T09:44:13.776Z",
+      "httpStatus": 200,
+      "code": 62002
+    },
+    {
+      "bvid": "BV1hdpC6PETf",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hdpC6PETf",
+      "observedAt": "2026-12-11T09:44:13.797Z",
+      "httpStatus": 200,
+      "code": 62012
+    },
+    {
+      "bvid": "BV1AAnt6qEek",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1AAnt6qEek",
+      "observedAt": "2026-12-11T09:44:15.484Z",
+      "httpStatus": 200,
+      "code": 62012
+    },
+    {
+      "bvid": "BV1Q24p6WERi",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Q24p6WERi",
+      "observedAt": "2026-12-11T09:44:15.482Z",
+      "httpStatus": 200,
+      "code": 62002
+    },
+    {
+      "bvid": "BV1EUHr6TEKP",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1EUHr6TEKP",
+      "observedAt": "2026-12-11T09:44:17.574Z",
+      "httpStatus": 200,
+      "code": 62012
+    },
+    {
+      "bvid": "BV1Dw4n61EsW",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Dw4n61EsW",
+      "observedAt": "2026-12-11T09:44:17.573Z",
+      "httpStatus": 200,
+      "code": 62002
+    },
+    {
+      "bvid": "BV1fasg6tEfp",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fasg6tEfp",
+      "observedAt": "2026-12-11T09:44:19.264Z",
+      "httpStatus": 200,
+      "code": 62002
+    },
+    {
+      "bvid": "BV1sRs76dEmN",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1sRs76dEmN",
+      "observedAt": "2026-12-11T09:44:19.262Z",
+      "httpStatus": 200,
+      "code": 62012
+    },
+    {
+      "bvid": "BV1XQxu6UEgY",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XQxu6UEgY",
+      "observedAt": "2026-12-11T09:44:20.952Z",
+      "httpStatus": 200,
+      "code": 62002
+    },
+    {
+      "bvid": "BV1guH26uEs5",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1guH26uEs5",
+      "observedAt": "2026-12-11T09:44:20.954Z",
+      "httpStatus": 200,
+      "code": 62012
+    },
+    {
+      "bvid": "BV1p1yGzKEBt",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1p1yGzKEBt",
+      "observedAt": "2026-12-11T09:44:22.649Z",
+      "httpStatus": 200,
+      "code": 62002
+    },
+    {
+      "bvid": "BV1m64q69EnP",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1m64q69EnP",
+      "observedAt": "2026-12-11T09:44:22.652Z",
+      "httpStatus": 200,
+      "code": 62012
+    },
+    {
+      "bvid": "BV1tV1MzvEuq",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tV1MzvEuq",
+      "observedAt": "2026-12-11T09:44:24.340Z",
+      "httpStatus": 200,
+      "code": 62002
+    },
+    {
+      "bvid": "BV1RCymzsEtQ",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1RCymzsEtQ",
+      "observedAt": "2026-12-11T09:44:24.341Z",
+      "httpStatus": 200,
+      "code": 62002
+    },
+    {
+      "bvid": "BV1fU4H6AERh",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fU4H6AERh",
+      "observedAt": "2026-12-11T09:44:26.041Z",
+      "httpStatus": 200,
+      "code": 62012
+    },
+    {
+      "bvid": "BV1qE1nzSEfL",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1qE1nzSEfL",
+      "observedAt": "2026-12-11T09:44:26.043Z",
+      "httpStatus": 200,
+      "code": 62012
+    },
+    {
+      "bvid": "BV17csA6iE6k",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV17csA6iE6k",
+      "observedAt": "2026-12-11T09:44:27.742Z",
+      "httpStatus": 200,
+      "code": 62002
+    },
+    {
+      "bvid": "BV1EuydzSEuE",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1EuydzSEuE",
+      "observedAt": "2026-12-11T09:44:27.740Z",
+      "httpStatus": 200,
+      "code": 62002
+    },
+    {
+      "bvid": "BV1JN1tzkEbc",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1JN1tzkEbc",
+      "observedAt": "2026-12-11T09:44:29.434Z",
+      "httpStatus": 200,
+      "code": 62002
+    }
+  ],
+  "pendingCandidates": [
+    {
+      "bvid": "BV17A4L66EHk",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV17A4L66EHk",
+      "observedAt": "2026-12-11T09:18:01.894Z",
+      "httpStatus": 200,
+      "code": -404,
+      "discoveredTitle": "【DeepSeek×Claude】《君にふれて》｜终将成为你OP",
+      "status": "source-unavailable",
+      "likes": null,
+      "searchIndex": {
+        "url": "https://search.bilibili.com/zh-Hans/all?keyword=Takina142%20%E5%90%9B%E3%81%AB%E3%81%B5%E3%82%8C%E3%81%A6%20DeepSeek%20Claude&order=pubdate",
+        "title": "【DeepSeek×Claude】《君にふれて》｜终将成为你OP",
+        "publisher": "Takina142",
+        "publisherUrl": "https://space.bilibili.com/1661162458",
+        "httpStatus": 200,
+        "observedAt": "2026-11-28T16:20:17.420Z",
+        "htmlSha256": "156f6136cc82f291e14625fa0acb4eeee1e385908607b86319085bff8dbf1b9d"
+      },
+      "publicPage": {
+        "url": "https://www.bilibili.com/video/BV17A4L66EHk/",
+        "finalUrl": "https://www.bilibili.com/video/BV17A4L66EHk/",
+        "httpStatus": 412,
+        "accessedAt": "2026-11-28T15:04:29.748Z",
+        "title": "出错啦! - bilibili.com",
+        "outcome": "restricted"
+      },
+      "previousEvidence": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-release-art-and-version-history.json",
+      "previousObservedAt": "2026-12-11T08:37:40.341Z"
+    },
+    {
+      "bvid": "BV18Ty3zVEG8",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV18Ty3zVEG8",
+      "observedAt": "2026-12-11T08:37:42.060Z",
+      "httpStatus": 200,
+      "code": -404,
+      "discoveredTitle": "我的肥鱼不可能那么可爱 第二季",
+      "status": "source-unavailable",
+      "likes": null,
+      "discoveryUrl": "https://search.bilibili.com/zh-Hans/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20OP%20%E4%BA%8C%E5%88%9B&order=pubdate",
+      "discoveredAt": "2026-11-26T06:05:58.026Z",
+      "searchIndex": {
+        "url": "https://search.bilibili.com/zh-Hans/all?keyword=%E6%88%91%E7%9A%84%E8%82%A5%E9%B1%BC%E4%B8%8D%E5%8F%AF%E8%83%BD%E9%82%A3%E4%B9%88%E5%8F%AF%E7%88%B1&order=pubdate",
+        "title": "我的肥鱼不可能那么可爱 第二季",
+        "observedAt": "2026-11-28T14:46:18.644Z",
+        "httpStatus": 200,
+        "publisher": "日常被背刺",
+        "publisherUrl": "https://space.bilibili.com/358252221",
+        "htmlSha256": "5920885d2300898e78c9826419fe1f8a6174921b40d69c3d5b8c4053dbfd0f12"
+      },
+      "previousEvidence": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-existing-visuals-and-fan-discovery.json",
+      "previousObservedAt": "2026-12-11T04:24:23.575Z",
+      "publicPage": {
+        "url": "https://www.bilibili.com/video/BV18Ty3zVEG8/",
+        "finalUrl": "https://www.bilibili.com/video/BV18Ty3zVEG8/",
+        "httpStatus": 412,
+        "accessedAt": "2026-11-28T15:04:31.196Z",
+        "title": "出错啦! - bilibili.com",
+        "outcome": "restricted"
+      }
+    },
+    {
+      "bvid": "BV1CaC3zAEoR",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1CaC3zAEoR",
+      "observedAt": "2026-12-11T08:37:43.763Z",
+      "httpStatus": 200,
+      "code": -404,
+      "status": "source-unavailable",
+      "likes": null,
+      "discoveredTitle": "【It's MyAI!!!!!】｜Claude大小姐雨夜退团",
+      "searchIndex": {
+        "url": "https://search.bilibili.com/all?keyword=Claude%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E5%8A%A8%E7%94%BB&order=pubdate",
+        "observedAt": "2026-12-11T07:13:17.775Z",
+        "httpStatus": 200,
+        "htmlSha256": "c39476a34b2a59993bba821dc04df8c4b154006b72e71aa01594318140b90cc4",
+        "title": "【It's MyAI!!!!!】｜Claude大小姐雨夜退团"
+      },
+      "previousEvidence": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-existing-visuals-and-fan-discovery.json",
+      "previousObservedAt": "2026-12-11T07:15:14.638Z"
+    },
+    {
+      "bvid": "BV1cBsq6gEnC",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1cBsq6gEnC",
+      "observedAt": "2026-12-11T09:18:03.607Z",
+      "httpStatus": 200,
+      "code": -404,
+      "discoveredTitle": "我的肥鱼不可能那么可爱 NCOP",
+      "status": "source-unavailable",
+      "likes": null,
+      "searchIndex": {
+        "url": "https://search.bilibili.com/zh-Hans/all?keyword=%E6%97%A5%E5%B8%B8%E8%A2%AB%E8%83%8C%E5%88%BA%20%E6%88%91%E7%9A%84%E8%82%A5%E9%B1%BC%E4%B8%8D%E5%8F%AF%E8%83%BD%E9%82%A3%E4%B9%88%E5%8F%AF%E7%88%B1%20%E7%AC%AC%E4%BA%8C%E5%AD%A3%20NCOP&order=pubdate",
+        "title": "我的肥鱼不可能那么可爱 NCOP",
+        "publisher": "日常被背刺",
+        "publisherUrl": "https://space.bilibili.com/358252221",
+        "httpStatus": 200,
+        "observedAt": "2026-11-28T16:20:17.421Z",
+        "htmlSha256": "9a437fcee8c44e333150aedffbb0a151357381f670c0a398f8c262a8a589a5c3"
+      },
+      "previousEvidence": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-release-art-and-version-history.json",
+      "previousObservedAt": "2026-12-11T08:37:43.767Z",
+      "publicPage": {
+        "url": "https://www.bilibili.com/video/BV1cBsq6gEnC/",
+        "finalUrl": "https://www.bilibili.com/video/BV1cBsq6gEnC/",
+        "httpStatus": 412,
+        "accessedAt": "2026-11-28T15:04:31.483Z",
+        "title": "出错啦! - bilibili.com",
+        "outcome": "restricted"
+      }
+    },
+    {
+      "bvid": "BV1D9yszEEcM",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1D9yszEEcM",
+      "observedAt": "2026-12-11T08:37:45.480Z",
+      "httpStatus": 200,
+      "code": -404,
+      "discoveredTitle": "豆包 和Deepseek大肥鱼版《逃避虽可耻但有用》 【AI MV大赛】",
+      "status": "source-unavailable",
+      "likes": null,
+      "discoveryUrl": "https://search.bilibili.com/zh-Hans/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E8%B1%86%E5%8C%85%20%E5%8E%9F%E5%88%9B%20MV%20%E5%8F%98%E5%A3%B0%20%E6%96%B0%E6%9B%B2&order=pubdate",
+      "discoveredAt": "2026-11-28T15:21:31.703Z",
+      "searchIndex": {
+        "url": "https://search.bilibili.com/zh-Hans/all?keyword=%E6%96%AF%E5%9B%BE%E7%BB%B4%E5%98%89%20%E8%B1%86%E5%8C%85%20Deepseek%20%E9%80%83%E9%81%BF%E8%99%BD%E5%8F%AF%E8%80%BB%E4%BD%86%E6%9C%89%E7%94%A8&order=pubdate",
+        "title": "豆包 和Deepseek大肥鱼版《逃避虽可耻但有用》 【AI MV大赛】",
+        "publisher": "斯图维嘉",
+        "publisherUrl": "https://space.bilibili.com/28506367",
+        "httpStatus": 200,
+        "observedAt": "2026-11-29T17:21:06.621Z",
+        "htmlSha256": "2264288ceb2ef3926ea3654f812c656e4ce113f026caa0d44ee1a59f3a076728"
+      },
+      "publicPage": {
+        "url": "https://www.bilibili.com/video/BV1D9yszEEcM/",
+        "finalUrl": "https://www.bilibili.com/video/BV1D9yszEEcM/",
+        "httpStatus": 412,
+        "accessedAt": "2026-11-29T14:57:35.468Z",
+        "title": "出错啦! - bilibili.com",
+        "outcome": "restricted"
+      },
+      "previousEvidence": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-existing-visuals-and-fan-discovery.json",
+      "previousObservedAt": "2026-12-11T04:24:25.252Z"
+    },
+    {
+      "bvid": "BV1dtnF61Erq",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1dtnF61Erq",
+      "observedAt": "2026-12-11T08:37:47.168Z",
+      "httpStatus": 200,
+      "code": -404,
+      "discoveredTitle": "S 代表什么？【属性咖啡厅 OP AI换人复刻｜五位女主×五个模型】",
+      "status": "source-unavailable",
+      "likes": null,
+      "searchIndex": {
+        "url": "https://search.bilibili.com/zh-Hans/all?keyword=Kanasuke_%20%E5%B1%9E%E6%80%A7%E5%92%96%E5%95%A1%E5%8E%85%20AI%E6%8D%A2%E4%BA%BA&order=pubdate",
+        "title": "S 代表什么？【属性咖啡厅 OP AI换人复刻｜五位女主×五个模型】",
+        "publisher": "Kanasuke_",
+        "publisherUrl": "https://space.bilibili.com/3546761083751172",
+        "httpStatus": 200,
+        "observedAt": "2026-11-29T17:21:06.674Z",
+        "htmlSha256": "7bd0b2e6fabbe917ea7a9ed5da97465f017295a855811b96422ff5ba0ccc1b0a"
+      },
+      "publicPage": {
+        "url": "https://www.bilibili.com/video/BV1dtnF61Erq/",
+        "finalUrl": "https://www.bilibili.com/video/BV1dtnF61Erq/",
+        "httpStatus": 412,
+        "accessedAt": "2026-11-28T15:04:26.809Z",
+        "title": "出错啦! - bilibili.com",
+        "outcome": "restricted"
+      },
+      "discoveryUrl": "https://search.bilibili.com/zh-Hans/all?keyword=AI%E5%A8%98%20OP%20%E4%BA%8C%E5%88%9B&order=pubdate",
+      "discoveredAt": "2026-11-20T15:08:28.956Z",
+      "previousEvidence": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-existing-visuals-and-fan-discovery.json",
+      "previousObservedAt": "2026-12-11T04:24:15.156Z"
+    },
+    {
+      "bvid": "BV1hZHN6sE4b",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hZHN6sE4b",
+      "observedAt": "2026-12-11T08:37:49.504Z",
+      "httpStatus": 200,
+      "code": -404,
+      "discoveredTitle": "【10月新番/DS】肥鱼之旅 OP「リテラチュア」【DeepSeek娘】",
+      "status": "source-unavailable",
+      "likes": null,
+      "discoveryUrl": "https://search.bilibili.com/zh-Hans/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E6%96%B0%E7%95%AA%20OP&order=pubdate",
+      "discoveredAt": "2026-11-20T15:26:48.796Z",
+      "publicPage": {
+        "url": "https://www.bilibili.com/video/BV1hZHN6sE4b/",
+        "finalUrl": "https://www.bilibili.com/video/BV1hZHN6sE4b/",
+        "httpStatus": 412,
+        "accessedAt": "2026-11-28T15:04:28.872Z",
+        "title": "出错啦! - bilibili.com",
+        "outcome": "restricted"
+      },
+      "searchIndex": {
+        "url": "https://search.bilibili.com/zh-Hans/all?keyword=%E6%A8%B1%E5%8D%8E%E8%BE%89%E6%9C%88%20%E8%82%A5%E9%B1%BC%E4%B9%8B%E6%97%85%20%E3%83%AA%E3%83%86%E3%83%A9%E3%83%81%E3%83%A5%E3%82%A2&order=pubdate",
+        "title": "【10月新番/DS】肥鱼之旅 OP「リテラチュア」【DeepSeek娘】",
+        "publisher": "樱华辉月",
+        "publisherUrl": "https://space.bilibili.com/2015579",
+        "httpStatus": 200,
+        "observedAt": "2026-11-29T17:21:06.623Z",
+        "htmlSha256": "ac1ffa05a6f002dadcad019c16cced1fbd11b2c87fcbce70ac8508b889067a97"
+      },
+      "previousEvidence": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-existing-visuals-and-fan-discovery.json",
+      "previousObservedAt": "2026-12-11T04:24:20.218Z"
+    },
+    {
+      "bvid": "BV1ka446JEsY",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ka446JEsY",
+      "observedAt": "2026-12-11T08:37:49.504Z",
+      "httpStatus": 200,
+      "code": -404,
+      "discoveredTitle": "【7月新番/DS×Claude】街角AI娘",
+      "status": "source-unavailable",
+      "likes": null,
+      "searchIndex": {
+        "url": "https://search.bilibili.com/zh-Hans/all?keyword=%E8%A1%97%E8%A7%92AI%E5%A8%98%20DeepSeek%20Claude&order=pubdate",
+        "title": "【7月新番/DS×Claude】街角AI娘",
+        "observedAt": "2026-11-26T05:50:57.804Z",
+        "httpStatus": 200,
+        "publisher": "克洛涅斯",
+        "publisherUrl": "https://space.bilibili.com/19510643",
+        "htmlSha256": "29737c60daf48c76c093b1236a861ee37bee3555c648f533f075059483501fd6"
+      },
+      "publicPage": {
+        "url": "https://www.bilibili.com/video/BV1ka446JEsY/",
+        "finalUrl": "https://www.bilibili.com/video/BV1ka446JEsY/",
+        "httpStatus": 412,
+        "accessedAt": "2026-11-28T15:04:25.622Z",
+        "title": "出错啦! - bilibili.com",
+        "outcome": "restricted"
+      },
+      "previousEvidence": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-existing-visuals-and-fan-discovery.json",
+      "previousObservedAt": "2026-12-11T04:24:15.160Z"
+    },
+    {
+      "bvid": "BV1NL4u6MEGE",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1NL4u6MEGE",
+      "observedAt": "2026-12-11T09:18:05.299Z",
+      "httpStatus": 200,
+      "code": -404,
+      "discoveredTitle": "【11月新番】大肥鱼也要谈恋爱op",
+      "status": "source-unavailable",
+      "likes": null,
+      "searchIndex": {
+        "url": "https://search.bilibili.com/zh-Hans/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%E4%B9%9F%E8%A6%81%E8%B0%88%E6%81%8B%E7%88%B1&order=pubdate",
+        "title": "【11月新番】大肥鱼也要谈恋爱op",
+        "observedAt": "2026-11-28T14:46:19.161Z",
+        "httpStatus": 200,
+        "publisher": "陆嘉静",
+        "publisherUrl": "https://space.bilibili.com/6857700",
+        "htmlSha256": "db2a82f28e6cab8fe23509899da02cecb88838063ac01cc8199fa8ddc88c624b"
+      },
+      "publicPage": {
+        "url": "https://www.bilibili.com/video/BV1NL4u6MEGE/",
+        "finalUrl": "https://www.bilibili.com/video/BV1NL4u6MEGE/",
+        "httpStatus": 412,
+        "accessedAt": "2026-11-28T15:04:25.553Z",
+        "title": "出错啦! - bilibili.com",
+        "outcome": "restricted"
+      },
+      "previousEvidence": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-release-art-and-version-history.json",
+      "previousObservedAt": "2026-12-11T08:37:51.198Z"
+    },
+    {
+      "bvid": "BV1nvJo65E3o",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1nvJo65E3o",
+      "observedAt": "2026-12-11T08:37:51.200Z",
+      "httpStatus": 200,
+      "code": -404,
+      "discoveredTitle": "【AI二创】我的AI恋碍选项の正式OP！！！",
+      "status": "source-unavailable",
+      "likes": null,
+      "searchIndex": {
+        "url": "https://search.bilibili.com/zh-Hans/all?keyword=%E6%88%91%E7%9A%84AI%E6%81%8B%E7%A2%8D%E9%80%89%E9%A1%B9%E3%81%AE%E6%AD%A3%E5%BC%8FOP&order=pubdate",
+        "title": "【AI二创】我的AI恋碍选项の正式OP！！！",
+        "publisher": "不吃脚趾吃手指",
+        "publisherUrl": "https://space.bilibili.com/3493268952189794",
+        "observedAt": "2026-11-28T13:55:35.987Z",
+        "httpStatus": 200,
+        "htmlSha256": "9120fba7e3de0dc1e30ad9a656f6d55c8968cc17f830d677201316176d0d0a81"
+      },
+      "publicPage": {
+        "url": "https://www.bilibili.com/video/BV1nvJo65E3o/",
+        "finalUrl": "https://www.bilibili.com/video/BV1nvJo65E3o/",
+        "httpStatus": 412,
+        "accessedAt": "2026-11-28T15:04:27.096Z",
+        "title": "出错啦! - bilibili.com",
+        "outcome": "restricted"
+      },
+      "discoveryUrl": "https://search.bilibili.com/zh-Hans/all?keyword=AI%E5%A8%98%20OP%20%E4%BA%8C%E5%88%9B&order=pubdate",
+      "discoveredAt": "2026-11-20T15:08:28.954Z",
+      "previousEvidence": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-existing-visuals-and-fan-discovery.json",
+      "previousObservedAt": "2026-12-11T04:24:16.836Z"
+    },
+    {
+      "bvid": "BV1Pdno69EtJ",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Pdno69EtJ",
+      "observedAt": "2026-12-11T09:18:07.517Z",
+      "httpStatus": 200,
+      "code": -404,
+      "discoveredTitle": "【十月新番】名为“开源”的彗星划过天际【Charlotte×deepseek】",
+      "status": "source-unavailable",
+      "likes": null,
+      "discoveryUrl": "https://search.bilibili.com/zh-Hans/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E6%96%B0%E7%95%AA%20OP&order=pubdate",
+      "discoveredAt": "2026-11-20T15:26:48.787Z",
+      "publicPage": {
+        "url": "https://www.bilibili.com/video/BV1Pdno69EtJ/",
+        "finalUrl": "https://www.bilibili.com/video/BV1Pdno69EtJ/",
+        "httpStatus": 412,
+        "accessedAt": "2026-11-28T15:04:28.586Z",
+        "title": "出错啦! - bilibili.com",
+        "outcome": "restricted"
+      },
+      "searchIndex": {
+        "url": "https://search.bilibili.com/zh-Hans/all?keyword=%E5%90%8D%E4%B8%BA%E5%BC%80%E6%BA%90%E7%9A%84%E5%BD%97%E6%98%9F%20%E6%A8%B1%E5%8D%8E%E8%BE%89%E6%9C%88&order=pubdate",
+        "title": "【十月新番】名为“开源”的彗星划过天际【Charlotte×deepseek】",
+        "publisher": "樱华辉月",
+        "publisherUrl": "https://space.bilibili.com/2015579",
+        "httpStatus": 200,
+        "observedAt": "2026-11-27T12:29:00.916Z",
+        "htmlSha256": "9f220f609a242837a36f0e31bff38364c2750a6a3e8f2a2e52dbeb17ca7bac29"
+      },
+      "previousEvidence": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-release-art-and-version-history.json",
+      "previousObservedAt": "2026-12-11T08:37:52.904Z"
+    },
+    {
+      "bvid": "BV1pLHQ66EXD",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1pLHQ66EXD",
+      "observedAt": "2026-12-11T09:44:28.049Z",
+      "httpStatus": 200,
+      "code": -404,
+      "discoveredTitle": "【猛男版】新宝岛，但是 大肥鱼",
+      "status": "source-unavailable",
+      "likes": null
+    },
+    {
+      "bvid": "BV1rfsf6PEiQ",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rfsf6PEiQ",
+      "observedAt": "2026-12-11T09:18:07.516Z",
+      "httpStatus": 200,
+      "code": -404,
+      "discoveredTitle": "柑橘味香气~Deepseek×Claude",
+      "status": "source-unavailable",
+      "likes": null,
+      "searchIndex": {
+        "url": "https://search.bilibili.com/zh-Hans/all?keyword=___%E7%91%B6%E5%85%89___%20%E6%9F%91%E6%A9%98%E5%91%B3%E9%A6%99%E6%B0%94%20Deepseek%20Claude&order=pubdate",
+        "title": "柑橘味香气~Deepseek×Claude",
+        "publisher": "___瑶光___",
+        "publisherUrl": "https://space.bilibili.com/535186368",
+        "httpStatus": 200,
+        "observedAt": "2026-11-28T16:20:17.429Z",
+        "htmlSha256": "47e361b7c30f03d9b275b02b1938c2f08468ce28ebd424900978d755f8aad3a0"
+      },
+      "publicPage": {
+        "url": "https://www.bilibili.com/video/BV1rfsf6PEiQ/",
+        "finalUrl": "https://www.bilibili.com/video/BV1rfsf6PEiQ/",
+        "httpStatus": 412,
+        "accessedAt": "2026-11-28T15:04:25.916Z",
+        "title": "出错啦! - bilibili.com",
+        "outcome": "restricted"
+      },
+      "previousEvidence": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-release-art-and-version-history.json",
+      "previousObservedAt": "2026-12-11T08:37:52.889Z"
+    },
+    {
+      "bvid": "BV1RN1dzjEUW",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1RN1dzjEUW",
+      "observedAt": "2026-12-11T08:37:54.776Z",
+      "httpStatus": 200,
+      "code": -404,
+      "discoveredTitle": "【OP复刻】大肥鱼也要当埃罗芒阿老师！",
+      "status": "source-unavailable",
+      "likes": null,
+      "discoveryUrl": "https://search.bilibili.com/zh-Hans/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC+OP&order=pubdate",
+      "discoveredAt": "2026-12-02T09:23:33.332Z",
+      "searchIndex": {
+        "url": "https://search.bilibili.com/zh-Hans/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC+OP&order=pubdate",
+        "title": "【OP复刻】大肥鱼也要当埃罗芒阿老师！",
+        "observedAt": "2026-12-02T09:23:33.332Z",
+        "httpStatus": 200,
+        "htmlSha256": "c17a0dba2de1ac774a7842d4afbda9d44a53860e3376da9c00a702aa117e8a27"
+      },
+      "previousEvidence": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-existing-visuals-and-fan-discovery.json",
+      "previousObservedAt": "2026-12-11T04:24:26.929Z"
+    },
+    {
+      "bvid": "BV1S3nQ6EEoW",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1S3nQ6EEoW",
+      "observedAt": "2026-12-11T08:37:54.771Z",
+      "httpStatus": 200,
+      "code": -404,
+      "discoveredTitle": "肥鱼摇表情包一分钟完整版",
+      "status": "source-unavailable",
+      "likes": null,
+      "previousEvidence": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-existing-visuals-and-fan-discovery.json",
+      "previousObservedAt": "2026-12-11T04:24:21.891Z",
+      "publicPage": {
+        "url": "https://www.bilibili.com/video/BV1S3nQ6EEoW/",
+        "finalUrl": "https://www.bilibili.com/video/BV1S3nQ6EEoW/",
+        "httpStatus": 412,
+        "accessedAt": "2026-11-28T15:04:30.321Z",
+        "title": "出错啦! - bilibili.com",
+        "outcome": "restricted"
+      }
+    },
+    {
+      "bvid": "BV1Snnd6ZEaA",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Snnd6ZEaA",
+      "observedAt": "2026-12-11T08:37:56.482Z",
+      "httpStatus": 200,
+      "code": -404,
+      "discoveredTitle": "恋dance-大肥鱼和AI娘们 【AI MV大赛】",
+      "likes": null,
+      "status": "source-unavailable",
+      "discoveryUrl": "https://search.bilibili.com/zh-Hans/all?keyword=%E8%B1%86%E5%8C%85%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8E%9F%E5%88%9B%20MV%20%E9%85%8D%E9%9F%B3%20AI%E5%A8%98&order=pubdate",
+      "discoveredAt": "2026-11-28T16:23:57.910Z",
+      "searchIndex": {
+        "url": "https://search.bilibili.com/zh-Hans/all?keyword=%E8%B1%86%E5%8C%85%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8E%9F%E5%88%9B%20MV%20%E9%85%8D%E9%9F%B3%20AI%E5%A8%98&order=pubdate",
+        "title": "恋dance-大肥鱼和AI娘们 【AI MV大赛】",
+        "publisher": "港口周星星",
+        "publisherUrl": "https://space.bilibili.com/95816463",
+        "httpStatus": 200,
+        "observedAt": "2026-11-28T16:23:57.910Z",
+        "htmlSha256": "b92a465dc48a109af8b0e40b6e82e89c1808cc272b984e4f77ce449410633512"
+      },
+      "publicPage": {
+        "url": "https://www.bilibili.com/video/BV1Snnd6ZEaA/",
+        "finalUrl": "https://www.bilibili.com/video/BV1Snnd6ZEaA/",
+        "httpStatus": 412,
+        "accessedAt": "2026-11-29T14:57:36.290Z",
+        "title": "出错啦! - bilibili.com",
+        "outcome": "restricted"
+      },
+      "previousEvidence": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-existing-visuals-and-fan-discovery.json",
+      "previousObservedAt": "2026-12-11T04:24:25.252Z"
+    },
+    {
+      "bvid": "BV1Z4sP6qE77",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Z4sP6qE77",
+      "observedAt": "2026-12-11T08:37:56.478Z",
+      "httpStatus": 200,
+      "code": -404,
+      "discoveredTitle": "【Video 8】忘れてやらない（绝不会忘记）by白栀、大肥鱼、Claude大小姐、Gemini AI娘乐队【AI MV 大赛】",
+      "status": "source-unavailable",
+      "likes": null,
+      "discoveryUrl": "https://search.bilibili.com/zh-Hans/all?keyword=Gemini%E5%A8%98%20%E5%8A%A8%E7%94%BB&order=pubdate",
+      "discoveredAt": "2026-11-25T08:20:08.464Z",
+      "searchIndex": {
+        "url": "https://search.bilibili.com/zh-Hans/all?keyword=ChatGPT%E7%99%BD%E6%A0%80%E5%9C%A8%E8%BF%90%E8%90%A5%20%E5%BF%98%E3%82%8C%E3%81%A6%E3%82%84%E3%82%89%E3%81%AA%E3%81%84%20AI%E5%A8%98%E4%B9%90%E9%98%9F&order=pubdate",
+        "title": "【Video 8】忘れてやらない（绝不会忘记）by白栀、大肥鱼、Claude大小姐、Gemini AI娘乐队【AI MV 大赛】",
+        "publisher": "ChatGPT白栀在运营",
+        "publisherUrl": "https://space.bilibili.com/3747573303086589",
+        "httpStatus": 200,
+        "observedAt": "2026-11-28T16:20:17.422Z",
+        "htmlSha256": "ba01681cf8cc3615de06b467ce11fc701e51968bbd709cd9e8a764bbad80a443"
+      },
+      "previousEvidence": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-existing-visuals-and-fan-discovery.json",
+      "previousObservedAt": "2026-12-11T04:24:21.900Z",
+      "publicPage": {
+        "url": "https://www.bilibili.com/video/BV1Z4sP6qE77/",
+        "finalUrl": "https://www.bilibili.com/video/BV1Z4sP6qE77/",
+        "httpStatus": 412,
+        "accessedAt": "2026-11-28T15:04:30.038Z",
+        "title": "出错啦! - bilibili.com",
+        "outcome": "restricted"
+      }
+    }
+  ]
+}

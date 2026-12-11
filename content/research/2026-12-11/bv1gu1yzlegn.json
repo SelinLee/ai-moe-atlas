@@ -1,0 +1,47 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Gu1YzLEgn/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:44:39.973Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Gu1YzLEgn",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1Gu1YzLEgn",
+    "title": "【全动态Live2D】最最可爱的大肥鱼桌宠更新啦！哈基米登场！【B站AI创造公开赛】",
+    "owner": {
+      "name": "PalAILab",
+      "mid": 3493109168080921
+    },
+    "pubdate": 1796107188,
+    "duration": 101
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=DeepSeek%20%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E6%80%81%E5%A4%B4%E5%83%8F%E6%A1%8C%E5%AE%A0&order=click",
+    "observedAt": "2026-12-11T09:42:55.358Z",
+    "httpStatus": 200,
+    "htmlSha256": "90ca3bfecdead64016399a800b1ae3886a4a62f79ce03c0a7288d35916d3d69a",
+    "indexedTitle": "【全动态Live2D】最最可爱的大肥鱼桌宠更新啦！哈基米登场！【B站AI创造公开赛】",
+    "indexedPublisher": "PalAILab"
+  },
+  "sourceSha256": "cb576581143d5b82b6823441672530293873f5712333e0b64f1abe1227b275ae",
+  "descriptionSha256": "3b32132ea0d674bc43d15d7a2585476cc9d764de76de25b5b6bacbd53d0ecab4",
+  "verifiedPublicReferences": [
+    {
+      "role": "linked-project-documentation",
+      "title": "Pal AI Lab · Coopanion",
+      "url": "https://github.com/Pal-AI-Lab/Coopanion/blob/5ac91144b1f1d2aeca2f0a79972d65fa2d4f2c03/README_zh.md"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/876fdc5b1ea9a1cc41c325f1be435c4326c60b28.jpg",
+    "observedAt": "2026-12-11T09:44:40.923Z",
+    "httpStatus": 200,
+    "width": 1672,
+    "height": 940,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 247788,
+    "sha256": "47b09f1cd7b7258d47f3e3cd6d7c37b274ebf6cb1aa4ca6404b0f365bc044c2c"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

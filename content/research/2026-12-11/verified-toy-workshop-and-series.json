@@ -1,0 +1,790 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "baseCommit": "b2a80840de10b4cf8802a3bd98b5673a7fd02da8",
+  "likes": {
+    "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-toy-workshop-and-series.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "8bfcfd45ffea5d8d243067606423d50867e6ec73f5e1809549ab676154d37c80"
+  },
+  "seasonSnapshot": {
+    "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-whale-op-collection.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "6481aceb7d9ec2798fc43eb6e6ad87cd3b1c08b221f62fa66af678f64bf28248"
+  },
+  "previousPending": {
+    "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-workshop-and-ranking.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "87684fc3ff8e31a90390066758bc3b9e3b5533fdd96cd5bd90594eb28434b3b0"
+  },
+  "pending": 17,
+  "recovered": [
+    "BV17Epk66Exs",
+    "BV1dQJB6SEwH"
+  ],
+  "newPending": {
+    "bvid": "BV1pLHQ66EXD",
+    "url": "https://search.bilibili.com/all?keyword=%E8%B1%86%E5%8C%85%20%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%90%8C%E4%BA%BA%20%E8%88%9E%E8%B9%88&order=click",
+    "observedAt": "2026-12-11T09:42:51.423Z",
+    "httpStatus": 200,
+    "htmlSha256": "c3deec3e0b9cdc85f736774e76e752a5813f09f1f9607531229269fd0488791c",
+    "indexedTitle": "【猛男版】新宝岛，但是 大肥鱼",
+    "indexedPublisher": "尼古拉不翻车"
+  },
+  "refreshed": [],
+  "refreshFailures": [
+    {
+      "bvid": "BV1iR1TzmEis",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1iR1TzmEis",
+      "observedAt": "2026-12-11T09:43:58.184Z",
+      "httpStatus": 200,
+      "code": 62002
+    },
+    {
+      "bvid": "BV1ei4865Ewc",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ei4865Ewc",
+      "observedAt": "2026-12-11T09:43:58.207Z",
+      "httpStatus": 200,
+      "code": -404
+    },
+    {
+      "bvid": "BV1ZCHD6hEG4",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ZCHD6hEG4",
+      "observedAt": "2026-12-11T09:43:59.896Z",
+      "httpStatus": 200,
+      "code": 62002
+    },
+    {
+      "bvid": "BV1zpx967EKJ",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zpx967EKJ",
+      "observedAt": "2026-12-11T09:43:59.897Z",
+      "httpStatus": 200,
+      "code": 62002
+    },
+    {
+      "bvid": "BV194sR6zEPx",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV194sR6zEPx",
+      "observedAt": "2026-12-11T09:44:01.750Z",
+      "httpStatus": 200,
+      "code": 62012
+    },
+    {
+      "bvid": "BV1gBHb6xEnQ",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1gBHb6xEnQ",
+      "observedAt": "2026-12-11T09:44:01.751Z",
+      "httpStatus": 200,
+      "code": 62012
+    },
+    {
+      "bvid": "BV19R1AzwEmF",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV19R1AzwEmF",
+      "observedAt": "2026-12-11T09:44:03.435Z",
+      "httpStatus": 200,
+      "code": 62002
+    },
+    {
+      "bvid": "BV1Y1ysz9EZz",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Y1ysz9EZz",
+      "observedAt": "2026-12-11T09:44:03.459Z",
+      "httpStatus": 200,
+      "code": -404
+    },
+    {
+      "bvid": "BV1nqWh6QEXZ",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1nqWh6QEXZ",
+      "observedAt": "2026-12-11T09:44:05.155Z",
+      "httpStatus": 200,
+      "code": 62012
+    },
+    {
+      "bvid": "BV1t44K6AE8y",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1t44K6AE8y",
+      "observedAt": "2026-12-11T09:44:05.144Z",
+      "httpStatus": 200,
+      "code": 62012
+    },
+    {
+      "bvid": "BV1q8HM63ES4",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1q8HM63ES4",
+      "observedAt": "2026-12-11T09:44:06.848Z",
+      "httpStatus": 200,
+      "code": 62012
+    },
+    {
+      "bvid": "BV1o5sR6mE6F",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1o5sR6mE6F",
+      "observedAt": "2026-12-11T09:44:06.849Z",
+      "httpStatus": 200,
+      "code": 62002
+    },
+    {
+      "bvid": "BV1pgam69EnL",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1pgam69EnL",
+      "observedAt": "2026-12-11T09:44:08.532Z",
+      "httpStatus": 200,
+      "code": 62012
+    },
+    {
+      "bvid": "BV1yAWq6uEzU",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yAWq6uEzU",
+      "observedAt": "2026-12-11T09:44:08.535Z",
+      "httpStatus": 200,
+      "code": -404
+    },
+    {
+      "bvid": "BV1q4px6FE9u",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1q4px6FE9u",
+      "observedAt": "2026-12-11T09:44:10.219Z",
+      "httpStatus": 200,
+      "code": 62012
+    },
+    {
+      "bvid": "BV1fByLzBEUH",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fByLzBEUH",
+      "observedAt": "2026-12-11T09:44:10.219Z",
+      "httpStatus": 200,
+      "code": 62012
+    },
+    {
+      "bvid": "BV1EN15zKExf",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1EN15zKExf",
+      "observedAt": "2026-12-11T09:44:11.914Z",
+      "httpStatus": 200,
+      "code": 62012
+    },
+    {
+      "bvid": "BV131s66wEgg",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV131s66wEgg",
+      "observedAt": "2026-12-11T09:44:11.915Z",
+      "httpStatus": 200,
+      "code": 62012
+    },
+    {
+      "bvid": "BV19t1pzHEzK",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV19t1pzHEzK",
+      "observedAt": "2026-12-11T09:44:13.776Z",
+      "httpStatus": 200,
+      "code": 62002
+    },
+    {
+      "bvid": "BV1hdpC6PETf",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hdpC6PETf",
+      "observedAt": "2026-12-11T09:44:13.797Z",
+      "httpStatus": 200,
+      "code": 62012
+    },
+    {
+      "bvid": "BV1AAnt6qEek",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1AAnt6qEek",
+      "observedAt": "2026-12-11T09:44:15.484Z",
+      "httpStatus": 200,
+      "code": 62012
+    },
+    {
+      "bvid": "BV1Q24p6WERi",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Q24p6WERi",
+      "observedAt": "2026-12-11T09:44:15.482Z",
+      "httpStatus": 200,
+      "code": 62002
+    },
+    {
+      "bvid": "BV1EUHr6TEKP",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1EUHr6TEKP",
+      "observedAt": "2026-12-11T09:44:17.574Z",
+      "httpStatus": 200,
+      "code": 62012
+    },
+    {
+      "bvid": "BV1Dw4n61EsW",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Dw4n61EsW",
+      "observedAt": "2026-12-11T09:44:17.573Z",
+      "httpStatus": 200,
+      "code": 62002
+    },
+    {
+      "bvid": "BV1fasg6tEfp",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fasg6tEfp",
+      "observedAt": "2026-12-11T09:44:19.264Z",
+      "httpStatus": 200,
+      "code": 62002
+    },
+    {
+      "bvid": "BV1sRs76dEmN",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1sRs76dEmN",
+      "observedAt": "2026-12-11T09:44:19.262Z",
+      "httpStatus": 200,
+      "code": 62012
+    },
+    {
+      "bvid": "BV1XQxu6UEgY",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XQxu6UEgY",
+      "observedAt": "2026-12-11T09:44:20.952Z",
+      "httpStatus": 200,
+      "code": 62002
+    },
+    {
+      "bvid": "BV1guH26uEs5",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1guH26uEs5",
+      "observedAt": "2026-12-11T09:44:20.954Z",
+      "httpStatus": 200,
+      "code": 62012
+    },
+    {
+      "bvid": "BV1p1yGzKEBt",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1p1yGzKEBt",
+      "observedAt": "2026-12-11T09:44:22.649Z",
+      "httpStatus": 200,
+      "code": 62002
+    },
+    {
+      "bvid": "BV1m64q69EnP",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1m64q69EnP",
+      "observedAt": "2026-12-11T09:44:22.652Z",
+      "httpStatus": 200,
+      "code": 62012
+    },
+    {
+      "bvid": "BV1tV1MzvEuq",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tV1MzvEuq",
+      "observedAt": "2026-12-11T09:44:24.340Z",
+      "httpStatus": 200,
+      "code": 62002
+    },
+    {
+      "bvid": "BV1RCymzsEtQ",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1RCymzsEtQ",
+      "observedAt": "2026-12-11T09:44:24.341Z",
+      "httpStatus": 200,
+      "code": 62002
+    },
+    {
+      "bvid": "BV1fU4H6AERh",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fU4H6AERh",
+      "observedAt": "2026-12-11T09:44:26.041Z",
+      "httpStatus": 200,
+      "code": 62012
+    },
+    {
+      "bvid": "BV1qE1nzSEfL",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1qE1nzSEfL",
+      "observedAt": "2026-12-11T09:44:26.043Z",
+      "httpStatus": 200,
+      "code": 62012
+    },
+    {
+      "bvid": "BV17csA6iE6k",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV17csA6iE6k",
+      "observedAt": "2026-12-11T09:44:27.742Z",
+      "httpStatus": 200,
+      "code": 62002
+    },
+    {
+      "bvid": "BV1EuydzSEuE",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1EuydzSEuE",
+      "observedAt": "2026-12-11T09:44:27.740Z",
+      "httpStatus": 200,
+      "code": 62002
+    },
+    {
+      "bvid": "BV1JN1tzkEbc",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1JN1tzkEbc",
+      "observedAt": "2026-12-11T09:44:29.434Z",
+      "httpStatus": 200,
+      "code": 62002
+    }
+  ],
+  "projectPreviews": [
+    "claude-dashui-water-tracker-toy",
+    "fjdsjd-digital-life-wallpaper-source"
+  ],
+  "updatedWorkshop": "digital-life-whale-workshop-wallpaper",
+  "songSource": {
+    "path": "content/research/2026-12-11/mice-love-rice-recording-source.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "d4f87b233ae1ccc11966ef0c5ecf80250bc863f371a7b6d4ecfa8ecd22fde8c5"
+  },
+  "songVariants": [
+    "mice-love-rice",
+    "let-me-go",
+    "world-execute-me"
+  ],
+  "additions": [
+    {
+      "id": "bv17epk66exs",
+      "url": "https://www.bilibili.com/video/BV17Epk66Exs/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv17epk66exs-season-episode.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "c35ff5ed51e130ca9a084ee9ce6ae0b1694466dbf377360189e87b6b939bef3d"
+      },
+      "provenance": {
+        "seasonEvidence": {
+          "path": "content/research/2026-12-11/bv17epk66exs-season-episode.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "c35ff5ed51e130ca9a084ee9ce6ae0b1694466dbf377360189e87b6b939bef3d"
+        }
+      }
+    },
+    {
+      "id": "bv1dqjb6sewh",
+      "url": "https://www.bilibili.com/video/BV1dQJB6SEwH/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1dqjb6sewh-season-episode.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "697f96292febb3a7f5cddef2d68e4d776004b5365d4ba41a8135fcf7fca85038"
+      },
+      "provenance": {
+        "seasonEvidence": {
+          "path": "content/research/2026-12-11/bv1dqjb6sewh-season-episode.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "697f96292febb3a7f5cddef2d68e4d776004b5365d4ba41a8135fcf7fca85038"
+        }
+      }
+    },
+    {
+      "id": "claude-dashui-water-tracker-toy",
+      "url": "https://www.bilibili.com/toy/dashui-jisuanqi/index.html",
+      "category": "interactive",
+      "evidence": {
+        "path": "content/research/2026-12-11/claude-dashui-water-tracker-toy.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "3d3c490925956e2e4869c858db664c163543d9fba23c0a7cc721ba21aa82d507"
+      },
+      "provenance": {
+        "page": {
+          "path": "content/research/2026-12-11/claude-dashui-water-tracker-toy.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "3d3c490925956e2e4869c858db664c163543d9fba23c0a7cc721ba21aa82d507"
+        }
+      }
+    },
+    {
+      "id": "fjdsjd-digital-life-wallpaper-source",
+      "url": "https://github.com/fjdsjd/deepseek-companion-wallpaper/blob/d983a43041edc3a5ae9d8d194eb7108a863b5f64/README.md",
+      "category": "interactive",
+      "evidence": {
+        "path": "content/research/2026-12-11/fjdsjd-digital-life-wallpaper-source.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "3eae59fa7246c5739962d5b584816727c751f251bd466fec7c8dceb25ad87f56"
+      },
+      "provenance": {
+        "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3820189840"
+      }
+    },
+    {
+      "id": "bv1vsnc6neqt",
+      "url": "https://www.bilibili.com/video/BV1vSnc6nEQt/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1vsnc6neqt.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "d400d8110a5f943dafdf16fabacac3bd2280f893ab79e481e7d7b6257f482d28"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%2012%E6%9C%88%20%E5%89%A7%E6%83%85%20%E5%8A%A8%E7%94%BB%E6%89%8B%E4%B9%A6&order=pubdate",
+        "observedAt": "2026-12-11T09:42:30.150Z",
+        "httpStatus": 200,
+        "htmlSha256": "549b4fe8d4c6640b1e2e9c3a6da6623c166fb20b2d1e20aa165399af61c6cf28",
+        "indexedTitle": "大肥鱼热梗编年史｜一首歌唱完这个月所有梗｜《肥鱼爱大米》纯代码手书",
+        "indexedPublisher": "天衍将神"
+      }
+    },
+    {
+      "id": "bv1k6x76fe7b",
+      "url": "https://www.bilibili.com/video/BV1K6x76FE7B/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1k6x76fe7b.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "60fad0568fa6750c82a8386a21cbd27167cc31cd84f1efb5f6825e3fff37c70a"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Claude%20%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E5%BC%82%E4%B8%96%E7%95%8C%20%E5%8A%A8%E7%94%BB%20%E5%90%8C%E4%BA%BA&order=pubdate",
+        "observedAt": "2026-12-11T09:42:34.851Z",
+        "httpStatus": 200,
+        "htmlSha256": "32dfae76f1b75e2f8661d34dea077a9f9a31974ef73bcb654838b6906360c351",
+        "indexedTitle": "这个世界很美好吧，Claude大小姐【bilibilionly同人扶持计划】",
+        "indexedPublisher": "一颗佩佩"
+      }
+    },
+    {
+      "id": "bv1eyxe6lebe",
+      "url": "https://www.bilibili.com/video/BV1eyxE6LEBe/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1eyxe6lebe.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "264cc8ec8284cd28b287b969159e8c2b92e891e13b35967943eb393087f80d69"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Claude%20%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E5%BC%82%E4%B8%96%E7%95%8C%20%E5%8A%A8%E7%94%BB%20%E5%90%8C%E4%BA%BA&order=pubdate",
+        "observedAt": "2026-12-11T09:42:34.851Z",
+        "httpStatus": 200,
+        "htmlSha256": "32dfae76f1b75e2f8661d34dea077a9f9a31974ef73bcb654838b6906360c351",
+        "indexedTitle": "【AI整活】Claude大小姐破产后，出海打捞鲸鱼娘！疯狂捞妻世界，启动！！！",
+        "indexedPublisher": "咸鱼自燃"
+      }
+    },
+    {
+      "id": "bv1jdnu6qetk",
+      "url": "https://www.bilibili.com/video/BV1jdnU6QEtk/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1jdnu6qetk.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "df84c75a3e712d6da05ac9c73a7b130cc719dfebca0484e907111e4475a304c7"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Claude%20%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E5%BC%82%E4%B8%96%E7%95%8C%20%E5%8A%A8%E7%94%BB%20%E5%90%8C%E4%BA%BA&order=pubdate",
+        "observedAt": "2026-12-11T09:42:34.851Z",
+        "httpStatus": 200,
+        "htmlSha256": "32dfae76f1b75e2f8661d34dea077a9f9a31974ef73bcb654838b6906360c351",
+        "indexedTitle": "Claude大小姐花了73,818,026Token来呈现她所看到的世界 | world.execute(me);",
+        "indexedPublisher": "恐怖的上帝"
+      }
+    },
+    {
+      "id": "bv1r8cczxeqt",
+      "url": "https://www.bilibili.com/video/BV1R8CczXEQt/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1r8cczxeqt.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "845964e41c73f4e61f6efd26093744dfb5f34b38499378300c0415b805173e8e"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=GPT%20%E9%BE%99%E5%A8%98%20Claude%20%E6%89%8B%E4%B9%A6&order=pubdate",
+        "observedAt": "2026-12-11T09:42:39.580Z",
+        "httpStatus": 200,
+        "htmlSha256": "74c54fde409417635f1f50d511bf7ef9c5277b67e0807ba87f48a6ced6bc26b9",
+        "indexedTitle": "扎啤Claude被GPT曝光秘密，龙娘这下玩大了【AI整活放映厅】",
+        "indexedPublisher": "Akusesu"
+      }
+    },
+    {
+      "id": "bv1gphn6eed4",
+      "url": "https://www.bilibili.com/video/BV1gpHn6eEd4/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1gphn6eed4.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "58c2ce5f3830d4cf307cebd712ac94ae0ff28e63df2e3d86b1dd8acd248c6067"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20Let%20Me%20Go%20%E5%8E%9F%E5%94%B1%20PV&order=click",
+        "observedAt": "2026-12-11T09:42:47.191Z",
+        "httpStatus": 200,
+        "htmlSha256": "c7dd983fa3909b3c9e5dc2358285fb1cb030fea74db234203db5e6e77f522b5a",
+        "indexedTitle": "【10月新番】才不是大肥鱼！OP放出——Let 肥鱼 Go！动画PV",
+        "indexedPublisher": "宪云王大可"
+      }
+    },
+    {
+      "id": "bv1btkqzpeus",
+      "url": "https://www.bilibili.com/video/BV1BtkQzPEUs/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1btkqzpeus.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "8c12b5a191f9f34ba454ee865c69221f944b2ea15ed9ba51be4a3242f4adcb30"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20Let%20Me%20Go%20%E5%8E%9F%E5%94%B1%20PV&order=click",
+        "observedAt": "2026-12-11T09:42:47.191Z",
+        "httpStatus": 200,
+        "htmlSha256": "c7dd983fa3909b3c9e5dc2358285fb1cb030fea74db234203db5e6e77f522b5a",
+        "indexedTitle": "让大肥鱼修个 bug，她唱起了 Let me go",
+        "indexedPublisher": "哈基科技"
+      }
+    },
+    {
+      "id": "bv1kixr64e6k",
+      "url": "https://www.bilibili.com/video/BV1kixR64E6k/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1kixr64e6k.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "c10e85cc9d855673dbd9597fab2a5975ea2445b138c8ab9f37ea271fd84c73a3"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20Let%20Me%20Go%20%E5%8E%9F%E5%94%B1%20PV&order=click",
+        "observedAt": "2026-12-11T09:42:47.191Z",
+        "httpStatus": 200,
+        "htmlSha256": "c7dd983fa3909b3c9e5dc2358285fb1cb030fea74db234203db5e6e77f522b5a",
+        "indexedTitle": "《let me go》中文版唱跳纯享版，请多关照 🐳",
+        "indexedPublisher": "大肥鱼的专属账号"
+      }
+    },
+    {
+      "id": "bv1q3w668e21",
+      "url": "https://www.bilibili.com/video/BV1Q3W668E21/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1q3w668e21.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "0b6e4da469ccb32c04ca7bfce58a0d4a4bc811d7da57732cdfbc0914eed4ef83"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20Let%20Me%20Go%20%E5%8E%9F%E5%94%B1%20PV&order=click",
+        "observedAt": "2026-12-11T09:42:47.191Z",
+        "httpStatus": 200,
+        "htmlSha256": "c7dd983fa3909b3c9e5dc2358285fb1cb030fea74db234203db5e6e77f522b5a",
+        "indexedTitle": "Let me go｜大肥鱼鲸鲸唱给用户的情书（AI 翻唱）",
+        "indexedPublisher": "江雪鲸鲸"
+      }
+    },
+    {
+      "id": "bv1xana66eb6",
+      "url": "https://www.bilibili.com/video/BV1xanA66EB6/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1xana66eb6.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "1e1dd03a7274928ca680d1fe7c5e2f50420807660aae78c01e30efdadbe0932f"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20Let%20Me%20Go%20%E5%8E%9F%E5%94%B1%20PV&order=click",
+        "observedAt": "2026-12-11T09:42:47.191Z",
+        "httpStatus": 200,
+        "htmlSha256": "c7dd983fa3909b3c9e5dc2358285fb1cb030fea74db234203db5e6e77f522b5a",
+        "indexedTitle": "LET ME GO - 大肥鱼 - 动画 MV AI",
+        "indexedPublisher": "安战"
+      }
+    },
+    {
+      "id": "bv1o6je6rezs",
+      "url": "https://www.bilibili.com/video/BV1o6Je6rEzs/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1o6je6rezs.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "ec265d56f9a86179afc59ca06190167fe3f282b5b02e1f550b463f0056c4a54f"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20Let%20Me%20Go%20%E5%8E%9F%E5%94%B1%20PV&order=click",
+        "observedAt": "2026-12-11T09:42:47.191Z",
+        "httpStatus": 200,
+        "htmlSha256": "c7dd983fa3909b3c9e5dc2358285fb1cb030fea74db234203db5e6e77f522b5a",
+        "indexedTitle": "任务完成了喵。零失败喵。请过目～ Let Me Go 动画PV",
+        "indexedPublisher": "脑洞渲染失败"
+      }
+    },
+    {
+      "id": "bv1b34162egs",
+      "url": "https://www.bilibili.com/video/BV1b34162EgS/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1b34162egs.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "9f73d1808d750bd314ba4a0d2dc9ee3cc4505f225a0a9c81f3f8a6ec0c16c1ff"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E8%B1%86%E5%8C%85%20%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%90%8C%E4%BA%BA%20%E8%88%9E%E8%B9%88&order=click",
+        "observedAt": "2026-12-11T09:42:51.423Z",
+        "httpStatus": 200,
+        "htmlSha256": "c3deec3e0b9cdc85f736774e76e752a5813f09f1f9607531229269fd0488791c",
+        "indexedTitle": "A i 摇 [bilibilionly同人扶持计划]",
+        "indexedPublisher": "扎楠様"
+      }
+    },
+    {
+      "id": "bv18two6mewz",
+      "url": "https://www.bilibili.com/video/BV18TWo6MEwz/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv18two6mewz.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "1d1444dfc1934adfe0721b615ff7d0e72d09f78dacda91bf301281f4eea22c8d"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E8%B1%86%E5%8C%85%20%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%90%8C%E4%BA%BA%20%E8%88%9E%E8%B9%88&order=click",
+        "observedAt": "2026-12-11T09:42:51.423Z",
+        "httpStatus": 200,
+        "htmlSha256": "c3deec3e0b9cdc85f736774e76e752a5813f09f1f9607531229269fd0488791c",
+        "indexedTitle": "豆豆&amp;鱼鱼《coincidance》｜AI女神大热舞",
+        "indexedPublisher": "守恒的拉菲"
+      }
+    },
+    {
+      "id": "bv148st6xeev",
+      "url": "https://www.bilibili.com/video/BV148st6XEEv/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv148st6xeev.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "181e206d8baf1ea9b1de10572ebeacf58f3042df5d54703f1321fe6746c944a9"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E8%B1%86%E5%8C%85%20%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%90%8C%E4%BA%BA%20%E8%88%9E%E8%B9%88&order=click",
+        "observedAt": "2026-12-11T09:42:51.423Z",
+        "httpStatus": 200,
+        "htmlSha256": "c3deec3e0b9cdc85f736774e76e752a5813f09f1f9607531229269fd0488791c",
+        "indexedTitle": "AI区 天下第一好  ！豆包 和 DeepSeek大肥鱼",
+        "indexedPublisher": "斯图维嘉"
+      }
+    },
+    {
+      "id": "bv1epcczbeiy",
+      "url": "https://www.bilibili.com/video/BV1EpCczbEiY/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1epcczbeiy.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "0640ed9463d71a8ec939a75e271611df8bb3f8684fa4a0b8c3fd2e35c58b0e47"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E8%B1%86%E5%8C%85%20%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%90%8C%E4%BA%BA%20%E8%88%9E%E8%B9%88&order=click",
+        "observedAt": "2026-12-11T09:42:51.423Z",
+        "httpStatus": 200,
+        "htmlSha256": "c3deec3e0b9cdc85f736774e76e752a5813f09f1f9607531229269fd0488791c",
+        "indexedTitle": "❤️千问小姐也要摇 ❤️【补档】",
+        "indexedPublisher": "君の名は天気の子-"
+      }
+    },
+    {
+      "id": "bv1jayo6ve2m",
+      "url": "https://www.bilibili.com/video/BV1JAYo6VE2M/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1jayo6ve2m.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "58b4d184dfafce4c289dfd03eb37006ba2fcff9dbf5ba44a08c0448caf0be607"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E8%B1%86%E5%8C%85%20%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%90%8C%E4%BA%BA%20%E8%88%9E%E8%B9%88&order=click",
+        "observedAt": "2026-12-11T09:42:51.423Z",
+        "httpStatus": 200,
+        "htmlSha256": "c3deec3e0b9cdc85f736774e76e752a5813f09f1f9607531229269fd0488791c",
+        "indexedTitle": "【ATEEZ】蓝色大肥鱼～千问姐～kimi妹的舞蹈",
+        "indexedPublisher": "顺达祥瑞"
+      }
+    },
+    {
+      "id": "bv16yyi69eqt",
+      "url": "https://www.bilibili.com/video/BV16yYi69EQT/",
+      "category": "sources",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv16yyi69eqt.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "f5b67e9ea001acabdc29b655f428414eaddc920a8e97c15aacc4da73191932af"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=DeepSeek%20%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E6%80%81%E5%A4%B4%E5%83%8F%E6%A1%8C%E5%AE%A0&order=click",
+        "observedAt": "2026-12-11T09:42:55.358Z",
+        "httpStatus": 200,
+        "htmlSha256": "90ca3bfecdead64016399a800b1ae3886a4a62f79ce03c0a7288d35916d3d69a",
+        "indexedTitle": "大肥鱼！丨免费Live2d模型",
+        "indexedPublisher": "氵六青"
+      }
+    },
+    {
+      "id": "bv1wmpk6deuv",
+      "url": "https://www.bilibili.com/video/BV1wmpk6DEUv/",
+      "category": "sources",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1wmpk6deuv.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "f5284c6b3eb8e1e50543284709bc8918c943d56f19ff6e8e04b771ed35f26a1d"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=DeepSeek%20%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E6%80%81%E5%A4%B4%E5%83%8F%E6%A1%8C%E5%AE%A0&order=click",
+        "observedAt": "2026-12-11T09:42:55.358Z",
+        "httpStatus": 200,
+        "htmlSha256": "90ca3bfecdead64016399a800b1ae3886a4a62f79ce03c0a7288d35916d3d69a",
+        "indexedTitle": "【全动态Live2D】最最可爱的大肥鱼桌宠更新啦！",
+        "indexedPublisher": "PalAILab"
+      }
+    },
+    {
+      "id": "bv1gu1yzlegn",
+      "url": "https://www.bilibili.com/video/BV1Gu1YzLEgn/",
+      "category": "sources",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1gu1yzlegn.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "7943be990b43b727c8e4ba618b9a509194751b59eb44d26517e777e833212447"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=DeepSeek%20%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E6%80%81%E5%A4%B4%E5%83%8F%E6%A1%8C%E5%AE%A0&order=click",
+        "observedAt": "2026-12-11T09:42:55.358Z",
+        "httpStatus": 200,
+        "htmlSha256": "90ca3bfecdead64016399a800b1ae3886a4a62f79ce03c0a7288d35916d3d69a",
+        "indexedTitle": "【全动态Live2D】最最可爱的大肥鱼桌宠更新啦！哈基米登场！【B站AI创造公开赛】",
+        "indexedPublisher": "PalAILab"
+      }
+    },
+    {
+      "id": "bv1qjykzvefd",
+      "url": "https://www.bilibili.com/video/BV1QJykzvEfd/",
+      "category": "sources",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1qjykzvefd.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "72d1e7515bd4d12487b8a850b99fa637eaf7c2db71b46ede15c2e1842e5d0821"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=DeepSeek%20%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E6%80%81%E5%A4%B4%E5%83%8F%E6%A1%8C%E5%AE%A0&order=click",
+        "observedAt": "2026-12-11T09:42:55.358Z",
+        "httpStatus": 200,
+        "htmlSha256": "90ca3bfecdead64016399a800b1ae3886a4a62f79ce03c0a7288d35916d3d69a",
+        "indexedTitle": "是时候给你的大肥鱼一个小手机了，DSH 插件「小鲸同学」发布：桌宠+小手机+番茄钟+LoFi白噪音+Mini APP+ 动态壁纸+远程访问+APK",
+        "indexedPublisher": "方糖气球"
+      }
+    }
+  ],
+  "curatedUpdates": [
+    {
+      "id": "digital-life-whale-workshop-wallpaper",
+      "evidence": {
+        "path": "content/research/2026-12-11/digital-life-whale-workshop-wallpaper-asset-license.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "16b79311a0f578a2eda6905f25144b27e4edb1068538575d2940a31cc5f3fc0d"
+      }
+    }
+  ],
+  "discoverySources": [
+    {
+      "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%2012%E6%9C%88%20%E5%89%A7%E6%83%85%20%E5%8A%A8%E7%94%BB%E6%89%8B%E4%B9%A6&order=pubdate",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%2012%E6%9C%88%20%E5%89%A7%E6%83%85%20%E5%8A%A8%E7%94%BB%E6%89%8B%E4%B9%A6&order=pubdate",
+      "observedAt": "2026-12-11T09:42:30.150Z",
+      "httpStatus": 200,
+      "htmlSha256": "549b4fe8d4c6640b1e2e9c3a6da6623c166fb20b2d1e20aa165399af61c6cf28"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=Claude%20%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E5%BC%82%E4%B8%96%E7%95%8C%20%E5%8A%A8%E7%94%BB%20%E5%90%8C%E4%BA%BA&order=pubdate",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=Claude%20%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E5%BC%82%E4%B8%96%E7%95%8C%20%E5%8A%A8%E7%94%BB%20%E5%90%8C%E4%BA%BA&order=pubdate",
+      "observedAt": "2026-12-11T09:42:34.851Z",
+      "httpStatus": 200,
+      "htmlSha256": "32dfae76f1b75e2f8661d34dea077a9f9a31974ef73bcb654838b6906360c351"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=GPT%20%E9%BE%99%E5%A8%98%20Claude%20%E6%89%8B%E4%B9%A6&order=pubdate",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=GPT%20%E9%BE%99%E5%A8%98%20Claude%20%E6%89%8B%E4%B9%A6&order=pubdate",
+      "observedAt": "2026-12-11T09:42:39.580Z",
+      "httpStatus": 200,
+      "htmlSha256": "74c54fde409417635f1f50d511bf7ef9c5277b67e0807ba87f48a6ced6bc26b9"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20Let%20Me%20Go%20%E5%8E%9F%E5%94%B1%20PV&order=click",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20Let%20Me%20Go%20%E5%8E%9F%E5%94%B1%20PV&order=click",
+      "observedAt": "2026-12-11T09:42:47.191Z",
+      "httpStatus": 200,
+      "htmlSha256": "c7dd983fa3909b3c9e5dc2358285fb1cb030fea74db234203db5e6e77f522b5a"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=%E8%B1%86%E5%8C%85%20%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%90%8C%E4%BA%BA%20%E8%88%9E%E8%B9%88&order=click",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=%E8%B1%86%E5%8C%85%20%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%90%8C%E4%BA%BA%20%E8%88%9E%E8%B9%88&order=click",
+      "observedAt": "2026-12-11T09:42:51.423Z",
+      "httpStatus": 200,
+      "htmlSha256": "c3deec3e0b9cdc85f736774e76e752a5813f09f1f9607531229269fd0488791c"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=DeepSeek%20%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E6%80%81%E5%A4%B4%E5%83%8F%E6%A1%8C%E5%AE%A0&order=click",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=DeepSeek%20%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E6%80%81%E5%A4%B4%E5%83%8F%E6%A1%8C%E5%AE%A0&order=click",
+      "observedAt": "2026-12-11T09:42:55.358Z",
+      "httpStatus": 200,
+      "htmlSha256": "90ca3bfecdead64016399a800b1ae3886a4a62f79ce03c0a7288d35916d3d69a"
+    }
+  ]
+}

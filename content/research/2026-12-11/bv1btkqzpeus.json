@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1BtkQzPEUs/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:44:22.234Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1BtkQzPEUs",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1BtkQzPEUs",
+    "title": "让大肥鱼修个 bug，她唱起了 Let me go",
+    "owner": {
+      "name": "哈基科技",
+      "mid": 3707062397700195
+    },
+    "pubdate": 1796646881,
+    "duration": 40
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20Let%20Me%20Go%20%E5%8E%9F%E5%94%B1%20PV&order=click",
+    "observedAt": "2026-12-11T09:42:47.191Z",
+    "httpStatus": 200,
+    "htmlSha256": "c7dd983fa3909b3c9e5dc2358285fb1cb030fea74db234203db5e6e77f522b5a",
+    "indexedTitle": "让大肥鱼修个 bug，她唱起了 Let me go",
+    "indexedPublisher": "哈基科技"
+  },
+  "sourceSha256": "d131fe61ae1e113824e0b0d8727984bff1cb385ff6bfe99ad1ba0850865848dd",
+  "descriptionSha256": "6d9c5b649057da887c6e7fe290f6de41cbf3e5cfec27a32ce300940f8b88575c",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/fa3c6c02850acf4fca94dd04bcceee9459e9971f.jpg",
+    "observedAt": "2026-12-11T09:44:22.689Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 200157,
+    "sha256": "5052bc57f380fc7d9d17fd40bc19af9ade0d54f939e2137b9085ea8e26270de9"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

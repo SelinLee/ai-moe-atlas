@@ -1,0 +1,54 @@
+{
+  "url": "https://www.bilibili.com/video/BV1R8CczXEQt/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:44:18.159Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1R8CczXEQt",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1R8CczXEQt",
+    "title": "扎啤Claude被GPT曝光秘密，龙娘这下玩大了【AI整活放映厅】",
+    "owner": {
+      "name": "Akusesu",
+      "mid": 60387457
+    },
+    "pubdate": 1796724300,
+    "duration": 29
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=GPT%20%E9%BE%99%E5%A8%98%20Claude%20%E6%89%8B%E4%B9%A6&order=pubdate",
+    "observedAt": "2026-12-11T09:42:39.580Z",
+    "httpStatus": 200,
+    "htmlSha256": "74c54fde409417635f1f50d511bf7ef9c5277b67e0807ba87f48a6ced6bc26b9",
+    "indexedTitle": "扎啤Claude被GPT曝光秘密，龙娘这下玩大了【AI整活放映厅】",
+    "indexedPublisher": "Akusesu"
+  },
+  "sourceSha256": "0e531db94fb0a354669ab96dafda4ce4b9667fa55480a2f28e7cbfb0b8c850ac",
+  "descriptionSha256": "e4910b5d0c04d2775a2e0ceb90bb0beaf5f922a488e6faab29407010d5a8c6c0",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    },
+    {
+      "publisherId": 23315338,
+      "name": "这个刀子真甜"
+    },
+    {
+      "publisherId": 38731235,
+      "name": "沉默寡言佰佰佰"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/1695b51daedccf497185b084d6fadfcf7137af9c.jpg",
+    "observedAt": "2026-12-11T09:44:18.568Z",
+    "httpStatus": 200,
+    "width": 1344,
+    "height": 756,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 195003,
+    "sha256": "718782c271769a163a30c59b12b7d9e9f041cdbfdadd14e1f5affdc9dde1efbc"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

@@ -1,0 +1,46 @@
+{
+  "url": "https://www.bilibili.com/video/BV1o6Je6rEzs/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:44:28.050Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1o6Je6rEzs",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1o6Je6rEzs",
+    "title": "任务完成了喵。零失败喵。请过目～ Let Me Go 动画PV",
+    "owner": {
+      "name": "脑洞渲染失败",
+      "mid": 34800877
+    },
+    "pubdate": 1792224522,
+    "duration": 125
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20Let%20Me%20Go%20%E5%8E%9F%E5%94%B1%20PV&order=click",
+    "observedAt": "2026-12-11T09:42:47.191Z",
+    "httpStatus": 200,
+    "htmlSha256": "c7dd983fa3909b3c9e5dc2358285fb1cb030fea74db234203db5e6e77f522b5a",
+    "indexedTitle": "任务完成了喵。零失败喵。请过目～ Let Me Go 动画PV",
+    "indexedPublisher": "脑洞渲染失败"
+  },
+  "sourceSha256": "76327ea226578cded5adf01e0cbf4420ae1d95f672f3355238b15d24f1975629",
+  "descriptionSha256": "c62343841ff8286eb9410f6113ca350b3d9f4f4ec3b4b6d324647ea2dfa760f7",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 6992634,
+      "name": "西西弗斯的风车"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/5282bd0653b5d2581b3bd677b473b86bdfbec305.jpg",
+    "observedAt": "2026-12-11T09:44:28.568Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 441705,
+    "sha256": "5b61c52acbbf6efa9a36d7e5caff01561c1d6719a09c9c1a8d3f1a47e9f3b984"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

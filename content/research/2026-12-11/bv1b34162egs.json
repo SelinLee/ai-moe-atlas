@@ -1,0 +1,46 @@
+{
+  "url": "https://www.bilibili.com/video/BV1b34162EgS/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:44:30.423Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1b34162EgS",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1b34162EgS",
+    "title": "A i 摇 [bilibilionly同人扶持计划]",
+    "owner": {
+      "name": "扎楠様",
+      "mid": 2736325
+    },
+    "pubdate": 1788015957,
+    "duration": 58
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E8%B1%86%E5%8C%85%20%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%90%8C%E4%BA%BA%20%E8%88%9E%E8%B9%88&order=click",
+    "observedAt": "2026-12-11T09:42:51.423Z",
+    "httpStatus": 200,
+    "htmlSha256": "c3deec3e0b9cdc85f736774e76e752a5813f09f1f9607531229269fd0488791c",
+    "indexedTitle": "A i 摇 [bilibilionly同人扶持计划]",
+    "indexedPublisher": "扎楠様"
+  },
+  "sourceSha256": "c5b2061ac24b4175cc4c1f1e6eae6d223db3d50c9b7eae3c68cfe261682b5b71",
+  "descriptionSha256": "33f1d0db9c0262ff4d0336a3d9e72a1de505dcb2aec93cf3d147b969d41126f4",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/96e38a1164d1f816683df424758798a120ced066.jpg",
+    "observedAt": "2026-12-11T09:44:31.217Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 151948,
+    "sha256": "75a14571d7f44d60288ffb80d2436726167b8ae63b209bd62c538b29f0b1d588"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

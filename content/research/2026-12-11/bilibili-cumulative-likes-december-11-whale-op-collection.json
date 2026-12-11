@@ -1,0 +1,44 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "contextUrl": "https://www.bilibili.com/zh-Hans",
+  "contextHttpStatus": 200,
+  "capturedAt": "2026-12-11T09:27:51.600Z",
+  "metric": "total-likes",
+  "source": "bilibili-season-view-api",
+  "field": "data.ugc_season.sections[].episodes[].arc.stat.like",
+  "scope": "selected-catalog-and-candidates",
+  "videos": [
+    {
+      "bvid": "BV17Epk66Exs",
+      "sourceVideoBvid": "BV1Texs67EKa",
+      "seasonId": 9281783,
+      "responseSha256": "60c522fab2f1ccc546ed0363aa82ca8a81a0e8edcd1abb3689efb0649f5c5479",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Texs67EKa",
+      "observedAt": "2026-12-11T09:27:51.600Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "【十 月 古 番】鲸 音 少 女 OP （鲸都动漫出品）",
+      "publisher": "hihihihi202",
+      "publisherId": 3546568969947566,
+      "publicationDate": "2026-10-14",
+      "pubdate": 1791946295,
+      "likes": 417
+    },
+    {
+      "bvid": "BV1dQJB6SEwH",
+      "sourceVideoBvid": "BV1Texs67EKa",
+      "seasonId": 9281783,
+      "responseSha256": "60c522fab2f1ccc546ed0363aa82ca8a81a0e8edcd1abb3689efb0649f5c5479",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Texs67EKa",
+      "observedAt": "2026-12-11T09:27:51.600Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "【上古老番】五 等 分 の AI （鲸子制作委员会）",
+      "publisher": "hihihihi202",
+      "publisherId": 3546568969947566,
+      "publicationDate": "2026-10-17",
+      "pubdate": 1792248094,
+      "likes": 102
+    }
+  ]
+}

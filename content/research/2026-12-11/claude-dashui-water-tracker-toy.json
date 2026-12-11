@@ -1,0 +1,22 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/toy/dashui-jisuanqi/index.html",
+  "accessedAt": "2026-12-11T09:43:57.438Z",
+  "httpStatus": 200,
+  "title": "大水计算器",
+  "publisher": "Claude大小姐在B站",
+  "publisherId": 3690999140321293,
+  "toyId": "54045154746368",
+  "htmlSha256": "44c17359f50e798100eaf5267e802e66ff7afb8d7b16e2fa3c22d53bfd158e3c",
+  "demo": {
+    "url": "https://www.bilibili.com/video/BV1cTW26tEBX/",
+    "bvid": "BV1cTW26tEBX",
+    "evidence": {
+      "path": "content/research/2026-12-11/bv1ctw26tebx.json",
+      "kind": "browser-metadata-extract",
+      "sha256": "88829a458631ca817151d083660c4a7df55b66d55418297942b7a7eea77e95fe"
+    },
+    "descriptionSha256": "040a7e7f55b5c0b23bd02f27a317768b1897e241c022c74ad3cad374fefc4985"
+  },
+  "scope": "The Toy page bootstrap identifies the same uploader as the linked original video. The game page declares the same publisher icon in two interface locations."
+}

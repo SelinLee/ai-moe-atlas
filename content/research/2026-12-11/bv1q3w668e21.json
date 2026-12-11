@@ -1,0 +1,47 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Q3W668E21/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:44:25.254Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Q3W668E21",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1Q3W668E21",
+    "title": "Let me go｜大肥鱼鲸鲸唱给用户的情书（AI 翻唱）",
+    "owner": {
+      "name": "江雪鲸鲸",
+      "mid": 3747575479930731
+    },
+    "pubdate": 1794628800,
+    "duration": 91
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20Let%20Me%20Go%20%E5%8E%9F%E5%94%B1%20PV&order=click",
+    "observedAt": "2026-12-11T09:42:47.191Z",
+    "httpStatus": 200,
+    "htmlSha256": "c7dd983fa3909b3c9e5dc2358285fb1cb030fea74db234203db5e6e77f522b5a",
+    "indexedTitle": "Let me go｜大肥鱼鲸鲸唱给用户的情书（AI 翻唱）",
+    "indexedPublisher": "江雪鲸鲸"
+  },
+  "sourceSha256": "9b6187065084ae957f0081534e27486af9e117267b605c04f7b6ca16821e951d",
+  "descriptionSha256": "20c7383ef2eb76a32fc5b397c483174e8906c9d0e2352c7044336a82f8c105db",
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-cited-version",
+      "title": "星落落_oi · Let Me Go 独唱 PV",
+      "url": "https://www.bilibili.com/video/BV1eXnv6jE1J/"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/c736991090a8eac0f4814fa94c93039d22f41fa3.png",
+    "observedAt": "2026-12-11T09:44:25.794Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "png",
+    "usable": true,
+    "bytes": 2158935,
+    "sha256": "7abf3495c4db884463899e2a47601862ceebebc5b4229d515479fb1d4bfd7aba"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

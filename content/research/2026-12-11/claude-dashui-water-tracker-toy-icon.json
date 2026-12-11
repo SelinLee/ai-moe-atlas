@@ -1,0 +1,56 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "claude-dashui-water-tracker-toy",
+      "publication": "https://www.bilibili.com/toy/dashui-jisuanqi/index.html",
+      "publisher": "Claude大小姐在B站",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-11/claude-dashui-water-tracker-toy.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "3d3c490925956e2e4869c858db664c163543d9fba23c0a7cc721ba21aa82d507"
+      },
+      "kind": "bilibili-toy-icon",
+      "sourceUrl": "https://www.bilibili.com/toy/dashui-jisuanqi/index.html",
+      "sourceRole": "project-publication",
+      "document": {
+        "url": "https://www.bilibili.com/toy/dashui-jisuanqi/index.html",
+        "finalUrl": "https://www.bilibili.com/toy/dashui-jisuanqi/index.html",
+        "httpStatus": 200,
+        "observedAt": "2026-12-11T09:43:57.438Z",
+        "sha256": "44c17359f50e798100eaf5267e802e66ff7afb8d7b16e2fa3c22d53bfd158e3c",
+        "title": "大水计算器",
+        "toyId": "54045154746368",
+        "publisherId": 3690999140321293
+      },
+      "declaration": {
+        "selector": ".toy-rail__icon",
+        "url": "https://i0.hdslb.com/bfs/static/toy/app/dashui-jisuanqi/icon_45884_upload.png",
+        "secondSelector": ".toy-toyrow__icon",
+        "secondUrl": "https://i0.hdslb.com/bfs/static/toy/app/dashui-jisuanqi/icon_45884_upload.png",
+        "statement": "window.__TOY_META__={toy_id:54045154746368,author_mid:3690999140321293};"
+      },
+      "image": {
+        "url": "https://i0.hdslb.com/bfs/static/toy/app/dashui-jisuanqi/icon_45884_upload.png",
+        "finalUrl": "https://i0.hdslb.com/bfs/static/toy/app/dashui-jisuanqi/icon_45884_upload.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-11T09:44:05.534Z",
+        "sha256": "c4769aee1ee4df2a9f2aa3a8cba8f2dfec8b7302988b0354536ca312ab82e1bf",
+        "bytes": 121533,
+        "format": "png",
+        "width": 500,
+        "height": 500
+      },
+      "demo": {
+        "url": "https://www.bilibili.com/video/BV1cTW26tEBX/",
+        "bvid": "BV1cTW26tEBX",
+        "evidence": {
+          "path": "content/research/2026-12-11/bv1ctw26tebx.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "88829a458631ca817151d083660c4a7df55b66d55418297942b7a7eea77e95fe"
+        }
+      }
+    }
+  ]
+}

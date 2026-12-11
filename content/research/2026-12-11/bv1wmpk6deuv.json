@@ -1,0 +1,47 @@
+{
+  "url": "https://www.bilibili.com/video/BV1wmpk6DEUv/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:44:39.963Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wmpk6DEUv",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1wmpk6DEUv",
+    "title": "【全动态Live2D】最最可爱的大肥鱼桌宠更新啦！",
+    "owner": {
+      "name": "PalAILab",
+      "mid": 3493109168080921
+    },
+    "pubdate": 1791950400,
+    "duration": 101
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=DeepSeek%20%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E6%80%81%E5%A4%B4%E5%83%8F%E6%A1%8C%E5%AE%A0&order=click",
+    "observedAt": "2026-12-11T09:42:55.358Z",
+    "httpStatus": 200,
+    "htmlSha256": "90ca3bfecdead64016399a800b1ae3886a4a62f79ce03c0a7288d35916d3d69a",
+    "indexedTitle": "【全动态Live2D】最最可爱的大肥鱼桌宠更新啦！",
+    "indexedPublisher": "PalAILab"
+  },
+  "sourceSha256": "491b449d91a2e4db865d6e31904048789cc2abc011972eed7cf9429c65e8faf2",
+  "descriptionSha256": "3b32132ea0d674bc43d15d7a2585476cc9d764de76de25b5b6bacbd53d0ecab4",
+  "verifiedPublicReferences": [
+    {
+      "role": "linked-project-documentation",
+      "title": "Pal AI Lab · Coopanion",
+      "url": "https://github.com/Pal-AI-Lab/Coopanion/blob/5ac91144b1f1d2aeca2f0a79972d65fa2d4f2c03/README_zh.md"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/1aa0f84fda77ebf43f86bfd2b377ea24e9ae9390.jpg",
+    "observedAt": "2026-12-11T09:44:40.584Z",
+    "httpStatus": 200,
+    "width": 1672,
+    "height": 940,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 223997,
+    "sha256": "032887493c08d51e25692ea6973a0663e3ccdf1b4e0b5cf044d0d9a94040d18b"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

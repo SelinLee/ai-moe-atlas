@@ -43,6 +43,7 @@ const projectPreviewLabels = {
   'collection-video-cover': 'collectionVideoCover',
   'bilibili-season-cover': 'seasonCover',
   'bilibili-demo': 'demoCover',
+  'bilibili-toy-icon': 'projectIcon',
   'official-website': 'projectPreview',
   'itch-page': 'projectCover',
   'github-readme-image': 'projectPreview',

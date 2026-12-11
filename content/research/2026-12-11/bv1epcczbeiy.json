@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1EpCczbEiY/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:44:33.687Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1EpCczbEiY",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1EpCczbEiY",
+    "title": "❤️千问小姐也要摇 ❤️【补档】",
+    "owner": {
+      "name": "君の名は天気の子-",
+      "mid": 372106323
+    },
+    "pubdate": 1796720060,
+    "duration": 42
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E8%B1%86%E5%8C%85%20%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%90%8C%E4%BA%BA%20%E8%88%9E%E8%B9%88&order=click",
+    "observedAt": "2026-12-11T09:42:51.423Z",
+    "httpStatus": 200,
+    "htmlSha256": "c3deec3e0b9cdc85f736774e76e752a5813f09f1f9607531229269fd0488791c",
+    "indexedTitle": "❤️千问小姐也要摇 ❤️【补档】",
+    "indexedPublisher": "君の名は天気の子-"
+  },
+  "sourceSha256": "4156a1c72ab49d82baa5ca687dc7de6392342998a7abfa8faf3c1371c60e3b01",
+  "descriptionSha256": "5f857a1a7be8402cab51fa069a24fc8c87d2e42b023c466d7c8e789e6bee99d1",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/ae2b36a02e560d95cfb501ff84c747fc69fa8f49.jpg",
+    "observedAt": "2026-12-11T09:44:34.692Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 187171,
+    "sha256": "c5598ba23b8caaf5f7c64e1a21dcac3f0f016f89d9080a7ca3dbd34c918de9a7"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

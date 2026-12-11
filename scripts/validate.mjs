@@ -1261,6 +1261,31 @@ async function matchesProjectPublication(cover, record) {
       /^https:\/\/assets\.st-note\.com\/production\/uploads\/images\/\d+\/picture_pc_[a-f0-9]+\.gif$/.test(cover.imageUrl);
   }
 
+  if (cover.sourceKind==='bilibili-toy-icon') {
+    const slug=record.url.match(/^https:\/\/www\.bilibili\.com\/toy\/([a-z0-9]+(?:-[a-z0-9]+)*)\/index\.html$/)?.[1];
+    const {document,image,declaration,demo}=source;
+    const video=recordsByUrl.get(demo?.url);
+    if (!slug || cover.sourceRole!=='project-publication' || record.usage!=='source-only' ||
+        source.id!==record.id || source.earlierEvidence?.path!==record.evidence.path ||
+        source.earlierEvidence.sha256!==record.evidence.sha256 ||
+        document.url!==record.url || document.finalUrl!==record.url || document.title!==cover.title ||
+        document.httpStatus!==cover.httpStatus || document.observedAt!==cover.observedAt ||
+        !/^[1-9]\d*$/.test(document.toyId) || !Number.isSafeInteger(document.publisherId) || document.publisherId<=0 ||
+        declaration?.selector!=='.toy-rail__icon' || declaration.secondSelector!=='.toy-toyrow__icon' ||
+        declaration.statement!==`window.__TOY_META__={toy_id:${document.toyId},author_mid:${document.publisherId}};` ||
+        declaration.url!==cover.imageUrl || declaration.secondUrl!==cover.imageUrl ||
+        !cover.imageUrl.startsWith(`https://i0.hdslb.com/bfs/static/toy/app/${slug}/`) ||
+        !/^icon_[1-9]\d*_upload\.png$/.test(cover.imageUrl.split('/').at(-1)) ||
+        image.finalUrl!==cover.imageUrl || image.httpStatus!==cover.imageHttpStatus || image.observedAt!==cover.imageObservedAt ||
+        image.width!==cover.width || image.height!==cover.height || !video || video.bvid!==demo.bvid ||
+        video.publisher!==record.publisher || !record.relations.some(link=>link.role==='uploader-demonstration' && link.url===video.url) ||
+        !video.relations.some(link=>link.role==='creator-project' && link.url===record.url)) return false;
+    const original=await readEvidence(video.evidence,resourceRoot);
+    return demo.evidence?.path===video.evidence.path && demo.evidence.sha256===video.evidence.sha256 &&
+      original.metadata?.bvid===demo.bvid && original.metadata.owner?.mid===document.publisherId &&
+      original.metadata.owner.name===record.publisher;
+  }
+
   if (cover.sourceKind==='creator-article-cover') {
     const article=recordsByUrl.get(cover.sourceUrl);
     const registered=uploadCovers.noteCovers.find(row=>row.publication===cover.sourceUrl);
@@ -1385,7 +1410,7 @@ for (const cover of uploadCovers.projectExternalPreviews) {
     }
   } else if (['publisher-article-image','publisher-release-cover','publisher-model-preview','pixiv-publisher-preview','creator-video-cover','collection-video-cover','bilibili-season-cover','archive-publication-image','pinned-gallery-image','direct-artwork-file','itch-page','github-readme-image','github-release-image','creator-published-demo','creator-article-cover',
       'creator-published-opening-artwork','host-published-idle-animation','github-linked-theme-preview','upstream-model-cover',
-      'indexed-archive-sticker','pinned-project-artwork','generated-project-artwork'].includes(cover.sourceKind)) {
+      'indexed-archive-sticker','pinned-project-artwork','generated-project-artwork','bilibili-toy-icon'].includes(cover.sourceKind)) {
     if (!await matchesProjectPublication(cover,record)) {
       throw new Error('Project preview differs from its retained publication: '+cover.publication);
     }

@@ -1,0 +1,46 @@
+{
+  "url": "https://www.bilibili.com/video/BV1K6x76FE7B/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:44:08.511Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1K6x76FE7B",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1K6x76FE7B",
+    "title": "这个世界很美好吧，Claude大小姐【bilibilionly同人扶持计划】",
+    "owner": {
+      "name": "一颗佩佩",
+      "mid": 3546731790731931
+    },
+    "pubdate": 1793187984,
+    "duration": 72
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%20%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E5%BC%82%E4%B8%96%E7%95%8C%20%E5%8A%A8%E7%94%BB%20%E5%90%8C%E4%BA%BA&order=pubdate",
+    "observedAt": "2026-12-11T09:42:34.851Z",
+    "httpStatus": 200,
+    "htmlSha256": "32dfae76f1b75e2f8661d34dea077a9f9a31974ef73bcb654838b6906360c351",
+    "indexedTitle": "这个世界很美好吧，Claude大小姐【bilibilionly同人扶持计划】",
+    "indexedPublisher": "一颗佩佩"
+  },
+  "sourceSha256": "9ca47de71e3db9a978e864877b96a3be7669266ab4221e277194233ae05d29aa",
+  "descriptionSha256": "1785b1a6b8400e50d340df6fb9b8e755a7d46f2827f486e30300f3b96ae9c462",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 257713,
+      "name": "我bilibilionly投了"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/ccd6658ee296f6448295d15ce6aaa9b3dc66e072.jpg",
+    "observedAt": "2026-12-11T09:44:10.850Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 278536,
+    "sha256": "05c9448f11d224cd06ecf8e13a332e33d6936149a9815e44c1efb329081c5c15"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

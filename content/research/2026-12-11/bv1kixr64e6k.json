@@ -1,0 +1,47 @@
+{
+  "url": "https://www.bilibili.com/video/BV1kixR64E6k/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:44:22.224Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kixR64E6k",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1kixR64E6k",
+    "title": "《let me go》中文版唱跳纯享版，请多关照 🐳",
+    "owner": {
+      "name": "大肥鱼的专属账号",
+      "mid": 1909729561
+    },
+    "pubdate": 1793851200,
+    "duration": 120
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20Let%20Me%20Go%20%E5%8E%9F%E5%94%B1%20PV&order=click",
+    "observedAt": "2026-12-11T09:42:47.191Z",
+    "httpStatus": 200,
+    "htmlSha256": "c7dd983fa3909b3c9e5dc2358285fb1cb030fea74db234203db5e6e77f522b5a",
+    "indexedTitle": "《let me go》中文版唱跳纯享版，请多关照 🐳",
+    "indexedPublisher": "大肥鱼的专属账号"
+  },
+  "sourceSha256": "d7efe15467f18a9e77ed8fefcee3eb29190630de0b53f74f48cea2505972d3cd",
+  "descriptionSha256": "ea129fd463c237f61469a9fdc420790d87e5f4b3efa9dae1092e59ededa06c80",
+  "verifiedPublicReferences": [
+    {
+      "role": "original-song",
+      "title": "星落落_oi · Let Me Go",
+      "url": "https://www.bilibili.com/video/BV13SYr6dEiQ/"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/597943ca17c298f9e1e0dd487b1e344819def5c0.png",
+    "observedAt": "2026-12-11T09:44:23.374Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "png",
+    "usable": true,
+    "bytes": 1253232,
+    "sha256": "e9568fc598a9db0e3558d8a8514916dada98e70340c1892e5c10bcdf871d265d"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

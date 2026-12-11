@@ -38,7 +38,7 @@
 [GLM 狐娘 · ZCode 版](https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md) · [Claude 娘「小克」· deslop 執筆カード](https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md) · [DeepSeek クジラ娘 · QQ チャット版](https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md)
 
 <!-- category-picks:songs -->
-**[🎵 楽曲](#songs)** · 320 曲\
+**[🎵 楽曲](#songs)** · 321 曲\
 [人は猫 · 大肥魚カバー](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [我的悲伤是水做的 · 白竜娘の描き直し](https://www.bilibili.com/video/BV14Cnu64ErL/) · [DeepSeek と GPT · メズマライザー](https://www.bilibili.com/video/BV1a84G6sEu6/)
 
 <!-- category-picks:stickers -->
@@ -54,15 +54,15 @@
 [AI GIRLS · 初対面 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ · 吉田のハロウィン漫画](https://note.com/chatgpt_ysd/n/n43469edeace1) · [カワムラ · Gemini の自己決定権](https://note.com/chatgpt_ysd/n/na1af2456310d)
 
 <!-- category-picks:animations -->
-**[🎬 アニメ・動画二次創作](#animations)** · 2694 件\
+**[🎬 アニメ・動画二次創作](#animations)** · 2712 件\
 [チャット画面が彼女の世界のすべてだったら](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大きな魚のシェア生活 · 第2期1〜6話まとめ](https://www.bilibili.com/video/BV14F1uzPEPH/) · [第11夜 · 嫌々ながらの竜](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
-**[🐾 ペット・インタラクティブ作品](#desktop-pets)** · 296 プロジェクト\
+**[🐾 ペット・インタラクティブ作品](#desktop-pets)** · 298 プロジェクト\
 [dsh-TUI · ピクセルクジラ Deepy](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D コーディングペット](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Kimi 娘 · Windows タスク通知ペット](https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md)
 
 <!-- category-picks:sources -->
-**[📚 作者の作品と出典](#sources)** · 406 件\
+**[📚 作者の作品と出典](#sources)** · 410 件\
 [上善无形 · クジラ娘の原作](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini ファミリー集合絵](https://www.bilibili.com/opus/1273349110528737288) · [カワムラ · ヨシコの描き比べ](https://note.com/chatgpt_ysd/n/n8f944ccfc36e)
 
 <a id="references"></a>
@@ -466,6 +466,8 @@ Bilibili 公式の累計いいね数の上位10件。同数の場合は公開日
 | 10 | [新宿決戦 · DeepSeek 娘対豆包](https://www.bilibili.com/video/BV1dsai6CErz/) | 明末召唤师 | [259,447](https://api.bilibili.com/x/web-interface/view?bvid=BV1dsai6CErz) · 2026-12-11 17:17:28 |
 
 <!-- animation-ranking:end -->
+
+「大水計算機」の作者アイコンと図クジラちゃん壁紙のソースプレビュー・素材条件を追加。Bilibili の公式シリーズから「鯨音少女 OP」「五等分の AI OP」のいいねを確認し、新規・復元した二次創作は18件。『老鼠愛大米』の公開録音と二次創作、Let Me Go と world.execute(me); の別バージョンも収録。 [いいね観測](content/research/2026-12-11/bilibili-cumulative-likes-december-11-toy-workshop-and-series.json) · [シリーズの記録](content/research/2026-12-11/bilibili-cumulative-likes-december-11-whale-op-collection.json) · [出典の確認](content/research/2026-12-11/verified-toy-workshop-and-series.json)
 
 青い大肥魚 Live2D と図クジラちゃんの壁紙に Steam の配布元カバーを追加し、8人のお茶会のアバター出典を照合。Bilibili のシリーズ応答から『クジラちゃんに一生を贈りたい』の累計いいね70,025件を確認。二次創作20件を追加・復元し、ランキング31件を更新。 [いいね観測](content/research/2026-12-11/bilibili-cumulative-likes-december-11-workshop-and-ranking.json) · [シリーズの記録](content/research/2026-12-11/bilibili-cumulative-likes-december-11-whale-series.json) · [出典の確認](content/research/2026-12-11/verified-workshop-artwork-and-ranking.json)
 

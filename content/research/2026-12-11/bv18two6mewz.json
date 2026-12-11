@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV18TWo6MEwz/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:44:30.417Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV18TWo6MEwz",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV18TWo6MEwz",
+    "title": "豆豆&鱼鱼《coincidance》｜AI女神大热舞",
+    "owner": {
+      "name": "守恒的拉菲",
+      "mid": 477479100
+    },
+    "pubdate": 1794498870,
+    "duration": 143
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E8%B1%86%E5%8C%85%20%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%90%8C%E4%BA%BA%20%E8%88%9E%E8%B9%88&order=click",
+    "observedAt": "2026-12-11T09:42:51.423Z",
+    "httpStatus": 200,
+    "htmlSha256": "c3deec3e0b9cdc85f736774e76e752a5813f09f1f9607531229269fd0488791c",
+    "indexedTitle": "豆豆&amp;鱼鱼《coincidance》｜AI女神大热舞",
+    "indexedPublisher": "守恒的拉菲"
+  },
+  "sourceSha256": "7e92fd37558c4d1ec34ca234cb93847046bb83ec4b8a9b1dd31da494a6372e5c",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/e2ffcd6d0c35a59621f8b4391ddf31969bac8252.jpg",
+    "observedAt": "2026-12-11T09:44:31.817Z",
+    "httpStatus": 200,
+    "width": 2048,
+    "height": 1152,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 267152,
+    "sha256": "e05d7d039fb15e21d2a9fc3adda3dbf1d01d670e9287885886ecc44e95a31f11"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

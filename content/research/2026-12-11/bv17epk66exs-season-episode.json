@@ -1,0 +1,59 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV17Epk66Exs/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Texs67EKa",
+  "accessedAt": "2026-12-11T09:27:51.600Z",
+  "httpStatus": 200,
+  "code": 0,
+  "sourceSha256": "60c522fab2f1ccc546ed0363aa82ca8a81a0e8edcd1abb3689efb0649f5c5479",
+  "sourceVideo": {
+    "bvid": "BV1Texs67EKa",
+    "url": "https://www.bilibili.com/video/BV1Texs67EKa/",
+    "title": "再见了, 所有的哦鲸鲸 【One Last Token，DS X Claude】"
+  },
+  "comparison": {
+    "bvid": "BV1RWpk6KEx3",
+    "url": "https://www.bilibili.com/video/BV1RWpk6KEx3/",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1RWpk6KEx3",
+    "observedAt": "2026-12-11T09:27:47.877Z",
+    "sha256": "81750094ff9b202bb55c57187a9f015513f55ce906678c8b2286e1b844a589d6"
+  },
+  "seasonEpisode": {
+    "bvid": "BV17Epk66Exs",
+    "aid": 117436988857125,
+    "cid": 42725215616,
+    "seasonId": 9281783,
+    "sourceVideoBvid": "BV1Texs67EKa",
+    "title": "【十 月 古 番】鲸 音 少 女 OP （鲸都动漫出品）",
+    "publisher": "hihihihi202",
+    "publisherId": 3546568969947566,
+    "pubdate": 1791946295,
+    "likes": 417,
+    "cover": "https://i0.hdslb.com/bfs/archive/55bd187e7255faea3fef9e2246cda4291f8f9465.jpg"
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/55bd187e7255faea3fef9e2246cda4291f8f9465.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-11T09:29:28.049Z",
+    "bytes": 93167,
+    "sha256": "575e3267d60d3b24f0913dc5cf0b24a229d627abb8576e515ac188aea06ff9b7",
+    "format": "jpeg",
+    "width": 961,
+    "height": 540
+  },
+  "directChecks": [
+    {
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV17Epk66Exs",
+      "status": 200,
+      "code": -404,
+      "observedAt": "2026-12-11T09:18:01.883Z",
+      "sha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a"
+    }
+  ],
+  "previousPending": {
+    "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-workshop-and-ranking.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "87684fc3ff8e31a90390066758bc3b9e3b5533fdd96cd5bd90594eb28434b3b0"
+  },
+  "scope": "Two official same-publisher video responses list the identical BV ID, cover and cumulative likes in the same collection. The individual response returned -404."
+}

@@ -1,0 +1,53 @@
+{
+  "url": "https://www.bilibili.com/video/BV1jdnU6QEtk/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:44:12.695Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jdnU6QEtk",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1jdnU6QEtk",
+    "title": "Claude大小姐花了73,818,026Token来呈现她所看到的世界 | world.execute(me);",
+    "owner": {
+      "name": "恐怖的上帝",
+      "mid": 1006685472
+    },
+    "pubdate": 1792938354,
+    "duration": 213
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%20%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E5%BC%82%E4%B8%96%E7%95%8C%20%E5%8A%A8%E7%94%BB%20%E5%90%8C%E4%BA%BA&order=pubdate",
+    "observedAt": "2026-12-11T09:42:34.851Z",
+    "httpStatus": 200,
+    "htmlSha256": "32dfae76f1b75e2f8661d34dea077a9f9a31974ef73bcb654838b6906360c351",
+    "indexedTitle": "Claude大小姐花了73,818,026Token来呈现她所看到的世界 | world.execute(me);",
+    "indexedPublisher": "恐怖的上帝"
+  },
+  "sourceSha256": "5ac6f7cff34ff5cdf26f1ee1e2e63609ee1da4adb6d1be21edc38b698c6b49a1",
+  "descriptionSha256": "7b905ab874b61ab659c3a92415218cce79f434e86a6135c89801420d1f44f1ec",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 56474986,
+      "name": "真寻Mahiro"
+    }
+  ],
+  "verifiedPublicReferences": [
+    {
+      "role": "original-song",
+      "title": "Mili · world.execute(me);",
+      "url": "https://www.youtube.com/watch?v=ESx_hy1n7HA"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/35e2f6b0a3c8edba39c3aea7aec3bf33d2ad9f03.jpg",
+    "observedAt": "2026-12-11T09:44:16.132Z",
+    "httpStatus": 200,
+    "width": 1253,
+    "height": 705,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 85037,
+    "sha256": "add0ea7660079e410e2c5976191c465d2f8e16d2d417a41e7c901d71473bb748"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

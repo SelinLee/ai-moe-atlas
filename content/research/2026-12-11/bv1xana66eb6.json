@@ -1,0 +1,52 @@
+{
+  "url": "https://www.bilibili.com/video/BV1xanA66EB6/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:44:25.250Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1xanA66EB6",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1xanA66EB6",
+    "title": "LET ME GO - 大肥鱼 - 动画 MV AI",
+    "owner": {
+      "name": "安战",
+      "mid": 486232048
+    },
+    "pubdate": 1792503957,
+    "duration": 126
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20Let%20Me%20Go%20%E5%8E%9F%E5%94%B1%20PV&order=click",
+    "observedAt": "2026-12-11T09:42:47.191Z",
+    "httpStatus": 200,
+    "htmlSha256": "c7dd983fa3909b3c9e5dc2358285fb1cb030fea74db234203db5e6e77f522b5a",
+    "indexedTitle": "LET ME GO - 大肥鱼 - 动画 MV AI",
+    "indexedPublisher": "安战"
+  },
+  "sourceSha256": "05fa894f5987cb0247eba5af789fc5c4430fc1c831f49f17202fda11d74958cd",
+  "descriptionSha256": "5de99b342be21e7b43deb801a87bb095453c88b0e7df626761de17b741dfa4fc",
+  "verifiedPublicReferences": [
+    {
+      "role": "arrangement",
+      "title": "罐装毕加索 · Let Me Go",
+      "url": "https://www.bilibili.com/video/BV1XbY66nEWr/"
+    },
+    {
+      "role": "original-song",
+      "title": "星落落_oi · Let Me Go",
+      "url": "https://www.bilibili.com/video/BV13SYr6dEiQ/"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/2b329aa6aa187bc4326bebe9692836612f38cfa1.jpg",
+    "observedAt": "2026-12-11T09:44:26.207Z",
+    "httpStatus": 200,
+    "width": 1086,
+    "height": 610,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 171617,
+    "sha256": "d0ef403f69feb4c1a198358244c525167743bf6115cde552e17f560afb558757"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}
