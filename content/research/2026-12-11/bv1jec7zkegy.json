@@ -1,0 +1,52 @@
+{
+  "url": "https://www.bilibili.com/video/BV1jEC7zKEgY/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:41:14.688Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jEC7zKEgY",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1jEC7zKEgY",
+    "title": "当2026年的AI穿越进2010年的Win7老电脑（EP04）",
+    "owner": {
+      "name": "代善人a",
+      "mid": 1370889667
+    },
+    "pubdate": 1796893227,
+    "duration": 416
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E5%8E%9F%E5%88%9B%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T07:38:00.143Z",
+    "httpStatus": 200,
+    "htmlSha256": "c48bb566721790baf7a46ce5518a83968fcb2e3735b5a470836f15660a37c5b6",
+    "indexedTitle": "当2026年的AI穿越进2010年的Win7老电脑（EP04）",
+    "indexedPublisher": "代善人a"
+  },
+  "sourceSha256": "9f7f7ce47ba2aec7494e2c5f66cb9f2d621cb85dd648aae5983a4d4c8bf8ef92",
+  "descriptionSha256": "0ac241e79101cc37c8079eb51e79b447a681e7a53d2e393d875920e0fcdcbdee",
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    },
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "上善无形",
+      "url": "https://space.bilibili.com/4456176"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/3189f0d3a062f4dc4fbe228b0b25544f4014fbcd.jpg",
+    "observedAt": "2026-12-11T07:41:15.896Z",
+    "httpStatus": 200,
+    "width": 1600,
+    "height": 900,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 247076,
+    "sha256": "5a23497863516cb8d27788a06337d329f8b2b2822200d24153e87fd3658ac4a9"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

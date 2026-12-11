@@ -1,0 +1,67 @@
+{
+  "url": "https://www.bilibili.com/video/BV1tM1PzpEjf/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:40:39.112Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tM1PzpEjf",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1tM1PzpEjf",
+    "title": "全绑定 DeepSeek 女仆大肥鱼3D模型展示 · 表情 / 动捕 / 190骨拆解",
+    "owner": {
+      "name": "ThyiaKaya",
+      "mid": 23165499
+    },
+    "pubdate": 1795826749,
+    "duration": 91
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=DeepSeek%E5%A8%98%203D&order=pubdate",
+    "observedAt": "2026-12-11T07:37:35.505Z",
+    "httpStatus": 200,
+    "htmlSha256": "eface82f1fb07d17c051ac37e9bd0f581402b12e6bacd1a9d069cff3ca015269",
+    "indexedTitle": "全绑定 DeepSeek 女仆大肥鱼3D模型展示 · 表情 / 动捕 / 190骨拆解",
+    "indexedPublisher": "ThyiaKaya"
+  },
+  "sourceSha256": "2b9787ed6ef9b348b1ad3ee3650957ae459b83bcf905fbb5c33a44c4c77da755",
+  "descriptionSha256": "3a37fcd191891df8d56908fbf7e958503bee6b8296530d18fbf06cfd0d75dce7",
+  "verifiedPublicReferences": [
+    {
+      "role": "pinned-project",
+      "title": "KayaThyia · DeepSeek-Maid 3D",
+      "url": "https://github.com/KayaThyia/DeepSeek-Maid-3D/blob/e7746dd63f6547dee02a19b0cdf725350bac0ec6/README.md"
+    },
+    {
+      "role": "verified-release",
+      "title": "DeepSeek-Maid 3D · v1.0",
+      "url": "https://github.com/KayaThyia/DeepSeek-Maid-3D/releases/tag/v1.0"
+    },
+    {
+      "role": "artwork-specific-license",
+      "title": "CC BY-NC-SA 4.0 · LICENSE",
+      "url": "https://github.com/KayaThyia/DeepSeek-Maid-3D/blob/e7746dd63f6547dee02a19b0cdf725350bac0ec6/LICENSE"
+    },
+    {
+      "role": "credited-character-creator",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/90c47cb99cfeda9b203f5aa5fe385e519ac4d7c8.jpg",
+    "observedAt": "2026-12-11T07:40:44.357Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 350674,
+    "sha256": "6a34bb6d16a50005ad4a19b74ebc5b0d0b7329e094bb8cf32c427e924aa7c4dc"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload.",
+  "projectRelease": {
+    "path": "content/research/2026-12-11/kaya-thyia-deepseek-maid-release-terms.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "e1452f170128065475d03534a5bef16ebca603bd45c44dc5ab600953df02c41f"
+  }
+}

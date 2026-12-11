@@ -1,0 +1,141 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "rattlesdike-codex-dragon-pet",
+      "publication": "https://github.com/rattlesdike/codex-dragon-pet-share/blob/da96d7432be873926e10a16fbd7005291518becb/README.md",
+      "publisher": "rattlesdike",
+      "sourceUrl": "https://github.com/nishenzhishun/codex-dragon-pet-macos/blob/97886c7fdb70eb33c83da88f78e1ea3f67b58360/README.md",
+      "sourcePublisher": "nishenzhishun",
+      "sourceRole": "release-package-artwork",
+      "kind": "pinned-project-artwork",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-27/rattlesdike-codex-dragon-pet.json",
+        "sha256": "9b45b7246d10c094e5ecd4918d075396b0adeb74fc811960ae54e6f4f739eb46",
+        "kind": "browser-metadata-extract"
+      },
+      "sourceEvidence": {
+        "path": "content/research/2026-11-27/nishenzhishun-codex-dragon-macos.json",
+        "sha256": "366815ffa76b354ae9462a7b738d2f09577ade2bf6b1bb22396e8d0ae71f9d70",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "path": "README.md",
+        "url": "https://github.com/nishenzhishun/codex-dragon-pet-macos/blob/97886c7fdb70eb33c83da88f78e1ea3f67b58360/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/nishenzhishun/codex-dragon-pet-macos/97886c7fdb70eb33c83da88f78e1ea3f67b58360/README.md",
+        "sourceSha256": "d3e0c14b73e7484697ca4b9726fd483a3c3e383809a3da40695793a1e535e5f1",
+        "gitBlobSha": "5596e62fcff955888543471fd2deb9b1a6ce4221",
+        "bytes": 4273,
+        "commit": "97886c7fdb70eb33c83da88f78e1ea3f67b58360",
+        "accessedAt": "2026-11-27T09:50:26.959Z",
+        "httpStatus": 200,
+        "observedAt": "2026-12-11T07:40:37.460Z",
+        "sha256": "d3e0c14b73e7484697ca4b9726fd483a3c3e383809a3da40695793a1e535e5f1"
+      },
+      "projectReadme": {
+        "path": "README.md",
+        "url": "https://github.com/rattlesdike/codex-dragon-pet-share/blob/da96d7432be873926e10a16fbd7005291518becb/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/rattlesdike/codex-dragon-pet-share/da96d7432be873926e10a16fbd7005291518becb/README.md",
+        "sourceSha256": "deef378187b6188a00c79015dda0c174260b06375e6852e1826622ef64621947",
+        "gitBlobSha": "878a7f4cf718b663d7d06be23b4d28b888298743",
+        "bytes": 3938,
+        "commit": "da96d7432be873926e10a16fbd7005291518becb",
+        "accessedAt": "2026-11-27T09:48:05.567Z",
+        "httpStatus": 200,
+        "observedAt": "2026-12-11T07:40:39.214Z",
+        "sha256": "deef378187b6188a00c79015dda0c174260b06375e6852e1826622ef64621947",
+        "declaration": {
+          "line": 7,
+          "text": "从 [最新版本](https://github.com/rattlesdike/codex-dragon-pet-share/releases/latest) 下载 `Codex-Dragon-Pet-Share-20261017.zip`。外层包包含插件 ZIP、演示视频和中文使用教程。"
+        }
+      },
+      "image": {
+        "path": "assets/gpt-dragon.png",
+        "url": "https://raw.githubusercontent.com/nishenzhishun/codex-dragon-pet-macos/97886c7fdb70eb33c83da88f78e1ea3f67b58360/assets/gpt-dragon.png",
+        "observedAt": "2026-12-11T07:47:27.181Z",
+        "httpStatus": 200,
+        "sha256": "9b1d14519c775d471041f24b3c429654d4bf3217839cbbf85190c9ccbd2fa706",
+        "bytes": 1361190,
+        "width": 1254,
+        "height": 1254,
+        "gitBlobSha": "3ead234c9a5fb378bc320d1f21c76526b9153f42"
+      },
+      "archive": {
+        "filename": "Codex-Dragon-Pet-Plugin-1.1.0-Windows.zip",
+        "url": "https://github.com/rattlesdike/codex-dragon-pet-share/releases/download/v1.1.0/Codex-Dragon-Pet-Plugin-1.1.0-Windows.zip",
+        "sha256": "1177af51e136dfdf02e995a0c988a443b7e5b9a96b52d707f9b86d7608e46000",
+        "bytes": 172154462,
+        "publishedDigest": "sha256:1177af51e136dfdf02e995a0c988a443b7e5b9a96b52d707f9b86d7608e46000",
+        "tag": "v1.1.0",
+        "release": "https://github.com/rattlesdike/codex-dragon-pet-share/releases/tag/v1.1.0",
+        "metadataUrl": "https://api.github.com/repos/rattlesdike/codex-dragon-pet-share/releases/tags/v1.1.0",
+        "metadataSha256": "1b87cf4285d6909aa47d900318257246bc7342191954f76272bce9047fba66dd",
+        "publishedAt": "2026-10-17T07:53:12Z",
+        "sharePackage": {
+          "filename": "Codex-Dragon-Pet-Share-20261017.zip",
+          "url": "https://github.com/rattlesdike/codex-dragon-pet-share/releases/download/v1.1.0/Codex-Dragon-Pet-Share-20261017.zip",
+          "sha256": "a2cfaed1c882794f9d2b3d53f7bf39b1228908c18d8f2ec5056b8e25b55777f6",
+          "bytes": 178325729,
+          "publishedDigest": "sha256:a2cfaed1c882794f9d2b3d53f7bf39b1228908c18d8f2ec5056b8e25b55777f6",
+          "member": {
+            "path": "Codex-Dragon-Pet-Share\\Codex-Dragon-Pet-Plugin-1.1.0-Windows.zip",
+            "sha256": "1177af51e136dfdf02e995a0c988a443b7e5b9a96b52d707f9b86d7608e46000",
+            "bytes": 172154462
+          }
+        }
+      },
+      "member": {
+        "path": "assets\\gpt-dragon.png",
+        "sha256": "9b1d14519c775d471041f24b3c429654d4bf3217839cbbf85190c9ccbd2fa706",
+        "bytes": 1361190
+      },
+      "relatedMedia": {
+        "path": "Codex-Dragon-Pet-Share\\SVID_20261003_173412_1_gaussian_blurred_muted.mp4",
+        "bytes": 6764357,
+        "sha256": "ae7f3ccb8253652900b1e95c1235af56418b0165ddbe140847389270c764fc71",
+        "publication": "https://github.com/rattlesdike/codex-dragon-pet-share/releases/tag/v1.1.0",
+        "container": "https://github.com/rattlesdike/codex-dragon-pet-share/releases/download/v1.1.0/Codex-Dragon-Pet-Share-20261017.zip",
+        "metadata": {
+          "programs": [],
+          "stream_groups": [],
+          "streams": [
+            {
+              "codec_name": "h264",
+              "codec_type": "video",
+              "width": 2880,
+              "height": 1920
+            }
+          ],
+          "format": {
+            "duration": "90.050344"
+          }
+        }
+      },
+      "credits": {
+        "windows": {
+          "line": 45,
+          "text": "改编自 DSH/DeepSeek Balance Whale Widget 相关代码与 For-Codex 窗口跟随实现，详细来源见包内 `PROVENANCE.md`、`THIRD_PARTY_NOTICES.md` 和 `LICENSE`。代码许可不代表图片、动图、音效等素材自动获得商业再分发许可。GPT 龙娘为 AI 生成的同人形象，不代表 OpenAI 官方设定。"
+        },
+        "mac": {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "url": "https://github.com/nishenzhishun/codex-dragon-pet-macos/blob/97886c7fdb70eb33c83da88f78e1ea3f67b58360/THIRD_PARTY_NOTICES.md",
+          "rawUrl": "https://raw.githubusercontent.com/nishenzhishun/codex-dragon-pet-macos/97886c7fdb70eb33c83da88f78e1ea3f67b58360/THIRD_PARTY_NOTICES.md",
+          "sourceSha256": "9d9917b11e605ddf820aa063239923324efa427179bbebbe2729c80ac8095e05",
+          "gitBlobSha": "a9a68a7ef42744cc66d57dfabafad8cf1d2dbe88",
+          "bytes": 2175,
+          "commit": "97886c7fdb70eb33c83da88f78e1ea3f67b58360",
+          "accessedAt": "2026-11-27T09:48:08.467Z",
+          "httpStatus": 200,
+          "observedAt": "2026-12-11T07:40:38.821Z",
+          "sha256": "9d9917b11e605ddf820aa063239923324efa427179bbebbe2729c80ac8095e05",
+          "declaration": {
+            "line": 3,
+            "text": "- **macOS port (2026-10-22)** builds on rattlesdike's Dragon Pet 1.1.0 release and the retained upstream macOS implementation. The app launcher, packaging, platform fixes and tests are modifications in this repository under MIT. They do not change the licenses or ownership of retained code, illustrations, GIFs or audio. Electron 44.3.0 and its bundled notices are shipped in the macOS app."
+          }
+        }
+      },
+      "scope": "The sharing ZIP and Windows plugin ZIP match their published SHA-256 digests. The nested plugin ZIP is byte-identical to the separately published plugin ZIP. The packaged portrait is byte-identical to the pinned macOS project copy. Neither release is used to grant wider artwork redistribution terms."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1p11XzHEFU/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:40:23.073Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1p11XzHEFU",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1p11XzHEFU",
+    "title": "Claude娘《红色高跟鞋》【AI娘经典金曲翻唱+动态壁纸】",
+    "owner": {
+      "name": "温和派Zero",
+      "mid": 2590433
+    },
+    "pubdate": 1796040966,
+    "duration": 207
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%E5%A8%98%20%E7%BF%BB%E5%94%B1&order=pubdate",
+    "observedAt": "2026-12-11T07:37:31.725Z",
+    "httpStatus": 200,
+    "htmlSha256": "0e0d2224cb348db1f2ac5e441dbd03de39c1f0b83e0614e5eb4a07eac3ce89c5",
+    "indexedTitle": "Claude娘《红色高跟鞋》【AI娘经典金曲翻唱+动态壁纸】",
+    "indexedPublisher": "温和派Zero"
+  },
+  "sourceSha256": "e703ef94739918ecf2ff3fa3df12a309209d45c80797516115f7a967b06795be",
+  "descriptionSha256": "aed3252331126c08b19d5bcb70d617a9666c9c14e953a4223d331e6c8730fc1b",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/f3ea9ab4ffa261f80ef77708157070536af3712d.jpg",
+    "observedAt": "2026-12-11T07:40:24.347Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 500135,
+    "sha256": "8bfa872a37237134744b79ce26af56d56b856a718ecb52f92df7c0577233d3ef"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

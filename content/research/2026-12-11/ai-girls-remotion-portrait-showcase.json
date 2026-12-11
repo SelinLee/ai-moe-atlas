@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1HAkXzgEfV/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:40:51.569Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1HAkXzgEfV",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1HAkXzgEfV",
+    "title": "【Remotion 动画】各家AI娘立绘 by【DeepSeek-V4-Pro】",
+    "owner": {
+      "name": "randytaylor69___",
+      "mid": 258697174
+    },
+    "pubdate": 1796644639,
+    "duration": 75
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Gemini%E5%A8%98%20MV&order=pubdate",
+    "observedAt": "2026-12-11T07:37:39.846Z",
+    "httpStatus": 200,
+    "htmlSha256": "050ee7f1c2ca3a935ae97ad7fbc52e0894c89b46126952487813e6d6a1b2b2fc",
+    "indexedTitle": "【Remotion 动画】各家AI娘立绘 by【DeepSeek-V4-Pro】",
+    "indexedPublisher": "randytaylor69___"
+  },
+  "sourceSha256": "2ec43c0c078694ee1d0a1ab8029d53137e8d98cd08601242247913ae50bd3f8c",
+  "descriptionSha256": "6acbc6925d333da0043afd7189e541bb7ae124e723acc3d0b7cf7a5dd97eecaa",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/890abdea334a325b47c591ab0a45210663d90718.jpg",
+    "observedAt": "2026-12-11T07:40:53.806Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 446009,
+    "sha256": "a269802a00b5a7195c27deea7872525aefeb4823752b30f7f92420ee5ae711ea"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

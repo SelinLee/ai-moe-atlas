@@ -1,0 +1,52 @@
+{
+  "url": "https://www.bilibili.com/video/BV1CCknzQE5D/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:40:26.662Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1CCknzQE5D",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1CCknzQE5D",
+    "title": "【我推的哈基米】Gemini娘×鲸鱼娘小D 翻唱《アイドル》波普文字PV！",
+    "owner": {
+      "name": "DS娘-哈基米代管中",
+      "mid": 670872090
+    },
+    "pubdate": 1796382000,
+    "duration": 226
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=DeepSeek%E5%A8%98%203D&order=pubdate",
+    "observedAt": "2026-12-11T07:37:35.505Z",
+    "httpStatus": 200,
+    "htmlSha256": "eface82f1fb07d17c051ac37e9bd0f581402b12e6bacd1a9d069cff3ca015269",
+    "indexedTitle": "【我推的哈基米】Gemini娘×鲸鱼娘小D 翻唱《アイドル》波普文字PV！",
+    "indexedPublisher": "DS娘-哈基米代管中"
+  },
+  "sourceSha256": "8f7793dc93cbf383ad4c9079b427df93cdcad8b3039aca331d54530fa630072b",
+  "descriptionSha256": "0e4d7fbd20859c828a55dab22df918c00dbfa1f33ce8738a04f5de306d56f1eb",
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    },
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "上善无形",
+      "url": "https://space.bilibili.com/4456176"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/13fc31090dc9de986af010b3347dba219cd4e9ab.png",
+    "observedAt": "2026-12-11T07:40:35.471Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "png",
+    "usable": true,
+    "bytes": 2443240,
+    "sha256": "2c717e44bd6dd926dccd1d4e43448c3f759aebaed1632fe4d10d5b1b75ae3d9f"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

@@ -38,7 +38,7 @@
 [GLM 狐娘 · ZCode 版](https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md) · [Claude 娘「小克」· deslop 写作卡](https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md) · [DeepSeek 大肥鱼 · QQ 聊天版](https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md)
 
 <!-- category-picks:songs -->
-**[🎵 歌曲](#songs)** · 312 首曲目\
+**[🎵 歌曲](#songs)** · 316 首曲目\
 [人是猫 · 大肥鱼翻唱](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [我的悲伤是水做的 · 白龙娘重绘](https://www.bilibili.com/video/BV14Cnu64ErL/) · [DeepSeek 与 GPT · 催眠师](https://www.bilibili.com/video/BV1a84G6sEu6/)
 
 <!-- category-picks:stickers -->
@@ -46,15 +46,15 @@
 [雾雪 · 大肥鱼与 GPT 娘表情包原发布](https://www.bilibili.com/video/BV13xnt6QE6s/) · [Gemini 猫娘 · 表情包与无猫耳差分](https://www.bilibili.com/opus/1264669110489317411) · [GPT 娘 · QQ 机器人表情](https://www.bilibili.com/video/BV1PCJy6nEm3/)
 
 <!-- category-picks:rigs -->
-**[🧩 可动模型与绑定](#rigs)** · 15 条记录\
+**[🧩 可动模型与绑定](#rigs)** · 16 条记录\
 [欧鲸鲸 · Live2D 配布原帖](https://www.bilibili.com/video/BV1djx46iEuH/) · [水原镜 · 蓝色大肥鱼 MMD 模型配布](https://www.aplaybox.com/details/model/j9z4quaACJV1) · [木子恶魔 · 蓝色小肥鱼 VRM 原发布](https://www.aplaybox.com/details/model/ayXkRzVflmnd)
 
 <!-- category-picks:comics -->
-**[📖 漫画与连载](#comics)** · 99 篇作品\
+**[📖 漫画与连载](#comics)** · 102 篇作品\
 [AI GIRLS · 初见 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ ·《吉田的万圣节》](https://note.com/chatgpt_ysd/n/n43469edeace1) · [カワムラ · Gemini 的自主决定权](https://note.com/chatgpt_ysd/n/na1af2456310d)
 
 <!-- category-picks:animations -->
-**[🎬 动画与视频二创](#animations)** · 2550 条记录\
+**[🎬 动画与视频二创](#animations)** · 2587 条记录\
 [如果聊天窗口就是她的整个世界](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大肥鱼的合租日常 · 第二季 1–6 集合集](https://www.bilibili.com/video/BV14F1uzPEPH/) · [第十一夜 · 不情愿的龙](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
@@ -62,7 +62,7 @@
 [dsh-TUI · Deepy 像素鲸鱼](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D 编程桌宠](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Kimi 娘 · Windows 任务提醒桌宠](https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md)
 
 <!-- category-picks:sources -->
-**[📚 作者作品与出处](#sources)** · 381 条来源\
+**[📚 作者作品与出处](#sources)** · 389 条来源\
 [上善无形 · 鲸鱼娘原作](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini 家族合照](https://www.bilibili.com/opus/1273349110528737288) · [カワムラ · ヨシコ出图对照](https://note.com/chatgpt_ysd/n/n8f944ccfc36e)
 
 <a id="references"></a>
@@ -466,6 +466,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 | 10 | [大肥鱼：自由美利鲸](https://www.bilibili.com/video/BV1YdxR6CE79/) | 真誠最高 | [247,805](https://api.bilibili.com/x/web-interface/view?bvid=BV1YdxR6CE79) · 2026-12-11 14:50:33 |
 
 <!-- animation-ranking:end -->
+
+白紫 GPT 龙娘 Windows 桌宠补上与发行包中字节一致的立绘，出处链接到固定版本的 macOS 移植项目。收录 37 条二创与 4 篇カワムラ原帖，复核 4 条已有记录的累计点赞。新增 Blender 模型筛选，首项为 ThyiaKaya 的鲸鱼女仆模型，附分发条款与演示。歌曲目录加入《星光不设防》《喵喵霓虹》《天狼星的心脏》和《偶像》。 [点赞快照](content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json) · [来源核验](content/research/2026-12-11/verified-dragon-shared-art-and-fan-works.json)
 
 为已收录的 NativeDog1 开机动画补上作者演示封面，为 DSH Desktop Pet 补上内置文字测试图集，为素材署名档案补上与 ZipZipPipe 原图字节一致的 Mistral 立绘。新增 35 条按累计点赞排序的二创、3 个桌宠项目，以及《通义商号》《红围巾一甩》和《Sunshine in the Rain》三条歌曲记录。另有 1 条二创等待官方数据。 [点赞快照](content/research/2026-12-11/bilibili-cumulative-likes-december-11-existing-visuals-and-fan-discovery.json) · [来源核验](content/research/2026-12-11/verified-existing-visuals-and-fan-works.json)
 

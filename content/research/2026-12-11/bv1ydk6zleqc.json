@@ -1,0 +1,62 @@
+{
+  "url": "https://www.bilibili.com/video/BV1ydk6zLEqC/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:40:05.904Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ydk6zLEqC",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1ydk6zLEqC",
+    "title": "【大肥鱼翻唱/手书PV】だれかの心臓になれたなら（若能成为谁的心脏）",
+    "owner": {
+      "name": "Takina142",
+      "mid": 1661162458
+    },
+    "pubdate": 1796260476,
+    "duration": 230
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E6%89%8B%E4%B9%A6&order=pubdate",
+    "observedAt": "2026-12-11T07:37:26.977Z",
+    "httpStatus": 200,
+    "htmlSha256": "ad75d2b99349d01076bd08042735e284034929b81a5d860d21e758783d968aeb",
+    "indexedTitle": "【大肥鱼翻唱/手书PV】だれかの心臓になれたなら（若能成为谁的心脏）",
+    "indexedPublisher": "Takina142"
+  },
+  "sourceSha256": "0e79feccffc5152125cb753aaac26462cab88d7bdd5b374390c0e5bb63657425",
+  "descriptionSha256": "4d7076ede5dd2f513277d22dd4dbb0a6bfed78ab42acc6d34fc0d3859d37b22a",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    },
+    {
+      "publisherId": 4456176,
+      "name": "上善无形"
+    }
+  ],
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    },
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "上善无形",
+      "url": "https://space.bilibili.com/4456176"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/5d2676387228bfc75b5b20a3aa3f9c074c55094f.jpg",
+    "observedAt": "2026-12-11T07:40:07.319Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 212536,
+    "sha256": "c8f77956a6b87dc975afa626277aa49f6654c9b942c14d537b584c3d9fa63d09"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

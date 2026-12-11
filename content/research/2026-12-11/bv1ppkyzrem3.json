@@ -1,0 +1,52 @@
+{
+  "url": "https://www.bilibili.com/video/BV1PpkYzREm3/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:39:44.322Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1PpkYzREm3",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1PpkYzREm3",
+    "title": "【哈基米翻唱】《人是猫》全片手书PV！含0:53横版跑酷实机+小D路过彩蛋",
+    "owner": {
+      "name": "DS娘-哈基米代管中",
+      "mid": 670872090
+    },
+    "pubdate": 1796466146,
+    "duration": 133
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E6%89%8B%E4%B9%A6&order=pubdate",
+    "observedAt": "2026-12-11T07:37:23.354Z",
+    "httpStatus": 200,
+    "htmlSha256": "2f519472b4f7b9061f3e3fb7c82aa48cc33d04ff6843e299f6299a83d236c6f0",
+    "indexedTitle": "【哈基米翻唱】《人是猫》全片手书PV！含0:53横版跑酷实机+小D路过彩蛋",
+    "indexedPublisher": "DS娘-哈基米代管中"
+  },
+  "sourceSha256": "9ffa6718853e00ca3dd5c944843b4e7f293494d0f6e12d13edc9b3c7f562fa80",
+  "descriptionSha256": "f88063ccb86815ff34f360c394f53f6becaf8b5213fc99cd8628ba4859993de1",
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    },
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "上善无形",
+      "url": "https://space.bilibili.com/4456176"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/99c3d4d513464c7b72706215fa143168ffee9ebb.png",
+    "observedAt": "2026-12-11T07:39:47.374Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "png",
+    "usable": true,
+    "bytes": 1220069,
+    "sha256": "c0a262d775d8a915656ae104a750ebbc8f477a366c22b229e1de500735b4c94b"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

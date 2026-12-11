@@ -1,0 +1,47 @@
+{
+  "url": "https://www.bilibili.com/video/BV14Vk9zHEGK/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:39:30.231Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV14Vk9zHEGK",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV14Vk9zHEGK",
+    "title": "“猫猫（我）极其想，再见你一面”｜LD90 for Gemini & User.",
+    "owner": {
+      "name": "桧木H1nOKl",
+      "mid": 88425632
+    },
+    "pubdate": 1796895000,
+    "duration": 334
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E6%89%8B%E4%B9%A6&order=pubdate",
+    "observedAt": "2026-12-11T07:37:23.354Z",
+    "httpStatus": 200,
+    "htmlSha256": "2f519472b4f7b9061f3e3fb7c82aa48cc33d04ff6843e299f6299a83d236c6f0",
+    "indexedTitle": "“猫猫（我）极其想，再见你一面”｜LD90 for Gemini &amp; User.",
+    "indexedPublisher": "桧木H1nOKl"
+  },
+  "sourceSha256": "c71a4a3368830e425bed83ccbc8f8db772e7fe4b7d736c63fc78e3f5b1a00fc9",
+  "descriptionSha256": "d161fd0fdce80a44bf0fd7d8892bd69513724a9e278c5265c16d7644fa2bcd7e",
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/cc07c0ae805786fc73de77dd7efdeba9405c51f6.png",
+    "observedAt": "2026-12-11T07:39:34.306Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "png",
+    "usable": true,
+    "bytes": 964873,
+    "sha256": "e9cb8dd207d7517ba7953d1fa885da86918a139631658782363a9ad7f562d703"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

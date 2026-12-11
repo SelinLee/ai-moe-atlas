@@ -1,0 +1,70 @@
+{
+  "url": "https://www.bilibili.com/video/BV1C2k1zoEhG/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:41:11.620Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1C2k1zoEhG",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1C2k1zoEhG",
+    "title": "2027年AI娘新春会征稿",
+    "owner": {
+      "name": "桃莉鸭",
+      "mid": 1513368379
+    },
+    "pubdate": 1796342400,
+    "duration": 198
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E6%96%B0%E6%98%A5%E4%BC%9A&order=pubdate",
+    "observedAt": "2026-12-11T07:37:55.668Z",
+    "httpStatus": 200,
+    "htmlSha256": "c1584ff2aabedb72107ebfdfc0d9fbb384d5ccde717ee28a1c59254aeb2466e4",
+    "indexedTitle": "2027年AI娘新春会征稿",
+    "indexedPublisher": "桃莉鸭"
+  },
+  "sourceSha256": "7a02c0980608660d6c9e45a3655f538fccb0974f31a5f07ab807439ff6465f7b",
+  "descriptionSha256": "ec865ed3a4217fe3cf98f821637d2e5a5504830a4af3b2bb9f526f125e5ebd07",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 397498774,
+      "name": "偶鲸鲸"
+    },
+    {
+      "publisherId": 1513368379,
+      "name": "桃莉鸭"
+    },
+    {
+      "publisherId": 44748304,
+      "name": "冬冰"
+    },
+    {
+      "publisherId": 1931150416,
+      "name": "蒙德砍壬"
+    },
+    {
+      "publisherId": 38871361,
+      "name": "暮之鸣"
+    },
+    {
+      "publisherId": 3546316,
+      "name": "那就那就打断"
+    },
+    {
+      "publisherId": 23315338,
+      "name": "这个刀子真甜"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/869535d8c628d5d61c5bcfffa8cfae2d32b45019.jpg",
+    "observedAt": "2026-12-11T07:41:12.168Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 163575,
+    "sha256": "d14a1b00a33aeea9dd1439845423b184ff037c56829dc11c9fc48efb3548a760"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

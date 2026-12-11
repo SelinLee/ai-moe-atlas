@@ -1,0 +1,52 @@
+{
+  "url": "https://www.bilibili.com/video/BV1xXC5zLEky/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:39:57.605Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1xXC5zLEky",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1xXC5zLEky",
+    "title": "【Claude x 大肥鱼】超甜的双向暗恋！「好きだから。-因为喜欢你。」【手书】",
+    "owner": {
+      "name": "朝夕晓梦",
+      "mid": 171767133
+    },
+    "pubdate": 1796879808,
+    "duration": 292
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E6%89%8B%E4%B9%A6&order=pubdate",
+    "observedAt": "2026-12-11T07:37:26.977Z",
+    "httpStatus": 200,
+    "htmlSha256": "ad75d2b99349d01076bd08042735e284034929b81a5d860d21e758783d968aeb",
+    "indexedTitle": "【Claude x 大肥鱼】超甜的双向暗恋！「好きだから。-因为喜欢你。」【手书】",
+    "indexedPublisher": "朝夕晓梦"
+  },
+  "sourceSha256": "4367923345886bb0ce61d0fe67c41b7e5c13e5b1392ba6f324db4edeeb9af17f",
+  "descriptionSha256": "ba20c97f6eb9277162bbcb9dfdf6f6aa45ba2f8e111b29feae493076a9097627",
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    },
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "上善无形",
+      "url": "https://space.bilibili.com/4456176"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/821bc473e3304e751e0131ec33b50d359ca2b401.jpg",
+    "observedAt": "2026-12-11T07:39:59.513Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 253968,
+    "sha256": "4dee54719596b89f0c859c6e83f1f0dd116ba14759ce6d7cab674b0eaa6af53f"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

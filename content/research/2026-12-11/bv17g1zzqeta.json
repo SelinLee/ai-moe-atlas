@@ -1,0 +1,47 @@
+{
+  "url": "https://www.bilibili.com/video/BV17G1zzqETA/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:40:18.904Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV17G1zzqETA",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV17G1zzqETA",
+    "title": "大肥鱼，哈基米，克劳德，GPT激情演绎《大家都是AI娘》【AI MV大赛】",
+    "owner": {
+      "name": "若非图",
+      "mid": 14134153
+    },
+    "pubdate": 1796182200,
+    "duration": 207
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%E5%A8%98%20%E7%BF%BB%E5%94%B1&order=pubdate",
+    "observedAt": "2026-12-11T07:37:31.725Z",
+    "httpStatus": 200,
+    "htmlSha256": "0e0d2224cb348db1f2ac5e441dbd03de39c1f0b83e0614e5eb4a07eac3ce89c5",
+    "indexedTitle": "大肥鱼，哈基米，克劳德，GPT激情演绎《大家都是AI娘》【AI MV大赛】",
+    "indexedPublisher": "若非图"
+  },
+  "sourceSha256": "aba4f23df4b51573ff3c95828508bd8a11d16851f4befdcab32919e83bfcf34f",
+  "descriptionSha256": "9766526957c7379a9941791e75b1516c070842a979314d025cda49430fb3dc45",
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/4a98166afc25c1f6f77573bbe2cff4ea99b34d20.jpg",
+    "observedAt": "2026-12-11T07:40:21.151Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 538174,
+    "sha256": "7743d8b7a11806a682954c966aac7c743cdcb31b9b3e06b507306343ee368d0f"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

@@ -1,0 +1,57 @@
+{
+  "url": "https://www.bilibili.com/video/BV17ekYz7EWk/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:40:13.833Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV17ekYz7EWk",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV17ekYz7EWk",
+    "title": "Deepseek×Claude ×GPT｜《嫂子的酒》｜改词版-专业修水管 【AI 娘宿舍 EP2】",
+    "owner": {
+      "name": "咩嗷喵mieao",
+      "mid": 490190228
+    },
+    "pubdate": 1796524200,
+    "duration": 80
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%E5%A8%98%20%E7%BF%BB%E5%94%B1&order=pubdate",
+    "observedAt": "2026-12-11T07:37:31.725Z",
+    "httpStatus": 200,
+    "htmlSha256": "0e0d2224cb348db1f2ac5e441dbd03de39c1f0b83e0614e5eb4a07eac3ce89c5",
+    "indexedTitle": "Deepseek×Claude ×GPT｜《嫂子的酒》｜改词版-专业修水管 【AI 娘宿舍 EP2】",
+    "indexedPublisher": "咩嗷喵mieao"
+  },
+  "sourceSha256": "f5541cfd490a95312816dfd4c3fab3bd1e8d2f63717948aedb5dc9b2d630cefa",
+  "descriptionSha256": "33c24e60ee19cec1b335c74215ea7dbf585737e4365f213624dbd91eab184a17",
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    },
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "上善无形",
+      "url": "https://space.bilibili.com/4456176"
+    },
+    {
+      "role": "uploader-cited-audio",
+      "title": "烛不遥 · BV1Yo4h6UE11",
+      "url": "https://www.bilibili.com/video/BV1Yo4h6UE11/"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/fc4ea7c596e6195100d78f444882318cb66767e2.jpg",
+    "observedAt": "2026-12-11T07:40:17.136Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 410513,
+    "sha256": "11f0b630f89299996145b73fe4527eeafa27efcd26adfc734a3e24fe7cb7bd6b"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

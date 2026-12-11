@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1731zzMEZi/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:40:26.668Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1731zzMEZi",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1731zzMEZi",
+    "title": "《达拉崩吧》MV|3D版【AI演绎小剧场】",
+    "owner": {
+      "name": "本鱼不摸鲸",
+      "mid": 1276257362
+    },
+    "pubdate": 1796177737,
+    "duration": 133
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=DeepSeek%E5%A8%98%203D&order=pubdate",
+    "observedAt": "2026-12-11T07:37:35.505Z",
+    "httpStatus": 200,
+    "htmlSha256": "eface82f1fb07d17c051ac37e9bd0f581402b12e6bacd1a9d069cff3ca015269",
+    "indexedTitle": "《达拉崩吧》MV|3D版【AI演绎小剧场】",
+    "indexedPublisher": "本鱼不摸鲸"
+  },
+  "sourceSha256": "f684ab951aa06e6901e0c62034baa29457556d0005db5a7932d631e2e6e7c83a",
+  "descriptionSha256": "4983bfe866fa7c790682e6beeecd5eb57aa3f1f14a92806bd6541e694edf922f",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/52c3d9b84316bb0133bac95a90dd55fd8eb2bf82.jpg",
+    "observedAt": "2026-12-11T07:40:37.311Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 222253,
+    "sha256": "b118230564419f845b3c2915c35202f060c1ccb116c2942d10936dbeb81e3146"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

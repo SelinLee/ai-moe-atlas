@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1HAkCzEECi/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:40:05.908Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1HAkCzEECi",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1HAkCzEECi",
+    "title": "开发日常之：不要让鱼碰画笔",
+    "owner": {
+      "name": "血堂在何方",
+      "mid": 3537114964691362
+    },
+    "pubdate": 1796308951,
+    "duration": 19
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E6%89%8B%E4%B9%A6&order=pubdate",
+    "observedAt": "2026-12-11T07:37:26.977Z",
+    "httpStatus": 200,
+    "htmlSha256": "ad75d2b99349d01076bd08042735e284034929b81a5d860d21e758783d968aeb",
+    "indexedTitle": "开发日常之：不要让鱼碰画笔",
+    "indexedPublisher": "血堂在何方"
+  },
+  "sourceSha256": "fce6923df5e00853ea1a4ac32290ae3be14b0cc71f6b3a581c887cd39ce55696",
+  "descriptionSha256": "594486f72b2542008939c0f7ed94aaee9e345e6c9cc4b99e68b93fffc0b522b9",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/a5c77826e204748cb66e29d5944b9b4cddbf9f5e.jpg",
+    "observedAt": "2026-12-11T07:40:06.717Z",
+    "httpStatus": 200,
+    "width": 540,
+    "height": 405,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 76913,
+    "sha256": "0311008d938b425ffcf9d94f67fc78988870a5d04cbfa80bfe97e7ff88715df0"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

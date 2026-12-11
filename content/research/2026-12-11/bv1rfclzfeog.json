@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1RfCLzFEog/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:41:07.328Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1RfCLzFEog",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1RfCLzFEog",
+    "title": "【2027 AI娘新春会后台】第2集：狐狸与鸭",
+    "owner": {
+      "name": "憨的婴儿车",
+      "mid": 351758677
+    },
+    "pubdate": 1796875200,
+    "duration": 110
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E6%96%B0%E6%98%A5%E4%BC%9A&order=pubdate",
+    "observedAt": "2026-12-11T07:37:55.668Z",
+    "httpStatus": 200,
+    "htmlSha256": "c1584ff2aabedb72107ebfdfc0d9fbb384d5ccde717ee28a1c59254aeb2466e4",
+    "indexedTitle": "【2027 AI娘新春会后台】第2集：狐狸与鸭",
+    "indexedPublisher": "憨的婴儿车"
+  },
+  "sourceSha256": "f48cf59a9905aa90d9f523cb95d647fe94cf8265166e2ed0a3a3e0975f2d1775",
+  "descriptionSha256": "3534c484435a4d8fb7f40c150de3e7c85e83f1fd33435387f5c8b8d0a3260160",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/438140120617ae759519c6a4fd51e4cec8b419a8.jpg",
+    "observedAt": "2026-12-11T07:41:08.843Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 371324,
+    "sha256": "22c96101d735d02a43bbd8a716fc14bd95579a8b1b0659253e7ec6b407dd42d4"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

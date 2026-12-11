@@ -1,0 +1,53 @@
+{
+  "url": "https://www.bilibili.com/video/BV1vnC6zAEcw/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:40:46.126Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vnC6zAEcw",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1vnC6zAEcw",
+    "title": "【AI娘×アイドル】“即便只是算力编织的谎言，那也是完美的AI！”",
+    "owner": {
+      "name": "XLOIEUD",
+      "mid": 36247748
+    },
+    "pubdate": 1796861400,
+    "duration": 214
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Gemini%E5%A8%98%20MV&order=pubdate",
+    "observedAt": "2026-12-11T07:37:39.846Z",
+    "httpStatus": 200,
+    "htmlSha256": "050ee7f1c2ca3a935ae97ad7fbc52e0894c89b46126952487813e6d6a1b2b2fc",
+    "indexedTitle": "【AI娘×アイドル】“即便只是算力编织的谎言，那也是完美的AI！”",
+    "indexedPublisher": "XLOIEUD"
+  },
+  "sourceSha256": "c704bc6776cef3f7d4ff7be67d395a68bd281a6d9aa3c89a818aee4187e9874a",
+  "descriptionSha256": "07b8e697211b0e949c3c6821ed10fd03dacca557978ecd1a4fcd47c62bec8c62",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    }
+  ],
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/87016bf1fea5d75921969738705b792422a43980.jpg",
+    "observedAt": "2026-12-11T07:40:47.777Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 304567,
+    "sha256": "c1e2c7eb3e5a4bdaf58d1cfad74bd27899292c80b1b0d86c450b469ea327a99f"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

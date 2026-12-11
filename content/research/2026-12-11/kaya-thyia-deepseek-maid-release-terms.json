@@ -1,0 +1,65 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://github.com/KayaThyia/DeepSeek-Maid-3D/blob/e7746dd63f6547dee02a19b0cdf725350bac0ec6/README.md",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-11T07:44:24.984Z",
+  "pinnedFiles": [
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/KayaThyia/DeepSeek-Maid-3D/e7746dd63f6547dee02a19b0cdf725350bac0ec6/README.md",
+      "documentUrl": "https://github.com/KayaThyia/DeepSeek-Maid-3D/blob/e7746dd63f6547dee02a19b0cdf725350bac0ec6/README.md",
+      "commit": "e7746dd63f6547dee02a19b0cdf725350bac0ec6",
+      "sha256": "973bc8d5e03e8a847dca9f7f4610779ec318abe73208a3da32a7e2fa6d1ea07d",
+      "gitBlobSha": "c0b196f4271b794ee55ba966013afe792d7e3205",
+      "bytes": 4895,
+      "observedAt": "2026-12-11T07:44:24.984Z",
+      "httpStatus": 200
+    },
+    {
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/KayaThyia/DeepSeek-Maid-3D/e7746dd63f6547dee02a19b0cdf725350bac0ec6/LICENSE",
+      "documentUrl": "https://github.com/KayaThyia/DeepSeek-Maid-3D/blob/e7746dd63f6547dee02a19b0cdf725350bac0ec6/LICENSE",
+      "commit": "e7746dd63f6547dee02a19b0cdf725350bac0ec6",
+      "sha256": "4d7fac88b26cf0b246a647174c6c1325233dbc1065ed52dfa47309ea624bc1ba",
+      "gitBlobSha": "3ebbad3c7e8428945a1419d218835382fecf8257",
+      "bytes": 544,
+      "observedAt": "2026-12-11T07:44:25.419Z",
+      "httpStatus": 200
+    }
+  ],
+  "release": {
+    "url": "https://github.com/KayaThyia/DeepSeek-Maid-3D/releases/tag/v1.0",
+    "tag": "v1.0",
+    "publishedAt": "2026-11-27T23:07:34Z",
+    "releaseResponseSha256": "a7120218318b4c6924c58f2de89e81f54888dbbebef5f2334a55fb54cd837e5b",
+    "assets": [
+      {
+        "name": "DeepSeek_Maid_v1.0_Full_550K.blend",
+        "url": "https://github.com/KayaThyia/DeepSeek-Maid-3D/releases/download/v1.0/DeepSeek_Maid_v1.0_Full_550K.blend",
+        "bytes": 257003181,
+        "publishedDigest": "sha256:fbeaffa5dc5403631f53ecc2aa4f04c76c1a96e5612ed151fd256d43520817e6"
+      },
+      {
+        "name": "DeepSeek_Maid_v1.0_Lite_100K.blend",
+        "url": "https://github.com/KayaThyia/DeepSeek-Maid-3D/releases/download/v1.0/DeepSeek_Maid_v1.0_Lite_100K.blend",
+        "bytes": 227031999,
+        "publishedDigest": "sha256:6edc84bfaf77998cb258bdc6caa033c5000a34c81c044396eafc8ff0d956aae8"
+      }
+    ]
+  },
+  "licence": {
+    "publication": "https://github.com/KayaThyia/DeepSeek-Maid-3D/blob/e7746dd63f6547dee02a19b0cdf725350bac0ec6/LICENSE",
+    "declaration": {
+      "line": 6,
+      "text": "- All 3D models, rigs, textures, and stage code in this repository are fan-made derivative works shared strictly for non-commercial learning, community fun, and derivative fan creations with attribution."
+    },
+    "scope": "Publisher states CC BY-NC-SA 4.0 for the fan-made rig, model, textures and stage code and credits ZipZipPipe for the originating design."
+  },
+  "creatorDemo": {
+    "url": "https://www.bilibili.com/video/BV1tM1PzpEjf/",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tM1PzpEjf",
+    "sourceSha256": "2b9787ed6ef9b348b1ad3ee3650957ae459b83bcf905fbb5c33a44c4c77da755",
+    "publisherId": 23165499
+  },
+  "scope": "Pinned project and licence files, tagged release metadata, and the creator’s demonstration verified. Blender package digests are recorded as published by GitHub."
+}

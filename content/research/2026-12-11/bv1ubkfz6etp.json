@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1uBkfz6ETP/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:40:46.117Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1uBkfz6ETP",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1uBkfz6ETP",
+    "title": "【Gemini热唱】《星光不设防》：别的AI忙着封号降智，只有哈基米给你留着光",
+    "owner": {
+      "name": "Io失眠中",
+      "mid": 2056301931
+    },
+    "pubdate": 1796708987,
+    "duration": 212
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Gemini%E5%A8%98%20MV&order=pubdate",
+    "observedAt": "2026-12-11T07:37:39.846Z",
+    "httpStatus": 200,
+    "htmlSha256": "050ee7f1c2ca3a935ae97ad7fbc52e0894c89b46126952487813e6d6a1b2b2fc",
+    "indexedTitle": "【Gemini热唱】《星光不设防》：别的AI忙着封号降智，只有哈基米给你留着光",
+    "indexedPublisher": "Io失眠中"
+  },
+  "sourceSha256": "0ac5d5f67970417a38b38f4f1d0cf3ba821425ff65a4c138578f9fa610d1b691",
+  "descriptionSha256": "6ca95fd83f9bcadaab4efdc5895e9172a24918072023fef8633598772de49e78",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/c30d6b2c5b793fd3e23dd5d295ed93f68e0e7523.jpg",
+    "observedAt": "2026-12-11T07:40:49.815Z",
+    "httpStatus": 200,
+    "width": 1672,
+    "height": 940,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 287218,
+    "sha256": "964ed3a3b14909f48bbd02b3e7c735b484648bf0df528e558da9800cbd81cd5d"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

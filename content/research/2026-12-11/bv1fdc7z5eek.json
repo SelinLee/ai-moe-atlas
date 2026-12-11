@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1FDC7z5Eek/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:39:30.205Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1FDC7z5Eek",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1FDC7z5Eek",
+    "title": "【ChatGPT/AI娘】Trending Topic Feat.GUMI",
+    "owner": {
+      "name": "希茶TVTEA",
+      "mid": 3546947782707530
+    },
+    "pubdate": 1796883301,
+    "duration": 158
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E6%89%8B%E4%B9%A6&order=pubdate",
+    "observedAt": "2026-12-11T07:37:23.354Z",
+    "httpStatus": 200,
+    "htmlSha256": "2f519472b4f7b9061f3e3fb7c82aa48cc33d04ff6843e299f6299a83d236c6f0",
+    "indexedTitle": "【ChatGPT/AI娘】Trending Topic Feat.GUMI",
+    "indexedPublisher": "希茶TVTEA"
+  },
+  "sourceSha256": "f00f3581d8f633b6adddd1b52f84f59c32d977bab4ed53daa7dc6883eedcf2ae",
+  "descriptionSha256": "b9deb0d9e0a42bcbdfaec2b510ee2c527ae6c3ddeda305294f50d62e4a5fbb3e",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/c70c2374ef881d1789158866f2ed2fe67fe38c7d.jpg",
+    "observedAt": "2026-12-11T07:39:35.206Z",
+    "httpStatus": 200,
+    "width": 1080,
+    "height": 607,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 271021,
+    "sha256": "a7d31f2d63c66014ab4f80500f42be8568e706f82f8c2415de98d5183dd28012"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

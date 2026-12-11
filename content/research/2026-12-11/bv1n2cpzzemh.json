@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1n2CPzzEMH/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:40:57.914Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1n2CPzzEMH",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1n2CPzzEMH",
+    "title": "【Gemini娘原创术曲MV】喵喵霓虹！// ニャン・ニャン・ネオン！",
+    "owner": {
+      "name": "极其极其极其Cat",
+      "mid": 512412890
+    },
+    "pubdate": 1796489752,
+    "duration": 147
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Gemini%E5%A8%98%20MV&order=pubdate",
+    "observedAt": "2026-12-11T07:37:39.846Z",
+    "httpStatus": 200,
+    "htmlSha256": "050ee7f1c2ca3a935ae97ad7fbc52e0894c89b46126952487813e6d6a1b2b2fc",
+    "indexedTitle": "【Gemini娘原创术曲MV】喵喵霓虹！// ニャン・ニャン・ネオン！",
+    "indexedPublisher": "极其极其极其Cat"
+  },
+  "sourceSha256": "68d328e7fe9e4c9525b31ff3792869a57b6593d3f9229a533bdc7b53ee1992ce",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/586d0021c805c4156ee0f8691b4104f0c0c4efae.jpg",
+    "observedAt": "2026-12-11T07:41:00.861Z",
+    "httpStatus": 200,
+    "width": 1200,
+    "height": 675,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 168558,
+    "sha256": "cd06ab3909fed62a5b9a1afc088d3c8d3b9450d18be414832eb79adbbdc1a9a8"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

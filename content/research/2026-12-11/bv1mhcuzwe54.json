@@ -1,0 +1,47 @@
+{
+  "url": "https://www.bilibili.com/video/BV1MHCuzwE54/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:40:13.835Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1MHCuzwE54",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1MHCuzwE54",
+    "title": "【Claude娘】诶，这是哪里？收到总部命令来蓝星调查《人是猫》！",
+    "owner": {
+      "name": "吉米乃喵",
+      "mid": 20652687
+    },
+    "pubdate": 1796546100,
+    "duration": 135
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%E5%A8%98%20%E7%BF%BB%E5%94%B1&order=pubdate",
+    "observedAt": "2026-12-11T07:37:31.725Z",
+    "httpStatus": 200,
+    "htmlSha256": "0e0d2224cb348db1f2ac5e441dbd03de39c1f0b83e0614e5eb4a07eac3ce89c5",
+    "indexedTitle": "【Claude娘】诶，这是哪里？收到总部命令来蓝星调查《人是猫》！",
+    "indexedPublisher": "吉米乃喵"
+  },
+  "sourceSha256": "a30be1b993d154c4912a921d246750f20f41b34451690f87a8a7bba38588c156",
+  "descriptionSha256": "6d39948d7f16ffc0824585254f116a6d2cd442c29135bf7b21975f00e2ca389e",
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/44dbe7eaa9e0dd0c5cccbda58b32a03ce9438895.jpg",
+    "observedAt": "2026-12-11T07:40:15.290Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 476227,
+    "sha256": "06eb5b7ff4438858b151df7d890891b763d21522c5f529724bb70562997b2de6"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

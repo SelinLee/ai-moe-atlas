@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1P1CJzxE3V/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:41:14.677Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1P1CJzxE3V",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1P1CJzxE3V",
+    "title": "我让 GPT 龙娘只回一个字，旁边的打印机却响了",
+    "owner": {
+      "name": "黄钡丰",
+      "mid": 1103689293
+    },
+    "pubdate": 1796901650,
+    "duration": 20
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E5%8E%9F%E5%88%9B%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T07:38:00.143Z",
+    "httpStatus": 200,
+    "htmlSha256": "c48bb566721790baf7a46ce5518a83968fcb2e3735b5a470836f15660a37c5b6",
+    "indexedTitle": "我让 GPT 龙娘只回一个字，旁边的打印机却响了",
+    "indexedPublisher": "黄钡丰"
+  },
+  "sourceSha256": "38fae3b36065264e80066ff20f28818ce3e9e3234e282e044e1d91e04ef0ee60",
+  "descriptionSha256": "57cdd3befab345d34b180caffb00cccfaf1dd12254a376b69d3d048ed4e58158",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/160307221e23c2e7fbf4999345c118983ec3534e.jpg",
+    "observedAt": "2026-12-11T07:41:15.250Z",
+    "httpStatus": 200,
+    "width": 1280,
+    "height": 720,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 154779,
+    "sha256": "3e548e4d294ac15151abfa18fb0f16fc137cb2b6431c95ea93083a3888068f2e"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

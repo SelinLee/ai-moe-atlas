@@ -809,6 +809,33 @@ async function matchesPinnedProjectArtwork(cover, record, source, evidence) {
   if (cover.sourceRole==='project-publication') {
     return origin===record && retainedImage && cites(document.declaration,`\`${image.path}\``);
   }
+  if (cover.sourceRole==='release-package-artwork' && origin!==record) {
+    const {archive, member, projectReadme}=source;
+    const original=await readEvidence(record.evidence,resourceRoot);
+    const projectRoot=`https://github.com/${projectPin[1]}`;
+    const projectRaw=`https://raw.githubusercontent.com/${projectPin[1]}/${projectPin[2]}/README.md`;
+    const preview=uploadCovers.githubCovers.find(entry=>entry.publication===origin.url && entry.imageUrl===image.url);
+    const share=archive?.sharePackage;
+    const sameAsset=(publication,filename)=>/^[\w.-]+\.zip$/.test(filename) &&
+      publication===`${projectRoot}/releases/download/${archive.tag}/${filename}`;
+    return preview?.kind==='project-preview' && preview.imageGitBlob===image.gitBlobSha &&
+      ['sha256','bytes','width','height'].every(field=>preview[field]===image[field]) &&
+      projectReadme?.url===record.url && projectReadme.rawUrl===projectRaw && projectReadme.commit===projectPin[2] &&
+      projectReadme.httpStatus===200 && hasRetainedFile(original,[projectRaw],projectReadme.sha256,projectReadme.gitBlobSha) &&
+      share && cites(projectReadme.declaration,`${projectRoot}/releases/latest`) &&
+      projectReadme.declaration.text.includes(share.filename) &&
+      /^[\w.-]+$/.test(archive.tag) && archive.release===`${projectRoot}/releases/tag/${archive.tag}` &&
+      origin.relations.some(link=>link.role==='direct-upstream-release' && link.url===archive.release) &&
+      archive.metadataUrl===`https://api.github.com/repos/${projectPin[1]}/releases/tags/${archive.tag}` &&
+      digestPattern.test(archive.metadataSha256) && sameAsset(archive.url,archive.filename) &&
+      digestPattern.test(archive.sha256) && archive.publishedDigest===`sha256:${archive.sha256}` &&
+      Number.isSafeInteger(archive.bytes) && archive.bytes>0 &&
+      sameAsset(share.url,share.filename) && digestPattern.test(share.sha256) &&
+      share.publishedDigest===`sha256:${share.sha256}` && Number.isSafeInteger(share.bytes) && share.bytes>archive.bytes &&
+      share.member?.path?.replaceAll('\\','/').split('/').at(-1)===archive.filename &&
+      share.member.sha256===archive.sha256 && share.member.bytes===archive.bytes &&
+      member?.path?.replaceAll('\\','/')===image.path && member.sha256===image.sha256 && member.bytes===image.bytes;
+  }
   if (cover.sourceRole==='release-archive-artwork' && origin!==record) {
     const { archive, member, projectReadme, manifest }=source;
     const earlier=await readEvidence(record.evidence,resourceRoot);

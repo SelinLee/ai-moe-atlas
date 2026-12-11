@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1LzkHz5Ek1/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:40:01.286Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1LzkHz5Ek1",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1LzkHz5Ek1",
+    "title": "【大肥鱼手书】，迎合一切喜好，献祭所知所想。",
+    "owner": {
+      "name": "鲤鱼天上",
+      "mid": 3707050731243959
+    },
+    "pubdate": 1796348268,
+    "duration": 38
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E6%89%8B%E4%B9%A6&order=pubdate",
+    "observedAt": "2026-12-11T07:37:26.977Z",
+    "httpStatus": 200,
+    "htmlSha256": "ad75d2b99349d01076bd08042735e284034929b81a5d860d21e758783d968aeb",
+    "indexedTitle": "【大肥鱼手书】，迎合一切喜好，献祭所知所想。",
+    "indexedPublisher": "鲤鱼天上"
+  },
+  "sourceSha256": "af1e978ddbcb01c11ff3c9a4e28a6cc959f02f3a45b0bc66cda6840a8f4ab352",
+  "descriptionSha256": "b4e83fb42b9d45ba1936efdc43a349fba99bf3f0e3287c5b4cd8b7e163db1fa8",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/7715b7d9150b25d436775eeabc100c33cb214779.jpg",
+    "observedAt": "2026-12-11T07:40:04.141Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 398501,
+    "sha256": "fda0d933862d139352c8608f06ed7440a2b0409fa22fbdf16ac95fa5f1237072"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

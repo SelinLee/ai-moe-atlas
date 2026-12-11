@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1VcCqzJE39/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:41:07.334Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1VcCqzJE39",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1VcCqzJE39",
+    "title": "【2027 AI娘新春会后台】第一集：验牌",
+    "owner": {
+      "name": "憨的婴儿车",
+      "mid": 351758677
+    },
+    "pubdate": 1796810400,
+    "duration": 111
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E6%96%B0%E6%98%A5%E4%BC%9A&order=pubdate",
+    "observedAt": "2026-12-11T07:37:55.668Z",
+    "httpStatus": 200,
+    "htmlSha256": "c1584ff2aabedb72107ebfdfc0d9fbb384d5ccde717ee28a1c59254aeb2466e4",
+    "indexedTitle": "【2027 AI娘新春会后台】第一集：验牌",
+    "indexedPublisher": "憨的婴儿车"
+  },
+  "sourceSha256": "327067c186769d121c1053a44370cd0097d28de1e528bbcdf243dca1de4fbb4c",
+  "descriptionSha256": "bcddca424b2e101df05d3627ce56f51e385ce1d727407d18fee7a45715755f52",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/fc1314ee831d1f5ea8c5216134c7cc46f2a62ca7.jpg",
+    "observedAt": "2026-12-11T07:41:09.844Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 213050,
+    "sha256": "d7170193807b27c4b0c8c2c370c64ee8bad6e6684f216090ed9d4c9716579fa1"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

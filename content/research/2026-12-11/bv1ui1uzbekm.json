@@ -1,0 +1,52 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Ui1uzBEKm/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:39:54.264Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Ui1uzBEKm",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1Ui1uzBEKm",
+    "title": "【Claude×DeepSeek/提线纸偶手书】The Last Dance",
+    "owner": {
+      "name": "Tisitan",
+      "mid": 1622067
+    },
+    "pubdate": 1795873140,
+    "duration": 25
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E6%89%8B%E4%B9%A6&order=pubdate",
+    "observedAt": "2026-12-11T07:37:23.354Z",
+    "httpStatus": 200,
+    "htmlSha256": "2f519472b4f7b9061f3e3fb7c82aa48cc33d04ff6843e299f6299a83d236c6f0",
+    "indexedTitle": "【Claude×DeepSeek/提线纸偶手书】The Last Dance",
+    "indexedPublisher": "Tisitan"
+  },
+  "sourceSha256": "f7d144c5411190e852f382a05fd805ce60a37370c5e589f1f275b40d544acd3a",
+  "descriptionSha256": "6bae7411d195a38b2064f5bddac54777005784def271bcef041398c98f16e9a9",
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    },
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "上善无形",
+      "url": "https://space.bilibili.com/4456176"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/70b888207e511968cd7874cbcf5144f8fbe37ab6.jpg",
+    "observedAt": "2026-12-11T07:39:55.834Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 280962,
+    "sha256": "7fbca39be9e87b15369a971790666613e4dc3d89a80a7083cae7ba4a4788575e"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

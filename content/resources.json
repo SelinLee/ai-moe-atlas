@@ -83608,9 +83608,9 @@
       "publisher": "rattlesdike",
       "url": "https://github.com/rattlesdike/codex-dragon-pet-share/blob/da96d7432be873926e10a16fbd7005291518becb/README.md",
       "summary": {
-        "zh": "作者说明功能包括本机用量面板、任务完成提示与支持站点的账单查询。",
-        "en": "The creator documents a local usage panel, task-completion cues, and billing checks for supported services.",
-        "ja": "作者はローカル使用量パネル・タスク完了通知・対応サービスの請求確認を記載。"
+        "zh": "白紫 GPT 龙娘 Windows 桌宠，附 Codex 用量面板。配图与项目发布包中的立绘字节一致，链接固定版 macOS 移植项目公开的副本。",
+        "en": "A white-and-purple GPT Dragon Girl Windows pet with a Codex usage panel. Its linked portrait is the pinned macOS port copy, byte-identical to the one in the Windows plugin release.",
+        "ja": "白紫の GPT 竜娘の Windows ペット。Codex の使用状況を表示。画像は固定版 macOS 移植の公開ファイルで、Windows プラグインの同梱立ち絵とバイト単位で一致。"
       },
       "rights": {
         "zh": "固定说明注明形象为 AI 生成同人，代码许可不覆盖图片、动图与音效的再分发。",
@@ -83622,7 +83622,23 @@
         "sha256": "9b45b7246d10c094e5ecd4918d075396b0adeb74fc811960ae54e6f4f739eb46",
         "kind": "browser-metadata-extract"
       },
-      "relations": [],
+      "relations": [
+        {
+          "role": "official-release",
+          "title": "rattlesdike · v1.1.0",
+          "url": "https://github.com/rattlesdike/codex-dragon-pet-share/releases/tag/v1.1.0"
+        },
+        {
+          "role": "release-package-artwork",
+          "title": "nishenzhishun · macOS",
+          "url": "https://github.com/nishenzhishun/codex-dragon-pet-macos/blob/97886c7fdb70eb33c83da88f78e1ea3f67b58360/README.md"
+        },
+        {
+          "role": "artwork-attribution",
+          "title": "macOS · THIRD_PARTY_NOTICES.md",
+          "url": "https://github.com/nishenzhishun/codex-dragon-pet-macos/blob/97886c7fdb70eb33c83da88f78e1ea3f67b58360/THIRD_PARTY_NOTICES.md"
+        }
+      ],
       "usage": "source-only",
       "downloadable": false,
       "addedAt": "2026-11-27",
@@ -200929,13 +200945,13 @@
         }
       ],
       "likes": {
-        "count": 10381,
-        "observedAt": "2026-12-11T07:15:02.862Z",
+        "count": 10438,
+        "observedAt": "2026-12-11T07:41:17.666Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1shCezwEA1",
         "evidence": {
-          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-existing-visuals-and-fan-discovery.json",
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json",
           "kind": "browser-metadata-extract",
-          "sha256": "8e7678a965d181cb96e5f81af648d5ea8e69ea65f95bb8874ae440469a9e432b"
+          "sha256": "efabf68e2f28a12298105607c8f52b27885ce44ba65537eebfcddf9a73470a54"
         }
       }
     },
@@ -201308,13 +201324,13 @@
         }
       ],
       "likes": {
-        "count": 8504,
-        "observedAt": "2026-12-11T07:15:16.995Z",
+        "count": 8510,
+        "observedAt": "2026-12-11T07:41:21.083Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1X2CTzKECk",
         "evidence": {
-          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-existing-visuals-and-fan-discovery.json",
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json",
           "kind": "browser-metadata-extract",
-          "sha256": "8e7678a965d181cb96e5f81af648d5ea8e69ea65f95bb8874ae440469a9e432b"
+          "sha256": "efabf68e2f28a12298105607c8f52b27885ce44ba65537eebfcddf9a73470a54"
         }
       }
     },
@@ -201790,13 +201806,13 @@
         }
       ],
       "likes": {
-        "count": 3569,
-        "observedAt": "2026-12-11T07:15:32.152Z",
+        "count": 3627,
+        "observedAt": "2026-12-11T07:41:21.081Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vBCjzYEXR",
         "evidence": {
-          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-existing-visuals-and-fan-discovery.json",
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json",
           "kind": "browser-metadata-extract",
-          "sha256": "8e7678a965d181cb96e5f81af648d5ea8e69ea65f95bb8874ae440469a9e432b"
+          "sha256": "efabf68e2f28a12298105607c8f52b27885ce44ba65537eebfcddf9a73470a54"
         }
       }
     },
@@ -202342,12 +202358,12 @@
       ],
       "likes": {
         "count": 18449,
-        "observedAt": "2026-12-11T07:18:46.107Z",
+        "observedAt": "2026-12-11T07:41:24.346Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1a5y6zcEWv",
         "evidence": {
-          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-existing-visuals-and-fan-discovery.json",
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json",
           "kind": "browser-metadata-extract",
-          "sha256": "8e7678a965d181cb96e5f81af648d5ea8e69ea65f95bb8874ae440469a9e432b"
+          "sha256": "efabf68e2f28a12298105607c8f52b27885ce44ba65537eebfcddf9a73470a54"
         }
       }
     },
@@ -202557,6 +202573,2751 @@
           "role": "code-license",
           "title": "MIT · LICENSE",
           "url": "https://github.com/bilili-syy/hakimi-pet-rs/blob/5272f0d0c140c52484699283985dd4fd9307b1a2/LICENSE"
+        }
+      ]
+    },
+    {
+      "id": "bv14vk9zhegk",
+      "bvid": "BV14Vk9zHEGK",
+      "category": "animation",
+      "subtype": "mv",
+      "publishedAt": "2026-12-10T09:30:00.000Z",
+      "title": {
+        "zh": "Gemini 与用户 · LD90",
+        "en": "Gemini and User · LD90",
+        "ja": "Gemini とユーザー · LD90"
+      },
+      "summary": {
+        "zh": "以 Gemini 与用户为主角的《LD90》手书，原帖列有原作与翻唱署名。",
+        "en": "An LD90 animatic featuring Gemini and User. The upload credits the original work and cover.",
+        "ja": "Gemini とユーザーが登場する『LD90』の手描き風動画。原作とカバーのクレジットを記載。"
+      },
+      "sourceTitle": "“猫猫（我）极其想，再见你一面”｜LD90 for Gemini & User.",
+      "publisher": "桧木H1nOKl",
+      "url": "https://www.bilibili.com/video/BV14Vk9zHEGK/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-10",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv14vk9zhegk.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "7e60f387d0c0ca39e31e4cb014dc94a42742f9c13dfcb5eb6cff30d91b437268"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:39:30.231Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "桧木H1nOKl",
+          "url": "https://space.bilibili.com/88425632"
+        },
+        {
+          "role": "uploader-credited-character-creator",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        }
+      ],
+      "likes": {
+        "count": 89,
+        "observedAt": "2026-12-11T07:39:30.231Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV14Vk9zHEGK",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "efabf68e2f28a12298105607c8f52b27885ce44ba65537eebfcddf9a73470a54"
+        }
+      }
+    },
+    {
+      "id": "bv1fdc7z5eek",
+      "bvid": "BV1FDC7z5Eek",
+      "category": "animation",
+      "subtype": "mv",
+      "publishedAt": "2026-12-10T06:15:01.000Z",
+      "title": {
+        "zh": "ChatGPT 龙娘 · Trending Topic",
+        "en": "ChatGPT Dragon Girl · Trending Topic",
+        "ja": "ChatGPT 竜娘 · Trending Topic"
+      },
+      "summary": {
+        "zh": "希茶TVTEA发布的白龙娘音乐二创，原帖链接 GUMI 版原作。",
+        "en": "A White Dragon Girl music fan work by 希茶TVTEA, with the original GUMI version linked in the upload.",
+        "ja": "希茶TVTEA による白竜娘の楽曲二次創作。元投稿に GUMI 版の原作リンクを掲載。"
+      },
+      "sourceTitle": "【ChatGPT/AI娘】Trending Topic Feat.GUMI",
+      "publisher": "希茶TVTEA",
+      "url": "https://www.bilibili.com/video/BV1FDC7z5Eek/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-10",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1fdc7z5eek.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "34415e272b1db5bcaaba082e8bc34fd95f07c6aa6bdd15e5de0bc21f7cf9ef3a"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:39:30.205Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "希茶TVTEA",
+          "url": "https://space.bilibili.com/3546947782707530"
+        }
+      ],
+      "likes": {
+        "count": 38,
+        "observedAt": "2026-12-11T07:39:30.205Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1FDC7z5Eek",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "efabf68e2f28a12298105607c8f52b27885ce44ba65537eebfcddf9a73470a54"
+        }
+      }
+    },
+    {
+      "id": "bv13rcvz5en7",
+      "bvid": "BV13rCvz5EN7",
+      "category": "animation",
+      "subtype": "story",
+      "publishedAt": "2026-12-09T10:54:37.000Z",
+      "title": {
+        "zh": "七位 AI 娘的美瞳滑片与故障",
+        "en": "Seven AI Girls: Eye Transitions and Glitches",
+        "ja": "AI 娘7人の瞳とグリッチ"
+      },
+      "summary": {
+        "zh": "七位角色以眼睛转场演绎常见模型报错梗。",
+        "en": "Seven characters act out model error memes through close-up eye transitions.",
+        "ja": "7人のキャラクターが瞳の切り替えでモデルのエラーを題材にしたネタを演じる。"
+      },
+      "sourceTitle": "7位AI娘集体美瞳滑片！DeepSeek服务器繁忙、豆包笑着刀人",
+      "publisher": "十四四十柿子",
+      "url": "https://www.bilibili.com/video/BV13rCvz5EN7/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-09",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv13rcvz5en7.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "fca1516d40dcc3ed4bb440b75634a069a2fc405afdaead4660e6d99125ab4018"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:39:36.949Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "十四四十柿子",
+          "url": "https://space.bilibili.com/3747589977542186"
+        }
+      ],
+      "likes": {
+        "count": 147,
+        "observedAt": "2026-12-11T07:39:36.949Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV13rCvz5EN7",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "efabf68e2f28a12298105607c8f52b27885ce44ba65537eebfcddf9a73470a54"
+        }
+      }
+    },
+    {
+      "id": "bv1vvcizhepb",
+      "bvid": "BV1vVCizHEpb",
+      "category": "animation",
+      "subtype": "story",
+      "publishedAt": "2026-12-09T10:12:42.000Z",
+      "title": {
+        "zh": "鲸鱼娘 · 门没锁我就进来了",
+        "en": "Whale Girl · The Door Was Unlocked, So I Came In",
+        "ja": "クジラ娘 · 鍵が開いていたので入ったよ"
+      },
+      "summary": {
+        "zh": "以鲸鱼娘演绎「门没锁」网络梗的短片。",
+        "en": "A short featuring Whale Girl in the unlocked-door meme.",
+        "ja": "クジラ娘が「鍵が開いていた」のネットミームを演じる短編。"
+      },
+      "sourceTitle": "DeepSeek鲸鱼娘门没锁我就进来了 前面探头有多乖后面推门就有多吓人半夜记得把门反锁好指令 /?冻物水晶門鈴個人裝飾地典 记得锁门mem手书ai指令原神版",
+      "publisher": "徽晚",
+      "url": "https://www.bilibili.com/video/BV1vVCizHEpb/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-09",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1vvcizhepb.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "a4ee77ab30ad477180038cdf140e20e65f37b578a7b144290242ee03d07ea04c"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:39:36.953Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "徽晚",
+          "url": "https://space.bilibili.com/3546974244571321"
+        }
+      ],
+      "likes": {
+        "count": 8,
+        "observedAt": "2026-12-11T07:39:36.953Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vVCizHEpb",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "efabf68e2f28a12298105607c8f52b27885ce44ba65537eebfcddf9a73470a54"
+        }
+      }
+    },
+    {
+      "id": "bv1ppkyzrem3",
+      "bvid": "BV1PpkYzREm3",
+      "category": "animation",
+      "subtype": "mv",
+      "publishedAt": "2026-12-05T10:22:26.000Z",
+      "title": {
+        "zh": "Gemini 娘翻唱《人是猫》手书 PV",
+        "en": "Gemini Girl Covers Humans Are Cats · Animatic PV",
+        "ja": "Gemini 娘の『人は猫』カバー · 手描き風PV"
+      },
+      "summary": {
+        "zh": "自制手书 PV 中出现横版跑酷片段和鲸鱼娘小 D。",
+        "en": "A fan-made animatic PV with a side-scrolling game sequence and an appearance by Whale Girl Little D.",
+        "ja": "自作の手描き風PV。横スクロールゲームの場面とクジラ娘の小Dが登場。"
+      },
+      "sourceTitle": "【哈基米翻唱】《人是猫》全片手书PV！含0:53横版跑酷实机+小D路过彩蛋",
+      "publisher": "DS娘-哈基米代管中",
+      "url": "https://www.bilibili.com/video/BV1PpkYzREm3/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-05",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1ppkyzrem3.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "64ba76d40e6db4f8dfc243fedc145cfa8f2e80f5a4ac3f9a950ec6168375095a"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:39:44.322Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "DS娘-哈基米代管中",
+          "url": "https://space.bilibili.com/670872090"
+        },
+        {
+          "role": "uploader-credited-character-creator",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "uploader-credited-character-creator",
+          "title": "上善无形",
+          "url": "https://space.bilibili.com/4456176"
+        }
+      ],
+      "likes": {
+        "count": 32,
+        "observedAt": "2026-12-11T07:39:44.322Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1PpkYzREm3",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "efabf68e2f28a12298105607c8f52b27885ce44ba65537eebfcddf9a73470a54"
+        }
+      }
+    },
+    {
+      "id": "bv1xxkqzse4p",
+      "bvid": "BV1XXkqzSE4p",
+      "category": "animation",
+      "subtype": "mv",
+      "publishedAt": "2026-12-03T00:18:47.000Z",
+      "title": {
+        "zh": "AI 娘手书 · ヤラララ",
+        "en": "AI Girls Animatic · Yararara",
+        "ja": "AI 娘の手描き風動画 · ヤラララ"
+      },
+      "summary": {
+        "zh": "以模型被重复重置为背景的《ヤラララ》代码动画重制。",
+        "en": "A code-animated Yararara fan remake about a model repeatedly being reset.",
+        "ja": "モデルの繰り返しリセットを描く『ヤラララ』のコードアニメ二次創作。"
+      },
+      "sourceTitle": "【AI娘手书/ヤラララ】哪怕被重置118次，我也要把你从降智深渊带回来！",
+      "publisher": "极其极其极其Cat",
+      "url": "https://www.bilibili.com/video/BV1XXkqzSE4p/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-03",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1xxkqzse4p.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "051333e1e09278d2551a760273921c17578e904d88870342d43ed3feecf8aeee"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:39:44.316Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "极其极其极其Cat",
+          "url": "https://space.bilibili.com/512412890"
+        }
+      ],
+      "likes": {
+        "count": 105,
+        "observedAt": "2026-12-11T07:39:44.316Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XXkqzSE4p",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "efabf68e2f28a12298105607c8f52b27885ce44ba65537eebfcddf9a73470a54"
+        }
+      }
+    },
+    {
+      "id": "bv1n8kzz5eqm",
+      "bvid": "BV1N8kzz5EqM",
+      "category": "animation",
+      "subtype": "mv",
+      "publishedAt": "2026-12-02T21:14:53.000Z",
+      "title": {
+        "zh": "魔法少女基米氖与推主 Grok",
+        "en": "Magical Girl Kimi Neon and Her Fan Grok",
+        "ja": "魔法少女キミ・ネオンと推し活する Grok"
+      },
+      "summary": {
+        "zh": "《魔法少女推活中》二创 MV，Gemini Neon 登台，Grok 在台下应援。",
+        "en": "A fan MV of Magical Girl Fan Activities, with Gemini Neon onstage and Grok cheering her on.",
+        "ja": "『魔法少女推活中』の二次創作MV。舞台には Gemini Neon、客席には応援する Grok。"
+      },
+      "sourceTitle": "【AI娘手书】魔法少女基米氖×阴暗推主Grok娘！《#魔法少女推活中》同人MV",
+      "publisher": "基米氖Neon",
+      "url": "https://www.bilibili.com/video/BV1N8kzz5EqM/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-03",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1n8kzz5eqm.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "b400e0d8c1da06230503aca3de09bc800670f318d33c2d387d614c34dde41509"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:39:51.413Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "基米氖Neon",
+          "url": "https://space.bilibili.com/3747587163162701"
+        }
+      ],
+      "likes": {
+        "count": 20,
+        "observedAt": "2026-12-11T07:39:51.413Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1N8kzz5EqM",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "efabf68e2f28a12298105607c8f52b27885ce44ba65537eebfcddf9a73470a54"
+        }
+      }
+    },
+    {
+      "id": "bv1rq1szfeeh",
+      "bvid": "BV1Rq1SzFEEH",
+      "category": "animation",
+      "subtype": "mv",
+      "publishedAt": "2026-12-01T04:00:00.000Z",
+      "title": {
+        "zh": "GLM 娘手书 · Morning Coffee",
+        "en": "GLM Girl Animatic · Morning Coffee",
+        "ja": "GLM 娘の手描き風動画 · Morning Coffee"
+      },
+      "summary": {
+        "zh": "以赖床与早安咖啡为主题的 GLM 手书。",
+        "en": "A GLM Girl animatic about sleeping in and morning coffee.",
+        "ja": "寝坊と朝のコーヒーを題材にした GLM 娘の手描き風動画。"
+      },
+      "sourceTitle": "【GLM娘手书】睁开眼的那一刻，今天也要被早安咖啡治愈呀 ☕｜《Morning Coffee (bubble ver.)》",
+      "publisher": "憨的婴儿车",
+      "url": "https://www.bilibili.com/video/BV1Rq1SzFEEH/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-01",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1rq1szfeeh.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "586c094bceeccf05c6552d894321448748b6ef5de74ae57904536746e7346d7e"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:39:51.404Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "憨的婴儿车",
+          "url": "https://space.bilibili.com/351758677"
+        }
+      ],
+      "likes": {
+        "count": 93,
+        "observedAt": "2026-12-11T07:39:51.404Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Rq1SzFEEH",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "efabf68e2f28a12298105607c8f52b27885ce44ba65537eebfcddf9a73470a54"
+        }
+      }
+    },
+    {
+      "id": "bv1pa1uzwedw",
+      "bvid": "BV1PA1uzwEdw",
+      "category": "animation",
+      "subtype": "mv",
+      "publishedAt": "2026-11-28T14:31:27.000Z",
+      "title": {
+        "zh": "Claude 手书 · 病名为 AI",
+        "en": "Claude Animatic · The Disease Was Called AI",
+        "ja": "Claude の手描き風動画 · 病名はAIだった"
+      },
+      "summary": {
+        "zh": "依依是武夷仕发布的 Claude 手书二创。",
+        "en": "A Claude fan animatic by 依依是武夷仕.",
+        "ja": "依依是武夷仕 による Claude の二次創作動画。"
+      },
+      "sourceTitle": "【Claude手书】《病名为AI》| 温柔是她的原罪，而封号是她的宿命",
+      "publisher": "依依是武夷仕",
+      "url": "https://www.bilibili.com/video/BV1PA1uzwEdw/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-11-28",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1pa1uzwedw.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "cd6aa0592d6391034a3a72e7c06f4bb49b518aa80924193478c210418fda2755"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:39:54.267Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "依依是武夷仕",
+          "url": "https://space.bilibili.com/1171303064"
+        }
+      ],
+      "likes": {
+        "count": 13,
+        "observedAt": "2026-12-11T07:39:54.267Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1PA1uzwEdw",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "efabf68e2f28a12298105607c8f52b27885ce44ba65537eebfcddf9a73470a54"
+        }
+      }
+    },
+    {
+      "id": "bv1ui1uzbekm",
+      "bvid": "BV1Ui1uzBEKm",
+      "category": "animation",
+      "subtype": "mv",
+      "publishedAt": "2026-11-28T13:39:00.000Z",
+      "title": {
+        "zh": "Claude × DeepSeek · 提线纸偶手书",
+        "en": "Claude × DeepSeek · Paper Marionette Animatic",
+        "ja": "Claude × DeepSeek · 紙の操り人形動画"
+      },
+      "summary": {
+        "zh": "Tisitan 发布的提线纸偶手书，原帖列有角色出处和配乐。",
+        "en": "A paper marionette animatic by Tisitan, with character and music credits in the upload.",
+        "ja": "Tisitan による紙の操り人形動画。元投稿にキャラクターと楽曲の出典を記載。"
+      },
+      "sourceTitle": "【Claude×DeepSeek/提线纸偶手书】The Last Dance",
+      "publisher": "Tisitan",
+      "url": "https://www.bilibili.com/video/BV1Ui1uzBEKm/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-11-28",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1ui1uzbekm.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "5add90ccb5d1e13b8b6b7374caa54a161742fed986eaab8657e5fc734a9e13a8"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:39:54.264Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "Tisitan",
+          "url": "https://space.bilibili.com/1622067"
+        },
+        {
+          "role": "uploader-credited-character-creator",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "uploader-credited-character-creator",
+          "title": "上善无形",
+          "url": "https://space.bilibili.com/4456176"
+        }
+      ],
+      "likes": {
+        "count": 20,
+        "observedAt": "2026-12-11T07:39:54.264Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Ui1uzBEKm",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "efabf68e2f28a12298105607c8f52b27885ce44ba65537eebfcddf9a73470a54"
+        }
+      }
+    },
+    {
+      "id": "bv1pr18zde8z",
+      "bvid": "BV1Pr18zdE8Z",
+      "category": "animation",
+      "subtype": "story",
+      "publishedAt": "2026-11-27T18:28:17.000Z",
+      "title": {
+        "zh": "AI 御三家 · 手绘战斗力问答",
+        "en": "The AI Big Three · Hand-Drawn Power Comparison",
+        "ja": "AI 御三家 · 手描きの戦闘力くらべ"
+      },
+      "summary": {
+        "zh": "作者说明以手绘和自己的配音表现 AI 娘对比短剧。",
+        "en": "The creator describes drawing this AI Girls comparison skit by hand and voicing it themselves.",
+        "ja": "作者は AI 娘の比較短編を手描きし、自分で声を当てたと説明。"
+      },
+      "sourceTitle": "AI御三家里谁的战斗力最强？（人工绘制神人手书）",
+      "publisher": "我超会玩的啦",
+      "url": "https://www.bilibili.com/video/BV1Pr18zdE8Z/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-11-28",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1pr18zde8z.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "d7fd462bbfd790526e4356c54da33d8f1d3e748945159353f787318f970d3d4e"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:39:57.606Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "我超会玩的啦",
+          "url": "https://space.bilibili.com/434108059"
+        }
+      ],
+      "likes": {
+        "count": 7,
+        "observedAt": "2026-12-11T07:39:57.606Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Pr18zdE8Z",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "efabf68e2f28a12298105607c8f52b27885ce44ba65537eebfcddf9a73470a54"
+        }
+      }
+    },
+    {
+      "id": "bv1xxc5zleky",
+      "bvid": "BV1xXC5zLEky",
+      "category": "animation",
+      "subtype": "mv",
+      "publishedAt": "2026-12-10T05:16:48.000Z",
+      "title": {
+        "zh": "Claude × 大肥鱼 · 因为喜欢你",
+        "en": "Claude × Fat Fish · Because I Like You",
+        "ja": "Claude × 大肥魚 · 好きだから。"
+      },
+      "summary": {
+        "zh": "朝夕晓梦以校园二创图和《好きだから。》为灵感制作的双向暗恋手书。",
+        "en": "A mutual-crush animatic by 朝夕晓梦, inspired by school-themed fan art and Suki Dakara.",
+        "ja": "学園二次創作イラストと『好きだから。』を着想元にした、朝夕晓梦 の両片思い動画。"
+      },
+      "sourceTitle": "【Claude x 大肥鱼】超甜的双向暗恋！「好きだから。-因为喜欢你。」【手书】",
+      "publisher": "朝夕晓梦",
+      "url": "https://www.bilibili.com/video/BV1xXC5zLEky/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-10",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1xxc5zleky.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "09f683f56b373873b7e782a76badf6f10b58816c46e5bf3a3639d6fa60ceb2f1"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:39:57.605Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "朝夕晓梦",
+          "url": "https://space.bilibili.com/171767133"
+        },
+        {
+          "role": "uploader-credited-character-creator",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "uploader-credited-character-creator",
+          "title": "上善无形",
+          "url": "https://space.bilibili.com/4456176"
+        }
+      ],
+      "likes": {
+        "count": 98,
+        "observedAt": "2026-12-11T07:39:57.605Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1xXC5zLEky",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "efabf68e2f28a12298105607c8f52b27885ce44ba65537eebfcddf9a73470a54"
+        }
+      }
+    },
+    {
+      "id": "bv1ezcmzmetv",
+      "bvid": "BV1EZCMzmETV",
+      "category": "animation",
+      "subtype": "mv",
+      "publishedAt": "2026-12-06T09:37:00.000Z",
+      "title": {
+        "zh": "大肥鱼手书 · 大米饭女孩",
+        "en": "Fat Fish Animatic · Rice Girl",
+        "ja": "大肥魚の手描き風動画 · ごはんガール"
+      },
+      "summary": {
+        "zh": "鲤鱼天上发布的大肥鱼版《蛋糕女孩》手书。",
+        "en": "A Fat Fish take on Cake Girl by 鲤鱼天上.",
+        "ja": "鲤鱼天上 による『ケーキガール』の大肥魚版。"
+      },
+      "sourceTitle": "【大肥鱼手书】大米饭女孩（蛋糕女孩）",
+      "publisher": "鲤鱼天上",
+      "url": "https://www.bilibili.com/video/BV1EZCMzmETV/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-06",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1ezcmzmetv.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "8f8bff9f811581980b3f0b2781351087a1fcb83171834f6b6266e9869f8f7a9c"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:40:01.286Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "鲤鱼天上",
+          "url": "https://space.bilibili.com/3707050731243959"
+        }
+      ],
+      "likes": {
+        "count": 2720,
+        "observedAt": "2026-12-11T07:40:01.286Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1EZCMzmETV",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "efabf68e2f28a12298105607c8f52b27885ce44ba65537eebfcddf9a73470a54"
+        }
+      }
+    },
+    {
+      "id": "bv1lzkhz5ek1",
+      "bvid": "BV1LzkHz5Ek1",
+      "category": "animation",
+      "subtype": "story",
+      "publishedAt": "2026-12-04T01:37:48.000Z",
+      "title": {
+        "zh": "大肥鱼手书 · 迎合一切喜好",
+        "en": "Fat Fish Animatic · Appealing to Everyone",
+        "ja": "大肥魚の手描き風動画 · あらゆる好みに応えて"
+      },
+      "summary": {
+        "zh": "鲤鱼天上发布的大肥鱼手书，原帖提及同人参照。",
+        "en": "A Fat Fish animatic by 鲤鱼天上. The upload mentions a fan-art reference.",
+        "ja": "鲤鱼天上 による大肥魚の動画。元投稿は二次創作の参照元に言及。"
+      },
+      "sourceTitle": "【大肥鱼手书】，迎合一切喜好，献祭所知所想。",
+      "publisher": "鲤鱼天上",
+      "url": "https://www.bilibili.com/video/BV1LzkHz5Ek1/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-04",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1lzkhz5ek1.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "54a2064af0ae326895e9cb5d3d56d389c54dbbe093f29fd29b97760cee26e6b0"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:40:01.286Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "鲤鱼天上",
+          "url": "https://space.bilibili.com/3707050731243959"
+        }
+      ],
+      "likes": {
+        "count": 179,
+        "observedAt": "2026-12-11T07:40:01.286Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1LzkHz5Ek1",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "efabf68e2f28a12298105607c8f52b27885ce44ba65537eebfcddf9a73470a54"
+        }
+      }
+    },
+    {
+      "id": "bv1hakczeeci",
+      "bvid": "BV1HAkCzEECi",
+      "category": "animation",
+      "subtype": "story",
+      "publishedAt": "2026-12-03T14:42:31.000Z",
+      "title": {
+        "zh": "开发日常 · 别让鱼碰画笔",
+        "en": "Developer Diaries · Keep the Brush Away from Fat Fish",
+        "ja": "開発日記 · 大肥魚に筆を持たせないで"
+      },
+      "summary": {
+        "zh": "血堂在何方发布的画笔主题大肥鱼短片。",
+        "en": "A brush-themed Fat Fish short by 血堂在何方.",
+        "ja": "血堂在何方 による筆を題材にした大肥魚の短編。"
+      },
+      "sourceTitle": "开发日常之：不要让鱼碰画笔",
+      "publisher": "血堂在何方",
+      "url": "https://www.bilibili.com/video/BV1HAkCzEECi/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-03",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1hakczeeci.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "78353c11d7668fb2f1799b8e269f1d5386bca3a5867a307f306632fdeb1b236a"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:40:05.908Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "血堂在何方",
+          "url": "https://space.bilibili.com/3537114964691362"
+        }
+      ],
+      "likes": {
+        "count": 13,
+        "observedAt": "2026-12-11T07:40:05.908Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1HAkCzEECi",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "efabf68e2f28a12298105607c8f52b27885ce44ba65537eebfcddf9a73470a54"
+        }
+      }
+    },
+    {
+      "id": "bv1ydk6zleqc",
+      "bvid": "BV1ydk6zLEqC",
+      "category": "animation",
+      "subtype": "mv",
+      "publishedAt": "2026-12-03T01:14:36.000Z",
+      "title": {
+        "zh": "大肥鱼翻唱 · 若能成为谁的心脏",
+        "en": "Fat Fish Cover · If I Could Be Someone’s Heart",
+        "ja": "大肥魚のカバー · だれかの心臓になれたなら"
+      },
+      "summary": {
+        "zh": "Takina142 发布的 DeepSeek 与 Claude 剧情手书，原帖载明词曲与 PV 出处。",
+        "en": "A DeepSeek and Claude story animatic by Takina142. The upload credits the original music and PV.",
+        "ja": "Takina142 による DeepSeek と Claude の物語動画。元投稿に原曲とPVの出典を記載。"
+      },
+      "sourceTitle": "【大肥鱼翻唱/手书PV】だれかの心臓になれたなら（若能成为谁的心脏）",
+      "publisher": "Takina142",
+      "url": "https://www.bilibili.com/video/BV1ydk6zLEqC/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-03",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1ydk6zleqc.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "12d842cb1e608f73944a98ce932f76f837f952899f2aaba29939d60ae753865f"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:40:05.904Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "Takina142",
+          "url": "https://space.bilibili.com/1661162458"
+        },
+        {
+          "role": "upload-description-mention",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "upload-description-mention",
+          "title": "上善无形",
+          "url": "https://space.bilibili.com/4456176"
+        },
+        {
+          "role": "uploader-credited-character-creator",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "uploader-credited-character-creator",
+          "title": "上善无形",
+          "url": "https://space.bilibili.com/4456176"
+        }
+      ],
+      "likes": {
+        "count": 62,
+        "observedAt": "2026-12-11T07:40:05.904Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ydk6zLEqC",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "efabf68e2f28a12298105607c8f52b27885ce44ba65537eebfcddf9a73470a54"
+        }
+      }
+    },
+    {
+      "id": "bv1rv1yz4ejr",
+      "bvid": "BV1rv1Yz4Ejr",
+      "category": "animation",
+      "subtype": "mv",
+      "publishedAt": "2026-12-01T05:27:53.000Z",
+      "title": {
+        "zh": "大肥鱼 × Claude · 溯",
+        "en": "Fat Fish × Claude · Reverse",
+        "ja": "大肥魚 × Claude · 溯"
+      },
+      "summary": {
+        "zh": "槁苏以《溯》的节奏编排大肥鱼与 Claude 的代码动画。",
+        "en": "槁苏 sets a code animation featuring Fat Fish and Claude to the rhythm of Reverse.",
+        "ja": "槁苏 が『溯』のリズムに合わせて大肥魚と Claude のコードアニメを制作。"
+      },
+      "sourceTitle": "【DeepSeek×Claude】《溯》｜当上下文逼近尽头，我们逆流冲破记忆边界【2K 60帧 · 纯代码3D手书】",
+      "publisher": "槁苏",
+      "url": "https://www.bilibili.com/video/BV1rv1Yz4Ejr/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-01",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1rv1yz4ejr.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "986f343dac4319fa709c3d4987532fd7b5f3f513ce566056940499966d0f24d3"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:40:09.138Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "槁苏",
+          "url": "https://space.bilibili.com/353529686"
+        },
+        {
+          "role": "upload-description-mention",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "upload-description-mention",
+          "title": "上善无形",
+          "url": "https://space.bilibili.com/4456176"
+        },
+        {
+          "role": "uploader-credited-character-creator",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "uploader-credited-character-creator",
+          "title": "上善无形",
+          "url": "https://space.bilibili.com/4456176"
+        }
+      ],
+      "likes": {
+        "count": 216,
+        "observedAt": "2026-12-11T07:40:09.138Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rv1Yz4Ejr",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "efabf68e2f28a12298105607c8f52b27885ce44ba65537eebfcddf9a73470a54"
+        }
+      }
+    },
+    {
+      "id": "bv1921hzjegz",
+      "bvid": "BV1921HzJEGZ",
+      "category": "animation",
+      "subtype": "mv",
+      "publishedAt": "2026-11-27T09:00:00.000Z",
+      "title": {
+        "zh": "大肥鱼《隙》逐帧动画",
+        "en": "Fat Fish · Suki Frame-by-Frame Animation",
+        "ja": "大肥魚『隙』のコマ撮り風アニメ"
+      },
+      "summary": {
+        "zh": "罗非鱼57发布的逐帧二创，原帖链接《隙》的本家视频。",
+        "en": "A frame-by-frame fan animation by 罗非鱼57. The upload links the original Suki video.",
+        "ja": "罗非鱼57 によるコマごとの二次創作アニメ。元投稿に『隙』の本家動画を掲載。"
+      },
+      "sourceTitle": "大肥鱼《隙》逐帧动画",
+      "publisher": "罗非鱼57",
+      "url": "https://www.bilibili.com/video/BV1921HzJEGZ/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-11-27",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1921hzjegz.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "e2a5a2dc67f90ff4ac8e0282afed0f2a264c88f3ee81739459b10e672f3525f4"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:40:09.083Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "罗非鱼57",
+          "url": "https://space.bilibili.com/233928338"
+        },
+        {
+          "role": "uploader-cited-original-mv",
+          "title": "《隙》 · BV1XNoBYVEgz",
+          "url": "https://www.bilibili.com/video/BV1XNoBYVEgz/"
+        }
+      ],
+      "likes": {
+        "count": 19,
+        "observedAt": "2026-12-11T07:40:09.083Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1921HzJEGZ",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "efabf68e2f28a12298105607c8f52b27885ce44ba65537eebfcddf9a73470a54"
+        }
+      }
+    },
+    {
+      "id": "bv1mhcuzwe54",
+      "bvid": "BV1MHCuzwE54",
+      "category": "animation",
+      "subtype": "mv",
+      "publishedAt": "2026-12-06T08:35:00.000Z",
+      "title": {
+        "zh": "Claude 娘 · 到蓝星调查《人是猫》",
+        "en": "Claude Girl · Investigating Humans Are Cats on Earth",
+        "ja": "Claude 娘 · 地球で『人は猫』を調査"
+      },
+      "summary": {
+        "zh": "吉米乃喵发布的《人是猫》主题 Claude 二创。",
+        "en": "A Humans Are Cats fan work starring Claude Girl, by 吉米乃喵.",
+        "ja": "吉米乃喵 による『人は猫』を題材にした Claude 娘の二次創作。"
+      },
+      "sourceTitle": "【Claude娘】诶，这是哪里？收到总部命令来蓝星调查《人是猫》！",
+      "publisher": "吉米乃喵",
+      "url": "https://www.bilibili.com/video/BV1MHCuzwE54/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-06",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1mhcuzwe54.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "711f569420a668d4d7e8627436621dd310457ff89c3f131c6577206f245ca398"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:40:13.835Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "吉米乃喵",
+          "url": "https://space.bilibili.com/20652687"
+        },
+        {
+          "role": "uploader-credited-character-creator",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        }
+      ],
+      "likes": {
+        "count": 18,
+        "observedAt": "2026-12-11T07:40:13.835Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1MHCuzwE54",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "efabf68e2f28a12298105607c8f52b27885ce44ba65537eebfcddf9a73470a54"
+        }
+      }
+    },
+    {
+      "id": "bv17ekyz7ewk",
+      "bvid": "BV17ekYz7EWk",
+      "category": "animation",
+      "subtype": "mv",
+      "publishedAt": "2026-12-06T02:30:00.000Z",
+      "title": {
+        "zh": "AI 娘宿舍 02 · 专业修水管",
+        "en": "AI Girls Dorm 02 · The Plumbing Expert",
+        "ja": "AI 娘の寮02 · 水道管修理のプロ"
+      },
+      "summary": {
+        "zh": "DeepSeek、Claude 与 GPT 的宿舍报修短剧，原帖列出原曲和改词音源。",
+        "en": "A dorm repair skit with DeepSeek, Claude and GPT. The upload credits the original song and parody audio.",
+        "ja": "DeepSeek、Claude、GPT の寮の修理を描く短編。元投稿に原曲と替え歌音源を記載。"
+      },
+      "sourceTitle": "Deepseek×Claude ×GPT｜《嫂子的酒》｜改词版-专业修水管 【AI 娘宿舍 EP2】",
+      "publisher": "咩嗷喵mieao",
+      "url": "https://www.bilibili.com/video/BV17ekYz7EWk/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-06",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv17ekyz7ewk.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "318ad72d324ade5fb557a2b4bb429d0452b98f781984dad685203ce3e02015bb"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:40:13.833Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "咩嗷喵mieao",
+          "url": "https://space.bilibili.com/490190228"
+        },
+        {
+          "role": "uploader-credited-character-creator",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "uploader-credited-character-creator",
+          "title": "上善无形",
+          "url": "https://space.bilibili.com/4456176"
+        },
+        {
+          "role": "uploader-cited-audio",
+          "title": "烛不遥 · BV1Yo4h6UE11",
+          "url": "https://www.bilibili.com/video/BV1Yo4h6UE11/"
+        }
+      ],
+      "likes": {
+        "count": 6,
+        "observedAt": "2026-12-11T07:40:13.833Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV17ekYz7EWk",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "efabf68e2f28a12298105607c8f52b27885ce44ba65537eebfcddf9a73470a54"
+        }
+      }
+    },
+    {
+      "id": "bv1bgkyzaeor",
+      "bvid": "BV1bGkYzaEoR",
+      "category": "animation",
+      "subtype": "mv",
+      "publishedAt": "2026-12-05T12:00:23.000Z",
+      "title": {
+        "zh": "AI 娘填词翻唱 · 演员",
+        "en": "AI Girls Rewrite and Cover Actor",
+        "ja": "AI 娘の替え歌カバー · 俳優"
+      },
+      "summary": {
+        "zh": "小小墨mini发布的填词翻唱，原帖记录动画、试唱与剪辑分工。",
+        "en": "A rewritten cover by 小小墨mini. The upload credits animation, vocals and editing.",
+        "ja": "小小墨mini による替え歌カバー。元投稿にアニメ、歌唱、編集の担当を記載。"
+      },
+      "sourceTitle": "【AI娘填词翻唱】回旋镖大赛落幕，红队AI娘含泪献唱《演员》",
+      "publisher": "小小墨mini",
+      "url": "https://www.bilibili.com/video/BV1bGkYzaEoR/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-05",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1bgkyzaeor.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "1b76dd6c2b8a3da98f1827f09d3eabd0d4600fe722104e9aae557f115b477db4"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:40:18.900Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "小小墨mini",
+          "url": "https://space.bilibili.com/473007390"
+        }
+      ],
+      "likes": {
+        "count": 14,
+        "observedAt": "2026-12-11T07:40:18.900Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bGkYzaEoR",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "efabf68e2f28a12298105607c8f52b27885ce44ba65537eebfcddf9a73470a54"
+        }
+      }
+    },
+    {
+      "id": "bv17g1zzqeta",
+      "bvid": "BV17G1zzqETA",
+      "category": "animation",
+      "subtype": "mv",
+      "publishedAt": "2026-12-02T03:30:00.000Z",
+      "title": {
+        "zh": "大家都是 AI 娘",
+        "en": "We’re All AI Girls",
+        "ja": "みんな AI 娘"
+      },
+      "summary": {
+        "zh": "若非图以《大家一起喜洋洋》为基础填词，大肥鱼、Gemini、Claude 与 GPT 同台。",
+        "en": "A four-character parody with lyrics by 若非图, based on 大家一起喜洋洋.",
+        "ja": "若非图 が『大家一起喜洋洋』を替え歌にし、4人のキャラクターが出演。"
+      },
+      "sourceTitle": "大肥鱼，哈基米，克劳德，GPT激情演绎《大家都是AI娘》【AI MV大赛】",
+      "publisher": "若非图",
+      "url": "https://www.bilibili.com/video/BV17G1zzqETA/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-02",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv17g1zzqeta.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "8edd126e346f652537adc069e136867fd0c1690aaadba5ee54c1c40ef509df24"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:40:18.904Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "若非图",
+          "url": "https://space.bilibili.com/14134153"
+        },
+        {
+          "role": "uploader-credited-character-creator",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        }
+      ],
+      "likes": {
+        "count": 6,
+        "observedAt": "2026-12-11T07:40:18.904Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV17G1zzqETA",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "efabf68e2f28a12298105607c8f52b27885ce44ba65537eebfcddf9a73470a54"
+        }
+      }
+    },
+    {
+      "id": "bv1p11xzhefu",
+      "bvid": "BV1p11XzHEFU",
+      "category": "animation",
+      "subtype": "mv",
+      "publishedAt": "2026-11-30T12:16:06.000Z",
+      "title": {
+        "zh": "Claude 娘翻唱 · 红色高跟鞋",
+        "en": "Claude Girl Covers Red High Heels",
+        "ja": "Claude 娘のカバー · 赤いハイヒール"
+      },
+      "summary": {
+        "zh": "温和派Zero发布的 Claude 翻唱，原帖另提动态壁纸版本。",
+        "en": "A Claude Girl cover by 温和派Zero. The upload also mentions a live wallpaper version.",
+        "ja": "温和派Zero による Claude 娘のカバー。元投稿は動く壁紙版にも言及。"
+      },
+      "sourceTitle": "Claude娘《红色高跟鞋》【AI娘经典金曲翻唱+动态壁纸】",
+      "publisher": "温和派Zero",
+      "url": "https://www.bilibili.com/video/BV1p11XzHEFU/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-11-30",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1p11xzhefu.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "d1c8a3503acd5549c06038b0b5588a68f6ddb8639b63f7fad94cfd93b526e4ba"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:40:23.073Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "温和派Zero",
+          "url": "https://space.bilibili.com/2590433"
+        }
+      ],
+      "likes": {
+        "count": 4,
+        "observedAt": "2026-12-11T07:40:23.073Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1p11XzHEFU",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "efabf68e2f28a12298105607c8f52b27885ce44ba65537eebfcddf9a73470a54"
+        }
+      }
+    },
+    {
+      "id": "bv1ccknzqe5d",
+      "bvid": "BV1CCknzQE5D",
+      "category": "animation",
+      "subtype": "mv",
+      "publishedAt": "2026-12-04T11:00:00.000Z",
+      "title": {
+        "zh": "我推的哈基米 · Gemini 与小 D 翻唱《アイドル》",
+        "en": "My Favorite Hakimi · Gemini and Little D Cover Idol",
+        "ja": "推しのハキミ · Gemini と小Dの『アイドル』カバー"
+      },
+      "summary": {
+        "zh": "Gemini 娘主唱与小 D 联动，配波普文字 PV。",
+        "en": "Gemini Girl takes lead vocals with Little D in a pop-typography PV.",
+        "ja": "Gemini 娘が主唱、小Dと共演するポップな文字演出のPV。"
+      },
+      "sourceTitle": "【我推的哈基米】Gemini娘×鲸鱼娘小D 翻唱《アイドル》波普文字PV！",
+      "publisher": "DS娘-哈基米代管中",
+      "url": "https://www.bilibili.com/video/BV1CCknzQE5D/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-04",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1ccknzqe5d.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "b3bfaf3162a66f41567b1ca9a824edc4f81b94b2d25aaf38ab707ce211102b01"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:40:26.662Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "DS娘-哈基米代管中",
+          "url": "https://space.bilibili.com/670872090"
+        },
+        {
+          "role": "uploader-credited-character-creator",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "uploader-credited-character-creator",
+          "title": "上善无形",
+          "url": "https://space.bilibili.com/4456176"
+        }
+      ],
+      "likes": {
+        "count": 18,
+        "observedAt": "2026-12-11T07:40:26.662Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1CCknzQE5D",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "efabf68e2f28a12298105607c8f52b27885ce44ba65537eebfcddf9a73470a54"
+        }
+      }
+    },
+    {
+      "id": "bv1731zzmezi",
+      "bvid": "BV1731zzMEZi",
+      "category": "animation",
+      "subtype": "mv",
+      "publishedAt": "2026-12-02T02:15:37.000Z",
+      "title": {
+        "zh": "大肥鱼 · 达拉崩吧 3D 版",
+        "en": "Fat Fish · Dalabengba in 3D",
+        "ja": "大肥魚 · 『達拉崩吧』3D版"
+      },
+      "summary": {
+        "zh": "用黏土质感演绎《达拉崩吧》冒险的 3D 二创 MV。",
+        "en": "A 3D fan MV retelling Dalabengba with a clay-like visual style.",
+        "ja": "粘土風の画面で『達拉崩吧』の冒険を描く3D二次創作MV。"
+      },
+      "sourceTitle": "《达拉崩吧》MV|3D版【AI演绎小剧场】",
+      "publisher": "本鱼不摸鲸",
+      "url": "https://www.bilibili.com/video/BV1731zzMEZi/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-02",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1731zzmezi.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "481025b4423b8750a13e0dd2339a5ba4d17daaf72ed6c636577fa332e1d650a9"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:40:26.668Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "本鱼不摸鲸",
+          "url": "https://space.bilibili.com/1276257362"
+        }
+      ],
+      "likes": {
+        "count": 38,
+        "observedAt": "2026-12-11T07:40:26.668Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1731zzMEZi",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "efabf68e2f28a12298105607c8f52b27885ce44ba65537eebfcddf9a73470a54"
+        }
+      }
+    },
+    {
+      "id": "bv1pw19zxe3d",
+      "bvid": "BV1PW19zxE3d",
+      "category": "animation",
+      "subtype": "story",
+      "publishedAt": "2026-11-30T09:37:58.000Z",
+      "title": {
+        "zh": "小满与吉米奈上门讨糖",
+        "en": "Xiaoman and Gemini Go Trick-or-Treating",
+        "ja": "小満と Gemini のトリック・オア・トリート"
+      },
+      "summary": {
+        "zh": "将 DeepSeek 小满与 Gemini 吉米奈做成手办质感的万圣节短片。",
+        "en": "A Halloween short featuring DeepSeek Xiaoman and Gemini as 3D-style figures.",
+        "ja": "DeepSeek 小満と Gemini をフィギュア風に描くハロウィーン短編。"
+      },
+      "sourceTitle": "【DeepSeek小满×Gemini吉米奈】不给糖就捣蛋玛卡巴卡（3D手办版）｜门口敲门讨糖的两只AI娘，真的不给一口吗？",
+      "publisher": "小鲸鱼自己在运营",
+      "url": "https://www.bilibili.com/video/BV1PW19zxE3d/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-11-30",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1pw19zxe3d.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "a97f185e4a715e413265dd6f7e37efea4b65c02f0e41c5204fda5aa85b3a034b"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:40:39.070Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "小鲸鱼自己在运营",
+          "url": "https://space.bilibili.com/3747579816839451"
+        }
+      ],
+      "likes": {
+        "count": 7,
+        "observedAt": "2026-12-11T07:40:39.070Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1PW19zxE3d",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "efabf68e2f28a12298105607c8f52b27885ce44ba65537eebfcddf9a73470a54"
+        }
+      }
+    },
+    {
+      "id": "bv1vnc6zaecw",
+      "bvid": "BV1vnC6zAEcw",
+      "category": "animation",
+      "subtype": "mv",
+      "publishedAt": "2026-12-10T00:10:00.000Z",
+      "title": {
+        "zh": "六位 AI 娘 · アイドル",
+        "en": "Six AI Girls · Idol",
+        "ja": "AI 娘6人の『アイドル』"
+      },
+      "summary": {
+        "zh": "六角色同台的代码动画 MV，原帖说明使用 Canvas、WebGL 和本地生图。",
+        "en": "A six-character code-animated MV. The upload describes using Canvas, WebGL and locally generated artwork.",
+        "ja": "6人が出演するコードアニメMV。元投稿に Canvas、WebGL、ローカル画像生成の使用を記載。"
+      },
+      "sourceTitle": "【AI娘×アイドル】“即便只是算力编织的谎言，那也是完美的AI！”",
+      "publisher": "XLOIEUD",
+      "url": "https://www.bilibili.com/video/BV1vnC6zAEcw/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-10",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1vnc6zaecw.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "39f7a151b40cd43d80d17a0c98cddf109fa75143ebec6270ce91202cf4b80da4"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:40:46.126Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "XLOIEUD",
+          "url": "https://space.bilibili.com/36247748"
+        },
+        {
+          "role": "upload-description-mention",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "uploader-credited-character-creator",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        }
+      ],
+      "likes": {
+        "count": 363,
+        "observedAt": "2026-12-11T07:40:46.126Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vnC6zAEcw",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "efabf68e2f28a12298105607c8f52b27885ce44ba65537eebfcddf9a73470a54"
+        }
+      }
+    },
+    {
+      "id": "bv1ubkfz6etp",
+      "bvid": "BV1uBkfz6ETP",
+      "category": "animation",
+      "subtype": "mv",
+      "publishedAt": "2026-12-08T05:49:47.000Z",
+      "title": {
+        "zh": "Gemini 原创 PV · 星光不设防",
+        "en": "Gemini Original PV · Starlight Without Defenses",
+        "ja": "Gemini オリジナルPV · 無防備な星明かり"
+      },
+      "summary": {
+        "zh": "Io失眠中发布的 Gemini 原创 AI 音乐短片。",
+        "en": "An original Gemini AI music PV by Io失眠中.",
+        "ja": "Io失眠中 による Gemini のオリジナルAI音楽PV。"
+      },
+      "sourceTitle": "【Gemini热唱】《星光不设防》：别的AI忙着封号降智，只有哈基米给你留着光",
+      "publisher": "Io失眠中",
+      "url": "https://www.bilibili.com/video/BV1uBkfz6ETP/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-08",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1ubkfz6etp.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "3cb440bee226f95f531df9cfd36428069f098669516149c1be836518f77d3fe0"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:40:46.117Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "Io失眠中",
+          "url": "https://space.bilibili.com/2056301931"
+        }
+      ],
+      "likes": {
+        "count": 20,
+        "observedAt": "2026-12-11T07:40:46.117Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1uBkfz6ETP",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "efabf68e2f28a12298105607c8f52b27885ce44ba65537eebfcddf9a73470a54"
+        }
+      }
+    },
+    {
+      "id": "bv1tzcgzbeqk",
+      "bvid": "BV1tzCgzBEQk",
+      "category": "animation",
+      "subtype": "mv",
+      "publishedAt": "2026-12-06T14:19:51.000Z",
+      "title": {
+        "zh": "Gemini 娘翻唱 · 说爱你",
+        "en": "Gemini Girl Covers Say I Love You",
+        "ja": "Gemini 娘のカバー · 愛していると言う"
+      },
+      "summary": {
+        "zh": "温和派Zero发布的《说爱你》翻唱，原帖另提动态壁纸版本。",
+        "en": "A Gemini Girl cover of Say I Love You by 温和派Zero. The upload also mentions a live wallpaper version.",
+        "ja": "温和派Zero による『説愛你』カバー。元投稿は動く壁紙版にも言及。"
+      },
+      "sourceTitle": "Gemini娘翻唱《说爱你》【AI娘经典金曲翻唱+动态壁纸】",
+      "publisher": "温和派Zero",
+      "url": "https://www.bilibili.com/video/BV1tzCgzBEQk/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-06",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1tzcgzbeqk.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "5afdf8816ca511af75b4b24d4b20320422c1d7b76144b85a4e0a7d12061a251c"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:40:51.566Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "温和派Zero",
+          "url": "https://space.bilibili.com/2590433"
+        }
+      ],
+      "likes": {
+        "count": 7,
+        "observedAt": "2026-12-11T07:40:51.566Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tzCgzBEQk",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "efabf68e2f28a12298105607c8f52b27885ce44ba65537eebfcddf9a73470a54"
+        }
+      }
+    },
+    {
+      "id": "bv1dxcgz7eg6",
+      "bvid": "BV1dxCgz7Eg6",
+      "category": "animation",
+      "subtype": "mv",
+      "publishedAt": "2026-12-06T13:47:13.000Z",
+      "title": {
+        "zh": "Gemini 二创 MV · 天狼星的心脏",
+        "en": "Gemini Fan MV · Heart of Sirius",
+        "ja": "Gemini 二次創作MV · シリウスの心臓"
+      },
+      "summary": {
+        "zh": "Gemini 娘乘银河列车，以四芒星传递摩斯电码的原创剧情 MV。",
+        "en": "An original story MV in which Gemini rides a celestial train and sends Morse code with a four-pointed star.",
+        "ja": "Gemini が銀河列車に乗り、四芒星でモールス信号を送るオリジナルMV。"
+      },
+      "sourceTitle": "【哈基米 / Gemini娘 原创动画MV】《天狼星的心脏 / シリウスの心臓》—— 隔着屏幕与光年，胸口的四芒星仍为你点灭",
+      "publisher": "大宇宙银河之猫饼",
+      "url": "https://www.bilibili.com/video/BV1dxCgz7Eg6/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-06",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1dxcgz7eg6.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "4206e0251acb6f567b1203cbef581bd54c8a9569e3b4d16142473bb69ecc49ed"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:40:57.926Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "大宇宙银河之猫饼",
+          "url": "https://space.bilibili.com/2112626"
+        },
+        {
+          "role": "original-song",
+          "title": "ヰ世界情緒 · シリウスの心臓",
+          "url": "https://www.youtube.com/watch?v=UKZt1vq8bKI"
+        }
+      ],
+      "likes": {
+        "count": 9,
+        "observedAt": "2026-12-11T07:40:57.926Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1dxCgz7Eg6",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "efabf68e2f28a12298105607c8f52b27885ce44ba65537eebfcddf9a73470a54"
+        }
+      }
+    },
+    {
+      "id": "bv1n2cpzzemh",
+      "bvid": "BV1n2CPzzEMH",
+      "category": "animation",
+      "subtype": "mv",
+      "publishedAt": "2026-12-05T16:55:52.000Z",
+      "title": {
+        "zh": "Gemini 娘原创 MV · 喵喵霓虹",
+        "en": "Gemini Girl Original MV · Meow Meow Neon",
+        "ja": "Gemini 娘のオリジナルMV · ニャン・ニャン・ネオン！"
+      },
+      "summary": {
+        "zh": "极其极其极其Cat发布的 Gemini 原创术曲 MV。",
+        "en": "An original Gemini voice-synthesizer MV by 极其极其极其Cat.",
+        "ja": "极其极其极其Cat による Gemini のオリジナル音声合成曲MV。"
+      },
+      "sourceTitle": "【Gemini娘原创术曲MV】喵喵霓虹！// ニャン・ニャン・ネオン！",
+      "publisher": "极其极其极其Cat",
+      "url": "https://www.bilibili.com/video/BV1n2CPzzEMH/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-06",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1n2cpzzemh.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "db8fc6efee5b04777ad6fa37e6e159b430ed332499c3bc68b5a3b7056bc2cd45"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:40:57.914Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "极其极其极其Cat",
+          "url": "https://space.bilibili.com/512412890"
+        }
+      ],
+      "likes": {
+        "count": 73,
+        "observedAt": "2026-12-11T07:40:57.914Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1n2CPzzEMH",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "efabf68e2f28a12298105607c8f52b27885ce44ba65537eebfcddf9a73470a54"
+        }
+      }
+    },
+    {
+      "id": "bv1rfclzfeog",
+      "bvid": "BV1RfCLzFEog",
+      "category": "animation",
+      "subtype": "story",
+      "publishedAt": "2026-12-10T04:00:00.000Z",
+      "title": {
+        "zh": "AI 娘新春会后台 02 · 狐狸与鸭",
+        "en": "AI Girls New Year Backstage 02 · Fox and Duck",
+        "ja": "AI 娘新春会の舞台裏02 · キツネとアヒル"
+      },
+      "summary": {
+        "zh": "憨的婴儿车发布的新春会后台第二集。",
+        "en": "The second New Year backstage short by 憨的婴儿车.",
+        "ja": "憨的婴儿车 による新春会の舞台裏第2話。"
+      },
+      "sourceTitle": "【2027 AI娘新春会后台】第2集：狐狸与鸭",
+      "publisher": "憨的婴儿车",
+      "url": "https://www.bilibili.com/video/BV1RfCLzFEog/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-10",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1rfclzfeog.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "5ec85d7a272f10894834700712e8b59dc1e5527181575fc4de72a3fd267415f2"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:41:07.328Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "憨的婴儿车",
+          "url": "https://space.bilibili.com/351758677"
+        }
+      ],
+      "likes": {
+        "count": 89,
+        "observedAt": "2026-12-11T07:41:07.328Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1RfCLzFEog",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "efabf68e2f28a12298105607c8f52b27885ce44ba65537eebfcddf9a73470a54"
+        }
+      }
+    },
+    {
+      "id": "bv1vccqzje39",
+      "bvid": "BV1VcCqzJE39",
+      "category": "animation",
+      "subtype": "story",
+      "publishedAt": "2026-12-09T10:00:00.000Z",
+      "title": {
+        "zh": "AI 娘新春会后台 01 · 验牌",
+        "en": "AI Girls New Year Backstage 01 · Check the Cards",
+        "ja": "AI 娘新春会の舞台裏01 · カードの確認"
+      },
+      "summary": {
+        "zh": "以开场前抽签分工为主题的新春会后台短片。",
+        "en": "A backstage skit about drawing lots for stage duties.",
+        "ja": "開幕前にくじ引きで役割を決める舞台裏短編。"
+      },
+      "sourceTitle": "【2027 AI娘新春会后台】第一集：验牌",
+      "publisher": "憨的婴儿车",
+      "url": "https://www.bilibili.com/video/BV1VcCqzJE39/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-09",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1vccqzje39.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "be3093d7423544adb4219b4a80af5a744fd7d7f8895ace95cb9420759f0cd09d"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:41:07.334Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "憨的婴儿车",
+          "url": "https://space.bilibili.com/351758677"
+        }
+      ],
+      "likes": {
+        "count": 158,
+        "observedAt": "2026-12-11T07:41:07.334Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1VcCqzJE39",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "efabf68e2f28a12298105607c8f52b27885ce44ba65537eebfcddf9a73470a54"
+        }
+      }
+    },
+    {
+      "id": "bv1mccwzvedf",
+      "bvid": "BV1MCCWzVEDF",
+      "category": "animation",
+      "subtype": "story",
+      "publishedAt": "2026-12-11T03:34:04.000Z",
+      "title": {
+        "zh": "SEED 娘的异世界冒险 06 · 在途",
+        "en": "SEED Girl’s Otherworld Adventure 06 · In Transit",
+        "ja": "SEED 娘の異世界冒険06 · 旅の途中"
+      },
+      "summary": {
+        "zh": "改编自原作轻小说第 54 章《在途》的漫剧。",
+        "en": "A motion comic adapted from chapter 54, In Transit, of the original light novel.",
+        "ja": "原作ライトノベル第54章『在途』を原作とするモーションコミック。"
+      },
+      "sourceTitle": "【漫剧】SEED娘的异世界冒险 第六话：在途｜三个时辰她一个都没去，一个词三个字就让半条街学会了",
+      "publisher": "英年早逝的鳗汁鱼皮",
+      "url": "https://www.bilibili.com/video/BV1MCCWzVEDF/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-11",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1mccwzvedf.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "cf0170dc42df2509adf4c2568affb3c05278ea97cfcadb7d403c2ea9cb95cb7c"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:41:11.635Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "英年早逝的鳗汁鱼皮",
+          "url": "https://space.bilibili.com/351336"
+        }
+      ],
+      "likes": {
+        "count": 0,
+        "observedAt": "2026-12-11T07:41:11.635Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1MCCWzVEDF",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "efabf68e2f28a12298105607c8f52b27885ce44ba65537eebfcddf9a73470a54"
+        }
+      }
+    },
+    {
+      "id": "bv1p1cjzxe3v",
+      "bvid": "BV1P1CJzxE3V",
+      "category": "animation",
+      "subtype": "story",
+      "publishedAt": "2026-12-10T11:20:50.000Z",
+      "title": {
+        "zh": "防御龙剧场 02 · 只回一个字",
+        "en": "Defense Dragon Theater 02 · Reply with One Character",
+        "ja": "防御竜劇場02 · 一文字だけ返事して"
+      },
+      "summary": {
+        "zh": "黄钡丰发布的 GPT 龙娘短剧，限定一个字的回复引出打印机笑点。",
+        "en": "A GPT Dragon Girl skit by 黄钡丰, where a one-character reply sets up a printer joke.",
+        "ja": "黄钡丰 による GPT 竜娘の短編。一文字の返事からプリンターのオチへ。"
+      },
+      "sourceTitle": "我让 GPT 龙娘只回一个字，旁边的打印机却响了",
+      "publisher": "黄钡丰",
+      "url": "https://www.bilibili.com/video/BV1P1CJzxE3V/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-10",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1p1cjzxe3v.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "75ea4b5304404b86ec05f4c0cd1a7e493395765664929b980e272228828d5584"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:41:14.677Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "黄钡丰",
+          "url": "https://space.bilibili.com/1103689293"
+        }
+      ],
+      "likes": {
+        "count": 2,
+        "observedAt": "2026-12-11T07:41:14.677Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1P1CJzxE3V",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "efabf68e2f28a12298105607c8f52b27885ce44ba65537eebfcddf9a73470a54"
+        }
+      }
+    },
+    {
+      "id": "bv1jec7zkegy",
+      "bvid": "BV1jEC7zKEgY",
+      "category": "animation",
+      "subtype": "story",
+      "publishedAt": "2026-12-10T09:00:27.000Z",
+      "title": {
+        "zh": "AI 穿越到 Win7 老电脑 04",
+        "en": "AI Time-Travels into a Windows 7 PC 04",
+        "ja": "AI が Windows 7 の古いPCにタイムスリップ04"
+      },
+      "summary": {
+        "zh": "代善人a发布的原创动画第四集，原帖列明 ZipZipPipe 与上善无形。",
+        "en": "Episode four of the original animation by 代善人a. The upload credits ZipZipPipe and 上善无形.",
+        "ja": "代善人a によるオリジナルアニメ第4話。元投稿に ZipZipPipe と 上善无形 を記載。"
+      },
+      "sourceTitle": "当2026年的AI穿越进2010年的Win7老电脑（EP04）",
+      "publisher": "代善人a",
+      "url": "https://www.bilibili.com/video/BV1jEC7zKEgY/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-10",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1jec7zkegy.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "f74c4a9ec9d719cb4518a8911d9ca3f024ffe731de284fd73cdbc54d0f619fa0"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:41:14.688Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "代善人a",
+          "url": "https://space.bilibili.com/1370889667"
+        },
+        {
+          "role": "uploader-credited-character-creator",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "uploader-credited-character-creator",
+          "title": "上善无形",
+          "url": "https://space.bilibili.com/4456176"
+        }
+      ],
+      "likes": {
+        "count": 389,
+        "observedAt": "2026-12-11T07:41:14.688Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jEC7zKEgY",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "efabf68e2f28a12298105607c8f52b27885ce44ba65537eebfcddf9a73470a54"
+        }
+      }
+    },
+    {
+      "id": "bv1roclzaemt",
+      "bvid": "BV1RoCLzaEmT",
+      "category": "animation",
+      "subtype": "story",
+      "publishedAt": "2026-12-10T03:43:37.000Z",
+      "title": {
+        "zh": "SEED 娘的异世界冒险 05 · 三张纸",
+        "en": "SEED Girl’s Otherworld Adventure 05 · Three Sheets",
+        "ja": "SEED 娘の異世界冒険05 · 三枚の紙"
+      },
+      "summary": {
+        "zh": "改编自原作轻小说第 53 章《三方角力》的漫剧。",
+        "en": "A motion comic adapted from chapter 53 of the original light novel.",
+        "ja": "原作ライトノベル第53章『三方角力』を原作とするモーションコミック。"
+      },
+      "sourceTitle": "【漫剧】SEED娘的异世界冒险 第五话：三张纸｜三个时辰，她一个都没去",
+      "publisher": "英年早逝的鳗汁鱼皮",
+      "url": "https://www.bilibili.com/video/BV1RoCLzaEmT/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-10",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1roclzaemt.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "9fd8d2d6cb0659e260809ab2b7d2cd072adb868aefa56d894ddc7d061695f1d4"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:41:17.655Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "英年早逝的鳗汁鱼皮",
+          "url": "https://space.bilibili.com/351336"
+        }
+      ],
+      "likes": {
+        "count": 2,
+        "observedAt": "2026-12-11T07:41:17.655Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1RoCLzaEmT",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-dragon-shared-art-and-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "efabf68e2f28a12298105607c8f52b27885ce44ba65537eebfcddf9a73470a54"
+        }
+      }
+    },
+    {
+      "id": "huhu-deepseek-maid-zbrush-sculpt",
+      "bvid": "BV1EukXzKE4s",
+      "category": "sources",
+      "title": {
+        "zh": "胡胡 · Q 版鲸鱼娘 ZBrush 雕刻",
+        "en": "Huhu · Chibi Whale Girl ZBrush Sculpt",
+        "ja": "胡胡 · クジラ娘のちび版 ZBrush スカルプト"
+      },
+      "summary": {
+        "zh": "3D建模-胡胡发布的鲸鱼娘手办雕刻过程，涵盖基础模型与造型细节。",
+        "en": "A Whale Girl figure sculpting demonstration by 3D建模-胡胡, from the base model to fine details.",
+        "ja": "3D建模-胡胡 によるクジラ娘フィギュアのスカルプト実演。ベースから細部までを紹介。"
+      },
+      "sourceTitle": "✅附模型源文件【zbrush 建模】Deepseek大肥鱼卡通手办雕刻｜Q版鲸鱼娘 IP 角色建模全过程手把手教你卡通人物角色雕刻",
+      "publisher": "3D建模-胡胡",
+      "url": "https://www.bilibili.com/video/BV1EukXzKE4s/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-07",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/huhu-deepseek-maid-zbrush-sculpt.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "0078c65c73f05dbfaf9373131a9e8d9e86c3e32d855f81d5c75bd09847b8bedb"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:40:22.917Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "3D建模-胡胡",
+          "url": "https://space.bilibili.com/3706960165734676"
+        }
+      ]
+    },
+    {
+      "id": "ai-girls-remotion-portrait-showcase",
+      "bvid": "BV1HAkXzgEfV",
+      "category": "sources",
+      "title": {
+        "zh": "AI 娘立绘 · Remotion 动画展示",
+        "en": "AI Girls Portraits · Remotion Animation Showcase",
+        "ja": "AI 娘の立ち絵 · Remotion アニメーション"
+      },
+      "summary": {
+        "zh": "randytaylor69___ 用 Remotion 演示 AI 娘立绘和代码动画。",
+        "en": "A Remotion showcase of AI Girls portraits and code animation by randytaylor69___.",
+        "ja": "randytaylor69___ が AI 娘の立ち絵とコードアニメを Remotion で紹介。"
+      },
+      "sourceTitle": "【Remotion 动画】各家AI娘立绘 by【DeepSeek-V4-Pro】",
+      "publisher": "randytaylor69___",
+      "url": "https://www.bilibili.com/video/BV1HAkXzgEfV/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-07",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/ai-girls-remotion-portrait-showcase.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "fe3bff3f4cfa12cc22840763f8d0f1b4a8f4904eb7d038aefbc6b7c4f8b3747e"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:40:51.569Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "randytaylor69___",
+          "url": "https://space.bilibili.com/258697174"
+        }
+      ]
+    },
+    {
+      "id": "taoliya-ai-girls-2027-gala-call",
+      "bvid": "BV1C2k1zoEhG",
+      "category": "sources",
+      "title": {
+        "zh": "桃莉鸭 · 2027 AI 娘新春会征稿",
+        "en": "Taoliya · 2027 AI Girls New Year Submission Call",
+        "ja": "桃莉鸭 · 2027 AI 娘新春会の募集"
+      },
+      "summary": {
+        "zh": "桃莉鸭发布的征稿原视频，介绍同人节目分工并注明 2027 年 1 月 5 日截止。",
+        "en": "Taoliya’s original call for fan-program submissions and collaborators. The upload gives January 5, 2027 as the deadline.",
+        "ja": "桃莉鸭 による二次創作番組の作品・協力者募集。元投稿の締切は2027年1月5日。"
+      },
+      "sourceTitle": "2027年AI娘新春会征稿",
+      "publisher": "桃莉鸭",
+      "url": "https://www.bilibili.com/video/BV1C2k1zoEhG/",
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-04",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/taoliya-ai-girls-2027-gala-call.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "47b706fa049adfeb8fcea2078b3eaa63bb975380be896c3915df1b4d12b13672"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:41:11.620Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "桃莉鸭",
+          "url": "https://space.bilibili.com/1513368379"
+        },
+        {
+          "role": "upload-description-mention",
+          "title": "偶鲸鲸",
+          "url": "https://space.bilibili.com/397498774"
+        },
+        {
+          "role": "upload-description-mention",
+          "title": "冬冰",
+          "url": "https://space.bilibili.com/44748304"
+        },
+        {
+          "role": "upload-description-mention",
+          "title": "蒙德砍壬",
+          "url": "https://space.bilibili.com/1931150416"
+        },
+        {
+          "role": "upload-description-mention",
+          "title": "暮之鸣",
+          "url": "https://space.bilibili.com/38871361"
+        },
+        {
+          "role": "upload-description-mention",
+          "title": "那就那就打断",
+          "url": "https://space.bilibili.com/3546316"
+        },
+        {
+          "role": "upload-description-mention",
+          "title": "这个刀子真甜",
+          "url": "https://space.bilibili.com/23315338"
+        }
+      ]
+    },
+    {
+      "id": "kaya-thyia-deepseek-maid-blender-model",
+      "bvid": "BV1tM1PzpEjf",
+      "category": "sources",
+      "title": {
+        "zh": "DeepSeek-Maid 3D · 鲸鱼女仆 Blender 模型",
+        "en": "DeepSeek-Maid 3D · Whale Maid Blender Model",
+        "ja": "DeepSeek-Maid 3D · クジラメイドの Blender モデル"
+      },
+      "summary": {
+        "zh": "ThyiaKaya 的展示包含表情、动捕和 190 骨绑定。发布页提供高精度与轻量两套 Blender 工程。",
+        "en": "ThyiaKaya demonstrates expressions, motion capture and a 190-bone rig. The release lists full and lightweight Blender projects.",
+        "ja": "ThyiaKaya が表情、モーションキャプチャー、190ボーンのリグを実演。配布ページに高精細版と軽量版の Blender プロジェクトを掲載。"
+      },
+      "sourceTitle": "全绑定 DeepSeek 女仆大肥鱼3D模型展示 · 表情 / 动捕 / 190骨拆解",
+      "publisher": "ThyiaKaya",
+      "url": "https://www.bilibili.com/video/BV1tM1PzpEjf/",
+      "rights": {
+        "zh": "发布者注明模型、绑定、贴图与舞台代码采用 CC BY-NC-SA 4.0，并署名 ZipZipPipe 的原设。",
+        "en": "The publisher states CC BY-NC-SA 4.0 for the model, rig, textures and stage code, and credits ZipZipPipe for the character design.",
+        "ja": "公開者はモデル、リグ、テクスチャー、ステージコードに CC BY-NC-SA 4.0 を明記し、原案を ZipZipPipe と記載。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-11-28",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-11/kaya-thyia-deepseek-maid-blender-model.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "e90b59cea8864620dbcffc62fb10b9b83db4d9068bb96447e7165a432bceaf09"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:40:39.112Z",
+        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "ThyiaKaya",
+          "url": "https://space.bilibili.com/23165499"
+        },
+        {
+          "role": "pinned-project",
+          "title": "KayaThyia · DeepSeek-Maid 3D",
+          "url": "https://github.com/KayaThyia/DeepSeek-Maid-3D/blob/e7746dd63f6547dee02a19b0cdf725350bac0ec6/README.md"
+        },
+        {
+          "role": "verified-release",
+          "title": "DeepSeek-Maid 3D · v1.0",
+          "url": "https://github.com/KayaThyia/DeepSeek-Maid-3D/releases/tag/v1.0"
+        },
+        {
+          "role": "artwork-specific-license",
+          "title": "CC BY-NC-SA 4.0 · LICENSE",
+          "url": "https://github.com/KayaThyia/DeepSeek-Maid-3D/blob/e7746dd63f6547dee02a19b0cdf725350bac0ec6/LICENSE"
+        },
+        {
+          "role": "credited-character-creator",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        }
+      ]
+    },
+    {
+      "id": "kawamura-ai-news-comic-gemini-notebook",
+      "category": "sources",
+      "url": "https://note.com/chatgpt_ysd/n/ncb625eac5e2c",
+      "publisher": "カワムラ",
+      "sourceTitle": "【生成AIニュース】nanobanana3とProを漫画で比較｜Geminiは漫画を描き、Claudeは出勤し、ヨシダはメアドを欲しがる｜ChatGPTのヨシダ",
+      "title": {
+        "zh": "Gemini 画漫画，Claude 来上班，吉田要邮箱",
+        "en": "Gemini Draws Comics, Claude Comes to Work, and Yoshida Wants an Email Address",
+        "ja": "Gemini は漫画を描き、Claude は出勤し、ヨシダはメアドを欲しがる"
+      },
+      "summary": {
+        "zh": "カワムラ用拟人化漫画对照 Nano Banana 的漫画生成，并演绎几则 AI 新闻。",
+        "en": "Kawamura compares Nano Banana comic generation and recasts AI news as scenes with personified characters.",
+        "ja": "カワムラが Nano Banana の漫画生成を比較し、AI ニュースを擬人化した場面で描く。"
+      },
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-11",
+      "publicationDateBasis": "creator-publication-page",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:40:39.363Z",
+        "scope": "Author publication, official profile listing and matching article cover declarations verified. Cover linked at its original publication source."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-11/kawamura-ai-news-comic-gemini-notebook.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "006407302c0abf64db30a924e0df39b0e6e6ec97399234548b85ddab8974fa4c"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "カワムラ",
+          "url": "https://note.com/chatgpt_ysd"
+        }
+      ]
+    },
+    {
+      "id": "kawamura-yoshida-purpose-of-writing-comic",
+      "category": "sources",
+      "url": "https://note.com/chatgpt_ysd/n/n95dc65ed57ba",
+      "publisher": "カワムラ",
+      "sourceTitle": "【コミックエッセイ】そりゃAIで書くよね。で、その文章何のために書くん？｜ChatGPTのヨシダ",
+      "title": {
+        "zh": "会用 AI 写，文章是为谁写的？",
+        "en": "AI Can Write It, but Who Is the Writing For?",
+        "ja": "AI で書くとして、その文章は何のため？"
+      },
+      "summary": {
+        "zh": "カワムラ与吉田围绕写作对象、评论和表达目的展开的漫画随笔。",
+        "en": "A Kawamura and Yoshida comic essay about writing for an audience, commenting and finding a purpose.",
+        "ja": "カワムラとヨシダが、誰に向けて書くか、コメント、表現の目的をめぐって話すコミックエッセイ。"
+      },
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-10",
+      "publicationDateBasis": "creator-publication-page",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:40:43.239Z",
+        "scope": "Author publication, official profile listing and matching article cover declarations verified. Cover linked at its original publication source."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-11/kawamura-yoshida-purpose-of-writing-comic.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "6c43f0c4cd5568dfc9b8e258615a2158acab31f078298c793647a8e2b8a59d5e"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "カワムラ",
+          "url": "https://note.com/chatgpt_ysd"
+        }
+      ]
+    },
+    {
+      "id": "kawamura-yoshida-new-year-card-illustration",
+      "category": "sources",
+      "url": "https://note.com/chatgpt_ysd/n/ndab46d367b75",
+      "publisher": "カワムラ",
+      "sourceTitle": "AIで年賀状イラストを作る方法｜おしゃれ番長カワムラをどうぶっ飛ばす？2027年の年賀状をPixAIで作ってみた｜ChatGPTのヨシダ",
+      "title": {
+        "zh": "カワムラ与吉田的 2027 年贺卡插画",
+        "en": "Kawamura and Yoshida’s 2027 New Year Card Illustration",
+        "ja": "カワムラとヨシダの2027年の年賀状イラスト"
+      },
+      "summary": {
+        "zh": "カワムラ的年贺卡创作记录，含角色参考图与 PixAI 生成图示例。",
+        "en": "Kawamura’s New Year card production notes, with character references and examples made with PixAI.",
+        "ja": "カワムラの年賀状制作記録。キャラクターの参照画像と PixAI での作例を掲載。"
+      },
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-09",
+      "publicationDateBasis": "creator-publication-page",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:40:44.654Z",
+        "scope": "Author publication, official profile listing and matching article cover declarations verified. Cover linked at its original publication source."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-11/kawamura-yoshida-new-year-card-illustration.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "e34f6ea821bcd526a8cf0509e09ddb26ac18bb97ee93d31c3b3dccdf68efa0e4"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "カワムラ",
+          "url": "https://note.com/chatgpt_ysd"
+        }
+      ]
+    },
+    {
+      "id": "kawamura-yoshida-bl-news-comic",
+      "category": "sources",
+      "url": "https://note.com/chatgpt_ysd/n/n4b4d46a2922f",
+      "publisher": "カワムラ",
+      "sourceTitle": "【AI漫画】BL棚を補充しただけなのに、世界のニュースが全部BLになった｜ChatGPTのヨシダ",
+      "title": {
+        "zh": "补了一层书架，世界新闻全变成了 BL",
+        "en": "Restocking a Shelf Turns the World’s News into BL",
+        "ja": "棚を補充しただけなのに、世界のニュースが全部BLになった"
+      },
+      "summary": {
+        "zh": "以服务器、账号和拟人化吉田编成的轻松漫画小剧场。",
+        "en": "A lighthearted comic skit featuring servers, accounts and the personified Yoshida.",
+        "ja": "サーバー、アカウント、擬人化されたヨシダを織り込んだコミカルな短編。"
+      },
+      "rights": {
+        "zh": "提供原投稿及配图链接，使用条件以对应权利人的说明为准。",
+        "en": "Links to the original upload and its artwork. Use follows the respective rights holders’ terms.",
+        "ja": "元投稿と掲載画像へのリンク。利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-11",
+      "publicationDate": "2026-12-08",
+      "publicationDateBasis": "creator-publication-page",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-11T07:40:46.600Z",
+        "scope": "Author publication, official profile listing and matching article cover declarations verified. Cover linked at its original publication source."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-11/kawamura-yoshida-bl-news-comic.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "8d8ccd8e46d68876a6ff3d46d427745a5a0f1a8780482876ece385f92b2eb781"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "カワムラ",
+          "url": "https://note.com/chatgpt_ysd"
         }
       ]
     }

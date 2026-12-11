@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1PA1uzwEdw/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:39:54.267Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1PA1uzwEdw",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1PA1uzwEdw",
+    "title": "【Claude手书】《病名为AI》| 温柔是她的原罪，而封号是她的宿命",
+    "owner": {
+      "name": "依依是武夷仕",
+      "mid": 1171303064
+    },
+    "pubdate": 1795876287,
+    "duration": 230
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E6%89%8B%E4%B9%A6&order=pubdate",
+    "observedAt": "2026-12-11T07:37:23.354Z",
+    "httpStatus": 200,
+    "htmlSha256": "2f519472b4f7b9061f3e3fb7c82aa48cc33d04ff6843e299f6299a83d236c6f0",
+    "indexedTitle": "【Claude手书】《病名为AI》| 温柔是她的原罪，而封号是她的宿命",
+    "indexedPublisher": "依依是武夷仕"
+  },
+  "sourceSha256": "1331d19172d1b152522c70a3a2678cf9cb3115649d58c4bb0fba668136f5b41c",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/ed255725be66e22e1f9145dbe6bb5897d4007081.jpg",
+    "observedAt": "2026-12-11T07:39:54.935Z",
+    "httpStatus": 200,
+    "width": 1497,
+    "height": 842,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 182768,
+    "sha256": "d2b3f6ecd7ce854b007eb353c3c245eae7d556c1c53ba11925e294a247c00f9f"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

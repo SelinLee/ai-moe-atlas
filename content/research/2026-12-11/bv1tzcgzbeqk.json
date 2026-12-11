@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1tzCgzBEQk/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:40:51.566Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tzCgzBEQk",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1tzCgzBEQk",
+    "title": "Gemini娘翻唱《说爱你》【AI娘经典金曲翻唱+动态壁纸】",
+    "owner": {
+      "name": "温和派Zero",
+      "mid": 2590433
+    },
+    "pubdate": 1796566791,
+    "duration": 227
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Gemini%E5%A8%98%20MV&order=pubdate",
+    "observedAt": "2026-12-11T07:37:39.846Z",
+    "httpStatus": 200,
+    "htmlSha256": "050ee7f1c2ca3a935ae97ad7fbc52e0894c89b46126952487813e6d6a1b2b2fc",
+    "indexedTitle": "Gemini娘翻唱《说爱你》【AI娘经典金曲翻唱+动态壁纸】",
+    "indexedPublisher": "温和派Zero"
+  },
+  "sourceSha256": "ae6614c3995696ecb9d56c5731835b0583039b3f9d6a82c466e853e49a266ff2",
+  "descriptionSha256": "b74adb5bdd6f3b2dfcbf2b1319a4054d89179f4b85b5978ca43ab85cb182571b",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/62ce2bd661ec0be4912e4cbd3700cdab3878c82c.jpg",
+    "observedAt": "2026-12-11T07:40:56.155Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 475391,
+    "sha256": "29ff28ab733a2a921fe0a8f6e934dd34023de44d4654eaef8e95f4b9455e57d8"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

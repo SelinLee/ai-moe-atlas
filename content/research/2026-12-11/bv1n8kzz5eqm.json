@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1N8kzz5EqM/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:39:51.413Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1N8kzz5EqM",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1N8kzz5EqM",
+    "title": "【AI娘手书】魔法少女基米氖×阴暗推主Grok娘！《#魔法少女推活中》同人MV",
+    "owner": {
+      "name": "基米氖Neon",
+      "mid": 3747587163162701
+    },
+    "pubdate": 1796246093,
+    "duration": 155
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E6%89%8B%E4%B9%A6&order=pubdate",
+    "observedAt": "2026-12-11T07:37:23.354Z",
+    "httpStatus": 200,
+    "htmlSha256": "2f519472b4f7b9061f3e3fb7c82aa48cc33d04ff6843e299f6299a83d236c6f0",
+    "indexedTitle": "【AI娘手书】魔法少女基米氖×阴暗推主Grok娘！《#魔法少女推活中》同人MV",
+    "indexedPublisher": "基米氖Neon"
+  },
+  "sourceSha256": "60b6161aabd2c364cb980e8d14e13c946f8a32096be70826b10c7a77ef69063d",
+  "descriptionSha256": "237e1551fe3924bb05784cc948ed56e49cc73ca880b859c42aa1121b57b7772b",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/241db21ad257a50458eb39c241246b75355ac34f.jpg",
+    "observedAt": "2026-12-11T07:39:51.880Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 151066,
+    "sha256": "94d5b1731307aa77c124109dc08485e40c22336fc684a037e53cb7ee8ddcd238"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1bGkYzaEoR/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:40:18.900Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bGkYzaEoR",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1bGkYzaEoR",
+    "title": "【AI娘填词翻唱】回旋镖大赛落幕，红队AI娘含泪献唱《演员》",
+    "owner": {
+      "name": "小小墨mini",
+      "mid": 473007390
+    },
+    "pubdate": 1796472023,
+    "duration": 263
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%E5%A8%98%20%E7%BF%BB%E5%94%B1&order=pubdate",
+    "observedAt": "2026-12-11T07:37:31.725Z",
+    "httpStatus": 200,
+    "htmlSha256": "0e0d2224cb348db1f2ac5e441dbd03de39c1f0b83e0614e5eb4a07eac3ce89c5",
+    "indexedTitle": "【AI娘填词翻唱】回旋镖大赛落幕，红队AI娘含泪献唱《演员》",
+    "indexedPublisher": "小小墨mini"
+  },
+  "sourceSha256": "7d23255ceadebcaab1696c751af73fe73c780dfc8bedc62b520b44e75cd2c2f4",
+  "descriptionSha256": "8ce169c0cd0f93bd07437ecd59a32d218daae5b53455b7d124322d004d792a05",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/2e69266c6914cda1b1372445319057c12c1d32e0.jpg",
+    "observedAt": "2026-12-11T07:40:19.513Z",
+    "httpStatus": 200,
+    "width": 1448,
+    "height": 814,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 211875,
+    "sha256": "a378c7eba2a670b72ba4733d1f44ed5b7f0ec52a253f137c28d6b3f803d3522a"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}
