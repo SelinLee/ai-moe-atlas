@@ -1,0 +1,42 @@
+{
+  "url": "https://www.bilibili.com/video/BV1fc1cz8EcG/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fc1cz8EcG",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-11T05:00:54.661Z",
+  "scope": "Official Bilibili view metadata verifies identity, publication and cumulative likes. Credit follows the uploader description.",
+  "metadata": {
+    "bvid": "BV1fc1cz8EcG",
+    "title": "大肥鱼的合租日常第二季（4）校园篇，大肥鱼，你想谈恋爱吗q(≧▽≦q)",
+    "owner": {
+      "name": "干物鱼小鲸",
+      "mid": 3537113121294356
+    },
+    "pubdate": 1795533529,
+    "duration": 162
+  },
+  "descriptionSha256": "e1094fc7becfe0ee15255ead62c6aaf8b1f0321f9e278b216054ed0509cc37a4",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "呆毛的星野",
+      "url": "https://space.bilibili.com/3537113121294356"
+    },
+    {
+      "role": "related-series-episode",
+      "title": "Season 2 · EP 5",
+      "url": "https://www.bilibili.com/video/BV12d17zoEFQ/"
+    },
+    {
+      "role": "related-series-episode",
+      "title": "Season 2 · EP 6",
+      "url": "https://www.bilibili.com/video/BV1xR14zJEFV/"
+    }
+  ],
+  "sourceSha256": "ac0c8f9a5c68de92fefea89a2a6f2492f2fdcbf587838d033f012f0945d5a81d",
+  "previousEvidence": {
+    "path": "content/research/2026-11-28/bv1fc1cz8ecg.json",
+    "sha256": "47cca896c405c3b1c70b12a845f40186a7cc03f329d22babda7aeba7e6e246b7",
+    "kind": "browser-metadata-extract"
+  }
+}

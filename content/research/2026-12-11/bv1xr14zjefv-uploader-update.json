@@ -1,0 +1,42 @@
+{
+  "url": "https://www.bilibili.com/video/BV1xR14zJEFV/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1xR14zJEFV",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-11T05:01:00.924Z",
+  "scope": "Official Bilibili view metadata verifies identity, publication and cumulative likes. Credit follows the uploader description.",
+  "metadata": {
+    "bvid": "BV1xR14zJEFV",
+    "title": "大肥鱼的合租日常第二季（6）“嘿嘿，我们是朋友嘛(●'◡'●)”",
+    "owner": {
+      "name": "干物鱼小鲸",
+      "mid": 3537113121294356
+    },
+    "pubdate": 1795794163,
+    "duration": 156
+  },
+  "descriptionSha256": "33524b29ce3659c005e3f2228836329db307a93b258a231eea25eee58fdee4f3",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "呆毛的星野",
+      "url": "https://space.bilibili.com/3537113121294356"
+    },
+    {
+      "role": "related-series-episode",
+      "title": "Season 2 · EP 4",
+      "url": "https://www.bilibili.com/video/BV1fc1cz8EcG/"
+    },
+    {
+      "role": "related-series-episode",
+      "title": "Season 2 · EP 5",
+      "url": "https://www.bilibili.com/video/BV12d17zoEFQ/"
+    }
+  ],
+  "sourceSha256": "5d075c1f5fcc6519c346f908da7337516e329d13075c06d7a04b178d3fcb16dd",
+  "previousEvidence": {
+    "path": "content/research/2026-11-28/bv1xr14zjefv.json",
+    "sha256": "95f3b8807e99f6f10f635f599866058e7593bc99e93a7f7e4d51a65e619a634d",
+    "kind": "browser-metadata-extract"
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "projects": [
+    {
+      "id": "richray666-deepseek-whale-codex-v2",
+      "publication": "https://github.com/richray666/deepseek-whale-girl-codex-pet/blob/56f43a3d50fedc9fde25ce78ae5bf0002c6da1d3/README.md",
+      "publisher": "richray666",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-11/richray666-deepseek-whale-codex-v2.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "7234519d56d87ec39b14c235b7662b27d1b40bd233f47bf2766f8b232b793bd4"
+      },
+      "document": {
+        "path": "README.md",
+        "commit": "56f43a3d50fedc9fde25ce78ae5bf0002c6da1d3",
+        "url": "https://github.com/richray666/deepseek-whale-girl-codex-pet/blob/56f43a3d50fedc9fde25ce78ae5bf0002c6da1d3/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/richray666/deepseek-whale-girl-codex-pet/56f43a3d50fedc9fde25ce78ae5bf0002c6da1d3/README.md",
+        "httpStatus": 200,
+        "observedAt": "2026-12-11T04:58:23.292Z",
+        "bytes": 3990,
+        "sha256": "e5e253e3a9b1c9d189ff7e8ef3811933655577063cc5a07b917110e62a01d95d",
+        "gitBlob": "f12797ca04fcc2d31bac98e9d2beb1fd7c0aeb54",
+        "gitBlobSha": "f12797ca04fcc2d31bac98e9d2beb1fd7c0aeb54"
+      },
+      "declaration": {
+        "line": 7,
+        "text": "![DeepSeek 鲸鱼娘完整动画表](assets/contact-sheet.png)"
+      },
+      "image": {
+        "path": "assets/contact-sheet.png",
+        "commit": "56f43a3d50fedc9fde25ce78ae5bf0002c6da1d3",
+        "url": "https://github.com/richray666/deepseek-whale-girl-codex-pet/blob/56f43a3d50fedc9fde25ce78ae5bf0002c6da1d3/assets/contact-sheet.png",
+        "rawUrl": "https://raw.githubusercontent.com/richray666/deepseek-whale-girl-codex-pet/56f43a3d50fedc9fde25ce78ae5bf0002c6da1d3/assets/contact-sheet.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-11T04:58:24.670Z",
+        "bytes": 819328,
+        "sha256": "1a70f460d64d1b53263b83e1253b31591f976bed4d9343c386ac155ddae03308",
+        "gitBlob": "2b39423e1c9c94546dc728b62adcfa39f84a169c",
+        "format": "png",
+        "width": 768,
+        "height": 1386
+      },
+      "provenance": {
+        "spriteSheet": {
+          "path": "pet/deepseek-whale-girl/spritesheet.webp",
+          "commit": "56f43a3d50fedc9fde25ce78ae5bf0002c6da1d3",
+          "url": "https://github.com/richray666/deepseek-whale-girl-codex-pet/blob/56f43a3d50fedc9fde25ce78ae5bf0002c6da1d3/pet/deepseek-whale-girl/spritesheet.webp",
+          "rawUrl": "https://raw.githubusercontent.com/richray666/deepseek-whale-girl-codex-pet/56f43a3d50fedc9fde25ce78ae5bf0002c6da1d3/pet/deepseek-whale-girl/spritesheet.webp",
+          "httpStatus": 200,
+          "observedAt": "2026-12-11T04:58:25.523Z",
+          "bytes": 2508934,
+          "sha256": "ce4935dd8f029f34a81610fd13d095662f07e8cbc8e8e1c3cb876dedab6fca15",
+          "gitBlob": "fbadf342620c25645b65738b945defcf1a1d812d",
+          "format": "webp",
+          "width": 1536,
+          "height": 2288
+        },
+        "publisherChecksum": {
+          "path": "CHECKSUMS.sha256",
+          "commit": "56f43a3d50fedc9fde25ce78ae5bf0002c6da1d3",
+          "url": "https://github.com/richray666/deepseek-whale-girl-codex-pet/blob/56f43a3d50fedc9fde25ce78ae5bf0002c6da1d3/CHECKSUMS.sha256",
+          "rawUrl": "https://raw.githubusercontent.com/richray666/deepseek-whale-girl-codex-pet/56f43a3d50fedc9fde25ce78ae5bf0002c6da1d3/CHECKSUMS.sha256",
+          "httpStatus": 200,
+          "observedAt": "2026-12-11T04:58:23.544Z",
+          "bytes": 107,
+          "sha256": "fe4bc8e824201f1364c21eb9ce6d424da598d15a654b26dbcd7e18c1e0016e6d",
+          "gitBlob": "7851e0eb8e5f496fecea554052bdc749e5b743d9"
+        },
+        "petMetadata": {
+          "id": "deepseek-whale-girl",
+          "displayName": "DeepSeek鲸鱼娘",
+          "description": "一只聪明、安静又可爱的深海蓝鲸鱼娘 Codex 助手宠物。",
+          "spriteVersionNumber": 2,
+          "spritesheetPath": "spritesheet.webp"
+        },
+        "usageDeclaration": {
+          "line": 105,
+          "text": "DeepSeek、Codex 及相关名称和标识归各自权利人所有。本项目是独立制作的非官方同人宠物，仅用于展示和个人桌面定制。仓库暂未附带开源许可证；除 GitHub 浏览和个人安装外，不自动授予再分发或商业使用许可。"
+        }
+      }
+    },
+    {
+      "id": "ljy20060120-whalegirl-usage-pet",
+      "publication": "https://github.com/ljy20060120/whalegirl/blob/8f29eacdae31db981e80255a8ab67c3dc8ef154b/README.md",
+      "publisher": "ljy20060120",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-11/ljy20060120-whalegirl-usage-pet.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "ab7176177aed4fff8b2d2700bf738fd22ba04c4aa647b22c064e119513b42dba"
+      },
+      "document": {
+        "path": "v2/README.md",
+        "commit": "8f29eacdae31db981e80255a8ab67c3dc8ef154b",
+        "url": "https://github.com/ljy20060120/whalegirl/blob/8f29eacdae31db981e80255a8ab67c3dc8ef154b/v2/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/ljy20060120/whalegirl/8f29eacdae31db981e80255a8ab67c3dc8ef154b/v2/README.md",
+        "httpStatus": 200,
+        "observedAt": "2026-12-11T04:58:26.526Z",
+        "bytes": 10254,
+        "sha256": "d7ec0bd0318245d579de4537f813195049b9b54a2fedb8d1726397d22e90b982",
+        "gitBlob": "6336554908b7a973e58caf2cf863da16c12cb917",
+        "gitBlobSha": "6336554908b7a973e58caf2cf863da16c12cb917"
+      },
+      "declaration": {
+        "qaDirectory": {
+          "line": 121,
+          "text": "├── qa/                   # 渲染出的面板 / 详情截图"
+        },
+        "capture": {
+          "line": 29,
+          "text": "| QA | 离屏渲染时 `Refresh()` 还是异步的，截出来是空壳；位图尺寸写死 | 注入确定性样例快照，`details.png` 把详情窗口也渲出来；位图按内容尺寸出图 |"
+        }
+      },
+      "image": {
+        "path": "v2/qa/pet-dark.png",
+        "commit": "8f29eacdae31db981e80255a8ab67c3dc8ef154b",
+        "url": "https://github.com/ljy20060120/whalegirl/blob/8f29eacdae31db981e80255a8ab67c3dc8ef154b/v2/qa/pet-dark.png",
+        "rawUrl": "https://raw.githubusercontent.com/ljy20060120/whalegirl/8f29eacdae31db981e80255a8ab67c3dc8ef154b/v2/qa/pet-dark.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-11T04:58:27.752Z",
+        "bytes": 243999,
+        "sha256": "ae9081a9ebc85695810fbb59199de3373c7f255c6f1901a2daecb857dad14f68",
+        "gitBlob": "69275d34427a8d833430070e5e2c929bec2a3416",
+        "format": "png",
+        "width": 536,
+        "height": 1168
+      },
+      "provenance": {
+        "canonicalRepository": "richray666/deepseek-whale-girl-codex-pet",
+        "canonicalReadme": {
+          "path": "README.md",
+          "commit": "56f43a3d50fedc9fde25ce78ae5bf0002c6da1d3",
+          "url": "https://github.com/richray666/deepseek-whale-girl-codex-pet/blob/56f43a3d50fedc9fde25ce78ae5bf0002c6da1d3/README.md",
+          "rawUrl": "https://raw.githubusercontent.com/richray666/deepseek-whale-girl-codex-pet/56f43a3d50fedc9fde25ce78ae5bf0002c6da1d3/README.md",
+          "httpStatus": 200,
+          "observedAt": "2026-12-11T04:58:23.292Z",
+          "bytes": 3990,
+          "sha256": "e5e253e3a9b1c9d189ff7e8ef3811933655577063cc5a07b917110e62a01d95d",
+          "gitBlob": "f12797ca04fcc2d31bac98e9d2beb1fd7c0aeb54"
+        },
+        "canonicalSprite": {
+          "path": "pet/deepseek-whale-girl/spritesheet.webp",
+          "commit": "56f43a3d50fedc9fde25ce78ae5bf0002c6da1d3",
+          "url": "https://github.com/richray666/deepseek-whale-girl-codex-pet/blob/56f43a3d50fedc9fde25ce78ae5bf0002c6da1d3/pet/deepseek-whale-girl/spritesheet.webp",
+          "rawUrl": "https://raw.githubusercontent.com/richray666/deepseek-whale-girl-codex-pet/56f43a3d50fedc9fde25ce78ae5bf0002c6da1d3/pet/deepseek-whale-girl/spritesheet.webp",
+          "httpStatus": 200,
+          "observedAt": "2026-12-11T04:58:25.523Z",
+          "bytes": 2508934,
+          "sha256": "ce4935dd8f029f34a81610fd13d095662f07e8cbc8e8e1c3cb876dedab6fca15",
+          "gitBlob": "fbadf342620c25645b65738b945defcf1a1d812d",
+          "format": "webp",
+          "width": 1536,
+          "height": 2288
+        },
+        "localCopies": [
+          {
+            "path": "codex-pet/spritesheet.webp",
+            "commit": "8f29eacdae31db981e80255a8ab67c3dc8ef154b",
+            "url": "https://github.com/ljy20060120/whalegirl/blob/8f29eacdae31db981e80255a8ab67c3dc8ef154b/codex-pet/spritesheet.webp",
+            "rawUrl": "https://raw.githubusercontent.com/ljy20060120/whalegirl/8f29eacdae31db981e80255a8ab67c3dc8ef154b/codex-pet/spritesheet.webp",
+            "httpStatus": 200,
+            "observedAt": "2026-12-11T04:58:26.270Z",
+            "bytes": 2508934,
+            "sha256": "ce4935dd8f029f34a81610fd13d095662f07e8cbc8e8e1c3cb876dedab6fca15",
+            "gitBlob": "fbadf342620c25645b65738b945defcf1a1d812d",
+            "format": "webp",
+            "width": 1536,
+            "height": 2288
+          },
+          {
+            "path": "v2/codex-pet/spritesheet.webp",
+            "commit": "8f29eacdae31db981e80255a8ab67c3dc8ef154b",
+            "url": "https://github.com/ljy20060120/whalegirl/blob/8f29eacdae31db981e80255a8ab67c3dc8ef154b/v2/codex-pet/spritesheet.webp",
+            "rawUrl": "https://raw.githubusercontent.com/ljy20060120/whalegirl/8f29eacdae31db981e80255a8ab67c3dc8ef154b/v2/codex-pet/spritesheet.webp",
+            "httpStatus": 200,
+            "observedAt": "2026-12-11T04:58:27.076Z",
+            "bytes": 2508934,
+            "sha256": "ce4935dd8f029f34a81610fd13d095662f07e8cbc8e8e1c3cb876dedab6fca15",
+            "gitBlob": "fbadf342620c25645b65738b945defcf1a1d812d",
+            "format": "webp",
+            "width": 1536,
+            "height": 2288
+          }
+        ],
+        "projectCredit": {
+          "line": 135,
+          "text": "- 形象来自社区二创项目 [richray666/deepseek-whale-girl-codex-pet](https://github.com/richray666/deepseek-whale-girl-codex-pet)（Codex v2 精灵图，非官方同人作品），下载时已核对仓库公示的 SHA-256。"
+        },
+        "byteIdentical": true
+      }
+    }
+  ]
+}

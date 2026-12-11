@@ -58,11 +58,11 @@
 [チャット画面が彼女の世界のすべてだったら](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大きな魚のシェア生活 · 第2期1〜6話まとめ](https://www.bilibili.com/video/BV14F1uzPEPH/) · [第11夜 · 嫌々ながらの竜](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
-**[🐾 ペット・インタラクティブ作品](#desktop-pets)** · 278 プロジェクト\
+**[🐾 ペット・インタラクティブ作品](#desktop-pets)** · 280 プロジェクト\
 [dsh-TUI · ピクセルクジラ Deepy](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D コーディングペット](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Kimi 娘 · Windows タスク通知ペット](https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md)
 
 <!-- category-picks:sources -->
-**[📚 作者の作品と出典](#sources)** · 372 件\
+**[📚 作者の作品と出典](#sources)** · 373 件\
 [上善无形 · クジラ娘の原作](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini ファミリー集合絵](https://www.bilibili.com/opus/1273349110528737288) · [カワムラ · ヨシコの描き比べ](https://note.com/chatgpt_ysd/n/n8f944ccfc36e)
 
 <a id="references"></a>
@@ -466,6 +466,8 @@ Bilibili 公式の累計いいね数の上位10件。同数の場合は公開日
 | 10 | [大きな魚：自由のアメリクジラ](https://www.bilibili.com/video/BV1YdxR6CE79/) | 真誠最高 | [247,766](https://api.bilibili.com/x/web-interface/view?bvid=BV1YdxR6CE79) · 2026-12-11 12:21:56 |
 
 <!-- animation-ranking:end -->
+
+前回の641〜1190位を再確認し、544 件の累計いいね数を更新しました。6 件は前回の確認値を掲載しています。richray666 の Codex v2 クジラ娘と ljy20060120 の利用量ペットを収録し、スプライトシート、プレビュー、利用条件を確認しました。『小さな大肥魚の三面図』にはアーカイブ項目と画像リンクを追加し、抖音の投稿候補も掲載しています。 [いいね数の観測記録](content/research/2026-12-11/bilibili-cumulative-likes-ranks-641-1190.json) · [ペットの画像と出典](content/research/2026-12-11/whale-codex-v2-preview-provenance.json) · [三面図の資料](content/research/2026-12-11/dao-chibi-archive-original-link.json)
 
 前回の241〜640位を再確認し、393件の累計いいね数を更新しました。7件は前回の確認値を掲載しています。『人とダーフェイユー』第7話と『がっかりした顔で見つめる大肥魚』を元の投稿カバー付きで追加し、小伙伴Ko の『人間、君がくれた昨日』の現投稿名とカバーを更新しました。A8Chann の Live2D プラグインと sunniop の独立型ペットに、プレビューまたはアイコンと素材の利用条件を掲載しています。 [いいね数の観測記録](content/research/2026-12-11/bilibili-cumulative-likes-ranks-241-640.json) · [投稿とカバーの確認記録](content/research/2026-12-11/ranks-241-640-and-updated-covers.json) · [ペットの画像と利用条件](content/research/2026-12-11/whale-live2d-preview-and-icon.json)
 

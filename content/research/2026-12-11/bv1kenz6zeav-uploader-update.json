@@ -1,0 +1,32 @@
+{
+  "url": "https://www.bilibili.com/video/BV1KenZ6ZEAV/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1KenZ6ZEAV",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-11T05:00:58.041Z",
+  "scope": "Official Bilibili view metadata verifies identity, publication and cumulative likes. Credit follows the uploader description.",
+  "metadata": {
+    "bvid": "BV1KenZ6ZEAV",
+    "title": "大肥鱼的合租日常 Claude篇（7）小克拯救计划书！",
+    "owner": {
+      "name": "干物鱼小鲸",
+      "mid": 3537113121294356
+    },
+    "pubdate": 1793016856,
+    "duration": 115
+  },
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "呆毛的星野",
+      "url": "https://space.bilibili.com/3537113121294356"
+    }
+  ],
+  "sourceSha256": "8b3575c1aba8c1364f798ccccb771edbf8361f0e732c2c480025374c15dc5b91",
+  "previousEvidence": {
+    "path": "content/research/2026-11-28/bv1kenz6zeav.json",
+    "sha256": "08aa3489bfcf4adba0e0eb600eacf37174b563092a93aea94e1cdbb7db2fa8c7",
+    "kind": "browser-metadata-extract"
+  }
+}

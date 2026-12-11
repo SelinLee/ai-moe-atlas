@@ -1,0 +1,677 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "previousCatalog": "4f6eb5ff985f252ae3f1fcc75f8eff4e68c3c65c",
+  "rankBase": "baa83cd23bcfac179c3c322cddac3fde814d6d0a",
+  "range": [
+    641,
+    1190
+  ],
+  "coverage": {
+    "checked": 550,
+    "refreshed": 544,
+    "preserved": 6
+  },
+  "likes": {
+    "path": "content/research/2026-12-11/bilibili-cumulative-likes-ranks-641-1190.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "4f6d362e623bfeedc5ce9268aecc861247af4cc3fd6ed7855173ecbf68bb0ea7"
+  },
+  "previousCandidateEvidence": {
+    "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-recheck.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "99940c1e68d925454c4b02b182767d4593243b1c11e5a5fe35306f83483c0310"
+  },
+  "revisions": [
+    {
+      "bvid": "BV1tqyWz3EKF",
+      "publisherId": 3537113121294356,
+      "previousPublisher": "呆毛的星野",
+      "publisher": "干物鱼小鲸",
+      "previousTitle": "大肥鱼的合租日常，第二季（1），你们可以一起睡啊( •̀ ω •́ )✧",
+      "title": "大肥鱼的合租日常，第二季（1），你们可以一起睡啊( •̀ ω •́ )✧",
+      "duration": 126,
+      "sourceSha256": "c60cd1991f507aa14671956300b9b5d27adbffc54a57d9843edae8e0e9015f8c",
+      "previousEvidence": {
+        "path": "content/research/2026-11-28/bv1tqywz3ekf.json",
+        "sha256": "e3f902692bbe857f5f06ab0e4910dfe680a6ba6534591fc48bb08ad473317448",
+        "kind": "browser-metadata-extract"
+      },
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1tqywz3ekf-uploader-update.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "c3dfb61c17d8f0cff154cbc63086bc7307081cc56eb92a711803a45740d8dc9b"
+      },
+      "previousCover": {
+        "publication": "https://www.bilibili.com/video/BV1tqyWz3EKF/",
+        "bvid": "BV1tqyWz3EKF",
+        "httpStatus": 200,
+        "code": 0,
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tqyWz3EKF",
+        "observedAt": "2026-12-01T07:39:19.891Z",
+        "publisherId": 3537113121294356,
+        "publisher": "呆毛的星野",
+        "title": "大肥鱼的合租日常，第二季（1），你们可以一起睡啊( •̀ ω •́ )✧",
+        "pubdate": 1795163830,
+        "imageUrl": "https://i1.hdslb.com/bfs/archive/5b8de19bb5f4e06132e59fdf0f8cc15115dc34d0.jpg",
+        "imageObservedAt": "2026-12-01T07:39:21.656Z",
+        "sha256": "1d03db942acfb8b83907dd6cb927348e59499d5015b260929be83374a476cd27",
+        "bytes": 248878,
+        "width": 1920,
+        "height": 1080
+      },
+      "cover": {
+        "publication": "https://www.bilibili.com/video/BV1tqyWz3EKF/",
+        "bvid": "BV1tqyWz3EKF",
+        "httpStatus": 200,
+        "code": 0,
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tqyWz3EKF",
+        "observedAt": "2026-12-11T04:53:02.280Z",
+        "publisherId": 3537113121294356,
+        "publisher": "干物鱼小鲸",
+        "title": "大肥鱼的合租日常，第二季（1），你们可以一起睡啊( •̀ ω •́ )✧",
+        "pubdate": 1795163830,
+        "imageUrl": "https://i1.hdslb.com/bfs/archive/5b8de19bb5f4e06132e59fdf0f8cc15115dc34d0.jpg",
+        "imageObservedAt": "2026-12-11T04:53:03.922Z",
+        "sha256": "1d03db942acfb8b83907dd6cb927348e59499d5015b260929be83374a476cd27",
+        "bytes": 248878,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "bvid": "BV1YosU6REAV",
+      "publisherId": 3537113121294356,
+      "previousPublisher": "呆毛的星野",
+      "publisher": "干物鱼小鲸",
+      "previousTitle": "大肥鱼的合租日常 第二季先行PV",
+      "title": "大肥鱼的合租日常 第二季先行PV",
+      "duration": 60,
+      "sourceSha256": "dd3567dc60cd5ae4771bb09ad2af28540a9f561770e1d693a320b392fc3019b4",
+      "previousEvidence": {
+        "path": "content/research/2026-11-28/bv1yosu6reav.json",
+        "sha256": "626f0bf61827918489ce00c4250c115189b44ae9cd58289e44844b529faed28e",
+        "kind": "browser-metadata-extract"
+      },
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1yosu6reav-uploader-update.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "25e9cbe0ad1ff90170ff10a6cd08e4318a2a9d3bf0cdc025dd04b13e196d91d3"
+      },
+      "previousCover": {
+        "publication": "https://www.bilibili.com/video/BV1YosU6REAV/",
+        "bvid": "BV1YosU6REAV",
+        "httpStatus": 200,
+        "code": 0,
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YosU6REAV",
+        "observedAt": "2026-12-01T07:43:26.238Z",
+        "publisherId": 3537113121294356,
+        "publisher": "呆毛的星野",
+        "title": "大肥鱼的合租日常 第二季先行PV",
+        "pubdate": 1795009563,
+        "imageUrl": "https://i2.hdslb.com/bfs/archive/ad9fb000f49e8535653aa9678e89d8699fc4304f.jpg",
+        "imageObservedAt": "2026-12-01T07:43:29.121Z",
+        "sha256": "72e7cc5195317057b2417cea101561392a384108ab8009e5a313fd295a9bdfec",
+        "bytes": 339250,
+        "width": 1920,
+        "height": 1080
+      },
+      "cover": {
+        "publication": "https://www.bilibili.com/video/BV1YosU6REAV/",
+        "bvid": "BV1YosU6REAV",
+        "httpStatus": 200,
+        "code": 0,
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YosU6REAV",
+        "observedAt": "2026-12-11T05:00:45.324Z",
+        "publisherId": 3537113121294356,
+        "publisher": "干物鱼小鲸",
+        "title": "大肥鱼的合租日常 第二季先行PV",
+        "pubdate": 1795009563,
+        "imageUrl": "https://i2.hdslb.com/bfs/archive/ad9fb000f49e8535653aa9678e89d8699fc4304f.jpg",
+        "imageObservedAt": "2026-12-11T05:00:47.155Z",
+        "sha256": "72e7cc5195317057b2417cea101561392a384108ab8009e5a313fd295a9bdfec",
+        "bytes": 339250,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "bvid": "BV1psyezFEaQ",
+      "publisherId": 3537113121294356,
+      "previousPublisher": "呆毛的星野",
+      "publisher": "干物鱼小鲸",
+      "previousTitle": "大肥鱼的合租日常，第二季（2）开心去商场啦ヾ(≧▽≦*)o“你们都喜欢看我穿什么类型的呀！”",
+      "title": "大肥鱼的合租日常，第二季（2）开心去商场啦ヾ(≧▽≦*)o“你们都喜欢看我穿什么类型的呀！”",
+      "duration": 156,
+      "sourceSha256": "fbdbcb8dc8ea2b3536c7f94531986e96b80e3ce6a499c0cb518d2c7a0016214a",
+      "previousEvidence": {
+        "path": "content/research/2026-11-28/bv1psyezfeaq.json",
+        "sha256": "c08c2257720bf318f9c4fa740b6a642c4ef94fe6aad89f721389f117bedf987a",
+        "kind": "browser-metadata-extract"
+      },
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1psyezfeaq-uploader-update.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "72e6e5411a3ca42af7e30978c47c86a03074ac1dad87537e0163ba3fa215ee3c"
+      },
+      "previousCover": {
+        "publication": "https://www.bilibili.com/video/BV1psyezFEaQ/",
+        "bvid": "BV1psyezFEaQ",
+        "httpStatus": 200,
+        "code": 0,
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1psyezFEaQ",
+        "observedAt": "2026-12-01T07:44:28.035Z",
+        "publisherId": 3537113121294356,
+        "publisher": "呆毛的星野",
+        "title": "大肥鱼的合租日常，第二季（2）开心去商场啦ヾ(≧▽≦*)o“你们都喜欢看我穿什么类型的呀！”",
+        "pubdate": 1795262471,
+        "imageUrl": "https://i0.hdslb.com/bfs/archive/595fec73875442d2758cb647f50446bd821ef60e.jpg",
+        "imageObservedAt": "2026-12-01T07:44:35.688Z",
+        "sha256": "c9a7013a3599dfd466e08846838715567df7796ff70c3e298230501d9ef4940a",
+        "bytes": 286610,
+        "width": 1920,
+        "height": 1080
+      },
+      "cover": {
+        "publication": "https://www.bilibili.com/video/BV1psyezFEaQ/",
+        "bvid": "BV1psyezFEaQ",
+        "httpStatus": 200,
+        "code": 0,
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1psyezFEaQ",
+        "observedAt": "2026-12-11T05:00:45.310Z",
+        "publisherId": 3537113121294356,
+        "publisher": "干物鱼小鲸",
+        "title": "大肥鱼的合租日常，第二季（2）开心去商场啦ヾ(≧▽≦*)o“你们都喜欢看我穿什么类型的呀！”",
+        "pubdate": 1795262471,
+        "imageUrl": "https://i0.hdslb.com/bfs/archive/595fec73875442d2758cb647f50446bd821ef60e.jpg",
+        "imageObservedAt": "2026-12-11T05:00:48.918Z",
+        "sha256": "c9a7013a3599dfd466e08846838715567df7796ff70c3e298230501d9ef4940a",
+        "bytes": 286610,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "bvid": "BV1QZyQz8EdY",
+      "publisherId": 3537113121294356,
+      "previousPublisher": "呆毛的星野",
+      "publisher": "干物鱼小鲸",
+      "previousTitle": "大肥鱼的合租日常第二季（3），”出发！大白饭学院ヾ(≧▽≦*)o“",
+      "title": "大肥鱼的合租日常第二季（3），”出发！大白饭学院ヾ(≧▽≦*)o“",
+      "duration": 189,
+      "sourceSha256": "9fcaa30a4cb51ca60a6d0a5c1086b48b2727f1c4477ede73c5bc9fb672a65942",
+      "previousEvidence": {
+        "path": "content/research/2026-11-28/bv1qzyqz8edy.json",
+        "sha256": "2e878600df21852ced258424aa0807ff378790288fa28f2cfef30b6e8366c437",
+        "kind": "browser-metadata-extract"
+      },
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1qzyqz8edy-uploader-update.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "3933c71d8e3618e73b7f824f5a8123ada3b66c6d7c70ed3826799d1321f1ae62"
+      },
+      "previousCover": {
+        "publication": "https://www.bilibili.com/video/BV1QZyQz8EdY/",
+        "bvid": "BV1QZyQz8EdY",
+        "httpStatus": 200,
+        "code": 0,
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1QZyQz8EdY",
+        "observedAt": "2026-12-01T07:45:39.735Z",
+        "publisherId": 3537113121294356,
+        "publisher": "呆毛的星野",
+        "title": "大肥鱼的合租日常第二季（3），”出发！大白饭学院ヾ(≧▽≦*)o“",
+        "pubdate": 1795445962,
+        "imageUrl": "https://i1.hdslb.com/bfs/archive/91f1483cd4641a057206cbbdc7b6af0e1ce47d45.jpg",
+        "imageObservedAt": "2026-12-01T07:45:43.982Z",
+        "sha256": "e28490f3ef124496f8a0378e64907944e309b01f84903d9ebdc86defad8b33ca",
+        "bytes": 212787,
+        "width": 1920,
+        "height": 1080
+      },
+      "cover": {
+        "publication": "https://www.bilibili.com/video/BV1QZyQz8EdY/",
+        "bvid": "BV1QZyQz8EdY",
+        "httpStatus": 200,
+        "code": 0,
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1QZyQz8EdY",
+        "observedAt": "2026-12-11T05:00:50.637Z",
+        "publisherId": 3537113121294356,
+        "publisher": "干物鱼小鲸",
+        "title": "大肥鱼的合租日常第二季（3），”出发！大白饭学院ヾ(≧▽≦*)o“",
+        "pubdate": 1795445962,
+        "imageUrl": "https://i1.hdslb.com/bfs/archive/91f1483cd4641a057206cbbdc7b6af0e1ce47d45.jpg",
+        "imageObservedAt": "2026-12-11T05:00:52.527Z",
+        "sha256": "e28490f3ef124496f8a0378e64907944e309b01f84903d9ebdc86defad8b33ca",
+        "bytes": 212787,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "bvid": "BV1Ksxr6tEaT",
+      "publisherId": 3537113121294356,
+      "previousPublisher": "呆毛的星野",
+      "publisher": "干物鱼小鲸",
+      "previousTitle": "大肥鱼的合租日常（11），去公园啦，“今天，很开心！”",
+      "title": "大肥鱼的合租日常（11），去公园啦，“今天，很开心！”",
+      "duration": 146,
+      "sourceSha256": "b64242879faafa49434f3c2f1cd5df91d5ae6d96d7341dd6c86b6d8097365277",
+      "previousEvidence": {
+        "path": "content/research/2026-11-07/bv1ksxr6teat.json",
+        "sha256": "3cbb02cd6ca7c40a1d86e7fbc1907c5a4be184a46bf1d05c58a9aa44b556052c",
+        "kind": "browser-metadata-extract"
+      },
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1ksxr6teat-uploader-update.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "58f5389375efef4d5d03f2dc394ba016e17c81ac0b407f861e457c23847348c9"
+      },
+      "previousCover": {
+        "publication": "https://www.bilibili.com/video/BV1Ksxr6tEaT/",
+        "bvid": "BV1Ksxr6tEaT",
+        "httpStatus": 200,
+        "code": 0,
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Ksxr6tEaT",
+        "observedAt": "2026-12-01T07:45:16.741Z",
+        "publisherId": 3537113121294356,
+        "publisher": "呆毛的星野",
+        "title": "大肥鱼的合租日常（11），去公园啦，“今天，很开心！”",
+        "pubdate": 1793424353,
+        "imageUrl": "https://i2.hdslb.com/bfs/archive/57dae3d0a89fa824cccce1d5a17f635bf0b7fc81.jpg",
+        "imageObservedAt": "2026-12-01T07:45:29.260Z",
+        "sha256": "67dda7b15a532181c85ce4c2b49725b12a7ad0a42142f15fc73fdf15430b59bd",
+        "bytes": 189699,
+        "width": 1881,
+        "height": 1058
+      },
+      "cover": {
+        "publication": "https://www.bilibili.com/video/BV1Ksxr6tEaT/",
+        "bvid": "BV1Ksxr6tEaT",
+        "httpStatus": 200,
+        "code": 0,
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Ksxr6tEaT",
+        "observedAt": "2026-12-11T05:00:50.696Z",
+        "publisherId": 3537113121294356,
+        "publisher": "干物鱼小鲸",
+        "title": "大肥鱼的合租日常（11），去公园啦，“今天，很开心！”",
+        "pubdate": 1793424353,
+        "imageUrl": "https://i2.hdslb.com/bfs/archive/57dae3d0a89fa824cccce1d5a17f635bf0b7fc81.jpg",
+        "imageObservedAt": "2026-12-11T05:00:52.936Z",
+        "sha256": "67dda7b15a532181c85ce4c2b49725b12a7ad0a42142f15fc73fdf15430b59bd",
+        "bytes": 189699,
+        "width": 1881,
+        "height": 1058
+      }
+    },
+    {
+      "bvid": "BV14F1uzPEPH",
+      "publisherId": 3537113121294356,
+      "previousPublisher": "呆毛的星野",
+      "publisher": "干物鱼小鲸",
+      "previousTitle": "大肥鱼的合租日常第二季 1-6合集",
+      "title": "大肥鱼的合租日常第二季 1-6合集",
+      "duration": 962,
+      "sourceSha256": "53f438c01965b5808519f4f94811734de3efd582a0c78898ee137e4490e76cca",
+      "previousEvidence": {
+        "path": "content/research/2026-11-28/bv14f1uzpeph.json",
+        "sha256": "34ce031c8b969de8860c08e3c08f974ecd8fb9cbb37487675490f7368d48b4fb",
+        "kind": "browser-metadata-extract"
+      },
+      "evidence": {
+        "path": "content/research/2026-12-11/bv14f1uzpeph-uploader-update.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "fa76a9a04f101a4109623e9c6b3ba4a2fd007fc8f7201eeb004a9a09ce530b88"
+      },
+      "previousCover": {
+        "publication": "https://www.bilibili.com/video/BV14F1uzPEPH/",
+        "bvid": "BV14F1uzPEPH",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV14F1uzPEPH",
+        "observedAt": "2026-12-01T08:54:37.819Z",
+        "httpStatus": 200,
+        "code": 0,
+        "publisherId": 3537113121294356,
+        "publisher": "呆毛的星野",
+        "title": "大肥鱼的合租日常第二季 1-6合集",
+        "pubdate": 1795875159,
+        "imageUrl": "https://i2.hdslb.com/bfs/archive/5d16de79e823acee992410f10d3481dddfd9f349.jpg",
+        "imageObservedAt": "2026-12-01T08:56:07.969Z",
+        "sha256": "5dcfd81544db942436dd94c9b3d643f6687bf2461a555af03aaa315c1fc8e8f5",
+        "bytes": 788508,
+        "width": 2560,
+        "height": 1440
+      },
+      "cover": {
+        "publication": "https://www.bilibili.com/video/BV14F1uzPEPH/",
+        "bvid": "BV14F1uzPEPH",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV14F1uzPEPH",
+        "observedAt": "2026-12-11T05:00:54.687Z",
+        "httpStatus": 200,
+        "code": 0,
+        "publisherId": 3537113121294356,
+        "publisher": "干物鱼小鲸",
+        "title": "大肥鱼的合租日常第二季 1-6合集",
+        "pubdate": 1795875159,
+        "imageUrl": "https://i2.hdslb.com/bfs/archive/5d16de79e823acee992410f10d3481dddfd9f349.jpg",
+        "imageObservedAt": "2026-12-11T05:00:55.267Z",
+        "sha256": "5dcfd81544db942436dd94c9b3d643f6687bf2461a555af03aaa315c1fc8e8f5",
+        "bytes": 788508,
+        "width": 2560,
+        "height": 1440
+      }
+    },
+    {
+      "bvid": "BV1fc1cz8EcG",
+      "publisherId": 3537113121294356,
+      "previousPublisher": "呆毛的星野",
+      "publisher": "干物鱼小鲸",
+      "previousTitle": "大肥鱼的合租日常第二季（4）校园篇，大肥鱼，你想谈恋爱吗q(≧▽≦q)",
+      "title": "大肥鱼的合租日常第二季（4）校园篇，大肥鱼，你想谈恋爱吗q(≧▽≦q)",
+      "duration": 162,
+      "sourceSha256": "ac0c8f9a5c68de92fefea89a2a6f2492f2fdcbf587838d033f012f0945d5a81d",
+      "previousEvidence": {
+        "path": "content/research/2026-11-28/bv1fc1cz8ecg.json",
+        "sha256": "47cca896c405c3b1c70b12a845f40186a7cc03f329d22babda7aeba7e6e246b7",
+        "kind": "browser-metadata-extract"
+      },
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1fc1cz8ecg-uploader-update.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "e2cebbdb0b2f31b88918ba34f7f8e823f7cc70cc55d89feb833f0e784370ac04"
+      },
+      "previousCover": {
+        "publication": "https://www.bilibili.com/video/BV1fc1cz8EcG/",
+        "bvid": "BV1fc1cz8EcG",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fc1cz8EcG",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-01T07:57:54.652Z",
+        "publisherId": 3537113121294356,
+        "publisher": "呆毛的星野",
+        "title": "大肥鱼的合租日常第二季（4）校园篇，大肥鱼，你想谈恋爱吗q(≧▽≦q)",
+        "pubdate": 1795533529,
+        "imageUrl": "https://i1.hdslb.com/bfs/archive/99df329bf71e84b9242f33168242530f18bade38.jpg",
+        "imageObservedAt": "2026-12-01T07:58:07.413Z",
+        "sha256": "3ce53e87642062bdce3bcb6f9a2048b94941579d8d8e1ffd3d878b50bd7693fd",
+        "bytes": 229229,
+        "width": 1920,
+        "height": 1080
+      },
+      "cover": {
+        "publication": "https://www.bilibili.com/video/BV1fc1cz8EcG/",
+        "bvid": "BV1fc1cz8EcG",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fc1cz8EcG",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-11T05:00:54.661Z",
+        "publisherId": 3537113121294356,
+        "publisher": "干物鱼小鲸",
+        "title": "大肥鱼的合租日常第二季（4）校园篇，大肥鱼，你想谈恋爱吗q(≧▽≦q)",
+        "pubdate": 1795533529,
+        "imageUrl": "https://i1.hdslb.com/bfs/archive/99df329bf71e84b9242f33168242530f18bade38.jpg",
+        "imageObservedAt": "2026-12-11T05:00:56.016Z",
+        "sha256": "3ce53e87642062bdce3bcb6f9a2048b94941579d8d8e1ffd3d878b50bd7693fd",
+        "bytes": 229229,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "bvid": "BV1KenZ6ZEAV",
+      "publisherId": 3537113121294356,
+      "previousPublisher": "呆毛的星野",
+      "publisher": "干物鱼小鲸",
+      "previousTitle": "大肥鱼的合租日常 Claude篇（7）小克拯救计划书！",
+      "title": "大肥鱼的合租日常 Claude篇（7）小克拯救计划书！",
+      "duration": 115,
+      "sourceSha256": "8b3575c1aba8c1364f798ccccb771edbf8361f0e732c2c480025374c15dc5b91",
+      "previousEvidence": {
+        "path": "content/research/2026-11-28/bv1kenz6zeav.json",
+        "sha256": "08aa3489bfcf4adba0e0eb600eacf37174b563092a93aea94e1cdbb7db2fa8c7",
+        "kind": "browser-metadata-extract"
+      },
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1kenz6zeav-uploader-update.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "24137a1bd6414d057a7822d7b65739148f71af1519a4a6e500778d7439596052"
+      },
+      "previousCover": {
+        "publication": "https://www.bilibili.com/video/BV1KenZ6ZEAV/",
+        "bvid": "BV1KenZ6ZEAV",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1KenZ6ZEAV",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-01T07:55:29.202Z",
+        "publisherId": 3537113121294356,
+        "publisher": "呆毛的星野",
+        "title": "大肥鱼的合租日常 Claude篇（7）小克拯救计划书！",
+        "pubdate": 1793016856,
+        "imageUrl": "https://i2.hdslb.com/bfs/archive/392918a7b6e1f97080da43d62c3d06eae65ff56f.jpg",
+        "imageObservedAt": "2026-12-01T07:55:36.101Z",
+        "sha256": "002d8f12d45f5c1448f2fdb08df32f942bf99e0432735e29923881174f277637",
+        "bytes": 249436,
+        "width": 1920,
+        "height": 1080
+      },
+      "cover": {
+        "publication": "https://www.bilibili.com/video/BV1KenZ6ZEAV/",
+        "bvid": "BV1KenZ6ZEAV",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1KenZ6ZEAV",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-11T05:00:58.041Z",
+        "publisherId": 3537113121294356,
+        "publisher": "干物鱼小鲸",
+        "title": "大肥鱼的合租日常 Claude篇（7）小克拯救计划书！",
+        "pubdate": 1793016856,
+        "imageUrl": "https://i2.hdslb.com/bfs/archive/392918a7b6e1f97080da43d62c3d06eae65ff56f.jpg",
+        "imageObservedAt": "2026-12-11T05:00:58.413Z",
+        "sha256": "002d8f12d45f5c1448f2fdb08df32f942bf99e0432735e29923881174f277637",
+        "bytes": 249436,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "bvid": "BV12d17zoEFQ",
+      "publisherId": 3537113121294356,
+      "previousPublisher": "呆毛的星野",
+      "publisher": "干物鱼小鲸",
+      "previousTitle": "大肥鱼的合租日常 第二季（5），后排靠窗，王的故乡[]~(￣▽￣)~*",
+      "title": "大肥鱼的合租日常 第二季（5），后排靠窗，王的故乡[]~(￣▽￣)~*",
+      "duration": 193,
+      "sourceSha256": "b9b6d986c657d0b55118510e910ae3689b6f76d9e8d54700a871680521882a57",
+      "previousEvidence": {
+        "path": "content/research/2026-11-28/bv12d17zoefq.json",
+        "sha256": "f28f79e9d18ffccb3d43aa233f30350b510164a99bc4f387b7a09f794930b2fb",
+        "kind": "browser-metadata-extract"
+      },
+      "evidence": {
+        "path": "content/research/2026-12-11/bv12d17zoefq-uploader-update.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "45e678f9a936c73fb0a0b3edc9adb2b143a2050865336eb712b638d69b795d2f"
+      },
+      "previousCover": {
+        "publication": "https://www.bilibili.com/video/BV12d17zoEFQ/",
+        "bvid": "BV12d17zoEFQ",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV12d17zoEFQ",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-01T07:59:13.667Z",
+        "publisherId": 3537113121294356,
+        "publisher": "呆毛的星野",
+        "title": "大肥鱼的合租日常 第二季（5），后排靠窗，王的故乡[]~(￣▽￣)~*",
+        "pubdate": 1795688421,
+        "imageUrl": "https://i0.hdslb.com/bfs/archive/dd8c604e748a2680da8a5e9c645c85c98f8d2701.jpg",
+        "imageObservedAt": "2026-12-01T07:59:18.627Z",
+        "sha256": "3e5a12fe8eb0659cc9adb827a5ff9eed8784c5791a15bc9ba4238e131e36533f",
+        "bytes": 187999,
+        "width": 1920,
+        "height": 1080
+      },
+      "cover": {
+        "publication": "https://www.bilibili.com/video/BV12d17zoEFQ/",
+        "bvid": "BV12d17zoEFQ",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV12d17zoEFQ",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-11T05:00:58.061Z",
+        "publisherId": 3537113121294356,
+        "publisher": "干物鱼小鲸",
+        "title": "大肥鱼的合租日常 第二季（5），后排靠窗，王的故乡[]~(￣▽￣)~*",
+        "pubdate": 1795688421,
+        "imageUrl": "https://i0.hdslb.com/bfs/archive/dd8c604e748a2680da8a5e9c645c85c98f8d2701.jpg",
+        "imageObservedAt": "2026-12-11T05:00:59.196Z",
+        "sha256": "3e5a12fe8eb0659cc9adb827a5ff9eed8784c5791a15bc9ba4238e131e36533f",
+        "bytes": 187999,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "bvid": "BV1obs46eEGW",
+      "publisherId": 27926763,
+      "previousPublisher": "一依_oi",
+      "publisher": "一依_oi",
+      "previousTitle": "大肥鱼也是美人鱼，DeepSeek✖Claude《美人鱼》大肥鱼无限片场【AI MV 大赛】",
+      "title": "大肥鱼也是美人鱼，DeepSeek✖Claude《美人鱼》大肥鱼无限片场",
+      "duration": 350,
+      "sourceSha256": "927336d5b9b1859d5f3567bbb23ded6bd5c1ca90b9503e8f7ee82e0e87c04f2c",
+      "previousEvidence": {
+        "path": "content/research/2026-11-30/bv1obs46eegw.json",
+        "sha256": "b9593fe0d562e29714ad24d9523b5c58aef16e2549fda46e03c96e38b49cce02",
+        "kind": "browser-metadata-extract"
+      },
+      "evidence": {
+        "path": "content/research/2026-11-30/bv1obs46eegw.json",
+        "sha256": "b9593fe0d562e29714ad24d9523b5c58aef16e2549fda46e03c96e38b49cce02",
+        "kind": "browser-metadata-extract"
+      },
+      "previousCover": {
+        "publication": "https://www.bilibili.com/video/BV1obs46eEGW/",
+        "bvid": "BV1obs46eEGW",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1obs46eEGW",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-01T07:56:42.263Z",
+        "publisherId": 27926763,
+        "publisher": "一依_oi",
+        "title": "大肥鱼也是美人鱼，DeepSeek✖Claude《美人鱼》大肥鱼无限片场【AI MV 大赛】",
+        "pubdate": 1795056909,
+        "imageUrl": "https://i0.hdslb.com/bfs/archive/293ece8452af8d89142cae37f49e84da42097a27.jpg",
+        "imageObservedAt": "2026-12-01T07:56:44.770Z",
+        "sha256": "f8e92f58630b096bc2a0b9fc8ad255f82ddf9c88d1acc00522e45df51c7c0f59",
+        "bytes": 144957,
+        "width": 2560,
+        "height": 1440
+      },
+      "cover": {
+        "publication": "https://www.bilibili.com/video/BV1obs46eEGW/",
+        "bvid": "BV1obs46eEGW",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1obs46eEGW",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-11T05:01:00.956Z",
+        "publisherId": 27926763,
+        "publisher": "一依_oi",
+        "title": "大肥鱼也是美人鱼，DeepSeek✖Claude《美人鱼》大肥鱼无限片场",
+        "pubdate": 1795056909,
+        "imageUrl": "https://i0.hdslb.com/bfs/archive/293ece8452af8d89142cae37f49e84da42097a27.jpg",
+        "imageObservedAt": "2026-12-11T05:01:01.315Z",
+        "sha256": "f8e92f58630b096bc2a0b9fc8ad255f82ddf9c88d1acc00522e45df51c7c0f59",
+        "bytes": 144957,
+        "width": 2560,
+        "height": 1440
+      }
+    },
+    {
+      "bvid": "BV1xR14zJEFV",
+      "publisherId": 3537113121294356,
+      "previousPublisher": "呆毛的星野",
+      "publisher": "干物鱼小鲸",
+      "previousTitle": "大肥鱼的合租日常第二季（6）“嘿嘿，我们是朋友嘛(●'◡'●)”",
+      "title": "大肥鱼的合租日常第二季（6）“嘿嘿，我们是朋友嘛(●'◡'●)”",
+      "duration": 156,
+      "sourceSha256": "5d075c1f5fcc6519c346f908da7337516e329d13075c06d7a04b178d3fcb16dd",
+      "previousEvidence": {
+        "path": "content/research/2026-11-28/bv1xr14zjefv.json",
+        "sha256": "95f3b8807e99f6f10f635f599866058e7593bc99e93a7f7e4d51a65e619a634d",
+        "kind": "browser-metadata-extract"
+      },
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1xr14zjefv-uploader-update.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "1afaa9235929ade2d89e1b0b2f974a39905af6017a80d829daa73c1e303c2a2c"
+      },
+      "previousCover": {
+        "publication": "https://www.bilibili.com/video/BV1xR14zJEFV/",
+        "bvid": "BV1xR14zJEFV",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1xR14zJEFV",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-01T08:01:59.095Z",
+        "publisherId": 3537113121294356,
+        "publisher": "呆毛的星野",
+        "title": "大肥鱼的合租日常第二季（6）“嘿嘿，我们是朋友嘛(●'◡'●)”",
+        "pubdate": 1795794163,
+        "imageUrl": "https://i0.hdslb.com/bfs/archive/218e0b3223df090a8a62c42b8495fc4ea835a996.jpg",
+        "imageObservedAt": "2026-12-01T08:04:29.574Z",
+        "sha256": "842eac630dace3e6ef4b7726d710dbc562508f4a5a218918814b650ac49e90a2",
+        "bytes": 167023,
+        "width": 1576,
+        "height": 886
+      },
+      "cover": {
+        "publication": "https://www.bilibili.com/video/BV1xR14zJEFV/",
+        "bvid": "BV1xR14zJEFV",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1xR14zJEFV",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-11T05:01:00.924Z",
+        "publisherId": 3537113121294356,
+        "publisher": "干物鱼小鲸",
+        "title": "大肥鱼的合租日常第二季（6）“嘿嘿，我们是朋友嘛(●'◡'●)”",
+        "pubdate": 1795794163,
+        "imageUrl": "https://i0.hdslb.com/bfs/archive/218e0b3223df090a8a62c42b8495fc4ea835a996.jpg",
+        "imageObservedAt": "2026-12-11T05:01:01.733Z",
+        "sha256": "842eac630dace3e6ef4b7726d710dbc562508f4a5a218918814b650ac49e90a2",
+        "bytes": 167023,
+        "width": 1576,
+        "height": 886
+      }
+    }
+  ],
+  "rawBrowserCaptures": [
+    {
+      "range": [
+        641,
+        890
+      ],
+      "capturedAt": "2026-12-11T04:52:13.761Z",
+      "sha256": "b365bf121b80ba3c37b210e1818b36ecef29b066721977aa735b6db2dec70859",
+      "records": 250
+    },
+    {
+      "range": [
+        891,
+        1190
+      ],
+      "capturedAt": "2026-12-11T05:00:01.509Z",
+      "sha256": "0724bd5272abe8e05c23a11ae694df54979703c9d2ae3b3beb42f743a725281a",
+      "records": 300
+    }
+  ],
+  "projectArtwork": {
+    "path": "content/research/2026-12-11/whale-codex-v2-preview-provenance.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "d0d00e0536a95213c9d0faca866f221a7a26dc2212e9ca287f4b90c6d7d99444"
+  },
+  "archiveArtwork": {
+    "path": "content/research/2026-12-11/dao-chibi-archive-original-link.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "2f013ee006ec27b9cc770ed2b5b666f83aca3c2fdb6baad50e99ad4cc686bc09"
+  },
+  "newIds": [
+    "richray666-deepseek-whale-codex-v2",
+    "ljy20060120-whalegirl-usage-pet",
+    "dao-chibi-turnaround-archive"
+  ]
+}

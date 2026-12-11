@@ -58,11 +58,11 @@
 [如果聊天窗口就是她的整个世界](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大肥鱼的合租日常 · 第二季 1–6 集合集](https://www.bilibili.com/video/BV14F1uzPEPH/) · [第十一夜 · 不情愿的龙](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
-**[🐾 桌宠与交互项目](#desktop-pets)** · 278 个项目\
+**[🐾 桌宠与交互项目](#desktop-pets)** · 280 个项目\
 [dsh-TUI · Deepy 像素鲸鱼](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D 编程桌宠](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Kimi 娘 · Windows 任务提醒桌宠](https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md)
 
 <!-- category-picks:sources -->
-**[📚 作者作品与出处](#sources)** · 372 条来源\
+**[📚 作者作品与出处](#sources)** · 373 条来源\
 [上善无形 · 鲸鱼娘原作](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini 家族合照](https://www.bilibili.com/opus/1273349110528737288) · [カワムラ · ヨシコ出图对照](https://note.com/chatgpt_ysd/n/n8f944ccfc36e)
 
 <a id="references"></a>
@@ -466,6 +466,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 | 10 | [大肥鱼：自由美利鲸](https://www.bilibili.com/video/BV1YdxR6CE79/) | 真誠最高 | [247,766](https://api.bilibili.com/x/web-interface/view?bvid=BV1YdxR6CE79) · 2026-12-11 12:21:56 |
 
 <!-- animation-ranking:end -->
+
+复查原榜第 641–1190 名，544 条更新累计点赞，6 条沿用此前核验值。收录 richray666 的 Codex v2 鲸鱼娘与 ljy20060120 的用量桌宠，核对两版精灵图、项目预览和使用条件。另为《小肥鱼三视图》补上独立档案条目和原图链接，保留抖音发布线索。 [点赞快照](content/research/2026-12-11/bilibili-cumulative-likes-ranks-641-1190.json) · [桌宠配图与出处](content/research/2026-12-11/whale-codex-v2-preview-provenance.json) · [三视图档案](content/research/2026-12-11/dao-chibi-archive-original-link.json)
 
 复查原榜第 241–640 名，393 条更新累计点赞，7 条沿用此前核验值。新增《人和肥鱼》第 7 集与《大肥鱼失望地看着你》，均附原投稿封面。小伙伴Ko的《人类，你给了我昨天》投稿已改名并更换封面。另收录 A8Chann 的大肥鱼 Live2D 插件和 sunniop 的独立桌宠，附项目预览或图标及美术条款。 [点赞快照](content/research/2026-12-11/bilibili-cumulative-likes-ranks-241-640.json) · [封面与投稿核验](content/research/2026-12-11/ranks-241-640-and-updated-covers.json) · [桌宠配图与授权](content/research/2026-12-11/whale-live2d-preview-and-icon.json)
 
