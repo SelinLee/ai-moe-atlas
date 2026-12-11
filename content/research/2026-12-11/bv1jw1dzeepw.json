@@ -1,0 +1,47 @@
+{
+  "url": "https://www.bilibili.com/video/BV1jw1dzEEPW/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:14:41.111Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jw1dzEEPW",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1jw1dzEEPW",
+    "title": "哈基米和文心在公园",
+    "owner": {
+      "name": "巴巴罗萨丁岛计划",
+      "mid": 443250221
+    },
+    "pubdate": 1796047746,
+    "duration": 17
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E6%96%87%E5%BF%83%E4%B8%80%E8%A8%80%E5%A8%98&order=pubdate",
+    "observedAt": "2026-12-11T07:12:59.660Z",
+    "httpStatus": 200,
+    "htmlSha256": "84e4ac55d005cba73aa0264d7208b2c0e46db0cb0ca992a5c263916692dc9d89",
+    "indexedTitle": "哈基米和文心在公园",
+    "indexedPublisher": "巴巴罗萨丁岛计划"
+  },
+  "sourceSha256": "e8375bc5688027bc0d8ec20d23bc518a5fba11b201f28e75db526f5afe9086b6",
+  "descriptionSha256": "f089d8d0ec3c14b99a5e2de9f25c16a0bd3d4803ba11ce121873f7234e936cd5",
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/8be647afc8510a8f1f072e42232716d52b2799d0.jpg",
+    "observedAt": "2026-12-11T07:14:44.379Z",
+    "httpStatus": 200,
+    "width": 331,
+    "height": 207,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 14397,
+    "sha256": "07e4fad98ad036e0a66a4c448f52437d2e9cab64b7246c9f2504fdbfdfd319f0"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

@@ -1,0 +1,52 @@
+{
+  "url": "https://www.bilibili.com/video/BV1HCydz4EYz/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:15:46.336Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1HCydz4EYz",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1HCydz4EYz",
+    "title": "【科普向】《白龙小姐（坏笑）strawberry 里到底有几个 r 啊？》",
+    "owner": {
+      "name": "Muto_66",
+      "mid": 15475629
+    },
+    "pubdate": 1795473758,
+    "duration": 38
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=GPT%E7%99%BD%E9%BE%99%E5%A8%98%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T07:13:25.514Z",
+    "httpStatus": 200,
+    "htmlSha256": "c633bdb3f149e1fff67e1a55b1308370f5e22b2951818bd8bcb64797e9afc79e",
+    "indexedTitle": "【科普向】《白龙小姐（坏笑）strawberry 里到底有几个 r 啊？》",
+    "indexedPublisher": "Muto_66"
+  },
+  "sourceSha256": "fd0037cf26664af9960045e494fb59d7d869cc3a1c8811dfe3796acb80eed8d5",
+  "descriptionSha256": "a2f1717477d082defd54a4d1bc75056bc757f4b9b816f00a99888f0cf09e884d",
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    },
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "上善无形",
+      "url": "https://space.bilibili.com/4456176"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/ce81ec827ea3d6578247febc5c0aa9588bae2d65.jpg",
+    "observedAt": "2026-12-11T07:15:47.165Z",
+    "httpStatus": 200,
+    "width": 1440,
+    "height": 810,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 297229,
+    "sha256": "6249c3b5bb83280228642d91cf2515950d19dc5dade0529b1ad906809a4bb3e6"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

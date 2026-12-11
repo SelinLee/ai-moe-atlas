@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1X6CqzQEUD/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:15:02.850Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1X6CqzQEUD",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1X6CqzQEUD",
+    "title": "【Claude小姐的工作日常】第15集：隔壁小猫咪怎么突然变厉害",
+    "owner": {
+      "name": "Claude小姐的日常",
+      "mid": 3747574548793768
+    },
+    "pubdate": 1796862600,
+    "duration": 106
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T07:13:17.775Z",
+    "httpStatus": 200,
+    "htmlSha256": "c39476a34b2a59993bba821dc04df8c4b154006b72e71aa01594318140b90cc4",
+    "indexedTitle": "【Claude小姐的工作日常】第15集：隔壁小猫咪怎么突然变厉害",
+    "indexedPublisher": "Claude小姐的日常"
+  },
+  "sourceSha256": "6b9f63c611cccc88e5adb40d2e9dd7b65bb86a681046b843fef6ed6caf598566",
+  "descriptionSha256": "fdb802be3c2776a0b2b92336ae08cb09cbb9b0ef23582847be682eeee2657b5d",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/0874d0188f82dd3016245b0effe32e6119aff1ca.jpg",
+    "observedAt": "2026-12-11T07:15:04.261Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 224774,
+    "sha256": "068b5b7e3c328c759103c4689d515a35b966972f3b2375ab6df907379799e329"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

@@ -38,7 +38,7 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [GLM the fox · ZCode](https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md) · [Claude “Xiao Ke” · deslop writing card](https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md) · [DeepSeek whale girl · QQ chat](https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md)
 
 <!-- category-picks:songs -->
-**[🎵 Songs](#songs)** · 309 tracks\
+**[🎵 Songs](#songs)** · 312 tracks\
 [Humans Are Cats · Fat Fish cover](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [My Sorrow Is Made of Water · White Dragon Girl redraw](https://www.bilibili.com/video/BV14Cnu64ErL/) · [DeepSeek and GPT · Mesmerizer](https://www.bilibili.com/video/BV1a84G6sEu6/)
 
 <!-- category-picks:stickers -->
@@ -54,15 +54,15 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [AI GIRLS · First Meeting · Original Comic](https://www.bilibili.com/video/BV15Npa6zE44/) · [Kawamura · Yoshida’s Halloween](https://note.com/chatgpt_ysd/n/n43469edeace1) · [Kawamura · Gemini’s Right to Decide](https://note.com/chatgpt_ysd/n/na1af2456310d)
 
 <!-- category-picks:animations -->
-**[🎬 Animation & fan videos](#animations)** · 2515 records\
+**[🎬 Animation & fan videos](#animations)** · 2550 records\
 [What If the Chat Window Were Her Whole World?](https://www.bilibili.com/video/BV1xCai6aE9g/) · [Fat Fish’s Shared Apartment · Season 2 compilation](https://www.bilibili.com/video/BV14F1uzPEPH/) · [Night Eleven · The Reluctant Dragon](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
-**[🐾 Pets & interactive projects](#desktop-pets)** · 287 projects\
+**[🐾 Pets & interactive projects](#desktop-pets)** · 290 projects\
 [dsh-TUI · Deepy the Pixel Whale](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D coding companion](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Kimi Girl · Windows Task Companion](https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md)
 
 <!-- category-picks:sources -->
-**[📚 Creator works & sources](#sources)** · 380 sources\
+**[📚 Creator works & sources](#sources)** · 381 sources\
 [Shangshan · Whale Girl original](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini family illustration](https://www.bilibili.com/opus/1273349110528737288) · [Kawamura · Drawing Yoshiko](https://note.com/chatgpt_ysd/n/n8f944ccfc36e)
 
 <a id="references"></a>
@@ -466,6 +466,8 @@ The top ten by Bilibili’s official cumulative likes. Ties use publication date
 | 10 | [Fat Fish: The Free American Whale](https://www.bilibili.com/video/BV1YdxR6CE79/) | 真誠最高 | [247,805](https://api.bilibili.com/x/web-interface/view?bvid=BV1YdxR6CE79) · 2026-12-11 14:50:33 |
 
 <!-- animation-ranking:end -->
+
+Added the creator demo cover for NativeDog1’s startup animation and the bundled text test sheet for DSH Desktop Pet and a Mistral archive sample byte-identical to ZipZipPipe’s original. Added 35 ranked fan works, three desktop pet projects and song entries for Tongyi Trading House, Flick of the Red Scarf and Sunshine in the Rain. One newly discovered work awaits official data. [Like snapshot](content/research/2026-12-11/bilibili-cumulative-likes-december-11-existing-visuals-and-fan-discovery.json) · [Source review](content/research/2026-12-11/verified-existing-visuals-and-fan-works.json)
 
 ZhangguiPet now links to its publishing account’s demo cover. The reference-sheet project adds its generated Qwen Girl preview. Added ZipZipPipe’s original GitLab Girl post, the MiniMax Code desktop pet and 24 ranked fan works. Rechecked the top ten. The song catalog adds Write the Future in Verse and fan versions of Renai Circulation and Senbonzakura. [ZhangguiPet cover provenance](content/research/2026-12-11/zhanggui-creator-demo-cover.json) · [Like snapshot](content/research/2026-12-11/bilibili-cumulative-likes-december-11-qwen-and-character-updates.json) · [Source review](content/research/2026-12-11/verified-qwen-pet-and-character-works.json)
 

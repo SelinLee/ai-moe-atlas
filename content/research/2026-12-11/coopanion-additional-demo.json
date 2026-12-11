@@ -1,0 +1,48 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1JXy2zbEJw/",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-11T07:15:56.525Z",
+  "title": {
+    "zh": "PalAILab · 哈基米换装罐子试玩",
+    "en": "PalAILab · Hakimi Dress-Up Jar Demo",
+    "ja": "PalAILab · ハキミの着せ替え瓶デモ"
+  },
+  "scope": "The creator demonstration explicitly names the same repository as the existing catalog record.",
+  "repo": "https://github.com/Pal-AI-Lab/Coopanion",
+  "publication": "https://github.com/Pal-AI-Lab/Coopanion/blob/5ac91144b1f1d2aeca2f0a79972d65fa2d4f2c03/README_zh.md",
+  "earlierEvidence": {
+    "path": "content/research/2026-11-07/coopanion.json",
+    "sha256": "685b7007d45944a83bc0e74f0a1aef16c587444010bea58085cbca61f8786620",
+    "kind": "browser-metadata-extract"
+  },
+  "original": {
+    "publication": "https://www.bilibili.com/video/BV1JXy2zbEJw/",
+    "bvid": "BV1JXy2zbEJw",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1JXy2zbEJw",
+    "observedAt": "2026-12-11T07:15:56.525Z",
+    "httpStatus": 200,
+    "code": 0,
+    "publisherId": 3493109168080921,
+    "publisher": "PalAILab",
+    "title": "未来已至: 基于Genie世界模型的哈基米换装罐子试玩【B站AI创造公开赛】",
+    "pubdate": 1795666074,
+    "imageUrl": "https://i1.hdslb.com/bfs/archive/fdd27bc50c7e6b59b7b8fe741bf6f6facacf0830.jpg",
+    "imageObservedAt": "2026-12-11T07:15:58.138Z",
+    "sha256": "fea8c8212df382192533d07f378179f089b7ad83ce529e6d510900f6f0f5f737",
+    "bytes": 49016,
+    "width": 666,
+    "height": 374
+  },
+  "declaredRepository": "https://github.com/Pal-AI-Lab/Coopanion",
+  "sourceSha256": "b01ff62708b9c507fe85eb824a861998d75353515a4236aea0822d8914b06a8d",
+  "descriptionSha256": "fe954857dbce6df18b83a3ebdaf52a85987efddc1103e623444714254bc559ac",
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E6%A1%8C%E5%AE%A0&order=pubdate",
+    "observedAt": "2026-12-11T07:13:29.388Z",
+    "httpStatus": 200,
+    "htmlSha256": "2b8c128e35b70410c44da348c705c4e8025ad389b5ea15e832d1f69ec89bfa19",
+    "indexedTitle": "未来已至: 基于Genie世界模型的哈基米换装罐子试玩【B站AI创造公开赛】",
+    "indexedPublisher": "PalAILab"
+  }
+}

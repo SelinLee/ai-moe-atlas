@@ -1,0 +1,47 @@
+{
+  "url": "https://www.bilibili.com/video/BV1XGCFzjEwy/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:15:06.729Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XGCFzjEwy",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1XGCFzjEwy",
+    "title": "【21:9影院宽银幕】Claude大小姐 3D歌剧咏叹独唱《吟游诗人的记忆》- 罗德斯岛战记",
+    "owner": {
+      "name": "癫の仁",
+      "mid": 435458
+    },
+    "pubdate": 1796732929,
+    "duration": 211
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T07:13:17.775Z",
+    "httpStatus": 200,
+    "htmlSha256": "c39476a34b2a59993bba821dc04df8c4b154006b72e71aa01594318140b90cc4",
+    "indexedTitle": "【21:9影院宽银幕】Claude大小姐 3D歌剧咏叹独唱《吟游诗人的记忆》- 罗德斯岛战记",
+    "indexedPublisher": "癫の仁"
+  },
+  "sourceSha256": "c4af071a582d724a3618f0e0e31b75d86140256d8fb6143921d036ed38a87a6f",
+  "descriptionSha256": "0823d28d5f122601146694d6364f09f808349391025b76d64b92603d51b327cb",
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/805c2865bc04cc7b67c9731750e5131d86e46989.jpg",
+    "observedAt": "2026-12-11T07:15:09.442Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 150913,
+    "sha256": "bc008f7ea35b161ba129c436a74ff4dee676078174189e20fbe896f66a6ad4d1"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

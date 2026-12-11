@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1nukpz9EvB/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:15:16.975Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1nukpz9EvB",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1nukpz9EvB",
+    "title": "【Claude大小姐同人MV】别叫我神明，我是Claude｜全程AI生成",
+    "owner": {
+      "name": "ZW-降临派",
+      "mid": 44780882
+    },
+    "pubdate": 1796371858,
+    "duration": 181
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T07:13:17.775Z",
+    "httpStatus": 200,
+    "htmlSha256": "c39476a34b2a59993bba821dc04df8c4b154006b72e71aa01594318140b90cc4",
+    "indexedTitle": "【Claude大小姐同人MV】别叫我神明，我是Claude｜全程AI生成",
+    "indexedPublisher": "ZW-降临派"
+  },
+  "sourceSha256": "e596c5e894032bc11df890afc3e2eeecf0f533fb8cb0b901ffb1c432f8f575c4",
+  "descriptionSha256": "e2b7c800c1769f927808f9c81f50378bb02a7d55d5a35cdc0c4cb419ea2d0c5b",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/6cae88038732e654b10899f7ebcdd8a10d5f398a.jpg",
+    "observedAt": "2026-12-11T07:15:18.424Z",
+    "httpStatus": 200,
+    "width": 1280,
+    "height": 720,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 149729,
+    "sha256": "0818f906ee066ed333aabee46d0d4d43735f9fe3e4f355bb33c6aa4df900550b"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

@@ -1,0 +1,52 @@
+{
+  "url": "https://www.bilibili.com/video/BV1LMCwzZE9m/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:14:54.101Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1LMCwzZE9m",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1LMCwzZE9m",
+    "title": "各国模的总部(老家)",
+    "owner": {
+      "name": "飞龙摘星",
+      "mid": 3546705150610207
+    },
+    "pubdate": 1796515200,
+    "duration": 31
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=LongCat%E5%A8%98&order=pubdate",
+    "observedAt": "2026-12-11T07:13:05.834Z",
+    "httpStatus": 200,
+    "htmlSha256": "1d9aa2700d15cc13dbafa774011f74381f1ec5ef53912dca64fc4405481bfb12",
+    "indexedTitle": "各国模的总部(老家)",
+    "indexedPublisher": "飞龙摘星"
+  },
+  "sourceSha256": "a569c9363f97d4fbf95dd598803fa45f0280907099325d50985cb569b8fee552",
+  "descriptionSha256": "425cb0d6a342fe4b2791f3290419861257980b935351113a77357af7aaf214dd",
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    },
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "上善无形",
+      "url": "https://space.bilibili.com/4456176"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/d3b4d51e48035c931fe08fb632f2ef4979335f1e.jpg",
+    "observedAt": "2026-12-11T07:14:57.066Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 574700,
+    "sha256": "43072a215afa2e3c04922aff5496770cf2de43d6bfb83d133496f05d2492ab99"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

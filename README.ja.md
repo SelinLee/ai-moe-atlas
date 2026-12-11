@@ -38,7 +38,7 @@
 [GLM 狐娘 · ZCode 版](https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md) · [Claude 娘「小克」· deslop 執筆カード](https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md) · [DeepSeek クジラ娘 · QQ チャット版](https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md)
 
 <!-- category-picks:songs -->
-**[🎵 楽曲](#songs)** · 309 曲\
+**[🎵 楽曲](#songs)** · 312 曲\
 [人は猫 · 大肥魚カバー](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [我的悲伤是水做的 · 白竜娘の描き直し](https://www.bilibili.com/video/BV14Cnu64ErL/) · [DeepSeek と GPT · メズマライザー](https://www.bilibili.com/video/BV1a84G6sEu6/)
 
 <!-- category-picks:stickers -->
@@ -54,15 +54,15 @@
 [AI GIRLS · 初対面 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ · 吉田のハロウィン漫画](https://note.com/chatgpt_ysd/n/n43469edeace1) · [カワムラ · Gemini の自己決定権](https://note.com/chatgpt_ysd/n/na1af2456310d)
 
 <!-- category-picks:animations -->
-**[🎬 アニメ・動画二次創作](#animations)** · 2515 件\
+**[🎬 アニメ・動画二次創作](#animations)** · 2550 件\
 [チャット画面が彼女の世界のすべてだったら](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大きな魚のシェア生活 · 第2期1〜6話まとめ](https://www.bilibili.com/video/BV14F1uzPEPH/) · [第11夜 · 嫌々ながらの竜](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
-**[🐾 ペット・インタラクティブ作品](#desktop-pets)** · 287 プロジェクト\
+**[🐾 ペット・インタラクティブ作品](#desktop-pets)** · 290 プロジェクト\
 [dsh-TUI · ピクセルクジラ Deepy](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D コーディングペット](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Kimi 娘 · Windows タスク通知ペット](https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md)
 
 <!-- category-picks:sources -->
-**[📚 作者の作品と出典](#sources)** · 380 件\
+**[📚 作者の作品と出典](#sources)** · 381 件\
 [上善无形 · クジラ娘の原作](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini ファミリー集合絵](https://www.bilibili.com/opus/1273349110528737288) · [カワムラ · ヨシコの描き比べ](https://note.com/chatgpt_ysd/n/n8f944ccfc36e)
 
 <a id="references"></a>
@@ -466,6 +466,8 @@ Bilibili 公式の累計いいね数の上位10件。同数の場合は公開日
 | 10 | [大きな魚：自由のアメリクジラ](https://www.bilibili.com/video/BV1YdxR6CE79/) | 真誠最高 | [247,805](https://api.bilibili.com/x/web-interface/view?bvid=BV1YdxR6CE79) · 2026-12-11 14:50:33 |
 
 <!-- animation-ranking:end -->
+
+NativeDog1 の起動アニメ実演カバー、DSH Desktop Pet の同梱文字テストシートと、ZipZipPipe の原ファイルとバイト単位で一致する Mistral のアーカイブ画像を追加。累計いいね順の二次創作 35 件、デスクトップペット3件、楽曲『通義商号』『赤いマフラーをひるがえして』『Sunshine in the Rain』を収録。新たに見つかった1件は公式データの確認待ちです。 [いいね観測](content/research/2026-12-11/bilibili-cumulative-likes-december-11-existing-visuals-and-fan-discovery.json) · [出典の確認](content/research/2026-12-11/verified-existing-visuals-and-fan-works.json)
 
 掌柜台ペットに配布アカウントの実演動画カバーを追加し、横長設定資料の補完プロジェクトに千問娘の生成プレビューを掲載しました。ZipZipPipe の GitLab 娘の元投稿、MiniMax Code 用デスクトップペット、二次創作 24 件を収録し、上位10件を再確認。楽曲一覧に『未来を詩に綴る』と『恋愛サーキュレーション』『千本桜』の二次創作版を追加しました。 [掌柜台ペットのカバー画像の出典](content/research/2026-12-11/zhanggui-creator-demo-cover.json) · [いいね観測](content/research/2026-12-11/bilibili-cumulative-likes-december-11-qwen-and-character-updates.json) · [出典の確認](content/research/2026-12-11/verified-qwen-pet-and-character-works.json)
 

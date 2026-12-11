@@ -1,0 +1,34 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://blog.github.com/engineering/from-pixels-to-characters-the-engineering-behind-github-copilot-clis-animated-ascii-banner/",
+  "httpStatus": 200,
+  "observedAt": "2026-12-11T07:15:06.649Z",
+  "sourceSha256": "c5a873d5ba6029b372089dce7a108a418e1bb65fb2f9fa172305682db9e83116",
+  "author": "Aaron Winston",
+  "publishedAt": "2026-01-28T17:00:00.000Z",
+  "title": "From pixels to characters: The engineering behind GitHub Copilot CLI’s animated ASCII banner",
+  "artist": {
+    "name": "Cameron Foxly",
+    "url": "https://github.com/cameronfoxly"
+  },
+  "references": [
+    {
+      "label": "@cameronfoxly",
+      "url": "https://github.com/cameronfoxly"
+    },
+    {
+      "label": "ascii-motion.app",
+      "url": "http://ascii-motion.app"
+    },
+    {
+      "label": "README",
+      "url": "https://github.com/CameronFoxly/Ascii-Motion"
+    }
+  ],
+  "earlierEvidence": {
+    "path": "content/research/2026-11-27/github-copilot-retired-mascot-original.json",
+    "sha256": "09b4788080cad36a6bbb2459dca9558901839476c43bff6de3d4302ec561d2d2",
+    "kind": "browser-metadata-extract"
+  },
+  "scope": "GitHub’s production article documents the Copilot CLI terminal animation and credits the designer."
+}

@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1YV15zfEyJ/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:14:32.830Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YV15zfEyJ",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1YV15zfEyJ",
+    "title": "《大肥鱼物语》第9话：千问姐，怎么变出一群“小千”了？！",
+    "owner": {
+      "name": "現場不監督",
+      "mid": 646341116
+    },
+    "pubdate": 1795920927,
+    "duration": 23
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E9%80%9A%E4%B9%89%E5%8D%83%E9%97%AE%E5%A8%98%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T07:12:55.631Z",
+    "httpStatus": 200,
+    "htmlSha256": "1d3ce2e387aa4f23a1c144f0cfa405c97dcf6663fc7b7a576f99b33f8c2946c8",
+    "indexedTitle": "《大肥鱼物语》第9话：千问姐，怎么变出一群“小千”了？！",
+    "indexedPublisher": "現場不監督"
+  },
+  "sourceSha256": "710dc284b8ecc114697d02f931b24017515b6511d07ae6039e177211f473973e",
+  "descriptionSha256": "97353d52ef91d53cb802ad990d5ddd5290475d6d4cf70b968f80b9dab266c149",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/6edf0e8ba869203c2948ec381f5312dd2a083565.jpg",
+    "observedAt": "2026-12-11T07:14:39.358Z",
+    "httpStatus": 200,
+    "width": 1280,
+    "height": 720,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 138703,
+    "sha256": "0855f103bf366c52da8d6268b071dd0a5f4514b8ca15d4e0144dd3b6abc6b4ac"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

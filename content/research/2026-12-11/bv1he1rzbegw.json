@@ -1,0 +1,52 @@
+{
+  "url": "https://www.bilibili.com/video/BV1he1RzBEgw/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:15:20.182Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1he1RzBEgw",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1he1RzBEgw",
+    "title": "《钞能力抓娃娃》｜Claude小姐动画剧场 第5集",
+    "owner": {
+      "name": "Claude小姐不是救世主",
+      "mid": 388123453
+    },
+    "pubdate": 1796051563,
+    "duration": 53
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T07:13:17.775Z",
+    "httpStatus": 200,
+    "htmlSha256": "c39476a34b2a59993bba821dc04df8c4b154006b72e71aa01594318140b90cc4",
+    "indexedTitle": "《钞能力抓娃娃》｜Claude小姐动画剧场 第5集",
+    "indexedPublisher": "Claude小姐不是救世主"
+  },
+  "sourceSha256": "c79af363e0261a089b3e579197af71de1a646b5332e9af46d141b3e1f670159a",
+  "descriptionSha256": "242d997f0a0625aabe9dda1dd37c612f71aeefae175e34bb574fd75d9ae13260",
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    },
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "上善无形",
+      "url": "https://space.bilibili.com/4456176"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/8e82f42b68c07f79691b79e1df71e34b0aa530e0.jpg",
+    "observedAt": "2026-12-11T07:15:22.325Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 522299,
+    "sha256": "6f822ac24080fdc33cbec4791d10b8c92af6199865cc61015429ad40c17c087c"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

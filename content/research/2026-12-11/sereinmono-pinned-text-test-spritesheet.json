@@ -1,0 +1,84 @@
+{
+  "id": "sereinmono-dsh-text-pet-host",
+  "method": "isolated-headless-google-chrome",
+  "publication": "https://github.com/sereinmono/dsh-desktop-pet/blob/955cbcebbdb280c20f76d267b12fc0fbf28b13ea/README.md",
+  "commit": "955cbcebbdb280c20f76d267b12fc0fbf28b13ea",
+  "files": [
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/sereinmono/dsh-desktop-pet/955cbcebbdb280c20f76d267b12fc0fbf28b13ea/README.md",
+      "documentUrl": "https://github.com/sereinmono/dsh-desktop-pet/blob/955cbcebbdb280c20f76d267b12fc0fbf28b13ea/README.md",
+      "sourceSha256": "be17bb0b33a9d520f6dfbe8c8cbf7977f7546304bd5da6793526bc469643bd4e",
+      "gitBlobSha": "c9929d47e245bb0bb086d3637815acfc519d5a40",
+      "httpStatus": 200,
+      "observedAt": "2026-12-11T07:03:30.157Z",
+      "bytes": 13601
+    },
+    {
+      "path": "README.zh.md",
+      "url": "https://raw.githubusercontent.com/sereinmono/dsh-desktop-pet/955cbcebbdb280c20f76d267b12fc0fbf28b13ea/README.zh.md",
+      "documentUrl": "https://github.com/sereinmono/dsh-desktop-pet/blob/955cbcebbdb280c20f76d267b12fc0fbf28b13ea/README.zh.md",
+      "sourceSha256": "bf1547e5a38bbd106cc69adfc9837505c0743bfc38815cd38cc52ebe003ed3e8",
+      "gitBlobSha": "ba1f9322652db08a401684d2c2c5435fb84bc1cf",
+      "httpStatus": 200,
+      "observedAt": "2026-12-11T07:03:30.562Z",
+      "bytes": 13214
+    },
+    {
+      "path": "assets/pets/text/pet.json",
+      "url": "https://raw.githubusercontent.com/sereinmono/dsh-desktop-pet/955cbcebbdb280c20f76d267b12fc0fbf28b13ea/assets/pets/text/pet.json",
+      "documentUrl": "https://github.com/sereinmono/dsh-desktop-pet/blob/955cbcebbdb280c20f76d267b12fc0fbf28b13ea/assets/pets/text/pet.json",
+      "sourceSha256": "1ca1cc895a69ec0f1622b1313adb016104164f93ea63550a1563147bbb479bdc",
+      "gitBlobSha": "9c812435492af277800e3c36b48d91506acc8c5e",
+      "httpStatus": 200,
+      "observedAt": "2026-12-11T07:03:31.066Z",
+      "bytes": 200
+    },
+    {
+      "path": "assets/pets/text/spritesheet.webp",
+      "url": "https://raw.githubusercontent.com/sereinmono/dsh-desktop-pet/955cbcebbdb280c20f76d267b12fc0fbf28b13ea/assets/pets/text/spritesheet.webp",
+      "documentUrl": "https://github.com/sereinmono/dsh-desktop-pet/blob/955cbcebbdb280c20f76d267b12fc0fbf28b13ea/assets/pets/text/spritesheet.webp",
+      "sourceSha256": "60037be0e1792b5fcb73292c8917a23e6794b42ee0331d0747660a5490309f76",
+      "gitBlobSha": "7962a93fdc81a9b186b0adec519bcfd4c9478210",
+      "httpStatus": 200,
+      "observedAt": "2026-12-11T07:03:32.327Z",
+      "bytes": 20360,
+      "width": 1536,
+      "height": 1872,
+      "format": "webp"
+    }
+  ],
+  "manifest": {
+    "id": "text",
+    "displayName": "Text (test)",
+    "description": "Text test pet: each state renders a distinct label and colour for binding verification.",
+    "spritesheetPath": "spritesheet.webp"
+  },
+  "image": {
+    "path": "assets/pets/text/spritesheet.webp",
+    "url": "https://raw.githubusercontent.com/sereinmono/dsh-desktop-pet/955cbcebbdb280c20f76d267b12fc0fbf28b13ea/assets/pets/text/spritesheet.webp",
+    "documentUrl": "https://github.com/sereinmono/dsh-desktop-pet/blob/955cbcebbdb280c20f76d267b12fc0fbf28b13ea/assets/pets/text/spritesheet.webp",
+    "sourceSha256": "60037be0e1792b5fcb73292c8917a23e6794b42ee0331d0747660a5490309f76",
+    "gitBlobSha": "7962a93fdc81a9b186b0adec519bcfd4c9478210",
+    "httpStatus": 200,
+    "observedAt": "2026-12-11T07:03:32.327Z",
+    "bytes": 20360,
+    "width": 1536,
+    "height": 1872,
+    "format": "webp"
+  },
+  "publisherDeclaration": {
+    "line": 265,
+    "text": "- 内置占位宠物只有 `text` 测试宠物——纯 SVG 绘制的文字，不含 OpenAI/Codex/DeepSeek 的角色美术或商标。"
+  },
+  "usage": "external-link-only",
+  "scope": "Pinned project documentation and manifest confirm that the linked spritesheet is the host’s bundled text test pet.",
+  "url": "https://github.com/sereinmono/dsh-desktop-pet/blob/955cbcebbdb280c20f76d267b12fc0fbf28b13ea/README.md",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-11T07:03:32.327Z",
+  "earlierEvidence": {
+    "path": "content/research/2026-11-27/sereinmono-dsh-text-pet-host.json",
+    "sha256": "e77733a7d4c4d6bfd9009d1ddf0e7cb0ea3d27db28ccab709d4f5659818d4cb8",
+    "kind": "browser-metadata-extract"
+  }
+}

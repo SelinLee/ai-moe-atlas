@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1DJktzHEda/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:14:32.822Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1DJktzHEda",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1DJktzHEda",
+    "title": "千问大小姐的经商秘诀《通义商号》MV",
+    "owner": {
+      "name": "吃面包的威廉",
+      "mid": 3690995348670690
+    },
+    "pubdate": 1796423451,
+    "duration": 266
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E9%80%9A%E4%B9%89%E5%8D%83%E9%97%AE%E5%A8%98%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T07:12:55.631Z",
+    "httpStatus": 200,
+    "htmlSha256": "1d3ce2e387aa4f23a1c144f0cfa405c97dcf6663fc7b7a576f99b33f8c2946c8",
+    "indexedTitle": "千问大小姐的经商秘诀《通义商号》MV",
+    "indexedPublisher": "吃面包的威廉"
+  },
+  "sourceSha256": "8f09bf8726b38b4f5e169a192a451fcd3ccb687965ae70467c72fb0644a23471",
+  "descriptionSha256": "8098c54f6842f597c74050e6f1a68ae380b2252a9f4840f51e0bc4374ee8c01a",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/fb53f8d295ab2a0cc8ea3953f7275bae7783592e.jpg",
+    "observedAt": "2026-12-11T07:14:37.533Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 553162,
+    "sha256": "5c6cf014fb09ae90cc13b0bc7122c7db3eb1ec37d54e1e9045725befe2fa09c7"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

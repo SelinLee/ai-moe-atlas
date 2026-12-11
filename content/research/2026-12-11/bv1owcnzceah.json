@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1owCnzCEah/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:14:41.110Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1owCnzCEah",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1owCnzCEah",
+    "title": "【2027 AI娘新春会后台】第3集：Kimi踩我！！！",
+    "owner": {
+      "name": "AI娘新春会",
+      "mid": 204549255
+    },
+    "pubdate": 1796947200,
+    "duration": 110
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E6%96%87%E5%BF%83%E4%B8%80%E8%A8%80%E5%A8%98&order=pubdate",
+    "observedAt": "2026-12-11T07:12:59.660Z",
+    "httpStatus": 200,
+    "htmlSha256": "84e4ac55d005cba73aa0264d7208b2c0e46db0cb0ca992a5c263916692dc9d89",
+    "indexedTitle": "【2027 AI娘新春会后台】第3集：Kimi踩我！！！",
+    "indexedPublisher": "AI娘新春会"
+  },
+  "sourceSha256": "21be74f7599606c46c0b9bbc9acd4c4a2b4b912d9e7f02b063c29bb41ae2e94b",
+  "descriptionSha256": "43aa69a2edde34fc7811208a46f605863c0b8930fe1570e449c6defe6997950e",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/f6c0bb358da8fd97a40910db13ad9d99cc35fed4.jpg",
+    "observedAt": "2026-12-11T07:14:43.512Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 164010,
+    "sha256": "bbf2ab67ff16ec4ce0c0b5a134bcc3c1e33e2d90e14ae5684fc0760503333829"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

@@ -1,0 +1,52 @@
+{
+  "url": "https://www.bilibili.com/video/BV1mqkpzeEp6/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:15:42.106Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1mqkpzeEp6",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1mqkpzeEp6",
+    "title": "GPT也要做动画！用代码让一条龙千变万化",
+    "owner": {
+      "name": "西山子骥",
+      "mid": 3546840825858496
+    },
+    "pubdate": 1796368366,
+    "duration": 72
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=GPT%E7%99%BD%E9%BE%99%E5%A8%98%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T07:13:25.514Z",
+    "httpStatus": 200,
+    "htmlSha256": "c633bdb3f149e1fff67e1a55b1308370f5e22b2951818bd8bcb64797e9afc79e",
+    "indexedTitle": "GPT也要做动画！用代码让一条龙千变万化",
+    "indexedPublisher": "西山子骥"
+  },
+  "sourceSha256": "23fb29f0d16fdbf9e96230015f75c1d5c6e76d3bc0b891edca27675195aeb6d6",
+  "descriptionSha256": "e775e1c90a4dc9ced7f050f384f4bee39bbc18c4e05132936afd25b42b1d70c3",
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    },
+    {
+      "role": "uploader-cited-artwork-terms",
+      "title": "CrossPet · characters/LICENSE.md",
+      "url": "https://github.com/lokicorvus/crosspet/blob/50691433a7da3a23fdba9a780f7e94378b377f4a/characters/LICENSE.md"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/3109dfa0a0a131281118b4d794af565b1c4ecc7f.jpg",
+    "observedAt": "2026-12-11T07:15:43.797Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 254051,
+    "sha256": "af57f17e47ae415aa589774956c4da0c461344f9fcb6aaf8086c4abb1fc66484"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

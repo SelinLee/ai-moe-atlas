@@ -1,0 +1,57 @@
+{
+  "url": "https://www.bilibili.com/video/BV1U5kyzfEh2/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:14:54.119Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1U5kyzfEh2",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1U5kyzfEh2",
+    "title": "“混元大小姐超燃洗脑神曲！” AI开派对，又忘了喊混元大小姐？！《红围巾一甩》",
+    "owner": {
+      "name": "海军上将coco",
+      "mid": 446754
+    },
+    "pubdate": 1796295866,
+    "duration": 184
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E8%85%BE%E8%AE%AF%E6%B7%B7%E5%85%83%E5%A8%98&order=pubdate",
+    "observedAt": "2026-12-11T07:13:02.786Z",
+    "httpStatus": 200,
+    "htmlSha256": "c8657b524e77cbc79111f02322253abdca2df3098667e419b4226d85321ece26",
+    "indexedTitle": "“混元大小姐超燃洗脑神曲！” AI开派对，又忘了喊混元大小姐？！《红围巾一甩》",
+    "indexedPublisher": "海军上将coco"
+  },
+  "sourceSha256": "7af085d17f5fd47359b26836d9d1bc72e6d11c652277103c4264a4497bfddb3c",
+  "descriptionSha256": "c431892c38be40d51923eb2239c3435f00db064ff0a07f87c666c56458f8a305",
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    },
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "上善无形",
+      "url": "https://space.bilibili.com/4456176"
+    },
+    {
+      "role": "uploader-cited-mv",
+      "title": "阿卡狸Ahkari · BV1a5y6zcEWv",
+      "url": "https://www.bilibili.com/video/BV1a5y6zcEWv/"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/6d7d0263c34022aada72a2c7d3e16d1a88e73d87.jpg",
+    "observedAt": "2026-12-11T07:14:55.261Z",
+    "httpStatus": 200,
+    "width": 1280,
+    "height": 720,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 150967,
+    "sha256": "24ca2d0440fcf577a1145cab8a8901d294c45988eab0df7af9f4100dc0af12ee"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

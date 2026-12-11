@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1shCezwEA1/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:15:02.862Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1shCezwEA1",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1shCezwEA1",
+    "title": "大肥鱼老霸道了，这下Claude可惨了",
+    "owner": {
+      "name": "柯南牢黑",
+      "mid": 22746331
+    },
+    "pubdate": 1796795486,
+    "duration": 17
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T07:13:17.775Z",
+    "httpStatus": 200,
+    "htmlSha256": "c39476a34b2a59993bba821dc04df8c4b154006b72e71aa01594318140b90cc4",
+    "indexedTitle": "大肥鱼老霸道了，这下Claude可惨了",
+    "indexedPublisher": "柯南牢黑"
+  },
+  "sourceSha256": "07d4a912a0009865535077854c99e400edd39ad3d7718aae5252bb555b1cc6ac",
+  "descriptionSha256": "daad81658fbad79e43421eee3c30b85af1ca197d1bb116f7292a1b40bce17a6f",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/f933848b2a50f5c289905a803bc1d763af27c4a2.jpg",
+    "observedAt": "2026-12-11T07:15:04.993Z",
+    "httpStatus": 200,
+    "width": 720,
+    "height": 540,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 188462,
+    "sha256": "347854faa7561f2102521995a6cab7e11c6f231c6cd44ef0649fdea7f669ae6d"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

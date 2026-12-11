@@ -1,0 +1,92 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://github.com/bilili-syy/hakimi-pet-rs/blob/5272f0d0c140c52484699283985dd4fd9307b1a2/README.md",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-11T07:18:42.503Z",
+  "commit": "5272f0d0c140c52484699283985dd4fd9307b1a2",
+  "repo": {
+    "archived": false,
+    "created_at": "2026-11-20T03:04:15Z",
+    "default_branch": "main",
+    "description": null,
+    "fork": false,
+    "full_name": "bilili-syy/hakimi-pet-rs",
+    "html_url": "https://github.com/bilili-syy/hakimi-pet-rs",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "node_id": "MDc6TGljZW5zZTEz",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit"
+    }
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/bilili-syy/hakimi-pet-rs/5272f0d0c140c52484699283985dd4fd9307b1a2/README.md",
+      "documentUrl": "https://github.com/bilili-syy/hakimi-pet-rs/blob/5272f0d0c140c52484699283985dd4fd9307b1a2/README.md",
+      "sha256": "5b0e74b096816a053671b9d7d38d832672406b5bd70839d7e4c12298bc210256",
+      "gitBlobSha": "08a6c12def076ebfd9fb55769b7a5011d02d0e0a",
+      "bytes": 8485,
+      "httpStatus": 200,
+      "observedAt": "2026-12-11T07:18:42.503Z"
+    },
+    {
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/bilili-syy/hakimi-pet-rs/5272f0d0c140c52484699283985dd4fd9307b1a2/LICENSE",
+      "documentUrl": "https://github.com/bilili-syy/hakimi-pet-rs/blob/5272f0d0c140c52484699283985dd4fd9307b1a2/LICENSE",
+      "sha256": "5989fe357ba2a2f8a3fac392d925a9875003f25fe3be1a968bb4758bcc4335a7",
+      "gitBlobSha": "53c47aac687c674eaeffaacf913b8435df765f16",
+      "bytes": 1067,
+      "httpStatus": 200,
+      "observedAt": "2026-12-11T07:18:42.933Z"
+    }
+  ],
+  "treeSha256": "ae732402e50799ef53eb65afcbe79dbb714e00e97765cab1028c6d0bacdfb112",
+  "demo": {
+    "publication": "https://www.bilibili.com/video/BV1giytztEbW/",
+    "bvid": "BV1giytztEbW",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1giytztEbW",
+    "observedAt": "2026-12-11T07:15:56.522Z",
+    "httpStatus": 200,
+    "code": 0,
+    "publisherId": 22353708,
+    "publisher": "格鲁德沙皇",
+    "title": "对不起了大肥鱼，还是我的Gemini娘哈基米更可爱！会说话会跳舞的桌宠，单exe仅14MB【B站AI创造公开赛】",
+    "pubdate": 1795226168,
+    "imageUrl": "https://i0.hdslb.com/bfs/archive/f12630cb4c50d5c39d786c67914525b36f566498.jpg",
+    "imageObservedAt": "2026-12-11T07:15:57.365Z",
+    "sha256": "b1b53f1a56814cb3dbe7210953daa1ef7fe4cf3a96b92451f2f1dc4e91ab444a",
+    "bytes": 184807,
+    "width": 1920,
+    "height": 1080,
+    "sourceSha256": "ce3a0be4f4c7c0cca44c0802507838e1a8b4f5021ed8d903b439876d965fd7ee",
+    "descriptionSha256": "3a9aa1bc1aa19b97d3e529c1eec91e449064ff177931cc395d38fde8cf42e5bc",
+    "declaredRepository": "https://github.com/bilili-syy/hakimi-pet-rs",
+    "discovery": {
+      "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E6%A1%8C%E5%AE%A0&order=pubdate",
+      "observedAt": "2026-12-11T07:13:29.388Z",
+      "httpStatus": 200,
+      "htmlSha256": "2b8c128e35b70410c44da348c705c4e8025ad389b5ea15e832d1f69ec89bfa19",
+      "indexedTitle": "对不起了大肥鱼，还是我的Gemini娘哈基米更可爱！会说话会跳舞的桌宠，单exe仅14MB【B站AI创造公开赛】",
+      "indexedPublisher": "格鲁德沙皇"
+    }
+  },
+  "screenshot": {
+    "path": "docs/images/hero-desktop.png",
+    "url": "https://raw.githubusercontent.com/bilili-syy/hakimi-pet-rs/5272f0d0c140c52484699283985dd4fd9307b1a2/docs/images/hero-desktop.png",
+    "httpStatus": 200,
+    "observedAt": "2026-12-11T07:20:33.117Z",
+    "bytes": 408845,
+    "sha256": "f37e6c5d08ef24afe2d460853b345e1c2eaa736ee06742f9c4efb37417470be8",
+    "gitBlobSha": "f9291d8da68021674a6f8d6c7e9d2b48cdc81cd2",
+    "width": 1280,
+    "height": 680,
+    "format": "png"
+  },
+  "imageDeclaration": {
+    "line": 12,
+    "text": "![哈基米桌宠桌面实机总览](docs/images/hero-desktop.png)"
+  },
+  "scope": "The uploader links the canonical repository, and pinned project files were checked. The linked artwork remains at its publication source."
+}

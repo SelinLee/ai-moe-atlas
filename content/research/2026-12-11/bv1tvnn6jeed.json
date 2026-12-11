@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1tvnN6jEEd/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:15:46.327Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tvnN6jEEd",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1tvnN6jEEd",
+    "title": "刚接管账号，就被莉莉丝摸没了威严……｜白龙娘工作室②",
+    "owner": {
+      "name": "白龙娘的像素工作室",
+      "mid": 313777451
+    },
+    "pubdate": 1792544400,
+    "duration": 23
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=GPT%E7%99%BD%E9%BE%99%E5%A8%98%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T07:13:25.514Z",
+    "httpStatus": 200,
+    "htmlSha256": "c633bdb3f149e1fff67e1a55b1308370f5e22b2951818bd8bcb64797e9afc79e",
+    "indexedTitle": "刚接管账号，就被莉莉丝摸没了威严……｜白龙娘工作室②",
+    "indexedPublisher": "白龙娘的像素工作室"
+  },
+  "sourceSha256": "128e39d31782b7c6634b198b11dc7dd32562037a058b12db2507445db360f750",
+  "descriptionSha256": "4f6a52c62b905c694439be7e3ee4d016fb3ded80b4e58e8461e187695390f64d",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/495c085a32d9750e2fa7f300b507d92fd55ef9f0.jpg",
+    "observedAt": "2026-12-11T07:15:48.496Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 193911,
+    "sha256": "2fdf8358d189fe9130acec2787519bcf077d05eeb5e3f88ae3c9856507d18132"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

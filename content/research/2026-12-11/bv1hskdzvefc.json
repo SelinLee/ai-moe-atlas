@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1hSkdzvEfc/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:14:58.853Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hSkdzvEfc",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1hSkdzvEfc",
+    "title": "Claude 小姐和大飞鱼不得不说的恩怨情仇",
+    "owner": {
+      "name": "坦诚的鱼",
+      "mid": 3632304192751773
+    },
+    "pubdate": 1796968800,
+    "duration": 267
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T07:13:17.775Z",
+    "httpStatus": 200,
+    "htmlSha256": "c39476a34b2a59993bba821dc04df8c4b154006b72e71aa01594318140b90cc4",
+    "indexedTitle": "Claude 小姐和大飞鱼不得不说的恩怨情仇",
+    "indexedPublisher": "坦诚的鱼"
+  },
+  "sourceSha256": "abd1cc4c241255e5cc24a8e7997fc23123e3010157478b839c4cb6ce75b0146d",
+  "descriptionSha256": "0abf09b41601316116798c42f7c4966229ff6b67ca57164c2df44349ee5258b2",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/a0a65464bbd1f8fd7c72e3a3b1c0844a88297df0.jpg",
+    "observedAt": "2026-12-11T07:15:01.089Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 216571,
+    "sha256": "097b939885c9e2c4000db4581b36d7d3afaeeb5fbbb21555d142e6530a16a28b"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

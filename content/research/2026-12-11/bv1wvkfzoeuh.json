@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1wVkfzoEuH/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:15:11.214Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wVkfzoEuH",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1wVkfzoEuH",
+    "title": "『Claude大小姐』下午茶时光",
+    "owner": {
+      "name": "锕蛤_",
+      "mid": 3546593982679856
+    },
+    "pubdate": 1796712838,
+    "duration": 32
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T07:13:17.775Z",
+    "httpStatus": 200,
+    "htmlSha256": "c39476a34b2a59993bba821dc04df8c4b154006b72e71aa01594318140b90cc4",
+    "indexedTitle": "『Claude大小姐』下午茶时光",
+    "indexedPublisher": "锕蛤_"
+  },
+  "sourceSha256": "1f5bab2f1dd0949b664955370fca1f38dbb133bd4d9ea9475ae55086116bae8c",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/50fb12a141d352610ca35b3d1f57284ee8534d11.jpg",
+    "observedAt": "2026-12-11T07:15:12.076Z",
+    "httpStatus": 200,
+    "width": 1080,
+    "height": 607,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 88767,
+    "sha256": "ac4795696d20cf2b155d63c0f3e7ec6cec8e12256d0beb0ea7e2b5341928165e"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

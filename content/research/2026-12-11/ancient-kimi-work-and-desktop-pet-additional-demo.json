@@ -1,0 +1,48 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1boyfz5ERW/",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-11T07:15:53.566Z",
+  "title": {
+    "zh": "叶人期 · Kimi Work / Code 桌宠演示",
+    "en": "叶人期 · Kimi Work / Code Desktop Pet Demo",
+    "ja": "叶人期 · Kimi Work / Code ペット実演"
+  },
+  "scope": "The creator demonstration explicitly names the same repository as the existing catalog record.",
+  "repo": "https://github.com/Ancientandmodern/kimi-desktop-pet",
+  "publication": "https://github.com/Ancientandmodern/kimi-desktop-pet/blob/61707f60edd59a205808d43627f2dc2ce8680b38/README.md",
+  "earlierEvidence": {
+    "path": "content/research/2026-11-27/ancient-kimi-work-and-desktop-pet-demo-cross-reference.json",
+    "sha256": "e66264fe19f373dd222377d32a802cb10627bbafaba7f975783aa95b4bcb35b6",
+    "kind": "browser-metadata-extract"
+  },
+  "original": {
+    "publication": "https://www.bilibili.com/video/BV1boyfz5ERW/",
+    "bvid": "BV1boyfz5ERW",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1boyfz5ERW",
+    "observedAt": "2026-12-11T07:15:53.566Z",
+    "httpStatus": 200,
+    "code": 0,
+    "publisherId": 1400109184,
+    "publisher": "叶人期",
+    "title": "一个适配kimi work/kimi code的kimi娘桌宠，搭配多个动画与数据监控功能",
+    "pubdate": 1795508215,
+    "imageUrl": "https://i1.hdslb.com/bfs/archive/c8041a49e4a70cb493dbf485237bda30e66d9f9e.jpg",
+    "imageObservedAt": "2026-12-11T07:15:54.283Z",
+    "sha256": "b8c60328b2275f6900607299428ff005949a1754464dfa32ef50a4ad9b4615f1",
+    "bytes": 75680,
+    "width": 1920,
+    "height": 1080
+  },
+  "declaredRepository": "https://github.com/Ancientandmodern/kimi-desktop-pet",
+  "sourceSha256": "dddaf0632f026bdc4887e88564af15809fcb70d9f760e4d104737e2f6d698b53",
+  "descriptionSha256": "d924a6c35671597925fea011b028a8a65ff0cc621fcff37f61371058e032d5e4",
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E6%A1%8C%E5%AE%A0&order=pubdate",
+    "observedAt": "2026-12-11T07:13:29.388Z",
+    "httpStatus": 200,
+    "htmlSha256": "2b8c128e35b70410c44da348c705c4e8025ad389b5ea15e832d1f69ec89bfa19",
+    "indexedTitle": "一个适配kimi work/kimi code的kimi娘桌宠，搭配多个动画与数据监控功能",
+    "indexedPublisher": "叶人期"
+  }
+}

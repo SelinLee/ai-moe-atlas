@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1HeCezFEoj/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:15:50.255Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1HeCezFEoj",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1HeCezFEoj",
+    "title": "【Q版桌宠】柚松屋自捏蓝色大肥鱼拟人演示",
+    "owner": {
+      "name": "猫伊cat",
+      "mid": 167311
+    },
+    "pubdate": 1796796031,
+    "duration": 349
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E6%A1%8C%E5%AE%A0&order=pubdate",
+    "observedAt": "2026-12-11T07:13:29.388Z",
+    "httpStatus": 200,
+    "htmlSha256": "2b8c128e35b70410c44da348c705c4e8025ad389b5ea15e832d1f69ec89bfa19",
+    "indexedTitle": "【Q版桌宠】柚松屋自捏蓝色大肥鱼拟人演示",
+    "indexedPublisher": "猫伊cat"
+  },
+  "sourceSha256": "63a433abd1dee592806808a1e2fce8d674d5d9c598c81a39615e412fed28c858",
+  "descriptionSha256": "fc600ae9095b359996e6dcb4732ab4b49bd2a8f1bd62cb17b06535881fc84b86",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/3b890ada7066100881ed11496bc2b435c92628a7.jpg",
+    "observedAt": "2026-12-11T07:15:50.911Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 131420,
+    "sha256": "bb5231777bf155af6f5e0b23bac9051b87c4e4d69b2a6e30f8ff7fff0e675aa3"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

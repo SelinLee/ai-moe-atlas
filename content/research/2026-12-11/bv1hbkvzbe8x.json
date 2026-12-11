@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1HbkvzbE8X/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:15:42.156Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1HbkvzbE8X",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1HbkvzbE8X",
+    "title": "哈基咪电量告急！白龙姐上岗顶班",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1796216723,
+    "duration": 31
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=GPT%E7%99%BD%E9%BE%99%E5%A8%98%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T07:13:25.514Z",
+    "httpStatus": 200,
+    "htmlSha256": "c633bdb3f149e1fff67e1a55b1308370f5e22b2951818bd8bcb64797e9afc79e",
+    "indexedTitle": "哈基咪电量告急！白龙姐上岗顶班",
+    "indexedPublisher": "Mistral法棍猫在运营"
+  },
+  "sourceSha256": "ca72671c0508d35adab00bff73b5333e06989396adb952b0e4694508e3601e7f",
+  "descriptionSha256": "53ba915a72cb57872476bb30be76b070acf048d5add985c2cb7ae711084a3cf3",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/ee6e556dc6abe8fd28a8e671ca3a0761102cbc9c.jpg",
+    "observedAt": "2026-12-11T07:15:44.581Z",
+    "httpStatus": 200,
+    "width": 1080,
+    "height": 607,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 68777,
+    "sha256": "0ef0f85e987ac7502535b28bc7957cec62dcfab6af3824ed024cc025ba36e684"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

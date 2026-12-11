@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1YEH36LERq/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:14:46.123Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YEH36LERq",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1YEH36LERq",
+    "title": "其实关心你的人一直在你身边",
+    "owner": {
+      "name": "橘子-糖喵",
+      "mid": 491331110
+    },
+    "pubdate": 1792892297,
+    "duration": 142
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E6%96%87%E5%BF%83%E4%B8%80%E8%A8%80%E5%A8%98&order=pubdate",
+    "observedAt": "2026-12-11T07:12:59.660Z",
+    "httpStatus": 200,
+    "htmlSha256": "84e4ac55d005cba73aa0264d7208b2c0e46db0cb0ca992a5c263916692dc9d89",
+    "indexedTitle": "其实关心你的人一直在你身边",
+    "indexedPublisher": "橘子-糖喵"
+  },
+  "sourceSha256": "ca3766bc9ffd5818df7b904c47f945b0eb1106688749522cd13335dc269c6e85",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/7bcb3eb269feebaf4d461c506112fea34d6c3d83.jpg",
+    "observedAt": "2026-12-11T07:14:50.094Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 924235,
+    "sha256": "756699ff14fc1685b603cb89d714b74f580e43252010f9e24b41da799f441ab5"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

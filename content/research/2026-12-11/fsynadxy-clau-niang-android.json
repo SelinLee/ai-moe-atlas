@@ -1,0 +1,74 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://github.com/fsynadxy/claude-/blob/0eaf6ba6d9310d21ff33ca1b7a17e511e65432da/README.md",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-11T07:18:42.501Z",
+  "commit": "0eaf6ba6d9310d21ff33ca1b7a17e511e65432da",
+  "repo": {
+    "archived": false,
+    "created_at": "2026-11-11T04:42:44Z",
+    "default_branch": "main",
+    "description": null,
+    "fork": false,
+    "full_name": "fsynadxy/claude-",
+    "html_url": "https://github.com/fsynadxy/claude-",
+    "license": null
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/fsynadxy/claude-/0eaf6ba6d9310d21ff33ca1b7a17e511e65432da/README.md",
+      "documentUrl": "https://github.com/fsynadxy/claude-/blob/0eaf6ba6d9310d21ff33ca1b7a17e511e65432da/README.md",
+      "sha256": "c0e69d781fc6cc37b104df9feac8f184bdf826ff0307974e246595ec9a3cca74",
+      "gitBlobSha": "3f9f265b3a7b58af9ffe60f6003736cb25205c5b",
+      "bytes": 9,
+      "httpStatus": 200,
+      "observedAt": "2026-12-11T07:18:42.501Z"
+    }
+  ],
+  "treeSha256": "1170b4425f8cf9abc432df9be5ca8bc69b10a52bec1e9a7608ab24fa39945294",
+  "demo": {
+    "publication": "https://www.bilibili.com/video/BV15FyVzdENW/",
+    "bvid": "BV15FyVzdENW",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV15FyVzdENW",
+    "observedAt": "2026-12-11T07:15:53.565Z",
+    "httpStatus": 200,
+    "code": 0,
+    "publisherId": 1694311124,
+    "publisher": "Ehの浮生",
+    "title": "【开源安卓桌宠】Clau娘：住在你屏幕上的 Claude（由opus5.5制作）",
+    "pubdate": 1795334669,
+    "imageUrl": "https://i2.hdslb.com/bfs/archive/4cd397f1ed2e4b09240dcccc14aa64fe8e120646.jpg",
+    "imageObservedAt": "2026-12-11T07:15:54.737Z",
+    "sha256": "e36426e8504365b92eb46185e7b8816addd4050be6471a192cdc99cd934e04d4",
+    "bytes": 352247,
+    "width": 1920,
+    "height": 1440,
+    "sourceSha256": "a935d38ae502f59efb2ab9a687101c0121752d9417a3ad66ec970fa050ea4080",
+    "descriptionSha256": "ff44da4ef2e7c2a5f0ff1eb8c54f0005cc2e8d8b3c359c193794d0441a747e6d",
+    "declaredRepository": "https://github.com/fsynadxy/claude-",
+    "discovery": {
+      "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E6%A1%8C%E5%AE%A0&order=pubdate",
+      "observedAt": "2026-12-11T07:13:29.388Z",
+      "httpStatus": 200,
+      "htmlSha256": "2b8c128e35b70410c44da348c705c4e8025ad389b5ea15e832d1f69ec89bfa19",
+      "indexedTitle": "【开源安卓桌宠】Clau娘：住在你屏幕上的 Claude（由opus5.5制作）",
+      "indexedPublisher": "Ehの浮生"
+    }
+  },
+  "release": {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/fsynadxy/claude-/releases/download/v1.5.2/ClauNiang-1.5.2.apk",
+        "digest": "sha256:ae1d1af4effc1552f70531b94f432efe5d94a1587e9b866e82caf2896b5abb8a",
+        "name": "ClauNiang-1.5.2.apk",
+        "size": 105491843
+      }
+    ],
+    "html_url": "https://github.com/fsynadxy/claude-/releases/tag/v1.5.2",
+    "name": "Clau娘 1.5.2",
+    "published_at": "2026-12-06T11:55:53Z",
+    "tag_name": "v1.5.2"
+  },
+  "scope": "The uploader links the canonical repository, and pinned project files were checked. The linked artwork remains at its publication source."
+}

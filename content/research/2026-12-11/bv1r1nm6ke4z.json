@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1R1nM6KE4z/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:14:46.124Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1R1nM6KE4z",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1R1nM6KE4z",
+    "title": "可惜没能见到文心",
+    "owner": {
+      "name": "橘子-糖喵",
+      "mid": 491331110
+    },
+    "pubdate": 1792283266,
+    "duration": 14
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E6%96%87%E5%BF%83%E4%B8%80%E8%A8%80%E5%A8%98&order=pubdate",
+    "observedAt": "2026-12-11T07:12:59.660Z",
+    "httpStatus": 200,
+    "htmlSha256": "84e4ac55d005cba73aa0264d7208b2c0e46db0cb0ca992a5c263916692dc9d89",
+    "indexedTitle": "可惜没能见到文心",
+    "indexedPublisher": "橘子-糖喵"
+  },
+  "sourceSha256": "b4a3ca1ee0e54f294fb479c5d01374c612a25aa13fa5882589a23d5145ee7092",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/fb81f58c65aa1b23e6b6c7c53d5d96f5ea1b8a37.jpg",
+    "observedAt": "2026-12-11T07:14:52.340Z",
+    "httpStatus": 200,
+    "width": 1280,
+    "height": 720,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 492169,
+    "sha256": "de5df0ffac469ead99179d41ab98935ef1ef7e3397e2353a37782f44d01ddf15"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

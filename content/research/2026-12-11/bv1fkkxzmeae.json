@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1FKkXzMEaE/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:15:14.627Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1FKkXzMEaE",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1FKkXzMEaE",
+    "title": "当Claude大小姐半夜回家...",
+    "owner": {
+      "name": "一恋咩咩咩",
+      "mid": 39499875
+    },
+    "pubdate": 1796644800,
+    "duration": 40
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T07:13:17.775Z",
+    "httpStatus": 200,
+    "htmlSha256": "c39476a34b2a59993bba821dc04df8c4b154006b72e71aa01594318140b90cc4",
+    "indexedTitle": "当Claude大小姐半夜回家...",
+    "indexedPublisher": "一恋咩咩咩"
+  },
+  "sourceSha256": "1c33f4f37df3c723454b5c3ecd3f1e7222516cfd0bd61c6ac18ca18531a1afc0",
+  "descriptionSha256": "3285398570618f49f53e990c57d4a80352758f5d2cd70a8695ef613f23f179f1",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/ab1f4c7024ef59f5d6044125b5e1a79f48b7c112.jpg",
+    "observedAt": "2026-12-11T07:15:15.231Z",
+    "httpStatus": 200,
+    "width": 720,
+    "height": 405,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 20327,
+    "sha256": "8ab619dde15626e1a99149b0a01bc5f75d367665ecfb2ea1835d57cbc5474fcd"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

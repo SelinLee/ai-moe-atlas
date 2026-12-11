@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1CvC3zcEAv/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:15:38.878Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1CvC3zcEAv",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1CvC3zcEAv",
+    "title": "雨夜捡到只巴掌大GPT，结果养着养着沙发装不下了",
+    "owner": {
+      "name": "银龙咕咕",
+      "mid": 3546945798801895
+    },
+    "pubdate": 1796557522,
+    "duration": 48
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=GPT%E7%99%BD%E9%BE%99%E5%A8%98%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T07:13:25.514Z",
+    "httpStatus": 200,
+    "htmlSha256": "c633bdb3f149e1fff67e1a55b1308370f5e22b2951818bd8bcb64797e9afc79e",
+    "indexedTitle": "雨夜捡到只巴掌大GPT，结果养着养着沙发装不下了",
+    "indexedPublisher": "银龙咕咕"
+  },
+  "sourceSha256": "44983941115808830496262476e4544587b8004a20a0af1c6bb8305ec6768693",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/ea4395ab111329aeb4329c7179193105f4711fba.jpg",
+    "observedAt": "2026-12-11T07:15:40.338Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 388409,
+    "sha256": "b82e9a9b2f080fefa303e5db98862a6af5355743b2bf43b03d4c1c3f28119496"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

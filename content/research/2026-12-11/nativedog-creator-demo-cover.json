@@ -1,0 +1,52 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://github.com/NativeDog1/dsh-boot-animation/blob/24c711296cb4af2618fef4f65e81346a660fc67b/README.md",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-11T07:25:29.349Z",
+  "earlierEvidence": {
+    "path": "content/research/2026-11-30/nativedog-dsh-boot-animation.json",
+    "sha256": "07445182dac30ddfe662b8128fe1ba634b5b44c8780f46d355d1314c00c76e8d",
+    "kind": "browser-metadata-extract"
+  },
+  "pinnedReadme": {
+    "publication": "https://github.com/NativeDog1/dsh-boot-animation/blob/24c711296cb4af2618fef4f65e81346a660fc67b/README.md",
+    "repo": "NativeDog1/dsh-boot-animation",
+    "pin": "24c711296cb4af2618fef4f65e81346a660fc67b",
+    "path": "README.md",
+    "url": "https://raw.githubusercontent.com/NativeDog1/dsh-boot-animation/24c711296cb4af2618fef4f65e81346a660fc67b/README.md",
+    "finalUrl": "https://raw.githubusercontent.com/NativeDog1/dsh-boot-animation/24c711296cb4af2618fef4f65e81346a660fc67b/README.md",
+    "httpStatus": 200,
+    "observedAt": "2026-12-11T07:15:02.160Z",
+    "bytes": 33177,
+    "sourceSha256": "24002497e48ea9d2462925c305775ff6e9f2bef377cabe69c05adb6ef79f8e7b",
+    "gitBlobSha": "d60d527f485fcc382a827cd3e6cf0dab7d8a185b"
+  },
+  "demo": {
+    "url": "https://www.bilibili.com/video/BV1XZhd6fEBQ/",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XZhd6fEBQ",
+    "observedAt": "2026-12-11T07:25:29.349Z",
+    "publishedAt": "2026-09-26T16:13:55.000Z",
+    "httpStatus": 200,
+    "code": 0,
+    "bvid": "BV1XZhd6fEBQ",
+    "title": "DeepSeek harness，会话开机动画已更新",
+    "publisher": "---初音未来",
+    "publisherId": 1177822916,
+    "sourceSha256": "4cce70b9c91a46e2584e80a286dca8b77556971f103a3d36a66beb06003647c8",
+    "descriptionSha256": "2335dc2befe69c6b126da329ac82d4a19b45cb43ccb9b3a91391fdc91668935c",
+    "declaredRepository": "https://github.com/NativeDog1/dsh-boot-animation",
+    "selfDeclaredRepository": "本人开源仓库",
+    "image": {
+      "url": "https://i0.hdslb.com/bfs/archive/821ea998fda57ff11ef6be291fdc989fbf4f605e.jpg",
+      "observedAt": "2026-12-11T07:25:31.584Z",
+      "httpStatus": 200,
+      "width": 1920,
+      "height": 1080,
+      "format": "jpeg",
+      "usable": true,
+      "bytes": 177861,
+      "sha256": "e3a40daffd02ed1f1ef2ae945d6d98844c3c8f347bf5219e77b770e667fcba16"
+    }
+  },
+  "scope": "The demo uploader names the same canonical repository as their own project. The linked image is the declared cover of that original video."
+}

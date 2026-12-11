@@ -1,0 +1,46 @@
+{
+  "url": "https://www.bilibili.com/video/BV1BTCizxEVz/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:14:58.858Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1BTCizxEVz",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1BTCizxEVz",
+    "title": "七位 AI 娘同台跳《日不落》英文原曲，你Pick谁当 C 位？",
+    "owner": {
+      "name": "DarthMol",
+      "mid": 1526118741
+    },
+    "pubdate": 1796812526,
+    "duration": 239
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Copilot%E5%A8%98&order=pubdate",
+    "observedAt": "2026-12-11T07:13:10.475Z",
+    "httpStatus": 200,
+    "htmlSha256": "81d232c6fbbbdcb09295162498658f9238c302bf7a8fb2033a2723bbf2429226",
+    "indexedTitle": "七位 AI 娘同台跳《日不落》英文原曲，你Pick谁当 C 位？",
+    "indexedPublisher": "DarthMol"
+  },
+  "sourceSha256": "f2e04627e7869410c83c9f4dc61c127da4111e11d4f0cdcc685c778e6a4a8a84",
+  "descriptionSha256": "3c377a04b5c888e3a40fcbf0d9f3cb5b7ada1b75a0c204b25ebe2cf3634ab556",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 451569945,
+      "name": "hero1157"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/ab24def17abf3f92a8b241edf830e66ae9be85f2.jpg",
+    "observedAt": "2026-12-11T07:15:00.081Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 286991,
+    "sha256": "ca942701a30d86364a3883a22060124f1653480511c4c424eea2bd335aa51049"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

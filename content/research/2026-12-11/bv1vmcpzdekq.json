@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1vmCpzDEkQ/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:15:24.270Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vmCpzDEkQ",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1vmCpzDEkQ",
+    "title": "菲比的圣诞节（3）",
+    "owner": {
+      "name": "蒙面laida",
+      "mid": 441336711
+    },
+    "pubdate": 1796932581,
+    "duration": 34
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E4%BA%8C%E5%88%9B%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T07:13:21.962Z",
+    "httpStatus": 200,
+    "htmlSha256": "32ed49ff6a0c63a43d603f78ba9cb1d02dc3a32f6ad7c5b0fd481c9345a94ff5",
+    "indexedTitle": "菲比的圣诞节（3）",
+    "indexedPublisher": "蒙面laida"
+  },
+  "sourceSha256": "16c9c35ca4435591a3c94ae92576cfb6229988436b278c69d4686bb49c4f3cec",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/6666afb28427b8eca30a6e5060377c558d53153a.jpg",
+    "observedAt": "2026-12-11T07:15:26.215Z",
+    "httpStatus": 200,
+    "width": 1022,
+    "height": 766,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 398433,
+    "sha256": "4b831d6c411294382ff4d46c2df7676fee91c34b565e601ccdf0b4e0bad734c0"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

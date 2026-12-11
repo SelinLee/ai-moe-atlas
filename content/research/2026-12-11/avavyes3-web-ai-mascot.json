@@ -1,0 +1,76 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://github.com/avavyes3-cmd/web-ai-mascot/blob/117d214b7b14c608833700a70dd971e12a5ff807/README.md",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-11T07:18:42.502Z",
+  "commit": "117d214b7b14c608833700a70dd971e12a5ff807",
+  "repo": {
+    "archived": false,
+    "created_at": "2026-12-05T11:03:20Z",
+    "default_branch": "main",
+    "description": "WebGL 60fps Live2D-style AI Dragon Mascot widget with voice reactions, OpenAI-compatible chat, web search, and Markdown note editing proposals.",
+    "fork": false,
+    "full_name": "avavyes3-cmd/web-ai-mascot",
+    "html_url": "https://github.com/avavyes3-cmd/web-ai-mascot",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "node_id": "MDc6TGljZW5zZTEz",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit"
+    }
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/avavyes3-cmd/web-ai-mascot/117d214b7b14c608833700a70dd971e12a5ff807/README.md",
+      "documentUrl": "https://github.com/avavyes3-cmd/web-ai-mascot/blob/117d214b7b14c608833700a70dd971e12a5ff807/README.md",
+      "sha256": "5815bf062806145618ba9e148867c84c724d8cf0cfa22bda523c541f8644fb6f",
+      "gitBlobSha": "4df06a8ed8300278db32f657fba7832b4a54e848",
+      "bytes": 5135,
+      "httpStatus": 200,
+      "observedAt": "2026-12-11T07:18:42.502Z"
+    },
+    {
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/avavyes3-cmd/web-ai-mascot/117d214b7b14c608833700a70dd971e12a5ff807/LICENSE",
+      "documentUrl": "https://github.com/avavyes3-cmd/web-ai-mascot/blob/117d214b7b14c608833700a70dd971e12a5ff807/LICENSE",
+      "sha256": "d5d21851eee837f41a5f083c81eaf169fa144663b965c187b394543c249fb7bc",
+      "gitBlobSha": "9788ed1cb73a82746a8a3620620da88ac52db6d2",
+      "bytes": 1069,
+      "httpStatus": 200,
+      "observedAt": "2026-12-11T07:18:42.913Z"
+    }
+  ],
+  "treeSha256": "f8c0b00c5a065880a0af9d614081a5aa8ce005b411dcf8a6f866de48ceb0c86a",
+  "demo": {
+    "publication": "https://www.bilibili.com/video/BV1GNkYzTErS/",
+    "bvid": "BV1GNkYzTErS",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1GNkYzTErS",
+    "observedAt": "2026-12-11T07:15:50.241Z",
+    "httpStatus": 200,
+    "code": 0,
+    "publisherId": 228645662,
+    "publisher": "綾弥",
+    "title": "我把龙娘做成网页动态桌宠！能摸头、会吃醋，还能直接帮我改笔记",
+    "pubdate": 1796469098,
+    "imageUrl": "https://i0.hdslb.com/bfs/archive/019f293237813e91de7d0504b9fb5ed4eb9cd4da.jpg",
+    "imageObservedAt": "2026-12-11T07:15:51.740Z",
+    "sha256": "4fa261e714ce56baa12cd5d3523ba1727930344009caac2daab4140813dbe8f1",
+    "bytes": 217441,
+    "width": 1920,
+    "height": 1080,
+    "sourceSha256": "6a7fa7102fbb675ea6799d1d8c7a3af1f5572aea81922786a3156171ee22e066",
+    "descriptionSha256": "c53bffd04f3d8fe74f53b4a17fb807d52163577c9b534e70d2651363ae65eae7",
+    "declaredRepository": "https://github.com/avavyes3-cmd/web-ai-mascot",
+    "discovery": {
+      "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E6%A1%8C%E5%AE%A0&order=pubdate",
+      "observedAt": "2026-12-11T07:13:29.388Z",
+      "httpStatus": 200,
+      "htmlSha256": "2b8c128e35b70410c44da348c705c4e8025ad389b5ea15e832d1f69ec89bfa19",
+      "indexedTitle": "我把龙娘做成网页动态桌宠！能摸头、会吃醋，还能直接帮我改笔记",
+      "indexedPublisher": "綾弥"
+    }
+  },
+  "scope": "The uploader links the canonical repository, and pinned project files were checked. The linked artwork remains at its publication source."
+}

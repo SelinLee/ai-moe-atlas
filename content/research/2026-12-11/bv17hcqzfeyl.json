@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV17hCqzfEyL/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T07:15:38.882Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV17hCqzfEyL",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV17hCqzfEyL",
+    "title": "【原创动画】AI娘的下班时间 第二集",
+    "owner": {
+      "name": "二三彡叁",
+      "mid": 32262151
+    },
+    "pubdate": 1796831794,
+    "duration": 157
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E4%BA%8C%E5%88%9B%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T07:13:21.962Z",
+    "httpStatus": 200,
+    "htmlSha256": "32ed49ff6a0c63a43d603f78ba9cb1d02dc3a32f6ad7c5b0fd481c9345a94ff5",
+    "indexedTitle": "【原创动画】AI娘的下班时间 第二集",
+    "indexedPublisher": "二三彡叁"
+  },
+  "sourceSha256": "4ac1412ff0e3ebbdd5985261c3cb9ed2cc1b26c31ecc35e00d21dff63b974d18",
+  "descriptionSha256": "a099698b5c279add8ffc87103f89afef43740277117e2bb3526ff49c30df895c",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/a1e714e52cd11ea365eff4502f6d19c4cbb2382e.jpg",
+    "observedAt": "2026-12-11T07:15:39.586Z",
+    "httpStatus": 200,
+    "width": 768,
+    "height": 432,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 89240,
+    "sha256": "f103f0964740183ae07d8c1b325ee57b11f1818aedb66f89ecf8d2715256ac2e"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}
