@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Ukk4z2ExM/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:00:38.246Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Ukk4z2ExM",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1Ukk4z2ExM",
+    "title": "我有鱼鱼鱼摸",
+    "owner": {
+      "name": "ZipZipPipe",
+      "mid": 4168597
+    },
+    "pubdate": 1796392910,
+    "duration": 60
+  },
+  "discovery": {
+    "url": "https://fishradar.vip/",
+    "observedAt": "2026-12-11T05:58:21.874Z",
+    "httpStatus": 200,
+    "htmlSha256": "2fcb594b9800f3711cb3dd9565cd7dc36b8c7607ae698ce4d70ace16c63dc0c6",
+    "indexedTitle": "我有鱼鱼鱼摸",
+    "indexedPublisher": "@ZipZipPipe"
+  },
+  "sourceSha256": "a24c940998d686fd03f5baca778a4143cb16f5173b44bfc0e27d24e0a70294e8",
+  "descriptionSha256": "ff9d0dc9f55843da41e12b421b54125e8131d6f04218a076e487f783ba282197",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/61ccb6ab34f9c2f2254df84285d0d2b2c372c124.jpg",
+    "observedAt": "2026-12-11T06:00:39.413Z",
+    "httpStatus": 200,
+    "width": 2160,
+    "height": 1620,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 1625549,
+    "sha256": "0bdf941ca6944e9b196c06ed4b5964615375c6c161279f0b72b1989d56feda82"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1fGkpzDEfT/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:00:27.775Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fGkpzDEfT",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1fGkpzDEfT",
+    "title": "Kimi你欣到我了￣へ￣",
+    "owner": {
+      "name": "风一吹就哗啦啦",
+      "mid": 3546937993201893
+    },
+    "pubdate": 1796372376,
+    "duration": 49
+  },
+  "discovery": {
+    "url": "https://fishradar.vip/",
+    "observedAt": "2026-12-11T05:58:21.874Z",
+    "httpStatus": 200,
+    "htmlSha256": "2fcb594b9800f3711cb3dd9565cd7dc36b8c7607ae698ce4d70ace16c63dc0c6",
+    "indexedTitle": "Kimi你欣到我了￣へ￣",
+    "indexedPublisher": "@风一吹就哗啦啦"
+  },
+  "sourceSha256": "6d9a7e06d8ae5b14294ad41f0ea7e162804d472c2cdfbc3a581530a9c61a1316",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/0d8736ecaa9fffa814f317f6862a3d8abe9cabfe.jpg",
+    "observedAt": "2026-12-11T06:00:28.210Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 244101,
+    "sha256": "1517760897bda8dc3870c02d4e5cbe58489da4f00fe1dbb79d0c274ad535892c"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

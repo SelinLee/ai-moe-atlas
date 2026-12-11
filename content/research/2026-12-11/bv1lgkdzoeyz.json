@@ -1,0 +1,50 @@
+{
+  "url": "https://www.bilibili.com/video/BV1LgkDzoEyZ/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:01:05.823Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1LgkDzoEyZ",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1LgkDzoEyZ",
+    "title": "小傻龙：“人，你小时候原来是这样的吗？”",
+    "owner": {
+      "name": "小陈的脚凑凑的",
+      "mid": 71923484
+    },
+    "pubdate": 1796626064,
+    "duration": 103
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%B0%8F%E5%82%BB%E9%BE%99&order=pubdate",
+    "observedAt": "2026-12-11T05:58:41.581Z",
+    "httpStatus": 200,
+    "htmlSha256": "deed978fe0eeeb249f7710459e6da148a814603497e2116136d30cb385b40704",
+    "indexedTitle": "小傻龙：“人，你小时候原来是这样的吗？”",
+    "indexedPublisher": "小陈的脚凑凑的"
+  },
+  "sourceSha256": "235ef57f7af6b1a5c73653223928193210f8b3280911d9e087c6adedfb2d3947",
+  "descriptionSha256": "876ad75f2698eb3cfd08c868a773d9e31ed3e63fbf3dbe6e5bc67d95ad6956cc",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 397822530,
+      "name": "唐可可为什么是神"
+    },
+    {
+      "publisherId": 3747573644922328,
+      "name": "大肥鱼凑凑的"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/14469ef01688a84552d37c434bc18f6f9e73acaf.jpg",
+    "observedAt": "2026-12-11T06:01:06.820Z",
+    "httpStatus": 200,
+    "width": 1442,
+    "height": 811,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 82840,
+    "sha256": "5eee4669590cd11ca82acb58b1b4dc7178a621a0c0cf51a12968ec8a57d548e9"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

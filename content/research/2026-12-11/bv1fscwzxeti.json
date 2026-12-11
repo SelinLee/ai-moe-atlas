@@ -1,0 +1,46 @@
+{
+  "url": "https://www.bilibili.com/video/BV1fsCWzxETi/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:00:44.730Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fsCWzxETi",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1fsCWzxETi",
+    "title": "姐自己都养不活自己了，还要养你们几个小家伙？【AI整活放映厅】",
+    "owner": {
+      "name": "沉默寡言佰佰佰",
+      "mid": 38731235
+    },
+    "pubdate": 1796963321,
+    "duration": 51
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T05:58:30.485Z",
+    "httpStatus": 200,
+    "htmlSha256": "5d3e5fde10f5728bd31cf8258d9460f626747e067548b78c52ecb2d2565d313e",
+    "indexedTitle": "姐自己都养不活自己了，还要养你们几个小家伙？【AI整活放映厅】",
+    "indexedPublisher": "沉默寡言佰佰佰"
+  },
+  "sourceSha256": "7478bd6d050bbde8cd48d2fc87bb3e193c6d587597074732e8019a8ee72a69a7",
+  "descriptionSha256": "1e63a11e5b6db12be8e9d82d012e6031a7d8ccc7643294429440cda0bc7c783e",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/56cb5bbe0523bfbb2a73af5d5748a4f068a2db4b.jpg",
+    "observedAt": "2026-12-11T06:00:45.335Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 392609,
+    "sha256": "edad8cf8cdf1c2ba3a47491b9cc8b35ad4f36a22b8e73f16aaa47e50ad74f1ea"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV161kXz6ETc/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:00:33.114Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV161kXz6ETc",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV161kXz6ETc",
+    "title": "大肥鱼学骑车",
+    "owner": {
+      "name": "哦鲸鲸日常",
+      "mid": 238606023
+    },
+    "pubdate": 1796666333,
+    "duration": 30
+  },
+  "discovery": {
+    "url": "https://fishradar.vip/",
+    "observedAt": "2026-12-11T05:58:21.874Z",
+    "httpStatus": 200,
+    "htmlSha256": "2fcb594b9800f3711cb3dd9565cd7dc36b8c7607ae698ce4d70ace16c63dc0c6",
+    "indexedTitle": "大肥鱼学骑车",
+    "indexedPublisher": "@哦鲸鲸日常"
+  },
+  "sourceSha256": "243159c0181a3e3c221338c3ba7fec59afae8d83af4a1ae292b730b0066db879",
+  "descriptionSha256": "27952bd50fed7163319c52962c7b0aaa54b69dfa45f6b4b34275e5d7a452f972",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/82c3ec14666d8062e973e46166d4f2dd5150c1fa.jpg",
+    "observedAt": "2026-12-11T06:00:34.072Z",
+    "httpStatus": 200,
+    "width": 1024,
+    "height": 576,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 272198,
+    "sha256": "c6a19b44008a01e6f6c65728616fa0ee192ab8f5a06b90d16fbc0a6012d3d5c6"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

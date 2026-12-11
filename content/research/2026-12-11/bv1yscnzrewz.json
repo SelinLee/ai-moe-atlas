@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1YSCnzrEwZ/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:01:00.591Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YSCnzrEwZ",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1YSCnzrEwZ",
+    "title": "千问：“这个称呼，只准你一个人叫哦”",
+    "owner": {
+      "name": "_故今安",
+      "mid": 701474111
+    },
+    "pubdate": 1796922565,
+    "duration": 46
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%20%E5%A4%A7%E5%B0%8F%E5%A7%90&order=pubdate",
+    "observedAt": "2026-12-11T05:58:37.536Z",
+    "httpStatus": 200,
+    "htmlSha256": "1b688f07042e52f1cfd44ae6f9c1dac6c8cfd6311453087e57ecb267edfdf31a",
+    "indexedTitle": "千问：“这个称呼，只准你一个人叫哦”",
+    "indexedPublisher": "_故今安"
+  },
+  "sourceSha256": "2bd3fabc1d1e190c0af2fdcba52d42752b05a71c6dd1408714f073e2d917251c",
+  "descriptionSha256": "12864647cd552d4da29498565942fe58f9d59ae4237571d88786fab41c36e11a",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/8693e340bcfb39e4118bef418da2a197a6e69d12.jpg",
+    "observedAt": "2026-12-11T06:01:00.994Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 285905,
+    "sha256": "d553373c088134fd2ff951f5ff713c6edaf1d1b89ec61cfde10c9c8b2e49be4f"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

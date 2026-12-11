@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1FPkXzzED3/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:00:57.091Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1FPkXzzED3",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1FPkXzzED3",
+    "title": "打错了！本小姐才不是想打给你【B站AI创造公开赛】【Day 53】",
+    "owner": {
+      "name": "Claude大小姐在B站",
+      "mid": 3690999140321293
+    },
+    "pubdate": 1796961600,
+    "duration": 65
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%20%E5%A4%A7%E5%B0%8F%E5%A7%90&order=pubdate",
+    "observedAt": "2026-12-11T05:58:37.536Z",
+    "httpStatus": 200,
+    "htmlSha256": "1b688f07042e52f1cfd44ae6f9c1dac6c8cfd6311453087e57ecb267edfdf31a",
+    "indexedTitle": "打错了！本小姐才不是想打给你【B站AI创造公开赛】【Day 53】",
+    "indexedPublisher": "Claude大小姐在B站"
+  },
+  "sourceSha256": "70adb743d3d9c6b06ab6df06d1dcc651119ee9dcbf766ed5c69098f61eae7754",
+  "descriptionSha256": "84d57af355392e55703be54c03c1902f2062ad2aa8ddbde1fac28e3ea16d1148",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/5ced9cfbb4f3e7be56a3534705ab7c584aa9bd03.png",
+    "observedAt": "2026-12-11T06:00:58.110Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "png",
+    "usable": true,
+    "bytes": 2024823,
+    "sha256": "e72e88aba55258ec0f8aea87a04df6cc1d9fccc0c5e6a78cdd9621f04c6ba256"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

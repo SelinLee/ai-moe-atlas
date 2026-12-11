@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1zBkUzfEtb/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:00:15.438Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zBkUzfEtb",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1zBkUzfEtb",
+    "title": "大肥鱼不爽地看着你",
+    "owner": {
+      "name": "织-梦-机",
+      "mid": 325822449
+    },
+    "pubdate": 1796608338,
+    "duration": 65
+  },
+  "discovery": {
+    "url": "https://fishradar.vip/",
+    "observedAt": "2026-12-11T05:58:21.874Z",
+    "httpStatus": 200,
+    "htmlSha256": "2fcb594b9800f3711cb3dd9565cd7dc36b8c7607ae698ce4d70ace16c63dc0c6",
+    "indexedTitle": "大肥鱼不爽地看着你",
+    "indexedPublisher": "@织-梦-机"
+  },
+  "sourceSha256": "d24bc1f99bd6d59f2a7de540890fa2b45246a9c814faf643a951d175a2b4de77",
+  "descriptionSha256": "d9acfbb0a2383d9fb0e58eee60b8d6ce93be297572f5e52f9e162ff2eacb9909",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/1e33abafef5351ba837904bfc4452e6a516133c3.jpg",
+    "observedAt": "2026-12-11T06:00:16.980Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 115128,
+    "sha256": "9bac1198a04bd1916ebc5f2a01cb96798cde7a322dd58854cdc0b5f35b76f0f8"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

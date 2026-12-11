@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1XYCczDEDz/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:00:33.092Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XYCczDEDz",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1XYCczDEDz",
+    "title": "小鱼，谁让你坐魔王那个位置了？",
+    "owner": {
+      "name": "ChatGPT龙娘驾到",
+      "mid": 3493086747429106
+    },
+    "pubdate": 1796719380,
+    "duration": 67
+  },
+  "discovery": {
+    "url": "https://fishradar.vip/",
+    "observedAt": "2026-12-11T05:58:21.874Z",
+    "httpStatus": 200,
+    "htmlSha256": "2fcb594b9800f3711cb3dd9565cd7dc36b8c7607ae698ce4d70ace16c63dc0c6",
+    "indexedTitle": "小鱼，谁让你坐魔王那个位置了？",
+    "indexedPublisher": "@ChatGPT龙娘驾到"
+  },
+  "sourceSha256": "93e63a563818ef825a88855a444908c765b113be2cc88e76d30b91e0ee683521",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/674065684ada19de927ddf684b41873f9820f740.jpg",
+    "observedAt": "2026-12-11T06:00:33.670Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 731106,
+    "sha256": "fe380ca25edfe00d3322e2a965564104872c9eb3de552e3b3f957670a9a7f7c2"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

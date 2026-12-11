@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1iTCFzSE5V/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:00:38.260Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1iTCFzSE5V",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1iTCFzSE5V",
+    "title": "嘎啦嘛和Kimi该怎么抓(′▽`〃)",
+    "owner": {
+      "name": "风一吹就哗啦啦",
+      "mid": 3546937993201893
+    },
+    "pubdate": 1796704862,
+    "duration": 34
+  },
+  "discovery": {
+    "url": "https://fishradar.vip/",
+    "observedAt": "2026-12-11T05:58:21.874Z",
+    "httpStatus": 200,
+    "htmlSha256": "2fcb594b9800f3711cb3dd9565cd7dc36b8c7607ae698ce4d70ace16c63dc0c6",
+    "indexedTitle": "嘎啦嘛和Kimi该怎么抓(′▽`〃)",
+    "indexedPublisher": "@风一吹就哗啦啦"
+  },
+  "sourceSha256": "aa189d0d33b59a336e735b0e0cad2b9da5e7a79fc50e282d52482941f663eb99",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/daad06073e7a1c1eb07e8c1b1b73f98dd38406d2.jpg",
+    "observedAt": "2026-12-11T06:00:38.692Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 369097,
+    "sha256": "16dee40398f55ca34f017e4c491807c73aa4c11e54ebf3fe78b3e1e14d1ab468"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

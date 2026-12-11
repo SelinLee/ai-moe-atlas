@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1EfCJz2E5n/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:00:47.931Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1EfCJz2E5n",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1EfCJz2E5n",
+    "title": "名侦探小克破案，真凶竟是……【AI整活放映厅】",
+    "owner": {
+      "name": "夜渊梦",
+      "mid": 404096975
+    },
+    "pubdate": 1796957100,
+    "duration": 31
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T05:58:30.485Z",
+    "httpStatus": 200,
+    "htmlSha256": "5d3e5fde10f5728bd31cf8258d9460f626747e067548b78c52ecb2d2565d313e",
+    "indexedTitle": "名侦探小克破案，真凶竟是……【AI整活放映厅】",
+    "indexedPublisher": "夜渊梦"
+  },
+  "sourceSha256": "e51a7c60432f0abaf0496d4ebc2f71ffdd46eb527fc389f5cc32e39b79f94288",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/bbad21c222827da786728013ebf65178e7846b03.jpg",
+    "observedAt": "2026-12-11T06:00:48.657Z",
+    "httpStatus": 200,
+    "width": 1279,
+    "height": 719,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 109231,
+    "sha256": "c9e7d1aaec51a10245dfdaca8c02042ec1273874d942bd4451a2aaa1c5b07a62"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

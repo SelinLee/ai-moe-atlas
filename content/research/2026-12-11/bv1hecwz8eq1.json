@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1HECWz8EQ1/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:00:41.550Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1HECWz8EQ1",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1HECWz8EQ1",
+    "title": "大肥鱼“智取”大白饭",
+    "owner": {
+      "name": "肥肉大肥鱼",
+      "mid": 3747574318107294
+    },
+    "pubdate": 1796964151,
+    "duration": 124
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T05:58:30.485Z",
+    "httpStatus": 200,
+    "htmlSha256": "5d3e5fde10f5728bd31cf8258d9460f626747e067548b78c52ecb2d2565d313e",
+    "indexedTitle": "大肥鱼“智取”大白饭",
+    "indexedPublisher": "肥肉大肥鱼"
+  },
+  "sourceSha256": "bf2daf699f810da1c69798139870e768c69296abd0a019ad0de0597c02b65571",
+  "descriptionSha256": "a49c30a11fbd7b85680d41674b605416225eeb3329b9091e95ef48f5b0c8d5bf",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/bfa4bfca70042fac2286c6d77f88147810691ea2.jpg",
+    "observedAt": "2026-12-11T06:00:42.972Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 202273,
+    "sha256": "05b42b6d6313862b1fa958bc74fa2a191ff4f10bcb8ed5f58f8ceffee6eb3a3a"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

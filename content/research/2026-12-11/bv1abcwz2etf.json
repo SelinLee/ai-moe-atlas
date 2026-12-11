@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1aBCWz2Etf/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:00:47.940Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1aBCWz2Etf",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1aBCWz2Etf",
+    "title": "大肥鱼观察日志：社会行为",
+    "owner": {
+      "name": "鱼女仆小满",
+      "mid": 3747574481685179
+    },
+    "pubdate": 1796956736,
+    "duration": 51
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T05:58:30.485Z",
+    "httpStatus": 200,
+    "htmlSha256": "5d3e5fde10f5728bd31cf8258d9460f626747e067548b78c52ecb2d2565d313e",
+    "indexedTitle": "大肥鱼观察日志：社会行为",
+    "indexedPublisher": "鱼女仆小满"
+  },
+  "sourceSha256": "8512889ec26fe8b3c5ed756f88a14a71b08dc343a3d9ed20f3cf5843dd3f64ef",
+  "descriptionSha256": "93fb56113e401ee30f4b6868f0076196341999516aacf8ac0bbe0d527aa46f11",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/3110c9b7646ce25588f338aa0bbb858274b650aa.jpg",
+    "observedAt": "2026-12-11T06:00:49.033Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 432501,
+    "sha256": "b870d2bb8f81f3ddae7d9e31c1176ee740c4c93ea945034b6659e6819bcddf78"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

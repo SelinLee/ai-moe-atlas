@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1ksCjzGEWN/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:01:05.855Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ksCjzGEWN",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1ksCjzGEWN",
+    "title": "第一话|外派大肥鱼不会喜欢上Claude 小姐【AI整活放映厅】",
+    "owner": {
+      "name": "YX的平行世界",
+      "mid": 3546969213504375
+    },
+    "pubdate": 1796868536,
+    "duration": 382
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%20%E5%A4%A7%E5%B0%8F%E5%A7%90&order=pubdate",
+    "observedAt": "2026-12-11T05:58:37.536Z",
+    "httpStatus": 200,
+    "htmlSha256": "1b688f07042e52f1cfd44ae6f9c1dac6c8cfd6311453087e57ecb267edfdf31a",
+    "indexedTitle": "第一话|外派大肥鱼不会喜欢上Claude 小姐【AI整活放映厅】",
+    "indexedPublisher": "YX的平行世界"
+  },
+  "sourceSha256": "58126264c425a8bcadbae639a2842243316bc0992e2b7a3c9f98466a668ca412",
+  "descriptionSha256": "9d877f8d9cc1aae12b9d7e6b9c417ce5535560c67ca81366873ea4b6344598ae",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/1f9549dec443c5404ebaf015202849ac148a826e.jpg",
+    "observedAt": "2026-12-11T06:01:06.455Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 466557,
+    "sha256": "ae0c1cd8fe9838bf6996fc8686fa447cdf1b7b68ce2fa408fa4bf02544f8b0f4"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

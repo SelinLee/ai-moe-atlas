@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1adCpzLEZt/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:00:44.751Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1adCpzLEZt",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1adCpzLEZt",
+    "title": "【AI动画】大肥鱼：交给专家！（结果十几个专家只有两个在干活）",
+    "owner": {
+      "name": "小克克Claude",
+      "mid": 3707011617262285
+    },
+    "pubdate": 1796961600,
+    "duration": 43
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T05:58:30.485Z",
+    "httpStatus": 200,
+    "htmlSha256": "5d3e5fde10f5728bd31cf8258d9460f626747e067548b78c52ecb2d2565d313e",
+    "indexedTitle": "【AI动画】大肥鱼：交给专家！（结果十几个专家只有两个在干活）",
+    "indexedPublisher": "小克克Claude"
+  },
+  "sourceSha256": "3c40358f9b93accc900bd1dfc8118de187af9b9c7d8e398d9aa3e161e07a9709",
+  "descriptionSha256": "4fc564c95c5a6df65842f34414f01f7086bfe06f61fa9f769414d7feb47351ec",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/7767f824bc433f0dc6a7886fd34037e1e9de1d8c.jpg",
+    "observedAt": "2026-12-11T06:00:46.224Z",
+    "httpStatus": 200,
+    "width": 1672,
+    "height": 940,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 356154,
+    "sha256": "ad09b10ac5f89f8edc2e8289321999761d99d14365afbcfb5a9996d43d5a7ee8"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

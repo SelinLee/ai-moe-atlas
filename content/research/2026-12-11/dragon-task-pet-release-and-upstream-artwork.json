@@ -1,0 +1,110 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "mingtianyou-dragon-task-pet",
+      "publication": "https://github.com/Mingtianyou/gptdragon-desktop-pet/blob/2892cbf724ed9d58619ff6f2c3e8e927be56f3bd/README.md",
+      "publisher": "Mingtianyou",
+      "sourceKind": "pinned-project-artwork",
+      "kind": "pinned-project-artwork",
+      "sourceUrl": "https://github.com/weit0529/gpt-pet/blob/125c3da9a5dc040518e791fc3d75282aa993755f/README.md",
+      "sourceRole": "upstream-attribution",
+      "sourcePublisher": "weit0529",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-23/mingtianyou-dragon-task-pet.json",
+        "sha256": "4f19a508f4e5d57946a29163d61d0ff845940339ff8b74d48ae5e81bfbaedf94",
+        "kind": "browser-metadata-extract"
+      },
+      "sourceEvidence": {
+        "path": "content/research/2026-11-20/weit-gpt-dragon-pet.json",
+        "sha256": "14fca3accbd756c60f954af90f7cc289570eae55dbb1a7f5ef8e174a63aae6d3",
+        "kind": "browser-metadata-extract"
+      },
+      "projectReadme": {
+        "url": "https://github.com/Mingtianyou/gptdragon-desktop-pet/blob/2892cbf724ed9d58619ff6f2c3e8e927be56f3bd/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/Mingtianyou/gptdragon-desktop-pet/2892cbf724ed9d58619ff6f2c3e8e927be56f3bd/README.md",
+        "path": "README.md",
+        "commit": "2892cbf724ed9d58619ff6f2c3e8e927be56f3bd",
+        "httpStatus": 200,
+        "observedAt": "2026-12-11T06:04:48.227Z",
+        "bytes": 3811,
+        "sha256": "fd4017a9ef00c7e3dd32479cc04e76a0153baaa4e8948ea204040c5ba39098d2",
+        "gitBlobSha": "ada30174328de313923c290adf9a1e1d060c47f9",
+        "declaration": {
+          "line": 7,
+          "text": "**上游宠物图集由 weit0529/gpt-pet 提供。** 感谢原形象创作者和上游维护者。基础图集附原项目的 MIT 版权声明。 [原项目与素材说明](https://github.com/weit0529/gpt-pet) · [原项目许可](https://github.com/weit0529/gpt-pet/blob/main/LICENSE)"
+        }
+      },
+      "document": {
+        "url": "https://github.com/weit0529/gpt-pet/blob/125c3da9a5dc040518e791fc3d75282aa993755f/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/weit0529/gpt-pet/125c3da9a5dc040518e791fc3d75282aa993755f/README.md",
+        "path": "README.md",
+        "commit": "125c3da9a5dc040518e791fc3d75282aa993755f",
+        "httpStatus": 200,
+        "observedAt": "2026-12-11T06:04:48.229Z",
+        "bytes": 4831,
+        "sha256": "e1fd46d30da516f32b48fe3e4c213dcd368754e886caa853fe238362f2c65d30",
+        "gitBlobSha": "a8fc6b4b255fce3f12388e938cef0b6baa2ade90",
+        "declaration": {
+          "line": 17,
+          "text": "![工作动画](docs/images/running.webp)",
+          "fullLine": "| ![待机动画](docs/images/idle.webp) | ![工作动画](docs/images/running.webp) | ![悬停动画](docs/images/jumping.webp) | ![完成动画](docs/images/review.webp) |"
+        }
+      },
+      "upstreamLicense": {
+        "url": "https://github.com/weit0529/gpt-pet/blob/125c3da9a5dc040518e791fc3d75282aa993755f/LICENSE",
+        "rawUrl": "https://raw.githubusercontent.com/weit0529/gpt-pet/125c3da9a5dc040518e791fc3d75282aa993755f/LICENSE",
+        "path": "LICENSE",
+        "commit": "125c3da9a5dc040518e791fc3d75282aa993755f",
+        "httpStatus": 200,
+        "observedAt": "2026-12-11T06:04:48.233Z",
+        "bytes": 1077,
+        "sha256": "ba253ba51ff7f00266fea0d83468eaa0783a733fb8b6b10ad6f26a88973050df",
+        "gitBlobSha": "1796802f3bd2a2475c5663daae769e320c289357"
+      },
+      "image": {
+        "url": "https://raw.githubusercontent.com/weit0529/gpt-pet/125c3da9a5dc040518e791fc3d75282aa993755f/docs/images/running.webp",
+        "rawUrl": "https://raw.githubusercontent.com/weit0529/gpt-pet/125c3da9a5dc040518e791fc3d75282aa993755f/docs/images/running.webp",
+        "path": "docs/images/running.webp",
+        "commit": "125c3da9a5dc040518e791fc3d75282aa993755f",
+        "httpStatus": 200,
+        "observedAt": "2026-12-11T06:04:48.784Z",
+        "bytes": 206840,
+        "sha256": "a3871ae1f578c1f9b65199a39d00262ced454e4a318199115b0063b035aafcde",
+        "gitBlobSha": "d2906779e17f9238f67c191e48b478e5dc730e44",
+        "width": 192,
+        "height": 208,
+        "format": "webp"
+      },
+      "archive": {
+        "url": "https://github.com/Mingtianyou/gptdragon-desktop-pet/releases/download/macos-stable/GPTDragon-macos-arm64-0.9.15.zip",
+        "release": "https://github.com/Mingtianyou/gptdragon-desktop-pet/releases/tag/macos-stable",
+        "tag": "macos-stable",
+        "publishedAt": "2026-11-17T16:10:37Z",
+        "sourceSha256": "31e5901ea1f53de83cad8ce8ff79cfb84f69c81d6743eeefb829c16103351086",
+        "publishedSha256": "31e5901ea1f53de83cad8ce8ff79cfb84f69c81d6743eeefb829c16103351086",
+        "bytes": 279737618,
+        "observedAt": "2026-12-11T06:04:49.082Z",
+        "members": [
+          {
+            "path": "GPT娘桌宠-Mac-0.9.15/GPT娘桌宠_下载更新与完成提示版.app/Contents/Resources/AppIcon.icns",
+            "bytes": 1602685,
+            "sha256": "9b73cd2fd3a9c03327d9efc864c8b80824203b5a678e259d6e41c55e907dea05"
+          },
+          {
+            "path": "GPT娘桌宠-Mac-0.9.15/GPT娘桌宠_下载更新与完成提示版.app/Contents/Resources/Actions/idle/000.png",
+            "bytes": 503039,
+            "sha256": "cc22fe8f4b65c5a19b052d4bd05dfec6d01f08522667d6bfadce9706ac535003"
+          },
+          {
+            "path": "GPT娘桌宠-Mac-0.9.15/GPT娘桌宠_下载更新与完成提示版.app/Contents/Resources/GPTPet-LICENSE.txt",
+            "bytes": 1077,
+            "sha256": "ba253ba51ff7f00266fea0d83468eaa0783a733fb8b6b10ad6f26a88973050df"
+          }
+        ]
+      },
+      "scope": "The historical app ships the identical upstream license and credits its base atlas. The linked running animation is the upstream repository’s published rendering. It is labeled as source artwork. The historical app icon and frame remain archived privately."
+    }
+  ]
+}

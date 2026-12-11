@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV15wCrzNEDg/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:00:54.395Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV15wCrzNEDg",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV15wCrzNEDg",
+    "title": "大肥鱼：你是这个世界上最极其聪明的小猫！",
+    "owner": {
+      "name": "槐米沐",
+      "mid": 129438642
+    },
+    "pubdate": 1796861289,
+    "duration": 44
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E5%89%A7%E6%83%85&order=pubdate",
+    "observedAt": "2026-12-11T05:58:34.076Z",
+    "httpStatus": 200,
+    "htmlSha256": "d2e79d0e16258f3f1d6efe2ee9f65c354588e2c8bd3ca0e13f458e72a18a87e4",
+    "indexedTitle": "大肥鱼：你是这个世界上最极其聪明的小猫！",
+    "indexedPublisher": "槐米沐"
+  },
+  "sourceSha256": "7078fcbc0d12d688fbdd18f33b77fde813bd1d7830df1039d6a2462cf2fc121c",
+  "descriptionSha256": "887e26caf2e048bf2e7191dc20a6ceb31022fbd0ca5bcd9b3491a78fcf33b506",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/b642fa3e509474ad218e41118b19f0f331b8cb9f.jpg",
+    "observedAt": "2026-12-11T06:00:55.362Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 272194,
+    "sha256": "b8c9e9cd20a1695150a5daaad4a98cb67389c5fc3aecab93ddb5fc7f3eb14560"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

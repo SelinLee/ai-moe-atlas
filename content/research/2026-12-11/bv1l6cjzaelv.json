@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1L6CjzAELv/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:01:03.170Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1L6CjzAELv",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1L6CjzAELv",
+    "title": "【闪耀色彩/二创】Claude大小姐正在成为偶像 2 ── Beyond Perfection",
+    "owner": {
+      "name": "Ladesine",
+      "mid": 1875880
+    },
+    "pubdate": 1796895825,
+    "duration": 284
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%20%E5%A4%A7%E5%B0%8F%E5%A7%90&order=pubdate",
+    "observedAt": "2026-12-11T05:58:37.536Z",
+    "httpStatus": 200,
+    "htmlSha256": "1b688f07042e52f1cfd44ae6f9c1dac6c8cfd6311453087e57ecb267edfdf31a",
+    "indexedTitle": "【闪耀色彩/二创】Claude大小姐正在成为偶像 2 ── Beyond Perfection",
+    "indexedPublisher": "Ladesine"
+  },
+  "sourceSha256": "4207e7c7d7ea858ee232bae33fb930d48d4563897f6b3129b81c1bc8b6a7207f",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/87001697d99dff5480055760c067f1b52f1b3a43.jpg",
+    "observedAt": "2026-12-11T06:01:04.088Z",
+    "httpStatus": 200,
+    "width": 1031,
+    "height": 580,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 112010,
+    "sha256": "951a3f12dbaac2039cf058102e6dbac1a180d20f83bf4f145386847d8f06e436"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

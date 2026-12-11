@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1sdC5zVE1j/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:00:54.397Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1sdC5zVE1j",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1sdC5zVE1j",
+    "title": "大肥鱼的日常生活1——鬼眼克劳德（哎嘿～）",
+    "owner": {
+      "name": "最爱的汐汐",
+      "mid": 1617748799
+    },
+    "pubdate": 1796880401,
+    "duration": 104
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E5%89%A7%E6%83%85&order=pubdate",
+    "observedAt": "2026-12-11T05:58:34.076Z",
+    "httpStatus": 200,
+    "htmlSha256": "d2e79d0e16258f3f1d6efe2ee9f65c354588e2c8bd3ca0e13f458e72a18a87e4",
+    "indexedTitle": "大肥鱼的日常生活1——鬼眼克劳德（哎嘿～）",
+    "indexedPublisher": "最爱的汐汐"
+  },
+  "sourceSha256": "ebc7a09d862188be1a33dbd6f9cbb2758e469ca1d723f4aa9342182624b62768",
+  "descriptionSha256": "7cb9f837bc9a21513528aabbaee90b4c8263b0d9751c37ea8cf23e004179db3a",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/79e11d02f1ab829dd349391455d5e688d80b77c2.jpg",
+    "observedAt": "2026-12-11T06:00:54.796Z",
+    "httpStatus": 200,
+    "width": 2880,
+    "height": 2160,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 497958,
+    "sha256": "53d1aff1ef8f00535b57551789bf9ecd0b9ad1ca1a92cbf447cbf8974c544887"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

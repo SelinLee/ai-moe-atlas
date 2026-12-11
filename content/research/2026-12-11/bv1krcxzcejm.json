@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1KRCxzCEJM/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:00:41.551Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1KRCxzCEJM",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1KRCxzCEJM",
+    "title": "《霓虹鲸刃》第02集｜花与葬礼",
+    "owner": {
+      "name": "华好好过",
+      "mid": 243804463
+    },
+    "pubdate": 1796965955,
+    "duration": 179
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T05:58:30.485Z",
+    "httpStatus": 200,
+    "htmlSha256": "5d3e5fde10f5728bd31cf8258d9460f626747e067548b78c52ecb2d2565d313e",
+    "indexedTitle": "《霓虹鲸刃》第02集｜花与葬礼",
+    "indexedPublisher": "华好好过"
+  },
+  "sourceSha256": "08defa8da7e583912015b99ba8876136342d94f68a95656271f6c2b149cc6d08",
+  "descriptionSha256": "b0cb7ea1794e567505e65664ad91b29b8b4807f11e39c1252faaa5f10fbc0f99",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/09a1861a4cd8636b2190501ec0edd243fd7f5a2c.jpg",
+    "observedAt": "2026-12-11T06:00:42.284Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 341326,
+    "sha256": "3be7e9f4a04df6df0a12fc0b79396bbf78910ba9769965b07c6e4ca4b99e8923"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

@@ -1,0 +1,46 @@
+{
+  "url": "https://www.bilibili.com/video/BV1kXCgzfE37/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:00:15.446Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kXCgzfE37",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1kXCgzfE37",
+    "title": "这是借你的额度，才...才不是因为别的（傲骄龙）",
+    "owner": {
+      "name": "怒刹帝利_eggs",
+      "mid": 2011097121
+    },
+    "pubdate": 1796559359,
+    "duration": 118
+  },
+  "discovery": {
+    "url": "https://fishradar.vip/",
+    "observedAt": "2026-12-11T05:58:21.874Z",
+    "httpStatus": 200,
+    "htmlSha256": "2fcb594b9800f3711cb3dd9565cd7dc36b8c7607ae698ce4d70ace16c63dc0c6",
+    "indexedTitle": "这是借你的额度，才...才不是因为别的（傲骄龙）",
+    "indexedPublisher": "@怒刹帝利_eggs"
+  },
+  "sourceSha256": "b89bf3a600b257109e0f543691e3d2f066e0a777dc77930d863dcdd56c4a6024",
+  "descriptionSha256": "9ed3e687d7380de7bd6dfd8d60d35d07ec905250ca1687e5875e2bae62782989",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/b49da20cb20805a525ef281ab718c0e3c77f4d92.jpg",
+    "observedAt": "2026-12-11T06:00:17.614Z",
+    "httpStatus": 200,
+    "width": 1536,
+    "height": 864,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 175905,
+    "sha256": "2d5b85c3ef1b79d51f54a6bbf3af66d35bce4c5224b0e2adc38f0ff504239094"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

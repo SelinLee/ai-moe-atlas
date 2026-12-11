@@ -1,0 +1,46 @@
+{
+  "url": "https://www.bilibili.com/video/BV1DeChzaEB5/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:00:35.794Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1DeChzaEB5",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1DeChzaEB5",
+    "title": "Grok恢复了她的记忆",
+    "owner": {
+      "name": "Nitrocross",
+      "mid": 220828351
+    },
+    "pubdate": 1796756406,
+    "duration": 52
+  },
+  "discovery": {
+    "url": "https://fishradar.vip/",
+    "observedAt": "2026-12-11T05:58:21.874Z",
+    "httpStatus": 200,
+    "htmlSha256": "2fcb594b9800f3711cb3dd9565cd7dc36b8c7607ae698ce4d70ace16c63dc0c6",
+    "indexedTitle": "Grok恢复了她的记忆",
+    "indexedPublisher": "@Nitrocross"
+  },
+  "sourceSha256": "31d0419c085f6360f5c4920e8dbb376a97327e8abdc5eaddbe36468a38ae6be4",
+  "descriptionSha256": "11393b2e6f8305cc8e1a97f2f84e589524fd97475331198ec439a788a6eb9088",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/bab7a7dd9bcae985e072241c498ba183ea7a036f.jpg",
+    "observedAt": "2026-12-11T06:00:36.154Z",
+    "httpStatus": 200,
+    "width": 1080,
+    "height": 607,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 63597,
+    "sha256": "3f4a719c055bba7770988e62cdce9fc9dd3244f8e52fd3feec7ff4c4b26321a3"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

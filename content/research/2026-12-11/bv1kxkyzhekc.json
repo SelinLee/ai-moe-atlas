@@ -1,0 +1,46 @@
+{
+  "url": "https://www.bilibili.com/video/BV1kxkyzHEkc/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:01:08.565Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kxkyzHEkc",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1kxkyzHEkc",
+    "title": "小傻龙：“天冷了就要抱紧热乎乎的小鸟~”",
+    "owner": {
+      "name": "小陈的脚凑凑的",
+      "mid": 71923484
+    },
+    "pubdate": 1796338800,
+    "duration": 74
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%B0%8F%E5%82%BB%E9%BE%99&order=pubdate",
+    "observedAt": "2026-12-11T05:58:41.581Z",
+    "httpStatus": 200,
+    "htmlSha256": "deed978fe0eeeb249f7710459e6da148a814603497e2116136d30cb385b40704",
+    "indexedTitle": "小傻龙：“天冷了就要抱紧热乎乎的小鸟~”",
+    "indexedPublisher": "小陈的脚凑凑的"
+  },
+  "sourceSha256": "b1800fe52e44d60abb65f6832f006cef602c5f8638d39c4e8c05756250e2a043",
+  "descriptionSha256": "76b398b3bc0c21b0ff43060394bcf6a7be5c0eafb8d6bdd95edffd8feae8d4ca",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 397822530,
+      "name": "唐可可为什么是神"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/ad585732fc94533cb652ff6a641b759fc168089d.jpg",
+    "observedAt": "2026-12-11T06:01:08.923Z",
+    "httpStatus": 200,
+    "width": 1128,
+    "height": 635,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 61525,
+    "sha256": "9287489c56979b75bf9792d8ff2d7b53995176044b6806f494af5bd68847061f"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

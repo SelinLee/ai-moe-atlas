@@ -809,6 +809,25 @@ async function matchesPinnedProjectArtwork(cover, record, source, evidence) {
   if (cover.sourceRole==='project-publication') {
     return origin===record && retainedImage && cites(document.declaration,`\`${image.path}\``);
   }
+  if (cover.sourceRole==='upstream-attribution' && origin!==record) {
+    const { archive, projectReadme, upstreamLicense }=source;
+    const earlier=await readEvidence(record.evidence,resourceRoot);
+    const projectRoot=`https://github.com/${projectPin[1]}`;
+    const projectRaw=`https://raw.githubusercontent.com/${projectPin[1]}/${projectPin[2]}/README.md`;
+    const preview=uploadCovers.githubCovers.find(entry=>entry.publication===origin.url && entry.imageUrl===image.url);
+    const license=archive?.members?.find(member=>member.path.endsWith('/GPTPet-LICENSE.txt'));
+    return preview && preview.imageDeclaration===document.declaration?.text &&
+      ['sha256','bytes','width','height'].every(field=>preview[field]===image[field]) && preview.imageGitBlob===image.gitBlobSha &&
+      projectReadme?.url===record.url && projectReadme.rawUrl===projectRaw && projectReadme.commit===projectPin[2] &&
+      projectReadme.httpStatus===200 && hasRetainedFile(earlier,[projectRaw],projectReadme.sha256,projectReadme.gitBlobSha) &&
+      cites(projectReadme.declaration,`https://github.com/${repo}`) && projectReadme.declaration.text.includes('上游宠物图集') &&
+      archive?.release===`${projectRoot}/releases/tag/macos-stable` &&
+      archive.url===`${projectRoot}/releases/download/macos-stable/GPTDragon-macos-arm64-0.9.15.zip` &&
+      digestPattern.test(archive.sourceSha256) && archive.sourceSha256===archive.publishedSha256 &&
+      Number.isSafeInteger(archive.bytes) && archive.bytes>0 && license?.sha256===upstreamLicense?.sha256 &&
+      license?.bytes===upstreamLicense?.bytes && upstreamLicense?.rawUrl===sourceRaw+'LICENSE' &&
+      upstreamLicense.httpStatus===200 && hasRetainedFile(observedSource,[upstreamLicense.rawUrl],upstreamLicense.sha256);
+  }
   if (origin===record || !copy?.file || !copy.document) return false;
   const earlier=await readEvidence(record.evidence,resourceRoot);
   const localRaw=`https://raw.githubusercontent.com/${projectPin[1]}/${projectPin[2]}/`;

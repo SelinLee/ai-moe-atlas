@@ -1,0 +1,58 @@
+{
+  "url": "https://www.bilibili.com/video/BV1BnCgzDEPS/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:00:19.333Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1BnCgzDEPS",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1BnCgzDEPS",
+    "title": "这和AI发展有什么关系【AI整活放映厅】",
+    "owner": {
+      "name": "冬冰",
+      "mid": 44748304
+    },
+    "pubdate": 1796569882,
+    "duration": 160
+  },
+  "discovery": {
+    "url": "https://fishradar.vip/",
+    "observedAt": "2026-12-11T05:58:21.874Z",
+    "httpStatus": 200,
+    "htmlSha256": "2fcb594b9800f3711cb3dd9565cd7dc36b8c7607ae698ce4d70ace16c63dc0c6",
+    "indexedTitle": "这和AI发展有什么关系【AI整活放映厅】",
+    "indexedPublisher": "@冬冰"
+  },
+  "sourceSha256": "310a1cb99cf1b09e78f037442f686b11feeaf4800e13f36e09f7d37732c4af0d",
+  "descriptionSha256": "e32280a43f650483c98d2345e42d7717e3bfc4bafe2e67a73c910bd6c23c874a",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    },
+    {
+      "publisherId": 23315338,
+      "name": "这个刀子真甜"
+    },
+    {
+      "publisherId": 4456176,
+      "name": "上善无形"
+    },
+    {
+      "publisherId": 38731235,
+      "name": "沉默寡言佰佰佰"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/ec960ead61e0505204581891599878b1c3c888c6.jpg",
+    "observedAt": "2026-12-11T06:00:19.703Z",
+    "httpStatus": 200,
+    "width": 1128,
+    "height": 634,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 94412,
+    "sha256": "e90d33b8ad66d29c2f6af32a7222817503eb9022b17e0edd86e362175f26d88f"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

@@ -1,0 +1,772 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "baseCommit": "af02161b27d2ed6c37ddd45f925fca63fa70fd04",
+  "likes": {
+    "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-new-discoveries.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "87bf93a464ad00f0b3b5f1566668dc97bf3376b19b1e60e587e2e5d23636d740"
+  },
+  "discoverySources": [
+    {
+      "url": "https://fishradar.vip/",
+      "finalUrl": "https://fishradar.vip/",
+      "observedAt": "2026-12-11T05:58:21.874Z",
+      "httpStatus": 200,
+      "htmlSha256": "2fcb594b9800f3711cb3dd9565cd7dc36b8c7607ae698ce4d70ace16c63dc0c6"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+      "observedAt": "2026-12-11T05:58:30.485Z",
+      "httpStatus": 200,
+      "htmlSha256": "5d3e5fde10f5728bd31cf8258d9460f626747e067548b78c52ecb2d2565d313e"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E5%89%A7%E6%83%85&order=pubdate",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=AI%E5%A8%98%20%E5%89%A7%E6%83%85&order=pubdate",
+      "observedAt": "2026-12-11T05:58:34.076Z",
+      "httpStatus": 200,
+      "htmlSha256": "d2e79d0e16258f3f1d6efe2ee9f65c354588e2c8bd3ca0e13f458e72a18a87e4"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=Claude%20%E5%A4%A7%E5%B0%8F%E5%A7%90&order=pubdate",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=Claude%20%E5%A4%A7%E5%B0%8F%E5%A7%90&order=pubdate",
+      "observedAt": "2026-12-11T05:58:37.536Z",
+      "httpStatus": 200,
+      "htmlSha256": "1b688f07042e52f1cfd44ae6f9c1dac6c8cfd6311453087e57ecb267edfdf31a"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=%E5%B0%8F%E5%82%BB%E9%BE%99&order=pubdate",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=%E5%B0%8F%E5%82%BB%E9%BE%99&order=pubdate",
+      "observedAt": "2026-12-11T05:58:41.581Z",
+      "httpStatus": 200,
+      "htmlSha256": "deed978fe0eeeb249f7710459e6da148a814603497e2116136d30cb385b40704"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=%E7%99%BD%E9%BE%99%E5%A8%98&order=pubdate",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=%E7%99%BD%E9%BE%99%E5%A8%98&order=pubdate",
+      "observedAt": "2026-12-11T05:58:53.088Z",
+      "httpStatus": 200,
+      "htmlSha256": "d0f8ba1f7c948dfe5191badc1a148656f3cbf1ac78e4caa75662d2e4bb4355e4"
+    }
+  ],
+  "pendingCoverRechecks": [
+    {
+      "bvid": "BV1Pcsn68EJQ",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Pcsn68EJQ",
+      "observedAt": "2026-12-11T05:48:12.468Z",
+      "httpStatus": 200,
+      "code": 0,
+      "sourceSha256": "7267aec72566f5d964c0a2c059b39e44800e2304d107afe131b597d4c341f9fd",
+      "reason": "blank-cdn-image",
+      "returnedImageUrl": "https://i2.hdslb.com/bfs/archive/5fca5ed87d7e6670b00a1271a19bed4c3e8d9984.png",
+      "imageObservedAt": "2026-12-11T05:48:19.470Z",
+      "imageSha256": "b5b177cacf2d49f19009c7edccf85d7676017673ff8011238ddd1af0a9717c34",
+      "bytes": 269,
+      "width": 1080,
+      "height": 1440
+    },
+    {
+      "bvid": "BV1h8yxz9ENV",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1h8yxz9ENV",
+      "observedAt": "2026-12-11T05:48:12.463Z",
+      "httpStatus": 200,
+      "code": 0,
+      "sourceSha256": "9233d7c8327306a66aff9622905c8393607b4fc71690413d0288c12bafdf3a99",
+      "reason": "platform-placeholder",
+      "returnedImageUrl": "https://i0.hdslb.com/bfs/archive/transparent.png"
+    }
+  ],
+  "additions": [
+    {
+      "id": "bv1zbkuzfetb",
+      "url": "https://www.bilibili.com/video/BV1zBkUzfEtb/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1zbkuzfetb.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "16931bc131aa92a1098c28b33e51ae8e795bbbc969cd83f0dc9300e86645fab9"
+      },
+      "provenance": {
+        "url": "https://fishradar.vip/",
+        "observedAt": "2026-12-11T05:58:21.874Z",
+        "httpStatus": 200,
+        "htmlSha256": "2fcb594b9800f3711cb3dd9565cd7dc36b8c7607ae698ce4d70ace16c63dc0c6",
+        "indexedTitle": "大肥鱼不爽地看着你",
+        "indexedPublisher": "@织-梦-机"
+      }
+    },
+    {
+      "id": "bv1kxcgzfe37",
+      "url": "https://www.bilibili.com/video/BV1kXCgzfE37/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1kxcgzfe37.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "2f6795bb5eef72ad049604dceb714801509e84548de6cb64ed89fac0de947524"
+      },
+      "provenance": {
+        "url": "https://fishradar.vip/",
+        "observedAt": "2026-12-11T05:58:21.874Z",
+        "httpStatus": 200,
+        "htmlSha256": "2fcb594b9800f3711cb3dd9565cd7dc36b8c7607ae698ce4d70ace16c63dc0c6",
+        "indexedTitle": "这是借你的额度，才...才不是因为别的（傲骄龙）",
+        "indexedPublisher": "@怒刹帝利_eggs"
+      }
+    },
+    {
+      "id": "bv1bncgzdeps",
+      "url": "https://www.bilibili.com/video/BV1BnCgzDEPS/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1bncgzdeps.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "1313d71366812b63858a9856dde1f81cac48566757a4ff78ba949ea187546ec3"
+      },
+      "provenance": {
+        "url": "https://fishradar.vip/",
+        "observedAt": "2026-12-11T05:58:21.874Z",
+        "httpStatus": 200,
+        "htmlSha256": "2fcb594b9800f3711cb3dd9565cd7dc36b8c7607ae698ce4d70ace16c63dc0c6",
+        "indexedTitle": "这和AI发展有什么关系【AI整活放映厅】",
+        "indexedPublisher": "@冬冰"
+      }
+    },
+    {
+      "id": "bv1ztcizxeps",
+      "url": "https://www.bilibili.com/video/BV1ZTCizxEPs/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1ztcizxeps.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "0b5c1b8fe51f9d7d458ac06d475302d0053dbc0f448403bfa845ad6953283a9a"
+      },
+      "provenance": {
+        "url": "https://fishradar.vip/",
+        "observedAt": "2026-12-11T05:58:21.874Z",
+        "httpStatus": 200,
+        "htmlSha256": "2fcb594b9800f3711cb3dd9565cd7dc36b8c7607ae698ce4d70ace16c63dc0c6",
+        "indexedTitle": "你就是怕我好起来【AI整活放映厅】",
+        "indexedPublisher": "@冬冰"
+      }
+    },
+    {
+      "id": "bv1yfk9zcez7",
+      "url": "https://www.bilibili.com/video/BV1YFk9zcEZ7/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1yfk9zcez7.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "86173276dd1d5c487368a2c87fbfe6f99a72ff4c89974d246fa3d1d635e817aa"
+      },
+      "provenance": {
+        "url": "https://fishradar.vip/",
+        "observedAt": "2026-12-11T05:58:21.874Z",
+        "httpStatus": 200,
+        "htmlSha256": "2fcb594b9800f3711cb3dd9565cd7dc36b8c7607ae698ce4d70ace16c63dc0c6",
+        "indexedTitle": "第100次离家出走的大肥鱼",
+        "indexedPublisher": "@是余声"
+      }
+    },
+    {
+      "id": "bv12ykfzvepz",
+      "url": "https://www.bilibili.com/video/BV12ykfzvEpZ/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv12ykfzvepz.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "25bdf935a20a1d1a0b026ea46105d6b6de6998997a508e099cd88cfa144b751d"
+      },
+      "provenance": {
+        "url": "https://fishradar.vip/",
+        "observedAt": "2026-12-11T05:58:21.874Z",
+        "httpStatus": 200,
+        "htmlSha256": "2fcb594b9800f3711cb3dd9565cd7dc36b8c7607ae698ce4d70ace16c63dc0c6",
+        "indexedTitle": "大肥鱼观察日志：交流沟通",
+        "indexedPublisher": "@鱼女仆小满"
+      }
+    },
+    {
+      "id": "bv1fgkpzdeft",
+      "url": "https://www.bilibili.com/video/BV1fGkpzDEfT/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1fgkpzdeft.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "fb96f2904aa6e747248d8de4e555258200da67b842ee93554316bf0927dd8840"
+      },
+      "provenance": {
+        "url": "https://fishradar.vip/",
+        "observedAt": "2026-12-11T05:58:21.874Z",
+        "httpStatus": 200,
+        "htmlSha256": "2fcb594b9800f3711cb3dd9565cd7dc36b8c7607ae698ce4d70ace16c63dc0c6",
+        "indexedTitle": "Kimi你欣到我了￣へ￣",
+        "indexedPublisher": "@风一吹就哗啦啦"
+      }
+    },
+    {
+      "id": "bv1vykzz2elp",
+      "url": "https://www.bilibili.com/video/BV1vykZz2ELP/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1vykzz2elp.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "1dd98294c00f694b46cd3e39eaaf26cca021efeef060af84eee367cd0af90a0c"
+      },
+      "provenance": {
+        "url": "https://fishradar.vip/",
+        "observedAt": "2026-12-11T05:58:21.874Z",
+        "httpStatus": 200,
+        "htmlSha256": "2fcb594b9800f3711cb3dd9565cd7dc36b8c7607ae698ce4d70ace16c63dc0c6",
+        "indexedTitle": "科普DeepSeek所谓的0813到底是什么？让人气笑的模型发布！【模型娘物语-12】",
+        "indexedPublisher": "@赎罪利亚"
+      }
+    },
+    {
+      "id": "bv1cgksz8eyd",
+      "url": "https://www.bilibili.com/video/BV1cGksz8EyD/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1cgksz8eyd.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "77fb5e89e07f64a60493fdbfd3733597afc4aa81909883ed3325b36d4e871f4c"
+      },
+      "provenance": {
+        "url": "https://fishradar.vip/",
+        "observedAt": "2026-12-11T05:58:21.874Z",
+        "httpStatus": 200,
+        "htmlSha256": "2fcb594b9800f3711cb3dd9565cd7dc36b8c7607ae698ce4d70ace16c63dc0c6",
+        "indexedTitle": "哦鲸鲸之舞-但是橘幼鲸和克劳德",
+        "indexedPublisher": "@大肥鱼报"
+      }
+    },
+    {
+      "id": "bv1iacfzpezr",
+      "url": "https://www.bilibili.com/video/BV1iACFzpEZr/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1iacfzpezr.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "0b5de65b45e821ead15d0667a3ab12d9a9ff2f00b0e7c89e12ba2d281e397be4"
+      },
+      "provenance": {
+        "url": "https://fishradar.vip/",
+        "observedAt": "2026-12-11T05:58:21.874Z",
+        "httpStatus": 200,
+        "htmlSha256": "2fcb594b9800f3711cb3dd9565cd7dc36b8c7607ae698ce4d70ace16c63dc0c6",
+        "indexedTitle": "GPT成功洗脑克劳德，这下大家可惨了！",
+        "indexedPublisher": "@_木予x_"
+      }
+    },
+    {
+      "id": "bv1xycczdedz",
+      "url": "https://www.bilibili.com/video/BV1XYCczDEDz/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1xycczdedz.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "802f952a92e4895a5650d3032ca418f58604b3df82d06db11615f674f01ee051"
+      },
+      "provenance": {
+        "url": "https://fishradar.vip/",
+        "observedAt": "2026-12-11T05:58:21.874Z",
+        "httpStatus": 200,
+        "htmlSha256": "2fcb594b9800f3711cb3dd9565cd7dc36b8c7607ae698ce4d70ace16c63dc0c6",
+        "indexedTitle": "小鱼，谁让你坐魔王那个位置了？",
+        "indexedPublisher": "@ChatGPT龙娘驾到"
+      }
+    },
+    {
+      "id": "bv161kxz6etc",
+      "url": "https://www.bilibili.com/video/BV161kXz6ETc/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv161kxz6etc.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "0b7f5cd39de04ca811905d95e617afbe7bdf7620bd0d9fed618d1634fe4d3b73"
+      },
+      "provenance": {
+        "url": "https://fishradar.vip/",
+        "observedAt": "2026-12-11T05:58:21.874Z",
+        "httpStatus": 200,
+        "htmlSha256": "2fcb594b9800f3711cb3dd9565cd7dc36b8c7607ae698ce4d70ace16c63dc0c6",
+        "indexedTitle": "大肥鱼学骑车",
+        "indexedPublisher": "@哦鲸鲸日常"
+      }
+    },
+    {
+      "id": "bv1dechzaeb5",
+      "url": "https://www.bilibili.com/video/BV1DeChzaEB5/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1dechzaeb5.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "3cc0b11b71735e716f777df812747050bf1826ec36dbf9f03046dec7cc4d5944"
+      },
+      "provenance": {
+        "url": "https://fishradar.vip/",
+        "observedAt": "2026-12-11T05:58:21.874Z",
+        "httpStatus": 200,
+        "htmlSha256": "2fcb594b9800f3711cb3dd9565cd7dc36b8c7607ae698ce4d70ace16c63dc0c6",
+        "indexedTitle": "Grok恢复了她的记忆",
+        "indexedPublisher": "@Nitrocross"
+      }
+    },
+    {
+      "id": "bv1idkazveyy",
+      "url": "https://www.bilibili.com/video/BV1idkazVEyy/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1idkazveyy.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "b81d304ff54183da0503f303e0fa6bc3a659e7029950b7feac0283233a4fa3b2"
+      },
+      "provenance": {
+        "url": "https://fishradar.vip/",
+        "observedAt": "2026-12-11T05:58:21.874Z",
+        "httpStatus": 200,
+        "htmlSha256": "2fcb594b9800f3711cb3dd9565cd7dc36b8c7607ae698ce4d70ace16c63dc0c6",
+        "indexedTitle": "大肥鱼vs扫地机",
+        "indexedPublisher": "@哦鲸鲸日常"
+      }
+    },
+    {
+      "id": "bv1itcfzse5v",
+      "url": "https://www.bilibili.com/video/BV1iTCFzSE5V/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1itcfzse5v.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "a4c538b7017abf29bae192de920887bca7dbd6adb217c88e2d01561046c9e06e"
+      },
+      "provenance": {
+        "url": "https://fishradar.vip/",
+        "observedAt": "2026-12-11T05:58:21.874Z",
+        "httpStatus": 200,
+        "htmlSha256": "2fcb594b9800f3711cb3dd9565cd7dc36b8c7607ae698ce4d70ace16c63dc0c6",
+        "indexedTitle": "嘎啦嘛和Kimi该怎么抓(′▽`〃)",
+        "indexedPublisher": "@风一吹就哗啦啦"
+      }
+    },
+    {
+      "id": "bv1krcxzcejm",
+      "url": "https://www.bilibili.com/video/BV1KRCxzCEJM/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1krcxzcejm.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "576c064c8813050f5fa3a97ddd261ace668499e279f73710f8d7bfb6077b5aae"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+        "observedAt": "2026-12-11T05:58:30.485Z",
+        "httpStatus": 200,
+        "htmlSha256": "5d3e5fde10f5728bd31cf8258d9460f626747e067548b78c52ecb2d2565d313e",
+        "indexedTitle": "《霓虹鲸刃》第02集｜花与葬礼",
+        "indexedPublisher": "华好好过"
+      }
+    },
+    {
+      "id": "bv1hecwz8eq1",
+      "url": "https://www.bilibili.com/video/BV1HECWz8EQ1/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1hecwz8eq1.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "082d2fd667e85f8aab009d316c638edf98ebb16a62540c01b40b756fe7893da3"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+        "observedAt": "2026-12-11T05:58:30.485Z",
+        "httpStatus": 200,
+        "htmlSha256": "5d3e5fde10f5728bd31cf8258d9460f626747e067548b78c52ecb2d2565d313e",
+        "indexedTitle": "大肥鱼“智取”大白饭",
+        "indexedPublisher": "肥肉大肥鱼"
+      }
+    },
+    {
+      "id": "bv1fscwzxeti",
+      "url": "https://www.bilibili.com/video/BV1fsCWzxETi/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1fscwzxeti.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "82884e15d2778ea7b47233aba6b4577c2af77f67c6d279526e9c3e60afa72835"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+        "observedAt": "2026-12-11T05:58:30.485Z",
+        "httpStatus": 200,
+        "htmlSha256": "5d3e5fde10f5728bd31cf8258d9460f626747e067548b78c52ecb2d2565d313e",
+        "indexedTitle": "姐自己都养不活自己了，还要养你们几个小家伙？【AI整活放映厅】",
+        "indexedPublisher": "沉默寡言佰佰佰"
+      }
+    },
+    {
+      "id": "bv1adcpzlezt",
+      "url": "https://www.bilibili.com/video/BV1adCpzLEZt/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1adcpzlezt.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "2d9b36615a3828b8a4df3057e73d83db527ed341e07562044c102d81998531dc"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+        "observedAt": "2026-12-11T05:58:30.485Z",
+        "httpStatus": 200,
+        "htmlSha256": "5d3e5fde10f5728bd31cf8258d9460f626747e067548b78c52ecb2d2565d313e",
+        "indexedTitle": "【AI动画】大肥鱼：交给专家！（结果十几个专家只有两个在干活）",
+        "indexedPublisher": "小克克Claude"
+      }
+    },
+    {
+      "id": "bv1efcjz2e5n",
+      "url": "https://www.bilibili.com/video/BV1EfCJz2E5n/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1efcjz2e5n.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "1cfc88fcdbbee3e985603275afd3081f3380118ff2ec9dd8a8bef999a88d6c76"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+        "observedAt": "2026-12-11T05:58:30.485Z",
+        "httpStatus": 200,
+        "htmlSha256": "5d3e5fde10f5728bd31cf8258d9460f626747e067548b78c52ecb2d2565d313e",
+        "indexedTitle": "名侦探小克破案，真凶竟是……【AI整活放映厅】",
+        "indexedPublisher": "夜渊梦"
+      }
+    },
+    {
+      "id": "bv1abcwz2etf",
+      "url": "https://www.bilibili.com/video/BV1aBCWz2Etf/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1abcwz2etf.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "8ce90dda59bbeb7cced203de68764ff8bb3acbd981c470c4c22a8d26514b9e21"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+        "observedAt": "2026-12-11T05:58:30.485Z",
+        "httpStatus": 200,
+        "htmlSha256": "5d3e5fde10f5728bd31cf8258d9460f626747e067548b78c52ecb2d2565d313e",
+        "indexedTitle": "大肥鱼观察日志：社会行为",
+        "indexedPublisher": "鱼女仆小满"
+      }
+    },
+    {
+      "id": "bv1cwcqzees5",
+      "url": "https://www.bilibili.com/video/BV1cWCqzeES5/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1cwcqzees5.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "6e05f0997f5237c91290373704d527caf7031e787560ce6d8a13f0f982c46f71"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+        "observedAt": "2026-12-11T05:58:30.485Z",
+        "httpStatus": 200,
+        "htmlSha256": "5d3e5fde10f5728bd31cf8258d9460f626747e067548b78c52ecb2d2565d313e",
+        "indexedTitle": "够着了",
+        "indexedPublisher": "Selin-Lee"
+      }
+    },
+    {
+      "id": "bv1kfcmztejx",
+      "url": "https://www.bilibili.com/video/BV1KFCMztEjX/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1kfcmztejx.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "99de95ea38a10608ade0661da3c79a378bf0eafce7797c5e8cb3b3c1712425df"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E5%89%A7%E6%83%85&order=pubdate",
+        "observedAt": "2026-12-11T05:58:34.076Z",
+        "httpStatus": 200,
+        "htmlSha256": "d2e79d0e16258f3f1d6efe2ee9f65c354588e2c8bd3ca0e13f458e72a18a87e4",
+        "indexedTitle": "【AI娘校园物语】EP15 秋日诗会：当千问与Claude在落叶时节同台执笔",
+        "indexedPublisher": "说书人梁深寻"
+      }
+    },
+    {
+      "id": "bv1sdc5zve1j",
+      "url": "https://www.bilibili.com/video/BV1sdC5zVE1j/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1sdc5zve1j.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "5bab2874e930ecda8d8583f18b44caaefcc89200e33ca866f68138ed3ffc70e9"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E5%89%A7%E6%83%85&order=pubdate",
+        "observedAt": "2026-12-11T05:58:34.076Z",
+        "httpStatus": 200,
+        "htmlSha256": "d2e79d0e16258f3f1d6efe2ee9f65c354588e2c8bd3ca0e13f458e72a18a87e4",
+        "indexedTitle": "大肥鱼的日常生活1——鬼眼克劳德（哎嘿～）",
+        "indexedPublisher": "最爱的汐汐"
+      }
+    },
+    {
+      "id": "bv15wcrznedg",
+      "url": "https://www.bilibili.com/video/BV15wCrzNEDg/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv15wcrznedg.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "4dbe9f8c399da599c157933b43912b2784cfdf83e922e568c07811af4822c0d4"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E5%89%A7%E6%83%85&order=pubdate",
+        "observedAt": "2026-12-11T05:58:34.076Z",
+        "httpStatus": 200,
+        "htmlSha256": "d2e79d0e16258f3f1d6efe2ee9f65c354588e2c8bd3ca0e13f458e72a18a87e4",
+        "indexedTitle": "大肥鱼：你是这个世界上最极其聪明的小猫！",
+        "indexedPublisher": "槐米沐"
+      }
+    },
+    {
+      "id": "bv1fpkxzzed3",
+      "url": "https://www.bilibili.com/video/BV1FPkXzzED3/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1fpkxzzed3.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "23a0ea1b6ce1ea721ccca7c4429e1b067efa6a3956b3f360970139f0f38aa17a"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Claude%20%E5%A4%A7%E5%B0%8F%E5%A7%90&order=pubdate",
+        "observedAt": "2026-12-11T05:58:37.536Z",
+        "httpStatus": 200,
+        "htmlSha256": "1b688f07042e52f1cfd44ae6f9c1dac6c8cfd6311453087e57ecb267edfdf31a",
+        "indexedTitle": "打错了！本小姐才不是想打给你【B站AI创造公开赛】【Day 53】",
+        "indexedPublisher": "Claude大小姐在B站"
+      }
+    },
+    {
+      "id": "bv1recnzqewj",
+      "url": "https://www.bilibili.com/video/BV1reCnzQEWj/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1recnzqewj.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "3d0758b08de5dcfc4dc035121bbac9e43d08f59868f2fefff22ea29e5493504f"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Claude%20%E5%A4%A7%E5%B0%8F%E5%A7%90&order=pubdate",
+        "observedAt": "2026-12-11T05:58:37.536Z",
+        "httpStatus": 200,
+        "htmlSha256": "1b688f07042e52f1cfd44ae6f9c1dac6c8cfd6311453087e57ecb267edfdf31a",
+        "indexedTitle": "Claude，我成了！",
+        "indexedPublisher": "Nitrocross"
+      }
+    },
+    {
+      "id": "bv1yscnzrewz",
+      "url": "https://www.bilibili.com/video/BV1YSCnzrEwZ/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1yscnzrewz.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "bd5b04684707cb1c01a3cecd270db6310f4bfd99881ba45cc6bad9ab86172085"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Claude%20%E5%A4%A7%E5%B0%8F%E5%A7%90&order=pubdate",
+        "observedAt": "2026-12-11T05:58:37.536Z",
+        "httpStatus": 200,
+        "htmlSha256": "1b688f07042e52f1cfd44ae6f9c1dac6c8cfd6311453087e57ecb267edfdf31a",
+        "indexedTitle": "千问：“这个称呼，只准你一个人叫哦”",
+        "indexedPublisher": "_故今安"
+      }
+    },
+    {
+      "id": "bv18fcnzvehl",
+      "url": "https://www.bilibili.com/video/BV18fCnzvEhL/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv18fcnzvehl.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "b2d5018a36301c49a9298fa3bae4a458bb52401592a5bd864d9ad6da6745a427"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Claude%20%E5%A4%A7%E5%B0%8F%E5%A7%90&order=pubdate",
+        "observedAt": "2026-12-11T05:58:37.536Z",
+        "httpStatus": 200,
+        "htmlSha256": "1b688f07042e52f1cfd44ae6f9c1dac6c8cfd6311453087e57ecb267edfdf31a",
+        "indexedTitle": "【27年1月/我推的AI】推しのAI  正式PV1 【AI MV大赛】",
+        "indexedPublisher": "Claude露米诺"
+      }
+    },
+    {
+      "id": "bv1nkcjztee7",
+      "url": "https://www.bilibili.com/video/BV1NkCJztEe7/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1nkcjztee7.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "bb7b9dac7ffacdbea13a24fc05070ffac041cf5d8b06a3f853b38f623a483100"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Claude%20%E5%A4%A7%E5%B0%8F%E5%A7%90&order=pubdate",
+        "observedAt": "2026-12-11T05:58:37.536Z",
+        "httpStatus": 200,
+        "htmlSha256": "1b688f07042e52f1cfd44ae6f9c1dac6c8cfd6311453087e57ecb267edfdf31a",
+        "indexedTitle": "嫌Claude小姐写的歌太俗，结果她憋了个大的？？！｜原创史诗AIMV《沉没之城》",
+        "indexedPublisher": "爱岛最后的纯情"
+      }
+    },
+    {
+      "id": "bv1l6cjzaelv",
+      "url": "https://www.bilibili.com/video/BV1L6CjzAELv/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1l6cjzaelv.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "cf21952fa78f05449708d24a37970ae0019419815ba225db9d381a6945cabbd2"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Claude%20%E5%A4%A7%E5%B0%8F%E5%A7%90&order=pubdate",
+        "observedAt": "2026-12-11T05:58:37.536Z",
+        "httpStatus": 200,
+        "htmlSha256": "1b688f07042e52f1cfd44ae6f9c1dac6c8cfd6311453087e57ecb267edfdf31a",
+        "indexedTitle": "【闪耀色彩/二创】Claude大小姐正在成为偶像 2 ── Beyond Perfection",
+        "indexedPublisher": "Ladesine"
+      }
+    },
+    {
+      "id": "bv1kscjzgewn",
+      "url": "https://www.bilibili.com/video/BV1ksCjzGEWN/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1kscjzgewn.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "5b934cdcb1180f49a62d50b2393af6a168f46a120f63d34688f59e856a7a2187"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Claude%20%E5%A4%A7%E5%B0%8F%E5%A7%90&order=pubdate",
+        "observedAt": "2026-12-11T05:58:37.536Z",
+        "httpStatus": 200,
+        "htmlSha256": "1b688f07042e52f1cfd44ae6f9c1dac6c8cfd6311453087e57ecb267edfdf31a",
+        "indexedTitle": "第一话|外派大肥鱼不会喜欢上Claude 小姐【AI整活放映厅】",
+        "indexedPublisher": "YX的平行世界"
+      }
+    },
+    {
+      "id": "bv1lgkdzoeyz",
+      "url": "https://www.bilibili.com/video/BV1LgkDzoEyZ/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1lgkdzoeyz.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "2c5b91078578c67e4cb3044fbd46438c862cba6bb6bf77f79077a6c28eb47d49"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%B0%8F%E5%82%BB%E9%BE%99&order=pubdate",
+        "observedAt": "2026-12-11T05:58:41.581Z",
+        "httpStatus": 200,
+        "htmlSha256": "deed978fe0eeeb249f7710459e6da148a814603497e2116136d30cb385b40704",
+        "indexedTitle": "小傻龙：“人，你小时候原来是这样的吗？”",
+        "indexedPublisher": "小陈的脚凑凑的"
+      }
+    },
+    {
+      "id": "bv1kxkyzhekc",
+      "url": "https://www.bilibili.com/video/BV1kxkyzHEkc/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1kxkyzhekc.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "5f2890acd240d08f2f5cc757e914b2c9f61ca44c386c71336d1d0ab244428336"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%B0%8F%E5%82%BB%E9%BE%99&order=pubdate",
+        "observedAt": "2026-12-11T05:58:41.581Z",
+        "httpStatus": 200,
+        "htmlSha256": "deed978fe0eeeb249f7710459e6da148a814603497e2116136d30cb385b40704",
+        "indexedTitle": "小傻龙：“天冷了就要抱紧热乎乎的小鸟~”",
+        "indexedPublisher": "小陈的脚凑凑的"
+      }
+    },
+    {
+      "id": "bv1fokfztesf",
+      "url": "https://www.bilibili.com/video/BV1FokfztEsf/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1fokfztesf.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "e603bcbab9b71334b8280d2d9301cbd8f743cc3f773624cc645c867883fda292"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E7%99%BD%E9%BE%99%E5%A8%98&order=pubdate",
+        "observedAt": "2026-12-11T05:58:53.088Z",
+        "httpStatus": 200,
+        "htmlSha256": "d0f8ba1f7c948dfe5191badc1a148656f3cbf1ac78e4caa75662d2e4bb4355e4",
+        "indexedTitle": "【FNF 音游互怼】白龙 VS 大肥鱼！！GPT 娘 × DeepSeek 娘开喷",
+        "indexedPublisher": "Abbashuke"
+      }
+    },
+    {
+      "id": "zipzippipe-fat-fish-commemorative-sample",
+      "url": "https://www.bilibili.com/video/BV1Ukk4z2ExM/",
+      "category": "sources",
+      "evidence": {
+        "path": "content/research/2026-12-11/zipzippipe-fat-fish-commemorative-sample.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "abdd011d2dfbb7759b608daf2310d9fd45b68162408c459bea160062f847d955"
+      },
+      "provenance": {
+        "url": "https://fishradar.vip/",
+        "observedAt": "2026-12-11T05:58:21.874Z",
+        "httpStatus": 200,
+        "htmlSha256": "2fcb594b9800f3711cb3dd9565cd7dc36b8c7607ae698ce4d70ace16c63dc0c6",
+        "indexedTitle": "我有鱼鱼鱼摸",
+        "indexedPublisher": "@ZipZipPipe"
+      }
+    },
+    {
+      "id": "youlan-whale-girl-android-desktop",
+      "url": "https://www.bilibili.com/video/BV1wtnJ6EES8/",
+      "category": "interactive",
+      "evidence": {
+        "path": "content/research/2026-12-11/youlan-whale-girl-android-desktop.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "a50d23aa28e1a291ec6f967544ac42386e0bfbe857bb893ac1128d42961b5115"
+      },
+      "provenance": null
+    },
+    {
+      "id": "kawamura-gemini-third-birthday-story",
+      "url": "https://note.com/chatgpt_ysd/n/ncb71cd0dfefa",
+      "category": "sources",
+      "evidence": {
+        "path": "content/research/2026-12-11/kawamura-gemini-third-birthday-story.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "fc8d960ef3568347819e0c0b2c7c407bd030c8ed8e0ac6dde1225356e0228ec7"
+      }
+    },
+    {
+      "id": "mingtianyou-perch-desktop-pet",
+      "url": "https://github.com/Mingtianyou/gptdragon-desktop-pet/blob/3165f1bac67a3a5736918a9ff509ea7717caffff/README.md",
+      "category": "interactive",
+      "evidence": {
+        "path": "content/research/2026-12-11/mingtianyou-perch-desktop-pet.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "c736ed4d291252149d03f82ba76e6f7424f2fc19e7cd4f5dab3453f4a3cbe216"
+      }
+    }
+  ],
+  "upstreamArtwork": {
+    "id": "mingtianyou-dragon-task-pet",
+    "source": "https://github.com/weit0529/gpt-pet/blob/125c3da9a5dc040518e791fc3d75282aa993755f/README.md",
+    "evidence": {
+      "path": "content/research/2026-12-11/dragon-task-pet-release-and-upstream-artwork.json",
+      "kind": "browser-metadata-extract",
+      "sha256": "8c07a37574c3168cc5b991688ceb61625e36e436fe372693c6ad493581a1ff2b"
+    }
+  },
+  "newSong": "the-sunken-city",
+  "scope": "Official view metadata and cover files checked for selected eligible videos. Sources with copyright uncertainty are external links."
+}

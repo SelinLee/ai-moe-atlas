@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1idkazVEyy/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:00:35.792Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1idkazVEyy",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1idkazVEyy",
+    "title": "大肥鱼vs扫地机",
+    "owner": {
+      "name": "哦鲸鲸日常",
+      "mid": 238606023
+    },
+    "pubdate": 1796442923,
+    "duration": 31
+  },
+  "discovery": {
+    "url": "https://fishradar.vip/",
+    "observedAt": "2026-12-11T05:58:21.874Z",
+    "httpStatus": 200,
+    "htmlSha256": "2fcb594b9800f3711cb3dd9565cd7dc36b8c7607ae698ce4d70ace16c63dc0c6",
+    "indexedTitle": "大肥鱼vs扫地机",
+    "indexedPublisher": "@哦鲸鲸日常"
+  },
+  "sourceSha256": "c9517774985a92d92a48d096b054acdcc2f74184f2ae1047776fbc1632a9fcc8",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/d88d9514808bd48c27df846f1072abc4a2d93407.jpg",
+    "observedAt": "2026-12-11T06:00:36.535Z",
+    "httpStatus": 200,
+    "width": 1068,
+    "height": 601,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 95403,
+    "sha256": "f58eed1b069f2fefc6b18a523a86cd9ba1b761b0be2ecd67b70c633145d71c7e"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

@@ -1,0 +1,58 @@
+{
+  "url": "https://www.bilibili.com/video/BV1ZTCizxEPs/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:00:19.365Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ZTCizxEPs",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1ZTCizxEPs",
+    "title": "你就是怕我好起来【AI整活放映厅】",
+    "owner": {
+      "name": "冬冰",
+      "mid": 44748304
+    },
+    "pubdate": 1796812804,
+    "duration": 190
+  },
+  "discovery": {
+    "url": "https://fishradar.vip/",
+    "observedAt": "2026-12-11T05:58:21.874Z",
+    "httpStatus": 200,
+    "htmlSha256": "2fcb594b9800f3711cb3dd9565cd7dc36b8c7607ae698ce4d70ace16c63dc0c6",
+    "indexedTitle": "你就是怕我好起来【AI整活放映厅】",
+    "indexedPublisher": "@冬冰"
+  },
+  "sourceSha256": "31fbbe86ca8ba00db894cce8b5fde80614cec6a43e3c245e4de4a43ff2aad21b",
+  "descriptionSha256": "58b751ef2adcd4875703b15864a195258389a7302150f67da4c3def99ca9e9a2",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    },
+    {
+      "publisherId": 23315338,
+      "name": "这个刀子真甜"
+    },
+    {
+      "publisherId": 4456176,
+      "name": "上善无形"
+    },
+    {
+      "publisherId": 38731235,
+      "name": "沉默寡言佰佰佰"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/65afbbd93200a94194fa9bd3e5480f7af5b89bf4.jpg",
+    "observedAt": "2026-12-11T06:00:21.385Z",
+    "httpStatus": 200,
+    "width": 1442,
+    "height": 811,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 163994,
+    "sha256": "bd2702e3feb4c9a4f67bc4f3b91a9fc709e57a600cc4b34c7c349f9805afd7be"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

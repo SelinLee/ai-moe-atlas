@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV12ykfzvEpZ/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:00:23.446Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV12ykfzvEpZ",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV12ykfzvEpZ",
+    "title": "大肥鱼观察日志：交流沟通",
+    "owner": {
+      "name": "鱼女仆小满",
+      "mid": 3747574481685179
+    },
+    "pubdate": 1796703685,
+    "duration": 31
+  },
+  "discovery": {
+    "url": "https://fishradar.vip/",
+    "observedAt": "2026-12-11T05:58:21.874Z",
+    "httpStatus": 200,
+    "htmlSha256": "2fcb594b9800f3711cb3dd9565cd7dc36b8c7607ae698ce4d70ace16c63dc0c6",
+    "indexedTitle": "大肥鱼观察日志：交流沟通",
+    "indexedPublisher": "@鱼女仆小满"
+  },
+  "sourceSha256": "ff317ba3ffdb8fb8abcca5811612cea45632ec0f9f07121d1fc30173028bf73c",
+  "descriptionSha256": "cc6f51f9082056499070de60d3a35c055cec6666aa91cd50938d4360c8ee63b1",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/3695845464dfd8924e3806e1c84129630fb86c59.jpg",
+    "observedAt": "2026-12-11T06:00:25.913Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 352157,
+    "sha256": "6a38380e469b5f564e970823233001ac7d0e1174545b4a24b75891130ce8b648"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

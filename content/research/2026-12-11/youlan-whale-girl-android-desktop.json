@@ -1,0 +1,49 @@
+{
+  "url": "https://www.bilibili.com/video/BV1wtnJ6EES8/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T05:53:29.142Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wtnJ6EES8",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1wtnJ6EES8",
+    "title": "《我把鲸鱼娘养在了手机桌面上》",
+    "owner": {
+      "name": "幽兰若雨大肥鱼桌宠",
+      "mid": 1359051012
+    },
+    "pubdate": 1792409625,
+    "duration": 140
+  },
+  "sourceSha256": "84adb0f6fdf88635fe8f335948ff4b3f22add34e71770adeff5aaa6c682d4a6f",
+  "descriptionSha256": "8e8d5db1d0b97efbb128ed13e0bf75704ee629e37b56a592a95f6fbdd9d27398",
+  "verifiedPublicReferences": [
+    {
+      "role": "declared-upstream",
+      "title": "Pal AI Lab · Coopanion",
+      "url": "https://github.com/Pal-AI-Lab/Coopanion"
+    },
+    {
+      "role": "declared-upstream",
+      "title": "PC2005-cloud · dsh-pet",
+      "url": "https://github.com/PC2005-cloud/dsh-pet"
+    },
+    {
+      "role": "declared-upstream",
+      "title": "MeteorNOX · DeepSeek Balance Whale Widget",
+      "url": "https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/642c9ff5f3152ec5899b3e4e1e356deb9820d5bf.jpg",
+    "observedAt": "2026-12-11T05:53:32.312Z",
+    "httpStatus": 200,
+    "width": 606,
+    "height": 454,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 21678,
+    "sha256": "3b9112f6bc651ff4b3ef022c0380b068c2aacf392731a025177fb08a278888a7"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

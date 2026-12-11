@@ -1,0 +1,46 @@
+{
+  "url": "https://www.bilibili.com/video/BV1reCnzQEWj/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:00:57.083Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1reCnzQEWj",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1reCnzQEWj",
+    "title": "Claude，我成了！",
+    "owner": {
+      "name": "Nitrocross",
+      "mid": 220828351
+    },
+    "pubdate": 1796925998,
+    "duration": 95
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%20%E5%A4%A7%E5%B0%8F%E5%A7%90&order=pubdate",
+    "observedAt": "2026-12-11T05:58:37.536Z",
+    "httpStatus": 200,
+    "htmlSha256": "1b688f07042e52f1cfd44ae6f9c1dac6c8cfd6311453087e57ecb267edfdf31a",
+    "indexedTitle": "Claude，我成了！",
+    "indexedPublisher": "Nitrocross"
+  },
+  "sourceSha256": "7bbbe3df024a815c6ad2bda6527d99635eec685361f4a375ada6b26dda6fc67b",
+  "descriptionSha256": "24dc9139cd6f3e0cf6939c76a803865869fdd901aec8c6040e6565d39b5022ce",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/e97f95069bf0326a6416446e98a5d73ef4484920.jpg",
+    "observedAt": "2026-12-11T06:00:58.856Z",
+    "httpStatus": 200,
+    "width": 1584,
+    "height": 891,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 237908,
+    "sha256": "9433d29a6ea17a5966f55a88083d779072e3dedcd1fcce294fca68d9cdb0372f"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

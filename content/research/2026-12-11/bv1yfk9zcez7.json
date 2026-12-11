@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1YFk9zcEZ7/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:00:23.445Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YFk9zcEZ7",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1YFk9zcEZ7",
+    "title": "第100次离家出走的大肥鱼",
+    "owner": {
+      "name": "是余声",
+      "mid": 1930895776
+    },
+    "pubdate": 1796694300,
+    "duration": 156
+  },
+  "discovery": {
+    "url": "https://fishradar.vip/",
+    "observedAt": "2026-12-11T05:58:21.874Z",
+    "httpStatus": 200,
+    "htmlSha256": "2fcb594b9800f3711cb3dd9565cd7dc36b8c7607ae698ce4d70ace16c63dc0c6",
+    "indexedTitle": "第100次离家出走的大肥鱼",
+    "indexedPublisher": "@是余声"
+  },
+  "sourceSha256": "0e02edf27e92f749f6f9c410f8f963e4bbc5af0bcb5259275008e9ed1980df3a",
+  "descriptionSha256": "5ca346cef221b61ca0764b01dffaf65c3775f9a0f9fa68721b7913d5e2ddc5ad",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/2c70b30434b423a9ed0a8c432e732c3b81ede4b8.jpg",
+    "observedAt": "2026-12-11T06:00:24.003Z",
+    "httpStatus": 200,
+    "width": 1681,
+    "height": 945,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 91069,
+    "sha256": "1eea4766a38d99121f56c6d314b79aabdd491e914ecee23f770512782e841115"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1cGksz8EyD/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T06:00:30.526Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1cGksz8EyD",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1cGksz8EyD",
+    "title": "哦鲸鲸之舞-但是橘幼鲸和克劳德",
+    "owner": {
+      "name": "大肥鱼报",
+      "mid": 508472778
+    },
+    "pubdate": 1796443200,
+    "duration": 16
+  },
+  "discovery": {
+    "url": "https://fishradar.vip/",
+    "observedAt": "2026-12-11T05:58:21.874Z",
+    "httpStatus": 200,
+    "htmlSha256": "2fcb594b9800f3711cb3dd9565cd7dc36b8c7607ae698ce4d70ace16c63dc0c6",
+    "indexedTitle": "哦鲸鲸之舞-但是橘幼鲸和克劳德",
+    "indexedPublisher": "@大肥鱼报"
+  },
+  "sourceSha256": "997ec13e9f09dd513c5838adc469a2dd02e2b0cc0f865b910b5d5e4dbdeb2b5b",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/1e24a5df18f389174c4951e700f460f863e7b2c6.jpg",
+    "observedAt": "2026-12-11T06:00:30.889Z",
+    "httpStatus": 200,
+    "width": 1250,
+    "height": 703,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 105243,
+    "sha256": "7c436352a2dcdc53c7babd762dcb393426e5e29bc9049b945e05c5e5f78709e2"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}
