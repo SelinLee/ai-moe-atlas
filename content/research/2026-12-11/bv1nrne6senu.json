@@ -1,0 +1,47 @@
+{
+  "url": "https://www.bilibili.com/video/BV1NrnE6SEnU/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:58:55.956Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1NrnE6SEnU",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1NrnE6SEnU",
+    "title": "【大肥鱼×Claude】夕日坂｜我恋上了这份平淡的幸福",
+    "owner": {
+      "name": "无名二憨",
+      "mid": 348837343
+    },
+    "pubdate": 1792383486,
+    "duration": 131
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20Claude%20GPT%20%E8%A7%92%E8%89%B2PV&order=pubdate",
+    "observedAt": "2026-12-11T09:57:20.786Z",
+    "httpStatus": 200,
+    "htmlSha256": "515c6e2efb868f4130e8baee7b9803f01d462622dc0570e52eecced6cc9d7e6f",
+    "indexedTitle": "【大肥鱼×Claude】夕日坂｜我恋上了这份平淡的幸福",
+    "indexedPublisher": "无名二憨"
+  },
+  "sourceSha256": "14bc123e1617135f61e775de9a8f92e218210fe60284474abdb56dd1deba07de",
+  "descriptionSha256": "f63d2935e7a7e04b896b559fa8eeeca09e50bf33edf62c977f921655ffda3b70",
+  "verifiedPublicReferences": [
+    {
+      "role": "original-song",
+      "title": "doriko feat. 初音ミク · 夕日坂",
+      "url": "https://www.nicovideo.jp/watch/sm2736134"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/b1ef725e1882cf911fc12d38e9d9e17ff1a3c609.jpg",
+    "observedAt": "2026-12-11T09:58:56.905Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 340676,
+    "sha256": "56f44d37e329a5b669cb7a5bb5df731146331cba1f5c10b79eb838be87a3862e"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

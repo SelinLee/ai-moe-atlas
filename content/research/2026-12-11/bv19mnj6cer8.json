@@ -1,0 +1,46 @@
+{
+  "url": "https://www.bilibili.com/video/BV19MnJ6cEr8/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:58:58.775Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV19MnJ6cEr8",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV19MnJ6cEr8",
+    "title": "《肥鱼：深度求索》大肥鱼角色PV——「宇宙有肥鱼」",
+    "owner": {
+      "name": "方法放寒假",
+      "mid": 1833082
+    },
+    "pubdate": 1792378993,
+    "duration": 150
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20Claude%20GPT%20%E8%A7%92%E8%89%B2PV&order=pubdate",
+    "observedAt": "2026-12-11T09:57:20.786Z",
+    "httpStatus": 200,
+    "htmlSha256": "515c6e2efb868f4130e8baee7b9803f01d462622dc0570e52eecced6cc9d7e6f",
+    "indexedTitle": "《肥鱼：深度求索》大肥鱼角色PV——「宇宙有肥鱼」",
+    "indexedPublisher": "方法放寒假"
+  },
+  "sourceSha256": "0186596e1390724f7e74dceb23d55f8720a8ff765cf559a6d0240924776d4791",
+  "descriptionSha256": "cf0713f0f9fa8cd463b3c3f71e6fd9146466d26e2e9aa1cd2ec4940118bc90f6",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 4456176,
+      "name": "上善无形"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/6f491921f9c7e58871cc463d40e0cdd3173a294f.jpg",
+    "observedAt": "2026-12-11T09:58:59.161Z",
+    "httpStatus": 200,
+    "width": 1200,
+    "height": 675,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 121473,
+    "sha256": "39be82f895854e12dce1829c4bd42f8ab4c6092bc26862ff8c181394db6af231"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

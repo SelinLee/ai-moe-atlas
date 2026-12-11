@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Zy1xzTE9V/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:58:53.274Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Zy1xzTE9V",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1Zy1xzTE9V",
+    "title": "【AI娘在大学】1~4集合集篇",
+    "owner": {
+      "name": "互联网即现实",
+      "mid": 11647303
+    },
+    "pubdate": 1795774172,
+    "duration": 376
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E5%A4%A7%E5%AD%A6%E6%A0%A1%E5%9B%AD%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T09:57:16.393Z",
+    "httpStatus": 200,
+    "htmlSha256": "673f87f1af4deddb7b7c51a31aca9e0c284fd19b378e1c2ee546fb355e1220b6",
+    "indexedTitle": "【AI娘在大学】1~4集合集篇",
+    "indexedPublisher": "互联网即现实"
+  },
+  "sourceSha256": "68455b7bb1114ab492da4be1dcc4fd7367814d912e914eb136da113fa68f9ebb",
+  "descriptionSha256": "9f04bc8e1d1518e05f088618ed54c3d0c1739b400f39c3036599daddeb90d96e",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/035e965b19077705d04ef389af061082322c2a82.jpg",
+    "observedAt": "2026-12-11T09:58:53.677Z",
+    "httpStatus": 200,
+    "width": 1672,
+    "height": 940,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 360682,
+    "sha256": "8b968be784358afd7c56964e02c662feaf31a625a76d5b3df6c7870e1c9f9b7a"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

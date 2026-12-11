@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "publication": "https://github.com/easychen/jing-chan-os/blob/ecb3c8fc6f3c1b4f347d8a62979df9fb3bcf19ba/README.md",
+  "earlierEvidence": {
+    "path": "content/research/2026-12-11/easychen-jing-chan-os.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "caf7f845a5ad9e761d80f44dcb5d373cfe63d15e95fdf268b58d7171458e2b35"
+  },
+  "document": {
+    "path": "README.md",
+    "url": "https://github.com/easychen/jing-chan-os/blob/ecb3c8fc6f3c1b4f347d8a62979df9fb3bcf19ba/README.md",
+    "rawUrl": "https://raw.githubusercontent.com/easychen/jing-chan-os/ecb3c8fc6f3c1b4f347d8a62979df9fb3bcf19ba/README.md",
+    "commit": "ecb3c8fc6f3c1b4f347d8a62979df9fb3bcf19ba",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-11T09:58:00.313Z",
+    "sourceSha256": "502bbaf885b7b6d627d3977539c9e7fbd55d23f1a8dc5d55ba97894d23f6eb4d",
+    "gitBlobSha": "da37e1f1fd042e18a44753d0530cb3d2b886abc4",
+    "bytes": 11161,
+    "sha256": "502bbaf885b7b6d627d3977539c9e7fbd55d23f1a8dc5d55ba97894d23f6eb4d"
+  },
+  "declaration": {
+    "line": 22,
+    "text": "<img src=\"./docs/screenshots/hero-desktop.jpg\" alt=\"DeepSeek Harness 桌面 + 小鲸同学悬浮虚拟手机\" width=\"92%\" />"
+  },
+  "image": {
+    "path": "docs/screenshots/hero-desktop.jpg",
+    "url": "https://github.com/easychen/jing-chan-os/blob/ecb3c8fc6f3c1b4f347d8a62979df9fb3bcf19ba/docs/screenshots/hero-desktop.jpg",
+    "rawUrl": "https://raw.githubusercontent.com/easychen/jing-chan-os/ecb3c8fc6f3c1b4f347d8a62979df9fb3bcf19ba/docs/screenshots/hero-desktop.jpg",
+    "commit": "ecb3c8fc6f3c1b4f347d8a62979df9fb3bcf19ba",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-11T09:58:00.740Z",
+    "sourceSha256": "08ba1c1d4618e6c6d89f4e2dd4df4dfa54dc00933a52e6508fb3e31409d19a9a",
+    "gitBlobSha": "4b195a928691f21e9ba12bddc049b337cd56eec5",
+    "bytes": 150909,
+    "width": 1600,
+    "height": 1000,
+    "format": "jpeg"
+  }
+}

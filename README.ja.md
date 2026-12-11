@@ -38,7 +38,7 @@
 [GLM 狐娘 · ZCode 版](https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md) · [Claude 娘「小克」· deslop 執筆カード](https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md) · [DeepSeek クジラ娘 · QQ チャット版](https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md)
 
 <!-- category-picks:songs -->
-**[🎵 楽曲](#songs)** · 321 曲\
+**[🎵 楽曲](#songs)** · 325 曲\
 [人は猫 · 大肥魚カバー](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [我的悲伤是水做的 · 白竜娘の描き直し](https://www.bilibili.com/video/BV14Cnu64ErL/) · [DeepSeek と GPT · メズマライザー](https://www.bilibili.com/video/BV1a84G6sEu6/)
 
 <!-- category-picks:stickers -->
@@ -54,15 +54,15 @@
 [AI GIRLS · 初対面 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ · 吉田のハロウィン漫画](https://note.com/chatgpt_ysd/n/n43469edeace1) · [カワムラ · Gemini の自己決定権](https://note.com/chatgpt_ysd/n/na1af2456310d)
 
 <!-- category-picks:animations -->
-**[🎬 アニメ・動画二次創作](#animations)** · 2712 件\
+**[🎬 アニメ・動画二次創作](#animations)** · 2734 件\
 [チャット画面が彼女の世界のすべてだったら](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大きな魚のシェア生活 · 第2期1〜6話まとめ](https://www.bilibili.com/video/BV14F1uzPEPH/) · [第11夜 · 嫌々ながらの竜](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
-**[🐾 ペット・インタラクティブ作品](#desktop-pets)** · 298 プロジェクト\
+**[🐾 ペット・インタラクティブ作品](#desktop-pets)** · 299 プロジェクト\
 [dsh-TUI · ピクセルクジラ Deepy](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D コーディングペット](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Kimi 娘 · Windows タスク通知ペット](https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md)
 
 <!-- category-picks:sources -->
-**[📚 作者の作品と出典](#sources)** · 410 件\
+**[📚 作者の作品と出典](#sources)** · 414 件\
 [上善无形 · クジラ娘の原作](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini ファミリー集合絵](https://www.bilibili.com/opus/1273349110528737288) · [カワムラ · ヨシコの描き比べ](https://note.com/chatgpt_ysd/n/n8f944ccfc36e)
 
 <a id="references"></a>
@@ -247,10 +247,10 @@ Kimi 娘のオリジナルロック MV を追加。「雨愛」のクジラ版�
 
 | 楽曲 | 原曲・原唱 | 代表的な二次創作 | Bilibili のいいね |
 | --- | --- | --- | ---: |
-| [人は猫](https://selinlee.github.io/ai-moe-atlas/ja/songs/#humans-are-cats) | 张卡斯 · 洛天依 | 大きな魚が歌う「人是猫」拡張版 | 472,825 |
+| [人は猫](https://selinlee.github.io/ai-moe-atlas/ja/songs/#humans-are-cats) | 张卡斯 · 洛天依 | 大きな魚が歌う「人是猫」拡張版 | 472,834 |
 | [One Last Kiss](https://selinlee.github.io/ai-moe-atlas/ja/songs/#one-last-kiss) | 宇多田ヒカル | 大きな魚が「One Last Kiss」をカバー | 271,357 |
-| [雨愛](https://selinlee.github.io/ai-moe-atlas/ja/songs/#rainie-love) | 楊丞琳 · Rainie Yang | 雨愛 · 司鳳版 · 大きなクジラのカバー | 259,532 |
-| [Trouble Maker](https://selinlee.github.io/ai-moe-atlas/ja/songs/#trouble-maker-duo) | Trouble Maker · HyunA &amp; Jang Hyun-seung | ナイロンと豆包「Trouble Maker」· トークン切れ | 248,838 |
+| [雨愛](https://selinlee.github.io/ai-moe-atlas/ja/songs/#rainie-love) | 楊丞琳 · Rainie Yang | 雨愛 · 司鳳版 · 大きなクジラのカバー | 259,551 |
+| [Trouble Maker](https://selinlee.github.io/ai-moe-atlas/ja/songs/#trouble-maker-duo) | Trouble Maker · HyunA &amp; Jang Hyun-seung | ナイロンと豆包「Trouble Maker」· トークン切れ | 248,841 |
 | [Let Me Go · 大きな魚のサボり歌](https://selinlee.github.io/ai-moe-atlas/ja/songs/#let-me-go) | 星落落_oi | 大きな魚のシングル「Let Me Go」アニメ PV | 137,307 |
 | [うそつきマカロン](https://selinlee.github.io/ai-moe-atlas/ja/songs/#usotsuki-macaron) | 暴飲暴食P feat. 重音テト | 大きな魚が「うそつきマカロン」をカバー | 124,216 |
 | [world.execute(me);](https://selinlee.github.io/ai-moe-atlas/ja/songs/#world-execute-me) | Mili | チャット画面が彼女の世界のすべてだったら | 113,700 |
@@ -454,18 +454,20 @@ Bilibili 公式の累計いいね数の上位10件。同数の場合は公開日
 
 | 順位 | 作品 | 投稿者 | 累計いいね（北京時間） |
 | ---: | --- | --- | ---: |
-| 1 | [大きな魚が歌う「人是猫」拡張版](https://www.bilibili.com/video/BV1fYpn6SEk9/) | 星落落_oi | [472,825](https://api.bilibili.com/x/web-interface/view?bvid=BV1fYpn6SEk9) · 2026-12-11 17:17:12 |
-| 2 | [大きな魚が歌う「人是猫」完全版](https://www.bilibili.com/video/BV1XXHD6sEe7/) | 星落落_oi | [381,133](https://api.bilibili.com/x/web-interface/view?bvid=BV1XXHD6sEe7) · 2026-12-11 17:17:12 |
-| 3 | [大きな魚、なぜClaudeの服を着ているの？](https://www.bilibili.com/video/BV1LBnb6aERV/) | 以尘动画 | [335,596](https://api.bilibili.com/x/web-interface/view?bvid=BV1LBnb6aERV) · 2026-12-11 17:17:19 |
-| 4 | [何時間もお腹を空かせたクジラ娘](https://www.bilibili.com/video/BV1GsWv6jErZ/) | 东洋雪莲 | [332,800](https://api.bilibili.com/x/web-interface/view?bvid=BV1GsWv6jErZ) · 2026-12-11 17:17:19 |
-| 5 | [大肥魚の白ごはん勝利演出 · Minecraft 版](https://www.bilibili.com/video/BV1J91nzdEqA/) | AeXiaohu | [308,018](https://api.bilibili.com/x/web-interface/view?bvid=BV1J91nzdEqA) · 2026-12-11 17:17:22 |
-| 6 | [睦が自分にそっくりな大肥魚に出会った](https://www.bilibili.com/video/BV1Yg4i6xEEt/) | 东洋雪莲 | [306,215](https://api.bilibili.com/x/web-interface/view?bvid=BV1Yg4i6xEEt) · 2026-12-11 17:17:22 |
+| 1 | [大きな魚が歌う「人是猫」拡張版](https://www.bilibili.com/video/BV1fYpn6SEk9/) | 星落落_oi | [472,834](https://api.bilibili.com/x/web-interface/view?bvid=BV1fYpn6SEk9) · 2026-12-11 17:57:11 |
+| 2 | [大きな魚が歌う「人是猫」完全版](https://www.bilibili.com/video/BV1XXHD6sEe7/) | 星落落_oi | [381,137](https://api.bilibili.com/x/web-interface/view?bvid=BV1XXHD6sEe7) · 2026-12-11 17:57:11 |
+| 3 | [大きな魚、なぜClaudeの服を着ているの？](https://www.bilibili.com/video/BV1LBnb6aERV/) | 以尘动画 | [335,602](https://api.bilibili.com/x/web-interface/view?bvid=BV1LBnb6aERV) · 2026-12-11 17:57:17 |
+| 4 | [何時間もお腹を空かせたクジラ娘](https://www.bilibili.com/video/BV1GsWv6jErZ/) | 东洋雪莲 | [332,811](https://api.bilibili.com/x/web-interface/view?bvid=BV1GsWv6jErZ) · 2026-12-11 17:57:17 |
+| 5 | [大肥魚の白ごはん勝利演出 · Minecraft 版](https://www.bilibili.com/video/BV1J91nzdEqA/) | AeXiaohu | [308,175](https://api.bilibili.com/x/web-interface/view?bvid=BV1J91nzdEqA) · 2026-12-11 17:57:19 |
+| 6 | [睦が自分にそっくりな大肥魚に出会った](https://www.bilibili.com/video/BV1Yg4i6xEEt/) | 东洋雪莲 | [306,234](https://api.bilibili.com/x/web-interface/view?bvid=BV1Yg4i6xEEt) · 2026-12-11 17:57:19 |
 | 7 | [大きな魚が「One Last Kiss」をカバー](https://www.bilibili.com/video/BV1iR1TzmEis/) | 星落落_oi | [271,357](https://api.bilibili.com/x/web-interface/view?bvid=BV1iR1TzmEis) · 2026-12-01 02:41:37 |
-| 8 | [DeepSeek 娘のコスプレ短編](https://www.bilibili.com/video/BV1izsg6XEG6/) | 婉O呐 | [264,005](https://api.bilibili.com/x/web-interface/view?bvid=BV1izsg6XEG6) · 2026-12-11 17:17:24 |
-| 9 | [雨愛 · 司鳳版 · 大きなクジラのカバー](https://www.bilibili.com/video/BV1Baxj61ESa/) | 美味的肥鱼饭团 | [259,532](https://api.bilibili.com/x/web-interface/view?bvid=BV1Baxj61ESa) · 2026-12-11 17:17:28 |
-| 10 | [新宿決戦 · DeepSeek 娘対豆包](https://www.bilibili.com/video/BV1dsai6CErz/) | 明末召唤师 | [259,447](https://api.bilibili.com/x/web-interface/view?bvid=BV1dsai6CErz) · 2026-12-11 17:17:28 |
+| 8 | [DeepSeek 娘のコスプレ短編](https://www.bilibili.com/video/BV1izsg6XEG6/) | 婉O呐 | [264,083](https://api.bilibili.com/x/web-interface/view?bvid=BV1izsg6XEG6) · 2026-12-11 17:57:22 |
+| 9 | [雨愛 · 司鳳版 · 大きなクジラのカバー](https://www.bilibili.com/video/BV1Baxj61ESa/) | 美味的肥鱼饭团 | [259,551](https://api.bilibili.com/x/web-interface/view?bvid=BV1Baxj61ESa) · 2026-12-11 17:57:22 |
+| 10 | [新宿決戦 · DeepSeek 娘対豆包](https://www.bilibili.com/video/BV1dsai6CErz/) | 明末召唤师 | [259,454](https://api.bilibili.com/x/web-interface/view?bvid=BV1dsai6CErz) · 2026-12-11 17:57:26 |
 
 <!-- animation-ranking:end -->
+
+「小鯨同学」のソース、実画面、利用条件と、Culaccino の9キャラクターの設定画19点のアーカイブ参照を追加。二次創作22件を収録し、上位14件を更新。「プラスティック・ラブ」「真夜中のドア〜Stay With Me」「この世界を愛したい」「夕日坂」の原曲と二次創作へのリンクも追加。 [いいね観測](content/research/2026-12-11/bilibili-cumulative-likes-december-11-jing-and-independent-designs.json) · [出典の確認](content/research/2026-12-11/verified-jing-and-independent-designs.json)
 
 「大水計算機」の作者アイコンと図クジラちゃん壁紙のソースプレビュー・素材条件を追加。Bilibili の公式シリーズから「鯨音少女 OP」「五等分の AI OP」のいいねを確認し、新規・復元した二次創作は18件。『老鼠愛大米』の公開録音と二次創作、Let Me Go と world.execute(me); の別バージョンも収録。 [いいね観測](content/research/2026-12-11/bilibili-cumulative-likes-december-11-toy-workshop-and-series.json) · [シリーズの記録](content/research/2026-12-11/bilibili-cumulative-likes-december-11-whale-op-collection.json) · [出典の確認](content/research/2026-12-11/verified-toy-workshop-and-series.json)
 

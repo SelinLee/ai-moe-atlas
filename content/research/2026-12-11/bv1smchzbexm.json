@@ -1,0 +1,46 @@
+{
+  "url": "https://www.bilibili.com/video/BV1sMCHzbExM/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:58:29.916Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1sMCHzbExM",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1sMCHzbExM",
+    "title": "依旧是小鲸鱼娘的换装",
+    "owner": {
+      "name": "上善无形",
+      "mid": 4456176
+    },
+    "pubdate": 1796915293,
+    "duration": 19
+  },
+  "discovery": {
+    "url": "https://xn--pssy23gqgbz2d718b.com/videos",
+    "observedAt": "2026-12-11T09:57:09.517Z",
+    "httpStatus": 200,
+    "htmlSha256": "e8ede131e4ffd86cfe2cffc3201d0198b7bf301a96e17c892f23d5fd3256feda",
+    "indexedTitle": "依旧是小鲸鱼娘的换装"
+  },
+  "sourceSha256": "c421733c0449f57150f90e57b6719098e7370b69f6f7995a3d0406124bd44a07",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "verifiedPublicReferences": [
+    {
+      "role": "original-character",
+      "title": "鲸鱼娘形象 · 上善无形",
+      "url": "https://www.bilibili.com/opus/1231977657712771073"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/b40fceda78e0d47b8bed9286e08da802b587f3ce.jpg",
+    "observedAt": "2026-12-11T09:58:33.265Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 586757,
+    "sha256": "b305f3cac3d50dfed95cc403996141e462834b671b49f7fe084ec23b17d94185"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

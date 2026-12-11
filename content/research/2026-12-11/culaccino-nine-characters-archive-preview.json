@@ -1,0 +1,45 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "culaccino-nine-characters-archive",
+      "publication": "https://github.com/Tests4gptplay/ai-gijinka-art-world/blob/36e9d603e06379777b5137e922ea037b739c8afa/characters/culaccino-designs.md",
+      "publisher": "Tests4gptplay",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-11/culaccino-nine-characters-archive.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "622cf1052f8dc7d83fe69ca2b13fe2b012106772f536406216c60162d1cc7b20"
+      },
+      "document": {
+        "path": "characters/culaccino-designs.md",
+        "url": "https://github.com/Tests4gptplay/ai-gijinka-art-world/blob/36e9d603e06379777b5137e922ea037b739c8afa/characters/culaccino-designs.md",
+        "rawUrl": "https://raw.githubusercontent.com/Tests4gptplay/ai-gijinka-art-world/36e9d603e06379777b5137e922ea037b739c8afa/characters/culaccino-designs.md",
+        "commit": "36e9d603e06379777b5137e922ea037b739c8afa",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-11T09:58:00.284Z",
+        "sourceSha256": "279371871ad1b08919cc6a014b363a64c8defcaa9b85cfcbdcb2417cb51f9aa2",
+        "gitBlobSha": "b1d23aebb88b209c01533eec829fd6393544233e",
+        "bytes": 3579
+      },
+      "image": {
+        "path": "assets/culaccino/2026-11-27-ai-gijinka-designs/deepseek-01-school.png",
+        "url": "https://github.com/Tests4gptplay/ai-gijinka-art-world/blob/36e9d603e06379777b5137e922ea037b739c8afa/assets/culaccino/2026-11-27-ai-gijinka-designs/deepseek-01-school.png",
+        "rawUrl": "https://raw.githubusercontent.com/Tests4gptplay/ai-gijinka-art-world/36e9d603e06379777b5137e922ea037b739c8afa/assets/culaccino/2026-11-27-ai-gijinka-designs/deepseek-01-school.png",
+        "commit": "36e9d603e06379777b5137e922ea037b739c8afa",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-11T09:58:01.878Z",
+        "sourceSha256": "bc0fe0d522707313a58cea5c4fb6155bcac96a2b87b84f8fb1eb6b1bde119877",
+        "gitBlobSha": "b3eb82b56705139939bdd583fd3e1f68e460a9df",
+        "bytes": 1868280,
+        "width": 1440,
+        "height": 960,
+        "format": "png"
+      },
+      "declaration": {
+        "line": 13,
+        "text": "![Culaccino DeepSeek 方案 1](../assets/culaccino/2026-11-27-ai-gijinka-designs/deepseek-01-school.png)"
+      }
+    }
+  ]
+}

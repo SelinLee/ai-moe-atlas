@@ -1,0 +1,52 @@
+{
+  "url": "https://www.bilibili.com/video/BV11Axk6hEqS/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:59:04.366Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV11Axk6hEqS",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV11Axk6hEqS",
+    "title": "【养鱼指南 其一】让大肥鱼搞定更生动的自己 | 效果预览 | Live2D 桌宠方案",
+    "owner": {
+      "name": "小北只会摆烂",
+      "mid": 19720749
+    },
+    "pubdate": 1793416485,
+    "duration": 102
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20Live2D%20%E6%A1%8C%E5%AE%A0%20%E5%8E%9F%E7%94%BB%E9%85%8D%E5%B8%83&order=click",
+    "observedAt": "2026-12-11T09:57:45.047Z",
+    "httpStatus": 200,
+    "htmlSha256": "aee8b11e46e6a54b8a6dac70940f8e8075bb27c151d4f5589af470e18bd8cbbf",
+    "indexedTitle": "【养鱼指南 其一】让大肥鱼搞定更生动的自己 | 效果预览 | Live2D 桌宠方案",
+    "indexedPublisher": "小北只会摆烂"
+  },
+  "sourceSha256": "918b0c3f1ec63e38a6495cf9d5fcfa8e422b4eda50bd18bf4c41c966d9c20887",
+  "descriptionSha256": "4e8e6e81084a50ca9ba8321bae6d6a1d4fdea16fa9a6a8758a1885c602e40e0e",
+  "verifiedPublicReferences": [
+    {
+      "role": "linked-project-documentation",
+      "title": "DSH Petbox · Pinned README",
+      "url": "https://github.com/HoppoChan0721/dsh-desktop-petbox/blob/14980d33159a70078aa277ad82a96042e7bd7bab/README.md"
+    },
+    {
+      "role": "uploader-cited-release",
+      "title": "DSH Petbox · v1.0.0",
+      "url": "https://github.com/HoppoChan0721/dsh-desktop-petbox/releases/tag/v1.0.0"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/34717c9635065bb96eb15cea5bd869ddbd5fb761.jpg",
+    "observedAt": "2026-12-11T09:59:05.141Z",
+    "httpStatus": 200,
+    "width": 814,
+    "height": 458,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 41188,
+    "sha256": "4c1acd4f1f79603f79d43858480389b311f29d31733791c0ad0643b05c805f73"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

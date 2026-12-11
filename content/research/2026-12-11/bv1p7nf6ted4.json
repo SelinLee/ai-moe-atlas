@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1p7nf6tED4/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:58:55.963Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1p7nf6tED4",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1p7nf6tED4",
+    "title": "半开放世界游戏《Token之国的大肥鱼》宣传pv",
+    "owner": {
+      "name": "半城哈基米",
+      "mid": 353306142
+    },
+    "pubdate": 1793042298,
+    "duration": 90
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20Claude%20GPT%20%E8%A7%92%E8%89%B2PV&order=pubdate",
+    "observedAt": "2026-12-11T09:57:20.786Z",
+    "httpStatus": 200,
+    "htmlSha256": "515c6e2efb868f4130e8baee7b9803f01d462622dc0570e52eecced6cc9d7e6f",
+    "indexedTitle": "半开放世界游戏《Token之国的大肥鱼》宣传pv",
+    "indexedPublisher": "半城哈基米"
+  },
+  "sourceSha256": "dbdd7bb1b2250913150c5dd20e871806512a367b260632d1c5270eba36533634",
+  "descriptionSha256": "8d796ac9b23f6d95e4344ca50e108e0bbc44cad90bab4eeea286cf2e09f8d37e",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/e1bbda484b6f1826a51cef04d65b997089b18dee.jpg",
+    "observedAt": "2026-12-11T09:58:56.414Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 517976,
+    "sha256": "1f5426059ebbba9a252454b9967e579790028372ea4af7936396e18f864adc85"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

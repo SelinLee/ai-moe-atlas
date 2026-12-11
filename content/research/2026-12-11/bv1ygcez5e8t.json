@@ -1,0 +1,51 @@
+{
+  "url": "https://www.bilibili.com/video/BV1YGCez5E8t/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:58:46.733Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YGCez5E8t",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1YGCez5E8t",
+    "title": "大肥鱼丨好想爱这个世界啊丨日文版",
+    "owner": {
+      "name": "大肥鱼蓝汐",
+      "mid": 3747573695253831
+    },
+    "pubdate": 1796798711,
+    "duration": 233
+  },
+  "discovery": {
+    "url": "https://xn--pssy23gqgbz2d718b.com/videos",
+    "observedAt": "2026-12-11T09:57:09.517Z",
+    "httpStatus": 200,
+    "htmlSha256": "e8ede131e4ffd86cfe2cffc3201d0198b7bf301a96e17c892f23d5fd3256feda",
+    "indexedTitle": "大肥鱼丨好想爱这个世界啊丨日文版"
+  },
+  "sourceSha256": "8a3cda370587941e40250d0dde83d8cf248e952876149fbe34fd905662711686",
+  "descriptionSha256": "c8dbc928bcca0accd995fc02b4c55d044f669fa55cf725d720c39a10f1952f5c",
+  "verifiedPublicReferences": [
+    {
+      "role": "original-song",
+      "title": "华晨宇 · 好想爱这个世界啊",
+      "url": "https://www.youtube.com/watch?v=eSvnAyHFoyo"
+    },
+    {
+      "role": "uploader-cited-language-version",
+      "title": "Ro（乔拉）· Japanese lyrics",
+      "url": "https://www.bilibili.com/video/BV1hJ41147EE/"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/6a508f086a175ae51c35f57b6385353bdd3145a3.jpg",
+    "observedAt": "2026-12-11T09:58:47.529Z",
+    "httpStatus": 200,
+    "width": 2442,
+    "height": 1374,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 273507,
+    "sha256": "3f3d2b2bbcb2f3d0cc6bfd519d103d05d7564e498a5049b63c48315c38a3f026"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

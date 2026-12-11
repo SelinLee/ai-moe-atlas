@@ -1,0 +1,39 @@
+{
+  "url": "https://www.bilibili.com/video/BV1PZCxzrEDx/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:58:25.134Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1PZCxzrEDx",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1PZCxzrEDx",
+    "title": "【科普向】《本小姐当然会用石板！……光标怎么又跑偏了》",
+    "owner": {
+      "name": "Muto_66",
+      "mid": 15475629
+    },
+    "pubdate": 1796966278,
+    "duration": 44
+  },
+  "discovery": {
+    "url": "https://xn--pssy23gqgbz2d718b.com/videos",
+    "observedAt": "2026-12-11T09:57:09.517Z",
+    "httpStatus": 200,
+    "htmlSha256": "e8ede131e4ffd86cfe2cffc3201d0198b7bf301a96e17c892f23d5fd3256feda",
+    "indexedTitle": "【科普向】《本小姐当然会用石板！……光标怎么又跑偏了》"
+  },
+  "sourceSha256": "379ba2498e6c04e1f7ba9ecead52c369b6bd78044d7293887f36925440402d6b",
+  "descriptionSha256": "e5d7c3b238cf417468caa82d72bc9d47b09b5d7bbf933a0f9bdcba3109b5bad7",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/662202e747bdc916371437bb62e341bc63ce6909.jpg",
+    "observedAt": "2026-12-11T09:58:27.655Z",
+    "httpStatus": 200,
+    "width": 1440,
+    "height": 810,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 333512,
+    "sha256": "7a8d55b26743b2d9612a29461f0f62b4c397d02a28afd56dabbbb513937ec136"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

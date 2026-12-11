@@ -1,0 +1,47 @@
+{
+  "url": "https://www.bilibili.com/video/BV1vPpn66ET5/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:59:01.387Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vPpn66ET5",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1vPpn66ET5",
+    "title": "[GLM]诡计多端的小狐狸",
+    "owner": {
+      "name": "A15-Crusader",
+      "mid": 326791185
+    },
+    "pubdate": 1791732138,
+    "duration": 66
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=DeepSeek%20GLM%20%E5%B0%8F%E7%8B%90%E7%8B%B8%20%E5%8A%A8%E7%94%BB%E4%BA%8C%E5%88%9B&order=pubdate",
+    "observedAt": "2026-12-11T09:57:28.377Z",
+    "httpStatus": 200,
+    "htmlSha256": "c08f490bce31e2d9eb5b63c467a11849aaddb837dafb2c04c98fcb9eb254c234",
+    "indexedTitle": "[GLM]诡计多端的小狐狸",
+    "indexedPublisher": "A15-Crusader"
+  },
+  "sourceSha256": "00ff7855fc901b3c799c04e92963dece6c7a1eb347627c7f8bb1ac89b54f4bdd",
+  "descriptionSha256": "27e98c340492649c2cdf18397ac5948d81100ac9e32127d0e7da6e61437a900d",
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-cited-inspiration",
+      "title": "GLM 小狐狸 · Inspiration video",
+      "url": "https://www.bilibili.com/video/BV16v4y1h7e9/"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/05294ce2a111da923b501005f7cd5509e5800f00.jpg",
+    "observedAt": "2026-12-11T09:59:02.479Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 173641,
+    "sha256": "505de8b6df8bb08f17f3678499283dbbc79add7d880b30c0b25c1db7424a946d"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

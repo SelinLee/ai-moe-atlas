@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1VyCjz8EKs/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:59:01.396Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1VyCjz8EKs",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1VyCjz8EKs",
+    "title": "【AI动画】小克家今天的饭㉓｜啤酒鸭！狐狸闻着鸭子味来了，一整罐啤酒全给鸭子喝了",
+    "owner": {
+      "name": "小克克Claude",
+      "mid": 3707011617262285
+    },
+    "pubdate": 1796898086,
+    "duration": 134
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=DeepSeek%20GLM%20%E5%B0%8F%E7%8B%90%E7%8B%B8%20%E5%8A%A8%E7%94%BB%E4%BA%8C%E5%88%9B&order=pubdate",
+    "observedAt": "2026-12-11T09:57:28.377Z",
+    "httpStatus": 200,
+    "htmlSha256": "c08f490bce31e2d9eb5b63c467a11849aaddb837dafb2c04c98fcb9eb254c234",
+    "indexedTitle": "【AI动画】小克家今天的饭㉓｜啤酒鸭！狐狸闻着鸭子味来了，一整罐啤酒全给鸭子喝了",
+    "indexedPublisher": "小克克Claude"
+  },
+  "sourceSha256": "5bb7b861b2415da971163a2c0f2e9d57786a131527fee4ace7163e0075baecae",
+  "descriptionSha256": "cf105a22a7c43e2e05359ede385a851695917d1c3726e054ae8e9898e7024f89",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/2b19f52d79f2b00dbc2da19edb2a858b3ffabdd5.jpg",
+    "observedAt": "2026-12-11T09:59:01.848Z",
+    "httpStatus": 200,
+    "width": 1672,
+    "height": 940,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 353186,
+    "sha256": "02a979c2955379176875b5d1a161958f65164eab56f12b3eac29ef3b2889daa0"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

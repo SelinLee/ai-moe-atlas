@@ -1,0 +1,39 @@
+{
+  "url": "https://www.bilibili.com/video/BV1wNCbzyET4/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:58:49.952Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wNCbzyET4",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1wNCbzyET4",
+    "title": "哦鲸鲸之舞",
+    "owner": {
+      "name": "夜曦悲歌",
+      "mid": 7948848
+    },
+    "pubdate": 1796747513,
+    "duration": 16
+  },
+  "discovery": {
+    "url": "https://xn--pssy23gqgbz2d718b.com/videos",
+    "observedAt": "2026-12-11T09:57:09.517Z",
+    "httpStatus": 200,
+    "htmlSha256": "e8ede131e4ffd86cfe2cffc3201d0198b7bf301a96e17c892f23d5fd3256feda",
+    "indexedTitle": "哦鲸鲸之舞"
+  },
+  "sourceSha256": "d1a78473b63a6c9fb1d212723b234d515c9b277b68bfa53d5fd02c58392023ef",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/287774ea1c865cbfa56a483024879684456283c6.jpg",
+    "observedAt": "2026-12-11T09:58:51.426Z",
+    "httpStatus": 200,
+    "width": 836,
+    "height": 470,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 43266,
+    "sha256": "d3fd8eefd92128cdd89a900dc17b42066ff171b5ceb2b81c4b4d9355d8a736e7"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

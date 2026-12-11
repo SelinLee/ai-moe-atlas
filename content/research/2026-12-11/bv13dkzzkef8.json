@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV13DkZzkEf8/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:59:04.357Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV13DkZzkEf8",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV13DkZzkEf8",
+    "title": "【角色曲】千问大小姐：才没有喜欢呢 | qwen help me",
+    "owner": {
+      "name": "槐米沐",
+      "mid": 129438642
+    },
+    "pubdate": 1796716726,
+    "duration": 197
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%8D%83%E9%97%AE%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E5%87%BA%E9%81%93%E6%9B%B2%20%E5%8A%A8%E7%94%BB&order=click",
+    "observedAt": "2026-12-11T09:57:41.387Z",
+    "httpStatus": 200,
+    "htmlSha256": "cb8734478dfa8fcbbc47c696b40a65cd5dad0ca0e0b1794cfd065fb747489d12",
+    "indexedTitle": "【角色曲】千问大小姐：才没有喜欢呢 | qwen help me",
+    "indexedPublisher": "槐米沐"
+  },
+  "sourceSha256": "ca57f2c86de30fbc3d29c29fbac718d550a69b7ad8b6887a756165e26d6e95a9",
+  "descriptionSha256": "bb3dd09203662aa4c3cd5910076356e45b7fd1493141677a47f8c1542dca723a",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/c96c2dab09e35fa0c8d4e763b8e5aed07e38f312.jpg",
+    "observedAt": "2026-12-11T09:59:04.777Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 603003,
+    "sha256": "64203406940f0c1123c4cd787361b1721c39dbf02b5826ddb8934aa8b1e02654"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}
