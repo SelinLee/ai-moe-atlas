@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1MwCHzeEWd/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:19:58.341Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1MwCHzeEWd",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1MwCHzeEWd",
+    "title": "【求生吧！蓝色大肥鱼】第三集 深度求索要完蛋了！【AI整活放映厅】",
+    "owner": {
+      "name": "忘了退货",
+      "mid": 3493270426486789
+    },
+    "pubdate": 1796959500,
+    "duration": 736
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E8%93%9D%E8%89%B2%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E7%BB%98%E7%94%BB%20%E4%B8%89%E8%A7%86%E5%9B%BE&order=pubdate",
+    "observedAt": "2026-12-11T09:17:44.993Z",
+    "httpStatus": 200,
+    "htmlSha256": "27a0dc0bf754b028a451ffa70fe526702fff778e7a4f3a13e86b14f3ea7d2358",
+    "indexedTitle": "【求生吧！蓝色大肥鱼】第三集 深度求索要完蛋了！【AI整活放映厅】",
+    "indexedPublisher": "忘了退货"
+  },
+  "sourceSha256": "786ca2ca6cb5f3a5d90152def0e7e721683f7d8438984051dafd1f7f231a0f47",
+  "descriptionSha256": "13d15564be6be919e074dc21976d9a2d84a9bcab32d116011b44b982f5f78356",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/0a7030ccd809a341da66f7681e1d6743e5c8ba42.jpg",
+    "observedAt": "2026-12-11T09:19:58.704Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 197909,
+    "sha256": "1fc1dd6adc84a8640a00da87c2aafdc06ca32c72f7369c8f9977d71c8136986b"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

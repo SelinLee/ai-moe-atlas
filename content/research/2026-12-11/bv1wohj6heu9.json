@@ -1,0 +1,39 @@
+{
+  "url": "https://www.bilibili.com/video/BV1WoHJ6HEU9/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:18:09.226Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1WoHJ6HEU9",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1WoHJ6HEU9",
+    "title": "爸爸，这道题怎么解呀！",
+    "owner": {
+      "name": "512g平安果",
+      "mid": 3546822920374488
+    },
+    "pubdate": 1791135789,
+    "duration": 76
+  },
+  "sourceSha256": "155fa1423b05908257ec16ac001be81bf1285c0dc5e5b2c4fcbe5fb22d4a4e44",
+  "descriptionSha256": "0e053a98fd77afbfce8b1bcbaaba44059e91a73dd68d061540fed03ac97e848d",
+  "verifiedPublicReferences": [
+    {
+      "role": "related-series-episode",
+      "title": "我要给鲸鲸完整的一生",
+      "url": "https://www.bilibili.com/video/BV1hyWF61EnQ/"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/a111fff788c1720d3437ac780f57a5afdfd4923e.jpg",
+    "observedAt": "2026-12-11T09:18:09.585Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 445910,
+    "sha256": "66e4cd0184476265e0734173282c7c7178d98dff65cbd2561f50165df0a11c02"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

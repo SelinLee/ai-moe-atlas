@@ -1,0 +1,46 @@
+{
+  "url": "https://www.bilibili.com/video/BV1j1kxzdEVA/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:19:54.918Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1j1kxzdEVA",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1j1kxzdEVA",
+    "title": "千问收到了大肥鱼的情书？|《司凤校园》【bilibilionly同人扶持计划】",
+    "owner": {
+      "name": "喏喏不糯糯",
+      "mid": 3546923493493081
+    },
+    "pubdate": 1796439600,
+    "duration": 95
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20Claude%20%E5%90%8C%E4%BA%BA%E8%A1%A5%E7%95%AA&order=pubdate",
+    "observedAt": "2026-12-11T09:17:40.821Z",
+    "httpStatus": 200,
+    "htmlSha256": "c585ad09743fa008fc1da51a283be4cb456ac9e76afbf41efa28e3f6664975e8",
+    "indexedTitle": "千问收到了大肥鱼的情书？|《司凤校园》【bilibilionly同人扶持计划】",
+    "indexedPublisher": "喏喏不糯糯"
+  },
+  "sourceSha256": "0fafca22f05b0d76847b7c8f6548786efb4cfb3497e419a9209ad1170d5a9619",
+  "descriptionSha256": "9f149362822f1796f6371da07684907fa21a09b1ae80d1a34469152076b8bbac",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 257713,
+      "name": "我bilibilionly投了"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/8453faad61a7dce212e92be1e7167b80ced46a12.jpg",
+    "observedAt": "2026-12-11T09:19:55.470Z",
+    "httpStatus": 200,
+    "width": 1080,
+    "height": 607,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 79740,
+    "sha256": "2d7c5e1a91b1be252899faa9c343860887c78494333558186dd9076e4c9158a2"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

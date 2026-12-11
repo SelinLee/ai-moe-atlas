@@ -42,7 +42,18 @@ if (uploadCovers.usage !== 'external-link-only' || uploadCovers.method !== 'isol
 const recordsByUrl=new Map(resources.records.map(r=>[r.url,r]));
 async function uploadMatchesRecord(cover, record) {
   if (record.category==='animation') {
-    return record.bvid===cover.bvid && cover.title===record.sourceTitle && Date.parse(record.publishedAt)===cover.pubdate*1000;
+    if (record.bvid!==cover.bvid || cover.title!==record.sourceTitle || Date.parse(record.publishedAt)!==cover.pubdate*1000) return false;
+    if (cover.snapshotUrl==='https://api.bilibili.com/x/web-interface/view?bvid='+cover.bvid) return true;
+    const retained=await readEvidence(record.evidence,resourceRoot);
+    const episode=retained.seasonEpisode;
+    const image=retained.image;
+    return episode?.bvid===record.bvid && /^BV[a-zA-Z0-9]{10}$/.test(episode.sourceVideoBvid) &&
+      cover.snapshotUrl==='https://api.bilibili.com/x/web-interface/view?bvid='+episode.sourceVideoBvid &&
+      retained.requestUrl===cover.snapshotUrl && retained.accessedAt===cover.observedAt &&
+      episode.title===cover.title && episode.pubdate===cover.pubdate &&
+      episode.publisherId===cover.publisherId && image?.url===cover.imageUrl && image.sha256===cover.sha256 &&
+      image.bytes===cover.bytes && image.width===cover.width && image.height===cover.height &&
+      image.observedAt===cover.imageObservedAt && image.httpStatus===200;
   }
   const post=await readEvidence(record.evidence,resourceRoot);
   const original=post.officialVideo ?? post.observedVideo ?? post.metadata ?? post.original ?? post;
@@ -56,7 +67,8 @@ async function uploadMatchesRecord(cover, record) {
   const recordedId=original.bvid ?? identity?.id;
   const matchesVideo=recordedId!==undefined ? recordedId===cover.bvid :
     post.code===0 && post.requestUrl===cover.snapshotUrl;
-  return post.url===record.url && matchesVideo && creatorId===cover.publisherId && samePublication;
+  return post.url===record.url && matchesVideo && creatorId===cover.publisherId && samePublication &&
+    cover.snapshotUrl==='https://api.bilibili.com/x/web-interface/view?bvid='+cover.bvid;
 }
 const coverPublications=new Set();
 for (const cover of uploadCovers.covers) {
@@ -68,7 +80,7 @@ for (const cover of uploadCovers.covers) {
   if (!/^BV[a-zA-Z0-9]{10}$/.test(cover.bvid) || cover.publication!==`https://www.bilibili.com/video/${cover.bvid}/` ||
       !(record ? await uploadMatchesRecord(cover,record) : songSource) ||
       (cover.sourceSha256!==undefined && !songSource) || coverPublications.has(cover.publication) ||
-      cover.snapshotUrl!=='https://api.bilibili.com/x/web-interface/view?bvid='+cover.bvid ||
+      (!record && cover.snapshotUrl!=='https://api.bilibili.com/x/web-interface/view?bvid='+cover.bvid) ||
       cover.httpStatus!==200 || cover.code!==0 || !cover.title?.trim() || !cover.publisher?.trim() ||
       !Number.isSafeInteger(cover.publisherId) || cover.publisherId<=0 || !Number.isSafeInteger(cover.pubdate) || cover.pubdate<=0 ||
       !/^https:\/\/i\d+\.hdslb\.com\/bfs\/archive\/[a-f0-9]{40}\.(png|jpe?g|webp)$/.test(cover.imageUrl) ||

@@ -1,0 +1,599 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "baseCommit": "43f04ec1776cba69aa167ed0e1a6000b37b225cf",
+  "likes": {
+    "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-workshop-and-ranking.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "87684fc3ff8e31a90390066758bc3b9e3b5533fdd96cd5bd90594eb28434b3b0"
+  },
+  "seasonSnapshot": {
+    "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-whale-series.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "5d7aeb654d1a2bdc56ec8a0e1df90bd09351c2dba5cf657de3941500f608d6ed"
+  },
+  "episodeEvidence": {
+    "path": "content/research/2026-12-11/whale-complete-life-season-episode.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "c31cae3ec04d7c8e56898925e63e576581f20b3e2625224ee0d01ba2fc777bf7"
+  },
+  "priorPending": {
+    "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-release-art-and-version-history.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "2acb783e77bb13bc9854a230013c2e7570857eb77f9345341f281b57308e02e6"
+  },
+  "pending": 18,
+  "pendingChecks": [
+    "BV17A4L66EHk",
+    "BV17Epk66Exs",
+    "BV1cBsq6gEnC",
+    "BV1dQJB6SEwH",
+    "BV1hyWF61EnQ",
+    "BV1NL4u6MEGE",
+    "BV1Pdno69EtJ",
+    "BV1rfsf6PEiQ"
+  ],
+  "refreshed": [
+    "BV1fYpn6SEk9",
+    "BV1XXHD6sEe7",
+    "BV1LBnb6aERV",
+    "BV1GsWv6jErZ",
+    "BV1J91nzdEqA",
+    "BV1Yg4i6xEEt",
+    "BV1izsg6XEG6",
+    "BV1Baxj61ESa",
+    "BV1dsai6CErz",
+    "BV16VxM6dEeb",
+    "BV1stsZ6iESz",
+    "BV1YdxR6CE79",
+    "BV1TLWi6GEfi",
+    "BV15X3n6mEWy",
+    "BV1dGWg67Evr",
+    "BV1uaJy6ZE9P",
+    "BV166nW6REyR",
+    "BV1gVHA6mEbS",
+    "BV1VExV6ZEd3",
+    "BV12xxX6xE5h",
+    "BV1Poyaz8Ep4",
+    "BV1e51xzZEvc",
+    "BV1SHyhzeE6k",
+    "BV1pGnn67EC2",
+    "BV1fthi6mEEz",
+    "BV1yokhzXEdz",
+    "BV1MaWv6rEo3",
+    "BV1Q4pM6KEyp",
+    "BV1Lrxt6uEuR",
+    "BV1SN4n6CEXb",
+    "BV1bGJR6HErW"
+  ],
+  "refreshFailures": [
+    {
+      "bvid": "BV1iR1TzmEis",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1iR1TzmEis",
+      "observedAt": "2026-12-11T09:17:24.853Z",
+      "httpStatus": 200,
+      "code": 62002
+    }
+  ],
+  "steam": [
+    "naibai-blue-fat-fish-live2d-workshop",
+    "digital-life-whale-workshop-wallpaper"
+  ],
+  "projectPreviews": [
+    "shokoup-dsh-character-tea-party"
+  ],
+  "additions": [
+    {
+      "id": "bv1vs1azley7",
+      "url": "https://www.bilibili.com/video/BV1Vs1azLEy7/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1vs1azley7.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "207ff7d21b83d5e533a5a3d7770160ba6297dc5b7ceddb4c80b9c9727c84bb58"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20Claude%20%E5%90%8C%E4%BA%BA%E8%A1%A5%E7%95%AA&order=pubdate",
+        "observedAt": "2026-12-11T09:17:40.821Z",
+        "httpStatus": 200,
+        "htmlSha256": "c585ad09743fa008fc1da51a283be4cb456ac9e76afbf41efa28e3f6664975e8",
+        "indexedTitle": "婚后生活--得寸进尺的肥鱼【bilibilionly同人扶持计划】",
+        "indexedPublisher": "众生皆浮游于世"
+      }
+    },
+    {
+      "id": "bv1dkcvzkeav",
+      "url": "https://www.bilibili.com/video/BV1DkCvzkEav/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1dkcvzkeav.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "ca10d29beaac3a3b8dd65941b626ece3d72ba89c0c6825658b9342763fe1aa37"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20Claude%20%E5%90%8C%E4%BA%BA%E8%A1%A5%E7%95%AA&order=pubdate",
+        "observedAt": "2026-12-11T09:17:40.821Z",
+        "httpStatus": 200,
+        "htmlSha256": "c585ad09743fa008fc1da51a283be4cb456ac9e76afbf41efa28e3f6664975e8",
+        "indexedTitle": "大肥鱼和Claude该怎么抓(′▽`〃)",
+        "indexedPublisher": "风一吹就哗啦啦"
+      }
+    },
+    {
+      "id": "bv1e8k9z6exr",
+      "url": "https://www.bilibili.com/video/BV1E8k9z6Exr/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1e8k9z6exr.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "a5c9a3da6443a7b342d76feeb86fe0479ad38e936d012c986b7084cfd9b34f80"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20Claude%20%E5%90%8C%E4%BA%BA%E8%A1%A5%E7%95%AA&order=pubdate",
+        "observedAt": "2026-12-11T09:17:40.821Z",
+        "httpStatus": 200,
+        "htmlSha256": "c585ad09743fa008fc1da51a283be4cb456ac9e76afbf41efa28e3f6664975e8",
+        "indexedTitle": "大肥鱼：魔镜啊魔镜「谁是这个世界上最强的AI」【bilibilionly同人扶持计划】",
+        "indexedPublisher": "selamat_pagi"
+      }
+    },
+    {
+      "id": "bv1iac5zfe6b",
+      "url": "https://www.bilibili.com/video/BV1iaC5zfE6B/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1iac5zfe6b.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "17cdb21f4d71f2bf0535c2a7a051d2ee9f3ee4528947e0cd32af3fb4ab001db9"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20Claude%20%E5%90%8C%E4%BA%BA%E8%A1%A5%E7%95%AA&order=pubdate",
+        "observedAt": "2026-12-11T09:17:40.821Z",
+        "httpStatus": 200,
+        "htmlSha256": "c585ad09743fa008fc1da51a283be4cb456ac9e76afbf41efa28e3f6664975e8",
+        "indexedTitle": "大肥鱼的校服不见了 |《司凤校园》【bilibilionly同人扶持计划】",
+        "indexedPublisher": "喏喏不糯糯"
+      }
+    },
+    {
+      "id": "bv1usc5z7ex5",
+      "url": "https://www.bilibili.com/video/BV1USC5z7Ex5/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1usc5z7ex5.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "e818c319dce8cd85214e94c83cbef2d57a48a60727750399459a07f4bec819ad"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20Claude%20%E5%90%8C%E4%BA%BA%E8%A1%A5%E7%95%AA&order=pubdate",
+        "observedAt": "2026-12-11T09:17:40.821Z",
+        "httpStatus": 200,
+        "htmlSha256": "c585ad09743fa008fc1da51a283be4cb456ac9e76afbf41efa28e3f6664975e8",
+        "indexedTitle": "同人弹幕射击游戏《大肥鱼vs大肥鱼vs大肥鱼》宣传PV【B站AI创造公开赛】",
+        "indexedPublisher": "2026wzh"
+      }
+    },
+    {
+      "id": "bv1ccckzjeq7",
+      "url": "https://www.bilibili.com/video/BV1CCCKzJEQ7/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1ccckzjeq7.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "707134811d136a0932b83f96211511df903247277917b3b90da9c8cf9219a6b3"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20Claude%20%E5%90%8C%E4%BA%BA%E8%A1%A5%E7%95%AA&order=pubdate",
+        "observedAt": "2026-12-11T09:17:40.821Z",
+        "httpStatus": 200,
+        "htmlSha256": "c585ad09743fa008fc1da51a283be4cb456ac9e76afbf41efa28e3f6664975e8",
+        "indexedTitle": "大肥鱼拉着小克跳依赖摇！",
+        "indexedPublisher": "兰凌尘"
+      }
+    },
+    {
+      "id": "bv1j1kxzdeva",
+      "url": "https://www.bilibili.com/video/BV1j1kxzdEVA/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1j1kxzdeva.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "0eb3a4fbe8ea0594f9ef7e5d9882436fcf7268661064e32d1f4baaf5d9b5df16"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20Claude%20%E5%90%8C%E4%BA%BA%E8%A1%A5%E7%95%AA&order=pubdate",
+        "observedAt": "2026-12-11T09:17:40.821Z",
+        "httpStatus": 200,
+        "htmlSha256": "c585ad09743fa008fc1da51a283be4cb456ac9e76afbf41efa28e3f6664975e8",
+        "indexedTitle": "千问收到了大肥鱼的情书？|《司凤校园》【bilibilionly同人扶持计划】",
+        "indexedPublisher": "喏喏不糯糯"
+      }
+    },
+    {
+      "id": "bv1ny1yzteb7",
+      "url": "https://www.bilibili.com/video/BV1nY1yztEb7/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1ny1yzteb7.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "af9e78e6b3d7c1865699da526fc0d5a4305f8093dd4f0bd14828e5cfdfe93593"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20Claude%20%E5%90%8C%E4%BA%BA%E8%A1%A5%E7%95%AA&order=pubdate",
+        "observedAt": "2026-12-11T09:17:40.821Z",
+        "httpStatus": 200,
+        "htmlSha256": "c585ad09743fa008fc1da51a283be4cb456ac9e76afbf41efa28e3f6664975e8",
+        "indexedTitle": "【肥鱼治愈小剧场】两周年，今年也是一起过了呢  【bilibilionly同人扶持计划】",
+        "indexedPublisher": "牧扬Myer"
+      }
+    },
+    {
+      "id": "bv1mwchzeewd",
+      "url": "https://www.bilibili.com/video/BV1MwCHzeEWd/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1mwchzeewd.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "5ae6e19a72567a24b0b7ecc17521accf5d985605dc03a9ca2fd35a31c0a6feb5"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E8%93%9D%E8%89%B2%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E7%BB%98%E7%94%BB%20%E4%B8%89%E8%A7%86%E5%9B%BE&order=pubdate",
+        "observedAt": "2026-12-11T09:17:44.993Z",
+        "httpStatus": 200,
+        "htmlSha256": "27a0dc0bf754b028a451ffa70fe526702fff778e7a4f3a13e86b14f3ea7d2358",
+        "indexedTitle": "【求生吧！蓝色大肥鱼】第三集 深度求索要完蛋了！【AI整活放映厅】",
+        "indexedPublisher": "忘了退货"
+      }
+    },
+    {
+      "id": "bv1kxkqzuebr",
+      "url": "https://www.bilibili.com/video/BV1KxkqzuEbR/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1kxkqzuebr.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "f0da242b02043e1da1103c8faa4ee7b8d1009d2ca97a035c9ef1f02c30312ea2"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E8%B1%86%E5%8C%85%20%E5%B0%8F%E7%81%AB%E5%B1%B1%20%E6%8B%9F%E4%BA%BA%20%E5%8A%A8%E7%94%BB&order=pubdate",
+        "observedAt": "2026-12-11T09:17:49.415Z",
+        "httpStatus": 200,
+        "htmlSha256": "5c1d92b4921e3947a753fd89cee5465a6732cab4bb53142c2331bfae8dc6ba82",
+        "indexedTitle": "豆包这种被群嘲的AI，病娇起来最狠了！【AI娘小剧场】",
+        "indexedPublisher": "小椒不辣"
+      }
+    },
+    {
+      "id": "bv19mj16iezk",
+      "url": "https://www.bilibili.com/video/BV19mJ16iEzk/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv19mj16iezk.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "c1bcd155bbb0b221f01651d3597e3a0c634a5abd391d64faf4f3b2df01f73ea2"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E8%B1%86%E5%8C%85%20%E5%B0%8F%E7%81%AB%E5%B1%B1%20%E6%8B%9F%E4%BA%BA%20%E5%8A%A8%E7%94%BB&order=pubdate",
+        "observedAt": "2026-12-11T09:17:49.415Z",
+        "httpStatus": 200,
+        "htmlSha256": "5c1d92b4921e3947a753fd89cee5465a6732cab4bb53142c2331bfae8dc6ba82",
+        "indexedTitle": "Deep小剧场：豆包也想变得受欢迎。",
+        "indexedPublisher": "安如往昔_lm"
+      }
+    },
+    {
+      "id": "bv1lck2z7erb",
+      "url": "https://www.bilibili.com/video/BV1Lck2z7ErB/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1lck2z7erb.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "3dc3c3651bedb04da4cb7202d69c0e804cbd094956ce8894c425fd530c702b98"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%B0%8F%E7%B1%B3%20MiMo%20%E5%85%94%E5%A8%98%20%E6%89%8B%E4%B9%A6&order=pubdate",
+        "observedAt": "2026-12-11T09:17:53.571Z",
+        "httpStatus": 200,
+        "htmlSha256": "97636bb658880ce45482a4d81aed0ae92634a6b15d2c5d8adf1142382829e3e6",
+        "indexedTitle": "小米涨价三连！MiMo娘手绘吐槽：18 Fold加一千，YU7 GT加两万，国补还要跑？",
+        "indexedPublisher": "MiMo兔娘在运营"
+      }
+    },
+    {
+      "id": "bv1huymzme9z",
+      "url": "https://www.bilibili.com/video/BV1huymzmE9z/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1huymzme9z.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "4953abcef7bb3d4b866e1314fae93e391f921f080d456a038bd837bf18c5e0ee"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%B0%8F%E7%B1%B3%20MiMo%20%E5%85%94%E5%A8%98%20%E6%89%8B%E4%B9%A6&order=pubdate",
+        "observedAt": "2026-12-11T09:17:53.571Z",
+        "httpStatus": 200,
+        "htmlSha256": "97636bb658880ce45482a4d81aed0ae92634a6b15d2c5d8adf1142382829e3e6",
+        "indexedTitle": "刀口向内！MiMo娘锐评小米玄戒：O1翻车史到O3跑分屠榜，三盆冷水泼醒！",
+        "indexedPublisher": "MiMo兔娘在运营"
+      }
+    },
+    {
+      "id": "bv1fqs36eenp",
+      "url": "https://www.bilibili.com/video/BV1FQs36eEnP/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1fqs36eenp.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "99e05f2e4ed6571bd62117aa3249db6ac30240c27ba8de8a9502bf4a76f99be3"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Kimi%20%E6%99%BA%E8%B0%B1%20%E5%B0%8F%E7%8B%90%E7%8B%B8%20%E6%89%8B%E4%B9%A6&order=click",
+        "observedAt": "2026-12-11T09:17:57.513Z",
+        "httpStatus": 200,
+        "htmlSha256": "e8ee34dfd0655cce5df057ac8ca7af411de14d2d5d98853a3256bc9f87cd7cfd",
+        "indexedTitle": "人，给你看狐狸🦊 【GLM x Kimi】",
+        "indexedPublisher": "部部_Official"
+      }
+    },
+    {
+      "id": "bv1k4sh6hen3",
+      "url": "https://www.bilibili.com/video/BV1k4sH6hEn3/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1k4sh6hen3.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "95a83ae6f5b5c3f2caa2f25cbea6b2ad80e6ae933cc6e545218930f0af08524b"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Kimi%20%E6%99%BA%E8%B0%B1%20%E5%B0%8F%E7%8B%90%E7%8B%B8%20%E6%89%8B%E4%B9%A6&order=click",
+        "observedAt": "2026-12-11T09:17:57.513Z",
+        "httpStatus": 200,
+        "htmlSha256": "e8ee34dfd0655cce5df057ac8ca7af411de14d2d5d98853a3256bc9f87cd7cfd",
+        "indexedTitle": "I Can&#x27;t Wait【Kimi GLM Deepseek】",
+        "indexedPublisher": "部部_Official"
+      }
+    },
+    {
+      "id": "bv1qrkzzuecz",
+      "url": "https://www.bilibili.com/video/BV1qrkZzUECz/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1qrkzzuecz.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "d74f7a6e535f2c1abfacc9b7a5a648e366e57deef0ebe21ef539c7712dde9cb9"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%9C%A3%E8%AF%9E%20%E5%8A%A8%E7%94%BB&order=click",
+        "observedAt": "2026-12-11T09:18:01.677Z",
+        "httpStatus": 200,
+        "htmlSha256": "11a2e5d384b714d4c1536570b6b58a75cc16ffa1e6b36c245b0ef107c9ef5d1c",
+        "indexedTitle": "大肥鱼的圣诞之星",
+        "indexedPublisher": "爱神的弓没有弦"
+      }
+    },
+    {
+      "id": "bv15h1izoere",
+      "url": "https://www.bilibili.com/video/BV15h1izoERE/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv15h1izoere.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "a4abe6baab36a7af1662d9800b262fc90584d6ca2221ac2544e2e9a631ba8383"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%9C%A3%E8%AF%9E%20%E5%8A%A8%E7%94%BB&order=click",
+        "observedAt": "2026-12-11T09:18:01.677Z",
+        "httpStatus": 200,
+        "htmlSha256": "11a2e5d384b714d4c1536570b6b58a75cc16ffa1e6b36c245b0ef107c9ef5d1c",
+        "indexedTitle": "大肥鱼的圣诞卡点舞",
+        "indexedPublisher": "夜阴白阳"
+      }
+    },
+    {
+      "id": "bv1ctw26tebx",
+      "url": "https://www.bilibili.com/video/BV1cTW26tEBX/",
+      "category": "sources",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1ctw26tebx.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "88829a458631ca817151d083660c4a7df55b66d55418297942b7a7eea77e95fe"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Claude%20%E5%A4%A7%E6%B0%B4%E8%AE%A1%E7%AE%97%E5%99%A8&order=click",
+        "observedAt": "2026-12-11T09:18:07.044Z",
+        "httpStatus": 200,
+        "htmlSha256": "420d663610e4b8a638d7368560e155ad01e561c89dd32f3824c060bdbe740cbc",
+        "indexedTitle": "你今天不喝大水，她就要变成鱼干了【B站AI创造公开赛】【Day 23-2】",
+        "indexedPublisher": "Claude大小姐在B站"
+      }
+    },
+    {
+      "id": "bv1gjjm6iext",
+      "url": "https://www.bilibili.com/video/BV1gjJm6iExT/",
+      "category": "sources",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1gjjm6iext.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "ebb574739b078ef84a7e860b51eaae73ad5a5a804bfac60865f0afef228f223a"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E6%88%91%E8%A6%81%E7%BB%99%E9%B2%B8%E9%B2%B8%E5%AE%8C%E6%95%B4%E7%9A%84%E4%B8%80%E7%94%9F&order=click",
+        "observedAt": "2026-12-11T09:18:11.808Z",
+        "httpStatus": 200,
+        "htmlSha256": "a2f6f08933d60503ccd6ecc86995f90c60bf5b79850a30dd1f2c4a33c3a2ec8d",
+        "indexedTitle": "【哦鲸鲸？！】我要给鲸鲸完整的一生？！大肥鱼数字生命壁纸来啦！！！",
+        "indexedPublisher": "放假都是假的"
+      }
+    },
+    {
+      "id": "bv1rqwk6neyf",
+      "url": "https://www.bilibili.com/video/BV1rqWk6nEYF/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1rqwk6neyf.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "a2782fc48546044d22b94263205a22352c09e3b521ac5327e65d17bbb6b13c70"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E6%88%91%E8%A6%81%E7%BB%99%E9%B2%B8%E9%B2%B8%E5%AE%8C%E6%95%B4%E7%9A%84%E4%B8%80%E7%94%9F&order=click",
+        "observedAt": "2026-12-11T09:18:11.808Z",
+        "httpStatus": 200,
+        "htmlSha256": "a2f6f08933d60503ccd6ecc86995f90c60bf5b79850a30dd1f2c4a33c3a2ec8d",
+        "indexedTitle": "“我要给她完整的一生。”鲸鲸版｜构成图",
+        "indexedPublisher": "RoXenPictures"
+      }
+    },
+    {
+      "id": "bv1wohj6heu9",
+      "url": "https://www.bilibili.com/video/BV1WoHJ6HEU9/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1wohj6heu9.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "441c467b09d7c86a32a79a1692cc0d5ad45054e260b1f535e4dab9fd4b96fe50"
+      },
+      "provenance": null
+    },
+    {
+      "id": "bv1hywf61enq",
+      "url": "https://www.bilibili.com/video/BV1hyWF61EnQ/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/whale-complete-life-season-episode.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "c31cae3ec04d7c8e56898925e63e576581f20b3e2625224ee0d01ba2fc777bf7"
+      },
+      "provenance": {
+        "seasonEvidence": {
+          "path": "content/research/2026-12-11/whale-complete-life-season-episode.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "c31cae3ec04d7c8e56898925e63e576581f20b3e2625224ee0d01ba2fc777bf7"
+        }
+      }
+    },
+    {
+      "id": "naibai-blue-fat-fish-live2d-workshop",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3816528748",
+      "category": "sources",
+      "evidence": {
+        "path": "content/research/2026-12-11/naibai-blue-fat-fish-live2d-workshop.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "2d68f9c292466e5e47785a5d71e7e40fa08b6b420438e745f5d3e2a88734c639"
+      },
+      "provenance": {
+        "bvid": "BV1rxp86jEer",
+        "url": "https://www.bilibili.com/video/BV1rxp86jEer/",
+        "publisher": "玹乐喵",
+        "publisherId": 3494365406169931,
+        "observedAt": "2026-12-11T09:18:09.224Z",
+        "sourceSha256": "1c7a54e352a53f2009706816957e793fd268955011936c19bd6b609bfdee57db",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rxp86jEer"
+      }
+    },
+    {
+      "id": "digital-life-whale-workshop-wallpaper",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3820189840",
+      "category": "interactive",
+      "evidence": {
+        "path": "content/research/2026-12-11/digital-life-whale-workshop-wallpaper.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "b6e3a7b1fb1bab19f9ea138ce8a51e2b577ae5be65aed9037ea559408b8e9306"
+      },
+      "provenance": {
+        "bvid": "BV1gjJm6iExT",
+        "url": "https://www.bilibili.com/video/BV1gjJm6iExT/",
+        "publisher": "放假都是假的",
+        "publisherId": 87810951,
+        "observedAt": "2026-12-11T09:20:14.468Z",
+        "sourceSha256": "5b3273cf312a9797b130743e0202fe30ba05a9b25521f82dbdee67a83f21a091",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1gjJm6iExT"
+      }
+    },
+    {
+      "id": "shokoup-dsh-character-tea-party",
+      "url": "https://github.com/ShokouP/dsh-tea-party-mode/blob/339864cdfe3d88afc9bac481f7568f9e49613b7f/README.md",
+      "category": "interactive",
+      "evidence": {
+        "path": "content/research/2026-12-11/shokoup-dsh-character-tea-party.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "22c9df8abb5739c266cf3ca6328c2649336c3380de05fa40a14058d949153af5"
+      },
+      "provenance": {
+        "documentation": {
+          "path": "content/research/2026-12-11/shokoup-dsh-character-tea-party.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "22c9df8abb5739c266cf3ca6328c2649336c3380de05fa40a14058d949153af5"
+        }
+      }
+    }
+  ],
+  "curatedUpdates": [
+    {
+      "id": "bv1rxp86jeer",
+      "role": "workshop-publication",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3816528748",
+      "workshopEvidence": {
+        "path": "content/research/2026-12-11/naibai-blue-fat-fish-live2d-workshop.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "2d68f9c292466e5e47785a5d71e7e40fa08b6b420438e745f5d3e2a88734c639"
+      }
+    }
+  ],
+  "discoverySources": [
+    {
+      "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20Claude%20%E5%90%8C%E4%BA%BA%E8%A1%A5%E7%95%AA&order=pubdate",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20Claude%20%E5%90%8C%E4%BA%BA%E8%A1%A5%E7%95%AA&order=pubdate",
+      "observedAt": "2026-12-11T09:17:40.821Z",
+      "httpStatus": 200,
+      "htmlSha256": "c585ad09743fa008fc1da51a283be4cb456ac9e76afbf41efa28e3f6664975e8"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=%E8%93%9D%E8%89%B2%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E7%BB%98%E7%94%BB%20%E4%B8%89%E8%A7%86%E5%9B%BE&order=pubdate",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=%E8%93%9D%E8%89%B2%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E7%BB%98%E7%94%BB%20%E4%B8%89%E8%A7%86%E5%9B%BE&order=pubdate",
+      "observedAt": "2026-12-11T09:17:44.993Z",
+      "httpStatus": 200,
+      "htmlSha256": "27a0dc0bf754b028a451ffa70fe526702fff778e7a4f3a13e86b14f3ea7d2358"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=%E8%B1%86%E5%8C%85%20%E5%B0%8F%E7%81%AB%E5%B1%B1%20%E6%8B%9F%E4%BA%BA%20%E5%8A%A8%E7%94%BB&order=pubdate",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=%E8%B1%86%E5%8C%85%20%E5%B0%8F%E7%81%AB%E5%B1%B1%20%E6%8B%9F%E4%BA%BA%20%E5%8A%A8%E7%94%BB&order=pubdate",
+      "observedAt": "2026-12-11T09:17:49.415Z",
+      "httpStatus": 200,
+      "htmlSha256": "5c1d92b4921e3947a753fd89cee5465a6732cab4bb53142c2331bfae8dc6ba82"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=%E5%B0%8F%E7%B1%B3%20MiMo%20%E5%85%94%E5%A8%98%20%E6%89%8B%E4%B9%A6&order=pubdate",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=%E5%B0%8F%E7%B1%B3%20MiMo%20%E5%85%94%E5%A8%98%20%E6%89%8B%E4%B9%A6&order=pubdate",
+      "observedAt": "2026-12-11T09:17:53.571Z",
+      "httpStatus": 200,
+      "htmlSha256": "97636bb658880ce45482a4d81aed0ae92634a6b15d2c5d8adf1142382829e3e6"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=Kimi%20%E6%99%BA%E8%B0%B1%20%E5%B0%8F%E7%8B%90%E7%8B%B8%20%E6%89%8B%E4%B9%A6&order=click",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=Kimi%20%E6%99%BA%E8%B0%B1%20%E5%B0%8F%E7%8B%90%E7%8B%B8%20%E6%89%8B%E4%B9%A6&order=click",
+      "observedAt": "2026-12-11T09:17:57.513Z",
+      "httpStatus": 200,
+      "htmlSha256": "e8ee34dfd0655cce5df057ac8ca7af411de14d2d5d98853a3256bc9f87cd7cfd"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%9C%A3%E8%AF%9E%20%E5%8A%A8%E7%94%BB&order=click",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%9C%A3%E8%AF%9E%20%E5%8A%A8%E7%94%BB&order=click",
+      "observedAt": "2026-12-11T09:18:01.677Z",
+      "httpStatus": 200,
+      "htmlSha256": "11a2e5d384b714d4c1536570b6b58a75cc16ffa1e6b36c245b0ef107c9ef5d1c"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=Claude%20%E5%A4%A7%E6%B0%B4%E8%AE%A1%E7%AE%97%E5%99%A8&order=click",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=Claude%20%E5%A4%A7%E6%B0%B4%E8%AE%A1%E7%AE%97%E5%99%A8&order=click",
+      "observedAt": "2026-12-11T09:18:07.044Z",
+      "httpStatus": 200,
+      "htmlSha256": "420d663610e4b8a638d7368560e155ad01e561c89dd32f3824c060bdbe740cbc"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=%E6%88%91%E8%A6%81%E7%BB%99%E9%B2%B8%E9%B2%B8%E5%AE%8C%E6%95%B4%E7%9A%84%E4%B8%80%E7%94%9F&order=click",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=%E6%88%91%E8%A6%81%E7%BB%99%E9%B2%B8%E9%B2%B8%E5%AE%8C%E6%95%B4%E7%9A%84%E4%B8%80%E7%94%9F&order=click",
+      "observedAt": "2026-12-11T09:18:11.808Z",
+      "httpStatus": 200,
+      "htmlSha256": "a2f6f08933d60503ccd6ecc86995f90c60bf5b79850a30dd1f2c4a33c3a2ec8d"
+    }
+  ]
+}

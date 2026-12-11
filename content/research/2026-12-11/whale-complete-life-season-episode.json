@@ -1,0 +1,54 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1hyWF61EnQ/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1WoHJ6HEU9",
+  "accessedAt": "2026-12-11T09:18:09.226Z",
+  "httpStatus": 200,
+  "code": 0,
+  "sourceSha256": "155fa1423b05908257ec16ac001be81bf1285c0dc5e5b2c4fcbe5fb22d4a4e44",
+  "sourceVideo": {
+    "bvid": "BV1WoHJ6HEU9",
+    "url": "https://www.bilibili.com/video/BV1WoHJ6HEU9/",
+    "title": "爸爸，这道题怎么解呀！"
+  },
+  "seasonEpisode": {
+    "bvid": "BV1hyWF61EnQ",
+    "aid": 117431653635609,
+    "cid": 42698932233,
+    "seasonId": 9419935,
+    "sourceVideoBvid": "BV1WoHJ6HEU9",
+    "title": "我要给鲸鲸完整的一生",
+    "publisher": "512g平安果",
+    "publisherId": 3546822920374488,
+    "pubdate": 1791865476,
+    "likes": 70025,
+    "cover": "https://i1.hdslb.com/bfs/archive/3fba67a6b8e5f74b74d5240c414667ef833602f0.jpg"
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/3fba67a6b8e5f74b74d5240c414667ef833602f0.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-11T09:18:53.589Z",
+    "sha256": "d2a006d464dd6d593bc02efd3ab87514904febe8619192c0fdc72b2be9236f4b",
+    "width": 2560,
+    "height": 1440,
+    "bytes": 174453,
+    "format": "jpeg"
+  },
+  "directChecks": [
+    {
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hyWF61EnQ",
+      "status": 200,
+      "code": -404,
+      "observedAt": "2026-12-11T09:18:05.302Z",
+      "sha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a"
+    },
+    {
+      "url": "https://api.bilibili.com/x/web-interface/view?aid=117431653635609",
+      "status": 200,
+      "observedAt": "2026-12-11T09:18:50.886Z",
+      "code": -404,
+      "sha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a"
+    }
+  ],
+  "scope": "The exact BV ID, uploader, original cover, publication time and cumulative likes were read from the episode matching this BV ID in a successful Bilibili series response. The individual endpoint returned -404."
+}

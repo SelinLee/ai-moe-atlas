@@ -1,6 +1,7 @@
 import {readFile} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
 import {likesObservedDate} from '../../src/lib/animation-ranking.mjs';
+import {matchesBilibiliLikeSource} from './like-archive.mjs';
 const localized=x=>['zh','en','ja'].every(l=>typeof x?.[l]==='string'&&x[l].trim());
 const https=x=>{try{const u=new URL(x);return u.protocol==='https:'&&!u.username&&!u.password;}catch{return false;}};
 const sha256=b=>createHash('sha256').update(b).digest('hex');
@@ -192,9 +193,20 @@ export async function assertResources(registry,root){
         !Number.isFinite(Date.parse(observedAt))||likeSnapshot.metric!=='total-likes'||
         observation?.likes!==count||observation.observedAt!==observedAt||
         sourceUrl!==observation.snapshotUrl||!https(sourceUrl))throw new Error('Like count requires matching cumulative evidence');
-      if(evidence&&(likeSnapshot.source!=='bilibili-view-api'||observation.httpStatus!==200||observation.code!==0||
-        observation.publisher!==r.publisher||observation.title!==r.sourceTitle||observation.publicationDate!==r.publicationDate||
-        sourceUrl!=='https://api.bilibili.com/x/web-interface/view?bvid='+r.bvid))throw new Error('Bilibili like evidence must match the video and a successful official response');
+      if(evidence&&(!matchesBilibiliLikeSource(likeSnapshot,observation)||
+        observation.publisher!==r.publisher||observation.title!==r.sourceTitle||observation.publicationDate!==r.publicationDate))throw new Error('Bilibili like evidence must match the video and a successful official response');
+      if(likeSnapshot.source==='bilibili-season-view-api'){
+        const member=snapshot.seasonEpisode;
+        const sourceVideoUrl=`https://www.bilibili.com/video/${observation.sourceVideoBvid}/`;
+        if(!member || !r.relations.some(link=>link.role==='same-season-source'&&link.url===sourceVideoUrl) ||
+          snapshot.requestUrl!==sourceUrl||snapshot.sourceSha256!==observation.responseSha256||
+          member.seasonId!==observation.seasonId||member.sourceVideoBvid!==observation.sourceVideoBvid||
+          member.bvid!==r.bvid||member.title!==r.sourceTitle||
+          member.publisherId!==observation.publisherId||member.likes!==count||
+          member.pubdate!==observation.pubdate||snapshot.accessedAt!==observedAt){
+          throw new Error('Season like evidence must identify the matching episode in its official response');
+        }
+      }
       if(r.publishedAt!==undefined){
         const published=new Date(r.publishedAt);
         if(!Number.isSafeInteger(observation.pubdate)||published.getTime()!==observation.pubdate*1000||

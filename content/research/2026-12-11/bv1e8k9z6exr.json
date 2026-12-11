@@ -1,0 +1,46 @@
+{
+  "url": "https://www.bilibili.com/video/BV1E8k9z6Exr/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:19:46.275Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1E8k9z6Exr",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1E8k9z6Exr",
+    "title": "大肥鱼：魔镜啊魔镜「谁是这个世界上最强的AI」【bilibilionly同人扶持计划】",
+    "owner": {
+      "name": "selamat_pagi",
+      "mid": 30098145
+    },
+    "pubdate": 1796658942,
+    "duration": 38
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20Claude%20%E5%90%8C%E4%BA%BA%E8%A1%A5%E7%95%AA&order=pubdate",
+    "observedAt": "2026-12-11T09:17:40.821Z",
+    "httpStatus": 200,
+    "htmlSha256": "c585ad09743fa008fc1da51a283be4cb456ac9e76afbf41efa28e3f6664975e8",
+    "indexedTitle": "大肥鱼：魔镜啊魔镜「谁是这个世界上最强的AI」【bilibilionly同人扶持计划】",
+    "indexedPublisher": "selamat_pagi"
+  },
+  "sourceSha256": "deca0a83fcaf5329e3f9a5c3a9f6ae20eef18f04d90d7f5e1a3415f0903bf021",
+  "descriptionSha256": "9c17560d81fed29b12a082621a3af7a22382c7e3227953ed199b89fb7d439aaf",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 257713,
+      "name": "我bilibilionly投了"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/7ac43e9725c281757492d63b6178ba8242df751a.jpg",
+    "observedAt": "2026-12-11T09:19:46.966Z",
+    "httpStatus": 200,
+    "width": 2048,
+    "height": 1152,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 235501,
+    "sha256": "d19ea1f565db5d193d77dc1f12a0cc6b67cf4a1485e2b4d2ff97e33ac877a90f"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

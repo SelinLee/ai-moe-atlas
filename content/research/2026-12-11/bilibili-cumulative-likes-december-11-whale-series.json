@@ -1,0 +1,28 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "contextUrl": "https://www.bilibili.com/zh-Hans",
+  "contextHttpStatus": 200,
+  "capturedAt": "2026-12-11T09:18:09.226Z",
+  "metric": "total-likes",
+  "source": "bilibili-season-view-api",
+  "field": "data.ugc_season.sections[].episodes[].arc.stat.like",
+  "scope": "selected-catalog-and-candidates",
+  "videos": [
+    {
+      "bvid": "BV1hyWF61EnQ",
+      "sourceVideoBvid": "BV1WoHJ6HEU9",
+      "seasonId": 9419935,
+      "responseSha256": "155fa1423b05908257ec16ac001be81bf1285c0dc5e5b2c4fcbe5fb22d4a4e44",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1WoHJ6HEU9",
+      "observedAt": "2026-12-11T09:18:09.226Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "我要给鲸鲸完整的一生",
+      "publisher": "512g平安果",
+      "publisherId": 3546822920374488,
+      "publicationDate": "2026-10-13",
+      "pubdate": 1791865476,
+      "likes": 70025
+    }
+  ]
+}

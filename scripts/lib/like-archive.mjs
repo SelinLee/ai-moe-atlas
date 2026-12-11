@@ -5,10 +5,15 @@ const dayPattern = /^\d{4}-\d{2}-\d{2}$/;
 const filenamePattern = /^(bilibili-cumulative-likes(?:-[a-z0-9]+)*)\.json$/;
 const bvidPattern = /^BV[0-9A-Za-z]{10}$/;
 const videoEndpoint = 'https://api.bilibili.com/x/web-interface/view?bvid=';
+const likeFields = new Map([
+  ['bilibili-view-api', 'data.stat.like'],
+  ['bilibili-season-view-api', 'data.ugc_season.sections[].episodes[].arc.stat.like'],
+]);
 const searchPagePattern = /^https:\/\/search\.bilibili\.com\/(?:zh-Hans\/)?all\?keyword=[^&]+&order=pubdate$/;
 const selectiveScopes = ['candidates-and-previous-failures','selected-catalog-and-candidates'];
 const snapshotFields = ['method','contextUrl','contextHttpStatus','capturedAt','metric','source','field','scope','videos','pendingCandidates','refreshFailures'];
 const videoFields = ['bvid','snapshotUrl','observedAt','httpStatus','code','title','publisher','publisherId','publicationDate','pubdate','likes'];
+const seasonVideoFields = [...videoFields,'sourceVideoBvid','seasonId','responseSha256'];
 const failureFields = ['bvid','requestUrl','observedAt','httpStatus','code'];
 const candidateFields = ['bvid','requestUrl','observedAt','httpStatus','code','discoveredTitle','status','likes','previousEvidence','previousObservedAt','publicPage','discoveryUrl','discoveredAt','searchIndex'];
 const pageFields = ['url','finalUrl','httpStatus','accessedAt','title','outcome'];
@@ -20,18 +25,30 @@ const hasOnly = (value, fields) => value && typeof value === 'object' && !Array.
   && Object.keys(value).every(key => fields.includes(key));
 const hasScalarValues = value => Object.values(value).every(item => item === null || ['string','number'].includes(typeof item));
 
+export function matchesBilibiliLikeSource(snapshot, row) {
+  if (!row || !bvidPattern.test(row.bvid) || row.httpStatus !== 200 || row.code !== 0 ||
+    !likeFields.has(snapshot.source) || snapshot.field !== likeFields.get(snapshot.source)) return false;
+  if (snapshot.source === 'bilibili-view-api') {
+    return hasOnly(row, videoFields) && row.snapshotUrl === videoEndpoint + row.bvid;
+  }
+  return hasOnly(row, seasonVideoFields) && bvidPattern.test(row.sourceVideoBvid) && row.sourceVideoBvid !== row.bvid &&
+    row.snapshotUrl === videoEndpoint + row.sourceVideoBvid &&
+    Number.isSafeInteger(row.seasonId) && row.seasonId > 0 && sha256Pattern.test(row.responseSha256);
+}
+
 function isPublicSnapshot(snapshot) {
-  if (!hasOnly(snapshot, snapshotFields) || snapshot.source !== 'bilibili-view-api' || snapshot.metric !== 'total-likes'
-    || snapshot.field !== 'data.stat.like' || !Number.isFinite(Date.parse(snapshot.capturedAt))
+  const fromSeason = snapshot.source === 'bilibili-season-view-api';
+  if (!hasOnly(snapshot, snapshotFields) || !likeFields.has(snapshot.source) || snapshot.field !== likeFields.get(snapshot.source)
+    || snapshot.metric !== 'total-likes' || !Number.isFinite(Date.parse(snapshot.capturedAt))
     || (snapshot.scope !== undefined && !selectiveScopes.includes(snapshot.scope))
     || !['https://www.bilibili.com/','https://www.bilibili.com/zh-Hans'].includes(snapshot.contextUrl)
     || !Array.isArray(snapshot.videos) || !Array.isArray(snapshot.pendingCandidates ?? [])
     || !Array.isArray(snapshot.refreshFailures ?? [])) return false;
   const {videos, pendingCandidates = [], refreshFailures = [], ...metadata} = snapshot;
+  if (fromSeason && (!videos.length || pendingCandidates.length || refreshFailures.length)) return false;
   const observedIds = [...videos, ...pendingCandidates, ...refreshFailures].map(row => row?.bvid);
   if (new Set(observedIds).size !== observedIds.length) return false;
-  return hasScalarValues(metadata) && videos.every(row => hasOnly(row, videoFields) && hasScalarValues(row) && bvidPattern.test(row.bvid)
-    && row.snapshotUrl === videoEndpoint + row.bvid && row.httpStatus === 200 && row.code === 0
+  return hasScalarValues(metadata) && videos.every(row => matchesBilibiliLikeSource(snapshot, row) && hasScalarValues(row)
     && Number.isSafeInteger(row.likes) && row.likes >= 0 && Number.isFinite(Date.parse(row.observedAt)))
     && refreshFailures.every(row => hasOnly(row, failureFields) && bvidPattern.test(row.bvid)
       && row.requestUrl === videoEndpoint + row.bvid && Number.isFinite(Date.parse(row.observedAt))
@@ -76,7 +93,7 @@ export async function readLikeArchive(root) {
       return {
         date, name: filename.slice(0, -5), path, route: `evidence/likes/${date}/${filename}`,
         bytes, sha256: createHash('sha256').update(bytes).digest('hex'),
-        capturedAt: snapshot.capturedAt, scope: snapshot.scope, videoCount: snapshot.videos.length,
+        capturedAt: snapshot.capturedAt, scope: snapshot.scope, source: snapshot.source, videoCount: snapshot.videos.length,
         pendingCount: snapshot.pendingCandidates?.length ?? 0, refreshFailures: snapshot.refreshFailures ?? [],
       };
     }));

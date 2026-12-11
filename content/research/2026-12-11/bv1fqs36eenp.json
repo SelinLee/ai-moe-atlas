@@ -1,0 +1,46 @@
+{
+  "url": "https://www.bilibili.com/video/BV1FQs36eEnP/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:20:04.112Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1FQs36eEnP",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1FQs36eEnP",
+    "title": "人，给你看狐狸🦊 【GLM x Kimi】",
+    "owner": {
+      "name": "部部_Official",
+      "mid": 444406630
+    },
+    "pubdate": 1794646272,
+    "duration": 11
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Kimi%20%E6%99%BA%E8%B0%B1%20%E5%B0%8F%E7%8B%90%E7%8B%B8%20%E6%89%8B%E4%B9%A6&order=click",
+    "observedAt": "2026-12-11T09:17:57.513Z",
+    "httpStatus": 200,
+    "htmlSha256": "e8ee34dfd0655cce5df057ac8ca7af411de14d2d5d98853a3256bc9f87cd7cfd",
+    "indexedTitle": "人，给你看狐狸🦊 【GLM x Kimi】",
+    "indexedPublisher": "部部_Official"
+  },
+  "sourceSha256": "9a161496eb77dfde449eecc230e765a5f51625d4bd9011de5a114d370af3984b",
+  "descriptionSha256": "d0b3a758f879d29d8f452a8b303b405d2aaf457c624fcf2edbcf3b1acfd84e04",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/09d3aff33f0f508ca9788fff3d02cfd604f1353a.jpg",
+    "observedAt": "2026-12-11T09:20:05.502Z",
+    "httpStatus": 200,
+    "width": 1080,
+    "height": 607,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 86520,
+    "sha256": "f709153d8f21a6b3454abe1e7cb39b8d40573ab000e3bcb5c099c1f9fbe0705a"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

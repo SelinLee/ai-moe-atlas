@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV15h1izoERE/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:20:11.037Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV15h1izoERE",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV15h1izoERE",
+    "title": "大肥鱼的圣诞卡点舞",
+    "owner": {
+      "name": "夜阴白阳",
+      "mid": 1782953461
+    },
+    "pubdate": 1796134860,
+    "duration": 16
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%9C%A3%E8%AF%9E%20%E5%8A%A8%E7%94%BB&order=click",
+    "observedAt": "2026-12-11T09:18:01.677Z",
+    "httpStatus": 200,
+    "htmlSha256": "11a2e5d384b714d4c1536570b6b58a75cc16ffa1e6b36c245b0ef107c9ef5d1c",
+    "indexedTitle": "大肥鱼的圣诞卡点舞",
+    "indexedPublisher": "夜阴白阳"
+  },
+  "sourceSha256": "aa4553987c7e7efe12399877d41dbb1119165341d954cec29e05fe404b1c638e",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/42ef3870219c68df3a2de0fcceb778b7df7cb166.jpg",
+    "observedAt": "2026-12-11T09:20:11.955Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 828635,
+    "sha256": "bccc921b6f294819b010310459e6d9ea635a53674d91d77ab1e314feb922bb90"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

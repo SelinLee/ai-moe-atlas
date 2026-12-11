@@ -1,0 +1,46 @@
+{
+  "url": "https://www.bilibili.com/video/BV1k4sH6hEn3/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:20:07.251Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1k4sH6hEn3",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1k4sH6hEn3",
+    "title": "I Can't Wait【Kimi GLM Deepseek】",
+    "owner": {
+      "name": "部部_Official",
+      "mid": 444406630
+    },
+    "pubdate": 1794750891,
+    "duration": 95
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Kimi%20%E6%99%BA%E8%B0%B1%20%E5%B0%8F%E7%8B%90%E7%8B%B8%20%E6%89%8B%E4%B9%A6&order=click",
+    "observedAt": "2026-12-11T09:17:57.513Z",
+    "httpStatus": 200,
+    "htmlSha256": "e8ee34dfd0655cce5df057ac8ca7af411de14d2d5d98853a3256bc9f87cd7cfd",
+    "indexedTitle": "I Can&#x27;t Wait【Kimi GLM Deepseek】",
+    "indexedPublisher": "部部_Official"
+  },
+  "sourceSha256": "d158d11faeb77c41986b892951f1bc5d9b93a399a38df5ce6b76349182dd0723",
+  "descriptionSha256": "b0680b6671a0d164120b5e89e5c0ce899c6b3469681ffb2b6e3f7422cccb4198",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/c3a6f7014c29f2eda21ee3bdd5fbd5e7ac36e5ab.jpg",
+    "observedAt": "2026-12-11T09:20:08.046Z",
+    "httpStatus": 200,
+    "width": 861,
+    "height": 484,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 50299,
+    "sha256": "3d55ad8c843f96fc466cefe98f66c824fe5e63197bf97256e8adabf4b9e68a6d"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

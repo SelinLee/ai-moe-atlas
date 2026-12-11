@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1KxkqzuEbR/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:19:58.340Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1KxkqzuEbR",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1KxkqzuEbR",
+    "title": "豆包这种被群嘲的AI，病娇起来最狠了！【AI娘小剧场】",
+    "owner": {
+      "name": "小椒不辣",
+      "mid": 424483759
+    },
+    "pubdate": 1796292360,
+    "duration": 207
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E8%B1%86%E5%8C%85%20%E5%B0%8F%E7%81%AB%E5%B1%B1%20%E6%8B%9F%E4%BA%BA%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T09:17:49.415Z",
+    "httpStatus": 200,
+    "htmlSha256": "5c1d92b4921e3947a753fd89cee5465a6732cab4bb53142c2331bfae8dc6ba82",
+    "indexedTitle": "豆包这种被群嘲的AI，病娇起来最狠了！【AI娘小剧场】",
+    "indexedPublisher": "小椒不辣"
+  },
+  "sourceSha256": "9dc8dc57ef0ba3897bb123e2f4850e8c8441c633700a66ed85ecd5b19c123bdd",
+  "descriptionSha256": "41a66bb94f9e4a616bd2def837de9b0dcd7162cf621ac8d15efc8d38cb1cefb1",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/e098c3ce14f0f5440baff737328abe40e2f8d693.jpg",
+    "observedAt": "2026-12-11T09:19:59.213Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1439,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 372846,
+    "sha256": "ea86308a98ced586625bee4fa1f9a129ab09b1ff3ff398cf2b1954ee4b353f48"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

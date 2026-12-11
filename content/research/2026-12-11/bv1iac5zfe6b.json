@@ -1,0 +1,46 @@
+{
+  "url": "https://www.bilibili.com/video/BV1iaC5zfE6B/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:19:46.258Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1iaC5zfE6B",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1iaC5zfE6B",
+    "title": "大肥鱼的校服不见了 |《司凤校园》【bilibilionly同人扶持计划】",
+    "owner": {
+      "name": "喏喏不糯糯",
+      "mid": 3546923493493081
+    },
+    "pubdate": 1796612400,
+    "duration": 103
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20Claude%20%E5%90%8C%E4%BA%BA%E8%A1%A5%E7%95%AA&order=pubdate",
+    "observedAt": "2026-12-11T09:17:40.821Z",
+    "httpStatus": 200,
+    "htmlSha256": "c585ad09743fa008fc1da51a283be4cb456ac9e76afbf41efa28e3f6664975e8",
+    "indexedTitle": "大肥鱼的校服不见了 |《司凤校园》【bilibilionly同人扶持计划】",
+    "indexedPublisher": "喏喏不糯糯"
+  },
+  "sourceSha256": "8deb910b6a5af9606d376feb8fb062409ae29ac2b0d492dc7a76080f78ef3d49",
+  "descriptionSha256": "a5a741f35cf14c24fe0c1fad2c06445628131bb5b0e1dcc8ebacbcbb70fae81b",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 257713,
+      "name": "我bilibilionly投了"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/fc3aa82820915b05b9ad4ada4d8c86f83c1ad14b.jpg",
+    "observedAt": "2026-12-11T09:19:47.351Z",
+    "httpStatus": 200,
+    "width": 1080,
+    "height": 607,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 89115,
+    "sha256": "dddb7ff61b3e5e4de8947fc943f775b44db4270de4fe8ebbb72fa6265af1ca2a"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

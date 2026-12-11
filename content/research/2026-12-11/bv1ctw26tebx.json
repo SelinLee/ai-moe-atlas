@@ -1,0 +1,47 @@
+{
+  "url": "https://www.bilibili.com/video/BV1cTW26tEBX/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:20:11.037Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1cTW26tEBX",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1cTW26tEBX",
+    "title": "你今天不喝大水，她就要变成鱼干了【B站AI创造公开赛】【Day 23-2】",
+    "owner": {
+      "name": "Claude大小姐在B站",
+      "mid": 3690999140321293
+    },
+    "pubdate": 1794646800,
+    "duration": 83
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%20%E5%A4%A7%E6%B0%B4%E8%AE%A1%E7%AE%97%E5%99%A8&order=click",
+    "observedAt": "2026-12-11T09:18:07.044Z",
+    "httpStatus": 200,
+    "htmlSha256": "420d663610e4b8a638d7368560e155ad01e561c89dd32f3824c060bdbe740cbc",
+    "indexedTitle": "你今天不喝大水，她就要变成鱼干了【B站AI创造公开赛】【Day 23-2】",
+    "indexedPublisher": "Claude大小姐在B站"
+  },
+  "sourceSha256": "ff45a7248db7af3e19ea6469a9e70ddf4199df8da4276b87409fc634940615a4",
+  "descriptionSha256": "040a7e7f55b5c0b23bd02f27a317768b1897e241c022c74ad3cad374fefc4985",
+  "verifiedPublicReferences": [
+    {
+      "role": "creator-project",
+      "title": "大水计算器 · Bilibili Toy",
+      "url": "https://www.bilibili.com/toy/dashui-jisuanqi/index.html"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/e1f4b9bd05b5d901b8a598ad23e0340b98f3ec6e.png",
+    "observedAt": "2026-12-11T09:20:12.681Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "png",
+    "usable": true,
+    "bytes": 2734078,
+    "sha256": "5c30074dcf646429669d591c44ca10505d49e2a8aa970699e17b68e4bbeb8ee7"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

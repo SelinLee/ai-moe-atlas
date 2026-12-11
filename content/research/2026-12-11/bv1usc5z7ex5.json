@@ -1,0 +1,46 @@
+{
+  "url": "https://www.bilibili.com/video/BV1USC5z7Ex5/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:19:49.085Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1USC5z7Ex5",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1USC5z7Ex5",
+    "title": "同人弹幕射击游戏《大肥鱼vs大肥鱼vs大肥鱼》宣传PV【B站AI创造公开赛】",
+    "owner": {
+      "name": "2026wzh",
+      "mid": 499240760
+    },
+    "pubdate": 1796601600,
+    "duration": 122
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20Claude%20%E5%90%8C%E4%BA%BA%E8%A1%A5%E7%95%AA&order=pubdate",
+    "observedAt": "2026-12-11T09:17:40.821Z",
+    "httpStatus": 200,
+    "htmlSha256": "c585ad09743fa008fc1da51a283be4cb456ac9e76afbf41efa28e3f6664975e8",
+    "indexedTitle": "同人弹幕射击游戏《大肥鱼vs大肥鱼vs大肥鱼》宣传PV【B站AI创造公开赛】",
+    "indexedPublisher": "2026wzh"
+  },
+  "sourceSha256": "bbabdecef54f2d21881497c21330da231a7914ed93fb188460e0b47cd65f12bb",
+  "descriptionSha256": "6960ff2b54aeb5980400f1577f83bdb03c8b70e58c2469a397e20de2100742f4",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 290500073,
+      "name": "罐装毕加索"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/37eca27c8cdf689d67247903d07823c9cae21d8f.jpg",
+    "observedAt": "2026-12-11T09:19:49.412Z",
+    "httpStatus": 200,
+    "width": 618,
+    "height": 347,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 62902,
+    "sha256": "de627fa492cf28cc1a943c785c7abfdb280bdb7609085dfed104fcc15a0a8ecb"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

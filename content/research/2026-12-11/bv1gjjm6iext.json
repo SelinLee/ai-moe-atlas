@@ -1,0 +1,47 @@
+{
+  "url": "https://www.bilibili.com/video/BV1gjJm6iExT/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:20:14.468Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1gjJm6iExT",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1gjJm6iExT",
+    "title": "【哦鲸鲸？！】我要给鲸鲸完整的一生？！大肥鱼数字生命壁纸来啦！！！",
+    "owner": {
+      "name": "放假都是假的",
+      "mid": 87810951
+    },
+    "pubdate": 1792117800,
+    "duration": 127
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E6%88%91%E8%A6%81%E7%BB%99%E9%B2%B8%E9%B2%B8%E5%AE%8C%E6%95%B4%E7%9A%84%E4%B8%80%E7%94%9F&order=click",
+    "observedAt": "2026-12-11T09:18:11.808Z",
+    "httpStatus": 200,
+    "htmlSha256": "a2f6f08933d60503ccd6ecc86995f90c60bf5b79850a30dd1f2c4a33c3a2ec8d",
+    "indexedTitle": "【哦鲸鲸？！】我要给鲸鲸完整的一生？！大肥鱼数字生命壁纸来啦！！！",
+    "indexedPublisher": "放假都是假的"
+  },
+  "sourceSha256": "5b3273cf312a9797b130743e0202fe30ba05a9b25521f82dbdee67a83f21a091",
+  "descriptionSha256": "8d90d699b64d6a1cc4fcda2408f03c705bcf5862f1dcb9ea8f1c697392f3259d",
+  "verifiedPublicReferences": [
+    {
+      "role": "workshop-publication",
+      "title": "Steam Workshop · Deepseek 图鲸鲸",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3820189840"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/460343acee96afabfa3ac22a1748fe7469f70ded.jpg",
+    "observedAt": "2026-12-11T09:20:14.823Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 320695,
+    "sha256": "abe687cdc4de0c5490a018264158c918649a37b0ced3268121e63d6f147cef0a"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

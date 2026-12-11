@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1qrkZzUECz/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:20:07.246Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1qrkZzUECz",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1qrkZzUECz",
+    "title": "大肥鱼的圣诞之星",
+    "owner": {
+      "name": "爱神的弓没有弦",
+      "mid": 361235794
+    },
+    "pubdate": 1796715033,
+    "duration": 16
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%9C%A3%E8%AF%9E%20%E5%8A%A8%E7%94%BB&order=click",
+    "observedAt": "2026-12-11T09:18:01.677Z",
+    "httpStatus": 200,
+    "htmlSha256": "11a2e5d384b714d4c1536570b6b58a75cc16ffa1e6b36c245b0ef107c9ef5d1c",
+    "indexedTitle": "大肥鱼的圣诞之星",
+    "indexedPublisher": "爱神的弓没有弦"
+  },
+  "sourceSha256": "c8333a918b41806b6105a45ec10b076bdcf9981cfe5d0a1cf0369e960469e5eb",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/c0c9a18146751269266f028516ca09ceb30e81f0.jpg",
+    "observedAt": "2026-12-11T09:20:08.898Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 271977,
+    "sha256": "28159ee85099ba39c3acbfad0ce6a230b773e2526abe7956196f3249e185fae6"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

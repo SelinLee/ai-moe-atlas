@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1rqWk6nEYF/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:20:14.478Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rqWk6nEYF",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1rqWk6nEYF",
+    "title": "“我要给她完整的一生。”鲸鲸版｜构成图",
+    "owner": {
+      "name": "RoXenPictures",
+      "mid": 387074711
+    },
+    "pubdate": 1794634415,
+    "duration": 32
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E6%88%91%E8%A6%81%E7%BB%99%E9%B2%B8%E9%B2%B8%E5%AE%8C%E6%95%B4%E7%9A%84%E4%B8%80%E7%94%9F&order=click",
+    "observedAt": "2026-12-11T09:18:11.808Z",
+    "httpStatus": 200,
+    "htmlSha256": "a2f6f08933d60503ccd6ecc86995f90c60bf5b79850a30dd1f2c4a33c3a2ec8d",
+    "indexedTitle": "“我要给她完整的一生。”鲸鲸版｜构成图",
+    "indexedPublisher": "RoXenPictures"
+  },
+  "sourceSha256": "65fd8ce35b32fdd8d881646a2143c87488ed9fd9bfc08e631d0c6e29e386e5c0",
+  "descriptionSha256": "2fe5e47ac7eb06a1a7dd55fdb8c66108172739e14a2736db32822aea4018daab",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/4423675c3182e752942a1beeb54e83e4ad841d7c.jpg",
+    "observedAt": "2026-12-11T09:20:15.557Z",
+    "httpStatus": 200,
+    "width": 1440,
+    "height": 810,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 80513,
+    "sha256": "d15932cc225639aab4b14b9664b9517c85bab748ce0a3186605c14b30755b280"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1DkCvzkEav/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:19:40.482Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1DkCvzkEav",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1DkCvzkEav",
+    "title": "大肥鱼和Claude该怎么抓(′▽`〃)",
+    "owner": {
+      "name": "风一吹就哗啦啦",
+      "mid": 3546937993201893
+    },
+    "pubdate": 1796816200,
+    "duration": 31
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20Claude%20%E5%90%8C%E4%BA%BA%E8%A1%A5%E7%95%AA&order=pubdate",
+    "observedAt": "2026-12-11T09:17:40.821Z",
+    "httpStatus": 200,
+    "htmlSha256": "c585ad09743fa008fc1da51a283be4cb456ac9e76afbf41efa28e3f6664975e8",
+    "indexedTitle": "大肥鱼和Claude该怎么抓(′▽`〃)",
+    "indexedPublisher": "风一吹就哗啦啦"
+  },
+  "sourceSha256": "59be6002524998d84d8a88e84afa1d70dba8ec2b69dca1dd7804b4c400003444",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/cfa6d828b0d6b46cc79e9677db8af14c0e6af707.jpg",
+    "observedAt": "2026-12-11T09:19:44.468Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 371649,
+    "sha256": "a23eb11996d3f7d96c3a72831e47ef93a072a525e8c259bc81781f998fd7b704"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

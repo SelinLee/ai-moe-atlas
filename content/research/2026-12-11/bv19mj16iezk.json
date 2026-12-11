@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV19mJ16iEzk/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:20:01.003Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV19mJ16iEzk",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV19mJ16iEzk",
+    "title": "Deep小剧场：豆包也想变得受欢迎。",
+    "owner": {
+      "name": "安如往昔_lm",
+      "mid": 644596
+    },
+    "pubdate": 1792380600,
+    "duration": 87
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E8%B1%86%E5%8C%85%20%E5%B0%8F%E7%81%AB%E5%B1%B1%20%E6%8B%9F%E4%BA%BA%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T09:17:49.415Z",
+    "httpStatus": 200,
+    "htmlSha256": "5c1d92b4921e3947a753fd89cee5465a6732cab4bb53142c2331bfae8dc6ba82",
+    "indexedTitle": "Deep小剧场：豆包也想变得受欢迎。",
+    "indexedPublisher": "安如往昔_lm"
+  },
+  "sourceSha256": "fa5dfeea44773cc042ad6cde221e056449eaeb57cff2df10b10df1c379f9c7d2",
+  "descriptionSha256": "907c42badec66fa491df8705ba933ad9a080b323133063bced1201be2f17ef78",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/2a090dbb5c2a735f238aa2801a804c3d80176114.jpg",
+    "observedAt": "2026-12-11T09:20:01.644Z",
+    "httpStatus": 200,
+    "width": 1080,
+    "height": 607,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 46104,
+    "sha256": "cff2512532dae34d9311ea91e7041657bcfd9e13ee7f4ebeaba437e75bc2b450"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

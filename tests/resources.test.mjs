@@ -7,7 +7,7 @@ import {fileURLToPath} from 'node:url';
 import {assertResources,assertResourceCollections,readPendingAnimationCandidates} from '../scripts/lib/resources.mjs';
 import {beijingTime,byCumulativeLikes,byPublicationTime} from '../src/lib/animation-ranking.mjs';
 import {rankSongsByLikes} from '../src/lib/song-ranking.mjs';
-import {readLikeArchive} from '../scripts/lib/like-archive.mjs';
+import {matchesBilibiliLikeSource,readLikeArchive} from '../scripts/lib/like-archive.mjs';
 const root=new URL('../',import.meta.url);
 const registry=JSON.parse(await readFile(new URL('content/resources.json',root),'utf8'));
 test('serial upload order preserves explicit episode numbers and split postings independently',()=>{
@@ -107,4 +107,14 @@ test('the public like archive retains current evidence bytes and historical batc
     assert.notEqual(Date.parse(previous.likes.observedAt),Date.parse(failure.observedAt));
   }
   assert.ok(archives.some(archive=>archive.route==='evidence/likes/2026-11-07/bilibili-cumulative-likes.json'));
+});
+
+test('a season like observation requires the official response for its identified sibling video',async()=>{
+  const record=registry.records.find(row=>row.bvid==='BV1hyWF61EnQ');
+  const snapshot=JSON.parse(await readFile(new URL(record.likes.evidence.path,root)));
+  const [episode]=snapshot.videos;
+  assert.ok(matchesBilibiliLikeSource(snapshot,episode));
+  assert.equal(matchesBilibiliLikeSource(snapshot,{...episode,sourceVideoBvid:episode.bvid}),false);
+  assert.equal(matchesBilibiliLikeSource(snapshot,{...episode,snapshotUrl:episode.snapshotUrl.replace(episode.sourceVideoBvid,episode.bvid)}),false);
+  await assert.rejects(()=>assertResources({...registry,pendingAnimationEvidence:undefined,records:[{...record,relations:[]}]},root),/matching episode/);
 });
