@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1uakCzbEEu/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:20:46.719Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1uakCzbEEu",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1uakCzbEEu",
+    "title": "AI 做的鲸鱼娘，落在真实桌面上偷吃一个饭团",
+    "owner": {
+      "name": "屿团子",
+      "mid": 3747574427158753
+    },
+    "pubdate": 1796303138,
+    "duration": 37
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E6%A1%8C%E5%AE%A0%20%E7%9C%9F%E5%AE%9E%E6%BC%94%E7%A4%BA&order=click",
+    "observedAt": "2026-12-11T08:18:49.011Z",
+    "httpStatus": 200,
+    "htmlSha256": "f2bdf5e97dbca8ff199955b45fee89440278529ad20e38665806a5527a6a882f",
+    "indexedTitle": "AI 做的鲸鱼娘，落在真实桌面上偷吃一个饭团",
+    "indexedPublisher": "屿团子"
+  },
+  "sourceSha256": "c52dede9cde6b425096e60e47c695f9706869c336137457798af52639bbf8c22",
+  "descriptionSha256": "fbbc223e5b0a696fedc29173c98f6d81670995341944c91fcb559388728a79f1",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/2d660e80a00c60d9182c2bb9c2d16dac12a10577.png",
+    "observedAt": "2026-12-11T08:20:54.706Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "png",
+    "usable": true,
+    "bytes": 1530656,
+    "sha256": "dc156681c85cd588e94e14b2e2a0a12928dcc1de7759ea8c977d02035af9e15d"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

@@ -1,0 +1,45 @@
+{
+  "url": "https://www.bilibili.com/video/BV1A5yzzVEs7/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:21:00.240Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1A5yzzVEs7",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1A5yzzVEs7",
+    "title": "大小姐驾到《千问GO》！",
+    "owner": {
+      "name": "千问APP",
+      "mid": 3546929323575369
+    },
+    "pubdate": 1795597200,
+    "duration": 189
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%8D%83%E9%97%AE%E5%A4%A7%E5%B0%8F%E5%A7%90&order=click",
+    "observedAt": "2026-12-11T08:18:57.158Z",
+    "httpStatus": 200,
+    "htmlSha256": "8b0556a4a6694ada1cf129de6a206544a874f0d323f9a5b1cffda1a73a8f97ba",
+    "indexedTitle": "大小姐驾到《千问GO》！",
+    "indexedPublisher": "千问APP"
+  },
+  "sourceSha256": "9cc582b206cb59a637f703d3809b9b1cf5a7b445a2506b33b414a071fe192efe",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/3ac0f1903c911f1fdc4e1694e773acce118d8895.jpg",
+    "observedAt": "2026-12-11T08:21:01.143Z",
+    "httpStatus": 200,
+    "width": 1672,
+    "height": 940,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 318631,
+    "sha256": "5e0e7de21466fee7f0d390c1df53ff4bfb37990380eb1ef77de16a59b62e303a"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload.",
+  "publisherVerification": {
+    "path": "content/research/2026-12-11/qwen-app-bilibili-publisher-profile.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "b649108c3e6862e9fd928e55bd3b67676745bdb30e68a1ce0c1572788b3fa643"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "url": "https://www.bilibili.com/video/BV1QJpi6yEnA/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:21:15.710Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1QJpi6yEnA",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1QJpi6yEnA",
+    "title": "[GLM]小狐狸乖乖躺下撒娇，太可爱了",
+    "owner": {
+      "name": "A15-Crusader",
+      "mid": 326791185
+    },
+    "pubdate": 1791607960,
+    "duration": 45
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=GLM%E5%A8%98&order=click",
+    "observedAt": "2026-12-11T08:19:19.540Z",
+    "httpStatus": 200,
+    "htmlSha256": "cba0f1c852fea9b8da37cd6dbf24a68ad97110878c1689770622d2b035ba2dff",
+    "indexedTitle": "[GLM]小狐狸乖乖躺下撒娇，太可爱了",
+    "indexedPublisher": "A15-Crusader"
+  },
+  "sourceSha256": "9f25ae8abbf31b6c5bb7af988e87662fe585d637685d9ecbcec11e9e27c863ce",
+  "descriptionSha256": "bdc5a6e876f81ef459314b2fd96e12fbc7794de476fc521001ed91c02bd55642",
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-cited-original-video",
+      "title": "BV1eh4y1t7C7",
+      "url": "https://www.bilibili.com/video/BV1eh4y1t7C7/"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/36895477f963829876f2a5adb59dc556a5055255.jpg",
+    "observedAt": "2026-12-11T08:21:16.319Z",
+    "httpStatus": 200,
+    "width": 705,
+    "height": 396,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 50810,
+    "sha256": "e467ac862e15934f747644d3078da5cb5be6d640feaf12dd8337290340d39dc5"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

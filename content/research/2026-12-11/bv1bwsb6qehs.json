@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1BWsB6qEHS/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:21:09.889Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1BWsB6qEHS",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1BWsB6qEHS",
+    "title": "地表最强媒婆，千问大小姐",
+    "owner": {
+      "name": "沉默寡言佰佰佰",
+      "mid": 38731235
+    },
+    "pubdate": 1795149000,
+    "duration": 63
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%8D%83%E9%97%AE%E5%A4%A7%E5%B0%8F%E5%A7%90&order=click",
+    "observedAt": "2026-12-11T08:18:57.158Z",
+    "httpStatus": 200,
+    "htmlSha256": "8b0556a4a6694ada1cf129de6a206544a874f0d323f9a5b1cffda1a73a8f97ba",
+    "indexedTitle": "地表最强媒婆，千问大小姐",
+    "indexedPublisher": "沉默寡言佰佰佰"
+  },
+  "sourceSha256": "e2047349f79bbf01d5fe0c03adef0cd0644f9d65b89e81d97c9aec7c704c2661",
+  "descriptionSha256": "758849242bb97c7370f80ebee4597fb1a1d767c645945d00530ad023c366923a",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/44f67f717d9a59c18d4a776ea57b9222dd55347b.jpg",
+    "observedAt": "2026-12-11T08:21:10.195Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 331072,
+    "sha256": "86f90dd7a82c97ee150250a3e8f340dcb6d4d63ce80c53df98c9a47742a0e12b"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

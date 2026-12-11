@@ -2,8 +2,19 @@ import evidence from '../../content/upload-cover-links.json';
 import type { Locale } from './i18n';
 import { navigation } from './navigation';
 
+const registeredProjectCovers = new Map(
+  [...evidence.githubCovers, ...evidence.projectExternalPreviews].map(cover => [cover.publication, cover] as const),
+);
+const linkedSourcePreviews = evidence.linkedSourcePreviews.flatMap(link => {
+  const cover = registeredProjectCovers.get(link.referencedPublication);
+  if (!cover) return [];
+  const sourceUrl = ('sourceUrl' in cover && cover.sourceUrl) || cover.publication;
+  const linkUrl = ('linkUrl' in cover && cover.linkUrl) || cover.imageUrl;
+  return [{ publication: link.publication, linkUrl, sourceUrl }];
+});
+
 export const uploadCoverByPublication = new Map(
-  [...evidence.covers, ...evidence.bilibiliPostImages, ...evidence.githubIssueImages, ...evidence.hatenaPostImages, ...evidence.noteCovers, ...evidence.githubCovers, ...evidence.projectExternalPreviews, ...evidence.steamCovers, ...evidence.youtubeCovers, ...evidence.appleMusicCovers, ...evidence.niconicoCovers, ...evidence.musicPageCovers, ...evidence.characterCovers]
+  [...evidence.covers, ...evidence.bilibiliPostImages, ...evidence.githubIssueImages, ...evidence.hatenaPostImages, ...evidence.noteCovers, ...evidence.githubCovers, ...evidence.projectExternalPreviews, ...evidence.steamCovers, ...evidence.youtubeCovers, ...evidence.appleMusicCovers, ...evidence.niconicoCovers, ...evidence.musicPageCovers, ...evidence.characterCovers, ...linkedSourcePreviews]
     .map(cover => [cover.publication, 'linkUrl' in cover ? cover.linkUrl : cover.imageUrl] as const),
 );
 
@@ -17,6 +28,7 @@ export const projectCoverSources = new Map<string, string>([
     ? [[cover.publication, cover.sourceUrl] as const] : []),
   ...evidence.characterCovers.flatMap(cover => 'sourceUrl' in cover && cover.sourceUrl
     ? [[cover.publication, cover.sourceUrl] as const] : []),
+  ...linkedSourcePreviews.map(cover => [cover.publication, cover.sourceUrl] as const),
 ]);
 
 const projectPreviewLabels = {
@@ -55,7 +67,7 @@ const characterCoverLabels = {
 
 type CoverLabel = (typeof projectPreviewLabels)[keyof typeof projectPreviewLabels] |
   (typeof characterCoverLabels)[keyof typeof characterCoverLabels] |
-  'postAttachment' | 'releaseCover' | 'projectIcon' | 'characterSheet' | 'sourceArtwork';
+  'postAttachment' | 'releaseCover' | 'projectIcon' | 'characterSheet' | 'sourceArtwork' | 'linkedSourcePreview';
 
 const coverLabels = new Map<string, CoverLabel>([
   ...[...evidence.bilibiliPostImages, ...evidence.githubIssueImages, ...evidence.hatenaPostImages].map(cover => [cover.publication, 'postAttachment'] as const),
@@ -73,6 +85,7 @@ const coverLabels = new Map<string, CoverLabel>([
   ...evidence.characterCovers.map(cover => [cover.publication, characterCoverLabels[cover.kind as keyof typeof characterCoverLabels]] as const),
   ...[...evidence.appleMusicCovers, ...evidence.musicPageCovers.filter(cover => cover.coverKind === 'release')]
     .map(cover => [cover.publication, 'releaseCover'] as const),
+  ...linkedSourcePreviews.map(cover => [cover.publication, 'linkedSourcePreview'] as const),
 ]);
 
 export function uploadCoverLabelFor(publication: string, lang: Locale) {

@@ -1,0 +1,47 @@
+{
+  "url": "https://www.bilibili.com/video/BV1ijxB6KEJW/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:21:09.889Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ijxB6KEJW",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1ijxB6KEJW",
+    "title": "千问小姐战胜大肥鱼胜利结算",
+    "owner": {
+      "name": "霞沢木更",
+      "mid": 67937002
+    },
+    "pubdate": 1793385138,
+    "duration": 34
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%8D%83%E9%97%AE%E5%A4%A7%E5%B0%8F%E5%A7%90&order=click",
+    "observedAt": "2026-12-11T08:18:57.158Z",
+    "httpStatus": 200,
+    "htmlSha256": "8b0556a4a6694ada1cf129de6a206544a874f0d323f9a5b1cffda1a73a8f97ba",
+    "indexedTitle": "千问小姐战胜大肥鱼胜利结算",
+    "indexedPublisher": "霞沢木更"
+  },
+  "sourceSha256": "7f7e7ac3c92db59afac711065043beab6fec66882cbf124e2040762cb1676ac0",
+  "descriptionSha256": "e8c3f1666145b4d273372c53113f675446b91082ac872f52408364a7ca39c52f",
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-credited-inspiration",
+      "title": "Super_Pinkcat · 大肥鱼吃完白饭胜利结算",
+      "url": "https://www.bilibili.com/video/BV14oa961ELQ/"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/87f7785a5cdb0120345464059ec79615b28a2fd9.jpg",
+    "observedAt": "2026-12-11T08:21:10.610Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 106075,
+    "sha256": "afe9ea7c320221087566751eea20f433daec7169522af197019c809075ec35ab"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

@@ -1,0 +1,46 @@
+{
+  "url": "https://www.bilibili.com/video/BV1PRpA6kEXQ/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:21:18.037Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1PRpA6kEXQ",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1PRpA6kEXQ",
+    "title": "DeepSeek的饭被GLM给吃了",
+    "owner": {
+      "name": "不是琦露露的错哦",
+      "mid": 224591
+    },
+    "pubdate": 1791299908,
+    "duration": 26
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=GLM%E5%A8%98&order=click",
+    "observedAt": "2026-12-11T08:19:19.540Z",
+    "httpStatus": 200,
+    "htmlSha256": "cba0f1c852fea9b8da37cd6dbf24a68ad97110878c1689770622d2b035ba2dff",
+    "indexedTitle": "DeepSeek的饭被GLM给吃了",
+    "indexedPublisher": "不是琦露露的错哦"
+  },
+  "sourceSha256": "18d91001fffad6b718ac0b650a40e27ecb9a67286aa3eaf20a1cd4982caccf19",
+  "descriptionSha256": "0abafe7072d716239e81258d750afb487847fa3a8d91fb756920f24e39f0d974",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 3546971209992737,
+      "name": "小九爱干饭啊"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/20ac29596ee474ef4b824071b4d935d2a53eeecc.jpg",
+    "observedAt": "2026-12-11T08:21:18.806Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 269703,
+    "sha256": "5f290db287b1a847b43c49e2646f9d2c2eed4dcf6baab8c1640661e4cf96a5cc"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

@@ -299,7 +299,11 @@
     "id": "five-twenty-am",
     "title": {"zh": "5:20AM", "en": "5:20AM", "ja": "5:20AM"},
     "original": {"credit": "Soldier", "url": "https://music-tw.line.me/track/7440499001"},
-    "versions": [{"id": "bv1jqhv6hezn", "type": "cover"}, {"id": "bv1tn4n6beae", "type": "cover"}]
+    "versions": [
+      {"id": "bv1jqhv6hezn", "type": "cover"},
+      {"id": "bv1tn4n6beae", "type": "cover"},
+      {"id": "bv1fwcszcesx", "type": "mv"}
+    ]
   },
   {
     "id": "daughter-of-evil",
@@ -2120,6 +2124,42 @@
       {
         "id": "bv1vnc6zaecw",
         "type": "mv"
+      }
+    ]
+  },
+  {
+    "id": "hold-you-for-me",
+    "title": {
+      "zh": "Hold You For Me · 我想留住你",
+      "en": "Hold You For Me",
+      "ja": "Hold You For Me"
+    },
+    "original": {
+      "credit": "星落落_oi",
+      "url": "https://www.bilibili.com/video/BV1xiCBz5EuY/"
+    },
+    "versions": [
+      {
+        "id": "bv1xicbz5euy",
+        "type": "original-mv"
+      }
+    ]
+  },
+  {
+    "id": "black-cat-after-hours",
+    "title": {
+      "zh": "Black Cat After Hours · 凌晨两点的黑猫",
+      "en": "Black Cat After Hours",
+      "ja": "Black Cat After Hours"
+    },
+    "original": {
+      "credit": "Claude大小姐的日记本",
+      "url": "https://www.bilibili.com/video/BV1bhy2zCEiK/"
+    },
+    "versions": [
+      {
+        "id": "bv1bhy2zceik",
+        "type": "original-mv"
       }
     ]
   }

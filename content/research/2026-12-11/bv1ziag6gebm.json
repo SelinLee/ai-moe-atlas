@@ -1,0 +1,57 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Ziag6gEBm/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:21:15.735Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Ziag6gEBm",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1Ziag6gEBm",
+    "title": "GLM往前跑，别回头",
+    "owner": {
+      "name": "暮之鸣",
+      "mid": 38871361
+    },
+    "pubdate": 1790303348,
+    "duration": 40
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=GLM%E5%A8%98&order=click",
+    "observedAt": "2026-12-11T08:19:19.540Z",
+    "httpStatus": 200,
+    "htmlSha256": "cba0f1c852fea9b8da37cd6dbf24a68ad97110878c1689770622d2b035ba2dff",
+    "indexedTitle": "GLM往前跑，别回头",
+    "indexedPublisher": "暮之鸣"
+  },
+  "sourceSha256": "d133cdeb33c08d79ab108649eeb34220d3622c36083a3aaded410bd900aaf184",
+  "descriptionSha256": "d2ba817e3d9c3b46ccc344a2492ab8237533d271f4710a381b0b6adc8e28a9a3",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    },
+    {
+      "publisherId": 23315338,
+      "name": "这个刀子真甜"
+    }
+  ],
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-cited-original-video",
+      "title": "BV1G27g6YEtw",
+      "url": "https://www.bilibili.com/video/BV1G27g6YEtw/"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/c691056f4e672b8d4d43a03c8c028e7942bff90e.jpg",
+    "observedAt": "2026-12-11T08:21:16.026Z",
+    "httpStatus": 200,
+    "width": 285,
+    "height": 160,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 7667,
+    "sha256": "23c423fd0fffb78bffe71e812eb49b4cdff8027e9eada5ba7e32b590509b3080"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

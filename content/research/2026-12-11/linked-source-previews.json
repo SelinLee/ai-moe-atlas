@@ -1,0 +1,155 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "previews": [
+    {
+      "id": "dsh-tui-deepy-pixel-frames",
+      "publication": "https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/assets/deepy/README.md",
+      "referencedPublication": "https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md",
+      "relationRole": "interactive-project",
+      "sourceUrl": "https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md",
+      "previousEvidence": {
+        "path": "content/research/2026-12-09/deepy-pinned-frame-data.json",
+        "sha256": "05b3b5383c17e3620bd002585734539997b752098a3ac44f92e3be4f1868975a",
+        "kind": "browser-metadata-extract"
+      },
+      "referencedEvidence": {
+        "path": "content/research/2026-11-27/dsh-tui-deepy-pixel-whale.json",
+        "sha256": "d77453d4e3ff12f139916b4ae5e2c99c6282f62afa996ba7789f21fae46a9d3c",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-TUI/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md",
+        "sha256": "d84525e2bf2fd63da5091c3a93e43e52915eee315365101e5147ec4061974dac",
+        "bytes": 73335,
+        "httpStatus": 200,
+        "observedAt": "2026-12-11T08:19:20.310Z",
+        "gitBlob": "11cbee415f846862a5b7600dfead487d6e7faa58"
+      },
+      "image": {
+        "url": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-TUI/bf8a23c717c7b066190ceb39420cb80614fbc184/docs/assets/readme/preview-zh.svg",
+        "sha256": "67548a24cfe16cdef7054f9115d2183ab5af8ae0ebf63a4005b03e3b8f5cf420",
+        "bytes": 336899,
+        "httpStatus": 200,
+        "observedAt": "2026-12-11T08:19:20.800Z",
+        "width": 908,
+        "height": 756,
+        "gitBlob": "1f33747b45602516060040f7ad8e1fa8b8ad9782"
+      },
+      "connection": {
+        "type": "same-project-and-commit",
+        "commit": "bf8a23c717c7b066190ceb39420cb80614fbc184",
+        "readmeDeclaration": "<img src=\"docs/assets/readme/preview-zh.svg\" alt=\"dsh-TUI 会话录制：欢迎界面、补全、帮助与输入，以及像素鲸鱼动画。\" width=\"78%\">"
+      }
+    },
+    {
+      "id": "jiangchen-dafeiyu-pi-desktop",
+      "publication": "https://github.com/jiangchen528/dafeiyu-pet-pidesktop/blob/b277919a1293a334d32579618917328ca773f173/README.md",
+      "referencedPublication": "https://github.com/PC2005-cloud/dsh-pet/blob/29a5af50f60a63caeeace66a514f47ed3198d0fa/README.md",
+      "relationRole": "pinned-upstream-artwork-project",
+      "sourceUrl": "https://github.com/PC2005-cloud/dsh-pet/blob/29a5af50f60a63caeeace66a514f47ed3198d0fa/README.md",
+      "previousEvidence": {
+        "path": "content/research/2026-11-26/jiangchen-dafeiyu-pi-desktop.json",
+        "sha256": "77073e98292fd4fe4e2334868136c3a0ae978e4cc97673f64333f8ae49b8d941",
+        "kind": "browser-metadata-extract"
+      },
+      "referencedEvidence": {
+        "path": "content/research/2026-11-07/pc2005-dsh-pet.json",
+        "sha256": "1062dfd5a3f2e5bf879bcea3d1023e66a7058834886878168b67e0c37979c920",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://raw.githubusercontent.com/PC2005-cloud/dsh-pet/29a5af50f60a63caeeace66a514f47ed3198d0fa/README.md",
+        "sha256": "c2ba0bf63777533d9009795cce853e44952ed2f01fb08feb414a21f3a3d8cf87",
+        "bytes": 28358,
+        "httpStatus": 200,
+        "observedAt": "2026-12-11T08:19:22.765Z",
+        "gitBlob": "09b50a438623d08503803e356aac39bddd5b145e"
+      },
+      "image": {
+        "url": "https://raw.githubusercontent.com/PC2005-cloud/dsh-pet/29a5af50f60a63caeeace66a514f47ed3198d0fa/assets/screenshots/dsh-pet-running-3.png",
+        "sha256": "29e0ea883db736510b2874417cee4e608efdff2fe11c66554e9591506ad2232a",
+        "bytes": 556554,
+        "httpStatus": 200,
+        "observedAt": "2026-12-11T08:19:23.763Z",
+        "width": 2492,
+        "height": 1415,
+        "gitBlob": "fbcf59c84a9f3393afbd9a90def1cecfc64b36f4"
+      },
+      "connection": {
+        "type": "pinned-upstream-asset-notice",
+        "notice": {
+          "url": "https://raw.githubusercontent.com/jiangchen528/dafeiyu-pet-pidesktop/b277919a1293a334d32579618917328ca773f173/NOTICE.md",
+          "sha256": "e71b24abccf85a309c87cd92ea1ef4a823cec500a6f3ae832fa672a0d9d8d1c2",
+          "bytes": 1776,
+          "httpStatus": 200,
+          "observedAt": "2026-12-11T08:19:31.903Z",
+          "documentUrl": "https://github.com/jiangchen528/dafeiyu-pet-pidesktop/blob/b277919a1293a334d32579618917328ca773f173/NOTICE.md",
+          "gitBlob": "45489383dda48ff328dc9fbafbdfcfd5be4ec81c"
+        },
+        "creditedRepository": "https://github.com/PC2005-cloud/dsh-pet",
+        "creditedActions": 104
+      }
+    },
+    {
+      "id": "dsh-whale-scan-pinned-versions",
+      "publication": "https://github.com/LeeRolling/dsh-boot-suite/blob/429afec812cedb6ae087e451627d1272e9a99acf/templates/whale-girl-scan/NOTICE.md",
+      "referencedPublication": "https://github.com/NativeDog1/dsh-boot-animation/blob/24c711296cb4af2618fef4f65e81346a660fc67b/README.md",
+      "relationRole": "upstream-publisher-documentation",
+      "sourceUrl": "https://www.bilibili.com/video/BV1XZhd6fEBQ/",
+      "previousEvidence": {
+        "path": "content/research/2026-11-30/dsh-whale-scan-pinned-versions.json",
+        "sha256": "d80aa2d0e029668eb0da0f624768ac3c5414a0ca3284e6f0393915b39ba94384",
+        "kind": "browser-metadata-extract"
+      },
+      "referencedEvidence": {
+        "path": "content/research/2026-12-11/nativedog-creator-demo-cover.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "7fe9672b16ab6c91bdda81629ad80c7e5858ae8ecaa497796eb7cc0a994f6ffc"
+      },
+      "document": {
+        "url": "https://raw.githubusercontent.com/NativeDog1/dsh-boot-animation/24c711296cb4af2618fef4f65e81346a660fc67b/README.md",
+        "sha256": "24002497e48ea9d2462925c305775ff6e9f2bef377cabe69c05adb6ef79f8e7b",
+        "bytes": 33177,
+        "httpStatus": 200,
+        "observedAt": "2026-12-11T08:19:27.772Z",
+        "gitBlob": "d60d527f485fcc382a827cd3e6cf0dab7d8a185b"
+      },
+      "image": {
+        "url": "https://i0.hdslb.com/bfs/archive/821ea998fda57ff11ef6be291fdc989fbf4f605e.jpg",
+        "sha256": "e3a40daffd02ed1f1ef2ae945d6d98844c3c8f347bf5219e77b770e667fcba16",
+        "bytes": 177861,
+        "httpStatus": 200,
+        "observedAt": "2026-12-11T08:19:29.498Z",
+        "width": 1920,
+        "height": 1080
+      },
+      "connection": {
+        "type": "pinned-upstream-video-in-template-notice",
+        "upstreamFile": {
+          "id": "upstream-720p",
+          "repo": "NativeDog1/dsh-boot-animation",
+          "commit": "24c711296cb4af2618fef4f65e81346a660fc67b",
+          "path": "media/deepseek-cyberpunk-intro.mp4",
+          "url": "https://github.com/NativeDog1/dsh-boot-animation/blob/24c711296cb4af2618fef4f65e81346a660fc67b/media/deepseek-cyberpunk-intro.mp4",
+          "rawUrl": "https://raw.githubusercontent.com/NativeDog1/dsh-boot-animation/24c711296cb4af2618fef4f65e81346a660fc67b/media/deepseek-cyberpunk-intro.mp4",
+          "bytes": 1856280,
+          "sha256": "beabf5956e0b467e9f06f467b3f5b7a682abb6555c1b16aee1c27f7e5b334a58",
+          "gitBlob": "e60b15a7d1d54f94e51fbdb805fa7c91444d9a72",
+          "width": 1280,
+          "height": 720,
+          "videoCodec": "h264",
+          "frameRate": "24/1",
+          "durationSeconds": 7.05,
+          "audio": [
+            "aac"
+          ],
+          "acquiredAt": "2026-11-29T16:31:23.398Z"
+        },
+        "demonstration": "https://www.bilibili.com/video/BV1XZhd6fEBQ/",
+        "uploader": "---初音未来"
+      }
+    }
+  ],
+  "scope": "Three already registered preview files were downloaded again and matched byte-for-byte. Each link identifies the relevant source publication and has independent documentation connecting it to the catalog entry."
+}

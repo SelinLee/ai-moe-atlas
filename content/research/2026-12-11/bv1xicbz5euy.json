@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1xiCBz5EuY/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:21:18.014Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1xiCBz5EuY",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1xiCBz5EuY",
+    "title": "大肥鱼专辑第三首《Hold You For Me》（我想留住你），这首歌治愈了我，希望也能治愈你",
+    "owner": {
+      "name": "星落落_oi",
+      "mid": 30584746
+    },
+    "pubdate": 1796891400,
+    "duration": 237
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E6%98%9F%E8%90%BD%E8%90%BD%20%E5%A4%A7%E8%82%A5%E9%B1%BC&order=click",
+    "observedAt": "2026-12-11T08:19:23.483Z",
+    "httpStatus": 200,
+    "htmlSha256": "3247d51422478f60ca2513cdc31f508ebaa521aeb31885f85e41062b4b2cd588",
+    "indexedTitle": "大肥鱼专辑第三首《Hold You For Me》（我想留住你），这首歌治愈了我，希望也能治愈你",
+    "indexedPublisher": "星落落_oi"
+  },
+  "sourceSha256": "347a114a5d0c766bce1ea67422d704c0118f098afce971ef46a5e8cb891b4017",
+  "descriptionSha256": "43a06dbf5a4c9a1d1225547c44f17be8d4ab69b34fcb1a3ff9097970e248dd35",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/1f132390e22098dc382ac6083f814c97b16e388c.jpg",
+    "observedAt": "2026-12-11T08:21:19.209Z",
+    "httpStatus": 200,
+    "width": 1280,
+    "height": 720,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 124388,
+    "sha256": "4f782bae67af376674bf6c60783b51921f026834ae1a612d25ab50a211809a24"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

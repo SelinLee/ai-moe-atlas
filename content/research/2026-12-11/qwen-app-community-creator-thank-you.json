@@ -1,0 +1,62 @@
+{
+  "url": "https://www.bilibili.com/video/BV13aCJzNEyL/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:21:02.884Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV13aCJzNEyL",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV13aCJzNEyL",
+    "title": "致谢所有陪伴千问大小姐的你们！",
+    "owner": {
+      "name": "千问APP",
+      "mid": 3546929323575369
+    },
+    "pubdate": 1796899785,
+    "duration": 38
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%8D%83%E9%97%AE%E5%A4%A7%E5%B0%8F%E5%A7%90&order=click",
+    "observedAt": "2026-12-11T08:18:57.158Z",
+    "httpStatus": 200,
+    "htmlSha256": "8b0556a4a6694ada1cf129de6a206544a874f0d323f9a5b1cffda1a73a8f97ba",
+    "indexedTitle": "致谢所有陪伴千问大小姐的你们！",
+    "indexedPublisher": "千问APP"
+  },
+  "sourceSha256": "cf985f20122540af8fe8465e031827d04ee822619340cab476542e0d3c641931",
+  "descriptionSha256": "a949ff551354ca90b4d826ab2761f4d0c51da8b7fcd023a6cba8cffff07fe502",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/1fc4fc35ec12ec1af47fde467df3ea6c59f759f1.jpg",
+    "observedAt": "2026-12-11T08:21:04.117Z",
+    "httpStatus": 200,
+    "width": 1671,
+    "height": 940,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 299130,
+    "sha256": "93888550debe91a5a555be1e693246e4199dbf6b3728b0e1bce9dbb2a05fa877"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload.",
+  "publisherVerification": {
+    "path": "content/research/2026-12-11/qwen-app-bilibili-publisher-profile.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "b649108c3e6862e9fd928e55bd3b67676745bdb30e68a1ce0c1572788b3fa643"
+  },
+  "creditedCommunityCreators": [
+    "Mistral法棍猫在运营",
+    "沉默寡言佰佰佰",
+    "阿卡狸Ahkari",
+    "巴斯光年书包",
+    "小椒不辣",
+    "Aka叶子先生-",
+    "yakuyakx",
+    "ms2308",
+    "奶糕兽",
+    "冬冰",
+    "卜肉熊brx",
+    "错错不犯错00",
+    "即兴演奏家",
+    "蚕豆AIGC",
+    "龙之王修罗"
+  ]
+}

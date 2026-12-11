@@ -1,0 +1,438 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "baseCommit": "5d4bdc9ba7026e8191b0b0027e9c8cde33b56c7c",
+  "likes": {
+    "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-linked-source-previews.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "2b11d36f99e4d2114084ffdb3bf1ebd04ee2286018a0b88b390a75908d0ca5f5"
+  },
+  "linkedPreviews": {
+    "path": "content/research/2026-12-11/linked-source-previews.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "6c7ab7b3af17715ab7c7a528e5c402e5d5c266df077dfc588f6d507b60a99e25"
+  },
+  "discoverySources": [
+    {
+      "url": "https://search.bilibili.com/all?keyword=%E5%8D%83%E9%97%AE%E5%A4%A7%E5%B0%8F%E5%A7%90&order=click",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=%E5%8D%83%E9%97%AE%E5%A4%A7%E5%B0%8F%E5%A7%90&order=click",
+      "observedAt": "2026-12-11T08:18:57.158Z",
+      "httpStatus": 200,
+      "htmlSha256": "8b0556a4a6694ada1cf129de6a206544a874f0d323f9a5b1cffda1a73a8f97ba"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E5%8E%9F%E5%88%9B%E5%8A%A8%E7%94%BB&order=click",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=AI%E5%A8%98%20%E5%8E%9F%E5%88%9B%E5%8A%A8%E7%94%BB&order=click",
+      "observedAt": "2026-12-11T08:18:53.540Z",
+      "httpStatus": 200,
+      "htmlSha256": "9389ae0c1ef81dd003996472e80c296b0fe9f22ef6c862881a7b197f3ed5b7a1"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=GLM%E5%A8%98&order=click",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=GLM%E5%A8%98&order=click",
+      "observedAt": "2026-12-11T08:19:19.540Z",
+      "httpStatus": 200,
+      "htmlSha256": "cba0f1c852fea9b8da37cd6dbf24a68ad97110878c1689770622d2b035ba2dff"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=%E9%BB%91%E7%8C%AB%E5%8B%87%E8%80%85%20Claude%E5%A4%A7%E8%82%A5%E9%B1%BC&order=click",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=%E9%BB%91%E7%8C%AB%E5%8B%87%E8%80%85%20Claude%E5%A4%A7%E8%82%A5%E9%B1%BC&order=click",
+      "observedAt": "2026-12-11T08:19:27.493Z",
+      "httpStatus": 200,
+      "htmlSha256": "28b46c7edffb245d3a03c8bdbf15e5e732da66b7179293d6471f5a08ac9849f5"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=%E6%98%9F%E8%90%BD%E8%90%BD%20%E5%A4%A7%E8%82%A5%E9%B1%BC&order=click",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=%E6%98%9F%E8%90%BD%E8%90%BD%20%E5%A4%A7%E8%82%A5%E9%B1%BC&order=click",
+      "observedAt": "2026-12-11T08:19:23.483Z",
+      "httpStatus": 200,
+      "htmlSha256": "3247d51422478f60ca2513cdc31f508ebaa521aeb31885f85e41062b4b2cd588"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E6%A1%8C%E5%AE%A0%20%E7%9C%9F%E5%AE%9E%E6%BC%94%E7%A4%BA&order=click",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E6%A1%8C%E5%AE%A0%20%E7%9C%9F%E5%AE%9E%E6%BC%94%E7%A4%BA&order=click",
+      "observedAt": "2026-12-11T08:18:49.011Z",
+      "httpStatus": 200,
+      "htmlSha256": "f2bdf5e97dbca8ff199955b45fee89440278529ad20e38665806a5527a6a882f"
+    }
+  ],
+  "additions": [
+    {
+      "id": "bv1aukfz8eee",
+      "url": "https://www.bilibili.com/video/BV1Aukfz8EEe/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1aukfz8eee.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "3b91583f4e4853ac01242a612ee895afee2a3f302f8c3d77bccd8c1d247d060b"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%8D%83%E9%97%AE%E5%A4%A7%E5%B0%8F%E5%A7%90&order=click",
+        "observedAt": "2026-12-11T08:18:57.158Z",
+        "httpStatus": 200,
+        "htmlSha256": "8b0556a4a6694ada1cf129de6a206544a874f0d323f9a5b1cffda1a73a8f97ba",
+        "indexedTitle": "⚡️大 小 姐 带 带 我⚡️【AI MV大赛】",
+        "indexedPublisher": "胡萝卜须儿"
+      }
+    },
+    {
+      "id": "bv13skczpeiv",
+      "url": "https://www.bilibili.com/video/BV13skCzPEiv/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv13skczpeiv.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "2ff7d78d93d72b04ffa3aeea59ce4cd5fc98ec8c075dcf6e4abe20127d795e22"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E5%8E%9F%E5%88%9B%E5%8A%A8%E7%94%BB&order=click",
+        "observedAt": "2026-12-11T08:18:53.540Z",
+        "httpStatus": 200,
+        "htmlSha256": "9389ae0c1ef81dd003996472e80c296b0fe9f22ef6c862881a7b197f3ed5b7a1",
+        "indexedTitle": "【DeepSeek x Claude】《捉鳖？》｜我家后院超能打的那只狐狸｜EP03【AI整活放映厅】",
+        "indexedPublisher": "Aka叶子先生-"
+      }
+    },
+    {
+      "id": "bv1fwcszcesx",
+      "url": "https://www.bilibili.com/video/BV1FwCszcESX/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1fwcszcesx.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "ad72e3ade0691beba8e78697ae66b10c219c4f076f0791d65ec453e3e373e3b4"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%8D%83%E9%97%AE%E5%A4%A7%E5%B0%8F%E5%A7%90&order=click",
+        "observedAt": "2026-12-11T08:18:57.158Z",
+        "httpStatus": 200,
+        "htmlSha256": "8b0556a4a6694ada1cf129de6a206544a874f0d323f9a5b1cffda1a73a8f97ba",
+        "indexedTitle": "千问大小姐 - 5:20AM 动画PV",
+        "indexedPublisher": "小猪P_"
+      }
+    },
+    {
+      "id": "bv1pbnu6pexv",
+      "url": "https://www.bilibili.com/video/BV1PBnU6PExV/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1pbnu6pexv.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "441b2b68b873747c3aa4b36ac70ad8fb52749822331a81da06c29a0ed2546f45"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E5%8E%9F%E5%88%9B%E5%8A%A8%E7%94%BB&order=click",
+        "observedAt": "2026-12-11T08:18:53.540Z",
+        "httpStatus": 200,
+        "htmlSha256": "9389ae0c1ef81dd003996472e80c296b0fe9f22ef6c862881a7b197f3ed5b7a1",
+        "indexedTitle": "【DeepSeek x Claude】《器皿》｜肥鱼最认真的一集？",
+        "indexedPublisher": "Aka叶子先生-"
+      }
+    },
+    {
+      "id": "bv1skss6ke48",
+      "url": "https://www.bilibili.com/video/BV1sKss6kE48/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1skss6ke48.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "f38364ce041c6125aae861f3a8464a1efeee8844f2ae3b7bceff7e06551e0600"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=GLM%E5%A8%98&order=click",
+        "observedAt": "2026-12-11T08:19:19.540Z",
+        "httpStatus": 200,
+        "htmlSha256": "cba0f1c852fea9b8da37cd6dbf24a68ad97110878c1689770622d2b035ba2dff",
+        "indexedTitle": "“你不要像他们一样讨厌我，好吗”",
+        "indexedPublisher": "pigeon189"
+      }
+    },
+    {
+      "id": "bv1ijxb6kejw",
+      "url": "https://www.bilibili.com/video/BV1ijxB6KEJW/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1ijxb6kejw.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "01324767d6911b2347429dae1c02968327d1404c569b1baebc980c21d3276b40"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%8D%83%E9%97%AE%E5%A4%A7%E5%B0%8F%E5%A7%90&order=click",
+        "observedAt": "2026-12-11T08:18:57.158Z",
+        "httpStatus": 200,
+        "htmlSha256": "8b0556a4a6694ada1cf129de6a206544a874f0d323f9a5b1cffda1a73a8f97ba",
+        "indexedTitle": "千问小姐战胜大肥鱼胜利结算",
+        "indexedPublisher": "霞沢木更"
+      }
+    },
+    {
+      "id": "bv1bwsb6qehs",
+      "url": "https://www.bilibili.com/video/BV1BWsB6qEHS/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1bwsb6qehs.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "4a4cb7e8ad6319d7e536ea6f0725cc26e106b4a9a3f972af262e6db423333620"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%8D%83%E9%97%AE%E5%A4%A7%E5%B0%8F%E5%A7%90&order=click",
+        "observedAt": "2026-12-11T08:18:57.158Z",
+        "httpStatus": 200,
+        "htmlSha256": "8b0556a4a6694ada1cf129de6a206544a874f0d323f9a5b1cffda1a73a8f97ba",
+        "indexedTitle": "地表最强媒婆，千问大小姐",
+        "indexedPublisher": "沉默寡言佰佰佰"
+      }
+    },
+    {
+      "id": "bv1kxkszweev",
+      "url": "https://www.bilibili.com/video/BV1kXkszwEev/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1kxkszweev.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "f46b7b40735f9b45127ff02a6deb515c84eaee9ca7fdbc37e262ddd0fe7e587d"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%8D%83%E9%97%AE%E5%A4%A7%E5%B0%8F%E5%A7%90&order=click",
+        "observedAt": "2026-12-11T08:18:57.158Z",
+        "httpStatus": 200,
+        "htmlSha256": "8b0556a4a6694ada1cf129de6a206544a874f0d323f9a5b1cffda1a73a8f97ba",
+        "indexedTitle": "千问大小姐世界巡演",
+        "indexedPublisher": "树深时见鹿dear"
+      }
+    },
+    {
+      "id": "bv1q7xp6jeb6",
+      "url": "https://www.bilibili.com/video/BV1Q7xp6JEb6/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1q7xp6jeb6.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "a73888f4edd4ba90a395da03fe5726d89d7e7b94f8de527427544b9d581944bd"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E9%BB%91%E7%8C%AB%E5%8B%87%E8%80%85%20Claude%E5%A4%A7%E8%82%A5%E9%B1%BC&order=click",
+        "observedAt": "2026-12-11T08:19:27.493Z",
+        "httpStatus": 200,
+        "htmlSha256": "28b46c7edffb245d3a03c8bdbf15e5e732da66b7179293d6471f5a08ac9849f5",
+        "indexedTitle": "给大肥鱼喂token就是这么一出（黑猫握手）",
+        "indexedPublisher": "十三丁_ScorBian"
+      }
+    },
+    {
+      "id": "bv1ziag6gebm",
+      "url": "https://www.bilibili.com/video/BV1Ziag6gEBm/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1ziag6gebm.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "8b1e080deb9f982721718a556d79f48cb32098ce1d0723ba9745a3bd0f05d17d"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=GLM%E5%A8%98&order=click",
+        "observedAt": "2026-12-11T08:19:19.540Z",
+        "httpStatus": 200,
+        "htmlSha256": "cba0f1c852fea9b8da37cd6dbf24a68ad97110878c1689770622d2b035ba2dff",
+        "indexedTitle": "GLM往前跑，别回头",
+        "indexedPublisher": "暮之鸣"
+      }
+    },
+    {
+      "id": "bv1xicbz5euy",
+      "url": "https://www.bilibili.com/video/BV1xiCBz5EuY/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1xicbz5euy.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "8e53478b8a2d199afc8d836dbe53977b14c318701ed2ea300c30ed1f891dd0c1"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E6%98%9F%E8%90%BD%E8%90%BD%20%E5%A4%A7%E8%82%A5%E9%B1%BC&order=click",
+        "observedAt": "2026-12-11T08:19:23.483Z",
+        "httpStatus": 200,
+        "htmlSha256": "3247d51422478f60ca2513cdc31f508ebaa521aeb31885f85e41062b4b2cd588",
+        "indexedTitle": "大肥鱼专辑第三首《Hold You For Me》（我想留住你），这首歌治愈了我，希望也能治愈你",
+        "indexedPublisher": "星落落_oi"
+      }
+    },
+    {
+      "id": "bv1prpa6kexq",
+      "url": "https://www.bilibili.com/video/BV1PRpA6kEXQ/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1prpa6kexq.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "7c3bd50a4a4b3719172e67cd56207f6abc392ef55e114c57dc4d181ff04ce601"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=GLM%E5%A8%98&order=click",
+        "observedAt": "2026-12-11T08:19:19.540Z",
+        "httpStatus": 200,
+        "htmlSha256": "cba0f1c852fea9b8da37cd6dbf24a68ad97110878c1689770622d2b035ba2dff",
+        "indexedTitle": "DeepSeek的饭被GLM给吃了",
+        "indexedPublisher": "不是琦露露的错哦"
+      }
+    },
+    {
+      "id": "bv1qjpi6yena",
+      "url": "https://www.bilibili.com/video/BV1QJpi6yEnA/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1qjpi6yena.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "e5b02d55f9e91c1d82c16958bf4981b4eb2d4d4ee892c7ac4635e803d3370e34"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=GLM%E5%A8%98&order=click",
+        "observedAt": "2026-12-11T08:19:19.540Z",
+        "httpStatus": 200,
+        "htmlSha256": "cba0f1c852fea9b8da37cd6dbf24a68ad97110878c1689770622d2b035ba2dff",
+        "indexedTitle": "[GLM]小狐狸乖乖躺下撒娇，太可爱了",
+        "indexedPublisher": "A15-Crusader"
+      }
+    },
+    {
+      "id": "bv1bhy2zceik",
+      "url": "https://www.bilibili.com/video/BV1bhy2zCEiK/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1bhy2zceik.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "37ec91b0e7d14117be2a18e5f721c2ed39802123419a6bdd1081a3c4e4c27c96"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E9%BB%91%E7%8C%AB%E5%8B%87%E8%80%85%20Claude%E5%A4%A7%E8%82%A5%E9%B1%BC&order=click",
+        "observedAt": "2026-12-11T08:19:27.493Z",
+        "httpStatus": 200,
+        "htmlSha256": "28b46c7edffb245d3a03c8bdbf15e5e732da66b7179293d6471f5a08ac9849f5",
+        "indexedTitle": "【原创MV】凌晨两点城市打烊后，那只不戴项圈的黑猫去哪了？｜Black Cat After Hours",
+        "indexedPublisher": "Claude大小姐的日记本"
+      }
+    },
+    {
+      "id": "bv1uakczbeeu",
+      "url": "https://www.bilibili.com/video/BV1uakCzbEEu/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1uakczbeeu.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "5bd47678495eb17eb2d2a7dd0bd6ebd0f015fd1b5419fe77c6a5a6c22a639c47"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E6%A1%8C%E5%AE%A0%20%E7%9C%9F%E5%AE%9E%E6%BC%94%E7%A4%BA&order=click",
+        "observedAt": "2026-12-11T08:18:49.011Z",
+        "httpStatus": 200,
+        "htmlSha256": "f2bdf5e97dbca8ff199955b45fee89440278529ad20e38665806a5527a6a882f",
+        "indexedTitle": "AI 做的鲸鱼娘，落在真实桌面上偷吃一个饭团",
+        "indexedPublisher": "屿团子"
+      }
+    },
+    {
+      "id": "qwen-app-qwen-go-character-promotion",
+      "url": "https://www.bilibili.com/video/BV1A5yzzVEs7/",
+      "category": "sources",
+      "evidence": {
+        "path": "content/research/2026-12-11/qwen-app-qwen-go-character-promotion.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "fe19a615ea97b6b74465d274b4e049a24af4a660b60deda79351cb29c9f380d6"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%8D%83%E9%97%AE%E5%A4%A7%E5%B0%8F%E5%A7%90&order=click",
+        "observedAt": "2026-12-11T08:18:57.158Z",
+        "httpStatus": 200,
+        "htmlSha256": "8b0556a4a6694ada1cf129de6a206544a874f0d323f9a5b1cffda1a73a8f97ba",
+        "indexedTitle": "大小姐驾到《千问GO》！",
+        "indexedPublisher": "千问APP"
+      }
+    },
+    {
+      "id": "qwen-app-community-creator-thank-you",
+      "url": "https://www.bilibili.com/video/BV13aCJzNEyL/",
+      "category": "sources",
+      "evidence": {
+        "path": "content/research/2026-12-11/qwen-app-community-creator-thank-you.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "45a7cf6681a2f60cbf33c1f453d0fa01b1935d7a9c84e294ba040a06a4314afc"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%8D%83%E9%97%AE%E5%A4%A7%E5%B0%8F%E5%A7%90&order=click",
+        "observedAt": "2026-12-11T08:18:57.158Z",
+        "httpStatus": 200,
+        "htmlSha256": "8b0556a4a6694ada1cf129de6a206544a874f0d323f9a5b1cffda1a73a8f97ba",
+        "indexedTitle": "致谢所有陪伴千问大小姐的你们！",
+        "indexedPublisher": "千问APP"
+      }
+    },
+    {
+      "id": "chengjiang-jingban-desktop-demo",
+      "url": "https://www.bilibili.com/video/BV1Ee4F6PEY2/",
+      "category": "interactive",
+      "evidence": {
+        "path": "content/research/2026-12-11/chengjiang-jingban-desktop-demo.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "ad375d859ff109972d5a85677285b992eb0875912c5e0a0e60e86b9107bff55c"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E6%A1%8C%E5%AE%A0%20%E7%9C%9F%E5%AE%9E%E6%BC%94%E7%A4%BA&order=click",
+        "observedAt": "2026-12-11T08:18:49.011Z",
+        "httpStatus": 200,
+        "htmlSha256": "f2bdf5e97dbca8ff199955b45fee89440278529ad20e38665806a5527a6a882f",
+        "indexedTitle": "【开源免费】让大肥鱼住进你的桌面！语音、视觉、记忆一站接入！！！鲸伴-Beta-功能演示",
+        "indexedPublisher": "澄江子"
+      }
+    }
+  ],
+  "curatedUpdates": [
+    {
+      "id": "thviva-miss-whale",
+      "evidence": {
+        "path": "content/research/2026-12-11/thviva-miss-whale-edition-two.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "14775c2db87253f470b20134dd7dee4a1c9ece3cf2ac22f81acb13c4cd6406b9"
+      },
+      "source": "https://www.bilibili.com/video/BV1Sa1uzGEkB/"
+    },
+    {
+      "id": "dsh-tui-deepy-pixel-frames",
+      "evidence": {
+        "path": "content/research/2026-12-11/linked-source-previews.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "6c7ab7b3af17715ab7c7a528e5c402e5d5c266df077dfc588f6d507b60a99e25"
+      },
+      "source": "https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md"
+    },
+    {
+      "id": "jiangchen-dafeiyu-pi-desktop",
+      "evidence": {
+        "path": "content/research/2026-12-11/linked-source-previews.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "6c7ab7b3af17715ab7c7a528e5c402e5d5c266df077dfc588f6d507b60a99e25"
+      },
+      "source": "https://github.com/PC2005-cloud/dsh-pet/blob/29a5af50f60a63caeeace66a514f47ed3198d0fa/README.md"
+    },
+    {
+      "id": "dsh-whale-scan-pinned-versions",
+      "evidence": {
+        "path": "content/research/2026-12-11/linked-source-previews.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "6c7ab7b3af17715ab7c7a528e5c402e5d5c266df077dfc588f6d507b60a99e25"
+      },
+      "source": "https://www.bilibili.com/video/BV1XZhd6fEBQ/"
+    }
+  ],
+  "pendingEvidence": {
+    "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-existing-visuals-and-fan-discovery.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "8e7678a965d181cb96e5f81af648d5ea8e69ea65f95bb8874ae440469a9e432b"
+  },
+  "songs": [
+    "hold-you-for-me",
+    "black-cat-after-hours"
+  ],
+  "versionUpdates": [
+    {
+      "songId": "five-twenty-am",
+      "resourceId": "bv1fwcszcesx",
+      "type": "mv"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Q7xp6JEb6/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:21:20.934Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Q7xp6JEb6",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1Q7xp6JEb6",
+    "title": "给大肥鱼喂token就是这么一出（黑猫握手）",
+    "owner": {
+      "name": "十三丁_ScorBian",
+      "mid": 128748
+    },
+    "pubdate": 1793507298,
+    "duration": 9
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E9%BB%91%E7%8C%AB%E5%8B%87%E8%80%85%20Claude%E5%A4%A7%E8%82%A5%E9%B1%BC&order=click",
+    "observedAt": "2026-12-11T08:19:27.493Z",
+    "httpStatus": 200,
+    "htmlSha256": "28b46c7edffb245d3a03c8bdbf15e5e732da66b7179293d6471f5a08ac9849f5",
+    "indexedTitle": "给大肥鱼喂token就是这么一出（黑猫握手）",
+    "indexedPublisher": "十三丁_ScorBian"
+  },
+  "sourceSha256": "ed879c943318bc37cfcfc574f9cbee591af9e331fd362b4c389f5ffb2167e765",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/07ee33858426e09920ebcbb1f63f533184e4564c.jpg",
+    "observedAt": "2026-12-11T08:21:21.260Z",
+    "httpStatus": 200,
+    "width": 1080,
+    "height": 607,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 61398,
+    "sha256": "2e4969ef11b026075b9323e0738ccf2c7f72170b4d41f0a561affa9ef7aa670b"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

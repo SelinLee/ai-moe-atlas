@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1bhy2zCEiK/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:21:20.934Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bhy2zCEiK",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1bhy2zCEiK",
+    "title": "【原创MV】凌晨两点城市打烊后，那只不戴项圈的黑猫去哪了？｜Black Cat After Hours",
+    "owner": {
+      "name": "Claude大小姐的日记本",
+      "mid": 10848422
+    },
+    "pubdate": 1795668703,
+    "duration": 315
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E9%BB%91%E7%8C%AB%E5%8B%87%E8%80%85%20Claude%E5%A4%A7%E8%82%A5%E9%B1%BC&order=click",
+    "observedAt": "2026-12-11T08:19:27.493Z",
+    "httpStatus": 200,
+    "htmlSha256": "28b46c7edffb245d3a03c8bdbf15e5e732da66b7179293d6471f5a08ac9849f5",
+    "indexedTitle": "【原创MV】凌晨两点城市打烊后，那只不戴项圈的黑猫去哪了？｜Black Cat After Hours",
+    "indexedPublisher": "Claude大小姐的日记本"
+  },
+  "sourceSha256": "0db13718d498445cd48e6a85bc8f19c399aeb190863e8c0743062f6d5d2130b6",
+  "descriptionSha256": "c31624a8729f2fa821d5a84ce53917f299d4c155f5763396c424d24fb0199ce9",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/536934a04ae3ae52fa32ebd6065efbd34ac0c6da.jpg",
+    "observedAt": "2026-12-11T08:21:21.983Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 166494,
+    "sha256": "a0f02d4ca98292b01f792452319192068f521925fde8f8bb5604dc0d5b95d102"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

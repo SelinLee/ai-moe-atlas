@@ -1,0 +1,47 @@
+{
+  "url": "https://www.bilibili.com/video/BV1FwCszcESX/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:21:02.875Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1FwCszcESX",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1FwCszcESX",
+    "title": "千问大小姐 - 5:20AM 动画PV",
+    "owner": {
+      "name": "小猪P_",
+      "mid": 2283296
+    },
+    "pubdate": 1796956200,
+    "duration": 89
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%8D%83%E9%97%AE%E5%A4%A7%E5%B0%8F%E5%A7%90&order=click",
+    "observedAt": "2026-12-11T08:18:57.158Z",
+    "httpStatus": 200,
+    "htmlSha256": "8b0556a4a6694ada1cf129de6a206544a874f0d323f9a5b1cffda1a73a8f97ba",
+    "indexedTitle": "千问大小姐 - 5:20AM 动画PV",
+    "indexedPublisher": "小猪P_"
+  },
+  "sourceSha256": "989a7fb49cd11ff00f9b4bbbf7c001ef0b817e38f197b32f6455d80cb06bac55",
+  "descriptionSha256": "7768b6ffdc302d7058ba0e46bbfde83a282f7f32da98a7608846b4cc7196a027",
+  "verifiedPublicReferences": [
+    {
+      "role": "original-song",
+      "title": "Soldier · 5:20AM",
+      "url": "https://music-tw.line.me/track/7440499001"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/13fed50f1655dbbb8029f8758b2a5cc7e1e24f2f.jpg",
+    "observedAt": "2026-12-11T08:21:04.490Z",
+    "httpStatus": 200,
+    "width": 1774,
+    "height": 997,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 227426,
+    "sha256": "93067ac4c4633cd80501d11d65c9e525dcc3fc12837158240ed033123359af2e"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

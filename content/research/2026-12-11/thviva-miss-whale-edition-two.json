@@ -1,0 +1,37 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://github.com/THVIVA/Miss-Whale/blob/f5b7a2ba9ce519c019298dff5a2da3b50f574a6b/README.md",
+  "demo": {
+    "publication": "https://www.bilibili.com/video/BV1Sa1uzGEkB/",
+    "bvid": "BV1Sa1uzGEkB",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Sa1uzGEkB",
+    "observedAt": "2026-12-11T08:20:35.089Z",
+    "httpStatus": 200,
+    "code": 0,
+    "publisherId": 7953313,
+    "publisher": "THVIVA没吃饱",
+    "title": "【全美术/动画/UI】鲸鱼小姐养成系桌宠2.0版本更新！",
+    "pubdate": 1795874233,
+    "imageUrl": "https://i0.hdslb.com/bfs/archive/f3859db79c340a8aba1775fd3c4cb5cd5173823c.jpg",
+    "imageObservedAt": "2026-12-11T08:20:42.051Z",
+    "sha256": "0bc29d848fd7f448d4fc625cf800a946374e176c9323590917470b3e7cbf4129",
+    "bytes": 283630,
+    "width": 1920,
+    "height": 1080,
+    "sourceSha256": "0b8fb5e688beadb5657816ecb6cb8577e16b1d491245988aa928e5353a9961bb",
+    "declaredRepository": "https://github.com/THVIVA/Miss-Whale/"
+  },
+  "release": {
+    "url": "https://github.com/THVIVA/Miss-Whale/releases/tag/v1.1",
+    "tag": "v1.1",
+    "sourceSha256": "8137d4b87048ce0abbe63990c679dd866dea9f10462b0cfe8393edcb5b875450",
+    "publishedAt": "2026-10-13T05:54:46Z",
+    "publishedAsset": {
+      "name": "Miss.Whale_v2.04.zip",
+      "bytes": 384853560,
+      "sha256": "be1e18e4f2c5312c6b378eb5fba58edd4566f312dcf9217465cecbc698f860b6",
+      "url": "https://github.com/THVIVA/Miss-Whale/releases/download/v1.1/Miss.Whale_v2.04.zip"
+    }
+  },
+  "scope": "The demonstration describes the 2.0 update and names the repository. GitHub release v1.1 separately lists a 2.04 ZIP. The digest is published by GitHub."
+}

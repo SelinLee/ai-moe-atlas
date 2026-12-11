@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1kXkszwEev/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:21:06.765Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kXkszwEev",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1kXkszwEev",
+    "title": "千问大小姐世界巡演",
+    "owner": {
+      "name": "树深时见鹿dear",
+      "mid": 1398957
+    },
+    "pubdate": 1796383365,
+    "duration": 86
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%8D%83%E9%97%AE%E5%A4%A7%E5%B0%8F%E5%A7%90&order=click",
+    "observedAt": "2026-12-11T08:18:57.158Z",
+    "httpStatus": 200,
+    "htmlSha256": "8b0556a4a6694ada1cf129de6a206544a874f0d323f9a5b1cffda1a73a8f97ba",
+    "indexedTitle": "千问大小姐世界巡演",
+    "indexedPublisher": "树深时见鹿dear"
+  },
+  "sourceSha256": "589ffd54d0747ce4fff77e57a4cbc8768fe14b87e1ff39c91c75ea5a990b52f6",
+  "descriptionSha256": "96bac6f0b4ff5ab45830bc1201b2329b2df9c81f9e4e02c34270f0db03b36053",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/40941c0acddc985527d436a294fca0524c2c2437.jpg",
+    "observedAt": "2026-12-11T08:21:07.433Z",
+    "httpStatus": 200,
+    "width": 1440,
+    "height": 810,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 79478,
+    "sha256": "b30d8fc4b356dcec999067acb91b9cc9f8fd4e0702fc5d0c42ac56bb47cb101e"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

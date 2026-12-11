@@ -14,6 +14,12 @@ const songs=JSON.parse(await readFile('content/songs.json','utf8'));
 const collections=JSON.parse(await readFile('content/resource-collections.json','utf8'));
 const uploadEvidence=JSON.parse(await readFile('content/upload-cover-links.json','utf8'));
 const uploadCoverTargets=new Map([...uploadEvidence.covers,...uploadEvidence.bilibiliPostImages, ...uploadEvidence.githubIssueImages,...uploadEvidence.hatenaPostImages,...uploadEvidence.noteCovers, ...uploadEvidence.githubCovers, ...uploadEvidence.projectExternalPreviews, ...uploadEvidence.steamCovers, ...uploadEvidence.youtubeCovers, ...uploadEvidence.appleMusicCovers, ...uploadEvidence.niconicoCovers, ...uploadEvidence.musicPageCovers].map(cover=>[cover.publication,cover.linkUrl??cover.imageUrl]));
+const registeredProjectCovers=new Map([...uploadEvidence.githubCovers,...uploadEvidence.projectExternalPreviews]
+  .map(cover=>[cover.publication,cover]));
+for(const link of uploadEvidence.linkedSourcePreviews){
+  const cover=registeredProjectCovers.get(link.referencedPublication);
+  uploadCoverTargets.set(link.publication,cover.linkUrl??cover.imageUrl);
+}
 const songCoverSources=new Map([...uploadEvidence.musicPageCovers,...uploadEvidence.youtubeCovers]
  .filter(cover=>cover.documentUrl && cover.documentUrl!==cover.publication)
  .map(cover=>[cover.publication,cover.documentUrl]));
@@ -354,6 +360,20 @@ try{
     const row=directory.find(entry=>entry.sourceHref===cover.publication);
     assert.equal(row.uploadCoverLabel,label);
     assert.equal(row.uploadCoverSource,cover.sourceUrl);
+  }
+  for(const link of uploadEvidence.linkedSourcePreviews){
+    const registered=registeredProjectCovers.get(link.referencedPublication);
+    const card=page.locator('#'+registry.records.find(record=>record.url===link.publication).id);
+    const label={zh:'出处预览',en:'Source preview',ja:'出典のプレビュー'}[lang];
+    const source=registered.sourceUrl??link.referencedPublication;
+    const href=registered.linkUrl??registered.imageUrl;
+    assert.equal(await card.locator('.upload-cover-link').textContent(),label+' ↗');
+    assert.equal(await card.locator('.cover-source-link').getAttribute('href'),source);
+    assert.equal(await card.locator('img[src='+JSON.stringify(registered.imageUrl)+']').count(),0);
+    const row=directory.find(entry=>entry.sourceHref===link.publication);
+    assert.equal(row.uploadCoverLabel,label);
+    assert.equal(row.uploadCoverSource,source);
+    assert.equal(row.uploadCover,href);
   }
   const approvedCovers = directory.filter(row=>row.image && row.href.includes('/resources/?category='))
     .map(row=>[row.href.split('#').pop(),row.image.src,row.image.credit,row.image.source]).sort();

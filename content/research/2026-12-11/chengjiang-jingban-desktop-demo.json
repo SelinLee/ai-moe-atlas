@@ -1,0 +1,98 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Ee4F6PEY2/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:20:47.389Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Ee4F6PEY2",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1Ee4F6PEY2",
+    "title": "【开源免费】让大肥鱼住进你的桌面！语音、视觉、记忆一站接入！！！鲸伴-Beta-功能演示",
+    "owner": {
+      "name": "澄江子",
+      "mid": 3546837751433581
+    },
+    "pubdate": 1793597582,
+    "duration": 65
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E6%A1%8C%E5%AE%A0%20%E7%9C%9F%E5%AE%9E%E6%BC%94%E7%A4%BA&order=click",
+    "observedAt": "2026-12-11T08:18:49.011Z",
+    "httpStatus": 200,
+    "htmlSha256": "f2bdf5e97dbca8ff199955b45fee89440278529ad20e38665806a5527a6a882f",
+    "indexedTitle": "【开源免费】让大肥鱼住进你的桌面！语音、视觉、记忆一站接入！！！鲸伴-Beta-功能演示",
+    "indexedPublisher": "澄江子"
+  },
+  "sourceSha256": "f847732015fdfe021d176a550cee6b665f27835a6a00dcb1c967b6cdb51bb4fc",
+  "descriptionSha256": "7c4ddabf30de9bd74057675335f9255a3d6f693ab5b3c46a99d2d89b427d666f",
+  "verifiedPublicReferences": [
+    {
+      "role": "pinned-project-documentation",
+      "title": "README.md",
+      "url": "https://github.com/chengjiang-zi/jingban-desktop/blob/1d1aeda077ca4e80b335aa596418f1f5f459aafc/README.md"
+    },
+    {
+      "role": "code-license",
+      "title": "LICENSE",
+      "url": "https://github.com/chengjiang-zi/jingban-desktop/blob/1d1aeda077ca4e80b335aa596418f1f5f459aafc/LICENSE"
+    },
+    {
+      "role": "pinned-project-documentation",
+      "title": "docs/DEMO-CONFIG.md",
+      "url": "https://github.com/chengjiang-zi/jingban-desktop/blob/1d1aeda077ca4e80b335aa596418f1f5f459aafc/docs/DEMO-CONFIG.md"
+    },
+    {
+      "role": "uploader-cited-live2d-publication",
+      "title": "神宫凉子 · Live2D 形象出处",
+      "url": "https://www.bilibili.com/video/BV1KmxY66EZ3/"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/ff255b4ee67f910ba4d3fad894c24cf6c034ce3e.jpg",
+    "observedAt": "2026-12-11T08:20:52.164Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 319059,
+    "sha256": "9e6802504afb58d2ce11701e9ed9e139bbbb5ccffb95301b579612624f10d281"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload.",
+  "pinnedProject": {
+    "repo": "chengjiang-zi/jingban-desktop",
+    "commit": "1d1aeda077ca4e80b335aa596418f1f5f459aafc",
+    "files": [
+      {
+        "path": "README.md",
+        "url": "https://raw.githubusercontent.com/chengjiang-zi/jingban-desktop/1d1aeda077ca4e80b335aa596418f1f5f459aafc/README.md",
+        "documentUrl": "https://github.com/chengjiang-zi/jingban-desktop/blob/1d1aeda077ca4e80b335aa596418f1f5f459aafc/README.md",
+        "sourceSha256": "b90180fd4e9c18b4683c2cd89ab0b6b3b75b2b5c40f77b04fc9abb3ea1916931",
+        "gitBlobSha": "6a2b3901588a8997faf501552b3dfd89c8b3c30e",
+        "httpStatus": 200,
+        "observedAt": "2026-12-11T08:23:31.049Z",
+        "bytes": 14766
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://raw.githubusercontent.com/chengjiang-zi/jingban-desktop/1d1aeda077ca4e80b335aa596418f1f5f459aafc/LICENSE",
+        "documentUrl": "https://github.com/chengjiang-zi/jingban-desktop/blob/1d1aeda077ca4e80b335aa596418f1f5f459aafc/LICENSE",
+        "sourceSha256": "38207a082da96ad0d1170ccd6f2d8d0824e2542220fa9243a0918f5aa6376179",
+        "gitBlobSha": "69f80508b77b5a87a6623b869f7d7ab9e75c8538",
+        "httpStatus": 200,
+        "observedAt": "2026-12-11T08:23:31.486Z",
+        "bytes": 1066
+      },
+      {
+        "path": "docs/DEMO-CONFIG.md",
+        "url": "https://raw.githubusercontent.com/chengjiang-zi/jingban-desktop/1d1aeda077ca4e80b335aa596418f1f5f459aafc/docs/DEMO-CONFIG.md",
+        "documentUrl": "https://github.com/chengjiang-zi/jingban-desktop/blob/1d1aeda077ca4e80b335aa596418f1f5f459aafc/docs/DEMO-CONFIG.md",
+        "sourceSha256": "4007cf9649faff89407a9057e13466e6cc747b26938817cc477dc68be710169e",
+        "gitBlobSha": "bd2a96147a6987c0cbb817ed1bb9d58e4a3aadf2",
+        "httpStatus": 200,
+        "observedAt": "2026-12-11T08:23:31.928Z",
+        "bytes": 5101
+      }
+    ]
+  }
+}

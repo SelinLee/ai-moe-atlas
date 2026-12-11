@@ -1514,6 +1514,36 @@ for(const cover of uploadCovers.musicPageCovers) {
   }
   coverPublications.add(cover.publication);
 }
+const registeredProjectCovers=new Map(
+  [...uploadCovers.githubCovers,...uploadCovers.projectExternalPreviews].map(cover=>[cover.publication,cover]),
+);
+for(const link of uploadCovers.linkedSourcePreviews){
+  const record=recordsByUrl.get(link.publication);
+  const referenced=recordsByUrl.get(link.referencedPublication);
+  const cover=registeredProjectCovers.get(link.referencedPublication);
+  if(record?.usage!=='source-only' || record.downloadable!==false ||
+    !['sources','interactive'].includes(record.category) || !referenced || !cover ||
+    coverPublications.has(link.publication) || !coverPublications.has(link.referencedPublication) ||
+    !record.relations.some(relation=>relation.role===link.relationRole && relation.url===referenced.url)){
+    throw new Error('Invalid reference to a source preview: '+link.publication);
+  }
+  const retained=await readEvidence(link.evidence,resourceRoot);
+  const observation=retained.previews?.find(row=>row.publication===record.url);
+  const image=observation?.image;
+  const sourceUrl=cover.sourceUrl??referenced.url;
+  if(retained.method!=='isolated-headless-google-chrome' || retained.usage!=='external-link-only' ||
+    observation?.referencedPublication!==referenced.url || observation.relationRole!==link.relationRole ||
+    observation.previousEvidence?.sha256!==record.evidence.sha256 ||
+    observation.previousEvidence.path!==record.evidence.path ||
+    observation.referencedEvidence?.sha256!==referenced.evidence.sha256 ||
+    observation.referencedEvidence.path!==referenced.evidence.path ||
+    observation.sourceUrl!==sourceUrl || sourceUrl===record.url || image?.httpStatus!==200 ||
+    image.url!==cover.imageUrl || image.sha256!==cover.sha256 || image.width!==cover.width ||
+    image.height!==cover.height || image.bytes!==cover.bytes || !Number.isFinite(Date.parse(image.observedAt))){
+    throw new Error('Source preview differs from its retained evidence: '+link.publication);
+  }
+  coverPublications.add(link.publication);
+}
 console.log(`Validated ${coverPublications.size} external links to upload and release covers.`);
 
 const categoryArtworkLicenses=new Set([

@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Aukfz8EEe/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:21:06.763Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Aukfz8EEe",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1Aukfz8EEe",
+    "title": "⚡️大 小 姐 带 带 我⚡️【AI MV大赛】",
+    "owner": {
+      "name": "胡萝卜须儿",
+      "mid": 11192010
+    },
+    "pubdate": 1796722200,
+    "duration": 81
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%8D%83%E9%97%AE%E5%A4%A7%E5%B0%8F%E5%A7%90&order=click",
+    "observedAt": "2026-12-11T08:18:57.158Z",
+    "httpStatus": 200,
+    "htmlSha256": "8b0556a4a6694ada1cf129de6a206544a874f0d323f9a5b1cffda1a73a8f97ba",
+    "indexedTitle": "⚡️大 小 姐 带 带 我⚡️【AI MV大赛】",
+    "indexedPublisher": "胡萝卜须儿"
+  },
+  "sourceSha256": "89e51902b8b42b56b5df38f4e6a5252428118d2c054a0eee1942d58f5254e5b4",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/ae2df275b408a2131f9cfa54f51d7b7424388181.jpg",
+    "observedAt": "2026-12-11T08:21:08.166Z",
+    "httpStatus": 200,
+    "width": 1995,
+    "height": 1122,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 293150,
+    "sha256": "ae77b1f3e69bb0fcaceaa9f944929f28799152ab4aaa41da9a91bb7d189d9dd3"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}
