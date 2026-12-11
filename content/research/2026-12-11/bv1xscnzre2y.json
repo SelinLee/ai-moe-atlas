@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1XSCnzrE2Y/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:38:32.229Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XSCnzrE2Y",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1XSCnzrE2Y",
+    "title": "大肥鱼的海鲜葱油拌面",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1796922490,
+    "duration": 31
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T08:37:00.658Z",
+    "httpStatus": 200,
+    "htmlSha256": "7eb55509e1a927c84c9ce86bcc3579dc48767c7dcd57fe5f1373022736147266",
+    "indexedTitle": "大肥鱼的海鲜葱油拌面",
+    "indexedPublisher": "Mistral法棍猫在运营"
+  },
+  "sourceSha256": "b8dbcb6318782217cff3d1f4d17cc06234949ea3544eb6d158360d0bb3d1f0fd",
+  "descriptionSha256": "447ba44c1b3882c559ff24b1bedeb7002f59b86a457a79dd24c0fb0a80c85f2a",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/b56ef136f5e689a441173915aafa3f380b06d9f4.jpg",
+    "observedAt": "2026-12-11T08:38:34.157Z",
+    "httpStatus": 200,
+    "width": 1080,
+    "height": 607,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 65633,
+    "sha256": "364eb5a03f171b7d2ef0f05b586e180617531a976758fd7489b9cc937e1ae066"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

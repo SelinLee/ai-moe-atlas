@@ -1,0 +1,62 @@
+{
+  "url": "https://www.bilibili.com/video/BV1bZ1YzrESH/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:38:35.918Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bZ1YzrESH",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1bZ1YzrESH",
+    "title": "【AI手书】Claude的《尸蜡》",
+    "owner": {
+      "name": "黑骑士剑",
+      "mid": 1642261567
+    },
+    "pubdate": 1796119200,
+    "duration": 412
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E6%89%8B%E4%B9%A6&order=pubdate",
+    "observedAt": "2026-12-11T08:37:04.245Z",
+    "httpStatus": 200,
+    "htmlSha256": "2af765c60cd3fe03b0fc2b0eb26b6dc7b74857f8b4392da5127e501f6e777741",
+    "indexedTitle": "【AI手书】Claude的《尸蜡》",
+    "indexedPublisher": "黑骑士剑"
+  },
+  "sourceSha256": "8fa47dfb457ac9c9f51c58324d75caa65387f94e118e932063c0ff71a1307e6b",
+  "descriptionSha256": "9d581efff2937047e60b62d4c5006a8791432f7b419dac3075390323115e3a66",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    },
+    {
+      "publisherId": 1792961650,
+      "name": "不会特效の点缀星空"
+    }
+  ],
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    },
+    {
+      "role": "uploader-cited-original",
+      "title": "胃弱P · 尸蜡",
+      "url": "https://www.bilibili.com/video/BV14K4y1u7sq/"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/b9d3bdcc37e3713c5b4dbccc9d0b9f795f982e1e.jpg",
+    "observedAt": "2026-12-11T08:38:37.169Z",
+    "httpStatus": 200,
+    "width": 1672,
+    "height": 940,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 117647,
+    "sha256": "a0550edcfade73baadbe074dec41cad873624f7e6e018d97dbcbca70bcb2dd59"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

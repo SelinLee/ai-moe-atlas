@@ -1,0 +1,50 @@
+{
+  "url": "https://www.bilibili.com/video/BV1eTkxzQEcf/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:38:51.727Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1eTkxzQEcf",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1eTkxzQEcf",
+    "title": "大肥鱼：Claude大小姐，这把伞借你！【AI整活放映厅】",
+    "owner": {
+      "name": "一颗佩佩",
+      "mid": 3546731790731931
+    },
+    "pubdate": 1796376600,
+    "duration": 187
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E5%8A%A8%E7%94%BB&order=click",
+    "observedAt": "2026-12-11T08:37:17.167Z",
+    "httpStatus": 200,
+    "htmlSha256": "94f6ffa0f8ea8c153ea6b4f0a4173822e9fb9eb2b117ed518d4910dea89bd878",
+    "indexedTitle": "大肥鱼：Claude大小姐，这把伞借你！【AI整活放映厅】",
+    "indexedPublisher": "一颗佩佩"
+  },
+  "sourceSha256": "a85c1195b78e4e99a77cb4893bc51cd8a0d56239c9a31551ac2f50243942bdfc",
+  "descriptionSha256": "ddfc8d44a6c7bc7498c926dc01083067667d8cee831bc331bfac9454b8f01634",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    },
+    {
+      "publisherId": 23315338,
+      "name": "这个刀子真甜"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/d5ec3709e09b37edc9024c092bd8418ad2cc6f95.jpg",
+    "observedAt": "2026-12-11T08:38:52.312Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 296497,
+    "sha256": "e32a202963af4d6bf7c886b7915eb563ab1ad833102fcd5f5da5e09ff193460c"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

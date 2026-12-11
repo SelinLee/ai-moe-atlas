@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV18KCxzjEe4/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:38:27.486Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV18KCxzjEe4",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV18KCxzjEe4",
+    "title": "大肥鱼和橘幼鲸一起来摘猕猴桃！",
+    "owner": {
+      "name": "像素柠柠檬",
+      "mid": 187656225
+    },
+    "pubdate": 1796973958,
+    "duration": 93
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T08:37:00.658Z",
+    "httpStatus": 200,
+    "htmlSha256": "7eb55509e1a927c84c9ce86bcc3579dc48767c7dcd57fe5f1373022736147266",
+    "indexedTitle": "大肥鱼和橘幼鲸一起来摘猕猴桃！",
+    "indexedPublisher": "像素柠柠檬"
+  },
+  "sourceSha256": "fd463a1150f158cfd53001ce219ab6967e7d15fb35e6199ff9fd0fb9f24b804f",
+  "descriptionSha256": "2552b67d737effbaab565345d69608992508a466b75d8d8399d4b8aef6f940d1",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/f1eac0d3d443181cebfe7e4b09e722fa307da1df.jpg",
+    "observedAt": "2026-12-11T08:38:27.823Z",
+    "httpStatus": 200,
+    "width": 1080,
+    "height": 607,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 84761,
+    "sha256": "376b3f8af59dc2a230694d36496fd9635c0ce79a10b778a976f23205b8356745"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

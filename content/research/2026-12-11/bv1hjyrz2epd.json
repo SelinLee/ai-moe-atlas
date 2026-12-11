@@ -1,0 +1,52 @@
+{
+  "url": "https://www.bilibili.com/video/BV1HJyrz2Epd/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:38:35.913Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1HJyrz2Epd",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1HJyrz2Epd",
+    "title": "【AI娘/舌打ち】Claude娘 × DeepSeek娘 AI手书描改PV",
+    "owner": {
+      "name": "Tisitan",
+      "mid": 1622067
+    },
+    "pubdate": 1795618008,
+    "duration": 46
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E6%89%8B%E4%B9%A6&order=pubdate",
+    "observedAt": "2026-12-11T08:37:04.245Z",
+    "httpStatus": 200,
+    "htmlSha256": "2af765c60cd3fe03b0fc2b0eb26b6dc7b74857f8b4392da5127e501f6e777741",
+    "indexedTitle": "【AI娘/舌打ち】Claude娘 × DeepSeek娘 AI手书描改PV",
+    "indexedPublisher": "Tisitan"
+  },
+  "sourceSha256": "16f75e879805027f30cff34ada8e7721cbc17db9c4975dfbbe0a1341647148e0",
+  "descriptionSha256": "ac3249b0a03c3ccfcf673b4612743ec18b0f6484ddad37f52476be8c3ffa01f0",
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-cited-original",
+      "title": "syudou · 舌打ち",
+      "url": "https://www.bilibili.com/video/BV1F6RaYMEvq/"
+    },
+    {
+      "role": "uploader-cited-storyboard-reference",
+      "title": "BV1Xs1aBsESE",
+      "url": "https://www.bilibili.com/video/BV1Xs1aBsESE/"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/ee1c9acc2fb3763aab97ca67b6a81859d31edac1.jpg",
+    "observedAt": "2026-12-11T08:38:36.797Z",
+    "httpStatus": 200,
+    "width": 1280,
+    "height": 720,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 126228,
+    "sha256": "359bf5abbe96a03d49cb4cf41162e8cc10a9e9f08ee10ae93ae08ef4b5cfa715"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

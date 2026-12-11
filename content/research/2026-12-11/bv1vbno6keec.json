@@ -1,0 +1,63 @@
+{
+  "url": "https://www.bilibili.com/video/BV1VBno6KEEc/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:38:48.765Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1VBno6KEEc",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1VBno6KEEc",
+    "title": "【4K60】11亿token 14119 帧 写一封Claude发不出去的情书 | 病名は愛だった",
+    "owner": {
+      "name": "真寻Mahiro",
+      "mid": 56474986
+    },
+    "pubdate": 1793025552,
+    "duration": 236
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E5%8A%A8%E7%94%BB&order=click",
+    "observedAt": "2026-12-11T08:37:17.167Z",
+    "httpStatus": 200,
+    "htmlSha256": "94f6ffa0f8ea8c153ea6b4f0a4173822e9fb9eb2b117ed518d4910dea89bd878",
+    "indexedTitle": "【4K60】11亿token 14119 帧 写一封Claude发不出去的情书 | 病名は愛だった",
+    "indexedPublisher": "真寻Mahiro"
+  },
+  "sourceSha256": "1e0456aeb4e1ca28a49d1596ebde602e1ed8ec5d51aea6c8ab614431ee5c3a01",
+  "descriptionSha256": "eb5605d609a415945c430884e542c41798fd66759c767bd464e93265f711eb55",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    }
+  ],
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    },
+    {
+      "role": "recording-used-in-upload",
+      "title": "三无Marblue · 病名は愛だった",
+      "url": "https://www.bilibili.com/video/BV1Hx411V7n9/"
+    },
+    {
+      "role": "original-song",
+      "title": "Neru & z’5 · 病名は愛だった",
+      "url": "https://www.youtube.com/watch?v=2IH-toUoq3w"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/2e704efc80c0c0627d29f1990c280786a6252bc6.jpg",
+    "observedAt": "2026-12-11T08:38:49.922Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 746865,
+    "sha256": "fd4abd2a8502b6c345a776ac76f1b76a1cd27498cb4dad596740a9eebf1453a9"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

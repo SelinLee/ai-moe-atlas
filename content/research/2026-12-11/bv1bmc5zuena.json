@@ -1,0 +1,47 @@
+{
+  "url": "https://www.bilibili.com/video/BV1bmC5zUENa/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:38:45.567Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bmC5zUENa",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1bmC5zUENa",
+    "title": "[GLM×Kimi]狐狐月月去旅行！我都没去过呢！",
+    "owner": {
+      "name": "Hiro浩子",
+      "mid": 25625333
+    },
+    "pubdate": 1796589692,
+    "duration": 53
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Kimi%E5%A8%98&order=pubdate",
+    "observedAt": "2026-12-11T08:37:13.514Z",
+    "httpStatus": 200,
+    "htmlSha256": "2d5e9ae68bb32ccccc4502df2082080b076f44a0880c4e31ab7024f50dc1e517",
+    "indexedTitle": "[GLM×Kimi]狐狐月月去旅行！我都没去过呢！",
+    "indexedPublisher": "Hiro浩子"
+  },
+  "sourceSha256": "74726bc2afd621ec7c744c81978624656326874b8dd09de5f21bc6749d10b71f",
+  "descriptionSha256": "b06880758472b73b0190ed3f5381fd9dc2e31ae6aa766ac2e48eeda061170719",
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/dc13a15e48ea9d6ef9bdd20b8c08675660b3fc07.jpg",
+    "observedAt": "2026-12-11T08:38:47.005Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 494473,
+    "sha256": "69e196e583b6a479691b37ebfb46ce31e1ff54d6a0107d0cfff5c696ae4a2ed9"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

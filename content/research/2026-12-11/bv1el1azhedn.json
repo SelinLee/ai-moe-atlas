@@ -1,0 +1,50 @@
+{
+  "url": "https://www.bilibili.com/video/BV1EL1azHEDn/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:38:57.288Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1EL1azHEDn",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1EL1azHEDn",
+    "title": "《 千 问 大 小 姐 录 用 结 算 动 画 》",
+    "owner": {
+      "name": "MakerMark",
+      "mid": 106460059
+    },
+    "pubdate": 1796083373,
+    "duration": 92
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%8D%83%E9%97%AE%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E5%8A%A8%E7%94%BB&order=click",
+    "observedAt": "2026-12-11T08:37:20.821Z",
+    "httpStatus": 200,
+    "htmlSha256": "ded8bb49c1dac2aa8304fe832d2abcc1b28bd00c65211d98fd81145fd135e4eb",
+    "indexedTitle": "《 千 问 大 小 姐 录 用 结 算 动 画 》",
+    "indexedPublisher": "MakerMark"
+  },
+  "sourceSha256": "9d1bd0041552fcab264d996a1c1978f405c5564ac39bb811e4886609c0aecba3",
+  "descriptionSha256": "169fc985a173e7b3d5faa7dd3032d7a408327678b6e860f018b31802f59a90e8",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 3546929323575369,
+      "name": "千问APP"
+    },
+    {
+      "publisherId": 3747566019677266,
+      "name": "千问创作"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/09cd4b54a39bb5efc5029869481c2f7521e838c4.jpg",
+    "observedAt": "2026-12-11T08:38:58.064Z",
+    "httpStatus": 200,
+    "width": 1923,
+    "height": 1081,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 180189,
+    "sha256": "360e70a0b3cd452aa8b9b96ff7487275dbbba97cbbe9c55fd17d6c7b8db82e60"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

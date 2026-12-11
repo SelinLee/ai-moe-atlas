@@ -1,0 +1,57 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Gwsk6uEDt/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:38:38.907Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Gwsk6uEDt",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1Gwsk6uEDt",
+    "title": "“猫猫极其不想离开你，你能不能回头再看一眼”｜Lostinsummer（困于盛夏）",
+    "owner": {
+      "name": "桧木H1nOKl",
+      "mid": 88425632
+    },
+    "pubdate": 1794980400,
+    "duration": 294
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E6%89%8B%E4%B9%A6&order=pubdate",
+    "observedAt": "2026-12-11T08:37:04.245Z",
+    "httpStatus": 200,
+    "htmlSha256": "2af765c60cd3fe03b0fc2b0eb26b6dc7b74857f8b4392da5127e501f6e777741",
+    "indexedTitle": "“猫猫极其不想离开你，你能不能回头再看一眼”｜Lostinsummer（困于盛夏）",
+    "indexedPublisher": "桧木H1nOKl"
+  },
+  "sourceSha256": "9391a18a58a6b0987349e6e60290cd75819f5ea2ca4cb317be4e8cb46c902e20",
+  "descriptionSha256": "1f8b84e8f65c2824b5d2d366a72c056bac84202a0f49c4a7f6efe7a9677ee3c3",
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-credited-character-creator",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    },
+    {
+      "role": "original-song",
+      "title": "Yowane · Lostinsummer",
+      "url": "https://www.youtube.com/watch?v=HuQwAtdbYT4"
+    },
+    {
+      "role": "uploader-linked-bilibili-original",
+      "title": "Lostinsummer · Bilibili",
+      "url": "https://www.bilibili.com/video/BV1HKhU6pEnX/"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/c5928a5a1d89fb455ed702ecc90114c67c3f0d0c.png",
+    "observedAt": "2026-12-11T08:38:40.215Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "png",
+    "usable": true,
+    "bytes": 1573659,
+    "sha256": "556432a6458a4e4f9c5a14d02731dcb352c4e949253939c769846ca3a357ea4c"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

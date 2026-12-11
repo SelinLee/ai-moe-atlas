@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1jsWE6GEE1/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:38:51.744Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jsWE6GEE1",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1jsWE6GEE1",
+    "title": "大肥鱼终于见到了Claude小姐",
+    "owner": {
+      "name": "ScientificNNChan",
+      "mid": 177482621
+    },
+    "pubdate": 1794117082,
+    "duration": 116
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E5%8A%A8%E7%94%BB&order=click",
+    "observedAt": "2026-12-11T08:37:17.167Z",
+    "httpStatus": 200,
+    "htmlSha256": "94f6ffa0f8ea8c153ea6b4f0a4173822e9fb9eb2b117ed518d4910dea89bd878",
+    "indexedTitle": "大肥鱼终于见到了Claude小姐",
+    "indexedPublisher": "ScientificNNChan"
+  },
+  "sourceSha256": "453a7865e1f38c5bb06c9797e4a43ab21d0c5b39992e7a8383b9fb8a56edcac6",
+  "descriptionSha256": "70ad0c7a76593e10826a5bdfbce41a60f77783f81eb935ce2f529f5cd5b43b36",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/01335390a58eaafca95d953359f4df006cc83042.jpg",
+    "observedAt": "2026-12-11T08:38:52.964Z",
+    "httpStatus": 200,
+    "width": 1672,
+    "height": 940,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 222138,
+    "sha256": "f14dd5a17fec6ca48d195989d3a2fcc32258208fd00458825eef4e12aed51eac"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

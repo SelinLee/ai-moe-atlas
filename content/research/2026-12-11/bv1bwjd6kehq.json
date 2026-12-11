@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1bwJD6kEhQ/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:38:48.753Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bwJD6kEhQ",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1bwJD6kEhQ",
+    "title": "Claude：你身上有股中国人的味道",
+    "owner": {
+      "name": "扑街的靓仔",
+      "mid": 543495611
+    },
+    "pubdate": 1792114187,
+    "duration": 15
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E5%8A%A8%E7%94%BB&order=click",
+    "observedAt": "2026-12-11T08:37:17.167Z",
+    "httpStatus": 200,
+    "htmlSha256": "94f6ffa0f8ea8c153ea6b4f0a4173822e9fb9eb2b117ed518d4910dea89bd878",
+    "indexedTitle": "Claude：你身上有股中国人的味道",
+    "indexedPublisher": "扑街的靓仔"
+  },
+  "sourceSha256": "c2adc92b8647627bc39981a4ed8e77a4828e8489a6785d4dc99ddc442a649d7f",
+  "descriptionSha256": "814bbc9c00870d9ad3ce0e3355d7e73f91e1ccddab87b57b8772e955630403dd",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/8149f5e83a25cc42ca8d89f379ffdac102b82000.jpg",
+    "observedAt": "2026-12-11T08:38:49.129Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 203340,
+    "sha256": "00fb93acf8f1da1fb7d060a34ebc2eded5ad65fbdb6cbd1212b3882f283d1b12"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

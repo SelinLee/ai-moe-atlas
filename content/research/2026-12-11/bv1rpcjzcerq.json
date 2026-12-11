@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1rpCjzCERQ/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:38:57.275Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rpCjzCERQ",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1rpCjzCERQ",
+    "title": "『千万次的问』𝐎𝐫𝐢𝐠𝐢𝐧𝐚𝐥 𝐌𝐕 · 再小的问题也值得本小姐认真",
+    "owner": {
+      "name": "千问大小姐来啦",
+      "mid": 3747588777970414
+    },
+    "pubdate": 1796886000,
+    "duration": 81
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%8D%83%E9%97%AE%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E5%8A%A8%E7%94%BB&order=click",
+    "observedAt": "2026-12-11T08:37:20.821Z",
+    "httpStatus": 200,
+    "htmlSha256": "ded8bb49c1dac2aa8304fe832d2abcc1b28bd00c65211d98fd81145fd135e4eb",
+    "indexedTitle": "『千万次的问』𝐎𝐫𝐢𝐠𝐢𝐧𝐚𝐥 𝐌𝐕 · 再小的问题也值得本小姐认真",
+    "indexedPublisher": "千问大小姐来啦"
+  },
+  "sourceSha256": "fe0908da4e13cd44cff4d229da8ddc4a74f60a22e622987c032f849c9892c07d",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/6a2581550349246b6430d007fc71d011f0043cbb.jpg",
+    "observedAt": "2026-12-11T08:38:57.644Z",
+    "httpStatus": 200,
+    "width": 1600,
+    "height": 900,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 172248,
+    "sha256": "288f54d32c931b038b0b5399a80c04c5ef66b140ae0d31393c3684519c67ddb2"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

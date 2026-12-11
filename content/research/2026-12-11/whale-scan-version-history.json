@@ -1,0 +1,323 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://github.com/LeeRolling/dsh-boot-suite/blob/429afec812cedb6ae087e451627d1272e9a99acf/templates/whale-girl-scan/NOTICE.md",
+  "accessedAt": "2026-12-11T08:39:08.384Z",
+  "httpStatus": 200,
+  "earlierEvidence": {
+    "path": "content/research/2026-11-30/dsh-whale-scan-pinned-versions.json",
+    "sha256": "d80aa2d0e029668eb0da0f624768ac3c5414a0ca3284e6f0393915b39ba94384",
+    "kind": "browser-metadata-extract"
+  },
+  "versionCount": 9,
+  "versions": [
+    {
+      "id": "upstream-initial-720p",
+      "repo": "NativeDog1/dsh-boot-animation",
+      "commit": "e70fe0eb1ecd4500b357693a209b3a8daa5ac9d0",
+      "path": "assets/boot.mp4",
+      "url": "https://github.com/NativeDog1/dsh-boot-animation/blob/e70fe0eb1ecd4500b357693a209b3a8daa5ac9d0/assets/boot.mp4",
+      "rawUrl": "https://raw.githubusercontent.com/NativeDog1/dsh-boot-animation/e70fe0eb1ecd4500b357693a209b3a8daa5ac9d0/assets/boot.mp4",
+      "bytes": 3252011,
+      "sha256": "1e365711e3af07478112c502e93ac5a8072f6dae541f207d6cc8061f12a4ef6a",
+      "gitBlob": "050fe135ae166621ab3c37f0bbb1ad377e51b1be",
+      "width": 1280,
+      "height": 720,
+      "videoCodec": "h264",
+      "frameRate": "24/1",
+      "frames": 169,
+      "durationSeconds": 7.05,
+      "audio": [
+        "aac"
+      ],
+      "acquiredAt": "2026-12-11T08:38:52.493Z",
+      "decodedStreams": {
+        "video": "7196a7b89a14b66af1e35c016e7e48ee135ad9a60df5e206faf0f7697901e1fc",
+        "audio": "32df68920cb5f3ef79c368f21d23af7b524cd1ab223d58184dfe1103a5a78169"
+      },
+      "measurement": {
+        "probeSha256": "88b8cbc86381559e213cbb08826566b3d5e48a1a524085966fd4576f395b0230",
+        "streamHashLogSha256": "29799ce527cd0651bdbd38f4ba38b69de3ba9b34ce8f0b06c6e85e086b1e93a8"
+      }
+    },
+    {
+      "id": "upstream-before-reencode-720p",
+      "repo": "NativeDog1/dsh-boot-animation",
+      "commit": "0d094f494fdede2f03f25cd0a1967bdf8d97d9c1",
+      "path": "media/deepseek-cyberpunk-intro.mp4",
+      "url": "https://github.com/NativeDog1/dsh-boot-animation/blob/0d094f494fdede2f03f25cd0a1967bdf8d97d9c1/media/deepseek-cyberpunk-intro.mp4",
+      "rawUrl": "https://raw.githubusercontent.com/NativeDog1/dsh-boot-animation/0d094f494fdede2f03f25cd0a1967bdf8d97d9c1/media/deepseek-cyberpunk-intro.mp4",
+      "bytes": 3252010,
+      "sha256": "d9a341af45ac4a9d729f0f2be5ae12137cc73180539c085cbfbd0851750e43e2",
+      "gitBlob": "c7340adfd0d3fc261ed1d709de7b236357f14939",
+      "width": 1280,
+      "height": 720,
+      "videoCodec": "h264",
+      "frameRate": "24/1",
+      "frames": 169,
+      "durationSeconds": 7.05,
+      "audio": [
+        "aac"
+      ],
+      "acquiredAt": "2026-12-11T08:35:49.953Z",
+      "decodedStreams": {
+        "video": "7196a7b89a14b66af1e35c016e7e48ee135ad9a60df5e206faf0f7697901e1fc",
+        "audio": "32df68920cb5f3ef79c368f21d23af7b524cd1ab223d58184dfe1103a5a78169"
+      },
+      "measurement": {
+        "probeSha256": "dadcce198b3180f1961e9033f33d1898e6a0136b45d556f4705730056d94f79d",
+        "streamHashLogSha256": "29799ce527cd0651bdbd38f4ba38b69de3ba9b34ce8f0b06c6e85e086b1e93a8"
+      }
+    },
+    {
+      "id": "windows-build-1440p",
+      "repo": "NativeDog1/boot-animation-app",
+      "commit": "e107bb8e9f8894b91b9b6d2831a004507bc84091",
+      "path": "media/deepseek-cyberpunk-intro.mp4",
+      "url": "https://github.com/NativeDog1/boot-animation-app/blob/e107bb8e9f8894b91b9b6d2831a004507bc84091/media/deepseek-cyberpunk-intro.mp4",
+      "rawUrl": "https://raw.githubusercontent.com/NativeDog1/boot-animation-app/e107bb8e9f8894b91b9b6d2831a004507bc84091/media/deepseek-cyberpunk-intro.mp4",
+      "bytes": 7104349,
+      "sha256": "ea42ea142d2cdfd923f32cc9c7ee16f42a0c99c56c45593cb033cddd4dd446f5",
+      "gitBlob": "e9c3bd55b11c19c0afff898ea5e0d8e94ab699d2",
+      "width": 2560,
+      "height": 1440,
+      "videoCodec": "h264",
+      "frameRate": "24/1",
+      "frames": 169,
+      "durationSeconds": 7.041667,
+      "audio": [
+        "aac"
+      ],
+      "acquiredAt": "2026-12-11T08:39:08.384Z",
+      "decodedStreams": {
+        "video": "920aed7fc96af8eed5010b670c8ec66ab3987e555dfa7db3062d3a84e94364ba",
+        "audio": "9124a4fb51c28a7bd9ef1a853cfd2d786b8245ecc27484585e106717eb314e15"
+      },
+      "measurement": {
+        "probeSha256": "559b0f1ff5785ed993a33c690b9e73caf11e1fc278915e95ca920cc121ab9729",
+        "streamHashLogSha256": "c3e779a1657d560dee943a95f1d2964e7f4b38686fedfdbb70ae774c181e526c"
+      }
+    },
+    {
+      "id": "windows-earlier-silent-1440p",
+      "repo": "NativeDog1/boot-animation-app",
+      "commit": "e107bb8e9f8894b91b9b6d2831a004507bc84091",
+      "path": "media-1440p/deepseek-cyberpunk-intro.mp4",
+      "url": "https://github.com/NativeDog1/boot-animation-app/blob/e107bb8e9f8894b91b9b6d2831a004507bc84091/media-1440p/deepseek-cyberpunk-intro.mp4",
+      "rawUrl": "https://raw.githubusercontent.com/NativeDog1/boot-animation-app/e107bb8e9f8894b91b9b6d2831a004507bc84091/media-1440p/deepseek-cyberpunk-intro.mp4",
+      "bytes": 6930490,
+      "sha256": "a5a97fb4051e1349631751642c9bbb6387ec02b0b0eaf9cd5983cb440f9fb278",
+      "gitBlob": "ae36f80ee03362a4bead1d314ab3169109336471",
+      "width": 2560,
+      "height": 1440,
+      "videoCodec": "h264",
+      "frameRate": "24/1",
+      "frames": 169,
+      "durationSeconds": 7.041667,
+      "audio": [],
+      "acquiredAt": "2026-12-11T08:38:55.776Z",
+      "decodedStreams": {
+        "video": "920aed7fc96af8eed5010b670c8ec66ab3987e555dfa7db3062d3a84e94364ba"
+      },
+      "measurement": {
+        "probeSha256": "782175f74f57c8e481cc715fa05a190592663b78079479771e000e659eaacc3b",
+        "streamHashLogSha256": "3a35d7dc095428ef8b0089cd677d363644c238d2bb3b86d5b14c400aaac8ea83"
+      }
+    },
+    {
+      "id": "upstream-720p",
+      "repo": "NativeDog1/dsh-boot-animation",
+      "commit": "24c711296cb4af2618fef4f65e81346a660fc67b",
+      "path": "media/deepseek-cyberpunk-intro.mp4",
+      "url": "https://github.com/NativeDog1/dsh-boot-animation/blob/24c711296cb4af2618fef4f65e81346a660fc67b/media/deepseek-cyberpunk-intro.mp4",
+      "rawUrl": "https://raw.githubusercontent.com/NativeDog1/dsh-boot-animation/24c711296cb4af2618fef4f65e81346a660fc67b/media/deepseek-cyberpunk-intro.mp4",
+      "bytes": 1856280,
+      "sha256": "beabf5956e0b467e9f06f467b3f5b7a682abb6555c1b16aee1c27f7e5b334a58",
+      "gitBlob": "e60b15a7d1d54f94e51fbdb805fa7c91444d9a72",
+      "width": 1280,
+      "height": 720,
+      "videoCodec": "h264",
+      "frameRate": "24/1",
+      "durationSeconds": 7.05,
+      "audio": [
+        "aac"
+      ],
+      "acquiredAt": "2026-11-29T16:31:23.398Z"
+    },
+    {
+      "id": "suite-1440p",
+      "repo": "LeeRolling/dsh-boot-suite",
+      "commit": "429afec812cedb6ae087e451627d1272e9a99acf",
+      "path": "templates/whale-girl-scan/assets/whale-girl-scan.mp4",
+      "url": "https://github.com/LeeRolling/dsh-boot-suite/blob/429afec812cedb6ae087e451627d1272e9a99acf/templates/whale-girl-scan/assets/whale-girl-scan.mp4",
+      "rawUrl": "https://raw.githubusercontent.com/LeeRolling/dsh-boot-suite/429afec812cedb6ae087e451627d1272e9a99acf/templates/whale-girl-scan/assets/whale-girl-scan.mp4",
+      "bytes": 3900721,
+      "sha256": "3756348dfc0fc2fa9fb138d1cc8d5f571c4b448c0c73a0cb46802d650f15a1e8",
+      "gitBlob": "8848daf137c2e87c258957502c74ae0d87b8a550",
+      "width": 2560,
+      "height": 1440,
+      "videoCodec": "av1",
+      "frameRate": "24/1",
+      "durationSeconds": 7.042,
+      "audio": [
+        "aac"
+      ],
+      "acquiredAt": "2026-11-29T16:31:25.934Z"
+    },
+    {
+      "id": "suite-4k-av1",
+      "repo": "LeeRolling/dsh-boot-suite",
+      "commit": "429afec812cedb6ae087e451627d1272e9a99acf",
+      "path": "templates/whale-girl-scan-4k/assets/whale-girl-scan-4k.mp4",
+      "url": "https://github.com/LeeRolling/dsh-boot-suite/blob/429afec812cedb6ae087e451627d1272e9a99acf/templates/whale-girl-scan-4k/assets/whale-girl-scan-4k.mp4",
+      "rawUrl": "https://raw.githubusercontent.com/LeeRolling/dsh-boot-suite/429afec812cedb6ae087e451627d1272e9a99acf/templates/whale-girl-scan-4k/assets/whale-girl-scan-4k.mp4",
+      "bytes": 7871485,
+      "sha256": "b7ebb3469ba16f3829a8aa1a00c9f81ba450659fb2a7ee231e4913f7e05a41cd",
+      "gitBlob": "c8e77e1934c80b9088ef846f843403d1cca7a36f",
+      "width": 3840,
+      "height": 2160,
+      "videoCodec": "av1",
+      "frameRate": "24/1",
+      "durationSeconds": 7.041667,
+      "audio": [
+        "aac"
+      ],
+      "acquiredAt": "2026-11-29T16:33:43.983Z"
+    },
+    {
+      "id": "suite-4k-h264",
+      "repo": "LeeRolling/dsh-boot-suite",
+      "commit": "429afec812cedb6ae087e451627d1272e9a99acf",
+      "path": "templates/whale-girl-scan-4k-h264/assets/whale-girl-scan-4k-h264.mp4",
+      "url": "https://github.com/LeeRolling/dsh-boot-suite/blob/429afec812cedb6ae087e451627d1272e9a99acf/templates/whale-girl-scan-4k-h264/assets/whale-girl-scan-4k-h264.mp4",
+      "rawUrl": "https://raw.githubusercontent.com/LeeRolling/dsh-boot-suite/429afec812cedb6ae087e451627d1272e9a99acf/templates/whale-girl-scan-4k-h264/assets/whale-girl-scan-4k-h264.mp4",
+      "bytes": 8439372,
+      "sha256": "6b4a87ebc7313c016cf7c1cb094b0a3166608949f2971a5eb46a1431effb829b",
+      "gitBlob": "3e0abb94a0642981810dce57a37a04c027f95572",
+      "width": 3840,
+      "height": 2160,
+      "videoCodec": "h264",
+      "frameRate": "24/1",
+      "durationSeconds": 7.041667,
+      "audio": [],
+      "acquiredAt": "2026-11-29T16:33:47.000Z"
+    },
+    {
+      "id": "community-upscale-8k",
+      "repo": "1catmint1/dsh-boot-animation-8k",
+      "commit": "46d952f647dea0d78aac9057664c882ed97c54ef",
+      "path": "deepseek-cyberpunk-8K.webm",
+      "url": "https://github.com/1catmint1/dsh-boot-animation-8k/blob/46d952f647dea0d78aac9057664c882ed97c54ef/deepseek-cyberpunk-8K.webm",
+      "rawUrl": "https://raw.githubusercontent.com/1catmint1/dsh-boot-animation-8k/46d952f647dea0d78aac9057664c882ed97c54ef/deepseek-cyberpunk-8K.webm",
+      "bytes": 61516410,
+      "sha256": "b05f3146902a888d62b0d9fbffc2358a81e8183a510cb4e8397296f1815efd2c",
+      "gitBlob": "5d3360cfcfca0bd58d905e53b92cb28163e8b1d1",
+      "width": 10240,
+      "height": 5760,
+      "videoCodec": "vp9",
+      "frameRate": "24/1",
+      "durationSeconds": 7.042,
+      "audio": [],
+      "acquiredAt": "2026-11-29T16:33:40.271Z"
+    }
+  ],
+  "githubHistory": {
+    "firstFileCommit": "https://github.com/NativeDog1/dsh-boot-animation/commit/e70fe0eb1ecd4500b357693a209b3a8daa5ac9d0",
+    "firstFileCommitDate": "2026-09-25T09:42:03Z",
+    "moveCommit": "https://github.com/NativeDog1/dsh-boot-animation/commit/0d094f494fdede2f03f25cd0a1967bdf8d97d9c1",
+    "reencodeCommit": "https://github.com/NativeDog1/dsh-boot-animation/commit/89728611c68a2f6fa1587e3a2072e0ad2cdb6525",
+    "reencodeDate": "2026-09-26T14:04:10Z",
+    "preReencodeAliases": [
+      {
+        "commit": "0d094f494fdede2f03f25cd0a1967bdf8d97d9c1",
+        "path": "media/deepseek-cyberpunk-intro.mp4",
+        "url": "https://raw.githubusercontent.com/NativeDog1/dsh-boot-animation/0d094f494fdede2f03f25cd0a1967bdf8d97d9c1/media/deepseek-cyberpunk-intro.mp4",
+        "httpStatus": 200,
+        "observedAt": "2026-12-11T08:35:49.953Z",
+        "gitBlob": "c7340adfd0d3fc261ed1d709de7b236357f14939",
+        "sha256": "d9a341af45ac4a9d729f0f2be5ae12137cc73180539c085cbfbd0851750e43e2",
+        "bytes": 3252010
+      },
+      {
+        "commit": "ea86e2d71e71ac7e6b4f7c6557403a121206a685",
+        "path": "assets/boot.mp4",
+        "url": "https://raw.githubusercontent.com/NativeDog1/dsh-boot-animation/ea86e2d71e71ac7e6b4f7c6557403a121206a685/assets/boot.mp4",
+        "httpStatus": 200,
+        "observedAt": "2026-12-11T08:35:49.721Z",
+        "gitBlob": "c7340adfd0d3fc261ed1d709de7b236357f14939",
+        "sha256": "d9a341af45ac4a9d729f0f2be5ae12137cc73180539c085cbfbd0851750e43e2",
+        "bytes": 3252010
+      }
+    ]
+  },
+  "windows": {
+    "readme": {
+      "repo": "NativeDog1/boot-animation-app",
+      "commit": "e107bb8e9f8894b91b9b6d2831a004507bc84091",
+      "path": "README.md",
+      "local": "windows-README.md",
+      "publication": "https://github.com/NativeDog1/boot-animation-app/blob/e107bb8e9f8894b91b9b6d2831a004507bc84091/README.md",
+      "url": "https://raw.githubusercontent.com/NativeDog1/boot-animation-app/e107bb8e9f8894b91b9b6d2831a004507bc84091/README.md",
+      "httpStatus": 200,
+      "observedAt": "2026-12-11T08:38:44.850Z",
+      "bytes": 16627,
+      "gitBlob": "21d762f6398f57288b2eba042dd975d0b12364a5",
+      "sha256": "09dc45c188bdc79b1dde5a3a4579bf3a92e6cfd17858f64bb9dcc9381ea53fdd"
+    },
+    "declaredMasterSize": "1280 × 720",
+    "declaredProcessing": "sharpening and Lanczos scaling",
+    "compiledSource": "media/deepseek-cyberpunk-intro.mp4",
+    "earlierFile": "media-1440p/deepseek-cyberpunk-intro.mp4",
+    "reviewFrame": {
+      "repo": "NativeDog1/boot-animation-app",
+      "commit": "e107bb8e9f8894b91b9b6d2831a004507bc84091",
+      "path": "media-1440p/_frame-cyberpunk.png",
+      "local": "windows-frame.png",
+      "publication": "https://github.com/NativeDog1/boot-animation-app/blob/e107bb8e9f8894b91b9b6d2831a004507bc84091/media-1440p/_frame-cyberpunk.png",
+      "url": "https://raw.githubusercontent.com/NativeDog1/boot-animation-app/e107bb8e9f8894b91b9b6d2831a004507bc84091/media-1440p/_frame-cyberpunk.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-11T08:38:48.012Z",
+      "bytes": 2258255,
+      "gitBlob": "9f1487c07d04c060566e6c757282374cb62536d6",
+      "sha256": "cb474e0dd6caac0d1ccace80d8f06a6b5957a5e68b913b7a5ed1bfacbb5cec97"
+    }
+  },
+  "comparison": {
+    "scope": "Earlier 720p and Windows 1440p files compared against the already cataloged re-encoded upstream 720p clip. Windows video was scaled to 1280 × 720 for comparison.",
+    "values": [
+      {
+        "id": "upstream-initial-720p",
+        "reference": "upstream-720p",
+        "ssim": 0.993585,
+        "frames": 169,
+        "logSha256": "36c4e0a7119c1d99d1df1c61be216a74cc5f6327aa392ee7919bf2c8357e40a1"
+      },
+      {
+        "id": "upstream-before-reencode-720p",
+        "reference": "upstream-720p",
+        "ssim": 0.993585,
+        "frames": 169,
+        "logSha256": "2901b42a1daf4234694cd5cc502cd44a0c6670bc993380f69797cc3b32dfd933"
+      },
+      {
+        "id": "windows-build-1440p",
+        "reference": "upstream-720p",
+        "ssim": 0.9818,
+        "frames": 169,
+        "logSha256": "6eb4c2f73a90bcc869d2b4ed204fc18cb37ab42858b012d1ae396bda9e2b6ab3"
+      },
+      {
+        "id": "windows-earlier-silent-1440p",
+        "reference": "upstream-720p",
+        "ssim": 0.9818,
+        "frames": 169,
+        "logSha256": "01812a22265c66cc2dd165935898a1570e880bdc6a0931a24a6cf5e0654f0740"
+      }
+    ],
+    "earlier720DecodedStreamsIdentical": true,
+    "windowsDecodedVideoIdentical": true
+  },
+  "noticeHashMatches": "upstream-720p",
+  "noticeSha256": "beabf5956e0b467e9f06f467b3f5b7a682abb6555c1b16aee1c27f7e5b334a58",
+  "authorStatus": "Original animation creator unconfirmed",
+  "scope": "Nine distinct Git-hosted file digests. Matching decoded streams distinguish container revisions from changes to video or audio. The Windows README documents sharpening and scaling. The original animator remains unconfirmed."
+}

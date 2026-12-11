@@ -1,0 +1,847 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "baseCommit": "617890d3ef890920f8ae52859b1dc2d55a18984e",
+  "likes": {
+    "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-release-art-and-version-history.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "2acb783e77bb13bc9854a230013c2e7570857eb77f9345341f281b57308e02e6"
+  },
+  "priorPendingEvidence": {
+    "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-existing-visuals-and-fan-discovery.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "8e7678a965d181cb96e5f81af648d5ea8e69ea65f95bb8874ae440469a9e432b"
+  },
+  "pendingEvidence": {
+    "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-release-art-and-version-history.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "2acb783e77bb13bc9854a230013c2e7570857eb77f9345341f281b57308e02e6"
+  },
+  "scanVersionEvidence": {
+    "path": "content/research/2026-12-11/whale-scan-version-history.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "48ac5f0005f71b8a05c425ad7a072c09f5cfc784bf41effaad760e9e5731b755"
+  },
+  "songCoverEvidence": {
+    "path": "content/research/2026-12-11/official-video-and-album-artwork.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "d02e8a46230fdac556d412896bebaa905d9050a0a757f4ff0a0ed483f51959ff"
+  },
+  "songCovers": [
+    "heart-of-sirius",
+    "yoasobi-idol",
+    "sunshine-in-the-rain"
+  ],
+  "discoverySources": [
+    {
+      "url": "https://search.bilibili.com/all?keyword=Claude%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E5%8A%A8%E7%94%BB&order=click",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=Claude%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E5%8A%A8%E7%94%BB&order=click",
+      "observedAt": "2026-12-11T08:37:17.167Z",
+      "httpStatus": 200,
+      "htmlSha256": "94f6ffa0f8ea8c153ea6b4f0a4173822e9fb9eb2b117ed518d4910dea89bd878"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=%E5%8D%83%E9%97%AE%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E5%8A%A8%E7%94%BB&order=click",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=%E5%8D%83%E9%97%AE%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E5%8A%A8%E7%94%BB&order=click",
+      "observedAt": "2026-12-11T08:37:20.821Z",
+      "httpStatus": 200,
+      "htmlSha256": "ded8bb49c1dac2aa8304fe832d2abcc1b28bd00c65211d98fd81145fd135e4eb"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E6%89%8B%E4%B9%A6&order=pubdate",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=AI%E5%A8%98%20%E6%89%8B%E4%B9%A6&order=pubdate",
+      "observedAt": "2026-12-11T08:37:04.245Z",
+      "httpStatus": 200,
+      "htmlSha256": "2af765c60cd3fe03b0fc2b0eb26b6dc7b74857f8b4392da5127e501f6e777741"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+      "observedAt": "2026-12-11T08:37:00.658Z",
+      "httpStatus": 200,
+      "htmlSha256": "7eb55509e1a927c84c9ce86bcc3579dc48767c7dcd57fe5f1373022736147266"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=Kimi%E5%A8%98&order=pubdate",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=Kimi%E5%A8%98&order=pubdate",
+      "observedAt": "2026-12-11T08:37:13.514Z",
+      "httpStatus": 200,
+      "htmlSha256": "2d5e9ae68bb32ccccc4502df2082080b076f44a0880c4e31ab7024f50dc1e517"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=GPT%20%E7%99%BD%E9%BE%99%E5%A8%98%20%E7%9F%AD%E7%89%87&order=click",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=GPT%20%E7%99%BD%E9%BE%99%E5%A8%98%20%E7%9F%AD%E7%89%87&order=click",
+      "observedAt": "2026-12-11T08:37:24.321Z",
+      "httpStatus": 200,
+      "htmlSha256": "b0d60af8ee60fb4fae5ac51c74af9aad687d48d46a230a8cf901925f0d047fc2"
+    },
+    {
+      "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E6%A8%A1%E5%9E%8B%20%E5%B1%95%E7%A4%BA&order=click",
+      "finalUrl": "https://search.bilibili.com/zh-Hans/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E6%A8%A1%E5%9E%8B%20%E5%B1%95%E7%A4%BA&order=click",
+      "observedAt": "2026-12-11T08:37:27.913Z",
+      "httpStatus": 200,
+      "htmlSha256": "78362523ed23c22f976e28d32abe510bb21400bfe67ff9be5df4824f8950e2d3"
+    }
+  ],
+  "additions": [
+    {
+      "id": "bv1bwjd6kehq",
+      "url": "https://www.bilibili.com/video/BV1bwJD6kEhQ/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1bwjd6kehq.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "36f8c2aa7afef50d8321ce85739bdf1a7f5d72ac4f177be7925ef88eecc599b4"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Claude%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E5%8A%A8%E7%94%BB&order=click",
+        "observedAt": "2026-12-11T08:37:17.167Z",
+        "httpStatus": 200,
+        "htmlSha256": "94f6ffa0f8ea8c153ea6b4f0a4173822e9fb9eb2b117ed518d4910dea89bd878",
+        "indexedTitle": "Claude：你身上有股中国人的味道",
+        "indexedPublisher": "扑街的靓仔"
+      }
+    },
+    {
+      "id": "bv1vbno6keec",
+      "url": "https://www.bilibili.com/video/BV1VBno6KEEc/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1vbno6keec.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "64eb922dc7d1dfec2c8b20f8bb8b1cb7ed17289a9d6e25ae6c362a32cfd44c7a"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Claude%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E5%8A%A8%E7%94%BB&order=click",
+        "observedAt": "2026-12-11T08:37:17.167Z",
+        "httpStatus": 200,
+        "htmlSha256": "94f6ffa0f8ea8c153ea6b4f0a4173822e9fb9eb2b117ed518d4910dea89bd878",
+        "indexedTitle": "【4K60】11亿token 14119 帧 写一封Claude发不出去的情书 | 病名は愛だった",
+        "indexedPublisher": "真寻Mahiro"
+      }
+    },
+    {
+      "id": "bv1rpcjzcerq",
+      "url": "https://www.bilibili.com/video/BV1rpCjzCERQ/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1rpcjzcerq.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "d571e5026ddf003a163b42203e80ea2a5df083b520fb24e872cf64bffbdfec36"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%8D%83%E9%97%AE%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E5%8A%A8%E7%94%BB&order=click",
+        "observedAt": "2026-12-11T08:37:20.821Z",
+        "httpStatus": 200,
+        "htmlSha256": "ded8bb49c1dac2aa8304fe832d2abcc1b28bd00c65211d98fd81145fd135e4eb",
+        "indexedTitle": "『千万次的问』𝐎𝐫𝐢𝐠𝐢𝐧𝐚𝐥 𝐌𝐕 · 再小的问题也值得本小姐认真",
+        "indexedPublisher": "千问大小姐来啦"
+      }
+    },
+    {
+      "id": "bv1el1azhedn",
+      "url": "https://www.bilibili.com/video/BV1EL1azHEDn/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1el1azhedn.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "a6e2e45c4f58af92bb550b282083f688a97af05df7f954acf6bf4869882152e1"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%8D%83%E9%97%AE%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E5%8A%A8%E7%94%BB&order=click",
+        "observedAt": "2026-12-11T08:37:20.821Z",
+        "httpStatus": 200,
+        "htmlSha256": "ded8bb49c1dac2aa8304fe832d2abcc1b28bd00c65211d98fd81145fd135e4eb",
+        "indexedTitle": "《 千 问 大 小 姐 录 用 结 算 动 画 》",
+        "indexedPublisher": "MakerMark"
+      }
+    },
+    {
+      "id": "bv1etkxzqecf",
+      "url": "https://www.bilibili.com/video/BV1eTkxzQEcf/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1etkxzqecf.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "0313784e10be4ccb16275cb24bceeb3445c5d7cc1740dc2a4f2c71b84a36e5f2"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Claude%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E5%8A%A8%E7%94%BB&order=click",
+        "observedAt": "2026-12-11T08:37:17.167Z",
+        "httpStatus": 200,
+        "htmlSha256": "94f6ffa0f8ea8c153ea6b4f0a4173822e9fb9eb2b117ed518d4910dea89bd878",
+        "indexedTitle": "大肥鱼：Claude大小姐，这把伞借你！【AI整活放映厅】",
+        "indexedPublisher": "一颗佩佩"
+      }
+    },
+    {
+      "id": "bv1fdkczjetw",
+      "url": "https://www.bilibili.com/video/BV1FDkCzjETW/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1fdkczjetw.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "d9ddfd20a7b51f36ac78a641ca0a1d43c160eed396f89835f156888a31aa1e11"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Claude%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E5%8A%A8%E7%94%BB&order=click",
+        "observedAt": "2026-12-11T08:37:17.167Z",
+        "httpStatus": 200,
+        "htmlSha256": "94f6ffa0f8ea8c153ea6b4f0a4173822e9fb9eb2b117ed518d4910dea89bd878",
+        "indexedTitle": "凭什么你抄我就叫借鉴，Claude？｜千问：这片海本小姐包了",
+        "indexedPublisher": "真誠最高"
+      }
+    },
+    {
+      "id": "bv1rtkszje51",
+      "url": "https://www.bilibili.com/video/BV1RtkszJE51/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1rtkszje51.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "7aeb4f753975a4ddd62cb6f0aec29b63a40483c0b881b16874cc8f7c5b316ba4"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%8D%83%E9%97%AE%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E5%8A%A8%E7%94%BB&order=click",
+        "observedAt": "2026-12-11T08:37:20.821Z",
+        "httpStatus": 200,
+        "htmlSha256": "ded8bb49c1dac2aa8304fe832d2abcc1b28bd00c65211d98fd81145fd135e4eb",
+        "indexedTitle": "《千问大小姐帮帮忙》自制AI助手主题曲MV",
+        "indexedPublisher": "MakerMark"
+      }
+    },
+    {
+      "id": "bv1gwsk6uedt",
+      "url": "https://www.bilibili.com/video/BV1Gwsk6uEDt/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1gwsk6uedt.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "e074c416ba593b18a10b532feca1e4f8d4df4878766247cf74d88e62962c514f"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E6%89%8B%E4%B9%A6&order=pubdate",
+        "observedAt": "2026-12-11T08:37:04.245Z",
+        "httpStatus": 200,
+        "htmlSha256": "2af765c60cd3fe03b0fc2b0eb26b6dc7b74857f8b4392da5127e501f6e777741",
+        "indexedTitle": "“猫猫极其不想离开你，你能不能回头再看一眼”｜Lostinsummer（困于盛夏）",
+        "indexedPublisher": "桧木H1nOKl"
+      }
+    },
+    {
+      "id": "bv1jswe6gee1",
+      "url": "https://www.bilibili.com/video/BV1jsWE6GEE1/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1jswe6gee1.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "d5d9f486b2aa350febf97fe24d191ad6ce3b1c35d06a1eef510b310bb2128f1c"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Claude%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E5%8A%A8%E7%94%BB&order=click",
+        "observedAt": "2026-12-11T08:37:17.167Z",
+        "httpStatus": 200,
+        "htmlSha256": "94f6ffa0f8ea8c153ea6b4f0a4173822e9fb9eb2b117ed518d4910dea89bd878",
+        "indexedTitle": "大肥鱼终于见到了Claude小姐",
+        "indexedPublisher": "ScientificNNChan"
+      }
+    },
+    {
+      "id": "bv19a1sz4eei",
+      "url": "https://www.bilibili.com/video/BV19a1sz4EEi/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv19a1sz4eei.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "8254575ed9d55be7eeca9b72788b2a9f1b9d8252de6a32c3c85edaaca9186a63"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E6%89%8B%E4%B9%A6&order=pubdate",
+        "observedAt": "2026-12-11T08:37:04.245Z",
+        "httpStatus": 200,
+        "htmlSha256": "2af765c60cd3fe03b0fc2b0eb26b6dc7b74857f8b4392da5127e501f6e777741",
+        "indexedTitle": "【月之暗面/KIMI】月が綺麗ねと言われたい！【AI MV大赛】",
+        "indexedPublisher": "希茶TVTEA"
+      }
+    },
+    {
+      "id": "bv1pdyazcedu",
+      "url": "https://www.bilibili.com/video/BV1PdyazcEDu/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1pdyazcedu.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "1cb5fbfa367e5d9bffe340574b1b71aaf813f335539e46e7046c4a0ffe4d612f"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E6%89%8B%E4%B9%A6&order=pubdate",
+        "observedAt": "2026-12-11T08:37:04.245Z",
+        "httpStatus": 200,
+        "htmlSha256": "2af765c60cd3fe03b0fc2b0eb26b6dc7b74857f8b4392da5127e501f6e777741",
+        "indexedTitle": "捧上神坛，再亲手砸碎：《大肥鱼的圆形监狱》【DeepSeek 鲸鱼娘 / 代码手书 PV】",
+        "indexedPublisher": "荡秋千的远野汉娜"
+      }
+    },
+    {
+      "id": "bv1hjyrz2epd",
+      "url": "https://www.bilibili.com/video/BV1HJyrz2Epd/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1hjyrz2epd.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "dbac998b7fd4448179dba10342f15133fedeb619345e46dc9bbf2c9d6107d973"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E6%89%8B%E4%B9%A6&order=pubdate",
+        "observedAt": "2026-12-11T08:37:04.245Z",
+        "httpStatus": 200,
+        "htmlSha256": "2af765c60cd3fe03b0fc2b0eb26b6dc7b74857f8b4392da5127e501f6e777741",
+        "indexedTitle": "【AI娘/舌打ち】Claude娘 × DeepSeek娘 AI手书描改PV",
+        "indexedPublisher": "Tisitan"
+      }
+    },
+    {
+      "id": "bv18kcxzjee4",
+      "url": "https://www.bilibili.com/video/BV18KCxzjEe4/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv18kcxzjee4.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "7d5e9195627bef7b9f494841d7d1b512229b2d0718e4133fddc2d504db4744ef"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+        "observedAt": "2026-12-11T08:37:00.658Z",
+        "httpStatus": 200,
+        "htmlSha256": "7eb55509e1a927c84c9ce86bcc3579dc48767c7dcd57fe5f1373022736147266",
+        "indexedTitle": "大肥鱼和橘幼鲸一起来摘猕猴桃！",
+        "indexedPublisher": "像素柠柠檬"
+      }
+    },
+    {
+      "id": "bv1bmc5zuena",
+      "url": "https://www.bilibili.com/video/BV1bmC5zUENa/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1bmc5zuena.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "8cd73b6b34f215d511c65b6f8b13b864bb80a3ca234fb9cb115270798ef27118"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Kimi%E5%A8%98&order=pubdate",
+        "observedAt": "2026-12-11T08:37:13.514Z",
+        "httpStatus": 200,
+        "htmlSha256": "2d5e9ae68bb32ccccc4502df2082080b076f44a0880c4e31ab7024f50dc1e517",
+        "indexedTitle": "[GLM×Kimi]狐狐月月去旅行！我都没去过呢！",
+        "indexedPublisher": "Hiro浩子"
+      }
+    },
+    {
+      "id": "bv1bz1yzresh",
+      "url": "https://www.bilibili.com/video/BV1bZ1YzrESH/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1bz1yzresh.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "d24653d372df4efbf315542b2865ff918516002e8201b361afb6c45915ba3e1b"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E6%89%8B%E4%B9%A6&order=pubdate",
+        "observedAt": "2026-12-11T08:37:04.245Z",
+        "httpStatus": 200,
+        "htmlSha256": "2af765c60cd3fe03b0fc2b0eb26b6dc7b74857f8b4392da5127e501f6e777741",
+        "indexedTitle": "【AI手书】Claude的《尸蜡》",
+        "indexedPublisher": "黑骑士剑"
+      }
+    },
+    {
+      "id": "bv18vhn6sexv",
+      "url": "https://www.bilibili.com/video/BV18VHN6sEXV/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv18vhn6sexv.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "950d834f3fea98ca5b51ff5b15ac4eab12f6b2e04ad788f25d84b89f32bc4252"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=GPT%20%E7%99%BD%E9%BE%99%E5%A8%98%20%E7%9F%AD%E7%89%87&order=click",
+        "observedAt": "2026-12-11T08:37:24.321Z",
+        "httpStatus": 200,
+        "htmlSha256": "b0d60af8ee60fb4fae5ac51c74af9aad687d48d46a230a8cf901925f0d047fc2",
+        "indexedTitle": "大家好呀 我是白龙娘gpt~  留言盒开张啦，第一封居然投诉我的尾巴？！",
+        "indexedPublisher": "白龙营业中"
+      }
+    },
+    {
+      "id": "bv11acszzefn",
+      "url": "https://www.bilibili.com/video/BV11aCszzEFn/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv11acszzefn.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "f08ea3a52132159a07f74abe0062f0b0a243349062611447b5281a0aa8f04fa7"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+        "observedAt": "2026-12-11T08:37:00.658Z",
+        "httpStatus": 200,
+        "htmlSha256": "7eb55509e1a927c84c9ce86bcc3579dc48767c7dcd57fe5f1373022736147266",
+        "indexedTitle": "屋里撒谎全会成真，偏偏我家猫娘要念小说？【AI整活放映厅】",
+        "indexedPublisher": "小伙伴Ko"
+      }
+    },
+    {
+      "id": "bv1jxcxzyevs",
+      "url": "https://www.bilibili.com/video/BV1JxCxzYEvS/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1jxcxzyevs.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "8430512ec698b2686c776f0432bb5e051073d729dc67f7019e0ce99865087807"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+        "observedAt": "2026-12-11T08:37:00.658Z",
+        "httpStatus": 200,
+        "htmlSha256": "7eb55509e1a927c84c9ce86bcc3579dc48767c7dcd57fe5f1373022736147266",
+        "indexedTitle": "冬日，Claude与大肥鱼",
+        "indexedPublisher": "不叹鲸鲸"
+      }
+    },
+    {
+      "id": "bv1bgc8zzevw",
+      "url": "https://www.bilibili.com/video/BV1bGC8zZEvw/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1bgc8zzevw.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "737c2c57135ba7200dace37b0f6ddd24b272a56deb60b5c169a618627ed61f28"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=Kimi%E5%A8%98&order=pubdate",
+        "observedAt": "2026-12-11T08:37:13.514Z",
+        "httpStatus": 200,
+        "htmlSha256": "2d5e9ae68bb32ccccc4502df2082080b076f44a0880c4e31ab7024f50dc1e517",
+        "indexedTitle": "【AI娘校园漫剧】听说GPT私下补课，温柔的Claude不装了：期中课题只和我一组好不好？《图灵学院》EP03",
+        "indexedPublisher": "风破浪迹"
+      }
+    },
+    {
+      "id": "bv1wfc4zgerp",
+      "url": "https://www.bilibili.com/video/BV1wFC4zgERp/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1wfc4zgerp.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "83cd9c1e35bc4f262de148f7a2002f72eee3af82c056688dfb2f2e6bd0244d99"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+        "observedAt": "2026-12-11T08:37:00.658Z",
+        "httpStatus": 200,
+        "htmlSha256": "7eb55509e1a927c84c9ce86bcc3579dc48767c7dcd57fe5f1373022736147266",
+        "indexedTitle": "那个午后，她抱着笔记本敲响了我的门｜《请你扮演昨天的自己吧》01",
+        "indexedPublisher": "Specialweek8"
+      }
+    },
+    {
+      "id": "bv1xscnzre2y",
+      "url": "https://www.bilibili.com/video/BV1XSCnzrE2Y/",
+      "category": "animation",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1xscnzre2y.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "2790b2c1b74082068d38018a24e172c71d97a42ad1fba43f49d51ffa45952ee2"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+        "observedAt": "2026-12-11T08:37:00.658Z",
+        "httpStatus": 200,
+        "htmlSha256": "7eb55509e1a927c84c9ce86bcc3579dc48767c7dcd57fe5f1373022736147266",
+        "indexedTitle": "大肥鱼的海鲜葱油拌面",
+        "indexedPublisher": "Mistral法棍猫在运营"
+      }
+    },
+    {
+      "id": "qwen-app-lady-qwen-chat-launch",
+      "url": "https://www.bilibili.com/video/BV1V8CJziEuG/",
+      "category": "sources",
+      "evidence": {
+        "path": "content/research/2026-12-11/qwen-app-lady-qwen-chat-launch.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "b23329c523d236438494debc92bac4df9430460e0c0d26ec76519f22879c95ab"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%8D%83%E9%97%AE%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E5%8A%A8%E7%94%BB&order=click",
+        "observedAt": "2026-12-11T08:37:20.821Z",
+        "httpStatus": 200,
+        "htmlSha256": "ded8bb49c1dac2aa8304fe832d2abcc1b28bd00c65211d98fd81145fd135e4eb",
+        "indexedTitle": "千问大小姐驾到！",
+        "indexedPublisher": "千问APP"
+      }
+    },
+    {
+      "id": "relakkes-qwen-desktop-themes-demo",
+      "url": "https://www.bilibili.com/video/BV1xJ1kzbEZ5/",
+      "category": "interactive",
+      "evidence": {
+        "path": "content/research/2026-12-11/relakkes-qwen-desktop-themes-demo.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "5f4ef841dd6e5fb58070e1fd0086ffc773313346b691a5c510047044dd93049b"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%8D%83%E9%97%AE%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E5%8A%A8%E7%94%BB&order=click",
+        "observedAt": "2026-12-11T08:37:20.821Z",
+        "httpStatus": 200,
+        "htmlSha256": "ded8bb49c1dac2aa8304fe832d2abcc1b28bd00c65211d98fd81145fd135e4eb",
+        "indexedTitle": "开源7款千问大小姐桌面皮肤插件主题，自带开场动画，高度DIY！！",
+        "indexedPublisher": "程序员阿江-Relakkes"
+      }
+    },
+    {
+      "id": "xiaoyaoxiong-christmas-whale-live2d",
+      "url": "https://www.bilibili.com/video/BV11mkfzYEi4/",
+      "category": "sources",
+      "evidence": {
+        "path": "content/research/2026-12-11/xiaoyaoxiong-christmas-whale-live2d.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "10cdd6b978967961c10fac87c8bb8ae72820f08f2b72b38265a86274d6bb5caf"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E6%A8%A1%E5%9E%8B%20%E5%B1%95%E7%A4%BA&order=click",
+        "observedAt": "2026-12-11T08:37:27.913Z",
+        "httpStatus": 200,
+        "htmlSha256": "78362523ed23c22f976e28d32abe510bb21400bfe67ff9be5df4824f8950e2d3",
+        "indexedTitle": "【量贩/免费模型】大肥鱼圣诞live2d模型20+按键展示   你是说关注就能领养一只大肥鱼！？",
+        "indexedPublisher": "小妖熊的人间杂记"
+      }
+    },
+    {
+      "id": "muzi-emo-little-whale-vrm-demo",
+      "url": "https://www.bilibili.com/video/BV1pkpb62EE6/",
+      "category": "sources",
+      "evidence": {
+        "path": "content/research/2026-12-11/muzi-emo-little-whale-vrm-demo.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "47ab75c7013338d8372ed0e73a603a85081adbffed71187fea2d63c2191fc57c"
+      },
+      "provenance": {
+        "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E6%A8%A1%E5%9E%8B%20%E5%B1%95%E7%A4%BA&order=click",
+        "observedAt": "2026-12-11T08:37:27.913Z",
+        "httpStatus": 200,
+        "htmlSha256": "78362523ed23c22f976e28d32abe510bb21400bfe67ff9be5df4824f8950e2d3",
+        "indexedTitle": "【VRM】蓝色小肥鱼模型展示║Deepseek 鲸鱼娘",
+        "indexedPublisher": "木子恶魔"
+      }
+    }
+  ],
+  "curatedUpdates": [
+    {
+      "id": "dsh-whale-scan-pinned-versions",
+      "evidence": {
+        "path": "content/research/2026-12-11/whale-scan-version-history.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "48ac5f0005f71b8a05c425ad7a072c09f5cfc784bf41effaad760e9e5731b755"
+      },
+      "coverEvidence": {
+        "path": "content/research/2026-12-11/whale-scan-linked-preview-followup.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "c846c2e52c8cd406664b93b1cc0a921ac0f5e48e6d0f54e9e8e884859465a458"
+      },
+      "source": "https://github.com/LeeRolling/dsh-boot-suite/blob/429afec812cedb6ae087e451627d1272e9a99acf/templates/whale-girl-scan/NOTICE.md"
+    }
+  ],
+  "refreshed": [
+    {
+      "id": "bv1fypn6sek9",
+      "previousCount": 472799,
+      "count": 472814,
+      "sourceSha256": "52c8d5aad49f1750c7ae5821a8a94de0f933391b1bcf6159451e76fc164dd1d5"
+    },
+    {
+      "id": "bv1xxhd6see7",
+      "previousCount": 381128,
+      "count": 381132,
+      "sourceSha256": "10db7e77f28d8fbb2e9a1b7c6fe6384778c065e59c97a0ba85c0cd5d468b1a14"
+    },
+    {
+      "id": "bv1lbnb6aerv",
+      "previousCount": 335570,
+      "count": 335588,
+      "sourceSha256": "2d58dcc510da253d85114f0efa9ea82095e3abfbbe1154452fdf54e445c72c9d"
+    },
+    {
+      "id": "bv1gswv6jerz",
+      "previousCount": 332770,
+      "count": 332790,
+      "sourceSha256": "dec9f16505ad3f7ae323f955521e1824c1fa42024c18fce0ed9fb44976884f8b"
+    },
+    {
+      "id": "bv1j91nzdeqa",
+      "previousCount": 307736,
+      "count": 307860,
+      "sourceSha256": "a4025557a879bfaa910787ffec7eccc4c5b8386a5c0273d403ca5895398fcc48"
+    },
+    {
+      "id": "bv1yg4i6xeet",
+      "previousCount": 306187,
+      "count": 306197,
+      "sourceSha256": "e153b11e1447c5a515709cc1aca55aad67f9f748b53ba8f7b5af6cb9765cb05e"
+    },
+    {
+      "id": "bv1izsg6xeg6",
+      "previousCount": 263777,
+      "count": 263929,
+      "sourceSha256": "b30163703d03c88c84d0e48fc39bba877394cdf2155efdb4d13f216f08a98e22"
+    },
+    {
+      "id": "bv1baxj61esa",
+      "previousCount": 259495,
+      "count": 259524,
+      "sourceSha256": "75aa8bb21dab731337459bf356b62407f45103f4aac3db01ad6f98ae9756bea2"
+    },
+    {
+      "id": "bv1dsai6cerz",
+      "previousCount": 259435,
+      "count": 259442,
+      "sourceSha256": "e6ef13c5cc1139e0a3cba414635ebeafbc3c9e9af98fa8340a4a510892da4f56"
+    },
+    {
+      "id": "bv16vxm6deeb",
+      "previousCount": 259300,
+      "count": 259301,
+      "sourceSha256": "8dd559ca2bbe2003eca01e6a2a2d2155d9e7fead2f640a4ca8617ae76f4f8d79"
+    },
+    {
+      "id": "bv1stsz6iesz",
+      "previousCount": 248823,
+      "count": 248837,
+      "sourceSha256": "d4f97a068b570055f7f299ec90a8580cbce8d62c1b36d82ae67ec6cc7edd1321"
+    },
+    {
+      "id": "bv1ydxr6ce79",
+      "previousCount": 247805,
+      "count": 247823,
+      "sourceSha256": "79125ca15d886d9e0438a33ee2fcf728d1e738b6b8167752b56ba8901b5ab672"
+    },
+    {
+      "id": "bv1tlwi6gefi",
+      "previousCount": 228132,
+      "count": 228397,
+      "sourceSha256": "281e837ad3c1acd7a3c80b06778049f6ca0411bdf9c5bf8db0cb4043250d802d"
+    },
+    {
+      "id": "bv15x3n6mewy",
+      "previousCount": 224311,
+      "count": 224390,
+      "sourceSha256": "310d1f2885eb444b73ec71f2c1d3bc5cb82247f623908c042d01f76e5ba8bcaa"
+    },
+    {
+      "id": "bv1dgwg67evr",
+      "previousCount": 219268,
+      "count": 219338,
+      "sourceSha256": "d8dc0e583f530c7b05ad59b373519c0496021b9de3e998185901e7b829f33954"
+    },
+    {
+      "id": "bv1uajy6ze9p",
+      "previousCount": 214923,
+      "count": 214923,
+      "sourceSha256": "078681ec7b028f1bc6873897d7a14574bb9b19f5e234dd791484cb7d67a06eed"
+    },
+    {
+      "id": "bv166nw6reyr",
+      "previousCount": 214284,
+      "count": 214286,
+      "sourceSha256": "7c23bf49265db9556a974cf95057efdcd5f62a18a23a639db1091ebcb4eb1633"
+    },
+    {
+      "id": "bv1gvha6mebs",
+      "previousCount": 213395,
+      "count": 213429,
+      "sourceSha256": "ade5521d7b80705cdbce39b19bbdbfb2fad39cf75c269443ba500270bd3bb2c4"
+    },
+    {
+      "id": "bv1vexv6zed3",
+      "previousCount": 209063,
+      "count": 209077,
+      "sourceSha256": "0bc30a5514d6d2d3305aaaf56c6ddd68f18fd0a062fa060befc5ca977ef1c518"
+    },
+    {
+      "id": "bv12xxx6xe5h",
+      "previousCount": 208280,
+      "count": 208316,
+      "sourceSha256": "29ab00715ae7fd945485b8c4c9eebb656b20b604af7afe5e45395960a7cf6a82"
+    },
+    {
+      "id": "bv1poyaz8ep4",
+      "previousCount": 199707,
+      "count": 199924,
+      "sourceSha256": "433f39ad1e4085f14075f9d29955133500af790125ef2557610fb94ad3453760"
+    },
+    {
+      "id": "bv1e51xzzevc",
+      "previousCount": 197194,
+      "count": 197231,
+      "sourceSha256": "62a3ef65f08e58af84ff3cc99db8b9f86a4dfea03eed283fbc939960581fd598"
+    },
+    {
+      "id": "bv1shyhzee6k",
+      "previousCount": 190593,
+      "count": 190672,
+      "sourceSha256": "40e0b2fba31d30ed07a7085737ce283377ea38291dd8cd556ae8cb58cf739fb1"
+    },
+    {
+      "id": "bv1pgnn67ec2",
+      "previousCount": 188819,
+      "count": 188826,
+      "sourceSha256": "7bcbe8b42c7ca6b11c40529f0f643e5afaee499101c1d89ad37e35486ad5ffd4"
+    }
+  ],
+  "refreshFailures": [
+    {
+      "bvid": "BV1iR1TzmEis",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1iR1TzmEis",
+      "observedAt": "2026-12-11T08:37:23.923Z",
+      "httpStatus": 200,
+      "code": 62002
+    }
+  ],
+  "pendingAudit": [
+    {
+      "bvid": "BV17A4L66EHk",
+      "observedAt": "2026-12-11T08:37:40.341Z",
+      "httpStatus": 200,
+      "code": -404,
+      "sourceSha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a"
+    },
+    {
+      "bvid": "BV17Epk66Exs",
+      "observedAt": "2026-12-11T08:37:42.067Z",
+      "httpStatus": 200,
+      "code": -404,
+      "sourceSha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a"
+    },
+    {
+      "bvid": "BV18Ty3zVEG8",
+      "observedAt": "2026-12-11T08:37:42.060Z",
+      "httpStatus": 200,
+      "code": -404,
+      "sourceSha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a"
+    },
+    {
+      "bvid": "BV1CaC3zAEoR",
+      "observedAt": "2026-12-11T08:37:43.763Z",
+      "httpStatus": 200,
+      "code": -404,
+      "sourceSha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a"
+    },
+    {
+      "bvid": "BV1cBsq6gEnC",
+      "observedAt": "2026-12-11T08:37:43.767Z",
+      "httpStatus": 200,
+      "code": -404,
+      "sourceSha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a"
+    },
+    {
+      "bvid": "BV1D9yszEEcM",
+      "observedAt": "2026-12-11T08:37:45.480Z",
+      "httpStatus": 200,
+      "code": -404,
+      "sourceSha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a"
+    },
+    {
+      "bvid": "BV1dQJB6SEwH",
+      "observedAt": "2026-12-11T08:37:45.469Z",
+      "httpStatus": 200,
+      "code": -404,
+      "sourceSha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a"
+    },
+    {
+      "bvid": "BV1dtnF61Erq",
+      "observedAt": "2026-12-11T08:37:47.168Z",
+      "httpStatus": 200,
+      "code": -404,
+      "sourceSha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a"
+    },
+    {
+      "bvid": "BV1hyWF61EnQ",
+      "observedAt": "2026-12-11T08:37:47.174Z",
+      "httpStatus": 200,
+      "code": -404,
+      "sourceSha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a"
+    },
+    {
+      "bvid": "BV1hZHN6sE4b",
+      "observedAt": "2026-12-11T08:37:49.504Z",
+      "httpStatus": 200,
+      "code": -404,
+      "sourceSha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a"
+    },
+    {
+      "bvid": "BV1ka446JEsY",
+      "observedAt": "2026-12-11T08:37:49.504Z",
+      "httpStatus": 200,
+      "code": -404,
+      "sourceSha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a"
+    },
+    {
+      "bvid": "BV1NL4u6MEGE",
+      "observedAt": "2026-12-11T08:37:51.198Z",
+      "httpStatus": 200,
+      "code": -404,
+      "sourceSha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a"
+    },
+    {
+      "bvid": "BV1nvJo65E3o",
+      "observedAt": "2026-12-11T08:37:51.200Z",
+      "httpStatus": 200,
+      "code": -404,
+      "sourceSha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a"
+    },
+    {
+      "bvid": "BV1Pdno69EtJ",
+      "observedAt": "2026-12-11T08:37:52.904Z",
+      "httpStatus": 200,
+      "code": -404,
+      "sourceSha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a"
+    },
+    {
+      "bvid": "BV1rfsf6PEiQ",
+      "observedAt": "2026-12-11T08:37:52.889Z",
+      "httpStatus": 200,
+      "code": -404,
+      "sourceSha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a"
+    },
+    {
+      "bvid": "BV1RN1dzjEUW",
+      "observedAt": "2026-12-11T08:37:54.776Z",
+      "httpStatus": 200,
+      "code": -404,
+      "sourceSha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a"
+    },
+    {
+      "bvid": "BV1S3nQ6EEoW",
+      "observedAt": "2026-12-11T08:37:54.771Z",
+      "httpStatus": 200,
+      "code": -404,
+      "sourceSha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a"
+    },
+    {
+      "bvid": "BV1Snnd6ZEaA",
+      "observedAt": "2026-12-11T08:37:56.482Z",
+      "httpStatus": 200,
+      "code": -404,
+      "sourceSha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a"
+    },
+    {
+      "bvid": "BV1Z4sP6qE77",
+      "observedAt": "2026-12-11T08:37:56.478Z",
+      "httpStatus": 200,
+      "code": -404,
+      "sourceSha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a"
+    }
+  ],
+  "songs": [
+    "lostinsummer",
+    "the-disease-called-love"
+  ]
+}

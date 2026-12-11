@@ -1,0 +1,52 @@
+{
+  "url": "https://www.bilibili.com/video/BV19a1sz4EEi/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:38:42.416Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV19a1sz4EEi",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV19a1sz4EEi",
+    "title": "【月之暗面/KIMI】月が綺麗ねと言われたい！【AI MV大赛】",
+    "owner": {
+      "name": "希茶TVTEA",
+      "mid": 3546947782707530
+    },
+    "pubdate": 1795752298,
+    "duration": 62
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E6%89%8B%E4%B9%A6&order=pubdate",
+    "observedAt": "2026-12-11T08:37:04.245Z",
+    "httpStatus": 200,
+    "htmlSha256": "2af765c60cd3fe03b0fc2b0eb26b6dc7b74857f8b4392da5127e501f6e777741",
+    "indexedTitle": "【月之暗面/KIMI】月が綺麗ねと言われたい！【AI MV大赛】",
+    "indexedPublisher": "希茶TVTEA"
+  },
+  "sourceSha256": "0d011a057a400a4ace26f0b5e05f3499c9561d89c6789fe41b6ae3066e42c5a3",
+  "descriptionSha256": "1ab7f9eb37a18a5bec16c9f22106b84a6554c961d5a656386c25dc4f02ff0bc4",
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-cited-original",
+      "title": "BV15HFVz1EvM",
+      "url": "https://www.bilibili.com/video/BV15HFVz1EvM/"
+    },
+    {
+      "role": "uploader-cited-visual-reference",
+      "title": "BV197ek68Eqb",
+      "url": "https://www.bilibili.com/video/BV197ek68Eqb/"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/a8082d2d8754a9e17cd7d6c63c356421569ac143.jpg",
+    "observedAt": "2026-12-11T08:38:43.105Z",
+    "httpStatus": 200,
+    "width": 1080,
+    "height": 607,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 69561,
+    "sha256": "4edce00fbf430113b26aa26c05e710a80be20ef023a8269897ef21194df1e2b9"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

@@ -1,0 +1,70 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "previousLinkEvidence": {
+    "path": "content/research/2026-12-11/linked-source-previews.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "6c7ab7b3af17715ab7c7a528e5c402e5d5c266df077dfc588f6d507b60a99e25"
+  },
+  "previews": [
+    {
+      "id": "dsh-whale-scan-pinned-versions",
+      "publication": "https://github.com/LeeRolling/dsh-boot-suite/blob/429afec812cedb6ae087e451627d1272e9a99acf/templates/whale-girl-scan/NOTICE.md",
+      "referencedPublication": "https://github.com/NativeDog1/dsh-boot-animation/blob/24c711296cb4af2618fef4f65e81346a660fc67b/README.md",
+      "relationRole": "upstream-publisher-documentation",
+      "sourceUrl": "https://www.bilibili.com/video/BV1XZhd6fEBQ/",
+      "previousEvidence": {
+        "path": "content/research/2026-12-11/whale-scan-version-history.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "48ac5f0005f71b8a05c425ad7a072c09f5cfc784bf41effaad760e9e5731b755"
+      },
+      "referencedEvidence": {
+        "path": "content/research/2026-12-11/nativedog-creator-demo-cover.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "7fe9672b16ab6c91bdda81629ad80c7e5858ae8ecaa497796eb7cc0a994f6ffc"
+      },
+      "document": {
+        "url": "https://raw.githubusercontent.com/NativeDog1/dsh-boot-animation/24c711296cb4af2618fef4f65e81346a660fc67b/README.md",
+        "sha256": "24002497e48ea9d2462925c305775ff6e9f2bef377cabe69c05adb6ef79f8e7b",
+        "bytes": 33177,
+        "httpStatus": 200,
+        "observedAt": "2026-12-11T08:19:27.772Z",
+        "gitBlob": "d60d527f485fcc382a827cd3e6cf0dab7d8a185b"
+      },
+      "image": {
+        "url": "https://i0.hdslb.com/bfs/archive/821ea998fda57ff11ef6be291fdc989fbf4f605e.jpg",
+        "sha256": "e3a40daffd02ed1f1ef2ae945d6d98844c3c8f347bf5219e77b770e667fcba16",
+        "bytes": 177861,
+        "httpStatus": 200,
+        "observedAt": "2026-12-11T08:19:29.498Z",
+        "width": 1920,
+        "height": 1080
+      },
+      "connection": {
+        "type": "pinned-upstream-video-in-template-notice",
+        "upstreamFile": {
+          "id": "upstream-720p",
+          "repo": "NativeDog1/dsh-boot-animation",
+          "commit": "24c711296cb4af2618fef4f65e81346a660fc67b",
+          "path": "media/deepseek-cyberpunk-intro.mp4",
+          "url": "https://github.com/NativeDog1/dsh-boot-animation/blob/24c711296cb4af2618fef4f65e81346a660fc67b/media/deepseek-cyberpunk-intro.mp4",
+          "rawUrl": "https://raw.githubusercontent.com/NativeDog1/dsh-boot-animation/24c711296cb4af2618fef4f65e81346a660fc67b/media/deepseek-cyberpunk-intro.mp4",
+          "bytes": 1856280,
+          "sha256": "beabf5956e0b467e9f06f467b3f5b7a682abb6555c1b16aee1c27f7e5b334a58",
+          "gitBlob": "e60b15a7d1d54f94e51fbdb805fa7c91444d9a72",
+          "width": 1280,
+          "height": 720,
+          "videoCodec": "h264",
+          "frameRate": "24/1",
+          "durationSeconds": 7.05,
+          "audio": [
+            "aac"
+          ],
+          "acquiredAt": "2026-11-29T16:31:23.398Z"
+        },
+        "demonstration": "https://www.bilibili.com/video/BV1XZhd6fEBQ/",
+        "uploader": "---初音未来"
+      }
+    }
+  ]
+}

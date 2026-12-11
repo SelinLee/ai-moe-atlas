@@ -1,0 +1,64 @@
+{
+  "url": "https://www.bilibili.com/video/BV1pkpb62EE6/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:39:06.026Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1pkpb62EE6",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1pkpb62EE6",
+    "title": "【VRM】蓝色小肥鱼模型展示║Deepseek 鲸鱼娘",
+    "owner": {
+      "name": "木子恶魔",
+      "mid": 95816706
+    },
+    "pubdate": 1791548365,
+    "duration": 34
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E6%A8%A1%E5%9E%8B%20%E5%B1%95%E7%A4%BA&order=click",
+    "observedAt": "2026-12-11T08:37:27.913Z",
+    "httpStatus": 200,
+    "htmlSha256": "78362523ed23c22f976e28d32abe510bb21400bfe67ff9be5df4824f8950e2d3",
+    "indexedTitle": "【VRM】蓝色小肥鱼模型展示║Deepseek 鲸鱼娘",
+    "indexedPublisher": "木子恶魔"
+  },
+  "sourceSha256": "11768f88ee38065e7838ad8c8f9684ba17d74f156bb1d862a11811d4ea8eabc7",
+  "descriptionSha256": "8965e61f4da5355d8a5f1a4ada44685e778c3520e79233bf591c838fa4eb6bc0",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/e8079e11621da4f618f54aea8454d64684551634.jpg",
+    "observedAt": "2026-12-11T08:39:06.622Z",
+    "httpStatus": 200,
+    "width": 1452,
+    "height": 817,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 210198,
+    "sha256": "020e82472c510389e645fb029b79685f654f1c78929985af0a05b6e71053ea36"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload.",
+  "verifiedModelRelease": {
+    "url": "https://www.aplaybox.com/details/model/l3pOc25dyDCm",
+    "title": "【VRM】Deepseek 小小鲸鱼娘",
+    "publisher": "木子恶魔",
+    "observedAt": "2026-12-11T08:50:22.146Z",
+    "httpStatus": 200,
+    "htmlSha256": "a0a9bb3361ebe9dce0125a8db382112d232c10db3c603ceb3221ecc2e2644618",
+    "authorIndex": {
+      "url": "https://www.aplaybox.com/u/585126630",
+      "observedAt": "2026-12-11T08:49:06.702Z",
+      "htmlSha256": "9aa9e625331debdb9b5ba6f8f54129e60f179269f1bf73312cce5c6a8fed044b",
+      "publication": "https://www.aplaybox.com/details/model/l3pOc25dyDCm",
+      "title": "【VRM】Deepseek 小小鲸鱼娘"
+    },
+    "publishedDate": "2026-10-08",
+    "declaredTerms": {
+      "modifications": true,
+      "usesBeyondVideo": true,
+      "completeCredits": true,
+      "commercialUse": false,
+      "redistribution": false
+    },
+    "scope": "The upload’s named model matches the creator profile listing and the separate, identically titled distribution page."
+  }
+}

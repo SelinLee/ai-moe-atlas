@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1wFC4zgERp/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:38:27.469Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wFC4zgERp",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1wFC4zgERp",
+    "title": "那个午后，她抱着笔记本敲响了我的门｜《请你扮演昨天的自己吧》01",
+    "owner": {
+      "name": "Specialweek8",
+      "mid": 279355840
+    },
+    "pubdate": 1796966010,
+    "duration": 84
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T08:37:00.658Z",
+    "httpStatus": 200,
+    "htmlSha256": "7eb55509e1a927c84c9ce86bcc3579dc48767c7dcd57fe5f1373022736147266",
+    "indexedTitle": "那个午后，她抱着笔记本敲响了我的门｜《请你扮演昨天的自己吧》01",
+    "indexedPublisher": "Specialweek8"
+  },
+  "sourceSha256": "fca59baf089b44db86eee723968dc8452b416580b4085d5f39f5b5052b12437a",
+  "descriptionSha256": "03da069a302b1941a62db04b1ecf7c2dc9fe65a3210f0ebd793d7f44060c7345",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/8b2653b8c601cbe5c8d565b5f97394d006b75ea6.jpg",
+    "observedAt": "2026-12-11T08:38:30.441Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 145083,
+    "sha256": "b26e69471d8eaf977dae9084d0351bcc72643670721da11ab8baba8fcb45b1c1"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

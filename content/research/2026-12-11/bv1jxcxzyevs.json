@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1JxCxzYEvS/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:38:19.430Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1JxCxzYEvS",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1JxCxzYEvS",
+    "title": "冬日，Claude与大肥鱼",
+    "owner": {
+      "name": "不叹鲸鲸",
+      "mid": 2014660897
+    },
+    "pubdate": 1796974816,
+    "duration": 61
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T08:37:00.658Z",
+    "httpStatus": 200,
+    "htmlSha256": "7eb55509e1a927c84c9ce86bcc3579dc48767c7dcd57fe5f1373022736147266",
+    "indexedTitle": "冬日，Claude与大肥鱼",
+    "indexedPublisher": "不叹鲸鲸"
+  },
+  "sourceSha256": "04ebb2f026f8ccadf62bb53cc5b0e2fd9eb3ddbefa7dc5732765a7b00732981c",
+  "descriptionSha256": "3988e8e0f0a2cf93f818f2344974b9758ffee4e9c3bf96dfda6a7289065b4a92",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/00db2f8b9faa07cb269339d4023cc5757aaffd56.png",
+    "observedAt": "2026-12-11T08:38:25.715Z",
+    "httpStatus": 200,
+    "width": 1280,
+    "height": 720,
+    "format": "png",
+    "usable": true,
+    "bytes": 924933,
+    "sha256": "63fe3eea3677e06d0d698515ccc1b90db7da4d11bc5eb9236d378ba229ba8f9d"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

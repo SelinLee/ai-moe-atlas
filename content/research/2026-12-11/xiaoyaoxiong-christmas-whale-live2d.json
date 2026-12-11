@@ -1,0 +1,50 @@
+{
+  "url": "https://www.bilibili.com/video/BV11mkfzYEi4/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:39:03.330Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV11mkfzYEi4",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV11mkfzYEi4",
+    "title": "【量贩/免费模型】大肥鱼圣诞live2d模型20+按键展示   你是说关注就能领养一只大肥鱼！？",
+    "owner": {
+      "name": "小妖熊的人间杂记",
+      "mid": 4814569
+    },
+    "pubdate": 1796704049,
+    "duration": 194
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E6%A8%A1%E5%9E%8B%20%E5%B1%95%E7%A4%BA&order=click",
+    "observedAt": "2026-12-11T08:37:27.913Z",
+    "httpStatus": 200,
+    "htmlSha256": "78362523ed23c22f976e28d32abe510bb21400bfe67ff9be5df4824f8950e2d3",
+    "indexedTitle": "【量贩/免费模型】大肥鱼圣诞live2d模型20+按键展示   你是说关注就能领养一只大肥鱼！？",
+    "indexedPublisher": "小妖熊的人间杂记"
+  },
+  "sourceSha256": "e3ce4a16163b42bbe34f0657a1093d8d9520adc8f13515e4da584277779d8b00",
+  "descriptionSha256": "729a8804b599795a895ccc06dc8d2c1dcddbd9925508fa18201db06f3b1c7f27",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/c691268d7eae64807cedb1a3823d1117fcb52eb4.jpg",
+    "observedAt": "2026-12-11T08:39:04.272Z",
+    "httpStatus": 200,
+    "width": 1745,
+    "height": 981,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 208088,
+    "sha256": "1d76f141ddf741e68718748c4b3c875d421b05e51a8c14bc06fa3805864e6105"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload.",
+  "creatorTerms": {
+    "publication": "https://www.bilibili.com/video/BV11mkfzYEi4/",
+    "directlyStated": {
+      "pinnedCommentDistribution": true,
+      "followAndTripleInteraction": true,
+      "livestreaming": true,
+      "guildUse": false,
+      "unfollowingRevokesPermission": true
+    }
+  }
+}

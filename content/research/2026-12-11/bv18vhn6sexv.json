@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV18VHN6sEXV/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T08:39:03.320Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV18VHN6sEXV",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV18VHN6sEXV",
+    "title": "大家好呀 我是白龙娘gpt~  留言盒开张啦，第一封居然投诉我的尾巴？！",
+    "owner": {
+      "name": "白龙营业中",
+      "mid": 3706967912614103
+    },
+    "pubdate": 1792823277,
+    "duration": 47
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=GPT%20%E7%99%BD%E9%BE%99%E5%A8%98%20%E7%9F%AD%E7%89%87&order=click",
+    "observedAt": "2026-12-11T08:37:24.321Z",
+    "httpStatus": 200,
+    "htmlSha256": "b0d60af8ee60fb4fae5ac51c74af9aad687d48d46a230a8cf901925f0d047fc2",
+    "indexedTitle": "大家好呀 我是白龙娘gpt~  留言盒开张啦，第一封居然投诉我的尾巴？！",
+    "indexedPublisher": "白龙营业中"
+  },
+  "sourceSha256": "7e9bf8ce6af90d42be1e5672a9578e527ab864e8dc5cbc23aab5c67b5405cf7e",
+  "descriptionSha256": "c0204f3c889850371d7cc610477541b2365f74d8525039a71e31c0e5fdec473f",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/fd5a4a2e67128904c2251dfe14783fc712d8e816.jpg",
+    "observedAt": "2026-12-11T08:39:03.751Z",
+    "httpStatus": 200,
+    "width": 1672,
+    "height": 940,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 306412,
+    "sha256": "9a2b615ac9fdc7d91a05fee27799d6a758fc8f9e844b9c199f14bd4a87e621cf"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}
