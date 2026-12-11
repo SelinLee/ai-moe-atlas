@@ -1,0 +1,164 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "projects": [
+    {
+      "id": "a8chann-dsh-pet-live2d",
+      "publication": "https://github.com/A8Chann/dsh-pet-live2d/blob/053f0837284c4997634842e77906c083b060f9d1/dsh-live2d-pet/README.md",
+      "publisher": "A8Chann",
+      "document": {
+        "path": "dsh-live2d-pet/README.md",
+        "commit": "053f0837284c4997634842e77906c083b060f9d1",
+        "url": "https://github.com/A8Chann/dsh-pet-live2d/blob/053f0837284c4997634842e77906c083b060f9d1/dsh-live2d-pet/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/A8Chann/dsh-pet-live2d/053f0837284c4997634842e77906c083b060f9d1/dsh-live2d-pet/README.md",
+        "httpStatus": 200,
+        "observedAt": "2026-12-11T04:43:25.307Z",
+        "bytes": 26514,
+        "sha256": "358c025e7d33bf00ed65fc11be3bac85a7370aba21fd4e196227c341eadc986d",
+        "gitBlob": "a1df4d32b09791cc90f28a7193537b59af9a4f75",
+        "gitBlobSha": "a1df4d32b09791cc90f28a7193537b59af9a4f75"
+      },
+      "files": [
+        {
+          "path": "dsh-live2d-pet/README.md",
+          "commit": "053f0837284c4997634842e77906c083b060f9d1",
+          "url": "https://github.com/A8Chann/dsh-pet-live2d/blob/053f0837284c4997634842e77906c083b060f9d1/dsh-live2d-pet/README.md",
+          "rawUrl": "https://raw.githubusercontent.com/A8Chann/dsh-pet-live2d/053f0837284c4997634842e77906c083b060f9d1/dsh-live2d-pet/README.md",
+          "httpStatus": 200,
+          "observedAt": "2026-12-11T04:43:25.307Z",
+          "bytes": 26514,
+          "sha256": "358c025e7d33bf00ed65fc11be3bac85a7370aba21fd4e196227c341eadc986d",
+          "gitBlob": "a1df4d32b09791cc90f28a7193537b59af9a4f75"
+        }
+      ],
+      "earlierEvidence": {
+        "path": "content/research/2026-12-11/a8chann-dsh-pet-live2d.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "5acb895367954305baaf7b43e842a97987559b0c950f8f8f5491da382c5b9833"
+      },
+      "declaration": {
+        "line": 13,
+        "text": "![界面预览：DS鲸鱼娘桌宠（大肥鱼 pet-live2d）](docs/banner.png)"
+      },
+      "image": {
+        "path": "dsh-live2d-pet/docs/banner.png",
+        "commit": "053f0837284c4997634842e77906c083b060f9d1",
+        "url": "https://github.com/A8Chann/dsh-pet-live2d/blob/053f0837284c4997634842e77906c083b060f9d1/dsh-live2d-pet/docs/banner.png",
+        "rawUrl": "https://raw.githubusercontent.com/A8Chann/dsh-pet-live2d/053f0837284c4997634842e77906c083b060f9d1/dsh-live2d-pet/docs/banner.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-11T04:43:26.377Z",
+        "bytes": 483212,
+        "sha256": "5c40eb359473292a030c1fcc02a247a568fb864d6469d8ab0c0f034908e0c8fe",
+        "gitBlob": "b68365273dae0eac19b49553f9fd77d41ece35f0",
+        "format": "jpeg",
+        "width": 2730,
+        "height": 1536
+      },
+      "terms": {
+        "license": "CC BY-NC-SA 4.0",
+        "code": "MIT",
+        "scope": {
+          "line": 25,
+          "text": "以及 `dsh-live2d-pet/docs/` 中的截图。"
+        },
+        "creatorLine": {
+          "line": 39,
+          "text": "角色形象链：上善无形「溟月」→ ZipZipPipe 女仆鲸鱼娘 → 氵六青 Live2D 化。"
+        }
+      }
+    },
+    {
+      "id": "sunniop-ds-whale-pet",
+      "publication": "https://github.com/sunniop/ds-whale-pet/blob/64b8e4da20a1c00228324973e8786eff05276e27/README.md",
+      "publisher": "sunniop",
+      "document": {
+        "path": "src/main.js",
+        "commit": "64b8e4da20a1c00228324973e8786eff05276e27",
+        "url": "https://github.com/sunniop/ds-whale-pet/blob/64b8e4da20a1c00228324973e8786eff05276e27/src/main.js",
+        "rawUrl": "https://raw.githubusercontent.com/sunniop/ds-whale-pet/64b8e4da20a1c00228324973e8786eff05276e27/src/main.js",
+        "httpStatus": 200,
+        "observedAt": "2026-12-11T04:43:29.072Z",
+        "bytes": 96104,
+        "sha256": "80c286a64014126a0b252768916e48908067c2858145aeb17b7107bf3291b72a",
+        "gitBlob": "6e7dec8eb6c7cfa64c5090d9c0acb5013c228ee9",
+        "gitBlobSha": "6e7dec8eb6c7cfa64c5090d9c0acb5013c228ee9"
+      },
+      "files": [
+        {
+          "path": "src/main.js",
+          "commit": "64b8e4da20a1c00228324973e8786eff05276e27",
+          "url": "https://github.com/sunniop/ds-whale-pet/blob/64b8e4da20a1c00228324973e8786eff05276e27/src/main.js",
+          "rawUrl": "https://raw.githubusercontent.com/sunniop/ds-whale-pet/64b8e4da20a1c00228324973e8786eff05276e27/src/main.js",
+          "httpStatus": 200,
+          "observedAt": "2026-12-11T04:43:29.072Z",
+          "bytes": 96104,
+          "sha256": "80c286a64014126a0b252768916e48908067c2858145aeb17b7107bf3291b72a",
+          "gitBlob": "6e7dec8eb6c7cfa64c5090d9c0acb5013c228ee9"
+        }
+      ],
+      "earlierEvidence": {
+        "path": "content/research/2026-12-11/sunniop-ds-whale-pet.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "8720d21ad96544c31130b981387ccc7acfe2526600f3711a1b3da0d3b2bea45b"
+      },
+      "declaration": {
+        "appRoot": {
+          "line": 13,
+          "text": "const APP_DIR = path.join(__dirname, '..');"
+        },
+        "iconPath": {
+          "line": 29,
+          "text": "const ICON_PATH = path.join(APP_DIR, 'assets', 'icon.png');"
+        },
+        "windowIcon": {
+          "line": 301,
+          "text": "icon: ICON_PATH,"
+        }
+      },
+      "image": {
+        "path": "assets/icon.png",
+        "commit": "64b8e4da20a1c00228324973e8786eff05276e27",
+        "url": "https://github.com/sunniop/ds-whale-pet/blob/64b8e4da20a1c00228324973e8786eff05276e27/assets/icon.png",
+        "rawUrl": "https://raw.githubusercontent.com/sunniop/ds-whale-pet/64b8e4da20a1c00228324973e8786eff05276e27/assets/icon.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-11T04:43:29.466Z",
+        "bytes": 90633,
+        "sha256": "764fb55b5661eaa06733f47f53fb842b00a349edaac7513c4ad4761248f927cb",
+        "gitBlob": "38d395692eb89565c8eff44593dcc73bd107d874",
+        "format": "png",
+        "width": 268,
+        "height": 268
+      },
+      "terms": {
+        "code": "MIT",
+        "scope": "The publisher documents a model grant for free distribution within the app.",
+        "modelTerms": {
+          "path": "LICENSE-MODEL.txt",
+          "commit": "64b8e4da20a1c00228324973e8786eff05276e27",
+          "url": "https://github.com/sunniop/ds-whale-pet/blob/64b8e4da20a1c00228324973e8786eff05276e27/LICENSE-MODEL.txt",
+          "rawUrl": "https://raw.githubusercontent.com/sunniop/ds-whale-pet/64b8e4da20a1c00228324973e8786eff05276e27/LICENSE-MODEL.txt",
+          "httpStatus": 200,
+          "observedAt": "2026-12-11T04:43:28.301Z",
+          "bytes": 2987,
+          "sha256": "02f50f856a9d8b8749c5a07f84c07beeeb4d0604180663957fea6d9499a527bf",
+          "gitBlob": "3246ac3800439a0063f9d22b1aca2021313bee96"
+        },
+        "grant": {
+          "line": 12,
+          "text": "- 该同意为个别授权，**不构成对下游二次分发者的再授权**。若你将本包内的模型素材单独提取并另作他用，请自行联系原作者确认"
+        },
+        "upstream": {
+          "path": "dsh-live2d-pet/README.md",
+          "commit": "053f0837284c4997634842e77906c083b060f9d1",
+          "url": "https://github.com/A8Chann/dsh-pet-live2d/blob/053f0837284c4997634842e77906c083b060f9d1/dsh-live2d-pet/README.md",
+          "rawUrl": "https://raw.githubusercontent.com/A8Chann/dsh-pet-live2d/053f0837284c4997634842e77906c083b060f9d1/dsh-live2d-pet/README.md",
+          "httpStatus": 200,
+          "observedAt": "2026-12-11T04:43:25.307Z",
+          "bytes": 26514,
+          "sha256": "358c025e7d33bf00ed65fc11be3bac85a7370aba21fd4e196227c341eadc986d",
+          "gitBlob": "a1df4d32b09791cc90f28a7193537b59af9a4f75"
+        }
+      }
+    }
+  ]
+}

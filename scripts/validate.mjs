@@ -533,8 +533,13 @@ for (const cover of uploadCovers.githubCovers) {
       const declaredIcon=icon && (packageIcon || pluginIcon) &&
         typeof declaration.value==='string' && URL.canParse(declaration.value,document.rawUrl) &&
         new URL(declaration.value,document.rawUrl).href===cover.imageUrl;
+      const electronIcon=icon && document?.path==='src/main.js' && cover.assetPath==='assets/icon.png' &&
+        declaration?.appRoot?.text==="const APP_DIR = path.join(__dirname, '..');" &&
+        declaration?.iconPath?.text==="const ICON_PATH = path.join(APP_DIR, 'assets', 'icon.png');" &&
+        declaration?.windowIcon?.text==='icon: ICON_PATH,' &&
+        hasRetainedFile(source,[document.rawUrl],document.sha256,document.gitBlob,true);
       if (!cover.previewEvidence || !document ||
-          !(/^(?:[\w-]+\/)*[\w.-]+\.(md|py)$/i.test(document.path) || declaredIcon) ||
+          !(/^(?:[\w-]+\/)*[\w.-]+\.(md|py)$/i.test(document.path) || declaredIcon || electronIcon) ||
           cover.sourceUrl!==blobRoot+document.path || document.rawUrl!==rawRoot+document.path ||
           !/^[a-f0-9]{40}$/.test(document.gitBlob) || !digestPattern.test(document.sha256)) {
         throw new Error('GitHub project artwork needs a pinned source document: '+cover.publication);

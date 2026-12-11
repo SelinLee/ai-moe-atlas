@@ -1,0 +1,84 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://github.com/A8Chann/dsh-pet-live2d/blob/053f0837284c4997634842e77906c083b060f9d1/dsh-live2d-pet/README.md",
+  "accessedAt": "2026-12-11T04:43:25.307Z",
+  "httpStatus": 200,
+  "treeSha256": "9f74c9b31314116499f2e901ea54acf29d2c7d92c34f049db27eedf9f06947b0",
+  "pinnedDocument": {
+    "path": "dsh-live2d-pet/README.md",
+    "commit": "053f0837284c4997634842e77906c083b060f9d1",
+    "url": "https://github.com/A8Chann/dsh-pet-live2d/blob/053f0837284c4997634842e77906c083b060f9d1/dsh-live2d-pet/README.md",
+    "rawUrl": "https://raw.githubusercontent.com/A8Chann/dsh-pet-live2d/053f0837284c4997634842e77906c083b060f9d1/dsh-live2d-pet/README.md",
+    "httpStatus": 200,
+    "observedAt": "2026-12-11T04:43:25.307Z",
+    "bytes": 26514,
+    "sha256": "358c025e7d33bf00ed65fc11be3bac85a7370aba21fd4e196227c341eadc986d",
+    "gitBlob": "a1df4d32b09791cc90f28a7193537b59af9a4f75",
+    "sourceSha256": "358c025e7d33bf00ed65fc11be3bac85a7370aba21fd4e196227c341eadc986d"
+  },
+  "files": [
+    {
+      "path": "dsh-live2d-pet/README.md",
+      "commit": "053f0837284c4997634842e77906c083b060f9d1",
+      "url": "https://github.com/A8Chann/dsh-pet-live2d/blob/053f0837284c4997634842e77906c083b060f9d1/dsh-live2d-pet/README.md",
+      "rawUrl": "https://raw.githubusercontent.com/A8Chann/dsh-pet-live2d/053f0837284c4997634842e77906c083b060f9d1/dsh-live2d-pet/README.md",
+      "httpStatus": 200,
+      "observedAt": "2026-12-11T04:43:25.307Z",
+      "bytes": 26514,
+      "sha256": "358c025e7d33bf00ed65fc11be3bac85a7370aba21fd4e196227c341eadc986d",
+      "gitBlob": "a1df4d32b09791cc90f28a7193537b59af9a4f75"
+    },
+    {
+      "path": "dsh-live2d-pet/docs/banner.png",
+      "commit": "053f0837284c4997634842e77906c083b060f9d1",
+      "url": "https://github.com/A8Chann/dsh-pet-live2d/blob/053f0837284c4997634842e77906c083b060f9d1/dsh-live2d-pet/docs/banner.png",
+      "rawUrl": "https://raw.githubusercontent.com/A8Chann/dsh-pet-live2d/053f0837284c4997634842e77906c083b060f9d1/dsh-live2d-pet/docs/banner.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-11T04:43:26.377Z",
+      "bytes": 483212,
+      "sha256": "5c40eb359473292a030c1fcc02a247a568fb864d6469d8ab0c0f034908e0c8fe",
+      "gitBlob": "b68365273dae0eac19b49553f9fd77d41ece35f0",
+      "format": "jpeg",
+      "width": 2730,
+      "height": 1536
+    },
+    {
+      "path": "dsh-live2d-pet/icon.png",
+      "commit": "053f0837284c4997634842e77906c083b060f9d1",
+      "url": "https://github.com/A8Chann/dsh-pet-live2d/blob/053f0837284c4997634842e77906c083b060f9d1/dsh-live2d-pet/icon.png",
+      "rawUrl": "https://raw.githubusercontent.com/A8Chann/dsh-pet-live2d/053f0837284c4997634842e77906c083b060f9d1/dsh-live2d-pet/icon.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-11T04:43:26.763Z",
+      "bytes": 75729,
+      "sha256": "7fad5fcd2fb5dbf175c7e6a1b84f1e52da72764c18084786494acc175064c326",
+      "gitBlob": "9223d4d159b1ea2dd85f4cba3cee3408effd3f55",
+      "format": "png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "NOTICE.md",
+      "commit": "053f0837284c4997634842e77906c083b060f9d1",
+      "url": "https://github.com/A8Chann/dsh-pet-live2d/blob/053f0837284c4997634842e77906c083b060f9d1/NOTICE.md",
+      "rawUrl": "https://raw.githubusercontent.com/A8Chann/dsh-pet-live2d/053f0837284c4997634842e77906c083b060f9d1/NOTICE.md",
+      "httpStatus": 200,
+      "observedAt": "2026-12-11T04:43:27.151Z",
+      "bytes": 3548,
+      "sha256": "175d4c81d8ee797e7930fb7f6141170cc8be70197deff74fc1b97ecda4d70dc4",
+      "gitBlob": "05ce1e32a2dad004481f173a5e81c1d319a7ff43"
+    }
+  ],
+  "terms": {
+    "license": "CC BY-NC-SA 4.0",
+    "code": "MIT",
+    "scope": {
+      "line": 25,
+      "text": "以及 `dsh-live2d-pet/docs/` 中的截图。"
+    },
+    "creatorLine": {
+      "line": 39,
+      "text": "角色形象链：上善无形「溟月」→ ZipZipPipe 女仆鲸鱼娘 → 氵六青 Live2D 化。"
+    }
+  },
+  "scope": "Pinned documentation, artwork terms, and the linked published illustration or icon."
+}

@@ -54,11 +54,11 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [AI GIRLS · First Meeting · Original Comic](https://www.bilibili.com/video/BV15Npa6zE44/) · [Kawamura · Yoshida’s Halloween](https://note.com/chatgpt_ysd/n/n43469edeace1) · [Kawamura · Gemini’s Right to Decide](https://note.com/chatgpt_ysd/n/na1af2456310d)
 
 <!-- category-picks:animations -->
-**[🎬 Animation & fan videos](#animations)** · 2409 records\
+**[🎬 Animation & fan videos](#animations)** · 2411 records\
 [What If the Chat Window Were Her Whole World?](https://www.bilibili.com/video/BV1xCai6aE9g/) · [Fat Fish’s Shared Apartment · Season 2 compilation](https://www.bilibili.com/video/BV14F1uzPEPH/) · [Night Eleven · The Reluctant Dragon](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
-**[🐾 Pets & interactive projects](#desktop-pets)** · 276 projects\
+**[🐾 Pets & interactive projects](#desktop-pets)** · 278 projects\
 [dsh-TUI · Deepy the Pixel Whale](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D coding companion](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Kimi Girl · Windows Task Companion](https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md)
 
 <!-- category-picks:sources -->
@@ -466,6 +466,8 @@ The top ten by Bilibili’s official cumulative likes. Ties use publication date
 | 10 | [Fat Fish: The Free American Whale](https://www.bilibili.com/video/BV1YdxR6CE79/) | 真誠最高 | [247,766](https://api.bilibili.com/x/web-interface/view?bvid=BV1YdxR6CE79) · 2026-12-11 12:21:56 |
 
 <!-- animation-ranking:end -->
+
+Rechecked previous ranks 241–640. Updated 393 cumulative like counts and retained seven earlier observations. A Human and the Fat Fish Ep. 7 and Fat Fish Looks at You in Disappointment now link to their upload covers. 小伙伴Ko’s upload of Human, You Gave Me Yesterday now has a new title and cover. The directory adds A8Chann’s Live2D plugin and sunniop’s standalone pet with a preview or icon and artwork terms. [Like snapshot](content/research/2026-12-11/bilibili-cumulative-likes-ranks-241-640.json) · [Upload and cover evidence](content/research/2026-12-11/ranks-241-640-and-updated-covers.json) · [Pet artwork and terms](content/research/2026-12-11/whale-live2d-preview-and-icon.json)
 
 The December 11 check updates cumulative likes for 240 listed Bilibili uploads. 25 retain their last verified count and 18 candidates still await confirmation. The new entries for AI Girls at University Episodes 5–8, the Gemini third anniversary video and Fat Fish After the DeepSeek Price Increase include links to the original upload covers. [Like snapshot](content/research/2026-12-11/bilibili-cumulative-likes-december-11-recheck.json) · [Cover and source review](content/research/2026-12-11/animation-cover-and-rank-review.json)
 

@@ -54,11 +54,11 @@
 [AI GIRLS · 初対面 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ · 吉田のハロウィン漫画](https://note.com/chatgpt_ysd/n/n43469edeace1) · [カワムラ · Gemini の自己決定権](https://note.com/chatgpt_ysd/n/na1af2456310d)
 
 <!-- category-picks:animations -->
-**[🎬 アニメ・動画二次創作](#animations)** · 2409 件\
+**[🎬 アニメ・動画二次創作](#animations)** · 2411 件\
 [チャット画面が彼女の世界のすべてだったら](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大きな魚のシェア生活 · 第2期1〜6話まとめ](https://www.bilibili.com/video/BV14F1uzPEPH/) · [第11夜 · 嫌々ながらの竜](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
-**[🐾 ペット・インタラクティブ作品](#desktop-pets)** · 276 プロジェクト\
+**[🐾 ペット・インタラクティブ作品](#desktop-pets)** · 278 プロジェクト\
 [dsh-TUI · ピクセルクジラ Deepy](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D コーディングペット](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Kimi 娘 · Windows タスク通知ペット](https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md)
 
 <!-- category-picks:sources -->
@@ -466,6 +466,8 @@ Bilibili 公式の累計いいね数の上位10件。同数の場合は公開日
 | 10 | [大きな魚：自由のアメリクジラ](https://www.bilibili.com/video/BV1YdxR6CE79/) | 真誠最高 | [247,766](https://api.bilibili.com/x/web-interface/view?bvid=BV1YdxR6CE79) · 2026-12-11 12:21:56 |
 
 <!-- animation-ranking:end -->
+
+前回の241〜640位を再確認し、393件の累計いいね数を更新しました。7件は前回の確認値を掲載しています。『人とダーフェイユー』第7話と『がっかりした顔で見つめる大肥魚』を元の投稿カバー付きで追加し、小伙伴Ko の『人間、君がくれた昨日』の現投稿名とカバーを更新しました。A8Chann の Live2D プラグインと sunniop の独立型ペットに、プレビューまたはアイコンと素材の利用条件を掲載しています。 [いいね数の観測記録](content/research/2026-12-11/bilibili-cumulative-likes-ranks-241-640.json) · [投稿とカバーの確認記録](content/research/2026-12-11/ranks-241-640-and-updated-covers.json) · [ペットの画像と利用条件](content/research/2026-12-11/whale-live2d-preview-and-icon.json)
 
 12月11日に収録済みの Bilibili 投稿 240 件の累計いいね数を更新しました。25 件は前回の確認値を掲載し、候補18件は確認待ちです。『AI 娘の大学生活』第5〜8話まとめ、Gemini 3周年の動画、『DeepSeek 値上げ後の大肥魚』を収録し、元の投稿カバーへのリンクを追加しました。 [いいね数の観測記録](content/research/2026-12-11/bilibili-cumulative-likes-december-11-recheck.json) · [カバーと出典の確認記録](content/research/2026-12-11/animation-cover-and-rank-review.json)
 

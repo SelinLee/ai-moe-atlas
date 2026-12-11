@@ -1,0 +1,26 @@
+{
+  "scope": "The official Bilibili view response confirms video identity, publisher, publication date and cumulative likes. Attribution links follow the upload and verified primary releases.",
+  "sourceLinks": [],
+  "url": "https://www.bilibili.com/video/BV1iCsG6ZE5x/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1iCsG6ZE5x",
+  "accessedAt": "2026-12-11T04:46:53.291Z",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1iCsG6ZE5x",
+    "title": "大肥鱼的合租日常（番外），Claude你个坏蛋根本就不是观众想看！",
+    "owner": {
+      "mid": 3537113121294356,
+      "name": "干物鱼小鲸"
+    },
+    "pubdate": 1794638512,
+    "duration": 61
+  },
+  "sourceSha256": "4cbec2280e5c80edc2160610600af1c118b3074462d4586220fd9cce23a1f2ca",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "previousEvidence": {
+    "path": "content/research/2026-11-27/bv1icsg6ze5x.json",
+    "sha256": "7d6f82763220423d87a9e9e55cc87e618f28ff63094ef76f7ac588cb64b92499",
+    "kind": "browser-metadata-extract"
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "previousCatalog": "2a4630aceeb5da48ebca34e43d8ac2ef266bc90b",
+  "rankBase": "baa83cd23bcfac179c3c322cddac3fde814d6d0a",
+  "previousRanks": [
+    241,
+    640
+  ],
+  "priorPendingEvidence": {
+    "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-recheck.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "99940c1e68d925454c4b02b182767d4593243b1c11e5a5fe35306f83483c0310"
+  },
+  "likes": {
+    "path": "content/research/2026-12-11/bilibili-cumulative-likes-ranks-241-640.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "d6007095976761ddc82cb8e6a2aa64fbc9c485f0a5f412dd60f0beb7ede5e13e"
+  },
+  "coverage": {
+    "checked": 400,
+    "refreshed": 393,
+    "preserved": 7,
+    "pendingCandidates": 18,
+    "newVideos": 2,
+    "newProjects": 2
+  },
+  "rankingExtracts": [
+    {
+      "range": [
+        241,
+        440
+      ],
+      "sha256": "48bb902e130c2f89b904fd21fab3ad050cb8d86ea4667c490c1157c7fdb6b335",
+      "capturedAt": "2026-12-11T04:38:17.224Z",
+      "rows": 200
+    },
+    {
+      "range": [
+        441,
+        640
+      ],
+      "sha256": "d07e9a823607d6cbdfa209b3343ccaa06625ef5f6776366b7f0d4def75c6560a",
+      "capturedAt": "2026-12-11T04:42:43.928Z",
+      "rows": 200
+    }
+  ],
+  "titleAndCoverUpdates": [
+    {
+      "bvid": "BV1M3ypzgEdV",
+      "publication": "https://www.bilibili.com/video/BV1M3ypzgEdV/",
+      "previousTitle": "大肥鱼干掉了帮我带饭的父亲们【人和肥鱼05】",
+      "currentTitle": "大肥鱼干掉了帮我带饭的父亲们",
+      "publisherId": 3069153,
+      "pubdate": 1795428000,
+      "cid": 43881006424,
+      "duration": 175,
+      "descriptionSha256": "5a4a1209740453468f4b13516f415fc9ad8c45470cc8c74f20ded752539e4878",
+      "sourceSha256": "c64910078c6517a660110b14c75e74a5e4d26ed906d68620a7897099ea7025b0",
+      "previousCover": {
+        "publication": "https://www.bilibili.com/video/BV1M3ypzgEdV/",
+        "bvid": "BV1M3ypzgEdV",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1M3ypzgEdV",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-01T12:19:20.606Z",
+        "publisherId": 3069153,
+        "publisher": "双叶吸咖喱",
+        "title": "大肥鱼干掉了帮我带饭的父亲们【人和肥鱼05】",
+        "pubdate": 1795428000,
+        "imageUrl": "https://i1.hdslb.com/bfs/archive/b35e00da45d5f2e395b201975e4d5dd27fb003d3.jpg",
+        "imageObservedAt": "2026-12-01T12:19:34.277Z",
+        "sha256": "23ba977d28db477f2c291d35872208cec4885240e1d3b2625e8b40ff7eb4f8d0",
+        "bytes": 124832,
+        "width": 1576,
+        "height": 886
+      },
+      "currentCover": {
+        "publication": "https://www.bilibili.com/video/BV1M3ypzgEdV/",
+        "bvid": "BV1M3ypzgEdV",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1M3ypzgEdV",
+        "observedAt": "2026-12-11T04:38:50.367Z",
+        "httpStatus": 200,
+        "code": 0,
+        "publisherId": 3069153,
+        "publisher": "双叶吸咖喱",
+        "title": "大肥鱼干掉了帮我带饭的父亲们",
+        "pubdate": 1795428000,
+        "imageUrl": "https://i1.hdslb.com/bfs/archive/b35e00da45d5f2e395b201975e4d5dd27fb003d3.jpg",
+        "imageObservedAt": "2026-12-11T04:38:52.123Z",
+        "sha256": "23ba977d28db477f2c291d35872208cec4885240e1d3b2625e8b40ff7eb4f8d0",
+        "bytes": 124832,
+        "width": 1576,
+        "height": 886
+      }
+    },
+    {
+      "bvid": "BV1fuJ96eEMe",
+      "publication": "https://www.bilibili.com/video/BV1fuJ96eEMe/",
+      "previousTitle": "人类 你给了我昨天",
+      "currentTitle": "下一次再点进来吧",
+      "publisherId": 105330745,
+      "pubdate": 1792137692,
+      "cid": 42773450508,
+      "duration": 204,
+      "descriptionSha256": "aa1332d00e75bffbeaf97f1dac498ddabd2455ff29e8c460ea1f7060fdfa34c5",
+      "sourceSha256": "adbf1f9c4929ff097cd0e2080cc557769e180536903d6a30ef2d7a9be8032921",
+      "previousCover": {
+        "publication": "https://www.bilibili.com/video/BV1fuJ96eEMe/",
+        "bvid": "BV1fuJ96eEMe",
+        "httpStatus": 200,
+        "code": 0,
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fuJ96eEMe",
+        "observedAt": "2026-12-01T06:13:49.731Z",
+        "publisherId": 105330745,
+        "publisher": "小伙伴Ko",
+        "title": "人类 你给了我昨天",
+        "pubdate": 1792137692,
+        "imageUrl": "https://i2.hdslb.com/bfs/archive/58b20498f087301f89f04f72238b18dc69fa49db.jpg",
+        "imageObservedAt": "2026-12-01T06:13:50.235Z",
+        "sha256": "f9a38113eb334241d0f232e85b250f462e0667b822cb081f27ad2751a54007ff",
+        "bytes": 211987,
+        "width": 1672,
+        "height": 940
+      },
+      "currentCover": {
+        "publication": "https://www.bilibili.com/video/BV1fuJ96eEMe/",
+        "bvid": "BV1fuJ96eEMe",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fuJ96eEMe",
+        "observedAt": "2026-12-11T04:38:50.398Z",
+        "httpStatus": 200,
+        "code": 0,
+        "publisherId": 105330745,
+        "publisher": "小伙伴Ko",
+        "title": "下一次再点进来吧",
+        "pubdate": 1792137692,
+        "imageUrl": "https://i2.hdslb.com/bfs/archive/ad8a31a8dba942f9abb271dc7585249c741816a4.jpg",
+        "imageObservedAt": "2026-12-11T04:38:53.723Z",
+        "sha256": "3d13401245b35b35fe8d57aedf462a03d517ebcfa8942582eaf8155ac549c10b",
+        "bytes": 171326,
+        "width": 1600,
+        "height": 900
+      }
+    }
+  ],
+  "uploaderRevisions": [
+    {
+      "bvid": "BV1EFng61ETs",
+      "publisherId": 24053411,
+      "previousPublisher": "爱挑TV",
+      "currentPublisher": "HXhlx",
+      "previousEvidence": {
+        "path": "content/research/2026-11-20/bv1efng61ets.json",
+        "sha256": "a71870a4b5fa5a429ca4fc9853ff624fc3ecd5ecc413527b9b803ec2eba920be",
+        "kind": "browser-metadata-extract"
+      },
+      "currentEvidence": {
+        "path": "content/research/2026-12-11/bv1efng61ets-uploader-update.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "fefdb56b9c2483ff2e2c6a9229e2189e6f62404f43d156eb7954c9b6261a0206"
+      },
+      "previousCover": {
+        "publication": "https://www.bilibili.com/video/BV1EFng61ETs/",
+        "bvid": "BV1EFng61ETs",
+        "httpStatus": 200,
+        "code": 0,
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1EFng61ETs",
+        "observedAt": "2026-12-01T07:23:57.984Z",
+        "publisherId": 24053411,
+        "publisher": "爱挑TV",
+        "title": "悲报！大肥鱼在与卡巴斯基的搏斗中不幸身亡！【DeepSeek娘 vs 卡巴斯酱】",
+        "pubdate": 1792306479,
+        "imageUrl": "https://i2.hdslb.com/bfs/archive/be3b011469f949ae070edc5c37df1a78f1d7d253.jpg",
+        "imageObservedAt": "2026-12-01T07:24:14.852Z",
+        "sha256": "4c159e0a4e135771f02400b84d20356b645b5153e64ee8f0f94b8995c0cab875",
+        "bytes": 217447,
+        "width": 1920,
+        "height": 1080
+      },
+      "updatedCover": {
+        "publication": "https://www.bilibili.com/video/BV1EFng61ETs/",
+        "bvid": "BV1EFng61ETs",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1EFng61ETs",
+        "observedAt": "2026-12-11T04:46:53.280Z",
+        "httpStatus": 200,
+        "code": 0,
+        "publisherId": 24053411,
+        "publisher": "HXhlx",
+        "title": "悲报！大肥鱼在与卡巴斯基的搏斗中不幸身亡！【DeepSeek娘 vs 卡巴斯酱】",
+        "pubdate": 1792306479,
+        "imageUrl": "https://i2.hdslb.com/bfs/archive/be3b011469f949ae070edc5c37df1a78f1d7d253.jpg",
+        "imageObservedAt": "2026-12-11T04:46:55.030Z",
+        "sha256": "4c159e0a4e135771f02400b84d20356b645b5153e64ee8f0f94b8995c0cab875",
+        "bytes": 217447,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "bvid": "BV1iCsG6ZE5x",
+      "publisherId": 3537113121294356,
+      "previousPublisher": "呆毛的星野",
+      "currentPublisher": "干物鱼小鲸",
+      "previousEvidence": {
+        "path": "content/research/2026-11-27/bv1icsg6ze5x.json",
+        "sha256": "7d6f82763220423d87a9e9e55cc87e618f28ff63094ef76f7ac588cb64b92499",
+        "kind": "browser-metadata-extract"
+      },
+      "currentEvidence": {
+        "path": "content/research/2026-12-11/bv1icsg6ze5x-uploader-update.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "695f0d606f34793cf2b386c7d27652762891a8b451478312dcef09cec26a431d"
+      },
+      "previousCover": {
+        "publication": "https://www.bilibili.com/video/BV1iCsG6ZE5x/",
+        "bvid": "BV1iCsG6ZE5x",
+        "httpStatus": 200,
+        "code": 0,
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1iCsG6ZE5x",
+        "observedAt": "2026-12-01T07:28:54.337Z",
+        "publisherId": 3537113121294356,
+        "publisher": "呆毛的星野",
+        "title": "大肥鱼的合租日常（番外），Claude你个坏蛋根本就不是观众想看！",
+        "pubdate": 1794638512,
+        "imageUrl": "https://i1.hdslb.com/bfs/archive/5be6bc934b49a07107b9b8aeec28529d5ee3388f.jpg",
+        "imageObservedAt": "2026-12-01T07:28:56.638Z",
+        "sha256": "e046ccf6be6a25c5d8b045cfb02756e8bc53c05e3b87fea47b589fcf09f3dd3d",
+        "bytes": 198054,
+        "width": 1920,
+        "height": 1080
+      },
+      "updatedCover": {
+        "publication": "https://www.bilibili.com/video/BV1iCsG6ZE5x/",
+        "bvid": "BV1iCsG6ZE5x",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1iCsG6ZE5x",
+        "observedAt": "2026-12-11T04:46:53.291Z",
+        "httpStatus": 200,
+        "code": 0,
+        "publisherId": 3537113121294356,
+        "publisher": "干物鱼小鲸",
+        "title": "大肥鱼的合租日常（番外），Claude你个坏蛋根本就不是观众想看！",
+        "pubdate": 1794638512,
+        "imageUrl": "https://i1.hdslb.com/bfs/archive/5be6bc934b49a07107b9b8aeec28529d5ee3388f.jpg",
+        "imageObservedAt": "2026-12-11T04:46:56.590Z",
+        "sha256": "e046ccf6be6a25c5d8b045cfb02756e8bc53c05e3b87fea47b589fcf09f3dd3d",
+        "bytes": 198054,
+        "width": 1920,
+        "height": 1080
+      }
+    }
+  ],
+  "newUploads": [
+    {
+      "bvid": "BV1qckxzdEdz",
+      "publication": "https://www.bilibili.com/video/BV1qckxzdEdz/",
+      "metadataEvidence": {
+        "path": "content/research/2026-12-11/bv1qckxzdedz.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "3e64e34b4a337111292d81753b8cc9a8c5a0c24cac99b2fb53fc076ec40d145d"
+      }
+    },
+    {
+      "bvid": "BV1bCk6zWEDx",
+      "publication": "https://www.bilibili.com/video/BV1bCk6zWEDx/",
+      "metadataEvidence": {
+        "path": "content/research/2026-12-11/bv1bck6zwedx.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "1a9f7154bcaab58e23d29ad2052521b67fddfaa9b15ec0de5331c1e973a5b20c"
+      }
+    }
+  ],
+  "projectSources": {
+    "path": "content/research/2026-12-11/whale-live2d-preview-and-icon.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "cf15b726592a23877f3da8e2194034b2bb18cf90962d05b6e82b77766cf7d09f"
+  }
+}
