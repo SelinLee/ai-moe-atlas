@@ -1,0 +1,27 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Adsf6TEzC/",
+  "method": "isolated-headless-google-chrome",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Adsf6TEzC",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-11T05:44:48.425Z",
+  "metadata": {
+    "bvid": "BV1Adsf6TEzC",
+    "title": "小龙娘的账号被我接手了？！初次见面，我是克劳德",
+    "owner": {
+      "name": "流月月啊",
+      "mid": 24397089
+    },
+    "pubdate": 1793272370,
+    "duration": 110
+  },
+  "sourceSha256": "26daaa9e4a6d1ab7bc3f4878e74e8c4c5863ee5f615d8bb332601290fcae2cfa",
+  "descriptionSha256": "2e5bb8d983c5b9f640ee513e38bef011af0ccad56c1902a7631daaae1e0aa016",
+  "previousEvidence": {
+    "path": "content/research/2026-11-23/bv1adsf6tezc.json",
+    "sha256": "22a255f3f4da6fac2eb61b4907f16ac8a190b22576c58931b06fc6e97a4f003a",
+    "kind": "browser-metadata-extract"
+  },
+  "previousPublisher": "克劳德大小姐的回信",
+  "scope": "Official upload metadata and the account’s display name were checked by stable publisher ID."
+}

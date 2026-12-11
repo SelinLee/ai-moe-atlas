@@ -229,8 +229,8 @@ async function matchesLinkedPostArtwork(cover, record) {
     selected.sha256===cover.sha256 && selected.width===cover.width && selected.height===cover.height && selected.bytes===cover.bytes;
 }
 
-function isGithubImagePath(assetPath, preview) {
-  if (typeof assetPath!=='string' || !/\.(png|jpe?g|webp|gif|svg)$/i.test(assetPath) ||
+function isGithubImagePath(assetPath, preview, icon=false) {
+  if (typeof assetPath!=='string' || (!/\.(png|jpe?g|webp|gif|svg)$/i.test(assetPath) && !(icon && /\.ico$/i.test(assetPath))) ||
       (!preview && /\.svg$/i.test(assetPath))) return false;
   try {
     return assetPath.split('/').every(segment=>{
@@ -486,7 +486,7 @@ for (const cover of uploadCovers.githubCovers) {
   if (!record || !commit || readmePath.split('/').some(segment=>segment==='.' || segment==='..') ||
       coverPublications.has(cover.publication) || cover.commit!==commit ||
       cover.publisher!==record.publisher || cover.imageHttpStatus!==200 ||
-      (cover.kind!==undefined && !documented) || !isGithubImagePath(cover.assetPath,documented) ||
+      (cover.kind!==undefined && !documented) || !isGithubImagePath(cover.assetPath,documented,icon) ||
       (cover.sourceUrl!==undefined && !documented) ||
       (cover.storage!==undefined && (!lfs || !preview)) || cover.imageUrl!==imageRoot+cover.assetPath ||
       !/^[0-9a-f]{40}$/.test(cover.imageGitBlob) || !digestPattern.test(cover.sha256) ||
@@ -538,8 +538,12 @@ for (const cover of uploadCovers.githubCovers) {
         declaration?.iconPath?.text==="const ICON_PATH = path.join(APP_DIR, 'assets', 'icon.png');" &&
         declaration?.windowIcon?.text==='icon: ICON_PATH,' &&
         hasRetainedFile(source,[document.rawUrl],document.sha256,document.gitBlob,true);
+      const packagedIconPath=declaration?.text?.match(/^--icon (assets\\[\w.-]+\.ico) `$/)?.[1].replaceAll('\\','/');
+      const packagedIcon=icon && document?.path==='scripts/build_onedir.ps1' && packagedIconPath===cover.assetPath &&
+        Number.isSafeInteger(declaration.line) && declaration.line>0 &&
+        hasRetainedFile(source,[document.rawUrl],document.sha256,document.gitBlob,true);
       if (!cover.previewEvidence || !document ||
-          !(/^(?:[\w-]+\/)*[\w.-]+\.(md|py)$/i.test(document.path) || declaredIcon || electronIcon) ||
+          !(/^(?:[\w-]+\/)*[\w.-]+\.(md|py)$/i.test(document.path) || declaredIcon || electronIcon || packagedIcon) ||
           cover.sourceUrl!==blobRoot+document.path || document.rawUrl!==rawRoot+document.path ||
           !/^[a-f0-9]{40}$/.test(document.gitBlob) || !digestPattern.test(document.sha256)) {
         throw new Error('GitHub project artwork needs a pinned source document: '+cover.publication);

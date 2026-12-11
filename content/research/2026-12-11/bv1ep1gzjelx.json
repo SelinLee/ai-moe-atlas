@@ -1,0 +1,38 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1eP1gzJELx/",
+  "accessedAt": "2026-12-11T05:43:56.273Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1eP1gzJELx",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1eP1gzJELx",
+    "title": "当大肥鱼在列车上发现人贩子！【AI全民制作人】",
+    "owner": {
+      "name": "夕颜AI剧场",
+      "mid": 701417323
+    },
+    "pubdate": 1795869700,
+    "duration": 61
+  },
+  "sourceSha256": "7498f10d592899088077b7c67f3542f8d1fdf4092cb0f9cb1d7a3945e9d2b1d3",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/2cb322b605a20365c1a96d51854b787e10e3daaf.jpg",
+    "observedAt": "2026-12-11T05:43:58.081Z",
+    "httpStatus": 200,
+    "width": 1672,
+    "height": 940,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 281994,
+    "sha256": "83fb2b79611a722839b299413450cb58ee7e70f410596a88ba709aec5dd07f43"
+  },
+  "discovery": {
+    "page": "https://weekly.xn--pssy23gqgbz2d718b.com/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-007/#work-BV1eP1gzJELx",
+    "observedAt": "2026-12-11T05:37:39.875Z",
+    "htmlSha256": "728499f182c1ee3cba33c890b5e083de78ca934ed30f0bb4ca8644e50e125a7f"
+  },
+  "scope": "Official video response confirms uploader, upload date and cumulative likes. The linked cover matches the declared image."
+}

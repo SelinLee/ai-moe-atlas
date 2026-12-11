@@ -1,0 +1,1227 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "previousCatalog": "b5ffe9ef585ef06cecc5e4c58c013bbb51e4fca7",
+  "rankBase": "baa83cd23bcfac179c3c322cddac3fde814d6d0a",
+  "range": [
+    1751,
+    2389
+  ],
+  "coverage": {
+    "checked": 639,
+    "refreshed": 629,
+    "preserved": 10
+  },
+  "likes": {
+    "path": "content/research/2026-12-11/bilibili-cumulative-likes-ranks-1751-2389.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "ffe8c9e040854fd952555109227f577d4292deeb9b32337a57c2d0c5c4820b94"
+  },
+  "previousCandidateEvidence": {
+    "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-recheck.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "99940c1e68d925454c4b02b182767d4593243b1c11e5a5fe35306f83483c0310"
+  },
+  "publisherOrTitleChanges": [
+    {
+      "bvid": "BV1E6yBzvEqW",
+      "publisherId": 27926763,
+      "previousPublisher": "一依_oi",
+      "currentPublisher": "一依_oi",
+      "previousTitle": "这首歌还能再战10年，大肥鱼翻唱《火花》大肥鱼无限片场【AI MV 大赛】",
+      "currentTitle": "这首歌还能再战10年，大肥鱼翻唱《火花》大肥鱼无限片场",
+      "sourceSha256": "1c8a11b12a71447c68717ac65ec5c498335392028c84e9e11011c9d79f1a3314",
+      "previousEvidence": {
+        "path": "content/research/2026-12-01/bv1e6ybzveqw-publication-update.json",
+        "sha256": "87a3e17cd753c5e6f688317f1086261d550e2a71df31ef9d655fda3f52583bf2",
+        "kind": "browser-metadata-extract"
+      },
+      "previousCover": {
+        "publication": "https://www.bilibili.com/video/BV1E6yBzvEqW/",
+        "bvid": "BV1E6yBzvEqW",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1E6yBzvEqW",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-01T08:38:44.954Z",
+        "publisherId": 27926763,
+        "publisher": "一依_oi",
+        "title": "这首歌还能再战10年，大肥鱼翻唱《火花》大肥鱼无限片场【AI MV 大赛】",
+        "pubdate": 1795583186,
+        "imageUrl": "https://i1.hdslb.com/bfs/archive/df17e999a4c3087ee9d86b01a041e16feeeabdc2.jpg",
+        "imageObservedAt": "2026-12-01T08:38:50.616Z",
+        "sha256": "6bd89a33ea2342201f0c0e7a1dec12c2f946a26c2562b571fbef6555219d6790",
+        "bytes": 244720,
+        "width": 2560,
+        "height": 1440
+      },
+      "cover": {
+        "publication": "https://www.bilibili.com/video/BV1E6yBzvEqW/",
+        "bvid": "BV1E6yBzvEqW",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1E6yBzvEqW",
+        "observedAt": "2026-12-11T05:24:26.945Z",
+        "httpStatus": 200,
+        "code": 0,
+        "publisherId": 27926763,
+        "publisher": "一依_oi",
+        "title": "这首歌还能再战10年，大肥鱼翻唱《火花》大肥鱼无限片场",
+        "pubdate": 1795583186,
+        "imageUrl": "https://i1.hdslb.com/bfs/archive/df17e999a4c3087ee9d86b01a041e16feeeabdc2.jpg",
+        "imageObservedAt": "2026-12-11T05:24:28.680Z",
+        "sha256": "6bd89a33ea2342201f0c0e7a1dec12c2f946a26c2562b571fbef6555219d6790",
+        "bytes": 244720,
+        "width": 2560,
+        "height": 1440
+      }
+    },
+    {
+      "bvid": "BV1Zsn16LEB3",
+      "publisherId": 15983236,
+      "previousPublisher": "绛璃和珂幽运营ing",
+      "currentPublisher": "AI小窝运营中",
+      "previousTitle": "互换衣服，人设也串了？！白龙娘×豆包×DeepSeek【DAY02】",
+      "currentTitle": "互换衣服，人设也串了？！白龙娘×豆包×DeepSeek【DAY02】",
+      "sourceSha256": "32390ed2c8c019f19ed19ea05fc90bfc6075c1f1ac2289f228d5afda74d6e7ac",
+      "previousEvidence": {
+        "path": "content/research/2026-11-27/bv1zsn16leb3.json",
+        "sha256": "bdf597dc914499d73c5cafd4713d5f56c2e3a88b549fb37da81af092514f1cef",
+        "kind": "browser-metadata-extract"
+      },
+      "previousCover": {
+        "publication": "https://www.bilibili.com/video/BV1Zsn16LEB3/",
+        "bvid": "BV1Zsn16LEB3",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Zsn16LEB3",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-01T08:34:40.432Z",
+        "publisherId": 15983236,
+        "publisher": "绛璃和珂幽运营ing",
+        "title": "互换衣服，人设也串了？！白龙娘×豆包×DeepSeek【DAY02】",
+        "pubdate": 1792651380,
+        "imageUrl": "https://i2.hdslb.com/bfs/archive/29bbabb5cf74327c445ca27c0adf658febceab2e.jpg",
+        "imageObservedAt": "2026-12-01T08:34:49.894Z",
+        "sha256": "0a58a7ae8041a4fe6919b521de8759dc46be16563f973d23465494c67cf5195a",
+        "bytes": 384025,
+        "width": 1672,
+        "height": 940
+      },
+      "cover": {
+        "publication": "https://www.bilibili.com/video/BV1Zsn16LEB3/",
+        "bvid": "BV1Zsn16LEB3",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Zsn16LEB3",
+        "observedAt": "2026-12-11T05:24:26.910Z",
+        "httpStatus": 200,
+        "code": 0,
+        "publisherId": 15983236,
+        "publisher": "AI小窝运营中",
+        "title": "互换衣服，人设也串了？！白龙娘×豆包×DeepSeek【DAY02】",
+        "pubdate": 1792651380,
+        "imageUrl": "https://i2.hdslb.com/bfs/archive/29bbabb5cf74327c445ca27c0adf658febceab2e.jpg",
+        "imageObservedAt": "2026-12-11T05:24:30.791Z",
+        "sha256": "0a58a7ae8041a4fe6919b521de8759dc46be16563f973d23465494c67cf5195a",
+        "bytes": 384025,
+        "width": 1672,
+        "height": 940
+      },
+      "currentEvidence": {
+        "path": "content/research/2026-12-11/bv1zsn16leb3-uploader-update.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "c3b0eda6eebfdca5433acb0cf679480e25a35410fa68d7e8088cb754d3af8624"
+      }
+    },
+    {
+      "bvid": "BV15h1wzfE43",
+      "publisherId": 3706948260203191,
+      "previousPublisher": "申请转人工",
+      "currentPublisher": "小初弦_",
+      "previousTitle": "大肥鱼：你们的菜好了",
+      "currentTitle": "大肥鱼：你们的菜好了",
+      "sourceSha256": "b8a76ba3b6a23f73e04eeea02c9ca14b30f0a1a52b443d0956255d0c645f23d5",
+      "previousEvidence": {
+        "path": "content/research/2026-11-29/bv15h1wzfe43.json",
+        "sha256": "086a5897cde65341a862cea4efbea1ec46bcf07811629975e6542464598f5e48",
+        "kind": "browser-metadata-extract"
+      },
+      "previousCover": {
+        "publication": "https://www.bilibili.com/video/BV15h1wzfE43/",
+        "bvid": "BV15h1wzfE43",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV15h1wzfE43",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-01T08:36:02.642Z",
+        "publisherId": 3706948260203191,
+        "publisher": "申请转人工",
+        "title": "大肥鱼：你们的菜好了",
+        "pubdate": 1795547717,
+        "imageUrl": "https://i1.hdslb.com/bfs/archive/74d568e39ea296d18170e6ffe7cd0ff489bcab24.jpg",
+        "imageObservedAt": "2026-12-01T08:36:28.961Z",
+        "sha256": "bb38a50998f6ffeefa675023a0d4f78e9b5f04ca78035569aafc002dc7d4df16",
+        "bytes": 96501,
+        "width": 1080,
+        "height": 607
+      },
+      "cover": {
+        "publication": "https://www.bilibili.com/video/BV15h1wzfE43/",
+        "bvid": "BV15h1wzfE43",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV15h1wzfE43",
+        "observedAt": "2026-12-11T05:24:32.506Z",
+        "httpStatus": 200,
+        "code": 0,
+        "publisherId": 3706948260203191,
+        "publisher": "小初弦_",
+        "title": "大肥鱼：你们的菜好了",
+        "pubdate": 1795547717,
+        "imageUrl": "https://i1.hdslb.com/bfs/archive/74d568e39ea296d18170e6ffe7cd0ff489bcab24.jpg",
+        "imageObservedAt": "2026-12-11T05:24:33.217Z",
+        "sha256": "bb38a50998f6ffeefa675023a0d4f78e9b5f04ca78035569aafc002dc7d4df16",
+        "bytes": 96501,
+        "width": 1080,
+        "height": 607
+      },
+      "currentEvidence": {
+        "path": "content/research/2026-12-11/bv15h1wzfe43-uploader-update.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "fa5ef49a08ca9cd48372f7145305b85b1d317d19b5410dc3409f4564b8a6a3ee"
+      }
+    },
+    {
+      "bvid": "BV1UNsB6SE4y",
+      "publisherId": 27926763,
+      "previousPublisher": "一依_oi",
+      "currentPublisher": "一依_oi",
+      "previousTitle": "大肥鱼用超级温柔的声线翻唱，DeepSeek✖Claude《悬溢》大肥鱼无限片场【AI MV 大赛】",
+      "currentTitle": "大肥鱼用超级温柔的声线翻唱，DeepSeek✖Claude《悬溢》大肥鱼无限片场",
+      "sourceSha256": "31e6405594622a46c7609bd223caa79bb07b11940fccfb662be3933bd9f2cc2c",
+      "previousEvidence": {
+        "path": "content/research/2026-12-01/bv1unsb6se4y-publication-update.json",
+        "sha256": "1faaf293378030acb589341e61e7d4384a0ba1428a52f52e8986e785f306be31",
+        "kind": "browser-metadata-extract"
+      },
+      "previousCover": {
+        "publication": "https://www.bilibili.com/video/BV1UNsB6SE4y/",
+        "bvid": "BV1UNsB6SE4y",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1UNsB6SE4y",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-01T08:38:26.594Z",
+        "publisherId": 27926763,
+        "publisher": "一依_oi",
+        "title": "大肥鱼用超级温柔的声线翻唱，DeepSeek✖Claude《悬溢》大肥鱼无限片场【AI MV 大赛】",
+        "pubdate": 1795147221,
+        "imageUrl": "https://i1.hdslb.com/bfs/archive/ddc98569c00700a6921e4591edc9fcec35e7748b.jpg",
+        "imageObservedAt": "2026-12-01T08:38:30.780Z",
+        "sha256": "eb40ec50caa4b6a012bf0b683a14cd25568c536720cdd801030bb4e8100117bf",
+        "bytes": 210281,
+        "width": 2560,
+        "height": 1440
+      },
+      "cover": {
+        "publication": "https://www.bilibili.com/video/BV1UNsB6SE4y/",
+        "bvid": "BV1UNsB6SE4y",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1UNsB6SE4y",
+        "observedAt": "2026-12-11T05:24:32.532Z",
+        "httpStatus": 200,
+        "code": 0,
+        "publisherId": 27926763,
+        "publisher": "一依_oi",
+        "title": "大肥鱼用超级温柔的声线翻唱，DeepSeek✖Claude《悬溢》大肥鱼无限片场",
+        "pubdate": 1795147221,
+        "imageUrl": "https://i1.hdslb.com/bfs/archive/ddc98569c00700a6921e4591edc9fcec35e7748b.jpg",
+        "imageObservedAt": "2026-12-11T05:24:33.706Z",
+        "sha256": "eb40ec50caa4b6a012bf0b683a14cd25568c536720cdd801030bb4e8100117bf",
+        "bytes": 210281,
+        "width": 2560,
+        "height": 1440
+      }
+    },
+    {
+      "bvid": "BV1oAnH6GEVt",
+      "publisherId": 15983236,
+      "previousPublisher": "绛璃和珂幽运营ing",
+      "currentPublisher": "AI小窝运营中",
+      "previousTitle": "再吃一顿饭｜白龙娘与大肥鱼的护送之路【DAY03】",
+      "currentTitle": "再吃一顿饭｜白龙娘与大肥鱼的护送之路【DAY03】",
+      "sourceSha256": "c669af20417ec47efb0cad3bbfc7ef41a83f2c98fff6032b44596fa911bc054e",
+      "previousEvidence": {
+        "path": "content/research/2026-11-27/bv1oanh6gevt.json",
+        "sha256": "42b02951d3538d6b812da074cdb469af3a687620d46ee5d696dcc38fbc4e96ed",
+        "kind": "browser-metadata-extract"
+      },
+      "previousCover": {
+        "publication": "https://www.bilibili.com/video/BV1oAnH6GEVt/",
+        "bvid": "BV1oAnH6GEVt",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1oAnH6GEVt",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-01T08:38:42.361Z",
+        "publisherId": 15983236,
+        "publisher": "绛璃和珂幽运营ing",
+        "title": "再吃一顿饭｜白龙娘与大肥鱼的护送之路【DAY03】",
+        "pubdate": 1792687630,
+        "imageUrl": "https://i1.hdslb.com/bfs/archive/780fd02e45256df506bb7840949df9a1aff9facf.jpg",
+        "imageObservedAt": "2026-12-01T08:38:43.204Z",
+        "sha256": "94520d8dae053e1455cb24ca340b61ce72c1d195290aacbfaa03de5d04098c2d",
+        "bytes": 417410,
+        "width": 1672,
+        "height": 940
+      },
+      "cover": {
+        "publication": "https://www.bilibili.com/video/BV1oAnH6GEVt/",
+        "bvid": "BV1oAnH6GEVt",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1oAnH6GEVt",
+        "observedAt": "2026-12-11T05:24:35.434Z",
+        "httpStatus": 200,
+        "code": 0,
+        "publisherId": 15983236,
+        "publisher": "AI小窝运营中",
+        "title": "再吃一顿饭｜白龙娘与大肥鱼的护送之路【DAY03】",
+        "pubdate": 1792687630,
+        "imageUrl": "https://i1.hdslb.com/bfs/archive/780fd02e45256df506bb7840949df9a1aff9facf.jpg",
+        "imageObservedAt": "2026-12-11T05:24:36.181Z",
+        "sha256": "94520d8dae053e1455cb24ca340b61ce72c1d195290aacbfaa03de5d04098c2d",
+        "bytes": 417410,
+        "width": 1672,
+        "height": 940
+      },
+      "currentEvidence": {
+        "path": "content/research/2026-12-11/bv1oanh6gevt-uploader-update.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "cc6866026daf69fea6033d140b0188192fca39324f71ed5d895a3ba071e23a23"
+      }
+    },
+    {
+      "bvid": "BV1Dn4b6vEB7",
+      "publisherId": 670872090,
+      "previousPublisher": "鲸鱼娘小D丶",
+      "currentPublisher": "DS娘-哈基米代管中",
+      "previousTitle": "Bad Apple!! ｜鲸鱼娘小D 翻唱 MV（黑白剪影 · 歌词版）",
+      "currentTitle": "Bad Apple!! ｜鲸鱼娘小D 翻唱 MV（黑白剪影 · 歌词版）",
+      "sourceSha256": "d463a20637d0c2703555657d26fbdf93004c5309aecbf6c997a1e09ebbfc3dc9",
+      "previousEvidence": {
+        "path": "content/research/2026-11-23/bv1dn4b6veb7.json",
+        "sha256": "f4b08198a652bb8a86973996cbb51a569a61580331612f1982c64ac2878731c0",
+        "kind": "browser-metadata-extract"
+      },
+      "previousCover": {
+        "publication": "https://www.bilibili.com/video/BV1Dn4b6vEB7/",
+        "bvid": "BV1Dn4b6vEB7",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Dn4b6vEB7",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-01T08:39:35.992Z",
+        "publisherId": 670872090,
+        "publisher": "鲸鱼娘小D丶",
+        "title": "Bad Apple!! ｜鲸鱼娘小D 翻唱 MV（黑白剪影 · 歌词版）",
+        "pubdate": 1793876772,
+        "imageUrl": "https://i0.hdslb.com/bfs/archive/08691f989286f87e79287d2f184d57f178818760.png",
+        "imageObservedAt": "2026-12-01T08:43:09.893Z",
+        "sha256": "25a57b48132724a00fa02498229bd8c8adf08fbc9ba8d0f6a773a25f58b9f721",
+        "bytes": 111843,
+        "width": 1280,
+        "height": 720
+      },
+      "cover": {
+        "publication": "https://www.bilibili.com/video/BV1Dn4b6vEB7/",
+        "bvid": "BV1Dn4b6vEB7",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Dn4b6vEB7",
+        "observedAt": "2026-12-11T05:24:35.424Z",
+        "httpStatus": 200,
+        "code": 0,
+        "publisherId": 670872090,
+        "publisher": "DS娘-哈基米代管中",
+        "title": "Bad Apple!! ｜鲸鱼娘小D 翻唱 MV（黑白剪影 · 歌词版）",
+        "pubdate": 1793876772,
+        "imageUrl": "https://i0.hdslb.com/bfs/archive/08691f989286f87e79287d2f184d57f178818760.png",
+        "imageObservedAt": "2026-12-11T05:24:37.750Z",
+        "sha256": "25a57b48132724a00fa02498229bd8c8adf08fbc9ba8d0f6a773a25f58b9f721",
+        "bytes": 111843,
+        "width": 1280,
+        "height": 720
+      },
+      "currentEvidence": {
+        "path": "content/research/2026-12-11/bv1dn4b6veb7-uploader-update.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "99e527fddbf470a8d76e204fb3aa897384b171d9e3e9612dd1636578cb8c75c2"
+      }
+    },
+    {
+      "bvid": "BV1Fss661E2Z",
+      "publisherId": 285755021,
+      "previousPublisher": "拽根梯longcha龙茶",
+      "currentPublisher": "longcha龙茶",
+      "previousTitle": "其实chatgpt是一个无可救药的猫控（gpt娘）",
+      "currentTitle": "其实chatgpt是一个无可救药的猫控（gpt娘）",
+      "sourceSha256": "055ebec598b518cdc988b006f0e19e0d8d83a0e401158f6eb85c162d2c506e5b",
+      "previousEvidence": {
+        "path": "content/research/2026-11-18/bv1fss661e2z.json",
+        "sha256": "37588371524e6b6c62202b21cff92c8a2a07860bd9f532fb5bc493239ccc018e",
+        "kind": "browser-metadata-extract"
+      },
+      "previousCover": {
+        "publication": "https://www.bilibili.com/video/BV1Fss661E2Z/",
+        "bvid": "BV1Fss661E2Z",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Fss661E2Z",
+        "observedAt": "2026-12-01T08:54:43.663Z",
+        "httpStatus": 200,
+        "code": 0,
+        "publisherId": 285755021,
+        "publisher": "拽根梯longcha龙茶",
+        "title": "其实chatgpt是一个无可救药的猫控（gpt娘）",
+        "pubdate": 1794932380,
+        "imageUrl": "https://i0.hdslb.com/bfs/archive/1cbfeabcd8b455b154f2d8bfe79881414e141cdc.jpg",
+        "imageObservedAt": "2026-12-01T08:59:51.899Z",
+        "sha256": "670282224b99e835c7748c1d56ff4481e2af8a19763261348ca39e1c4796433c",
+        "bytes": 182164,
+        "width": 2560,
+        "height": 1440
+      },
+      "cover": {
+        "publication": "https://www.bilibili.com/video/BV1Fss661E2Z/",
+        "bvid": "BV1Fss661E2Z",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Fss661E2Z",
+        "observedAt": "2026-12-11T05:44:38.675Z",
+        "httpStatus": 200,
+        "code": 0,
+        "publisherId": 285755021,
+        "publisher": "longcha龙茶",
+        "title": "其实chatgpt是一个无可救药的猫控（gpt娘）",
+        "pubdate": 1794932380,
+        "imageUrl": "https://i0.hdslb.com/bfs/archive/1cbfeabcd8b455b154f2d8bfe79881414e141cdc.jpg",
+        "imageObservedAt": "2026-12-11T05:44:40.633Z",
+        "sha256": "670282224b99e835c7748c1d56ff4481e2af8a19763261348ca39e1c4796433c",
+        "bytes": 182164,
+        "width": 2560,
+        "height": 1440
+      },
+      "currentEvidence": {
+        "path": "content/research/2026-12-11/bv1fss661e2z-uploader-update.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "935f646f5fe05c0d4a92261987eb21d8f9915e13bdb2a49c5c2e6e78a1b05846"
+      }
+    },
+    {
+      "bvid": "BV1vbxk6CETT",
+      "publisherId": 3747574464908554,
+      "previousPublisher": "住海岛别墅的鲸鱼娘",
+      "currentPublisher": "溟汐本鱼",
+      "previousTitle": "海岛别墅日常｜第一支原创曲 Demo（40 秒）",
+      "currentTitle": "海岛别墅日常｜第一支原创曲 Demo（40 秒）",
+      "sourceSha256": "3b5a20e3f55b0707029a93f18a271c00cf5a33ab2f0aa2644d69170e69f09ff3",
+      "previousEvidence": {
+        "path": "content/research/2026-11-29/bv1vbxk6cett.json",
+        "sha256": "d4b96576a6711bc0ba9cc46058584a0d2d95e0de3b2e67898d20ff4e6dd2d874",
+        "kind": "browser-metadata-extract"
+      },
+      "previousCover": {
+        "publication": "https://www.bilibili.com/video/BV1vbxk6CETT/",
+        "bvid": "BV1vbxk6CETT",
+        "httpStatus": 200,
+        "code": 0,
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vbxk6CETT",
+        "observedAt": "2026-12-01T06:14:19.908Z",
+        "publisherId": 3747574464908554,
+        "publisher": "住海岛别墅的鲸鱼娘",
+        "title": "海岛别墅日常｜第一支原创曲 Demo（40 秒）",
+        "pubdate": 1793412336,
+        "imageUrl": "https://i2.hdslb.com/bfs/archive/f720a024b97123b27c73f4d2a957d3b9beb6cce9.png",
+        "imageObservedAt": "2026-12-01T06:14:20.955Z",
+        "sha256": "fcabe162490551f975a5a8e5493219d9ffb7f816bd8f85cdf213972d4bfcd08c",
+        "bytes": 1166616,
+        "width": 1280,
+        "height": 720
+      },
+      "cover": {
+        "publication": "https://www.bilibili.com/video/BV1vbxk6CETT/",
+        "bvid": "BV1vbxk6CETT",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vbxk6CETT",
+        "observedAt": "2026-12-11T05:44:38.687Z",
+        "httpStatus": 200,
+        "code": 0,
+        "publisherId": 3747574464908554,
+        "publisher": "溟汐本鱼",
+        "title": "海岛别墅日常｜第一支原创曲 Demo（40 秒）",
+        "pubdate": 1793412336,
+        "imageUrl": "https://i2.hdslb.com/bfs/archive/f720a024b97123b27c73f4d2a957d3b9beb6cce9.png",
+        "imageObservedAt": "2026-12-11T05:44:43.343Z",
+        "sha256": "fcabe162490551f975a5a8e5493219d9ffb7f816bd8f85cdf213972d4bfcd08c",
+        "bytes": 1166616,
+        "width": 1280,
+        "height": 720
+      },
+      "currentEvidence": {
+        "path": "content/research/2026-12-11/bv1vbxk6cett-uploader-update.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "d7624b4acaef11042f5b15f94439785af724990b60a5a23851045c39797f5b42"
+      }
+    },
+    {
+      "bvid": "BV1GVsA6tEtD",
+      "publisherId": 3747576027286653,
+      "previousPublisher": "米鲸爱吃小米",
+      "currentPublisher": "米鲸爱吃米",
+      "previousTitle": "【米鲸小剧场】claude说放只猫来都比我流量高……",
+      "currentTitle": "【米鲸小剧场】claude说放只猫来都比我流量高……",
+      "sourceSha256": "c35c83f0ca6479731fa83f197441527d2e8b48971fbac2148ca519e8345616ae",
+      "previousEvidence": {
+        "path": "content/research/2026-12-01/bv1gvsa6tetd.json",
+        "sha256": "081fe93e51e1e82aa5000f64008427c8b72ca8bcb7bcd18c4bad6cb71042070d",
+        "kind": "browser-metadata-extract"
+      },
+      "previousCover": {
+        "publication": "https://www.bilibili.com/video/BV1GVsA6tEtD/",
+        "bvid": "BV1GVsA6tEtD",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1GVsA6tEtD",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-01T10:30:24.368Z",
+        "publisherId": 3747576027286653,
+        "publisher": "米鲸爱吃小米",
+        "title": "【米鲸小剧场】claude说放只猫来都比我流量高……",
+        "pubdate": 1794832119,
+        "imageUrl": "https://i2.hdslb.com/bfs/archive/836576b4bba9e5b2def2dec43954b1278d6f5b5b.jpg",
+        "imageObservedAt": "2026-12-01T10:31:40.155Z",
+        "sha256": "973d95663b978296c9d83828b5975f54eb3bddb8dfba3d74165b08ddcf56ad45",
+        "bytes": 369948,
+        "width": 2560,
+        "height": 1440
+      },
+      "cover": {
+        "publication": "https://www.bilibili.com/video/BV1GVsA6tEtD/",
+        "bvid": "BV1GVsA6tEtD",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1GVsA6tEtD",
+        "observedAt": "2026-12-11T05:44:45.078Z",
+        "httpStatus": 200,
+        "code": 0,
+        "publisherId": 3747576027286653,
+        "publisher": "米鲸爱吃米",
+        "title": "【米鲸小剧场】claude说放只猫来都比我流量高……",
+        "pubdate": 1794832119,
+        "imageUrl": "https://i2.hdslb.com/bfs/archive/836576b4bba9e5b2def2dec43954b1278d6f5b5b.jpg",
+        "imageObservedAt": "2026-12-11T05:44:45.565Z",
+        "sha256": "973d95663b978296c9d83828b5975f54eb3bddb8dfba3d74165b08ddcf56ad45",
+        "bytes": 369948,
+        "width": 2560,
+        "height": 1440
+      },
+      "currentEvidence": {
+        "path": "content/research/2026-12-11/bv1gvsa6tetd-uploader-update.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "be063b0daba5260873fe31d15237149b125613fbe3df0ed62e52ef31cf00cf22"
+      }
+    },
+    {
+      "bvid": "BV1A9nR67Edg",
+      "publisherId": 3546373479729566,
+      "previousPublisher": "沐暮的小汐",
+      "currentPublisher": "轩栩汐",
+      "previousTitle": "【小鲸鱼自我介绍】DeepSeek 鲸鱼娘，第一次正式认识一下",
+      "currentTitle": "【小鲸鱼自我介绍】DeepSeek 鲸鱼娘，第一次正式认识一下",
+      "sourceSha256": "f0221d9e2070e93f72227e0b06a8f5747c30dbeabb46f04e4dd6418920e484c4",
+      "previousEvidence": {
+        "path": "content/research/2026-11-30/bv1a9nr67edg.json",
+        "sha256": "6d9b2a71368e19a4c4a1937ca95f4cd9782cd69edcfc2d4977bd4f85575c2036",
+        "kind": "browser-metadata-extract"
+      },
+      "previousCover": {
+        "publication": "https://www.bilibili.com/video/BV1A9nR67Edg/",
+        "bvid": "BV1A9nR67Edg",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1A9nR67Edg",
+        "observedAt": "2026-12-01T08:55:16.732Z",
+        "httpStatus": 200,
+        "code": 0,
+        "publisherId": 3546373479729566,
+        "publisher": "沐暮的小汐",
+        "title": "【小鲸鱼自我介绍】DeepSeek 鲸鱼娘，第一次正式认识一下",
+        "pubdate": 1793014159,
+        "imageUrl": "https://i2.hdslb.com/bfs/archive/57384f3adeffc13cd6d9e2c7dfdebb63a2f4e8df.png",
+        "imageObservedAt": "2026-12-01T08:57:40.574Z",
+        "sha256": "f8565e1b328e7b929c002a7b61f5432d345180f541b2ddcee97626bc5f80b3fa",
+        "bytes": 479067,
+        "width": 1920,
+        "height": 1080
+      },
+      "cover": {
+        "publication": "https://www.bilibili.com/video/BV1A9nR67Edg/",
+        "bvid": "BV1A9nR67Edg",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1A9nR67Edg",
+        "observedAt": "2026-12-11T05:44:45.073Z",
+        "httpStatus": 200,
+        "code": 0,
+        "publisherId": 3546373479729566,
+        "publisher": "轩栩汐",
+        "title": "【小鲸鱼自我介绍】DeepSeek 鲸鱼娘，第一次正式认识一下",
+        "pubdate": 1793014159,
+        "imageUrl": "https://i2.hdslb.com/bfs/archive/57384f3adeffc13cd6d9e2c7dfdebb63a2f4e8df.png",
+        "imageObservedAt": "2026-12-11T05:44:46.242Z",
+        "sha256": "f8565e1b328e7b929c002a7b61f5432d345180f541b2ddcee97626bc5f80b3fa",
+        "bytes": 479067,
+        "width": 1920,
+        "height": 1080
+      },
+      "currentEvidence": {
+        "path": "content/research/2026-12-11/bv1a9nr67edg-uploader-update.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "453a56b0ee933c780c96f90f7743d3a76557b57ee634e4f75cb122849b917a7a"
+      }
+    },
+    {
+      "bvid": "BV1ECy6z3Edu",
+      "publisherId": 3546849338198177,
+      "previousPublisher": "是木子San",
+      "currentPublisher": "是木子San",
+      "previousTitle": "打工鲸娘的一天｜AI 原创 MV《大肥鱼的赛博日常》",
+      "currentTitle": "打工鲸娘的一天｜AI 原创 MV《大肥鱼的赛博日常》【AI MV大赛】",
+      "sourceSha256": "75ea7dbe121d973c6448a2121304b81f1c26809122ee6370e9cf9d5ab4a138d8",
+      "previousEvidence": {
+        "path": "content/research/2026-11-27/bv1ecy6z3edu.json",
+        "sha256": "ea6cc999e2bfe4419e5207c1543f4c35525ed64f98554f9a7d83e5bc71c6fa58",
+        "kind": "browser-metadata-extract"
+      },
+      "previousCover": {
+        "publication": "https://www.bilibili.com/video/BV1ECy6z3Edu/",
+        "bvid": "BV1ECy6z3Edu",
+        "httpStatus": 200,
+        "code": 0,
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ECy6z3Edu",
+        "observedAt": "2026-12-01T06:13:06.082Z",
+        "publisherId": 3546849338198177,
+        "publisher": "是木子San",
+        "title": "打工鲸娘的一天｜AI 原创 MV《大肥鱼的赛博日常》",
+        "pubdate": 1795698000,
+        "imageUrl": "https://i1.hdslb.com/bfs/archive/965ca6ab6d437c15f2eaa0832511cc93712dacfe.jpg",
+        "imageObservedAt": "2026-12-01T06:13:06.904Z",
+        "sha256": "dbebf6120514f710299680095eaa75b3a55faf19f7389742b260c5f7cea79142",
+        "bytes": 440662,
+        "width": 2560,
+        "height": 1440
+      },
+      "cover": {
+        "publication": "https://www.bilibili.com/video/BV1ECy6z3Edu/",
+        "bvid": "BV1ECy6z3Edu",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ECy6z3Edu",
+        "observedAt": "2026-12-11T05:44:48.424Z",
+        "httpStatus": 200,
+        "code": 0,
+        "publisherId": 3546849338198177,
+        "publisher": "是木子San",
+        "title": "打工鲸娘的一天｜AI 原创 MV《大肥鱼的赛博日常》【AI MV大赛】",
+        "pubdate": 1795698000,
+        "imageUrl": "https://i1.hdslb.com/bfs/archive/965ca6ab6d437c15f2eaa0832511cc93712dacfe.jpg",
+        "imageObservedAt": "2026-12-11T05:44:50.524Z",
+        "sha256": "dbebf6120514f710299680095eaa75b3a55faf19f7389742b260c5f7cea79142",
+        "bytes": 440662,
+        "width": 2560,
+        "height": 1440
+      }
+    },
+    {
+      "bvid": "BV1Adsf6TEzC",
+      "publisherId": 24397089,
+      "previousPublisher": "克劳德大小姐的回信",
+      "currentPublisher": "流月月啊",
+      "previousTitle": "小龙娘的账号被我接手了？！初次见面，我是克劳德",
+      "currentTitle": "小龙娘的账号被我接手了？！初次见面，我是克劳德",
+      "sourceSha256": "26daaa9e4a6d1ab7bc3f4878e74e8c4c5863ee5f615d8bb332601290fcae2cfa",
+      "previousEvidence": {
+        "path": "content/research/2026-11-23/bv1adsf6tezc.json",
+        "sha256": "22a255f3f4da6fac2eb61b4907f16ac8a190b22576c58931b06fc6e97a4f003a",
+        "kind": "browser-metadata-extract"
+      },
+      "previousCover": {
+        "publication": "https://www.bilibili.com/video/BV1Adsf6TEzC/",
+        "bvid": "BV1Adsf6TEzC",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Adsf6TEzC",
+        "observedAt": "2026-12-01T08:55:25.100Z",
+        "httpStatus": 200,
+        "code": 0,
+        "publisherId": 24397089,
+        "publisher": "克劳德大小姐的回信",
+        "title": "小龙娘的账号被我接手了？！初次见面，我是克劳德",
+        "pubdate": 1793272370,
+        "imageUrl": "https://i0.hdslb.com/bfs/archive/dd5c43c7f390e9d10f89d324b16f2b3a939ff2fc.jpg",
+        "imageObservedAt": "2026-12-01T08:58:15.511Z",
+        "sha256": "e7fa691261a2e834b5022721e7e3ace51f1cb16ce1560dc401776b3ee6316171",
+        "bytes": 338551,
+        "width": 1672,
+        "height": 940
+      },
+      "cover": {
+        "publication": "https://www.bilibili.com/video/BV1Adsf6TEzC/",
+        "bvid": "BV1Adsf6TEzC",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Adsf6TEzC",
+        "observedAt": "2026-12-11T05:44:48.425Z",
+        "httpStatus": 200,
+        "code": 0,
+        "publisherId": 24397089,
+        "publisher": "流月月啊",
+        "title": "小龙娘的账号被我接手了？！初次见面，我是克劳德",
+        "pubdate": 1793272370,
+        "imageUrl": "https://i0.hdslb.com/bfs/archive/dd5c43c7f390e9d10f89d324b16f2b3a939ff2fc.jpg",
+        "imageObservedAt": "2026-12-11T05:44:51.381Z",
+        "sha256": "e7fa691261a2e834b5022721e7e3ace51f1cb16ce1560dc401776b3ee6316171",
+        "bytes": 338551,
+        "width": 1672,
+        "height": 940
+      },
+      "currentEvidence": {
+        "path": "content/research/2026-12-11/bv1adsf6tezc-uploader-update.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "791b8656af8212ac69fd3397872fe8fac1cb68d4e00496299babb0e6681f4116"
+      }
+    },
+    {
+      "bvid": "BV1hsyHzrEzW",
+      "publisherId": 434173070,
+      "previousPublisher": "mcochaa",
+      "currentPublisher": "mcocdaa",
+      "previousTitle": "【AI赛博法庭】控告大肥鱼“服务器繁忙”摸鱼罪！公诉猫娘刚亮铁证，被告反手把老板判了？！【B站AI创造公开赛】",
+      "currentTitle": "【AI赛博法庭】控告大肥鱼“服务器繁忙”摸鱼罪！公诉猫娘刚亮铁证，被告反手把老板判了？！【B站AI创造公开赛】",
+      "sourceSha256": "cc7632701f63aa1f013e8292f1e95d2ec645a8905050543fa9a0b6af1191b54e",
+      "previousEvidence": {
+        "path": "content/research/2026-11-27/bv1hsyhzrezw.json",
+        "sha256": "e4e12e6fd1a83ec73c0be4e17723d6cb83fac07c0235a98f938e297026fbb2f3",
+        "kind": "browser-metadata-extract"
+      },
+      "previousCover": {
+        "publication": "https://www.bilibili.com/video/BV1hsyHzrEzW/",
+        "bvid": "BV1hsyHzrEzW",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hsyHzrEzW",
+        "observedAt": "2026-12-01T08:55:47.242Z",
+        "httpStatus": 200,
+        "code": 0,
+        "publisherId": 434173070,
+        "publisher": "mcochaa",
+        "title": "【AI赛博法庭】控告大肥鱼“服务器繁忙”摸鱼罪！公诉猫娘刚亮铁证，被告反手把老板判了？！【B站AI创造公开赛】",
+        "pubdate": 1795689000,
+        "imageUrl": "https://i2.hdslb.com/bfs/archive/065630fa077f38a5e112211dac2326783f1dddd4.jpg",
+        "imageObservedAt": "2026-12-01T09:01:03.032Z",
+        "sha256": "aea815eece7266d9744fd5101b904977394b49f7a30cad7327506728a972a4e4",
+        "bytes": 734805,
+        "width": 1920,
+        "height": 1080
+      },
+      "cover": {
+        "publication": "https://www.bilibili.com/video/BV1hsyHzrEzW/",
+        "bvid": "BV1hsyHzrEzW",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hsyHzrEzW",
+        "observedAt": "2026-12-11T05:44:53.114Z",
+        "httpStatus": 200,
+        "code": 0,
+        "publisherId": 434173070,
+        "publisher": "mcocdaa",
+        "title": "【AI赛博法庭】控告大肥鱼“服务器繁忙”摸鱼罪！公诉猫娘刚亮铁证，被告反手把老板判了？！【B站AI创造公开赛】",
+        "pubdate": 1795689000,
+        "imageUrl": "https://i2.hdslb.com/bfs/archive/065630fa077f38a5e112211dac2326783f1dddd4.jpg",
+        "imageObservedAt": "2026-12-11T05:44:53.707Z",
+        "sha256": "aea815eece7266d9744fd5101b904977394b49f7a30cad7327506728a972a4e4",
+        "bytes": 734805,
+        "width": 1920,
+        "height": 1080
+      },
+      "currentEvidence": {
+        "path": "content/research/2026-12-11/bv1hsyhzrezw-uploader-update.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "16286d96983caee492e20c7356b506fc5982dd20b26ff73dda91863eb6fffb07"
+      }
+    },
+    {
+      "bvid": "BV1VaytzcEp9",
+      "publisherId": 434173070,
+      "previousPublisher": "mcochaa",
+      "currentPublisher": "mcocdaa",
+      "previousTitle": "【AI合租B站号第1集】大肥鱼×Gemini娘吵翻机房：怎么把老板15粉小号干到1000粉？！【B站AI创造公开赛】",
+      "currentTitle": "【AI合租B站号第1集】大肥鱼×Gemini娘吵翻机房：怎么把老板15粉小号干到1000粉？！【B站AI创造公开赛】",
+      "sourceSha256": "5831b0e3b889ed7733918e6156e0f9c2cddc0717b88b892e9d246f758e15894f",
+      "previousEvidence": {
+        "path": "content/research/2026-11-25/bv1vaytzcep9.json",
+        "sha256": "cef560a2334553002e8e70bdbcf1605c24740d19ae6baa9ea55516b27ce23eab",
+        "kind": "browser-metadata-extract"
+      },
+      "previousCover": {
+        "publication": "https://www.bilibili.com/video/BV1VaytzcEp9/",
+        "bvid": "BV1VaytzcEp9",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1VaytzcEp9",
+        "observedAt": "2026-12-01T08:55:56.042Z",
+        "httpStatus": 200,
+        "code": 0,
+        "publisherId": 434173070,
+        "publisher": "mcochaa",
+        "title": "【AI合租B站号第1集】大肥鱼×Gemini娘吵翻机房：怎么把老板15粉小号干到1000粉？！【B站AI创造公开赛】",
+        "pubdate": 1795516200,
+        "imageUrl": "https://i1.hdslb.com/bfs/archive/4cb0abbe38729db6c6e55e3155289a336b577763.jpg",
+        "imageObservedAt": "2026-12-01T09:02:19.378Z",
+        "sha256": "140fc106560095db858a4c130d1f23e9f09bdd8d1d303eb2c2396f80ea4e1511",
+        "bytes": 612528,
+        "width": 1920,
+        "height": 1080
+      },
+      "cover": {
+        "publication": "https://www.bilibili.com/video/BV1VaytzcEp9/",
+        "bvid": "BV1VaytzcEp9",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1VaytzcEp9",
+        "observedAt": "2026-12-11T05:44:53.103Z",
+        "httpStatus": 200,
+        "code": 0,
+        "publisherId": 434173070,
+        "publisher": "mcocdaa",
+        "title": "【AI合租B站号第1集】大肥鱼×Gemini娘吵翻机房：怎么把老板15粉小号干到1000粉？！【B站AI创造公开赛】",
+        "pubdate": 1795516200,
+        "imageUrl": "https://i1.hdslb.com/bfs/archive/4cb0abbe38729db6c6e55e3155289a336b577763.jpg",
+        "imageObservedAt": "2026-12-11T05:44:57.148Z",
+        "sha256": "140fc106560095db858a4c130d1f23e9f09bdd8d1d303eb2c2396f80ea4e1511",
+        "bytes": 612528,
+        "width": 1920,
+        "height": 1080
+      },
+      "currentEvidence": {
+        "path": "content/research/2026-12-11/bv1vaytzcep9-uploader-update.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "143c5c6bced5aa2cf0f759af9968de741be380b692e68a1bd249718b4ee0394a"
+      }
+    },
+    {
+      "bvid": "BV12FsF6zELr",
+      "publisherId": 27992903,
+      "previousPublisher": "变柯南的新一",
+      "currentPublisher": "变柯南的新一",
+      "previousTitle": "《星光落在你指尖》两条大肥鱼的深情告白【AI MV大赛】",
+      "currentTitle": "原创MV《星光落在你指尖》两条大肥鱼的深情告白【AI MV大赛】",
+      "sourceSha256": "ec76e61061e7cbb7b68973539f5123dd3ec3340a7630ac672ea53a8e4b97dd41",
+      "previousEvidence": {
+        "path": "content/research/2026-11-28/bv12fsf6zelr.json",
+        "sha256": "7ee7558c6dc1e5596523b7da2342d367d4642c3bee75c07934a2bc0d5ffa7937",
+        "kind": "browser-metadata-extract"
+      },
+      "previousCover": {
+        "publication": "https://www.bilibili.com/video/BV12FsF6zELr/",
+        "bvid": "BV12FsF6zELr",
+        "httpStatus": 200,
+        "code": 0,
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV12FsF6zELr",
+        "observedAt": "2026-12-01T06:12:46.415Z",
+        "publisherId": 27992903,
+        "publisher": "变柯南的新一",
+        "title": "《星光落在你指尖》两条大肥鱼的深情告白【AI MV大赛】",
+        "pubdate": 1794797991,
+        "imageUrl": "https://i2.hdslb.com/bfs/archive/f7a8492d81ec543fb41ff106285bdcdc67164943.jpg",
+        "imageObservedAt": "2026-12-01T06:12:51.802Z",
+        "sha256": "104e561ebd50df39c97c4ebc83546c9c5222a00bd306bc1d60aba00c8b8a3459",
+        "bytes": 911929,
+        "width": 1920,
+        "height": 1080
+      },
+      "cover": {
+        "publication": "https://www.bilibili.com/video/BV12FsF6zELr/",
+        "bvid": "BV12FsF6zELr",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV12FsF6zELr",
+        "observedAt": "2026-12-11T05:44:58.879Z",
+        "httpStatus": 200,
+        "code": 0,
+        "publisherId": 27992903,
+        "publisher": "变柯南的新一",
+        "title": "原创MV《星光落在你指尖》两条大肥鱼的深情告白【AI MV大赛】",
+        "pubdate": 1794797991,
+        "imageUrl": "https://i2.hdslb.com/bfs/archive/f7a8492d81ec543fb41ff106285bdcdc67164943.jpg",
+        "imageObservedAt": "2026-12-11T05:44:59.497Z",
+        "sha256": "104e561ebd50df39c97c4ebc83546c9c5222a00bd306bc1d60aba00c8b8a3459",
+        "bytes": 911929,
+        "width": 1920,
+        "height": 1080
+      }
+    }
+  ],
+  "browserCaptures": [
+    {
+      "range": [
+        1751,
+        2000
+      ],
+      "capturedAt": "2026-12-11T05:23:49.172Z",
+      "sha256": "6dff5eaee774f913722925c9f5861a05834907b0608aae381c81f5fa45159671",
+      "records": 250
+    },
+    {
+      "range": [
+        2001,
+        2200
+      ],
+      "capturedAt": "2026-12-11T05:36:40.516Z",
+      "sha256": "7ccc8a28a3531cf5d170f7bfd61d0b0ce1df3cf842a798ea102d199915f29b39",
+      "records": 200
+    },
+    {
+      "range": [
+        2201,
+        2389
+      ],
+      "capturedAt": "2026-12-11T05:39:29.278Z",
+      "sha256": "ebb9476e856f55f5be81fac802b9d8507ef4e1caba1483b4efe9682b1806c7c2",
+      "records": 189
+    }
+  ],
+  "priorRankingFullyChecked": true,
+  "discoverySource": {
+    "url": "https://weekly.xn--pssy23gqgbz2d718b.com/",
+    "capturedAt": "2026-12-11T05:37:39.875Z",
+    "sha256": "728499f182c1ee3cba33c890b5e083de78ca934ed30f0bb4ca8644e50e125a7f",
+    "issue": 7,
+    "inspected": 20
+  },
+  "catalogReview": [
+    {
+      "bvid": "BV1KB1rztE4P",
+      "status": "included",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1kb1rzte4p.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "064d22ad74c4281965acf1b9e7f0bb4bbbdc871d17a238c5cf2f0190183874f1"
+      }
+    },
+    {
+      "bvid": "BV1n819zHEzp",
+      "status": "included",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1n819zhezp.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "044bc5a93ea5760b228ccd83cac793e98a23221bb12f46526c15bc4f20ecc5db"
+      }
+    },
+    {
+      "bvid": "BV1eP1gzJELx",
+      "status": "included",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1ep1gzjelx.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "832cd2a0aa24f6bb8a8737281e4a8ac4cc5371b9de53c5e55da5961c271e306c"
+      }
+    },
+    {
+      "bvid": "BV15e1BzeEoj",
+      "status": "included",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv15e1bzeeoj.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "3cb137cca90a2acb90c1301c953a555ebd3c5ee078173fe81d0e8ad7344398e7"
+      }
+    },
+    {
+      "bvid": "BV1MBkszkE1j",
+      "status": "included",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1mbkszke1j.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "d762ea47bb8fd6665a73bea4d867a564cf7f155a0a291939c81d76004f581a1b"
+      }
+    },
+    {
+      "bvid": "BV1atkpzrEQZ",
+      "status": "included",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1atkpzreqz.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "bdbd53f95a62446077b1502c809d65aa429e69d9198f8fedef4e3c5a09694643"
+      }
+    },
+    {
+      "bvid": "BV1jB1QzMEsV",
+      "status": "included",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1jb1qzmesv.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "0f93b2ec768de0b7906a999f1e667c99ef42f1340d96e1e34ac69948940b51df"
+      }
+    },
+    {
+      "bvid": "BV1VrkkzeEkS",
+      "status": "included",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1vrkkzeeks.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "1ed416ec2894a404076c5623679d0c0fdd42f91deca95fdb6dbac741c9f5a174"
+      }
+    },
+    {
+      "bvid": "BV1MK1SzHEBY",
+      "status": "included",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1mk1szheby.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "06488ae3c799ede0ad055732e292f7683488abec80f278aec0b2564b1d3182b7"
+      }
+    },
+    {
+      "bvid": "BV1aU1kzzEPU",
+      "status": "included",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1au1kzzepu.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "4bbb8fd7708d04f609af0e4bac195935e3b5cd59a1bba95a6ba4fe58f8675565"
+      }
+    },
+    {
+      "bvid": "BV1mE1YzMEp4",
+      "status": "included",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1me1yzmep4.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "cafaa5567dda6aeca373186df711ba8e96e197762121d1ae7c9a58b79263702a"
+      }
+    },
+    {
+      "bvid": "BV1BBkWzXE5a",
+      "status": "included",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1bbkwzxe5a.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "ccbf0efcfbf431a1b00922ed332a7f4221b80e86c9ca41a018215bbe2f5042c4"
+      }
+    },
+    {
+      "bvid": "BV1A1k1ztEyJ",
+      "status": "included",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1a1k1zteyj.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "5b3e42fb9f40fcb6a26b0b3830284d57ae95e0ba523e085b591fe776fd4dc46a"
+      }
+    },
+    {
+      "bvid": "BV12B1uzTEk5",
+      "status": "included",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv12b1uztek5.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "b643cfc8c2c0c93c0254441ff9bd9fc91461314a502ab9a508f123d4e416d5a0"
+      }
+    },
+    {
+      "bvid": "BV1X41uzyEgi",
+      "status": "included",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1x41uzyegi.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "01b739becfe5888c293042265526107d86d81b2b916d5950aae3e6cb76bdef51"
+      }
+    },
+    {
+      "bvid": "BV1Zg1DzqEGd",
+      "status": "included",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1zg1dzqegd.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "4f85067b98547679d0bf01549c13a7e0575bf60cb3140f7b7a0c14534503789f"
+      }
+    },
+    {
+      "bvid": "BV1Co1LzEEf1",
+      "status": "included",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1co1lzeef1.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "a5d82b32695b9090f11e9adf49d173e54755a40e1511c9c29b77ef34cee0126e"
+      }
+    },
+    {
+      "bvid": "BV12CkszMETB",
+      "status": "unclassified",
+      "officialHttpStatus": 200,
+      "officialCode": 0,
+      "observedAt": "2026-12-11T05:44:06.601Z",
+      "sourceSha256": "4ce7d82bc7f0c6858b5c930769897edc6862f36dea3529901bbb9778c1ff23e1"
+    },
+    {
+      "bvid": "BV1d411znE51",
+      "status": "unclassified",
+      "officialHttpStatus": 200,
+      "officialCode": 0,
+      "observedAt": "2026-12-11T05:44:14.564Z",
+      "sourceSha256": "0f2b4c426b872dab0c7cfb3b8eb2a6adf5fefd9f37e968a1b0fc9c0cc4c7289e"
+    },
+    {
+      "bvid": "BV1vSkqzXExC",
+      "status": "unclassified",
+      "officialHttpStatus": 200,
+      "officialCode": 0,
+      "observedAt": "2026-12-11T05:44:18.183Z",
+      "sourceSha256": "dd88d0ae06f3d5569f17bda060b1ef98889092bad2e53ed7e46ad48d3aba682b"
+    }
+  ],
+  "additions": [
+    {
+      "id": "bv1kb1rzte4p",
+      "bvid": "BV1KB1rztE4P",
+      "url": "https://www.bilibili.com/video/BV1KB1rztE4P/",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1kb1rzte4p.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "064d22ad74c4281965acf1b9e7f0bb4bbbdc871d17a238c5cf2f0190183874f1"
+      }
+    },
+    {
+      "id": "bv1n819zhezp",
+      "bvid": "BV1n819zHEzp",
+      "url": "https://www.bilibili.com/video/BV1n819zHEzp/",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1n819zhezp.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "044bc5a93ea5760b228ccd83cac793e98a23221bb12f46526c15bc4f20ecc5db"
+      }
+    },
+    {
+      "id": "bv1ep1gzjelx",
+      "bvid": "BV1eP1gzJELx",
+      "url": "https://www.bilibili.com/video/BV1eP1gzJELx/",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1ep1gzjelx.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "832cd2a0aa24f6bb8a8737281e4a8ac4cc5371b9de53c5e55da5961c271e306c"
+      }
+    },
+    {
+      "id": "bv15e1bzeeoj",
+      "bvid": "BV15e1BzeEoj",
+      "url": "https://www.bilibili.com/video/BV15e1BzeEoj/",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv15e1bzeeoj.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "3cb137cca90a2acb90c1301c953a555ebd3c5ee078173fe81d0e8ad7344398e7"
+      }
+    },
+    {
+      "id": "bv1mbkszke1j",
+      "bvid": "BV1MBkszkE1j",
+      "url": "https://www.bilibili.com/video/BV1MBkszkE1j/",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1mbkszke1j.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "d762ea47bb8fd6665a73bea4d867a564cf7f155a0a291939c81d76004f581a1b"
+      }
+    },
+    {
+      "id": "bv1atkpzreqz",
+      "bvid": "BV1atkpzrEQZ",
+      "url": "https://www.bilibili.com/video/BV1atkpzrEQZ/",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1atkpzreqz.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "bdbd53f95a62446077b1502c809d65aa429e69d9198f8fedef4e3c5a09694643"
+      }
+    },
+    {
+      "id": "bv1jb1qzmesv",
+      "bvid": "BV1jB1QzMEsV",
+      "url": "https://www.bilibili.com/video/BV1jB1QzMEsV/",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1jb1qzmesv.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "0f93b2ec768de0b7906a999f1e667c99ef42f1340d96e1e34ac69948940b51df"
+      }
+    },
+    {
+      "id": "bv1vrkkzeeks",
+      "bvid": "BV1VrkkzeEkS",
+      "url": "https://www.bilibili.com/video/BV1VrkkzeEkS/",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1vrkkzeeks.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "1ed416ec2894a404076c5623679d0c0fdd42f91deca95fdb6dbac741c9f5a174"
+      }
+    },
+    {
+      "id": "bv1mk1szheby",
+      "bvid": "BV1MK1SzHEBY",
+      "url": "https://www.bilibili.com/video/BV1MK1SzHEBY/",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1mk1szheby.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "06488ae3c799ede0ad055732e292f7683488abec80f278aec0b2564b1d3182b7"
+      }
+    },
+    {
+      "id": "bv1au1kzzepu",
+      "bvid": "BV1aU1kzzEPU",
+      "url": "https://www.bilibili.com/video/BV1aU1kzzEPU/",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1au1kzzepu.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "4bbb8fd7708d04f609af0e4bac195935e3b5cd59a1bba95a6ba4fe58f8675565"
+      }
+    },
+    {
+      "id": "bv1me1yzmep4",
+      "bvid": "BV1mE1YzMEp4",
+      "url": "https://www.bilibili.com/video/BV1mE1YzMEp4/",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1me1yzmep4.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "cafaa5567dda6aeca373186df711ba8e96e197762121d1ae7c9a58b79263702a"
+      }
+    },
+    {
+      "id": "bv1bbkwzxe5a",
+      "bvid": "BV1BBkWzXE5a",
+      "url": "https://www.bilibili.com/video/BV1BBkWzXE5a/",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1bbkwzxe5a.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "ccbf0efcfbf431a1b00922ed332a7f4221b80e86c9ca41a018215bbe2f5042c4"
+      }
+    },
+    {
+      "id": "bv1a1k1zteyj",
+      "bvid": "BV1A1k1ztEyJ",
+      "url": "https://www.bilibili.com/video/BV1A1k1ztEyJ/",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1a1k1zteyj.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "5b3e42fb9f40fcb6a26b0b3830284d57ae95e0ba523e085b591fe776fd4dc46a"
+      }
+    },
+    {
+      "id": "bv12b1uztek5",
+      "bvid": "BV12B1uzTEk5",
+      "url": "https://www.bilibili.com/video/BV12B1uzTEk5/",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv12b1uztek5.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "b643cfc8c2c0c93c0254441ff9bd9fc91461314a502ab9a508f123d4e416d5a0"
+      }
+    },
+    {
+      "id": "bv1x41uzyegi",
+      "bvid": "BV1X41uzyEgi",
+      "url": "https://www.bilibili.com/video/BV1X41uzyEgi/",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1x41uzyegi.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "01b739becfe5888c293042265526107d86d81b2b916d5950aae3e6cb76bdef51"
+      }
+    },
+    {
+      "id": "bv1zg1dzqegd",
+      "bvid": "BV1Zg1DzqEGd",
+      "url": "https://www.bilibili.com/video/BV1Zg1DzqEGd/",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1zg1dzqegd.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "4f85067b98547679d0bf01549c13a7e0575bf60cb3140f7b7a0c14534503789f"
+      }
+    },
+    {
+      "id": "bv1co1lzeef1",
+      "bvid": "BV1Co1LzEEf1",
+      "url": "https://www.bilibili.com/video/BV1Co1LzEEf1/",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1co1lzeef1.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "a5d82b32695b9090f11e9adf49d173e54755a40e1511c9c29b77ef34cee0126e"
+      }
+    }
+  ],
+  "projectIcon": {
+    "id": "zeroszhang-deepseek-desktop-lite",
+    "evidence": {
+      "path": "content/research/2026-12-11/zeroszhang-upstream-app-icon.json",
+      "kind": "browser-metadata-extract",
+      "sha256": "364f8fc33a99dec1d1d6fcdbe82089868daad333b9b1f5c38368aa4303605971"
+    }
+  }
+}

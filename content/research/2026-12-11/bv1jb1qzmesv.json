@@ -1,0 +1,48 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1jB1QzMEsV/",
+  "accessedAt": "2026-12-11T05:44:11.439Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jB1QzMEsV",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1jB1QzMEsV",
+    "title": "小傻龙：“我现在是有钱龙了~”",
+    "owner": {
+      "name": "小陈的脚凑凑的",
+      "mid": 71923484
+    },
+    "pubdate": 1796015274,
+    "duration": 129
+  },
+  "sourceSha256": "e946de9f82a63b850aa02fe112dbdd167cb74091826bbdf3a92d7ba6f1a5b5ab",
+  "descriptionSha256": "876ad75f2698eb3cfd08c868a773d9e31ed3e63fbf3dbe6e5bc67d95ad6956cc",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/2e3a2a1c29da9300498af0b5753b83ac4044d673.jpg",
+    "observedAt": "2026-12-11T05:44:12.862Z",
+    "httpStatus": 200,
+    "width": 1026,
+    "height": 577,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 58770,
+    "sha256": "548a3255bb7d17340c44e1e432ac14f3f0e5b3c7ce1a5e1825ca24b337d24499"
+  },
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 397822530,
+      "name": "唐可可为什么是神"
+    },
+    {
+      "publisherId": 3747573644922328,
+      "name": "大肥鱼凑凑的"
+    }
+  ],
+  "discovery": {
+    "page": "https://weekly.xn--pssy23gqgbz2d718b.com/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-007/#work-BV1jB1QzMEsV",
+    "observedAt": "2026-12-11T05:37:39.875Z",
+    "htmlSha256": "728499f182c1ee3cba33c890b5e083de78ca934ed30f0bb4ca8644e50e125a7f"
+  },
+  "scope": "Official video response confirms uploader, upload date and cumulative likes. The linked cover matches the declared image."
+}

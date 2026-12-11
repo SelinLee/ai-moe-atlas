@@ -1,0 +1,27 @@
+{
+  "url": "https://www.bilibili.com/video/BV15h1wzfE43/",
+  "method": "isolated-headless-google-chrome",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV15h1wzfE43",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-11T05:24:32.506Z",
+  "metadata": {
+    "bvid": "BV15h1wzfE43",
+    "title": "大肥鱼：你们的菜好了",
+    "owner": {
+      "name": "小初弦_",
+      "mid": 3706948260203191
+    },
+    "pubdate": 1795547717,
+    "duration": 16
+  },
+  "sourceSha256": "b8a76ba3b6a23f73e04eeea02c9ca14b30f0a1a52b443d0956255d0c645f23d5",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "previousEvidence": {
+    "path": "content/research/2026-11-29/bv15h1wzfe43.json",
+    "sha256": "086a5897cde65341a862cea4efbea1ec46bcf07811629975e6542464598f5e48",
+    "kind": "browser-metadata-extract"
+  },
+  "previousPublisher": "申请转人工",
+  "scope": "Official upload metadata and the account’s display name were checked by stable publisher ID."
+}

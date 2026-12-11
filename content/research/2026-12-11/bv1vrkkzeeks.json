@@ -1,0 +1,38 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1VrkkzeEkS/",
+  "accessedAt": "2026-12-11T05:44:14.608Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1VrkkzeEkS",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1VrkkzeEkS",
+    "title": "神鲸奶爸8.0（鲸语版）",
+    "owner": {
+      "name": "Dariean",
+      "mid": 1316205051
+    },
+    "pubdate": 1796278569,
+    "duration": 19
+  },
+  "sourceSha256": "0e22203336414e5dbb6152303b3c66493258ccad7f99677aaf2142df8d2a4f8b",
+  "descriptionSha256": "8718793ab4bc6ea69531aedcd254aaab1eec7ac967afd7f5f13a1b2c16571138",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/14539faa66e80c941aa7ea1525af60c42404cbc2.jpg",
+    "observedAt": "2026-12-11T05:44:16.451Z",
+    "httpStatus": 200,
+    "width": 1918,
+    "height": 1078,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 317191,
+    "sha256": "4722f5400d72456fa0eb4aa06ccd9c14f9f161170cd0c5545523ca4a68ccff1c"
+  },
+  "discovery": {
+    "page": "https://weekly.xn--pssy23gqgbz2d718b.com/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-007/#work-BV1VrkkzeEkS",
+    "observedAt": "2026-12-11T05:37:39.875Z",
+    "htmlSha256": "728499f182c1ee3cba33c890b5e083de78ca934ed30f0bb4ca8644e50e125a7f"
+  },
+  "scope": "Official video response confirms uploader, upload date and cumulative likes. The linked cover matches the declared image."
+}

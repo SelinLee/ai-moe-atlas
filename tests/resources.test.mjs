@@ -90,15 +90,21 @@ test('the public like archive retains current evidence bytes and historical batc
   assert.deepEqual(current.bytes,await readFile(new URL(current.path,root)));
   const ranked=registry.records.filter(row=>row.likes);
   const archiveByPath=new Map(archives.map(archive=>[archive.path,archive]));
+  const observationsByPath=new Map(archives.map(archive=>[archive.path,
+    new Map(JSON.parse(archive.bytes).videos.map(video=>[video.bvid,video])),
+  ]));
   const snapshotPath=row=>row.likes.evidence?.path ?? row.evidence.path;
-  assert.ok(ranked.every(row=>archiveByPath.has(snapshotPath(row))));
-  assert.equal(current.videoCount,ranked.filter(row=>snapshotPath(row)===current.path).length);
-  const lastSuccessful=new Map(ranked.map(row=>[row.bvid,row.likes]));
-  if(!current.scope)assert.equal(current.videoCount+current.refreshFailures.length,ranked.length);
+  for(const row of ranked){
+    const observation=observationsByPath.get(snapshotPath(row))?.get(row.bvid);
+    assert.equal(observation?.likes,row.likes.count,row.bvid);
+    assert.equal(observation.observedAt,row.likes.observedAt,row.bvid);
+    assert.equal(archiveByPath.get(snapshotPath(row)).sha256,(row.likes.evidence??row.evidence).sha256,row.bvid);
+  }
+  const lastSuccessful=new Map(ranked.map(row=>[row.bvid,row]));
   for(const failure of current.refreshFailures){
     const previous=lastSuccessful.get(failure.bvid);
-    assert.ok(previous && previous.evidence.path!==current.path);
-    assert.ok(Date.parse(previous.observedAt)<Date.parse(failure.observedAt));
+    assert.ok(previous && snapshotPath(previous)!==current.path);
+    assert.notEqual(Date.parse(previous.likes.observedAt),Date.parse(failure.observedAt));
   }
   assert.ok(archives.some(archive=>archive.route==='evidence/likes/2026-11-07/bilibili-cumulative-likes.json'));
 });

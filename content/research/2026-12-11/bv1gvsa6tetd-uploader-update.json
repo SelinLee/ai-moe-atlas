@@ -1,0 +1,27 @@
+{
+  "url": "https://www.bilibili.com/video/BV1GVsA6tEtD/",
+  "method": "isolated-headless-google-chrome",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1GVsA6tEtD",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-11T05:44:45.078Z",
+  "metadata": {
+    "bvid": "BV1GVsA6tEtD",
+    "title": "【米鲸小剧场】claude说放只猫来都比我流量高……",
+    "owner": {
+      "name": "米鲸爱吃米",
+      "mid": 3747576027286653
+    },
+    "pubdate": 1794832119,
+    "duration": 33
+  },
+  "sourceSha256": "c35c83f0ca6479731fa83f197441527d2e8b48971fbac2148ca519e8345616ae",
+  "descriptionSha256": "eb6af1a5558e4e624a5a0b9b27005a8c775b87a8465ed8dd1cc15947a1aeec96",
+  "previousEvidence": {
+    "path": "content/research/2026-12-01/bv1gvsa6tetd.json",
+    "sha256": "081fe93e51e1e82aa5000f64008427c8b72ca8bcb7bcd18c4bad6cb71042070d",
+    "kind": "browser-metadata-extract"
+  },
+  "previousPublisher": "米鲸爱吃小米",
+  "scope": "Official upload metadata and the account’s display name were checked by stable publisher ID."
+}

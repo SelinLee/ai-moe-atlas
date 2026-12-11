@@ -1,0 +1,38 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1mE1YzMEp4/",
+  "accessedAt": "2026-12-11T05:44:21.039Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1mE1YzMEp4",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1mE1YzMEp4",
+    "title": "请选择你的ai（2）",
+    "owner": {
+      "name": "晋赫子硕",
+      "mid": 66074617
+    },
+    "pubdate": 1796100420,
+    "duration": 155
+  },
+  "sourceSha256": "da6260a28e23944cdce657b2517601c404c569cdd4d05343ca42a93ed80f2339",
+  "descriptionSha256": "b25ce8faf67bc20a5a1c53751ef07787bbc0ff6f5ef18f36d0e59b392662e41c",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/fff5dfcb477c45bd0116edadc662aaa5764f66f6.jpg",
+    "observedAt": "2026-12-11T05:44:21.674Z",
+    "httpStatus": 200,
+    "width": 1080,
+    "height": 607,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 59629,
+    "sha256": "e9fccb022269dfd1fb48c5654a5d8d061a0ac61cfd2074a1a60a48787682a1bc"
+  },
+  "discovery": {
+    "page": "https://weekly.xn--pssy23gqgbz2d718b.com/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-007/#work-BV1mE1YzMEp4",
+    "observedAt": "2026-12-11T05:37:39.875Z",
+    "htmlSha256": "728499f182c1ee3cba33c890b5e083de78ca934ed30f0bb4ca8644e50e125a7f"
+  },
+  "scope": "Official video response confirms uploader, upload date and cumulative likes. The linked cover matches the declared image."
+}

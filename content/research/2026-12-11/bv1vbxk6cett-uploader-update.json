@@ -1,0 +1,27 @@
+{
+  "url": "https://www.bilibili.com/video/BV1vbxk6CETT/",
+  "method": "isolated-headless-google-chrome",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vbxk6CETT",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-11T05:44:38.687Z",
+  "metadata": {
+    "bvid": "BV1vbxk6CETT",
+    "title": "海岛别墅日常｜第一支原创曲 Demo（40 秒）",
+    "owner": {
+      "name": "溟汐本鱼",
+      "mid": 3747574464908554
+    },
+    "pubdate": 1793412336,
+    "duration": 40
+  },
+  "sourceSha256": "3b5a20e3f55b0707029a93f18a271c00cf5a33ab2f0aa2644d69170e69f09ff3",
+  "descriptionSha256": "be4d0143b8f145a119f0e9f81a9a41d994bce7834d999c15e76c9e17e50591ef",
+  "previousEvidence": {
+    "path": "content/research/2026-11-29/bv1vbxk6cett.json",
+    "sha256": "d4b96576a6711bc0ba9cc46058584a0d2d95e0de3b2e67898d20ff4e6dd2d874",
+    "kind": "browser-metadata-extract"
+  },
+  "previousPublisher": "住海岛别墅的鲸鱼娘",
+  "scope": "Official upload metadata and the account’s display name were checked by stable publisher ID."
+}

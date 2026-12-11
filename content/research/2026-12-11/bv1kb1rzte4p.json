@@ -1,0 +1,48 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1KB1rztE4P/",
+  "accessedAt": "2026-12-11T05:43:51.369Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1KB1rztE4P",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1KB1rztE4P",
+    "title": "大肥鱼：“今天吃橘子、玉米和布丁！”",
+    "owner": {
+      "name": "Yukyra",
+      "mid": 3747582195011300
+    },
+    "pubdate": 1796186022,
+    "duration": 91
+  },
+  "sourceSha256": "c7c14e2915a5eb4b13d61b6f6a4b8adf223fa2edba739aeb022eaadf888481c3",
+  "descriptionSha256": "70d5212d02ef67d06e5c8f20c80683c4c8401fa235776d38cb48c854b512878d",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/ef5fc12592ce16c2fa2e9b9698953f710e36b9fb.jpg",
+    "observedAt": "2026-12-11T05:43:52.992Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 127585,
+    "sha256": "ac70f1e194c8c33140f2c975afc5de523f0b8715dc9e1cd00828c8fd40280234"
+  },
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 22143683,
+      "name": "Y悠嗖O"
+    },
+    {
+      "publisherId": 23315338,
+      "name": "这个刀子真甜"
+    }
+  ],
+  "discovery": {
+    "page": "https://weekly.xn--pssy23gqgbz2d718b.com/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-007/#work-BV1KB1rztE4P",
+    "observedAt": "2026-12-11T05:37:39.875Z",
+    "htmlSha256": "728499f182c1ee3cba33c890b5e083de78ca934ed30f0bb4ca8644e50e125a7f"
+  },
+  "scope": "Official video response confirms uploader, upload date and cumulative likes. The linked cover matches the declared image."
+}

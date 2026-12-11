@@ -54,7 +54,7 @@
 [AI GIRLS · 初対面 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ · 吉田のハロウィン漫画](https://note.com/chatgpt_ysd/n/n43469edeace1) · [カワムラ · Gemini の自己決定権](https://note.com/chatgpt_ysd/n/na1af2456310d)
 
 <!-- category-picks:animations -->
-**[🎬 アニメ・動画二次創作](#animations)** · 2412 件\
+**[🎬 アニメ・動画二次創作](#animations)** · 2429 件\
 [チャット画面が彼女の世界のすべてだったら](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大きな魚のシェア生活 · 第2期1〜6話まとめ](https://www.bilibili.com/video/BV14F1uzPEPH/) · [第11夜 · 嫌々ながらの竜](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
@@ -466,6 +466,8 @@ Bilibili 公式の累計いいね数の上位10件。同数の場合は公開日
 | 10 | [大きな魚：自由のアメリクジラ](https://www.bilibili.com/video/BV1YdxR6CE79/) | 真誠最高 | [247,766](https://api.bilibili.com/x/web-interface/view?bvid=BV1YdxR6CE79) · 2026-12-11 12:21:56 |
 
 <!-- animation-ranking:end -->
+
+前回の1751〜2389位を再確認し、629 件の累計いいね数を更新しました。10 件は前回の確認値を掲載しています。12月11日の再確認は旧ランキング全2,389件に完了しました。『AI 娘週刊』第7号から確認した二次創作 17 件に公式いいね数と元投稿のカバーを掲載しました。ZerosZhang の軽量ペットには、上流と一致する固定版のアイコンへのリンクを追加しました。 [いいね数の観測記録](content/research/2026-12-11/bilibili-cumulative-likes-ranks-1751-2389.json) · [投稿と未取得値の確認記録](content/research/2026-12-11/ranks-1751-2389-and-source-review.json) · [アイコンの出典](content/research/2026-12-11/zeroszhang-upstream-app-icon.json)
 
 前回の1191〜1750位を再確認し、548 件の累計いいね数を更新しました。12 件は前回の確認値を掲載しています。『冬眠』の投稿とカバー、Dremig の Codex v2 クジラ娘・雪珑のシートと雪珑の提供記録を追加しました。 [いいね数の観測記録](content/research/2026-12-11/bilibili-cumulative-likes-ranks-1191-1750.json) · [投稿の確認記録](content/research/2026-12-11/ranks-1191-1750-and-source-review.json) · [ペットのシートと出典](content/research/2026-12-11/dremig-whale-xuelong-sprite-provenance.json)
 

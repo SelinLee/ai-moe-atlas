@@ -1,0 +1,38 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1MK1SzHEBY/",
+  "accessedAt": "2026-12-11T05:44:18.198Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1MK1SzHEBY",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1MK1SzHEBY",
+    "title": "大肥鱼：“这瓜保熟，我替你尝过了”",
+    "owner": {
+      "name": "Yukyra",
+      "mid": 3747582195011300
+    },
+    "pubdate": 1796012966,
+    "duration": 97
+  },
+  "sourceSha256": "a27e14041406363a0972fec7f4309f87bb35d62c20497b0dafe0b33cb5d9cce7",
+  "descriptionSha256": "72c3f946b62345cd3fe7e8cc8d425978aea74d4a5f2b29f6facee650697ad582",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/a4d281f5f2a274c74bab212b4e2b468e82703003.jpg",
+    "observedAt": "2026-12-11T05:44:18.616Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 162980,
+    "sha256": "a73788f25fa92026cef2ab610c0bb90f1ad089b117b953d7319683229a2639aa"
+  },
+  "discovery": {
+    "page": "https://weekly.xn--pssy23gqgbz2d718b.com/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-007/#work-BV1MK1SzHEBY",
+    "observedAt": "2026-12-11T05:37:39.875Z",
+    "htmlSha256": "728499f182c1ee3cba33c890b5e083de78ca934ed30f0bb4ca8644e50e125a7f"
+  },
+  "scope": "Official video response confirms uploader, upload date and cumulative likes. The linked cover matches the declared image."
+}

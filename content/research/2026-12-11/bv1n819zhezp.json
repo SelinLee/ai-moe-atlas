@@ -1,0 +1,56 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1n819zHEzp/",
+  "accessedAt": "2026-12-11T05:43:56.262Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1n819zHEzp",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1n819zHEzp",
+    "title": "那我再来一次雷霆大暂停【AI整活放映厅】",
+    "owner": {
+      "name": "冬冰",
+      "mid": 44748304
+    },
+    "pubdate": 1796035070,
+    "duration": 215
+  },
+  "sourceSha256": "6d41d75e8dca15fa6b716259b8c2625135a4e25d13533880c6879a2501851ab3",
+  "descriptionSha256": "a4875ab3738eabeae9cfd799616b5dbfbe217df2554005a00fa1efc89c66401e",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/a3616b45d36c57610966a76778794a31729017fe.jpg",
+    "observedAt": "2026-12-11T05:43:57.089Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 242373,
+    "sha256": "f8dc1c68f579b9ef0840e6967502838e680ec807b9d081c23a7004b5ac15dd82"
+  },
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    },
+    {
+      "publisherId": 23315338,
+      "name": "这个刀子真甜"
+    },
+    {
+      "publisherId": 4456176,
+      "name": "上善无形"
+    },
+    {
+      "publisherId": 38731235,
+      "name": "沉默寡言佰佰佰"
+    }
+  ],
+  "discovery": {
+    "page": "https://weekly.xn--pssy23gqgbz2d718b.com/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-007/#work-BV1n819zHEzp",
+    "observedAt": "2026-12-11T05:37:39.875Z",
+    "htmlSha256": "728499f182c1ee3cba33c890b5e083de78ca934ed30f0bb4ca8644e50e125a7f"
+  },
+  "scope": "Official video response confirms uploader, upload date and cumulative likes. The linked cover matches the declared image."
+}

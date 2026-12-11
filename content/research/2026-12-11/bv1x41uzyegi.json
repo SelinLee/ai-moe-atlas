@@ -1,0 +1,50 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1X41uzyEgi/",
+  "accessedAt": "2026-12-11T05:44:11.403Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1X41uzyEgi",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1X41uzyEgi",
+    "title": "世界上最强的两个ai组队比赛！（下集）｜AI算法对抗大赛第12集 OA争霸（下）",
+    "owner": {
+      "name": "喵了个猫了个咪了个猫",
+      "mid": 3747560994900534
+    },
+    "pubdate": 1795872519,
+    "duration": 6967
+  },
+  "sourceSha256": "aa5155188b199083b8cd3771705d9cd1f6510fe49ed525ef18b4822b15b78b67",
+  "descriptionSha256": "6885c305fb12742131e02b0984d1acb6987407de3378811d0fbbb7bebe7b7eaf",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/f688e85cc76726b98347c9a3f38a7e106a7632fb.jpg",
+    "observedAt": "2026-12-11T05:44:12.505Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 469770,
+    "sha256": "ca0aab1de3a43d9d9787b911a1d337503bce68b6f130561f4f280f4f171426ff"
+  },
+  "linksInUploadDescription": [
+    {
+      "role": "uploader-project-site",
+      "title": "AI Algorithm Arena",
+      "url": "https://arena.meowllm.top/ep11/"
+    },
+    {
+      "role": "uploader-project-repository",
+      "title": "chen-006/meow-ai-arena",
+      "url": "https://github.com/chen-006/meow-ai-arena"
+    }
+  ],
+  "discovery": {
+    "page": "https://weekly.xn--pssy23gqgbz2d718b.com/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-007/#work-BV1X41uzyEgi",
+    "observedAt": "2026-12-11T05:37:39.875Z",
+    "htmlSha256": "728499f182c1ee3cba33c890b5e083de78ca934ed30f0bb4ca8644e50e125a7f"
+  },
+  "scope": "Official video response confirms uploader, upload date and cumulative likes. The linked cover matches the declared image."
+}

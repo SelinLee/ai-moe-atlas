@@ -1,0 +1,45 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1BBkWzXE5a/",
+  "accessedAt": "2026-12-11T05:44:23.505Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1BBkWzXE5a",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1BBkWzXE5a",
+    "title": "大肥鱼❤️若不是你突然闯进我生活⚡️但是MC",
+    "owner": {
+      "name": "AeXiaohu",
+      "mid": 11369999
+    },
+    "pubdate": 1796376900,
+    "duration": 36
+  },
+  "sourceSha256": "a043b9558e071b56a448bd983b83e04f080a57b355f57ecb2eac8a53dc178ea3",
+  "descriptionSha256": "6bab13f82d341772daf967c5248a1d3ac0646a1c30d3ebc02a7d57ebee791dd5",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/5bf43eb54f82938bdb10d79620fb9ecc5dcf7c3c.jpg",
+    "observedAt": "2026-12-11T05:44:25.562Z",
+    "httpStatus": 200,
+    "width": 1600,
+    "height": 900,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 155758,
+    "sha256": "6bb013d6ab8181da83494f7db77498fd3a6cb48f3c84bfa7516887b335de66c1"
+  },
+  "linksInUploadDescription": [
+    {
+      "role": "uploader-reference",
+      "title": "BV1bfpF6GEcw",
+      "url": "https://www.bilibili.com/video/BV1bfpF6GEcw/"
+    }
+  ],
+  "discovery": {
+    "page": "https://weekly.xn--pssy23gqgbz2d718b.com/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-007/#work-BV1BBkWzXE5a",
+    "observedAt": "2026-12-11T05:37:39.875Z",
+    "htmlSha256": "728499f182c1ee3cba33c890b5e083de78ca934ed30f0bb4ca8644e50e125a7f"
+  },
+  "scope": "Official video response confirms uploader, upload date and cumulative likes. The linked cover matches the declared image."
+}

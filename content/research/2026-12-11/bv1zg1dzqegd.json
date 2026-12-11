@@ -1,0 +1,38 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1Zg1DzqEGd/",
+  "accessedAt": "2026-12-11T05:44:23.447Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Zg1DzqEGd",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1Zg1DzqEGd",
+    "title": "你惹错鲸了！",
+    "owner": {
+      "name": "斌绍233",
+      "mid": 373114583
+    },
+    "pubdate": 1796001170,
+    "duration": 30
+  },
+  "sourceSha256": "64b51806bf880e99fada9350bc8c19b5a2b7691d3c86b89c8a45702df4f3641d",
+  "descriptionSha256": "eda15c745a78b94b79e03ddd92f469e1a56fc0804b04dc348ec41118a2b624a1",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/37368a7d621c59b554fa20a7125abc6e37769570.jpg",
+    "observedAt": "2026-12-11T05:44:25.006Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 739479,
+    "sha256": "62edf76b3fa632dc53b4a165fe6a786f16e3f000ea26b8d3287cf23f79f07bf2"
+  },
+  "discovery": {
+    "page": "https://weekly.xn--pssy23gqgbz2d718b.com/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-007/#work-BV1Zg1DzqEGd",
+    "observedAt": "2026-12-11T05:37:39.875Z",
+    "htmlSha256": "728499f182c1ee3cba33c890b5e083de78ca934ed30f0bb4ca8644e50e125a7f"
+  },
+  "scope": "Official video response confirms uploader, upload date and cumulative likes. The linked cover matches the declared image."
+}

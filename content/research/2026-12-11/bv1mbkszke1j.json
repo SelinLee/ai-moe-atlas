@@ -1,0 +1,52 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1MBkszkE1j/",
+  "accessedAt": "2026-12-11T05:43:59.815Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1MBkszkE1j",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1MBkszkE1j",
+    "title": "来借你玩两天",
+    "owner": {
+      "name": "冬冰",
+      "mid": 44748304
+    },
+    "pubdate": 1796380211,
+    "duration": 192
+  },
+  "sourceSha256": "171e815f6a55c236bc9cc3de80a98d8c78ea44ebee6cf8de7aae994d1968e423",
+  "descriptionSha256": "df2761f91d2c70c9da9b2b0f9dc4de9d5ccd61849bd494c7ee6947ab1e288bdb",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/0e72044317bee9e956c2a1b34b74134010df49f4.jpg",
+    "observedAt": "2026-12-11T05:44:04.867Z",
+    "httpStatus": 200,
+    "width": 1442,
+    "height": 811,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 157779,
+    "sha256": "abdb3c86c7f8a5c067c9e476ab9c844871f73fa9e059e611294a19fdd17330cc"
+  },
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    },
+    {
+      "publisherId": 23315338,
+      "name": "这个刀子真甜"
+    },
+    {
+      "publisherId": 38731235,
+      "name": "沉默寡言佰佰佰"
+    }
+  ],
+  "discovery": {
+    "page": "https://weekly.xn--pssy23gqgbz2d718b.com/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-007/#work-BV1MBkszkE1j",
+    "observedAt": "2026-12-11T05:37:39.875Z",
+    "htmlSha256": "728499f182c1ee3cba33c890b5e083de78ca934ed30f0bb4ca8644e50e125a7f"
+  },
+  "scope": "Official video response confirms uploader, upload date and cumulative likes. The linked cover matches the declared image."
+}

@@ -54,7 +54,7 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [AI GIRLS · First Meeting · Original Comic](https://www.bilibili.com/video/BV15Npa6zE44/) · [Kawamura · Yoshida’s Halloween](https://note.com/chatgpt_ysd/n/n43469edeace1) · [Kawamura · Gemini’s Right to Decide](https://note.com/chatgpt_ysd/n/na1af2456310d)
 
 <!-- category-picks:animations -->
-**[🎬 Animation & fan videos](#animations)** · 2412 records\
+**[🎬 Animation & fan videos](#animations)** · 2429 records\
 [What If the Chat Window Were Her Whole World?](https://www.bilibili.com/video/BV1xCai6aE9g/) · [Fat Fish’s Shared Apartment · Season 2 compilation](https://www.bilibili.com/video/BV14F1uzPEPH/) · [Night Eleven · The Reluctant Dragon](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
@@ -466,6 +466,8 @@ The top ten by Bilibili’s official cumulative likes. Ties use publication date
 | 10 | [Fat Fish: The Free American Whale](https://www.bilibili.com/video/BV1YdxR6CE79/) | 真誠最高 | [247,766](https://api.bilibili.com/x/web-interface/view?bvid=BV1YdxR6CE79) · 2026-12-11 12:21:56 |
 
 <!-- animation-ranking:end -->
+
+Rechecked previous ranks 1751–2389, updating 629 cumulative like counts and keeping 10 earlier observations. All 2,389 entries in the previous ranking have now been checked on December 11. Official likes and upload covers were verified for 17 fan works discovered in AI Girls Weekly issue 7. ZerosZhang’s lightweight pet links to its pinned app icon, which matches the upstream file. [Like snapshot](content/research/2026-12-11/bilibili-cumulative-likes-ranks-1751-2389.json) · [Uploads and missing counts](content/research/2026-12-11/ranks-1751-2389-and-source-review.json) · [App icon provenance](content/research/2026-12-11/zeroszhang-upstream-app-icon.json)
 
 Rechecked previous ranks 1191–1750, updating 548 cumulative like counts and keeping 12 earlier observations. Hibernation links to its upload and cover. Dremig’s Codex v2 project includes the Whale Girl and Xuelong sheets and the record of Xuelong’s contribution. [Like snapshot](content/research/2026-12-11/bilibili-cumulative-likes-ranks-1191-1750.json) · [Upload review](content/research/2026-12-11/ranks-1191-1750-and-source-review.json) · [Pet sheets and provenance](content/research/2026-12-11/dremig-whale-xuelong-sprite-provenance.json)
 

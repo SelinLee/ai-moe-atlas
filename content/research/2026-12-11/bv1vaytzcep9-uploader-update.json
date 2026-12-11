@@ -1,0 +1,27 @@
+{
+  "url": "https://www.bilibili.com/video/BV1VaytzcEp9/",
+  "method": "isolated-headless-google-chrome",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1VaytzcEp9",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-11T05:44:53.103Z",
+  "metadata": {
+    "bvid": "BV1VaytzcEp9",
+    "title": "【AI合租B站号第1集】大肥鱼×Gemini娘吵翻机房：怎么把老板15粉小号干到1000粉？！【B站AI创造公开赛】",
+    "owner": {
+      "name": "mcocdaa",
+      "mid": 434173070
+    },
+    "pubdate": 1795516200,
+    "duration": 46
+  },
+  "sourceSha256": "5831b0e3b889ed7733918e6156e0f9c2cddc0717b88b892e9d246f758e15894f",
+  "descriptionSha256": "1e6d303d7200e6d7fcf0cfd806cd3e38bea1c1a1d60d11b5ab2f565bb5d43bfa",
+  "previousEvidence": {
+    "path": "content/research/2026-11-25/bv1vaytzcep9.json",
+    "sha256": "cef560a2334553002e8e70bdbcf1605c24740d19ae6baa9ea55516b27ce23eab",
+    "kind": "browser-metadata-extract"
+  },
+  "previousPublisher": "mcochaa",
+  "scope": "Official upload metadata and the account’s display name were checked by stable publisher ID."
+}

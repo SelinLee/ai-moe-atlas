@@ -54,7 +54,7 @@
 [AI GIRLS · 初见 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ ·《吉田的万圣节》](https://note.com/chatgpt_ysd/n/n43469edeace1) · [カワムラ · Gemini 的自主决定权](https://note.com/chatgpt_ysd/n/na1af2456310d)
 
 <!-- category-picks:animations -->
-**[🎬 动画与视频二创](#animations)** · 2412 条记录\
+**[🎬 动画与视频二创](#animations)** · 2429 条记录\
 [如果聊天窗口就是她的整个世界](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大肥鱼的合租日常 · 第二季 1–6 集合集](https://www.bilibili.com/video/BV14F1uzPEPH/) · [第十一夜 · 不情愿的龙](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
@@ -466,6 +466,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 | 10 | [大肥鱼：自由美利鲸](https://www.bilibili.com/video/BV1YdxR6CE79/) | 真誠最高 | [247,766](https://api.bilibili.com/x/web-interface/view?bvid=BV1YdxR6CE79) · 2026-12-11 12:21:56 |
 
 <!-- animation-ranking:end -->
+
+复查原榜第 1751–2389 名，629 条更新累计点赞，10 条沿用此前核验值。12 月 11 日已逐批核对原榜全部 2,389 条。《AI 娘周刊》第 7 期的 17 条二创已核对官方点赞和原封面。ZerosZhang 精简桌宠补上固定版项目图标，并核对与上游图标的文件一致性。 [点赞快照](content/research/2026-12-11/bilibili-cumulative-likes-ranks-1751-2389.json) · [投稿与缺数核验](content/research/2026-12-11/ranks-1751-2389-and-source-review.json) · [桌宠图标出处](content/research/2026-12-11/zeroszhang-upstream-app-icon.json)
 
 复查原榜第 1191–1750 名，548 条更新累计点赞，12 条沿用此前核验值。《冬眠》二创已收录原投稿和封面。Dremig 的 Codex v2 项目收录鲸鱼娘与雪珑两套精灵图，并附雪珑的贡献记录。 [点赞快照](content/research/2026-12-11/bilibili-cumulative-likes-ranks-1191-1750.json) · [投稿核验](content/research/2026-12-11/ranks-1191-1750-and-source-review.json) · [桌宠图集与出处](content/research/2026-12-11/dremig-whale-xuelong-sprite-provenance.json)
 

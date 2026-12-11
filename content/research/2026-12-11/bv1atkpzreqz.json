@@ -1,0 +1,38 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1atkpzrEQZ/",
+  "accessedAt": "2026-12-11T05:44:06.616Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1atkpzrEQZ",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1atkpzrEQZ",
+    "title": "大肥鱼：“鱼的速度是猫的七倍！”",
+    "owner": {
+      "name": "东洋雪莲",
+      "mid": 1060544882
+    },
+    "pubdate": 1796372860,
+    "duration": 96
+  },
+  "sourceSha256": "8b515c3e3aa660819d63cf5a15a63f7788e3c5edf874a64c5ed1cf430af4c8ca",
+  "descriptionSha256": "88e1d34b03ec68314e3d7d8ce42921719362a47d5eced2f1a0b4d8cad4ccc16d",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/858eb52f3d7006f68fd61bd8cda0f3d25cbcf7e8.jpg",
+    "observedAt": "2026-12-11T05:44:07.033Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 134335,
+    "sha256": "43df130d08007959b396e32a482a7688542b08d0f65f188bed8612814420729d"
+  },
+  "discovery": {
+    "page": "https://weekly.xn--pssy23gqgbz2d718b.com/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-007/#work-BV1atkpzrEQZ",
+    "observedAt": "2026-12-11T05:37:39.875Z",
+    "htmlSha256": "728499f182c1ee3cba33c890b5e083de78ca934ed30f0bb4ca8644e50e125a7f"
+  },
+  "scope": "Official video response confirms uploader, upload date and cumulative likes. The linked cover matches the declared image."
+}

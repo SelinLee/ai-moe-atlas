@@ -1,0 +1,44 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1A1k1ztEyJ/",
+  "accessedAt": "2026-12-11T05:44:27.303Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1A1k1ztEyJ",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1A1k1ztEyJ",
+    "title": "你那喜欢滑雪的朋友",
+    "owner": {
+      "name": "清出于蓝qcyl",
+      "mid": 1240949625
+    },
+    "pubdate": 1796309335,
+    "duration": 313
+  },
+  "sourceSha256": "32e2a25130265cb0ee458195eea42117c558077abf0d422339fbe13a40b5a0fa",
+  "descriptionSha256": "8eb1108fff71540a3278e0ecf4493d01aebc6cb43c5b5f113023779a6a1ea855",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/aa17233ec82804bc4112cfde3f6ac9a75cbe7ee4.jpg",
+    "observedAt": "2026-12-11T05:44:27.622Z",
+    "httpStatus": 200,
+    "width": 1280,
+    "height": 720,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 104928,
+    "sha256": "3603f8365c5c879ceb0015b90a7ab77fb64c0415d3ba08f22f91c72c2efa81ad"
+  },
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    }
+  ],
+  "discovery": {
+    "page": "https://weekly.xn--pssy23gqgbz2d718b.com/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-007/#work-BV1A1k1ztEyJ",
+    "observedAt": "2026-12-11T05:37:39.875Z",
+    "htmlSha256": "728499f182c1ee3cba33c890b5e083de78ca934ed30f0bb4ca8644e50e125a7f"
+  },
+  "scope": "Official video response confirms uploader, upload date and cumulative likes. The linked cover matches the declared image."
+}

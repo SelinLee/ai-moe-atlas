@@ -1,0 +1,44 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1aU1kzzEPU/",
+  "accessedAt": "2026-12-11T05:44:21.025Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1aU1kzzEPU",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1aU1kzzEPU",
+    "title": "你的Claude（划掉/不是大肥鱼）已到账请查收 【bilibilionly同人扶持计划】",
+    "owner": {
+      "name": "以尘动画",
+      "mid": 3537113752537503
+    },
+    "pubdate": 1796205923,
+    "duration": 32
+  },
+  "sourceSha256": "32811fb06f2a3b1bcf39d2e14a82e6dcd7a76311fecc3233ef77b0388a8fb29c",
+  "descriptionSha256": "28d977d376f3fb91e08193563395c2e35647e25d56c35ff962fc410f846458a6",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/3db84e5b9d30effd72d77b0a78545440d1aa5855.jpg",
+    "observedAt": "2026-12-11T05:44:21.343Z",
+    "httpStatus": 200,
+    "width": 1080,
+    "height": 607,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 53868,
+    "sha256": "eaafecb042fdfafb97974f8a134595702504d68191c3a7d7a7cf1242c2aee353"
+  },
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 257713,
+      "name": "我bilibilionly投了"
+    }
+  ],
+  "discovery": {
+    "page": "https://weekly.xn--pssy23gqgbz2d718b.com/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-007/#work-BV1aU1kzzEPU",
+    "observedAt": "2026-12-11T05:37:39.875Z",
+    "htmlSha256": "728499f182c1ee3cba33c890b5e083de78ca934ed30f0bb4ca8644e50e125a7f"
+  },
+  "scope": "Official video response confirms uploader, upload date and cumulative likes. The linked cover matches the declared image."
+}

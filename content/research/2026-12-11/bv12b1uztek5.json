@@ -1,0 +1,45 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV12B1uzTEk5/",
+  "accessedAt": "2026-12-11T05:43:51.357Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV12B1uzTEk5",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV12B1uzTEk5",
+    "title": "正在训练DeepSeek v4.1pro的梁文锋🐳🐳",
+    "owner": {
+      "name": "BCE-I_曲率炸鸡",
+      "mid": 126204715
+    },
+    "pubdate": 1795915800,
+    "duration": 77
+  },
+  "sourceSha256": "0e699958f84d99bdc1c03409171fecba84af9b55e8cbe61b906e1d99b18c218d",
+  "descriptionSha256": "8a05294d072403ad5d6bb2957671973afdb6eb121efe14c465c6f3da3adebd82",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/d25ffbf96058734b93f3af674ba1f53fa9fceedf.jpg",
+    "observedAt": "2026-12-11T05:43:54.531Z",
+    "httpStatus": 200,
+    "width": 1034,
+    "height": 581,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 111816,
+    "sha256": "cdb92e7dc779def1d37a427f60e7e1c4b139a89baf4adb01125c132ebea3fc86"
+  },
+  "linksInUploadDescription": [
+    {
+      "role": "source-video-credit",
+      "title": "不是唐嘉琦 · BV1MKWF6kER1",
+      "url": "https://www.bilibili.com/video/BV1MKWF6kER1/"
+    }
+  ],
+  "discovery": {
+    "page": "https://weekly.xn--pssy23gqgbz2d718b.com/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-007/#work-BV12B1uzTEk5",
+    "observedAt": "2026-12-11T05:37:39.875Z",
+    "htmlSha256": "728499f182c1ee3cba33c890b5e083de78ca934ed30f0bb4ca8644e50e125a7f"
+  },
+  "scope": "Official video response confirms uploader, upload date and cumulative likes. The linked cover matches the declared image."
+}

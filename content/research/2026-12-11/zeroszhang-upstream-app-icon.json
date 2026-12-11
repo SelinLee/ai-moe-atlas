@@ -1,0 +1,84 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "projects": [
+    {
+      "id": "zeroszhang-deepseek-desktop-lite",
+      "publication": "https://github.com/ZerosZhang/deepseek-pet/blob/9b708b64a300820c382d37967f05d3bf4c7e79f7/README.md",
+      "publisher": "ZerosZhang",
+      "document": {
+        "path": "scripts/build_onedir.ps1",
+        "url": "https://github.com/ZerosZhang/deepseek-pet/blob/9b708b64a300820c382d37967f05d3bf4c7e79f7/scripts/build_onedir.ps1",
+        "rawUrl": "https://raw.githubusercontent.com/ZerosZhang/deepseek-pet/9b708b64a300820c382d37967f05d3bf4c7e79f7/scripts/build_onedir.ps1",
+        "commit": "9b708b64a300820c382d37967f05d3bf4c7e79f7",
+        "httpStatus": 200,
+        "observedAt": "2026-12-11T05:38:14.658Z",
+        "bytes": 29837,
+        "sha256": "fafec59a5b036b83307d067d2310ebdcfef930c6d7960ab5ac6c1c57e70fefc6",
+        "gitBlob": "acc2074d09447e0501641dc4ffdb55762a3549e1",
+        "contentType": "text/plain; charset=utf-8"
+      },
+      "declaration": {
+        "line": 237,
+        "text": "--icon assets\\icon.ico `"
+      },
+      "image": {
+        "path": "assets/icon.ico",
+        "url": "https://github.com/ZerosZhang/deepseek-pet/blob/9b708b64a300820c382d37967f05d3bf4c7e79f7/assets/icon.ico",
+        "rawUrl": "https://raw.githubusercontent.com/ZerosZhang/deepseek-pet/9b708b64a300820c382d37967f05d3bf4c7e79f7/assets/icon.ico",
+        "commit": "9b708b64a300820c382d37967f05d3bf4c7e79f7",
+        "httpStatus": 200,
+        "observedAt": "2026-12-11T05:38:15.381Z",
+        "bytes": 419110,
+        "sha256": "6f12b92f3daa4a2790aefd0214f653ae27bc842797c4d7891dbdbcd4ec535deb",
+        "gitBlob": "3f35df50eeb188335addb9eadced31371ae64138",
+        "contentType": "image/vnd.microsoft.icon",
+        "width": 256,
+        "height": 256
+      },
+      "files": [
+        {
+          "path": "scripts/build_onedir.ps1",
+          "url": "https://github.com/ZerosZhang/deepseek-pet/blob/9b708b64a300820c382d37967f05d3bf4c7e79f7/scripts/build_onedir.ps1",
+          "rawUrl": "https://raw.githubusercontent.com/ZerosZhang/deepseek-pet/9b708b64a300820c382d37967f05d3bf4c7e79f7/scripts/build_onedir.ps1",
+          "commit": "9b708b64a300820c382d37967f05d3bf4c7e79f7",
+          "httpStatus": 200,
+          "observedAt": "2026-12-11T05:38:14.658Z",
+          "bytes": 29837,
+          "sha256": "fafec59a5b036b83307d067d2310ebdcfef930c6d7960ab5ac6c1c57e70fefc6",
+          "gitBlob": "acc2074d09447e0501641dc4ffdb55762a3549e1",
+          "contentType": "text/plain; charset=utf-8"
+        }
+      ],
+      "earlierEvidence": {
+        "path": "content/research/2026-11-26/zeroszhang-deepseek-desktop-lite.json",
+        "sha256": "68251a4cec29bbcad1c2d5a8e0edfac37d1574d508b19208d3a0aa05f98dfd2d",
+        "kind": "browser-metadata-extract"
+      },
+      "upstream": {
+        "publication": "https://github.com/MerZlin/dsh-pet-indesktop/blob/34d810b1eadd98d00e7cb9b3b51428a45b5bf03e/README.md",
+        "projectEvidence": {
+          "path": "content/research/2026-11-07/merzlin-dsh-pet-indesktop.json",
+          "sha256": "54ffeba4cf2aaa2245c5a8151bf4b3e91e79417b958ffa6c066572db068177fb",
+          "kind": "browser-metadata-extract"
+        },
+        "icon": {
+          "path": "assets/icon.ico",
+          "url": "https://github.com/MerZlin/dsh-pet-indesktop/blob/34d810b1eadd98d00e7cb9b3b51428a45b5bf03e/assets/icon.ico",
+          "rawUrl": "https://raw.githubusercontent.com/MerZlin/dsh-pet-indesktop/34d810b1eadd98d00e7cb9b3b51428a45b5bf03e/assets/icon.ico",
+          "commit": "34d810b1eadd98d00e7cb9b3b51428a45b5bf03e",
+          "httpStatus": 200,
+          "observedAt": "2026-12-11T05:38:15.419Z",
+          "bytes": 419110,
+          "sha256": "6f12b92f3daa4a2790aefd0214f653ae27bc842797c4d7891dbdbcd4ec535deb",
+          "gitBlob": "3f35df50eeb188335addb9eadced31371ae64138",
+          "contentType": "image/vnd.microsoft.icon",
+          "width": 256,
+          "height": 256
+        },
+        "byteIdentical": true
+      },
+      "terms": "The same repository-published application icon was verified in both projects. Artwork reuse terms for this file remain unconfirmed."
+    }
+  ]
+}
