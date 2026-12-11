@@ -1,0 +1,44 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Wx8F6nEMM/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-11T04:24:09.318Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Wx8F6nEMM",
+  "method": "isolated-headless-google-chrome",
+  "metadata": {
+    "bvid": "BV1Wx8F6nEMM",
+    "title": "DeepSeek大肥鱼涨价之后",
+    "owner": {
+      "name": "尹紫鹭幻想社",
+      "mid": 1008958826
+    },
+    "pubdate": 1787223600,
+    "duration": 81
+  },
+  "sourceSha256": "d8e88acf476027f75e46bf84938550564f6e8a2e4153db8a7ac1c26a9b680e42",
+  "descriptionSha256": "df51ecfc01ed1fb2e24ddea10417f6449f8ea8c73c91a7a7a1471266e42f6e7f",
+  "relations": [
+    {
+      "role": "credited-character-designer",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    },
+    {
+      "role": "credited-upstream-designer",
+      "title": "上善无形 · 鲸鱼娘",
+      "url": "https://www.bilibili.com/opus/1231977657712771073"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/8cde8670b3255fb92a3a9f6f5236fcecfd3f9610.jpg",
+    "observedAt": "2026-12-11T04:24:11.780Z",
+    "httpStatus": 200,
+    "width": 1059,
+    "height": 596,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 50166,
+    "sha256": "edf9030d8ca58d8424b365360006e59653ea55c00b57149ba94d440d19178d62"
+  },
+  "scope": "Official upload metadata, cumulative likes and uploaded cover. Artwork and audio permissions are work-specific."
+}

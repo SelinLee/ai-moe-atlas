@@ -1,0 +1,39 @@
+{
+  "url": "https://www.bilibili.com/video/BV1yokhzXEdz/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-11T04:24:05.684Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yokhzXEdz",
+  "method": "isolated-headless-google-chrome",
+  "metadata": {
+    "bvid": "BV1yokhzXEdz",
+    "title": "【AI娘在大学】5~8集合集篇",
+    "owner": {
+      "name": "互联网即现实",
+      "mid": 11647303
+    },
+    "pubdate": 1796451621,
+    "duration": 371
+  },
+  "sourceSha256": "435442607f4232bf395e62de185b05b5c0ce41b8fa0532ab9af074bd2d52f84d",
+  "descriptionSha256": "a645f53fe20c7faf6b5c2b04ac7afb7ebe68a3bf5206e6d841e372250c240655",
+  "relations": [
+    {
+      "role": "credited-character-designer",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/035e965b19077705d04ef389af061082322c2a82.jpg",
+    "observedAt": "2026-12-11T04:24:07.586Z",
+    "httpStatus": 200,
+    "width": 1672,
+    "height": 940,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 360682,
+    "sha256": "8b968be784358afd7c56964e02c662feaf31a625a76d5b3df6c7870e1c9f9b7a"
+  },
+  "scope": "Official upload metadata, cumulative likes and uploaded cover. Artwork and audio permissions are work-specific."
+}
