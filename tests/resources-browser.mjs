@@ -53,8 +53,41 @@ try{
  for(const lang of ['zh','en','ja']){
   const response=await page.goto(`${origin}/${lang}/`,{waitUntil:'networkidle'});assert.equal(response.status(),200);
   assert.equal(await page.locator('[data-category-link]').count(),10);
-  const leaderboard=await page.locator('.portal-chart ol a').evaluateAll(links=>links.map(a=>a.href));
-  assert.deepEqual(leaderboard,ranked.slice(0,5).map(r=>r.url));
+  const chart=page.locator('.portal-chart');
+  const shuffle=chart.getByRole('button',{name:{zh:'换一批',en:'Shuffle',ja:'入れ替え'}[lang]});
+  assert.ok(await shuffle.isVisible());
+  assert.equal(await chart.locator('.feed-heading a').evaluate(a=>a.href),`${origin}/${lang}/collection/?category=animation&sort=likes`);
+  const shelves=await page.locator('.home-channels .directory-entry').evaluateAll(links=>links.map(a=>a.href));
+  const seen=new Set(shelves);
+  const compact=new Intl.NumberFormat(lang,{notation:'compact',maximumFractionDigits:1});
+  for(let draw=0;draw<3;draw++){
+   if(draw)await shuffle.click();
+   const entries=await chart.locator('li').evaluateAll(items=>items.map(item=>({
+    place:item.value,rank:item.querySelector('.chart-number').textContent,href:item.querySelector('a').href,
+    title:item.querySelector('strong').textContent,count:item.querySelector('.chart-count').textContent,
+    tooltip:item.querySelector('.chart-count').title,
+   })));
+   assert.equal(entries.length,5);
+   const times=[];
+   for(const [i,entry] of entries.entries()){
+    assert.ok(!seen.has(entry.href),'Chart entries should be new across shelves and draws');
+    seen.add(entry.href);
+    assert.ok(!i||entry.place>entries[i-1].place);
+    const video=ranked[entry.place-1];
+    assert.equal(entry.href,video.url);
+    assert.equal(entry.rank,String(entry.place).padStart(2,'0'));
+    assert.equal(entry.title,video.title[lang]);
+    assert.equal(entry.count,compact.format(video.likes.count));
+    assert.ok(entry.tooltip.endsWith(beijingTime.format(new Date(video.likes.observedAt))+' UTC+8'));
+    times.push(Date.parse(video.likes.observedAt));
+   }
+   const period=new Intl.DateTimeFormat(lang,{timeZone:'Asia/Shanghai',dateStyle:'short'}).formatRange(Math.min(...times),Math.max(...times));
+   assert.ok((await chart.locator('p').textContent()).endsWith(period));
+  }
+  await page.route('**/home/*.json',route=>route.fulfill({status:503,body:''}),{times:1});
+  await page.reload({waitUntil:'networkidle'});
+  assert.ok(await shuffle.isHidden());
+  assert.deepEqual(await chart.locator('ol a').evaluateAll(links=>links.map(a=>a.href)),ranked.slice(0,5).map(r=>r.url));
   async function openCategory(key){
     await page.locator(`[data-category-link="${key}"]`).click();
     await page.waitForFunction(c=>document.querySelector('.directory-sidebar [aria-current="true"]')?.dataset.scope===c,key);

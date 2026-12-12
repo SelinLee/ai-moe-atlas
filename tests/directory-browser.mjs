@@ -61,8 +61,11 @@ try {
     assert.notEqual(light, dark);
     await theme.selectOption('light');
     assert.equal(await surface(), light);
+    const chartLinks = () => page.locator('.portal-chart ol a').evaluateAll(links => links.map(a => a.href));
     const firstDraw = await drawShelves('0');
+    const firstChart = await chartLinks();
     const secondDraw = await drawShelves('0.999999');
+    assert.notDeepEqual(await chartLinks(), firstChart, 'Reload should draw a new animation chart sample');
     const samePicks = (left, right) => left.length === right.length && left.every(url => right.includes(url));
     let extraDraw;
     if (Object.entries(secondDraw).some(([shelf, links]) =>

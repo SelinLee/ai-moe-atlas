@@ -3,7 +3,7 @@ import Icon from './Icon.astro';
 import HomeChannels from './HomeChannels.astro';
 import ResourceCategories from './ResourceCategories.astro';
 import { directoryIndex } from '../lib/directory';
-import { rankedAnimations, beijingTime } from '../lib/resources';
+import { formatChart, isRanked } from '../lib/home-chart';
 import { portalText } from '../lib/portal-text';
 import { path } from '../lib/paths';
 import { characters } from '../lib/data';
@@ -18,11 +18,7 @@ const spotlights = ['deep-whale-maid', 'metsh-claude-task-mascot', 'deep-whale-o
   const c = characters.find(character => character.id === id);
   return c?.preview && canUse(id, 'featured') ? [{ character: c, copy: s.features[i], theme: ['tide','amber','orchid'][i] }] : [];
 });
-const chart = rankedAnimations.slice(0, 5);
-const observed = chart.map(r => new Date(r.likes!.observedAt)).sort((a,b) => a.valueOf()-b.valueOf());
-const dates = new Intl.DateTimeFormat(lang, {timeZone:'Asia/Shanghai', year:'numeric', month:'short', day:'numeric'});
-const chartDates = observed.length ? dates.formatRange(observed[0], observed[observed.length-1]) : '';
-const number = new Intl.NumberFormat(lang, { notation: 'compact', maximumFractionDigits: 1 });
+const chart = formatChart(rows.filter(isRanked).filter(row => row.ranking.place <= 5), lang, s.likes);
 ---
 <ResourceCategories lang={lang}/>
 <div class="portal-feed">
@@ -45,12 +41,18 @@ const number = new Intl.NumberFormat(lang, { notation: 'compact', maximumFractio
     </div>}
   </section>}
   <section class="portal-chart" aria-labelledby="chart-title">
-    <div class="feed-heading"><h2 id="chart-title"><Icon name="flame" size={24}/>{s.ranking}</h2><a href={directory+'?category=animation&sort=likes'}>{s.fullRanking}<Icon name="right" size={13}/></a></div>
-    <p>{s.snapshot} · {chartDates}</p>
-    <ol>{chart.map((r,i) => <li><a href={r.url} target="_blank" rel="noopener noreferrer" title={r.title[lang]}>
-      <span class="chart-number" aria-hidden="true">{String(i+1).padStart(2,'0')}</span>
-      <strong>{r.title[lang]}</strong>
-      <span class="chart-count" aria-label={`${r.likes!.count.toLocaleString(lang)} ${s.likes}`} title={`${r.likes!.count.toLocaleString(lang)} ${s.likes} · ${beijingTime.format(new Date(r.likes!.observedAt))} UTC+8`}><Icon name="heart" size={12}/>{number.format(r.likes!.count)}</span>
+    <div class="feed-heading">
+      <h2 id="chart-title"><Icon name="flame" size={24}/>{s.ranking}</h2>
+      <button type="button" class="chart-shuffle" hidden aria-controls="chart-list" aria-label={s.shuffle} title={s.shuffle}>
+        <Icon name="shuffle" size={16}/><span>{s.shuffle}</span>
+      </button>
+      <a href={directory+'?category=animation&sort=likes'}>{s.fullRanking}<Icon name="right" size={13}/></a>
+    </div>
+    <p data-sample={s.chartSample}>{s.snapshot} · {chart.period}</p>
+    <ol id="chart-list" aria-live="polite" aria-atomic="true">{chart.entries.map(r => <li value={r.place}><a href={r.sourceHref} target="_blank" rel="noopener noreferrer" title={r.title}>
+      <span class="chart-number">{r.rank}</span>
+      <strong>{r.title}</strong>
+      <span class="chart-count" aria-label={r.label} title={r.tooltip}><Icon name="heart" size={12}/><span>{r.count}</span></span>
     </a></li>)}</ol>
   </section>
 </div>

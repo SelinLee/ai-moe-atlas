@@ -1,10 +1,13 @@
 export function readFilters(search, models) {
   const p = new URLSearchParams(search);
+  const model = p.get('model') ?? 'all';
+  const style = p.get('style') ?? 'all';
+  const kind = p.get('kind') ?? 'all';
   return {
     q: (p.get('q') ?? '').slice(0, 200),
-    model: models.includes(p.get('model')) ? p.get('model') : 'all',
-    style: ['anime', 'pixel', 'mascot'].includes(p.get('style')) ? p.get('style') : 'all',
-    kind: ['collected', 'reference'].includes(p.get('kind')) ? p.get('kind') : 'all',
+    model: models.includes(model) ? model : 'all',
+    style: ['anime', 'pixel', 'mascot'].includes(style) ? style : 'all',
+    kind: ['collected', 'reference'].includes(kind) ? kind : 'all',
   };
 }
 export function filterURL(href, state) {

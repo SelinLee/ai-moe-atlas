@@ -26,4 +26,5 @@ test('filter links validate values, bound text and preserve unrelated campaign p
   assert.equal(readFilters('?q='+ 'x'.repeat(500),[]).q.length,200);
   const clear=filterURL(u.href,{q:'',model:'all',kind:'all',style:'all'});
   assert.equal(clear.search,'?utm_source=demo');
+  assert.deepEqual(readFilters(clear.search,['deepseek']),{q:'',model:'all',kind:'all',style:'all'});
 });
