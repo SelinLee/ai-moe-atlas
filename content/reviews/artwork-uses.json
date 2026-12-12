@@ -7271,6 +7271,149 @@
     }
   },
   {
+    "characterId": "fuh-gemma-dual-forms",
+    "reviewedAt": "2026-12-13",
+    "reviewBasis": "Noncommercial, attributed full-image use of the two standard-form portraits and the matching turnaround sheets listed in the Gemma setting. The author specifies CC BY-NC-SA 4.0 and discloses use of generative models. Original signatures and backgrounds retained. No product mark is distributed separately and no trademark rights or endorsement are claimed.",
+    "artworks": [
+      {
+        "assetId": "fantasy-portrait",
+        "sha256": "75675f1e1a3b10f51e447b0ba3472e13577c4fed2500e2daf4e486cd761659ea"
+      },
+      {
+        "assetId": "tech-portrait",
+        "sha256": "31545d8af347eb92d842b3b45bf7fed7bff6cec4a77cc95160b96a2c082ba3c0"
+      },
+      {
+        "assetId": "fantasy-turnaround",
+        "sha256": "c224c189d47dd1fe266d3c4a4092e0366454e942842c06d2d6e7490f1d46c2f7"
+      },
+      {
+        "assetId": "tech-turnaround",
+        "sha256": "35c39f3757a8254dece03023057f02c4f15c843f55a19cb05ec8223bc8bfe4b1"
+      }
+    ],
+    "evidence": [
+      {
+        "sourceUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/f4bd62201399ff9817554134c397e7df84e7eb1f/%E8%A7%92%E8%89%B2/gemma/%E8%AE%BE%E5%AE%9A.md",
+        "localPath": "collected/fuh-gemma-dual-forms/evidence/设定.md.txt",
+        "sha256": "31d33510cb06716df45bc4b786c619d899becb6d08e8d5965ffcd132ff5e4f2f"
+      },
+      {
+        "sourceUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/f4bd62201399ff9817554134c397e7df84e7eb1f/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md",
+        "localPath": "collected/fuh-gemma-dual-forms/evidence/版权与授权.md.txt",
+        "sha256": "50b17ef47d1ffb316624abc5b8972314281dad431631f89b1bcf00ec91d580eb"
+      },
+      {
+        "sourceUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/f4bd62201399ff9817554134c397e7df84e7eb1f/LICENSE",
+        "localPath": "collected/fuh-gemma-dual-forms/evidence/LICENSE.txt",
+        "sha256": "600ca4e25fe11762b75a97e714707fab48bb778374e92d24c6ca068791661c11"
+      },
+      {
+        "sourceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/f4bd62201399ff9817554134c397e7df84e7eb1f/%E8%A7%92%E8%89%B2/gemma/%E8%AE%BE%E5%AE%9A.md",
+        "localPath": "collected/fuh-gemma-dual-forms/evidence/source-statement-1.json",
+        "sha256": "e6eec943e0cfc929da4a2020fea9f4e32cab773c4c00968a849ccdbcc9153785"
+      },
+      {
+        "sourceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/f4bd62201399ff9817554134c397e7df84e7eb1f/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md",
+        "localPath": "collected/fuh-gemma-dual-forms/evidence/source-statement-2.json",
+        "sha256": "c66bed1b0d983436435ffa0f7db05b199de8115e5681025cc117bde929fc0dd4"
+      },
+      {
+        "sourceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/f4bd62201399ff9817554134c397e7df84e7eb1f/LICENSE",
+        "localPath": "collected/fuh-gemma-dual-forms/evidence/source-statement-3.json",
+        "sha256": "8b7301a9a6ec3a45f1777237a151cdba635074d459f78d806abbaa873328d5ce"
+      },
+      {
+        "sourceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/f4bd62201399ff9817554134c397e7df84e7eb1f/%E8%A7%92%E8%89%B2/gemma/%E8%AE%BE%E5%AE%9A.md",
+        "localPath": "collected/fuh-gemma-dual-forms/evidence/source-statement-4.json",
+        "sha256": "b14abda1c7c095b8c775cdd20d437b028d6fa160a654cda85427fdc389c44dd4"
+      }
+    ],
+    "evidenceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/f4bd62201399ff9817554134c397e7df84e7eb1f/%E8%A7%92%E8%89%B2/gemma/%E8%AE%BE%E5%AE%9A.md",
+    "attribution": [
+      {
+        "name": "甶丶",
+        "url": "https://www.pixiv.net/users/72492206",
+        "role": "original-character",
+        "publication": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/f4bd62201399ff9817554134c397e7df84e7eb1f/%E8%A7%92%E8%89%B2/gemma/%E8%AE%BE%E5%AE%9A.md"
+      }
+    ],
+    "uses": {
+      "featured": {
+        "decision": "allowed",
+        "reviewedAt": "2026-12-12",
+        "conditions": {
+          "zh": "这四张 PNG 由 @甶丶（Pixiv 72492206）以 CC BY-NC-SA 4.0 发布，仅供非商业使用。请保留作者署名、水印、仓库与许可链接，注明改动，改编作品以相同许可共享。本站仅等比缩放、留边和转换格式。Gemma 的图标和名称涉及的权利须另行核对。",
+          "en": "These four PNGs by @甶丶 (Pixiv 72492206) are available for noncommercial use under CC BY-NC-SA 4.0. Retain the credit, watermark, repository and license links. Indicate changes and share adaptations under the same license. The atlas only resizes, pads and converts formats. Check rights to Gemma product marks and names separately.",
+          "ja": "@甶丶（Pixiv 72492206）が CC BY-NC-SA 4.0 で公開した PNG 4点です。非営利利用に限り、作者名・透かし・リポジトリとライセンスへのリンクを保持してください。変更を明記し、改変作品は同じ条件で共有してください。図鑑では等比縮小、余白の追加、形式変換のみ行いました。Gemma のロゴや名称の利用条件は別途ご確認ください。"
+        }
+      },
+      "social-cover": {
+        "decision": "unconfirmed",
+        "reviewedAt": "2026-12-12",
+        "conditions": {
+          "zh": "四张原图适用 CC BY-NC-SA 4.0。与其他素材合成时，须另核署名、非商业和相同方式共享条件是否兼容。",
+          "en": "The four originals use CC BY-NC-SA 4.0. Check credit, noncommercial use and ShareAlike compatibility before combining them with other assets.",
+          "ja": "原画4点は CC BY-NC-SA 4.0 です。他の素材との合成には、表示・非営利・継承条件の両立を別途確認してください。"
+        }
+      },
+      "avatar-canvas": {
+        "decision": "allowed",
+        "reviewedAt": "2026-12-12",
+        "conditions": {
+          "zh": "这四张 PNG 由 @甶丶（Pixiv 72492206）以 CC BY-NC-SA 4.0 发布，仅供非商业使用。请保留作者署名、水印、仓库与许可链接，注明改动，改编作品以相同许可共享。本站仅等比缩放、留边和转换格式。Gemma 的图标和名称涉及的权利须另行核对。",
+          "en": "These four PNGs by @甶丶 (Pixiv 72492206) are available for noncommercial use under CC BY-NC-SA 4.0. Retain the credit, watermark, repository and license links. Indicate changes and share adaptations under the same license. The atlas only resizes, pads and converts formats. Check rights to Gemma product marks and names separately.",
+          "ja": "@甶丶（Pixiv 72492206）が CC BY-NC-SA 4.0 で公開した PNG 4点です。非営利利用に限り、作者名・透かし・リポジトリとライセンスへのリンクを保持してください。変更を明記し、改変作品は同じ条件で共有してください。図鑑では等比縮小、余白の追加、形式変換のみ行いました。Gemma のロゴや名称の利用条件は別途ご確認ください。"
+        }
+      },
+      "full-portrait": {
+        "decision": "allowed",
+        "reviewedAt": "2026-12-12",
+        "conditions": {
+          "zh": "这四张 PNG 由 @甶丶（Pixiv 72492206）以 CC BY-NC-SA 4.0 发布，仅供非商业使用。请保留作者署名、水印、仓库与许可链接，注明改动，改编作品以相同许可共享。本站仅等比缩放、留边和转换格式。Gemma 的图标和名称涉及的权利须另行核对。",
+          "en": "These four PNGs by @甶丶 (Pixiv 72492206) are available for noncommercial use under CC BY-NC-SA 4.0. Retain the credit, watermark, repository and license links. Indicate changes and share adaptations under the same license. The atlas only resizes, pads and converts formats. Check rights to Gemma product marks and names separately.",
+          "ja": "@甶丶（Pixiv 72492206）が CC BY-NC-SA 4.0 で公開した PNG 4点です。非営利利用に限り、作者名・透かし・リポジトリとライセンスへのリンクを保持してください。変更を明記し、改変作品は同じ条件で共有してください。図鑑では等比縮小、余白の追加、形式変換のみ行いました。Gemma のロゴや名称の利用条件は別途ご確認ください。"
+        }
+      },
+      "technical-canvas": {
+        "decision": "allowed",
+        "reviewedAt": "2026-12-12",
+        "conditions": {
+          "zh": "这四张 PNG 由 @甶丶（Pixiv 72492206）以 CC BY-NC-SA 4.0 发布，仅供非商业使用。请保留作者署名、水印、仓库与许可链接，注明改动，改编作品以相同许可共享。本站仅等比缩放、留边和转换格式。Gemma 的图标和名称涉及的权利须另行核对。",
+          "en": "These four PNGs by @甶丶 (Pixiv 72492206) are available for noncommercial use under CC BY-NC-SA 4.0. Retain the credit, watermark, repository and license links. Indicate changes and share adaptations under the same license. The atlas only resizes, pads and converts formats. Check rights to Gemma product marks and names separately.",
+          "ja": "@甶丶（Pixiv 72492206）が CC BY-NC-SA 4.0 で公開した PNG 4点です。非営利利用に限り、作者名・透かし・リポジトリとライセンスへのリンクを保持してください。変更を明記し、改変作品は同じ条件で共有してください。図鑑では等比縮小、余白の追加、形式変換のみ行いました。Gemma のロゴや名称の利用条件は別途ご確認ください。"
+        }
+      },
+      "intro-card": {
+        "decision": "unconfirmed",
+        "reviewedAt": "2026-12-12",
+        "conditions": {
+          "zh": "四张原图适用 CC BY-NC-SA 4.0。与其他素材合成时，须另核署名、非商业和相同方式共享条件是否兼容。",
+          "en": "The four originals use CC BY-NC-SA 4.0. Check credit, noncommercial use and ShareAlike compatibility before combining them with other assets.",
+          "ja": "原画4点は CC BY-NC-SA 4.0 です。他の素材との合成には、表示・非営利・継承条件の両立を別途確認してください。"
+        }
+      },
+      "lineup-card": {
+        "decision": "unconfirmed",
+        "reviewedAt": "2026-12-12",
+        "conditions": {
+          "zh": "四张原图适用 CC BY-NC-SA 4.0。与其他素材合成时，须另核署名、非商业和相同方式共享条件是否兼容。",
+          "en": "The four originals use CC BY-NC-SA 4.0. Check credit, noncommercial use and ShareAlike compatibility before combining them with other assets.",
+          "ja": "原画4点は CC BY-NC-SA 4.0 です。他の素材との合成には、表示・非営利・継承条件の両立を別途確認してください。"
+        }
+      },
+      "readme-demo": {
+        "decision": "allowed",
+        "reviewedAt": "2026-12-12",
+        "conditions": {
+          "zh": "这四张 PNG 由 @甶丶（Pixiv 72492206）以 CC BY-NC-SA 4.0 发布，仅供非商业使用。请保留作者署名、水印、仓库与许可链接，注明改动，改编作品以相同许可共享。本站仅等比缩放、留边和转换格式。Gemma 的图标和名称涉及的权利须另行核对。",
+          "en": "These four PNGs by @甶丶 (Pixiv 72492206) are available for noncommercial use under CC BY-NC-SA 4.0. Retain the credit, watermark, repository and license links. Indicate changes and share adaptations under the same license. The atlas only resizes, pads and converts formats. Check rights to Gemma product marks and names separately.",
+          "ja": "@甶丶（Pixiv 72492206）が CC BY-NC-SA 4.0 で公開した PNG 4点です。非営利利用に限り、作者名・透かし・リポジトリとライセンスへのリンクを保持してください。変更を明記し、改変作品は同じ条件で共有してください。図鑑では等比縮小、余白の追加、形式変換のみ行いました。Gemma のロゴや名称の利用条件は別途ご確認ください。"
+        }
+      }
+    }
+  },
+  {
     "characterId": "larcgpt-gpt-oss",
     "reviewedAt": "2026-11-25",
     "reviewBasis": "Creator-published upstream AI-generated picture, pinned Git blob and SHA-256 verified; artwork-specific reuse unconfirmed.",
@@ -9061,82 +9204,143 @@
   },
   {
     "characterId": "fuh-workbuddy-dual-forms",
-    "reviewedAt": "2026-11-27",
-    "reviewBasis": "Pinned creator setting names the artist, license, visual designs and referenced brand elements. Thirteen original files were retained privately and checked against Git blob and SHA-256.",
-    "artworks": [],
-    "evidence": [],
-    "evidenceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md",
+    "reviewedAt": "2026-12-13",
+    "reviewBasis": "Noncommercial, attributed full-image use of the two standard-form portraits and the matching turnaround sheets listed in the WorkBuddy setting. The author specifies CC BY-NC-SA 4.0 and discloses use of generative models. Original signatures and backgrounds retained. No product mark is distributed separately and no trademark rights or endorsement are claimed.",
+    "artworks": [
+      {
+        "assetId": "fantasy-portrait",
+        "sha256": "34c51ac8fb54e1b47de8c5212f9ca84b617f22ba67d10c3aa1d2bc575732cbfd"
+      },
+      {
+        "assetId": "tech-portrait",
+        "sha256": "703f8221ce797ed9c1eb17bb4b454d527146b5948ca9825ffd925d4822b772d9"
+      },
+      {
+        "assetId": "fantasy-turnaround",
+        "sha256": "8f6c696a4f3a621ec99f08b30759dbec5dd780c62f790f4eb26ec68e68b814d6"
+      },
+      {
+        "assetId": "tech-turnaround",
+        "sha256": "39c3b474c3f655b83e75f361305a718c3393cd3d53902a17c5937613b23107ab"
+      }
+    ],
+    "evidence": [
+      {
+        "sourceUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/f4bd62201399ff9817554134c397e7df84e7eb1f/%E8%A7%92%E8%89%B2/workbuddy/%E8%AE%BE%E5%AE%9A.md",
+        "localPath": "collected/fuh-workbuddy-dual-forms/evidence/设定.md.txt",
+        "sha256": "ddc20f895409c40655e81effc0bc08a90be5827466aa975e3fb9da4652532696"
+      },
+      {
+        "sourceUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/f4bd62201399ff9817554134c397e7df84e7eb1f/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md",
+        "localPath": "collected/fuh-workbuddy-dual-forms/evidence/版权与授权.md.txt",
+        "sha256": "50b17ef47d1ffb316624abc5b8972314281dad431631f89b1bcf00ec91d580eb"
+      },
+      {
+        "sourceUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/f4bd62201399ff9817554134c397e7df84e7eb1f/LICENSE",
+        "localPath": "collected/fuh-workbuddy-dual-forms/evidence/LICENSE.txt",
+        "sha256": "600ca4e25fe11762b75a97e714707fab48bb778374e92d24c6ca068791661c11"
+      },
+      {
+        "sourceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/f4bd62201399ff9817554134c397e7df84e7eb1f/%E8%A7%92%E8%89%B2/workbuddy/%E8%AE%BE%E5%AE%9A.md",
+        "localPath": "collected/fuh-workbuddy-dual-forms/evidence/source-statement-1.json",
+        "sha256": "e5240a8be35b4ac9872bf55156fe444a8ae05982d7fb91a60b401e85f99c7104"
+      },
+      {
+        "sourceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/f4bd62201399ff9817554134c397e7df84e7eb1f/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md",
+        "localPath": "collected/fuh-workbuddy-dual-forms/evidence/source-statement-2.json",
+        "sha256": "c66bed1b0d983436435ffa0f7db05b199de8115e5681025cc117bde929fc0dd4"
+      },
+      {
+        "sourceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/f4bd62201399ff9817554134c397e7df84e7eb1f/LICENSE",
+        "localPath": "collected/fuh-workbuddy-dual-forms/evidence/source-statement-3.json",
+        "sha256": "8b7301a9a6ec3a45f1777237a151cdba635074d459f78d806abbaa873328d5ce"
+      },
+      {
+        "sourceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/f4bd62201399ff9817554134c397e7df84e7eb1f/%E8%A7%92%E8%89%B2/workbuddy/%E8%AE%BE%E5%AE%9A.md",
+        "localPath": "collected/fuh-workbuddy-dual-forms/evidence/source-statement-4.json",
+        "sha256": "b9cc8fb661724ac27b79d07aeb3b60d28ad99c4e66e7fbeca1025fbf5346b152"
+      }
+    ],
+    "evidenceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/f4bd62201399ff9817554134c397e7df84e7eb1f/%E8%A7%92%E8%89%B2/workbuddy/%E8%AE%BE%E5%AE%9A.md",
     "attribution": [
       {
         "name": "甶丶",
-        "url": "https://space.bilibili.com/1758596086",
+        "url": "https://www.pixiv.net/users/72492206",
         "role": "original-character",
         "publication": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/workbuddy/%E8%AE%BE%E5%AE%9A.md"
       }
     ],
     "uses": {
       "featured": {
-        "decision": "unconfirmed",
+        "decision": "allowed",
+        "reviewedAt": "2026-12-12",
         "conditions": {
-          "zh": "作者注明该版本的角色设计和立绘采用 CC BY-NC-SA 4.0。设定引用 WorkBuddy 桌面图标的元素。 图鉴提供作者原作入口。",
-          "en": "The creator labels this version’s character design and artwork CC BY-NC-SA 4.0. The design incorporates elements from the WorkBuddy desktop icon. The atlas links the creator’s release.",
-          "ja": "この版のキャラクターデザインと立ち絵は CC BY-NC-SA 4.0 と作者が明記。設定には WorkBuddy デスクトップアイコンの要素を使用。 図鑑は作者の原公開先にリンクします。"
+          "zh": "这四张 PNG 由 @甶丶（Pixiv 72492206）以 CC BY-NC-SA 4.0 发布，仅供非商业使用。请保留作者署名、水印、仓库与许可链接，注明改动，改编作品以相同许可共享。本站仅等比缩放、留边和转换格式。WorkBuddy 的图标和名称涉及的权利须另行核对。",
+          "en": "These four PNGs by @甶丶 (Pixiv 72492206) are available for noncommercial use under CC BY-NC-SA 4.0. Retain the credit, watermark, repository and license links. Indicate changes and share adaptations under the same license. The atlas only resizes, pads and converts formats. Check rights to WorkBuddy product marks and names separately.",
+          "ja": "@甶丶（Pixiv 72492206）が CC BY-NC-SA 4.0 で公開した PNG 4点です。非営利利用に限り、作者名・透かし・リポジトリとライセンスへのリンクを保持してください。変更を明記し、改変作品は同じ条件で共有してください。図鑑では等比縮小、余白の追加、形式変換のみ行いました。WorkBuddy のロゴや名称の利用条件は別途ご確認ください。"
         }
       },
       "social-cover": {
         "decision": "unconfirmed",
+        "reviewedAt": "2026-12-12",
         "conditions": {
-          "zh": "作者注明该版本的角色设计和立绘采用 CC BY-NC-SA 4.0。设定引用 WorkBuddy 桌面图标的元素。 图鉴提供作者原作入口。",
-          "en": "The creator labels this version’s character design and artwork CC BY-NC-SA 4.0. The design incorporates elements from the WorkBuddy desktop icon. The atlas links the creator’s release.",
-          "ja": "この版のキャラクターデザインと立ち絵は CC BY-NC-SA 4.0 と作者が明記。設定には WorkBuddy デスクトップアイコンの要素を使用。 図鑑は作者の原公開先にリンクします。"
+          "zh": "四张原图适用 CC BY-NC-SA 4.0。与其他素材合成时，须另核署名、非商业和相同方式共享条件是否兼容。",
+          "en": "The four originals use CC BY-NC-SA 4.0. Check credit, noncommercial use and ShareAlike compatibility before combining them with other assets.",
+          "ja": "原画4点は CC BY-NC-SA 4.0 です。他の素材との合成には、表示・非営利・継承条件の両立を別途確認してください。"
         }
       },
       "avatar-canvas": {
-        "decision": "unconfirmed",
+        "decision": "allowed",
+        "reviewedAt": "2026-12-12",
         "conditions": {
-          "zh": "作者注明该版本的角色设计和立绘采用 CC BY-NC-SA 4.0。设定引用 WorkBuddy 桌面图标的元素。 图鉴提供作者原作入口。",
-          "en": "The creator labels this version’s character design and artwork CC BY-NC-SA 4.0. The design incorporates elements from the WorkBuddy desktop icon. The atlas links the creator’s release.",
-          "ja": "この版のキャラクターデザインと立ち絵は CC BY-NC-SA 4.0 と作者が明記。設定には WorkBuddy デスクトップアイコンの要素を使用。 図鑑は作者の原公開先にリンクします。"
+          "zh": "这四张 PNG 由 @甶丶（Pixiv 72492206）以 CC BY-NC-SA 4.0 发布，仅供非商业使用。请保留作者署名、水印、仓库与许可链接，注明改动，改编作品以相同许可共享。本站仅等比缩放、留边和转换格式。WorkBuddy 的图标和名称涉及的权利须另行核对。",
+          "en": "These four PNGs by @甶丶 (Pixiv 72492206) are available for noncommercial use under CC BY-NC-SA 4.0. Retain the credit, watermark, repository and license links. Indicate changes and share adaptations under the same license. The atlas only resizes, pads and converts formats. Check rights to WorkBuddy product marks and names separately.",
+          "ja": "@甶丶（Pixiv 72492206）が CC BY-NC-SA 4.0 で公開した PNG 4点です。非営利利用に限り、作者名・透かし・リポジトリとライセンスへのリンクを保持してください。変更を明記し、改変作品は同じ条件で共有してください。図鑑では等比縮小、余白の追加、形式変換のみ行いました。WorkBuddy のロゴや名称の利用条件は別途ご確認ください。"
         }
       },
       "full-portrait": {
-        "decision": "unconfirmed",
+        "decision": "allowed",
+        "reviewedAt": "2026-12-12",
         "conditions": {
-          "zh": "作者注明该版本的角色设计和立绘采用 CC BY-NC-SA 4.0。设定引用 WorkBuddy 桌面图标的元素。 图鉴提供作者原作入口。",
-          "en": "The creator labels this version’s character design and artwork CC BY-NC-SA 4.0. The design incorporates elements from the WorkBuddy desktop icon. The atlas links the creator’s release.",
-          "ja": "この版のキャラクターデザインと立ち絵は CC BY-NC-SA 4.0 と作者が明記。設定には WorkBuddy デスクトップアイコンの要素を使用。 図鑑は作者の原公開先にリンクします。"
+          "zh": "这四张 PNG 由 @甶丶（Pixiv 72492206）以 CC BY-NC-SA 4.0 发布，仅供非商业使用。请保留作者署名、水印、仓库与许可链接，注明改动，改编作品以相同许可共享。本站仅等比缩放、留边和转换格式。WorkBuddy 的图标和名称涉及的权利须另行核对。",
+          "en": "These four PNGs by @甶丶 (Pixiv 72492206) are available for noncommercial use under CC BY-NC-SA 4.0. Retain the credit, watermark, repository and license links. Indicate changes and share adaptations under the same license. The atlas only resizes, pads and converts formats. Check rights to WorkBuddy product marks and names separately.",
+          "ja": "@甶丶（Pixiv 72492206）が CC BY-NC-SA 4.0 で公開した PNG 4点です。非営利利用に限り、作者名・透かし・リポジトリとライセンスへのリンクを保持してください。変更を明記し、改変作品は同じ条件で共有してください。図鑑では等比縮小、余白の追加、形式変換のみ行いました。WorkBuddy のロゴや名称の利用条件は別途ご確認ください。"
+        }
+      },
+      "technical-canvas": {
+        "decision": "allowed",
+        "reviewedAt": "2026-12-12",
+        "conditions": {
+          "zh": "这四张 PNG 由 @甶丶（Pixiv 72492206）以 CC BY-NC-SA 4.0 发布，仅供非商业使用。请保留作者署名、水印、仓库与许可链接，注明改动，改编作品以相同许可共享。本站仅等比缩放、留边和转换格式。WorkBuddy 的图标和名称涉及的权利须另行核对。",
+          "en": "These four PNGs by @甶丶 (Pixiv 72492206) are available for noncommercial use under CC BY-NC-SA 4.0. Retain the credit, watermark, repository and license links. Indicate changes and share adaptations under the same license. The atlas only resizes, pads and converts formats. Check rights to WorkBuddy product marks and names separately.",
+          "ja": "@甶丶（Pixiv 72492206）が CC BY-NC-SA 4.0 で公開した PNG 4点です。非営利利用に限り、作者名・透かし・リポジトリとライセンスへのリンクを保持してください。変更を明記し、改変作品は同じ条件で共有してください。図鑑では等比縮小、余白の追加、形式変換のみ行いました。WorkBuddy のロゴや名称の利用条件は別途ご確認ください。"
         }
       },
       "intro-card": {
         "decision": "unconfirmed",
+        "reviewedAt": "2026-12-12",
         "conditions": {
-          "zh": "作者注明该版本的角色设计和立绘采用 CC BY-NC-SA 4.0。设定引用 WorkBuddy 桌面图标的元素。 图鉴提供作者原作入口。",
-          "en": "The creator labels this version’s character design and artwork CC BY-NC-SA 4.0. The design incorporates elements from the WorkBuddy desktop icon. The atlas links the creator’s release.",
-          "ja": "この版のキャラクターデザインと立ち絵は CC BY-NC-SA 4.0 と作者が明記。設定には WorkBuddy デスクトップアイコンの要素を使用。 図鑑は作者の原公開先にリンクします。"
+          "zh": "四张原图适用 CC BY-NC-SA 4.0。与其他素材合成时，须另核署名、非商业和相同方式共享条件是否兼容。",
+          "en": "The four originals use CC BY-NC-SA 4.0. Check credit, noncommercial use and ShareAlike compatibility before combining them with other assets.",
+          "ja": "原画4点は CC BY-NC-SA 4.0 です。他の素材との合成には、表示・非営利・継承条件の両立を別途確認してください。"
         }
       },
       "lineup-card": {
         "decision": "unconfirmed",
+        "reviewedAt": "2026-12-12",
         "conditions": {
-          "zh": "作者注明该版本的角色设计和立绘采用 CC BY-NC-SA 4.0。设定引用 WorkBuddy 桌面图标的元素。 图鉴提供作者原作入口。",
-          "en": "The creator labels this version’s character design and artwork CC BY-NC-SA 4.0. The design incorporates elements from the WorkBuddy desktop icon. The atlas links the creator’s release.",
-          "ja": "この版のキャラクターデザインと立ち絵は CC BY-NC-SA 4.0 と作者が明記。設定には WorkBuddy デスクトップアイコンの要素を使用。 図鑑は作者の原公開先にリンクします。"
+          "zh": "四张原图适用 CC BY-NC-SA 4.0。与其他素材合成时，须另核署名、非商业和相同方式共享条件是否兼容。",
+          "en": "The four originals use CC BY-NC-SA 4.0. Check credit, noncommercial use and ShareAlike compatibility before combining them with other assets.",
+          "ja": "原画4点は CC BY-NC-SA 4.0 です。他の素材との合成には、表示・非営利・継承条件の両立を別途確認してください。"
         }
       },
       "readme-demo": {
-        "decision": "unconfirmed",
+        "decision": "allowed",
+        "reviewedAt": "2026-12-12",
         "conditions": {
-          "zh": "作者注明该版本的角色设计和立绘采用 CC BY-NC-SA 4.0。设定引用 WorkBuddy 桌面图标的元素。 图鉴提供作者原作入口。",
-          "en": "The creator labels this version’s character design and artwork CC BY-NC-SA 4.0. The design incorporates elements from the WorkBuddy desktop icon. The atlas links the creator’s release.",
-          "ja": "この版のキャラクターデザインと立ち絵は CC BY-NC-SA 4.0 と作者が明記。設定には WorkBuddy デスクトップアイコンの要素を使用。 図鑑は作者の原公開先にリンクします。"
-        }
-      },
-      "technical-canvas": {
-        "decision": "unconfirmed",
-        "conditions": {
-          "zh": "作者注明该版本的角色设计和立绘采用 CC BY-NC-SA 4.0。设定引用 WorkBuddy 桌面图标的元素。 图鉴提供作者原作入口。",
-          "en": "The creator labels this version’s character design and artwork CC BY-NC-SA 4.0. The design incorporates elements from the WorkBuddy desktop icon. The atlas links the creator’s release.",
-          "ja": "この版のキャラクターデザインと立ち絵は CC BY-NC-SA 4.0 と作者が明記。設定には WorkBuddy デスクトップアイコンの要素を使用。 図鑑は作者の原公開先にリンクします。"
+          "zh": "这四张 PNG 由 @甶丶（Pixiv 72492206）以 CC BY-NC-SA 4.0 发布，仅供非商业使用。请保留作者署名、水印、仓库与许可链接，注明改动，改编作品以相同许可共享。本站仅等比缩放、留边和转换格式。WorkBuddy 的图标和名称涉及的权利须另行核对。",
+          "en": "These four PNGs by @甶丶 (Pixiv 72492206) are available for noncommercial use under CC BY-NC-SA 4.0. Retain the credit, watermark, repository and license links. Indicate changes and share adaptations under the same license. The atlas only resizes, pads and converts formats. Check rights to WorkBuddy product marks and names separately.",
+          "ja": "@甶丶（Pixiv 72492206）が CC BY-NC-SA 4.0 で公開した PNG 4点です。非営利利用に限り、作者名・透かし・リポジトリとライセンスへのリンクを保持してください。変更を明記し、改変作品は同じ条件で共有してください。図鑑では等比縮小、余白の追加、形式変換のみ行いました。WorkBuddy のロゴや名称の利用条件は別途ご確認ください。"
         }
       }
     }

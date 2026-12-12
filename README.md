@@ -30,7 +30,7 @@
 [角色三视图](https://selinlee.github.io/ai-moe-atlas/zh/chibi/) · [涂鸦头像](docs/DOODLE.zh.md) · [涂鸦表情包](https://selinlee.github.io/ai-moe-atlas/zh/emotes/) · [SelinLee 的抖音作品](https://selinlee.github.io/ai-moe-atlas/zh/douyin/) · [AI 视频二创 · 抖音主页](https://www.douyin.com/user/MS4wLjABAAAAa3lc_FI5WmPENMLwdN7Ij4r5iNxAM09Ny0rPcB2Ow4E) · [AI 视频二创 · B 站主页](https://space.bilibili.com/3706970263521942)
 
 <!-- category-picks:characters -->
-**[🎨 角色图鉴](#characters)** · 160 个词条\
+**[🎨 角色图鉴](#characters)** · 161 个词条\
 [GPT · ZipZipPipe](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-chatgpt/) · [Gemini Pro · 原作立绘与表情](https://selinlee.github.io/ai-moe-atlas/zh/characters/qinv-gemini-pro/) · [绮白 · Codex 龙女桌宠](https://selinlee.github.io/ai-moe-atlas/zh/characters/qibai-codex-dragon-girl/)
 
 <!-- category-picks:personas -->
@@ -62,7 +62,7 @@
 [dsh-TUI · Deepy 像素鲸鱼](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D 编程桌宠](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Kimi 娘 · Windows 任务提醒桌宠](https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md)
 
 <!-- category-picks:sources -->
-**[📚 作者作品与出处](#sources)** · 418 条来源\
+**[📚 作者作品与出处](#sources)** · 419 条来源\
 [上善无形 · 鲸鱼娘原作](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini 家族合照](https://www.bilibili.com/opus/1273349110528737288) · [カワムラ · ヨシコ出图对照](https://note.com/chatgpt_ysd/n/n8f944ccfc36e)
 
 <a id="references"></a>
@@ -77,9 +77,11 @@ SelinLee 基于社区已有角色形象，用 AI 制作三视图、参考图、�
 
 ### 🎨 角色图鉴
 
+甶丶的 [Gemma 娘](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-gemma-dual-forms/)手托红宝石，[WorkBuddy 娘](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-workbuddy-dual-forms/)把公会委托卷轴变成桌面待办清单。每套包含两张标准形态立绘和两张对应三视图，采用 CC BY-NC-SA 4.0。
+
 [Perplexity 娘](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-perplexity/)腰间挂着罗盘和提灯。素材包收录 ZipZipPipe《AI娘化》第 17 张原始 JPEG（941 × 1672），使用时须署名，仅供非商业使用。
 
-甶丶的 [LongCat](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-longcat/) 和 [StepFun](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-stepfun-dual-forms/) 各有奇幻、科技两套立绘和三视图。8 张原图均保留作者水印，采用 CC BY-NC-SA 4.0。已有 [28 / 50](https://selinlee.github.io/ai-moe-atlas/zh/models/) 个 AI 家族可查看并下载代表形象。
+甶丶的 [LongCat](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-longcat/) 和 [StepFun](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-stepfun-dual-forms/) 各有奇幻、科技两套立绘和三视图。8 张原图均保留作者水印，采用 CC BY-NC-SA 4.0。已有 [30 / 50](https://selinlee.github.io/ai-moe-atlas/zh/models/) 个 AI 家族可查看并下载代表形象。
 
 [腾讯混元](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-hunyuan-dual-forms/)、[蚂蚁百灵](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-ant-ling-dual-forms/)、[云知声 U2-Flash](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-unisound-dual-forms/) 各补齐两张三视图。打开角色页，可对照两套服装的正面、侧面和背面，查看作者的细节标注。
 

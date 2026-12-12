@@ -6,8 +6,10 @@
 
 目标：先为索引内每个 AI 收集一张可展示、可溯源的已有形象，再扩充表情与素材。本站默认展示不表示官方、唯一或社区公认版本。
 
-**2026-12-13 · 50 个 AI 家族中，28 个已有可展示与下载的代表形象，22 个仍在核对。** [实时覆盖表](https://selinlee.github.io/ai-moe-atlas/zh/models/)
+**2026-12-13 · 50 个 AI 家族中，30 个已有可展示与下载的代表形象，20 个仍在核对。** [实时覆盖表](https://selinlee.github.io/ai-moe-atlas/zh/models/)
 
+- [Gemma 娘](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-gemma-dual-forms/) 采用甶丶的 26B-A4B 标准形态。两张 1344 × 1792 立绘与两张 2600 × 1700 三视图分别对应奇幻和科技造型。[larcgpt 版](https://selinlee.github.io/ai-moe-atlas/zh/characters/larcgpt-gemma/)保留为独立来源，其许可仍待核实。 [Gemma · PNG](../content/research/2026-12-13/fuh-gemma-dual-forms-portraits-and-turnarounds.json)
+- [WorkBuddy 娘](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-workbuddy-dual-forms/) 收录魔法书记官和桌面办公搭档两套造型。作者 [Pixiv 图集](https://www.pixiv.net/artworks/152341425)的 13 张 PNG 均与 GitHub 原件逐字节一致。第 1、2 张为标准形态立绘，第 7、8 张为 2280 × 1814 三视图。 [WorkBuddy · PNG](../content/research/2026-12-13/fuh-workbuddy-dual-forms-portraits-and-turnarounds.json) · [Pixiv / GitHub · SHA-256](../content/research/2026-12-13/fuh-workbuddy-pixiv-github-comparison.json)
 - [Perplexity 娘](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-perplexity/)腰间挂着罗盘和提灯。素材包收录 ZipZipPipe《AI娘化》第 17 张原始 JPEG（941 × 1672），使用时须署名，仅供非商业使用。 [JPEG · SHA-256](../content/research/2026-12-13/zipzippipe-perplexity-pixiv-page-17.json)
 - 对照作者合照，《一些更新》第 2、3、7 张分别与 OpenCode、Antigravity、Kiro 造型吻合。作者未逐张标名，仅保留原作链接。继续查找 Cursor 单人立绘及逐图使用条件。 [Pixiv · 2 / 3 / 7](../content/research/2026-12-13/zipzippipe-coding-tools-portrait-comparison.json)
 - [LongCat](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-longcat/) 和 [StepFun](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-stepfun-dual-forms/) 均采用甶丶的科技版。每套有两张 1344 × 1792 立绘和两张三视图。StepFun 的[早期方灯版](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-stepfun/)单独保留。 [LongCat PNG](../content/research/2026-12-12/fuh-longcat-portraits-and-turnarounds.json) · [StepFun PNG](../content/research/2026-12-12/fuh-stepfun-dual-forms-portraits-and-turnarounds.json)

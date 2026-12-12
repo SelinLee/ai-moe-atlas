@@ -89042,9 +89042,9 @@
       "publisher": "甶丶",
       "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/workbuddy/%E8%AE%BE%E5%AE%9A.md",
       "summary": {
-        "zh": "甶丶把腾讯 WorkBuddy 拟人为冒险者公会的魔法书记官与科技侧的桌面办公搭档。",
-        "en": "甶丶 personifies Tencent WorkBuddy as a magical guild clerk and a futuristic desktop work partner.",
-        "ja": "甶丶による Tencent WorkBuddy の擬人化。冒険者ギルドの魔法書記官と未来のデスクトップ作業パートナー。"
+        "zh": "作者设定集列出魔法书记官和桌面办公搭档两种造型。Pixiv 图集 13 张原图均与固定版仓库中的文件逐字节一致。",
+        "en": "The artist depicts WorkBuddy as a magical guild clerk and a desktop assistant. All 13 original images on Pixiv match the pinned repository files byte for byte.",
+        "ja": "魔法書記官とデスクトップアシスタントの2形態。作者の Pixiv 原画13枚はすべて固定版リポジトリのファイルとバイト単位で一致します。"
       },
       "rights": {
         "zh": "作者注明该版本的角色设计和立绘采用 CC BY-NC-SA 4.0。设定引用 WorkBuddy 桌面图标的元素。 图鉴提供作者原作入口。",
@@ -89141,13 +89141,18 @@
           "role": "official-product",
           "title": "Tencent WorkBuddy",
           "url": "https://cloud.tencent.com/product/workbuddy"
+        },
+        {
+          "role": "creator-publication",
+          "title": "甶丶 · Pixiv · WorkBuddy",
+          "url": "https://www.pixiv.net/artworks/152341425"
         }
       ],
       "usage": "source-only",
       "downloadable": false,
       "addedAt": "2026-11-27",
-      "publicationDate": null,
-      "publicationDateBasis": "unknown",
+      "publicationDate": "2026-11-22",
+      "publicationDateBasis": "creator-changelog",
       "verification": {
         "result": "metadata-verified",
         "method": "github-rest-tree-and-isolated-headless-google-chrome",
@@ -218695,6 +218700,81 @@
         "httpStatus": 200,
         "scope": "Checked repository creation date, pinned documentation, preview and all 48 transparent WebPs against the Git tree and pack index."
       }
+    },
+    {
+      "id": "fuh-gemma-dual-forms-original",
+      "category": "sources",
+      "title": {
+        "zh": "Gemma 娘 · 甶丶的双形态设定集",
+        "en": "Gemma Girl · Two design sheets by 甶丶",
+        "ja": "Gemma 娘 · 甶丶の2形態設定集"
+      },
+      "publisher": "甶丶",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/f4bd62201399ff9817554134c397e7df84e7eb1f/%E8%A7%92%E8%89%B2/gemma/%E8%AE%BE%E5%AE%9A.md",
+      "summary": {
+        "zh": "甶丶在 v1.14 公开了 13 张 Gemma 设定图。两张三视图分别展示奇幻版和科技版的标准形态。",
+        "en": "In v1.14, 甶丶 released 13 Gemma images, including front, side and back views of both the fantasy and technology outfits in the standard form.",
+        "ja": "甶丶が v1.14 で公開した Gemma の設定画13枚。三面図2枚で標準形態の幻想版とテクノロジー版を見比べられます。"
+      },
+      "rights": {
+        "zh": "作者以 CC BY-NC-SA 4.0 发布这些角色图。请保留署名和水印，限非商业使用，改编须注明改动并以相同许可共享。产品标识的权利另计。",
+        "en": "The artist released these images under CC BY-NC-SA 4.0. Keep the credit and watermark, use the images noncommercially, document edits and share adaptations under the same license. Product marks have separate terms.",
+        "ja": "作者は画像を CC BY-NC-SA 4.0 で公開。作者名と透かしを保持し、非営利で利用してください。変更を明記し、改変作品は同じ条件で共有してください。製品ロゴなどの権利は別途ご確認ください。"
+      },
+      "evidence": {
+        "path": "content/research/2026-12-13/fuh-gemma-dual-forms-original.json",
+        "sha256": "7980bc0ee189ebb0b8fa1c4e32e4977f99e8356bb7287ebbf286671c11aabb6e",
+        "kind": "browser-metadata-extract"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-13",
+      "publicationDate": "2026-11-29",
+      "publicationDateBasis": "creator-changelog",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "github-rest-tree-and-isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-12T16:44:41.925Z",
+        "scope": "All thirteen files listed by the author in the main Gemma folder were matched to the pinned Git tree. The catalog uses a subset explicitly named in the companion review."
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "甶丶 · Pixiv 72492206",
+          "url": "https://www.pixiv.net/users/72492206"
+        },
+        {
+          "role": "pinned-original-artwork",
+          "title": "gemma a 中.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/f4bd62201399ff9817554134c397e7df84e7eb1f/%E8%A7%92%E8%89%B2/gemma/01_%E7%AB%8B%E7%BB%98/gemma%20a%20%E4%B8%AD.png"
+        },
+        {
+          "role": "pinned-original-artwork",
+          "title": "gemma b 中.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/f4bd62201399ff9817554134c397e7df84e7eb1f/%E8%A7%92%E8%89%B2/gemma/01_%E7%AB%8B%E7%BB%98/gemma%20b%20%E4%B8%AD.png"
+        },
+        {
+          "role": "pinned-original-artwork",
+          "title": "gemma 三视图 奇幻.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/f4bd62201399ff9817554134c397e7df84e7eb1f/%E8%A7%92%E8%89%B2/gemma/02_%E4%B8%89%E8%A7%86%E5%9B%BE/gemma%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E5%A5%87%E5%B9%BB.png"
+        },
+        {
+          "role": "pinned-original-artwork",
+          "title": "gemma 三视图 科技.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/f4bd62201399ff9817554134c397e7df84e7eb1f/%E8%A7%92%E8%89%B2/gemma/02_%E4%B8%89%E8%A7%86%E5%9B%BE/gemma%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E6%8A%80.png"
+        },
+        {
+          "role": "pinned-artwork-terms",
+          "title": "甶丶 · CC BY-NC-SA 4.0",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/f4bd62201399ff9817554134c397e7df84e7eb1f/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md"
+        },
+        {
+          "role": "pinned-document",
+          "title": "Gemma · v1.14",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/f4bd62201399ff9817554134c397e7df84e7eb1f/CHANGELOG.md"
+        }
+      ]
     }
   ],
   "interactiveStarEvidence": {

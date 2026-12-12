@@ -23,6 +23,7 @@ test('an eligible family has a reviewed representative and a usable preview', as
 
 for (const id of [
   'fuh-moss', 'fuh-longcat', 'fuh-stepfun-dual-forms',
+  'fuh-gemma-dual-forms', 'fuh-workbuddy-dual-forms',
   'fuh-hunyuan-dual-forms', 'fuh-ant-ling-dual-forms', 'fuh-unisound-dual-forms',
 ]) {
   test(`${id} retains both portraits, both turnarounds and their artwork-specific evidence`, async () => {
@@ -172,6 +173,42 @@ test('sticker sources retain every file hash and link back to their publishers',
         assert.equal(file.alpha, true);
       } else {
         assert.ok(file.url.endsWith('/148349094_p' + i + '.jpg'));
+      }
+    }
+  }
+});
+
+test('the standard Gemma and WorkBuddy portraits match the forms chosen for their turnarounds', async () => {
+  const characters = await json('content/characters.json');
+  const rows = await json('content/baselines.json');
+  const earlierGemma = characters.find(v => v.id === 'larcgpt-gemma');
+  assert.equal(earlierGemma.license, 'source-only');
+  assert.equal(earlierGemma.downloadable, false);
+  for (const [entity, folder] of [['gemma', 'gemma'], ['tencent-workbuddy', 'workbuddy']]) {
+    const id = 'fuh-' + folder + '-dual-forms';
+    const c = characters.find(v => v.id === id);
+    assert.equal(rows.find(v => v.entity === entity).characterId, id);
+    assert.equal(c.authorUrl, 'https://www.pixiv.net/users/72492206');
+    assert.equal(c.method, 'ai-generated');
+    const spec = await json('content/sources/' + id + '.json');
+    const roster = await json(spec.evidenceSnapshots.find(v => v.evidencePath).evidencePath);
+    const names = ['a 中', 'b 中', '三视图 奇幻', '三视图 科技'];
+    assert.deepEqual(spec.files.map(v => v.path.split('/').at(-1)), names.map(n => folder + ' ' + n + '.png'));
+    assert.equal(roster.author.url, c.authorUrl);
+    if (folder === 'workbuddy') {
+      const comparison = await read(roster.comparison.pixiv.path);
+      assert.equal(hash(comparison), roster.comparison.pixiv.sha256);
+      const { files, url, artist } = JSON.parse(comparison);
+      assert.equal(artist.url, c.authorUrl);
+      assert.ok(c.observations.some(v => v.url === url));
+      assert.equal(new Set(files.map(f => f.sourceSha256)).size, 13);
+      const old = await json(roster.previousEvidence.path);
+      for (const file of files) {
+        assert.equal(old.files.find(f => f.path === file.matches).sourceSha256, file.sourceSha256);
+      }
+      assert.deepEqual(roster.comparison.pixivPages, [2, 1, 8, 7]);
+      for (const [i, page] of roster.comparison.pixivPages.entries()) {
+        assert.equal(files[page - 1].sourceSha256, spec.files[i].sha256);
       }
     }
   }

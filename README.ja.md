@@ -30,7 +30,7 @@
 [キャラクター三面図](https://selinlee.github.io/ai-moe-atlas/ja/chibi/) · [落書き風アイコン](docs/DOODLE.ja.md) · [落書き風スタンプ](https://selinlee.github.io/ai-moe-atlas/ja/emotes/) · [SelinLee の抖音作品](https://selinlee.github.io/ai-moe-atlas/ja/douyin/) · [AI 二次創作動画 · 抖音ホーム](https://www.douyin.com/user/MS4wLjABAAAAa3lc_FI5WmPENMLwdN7Ij4r5iNxAM09Ny0rPcB2Ow4E) · [AI 二次創作動画 · Bilibili ホーム](https://space.bilibili.com/3706970263521942)
 
 <!-- category-picks:characters -->
-**[🎨 キャラクター図鑑](#characters)** · 160 項目\
+**[🎨 キャラクター図鑑](#characters)** · 161 項目\
 [GPT · ZipZipPipe](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-chatgpt/) · [Gemini Pro · 原画と表情](https://selinlee.github.io/ai-moe-atlas/ja/characters/qinv-gemini-pro/) · [綺白 · Codex の竜娘ペット](https://selinlee.github.io/ai-moe-atlas/ja/characters/qibai-codex-dragon-girl/)
 
 <!-- category-picks:personas -->
@@ -62,7 +62,7 @@
 [dsh-TUI · ピクセルクジラ Deepy](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D コーディングペット](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Kimi 娘 · Windows タスク通知ペット](https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md)
 
 <!-- category-picks:sources -->
-**[📚 作者の作品と出典](#sources)** · 418 件\
+**[📚 作者の作品と出典](#sources)** · 419 件\
 [上善无形 · クジラ娘の原作](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini ファミリー集合絵](https://www.bilibili.com/opus/1273349110528737288) · [カワムラ · ヨシコの描き比べ](https://note.com/chatgpt_ysd/n/n8f944ccfc36e)
 
 <a id="references"></a>
@@ -77,9 +77,11 @@ SelinLee がコミュニティのキャラクターを基に、AI で三面図�
 
 ### 🎨 キャラクター図鑑
 
+手のひらにルビーを浮かべる [Gemma 娘](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-gemma-dual-forms/) と、ギルドの依頼書をタスクリストに変える [WorkBuddy 娘](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-workbuddy-dual-forms/)。甶丶の各素材集には標準形態の立ち絵2点と対応する三面図2点を CC BY-NC-SA 4.0 で収録しています。
+
 [Perplexity 娘](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-perplexity/)は腰に方位磁針とランタンを下げています。素材集には ZipZipPipe の『AI娘化』17枚目の原寸 JPEG（941 × 1672）を収録。作者名を明記し、非商用でご利用ください。
 
-甶丶の [LongCat](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-longcat/) と [StepFun](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-stepfun-dual-forms/) は、それぞれ幻想版と科学版の立ち絵・三面図を収録。原画8点は作者の透かしを保持し、CC BY-NC-SA 4.0 で配布しています。代表画像を閲覧・ダウンロードできる AI は [28 / 50](https://selinlee.github.io/ai-moe-atlas/ja/models/) 組です。
+甶丶の [LongCat](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-longcat/) と [StepFun](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-stepfun-dual-forms/) は、それぞれ幻想版と科学版の立ち絵・三面図を収録。原画8点は作者の透かしを保持し、CC BY-NC-SA 4.0 で配布しています。代表画像を閲覧・ダウンロードできる AI は [30 / 50](https://selinlee.github.io/ai-moe-atlas/ja/models/) 組です。
 
 [騰訊混元](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-hunyuan-dual-forms/)、[アント百霊](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-ant-ling-dual-forms/)、[雲知声 U2-Flash](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-unisound-dual-forms/) に三面図を各2点追加しました。キャラクターページで2種類の衣装の正面・側面・背面と作者の注釈を見比べられます。
 
