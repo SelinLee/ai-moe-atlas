@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1fzyPzMENx/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-12T17:02:24.728Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fzyPzMENx",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1fzyPzMENx",
+    "title": "大肥鱼误食变异米饭",
+    "owner": {
+      "name": "我是孤极",
+      "mid": 438542774
+    },
+    "pubdate": 1797093585,
+    "duration": 67
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-12T17:01:23.750Z",
+    "httpStatus": 200,
+    "htmlSha256": "a92d530d8c8606ea015d6c27dc755257c722c04c314c6f0d1e98b6105fbfcea4",
+    "indexedTitle": "大肥鱼误食变异米饭",
+    "indexedPublisher": "我是孤极"
+  },
+  "sourceSha256": "e5dca50ab63ab7a474784bdae26a2f39f4ec6cec2cdfee7ee98d79c7eaa41eb1",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/0d6d5f763f32dd44624a7f73db06657f07667302.jpg",
+    "observedAt": "2026-12-12T17:02:26.868Z",
+    "httpStatus": 200,
+    "width": 1561,
+    "height": 878,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 92968,
+    "sha256": "88bb61be3cb45ebed5c8aa27ac8f5e8275bbd393b033132681f21a56ecfa1917"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

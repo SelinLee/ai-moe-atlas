@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1M4CozPE5q/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-12T17:03:18.381Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1M4CozPE5q",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1M4CozPE5q",
+    "title": "千问大小姐：侦 探 篇 ！",
+    "owner": {
+      "name": "糖诫质",
+      "mid": 473975752
+    },
+    "pubdate": 1797044400,
+    "duration": 16
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%8D%83%E9%97%AE%E5%A4%A7%E5%B0%8F%E5%A7%90&order=pubdate",
+    "observedAt": "2026-12-12T17:01:48.668Z",
+    "httpStatus": 200,
+    "htmlSha256": "a79066a3343426dec86256cf4b497a2a7feb0f1e9584e3e3a854c9316d69404e",
+    "indexedTitle": "千问大小姐：侦 探 篇 ！",
+    "indexedPublisher": "糖诫质"
+  },
+  "sourceSha256": "d6a46d5fbdcfb85bfa1e0f0ff7f021dc2852b0af28d0095858051b49d13a26c9",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/db237374727cd5f75483e2fa607243b1c4ff5b11.jpg",
+    "observedAt": "2026-12-12T17:03:20.124Z",
+    "httpStatus": 200,
+    "width": 1316,
+    "height": 743,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 1016580,
+    "sha256": "7531ce7f5673632cdd30785b0707acfae13140dcc7cfdfbb2b7f662c36105c26"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

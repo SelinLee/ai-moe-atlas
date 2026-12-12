@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1kuyNzmECM/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-12T17:03:15.529Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kuyNzmECM",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1kuyNzmECM",
+    "title": "让桌上的大肥鱼帮我改个 bug，她居然学会当场“断网”了",
+    "owner": {
+      "name": "破晓手记",
+      "mid": 275428500
+    },
+    "pubdate": 1797084234,
+    "duration": 49
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E9%B2%B8%E9%B1%BC%E5%A8%98&order=pubdate",
+    "observedAt": "2026-12-12T17:01:44.307Z",
+    "httpStatus": 200,
+    "htmlSha256": "4689a7367ef96a6e16a8e22ba1137f8174fa0143a88ad5c6d5f52216f4fc63e7",
+    "indexedTitle": "让桌上的大肥鱼帮我改个 bug，她居然学会当场“断网”了",
+    "indexedPublisher": "破晓手记"
+  },
+  "sourceSha256": "16ba9ef835ba6294642ea1e0e4f58ea52b255e9beffd1dbe89fd83d953f8935c",
+  "descriptionSha256": "dcd5653041d8b8239703a2140c78d7279cf15e721f39a1176e5cdeb4ce65012b",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/d1ed2667a6f3628707db59087afc6aea571ed559.jpg",
+    "observedAt": "2026-12-12T17:03:15.968Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 442538,
+    "sha256": "93bf7e5783cd37b442a996daaf507d1a4ea47f61e7b87fddc4ce98b29b9996eb"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

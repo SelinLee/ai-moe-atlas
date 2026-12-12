@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1d9CfzpEuD/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-12T17:02:58.508Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1d9CfzpEuD",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1d9CfzpEuD",
+    "title": "橙色小螃蟹，小小claude~~YSM免费模型！",
+    "owner": {
+      "name": "ccci202",
+      "mid": 2019133736
+    },
+    "pubdate": 1797039751,
+    "duration": 123
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%E5%8C%96&order=pubdate",
+    "observedAt": "2026-12-12T17:01:27.790Z",
+    "httpStatus": 200,
+    "htmlSha256": "3a586fbfc80ae89c0bea98dece669ec204b0eeca5ed393e8c3d2d8fbea615085",
+    "indexedTitle": "橙色小螃蟹，小小claude~~YSM免费模型！",
+    "indexedPublisher": "ccci202"
+  },
+  "sourceSha256": "8adf7ee6b1a10ccbbc508435f2ffdc8d5347fca173835c46f38980ca313d495a",
+  "descriptionSha256": "a4f25ff1e0a06f6ea555e9a6d6e7c9b4572450d534c23978b4b6b8b7239bf5e7",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/42930f67c53921e2b7a0e608f4ef6ffdd21b111b.jpg",
+    "observedAt": "2026-12-12T17:02:58.797Z",
+    "httpStatus": 200,
+    "width": 1818,
+    "height": 1022,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 124416,
+    "sha256": "184519755525eab614d741b2c4ff83ccb55eba8207aed91e7ca712739d978c55"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

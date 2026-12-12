@@ -1,0 +1,49 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
+import { creatorGallery } from '../src/lib/creator-gallery.mjs';
+
+const read = file => readFile(new URL('../content/' + file, import.meta.url));
+const json = async file => JSON.parse(await read(file));
+async function evidence(name) {
+  const post = await json('research/2026-12-13/fuh-' + name + '-pixiv-github-comparison.json');
+  const bytes = await read('research/2026-11-27/fuh-' + name + '-dual-forms-original.json');
+  if (post.earlierEvidence) assert.equal(createHash('sha256').update(bytes).digest('hex'), post.earlierEvidence.sha256);
+  return { post, archive: JSON.parse(bytes) };
+}
+
+test('the three artist galleries preserve Pixiv order and keep publication rights separate', async () => {
+  const characters = await json('characters.json');
+  for (const name of ['mai', 'nemotron', 'workbuddy']) {
+    const {post, archive} = await evidence(name);
+    const {pages, url} = creatorGallery(name, post, archive);
+    assert.equal(pages.length, 13);
+    const first = name === 'workbuddy' ? 'tech' : 'fantasy';
+    for (const i of [0, 2, 4, 6, 9, 11]) {
+      assert.equal(pages[i].variant, first);
+      assert.notEqual(pages[i].variant, pages[i + 1].variant);
+    }
+    assert.deepEqual(pages.slice(6, 9).map(item => item.kind), ['views', 'views', 'notes']);
+    const character = characters.find(c => c.id === 'fuh-' + name + '-dual-forms');
+    assert.ok(character.observations.some(v => v.url === url && v.publisher === post.artist.name));
+    assert.equal(character.downloadable, name === 'workbuddy');
+    if (!character.downloadable) {
+      assert.equal(character.preview, null);
+      assert.deepEqual(character.assets, []);
+    }
+  }
+});
+
+test('creator gallery rejects changed files, reordered pages and floating GitHub links', async () => {
+  const {post, archive} = await evidence('mai');
+  for (const edit of [
+    (p) => { p.files[0].sourceSha256 = '0'.repeat(64); },
+    (p) => { p.files.reverse(); },
+    (p, a) => { const f = a.files.find(v => v.path === p.files[1].matches); f.url = f.url.replace(a.commit, 'main'); },
+  ]) {
+    const [p, a] = structuredClone([post, archive]);
+    edit(p, a);
+    assert.throws(() => creatorGallery('mai', p, a), /Unverified gallery page/);
+  }
+});

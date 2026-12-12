@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1kBCfzYESE/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-12T17:02:55.675Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kBCfzYESE",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1kBCfzYESE",
+    "title": "【NEON】Gemini的后训练专属歌曲",
+    "owner": {
+      "name": "AGI_Idols",
+      "mid": 2063741186
+    },
+    "pubdate": 1797045535,
+    "duration": 23
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%E5%8C%96&order=pubdate",
+    "observedAt": "2026-12-12T17:01:27.790Z",
+    "httpStatus": 200,
+    "htmlSha256": "3a586fbfc80ae89c0bea98dece669ec204b0eeca5ed393e8c3d2d8fbea615085",
+    "indexedTitle": "【NEON】Gemini的后训练专属歌曲",
+    "indexedPublisher": "AGI_Idols"
+  },
+  "sourceSha256": "5fb1b3601349abfe97376aca7a6ed35a11ba6023cd96959a861082aab4304c31",
+  "descriptionSha256": "99c1854697c0358a357f6d62aa34e6b5901936b7e9fd79124ecd26bd80d08f3c",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/fe2fed48175128ad3e83fa82896628dd13c12403.jpg",
+    "observedAt": "2026-12-12T17:02:56.778Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 369587,
+    "sha256": "2fc37a55d90e6b0d6e917e4fb50255ea0c97fa6126d7893ac5224d3afa200d28"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

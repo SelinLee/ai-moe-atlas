@@ -1,0 +1,56 @@
+---
+import type { Locale } from '../lib/i18n';
+import { creatorGalleries } from '../lib/creator-galleries';
+
+interface Props { id: string; lang: Locale }
+const { id, lang } = Astro.props;
+const gallery = creatorGalleries.get(id);
+const labels = {
+  zh: {
+    title: '按 Pixiv 页码查看原图', source: '作者图集',
+    note: '下方链接打开作者的 GitHub 文件。已逐张核对，SHA-256 与 Pixiv 原图一致。',
+    fantasy: '奇幻', tech: '科技', standard: '标准立绘', small: '小形态立绘', large: '大形态立绘',
+    views: '三视图', notes: '补充设定', chibi: 'Q 版', avatar: '头像',
+  },
+  en: {
+    title: 'Originals in Pixiv page order', source: 'Artist’s gallery',
+    note: 'Each link opens the artist’s GitHub file. Its SHA-256 matches the corresponding Pixiv original.',
+    fantasy: 'Fantasy', tech: 'Tech', standard: 'Standard portrait', small: 'Small form', large: 'Large form',
+    views: 'Turnaround', notes: 'Design notes', chibi: 'Chibi', avatar: 'Avatar',
+  },
+  ja: {
+    title: 'Pixiv の掲載順で原画を見る', source: '作者の作品ページ',
+    note: '各リンクは作者の GitHub ファイルを開きます。全点の SHA-256 が Pixiv の原画と一致しています。',
+    fantasy: 'ファンタジー', tech: 'テクノロジー', standard: '標準の立ち絵', small: '小型の立ち絵', large: '大型の立ち絵',
+    views: '三面図', notes: '補足設定', chibi: 'ちびキャラ', avatar: 'アイコン',
+  },
+}[lang];
+type Page = { page: number; url: string; width: number; height: number; kind: keyof typeof labels; variant: 'fantasy' | 'tech' | null };
+---
+{gallery && <details class="panel creator-gallery">
+  <summary>{labels.title} <span class="pill">{gallery.pages.length}</span></summary>
+  <p><a class="text-link" href={gallery.url} target="_blank" rel="noopener noreferrer">{labels.source} ↗</a> {labels.note}</p>
+  <ol>
+    {gallery.pages.map((item: Page) => <li>
+      <a href={item.url} target="_blank" rel="noopener noreferrer" data-gallery-page={item.page}>
+        <b>{String(item.page).padStart(2, '0')}</b>
+        <span>{item.variant && labels[item.variant] + ' · '}{labels[item.kind]} ↗</span>
+        <small>{item.width} × {item.height}</small>
+      </a>
+    </li>)}
+  </ol>
+</details>}
+<style>
+  .creator-gallery { margin-block: 1rem; }
+  summary { cursor: pointer; font-weight: 700; }
+  p { color: var(--muted); font-size: .9rem; }
+  ol { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: .5rem; padding: 0; margin: 0; list-style: none; }
+  li a { display: grid; grid-template-columns: auto 1fr auto; gap: .6rem; align-items: center; min-height: 3rem; height: 100%; padding: .6rem; border-radius: .75rem; border: 1px solid var(--border); }
+  li a:is(:hover, :focus-visible) { background: var(--mint); }
+  b { color: var(--green); font-variant-numeric: tabular-nums; }
+  small { color: var(--muted); white-space: nowrap; }
+  @media (max-width: 500px) {
+    li a { grid-template-columns: auto 1fr; row-gap: 0; }
+    small { grid-column: 2; }
+  }
+</style>

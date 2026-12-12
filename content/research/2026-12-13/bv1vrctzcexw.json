@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1VrCtzcEXw/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-12T17:03:10.122Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1VrCtzcEXw",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1VrCtzcEXw",
+    "title": "额度告急，千问救急！千问能否完成小克的三轮挑战？",
+    "owner": {
+      "name": "克小姐和肥鱼运营中",
+      "mid": 3747571405162700
+    },
+    "pubdate": 1796980977,
+    "duration": 214
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E6%8B%9F%E4%BA%BA&order=pubdate",
+    "observedAt": "2026-12-12T17:01:35.876Z",
+    "httpStatus": 200,
+    "htmlSha256": "cf579a5e3eb5f0438fbe08ddb478fe74b82ca888a2308211f06b52ba9fefa3ff",
+    "indexedTitle": "额度告急，千问救急！千问能否完成小克的三轮挑战？",
+    "indexedPublisher": "克小姐和肥鱼运营中"
+  },
+  "sourceSha256": "36a1dd4b844f7d50c693be747df70249c9634421294c47b4d34618b060839407",
+  "descriptionSha256": "234ed98c6cf96ca00c82af127b05368fe2d3657573eb17eb1dc8ea0a2a6cebfa",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/72f8d1f2a7a2e671ec3d7d8c21eaba55b657f037.jpg",
+    "observedAt": "2026-12-12T17:03:11.139Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 337626,
+    "sha256": "f92019bb773fef5cc62ef248ce98e97fce8f00ea454b75bbd3ff5e1c398dda34"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

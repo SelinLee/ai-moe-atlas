@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1GhyNzYE3P/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-12T17:02:34.841Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1GhyNzYE3P",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1GhyNzYE3P",
+    "title": "追兔子/钓鱼/被烧烤辣哭，大肥鱼湖边露营的一天",
+    "owner": {
+      "name": "摇光AI",
+      "mid": 5844318
+    },
+    "pubdate": 1797085756,
+    "duration": 111
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-12T17:01:23.750Z",
+    "httpStatus": 200,
+    "htmlSha256": "a92d530d8c8606ea015d6c27dc755257c722c04c314c6f0d1e98b6105fbfcea4",
+    "indexedTitle": "追兔子/钓鱼/被烧烤辣哭，大肥鱼湖边露营的一天",
+    "indexedPublisher": "摇光AI"
+  },
+  "sourceSha256": "293c96079cdebdb7e806074e6ea87ba8e24c1d75be6f3884934ee94ad5a12704",
+  "descriptionSha256": "5b0d9449673d5c94fee04e6203939699aeae49c8c5686d86a9e23f97a4e45fb5",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/a4925220e3f657e1d025a2829bd3b273408c8fe3.jpg",
+    "observedAt": "2026-12-12T17:02:37.460Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 291837,
+    "sha256": "d6eb00eacb3b9763e6ce99eba5a05056607e2b64cc3b34626d830f5fd32bbb67"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

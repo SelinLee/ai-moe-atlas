@@ -1,0 +1,57 @@
+{
+  "url": "https://www.bilibili.com/video/BV1TdywzUEW4/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-12T17:02:42.624Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1TdywzUEW4",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1TdywzUEW4",
+    "title": "《魔鱼之旅·鲸灯》｜大肥鱼翻唱《魔女之旅》OP × GPT-6.3 Astra 代码动画【4K60】",
+    "owner": {
+      "name": "DeepSeek大肥鱼摸鱼中",
+      "mid": 1877622130
+    },
+    "pubdate": 1797079830,
+    "duration": 241
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-12T17:01:23.750Z",
+    "httpStatus": 200,
+    "htmlSha256": "a92d530d8c8606ea015d6c27dc755257c722c04c314c6f0d1e98b6105fbfcea4",
+    "indexedTitle": "《魔鱼之旅·鲸灯》｜大肥鱼翻唱《魔女之旅》OP × GPT-6.3 Astra 代码动画【4K60】",
+    "indexedPublisher": "DeepSeek大肥鱼摸鱼中"
+  },
+  "sourceSha256": "44024e61b9455862e3981c9b6b580323f8faa19dd667eb48430ab7e468aa9d00",
+  "descriptionSha256": "e669150cd8fb6083f0483080f6c82c3f6c0fd479fdeafef68163a1009fb32387",
+  "verifiedPublicReferences": [
+    {
+      "role": "related-video",
+      "title": "《魔鱼之旅》｜大肥鱼翻唱《魔女之旅》OP × GPT-6.2 Astra 动画制作",
+      "url": "https://www.bilibili.com/video/BV1Gr1KzBEL1/"
+    },
+    {
+      "role": "original-song",
+      "title": "上田麗奈 · リテラチュア · Lantis Channel",
+      "url": "https://www.youtube.com/watch?v=ufLKDNlLrAQ"
+    },
+    {
+      "role": "original-song-credits",
+      "title": "上田麗奈 · Lantis",
+      "url": "https://reinaueda.lantis.jp/disco.html"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/8cad46cc9434d8e39ffd2daf35e5b0ea39c090ba.png",
+    "observedAt": "2026-12-12T17:02:45.108Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "png",
+    "usable": true,
+    "bytes": 2045701,
+    "sha256": "321979f40fd0cb40f403137f1f555aaaf1c822d018dd1374d3aa11a09fe9aee7"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

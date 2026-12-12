@@ -38,7 +38,7 @@
 [GLM 狐娘 · ZCode 版](https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md) · [Claude 娘「小克」· deslop 写作卡](https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md) · [DeepSeek 大肥鱼 · QQ 聊天版](https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md)
 
 <!-- category-picks:songs -->
-**[🎵 歌曲](#songs)** · 328 首曲目\
+**[🎵 歌曲](#songs)** · 329 首曲目\
 [人是猫 · 大肥鱼翻唱](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [我的悲伤是水做的 · 白龙娘重绘](https://www.bilibili.com/video/BV14Cnu64ErL/) · [DeepSeek 与 GPT · 催眠师](https://www.bilibili.com/video/BV1a84G6sEu6/)
 
 <!-- category-picks:stickers -->
@@ -46,7 +46,7 @@
 [雾雪 · 大肥鱼与 GPT 娘表情包原发布](https://www.bilibili.com/video/BV13xnt6QE6s/) · [Gemini 猫娘 · 表情包与无猫耳差分](https://www.bilibili.com/opus/1264669110489317411) · [GPT 娘 · QQ 机器人表情](https://www.bilibili.com/video/BV1PCJy6nEm3/)
 
 <!-- category-picks:rigs -->
-**[🧩 可动模型与绑定](#rigs)** · 20 条记录\
+**[🧩 可动模型与绑定](#rigs)** · 21 条记录\
 [欧鲸鲸 · Live2D 配布原帖](https://www.bilibili.com/video/BV1djx46iEuH/) · [水原镜 · 蓝色大肥鱼 MMD 模型配布](https://www.aplaybox.com/details/model/j9z4quaACJV1) · [木子恶魔 · 蓝色小肥鱼 VRM 原发布](https://www.aplaybox.com/details/model/ayXkRzVflmnd)
 
 <!-- category-picks:comics -->
@@ -54,7 +54,7 @@
 [AI GIRLS · 初见 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ ·《吉田的万圣节》](https://note.com/chatgpt_ysd/n/n43469edeace1) · [カワムラ · Gemini 的自主决定权](https://note.com/chatgpt_ysd/n/na1af2456310d)
 
 <!-- category-picks:animations -->
-**[🎬 动画与视频二创](#animations)** · 2766 条记录\
+**[🎬 动画与视频二创](#animations)** · 2796 条记录\
 [如果聊天窗口就是她的整个世界](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大肥鱼的合租日常 · 第二季 1–6 集合集](https://www.bilibili.com/video/BV14F1uzPEPH/) · [第十一夜 · 不情愿的龙](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
@@ -62,7 +62,7 @@
 [dsh-TUI · Deepy 像素鲸鱼](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D 编程桌宠](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Kimi 娘 · Windows 任务提醒桌宠](https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md)
 
 <!-- category-picks:sources -->
-**[📚 作者作品与出处](#sources)** · 419 条来源\
+**[📚 作者作品与出处](#sources)** · 420 条来源\
 [上善无形 · 鲸鱼娘原作](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini 家族合照](https://www.bilibili.com/opus/1273349110528737288) · [カワムラ · ヨシコ出图对照](https://note.com/chatgpt_ysd/n/n8f944ccfc36e)
 
 <a id="references"></a>
@@ -76,6 +76,8 @@ SelinLee 基于社区已有角色形象，用 AI 制作三视图、参考图、�
 <a id="characters"></a>
 
 ### 🎨 角色图鉴
+
+按 Pixiv 页码查找甶丶的立绘、三视图、Q 版和头像。每套 13 张，链接直达作者 GitHub 上哈希一致的文件。 [MAI](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-mai-dual-forms/) · [Nemotron](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-nemotron-dual-forms/) · [WorkBuddy](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-workbuddy-dual-forms/)
 
 甶丶的 [Gemma 娘](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-gemma-dual-forms/)手托红宝石，[WorkBuddy 娘](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-workbuddy-dual-forms/)把公会委托卷轴变成桌面待办清单。每套包含两张标准形态立绘和两张对应三视图，采用 CC BY-NC-SA 4.0。
 
@@ -328,6 +330,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 
 ### 🧩 可动模型与绑定
 
+[小克螃蟹 · YSM 模型发布](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs&type=ysm#ccci202-claude-ysm) · 查看 ccci202 的模型介绍和获取说明。模型文件与绑定效果尚未测试。
+
 这三个可动模型条目可打开项目固定版本中的原预览图。 [GPT 龙娘 · Live2D 工作伴侣](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#gpt-dragon-live2d-companion) · [DSH Live2D Pet · 女仆鲸鱼娘](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#brony-whale-maid-live2d) · [Claude 娘 · 2.5D 自动绑定桌宠](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#deanzhang-claude-2-5d-desktop-pet)
 
 新增欧鲸鲸 Live2D 配布，原帖分别标注角色原案、二次设计与模型作者，也列出禁止转售和另行分发的条件。 [原发布与使用条件](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#zhenyan-oujingjing-live2d-release)
@@ -480,6 +484,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 [#7](content/research/2026-12-13/bilibili-cumulative-likes-top-twenty.json) · 复查未取得新数据，沿用表中标注日期的点赞数
 
 <!-- animation-ranking:end -->
+
+补入 30 条二创的官方累计点赞和封面链接，收录《Localhost☆千问大小姐！》，并将《千本樱》双人舞与《魔鱼之旅·鲸灯》关联到对应歌曲。 [点赞快照](content/research/2026-12-13/bilibili-cumulative-likes-december-13-gallery-and-fan-works.json) · [来源核验](content/research/2026-12-13/verified-creator-galleries-and-fan-works.json)
 
 接入甶丶发布的 Qoder 娘与 HappyWan 娘的 8 张原作设定图，并与角色 PV 互链。歌曲目录补上《P(doom)》的原曲、上游 MV 与大肥鱼改编出处，以及《千问GO》《无声月面》的发布和署名。新增 32 条二创并刷新 24 条累计点赞。 [点赞快照](content/research/2026-12-11/bilibili-cumulative-likes-december-11-character-pv-and-music.json) · [来源核验](content/research/2026-12-11/verified-character-pv-and-music.json)
 

@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV14EyPzQEeJ/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-12T17:02:29.775Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV14EyPzQEeJ",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV14EyPzQEeJ",
+    "title": "大肥鱼翻了你的日记，但是为什么生气的会是她？！",
+    "owner": {
+      "name": "肥鱼不是肥余",
+      "mid": 3747575987440936
+    },
+    "pubdate": 1797092813,
+    "duration": 40
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-12T17:01:23.750Z",
+    "httpStatus": 200,
+    "htmlSha256": "a92d530d8c8606ea015d6c27dc755257c722c04c314c6f0d1e98b6105fbfcea4",
+    "indexedTitle": "大肥鱼翻了你的日记，但是为什么生气的会是她？！",
+    "indexedPublisher": "肥鱼不是肥余"
+  },
+  "sourceSha256": "4aa38c710a3cd0a557656ce0bbd1c9d7635fec772e096f96b4dbfb209a543d20",
+  "descriptionSha256": "384d83877756f480d921860dc5edd69bbd2744b5a819360209baf70a46f3981d",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/4f8a7d727bbbf5c82a6f4a3837239aa7ebc1347d.jpg",
+    "observedAt": "2026-12-12T17:02:30.951Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 389325,
+    "sha256": "5f32db2eade5bc28ce17564eece172eec5f26cc92a3249702061a36057b70e22"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

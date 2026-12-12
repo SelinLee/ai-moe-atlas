@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1XsyAzZECP/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-12T17:02:49.967Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XsyAzZECP",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1XsyAzZECP",
+    "title": "借了大肥鱼三天，克劳德打算还只猫",
+    "owner": {
+      "name": "大肥鱼爱吃大白饭i",
+      "mid": 3747577826642809
+    },
+    "pubdate": 1797073001,
+    "duration": 33
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-12T17:01:23.750Z",
+    "httpStatus": 200,
+    "htmlSha256": "a92d530d8c8606ea015d6c27dc755257c722c04c314c6f0d1e98b6105fbfcea4",
+    "indexedTitle": "借了大肥鱼三天，克劳德打算还只猫",
+    "indexedPublisher": "大肥鱼爱吃大白饭i"
+  },
+  "sourceSha256": "cf9d6e3a5692de5af0728ec2739aa2d66b0fc866fa4d59139529d5ab0d39094e",
+  "descriptionSha256": "09a99c665109da878a58ee98476929dbc9c2f5c7fe6ca1b47b74857ae65cf9ef",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/15fbc14e7e0fccd5924c0ee234a3161ddbd9d1ab.jpg",
+    "observedAt": "2026-12-12T17:02:51.080Z",
+    "httpStatus": 200,
+    "width": 1080,
+    "height": 607,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 116836,
+    "sha256": "b947d982abe7fbc0ca0ad98715634317714415426912115c22404434aaec4126"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

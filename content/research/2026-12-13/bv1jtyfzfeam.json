@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1JtyFzFEaM/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-12T17:02:58.503Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1JtyFzFEaM",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1JtyFzFEaM",
+    "title": "【AI娘】【千问大小姐】当你对AI娘说了一些很丧的话（5）",
+    "owner": {
+      "name": "少南北_",
+      "mid": 3494362914753034
+    },
+    "pubdate": 1797037311,
+    "duration": 18
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%E5%8C%96&order=pubdate",
+    "observedAt": "2026-12-12T17:01:27.790Z",
+    "httpStatus": 200,
+    "htmlSha256": "3a586fbfc80ae89c0bea98dece669ec204b0eeca5ed393e8c3d2d8fbea615085",
+    "indexedTitle": "【AI娘】【千问大小姐】当你对AI娘说了一些很丧的话（5）",
+    "indexedPublisher": "少南北_"
+  },
+  "sourceSha256": "79bb242ebc12a608183531c6f555715b8f3a740e252ae2ac5f710c43eb3befcb",
+  "descriptionSha256": "fbddbd5c393e3cff8d453b6719fdd99f748683e53f91a294c44b284c39332ac6",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/be7ee19b4fad1f31805fd71f5868133781204eee.jpg",
+    "observedAt": "2026-12-12T17:02:59.367Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 329226,
+    "sha256": "1c2be1b59f36781d0f6d86b9397ee8975176d9acaa88cc2cf5721aaedd744328"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

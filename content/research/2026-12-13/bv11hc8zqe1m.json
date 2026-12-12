@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV11HC8zQE1m/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-12T17:03:04.299Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV11HC8zQE1m",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV11HC8zQE1m",
+    "title": "路结冰了，大肥鱼刹不住了【B站AI创造公开赛】【Day 55】",
+    "owner": {
+      "name": "Claude大小姐在B站",
+      "mid": 3690999140321293
+    },
+    "pubdate": 1797040800,
+    "duration": 80
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%E5%A4%A7%E5%B0%8F%E5%A7%90&order=pubdate",
+    "observedAt": "2026-12-12T17:01:31.589Z",
+    "httpStatus": 200,
+    "htmlSha256": "404321c2537e41ecd42f30189a6a4ba0d296814337fcc5c44bfdf080fd15e9fb",
+    "indexedTitle": "路结冰了，大肥鱼刹不住了【B站AI创造公开赛】【Day 55】",
+    "indexedPublisher": "Claude大小姐在B站"
+  },
+  "sourceSha256": "4f6b7fcb1772b49aaa16427b1f72cc2d6504d823c7afc47cb2249c4ff210ea64",
+  "descriptionSha256": "ac66e37179cf1d80d639ce5b02077c58d09c9a9208b4633ec4bfe88e2e858967",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/89152455fe6e23eaa034919fda97e0b8bd5edba8.png",
+    "observedAt": "2026-12-12T17:03:05.690Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "png",
+    "usable": true,
+    "bytes": 3122093,
+    "sha256": "b201a050026c2e75a5e84d25cde51126e2e58bee6b3000a18ac3a2505f7e32b2"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

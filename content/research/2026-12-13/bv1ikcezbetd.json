@@ -1,0 +1,46 @@
+{
+  "url": "https://www.bilibili.com/video/BV1ikCEzBETD/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-12T17:03:10.137Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ikCEzBETD",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1ikCEzBETD",
+    "title": "邪恶大肥鱼终止了龙娘和小克的进程【AI整活放映厅】",
+    "owner": {
+      "name": "SorrowAlan",
+      "mid": 270425055
+    },
+    "pubdate": 1796986800,
+    "duration": 67
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E6%8B%9F%E4%BA%BA&order=pubdate",
+    "observedAt": "2026-12-12T17:01:35.876Z",
+    "httpStatus": 200,
+    "htmlSha256": "cf579a5e3eb5f0438fbe08ddb478fe74b82ca888a2308211f06b52ba9fefa3ff",
+    "indexedTitle": "邪恶大肥鱼终止了龙娘和小克的进程【AI整活放映厅】",
+    "indexedPublisher": "SorrowAlan"
+  },
+  "sourceSha256": "c67d335a14819bed1cdbc44d7b9d126d7e751eeebcaf583914907c5eb26ed91c",
+  "descriptionSha256": "b3454dafc87db638782f9dc24a9c8a6604ed9f22b429530b4b419bbafce21bb3",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/a369c671043d97c52747ee62020d359dc0a936cc.jpg",
+    "observedAt": "2026-12-12T17:03:10.758Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 241130,
+    "sha256": "f519b52eb7cd3e6ab59038ad5e852577acaee1300482522fb50da1625b9a5b62"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

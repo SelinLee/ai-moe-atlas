@@ -1,0 +1,50 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Z3yczfE3i/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-12T17:03:04.319Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Z3yczfE3i",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1Z3yczfE3i",
+    "title": "大肥鱼：和Claude大小姐一起躲雨！",
+    "owner": {
+      "name": "一颗佩佩",
+      "mid": 3546731790731931
+    },
+    "pubdate": 1797062400,
+    "duration": 134
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%E5%A4%A7%E5%B0%8F%E5%A7%90&order=pubdate",
+    "observedAt": "2026-12-12T17:01:31.589Z",
+    "httpStatus": 200,
+    "htmlSha256": "404321c2537e41ecd42f30189a6a4ba0d296814337fcc5c44bfdf080fd15e9fb",
+    "indexedTitle": "大肥鱼：和Claude大小姐一起躲雨！",
+    "indexedPublisher": "一颗佩佩"
+  },
+  "sourceSha256": "a3964fa18419eb990c7ea30d9411c2da7e1c4b13a31b61639112dfcbe4b8a2a9",
+  "descriptionSha256": "e3483172d3f2c4a697aec95223605578873f1060e59e888a61ac7e250ec1cf66",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    },
+    {
+      "publisherId": 23315338,
+      "name": "这个刀子真甜"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/9b1b3cb8fa7b64761db0c3e7c698f47dfc3253ef.jpg",
+    "observedAt": "2026-12-12T17:03:05.042Z",
+    "httpStatus": 200,
+    "width": 2048,
+    "height": 1152,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 234860,
+    "sha256": "344865a3bb0c86a6c7d33d3751dec541292d05f88360e481b921ede60dcc18da"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

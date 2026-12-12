@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1kJyFzvEZk/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-12T17:03:01.149Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kJyFzvEZk",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1kJyFzvEZk",
+    "title": "【科普向】空悲切：《Gemini酱把我的笔记拿去说书了》",
+    "owner": {
+      "name": "Muto_66",
+      "mid": 15475629
+    },
+    "pubdate": 1797034258,
+    "duration": 35
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%E5%8C%96&order=pubdate",
+    "observedAt": "2026-12-12T17:01:27.790Z",
+    "httpStatus": 200,
+    "htmlSha256": "3a586fbfc80ae89c0bea98dece669ec204b0eeca5ed393e8c3d2d8fbea615085",
+    "indexedTitle": "【科普向】空悲切：《Gemini酱把我的笔记拿去说书了》",
+    "indexedPublisher": "Muto_66"
+  },
+  "sourceSha256": "93e8839a7f2f41baa96e26d1103454638427f5d7907ffc6505e1425e3d73f8a1",
+  "descriptionSha256": "bfc318b041717f14cb0e789bb59e6f6b2ea6a6c9c636a87751334f1017876ebd",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/53b62cbc3cae3c199e10488db2f16557441b8dd7.jpg",
+    "observedAt": "2026-12-12T17:03:01.698Z",
+    "httpStatus": 200,
+    "width": 1440,
+    "height": 810,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 304490,
+    "sha256": "0ec4475a5aa48cc7749452e1802e1d1fd143205601c3b36811bf18ecc97e6b98"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

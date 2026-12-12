@@ -1,0 +1,46 @@
+{
+  "url": "https://www.bilibili.com/video/BV1UWCozNEYz/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-12T17:03:21.870Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1UWCozNEYz",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1UWCozNEYz",
+    "title": "《Localhost☆千问大小姐！》",
+    "owner": {
+      "name": "kill雪碧",
+      "mid": 302213511
+    },
+    "pubdate": 1796998390,
+    "duration": 131
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%8D%83%E9%97%AE%E5%A4%A7%E5%B0%8F%E5%A7%90&order=pubdate",
+    "observedAt": "2026-12-12T17:01:48.668Z",
+    "httpStatus": 200,
+    "htmlSha256": "a79066a3343426dec86256cf4b497a2a7feb0f1e9584e3e3a854c9316d69404e",
+    "indexedTitle": "《Localhost☆千问大小姐！》",
+    "indexedPublisher": "kill雪碧"
+  },
+  "sourceSha256": "2faf9b5c99b7cf1c2b3c498ea7d35f71e9daaed3299d5fd44db50c770e2e9c1e",
+  "descriptionSha256": "86ed5ed55a7b8b1074d10f126350011d2be21cad08042ef0abe21f9c359adff8",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/bce137548be22dd3b7360c30262094d4ebda7739.jpg",
+    "observedAt": "2026-12-12T17:03:22.629Z",
+    "httpStatus": 200,
+    "width": 1672,
+    "height": 940,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 298016,
+    "sha256": "fe9b39e6bbc34fcd64775da84c7f7ee3ea9123fb38cce0f21c6659b9c3419a1b"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

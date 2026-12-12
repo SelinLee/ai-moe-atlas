@@ -1,0 +1,47 @@
+{
+  "url": "https://www.bilibili.com/video/BV1sWyPzEEhQ/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-12T17:02:24.728Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1sWyPzEEhQ",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1sWyPzEEhQ",
+    "title": "千本樱-大肥鱼＆claudeの双人舞",
+    "owner": {
+      "name": "大肥鱼呦喂",
+      "mid": 510163442
+    },
+    "pubdate": 1797092907,
+    "duration": 41
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-12T17:01:23.750Z",
+    "httpStatus": 200,
+    "htmlSha256": "a92d530d8c8606ea015d6c27dc755257c722c04c314c6f0d1e98b6105fbfcea4",
+    "indexedTitle": "千本樱-大肥鱼＆claudeの双人舞",
+    "indexedPublisher": "大肥鱼呦喂"
+  },
+  "sourceSha256": "8ff88f535a3f32f86d9183e589b9acc7ea469236025334b8294613de3011f9b9",
+  "descriptionSha256": "0805a55cf3b83a6cdc33602034930f63753ec3941e0c0480a045603d9893e81c",
+  "verifiedPublicReferences": [
+    {
+      "role": "original-song",
+      "title": "黒うさP · WhiteFlame feat. 初音ミク",
+      "url": "https://www.youtube.com/watch?v=shs0rAiwsGQ"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/67750dff1adc8844ed628b3f67d394ed6b8bc2bc.jpg",
+    "observedAt": "2026-12-12T17:02:28.024Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 184159,
+    "sha256": "365e9e055968913e0337ecb80b2adaf3ef98f106f87b55b2e02ffe9243fc7308"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

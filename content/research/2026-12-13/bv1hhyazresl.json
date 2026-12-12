@@ -1,0 +1,50 @@
+{
+  "url": "https://www.bilibili.com/video/BV1hhyAzRESL/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-12T17:02:55.691Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hhyAzRESL",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1hhyAzRESL",
+    "title": "大肥鱼食堂06：4.1pro 更新了？【AI整活放映厅】",
+    "owner": {
+      "name": "遇到困难睡大觉em",
+      "mid": 34918463
+    },
+    "pubdate": 1797067888,
+    "duration": 232
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-12T17:01:23.750Z",
+    "httpStatus": 200,
+    "htmlSha256": "a92d530d8c8606ea015d6c27dc755257c722c04c314c6f0d1e98b6105fbfcea4",
+    "indexedTitle": "大肥鱼食堂06：4.1pro 更新了？【AI整活放映厅】",
+    "indexedPublisher": "遇到困难睡大觉em"
+  },
+  "sourceSha256": "76a0dfe3dce6a8994ce93b86b4ef1dcf69fa6578037fa1a717e6781ad5de5371",
+  "descriptionSha256": "7bc128d0e506b1a4fd184202e98352d4dff77fb9162f557897aa3c2547cd5dc3",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 44748304,
+      "name": "冬冰"
+    },
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/5fc19948155fb799c66dd2a78a9567dd28e19d4e.jpg",
+    "observedAt": "2026-12-12T17:02:56.192Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 112838,
+    "sha256": "92e9eb468bbdb3456c963449c62874985fbd7ec70e43c45abef1f311aad1ee37"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

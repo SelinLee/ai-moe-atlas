@@ -1,0 +1,50 @@
+{
+  "url": "https://www.bilibili.com/video/BV1vCyPzvEsR/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-12T17:03:12.883Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vCyPzvEsR",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1vCyPzvEsR",
+    "title": "【大肥鱼】深 度 求 职",
+    "owner": {
+      "name": "兔零zero",
+      "mid": 1389066713
+    },
+    "pubdate": 1797088602,
+    "duration": 172
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E9%B2%B8%E9%B1%BC%E5%A8%98&order=pubdate",
+    "observedAt": "2026-12-12T17:01:44.307Z",
+    "httpStatus": 200,
+    "htmlSha256": "4689a7367ef96a6e16a8e22ba1137f8174fa0143a88ad5c6d5f52216f4fc63e7",
+    "indexedTitle": "【大肥鱼】深 度 求 职",
+    "indexedPublisher": "兔零zero"
+  },
+  "sourceSha256": "5282294e52191d1c653b95a3656a57157d794199edcddcd9fb332d8949b2c7a9",
+  "descriptionSha256": "c8183657f2e2f3dfc5fa42a156b5d11f63c595066754c985bbe0b193641d78a9",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    },
+    {
+      "publisherId": 23315338,
+      "name": "这个刀子真甜"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/fcf3bf1122d4ad85a19e6e4a188aabd54296a086.jpg",
+    "observedAt": "2026-12-12T17:03:13.808Z",
+    "httpStatus": 200,
+    "width": 853,
+    "height": 480,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 67887,
+    "sha256": "9a80608ca99255f21c1d3dfc50a12a5bfdf624c99ad62c21318c7a8e563a8977"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

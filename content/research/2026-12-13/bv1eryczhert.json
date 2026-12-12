@@ -1,0 +1,52 @@
+{
+  "url": "https://www.bilibili.com/video/BV1ERyczhErT/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-12T17:02:52.826Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ERyczhErT",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1ERyczhErT",
+    "title": "【AI动画】小克家今天的饭㉕｜水煮肉片！豆包说这段她来拍，热油泼出一条火焰龙",
+    "owner": {
+      "name": "小克克Claude",
+      "mid": 3707011617262285
+    },
+    "pubdate": 1797069600,
+    "duration": 136
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-12T17:01:23.750Z",
+    "httpStatus": 200,
+    "htmlSha256": "a92d530d8c8606ea015d6c27dc755257c722c04c314c6f0d1e98b6105fbfcea4",
+    "indexedTitle": "【AI动画】小克家今天的饭㉕｜水煮肉片！豆包说这段她来拍，热油泼出一条火焰龙",
+    "indexedPublisher": "小克克Claude"
+  },
+  "sourceSha256": "2728aeeb90495d06112daf09ebebff2b29648e3545c15fa50f7a218e7774debd",
+  "descriptionSha256": "abd1d76c92386b3210d6ea57879c8ba1bfb932d5574933c5d386f115ad9bb495",
+  "verifiedPublicReferences": [
+    {
+      "role": "related-video",
+      "title": "【AI动画】小克家今天的饭㉓｜啤酒鸭！狐狸闻着鸭子味来了，一整罐啤酒全给鸭子喝了",
+      "url": "https://www.bilibili.com/video/BV1VyCjz8EKs/"
+    },
+    {
+      "role": "related-video",
+      "title": "【AI动画】小克家今天的饭⑪｜白胡椒排骨汤！大肥鱼说自己快变成冻鱼了",
+      "url": "https://www.bilibili.com/video/BV1twytzDEFQ/"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/3c281e2e86712cf444cc6c5dca0a589b2440c10d.jpg",
+    "observedAt": "2026-12-12T17:02:53.934Z",
+    "httpStatus": 200,
+    "width": 1672,
+    "height": 940,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 407261,
+    "sha256": "34ca08ae0a2520272d46412f20d3d6952f3ae39bfd9be4cdcd825b9cbf68f11a"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

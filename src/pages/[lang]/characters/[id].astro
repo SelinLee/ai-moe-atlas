@@ -2,6 +2,7 @@
 import { readFile } from 'node:fs/promises';
 import Layout from '../../../layouts/Layout.astro';
 import UploadCoverLink from '../../../components/UploadCoverLink.astro';
+import CreatorGallery from '../../../components/CreatorGallery.astro';
 import ExpressionGrid from '../../../components/ExpressionGrid.astro';
 import ModelPreview from '../../../components/ModelPreview.astro';
 import { characterModel } from '../../../lib/models';
@@ -31,6 +32,7 @@ const roles={zh:{'original-character':'原角色作者','secondary-design':'二�
  {model&&<ModelPreview model={model} lang={lang}/>}
  <div class="detail-columns"><section class="panel"><h2>{s.about}</h2><p>{c.story[lang]}</p><h3>{s.features}</h3><p>{c.features[lang]}</p><h3>{s.changes}</h3><p>{c.downloadable?s.changesText:s.referenceNote}</p></section><section class="panel"><h2>{s.sourceChain}</h2><ol class="source-chain">{c.attribution.map(a=><li><small>{roles[a.role as keyof typeof roles]}</small><a href={a.url} target="_blank" rel="noopener noreferrer">{a.name} ↗</a>{'publication' in a&&a.publication&&<small><a href={a.publication} target="_blank" rel="noopener noreferrer">{s.upstream}</a></small>}</li>)}</ol><p>{c.provenanceNote[lang]}</p><div class="file-links"><a href={c.originalPublication} target="_blank" rel="noopener noreferrer">{s.upstream} ↗</a>{!coverInHero&&<UploadCoverLink publication={c.originalPublication} lang={lang}/>}<a href={c.licenseUrl} target="_blank" rel="noopener noreferrer">{s.license} ↗</a></div></section></div>
  {'observations' in c&&c.observations&&<section class="panel observation-panel"><h2>{b.evidence}</h2><p>{b.evidenceNote}</p><ul class="source-chain">{c.observations.map(o=><li><a href={o.url} target="_blank" rel="noopener noreferrer">{o.title} ↗</a><small>{o.publisher} · {o.reviewedAt}</small></li>)}</ul></section>}
+ <CreatorGallery id={c.id} lang={lang}/>
  {c.downloadable&&<><section class="detail-assets"><div class="section-title"><h2>{s.assets}</h2><span class="license-badge">{usageLabel}</span></div><ExpressionGrid character={c} lang={lang}/></section><section class="panel"><h2>{s.provenance}</h2><p>{manifest.source.rights.terms?.[lang]??s.rightsText}</p><div class="file-links"><a download href={path(`collected/${c.id}/manifest.json`)}>{s.manifest}</a><a download href={path(`collected/${c.id}/source.json`)}>{s.sources}</a></div>{manifest.source.originals.map(o=><div class="lead-item" style="margin-top:14px"><div><h3>{o.label[lang]}</h3><p>{s.native}: {o.width} × {o.height} · SHA-256: <code>{o.sha256.slice(0,16)}…</code></p></div><a download href={path(o.localPath)}>{s.originalFile} ↓</a><a download href={path(`collected/${c.id}/${o.id}/large-1024.png`)}>{s.large} ↓</a></div>)}<p class="subtle" style="margin:14px 0">{s.upscaleNote}</p><h3>{s.attribution}</h3><pre class="copy-credit" id="credit">{credit}</pre><button class="button secondary" id="copy-credit" data-done={s.copied} data-failed={s.copyFailed}>{s.copy}</button><span id="copy-status" class="status" role="status"></span></section></>}
 </Layout>
 <script>

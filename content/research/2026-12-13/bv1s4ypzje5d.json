@@ -1,0 +1,57 @@
+{
+  "url": "https://www.bilibili.com/video/BV1s4yPzjE5d/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-12T17:02:29.765Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1s4yPzjE5d",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1s4yPzjE5d",
+    "title": "【求生吧！蓝色大肥鱼】1-3合集",
+    "owner": {
+      "name": "忘了退货",
+      "mid": 3493270426486789
+    },
+    "pubdate": 1797091618,
+    "duration": 2104
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-12T17:01:23.750Z",
+    "httpStatus": 200,
+    "htmlSha256": "a92d530d8c8606ea015d6c27dc755257c722c04c314c6f0d1e98b6105fbfcea4",
+    "indexedTitle": "【求生吧！蓝色大肥鱼】1-3合集",
+    "indexedPublisher": "忘了退货"
+  },
+  "sourceSha256": "c29e88b9d63ae7afa956a22c6e27f2773fd3147d0ac9e63cae1d02f9c475520b",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "verifiedPublicReferences": [
+    {
+      "role": "related-video",
+      "title": "梁子，你没有心...《求生吧！蓝色大肥鱼》第一集【自制AI动画】",
+      "url": "https://www.bilibili.com/video/BV1K9yazaE1H/"
+    },
+    {
+      "role": "related-video",
+      "title": "大小姐，你搁这儿带货来了？《求生吧！蓝色大肥鱼》第二集【自制AI动画】",
+      "url": "https://www.bilibili.com/video/BV1jk1gzWEhy/"
+    },
+    {
+      "role": "related-video",
+      "title": "【求生吧！蓝色大肥鱼】第三集 深度求索要完蛋了！【AI整活放映厅】",
+      "url": "https://www.bilibili.com/video/BV1MwCHzeEWd/"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/98e82d111848c989b5d1b8af6ea55ec84f72db30.jpg",
+    "observedAt": "2026-12-12T17:02:33.094Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 357640,
+    "sha256": "26490967a852b5e43f0ede6627ee0af27413b186f45813d4297aef41043d5284"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

@@ -38,7 +38,7 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [GLM the fox · ZCode](https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md) · [Claude “Xiao Ke” · deslop writing card](https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md) · [DeepSeek whale girl · QQ chat](https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md)
 
 <!-- category-picks:songs -->
-**[🎵 Songs](#songs)** · 328 tracks\
+**[🎵 Songs](#songs)** · 329 tracks\
 [Humans Are Cats · Fat Fish cover](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [My Sorrow Is Made of Water · White Dragon Girl redraw](https://www.bilibili.com/video/BV14Cnu64ErL/) · [DeepSeek and GPT · Mesmerizer](https://www.bilibili.com/video/BV1a84G6sEu6/)
 
 <!-- category-picks:stickers -->
@@ -46,7 +46,7 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [雾雪 · original Fat Fish and GPT-girl sticker publication](https://www.bilibili.com/video/BV13xnt6QE6s/) · [Gemini Cat Girl · Reactions and Earless Variants](https://www.bilibili.com/opus/1264669110489317411) · [GPT Girl · QQ Bot Stickers](https://www.bilibili.com/video/BV1PCJy6nEm3/)
 
 <!-- category-picks:rigs -->
-**[🧩 Rigged models](#rigs)** · 20 entries\
+**[🧩 Rigged models](#rigs)** · 21 entries\
 [Oujingjing · Live2D original release](https://www.bilibili.com/video/BV1djx46iEuH/) · [水原镜 · Blue Fat Fish MMD distribution](https://www.aplaybox.com/details/model/j9z4quaACJV1) · [木子恶魔 · Blue Fat Fish VRM original release](https://www.aplaybox.com/details/model/ayXkRzVflmnd)
 
 <!-- category-picks:comics -->
@@ -54,7 +54,7 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [AI GIRLS · First Meeting · Original Comic](https://www.bilibili.com/video/BV15Npa6zE44/) · [Kawamura · Yoshida’s Halloween](https://note.com/chatgpt_ysd/n/n43469edeace1) · [Kawamura · Gemini’s Right to Decide](https://note.com/chatgpt_ysd/n/na1af2456310d)
 
 <!-- category-picks:animations -->
-**[🎬 Animation & fan videos](#animations)** · 2766 records\
+**[🎬 Animation & fan videos](#animations)** · 2796 records\
 [What If the Chat Window Were Her Whole World?](https://www.bilibili.com/video/BV1xCai6aE9g/) · [Fat Fish’s Shared Apartment · Season 2 compilation](https://www.bilibili.com/video/BV14F1uzPEPH/) · [Night Eleven · The Reluctant Dragon](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
@@ -62,7 +62,7 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [dsh-TUI · Deepy the Pixel Whale](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D coding companion](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Kimi Girl · Windows Task Companion](https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md)
 
 <!-- category-picks:sources -->
-**[📚 Creator works & sources](#sources)** · 419 sources\
+**[📚 Creator works & sources](#sources)** · 420 sources\
 [Shangshan · Whale Girl original](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini family illustration](https://www.bilibili.com/opus/1273349110528737288) · [Kawamura · Drawing Yoshiko](https://note.com/chatgpt_ysd/n/n8f944ccfc36e)
 
 <a id="references"></a>
@@ -76,6 +76,8 @@ SelinLee used AI to make turnarounds, character sheets, doodle avatars and emote
 <a id="characters"></a>
 
 ### 🎨 Character atlas
+
+Browse 甶丶’s portraits, turnarounds, chibis and avatars in Pixiv page order. Each set links to 13 matching files on the artist’s GitHub. [MAI](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-mai-dual-forms/) · [Nemotron](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-nemotron-dual-forms/) · [WorkBuddy](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-workbuddy-dual-forms/)
 
 [Gemma Girl](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-gemma-dual-forms/) holds a floating ruby, while [WorkBuddy Girl](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-workbuddy-dual-forms/) trades a guild scroll for a desktop checklist. Each pack by 甶丶 includes two standard portraits and two matching turnarounds under CC BY-NC-SA 4.0.
 
@@ -328,6 +330,8 @@ Find chat stickers, paired reactions and expression variants by character or moo
 
 ### 🧩 Rigged models
 
+[Claude the Little Crab · YSM model](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs&type=ysm#ccci202-claude-ysm) · See ccci202’s video for access instructions. The files and rig have yet to be tested.
+
 These three rig entries link to the preview images published in the pinned project versions. [GPT Dragon Girl · Live2D work companion](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#gpt-dragon-live2d-companion) · [DSH Live2D Pet · Whale Maid](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#brony-whale-maid-live2d) · [Claude Girl · 2.5D Rigged Desktop Pet](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#deanzhang-claude-2-5d-desktop-pet)
 
 Added the Oujingjing Live2D release. The creator credits the original and adapted designs and the rigger, and prohibits resale and separate redistribution. [Original release and terms](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#zhenyan-oujingjing-live2d-release)
@@ -480,6 +484,8 @@ The top ten by Bilibili’s official cumulative likes. Ties use publication date
 [#7](content/research/2026-12-13/bilibili-cumulative-likes-top-twenty.json) · Using the last confirmed counts after an unsuccessful recheck
 
 <!-- animation-ranking:end -->
+
+Added official like counts and cover links for 30 fan works, indexed Localhost☆Miss Qwen! and linked the Senbonzakura duet and Whale Lantern to their songs. [Like snapshot](content/research/2026-12-13/bilibili-cumulative-likes-december-13-gallery-and-fan-works.json) · [Sources](content/research/2026-12-13/verified-creator-galleries-and-fan-works.json)
 
 Linked eight original design images by 甶丶 for Qoder Girl and HappyWan Girl to their character PV. Added source links for the original P(doom) song, its upstream video and the Big Fat Fish adaptation, plus release credits for Qwen GO and Silent Lunar Surface. Added 32 fan works and refreshed cumulative likes for 24 entries. [Like snapshot](content/research/2026-12-11/bilibili-cumulative-likes-december-11-character-pv-and-music.json) · [Source review](content/research/2026-12-11/verified-character-pv-and-music.json)
 

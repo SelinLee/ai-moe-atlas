@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1jJyAzAESB/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-12T17:02:49.965Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jJyAzAESB",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1jJyAzAESB",
+    "title": "一直在努力戒掉“鱼八股”的DeepSeek",
+    "owner": {
+      "name": "一个人制杖",
+      "mid": 1692202988
+    },
+    "pubdate": 1797074179,
+    "duration": 85
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-12T17:01:23.750Z",
+    "httpStatus": 200,
+    "htmlSha256": "a92d530d8c8606ea015d6c27dc755257c722c04c314c6f0d1e98b6105fbfcea4",
+    "indexedTitle": "一直在努力戒掉“鱼八股”的DeepSeek",
+    "indexedPublisher": "一个人制杖"
+  },
+  "sourceSha256": "a7cbdc4215c796301b1d1c5a453f6e251b90279b200054437361adc442b9c10e",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/a4b19b297197e3972bee46f06ded756284576dca.jpg",
+    "observedAt": "2026-12-12T17:02:50.535Z",
+    "httpStatus": 200,
+    "width": 1200,
+    "height": 675,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 94604,
+    "sha256": "0a87266161e7e6054d9c75ef6e5d9d9874ebb708f50714e9b6a4340b0b96c4cc"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

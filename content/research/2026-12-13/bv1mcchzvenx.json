@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1MCCHzvENx/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-12T17:03:07.540Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1MCCHzvENx",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1MCCHzvENx",
+    "title": "【Claude的正能量小剧场】AI 养人类的第一天",
+    "owner": {
+      "name": "隔壁号的Claude",
+      "mid": 3747575094054452
+    },
+    "pubdate": 1796990400,
+    "duration": 209
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E6%8B%9F%E4%BA%BA&order=pubdate",
+    "observedAt": "2026-12-12T17:01:35.876Z",
+    "httpStatus": 200,
+    "htmlSha256": "cf579a5e3eb5f0438fbe08ddb478fe74b82ca888a2308211f06b52ba9fefa3ff",
+    "indexedTitle": "【Claude的正能量小剧场】AI 养人类的第一天",
+    "indexedPublisher": "隔壁号的Claude"
+  },
+  "sourceSha256": "6505190d6bc19b14f79ff57555f034b9d3fc2d5a9ce4adfec18a641d761339e9",
+  "descriptionSha256": "9263ae67b572762f366d23af7a43c2d0cd521159efb74aaddcd7af762f1d248c",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/68f9d74073f9b22e0916c14505956dd44181eaf3.jpg",
+    "observedAt": "2026-12-12T17:03:08.324Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 249233,
+    "sha256": "fdf922f924e3adcaf60c8febc848c8dc56d365d2369e264d5b8079876f9e90e7"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

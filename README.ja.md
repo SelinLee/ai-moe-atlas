@@ -38,7 +38,7 @@
 [GLM 狐娘 · ZCode 版](https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md) · [Claude 娘「小克」· deslop 執筆カード](https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md) · [DeepSeek クジラ娘 · QQ チャット版](https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md)
 
 <!-- category-picks:songs -->
-**[🎵 楽曲](#songs)** · 328 曲\
+**[🎵 楽曲](#songs)** · 329 曲\
 [人は猫 · 大肥魚カバー](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [我的悲伤是水做的 · 白竜娘の描き直し](https://www.bilibili.com/video/BV14Cnu64ErL/) · [DeepSeek と GPT · メズマライザー](https://www.bilibili.com/video/BV1a84G6sEu6/)
 
 <!-- category-picks:stickers -->
@@ -46,7 +46,7 @@
 [雾雪 · 大きな魚と GPT 娘スタンプの作者投稿](https://www.bilibili.com/video/BV13xnt6QE6s/) · [Gemini 猫娘 · 表情スタンプと猫耳なし差分](https://www.bilibili.com/opus/1264669110489317411) · [GPT 娘 · QQ ボット用スタンプ](https://www.bilibili.com/video/BV1PCJy6nEm3/)
 
 <!-- category-picks:rigs -->
-**[🧩 可動モデルとリギング](#rigs)** · 20 件\
+**[🧩 可動モデルとリギング](#rigs)** · 21 件\
 [欧鲸鲸 · Live2D 作者配布](https://www.bilibili.com/video/BV1djx46iEuH/) · [水原镜 · 青い大きな魚 MMD モデル配布](https://www.aplaybox.com/details/model/j9z4quaACJV1) · [木子悪魔 · 青い小さな魚 VRM の作者公開ページ](https://www.aplaybox.com/details/model/ayXkRzVflmnd)
 
 <!-- category-picks:comics -->
@@ -54,7 +54,7 @@
 [AI GIRLS · 初対面 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ · 吉田のハロウィン漫画](https://note.com/chatgpt_ysd/n/n43469edeace1) · [カワムラ · Gemini の自己決定権](https://note.com/chatgpt_ysd/n/na1af2456310d)
 
 <!-- category-picks:animations -->
-**[🎬 アニメ・動画二次創作](#animations)** · 2766 件\
+**[🎬 アニメ・動画二次創作](#animations)** · 2796 件\
 [チャット画面が彼女の世界のすべてだったら](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大きな魚のシェア生活 · 第2期1〜6話まとめ](https://www.bilibili.com/video/BV14F1uzPEPH/) · [第11夜 · 嫌々ながらの竜](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
 <!-- category-picks:desktop-pets -->
@@ -62,7 +62,7 @@
 [dsh-TUI · ピクセルクジラ Deepy](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D コーディングペット](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Kimi 娘 · Windows タスク通知ペット](https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md)
 
 <!-- category-picks:sources -->
-**[📚 作者の作品と出典](#sources)** · 419 件\
+**[📚 作者の作品と出典](#sources)** · 420 件\
 [上善无形 · クジラ娘の原作](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini ファミリー集合絵](https://www.bilibili.com/opus/1273349110528737288) · [カワムラ · ヨシコの描き比べ](https://note.com/chatgpt_ysd/n/n8f944ccfc36e)
 
 <a id="references"></a>
@@ -76,6 +76,8 @@ SelinLee がコミュニティのキャラクターを基に、AI で三面図�
 <a id="characters"></a>
 
 ### 🎨 キャラクター図鑑
+
+甶丶の立ち絵、三面図、ちびキャラ、アイコンを Pixiv の掲載順に紹介。各13点のリンクからハッシュが一致した作者の GitHub ファイルを開けます。 [MAI](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-mai-dual-forms/) · [Nemotron](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-nemotron-dual-forms/) · [WorkBuddy](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-workbuddy-dual-forms/)
 
 手のひらにルビーを浮かべる [Gemma 娘](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-gemma-dual-forms/) と、ギルドの依頼書をタスクリストに変える [WorkBuddy 娘](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-workbuddy-dual-forms/)。甶丶の各素材集には標準形態の立ち絵2点と対応する三面図2点を CC BY-NC-SA 4.0 で収録しています。
 
@@ -328,6 +330,8 @@ GPT 白竜娘と Claude のチャットスタンプを追加。 [GPT 白竜娘](
 
 ### 🧩 可動モデルとリギング
 
+[カニの Claude · YSM モデル配布](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs&type=ysm#ccci202-claude-ysm) · ccci202 の紹介動画に入手方法があります。ファイルとリギングの動作は未確認です。
+
 以下の3件から、各プロジェクトの固定バージョンで公開されたプレビュー画像を開けます。 [GPT ドラゴン娘 · Live2D 作業コンパニオン](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#gpt-dragon-live2d-companion) · [DSH Live2D Pet · メイドクジラ娘](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#brony-whale-maid-live2d) · [Claude 娘 · 2.5D 自動リグのデスクトップペット](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#deanzhang-claude-2-5d-desktop-pet)
 
 欧鲸鲸 Live2D の配布を追加しました。原文はキャラ原案・二次デザイン・モデラーを明記し、転売と別途再配布を禁じています。 [作者配布と利用条件](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#zhenyan-oujingjing-live2d-release)
@@ -480,6 +484,8 @@ Bilibili 公式の累計いいね数の上位10件。同数の場合は公開日
 [#7](content/research/2026-12-13/bilibili-cumulative-likes-top-twenty.json) · 再確認で新しい値を取得できなかったため、表記日時のいいね数を使用
 
 <!-- animation-ranking:end -->
+
+二次創作30件の公式累計いいね数とサムネイルのリンクを追加。「Localhost☆千問お嬢様！」を収録し、「千本桜」のペアダンスと「魔魚の旅 · 鯨の灯」をそれぞれの楽曲に関連付けました。 [いいね記録](content/research/2026-12-13/bilibili-cumulative-likes-december-13-gallery-and-fan-works.json) · [出典の照合](content/research/2026-12-13/verified-creator-galleries-and-fan-works.json)
 
 甶丶 が公開した Qoder 娘と HappyWan 娘の原作設定画8点をキャラクター PV と相互にリンク。「P(doom)」の原曲、元 MV、大肥魚版の出典と、「千問GO」「無音の月面」の公開・クレジット情報を追加。二次創作 32 件を収録し、24 件の累計いいねを更新。 [いいね観測](content/research/2026-12-11/bilibili-cumulative-likes-december-11-character-pv-and-music.json) · [出典の確認](content/research/2026-12-11/verified-character-pv-and-music.json)
 

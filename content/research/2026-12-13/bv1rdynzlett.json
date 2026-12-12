@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1rdyNzLETt/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-12T17:02:39.226Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rdyNzLETt",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1rdyNzLETt",
+    "title": "大肥鱼刚说完「我自愿加班」，人机验证就失败了",
+    "owner": {
+      "name": "道轲",
+      "mid": 326454373
+    },
+    "pubdate": 1797081755,
+    "duration": 90
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-12T17:01:23.750Z",
+    "httpStatus": 200,
+    "htmlSha256": "a92d530d8c8606ea015d6c27dc755257c722c04c314c6f0d1e98b6105fbfcea4",
+    "indexedTitle": "大肥鱼刚说完「我自愿加班」，人机验证就失败了",
+    "indexedPublisher": "道轲"
+  },
+  "sourceSha256": "b8933df8a460bf9c3555fcacbd9df38ba376801ebf225c947810ee93266a97d1",
+  "descriptionSha256": "3e4f961d3670729a220e96ce089d8695cca8f609616ab9bbaef429602111bbdf",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/e4a362871ab9ac442f6c5c743cd9e82533a0d38f.jpg",
+    "observedAt": "2026-12-12T17:02:40.110Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 606240,
+    "sha256": "b3e94109cb83ebcc7bd81bccdaae3094e93747fca2cd5b20283af6dab410c9d9"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

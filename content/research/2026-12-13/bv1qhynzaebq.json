@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1QhyNzaEBq/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-12T17:02:34.836Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1QhyNzaEBq",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1QhyNzaEBq",
+    "title": "咕嘎双十二去买电脑被蓝色大肥鱼套路，可喜可乐，咕嘎",
+    "owner": {
+      "name": "无敌檬",
+      "mid": 68446404
+    },
+    "pubdate": 1797085998,
+    "duration": 32
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-12T17:01:23.750Z",
+    "httpStatus": 200,
+    "htmlSha256": "a92d530d8c8606ea015d6c27dc755257c722c04c314c6f0d1e98b6105fbfcea4",
+    "indexedTitle": "咕嘎双十二去买电脑被蓝色大肥鱼套路，可喜可乐，咕嘎",
+    "indexedPublisher": "无敌檬"
+  },
+  "sourceSha256": "b2c21401358905a6876d51ed22169f967b05abd7a06dbfa9ee8435d9550424b9",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/18dff37470116ca96a4c5450b6760530d430b6c8.jpg",
+    "observedAt": "2026-12-12T17:02:36.728Z",
+    "httpStatus": 200,
+    "width": 720,
+    "height": 540,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 165916,
+    "sha256": "23d7ca2ea994c1ab166f20091582a54277249edcc515d32ace638376ef38e56a"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

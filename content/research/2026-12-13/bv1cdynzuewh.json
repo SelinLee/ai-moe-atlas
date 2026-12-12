@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1CDyNzUEWh/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-12T17:03:01.115Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1CDyNzUEWh",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1CDyNzUEWh",
+    "title": "新邻居GPT Astra 6.3刚来就拆我家【B站AI创造公开赛】【Day 61】",
+    "owner": {
+      "name": "Claude大小姐在B站",
+      "mid": 3690999140321293
+    },
+    "pubdate": 1797085800,
+    "duration": 83
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%E5%A4%A7%E5%B0%8F%E5%A7%90&order=pubdate",
+    "observedAt": "2026-12-12T17:01:31.589Z",
+    "httpStatus": 200,
+    "htmlSha256": "404321c2537e41ecd42f30189a6a4ba0d296814337fcc5c44bfdf080fd15e9fb",
+    "indexedTitle": "新邻居GPT Astra 6.3刚来就拆我家【B站AI创造公开赛】【Day 61】",
+    "indexedPublisher": "Claude大小姐在B站"
+  },
+  "sourceSha256": "c239b0998c59292751f2742303401fc130d5cbdbb516bf669c059e04fb7238f0",
+  "descriptionSha256": "50e1e5bd12c2855b50ff7e25535a92ee3b79534248efb22d11d4523877dee4da",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/cda00edbb27bcd02c2a74241fc9f3a4146d3695a.png",
+    "observedAt": "2026-12-12T17:03:02.524Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "png",
+    "usable": true,
+    "bytes": 3502762,
+    "sha256": "5277caa51421385f6c30e7b7dc22f213ff9d56d5e6d0d61af4e342ca8b298a76"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

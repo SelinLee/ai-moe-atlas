@@ -1,0 +1,50 @@
+{
+  "url": "https://www.bilibili.com/video/BV1VCywzoED7/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-12T17:02:46.922Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1VCywzoED7",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1VCywzoED7",
+    "title": "云端大模型负责派活，本地小模型负责住院【AI整活放映厅】",
+    "owner": {
+      "name": "H3ZHA",
+      "mid": 506924
+    },
+    "pubdate": 1797076995,
+    "duration": 195
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-12T17:01:23.750Z",
+    "httpStatus": 200,
+    "htmlSha256": "a92d530d8c8606ea015d6c27dc755257c722c04c314c6f0d1e98b6105fbfcea4",
+    "indexedTitle": "云端大模型负责派活，本地小模型负责住院【AI整活放映厅】",
+    "indexedPublisher": "H3ZHA"
+  },
+  "sourceSha256": "d7ace0738007b9aa20fe7fc5a7a3281bdf16b8cf3ed1a3396e610219e9518424",
+  "descriptionSha256": "17c537d90a6b3c9d1866269ca8eef69ee54043a4a1828cca31cb75f0e1b69b30",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    },
+    {
+      "publisherId": 23315338,
+      "name": "这个刀子真甜"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/9395a996062fee866519fbf2c6f1b068f2f700e7.jpg",
+    "observedAt": "2026-12-12T17:02:48.234Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 147034,
+    "sha256": "ccbf333ef5581121490bc603805a72e2fde920b57f29482494b82c843e622d8e"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}
