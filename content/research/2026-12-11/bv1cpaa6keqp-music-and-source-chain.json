@@ -1,0 +1,229 @@
+{
+  "url": "https://www.bilibili.com/video/BV1cPaa6kEqP/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T09:58:58.769Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1cPaa6kEqP",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1cPaa6kEqP",
+    "title": "大肥鱼单曲 - AI末日概率上升中↑【动画PV｜纯代码渲染 | Opus5.5 + GPT6Astra】【AI MV大赛】",
+    "owner": {
+      "name": "StuG_III",
+      "mid": 1487316
+    },
+    "pubdate": 1790518614,
+    "duration": 157
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20Claude%20GPT%20%E8%A7%92%E8%89%B2PV&order=pubdate",
+    "observedAt": "2026-12-11T09:57:20.786Z",
+    "httpStatus": 200,
+    "htmlSha256": "515c6e2efb868f4130e8baee7b9803f01d462622dc0570e52eecced6cc9d7e6f",
+    "indexedTitle": "大肥鱼单曲 - AI末日概率上升中↑【动画PV｜纯代码渲染 | Opus5.5 + GPT6Astra】【AI MV大赛】",
+    "indexedPublisher": "StuG_III"
+  },
+  "sourceSha256": "b70776e158cf39276f40c3b1efea217d112d70ae413afd7d82ffe4c36c654ffd",
+  "descriptionSha256": "950a38e0758bd7e0a0495d02870295f5523dc11f75d929589c71c74f7be94345",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/ef9b03c49806e9dba571f2157b281a883df1e2c5.jpg",
+    "observedAt": "2026-12-11T09:58:59.534Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 192152,
+    "sha256": "fec02ee7a8994339236e9cbb44395696f838f1a81b42bc1e8b9cbf187b70f5d5"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload.",
+  "earlierEvidence": {
+    "path": "content/research/2026-12-11/bv1cpaa6keqp.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "7b7b4bbd549913acd15ed76728759e22fcc7b1938c9ac8f13feec0e917279b10"
+  },
+  "originalSong": {
+    "releaseCover": {
+      "publication": "https://www.youtube.com/watch?v=uEB5E67vcPA",
+      "videoId": "uEB5E67vcPA",
+      "snapshotUrl": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DuEB5E67vcPA&format=json",
+      "observedAt": "2026-12-11T10:05:57.817Z",
+      "httpStatus": 200,
+      "sourceSha256": "8d0f5d5ef30a8c8821c401097ea17a25f39294a1b15cd6a2440fa01809903921",
+      "title": "P(doom)",
+      "publisher": "osmarks",
+      "publisherUrl": "https://www.youtube.com/@osmarks2361",
+      "imageUrl": "https://i.ytimg.com/vi/uEB5E67vcPA/hqdefault.jpg",
+      "imageObservedAt": "2026-12-11T10:06:00.603Z",
+      "imageHttpStatus": 200,
+      "sha256": "07d2eb0b68f03daae2c0fac332512633cdfc3e3300faf80a08ea13dd832bb63a",
+      "bytes": 34715,
+      "width": 480,
+      "height": 360
+    },
+    "creatorNotes": {
+      "url": "https://docs.osmarks.net/hypha/p(doom)_song_objectively_correct_interpretation",
+      "finalUrl": "https://docs.osmarks.net/hypha/p(doom)_song_objectively_correct_interpretation",
+      "httpStatus": 200,
+      "observedAt": "2026-12-11T10:13:36.698Z",
+      "sha256": "e396a1888457a32f6129b3f98a658ce5ca48c5011c4382c0996f3288362db861",
+      "title": "P(Doom) Song Objectively Correct Interpretation",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=uEB5E67vcPA",
+          "label": "YouTube release"
+        },
+        {
+          "url": "https://www.udio.com/songs/nWGKX16koD6scvvyNcfASi",
+          "label": "Udio generation"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=86fZ50TysOg",
+          "label": "Officially endorsed music video"
+        },
+        {
+          "url": "https://x.com/slimer48484/status/2097752569212756134",
+          "label": "\"Claude-Pop\" version from alternate Suno song variant"
+        },
+        {
+          "url": "https://www.udio.com/creators/MusicPerson",
+          "label": "MusicPerson"
+        }
+      ]
+    }
+  },
+  "upstream": {
+    "release": {
+      "publication": "https://www.youtube.com/watch?v=8j-hR4fJywU",
+      "videoId": "8j-hR4fJywU",
+      "snapshotUrl": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D8j-hR4fJywU&format=json",
+      "observedAt": "2026-12-11T10:05:57.906Z",
+      "httpStatus": 200,
+      "sourceSha256": "85f2703b50af079e622eea1fd85376e2f07deed0cd1aa6adfb261cd26f407ee2",
+      "title": "Claude Pop -  I'm Upping My P(Doom)",
+      "publisher": "OtherReality",
+      "publisherUrl": "https://www.youtube.com/@thisotherreality",
+      "imageUrl": "https://i.ytimg.com/vi/8j-hR4fJywU/hqdefault.jpg",
+      "imageObservedAt": "2026-12-11T10:06:05.995Z",
+      "imageHttpStatus": 200,
+      "sha256": "03c7b39eb34f8d785764c36c0321347f30f6ade23ba8b3e26f6245da2d3c98de",
+      "bytes": 19896,
+      "width": 480,
+      "height": 360
+    },
+    "readme": {
+      "path": "README.md",
+      "commit": "fa546a38092e75f2b079e6a86d6abc54dd525d17",
+      "url": "https://github.com/JohnHeibel/PDoomVideo/blob/fa546a38092e75f2b079e6a86d6abc54dd525d17/README.md",
+      "rawUrl": "https://raw.githubusercontent.com/JohnHeibel/PDoomVideo/fa546a38092e75f2b079e6a86d6abc54dd525d17/README.md",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-11T10:23:14.772Z",
+      "gitBlobSha": "6218e6b7265c54e17a73bd2dee96412e2d422ef3",
+      "sourceSha256": "30a612a163c5ebc0aab69154c15aa3a887c677f46e065d11ba88e944ad213526",
+      "bytes": 2777
+    },
+    "package": {
+      "path": "package.json",
+      "commit": "fa546a38092e75f2b079e6a86d6abc54dd525d17",
+      "url": "https://github.com/JohnHeibel/PDoomVideo/blob/fa546a38092e75f2b079e6a86d6abc54dd525d17/package.json",
+      "rawUrl": "https://raw.githubusercontent.com/JohnHeibel/PDoomVideo/fa546a38092e75f2b079e6a86d6abc54dd525d17/package.json",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-11T10:23:14.772Z",
+      "gitBlobSha": "16706d3a39fec3707488fee1a272ef0a38cfc350",
+      "sourceSha256": "6af1829a73800e5d8a32bd76d0678846190338f718bd11ea5dc1e239766bc4ef",
+      "bytes": 328
+    },
+    "declaredPackageLicense": "ISC",
+    "standaloneLicense": false
+  },
+  "adaptation": {
+    "readme": {
+      "path": "README.md",
+      "commit": "994366b44faeba9598d58465e7c0ea9d85589ae7",
+      "url": "https://github.com/StuGRua/PDoomVideo/blob/994366b44faeba9598d58465e7c0ea9d85589ae7/README.md",
+      "rawUrl": "https://raw.githubusercontent.com/StuGRua/PDoomVideo/994366b44faeba9598d58465e7c0ea9d85589ae7/README.md",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-11T10:23:14.772Z",
+      "gitBlobSha": "7befab206cdafd00f2fc062cd69de5ae652708bd",
+      "sourceSha256": "b5e4591469bbdab7eabbb6bc6eba04f45415a6e175943d4eccbdd90d97a03474",
+      "bytes": 5756
+    },
+    "license": {
+      "path": "LICENSE.md",
+      "commit": "994366b44faeba9598d58465e7c0ea9d85589ae7",
+      "url": "https://github.com/StuGRua/PDoomVideo/blob/994366b44faeba9598d58465e7c0ea9d85589ae7/LICENSE.md",
+      "rawUrl": "https://raw.githubusercontent.com/StuGRua/PDoomVideo/994366b44faeba9598d58465e7c0ea9d85589ae7/LICENSE.md",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-11T10:23:14.772Z",
+      "gitBlobSha": "6556beaa094fd35ed52820e89968ab0d261e09b3",
+      "sourceSha256": "71dea81fb91358daac46e866dd318029995227aa608327dca02f8b12d41bb49f",
+      "bytes": 1371
+    },
+    "notices": {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "commit": "994366b44faeba9598d58465e7c0ea9d85589ae7",
+      "url": "https://github.com/StuGRua/PDoomVideo/blob/994366b44faeba9598d58465e7c0ea9d85589ae7/THIRD_PARTY_NOTICES.md",
+      "rawUrl": "https://raw.githubusercontent.com/StuGRua/PDoomVideo/994366b44faeba9598d58465e7c0ea9d85589ae7/THIRD_PARTY_NOTICES.md",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-11T10:23:14.772Z",
+      "gitBlobSha": "046a1429f0b8764e3f39d92b7b8e4c20b095c1fc",
+      "sourceSha256": "92122db60a59bad9cdd8e33b239c0103fca5a2f6a8ae5ff2ea714aad08bcf9d9",
+      "bytes": 3638
+    },
+    "doomRightsLine": {
+      "line": 9,
+      "text": "5. **音乐与歌词**：沿用上游素材和来源说明，未找到独立完整的再分发与商业授权声明，不纳入本版 ISC 或角色许可。进一步使用应向相应权利人核实。"
+    },
+    "doomCreditLine": {
+      "line": 13,
+      "text": "正式形象主要参考 [1190fasheqi/dafeiyu-pet](https://github.com/1190fasheqi/dafeiyu-pet/tree/5b0e01856116bd2bae82df1f43c32faa5f056196) 的三视图。其 [MIT 许可](https://github.com/1190fasheqi/dafeiyu-pet/blob/5b0e01856116bd2bae82df1f43c32faa5f056196/LICENSE) 随附于 `LICENSES/dafeiyu-pet-MIT.txt`。本版未复制桌宠程序；使用参考图生成改编形象，再反绘为 SVG/PNG 图层，补充闭眼、嘴形、持杯、跑步、乐器姿态。原三视图、失败试稿及中间截图不在本公开版本中。"
+    }
+  },
+  "verifiedPublicReferences": [
+    {
+      "role": "uploader-profile",
+      "title": "StuG_III",
+      "url": "https://space.bilibili.com/1487316"
+    },
+    {
+      "role": "original-song",
+      "title": "osmarks · P(doom)",
+      "url": "https://www.youtube.com/watch?v=uEB5E67vcPA"
+    },
+    {
+      "role": "song-creator-notes",
+      "title": "osmarks · P(doom) notes",
+      "url": "https://docs.osmarks.net/hypha/p(doom)_song_objectively_correct_interpretation"
+    },
+    {
+      "role": "upstream-music-video",
+      "title": "OtherReality · Original code-rendered music video",
+      "url": "https://www.youtube.com/watch?v=8j-hR4fJywU"
+    },
+    {
+      "role": "pinned-upstream-source",
+      "title": "JohnHeibel · PDoomVideo",
+      "url": "https://github.com/JohnHeibel/PDoomVideo/blob/fa546a38092e75f2b079e6a86d6abc54dd525d17/README.md"
+    },
+    {
+      "role": "pinned-adaptation-source",
+      "title": "StuGRua · PDoomVideo",
+      "url": "https://github.com/StuGRua/PDoomVideo/blob/994366b44faeba9598d58465e7c0ea9d85589ae7/README.md"
+    },
+    {
+      "role": "adaptation-license-scope",
+      "title": "LICENSE.md · 许可范围",
+      "url": "https://github.com/StuGRua/PDoomVideo/blob/994366b44faeba9598d58465e7c0ea9d85589ae7/LICENSE.md"
+    },
+    {
+      "role": "third-party-credits",
+      "title": "THIRD_PARTY_NOTICES.md · 第三方署名",
+      "url": "https://github.com/StuGRua/PDoomVideo/blob/994366b44faeba9598d58465e7c0ea9d85589ae7/THIRD_PARTY_NOTICES.md"
+    },
+    {
+      "role": "uploader-cited-character-reference",
+      "title": "1190fasheqi · dafeiyu-pet",
+      "url": "https://github.com/1190fasheqi/dafeiyu-pet/tree/5b0e01856116bd2bae82df1f43c32faa5f056196"
+    }
+  ]
+}

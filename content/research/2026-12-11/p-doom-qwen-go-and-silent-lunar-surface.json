@@ -1,0 +1,74 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "songs": [
+    {
+      "id": "p-doom",
+      "sourceProof": {
+        "path": "content/research/2026-12-11/bv1cpaa6keqp-music-and-source-chain.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "3136adda65e3fcaffb145410f18d6a7f475dd3a0d15faa12a45fb0d47adfe0e3"
+      }
+    },
+    {
+      "id": "qwen-go",
+      "original": {
+        "url": "https://www.bilibili.com/video/BV1A5yzzVEs7/",
+        "cover": {
+          "publication": "https://www.bilibili.com/video/BV1A5yzzVEs7/",
+          "bvid": "BV1A5yzzVEs7",
+          "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1A5yzzVEs7",
+          "observedAt": "2026-12-11T08:21:00.240Z",
+          "httpStatus": 200,
+          "code": 0,
+          "publisherId": 3546929323575369,
+          "publisher": "千问APP",
+          "title": "大小姐驾到《千问GO》！",
+          "pubdate": 1795597200,
+          "imageUrl": "https://i0.hdslb.com/bfs/archive/3ac0f1903c911f1fdc4e1694e773acce118d8895.jpg",
+          "imageObservedAt": "2026-12-11T08:21:01.143Z",
+          "sha256": "5e0e7de21466fee7f0d390c1df53ff4bfb37990380eb1ef77de16a59b62e303a",
+          "bytes": 318631,
+          "width": 1672,
+          "height": 940
+        },
+        "evidence": {
+          "path": "content/research/2026-12-11/qwen-app-qwen-go-character-promotion.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "fe19a615ea97b6b74465d274b4e049a24af4a660b60deda79351cb29c9f380d6"
+        },
+        "sourceSha256": "9cc582b206cb59a637f703d3809b9b1cf5a7b445a2506b33b414a071fe192efe"
+      },
+      "citedVersions": [
+        {
+          "id": "bv1thcfzgezz",
+          "evidence": {
+            "path": "content/research/2026-12-11/bv1thcfzgezz.json",
+            "kind": "browser-metadata-extract",
+            "sha256": "5e8a92e29cbe2a61d989402feee8e7d3d2d49dce6dc39f35106feb55cc6a259a"
+          }
+        },
+        {
+          "id": "bv1qw1bzyeqt",
+          "evidence": {
+            "path": "content/research/2026-12-11/bv1qw1bzyeqt.json",
+            "kind": "browser-metadata-extract",
+            "sha256": "98daa71b502f49d7957e03e933c2b7550d94895e5d7bb74bf19af47ec6be30d3"
+          }
+        }
+      ]
+    },
+    {
+      "id": "silent-lunar-surface",
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1g1kdzmezj.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "9b7d7d4d50f3cb313f3d2a573f202e556cdbf72de5adb55159b8688501b6a085"
+      },
+      "credits": {
+        "lyrics": "kimi小咪",
+        "production": "kimi小咪",
+        "vocals": "大肥鱼蓝汐"
+      }
+    }
+  ]
+}

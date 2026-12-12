@@ -1,0 +1,39 @@
+{
+  "url": "https://www.bilibili.com/video/BV1STk9zxEH1/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T10:22:43.612Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1STk9zxEH1",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1STk9zxEH1",
+    "title": "大肥鱼审计小剧场",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1796661548,
+    "duration": 30
+  },
+  "discovery": {
+    "url": "https://xn--pssy23gqgbz2d718b.com/videos?page=2",
+    "observedAt": "2026-12-11T10:12:38.709Z",
+    "httpStatus": 200,
+    "htmlSha256": "23ebdcc9021442bd80dfcee062d462133304a08a2028704ab3b0064c6f7c2447",
+    "indexedTitle": "大肥鱼审计小剧场"
+  },
+  "sourceSha256": "c76565e9280f838c2f860d4ebbf5b66b2ccd47307b66a449e88971febe267c2c",
+  "descriptionSha256": "00dca60649c7169fd18b379811f53f537e0b05fd5b5dacc8370add782fbaac0d",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/613cece551f2de3ac2d21da70a6be5e5654bb7fd.jpg",
+    "observedAt": "2026-12-11T10:22:45.023Z",
+    "httpStatus": 200,
+    "width": 1080,
+    "height": 607,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 108544,
+    "sha256": "274e03f5879c50dc9c6d3f91e537f817c56b3d2a553e20157740e9598e1f47db"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

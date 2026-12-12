@@ -90,11 +90,13 @@ try {
   assert.equal(await page.locator('main a[download], .detail-art img').count(),0);
   await page.goto(`${origin}/${lang}/?model=stepfun`,{waitUntil:'domcontentloaded'});
   const stepfunCards=page.locator('[data-card]:visible');
-  assert.equal(await stepfunCards.count(),2);
+  assert.equal(await stepfunCards.count(),3);
+  assert.ok(await stepfunCards.locator('a[href$="/characters/fuh-stepfun-dual-forms/"]').first().isVisible());
   assert.ok(await stepfunCards.locator('a[href$="/characters/zipzippipe-stepfun/"]').first().isVisible());
   await stepfunCards.locator('a[href$="/characters/fuh-stepfun/"]').first().click();
   assert.ok(await page.locator('main a[href="https://www.bilibili.com/opus/1250303372583501829"]').first().isVisible());
   assert.ok(await page.locator('main a[href="https://github.com/lmy414/ai-girl-stickers/issues/19"]').isVisible());
+  assert.equal(await page.locator('main a[download], .detail-art img').count(),0);
   await page.goto(`${origin}/${lang}/?model=rwkv`,{waitUntil:'domcontentloaded'});
   const rwkvCard=page.locator('[data-card]:visible');
   assert.equal(await rwkvCard.count(),1);

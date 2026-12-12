@@ -1,0 +1,39 @@
+{
+  "url": "https://www.bilibili.com/video/BV1G1kdzMEzJ/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T10:22:43.667Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1G1kdzMEzJ",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1G1kdzMEzJ",
+    "title": "Kimi原创曲《无声月面》MV丨Kimi好可爱呀丨大肥鱼热唱",
+    "owner": {
+      "name": "大肥鱼蓝汐",
+      "mid": 3747573695253831
+    },
+    "pubdate": 1796673169,
+    "duration": 210
+  },
+  "discovery": {
+    "url": "https://xn--pssy23gqgbz2d718b.com/videos?page=2",
+    "observedAt": "2026-12-11T10:12:38.709Z",
+    "httpStatus": 200,
+    "htmlSha256": "23ebdcc9021442bd80dfcee062d462133304a08a2028704ab3b0064c6f7c2447",
+    "indexedTitle": "Kimi原创曲《无声月面》MV丨Kimi好可爱呀丨大肥鱼热唱"
+  },
+  "sourceSha256": "d21fbdc67e2c78fd82279bb704fd765171f83c6348ce7a9ee047e1eb109be22a",
+  "descriptionSha256": "b82d53cd96daf3c650928450e44e961457984ccf424965c3e84421a122499538",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/54c0848a0bb2945c852d872494d109eaeab8ccdb.jpg",
+    "observedAt": "2026-12-11T10:22:44.589Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 269115,
+    "sha256": "23c3e7c8574d0a1d4791bd72cedcabc2f2c082ece5198ca0e42eea22debf4cc3"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

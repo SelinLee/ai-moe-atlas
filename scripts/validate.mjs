@@ -421,8 +421,13 @@ async function matchesGithubSourceArtwork(cover, record) {
     const rosterText=source.artworkRoster?.text;
     const roster=rosterText?.match(/\[[^\]\n]+\]\(\.\/([\p{L}\p{N}_-]+)\/?\)/u)?.[1] ??
       rosterText?.match(/`([\p{L}\p{N}_-]+)\/`/u)?.[1];
-    if (roster && retainedDocument && retainedImage && !cover.sourceUrl && encodedDocument===documentPath) {
-      const folder=new URL(encodeURIComponent(roster)+'/',document.rawUrl).href;
+    const rosterFolder=roster && new URL(encodeURIComponent(roster)+'/',document.rawUrl).href;
+    const parent=document.path.slice(0,document.path.lastIndexOf('/')+1);
+    const namedInRoster=!rosterFolder && (source.selectionRole??'creator-file')==='creator-file' &&
+      parent && image.path.startsWith(parent) &&
+      rosterText?.includes('`'+image.path.split('/').at(-1)+'`');
+    const inRoster=rosterFolder ? image.rawUrl.startsWith(rosterFolder) : namedInRoster;
+    if (inRoster && retainedDocument && retainedImage && !cover.sourceUrl && encodedDocument===documentPath) {
       const relation=record.relations.find(link=>link.url===image.url && link.role===(
         source.selectionRole??'creator-file'
       ));
@@ -432,7 +437,7 @@ async function matchesGithubSourceArtwork(cover, record) {
         : ['creator-publication','pinned-document','production-artwork'].includes(relation?.role) &&
           source.artistEvidence?.text.trim() && source.rightsEvidence?.text.trim() &&
           !source.ownershipExclusions?.some(row=>row.text.includes('`'+image.path+'`'));
-      return image.rawUrl.startsWith(folder) && image.url===blobRoot+cover.assetPath &&
+      return image.url===blobRoot+cover.assetPath &&
         [source.artworkRoster,source.artistEvidence,notes].every(row=>Number.isSafeInteger(row?.line) && row.line>0) &&
         Boolean(authorship);
     }

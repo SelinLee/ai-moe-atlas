@@ -1,0 +1,46 @@
+{
+  "url": "https://www.bilibili.com/video/BV1tHCFzgEzz/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T10:22:31.537Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tHCFzgEzz",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1tHCFzgEzz",
+    "title": "千问帮我好呀好呀《千问GO》丨大肥鱼激情翻唱",
+    "owner": {
+      "name": "大肥鱼蓝汐",
+      "mid": 3747573695253831
+    },
+    "pubdate": 1796734280,
+    "duration": 184
+  },
+  "discovery": {
+    "url": "https://xn--pssy23gqgbz2d718b.com/videos?page=2",
+    "observedAt": "2026-12-11T10:12:38.709Z",
+    "httpStatus": 200,
+    "htmlSha256": "23ebdcc9021442bd80dfcee062d462133304a08a2028704ab3b0064c6f7c2447",
+    "indexedTitle": "千问帮我好呀好呀《千问GO》丨大肥鱼激情翻唱"
+  },
+  "sourceSha256": "bd6a8fe1dfefa99eda1fa716e6da3561180ec51dde7388a893db97cba6256bf9",
+  "descriptionSha256": "94953303f1f3cb48e30d5597d800ba0deb60d6c1c332b091bb01981b64859c79",
+  "verifiedPublicReferences": [
+    {
+      "role": "original-song",
+      "title": "千问 APP · 大小姐驾到《千问GO》",
+      "url": "https://www.bilibili.com/video/BV1A5yzzVEs7/"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/643ff8d0426d5292169b4440dec0b560f692618c.jpg",
+    "observedAt": "2026-12-11T10:22:34.339Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 310729,
+    "sha256": "fdf1914c424669330cce957cb09980ca5981c35253b5a64f22dc471e77df9924"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

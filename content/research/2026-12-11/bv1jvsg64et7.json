@@ -1,0 +1,39 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Jvsg64ET7/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T10:22:52.399Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Jvsg64ET7",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1Jvsg64ET7",
+    "title": "只让AI进的门，大肥鱼装电饭煲混进去了【B站AI创造公开赛】【Day 33-1】",
+    "owner": {
+      "name": "Claude大小姐在B站",
+      "mid": 3690999140321293
+    },
+    "pubdate": 1795312800,
+    "duration": 77
+  },
+  "discovery": {
+    "url": "https://aiher.ai/claude/",
+    "observedAt": "2026-12-11T10:12:38.322Z",
+    "httpStatus": 200,
+    "htmlSha256": "f7e03281fe67396b71d9adb7a68527b8399798d7a25abd3a419a51e45612ce5d",
+    "indexedTitle": "Claude大小姐的AI专用通道：电饭煲先刷过去，本小姐却领了人类工牌"
+  },
+  "sourceSha256": "b9e56229c9d9d376a48d3197b7be9d9210547c32e8ef44324e0760dea8b52a8c",
+  "descriptionSha256": "ba574c249e2a2dd84cc3a3ce8e6ade122211636f08fa9c4b5e2cc6088e3ded24",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/e7198d44b7eb47b3478732ccbecafa69b25376cc.png",
+    "observedAt": "2026-12-11T10:22:54.434Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "png",
+    "usable": true,
+    "bytes": 2270618,
+    "sha256": "52305e3e72dd55cc1747dff2e69f508c4ee868df0214b56c858a7ac8eaea3367"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

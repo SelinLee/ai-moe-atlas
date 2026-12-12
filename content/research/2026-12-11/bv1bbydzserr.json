@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1bByDzsERR/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T10:23:12.631Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bByDzsERR",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1bByDzsERR",
+    "title": "《时不时用十六进制”骂“你的大肥鱼小姐》",
+    "owner": {
+      "name": "织-梦-机",
+      "mid": 325822449
+    },
+    "pubdate": 1795430504,
+    "duration": 43
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=DeepSeek%20%E9%B2%B8%E9%B1%BC%E5%A8%98%20%E4%BB%A3%E7%A0%81%E5%8A%A8%E7%94%BB%20%E9%85%8D%E5%B8%83&order=click",
+    "observedAt": "2026-12-11T10:13:18.249Z",
+    "httpStatus": 200,
+    "htmlSha256": "0da05915aa53ec0f2358c7897b38d861303e9d1f701606d1a5cf69609b609d63",
+    "indexedTitle": "《时不时用十六进制”骂“你的大肥鱼小姐》",
+    "indexedPublisher": "织-梦-机"
+  },
+  "sourceSha256": "84df596f716717a57c34a7b34bdbc9a59285058d6a37296515f2cdc437d7190f",
+  "descriptionSha256": "a3091d3259d2a29aef5a1e68057e9d8f784ecc63e1e63e41d39c890ffcea0a1f",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/e54bedf7a432c612ba7b83be78b468d4a6ac78ee.jpg",
+    "observedAt": "2026-12-11T10:23:13.459Z",
+    "httpStatus": 200,
+    "width": 1586,
+    "height": 892,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 84746,
+    "sha256": "5d4097148af00ce07fed63a38b1e3b6934562c65129b821b2b06299b2b4d3a94"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

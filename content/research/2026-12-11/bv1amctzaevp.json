@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1aMCTzAEvP/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T10:22:56.202Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1aMCTzAEvP",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1aMCTzAEvP",
+    "title": "当Claude疯狂封我号，Gemini却在拼命帮我打掩护！",
+    "owner": {
+      "name": "发呆像素猫",
+      "mid": 3493261060606161
+    },
+    "pubdate": 1796531271,
+    "duration": 30
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%20Gemini%20%E8%A7%92%E8%89%B2%E6%8B%9F%E4%BA%BA%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T10:12:49.607Z",
+    "httpStatus": 200,
+    "htmlSha256": "7daac638778a7d41f902b6f13607aba16ea2b32f198e4c8ad77494e6f83cffe9",
+    "indexedTitle": "当Claude疯狂封我号，Gemini却在拼命帮我打掩护！",
+    "indexedPublisher": "发呆像素猫"
+  },
+  "sourceSha256": "a002524768f5d7d5d0088275b79629416a162692fc560e286fd24d8a00e54d1b",
+  "descriptionSha256": "6cae802cbb594974577392af5c6e45d3dc6210fef6966ad8fd3c1eea97a7fc65",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/13c9181fe55694fc5f5abf8517185ee5c70bb096.jpg",
+    "observedAt": "2026-12-11T10:22:57.279Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 308299,
+    "sha256": "a165a3bea5bd33331d20db8584f40e3164f22f9b2a0a298b5afe5ccc1fbe55b7"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

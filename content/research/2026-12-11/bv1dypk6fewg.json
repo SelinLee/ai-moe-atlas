@@ -1,0 +1,46 @@
+{
+  "url": "https://www.bilibili.com/video/BV1DYpk6FEWg/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T10:23:09.294Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1DYpk6FEWg",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1DYpk6FEWg",
+    "title": "小肥鱼和你打雪仗(￣▽￣)\"",
+    "owner": {
+      "name": "跑一会步",
+      "mid": 3632300243814950
+    },
+    "pubdate": 1791945000,
+    "duration": 16
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=DeepSeek%20%E9%B2%B8%E9%B1%BC%E5%A8%98%20%E4%BB%A3%E7%A0%81%E5%8A%A8%E7%94%BB%20%E9%85%8D%E5%B8%83&order=click",
+    "observedAt": "2026-12-11T10:13:18.249Z",
+    "httpStatus": 200,
+    "htmlSha256": "0da05915aa53ec0f2358c7897b38d861303e9d1f701606d1a5cf69609b609d63",
+    "indexedTitle": "小肥鱼和你打雪仗(￣▽￣)&quot;",
+    "indexedPublisher": "跑一会步"
+  },
+  "sourceSha256": "47ba66cd631259bfae0f992db4b5cf0adb91c3be90c50a5f6fa08b5c36346d2e",
+  "descriptionSha256": "c607de4728f9666ee5b75148e259b7323752b18bf93318bd4345b0b837cdb152",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 3546863001143933,
+      "name": "邦多利素世"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/dd09ee16a0dd316d0aa3e951964ca6812c4f4fa1.jpg",
+    "observedAt": "2026-12-11T10:23:10.908Z",
+    "httpStatus": 200,
+    "width": 882,
+    "height": 496,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 67241,
+    "sha256": "9996f4988818781a14008da204e064600877ae58a9eb35b6bf25926fa66f9a23"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

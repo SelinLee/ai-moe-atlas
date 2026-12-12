@@ -2387,7 +2387,7 @@
   {
     "id": "fuh-longcat",
     "entity": "longcat",
-    "kind": "reference",
+    "kind": "collected",
     "style": "anime",
     "official": false,
     "name": {
@@ -2406,14 +2406,14 @@
       "ja": "作者は8月に立ち絵、10月に設定資料13枚を公開し、キャラクター紹介動画でも LongCat に言及。"
     },
     "features": {
-      "zh": "8 月版可见黄色外套、绿色挑染和猫尾。10 月图集保留逐图来源。",
-      "en": "The August design includes a yellow jacket, green highlights and a cat tail. Each image in the October set has a retained source.",
-      "ja": "8月版は黄色の上着、緑のメッシュ、猫のしっぽが特徴。10月版は資料ごとに出典を記録。"
+      "zh": "白发间有绿色挑染，猫耳与长尾在两版中都可见。三视图还拆解了黄色配送箱、兔子和服装细节。",
+      "en": "Both outfits share white hair with green streaks, cat ears and a long tail. The turnarounds also show the yellow delivery box, rabbit and costume details.",
+      "ja": "白髪に緑の差し色、猫耳と長い尻尾が両形態に共通します。三面図には黄色い配達箱やウサギ、衣装の細部も載っています。"
     },
     "author": "甶丶",
     "authorUrl": "https://space.bilibili.com/1758596086",
-    "source": "https://www.bilibili.com/opus/1262838853165645826",
-    "sourceTitle": "甶丶的动态 - 哔哩哔哩",
+    "source": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/longcat/%E8%AE%BE%E5%AE%9A.md",
+    "sourceTitle": "甶丶 · LongCat 娘（美团 LongCat） · 设定.md",
     "originalPublication": "https://www.bilibili.com/opus/1262838853165645826",
     "sourceStatus": "creator-published",
     "attribution": [
@@ -2424,20 +2424,53 @@
         "publication": "https://www.bilibili.com/opus/1262838853165645826"
       }
     ],
-    "method": "not-disclosed",
-    "license": "source-only",
-    "licenseUrl": "https://www.bilibili.com/opus/1262838853165645826",
-    "downloadable": false,
+    "method": "ai-generated",
+    "license": "CC-BY-NC-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "downloadable": true,
     "bg": "#ffefd3",
     "color": "#805920",
-    "verifiedAt": "2026-11-22",
+    "verifiedAt": "2026-12-12",
     "origin": "web-collected",
-    "preview": null,
-    "assets": [],
+    "preview": "collected/fuh-longcat/tech-portrait/preview.webp",
+    "assets": [
+      {
+        "id": "fantasy-portrait",
+        "label": {
+          "zh": "奇幻形态 · 大形态立绘",
+          "en": "Fantasy · Large-form portrait",
+          "ja": "幻想形態 · 大サイズの立ち絵"
+        }
+      },
+      {
+        "id": "tech-portrait",
+        "label": {
+          "zh": "科技形态 · 大形态立绘",
+          "en": "Technology · Large-form portrait",
+          "ja": "科学形態 · 大サイズの立ち絵"
+        }
+      },
+      {
+        "id": "fantasy-turnaround",
+        "label": {
+          "zh": "奇幻形态 · 三视图与道具",
+          "en": "Fantasy · Turnaround and props",
+          "ja": "幻想形態 · 三面図と小道具"
+        }
+      },
+      {
+        "id": "tech-turnaround",
+        "label": {
+          "zh": "科技形态 · 三视图与道具",
+          "en": "Technology · Turnaround and props",
+          "ja": "科学形態 · 三面図と小道具"
+        }
+      }
+    ],
     "provenanceNote": {
-      "zh": "固定仓库设定列明作者的 CC BY-NC-SA 4.0。图中有美团品牌道具，图鉴提供作者原帖与文件出处。",
-      "en": "The pinned creator setting states CC BY-NC-SA 4.0. The images depict Meituan-branded props. The atlas links the original post and source files.",
-      "ja": "固定版の作者設定は CC BY-NC-SA 4.0 を明記。画像には美団ブランドの小道具が含まれます。図鑑では原投稿とファイルの出典を掲載。"
+      "zh": "四张原图来自甶丶的固定仓库版本，保留作者水印。作者标明使用生成模型制作立绘，按 CC BY-NC-SA 4.0 发布。美团标志及相关品牌元素的使用条件另行核对。",
+      "en": "These four watermarked originals come from a pinned revision of 甶丶’s repository. The artist discloses AI generation for the portraits and specifies CC BY-NC-SA 4.0. Check Meituan brand rights separately.",
+      "ja": "甶丶のリポジトリの固定版から透かし付き原画4点を収録。作者は立ち絵への生成 AI の使用と CC BY-NC-SA 4.0 を明記しています。美団の商標などの利用条件は別途ご確認ください。"
     },
     "observations": [
       {
@@ -2446,7 +2479,12 @@
         "publisher": "甶丶",
         "reviewedAt": "2026-11-27"
       }
-    ]
+    ],
+    "licenseLabel": {
+      "zh": "CC BY-NC-SA 4.0 · 署名、非商业、相同方式共享",
+      "en": "CC BY-NC-SA 4.0 · Attribution, NonCommercial, ShareAlike",
+      "ja": "CC BY-NC-SA 4.0 · 表示・非営利・継承"
+    }
   },
   {
     "id": "fuh-hunyuan",
@@ -3239,6 +3277,108 @@
       "zh": "作者在第 19 号投稿中标注 AI 生成及 CC BY-NC，并允许投稿接收站收录和提供下载。投稿未写明许可版本。",
       "en": "In submission #19, the creator marks the work as AI-generated and CC BY-NC, and permits the receiving archive to host downloads. The license version is unspecified.",
       "ja": "投稿第19号に AI 生成・CC BY-NC と記載し、投稿先での収録とダウンロード提供を許可。ライセンスの版は記載されていない。"
+    }
+  },
+  {
+    "id": "fuh-stepfun-dual-forms",
+    "entity": "stepfun",
+    "kind": "collected",
+    "style": "anime",
+    "official": false,
+    "name": {
+      "zh": "阶跃娘 · 甶丶双形态版",
+      "en": "StepFun Girl · Two forms by 甶丶",
+      "ja": "階躍娘 · 甶丶の2形態版"
+    },
+    "description": {
+      "zh": "甶丶以阶跃函数和星辰为主题，为阶跃娘设计了奇幻与科技两种形态。",
+      "en": "甶丶 pairs a fantasy design with a technology design for StepFun Girl. Both draw on step functions and stars.",
+      "ja": "甶丶がステップ関数と星をモチーフに描いた、階躍娘の幻想版と科学版。"
+    },
+    "story": {
+      "zh": "同一位少女在两个世界里有不同的搭档。奇幻版的星光小鸭漂浮在脚边，科技版的像素小鸭骑着单车。作者早期的方灯版另有记录。",
+      "en": "The same girl has a different companion in each world. A starlit duck floats beside her in the fantasy design, while a pixel duck rides a bicycle in the technology design. The earlier lantern design has its own entry.",
+      "ja": "同じ少女の相棒が世界ごとに変化します。幻想版では星の光を帯びたアヒルが足元に浮かび、科学版ではドット絵のアヒルが自転車に乗っています。初期の角灯版は別に記録しています。"
+    },
+    "features": {
+      "zh": "冰蓝长卷发和阶梯形发卡贯穿两版。对照两张三视图，可以看到星轨法杖与手机、两种魔方和背面飘带的变化。",
+      "en": "Both designs have long ice-blue curls and a stepped hair clip. The turnarounds show the staff and phone, two cube designs and the ribbons from behind.",
+      "ja": "水色の長い巻き髪と階段形の髪留めが共通点。三面図では星軌の杖とスマートフォン、2種類のキューブ、背面のリボンを見比べられます。"
+    },
+    "author": "甶丶",
+    "authorUrl": "https://space.bilibili.com/1758596086",
+    "source": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/step/%E8%AE%BE%E5%AE%9A.md",
+    "sourceTitle": "甶丶 · StepFun 娘（阶跃星辰 StepFun） · 设定.md",
+    "originalPublication": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/step/%E8%AE%BE%E5%AE%9A.md",
+    "sourceStatus": "creator-published",
+    "attribution": [
+      {
+        "name": "甶丶",
+        "url": "https://space.bilibili.com/1758596086",
+        "role": "original-character",
+        "publication": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/step/%E8%AE%BE%E5%AE%9A.md"
+      }
+    ],
+    "method": "ai-generated",
+    "license": "CC-BY-NC-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "downloadable": true,
+    "bg": "#e9f3fa",
+    "color": "#4b6784",
+    "verifiedAt": "2026-12-12",
+    "origin": "web-collected",
+    "preview": "collected/fuh-stepfun-dual-forms/tech-portrait/preview.webp",
+    "assets": [
+      {
+        "id": "fantasy-portrait",
+        "label": {
+          "zh": "奇幻形态 · 大形态立绘",
+          "en": "Fantasy · Large-form portrait",
+          "ja": "幻想形態 · 大サイズの立ち絵"
+        }
+      },
+      {
+        "id": "tech-portrait",
+        "label": {
+          "zh": "科技形态 · 大形态立绘",
+          "en": "Technology · Large-form portrait",
+          "ja": "科学形態 · 大サイズの立ち絵"
+        }
+      },
+      {
+        "id": "fantasy-turnaround",
+        "label": {
+          "zh": "奇幻形态 · 三视图与道具",
+          "en": "Fantasy · Turnaround and props",
+          "ja": "幻想形態 · 三面図と小道具"
+        }
+      },
+      {
+        "id": "tech-turnaround",
+        "label": {
+          "zh": "科技形态 · 三视图与道具",
+          "en": "Technology · Turnaround and props",
+          "ja": "科学形態 · 三面図と小道具"
+        }
+      }
+    ],
+    "provenanceNote": {
+      "zh": "仅收录甶丶在双形态设定中列出的四张 PNG，作者注明立绘使用生成模型。CC BY-NC-SA 4.0 适用于这批图，早期投稿和产品标识的使用条件另计。",
+      "en": "The four PNGs are listed in 甶丶’s two-form character sheet. The creator discloses AI generation for the portraits and specifies CC BY-NC-SA 4.0 for this set. Earlier submissions and product marks have separate terms.",
+      "ja": "甶丶の2形態版の設定に明記された PNG 4点を収録。作者は立ち絵への生成 AI の使用と本画像の CC BY-NC-SA 4.0 を明記しています。初期投稿と製品ロゴの利用条件は別途ご確認ください。"
+    },
+    "observations": [
+      {
+        "title": "step娘化",
+        "url": "https://www.bilibili.com/opus/1250303372583501829",
+        "publisher": "甶丶",
+        "reviewedAt": "2026-11-23"
+      }
+    ],
+    "licenseLabel": {
+      "zh": "CC BY-NC-SA 4.0 · 署名、非商业、相同方式共享",
+      "en": "CC BY-NC-SA 4.0 · Attribution, NonCommercial, ShareAlike",
+      "ja": "CC BY-NC-SA 4.0 · 表示・非営利・継承"
     }
   },
   {

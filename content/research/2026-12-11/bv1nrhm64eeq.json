@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1nRHm64EEQ/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T10:23:12.657Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1nRHm64EEQ",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1nRHm64EEQ",
+    "title": "人你怎么可以这么坏",
+    "owner": {
+      "name": "达瓦里希和兔子",
+      "mid": 674490281
+    },
+    "pubdate": 1791421516,
+    "duration": 13
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=DeepSeek%20%E9%B2%B8%E9%B1%BC%E5%A8%98%20%E4%BB%A3%E7%A0%81%E5%8A%A8%E7%94%BB%20%E9%85%8D%E5%B8%83&order=click",
+    "observedAt": "2026-12-11T10:13:18.249Z",
+    "httpStatus": 200,
+    "htmlSha256": "0da05915aa53ec0f2358c7897b38d861303e9d1f701606d1a5cf69609b609d63",
+    "indexedTitle": "人你怎么可以这么坏",
+    "indexedPublisher": "达瓦里希和兔子"
+  },
+  "sourceSha256": "89a3207ac943a42737c6cce2da0163172eb41337d910fb0148e83565d974bd5d",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/2c32c8cfb1db461ab0d658fa0616ddec91598e4f.jpg",
+    "observedAt": "2026-12-11T10:23:13.069Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 251361,
+    "sha256": "29c40e576085c2715ec07bf77a4e91ba04a76d7ace4d50cf08503c3cfd3eb255"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

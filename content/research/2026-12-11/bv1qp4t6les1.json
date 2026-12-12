@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1qp4t6LES1/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T10:23:02.614Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1qp4t6LES1",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1qp4t6LES1",
+    "title": "大肥鱼：来跳一段嘛~  克劳德：彳亍🥲",
+    "owner": {
+      "name": "暮来朝黎",
+      "mid": 687382035
+    },
+    "pubdate": 1794002400,
+    "duration": 13
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20AI%20%E5%8F%98%E8%A3%85%20%E5%8A%A8%E7%94%BB%20PV&order=click",
+    "observedAt": "2026-12-11T10:13:13.371Z",
+    "httpStatus": 200,
+    "htmlSha256": "74dc722be5bd67b590f53369da39ac0b358ef652261d741124e6fb97be735043",
+    "indexedTitle": "大肥鱼：来跳一段嘛~  克劳德：彳亍🥲",
+    "indexedPublisher": "暮来朝黎"
+  },
+  "sourceSha256": "1fcc4f0eff85a45fff18acff3cfba61793d68aef37e09ff64742a91f1115a43a",
+  "descriptionSha256": "0ef34fcf56d9c2b6ebac3b0892926b51c88f6e2173dbaa8767f22c56fbb14f4b",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/5a269df6f50d780c9b5b26f8f2f37dc4e762c148.jpg",
+    "observedAt": "2026-12-11T10:23:04.003Z",
+    "httpStatus": 200,
+    "width": 1880,
+    "height": 1057,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 175630,
+    "sha256": "8f36abcc131b56a84a2a7cb1439faa96b0939a85dde58d7f043e13c564bd72d2"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

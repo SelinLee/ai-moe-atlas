@@ -6,8 +6,9 @@
 
 Collect one existing, traceable image that can be displayed for each AI before expanding asset variants. A site default is not an official, exclusive or universally accepted design.
 
-**December 12, 2026 · 25 of 50 AI families have a representative ready for display and download. The other 25 are under review.** [Current coverage](https://selinlee.github.io/ai-moe-atlas/en/models/)
+**December 12, 2026 · 27 of 50 AI families have a representative ready for display and download. The other 23 are under review.** [Current coverage](https://selinlee.github.io/ai-moe-atlas/en/models/)
 
+- [LongCat](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-longcat/) and [StepFun](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-stepfun-dual-forms/) use the technology designs by 甶丶. Each pack includes two 1344 × 1792 portraits and two turnarounds. The [earlier StepFun lantern design](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-stepfun/) retains its own record. Next up are the Hunyuan, Ling and Unisound turnarounds. [LongCat PNG](../content/research/2026-12-12/fuh-longcat-portraits-and-turnarounds.json) · [StepFun PNG](../content/research/2026-12-12/fuh-stepfun-dual-forms-portraits-and-turnarounds.json)
 - [MOSS](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-moss/) uses 甶丶’s technology design. The pack contains two 1728 × 2592 portraits and two 3520 × 3390 turnarounds. [Artwork and permission review](../content/research/2026-12-12/fuh-moss-portraits-and-turnarounds.json)
 - [Muse · Miemie](https://selinlee.github.io/ai-moe-atlas/en/characters/mk21-muse-miemie/) uses the CC BY 4.0 design by MK-21 and Miemie (Muse). The Live2D base is an unrigged PNG. [The design by 识知不失智](https://selinlee.github.io/ai-moe-atlas/en/characters/shizhi-muse/) remains a separate candidate.
 

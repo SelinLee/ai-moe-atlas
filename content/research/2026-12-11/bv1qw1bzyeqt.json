@@ -1,0 +1,53 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Qw1bzYEQt/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T10:23:51.295Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Qw1bzYEQt",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1Qw1bzYEQt",
+    "title": "【洛天依翻唱】千问GO（无广二创）",
+    "owner": {
+      "name": "盐水是言和水",
+      "mid": 285926728
+    },
+    "pubdate": 1795791600,
+    "duration": 189
+  },
+  "sourceSha256": "6d50c4028d4fa70d9ab3e937e50cacf7cbec14200db4ef12f94fd51e045f859c",
+  "descriptionSha256": "64041f00c492dda91b55ca9ebb9d371e320468fb5f32b8be970ee8bfafc6586d",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 285926728,
+      "name": "盐水是言和水"
+    },
+    {
+      "publisherId": 105330745,
+      "name": "小伙伴Ko"
+    },
+    {
+      "publisherId": 3546929323575369,
+      "name": "千问APP"
+    }
+  ],
+  "verifiedPublicReferences": [
+    {
+      "role": "original-song",
+      "title": "千问 APP · 大小姐驾到《千问GO》",
+      "url": "https://www.bilibili.com/video/BV1A5yzzVEs7/"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/484f47b78241383ec638f54ad6b905c127b03e60.jpg",
+    "observedAt": "2026-12-11T10:23:54.425Z",
+    "httpStatus": 200,
+    "width": 1448,
+    "height": 814,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 219504,
+    "sha256": "6187a091823f58e1c97cb980194083ee67d0d2cd9d7069dbf5bd62a7fc12a400"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

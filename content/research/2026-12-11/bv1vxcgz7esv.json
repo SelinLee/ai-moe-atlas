@@ -1,0 +1,39 @@
+{
+  "url": "https://www.bilibili.com/video/BV1vxCgz7EsV/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T10:22:49.415Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vxCgz7EsV",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1vxCgz7EsV",
+    "title": "四位少女的夏日出行",
+    "owner": {
+      "name": "Mistral法棍猫在运营",
+      "mid": 9126506
+    },
+    "pubdate": 1796564982,
+    "duration": 53
+  },
+  "discovery": {
+    "url": "https://xn--pssy23gqgbz2d718b.com/videos?page=2",
+    "observedAt": "2026-12-11T10:12:38.709Z",
+    "httpStatus": 200,
+    "htmlSha256": "23ebdcc9021442bd80dfcee062d462133304a08a2028704ab3b0064c6f7c2447",
+    "indexedTitle": "四位少女的夏日出行"
+  },
+  "sourceSha256": "f7d852b6c6cd158172c2dc0bad3a524aa69f3280a44ac23ade47cc3dfbbdb008",
+  "descriptionSha256": "fea667498779436f83845b470cd96f77b80a565fa4e3f17deccb4a142e35b613",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/75cf3df7963538e74b3e5a9267b0dc36e0f8004c.jpg",
+    "observedAt": "2026-12-11T10:22:50.202Z",
+    "httpStatus": 200,
+    "width": 1080,
+    "height": 607,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 50996,
+    "sha256": "28ba4b846fe8fad712b2034083e9f4f94e217c87a5e6555cf23ea9bb5e011b97"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

@@ -6,8 +6,9 @@
 
 目标：先为索引内每个 AI 收集一张可展示、可溯源的已有形象，再扩充表情与素材。本站默认展示不表示官方、唯一或社区公认版本。
 
-**2026-12-12 · 50 个 AI 家族中，25 个已有可展示与下载的代表形象，25 个仍在核对。** [实时覆盖表](https://selinlee.github.io/ai-moe-atlas/zh/models/)
+**2026-12-12 · 50 个 AI 家族中，27 个已有可展示与下载的代表形象，23 个仍在核对。** [实时覆盖表](https://selinlee.github.io/ai-moe-atlas/zh/models/)
 
+- [LongCat](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-longcat/) 和 [StepFun](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-stepfun-dual-forms/) 均采用甶丶的科技版。每套有两张 1344 × 1792 立绘和两张三视图。StepFun 的[早期方灯版](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-stepfun/)单独保留。下一步核对腾讯混元、蚂蚁百灵和云知声的三视图。 [LongCat PNG](../content/research/2026-12-12/fuh-longcat-portraits-and-turnarounds.json) · [StepFun PNG](../content/research/2026-12-12/fuh-stepfun-dual-forms-portraits-and-turnarounds.json)
 - [MOSS 娘](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-moss/) 采用甶丶发布的科技版。素材包含两张 1728 × 2592 立绘和两张 3520 × 3390 三视图。[逐图授权与出处核对](../content/research/2026-12-12/fuh-moss-portraits-and-turnarounds.json)
 - [Muse · 咩咩](https://selinlee.github.io/ai-moe-atlas/zh/characters/mk21-muse-miemie/) 采用 MK-21 与咩咩 (Muse) 的 CC BY 4.0 版本。Live2D 底图是未绑定的静态 PNG。[识知不失智版](https://selinlee.github.io/ai-moe-atlas/zh/characters/shizhi-muse/) 保留为独立候选。
 

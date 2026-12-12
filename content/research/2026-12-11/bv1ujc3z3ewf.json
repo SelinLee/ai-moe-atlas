@@ -1,0 +1,39 @@
+{
+  "url": "https://www.bilibili.com/video/BV1uJC3z3EWF/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T10:22:46.757Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1uJC3z3EWF",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1uJC3z3EWF",
+    "title": "千与千问 || 汤屋游记",
+    "owner": {
+      "name": "彼岸花Channel",
+      "mid": 13787349
+    },
+    "pubdate": 1796612400,
+    "duration": 204
+  },
+  "discovery": {
+    "url": "https://xn--pssy23gqgbz2d718b.com/videos?page=2",
+    "observedAt": "2026-12-11T10:12:38.709Z",
+    "httpStatus": 200,
+    "htmlSha256": "23ebdcc9021442bd80dfcee062d462133304a08a2028704ab3b0064c6f7c2447",
+    "indexedTitle": "千与千问 || 汤屋游记"
+  },
+  "sourceSha256": "007be7430b592b6c792856b594990e30d0916a74ccb97cb912ee372a8454731e",
+  "descriptionSha256": "85ec69829b7d48b6ec9d6737a68e5f9c67d85b73ee4530476609292afa25d6f3",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/2e7325fb4d43aa909ca703005b4e752e1fb59702.jpg",
+    "observedAt": "2026-12-11T10:22:47.632Z",
+    "httpStatus": 200,
+    "width": 1745,
+    "height": 981,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 189447,
+    "sha256": "61b42c5132a388198412fea4a6481cade85f67168bd682122a97125d12910bb7"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

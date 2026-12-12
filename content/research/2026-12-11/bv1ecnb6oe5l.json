@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1ecnb6oE5L/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T10:22:59.027Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ecnb6oE5L",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1ecnb6oE5L",
+    "title": "快乐的扑满 - 大肥鱼 x Claude x GPT x Gemini x Mistral - MV - 动画",
+    "owner": {
+      "name": "安战",
+      "mid": 486232048
+    },
+    "pubdate": 1792750800,
+    "duration": 139
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%20Gemini%20%E8%A7%92%E8%89%B2%E6%8B%9F%E4%BA%BA%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T10:12:49.607Z",
+    "httpStatus": 200,
+    "htmlSha256": "7daac638778a7d41f902b6f13607aba16ea2b32f198e4c8ad77494e6f83cffe9",
+    "indexedTitle": "快乐的扑满 - 大肥鱼 x Claude x GPT x Gemini x Mistral - MV - 动画",
+    "indexedPublisher": "安战"
+  },
+  "sourceSha256": "30bd92d5dccfea887a5621e9e043fc2acef74d479bfd833ead4bd6f176c896e4",
+  "descriptionSha256": "b6fbb4d54c63efc43de73c0856ac0f34c51cbebe5e5d919325e21a52f38c3d33",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/8a135b4f501355200a8c650885e409caa6706d88.jpg",
+    "observedAt": "2026-12-11T10:23:00.859Z",
+    "httpStatus": 200,
+    "width": 1672,
+    "height": 940,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 263681,
+    "sha256": "afeec69f04fb343d219c64860f6e4177b7f5d24860b43405114c2b34e8c6ce0a"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}

@@ -21,31 +21,46 @@ test('an eligible family has a reviewed representative and a usable preview', as
   }
 });
 
-test('the MOSS download retains both portraits, both turnarounds and their artwork-specific evidence', async () => {
-  const spec = await json('content/sources/fuh-moss.json');
-  const zip = await JSZip.loadAsync(await read('public/packs/fuh-moss.zip'));
-  const manifest = JSON.parse(await zip.file('manifest.json').async('string'));
-  const proof = spec.evidenceSnapshots.find(s => s.evidencePath);
-  const bytes = await read(proof.evidencePath);
-  assert.equal(hash(bytes), proof.sha256);
-  const report = JSON.parse(bytes);
-  assert.equal(hash(await read(report.previousEvidence.path)), report.previousEvidence.sha256);
-  const declaration = await zip.file('evidence/设定.md.txt').async('string');
-  assert.match(declaration, /@甶丶.*CC BY-NC-SA 4\.0/);
-  assert.equal(manifest.source.rights.commercial, false);
-  assert.deepEqual(spec.files.map(o => o.id), ['fantasy-portrait','tech-portrait','fantasy-turnaround','tech-turnaround']);
-  for (const file of spec.files) {
-    const original = await zip.file(file.id + '/original.png').async('nodebuffer');
-    const observed = report.files.find(o => o.path === file.path);
-    assert.ok(declaration.includes(file.path.slice('角色/moss/'.length)));
-    assert.equal(observed.commit, spec.revision);
-    assert.equal(observed.sourceSha256, file.sha256);
-    assert.equal(hash(original), file.sha256);
-    assert.equal(createHash('sha1').update('blob ' + original.length + '\0').update(original).digest('hex'), observed.gitBlobSha);
-  }
-  for (const e of manifest.source.evidence) {
-    assert.equal(hash(await zip.file('evidence/' + e.localPath.split('/').at(-1)).async('nodebuffer')), e.sha256);
-  }
+for (const id of ['fuh-moss', 'fuh-longcat', 'fuh-stepfun-dual-forms']) {
+  test(`${id} retains both portraits, both turnarounds and their artwork-specific evidence`, async () => {
+    const spec = await json(`content/sources/${id}.json`);
+    const zip = await JSZip.loadAsync(await read(`public/packs/${id}.zip`));
+    const manifest = JSON.parse(await zip.file('manifest.json').async('string'));
+    const proof = spec.evidenceSnapshots.find(s => s.evidencePath);
+    const bytes = await read(proof.evidencePath);
+    assert.equal(hash(bytes), proof.sha256);
+    const report = JSON.parse(bytes);
+    assert.equal(hash(await read(report.previousEvidence.path)), report.previousEvidence.sha256);
+    const declaration = await zip.file('evidence/设定.md.txt').async('string');
+    assert.match(declaration, /@甶丶.*CC BY-NC-SA 4\.0/);
+    assert.equal(manifest.source.rights.commercial, false);
+    assert.deepEqual(spec.files.map(o => o.id), ['fantasy-portrait','tech-portrait','fantasy-turnaround','tech-turnaround']);
+    const folder = spec.evidenceFiles[0].slice(0, -'设定.md'.length);
+    for (const file of spec.files) {
+      const original = await zip.file(file.id + '/original.png').async('nodebuffer');
+      const observed = report.files.find(o => o.path === file.path);
+      assert.ok(file.path.startsWith(folder));
+      assert.ok(declaration.includes('`' + file.path.slice(folder.length) + '`'));
+      assert.equal(observed.commit, spec.revision);
+      assert.equal(observed.sourceSha256, file.sha256);
+      assert.equal(hash(original), file.sha256);
+      assert.equal(createHash('sha1').update('blob ' + original.length + '\0').update(original).digest('hex'), observed.gitBlobSha);
+    }
+    for (const e of manifest.source.evidence) {
+      assert.equal(hash(await zip.file('evidence/' + e.localPath.split('/').at(-1)).async('nodebuffer')), e.sha256);
+    }
+  });
+}
+
+test('the two-form StepFun license is confined to its repository edition', async () => {
+  const characters = await json('content/characters.json');
+  const original = characters.find(c => c.id === 'fuh-stepfun');
+  const dual = characters.find(c => c.id === 'fuh-stepfun-dual-forms');
+  assert.equal(original.downloadable, false);
+  assert.equal(original.licenseUrl, 'https://github.com/lmy414/ai-girl-stickers/issues/19');
+  assert.notEqual(dual.originalPublication, original.originalPublication);
+  assert.equal(dual.license, 'CC-BY-NC-SA-4.0');
+  assert.ok(dual.observations.some(o => o.url === original.originalPublication));
 });
 
 const now = '2026-12-11T16:00:00Z'; // Midnight in Beijing.

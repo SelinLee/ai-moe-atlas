@@ -1,0 +1,115 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "publication": "https://www.bilibili.com/opus/1262838853165645826",
+  "creator": {
+    "name": "甶丶",
+    "mid": 1758596086
+  },
+  "previousEvidence": {
+    "path": "content/research/2026-11-22/shi-longcat-revised-design-file-verification.json",
+    "sha256": "834574719d8cfb0d4b0a0a31fb1bfa3804e54f2350599ba0a894fcf9977a6581"
+  },
+  "comparison": {
+    "earlierRepositoryReview": {
+      "path": "content/research/2026-11-27/fuzhu-mimo-diandian-and-longcat-file-review.json",
+      "sha256": "d0e7002d2e1083af2dead94588a9a10a7eb516259ac795331553acd051b0f9e7"
+    },
+    "identicalPriorGitFiles": [
+      "角色/longcat/01_立绘/longcat a 大.png",
+      "角色/longcat/02_三视图/lca_三视图_含部件.png",
+      "角色/longcat/02_三视图/lcb_三视图_含部件.png"
+    ],
+    "note": "The GitHub artwork list, including the fourth selected file, was checked again at this revision. The 13-image Bilibili post documents the design history. Its CDN images are not included."
+  },
+  "documents": [
+    {
+      "path": "角色/longcat/设定.md",
+      "commit": "fa179b0e2d880b0f5d8b36faa35d9866565e9e62",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/longcat/%E8%AE%BE%E5%AE%9A.md",
+      "rawUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/longcat/%E8%AE%BE%E5%AE%9A.md",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-12T15:19:27.405Z",
+      "bytes": 898,
+      "gitBlobSha": "7ca4934b41536b0be6511817eefccd263dabcf20",
+      "sourceSha256": "a3b378fdb6a0b0b3cf48eb83632d3bcf7cb182d4bcd3dcfcedf053a99b3d6806"
+    },
+    {
+      "path": "版权与授权.md",
+      "commit": "fa179b0e2d880b0f5d8b36faa35d9866565e9e62",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md",
+      "rawUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-12T15:19:27.386Z",
+      "bytes": 3790,
+      "gitBlobSha": "99c0cdd2dea890a599b933752dbc43b904e0aaf8",
+      "sourceSha256": "50b17ef47d1ffb316624abc5b8972314281dad431631f89b1bcf00ec91d580eb"
+    },
+    {
+      "path": "LICENSE",
+      "commit": "fa179b0e2d880b0f5d8b36faa35d9866565e9e62",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/LICENSE",
+      "rawUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/LICENSE",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-12T15:19:27.425Z",
+      "bytes": 19018,
+      "gitBlobSha": "baee873b679e36a4123c83b8a29e0fb17fad14eb",
+      "sourceSha256": "600ca4e25fe11762b75a97e714707fab48bb778374e92d24c6ca068791661c11"
+    }
+  ],
+  "files": [
+    {
+      "path": "角色/longcat/01_立绘/longcat a 大.png",
+      "commit": "fa179b0e2d880b0f5d8b36faa35d9866565e9e62",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/longcat/01_%E7%AB%8B%E7%BB%98/longcat%20a%20%E5%A4%A7.png",
+      "rawUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/longcat/01_%E7%AB%8B%E7%BB%98/longcat%20a%20%E5%A4%A7.png",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-12T15:19:29.285Z",
+      "bytes": 3406838,
+      "gitBlobSha": "a98f8482eabac8a97140e35dfe3850a0a40f973c",
+      "sourceSha256": "b7f00ab29ec6d68adb4e6fccb2e4841a05d99a8cb0171a991318997f05ebe349",
+      "width": 1344,
+      "height": 1792
+    },
+    {
+      "path": "角色/longcat/01_立绘/longcat b 大.png",
+      "commit": "fa179b0e2d880b0f5d8b36faa35d9866565e9e62",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/longcat/01_%E7%AB%8B%E7%BB%98/longcat%20b%20%E5%A4%A7.png",
+      "rawUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/longcat/01_%E7%AB%8B%E7%BB%98/longcat%20b%20%E5%A4%A7.png",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-12T15:19:29.087Z",
+      "bytes": 2582633,
+      "gitBlobSha": "b5490a4839bc9d3f27090a8ac543c135e443c7f0",
+      "sourceSha256": "48257feb851deb88369d83e7044541a1d7c1afdb2a48abb09cf76dacadaa2288",
+      "width": 1344,
+      "height": 1792
+    },
+    {
+      "path": "角色/longcat/02_三视图/lca_三视图_含部件.png",
+      "commit": "fa179b0e2d880b0f5d8b36faa35d9866565e9e62",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/longcat/02_%E4%B8%89%E8%A7%86%E5%9B%BE/lca_%E4%B8%89%E8%A7%86%E5%9B%BE_%E5%90%AB%E9%83%A8%E4%BB%B6.png",
+      "rawUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/longcat/02_%E4%B8%89%E8%A7%86%E5%9B%BE/lca_%E4%B8%89%E8%A7%86%E5%9B%BE_%E5%90%AB%E9%83%A8%E4%BB%B6.png",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-12T15:19:33.757Z",
+      "bytes": 7675067,
+      "gitBlobSha": "d2f0fe3c60c9d7672a535d63f4f4e74e62504734",
+      "sourceSha256": "413aa1bbd70209a5cbd6f6e210698aa900ae20bba9ea8ec68500e90cf87b574b",
+      "width": 3133,
+      "height": 3410
+    },
+    {
+      "path": "角色/longcat/02_三视图/lcb_三视图_含部件.png",
+      "commit": "fa179b0e2d880b0f5d8b36faa35d9866565e9e62",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/longcat/02_%E4%B8%89%E8%A7%86%E5%9B%BE/lcb_%E4%B8%89%E8%A7%86%E5%9B%BE_%E5%90%AB%E9%83%A8%E4%BB%B6.png",
+      "rawUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/longcat/02_%E4%B8%89%E8%A7%86%E5%9B%BE/lcb_%E4%B8%89%E8%A7%86%E5%9B%BE_%E5%90%AB%E9%83%A8%E4%BB%B6.png",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-12T15:19:32.190Z",
+      "bytes": 9624416,
+      "gitBlobSha": "c44356bfffaca842ab4813ca38020d0fcf8a9edc",
+      "sourceSha256": "8b165565444d5f9f4b2ce9562bcf048154c264f6f4a1b7339f379824edb52caa",
+      "width": 3628,
+      "height": 3410
+    }
+  ],
+  "attributionBasis": "The creator credits @甶丶 in the character document and marks the four images with Pixiv ID 72492206. The Bilibili account is taken from the publisher of the documented post, not the conflicting example account in the general repository notice.",
+  "scope": "Each of the four named PNG files is explicitly listed under CC BY-NC-SA 4.0 in the creator’s LongCat setting document. Reviewed full images, credit marks, front/side/back views and props against that list. Git blob IDs and SHA-256 verified before normalization. Only the credited fan artwork is included. Meituan branding on the delivery props remains separate from the artist’s license. No endorsement or standalone brand assets are offered."
+}

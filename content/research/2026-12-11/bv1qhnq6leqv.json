@@ -1,0 +1,40 @@
+{
+  "url": "https://www.bilibili.com/video/BV1QHnq6LEqv/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-11T10:23:15.171Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1QHnq6LEqv",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1QHnq6LEqv",
+    "title": "《没落模型DeepSeek》",
+    "owner": {
+      "name": "あき千",
+      "mid": 431557829
+    },
+    "pubdate": 1792567858,
+    "duration": 83
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=DeepSeek%20%E9%B2%B8%E9%B1%BC%E5%A8%98%20%E4%BB%A3%E7%A0%81%E5%8A%A8%E7%94%BB%20%E9%85%8D%E5%B8%83&order=click",
+    "observedAt": "2026-12-11T10:13:18.249Z",
+    "httpStatus": 200,
+    "htmlSha256": "0da05915aa53ec0f2358c7897b38d861303e9d1f701606d1a5cf69609b609d63",
+    "indexedTitle": "《没落模型DeepSeek》",
+    "indexedPublisher": "あき千"
+  },
+  "sourceSha256": "78f767c6b474fe2c899a268c1faba25ced0588e0635df25e0b8e4b13f09dfe16",
+  "descriptionSha256": "eaa004e6d760965a260078219f1e36566de190be5b74afd20cc10c41c8ae6008",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/ec625fe48fd9ea069e0ab3a72ad243b517474937.jpg",
+    "observedAt": "2026-12-11T10:23:16.132Z",
+    "httpStatus": 200,
+    "width": 1280,
+    "height": 720,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 89925,
+    "sha256": "5d03a684671f0d1c816cf4aed5829bc84d691e84d8a5c429c82c5e2bc23e3c96"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+}
