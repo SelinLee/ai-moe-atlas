@@ -266,3 +266,48 @@ test('ten linked Bilibili portraits and Pixiv pages keep independent file eviden
     assert.equal(character.downloadable, false);
   }
 });
+
+test('Bilibili first frames have their own evidence and do not replace pending covers', async () => {
+  const links = await json('content/upload-cover-links.json');
+  const { records } = await json('content/resources.json');
+  for (const link of links.bilibiliFirstFrames) {
+    const record = records.find(r => r.url === link.publication);
+    const pending = links.pending.find(r => r.bvid === record.bvid);
+    assert.ok(pending);
+    assert.ok(!links.covers.some(c => c.bvid === record.bvid));
+    const proof = await read(link.evidence.path);
+    assert.equal(hash(proof), link.evidence.sha256);
+    const review = JSON.parse(proof);
+    const frame = review.frames.find(f => f.bvid === record.bvid);
+    assert.equal(frame.field, 'data.pages[0].first_frame');
+    assert.equal(frame.source.sha256, pending.sourceSha256);
+    assert.notEqual(frame.returnedCover.url, link.imageUrl);
+    assert.equal(frame.directAccess.sha256, frame.image.sha256);
+    const archive = await read(review.likes.path);
+    assert.equal(hash(archive), review.likes.sha256);
+    const video = JSON.parse(archive).videos.find(v => v.bvid === record.bvid);
+    assert.equal(video.publisherId, frame.publisherId);
+    assert.equal(video.title, frame.sourceTitle);
+    assert.equal(video.pubdate, frame.pubdate);
+  }
+});
+
+test('OpenCode links the artist’s ninth Bilibili image to Pixiv page two with separate hashes', async () => {
+  const review = await json('content/research/2026-12-13/zipzippipe-opencode-two-publications.json');
+  const { bilibili, pixiv } = review;
+  const [original, gallery] = await Promise.all([bilibili, pixiv].map(async source => {
+    const bytes = await read(source.previousEvidence.path);
+    assert.equal(hash(bytes), source.previousEvidence.sha256);
+    assert.deepEqual([source.image.width, source.image.height], [2160, 3840]);
+    return JSON.parse(bytes);
+  }));
+  assert.deepEqual([bilibili.position, pixiv.position], [9, 2]);
+  assert.equal(original.originalArtwork.sourceSha256, bilibili.image.sha256);
+  assert.equal(gallery.files[pixiv.position - 1].sourceSha256, pixiv.image.sha256);
+  assert.notEqual(bilibili.image.sha256, pixiv.image.sha256);
+  const { records } = await json('content/resources.json');
+  for (const [source, other] of [[bilibili, pixiv], [pixiv, bilibili]]) {
+    const resource = records.find(r => r.url === source.publication);
+    assert.ok(resource.relations.some(r => r.url === other.publication));
+  }
+});

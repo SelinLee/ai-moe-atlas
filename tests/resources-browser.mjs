@@ -13,7 +13,7 @@ const leads=JSON.parse(await readFile('content/leads.json','utf8'));
 const songs=JSON.parse(await readFile('content/songs.json','utf8'));
 const collections=JSON.parse(await readFile('content/resource-collections.json','utf8'));
 const uploadEvidence=JSON.parse(await readFile('content/upload-cover-links.json','utf8'));
-const uploadCoverTargets=new Map([...uploadEvidence.covers,...uploadEvidence.bilibiliPostImages, ...uploadEvidence.githubIssueImages,...uploadEvidence.hatenaPostImages,...uploadEvidence.noteCovers, ...uploadEvidence.githubCovers, ...uploadEvidence.projectExternalPreviews, ...uploadEvidence.steamCovers, ...uploadEvidence.youtubeCovers, ...uploadEvidence.appleMusicCovers, ...uploadEvidence.niconicoCovers, ...uploadEvidence.musicPageCovers].map(cover=>[cover.publication,cover.linkUrl??cover.imageUrl]));
+const uploadCoverTargets=new Map([...uploadEvidence.covers, ...uploadEvidence.bilibiliFirstFrames,...uploadEvidence.bilibiliPostImages, ...uploadEvidence.githubIssueImages,...uploadEvidence.hatenaPostImages,...uploadEvidence.noteCovers, ...uploadEvidence.githubCovers, ...uploadEvidence.projectExternalPreviews, ...uploadEvidence.steamCovers, ...uploadEvidence.youtubeCovers, ...uploadEvidence.appleMusicCovers, ...uploadEvidence.niconicoCovers, ...uploadEvidence.musicPageCovers].map(cover=>[cover.publication,cover.linkUrl??cover.imageUrl]));
 const registeredProjectCovers=new Map([...uploadEvidence.githubCovers,...uploadEvidence.projectExternalPreviews]
   .map(cover=>[cover.publication,cover]));
 for(const link of uploadEvidence.linkedSourcePreviews){
@@ -233,6 +233,12 @@ try{
   assert.deepEqual(await page.locator('[data-song]').evaluateAll(cards=>cards.map(card=>card.id)),rankedSongs.map(({song})=>song.id));
   const songCovers=await page.locator('[data-song] .upload-cover-link').evaluateAll(links=>links.map(a=>[a.closest('article').id,a.href]).sort());
   assert.deepEqual(songCovers,songs.filter(song=>uploadCoverTargets.has(song.original.url)).map(song=>[song.id,uploadCoverTargets.get(song.original.url)]).sort());
+  const frameLabel={zh:'视频首帧',en:'First video frame',ja:'動画の最初のフレーム'}[lang];
+  for(const frame of uploadEvidence.bilibiliFirstFrames){
+    for(const song of songs.filter(s=>s.original.url===frame.publication)){
+      assert.equal(await page.locator('#'+song.id+' .upload-cover-link').textContent(),frameLabel+' ↗');
+    }
+  }
   const [firstSong]=rankedSongs;
   const firstSongRanking=page.locator('#'+firstSong.song.id+' [data-song-ranking]');
   assert.equal(await firstSongRanking.locator('time').innerText(),beijingTime.format(new Date(firstSong.leading.likes.observedAt)));
@@ -396,6 +402,18 @@ try{
     const row=directory.find(entry=>entry.sourceHref===cover.publication);
     assert.equal(row.uploadCoverLabel,label);
     assert.equal(row.uploadCoverSource,cover.sourceUrl);
+  }
+  for(const frame of uploadEvidence.bilibiliFirstFrames){
+    const card=page.locator('#'+registry.records.find(r=>r.url===frame.publication).id);
+    assert.equal(await card.locator('.upload-cover-link').textContent(),frameLabel+' ↗');
+    assert.equal(await card.locator('img[src='+JSON.stringify(frame.imageUrl)+']').count(),0);
+    const rows=directory.filter(entry=>entry.sourceHref===frame.publication);
+    assert.ok(rows.some(row=>row.categories.includes('animation')));
+    for(const row of rows){
+      assert.equal(row.uploadCoverLabel,frameLabel);
+      assert.equal(row.uploadCover,frame.imageUrl);
+      assert.ok(!row.image);
+    }
   }
   for(const link of uploadEvidence.linkedSourcePreviews){
     const registered=registeredProjectCovers.get(link.referencedPublication);

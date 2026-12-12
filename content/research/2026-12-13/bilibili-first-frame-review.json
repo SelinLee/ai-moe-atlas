@@ -1,0 +1,171 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "scope": "Video first frames from the public view metadata. Both original cover checks stay pending. No local display, image redistribution or frame extraction.",
+  "likes": {
+    "path": "content/research/2026-12-13/bilibili-cumulative-likes-december-13-first-frames.json",
+    "sha256": "68f1d58ed20ea0d5302d6943cef3eab4e31d16d7fa98ba141a1a84d32e10280f",
+    "kind": "browser-metadata-extract"
+  },
+  "prior": [
+    {
+      "bvid": "BV1Pcsn68EJQ",
+      "previous": {
+        "count": 44,
+        "observedAt": "2026-12-11T05:48:12.468Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Pcsn68EJQ",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-new-discoveries.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "87bf93a464ad00f0b3b5f1566668dc97bf3376b19b1e60e587e2e5d23636d740"
+        }
+      }
+    },
+    {
+      "bvid": "BV1h8yxz9ENV",
+      "previous": {
+        "count": 11,
+        "observedAt": "2026-12-11T05:48:12.463Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1h8yxz9ENV",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-new-discoveries.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "87bf93a464ad00f0b3b5f1566668dc97bf3376b19b1e60e587e2e5d23636d740"
+        }
+      }
+    }
+  ],
+  "frames": [
+    {
+      "publication": "https://www.bilibili.com/video/BV1Pcsn68EJQ/",
+      "bvid": "BV1Pcsn68EJQ",
+      "source": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Pcsn68EJQ",
+        "finalUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Pcsn68EJQ",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-12T18:12:55.237Z",
+        "bytes": 2794,
+        "sha256": "30e1648252ec7891c4d274fa5c07bcd13b8b2f098d9daf7802e3d8721cb6e892"
+      },
+      "code": 0,
+      "sourceTitle": "小米 MiMo 打不过 GPT 和 Claude？本兔把榜单数据摊开说",
+      "publisherId": 63273107,
+      "publisher": "MiMo兔娘在运营",
+      "pubdate": 1794728382,
+      "previousCover": {
+        "bvid": "BV1Pcsn68EJQ",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Pcsn68EJQ",
+        "observedAt": "2026-12-11T05:48:12.468Z",
+        "httpStatus": 200,
+        "code": 0,
+        "sourceSha256": "7267aec72566f5d964c0a2c059b39e44800e2304d107afe131b597d4c341f9fd",
+        "reason": "blank-cdn-image",
+        "returnedImageUrl": "https://i2.hdslb.com/bfs/archive/5fca5ed87d7e6670b00a1271a19bed4c3e8d9984.png",
+        "imageObservedAt": "2026-12-11T05:48:19.470Z",
+        "imageSha256": "b5b177cacf2d49f19009c7edccf85d7676017673ff8011238ddd1af0a9717c34",
+        "bytes": 269,
+        "width": 1080,
+        "height": 1440
+      },
+      "returnedCover": {
+        "url": "https://i2.hdslb.com/bfs/archive/5fca5ed87d7e6670b00a1271a19bed4c3e8d9984.png",
+        "finalUrl": "https://i2.hdslb.com/bfs/archive/5fca5ed87d7e6670b00a1271a19bed4c3e8d9984.png",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-12T18:12:58.310Z",
+        "bytes": 269,
+        "sha256": "b5b177cacf2d49f19009c7edccf85d7676017673ff8011238ddd1af0a9717c34",
+        "width": 1080,
+        "height": 1440,
+        "format": "png"
+      },
+      "reason": "blank-cdn-image",
+      "field": "data.pages[0].first_frame",
+      "page": 1,
+      "cid": 43622731311,
+      "firstFrame": "http://i2.hdslb.com/bfs/storyff/_00000cadihwqtpicg2l4pudigb2z00b_firsti.jpg",
+      "image": {
+        "url": "https://i2.hdslb.com/bfs/storyff/_00000cadihwqtpicg2l4pudigb2z00b_firsti.jpg",
+        "finalUrl": "https://i2.hdslb.com/bfs/storyff/_00000cadihwqtpicg2l4pudigb2z00b_firsti.jpg",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-12T18:13:34.782Z",
+        "bytes": 23294,
+        "sha256": "0b1a73614546876caae3390c2d36649985f553c5730aabbdb91bc12696190e94",
+        "width": 720,
+        "height": 960,
+        "format": "jpeg"
+      },
+      "directAccess": {
+        "url": "https://i2.hdslb.com/bfs/storyff/_00000cadihwqtpicg2l4pudigb2z00b_firsti.jpg",
+        "finalUrl": "https://i2.hdslb.com/bfs/storyff/_00000cadihwqtpicg2l4pudigb2z00b_firsti.jpg",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-12T18:14:31.681Z",
+        "bytes": 23294,
+        "sha256": "0b1a73614546876caae3390c2d36649985f553c5730aabbdb91bc12696190e94"
+      },
+      "review": "Dim opening title slide with MiMo, GPT, Claude and the rabbit character. The separate cover file is uniformly black."
+    },
+    {
+      "publication": "https://www.bilibili.com/video/BV1h8yxz9ENV/",
+      "bvid": "BV1h8yxz9ENV",
+      "source": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1h8yxz9ENV",
+        "finalUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1h8yxz9ENV",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-12T18:12:58.793Z",
+        "bytes": 2556,
+        "sha256": "59912a99b5b937ed623b4b52093d06cefc53418a0a32ef21d7f0b75e1c4b77cd"
+      },
+      "code": 0,
+      "sourceTitle": "鲸昭｜蓝色奇迹（大肥鱼原创·AI声音合成）",
+      "publisherId": 3461581006440740,
+      "publisher": "鲸昭不睡",
+      "pubdate": 1795219200,
+      "previousCover": {
+        "bvid": "BV1h8yxz9ENV",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1h8yxz9ENV",
+        "observedAt": "2026-12-11T05:48:12.463Z",
+        "httpStatus": 200,
+        "code": 0,
+        "sourceSha256": "9233d7c8327306a66aff9622905c8393607b4fc71690413d0288c12bafdf3a99",
+        "reason": "platform-placeholder",
+        "returnedImageUrl": "https://i0.hdslb.com/bfs/archive/transparent.png"
+      },
+      "returnedCover": {
+        "url": "https://i0.hdslb.com/bfs/archive/transparent.png",
+        "finalUrl": "https://i0.hdslb.com/bfs/archive/transparent.png",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-12T18:13:00.888Z",
+        "bytes": 123,
+        "sha256": "90a2134105ce90eb548541bc22129b7d2766d7a83877d56622c345d73fa6863e",
+        "width": 1,
+        "height": 1,
+        "format": "png"
+      },
+      "reason": "platform-placeholder",
+      "field": "data.pages[0].first_frame",
+      "page": 1,
+      "cid": 43770839358,
+      "firstFrame": "http://i1.hdslb.com/bfs/storyff/_00001pydljtiap3w22htez76l10ijtb_firsti.jpg",
+      "image": {
+        "url": "https://i1.hdslb.com/bfs/storyff/_00001pydljtiap3w22htez76l10ijtb_firsti.jpg",
+        "finalUrl": "https://i1.hdslb.com/bfs/storyff/_00001pydljtiap3w22htez76l10ijtb_firsti.jpg",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-12T18:13:34.885Z",
+        "bytes": 51564,
+        "sha256": "b790d2fd341261c9f7182f488745aa0ee0835e7cc2e3e496e655673bdf214ed8",
+        "width": 720,
+        "height": 1280,
+        "format": "jpeg"
+      },
+      "directAccess": {
+        "url": "https://i1.hdslb.com/bfs/storyff/_00001pydljtiap3w22htez76l10ijtb_firsti.jpg",
+        "finalUrl": "https://i1.hdslb.com/bfs/storyff/_00001pydljtiap3w22htez76l10ijtb_firsti.jpg",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-12T18:14:35.177Z",
+        "bytes": 51564,
+        "sha256": "b790d2fd341261c9f7182f488745aa0ee0835e7cc2e3e496e655673bdf214ed8"
+      },
+      "review": "Opening title with the singer and 蓝色奇迹. The separate cover file is a transparent 1 × 1 placeholder."
+    }
+  ]
+}

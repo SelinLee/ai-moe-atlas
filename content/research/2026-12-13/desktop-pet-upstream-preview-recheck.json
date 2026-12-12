@@ -1,0 +1,132 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "previews": [
+    {
+      "id": "dsh-whale",
+      "publication": "https://github.com/DawnVerge/dsh-whale/blob/140a7b9379fe6ca4c6e7d98998853aa930d656f3/README.md",
+      "referencedPublication": "https://github.com/vlln/whale-girl/blob/9c32d7a39a45148076f8ad2fdaad2dc2420eedb3/README.zh.md",
+      "sourceUrl": "https://github.com/vlln/whale-girl/blob/9c32d7a39a45148076f8ad2fdaad2dc2420eedb3/README.zh.md",
+      "relationRole": "pinned-upstream",
+      "previousEvidence": {
+        "path": "content/research/2026-11-07/dsh-whale.json",
+        "sha256": "764eb23d34ca8ab78b1e44c0d54cfc25d0b3c91533575d58707bf5f56af18ac5",
+        "kind": "browser-metadata-extract"
+      },
+      "referencedEvidence": {
+        "path": "content/research/2026-11-07/vlln-whale-girl.json",
+        "sha256": "10c79bde9370bbdbf90060fc5b05be1e642e9d3d43f561624beb92f0d6c20619",
+        "kind": "browser-metadata-extract"
+      },
+      "latestAttempt": {
+        "location": {
+          "url": "https://github.com/DawnVerge/dsh-whale/blob/140a7b9379fe6ca4c6e7d98998853aa930d656f3/README.md",
+          "finalUrl": "https://github.com/DawnVerge/dsh-whale/blob/140a7b9379fe6ca4c6e7d98998853aa930d656f3/README.md",
+          "httpStatus": 404,
+          "accessedAt": "2026-12-12T18:14:38.447Z",
+          "bytes": 224876,
+          "sha256": "8f365c7a9e75fcc961e617ae9abdb7b381ced72825f91a9a35bf14799db71adc"
+        },
+        "raw": {
+          "url": "https://raw.githubusercontent.com/DawnVerge/dsh-whale/140a7b9379fe6ca4c6e7d98998853aa930d656f3/README.md",
+          "finalUrl": "https://raw.githubusercontent.com/DawnVerge/dsh-whale/140a7b9379fe6ca4c6e7d98998853aa930d656f3/README.md",
+          "httpStatus": 404,
+          "accessedAt": "2026-12-12T18:13:40.863Z",
+          "bytes": 14,
+          "sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed"
+        }
+      },
+      "document": {
+        "url": "https://raw.githubusercontent.com/vlln/whale-girl/9c32d7a39a45148076f8ad2fdaad2dc2420eedb3/README.zh.md",
+        "finalUrl": "https://raw.githubusercontent.com/vlln/whale-girl/9c32d7a39a45148076f8ad2fdaad2dc2420eedb3/README.zh.md",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-12T18:13:40.540Z",
+        "bytes": 9058,
+        "sha256": "4e8db0d574bbfe2c385a2d23bca75800e005b79b3f15013a9c662e88aac02cd0",
+        "observedAt": "2026-12-12T18:13:40.540Z",
+        "gitBlob": "4e85e7fa3b1d4a9bb857b87e26559026d072bfa0"
+      },
+      "image": {
+        "url": "https://raw.githubusercontent.com/vlln/whale-girl/9c32d7a39a45148076f8ad2fdaad2dc2420eedb3/docs/preview/idle.gif",
+        "finalUrl": "https://raw.githubusercontent.com/vlln/whale-girl/9c32d7a39a45148076f8ad2fdaad2dc2420eedb3/docs/preview/idle.gif",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-12T18:13:41.067Z",
+        "bytes": 37410,
+        "sha256": "e2c7c12fd893d82031c05262d1168729afd8683c480295c2920b04aecaf3fb0a",
+        "width": 128,
+        "height": 128,
+        "format": "gif",
+        "observedAt": "2026-12-12T18:13:41.067Z",
+        "gitBlob": "34db2ed7d41074561de70731c78308878043aff6"
+      },
+      "connection": {
+        "commit": "9c32d7a39a45148076f8ad2fdaad2dc2420eedb3",
+        "readmeDeclaration": "| `idle` | 常态待机 | ![idle](docs/preview/idle.gif) |",
+        "basis": "The retained third-party notice pins this upstream motion set. The GIF shows the upstream idle animation."
+      }
+    },
+    {
+      "id": "mrbakerboy-deepseek-macos-pet",
+      "publication": "https://github.com/MrBakerBoy/deepseek-desktop-pet/blob/51a6bfc17fb13ad37475dab56a4a460f11ff9981/README.md",
+      "referencedPublication": "https://github.com/Bai-Cute/big-blue-fish-desktop-pet/blob/aebf9cc56f7dcae0c23e2c90952cd18c025282d7/README.md",
+      "sourceUrl": "https://github.com/Bai-Cute/big-blue-fish-desktop-pet/blob/aebf9cc56f7dcae0c23e2c90952cd18c025282d7/README.md",
+      "relationRole": "upstream-project",
+      "previousEvidence": {
+        "path": "content/research/2026-11-25/mrbakerboy-deepseek-macos-pet.json",
+        "sha256": "ec93c2e1d4a46252d690d439b07bfcce3caa441b7b5d755320fe03433103e844",
+        "kind": "browser-metadata-extract"
+      },
+      "referencedEvidence": {
+        "path": "content/research/2026-11-21/bai-cute-big-blue-fish-pet-artwork-recheck.json",
+        "sha256": "fed7ba1ee7224c15011a73759014194aa54fc9e79605696423e6a2534c4cdb23",
+        "kind": "browser-metadata-extract"
+      },
+      "latestAttempt": {
+        "location": {
+          "url": "https://github.com/MrBakerBoy/deepseek-desktop-pet/blob/51a6bfc17fb13ad37475dab56a4a460f11ff9981/README.md",
+          "finalUrl": "https://github.com/MrBakerBoy/deepseek-desktop-pet/blob/51a6bfc17fb13ad37475dab56a4a460f11ff9981/README.md",
+          "httpStatus": 404,
+          "accessedAt": "2026-12-12T18:14:39.213Z",
+          "bytes": 225020,
+          "sha256": "af08e3216db8d3873abf7342faf93ca872f24b372151cc6a55a4a17e7e404bea"
+        },
+        "raw": {
+          "url": "https://raw.githubusercontent.com/MrBakerBoy/deepseek-desktop-pet/51a6bfc17fb13ad37475dab56a4a460f11ff9981/README.md",
+          "finalUrl": "https://raw.githubusercontent.com/MrBakerBoy/deepseek-desktop-pet/51a6bfc17fb13ad37475dab56a4a460f11ff9981/README.md",
+          "httpStatus": 404,
+          "accessedAt": "2026-12-12T18:13:40.483Z",
+          "bytes": 14,
+          "sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed"
+        }
+      },
+      "document": {
+        "url": "https://raw.githubusercontent.com/Bai-Cute/big-blue-fish-desktop-pet/aebf9cc56f7dcae0c23e2c90952cd18c025282d7/README.md",
+        "finalUrl": "https://raw.githubusercontent.com/Bai-Cute/big-blue-fish-desktop-pet/aebf9cc56f7dcae0c23e2c90952cd18c025282d7/README.md",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-12T18:13:39.428Z",
+        "bytes": 21644,
+        "sha256": "73fc11272de75d425f0746dc0260526d4779cdf019e3c451d1e2e2e1021787c7",
+        "observedAt": "2026-12-12T18:13:39.428Z",
+        "gitBlob": "6b100e2a13bc195271d877bbe9717a26927e073b"
+      },
+      "image": {
+        "url": "https://raw.githubusercontent.com/Bai-Cute/big-blue-fish-desktop-pet/aebf9cc56f7dcae0c23e2c90952cd18c025282d7/docs/images/bigbluefish-speaking-transparent.png",
+        "finalUrl": "https://raw.githubusercontent.com/Bai-Cute/big-blue-fish-desktop-pet/aebf9cc56f7dcae0c23e2c90952cd18c025282d7/docs/images/bigbluefish-speaking-transparent.png",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-12T18:13:40.080Z",
+        "bytes": 263047,
+        "sha256": "078a7763fe75545122457bed758c7618af9acb7fead37e46d1e4f3ea87809157",
+        "width": 724,
+        "height": 764,
+        "format": "png",
+        "observedAt": "2026-12-12T18:13:40.080Z",
+        "gitBlob": "7a24f53fdd1e79c2618b41a04f6182186fedbd6b"
+      },
+      "connection": {
+        "commit": "aebf9cc56f7dcae0c23e2c90952cd18c025282d7",
+        "readmeDeclaration": "<img src=\"docs/images/bigbluefish-speaking-transparent.png\" width=\"58%\" alt=\"蓝色大肥鱼吐字状态\" />",
+        "basis": "Previous review matched 106 compatibility animations to the upstream project. This link shows the upstream speaking pose, not a screenshot of the macOS port."
+      }
+    }
+  ]
+}

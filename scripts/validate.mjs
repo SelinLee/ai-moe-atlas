@@ -110,6 +110,38 @@ for (const row of uploadCovers.pending) {
   }
   pendingCoverIds.add(row.bvid);
 }
+// A first-frame link is separate from the publisher's cover. Retain the failed cover
+// observation until a real cover is available, then retire the fallback.
+for (const frame of uploadCovers.bilibiliFirstFrames) {
+  const record=recordsByUrl.get(frame.publication);
+  const pending=uploadCovers.pending.find(row=>row.bvid===frame.bvid);
+  const review=await readEvidence(frame.evidence,resourceRoot);
+  const observed=review.frames?.find(row=>row.publication===frame.publication);
+  const image=observed?.image;
+  if (record?.category!=='animation' || record.bvid!==frame.bvid ||
+      coverPublications.has(frame.publication) || !pending ||
+      !['platform-placeholder','blank-cdn-image'].includes(pending.reason) ||
+      review.method!==uploadCovers.method || review.usage!=='external-link-only' ||
+      observed?.bvid!==frame.bvid || observed.sourceTitle!==record.sourceTitle ||
+      observed.publisher!==record.publisher || observed.pubdate*1000!==Date.parse(record.publishedAt) ||
+      observed.source?.url!==pending.snapshotUrl || observed.source.httpStatus!==200 || observed.code!==0 ||
+      observed.source.sha256!==pending.sourceSha256 || !digestPattern.test(observed.source.sha256) ||
+      observed.source.accessedAt!==pending.observedAt || observed.reason!==pending.reason ||
+      observed.returnedCover?.url!==pending.returnedImageUrl ||
+      (pending.imageSha256 && observed.returnedCover.sha256!==pending.imageSha256) ||
+      observed.field!=='data.pages[0].first_frame' || observed.page!==1 ||
+      !Number.isSafeInteger(observed.cid) || observed.cid<=0 ||
+      !/^https:\/\/i\d+\.hdslb\.com\/bfs\/storyff\/[a-zA-Z0-9_-]+\.jpg$/.test(frame.imageUrl) ||
+      observed.firstFrame?.replace(/^http:/,'https:')!==frame.imageUrl ||
+      image?.url!==frame.imageUrl || image.httpStatus!==200 || !digestPattern.test(image.sha256) ||
+      ![image.width,image.height,image.bytes].every(n=>Number.isSafeInteger(n)&&n>1) ||
+      !(Date.parse(image.accessedAt)>=Date.parse(pending.observedAt)) ||
+      observed.directAccess?.url!==frame.imageUrl || observed.directAccess.httpStatus!==200 ||
+      observed.directAccess.sha256!==image.sha256) {
+    throw new Error('Invalid external video first frame: '+frame.publication);
+  }
+  coverPublications.add(frame.publication);
+}
 const bilibiliPostImage=/^https:\/\/i\d+\.hdslb\.com\/bfs\/(?:new_dyn|album|article)\/[a-zA-Z0-9_.-]+\.(png|jpe?g|webp)$/;
 for (const cover of uploadCovers.bilibiliPostImages) {
   const record=recordsByUrl.get(cover.publication);

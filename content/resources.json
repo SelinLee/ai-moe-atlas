@@ -19,9 +19,9 @@
       "url": "https://www.pixiv.net/artworks/150718881",
       "publisher": "ZipZipPipe",
       "summary": {
-        "zh": "20 张 AI 生成图已按页核对。第 5 张工装标有 ComfyUI。与作者合照对照，第 2、3、7 张分别与 OpenCode、Antigravity、Kiro 的造型吻合。另与作者的 B 站原帖核对了 10 张，页码见关联链接。",
-        "en": "All 20 AI-generated images were checked in page order. The workwear on page 5 reads ComfyUI. Images 2, 3 and 7 visually match OpenCode, Antigravity and Kiro in the artist’s group portrait. Ten more images match the artist’s Bilibili posts. See the linked page numbers.",
-        "ja": "AI 生成の全20枚を順に照合。5枚目の作業服に ComfyUI と記載。2、3、7枚目は作者の集合絵の OpenCode、Antigravity、Kiro とそれぞれ外見が一致します。さらに10点を作者の Bilibili 投稿と照合。各ページは関連リンクを参照。"
+        "zh": "20 张 AI 生成图中，11 张与作者的 B 站原帖逐图对照，其中第 2 张对应 OpenCode 原帖第 9 张。第 5 张工装标有 ComfyUI。第 3、7 张与合照中的 Antigravity、Kiro 造型吻合。",
+        "en": "Eleven of the 20 AI-generated images match individual Bilibili images by the artist. Page 2 matches OpenCode in slot 9. The workwear on page 5 reads ComfyUI. Pages 3 and 7 resemble Antigravity and Kiro in the group portrait.",
+        "ja": "AI 生成の全20枚中11枚を作者の Bilibili 投稿と個別に照合。2枚目は元投稿9枚目の OpenCode と一致します。5枚目の作業服には ComfyUI の表記があり、3枚目と7枚目は集合絵の Antigravity、Kiro とそれぞれ外見が一致します。"
       },
       "addedAt": "2026-11-06",
       "publicationDate": "2026-10-11",
@@ -43,6 +43,11 @@
           "role": "related-creator-artwork",
           "title": "ZipZipPipe · OpenCode · Kiro · Cursor · Antigravity",
           "url": "https://www.bilibili.com/opus/1233310497725481001"
+        },
+        {
+          "role": "related-creator-artwork",
+          "title": "2 · OpenCode",
+          "url": "https://www.bilibili.com/opus/1233069202138464289"
         },
         {
           "role": "related-creator-artwork",
@@ -3069,9 +3074,9 @@
       "url": "https://github.com/DawnVerge/dsh-whale/blob/140a7b9379fe6ca4c6e7d98998853aa930d656f3/README.md",
       "publisher": "DawnVerge",
       "summary": {
-        "zh": "DeepSeek Harness 桌宠插件。第三方说明列出鲸鱼娘动作素材的固定上游版本，并保留 ZipZipPipe 角色署名。",
-        "en": "A DeepSeek Harness companion plugin. The notices pin the upstream motion assets and credit ZipZipPipe for the character design.",
-        "ja": "DeepSeek Harness 用のペットプラグイン。第三者素材の上流版を固定し、キャラクターデザインの ZipZipPipe を記載。"
+        "zh": "DeepSeek Harness 桌宠插件。第三方说明列出鲸鱼娘动作素材的固定上游版本，并保留 ZipZipPipe 角色署名。2026 年 12 月 13 日原项目页面返回 404。出处预览展示 vlln 发布的鲸鱼娘待机动画。",
+        "en": "A DeepSeek Harness companion plugin. The notices pin the upstream motion assets and credit ZipZipPipe for the character design. The project page returned 404 on December 13, 2026. The source preview shows vlln’s idle animation for Whale Girl.",
+        "ja": "DeepSeek Harness 用のペットプラグイン。第三者素材の上流版を固定し、キャラクターデザインの ZipZipPipe を記載。2026年12月13日に元のプロジェクトは404を返しました。出典のプレビューは vlln 公開のクジラ娘の待機アニメです。"
       },
       "addedAt": "2026-11-07",
       "publicationDate": null,
@@ -9649,9 +9654,9 @@
       "url": "https://www.bilibili.com/opus/1233069202138464289",
       "publisher": "ZipZipPipe",
       "summary": {
-        "zh": "作者正文将图集第 9 个位置留给 OpenCode。本次核对该位置 2160 × 3840 PNG 的尺寸和 SHA-256，并链接官方产品文档。",
-        "en": "The creator’s caption reserves slot nine for OpenCode. The 2160 × 3840 PNG was checked by SHA-256 and linked to the official product documentation.",
-        "ja": "作者の本文で9番目は OpenCode。2160 × 3840 PNG を SHA-256 で照合し、公式製品文書を掲載。"
+        "zh": "作者点名第 9 张是 OpenCode。这张 PNG 和 Pixiv《一些更新》第 2 张 JPEG 均为 2160 × 3840，构图和细节吻合。",
+        "en": "The artist identifies image 9 as OpenCode. This PNG matches the composition and details of the JPEG on page 2 of Some Updates on Pixiv. Both are 2160 × 3840.",
+        "ja": "作者が9枚目を OpenCode と明記。この PNG は Pixiv『一些更新』の2枚目の JPEG と構図や細部が一致し、どちらも2160 × 3840です。"
       },
       "addedAt": "2026-11-07",
       "publicationDate": "2026-08-05",
@@ -9673,6 +9678,11 @@
           "role": "official-product",
           "title": "OpenCode · Official docs",
           "url": "https://opencode.ai/docs/"
+        },
+        {
+          "role": "related-creator-artwork",
+          "title": "Pixiv · 一些更新 · 2 / 20",
+          "url": "https://www.pixiv.net/artworks/150718881"
         }
       ],
       "verification": {
@@ -27217,13 +27227,13 @@
       "sourceTitle": "小米 MiMo 打不过 GPT 和 Claude？本兔把榜单数据摊开说",
       "publishedAt": "2026-11-15T07:39:42.000Z",
       "likes": {
-        "count": 44,
-        "observedAt": "2026-12-11T05:48:12.468Z",
+        "count": 49,
+        "observedAt": "2026-12-12T18:12:01.494Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Pcsn68EJQ",
         "evidence": {
-          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-new-discoveries.json",
-          "kind": "browser-metadata-extract",
-          "sha256": "87bf93a464ad00f0b3b5f1566668dc97bf3376b19b1e60e587e2e5d23636d740"
+          "path": "content/research/2026-12-13/bilibili-cumulative-likes-december-13-first-frames.json",
+          "sha256": "68f1d58ed20ea0d5302d6943cef3eab4e31d16d7fa98ba141a1a84d32e10280f",
+          "kind": "browser-metadata-extract"
         }
       }
     },
@@ -60634,9 +60644,9 @@
       "url": "https://github.com/MrBakerBoy/deepseek-desktop-pet/blob/51a6bfc17fb13ad37475dab56a4a460f11ff9981/README.md",
       "publisher": "MrBakerBoy",
       "summary": {
-        "zh": "基于 Bai-Cute 的桌宠版本，以 macOS 桌面体验为重点。固定仓库的 106 段兼容动画和原上游 Git 文件哈希一致。",
-        "en": "A desktop version based on Bai-Cute’s project, focused on macOS. All 106 compatibility animations in the fixed repository match the original upstream Git blob hashes.",
-        "ja": "Bai-Cute のプロジェクトを元に macOS 体験を重視。固定版の互換アニメ106本すべてが原上流の Git ハッシュと一致。"
+        "zh": "基于 Bai-Cute 的桌宠版本，以 macOS 桌面体验为重点。固定仓库的 106 段兼容动画和原上游 Git 文件哈希一致。2026 年 12 月 13 日移植版页面返回 404。出处预览展示 Bai-Cute 原版的说话动作。",
+        "en": "A desktop version based on Bai-Cute’s project, focused on macOS. All 106 compatibility animations in the fixed repository match the original upstream Git blob hashes. The port’s page returned 404 on December 13, 2026. The source preview shows the speaking pose from Bai-Cute’s original project.",
+        "ja": "Bai-Cute のプロジェクトを元に macOS 体験を重視。固定版の互換アニメ106本すべてが原上流の Git ハッシュと一致。2026年12月13日に移植版のページは404を返しました。出典のプレビューは Bai-Cute 版の会話ポーズです。"
       },
       "rights": {
         "zh": "代码采用 Apache-2.0，兼容动画目录保留 MIT 文件。实际共享动画源的形象条件含非商用限制，素材条款按对应上游说明核对。",
@@ -95273,12 +95283,12 @@
       },
       "likes": {
         "count": 11,
-        "observedAt": "2026-12-11T05:48:12.463Z",
+        "observedAt": "2026-12-12T18:12:01.497Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1h8yxz9ENV",
         "evidence": {
-          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-new-discoveries.json",
-          "kind": "browser-metadata-extract",
-          "sha256": "87bf93a464ad00f0b3b5f1566668dc97bf3376b19b1e60e587e2e5d23636d740"
+          "path": "content/research/2026-12-13/bilibili-cumulative-likes-december-13-first-frames.json",
+          "sha256": "68f1d58ed20ea0d5302d6943cef3eab4e31d16d7fa98ba141a1a84d32e10280f",
+          "kind": "browser-metadata-extract"
         }
       }
     },

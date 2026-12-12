@@ -14,7 +14,7 @@ const linkedSourcePreviews = evidence.linkedSourcePreviews.flatMap(link => {
 });
 
 export const uploadCoverByPublication = new Map(
-  [...evidence.covers, ...evidence.bilibiliPostImages, ...evidence.githubIssueImages, ...evidence.hatenaPostImages, ...evidence.noteCovers, ...evidence.githubCovers, ...evidence.projectExternalPreviews, ...evidence.steamCovers, ...evidence.youtubeCovers, ...evidence.appleMusicCovers, ...evidence.niconicoCovers, ...evidence.musicPageCovers, ...evidence.characterCovers, ...linkedSourcePreviews]
+  [...evidence.covers, ...evidence.bilibiliFirstFrames, ...evidence.bilibiliPostImages, ...evidence.githubIssueImages, ...evidence.hatenaPostImages, ...evidence.noteCovers, ...evidence.githubCovers, ...evidence.projectExternalPreviews, ...evidence.steamCovers, ...evidence.youtubeCovers, ...evidence.appleMusicCovers, ...evidence.niconicoCovers, ...evidence.musicPageCovers, ...evidence.characterCovers, ...linkedSourcePreviews]
     .map(cover => [cover.publication, 'linkUrl' in cover ? cover.linkUrl : cover.imageUrl] as const),
 );
 
@@ -68,7 +68,7 @@ const characterCoverLabels = {
 
 type CoverLabel = (typeof projectPreviewLabels)[keyof typeof projectPreviewLabels] |
   (typeof characterCoverLabels)[keyof typeof characterCoverLabels] |
-  'postAttachment' | 'releaseCover' | 'projectIcon' | 'characterSheet' | 'sourceArtwork' | 'linkedSourcePreview';
+  'videoFirstFrame' | 'postAttachment' | 'releaseCover' | 'projectIcon' | 'characterSheet' | 'sourceArtwork' | 'linkedSourcePreview';
 
 const coverLabels = new Map<string, CoverLabel>([
   ...[...evidence.bilibiliPostImages, ...evidence.githubIssueImages, ...evidence.hatenaPostImages].map(cover => [cover.publication, 'postAttachment'] as const),
@@ -86,6 +86,7 @@ const coverLabels = new Map<string, CoverLabel>([
   ...evidence.characterCovers.map(cover => [cover.publication, characterCoverLabels[cover.kind as keyof typeof characterCoverLabels]] as const),
   ...[...evidence.appleMusicCovers, ...evidence.musicPageCovers.filter(cover => cover.coverKind === 'release')]
     .map(cover => [cover.publication, 'releaseCover'] as const),
+  ...evidence.bilibiliFirstFrames.map(frame => [frame.publication, 'videoFirstFrame'] as const),
   ...linkedSourcePreviews.map(cover => [cover.publication, 'linkedSourcePreview'] as const),
 ]);
 

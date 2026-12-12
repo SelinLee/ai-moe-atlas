@@ -13,7 +13,7 @@ const emotes = JSON.parse(await readFile('public/generated/doodle-emotes-v1/mani
 const channels = JSON.parse(await readFile('content/project-video-channels.json', 'utf8'));
 const covers = JSON.parse(await readFile('content/category-preview-artwork.json', 'utf8'));
 const uploadEvidence = JSON.parse(await readFile('content/upload-cover-links.json', 'utf8'));
-const coversByPublication = new Map([...uploadEvidence.covers, ...uploadEvidence.bilibiliPostImages, ...uploadEvidence.githubIssueImages, ...uploadEvidence.hatenaPostImages, ...uploadEvidence.noteCovers, ...uploadEvidence.githubCovers, ...uploadEvidence.projectExternalPreviews, ...uploadEvidence.steamCovers, ...uploadEvidence.youtubeCovers, ...uploadEvidence.appleMusicCovers, ...uploadEvidence.niconicoCovers, ...uploadEvidence.musicPageCovers, ...uploadEvidence.characterCovers].map(c => [c.publication, c.linkUrl ?? c.imageUrl]));
+const coversByPublication = new Map([...uploadEvidence.covers, ...uploadEvidence.bilibiliFirstFrames, ...uploadEvidence.bilibiliPostImages, ...uploadEvidence.githubIssueImages, ...uploadEvidence.hatenaPostImages, ...uploadEvidence.noteCovers, ...uploadEvidence.githubCovers, ...uploadEvidence.projectExternalPreviews, ...uploadEvidence.steamCovers, ...uploadEvidence.youtubeCovers, ...uploadEvidence.appleMusicCovers, ...uploadEvidence.niconicoCovers, ...uploadEvidence.musicPageCovers, ...uploadEvidence.characterCovers].map(c => [c.publication, c.linkUrl ?? c.imageUrl]));
 for (const link of uploadEvidence.linkedSourcePreviews) {
   coversByPublication.set(link.publication, coversByPublication.get(link.referencedPublication));
 }

@@ -52671,10 +52671,10 @@
     {
       "bvid": "BV1h8yxz9ENV",
       "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1h8yxz9ENV",
-      "observedAt": "2026-12-11T05:48:12.463Z",
+      "observedAt": "2026-12-12T18:12:58.793Z",
       "httpStatus": 200,
       "code": 0,
-      "sourceSha256": "9233d7c8327306a66aff9622905c8393607b4fc71690413d0288c12bafdf3a99",
+      "sourceSha256": "59912a99b5b937ed623b4b52093d06cefc53418a0a32ef21d7f0b75e1c4b77cd",
       "reason": "platform-placeholder",
       "returnedImageUrl": "https://i0.hdslb.com/bfs/archive/transparent.png"
     },
@@ -52861,13 +52861,13 @@
     {
       "bvid": "BV1Pcsn68EJQ",
       "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Pcsn68EJQ",
-      "observedAt": "2026-12-11T05:48:12.468Z",
+      "observedAt": "2026-12-12T18:12:55.237Z",
       "httpStatus": 200,
       "code": 0,
-      "sourceSha256": "7267aec72566f5d964c0a2c059b39e44800e2304d107afe131b597d4c341f9fd",
+      "sourceSha256": "30e1648252ec7891c4d274fa5c07bcd13b8b2f098d9daf7802e3d8721cb6e892",
       "reason": "blank-cdn-image",
       "returnedImageUrl": "https://i2.hdslb.com/bfs/archive/5fca5ed87d7e6670b00a1271a19bed4c3e8d9984.png",
-      "imageObservedAt": "2026-12-11T05:48:19.470Z",
+      "imageObservedAt": "2026-12-12T18:12:58.310Z",
       "imageSha256": "b5b177cacf2d49f19009c7edccf85d7676017673ff8011238ddd1af0a9717c34",
       "bytes": 269,
       "width": 1080,
@@ -67934,6 +67934,48 @@
         "path": "content/research/2026-12-11/whale-scan-linked-preview-followup.json",
         "kind": "browser-metadata-extract",
         "sha256": "c846c2e52c8cd406664b93b1cc0a921ac0f5e48e6d0f54e9e8e884859465a458"
+      }
+    },
+    {
+      "publication": "https://github.com/DawnVerge/dsh-whale/blob/140a7b9379fe6ca4c6e7d98998853aa930d656f3/README.md",
+      "referencedPublication": "https://github.com/vlln/whale-girl/blob/9c32d7a39a45148076f8ad2fdaad2dc2420eedb3/README.zh.md",
+      "relationRole": "pinned-upstream",
+      "evidence": {
+        "path": "content/research/2026-12-13/desktop-pet-upstream-preview-recheck.json",
+        "sha256": "7fa1e4e93c089e00b7e8d138a21acb9ebaf0874d9b87f716344b5349ea73ef0c",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "publication": "https://github.com/MrBakerBoy/deepseek-desktop-pet/blob/51a6bfc17fb13ad37475dab56a4a460f11ff9981/README.md",
+      "referencedPublication": "https://github.com/Bai-Cute/big-blue-fish-desktop-pet/blob/aebf9cc56f7dcae0c23e2c90952cd18c025282d7/README.md",
+      "relationRole": "upstream-project",
+      "evidence": {
+        "path": "content/research/2026-12-13/desktop-pet-upstream-preview-recheck.json",
+        "sha256": "7fa1e4e93c089e00b7e8d138a21acb9ebaf0874d9b87f716344b5349ea73ef0c",
+        "kind": "browser-metadata-extract"
+      }
+    }
+  ],
+  "bilibiliFirstFrames": [
+    {
+      "publication": "https://www.bilibili.com/video/BV1Pcsn68EJQ/",
+      "bvid": "BV1Pcsn68EJQ",
+      "imageUrl": "https://i2.hdslb.com/bfs/storyff/_00000cadihwqtpicg2l4pudigb2z00b_firsti.jpg",
+      "evidence": {
+        "path": "content/research/2026-12-13/bilibili-first-frame-review.json",
+        "sha256": "7dc139cf0427610f67c56b92f4ba8cb1f05ba729dde4a86536c4e2caa4685f8f",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "publication": "https://www.bilibili.com/video/BV1h8yxz9ENV/",
+      "bvid": "BV1h8yxz9ENV",
+      "imageUrl": "https://i1.hdslb.com/bfs/storyff/_00001pydljtiap3w22htez76l10ijtb_firsti.jpg",
+      "evidence": {
+        "path": "content/research/2026-12-13/bilibili-first-frame-review.json",
+        "sha256": "7dc139cf0427610f67c56b92f4ba8cb1f05ba729dde4a86536c4e2caa4685f8f",
+        "kind": "browser-metadata-extract"
       }
     }
   ]

@@ -1,0 +1,79 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "characterId": "zipzippipe-opencode",
+  "artist": "ZipZipPipe",
+  "bilibili": {
+    "publication": "https://www.bilibili.com/opus/1233069202138464289",
+    "authorId": 4168597,
+    "metadata": {
+      "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1233069202138464289",
+      "finalUrl": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1233069202138464289",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-12T18:13:01.375Z",
+      "bytes": 8226,
+      "sha256": "a8b26b63a72d803a36bad96b08251d9c377ce7c494975fd1975aa61827ab8f14"
+    },
+    "position": 9,
+    "image": {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/de8addda736dba61ad620718c42dcfe54168597.png",
+      "finalUrl": "https://i0.hdslb.com/bfs/new_dyn/de8addda736dba61ad620718c42dcfe54168597.png",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-12T18:13:37.639Z",
+      "bytes": 5280517,
+      "sha256": "06ae5275908dba4c90a6c7480dbcb51d5cdebee2d728aa5c07f68d9067d90093",
+      "width": 2160,
+      "height": 3840,
+      "format": "png"
+    },
+    "previousEvidence": {
+      "path": "content/research/2026-11-21/zipzippipe-opencode-portrait-and-product.json",
+      "sha256": "a1640e23c0eb40483c7548c1755da413cec5400a9dbfca7a8505997c0708f4e1",
+      "kind": "browser-metadata-extract"
+    }
+  },
+  "pixiv": {
+    "publication": "https://www.pixiv.net/artworks/150718881",
+    "authorId": "18604994",
+    "metadata": {
+      "url": "https://www.pixiv.net/ajax/illust/150718881",
+      "finalUrl": "https://www.pixiv.net/ajax/illust/150718881",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-12T18:14:40.985Z",
+      "bytes": 29517,
+      "sha256": "7b9454dfa20be8aa793de29a392f036a0af49091d2ecf47962c2de0a2c6a6fac"
+    },
+    "pages": {
+      "url": "https://www.pixiv.net/ajax/illust/150718881/pages",
+      "finalUrl": "https://www.pixiv.net/ajax/illust/150718881/pages",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-12T18:14:41.481Z",
+      "bytes": 9715,
+      "sha256": "a68cf42508d69b74adfa78ace7ccd85c01869872a3a940adb1c751ec613d1537"
+    },
+    "aiType": 2,
+    "position": 2,
+    "image": {
+      "url": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p1.jpg",
+      "finalUrl": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p1.jpg",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-12T18:13:37.879Z",
+      "bytes": 3129871,
+      "sha256": "cdd674d1d748bdfe62fac757798093899e5c1b8a1d3f29e03765f7f01b69ba43",
+      "width": 2160,
+      "height": 3840,
+      "format": "jpeg"
+    },
+    "previousEvidence": {
+      "path": "content/research/2026-11-22/zipzippipe-pixiv-followup-twenty-originals.json",
+      "sha256": "082d191fa4d4b78a8abe307598b24c7e5d4ed2ec5ab1338040077f652b107829",
+      "kind": "browser-metadata-extract"
+    }
+  },
+  "review": {
+    "visual": "The black braids, tall black hair ornaments, white lace, train and two lower-right color swatches align. The author explicitly assigned slot 9 on Bilibili. The Pixiv page is identified by comparison.",
+    "method": "Flatten transparency on white and compare 8-bit sRGB channels at original dimensions. No resampling.",
+    "meanAbsoluteDifference": 0.149635,
+    "rights": "No reuse permission for these works found in the two captions. The separate Whale Girl statement does not cover OpenCode."
+  }
+}
