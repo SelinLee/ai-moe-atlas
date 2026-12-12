@@ -6,6 +6,13 @@
 
 Collect one existing, traceable image that can be displayed for each AI before expanding asset variants. A site default is not an official, exclusive or universally accepted design.
 
+**December 12, 2026 · 25 of 50 AI families have a representative ready for display and download. The other 25 are under review.** [Current coverage](https://selinlee.github.io/ai-moe-atlas/en/models/)
+
+- [MOSS](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-moss/) uses 甶丶’s technology design. The pack contains two 1728 × 2592 portraits and two 3520 × 3390 turnarounds. [Artwork and permission review](../content/research/2026-12-12/fuh-moss-portraits-and-turnarounds.json)
+- [Muse · Miemie](https://selinlee.github.io/ai-moe-atlas/en/characters/mk21-muse-miemie/) uses the CC BY 4.0 design by MK-21 and Miemie (Muse). The Live2D base is an unrigged PNG. [The design by 识知不失智](https://selinlee.github.io/ai-moe-atlas/en/characters/shizhi-muse/) remains a separate candidate.
+
+## Review history
+
 As of 2026-09-29: of 12 AI families, 11 have displayable, downloadable assets and 1 (Copilot) has source links only. Source links do not count as completed image coverage.
 
 November 8, 2026. The ai-school-op Copilot school design was collected with its 1024 × 1536 original and CC BY-NC 4.0 terms. All 12 products indexed at the time had displayable, downloadable artwork.

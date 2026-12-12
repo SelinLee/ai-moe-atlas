@@ -1,5 +1,17 @@
 # Collection manual
 
+## Long-term project goals
+
+Maintain AI Moe Atlas in on-demand batches. Start with the existing collection so readers can find a work, trace its source and check its reuse terms.
+
+1. **Complete existing entries.** Seek creator-published high-resolution originals, front/side/back sheets and covers. Verify the original artist, credits and permissions for each work. Aim for one displayable representative per AI family. The [family index](https://selinlee.github.io/ai-moe-atlas/en/models/) tracks pending candidates separately.
+2. **Expand the collection.** Seek stickers, character personality prompts, rigged models, original designs, comics, songs and international works. Discover new personifications and notable fan works. Distinguish static bases from rigged models and generated adaptations from creator originals.
+3. **Connect search results to their sources.** Link characters, creators, originals and fan works. Deduplicate by platform ID and original URL, compare files by hash and retain distinct versions and their credits. Track restricted, unavailable and unverified sources separately. Keep the last verified evidence.
+4. **Maintain the charts.** Rank by official cumulative likes. Bilibili ties use the newer publication date, then the BV ID. Each README shows the top ten. The site provides the [full chart](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation), timestamps and snapshots. Keep submissions without comparable observations separate.
+5. **Verify each release.** Update Chinese, English and Japanese together. Check sources, permissions, collection dates, original SHA-256 hashes and processing history. Run `npm test`, `npm run build` and regression tests in an isolated headless Google Chrome session before publishing. Verify the deployed commit, check affected live pages, rankings and downloads, and record additions, corrections and open issues.
+
+## Collection workflow
+
 Existing online artwork → lead queue → creator and artwork-permission review → original collection → normalization → reviewed publication.
 
 Useful Bilibili queries: 蓝色大肥鱼, 鲸鱼娘, DeepSeek 娘, 大 AI 和小 AI, AI 拟人. Follow original posts by 上善无形 and ZipZipPipe. Videos provide leads, not blanket frame permissions. Use isolated Google Chrome; leave blocked sources pending rather than using personal profiles.
@@ -41,8 +53,19 @@ The command uses an isolated headless Chrome session to collect official cumulat
 
 `pendingAnimationEvidence` points to evidence for candidates awaiting a recheck. Full collection and `--candidates-only` include these BV IDs in the query plan; every mode lists them under `trackedCandidateIds`. Any unresolved IDs appear in the error output. The command exits with status 1 when a cataloged or explicitly supplied video fails verification. When a candidate becomes available, review the original post before moving it into the catalog.
 
-To recheck pending and newly supplied candidates, run `node scripts/collect-bilibili-likes.mjs --candidates-only [BV IDs…]`. If a batch returns HTTP 412 or 429 for every request, collection stops early with exit status 1. A report with `captureComplete: false` gives the attempted and planned totals in `attemptedCount` and `requestedCount`. Record observations for the BV IDs that returned data and retain the current ranking snapshot.
+To recheck pending and newly supplied candidates, run `node scripts/collect-bilibili-likes.mjs --candidates-only [BV IDs…]`. If any request in a batch returns HTTP 412 or 429 and more batches remain, collection stops early with exit status 1. A report with `captureComplete: false` gives the attempted and planned totals in `attemptedCount` and `requestedCount`. Record observations for the BV IDs that returned data and retain the current ranking snapshot.
 
 To recheck specific cataloged videos, run `node scripts/collect-bilibili-likes.mjs --videos-only [BV IDs…]`. Supply at least one cataloged BV ID.
 
 To check only selected unlisted candidates without querying unrelated pending items, use `node scripts/collect-bilibili-likes.mjs --candidate-selection [BV IDs…]`. Preserve the observations and status of pending items not requested.
+
+### On-demand tiered checks
+
+`--plan` lists due entries offline. `--due` queries only the selected BV IDs. The optional batch limit defaults to 100. Both commands return only the plan if no entries are due. They neither schedule work nor edit the chart.
+
+Use Beijing calendar days. Check the top 20 after one day, ranks 21–100 and uploads under 14 days old after three days, and the rest after 30 days. After a failed check, count from the last failure and retry after one day for the top 20 or seven days for others. Start with due entries in the top 20, then prioritize days overdue and rank. Check pending candidates separately.
+
+```sh
+node scripts/collect-bilibili-likes.mjs --plan 20
+node scripts/collect-bilibili-likes.mjs --due 20 > /tmp/atlas-bilibili-due.json
+```

@@ -1,0 +1,176 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "publication": "https://www.bilibili.com/opus/1265454286364475399",
+  "creator": {
+    "name": "甶丶",
+    "mid": 1758596086
+  },
+  "previousEvidence": {
+    "path": "content/research/2026-11-23/shi-moss-image-design-all-source-files.json",
+    "sha256": "7377dfa713705dadc66162aa5b58aabd2e10942ae78c2de93ddd7478629caba4"
+  },
+  "comparison": "SHA-256 of decoded sRGB RGBA8 (row-major order, sharp 0.34.5). GitHub blobs verified against the commit tree. Distribution follows the creator’s pinned artwork notice and file list. The Bilibili article remains link-only. Coordinates are zero-based and inclusive. The differences in each pair are confined to the lower-right credit area. The four pinned PNGs retain the artist’s visible 甶丶 · pixiv 72492206 marks.",
+  "documents": [
+    {
+      "path": "角色/moss/设定.md",
+      "commit": "fa179b0e2d880b0f5d8b36faa35d9866565e9e62",
+      "rawUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/moss/%E8%AE%BE%E5%AE%9A.md",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/moss/%E8%AE%BE%E5%AE%9A.md",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-12T10:14:41.414Z",
+      "bytes": 1729,
+      "gitBlobSha": "b435e50fb0d1a547ffab5212311c0ff441ae5be1",
+      "sourceSha256": "5d1e25540e8c6077d77397227ac167e058cfcda6b7f2862ab2fd6f2228da6dc4"
+    },
+    {
+      "path": "版权与授权.md",
+      "commit": "fa179b0e2d880b0f5d8b36faa35d9866565e9e62",
+      "rawUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-12T10:14:41.681Z",
+      "bytes": 3790,
+      "gitBlobSha": "99c0cdd2dea890a599b933752dbc43b904e0aaf8",
+      "sourceSha256": "50b17ef47d1ffb316624abc5b8972314281dad431631f89b1bcf00ec91d580eb"
+    },
+    {
+      "path": "LICENSE",
+      "commit": "fa179b0e2d880b0f5d8b36faa35d9866565e9e62",
+      "rawUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/LICENSE",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/LICENSE",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-12T10:14:42.062Z",
+      "bytes": 19018,
+      "gitBlobSha": "baee873b679e36a4123c83b8a29e0fb17fad14eb",
+      "sourceSha256": "600ca4e25fe11762b75a97e714707fab48bb778374e92d24c6ca068791661c11"
+    }
+  ],
+  "files": [
+    {
+      "path": "角色/moss/01_立绘/moss a 大.png",
+      "commit": "fa179b0e2d880b0f5d8b36faa35d9866565e9e62",
+      "rawUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/moss/01_%E7%AB%8B%E7%BB%98/moss%20a%20%E5%A4%A7.png",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/moss/01_%E7%AB%8B%E7%BB%98/moss%20a%20%E5%A4%A7.png",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-12T10:14:43.699Z",
+      "bytes": 4173606,
+      "gitBlobSha": "7dfed9410aa173c8e818cfea7eec00a720bea8ab",
+      "sourceSha256": "83c7de28e0826302234e4c06fee1378d4e2ae48662223eecb5a6fb28a0f9686a",
+      "width": 1728,
+      "height": 2592,
+      "rgbaSha256": "532dc1e248cf3b36c7801a7b1b3bd5e9ec108e1ebd8c11b6b5d779b5047df326",
+      "pixelDifference": {
+        "count": 4526,
+        "minX": 1309,
+        "minY": 2502,
+        "maxX": 1684,
+        "maxY": 2554
+      },
+      "bilibili": {
+        "position": 8,
+        "url": "https://i0.hdslb.com/bfs/new_dyn/40b35740f56516a2669e0c8a406dea881758596086.png",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-12T10:16:35.879Z",
+        "bytes": 4171428,
+        "sourceSha256": "877d1283f9ecb74ae6ce5bdba5e97e930a2be76613575775a0f0738fdb7f1fa6",
+        "rgbaSha256": "637a5256dc352d0fa3e69a6d00b181f80ea1addff0840f37d6557c9ed5c84927",
+        "pixelsMatch": false
+      }
+    },
+    {
+      "path": "角色/moss/01_立绘/moss b 大.png",
+      "commit": "fa179b0e2d880b0f5d8b36faa35d9866565e9e62",
+      "rawUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/moss/01_%E7%AB%8B%E7%BB%98/moss%20b%20%E5%A4%A7.png",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/moss/01_%E7%AB%8B%E7%BB%98/moss%20b%20%E5%A4%A7.png",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-12T10:14:46.249Z",
+      "bytes": 3962156,
+      "gitBlobSha": "1a55c733c4f2c935c2a9f28ea7aa4c2cbd2722fe",
+      "sourceSha256": "686043a4080d6f1dfaacd17a7f1556aafdcfe482bc8a2c7e898ca5c23ac01415",
+      "width": 1728,
+      "height": 2592,
+      "rgbaSha256": "620ba4e719fdd5373ee0b9fad8f92a505b21d8dfbf7aaa1904da4f8bc698d4d1",
+      "pixelDifference": {
+        "count": 4526,
+        "minX": 1309,
+        "minY": 2502,
+        "maxX": 1684,
+        "maxY": 2554
+      },
+      "bilibili": {
+        "position": 9,
+        "url": "https://i0.hdslb.com/bfs/new_dyn/f30d4bf31578daeec4965ed4058db5011758596086.png",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-12T10:16:36.882Z",
+        "bytes": 3960681,
+        "sourceSha256": "640aa2637ae198c05510852b2245ba1de6379cd29c195f52b2ca84f3a8753195",
+        "rgbaSha256": "3a1e94abdd10149085d41ad7f308b97d76ac99534e51631a176003ddbd6828d7",
+        "pixelsMatch": false
+      }
+    },
+    {
+      "path": "角色/moss/02_三视图/moss 三视图 奇幻.png",
+      "commit": "fa179b0e2d880b0f5d8b36faa35d9866565e9e62",
+      "rawUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/moss/02_%E4%B8%89%E8%A7%86%E5%9B%BE/moss%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E5%A5%87%E5%B9%BB.png",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/moss/02_%E4%B8%89%E8%A7%86%E5%9B%BE/moss%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E5%A5%87%E5%B9%BB.png",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-12T10:14:47.593Z",
+      "bytes": 5242693,
+      "gitBlobSha": "9f11d328d19716c18ad0dc8c13f2bc78cfe12185",
+      "sourceSha256": "d2069bd1b2396fb695fc6016c1fc595a323afd53c7665bf6cfd2b0c4e36fd076",
+      "width": 3520,
+      "height": 3390,
+      "rgbaSha256": "fd017c3ac74d46c53d6de45785484922c4c9cdddcf3fec5fc7fe2646a5c755c8",
+      "pixelDifference": {
+        "count": 15219,
+        "minX": 2664,
+        "minY": 3244,
+        "maxX": 3434,
+        "maxY": 3322
+      },
+      "bilibili": {
+        "position": 3,
+        "url": "https://i0.hdslb.com/bfs/new_dyn/987a6e38c9d1829c174d4299bb0621751758596086.png",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-12T10:16:38.206Z",
+        "bytes": 5237050,
+        "sourceSha256": "fdb224f6df1650ca313a179f2108f43391f9fa9efa48f63f905976acec6b312c",
+        "rgbaSha256": "94bc1df781220e859b3d2a7ede4dfc9b492328b89ccbe4a99effc4fe02307d87",
+        "pixelsMatch": false
+      }
+    },
+    {
+      "path": "角色/moss/02_三视图/moss 三视图 科技.png",
+      "commit": "fa179b0e2d880b0f5d8b36faa35d9866565e9e62",
+      "rawUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/moss/02_%E4%B8%89%E8%A7%86%E5%9B%BE/moss%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E6%8A%80.png",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/moss/02_%E4%B8%89%E8%A7%86%E5%9B%BE/moss%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E6%8A%80.png",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-12T10:14:49.228Z",
+      "bytes": 6278481,
+      "gitBlobSha": "96f567e7c045ff7182a384cd937addb5e96be2e6",
+      "sourceSha256": "fc1235f91ba8364d848022f57e4f469fcd54ba79f0c4c979281b05e633b15965",
+      "width": 3520,
+      "height": 3390,
+      "rgbaSha256": "ddce3203b11d7cb43cd1353e45114efc3db782a37b70f337d2c578a21231da6e",
+      "pixelDifference": {
+        "count": 15219,
+        "minX": 2664,
+        "minY": 3244,
+        "maxX": 3434,
+        "maxY": 3322
+      },
+      "bilibili": {
+        "position": 4,
+        "url": "https://i0.hdslb.com/bfs/new_dyn/b43dc93451e79754b82544f562df38b21758596086.png",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-12T10:16:39.634Z",
+        "bytes": 6273546,
+        "sourceSha256": "42e12fbb8ede448eceb34c7411c468d35ea1b7e1b8965c46902e716e51c52b40",
+        "rgbaSha256": "2f37f635f61757526cffbbbaed56125b0a4cad0bc4264f169d3fcbc0af37d433",
+        "pixelsMatch": false
+      }
+    }
+  ],
+  "attributionBasis": "The character document names 甶丶 and lists these four PNGs. The general notice gives a different Bilibili account in its example credit. The atlas uses the original post’s verified publisher ID and preserves the creator’s pinned source and the Pixiv credit on the artwork.",
+  "scope": "Two large-form portraits and two three-view sheets from the standard MOSS set only. No competition entries, post text or video rights included."
+}

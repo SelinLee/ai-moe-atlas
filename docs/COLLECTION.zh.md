@@ -1,5 +1,17 @@
 # 采集操作手册
 
+## 项目长期目标
+
+按需分批完善 AI 萌化百科。优先补齐已收录的资料，让读者能找到作品、追溯原作者，并判断哪些用途已获许可。
+
+1. **补齐已收录资源。** 先找作者发布的高清原图、正侧背三视图和条目封面，逐件核对原作者、署名链与授权证据。每个 AI 家族争取至少一款有来源、可直接展示的代表形象。[家族覆盖表](https://selinlee.github.io/ai-moe-atlas/zh/models/) 单列待核候选。
+2. **扩充内容。** 重点寻找表情包、角色性格提示词、可动模型、原创设定、漫画、歌曲和海外作品，同时追踪新角色与优秀二创。区分静态底图和已绑定模型，区分作者原件和生成派生图。
+3. **打通检索和出处。** 关联角色、作者、原作与二创。按平台作品编号和原帖地址去重，以文件哈希比对相同素材，保留有意义的不同版本和署名。将暂时受限、失效和待核资源分开记录，保留上次有效证据。
+4. **维护榜单。** 按平台官方累计点赞排序。B 站同赞时按发布日期从新到旧、再按 BV 号排序。三语 README 只列前十，网站保留[完整榜单](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation)、观测时间和快照。缺少可比数据的投稿单列。
+5. **按批验收。** 同步中英日三语，核对来源、使用范围、采集日期、原件 SHA-256 和处理记录。完成 `npm test`、`npm run build` 和独立无头 Google Chrome 回归后发布。核对部署对应的提交，再在线抽查本批页面、榜单和下载文件，记录新增、修正及遗留问题。
+
+## 采集流程
+
 已有网络形象 → 线索队列 → 原作者与授权核验 → 原图采集 → 规范化 → 人工审核发布。
 
 B 站重点关键词：蓝色大肥鱼、鲸鱼娘、DeepSeek 娘、大 AI 和小 AI、AI 拟人。优先追溯上善无形与 ZipZipPipe 的原始动态，视频可提供角色线索，但不能据此给所有帧统一授权。Google Chrome 使用独立会话，遇到登录或验证时保留待核验状态，不调用用户个人资料。
@@ -41,8 +53,19 @@ node scripts/collect-bilibili-likes.mjs > /tmp/atlas-bilibili-likes.json
 
 `pendingAnimationEvidence` 指向待复查候选的证据。完整采集及 `--candidates-only` 会把这些 BV 号加入查询计划；所有模式均在报告的 `trackedCandidateIds` 中列出。仍取不到数据的待复查候选会在错误输出中列出，已收录或本次手动指定的作品核验失败时命令返回状态 1。候选恢复后先核对原投稿，再从待复查清单移入作品目录。
 
-只复查待核项及本次新增的候选时，可用 `node scripts/collect-bilibili-likes.mjs --candidates-only [BV 号…]`。一组请求全部收到 HTTP 412 或 429 时，采集会提前停止并返回状态 1。报告中的 `captureComplete: false` 表示只尝试了 `attemptedCount` 条，计划总数为 `requestedCount`。按实际返回的 BV 号记录观测，继续保留现有榜单快照。
+只复查待核项及本次新增的候选时，可用 `node scripts/collect-bilibili-likes.mjs --candidates-only [BV 号…]`。还有未请求的条目且一组中任一请求收到 HTTP 412 或 429 时，采集会提前停止并返回状态 1。报告中的 `captureComplete: false` 表示只尝试了 `attemptedCount` 条，计划总数为 `requestedCount`。按实际返回的 BV 号记录观测，继续保留现有榜单快照。
 
 只补查指定的在榜作品时，可用 `node scripts/collect-bilibili-likes.mjs --videos-only [BV 号…]`。至少提供一个已收录的 BV 号。
 
 只核验明确指定的未入榜候选、不重复请求其他待核项时，可用 `node scripts/collect-bilibili-likes.mjs --candidate-selection [BV 号…]`。未请求的待核项及原观测记录仍须保留。
+
+### 按需分层复查
+
+`--plan` 离线列出到期作品，`--due` 仅查询选中的 BV 号。数字是每批上限，默认 100。没有到期作品时两者都只输出计划。两条命令均不创建定时任务，也不自动改榜。
+
+以北京时间的自然日为准，前 20 名间隔 1 天，第 21–100 名及发布未满 14 天的新作间隔 3 天，其余间隔 30 天。复查失败后从最近一次失败起算，前 20 名隔 1 天、其余隔 7 天再试。先查到期的前 20 名，再按逾期天数和名次选取。待核候选另查。
+
+```sh
+node scripts/collect-bilibili-likes.mjs --plan 20
+node scripts/collect-bilibili-likes.mjs --due 20 > /tmp/atlas-bilibili-due.json
+```

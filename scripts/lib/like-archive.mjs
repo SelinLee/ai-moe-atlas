@@ -77,6 +77,19 @@ function isPublicSnapshot(snapshot) {
     });
 }
 
+export function latestLikeFailures(archives) {
+  const latest = new Map();
+  for (const archive of archives) {
+    for (const failure of archive.refreshFailures) {
+      const previous = latest.get(failure.bvid);
+      if (!previous || Date.parse(failure.observedAt) > Date.parse(previous.observedAt)) {
+        latest.set(failure.bvid, { ...failure, route: archive.route, path: archive.path });
+      }
+    }
+  }
+  return latest;
+}
+
 export async function readLikeArchive(root) {
   const research = new URL('content/research/', root);
   const days = (await readdir(research, { withFileTypes: true }))

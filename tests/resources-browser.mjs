@@ -82,7 +82,9 @@ try{
     times.push(Date.parse(video.likes.observedAt));
    }
    const period=new Intl.DateTimeFormat(lang,{timeZone:'Asia/Shanghai',dateStyle:'short'}).formatRange(Math.min(...times),Math.max(...times));
-   assert.ok((await chart.locator('p').textContent()).endsWith(period));
+   // Chrome and Node use different space widths around the English range separator.
+   const caption = await chart.locator('p').textContent();
+   assert.ok(caption.replaceAll('\u2009', ' ').endsWith(period.replaceAll('\u2009', ' ')), `${caption} / ${period}`);
   }
   await page.route('**/home/*.json',route=>route.fulfill({status:503,body:''}),{times:1});
   await page.reload({waitUntil:'networkidle'});

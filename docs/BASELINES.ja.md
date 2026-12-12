@@ -6,6 +6,13 @@
 
 各 AI について、出典が明確で表示できる既存画像をまず一枚集めてから、素材を増やします。サイトの標準表示は公式・唯一・広く認定されたデザインという意味ではありません。
 
+**2026年12月12日 · AI 50組のうち25組に表示・ダウンロード可能な代表画像があり、残り25組は確認中です。** [現在の一覧](https://selinlee.github.io/ai-moe-atlas/ja/models/)
+
+- [MOSS 娘](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-moss/) は甶丶の科学版を採用。素材集には 1728 × 2592 の立ち絵2点と 3520 × 3390 の三面図2点を収録しています。[各画像の許諾と出典](../content/research/2026-12-12/fuh-moss-portraits-and-turnarounds.json)
+- [Muse · 咩咩](https://selinlee.github.io/ai-moe-atlas/ja/characters/mk21-muse-miemie/) は MK-21 と咩咩 (Muse) の CC BY 4.0 版を採用。Live2D 用画像はリギング前の静止 PNG です。[识知不失智版](https://selinlee.github.io/ai-moe-atlas/ja/characters/shizhi-muse/) は別の候補として残します。
+
+## これまでの確認記録
+
 2026-09-29 時点：12 種の AI のうち、11 種は表示・ダウンロード可能、1 種（Copilot）は出典リンクのみです。リンクだけでは画像の収集完了に数えません。
 
 2026年11月8日、ai-school-op の Copilot 学園版を収録しました。原本は 1024 × 1536、ライセンスは CC BY-NC 4.0 です。当時の索引にある12製品すべてで画像の表示とダウンロードが可能になりました。

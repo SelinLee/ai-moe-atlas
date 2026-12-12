@@ -70,18 +70,23 @@ try {
     let extraDraw;
     if (Object.entries(secondDraw).some(([shelf, links]) =>
       !['chibi', 'identities'].includes(shelf) && samePicks(links, firstDraw[shelf]))) {
-      // Author diversity can keep the same cards in the first two draws.
+      // Cross-shelf deduplication or author diversity can make two valid draws identical.
       extraDraw = await drawShelves('0.5');
     }
     await page.evaluate(() => sessionStorage.removeItem('home-test-random'));
     assert.deepEqual(Object.keys(secondDraw), ['recent', 'interactive', 'characters', 'animation', 'songs', 'comics',
       'stickers', 'rigs', 'personas', 'sources', 'references', 'chibi', 'identities']);
     for (const [key, links] of Object.entries(secondDraw)) {
-      assert.notDeepEqual(links, firstDraw[key], `Reload should vary ${key}`);
+      const redraw = extraDraw && !['chibi', 'identities'].includes(key) && samePicks(links, firstDraw[key])
+        ? extraDraw[key] : links;
+      assert.notDeepEqual(redraw, firstDraw[key], `Reload should vary ${key}`);
       if (key === 'chibi' || key === 'identities') assert.deepEqual(new Set(links), new Set(firstDraw[key]));
       else assert.equal(links.length, 4);
     }
-    assert.equal(new Set(Object.values(secondDraw).flat()).size, Object.values(secondDraw).flat().length);
+    for (const draw of [firstDraw, secondDraw, extraDraw].filter(Boolean)) {
+      const links = Object.values(draw).flat();
+      assert.equal(new Set(links).size, links.length);
+    }
     assert.equal(await page.locator('[data-recommendations], #picks-title').count(), 0);
     assert.equal(await theme.inputValue(), 'light');
     assert.equal(await surface(), light);

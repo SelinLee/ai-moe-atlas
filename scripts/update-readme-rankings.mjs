@@ -1,6 +1,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { beijingTime, byCumulativeLikes } from '../src/lib/animation-ranking.mjs';
 import { rankSongsByLikes } from '../src/lib/song-ranking.mjs';
+import { latestLikeFailures, readLikeArchive } from './lib/like-archive.mjs';
 import { readInteractiveStars, readPendingAnimationCandidates } from './lib/resources.mjs';
 import { unlistedSourceLeads } from '../src/lib/source-leads.mjs';
 import { isProjectDouyinWork } from '../src/lib/project-videos.mjs';
@@ -37,6 +38,12 @@ const rankedSongs = rankSongsByLikes(songs, byId)
   .filter(({ leading }) => leading);
 const previewCount = 10;
 const videoPreview = ranked.slice(0, previewCount);
+const failures = latestLikeFailures(await readLikeArchive(root));
+const retainedRanks = videoPreview.flatMap((record, index) => {
+  const failure = failures.get(record.bvid);
+  return failure && Date.parse(failure.observedAt) > Date.parse(record.likes.observedAt)
+    ? [{ rank: index + 1, path: failure.path }] : [];
+});
 const songPreview = rankedSongs.slice(0, previewCount);
 const interactivePreview = interactiveStars.slice(0, previewCount);
 
@@ -49,6 +56,7 @@ const videoEvidence = previewEvidence(videoPreview);
 const songEvidence = previewEvidence(songPreview.map(({ leading }) => leading));
 const text = {
   zh: {
+    retained: '复查未取得新数据，沿用表中标注日期的点赞数',
     file: 'README.md', header: '| 排名 | 作品 | 发布者 | 累计点赞（北京时间） |',
     intro: '这里列出 B 站官方累计点赞前十名。同赞按发布日期、BV 号排序。每条数据附官方链接和观测时刻。',
     songHeader: '| 曲目 | 原曲 / 原唱 | 二创代表 | B 站点赞 |',
@@ -63,6 +71,7 @@ const text = {
     pending: count => `${count} 条作品的累计点赞待核，详情见在线榜单。`,
   },
   en: {
+    retained: 'Using the last confirmed counts after an unsuccessful recheck',
     file: 'README.en.md', header: '| Rank | Work | Uploader | Total likes (Beijing time) |',
     intro: 'The top ten by Bilibili’s official cumulative likes. Ties use publication date and BV ID. Each count includes the time of observation and a link to the official endpoint.',
     songHeader: '| Track | Original | Featured fan version | Bilibili likes |',
@@ -77,6 +86,7 @@ const text = {
     pending: count => `${count} entries await like verification. See the online ranking for details.`,
   },
   ja: {
+    retained: '再確認で新しい値を取得できなかったため、表記日時のいいね数を使用',
     file: 'README.ja.md', header: '| 順位 | 作品 | 投稿者 | 累計いいね（北京時間） |',
     intro: 'Bilibili 公式の累計いいね数の上位10件。同数の場合は公開日と BV ID の順。各数値に公式リンクと観測時刻を掲載。',
     songHeader: '| 楽曲 | 原曲・原唱 | 代表的な二次創作 | Bilibili のいいね |',
@@ -125,6 +135,10 @@ for (const [lang, copy] of Object.entries(text)) {
   parts.push([`[${copy.recent}](${online}&sort=recent)`, ...quickLinks].join(' · '));
   if (pendingCandidates.length) parts[2] += ` · [${copy.candidateLabel}](${online}#pending-animation-evidence)`;
   if (rows.length) parts.push([copy.header, '| ---: | --- | --- | ---: |', ...rows].join('\n'));
+  if (retainedRanks.length) {
+    const links = retainedRanks.map(({ rank, path }) => `[#${rank}](${path})`);
+    parts.push(`${links.join(' · ')} · ${copy.retained}`);
+  }
   if (ranked.length < animations.length) parts.push(copy.pending(animations.length - ranked.length));
 
   let updated = replaceRanking(original, 'animation', parts, copy.file);

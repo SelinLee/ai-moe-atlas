@@ -2701,7 +2701,7 @@
   {
     "id": "fuh-moss",
     "entity": "moss",
-    "kind": "reference",
+    "kind": "collected",
     "style": "anime",
     "official": false,
     "name": {
@@ -2710,24 +2710,24 @@
       "ja": "MOSS 娘 · 甶丶"
     },
     "description": {
-      "zh": "甶丶为模思智能 MOSS 大模型创作的社区拟人。",
-      "en": "甶丶’s fan personification of the OpenMOSS model family.",
-      "ja": "甶丶による模思智能 MOSS モデルの二次創作擬人化。"
+      "zh": "甶丶为模思智能 MOSS 设计了两套造型。奇幻版手持雅各布杖，科技版背着望远镜。",
+      "en": "甶丶 designed two looks for MOSS. The fantasy version carries a Jacob’s staff, while the technology version wears a telescope on her back.",
+      "ja": "甶丶が模思智能の MOSS を擬人化した2つの姿。幻想版はヤコブの杖を手にし、科学版は望遠鏡を背負っています。"
     },
     "story": {
-      "zh": "作者在长文中说明模型命名和两套形态的设计过程。",
-      "en": "The creator’s article explains the model’s naming and the design of two forms.",
-      "ja": "作者の記事にはモデル名の由来と2形態のデザイン経緯を掲載。"
+      "zh": "作者长文介绍了两种造型的设计过程。这里收录作者仓库中两张大形态立绘和两张三视图。每张三视图上半部展示正面、侧面和背面，下半部拆解道具细节。",
+      "en": "The creator’s article traces both designs. This set pairs two large-form portraits with two turnaround sheets from the creator’s repository. Each sheet shows front, side and back views above close-ups of the accessories.",
+      "ja": "作者の長文記事では2形態の制作過程を紹介しています。作者のリポジトリから大サイズの立ち絵2点と三面図2点を収録。三面図の上段には正面・側面・背面、下段には小道具の細部が描かれています。"
     },
     "features": {
-      "zh": "奇幻形态持雅各布杖，科技形态配望远镜。",
-      "en": "The fantasy form carries a Jacob’s staff, and the science-fiction form uses a telescope.",
-      "ja": "ファンタジー形態はヤコブの杖、SF 形態は望遠鏡を持つ。"
+      "zh": "蓝色长发间夹着绿色挑染。奇幻版的黑披肩配红色单片镜，科技版换成蓝色外套和白色目镜。两套道具上都能找到 ∞ 形装饰。",
+      "en": "Green streaks run through her long blue hair. A black cape and red monocle give way to a blue coat and white eyepiece in the technology design. Both sets of accessories feature an infinity motif.",
+      "ja": "青い長髪に緑のメッシュ。幻想版は黒いケープに赤い片眼鏡、科学版は青いコートに白いアイピース。どちらの道具にも ∞ 形の飾りがあります。"
     },
     "author": "甶丶",
     "authorUrl": "https://space.bilibili.com/1758596086",
-    "source": "https://www.bilibili.com/opus/1265454286364475399",
-    "sourceTitle": "MOSS（模思智能）娘化形象发布",
+    "source": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/moss/%E8%AE%BE%E5%AE%9A.md",
+    "sourceTitle": "甶丶 · MOSS 娘（MOSS 大模型） · 设定.md",
     "originalPublication": "https://www.bilibili.com/opus/1265454286364475399",
     "sourceStatus": "creator-published",
     "attribution": [
@@ -2738,20 +2738,53 @@
         "publication": "https://www.bilibili.com/opus/1265454286364475399"
       }
     ],
-    "method": "not-disclosed",
-    "license": "source-only",
-    "licenseUrl": "https://www.bilibili.com/opus/1265454286364475399",
-    "downloadable": false,
+    "method": "ai-generated",
+    "license": "CC-BY-NC-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "downloadable": true,
     "bg": "#edf2ed",
     "color": "#365b4f",
-    "verifiedAt": "2026-11-23",
+    "verifiedAt": "2026-12-12",
     "origin": "web-collected",
-    "preview": null,
-    "assets": [],
+    "preview": "collected/fuh-moss/tech-portrait/preview.webp",
+    "assets": [
+      {
+        "id": "fantasy-portrait",
+        "label": {
+          "zh": "奇幻形态 · 大形态立绘",
+          "en": "Fantasy · Large-form portrait",
+          "ja": "幻想形態 · 大サイズの立ち絵"
+        }
+      },
+      {
+        "id": "tech-portrait",
+        "label": {
+          "zh": "科技形态 · 大形态立绘",
+          "en": "Technology · Large-form portrait",
+          "ja": "科学形態 · 大サイズの立ち絵"
+        }
+      },
+      {
+        "id": "fantasy-turnaround",
+        "label": {
+          "zh": "奇幻形态 · 三视图与雅各布杖细节",
+          "en": "Fantasy · Turnaround and Jacob’s staff details",
+          "ja": "幻想形態 · 三面図とヤコブの杖の細部"
+        }
+      },
+      {
+        "id": "tech-turnaround",
+        "label": {
+          "zh": "科技形态 · 三视图与望远镜细节",
+          "en": "Technology · Turnaround and telescope details",
+          "ja": "科学形態 · 三面図と望遠鏡の細部"
+        }
+      }
+    ],
     "provenanceNote": {
-      "zh": "作者将长文标为原创，并写明未经授权禁止转载。图鉴记录出处。",
-      "en": "The creator labels the article as original and requires permission for republication. The atlas links to the source.",
-      "ja": "作者は記事をオリジナルとし、無断転載を禁止。図鑑には出典を掲載。"
+      "zh": "甶丶设计角色并筛选 AI 生成的立绘。四张 PNG 取自作者逐件列名的 GitHub 固定版本，保留右下角署名。与 B 站原帖第 8、9、3、4 张对照，像素差异仅在署名区域。原帖正文和视频另按各自条件使用。",
+      "en": "甶丶 designed the character and selected the AI-generated artwork. The four PNGs come from the creator’s pinned file list and retain the lower-right credit. Compared with images 8, 9, 3 and 4 in the Bilibili post, pixel differences are confined to that area. The article and videos have separate terms.",
+      "ja": "甶丶がデザインし、AI 生成の立ち絵を選定しました。作者の固定版に明記された PNG 4点は右下の署名を保持。Bilibili 原投稿の8・9・3・4枚目と照合し、画素の差は署名部分に限られました。記事本文と動画の利用条件は別です。"
     },
     "observations": [
       {
@@ -2766,7 +2799,12 @@
         "publisher": "甶丶",
         "reviewedAt": "2026-11-27"
       }
-    ]
+    ],
+    "licenseLabel": {
+      "zh": "CC BY-NC-SA 4.0 · 署名、非商业、相同方式共享",
+      "en": "CC BY-NC-SA 4.0 · Attribution, NonCommercial, ShareAlike",
+      "ja": "CC BY-NC-SA 4.0 · 表示・非営利・継承"
+    }
   },
   {
     "id": "fuh-ant-ling",

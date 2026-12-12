@@ -10,7 +10,7 @@ import {repo} from '../../lib/repo.mjs';
 import {resources,animations,animationRanks,byPublicationDate,byPublicationTime,directoryCategories,beijingTime,verificationLabel,sourceAnchorAliases,stickerEntries,rigEntries,rigFormats,comicEntries} from '../../lib/resources';
 import registry from '../../../content/resources.json';
 import {readInteractiveStars,readPendingAnimationCandidates} from '../../../scripts/lib/resources.mjs';
-import {readLikeArchive} from '../../../scripts/lib/like-archive.mjs';
+import {latestLikeFailures,readLikeArchive} from '../../../scripts/lib/like-archive.mjs';
 export function getStaticPaths(){return locales.map(lang=>({params:{lang}}));}
 const lang=Astro.params.lang as Locale,s=resourceText[lang];
 const ordered=[...animations,...resources.filter(r=>r.category!=='animation').sort(byPublicationDate)];
@@ -21,15 +21,7 @@ const interactiveRanks=new Map(starRecords.map((record,index)=>[record.id,{...re
 const archiveByPath=new Map(archives.map(archive=>[archive.path,archive]));
 const pendingArchive=archiveByPath.get(registry.pendingAnimationEvidence?.path);
 const sourceStatus=(httpStatus:number)=>[412,429].includes(httpStatus)?s.pendingAnimation.endpointRestricted:s.pendingAnimation.sourceUnavailable;
-const refreshFailures=new Map<string,{observedAt:string;httpStatus:number;route:string}>();
-for(const archive of archives){
-  for(const failure of archive.refreshFailures){
-    const previous=refreshFailures.get(failure.bvid);
-    if(!previous || Date.parse(failure.observedAt)>Date.parse(previous.observedAt)){
-      refreshFailures.set(failure.bvid,{...failure,route:archive.route});
-    }
-  }
-}
+const refreshFailures=latestLikeFailures(archives);
 const pendingMusicSources=resources.filter(record=>record.category==='sources')
   .flatMap(record=>record.relations.filter(link=>link.role==='pending-animation-title-reference')
     .map(link=>({candidate:link.url,record})));
