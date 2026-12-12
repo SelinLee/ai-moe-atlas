@@ -21,7 +21,10 @@ test('an eligible family has a reviewed representative and a usable preview', as
   }
 });
 
-for (const id of ['fuh-moss', 'fuh-longcat', 'fuh-stepfun-dual-forms']) {
+for (const id of [
+  'fuh-moss', 'fuh-longcat', 'fuh-stepfun-dual-forms',
+  'fuh-hunyuan-dual-forms', 'fuh-ant-ling-dual-forms', 'fuh-unisound-dual-forms',
+]) {
   test(`${id} retains both portraits, both turnarounds and their artwork-specific evidence`, async () => {
     const spec = await json(`content/sources/${id}.json`);
     const zip = await JSZip.loadAsync(await read(`public/packs/${id}.zip`));
@@ -34,6 +37,8 @@ for (const id of ['fuh-moss', 'fuh-longcat', 'fuh-stepfun-dual-forms']) {
     const declaration = await zip.file('evidence/设定.md.txt').async('string');
     assert.match(declaration, /@甶丶.*CC BY-NC-SA 4\.0/);
     assert.equal(manifest.source.rights.commercial, false);
+    const review = (await json('content/reviews/artwork-uses.json')).find(r => r.characterId === id);
+    assert.deepEqual(review.uses.featured.conditions, manifest.source.rights.terms);
     assert.deepEqual(spec.files.map(o => o.id), ['fantasy-portrait','tech-portrait','fantasy-turnaround','tech-turnaround']);
     const folder = spec.evidenceFiles[0].slice(0, -'设定.md'.length);
     for (const file of spec.files) {

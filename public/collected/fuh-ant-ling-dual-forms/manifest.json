@@ -27,11 +27,11 @@
       "commercial": false,
       "evidenceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/ling/%E8%AE%BE%E5%AE%9A.md",
       "reviewedBy": "AI Moe Atlas source review",
-      "reviewedAt": "2026-11-27",
+      "reviewedAt": "2026-12-12",
       "terms": {
-        "zh": "包内两张完整立绘按作者逐角色注明的 CC BY-NC-SA 4.0 提供。仅非商业使用，保留甶丶（Pixiv 72492206）署名、出处与许可链接。注明改动，二创同许可共享。产品名称与标识依各自权利方条款。",
-        "en": "The two complete portraits follow the creator’s character-specific CC BY-NC-SA 4.0 terms. Noncommercial use only. Keep the 甶丶 (Pixiv 72492206) credit and source and license links. Identify changes and share adaptations under the same license. Product names and marks follow their respective holders’ terms.",
-        "ja": "立ち絵2枚は作者がキャラクターごとに明記した CC BY-NC-SA 4.0 に従います。非商用に限り、甶丶（Pixiv 72492206）・出典・ライセンスを明記。変更を示し、改変は同一ライセンスで共有してください。製品名・マークは各権利者の条件に従います。"
+        "zh": "两张立绘和两张三视图采用 CC BY-NC-SA 4.0。仅限非商业使用，保留甶丶（Pixiv 72492206）的署名、水印、出处和许可链接。注明改动，改编作品沿用相同许可。产品名称与标志的使用条件另计。",
+        "en": "The two portraits and two turnarounds use CC BY-NC-SA 4.0. Noncommercial use only. Keep the 甶丶 (Pixiv 72492206) credit, watermark and links to the source and license. Indicate changes and share adaptations under the same license. Product names and marks have separate terms.",
+        "ja": "立ち絵2点と三面図2点は CC BY-NC-SA 4.0 です。非営利での利用に限り、甶丶（Pixiv 72492206）の署名・透かし・出典とライセンスへのリンクを保持してください。変更点を示し、改変作品は同じ条件で共有してください。製品名とロゴには別途条件があります。"
       }
     },
     "evidenceFiles": [
@@ -75,6 +75,17 @@
         "accessedAt": "2026-11-27T11:39:41.371Z",
         "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
         "scope": "Creator repository notice and license at the same pinned revision."
+      },
+      {
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/ling/%E8%AE%BE%E5%AE%9A.md",
+        "accessedAt": "2026-12-12T15:36:55.539Z",
+        "evidencePath": "content/research/2026-12-12/fuh-ant-ling-dual-forms-turnarounds.json",
+        "sha256": "930fd9af7c16eca0ceba76d795b936f27a4ad8cb901940a02f5c21d60e11524d",
+        "scope": "The two retained portraits and two newly acquired turnarounds are listed in the same pinned artwork declaration. Checked every Git blob and SHA-256. Both turnaround sheets show front, side and back views with the visible creator mark and Pixiv ID 72492206. Artist terms cover these credited fan illustrations. Product marks are excluded from the grant.",
+        "creator": {
+          "name": "甶丶",
+          "mid": 1758596086
+        }
       }
     ],
     "files": [
@@ -96,6 +107,30 @@
           "zh": "科技侧 · 大形态立绘",
           "en": "Technology · Large-form portrait",
           "ja": "科技側 · 大形態の立ち絵"
+        }
+      },
+      {
+        "id": "fantasy-turnaround",
+        "path": "角色/ling/02_三视图/ling 三视图 拼接版 奇幻.png",
+        "sha256": "234f5bb7b5bc79a96fc9564f4ea808633df21ebe261e5ebea77205ab0f360c56",
+        "gitBlobSha": "3983eaca8e993e91db221557333a38913b7b2652",
+        "accessedAt": "2026-12-12T15:36:51.041Z",
+        "label": {
+          "zh": "奇幻形态 · 三视图",
+          "en": "Fantasy · Turnaround",
+          "ja": "幻想形態 · 三面図"
+        }
+      },
+      {
+        "id": "tech-turnaround",
+        "path": "角色/ling/02_三视图/ling 三视图 拼接版 科技.png",
+        "sha256": "e9b50f41eab83370dbf8dd4d930ea7f59dfaae891f8a6027cc66b3ef2588da1c",
+        "gitBlobSha": "653bfc1778b4f078f94e6cf8ad19322ea716ae79",
+        "accessedAt": "2026-12-12T15:36:55.539Z",
+        "label": {
+          "zh": "科技形态 · 三视图",
+          "en": "Technology · Turnaround",
+          "ja": "科学形態 · 三面図"
         }
       }
     ],
@@ -130,6 +165,11 @@
         "sourceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/LICENSE",
         "localPath": "collected/fuh-ant-ling-dual-forms/evidence/source-statement-3.json",
         "sha256": "c930841d16145fe04061b219046455ccd47936f21f1d9537a3f3ab427db122e6"
+      },
+      {
+        "sourceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/ling/%E8%AE%BE%E5%AE%9A.md",
+        "localPath": "collected/fuh-ant-ling-dual-forms/evidence/source-statement-4.json",
+        "sha256": "3015ef97286d0429a778536ccde78ab3650f45af32b74049626124284880076b"
       }
     ],
     "originals": [
@@ -166,6 +206,44 @@
         "height": 2496,
         "alpha": false,
         "bytes": 4199147
+      },
+      {
+        "id": "fantasy-turnaround",
+        "path": "角色/ling/02_三视图/ling 三视图 拼接版 奇幻.png",
+        "sha256": "234f5bb7b5bc79a96fc9564f4ea808633df21ebe261e5ebea77205ab0f360c56",
+        "gitBlobSha": "3983eaca8e993e91db221557333a38913b7b2652",
+        "accessedAt": "2026-12-12T15:36:51.041Z",
+        "label": {
+          "zh": "奇幻形态 · 三视图",
+          "en": "Fantasy · Turnaround",
+          "ja": "幻想形態 · 三面図"
+        },
+        "sourceUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/ling/02_%E4%B8%89%E8%A7%86%E5%9B%BE/ling%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E6%8B%BC%E6%8E%A5%E7%89%88%20%E5%A5%87%E5%B9%BB.png",
+        "sourcePage": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/角色/ling/02_三视图/ling 三视图 拼接版 奇幻.png",
+        "localPath": "collected/fuh-ant-ling-dual-forms/fantasy-turnaround/original.png",
+        "width": 2280,
+        "height": 1828,
+        "alpha": false,
+        "bytes": 1828547
+      },
+      {
+        "id": "tech-turnaround",
+        "path": "角色/ling/02_三视图/ling 三视图 拼接版 科技.png",
+        "sha256": "e9b50f41eab83370dbf8dd4d930ea7f59dfaae891f8a6027cc66b3ef2588da1c",
+        "gitBlobSha": "653bfc1778b4f078f94e6cf8ad19322ea716ae79",
+        "accessedAt": "2026-12-12T15:36:55.539Z",
+        "label": {
+          "zh": "科技形态 · 三视图",
+          "en": "Technology · Turnaround",
+          "ja": "科学形態 · 三面図"
+        },
+        "sourceUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/ling/02_%E4%B8%89%E8%A7%86%E5%9B%BE/ling%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E6%8B%BC%E6%8E%A5%E7%89%88%20%E7%A7%91%E6%8A%80.png",
+        "sourcePage": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/角色/ling/02_三视图/ling 三视图 拼接版 科技.png",
+        "localPath": "collected/fuh-ant-ling-dual-forms/tech-turnaround/original.png",
+        "width": 2280,
+        "height": 1828,
+        "alpha": false,
+        "bytes": 1519260
       }
     ]
   },
@@ -269,6 +347,102 @@
           "operation": "contain-resample",
           "upscaled": false,
           "parentSha256": "0cd2972887f8446a0228108ea56b1477eb1a571e96103b2c2c944df135d83ef6"
+        }
+      ]
+    },
+    {
+      "id": "fantasy-turnaround",
+      "label": {
+        "zh": "奇幻形态 · 三视图",
+        "en": "Fantasy · Turnaround",
+        "ja": "幻想形態 · 三面図"
+      },
+      "original": "collected/fuh-ant-ling-dual-forms/fantasy-turnaround/original.png",
+      "originalSha256": "234f5bb7b5bc79a96fc9564f4ea808633df21ebe261e5ebea77205ab0f360c56",
+      "outputs": [
+        {
+          "path": "collected/fuh-ant-ling-dual-forms/fantasy-turnaround/standard.png",
+          "sha256": "04542062989b28c2c1aa5695da11395b5e864ac76cdd743168e4d6c1f5dabd59",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "234f5bb7b5bc79a96fc9564f4ea808633df21ebe261e5ebea77205ab0f360c56"
+        },
+        {
+          "path": "collected/fuh-ant-ling-dual-forms/fantasy-turnaround/preview.webp",
+          "sha256": "44659025bcce40da203259468318ddac58d2e3bb3b99d0aa4702c899f507c263",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "234f5bb7b5bc79a96fc9564f4ea808633df21ebe261e5ebea77205ab0f360c56"
+        },
+        {
+          "path": "collected/fuh-ant-ling-dual-forms/fantasy-turnaround/avatar.png",
+          "sha256": "2629917cc69f9c4b84a35c339b5478279875d71d1dbac4c6beb70f3e65f15866",
+          "width": 256,
+          "height": 256,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "234f5bb7b5bc79a96fc9564f4ea808633df21ebe261e5ebea77205ab0f360c56"
+        },
+        {
+          "path": "collected/fuh-ant-ling-dual-forms/fantasy-turnaround/large-1024.png",
+          "sha256": "1c1a0934bf03f33ed03064451095b57295396a9aecade8b644cf20dfc9397f8d",
+          "width": 1024,
+          "height": 1024,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "234f5bb7b5bc79a96fc9564f4ea808633df21ebe261e5ebea77205ab0f360c56"
+        }
+      ]
+    },
+    {
+      "id": "tech-turnaround",
+      "label": {
+        "zh": "科技形态 · 三视图",
+        "en": "Technology · Turnaround",
+        "ja": "科学形態 · 三面図"
+      },
+      "original": "collected/fuh-ant-ling-dual-forms/tech-turnaround/original.png",
+      "originalSha256": "e9b50f41eab83370dbf8dd4d930ea7f59dfaae891f8a6027cc66b3ef2588da1c",
+      "outputs": [
+        {
+          "path": "collected/fuh-ant-ling-dual-forms/tech-turnaround/standard.png",
+          "sha256": "89ba88213375513bf6fddcc4f496c1a593873624f896a5559b23cbec038616fa",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "e9b50f41eab83370dbf8dd4d930ea7f59dfaae891f8a6027cc66b3ef2588da1c"
+        },
+        {
+          "path": "collected/fuh-ant-ling-dual-forms/tech-turnaround/preview.webp",
+          "sha256": "fed469509a7d224ef047caba4cd4d673ee5a9fc70c0bd8f82c90a7bb9adc965a",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "e9b50f41eab83370dbf8dd4d930ea7f59dfaae891f8a6027cc66b3ef2588da1c"
+        },
+        {
+          "path": "collected/fuh-ant-ling-dual-forms/tech-turnaround/avatar.png",
+          "sha256": "1923fc1f04056386d4709cf891ab9b39aa28c0aae179e776ffb38e36df79ce14",
+          "width": 256,
+          "height": 256,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "e9b50f41eab83370dbf8dd4d930ea7f59dfaae891f8a6027cc66b3ef2588da1c"
+        },
+        {
+          "path": "collected/fuh-ant-ling-dual-forms/tech-turnaround/large-1024.png",
+          "sha256": "ee28136744afcac47ac1705d40b7cd2307780862ae3055a96883aaa490305fa0",
+          "width": 1024,
+          "height": 1024,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "e9b50f41eab83370dbf8dd4d930ea7f59dfaae891f8a6027cc66b3ef2588da1c"
         }
       ]
     }

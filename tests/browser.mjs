@@ -13,12 +13,14 @@ const baselineStates=selections.map(selection=>{
 });
 await mkdir('.qa',{recursive:true});
 const browser=await chromium.launch({...(process.env.CHROME_PATH?{executablePath:process.env.CHROME_PATH}:{channel:'chrome'}),headless:true});
-const context=await browser.newContext({viewport:{width:1440,height:1000},acceptDownloads:true});
-const page=await context.newPage();const errors=[];
-page.on('pageerror',e=>errors.push(e.message));
-page.on('response',r=>{if(r.url().startsWith(origin)&&r.status()>=400)errors.push(`${r.status()} ${r.url()}`);});
+const errors=[];
 try {
  for(const [lang,htmlLang] of [['zh','zh-CN'],['en','en'],['ja','ja']]){
+  // Release the previous locale's cached images, responses and downloads.
+  const context=await browser.newContext({viewport:{width:1440,height:1000},acceptDownloads:true});
+  const page=await context.newPage();
+  page.on('pageerror',e=>errors.push(e.message));
+  page.on('response',r=>{if(r.url().startsWith(origin)&&r.status()>=400)errors.push(`${r.status()} ${r.url()}`);});
   console.log(`Checking ${lang} routes and downloads`);
   for(const route of ['', 'catalog/', 'references/','chibi/', 'assets/','models/','collection/','contribute/',...chars.map(c=>`characters/${c.id}/`)]){
    const response=await page.goto(`${origin}/${lang}/${route}`,{waitUntil:'domcontentloaded'});assert.equal(response.status(),200);assert.equal(await page.locator('html').getAttribute('lang'),htmlLang);
@@ -230,6 +232,7 @@ try {
   const imageDownload = page.waitForEvent('download');
   await page.locator('[id="deep-whale-maid--sleepy"] a[download]').click();
   assert.equal((await imageDownload).suggestedFilename(),'standard.png');
+  await context.close();
  }
  assert.deepEqual(errors,[]);console.log('Chrome QA passed: localized routes, images, search, filters, mobile layout and downloads.');
 }finally{await browser.close();}

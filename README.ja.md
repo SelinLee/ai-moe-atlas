@@ -79,6 +79,8 @@ SelinLee がコミュニティのキャラクターを基に、AI で三面図�
 
 甶丶の [LongCat](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-longcat/) と [StepFun](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-stepfun-dual-forms/) は、それぞれ幻想版と科学版の立ち絵・三面図を収録。原画8点は作者の透かしを保持し、CC BY-NC-SA 4.0 で配布しています。代表画像を閲覧・ダウンロードできる AI は [27 / 50](https://selinlee.github.io/ai-moe-atlas/ja/models/) 組です。
 
+[騰訊混元](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-hunyuan-dual-forms/)、[アント百霊](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-ant-ling-dual-forms/)、[雲知声 U2-Flash](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-unisound-dual-forms/) に三面図を各2点追加しました。キャラクターページで2種類の衣装の正面・側面・背面と作者の注釈を見比べられます。
+
 甶丶による MOSS 娘の幻想版・科学版の高解像度立ち絵と三面図を収録しました。PNG 4点は作者の署名を保持し、CC BY-NC-SA 4.0 で配布します。 [MOSS 娘の原画と素材集](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-moss/) · [画像ごとの確認記録](content/research/2026-12-12/fuh-moss-portraits-and-turnarounds.json)
 
 Meta Muse を擬人化した羊の女の子、咩咩を収録しました。MK-21 と咩咩 (Muse) による全身立ち絵、設定画、Live2D 用の正面原画を公開しています。 [咩咩（Miemie）· Meta Muse](https://selinlee.github.io/ai-moe-atlas/ja/characters/mk21-muse-miemie/) · [CC BY 4.0](https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/LICENSE)

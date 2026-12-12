@@ -79,6 +79,8 @@ SelinLee used AI to make turnarounds, character sheets, doodle avatars and emote
 
 Explore the fantasy and technology designs for [LongCat](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-longcat/) and [StepFun](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-stepfun-dual-forms/) by 甶丶. Each has two portraits and two turnarounds. All eight PNGs retain the artist’s watermark and use CC BY-NC-SA 4.0. Representative artwork is available for [27 / 50](https://selinlee.github.io/ai-moe-atlas/en/models/) AI families.
 
+[Hunyuan](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-hunyuan-dual-forms/), [Ant Ling](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-ant-ling-dual-forms/) and [Unisound U2-Flash](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-unisound-dual-forms/) each have two new turnarounds. Compare the front, side and back of both outfits and see the artist’s detail notes on each character page.
+
 The MOSS set by 甶丶 pairs fantasy and technology portraits with matching turnarounds. All four PNGs retain the artist’s credit and use CC BY-NC-SA 4.0. [MOSS originals and pack](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-moss/) · [Image verification](content/research/2026-12-12/fuh-moss-portraits-and-turnarounds.json)
 
 Meet Miemie, a fan-made sheep girl inspired by Meta Muse. MK-21 and Miemie (Muse) shared a full-body portrait, a character sheet and a static Live2D base. [Miemie · Meta Muse](https://selinlee.github.io/ai-moe-atlas/en/characters/mk21-muse-miemie/) · [CC BY 4.0](https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/LICENSE)

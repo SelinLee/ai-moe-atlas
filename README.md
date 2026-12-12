@@ -79,6 +79,8 @@ SelinLee 基于社区已有角色形象，用 AI 制作三视图、参考图、�
 
 甶丶的 [LongCat](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-longcat/) 和 [StepFun](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-stepfun-dual-forms/) 各有奇幻、科技两套立绘和三视图。8 张原图均保留作者水印，采用 CC BY-NC-SA 4.0。已有 [27 / 50](https://selinlee.github.io/ai-moe-atlas/zh/models/) 个 AI 家族可查看并下载代表形象。
 
+[腾讯混元](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-hunyuan-dual-forms/)、[蚂蚁百灵](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-ant-ling-dual-forms/)、[云知声 U2-Flash](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-unisound-dual-forms/) 各补齐两张三视图。打开角色页，可对照两套服装的正面、侧面和背面，查看作者的细节标注。
+
 甶丶的 MOSS 娘新增奇幻和科技两套高清立绘与三视图。四张 PNG 均保留作者署名，采用 CC BY-NC-SA 4.0。 [MOSS 娘 · 原图和素材包](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-moss/) · [逐图核验](content/research/2026-12-12/fuh-moss-portraits-and-turnarounds.json)
 
 咩咩是 Meta Muse 的绵羊少女拟人形象。收录 MK-21 与咩咩 (Muse) 提供的全身立绘、角色设定图和 Live2D 静态底图。 [咩咩 · Meta Muse](https://selinlee.github.io/ai-moe-atlas/zh/characters/mk21-muse-miemie/) · [CC BY 4.0](https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/LICENSE)

@@ -10,9 +10,9 @@ Revision: 8ab02ec9823d9da92b5616452c3e84d86f5aa8db
 
 ## 使用条件 / Terms / 利用条件
 CC-BY-NC-SA-4.0
-包内两张完整立绘按作者逐角色注明的 CC BY-NC-SA 4.0 提供。仅非商业使用，保留甶丶（Pixiv 72492206）署名、出处与许可链接。注明改动，二创同许可共享。产品名称与标识依各自权利方条款。
-The two complete portraits follow the creator’s character-specific CC BY-NC-SA 4.0 terms. Noncommercial use only. Keep the 甶丶 (Pixiv 72492206) credit and source and license links. Identify changes and share adaptations under the same license. Product names and marks follow their respective holders’ terms.
-立ち絵2枚は作者がキャラクターごとに明記した CC BY-NC-SA 4.0 に従います。非商用に限り、甶丶（Pixiv 72492206）・出典・ライセンスを明記。変更を示し、改変は同一ライセンスで共有してください。製品名・マークは各権利者の条件に従います。
+两张立绘和两张三视图采用 CC BY-NC-SA 4.0。仅限非商业使用，保留甶丶（Pixiv 72492206）的署名、水印、出处和许可链接。注明改动，改编作品沿用相同许可。产品名称与标志的使用条件另计。
+The two portraits and two turnarounds use CC BY-NC-SA 4.0. Noncommercial use only. Keep the 甶丶 (Pixiv 72492206) credit, watermark and links to the source and license. Indicate changes and share adaptations under the same license. Product names and marks have separate terms.
+立ち絵2点と三面図2点は CC BY-NC-SA 4.0 です。非営利での利用に限り、甶丶（Pixiv 72492206）の署名・透かし・出典とライセンスへのリンクを保持してください。変更点を示し、改変作品は同じ条件で共有してください。製品名とロゴには別途条件があります。
 Read the original terms and notices in evidence/; Bilibili sources include the creator’s permission statement and license link.
 
 ## 加工 / Processing / 加工内容

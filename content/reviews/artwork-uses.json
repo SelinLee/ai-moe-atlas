@@ -3490,8 +3490,8 @@
   },
   {
     "characterId": "fuh-hunyuan-dual-forms",
-    "reviewedAt": "2026-11-27",
-    "reviewBasis": "Two exact creator originals covered by the pinned setting’s explicit CC BY-NC-SA 4.0 credit. No brand artwork is provided separately.",
+    "reviewedAt": "2026-12-12",
+    "reviewBasis": "The pinned character declaration explicitly lists both original portraits and both turnarounds under CC BY-NC-SA 4.0. No separate brand assets are provided.",
     "artworks": [
       {
         "assetId": "fantasy-portrait",
@@ -3500,6 +3500,14 @@
       {
         "assetId": "tech-portrait",
         "sha256": "62063f1163f61f95eaebc516a0023f103e61f0e1b025d478b227fcbf23341ae4"
+      },
+      {
+        "assetId": "fantasy-turnaround",
+        "sha256": "f60bfc4cc27e9e62ccc0fc8f475f1d897024e373b1e0cbc3e21f54f5b58ac71a"
+      },
+      {
+        "assetId": "tech-turnaround",
+        "sha256": "f580f7572d0be1e1136281c92d77f13cbf9d1e45c440b7c7cc346e1618bc4e25"
       }
     ],
     "evidence": [
@@ -3532,6 +3540,11 @@
         "sourceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/LICENSE",
         "localPath": "collected/fuh-hunyuan-dual-forms/evidence/source-statement-3.json",
         "sha256": "c930841d16145fe04061b219046455ccd47936f21f1d9537a3f3ab427db122e6"
+      },
+      {
+        "sourceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/hunyuan/%E8%AE%BE%E5%AE%9A.md",
+        "localPath": "collected/fuh-hunyuan-dual-forms/evidence/source-statement-4.json",
+        "sha256": "90e26e05c1c56a8b75e7275576fa9c08bc31e8db0699e74c638d68ea67785421"
       }
     ],
     "evidenceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/hunyuan/%E8%AE%BE%E5%AE%9A.md",
@@ -3546,11 +3559,11 @@
     "uses": {
       "featured": {
         "decision": "allowed",
-        "reviewedAt": "2026-11-27",
+        "reviewedAt": "2026-12-12",
         "conditions": {
-          "zh": "本包中的三张已校验原图按作者的 CC BY-NC-SA 4.0 提供。限非商业使用，保留作者署名「甶丶（pixiv 72492206）」、固定版出处和许可链接。改动须注明并以相同许可发布。图鉴仅缩放、留边和转换格式。各产品名称与商标沿用权利方条件。",
-          "en": "The three verified originals in this pack are provided under the creator’s CC BY-NC-SA 4.0 terms. Noncommercial use only. Keep the credit 甶丶 (pixiv 72492206), pinned source and license links. Identify changes and distribute adaptations under the same license. Atlas only resizes, pads and converts formats. Product names and trademarks remain subject to their owners’ terms.",
-          "ja": "素材集の確認済み原画3点は作者の CC BY-NC-SA 4.0 条件で提供。非商用に限り、甶丶（pixiv 72492206）・固定版出典・ライセンスへのリンクを保持。変更を示し、改変は同一ライセンスで共有してください。図鑑の加工はリサイズ・余白追加・形式変換のみ。製品名・商標は権利者の条件に従います。"
+          "zh": "两张立绘和两张三视图采用 CC BY-NC-SA 4.0。仅限非商业使用，保留甶丶（Pixiv 72492206）的署名、水印、出处和许可链接。注明改动，改编作品沿用相同许可。产品名称与标志的使用条件另计。",
+          "en": "The two portraits and two turnarounds use CC BY-NC-SA 4.0. Noncommercial use only. Keep the 甶丶 (Pixiv 72492206) credit, watermark and links to the source and license. Indicate changes and share adaptations under the same license. Product names and marks have separate terms.",
+          "ja": "立ち絵2点と三面図2点は CC BY-NC-SA 4.0 です。非営利での利用に限り、甶丶（Pixiv 72492206）の署名・透かし・出典とライセンスへのリンクを保持してください。変更点を示し、改変作品は同じ条件で共有してください。製品名とロゴには別途条件があります。"
         }
       },
       "social-cover": {
@@ -4013,8 +4026,8 @@
   },
   {
     "characterId": "fuh-ant-ling-dual-forms",
-    "reviewedAt": "2026-11-27",
-    "reviewBasis": "Two exact creator originals covered by the pinned setting’s explicit CC BY-NC-SA 4.0 credit. No brand artwork is provided separately.",
+    "reviewedAt": "2026-12-12",
+    "reviewBasis": "The pinned character declaration explicitly lists both original portraits and both turnarounds under CC BY-NC-SA 4.0. No separate brand assets are provided.",
     "artworks": [
       {
         "assetId": "fantasy-portrait",
@@ -4023,6 +4036,14 @@
       {
         "assetId": "tech-portrait",
         "sha256": "0cd2972887f8446a0228108ea56b1477eb1a571e96103b2c2c944df135d83ef6"
+      },
+      {
+        "assetId": "fantasy-turnaround",
+        "sha256": "234f5bb7b5bc79a96fc9564f4ea808633df21ebe261e5ebea77205ab0f360c56"
+      },
+      {
+        "assetId": "tech-turnaround",
+        "sha256": "e9b50f41eab83370dbf8dd4d930ea7f59dfaae891f8a6027cc66b3ef2588da1c"
       }
     ],
     "evidence": [
@@ -4055,6 +4076,11 @@
         "sourceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/LICENSE",
         "localPath": "collected/fuh-ant-ling-dual-forms/evidence/source-statement-3.json",
         "sha256": "c930841d16145fe04061b219046455ccd47936f21f1d9537a3f3ab427db122e6"
+      },
+      {
+        "sourceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/ling/%E8%AE%BE%E5%AE%9A.md",
+        "localPath": "collected/fuh-ant-ling-dual-forms/evidence/source-statement-4.json",
+        "sha256": "3015ef97286d0429a778536ccde78ab3650f45af32b74049626124284880076b"
       }
     ],
     "evidenceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/ling/%E8%AE%BE%E5%AE%9A.md",
@@ -4069,11 +4095,11 @@
     "uses": {
       "featured": {
         "decision": "allowed",
-        "reviewedAt": "2026-11-27",
+        "reviewedAt": "2026-12-12",
         "conditions": {
-          "zh": "本包中的三张已校验原图按作者的 CC BY-NC-SA 4.0 提供。限非商业使用，保留作者署名「甶丶（pixiv 72492206）」、固定版出处和许可链接。改动须注明并以相同许可发布。图鉴仅缩放、留边和转换格式。各产品名称与商标沿用权利方条件。",
-          "en": "The three verified originals in this pack are provided under the creator’s CC BY-NC-SA 4.0 terms. Noncommercial use only. Keep the credit 甶丶 (pixiv 72492206), pinned source and license links. Identify changes and distribute adaptations under the same license. Atlas only resizes, pads and converts formats. Product names and trademarks remain subject to their owners’ terms.",
-          "ja": "素材集の確認済み原画3点は作者の CC BY-NC-SA 4.0 条件で提供。非商用に限り、甶丶（pixiv 72492206）・固定版出典・ライセンスへのリンクを保持。変更を示し、改変は同一ライセンスで共有してください。図鑑の加工はリサイズ・余白追加・形式変換のみ。製品名・商標は権利者の条件に従います。"
+          "zh": "两张立绘和两张三视图采用 CC BY-NC-SA 4.0。仅限非商业使用，保留甶丶（Pixiv 72492206）的署名、水印、出处和许可链接。注明改动，改编作品沿用相同许可。产品名称与标志的使用条件另计。",
+          "en": "The two portraits and two turnarounds use CC BY-NC-SA 4.0. Noncommercial use only. Keep the 甶丶 (Pixiv 72492206) credit, watermark and links to the source and license. Indicate changes and share adaptations under the same license. Product names and marks have separate terms.",
+          "ja": "立ち絵2点と三面図2点は CC BY-NC-SA 4.0 です。非営利での利用に限り、甶丶（Pixiv 72492206）の署名・透かし・出典とライセンスへのリンクを保持してください。変更点を示し、改変作品は同じ条件で共有してください。製品名とロゴには別途条件があります。"
         }
       },
       "social-cover": {
@@ -4218,8 +4244,8 @@
   },
   {
     "characterId": "fuh-unisound-dual-forms",
-    "reviewedAt": "2026-11-27",
-    "reviewBasis": "Two exact creator originals covered by the pinned setting’s explicit CC BY-NC-SA 4.0 credit. No brand artwork is provided separately.",
+    "reviewedAt": "2026-12-12",
+    "reviewBasis": "The pinned character declaration explicitly lists both original portraits and both turnarounds under CC BY-NC-SA 4.0. No separate brand assets are provided.",
     "artworks": [
       {
         "assetId": "fantasy-portrait",
@@ -4228,6 +4254,14 @@
       {
         "assetId": "tech-portrait",
         "sha256": "14cd26a3e14514bb0a3a11a8698ac0dce986ad370bf15d347a880e3a2a7fdedf"
+      },
+      {
+        "assetId": "fantasy-turnaround",
+        "sha256": "5d9edcaeffe84a3784cd0da58c3f607a70f242c0c0776840b177c024401f1a4a"
+      },
+      {
+        "assetId": "tech-turnaround",
+        "sha256": "9abb44c95bac5131d47e3d2725bfb50f7f860bc0c121fcec8f80b7da37f09d7f"
       }
     ],
     "evidence": [
@@ -4260,6 +4294,11 @@
         "sourceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/LICENSE",
         "localPath": "collected/fuh-unisound-dual-forms/evidence/source-statement-3.json",
         "sha256": "c930841d16145fe04061b219046455ccd47936f21f1d9537a3f3ab427db122e6"
+      },
+      {
+        "sourceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/unisound/%E8%AE%BE%E5%AE%9A.md",
+        "localPath": "collected/fuh-unisound-dual-forms/evidence/source-statement-4.json",
+        "sha256": "c0dd7ea9c0660c7a164e17d04a5281dd875826bfdaedcedac0d621fff38fc3c1"
       }
     ],
     "evidenceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/unisound/%E8%AE%BE%E5%AE%9A.md",
@@ -4274,11 +4313,11 @@
     "uses": {
       "featured": {
         "decision": "allowed",
-        "reviewedAt": "2026-11-27",
+        "reviewedAt": "2026-12-12",
         "conditions": {
-          "zh": "本包中的三张已校验原图按作者的 CC BY-NC-SA 4.0 提供。限非商业使用，保留作者署名「甶丶（pixiv 72492206）」、固定版出处和许可链接。改动须注明并以相同许可发布。图鉴仅缩放、留边和转换格式。各产品名称与商标沿用权利方条件。",
-          "en": "The three verified originals in this pack are provided under the creator’s CC BY-NC-SA 4.0 terms. Noncommercial use only. Keep the credit 甶丶 (pixiv 72492206), pinned source and license links. Identify changes and distribute adaptations under the same license. Atlas only resizes, pads and converts formats. Product names and trademarks remain subject to their owners’ terms.",
-          "ja": "素材集の確認済み原画3点は作者の CC BY-NC-SA 4.0 条件で提供。非商用に限り、甶丶（pixiv 72492206）・固定版出典・ライセンスへのリンクを保持。変更を示し、改変は同一ライセンスで共有してください。図鑑の加工はリサイズ・余白追加・形式変換のみ。製品名・商標は権利者の条件に従います。"
+          "zh": "两张立绘和两张三视图采用 CC BY-NC-SA 4.0。仅限非商业使用，保留甶丶（Pixiv 72492206）的署名、水印、出处和许可链接。注明改动，改编作品沿用相同许可。产品名称与标志的使用条件另计。",
+          "en": "The two portraits and two turnarounds use CC BY-NC-SA 4.0. Noncommercial use only. Keep the 甶丶 (Pixiv 72492206) credit, watermark and links to the source and license. Indicate changes and share adaptations under the same license. Product names and marks have separate terms.",
+          "ja": "立ち絵2点と三面図2点は CC BY-NC-SA 4.0 です。非営利での利用に限り、甶丶（Pixiv 72492206）の署名・透かし・出典とライセンスへのリンクを保持してください。変更点を示し、改変作品は同じ条件で共有してください。製品名とロゴには別途条件があります。"
         }
       },
       "social-cover": {

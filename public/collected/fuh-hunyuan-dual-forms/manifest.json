@@ -27,11 +27,11 @@
       "commercial": false,
       "evidenceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/hunyuan/%E8%AE%BE%E5%AE%9A.md",
       "reviewedBy": "AI Moe Atlas source review",
-      "reviewedAt": "2026-11-27",
+      "reviewedAt": "2026-12-12",
       "terms": {
-        "zh": "包内两张完整立绘按作者逐角色注明的 CC BY-NC-SA 4.0 提供。仅非商业使用，保留甶丶（Pixiv 72492206）署名、出处与许可链接。注明改动，二创同许可共享。产品名称与标识依各自权利方条款。",
-        "en": "The two complete portraits follow the creator’s character-specific CC BY-NC-SA 4.0 terms. Noncommercial use only. Keep the 甶丶 (Pixiv 72492206) credit and source and license links. Identify changes and share adaptations under the same license. Product names and marks follow their respective holders’ terms.",
-        "ja": "立ち絵2枚は作者がキャラクターごとに明記した CC BY-NC-SA 4.0 に従います。非商用に限り、甶丶（Pixiv 72492206）・出典・ライセンスを明記。変更を示し、改変は同一ライセンスで共有してください。製品名・マークは各権利者の条件に従います。"
+        "zh": "两张立绘和两张三视图采用 CC BY-NC-SA 4.0。仅限非商业使用，保留甶丶（Pixiv 72492206）的署名、水印、出处和许可链接。注明改动，改编作品沿用相同许可。产品名称与标志的使用条件另计。",
+        "en": "The two portraits and two turnarounds use CC BY-NC-SA 4.0. Noncommercial use only. Keep the 甶丶 (Pixiv 72492206) credit, watermark and links to the source and license. Indicate changes and share adaptations under the same license. Product names and marks have separate terms.",
+        "ja": "立ち絵2点と三面図2点は CC BY-NC-SA 4.0 です。非営利での利用に限り、甶丶（Pixiv 72492206）の署名・透かし・出典とライセンスへのリンクを保持してください。変更点を示し、改変作品は同じ条件で共有してください。製品名とロゴには別途条件があります。"
       }
     },
     "evidenceFiles": [
@@ -75,6 +75,17 @@
         "accessedAt": "2026-11-27T11:39:41.371Z",
         "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
         "scope": "Creator repository notice and license at the same pinned revision."
+      },
+      {
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/hunyuan/%E8%AE%BE%E5%AE%9A.md",
+        "accessedAt": "2026-12-12T15:36:52.104Z",
+        "evidencePath": "content/research/2026-12-12/fuh-hunyuan-dual-forms-turnarounds.json",
+        "sha256": "50b9f75d0f53e455daa4dbe5b2245ba408a6a1e1bc33e6b99b3e758f8edc29c8",
+        "scope": "The two retained portraits and two newly acquired turnarounds are listed in the same pinned artwork declaration. Checked every Git blob and SHA-256. Both turnaround sheets show front, side and back views with the visible creator mark and Pixiv ID 72492206. Artist terms cover these credited fan illustrations. Product marks are excluded from the grant.",
+        "creator": {
+          "name": "甶丶",
+          "mid": 1758596086
+        }
       }
     ],
     "files": [
@@ -96,6 +107,30 @@
           "zh": "科技侧 · 大形态立绘",
           "en": "Technology · Large-form portrait",
           "ja": "科技側 · 大形態の立ち絵"
+        }
+      },
+      {
+        "id": "fantasy-turnaround",
+        "path": "角色/hunyuan/02_三视图/hunyuan 三视图 玄幻.png",
+        "sha256": "f60bfc4cc27e9e62ccc0fc8f475f1d897024e373b1e0cbc3e21f54f5b58ac71a",
+        "gitBlobSha": "253d1ca4887b95e78c5308c61d34a1e4952abf1c",
+        "accessedAt": "2026-12-12T15:36:52.354Z",
+        "label": {
+          "zh": "奇幻形态 · 三视图",
+          "en": "Fantasy · Turnaround",
+          "ja": "幻想形態 · 三面図"
+        }
+      },
+      {
+        "id": "tech-turnaround",
+        "path": "角色/hunyuan/02_三视图/hunyuan 三视图 科技.png",
+        "sha256": "f580f7572d0be1e1136281c92d77f13cbf9d1e45c440b7c7cc346e1618bc4e25",
+        "gitBlobSha": "fa10eac164dfc2493d4f3eed19fcbc76af55cba2",
+        "accessedAt": "2026-12-12T15:36:52.104Z",
+        "label": {
+          "zh": "科技形态 · 三视图",
+          "en": "Technology · Turnaround",
+          "ja": "科学形態 · 三面図"
         }
       }
     ],
@@ -130,6 +165,11 @@
         "sourceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/LICENSE",
         "localPath": "collected/fuh-hunyuan-dual-forms/evidence/source-statement-3.json",
         "sha256": "c930841d16145fe04061b219046455ccd47936f21f1d9537a3f3ab427db122e6"
+      },
+      {
+        "sourceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/hunyuan/%E8%AE%BE%E5%AE%9A.md",
+        "localPath": "collected/fuh-hunyuan-dual-forms/evidence/source-statement-4.json",
+        "sha256": "90e26e05c1c56a8b75e7275576fa9c08bc31e8db0699e74c638d68ea67785421"
       }
     ],
     "originals": [
@@ -166,6 +206,44 @@
         "height": 1792,
         "alpha": false,
         "bytes": 2074906
+      },
+      {
+        "id": "fantasy-turnaround",
+        "path": "角色/hunyuan/02_三视图/hunyuan 三视图 玄幻.png",
+        "sha256": "f60bfc4cc27e9e62ccc0fc8f475f1d897024e373b1e0cbc3e21f54f5b58ac71a",
+        "gitBlobSha": "253d1ca4887b95e78c5308c61d34a1e4952abf1c",
+        "accessedAt": "2026-12-12T15:36:52.354Z",
+        "label": {
+          "zh": "奇幻形态 · 三视图",
+          "en": "Fantasy · Turnaround",
+          "ja": "幻想形態 · 三面図"
+        },
+        "sourceUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/hunyuan/02_%E4%B8%89%E8%A7%86%E5%9B%BE/hunyuan%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%8E%84%E5%B9%BB.png",
+        "sourcePage": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/角色/hunyuan/02_三视图/hunyuan 三视图 玄幻.png",
+        "localPath": "collected/fuh-hunyuan-dual-forms/fantasy-turnaround/original.png",
+        "width": 2460,
+        "height": 1714,
+        "alpha": false,
+        "bytes": 2287257
+      },
+      {
+        "id": "tech-turnaround",
+        "path": "角色/hunyuan/02_三视图/hunyuan 三视图 科技.png",
+        "sha256": "f580f7572d0be1e1136281c92d77f13cbf9d1e45c440b7c7cc346e1618bc4e25",
+        "gitBlobSha": "fa10eac164dfc2493d4f3eed19fcbc76af55cba2",
+        "accessedAt": "2026-12-12T15:36:52.104Z",
+        "label": {
+          "zh": "科技形态 · 三视图",
+          "en": "Technology · Turnaround",
+          "ja": "科学形態 · 三面図"
+        },
+        "sourceUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/hunyuan/02_%E4%B8%89%E8%A7%86%E5%9B%BE/hunyuan%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E6%8A%80.png",
+        "sourcePage": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/角色/hunyuan/02_三视图/hunyuan 三视图 科技.png",
+        "localPath": "collected/fuh-hunyuan-dual-forms/tech-turnaround/original.png",
+        "width": 2460,
+        "height": 1714,
+        "alpha": false,
+        "bytes": 2160830
       }
     ]
   },
@@ -269,6 +347,102 @@
           "operation": "contain-resample",
           "upscaled": false,
           "parentSha256": "62063f1163f61f95eaebc516a0023f103e61f0e1b025d478b227fcbf23341ae4"
+        }
+      ]
+    },
+    {
+      "id": "fantasy-turnaround",
+      "label": {
+        "zh": "奇幻形态 · 三视图",
+        "en": "Fantasy · Turnaround",
+        "ja": "幻想形態 · 三面図"
+      },
+      "original": "collected/fuh-hunyuan-dual-forms/fantasy-turnaround/original.png",
+      "originalSha256": "f60bfc4cc27e9e62ccc0fc8f475f1d897024e373b1e0cbc3e21f54f5b58ac71a",
+      "outputs": [
+        {
+          "path": "collected/fuh-hunyuan-dual-forms/fantasy-turnaround/standard.png",
+          "sha256": "9bb68706d0f4e90fb101e4b5a24d2b01a280995a2e995f64bec1ce4428cd29e5",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "f60bfc4cc27e9e62ccc0fc8f475f1d897024e373b1e0cbc3e21f54f5b58ac71a"
+        },
+        {
+          "path": "collected/fuh-hunyuan-dual-forms/fantasy-turnaround/preview.webp",
+          "sha256": "ce8b519c4645b3610911c5ce1f3ab283daa14989867ba2ae975999a554855ece",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "f60bfc4cc27e9e62ccc0fc8f475f1d897024e373b1e0cbc3e21f54f5b58ac71a"
+        },
+        {
+          "path": "collected/fuh-hunyuan-dual-forms/fantasy-turnaround/avatar.png",
+          "sha256": "e1b93b56aadb90fcba6fef9cb80f451929bf6da54bf99a8f1cecce917841691a",
+          "width": 256,
+          "height": 256,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "f60bfc4cc27e9e62ccc0fc8f475f1d897024e373b1e0cbc3e21f54f5b58ac71a"
+        },
+        {
+          "path": "collected/fuh-hunyuan-dual-forms/fantasy-turnaround/large-1024.png",
+          "sha256": "56f9404095f41b24e174605e91a46b31725242b3f9c6690f37636c902aa2e5a1",
+          "width": 1024,
+          "height": 1024,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "f60bfc4cc27e9e62ccc0fc8f475f1d897024e373b1e0cbc3e21f54f5b58ac71a"
+        }
+      ]
+    },
+    {
+      "id": "tech-turnaround",
+      "label": {
+        "zh": "科技形态 · 三视图",
+        "en": "Technology · Turnaround",
+        "ja": "科学形態 · 三面図"
+      },
+      "original": "collected/fuh-hunyuan-dual-forms/tech-turnaround/original.png",
+      "originalSha256": "f580f7572d0be1e1136281c92d77f13cbf9d1e45c440b7c7cc346e1618bc4e25",
+      "outputs": [
+        {
+          "path": "collected/fuh-hunyuan-dual-forms/tech-turnaround/standard.png",
+          "sha256": "a3ed56af08edf601ac687d6bbe0247ebaccb6c8eefdccf9fc5e4375737dbd708",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "f580f7572d0be1e1136281c92d77f13cbf9d1e45c440b7c7cc346e1618bc4e25"
+        },
+        {
+          "path": "collected/fuh-hunyuan-dual-forms/tech-turnaround/preview.webp",
+          "sha256": "cd3de78a07ed4a09f703fbd8a08a47a30143d93f684b57005c8025b9054deba9",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "f580f7572d0be1e1136281c92d77f13cbf9d1e45c440b7c7cc346e1618bc4e25"
+        },
+        {
+          "path": "collected/fuh-hunyuan-dual-forms/tech-turnaround/avatar.png",
+          "sha256": "a219555ae0732e32cccd4ee91dfa34aef113e53fb927b5df9ef1a8d227ba7efe",
+          "width": 256,
+          "height": 256,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "f580f7572d0be1e1136281c92d77f13cbf9d1e45c440b7c7cc346e1618bc4e25"
+        },
+        {
+          "path": "collected/fuh-hunyuan-dual-forms/tech-turnaround/large-1024.png",
+          "sha256": "aad2d181ced0e4421354d8708ec1ae42ef51a86608bffa16102f64325b0e9e13",
+          "width": 1024,
+          "height": 1024,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "f580f7572d0be1e1136281c92d77f13cbf9d1e45c440b7c7cc346e1618bc4e25"
         }
       ]
     }
