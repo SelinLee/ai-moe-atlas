@@ -8,6 +8,10 @@
 
 **2026年12月13日 · AI 50組のうち30組に表示・ダウンロード可能な代表画像があり、残り20組は確認中です。** [現在の一覧](https://selinlee.github.io/ai-moe-atlas/ja/models/)
 
+- [クジラ娘 · ZipZipPipe の立ち絵2点](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-deepseek/) · 「AI娘化」の1・2枚目に登場する、裾を持つ姿とチェックリストを持つ姿。原案は上善无形、二次デザインは ZipZipPipe。 [原本のセット](https://selinlee.github.io/ai-moe-atlas/packs/zipzippipe-deepseek.zip) · 元の JPEG 2点と両作者のクレジットを収録。この2点は CC BY-NC-SA 4.0 で、ほかのキャラクターや動画、楽曲は対象外です。
+
+- 「一些更新」の立ち絵10点を Bilibili の元投稿と照合し、掲載順と出典を追加。両サイトのハッシュを個別に記録し、原作へのリンクのみ掲載しています。 [掲載順と出典](../content/research/2026-12-13/zipzippipe-updates-ten-paired-portraits.json)
+
 - [MAI](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-mai-dual-forms/) · [Nemotron](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-nemotron-dual-forms/) · [WorkBuddy](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-workbuddy-dual-forms/) · 甶丶の立ち絵、三面図、ちびキャラ、アイコンを Pixiv の掲載順に紹介。各13点のリンクからハッシュが一致した作者の GitHub ファイルを開けます。 MAI と Nemotron はロゴの利用条件を別途確認中のため、原作へのリンクのみ掲載しています。 [出典の照合](../content/research/2026-12-13/verified-creator-galleries-and-fan-works.json)
 - [Gemma 娘](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-gemma-dual-forms/) は甶丶の 26B-A4B 標準形態を採用。幻想版とテクノロジー版の立ち絵2枚（1344 × 1792）と三面図2枚（2600 × 1700）を収録しました。[larcgpt 版](https://selinlee.github.io/ai-moe-atlas/ja/characters/larcgpt-gemma/) は別の作品として原作にリンクし、利用条件は確認中です。 [Gemma · PNG](../content/research/2026-12-13/fuh-gemma-dual-forms-portraits-and-turnarounds.json)
 - [WorkBuddy 娘](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-workbuddy-dual-forms/) は魔法書記官とデスクトップアシスタントの2形態。作者の [Pixiv 作品集](https://www.pixiv.net/artworks/152341425) 全13枚が GitHub の原画とバイト単位で一致しました。1・2枚目は標準形態の立ち絵、7・8枚目は 2280 × 1814 の三面図です。 [WorkBuddy · PNG](../content/research/2026-12-13/fuh-workbuddy-dual-forms-portraits-and-turnarounds.json) · [Pixiv / GitHub · SHA-256](../content/research/2026-12-13/fuh-workbuddy-pixiv-github-comparison.json)

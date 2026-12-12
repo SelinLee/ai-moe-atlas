@@ -77,6 +77,10 @@ SelinLee がコミュニティのキャラクターを基に、AI で三面図�
 
 ### 🎨 キャラクター図鑑
 
+[クジラ娘 · ZipZipPipe の立ち絵2点](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-deepseek/) · 「AI娘化」の1・2枚目に登場する、裾を持つ姿とチェックリストを持つ姿。原案は上善无形、二次デザインは ZipZipPipe。 [原本のセット](https://selinlee.github.io/ai-moe-atlas/packs/zipzippipe-deepseek.zip)
+
+「一些更新」の立ち絵10点を Bilibili の元投稿と照合し、掲載順と出典を追加。両サイトのハッシュを個別に記録し、原作へのリンクのみ掲載しています。 [掲載順と出典](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#zipzippipe-updates)
+
 甶丶の立ち絵、三面図、ちびキャラ、アイコンを Pixiv の掲載順に紹介。各13点のリンクからハッシュが一致した作者の GitHub ファイルを開けます。 [MAI](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-mai-dual-forms/) · [Nemotron](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-nemotron-dual-forms/) · [WorkBuddy](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-workbuddy-dual-forms/)
 
 手のひらにルビーを浮かべる [Gemma 娘](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-gemma-dual-forms/) と、ギルドの依頼書をタスクリストに変える [WorkBuddy 娘](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-workbuddy-dual-forms/)。甶丶の各素材集には標準形態の立ち絵2点と対応する三面図2点を CC BY-NC-SA 4.0 で収録しています。
@@ -484,6 +488,8 @@ Bilibili 公式の累計いいね数の上位10件。同数の場合は公開日
 [#7](content/research/2026-12-13/bilibili-cumulative-likes-top-twenty.json) · 再確認で新しい値を取得できなかったため、表記日時のいいね数を使用
 
 <!-- animation-ranking:end -->
+
+ZipZipPipe 本人の投稿4件の公式累計いいね数を更新し、クジラ娘の原案、二次デザインの声明、表情集へのリンクを追加。 [いいね記録](content/research/2026-12-13/bilibili-cumulative-likes-december-13-zipzippipe-portraits.json)
 
 二次創作30件の公式累計いいね数とサムネイルのリンクを追加。「Localhost☆千問お嬢様！」を収録し、「千本桜」のペアダンスと「魔魚の旅 · 鯨の灯」をそれぞれの楽曲に関連付けました。 [いいね記録](content/research/2026-12-13/bilibili-cumulative-likes-december-13-gallery-and-fan-works.json) · [出典の照合](content/research/2026-12-13/verified-creator-galleries-and-fan-works.json)
 

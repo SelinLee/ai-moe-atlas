@@ -19,9 +19,9 @@
       "url": "https://www.pixiv.net/artworks/150718881",
       "publisher": "ZipZipPipe",
       "summary": {
-        "zh": "20 张 AI 生成图已按页核对。第 5 张工装标有 ComfyUI。与作者合照对照，第 2、3、7 张分别与 OpenCode、Antigravity、Kiro 的造型吻合。",
-        "en": "All 20 AI-generated images were checked in page order. The workwear on page 5 reads ComfyUI. Images 2, 3 and 7 visually match OpenCode, Antigravity and Kiro in the artist’s group portrait.",
-        "ja": "AI 生成の全20枚を順に照合。5枚目の作業服に ComfyUI と記載。2、3、7枚目は作者の集合絵の OpenCode、Antigravity、Kiro とそれぞれ外見が一致します。"
+        "zh": "20 张 AI 生成图已按页核对。第 5 张工装标有 ComfyUI。与作者合照对照，第 2、3、7 张分别与 OpenCode、Antigravity、Kiro 的造型吻合。另与作者的 B 站原帖核对了 10 张，页码见关联链接。",
+        "en": "All 20 AI-generated images were checked in page order. The workwear on page 5 reads ComfyUI. Images 2, 3 and 7 visually match OpenCode, Antigravity and Kiro in the artist’s group portrait. Ten more images match the artist’s Bilibili posts. See the linked page numbers.",
+        "ja": "AI 生成の全20枚を順に照合。5枚目の作業服に ComfyUI と記載。2、3、7枚目は作者の集合絵の OpenCode、Antigravity、Kiro とそれぞれ外見が一致します。さらに10点を作者の Bilibili 投稿と照合。各ページは関連リンクを参照。"
       },
       "addedAt": "2026-11-06",
       "publicationDate": "2026-10-11",
@@ -43,6 +43,51 @@
           "role": "related-creator-artwork",
           "title": "ZipZipPipe · OpenCode · Kiro · Cursor · Antigravity",
           "url": "https://www.bilibili.com/opus/1233310497725481001"
+        },
+        {
+          "role": "related-creator-artwork",
+          "title": "4 · Hunyuan",
+          "url": "https://www.bilibili.com/opus/1242184338245681157"
+        },
+        {
+          "role": "related-creator-artwork",
+          "title": "9 · Jev",
+          "url": "https://www.bilibili.com/opus/1253808555541135367"
+        },
+        {
+          "role": "related-creator-artwork",
+          "title": "10 · GitHub / 11 · GitLab",
+          "url": "https://www.bilibili.com/opus/1237770103999692803"
+        },
+        {
+          "role": "related-creator-artwork",
+          "title": "12 · Hugging Face",
+          "url": "https://www.bilibili.com/opus/1246404332576833541"
+        },
+        {
+          "role": "related-creator-artwork",
+          "title": "14 · LobeHub",
+          "url": "https://www.bilibili.com/opus/1257825333538717705"
+        },
+        {
+          "role": "related-creator-artwork",
+          "title": "15 · NovelAI",
+          "url": "https://www.bilibili.com/opus/1243825685770797113"
+        },
+        {
+          "role": "related-creator-artwork",
+          "title": "16 · ZCode",
+          "url": "https://www.bilibili.com/opus/1240327263126290448"
+        },
+        {
+          "role": "related-creator-artwork",
+          "title": "17 · Ascend",
+          "url": "https://www.bilibili.com/opus/1254840996970102805"
+        },
+        {
+          "role": "related-creator-artwork",
+          "title": "19 · StepFun",
+          "url": "https://www.bilibili.com/opus/1257516954839678982"
         }
       ],
       "sourceTitle": "一些更新",
@@ -11285,6 +11330,11 @@
           "role": "archived-frame-index",
           "title": "HABAI182 · DeepSeek reference index",
           "url": "https://github.com/HABAI182/ai-girls-atlas/blob/21fa0746ab6cdee2f19c0c99828f87e063b13565/characters/deepseek/README.md"
+        },
+        {
+          "role": "creator-usage-statement",
+          "title": "ZipZipPipe · DeepSeek · CC BY-NC-SA 4.0",
+          "url": "https://www.bilibili.com/opus/1231980045693616162"
         }
       ],
       "verification": {
@@ -11303,13 +11353,13 @@
       "subtype": "mv",
       "sourceTitle": "大AI和小AI们",
       "likes": {
-        "count": 52940,
-        "observedAt": "2026-12-11T04:23:23.110Z",
+        "count": 53083,
+        "observedAt": "2026-12-12T17:48:35.444Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tE9XBbErS",
         "evidence": {
-          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-recheck.json",
-          "kind": "browser-metadata-extract",
-          "sha256": "99940c1e68d925454c4b02b182767d4593243b1c11e5a5fe35306f83483c0310"
+          "path": "content/research/2026-12-13/bilibili-cumulative-likes-december-13-zipzippipe-portraits.json",
+          "sha256": "0cbb212f03f7e9f79685165a5f3af346314e608edc3c77e2c61618bdb703eefa",
+          "kind": "browser-metadata-extract"
         }
       },
       "publishedAt": "2026-05-02T16:50:13.000Z"
@@ -11780,6 +11830,11 @@
           "role": "character-reference",
           "title": "ZipZipPipe · AI娘化",
           "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "creator-usage-statement",
+          "title": "ZipZipPipe · DeepSeek · CC BY-NC-SA 4.0",
+          "url": "https://www.bilibili.com/opus/1231980045693616162"
         }
       ],
       "verification": {
@@ -11798,13 +11853,13 @@
       "subtype": "mv",
       "sourceTitle": "“亿万”身家的她们",
       "likes": {
-        "count": 22428,
-        "observedAt": "2026-12-11T04:26:40.639Z",
+        "count": 22437,
+        "observedAt": "2026-12-12T17:48:35.444Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bARXBYEZz",
         "evidence": {
-          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-recheck.json",
-          "kind": "browser-metadata-extract",
-          "sha256": "99940c1e68d925454c4b02b182767d4593243b1c11e5a5fe35306f83483c0310"
+          "path": "content/research/2026-12-13/bilibili-cumulative-likes-december-13-zipzippipe-portraits.json",
+          "sha256": "0cbb212f03f7e9f79685165a5f3af346314e608edc3c77e2c61618bdb703eefa",
+          "kind": "browser-metadata-extract"
         }
       },
       "publishedAt": "2026-05-09T05:21:34.000Z"
@@ -44112,13 +44167,13 @@
       "publicationDateBasis": "bilibili-pubdate",
       "publishedAt": "2026-08-16T04:31:09.000Z",
       "likes": {
-        "count": 48611,
-        "observedAt": "2026-12-11T04:25:32.691Z",
+        "count": 48685,
+        "observedAt": "2026-12-12T17:48:37.007Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1GDbU6eEr9",
         "evidence": {
-          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-recheck.json",
-          "kind": "browser-metadata-extract",
-          "sha256": "99940c1e68d925454c4b02b182767d4593243b1c11e5a5fe35306f83483c0310"
+          "path": "content/research/2026-12-13/bilibili-cumulative-likes-december-13-zipzippipe-portraits.json",
+          "sha256": "0cbb212f03f7e9f79685165a5f3af346314e608edc3c77e2c61618bdb703eefa",
+          "kind": "browser-metadata-extract"
         }
       },
       "evidence": {
@@ -44131,6 +44186,16 @@
           "role": "character-original",
           "title": "上善无形 · 鲸鱼娘原作",
           "url": "https://www.bilibili.com/opus/1231977657712771073"
+        },
+        {
+          "role": "creator-usage-statement",
+          "title": "ZipZipPipe · DeepSeek · CC BY-NC-SA 4.0",
+          "url": "https://www.bilibili.com/opus/1231980045693616162"
+        },
+        {
+          "role": "related-creator-artwork",
+          "title": "ZipZipPipe · Pixiv · DeepSeek",
+          "url": "https://www.pixiv.net/artworks/148349094"
         }
       ],
       "verification": {
@@ -53603,9 +53668,9 @@
       "url": "https://www.pixiv.net/artworks/148186519",
       "publisher": "ZipZipPipe",
       "summary": {
-        "zh": "第 9、10、12、17 张分别对应 RWKV、Mistral 法棍猫娘、百度文心和 Perplexity。已核对原始 JPEG 和作者的署名、非商业条件。",
-        "en": "Images 9, 10, 12 and 17 correspond to RWKV, Mistral Baguette Cat, Baidu ERNIE and Perplexity. We checked the original JPEGs and the artist’s credit and noncommercial terms.",
-        "ja": "9、10、12、17枚目は順に RWKV、Mistral バゲット猫娘、百度文心、Perplexity に対応。原寸 JPEG と作者のクレジット・非商用条件を照合しました。"
+        "zh": "第 1、2 张为鲸鱼娘提裙和手持清单的立绘，原设上善无形，二次设计 ZipZipPipe。第 9、10、12、17 张分别对应 RWKV、Mistral 法棍猫娘、百度文心和 Perplexity。已核对原始 JPEG 和作者的署名、非商业条件。",
+        "en": "Pages 1 and 2 show Whale Girl holding her skirt and a checklist, respectively. Original design by 上善无形, adapted by ZipZipPipe. Images 9, 10, 12 and 17 correspond to RWKV, Mistral Baguette Cat, Baidu ERNIE and Perplexity. We checked the original JPEGs and the artist’s credit and noncommercial terms.",
+        "ja": "1・2枚目は裾を持つ姿とチェックリストを持つ姿。上善无形のクジラ娘を ZipZipPipe が二次デザイン。9、10、12、17枚目は順に RWKV、Mistral バゲット猫娘、百度文心、Perplexity に対応。原寸 JPEG と作者のクレジット・非商用条件を照合しました。"
       },
       "rights": {
         "zh": "作者要求署名并禁止商用。图集对衍生自上善无形的 DeepSeek 形象另注明 CC BY-NC-SA 4.0。",
@@ -53654,6 +53719,21 @@
           "role": "related-creator-artwork",
           "title": "ZipZipPipe · 一些deepseek的表情包",
           "url": "https://www.pixiv.net/artworks/148349094"
+        },
+        {
+          "role": "original-character",
+          "title": "上善无形 · 鲸鱼娘",
+          "url": "https://www.bilibili.com/opus/1231977657712771073"
+        },
+        {
+          "role": "creator-usage-statement",
+          "title": "ZipZipPipe · DeepSeek · CC BY-NC-SA 4.0",
+          "url": "https://www.bilibili.com/opus/1231980045693616162"
+        },
+        {
+          "role": "related-video",
+          "title": "大AI和小AI们",
+          "url": "https://www.bilibili.com/video/BV1tE9XBbErS/"
         }
       ],
       "usage": "source-only",
@@ -54905,6 +54985,11 @@
           "role": "related-design",
           "title": "阶跃娘 · 甶丶",
           "url": "https://www.bilibili.com/opus/1250303372583501829"
+        },
+        {
+          "role": "creator-publication",
+          "title": "Pixiv · StepFun · 19 / 20",
+          "url": "https://www.pixiv.net/artworks/150718881"
         }
       ],
       "usage": "source-only",
@@ -55025,6 +55110,11 @@
           "role": "official-product",
           "title": "LobeHub - Super-Agents on Your Team",
           "url": "https://lobehub.com/"
+        },
+        {
+          "role": "creator-publication",
+          "title": "Pixiv · LobeHub · 14 / 20",
+          "url": "https://www.pixiv.net/artworks/150718881"
         }
       ],
       "usage": "source-only",
@@ -55185,6 +55275,11 @@
           "role": "official-product",
           "title": "Ascend Community",
           "url": "https://www.hiascend.com/en/"
+        },
+        {
+          "role": "creator-publication",
+          "title": "Pixiv · Ascend · 17 / 20",
+          "url": "https://www.pixiv.net/artworks/150718881"
         }
       ],
       "usage": "source-only",
@@ -55390,6 +55485,11 @@
           "role": "official-product",
           "title": "About this site",
           "url": "https://blognew.novelai.net/about/"
+        },
+        {
+          "role": "creator-publication",
+          "title": "Pixiv · NovelAI · 15 / 20",
+          "url": "https://www.pixiv.net/artworks/150718881"
         }
       ],
       "usage": "source-only",
@@ -55440,6 +55540,11 @@
           "role": "official-product",
           "title": "常见问题解答 (Q&A) | ZCode Docs",
           "url": "https://zcode.z.ai/cn/docs/qa"
+        },
+        {
+          "role": "creator-publication",
+          "title": "Pixiv · ZCode · 16 / 20",
+          "url": "https://www.pixiv.net/artworks/150718881"
         }
       ],
       "usage": "source-only",
@@ -55490,6 +55595,11 @@
           "role": "official-product",
           "title": "Hugging Face Hub documentation · Hugging Face",
           "url": "https://huggingface.co/docs/hub/main/index"
+        },
+        {
+          "role": "creator-publication",
+          "title": "Pixiv · Hugging Face · 12 / 20",
+          "url": "https://www.pixiv.net/artworks/150718881"
         }
       ],
       "usage": "source-only",
@@ -55540,6 +55650,11 @@
           "role": "official-product",
           "title": "腾讯混元",
           "url": "https://hunyuan.tencent.com/"
+        },
+        {
+          "role": "creator-publication",
+          "title": "Pixiv · Hunyuan · 4 / 20",
+          "url": "https://www.pixiv.net/artworks/150718881"
         }
       ],
       "usage": "source-only",
@@ -61208,13 +61323,13 @@
       "publishedAt": "2026-09-01T10:08:25.000Z",
       "durationSeconds": 24,
       "likes": {
-        "count": 11809,
-        "observedAt": "2026-12-11T04:36:13.646Z",
+        "count": 11887,
+        "observedAt": "2026-12-12T17:48:36.990Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Pgt36VEeg",
         "evidence": {
-          "path": "content/research/2026-12-11/bilibili-cumulative-likes-ranks-241-640.json",
-          "kind": "browser-metadata-extract",
-          "sha256": "d6007095976761ddc82cb8e6a2aa64fbc9c485f0a5f412dd60f0beb7ede5e13e"
+          "path": "content/research/2026-12-13/bilibili-cumulative-likes-december-13-zipzippipe-portraits.json",
+          "sha256": "0cbb212f03f7e9f79685165a5f3af346314e608edc3c77e2c61618bdb703eefa",
+          "kind": "browser-metadata-extract"
         }
       }
     },
@@ -70280,6 +70395,11 @@
           "role": "official-product",
           "title": "TypeSafe AI · Introducing Jev",
           "url": "https://typesafe.ai/blog/introducing-system-one-models-and-jev"
+        },
+        {
+          "role": "creator-publication",
+          "title": "Pixiv · Jev · 9 / 20",
+          "url": "https://www.pixiv.net/artworks/150718881"
         }
       ],
       "usage": "source-only",
@@ -200309,6 +200429,11 @@
           "role": "byte-identical-archive",
           "title": "梗鲸 · GitLab 娘",
           "url": "https://aigengtu.com/zh/meme/3017"
+        },
+        {
+          "role": "creator-publication",
+          "title": "Pixiv · GitLab · 11 / 20",
+          "url": "https://www.pixiv.net/artworks/150718881"
         }
       ]
     },
@@ -218652,6 +218777,11 @@
           "role": "related-creator-artwork",
           "title": "ZipZipPipe · AI娘化",
           "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "related-video",
+          "title": "你也许没听说过我，但一定看过我做的大肥鱼",
+          "url": "https://www.bilibili.com/video/BV1GDbU6eEr9/"
         }
       ],
       "sourceTitle": "一些deepseek的表情包",

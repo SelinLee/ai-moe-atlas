@@ -1326,81 +1326,113 @@
   },
   {
     "characterId": "zipzippipe-deepseek",
-    "reviewedAt": "2026-09-29",
-    "reviewBasis": "retained-evidence-only; no new creator contact or live verification",
-    "artworks": [],
-    "evidence": [],
-    "evidenceUrl": "https://www.bilibili.com/video/BV1tE9XBbErS/",
+    "reviewedAt": "2026-12-13",
+    "reviewBasis": "The original designer’s publication and the derivative artist’s statement link to the same Whale Girl post. The Pixiv caption specifies the DeepSeek design and the license. Reviewed the two full JPEGs only. No video frames or other gallery pages are included.",
+    "artworks": [
+      {
+        "assetId": "portrait",
+        "sha256": "73264faff3511347b1b9668d5d937cbb3f2402f8bb03cc158fc8a81bfc2d077c"
+      },
+      {
+        "assetId": "checklist",
+        "sha256": "4cee881c03347ce2b77218a2f984ab4938c1c53cbcfd47f3aa7b939fda905c4d"
+      }
+    ],
+    "evidence": [
+      {
+        "sourceUrl": "https://www.bilibili.com/opus/1231977657712771073",
+        "localPath": "collected/zipzippipe-deepseek/evidence/source-statement-1.json",
+        "sha256": "9e45b71d67ae76f15a3a7cf892cfba58dcb6bc9db4a6e46ea4c7a2674abff175"
+      },
+      {
+        "sourceUrl": "https://www.bilibili.com/opus/1231980045693616162",
+        "localPath": "collected/zipzippipe-deepseek/evidence/source-statement-2.json",
+        "sha256": "75b74605d1fa4152298a0709cc7052398eb42f6a9a2fe91b7f56c282a11eb86f"
+      },
+      {
+        "sourceUrl": "https://www.pixiv.net/artworks/148186519",
+        "localPath": "collected/zipzippipe-deepseek/evidence/source-statement-3.json",
+        "sha256": "3c8d4b1272cd0aa059956b6dce258de3400809d37aefa356c47aa5c56a5452a4"
+      }
+    ],
+    "evidenceUrl": "https://www.bilibili.com/opus/1231980045693616162",
     "attribution": [
       {
+        "name": "上善无形",
+        "url": "https://space.bilibili.com/4456176",
+        "role": "original-character",
+        "publication": "https://www.bilibili.com/opus/1231977657712771073"
+      },
+      {
         "name": "ZipZipPipe",
-        "url": "https://space.bilibili.com/4168597",
-        "role": "publisher"
+        "url": "https://www.pixiv.net/users/18604994",
+        "role": "secondary-design",
+        "publication": "https://www.pixiv.net/artworks/148186519"
       }
     ],
     "uses": {
       "featured": {
-        "decision": "unconfirmed",
+        "decision": "allowed",
         "conditions": {
-          "zh": "尚未针对该输出形式确认用途；采用无作品图或仅链接方案。",
-          "en": "This output format has not been reviewed; use text or a source link without artwork.",
-          "ja": "この出力形式の用途は未確認。作品画像を使わず、文字または出典リンクで表示します。"
+          "zh": "仅收录《AI娘化》第 1、2 张。原设上善无形，二次设计 ZipZipPipe。按 CC BY-NC-SA 4.0 署名、非商业使用，改编时注明变动并以相同许可共享。原始 JPEG 未改动，预览仅等比缩放、留白及转换格式。",
+          "en": "Pages 1 and 2 of AI娘化 only. Credit 上善无形 for the original design and ZipZipPipe for the adaptation. Under CC BY-NC-SA 4.0, use noncommercially, indicate changes and share adaptations under the same license. Original JPEGs are unchanged. Previews only resize proportionally, add padding and convert formats.",
+          "ja": "「AI娘化」の1・2枚目のみ。原案は上善无形、二次デザインは ZipZipPipe。CC BY-NC-SA 4.0 に従い、出典を明記して非営利で利用し、改変時は変更点を示して同一条件で共有してください。元の JPEG は未変更。プレビューは縦横比を保つ縮小、余白追加、形式変換のみ。"
         }
       },
       "social-cover": {
         "decision": "unconfirmed",
         "conditions": {
-          "zh": "尚未针对该输出形式确认用途；采用无作品图或仅链接方案。",
-          "en": "This output format has not been reviewed; use text or a source link without artwork.",
-          "ja": "この出力形式の用途は未確認。作品画像を使わず、文字または出典リンクで表示します。"
+          "zh": "本次仅核对图集第 1、2 张的完整展示、技术预览和原件包。这一用途未单独审核。",
+          "en": "The review covers full display, technical previews and the original file pack for pages 1 and 2. This use has not been reviewed separately.",
+          "ja": "今回の確認範囲は1・2枚目の全体表示、技術的なプレビューと元ファイルの配布。この用途は個別に未確認。"
         }
       },
       "avatar-canvas": {
         "decision": "unconfirmed",
         "conditions": {
-          "zh": "尚未针对该输出形式确认用途；采用无作品图或仅链接方案。",
-          "en": "This output format has not been reviewed; use text or a source link without artwork.",
-          "ja": "この出力形式の用途は未確認。作品画像を使わず、文字または出典リンクで表示します。"
+          "zh": "本次仅核对图集第 1、2 张的完整展示、技术预览和原件包。这一用途未单独审核。",
+          "en": "The review covers full display, technical previews and the original file pack for pages 1 and 2. This use has not been reviewed separately.",
+          "ja": "今回の確認範囲は1・2枚目の全体表示、技術的なプレビューと元ファイルの配布。この用途は個別に未確認。"
         }
       },
       "full-portrait": {
         "decision": "unconfirmed",
         "conditions": {
-          "zh": "尚未针对该输出形式确认用途；采用无作品图或仅链接方案。",
-          "en": "This output format has not been reviewed; use text or a source link without artwork.",
-          "ja": "この出力形式の用途は未確認。作品画像を使わず、文字または出典リンクで表示します。"
+          "zh": "本次仅核对图集第 1、2 张的完整展示、技术预览和原件包。这一用途未单独审核。",
+          "en": "The review covers full display, technical previews and the original file pack for pages 1 and 2. This use has not been reviewed separately.",
+          "ja": "今回の確認範囲は1・2枚目の全体表示、技術的なプレビューと元ファイルの配布。この用途は個別に未確認。"
         }
       },
       "intro-card": {
         "decision": "unconfirmed",
         "conditions": {
-          "zh": "尚未针对该输出形式确认用途；采用无作品图或仅链接方案。",
-          "en": "This output format has not been reviewed; use text or a source link without artwork.",
-          "ja": "この出力形式の用途は未確認。作品画像を使わず、文字または出典リンクで表示します。"
+          "zh": "本次仅核对图集第 1、2 张的完整展示、技术预览和原件包。这一用途未单独审核。",
+          "en": "The review covers full display, technical previews and the original file pack for pages 1 and 2. This use has not been reviewed separately.",
+          "ja": "今回の確認範囲は1・2枚目の全体表示、技術的なプレビューと元ファイルの配布。この用途は個別に未確認。"
         }
       },
       "lineup-card": {
         "decision": "unconfirmed",
         "conditions": {
-          "zh": "尚未针对该输出形式确认用途；采用无作品图或仅链接方案。",
-          "en": "This output format has not been reviewed; use text or a source link without artwork.",
-          "ja": "この出力形式の用途は未確認。作品画像を使わず、文字または出典リンクで表示します。"
+          "zh": "本次仅核对图集第 1、2 张的完整展示、技术预览和原件包。这一用途未单独审核。",
+          "en": "The review covers full display, technical previews and the original file pack for pages 1 and 2. This use has not been reviewed separately.",
+          "ja": "今回の確認範囲は1・2枚目の全体表示、技術的なプレビューと元ファイルの配布。この用途は個別に未確認。"
         }
       },
       "readme-demo": {
         "decision": "unconfirmed",
         "conditions": {
-          "zh": "尚未针对该输出形式确认用途；采用无作品图或仅链接方案。",
-          "en": "This output format has not been reviewed; use text or a source link without artwork.",
-          "ja": "この出力形式の用途は未確認。作品画像を使わず、文字または出典リンクで表示します。"
+          "zh": "本次仅核对图集第 1、2 张的完整展示、技术预览和原件包。这一用途未单独审核。",
+          "en": "The review covers full display, technical previews and the original file pack for pages 1 and 2. This use has not been reviewed separately.",
+          "ja": "今回の確認範囲は1・2枚目の全体表示、技術的なプレビューと元ファイルの配布。この用途は個別に未確認。"
         }
       },
       "technical-canvas": {
         "decision": "unconfirmed",
         "conditions": {
-          "zh": "尚未针对该输出形式确认用途；采用无作品图或仅链接方案。",
-          "en": "This output format has not been reviewed; use text or a source link without artwork.",
-          "ja": "この出力形式の用途は未確認。作品画像を使わず、文字または出典リンクで表示します。"
+          "zh": "本次仅核对图集第 1、2 张的完整展示、技术预览和原件包。这一用途未单独审核。",
+          "en": "The review covers full display, technical previews and the original file pack for pages 1 and 2. This use has not been reviewed separately.",
+          "ja": "今回の確認範囲は1・2枚目の全体表示、技術的なプレビューと元ファイルの配布。この用途は個別に未確認。"
         }
       }
     }
@@ -4473,8 +4505,8 @@
   },
   {
     "characterId": "zipzippipe-stepfun",
-    "reviewedAt": "2026-11-23",
-    "reviewBasis": "Creator attribution and exact source files verified. The atlas provides the source link.",
+    "reviewedAt": "2026-12-13",
+    "reviewBasis": "Creator attribution and exact source files verified. The atlas provides the source link. The creator’s Bilibili PNG visually matches Pixiv 150718881 page 19. Separate file hashes and pixel comparisons in content/research/2026-12-13/zipzippipe-updates-ten-paired-portraits.json (SHA-256 12ed395c1dfeaad3da4c452749a713138956deb2ee10ee41cb65953bb254bd6d). No change to permissions.",
     "artworks": [],
     "evidence": [],
     "evidenceUrl": "https://www.bilibili.com/opus/1257516954839678982",
@@ -4780,8 +4812,8 @@
   },
   {
     "characterId": "zipzippipe-lobehub",
-    "reviewedAt": "2026-11-23",
-    "reviewBasis": "Creator attribution and exact source files verified. The atlas provides the source link.",
+    "reviewedAt": "2026-12-13",
+    "reviewBasis": "Creator attribution and exact source files verified. The atlas provides the source link. The creator’s Bilibili PNG visually matches Pixiv 150718881 page 14. Separate file hashes and pixel comparisons in content/research/2026-12-13/zipzippipe-updates-ten-paired-portraits.json (SHA-256 12ed395c1dfeaad3da4c452749a713138956deb2ee10ee41cb65953bb254bd6d). No change to permissions.",
     "artworks": [],
     "evidence": [],
     "evidenceUrl": "https://www.bilibili.com/opus/1257825333538717705",
@@ -5026,8 +5058,8 @@
   },
   {
     "characterId": "zipzippipe-ascend",
-    "reviewedAt": "2026-11-23",
-    "reviewBasis": "Creator attribution and exact source files verified. The atlas provides the source link.",
+    "reviewedAt": "2026-12-13",
+    "reviewBasis": "Creator attribution and exact source files verified. The atlas provides the source link. The creator’s Bilibili PNG visually matches Pixiv 150718881 page 17. Separate file hashes and pixel comparisons in content/research/2026-12-13/zipzippipe-updates-ten-paired-portraits.json (SHA-256 12ed395c1dfeaad3da4c452749a713138956deb2ee10ee41cb65953bb254bd6d). No change to permissions.",
     "artworks": [],
     "evidence": [],
     "evidenceUrl": "https://www.bilibili.com/opus/1254840996970102805",
@@ -5424,8 +5456,8 @@
   },
   {
     "characterId": "zipzippipe-novelai",
-    "reviewedAt": "2026-11-23",
-    "reviewBasis": "Creator publication and exact artwork checked. The creator’s post is linked.",
+    "reviewedAt": "2026-12-13",
+    "reviewBasis": "Creator publication and exact artwork checked. The creator’s post is linked. The creator’s Bilibili PNG visually matches Pixiv 150718881 page 15. Separate file hashes and pixel comparisons in content/research/2026-12-13/zipzippipe-updates-ten-paired-portraits.json (SHA-256 12ed395c1dfeaad3da4c452749a713138956deb2ee10ee41cb65953bb254bd6d). No change to permissions.",
     "artworks": [],
     "evidence": [],
     "evidenceUrl": "https://www.bilibili.com/opus/1243825685770797113",
@@ -5506,8 +5538,8 @@
   },
   {
     "characterId": "zipzippipe-zcode",
-    "reviewedAt": "2026-11-23",
-    "reviewBasis": "Creator publication and exact artwork checked. The creator’s post is linked.",
+    "reviewedAt": "2026-12-13",
+    "reviewBasis": "Creator publication and exact artwork checked. The creator’s post is linked. The creator’s Bilibili PNG visually matches Pixiv 150718881 page 16. Separate file hashes and pixel comparisons in content/research/2026-12-13/zipzippipe-updates-ten-paired-portraits.json (SHA-256 12ed395c1dfeaad3da4c452749a713138956deb2ee10ee41cb65953bb254bd6d). No change to permissions.",
     "artworks": [],
     "evidence": [],
     "evidenceUrl": "https://www.bilibili.com/opus/1240327263126290448",
@@ -5588,8 +5620,8 @@
   },
   {
     "characterId": "zipzippipe-huggingface",
-    "reviewedAt": "2026-11-23",
-    "reviewBasis": "Creator publication and exact artwork checked. The creator’s post is linked.",
+    "reviewedAt": "2026-12-13",
+    "reviewBasis": "Creator publication and exact artwork checked. The creator’s post is linked. The creator’s Bilibili PNG visually matches Pixiv 150718881 page 12. Separate file hashes and pixel comparisons in content/research/2026-12-13/zipzippipe-updates-ten-paired-portraits.json (SHA-256 12ed395c1dfeaad3da4c452749a713138956deb2ee10ee41cb65953bb254bd6d). No change to permissions.",
     "artworks": [],
     "evidence": [],
     "evidenceUrl": "https://www.bilibili.com/opus/1246404332576833541",
@@ -5670,8 +5702,8 @@
   },
   {
     "characterId": "zipzippipe-hunyuan",
-    "reviewedAt": "2026-11-23",
-    "reviewBasis": "Creator publication and exact artwork checked. The creator’s post is linked.",
+    "reviewedAt": "2026-12-13",
+    "reviewBasis": "Creator publication and exact artwork checked. The creator’s post is linked. The creator’s Bilibili PNG visually matches Pixiv 150718881 page 4. Separate file hashes and pixel comparisons in content/research/2026-12-13/zipzippipe-updates-ten-paired-portraits.json (SHA-256 12ed395c1dfeaad3da4c452749a713138956deb2ee10ee41cb65953bb254bd6d). No change to permissions.",
     "artworks": [],
     "evidence": [],
     "evidenceUrl": "https://www.bilibili.com/opus/1242184338245681157",
@@ -7026,8 +7058,8 @@
   },
   {
     "characterId": "zipzippipe-jev",
-    "reviewedAt": "2026-11-25",
-    "reviewBasis": "Creator publication and original PNG SHA-256 checked; reuse terms unconfirmed.",
+    "reviewedAt": "2026-12-13",
+    "reviewBasis": "Creator publication and original PNG SHA-256 checked; reuse terms unconfirmed. The creator’s Bilibili PNG visually matches Pixiv 150718881 page 9. Separate file hashes and pixel comparisons in content/research/2026-12-13/zipzippipe-updates-ten-paired-portraits.json (SHA-256 12ed395c1dfeaad3da4c452749a713138956deb2ee10ee41cb65953bb254bd6d). No change to permissions.",
     "artworks": [],
     "evidence": [],
     "evidenceUrl": "https://www.bilibili.com/opus/1253808555541135367",

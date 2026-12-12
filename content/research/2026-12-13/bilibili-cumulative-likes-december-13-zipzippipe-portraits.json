@@ -1,0 +1,64 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "contextUrl": "https://www.bilibili.com/zh-Hans",
+  "contextHttpStatus": 200,
+  "capturedAt": "2026-12-12T17:48:37.023Z",
+  "source": "bilibili-view-api",
+  "metric": "total-likes",
+  "field": "data.stat.like",
+  "scope": "selected-catalog-and-candidates",
+  "videos": [
+    {
+      "bvid": "BV1tE9XBbErS",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tE9XBbErS",
+      "observedAt": "2026-12-12T17:48:35.444Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "大AI和小AI们",
+      "publisher": "ZipZipPipe",
+      "publisherId": 4168597,
+      "publicationDate": "2026-05-03",
+      "pubdate": 1777740613,
+      "likes": 53083
+    },
+    {
+      "bvid": "BV1bARXBYEZz",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bARXBYEZz",
+      "observedAt": "2026-12-12T17:48:35.444Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "“亿万”身家的她们",
+      "publisher": "ZipZipPipe",
+      "publisherId": 4168597,
+      "publicationDate": "2026-05-09",
+      "pubdate": 1778304094,
+      "likes": 22437
+    },
+    {
+      "bvid": "BV1GDbU6eEr9",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1GDbU6eEr9",
+      "observedAt": "2026-12-12T17:48:37.007Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "你也许没听说过我，但一定看过我做的大肥鱼",
+      "publisher": "ZipZipPipe",
+      "publisherId": 4168597,
+      "publicationDate": "2026-08-16",
+      "pubdate": 1786854669,
+      "likes": 48685
+    },
+    {
+      "bvid": "BV1Pgt36VEeg",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Pgt36VEeg",
+      "observedAt": "2026-12-12T17:48:36.990Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "你怎么知道我钓到了蓝色大肥鱼？",
+      "publisher": "ZipZipPipe",
+      "publisherId": 4168597,
+      "publicationDate": "2026-09-01",
+      "pubdate": 1788257305,
+      "likes": 11887
+    }
+  ]
+}

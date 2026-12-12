@@ -1003,52 +1003,94 @@
       "ja": "DeepSeek · ZipZipPipe"
     },
     "description": {
-      "zh": "蓝色长发、白色发箍、蓝白女仆裙、鲸鱼图案与鲸尾。",
-      "en": "Blue hair, a white headband, a blue-and-white maid dress, a whale motif and whale tail.",
-      "ja": "青い長髪、白いヘッドドレス、青白のメイド服、クジラ模様と尾。"
+      "zh": "ZipZipPipe 在《AI娘化》开篇画了两版蓝色大肥鱼。第一张提起裙摆，第二张拿着清单和笔。",
+      "en": "Two versions of Blue Fat Fish open ZipZipPipe’s AI娘化 gallery. In the first she lifts her skirt hem. In the second she holds a checklist and pen.",
+      "ja": "ZipZipPipe の「AI娘化」の冒頭に並ぶ2枚の青い大きな魚。1枚目ではスカートの裾を持ち、2枚目ではチェックリストとペンを手にしている。"
     },
     "story": {
-      "zh": "作者的视频简介列明九款 AI 与展示顺序。此条目仅建立来源索引，尚未从视频中提取独立素材。",
-      "en": "The creator lists nine AIs and their order in the description. This is a source index; no standalone image has been extracted from the video.",
-      "ja": "作者の説明には 9 種の AI と登場順が記載されています。出典索引のみで、動画から素材は抽出していません。"
+      "zh": "原设来自上善无形的鲸鱼娘。ZipZipPipe 在《大AI和小AI们》中把 DeepSeek 排在九位角色之首，后来又发布了这两张完整立绘和单独的表情图集。",
+      "en": "Based on Whale Girl by 上善无形. DeepSeek leads the nine characters in ZipZipPipe’s Big AIs and Little AIs. The artist later posted these full portraits and a separate set of reaction images.",
+      "ja": "原案は上善无形のクジラ娘。ZipZipPipe の「大AI和小AI们」では9人の先頭に DeepSeek が登場し、その後、全身の立ち絵2点と表情集が公開された。"
     },
     "features": {
       "zh": "蓝色长发、白色发箍、蓝白女仆裙、鲸鱼图案与鲸尾。",
       "en": "Blue hair, a white headband, a blue-and-white maid dress, a whale motif and whale tail.",
       "ja": "青い長髪、白いヘッドドレス、青白のメイド服、クジラ模様と尾。"
     },
-    "kind": "reference",
+    "kind": "collected",
     "style": "anime",
     "official": false,
     "author": "ZipZipPipe",
-    "authorUrl": "https://space.bilibili.com/4168597",
-    "source": "https://www.bilibili.com/video/BV1tE9XBbErS/",
-    "sourceTitle": "大AI和小AI们 · Bilibili",
-    "originalPublication": "https://www.bilibili.com/video/BV1tE9XBbErS/",
+    "authorUrl": "https://www.pixiv.net/users/18604994",
+    "source": "https://www.pixiv.net/artworks/148186519",
+    "sourceTitle": "AI娘化",
+    "originalPublication": "https://www.pixiv.net/artworks/148186519",
     "sourceStatus": "creator-published",
     "attribution": [
       {
+        "name": "上善无形",
+        "url": "https://space.bilibili.com/4456176",
+        "role": "original-character",
+        "publication": "https://www.bilibili.com/opus/1231977657712771073"
+      },
+      {
         "name": "ZipZipPipe",
-        "url": "https://space.bilibili.com/4168597",
-        "role": "publisher"
+        "url": "https://www.pixiv.net/users/18604994",
+        "role": "secondary-design",
+        "publication": "https://www.pixiv.net/artworks/148186519"
       }
     ],
-    "method": "upstream-ai-assisted",
-    "license": "source-only",
-    "licenseUrl": "https://t.bilibili.com/1231980045693616162",
-    "downloadable": false,
+    "method": "ai-generated",
+    "license": "CC-BY-NC-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "downloadable": true,
     "bg": "#eaf0fa",
     "color": "#5b7097",
-    "verifiedAt": "2026-09-28",
+    "verifiedAt": "2026-12-13",
     "origin": "web-collected",
-    "preview": null,
-    "assets": [],
+    "preview": "collected/zipzippipe-deepseek/portrait/preview.webp",
+    "assets": [
+      {
+        "id": "portrait",
+        "label": {
+          "zh": "第 1 张 · 提裙立绘",
+          "en": "Page 1 · Holding the skirt",
+          "ja": "1枚目 · スカートの裾を持つ姿"
+        }
+      },
+      {
+        "id": "checklist",
+        "label": {
+          "zh": "第 2 张 · 清单与笔",
+          "en": "Page 2 · Checklist and pen",
+          "ja": "2枚目 · チェックリストとペン"
+        }
+      }
+    ],
     "provenanceNote": {
-      "zh": "鲸鱼娘许可声明不自动扩展到其他角色、音乐或整段视频；各素材待逐项核验。",
-      "en": "The whale-girl statement does not automatically cover other characters, music, or the full video. Asset-level verification remains pending.",
-      "ja": "クジラ娘の声明は他キャラクター・音楽・動画全体には自動適用されません。素材ごとの確認が必要です。"
+      "zh": "取自作者 Pixiv 图集第 1、2 张原始 JPEG，未从视频截取。按 CC BY-NC-SA 4.0 保留上善无形与 ZipZipPipe 的署名。此包只含这两张立绘及其预览。",
+      "en": "The two original JPEGs come from pages 1 and 2 of the artist’s Pixiv gallery. Credit 上善无形 and ZipZipPipe under CC BY-NC-SA 4.0. The pack covers only these portraits and their previews.",
+      "ja": "作者の Pixiv 作品集の1・2枚目の JPEG 原本を収録。CC BY-NC-SA 4.0 に従い、上善无形と ZipZipPipe の名前を明記。対象はこの2枚の立ち絵とプレビューのみ。"
     },
     "observations": [
+      {
+        "title": "大AI和小AI们",
+        "url": "https://www.bilibili.com/video/BV1tE9XBbErS/",
+        "publisher": "ZipZipPipe",
+        "reviewedAt": "2026-12-13"
+      },
+      {
+        "title": "素材来源与使用声明",
+        "url": "https://www.bilibili.com/opus/1231980045693616162",
+        "publisher": "ZipZipPipe",
+        "reviewedAt": "2026-12-13"
+      },
+      {
+        "title": "一些deepseek的表情",
+        "url": "https://www.pixiv.net/artworks/148349094",
+        "publisher": "ZipZipPipe",
+        "reviewedAt": "2026-12-13"
+      },
       {
         "url": "https://www.bilibili.com/video/BV1Brtc63EyW/",
         "title": "蓝色大肥鱼是怎么来的？",
@@ -3275,15 +3317,23 @@
     "downloadable": false,
     "bg": "#e4edf9",
     "color": "#315785",
-    "verifiedAt": "2026-11-23",
+    "verifiedAt": "2026-12-13",
     "origin": "web-collected",
     "preview": null,
     "assets": [],
     "provenanceNote": {
-      "zh": "作者原帖公开展示这版形象。逐件的转载与改编条件待核。",
-      "en": "The author displays this design in the original post. Artwork-specific republication and adaptation terms need review.",
-      "ja": "作者が原投稿で公開したデザイン。画像別の転載・改変条件は確認待ち。"
-    }
+      "zh": "作者在 B 站发布的 PNG 与 Pixiv《一些更新》第 19 张 JPEG 的构图和细节吻合。两份文件均为 1152 × 2048，分别保存哈希。使用条件待核，仅链接原作。",
+      "en": "The artist’s Bilibili PNG matches the composition and details of page 19 of Some Updates on Pixiv. The two 1152 × 2048 files have distinct hashes. Source links only while reuse terms are unconfirmed.",
+      "ja": "作者の Bilibili 版 PNG は Pixiv「一些更新」の19枚目の JPEG と構図や細部が一致。どちらも1152 × 2048でハッシュは別々に記録。利用条件の確認までは原作へのリンクのみ掲載。"
+    },
+    "observations": [
+      {
+        "title": "Pixiv · 一些更新 · 19 / 20",
+        "url": "https://www.pixiv.net/artworks/150718881",
+        "publisher": "ZipZipPipe",
+        "reviewedAt": "2026-12-13"
+      }
+    ]
   },
   {
     "id": "fuh-stepfun",
@@ -3489,15 +3539,23 @@
     "downloadable": false,
     "bg": "#eee8fa",
     "color": "#614080",
-    "verifiedAt": "2026-11-23",
+    "verifiedAt": "2026-12-13",
     "origin": "web-collected",
     "preview": null,
     "assets": [],
     "provenanceNote": {
-      "zh": "作者原帖公开展示这版形象。逐件的转载与改编条件待核。",
-      "en": "The author displays this design in the original post. Artwork-specific republication and adaptation terms need review.",
-      "ja": "作者が原投稿で公開したデザイン。画像別の転載・改変条件は確認待ち。"
-    }
+      "zh": "作者在 B 站发布的 PNG 与 Pixiv《一些更新》第 14 张 JPEG 的构图和细节吻合。两份文件均为 1152 × 2048，分别保存哈希。使用条件待核，仅链接原作。",
+      "en": "The artist’s Bilibili PNG matches the composition and details of page 14 of Some Updates on Pixiv. The two 1152 × 2048 files have distinct hashes. Source links only while reuse terms are unconfirmed.",
+      "ja": "作者の Bilibili 版 PNG は Pixiv「一些更新」の14枚目の JPEG と構図や細部が一致。どちらも1152 × 2048でハッシュは別々に記録。利用条件の確認までは原作へのリンクのみ掲載。"
+    },
+    "observations": [
+      {
+        "title": "Pixiv · 一些更新 · 14 / 20",
+        "url": "https://www.pixiv.net/artworks/150718881",
+        "publisher": "ZipZipPipe",
+        "reviewedAt": "2026-12-13"
+      }
+    ]
   },
   {
     "id": "zipzippipe-github-copilot",
@@ -3657,15 +3715,23 @@
     "downloadable": false,
     "bg": "#f5e8e9",
     "color": "#833e49",
-    "verifiedAt": "2026-11-23",
+    "verifiedAt": "2026-12-13",
     "origin": "web-collected",
     "preview": null,
     "assets": [],
     "provenanceNote": {
-      "zh": "作者原帖公开展示这版形象。逐件的转载与改编条件待核。",
-      "en": "The author displays this design in the original post. Artwork-specific republication and adaptation terms need review.",
-      "ja": "作者が原投稿で公開したデザイン。画像別の転載・改変条件は確認待ち。"
-    }
+      "zh": "作者在 B 站发布的 PNG 与 Pixiv《一些更新》第 17 张 JPEG 的构图和细节吻合。两份文件均为 1152 × 2048，分别保存哈希。使用条件待核，仅链接原作。",
+      "en": "The artist’s Bilibili PNG matches the composition and details of page 17 of Some Updates on Pixiv. The two 1152 × 2048 files have distinct hashes. Source links only while reuse terms are unconfirmed.",
+      "ja": "作者の Bilibili 版 PNG は Pixiv「一些更新」の17枚目の JPEG と構図や細部が一致。どちらも1152 × 2048でハッシュは別々に記録。利用条件の確認までは原作へのリンクのみ掲載。"
+    },
+    "observations": [
+      {
+        "title": "Pixiv · 一些更新 · 17 / 20",
+        "url": "https://www.pixiv.net/artworks/150718881",
+        "publisher": "ZipZipPipe",
+        "reviewedAt": "2026-12-13"
+      }
+    ]
   },
   {
     "id": "zipzippipe-comfyui",
@@ -3925,15 +3991,23 @@
     "downloadable": false,
     "bg": "#edf0fa",
     "color": "#575181",
-    "verifiedAt": "2026-11-23",
+    "verifiedAt": "2026-12-13",
     "origin": "web-collected",
     "preview": null,
     "assets": [],
     "provenanceNote": {
-      "zh": "作者原帖公开了立绘。逐件的转载与改编使用条件待核。",
-      "en": "The creator published the portrait. Artwork-specific republication and adaptation terms await verification.",
-      "ja": "作者が立ち絵を公開。画像ごとの転載・改変条件は確認待ち。"
-    }
+      "zh": "作者在 B 站发布的 PNG 与 Pixiv《一些更新》第 15 张 JPEG 的构图和细节吻合。两份文件均为 1152 × 2048，分别保存哈希。使用条件待核，仅链接原作。",
+      "en": "The artist’s Bilibili PNG matches the composition and details of page 15 of Some Updates on Pixiv. The two 1152 × 2048 files have distinct hashes. Source links only while reuse terms are unconfirmed.",
+      "ja": "作者の Bilibili 版 PNG は Pixiv「一些更新」の15枚目の JPEG と構図や細部が一致。どちらも1152 × 2048でハッシュは別々に記録。利用条件の確認までは原作へのリンクのみ掲載。"
+    },
+    "observations": [
+      {
+        "title": "Pixiv · 一些更新 · 15 / 20",
+        "url": "https://www.pixiv.net/artworks/150718881",
+        "publisher": "ZipZipPipe",
+        "reviewedAt": "2026-12-13"
+      }
+    ]
   },
   {
     "id": "zipzippipe-zcode",
@@ -3981,15 +4055,23 @@
     "downloadable": false,
     "bg": "#ecf1f7",
     "color": "#526785",
-    "verifiedAt": "2026-11-23",
+    "verifiedAt": "2026-12-13",
     "origin": "web-collected",
     "preview": null,
     "assets": [],
     "provenanceNote": {
-      "zh": "作者原帖公开了立绘。逐件的转载与改编使用条件待核。",
-      "en": "The creator published the portrait. Artwork-specific republication and adaptation terms await verification.",
-      "ja": "作者が立ち絵を公開。画像ごとの転載・改変条件は確認待ち。"
-    }
+      "zh": "作者在 B 站发布的 PNG 与 Pixiv《一些更新》第 16 张 JPEG 的构图和细节吻合。两份文件均为 1152 × 2048，分别保存哈希。使用条件待核，仅链接原作。",
+      "en": "The artist’s Bilibili PNG matches the composition and details of page 16 of Some Updates on Pixiv. The two 1152 × 2048 files have distinct hashes. Source links only while reuse terms are unconfirmed.",
+      "ja": "作者の Bilibili 版 PNG は Pixiv「一些更新」の16枚目の JPEG と構図や細部が一致。どちらも1152 × 2048でハッシュは別々に記録。利用条件の確認までは原作へのリンクのみ掲載。"
+    },
+    "observations": [
+      {
+        "title": "Pixiv · 一些更新 · 16 / 20",
+        "url": "https://www.pixiv.net/artworks/150718881",
+        "publisher": "ZipZipPipe",
+        "reviewedAt": "2026-12-13"
+      }
+    ]
   },
   {
     "id": "zipzippipe-huggingface",
@@ -4037,15 +4119,23 @@
     "downloadable": false,
     "bg": "#f9f1db",
     "color": "#745b24",
-    "verifiedAt": "2026-11-23",
+    "verifiedAt": "2026-12-13",
     "origin": "web-collected",
     "preview": null,
     "assets": [],
     "provenanceNote": {
-      "zh": "作者原帖公开了立绘。逐件的转载与改编使用条件待核。",
-      "en": "The creator published the portrait. Artwork-specific republication and adaptation terms await verification.",
-      "ja": "作者が立ち絵を公開。画像ごとの転載・改変条件は確認待ち。"
-    }
+      "zh": "作者在 B 站发布的 PNG 与 Pixiv《一些更新》第 12 张 JPEG 的构图和细节吻合。两份文件均为 1152 × 2048，分别保存哈希。使用条件待核，仅链接原作。",
+      "en": "The artist’s Bilibili PNG matches the composition and details of page 12 of Some Updates on Pixiv. The two 1152 × 2048 files have distinct hashes. Source links only while reuse terms are unconfirmed.",
+      "ja": "作者の Bilibili 版 PNG は Pixiv「一些更新」の12枚目の JPEG と構図や細部が一致。どちらも1152 × 2048でハッシュは別々に記録。利用条件の確認までは原作へのリンクのみ掲載。"
+    },
+    "observations": [
+      {
+        "title": "Pixiv · 一些更新 · 12 / 20",
+        "url": "https://www.pixiv.net/artworks/150718881",
+        "publisher": "ZipZipPipe",
+        "reviewedAt": "2026-12-13"
+      }
+    ]
   },
   {
     "id": "zipzippipe-hunyuan",
@@ -4093,15 +4183,23 @@
     "downloadable": false,
     "bg": "#f1e8ec",
     "color": "#7a4d5e",
-    "verifiedAt": "2026-11-23",
+    "verifiedAt": "2026-12-13",
     "origin": "web-collected",
     "preview": null,
     "assets": [],
     "provenanceNote": {
-      "zh": "作者原帖公开了立绘。逐件的转载与改编使用条件待核。",
-      "en": "The creator published the portrait. Artwork-specific republication and adaptation terms await verification.",
-      "ja": "作者が立ち絵を公開。画像ごとの転載・改変条件は確認待ち。"
-    }
+      "zh": "作者在 B 站发布的 PNG 与 Pixiv《一些更新》第 4 张 JPEG 的构图和细节吻合。两份文件均为 1152 × 2048，分别保存哈希。使用条件待核，仅链接原作。",
+      "en": "The artist’s Bilibili PNG matches the composition and details of page 4 of Some Updates on Pixiv. The two 1152 × 2048 files have distinct hashes. Source links only while reuse terms are unconfirmed.",
+      "ja": "作者の Bilibili 版 PNG は Pixiv「一些更新」の4枚目の JPEG と構図や細部が一致。どちらも1152 × 2048でハッシュは別々に記録。利用条件の確認までは原作へのリンクのみ掲載。"
+    },
+    "observations": [
+      {
+        "title": "Pixiv · 一些更新 · 4 / 20",
+        "url": "https://www.pixiv.net/artworks/150718881",
+        "publisher": "ZipZipPipe",
+        "reviewedAt": "2026-12-13"
+      }
+    ]
   },
   {
     "id": "zipzippipe-perplexity",
@@ -5060,15 +5158,23 @@
     "downloadable": false,
     "bg": "#f5e8f0",
     "color": "#85415e",
-    "verifiedAt": "2026-11-25",
+    "verifiedAt": "2026-12-13",
     "origin": "web-collected",
     "preview": null,
     "assets": [],
     "provenanceNote": {
-      "zh": "原作者发布的 1152 × 2048 PNG 已核对 SHA-256。逐件公开展示与再分发条件待核。",
-      "en": "Creator-published 1152 × 2048 PNG checked by SHA-256; public display and reuse terms unconfirmed.",
-      "ja": "作者公開の1152 × 2048 PNG を SHA-256 で照合。公開表示・再配布条件は未確認。"
-    }
+      "zh": "作者在 B 站发布的 PNG 与 Pixiv《一些更新》第 9 张 JPEG 的构图和细节吻合。两份文件均为 1152 × 2048，分别保存哈希。使用条件待核，仅链接原作。",
+      "en": "The artist’s Bilibili PNG matches the composition and details of page 9 of Some Updates on Pixiv. The two 1152 × 2048 files have distinct hashes. Source links only while reuse terms are unconfirmed.",
+      "ja": "作者の Bilibili 版 PNG は Pixiv「一些更新」の9枚目の JPEG と構図や細部が一致。どちらも1152 × 2048でハッシュは別々に記録。利用条件の確認までは原作へのリンクのみ掲載。"
+    },
+    "observations": [
+      {
+        "title": "Pixiv · 一些更新 · 9 / 20",
+        "url": "https://www.pixiv.net/artworks/150718881",
+        "publisher": "ZipZipPipe",
+        "reviewedAt": "2026-12-13"
+      }
+    ]
   },
   {
     "id": "qinv-gemini-flash",

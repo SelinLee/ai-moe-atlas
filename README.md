@@ -77,6 +77,10 @@ SelinLee 基于社区已有角色形象，用 AI 制作三视图、参考图、�
 
 ### 🎨 角色图鉴
 
+[鲸鱼娘 · ZipZipPipe 双立绘](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-deepseek/) · 提起裙摆和手持清单的两张立绘，来自《AI娘化》第 1、2 张。上善无形原设，ZipZipPipe 二次设计。 [原件包](https://selinlee.github.io/ai-moe-atlas/packs/zipzippipe-deepseek.zip)
+
+核对《一些更新》的 10 张立绘与 B 站原帖，补充图集页码和出处。两平台文件分别留存哈希，仅链接原作。 [图集对照](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#zipzippipe-updates)
+
 按 Pixiv 页码查找甶丶的立绘、三视图、Q 版和头像。每套 13 张，链接直达作者 GitHub 上哈希一致的文件。 [MAI](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-mai-dual-forms/) · [Nemotron](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-nemotron-dual-forms/) · [WorkBuddy](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-workbuddy-dual-forms/)
 
 甶丶的 [Gemma 娘](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-gemma-dual-forms/)手托红宝石，[WorkBuddy 娘](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-workbuddy-dual-forms/)把公会委托卷轴变成桌面待办清单。每套包含两张标准形态立绘和两张对应三视图，采用 CC BY-NC-SA 4.0。
@@ -484,6 +488,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 [#7](content/research/2026-12-13/bilibili-cumulative-likes-top-twenty.json) · 复查未取得新数据，沿用表中标注日期的点赞数
 
 <!-- animation-ranking:end -->
+
+刷新 ZipZipPipe 本人发布的 4 条作品的官方累计点赞，关联鲸鱼娘原设、二次设计声明和表情图集。 [点赞快照](content/research/2026-12-13/bilibili-cumulative-likes-december-13-zipzippipe-portraits.json)
 
 补入 30 条二创的官方累计点赞和封面链接，收录《Localhost☆千问大小姐！》，并将《千本樱》双人舞与《魔鱼之旅·鲸灯》关联到对应歌曲。 [点赞快照](content/research/2026-12-13/bilibili-cumulative-likes-december-13-gallery-and-fan-works.json) · [来源核验](content/research/2026-12-13/verified-creator-galleries-and-fan-works.json)
 

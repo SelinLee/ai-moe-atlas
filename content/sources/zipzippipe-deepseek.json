@@ -1,0 +1,162 @@
+{
+  "id": "zipzippipe-deepseek",
+  "characterId": "zipzippipe-deepseek",
+  "platform": "pixiv",
+  "revision": "pixiv-148186519-2026-12-13",
+  "pageUrl": "https://www.pixiv.net/artworks/148186519",
+  "originalPublication": "https://www.pixiv.net/artworks/148186519",
+  "collectedAt": "2026-12-13",
+  "attribution": [
+    {
+      "name": "上善无形",
+      "url": "https://space.bilibili.com/4456176",
+      "role": "original-character",
+      "publication": "https://www.bilibili.com/opus/1231977657712771073"
+    },
+    {
+      "name": "ZipZipPipe",
+      "url": "https://www.pixiv.net/users/18604994",
+      "role": "secondary-design",
+      "publication": "https://www.pixiv.net/artworks/148186519"
+    }
+  ],
+  "provenanceStatus": "creator-published",
+  "rights": {
+    "license": "CC-BY-NC-SA-4.0",
+    "scope": "artwork",
+    "display": true,
+    "redistribute": true,
+    "modify": true,
+    "commercial": false,
+    "terms": {
+      "zh": "仅收录《AI娘化》第 1、2 张。原设上善无形，二次设计 ZipZipPipe。按 CC BY-NC-SA 4.0 署名、非商业使用，改编时注明变动并以相同许可共享。原始 JPEG 未改动，预览仅等比缩放、留白及转换格式。",
+      "en": "Pages 1 and 2 of AI娘化 only. Credit 上善无形 for the original design and ZipZipPipe for the adaptation. Under CC BY-NC-SA 4.0, use noncommercially, indicate changes and share adaptations under the same license. Original JPEGs are unchanged. Previews only resize proportionally, add padding and convert formats.",
+      "ja": "「AI娘化」の1・2枚目のみ。原案は上善无形、二次デザインは ZipZipPipe。CC BY-NC-SA 4.0 に従い、出典を明記して非営利で利用し、改変時は変更点を示して同一条件で共有してください。元の JPEG は未変更。プレビューは縦横比を保つ縮小、余白追加、形式変換のみ。"
+    },
+    "evidenceUrl": "https://www.bilibili.com/opus/1231980045693616162",
+    "reviewedAt": "2026-12-13",
+    "reviewedBy": "AI Moe Atlas source review",
+    "reviewNote": "Specific to the two Whale Girl designs on pages 1 and 2. Both author statements and the Pixiv caption were checked. Preserve the upstream attribution chain. No permissions inferred for other files or marks."
+  },
+  "evidenceSnapshots": [
+    {
+      "url": "https://www.bilibili.com/opus/1231977657712771073",
+      "author": "上善无形",
+      "authorId": "4456176",
+      "observedAt": "2026-12-12T17:43:06.042Z",
+      "method": "isolated-headless-google-chrome",
+      "permissionText": "鲸鱼娘形象，此内容遵守CC BY-NC-SA 4.0协议。",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "documentSha256": "56d5bf74d6b2d9cac651474986181cb65c8d899000d614e7921a1cdd06d7d588",
+      "api": {
+        "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1231977657712771073",
+        "finalUrl": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1231977657712771073",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-12T17:43:07.466Z",
+        "bytes": 3899,
+        "sha256": "c76898f3fdd0ccd4ef9bb3a18b4033845bd668d8f127d3715fd9cdf14757f5b7"
+      },
+      "originalImage": {
+        "url": "https://i0.hdslb.com/bfs/new_dyn/3c682551e90b44b1a02c01ed337b22884456176.png",
+        "finalUrl": "https://i0.hdslb.com/bfs/new_dyn/3c682551e90b44b1a02c01ed337b22884456176.png",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-12T17:44:07.869Z",
+        "bytes": 1372289,
+        "sha256": "527b8911e690686424415991ffeb2f9e979b5f2b87b4c56640599ec9928d9940"
+      }
+    },
+    {
+      "url": "https://www.bilibili.com/opus/1231980045693616162",
+      "author": "ZipZipPipe",
+      "authorId": "4168597",
+      "observedAt": "2026-12-12T17:43:09.865Z",
+      "method": "isolated-headless-google-chrome",
+      "permissionText": "二、本账号基于原角色创作的二次创作内容，其独创性部分为本账号所有，并同样依照 CC BY-NC-SA 4.0 协议向公众授权；",
+      "scope": "Second clause for the Whale Girl derivative. The post shares the cited upstream publication.",
+      "originalPublication": "https://www.bilibili.com/opus/1231977657712771073",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "api": {
+        "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1231980045693616162",
+        "finalUrl": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1231980045693616162",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-12T17:43:09.865Z",
+        "bytes": 13437,
+        "sha256": "ea268f700eb2b97f7b677e9f054e5d67444c8f9a4a21dc636f8934989325631b"
+      }
+    },
+    {
+      "url": "https://www.pixiv.net/artworks/148186519",
+      "apiUrl": "https://www.pixiv.net/ajax/illust/148186519",
+      "observedAt": "2026-12-12T17:42:28.027Z",
+      "method": "isolated-headless-google-chrome",
+      "author": "ZipZipPipe",
+      "authorId": "18604994",
+      "title": "AI娘化",
+      "publishedAt": "2026-08-08T16:18:00+00:00",
+      "permissionText": "作为保存用，方便所有人取用，需要标注作者，不可商用。\n\nAI娘可爱捏。\n\n其中deepseek娘形象基于用户：上善 的鲸鱼娘形象，针对deepseek特定形象进行的二次创作，遵循原作者签署的CC BY-NC-SA 4.0协议。",
+      "pageCount": 17,
+      "selectedPages": [
+        1,
+        2
+      ],
+      "originals": [
+        {
+          "position": 1,
+          "url": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p0.jpg",
+          "finalUrl": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p0.jpg",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-12T17:42:31.020Z",
+          "bytes": 1825859,
+          "sha256": "73264faff3511347b1b9668d5d937cbb3f2402f8bb03cc158fc8a81bfc2d077c",
+          "width": 1152,
+          "height": 2048
+        },
+        {
+          "position": 2,
+          "url": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p1.jpg",
+          "finalUrl": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p1.jpg",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-12T17:42:31.051Z",
+          "bytes": 2878091,
+          "sha256": "4cee881c03347ce2b77218a2f984ab4938c1c53cbcfd47f3aa7b939fda905c4d",
+          "width": 1536,
+          "height": 2752
+        }
+      ],
+      "apiResponseSha256": "23d8fec5053f6a597e29517bea25bafc2a5151ba8a143ba3cc6d70660bc74311",
+      "pagesResponseSha256": "10bf5f1cb1a2cf72a64dcf20b2e274b3e6d3466e11c2ca659ac4b8432b090d7c",
+      "comparisonEvidence": {
+        "path": "content/research/2026-12-13/zipzippipe-deepseek-two-pixiv-portraits.json",
+        "sha256": "785f2b6c2a98fad1d854c5538b5eeab9ab8b5e2d01d650946971a51312480131",
+        "kind": "browser-metadata-extract"
+      },
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    }
+  ],
+  "files": [
+    {
+      "id": "portrait",
+      "path": "148186519_p0.jpg",
+      "url": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p0.jpg",
+      "sha256": "73264faff3511347b1b9668d5d937cbb3f2402f8bb03cc158fc8a81bfc2d077c",
+      "pageNumber": 1,
+      "label": {
+        "zh": "第 1 张 · 提裙立绘",
+        "en": "Page 1 · Holding the skirt",
+        "ja": "1枚目 · スカートの裾を持つ姿"
+      }
+    },
+    {
+      "id": "checklist",
+      "path": "148186519_p1.jpg",
+      "url": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p1.jpg",
+      "sha256": "4cee881c03347ce2b77218a2f984ab4938c1c53cbcfd47f3aa7b939fda905c4d",
+      "pageNumber": 2,
+      "label": {
+        "zh": "第 2 张 · 清单与笔",
+        "en": "Page 2 · Checklist and pen",
+        "ja": "2枚目 · チェックリストとペン"
+      }
+    }
+  ]
+}

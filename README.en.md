@@ -77,6 +77,10 @@ SelinLee used AI to make turnarounds, character sheets, doodle avatars and emote
 
 ### 🎨 Character atlas
 
+[Whale Girl · Two portraits by ZipZipPipe](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-deepseek/) · From pages 1 and 2 of AI娘化. Whale Girl holds her skirt in one portrait and a checklist in the other. Original design by 上善无形, adapted by ZipZipPipe. [Original files](https://selinlee.github.io/ai-moe-atlas/packs/zipzippipe-deepseek.zip)
+
+Ten portraits in Some Updates are now linked to the corresponding Bilibili posts. We recorded separate hashes for the two platforms and kept the artwork link-only. [Page matches](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#zipzippipe-updates)
+
 Browse 甶丶’s portraits, turnarounds, chibis and avatars in Pixiv page order. Each set links to 13 matching files on the artist’s GitHub. [MAI](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-mai-dual-forms/) · [Nemotron](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-nemotron-dual-forms/) · [WorkBuddy](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-workbuddy-dual-forms/)
 
 [Gemma Girl](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-gemma-dual-forms/) holds a floating ruby, while [WorkBuddy Girl](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-workbuddy-dual-forms/) trades a guild scroll for a desktop checklist. Each pack by 甶丶 includes two standard portraits and two matching turnarounds under CC BY-NC-SA 4.0.
@@ -484,6 +488,8 @@ The top ten by Bilibili’s official cumulative likes. Ties use publication date
 [#7](content/research/2026-12-13/bilibili-cumulative-likes-top-twenty.json) · Using the last confirmed counts after an unsuccessful recheck
 
 <!-- animation-ranking:end -->
+
+Refreshed official like counts for four uploads by ZipZipPipe and linked the original Whale Girl design, the artist’s statement and the reaction gallery. [Like snapshot](content/research/2026-12-13/bilibili-cumulative-likes-december-13-zipzippipe-portraits.json)
 
 Added official like counts and cover links for 30 fan works, indexed Localhost☆Miss Qwen! and linked the Senbonzakura duet and Whale Lantern to their songs. [Like snapshot](content/research/2026-12-13/bilibili-cumulative-likes-december-13-gallery-and-fan-works.json) · [Sources](content/research/2026-12-13/verified-creator-galleries-and-fan-works.json)
 

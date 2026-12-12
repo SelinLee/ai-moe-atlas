@@ -1,0 +1,48 @@
+{
+  "url": "https://www.pixiv.net/artworks/148186519",
+  "apiUrl": "https://www.pixiv.net/ajax/illust/148186519",
+  "observedAt": "2026-12-12T17:42:28.027Z",
+  "method": "isolated-headless-google-chrome",
+  "author": "ZipZipPipe",
+  "authorId": "18604994",
+  "title": "AI娘化",
+  "publishedAt": "2026-08-08T16:18:00+00:00",
+  "permissionText": "作为保存用，方便所有人取用，需要标注作者，不可商用。\n\nAI娘可爱捏。\n\n其中deepseek娘形象基于用户：上善 的鲸鱼娘形象，针对deepseek特定形象进行的二次创作，遵循原作者签署的CC BY-NC-SA 4.0协议。",
+  "pageCount": 17,
+  "selectedPages": [
+    1,
+    2
+  ],
+  "originals": [
+    {
+      "position": 1,
+      "url": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p0.jpg",
+      "finalUrl": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p0.jpg",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-12T17:42:31.020Z",
+      "bytes": 1825859,
+      "sha256": "73264faff3511347b1b9668d5d937cbb3f2402f8bb03cc158fc8a81bfc2d077c",
+      "width": 1152,
+      "height": 2048
+    },
+    {
+      "position": 2,
+      "url": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p1.jpg",
+      "finalUrl": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p1.jpg",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-12T17:42:31.051Z",
+      "bytes": 2878091,
+      "sha256": "4cee881c03347ce2b77218a2f984ab4938c1c53cbcfd47f3aa7b939fda905c4d",
+      "width": 1536,
+      "height": 2752
+    }
+  ],
+  "apiResponseSha256": "23d8fec5053f6a597e29517bea25bafc2a5151ba8a143ba3cc6d70660bc74311",
+  "pagesResponseSha256": "10bf5f1cb1a2cf72a64dcf20b2e274b3e6d3466e11c2ca659ac4b8432b090d7c",
+  "comparisonEvidence": {
+    "path": "content/research/2026-12-13/zipzippipe-deepseek-two-pixiv-portraits.json",
+    "sha256": "785f2b6c2a98fad1d854c5538b5eeab9ab8b5e2d01d650946971a51312480131",
+    "kind": "browser-metadata-extract"
+  },
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+}

@@ -8,6 +8,10 @@
 
 **2026-12-13 · 50 个 AI 家族中，30 个已有可展示与下载的代表形象，20 个仍在核对。** [实时覆盖表](https://selinlee.github.io/ai-moe-atlas/zh/models/)
 
+- [鲸鱼娘 · ZipZipPipe 双立绘](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-deepseek/) · 提起裙摆和手持清单的两张立绘，来自《AI娘化》第 1、2 张。上善无形原设，ZipZipPipe 二次设计。 [原件包](https://selinlee.github.io/ai-moe-atlas/packs/zipzippipe-deepseek.zip) · 保留两张原始 JPEG 和两位作者的署名。两张图采用 CC BY-NC-SA 4.0。使用范围不延伸至其他角色、视频或配乐。
+
+- 核对《一些更新》的 10 张立绘与 B 站原帖，补充图集页码和出处。两平台文件分别留存哈希，仅链接原作。 [图集对照](../content/research/2026-12-13/zipzippipe-updates-ten-paired-portraits.json)
+
 - [MAI](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-mai-dual-forms/) · [Nemotron](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-nemotron-dual-forms/) · [WorkBuddy](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-workbuddy-dual-forms/) · 按 Pixiv 页码查找甶丶的立绘、三视图、Q 版和头像。每套 13 张，链接直达作者 GitHub 上哈希一致的文件。 MAI 和 Nemotron 图中的品牌标志仍需另核使用条件，两组都保留原作链接。 [来源核验](../content/research/2026-12-13/verified-creator-galleries-and-fan-works.json)
 - [Gemma 娘](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-gemma-dual-forms/) 采用甶丶的 26B-A4B 标准形态。两张 1344 × 1792 立绘与两张 2600 × 1700 三视图分别对应奇幻和科技造型。[larcgpt 版](https://selinlee.github.io/ai-moe-atlas/zh/characters/larcgpt-gemma/)保留为独立来源，其许可仍待核实。 [Gemma · PNG](../content/research/2026-12-13/fuh-gemma-dual-forms-portraits-and-turnarounds.json)
 - [WorkBuddy 娘](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-workbuddy-dual-forms/) 收录魔法书记官和桌面办公搭档两套造型。作者 [Pixiv 图集](https://www.pixiv.net/artworks/152341425)的 13 张 PNG 均与 GitHub 原件逐字节一致。第 1、2 张为标准形态立绘，第 7、8 张为 2280 × 1814 三视图。 [WorkBuddy · PNG](../content/research/2026-12-13/fuh-workbuddy-dual-forms-portraits-and-turnarounds.json) · [Pixiv / GitHub · SHA-256](../content/research/2026-12-13/fuh-workbuddy-pixiv-github-comparison.json)

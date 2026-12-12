@@ -213,3 +213,56 @@ test('the standard Gemma and WorkBuddy portraits match the forms chosen for thei
     }
   }
 });
+
+test('Whale Girl pack retains both Pixiv JPEGs and the two authors’ linked statements', async () => {
+  const id = 'zipzippipe-deepseek';
+  const manifest = await json('public/collected/' + id + '/manifest.json');
+  const zip = await JSZip.loadAsync(await read('public/packs/' + id + '.zip'));
+  const { source } = manifest;
+  const [upstream, adaptation, gallery] = source.evidenceSnapshots;
+  assert.equal(adaptation.originalPublication, upstream.url);
+  assert.equal(adaptation.url, source.rights.evidenceUrl);
+  assert.deepEqual(source.attribution.map(a => a.name), ['上善无形', 'ZipZipPipe']);
+  assert.equal(source.rights.license, 'CC-BY-NC-SA-4.0');
+  assert.equal(source.rights.commercial, false);
+  for (const proof of [upstream, adaptation, gallery]) assert.match(proof.permissionText, /CC BY-NC-SA 4\.0/);
+  assert.match(gallery.permissionText, /deepseek/i);
+  const proof = await read(gallery.comparisonEvidence.path);
+  assert.equal(hash(proof), gallery.comparisonEvidence.sha256);
+  const { originals } = JSON.parse(proof);
+  assert.deepEqual(source.originals.map(x => x.pageNumber), [1, 2]);
+  for (const [i, file] of source.originals.entries()) {
+    assert.equal(file.sourceUrl, originals[i].url);
+    assert.equal(file.sha256, originals[i].sha256);
+    assert.equal(hash(await zip.file(file.id + '/original.jpg').async('nodebuffer')), file.sha256);
+  }
+  for (const e of source.evidence) {
+    assert.equal(hash(await zip.file('evidence/' + e.localPath.split('/').at(-1)).async('nodebuffer')), e.sha256);
+  }
+});
+
+test('ten linked Bilibili portraits and Pixiv pages keep independent file evidence', async () => {
+  const review = await json('content/research/2026-12-13/zipzippipe-updates-ten-paired-portraits.json');
+  const chars = await json('content/characters.json');
+  const {records} = await json('content/resources.json');
+  const gallery = records.find(x => x.url === review.url);
+  const previous = await read(review.previousEvidence.path);
+  assert.equal(hash(previous), review.previousEvidence.sha256);
+  const files = JSON.parse(previous).files;
+  assert.deepEqual(review.matches.map(x => x.pixivPage), [4, 9, 10, 11, 12, 14, 15, 16, 17, 19]);
+  for (const item of review.matches) {
+    const {pixiv, bilibili, pixivPage} = item;
+    assert.equal(files[pixivPage - 1].sourceSha256, pixiv.sha256);
+    assert.notEqual(pixiv.sha256, bilibili.image.sha256);
+    assert.deepEqual([pixiv.width, pixiv.height], [bilibili.image.width, bilibili.image.height]);
+    const source = records.find(x => x.id === item.resource);
+    assert.equal(source.url, bilibili.url);
+    assert.ok(gallery.relations.some(r => r.url === source.url && r.title.includes(item.name)));
+    if (!item.characterId) continue;
+    const character = chars.find(c => c.id === item.characterId);
+    assert.equal(character.originalPublication, source.url);
+    assert.ok(character.observations.some(o => o.url === gallery.url && o.title.includes(pixivPage + ' / 20')));
+    assert.ok(source.relations.some(r => r.url === gallery.url));
+    assert.equal(character.downloadable, false);
+  }
+});

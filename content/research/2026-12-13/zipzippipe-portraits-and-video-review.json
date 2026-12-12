@@ -1,0 +1,102 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "date": "2026-12-13",
+  "portraits": {
+    "path": "content/research/2026-12-13/zipzippipe-deepseek-two-pixiv-portraits.json",
+    "sha256": "785f2b6c2a98fad1d854c5538b5eeab9ab8b5e2d01d650946971a51312480131",
+    "kind": "browser-metadata-extract"
+  },
+  "source": {
+    "path": "content/sources/zipzippipe-deepseek.json",
+    "sha256": "28130667c5cb4aeb64751d9cdf3bdc7ba2b86b5f437a516764ad3f314cb69d22"
+  },
+  "manifest": {
+    "path": "public/collected/zipzippipe-deepseek/manifest.json",
+    "sha256": "5b9a13af05882d5a835b3786673877dbc2671f861393353efd903ca9b694b2bb"
+  },
+  "pack": {
+    "path": "public/packs/zipzippipe-deepseek.zip",
+    "sha256": "9c6e1a87656d8427d6cba69babd7647cf9c56d192b01aac46bdb3b9d17c349d9"
+  },
+  "comparison": {
+    "path": "content/research/2026-12-13/zipzippipe-updates-ten-paired-portraits.json",
+    "sha256": "12ed395c1dfeaad3da4c452749a713138956deb2ee10ee41cb65953bb254bd6d",
+    "kind": "browser-metadata-extract"
+  },
+  "likes": {
+    "path": "content/research/2026-12-13/bilibili-cumulative-likes-december-13-zipzippipe-portraits.json",
+    "sha256": "0cbb212f03f7e9f79685165a5f3af346314e608edc3c77e2c61618bdb703eefa",
+    "kind": "browser-metadata-extract"
+  },
+  "prior": [
+    {
+      "id": "bv1te9xbbers",
+      "bvid": "BV1tE9XBbErS",
+      "previous": {
+        "count": 52940,
+        "observedAt": "2026-12-11T04:23:23.110Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tE9XBbErS",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-recheck.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "99940c1e68d925454c4b02b182767d4593243b1c11e5a5fe35306f83483c0310"
+        }
+      },
+      "descriptionSha256": "27d72b6a990656462ff834a56671ffbcc8ba1b0146d6458620859c3a0796cdb8",
+      "scope": "Whale Girl only. No broader rights inferred from the description."
+    },
+    {
+      "id": "bv1barxbyezz",
+      "bvid": "BV1bARXBYEZz",
+      "previous": {
+        "count": 22428,
+        "observedAt": "2026-12-11T04:26:40.639Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bARXBYEZz",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-recheck.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "99940c1e68d925454c4b02b182767d4593243b1c11e5a5fe35306f83483c0310"
+        }
+      },
+      "descriptionSha256": "b7eff30dae4aea6d79caf5724af895c3ded424ced7fbb4f5a6a23c98eb77d07b",
+      "scope": "Whale Girl only. No broader rights inferred from the description."
+    },
+    {
+      "id": "bv1gdbu6eer9",
+      "bvid": "BV1GDbU6eEr9",
+      "previous": {
+        "count": 48611,
+        "observedAt": "2026-12-11T04:25:32.691Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1GDbU6eEr9",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-recheck.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "99940c1e68d925454c4b02b182767d4593243b1c11e5a5fe35306f83483c0310"
+        }
+      },
+      "descriptionSha256": "ff7080a802103c76c3bb219436613c230138b70a9d9fe552d096f43361f5137c",
+      "scope": "Whale Girl only. No broader rights inferred from the description."
+    },
+    {
+      "id": "bv1pgt36veeg",
+      "bvid": "BV1Pgt36VEeg",
+      "previous": {
+        "count": 11809,
+        "observedAt": "2026-12-11T04:36:13.646Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Pgt36VEeg",
+        "evidence": {
+          "path": "content/research/2026-12-11/bilibili-cumulative-likes-ranks-241-640.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "d6007095976761ddc82cb8e6a2aa64fbc9c485f0a5f412dd60f0beb7ede5e13e"
+        }
+      },
+      "descriptionSha256": "f1e939a706470a38d9b7a24ea4b7945b50c0a0f52b98ea52b3f4377861187e49",
+      "scope": "Whale Girl only. No broader rights inferred from the description."
+    }
+  ],
+  "pending": {
+    "path": "content/research/2026-12-11/bilibili-cumulative-likes-december-11-toy-workshop-and-series.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "8bfcfd45ffea5d8d243067606423d50867e6ec73f5e1809549ab676154d37c80"
+  }
+}

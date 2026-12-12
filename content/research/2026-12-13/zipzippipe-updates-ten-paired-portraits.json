@@ -1,0 +1,497 @@
+{
+  "url": "https://www.pixiv.net/artworks/150718881",
+  "method": "isolated-headless-google-chrome",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-12T17:42:31.563Z",
+  "creator": "ZipZipPipe",
+  "authorId": "18604994",
+  "caption": "再发一批吧，其实还没发完，还有一些，都是AI生成的图片。",
+  "aiType": 2,
+  "metadata": {
+    "url": "https://www.pixiv.net/ajax/illust/150718881",
+    "finalUrl": "https://www.pixiv.net/ajax/illust/150718881",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-12T17:42:31.563Z",
+    "bytes": 29518,
+    "sha256": "b2e95dd76670b2169eb28e04918e7b8e63d6b4a440cc9555f8b737f597e56aa6"
+  },
+  "pages": {
+    "url": "https://www.pixiv.net/ajax/illust/150718881/pages",
+    "finalUrl": "https://www.pixiv.net/ajax/illust/150718881/pages",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-12T17:42:32.065Z",
+    "bytes": 9715,
+    "sha256": "a68cf42508d69b74adfa78ace7ccd85c01869872a3a940adb1c751ec613d1537"
+  },
+  "previousEvidence": {
+    "path": "content/research/2026-11-22/zipzippipe-pixiv-followup-twenty-originals.json",
+    "sha256": "082d191fa4d4b78a8abe307598b24c7e5d4ed2ec5ab1338040077f652b107829",
+    "kind": "browser-metadata-extract"
+  },
+  "gitGroup": {
+    "document": {
+      "url": "https://www.bilibili.com/opus/1237770103999692803",
+      "finalUrl": "https://www.bilibili.com/opus/1237770103999692803",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-12T17:43:12.266Z",
+      "bytes": 25674,
+      "sha256": "f296bfd55981a844aba977993d8769166347075c25cab0538a82b7943e81b036"
+    },
+    "caption": "GitHub，GitLab，Gitee"
+  },
+  "comparison": {
+    "tool": "sharp 0.34.5",
+    "method": "Visual review plus full-resolution RGB comparison after compositing transparency on white in sRGB. Values are per-channel absolute and root mean square differences on a 0–255 scale. No resizing, registration or cropping.",
+    "scope": "The JPEG and PNG files have distinct hashes. Labels follow the Bilibili posts, including the ordered Git group, and are not explicit page labels on Pixiv. Only original publication links are provided. No reuse permission inferred."
+  },
+  "matches": [
+    {
+      "name": "Hunyuan",
+      "pixivPage": 4,
+      "pixiv": {
+        "url": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p3.jpg",
+        "finalUrl": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p3.jpg",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-12T17:42:32.805Z",
+        "bytes": 1777100,
+        "sha256": "795b61234e6b7f6d315aaf784e1cbd97c9d4eb2d572d1dba46d23601f2485679",
+        "width": 1152,
+        "height": 2048
+      },
+      "bilibili": {
+        "url": "https://www.bilibili.com/opus/1242184338245681157",
+        "api": {
+          "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1242184338245681157",
+          "finalUrl": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1242184338245681157",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-12T17:44:23.059Z",
+          "bytes": 6982,
+          "sha256": "4f8bfeff4b6f13a093da5c10bd3d51eca617a01fa8114b900c4feac2859de423"
+        },
+        "artist": "ZipZipPipe",
+        "artistId": "4168597",
+        "posted": "1788056979",
+        "image": {
+          "position": 1,
+          "width": 1152,
+          "height": 2048,
+          "url": "https://i0.hdslb.com/bfs/new_dyn/2006228e1c475336a03096c87285bbba4168597.png",
+          "finalUrl": "https://i0.hdslb.com/bfs/new_dyn/2006228e1c475336a03096c87285bbba4168597.png",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-12T17:44:24.290Z",
+          "bytes": 3150709,
+          "sha256": "57a214f2e04a1c87185607737789c67d4a9687becd4465c66ceea2674e259886"
+        }
+      },
+      "metrics": {
+        "meanAbsoluteDifference": 0.35773,
+        "rootMeanSquareDifference": 0.65786
+      },
+      "resource": "zipzippipe-hunyuan-original",
+      "characterId": "zipzippipe-hunyuan"
+    },
+    {
+      "name": "Jev",
+      "pixivPage": 9,
+      "pixiv": {
+        "url": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p8.jpg",
+        "finalUrl": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p8.jpg",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-12T17:42:35.003Z",
+        "bytes": 1367038,
+        "sha256": "28976cbcc878cd920d83d043468a32e93bdaa38008bb518291bb59b442fdcc25",
+        "width": 1152,
+        "height": 2048
+      },
+      "bilibili": {
+        "url": "https://www.bilibili.com/opus/1253808555541135367",
+        "api": {
+          "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1253808555541135367",
+          "finalUrl": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1253808555541135367",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-12T17:44:24.830Z",
+          "bytes": 6982,
+          "sha256": "14ca7fb0ba60e21f58ddfcdc7ef518c927c6ae22c0af430555dea42578b67936"
+        },
+        "artist": "ZipZipPipe",
+        "artistId": "4168597",
+        "posted": "1790763453",
+        "image": {
+          "position": 1,
+          "width": 1152,
+          "height": 2048,
+          "url": "https://i0.hdslb.com/bfs/new_dyn/9aa79fcb3cb05dfe539373e29a58d8444168597.png",
+          "finalUrl": "https://i0.hdslb.com/bfs/new_dyn/9aa79fcb3cb05dfe539373e29a58d8444168597.png",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-12T17:44:25.512Z",
+          "bytes": 2896150,
+          "sha256": "3eaf540d9b3d2af09779a677696f93f0412ff3d8cab02ae60af17c719974d879"
+        }
+      },
+      "metrics": {
+        "meanAbsoluteDifference": 0.2271,
+        "rootMeanSquareDifference": 0.52609
+      },
+      "resource": "zipzippipe-jev-original",
+      "characterId": "zipzippipe-jev"
+    },
+    {
+      "name": "GitHub",
+      "pixivPage": 10,
+      "pixiv": {
+        "url": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p9.jpg",
+        "finalUrl": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p9.jpg",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-12T17:42:34.747Z",
+        "bytes": 1783905,
+        "sha256": "e5e7b14fef8ceba55e322d7ff294cf608f274870b0348a1de5b45fedb97aa715",
+        "width": 1152,
+        "height": 2048
+      },
+      "bilibili": {
+        "url": "https://www.bilibili.com/opus/1237770103999692803",
+        "api": {
+          "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1237770103999692803",
+          "finalUrl": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1237770103999692803",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-12T17:43:12.752Z",
+          "bytes": 7292,
+          "sha256": "ba8aa84dce4b364b46d71c66a2eead7dd930593c74b9e3d345392129c852cf79"
+        },
+        "artist": "ZipZipPipe",
+        "artistId": "4168597",
+        "posted": "1787029210",
+        "image": {
+          "position": 1,
+          "width": 1152,
+          "height": 2048,
+          "url": "https://i0.hdslb.com/bfs/new_dyn/ded76490ef46b14098bf2720483a2f674168597.png",
+          "finalUrl": "https://i0.hdslb.com/bfs/new_dyn/ded76490ef46b14098bf2720483a2f674168597.png",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-12T17:44:09.154Z",
+          "bytes": 2328798,
+          "sha256": "16dc4b8838956d8fb373beedb1c8fc3ec5c03dddac2a0b7edba339e7dd452dd6"
+        }
+      },
+      "metrics": {
+        "meanAbsoluteDifference": 0.48638,
+        "rootMeanSquareDifference": 0.76955
+      },
+      "resource": "zipzippipe-gitlab-girl-character-art"
+    },
+    {
+      "name": "GitLab",
+      "pixivPage": 11,
+      "pixiv": {
+        "url": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p10.jpg",
+        "finalUrl": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p10.jpg",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-12T17:42:36.117Z",
+        "bytes": 1524739,
+        "sha256": "04dbc3342677f82109c1a7e857d36a1122c048700adffc180d3483be2f9980e1",
+        "width": 1152,
+        "height": 2048
+      },
+      "bilibili": {
+        "url": "https://www.bilibili.com/opus/1237770103999692803",
+        "api": {
+          "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1237770103999692803",
+          "finalUrl": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1237770103999692803",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-12T17:43:12.752Z",
+          "bytes": 7292,
+          "sha256": "ba8aa84dce4b364b46d71c66a2eead7dd930593c74b9e3d345392129c852cf79"
+        },
+        "artist": "ZipZipPipe",
+        "artistId": "4168597",
+        "posted": "1787029210",
+        "image": {
+          "position": 2,
+          "width": 1152,
+          "height": 2048,
+          "url": "https://i0.hdslb.com/bfs/new_dyn/3471cee54c53d93a19a143f986e1312f4168597.png",
+          "finalUrl": "https://i0.hdslb.com/bfs/new_dyn/3471cee54c53d93a19a143f986e1312f4168597.png",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-12T17:44:09.812Z",
+          "bytes": 1615537,
+          "sha256": "756102d8d101cfb4e6ec2952d8921f15e481e8537038bcdf66eb5a4e4f439866"
+        }
+      },
+      "metrics": {
+        "meanAbsoluteDifference": 0.48664,
+        "rootMeanSquareDifference": 0.73419
+      },
+      "resource": "zipzippipe-gitlab-girl-character-art"
+    },
+    {
+      "name": "Hugging Face",
+      "pixivPage": 12,
+      "pixiv": {
+        "url": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p11.jpg",
+        "finalUrl": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p11.jpg",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-12T17:42:35.542Z",
+        "bytes": 1337063,
+        "sha256": "34d36add1d9cd51fd8c3978d14c622268ffb0be3c0a7a0e6a18b16cf14914033",
+        "width": 1152,
+        "height": 2048
+      },
+      "bilibili": {
+        "url": "https://www.bilibili.com/opus/1246404332576833541",
+        "api": {
+          "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1246404332576833541",
+          "finalUrl": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1246404332576833541",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-12T17:44:22.012Z",
+          "bytes": 6982,
+          "sha256": "0d8cd97bce30a5053b1d8af453c709cbee0a12b86df3cd2481ea47c2959d63e7"
+        },
+        "artist": "ZipZipPipe",
+        "artistId": "4168597",
+        "posted": "1789039523",
+        "image": {
+          "position": 1,
+          "width": 1152,
+          "height": 2048,
+          "url": "https://i0.hdslb.com/bfs/new_dyn/4bbbdb46e485457311f827d9912ab7d84168597.png",
+          "finalUrl": "https://i0.hdslb.com/bfs/new_dyn/4bbbdb46e485457311f827d9912ab7d84168597.png",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-12T17:44:22.545Z",
+          "bytes": 2683965,
+          "sha256": "0f848d326d441b9827351c7673a0a2a735234a9bad2237f5362958725f3d7962"
+        }
+      },
+      "metrics": {
+        "meanAbsoluteDifference": 0.21954,
+        "rootMeanSquareDifference": 0.52102
+      },
+      "resource": "zipzippipe-huggingface-original",
+      "characterId": "zipzippipe-huggingface"
+    },
+    {
+      "name": "LobeHub",
+      "pixivPage": 14,
+      "pixiv": {
+        "url": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p13.jpg",
+        "finalUrl": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p13.jpg",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-12T17:42:36.880Z",
+        "bytes": 1086962,
+        "sha256": "22eec6a87cc64dd78003a2db3ed9c0b60ea6c6ed0c6d648038e751d7338c9308",
+        "width": 1152,
+        "height": 2048
+      },
+      "bilibili": {
+        "url": "https://www.bilibili.com/opus/1257825333538717705",
+        "api": {
+          "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1257825333538717705",
+          "finalUrl": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1257825333538717705",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-12T17:44:13.837Z",
+          "bytes": 6983,
+          "sha256": "ace4cd0d5cd49e8c838d6b0c1d4ae5ab33be8b1766e539e2e1be68301623363e"
+        },
+        "artist": "ZipZipPipe",
+        "artistId": "4168597",
+        "posted": "1791698682",
+        "image": {
+          "position": 1,
+          "width": 1152,
+          "height": 2048,
+          "url": "https://i0.hdslb.com/bfs/new_dyn/7d2ce06dfd9e963a4956ed679367e96c4168597.png",
+          "finalUrl": "https://i0.hdslb.com/bfs/new_dyn/7d2ce06dfd9e963a4956ed679367e96c4168597.png",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-12T17:44:15.327Z",
+          "bytes": 2388955,
+          "sha256": "2decd148d7db64957f6ace68bada0be346acf5430554ed43554e39c4c1a28352"
+        }
+      },
+      "metrics": {
+        "meanAbsoluteDifference": 0.18224,
+        "rootMeanSquareDifference": 0.47216
+      },
+      "resource": "zipzippipe-lobehub-original",
+      "characterId": "zipzippipe-lobehub"
+    },
+    {
+      "name": "NovelAI",
+      "pixivPage": 15,
+      "pixiv": {
+        "url": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p14.jpg",
+        "finalUrl": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p14.jpg",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-12T17:42:39.539Z",
+        "bytes": 1895892,
+        "sha256": "a9e920abad173f1a11e98dc0b4ea4c98c2e02493493971694ca18cc019a86cfb",
+        "width": 1152,
+        "height": 2048
+      },
+      "bilibili": {
+        "url": "https://www.bilibili.com/opus/1243825685770797113",
+        "api": {
+          "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1243825685770797113",
+          "finalUrl": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1243825685770797113",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-12T17:44:19.751Z",
+          "bytes": 6982,
+          "sha256": "6cc8ea1e785a107da3416dcc85b8c573eef5423ae7296574355c62487b0b0937"
+        },
+        "artist": "ZipZipPipe",
+        "artistId": "4168597",
+        "posted": "1788439135",
+        "image": {
+          "position": 1,
+          "width": 1152,
+          "height": 2048,
+          "url": "https://i0.hdslb.com/bfs/new_dyn/c05af80bf59d4dcd075be5fe9bf095f74168597.png",
+          "finalUrl": "https://i0.hdslb.com/bfs/new_dyn/c05af80bf59d4dcd075be5fe9bf095f74168597.png",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-12T17:44:20.497Z",
+          "bytes": 2564766,
+          "sha256": "dc6d6f0b4ec0061998cd804f6866322d164e2b744841115c36310f368ed0be6d"
+        }
+      },
+      "metrics": {
+        "meanAbsoluteDifference": 0.28596,
+        "rootMeanSquareDifference": 0.59384
+      },
+      "resource": "zipzippipe-novelai-original",
+      "characterId": "zipzippipe-novelai"
+    },
+    {
+      "name": "ZCode",
+      "pixivPage": 16,
+      "pixiv": {
+        "url": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p15.jpg",
+        "finalUrl": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p15.jpg",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-12T17:42:38.237Z",
+        "bytes": 1593074,
+        "sha256": "f0b044ab0c790b61539e648c9972b4e3a3176a33cd9ad457f7832a50ffe3d2bb",
+        "width": 1152,
+        "height": 2048
+      },
+      "bilibili": {
+        "url": "https://www.bilibili.com/opus/1240327263126290448",
+        "api": {
+          "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1240327263126290448",
+          "finalUrl": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1240327263126290448",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-12T17:44:21.052Z",
+          "bytes": 6984,
+          "sha256": "bd8b82c5921282d85032b2a56117229190d8025926af156214484b2e4c33f6c3"
+        },
+        "artist": "ZipZipPipe",
+        "artistId": "4168597",
+        "posted": "1787624595",
+        "image": {
+          "position": 1,
+          "width": 1152,
+          "height": 2048,
+          "url": "https://i0.hdslb.com/bfs/new_dyn/67c7470246033263aa54d3ea640212e74168597.png",
+          "finalUrl": "https://i0.hdslb.com/bfs/new_dyn/67c7470246033263aa54d3ea640212e74168597.png",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-12T17:44:21.518Z",
+          "bytes": 1925627,
+          "sha256": "405cd1a582834013d3657bd977733678e5b2a4803b5725354db4c9af56bc5550"
+        }
+      },
+      "metrics": {
+        "meanAbsoluteDifference": 0.49892,
+        "rootMeanSquareDifference": 0.75934
+      },
+      "resource": "zipzippipe-zcode-original",
+      "characterId": "zipzippipe-zcode"
+    },
+    {
+      "name": "Ascend",
+      "pixivPage": 17,
+      "pixiv": {
+        "url": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p16.jpg",
+        "finalUrl": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p16.jpg",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-12T17:42:42.037Z",
+        "bytes": 1256323,
+        "sha256": "4405575e9f1af70039dcfb23f9da80dfcf74e913b43f226d0fc4160f5a88811b",
+        "width": 1152,
+        "height": 2048
+      },
+      "bilibili": {
+        "url": "https://www.bilibili.com/opus/1254840996970102805",
+        "api": {
+          "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1254840996970102805",
+          "finalUrl": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1254840996970102805",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-12T17:44:18.101Z",
+          "bytes": 6982,
+          "sha256": "d466d4478dc812d89a6c5e8d8f6795fab31667eff51d9eb31deed11a6efb6cd2"
+        },
+        "artist": "ZipZipPipe",
+        "artistId": "4168597",
+        "posted": "1791003837",
+        "image": {
+          "position": 1,
+          "width": 1152,
+          "height": 2048,
+          "url": "https://i0.hdslb.com/bfs/new_dyn/99c25a09188e27100933426d22437ffd4168597.png",
+          "finalUrl": "https://i0.hdslb.com/bfs/new_dyn/99c25a09188e27100933426d22437ffd4168597.png",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-12T17:44:19.234Z",
+          "bytes": 2858327,
+          "sha256": "86cdc01c94b33940112dfce3f6149875458ba1f0743f37ec4e3e9b431cb43196"
+        }
+      },
+      "metrics": {
+        "meanAbsoluteDifference": 0.20098,
+        "rootMeanSquareDifference": 0.49611
+      },
+      "resource": "zipzippipe-ascend-original",
+      "characterId": "zipzippipe-ascend"
+    },
+    {
+      "name": "StepFun",
+      "pixivPage": 19,
+      "pixiv": {
+        "url": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p18.jpg",
+        "finalUrl": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p18.jpg",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-12T17:42:43.354Z",
+        "bytes": 1367710,
+        "sha256": "d56023c4dea62f5c23932ae98fb962280eb71d276b3da6f14f0172d200f9e4d0",
+        "width": 1152,
+        "height": 2048
+      },
+      "bilibili": {
+        "url": "https://www.bilibili.com/opus/1257516954839678982",
+        "api": {
+          "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1257516954839678982",
+          "finalUrl": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1257516954839678982",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-12T17:44:11.770Z",
+          "bytes": 6982,
+          "sha256": "05a46bf1b712d2c791aa202aefd36f2a22c38cf864c1f7e162814d7848b5986b"
+        },
+        "artist": "ZipZipPipe",
+        "artistId": "4168597",
+        "posted": "1791626882",
+        "image": {
+          "position": 1,
+          "width": 1152,
+          "height": 2048,
+          "url": "https://i0.hdslb.com/bfs/new_dyn/c0922a3ee6a084bd9563e02a6fcac34b4168597.png",
+          "finalUrl": "https://i0.hdslb.com/bfs/new_dyn/c0922a3ee6a084bd9563e02a6fcac34b4168597.png",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-12T17:44:13.154Z",
+          "bytes": 3143457,
+          "sha256": "0453c1fa600fc6e6b85a7cf4f1e77e5c22d958c233c4c98f9487d7ac6f7dd8c0"
+        }
+      },
+      "metrics": {
+        "meanAbsoluteDifference": 0.20649,
+        "rootMeanSquareDifference": 1.35697
+      },
+      "resource": "zipzippipe-stepfun-original",
+      "characterId": "zipzippipe-stepfun"
+    }
+  ]
+}
