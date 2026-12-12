@@ -6,10 +6,12 @@
 
 目标：先为索引内每个 AI 收集一张可展示、可溯源的已有形象，再扩充表情与素材。本站默认展示不表示官方、唯一或社区公认版本。
 
-**2026-12-12 · 50 个 AI 家族中，27 个已有可展示与下载的代表形象，23 个仍在核对。** [实时覆盖表](https://selinlee.github.io/ai-moe-atlas/zh/models/)
+**2026-12-13 · 50 个 AI 家族中，28 个已有可展示与下载的代表形象，22 个仍在核对。** [实时覆盖表](https://selinlee.github.io/ai-moe-atlas/zh/models/)
 
+- [Perplexity 娘](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-perplexity/)腰间挂着罗盘和提灯。素材包收录 ZipZipPipe《AI娘化》第 17 张原始 JPEG（941 × 1672），使用时须署名，仅供非商业使用。 [JPEG · SHA-256](../content/research/2026-12-13/zipzippipe-perplexity-pixiv-page-17.json)
+- 对照作者合照，《一些更新》第 2、3、7 张分别与 OpenCode、Antigravity、Kiro 造型吻合。作者未逐张标名，仅保留原作链接。继续查找 Cursor 单人立绘及逐图使用条件。 [Pixiv · 2 / 3 / 7](../content/research/2026-12-13/zipzippipe-coding-tools-portrait-comparison.json)
 - [LongCat](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-longcat/) 和 [StepFun](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-stepfun-dual-forms/) 均采用甶丶的科技版。每套有两张 1344 × 1792 立绘和两张三视图。StepFun 的[早期方灯版](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-stepfun/)单独保留。 [LongCat PNG](../content/research/2026-12-12/fuh-longcat-portraits-and-turnarounds.json) · [StepFun PNG](../content/research/2026-12-12/fuh-stepfun-dual-forms-portraits-and-turnarounds.json)
-- [腾讯混元](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-hunyuan-dual-forms/)、[蚂蚁百灵](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-ant-ling-dual-forms/)、[云知声 U2-Flash](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-unisound-dual-forms/) 各补齐两张三视图。打开角色页，可对照两套服装的正面、侧面和背面，查看作者的细节标注。 三套素材包各保留两张立绘，新增两张三视图。下一批优先核对 Kiro、Cursor 和 Antigravity 的独立立绘与逐图授权。 [腾讯混元 PNG](../content/research/2026-12-12/fuh-hunyuan-dual-forms-turnarounds.json) · [蚂蚁百灵 PNG](../content/research/2026-12-12/fuh-ant-ling-dual-forms-turnarounds.json) · [云知声 U2-Flash PNG](../content/research/2026-12-12/fuh-unisound-dual-forms-turnarounds.json)
+- [腾讯混元](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-hunyuan-dual-forms/)、[蚂蚁百灵](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-ant-ling-dual-forms/)、[云知声 U2-Flash](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-unisound-dual-forms/) 各补齐两张三视图。打开角色页，可对照两套服装的正面、侧面和背面，查看作者的细节标注。 三套素材包各保留两张立绘，新增两张三视图。 [腾讯混元 PNG](../content/research/2026-12-12/fuh-hunyuan-dual-forms-turnarounds.json) · [蚂蚁百灵 PNG](../content/research/2026-12-12/fuh-ant-ling-dual-forms-turnarounds.json) · [云知声 U2-Flash PNG](../content/research/2026-12-12/fuh-unisound-dual-forms-turnarounds.json)
 - [MOSS 娘](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-moss/) 采用甶丶发布的科技版。素材包含两张 1728 × 2592 立绘和两张 3520 × 3390 三视图。[逐图授权与出处核对](../content/research/2026-12-12/fuh-moss-portraits-and-turnarounds.json)
 - [Muse · 咩咩](https://selinlee.github.io/ai-moe-atlas/zh/characters/mk21-muse-miemie/) 采用 MK-21 与咩咩 (Muse) 的 CC BY 4.0 版本。Live2D 底图是未绑定的静态 PNG。[识知不失智版](https://selinlee.github.io/ai-moe-atlas/zh/characters/shizhi-muse/) 保留为独立候选。
 

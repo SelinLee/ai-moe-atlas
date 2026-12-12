@@ -42,7 +42,7 @@
 [人是猫 · 大肥鱼翻唱](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [我的悲伤是水做的 · 白龙娘重绘](https://www.bilibili.com/video/BV14Cnu64ErL/) · [DeepSeek 与 GPT · 催眠师](https://www.bilibili.com/video/BV1a84G6sEu6/)
 
 <!-- category-picks:stickers -->
-**[🗨️ 表情包与反应图](#stickers)** · 16 条记录\
+**[🗨️ 表情包与反应图](#stickers)** · 18 条记录\
 [雾雪 · 大肥鱼与 GPT 娘表情包原发布](https://www.bilibili.com/video/BV13xnt6QE6s/) · [Gemini 猫娘 · 表情包与无猫耳差分](https://www.bilibili.com/opus/1264669110489317411) · [GPT 娘 · QQ 机器人表情](https://www.bilibili.com/video/BV1PCJy6nEm3/)
 
 <!-- category-picks:rigs -->
@@ -62,7 +62,7 @@
 [dsh-TUI · Deepy 像素鲸鱼](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D 编程桌宠](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Kimi 娘 · Windows 任务提醒桌宠](https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md)
 
 <!-- category-picks:sources -->
-**[📚 作者作品与出处](#sources)** · 416 条来源\
+**[📚 作者作品与出处](#sources)** · 418 条来源\
 [上善无形 · 鲸鱼娘原作](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini 家族合照](https://www.bilibili.com/opus/1273349110528737288) · [カワムラ · ヨシコ出图对照](https://note.com/chatgpt_ysd/n/n8f944ccfc36e)
 
 <a id="references"></a>
@@ -77,7 +77,9 @@ SelinLee 基于社区已有角色形象，用 AI 制作三视图、参考图、�
 
 ### 🎨 角色图鉴
 
-甶丶的 [LongCat](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-longcat/) 和 [StepFun](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-stepfun-dual-forms/) 各有奇幻、科技两套立绘和三视图。8 张原图均保留作者水印，采用 CC BY-NC-SA 4.0。已有 [27 / 50](https://selinlee.github.io/ai-moe-atlas/zh/models/) 个 AI 家族可查看并下载代表形象。
+[Perplexity 娘](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-perplexity/)腰间挂着罗盘和提灯。素材包收录 ZipZipPipe《AI娘化》第 17 张原始 JPEG（941 × 1672），使用时须署名，仅供非商业使用。
+
+甶丶的 [LongCat](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-longcat/) 和 [StepFun](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-stepfun-dual-forms/) 各有奇幻、科技两套立绘和三视图。8 张原图均保留作者水印，采用 CC BY-NC-SA 4.0。已有 [28 / 50](https://selinlee.github.io/ai-moe-atlas/zh/models/) 个 AI 家族可查看并下载代表形象。
 
 [腾讯混元](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-hunyuan-dual-forms/)、[蚂蚁百灵](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-ant-ling-dual-forms/)、[云知声 U2-Flash](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-unisound-dual-forms/) 各补齐两张三视图。打开角色页，可对照两套服装的正面、侧面和背面，查看作者的细节标注。
 
@@ -293,6 +295,8 @@ Apple Music 曲目现在可从歌曲条目打开对应单曲或专辑的发行�
 <a id="stickers"></a>
 
 ### 🗨️ 表情包与反应图
+
+看看 ZipZipPipe 的 [20 张鲸鱼娘表情](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#zipzippipe-deepseek-stickers)，或按心情挑选 agy-meme 的 [48 张 Gemini 猫娘无字贴纸](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#agy-meme-gemini-neko)。两套均提供原发布链接。
 
 Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀与北宅 · EmoteLab 大肥鱼表情](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#achong-fat-fish-emotelab-workshop)
 

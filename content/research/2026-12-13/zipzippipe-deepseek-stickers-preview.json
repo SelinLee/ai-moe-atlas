@@ -1,0 +1,55 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "scope": "Verified the Pixiv Open Graph JPEG and download filename in Chrome. The gallery originals remain separate.",
+  "sources": [
+    {
+      "id": "zipzippipe-deepseek-stickers",
+      "publication": "https://www.pixiv.net/artworks/148349094",
+      "publisher": "ZipZipPipe",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-13/zipzippipe-deepseek-stickers.json",
+        "sha256": "866b776bbfc55b82a5cce0352b800bdc17d93b21bec227407fa6b5eb978391af",
+        "kind": "browser-metadata-extract"
+      },
+      "kind": "pixiv-publisher-preview",
+      "sourceUrl": "https://www.pixiv.net/artworks/148349094",
+      "sourceRole": "source-publication",
+      "document": {
+        "url": "https://www.pixiv.net/artworks/148349094",
+        "observedAt": "2026-12-12T16:20:15.501Z",
+        "sha256": "7ffef2a33cef7960385c5fe32f3b52752c6ffedb6450588bc1fe3765f8d90606",
+        "title": "#deepseek 一些deepseek的表情包 - ZipZipPipeのイラスト - pixiv",
+        "openGraphImage": "https://embed.pixiv.net/artwork.php?illust_id=148349094&mdate=1786544435",
+        "httpStatus": 200
+      },
+      "image": {
+        "url": "https://embed.pixiv.net/artwork.php?illust_id=148349094&mdate=1786544435",
+        "status": 200,
+        "mime": "image/jpeg",
+        "contentDisposition": "attachment; filename=\"148349094.jpg\"; filename*=UTF-8''148349094.jpg",
+        "sha256": "903cdd0c55c064133896bbfc51808deede1cc1355e46fbe457778bdad9d6855a",
+        "bytes": 99016,
+        "observedAt": "2026-12-12T16:20:17.763Z",
+        "width": 1200,
+        "height": 630,
+        "format": "jpeg",
+        "httpStatus": 200
+      },
+      "originalAccess": {
+        "status": 403,
+        "finalUrl": "https://i.pximg.net/img-original/img/2026/08/12/23/20/35/148349094_p0.jpg",
+        "httpType": "text/html",
+        "sha256": "25fb23868ebf48348f9e438e00cb9b9d9b3a054f32482a781c762cc4f9cc6393",
+        "bytes": 548,
+        "observedAt": "2026-12-12T16:29:19.429Z"
+      },
+      "downloadCheck": {
+        "id": "zipzippipe-deepseek-stickers",
+        "url": "https://embed.pixiv.net/artwork.php?illust_id=148349094&mdate=1786544435",
+        "filename": "148349094.jpg",
+        "sha256": "903cdd0c55c064133896bbfc51808deede1cc1355e46fbe457778bdad9d6855a",
+        "checkedAt": "2026-12-12T16:29:23.090Z"
+      }
+    }
+  ]
+}

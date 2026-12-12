@@ -42,7 +42,7 @@
 [人は猫 · 大肥魚カバー](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [我的悲伤是水做的 · 白竜娘の描き直し](https://www.bilibili.com/video/BV14Cnu64ErL/) · [DeepSeek と GPT · メズマライザー](https://www.bilibili.com/video/BV1a84G6sEu6/)
 
 <!-- category-picks:stickers -->
-**[🗨️ スタンプとリアクション画像](#stickers)** · 16 件\
+**[🗨️ スタンプとリアクション画像](#stickers)** · 18 件\
 [雾雪 · 大きな魚と GPT 娘スタンプの作者投稿](https://www.bilibili.com/video/BV13xnt6QE6s/) · [Gemini 猫娘 · 表情スタンプと猫耳なし差分](https://www.bilibili.com/opus/1264669110489317411) · [GPT 娘 · QQ ボット用スタンプ](https://www.bilibili.com/video/BV1PCJy6nEm3/)
 
 <!-- category-picks:rigs -->
@@ -62,7 +62,7 @@
 [dsh-TUI · ピクセルクジラ Deepy](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D コーディングペット](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Kimi 娘 · Windows タスク通知ペット](https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md)
 
 <!-- category-picks:sources -->
-**[📚 作者の作品と出典](#sources)** · 416 件\
+**[📚 作者の作品と出典](#sources)** · 418 件\
 [上善无形 · クジラ娘の原作](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini ファミリー集合絵](https://www.bilibili.com/opus/1273349110528737288) · [カワムラ · ヨシコの描き比べ](https://note.com/chatgpt_ysd/n/n8f944ccfc36e)
 
 <a id="references"></a>
@@ -77,7 +77,9 @@ SelinLee がコミュニティのキャラクターを基に、AI で三面図�
 
 ### 🎨 キャラクター図鑑
 
-甶丶の [LongCat](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-longcat/) と [StepFun](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-stepfun-dual-forms/) は、それぞれ幻想版と科学版の立ち絵・三面図を収録。原画8点は作者の透かしを保持し、CC BY-NC-SA 4.0 で配布しています。代表画像を閲覧・ダウンロードできる AI は [27 / 50](https://selinlee.github.io/ai-moe-atlas/ja/models/) 組です。
+[Perplexity 娘](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-perplexity/)は腰に方位磁針とランタンを下げています。素材集には ZipZipPipe の『AI娘化』17枚目の原寸 JPEG（941 × 1672）を収録。作者名を明記し、非商用でご利用ください。
+
+甶丶の [LongCat](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-longcat/) と [StepFun](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-stepfun-dual-forms/) は、それぞれ幻想版と科学版の立ち絵・三面図を収録。原画8点は作者の透かしを保持し、CC BY-NC-SA 4.0 で配布しています。代表画像を閲覧・ダウンロードできる AI は [28 / 50](https://selinlee.github.io/ai-moe-atlas/ja/models/) 組です。
 
 [騰訊混元](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-hunyuan-dual-forms/)、[アント百霊](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-ant-ling-dual-forms/)、[雲知声 U2-Flash](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-unisound-dual-forms/) に三面図を各2点追加しました。キャラクターページで2種類の衣装の正面・側面・背面と作者の注釈を見比べられます。
 
@@ -293,6 +295,8 @@ Kimi 娘のオリジナルロック MV を追加。「雨愛」のクジラ版�
 <a id="stickers"></a>
 
 ### 🗨️ スタンプとリアクション画像
+
+ZipZipPipe の[クジラ娘の表情集20枚](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#zipzippipe-deepseek-stickers)と、agy-meme の[Gemini 猫娘の文字なしスタンプ48枚](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#agy-meme-gemini-neko)を掲載。どちらも原公開先へリンクしています。
 
 Steam ワークショップの項目に、阿翀与北宅-が公開したカバー画像を追加しました。 [阿翀と北宅 · EmoteLab 大きな魚スタンプ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#achong-fat-fish-emotelab-workshop)
 

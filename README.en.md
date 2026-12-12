@@ -42,7 +42,7 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [Humans Are Cats · Fat Fish cover](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [My Sorrow Is Made of Water · White Dragon Girl redraw](https://www.bilibili.com/video/BV14Cnu64ErL/) · [DeepSeek and GPT · Mesmerizer](https://www.bilibili.com/video/BV1a84G6sEu6/)
 
 <!-- category-picks:stickers -->
-**[🗨️ Stickers & reaction images](#stickers)** · 16 entries\
+**[🗨️ Stickers & reaction images](#stickers)** · 18 entries\
 [雾雪 · original Fat Fish and GPT-girl sticker publication](https://www.bilibili.com/video/BV13xnt6QE6s/) · [Gemini Cat Girl · Reactions and Earless Variants](https://www.bilibili.com/opus/1264669110489317411) · [GPT Girl · QQ Bot Stickers](https://www.bilibili.com/video/BV1PCJy6nEm3/)
 
 <!-- category-picks:rigs -->
@@ -62,7 +62,7 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [dsh-TUI · Deepy the Pixel Whale](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D coding companion](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Kimi Girl · Windows Task Companion](https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md)
 
 <!-- category-picks:sources -->
-**[📚 Creator works & sources](#sources)** · 416 sources\
+**[📚 Creator works & sources](#sources)** · 418 sources\
 [Shangshan · Whale Girl original](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini family illustration](https://www.bilibili.com/opus/1273349110528737288) · [Kawamura · Drawing Yoshiko](https://note.com/chatgpt_ysd/n/n8f944ccfc36e)
 
 <a id="references"></a>
@@ -77,7 +77,9 @@ SelinLee used AI to make turnarounds, character sheets, doodle avatars and emote
 
 ### 🎨 Character atlas
 
-Explore the fantasy and technology designs for [LongCat](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-longcat/) and [StepFun](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-stepfun-dual-forms/) by 甶丶. Each has two portraits and two turnarounds. All eight PNGs retain the artist’s watermark and use CC BY-NC-SA 4.0. Representative artwork is available for [27 / 50](https://selinlee.github.io/ai-moe-atlas/en/models/) AI families.
+[Perplexity Girl](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-perplexity/) carries a compass and a lantern at her waist. The pack contains the original 941 × 1672 JPEG from page 17 of ZipZipPipe’s AI Girls. Credit the artist and use the portrait noncommercially.
+
+Explore the fantasy and technology designs for [LongCat](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-longcat/) and [StepFun](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-stepfun-dual-forms/) by 甶丶. Each has two portraits and two turnarounds. All eight PNGs retain the artist’s watermark and use CC BY-NC-SA 4.0. Representative artwork is available for [28 / 50](https://selinlee.github.io/ai-moe-atlas/en/models/) AI families.
 
 [Hunyuan](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-hunyuan-dual-forms/), [Ant Ling](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-ant-ling-dual-forms/) and [Unisound U2-Flash](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-unisound-dual-forms/) each have two new turnarounds. Compare the front, side and back of both outfits and see the artist’s detail notes on each character page.
 
@@ -293,6 +295,8 @@ Eleven tracks join the directory, including Fat Fish’s You There?, Claude Girl
 <a id="stickers"></a>
 
 ### 🗨️ Stickers & reaction images
+
+Browse [20 Whale Girl reactions by ZipZipPipe](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#zipzippipe-deepseek-stickers) or pick from [48 wordless Gemini Cat Girl stickers in agy-meme](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#agy-meme-gemini-neko). Both entries link to the original releases.
 
 The Steam Workshop entry links to the cover published by 阿翀与北宅-. [Achong · EmoteLab Fat Fish Emotes](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#achong-fat-fish-emotelab-workshop)
 

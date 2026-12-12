@@ -104,3 +104,75 @@ test('failures affect only retry timing and a later success clears the failure',
   for (const item of items) item.likes.observedAt = now;
   assert.equal(planLikeRefresh(items, archives, { now }).dueCount, 0);
 });
+
+test('Perplexity uses the credited Pixiv JPEG and keeps the larger Bilibili PNG separate', async () => {
+  const id = 'zipzippipe-perplexity';
+  const zip = await JSZip.loadAsync(await read('public/packs/' + id + '.zip'));
+  const { source } = JSON.parse(await zip.file('manifest.json').async('string'));
+  const statement = source.evidenceSnapshots[0];
+  const proof = await read(statement.comparisonEvidence.path);
+  assert.equal(hash(proof), statement.comparisonEvidence.sha256);
+  const { pixiv, comparison, previousEvidence } = JSON.parse(proof);
+  for (const e of previousEvidence) assert.equal(hash(await read(e.path)), e.sha256);
+  assert.equal(statement.selectedPage, 17);
+  assert.equal(source.rights.license, 'LicenseRef-ZipZipPipe-NC');
+  assert.equal(source.rights.commercial, false);
+  assert.equal(source.rights.modify, false);
+  assert.equal(source.originals.length, 1);
+  assert.equal(source.originals[0].sourceUrl, pixiv.original.url);
+  const jpeg = await zip.file('portrait/original.jpg').async('nodebuffer');
+  assert.equal(hash(jpeg), pixiv.original.sourceSha256);
+  assert.equal(hash(jpeg), (await json(previousEvidence[0].path)).files[16].sourceSha256);
+  assert.equal(comparison.sourceSha256, (await json(previousEvidence[1].path)).original.sourceSha256);
+  assert.notEqual(hash(jpeg), comparison.sourceSha256);
+  assert.equal(zip.file('portrait/original.png'), null);
+});
+
+test('the coding-tool comparison distinguishes visual matches from creator labels', async () => {
+  const proof = await json('content/research/2026-12-13/zipzippipe-coding-tools-portrait-comparison.json');
+  const chars = await json('content/characters.json');
+  for (const e of proof.previousEvidence) assert.equal(hash(await read(e.path)), e.sha256);
+  const gallery = await json(proof.previousEvidence[1].path);
+  for (const [entity, position] of [['opencode', 2], ['antigravity', 3], ['kiro', 7], ['cursor', null]]) {
+    const c = chars.find(v => v.id === 'zipzippipe-' + entity);
+    const file = proof.files.find(v => v.entity === entity);
+    if (position === null) {
+      assert.equal(file, undefined);
+      assert.ok(!c.observations?.some(v => v.url === proof.url));
+    } else {
+      assert.equal(file.position, position);
+      assert.equal(file.sourceSha256, gallery.files[position - 1].sourceSha256);
+      assert.ok(c.observations.some(v => v.url === proof.url && v.title.includes(position + ' / 20')));
+    }
+    assert.equal(c.downloadable, false);
+    assert.equal(c.preview, null);
+  }
+});
+
+test('sticker sources retain every file hash and link back to their publishers', async () => {
+  const { records } = await json('content/resources.json');
+  const { stickers } = await json('content/resource-collections.json');
+  for (const [id, name, count] of [['zipzippipe-deepseek-stickers', 'DeepSeek', 20], ['agy-meme-gemini-neko', 'Gemini', 48]]) {
+    const record = records.find(v => v.id === id);
+    assert.deepEqual(stickers.find(v => v.id === id).characters, [name]);
+    assert.equal(record.usage, 'source-only');
+    assert.equal(record.downloadable, false);
+    const proof = await json(record.evidence.path);
+    assert.equal(proof.url, record.url);
+    assert.equal(proof.files.length, count);
+    assert.equal(new Set(proof.files.map(f => f.sourceSha256)).size, count);
+    for (const [i, file] of proof.files.entries()) {
+      assert.equal(file.position, i + 1);
+      assert.equal(file.httpStatus, 200);
+      assert.match(file.sourceSha256, /^[a-f0-9]{64}$/);
+      if (name === 'Gemini') {
+        assert.ok(file.rawUrl.includes('/' + proof.commit + '/'));
+        assert.ok(file.sourceSha256.startsWith(file.fileHash));
+        assert.match(file.gitBlobSha, /^[a-f0-9]{40}$/);
+        assert.equal(file.alpha, true);
+      } else {
+        assert.ok(file.url.endsWith('/148349094_p' + i + '.jpg'));
+      }
+    }
+  }
+});

@@ -2082,15 +2082,29 @@
     "downloadable": false,
     "bg": "#e9e5ee",
     "color": "#343444",
-    "verifiedAt": "2026-11-21",
+    "verifiedAt": "2026-12-13",
     "origin": "web-collected",
     "preview": null,
     "assets": [],
     "provenanceNote": {
-      "zh": "原帖第 9 张 PNG 已核对 SHA-256。逐件展示、转载和改编条件待核，词条提供作者原帖。",
-      "en": "The ninth source PNG was checked by SHA-256. Artwork-specific display, redistribution and adaptation terms remain open. The entry links to the creator’s post.",
-      "ja": "原投稿の9枚目の PNG を SHA-256 で照合。表示・転載・改変の画像別条件は確認待ちで、作者の原投稿を掲載。"
-    }
+      "zh": "作者原帖第 9 张 PNG 已核对哈希。《一些更新》第 2 张与作者点名的合照角色造型吻合。页码对应依据画面对照，作者未逐页标名。使用条件待核，仅链接原作。",
+      "en": "The PNG in image 9 of the original post was verified by hash. Image 2 in Some Updates visually matches the character named in the group portrait. The artist did not label each page. Links only while reuse terms remain unconfirmed.",
+      "ja": "原投稿9枚目の PNG はハッシュ照合済みです。『一些更新』の2枚目は、作者が集合絵で名前を示したキャラクターと外見が一致します。ページの特定は画像の照合によるもので、作者による個別の表記はありません。利用条件は未確認のため原作リンクのみです。"
+    },
+    "observations": [
+      {
+        "url": "https://www.pixiv.net/artworks/150718881",
+        "title": "一些更新 · 2 / 20",
+        "publisher": "ZipZipPipe",
+        "reviewedAt": "2026-12-13"
+      },
+      {
+        "url": "https://www.bilibili.com/opus/1233310497725481001",
+        "title": "OpenCode · Kiro · Cursor · Antigravity",
+        "publisher": "ZipZipPipe",
+        "reviewedAt": "2026-12-13"
+      }
+    ]
   },
   {
     "id": "fuh-mimo",
@@ -4092,7 +4106,7 @@
   {
     "id": "zipzippipe-perplexity",
     "entity": "perplexity",
-    "kind": "reference",
+    "kind": "collected",
     "style": "anime",
     "official": false,
     "name": {
@@ -4101,14 +4115,14 @@
       "ja": "Perplexity 娘 · ZipZipPipe"
     },
     "description": {
-      "zh": "蓝色大肥鱼档案标为 Perplexity 的青绿长袍立绘。与 ZipZipPipe 原动态第 6 张逐字节一致。",
-      "en": "The Blue Fat Fish archive labels the teal-robed portrait Perplexity. It matches image six in ZipZipPipe’s original Bilibili post byte for byte.",
-      "ja": "藍色大肥魚のアーカイブで Perplexity とされる青緑の衣装の立ち絵。ZipZipPipe の原投稿6枚目とバイト単位で一致。"
+      "zh": "ZipZipPipe《AI娘化》第 17 张。戴圆框眼镜的 Perplexity 娘手持几何纹长杖，腰间挂着罗盘和提灯。",
+      "en": "In image 17 of ZipZipPipe’s AI Girls, Perplexity wears round glasses and carries a geometric staff, a compass and a lantern.",
+      "ja": "ZipZipPipe の『AI娘化』17枚目。丸眼鏡の Perplexity 娘は幾何学模様の杖を手にし、腰に方位磁針とランタンを下げています。"
     },
     "story": {
-      "zh": "已保留原帖 PNG 与固定档案的共同哈希。原帖为多角色图集，角色名由对应档案标注。",
-      "en": "The exact PNG hash links the pinned archive and original post. The corresponding archive entry names the character in the multi-character gallery.",
-      "ja": "原投稿の PNG と固定版のハッシュを記録。複数キャラクターの作品集のうち、名前は対応するアーカイブの項目で確認。"
+      "zh": "蓝色大肥鱼档案把这幅立绘标为 Perplexity。档案 PNG 与作者 B 站动态第 6 张逐字节一致。Pixiv 版的 P 字发夹、长杖、袍角纹样和姿势与之吻合。",
+      "en": "The Blue Fat Fish archive identifies this portrait as Perplexity. Its PNG matches the sixth image in the creator’s Bilibili post byte for byte. The P hair clip, staff, robe trim and pose also match the Pixiv version.",
+      "ja": "藍色大肥魚のアーカイブでは Perplexity と記載されています。保存された PNG は作者の Bilibili 投稿6枚目とバイト単位で一致します。Pixiv 版も P の髪留め、杖、裾の模様、ポーズが共通しています。"
     },
     "features": {
       "zh": "青绿色长袍、圆框眼镜、罗盘和黄铜提灯。",
@@ -4116,34 +4130,57 @@
       "ja": "青緑色のローブ、丸眼鏡、方位磁針と真ちゅうのランタン。"
     },
     "author": "ZipZipPipe",
-    "authorUrl": "https://space.bilibili.com/4168597",
-    "source": "https://www.bilibili.com/opus/1236803362705375305",
-    "sourceTitle": "AI娘第二批",
-    "originalPublication": "https://www.bilibili.com/opus/1236803362705375305",
+    "authorUrl": "https://www.pixiv.net/users/18604994",
+    "source": "https://www.pixiv.net/artworks/148186519",
+    "sourceTitle": "AI娘化",
+    "originalPublication": "https://www.pixiv.net/artworks/148186519",
     "sourceStatus": "creator-published",
     "attribution": [
       {
         "name": "ZipZipPipe",
-        "url": "https://space.bilibili.com/4168597",
+        "url": "https://www.pixiv.net/users/18604994",
         "role": "original-character",
-        "publication": "https://www.bilibili.com/opus/1236803362705375305"
+        "publication": "https://www.pixiv.net/artworks/148186519"
       }
     ],
-    "method": "not-disclosed",
-    "license": "source-only",
-    "licenseUrl": "https://www.bilibili.com/opus/1236803362705375305",
-    "downloadable": false,
+    "method": "ai-generated",
+    "license": "LicenseRef-ZipZipPipe-NC",
+    "licenseUrl": "https://www.pixiv.net/artworks/148186519",
+    "downloadable": true,
     "bg": "#e7f1ef",
     "color": "#416960",
-    "verifiedAt": "2026-11-23",
+    "verifiedAt": "2026-12-13",
     "origin": "web-collected",
-    "preview": null,
-    "assets": [],
+    "preview": "collected/zipzippipe-perplexity/portrait/preview.webp",
+    "assets": [
+      {
+        "id": "portrait",
+        "label": {
+          "zh": "作者发布的完整立绘",
+          "en": "Creator-published full portrait",
+          "ja": "作者公開の全身立ち絵"
+        }
+      }
+    ],
     "provenanceNote": {
-      "zh": "作者原帖公开了立绘。逐件的转载与改编使用条件待核。",
-      "en": "The creator published the portrait. Artwork-specific republication and adaptation terms await verification.",
-      "ja": "作者が立ち絵を公開。画像ごとの転載・改変条件は確認待ち。"
-    }
+      "zh": "素材包收录 Pixiv 第 17 张原始 JPEG（941 × 1672），按作者要求署名 ZipZipPipe，仅供非商业使用。B 站第 6 张 PNG（3072 × 5504）仅供出处核对。",
+      "en": "The pack contains the original 941 × 1672 JPEG from Pixiv page 17. Credit ZipZipPipe and use it noncommercially. The 3072 × 5504 PNG in Bilibili image 6 is linked for comparison only.",
+      "ja": "素材集には Pixiv 17枚目の原寸 JPEG（941 × 1672）を収録。ZipZipPipe のクレジットを付け、非商用でご利用ください。Bilibili 6枚目の PNG（3072 × 5504）は出典照合用のリンクのみです。"
+    },
+    "observations": [
+      {
+        "url": "https://www.bilibili.com/opus/1236803362705375305",
+        "title": "AI娘第二批 · 6",
+        "publisher": "ZipZipPipe",
+        "reviewedAt": "2026-12-13"
+      },
+      {
+        "url": "https://xn--pssy23gqgbz2d718b.com/works/perplexity202610170001.html",
+        "title": "Perplexity · PNG",
+        "publisher": "蓝色大肥鱼",
+        "reviewedAt": "2026-12-13"
+      }
+    ]
   },
   {
     "id": "ninon-claude-maid",
@@ -4707,15 +4744,23 @@
     "downloadable": false,
     "bg": "#f2e5fa",
     "color": "#7447a1",
-    "verifiedAt": "2026-11-25",
+    "verifiedAt": "2026-12-13",
     "origin": "web-collected",
     "preview": null,
     "assets": [],
     "provenanceNote": {
-      "zh": "已核对作者合照 PNG 原始哈希。暂未确认独立立绘及逐件授权。",
-      "en": "Original group PNG checked by hash. A separate portrait and artwork-specific permissions remain unverified.",
-      "ja": "集合絵の原 PNG をハッシュで照合。単独立ち絵と画像別利用許可は未確認。"
-    }
+      "zh": "《一些更新》第 7 张与作者点名的合照角色造型吻合。页码对应依据画面对照，作者未逐页标名。使用条件待核，仅链接原作。",
+      "en": "Image 7 in Some Updates visually matches the character named in the group portrait. The artist did not label each page. Links only while reuse terms remain unconfirmed.",
+      "ja": "『一些更新』の7枚目は、作者が集合絵で名前を示したキャラクターと外見が一致します。ページの特定は画像の照合によるもので、作者による個別の表記はありません。利用条件は未確認のため原作リンクのみです。"
+    },
+    "observations": [
+      {
+        "url": "https://www.pixiv.net/artworks/150718881",
+        "title": "一些更新 · 7 / 20",
+        "publisher": "ZipZipPipe",
+        "reviewedAt": "2026-12-13"
+      }
+    ]
   },
   {
     "id": "zipzippipe-cursor",
@@ -4763,14 +4808,14 @@
     "downloadable": false,
     "bg": "#e7e6ec",
     "color": "#4d4658",
-    "verifiedAt": "2026-11-25",
+    "verifiedAt": "2026-12-13",
     "origin": "web-collected",
     "preview": null,
     "assets": [],
     "provenanceNote": {
-      "zh": "已核对作者合照 PNG 原始哈希。暂未确认独立立绘及逐件授权。",
-      "en": "Original group PNG checked by hash. A separate portrait and artwork-specific permissions remain unverified.",
-      "ja": "集合絵の原 PNG をハッシュで照合。単独立ち絵と画像別利用許可は未確認。"
+      "zh": "作者在合照中点名 Cursor。此次核对的三组 Pixiv 图集中尚未确认单人立绘，合照的使用条件待核。",
+      "en": "The artist names Cursor in the group portrait. No solo portrait was confirmed in the three Pixiv galleries reviewed. Reuse terms for the group remain unverified.",
+      "ja": "作者が集合絵で Cursor と明記。確認した Pixiv の作品集3件では単独の立ち絵を特定できていません。集合絵の利用条件は未確認です。"
     }
   },
   {
@@ -4819,15 +4864,29 @@
     "downloadable": false,
     "bg": "#e4f5fa",
     "color": "#416980",
-    "verifiedAt": "2026-11-25",
+    "verifiedAt": "2026-12-13",
     "origin": "web-collected",
     "preview": null,
     "assets": [],
     "provenanceNote": {
-      "zh": "已核对作者合照 PNG 原始哈希。暂未确认独立立绘及逐件授权。",
-      "en": "Original group PNG checked by hash. A separate portrait and artwork-specific permissions remain unverified.",
-      "ja": "集合絵の原 PNG をハッシュで照合。単独立ち絵と画像別利用許可は未確認。"
-    }
+      "zh": "《一些更新》第 3 张与作者点名的合照角色造型吻合。页码对应依据画面对照，作者未逐页标名。使用条件待核，仅链接原作。",
+      "en": "Image 3 in Some Updates visually matches the character named in the group portrait. The artist did not label each page. Links only while reuse terms remain unconfirmed.",
+      "ja": "『一些更新』の3枚目は、作者が集合絵で名前を示したキャラクターと外見が一致します。ページの特定は画像の照合によるもので、作者による個別の表記はありません。利用条件は未確認のため原作リンクのみです。"
+    },
+    "observations": [
+      {
+        "url": "https://www.pixiv.net/artworks/150718881",
+        "title": "一些更新 · 3 / 20",
+        "publisher": "ZipZipPipe",
+        "reviewedAt": "2026-12-13"
+      },
+      {
+        "url": "https://www.bilibili.com/opus/1273349110528737288",
+        "title": "5.5万粉丝贺图——哈基米们",
+        "publisher": "ZipZipPipe",
+        "reviewedAt": "2026-12-13"
+      }
+    ]
   },
   {
     "id": "mx1951-claude",

@@ -2767,8 +2767,8 @@
   },
   {
     "characterId": "zipzippipe-opencode",
-    "reviewedAt": "2026-11-21",
-    "reviewBasis": "The creator’s caption identifies image nine. Its dimensions and original bytes were verified by SHA-256.",
+    "reviewedAt": "2026-12-13",
+    "reviewBasis": "Rechecked original files against the named Bilibili group. Pixiv page 2 is a visual match only. Reuse terms unconfirmed. See content/research/2026-12-13/zipzippipe-coding-tools-portrait-comparison.json",
     "artworks": [],
     "evidence": [],
     "evidenceUrl": "https://www.bilibili.com/opus/1233069202138464289",
@@ -5752,82 +5752,93 @@
   },
   {
     "characterId": "zipzippipe-perplexity",
-    "reviewedAt": "2026-11-23",
-    "reviewBasis": "Creator publication and exact artwork checked. The creator’s post is linked.",
-    "artworks": [],
-    "evidence": [],
-    "evidenceUrl": "https://www.bilibili.com/opus/1236803362705375305",
+    "reviewedAt": "2026-12-13",
+    "reviewBasis": "The author caption and original JPEG on Pixiv page 17 were rechecked. Full noncommercial display with credit applies to that file only. Bilibili image six is a separate PNG and remains a source link.",
+    "artworks": [
+      {
+        "assetId": "portrait",
+        "sha256": "53c73e558ee092b77daea22de5351b4ba19b5becbccc12330009c4ba11624a8e"
+      }
+    ],
+    "evidence": [
+      {
+        "sourceUrl": "https://www.pixiv.net/artworks/148186519",
+        "localPath": "collected/zipzippipe-perplexity/evidence/source-statement-1.json",
+        "sha256": "0efdf4ad435303523ffe69d5d44e1ee4facb611aba9b6c9169f21fe08a9c0f7e"
+      }
+    ],
+    "evidenceUrl": "https://www.pixiv.net/artworks/148186519",
     "attribution": [
       {
         "name": "ZipZipPipe",
-        "url": "https://space.bilibili.com/4168597",
+        "url": "https://www.pixiv.net/users/18604994",
         "role": "original-character",
-        "publication": "https://www.bilibili.com/opus/1236803362705375305"
+        "publication": "https://www.pixiv.net/artworks/148186519"
       }
     ],
     "uses": {
       "featured": {
-        "decision": "unconfirmed",
+        "decision": "allowed",
         "conditions": {
-          "zh": "作者原帖公开了立绘。逐件的转载与改编使用条件待核。",
-          "en": "The creator published the portrait. Artwork-specific republication and adaptation terms await verification.",
-          "ja": "作者が立ち絵を公開。画像ごとの転載・改変条件は確認待ち。"
+          "zh": "仅在本站非商业图鉴中完整展示，保留作者链、原作入口与逐件使用条件；本站预览仅等比缩放、留白和格式转换。其他用途需另行核验。",
+          "en": "Full-image display in this non-commercial atlas only, with the creator chain, original link and artwork-specific terms. Previews only resize, pad and convert formats. Other uses require a separate review.",
+          "ja": "本非商用図鑑で画像全体を表示し、作者チェーン・原作リンク・作品別の利用条件を保持。プレビューは比率維持のリサイズ・余白・形式変換のみ。他の用途は別途確認が必要です。"
         }
       },
       "social-cover": {
         "decision": "unconfirmed",
         "conditions": {
-          "zh": "作者原帖公开了立绘。逐件的转载与改编使用条件待核。",
-          "en": "The creator published the portrait. Artwork-specific republication and adaptation terms await verification.",
-          "ja": "作者が立ち絵を公開。画像ごとの転載・改変条件は確認待ち。"
+          "zh": "Pixiv 图集作者要求署名、禁止商用。固定档案另说明原图和派生设定图的权利范围。",
+          "en": "The Pixiv creator requires attribution and prohibits commercial use. The pinned archive describes the original and derived design sheets separately.",
+          "ja": "Pixiv の作者はクレジットを必須とし、商用利用を禁止。固定版のアーカイブに原画と派生設定資料の範囲を個別に記載。"
         }
       },
       "avatar-canvas": {
         "decision": "unconfirmed",
         "conditions": {
-          "zh": "作者原帖公开了立绘。逐件的转载与改编使用条件待核。",
-          "en": "The creator published the portrait. Artwork-specific republication and adaptation terms await verification.",
-          "ja": "作者が立ち絵を公開。画像ごとの転載・改変条件は確認待ち。"
+          "zh": "Pixiv 图集作者要求署名、禁止商用。固定档案另说明原图和派生设定图的权利范围。",
+          "en": "The Pixiv creator requires attribution and prohibits commercial use. The pinned archive describes the original and derived design sheets separately.",
+          "ja": "Pixiv の作者はクレジットを必須とし、商用利用を禁止。固定版のアーカイブに原画と派生設定資料の範囲を個別に記載。"
         }
       },
       "full-portrait": {
         "decision": "unconfirmed",
         "conditions": {
-          "zh": "作者原帖公开了立绘。逐件的转载与改编使用条件待核。",
-          "en": "The creator published the portrait. Artwork-specific republication and adaptation terms await verification.",
-          "ja": "作者が立ち絵を公開。画像ごとの転載・改変条件は確認待ち。"
+          "zh": "Pixiv 图集作者要求署名、禁止商用。固定档案另说明原图和派生设定图的权利范围。",
+          "en": "The Pixiv creator requires attribution and prohibits commercial use. The pinned archive describes the original and derived design sheets separately.",
+          "ja": "Pixiv の作者はクレジットを必須とし、商用利用を禁止。固定版のアーカイブに原画と派生設定資料の範囲を個別に記載。"
         }
       },
       "intro-card": {
         "decision": "unconfirmed",
         "conditions": {
-          "zh": "作者原帖公开了立绘。逐件的转载与改编使用条件待核。",
-          "en": "The creator published the portrait. Artwork-specific republication and adaptation terms await verification.",
-          "ja": "作者が立ち絵を公開。画像ごとの転載・改変条件は確認待ち。"
+          "zh": "Pixiv 图集作者要求署名、禁止商用。固定档案另说明原图和派生设定图的权利范围。",
+          "en": "The Pixiv creator requires attribution and prohibits commercial use. The pinned archive describes the original and derived design sheets separately.",
+          "ja": "Pixiv の作者はクレジットを必須とし、商用利用を禁止。固定版のアーカイブに原画と派生設定資料の範囲を個別に記載。"
         }
       },
       "lineup-card": {
         "decision": "unconfirmed",
         "conditions": {
-          "zh": "作者原帖公开了立绘。逐件的转载与改编使用条件待核。",
-          "en": "The creator published the portrait. Artwork-specific republication and adaptation terms await verification.",
-          "ja": "作者が立ち絵を公開。画像ごとの転載・改変条件は確認待ち。"
+          "zh": "Pixiv 图集作者要求署名、禁止商用。固定档案另说明原图和派生设定图的权利范围。",
+          "en": "The Pixiv creator requires attribution and prohibits commercial use. The pinned archive describes the original and derived design sheets separately.",
+          "ja": "Pixiv の作者はクレジットを必須とし、商用利用を禁止。固定版のアーカイブに原画と派生設定資料の範囲を個別に記載。"
         }
       },
       "readme-demo": {
         "decision": "unconfirmed",
         "conditions": {
-          "zh": "作者原帖公开了立绘。逐件的转载与改编使用条件待核。",
-          "en": "The creator published the portrait. Artwork-specific republication and adaptation terms await verification.",
-          "ja": "作者が立ち絵を公開。画像ごとの転載・改変条件は確認待ち。"
+          "zh": "Pixiv 图集作者要求署名、禁止商用。固定档案另说明原图和派生设定图的权利范围。",
+          "en": "The Pixiv creator requires attribution and prohibits commercial use. The pinned archive describes the original and derived design sheets separately.",
+          "ja": "Pixiv の作者はクレジットを必須とし、商用利用を禁止。固定版のアーカイブに原画と派生設定資料の範囲を個別に記載。"
         }
       },
       "technical-canvas": {
         "decision": "unconfirmed",
         "conditions": {
-          "zh": "作者原帖公开了立绘。逐件的转载与改编使用条件待核。",
-          "en": "The creator published the portrait. Artwork-specific republication and adaptation terms await verification.",
-          "ja": "作者が立ち絵を公開。画像ごとの転載・改変条件は確認待ち。"
+          "zh": "Pixiv 图集作者要求署名、禁止商用。固定档案另说明原图和派生设定图的权利范围。",
+          "en": "The Pixiv creator requires attribution and prohibits commercial use. The pinned archive describes the original and derived design sheets separately.",
+          "ja": "Pixiv の作者はクレジットを必須とし、商用利用を禁止。固定版のアーカイブに原画と派生設定資料の範囲を個別に記載。"
         }
       }
     }
@@ -6584,8 +6595,8 @@
   },
   {
     "characterId": "zipzippipe-kiro",
-    "reviewedAt": "2026-11-25",
-    "reviewBasis": "Creator publication and source PNG checked by hash. Artwork-specific reuse unconfirmed.",
+    "reviewedAt": "2026-12-13",
+    "reviewBasis": "Rechecked original files against the named Bilibili group. Pixiv page 7 is a visual match only. Reuse terms unconfirmed. See content/research/2026-12-13/zipzippipe-coding-tools-portrait-comparison.json",
     "artworks": [],
     "evidence": [],
     "evidenceUrl": "https://www.bilibili.com/opus/1233310497725481001",
@@ -6666,8 +6677,8 @@
   },
   {
     "characterId": "zipzippipe-cursor",
-    "reviewedAt": "2026-11-25",
-    "reviewBasis": "Creator publication and source PNG checked by hash. Artwork-specific reuse unconfirmed.",
+    "reviewedAt": "2026-12-13",
+    "reviewBasis": "Rechecked the creator-named group. No confirmed solo match in the three reviewed galleries. Rights unconfirmed. See content/research/2026-12-13/zipzippipe-coding-tools-portrait-comparison.json",
     "artworks": [],
     "evidence": [],
     "evidenceUrl": "https://www.bilibili.com/opus/1233310497725481001",
@@ -6748,8 +6759,8 @@
   },
   {
     "characterId": "zipzippipe-antigravity",
-    "reviewedAt": "2026-11-25",
-    "reviewBasis": "Creator publication and source PNG checked by hash. Artwork-specific reuse unconfirmed.",
+    "reviewedAt": "2026-12-13",
+    "reviewBasis": "Rechecked original files against the named Bilibili group. Pixiv page 3 is a visual match only. Reuse terms unconfirmed. See content/research/2026-12-13/zipzippipe-coding-tools-portrait-comparison.json",
     "artworks": [],
     "evidence": [],
     "evidenceUrl": "https://www.bilibili.com/opus/1233310497725481001",

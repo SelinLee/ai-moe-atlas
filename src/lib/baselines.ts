@@ -15,7 +15,7 @@ export const baselineText = {
     readyCount: '已具备保底形象', candidateCount: '已有来源候选', missingCount: '仍需寻找形象',
     next: '下一步', selected: '本站默认形象', proposed: '优先采集候选',
     notice: '来源链接不计入已完成覆盖。只有原图、来源与使用条件核验通过，才计为可展示。',
-    evidence: '补充核对来源', evidenceNote: '以下视频截图用于识别角色与追溯出处，不作为原图或再分发许可。',
+    evidence: '补充核对来源', evidenceNote: '以下资料用于核对角色身份与出处。各图片的展示和转载条件请查看对应作者的说明。',
     guide: '查看保底收集与复用记录',
   },
   en: {
@@ -25,7 +25,7 @@ export const baselineText = {
     readyCount: 'AI families ready', candidateCount: 'with source candidates', missingCount: 'still need a character',
     next: 'Next step', selected: 'Site default', proposed: 'Priority candidate',
     notice: 'Source links do not count as completed visual coverage. Originals, attribution and usage terms must be verified first.',
-    evidence: 'Additional identity evidence', evidenceNote: 'These video screenshots help identify characters and trace their sources. They are not original image files or redistribution permission.',
+    evidence: 'Additional identity evidence', evidenceNote: 'These sources help identify the character and trace the artwork. Check the creator’s terms for display and redistribution of each image.',
     guide: 'Read the baseline collection and reuse review',
   },
   ja: {
@@ -35,7 +35,7 @@ export const baselineText = {
     readyCount: 'AI の画像を収集済み', candidateCount: 'AI の候補あり', missingCount: 'AI の形象を探索中',
     next: '次の作業', selected: 'サイトの標準表示', proposed: '優先収集候補',
     notice: '出典リンクだけでは画像の収集完了に数えません。原画像・出典・利用条件の確認が必要です。',
-    evidence: '追加の照合資料', evidenceNote: '動画のスクリーンショットは外見の照合と出典調査に使用。原画像や再配布許可の代わりにはなりません。',
+    evidence: '追加の照合資料', evidenceNote: '以下はキャラクターと出典を照合するための資料です。各画像の掲載・転載条件は作者の説明をご確認ください。',
     guide: '収集計画と再利用の確認記録',
   },
 };

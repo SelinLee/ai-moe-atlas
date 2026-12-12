@@ -1,0 +1,100 @@
+{
+  "url": "https://www.pixiv.net/artworks/148186519",
+  "method": "isolated-headless-google-chrome",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-12T16:20:18.421Z",
+  "pixiv": {
+    "url": "https://www.pixiv.net/artworks/148186519",
+    "author": "ZipZipPipe",
+    "authorId": "18604994",
+    "title": "AI娘化",
+    "publishedAt": "2026-08-08T16:18:00+00:00",
+    "aiType": 2,
+    "pageCount": 17,
+    "publication": {
+      "url": "https://www.pixiv.net/artworks/148186519",
+      "finalUrl": "https://www.pixiv.net/artworks/148186519",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-12T16:20:18.421Z",
+      "bytes": 83327,
+      "sha256": "afde8ee129d2dc8d5d6c76c89f2499830103112e4cf4a4d5cd3fb7a49e6c46af"
+    },
+    "metadata": {
+      "url": "https://www.pixiv.net/ajax/illust/148186519",
+      "finalUrl": "https://www.pixiv.net/ajax/illust/148186519",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-12T16:14:01.887Z",
+      "bytes": 28497,
+      "sha256": "4d63368e5d7630f82797dbfb9f8ea59197750e1cfdde6cb648c1fc833ff2a7f7"
+    },
+    "pageList": {
+      "url": "https://www.pixiv.net/ajax/illust/148186519/pages",
+      "finalUrl": "https://www.pixiv.net/ajax/illust/148186519/pages",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-12T16:14:06.850Z",
+      "bytes": 8257,
+      "sha256": "10bf5f1cb1a2cf72a64dcf20b2e274b3e6d3466e11c2ca659ac4b8432b090d7c"
+    },
+    "original": {
+      "position": 17,
+      "entity": "perplexity",
+      "basis": "画面对照，未见逐页标题",
+      "url": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p16.jpg",
+      "finalUrl": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p16.jpg",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-12T16:17:39.072Z",
+      "bytes": 1295898,
+      "width": 941,
+      "height": 1672,
+      "format": "jpeg",
+      "sourceSha256": "53c73e558ee092b77daea22de5351b4ba19b5becbccc12330009c4ba11624a8e"
+    }
+  },
+  "previousEvidence": [
+    {
+      "path": "content/research/2026-11-23/zipzippipe-pixiv-first-gallery-rwkv.json",
+      "sha256": "8cb4cefcb9cfa4a43aa44ee0de094986cde82b1e25628049b2bc2705920e3e56",
+      "kind": "browser-metadata-extract"
+    },
+    {
+      "path": "content/research/2026-11-23/zipzippipe-perplexity-byte-match.json",
+      "sha256": "6e21f72d98968fed68d0e310134eb3a9139dc6fc232bc90d2cf963d6da1573e4",
+      "kind": "browser-metadata-extract"
+    }
+  ],
+  "comparison": {
+    "position": 6,
+    "publication": "https://www.bilibili.com/opus/1236803362705375305",
+    "url": "https://i0.hdslb.com/bfs/new_dyn/68f0f9f937ebeeb3ab44cac78fc63a504168597.png",
+    "finalUrl": "https://i0.hdslb.com/bfs/new_dyn/68f0f9f937ebeeb3ab44cac78fc63a504168597.png",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-12T16:17:40.242Z",
+    "bytes": 20551625,
+    "width": 3072,
+    "height": 5504,
+    "format": "png",
+    "sourceSha256": "56408ef72119c0fc3b6b053e9ba51ec59187edace32974667f85dc223b73eb66",
+    "archive": {
+      "url": "https://xn--pssy23gqgbz2d718b.com/works/perplexity202610170001.html",
+      "finalUrl": "https://xn--pssy23gqgbz2d718b.com/works/perplexity202610170001.html",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-12T16:17:37.048Z",
+      "bytes": 58626,
+      "sha256": "78758a2fa998c849e6a31128501de86168f653e3942dac084fb40e826bb088a1"
+    },
+    "post": {
+      "url": "https://www.bilibili.com/opus/1236803362705375305",
+      "finalUrl": "https://www.bilibili.com/opus/1236803362705375305",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-12T16:17:41.711Z",
+      "bytes": 30193,
+      "sha256": "8b743f43caa148602bda3dc05c1d93b28032388a7aa886f8cbbd03bfd5f02023"
+    }
+  },
+  "identity": "The archive labels the Bilibili PNG as Perplexity. In a side-by-side comparison the round glasses, P hair clip, teal robe, geometric staff, compass, lamp and pose match the Pixiv JPEG. The gallery does not name individual pages.",
+  "review": {
+    "date": "2026-12-13",
+    "scope": "Pixiv page 17 only. Retain the white background. Display and supply this unchanged JPEG with credit to ZipZipPipe for noncommercial use under the gallery caption. The DeepSeek clause does not cover this character. No permission inferred for the separate Bilibili PNG, other galleries, adaptations or product marks.",
+    "permissionText": "作为保存用，方便所有人取用，需要标注作者，不可商用。\n\nAI娘可爱捏。\n\n其中deepseek娘形象基于用户：上善 的鲸鱼娘形象，针对deepseek特定形象进行的二次创作，遵循原作者签署的CC BY-NC-SA 4.0协议。"
+  }
+}
