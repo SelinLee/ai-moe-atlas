@@ -58,6 +58,46 @@ for (const id of [
   });
 }
 
+test('ReiYuki’s Gemini is a separate design with two Pixiv originals and the artist’s grant', async () => {
+  const id = 'reiyuki-gemini-chan';
+  const entry = (await json('content/characters.json')).find(c => c.id === id);
+  assert.equal(entry.entity, 'gemini');
+  assert.equal(entry.official, false);
+  assert.equal(entry.author, 'ReiYuki');
+  assert.equal(entry.method, 'ai-generated');
+  assert.equal(entry.originalPublication, 'https://www.pixiv.net/artworks/153130259');
+  assert.notEqual((await json('content/baselines.json')).find(b => b.entity === entry.entity).characterId, id);
+  const zip = await JSZip.loadAsync(await read(`public/packs/${id}.zip`));
+  const { source } = JSON.parse(await zip.file('manifest.json').async('string'));
+  const [grant, profile, artwork] = source.evidenceSnapshots;
+  assert.equal(grant.url, 'https://github.com/SelinLee/ai-moe-atlas/issues/5');
+  assert.equal(profile.website, `https://github.com/${grant.author}/Gemini-artwork`);
+  assert.equal(profile.authorId, artwork.authorId);
+  assert.equal(profile.url, entry.authorUrl);
+  assert.equal(grant.originalPublication, artwork.url);
+  assert.equal(artwork.url, entry.originalPublication);
+  assert.match(grant.permissionText, /CC BY-NC-SA 4\.0/);
+  assert.equal(source.rights.commercial, false);
+  const notes = await zip.file('README.txt').async('string');
+  for (const credit of [entry.author, entry.originalPublication, entry.licenseUrl, grant.url]) {
+    assert.ok(notes.includes(credit));
+  }
+  assert.equal(hash(await read(artwork.evidencePath)), artwork.sha256);
+  assert.deepEqual(source.originals.map(o => [o.id, o.pageNumber, o.width, o.height]), [
+    ['portrait', 1, 4096, 6144], ['turnaround', 2, 1672, 941],
+  ]);
+  for (const [i, original] of source.originals.entries()) {
+    const page = artwork.originals[i];
+    assert.equal(page.opaque, true);
+    assert.equal(original.sourceUrl, page.url);
+    assert.equal(original.sha256, page.sha256);
+    assert.equal(hash(await zip.file(original.id + '/original.png').async('nodebuffer')), page.sha256);
+  }
+  for (const e of source.evidence) {
+    assert.equal(hash(await zip.file('evidence/' + e.localPath.split('/').at(-1)).async('nodebuffer')), e.sha256);
+  }
+});
+
 test('the two-form StepFun license is confined to its repository edition', async () => {
   const characters = await json('content/characters.json');
   const original = characters.find(c => c.id === 'fuh-stepfun');

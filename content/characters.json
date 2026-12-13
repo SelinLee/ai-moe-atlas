@@ -10195,5 +10195,97 @@
       "en": "The three images are available under CC BY 4.0 for sharing, adaptation and commercial use. Credit “MK-21 and Miemie (Muse)”, link to the repository and license, and indicate any changes.",
       "ja": "画像3点は CC BY 4.0 で公開され、再配布・改変・商用利用が可能です。「MK-21 与咩咩 (Muse)」と表記し、原作リポジトリとライセンスへのリンクを添え、変更点を明記してください。"
     }
+  },
+  {
+    "id": "reiyuki-gemini-chan",
+    "entity": "gemini",
+    "kind": "collected",
+    "style": "anime",
+    "official": false,
+    "name": {
+      "zh": "Gemini酱 · ReiYuki",
+      "en": "Gemini-chan · ReiYuki",
+      "ja": "Geminiちゃん · ReiYuki"
+    },
+    "description": {
+      "zh": "ReiYuki 独立设计的 Google Gemini 拟人角色。她戴着发光的猫耳耳机，指尖投出一根写着「Nano」的香蕉。",
+      "en": "ReiYuki’s take on Google Gemini wears glowing cat-ear headphones and projects a tiny banana marked “Nano” from her fingertip.",
+      "ja": "ReiYuki が独自にデザインした Google Gemini の擬人化キャラクター。光る猫耳ヘッドホンをつけ、指先に「Nano」と書かれたバナナのホログラムを浮かべます。"
+    },
+    "story": {
+      "zh": "ReiYuki 把双子座的意象藏在了发型和配饰里。双马尾配上双子座发卡，腿环上的蓝、黄两颗星分别代表北河二和北河三。头顶的猫耳是耳机的一部分，灵感来自中文社区的「哈基米」梗。",
+      "en": "ReiYuki pairs twin tails with a Gemini hairpin. Two star charms on the leg bands represent the constellation’s twins, blue for Castor and yellow for Pollux. The cat ears are part of the headphones, a nod to the Chinese “Hakimi” cat meme.",
+      "ja": "ツインテールに双子座のヘアピンを合わせ、脚のベルトには青いカストルと黄色いポルックスを表す星のチャームを飾っています。ヘッドホンの猫耳は、中国語圏で親しまれている猫のミーム「哈基米」がモチーフです。"
+    },
+    "features": {
+      "zh": "头发从蓝色渐变到紫色，白蓝科技风短外套下是星空百褶裙。立绘右下角放大了虹膜，虹彩耳机和星空瞳一起呼应 Gemini 的多模态感知。三视图还画出了外套背面的四色星标。",
+      "en": "Blue hair fades to violet above a starry pleated skirt and a white-and-blue jacket. The iris close-up shows the rainbow starfield that, together with the iridescent headphones, evokes Gemini’s multimodal perception. The back view reveals a four-color star on the jacket.",
+      "ja": "青から紫へと色づく髪に、白と青のジャケットと星空柄のプリーツスカート。立ち絵の右下に描かれた虹彩の拡大図では、虹色の瞳に星が輝いています。瞳と玉虫色のヘッドホンは Gemini のマルチモーダルな知覚を表し、三面図では背中の四色の星も確認できます。"
+    },
+    "author": "ReiYuki",
+    "authorUrl": "https://www.pixiv.net/users/124881565",
+    "source": "https://www.pixiv.net/artworks/153130259",
+    "sourceTitle": "Google Gemini酱立绘",
+    "originalPublication": "https://www.pixiv.net/artworks/153130259",
+    "sourceStatus": "creator-published",
+    "attribution": [
+      {
+        "name": "ReiYuki",
+        "url": "https://www.pixiv.net/users/124881565",
+        "role": "original-character",
+        "publication": "https://www.pixiv.net/artworks/153130259"
+      }
+    ],
+    "method": "ai-generated",
+    "license": "CC-BY-NC-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "downloadable": true,
+    "bg": "#e5edff",
+    "color": "#4154b8",
+    "verifiedAt": "2026-12-13",
+    "origin": "web-collected",
+    "preview": "collected/reiyuki-gemini-chan/portrait/preview.webp",
+    "assets": [
+      {
+        "id": "portrait",
+        "label": {
+          "zh": "设定立绘 · 虹膜特写与 Nano 香蕉投影",
+          "en": "Portrait with iris detail and Nano banana hologram",
+          "ja": "設定画・虹彩の拡大図と Nano バナナのホログラム"
+        }
+      },
+      {
+        "id": "turnaround",
+        "label": {
+          "zh": "三视图 · 正面、侧面与背面",
+          "en": "Turnaround · Front, side and back",
+          "ja": "三面図・正面、側面、背面"
+        }
+      }
+    ],
+    "provenanceNote": {
+      "zh": "Pixiv 将这组作品标为 AI 生成。素材包保留作者发布的两张白底 PNG，第一张是设定立绘，第二张是三视图。ReiYuki 在投稿 #5 中明确了这两张图的使用条件。",
+      "en": "Pixiv labels the artwork as AI-generated. The pack preserves ReiYuki’s two original PNGs on white backgrounds, the character illustration on page 1 and the turnaround on page 2. ReiYuki provided the terms in submission #5.",
+      "ja": "Pixiv で AI 生成と表示されている作品です。作者が公開した白背景の PNG 2点（1枚目の設定画と2枚目の三面図）を原寸で収録しました。利用条件は ReiYuki の投稿 #5 に記載されています。"
+    },
+    "licenseLabel": {
+      "zh": "CC BY-NC-SA 4.0 署名・非商业・相同方式共享",
+      "en": "CC BY-NC-SA 4.0",
+      "ja": "CC BY-NC-SA 4.0 表示・非営利・継承"
+    },
+    "observations": [
+      {
+        "title": "GitHub #5 · CC BY-NC-SA 4.0",
+        "url": "https://github.com/SelinLee/ai-moe-atlas/issues/5",
+        "publisher": "ReiYuki (YukiTojo)",
+        "reviewedAt": "2026-12-13"
+      },
+      {
+        "title": "Gemini-chan · X",
+        "url": "https://x.com/geminichanai/status/2130980463695266257",
+        "publisher": "@GeminiChanAI",
+        "reviewedAt": "2026-12-13"
+      }
+    ]
   }
 ]

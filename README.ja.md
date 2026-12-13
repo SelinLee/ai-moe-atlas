@@ -30,7 +30,7 @@
 [キャラクター三面図](https://selinlee.github.io/ai-moe-atlas/ja/chibi/) · [落書き風アイコン](docs/DOODLE.ja.md) · [落書き風スタンプ](https://selinlee.github.io/ai-moe-atlas/ja/emotes/) · [SelinLee の抖音作品](https://selinlee.github.io/ai-moe-atlas/ja/douyin/) · [AI 二次創作動画 · 抖音ホーム](https://www.douyin.com/user/MS4wLjABAAAAa3lc_FI5WmPENMLwdN7Ij4r5iNxAM09Ny0rPcB2Ow4E) · [AI 二次創作動画 · Bilibili ホーム](https://space.bilibili.com/3706970263521942)
 
 <!-- category-picks:characters -->
-**[🎨 キャラクター図鑑](#characters)** · 161 項目\
+**[🎨 キャラクター図鑑](#characters)** · 162 項目\
 [GPT · ZipZipPipe](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-chatgpt/) · [Gemini Pro · 原画と表情](https://selinlee.github.io/ai-moe-atlas/ja/characters/qinv-gemini-pro/) · [綺白 · Codex の竜娘ペット](https://selinlee.github.io/ai-moe-atlas/ja/characters/qibai-codex-dragon-girl/)
 
 <!-- category-picks:personas -->
@@ -76,6 +76,8 @@ SelinLee がコミュニティのキャラクターを基に、AI で三面図�
 <a id="characters"></a>
 
 ### 🎨 キャラクター図鑑
+
+[Geminiちゃん · ReiYuki](https://selinlee.github.io/ai-moe-atlas/ja/characters/reiyuki-gemini-chan/) は光る猫耳ヘッドホンをつけ、指先に Nano バナナを浮かべます。[Pixiv の原作](https://www.pixiv.net/artworks/153130259)から白背景の設定画と三面図を PNG で収録しました。[原画2点と利用条件](https://selinlee.github.io/ai-moe-atlas/packs/reiyuki-gemini-chan.zip) · [CC BY-NC-SA 4.0](https://github.com/SelinLee/ai-moe-atlas/issues/5)
 
 [クジラ娘 · ZipZipPipe の立ち絵2点](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-deepseek/) · 「AI娘化」の1・2枚目に登場する、裾を持つ姿とチェックリストを持つ姿。原案は上善无形、二次デザインは ZipZipPipe。 [原本のセット](https://selinlee.github.io/ai-moe-atlas/packs/zipzippipe-deepseek.zip)
 

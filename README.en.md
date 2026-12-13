@@ -30,7 +30,7 @@ These six doodles are AI-generated adaptations. Community designs for GPT, Gemin
 [Character turnarounds](https://selinlee.github.io/ai-moe-atlas/en/chibi/) · [Doodle avatars](docs/DOODLE.en.md) · [Doodle emotes](https://selinlee.github.io/ai-moe-atlas/en/emotes/) · [SelinLee’s Douyin videos](https://selinlee.github.io/ai-moe-atlas/en/douyin/) · [AI fan videos on Douyin](https://www.douyin.com/user/MS4wLjABAAAAa3lc_FI5WmPENMLwdN7Ij4r5iNxAM09Ny0rPcB2Ow4E) · [AI fan videos on Bilibili](https://space.bilibili.com/3706970263521942)
 
 <!-- category-picks:characters -->
-**[🎨 Character atlas](#characters)** · 161 entries\
+**[🎨 Character atlas](#characters)** · 162 entries\
 [GPT · ZipZipPipe](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-chatgpt/) · [Gemini Pro · Portrait and expressions](https://selinlee.github.io/ai-moe-atlas/en/characters/qinv-gemini-pro/) · [Qibai · Codex Dragon-Girl Pet](https://selinlee.github.io/ai-moe-atlas/en/characters/qibai-codex-dragon-girl/)
 
 <!-- category-picks:personas -->
@@ -76,6 +76,8 @@ SelinLee used AI to make turnarounds, character sheets, doodle avatars and emote
 <a id="characters"></a>
 
 ### 🎨 Character atlas
+
+[Gemini-chan by ReiYuki](https://selinlee.github.io/ai-moe-atlas/en/characters/reiyuki-gemini-chan/) wears glowing cat-ear headphones and projects a Nano banana above her fingertip. Both PNGs from [Pixiv](https://www.pixiv.net/artworks/153130259) have white backgrounds. [Portrait, turnaround and credits](https://selinlee.github.io/ai-moe-atlas/packs/reiyuki-gemini-chan.zip) · [CC BY-NC-SA 4.0](https://github.com/SelinLee/ai-moe-atlas/issues/5)
 
 [Whale Girl · Two portraits by ZipZipPipe](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-deepseek/) · From pages 1 and 2 of AI娘化. Whale Girl holds her skirt in one portrait and a checklist in the other. Original design by 上善无形, adapted by ZipZipPipe. [Original files](https://selinlee.github.io/ai-moe-atlas/packs/zipzippipe-deepseek.zip)
 

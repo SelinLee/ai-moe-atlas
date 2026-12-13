@@ -14415,5 +14415,117 @@
         }
       }
     }
+  },
+  {
+    "characterId": "reiyuki-gemini-chan",
+    "reviewedAt": "2026-12-13",
+    "reviewBasis": "The Pixiv artist links to the submitting GitHub account. The artist explicitly names these two designs under CC BY-NC-SA 4.0 in #5. All listed display and adaptation uses require credit, source and license links, noncommercial use, changes marked and ShareAlike. No separate rights to brand marks.",
+    "artworks": [
+      {
+        "assetId": "portrait",
+        "sha256": "86f100837b9f09f4333e95c790b44a7657eb98b896d7fbb80780b568a26a8385"
+      },
+      {
+        "assetId": "turnaround",
+        "sha256": "d12f12eaa70afded1c1d73af2bf436ce97ae27a93ba7b7dcfab78af38d7624dc"
+      }
+    ],
+    "evidence": [
+      {
+        "sourceUrl": "https://github.com/SelinLee/ai-moe-atlas/issues/5",
+        "localPath": "collected/reiyuki-gemini-chan/evidence/source-statement-1.json",
+        "sha256": "3f4f7406f36f7a6535097179f1ccb28370367fe7726ab4795f8cfb2b22262f62"
+      },
+      {
+        "sourceUrl": "https://www.pixiv.net/users/124881565",
+        "localPath": "collected/reiyuki-gemini-chan/evidence/source-statement-2.json",
+        "sha256": "b4778b7917ca71cab4f12ef543ce05a42c233f797669ec64eceac5120961c919"
+      },
+      {
+        "sourceUrl": "https://www.pixiv.net/artworks/153130259",
+        "localPath": "collected/reiyuki-gemini-chan/evidence/source-statement-3.json",
+        "sha256": "4f11d32a33da568cbc6419b8d787fb1e0ee635b0184b5a6f08b72b07205d0019"
+      },
+      {
+        "sourceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "localPath": "collected/reiyuki-gemini-chan/evidence/source-statement-4.json",
+        "sha256": "26ab8c3422223abde8171e11c0cf1e4b26a0b4aa2cffbfbef89c656aeeca71b5"
+      }
+    ],
+    "evidenceUrl": "https://github.com/SelinLee/ai-moe-atlas/issues/5",
+    "attribution": [
+      {
+        "name": "ReiYuki",
+        "url": "https://www.pixiv.net/users/124881565",
+        "role": "original-character",
+        "publication": "https://www.pixiv.net/artworks/153130259"
+      }
+    ],
+    "uses": {
+      "featured": {
+        "decision": "allowed",
+        "conditions": {
+          "zh": "这两张图由 ReiYuki 以 CC BY-NC-SA 4.0 授权。请署名 ReiYuki，保留原作与许可链接，仅限非商业使用。请注明改动，改编作品须以相同许可共享。Google 和 Gemini 的名称、标识等第三方权利另计。",
+          "en": "ReiYuki licenses these two images under CC BY-NC-SA 4.0. Credit ReiYuki, keep the source and license links, use the images noncommercially, indicate changes and share adaptations under the same license. Third-party rights in Google and Gemini names and marks are separate.",
+          "ja": "この2点は ReiYuki が CC BY-NC-SA 4.0 で公開しています。ReiYuki の名前と原作・ライセンスへのリンクを添え、非営利でご利用ください。変更点を明記し、改変作品は同じライセンスで共有してください。Google や Gemini の名称・ロゴなどに関する第三者の権利は別途ご確認ください。"
+        }
+      },
+      "social-cover": {
+        "decision": "allowed",
+        "conditions": {
+          "zh": "这两张图由 ReiYuki 以 CC BY-NC-SA 4.0 授权。请署名 ReiYuki，保留原作与许可链接，仅限非商业使用。请注明改动，改编作品须以相同许可共享。Google 和 Gemini 的名称、标识等第三方权利另计。",
+          "en": "ReiYuki licenses these two images under CC BY-NC-SA 4.0. Credit ReiYuki, keep the source and license links, use the images noncommercially, indicate changes and share adaptations under the same license. Third-party rights in Google and Gemini names and marks are separate.",
+          "ja": "この2点は ReiYuki が CC BY-NC-SA 4.0 で公開しています。ReiYuki の名前と原作・ライセンスへのリンクを添え、非営利でご利用ください。変更点を明記し、改変作品は同じライセンスで共有してください。Google や Gemini の名称・ロゴなどに関する第三者の権利は別途ご確認ください。"
+        }
+      },
+      "avatar-canvas": {
+        "decision": "allowed",
+        "conditions": {
+          "zh": "这两张图由 ReiYuki 以 CC BY-NC-SA 4.0 授权。请署名 ReiYuki，保留原作与许可链接，仅限非商业使用。请注明改动，改编作品须以相同许可共享。Google 和 Gemini 的名称、标识等第三方权利另计。",
+          "en": "ReiYuki licenses these two images under CC BY-NC-SA 4.0. Credit ReiYuki, keep the source and license links, use the images noncommercially, indicate changes and share adaptations under the same license. Third-party rights in Google and Gemini names and marks are separate.",
+          "ja": "この2点は ReiYuki が CC BY-NC-SA 4.0 で公開しています。ReiYuki の名前と原作・ライセンスへのリンクを添え、非営利でご利用ください。変更点を明記し、改変作品は同じライセンスで共有してください。Google や Gemini の名称・ロゴなどに関する第三者の権利は別途ご確認ください。"
+        }
+      },
+      "full-portrait": {
+        "decision": "allowed",
+        "conditions": {
+          "zh": "这两张图由 ReiYuki 以 CC BY-NC-SA 4.0 授权。请署名 ReiYuki，保留原作与许可链接，仅限非商业使用。请注明改动，改编作品须以相同许可共享。Google 和 Gemini 的名称、标识等第三方权利另计。",
+          "en": "ReiYuki licenses these two images under CC BY-NC-SA 4.0. Credit ReiYuki, keep the source and license links, use the images noncommercially, indicate changes and share adaptations under the same license. Third-party rights in Google and Gemini names and marks are separate.",
+          "ja": "この2点は ReiYuki が CC BY-NC-SA 4.0 で公開しています。ReiYuki の名前と原作・ライセンスへのリンクを添え、非営利でご利用ください。変更点を明記し、改変作品は同じライセンスで共有してください。Google や Gemini の名称・ロゴなどに関する第三者の権利は別途ご確認ください。"
+        }
+      },
+      "technical-canvas": {
+        "decision": "allowed",
+        "conditions": {
+          "zh": "这两张图由 ReiYuki 以 CC BY-NC-SA 4.0 授权。请署名 ReiYuki，保留原作与许可链接，仅限非商业使用。请注明改动，改编作品须以相同许可共享。Google 和 Gemini 的名称、标识等第三方权利另计。",
+          "en": "ReiYuki licenses these two images under CC BY-NC-SA 4.0. Credit ReiYuki, keep the source and license links, use the images noncommercially, indicate changes and share adaptations under the same license. Third-party rights in Google and Gemini names and marks are separate.",
+          "ja": "この2点は ReiYuki が CC BY-NC-SA 4.0 で公開しています。ReiYuki の名前と原作・ライセンスへのリンクを添え、非営利でご利用ください。変更点を明記し、改変作品は同じライセンスで共有してください。Google や Gemini の名称・ロゴなどに関する第三者の権利は別途ご確認ください。"
+        }
+      },
+      "intro-card": {
+        "decision": "allowed",
+        "conditions": {
+          "zh": "这两张图由 ReiYuki 以 CC BY-NC-SA 4.0 授权。请署名 ReiYuki，保留原作与许可链接，仅限非商业使用。请注明改动，改编作品须以相同许可共享。Google 和 Gemini 的名称、标识等第三方权利另计。",
+          "en": "ReiYuki licenses these two images under CC BY-NC-SA 4.0. Credit ReiYuki, keep the source and license links, use the images noncommercially, indicate changes and share adaptations under the same license. Third-party rights in Google and Gemini names and marks are separate.",
+          "ja": "この2点は ReiYuki が CC BY-NC-SA 4.0 で公開しています。ReiYuki の名前と原作・ライセンスへのリンクを添え、非営利でご利用ください。変更点を明記し、改変作品は同じライセンスで共有してください。Google や Gemini の名称・ロゴなどに関する第三者の権利は別途ご確認ください。"
+        }
+      },
+      "lineup-card": {
+        "decision": "allowed",
+        "conditions": {
+          "zh": "这两张图由 ReiYuki 以 CC BY-NC-SA 4.0 授权。请署名 ReiYuki，保留原作与许可链接，仅限非商业使用。请注明改动，改编作品须以相同许可共享。Google 和 Gemini 的名称、标识等第三方权利另计。",
+          "en": "ReiYuki licenses these two images under CC BY-NC-SA 4.0. Credit ReiYuki, keep the source and license links, use the images noncommercially, indicate changes and share adaptations under the same license. Third-party rights in Google and Gemini names and marks are separate.",
+          "ja": "この2点は ReiYuki が CC BY-NC-SA 4.0 で公開しています。ReiYuki の名前と原作・ライセンスへのリンクを添え、非営利でご利用ください。変更点を明記し、改変作品は同じライセンスで共有してください。Google や Gemini の名称・ロゴなどに関する第三者の権利は別途ご確認ください。"
+        }
+      },
+      "readme-demo": {
+        "decision": "allowed",
+        "conditions": {
+          "zh": "这两张图由 ReiYuki 以 CC BY-NC-SA 4.0 授权。请署名 ReiYuki，保留原作与许可链接，仅限非商业使用。请注明改动，改编作品须以相同许可共享。Google 和 Gemini 的名称、标识等第三方权利另计。",
+          "en": "ReiYuki licenses these two images under CC BY-NC-SA 4.0. Credit ReiYuki, keep the source and license links, use the images noncommercially, indicate changes and share adaptations under the same license. Third-party rights in Google and Gemini names and marks are separate.",
+          "ja": "この2点は ReiYuki が CC BY-NC-SA 4.0 で公開しています。ReiYuki の名前と原作・ライセンスへのリンクを添え、非営利でご利用ください。変更点を明記し、改変作品は同じライセンスで共有してください。Google や Gemini の名称・ロゴなどに関する第三者の権利は別途ご確認ください。"
+        }
+      }
+    }
   }
 ]
