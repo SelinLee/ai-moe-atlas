@@ -1,6 +1,6 @@
 # 采集操作手册
 
-把逐批新增、修订、复查结果与待补项写入[收录与核验记录](UPDATES.zh.md)，按类别整理。更新分类数量、榜单或[社区贡献者](../content/community-contributors.json)后，运行 `node scripts/update-readme-rankings.mjs` 同步三语首页、收录概览和贡献者卡片。保留图像署名与授权，投稿账号只用于公开致谢。
+把逐批新增、修订、复查结果与待补项写入[收录与核验记录](UPDATES.zh.md)，按类别整理。更新[分类精选](../content/readme-picks.json)、分类数量、榜单或[社区贡献者](../content/community-contributors.json)后，运行 `node scripts/update-readme-rankings.mjs` 同步三语首页、收录概览和贡献者致谢。保留图像署名与授权，投稿账号只用于公开致谢。
 
 ## 项目长期目标
 

@@ -8,6 +8,10 @@
 
 **[打开图鉴 →](https://selinlee.github.io/ai-moe-atlas/zh/)** · [检索资源](https://selinlee.github.io/ai-moe-atlas/zh/collection/) · [下载素材](https://selinlee.github.io/ai-moe-atlas/zh/assets/) · [参与投稿](https://selinlee.github.io/ai-moe-atlas/zh/contribute/)
 
+[![打开 AI 萌化百科在线图鉴，浏览分类、鲸鱼娘精选和动画热榜](docs/screenshots/home-zh.webp)](https://selinlee.github.io/ai-moe-atlas/zh/)
+
+<sub>截图中的[鲸鱼娘](https://selinlee.github.io/ai-moe-atlas/zh/characters/deep-whale-maid/) · 上善无形 → ZipZipPipe → Small-tailqwq · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)</sub>
+
 <p align="center">
   <a href="public/generated/rough-doodle-v1/openai/doodle-v1.png"><img src="public/generated/rough-doodle-v1/openai/preview.webp" width="14%" alt="GPT"></a>
   <a href="public/generated/rough-doodle-v1/gemini/doodle-v1.png"><img src="public/generated/rough-doodle-v1/gemini/preview.webp" width="14%" alt="Gemini"></a>
@@ -26,36 +30,20 @@
 [![162 角色词条 · 83 收录原图 · 38 素材包 · 可下载代表形象的 AI 家族 30/50](docs/screenshots/overview-zh.svg)](https://selinlee.github.io/ai-moe-atlas/zh/models/)
 
 <table>
-<tr><th width="460">角色与素材</th><th width="460">作品与出处</th></tr>
-<tr><td><a id="characters"></a><a href="https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=characters">🎨 角色图鉴</a> · <strong>162</strong></td><td><a id="animations"></a><a href="https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=animation">🎬 动画与视频</a> · <strong>2796</strong></td></tr>
-<tr><td><a id="personas"></a><a href="https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=personas">💬 角色提示词</a> · <strong>11</strong></td><td><a id="songs"></a><a href="https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=songs">🎵 歌曲</a> · <strong>329</strong></td></tr>
-<tr><td><a id="stickers"></a><a href="https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=stickers">💌 表情包</a> · <strong>18</strong></td><td><a id="comics"></a><a href="https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=comics">📚 漫画</a> · <strong>102</strong></td></tr>
-<tr><td><a id="rigs"></a><a href="https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=rigs">🧩 可动模型</a> · <strong>21</strong></td><td><a id="desktop-pets"></a><a href="https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=interactive">🐾 桌宠与互动</a> · <strong>299</strong></td></tr>
-<tr><td><a id="references"></a><a href="https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=references">🧸 本项目创作</a> · <strong>46</strong></td><td><a id="sources"></a><a href="https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=sources">🔎 作者与出处</a> · <strong>420</strong></td></tr>
+<tr><th width="255">分类 · 数量</th><th width="645">代表作品与出处</th></tr>
+<tr><td><a id="characters"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=characters">🎨 角色</a></strong> 162</td><td><a href="https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-chatgpt/">ZipZipPipe 的 GPT</a> · <a href="https://selinlee.github.io/ai-moe-atlas/zh/characters/qinv-gemini-pro/">Gemini Pro 立绘与表情</a> · <a href="https://selinlee.github.io/ai-moe-atlas/zh/characters/qibai-codex-dragon-girl/">绮白 · Codex 龙女</a></td></tr>
+<tr><td><a id="animations"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=animation">🎬 视频</a></strong> 2796</td><td><a href="https://www.bilibili.com/video/BV1xCai6aE9g/">如果聊天窗口就是她的整个世界</a> · <a href="https://www.bilibili.com/video/BV14F1uzPEPH/">大肥鱼的合租日常 S2</a> · <a href="https://www.bilibili.com/video/BV1B51XzkEVV/">不情愿的龙</a></td></tr>
+<tr><td><a id="personas"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=personas">💬 提示词</a></strong> 11</td><td><a href="https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md">GLM 狐娘</a> · <a href="https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md">小克写作卡</a> · <a href="https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md">大肥鱼 QQ 聊天版</a></td></tr>
+<tr><td><a id="songs"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=songs">🎵 歌曲</a></strong> 329</td><td><a href="https://www.bilibili.com/video/BV1fYpn6SEk9/">人是猫</a> · <a href="https://www.bilibili.com/video/BV14Cnu64ErL/">我的悲伤是水做的</a> · <a href="https://www.bilibili.com/video/BV1a84G6sEu6/">催眠师</a></td></tr>
+<tr><td><a id="stickers"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=stickers">💌 表情包</a></strong> 18</td><td><a href="https://www.bilibili.com/video/BV13xnt6QE6s/">雾雪的大肥鱼与 GPT 娘</a> · <a href="https://www.bilibili.com/opus/1264669110489317411">Gemini 猫娘</a> · <a href="https://www.bilibili.com/video/BV1PCJy6nEm3/">GPT 娘 QQ 表情</a></td></tr>
+<tr><td><a id="comics"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=comics">📚 漫画</a></strong> 102</td><td><a href="https://www.bilibili.com/video/BV15Npa6zE44/">AI GIRLS 初见</a> · <a href="https://note.com/chatgpt_ysd/n/n43469edeace1">吉田的万圣节</a> · <a href="https://note.com/chatgpt_ysd/n/na1af2456310d">Gemini 的自主决定权</a></td></tr>
+<tr><td><a id="rigs"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=rigs">🧩 模型</a></strong> 21</td><td><a href="https://www.bilibili.com/video/BV1djx46iEuH/">欧鲸鲸 Live2D</a> · <a href="https://www.aplaybox.com/details/model/j9z4quaACJV1">蓝色大肥鱼 MMD</a> · <a href="https://www.aplaybox.com/details/model/ayXkRzVflmnd">蓝色小肥鱼 VRM</a></td></tr>
+<tr><td><a id="desktop-pets"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=interactive">🐾 桌宠</a></strong> 299</td><td><a href="https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md">Deepy 像素鲸鱼</a> · <a href="https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md">Copiwaifu</a> · <a href="https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md">Kimi 娘任务提醒</a></td></tr>
+<tr><td><a id="references"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=references">🧸 本项目</a></strong> 46</td><td><a href="https://selinlee.github.io/ai-moe-atlas/zh/chibi/">三视图</a> · <a href="docs/DOODLE.zh.md">涂鸦头像</a> · <a href="https://selinlee.github.io/ai-moe-atlas/zh/emotes/">表情包</a> · <a href="https://selinlee.github.io/ai-moe-atlas/zh/douyin/">抖音作品</a> · <a href="https://www.douyin.com/user/MS4wLjABAAAAa3lc_FI5WmPENMLwdN7Ij4r5iNxAM09Ny0rPcB2Ow4E">抖音主页</a> · <a href="https://space.bilibili.com/3706970263521942">B 站主页</a></td></tr>
+<tr><td><a id="sources"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=sources">🔎 出处</a></strong> 420</td><td><a href="https://www.bilibili.com/opus/1231977657712771073">上善无形的鲸鱼娘</a> · <a href="https://www.bilibili.com/opus/1273349110528737288">ZipZipPipe 的 Gemini 家族</a> · <a href="https://note.com/chatgpt_ysd/n/n8f944ccfc36e">カワムラ的ヨシコ</a></td></tr>
 </table>
 
-<a id="contributors"></a>
-
-## 社区贡献者
-
-感谢大家分享角色和创作资料。点击缩略图查看词条。 [我也要投稿 →](https://selinlee.github.io/ai-moe-atlas/zh/contribute/)
-
-<table>
-<tr>
-<td align="center" width="460" valign="top">
-  <a href="https://selinlee.github.io/ai-moe-atlas/zh/characters/reiyuki-gemini-chan/"><img src="public/collected/reiyuki-gemini-chan/portrait/preview.webp" width="148" alt="Gemini 酱"><br><strong>Gemini 酱</strong></a><br>
-  <a href="https://github.com/YukiTojo">@YukiTojo</a> · <a href="https://github.com/SelinLee/ai-moe-atlas/issues/5">#5</a>
-  <p>分享了设定立绘、三视图和三语设计说明。</p>
-  <sub><a href="https://www.pixiv.net/artworks/153130259">ReiYuki</a> · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a></sub>
-</td>
-<td align="center" width="460" valign="top">
-  <a href="https://selinlee.github.io/ai-moe-atlas/zh/characters/mk21-muse-miemie/"><img src="public/collected/mk21-muse-miemie/portrait/preview.webp" width="148" alt="咩咩 · Meta Muse"><br><strong>咩咩 · Meta Muse</strong></a><br>
-  <a href="https://github.com/Me109K4C3">@Me109K4C3</a> · <a href="https://github.com/SelinLee/ai-moe-atlas/issues/4">#4</a>
-  <p>分享了角色设定、全身立绘和 Live2D 静态底图。</p>
-  <sub><a href="https://github.com/Me109K4C3/miemie-persona/blob/b865395b191e300227cf35609cbaf93c44fc0483/README.md">MK-21 与咩咩 (Muse)</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></sub>
-</td>
-</tr>
-</table>
+<p><a id="contributors"></a>💗 <strong>社区贡献者</strong>　<a href="https://github.com/YukiTojo">@YukiTojo</a> <a href="https://selinlee.github.io/ai-moe-atlas/zh/characters/reiyuki-gemini-chan/">Gemini 酱</a> <a href="https://github.com/SelinLee/ai-moe-atlas/issues/5">#5</a>　·　<a href="https://github.com/Me109K4C3">@Me109K4C3</a> <a href="https://selinlee.github.io/ai-moe-atlas/zh/characters/mk21-muse-miemie/">咩咩 · Meta Muse</a> <a href="https://github.com/SelinLee/ai-moe-atlas/issues/4">#4</a></p>
 
 <!-- overview:end -->
 
@@ -235,11 +223,7 @@ GPT、Gemini、Claude、Kimi、Qwen 的社区设计：ZipZipPipe；DeepSeek：�
 </details>
 
 <details>
-<summary>网站预览与操作演示</summary>
-
-[![打开 AI 萌化百科在线图鉴，浏览分类、鲸鱼娘精选和动画热榜](docs/screenshots/home-zh.webp)](https://selinlee.github.io/ai-moe-atlas/zh/)
-
-<sub>截图中的[鲸鱼娘](https://selinlee.github.io/ai-moe-atlas/zh/characters/deep-whale-maid/) · 上善无形 → ZipZipPipe → Small-tailqwq · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)</sub>
+<summary>15 秒操作演示</summary>
 
 ![实际筛选结果预览（仅索引条目，无第三方作品图）](public/demo/discovery-zh.png)
 

@@ -82,7 +82,7 @@ for (const [file, lang, directory, timeline, galleries] of layouts) {
   }),expected.map((row,index)=>[index+1,row.stars,row.url]));
   assert.ok(desktop.includes(`(https://selinlee.github.io/ai-moe-atlas/${lang}/resources/?category=interactive)`));
  });
- test(`${file}: the overview, directory and contributor cards match the published entries`,async()=>{
+ test(`${file}: the overview, featured links and contributor credits match the published entries`,async()=>{
   const markdown = await read(file);
   const archive = await read(`docs/UPDATES.${lang}.md`);
   const contents = markdown.split('<!-- overview:start -->')[1].split('<!-- overview:end -->')[0].trim();
@@ -104,24 +104,28 @@ for (const [file, lang, directory, timeline, galleries] of layouts) {
    'desktop-pets': records.filter(record => record.category === 'interactive').length,
    sources: records.filter(record => record.category === 'sources').length + unlistedSourceLeads(records, leads).length
   };
-  const generated = readmeOverview(lang, {characters, baselines, reviews, contributors, counts});
+  const generated = readmeOverview(lang, {characters, baselines, reviews, contributors, counts, resourceById, projectChannels});
   assert.equal(contents, generated.markdown);
   assert.equal(await read(`docs/screenshots/overview-${lang}.svg`), generated.svg);
   assert.equal((generated.svg.match(/<rect x=/g) ?? []).length, baselines.length);
+  const credits = contents.split('<a id="contributors"></a>')[1];
+  assert.ok(credits && credits.trim().split('\n').length === 1);
+  assert.doesNotMatch(credits, /<table|<img|<h[1-6]/);
   const expected = new Map([['YukiTojo', [5, 'reiyuki-gemini-chan']], ['Me109K4C3', [4, 'mk21-muse-miemie']]]);
   for (const [login, [issue, characterId]] of expected) {
     const person = contributors.find(c => c.login === login);
     assert.equal(person.issue, issue);
     assert.equal(person.characterId, characterId);
     const c = characters.find(c => c.id === characterId);
-    assert.ok(allowsUse(reviews, characterId, 'readme-demo'));
     assert.ok(allowsUse(reviews, characterId, 'featured'));
     assert.ok(person.title[lang]?.trim() && person.contribution[lang]?.trim());
     for (const link of [`https://github.com/${login}`, `https://github.com/SelinLee/ai-moe-atlas/issues/${issue}`,
-                       `https://selinlee.github.io/ai-moe-atlas/${lang}/characters/${characterId}/`, c.originalPublication, c.licenseUrl]) {
-      assert.ok(contents.includes(`href="${link}"`), link);
+                       `https://selinlee.github.io/ai-moe-atlas/${lang}/characters/${characterId}/`]) {
+      assert.ok(credits.includes(`href="${link}"`), link);
     }
-    assert.ok(contents.includes(c.author) && contents.includes(`src="public/${c.preview}"`));
+    assert.ok(credits.includes(person.title[lang]));
+    assert.ok(archive.includes(c.originalPublication), c.originalPublication);
+    assert.ok((markdown + archive).includes(c.licenseUrl), c.licenseUrl);
   }
   const picks = archive.split('<a id="references"></a>')[0].split('\n').filter(line => line.startsWith('**['));
   assert.equal(picks.length, categories.length);
@@ -132,6 +136,9 @@ for (const [file, lang, directory, timeline, galleries] of layouts) {
    assert.ok(contents.includes(`<a id="${category}"></a>`));
    const entries = picks.find(row => row.includes(`](#${category})`)).split('** · ')[1];
    const targets = [...entries.matchAll(/\[[^\]]+\]\(([^)]+)\)/g)].map(match=>match[1]);
+   const row = contents.split('\n').find(line => line.includes(`<a id="${category}"></a>`));
+   const featured = [...row.split('</td><td>')[1].matchAll(/href="([^"]+)"/g)].map(match => match[1]);
+   assert.deepEqual(featured, targets.map(url => url.startsWith('DOODLE.') ? 'docs/' + url : url), category);
    if (category === 'references') {
     assert.deepEqual(targets, [
      `https://selinlee.github.io/ai-moe-atlas/${lang}/chibi/`, `DOODLE.${lang}.md`, `https://selinlee.github.io/ai-moe-atlas/${lang}/emotes/`,
@@ -169,7 +176,10 @@ for (const [file, lang, directory, timeline, galleries] of layouts) {
   const preview = screenshots[lang];
   const path = `docs/screenshots/${preview.file}`;
   assert.equal(preview.url, `https://selinlee.github.io/ai-moe-atlas/${lang}/`);
-  assert.ok(markdown.includes(`](${path})](${preview.url})`), 'Screenshot links to the localized homepage');
+  assert.ok(intro.includes(`](${path})](${preview.url})`), 'The original screenshot links to the homepage above the directory');
+  assert.ok(intro.indexOf(path) < intro.indexOf('rough-doodle-v1'));
+  assert.doesNotMatch(intro, /<details/);
+  assert.equal(markdown.split(path).length, 2);
   assert.equal(createHash('sha256').update(await readFile(new URL(path,root))).digest('hex'), preview.sha256);
   assert.match(intro, /<img src="public\/generated\/rough-doodle-v1\//);
   const gallery = markdown.slice(galleryStart);

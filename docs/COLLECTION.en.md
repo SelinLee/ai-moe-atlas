@@ -1,6 +1,6 @@
 # Collection manual
 
-Add batch notes, corrections, source checks and open items to the [collection and review log](UPDATES.en.md) by category. After updating counts, rankings or [community contributors](../content/community-contributors.json), run `node scripts/update-readme-rankings.mjs` to refresh all three READMEs, their graphics and contributor cards. Retain artist credits and permissions. Contributor listings acknowledge submissions only.
+Add batch notes, corrections, source checks and open items to the [collection and review log](UPDATES.en.md) by category. After updating [featured links](../content/readme-picks.json), counts, rankings or [community contributors](../content/community-contributors.json), run `node scripts/update-readme-rankings.mjs` to refresh all three READMEs, their graphics and contributor credits. Retain artist credits and permissions. Contributor listings acknowledge submissions only.
 
 ## Long-term project goals
 

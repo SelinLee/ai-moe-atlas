@@ -54,7 +54,7 @@ SelinLee 基于社区已有角色形象，用 AI 制作三视图、参考图、�
 
 甶丶的 MOSS 娘新增奇幻和科技两套高清立绘与三视图。四张 PNG 均保留作者署名，采用 CC BY-NC-SA 4.0。 [MOSS 娘 · 原图和素材包](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-moss/) · [逐图核验](../content/research/2026-12-12/fuh-moss-portraits-and-turnarounds.json)
 
-咩咩是 Meta Muse 的绵羊少女拟人形象。收录 MK-21 与咩咩 (Muse) 提供的全身立绘、角色设定图和 Live2D 静态底图。 [咩咩 · Meta Muse](https://selinlee.github.io/ai-moe-atlas/zh/characters/mk21-muse-miemie/) · [CC BY 4.0](https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/LICENSE)
+咩咩是 Meta Muse 的绵羊少女拟人形象。收录 MK-21 与咩咩 (Muse) 提供的全身立绘、角色设定图和 Live2D 静态底图。 [咩咩 · Meta Muse](https://selinlee.github.io/ai-moe-atlas/zh/characters/mk21-muse-miemie/) · [CC BY 4.0](https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/LICENSE) · [咩咩原作](https://github.com/Me109K4C3/miemie-persona/blob/b865395b191e300227cf35609cbaf93c44fc0483/README.md) · [许可条款](https://creativecommons.org/licenses/by/4.0/)
 
 收录绮白的角色设定，核对固定版本的动画预览和角色帧清单。 [绮白 · 角色出处](https://selinlee.github.io/ai-moe-atlas/zh/characters/qibai-codex-dragon-girl/)
 

@@ -54,7 +54,7 @@ SelinLee がコミュニティのキャラクターを基に、AI で三面図�
 
 甶丶による MOSS 娘の幻想版・科学版の高解像度立ち絵と三面図を収録しました。PNG 4点は作者の署名を保持し、CC BY-NC-SA 4.0 で配布します。 [MOSS 娘の原画と素材集](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-moss/) · [画像ごとの確認記録](../content/research/2026-12-12/fuh-moss-portraits-and-turnarounds.json)
 
-Meta Muse を擬人化した羊の女の子、咩咩を収録しました。MK-21 と咩咩 (Muse) による全身立ち絵、設定画、Live2D 用の正面原画を公開しています。 [咩咩（Miemie）· Meta Muse](https://selinlee.github.io/ai-moe-atlas/ja/characters/mk21-muse-miemie/) · [CC BY 4.0](https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/LICENSE)
+Meta Muse を擬人化した羊の女の子、咩咩を収録しました。MK-21 と咩咩 (Muse) による全身立ち絵、設定画、Live2D 用の正面原画を公開しています。 [咩咩（Miemie）· Meta Muse](https://selinlee.github.io/ai-moe-atlas/ja/characters/mk21-muse-miemie/) · [CC BY 4.0](https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/LICENSE) · [咩咩の原作](https://github.com/Me109K4C3/miemie-persona/blob/b865395b191e300227cf35609cbaf93c44fc0483/README.md) · [利用条件](https://creativecommons.org/licenses/by/4.0/)
 
 綺白のキャラクターを追加。固定版のアニメーションプレビューと画像マニフェストを照合。 [綺白 · キャラクターの出典](https://selinlee.github.io/ai-moe-atlas/ja/characters/qibai-codex-dragon-girl/)
 

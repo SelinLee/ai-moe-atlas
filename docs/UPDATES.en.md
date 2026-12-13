@@ -54,7 +54,7 @@ Explore the fantasy and technology designs for [LongCat](https://selinlee.github
 
 The MOSS set by 甶丶 pairs fantasy and technology portraits with matching turnarounds. All four PNGs retain the artist’s credit and use CC BY-NC-SA 4.0. [MOSS originals and pack](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-moss/) · [Image verification](../content/research/2026-12-12/fuh-moss-portraits-and-turnarounds.json)
 
-Meet Miemie, a fan-made sheep girl inspired by Meta Muse. MK-21 and Miemie (Muse) shared a full-body portrait, a character sheet and a static Live2D base. [Miemie · Meta Muse](https://selinlee.github.io/ai-moe-atlas/en/characters/mk21-muse-miemie/) · [CC BY 4.0](https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/LICENSE)
+Meet Miemie, a fan-made sheep girl inspired by Meta Muse. MK-21 and Miemie (Muse) shared a full-body portrait, a character sheet and a static Live2D base. [Miemie · Meta Muse](https://selinlee.github.io/ai-moe-atlas/en/characters/mk21-muse-miemie/) · [CC BY 4.0](https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/LICENSE) · [Original artwork](https://github.com/Me109K4C3/miemie-persona/blob/b865395b191e300227cf35609cbaf93c44fc0483/README.md) · [License terms](https://creativecommons.org/licenses/by/4.0/)
 
 Added Qibai’s character entry and checked the animated preview and artwork manifest at the exact revision. [Qibai · Character Source](https://selinlee.github.io/ai-moe-atlas/en/characters/qibai-codex-dragon-girl/)
 

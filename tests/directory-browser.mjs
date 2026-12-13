@@ -58,13 +58,15 @@ try {
     }[lang]);
     assert.equal(await community.locator('li').count(), contributors.length);
     assert.equal(await page.locator('footer a[href$="/'+lang+'/#contributors"]').count(), 1);
-    for (const { login, issue, characterId, contribution } of contributors) {
-      const card = community.locator('li').filter({hasText: '@' + login});
-      assert.ok((await card.innerText()).includes(contribution[lang]));
-      assert.equal(await card.locator('a[href="https://github.com/'+login+'"]').count(), 1);
-      assert.equal(await card.locator('a[href="https://github.com/SelinLee/ai-moe-atlas/issues/'+issue+'"]').count(), 1);
-      assert.ok(await card.locator('a[href$="/'+lang+'/characters/'+characterId+'/"] img').isVisible());
-      assert.ok(await card.locator('a[href^="https://creativecommons.org/"]').isVisible());
+    assert.equal(await community.locator('img').count(), 0);
+    assert.equal(await community.locator('a[href$="/'+lang+'/contribute/"]').count(), 1);
+    for (const { login, issue, characterId, contribution, title } of contributors) {
+      const item = community.locator('li').filter({hasText: '@' + login});
+      assert.ok(await item.locator('a[href="https://github.com/'+login+'"]').isVisible());
+      const issueLink = item.locator('a[href="https://github.com/SelinLee/ai-moe-atlas/issues/'+issue+'"]');
+      assert.ok(await issueLink.isVisible());
+      assert.equal(await issueLink.getAttribute('title'), contribution[lang]);
+      assert.equal(await item.locator('a[href$="/'+lang+'/characters/'+characterId+'/"]').innerText(), title[lang]);
     }
     const theme = page.locator('#theme-preference');
     const surface = () => page.locator('.site-header').evaluate(el => getComputedStyle(el).backgroundColor);

@@ -154,7 +154,7 @@ for (const [lang, copy] of Object.entries(text)) {
   const starParts = [copy.starIntro, [copy.starHeader, '| ---: | --- | ---: |', ...starRows].join('\n'),
     `[${copy.starBrowse}](${starsUrl}) · [${copy.starEvidence}](${registry.interactiveStarEvidence.path})`];
   updated = replaceRanking(updated, 'interactive', starParts, copy.file);
-  const { markdown, svg } = readmeOverview(lang, { characters, baselines, reviews, contributors, counts: directoryCounts });
+  const { markdown, svg } = readmeOverview(lang, { characters, baselines, reviews, contributors, counts: directoryCounts, resourceById: byId, projectChannels });
   const overview = /<!-- overview:start -->[\s\S]*?<!-- overview:end -->/;
   if (!overview.test(updated)) throw new Error(`Missing overview markers in ${copy.file}`);
   updated = updated.replace(overview, () => `<!-- overview:start -->\n\n${markdown}\n\n<!-- overview:end -->`);

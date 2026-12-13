@@ -1,6 +1,6 @@
 # 収集マニュアル
 
-追加・修正・出典確認の記録と調査中の項目は、[収録・確認記録](UPDATES.ja.md)にカテゴリ別に追記します。件数、順位、[コミュニティ貢献者](../content/community-contributors.json)を更新したら、`node scripts/update-readme-rankings.mjs` で3言語の README、集計図、投稿者カードを同期します。作品のクレジットと利用条件は保持し、投稿アカウントは謝辞にのみ使います。
+追加・修正・出典確認の記録と調査中の項目は、[収録・確認記録](UPDATES.ja.md)にカテゴリ別に追記します。[カテゴリ別の代表作](../content/readme-picks.json)、件数、順位、[コミュニティ貢献者](../content/community-contributors.json)を更新したら、`node scripts/update-readme-rankings.mjs` で3言語の README、集計図、投稿者への謝辞を同期します。作品のクレジットと利用条件は保持し、投稿アカウントは謝辞にのみ使います。
 
 ## プロジェクトの長期目標
 

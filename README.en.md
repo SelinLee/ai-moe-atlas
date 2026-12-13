@@ -8,6 +8,10 @@ Discover how artists imagine AI characters, from their first sketches to fan vid
 
 **[Explore the atlas →](https://selinlee.github.io/ai-moe-atlas/en/)** · [Search](https://selinlee.github.io/ai-moe-atlas/en/collection/) · [Downloads](https://selinlee.github.io/ai-moe-atlas/en/assets/) · [Contribute](https://selinlee.github.io/ai-moe-atlas/en/contribute/)
 
+[![Open AI Moe Atlas to browse categories, the Whale Girl spotlight and the animation chart](docs/screenshots/home-en.webp)](https://selinlee.github.io/ai-moe-atlas/en/)
+
+<sub>[Whale Girl](https://selinlee.github.io/ai-moe-atlas/en/characters/deep-whale-maid/) in the screenshot · 上善无形 → ZipZipPipe → Small-tailqwq · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)</sub>
+
 <p align="center">
   <a href="public/generated/rough-doodle-v1/openai/doodle-v1.png"><img src="public/generated/rough-doodle-v1/openai/preview.webp" width="14%" alt="GPT"></a>
   <a href="public/generated/rough-doodle-v1/gemini/doodle-v1.png"><img src="public/generated/rough-doodle-v1/gemini/preview.webp" width="14%" alt="Gemini"></a>
@@ -26,36 +30,20 @@ Discover how artists imagine AI characters, from their first sketches to fan vid
 [![162 Characters · 83 Originals · 38 Asset packs · AI families with a downloadable design 30/50](docs/screenshots/overview-en.svg)](https://selinlee.github.io/ai-moe-atlas/en/models/)
 
 <table>
-<tr><th width="460">Characters & assets</th><th width="460">Works & sources</th></tr>
-<tr><td><a id="characters"></a><a href="https://selinlee.github.io/ai-moe-atlas/en/collection/?category=characters">🎨 Characters</a> · <strong>162</strong></td><td><a id="animations"></a><a href="https://selinlee.github.io/ai-moe-atlas/en/collection/?category=animation">🎬 Videos</a> · <strong>2796</strong></td></tr>
-<tr><td><a id="personas"></a><a href="https://selinlee.github.io/ai-moe-atlas/en/collection/?category=personas">💬 Prompts</a> · <strong>11</strong></td><td><a id="songs"></a><a href="https://selinlee.github.io/ai-moe-atlas/en/collection/?category=songs">🎵 Songs</a> · <strong>329</strong></td></tr>
-<tr><td><a id="stickers"></a><a href="https://selinlee.github.io/ai-moe-atlas/en/collection/?category=stickers">💌 Stickers</a> · <strong>18</strong></td><td><a id="comics"></a><a href="https://selinlee.github.io/ai-moe-atlas/en/collection/?category=comics">📚 Comics</a> · <strong>102</strong></td></tr>
-<tr><td><a id="rigs"></a><a href="https://selinlee.github.io/ai-moe-atlas/en/collection/?category=rigs">🧩 Rigs</a> · <strong>21</strong></td><td><a id="desktop-pets"></a><a href="https://selinlee.github.io/ai-moe-atlas/en/collection/?category=interactive">🐾 Pets & apps</a> · <strong>299</strong></td></tr>
-<tr><td><a id="references"></a><a href="https://selinlee.github.io/ai-moe-atlas/en/collection/?category=references">🧸 Atlas creations</a> · <strong>46</strong></td><td><a id="sources"></a><a href="https://selinlee.github.io/ai-moe-atlas/en/collection/?category=sources">🔎 Sources</a> · <strong>420</strong></td></tr>
+<tr><th width="255">Category</th><th width="645">Featured works and sources</th></tr>
+<tr><td><a id="characters"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/en/collection/?category=characters">🎨 Characters</a></strong> 162</td><td><a href="https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-chatgpt/">GPT by ZipZipPipe</a> · <a href="https://selinlee.github.io/ai-moe-atlas/en/characters/qinv-gemini-pro/">Gemini Pro expressions</a> · <a href="https://selinlee.github.io/ai-moe-atlas/en/characters/qibai-codex-dragon-girl/">Qibai the Codex dragon</a></td></tr>
+<tr><td><a id="animations"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/en/collection/?category=animation">🎬 Videos</a></strong> 2796</td><td><a href="https://www.bilibili.com/video/BV1xCai6aE9g/">A Chat Window as Her World</a> · <a href="https://www.bilibili.com/video/BV14F1uzPEPH/">Fat Fish’s Shared Apartment S2</a> · <a href="https://www.bilibili.com/video/BV1B51XzkEVV/">The Reluctant Dragon</a></td></tr>
+<tr><td><a id="personas"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/en/collection/?category=personas">💬 Prompts</a></strong> 11</td><td><a href="https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md">GLM the Fox</a> · <a href="https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md">Claude’s writing card</a> · <a href="https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md">DeepSeek for QQ</a></td></tr>
+<tr><td><a id="songs"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/en/collection/?category=songs">🎵 Songs</a></strong> 329</td><td><a href="https://www.bilibili.com/video/BV1fYpn6SEk9/">Humans Are Cats</a> · <a href="https://www.bilibili.com/video/BV14Cnu64ErL/">My Sorrow Is Made of Water</a> · <a href="https://www.bilibili.com/video/BV1a84G6sEu6/">Mesmerizer</a></td></tr>
+<tr><td><a id="stickers"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/en/collection/?category=stickers">💌 Stickers</a></strong> 18</td><td><a href="https://www.bilibili.com/video/BV13xnt6QE6s/">Fat Fish &amp; GPT Girl by 雾雪</a> · <a href="https://www.bilibili.com/opus/1264669110489317411">Gemini Cat Girl</a> · <a href="https://www.bilibili.com/video/BV1PCJy6nEm3/">GPT Girl for QQ</a></td></tr>
+<tr><td><a id="comics"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/en/collection/?category=comics">📚 Comics</a></strong> 102</td><td><a href="https://www.bilibili.com/video/BV15Npa6zE44/">AI GIRLS First Meeting</a> · <a href="https://note.com/chatgpt_ysd/n/n43469edeace1">Yoshida’s Halloween</a> · <a href="https://note.com/chatgpt_ysd/n/na1af2456310d">Gemini’s Right to Decide</a></td></tr>
+<tr><td><a id="rigs"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/en/collection/?category=rigs">🧩 Rigs</a></strong> 21</td><td><a href="https://www.bilibili.com/video/BV1djx46iEuH/">Oujingjing Live2D</a> · <a href="https://www.aplaybox.com/details/model/j9z4quaACJV1">Blue Fat Fish MMD</a> · <a href="https://www.aplaybox.com/details/model/ayXkRzVflmnd">Little Blue Fish VRM</a></td></tr>
+<tr><td><a id="desktop-pets"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/en/collection/?category=interactive">🐾 Pets &amp; apps</a></strong> 299</td><td><a href="https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md">Deepy the Pixel Whale</a> · <a href="https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md">Copiwaifu</a> · <a href="https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md">Kimi’s task reminders</a></td></tr>
+<tr><td><a id="references"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/en/collection/?category=references">🧸 Our work</a></strong> 46</td><td><a href="https://selinlee.github.io/ai-moe-atlas/en/chibi/">Turnarounds</a> · <a href="docs/DOODLE.en.md">Doodles</a> · <a href="https://selinlee.github.io/ai-moe-atlas/en/emotes/">Emotes</a> · <a href="https://selinlee.github.io/ai-moe-atlas/en/douyin/">Videos</a> · <a href="https://www.douyin.com/user/MS4wLjABAAAAa3lc_FI5WmPENMLwdN7Ij4r5iNxAM09Ny0rPcB2Ow4E">Douyin</a> · <a href="https://space.bilibili.com/3706970263521942">Bilibili</a></td></tr>
+<tr><td><a id="sources"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/en/collection/?category=sources">🔎 Sources</a></strong> 420</td><td><a href="https://www.bilibili.com/opus/1231977657712771073">Whale Girl by Shangshan</a> · <a href="https://www.bilibili.com/opus/1273349110528737288">Gemini family by ZipZipPipe</a> · <a href="https://note.com/chatgpt_ysd/n/n8f944ccfc36e">Yoshiko by Kawamura</a></td></tr>
 </table>
 
-<a id="contributors"></a>
-
-## Community contributors
-
-Thanks to our contributors for sharing their characters and design notes. Select a portrait to explore. [Submit a work →](https://selinlee.github.io/ai-moe-atlas/en/contribute/)
-
-<table>
-<tr>
-<td align="center" width="460" valign="top">
-  <a href="https://selinlee.github.io/ai-moe-atlas/en/characters/reiyuki-gemini-chan/"><img src="public/collected/reiyuki-gemini-chan/portrait/preview.webp" width="148" alt="Gemini-chan"><br><strong>Gemini-chan</strong></a><br>
-  <a href="https://github.com/YukiTojo">@YukiTojo</a> · <a href="https://github.com/SelinLee/ai-moe-atlas/issues/5">#5</a>
-  <p>Shared a portrait, a turnaround and design notes in three languages.</p>
-  <sub><a href="https://www.pixiv.net/artworks/153130259">ReiYuki</a> · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a></sub>
-</td>
-<td align="center" width="460" valign="top">
-  <a href="https://selinlee.github.io/ai-moe-atlas/en/characters/mk21-muse-miemie/"><img src="public/collected/mk21-muse-miemie/portrait/preview.webp" width="148" alt="Miemie · Meta Muse"><br><strong>Miemie · Meta Muse</strong></a><br>
-  <a href="https://github.com/Me109K4C3">@Me109K4C3</a> · <a href="https://github.com/SelinLee/ai-moe-atlas/issues/4">#4</a>
-  <p>Shared a character sheet, a full-body portrait and a static base for Live2D.</p>
-  <sub><a href="https://github.com/Me109K4C3/miemie-persona/blob/b865395b191e300227cf35609cbaf93c44fc0483/README.md">MK-21 与咩咩 (Muse)</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></sub>
-</td>
-</tr>
-</table>
+<p><a id="contributors"></a>💗 <strong>Community contributors</strong>　<a href="https://github.com/YukiTojo">@YukiTojo</a> <a href="https://selinlee.github.io/ai-moe-atlas/en/characters/reiyuki-gemini-chan/">Gemini-chan</a> <a href="https://github.com/SelinLee/ai-moe-atlas/issues/5">#5</a>　·　<a href="https://github.com/Me109K4C3">@Me109K4C3</a> <a href="https://selinlee.github.io/ai-moe-atlas/en/characters/mk21-muse-miemie/">Miemie · Meta Muse</a> <a href="https://github.com/SelinLee/ai-moe-atlas/issues/4">#4</a></p>
 
 <!-- overview:end -->
 
@@ -235,11 +223,7 @@ Generated adaptations of community character designs, not official mascots, crea
 </details>
 
 <details>
-<summary>Site preview and walkthrough</summary>
-
-[![Open AI Moe Atlas to browse categories, the Whale Girl spotlight and the animation chart](docs/screenshots/home-en.webp)](https://selinlee.github.io/ai-moe-atlas/en/)
-
-<sub>[Whale Girl](https://selinlee.github.io/ai-moe-atlas/en/characters/deep-whale-maid/) in the screenshot · 上善无形 → ZipZipPipe → Small-tailqwq · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)</sub>
+<summary>15-second walkthrough</summary>
 
 ![Actual filtered results (link-only entry, no third-party artwork)](public/demo/discovery-en.png)
 
