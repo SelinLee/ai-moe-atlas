@@ -29,6 +29,8 @@ Discover how artists imagine AI characters, from their first sketches to fan vid
 
 [![162 Characters · 83 Originals · 38 Asset packs · AI families with a downloadable design 30/50](docs/screenshots/overview-en.svg)](https://selinlee.github.io/ai-moe-atlas/en/models/)
 
+<sub>[Whale Girl · Vector redraw of an AI emote](https://selinlee.github.io/ai-moe-atlas/en/emotes/) · SelinLee · [上善无形](https://www.bilibili.com/opus/1231977657712771073) → [ZipZipPipe](https://t.bilibili.com/1231980045693616162) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)</sub>
+
 <table>
 <tr><th width="255">Category</th><th width="645">Featured works and sources</th></tr>
 <tr><td><a id="characters"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/en/collection/?category=characters">🎨 Characters</a></strong> 162</td><td><a href="https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-chatgpt/">GPT by ZipZipPipe</a> · <a href="https://selinlee.github.io/ai-moe-atlas/en/characters/qinv-gemini-pro/">Gemini Pro expressions</a> · <a href="https://selinlee.github.io/ai-moe-atlas/en/characters/qibai-codex-dragon-girl/">Qibai the Codex dragon</a></td></tr>

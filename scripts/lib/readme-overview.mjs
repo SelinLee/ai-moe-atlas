@@ -1,9 +1,12 @@
+import { readFileSync } from 'node:fs';
+import emotes from '../../public/generated/doodle-emotes-v1/manifest.json' with { type: 'json' };
 import picks from '../../content/readme-picks.json' with { type: 'json' };
 import { repo } from '../../src/lib/repo.mjs';
 import { allowsUse } from '../../src/lib/usage-policy.mjs';
 
 const copy = {
   zh: {
+    emote: '鲸鱼娘比心 · AI 表情矢量改绘',
     metrics: ['角色词条', '收录原图', '素材包'], coverage: '可下载代表形象的 AI 家族',
     columns: ['分类 · 数量', '代表作品与出处'],
     projects: ['三视图', '涂鸦头像', '表情包', '抖音作品', '抖音主页', 'B 站主页'],
@@ -11,6 +14,7 @@ const copy = {
     community: '社区贡献者',
   },
   en: {
+    emote: 'Whale Girl · Vector redraw of an AI emote',
     metrics: ['Characters', 'Originals', 'Asset packs'], coverage: 'AI families with a downloadable design',
     columns: ['Category', 'Featured works and sources'],
     projects: ['Turnarounds', 'Doodles', 'Emotes', 'Videos', 'Douyin', 'Bilibili'],
@@ -18,6 +22,7 @@ const copy = {
     community: 'Community contributors',
   },
   ja: {
+    emote: 'クジラ娘の指ハート · AI 生成スタンプのベクター化',
     metrics: ['キャラクター', '収録原画', '素材パック'], coverage: '代表キャラを配布中の AI ファミリー',
     columns: ['分類 · 件数', '代表作と出典'],
     projects: ['三面図', '落書き', 'スタンプ', '動画', '抖音ホーム', 'Bilibili ホーム'],
@@ -32,27 +37,65 @@ const categories = [
   ['references','🧸'], ['sources','🔎'],
 ];
 
-// This image is served directly by GitHub. Use system fonts and no external assets.
-function overviewGraphic({ metrics, coverage }, { totals, ready, families }) {
-  const colors = ['#abf5cf', '#ffdf9e', '#cbd1ff'];
+// GitHub raw blocks embedded raster images when the SVG is opened directly.
+const whale = emotes.characters.find(c => c.id === 'deepseek');
+const whaleUrl = whale.attribution.find(a => a.role === 'original-character').publication;
+const maidUrl = 'https://t.bilibili.com/1231980045693616162';
+const sticker = readFileSync(new URL('./whale-sticker.svg', import.meta.url), 'utf8').trim();
+
+function overviewGraphic({ metrics, coverage, emote }, { totals, ready, families }) {
+  const ink = ['#3977cb', '#d54f80', '#8160c7'];
+  const highlights = ['#d6edff', '#ffdeea', '#eae0ff'];
   const alt = [...metrics.map((label, i) => totals[i] + ' ' + label), coverage + ' ' + ready + '/' + families].join(' · ');
-  const gap = 4;
-  const step = (820 + gap) / families;
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="232" viewBox="0 0 900 232" role="img" aria-labelledby="title">
+  const step = 584 / families;
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="254" viewBox="0 0 900 254" role="img" aria-labelledby="title" aria-describedby="credit">
   <title id="title">${alt}</title>
-  <rect width="900" height="232" rx="22" fill="#143e39"/>
-  <path d="M300 29v82M600 29v82" stroke="#42625f" stroke-width="2"/>
-  <g font-family="system-ui, sans-serif" fill="#f6faf7">
+  <desc id="credit">${emote} · ${emotes.creator} · 上善无形 ${whaleUrl} · ZipZipPipe ${maidUrl} · ${whale.rights.licenseUrl}</desc>
+  <defs>
+    <pattern id="gingham" width="32" height="32" patternUnits="userSpaceOnUse">
+      <rect width="32" height="32" fill="#e8f6ff"/>
+      <path d="M0 8h32M8 0v32" stroke="#aedbff" stroke-opacity=".48" stroke-width="16"/>
+    </pattern>
+    <path id="spark" d="M0-14Q2-2 11 0Q2 2 0 14Q-2 2-11 0Q-2-2 0-14Z" fill="#ffda69" stroke="#f6a542" stroke-width="2" stroke-linejoin="round"/>
+    <path id="heart" d="M0 11C-4 8-14 2-13-5C-12-12-4-13 0-7C5-14 13-11 13-5C14 2 4 8 0 11Z" fill="#ff789c" stroke="#fff" stroke-width="3.5" stroke-linejoin="round"/>
+    <filter id="sticker" color-interpolation-filters="sRGB">
+      <feMorphology in="SourceAlpha" operator="dilate" radius="4" result="rim"/>
+      <feFlood flood-color="white"/>
+      <feComposite in2="rim" operator="in"/>
+      <feDropShadow dx="0" dy="3" stdDeviation="1" flood-color="#719ad0" flood-opacity=".45"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="900" height="254" rx="28" fill="url(#gingham)"/>
+  <g transform="translate(226 14)">
+    <rect width="658" height="228" rx="24" fill="#99bde6"/>
+    <rect width="658" height="225" rx="24" fill="#fffefd"/>
+    <rect transform="translate(7 7)" width="644" height="211" rx="19" stroke="#b3d7f7" stroke-dasharray="5 6" stroke-linecap="round" stroke-width="2" fill="none"/>
+  </g>
+  <svg y="2" width="250" height="250" filter="url(#sticker)">
+    ${sticker}
+  </svg>
+  <use href="#heart" transform="translate(38 63) rotate(-18) scale(1.25)"/>
+  <use href="#heart" transform="translate(62 38) rotate(12) scale(.74)"/>
+  <use href="#spark" transform="translate(201 40) rotate(12)"/>
+  <use href="#spark" transform="translate(217 63) scale(.6)"/>
+  <use href="#spark" transform="translate(26 225) rotate(-10) scale(.82)"/>
+  <path d="M458 51v67M652 51v67" stroke="#d6e2f3" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 10"/>
+  <g font-family="ui-rounded, 'Arial Rounded MT Bold', system-ui, sans-serif" font-weight="700" fill="#37476d">
     <g text-anchor="middle">${metrics.map((label, i) => `
-      <text x="${150+i*300}" y="69" fill="${colors[i]}" font-size="57" font-weight="750">${totals[i]}</text>
-      <text x="${150+i*300}" y="107" font-size="28" font-weight="500">${label}</text>`).join('')}
+      <g transform="translate(${361+i*194} 0)">
+        <text y="86" fill="${ink[i]}" font-size="63" font-weight="850">${totals[i]}</text>
+        <path d="M-72 120Q0 115 72 119" stroke="${highlights[i]}" stroke-width="14" stroke-linecap="round" fill="none"/>
+        <text y="123" font-size="26">${label}</text>
+      </g>`).join('')}
     </g>
-    <text x="40" y="162" font-size="26" font-weight="500">${coverage}</text>
-    <text x="860" y="162" font-size="30" text-anchor="end" font-weight="700">${ready} / ${families}</text>
+    <text x="264" y="173" font-size="24" font-weight="600">${coverage}</text>
+    <text x="846" y="174" font-size="28" text-anchor="end"><tspan fill="#d54f80">${ready}</tspan> / ${families}</text>
   </g>
-  <g>${Array.from({length: families}, (_, i) => `
-    <rect x="${(40+i*step).toFixed(2)}" y="181" width="${(step-gap).toFixed(2)}" height="22" rx="3" fill="${i < ready ? '#abf5cf' : '#4b7069'}"/>`).join('')}
+  <g id="coverage">${Array.from({length: families}, (_, i) => `
+    <rect x="${(264+i*step).toFixed(2)}" y="189" width="${(step * .8).toFixed(2)}" height="19" rx="4" fill="${i < ready ? '#ff90ae' : '#e4ebfa'}"/>`).join('')}
   </g>
+  <use href="#heart" transform="translate(${(263 + ready * step).toFixed(2)} 199) scale(1.22)"/>
 </svg>\n`;
   return { alt, svg };
 }
@@ -97,6 +140,7 @@ export function readmeOverview(lang, { characters, baselines, reviews, counts, c
   });
   const markdown = [
     `[![${alt}](docs/screenshots/overview-${lang}.svg)](${root}models/)`,
+    `<sub>[${s.emote}](${root}emotes/) · ${emotes.creator} · [上善无形](${whaleUrl}) → [ZipZipPipe](${maidUrl}) · [CC BY-NC-SA 4.0](${whale.rights.licenseUrl})</sub>`,
     directory.join('\n'),
     `<p><a id="contributors"></a>💗 <strong>${s.community}</strong>　${credits.join('　·　')}</p>`,
   ].join('\n\n');

@@ -1,69 +1,178 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="232" viewBox="0 0 900 232" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="254" viewBox="0 0 900 254" role="img" aria-labelledby="title" aria-describedby="credit">
   <title id="title">162 Characters · 83 Originals · 38 Asset packs · AI families with a downloadable design 30/50</title>
-  <rect width="900" height="232" rx="22" fill="#143e39"/>
-  <path d="M300 29v82M600 29v82" stroke="#42625f" stroke-width="2"/>
-  <g font-family="system-ui, sans-serif" fill="#f6faf7">
-    <g text-anchor="middle">
-      <text x="150" y="69" fill="#abf5cf" font-size="57" font-weight="750">162</text>
-      <text x="150" y="107" font-size="28" font-weight="500">Characters</text>
-      <text x="450" y="69" fill="#ffdf9e" font-size="57" font-weight="750">83</text>
-      <text x="450" y="107" font-size="28" font-weight="500">Originals</text>
-      <text x="750" y="69" fill="#cbd1ff" font-size="57" font-weight="750">38</text>
-      <text x="750" y="107" font-size="28" font-weight="500">Asset packs</text>
+  <desc id="credit">Whale Girl · Vector redraw of an AI emote · SelinLee · 上善无形 https://www.bilibili.com/opus/1231977657712771073 · ZipZipPipe https://t.bilibili.com/1231980045693616162 · https://creativecommons.org/licenses/by-nc-sa/4.0/</desc>
+  <defs>
+    <pattern id="gingham" width="32" height="32" patternUnits="userSpaceOnUse">
+      <rect width="32" height="32" fill="#e8f6ff"/>
+      <path d="M0 8h32M8 0v32" stroke="#aedbff" stroke-opacity=".48" stroke-width="16"/>
+    </pattern>
+    <path id="spark" d="M0-14Q2-2 11 0Q2 2 0 14Q-2 2-11 0Q-2-2 0-14Z" fill="#ffda69" stroke="#f6a542" stroke-width="2" stroke-linejoin="round"/>
+    <path id="heart" d="M0 11C-4 8-14 2-13-5C-12-12-4-13 0-7C5-14 13-11 13-5C14 2 4 8 0 11Z" fill="#ff789c" stroke="#fff" stroke-width="3.5" stroke-linejoin="round"/>
+    <filter id="sticker" color-interpolation-filters="sRGB">
+      <feMorphology in="SourceAlpha" operator="dilate" radius="4" result="rim"/>
+      <feFlood flood-color="white"/>
+      <feComposite in2="rim" operator="in"/>
+      <feDropShadow dx="0" dy="3" stdDeviation="1" flood-color="#719ad0" flood-opacity=".45"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="900" height="254" rx="28" fill="url(#gingham)"/>
+  <g transform="translate(226 14)">
+    <rect width="658" height="228" rx="24" fill="#99bde6"/>
+    <rect width="658" height="225" rx="24" fill="#fffefd"/>
+    <rect transform="translate(7 7)" width="644" height="211" rx="19" stroke="#b3d7f7" stroke-dasharray="5 6" stroke-linecap="round" stroke-width="2" fill="none"/>
+  </g>
+  <svg y="2" width="250" height="250" filter="url(#sticker)">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Hand-traced for the README from public/generated/doodle-emotes-v1/deepseek/12-heart.png
+       SHA-256 85482f67e41cf38d2ea0d0190047829092a2bc38172b05368eef5ebde82529ea
+       AI emote and vector adaptation by SelinLee · CC BY-NC-SA 4.0
+       上善无形 https://www.bilibili.com/opus/1231977657712771073
+       ZipZipPipe https://t.bilibili.com/1231980045693616162 -->
+  <g stroke="#24233a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="#4759a9">
+    <!-- Hair, fins and tail -->
+    <path d="M134 252Q130 298 104 311Q46 339 78 369Q70 342 105 323Q88 354 120 357L371 376L375 294Q416 328 389 348Q432 333 389 290L365 251Z"/>
+    <path d="M143 213Q136 280 102 326Q95 338 101 346Q42 371 57 395Q31 431 75 434Q57 424 94 380Q49 442 101 447Q93 468 131 463Q144 476 182 470L333 462Q354 474 381 445Q407 434 397 402Q423 394 419 369Q419 351 393 340Q373 315 368 235Z" fill="#89bffd"/>
+    <path d="M142 235L363 228Q365 303 397 344Q375 315 370 339L346 372L313 418L170 432Q158 392 140 384Q136 351 124 374Q115 381 124 355L136 334Q113 345 99 346Q130 300 142 235Z" stroke="none"/>
+    <path d="M101 447L109 434M131 463Q126 448 140 423M340 449Q366 436 357 399M125 338L149 311M382 445L389 423" fill="none" stroke-width="5"/>
+    <path d="M338 453Q381 445 397 416Q369 401 376 376Q383 360 414 387Q456 338 459 369Q472 419 410 431Q398 462 383 468L355 465Z"/>
+    <path d="M362 464Q384 453 403 422Q412 409 457 390Q450 422 408 430Q396 462 381 465Z" fill="#fff" stroke="none"/>
+    <path d="M136 204L64 252Q54 275 92 267Q96 285 115 272Q127 284 146 259M354 190Q369 216 429 229Q445 239 410 253Q401 273 386 262Q377 282 360 256"/>
+    <path d="M64 256L76 258L90 250L96 256L107 250L132 251L133 271Q125 279 115 268Q99 281 94 263Q66 273 64 256M363 240L378 247L386 237L396 244L409 239L416 245L430 238Q428 248 406 251Q400 269 385 257Q376 276 365 255Z" stroke="none" fill="white"/>
+    <!-- Dress and apron -->
+    <path d="M211 312L299 313L341 386L317 413L374 467Q341 480 312 471Q240 486 188 471Q145 479 132 455Q151 427 196 409L173 372Z" fill="#36448a"/>
+    <path d="M206 338Q179 362 164 360L137 381Q128 392 159 418L204 410L219 384M302 336L342 382L327 406Q363 426 330 436L298 410" fill="#354487"/>
+    <g fill="#fffdfa">
+      <path d="M211 374Q190 374 196 352Q204 345 201 338Q207 319 226 329Q238 312 257 324Q278 309 286 327Q315 312 309 341Q322 354 303 360L305 388L216 396Z"/>
+      <path d="M218 389Q239 384 291 385L309 403Q328 402 319 423Q341 436 318 450Q319 475 286 469Q264 486 239 469Q214 485 198 461Q167 469 179 445Q188 440 181 432Q175 414 212 404Z"/>
+      <path d="M223 406Q267 399 293 404M210 410Q194 429 195 443M204 451L224 458M277 459Q296 455 305 446" fill="none" stroke-width="4"/>
     </g>
-    <text x="40" y="162" font-size="26" font-weight="500">AI families with a downloadable design</text>
-    <text x="860" y="162" font-size="30" text-anchor="end" font-weight="700">30 / 50</text>
+    <path fill="#4481ed" stroke="none" d="M225 439C234 417 266 418 275 437Q282 439 281 435Q267 426 278 425L284 430Q299 424 286 437Q281 452 251 452Q220 453 225 439M258 421Q242 410 251 409L258 416Q274 404 268 415Z"/>
+    <circle cx="239" cy="440" r="3" fill="white" stroke="none"/>
+    <path d="M254 342L234 376L251 373L260 350L270 376L286 373L268 340M257 342Q217 318 228 356Q230 371 258 346Q298 379 292 338Q289 326 265 339Z"/>
+    <circle cx="261" cy="342" r="8" fill="#72beff" stroke-width="4"/>
+    <!-- Ahoge and headband -->
+    <path d="M245 106C302 28 180 69 170 104C128 95 197 26 250 42C286 52 282 85 245 106Z"/>
+    <path d="M171 75Q197 46 229 46" fill="none" stroke="#879bec" stroke-width="5"/>
+    <path d="M126 224Q88 218 126 183Q99 172 139 140Q147 134 155 137Q171 95 200 114Q215 83 248 101Q292 74 309 103Q340 91 347 134Q378 126 367 158L347 193Z" fill="#fffdf9"/>
+    <path d="M146 171L159 175M157 138L169 146M200 115L208 124M309 103L298 116M346 134L334 143" stroke="#bcb8ce" stroke-width="5"/>
+    <!-- Face and bangs -->
+    <path d="M166 223L228 161L331 192L349 280Q322 330 253 323Q177 323 166 267Z" fill="#ffeade"/>
+    <path d="M120 266Q106 249 141 196Q183 134 245 122Q314 106 353 186Q378 251 358 285Q361 310 338 330Q332 341 346 342Q324 354 310 335Q302 321 336 287L310 293Q339 263 285 208Q284 237 265 261L238 245L242 260Q206 234 209 200Q195 245 170 268L194 302L153 323L137 300L147 247Q130 288 120 266Z"/>
+    <path d="M132 280L112 326L153 307L166 278Z" stroke="none"/>
+    <path d="M208 206Q207 179 222 156M285 211L281 182M339 288L349 276M146 243L159 220M270 148L285 160M305 190L323 227M171 266L171 241" fill="none" stroke-width="4.5"/>
+    <path d="M155 198L178 173M175 196L193 176M225 202L237 185M238 200L248 188" stroke="white" stroke-width="8"/>
+    <path d="M311 182Q340 191 358 256" stroke="#6378ca" stroke-width="5" fill="none"/>
+    <path d="M355 190Q311 139 320 205Q322 240 356 197Q403 231 391 179Q384 144 355 190Z" fill="#68bafa"/>
+    <path d="M342 195L352 192M360 190L370 186" fill="none" stroke-width="4"/>
+    <circle cx="356" cy="193" r="8" fill="#5a9def" stroke-width="4"/>
+    <!-- Eyes and smile -->
+    <g stroke-width="4">
+      <path d="M188 227Q197 216 208 216M273 206Q289 199 301 208" fill="none"/>
+      <g id="eye" transform="translate(213 272) rotate(-9)">
+        <path d="M-27 11Q-32-17-6-21Q18-23 19 14Q-3 27-27 11" fill="white" stroke="none"/>
+        <path d="M-14 14Q-22-5-9-18Q13-29 19 2L16 14" fill="#33468c"/>
+        <path d="M-12 13Q0 0 16 9L15 15L-9 17Z" fill="#79baff" stroke="none"/>
+        <ellipse cx="2" cy="1" rx="5" ry="8" fill="#20213b" stroke="none"/>
+        <path d="M-27 12Q-39 6-34-11L-39-20Q-32-14-26-15L-30-24Q-20-16-14-21Q11-29 17-9Q-10-30-27-3Z" fill="#24233a"/>
+        <ellipse cx="-1" cy="-10" rx="7" ry="5" fill="white" stroke="none"/>
+        <circle cx="9" cy="10" r="4.5" fill="white" stroke="none"/>
+        <circle cx="-7" cy="15" r="3" fill="white" stroke="none"/>
+      </g>
+      <use href="#eye" transform="translate(295 261) rotate(-17) scale(-1.05 1.05) translate(-213 -272)"/>
+      <path d="M242 294Q259 284 276 289Q279 312 263 315Q247 317 242 294Z" fill="#ff9d8e"/>
+      <path d="M199 307L207 296M209 309L217 297M220 308L226 299M292 295L300 285M303 295L311 285M314 294L319 288" stroke="#ff9689" stroke-width="5"/>
+    </g>
+    <!-- Finger heart -->
+    <g fill="#fffdf9">
+      <path d="M152 375Q132 359 158 348Q175 331 198 349Q212 362 201 374Q204 391 179 387Q153 396 152 375Z"/>
+      <path d="M287 399Q272 384 295 376Q322 364 324 390Q343 404 322 412Q321 430 298 418Q271 419 287 399Z"/>
+    </g>
+    <path d="M164 356L155 339Q151 332 161 325Q144 313 159 307L174 313Q187 295 194 306Q198 312 183 326Q196 321 196 333Q205 337 194 351Q189 368 164 356ZM296 399L276 383Q268 375 279 369Q284 352 298 362Q315 371 305 390Z" fill="#ffeade" stroke-width="5"/>
+    <path d="M161 325L174 313M183 326L176 333M196 333L191 338M279 369L286 371M277 378L282 379" stroke-width="4"/>
+    <path d="M166 309C153 306 142 302 149 292Q154 285 163 292Q172 277 180 286Q186 292 166 309Z" fill="#ff6681" stroke-width="5"/>
+    <path d="M138 287L144 289M144 275L151 281M158 269L160 277" stroke="#ff967e" stroke-width="8"/>
   </g>
-  <g>
-    <rect x="40.00" y="181" width="12.48" height="22" rx="3" fill="#abf5cf"/>
-    <rect x="56.48" y="181" width="12.48" height="22" rx="3" fill="#abf5cf"/>
-    <rect x="72.96" y="181" width="12.48" height="22" rx="3" fill="#abf5cf"/>
-    <rect x="89.44" y="181" width="12.48" height="22" rx="3" fill="#abf5cf"/>
-    <rect x="105.92" y="181" width="12.48" height="22" rx="3" fill="#abf5cf"/>
-    <rect x="122.40" y="181" width="12.48" height="22" rx="3" fill="#abf5cf"/>
-    <rect x="138.88" y="181" width="12.48" height="22" rx="3" fill="#abf5cf"/>
-    <rect x="155.36" y="181" width="12.48" height="22" rx="3" fill="#abf5cf"/>
-    <rect x="171.84" y="181" width="12.48" height="22" rx="3" fill="#abf5cf"/>
-    <rect x="188.32" y="181" width="12.48" height="22" rx="3" fill="#abf5cf"/>
-    <rect x="204.80" y="181" width="12.48" height="22" rx="3" fill="#abf5cf"/>
-    <rect x="221.28" y="181" width="12.48" height="22" rx="3" fill="#abf5cf"/>
-    <rect x="237.76" y="181" width="12.48" height="22" rx="3" fill="#abf5cf"/>
-    <rect x="254.24" y="181" width="12.48" height="22" rx="3" fill="#abf5cf"/>
-    <rect x="270.72" y="181" width="12.48" height="22" rx="3" fill="#abf5cf"/>
-    <rect x="287.20" y="181" width="12.48" height="22" rx="3" fill="#abf5cf"/>
-    <rect x="303.68" y="181" width="12.48" height="22" rx="3" fill="#abf5cf"/>
-    <rect x="320.16" y="181" width="12.48" height="22" rx="3" fill="#abf5cf"/>
-    <rect x="336.64" y="181" width="12.48" height="22" rx="3" fill="#abf5cf"/>
-    <rect x="353.12" y="181" width="12.48" height="22" rx="3" fill="#abf5cf"/>
-    <rect x="369.60" y="181" width="12.48" height="22" rx="3" fill="#abf5cf"/>
-    <rect x="386.08" y="181" width="12.48" height="22" rx="3" fill="#abf5cf"/>
-    <rect x="402.56" y="181" width="12.48" height="22" rx="3" fill="#abf5cf"/>
-    <rect x="419.04" y="181" width="12.48" height="22" rx="3" fill="#abf5cf"/>
-    <rect x="435.52" y="181" width="12.48" height="22" rx="3" fill="#abf5cf"/>
-    <rect x="452.00" y="181" width="12.48" height="22" rx="3" fill="#abf5cf"/>
-    <rect x="468.48" y="181" width="12.48" height="22" rx="3" fill="#abf5cf"/>
-    <rect x="484.96" y="181" width="12.48" height="22" rx="3" fill="#abf5cf"/>
-    <rect x="501.44" y="181" width="12.48" height="22" rx="3" fill="#abf5cf"/>
-    <rect x="517.92" y="181" width="12.48" height="22" rx="3" fill="#abf5cf"/>
-    <rect x="534.40" y="181" width="12.48" height="22" rx="3" fill="#4b7069"/>
-    <rect x="550.88" y="181" width="12.48" height="22" rx="3" fill="#4b7069"/>
-    <rect x="567.36" y="181" width="12.48" height="22" rx="3" fill="#4b7069"/>
-    <rect x="583.84" y="181" width="12.48" height="22" rx="3" fill="#4b7069"/>
-    <rect x="600.32" y="181" width="12.48" height="22" rx="3" fill="#4b7069"/>
-    <rect x="616.80" y="181" width="12.48" height="22" rx="3" fill="#4b7069"/>
-    <rect x="633.28" y="181" width="12.48" height="22" rx="3" fill="#4b7069"/>
-    <rect x="649.76" y="181" width="12.48" height="22" rx="3" fill="#4b7069"/>
-    <rect x="666.24" y="181" width="12.48" height="22" rx="3" fill="#4b7069"/>
-    <rect x="682.72" y="181" width="12.48" height="22" rx="3" fill="#4b7069"/>
-    <rect x="699.20" y="181" width="12.48" height="22" rx="3" fill="#4b7069"/>
-    <rect x="715.68" y="181" width="12.48" height="22" rx="3" fill="#4b7069"/>
-    <rect x="732.16" y="181" width="12.48" height="22" rx="3" fill="#4b7069"/>
-    <rect x="748.64" y="181" width="12.48" height="22" rx="3" fill="#4b7069"/>
-    <rect x="765.12" y="181" width="12.48" height="22" rx="3" fill="#4b7069"/>
-    <rect x="781.60" y="181" width="12.48" height="22" rx="3" fill="#4b7069"/>
-    <rect x="798.08" y="181" width="12.48" height="22" rx="3" fill="#4b7069"/>
-    <rect x="814.56" y="181" width="12.48" height="22" rx="3" fill="#4b7069"/>
-    <rect x="831.04" y="181" width="12.48" height="22" rx="3" fill="#4b7069"/>
-    <rect x="847.52" y="181" width="12.48" height="22" rx="3" fill="#4b7069"/>
+</svg>
+  </svg>
+  <use href="#heart" transform="translate(38 63) rotate(-18) scale(1.25)"/>
+  <use href="#heart" transform="translate(62 38) rotate(12) scale(.74)"/>
+  <use href="#spark" transform="translate(201 40) rotate(12)"/>
+  <use href="#spark" transform="translate(217 63) scale(.6)"/>
+  <use href="#spark" transform="translate(26 225) rotate(-10) scale(.82)"/>
+  <path d="M458 51v67M652 51v67" stroke="#d6e2f3" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 10"/>
+  <g font-family="ui-rounded, 'Arial Rounded MT Bold', system-ui, sans-serif" font-weight="700" fill="#37476d">
+    <g text-anchor="middle">
+      <g transform="translate(361 0)">
+        <text y="86" fill="#3977cb" font-size="63" font-weight="850">162</text>
+        <path d="M-72 120Q0 115 72 119" stroke="#d6edff" stroke-width="14" stroke-linecap="round" fill="none"/>
+        <text y="123" font-size="26">Characters</text>
+      </g>
+      <g transform="translate(555 0)">
+        <text y="86" fill="#d54f80" font-size="63" font-weight="850">83</text>
+        <path d="M-72 120Q0 115 72 119" stroke="#ffdeea" stroke-width="14" stroke-linecap="round" fill="none"/>
+        <text y="123" font-size="26">Originals</text>
+      </g>
+      <g transform="translate(749 0)">
+        <text y="86" fill="#8160c7" font-size="63" font-weight="850">38</text>
+        <path d="M-72 120Q0 115 72 119" stroke="#eae0ff" stroke-width="14" stroke-linecap="round" fill="none"/>
+        <text y="123" font-size="26">Asset packs</text>
+      </g>
+    </g>
+    <text x="264" y="173" font-size="24" font-weight="600">AI families with a downloadable design</text>
+    <text x="846" y="174" font-size="28" text-anchor="end"><tspan fill="#d54f80">30</tspan> / 50</text>
   </g>
+  <g id="coverage">
+    <rect x="264.00" y="189" width="9.34" height="19" rx="4" fill="#ff90ae"/>
+    <rect x="275.68" y="189" width="9.34" height="19" rx="4" fill="#ff90ae"/>
+    <rect x="287.36" y="189" width="9.34" height="19" rx="4" fill="#ff90ae"/>
+    <rect x="299.04" y="189" width="9.34" height="19" rx="4" fill="#ff90ae"/>
+    <rect x="310.72" y="189" width="9.34" height="19" rx="4" fill="#ff90ae"/>
+    <rect x="322.40" y="189" width="9.34" height="19" rx="4" fill="#ff90ae"/>
+    <rect x="334.08" y="189" width="9.34" height="19" rx="4" fill="#ff90ae"/>
+    <rect x="345.76" y="189" width="9.34" height="19" rx="4" fill="#ff90ae"/>
+    <rect x="357.44" y="189" width="9.34" height="19" rx="4" fill="#ff90ae"/>
+    <rect x="369.12" y="189" width="9.34" height="19" rx="4" fill="#ff90ae"/>
+    <rect x="380.80" y="189" width="9.34" height="19" rx="4" fill="#ff90ae"/>
+    <rect x="392.48" y="189" width="9.34" height="19" rx="4" fill="#ff90ae"/>
+    <rect x="404.16" y="189" width="9.34" height="19" rx="4" fill="#ff90ae"/>
+    <rect x="415.84" y="189" width="9.34" height="19" rx="4" fill="#ff90ae"/>
+    <rect x="427.52" y="189" width="9.34" height="19" rx="4" fill="#ff90ae"/>
+    <rect x="439.20" y="189" width="9.34" height="19" rx="4" fill="#ff90ae"/>
+    <rect x="450.88" y="189" width="9.34" height="19" rx="4" fill="#ff90ae"/>
+    <rect x="462.56" y="189" width="9.34" height="19" rx="4" fill="#ff90ae"/>
+    <rect x="474.24" y="189" width="9.34" height="19" rx="4" fill="#ff90ae"/>
+    <rect x="485.92" y="189" width="9.34" height="19" rx="4" fill="#ff90ae"/>
+    <rect x="497.60" y="189" width="9.34" height="19" rx="4" fill="#ff90ae"/>
+    <rect x="509.28" y="189" width="9.34" height="19" rx="4" fill="#ff90ae"/>
+    <rect x="520.96" y="189" width="9.34" height="19" rx="4" fill="#ff90ae"/>
+    <rect x="532.64" y="189" width="9.34" height="19" rx="4" fill="#ff90ae"/>
+    <rect x="544.32" y="189" width="9.34" height="19" rx="4" fill="#ff90ae"/>
+    <rect x="556.00" y="189" width="9.34" height="19" rx="4" fill="#ff90ae"/>
+    <rect x="567.68" y="189" width="9.34" height="19" rx="4" fill="#ff90ae"/>
+    <rect x="579.36" y="189" width="9.34" height="19" rx="4" fill="#ff90ae"/>
+    <rect x="591.04" y="189" width="9.34" height="19" rx="4" fill="#ff90ae"/>
+    <rect x="602.72" y="189" width="9.34" height="19" rx="4" fill="#ff90ae"/>
+    <rect x="614.40" y="189" width="9.34" height="19" rx="4" fill="#e4ebfa"/>
+    <rect x="626.08" y="189" width="9.34" height="19" rx="4" fill="#e4ebfa"/>
+    <rect x="637.76" y="189" width="9.34" height="19" rx="4" fill="#e4ebfa"/>
+    <rect x="649.44" y="189" width="9.34" height="19" rx="4" fill="#e4ebfa"/>
+    <rect x="661.12" y="189" width="9.34" height="19" rx="4" fill="#e4ebfa"/>
+    <rect x="672.80" y="189" width="9.34" height="19" rx="4" fill="#e4ebfa"/>
+    <rect x="684.48" y="189" width="9.34" height="19" rx="4" fill="#e4ebfa"/>
+    <rect x="696.16" y="189" width="9.34" height="19" rx="4" fill="#e4ebfa"/>
+    <rect x="707.84" y="189" width="9.34" height="19" rx="4" fill="#e4ebfa"/>
+    <rect x="719.52" y="189" width="9.34" height="19" rx="4" fill="#e4ebfa"/>
+    <rect x="731.20" y="189" width="9.34" height="19" rx="4" fill="#e4ebfa"/>
+    <rect x="742.88" y="189" width="9.34" height="19" rx="4" fill="#e4ebfa"/>
+    <rect x="754.56" y="189" width="9.34" height="19" rx="4" fill="#e4ebfa"/>
+    <rect x="766.24" y="189" width="9.34" height="19" rx="4" fill="#e4ebfa"/>
+    <rect x="777.92" y="189" width="9.34" height="19" rx="4" fill="#e4ebfa"/>
+    <rect x="789.60" y="189" width="9.34" height="19" rx="4" fill="#e4ebfa"/>
+    <rect x="801.28" y="189" width="9.34" height="19" rx="4" fill="#e4ebfa"/>
+    <rect x="812.96" y="189" width="9.34" height="19" rx="4" fill="#e4ebfa"/>
+    <rect x="824.64" y="189" width="9.34" height="19" rx="4" fill="#e4ebfa"/>
+    <rect x="836.32" y="189" width="9.34" height="19" rx="4" fill="#e4ebfa"/>
+  </g>
+  <use href="#heart" transform="translate(613.40 199) scale(1.22)"/>
 </svg>

@@ -29,6 +29,8 @@
 
 [![162 キャラクター · 83 収録原画 · 38 素材パック · 代表キャラを配布中の AI ファミリー 30/50](docs/screenshots/overview-ja.svg)](https://selinlee.github.io/ai-moe-atlas/ja/models/)
 
+<sub>[クジラ娘の指ハート · AI 生成スタンプのベクター化](https://selinlee.github.io/ai-moe-atlas/ja/emotes/) · SelinLee · [上善无形](https://www.bilibili.com/opus/1231977657712771073) → [ZipZipPipe](https://t.bilibili.com/1231980045693616162) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)</sub>
+
 <table>
 <tr><th width="255">分類 · 件数</th><th width="645">代表作と出典</th></tr>
 <tr><td><a id="characters"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/ja/collection/?category=characters">🎨 キャラ</a></strong> 162</td><td><a href="https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-chatgpt/">ZipZipPipe の GPT</a> · <a href="https://selinlee.github.io/ai-moe-atlas/ja/characters/qinv-gemini-pro/">Gemini Pro の立ち絵と表情</a> · <a href="https://selinlee.github.io/ai-moe-atlas/ja/characters/qibai-codex-dragon-girl/">綺白 · Codex の竜娘</a></td></tr>

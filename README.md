@@ -29,6 +29,8 @@
 
 [![162 角色词条 · 83 收录原图 · 38 素材包 · 可下载代表形象的 AI 家族 30/50](docs/screenshots/overview-zh.svg)](https://selinlee.github.io/ai-moe-atlas/zh/models/)
 
+<sub>[鲸鱼娘比心 · AI 表情矢量改绘](https://selinlee.github.io/ai-moe-atlas/zh/emotes/) · SelinLee · [上善无形](https://www.bilibili.com/opus/1231977657712771073) → [ZipZipPipe](https://t.bilibili.com/1231980045693616162) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)</sub>
+
 <table>
 <tr><th width="255">分类 · 数量</th><th width="645">代表作品与出处</th></tr>
 <tr><td><a id="characters"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=characters">🎨 角色</a></strong> 162</td><td><a href="https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-chatgpt/">ZipZipPipe 的 GPT</a> · <a href="https://selinlee.github.io/ai-moe-atlas/zh/characters/qinv-gemini-pro/">Gemini Pro 立绘与表情</a> · <a href="https://selinlee.github.io/ai-moe-atlas/zh/characters/qibai-codex-dragon-girl/">绮白 · Codex 龙女</a></td></tr>

@@ -107,7 +107,13 @@ for (const [file, lang, directory, timeline, galleries] of layouts) {
   const generated = readmeOverview(lang, {characters, baselines, reviews, contributors, counts, resourceById, projectChannels});
   assert.equal(contents, generated.markdown);
   assert.equal(await read(`docs/screenshots/overview-${lang}.svg`), generated.svg);
-  assert.equal((generated.svg.match(/<rect x=/g) ?? []).length, baselines.length);
+  const coverage = generated.svg.match(/<g id="coverage">([\s\S]*?)<\/g>/)[1];
+  assert.equal((coverage.match(/<rect /g) ?? []).length, baselines.length);
+  const whale = emotes.characters.find(c => c.id === 'deepseek');
+  const {image} = whale.emotes.find(e => e.id === 'heart');
+  assert.ok(generated.svg.includes(image.sha256) && generated.svg.includes(image.path));
+  assert.ok(contents.includes(whale.rights.licenseUrl));
+  assert.doesNotMatch(generated.svg, /<image\b|href="(?!#)/, 'GitHub raw blocks embedded images');
   const credits = contents.split('<a id="contributors"></a>')[1];
   assert.ok(credits && credits.trim().split('\n').length === 1);
   assert.doesNotMatch(credits, /<table|<img|<h[1-6]/);
