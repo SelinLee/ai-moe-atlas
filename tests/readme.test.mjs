@@ -1,4 +1,6 @@
 import test from 'node:test';
+import {readmeOverview} from '../scripts/lib/readme-overview.mjs';
+import {allowsUse} from '../src/lib/usage-policy.mjs';
 import assert from 'node:assert/strict';
 import {readFile, stat} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
@@ -27,6 +29,9 @@ const topVideos=records.filter(record=>record.likes).sort(byCumulativeLikes).sli
 const topSongs=rankSongsByLikes(songs,resourceById)
  .filter(({leading})=>leading).slice(0,10);
 const topSongIds=topSongs.map(({song})=>song.id);
+const contributors = JSON.parse(await read('content/community-contributors.json'));
+const reviews = JSON.parse(await read('content/reviews/artwork-uses.json'));
+const baselines = JSON.parse(await read('content/baselines.json'));
 const layouts = [
  ['README.md', 'zh', '资源目录', '收录时间线与待补项', '角色图集'],
  ['README.en.md', 'en', 'Resource directory', 'Timeline and open items', 'Character galleries'],
@@ -63,7 +68,7 @@ for (const [file, lang, directory, timeline, galleries] of layouts) {
  });
  test(`${file}: the desktop-pet section shows the ranked ten and links to the full catalog`,async()=>{
   const markdown=await read(file);
-  const desktop=markdown.split('<a id="desktop-pets"></a>')[1].split('<a id="sources"></a>')[0];
+  const desktop=markdown.split('<!-- interactive-ranking:start -->')[1].split('<!-- interactive-ranking:end -->')[0];
   const evidence=desktop.match(/\((content\/research\/\d{4}-\d{2}-\d{2}\/github-interactive-stars-[a-z0-9-]+\.json)\)/);
   assert.equal(evidence?.[1],registry.interactiveStarEvidence.path);
   const table=desktop.split('\n').filter(line=>line.startsWith('| '));
@@ -77,13 +82,17 @@ for (const [file, lang, directory, timeline, galleries] of layouts) {
   }),expected.map((row,index)=>[index+1,row.stars,row.url]));
   assert.ok(desktop.includes(`(https://selinlee.github.io/ai-moe-atlas/${lang}/resources/?category=interactive)`));
  });
- test(`${file}: the directory leads with project creations and links each category to its entries`,async()=>{
+ test(`${file}: the overview, directory and contributor cards match the published entries`,async()=>{
   const markdown = await read(file);
-  const directoryStart = markdown.indexOf(`## ${directory}\n`);
-  const firstSection = markdown.indexOf('<a id="references"></a>', directoryStart);
-  const contents = markdown.slice(directoryStart, firstSection);
-  const categorySections = markdown.slice(firstSection, markdown.indexOf(`## ${timeline}\n`));
-  assert.deepEqual([...contents.matchAll(/<!-- category-picks:([\w-]+) -->/g)].map(m=>m[1]), categories);
+  const archive = await read(`docs/UPDATES.${lang}.md`);
+  const contents = markdown.split('<!-- overview:start -->')[1].split('<!-- overview:end -->')[0].trim();
+  const categorySections = archive.slice(archive.indexOf('<a id="references"></a>'), archive.indexOf(`## ${timeline}\n`));
+  assert.ok(markdown.includes(`(docs/UPDATES.${lang}.md)`));
+  assert.ok(archive.includes(`## ${timeline}\n`));
+  assert.ok(!markdown.includes(timeline));
+  const visible = markdown.replace(/<details>[\s\S]*?<\/details>/g, '');
+  assert.doesNotMatch(visible, /-ranking:start|content\/research\//);
+  assert.ok(visible.includes(contents));
   const counts = {
    characters: characters.length,
    personas: directEntryLinks.personas.size,
@@ -95,21 +104,40 @@ for (const [file, lang, directory, timeline, galleries] of layouts) {
    'desktop-pets': records.filter(record => record.category === 'interactive').length,
    sources: records.filter(record => record.category === 'sources').length + unlistedSourceLeads(records, leads).length
   };
-  assert.doesNotMatch(contents + categorySections, /<img\b|!\[/);
+  const generated = readmeOverview(lang, {characters, baselines, reviews, contributors, counts});
+  assert.equal(contents, generated.markdown);
+  assert.equal(await read(`docs/screenshots/overview-${lang}.svg`), generated.svg);
+  assert.equal((generated.svg.match(/<rect x=/g) ?? []).length, baselines.length);
+  const expected = new Map([['YukiTojo', [5, 'reiyuki-gemini-chan']], ['Me109K4C3', [4, 'mk21-muse-miemie']]]);
+  for (const [login, [issue, characterId]] of expected) {
+    const person = contributors.find(c => c.login === login);
+    assert.equal(person.issue, issue);
+    assert.equal(person.characterId, characterId);
+    const c = characters.find(c => c.id === characterId);
+    assert.ok(allowsUse(reviews, characterId, 'readme-demo'));
+    assert.ok(allowsUse(reviews, characterId, 'featured'));
+    assert.ok(person.title[lang]?.trim() && person.contribution[lang]?.trim());
+    for (const link of [`https://github.com/${login}`, `https://github.com/SelinLee/ai-moe-atlas/issues/${issue}`,
+                       `https://selinlee.github.io/ai-moe-atlas/${lang}/characters/${characterId}/`, c.originalPublication, c.licenseUrl]) {
+      assert.ok(contents.includes(`href="${link}"`), link);
+    }
+    assert.ok(contents.includes(c.author) && contents.includes(`src="public/${c.preview}"`));
+  }
+  const picks = archive.split('<a id="references"></a>')[0].split('\n').filter(line => line.startsWith('**['));
+  assert.equal(picks.length, categories.length);
   for (const category of categories) {
    assert.ok(categorySections.includes(`<a id="${category}"></a>\n\n### `), category);
-   const block = contents.split(`<!-- category-picks:${category} -->\n`)[1]?.split('\n\n')[0];
-   assert.ok(block, category);
-   const [label, entries] = block.split('\n');
-   assert.match(label, new RegExp(`\\]\\(#${category}\\)\\*\\* · ${counts[category] ?? '\\d+'} `));
-   assert.ok(label.endsWith('\\'), category);
+   const key = {animations:'animation', 'desktop-pets':'interactive'}[category] ?? category;
+   assert.ok(contents.includes(`href="https://selinlee.github.io/ai-moe-atlas/${lang}/collection/?category=${key}"`));
+   assert.ok(contents.includes(`<a id="${category}"></a>`));
+   const entries = picks.find(row => row.includes(`](#${category})`)).split('** · ')[1];
    const targets = [...entries.matchAll(/\[[^\]]+\]\(([^)]+)\)/g)].map(match=>match[1]);
    if (category === 'references') {
     assert.deepEqual(targets, [
-     `https://selinlee.github.io/ai-moe-atlas/${lang}/chibi/`, `docs/DOODLE.${lang}.md`, `https://selinlee.github.io/ai-moe-atlas/${lang}/emotes/`,
+     `https://selinlee.github.io/ai-moe-atlas/${lang}/chibi/`, `DOODLE.${lang}.md`, `https://selinlee.github.io/ai-moe-atlas/${lang}/emotes/`,
      `https://selinlee.github.io/ai-moe-atlas/${lang}/douyin/`, ...projectChannels.map(channel=>channel.url),
     ]);
-    assert.ok(categorySections.includes(`(public/generated/README.md#${lang})`));
+    assert.ok(categorySections.includes(`(../public/generated/README.md#${lang})`));
     continue;
    }
    const links = targets.map(target => {
@@ -131,9 +159,9 @@ for (const [file, lang, directory, timeline, galleries] of layouts) {
  });
  test(`${file}: selected reference sheets lead with provenance and working local links`,async()=>{
   const markdown=await read(file);
-  const sections = [directory, timeline, galleries].map(title => markdown.indexOf(`## ${title}\n`));
-  const [directoryStart, timelineStart, galleryStart] = sections;
-  assert.ok(0 < directoryStart && directoryStart < timelineStart && timelineStart < galleryStart);
+  const sections = [directory, galleries].map(title => markdown.indexOf(`## ${title}\n`));
+  const [directoryStart, galleryStart] = sections;
+  assert.ok(0 < directoryStart && directoryStart < galleryStart);
   const intro = markdown.slice(0, directoryStart);
   for (const route of ['', 'assets/', 'collection/']) {
    assert.ok(intro.includes(`(https://selinlee.github.io/ai-moe-atlas/${lang}/${route})`));
@@ -141,7 +169,7 @@ for (const [file, lang, directory, timeline, galleries] of layouts) {
   const preview = screenshots[lang];
   const path = `docs/screenshots/${preview.file}`;
   assert.equal(preview.url, `https://selinlee.github.io/ai-moe-atlas/${lang}/`);
-  assert.ok(intro.includes(`](${path})](${preview.url})`), 'Screenshot links to the localized homepage');
+  assert.ok(markdown.includes(`](${path})](${preview.url})`), 'Screenshot links to the localized homepage');
   assert.equal(createHash('sha256').update(await readFile(new URL(path,root))).digest('hex'), preview.sha256);
   assert.match(intro, /<img src="public\/generated\/rough-doodle-v1\//);
   const gallery = markdown.slice(galleryStart);
@@ -169,9 +197,11 @@ for (const [file, lang, directory, timeline, galleries] of layouts) {
   }
   assert.doesNotMatch(markdown, /models\/deep-whale-maid|#model-preview/);
   assert.ok(markdown.includes('RIGHTS.md'));
-  for(const [,target] of markdown.matchAll(/(?:\]\(|(?:href|src)=")([^\s"\)]+)/g)){
+  for(const source of [file, `docs/UPDATES.${lang}.md`]) {
+   for(const [,target] of (await read(source)).matchAll(/(?:\]\(|(?:href|src)=")([^\s"\)]+)/g)){
    if(/^(?:https?:|#)/.test(target))continue;
-   await stat(new URL(target.split('#')[0],root));
+   await stat(new URL(target.split('#')[0], new URL(source, root)));
+   }
   }
  });
 }

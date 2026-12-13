@@ -5,6 +5,7 @@ import { latestLikeFailures, readLikeArchive } from './lib/like-archive.mjs';
 import { readInteractiveStars, readPendingAnimationCandidates } from './lib/resources.mjs';
 import { unlistedSourceLeads } from '../src/lib/source-leads.mjs';
 import { isProjectDouyinWork } from '../src/lib/project-videos.mjs';
+import { readmeOverview } from './lib/readme-overview.mjs';
 
 const root = new URL('../', import.meta.url);
 const registry = JSON.parse(await readFile(new URL('content/resources.json', root), 'utf8'));
@@ -13,6 +14,9 @@ const collections = JSON.parse(await readFile(new URL('content/resource-collecti
 const emotes = JSON.parse(await readFile(new URL('public/generated/doodle-emotes-v1/manifest.json', root), 'utf8'));
 const projectChannels = JSON.parse(await readFile(new URL('content/project-video-channels.json', root), 'utf8'));
 const { records } = registry;
+const [contributors, baselines, reviews] = await Promise.all([
+  'content/community-contributors.json', 'content/baselines.json', 'content/reviews/artwork-uses.json',
+].map(async path => JSON.parse(await readFile(new URL(path, root), 'utf8'))));
 const [characters, leads, chibi, references, doodles] = await Promise.all([
   'content/characters.json', 'content/leads.json',
   'public/generated/super-chibi-v1/manifest.json', 'public/generated/ai-models-v5/manifest.json',
@@ -114,12 +118,6 @@ function replaceRanking(markdown, name, parts, file) {
   return markdown.slice(0, section) + [start, ...parts, end].join('\n\n') + markdown.slice(boundary + end.length);
 }
 
-function updateDirectoryCount(markdown, category, count) {
-  const label = new RegExp(`(<!-- category-picks:${category} -->\\n[^\\n]+\\]\\(#${category}\\)\\*\\* · )\\d+`);
-  if (!label.test(markdown)) throw new Error(`Missing count for ${category} in the README directory`);
-  return markdown.replace(label, (_, prefix) => prefix + count);
-}
-
 for (const [lang, copy] of Object.entries(text)) {
   const file = new URL(copy.file, root);
   const original = await readFile(file, 'utf8');
@@ -156,8 +154,10 @@ for (const [lang, copy] of Object.entries(text)) {
   const starParts = [copy.starIntro, [copy.starHeader, '| ---: | --- | ---: |', ...starRows].join('\n'),
     `[${copy.starBrowse}](${starsUrl}) · [${copy.starEvidence}](${registry.interactiveStarEvidence.path})`];
   updated = replaceRanking(updated, 'interactive', starParts, copy.file);
-  for (const [category, count] of Object.entries(directoryCounts)) {
-    updated = updateDirectoryCount(updated, category, count);
-  }
+  const { markdown, svg } = readmeOverview(lang, { characters, baselines, reviews, contributors, counts: directoryCounts });
+  const overview = /<!-- overview:start -->[\s\S]*?<!-- overview:end -->/;
+  if (!overview.test(updated)) throw new Error(`Missing overview markers in ${copy.file}`);
+  updated = updated.replace(overview, () => `<!-- overview:start -->\n\n${markdown}\n\n<!-- overview:end -->`);
+  await writeFile(new URL(`docs/screenshots/overview-${lang}.svg`, root), svg);
   if (updated !== original) await writeFile(file, updated);
 }

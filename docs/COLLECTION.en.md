@@ -1,5 +1,7 @@
 # Collection manual
 
+Add batch notes, corrections, source checks and open items to the [collection and review log](UPDATES.en.md) by category. After updating counts, rankings or [community contributors](../content/community-contributors.json), run `node scripts/update-readme-rankings.mjs` to refresh all three READMEs, their graphics and contributor cards. Retain artist credits and permissions. Contributor listings acknowledge submissions only.
+
 ## Long-term project goals
 
 Maintain AI Moe Atlas in on-demand batches. Start with the existing collection so readers can find a work, trace its source and check its reuse terms.

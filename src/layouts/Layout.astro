@@ -47,7 +47,7 @@ const section = ['references/', 'chibi/', 'models/'].includes(route) ? 'resource
       </div>
     </header>
     <main id="main"><slot/></main>
-    <footer class="footer"><p>{s.footer}</p><a href={path(`${lang}/contribute/`)}>{s.contribute}</a><a href={`${repo}/blob/main/RIGHTS.md`}>{s.license} ↗</a><a href={repo}>GitHub ↗</a></footer>
+    <footer class="footer"><p>{s.footer}</p><a href={path(`${lang}/#contributors`)}>{s.communityContributors}</a><a href={path(`${lang}/contribute/`)}>{s.contribute}</a><a href={`${repo}/blob/main/RIGHTS.md`}>{s.license} ↗</a><a href={repo}>GitHub ↗</a></footer>
     <script>
       function syncLanguageLinks() {
         const hash = location.hash;

@@ -5,6 +5,7 @@ import { allowsUse } from '../src/lib/usage-policy.mjs';
 import assert from 'node:assert/strict';
 const origin = process.env.ATLAS_TEST_URL ?? 'http://127.0.0.1:4322/ai-moe-atlas';
 const reviews = JSON.parse(await readFile('content/reviews/artwork-uses.json', 'utf8'));
+const contributors = JSON.parse(await readFile('content/community-contributors.json', 'utf8'));
 const {records} = JSON.parse(await readFile('content/resources.json', 'utf8'));
 const intakeDates = records.map(r => r.addedAt).filter(Boolean).sort().reverse();
 const recentSources = new Set(records.filter(r => r.addedAt && r.addedAt >= intakeDates[Math.min(3, intakeDates.length - 1)]).map(r => r.url));
@@ -51,6 +52,20 @@ try {
     })));
     assert.equal(await page.locator('.site-nav a').count(), 3);
     assert.equal(await page.locator('a[href*="/studio/"]').count(), 0);
+    const community = page.locator('#contributors');
+    assert.equal(await community.locator('h2').innerText(), {
+      zh: '社区贡献者', en: 'Community contributors', ja: 'コミュニティ貢献者',
+    }[lang]);
+    assert.equal(await community.locator('li').count(), contributors.length);
+    assert.equal(await page.locator('footer a[href$="/'+lang+'/#contributors"]').count(), 1);
+    for (const { login, issue, characterId, contribution } of contributors) {
+      const card = community.locator('li').filter({hasText: '@' + login});
+      assert.ok((await card.innerText()).includes(contribution[lang]));
+      assert.equal(await card.locator('a[href="https://github.com/'+login+'"]').count(), 1);
+      assert.equal(await card.locator('a[href="https://github.com/SelinLee/ai-moe-atlas/issues/'+issue+'"]').count(), 1);
+      assert.ok(await card.locator('a[href$="/'+lang+'/characters/'+characterId+'/"] img').isVisible());
+      assert.ok(await card.locator('a[href^="https://creativecommons.org/"]').isVisible());
+    }
     const theme = page.locator('#theme-preference');
     const surface = () => page.locator('.site-header').evaluate(el => getComputedStyle(el).backgroundColor);
     assert.equal(await theme.inputValue(), 'system');

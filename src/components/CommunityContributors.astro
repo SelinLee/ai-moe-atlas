@@ -1,0 +1,76 @@
+---
+import contributors from '../../content/community-contributors.json';
+import { characters } from '../lib/data';
+import { path, repo } from '../lib/paths';
+import { canUse } from '../lib/usage';
+import { t, type Locale } from '../lib/i18n';
+import Icon from './Icon.astro';
+
+const { lang } = Astro.props as { lang: Locale };
+const label = t(lang);
+const cards = contributors.map(person => {
+  const character = characters.find(c => c.id === person.characterId);
+  if (!character?.preview || !canUse(character.id, 'featured')) {
+    throw new Error(`Missing reviewed community artwork for ${person.login}`);
+  }
+  return { person, character, entry: path(`${lang}/characters/${character.id}/`) };
+});
+---
+<section class="community" id="contributors" aria-labelledby="community-title">
+  <div class="feed-heading">
+    <h2 id="community-title"><Icon name="heart" size={23}/>{label.communityContributors}</h2>
+    <a href={path(`${lang}/contribute/`)}>{label.contribute}<Icon name="right" size={14}/></a>
+  </div>
+  <ul>
+    {cards.map(({person, character, entry}) =>
+      <li style={`--tint:${character.bg}`}>
+        <a class="portrait" href={entry}>
+          <img src={path(character.preview!)} width="160" height="160" alt={person.title[lang]} loading="lazy"/>
+        </a>
+        <div class="credit">
+          <div class="byline">
+            <a href={`https://github.com/${person.login}`}><Icon name="github" size={16}/>@{person.login}</a>
+            <a href={`${repo}/issues/${person.issue}`}>Issue #{person.issue}<Icon name="external" size={12}/></a>
+          </div>
+          <h3><a href={entry}>{person.title[lang]} <Icon name="right" size={15}/></a></h3>
+          <p>{person.contribution[lang]}</p>
+          <small><a href={character.originalPublication}>{character.author}</a> · <a href={character.licenseUrl}>{character.license.replace('-4.0',' 4.0').replace('CC-', 'CC ')}</a></small>
+        </div>
+      </li>
+    )}
+  </ul>
+</section>
+<style>
+  .community { margin: 36px 0 12px; scroll-margin-top: 6rem; }
+  .feed-heading { flex-wrap: wrap; row-gap: 6px; }
+  h2 :global(svg) { color: light-dark(#ad4462,#ffadc6); fill: light-dark(#ffdee6,#63283c); }
+  ul { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; padding: 0; margin: 14px 0 0; list-style: none; }
+  li { display: grid; grid-template-columns: 32% 1fr; background: var(--panel); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
+  .portrait { display:grid; place-items:center; background: white; border: 8px solid var(--tint); border-radius: 14px; margin: 8px; }
+  .portrait:focus-visible { outline-offset: -4px; }
+  img { display:block; width:100%; height:auto; max-height:172px; object-fit:contain; }
+  .credit { padding: 17px 18px 17px 8px; min-width:0; align-self:center; }
+  .byline, .byline a, h3 a { display:flex; align-items:center; gap:5px; }
+  .byline { justify-content:space-between; flex-wrap:wrap; font-size:.84rem; font-weight:650; }
+  .byline a:first-child { color:var(--aqua); }
+  .byline a:last-child { font-size:.78rem; font-weight:500; color:var(--quiet); }
+  h3 { margin: 9px 0 3px; font-size:1.21rem; line-height:1.35; }
+  h3 a { width:fit-content; }
+  p { font-size:.91rem; line-height:1.55; margin:0 0 9px; }
+  small { display:block; color:var(--quiet); font-size:.78rem; }
+  small a, .credit a:hover { text-decoration:underline; text-underline-offset:3px; }
+  @media (max-width: 920px) {
+    ul { grid-template-columns: 1fr; gap:12px; }
+    li { grid-template-columns: min(32%,180px) 1fr; }
+    .community { margin-top:24px; }
+    .credit { padding:14px; }
+  }
+  @media (max-width: 470px) {
+    .portrait { margin: 5px; border-width: 3px; }
+    .byline { font-size:.8rem; }
+    .credit { padding:12px 12px 12px 6px; }
+    li { grid-template-columns: 32% 1fr; }
+    h3 { font-size:1.06rem; }
+    p { font-size:.85rem; }
+  }
+</style>

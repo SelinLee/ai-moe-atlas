@@ -1,5 +1,6 @@
 ---
 import Icon from './Icon.astro';
+import CommunityContributors from './CommunityContributors.astro';
 import HomeChannels from './HomeChannels.astro';
 import ResourceCategories from './ResourceCategories.astro';
 import { directoryIndex } from '../lib/directory';
@@ -56,6 +57,7 @@ const chart = formatChart(rows.filter(isRanked).filter(row => row.ranking.place 
     </a></li>)}</ol>
   </section>
 </div>
+<CommunityContributors {lang}/>
 <HomeChannels {lang} {rows}/>
 <script>
   const spot = document.querySelector<HTMLElement>('[data-spotlight]');

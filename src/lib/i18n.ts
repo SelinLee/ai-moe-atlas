@@ -3,7 +3,7 @@ export type Locale = typeof locales[number];
 export const htmlLang = { zh: 'zh-CN', en: 'en', ja: 'ja' };
 export const languageNames = { zh: '中文', en: 'English', ja: '日本語' };
 const zh = {
-  brand: 'AI 萌化百科', tagline: 'AI 的另一张脸', atlas: '角色图鉴', assets: '素材库', studio: '素材工坊', models: 'AI 索引', contribute: '参与贡献',
+  brand: 'AI 萌化百科', tagline: 'AI 的另一张脸', atlas: '角色图鉴', assets: '素材库', studio: '素材工坊', models: 'AI 索引', contribute: '参与贡献', communityContributors: '社区贡献者',
   community: '社区共建', github: 'GitHub 仓库', version: '第一辑 · 2026', open: '开放收录中',
   title: '遇见 AI 的可爱一面。', intro: '发现角色、追溯灵感，把喜欢的形象带进你的创作。', collection: 'THE CHARACTER COLLECTION',
   all: '全部角色', originals: "已采集素材", references: '社区收录', search: '搜索角色、AI 或作者…', allModels: '所有 AI', allStyles: '所有风格', clay: '黏土风', anime: '动漫拟人', pixel: '像素风', mascot: '吉祥物',
@@ -68,7 +68,7 @@ const zh = {
   useFeatured: '图鉴精选展示', useSocialCover: '分享宣传封面', useAvatarCanvas: '头像画布', useFullPortrait: '完整立绘', useTechnicalCanvas: '自定义尺寸适配', useIntroCard: '角色介绍卡', useLineupCard: '我的阵容卡', useReadmeDemo: 'README 演示',
 };
 const en: Record<keyof typeof zh, string> = {
-  brand: 'AI Moe Atlas', tagline: 'Another face of AI', atlas: 'Character atlas', assets: 'Asset library', studio: 'Asset studio', models: 'AI index', contribute: 'Contribute',
+  brand: 'AI Moe Atlas', tagline: 'Another face of AI', atlas: 'Character atlas', assets: 'Asset library', studio: 'Asset studio', models: 'AI index', contribute: 'Contribute', communityContributors: 'Community contributors',
   community: 'COMMUNITY', github: 'GitHub repository', version: 'Volume 01 · 2026', open: 'Open for contributions',
   title: 'A softer side of AI.', intro: 'Discover characters, trace their stories, and bring a little personality to your next creation.', collection: 'THE CHARACTER COLLECTION',
   all: 'All characters', originals: "Collected assets", references: 'Community finds', search: 'Search characters, AI, or creators…', allModels: 'All AI', allStyles: 'All styles', clay: 'Clay toy', anime: 'Anime', pixel: 'Pixel art', mascot: 'Mascot',
@@ -134,7 +134,7 @@ const en: Record<keyof typeof zh, string> = {
   useFeatured: 'Featured atlas display', useSocialCover: 'Social share cover', useAvatarCanvas: 'Avatar canvas', useFullPortrait: 'Full portrait', useTechnicalCanvas: 'Custom fitting', useIntroCard: 'Introduction card', useLineupCard: 'My lineup card', useReadmeDemo: 'README demo',
 };
 const ja: Record<keyof typeof zh, string> = {
-  brand: 'AI 萌え図鑑', tagline: 'AI の、もうひとつの顔', atlas: 'キャラクター図鑑', assets: '素材ライブラリ', studio: '素材工房', models: 'AI 一覧', contribute: '参加する',
+  brand: 'AI 萌え図鑑', tagline: 'AI の、もうひとつの顔', atlas: 'キャラクター図鑑', assets: '素材ライブラリ', studio: '素材工房', models: 'AI 一覧', contribute: '参加する', communityContributors: 'コミュニティ貢献者',
   community: 'コミュニティ', github: 'GitHub リポジトリ', version: '第 1 集 · 2026', open: '投稿を受付中',
   title: 'AI の、かわいい一面に出会う。', intro: 'キャラクターを見つけ、その背景を知り、あなたの創作に迎えよう。', collection: 'THE CHARACTER COLLECTION',
   all: 'すべて', originals: "収集済み素材", references: 'コミュニティ作品', search: 'キャラクター、AI、作者を検索…', allModels: 'すべての AI', allStyles: 'すべてのスタイル', clay: 'クレイ風', anime: 'アニメ・擬人化', pixel: 'ドット絵', mascot: 'マスコット',
