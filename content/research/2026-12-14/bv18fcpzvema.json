@@ -1,0 +1,49 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV18fCpzVEma/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-14T11:59:18.980Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV18fCpzVEma",
+  "sourceSha256": "9dfa5c1c6caf4b5215b8a6e56be2bc3421a1edec91ebb5a9177d9bb68d2ee46d",
+  "metadata": {
+    "bvid": "BV18fCpzVEma",
+    "title": "大肥鱼适合做女朋友吗？（5）",
+    "owner": {
+      "name": "学姐圆",
+      "mid": 30502823
+    },
+    "pubdate": 1797040800,
+    "duration": 240
+  },
+  "descriptionSha256": "a5148686870abf80534ef659a8d5b5ab575c2e35a7d028b685052bc56a1274db",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/4688a3568ab545cd8cd52cbf0516e90f10000897.jpg",
+    "observedAt": "2026-12-14T11:59:22.244Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 194147,
+    "sha256": "04358b26aada91123618bbdf7f9d0e8d892e6c08bcaee0450def0e3590323296"
+  },
+  "discovery": {
+    "kind": "browser-metadata-extract",
+    "path": "content/research/2026-12-14/ai-girl-weekly-008-source-review.json",
+    "sha256": "d6ad3cd5f712d296c5dcc05a1c90fd63b37cdecec2d499af50c67f14c6f2934c",
+    "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-008/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-008/#work-BV18fCpzVEma"
+  },
+  "scope": "Bilibili’s official response confirms the original title, uploader, publication time, cover and cumulative likes. Links in the description remain separate from artwork permission.",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 23315338,
+      "name": "这个刀子真甜"
+    },
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    }
+  ]
+}

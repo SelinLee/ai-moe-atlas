@@ -1,0 +1,57 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1UeyAzQEdi/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-14T11:59:26.786Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1UeyAzQEdi",
+  "sourceSha256": "b356946a12d214b4eb5b0b6f30cdff6448d9c0c0554d797b27339d8be3576d87",
+  "metadata": {
+    "bvid": "BV1UeyAzQEdi",
+    "title": "姐，我们不偷油，有热水吗？【AI整活放映厅】",
+    "owner": {
+      "name": "冬冰",
+      "mid": 44748304
+    },
+    "pubdate": 1797068755,
+    "duration": 230
+  },
+  "descriptionSha256": "e304bba23625a0a44715ccec93341e1a61e87b59b8fa5a685b8e893139cbbab6",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/59ec225c904f7a34884cc0192ebebec68374b0aa.jpg",
+    "observedAt": "2026-12-14T11:59:27.094Z",
+    "httpStatus": 200,
+    "width": 1589,
+    "height": 894,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 165720,
+    "sha256": "953aaa523d196e00bc323a089d3a584381ba3f3dceaeb2e0f4118ba8a86e60b7"
+  },
+  "discovery": {
+    "kind": "browser-metadata-extract",
+    "path": "content/research/2026-12-14/ai-girl-weekly-008-source-review.json",
+    "sha256": "d6ad3cd5f712d296c5dcc05a1c90fd63b37cdecec2d499af50c67f14c6f2934c",
+    "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-008/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-008/#work-BV1UeyAzQEdi"
+  },
+  "scope": "Bilibili’s official response confirms the original title, uploader, publication time, cover and cumulative likes. Links in the description remain separate from artwork permission.",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    },
+    {
+      "publisherId": 23315338,
+      "name": "这个刀子真甜"
+    },
+    {
+      "publisherId": 4456176,
+      "name": "上善无形"
+    },
+    {
+      "publisherId": 38731235,
+      "name": "沉默寡言佰佰佰"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1HWCtzkEzD/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-14T11:59:29.175Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1HWCtzkEzD",
+  "sourceSha256": "0311d504738533c7442c0e07cbd7f5c9b20e1ead6aa08b14304ca452059c4f66",
+  "metadata": {
+    "bvid": "BV1HWCtzkEzD",
+    "title": "我让8个ai比谁能写出bug最多的代码！｜AI算法对抗大赛第14集 电梯埋雷",
+    "owner": {
+      "name": "喵了个猫了个咪了个猫",
+      "mid": 3747560994900534
+    },
+    "pubdate": 1796988745,
+    "duration": 3242
+  },
+  "descriptionSha256": "0e42c3954f9666e9acfe8ba6d08dbffa61ed2c421d8c5bacfd217b7c34a2a165",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/61f5100b067ee6615e2dca08d58f16894b218726.jpg",
+    "observedAt": "2026-12-14T11:59:29.956Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 329610,
+    "sha256": "355691884e3116cd40170e48937044df8eb648c3f1fb7f86e750e9665e26820e"
+  },
+  "discovery": {
+    "kind": "browser-metadata-extract",
+    "path": "content/research/2026-12-14/ai-girl-weekly-008-source-review.json",
+    "sha256": "d6ad3cd5f712d296c5dcc05a1c90fd63b37cdecec2d499af50c67f14c6f2934c",
+    "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-008/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-008/#work-BV1HWCtzkEzD"
+  },
+  "scope": "Bilibili’s official response confirms the original title, uploader, publication time, cover and cumulative likes. Links in the description remain separate from artwork permission."
+}

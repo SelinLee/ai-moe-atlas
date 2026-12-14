@@ -2882,7 +2882,7 @@
     "downloadable": true,
     "bg": "#edf2ed",
     "color": "#365b4f",
-    "verifiedAt": "2026-12-12",
+    "verifiedAt": "2026-12-14",
     "origin": "web-collected",
     "preview": "collected/fuh-moss/tech-portrait/preview.webp",
     "assets": [
@@ -2917,12 +2917,28 @@
           "en": "Technology · Turnaround and telescope details",
           "ja": "科学形態 · 三面図と望遠鏡の細部"
         }
+      },
+      {
+        "id": "fantasy-chibi",
+        "label": {
+          "zh": "奇幻版 · Q 版",
+          "en": "Fantasy · Chibi",
+          "ja": "幻想版 · ちびキャラ"
+        }
+      },
+      {
+        "id": "tech-chibi",
+        "label": {
+          "zh": "科技版 · Q 版",
+          "en": "Technology · Chibi",
+          "ja": "テクノロジー版 · ちびキャラ"
+        }
       }
     ],
     "provenanceNote": {
-      "zh": "甶丶设计角色并筛选 AI 生成的立绘。四张 PNG 取自作者逐件列名的 GitHub 固定版本，保留右下角署名。与 B 站原帖第 8、9、3、4 张对照，像素差异仅在署名区域。原帖正文和视频另按各自条件使用。",
-      "en": "甶丶 designed the character and selected the AI-generated artwork. The four PNGs come from the creator’s pinned file list and retain the lower-right credit. Compared with images 8, 9, 3 and 4 in the Bilibili post, pixel differences are confined to that area. The article and videos have separate terms.",
-      "ja": "甶丶がデザインし、AI 生成の立ち絵を選定しました。作者の固定版に明記された PNG 4点は右下の署名を保持。Bilibili 原投稿の8・9・3・4枚目と照合し、画素の差は署名部分に限られました。記事本文と動画の利用条件は別です。"
+      "zh": "经典版素材包包含两张立绘、两张三视图与两张 Q 版，共六张作者原图。两张圆头像和后续征集版可从下方打开作者原件。 甶丶（Pixiv 72492206）以 CC BY-NC-SA 4.0 公开本包图稿。非商业使用请保留署名、水印、固定版出处和许可链接。改动须注明，改编作品以相同许可共享。图鉴仅等比缩放、留边和转换格式。商标等第三方权利另计。",
+      "en": "The classic pack includes two portraits, two turnarounds and two chibi drawings. Both round avatars and the later community submission are available from the artist’s source links below. 甶丶 (Pixiv 72492206) releases these artworks under CC BY-NC-SA 4.0. For noncommercial use, keep the credit, watermark, pinned publication and license link. Indicate changes and share adaptations under the same license. The atlas scales proportionally, pads and converts formats. Third-party rights, including marks, are separate.",
+      "ja": "クラシック版の素材集に立ち絵・三面図・ちびキャラを各2点、計6点収録。丸型アイコン2点と後の公募向けデザインは下の作者原画リンクから閲覧できます。 甶丶（Pixiv 72492206）が画像を CC BY-NC-SA 4.0 で公開。非営利で利用し、作者名、透かし、固定版の出典、ライセンスへのリンクを保持してください。変更を明記し、改変は同じライセンスで共有。図鑑の処理は等比リサイズ、余白追加、形式変換のみです。商標など第三者の権利は別途確認してください。"
     },
     "observations": [
       {
@@ -2941,6 +2957,24 @@
         "title": "MOSS-Image LoRA · lantianws666",
         "url": "https://huggingface.co/lantianws666/moss-moss-girl/blob/6ee556e6cbcf0cf8a0d05c66acdcb2e4436ccee4/README.md",
         "publisher": "lantianws666",
+        "reviewedAt": "2026-12-14"
+      },
+      {
+        "title": "moss 头像 a.png",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/moss/05_%E5%A4%B4%E5%83%8F/moss%20%E5%A4%B4%E5%83%8F%20a.png",
+        "publisher": "甶丶",
+        "reviewedAt": "2026-12-14"
+      },
+      {
+        "title": "moss 头像 b.png",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/moss/05_%E5%A4%B4%E5%83%8F/moss%20%E5%A4%B4%E5%83%8F%20b.png",
+        "publisher": "甶丶",
+        "reviewedAt": "2026-12-14"
+      },
+      {
+        "title": "MOSS · Community submission · 4 PNG",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/moss/07_%E5%AE%98%E6%96%B9IP%E5%BE%81%E9%9B%86%E4%BC%98%E5%8C%96%E7%89%88/README.md",
+        "publisher": "甶丶",
         "reviewedAt": "2026-12-14"
       }
     ],

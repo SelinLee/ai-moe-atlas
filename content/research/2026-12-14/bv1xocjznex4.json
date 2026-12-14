@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1xoCjznEX4/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-14T11:59:12.836Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1xoCjznEX4",
+  "sourceSha256": "a077d6de4d376e8bf47b6d49de6f7b3c74eb126d49b4e205c660f1d20f8f535e",
+  "metadata": {
+    "bvid": "BV1xoCjznEX4",
+    "title": "听大家的买了个肌肉衣",
+    "owner": {
+      "name": "在下谭某",
+      "mid": 431742760
+    },
+    "pubdate": 1796891903,
+    "duration": 31
+  },
+  "descriptionSha256": "876fddb8aa1724b589745574228abe6514c821b01e74a8937bf1790c42bf6e7b",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/66d3a791faa7acf7901e79478c1acad951dabd8e.jpg",
+    "observedAt": "2026-12-14T11:59:17.294Z",
+    "httpStatus": 200,
+    "width": 1075,
+    "height": 608,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 385440,
+    "sha256": "34e72ce541b8153f40c8297042e3717b2ce324baa6c8e3e1485550b5b1f7b5b8"
+  },
+  "discovery": {
+    "kind": "browser-metadata-extract",
+    "path": "content/research/2026-12-14/ai-girl-weekly-008-source-review.json",
+    "sha256": "d6ad3cd5f712d296c5dcc05a1c90fd63b37cdecec2d499af50c67f14c6f2934c",
+    "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-008/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-008/#work-BV1xoCjznEX4"
+  },
+  "scope": "Bilibili’s official response confirms the original title, uploader, publication time, cover and cumulative likes. Links in the description remain separate from artwork permission."
+}

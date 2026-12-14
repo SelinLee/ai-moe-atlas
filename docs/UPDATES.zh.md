@@ -36,6 +36,8 @@ SelinLee 基于社区已有角色形象，用 AI 制作三视图、参考图、�
 
 ### 🎨 角色图鉴
 
+甶丶的 MOSS 娘经典版补入奇幻、科技两张 Q 版原图，素材包现有六张。角色页还可直达两张头像和征集版的作者原件。 [MOSS 娘经典版](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-moss/) · [原画与授权证据](../content/research/2026-12-14/fuh-moss-classic-chibi-and-avatars.json)
+
 甶丶的小红书「点点」补齐幻想侧标准立绘与两张 Q 版，素材包现有 6 张原图。两张圆头像可在角色页查看作者原件。 [小红书点点](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-dots-note/) · [文件与许可核对](../content/research/2026-12-14/fuh-dots-note-portraits-and-chibi.json)
 
 甶丶的 WorkBuddy 娘新增奇幻与科技两张 Q 版原图。素材包包含六张，两个头像可从角色页打开作者原件。 [WorkBuddy 娘](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-workbuddy-dual-forms/) · [来源与文件哈希](../content/research/2026-12-14/fuh-workbuddy-chibi-and-avatar-review.json)
@@ -155,6 +157,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 <a id="songs"></a>
 
 ### 🎵 歌曲
+
+歌曲目录补入柑宝的千问娘原创 MV《根本没有这样的 AI》，另给《Bad Apple!!》增加一风之瑜的鲸鱼娘翻唱。 [歌曲目录](https://selinlee.github.io/ai-moe-atlas/zh/songs/)
 
 封面来自另一发行页或官方 MV 时，歌曲条目会列出封面出处。 [死ぬのがいいわ](https://selinlee.github.io/ai-moe-atlas/zh/songs/#shinunoga-e-wa) · [不可思议的病历](https://selinlee.github.io/ai-moe-atlas/zh/songs/#fukashigi-no-carte) · [For River · 去月球](https://selinlee.github.io/ai-moe-atlas/zh/songs/#for-river-to-the-moon)
 
@@ -351,6 +355,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 <a id="animations"></a>
 
 ### 🎬 动画与视频二创
+
+逐条核对《AI 娘周刊》第 8 期的 25 支作品。已有 10 条出处，新增 15 支动画与视频二创，全部附 B 站官方累计点赞、观测时刻和原投稿封面。 [《AI 娘周刊》第 8 期](https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-008/) · [B 站点赞快照](../content/research/2026-12-14/bilibili-cumulative-likes-december-14-weekly-008.json)
 
 《睡前童话》已收齐十一夜，可以按作者顺序从第一夜读到 GPT 出演的《不情愿的龙》。 [十一夜目录](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#claude-bedtime-tales-playlist) · [点赞观测记录](../content/research/2026-12-01/bilibili-cumulative-likes-bedtime-tales-and-deep.json)
 
@@ -673,6 +679,8 @@ Hermes 桌宠插件、macOS 精灵帧版等新增项目附固定版说明。
 <a id="sources"></a>
 
 ### 📚 作者作品与出处
+
+核对甶丶的 MOSS 娘社区征集版四张原件，包括三种立绘和一张三视图。此版注明 CC BY-NC-SA 4.0，画中的「小苔藓」吉祥物使用条件仍待核，条目提供作者文件链接。 [MOSS 娘征集版](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-moss-community-submission)
 
 收录 lantianws666 的 MiniMax 娘和 MOSS 娘角色 LoRA，附固定版模型卡、权重文件和作者生成示例。权重许可和人物原画使用条件分列。 [MiniMax LoRA](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#lantian-moss-minimax-girl-lora) · [MOSS LoRA](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#lantian-moss-moss-girl-lora)
 

@@ -14,6 +14,8 @@
 
 - 甶丶的小红书「点点」补齐幻想侧标准立绘与两张 Q 版，素材包现有 6 张原图。两张圆头像可在角色页查看作者原件。 [小红书点点](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-dots-note/) · [文件与许可核对](../content/research/2026-12-14/fuh-dots-note-portraits-and-chibi.json)
 
+- 甶丶的 MOSS 娘经典版补入奇幻、科技两张 Q 版原图，素材包现有六张。角色页还可直达两张头像和征集版的作者原件。 [MOSS 娘经典版](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-moss/) · [MOSS 娘征集版](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-moss-community-submission)
+
 - [鲸鱼娘 · ZipZipPipe 双立绘](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-deepseek/) · 提起裙摆和手持清单的两张立绘，来自《AI娘化》第 1、2 张。上善无形原设，ZipZipPipe 二次设计。 [原件包](https://selinlee.github.io/ai-moe-atlas/packs/zipzippipe-deepseek.zip) · 保留两张原始 JPEG 和两位作者的署名。两张图采用 CC BY-NC-SA 4.0。使用范围不延伸至其他角色、视频或配乐。
 
 - 核对《一些更新》的 10 张立绘与 B 站原帖，补充图集页码和出处。两平台文件分别留存哈希，仅链接原作。 [图集对照](../content/research/2026-12-13/zipzippipe-updates-ten-paired-portraits.json)

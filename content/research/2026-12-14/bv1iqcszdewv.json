@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1iQCszdEWV/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-14T11:59:12.749Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1iQCszdEWV",
+  "sourceSha256": "386451639b090ea35094d13c411fcdf4358c7b22336de9373d48cc553f0af8f0",
+  "metadata": {
+    "bvid": "BV1iQCszdEWV",
+    "title": "不是武峰不给面子",
+    "owner": {
+      "name": "二哥他怕痒",
+      "mid": 3546717408463187
+    },
+    "pubdate": 1796977750,
+    "duration": 197
+  },
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/b9f5032facea9bef02486ff7b5aabf35347c92c9.jpg",
+    "observedAt": "2026-12-14T11:59:15.172Z",
+    "httpStatus": 200,
+    "width": 2048,
+    "height": 1152,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 212902,
+    "sha256": "c039a1ac1e0a2378a93c509228a12b5292392b039460714d5268dd930f854a8a"
+  },
+  "discovery": {
+    "kind": "browser-metadata-extract",
+    "path": "content/research/2026-12-14/ai-girl-weekly-008-source-review.json",
+    "sha256": "d6ad3cd5f712d296c5dcc05a1c90fd63b37cdecec2d499af50c67f14c6f2934c",
+    "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-008/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-008/#work-BV1iQCszdEWV"
+  },
+  "scope": "Bilibili’s official response confirms the original title, uploader, publication time, cover and cumulative likes. Links in the description remain separate from artwork permission."
+}

@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1mkCgziEA2/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-14T11:59:29.214Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1mkCgziEA2",
+  "sourceSha256": "1af564110684b19ed41ccc11402987debf832de1d994956622d7b636a73ebf29",
+  "metadata": {
+    "bvid": "BV1mkCgziEA2",
+    "title": "那一天，鲸鲸第一次开口叫我爸爸【AI全民制作人】",
+    "owner": {
+      "name": "鲸小咪mi",
+      "mid": 1490736540
+    },
+    "pubdate": 1796565233,
+    "duration": 200
+  },
+  "descriptionSha256": "5d0d18cf3837430837df2d693aa690d3b1feef09b9c706eaee6481a77b889515",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/b1679e3520be74bdeb7996f391e4a50b089a2dee.jpg",
+    "observedAt": "2026-12-14T11:59:29.570Z",
+    "httpStatus": 200,
+    "width": 1745,
+    "height": 981,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 137794,
+    "sha256": "65c694b11b1daeb96159bbd48be1690fcf3c8ffaee40a652f65c43fe4937643f"
+  },
+  "discovery": {
+    "kind": "browser-metadata-extract",
+    "path": "content/research/2026-12-14/ai-girl-weekly-008-source-review.json",
+    "sha256": "d6ad3cd5f712d296c5dcc05a1c90fd63b37cdecec2d499af50c67f14c6f2934c",
+    "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-008/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-008/#work-BV1mkCgziEA2"
+  },
+  "scope": "Bilibili’s official response confirms the original title, uploader, publication time, cover and cumulative likes. Links in the description remain separate from artwork permission."
+}

@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1YxCMzzE8t/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-14T11:59:24.307Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YxCMzzE8t",
+  "sourceSha256": "e6e41f175fcd71d9743ba5aaae72cbd4aabe74aacb0ffc2d4e818a26ab444a16",
+  "metadata": {
+    "bvid": "BV1YxCMzzE8t",
+    "title": "大肥鱼唱《Bad Apple!!》（坏苹果）纯享版",
+    "owner": {
+      "name": "一风之瑜",
+      "mid": 1742514539
+    },
+    "pubdate": 1796551387,
+    "duration": 317
+  },
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/ada20285ac34d5b284f90046735b6248fc77ab5e.jpg",
+    "observedAt": "2026-12-14T11:59:25.129Z",
+    "httpStatus": 200,
+    "width": 354,
+    "height": 265,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 90165,
+    "sha256": "ca1656e7726a1193b9aa9ba0d30be91ce2558b70deb5f3be336955d21b92d2a4"
+  },
+  "discovery": {
+    "kind": "browser-metadata-extract",
+    "path": "content/research/2026-12-14/ai-girl-weekly-008-source-review.json",
+    "sha256": "d6ad3cd5f712d296c5dcc05a1c90fd63b37cdecec2d499af50c67f14c6f2934c",
+    "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-008/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-008/#work-BV1YxCMzzE8t"
+  },
+  "scope": "Bilibili’s official response confirms the original title, uploader, publication time, cover and cumulative likes. Links in the description remain separate from artwork permission."
+}

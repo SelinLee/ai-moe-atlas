@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1N1CJzxEwV/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-14T11:59:26.786Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1N1CJzxEwV",
+  "sourceSha256": "f34337f07abf6efce6892702198757c9dd3b081debcda874b1635cc2df836084",
+  "metadata": {
+    "bvid": "BV1N1CJzxEwV",
+    "title": "谁是最病娇的AI？史上最逆天的重女（笨蛋）修罗场！【牢大百科20】",
+    "owner": {
+      "name": "牢大百科",
+      "mid": 129139887
+    },
+    "pubdate": 1796959800,
+    "duration": 1845
+  },
+  "descriptionSha256": "0b2d168920a9a876f627c4a82d24b8fcc62f0c3b808bb1ce4a76956662f86212",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/8a142d93c5f699857c795a45d085f244caefa082.jpg",
+    "observedAt": "2026-12-14T11:59:27.488Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 408775,
+    "sha256": "2fbabd89469e4cbe8bccca13ac4df145175805ecc48bf87eb7323380a85d0d74"
+  },
+  "discovery": {
+    "kind": "browser-metadata-extract",
+    "path": "content/research/2026-12-14/ai-girl-weekly-008-source-review.json",
+    "sha256": "d6ad3cd5f712d296c5dcc05a1c90fd63b37cdecec2d499af50c67f14c6f2934c",
+    "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-008/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-008/#work-BV1N1CJzxEwV"
+  },
+  "scope": "Bilibili’s official response confirms the original title, uploader, publication time, cover and cumulative likes. Links in the description remain separate from artwork permission."
+}

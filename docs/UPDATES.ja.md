@@ -36,6 +36,8 @@ SelinLee がコミュニティのキャラクターを基に、AI で三面図�
 
 ### 🎨 キャラクター図鑑
 
+甶丶の MOSS 娘クラシック版に幻想・テクノロジーのちびキャラ原画2点を追加し、素材集は計6点に。アイコン2点と公募版はキャラクターページから作者の原画を閲覧できます。 [MOSS 娘クラシック版](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-moss/) · [原画と利用条件の記録](../content/research/2026-12-14/fuh-moss-classic-chibi-and-avatars.json)
+
 甶丶による小紅書「点点」の幻想側の標準立ち絵とちびキャラ2点を追加。素材集は原画6点で、丸型アイコン2点はキャラクターページから作者の原画を閲覧できます。 [小紅書「点点」](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-dots-note/) · [ファイルと利用条件](../content/research/2026-12-14/fuh-dots-note-portraits-and-chibi.json)
 
 甶丶の WorkBuddy 娘に幻想版とテクノロジー版のちびキャラ原画を追加。素材集は計6点です。アイコン2点はキャラクターページから作者の原画を開けます。 [WorkBuddy 娘](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-workbuddy-dual-forms/) · [出典とファイルのハッシュ](../content/research/2026-12-14/fuh-workbuddy-chibi-and-avatar-review.json)
@@ -155,6 +157,8 @@ Tokentaker キャラクター設定 · [DeepSeek](https://selinlee.github.io/ai-
 <a id="songs"></a>
 
 ### 🎵 楽曲
+
+柑宝の千問娘オリジナル MV「そんな AI はいない」と、一风之瑜によるクジラ娘の「Bad Apple!!」カバーを追加しました。 [楽曲一覧](https://selinlee.github.io/ai-moe-atlas/ja/songs/)
 
 別の公式ページで確認したジャケットには、楽曲項目に出典リンクがあります。 [死ぬのがいいわ](https://selinlee.github.io/ai-moe-atlas/ja/songs/#shinunoga-e-wa) · [不可思議のカルテ](https://selinlee.github.io/ai-moe-atlas/ja/songs/#fukashigi-no-carte) · [For River · To the Moon](https://selinlee.github.io/ai-moe-atlas/ja/songs/#for-river-to-the-moon)
 
@@ -351,6 +355,8 @@ Workfine の制作回顧、カワムラ と Ali の AI 4コマなど、作者の
 <a id="animations"></a>
 
 ### 🎬 アニメ・動画二次創作
+
+『AI 娘週刊』第8号の25作品を確認し、15件を追加しました。Bilibili 公式の累計いいね数、観測日時、元のカバー画像を掲載。残る10件は収録済みでした。 [『AI 娘週刊』第8号](https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-008/) · [Bilibili いいね数の観測記録](../content/research/2026-12-14/bilibili-cumulative-likes-december-14-weekly-008.json)
 
 「おやすみ童話」を第1夜から、GPT が竜を演じる第11夜まで投稿者の掲載順で読めます。 [全11夜の目次](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#claude-bedtime-tales-playlist) · [いいね観測記録](../content/research/2026-12-01/bilibili-cumulative-likes-bedtime-tales-and-deep.json)
 
@@ -673,6 +679,8 @@ Hermes ペットと macOS スプライト版などを固定版の資料ととも
 <a id="sources"></a>
 
 ### 📚 作者の作品と出典
+
+甶丶の MOSS 娘公募版の立ち絵3点と三面図1点を確認。作者は CC BY-NC-SA 4.0 を明記しています。「小苔藓」マスコットの利用条件は別途確認中のため、図鑑は作者の原画にリンクします。 [MOSS 娘公募版](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-moss-community-submission)
 
 lantianws666 の MiniMax 娘と MOSS 娘のキャラクター LoRA を追加。モデルカード、重み、生成例へのリンクを固定版で掲載し、重みと原画の利用条件をそれぞれ記録しました。 [MiniMax LoRA](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#lantian-moss-minimax-girl-lora) · [MOSS LoRA](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#lantian-moss-moss-girl-lora)
 

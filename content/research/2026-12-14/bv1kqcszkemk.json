@@ -1,0 +1,49 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1kqCszKEmK/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-14T11:59:18.995Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kqCszKEmK",
+  "sourceSha256": "d70c9278044680de6bdf1f5cefb60416babfca158addbcfca420f6f297b8a16e",
+  "metadata": {
+    "bvid": "BV1kqCszKEmK",
+    "title": "大肥鱼：“夏日甜品时间到~！”",
+    "owner": {
+      "name": "Yukyra",
+      "mid": 3747582195011300
+    },
+    "pubdate": 1796950096,
+    "duration": 93
+  },
+  "descriptionSha256": "ffb3ae7b0ef0ab2776420f455d75c70e8bc160e24ada54e978dfa1ce9412390c",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/3ca76b22f49978083946998a2084aecce4ea28ed.jpg",
+    "observedAt": "2026-12-14T11:59:22.589Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 124313,
+    "sha256": "44be2f215fd3348fca3134cc7a51dc55f49bc349593113e9c92255aa449d8c17"
+  },
+  "discovery": {
+    "kind": "browser-metadata-extract",
+    "path": "content/research/2026-12-14/ai-girl-weekly-008-source-review.json",
+    "sha256": "d6ad3cd5f712d296c5dcc05a1c90fd63b37cdecec2d499af50c67f14c6f2934c",
+    "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-008/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-008/#work-BV1kqCszKEmK"
+  },
+  "scope": "Bilibili’s official response confirms the original title, uploader, publication time, cover and cumulative likes. Links in the description remain separate from artwork permission.",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 22143683,
+      "name": "Y悠嗖O"
+    },
+    {
+      "publisherId": 23315338,
+      "name": "这个刀子真甜"
+    }
+  ]
+}

@@ -36,6 +36,8 @@ SelinLee used AI to make turnarounds, character sheets, doodle avatars and emote
 
 ### 🎨 Character atlas
 
+Added both original chibi designs to 甶丶’s classic MOSS Girl pack, bringing it to six images. The character page links to two avatars and the community submission at the artist’s source. [Classic MOSS Girl](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-moss/) · [Artwork and license evidence](../content/research/2026-12-14/fuh-moss-classic-chibi-and-avatars.json)
+
 Added 甶丶’s standard fantasy portrait and both chibi drawings for Xiaohongshu’s Diandian. The pack contains six originals. The character page links to both round avatars at the artist’s source. [Xiaohongshu Diandian](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-dots-note/) · [Files and license evidence](../content/research/2026-12-14/fuh-dots-note-portraits-and-chibi.json)
 
 Added original chibi drawings of both WorkBuddy Girl designs by 甶丶. The pack now has six files, and the character page links to both avatars at the artist’s source. [WorkBuddy Girl](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-workbuddy-dual-forms/) · [Source and file hashes](../content/research/2026-12-14/fuh-workbuddy-chibi-and-avatar-review.json)
@@ -155,6 +157,8 @@ Compare how different authors write a character’s voice and reactions. Both ZC
 <a id="songs"></a>
 
 ### 🎵 Songs
+
+Added 柑宝’s original Qwen Girl music video There’s No AI Like That and 一风之瑜’s Whale Girl cover of Bad Apple!!. [Song catalog](https://selinlee.github.io/ai-moe-atlas/en/songs/)
 
 Song entries also link to the cover source when it comes from a separate release page. [Shinunoga E-Wa](https://selinlee.github.io/ai-moe-atlas/en/songs/#shinunoga-e-wa) · [Fukashigi no Carte](https://selinlee.github.io/ai-moe-atlas/en/songs/#fukashigi-no-carte) · [For River · To the Moon](https://selinlee.github.io/ai-moe-atlas/en/songs/#for-river-to-the-moon)
 
@@ -351,6 +355,8 @@ Six Gemini side stories by 萤火之森QWQ have been verified, including the cre
 <a id="animations"></a>
 
 ### 🎬 Animation & fan videos
+
+Reviewed 25 works from AI Girl Weekly Issue 8. Fifteen new fan videos have original upload covers and official Bilibili like totals with observation times. Ten works already had entries. [AI Girl Weekly Issue 8](https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-008/) · [Bilibili like snapshot](../content/research/2026-12-14/bilibili-cumulative-likes-december-14-weekly-008.json)
 
 All eleven Bedtime Tales are listed in the creator’s order, through GPT’s appearance in The Reluctant Dragon. [All Eleven Nights](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#claude-bedtime-tales-playlist) · [Like Observations](../content/research/2026-12-01/bilibili-cumulative-likes-bedtime-tales-and-deep.json)
 
@@ -673,6 +679,8 @@ The LFS hashes for all 106 Whale Girl animations in the pinned seven-character p
 <a id="sources"></a>
 
 ### 📚 Creator works & sources
+
+Verified the four images in 甶丶’s MOSS Girl community submission, including three portraits and one turnaround sheet. The artist states CC BY-NC-SA 4.0. The little moss mascot’s terms await a separate check. The entry links to the artist’s files. [MOSS Girl community submission](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-moss-community-submission)
 
 Added lantianws666’s MiniMax Girl and MOSS Girl LoRAs with pinned model cards, weights and generated examples. The source entries distinguish the weights license from the original artwork terms. [MiniMax LoRA](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#lantian-moss-minimax-girl-lora) · [MOSS LoRA](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#lantian-moss-moss-girl-lora)
 

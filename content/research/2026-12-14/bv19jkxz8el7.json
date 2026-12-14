@@ -1,0 +1,45 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV19jkXz8EL7/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-14T11:59:34.779Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV19jkXz8EL7",
+  "sourceSha256": "b65e3a1761123b87a4e2e84c266da3d71f516b53f45ce97ca73310ddfcd7d4be",
+  "metadata": {
+    "bvid": "BV19jkXz8EL7",
+    "title": "基米这个情绪稳定",
+    "owner": {
+      "name": "凊野凛",
+      "mid": 2065049
+    },
+    "pubdate": 1796638403,
+    "duration": 37
+  },
+  "descriptionSha256": "7d7320546dba988b7f41e8352b7835daab110cee9e6f718f11745f6646665ed4",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/276dfe09099f459c4fd408cba3d56c1aae5a558b.jpg",
+    "observedAt": "2026-12-14T11:59:35.258Z",
+    "httpStatus": 200,
+    "width": 1080,
+    "height": 607,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 57877,
+    "sha256": "c7628000579aa1bcfb0384c6f6c60511fe2156db9277066f5dcc2acbf02e1f1c"
+  },
+  "discovery": {
+    "kind": "browser-metadata-extract",
+    "path": "content/research/2026-12-14/ai-girl-weekly-008-source-review.json",
+    "sha256": "d6ad3cd5f712d296c5dcc05a1c90fd63b37cdecec2d499af50c67f14c6f2934c",
+    "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-008/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-008/#work-BV19jkXz8EL7"
+  },
+  "scope": "Bilibili’s official response confirms the original title, uploader, publication time, cover and cumulative likes. Links in the description remain separate from artwork permission.",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 483287557,
+      "name": "麻怪与麻瓜"
+    }
+  ]
+}

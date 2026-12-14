@@ -14,6 +14,8 @@
 
 - 甶丶による小紅書「点点」の幻想側の標準立ち絵とちびキャラ2点を追加。素材集は原画6点で、丸型アイコン2点はキャラクターページから作者の原画を閲覧できます。 [小紅書「点点」](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-dots-note/) · [ファイルと利用条件](../content/research/2026-12-14/fuh-dots-note-portraits-and-chibi.json)
 
+- 甶丶の MOSS 娘クラシック版に幻想・テクノロジーのちびキャラ原画2点を追加し、素材集は計6点に。アイコン2点と公募版はキャラクターページから作者の原画を閲覧できます。 [MOSS 娘クラシック版](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-moss/) · [MOSS 娘公募版](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-moss-community-submission)
+
 - [クジラ娘 · ZipZipPipe の立ち絵2点](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-deepseek/) · 「AI娘化」の1・2枚目に登場する、裾を持つ姿とチェックリストを持つ姿。原案は上善无形、二次デザインは ZipZipPipe。 [原本のセット](https://selinlee.github.io/ai-moe-atlas/packs/zipzippipe-deepseek.zip) · 元の JPEG 2点と両作者のクレジットを収録。この2点は CC BY-NC-SA 4.0 で、ほかのキャラクターや動画、楽曲は対象外です。
 
 - 「一些更新」の立ち絵10点を Bilibili の元投稿と照合し、掲載順と出典を追加。両サイトのハッシュを個別に記録し、原作へのリンクのみ掲載しています。 [掲載順と出典](../content/research/2026-12-13/zipzippipe-updates-ten-paired-portraits.json)

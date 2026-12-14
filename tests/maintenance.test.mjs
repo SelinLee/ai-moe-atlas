@@ -42,12 +42,17 @@ for (const id of [
     assert.deepEqual(review.uses.featured.conditions, manifest.source.rights.terms);
     const expected = ['fantasy-portrait','tech-portrait','fantasy-turnaround','tech-turnaround'];
     const reviewed = [...report.files];
-    if (id === 'fuh-workbuddy-dual-forms') {
-      const chibiProof = spec.evidenceSnapshots.find(s => s.evidencePath?.endsWith('fuh-workbuddy-chibi-and-avatar-review.json'));
+    const chibiReports = {
+      'fuh-moss': 'fuh-moss-classic-chibi-and-avatars.json',
+      'fuh-workbuddy-dual-forms': 'fuh-workbuddy-chibi-and-avatar-review.json',
+    };
+    if (chibiReports[id]) {
+      const chibiProof = spec.evidenceSnapshots.find(s => s.evidencePath?.endsWith(chibiReports[id]));
       const chibiBytes = await read(chibiProof.evidencePath);
       assert.equal(hash(chibiBytes), chibiProof.sha256);
       const chibi = JSON.parse(chibiBytes);
-      assert.equal(hash(await read(chibi.priorComparison.path)), chibi.priorComparison.sha256);
+      const prior = chibi.previousEvidence ?? chibi.priorComparison;
+      assert.equal(hash(await read(prior.path)), prior.sha256);
       expected.push('fantasy-chibi', 'tech-chibi');
       reviewed.push(...chibi.files.filter(file => file.disposition === 'collected-original'));
     }

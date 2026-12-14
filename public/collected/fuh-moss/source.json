@@ -25,11 +25,11 @@
     "commercial": false,
     "evidenceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/moss/%E8%AE%BE%E5%AE%9A.md",
     "reviewedBy": "AI Moe Atlas source review",
-    "reviewedAt": "2026-12-12",
+    "reviewedAt": "2026-12-14",
     "terms": {
-      "zh": "四张 PNG 由 @甶丶（Pixiv 72492206）发布，采用 CC BY-NC-SA 4.0。仅限非商业使用。请保留署名、水印、作者仓库和许可链接，注明改动，改编作品以相同许可共享。图鉴仅等比缩放、留边和转换格式。商标等第三方权利另计。",
-      "en": "The four PNGs by @甶丶 (Pixiv 72492206) carry CC BY-NC-SA 4.0. Noncommercial use only. Keep the credit, watermark, repository and license links. Indicate changes and share adaptations under the same license. The atlas only resizes, pads and converts formats. Third-party rights, including trademarks, remain separate.",
-      "ja": "@甶丶（Pixiv 72492206）が公開した PNG 4点は CC BY-NC-SA 4.0 です。非営利での利用に限り、作者名・透かし・作者リポジトリとライセンスへのリンクを保持してください。変更を明記し、改変作品は同じ条件で共有してください。図鑑の加工は等比縮小・余白追加・形式変換のみです。商標など第三者の権利は別途ご確認ください。"
+      "zh": "甶丶（Pixiv 72492206）以 CC BY-NC-SA 4.0 公开本包图稿。非商业使用请保留署名、水印、固定版出处和许可链接。改动须注明，改编作品以相同许可共享。图鉴仅等比缩放、留边和转换格式。商标等第三方权利另计。",
+      "en": "甶丶 (Pixiv 72492206) releases these artworks under CC BY-NC-SA 4.0. For noncommercial use, keep the credit, watermark, pinned publication and license link. Indicate changes and share adaptations under the same license. The atlas scales proportionally, pads and converts formats. Third-party rights, including marks, are separate.",
+      "ja": "甶丶（Pixiv 72492206）が画像を CC BY-NC-SA 4.0 で公開。非営利で利用し、作者名、透かし、固定版の出典、ライセンスへのリンクを保持してください。変更を明記し、改変は同じライセンスで共有。図鑑の処理は等比リサイズ、余白追加、形式変換のみです。商標など第三者の権利は別途確認してください。"
     }
   },
   "evidenceFiles": [
@@ -88,6 +88,13 @@
         "mid": 1758596086
       },
       "attributionBasis": "The character document names 甶丶 and lists these four PNGs. The general notice gives a different Bilibili account in its example credit. The atlas uses the original post’s verified publisher ID and preserves the creator’s pinned source and the Pixiv credit on the artwork."
+    },
+    {
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/moss/%E8%AE%BE%E5%AE%9A.md",
+      "accessedAt": "2026-12-14T11:58:47.672Z",
+      "evidencePath": "content/research/2026-12-14/fuh-moss-classic-chibi-and-avatars.json",
+      "sha256": "e4e3ccaec728dcb274d7c87bba304f5666bf12c2e17a05a1dead69bd63d01fea",
+      "scope": "Four classic MOSS files listed in the pinned setting were verified. The two full chibi images keep their original watermarks and bytes in the pack. Both circular avatars remain links to the creator’s original files."
     }
   ],
   "files": [
@@ -138,6 +145,30 @@
         "en": "Technology · Turnaround and telescope details",
         "ja": "科学形態 · 三面図と望遠鏡の細部"
       }
+    },
+    {
+      "id": "fantasy-chibi",
+      "path": "角色/moss/04_Q版/moss Q版 a.png",
+      "sha256": "6605b2323b26f32240325ca0b345496fc20ae9a585feb07bb087d73021eaa4c3",
+      "gitBlobSha": "df4117b565bfa82cde5305dc0709e803a4a9079b",
+      "accessedAt": "2026-12-14T11:58:48.593Z",
+      "label": {
+        "zh": "奇幻版 · Q 版",
+        "en": "Fantasy · Chibi",
+        "ja": "幻想版 · ちびキャラ"
+      }
+    },
+    {
+      "id": "tech-chibi",
+      "path": "角色/moss/04_Q版/moss Q版 b.png",
+      "sha256": "338a221feef88fd30e12fe2a8c4d1949b8337d7afc611f2bf9f26da4940a3f3f",
+      "gitBlobSha": "19669ae572b6c27e076d918f3e5776664f7fac0d",
+      "accessedAt": "2026-12-14T11:58:48.590Z",
+      "label": {
+        "zh": "科技版 · Q 版",
+        "en": "Technology · Chibi",
+        "ja": "テクノロジー版 · ちびキャラ"
+      }
     }
   ],
   "retrievedAt": "2026-12-12T10:18:20.770Z",
@@ -176,6 +207,11 @@
       "sourceUrl": "https://www.bilibili.com/opus/1265454286364475399",
       "localPath": "collected/fuh-moss/evidence/source-statement-4.json",
       "sha256": "09177d7b1ef731df0faa4f7124cd7da7abe60016d3d69720700c01120a001b84"
+    },
+    {
+      "sourceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/moss/%E8%AE%BE%E5%AE%9A.md",
+      "localPath": "collected/fuh-moss/evidence/source-statement-5.json",
+      "sha256": "54a3db34e5311c45fab10bff0feae6a3995bc04b4ad8c6291d03796b660c760f"
     }
   ],
   "originals": [
@@ -254,6 +290,44 @@
       "height": 3390,
       "alpha": false,
       "bytes": 6278481
+    },
+    {
+      "id": "fantasy-chibi",
+      "path": "角色/moss/04_Q版/moss Q版 a.png",
+      "sha256": "6605b2323b26f32240325ca0b345496fc20ae9a585feb07bb087d73021eaa4c3",
+      "gitBlobSha": "df4117b565bfa82cde5305dc0709e803a4a9079b",
+      "accessedAt": "2026-12-14T11:58:48.593Z",
+      "label": {
+        "zh": "奇幻版 · Q 版",
+        "en": "Fantasy · Chibi",
+        "ja": "幻想版 · ちびキャラ"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/moss/04_Q%E7%89%88/moss%20Q%E7%89%88%20a.png",
+      "sourcePage": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/角色/moss/04_Q版/moss Q版 a.png",
+      "localPath": "collected/fuh-moss/fantasy-chibi/original.png",
+      "width": 1024,
+      "height": 1536,
+      "alpha": false,
+      "bytes": 1552461
+    },
+    {
+      "id": "tech-chibi",
+      "path": "角色/moss/04_Q版/moss Q版 b.png",
+      "sha256": "338a221feef88fd30e12fe2a8c4d1949b8337d7afc611f2bf9f26da4940a3f3f",
+      "gitBlobSha": "19669ae572b6c27e076d918f3e5776664f7fac0d",
+      "accessedAt": "2026-12-14T11:58:48.590Z",
+      "label": {
+        "zh": "科技版 · Q 版",
+        "en": "Technology · Chibi",
+        "ja": "テクノロジー版 · ちびキャラ"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/moss/04_Q%E7%89%88/moss%20Q%E7%89%88%20b.png",
+      "sourcePage": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/角色/moss/04_Q版/moss Q版 b.png",
+      "localPath": "collected/fuh-moss/tech-chibi/original.png",
+      "width": 1073,
+      "height": 1466,
+      "alpha": false,
+      "bytes": 1224894
     }
   ]
 }

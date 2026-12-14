@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1jsCdz1Etd/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-14T11:59:31.864Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jsCdz1Etd",
+  "sourceSha256": "1ddb9c915902c40c323cf1e355e3a51d86c33f5eaa0fa816490148d778a756bc",
+  "metadata": {
+    "bvid": "BV1jsCdz1Etd",
+    "title": "大肥鱼火鸡面",
+    "owner": {
+      "name": "h1s2t",
+      "mid": 318901544
+    },
+    "pubdate": 1797013246,
+    "duration": 64
+  },
+  "descriptionSha256": "2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/87f3ab7be59ba640f3d493e3ee64b75fe85845ad.jpg",
+    "observedAt": "2026-12-14T11:59:32.804Z",
+    "httpStatus": 200,
+    "width": 720,
+    "height": 540,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 248010,
+    "sha256": "9a93f61c9c6f3fb23e8537f699bf4f57f4ce4f530d2aa3cb460dcb418ce4acc2"
+  },
+  "discovery": {
+    "kind": "browser-metadata-extract",
+    "path": "content/research/2026-12-14/ai-girl-weekly-008-source-review.json",
+    "sha256": "d6ad3cd5f712d296c5dcc05a1c90fd63b37cdecec2d499af50c67f14c6f2934c",
+    "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-008/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-008/#work-BV1jsCdz1Etd"
+  },
+  "scope": "Bilibili’s official response confirms the original title, uploader, publication time, cover and cumulative likes. Links in the description remain separate from artwork permission."
+}

@@ -1,0 +1,49 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1dnCbzYEGs/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-14T11:59:34.772Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1dnCbzYEGs",
+  "sourceSha256": "ecd213d8eb553595bdf4f81789cac6cb674567bdaa99f0b897a57c1c83ad30d8",
+  "metadata": {
+    "bvid": "BV1dnCbzYEGs",
+    "title": "在成都雾霾天去上早八，把肥鱼弄丢了【AI演绎小剧场】",
+    "owner": {
+      "name": "双叶吸咖喱",
+      "mid": 3069153
+    },
+    "pubdate": 1796810400,
+    "duration": 194
+  },
+  "descriptionSha256": "957f1615468060e8ee0b05cb53784c83b50f393d8a8894b87ad1a09004d86dc5",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/e56fa798da35cc57de2d0cf8bde4519ab3424b7e.jpg",
+    "observedAt": "2026-12-14T11:59:35.558Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 180908,
+    "sha256": "49442b618176144c94e7d870cc8efaafcb1646fb3ea0faccf4c85b5d560d0d9c"
+  },
+  "discovery": {
+    "kind": "browser-metadata-extract",
+    "path": "content/research/2026-12-14/ai-girl-weekly-008-source-review.json",
+    "sha256": "d6ad3cd5f712d296c5dcc05a1c90fd63b37cdecec2d499af50c67f14c6f2934c",
+    "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-008/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-008/#work-BV1dnCbzYEGs"
+  },
+  "scope": "Bilibili’s official response confirms the original title, uploader, publication time, cover and cumulative likes. Links in the description remain separate from artwork permission.",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    },
+    {
+      "publisherId": 23315338,
+      "name": "这个刀子真甜"
+    }
+  ]
+}

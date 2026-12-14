@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1yRCvzeEb5/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-14T11:59:37.266Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yRCvzeEb5",
+  "sourceSha256": "5a0bdbe0115e38eac6374774387240a954eebc0ea3e5b4c404e1239fcb4ef932",
+  "metadata": {
+    "bvid": "BV1yRCvzeEb5",
+    "title": "怎么就被学校开除了？",
+    "owner": {
+      "name": "原点Qbaby",
+      "mid": 3707043730950892
+    },
+    "pubdate": 1796810122,
+    "duration": 80
+  },
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/7b880c10fdd551321cbb7bf390fcd9ef9261c4ee.jpg",
+    "observedAt": "2026-12-14T11:59:37.650Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 214044,
+    "sha256": "3f7af6b6ff47098dbd78f09e822894f7aa94ff5eb706e95ab95cfcd163f326aa"
+  },
+  "discovery": {
+    "kind": "browser-metadata-extract",
+    "path": "content/research/2026-12-14/ai-girl-weekly-008-source-review.json",
+    "sha256": "d6ad3cd5f712d296c5dcc05a1c90fd63b37cdecec2d499af50c67f14c6f2934c",
+    "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-008/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-008/#work-BV1yRCvzeEb5"
+  },
+  "scope": "Bilibili’s official response confirms the original title, uploader, publication time, cover and cumulative likes. Links in the description remain separate from artwork permission."
+}

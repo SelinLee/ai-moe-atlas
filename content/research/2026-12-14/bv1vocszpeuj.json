@@ -1,0 +1,45 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1voCszpEuj/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-14T11:59:31.863Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1voCszpEuj",
+  "sourceSha256": "1650a21bd562d37bb091069ac6dc247bb6a2ac9dc720a1e9b8df77647ff4654f",
+  "metadata": {
+    "bvid": "BV1voCszpEuj",
+    "title": "“根本没有这样的AI”",
+    "owner": {
+      "name": "柑宝",
+      "mid": 187681452
+    },
+    "pubdate": 1796981267,
+    "duration": 151
+  },
+  "descriptionSha256": "198062afa44615c8c4499d983b1c027acdb34b91699add84a569aa2069ba5f6f",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/a7491d39952549540dd62b39aeb1e039ac74a9b5.jpg",
+    "observedAt": "2026-12-14T11:59:33.094Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 160691,
+    "sha256": "0fa1125778b23c21ac45b3efb85d81801c3507a5addf3c766a9084d2780f565c"
+  },
+  "discovery": {
+    "kind": "browser-metadata-extract",
+    "path": "content/research/2026-12-14/ai-girl-weekly-008-source-review.json",
+    "sha256": "d6ad3cd5f712d296c5dcc05a1c90fd63b37cdecec2d499af50c67f14c6f2934c",
+    "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-008/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-008/#work-BV1voCszpEuj"
+  },
+  "scope": "Bilibili’s official response confirms the original title, uploader, publication time, cover and cumulative likes. Links in the description remain separate from artwork permission.",
+  "musicCredits": {
+    "lyrics": "柑宝",
+    "composition": "柑宝",
+    "video": "夜色",
+    "arrangement": "Suno"
+  }
+}

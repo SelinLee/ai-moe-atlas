@@ -10,9 +10,10 @@ Revision: fa179b0e2d880b0f5d8b36faa35d9866565e9e62
 
 ## 使用条件 / Terms / 利用条件
 CC-BY-NC-SA-4.0
-四张 PNG 由 @甶丶（Pixiv 72492206）发布，采用 CC BY-NC-SA 4.0。仅限非商业使用。请保留署名、水印、作者仓库和许可链接，注明改动，改编作品以相同许可共享。图鉴仅等比缩放、留边和转换格式。商标等第三方权利另计。
-The four PNGs by @甶丶 (Pixiv 72492206) carry CC BY-NC-SA 4.0. Noncommercial use only. Keep the credit, watermark, repository and license links. Indicate changes and share adaptations under the same license. The atlas only resizes, pads and converts formats. Third-party rights, including trademarks, remain separate.
-@甶丶（Pixiv 72492206）が公開した PNG 4点は CC BY-NC-SA 4.0 です。非営利での利用に限り、作者名・透かし・作者リポジトリとライセンスへのリンクを保持してください。変更を明記し、改変作品は同じ条件で共有してください。図鑑の加工は等比縮小・余白追加・形式変換のみです。商標など第三者の権利は別途ご確認ください。
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+甶丶（Pixiv 72492206）以 CC BY-NC-SA 4.0 公开本包图稿。非商业使用请保留署名、水印、固定版出处和许可链接。改动须注明，改编作品以相同许可共享。图鉴仅等比缩放、留边和转换格式。商标等第三方权利另计。
+甶丶 (Pixiv 72492206) releases these artworks under CC BY-NC-SA 4.0. For noncommercial use, keep the credit, watermark, pinned publication and license link. Indicate changes and share adaptations under the same license. The atlas scales proportionally, pads and converts formats. Third-party rights, including marks, are separate.
+甶丶（Pixiv 72492206）が画像を CC BY-NC-SA 4.0 で公開。非営利で利用し、作者名、透かし、固定版の出典、ライセンスへのリンクを保持してください。変更を明記し、改変は同じライセンスで共有。図鑑の処理は等比リサイズ、余白追加、形式変換のみです。商標など第三者の権利は別途確認してください。
 Read the original terms and notices in evidence/; Bilibili sources include the creator’s permission statement and license link.
 
 ## 加工 / Processing / 加工内容
