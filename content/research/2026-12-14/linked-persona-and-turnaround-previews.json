@@ -1,0 +1,211 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "previews": [
+    {
+      "publication": "https://www.douyin.com/video/7698645160699170099",
+      "referencedPublication": "https://xn--pssy23gqgbz2d718b.com/works/deepseek202611140007.html",
+      "relationRole": "archive-comparison",
+      "sourceUrl": "https://xn--pssy23gqgbz2d718b.com/works/deepseek202611140007.html",
+      "previousEvidence": {
+        "path": "content/research/2026-11-20/dao-chibi-source-and-archive-file.json",
+        "sha256": "d32998ba938acc69bfe1090ef7c71ec931333b3d58d0f53d4dddaba462787cf0",
+        "kind": "browser-metadata-extract"
+      },
+      "referencedEvidence": {
+        "path": "content/research/2026-12-11/dao-chibi-turnaround-archive.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "ade26138eecb3a68352479ea0046bd7a7d51c3b1b34470337203519bd4073f71"
+      },
+      "document": {
+        "url": "https://xn--pssy23gqgbz2d718b.com/works/deepseek202611140007.html",
+        "httpStatus": 200,
+        "observedAt": "2026-12-14T10:51:24.187Z",
+        "sha256": "3159caaf9b10c8de988f7c2d83055113ba08fd4dfb30c8fd3b7499b9ab799674",
+        "title": "小肥鱼三视图 · DeepSeek娘设定图 - DeepSeek 娘 | 蓝色大肥鱼",
+        "credit": "这个刀子真甜"
+      },
+      "context": "The pinned archive file hash agrees with the linked archive original. The record tracks a distinct publisher lead whose original video remains unconfirmed.",
+      "image": {
+        "url": "https://img.xn--pssy23gqgbz2d718b.com/originals/9a/9a4e0e580a24868f4d830d16ff48a10aaf1d23246b270a3f093c485e9a0bcbd9.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-14T10:51:24.197Z",
+        "sha256": "9a4e0e580a24868f4d830d16ff48a10aaf1d23246b270a3f093c485e9a0bcbd9",
+        "width": 2480,
+        "height": 1385,
+        "bytes": 2057520
+      }
+    },
+    {
+      "publication": "https://github.com/suhong11300/gpt-niang/blob/254cbd0afb267f9b755a0294185a1575909e9821/figure.json",
+      "referencedPublication": "https://github.com/suhong11300/gpt-niang/blob/254cbd0afb267f9b755a0294185a1575909e9821/README.md",
+      "relationRole": "project-documentation",
+      "sourceUrl": "https://github.com/suhong11300/gpt-niang/blob/254cbd0afb267f9b755a0294185a1575909e9821/README.md",
+      "previousEvidence": {
+        "path": "content/research/2026-11-25/persona-gpt-coopanion.json",
+        "sha256": "4644ea284f6902cc628535743ce1d85509d3aa5debcca6373354e25852ddd74e",
+        "kind": "browser-metadata-extract"
+      },
+      "referencedEvidence": {
+        "path": "content/research/2026-11-08/gpt-white-dragon-coopanion.json",
+        "sha256": "20b0bcac46a59335f23ca33b32b5bc5fcca794d53cef390159c70ceab8fd9360",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://github.com/suhong11300/gpt-niang/blob/254cbd0afb267f9b755a0294185a1575909e9821/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/suhong11300/gpt-niang/254cbd0afb267f9b755a0294185a1575909e9821/README.md",
+        "path": "README.md",
+        "assetPath": "README.md",
+        "commit": "254cbd0afb267f9b755a0294185a1575909e9821",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-14T10:50:59.980Z",
+        "sha256": "15edb3957954523a6d06daacd355b19849fb3a226da8339a49aa1c25f84a848c",
+        "gitBlobSha": "063aa07676df06834d11ad6318cfc0149f830717",
+        "bytes": 34101
+      },
+      "personaDocument": {
+        "url": "https://github.com/suhong11300/gpt-niang/blob/254cbd0afb267f9b755a0294185a1575909e9821/figure.json",
+        "rawUrl": "https://raw.githubusercontent.com/suhong11300/gpt-niang/254cbd0afb267f9b755a0294185a1575909e9821/figure.json",
+        "path": "figure.json",
+        "assetPath": "figure.json",
+        "commit": "254cbd0afb267f9b755a0294185a1575909e9821",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-14T10:50:58.891Z",
+        "sha256": "9a66de5328f8bd64f73c25d08402ae5312e7f3411dd6ec5772f557b4481a9b29",
+        "gitBlobSha": "5e5e478fe8cc8b554f84c4c77b42eeea45d78605",
+        "bytes": 18012
+      },
+      "context": "The fixed project README declares the White Dragon portrait and documents the persona field in figure.json. The ARTWORK note identifies the White Dragon design and ImageGen-assisted edits.",
+      "image": {
+        "url": "https://raw.githubusercontent.com/suhong11300/gpt-niang/254cbd0afb267f9b755a0294185a1575909e9821/docs/preview/hero.jpg",
+        "rawUrl": "https://raw.githubusercontent.com/suhong11300/gpt-niang/254cbd0afb267f9b755a0294185a1575909e9821/docs/preview/hero.jpg",
+        "path": "docs/preview/hero.jpg",
+        "assetPath": "docs/preview/hero.jpg",
+        "commit": "254cbd0afb267f9b755a0294185a1575909e9821",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-14T10:51:00.200Z",
+        "sha256": "a0eedcc1b0b482f01fe802c845a286db1826b26e1f318a5e935acd38d83e56f7",
+        "gitBlobSha": "19082b7b4e832cbf04a912386452203c62437606",
+        "bytes": 39927,
+        "width": 480,
+        "height": 480,
+        "format": "jpeg",
+        "observedAt": "2026-12-14T10:51:00.200Z"
+      }
+    },
+    {
+      "publication": "https://github.com/xxnb0/deepseek-chan-fanpack/blob/ab55439a67e66424f4e1117c8951c2b0052360b0/prompts/system.md",
+      "referencedPublication": "https://github.com/xxnb0/deepseek-chan-fanpack/blob/ab55439a67e66424f4e1117c8951c2b0052360b0/README.md",
+      "relationRole": "project-documentation",
+      "sourceUrl": "https://github.com/xxnb0/deepseek-chan-fanpack/blob/ab55439a67e66424f4e1117c8951c2b0052360b0/README.md",
+      "previousEvidence": {
+        "path": "content/research/2026-11-25/persona-deepseek-fanpack.json",
+        "sha256": "63ada2c0215ab388e706e9e277c65bb2a435b64ecacf260b1ba396abd70efad3",
+        "kind": "browser-metadata-extract"
+      },
+      "referencedEvidence": {
+        "path": "content/research/2026-11-08/deepseek-chan-fanpack-pet.json",
+        "sha256": "d7a91eeb9a3347029028789c1ab6921d77417260ccf14a3313c4a3991b6792bb",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://github.com/xxnb0/deepseek-chan-fanpack/blob/ab55439a67e66424f4e1117c8951c2b0052360b0/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/xxnb0/deepseek-chan-fanpack/ab55439a67e66424f4e1117c8951c2b0052360b0/README.md",
+        "path": "README.md",
+        "assetPath": "README.md",
+        "commit": "ab55439a67e66424f4e1117c8951c2b0052360b0",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-14T10:50:58.972Z",
+        "sha256": "011a14f803c321b1c1fbc4b9482be50c78c8e0c043ae5055fa915fe8ad0ab5c5",
+        "gitBlobSha": "f613785d3e073bbcfe2e3ee22626ea7a15b3d995",
+        "bytes": 4309
+      },
+      "personaDocument": {
+        "url": "https://github.com/xxnb0/deepseek-chan-fanpack/blob/ab55439a67e66424f4e1117c8951c2b0052360b0/prompts/system.md",
+        "rawUrl": "https://raw.githubusercontent.com/xxnb0/deepseek-chan-fanpack/ab55439a67e66424f4e1117c8951c2b0052360b0/prompts/system.md",
+        "path": "prompts/system.md",
+        "assetPath": "prompts/system.md",
+        "commit": "ab55439a67e66424f4e1117c8951c2b0052360b0",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-14T10:50:59.414Z",
+        "sha256": "8c6b8ec8834941cb86143a4099139962b7621d458a3947be3f6d684237d0c2ea",
+        "gitBlobSha": "0f54c64303a75f8e7375664ca527b637c5463704",
+        "bytes": 3784
+      },
+      "context": "The fixed project README declares the Whale Girl turnaround and links the same version of the working-companion persona.",
+      "image": {
+        "url": "https://raw.githubusercontent.com/xxnb0/deepseek-chan-fanpack/ab55439a67e66424f4e1117c8951c2b0052360b0/assets/reference/character-fullbody.webp",
+        "rawUrl": "https://raw.githubusercontent.com/xxnb0/deepseek-chan-fanpack/ab55439a67e66424f4e1117c8951c2b0052360b0/assets/reference/character-fullbody.webp",
+        "path": "assets/reference/character-fullbody.webp",
+        "assetPath": "assets/reference/character-fullbody.webp",
+        "commit": "ab55439a67e66424f4e1117c8951c2b0052360b0",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-14T10:51:03.198Z",
+        "sha256": "8bf0e20432bd14297c2490617d6012159ec99c17936461cdd035ba964ab6cf7d",
+        "gitBlobSha": "b8d886948a53fe48d12f51efd75319037c1a1ae9",
+        "bytes": 82974,
+        "width": 850,
+        "height": 638,
+        "format": "webp",
+        "observedAt": "2026-12-14T10:51:03.198Z"
+      }
+    },
+    {
+      "publication": "https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md",
+      "referencedPublication": "https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/README.md",
+      "relationRole": "project-documentation",
+      "sourceUrl": "https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/README.md",
+      "previousEvidence": {
+        "path": "content/research/2026-11-25/persona-deepseek-astrbot.json",
+        "sha256": "f329f81c19a3dc62c168d2ba2ed3377ab2c1013fae35f4c3bcee49aa7c47139a",
+        "kind": "browser-metadata-extract"
+      },
+      "referencedEvidence": {
+        "path": "content/research/2026-12-14/whyever77-dafeiyu-astrbot-avatar-provenance.json",
+        "sha256": "91f1ad96db4af964d308ad3b66f746ec93c4135a3570f7beb77a7fc847510a1a",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/assets/avatars/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/whyever77/dafeiyu-astrbot/64274354c4331591620a925b3df498725df4564f/assets/avatars/README.md",
+        "path": "assets/avatars/README.md",
+        "assetPath": "assets/avatars/README.md",
+        "commit": "64274354c4331591620a925b3df498725df4564f",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-14T10:50:58.877Z",
+        "sha256": "69ceb8b176bedeb2301a5b943d290202bf0fe14e8de95ed4788d9901a34077ea",
+        "gitBlobSha": "e786c818e7534a202d254585842218267933b901",
+        "bytes": 1181
+      },
+      "personaDocument": {
+        "url": "https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md",
+        "rawUrl": "https://raw.githubusercontent.com/whyever77/dafeiyu-astrbot/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md",
+        "path": "persona/大肥鱼-人格.md",
+        "assetPath": "persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md",
+        "commit": "64274354c4331591620a925b3df498725df4564f",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-14T10:50:59.038Z",
+        "sha256": "5b1aa08e8433fd96af2e659240bfc7fbadbfb859c2d8582f783a91e7e94a7cab",
+        "gitBlobSha": "4ff7d90a1b7cd8fff6b8779d43cfe92cde586927",
+        "bytes": 12339
+      },
+      "context": "The fixed project README lists the avatar directory. Its avatar guide identifies the waving PNG as part of the 18-image ChatGPT-generated set. The pinned persona is part of the same repository and revision.",
+      "image": {
+        "url": "https://raw.githubusercontent.com/whyever77/dafeiyu-astrbot/64274354c4331591620a925b3df498725df4564f/assets/avatars/v3-20261025/01_%E6%8B%9B%E6%89%8B%E5%BE%AE%E7%AC%91.png",
+        "rawUrl": "https://raw.githubusercontent.com/whyever77/dafeiyu-astrbot/64274354c4331591620a925b3df498725df4564f/assets/avatars/v3-20261025/01_%E6%8B%9B%E6%89%8B%E5%BE%AE%E7%AC%91.png",
+        "path": "assets/avatars/v3-20261025/01_招手微笑.png",
+        "assetPath": "assets/avatars/v3-20261025/01_%E6%8B%9B%E6%89%8B%E5%BE%AE%E7%AC%91.png",
+        "commit": "64274354c4331591620a925b3df498725df4564f",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-14T10:51:22.421Z",
+        "sha256": "accefb9805b73c2288cffe05b74235cf73eca82c904f45aa8aca2a007c59c1ac",
+        "gitBlobSha": "6334926cb946444bf062149bdcac87041a589725",
+        "bytes": 672498,
+        "width": 640,
+        "height": 640,
+        "format": "png",
+        "observedAt": "2026-12-14T10:51:22.421Z"
+      }
+    }
+  ]
+}

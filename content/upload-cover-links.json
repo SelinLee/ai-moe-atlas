@@ -52780,7 +52780,7 @@
     {
       "bvid": "BV1tV1MzvEuq",
       "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tV1MzvEuq",
-      "observedAt": "2026-12-11T04:24:40.938Z",
+      "observedAt": "2026-12-14T10:50:17.509Z",
       "httpStatus": 200,
       "code": 62002,
       "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
@@ -59890,6 +59890,21 @@
       "height": 1369,
       "bytes": 2367704,
       "sha256": "9a758f5874fd9fa026b5202c4699af49a3292109f9cdf2495fd09c8d38d84ba4"
+    },
+    {
+      "publication": "https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/README.md",
+      "publisher": "whyever77",
+      "commit": "64274354c4331591620a925b3df498725df4564f",
+      "kind": "project-preview",
+      "assetPath": "assets/avatars/v3-20261025/01_%E6%8B%9B%E6%89%8B%E5%BE%AE%E7%AC%91.png",
+      "imageUrl": "https://raw.githubusercontent.com/whyever77/dafeiyu-astrbot/64274354c4331591620a925b3df498725df4564f/assets/avatars/v3-20261025/01_%E6%8B%9B%E6%89%8B%E5%BE%AE%E7%AC%91.png",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-14T10:51:22.421Z",
+      "imageGitBlob": "6334926cb946444bf062149bdcac87041a589725",
+      "sha256": "accefb9805b73c2288cffe05b74235cf73eca82c904f45aa8aca2a007c59c1ac",
+      "bytes": 672498,
+      "width": 640,
+      "height": 640
     }
   ],
   "steamCovers": [
@@ -68058,6 +68073,46 @@
       "evidence": {
         "path": "content/research/2026-12-13/desktop-pet-upstream-preview-recheck.json",
         "sha256": "7fa1e4e93c089e00b7e8d138a21acb9ebaf0874d9b87f716344b5349ea73ef0c",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "publication": "https://www.douyin.com/video/7698645160699170099",
+      "referencedPublication": "https://xn--pssy23gqgbz2d718b.com/works/deepseek202611140007.html",
+      "relationRole": "archive-comparison",
+      "evidence": {
+        "path": "content/research/2026-12-14/linked-persona-and-turnaround-previews.json",
+        "sha256": "adfae0f7beb5c1ae9980f0ecff94e27bfa7ce4c9e07ef6a84a660c3e46080619",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "publication": "https://github.com/suhong11300/gpt-niang/blob/254cbd0afb267f9b755a0294185a1575909e9821/figure.json",
+      "referencedPublication": "https://github.com/suhong11300/gpt-niang/blob/254cbd0afb267f9b755a0294185a1575909e9821/README.md",
+      "relationRole": "project-documentation",
+      "evidence": {
+        "path": "content/research/2026-12-14/linked-persona-and-turnaround-previews.json",
+        "sha256": "adfae0f7beb5c1ae9980f0ecff94e27bfa7ce4c9e07ef6a84a660c3e46080619",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "publication": "https://github.com/xxnb0/deepseek-chan-fanpack/blob/ab55439a67e66424f4e1117c8951c2b0052360b0/prompts/system.md",
+      "referencedPublication": "https://github.com/xxnb0/deepseek-chan-fanpack/blob/ab55439a67e66424f4e1117c8951c2b0052360b0/README.md",
+      "relationRole": "project-documentation",
+      "evidence": {
+        "path": "content/research/2026-12-14/linked-persona-and-turnaround-previews.json",
+        "sha256": "adfae0f7beb5c1ae9980f0ecff94e27bfa7ce4c9e07ef6a84a660c3e46080619",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "publication": "https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md",
+      "referencedPublication": "https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/README.md",
+      "relationRole": "project-documentation",
+      "evidence": {
+        "path": "content/research/2026-12-14/linked-persona-and-turnaround-previews.json",
+        "sha256": "adfae0f7beb5c1ae9980f0ecff94e27bfa7ce4c9e07ef6a84a660c3e46080619",
         "kind": "browser-metadata-extract"
       }
     }

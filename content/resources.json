@@ -3,8 +3,8 @@
   "updatedAt": "2026-12-14",
   "scope": "source-metadata-only",
   "pendingAnimationEvidence": {
-    "path": "content/research/2026-12-14/bilibili-cumulative-likes-december-14-tiered-and-discovery.json",
-    "sha256": "f868bd9bd2b3da2ac6e5bad541eeef7d40dfc8533b3f7d59ca4c57630058c83e",
+    "path": "content/research/2026-12-14/bilibili-cumulative-likes-december-14-pending-and-missing-cover.json",
+    "sha256": "33234978cd642c326d62b811f28a86c580d0f5ead825e077727921b07f6d2a89",
     "kind": "browser-metadata-extract"
   },
   "records": [
@@ -62846,6 +62846,11 @@
           "role": "design-adaptation",
           "title": "ZipZipPipe · DeepSeek",
           "url": "https://t.bilibili.com/1231980045693616162"
+        },
+        {
+          "role": "project-documentation",
+          "title": "README.md",
+          "url": "https://github.com/xxnb0/deepseek-chan-fanpack/blob/ab55439a67e66424f4e1117c8951c2b0052360b0/README.md"
         }
       ],
       "usage": "source-only",
@@ -221284,6 +221289,60 @@
           "role": "creator-published-card",
           "title": "DSH",
           "url": "https://github.com/Tiramisu-neko/ai-character-cards-and-lore/blob/8966f9ac485588ae298fb541c75c992d2f47b7e4/%E8%A7%92%E8%89%B2%E5%8D%A1/AI%E8%A7%92%E8%89%B2/DSH%E8%A7%92%E8%89%B2%E5%8D%A1.png"
+        }
+      ]
+    },
+    {
+      "id": "whyever77-dafeiyu-astrbot",
+      "category": "sources",
+      "url": "https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/README.md",
+      "publisher": "whyever77",
+      "title": {
+        "zh": "大肥鱼 AstrBot · QQ 聊天角色与头像",
+        "en": "Fat Fish AstrBot · QQ Chat Persona and Avatars",
+        "ja": "大肥魚 AstrBot · QQ チャット設定とアバター"
+      },
+      "summary": {
+        "zh": "大肥鱼的 QQ 聊天项目，提供角色人格文本和 18 张项目使用的头像。头像说明将这一组标为用户提供的 ChatGPT 生成图，预览链接为「招手微笑」。",
+        "en": "A Fat Fish project for QQ chats with a persona and 18 avatars. The avatar guide credits this set as user-supplied ChatGPT artwork. The preview links to “Waving and Smiling.”",
+        "ja": "大肥魚の QQ チャット向けプロジェクト。会話設定とアバター18点を収録。アバターの説明では利用者が提供した ChatGPT 生成画像と記載。プレビューは「手を振って微笑む」。"
+      },
+      "rights": {
+        "zh": "项目将人格文本和插件代码按 MIT 发布。头像按项目图像说明追溯，本条提供该版本的图片链接。",
+        "en": "The project publishes its persona text and plugin code under MIT. The avatar link points to the revision documented by the project.",
+        "ja": "会話設定とプラグインコードは MIT。アバター画像はプロジェクトの説明がある固定版へリンク。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-14",
+      "publicationDate": null,
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-14T10:50:59.431Z",
+        "httpStatus": 200,
+        "scope": "Pinned project README, avatar documentation, license and one avatar verified against Git blob and SHA-256. Avatar artwork is linked from the publisher’s revision."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-14/whyever77-dafeiyu-astrbot-avatar-provenance.json",
+        "sha256": "91f1ad96db4af964d308ad3b66f746ec93c4135a3570f7beb77a7fc847510a1a",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "persona-source",
+          "title": "大肥鱼 · QQ",
+          "url": "https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md"
+        },
+        {
+          "role": "avatar-provenance",
+          "title": "Avatar README",
+          "url": "https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/assets/avatars/README.md"
+        },
+        {
+          "role": "project-license",
+          "title": "LICENSE",
+          "url": "https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/LICENSE"
         }
       ]
     }

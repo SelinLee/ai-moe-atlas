@@ -1597,8 +1597,11 @@ for(const link of uploadCovers.linkedSourcePreviews){
   const record=recordsByUrl.get(link.publication);
   const referenced=recordsByUrl.get(link.referencedPublication);
   const cover=registeredProjectCovers.get(link.referencedPublication);
-  if(record?.usage!=='source-only' || record.downloadable!==false ||
-    !['sources','interactive'].includes(record.category) || !referenced || !cover ||
+  const personaPreview=record?.category==='personas' && link.relationRole==='project-documentation';
+  const eligible=personaPreview
+    ? ['source-only','licensed-prompt-text'].includes(record.usage)
+    : record?.usage==='source-only' && ['sources','interactive'].includes(record.category);
+  if(!eligible || record.downloadable!==false || !referenced || !cover ||
     coverPublications.has(link.publication) || !coverPublications.has(link.referencedPublication) ||
     !record.relations.some(relation=>relation.role===link.relationRole && relation.url===referenced.url)){
     throw new Error('Invalid reference to a source preview: '+link.publication);
@@ -1617,6 +1620,19 @@ for(const link of uploadCovers.linkedSourcePreviews){
     image.url!==cover.imageUrl || image.sha256!==cover.sha256 || image.width!==cover.width ||
     image.height!==cover.height || image.bytes!==cover.bytes || !Number.isFinite(Date.parse(image.observedAt))){
     throw new Error('Source preview differs from its retained evidence: '+link.publication);
+  }
+  if(personaPreview){
+    const persona=await readEvidence(record.evidence,resourceRoot);
+    const projectPath=referenced.url.match(/^(https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/blob\/([a-f0-9]{40})\/)README\.md$/);
+    const document=observation.personaDocument;
+    if(!['interactive','sources'].includes(referenced.category) || record.publisher!==referenced.publisher ||
+      !projectPath || !record.url.startsWith(projectPath[1]) || cover.commit!==projectPath[2] ||
+      document?.url!==record.url || document.commit!==projectPath[2] || document.httpStatus!==200 ||
+      document.sha256!==persona.pinnedDocument?.sourceSha256 ||
+      !digestPattern.test(document.sha256) || !/^[a-f0-9]{40}$/.test(document.gitBlobSha) ||
+      image.gitBlobSha!==cover.imageGitBlob || observation.document?.commit!==projectPath[2]){
+      throw new Error('Persona preview must come from its pinned project: '+link.publication);
+    }
   }
   coverPublications.add(link.publication);
 }
