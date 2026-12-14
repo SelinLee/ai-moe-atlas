@@ -36,6 +36,8 @@ SelinLee がコミュニティのキャラクターを基に、AI で三面図�
 
 ### 🎨 キャラクター図鑑
 
+甶丶による小紅書「点点」の幻想側の標準立ち絵とちびキャラ2点を追加。素材集は原画6点で、丸型アイコン2点はキャラクターページから作者の原画を閲覧できます。 [小紅書「点点」](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-dots-note/) · [ファイルと利用条件](../content/research/2026-12-14/fuh-dots-note-portraits-and-chibi.json)
+
 甶丶の WorkBuddy 娘に幻想版とテクノロジー版のちびキャラ原画を追加。素材集は計6点です。アイコン2点はキャラクターページから作者の原画を開けます。 [WorkBuddy 娘](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-workbuddy-dual-forms/) · [出典とファイルのハッシュ](../content/research/2026-12-14/fuh-workbuddy-chibi-and-avatar-review.json)
 
 [Geminiちゃん · ReiYuki](https://selinlee.github.io/ai-moe-atlas/ja/characters/reiyuki-gemini-chan/) は光る猫耳ヘッドホンをつけ、指先に Nano バナナを浮かべます。[Pixiv の原作](https://www.pixiv.net/artworks/153130259)から白背景の設定画と三面図を PNG で収録しました。[原画2点と利用条件](https://selinlee.github.io/ai-moe-atlas/packs/reiyuki-gemini-chan.zip) · [CC BY-NC-SA 4.0](https://github.com/SelinLee/ai-moe-atlas/issues/5)
@@ -671,6 +673,8 @@ Hermes ペットと macOS スプライト版などを固定版の資料ととも
 <a id="sources"></a>
 
 ### 📚 作者の作品と出典
+
+lantianws666 の MiniMax 娘と MOSS 娘のキャラクター LoRA を追加。モデルカード、重み、生成例へのリンクを固定版で掲載し、重みと原画の利用条件をそれぞれ記録しました。 [MiniMax LoRA](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#lantian-moss-minimax-girl-lora) · [MOSS LoRA](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#lantian-moss-moss-girl-lora)
 
 登録済みの Bilibili 作者投稿36件に元の添付画像へのリンクを追加し、そのうち10件の公開日を確認しました。 [ZipZipPipe · Gemini 一家の集合絵](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#zipzippipe-gemini-family-55k) · [甶丶 · MOSS 娘の設定画](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#shi-moss-image-design) · [Xx勿忘xX · Gemini の表情と差分](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#xxwuwang-gemini-expressions) · [添付画像の確認記録](../content/research/2026-12-01/bilibili-creator-post-image-review.json)
 

@@ -1,0 +1,64 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://huggingface.co/lantianws666/moss-moss-girl/blob/6ee556e6cbcf0cf8a0d05c66acdcb2e4436ccee4/README.md",
+  "publisher": "lantianws666",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-14T11:40:44.248Z",
+  "commit": "6ee556e6cbcf0cf8a0d05c66acdcb2e4436ccee4",
+  "modelApi": {
+    "url": "https://huggingface.co/api/models/lantianws666/moss-moss-girl?blobs=true",
+    "finalUrl": "https://huggingface.co/api/models/lantianws666/moss-moss-girl?blobs=true",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-14T11:40:43.951Z",
+    "sourceSha256": "6ba378fb67591388e9f2479fefc02b2b53a8bfb53b280377bb3d604222cc032b",
+    "bytes": 2209
+  },
+  "cardEvidence": {
+    "url": "https://huggingface.co/lantianws666/moss-moss-girl/raw/6ee556e6cbcf0cf8a0d05c66acdcb2e4436ccee4/README.md",
+    "finalUrl": "https://huggingface.co/lantianws666/moss-moss-girl/raw/6ee556e6cbcf0cf8a0d05c66acdcb2e4436ccee4/README.md",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-14T11:40:44.248Z",
+    "sourceSha256": "ebb7764136cab37fdeee72549efe6e069f1d5280b8899008d5205a55d65aa8bd",
+    "bytes": 5096
+  },
+  "license": {
+    "spdx": "Apache-2.0",
+    "declaration": {
+      "line": 2,
+      "text": "license: apache-2.0"
+    }
+  },
+  "compatibility": {
+    "line": 33,
+    "text": "| Base model | `MOSS-Image-SFT` (recommended for anatomy) or `MOSS-Image-Base` |"
+  },
+  "trigger": {
+    "line": 79,
+    "text": "- **触发词**：`moss_mossgirl`"
+  },
+  "weights": {
+    "file": "moss_mossgirl_v1_1500.safetensors",
+    "pageUrl": "https://huggingface.co/lantianws666/moss-moss-girl/blob/6ee556e6cbcf0cf8a0d05c66acdcb2e4436ccee4/moss_mossgirl_v1_1500.safetensors",
+    "rawUrl": "https://huggingface.co/lantianws666/moss-moss-girl/resolve/6ee556e6cbcf0cf8a0d05c66acdcb2e4436ccee4/moss_mossgirl_v1_1500.safetensors",
+    "sha256": "595d1934bba44175771b2c7037108955b12a5aa9de39387274211d23fc115f35",
+    "bytes": 148697624,
+    "hashSource": "Hugging Face LFS metadata"
+  },
+  "example": {
+    "file": "samples/moss_01_sft_atrium.png",
+    "listedInCard": true,
+    "pageUrl": "https://huggingface.co/lantianws666/moss-moss-girl/blob/6ee556e6cbcf0cf8a0d05c66acdcb2e4436ccee4/samples/moss_01_sft_atrium.png",
+    "url": "https://huggingface.co/lantianws666/moss-moss-girl/resolve/6ee556e6cbcf0cf8a0d05c66acdcb2e4436ccee4/samples/moss_01_sft_atrium.png",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-14T11:40:51.102Z",
+    "sourceSha256": "97cba4c2f7420bfc262f76059d6dede1cd95a6b55e5df83c2adbff3d36dc7b3d",
+    "bytes": 2767138,
+    "width": 1216,
+    "height": 1712
+  },
+  "originalReference": {
+    "url": "https://www.bilibili.com/opus/1265454286364475399",
+    "relationship": "related-original-design"
+  },
+  "scope": "The pinned model card, public model API and one generated sample were checked. The weight SHA-256 and file size are published LFS metadata. The atlas links to the model card, weights and generated example."
+}

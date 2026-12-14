@@ -1,0 +1,76 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://huggingface.co/lantianws666/moss-minimax-girl/blob/e5ae120a950216db93c94c2034069dc302c75d13/README.md",
+  "publisher": "lantianws666",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-14T11:40:44.984Z",
+  "commit": "e5ae120a950216db93c94c2034069dc302c75d13",
+  "modelApi": {
+    "url": "https://huggingface.co/api/models/lantianws666/moss-minimax-girl?blobs=true",
+    "finalUrl": "https://huggingface.co/api/models/lantianws666/moss-minimax-girl?blobs=true",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-14T11:40:43.978Z",
+    "sourceSha256": "c6b27d3dde836700b61fa7911a6218325dab88a41ebd55da039a2117976cc2c8",
+    "bytes": 2698
+  },
+  "cardEvidence": {
+    "url": "https://huggingface.co/lantianws666/moss-minimax-girl/raw/e5ae120a950216db93c94c2034069dc302c75d13/README.md",
+    "finalUrl": "https://huggingface.co/lantianws666/moss-minimax-girl/raw/e5ae120a950216db93c94c2034069dc302c75d13/README.md",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-14T11:40:44.984Z",
+    "sourceSha256": "dc7b6761b8c42805dff07065d94dbbd16d9eeae729f24207ff97ab0b354c3db8",
+    "bytes": 10104
+  },
+  "license": {
+    "spdx": "Apache-2.0",
+    "declaration": {
+      "line": 2,
+      "text": "license: apache-2.0"
+    }
+  },
+  "compatibility": {
+    "line": 41,
+    "text": "| Base model | `MOSS-Image-SFT` (`BF16`, strongly recommended) or `MOSS-Image-Base` (`BF16`) |"
+  },
+  "trigger": {
+    "line": 55,
+    "text": "Always combine `moss_minimaxgirl` with her core anatomical and accessory anchors so her asymmetric hairclip, twin buns, gradient bob, pink-gold eyes, and six coral tentacles stay locked across any wardrobe or camera angle:"
+  },
+  "weights": {
+    "file": "moss_minimaxgirl_v1_1500.safetensors",
+    "pageUrl": "https://huggingface.co/lantianws666/moss-minimax-girl/blob/e5ae120a950216db93c94c2034069dc302c75d13/moss_minimaxgirl_v1_1500.safetensors",
+    "rawUrl": "https://huggingface.co/lantianws666/moss-minimax-girl/resolve/e5ae120a950216db93c94c2034069dc302c75d13/moss_minimaxgirl_v1_1500.safetensors",
+    "sha256": "28a608acfe54dfdfb18308fbeb609ac6b7106114706b7ea908fd4e4d1b372989",
+    "bytes": 148697632,
+    "hashSource": "Hugging Face LFS metadata"
+  },
+  "example": {
+    "file": "samples/minimax_01_sft_native.png",
+    "listedInCard": true,
+    "pageUrl": "https://huggingface.co/lantianws666/moss-minimax-girl/blob/e5ae120a950216db93c94c2034069dc302c75d13/samples/minimax_01_sft_native.png",
+    "url": "https://huggingface.co/lantianws666/moss-minimax-girl/resolve/e5ae120a950216db93c94c2034069dc302c75d13/samples/minimax_01_sft_native.png",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-14T11:40:50.822Z",
+    "sourceSha256": "4da21cc62e886f2fee27478ec93ede64e591ad77c4bf517d0afe4f9bf6a7869e",
+    "bytes": 2706005,
+    "width": 1216,
+    "height": 1712
+  },
+  "originalReference": {
+    "path": "角色/minimax/设定.md",
+    "commit": "60091ab3050776d353af56223a97dc3b65451d73",
+    "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/minimax/%E8%AE%BE%E5%AE%9A.md",
+    "rawUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/minimax/%E8%AE%BE%E5%AE%9A.md",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-14T11:22:56.357Z",
+    "sourceSha256": "eb482a9dd8678420504a5e08e1c12703b325fdb10245fe9a729c1c02f51ec3f7",
+    "gitBlobSha": "6337303f046824fc5c3a1a9487df247ac1b445e4",
+    "bytes": 5925,
+    "relationship": "original-character-settings",
+    "modelLink": {
+      "line": 63,
+      "text": "| 仓库 | `huggingface.co/lantianws666/moss-minimax-girl` |"
+    }
+  },
+  "scope": "The pinned model card, public model API and one generated sample were checked. The weight SHA-256 and file size are published LFS metadata. The atlas links to the model card, weights and generated example."
+}

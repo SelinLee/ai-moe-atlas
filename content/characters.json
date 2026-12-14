@@ -2936,6 +2936,12 @@
         "url": "https://www.bilibili.com/video/BV1HYx86pEyM/",
         "publisher": "甶丶",
         "reviewedAt": "2026-11-27"
+      },
+      {
+        "title": "MOSS-Image LoRA · lantianws666",
+        "url": "https://huggingface.co/lantianws666/moss-moss-girl/blob/6ee556e6cbcf0cf8a0d05c66acdcb2e4436ccee4/README.md",
+        "publisher": "lantianws666",
+        "reviewedAt": "2026-12-14"
       }
     ],
     "licenseLabel": {
@@ -3863,7 +3869,7 @@
     "downloadable": true,
     "bg": "#fae9ec",
     "color": "#893a50",
-    "verifiedAt": "2026-11-27",
+    "verifiedAt": "2026-12-14",
     "origin": "web-collected",
     "preview": "collected/fuh-dots-note/tech-portrait/preview.webp",
     "assets": [
@@ -3890,18 +3896,56 @@
           "en": "Diandian · Technology turnaround with props",
           "ja": "点点 · 科技側の三面図と小道具"
         }
+      },
+      {
+        "id": "fantasy-portrait",
+        "label": {
+          "zh": "幻想侧 · 标准立绘",
+          "en": "Fantasy · Standard portrait",
+          "ja": "幻想側 · 標準立ち絵"
+        }
+      },
+      {
+        "id": "fantasy-chibi",
+        "label": {
+          "zh": "幻想侧 · Q 版",
+          "en": "Fantasy · Chibi",
+          "ja": "幻想側 · ちびキャラ"
+        }
+      },
+      {
+        "id": "tech-chibi",
+        "label": {
+          "zh": "科技侧 · Q 版",
+          "en": "Technology · Chibi",
+          "ja": "テクノロジー側 · ちびキャラ"
+        }
       }
     ],
     "provenanceNote": {
-      "zh": "本包中的三张已校验原图按作者的 CC BY-NC-SA 4.0 提供。限非商业使用，保留作者署名「甶丶（pixiv 72492206）」、固定版出处和许可链接。改动须注明并以相同许可发布。图鉴仅缩放、留边和转换格式。各产品名称与商标沿用权利方条件。",
-      "en": "The three verified originals in this pack are provided under the creator’s CC BY-NC-SA 4.0 terms. Noncommercial use only. Keep the credit 甶丶 (pixiv 72492206), pinned source and license links. Identify changes and distribute adaptations under the same license. Atlas only resizes, pads and converts formats. Product names and trademarks remain subject to their owners’ terms.",
-      "ja": "素材集の確認済み原画3点は作者の CC BY-NC-SA 4.0 条件で提供。非商用に限り、甶丶（pixiv 72492206）・固定版出典・ライセンスへのリンクを保持。変更を示し、改変は同一ライセンスで共有してください。図鑑の加工はリサイズ・余白追加・形式変換のみ。製品名・商標は権利者の条件に従います。"
+      "zh": "素材包收录幻想侧和科技侧各一张标准立绘、Q 版与三视图，共 6 张作者原画。两张圆头像可从下方打开作者原件。发布图像来自同一固定版本。 甶丶（Pixiv 72492206）以 CC BY-NC-SA 4.0 公开本包原画。非商业使用请保留署名、水印、固定版出处和许可链接。请注明改动，改编作品以相同许可共享。图鉴仅等比缩放、留边与转换格式。各产品名称与标记沿用权利方条件。",
+      "en": "The pack includes one standard portrait, chibi and turnaround for each of the fantasy and technology designs. All six originals are from the same pinned revision. Open the two round avatars at the artist’s links below. 甶丶 (Pixiv 72492206) publishes these original illustrations under CC BY-NC-SA 4.0. For noncommercial use, retain the credit, watermark, pinned source and license link. Indicate changes and share adaptations under the same license. The atlas resizes proportionally, pads and converts formats. Product names and marks follow their owners’ terms.",
+      "ja": "幻想側とテクノロジー側の標準立ち絵、ちびキャラ、三面図を各1点、作者の同じ固定版から計6点収録。丸型アイコン2点は下の作者原画リンクから閲覧できます。 甶丶（Pixiv 72492206）が原画を CC BY-NC-SA 4.0 で公開。非営利で利用し、作者名、透かし、固定版の出典、ライセンスへのリンクを保持してください。変更を明記し、改変は同じライセンスで共有。図鑑の加工は等比リサイズ、余白追加、形式変換のみ。製品名やマークは権利者の条件に従います。"
     },
     "licenseLabel": {
       "zh": "CC BY-NC-SA 4.0 · 署名、非商业、相同方式共享",
       "en": "CC BY-NC-SA 4.0 · Attribution, noncommercial, ShareAlike",
       "ja": "CC BY-NC-SA 4.0 · 作者表示、非商用、継承"
-    }
+    },
+    "observations": [
+      {
+        "title": "dots 头像 a.png",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/diandian/05_%E5%A4%B4%E5%83%8F/dots%20%E5%A4%B4%E5%83%8F%20a.png",
+        "publisher": "甶丶",
+        "reviewedAt": "2026-12-14"
+      },
+      {
+        "title": "dots 头像 b.png",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/diandian/05_%E5%A4%B4%E5%83%8F/dots%20%E5%A4%B4%E5%83%8F%20b.png",
+        "publisher": "甶丶",
+        "reviewedAt": "2026-12-14"
+      }
+    ]
   },
   {
     "id": "mx1951-qwen",
@@ -6685,6 +6729,12 @@
         "title": "MiniMax · 06_表情包 · 9 PNG",
         "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/tree/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/minimax/06_%E8%A1%A8%E6%83%85%E5%8C%85",
         "publisher": "甶丶",
+        "reviewedAt": "2026-12-14"
+      },
+      {
+        "title": "MOSS-Image LoRA · lantianws666",
+        "url": "https://huggingface.co/lantianws666/moss-minimax-girl/blob/e5ae120a950216db93c94c2034069dc302c75d13/README.md",
+        "publisher": "lantianws666",
         "reviewedAt": "2026-12-14"
       }
     ]

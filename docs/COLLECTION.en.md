@@ -39,6 +39,8 @@ npm run build
 | Source URLs, hashes, lineage | `public/collected/<id>/manifest.json` |
 | Download pack | `public/packs/<id>.zip` |
 
+Full-size artwork inputs for directory cards are retained in Git. The site build publishes WebP previews, attribution and source links. Character packs and original downloads use their existing URLs.
+
 Collection accepts only reviewed artwork permissions. Pin GitHub revisions. For Bilibili retain original image URLs, permission snapshots, and byte hashes; public pages are mutable, so the snapshot is evidence at collection time, not an immutability claim. Never overwrite originals; assign a new ID when they change.
 
 Resolution workflow: find the creator’s larger original → preserve it → export required dimensions. Current Lanczos enlargements are explicitly resampled. Future super-resolution must record model, settings, and before/after review without redesigning or replacing the source.

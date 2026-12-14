@@ -10,9 +10,10 @@ Revision: 8ab02ec9823d9da92b5616452c3e84d86f5aa8db
 
 ## 使用条件 / Terms / 利用条件
 CC-BY-NC-SA-4.0
-本包中的三张已校验原图按作者的 CC BY-NC-SA 4.0 提供。限非商业使用，保留作者署名「甶丶（pixiv 72492206）」、固定版出处和许可链接。改动须注明并以相同许可发布。图鉴仅缩放、留边和转换格式。各产品名称与商标沿用权利方条件。
-The three verified originals in this pack are provided under the creator’s CC BY-NC-SA 4.0 terms. Noncommercial use only. Keep the credit 甶丶 (pixiv 72492206), pinned source and license links. Identify changes and distribute adaptations under the same license. Atlas only resizes, pads and converts formats. Product names and trademarks remain subject to their owners’ terms.
-素材集の確認済み原画3点は作者の CC BY-NC-SA 4.0 条件で提供。非商用に限り、甶丶（pixiv 72492206）・固定版出典・ライセンスへのリンクを保持。変更を示し、改変は同一ライセンスで共有してください。図鑑の加工はリサイズ・余白追加・形式変換のみ。製品名・商標は権利者の条件に従います。
+https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md
+甶丶（Pixiv 72492206）以 CC BY-NC-SA 4.0 公开本包原画。非商业使用请保留署名、水印、固定版出处和许可链接。请注明改动，改编作品以相同许可共享。图鉴仅等比缩放、留边与转换格式。各产品名称与标记沿用权利方条件。
+甶丶 (Pixiv 72492206) publishes these original illustrations under CC BY-NC-SA 4.0. For noncommercial use, retain the credit, watermark, pinned source and license link. Indicate changes and share adaptations under the same license. The atlas resizes proportionally, pads and converts formats. Product names and marks follow their owners’ terms.
+甶丶（Pixiv 72492206）が原画を CC BY-NC-SA 4.0 で公開。非営利で利用し、作者名、透かし、固定版の出典、ライセンスへのリンクを保持してください。変更を明記し、改変は同じライセンスで共有。図鑑の加工は等比リサイズ、余白追加、形式変換のみ。製品名やマークは権利者の条件に従います。
 Read the original terms and notices in evidence/; Bilibili sources include the creator’s permission statement and license link.
 
 ## 加工 / Processing / 加工内容

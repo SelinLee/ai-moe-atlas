@@ -36,6 +36,8 @@ SelinLee used AI to make turnarounds, character sheets, doodle avatars and emote
 
 ### 🎨 Character atlas
 
+Added 甶丶’s standard fantasy portrait and both chibi drawings for Xiaohongshu’s Diandian. The pack contains six originals. The character page links to both round avatars at the artist’s source. [Xiaohongshu Diandian](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-dots-note/) · [Files and license evidence](../content/research/2026-12-14/fuh-dots-note-portraits-and-chibi.json)
+
 Added original chibi drawings of both WorkBuddy Girl designs by 甶丶. The pack now has six files, and the character page links to both avatars at the artist’s source. [WorkBuddy Girl](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-workbuddy-dual-forms/) · [Source and file hashes](../content/research/2026-12-14/fuh-workbuddy-chibi-and-avatar-review.json)
 
 [Gemini-chan by ReiYuki](https://selinlee.github.io/ai-moe-atlas/en/characters/reiyuki-gemini-chan/) wears glowing cat-ear headphones and projects a Nano banana above her fingertip. Both PNGs from [Pixiv](https://www.pixiv.net/artworks/153130259) have white backgrounds. [Portrait, turnaround and credits](https://selinlee.github.io/ai-moe-atlas/packs/reiyuki-gemini-chan.zip) · [CC BY-NC-SA 4.0](https://github.com/SelinLee/ai-moe-atlas/issues/5)
@@ -671,6 +673,8 @@ The LFS hashes for all 106 Whale Girl animations in the pinned seven-character p
 <a id="sources"></a>
 
 ### 📚 Creator works & sources
+
+Added lantianws666’s MiniMax Girl and MOSS Girl LoRAs with pinned model cards, weights and generated examples. The source entries distinguish the weights license from the original artwork terms. [MiniMax LoRA](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#lantian-moss-minimax-girl-lora) · [MOSS LoRA](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#lantian-moss-moss-girl-lora)
 
 Open the original images from 36 existing Bilibili creator posts. The review also confirmed publication dates for 10 of those posts. [ZipZipPipe · Gemini family portrait](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#zipzippipe-gemini-family-55k) · [甶丶 · MOSS character design](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#shi-moss-image-design) · [Xx勿忘xX · Gemini expressions and variants](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#xxwuwang-gemini-expressions) · [Image verification](../content/research/2026-12-01/bilibili-creator-post-image-review.json)
 

@@ -27,11 +27,11 @@
       "commercial": false,
       "evidenceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md",
       "reviewedBy": "AI Moe Atlas source review",
-      "reviewedAt": "2026-11-27",
+      "reviewedAt": "2026-12-14",
       "terms": {
-        "zh": "本包中的三张已校验原图按作者的 CC BY-NC-SA 4.0 提供。限非商业使用，保留作者署名「甶丶（pixiv 72492206）」、固定版出处和许可链接。改动须注明并以相同许可发布。图鉴仅缩放、留边和转换格式。各产品名称与商标沿用权利方条件。",
-        "en": "The three verified originals in this pack are provided under the creator’s CC BY-NC-SA 4.0 terms. Noncommercial use only. Keep the credit 甶丶 (pixiv 72492206), pinned source and license links. Identify changes and distribute adaptations under the same license. Atlas only resizes, pads and converts formats. Product names and trademarks remain subject to their owners’ terms.",
-        "ja": "素材集の確認済み原画3点は作者の CC BY-NC-SA 4.0 条件で提供。非商用に限り、甶丶（pixiv 72492206）・固定版出典・ライセンスへのリンクを保持。変更を示し、改変は同一ライセンスで共有してください。図鑑の加工はリサイズ・余白追加・形式変換のみ。製品名・商標は権利者の条件に従います。"
+        "zh": "甶丶（Pixiv 72492206）以 CC BY-NC-SA 4.0 公开本包原画。非商业使用请保留署名、水印、固定版出处和许可链接。请注明改动，改编作品以相同许可共享。图鉴仅等比缩放、留边与转换格式。各产品名称与标记沿用权利方条件。",
+        "en": "甶丶 (Pixiv 72492206) publishes these original illustrations under CC BY-NC-SA 4.0. For noncommercial use, retain the credit, watermark, pinned source and license link. Indicate changes and share adaptations under the same license. The atlas resizes proportionally, pads and converts formats. Product names and marks follow their owners’ terms.",
+        "ja": "甶丶（Pixiv 72492206）が原画を CC BY-NC-SA 4.0 で公開。非営利で利用し、作者名、透かし、固定版の出典、ライセンスへのリンクを保持してください。変更を明記し、改変は同じライセンスで共有。図鑑の加工は等比リサイズ、余白追加、形式変換のみ。製品名やマークは権利者の条件に従います。"
       }
     },
     "evidenceFiles": [
@@ -80,6 +80,13 @@
         "accessedAt": "2026-11-22T16:38:36.562Z",
         "evidencePath": "content/research/2026-11-23/shi-dots-note-official-identity.json",
         "scope": "Earlier original artist post and identity evidence. The pack contains later pinned creator files."
+      },
+      {
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/diandian/%E8%AE%BE%E5%AE%9A.md",
+        "accessedAt": "2026-12-14T11:40:25.901Z",
+        "evidencePath": "content/research/2026-12-14/fuh-dots-note-portraits-and-chibi.json",
+        "sha256": "493443f3f20290ecb53452c5725d6fa172b055e8e9c9a656ae4b7fce29294f07",
+        "scope": "The pinned author roster lists these five files. The fantasy standard portrait and both chibi forms are added as full, unchanged originals. The two circular avatars link to the creator’s files. The artwork retains the original watermark and its noncommercial ShareAlike terms. Product names and marks have separate terms."
       }
     ],
     "files": [
@@ -111,6 +118,42 @@
           "zh": "点点 · 科技侧三视图与道具",
           "en": "Diandian · Technology turnaround with props",
           "ja": "点点 · 科技側の三面図と小道具"
+        }
+      },
+      {
+        "id": "fantasy-portrait",
+        "path": "角色/diandian/01_立绘/dots a 中.png",
+        "sha256": "4a293e1ca6dfaa245842a8b238a6b287d71795013849dd580351b0b564bf8877",
+        "gitBlobSha": "146d23675134966d04d0bc25f75b346cd5f05bcf",
+        "accessedAt": "2026-12-14T11:40:24.688Z",
+        "label": {
+          "zh": "幻想侧 · 标准立绘",
+          "en": "Fantasy · Standard portrait",
+          "ja": "幻想側 · 標準立ち絵"
+        }
+      },
+      {
+        "id": "fantasy-chibi",
+        "path": "角色/diandian/04_Q版/dots Q版 a.png",
+        "sha256": "d350758918b9e57af7b512a1a5e1ce6c26cc1d1dab5cb7afa234b852b966a543",
+        "gitBlobSha": "73d553d5d97e78e7a224f91f2538adad3013d20d",
+        "accessedAt": "2026-12-14T11:40:27.063Z",
+        "label": {
+          "zh": "幻想侧 · Q 版",
+          "en": "Fantasy · Chibi",
+          "ja": "幻想側 · ちびキャラ"
+        }
+      },
+      {
+        "id": "tech-chibi",
+        "path": "角色/diandian/04_Q版/dots Q版 b.png",
+        "sha256": "7a024638ffdfc12f1cb981980743f9e4ec24a419a19a0f4f42ea838d9fa9c78a",
+        "gitBlobSha": "1f4d9a9604f5f7f94106ead338391132381f8ce7",
+        "accessedAt": "2026-12-14T11:40:27.588Z",
+        "label": {
+          "zh": "科技侧 · Q 版",
+          "en": "Technology · Chibi",
+          "ja": "テクノロジー側 · ちびキャラ"
         }
       }
     ],
@@ -145,6 +188,11 @@
         "sourceUrl": "https://www.bilibili.com/opus/1262407612636332038",
         "localPath": "collected/fuh-dots-note/evidence/source-statement-4.json",
         "sha256": "21d54f95aa47c68db2640c3b6bf5aee0a1dcefa9400872921369b6a92c636391"
+      },
+      {
+        "sourceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/diandian/%E8%AE%BE%E5%AE%9A.md",
+        "localPath": "collected/fuh-dots-note/evidence/source-statement-5.json",
+        "sha256": "aa1e92ba4594b14b4be58a20a531adda316919147f38e332fa1d1b127edb4ad2"
       }
     ],
     "originals": [
@@ -198,6 +246,63 @@
         "height": 3580,
         "alpha": false,
         "bytes": 6181299
+      },
+      {
+        "id": "fantasy-portrait",
+        "path": "角色/diandian/01_立绘/dots a 中.png",
+        "sha256": "4a293e1ca6dfaa245842a8b238a6b287d71795013849dd580351b0b564bf8877",
+        "gitBlobSha": "146d23675134966d04d0bc25f75b346cd5f05bcf",
+        "accessedAt": "2026-12-14T11:40:24.688Z",
+        "label": {
+          "zh": "幻想侧 · 标准立绘",
+          "en": "Fantasy · Standard portrait",
+          "ja": "幻想側 · 標準立ち絵"
+        },
+        "sourceUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/diandian/01_%E7%AB%8B%E7%BB%98/dots%20a%20%E4%B8%AD.png",
+        "sourcePage": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/角色/diandian/01_立绘/dots a 中.png",
+        "localPath": "collected/fuh-dots-note/fantasy-portrait/original.png",
+        "width": 1312,
+        "height": 1792,
+        "alpha": false,
+        "bytes": 1888633
+      },
+      {
+        "id": "fantasy-chibi",
+        "path": "角色/diandian/04_Q版/dots Q版 a.png",
+        "sha256": "d350758918b9e57af7b512a1a5e1ce6c26cc1d1dab5cb7afa234b852b966a543",
+        "gitBlobSha": "73d553d5d97e78e7a224f91f2538adad3013d20d",
+        "accessedAt": "2026-12-14T11:40:27.063Z",
+        "label": {
+          "zh": "幻想侧 · Q 版",
+          "en": "Fantasy · Chibi",
+          "ja": "幻想側 · ちびキャラ"
+        },
+        "sourceUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/diandian/04_Q%E7%89%88/dots%20Q%E7%89%88%20a.png",
+        "sourcePage": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/角色/diandian/04_Q版/dots Q版 a.png",
+        "localPath": "collected/fuh-dots-note/fantasy-chibi/original.png",
+        "width": 1073,
+        "height": 1466,
+        "alpha": false,
+        "bytes": 1445826
+      },
+      {
+        "id": "tech-chibi",
+        "path": "角色/diandian/04_Q版/dots Q版 b.png",
+        "sha256": "7a024638ffdfc12f1cb981980743f9e4ec24a419a19a0f4f42ea838d9fa9c78a",
+        "gitBlobSha": "1f4d9a9604f5f7f94106ead338391132381f8ce7",
+        "accessedAt": "2026-12-14T11:40:27.588Z",
+        "label": {
+          "zh": "科技侧 · Q 版",
+          "en": "Technology · Chibi",
+          "ja": "テクノロジー側 · ちびキャラ"
+        },
+        "sourceUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/diandian/04_Q%E7%89%88/dots%20Q%E7%89%88%20b.png",
+        "sourcePage": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/角色/diandian/04_Q版/dots Q版 b.png",
+        "localPath": "collected/fuh-dots-note/tech-chibi/original.png",
+        "width": 1073,
+        "height": 1466,
+        "alpha": false,
+        "bytes": 1477300
       }
     ]
   },
@@ -349,6 +454,150 @@
           "operation": "contain-resample",
           "upscaled": false,
           "parentSha256": "a451006c5d366612554125ce84705eec88e67b35bb201e5fd022c80472aac70c"
+        }
+      ]
+    },
+    {
+      "id": "fantasy-portrait",
+      "label": {
+        "zh": "幻想侧 · 标准立绘",
+        "en": "Fantasy · Standard portrait",
+        "ja": "幻想側 · 標準立ち絵"
+      },
+      "original": "collected/fuh-dots-note/fantasy-portrait/original.png",
+      "originalSha256": "4a293e1ca6dfaa245842a8b238a6b287d71795013849dd580351b0b564bf8877",
+      "outputs": [
+        {
+          "path": "collected/fuh-dots-note/fantasy-portrait/standard.png",
+          "sha256": "a8cc032bfef659dbd63c33d9aea98c610ed6b43afcd7fc5a59b8b05c8c0495a4",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "4a293e1ca6dfaa245842a8b238a6b287d71795013849dd580351b0b564bf8877"
+        },
+        {
+          "path": "collected/fuh-dots-note/fantasy-portrait/preview.webp",
+          "sha256": "24882faaac9c3e82d16580baeedd062d2f46c96928055342a184793587d50c98",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "4a293e1ca6dfaa245842a8b238a6b287d71795013849dd580351b0b564bf8877"
+        },
+        {
+          "path": "collected/fuh-dots-note/fantasy-portrait/avatar.png",
+          "sha256": "1ec17d106937b13e311f204e2bf8928238b33b2debb87521cfeddacc6893c4c3",
+          "width": 256,
+          "height": 256,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "4a293e1ca6dfaa245842a8b238a6b287d71795013849dd580351b0b564bf8877"
+        },
+        {
+          "path": "collected/fuh-dots-note/fantasy-portrait/large-1024.png",
+          "sha256": "bf735934f559637c94ba8a609ba7f3114d19076ebc18282c50e6fefaa3a66f58",
+          "width": 1024,
+          "height": 1024,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "4a293e1ca6dfaa245842a8b238a6b287d71795013849dd580351b0b564bf8877"
+        }
+      ]
+    },
+    {
+      "id": "fantasy-chibi",
+      "label": {
+        "zh": "幻想侧 · Q 版",
+        "en": "Fantasy · Chibi",
+        "ja": "幻想側 · ちびキャラ"
+      },
+      "original": "collected/fuh-dots-note/fantasy-chibi/original.png",
+      "originalSha256": "d350758918b9e57af7b512a1a5e1ce6c26cc1d1dab5cb7afa234b852b966a543",
+      "outputs": [
+        {
+          "path": "collected/fuh-dots-note/fantasy-chibi/standard.png",
+          "sha256": "d341e220453cffc0431584aafec4c6959991faea1690c9ac8a5205da9b2a5c66",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "d350758918b9e57af7b512a1a5e1ce6c26cc1d1dab5cb7afa234b852b966a543"
+        },
+        {
+          "path": "collected/fuh-dots-note/fantasy-chibi/preview.webp",
+          "sha256": "64cec924c8a192c9a8b8692ab0fbd3b5ab479b5970b5b4d29a97488dd9d4e731",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "d350758918b9e57af7b512a1a5e1ce6c26cc1d1dab5cb7afa234b852b966a543"
+        },
+        {
+          "path": "collected/fuh-dots-note/fantasy-chibi/avatar.png",
+          "sha256": "6386d429d3788e60ff5f6b75dfb78605df0a01d335b5f10b400924f30eca527c",
+          "width": 256,
+          "height": 256,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "d350758918b9e57af7b512a1a5e1ce6c26cc1d1dab5cb7afa234b852b966a543"
+        },
+        {
+          "path": "collected/fuh-dots-note/fantasy-chibi/large-1024.png",
+          "sha256": "ecff3ab58430ffe7412ca71d5c4cc8d20ac30c56c0b1bebdcb09383e7d35b58a",
+          "width": 1024,
+          "height": 1024,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "d350758918b9e57af7b512a1a5e1ce6c26cc1d1dab5cb7afa234b852b966a543"
+        }
+      ]
+    },
+    {
+      "id": "tech-chibi",
+      "label": {
+        "zh": "科技侧 · Q 版",
+        "en": "Technology · Chibi",
+        "ja": "テクノロジー側 · ちびキャラ"
+      },
+      "original": "collected/fuh-dots-note/tech-chibi/original.png",
+      "originalSha256": "7a024638ffdfc12f1cb981980743f9e4ec24a419a19a0f4f42ea838d9fa9c78a",
+      "outputs": [
+        {
+          "path": "collected/fuh-dots-note/tech-chibi/standard.png",
+          "sha256": "c8b1262e2adc6ee9231b299c8362eb976b17b1a4459e0b1ceaec55daa781ceee",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "7a024638ffdfc12f1cb981980743f9e4ec24a419a19a0f4f42ea838d9fa9c78a"
+        },
+        {
+          "path": "collected/fuh-dots-note/tech-chibi/preview.webp",
+          "sha256": "be5d18e9c6daca4c948465812cb6e75126daf75ebe83c0996a7f08ca25c248cf",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "7a024638ffdfc12f1cb981980743f9e4ec24a419a19a0f4f42ea838d9fa9c78a"
+        },
+        {
+          "path": "collected/fuh-dots-note/tech-chibi/avatar.png",
+          "sha256": "78c4bad487a606400fa8ed7116f858bc5ba2a9b0a8cfa789dd90108a6b7b5a14",
+          "width": 256,
+          "height": 256,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "7a024638ffdfc12f1cb981980743f9e4ec24a419a19a0f4f42ea838d9fa9c78a"
+        },
+        {
+          "path": "collected/fuh-dots-note/tech-chibi/large-1024.png",
+          "sha256": "24bdc257ca10ab2c00b758daf58d19e5ca68be1017abf049d4091e28fef47297",
+          "width": 1024,
+          "height": 1024,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "7a024638ffdfc12f1cb981980743f9e4ec24a419a19a0f4f42ea838d9fa9c78a"
         }
       ]
     }

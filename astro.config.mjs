@@ -1,15 +1,29 @@
 import { rm } from 'node:fs/promises';
 import { defineConfig } from 'astro/config';
+import categoryArtwork from './content/category-preview-artwork.json' with { type: 'json' };
+
+// Full-size inputs for directory cards are kept in Git for provenance.
+// The built pages use the corresponding WebP previews and attribution links.
+const archivedCoverInputs = categoryArtwork.assets.map(({ original }) => {
+  if (!/^category-previews\/[a-z0-9-]+\/original\.(?:png|jpg|webp)$/.test(original.path)) {
+    throw new Error(`Unexpected directory cover archive path: ${original.path}`);
+  }
+  return original.path;
+});
+
 export default defineConfig({
   site: 'https://selinlee.github.io',
   base: '/ai-moe-atlas',
   trailingSlash: 'always',
   output: 'static',
   integrations: [{
-    name: 'exclude-archived-whale-model',
+    name: 'exclude-archived-asset-inputs',
     hooks: {
       'astro:build:done': async ({ dir }) => {
-        await rm(new URL('models/deep-whale-maid/', dir), { recursive: true, force: true });
+        await Promise.all([
+          rm(new URL('models/deep-whale-maid/', dir), { recursive: true, force: true }),
+          ...archivedCoverInputs.map(file => rm(new URL(file, dir), { force: true })),
+        ]);
       },
     },
   }],

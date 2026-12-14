@@ -31837,6 +31837,11 @@
           "role": "official-product",
           "title": "OpenMOSS",
           "url": "https://www.moss.cn/"
+        },
+        {
+          "role": "community-model",
+          "title": "lantianws666 · MOSS Girl LoRA",
+          "url": "https://huggingface.co/lantianws666/moss-moss-girl/blob/6ee556e6cbcf0cf8a0d05c66acdcb2e4436ccee4/README.md"
         }
       ],
       "verification": {
@@ -31897,6 +31902,31 @@
           "role": "pinned-artwork-permission",
           "title": "甶丶 · 版权与授权",
           "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md"
+        },
+        {
+          "role": "creator-file",
+          "title": "dots a 中.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/diandian/01_%E7%AB%8B%E7%BB%98/dots%20a%20%E4%B8%AD.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "dots Q版 a.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/diandian/04_Q%E7%89%88/dots%20Q%E7%89%88%20a.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "dots Q版 b.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/diandian/04_Q%E7%89%88/dots%20Q%E7%89%88%20b.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "dots 头像 a.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/diandian/05_%E5%A4%B4%E5%83%8F/dots%20%E5%A4%B4%E5%83%8F%20a.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "dots 头像 b.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/diandian/05_%E5%A4%B4%E5%83%8F/dots%20%E5%A4%B4%E5%83%8F%20b.png"
         }
       ],
       "verification": {
@@ -89181,6 +89211,11 @@
           "role": "creator-gallery",
           "title": "MiniMax · 06_表情包 · 9 PNG",
           "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/tree/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/minimax/06_%E8%A1%A8%E6%83%85%E5%8C%85"
+        },
+        {
+          "role": "community-model",
+          "title": "lantianws666 · MiniMax Girl LoRA",
+          "url": "https://huggingface.co/lantianws666/moss-minimax-girl/blob/e5ae120a950216db93c94c2034069dc302c75d13/README.md"
         }
       ],
       "usage": "source-only",
@@ -221608,6 +221643,136 @@
           "role": "creator-file",
           "title": "09_MiniMax娘_感觉不如小大.png",
           "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/minimax/06_%E8%A1%A8%E6%83%85%E5%8C%85/09_MiniMax%E5%A8%98_%E6%84%9F%E8%A7%89%E4%B8%8D%E5%A6%82%E5%B0%8F%E5%A4%A7.png"
+        }
+      ]
+    },
+    {
+      "id": "lantian-moss-minimax-girl-lora",
+      "category": "sources",
+      "title": {
+        "zh": "MiniMax 娘 · MOSS-Image 角色 LoRA",
+        "en": "MiniMax Girl · MOSS-Image Character LoRA",
+        "ja": "MiniMax 娘 · MOSS-Image キャラクター LoRA"
+      },
+      "publisher": "lantianws666",
+      "url": "https://huggingface.co/lantianws666/moss-minimax-girl/blob/e5ae120a950216db93c94c2034069dc302c75d13/README.md",
+      "summary": {
+        "zh": "模型卡列出深海歌姬和青绿色开衫两套服装，并给出触发词 moss_minimaxgirl 与生成示例。甶丶在角色设定里链接了该模型。",
+        "en": "The model card shows the Deep-Sea Diva and teal cardigan outfits, the moss_minimaxgirl trigger and generated examples. 甶丶 links to the model from the character settings.",
+        "ja": "モデルカードには深海の歌姫と青緑のカーディガン、トリガー語 moss_minimaxgirl、生成例を掲載。甶丶のキャラクター設定にもモデルへのリンクがあります。"
+      },
+      "rights": {
+        "zh": "模型卡标注模型权重采用 Apache-2.0。角色设计、图例及品牌元素仍需按各自出处核对使用条件。图鉴提供模型权重与生成示例的固定版链接。",
+        "en": "The model card lists Apache-2.0 for the weights. Check the individual terms for the character design, sample images and brand elements. The atlas links to the pinned weights and generated example.",
+        "ja": "モデルカードでは重みを Apache-2.0 と表記。キャラクターデザイン、生成例、ブランド要素の利用条件は各出典で確認してください。図鑑は固定版の重みと生成例にリンクします。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "evidence": {
+        "kind": "browser-metadata-extract",
+        "path": "content/research/2026-12-14/lantian-moss-minimax-girl-lora.json",
+        "sha256": "6ba8daea3a535dc1fc8cca59924fa84fc6f2a46f23b529729ae3c0c7572b8ac0"
+      },
+      "addedAt": "2026-12-14",
+      "publicationDate": null,
+      "publicationDateBasis": "unknown",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-14T11:40:44.984Z",
+        "scope": "Pinned model card and generated example checked. Weight hash and size come from Hugging Face LFS metadata."
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "lantianws666 · Hugging Face",
+          "url": "https://huggingface.co/lantianws666"
+        },
+        {
+          "role": "model-weights",
+          "title": "moss_minimaxgirl_v1_1500.safetensors",
+          "url": "https://huggingface.co/lantianws666/moss-minimax-girl/blob/e5ae120a950216db93c94c2034069dc302c75d13/moss_minimaxgirl_v1_1500.safetensors"
+        },
+        {
+          "role": "generated-example",
+          "title": "samples/minimax_01_sft_native.png",
+          "url": "https://huggingface.co/lantianws666/moss-minimax-girl/resolve/e5ae120a950216db93c94c2034069dc302c75d13/samples/minimax_01_sft_native.png"
+        },
+        {
+          "role": "open-model-license",
+          "title": "Apache-2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        },
+        {
+          "role": "character-settings",
+          "title": "MiniMax 娘 · 甶丶章鱼设定",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/minimax/%E8%AE%BE%E5%AE%9A.md"
+        }
+      ]
+    },
+    {
+      "id": "lantian-moss-moss-girl-lora",
+      "category": "sources",
+      "title": {
+        "zh": "MOSS 娘 · MOSS-Image 角色 LoRA",
+        "en": "MOSS Girl · MOSS-Image Character LoRA",
+        "ja": "MOSS 娘 · MOSS-Image キャラクター LoRA"
+      },
+      "publisher": "lantianws666",
+      "url": "https://huggingface.co/lantianws666/moss-moss-girl/blob/6ee556e6cbcf0cf8a0d05c66acdcb2e4436ccee4/README.md",
+      "summary": {
+        "zh": "模型卡展示 MOSS 娘的钴蓝水母短发、异色瞳和轨道形徽章，给出触发词 moss_mossgirl 与生成示例。",
+        "en": "The model card shows a MOSS Girl design with a cobalt jellyfish haircut, mismatched eyes and an orbital badge. It includes the moss_mossgirl trigger and generated examples.",
+        "ja": "モデルカードにはコバルト色のクラゲヘア、左右で色の異なる瞳、軌道形のバッジを持つ MOSS 娘の生成例と、トリガー語 moss_mossgirl を掲載。"
+      },
+      "rights": {
+        "zh": "模型卡标注模型权重采用 Apache-2.0。角色设计、图例及品牌元素仍需按各自出处核对使用条件。图鉴提供模型权重与生成示例的固定版链接。",
+        "en": "The model card lists Apache-2.0 for the weights. Check the individual terms for the character design, sample images and brand elements. The atlas links to the pinned weights and generated example.",
+        "ja": "モデルカードでは重みを Apache-2.0 と表記。キャラクターデザイン、生成例、ブランド要素の利用条件は各出典で確認してください。図鑑は固定版の重みと生成例にリンクします。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "evidence": {
+        "kind": "browser-metadata-extract",
+        "path": "content/research/2026-12-14/lantian-moss-moss-girl-lora.json",
+        "sha256": "8eeadde33b97251f481d7417bb8450fe80cb3645a6c2f0c63688e3b92f72e0c1"
+      },
+      "addedAt": "2026-12-14",
+      "publicationDate": null,
+      "publicationDateBasis": "unknown",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-14T11:40:44.248Z",
+        "scope": "Pinned model card and generated example checked. Weight hash and size come from Hugging Face LFS metadata."
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "lantianws666 · Hugging Face",
+          "url": "https://huggingface.co/lantianws666"
+        },
+        {
+          "role": "model-weights",
+          "title": "moss_mossgirl_v1_1500.safetensors",
+          "url": "https://huggingface.co/lantianws666/moss-moss-girl/blob/6ee556e6cbcf0cf8a0d05c66acdcb2e4436ccee4/moss_mossgirl_v1_1500.safetensors"
+        },
+        {
+          "role": "generated-example",
+          "title": "samples/moss_01_sft_atrium.png",
+          "url": "https://huggingface.co/lantianws666/moss-moss-girl/resolve/6ee556e6cbcf0cf8a0d05c66acdcb2e4436ccee4/samples/moss_01_sft_atrium.png"
+        },
+        {
+          "role": "open-model-license",
+          "title": "Apache-2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        },
+        {
+          "role": "character-settings",
+          "title": "MOSS-Image · 甶丶原创设定",
+          "url": "https://www.bilibili.com/opus/1265454286364475399"
         }
       ]
     }

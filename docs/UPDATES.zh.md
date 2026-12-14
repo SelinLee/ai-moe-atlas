@@ -36,6 +36,8 @@ SelinLee 基于社区已有角色形象，用 AI 制作三视图、参考图、�
 
 ### 🎨 角色图鉴
 
+甶丶的小红书「点点」补齐幻想侧标准立绘与两张 Q 版，素材包现有 6 张原图。两张圆头像可在角色页查看作者原件。 [小红书点点](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-dots-note/) · [文件与许可核对](../content/research/2026-12-14/fuh-dots-note-portraits-and-chibi.json)
+
 甶丶的 WorkBuddy 娘新增奇幻与科技两张 Q 版原图。素材包包含六张，两个头像可从角色页打开作者原件。 [WorkBuddy 娘](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-workbuddy-dual-forms/) · [来源与文件哈希](../content/research/2026-12-14/fuh-workbuddy-chibi-and-avatar-review.json)
 
 [Gemini酱 · ReiYuki](https://selinlee.github.io/ai-moe-atlas/zh/characters/reiyuki-gemini-chan/) 戴着发光的猫耳耳机，指尖悬着一根 Nano 香蕉。收录 [Pixiv 原作](https://www.pixiv.net/artworks/153130259)中的设定立绘和正侧背三视图，均为白底 PNG。[两张原图与许可记录](https://selinlee.github.io/ai-moe-atlas/packs/reiyuki-gemini-chan.zip) · [CC BY-NC-SA 4.0](https://github.com/SelinLee/ai-moe-atlas/issues/5)
@@ -671,6 +673,8 @@ Hermes 桌宠插件、macOS 精灵帧版等新增项目附固定版说明。
 <a id="sources"></a>
 
 ### 📚 作者作品与出处
+
+收录 lantianws666 的 MiniMax 娘和 MOSS 娘角色 LoRA，附固定版模型卡、权重文件和作者生成示例。权重许可和人物原画使用条件分列。 [MiniMax LoRA](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#lantian-moss-minimax-girl-lora) · [MOSS LoRA](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#lantian-moss-moss-girl-lora)
 
 36 个已收录的 B 站作者原帖已加上配图链接，并补录其中 10 条的发布日期。 [ZipZipPipe · Gemini 家族合照](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#zipzippipe-gemini-family-55k) · [甶丶 · MOSS 娘设定](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#shi-moss-image-design) · [Xx勿忘xX · Gemini 表情与差分](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#xxwuwang-gemini-expressions) · [配图核对记录](../content/research/2026-12-01/bilibili-creator-post-image-review.json)
 
