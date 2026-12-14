@@ -2194,7 +2194,7 @@
     "downloadable": true,
     "bg": "#f4e7e1",
     "color": "#8d3e28",
-    "verifiedAt": "2026-11-27",
+    "verifiedAt": "2026-12-14",
     "origin": "web-collected",
     "preview": "collected/fuh-mimo/tech-portrait/preview.webp",
     "assets": [
@@ -2221,12 +2221,28 @@
           "en": "MiMo · Technology turnaround",
           "ja": "MiMo · 科技側の三面図"
         }
+      },
+      {
+        "id": "fantasy-portrait",
+        "label": {
+          "zh": "奇幻版 · 标准形态立绘",
+          "en": "Fantasy · Standard portrait",
+          "ja": "幻想版 · 標準形態の立ち絵"
+        }
+      },
+      {
+        "id": "round-avatar",
+        "label": {
+          "zh": "兔娘圆头像 · 招牌抱兔",
+          "en": "Round icon · Holding her rabbit",
+          "ja": "丸型アイコン · ウサギを抱いて"
+        }
       }
     ],
     "provenanceNote": {
-      "zh": "本包中的三张已校验原图按作者的 CC BY-NC-SA 4.0 提供。限非商业使用，保留作者署名「甶丶（pixiv 72492206）」、固定版出处和许可链接。改动须注明并以相同许可发布。图鉴仅缩放、留边和转换格式。各产品名称与商标沿用权利方条件。",
-      "en": "The three verified originals in this pack are provided under the creator’s CC BY-NC-SA 4.0 terms. Noncommercial use only. Keep the credit 甶丶 (pixiv 72492206), pinned source and license links. Identify changes and distribute adaptations under the same license. Atlas only resizes, pads and converts formats. Product names and trademarks remain subject to their owners’ terms.",
-      "ja": "素材集の確認済み原画3点は作者の CC BY-NC-SA 4.0 条件で提供。非商用に限り、甶丶（pixiv 72492206）・固定版出典・ライセンスへのリンクを保持。変更を示し、改変は同一ライセンスで共有してください。図鑑の加工はリサイズ・余白追加・形式変換のみ。製品名・商標は権利者の条件に従います。"
+      "zh": "补入作者同一版本中的奇幻版立绘和圆头像。原有科技版立绘和两张三视图保留。",
+      "en": "Added the fantasy portrait and round avatar from the same creator revision. The technology portrait and both turnarounds remain available.",
+      "ja": "同じ作者版の幻想版立ち絵と丸型アイコンを追加。テクノロジー版立ち絵と三面図2点も引き続き収録。"
     },
     "licenseLabel": {
       "zh": "CC BY-NC-SA 4.0 · 署名、非商业、相同方式共享",
@@ -2239,6 +2255,18 @@
         "url": "https://github.com/lmy414/ai-girl-stickers/issues/35",
         "publisher": "甶丶",
         "reviewedAt": "2026-11-27"
+      },
+      {
+        "title": "奇幻版 · 标准形态立绘",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/mimo/01_%E7%AB%8B%E7%BB%98/mimo%20a%20%E4%B8%AD.png",
+        "publisher": "甶丶",
+        "reviewedAt": "2026-12-14"
+      },
+      {
+        "title": "兔娘圆头像 · 招牌抱兔",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/mimo/05_%E5%A4%B4%E5%83%8F/mimo%E5%9C%86%E5%A4%B4%E5%83%8F.png",
+        "publisher": "甶丶",
+        "reviewedAt": "2026-12-14"
       }
     ]
   },
@@ -6237,7 +6265,7 @@
     "downloadable": true,
     "bg": "#e6effa",
     "color": "#365f97",
-    "verifiedAt": "2026-11-27",
+    "verifiedAt": "2026-12-14",
     "origin": "web-collected",
     "preview": "collected/fuh-codex-mechanical-dragon/mechanical-portrait/preview.webp",
     "assets": [
@@ -6272,18 +6300,34 @@
           "en": "Grimoire mage · Original turnaround",
           "ja": "魔導書の魔術師 · 三面図原本"
         }
+      },
+      {
+        "id": "tech-form-comparison",
+        "label": {
+          "zh": "科技侧 · 小、中、大三档对比",
+          "en": "Technology design · Three size variants",
+          "ja": "テクノロジー版 · 小・中・大の比較"
+        }
       }
     ],
     "provenanceNote": {
-      "zh": "此处四张作者原图采用 CC BY-NC-SA 4.0。保留署名「甶丶（pixiv 72492206）」、原图出处和许可链接，仅限非商业使用，改编注明变化并以相同许可发布。图鉴加工仅包含等比缩放、留边与格式转换。",
-      "en": "These four creator-published images use CC BY-NC-SA 4.0. Retain the credit 甶丶 (pixiv 72492206), the original source and license links. Noncommercial use only. Mark adaptations and distribute them under the same license. Atlas processing is limited to proportional resizing, padding and format conversion.",
-      "ja": "作者が公開した原画4点は CC BY-NC-SA 4.0。甶丶（pixiv 72492206）・原画出典・ライセンスへのリンクを保持し、非商用に限ります。改変を明示し、同一ライセンスで共有してください。図鑑での加工は比率維持のリサイズ・余白追加・形式変換です。"
+      "zh": "作者设定图对照科技侧小、中、大三种身形。原有两套立绘和三视图保留。",
+      "en": "The artist’s comparison sheet shows three sizes of the technology design. Both previously collected portraits and turnarounds are still available.",
+      "ja": "作者の比較図はテクノロジー版の小・中・大3形態を掲載。収録済みの立ち絵と三面図も閲覧できます。"
     },
     "licenseLabel": {
       "zh": "CC BY-NC-SA 4.0 · 署名、非商业、相同方式共享",
       "en": "CC BY-NC-SA 4.0 · Attribution, noncommercial, ShareAlike",
       "ja": "CC BY-NC-SA 4.0 · 作者表示、非商用、継承"
-    }
+    },
+    "observations": [
+      {
+        "title": "科技侧 · 小、中、大三档对比",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/12d5f69c647424a1b37d53aa142b36610438df38/%E8%A7%92%E8%89%B2/codex/03_%E8%A1%A5%E5%85%85%E8%AE%BE%E5%AE%9A/codex%20%E4%B8%89%E6%A1%A3%E5%AF%B9%E6%AF%94%20%E7%A7%91%E6%8A%80.png",
+        "publisher": "甶丶",
+        "reviewedAt": "2026-12-14"
+      }
+    ]
   },
   {
     "id": "fuh-muse-dual-forms",
@@ -10287,5 +10331,113 @@
         "reviewedAt": "2026-12-13"
       }
     ]
+  },
+  {
+    "id": "fuh-nano-banana",
+    "entity": "nano-banana",
+    "kind": "collected",
+    "style": "anime",
+    "official": false,
+    "name": {
+      "zh": "Nano Banana 娘 · 甶丶双造型",
+      "en": "Nano Banana Girl · Two Designs by 甶丶",
+      "ja": "Nano Banana 娘 · 甶丶の2形態"
+    },
+    "description": {
+      "zh": "甶丶为 Nano Banana 设计的猫耳画师。奇幻版用香蕉形画笔，科技版手持数位笔和透明图层。",
+      "en": "A cat-eared artist designed by 甶丶 for Nano Banana. The fantasy outfit uses a banana-shaped brush, and the technology outfit comes with a stylus and floating image layers.",
+      "ja": "甶丶が Nano Banana を擬人化した猫耳の絵師。幻想版はバナナ形の筆、テクノロジー版はペンと透明レイヤーを操ります。"
+    },
+    "story": {
+      "zh": "作者把她设定为 Gemini 和 Gemma 的妹妹，用剥开香蕉皮表现拆解透明图层。两种造型均有同一标准形态的三视图。",
+      "en": "In the artist’s setting, she is the younger sister of Gemini and Gemma. Peeling a banana represents separating transparent layers. Both outfits have turnarounds of the same standard form.",
+      "ja": "作者の設定では Gemini と Gemma の妹。バナナの皮をむく動きが透明レイヤーの分解を表し、両衣装とも標準形態の三面図があります。"
+    },
+    "features": {
+      "zh": "奶油金和黑巧色短发、猫耳、异色瞳、斜戴贝雷帽及棋盘格半透明衣摆。",
+      "en": "Cream-gold and dark-chocolate hair, cat ears, mismatched eyes, a tilted beret and translucent checkerboard hems.",
+      "ja": "クリーム色と濃いチョコ色の髪、猫耳、左右で色の異なる瞳、斜めのベレー帽、半透明の市松模様の裾。"
+    },
+    "author": "甶丶",
+    "authorUrl": "https://www.pixiv.net/users/72492206",
+    "source": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/%E8%AE%BE%E5%AE%9A.md",
+    "sourceTitle": "fuzhu-ai-chan/ai-chan-designs · Nano Banana · v1.24",
+    "originalPublication": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/%E8%AE%BE%E5%AE%9A.md",
+    "sourceStatus": "creator-published",
+    "attribution": [
+      {
+        "name": "甶丶",
+        "url": "https://www.pixiv.net/users/72492206",
+        "role": "original-character",
+        "publication": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/%E8%AE%BE%E5%AE%9A.md"
+      }
+    ],
+    "method": "ai-generated",
+    "license": "CC-BY-NC-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "downloadable": true,
+    "bg": "#fff3d8",
+    "color": "#80531e",
+    "verifiedAt": "2026-12-14",
+    "origin": "web-collected",
+    "preview": "collected/fuh-nano-banana/fantasy-portrait/preview.webp",
+    "assets": [
+      {
+        "id": "fantasy-portrait",
+        "label": {
+          "zh": "奇幻版 · 标准形态立绘",
+          "en": "Fantasy · Standard portrait",
+          "ja": "幻想版 · 標準形態の立ち絵"
+        }
+      },
+      {
+        "id": "tech-portrait",
+        "label": {
+          "zh": "科技版 · 标准形态立绘",
+          "en": "Technology · Standard portrait",
+          "ja": "テクノロジー版 · 標準形態の立ち絵"
+        }
+      },
+      {
+        "id": "fantasy-turnaround",
+        "label": {
+          "zh": "奇幻版 · 标准形态三视图",
+          "en": "Fantasy · Standard turnaround",
+          "ja": "幻想版 · 標準形態の三面図"
+        }
+      },
+      {
+        "id": "tech-turnaround",
+        "label": {
+          "zh": "科技版 · 标准形态三视图",
+          "en": "Technology · Standard turnaround",
+          "ja": "テクノロジー版 · 標準形態の三面図"
+        }
+      }
+    ],
+    "provenanceNote": {
+      "zh": "作者在 v1.24 公开完整设定集。素材包选取奇幻版和科技版的标准形态立绘，以及对应的正、侧、背三视图。原件保留作者水印。",
+      "en": "The artist published the full set in v1.24. This pack contains the standard portraits of both designs and their front, side and back views. The originals retain the artist’s watermark.",
+      "ja": "作者は v1.24 で全設定画を発表。幻想版とテクノロジー版の標準形態立ち絵と、正面・側面・背面の三面図を収録。原画は作者の透かしを保持。"
+    },
+    "observations": [
+      {
+        "title": "Nano Banana · v1.24",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/CHANGELOG.md#v124--2026-12-12",
+        "publisher": "甶丶",
+        "reviewedAt": "2026-12-14"
+      },
+      {
+        "title": "Google DeepMind · Nano Banana",
+        "url": "https://deepmind.google/models/nano-banana/",
+        "publisher": "Google DeepMind",
+        "reviewedAt": "2026-12-14"
+      }
+    ],
+    "licenseLabel": {
+      "zh": "CC BY-NC-SA 4.0 · 署名、非商业、相同方式共享",
+      "en": "CC BY-NC-SA 4.0 · Attribution, NonCommercial, ShareAlike",
+      "ja": "CC BY-NC-SA 4.0 · 表示・非営利・継承"
+    }
   }
 ]

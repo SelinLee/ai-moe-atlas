@@ -24,11 +24,11 @@
     "commercial": false,
     "evidenceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/12d5f69c647424a1b37d53aa142b36610438df38/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md",
     "reviewedBy": "AI Moe Atlas source review",
-    "reviewedAt": "2026-11-27",
+    "reviewedAt": "2026-12-14",
     "terms": {
-      "zh": "此处四张作者原图采用 CC BY-NC-SA 4.0。保留署名「甶丶（pixiv 72492206）」、原图出处和许可链接，仅限非商业使用，改编注明变化并以相同许可发布。图鉴加工仅包含等比缩放、留边与格式转换。",
-      "en": "These four creator-published images use CC BY-NC-SA 4.0. Retain the credit 甶丶 (pixiv 72492206), the original source and license links. Noncommercial use only. Mark adaptations and distribute them under the same license. Atlas processing is limited to proportional resizing, padding and format conversion.",
-      "ja": "作者が公開した原画4点は CC BY-NC-SA 4.0。甶丶（pixiv 72492206）・原画出典・ライセンスへのリンクを保持し、非商用に限ります。改変を明示し、同一ライセンスで共有してください。図鑑での加工は比率維持のリサイズ・余白追加・形式変換です。"
+      "zh": "作者甶丶（Pixiv 72492206）以 CC BY-NC-SA 4.0 发布本包原图。非商业使用请保留署名、水印、固定版出处和许可链接。改编须注明改动并以相同许可共享。图鉴仅等比缩放、留边和转换格式，涉及产品名称和商标的权利另计。",
+      "en": "The artist 甶丶 (Pixiv 72492206) released these originals under CC BY-NC-SA 4.0. For noncommercial use, retain the credit, watermark, pinned source and license links. Identify changes and share adaptations under the same license. The atlas only resizes, pads and converts formats. Product names and marks remain subject to their owners’ terms.",
+      "ja": "原画は甶丶（Pixiv 72492206）が CC BY-NC-SA 4.0 で公開。非営利で利用し、作者名、透かし、固定版の出典、ライセンスリンクを保持してください。変更箇所を明記し、改変は同じライセンスで共有。図鑑での加工は等比リサイズ、余白追加、形式変換のみ。製品名と商標の権利は別途適用されます。"
     }
   },
   "evidenceFiles": [
@@ -80,6 +80,13 @@
       "publisher": "甶丶",
       "publisherId": 1758596086,
       "scope": "The creator’s release identifies the linked artwork repository and credits the visual inspirations. The video and third-party reference artwork are separate from the included four pinned images."
+    },
+    {
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/12d5f69c647424a1b37d53aa142b36610438df38/%E8%A7%92%E8%89%B2/codex/%E8%AE%BE%E5%AE%9A.md",
+      "accessedAt": "2026-12-14T11:07:08.629Z",
+      "evidencePath": "content/research/2026-12-14/fuh-codex-mechanical-dragon-original-file-review.json",
+      "sha256": "1967a25853399c70ea7911ebff321f076375ab62308eded3bb5a28dbddf86ed0",
+      "scope": "Artist-authored comparison sheet for the three technology variants, named in the original pinned setting. The prior four originals retain their hashes and source revision."
     }
   ],
   "files": [
@@ -121,6 +128,18 @@
         "zh": "法典魔导师 · 原始三视图",
         "en": "Grimoire mage · Original turnaround",
         "ja": "魔導書の魔術師 · 三面図原本"
+      }
+    },
+    {
+      "id": "tech-form-comparison",
+      "path": "角色/codex/03_补充设定/codex 三档对比 科技.png",
+      "sha256": "b36129f5d4f29db9149ba0b52becf01b4bace9b2aec22829f23a55d0318a1cc2",
+      "gitBlobSha": "f6bc794bd87f782bc598ca136ebb9ebf4ad20950",
+      "accessedAt": "2026-12-14T11:07:10.849Z",
+      "label": {
+        "zh": "科技侧 · 小、中、大三档对比",
+        "en": "Technology design · Three size variants",
+        "ja": "テクノロジー版 · 小・中・大の比較"
       }
     }
   ]

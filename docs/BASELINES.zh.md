@@ -6,7 +6,9 @@
 
 目标：先为索引内每个 AI 收集一张可展示、可溯源的已有形象，再扩充表情与素材。本站默认展示不表示官方、唯一或社区公认版本。
 
-**2026-12-13 · 50 个 AI 家族中，30 个已有可展示与下载的代表形象，20 个仍在核对。** [实时覆盖表](https://selinlee.github.io/ai-moe-atlas/zh/models/)
+**2026-12-14 · 51 个 AI 家族中，31 个已有可展示与下载的代表形象，20 个仍在核对。** [实时覆盖表](https://selinlee.github.io/ai-moe-atlas/zh/models/)
+
+- 新增 Nano Banana 娘双造型的两张立绘和两张三视图。MiMo 增补奇幻立绘和圆头像，Codex 增补科技侧三档对比图。 [Nano Banana](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-nano-banana/) · [MiMo](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-mimo/) · [Codex](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-codex-mechanical-dragon/)
 
 - [鲸鱼娘 · ZipZipPipe 双立绘](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-deepseek/) · 提起裙摆和手持清单的两张立绘，来自《AI娘化》第 1、2 张。上善无形原设，ZipZipPipe 二次设计。 [原件包](https://selinlee.github.io/ai-moe-atlas/packs/zipzippipe-deepseek.zip) · 保留两张原始 JPEG 和两位作者的署名。两张图采用 CC BY-NC-SA 4.0。使用范围不延伸至其他角色、视频或配乐。
 

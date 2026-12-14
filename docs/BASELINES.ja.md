@@ -6,7 +6,9 @@
 
 各 AI について、出典が明確で表示できる既存画像をまず一枚集めてから、素材を増やします。サイトの標準表示は公式・唯一・広く認定されたデザインという意味ではありません。
 
-**2026年12月13日 · AI 50組のうち30組に表示・ダウンロード可能な代表画像があり、残り20組は確認中です。** [現在の一覧](https://selinlee.github.io/ai-moe-atlas/ja/models/)
+**2026年12月14日 · AI 51組のうち31組に表示・ダウンロード可能な代表画像があり、残り20組は確認中です。** [現在の一覧](https://selinlee.github.io/ai-moe-atlas/ja/models/)
+
+- Nano Banana 娘の立ち絵2点と三面図2点を追加しました。MiMo は幻想版の立ち絵と丸型アイコン、Codex はテクノロジー版の三段階比較図を補足しました。 [Nano Banana](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-nano-banana/) · [MiMo](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-mimo/) · [Codex](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-codex-mechanical-dragon/)
 
 - [クジラ娘 · ZipZipPipe の立ち絵2点](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-deepseek/) · 「AI娘化」の1・2枚目に登場する、裾を持つ姿とチェックリストを持つ姿。原案は上善无形、二次デザインは ZipZipPipe。 [原本のセット](https://selinlee.github.io/ai-moe-atlas/packs/zipzippipe-deepseek.zip) · 元の JPEG 2点と両作者のクレジットを収録。この2点は CC BY-NC-SA 4.0 で、ほかのキャラクターや動画、楽曲は対象外です。
 

@@ -6,7 +6,9 @@
 
 Collect one existing, traceable image that can be displayed for each AI before expanding asset variants. A site default is not an official, exclusive or universally accepted design.
 
-**December 13, 2026 · 30 of 50 AI families have a representative ready for display and download. The other 20 are under review.** [Current coverage](https://selinlee.github.io/ai-moe-atlas/en/models/)
+**December 14, 2026 · 31 of 51 AI families have a representative ready for display and download. The other 20 are under review.** [Current coverage](https://selinlee.github.io/ai-moe-atlas/en/models/)
+
+- Added two Nano Banana portraits and their turnarounds. MiMo gained a fantasy portrait and a round avatar. Codex gained the technology outfit’s three-size comparison sheet. [Nano Banana](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-nano-banana/) · [MiMo](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-mimo/) · [Codex](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-codex-mechanical-dragon/)
 
 - [Whale Girl · Two portraits by ZipZipPipe](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-deepseek/) · From pages 1 and 2 of AI娘化. Whale Girl holds her skirt in one portrait and a checklist in the other. Original design by 上善无形, adapted by ZipZipPipe. [Original files](https://selinlee.github.io/ai-moe-atlas/packs/zipzippipe-deepseek.zip) · Both original JPEGs retain the full attribution chain under CC BY-NC-SA 4.0. This review excludes other characters, video and music.
 

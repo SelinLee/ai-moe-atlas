@@ -24,11 +24,11 @@
     "commercial": false,
     "evidenceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md",
     "reviewedBy": "AI Moe Atlas source review",
-    "reviewedAt": "2026-11-27",
+    "reviewedAt": "2026-12-14",
     "terms": {
-      "zh": "本包中的三张已校验原图按作者的 CC BY-NC-SA 4.0 提供。限非商业使用，保留作者署名「甶丶（pixiv 72492206）」、固定版出处和许可链接。改动须注明并以相同许可发布。图鉴仅缩放、留边和转换格式。各产品名称与商标沿用权利方条件。",
-      "en": "The three verified originals in this pack are provided under the creator’s CC BY-NC-SA 4.0 terms. Noncommercial use only. Keep the credit 甶丶 (pixiv 72492206), pinned source and license links. Identify changes and distribute adaptations under the same license. Atlas only resizes, pads and converts formats. Product names and trademarks remain subject to their owners’ terms.",
-      "ja": "素材集の確認済み原画3点は作者の CC BY-NC-SA 4.0 条件で提供。非商用に限り、甶丶（pixiv 72492206）・固定版出典・ライセンスへのリンクを保持。変更を示し、改変は同一ライセンスで共有してください。図鑑の加工はリサイズ・余白追加・形式変換のみ。製品名・商標は権利者の条件に従います。"
+      "zh": "作者甶丶（Pixiv 72492206）以 CC BY-NC-SA 4.0 发布本包原图。非商业使用请保留署名、水印、固定版出处和许可链接。改编须注明改动并以相同许可共享。图鉴仅等比缩放、留边和转换格式，涉及产品名称和商标的权利另计。",
+      "en": "The artist 甶丶 (Pixiv 72492206) released these originals under CC BY-NC-SA 4.0. For noncommercial use, retain the credit, watermark, pinned source and license links. Identify changes and share adaptations under the same license. The atlas only resizes, pads and converts formats. Product names and marks remain subject to their owners’ terms.",
+      "ja": "原画は甶丶（Pixiv 72492206）が CC BY-NC-SA 4.0 で公開。非営利で利用し、作者名、透かし、固定版の出典、ライセンスリンクを保持してください。変更箇所を明記し、改変は同じライセンスで共有。図鑑での加工は等比リサイズ、余白追加、形式変換のみ。製品名と商標の権利は別途適用されます。"
     }
   },
   "evidenceFiles": [
@@ -77,6 +77,13 @@
       "accessedAt": "2026-11-20T17:09:56.388Z",
       "evidencePath": "content/research/2026-11-22/fuh-mimo-author-submission.json",
       "scope": "Earlier original artist post and identity evidence. The pack contains later pinned creator files."
+    },
+    {
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/mimo/%E8%AE%BE%E5%AE%9A.md",
+      "accessedAt": "2026-12-14T11:05:59.104Z",
+      "evidencePath": "content/research/2026-12-14/fuh-mimo-original-file-review.json",
+      "sha256": "efbacf07d628bddafd5341bb76d08a2bdbbbbbdd5b9aa3c676b08ea7ae145601",
+      "scope": "Artist-authored fantasy portrait and round MiMo avatar, each named in the original pinned setting. The prior three originals retain their hashes and source revision."
     }
   ],
   "files": [
@@ -108,6 +115,30 @@
         "zh": "MiMo · 科技侧三视图",
         "en": "MiMo · Technology turnaround",
         "ja": "MiMo · 科技側の三面図"
+      }
+    },
+    {
+      "id": "fantasy-portrait",
+      "path": "角色/mimo/01_立绘/mimo a 中.png",
+      "sha256": "31bb879c6f05897e535084c7b8b3e6f7cc9008582a37d26ff83f2816c7fdc146",
+      "gitBlobSha": "3f56db4a38c713be792e3b4535227d75d23185f8",
+      "accessedAt": "2026-12-14T11:06:05.973Z",
+      "label": {
+        "zh": "奇幻版 · 标准形态立绘",
+        "en": "Fantasy · Standard portrait",
+        "ja": "幻想版 · 標準形態の立ち絵"
+      }
+    },
+    {
+      "id": "round-avatar",
+      "path": "角色/mimo/05_头像/mimo圆头像.png",
+      "sha256": "0a7fad19c892a33da81d170731a2ed34b202b88e4af2cc59941fa8ab1bb2cb2e",
+      "gitBlobSha": "d5b01eda2795e364fbe05b45e42f07efbd40d542",
+      "accessedAt": "2026-12-14T11:07:09.144Z",
+      "label": {
+        "zh": "兔娘圆头像 · 招牌抱兔",
+        "en": "Round icon · Holding her rabbit",
+        "ja": "丸型アイコン · ウサギを抱いて"
       }
     }
   ],
@@ -142,6 +173,11 @@
       "sourceUrl": "https://www.bilibili.com/opus/1242097128919007239",
       "localPath": "collected/fuh-mimo/evidence/source-statement-4.json",
       "sha256": "f2f1e57ab554d1ab684a91650ab464842f8ecd98eff7ccc7cc9bfe279f9dcd29"
+    },
+    {
+      "sourceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/mimo/%E8%AE%BE%E5%AE%9A.md",
+      "localPath": "collected/fuh-mimo/evidence/source-statement-5.json",
+      "sha256": "ca92c1195a83d4e4e692df30f7b820eb9d71fdec86e77db8ab671715439395b8"
     }
   ],
   "originals": [
@@ -195,6 +231,44 @@
       "height": 1584,
       "alpha": false,
       "bytes": 3151316
+    },
+    {
+      "id": "fantasy-portrait",
+      "path": "角色/mimo/01_立绘/mimo a 中.png",
+      "sha256": "31bb879c6f05897e535084c7b8b3e6f7cc9008582a37d26ff83f2816c7fdc146",
+      "gitBlobSha": "3f56db4a38c713be792e3b4535227d75d23185f8",
+      "accessedAt": "2026-12-14T11:06:05.973Z",
+      "label": {
+        "zh": "奇幻版 · 标准形态立绘",
+        "en": "Fantasy · Standard portrait",
+        "ja": "幻想版 · 標準形態の立ち絵"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/mimo/01_%E7%AB%8B%E7%BB%98/mimo%20a%20%E4%B8%AD.png",
+      "sourcePage": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/角色/mimo/01_立绘/mimo a 中.png",
+      "localPath": "collected/fuh-mimo/fantasy-portrait/original.png",
+      "width": 1344,
+      "height": 1792,
+      "alpha": false,
+      "bytes": 1998892
+    },
+    {
+      "id": "round-avatar",
+      "path": "角色/mimo/05_头像/mimo圆头像.png",
+      "sha256": "0a7fad19c892a33da81d170731a2ed34b202b88e4af2cc59941fa8ab1bb2cb2e",
+      "gitBlobSha": "d5b01eda2795e364fbe05b45e42f07efbd40d542",
+      "accessedAt": "2026-12-14T11:07:09.144Z",
+      "label": {
+        "zh": "兔娘圆头像 · 招牌抱兔",
+        "en": "Round icon · Holding her rabbit",
+        "ja": "丸型アイコン · ウサギを抱いて"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/mimo/05_%E5%A4%B4%E5%83%8F/mimo%E5%9C%86%E5%A4%B4%E5%83%8F.png",
+      "sourcePage": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/角色/mimo/05_头像/mimo圆头像.png",
+      "localPath": "collected/fuh-mimo/round-avatar/original.png",
+      "width": 1254,
+      "height": 1254,
+      "alpha": false,
+      "bytes": 1656593
     }
   ]
 }

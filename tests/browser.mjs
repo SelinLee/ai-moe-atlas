@@ -155,7 +155,10 @@ try {
   assert.ok(await page.locator('a[href="https://github.com/lmy414/ai-girl-stickers/issues/35"]').isVisible());
   assert.ok(await page.locator('.detail-art img').isVisible());
   assert.ok(await page.locator('main a[download][href$="/packs/fuh-mimo.zip"]').isVisible());
-  assert.equal(await page.locator('main a[download][href$="/original.png"]').count(),3);
+  assert.equal(await page.locator('main a[download][href$="/original.png"]').count(),5);
+  for (const asset of ['fantasy-portrait','round-avatar']) {
+    assert.ok(await page.locator(`main a[download][href$="/fuh-mimo/${asset}/original.png"]`).isVisible());
+  }
   await page.goto(`${origin}/${lang}/?model=hunyuan`,{waitUntil:'domcontentloaded'});
   const hunyuanCards=page.locator('[data-card]:visible');
   assert.equal(await hunyuanCards.count(),4);

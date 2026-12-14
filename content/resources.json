@@ -221345,6 +221345,156 @@
           "url": "https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/LICENSE"
         }
       ]
+    },
+    {
+      "id": "fuh-nano-banana-original",
+      "category": "sources",
+      "title": {
+        "zh": "Nano Banana 娘 · 甶丶双造型",
+        "en": "Nano Banana Girl · Two Designs by 甶丶",
+        "ja": "Nano Banana 娘 · 甶丶の2形態"
+      },
+      "publisher": "甶丶",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/%E8%AE%BE%E5%AE%9A.md",
+      "summary": {
+        "zh": "甶丶为 Nano Banana 设计的猫耳画师。奇幻版用香蕉形画笔，科技版手持数位笔和透明图层。",
+        "en": "A cat-eared artist designed by 甶丶 for Nano Banana. The fantasy outfit uses a banana-shaped brush, and the technology outfit comes with a stylus and floating image layers.",
+        "ja": "甶丶が Nano Banana を擬人化した猫耳の絵師。幻想版はバナナ形の筆、テクノロジー版はペンと透明レイヤーを操ります。"
+      },
+      "rights": {
+        "zh": "作者甶丶（Pixiv 72492206）以 CC BY-NC-SA 4.0 发布本包原图。非商业使用请保留署名、水印、固定版出处和许可链接。改编须注明改动并以相同许可共享。图鉴仅等比缩放、留边和转换格式，涉及产品名称和商标的权利另计。",
+        "en": "The artist 甶丶 (Pixiv 72492206) released these originals under CC BY-NC-SA 4.0. For noncommercial use, retain the credit, watermark, pinned source and license links. Identify changes and share adaptations under the same license. The atlas only resizes, pads and converts formats. Product names and marks remain subject to their owners’ terms.",
+        "ja": "原画は甶丶（Pixiv 72492206）が CC BY-NC-SA 4.0 で公開。非営利で利用し、作者名、透かし、固定版の出典、ライセンスリンクを保持してください。変更箇所を明記し、改変は同じライセンスで共有。図鑑での加工は等比リサイズ、余白追加、形式変換のみ。製品名と商標の権利は別途適用されます。"
+      },
+      "evidence": {
+        "path": "content/research/2026-12-14/fuh-nano-banana-original-file-review.json",
+        "sha256": "a1ba40c1b5a7d6a1446055bb9e5102c042ad088b4e7a609be407ee9c94ec99c4",
+        "kind": "browser-metadata-extract"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-14",
+      "publicationDate": "2026-12-12",
+      "publicationDateBasis": "creator-changelog",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-14T11:07:06.591Z",
+        "scope": "Four originals listed in the creator’s Nano Banana settings and licensed in the main character directory. Standard fantasy and technology portraits and their corresponding turnarounds were reviewed individually. The artist’s watermark and full compositions are retained."
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "甶丶 · Pixiv 72492206",
+          "url": "https://www.pixiv.net/users/72492206"
+        },
+        {
+          "role": "official-product",
+          "title": "Google DeepMind · Nano Banana",
+          "url": "https://deepmind.google/models/nano-banana/"
+        },
+        {
+          "role": "artwork-terms",
+          "title": "CC BY-NC-SA 4.0",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md"
+        },
+        {
+          "role": "creator-file",
+          "title": "nanobanana a 中.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/01_%E7%AB%8B%E7%BB%98/nanobanana%20a%20%E4%B8%AD.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "nanobanana b 中.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/01_%E7%AB%8B%E7%BB%98/nanobanana%20b%20%E4%B8%AD.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "nanobanana 三视图 奇幻.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/02_%E4%B8%89%E8%A7%86%E5%9B%BE/nanobanana%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E5%A5%87%E5%B9%BB.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "nanobanana 三视图 科技.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/02_%E4%B8%89%E8%A7%86%E5%9B%BE/nanobanana%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E6%8A%80.png"
+        }
+      ]
+    },
+    {
+      "id": "fuh-mercury-original",
+      "category": "sources",
+      "title": {
+        "zh": "Mercury 娘 · 液银骑师与赛车手设定",
+        "en": "Mercury Girl · Silver Jockey and Racing Driver Designs",
+        "ja": "Mercury 娘 · 液銀の騎手とレーサーの設定"
+      },
+      "publisher": "甶丶",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/mercury/%E8%AE%BE%E5%AE%9A.md",
+      "summary": {
+        "zh": "甶丶为 Inception Mercury 设计两种竞速造型。奇幻版是液银赛马骑师，科技版是毫秒竞速赛车手。设定集还列出标准立绘和对应三视图。",
+        "en": "甶丶 depicts Inception Mercury as a liquid-silver jockey and a futuristic racing driver. The settings list standard portraits and matching turnarounds.",
+        "ja": "甶丶が Inception Mercury を液銀の騎手と未来のレーサーに擬人化。設定資料には標準形態の立ち絵と対応する三面図を掲載。"
+      },
+      "rights": {
+        "zh": "作者将角色图以 CC BY-NC-SA 4.0 发布。涉及 Inception 棋盘格球图案的权利另行核对，本条提供作者文件链接。",
+        "en": "The artist releases the character art under CC BY-NC-SA 4.0. The Inception checkerboard sphere has separate rights to verify. This record links to the artist’s files.",
+        "ja": "作者はキャラクター画像を CC BY-NC-SA 4.0 で公開。Inception の市松球体の利用条件は別途確認し、作者の画像へリンクします。"
+      },
+      "evidence": {
+        "path": "content/research/2026-12-14/fuh-mercury-original-source.json",
+        "sha256": "e22de45f2f192f6c4dce9e83d91cdd589714df62862835d5f50e285e315fb582",
+        "kind": "browser-metadata-extract"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-14",
+      "publicationDate": "2026-12-02",
+      "publicationDateBasis": "creator-changelog",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-14T11:06:06.319Z",
+        "scope": "Checked four creator-listed assets against the pinned Git tree. The author identifies the curved checkerboard sphere as an Inception brand element. Retained linked sources only."
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "甶丶 · Pixiv 72492206",
+          "url": "https://www.pixiv.net/users/72492206"
+        },
+        {
+          "role": "official-product",
+          "title": "Inception · Mercury",
+          "url": "https://www.inceptionlabs.ai/"
+        },
+        {
+          "role": "artwork-terms",
+          "title": "CC BY-NC-SA 4.0",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md"
+        },
+        {
+          "role": "creator-file",
+          "title": "mercury a 中.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/mercury/01_%E7%AB%8B%E7%BB%98/mercury%20a%20%E4%B8%AD.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "mercury b 中.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/mercury/01_%E7%AB%8B%E7%BB%98/mercury%20b%20%E4%B8%AD.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "mercury 三视图 奇幻.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/mercury/02_%E4%B8%89%E8%A7%86%E5%9B%BE/mercury%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E5%A5%87%E5%B9%BB.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "mercury 三视图 科技.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/mercury/02_%E4%B8%89%E8%A7%86%E5%9B%BE/mercury%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E6%8A%80.png"
+        }
+      ]
     }
   ],
   "interactiveStarEvidence": {
