@@ -10,6 +10,8 @@
 
 - 新增 Nano Banana 娘双造型的两张立绘和两张三视图。MiMo 增补奇幻立绘和圆头像，Codex 增补科技侧三档对比图。 [Nano Banana](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-nano-banana/) · [MiMo](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-mimo/) · [Codex](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-codex-mechanical-dragon/)
 
+- WorkBuddy 娘的素材包现在包含两张标准立绘、两张三视图和两张 Q 版。两张头像保留作者原件链接。 [WorkBuddy 娘](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-workbuddy-dual-forms/) · [来源与文件哈希](../content/research/2026-12-14/fuh-workbuddy-chibi-and-avatar-review.json)
+
 - [鲸鱼娘 · ZipZipPipe 双立绘](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-deepseek/) · 提起裙摆和手持清单的两张立绘，来自《AI娘化》第 1、2 张。上善无形原设，ZipZipPipe 二次设计。 [原件包](https://selinlee.github.io/ai-moe-atlas/packs/zipzippipe-deepseek.zip) · 保留两张原始 JPEG 和两位作者的署名。两张图采用 CC BY-NC-SA 4.0。使用范围不延伸至其他角色、视频或配乐。
 
 - 核对《一些更新》的 10 张立绘与 B 站原帖，补充图集页码和出处。两平台文件分别留存哈希，仅链接原作。 [图集对照](../content/research/2026-12-13/zipzippipe-updates-ten-paired-portraits.json)

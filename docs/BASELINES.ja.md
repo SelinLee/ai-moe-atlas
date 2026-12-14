@@ -10,6 +10,8 @@
 
 - Nano Banana 娘の立ち絵2点と三面図2点を追加しました。MiMo は幻想版の立ち絵と丸型アイコン、Codex はテクノロジー版の三段階比較図を補足しました。 [Nano Banana](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-nano-banana/) · [MiMo](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-mimo/) · [Codex](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-codex-mechanical-dragon/)
 
+- WorkBuddy 娘の素材集に標準立ち絵、三面図、ちびキャラを各2点収録。アイコン2点は作者の原画にリンクしています。 [WorkBuddy 娘](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-workbuddy-dual-forms/) · [出典とファイルのハッシュ](../content/research/2026-12-14/fuh-workbuddy-chibi-and-avatar-review.json)
+
 - [クジラ娘 · ZipZipPipe の立ち絵2点](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-deepseek/) · 「AI娘化」の1・2枚目に登場する、裾を持つ姿とチェックリストを持つ姿。原案は上善无形、二次デザインは ZipZipPipe。 [原本のセット](https://selinlee.github.io/ai-moe-atlas/packs/zipzippipe-deepseek.zip) · 元の JPEG 2点と両作者のクレジットを収録。この2点は CC BY-NC-SA 4.0 で、ほかのキャラクターや動画、楽曲は対象外です。
 
 - 「一些更新」の立ち絵10点を Bilibili の元投稿と照合し、掲載順と出典を追加。両サイトのハッシュを個別に記録し、原作へのリンクのみ掲載しています。 [掲載順と出典](../content/research/2026-12-13/zipzippipe-updates-ten-paired-portraits.json)

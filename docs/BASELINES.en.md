@@ -10,6 +10,8 @@ Collect one existing, traceable image that can be displayed for each AI before e
 
 - Added two Nano Banana portraits and their turnarounds. MiMo gained a fantasy portrait and a round avatar. Codex gained the technology outfit’s three-size comparison sheet. [Nano Banana](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-nano-banana/) · [MiMo](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-mimo/) · [Codex](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-codex-mechanical-dragon/)
 
+- The WorkBuddy Girl pack now includes two standard portraits, two turnarounds and two chibi drawings. Both avatars link to the artist’s original files. [WorkBuddy Girl](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-workbuddy-dual-forms/) · [Source and file hashes](../content/research/2026-12-14/fuh-workbuddy-chibi-and-avatar-review.json)
+
 - [Whale Girl · Two portraits by ZipZipPipe](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-deepseek/) · From pages 1 and 2 of AI娘化. Whale Girl holds her skirt in one portrait and a checklist in the other. Original design by 上善无形, adapted by ZipZipPipe. [Original files](https://selinlee.github.io/ai-moe-atlas/packs/zipzippipe-deepseek.zip) · Both original JPEGs retain the full attribution chain under CC BY-NC-SA 4.0. This review excludes other characters, video and music.
 
 - Ten portraits in Some Updates are now linked to the corresponding Bilibili posts. We recorded separate hashes for the two platforms and kept the artwork link-only. [Page matches](../content/research/2026-12-13/zipzippipe-updates-ten-paired-portraits.json)

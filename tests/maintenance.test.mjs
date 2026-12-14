@@ -40,11 +40,22 @@ for (const id of [
     assert.equal(manifest.source.rights.commercial, false);
     const review = (await json('content/reviews/artwork-uses.json')).find(r => r.characterId === id);
     assert.deepEqual(review.uses.featured.conditions, manifest.source.rights.terms);
-    assert.deepEqual(spec.files.map(o => o.id), ['fantasy-portrait','tech-portrait','fantasy-turnaround','tech-turnaround']);
+    const expected = ['fantasy-portrait','tech-portrait','fantasy-turnaround','tech-turnaround'];
+    const reviewed = [...report.files];
+    if (id === 'fuh-workbuddy-dual-forms') {
+      const chibiProof = spec.evidenceSnapshots.find(s => s.evidencePath?.endsWith('fuh-workbuddy-chibi-and-avatar-review.json'));
+      const chibiBytes = await read(chibiProof.evidencePath);
+      assert.equal(hash(chibiBytes), chibiProof.sha256);
+      const chibi = JSON.parse(chibiBytes);
+      assert.equal(hash(await read(chibi.priorComparison.path)), chibi.priorComparison.sha256);
+      expected.push('fantasy-chibi', 'tech-chibi');
+      reviewed.push(...chibi.files.filter(file => file.disposition === 'collected-original'));
+    }
+    assert.deepEqual(spec.files.map(o => o.id), expected);
     const folder = spec.evidenceFiles[0].slice(0, -'设定.md'.length);
     for (const file of spec.files) {
       const original = await zip.file(file.id + '/original.png').async('nodebuffer');
-      const observed = report.files.find(o => o.path === file.path);
+      const observed = reviewed.find(o => o.path === file.path);
       assert.ok(file.path.startsWith(folder));
       assert.ok(declaration.includes('`' + file.path.slice(folder.length) + '`'));
       assert.equal(observed.commit, spec.revision);
@@ -233,7 +244,7 @@ test('the standard Gemma and WorkBuddy portraits match the forms chosen for thei
     const spec = await json('content/sources/' + id + '.json');
     const roster = await json(spec.evidenceSnapshots.find(v => v.evidencePath).evidencePath);
     const names = ['a 中', 'b 中', '三视图 奇幻', '三视图 科技'];
-    assert.deepEqual(spec.files.map(v => v.path.split('/').at(-1)), names.map(n => folder + ' ' + n + '.png'));
+    assert.deepEqual(spec.files.slice(0, names.length).map(v => v.path.split('/').at(-1)), names.map(n => folder + ' ' + n + '.png'));
     assert.equal(roster.author.url, c.authorUrl);
     if (folder === 'workbuddy') {
       const comparison = await read(roster.comparison.pixiv.path);

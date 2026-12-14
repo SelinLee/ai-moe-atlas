@@ -10,9 +10,10 @@ Revision: f4bd62201399ff9817554134c397e7df84e7eb1f
 
 ## 使用条件 / Terms / 利用条件
 CC-BY-NC-SA-4.0
-这四张 PNG 由 @甶丶（Pixiv 72492206）以 CC BY-NC-SA 4.0 发布，仅供非商业使用。请保留作者署名、水印、仓库与许可链接，注明改动，改编作品以相同许可共享。本站仅等比缩放、留边和转换格式。WorkBuddy 的图标和名称涉及的权利须另行核对。
-These four PNGs by @甶丶 (Pixiv 72492206) are available for noncommercial use under CC BY-NC-SA 4.0. Retain the credit, watermark, repository and license links. Indicate changes and share adaptations under the same license. The atlas only resizes, pads and converts formats. Check rights to WorkBuddy product marks and names separately.
-@甶丶（Pixiv 72492206）が CC BY-NC-SA 4.0 で公開した PNG 4点です。非営利利用に限り、作者名・透かし・リポジトリとライセンスへのリンクを保持してください。変更を明記し、改変作品は同じ条件で共有してください。図鑑では等比縮小、余白の追加、形式変換のみ行いました。WorkBuddy のロゴや名称の利用条件は別途ご確認ください。
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+甶丶（Pixiv 72492206）以 CC BY-NC-SA 4.0 发布本包图稿。请按非商业条件保留水印、作者署名、固定版出处和许可链接。改编须注明改动，并沿用相同许可。图鉴仅等比缩放、留边及转换格式。WorkBuddy 名称和标记的使用条件另行核对。
+甶丶 (Pixiv 72492206) releases these drawings under CC BY-NC-SA 4.0. For noncommercial use, keep the watermark, artist credit, pinned publication and license link. Indicate changes and share adaptations under the same license. The atlas scales proportionally, pads and converts formats. Check the terms for WorkBuddy names and marks separately.
+甶丶（Pixiv 72492206）が画像を CC BY-NC-SA 4.0 で公開。非営利で使用し、透かし、作者名、固定版の出典とライセンスへのリンクを保持してください。変更を明記し、改変は同じライセンスで共有。図鑑での処理は等比リサイズ、余白追加、形式変換のみです。WorkBuddy の名称やマークの利用条件は別途ご確認ください。
 Read the original terms and notices in evidence/; Bilibili sources include the creator’s permission statement and license link.
 
 ## 加工 / Processing / 加工内容

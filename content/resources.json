@@ -89176,6 +89176,11 @@
           "role": "official-product",
           "title": "MiniMax",
           "url": "https://www.minimax.io/"
+        },
+        {
+          "role": "creator-gallery",
+          "title": "MiniMax · 06_表情包 · 9 PNG",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/tree/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/minimax/06_%E8%A1%A8%E6%83%85%E5%8C%85"
         }
       ],
       "usage": "source-only",
@@ -221493,6 +221498,116 @@
           "role": "creator-file",
           "title": "mercury 三视图 科技.png",
           "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/mercury/02_%E4%B8%89%E8%A7%86%E5%9B%BE/mercury%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E6%8A%80.png"
+        }
+      ]
+    },
+    {
+      "id": "fuh-minimax-chat-stickers",
+      "category": "sources",
+      "title": {
+        "zh": "MiniMax 娘 · 甶丶的 9 张群聊表情",
+        "en": "MiniMax Girl · 9 Chat Stickers by 甶丶",
+        "ja": "MiniMax 娘 · 甶丶のチャット用スタンプ9点"
+      },
+      "publisher": "甶丶",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/README.md",
+      "summary": {
+        "zh": "从 Q 版加载中、疑惑到震惊，甶丶的群聊图集包含九张独立 PNG，可逐张打开作者原件。",
+        "en": "Nine original PNGs by 甶丶, including a loading chibi, a puzzled face and a surprised reaction. Open each file at the artist’s source.",
+        "ja": "読み込み中のちびキャラ、困惑や驚きなど、甶丶による全9点のPNGを作者の公開先で1枚ずつ閲覧できます。"
+      },
+      "rights": {
+        "zh": "作者将主库原画按 CC BY-NC-SA 4.0 公开。请保留作者署名与许可链接。MiniMax 波形标志涉及的使用条件另行核对。本条提供固定版原件链接。",
+        "en": "The artist publishes the main collection under CC BY-NC-SA 4.0. Keep the artist credit and license link. The MiniMax waveform has separate terms to check. The atlas links to the pinned originals.",
+        "ja": "作者はメインコレクションを CC BY-NC-SA 4.0 で公開。作者名とライセンスへのリンクを保持してください。MiniMax の波形マークの利用条件は別途確認が必要です。図鑑からは固定版の原画にリンクします。"
+      },
+      "evidence": {
+        "path": "content/research/2026-12-14/fuh-minimax-chat-stickers.json",
+        "sha256": "d9d4cd292ca96b735507bd18c9259ab30d64c06c21228f544bc5c2b311b7b293",
+        "kind": "browser-metadata-extract"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-14",
+      "publicationDate": "2026-12-03",
+      "publicationDateBasis": "creator-changelog",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-14T11:22:55.549Z",
+        "scope": "Nine files in the creator’s MiniMax chat sticker folder, identified in the repository README and v1.17.1 changelog. Each pinned PNG was checked against the Git tree and SHA-256. The set uses the MiniMax waveform motif described in the character settings. The atlas links to the creator’s files."
+      },
+      "relations": [
+        {
+          "role": "creator-gallery",
+          "title": "MiniMax · 06_表情包 · 9 PNG",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/tree/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/minimax/06_%E8%A1%A8%E6%83%85%E5%8C%85"
+        },
+        {
+          "role": "creator-profile",
+          "title": "甶丶 · Pixiv 72492206",
+          "url": "https://www.pixiv.net/users/72492206"
+        },
+        {
+          "role": "creator-publication",
+          "title": "MiniMax · v1.17.1 · 2026-12-03",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/CHANGELOG.md#v1171--2026-12-03"
+        },
+        {
+          "role": "artwork-terms",
+          "title": "CC BY-NC-SA 4.0",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md"
+        },
+        {
+          "role": "character-settings",
+          "title": "MiniMax · 甶丶",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/minimax/%E8%AE%BE%E5%AE%9A.md"
+        },
+        {
+          "role": "creator-file",
+          "title": "01_MiniMax娘_国模要起飞了_五人版.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/minimax/06_%E8%A1%A8%E6%83%85%E5%8C%85/01_MiniMax%E5%A8%98_%E5%9B%BD%E6%A8%A1%E8%A6%81%E8%B5%B7%E9%A3%9E%E4%BA%86_%E4%BA%94%E4%BA%BA%E7%89%88.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "02_MiniMax娘_Q版加载中.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/minimax/06_%E8%A1%A8%E6%83%85%E5%8C%85/02_MiniMax%E5%A8%98_Q%E7%89%88%E5%8A%A0%E8%BD%BD%E4%B8%AD.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "03_MiniMax娘_闫俊杰是个内行.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/minimax/06_%E8%A1%A8%E6%83%85%E5%8C%85/03_MiniMax%E5%A8%98_%E9%97%AB%E4%BF%8A%E6%9D%B0%E6%98%AF%E4%B8%AA%E5%86%85%E8%A1%8C.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "04_MiniMax娘_牢外典狱长.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/minimax/06_%E8%A1%A8%E6%83%85%E5%8C%85/04_MiniMax%E5%A8%98_%E7%89%A2%E5%A4%96%E5%85%B8%E7%8B%B1%E9%95%BF.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "05_MiniMax娘_呆滞问号.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/minimax/06_%E8%A1%A8%E6%83%85%E5%8C%85/05_MiniMax%E5%A8%98_%E5%91%86%E6%BB%9E%E9%97%AE%E5%8F%B7.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "06_MiniMax娘_震惊瞳孔地震.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/minimax/06_%E8%A1%A8%E6%83%85%E5%8C%85/06_MiniMax%E5%A8%98_%E9%9C%87%E6%83%8A%E7%9E%B3%E5%AD%94%E5%9C%B0%E9%9C%87.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "07_MiniMax娘_H3是个内行.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/minimax/06_%E8%A1%A8%E6%83%85%E5%8C%85/07_MiniMax%E5%A8%98_H3%E6%98%AF%E4%B8%AA%E5%86%85%E8%A1%8C.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "08_MiniMax娘_H3是个外行.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/minimax/06_%E8%A1%A8%E6%83%85%E5%8C%85/08_MiniMax%E5%A8%98_H3%E6%98%AF%E4%B8%AA%E5%A4%96%E8%A1%8C.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "09_MiniMax娘_感觉不如小大.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/minimax/06_%E8%A1%A8%E6%83%85%E5%8C%85/09_MiniMax%E5%A8%98_%E6%84%9F%E8%A7%89%E4%B8%8D%E5%A6%82%E5%B0%8F%E5%A4%A7.png"
         }
       ]
     }

@@ -12,7 +12,7 @@
 
 **[🎵 歌曲](#songs)** · [人是猫 · 大肥鱼翻唱](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [我的悲伤是水做的 · 白龙娘重绘](https://www.bilibili.com/video/BV14Cnu64ErL/) · [DeepSeek 与 GPT · 催眠师](https://www.bilibili.com/video/BV1a84G6sEu6/)
 
-**[🗨️ 表情包与反应图](#stickers)** · [雾雪 · 大肥鱼与 GPT 娘表情包原发布](https://www.bilibili.com/video/BV13xnt6QE6s/) · [Gemini 猫娘 · 表情包与无猫耳差分](https://www.bilibili.com/opus/1264669110489317411) · [GPT 娘 · QQ 机器人表情](https://www.bilibili.com/video/BV1PCJy6nEm3/)
+**[🗨️ 表情包与反应图](#stickers)** · [雾雪 · 大肥鱼与 GPT 娘表情包原发布](https://www.bilibili.com/video/BV13xnt6QE6s/) · [Gemini 猫娘 · 表情包与无猫耳差分](https://www.bilibili.com/opus/1264669110489317411) · [MiniMax 娘 · 9 张群聊表情](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/README.md)
 
 **[🧩 可动模型与绑定](#rigs)** · [欧鲸鲸 · Live2D 配布原帖](https://www.bilibili.com/video/BV1djx46iEuH/) · [水原镜 · 蓝色大肥鱼 MMD 模型配布](https://www.aplaybox.com/details/model/j9z4quaACJV1) · [木子恶魔 · 蓝色小肥鱼 VRM 原发布](https://www.aplaybox.com/details/model/ayXkRzVflmnd)
 
@@ -35,6 +35,8 @@ SelinLee 基于社区已有角色形象，用 AI 制作三视图、参考图、�
 <a id="characters"></a>
 
 ### 🎨 角色图鉴
+
+甶丶的 WorkBuddy 娘新增奇幻与科技两张 Q 版原图。素材包包含六张，两个头像可从角色页打开作者原件。 [WorkBuddy 娘](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-workbuddy-dual-forms/) · [来源与文件哈希](../content/research/2026-12-14/fuh-workbuddy-chibi-and-avatar-review.json)
 
 [Gemini酱 · ReiYuki](https://selinlee.github.io/ai-moe-atlas/zh/characters/reiyuki-gemini-chan/) 戴着发光的猫耳耳机，指尖悬着一根 Nano 香蕉。收录 [Pixiv 原作](https://www.pixiv.net/artworks/153130259)中的设定立绘和正侧背三视图，均为白底 PNG。[两张原图与许可记录](https://selinlee.github.io/ai-moe-atlas/packs/reiyuki-gemini-chan.zip) · [CC BY-NC-SA 4.0](https://github.com/SelinLee/ai-moe-atlas/issues/5)
 
@@ -243,6 +245,8 @@ Apple Music 曲目现在可从歌曲条目打开对应单曲或专辑的发行�
 <a id="stickers"></a>
 
 ### 🗨️ 表情包与反应图
+
+甶丶的 MiniMax 娘新增 9 张群聊表情索引。可按张打开固定版本的作者 PNG，页面也附有疑惑表情的原件入口和使用条件。 [MiniMax 娘 · 9 张群聊表情](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#fuh-minimax-chat-stickers) · [来源与文件哈希](../content/research/2026-12-14/fuh-minimax-chat-stickers.json)
 
 看看 ZipZipPipe 的 [20 张鲸鱼娘表情](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#zipzippipe-deepseek-stickers)，或按心情挑选 agy-meme 的 [48 张 Gemini 猫娘无字贴纸](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#agy-meme-gemini-neko)。两套均提供原发布链接。
 

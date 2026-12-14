@@ -451,9 +451,10 @@ async function matchesGithubSourceArtwork(cover, record) {
   const retainedImage=hasRetainedFile(original,[image.rawUrl],cover.sha256,cover.imageGitBlob,true);
   if (artwork) {
     const rosterText=source.artworkRoster?.text;
-    const roster=rosterText?.match(/\[[^\]\n]+\]\(\.\/([\p{L}\p{N}_-]+)\/?\)/u)?.[1] ??
+    const roster=rosterText?.match(/\[[^\]\n]+\]\((?:\.\/)?((?:[\p{L}\p{N}_-]+\/)*[\p{L}\p{N}_-]+)\/\)/u)?.[1] ??
+      rosterText?.match(/\[[^\]\n]+\]\(\.\/([\p{L}\p{N}_-]+)\)/u)?.[1] ??
       rosterText?.match(/`([\p{L}\p{N}_-]+)\/`/u)?.[1];
-    const rosterFolder=roster && new URL(encodeURIComponent(roster)+'/',document.rawUrl).href;
+    const rosterFolder=roster && new URL(roster.split('/').map(encodeURIComponent).join('/')+'/',document.rawUrl).href;
     const parent=document.path.slice(0,document.path.lastIndexOf('/')+1);
     const namedInRoster=!rosterFolder && (source.selectionRole??'creator-file')==='creator-file' &&
       parent && image.path.startsWith(parent) &&

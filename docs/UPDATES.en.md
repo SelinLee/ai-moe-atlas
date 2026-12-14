@@ -12,7 +12,7 @@ This archive groups additions, corrections and source checks by category. See th
 
 **[🎵 Songs](#songs)** · [Humans Are Cats · Fat Fish cover](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [My Sorrow Is Made of Water · White Dragon Girl redraw](https://www.bilibili.com/video/BV14Cnu64ErL/) · [DeepSeek and GPT · Mesmerizer](https://www.bilibili.com/video/BV1a84G6sEu6/)
 
-**[🗨️ Stickers & reaction images](#stickers)** · [雾雪 · original Fat Fish and GPT-girl sticker publication](https://www.bilibili.com/video/BV13xnt6QE6s/) · [Gemini Cat Girl · Reactions and Earless Variants](https://www.bilibili.com/opus/1264669110489317411) · [GPT Girl · QQ Bot Stickers](https://www.bilibili.com/video/BV1PCJy6nEm3/)
+**[🗨️ Stickers & reaction images](#stickers)** · [雾雪 · original Fat Fish and GPT-girl sticker publication](https://www.bilibili.com/video/BV13xnt6QE6s/) · [Gemini Cat Girl · Reactions and Earless Variants](https://www.bilibili.com/opus/1264669110489317411) · [MiniMax Girl · 9 chat stickers](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/README.md)
 
 **[🧩 Rigged models](#rigs)** · [Oujingjing · Live2D original release](https://www.bilibili.com/video/BV1djx46iEuH/) · [水原镜 · Blue Fat Fish MMD distribution](https://www.aplaybox.com/details/model/j9z4quaACJV1) · [木子恶魔 · Blue Fat Fish VRM original release](https://www.aplaybox.com/details/model/ayXkRzVflmnd)
 
@@ -35,6 +35,8 @@ SelinLee used AI to make turnarounds, character sheets, doodle avatars and emote
 <a id="characters"></a>
 
 ### 🎨 Character atlas
+
+Added original chibi drawings of both WorkBuddy Girl designs by 甶丶. The pack now has six files, and the character page links to both avatars at the artist’s source. [WorkBuddy Girl](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-workbuddy-dual-forms/) · [Source and file hashes](../content/research/2026-12-14/fuh-workbuddy-chibi-and-avatar-review.json)
 
 [Gemini-chan by ReiYuki](https://selinlee.github.io/ai-moe-atlas/en/characters/reiyuki-gemini-chan/) wears glowing cat-ear headphones and projects a Nano banana above her fingertip. Both PNGs from [Pixiv](https://www.pixiv.net/artworks/153130259) have white backgrounds. [Portrait, turnaround and credits](https://selinlee.github.io/ai-moe-atlas/packs/reiyuki-gemini-chan.zip) · [CC BY-NC-SA 4.0](https://github.com/SelinLee/ai-moe-atlas/issues/5)
 
@@ -243,6 +245,8 @@ Eleven tracks join the directory, including Fat Fish’s You There?, Claude Girl
 <a id="stickers"></a>
 
 ### 🗨️ Stickers & reaction images
+
+Indexed nine MiniMax Girl chat stickers by 甶丶. Open each pinned PNG at the source, including the puzzled-face preview. Usage terms are on the entry. [MiniMax Girl · 9 chat stickers](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#fuh-minimax-chat-stickers) · [Source and file hashes](../content/research/2026-12-14/fuh-minimax-chat-stickers.json)
 
 Browse [20 Whale Girl reactions by ZipZipPipe](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#zipzippipe-deepseek-stickers) or pick from [48 wordless Gemini Cat Girl stickers in agy-meme](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#agy-meme-gemini-neko). Both entries link to the original releases.
 

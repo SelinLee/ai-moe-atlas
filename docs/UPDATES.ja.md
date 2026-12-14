@@ -12,7 +12,7 @@
 
 **[🎵 楽曲](#songs)** · [人は猫 · 大肥魚カバー](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [我的悲伤是水做的 · 白竜娘の描き直し](https://www.bilibili.com/video/BV14Cnu64ErL/) · [DeepSeek と GPT · メズマライザー](https://www.bilibili.com/video/BV1a84G6sEu6/)
 
-**[🗨️ スタンプとリアクション画像](#stickers)** · [雾雪 · 大きな魚と GPT 娘スタンプの作者投稿](https://www.bilibili.com/video/BV13xnt6QE6s/) · [Gemini 猫娘 · 表情スタンプと猫耳なし差分](https://www.bilibili.com/opus/1264669110489317411) · [GPT 娘 · QQ ボット用スタンプ](https://www.bilibili.com/video/BV1PCJy6nEm3/)
+**[🗨️ スタンプとリアクション画像](#stickers)** · [雾雪 · 大きな魚と GPT 娘スタンプの作者投稿](https://www.bilibili.com/video/BV13xnt6QE6s/) · [Gemini 猫娘 · 表情スタンプと猫耳なし差分](https://www.bilibili.com/opus/1264669110489317411) · [MiniMax 娘 · スタンプ9点](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/README.md)
 
 **[🧩 可動モデルとリギング](#rigs)** · [欧鲸鲸 · Live2D 作者配布](https://www.bilibili.com/video/BV1djx46iEuH/) · [水原镜 · 青い大きな魚 MMD モデル配布](https://www.aplaybox.com/details/model/j9z4quaACJV1) · [木子悪魔 · 青い小さな魚 VRM の作者公開ページ](https://www.aplaybox.com/details/model/ayXkRzVflmnd)
 
@@ -35,6 +35,8 @@ SelinLee がコミュニティのキャラクターを基に、AI で三面図�
 <a id="characters"></a>
 
 ### 🎨 キャラクター図鑑
+
+甶丶の WorkBuddy 娘に幻想版とテクノロジー版のちびキャラ原画を追加。素材集は計6点です。アイコン2点はキャラクターページから作者の原画を開けます。 [WorkBuddy 娘](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-workbuddy-dual-forms/) · [出典とファイルのハッシュ](../content/research/2026-12-14/fuh-workbuddy-chibi-and-avatar-review.json)
 
 [Geminiちゃん · ReiYuki](https://selinlee.github.io/ai-moe-atlas/ja/characters/reiyuki-gemini-chan/) は光る猫耳ヘッドホンをつけ、指先に Nano バナナを浮かべます。[Pixiv の原作](https://www.pixiv.net/artworks/153130259)から白背景の設定画と三面図を PNG で収録しました。[原画2点と利用条件](https://selinlee.github.io/ai-moe-atlas/packs/reiyuki-gemini-chan.zip) · [CC BY-NC-SA 4.0](https://github.com/SelinLee/ai-moe-atlas/issues/5)
 
@@ -243,6 +245,8 @@ Kimi 娘のオリジナルロック MV を追加。「雨愛」のクジラ版�
 <a id="stickers"></a>
 
 ### 🗨️ スタンプとリアクション画像
+
+甶丶の MiniMax 娘のチャット用スタンプ9点を追加。困惑顔のプレビューや各PNGを作者の固定版で開けます。利用条件も掲載しました。 [MiniMax 娘 · スタンプ9点](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#fuh-minimax-chat-stickers) · [出典とファイルのハッシュ](../content/research/2026-12-14/fuh-minimax-chat-stickers.json)
 
 ZipZipPipe の[クジラ娘の表情集20枚](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#zipzippipe-deepseek-stickers)と、agy-meme の[Gemini 猫娘の文字なしスタンプ48枚](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#agy-meme-gemini-neko)を掲載。どちらも原公開先へリンクしています。
 
