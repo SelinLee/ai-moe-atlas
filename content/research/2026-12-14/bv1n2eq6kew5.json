@@ -1,0 +1,33 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1N2eq6KEw5/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-14T10:19:00.410Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1N2eq6KEw5",
+  "sourceSha256": "2b646e780b93119523279cdc5efc20718110d27327aaf27b02a46de8b5a02f2a",
+  "descriptionSha256": "37999c9edd3934d1d7e3e8f9061e22a5b0f60996929a81ca960829b8f49de0d8",
+  "metadata": {
+    "bvid": "BV1N2eq6KEw5",
+    "title": "醒了就吃【bilibilionly同人扶持计划】",
+    "owner": {
+      "mid": 349219002,
+      "name": "魿秋",
+      "face": "https://i0.hdslb.com/bfs/face/069153e9a0b5e9492efdddc0723ac3919f3305d9.jpg"
+    },
+    "pubdate": 1789893887,
+    "duration": 47
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/425658931d782add00b0cea1fc5ffbc99057cd41.jpg",
+    "observedAt": "2026-12-14T10:19:05.029Z",
+    "httpStatus": 200,
+    "width": 1440,
+    "height": 810,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 111246,
+    "sha256": "e1fe5bb2e025ba3f67584aa0c91aa0ef5619a02e2da6621ec2b9ff88757f98c6"
+  },
+  "scope": "Official video metadata, uploader and linked cover verified. Attribution follows the upload description and linked sources."
+}

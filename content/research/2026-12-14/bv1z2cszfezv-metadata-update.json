@@ -1,0 +1,64 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Z2CszFEZv/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-14T10:23:32.601Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Z2CszFEZv",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1Z2CszFEZv",
+    "title": "谁家书桌养了9只AI娘啊！一摇糖罐全员抢疯，大肥鱼直接原形毕露？",
+    "owner": {
+      "mid": 2613717,
+      "name": "大白42号",
+      "face": "https://i0.hdslb.com/bfs/face/f94cc471f8010c2e790e7b02093c4ffa47f1f243.jpg"
+    },
+    "pubdate": 1796978421,
+    "duration": 30
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T09:01:14.857Z",
+    "httpStatus": 200,
+    "htmlSha256": "b2dbf7142c96c480fb04237b262008f13b10f14000edb284cd3c58c4c183a8f6",
+    "indexedTitle": "在书桌上养了9只Q版AI娘！摇一下糖罐全员冲出来抢糖，大肥鱼怎么真变成一条鱼了？！",
+    "indexedPublisher": "大白42号"
+  },
+  "sourceSha256": "bf8760f9622007c67db6cf7e32c2d812268159f30d103dad6396a7380e08a037",
+  "descriptionSha256": "91ddca4c15f43bd69a8c4d3abf2cb778d5a5df2b416cbae9b6b4fb60933e96c1",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/71173c6093b43274999c0c2ac01a785bd8e6d6b7.jpg",
+    "observedAt": "2026-12-11T09:04:09.519Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 203460,
+    "sha256": "a18c9d924d0e706b17fb47cb2f57fcbe50a58ef300ef40767652126b29fd21e5"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload.",
+  "previousEvidence": {
+    "path": "content/research/2026-12-11/bv1z2cszfezv.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "841f0af0965873bb5747a11ee097f1d11ad74004dfd111b3cdc02e2c267b3b3b"
+  },
+  "currentCover": {
+    "url": "https://i0.hdslb.com/bfs/archive/602d45b2c435aa416f9f23f810ce3082da2d6d06.jpg",
+    "observedAt": "2026-12-14T10:23:34.646Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 551680,
+    "sha256": "51eb3075ff3f4076bbc2afbc26ca7e6409fddb1a2da27427197e5f339761871f"
+  },
+  "priorIdentity": {
+    "title": "在书桌上养了9只Q版AI娘！摇一下糖罐全员冲出来抢糖，大肥鱼怎么真变成一条鱼了？！",
+    "publisher": "大白42号",
+    "bvid": "BV1Z2CszFEZv",
+    "publisherId": 2613717,
+    "pubdate": 1796978421
+  }
+}

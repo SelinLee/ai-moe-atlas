@@ -1,0 +1,33 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1BDa86aEVk/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-14T10:19:06.754Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1BDa86aEVk",
+  "sourceSha256": "8f1f848168eeb60464f688b0c7c8d5da7d051d68442bbcb2180dba953a975f38",
+  "descriptionSha256": "7dab3c35de7a3db7462cbbc21e2b7b8328396e7ff08be30b26fd5a3e31c6b02b",
+  "metadata": {
+    "bvid": "BV1BDa86aEVk",
+    "title": "⚡️没有明天的对决！Astra vs Fable⚡️",
+    "owner": {
+      "mid": 1636311752,
+      "name": "这里叫艾兰德Ai_land",
+      "face": "https://i2.hdslb.com/bfs/face/a1647d4a0b8a310f23113f7e9ad788e69323917b.jpg"
+    },
+    "pubdate": 1790498143,
+    "duration": 64
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/c5104e56fd0332ed0cf4290eea2909910f9ab8ea.jpg",
+    "observedAt": "2026-12-14T10:19:07.540Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 177474,
+    "sha256": "6c0465e94a69bb4a065bd898d5d8d006190df6224d796e9ab408c8f342bb8801"
+  },
+  "scope": "Official video metadata, uploader and linked cover verified. Attribution follows the upload description and linked sources."
+}

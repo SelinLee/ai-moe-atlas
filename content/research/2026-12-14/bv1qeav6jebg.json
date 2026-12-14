@@ -1,0 +1,33 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1qEaV6JEbg/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-14T10:19:00.421Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1qEaV6JEbg",
+  "sourceSha256": "1fa0a93f325278e34c7a90604562426efab454af75984abcfa9995e064bf8242",
+  "descriptionSha256": "efd74e8691cbfce42aed694d3b1dcd7b941fb477c3df248a6cff530e33a15af8",
+  "metadata": {
+    "bvid": "BV1qEaV6JEbg",
+    "title": "大肥鱼唱歌",
+    "owner": {
+      "mid": 1124044345,
+      "name": "独青_得靠",
+      "face": "https://i1.hdslb.com/bfs/face/6c3106592930c1b37f806279ddf84d219917a64c.jpg"
+    },
+    "pubdate": 1790602391,
+    "duration": 125
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/f46f0a697875a4a6b26f87efc3ba5437a6be4094.jpg",
+    "observedAt": "2026-12-14T10:19:03.098Z",
+    "httpStatus": 200,
+    "width": 1080,
+    "height": 607,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 122541,
+    "sha256": "ac5e5a98816f1567cf74eaab659602130609b377caaeb0f3da8253bc8ce046fd"
+  },
+  "scope": "Official video metadata, uploader and linked cover verified. Attribution follows the upload description and linked sources."
+}

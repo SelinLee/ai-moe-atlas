@@ -1,0 +1,70 @@
+{
+  "url": "https://www.bilibili.com/video/BV1WECxzMEvE/",
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-14T10:23:30.143Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1WECxzMEvE",
+  "httpStatus": 200,
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1WECxzMEvE",
+    "title": "大肥鱼开串了？捕风捉鱼！",
+    "owner": {
+      "mid": 2015579,
+      "name": "樱华辉月",
+      "face": "https://i2.hdslb.com/bfs/face/db172d40d7b05253df3273f5d52fe29035cecbd9.jpg"
+    },
+    "pubdate": 1796979600,
+    "duration": 341
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-11T09:01:14.857Z",
+    "httpStatus": 200,
+    "htmlSha256": "b2dbf7142c96c480fb04237b262008f13b10f14000edb284cd3c58c4c183a8f6",
+    "indexedTitle": "大肥鱼开播了？捕风捉鱼！",
+    "indexedPublisher": "樱华辉月"
+  },
+  "sourceSha256": "767b565f37695b0d6b561c766a9bb27564989a57ba1fcff566488f02087d4e85",
+  "descriptionSha256": "1915cc756f2743a06fa3ed545443c904da3f1169bfbe83d5e60a855c7cb22f7d",
+  "mentionsInUploadDescription": [
+    {
+      "publisherId": 4168597,
+      "name": "ZipZipPipe"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/74100429f433063958069598aa67a848da5d9e39.jpg",
+    "observedAt": "2026-12-11T09:04:02.900Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 172527,
+    "sha256": "4bdb56a5d46e218dcb1332d0ade6854145ba47a9013e55e5823809ab8d14d0bf"
+  },
+  "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload.",
+  "previousEvidence": {
+    "path": "content/research/2026-12-11/bv1wecxzmeve.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "72b64d277eb76608e6600baf0abfaf90e99c8965c9ac08a94c9be32c475ff850"
+  },
+  "currentCover": {
+    "url": "https://i1.hdslb.com/bfs/archive/67bedf76717a8c3a5247a60f68f250abc6609821.jpg",
+    "observedAt": "2026-12-14T10:23:30.488Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 195482,
+    "sha256": "9143fbddadf0e7f5e70094d16fc54839751d44ed49f07e301f26a8d8a250811b"
+  },
+  "priorIdentity": {
+    "title": "大肥鱼开播了？捕风捉鱼！",
+    "publisher": "樱华辉月",
+    "bvid": "BV1WECxzMEvE",
+    "publisherId": 2015579,
+    "pubdate": 1796979600
+  }
+}

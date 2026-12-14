@@ -1,0 +1,33 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1xSa76yEqZ/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-14T10:19:06.768Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1xSa76yEqZ",
+  "sourceSha256": "a1c55d5e20595d8fe6d11d102791c2a356e4713db3a0e067d851c366abfc8049",
+  "descriptionSha256": "7e9b10f2b8230b858f0d5b4c44f6c451222fc5b339ce8ffe42f3306b062946f9",
+  "metadata": {
+    "bvid": "BV1xSa76yEqZ",
+    "title": "九个ai想炸死对方，谁能活到最后？｜AI 算法对抗大赛 第 2 集 · 炸弹人",
+    "owner": {
+      "mid": 3747560994900534,
+      "name": "喵了个猫了个咪了个猫",
+      "face": "https://i0.hdslb.com/bfs/face/fa1f9b2694463ce0be1c522b0124ae9588250c5e.jpg"
+    },
+    "pubdate": 1790656441,
+    "duration": 2158
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/e9c747aa73429c3a6ff1787630ee9023c7b75986.jpg",
+    "observedAt": "2026-12-14T10:19:08.492Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 744782,
+    "sha256": "5241784b507e40775f6c90f96c63a1931d1c608c823e4ca66ccc539207964b65"
+  },
+  "scope": "Official video metadata, uploader and linked cover verified. Attribution follows the upload description and linked sources."
+}
