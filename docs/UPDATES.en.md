@@ -264,6 +264,8 @@ Eleven tracks join the directory, including Fat Fish’s You There?, Claude Girl
 
 ### 🗨️ Stickers & reaction images
 
+Added the 18 Hooded Gemini gallery pages and verified 17 image hashes. The remaining file returned bytes that differed from its declared hash. The anonymous submission credits 古明四季 for the original design. Reuse terms are pending. The six takeoff GIFs by 洛月凝泠音 now have a link to the publisher’s animated example. [兜帽基米](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#hooded-gemini-archive-sticker-series) · [洛月凝泠音](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#luoyue-six-ai-girls-flight-stickers)
+
 Added the creator’s nine-panel Miemie (Meta Muse) cover and individual sticker files. Each 418 × 418 file matches its tile pixel for pixel. The publisher licenses the images under CC BY 4.0 with credit to “MK-21 and Miemie (Muse)”. [Sticker sheet and individual files](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#mk21-muse-miemie-chat-stickers) · [Evidence](../content/research/2026-12-15/mk21-muse-miemie-chat-stickers.json)
 
 Added six looping 512 × 512, 60-frame GIFs that 洛月凝泠音 posted in the original video comments. The creator invites saving them for chat reactions. Open the original GIFs from the entry. [Six Flying AI Girls sticker GIFs](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#luoyue-six-ai-girls-flight-stickers) · [Creator comment, file hashes and permitted use](../content/research/2026-12-15/luoyue-six-ai-girls-flight-stickers.json)
@@ -526,6 +528,8 @@ Two serials expanded · [冬冰 · AI Relay Station Apartment (23 episodes)](htt
 
 ### 🐾 Pets & interactive projects
 
+Added individual Agent Stage motion links for all ten characters. Each 60-frame WebP was checked against the matching member of the creator’s pinned ZIP. [Agent Stage](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#agent-stage-motion-board) · [Verification](../content/research/2026-12-15/agent-stage-ten-pinned-animated-webps.json)
+
 Added the Android project AiPet with its publisher’s campfire screenshot. The app contains a rigged Cubism whale girl model whose original rigger still needs tracing. The MIT code license and the separate third-party artwork and model terms are linked. [Project and screenshot](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#mrxyu1453-ai-pet) · [Evidence](../content/research/2026-12-15/mrxyu1453-ai-pet-screenshot.json)
 
 Checked DSH Plugin Pet v3.0.0 for DeepSeek Harness 0.3.0-rc.1 and later. The creator directs 0.2.x users to v2.0.0. DeskPet now links its Ibera example bundle. The 1536 × 1872 WebP and manifest were verified, and the artwork terms are under review. [DSH Plugin Pet v3.0.0](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#c-ling-dsh-plugin-pet) · [DeskPet · Ibera](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#ikentrock-deskpet-cross-platform) · [Ibera archive review](../content/research/2026-12-15/ikentrock-deskpet-ibera-atlas-source.json)
@@ -717,6 +721,8 @@ The LFS hashes for all 106 Whale Girl animations in the pinned seven-character p
 <a id="sources"></a>
 
 ### 📚 Creator works & sources
+
+The two Gemini Pro school uniform submissions contain an identical PNG. A single catalog entry links both submissions and the Blue Fat Fish archive entry. [Qinv · Gemini Pro](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#qinv-gemini-school-uniform-source) · [Verification](../content/research/2026-12-15/qinv-school-uniform-submission-dedup.json)
 
 Added the source for Yumie’s AI personification plush concepts. The author’s post includes eight designs and a published cover. [ゆみえ](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#yumie-personified-ai-plush-concepts)
 

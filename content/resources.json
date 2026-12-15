@@ -48710,9 +48710,9 @@
       "url": "https://github.com/lmy414/ai-girl-stickers/issues/141",
       "publisher": "我已经有杰米奈了",
       "summary": {
-        "zh": "我已经有杰米奈了以本人生成的作品投稿一张 1037 × 1516 校园制服图。",
-        "en": "我已经有杰米奈了 submits a self-generated 1037 × 1516 school-uniform portrait.",
-        "ja": "我已经有杰米奈了 が自ら生成した 1037 × 1516 の制服イラストを投稿。"
+        "zh": "同一张 Gemini Pro 制服插画先后发布在两份投稿。两份 PNG 原件的 SHA-256 完全一致，保留原投稿与后续收录出处。",
+        "en": "Both submissions by the creator contain the same Gemini Pro school uniform illustration. The PNGs have identical SHA-256 values. Links lead to the original submission and later archive listing.",
+        "ja": "作者が同じ Gemini Pro の制服イラストを2回投稿。PNG の SHA-256 が一致するため、元の投稿と後の収録先を掲載。"
       },
       "rights": {
         "zh": "投稿确认授权接收站核实后收录，逐件再利用条款待核。",
@@ -48736,6 +48736,16 @@
           "role": "same-creator-profile",
           "title": "Pixiv · 我已经有杰米奈了",
           "url": "https://www.pixiv.net/users/129846508"
+        },
+        {
+          "role": "creator-resubmission",
+          "title": "Qinv · GitHub #143",
+          "url": "https://github.com/lmy414/ai-girl-stickers/issues/143"
+        },
+        {
+          "role": "secondary-index",
+          "title": "蓝色大肥鱼 · Gemini Pro",
+          "url": "https://xn--pssy23gqgbz2d718b.com/works/gemini-51b2cf40afc1.html"
         }
       ],
       "usage": "source-only",
@@ -48865,14 +48875,14 @@
         "ja": "Agent Stage · 複数アシスタントの舞台ボード"
       },
       "summary": {
-        "zh": "将多个 AI 助手的状态展示在舞台看板上。作者发布的普通版动效压缩包包含 Grok、大肥鱼、豆包等十位角色。",
-        "en": "A stage board showing multiple assistants’ states. The creator’s standard-motion archive covers ten characters, including Grok, DeepSeek and Doubao.",
-        "ja": "複数のアシスタントの状態を舞台上で表示。標準モーションの圧縮ファイルに Grok・DeepSeek・豆包など10体を収録。"
+        "zh": "多个 AI 助手的状态显示在舞台看板上。普通版为十个角色分别提供 60 帧 WebP 循环，已补上每个独立文件。",
+        "en": "A stage view displays the statuses of multiple AI assistants. The standard set offers a separate 60-frame WebP loop for each of ten characters.",
+        "ja": "複数の AI アシスタントの状態をステージに表示。通常版では10キャラクターそれぞれの60フレーム WebP ループへのリンクを掲載。"
       },
       "rights": {
-        "zh": "项目标注 MIT。作者单独允许投稿接收站展示十段 WebP 动效。压缩包及十段动效均已核对哈希。",
-        "en": "The project lists MIT. The creator separately authorizes the receiving archive to display the ten WebP animations. The archive and all ten members were checked by hash.",
-        "ja": "プロジェクトは MIT と記載。作者は投稿先での WebP アニメ10点の展示を個別に許可。圧縮ファイルと10点それぞれのハッシュを照合。"
+        "zh": "作者说明十段动效为本人制作，并允许接收投稿的站点展示。图鉴提供作者固定版原件链接，其他用途按作者条件核对。",
+        "en": "The creator describes the ten animations as self-produced and permits display by the receiving archive. The atlas links the pinned files. Confirm the creator’s terms for other uses.",
+        "ja": "10点の動きは作者が自作し、投稿先での表示を許可。図鑑では作者の固定版へのリンクを掲載。その他の用途は作者の条件を確認してください。"
       },
       "evidence": {
         "path": "content/research/2026-11-22/agent-stage-motion-board.json",
@@ -48899,6 +48909,56 @@
           "role": "pinned-motion-archive",
           "title": "Agent Stage · Ten WebP animations",
           "url": "https://github.com/gaomails2024/agent-stage/blob/1f7ff63f247a577b2006b39cdba137fc129ad222/docs/sticker-submission/agent-stage-normal-stage-motions-10.zip"
+        },
+        {
+          "role": "creator-motion-file",
+          "title": "AutoClaw · 60 frames",
+          "url": "https://github.com/gaomails2024/agent-stage/blob/1f7ff63f247a577b2006b39cdba137fc129ad222/docs/sticker-submission/autoclaw-%E6%AD%A3%E5%B8%B8%E7%89%88%E8%88%9E%E5%8F%B0%E5%8A%A8%E6%95%88.webp"
+        },
+        {
+          "role": "creator-motion-file",
+          "title": "Claude Code · 60 frames",
+          "url": "https://github.com/gaomails2024/agent-stage/blob/1f7ff63f247a577b2006b39cdba137fc129ad222/docs/sticker-submission/claude-code-%E6%AD%A3%E5%B8%B8%E7%89%88%E8%88%9E%E5%8F%B0%E5%8A%A8%E6%95%88.webp"
+        },
+        {
+          "role": "creator-motion-file",
+          "title": "CodeBuddy · 60 frames",
+          "url": "https://github.com/gaomails2024/agent-stage/blob/1f7ff63f247a577b2006b39cdba137fc129ad222/docs/sticker-submission/codebuddy-%E6%AD%A3%E5%B8%B8%E7%89%88%E8%88%9E%E5%8F%B0%E5%8A%A8%E6%95%88.webp"
+        },
+        {
+          "role": "creator-motion-file",
+          "title": "Codex · 60 frames",
+          "url": "https://github.com/gaomails2024/agent-stage/blob/1f7ff63f247a577b2006b39cdba137fc129ad222/docs/sticker-submission/codex-%E6%AD%A3%E5%B8%B8%E7%89%88%E8%88%9E%E5%8F%B0%E5%8A%A8%E6%95%88.webp"
+        },
+        {
+          "role": "creator-motion-file",
+          "title": "Doubao 豆包 · 60 frames",
+          "url": "https://github.com/gaomails2024/agent-stage/blob/1f7ff63f247a577b2006b39cdba137fc129ad222/docs/sticker-submission/doubao-%E6%AD%A3%E5%B8%B8%E7%89%88%E8%88%9E%E5%8F%B0%E5%8A%A8%E6%95%88.webp"
+        },
+        {
+          "role": "creator-motion-file",
+          "title": "DeepSeek 大肥鱼 · 60 frames",
+          "url": "https://github.com/gaomails2024/agent-stage/blob/1f7ff63f247a577b2006b39cdba137fc129ad222/docs/sticker-submission/dsh-%E6%AD%A3%E5%B8%B8%E7%89%88%E8%88%9E%E5%8F%B0%E5%8A%A8%E6%95%88.webp"
+        },
+        {
+          "role": "creator-motion-file",
+          "title": "Grok · 60 frames",
+          "url": "https://github.com/gaomails2024/agent-stage/blob/1f7ff63f247a577b2006b39cdba137fc129ad222/docs/sticker-submission/grok-bot-%E6%AD%A3%E5%B8%B8%E7%89%88%E8%88%9E%E5%8F%B0%E5%8A%A8%E6%95%88.webp"
+        },
+        {
+          "role": "creator-motion-file",
+          "title": "Hermes · 60 frames",
+          "url": "https://github.com/gaomails2024/agent-stage/blob/1f7ff63f247a577b2006b39cdba137fc129ad222/docs/sticker-submission/hermes-%E6%AD%A3%E5%B8%B8%E7%89%88%E8%88%9E%E5%8F%B0%E5%8A%A8%E6%95%88.webp"
+        },
+        {
+          "role": "creator-motion-file",
+          "title": "Marvis · 60 frames",
+          "url": "https://github.com/gaomails2024/agent-stage/blob/1f7ff63f247a577b2006b39cdba137fc129ad222/docs/sticker-submission/marvis-%E6%AD%A3%E5%B8%B8%E7%89%88%E8%88%9E%E5%8F%B0%E5%8A%A8%E6%95%88.webp"
+        },
+        {
+          "role": "creator-motion-file",
+          "title": "WorkBuddy · 60 frames",
+          "url": "https://github.com/gaomails2024/agent-stage/blob/1f7ff63f247a577b2006b39cdba137fc129ad222/docs/sticker-submission/workbuddy-%E6%AD%A3%E5%B8%B8%E7%89%88%E8%88%9E%E5%8F%B0%E5%8A%A8%E6%95%88.webp"
         }
       ],
       "verification": {
@@ -226837,6 +226897,161 @@
           "role": "creator-profile",
           "title": "ゆみえ",
           "url": "https://note.com/yumie1991"
+        }
+      ]
+    },
+    {
+      "id": "hooded-gemini-archive-sticker-series",
+      "category": "sources",
+      "url": "https://xn--pssy23gqgbz2d718b.com/works/gemini202610240001.html",
+      "publisher": "蓝色大肥鱼同人档案",
+      "sourceTitle": "兜帽基米",
+      "title": {
+        "zh": "兜帽基米 · 18 张表情与插画",
+        "en": "Hooded Gemini · 18 Stickers and Illustrations",
+        "ja": "フード姿の Gemini · スタンプとイラスト18点"
+      },
+      "summary": {
+        "zh": "「兜帽基米」专题收录 18 张黑色猫耳连帽衫造型的表情与插画。可打开逐张作品页，投稿说明标注了原形象出处。",
+        "en": "The Hooded Gemini gallery lists 18 stickers and illustrations of the character in a black cat-ear hoodie. Each work has its own page, and the submission credits the original design.",
+        "ja": "黒いネコ耳フード姿の Gemini のスタンプとイラスト18点。作品ごとの公開ページと、投稿で示された原案の出典を掲載。"
+      },
+      "rights": {
+        "zh": "投稿者选择匿名寄稿，蓝色大肥鱼档案标注授权待确认。图鉴提供各张出处，转载与改编请查原作者条件。",
+        "en": "The submission is anonymous and its archive marks the reuse terms as unconfirmed. The atlas links the individual works. Check creator terms before republication or adaptation.",
+        "ja": "匿名投稿で、収録先では利用条件を確認中。図鑑は各作品への出典リンクを掲載し、転載や翻案は作者の条件を確認してください。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-15",
+      "publicationDate": null,
+      "evidence": {
+        "path": "content/research/2026-12-15/hooded-gemini-sticker-series-archive.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "4da7bea267e32b29a824f1ef41c20823e2410d0b95f7cedc4517381ddff63cf4"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-15T12:07:34.484Z",
+        "scope": "The receiving archive lists 18 pages for an anonymous submission. Individual pages and available served artwork were verified. The submission ZIP is linked as historical provenance and the archive-hosted images are tracked as received editions."
+      },
+      "relations": [
+        {
+          "role": "creator-submission",
+          "title": "GitHub #133 · 兜帽基米",
+          "url": "https://github.com/lmy414/ai-girl-stickers/issues/133"
+        },
+        {
+          "role": "archive-publication-comment",
+          "title": "蓝色大肥鱼 · 18 works",
+          "url": "https://github.com/lmy414/ai-girl-stickers/issues/133#issuecomment-6390605488"
+        },
+        {
+          "role": "upstream-design-profile",
+          "title": "古明四季 · Bilibili",
+          "url": "https://space.bilibili.com/116292090"
+        },
+        {
+          "role": "archive-file-source",
+          "title": "Gemini · Submission ZIP",
+          "url": "https://github.com/user-attachments/files/33829687/gemini.zip"
+        },
+        {
+          "role": "archive-rights-status",
+          "title": "蓝色大肥鱼 · 授权说明",
+          "url": "https://xn--pssy23gqgbz2d718b.com/about#license-unknown"
+        },
+        {
+          "role": "archive-sticker-page",
+          "title": "一切正常，先喝口咖啡",
+          "url": "https://xn--pssy23gqgbz2d718b.com/works/gemini202610240001.html"
+        },
+        {
+          "role": "archive-sticker-page",
+          "title": "睡着了，别叫我",
+          "url": "https://xn--pssy23gqgbz2d718b.com/works/gemini202610240002.html"
+        },
+        {
+          "role": "archive-sticker-page",
+          "title": "前排吃瓜，不发表意见",
+          "url": "https://xn--pssy23gqgbz2d718b.com/works/gemini202610240003.html"
+        },
+        {
+          "role": "archive-sticker-page",
+          "title": "兜帽基米·发呆流口水",
+          "url": "https://xn--pssy23gqgbz2d718b.com/works/gemini202610240004.html"
+        },
+        {
+          "role": "archive-sticker-page",
+          "title": "兜帽基米·哇哇大哭",
+          "url": "https://xn--pssy23gqgbz2d718b.com/works/gemini202610240005.html"
+        },
+        {
+          "role": "archive-sticker-page",
+          "title": "兜帽基米·哈气发怒",
+          "url": "https://xn--pssy23gqgbz2d718b.com/works/gemini202610240006.html"
+        },
+        {
+          "role": "archive-sticker-page",
+          "title": "兜帽基米：“好 AI”",
+          "url": "https://xn--pssy23gqgbz2d718b.com/works/gemini202610240007.html"
+        },
+        {
+          "role": "archive-sticker-page",
+          "title": "兜帽基米举喇叭喊话",
+          "url": "https://xn--pssy23gqgbz2d718b.com/works/gemini202610240008.html"
+        },
+        {
+          "role": "archive-sticker-page",
+          "title": "兜帽基米托腮思考",
+          "url": "https://xn--pssy23gqgbz2d718b.com/works/gemini202610240009.html"
+        },
+        {
+          "role": "archive-sticker-page",
+          "title": "兜帽基米朝你扔石头",
+          "url": "https://xn--pssy23gqgbz2d718b.com/works/gemini202610240010.html"
+        },
+        {
+          "role": "archive-sticker-page",
+          "title": "兜帽基米被捏脸",
+          "url": "https://xn--pssy23gqgbz2d718b.com/works/gemini202610240011.html"
+        },
+        {
+          "role": "archive-sticker-page",
+          "title": "兜帽基米被摸摸头",
+          "url": "https://xn--pssy23gqgbz2d718b.com/works/gemini202610240012.html"
+        },
+        {
+          "role": "archive-sticker-page",
+          "title": "阖帽基米剥橘子",
+          "url": "https://xn--pssy23gqgbz2d718b.com/works/gemini202610240013.html"
+        },
+        {
+          "role": "archive-sticker-page",
+          "title": "兜帽基米爱心眼",
+          "url": "https://xn--pssy23gqgbz2d718b.com/works/gemini202610240014.html"
+        },
+        {
+          "role": "archive-sticker-page",
+          "title": "兜帽基米与 DeepSeek 娘共舞",
+          "url": "https://xn--pssy23gqgbz2d718b.com/works/gemini202610240015.html"
+        },
+        {
+          "role": "archive-sticker-page",
+          "title": "兜帽基米双手捧心",
+          "url": "https://xn--pssy23gqgbz2d718b.com/works/gemini202610240016.html"
+        },
+        {
+          "role": "archive-sticker-page",
+          "title": "兜帽基米低头献花",
+          "url": "https://xn--pssy23gqgbz2d718b.com/works/gemini202610240017.html"
+        },
+        {
+          "role": "archive-sticker-page",
+          "title": "兜帽基米骑鲸鱼",
+          "url": "https://xn--pssy23gqgbz2d718b.com/works/gemini202610240018.html"
         }
       ]
     }

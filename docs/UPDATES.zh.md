@@ -264,6 +264,8 @@ Apple Music 曲目现在可从歌曲条目打开对应单曲或专辑的发行�
 
 ### 🗨️ 表情包与反应图
 
+收录「兜帽基米」专题的 18 个作品页，其中 17 张档案版图片通过哈希校验，另 1 张的返回文件与声明哈希不一致。帖子注明原形象来自古明四季，投稿匿名，转载和改编条件待核。另为洛月凝泠音的六只起飞 GIF 补上评论区公开动图入口。 [兜帽基米](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#hooded-gemini-archive-sticker-series) · [洛月凝泠音](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#luoyue-six-ai-girls-flight-stickers)
+
 补齐咩咩（Meta Muse）的 9 张聊天表情、作者九宫格封面和逐张来源。每张 418 × 418 的单图均与九宫格对应位置完全一致。作者按 CC BY 4.0 发布，署名为「MK-21 与咩咩 (Muse)」。 [九宫格与单张原件](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#mk21-muse-miemie-chat-stickers) · [核验记录](../content/research/2026-12-15/mk21-muse-miemie-chat-stickers.json)
 
 收录洛月凝泠音在原视频评论区发布的 6 张循环 GIF，各为 512 × 512、60 帧。作者欢迎保存用于聊天表情，条目可逐张打开原件。 [六位 AI 娘飞行动图](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#luoyue-six-ai-girls-flight-stickers) · [作者评论、文件哈希与使用范围](../content/research/2026-12-15/luoyue-six-ai-girls-flight-stickers.json)
@@ -526,6 +528,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 
 ### 🐾 桌宠与交互项目
 
+Agent Stage 已补齐十个角色逐个打开的动效链接。每个文件都是 60 帧 WebP，与作者固定版压缩包的对应文件逐一核对。 [Agent Stage](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#agent-stage-motion-board) · [校验记录](../content/research/2026-12-15/agent-stage-ten-pinned-animated-webps.json)
+
 收录 Android 互动项目 AiPet 和作者的篝火场景截图。核对了项目内的大肥鱼 Cubism 模型文件，原模型作者仍待追溯。MIT 的范围为项目源码，角色美术及模型按各自的出处说明。 [项目说明与截图](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#mrxyu1453-ai-pet) · [核验记录](../content/research/2026-12-15/mrxyu1453-ai-pet-screenshot.json)
 
 核对 DSH Plugin Pet 新版，v3.0.0 对应 DeepSeek Harness 0.3.0-rc.1 及以上，0.2.x 对应 v2.0.0。DeskPet 条目补上仓库的 Ibera 示例图集入口，已核对 1536 × 1872 WebP 与宠物清单，图件许可待核。 [DSH Plugin Pet v3.0.0](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#c-ling-dsh-plugin-pet) · [DeskPet · Ibera](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#ikentrock-deskpet-cross-platform) · [Ibera 包检验记录](../content/research/2026-12-15/ikentrock-deskpet-ibera-atlas-source.json)
@@ -717,6 +721,8 @@ Hermes 桌宠插件、macOS 精灵帧版等新增项目附固定版说明。
 <a id="sources"></a>
 
 ### 📚 作者作品与出处
+
+Gemini Pro 校园制服的两次投稿已核对为同一张 PNG。保留一个条目并附两次投稿及蓝色大肥鱼的收录页。 [Qinv · Gemini Pro](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#qinv-gemini-school-uniform-source) · [校验记录](../content/research/2026-12-15/qinv-school-uniform-submission-dedup.json)
 
 新增ゆみえ的 AI 拟人毛绒概念图出处，作者文章提供 8 张设计图与公开封面。 [ゆみえ](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#yumie-personified-ai-plush-concepts)
 

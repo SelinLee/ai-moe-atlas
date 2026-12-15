@@ -703,6 +703,25 @@ async function matchesDirectArtworkFile(cover, record, source) {
       /^[a-f0-9]{40}$/.test(image.gitBlobSha) && file.gitBlobSha===image.gitBlobSha &&
       (file.accessedAt??retained.accessedAt)===document.observedAt && (file.httpStatus??retained.httpStatus)===document.httpStatus;
   }
+  if (/^https:\/\/i\d+\.hdslb\.com\/bfs\/new_dyn\/[a-f0-9]{40}\.gif$/.test(record.url)) {
+    const post=retained.creatorPost;
+    const comment=retained.comment;
+    const attachment=retained.files?.find(file=>file.url===record.url);
+    const video=recordsByUrl.get(post?.url);
+    if (cover.imageUrl!==record.url || video?.category!=='animation' || video.publisher!==record.publisher ||
+        post.publisher!==record.publisher || post.bvid!==video.bvid ||
+        !Number.isSafeInteger(post.publisherId) || post.publisherId<=0 ||
+        post.evidence?.path!==video.evidence.path || post.evidence.sha256!==video.evidence.sha256 ||
+        comment?.author!==post.publisher || comment.authorId!==post.publisherId ||
+        comment.evidence?.reply?.authorId!==post.publisherId || comment.evidence.reply.threadId!==comment.threadId ||
+        !record.relations.some(link=>link.role==='author-comment' && link.url===comment.url) ||
+        attachment?.format!=='gif' || !Number.isSafeInteger(attachment.frames) || attachment.frames<=1 ||
+        attachment.sourceSha256!==cover.sha256 ||
+        attachment.bytes!==cover.bytes || attachment.width!==cover.width || attachment.height!==cover.height ||
+        attachment.httpStatus!==document.httpStatus || attachment.observedAt!==document.observedAt) return false;
+    const videoEvidence=await readEvidence(video.evidence,resourceRoot);
+    return videoEvidence.metadata?.owner?.mid===post.publisherId && image.finalUrl===record.url;
+  }
   return record.publisher==='Anthropic' && cover.imageUrl===record.url &&
     /^https:\/\/claude\.ai\/images\/clawd\/core\/[\w-]+\.(png|gif)$/.test(record.url) &&
     retained.officialFiles?.some(file=>file.url===record.url && file.finalUrl===cover.imageUrl &&
@@ -1029,7 +1048,7 @@ async function matchesProjectPublication(cover, record) {
       /^https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/issues\/[1-9]\d*$/.test(record.url);
     if ((!direct && !issueArchive) ||
         !/^https:\/\/xn--pssy23gqgbz2d718b\.com\/works\/[a-z]+\d+\.html$/.test(cover.sourceUrl) ||
-        !['.jpg','.png'].some(ext=>cover.imageUrl===images+'/originals/'+asset+ext) ||
+        !['.jpg','.png','.webp'].some(ext=>cover.imageUrl===images+'/originals/'+asset+ext) ||
         cover.publisher!==record.publisher || source.id!==record.id ||
         source.earlierEvidence?.path!==record.evidence.path || source.earlierEvidence.sha256!==record.evidence.sha256 ||
         document.url!==cover.sourceUrl || document.httpStatus!==cover.httpStatus || document.observedAt!==cover.observedAt ||

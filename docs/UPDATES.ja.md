@@ -264,6 +264,8 @@ Kimi 娘のオリジナルロック MV を追加。「雨愛」のクジラ版�
 
 ### 🗨️ スタンプとリアクション画像
 
+「兜帽基米」の作品ページ18件を追加し、配信画像17点のハッシュが一致し、残る1点は宣言ハッシュと不一致。匿名投稿では原案として古明四季を記載。転載・翻案の条件は確認中です。洛月凝泠音の離陸 GIF 6点の項目には作者コメント欄の公開 GIF への入口を追加。 [兜帽基米](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#hooded-gemini-archive-sticker-series) · [洛月凝泠音](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#luoyue-six-ai-girls-flight-stickers)
+
 咩咩（Meta Muse）の作者公開カバーとチャット用スタンプ9点を追加。各418 × 418の単体画像は一覧のコマと画素単位で一致。公開条件は CC BY 4.0、指定の署名は「MK-21 与咩咩 (Muse)」。 [一覧と個別ファイル](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#mk21-muse-miemie-chat-stickers) · [確認記録](../content/research/2026-12-15/mk21-muse-miemie-chat-stickers.json)
 
 洛月凝泠音が元動画のコメント欄で公開したループ GIF 6点を追加。各画像は 512 × 512、60フレームです。作者はチャット用の保存を案内しており、項目から各原本を開けます。 [空を飛ぶ6人の AI 娘 GIF スタンプ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#luoyue-six-ai-girls-flight-stickers) · [作者コメント、ファイルのハッシュと利用範囲](../content/research/2026-12-15/luoyue-six-ai-girls-flight-stickers.json)
@@ -526,6 +528,8 @@ Claude の短編やインタラクティブ動画、カバーを含む27件を�
 
 ### 🐾 ペット・インタラクティブ作品
 
+Agent Stage の10キャラクターの個別アニメーションへのリンクを追加。各60フレームの WebP を作者の固定版 ZIP と照合。 [Agent Stage](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#agent-stage-motion-board) · [確認記録](../content/research/2026-12-15/agent-stage-ten-pinned-animated-webps.json)
+
 Android 向けの交流アプリ AiPet と、作者が公開した焚き火のスクリーンショットを追加。クジラ娘の Cubism モデルの実ファイルを確認し、元モデルの制作者は引き続き調査。MIT が適用されるソースコードと、第三者素材の利用条件へのリンクを掲載。 [プロジェクトと画像](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#mrxyu1453-ai-pet) · [確認記録](../content/research/2026-12-15/mrxyu1453-ai-pet-screenshot.json)
 
 DSH Plugin Pet v3.0.0 は DeepSeek Harness 0.3.0-rc.1 以降に対応し、0.2.x は v2.0.0 が対象です。DeskPet には Ibera のサンプル素材へのリンクを追加。1536 × 1872 の WebP とペット情報を確認し、画像の利用条件は引き続き確認中です。 [DSH Plugin Pet v3.0.0](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#c-ling-dsh-plugin-pet) · [DeskPet · Ibera](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#ikentrock-deskpet-cross-platform) · [Ibera 素材集の確認記録](../content/research/2026-12-15/ikentrock-deskpet-ibera-atlas-source.json)
@@ -717,6 +721,8 @@ Hermes ペットと macOS スプライト版などを固定版の資料ととも
 <a id="sources"></a>
 
 ### 📚 作者の作品と出典
+
+Gemini Pro の制服を投稿した2件の PNG が一致。1つの項目に両方の投稿と藍色大肥魚の掲載先を案内。 [Qinv · Gemini Pro](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#qinv-gemini-school-uniform-source) · [確認記録](../content/research/2026-12-15/qinv-school-uniform-submission-dedup.json)
 
 ゆみえによる擬人化 AI のぬいぐるみ案の出典を追加。作者の記事にはコンセプト画像8点と公開カバーを掲載。 [ゆみえ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#yumie-personified-ai-plush-concepts)
 
