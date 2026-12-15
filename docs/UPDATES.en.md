@@ -148,6 +148,8 @@ New creator-published character entries (source links only) · [Gemma · larcgpt
 
 ### 💬 Character personality prompts
 
+Added seven desktop pet prompts derived from Winter Ice’s Five AIs Play Minecraft, covering DeepSeek, Claude, GPT, Gemini, Qwen, GLM, and Doubao. The entries link Winter Ice’s original video index, credit leto0309’s adaptations, and retain hashes for each text file. [Seven prompts](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=personas&q=leto0309) · [Evidence](../content/research/2026-12-15/persona-leto-winter-ice-deepseek.json)
+
 Compare how different authors write a character’s voice and reactions. Both ZCode cards and two QQ chat cards have Chinese prompt text you can copy in the directory. Each entry links to the pinned source and terms. [Search by character or voice](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=personas)
 
 | Character | Prompt versions |
@@ -257,6 +259,8 @@ Eleven tracks join the directory, including Fat Fish’s You There?, Claude Girl
 <a id="stickers"></a>
 
 ### 🗨️ Stickers & reaction images
+
+Added the creator’s nine-panel Miemie (Meta Muse) cover and individual sticker files. Each 418 × 418 file matches its tile pixel for pixel. The publisher licenses the images under CC BY 4.0 with credit to “MK-21 and Miemie (Muse)”. [Sticker sheet and individual files](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#mk21-muse-miemie-chat-stickers) · [Evidence](../content/research/2026-12-15/mk21-muse-miemie-chat-stickers.json)
 
 Added six looping 512 × 512, 60-frame GIFs that 洛月凝泠音 posted in the original video comments. The creator invites saving them for chat reactions. Open the original GIFs from the entry. [Six Flying AI Girls sticker GIFs](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#luoyue-six-ai-girls-flight-stickers) · [Creator comment, file hashes and permitted use](../content/research/2026-12-15/luoyue-six-ai-girls-flight-stickers.json)
 
@@ -513,6 +517,8 @@ Two serials expanded · [冬冰 · AI Relay Station Apartment (23 episodes)](htt
 <a id="desktop-pets"></a>
 
 ### 🐾 Pets & interactive projects
+
+Added the Android project AiPet with its publisher’s campfire screenshot. The app contains a rigged Cubism whale girl model whose original rigger still needs tracing. The MIT code license and the separate third-party artwork and model terms are linked. [Project and screenshot](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#mrxyu1453-ai-pet) · [Evidence](../content/research/2026-12-15/mrxyu1453-ai-pet-screenshot.json)
 
 Checked DSH Plugin Pet v3.0.0 for DeepSeek Harness 0.3.0-rc.1 and later. The creator directs 0.2.x users to v2.0.0. DeskPet now links its Ibera example bundle. The 1536 × 1872 WebP and manifest were verified, and the artwork terms are under review. [DSH Plugin Pet v3.0.0](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#c-ling-dsh-plugin-pet) · [DeskPet · Ibera](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#ikentrock-deskpet-cross-platform) · [Ibera archive review](../content/research/2026-12-15/ikentrock-deskpet-ibera-atlas-source.json)
 

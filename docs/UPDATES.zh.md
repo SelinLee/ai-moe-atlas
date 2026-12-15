@@ -148,6 +148,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 
 ### 💬 角色性格提示词
 
+为已收录的冬冰《五个 AI 玩我的世界》来源新增 7 份桌宠性格提示词入口，覆盖 DeepSeek、Claude、GPT、Gemini、千问、GLM 和豆包。保留冬冰原视频索引、leto0309 的改编署名与每份文字的原件哈希。 [7 份提示词](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=personas&q=leto0309) · [核验记录](../content/research/2026-12-15/persona-leto-winter-ice-deepseek.json)
+
 按作者版本比较角色怎么说话、怎样回应。ZCode 的两张角色卡和两张 QQ 聊天版可以在站内复制中文正文，每张卡都提供固定版本的原文和许可来源。 [按角色或口吻搜索](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=personas)
 
 | 角色 | 提示词版本 |
@@ -257,6 +259,8 @@ Apple Music 曲目现在可从歌曲条目打开对应单曲或专辑的发行�
 <a id="stickers"></a>
 
 ### 🗨️ 表情包与反应图
+
+补齐咩咩（Meta Muse）的 9 张聊天表情、作者九宫格封面和逐张来源。每张 418 × 418 的单图均与九宫格对应位置完全一致。作者按 CC BY 4.0 发布，署名为「MK-21 与咩咩 (Muse)」。 [九宫格与单张原件](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#mk21-muse-miemie-chat-stickers) · [核验记录](../content/research/2026-12-15/mk21-muse-miemie-chat-stickers.json)
 
 收录洛月凝泠音在原视频评论区发布的 6 张循环 GIF，各为 512 × 512、60 帧。作者欢迎保存用于聊天表情，条目可逐张打开原件。 [六位 AI 娘飞行动图](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#luoyue-six-ai-girls-flight-stickers) · [作者评论、文件哈希与使用范围](../content/research/2026-12-15/luoyue-six-ai-girls-flight-stickers.json)
 
@@ -513,6 +517,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 <a id="desktop-pets"></a>
 
 ### 🐾 桌宠与交互项目
+
+收录 Android 互动项目 AiPet 和作者的篝火场景截图。核对了项目内的大肥鱼 Cubism 模型文件，原模型作者仍待追溯。MIT 的范围为项目源码，角色美术及模型按各自的出处说明。 [项目说明与截图](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#mrxyu1453-ai-pet) · [核验记录](../content/research/2026-12-15/mrxyu1453-ai-pet-screenshot.json)
 
 核对 DSH Plugin Pet 新版，v3.0.0 对应 DeepSeek Harness 0.3.0-rc.1 及以上，0.2.x 对应 v2.0.0。DeskPet 条目补上仓库的 Ibera 示例图集入口，已核对 1536 × 1872 WebP 与宠物清单，图件许可待核。 [DSH Plugin Pet v3.0.0](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#c-ling-dsh-plugin-pet) · [DeskPet · Ibera](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#ikentrock-deskpet-cross-platform) · [Ibera 包检验记录](../content/research/2026-12-15/ikentrock-deskpet-ibera-atlas-source.json)
 

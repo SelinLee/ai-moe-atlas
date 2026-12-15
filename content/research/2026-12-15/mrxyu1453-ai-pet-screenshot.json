@@ -1,0 +1,40 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "publication": "https://github.com/MrXyu1453/AiPet/blob/c7c643f1c25fef3ceaca6200485256ff7237a03e/README.md",
+  "earlierEvidence": {
+    "path": "content/research/2026-12-15/mrxyu1453-ai-pet.json",
+    "sha256": "58562e16d39b9e67e29ad341896982b72fe228a094f849e71f6a8326b650721b",
+    "kind": "browser-metadata-extract"
+  },
+  "document": {
+    "path": "README.md",
+    "url": "https://github.com/MrXyu1453/AiPet/blob/c7c643f1c25fef3ceaca6200485256ff7237a03e/README.md",
+    "rawUrl": "https://raw.githubusercontent.com/MrXyu1453/AiPet/c7c643f1c25fef3ceaca6200485256ff7237a03e/README.md",
+    "commit": "c7c643f1c25fef3ceaca6200485256ff7237a03e",
+    "sourceSha256": "54adca7d2d3b3d05a1a9aa656a2465524bfb1c0f8091c8c2bf1c474d901c6e09",
+    "gitBlobSha": "c4cc2d80fb32421213a8e2145f98e11ce350359d",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-15T10:56:00.932Z",
+    "bytes": 8443,
+    "sha256": "54adca7d2d3b3d05a1a9aa656a2465524bfb1c0f8091c8c2bf1c474d901c6e09"
+  },
+  "declaration": {
+    "line": 12,
+    "text": "![campfire](docs/img/scene-campfire.jpg)"
+  },
+  "files": [
+    {
+      "path": "docs/img/scene-campfire.jpg",
+      "url": "https://github.com/MrXyu1453/AiPet/blob/c7c643f1c25fef3ceaca6200485256ff7237a03e/docs/img/scene-campfire.jpg",
+      "rawUrl": "https://raw.githubusercontent.com/MrXyu1453/AiPet/c7c643f1c25fef3ceaca6200485256ff7237a03e/docs/img/scene-campfire.jpg",
+      "commit": "c7c643f1c25fef3ceaca6200485256ff7237a03e",
+      "sourceSha256": "ff94fae3cf61d48fda34f50397aefb400c7939c60696ebc9129a74fb6eabf787",
+      "gitBlobSha": "90cddd291cb36a9d78a2ea3bef593bce83bdf675",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-15T10:58:53.335Z",
+      "bytes": 155273,
+      "width": 540,
+      "height": 1200
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "sources": [
+    {
+      "id": "mk21-muse-miemie-chat-stickers",
+      "publication": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/miemie-stickers-v1.png",
+      "publisher": "MK-21 与咩咩 (Muse)",
+      "kind": "direct-artwork-file",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-15/mk21-muse-miemie-chat-stickers.json",
+        "sha256": "1fd8d1965827a689fe88714322c29a6eda9d70fe03c0a1e379d95583d074553c",
+        "kind": "browser-metadata-extract"
+      },
+      "sourceUrl": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/miemie-stickers-v1.png",
+      "document": {
+        "url": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/miemie-stickers-v1.png",
+        "observedAt": "2026-12-15T10:55:08.434Z",
+        "httpStatus": 200,
+        "sha256": "6d35c8133b660f6d7cb5f56992e95fceb80c449cbf0cd2ef8a96c2c9fc2fa506"
+      },
+      "image": {
+        "url": "https://raw.githubusercontent.com/Me109K4C3/miemie-persona/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/miemie-stickers-v1.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-15T10:55:08.434Z",
+        "sha256": "6d35c8133b660f6d7cb5f56992e95fceb80c449cbf0cd2ef8a96c2c9fc2fa506",
+        "bytes": 2313169,
+        "width": 1254,
+        "height": 1254,
+        "gitBlobSha": "11cf8d4e7ddbfc9df2b5f6bcaffe5376367b9874"
+      }
+    }
+  ]
+}

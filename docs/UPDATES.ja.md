@@ -148,6 +148,8 @@ Tokentaker キャラクター設定 · [DeepSeek](https://selinlee.github.io/ai-
 
 ### 💬 キャラクター性格プロンプト
 
+冬冰『5人の AI が Minecraft で遊ぶ』をもとにしたペット用プロンプト7点を追加。対象は DeepSeek、Claude、GPT、Gemini、Qwen、GLM、豆包。冬冰の原動画一覧、leto0309 の翻案クレジット、各ファイルのハッシュを記録。 [プロンプト7点](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=personas&q=leto0309) · [確認記録](../content/research/2026-12-15/persona-leto-winter-ice-deepseek.json)
+
 同じキャラクターでも、作者の版によって口調や反応がどう違うかを読み比べられます。ZCode の2枚と QQ チャット版2枚はサイトで中国語本文をコピーできます。全件に固定版の原文と利用条件のリンクがあります。 [キャラクターや口調から探す](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=personas)
 
 | キャラクター | プロンプトの版 |
@@ -257,6 +259,8 @@ Kimi 娘のオリジナルロック MV を追加。「雨愛」のクジラ版�
 <a id="stickers"></a>
 
 ### 🗨️ スタンプとリアクション画像
+
+咩咩（Meta Muse）の作者公開カバーとチャット用スタンプ9点を追加。各418 × 418の単体画像は一覧のコマと画素単位で一致。公開条件は CC BY 4.0、指定の署名は「MK-21 与咩咩 (Muse)」。 [一覧と個別ファイル](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#mk21-muse-miemie-chat-stickers) · [確認記録](../content/research/2026-12-15/mk21-muse-miemie-chat-stickers.json)
 
 洛月凝泠音が元動画のコメント欄で公開したループ GIF 6点を追加。各画像は 512 × 512、60フレームです。作者はチャット用の保存を案内しており、項目から各原本を開けます。 [空を飛ぶ6人の AI 娘 GIF スタンプ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#luoyue-six-ai-girls-flight-stickers) · [作者コメント、ファイルのハッシュと利用範囲](../content/research/2026-12-15/luoyue-six-ai-girls-flight-stickers.json)
 
@@ -513,6 +517,8 @@ Claude の短編やインタラクティブ動画、カバーを含む27件を�
 <a id="desktop-pets"></a>
 
 ### 🐾 ペット・インタラクティブ作品
+
+Android 向けの交流アプリ AiPet と、作者が公開した焚き火のスクリーンショットを追加。クジラ娘の Cubism モデルの実ファイルを確認し、元モデルの制作者は引き続き調査。MIT が適用されるソースコードと、第三者素材の利用条件へのリンクを掲載。 [プロジェクトと画像](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#mrxyu1453-ai-pet) · [確認記録](../content/research/2026-12-15/mrxyu1453-ai-pet-screenshot.json)
 
 DSH Plugin Pet v3.0.0 は DeepSeek Harness 0.3.0-rc.1 以降に対応し、0.2.x は v2.0.0 が対象です。DeskPet には Ibera のサンプル素材へのリンクを追加。1536 × 1872 の WebP とペット情報を確認し、画像の利用条件は引き続き確認中です。 [DSH Plugin Pet v3.0.0](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#c-ling-dsh-plugin-pet) · [DeskPet · Ibera](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#ikentrock-deskpet-cross-platform) · [Ibera 素材集の確認記録](../content/research/2026-12-15/ikentrock-deskpet-ibera-atlas-source.json)
 

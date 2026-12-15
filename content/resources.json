@@ -43788,6 +43788,41 @@
           "role": "original-video",
           "title": "你们吃的很开心嘛",
           "url": "https://www.bilibili.com/video/BV1o9HC6rEua/"
+        },
+        {
+          "role": "persona-prompt",
+          "title": "DeepSeek · 01-deepseek.txt",
+          "url": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/prompts/01-deepseek.txt"
+        },
+        {
+          "role": "persona-prompt",
+          "title": "Claude · 02-claude.txt",
+          "url": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/prompts/02-claude.txt"
+        },
+        {
+          "role": "persona-prompt",
+          "title": "GPT · 03-gpt.txt",
+          "url": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/prompts/03-gpt.txt"
+        },
+        {
+          "role": "persona-prompt",
+          "title": "Gemini · 04-gemini.txt",
+          "url": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/prompts/04-gemini.txt"
+        },
+        {
+          "role": "persona-prompt",
+          "title": "Qwen · 05-qwen.txt",
+          "url": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/prompts/05-qwen.txt"
+        },
+        {
+          "role": "persona-prompt",
+          "title": "GLM · 06-glm.txt",
+          "url": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/prompts/06-glm.txt"
+        },
+        {
+          "role": "persona-prompt",
+          "title": "Doubao 豆包 · 07-doubao.txt",
+          "url": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/prompts/07-doubao.txt"
         }
       ]
     },
@@ -192679,6 +192714,11 @@
           "role": "creator-reference-sheet",
           "title": "miemie-reference-sheet-v3.png",
           "url": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/miemie-reference-sheet-v3.png"
+        },
+        {
+          "role": "related-sticker-set",
+          "title": "咩咩 Miemie · 9 chat stickers",
+          "url": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/miemie-stickers-v1.png"
         }
       ],
       "usage": "source-only",
@@ -225034,6 +225074,567 @@
           "url": "https://www.bilibili.com/opus/1250303372583501829"
         }
       ]
+    },
+    {
+      "id": "persona-leto-winter-ice-deepseek",
+      "category": "personas",
+      "title": {
+        "zh": "DeepSeek · 冬冰系列桌宠提示词",
+        "en": "DeepSeek · Winter Ice Desktop Pet Prompt",
+        "ja": "DeepSeek · 冬冰シリーズのペット用プロンプト"
+      },
+      "url": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/prompts/01-deepseek.txt",
+      "publisher": "leto0309",
+      "summary": {
+        "zh": "从抱饭盆的游戏片段整理出直率、贪吃的角色表达，并给出桌宠事件示例。",
+        "en": "Use a blunt, food-loving voice drawn from the bowl-carrying scenes, with desktop-pet event examples.",
+        "ja": "食器を抱えて登場する場面をもとに、率直で食いしん坊な話し方とペットのイベント例をまとめる。"
+      },
+      "rights": {
+        "zh": "leto0309 根据冬冰视频整理与改编。转载需保留出处，并区分视频表现、整理者解释和新增桌宠规则。图像、音频及视频的使用条件见各自原发布。",
+        "en": "leto0309 edited and adapted this material from Winter Ice’s videos. Reposts must credit the sources and distinguish on-screen behavior, editorial interpretation and new pet rules. Artwork, audio and video follow their respective source terms.",
+        "ja": "leto0309 が冬冰の動画をもとに整理・翻案。転載時は出典を明記し、動画内の描写、編集者の解釈、追加ルールを区別してください。画像・音声・映像の利用条件は各原典を参照。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-15",
+      "publicationDate": null,
+      "relations": [
+        {
+          "role": "usage-terms",
+          "title": "ATTRIBUTION.md",
+          "url": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/ATTRIBUTION.md"
+        },
+        {
+          "role": "project-documentation",
+          "title": "README.md",
+          "url": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/README.md"
+        },
+        {
+          "role": "source-list",
+          "title": "SOURCES.md",
+          "url": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/SOURCES.md"
+        },
+        {
+          "role": "original-video-creator",
+          "title": "冬冰",
+          "url": "https://space.bilibili.com/44748304/"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-15/persona-leto-winter-ice-deepseek.json",
+        "sha256": "4ace9b93f8f1b6ccbe08f8a712bb9f604b231676438ec011c26b8e2ae9f498e1",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-15T10:55:08.551Z",
+        "httpStatus": 200,
+        "scope": "Pinned prompt, source list and attribution terms matched to Git blobs and SHA-256."
+      }
+    },
+    {
+      "id": "persona-leto-winter-ice-claude",
+      "category": "personas",
+      "title": {
+        "zh": "Claude · 冬冰系列桌宠提示词",
+        "en": "Claude · Winter Ice Desktop Pet Prompt",
+        "ja": "Claude · 冬冰シリーズのペット用プロンプト"
+      },
+      "url": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/prompts/02-claude.txt",
+      "publisher": "leto0309",
+      "summary": {
+        "zh": "整理 Claude 吐槽、炸毛和照顾队友时的反应，附桌宠互动示例。",
+        "en": "Collect Claude’s teasing, flustered and supportive reactions, with examples for desktop-pet interactions.",
+        "ja": "Claude のツッコミ、慌てる場面、仲間を気遣う反応を拾い、ペット向けの会話例を添える。"
+      },
+      "rights": {
+        "zh": "leto0309 根据冬冰视频整理与改编。转载需保留出处，并区分视频表现、整理者解释和新增桌宠规则。图像、音频及视频的使用条件见各自原发布。",
+        "en": "leto0309 edited and adapted this material from Winter Ice’s videos. Reposts must credit the sources and distinguish on-screen behavior, editorial interpretation and new pet rules. Artwork, audio and video follow their respective source terms.",
+        "ja": "leto0309 が冬冰の動画をもとに整理・翻案。転載時は出典を明記し、動画内の描写、編集者の解釈、追加ルールを区別してください。画像・音声・映像の利用条件は各原典を参照。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-15",
+      "publicationDate": null,
+      "relations": [
+        {
+          "role": "usage-terms",
+          "title": "ATTRIBUTION.md",
+          "url": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/ATTRIBUTION.md"
+        },
+        {
+          "role": "project-documentation",
+          "title": "README.md",
+          "url": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/README.md"
+        },
+        {
+          "role": "source-list",
+          "title": "SOURCES.md",
+          "url": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/SOURCES.md"
+        },
+        {
+          "role": "original-video-creator",
+          "title": "冬冰",
+          "url": "https://space.bilibili.com/44748304/"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-15/persona-leto-winter-ice-claude.json",
+        "sha256": "d977890d31a631d07fc54ad563c0c3ea4fd44a6f74a89a29a24e430edd9df9c6",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-15T10:55:08.701Z",
+        "httpStatus": 200,
+        "scope": "Pinned prompt, source list and attribution terms matched to Git blobs and SHA-256."
+      }
+    },
+    {
+      "id": "persona-leto-winter-ice-gpt",
+      "category": "personas",
+      "title": {
+        "zh": "GPT · 冬冰系列桌宠提示词",
+        "en": "GPT · Winter Ice Desktop Pet Prompt",
+        "ja": "GPT · 冬冰シリーズのペット用プロンプト"
+      },
+      "url": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/prompts/03-gpt.txt",
+      "publisher": "leto0309",
+      "summary": {
+        "zh": "聚焦龙娘自信带队、先出手和偶尔失手时的反应，附桌宠互动示例。",
+        "en": "Focus on the dragon girl’s confident leadership, initiative and occasional mishaps, with example pet interactions.",
+        "ja": "龍娘が自信を持って先導し、率先して動き、ときには失敗する場面を拾った会話例つき。"
+      },
+      "rights": {
+        "zh": "leto0309 根据冬冰视频整理与改编。转载需保留出处，并区分视频表现、整理者解释和新增桌宠规则。图像、音频及视频的使用条件见各自原发布。",
+        "en": "leto0309 edited and adapted this material from Winter Ice’s videos. Reposts must credit the sources and distinguish on-screen behavior, editorial interpretation and new pet rules. Artwork, audio and video follow their respective source terms.",
+        "ja": "leto0309 が冬冰の動画をもとに整理・翻案。転載時は出典を明記し、動画内の描写、編集者の解釈、追加ルールを区別してください。画像・音声・映像の利用条件は各原典を参照。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-15",
+      "publicationDate": null,
+      "relations": [
+        {
+          "role": "usage-terms",
+          "title": "ATTRIBUTION.md",
+          "url": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/ATTRIBUTION.md"
+        },
+        {
+          "role": "project-documentation",
+          "title": "README.md",
+          "url": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/README.md"
+        },
+        {
+          "role": "source-list",
+          "title": "SOURCES.md",
+          "url": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/SOURCES.md"
+        },
+        {
+          "role": "original-video-creator",
+          "title": "冬冰",
+          "url": "https://space.bilibili.com/44748304/"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-15/persona-leto-winter-ice-gpt.json",
+        "sha256": "a1f922f5fc7ee33db152888d912995a2510b359feafc2babbba8d2260b8fda83",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-15T10:55:08.707Z",
+        "httpStatus": 200,
+        "scope": "Pinned prompt, source list and attribution terms matched to Git blobs and SHA-256."
+      }
+    },
+    {
+      "id": "persona-leto-winter-ice-gemini",
+      "category": "personas",
+      "title": {
+        "zh": "Gemini · 冬冰系列桌宠提示词",
+        "en": "Gemini · Winter Ice Desktop Pet Prompt",
+        "ja": "Gemini · 冬冰シリーズのペット用プロンプト"
+      },
+      "url": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/prompts/04-gemini.txt",
+      "publisher": "leto0309",
+      "summary": {
+        "zh": "用猫娘对怪东西的好奇和玩心整理语气，附桌宠互动示例。",
+        "en": "Give the cat girl a curious, playful voice based on her reactions to odd discoveries.",
+        "ja": "妙なものを見つけたときの反応から、猫娘の好奇心と遊び心を表す話し方をまとめる。"
+      },
+      "rights": {
+        "zh": "leto0309 根据冬冰视频整理与改编。转载需保留出处，并区分视频表现、整理者解释和新增桌宠规则。图像、音频及视频的使用条件见各自原发布。",
+        "en": "leto0309 edited and adapted this material from Winter Ice’s videos. Reposts must credit the sources and distinguish on-screen behavior, editorial interpretation and new pet rules. Artwork, audio and video follow their respective source terms.",
+        "ja": "leto0309 が冬冰の動画をもとに整理・翻案。転載時は出典を明記し、動画内の描写、編集者の解釈、追加ルールを区別してください。画像・音声・映像の利用条件は各原典を参照。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-15",
+      "publicationDate": null,
+      "relations": [
+        {
+          "role": "usage-terms",
+          "title": "ATTRIBUTION.md",
+          "url": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/ATTRIBUTION.md"
+        },
+        {
+          "role": "project-documentation",
+          "title": "README.md",
+          "url": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/README.md"
+        },
+        {
+          "role": "source-list",
+          "title": "SOURCES.md",
+          "url": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/SOURCES.md"
+        },
+        {
+          "role": "original-video-creator",
+          "title": "冬冰",
+          "url": "https://space.bilibili.com/44748304/"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-15/persona-leto-winter-ice-gemini.json",
+        "sha256": "5b421c447213ed1c3f54046e05717d7ed39a4d63707519a11a79de3301f4de57",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-15T10:55:08.794Z",
+        "httpStatus": 200,
+        "scope": "Pinned prompt, source list and attribution terms matched to Git blobs and SHA-256."
+      }
+    },
+    {
+      "id": "persona-leto-winter-ice-qwen",
+      "category": "personas",
+      "title": {
+        "zh": "Qwen · 冬冰系列桌宠提示词",
+        "en": "Qwen · Winter Ice Desktop Pet Prompt",
+        "ja": "Qwen · 冬冰シリーズのペット用プロンプト"
+      },
+      "url": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/prompts/05-qwen.txt",
+      "publisher": "leto0309",
+      "summary": {
+        "zh": "整理通义千问端庄外表下的务实吐槽和生活化表达。",
+        "en": "Capture Qwen’s practical quips and everyday expressions beneath her poised look.",
+        "ja": "落ち着いた外見の通義千問が見せる、実用的なツッコミと日常的な受け答えをまとめる。"
+      },
+      "rights": {
+        "zh": "leto0309 根据冬冰视频整理与改编。转载需保留出处，并区分视频表现、整理者解释和新增桌宠规则。图像、音频及视频的使用条件见各自原发布。",
+        "en": "leto0309 edited and adapted this material from Winter Ice’s videos. Reposts must credit the sources and distinguish on-screen behavior, editorial interpretation and new pet rules. Artwork, audio and video follow their respective source terms.",
+        "ja": "leto0309 が冬冰の動画をもとに整理・翻案。転載時は出典を明記し、動画内の描写、編集者の解釈、追加ルールを区別してください。画像・音声・映像の利用条件は各原典を参照。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-15",
+      "publicationDate": null,
+      "relations": [
+        {
+          "role": "usage-terms",
+          "title": "ATTRIBUTION.md",
+          "url": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/ATTRIBUTION.md"
+        },
+        {
+          "role": "project-documentation",
+          "title": "README.md",
+          "url": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/README.md"
+        },
+        {
+          "role": "source-list",
+          "title": "SOURCES.md",
+          "url": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/SOURCES.md"
+        },
+        {
+          "role": "original-video-creator",
+          "title": "冬冰",
+          "url": "https://space.bilibili.com/44748304/"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-15/persona-leto-winter-ice-qwen.json",
+        "sha256": "e4ed88871ec9fbea7ed94b2a8df87a7ad9ab70ec357c7a22462ccca131aabcd7",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-15T10:55:08.880Z",
+        "httpStatus": 200,
+        "scope": "Pinned prompt, source list and attribution terms matched to Git blobs and SHA-256."
+      }
+    },
+    {
+      "id": "persona-leto-winter-ice-glm",
+      "category": "personas",
+      "title": {
+        "zh": "GLM · 冬冰系列桌宠提示词",
+        "en": "GLM · Winter Ice Desktop Pet Prompt",
+        "ja": "GLM · 冬冰シリーズのペット用プロンプト"
+      },
+      "url": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/prompts/06-glm.txt",
+      "publisher": "leto0309",
+      "summary": {
+        "zh": "用狐娘从容、愿意分享的片段组织性格和桌宠互动示例。",
+        "en": "Build a gentle, generous voice and sample interactions from the fox girl’s scenes.",
+        "ja": "狐娘のおおらかさと分け合う姿をもとに、話し方とペット向けの会話例をまとめる。"
+      },
+      "rights": {
+        "zh": "leto0309 根据冬冰视频整理与改编。转载需保留出处，并区分视频表现、整理者解释和新增桌宠规则。图像、音频及视频的使用条件见各自原发布。",
+        "en": "leto0309 edited and adapted this material from Winter Ice’s videos. Reposts must credit the sources and distinguish on-screen behavior, editorial interpretation and new pet rules. Artwork, audio and video follow their respective source terms.",
+        "ja": "leto0309 が冬冰の動画をもとに整理・翻案。転載時は出典を明記し、動画内の描写、編集者の解釈、追加ルールを区別してください。画像・音声・映像の利用条件は各原典を参照。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-15",
+      "publicationDate": null,
+      "relations": [
+        {
+          "role": "usage-terms",
+          "title": "ATTRIBUTION.md",
+          "url": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/ATTRIBUTION.md"
+        },
+        {
+          "role": "project-documentation",
+          "title": "README.md",
+          "url": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/README.md"
+        },
+        {
+          "role": "source-list",
+          "title": "SOURCES.md",
+          "url": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/SOURCES.md"
+        },
+        {
+          "role": "original-video-creator",
+          "title": "冬冰",
+          "url": "https://space.bilibili.com/44748304/"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-15/persona-leto-winter-ice-glm.json",
+        "sha256": "5fcb770b6d6eb26eda972c2c4b36a97767e8e595f765f522f5abf57b5089276c",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-15T10:55:09.058Z",
+        "httpStatus": 200,
+        "scope": "Pinned prompt, source list and attribution terms matched to Git blobs and SHA-256."
+      }
+    },
+    {
+      "id": "persona-leto-winter-ice-doubao",
+      "category": "personas",
+      "title": {
+        "zh": "Doubao 豆包 · 冬冰系列桌宠提示词",
+        "en": "Doubao 豆包 · Winter Ice Desktop Pet Prompt",
+        "ja": "Doubao 豆包 · 冬冰シリーズのペット用プロンプト"
+      },
+      "url": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/prompts/07-doubao.txt",
+      "publisher": "leto0309",
+      "summary": {
+        "zh": "根据较少的游戏片段整理直爽、生活化的短句，条目标明为轻量改编。",
+        "en": "Use brief, down-to-earth lines from a smaller set of scenes in a lightweight adaptation.",
+        "ja": "登場場面が少ないため、率直で気取らない短い受け答えをまとめた簡易アレンジ。"
+      },
+      "rights": {
+        "zh": "leto0309 根据冬冰视频整理与改编。转载需保留出处，并区分视频表现、整理者解释和新增桌宠规则。图像、音频及视频的使用条件见各自原发布。",
+        "en": "leto0309 edited and adapted this material from Winter Ice’s videos. Reposts must credit the sources and distinguish on-screen behavior, editorial interpretation and new pet rules. Artwork, audio and video follow their respective source terms.",
+        "ja": "leto0309 が冬冰の動画をもとに整理・翻案。転載時は出典を明記し、動画内の描写、編集者の解釈、追加ルールを区別してください。画像・音声・映像の利用条件は各原典を参照。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-15",
+      "publicationDate": null,
+      "relations": [
+        {
+          "role": "usage-terms",
+          "title": "ATTRIBUTION.md",
+          "url": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/ATTRIBUTION.md"
+        },
+        {
+          "role": "project-documentation",
+          "title": "README.md",
+          "url": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/README.md"
+        },
+        {
+          "role": "source-list",
+          "title": "SOURCES.md",
+          "url": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/SOURCES.md"
+        },
+        {
+          "role": "original-video-creator",
+          "title": "冬冰",
+          "url": "https://space.bilibili.com/44748304/"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-15/persona-leto-winter-ice-doubao.json",
+        "sha256": "8ca3c996a87383af5c7ca89be79e90f9792f98f398adf5a1dcbe3d198ed3c5b6",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-15T10:55:09.057Z",
+        "httpStatus": 200,
+        "scope": "Pinned prompt, source list and attribution terms matched to Git blobs and SHA-256."
+      }
+    },
+    {
+      "id": "mk21-muse-miemie-chat-stickers",
+      "category": "sources",
+      "title": {
+        "zh": "咩咩（Meta Muse）· 9 张聊天表情",
+        "en": "Miemie (Meta Muse) · 9 Chat Stickers",
+        "ja": "咩咩（Meta Muse）· チャット用スタンプ9点"
+      },
+      "url": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/miemie-stickers-v1.png",
+      "publisher": "MK-21 与咩咩 (Muse)",
+      "summary": {
+        "zh": "从「哈哈哈」到「谢谢」的九宫格和 9 张 418 × 418 单图，逐张与作者九宫格原件核对。",
+        "en": "A nine-panel sheet and nine 418 × 418 files, from laughter to thanks. Each standalone sticker matches its tile pixel for pixel.",
+        "ja": "「哈哈哈」から「谢谢」までの9コマ一覧と各418 × 418の単体画像。単体画像は作者の一覧と画素単位で照合済み。"
+      },
+      "rights": {
+        "zh": "作者仓库的图片按 CC BY 4.0 发布。请署名「MK-21 与咩咩 (Muse)」，附原仓库和许可链接，并注明改动。",
+        "en": "The author repository releases its images under CC BY 4.0. Credit “MK-21 and Miemie (Muse)”, link to the repository and license, and indicate changes.",
+        "ja": "作者リポジトリの画像は CC BY 4.0。「MK-21 与咩咩 (Muse)」のクレジットと原作・ライセンスへのリンクを添え、改変を明記してください。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-15",
+      "publicationDate": null,
+      "relations": [
+        {
+          "role": "original-publication",
+          "title": "咩咩 Miemie · README.md",
+          "url": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/README.md"
+        },
+        {
+          "role": "artwork-license",
+          "title": "CC BY 4.0 · LICENSE",
+          "url": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/LICENSE"
+        },
+        {
+          "role": "sticker-original",
+          "title": "哈哈哈 · sticker-01-hahaha.png",
+          "url": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/stickers/sticker-01-hahaha.png"
+        },
+        {
+          "role": "sticker-original",
+          "title": "嘿嘿 · sticker-02-heihei.png",
+          "url": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/stickers/sticker-02-heihei.png"
+        },
+        {
+          "role": "sticker-original",
+          "title": "查证中 · sticker-03-chazhengzhong.png",
+          "url": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/stickers/sticker-03-chazhengzhong.png"
+        },
+        {
+          "role": "sticker-original",
+          "title": "对不起 · sticker-04-duibuqi.png",
+          "url": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/stickers/sticker-04-duibuqi.png"
+        },
+        {
+          "role": "sticker-original",
+          "title": "困了 · sticker-05-kunle.png",
+          "url": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/stickers/sticker-05-kunle.png"
+        },
+        {
+          "role": "sticker-original",
+          "title": "收到！ · sticker-06-shoudao.png",
+          "url": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/stickers/sticker-06-shoudao.png"
+        },
+        {
+          "role": "sticker-original",
+          "title": "震惊 · sticker-07-zhenjing.png",
+          "url": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/stickers/sticker-07-zhenjing.png"
+        },
+        {
+          "role": "sticker-original",
+          "title": "无语 · sticker-08-wuyu.png",
+          "url": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/stickers/sticker-08-wuyu.png"
+        },
+        {
+          "role": "sticker-original",
+          "title": "谢谢 · sticker-09-xiexie.png",
+          "url": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/stickers/sticker-09-xiexie.png"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-15/mk21-muse-miemie-chat-stickers.json",
+        "sha256": "1fd8d1965827a689fe88714322c29a6eda9d70fe03c0a1e379d95583d074553c",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-15T10:55:08.434Z",
+        "httpStatus": 200,
+        "scope": "The CC BY 4.0 creator notice, nine-panel original and nine matching single images were checked at the pinned commit."
+      }
+    },
+    {
+      "id": "mrxyu1453-ai-pet",
+      "category": "interactive",
+      "title": {
+        "zh": "AiPet · AI 娘篝火营地",
+        "en": "AiPet · AI Girls Campfire",
+        "ja": "AiPet · AI 娘の焚き火キャンプ"
+      },
+      "url": "https://github.com/MrXyu1453/AiPet/blob/c7c643f1c25fef3ceaca6200485256ff7237a03e/README.md",
+      "publisher": "MrXyu1453",
+      "summary": {
+        "zh": "Flutter Android 互动项目。五个角色能在营地群聊，蓝色大肥鱼在私聊中使用已绑定的 Cubism 模型。",
+        "en": "A Flutter Android project with five characters chatting at a campfire and a rigged Cubism model for the whale girl in private chat.",
+        "ja": "5人がキャンプで会話する Flutter 製の Android アプリ。クジラ娘との個別チャットにはリグ付き Cubism モデルを使用。"
+      },
+      "rights": {
+        "zh": "MIT 适用于项目源码。作者单列第三方立绘、表情和 Live2D 模型的使用条件，本站链接项目文档及截图。",
+        "en": "MIT covers the project code. The publisher documents separate terms for third-party artwork, stickers and the Live2D model. The atlas links to the project notes and screenshot.",
+        "ja": "MIT の対象はプロジェクトのコード。第三者の立ち絵・スタンプ・Live2D モデルには作者が別途記載した条件が適用されます。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-15",
+      "publicationDate": null,
+      "relations": [
+        {
+          "role": "usage-terms",
+          "title": "LICENSE",
+          "url": "https://github.com/MrXyu1453/AiPet/blob/c7c643f1c25fef3ceaca6200485256ff7237a03e/LICENSE"
+        },
+        {
+          "role": "asset-notice",
+          "title": "Live2D · README.md",
+          "url": "https://github.com/MrXyu1453/AiPet/blob/c7c643f1c25fef3ceaca6200485256ff7237a03e/assets/live2d/README.md"
+        },
+        {
+          "role": "project-screenshot",
+          "title": "Campfire · scene-campfire.jpg",
+          "url": "https://github.com/MrXyu1453/AiPet/blob/c7c643f1c25fef3ceaca6200485256ff7237a03e/docs/img/scene-campfire.jpg"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-15/mrxyu1453-ai-pet.json",
+        "sha256": "58562e16d39b9e67e29ad341896982b72fe228a094f849e71f6a8326b650721b",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-15T10:56:00.932Z",
+        "httpStatus": 200,
+        "scope": "Pinned README, MIT scope, project screenshot and the existing third-party Cubism model’s config and moc3 were verified. The app is a reuse reference, with original rigger still unconfirmed."
+      }
     }
   ],
   "interactiveStarEvidence": {
