@@ -356,6 +356,8 @@ Workfine の制作回顧、カワムラ と Ali の AI 4コマなど、作者の
 
 ### 🎬 アニメ・動画二次創作
 
+12 月 15 日に上位 20 件を再確認し、19 件の累計いいね数を更新しました。大きな魚の「One Last Kiss」カバーは前回の有効な観測値を掲載しています。「大肥魚が酔っぱらった」は 276,099 件で 7 位に上がりました。 [いいね観測と取得失敗の記録](../content/research/2026-12-15/bilibili-cumulative-likes-december-15-top-twenty.json)
+
 『AI 娘週刊』第8号の25作品を確認し、15件を追加しました。Bilibili 公式の累計いいね数、観測日時、元のカバー画像を掲載。残る10件は収録済みでした。 [『AI 娘週刊』第8号](https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-008/) · [Bilibili いいね数の観測記録](../content/research/2026-12-14/bilibili-cumulative-likes-december-14-weekly-008.json)
 
 「おやすみ童話」を第1夜から、GPT が竜を演じる第11夜まで投稿者の掲載順で読めます。 [全11夜の目次](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#claude-bedtime-tales-playlist) · [いいね観測記録](../content/research/2026-12-01/bilibili-cumulative-likes-bedtime-tales-and-deep.json)
@@ -495,6 +497,8 @@ Claude の短編やインタラクティブ動画、カバーを含む27件を�
 <a id="desktop-pets"></a>
 
 ### 🐾 ペット・インタラクティブ作品
+
+Perch に、白竜娘と莹莹が登場する作者公開のカバーとデモへのリンクを追加しました。更新版 README には ZipZipPipe のクレジットがあり、項目から v0.9.53 のリリースと莹莹の素材利用条件を確認できます。 [Perch](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#mingtianyou-perch-desktop-pet) · [カバーと出典の記録](../content/research/2026-12-15/mingtianyou-perch-desktop-supplement.json)
 
 クジラ娘ペットの4種類のポーズと、Mao コネクターに同梱されたアイコンを掲載しました。 [クジラ娘のポーズ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#deepseek-chan-fanpack-pet) · [Mao プラグインのアイコン](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#mao-live2d-connector)
 

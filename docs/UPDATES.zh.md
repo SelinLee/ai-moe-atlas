@@ -356,6 +356,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 
 ### 🎬 动画与视频二创
 
+12 月 15 日复查榜单前 20 名，更新 19 条累计点赞。《One Last Kiss》大肥鱼翻唱暂时沿用上次有效观测。《大肥鱼喝大了》升至第 7 名，累计 276,099 赞。 [点赞快照与失败记录](../content/research/2026-12-15/bilibili-cumulative-likes-december-15-top-twenty.json)
+
 逐条核对《AI 娘周刊》第 8 期的 25 支作品。已有 10 条出处，新增 15 支动画与视频二创，全部附 B 站官方累计点赞、观测时刻和原投稿封面。 [《AI 娘周刊》第 8 期](https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-008/) · [B 站点赞快照](../content/research/2026-12-14/bilibili-cumulative-likes-december-14-weekly-008.json)
 
 《睡前童话》已收齐十一夜，可以按作者顺序从第一夜读到 GPT 出演的《不情愿的龙》。 [十一夜目录](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#claude-bedtime-tales-playlist) · [点赞观测记录](../content/research/2026-12-01/bilibili-cumulative-likes-bedtime-tales-and-deep.json)
@@ -495,6 +497,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 <a id="desktop-pets"></a>
 
 ### 🐾 桌宠与交互项目
+
+Perch 补上作者发布的白龙娘与莹莹项目封面和角色演示。新版 README 署名 ZipZipPipe，原 v0.9.53 发布页和莹莹素材说明可从条目打开。 [Perch](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#mingtianyou-perch-desktop-pet) · [封面与来源记录](../content/research/2026-12-15/mingtianyou-perch-desktop-supplement.json)
 
 查看鲸鱼娘角色包的四种动作，以及 Mao 连接器实际使用的图标。 [鲸鱼娘四态预览](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#deepseek-chan-fanpack-pet) · [Mao 插件图标](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#mao-live2d-connector)
 

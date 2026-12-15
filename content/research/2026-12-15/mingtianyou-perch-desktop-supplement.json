@@ -1,0 +1,105 @@
+{
+  "url": "https://github.com/Mingtianyou/gptdragon-desktop-pet/blob/e791470df38abe6e6a5478b7ccae5910dcf39d0a/README.md",
+  "publication": "https://github.com/Mingtianyou/gptdragon-desktop-pet/blob/e791470df38abe6e6a5478b7ccae5910dcf39d0a/README.md",
+  "method": "isolated-headless-google-chrome",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-15T08:16:00.043Z",
+  "pinnedDocument": {
+    "path": "README.md",
+    "commit": "e791470df38abe6e6a5478b7ccae5910dcf39d0a",
+    "url": "https://github.com/Mingtianyou/gptdragon-desktop-pet/blob/e791470df38abe6e6a5478b7ccae5910dcf39d0a/README.md",
+    "rawUrl": "https://raw.githubusercontent.com/Mingtianyou/gptdragon-desktop-pet/e791470df38abe6e6a5478b7ccae5910dcf39d0a/README.md",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-15T08:16:00.043Z",
+    "sourceSha256": "f219dea737d910b1cdc82c8a00b9007258206cd39b3b58b72020c2db705cb13e",
+    "gitBlobSha": "1dbd98874b75442ff68e06d6595dee781ea4f37b",
+    "bytes": 11624
+  },
+  "declaration": {
+    "line": 2,
+    "text": "<img src=\"docs/assets/hero-banner.png\" alt=\"Perch for macOS — 液态玻璃 AI 桌面小搭档\" width=\"100%\" />"
+  },
+  "files": [
+    {
+      "path": "docs/assets/hero-banner.png",
+      "commit": "e791470df38abe6e6a5478b7ccae5910dcf39d0a",
+      "url": "https://github.com/Mingtianyou/gptdragon-desktop-pet/blob/e791470df38abe6e6a5478b7ccae5910dcf39d0a/docs/assets/hero-banner.png",
+      "rawUrl": "https://raw.githubusercontent.com/Mingtianyou/gptdragon-desktop-pet/e791470df38abe6e6a5478b7ccae5910dcf39d0a/docs/assets/hero-banner.png",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-15T08:16:02.737Z",
+      "sourceSha256": "4479ad3f562aab68208cc3510a087cab4529f0693307e5ef135bb20653480793",
+      "gitBlobSha": "0d2479e78c6f4eb5b3008274c923e21b4171f520",
+      "bytes": 659541,
+      "width": 1280,
+      "height": 500,
+      "format": "png"
+    },
+    {
+      "path": "docs/assets/demo-characters.gif",
+      "commit": "e791470df38abe6e6a5478b7ccae5910dcf39d0a",
+      "url": "https://github.com/Mingtianyou/gptdragon-desktop-pet/blob/e791470df38abe6e6a5478b7ccae5910dcf39d0a/docs/assets/demo-characters.gif",
+      "rawUrl": "https://raw.githubusercontent.com/Mingtianyou/gptdragon-desktop-pet/e791470df38abe6e6a5478b7ccae5910dcf39d0a/docs/assets/demo-characters.gif",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-15T08:16:05.163Z",
+      "sourceSha256": "5d31999ee64021681cba4ed29d052351c0cf85f41b7a76c1625ff6e28068007c",
+      "gitBlobSha": "aadf505721e9f75f9f905ab2f54a189a086dcb64",
+      "bytes": 2137428,
+      "width": 720,
+      "height": 340,
+      "format": "gif"
+    },
+    {
+      "path": "LICENSE",
+      "commit": "e791470df38abe6e6a5478b7ccae5910dcf39d0a",
+      "url": "https://github.com/Mingtianyou/gptdragon-desktop-pet/blob/e791470df38abe6e6a5478b7ccae5910dcf39d0a/LICENSE",
+      "rawUrl": "https://raw.githubusercontent.com/Mingtianyou/gptdragon-desktop-pet/e791470df38abe6e6a5478b7ccae5910dcf39d0a/LICENSE",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-15T08:16:00.000Z",
+      "sourceSha256": "346204dace8d02a6574ea03fbbd5cff0925e214660de7e737e348d99ee0bba19",
+      "gitBlobSha": "4487d359284b11875abb4228bd08d871aaada01d",
+      "bytes": 1068
+    }
+  ],
+  "documentation": {
+    "characters": {
+      "line": 27,
+      "text": "内置 **白龙娘** 与 **莹莹** 两位角色（也支持导入自定义 384×416 角色包），具备近距离头眼与发丝联动视线跟随、脚底固定软弹点击、双角色独立三档活跃度（安静 / 自然 / 活泼）以及丰富的自然生活感细节。"
+    },
+    "credit": {
+      "line": 161,
+      "text": "- **白龙娘角色设定原作致谢**：**@ZipZipPipe（bilibili）**"
+    },
+    "codeTerms": {
+      "line": 162,
+      "text": "- **应用源码与随包提示音**：适用 [MIT 许可](LICENSE)"
+    },
+    "artworkTerms": {
+      "line": 163,
+      "text": "- **莹莹素材与图标**：详见 [莹莹素材说明](macos/PublicArtwork/Yingying-NOTICE.md)"
+    },
+    "release": {
+      "line": 116,
+      "text": "### 方式一：安装已发布的版本（v0.9.53）"
+    }
+  },
+  "earlierEvidence": {
+    "path": "content/research/2026-12-11/mingtianyou-perch-desktop-pet.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "c736ed4d291252149d03f82ba76e6f7424f2fc19e7cd4f5dab3453f4a3cbe216"
+  },
+  "earlierPublication": "https://github.com/Mingtianyou/gptdragon-desktop-pet/blob/3165f1bac67a3a5736918a9ff509ea7717caffff/README.md",
+  "release": {
+    "tag": "v0.9.53",
+    "url": "https://github.com/Mingtianyou/gptdragon-desktop-pet/releases/tag/v0.9.53",
+    "publishedAt": "2026-12-03T18:02:56Z",
+    "metadataSha256": "8bcee0557aec823ecdde8598dd1b6c89be3cf468748c97467d8633e47ab3fafa",
+    "tagCommit": "3165f1bac67a3a5736918a9ff509ea7717caffff",
+    "asset": {
+      "filename": "Perch-Yingying-assets.zip",
+      "url": "https://github.com/Mingtianyou/gptdragon-desktop-pet/releases/download/v0.9.53/Perch-Yingying-assets.zip",
+      "sha256": "4570fea25405baf6094fe07820f644a855a5d9216c189d4b5e66bab524b79755",
+      "bytes": 531209975
+    }
+  },
+  "scope": "Verified the README, project banner and animated demonstration at a fixed Git commit. The README credits ZipZipPipe for White Dragon Girl, labels the code and included sounds MIT, and links separate Yingying terms. The banner links to upstream. Release v0.9.53 and its earlier documentation remain available separately."
+}

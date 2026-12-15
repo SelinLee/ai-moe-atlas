@@ -356,6 +356,8 @@ Six Gemini side stories by 萤火之森QWQ have been verified, including the cre
 
 ### 🎬 Animation & fan videos
 
+Rechecked the top 20 on December 15 and refreshed 19 cumulative like counts. The Fat Fish cover of “One Last Kiss” keeps its last verified count. “Big Fat Fish Had Too Much to Drink” moved to seventh with 276,099 likes. [Like observations and failed request](../content/research/2026-12-15/bilibili-cumulative-likes-december-15-top-twenty.json)
+
 Reviewed 25 works from AI Girl Weekly Issue 8. Fifteen new fan videos have original upload covers and official Bilibili like totals with observation times. Ten works already had entries. [AI Girl Weekly Issue 8](https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-008/) · [Bilibili like snapshot](../content/research/2026-12-14/bilibili-cumulative-likes-december-14-weekly-008.json)
 
 All eleven Bedtime Tales are listed in the creator’s order, through GPT’s appearance in The Reluctant Dragon. [All Eleven Nights](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#claude-bedtime-tales-playlist) · [Like Observations](../content/research/2026-12-01/bilibili-cumulative-likes-bedtime-tales-and-deep.json)
@@ -495,6 +497,8 @@ Two serials expanded · [冬冰 · AI Relay Station Apartment (23 episodes)](htt
 <a id="desktop-pets"></a>
 
 ### 🐾 Pets & interactive projects
+
+Perch now links to the creator’s project banner and demo showing White Dragon Girl and Yingying. The updated README credits ZipZipPipe. The entry links to the v0.9.53 release and Yingying artwork notice. [Perch](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#mingtianyou-perch-desktop-pet) · [Cover and source records](../content/research/2026-12-15/mingtianyou-perch-desktop-supplement.json)
 
 See four poses from the Whale Girl pet pack and the icon shipped with the Mao connector. [Whale Girl poses](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#deepseek-chan-fanpack-pet) · [Mao plugin icon](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#mao-live2d-connector)
 
