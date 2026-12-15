@@ -36,6 +36,8 @@ SelinLee 基于社区已有角色形象，用 AI 制作三视图、参考图、�
 
 ### 🎨 角色图鉴
 
+把六个已有作者出处接入角色图鉴和家族索引。Qoder 娘的奇幻版素材包包含标准立绘、Q 版和圆头像，逐张保留甶丶的署名、水印和 CC BY-NC-SA 4.0 证据。Qoder 三视图及 HappyWan、Mercury、MiniCPM、南北阁、Amazon Ergo 提供作者原件链接。涉及产品标志的使用条件另计。 [Qoder](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-qoder-cloud-messenger/) · [HappyWan](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-happywan-shadow-lantern/) · [Mercury](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-mercury-silver-racer/) · [MiniCPM](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-minicpm-stargazer/) · [Nanbeige](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-nanbeige-ink-architect/) · [Amazon Ergo](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-amazon-ergo-rail-conductor/)
+
 补齐 Green_Thursday 两个已有条目的作者图稿出处。Twin Muses 有双人图和两张单人图，Fides 休日篇有五张正文图。逐件保存尺寸与 SHA-256，转载条件待核。 [Twin Muses](https://selinlee.github.io/ai-moe-atlas/zh/characters/green-thursday-dalle3-twin-muses/) · [Fides](https://selinlee.github.io/ai-moe-atlas/zh/characters/green-thursday-midjourney-fides/)
 
 为 LongCat、阶跃、蚂蚁百灵、Gemma、云知声、腾讯混元和 Nano Banana 七个已有角色补齐 28 个作者原件入口，各有两张 Q 版和两张圆头像。Nano Banana 的两张 Q 版已按 CC BY-NC-SA 4.0 补入素材包，现有六张原图。 [Nano Banana](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-nano-banana/) · [LongCat](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-longcat/) · [StepFun](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-stepfun-dual-forms/) · [蚂蚁百灵](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-ant-ling-dual-forms/) · [七组作者出处与文件哈希](../content/research/2026-12-15/fuh-seven-character-chibi-avatar-originals.json)

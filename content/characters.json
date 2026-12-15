@@ -10923,5 +10923,527 @@
       "en": "CC BY-NC-SA 4.0 · Attribution, noncommercial, ShareAlike",
       "ja": "CC BY-NC-SA 4.0 · 作者表示・非営利・継承"
     }
+  },
+  {
+    "id": "fuh-qoder-cloud-messenger",
+    "entity": "qoder",
+    "kind": "collected",
+    "style": "anime",
+    "official": false,
+    "name": {
+      "zh": "Qoder 娘 · 云绒魔法信使",
+      "en": "Qoder Girl · Cloud Messenger",
+      "ja": "Qoder 娘 · 雲羽の魔法使い"
+    },
+    "description": {
+      "zh": "奶油色卷发、白色羽翼和金色鹅毛笔杖。",
+      "en": "A feather-winged messenger with cream curls and a gold quill staff.",
+      "ja": "クリーム色の巻き髪、白い羽、金の羽根ペンの杖を持つ使い。"
+    },
+    "story": {
+      "zh": "甶丶为阿里巴巴 Qoder 设计的非官方拟人。奇幻版以云绒信使为主角，科技版改用任务光卡。",
+      "en": "甶丶’s unofficial interpretation of Alibaba Qoder pairs a fantasy messenger with a technology outfit featuring floating task cards.",
+      "ja": "甶丶によるアリババ Qoder の非公式擬人化。幻想版は雲羽の使い、科技版は浮遊するタスクカードを使うデザイン。"
+    },
+    "features": {
+      "zh": "白色连帽斗篷、鸭蹼短靴、邮件挎包和金色对勾。素材包收录奇幻版的立绘、Q 版、圆头像。",
+      "en": "The design features a white hooded cape, webbed boots, a mail satchel, and gold check marks. The pack includes the fantasy portrait, chibi and round avatar.",
+      "ja": "白いフード付きマント、水かき風の靴、郵便かばん、金のチェックが特徴。素材パックには幻想版の立ち絵、デフォルメ立ち絵、丸型アイコンを収録。"
+    },
+    "author": "甶丶",
+    "authorUrl": "https://www.pixiv.net/users/72492206",
+    "source": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/qoder/%E8%AE%BE%E5%AE%9A.md",
+    "sourceTitle": "甶丶 · Qoder 娘原作设定",
+    "originalPublication": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/qoder/%E8%AE%BE%E5%AE%9A.md",
+    "sourceStatus": "creator-published",
+    "attribution": [
+      {
+        "name": "甶丶",
+        "url": "https://www.pixiv.net/users/72492206",
+        "role": "original-character",
+        "publication": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/qoder/%E8%AE%BE%E5%AE%9A.md"
+      }
+    ],
+    "method": "upstream-ai-assisted",
+    "license": "CC-BY-NC-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "downloadable": true,
+    "bg": "#fff0d6",
+    "color": "#a15a10",
+    "verifiedAt": "2026-12-15",
+    "origin": "web-collected",
+    "preview": "collected/fuh-qoder-cloud-messenger/portrait/preview.webp",
+    "assets": [
+      {
+        "id": "portrait",
+        "label": {
+          "zh": "奇幻版 · 云绒信使立绘",
+          "en": "Fantasy · Cloud Messenger portrait",
+          "ja": "幻想版 · 雲羽の使いの立ち絵"
+        }
+      },
+      {
+        "id": "chibi",
+        "label": {
+          "zh": "奇幻版 · Q 版",
+          "en": "Fantasy · Chibi",
+          "ja": "幻想版 · デフォルメ立ち絵"
+        }
+      },
+      {
+        "id": "avatar",
+        "label": {
+          "zh": "奇幻版 · 圆头像",
+          "en": "Fantasy · Round avatar",
+          "ja": "幻想版 · 円形アイコン"
+        }
+      }
+    ],
+    "provenanceNote": {
+      "zh": "整张作者 PNG 和署名水印按固定版本保存。奇幻版三视图的页首带独立产品标志，通过下方链接打开作者原件。",
+      "en": "The full creator PNGs and watermark are preserved at the pinned revision. Open the fantasy turnaround with its product mark in the header at the creator’s link below.",
+      "ja": "作者の固定版 PNG を透かしごと保存。幻想版の三面図は見出しに製品マークがあり、下のリンクから作者公開版を開けます。"
+    },
+    "licenseLabel": {
+      "zh": "CC BY-NC-SA 4.0 · 署名、非商业、相同方式共享",
+      "en": "CC BY-NC-SA 4.0 · Attribution, noncommercial, ShareAlike",
+      "ja": "CC BY-NC-SA 4.0 · 作者表示・非営利・継承"
+    },
+    "observations": [
+      {
+        "title": "qoder 三视图 科技.png",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/qoder/02_%E4%B8%89%E8%A7%86%E5%9B%BE/qoder%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E6%8A%80.png",
+        "publisher": "甶丶",
+        "reviewedAt": "2026-12-15"
+      },
+      {
+        "title": "qoder 三视图 奇幻.png",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/qoder/02_%E4%B8%89%E8%A7%86%E5%9B%BE/qoder%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E5%A5%87%E5%B9%BB.png",
+        "publisher": "甶丶",
+        "reviewedAt": "2026-12-15"
+      },
+      {
+        "title": "qoder Q版 b.png",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/qoder/04_Q%E7%89%88/qoder%20Q%E7%89%88%20b.png",
+        "publisher": "甶丶",
+        "reviewedAt": "2026-12-15"
+      },
+      {
+        "title": "qoder 头像 b.png",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/qoder/05_%E5%A4%B4%E5%83%8F/qoder%20%E5%A4%B4%E5%83%8F%20b.png",
+        "publisher": "甶丶",
+        "reviewedAt": "2026-12-15"
+      }
+    ]
+  },
+  {
+    "id": "fuh-happywan-shadow-lantern",
+    "entity": "happywan",
+    "kind": "reference",
+    "style": "anime",
+    "official": false,
+    "name": {
+      "zh": "HappyWan 娘 · 走马灯幻戏师",
+      "en": "HappyWan Girl · Lantern Shadow Puppeteer",
+      "ja": "HappyWan 娘 · 走馬灯の幻影師"
+    },
+    "description": {
+      "zh": "紫发走马灯幻戏师，另有携全息胶片装置的科技版。",
+      "en": "A black-and-violet shadow puppeteer, with a separate technology design using a holographic film reel.",
+      "ja": "黒と紫の髪の走馬灯の幻影師。科技版はホログラムのフィルム装置を備えます。"
+    },
+    "story": {
+      "zh": "甶丶用走马灯与奔马剪影表现万相，科技版把同一母题转成胶片逐帧放映。",
+      "en": "甶丶 depicts HappyWan through a revolving lantern and galloping silhouette. The technology outfit reworks them as a frame-by-frame film projection.",
+      "ja": "甶丶は回り灯籠と走る馬の影で HappyWan を表現。科技版では同じ着想をフィルムのコマ送りに置き換えています。"
+    },
+    "features": {
+      "zh": "紫金色声波、走马灯、奔马发钗和胶片环。",
+      "en": "Violet-and-gold sound waves, a revolving lantern, a horse hairpin and a film ring.",
+      "ja": "紫金色の音波、走馬灯、馬のかんざし、フィルムの輪。"
+    },
+    "author": "甶丶",
+    "authorUrl": "https://www.pixiv.net/users/72492206",
+    "source": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/wan/%E8%AE%BE%E5%AE%9A.md",
+    "sourceTitle": "甶丶 · HappyWan 娘原作设定",
+    "originalPublication": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/wan/%E8%AE%BE%E5%AE%9A.md",
+    "sourceStatus": "creator-published",
+    "attribution": [
+      {
+        "name": "甶丶",
+        "url": "https://www.pixiv.net/users/72492206",
+        "role": "original-character",
+        "publication": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/wan/%E8%AE%BE%E5%AE%9A.md"
+      }
+    ],
+    "method": "upstream-ai-assisted",
+    "license": "source-only",
+    "licenseUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/wan/%E8%AE%BE%E5%AE%9A.md",
+    "downloadable": false,
+    "bg": "#eee5ff",
+    "color": "#5d389c",
+    "verifiedAt": "2026-12-15",
+    "origin": "web-collected",
+    "preview": null,
+    "assets": [],
+    "provenanceNote": {
+      "zh": "作者许可涵盖其原创画面。产品标志与其他第三方元素的使用条件另计，本站为这些图稿提供作者原件链接。",
+      "en": "The creator’s license covers their original artwork. Product marks and other third-party elements have separate terms. The atlas links to the creator’s images.",
+      "ja": "作者の許諾は作者独自の絵に適用されます。製品マークなど第三者の要素は別条件です。図鑑は作者公開画像へのリンクを掲載。"
+    },
+    "observations": [
+      {
+        "title": "wan a 中.png",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/wan/01_%E7%AB%8B%E7%BB%98/wan%20a%20%E4%B8%AD.png",
+        "publisher": "甶丶",
+        "reviewedAt": "2026-12-15"
+      },
+      {
+        "title": "wan b 中.png",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/wan/01_%E7%AB%8B%E7%BB%98/wan%20b%20%E4%B8%AD.png",
+        "publisher": "甶丶",
+        "reviewedAt": "2026-12-15"
+      },
+      {
+        "title": "wan 三视图 科技.png",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/wan/02_%E4%B8%89%E8%A7%86%E5%9B%BE/wan%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E6%8A%80.png",
+        "publisher": "甶丶",
+        "reviewedAt": "2026-12-15"
+      },
+      {
+        "title": "wan 三视图 玄幻.png",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/wan/02_%E4%B8%89%E8%A7%86%E5%9B%BE/wan%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%8E%84%E5%B9%BB.png",
+        "publisher": "甶丶",
+        "reviewedAt": "2026-12-15"
+      }
+    ]
+  },
+  {
+    "id": "fuh-mercury-silver-racer",
+    "entity": "mercury",
+    "kind": "reference",
+    "style": "anime",
+    "official": false,
+    "name": {
+      "zh": "Mercury 娘 · 液银竞速",
+      "en": "Mercury Girl · Liquid-Silver Racer",
+      "ja": "Mercury 娘 · 液銀のレーサー"
+    },
+    "description": {
+      "zh": "银发骑师和青绿色赛车手两种身份，共用液银轨道与棋盘格球。",
+      "en": "Two looks, a silver-haired jockey and a teal racing driver, share liquid-silver rings and checkerboard spheres.",
+      "ja": "銀髪の騎手と青緑のレーサー。液銀の軌道と市松模様の球を共有します。"
+    },
+    "story": {
+      "zh": "甶丶借液态水银和竞速表现 Inception Labs 的 Mercury。赛马和赛车是同一人物的两套造型。",
+      "en": "甶丶 uses liquid mercury and racing to portray Inception Labs’ Mercury. The jockey and driver are two versions of the same character.",
+      "ja": "甶丶は液体の水銀と競走をもとに Inception Labs の Mercury を擬人化。騎手とレーサーは同じ人物の別衣装です。"
+    },
+    "features": {
+      "zh": "青碧挑染、液银星仪、棋盘格纹样和赛车终点旗。",
+      "en": "Teal hair accents, a silver orrery, checkerboard patterns and a racing flag.",
+      "ja": "青緑のメッシュ、液銀の天球儀、市松模様、チェッカーフラッグ。"
+    },
+    "author": "甶丶",
+    "authorUrl": "https://www.pixiv.net/users/72492206",
+    "source": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/mercury/%E8%AE%BE%E5%AE%9A.md",
+    "sourceTitle": "Mercury 娘 · 液银骑师与赛车手设定",
+    "originalPublication": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/mercury/%E8%AE%BE%E5%AE%9A.md",
+    "sourceStatus": "creator-published",
+    "attribution": [
+      {
+        "name": "甶丶",
+        "url": "https://www.pixiv.net/users/72492206",
+        "role": "original-character",
+        "publication": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/mercury/%E8%AE%BE%E5%AE%9A.md"
+      }
+    ],
+    "method": "upstream-ai-assisted",
+    "license": "source-only",
+    "licenseUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/mercury/%E8%AE%BE%E5%AE%9A.md",
+    "downloadable": false,
+    "bg": "#dff5f2",
+    "color": "#086663",
+    "verifiedAt": "2026-12-15",
+    "origin": "web-collected",
+    "preview": null,
+    "assets": [],
+    "provenanceNote": {
+      "zh": "作者许可涵盖其原创画面。产品标志与其他第三方元素的使用条件另计，本站为这些图稿提供作者原件链接。",
+      "en": "The creator’s license covers their original artwork. Product marks and other third-party elements have separate terms. The atlas links to the creator’s images.",
+      "ja": "作者の許諾は作者独自の絵に適用されます。製品マークなど第三者の要素は別条件です。図鑑は作者公開画像へのリンクを掲載。"
+    },
+    "observations": [
+      {
+        "title": "mercury a 中.png",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/mercury/01_%E7%AB%8B%E7%BB%98/mercury%20a%20%E4%B8%AD.png",
+        "publisher": "甶丶",
+        "reviewedAt": "2026-12-15"
+      },
+      {
+        "title": "mercury b 中.png",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/mercury/01_%E7%AB%8B%E7%BB%98/mercury%20b%20%E4%B8%AD.png",
+        "publisher": "甶丶",
+        "reviewedAt": "2026-12-15"
+      },
+      {
+        "title": "mercury 三视图 科技.png",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/mercury/02_%E4%B8%89%E8%A7%86%E5%9B%BE/mercury%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E6%8A%80.png",
+        "publisher": "甶丶",
+        "reviewedAt": "2026-12-15"
+      },
+      {
+        "title": "mercury 三视图 奇幻.png",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/mercury/02_%E4%B8%89%E8%A7%86%E5%9B%BE/mercury%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E5%A5%87%E5%B9%BB.png",
+        "publisher": "甶丶",
+        "reviewedAt": "2026-12-15"
+      }
+    ]
+  },
+  {
+    "id": "fuh-minicpm-stargazer",
+    "entity": "minicpm",
+    "kind": "reference",
+    "style": "anime",
+    "official": false,
+    "name": {
+      "zh": "MiniCPM 娘 · 观星守望者",
+      "en": "MiniCPM Girl · Star-Watching Guardian",
+      "ja": "MiniCPM 娘 · 星を見守る守護者"
+    },
+    "description": {
+      "zh": "深蓝星图披风、雪白围巾和悬浮星轨的拟人形象。",
+      "en": "A deep-blue star-chart cloak, a white scarf and floating orbital lines define the design.",
+      "ja": "深い青の星図マント、白いマフラー、浮かぶ星の軌道が特徴。"
+    },
+    "story": {
+      "zh": "甶丶将端侧 AI 模型 MiniCPM 画成观星执剑仙与冬日守望者，分别对应玄幻和科技设定。",
+      "en": "甶丶 personifies the on-device MiniCPM models as a fantasy stargazer and a winter guardian in the technology design.",
+      "ja": "甶丶は端末向けの MiniCPM を、玄幻版の星読みと科技版の冬の守り手として描いています。"
+    },
+    "features": {
+      "zh": "星轨发饰、雪白绒边、深蓝星空内衬与作者的端侧设定母题。",
+      "en": "Orbital hair ornaments, white fur trim, a deep-blue starry lining and the illustrator’s on-device computing motif.",
+      "ja": "星の軌道を模した髪飾り、白い毛皮の縁、深い青の星空の裏地。端末内処理を着想としたデザイン。"
+    },
+    "author": "甶丶",
+    "authorUrl": "https://www.pixiv.net/users/72492206",
+    "source": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/minicpm/%E8%AE%BE%E5%AE%9A.md",
+    "sourceTitle": "面壁娘 · MiniCPM 奇幻与科幻设定",
+    "originalPublication": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/minicpm/%E8%AE%BE%E5%AE%9A.md",
+    "sourceStatus": "creator-published",
+    "attribution": [
+      {
+        "name": "甶丶",
+        "url": "https://www.pixiv.net/users/72492206",
+        "role": "original-character",
+        "publication": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/minicpm/%E8%AE%BE%E5%AE%9A.md"
+      }
+    ],
+    "method": "upstream-ai-assisted",
+    "license": "source-only",
+    "licenseUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/minicpm/%E8%AE%BE%E5%AE%9A.md",
+    "downloadable": false,
+    "bg": "#e8edff",
+    "color": "#394990",
+    "verifiedAt": "2026-12-15",
+    "origin": "web-collected",
+    "preview": null,
+    "assets": [],
+    "provenanceNote": {
+      "zh": "作者许可涵盖其原创画面。产品标志与其他第三方元素的使用条件另计，本站为这些图稿提供作者原件链接。",
+      "en": "The creator’s license covers their original artwork. Product marks and other third-party elements have separate terms. The atlas links to the creator’s images.",
+      "ja": "作者の許諾は作者独自の絵に適用されます。製品マークなど第三者の要素は別条件です。図鑑は作者公開画像へのリンクを掲載。"
+    },
+    "observations": [
+      {
+        "title": "minicpm a 中.png",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/minicpm/01_%E7%AB%8B%E7%BB%98/minicpm%20a%20%E4%B8%AD.png",
+        "publisher": "甶丶",
+        "reviewedAt": "2026-12-15"
+      },
+      {
+        "title": "minicpm b 中.png",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/minicpm/01_%E7%AB%8B%E7%BB%98/minicpm%20b%20%E4%B8%AD.png",
+        "publisher": "甶丶",
+        "reviewedAt": "2026-12-15"
+      },
+      {
+        "title": "minicpm 三视图 玄幻.png",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/minicpm/02_%E4%B8%89%E8%A7%86%E5%9B%BE/minicpm%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%8E%84%E5%B9%BB.png",
+        "publisher": "甶丶",
+        "reviewedAt": "2026-12-15"
+      },
+      {
+        "title": "minicpm 三视图 科技.png",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/minicpm/02_%E4%B8%89%E8%A7%86%E5%9B%BE/minicpm%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E6%8A%80.png",
+        "publisher": "甶丶",
+        "reviewedAt": "2026-12-15"
+      }
+    ]
+  },
+  {
+    "id": "fuh-nanbeige-ink-architect",
+    "entity": "nanbeige",
+    "kind": "reference",
+    "style": "anime",
+    "official": false,
+    "name": {
+      "zh": "南北阁娘 · 执笔灵牛与双环架构师",
+      "en": "Nanbeige Girl · Ink Guardian and Ring Architect",
+      "ja": "南北閣娘 · 筆を持つ霊牛と双環の設計士"
+    },
+    "description": {
+      "zh": "白发墨玉角、牛铃与朱红腰封，搭配双环光轨。",
+      "en": "White hair, jade-dark horns, a bell and a red sash are paired with two trails of light.",
+      "ja": "白髪、墨玉色の角、鈴と朱色の帯に二本の光の輪が添えられています。"
+    },
+    "story": {
+      "zh": "甶丶以南北阁的建筑意象设计执笔灵牛，科技版用双环全息控制台呼应毛笔和墨光。",
+      "en": "甶丶 draws on Nanbeige’s pavilion motif for an ink-brush guardian. In the technology version, a holographic twin-ring console echoes the brush and ink trails.",
+      "ja": "甶丶は南北閣の楼閣を着想に、筆を持つ霊牛を制作。科技版では墨の軌跡を双環のホログラム操作盤に置き換えています。"
+    },
+    "features": {
+      "zh": "金色牛铃、红绳发辫、墨青披风和五柱阁楼图案。",
+      "en": "A gold bell, red-braided hair, a dark jade cape and a five-column pavilion motif.",
+      "ja": "金色の鈴、赤いひもの三つ編み、墨青のマント、五本柱の楼閣模様。"
+    },
+    "author": "甶丶",
+    "authorUrl": "https://www.pixiv.net/users/72492206",
+    "source": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/nanbeige/%E8%AE%BE%E5%AE%9A.md",
+    "sourceTitle": "南北阁娘 · 灵牛与双环架构师设定",
+    "originalPublication": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/nanbeige/%E8%AE%BE%E5%AE%9A.md",
+    "sourceStatus": "creator-published",
+    "attribution": [
+      {
+        "name": "甶丶",
+        "url": "https://www.pixiv.net/users/72492206",
+        "role": "original-character",
+        "publication": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/nanbeige/%E8%AE%BE%E5%AE%9A.md"
+      }
+    ],
+    "method": "upstream-ai-assisted",
+    "license": "source-only",
+    "licenseUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/nanbeige/%E8%AE%BE%E5%AE%9A.md",
+    "downloadable": false,
+    "bg": "#e2f4ed",
+    "color": "#066752",
+    "verifiedAt": "2026-12-15",
+    "origin": "web-collected",
+    "preview": null,
+    "assets": [],
+    "provenanceNote": {
+      "zh": "作者许可涵盖其原创画面。产品标志与其他第三方元素的使用条件另计，本站为这些图稿提供作者原件链接。",
+      "en": "The creator’s license covers their original artwork. Product marks and other third-party elements have separate terms. The atlas links to the creator’s images.",
+      "ja": "作者の許諾は作者独自の絵に適用されます。製品マークなど第三者の要素は別条件です。図鑑は作者公開画像へのリンクを掲載。"
+    },
+    "observations": [
+      {
+        "title": "nanbeige a 中.png",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/nanbeige/01_%E7%AB%8B%E7%BB%98/nanbeige%20a%20%E4%B8%AD.png",
+        "publisher": "甶丶",
+        "reviewedAt": "2026-12-15"
+      },
+      {
+        "title": "nanbeige b 中.png",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/nanbeige/01_%E7%AB%8B%E7%BB%98/nanbeige%20b%20%E4%B8%AD.png",
+        "publisher": "甶丶",
+        "reviewedAt": "2026-12-15"
+      },
+      {
+        "title": "nanbeige 三视图 玄幻.png",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/nanbeige/02_%E4%B8%89%E8%A7%86%E5%9B%BE/nanbeige%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%8E%84%E5%B9%BB.png",
+        "publisher": "甶丶",
+        "reviewedAt": "2026-12-15"
+      },
+      {
+        "title": "nanbeige 三视图 科技.png",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/nanbeige/02_%E4%B8%89%E8%A7%86%E5%9B%BE/nanbeige%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E6%8A%80.png",
+        "publisher": "甶丶",
+        "reviewedAt": "2026-12-15"
+      }
+    ]
+  },
+  {
+    "id": "fuh-amazon-ergo-rail-conductor",
+    "entity": "amazon-ergo",
+    "kind": "reference",
+    "style": "anime",
+    "official": false,
+    "name": {
+      "zh": "Amazon Ergo 娘 · 双时代列车长",
+      "en": "Amazon Ergo Girl · Railway Conductor",
+      "ja": "Amazon Ergo 娘 · 二つの時代の車掌"
+    },
+    "description": {
+      "zh": "橄榄绿制服、暖橙提灯与随行货箱构成列车长造型。",
+      "en": "An olive uniform, a warm orange lantern and a companion cargo crate define the conductor.",
+      "ja": "オリーブ色の制服、橙色のランタン、荷箱を携えた車掌。"
+    },
+    "story": {
+      "zh": "甶丶把 Amazon Ergo 的 Trainium 意象画成蒸汽列车长与磁浮专列调度长。",
+      "en": "甶丶 translates Amazon Ergo’s Trainium imagery into a steam-train conductor and a maglev dispatcher.",
+      "ja": "甶丶は Amazon Ergo の Trainium から着想し、蒸気列車の車掌と磁気浮上列車の運行係を描いています。"
+    },
+    "features": {
+      "zh": "橄榄绿帽、黑弧星徽、行李箱和成套轨道道具。",
+      "en": "An olive cap, an arced star badge, a suitcase and coordinated railway props.",
+      "ja": "オリーブ色の帽子、黒い弧の星章、トランクと鉄道の小物。"
+    },
+    "author": "甶丶",
+    "authorUrl": "https://www.pixiv.net/users/72492206",
+    "source": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/ergo/%E8%AE%BE%E5%AE%9A.md",
+    "sourceTitle": "Amazon Ergo 娘 · 蒸汽与磁浮列车长设定",
+    "originalPublication": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/ergo/%E8%AE%BE%E5%AE%9A.md",
+    "sourceStatus": "creator-published",
+    "attribution": [
+      {
+        "name": "甶丶",
+        "url": "https://www.pixiv.net/users/72492206",
+        "role": "original-character",
+        "publication": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/ergo/%E8%AE%BE%E5%AE%9A.md"
+      }
+    ],
+    "method": "upstream-ai-assisted",
+    "license": "source-only",
+    "licenseUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/ergo/%E8%AE%BE%E5%AE%9A.md",
+    "downloadable": false,
+    "bg": "#fff0d9",
+    "color": "#875617",
+    "verifiedAt": "2026-12-15",
+    "origin": "web-collected",
+    "preview": null,
+    "assets": [],
+    "provenanceNote": {
+      "zh": "作者许可涵盖其原创画面。产品标志与其他第三方元素的使用条件另计，本站为这些图稿提供作者原件链接。",
+      "en": "The creator’s license covers their original artwork. Product marks and other third-party elements have separate terms. The atlas links to the creator’s images.",
+      "ja": "作者の許諾は作者独自の絵に適用されます。製品マークなど第三者の要素は別条件です。図鑑は作者公開画像へのリンクを掲載。"
+    },
+    "observations": [
+      {
+        "title": "ergo a 中.png",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/ergo/01_%E7%AB%8B%E7%BB%98/ergo%20a%20%E4%B8%AD.png",
+        "publisher": "甶丶",
+        "reviewedAt": "2026-12-15"
+      },
+      {
+        "title": "ergo b 中.png",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/ergo/01_%E7%AB%8B%E7%BB%98/ergo%20b%20%E4%B8%AD.png",
+        "publisher": "甶丶",
+        "reviewedAt": "2026-12-15"
+      },
+      {
+        "title": "ergo 三视图 奇幻.png",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/ergo/02_%E4%B8%89%E8%A7%86%E5%9B%BE/ergo%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E5%A5%87%E5%B9%BB.png",
+        "publisher": "甶丶",
+        "reviewedAt": "2026-12-15"
+      },
+      {
+        "title": "ergo 三视图 科技.png",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/ergo/02_%E4%B8%89%E8%A7%86%E5%9B%BE/ergo%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E6%8A%80.png",
+        "publisher": "甶丶",
+        "reviewedAt": "2026-12-15"
+      }
+    ]
   }
 ]

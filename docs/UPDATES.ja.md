@@ -36,6 +36,8 @@ SelinLee がコミュニティのキャラクターを基に、AI で三面図�
 
 ### 🎨 キャラクター図鑑
 
+収録済みの作者出典6件をキャラクター図鑑とファミリー索引に追加。Qoder 娘の幻想版パックには立ち絵、デフォルメ立ち絵、丸型アイコンを各1点収録し、甶丶のクレジット、透かしと CC BY-NC-SA 4.0 の根拠を保持。Qoder の三面図および HappyWan、Mercury、MiniCPM、南北閣、Amazon Ergo の画像は作者公開版にリンク。製品マークには別途条件が適用されます。 [Qoder](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-qoder-cloud-messenger/) · [HappyWan](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-happywan-shadow-lantern/) · [Mercury](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-mercury-silver-racer/) · [MiniCPM](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-minicpm-stargazer/) · [Nanbeige](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-nanbeige-ink-architect/) · [Amazon Ergo](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-amazon-ergo-rail-conductor/)
+
 Green_Thursday の既存2項目に作者画像へのリンクを追加。Twin Muses は双子の絵と単体2点、Fides は休日篇の記事内画像5点。各画像の寸法と SHA-256 を記録し、転載条件は確認中。 [Twin Muses](https://selinlee.github.io/ai-moe-atlas/ja/characters/green-thursday-dalle3-twin-muses/) · [Fides](https://selinlee.github.io/ai-moe-atlas/ja/characters/green-thursday-midjourney-fides/)
 
 LongCat、StepFun、百霊、Gemma、Unisound、混元、Nano Banana の7組に、デフォルメ立ち絵と丸型アイコンを各2点、計28点の作者原画リンクを追加。Nano Banana のデフォルメ立ち絵2点を CC BY-NC-SA 4.0 の素材集に加え、原画は計6点になりました。 [Nano Banana](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-nano-banana/) · [LongCat](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-longcat/) · [StepFun](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-stepfun-dual-forms/) · [蟻グループ・百霊](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-ant-ling-dual-forms/) · [7組の出典とファイルハッシュ](../content/research/2026-12-15/fuh-seven-character-chibi-avatar-originals.json)
