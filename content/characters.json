@@ -2273,7 +2273,7 @@
   {
     "id": "ninon-coco",
     "entity": "claude",
-    "kind": "reference",
+    "kind": "collected",
     "style": "anime",
     "official": false,
     "name": {
@@ -2311,20 +2311,64 @@
       }
     ],
     "method": "ai-generated",
-    "license": "source-only",
-    "licenseUrl": "https://github.com/lmy414/ai-girl-stickers/issues/120",
-    "downloadable": false,
+    "license": "CC-BY-NC-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "downloadable": true,
     "bg": "#ffe9dc",
     "color": "#8d421f",
-    "verifiedAt": "2026-11-22",
+    "verifiedAt": "2026-12-15",
     "origin": "web-collected",
-    "preview": null,
-    "assets": [],
+    "preview": "collected/ninon-coco/terminal/preview.webp",
+    "assets": [
+      {
+        "id": "terminal",
+        "label": {
+          "zh": "钻出终端 · 独立立绘",
+          "en": "Stepping out of the terminal · Portrait",
+          "ja": "端末から出てくるココ・立ち絵"
+        }
+      },
+      {
+        "id": "design-sheet",
+        "label": {
+          "zh": "角色设定 · 正背面与备用服饰",
+          "en": "Character sheet · Front, back and alternate outfit",
+          "ja": "キャラクター設定・正面、背面、別衣装"
+        }
+      },
+      {
+        "id": "expressions",
+        "label": {
+          "zh": "表情图 · 八种表情",
+          "en": "Expression sheet · Eight reactions",
+          "ja": "表情集・8種類"
+        }
+      }
+    ],
     "provenanceNote": {
-      "zh": "作者在该投稿中声明 CC BY-NC 4.0，并记录 GPT 生成及发夹修整。图鉴提供作者署名和原投稿。",
-      "en": "The creator declares CC BY-NC 4.0 and documents GPT generation and hairclip retouching. The atlas credits and links to the submission.",
-      "ja": "作者は CC BY-NC 4.0 を明記し、GPT 生成とヘアクリップの修正を記録。図鑑では署名と原投稿を掲載。"
-    }
+      "zh": "Ninon 在第 120 和 130 号投稿中分别以 CC BY-NC 4.0 发布这些图片。非商业使用须署名、保留原帖和许可链接，并标明改动。作者注明使用 GPT 生成，发夹由朋友修整。图鉴保留原始 PNG，预览仅等比缩放、加留白与转换格式。产品名称和标志的权利另计。",
+      "en": "Ninon released these images under CC BY-NC 4.0 in submissions #120 and #130. Noncommercial reuse requires attribution, links to the original posts and license, and a note identifying changes. Ninon credits GPT generation and hairclip retouching by a friend. The atlas preserves the original PNGs and only scales, pads and converts the previews. Product names and marks retain their respective rights.",
+      "ja": "Ninon は投稿 #120 と #130 の各画像を CC BY-NC 4.0 で公開。非営利利用では作者名、原投稿とライセンスへのリンク、変更内容を記載してください。GPT 生成と友人によるヘアクリップの修正は作者の説明に基づきます。元の PNG を保存し、プレビューは等比リサイズ、余白追加、形式変換のみを行います。製品名と標章の権利は各権利者に帰属します。"
+    },
+    "licenseLabel": {
+      "zh": "CC BY-NC 4.0 · 署名、非商业",
+      "en": "CC BY-NC 4.0 · Attribution, noncommercial",
+      "ja": "CC BY-NC 4.0 · 作者表示・非営利"
+    },
+    "observations": [
+      {
+        "title": "Coco · #130",
+        "url": "https://github.com/lmy414/ai-girl-stickers/issues/130",
+        "publisher": "Ninon",
+        "reviewedAt": "2026-12-15"
+      },
+      {
+        "title": "Coco · Claude Code",
+        "url": "https://github.com/ninondev/cc-coco/blob/21368edaf0f0d52ed9775442c950f4574e885984/README.md",
+        "publisher": "Ninon",
+        "reviewedAt": "2026-12-15"
+      }
+    ]
   },
   {
     "id": "qinv-gemini-pro",
@@ -11090,33 +11134,7 @@
       "zh": "作者许可涵盖其原创画面。产品标志与其他第三方元素的使用条件另计，本站为这些图稿提供作者原件链接。",
       "en": "The creator’s license covers their original artwork. Product marks and other third-party elements have separate terms. The atlas links to the creator’s images.",
       "ja": "作者の許諾は作者独自の絵に適用されます。製品マークなど第三者の要素は別条件です。図鑑は作者公開画像へのリンクを掲載。"
-    },
-    "observations": [
-      {
-        "title": "wan a 中.png",
-        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/wan/01_%E7%AB%8B%E7%BB%98/wan%20a%20%E4%B8%AD.png",
-        "publisher": "甶丶",
-        "reviewedAt": "2026-12-15"
-      },
-      {
-        "title": "wan b 中.png",
-        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/wan/01_%E7%AB%8B%E7%BB%98/wan%20b%20%E4%B8%AD.png",
-        "publisher": "甶丶",
-        "reviewedAt": "2026-12-15"
-      },
-      {
-        "title": "wan 三视图 科技.png",
-        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/wan/02_%E4%B8%89%E8%A7%86%E5%9B%BE/wan%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E6%8A%80.png",
-        "publisher": "甶丶",
-        "reviewedAt": "2026-12-15"
-      },
-      {
-        "title": "wan 三视图 玄幻.png",
-        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/wan/02_%E4%B8%89%E8%A7%86%E5%9B%BE/wan%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%8E%84%E5%B9%BB.png",
-        "publisher": "甶丶",
-        "reviewedAt": "2026-12-15"
-      }
-    ]
+    }
   },
   {
     "id": "fuh-mercury-silver-racer",
@@ -11172,33 +11190,7 @@
       "zh": "作者许可涵盖其原创画面。产品标志与其他第三方元素的使用条件另计，本站为这些图稿提供作者原件链接。",
       "en": "The creator’s license covers their original artwork. Product marks and other third-party elements have separate terms. The atlas links to the creator’s images.",
       "ja": "作者の許諾は作者独自の絵に適用されます。製品マークなど第三者の要素は別条件です。図鑑は作者公開画像へのリンクを掲載。"
-    },
-    "observations": [
-      {
-        "title": "mercury a 中.png",
-        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/mercury/01_%E7%AB%8B%E7%BB%98/mercury%20a%20%E4%B8%AD.png",
-        "publisher": "甶丶",
-        "reviewedAt": "2026-12-15"
-      },
-      {
-        "title": "mercury b 中.png",
-        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/mercury/01_%E7%AB%8B%E7%BB%98/mercury%20b%20%E4%B8%AD.png",
-        "publisher": "甶丶",
-        "reviewedAt": "2026-12-15"
-      },
-      {
-        "title": "mercury 三视图 科技.png",
-        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/mercury/02_%E4%B8%89%E8%A7%86%E5%9B%BE/mercury%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E6%8A%80.png",
-        "publisher": "甶丶",
-        "reviewedAt": "2026-12-15"
-      },
-      {
-        "title": "mercury 三视图 奇幻.png",
-        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/mercury/02_%E4%B8%89%E8%A7%86%E5%9B%BE/mercury%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E5%A5%87%E5%B9%BB.png",
-        "publisher": "甶丶",
-        "reviewedAt": "2026-12-15"
-      }
-    ]
+    }
   },
   {
     "id": "fuh-minicpm-stargazer",
@@ -11254,33 +11246,7 @@
       "zh": "作者许可涵盖其原创画面。产品标志与其他第三方元素的使用条件另计，本站为这些图稿提供作者原件链接。",
       "en": "The creator’s license covers their original artwork. Product marks and other third-party elements have separate terms. The atlas links to the creator’s images.",
       "ja": "作者の許諾は作者独自の絵に適用されます。製品マークなど第三者の要素は別条件です。図鑑は作者公開画像へのリンクを掲載。"
-    },
-    "observations": [
-      {
-        "title": "minicpm a 中.png",
-        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/minicpm/01_%E7%AB%8B%E7%BB%98/minicpm%20a%20%E4%B8%AD.png",
-        "publisher": "甶丶",
-        "reviewedAt": "2026-12-15"
-      },
-      {
-        "title": "minicpm b 中.png",
-        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/minicpm/01_%E7%AB%8B%E7%BB%98/minicpm%20b%20%E4%B8%AD.png",
-        "publisher": "甶丶",
-        "reviewedAt": "2026-12-15"
-      },
-      {
-        "title": "minicpm 三视图 玄幻.png",
-        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/minicpm/02_%E4%B8%89%E8%A7%86%E5%9B%BE/minicpm%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%8E%84%E5%B9%BB.png",
-        "publisher": "甶丶",
-        "reviewedAt": "2026-12-15"
-      },
-      {
-        "title": "minicpm 三视图 科技.png",
-        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/minicpm/02_%E4%B8%89%E8%A7%86%E5%9B%BE/minicpm%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E6%8A%80.png",
-        "publisher": "甶丶",
-        "reviewedAt": "2026-12-15"
-      }
-    ]
+    }
   },
   {
     "id": "fuh-nanbeige-ink-architect",
@@ -11336,33 +11302,7 @@
       "zh": "作者许可涵盖其原创画面。产品标志与其他第三方元素的使用条件另计，本站为这些图稿提供作者原件链接。",
       "en": "The creator’s license covers their original artwork. Product marks and other third-party elements have separate terms. The atlas links to the creator’s images.",
       "ja": "作者の許諾は作者独自の絵に適用されます。製品マークなど第三者の要素は別条件です。図鑑は作者公開画像へのリンクを掲載。"
-    },
-    "observations": [
-      {
-        "title": "nanbeige a 中.png",
-        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/nanbeige/01_%E7%AB%8B%E7%BB%98/nanbeige%20a%20%E4%B8%AD.png",
-        "publisher": "甶丶",
-        "reviewedAt": "2026-12-15"
-      },
-      {
-        "title": "nanbeige b 中.png",
-        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/nanbeige/01_%E7%AB%8B%E7%BB%98/nanbeige%20b%20%E4%B8%AD.png",
-        "publisher": "甶丶",
-        "reviewedAt": "2026-12-15"
-      },
-      {
-        "title": "nanbeige 三视图 玄幻.png",
-        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/nanbeige/02_%E4%B8%89%E8%A7%86%E5%9B%BE/nanbeige%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%8E%84%E5%B9%BB.png",
-        "publisher": "甶丶",
-        "reviewedAt": "2026-12-15"
-      },
-      {
-        "title": "nanbeige 三视图 科技.png",
-        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/nanbeige/02_%E4%B8%89%E8%A7%86%E5%9B%BE/nanbeige%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E6%8A%80.png",
-        "publisher": "甶丶",
-        "reviewedAt": "2026-12-15"
-      }
-    ]
+    }
   },
   {
     "id": "fuh-amazon-ergo-rail-conductor",
@@ -11418,32 +11358,6 @@
       "zh": "作者许可涵盖其原创画面。产品标志与其他第三方元素的使用条件另计，本站为这些图稿提供作者原件链接。",
       "en": "The creator’s license covers their original artwork. Product marks and other third-party elements have separate terms. The atlas links to the creator’s images.",
       "ja": "作者の許諾は作者独自の絵に適用されます。製品マークなど第三者の要素は別条件です。図鑑は作者公開画像へのリンクを掲載。"
-    },
-    "observations": [
-      {
-        "title": "ergo a 中.png",
-        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/ergo/01_%E7%AB%8B%E7%BB%98/ergo%20a%20%E4%B8%AD.png",
-        "publisher": "甶丶",
-        "reviewedAt": "2026-12-15"
-      },
-      {
-        "title": "ergo b 中.png",
-        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/ergo/01_%E7%AB%8B%E7%BB%98/ergo%20b%20%E4%B8%AD.png",
-        "publisher": "甶丶",
-        "reviewedAt": "2026-12-15"
-      },
-      {
-        "title": "ergo 三视图 奇幻.png",
-        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/ergo/02_%E4%B8%89%E8%A7%86%E5%9B%BE/ergo%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E5%A5%87%E5%B9%BB.png",
-        "publisher": "甶丶",
-        "reviewedAt": "2026-12-15"
-      },
-      {
-        "title": "ergo 三视图 科技.png",
-        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/ergo/02_%E4%B8%89%E8%A7%86%E5%9B%BE/ergo%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E6%8A%80.png",
-        "publisher": "甶丶",
-        "reviewedAt": "2026-12-15"
-      }
-    ]
+    }
   }
 ]

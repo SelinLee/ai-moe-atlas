@@ -227054,6 +227054,66 @@
           "url": "https://xn--pssy23gqgbz2d718b.com/works/gemini202610240018.html"
         }
       ]
+    },
+    {
+      "id": "ninondev-cc-coco",
+      "category": "interactive",
+      "title": {
+        "zh": "小克 Coco · Claude Code 终端伙伴与桌宠",
+        "en": "Coco · Claude Code terminal companion and desktop pet",
+        "ja": "ココ · Claude Code の端末コンパニオンとデスクトップペット"
+      },
+      "sourceTitle": "Coco",
+      "url": "https://github.com/ninondev/cc-coco/blob/21368edaf0f0d52ed9775442c950f4574e885984/README.md",
+      "publisher": "ninondev",
+      "addedAt": "2026-12-15",
+      "publicationDate": null,
+      "summary": {
+        "zh": "Ninon 把小克 Coco 做成会随 Claude Code 状态变化的终端伙伴，也提供可拖动、可抚摸的桌宠。作者文档列出各平台的实测范围。",
+        "en": "Ninon’s Coco reacts to Claude Code activity in a terminal band and also appears as a movable, pettable desktop companion. The README lists the platforms the author tested.",
+        "ja": "Ninon のココは Claude Code の動作に反応する端末コンパニオン。移動させたりなでたりできるデスクトップペットもあります。動作確認済みの環境は作者の README を参照。"
+      },
+      "rights": {
+        "zh": "源码采用 MIT。ninondev 的小克美术采用 CC BY-NC 4.0。Claudie 的角色设计、大肥鱼图件和 Anthropic 商标另见作者逐项说明。",
+        "en": "Code uses MIT. Coco artwork by ninondev uses CC BY-NC 4.0. See the author’s separate notes for Claudie’s design, Blue Fat Fish artwork and Anthropic marks.",
+        "ja": "コードは MIT。ninondev のココの美術は CC BY-NC 4.0。Claudie のキャラクターデザイン、青い大きな魚の画像、Anthropic の標章は作者の個別の説明を参照。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "evidence": {
+        "path": "content/research/2026-12-15/ninondev-cc-coco.json",
+        "sha256": "51d7a1cb972c3d109ff49ffca23e22935a66a228b4c1f79bec991eda96029016",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-15T12:36:42.040Z",
+        "scope": "Publisher’s pinned README, separate art terms, original website recording and README still captured in isolated Chrome. The catalog links to the original demo and licensing documents."
+      },
+      "relations": [
+        {
+          "role": "atlas-character",
+          "title": "Ninon · Coco",
+          "url": "https://selinlee.github.io/ai-moe-atlas/zh/characters/ninon-coco/"
+        },
+        {
+          "role": "artwork-terms",
+          "title": "Ninon · Art license",
+          "url": "https://github.com/ninondev/cc-coco/blob/21368edaf0f0d52ed9775442c950f4574e885984/ART-LICENSE.md"
+        },
+        {
+          "role": "project-documentation",
+          "title": "Ninon · Project site source",
+          "url": "https://github.com/ninondev/cc-coco/blob/21368edaf0f0d52ed9775442c950f4574e885984/docs/index.html"
+        },
+        {
+          "role": "creator-demo",
+          "title": "Ninon · README demo still",
+          "url": "https://github.com/ninondev/cc-coco/blob/9104115a43b2e2a44e9b472030e699e221383fa4/demo.png"
+        }
+      ]
     }
   ],
   "interactiveStarEvidence": {

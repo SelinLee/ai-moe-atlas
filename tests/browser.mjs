@@ -19,6 +19,13 @@ try {
   // Release the previous locale's cached images, responses and downloads.
   const context=await browser.newContext({viewport:{width:1440,height:1000},acceptDownloads:true});
   const page=await context.newPage();
+  async function openCharacter(card,id){
+   const link=card.locator(`a[href$="/characters/${id}/"]`).first();
+   await Promise.all([
+    page.waitForURL(`${origin}/${lang}/characters/${id}/`,{waitUntil:'domcontentloaded'}),
+    link.click(),
+   ]);
+  }
   page.on('pageerror',e=>errors.push(e.message));
   page.on('response',r=>{if(r.url().startsWith(origin)&&r.status()>=400)errors.push(`${r.status()} ${r.url()}`);});
   console.log(`Checking ${lang} routes and downloads`);
@@ -95,15 +102,14 @@ try {
   assert.equal(await stepfunCards.count(),3);
   assert.ok(await stepfunCards.locator('a[href$="/characters/fuh-stepfun-dual-forms/"]').first().isVisible());
   assert.ok(await stepfunCards.locator('a[href$="/characters/zipzippipe-stepfun/"]').first().isVisible());
-  await stepfunCards.locator('a[href$="/characters/fuh-stepfun/"]').first().click();
+  await openCharacter(stepfunCards,'fuh-stepfun');
   assert.ok(await page.locator('main a[href="https://www.bilibili.com/opus/1250303372583501829"]').first().isVisible());
   assert.ok(await page.locator('main a[href="https://github.com/lmy414/ai-girl-stickers/issues/19"]').isVisible());
   assert.equal(await page.locator('main a[download], .detail-art img').count(),0);
   await page.goto(`${origin}/${lang}/?model=rwkv`,{waitUntil:'domcontentloaded'});
   const rwkvCard=page.locator('[data-card]:visible');
   assert.equal(await rwkvCard.count(),1);
-  await rwkvCard.locator('a[href$="/characters/zipzippipe-rwkv/"]').first().click();
-  await page.waitForURL(`${origin}/${lang}/characters/zipzippipe-rwkv/`);
+  await openCharacter(rwkvCard,'zipzippipe-rwkv');
   await page.locator('main a[href="https://www.pixiv.net/artworks/148186519"]').first().waitFor({state:'visible'});
   assert.ok(await page.locator('.detail-art img').isVisible());
   assert.ok(await page.locator('main a[download][href$="/packs/zipzippipe-rwkv.zip"]').isVisible());
@@ -111,7 +117,7 @@ try {
   const museCard=page.locator('[data-card]:visible');
   assert.equal(await museCard.count(),chars.filter(c=>c.entity==='muse').length);
   assert.ok(await museCard.locator('a[href$="/characters/fuh-muse-dual-forms/"]').first().isVisible());
-  await museCard.locator('a[href$="/characters/mk21-muse-miemie/"]').first().click();
+  await openCharacter(museCard,'mk21-muse-miemie');
   const miemieCredit=await page.locator('#credit').innerText();
   assert.ok(miemieCredit.includes('MK-21 与咩咩 (Muse)'));
   assert.ok(miemieCredit.includes('https://github.com/Me109K4C3/miemie-persona'));
@@ -119,7 +125,7 @@ try {
   assert.equal(await page.locator('a[download][href$="/original.png"]').count(),3);
   assert.ok(await page.locator('a[download][href$="/packs/mk21-muse-miemie.zip"]').isVisible());
   await page.goto(`${origin}/${lang}/?model=muse`,{waitUntil:'domcontentloaded'});
-  await museCard.locator('a[href$="/characters/shizhi-muse/"]').first().click();
+  await openCharacter(museCard,'shizhi-muse');
   assert.ok(await page.locator('a[href="https://www.bilibili.com/video/BV1jEnD6RE1t/"]').first().isVisible());
   assert.ok(await page.locator('a[href="https://creativecommons.org/licenses/by/4.0/"]').isVisible());
   assert.equal(await page.locator('main a[download], .detail-art img').count(),0);
@@ -128,7 +134,7 @@ try {
   assert.equal(await mistralCard.count(),3);
   assert.ok(await mistralCard.locator('a[href$="/characters/zipzippipe-mistral-first-portrait/"]').first().isVisible());
   assert.ok(await mistralCard.locator('a[href$="/characters/green-thursday-mistral-chorale/"]').first().isVisible());
-  await mistralCard.locator('a[href$="/characters/zipzippipe-mistral/"]').first().click();
+  await openCharacter(mistralCard,'zipzippipe-mistral');
   assert.ok(await page.locator('a[href="https://www.bilibili.com/opus/1236803362705375305"]').first().isVisible());
   assert.equal(await page.locator('main a[download], .detail-art img').count(),0);
   await page.goto(`${origin}/${lang}/?style=mascot`,{waitUntil:'domcontentloaded'});
@@ -139,19 +145,19 @@ try {
   const mascot={zh:'吉祥物',en:'Mascot',ja:'マスコット'}[lang];
   const mico=mascotCards.filter({has:page.locator('h2 a[href$="/characters/microsoft-mico/"]')});
   assert.equal(await mico.locator('.card-meta span').innerText(),`${official} · ${mascot}`);
-  await mico.locator('h2 a').click();
+  await openCharacter(mico,'microsoft-mico');
   assert.deepEqual((await page.locator('.detail-info .pill').allTextContents()).slice(1),[official,mascot]);
   assert.equal(await page.locator('main a[download], .detail-art img').count(),0);
   await page.goto(`${origin}/${lang}/?model=opencode`,{waitUntil:'domcontentloaded'});
   const opencodeCard=page.locator('[data-card]:visible');
   assert.equal(await opencodeCard.count(),1);
-  await opencodeCard.locator('a[href$="/characters/zipzippipe-opencode/"]').first().click();
+  await openCharacter(opencodeCard,'zipzippipe-opencode');
   assert.ok(await page.locator('a[href="https://www.bilibili.com/opus/1233069202138464289"]').first().isVisible());
   assert.equal(await page.locator('main a[download], .detail-art img').count(),0);
   await page.goto(`${origin}/${lang}/?model=mimo`,{waitUntil:'domcontentloaded'});
   const mimoCard=page.locator('[data-card]:visible');
   assert.equal(await mimoCard.count(),1);
-  await mimoCard.locator('a[href$="/characters/fuh-mimo/"]').first().click();
+  await openCharacter(mimoCard,'fuh-mimo');
   assert.ok(await page.locator('a[href="https://www.bilibili.com/opus/1242097128919007239"]').first().isVisible());
   assert.ok(await page.locator('a[href="https://github.com/lmy414/ai-girl-stickers/issues/35"]').isVisible());
   assert.ok(await page.locator('.detail-art img').isVisible());
@@ -165,7 +171,7 @@ try {
   assert.equal(await hunyuanCards.count(),4);
   assert.ok(await hunyuanCards.locator('a[href$="/characters/fuh-hunyuan/"]').first().isVisible());
   assert.ok(await hunyuanCards.locator('a[href$="/characters/fuh-hunyuan-dual-forms/"]').first().isVisible());
-  await hunyuanCards.locator('a[href$="/characters/aliang-hunyuan/"]').first().click();
+  await openCharacter(hunyuanCards,'aliang-hunyuan');
   assert.ok(await page.locator('main a[href="https://creativecommons.org/licenses/by-nc-sa/4.0/"]').isVisible());
   assert.ok(await page.locator('main a[href="https://www.bilibili.com/opus/1270053526331981826"]').first().isVisible());
   assert.equal(await page.locator('main a[download], .detail-art img').count(),0);
@@ -189,7 +195,7 @@ try {
   }
   await page.goto(`${origin}/${lang}/`,{waitUntil:'domcontentloaded'});await page.screenshot({path:`.qa/atlas-${lang}-mobile.png`,fullPage:false});
   await page.setViewportSize({width:1440,height:1000});
-  await page.goto(`${origin}/${lang}/?model=claude&style=pixel&kind=reference&q=Clawd`,{waitUntil:'domcontentloaded'});
+  await page.goto(`${origin}/${lang}/?model=claude&style=pixel&q=Clawd`,{waitUntil:'domcontentloaded'});
   const clawdMatches=page.locator('[data-card]:visible');
   assert.equal(await clawdMatches.count(),2);
   assert.ok(await clawdMatches.locator('h2 a[href$="/characters/anthropic-clawd-pixel/"]').isVisible());

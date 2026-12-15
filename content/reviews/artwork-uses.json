@@ -3025,10 +3025,34 @@
   },
   {
     "characterId": "ninon-coco",
-    "reviewedAt": "2026-11-22",
-    "reviewBasis": "Creator submission states CC BY-NC 4.0, GPT generation and human hairclip retouching. Two file hashes retained.",
-    "artworks": [],
-    "evidence": [],
+    "reviewedAt": "2026-12-15",
+    "reviewBasis": "The same creator’s two issue submissions explicitly license the individual images and confirm submission rights. All three public attachments match the corresponding PNGs in the pinned receiving archive byte for byte. The portrait in #130 depicts the same character as #120.",
+    "artworks": [
+      {
+        "assetId": "terminal",
+        "sha256": "a09253e32320f9fe12ff0c8248cbcdae40ebe20e57f798531140ba57c592b302"
+      },
+      {
+        "assetId": "design-sheet",
+        "sha256": "0f4bec70f3fc60dbf672f3d9637014a3de696cf369919873670624014d0a67fb"
+      },
+      {
+        "assetId": "expressions",
+        "sha256": "9c609573d775d11072bbb9d96eda53a62867ff20ac05e22e71c108a448d90697"
+      }
+    ],
+    "evidence": [
+      {
+        "sourceUrl": "https://github.com/lmy414/ai-girl-stickers/issues/120",
+        "localPath": "collected/ninon-coco/evidence/source-statement-1.json",
+        "sha256": "fb1dc69c04c27d0a7f7fe8f712acd179f215735a4c2c0d7c91686c939896542b"
+      },
+      {
+        "sourceUrl": "https://github.com/lmy414/ai-girl-stickers/issues/130",
+        "localPath": "collected/ninon-coco/evidence/source-statement-2.json",
+        "sha256": "b0f1504f4c83670a0704d217ef49deeb3320904ab7e545462418419129c48c03"
+      }
+    ],
     "evidenceUrl": "https://github.com/lmy414/ai-girl-stickers/issues/120",
     "attribution": [
       {
@@ -3040,11 +3064,11 @@
     ],
     "uses": {
       "featured": {
-        "decision": "unconfirmed",
+        "decision": "allowed",
         "conditions": {
-          "zh": "作者在该投稿中声明 CC BY-NC 4.0，并记录 GPT 生成及发夹修整。图鉴提供作者署名和原投稿。",
-          "en": "The creator declares CC BY-NC 4.0 and documents GPT generation and hairclip retouching. The atlas credits and links to the submission.",
-          "ja": "作者は CC BY-NC 4.0 を明記し、GPT 生成とヘアクリップの修正を記録。図鑑では署名と原投稿を掲載。"
+          "zh": "Ninon 在第 120 和 130 号投稿中分别以 CC BY-NC 4.0 发布这些图片。非商业使用须署名、保留原帖和许可链接，并标明改动。作者注明使用 GPT 生成，发夹由朋友修整。图鉴保留原始 PNG，预览仅等比缩放、加留白与转换格式。产品名称和标志的权利另计。",
+          "en": "Ninon released these images under CC BY-NC 4.0 in submissions #120 and #130. Noncommercial reuse requires attribution, links to the original posts and license, and a note identifying changes. Ninon credits GPT generation and hairclip retouching by a friend. The atlas preserves the original PNGs and only scales, pads and converts the previews. Product names and marks retain their respective rights.",
+          "ja": "Ninon は投稿 #120 と #130 の各画像を CC BY-NC 4.0 で公開。非営利利用では作者名、原投稿とライセンスへのリンク、変更内容を記載してください。GPT 生成と友人によるヘアクリップの修正は作者の説明に基づきます。元の PNG を保存し、プレビューは等比リサイズ、余白追加、形式変換のみを行います。製品名と標章の権利は各権利者に帰属します。"
         }
       },
       "social-cover": {
@@ -3064,11 +3088,11 @@
         }
       },
       "full-portrait": {
-        "decision": "unconfirmed",
+        "decision": "allowed",
         "conditions": {
-          "zh": "作者在该投稿中声明 CC BY-NC 4.0，并记录 GPT 生成及发夹修整。图鉴提供作者署名和原投稿。",
-          "en": "The creator declares CC BY-NC 4.0 and documents GPT generation and hairclip retouching. The atlas credits and links to the submission.",
-          "ja": "作者は CC BY-NC 4.0 を明記し、GPT 生成とヘアクリップの修正を記録。図鑑では署名と原投稿を掲載。"
+          "zh": "Ninon 在第 120 和 130 号投稿中分别以 CC BY-NC 4.0 发布这些图片。非商业使用须署名、保留原帖和许可链接，并标明改动。作者注明使用 GPT 生成，发夹由朋友修整。图鉴保留原始 PNG，预览仅等比缩放、加留白与转换格式。产品名称和标志的权利另计。",
+          "en": "Ninon released these images under CC BY-NC 4.0 in submissions #120 and #130. Noncommercial reuse requires attribution, links to the original posts and license, and a note identifying changes. Ninon credits GPT generation and hairclip retouching by a friend. The atlas preserves the original PNGs and only scales, pads and converts the previews. Product names and marks retain their respective rights.",
+          "ja": "Ninon は投稿 #120 と #130 の各画像を CC BY-NC 4.0 で公開。非営利利用では作者名、原投稿とライセンスへのリンク、変更内容を記載してください。GPT 生成と友人によるヘアクリップの修正は作者の説明に基づきます。元の PNG を保存し、プレビューは等比リサイズ、余白追加、形式変換のみを行います。製品名と標章の権利は各権利者に帰属します。"
         }
       },
       "intro-card": {

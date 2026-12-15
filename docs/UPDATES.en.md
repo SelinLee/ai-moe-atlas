@@ -36,6 +36,10 @@ SelinLee used AI to make turnarounds, character sheets, doodle avatars and emote
 
 ### 🎨 Character atlas
 
+Coco’s character page now previews the terminal portrait, front-and-back design sheet and eight expressions. The three original PNGs match the pinned archive. Submissions #120 and #130 record Ninon’s credit, CC BY-NC 4.0, GPT generation and a friend’s hairclip retouch. [Coco](https://selinlee.github.io/ai-moe-atlas/en/characters/ninon-coco/) · [Artwork review](../content/research/2026-12-15/ninon-coco-artwork-review.json)
+
+Five character pages now open all 13 of 甶丶’s originals for each design. Browse fantasy and tech portraits, turnarounds, chibi art, avatars and design notes. Art with product marks is available at the artist’s original source. [HappyWan](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-happywan-shadow-lantern/) · [Mercury](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-mercury-silver-racer/) · [MiniCPM](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-minicpm-stargazer/) · [Nanbeige](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-nanbeige-ink-architect/) · [Amazon Ergo](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-amazon-ergo-rail-conductor/) · [Pinned gallery evidence](../content/research/2026-12-15/fuh-six-families-creator-coverage-review.json)
+
 Connected six existing creator sources to the character and family indexes. The Qoder fantasy pack includes a full portrait, a chibi and a round avatar. Each retains 甶丶’s credit, watermark and CC BY-NC-SA 4.0 evidence. The Qoder turnarounds and the HappyWan, Mercury, MiniCPM, Nanbeige and Amazon Ergo artwork link to the creator. Product marks have separate terms. [Qoder](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-qoder-cloud-messenger/) · [HappyWan](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-happywan-shadow-lantern/) · [Mercury](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-mercury-silver-racer/) · [MiniCPM](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-minicpm-stargazer/) · [Nanbeige](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-nanbeige-ink-architect/) · [Amazon Ergo](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-amazon-ergo-rail-conductor/)
 
 Added direct creator links for two existing Green_Thursday entries. Twin Muses has a duo portrait and two solo portraits. Fides has five illustrations from her day-off chapter. Dimensions and SHA-256 values were recorded for each file. Reuse terms are pending. [Twin Muses](https://selinlee.github.io/ai-moe-atlas/en/characters/green-thursday-dalle3-twin-muses/) · [Fides](https://selinlee.github.io/ai-moe-atlas/en/characters/green-thursday-midjourney-fides/)
@@ -527,6 +531,8 @@ Two serials expanded · [冬冰 · AI Relay Station Apartment (23 episodes)](htt
 <a id="desktop-pets"></a>
 
 ### 🐾 Pets & interactive projects
+
+Added Ninon’s Coco terminal companion and desktop pet for Claude Code, with the author’s demo. The project documents MIT code, CC BY-NC 4.0 Coco artwork and separate terms for Claudie, Blue Fat Fish and product marks. [Desktop pet entry](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#ninondev-cc-coco) · [Project review](../content/research/2026-12-15/ninondev-cc-coco.json)
 
 Added individual Agent Stage motion links for all ten characters. Each 60-frame WebP was checked against the matching member of the creator’s pinned ZIP. [Agent Stage](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#agent-stage-motion-board) · [Verification](../content/research/2026-12-15/agent-stage-ten-pinned-animated-webps.json)
 

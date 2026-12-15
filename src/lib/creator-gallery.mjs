@@ -7,7 +7,7 @@ function identify(filename) {
   }
   const icon = filename.match(/^(Q版|头像) ([ab])$/);
   if (icon) return { kind: icon[1] === 'Q版' ? 'chibi' : 'avatar', variant: icon[2] === 'a' ? 'fantasy' : 'tech' };
-  if (filename === '三视图 奇幻') return { kind: 'views', variant: 'fantasy' };
+  if (filename === '三视图 奇幻' || filename === '三视图 玄幻') return { kind: 'views', variant: 'fantasy' };
   if (filename === '三视图 科技') return { kind: 'views', variant: 'tech' };
   if (filename === '补充设定') return { kind: 'notes', variant: null };
   throw new Error('Unknown gallery artwork: ' + filename);
@@ -36,5 +36,36 @@ export function creatorGallery(name, post, archive) {
     seen.add(key);
     return { ...design, page: item.page, url: file.url, width: item.width, height: item.height };
   });
-  return { url: post.url, pages };
+  return { url: post.url, pages, source: 'pixiv' };
+}
+
+export function pinnedCreatorGallery(name, archive) {
+  const { commit, url } = archive.pinnedDocument;
+  const encode = path => path.split('/').map(encodeURIComponent).join('/');
+  const folder = '角色/' + name + '/';
+  const pinned = 'https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/' + commit + '/';
+  if (!/^[a-f0-9]{40}$/.test(commit) || url !== pinned + encode(folder + '设定.md') ||
+      archive.url !== url || archive.files.length !== 13) {
+    throw new Error('Invalid pinned gallery source: ' + name);
+  }
+  const designs = new Set();
+  const items = archive.files.map(file => {
+    const basename = file.path.split('/').at(-1);
+    if (!file.path.startsWith(folder) || !basename.startsWith(name + ' ') || !basename.endsWith('.png') ||
+        file.commit !== commit || file.url !== pinned + encode(file.path) || file.httpStatus !== 200 ||
+        !/^[a-f0-9]{64}$/.test(file.sourceSha256) || !/^[a-f0-9]{40}$/.test(file.gitBlobSha) ||
+        !Number.isSafeInteger(file.width) || file.width < 1 || !Number.isSafeInteger(file.height) || file.height < 1) {
+      throw new Error('Unverified pinned gallery image: ' + file.path);
+    }
+    const design = identify(basename.slice(name.length + 1, -4));
+    const key = design.kind + '/' + design.variant;
+    if (designs.has(key)) throw new Error('Duplicate gallery design: ' + key);
+    designs.add(key);
+    return { ...design, url: file.url, width: file.width, height: file.height };
+  });
+  const variants = ['fantasy', 'tech', null];
+  const kinds = ['standard', 'small', 'large', 'views', 'chibi', 'avatar', 'notes'];
+  items.sort((a, b) => variants.indexOf(a.variant) - variants.indexOf(b.variant) ||
+    kinds.indexOf(a.kind) - kinds.indexOf(b.kind));
+  return { url, pages: items.map((item, i) => ({ ...item, page: i + 1 })), source: 'github' };
 }

@@ -36,6 +36,10 @@ SelinLee 基于社区已有角色形象，用 AI 制作三视图、参考图、�
 
 ### 🎨 角色图鉴
 
+小克 Coco 的角色页加入终端立绘、正背面设定表和八种表情，可预览或下载三张原始 PNG。逐张核对第 120、130 号投稿与固定版档案，保留 Ninon 的署名、CC BY-NC 4.0、GPT 生成和朋友修整发夹的说明。 [小克 Coco](https://selinlee.github.io/ai-moe-atlas/zh/characters/ninon-coco/) · [逐件核验](../content/research/2026-12-15/ninon-coco-artwork-review.json)
+
+甶丶的五个角色页各提供 13 张作者原图入口。可按奇幻、科技版查看各规格立绘、三视图、Q 版、头像及补充设定。带产品标志的图件由作者原页提供。 [HappyWan](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-happywan-shadow-lantern/) · [Mercury](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-mercury-silver-racer/) · [MiniCPM](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-minicpm-stargazer/) · [南北阁](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-nanbeige-ink-architect/) · [Amazon Ergo](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-amazon-ergo-rail-conductor/) · [固定版图集证据](../content/research/2026-12-15/fuh-six-families-creator-coverage-review.json)
+
 把六个已有作者出处接入角色图鉴和家族索引。Qoder 娘的奇幻版素材包包含标准立绘、Q 版和圆头像，逐张保留甶丶的署名、水印和 CC BY-NC-SA 4.0 证据。Qoder 三视图及 HappyWan、Mercury、MiniCPM、南北阁、Amazon Ergo 提供作者原件链接。涉及产品标志的使用条件另计。 [Qoder](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-qoder-cloud-messenger/) · [HappyWan](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-happywan-shadow-lantern/) · [Mercury](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-mercury-silver-racer/) · [MiniCPM](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-minicpm-stargazer/) · [Nanbeige](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-nanbeige-ink-architect/) · [Amazon Ergo](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-amazon-ergo-rail-conductor/)
 
 补齐 Green_Thursday 两个已有条目的作者图稿出处。Twin Muses 有双人图和两张单人图，Fides 休日篇有五张正文图。逐件保存尺寸与 SHA-256，转载条件待核。 [Twin Muses](https://selinlee.github.io/ai-moe-atlas/zh/characters/green-thursday-dalle3-twin-muses/) · [Fides](https://selinlee.github.io/ai-moe-atlas/zh/characters/green-thursday-midjourney-fides/)
@@ -527,6 +531,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 <a id="desktop-pets"></a>
 
 ### 🐾 桌宠与交互项目
+
+收录 Ninon 的 Claude Code 终端伙伴和小克 Coco 桌宠，目录可打开作者演示。许可证分别说明 MIT 源码、CC BY-NC 4.0 小克美术以及 Claudie、大肥鱼和产品标志的适用条件。 [桌宠条目](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#ninondev-cc-coco) · [项目核验](../content/research/2026-12-15/ninondev-cc-coco.json)
 
 Agent Stage 已补齐十个角色逐个打开的动效链接。每个文件都是 60 帧 WebP，与作者固定版压缩包的对应文件逐一核对。 [Agent Stage](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#agent-stage-motion-board) · [校验记录](../content/research/2026-12-15/agent-stage-ten-pinned-animated-webps.json)
 

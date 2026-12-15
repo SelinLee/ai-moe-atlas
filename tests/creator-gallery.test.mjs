@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
-import { creatorGallery } from '../src/lib/creator-gallery.mjs';
+import { creatorGallery, pinnedCreatorGallery } from '../src/lib/creator-gallery.mjs';
 
 const read = file => readFile(new URL('../content/' + file, import.meta.url));
 const json = async file => JSON.parse(await read(file));
@@ -46,4 +46,17 @@ test('creator gallery rejects changed files, reordered pages and floating GitHub
     edit(p, a);
     assert.throws(() => creatorGallery('mai', p, a), /Unverified gallery page/);
   }
+});
+
+test('pinned artist gallery sorts both forms and rejects files from another revision', async () => {
+  const archive = await json('research/2026-12-15/fuzhu-happywan-character-design-complete-artwork.json');
+  const gallery = pinnedCreatorGallery('wan', archive);
+  assert.equal(gallery.source, 'github');
+  assert.deepEqual(gallery.pages.map(item => item.variant), [
+    ...Array(6).fill('fantasy'), ...Array(6).fill('tech'), null,
+  ]);
+  assert.deepEqual(gallery.pages.slice(0, 6).map(item => item.kind),
+    ['standard', 'small', 'large', 'views', 'chibi', 'avatar']);
+  archive.files[0].commit = '0'.repeat(40);
+  assert.throws(() => pinnedCreatorGallery('wan', archive), /Unverified pinned gallery image/);
 });
