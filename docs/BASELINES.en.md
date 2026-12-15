@@ -6,7 +6,13 @@
 
 Collect one existing, traceable image that can be displayed for each AI before expanding asset variants. A site default is not an official, exclusive or universally accepted design.
 
-**December 14, 2026 · 31 of 51 AI families have a representative ready for display and download. The other 20 are under review.** [Current coverage](https://selinlee.github.io/ai-moe-atlas/en/models/)
+**December 15, 2026 · 32 of 52 AI families have a representative ready for display and download. The remaining 20 are under review.** [Current coverage](https://selinlee.github.io/ai-moe-atlas/en/models/)
+
+- Hermes joins the family index with 甶丶’s fantasy design. The CC BY-NC-SA 4.0 pack includes three portraits, a chibi and a round avatar with the artist’s original watermarks. The fantasy turnaround has a separate wing emblem in its header and is available through the creator’s page. [Hermes Girl · Olympian Messenger](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-hermes-olympian/) · [Five originals](https://selinlee.github.io/ai-moe-atlas/packs/fuh-hermes-olympian.zip) · [Artwork review](../content/research/2026-12-15/fuh-hermes-olympian-artwork-review.json)
+
+- Verified six creator originals for the existing GPT-OSS 120B entry: Traditional Chinese, English and Japanese character cards, the No. 17 main portrait and two wallpapers. Artwork redistribution terms are awaiting confirmation. [GPT-OSS 120B](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#larcgpt-gpt-oss-original) · [Files and hashes](../content/research/2026-12-15/larcgpt-gpt-oss-six-originals.json)
+
+- Rechecked nine original ZipZipPipe posts for 11 baseline candidates, including OpenCode, LobeHub and ZCode. The two creator replies about permissions explicitly concern Whale Girl. The tool designs remain available through their original source links. [Author comment review](../content/research/2026-12-15/zipzippipe-priority-portraits-author-comments.json)
 
 - Added two Nano Banana portraits and their turnarounds. MiMo gained a fantasy portrait and a round avatar. Codex gained the technology outfit’s three-size comparison sheet. [Nano Banana](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-nano-banana/) · [MiMo](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-mimo/) · [Codex](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-codex-mechanical-dragon/)
 

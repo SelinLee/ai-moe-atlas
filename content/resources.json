@@ -74718,14 +74718,14 @@
       "publisher": "larcgpt",
       "url": "https://github.com/larcgpt/ai-model-musume/blob/8899faddadb58f639722eb1db2e1e6458893246b/ChatGPT_GPT-OSS/ChatGPT_GPT-OSS_Main_1.png",
       "summary": {
-        "zh": "Main_1 图为作者用 ChatGPT 生成的科幻工程角色，发型和文字设定另有差异。该形象独立于 ZipZipPipe 的白龙娘。",
-        "en": "Main_1 is a creator-published ChatGPT-generated sci-fi engineer, whose hair differs from the written proposal. Separate from ZipZipPipe’s white dragon.",
-        "ja": "Main_1 は作者が ChatGPT で生成した SF エンジニア。髪型は文章案と異なる。ZipZipPipe の白龍娘とは独立。"
+        "zh": "larcgpt 将 GPT-OSS 120B 编为 17 号。固定版本可查看六张原图，包括英、日、繁中设定卡、主立绘和横竖两张壁纸。",
+        "en": "larcgpt assigns GPT-OSS 120B No. 17. Open six pinned originals: English, Japanese and Traditional Chinese character cards, a main portrait, and desktop and mobile wallpapers.",
+        "ja": "larcgpt は GPT-OSS 120B に17番を割り当てています。英語・日本語・繁体字の設定カード、メインの立ち絵、デスクトップとスマートフォンの壁紙、計6点の原画にリンクします。"
       },
       "rights": {
-        "zh": "仅收录公开出处，逐件展示、转载及改编许可尚未核定。",
-        "en": "Public source link only; artwork-specific display, republication and adaptation permissions are unconfirmed.",
-        "ja": "公開出典へのリンクのみ。画像ごとの表示・転載・改変許可は未確認。"
+        "zh": "作者公开了图像及制作说明。复查的固定版本未见单独的美术授权，图中也可见 OpenAI 图形标识。本条提供原文件链接。",
+        "en": "The creator published the artwork and its production notes. Artwork reuse terms remain unconfirmed for the reviewed commit, and the images feature OpenAI marks. The entry links to the original files.",
+        "ja": "作者は画像と制作の説明を公開。固定版ではイラストの再利用条件は未確認で、画像内には OpenAI のマークがあります。この項目は原画にリンクします。"
       },
       "evidence": {
         "path": "content/research/2026-11-25/larcgpt-gpt-oss-original.json",
@@ -74754,6 +74754,36 @@
           "role": "official-product",
           "title": "gpt-oss",
           "url": "https://github.com/openai/gpt-oss"
+        },
+        {
+          "role": "creator-character-settings",
+          "title": "larcgpt · AI 模型娘角色設定大總表",
+          "url": "https://github.com/larcgpt/ai-model-musume/blob/8899faddadb58f639722eb1db2e1e6458893246b/settings.md"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "GPT-OSS 120B · English character card",
+          "url": "https://github.com/larcgpt/ai-model-musume/blob/8899faddadb58f639722eb1db2e1e6458893246b/ChatGPT_GPT-OSS/ChatGPT_GPT-OSS_English_%E8%A7%92%E8%89%B2%E8%A8%AD%E5%AE%9A.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "GPT-OSS 120B · Desktop wallpaper",
+          "url": "https://github.com/larcgpt/ai-model-musume/blob/8899faddadb58f639722eb1db2e1e6458893246b/ChatGPT_GPT-OSS/ChatGPT_GPT-OSS_Wallpaper_1.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "GPT-OSS 120B · 日本語のキャラクター設定",
+          "url": "https://github.com/larcgpt/ai-model-musume/blob/8899faddadb58f639722eb1db2e1e6458893246b/ChatGPT_GPT-OSS/ChatGPT_GPT-OSS_%E6%97%A5%E6%96%87_%E8%A7%92%E8%89%B2%E8%A8%AD%E5%AE%9A.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "GPT-OSS 120B · 繁體中文角色設定",
+          "url": "https://github.com/larcgpt/ai-model-musume/blob/8899faddadb58f639722eb1db2e1e6458893246b/ChatGPT_GPT-OSS/ChatGPT_GPT-OSS_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87_%E8%A7%92%E8%89%B2%E8%A8%AD%E5%AE%9A.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "GPT-OSS 120B · Mobile wallpaper",
+          "url": "https://github.com/larcgpt/ai-model-musume/blob/8899faddadb58f639722eb1db2e1e6458893246b/ChatGPT_GPT-OSS/Mobile_Wallpaper_1.png"
         }
       ],
       "usage": "source-only",
@@ -223417,9 +223447,9 @@
         "ja": "甶丶が Nous Research の Hermes を、オリュンポスの神使とサイバーアーキテクトにデザイン。双蛇杖、翼、青い地球が両形態に共通し、作者は Mercury 娘と対になる作品に位置付けています。作者原画像13点へのリンクを収録。"
       },
       "rights": {
-        "zh": "甶丶按 CC BY-NC-SA 4.0 发布同人设定图。Hermes 蓝翼标的使用条件需另行核对。此条链接至作者的固定版本。",
-        "en": "甶丶 publishes the fan artwork under CC BY-NC-SA 4.0. Check the terms for the Hermes wing mark separately. This entry links to the artist’s pinned release.",
-        "ja": "甶丶は二次創作の設定画を CC BY-NC-SA 4.0 で公開しています。Hermes の翼のマークの利用条件は別途確認してください。作者の固定版にリンクします。"
+        "zh": "甶丶按 CC BY-NC-SA 4.0 发布同人设定图。图鉴素材包逐件核对了五张奇幻版原作。独立蓝翼标的使用条件另行核对，完整设定从作者页打开。",
+        "en": "甶丶 publishes the fan artwork under CC BY-NC-SA 4.0. The Atlas pack contains five individually reviewed fantasy originals. Check the terms for the separate wing emblem individually and open the full setting at the artist’s release.",
+        "ja": "甶丶は二次創作の設定画を CC BY-NC-SA 4.0 で公開。図鑑の素材パックは個別に確認した幻想版の原画5点です。独立した翼マークの利用条件は別途確認し、全設定は作者ページから参照できます。"
       },
       "usage": "source-only",
       "downloadable": false,
@@ -223533,6 +223563,11 @@
           "role": "same-model-community-project",
           "title": "Hermes Agent · DSH Pet",
           "url": "https://github.com/yucode-kk/dsh-pet/blob/b25125555f36126e8b3932c915919e8e52a09a29/README.md"
+        },
+        {
+          "role": "atlas-reviewed-originals",
+          "title": "AI Moe Atlas · Hermes fantasy artwork pack",
+          "url": "https://selinlee.github.io/ai-moe-atlas/packs/fuh-hermes-olympian.zip"
         }
       ]
     },

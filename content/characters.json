@@ -5542,14 +5542,14 @@
     "downloadable": false,
     "bg": "#e5f3ed",
     "color": "#346d63",
-    "verifiedAt": "2026-11-25",
+    "verifiedAt": "2026-12-15",
     "origin": "web-collected",
     "preview": null,
     "assets": [],
     "provenanceNote": {
-      "zh": "核对固定 Git 版本的 1024 × 1536 PNG 字节及 SHA-256。仓库无明确许可文件，图片不再分发。",
-      "en": "Verified the 1024 × 1536 PNG bytes and SHA-256 at a fixed Git revision. No explicit license file found; image not redistributed.",
-      "ja": "固定 Git 版の1024 × 1536 PNG バイトと SHA-256 を照合。許可ファイル未確認のため再配布しない。"
+      "zh": "已逐一核对固定版本的六张作者原图。原始入口是 17 号主立绘，三语设定卡与横竖壁纸见资源目录。美术转载及分发许可待核。",
+      "en": "Six creator originals were checked at the pinned commit. The source opens the No. 17 main portrait. The resource directory links the three language cards and wallpapers. Artwork reuse terms remain pending.",
+      "ja": "固定版の作者原画6点を個別に確認。原出典は17番のメイン立ち絵で、3言語の設定カードと壁紙は資料一覧から参照できます。転載・再配布条件は確認待ちです。"
     }
   },
   {
@@ -10570,6 +10570,108 @@
       "zh": "CC BY-NC-SA 4.0 · 署名、非商业、相同方式共享",
       "en": "CC BY-NC-SA 4.0 · Attribution, NonCommercial, ShareAlike",
       "ja": "CC BY-NC-SA 4.0 · 表示・非営利・継承"
+    }
+  },
+  {
+    "id": "fuh-hermes-olympian",
+    "entity": "hermes",
+    "kind": "collected",
+    "style": "anime",
+    "official": false,
+    "name": {
+      "zh": "Hermes 娘 · 奥林匹斯神使",
+      "en": "Hermes Girl · Olympian Messenger",
+      "ja": "Hermes 娘 · オリュンポスの神使"
+    },
+    "description": {
+      "zh": "白裙、蓝色星空披风与羽翼饰件的神使。她手执金色双蛇杖，托着一颗浮空的蓝色地球。",
+      "en": "A messenger in a white dress and star-blue cape with feather ornaments. She carries a gold caduceus and holds a floating blue globe.",
+      "ja": "白い衣装と星空の青いマント、羽根飾りをまとった神使。金色の双蛇杖を持ち、青い地球を浮かべています。"
+    },
+    "story": {
+      "zh": "甶丶以 Nous Research 的 Hermes 为原型，用古希腊信使造型绘制奇幻线，并与罗马神使 Mercury 娘互为姊妹篇。",
+      "en": "Inspired by Nous Research’s Hermes, 甶丶 portrays a messenger from Greek mythology and pairs her with the Roman messenger Mercury Girl.",
+      "ja": "甶丶は Nous Research の Hermes を古代ギリシャの神使として描き、ローマの神使 Mercury 娘と対になる作品にしています。"
+    },
+    "features": {
+      "zh": "黑色外翘长发、白色发箍、蓝瞳、星夜披风和羽翼凉鞋。五张原图包括三种全身比例、Q 版和圆头像。",
+      "en": "Black hair with flipped ends, a white headband, blue eyes, a starry cape and winged sandals. Five originals include three full-body proportions, a chibi and a round avatar.",
+      "ja": "毛先が外に跳ねた黒髪、白いカチューシャ、青い瞳、星空のマント、翼付きのサンダル。原画5点は3種類の頭身の立ち絵、デフォルメ立ち絵、丸いアイコンです。"
+    },
+    "author": "甶丶",
+    "authorUrl": "https://www.pixiv.net/users/72492206",
+    "source": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/hermes/%E8%AE%BE%E5%AE%9A.md",
+    "sourceTitle": "甶丶 · Hermes 娘（赫尔墨斯）· 角色设定",
+    "originalPublication": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/hermes/%E8%AE%BE%E5%AE%9A.md",
+    "sourceStatus": "creator-published",
+    "attribution": [
+      {
+        "name": "甶丶",
+        "url": "https://www.pixiv.net/users/72492206",
+        "role": "original-character",
+        "publication": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/hermes/%E8%AE%BE%E5%AE%9A.md"
+      }
+    ],
+    "method": "upstream-ai-assisted",
+    "license": "CC-BY-NC-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "downloadable": true,
+    "bg": "#e6ecfb",
+    "color": "#2045aa",
+    "verifiedAt": "2026-12-15",
+    "origin": "web-collected",
+    "preview": "collected/fuh-hermes-olympian/portrait/preview.webp",
+    "assets": [
+      {
+        "id": "portrait",
+        "label": {
+          "zh": "奇幻版 · 标准立绘",
+          "en": "Fantasy · Standard portrait",
+          "ja": "幻想版 · 標準の立ち絵"
+        }
+      },
+      {
+        "id": "tall-portrait",
+        "label": {
+          "zh": "奇幻版 · 高阶女神官",
+          "en": "Fantasy · High priestess portrait",
+          "ja": "幻想版 · 上級女神官の立ち絵"
+        }
+      },
+      {
+        "id": "small-portrait",
+        "label": {
+          "zh": "奇幻版 · 雏翼小信使",
+          "en": "Fantasy · Young courier silhouette",
+          "ja": "幻想版 · 小さな翼の使者"
+        }
+      },
+      {
+        "id": "chibi",
+        "label": {
+          "zh": "奇幻版 · Q 版",
+          "en": "Fantasy · Chibi",
+          "ja": "幻想版 · デフォルメ立ち絵"
+        }
+      },
+      {
+        "id": "avatar",
+        "label": {
+          "zh": "奇幻版 · 圆头像",
+          "en": "Fantasy · Round avatar",
+          "ja": "幻想版 · 円形アイコン"
+        }
+      }
+    ],
+    "provenanceNote": {
+      "zh": "按作者固定版本保留整张 PNG 和水印。奇幻版三视图页首可见单独的蓝翼标，这张三视图与科技版可从作者设定页打开。",
+      "en": "The full pinned PNGs and their watermarks are preserved. The fantasy turnaround has a separate blue wing emblem in its header. The turnaround and technology version can be opened from the artist’s settings page.",
+      "ja": "固定版の PNG を透かしごと保存。幻想版の三面図には見出しに独立した青い翼のマークがあります。三面図とテクノロジー版は作者の設定ページから見られます。"
+    },
+    "licenseLabel": {
+      "zh": "CC BY-NC-SA 4.0 · 署名、非商业、相同方式共享",
+      "en": "CC BY-NC-SA 4.0 · Attribution, noncommercial, ShareAlike",
+      "ja": "CC BY-NC-SA 4.0 · 作者表示・非営利・継承"
     }
   }
 ]

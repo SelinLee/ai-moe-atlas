@@ -6,7 +6,13 @@
 
 各 AI について、出典が明確で表示できる既存画像をまず一枚集めてから、素材を増やします。サイトの標準表示は公式・唯一・広く認定されたデザインという意味ではありません。
 
-**2026年12月14日 · AI 51組のうち31組に表示・ダウンロード可能な代表画像があり、残り20組は確認中です。** [現在の一覧](https://selinlee.github.io/ai-moe-atlas/ja/models/)
+**2026年12月15日 · AI 52組のうち32組に表示・ダウンロード可能な代表画像があり、残り20組は確認中です。** [現在の一覧](https://selinlee.github.io/ai-moe-atlas/ja/models/)
+
+- Hermes を一覧に追加し、甶丶の幻想版を選びました。立ち絵3点、デフォルメ立ち絵と丸型アイコンの計5点は透かしを保持し、CC BY-NC-SA 4.0 で収録。幻想版の三面図は見出しに独立した翼のマークがあり、作者の公開ページから参照できます。 [Hermes 娘 · オリュンポスの神使](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-hermes-olympian/) · [原画5点の素材集](https://selinlee.github.io/ai-moe-atlas/packs/fuh-hermes-olympian.zip) · [作品ごとの確認記録](../content/research/2026-12-15/fuh-hermes-olympian-artwork-review.json)
+
+- 既存の GPT-OSS 120B 項目に繁体字・英語・日本語の設定カード、17番のメイン立ち絵、横長と縦長の壁紙の計6点を追加で照合。再配布条件は引き続き確認中です。 [GPT-OSS 120B](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#larcgpt-gpt-oss-original) · [原画とハッシュ](../content/research/2026-12-15/larcgpt-gpt-oss-six-originals.json)
+
+- OpenCode、LobeHub、ZCode など11候補について、ZipZipPipe の元投稿9件を再確認しました。利用条件に触れた作者の返信2件はクジラ娘のものです。開発ツールの擬人化作品は元の公開先を案内しています。 [作者コメントの確認](../content/research/2026-12-15/zipzippipe-priority-portraits-author-comments.json)
 
 - Nano Banana 娘の立ち絵2点と三面図2点を追加しました。MiMo は幻想版の立ち絵と丸型アイコン、Codex はテクノロジー版の三段階比較図を補足しました。 [Nano Banana](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-nano-banana/) · [MiMo](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-mimo/) · [Codex](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-codex-mechanical-dragon/)
 

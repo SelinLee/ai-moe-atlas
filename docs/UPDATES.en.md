@@ -36,6 +36,8 @@ SelinLee used AI to make turnarounds, character sheets, doodle avatars and emote
 
 ### 🎨 Character atlas
 
+Hermes joins the family index with 甶丶’s fantasy design. The CC BY-NC-SA 4.0 pack includes three portraits, a chibi and a round avatar with the artist’s original watermarks. The fantasy turnaround has a separate wing emblem in its header and is available through the creator’s page. [Hermes Girl · Olympian Messenger](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-hermes-olympian/) · [Five originals](https://selinlee.github.io/ai-moe-atlas/packs/fuh-hermes-olympian.zip) · [Artwork review](../content/research/2026-12-15/fuh-hermes-olympian-artwork-review.json)
+
 Added both original chibi designs to 甶丶’s classic MOSS Girl pack, bringing it to six images. The character page links to two avatars and the community submission at the artist’s source. [Classic MOSS Girl](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-moss/) · [Artwork and license evidence](../content/research/2026-12-14/fuh-moss-classic-chibi-and-avatars.json)
 
 Added 甶丶’s standard fantasy portrait and both chibi drawings for Xiaohongshu’s Diandian. The pack contains six originals. The character page links to both round avatars at the artist’s source. [Xiaohongshu Diandian](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-dots-note/) · [Files and license evidence](../content/research/2026-12-14/fuh-dots-note-portraits-and-chibi.json)
@@ -697,6 +699,10 @@ The LFS hashes for all 106 Whale Girl animations in the pinned seven-character p
 <a id="sources"></a>
 
 ### 📚 Creator works & sources
+
+Verified six creator originals for the existing GPT-OSS 120B entry: Traditional Chinese, English and Japanese character cards, the No. 17 main portrait and two wallpapers. Artwork redistribution terms are awaiting confirmation. [GPT-OSS 120B](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#larcgpt-gpt-oss-original) · [Files and hashes](../content/research/2026-12-15/larcgpt-gpt-oss-six-originals.json)
+
+Rechecked nine original ZipZipPipe posts for 11 baseline candidates, including OpenCode, LobeHub and ZCode. The two creator replies about permissions explicitly concern Whale Girl. The tool designs remain available through their original source links. [Author comment review](../content/research/2026-12-15/zipzippipe-priority-portraits-author-comments.json)
 
 Added the shadow-play production article by りんくす. The original post includes the storyboard, creator cover and the embedded finished short on YouTube. [Tsukuyomi Academy · The Shadow Behind the Shōji](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#links-lt-tsukuyomi-shadow-play)
 

@@ -36,6 +36,8 @@ SelinLee 基于社区已有角色形象，用 AI 制作三视图、参考图、�
 
 ### 🎨 角色图鉴
 
+Hermes 纳入家族索引，选用甶丶的奇幻版。素材包收录三张立绘、Q 版和圆头像，均保留水印并采用 CC BY-NC-SA 4.0。奇幻三视图页首含独立翼标，可从作者原页查看。 [Hermes 娘 · 奥林匹斯神使](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-hermes-olympian/) · [5 张原图素材包](https://selinlee.github.io/ai-moe-atlas/packs/fuh-hermes-olympian.zip) · [逐件核验](../content/research/2026-12-15/fuh-hermes-olympian-artwork-review.json)
+
 甶丶的 MOSS 娘经典版补入奇幻、科技两张 Q 版原图，素材包现有六张。角色页还可直达两张头像和征集版的作者原件。 [MOSS 娘经典版](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-moss/) · [原画与授权证据](../content/research/2026-12-14/fuh-moss-classic-chibi-and-avatars.json)
 
 甶丶的小红书「点点」补齐幻想侧标准立绘与两张 Q 版，素材包现有 6 张原图。两张圆头像可在角色页查看作者原件。 [小红书点点](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-dots-note/) · [文件与许可核对](../content/research/2026-12-14/fuh-dots-note-portraits-and-chibi.json)
@@ -697,6 +699,10 @@ Hermes 桌宠插件、macOS 精灵帧版等新增项目附固定版说明。
 <a id="sources"></a>
 
 ### 📚 作者作品与出处
+
+为已收录的 GPT-OSS 120B 核对六张作者原图，包括繁中、英、日设定卡、17 号主立绘及横竖壁纸。逐件转载与分发许可待核。 [GPT-OSS 120B](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#larcgpt-gpt-oss-original) · [文件与校验值](../content/research/2026-12-15/larcgpt-gpt-oss-six-originals.json)
+
+复查 OpenCode、LobeHub、ZCode 等 11 个候选对应的 9 个 ZipZipPipe 原帖。两条涉及授权的作者回复明确指向鲸鱼娘。工具拟人作品仍保留原作入口。 [原帖评论复查](../content/research/2026-12-15/zipzippipe-priority-portraits-author-comments.json)
 
 收录りんくす的障子影戏制作随笔。原文章有分镜、作者封面和嵌入的 YouTube 完成片。 [月咏学园 ·《影子的真身》](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#links-lt-tsukuyomi-shadow-play)
 

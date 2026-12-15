@@ -36,6 +36,8 @@ SelinLee がコミュニティのキャラクターを基に、AI で三面図�
 
 ### 🎨 キャラクター図鑑
 
+Hermes を一覧に追加し、甶丶の幻想版を選びました。立ち絵3点、デフォルメ立ち絵と丸型アイコンの計5点は透かしを保持し、CC BY-NC-SA 4.0 で収録。幻想版の三面図は見出しに独立した翼のマークがあり、作者の公開ページから参照できます。 [Hermes 娘 · オリュンポスの神使](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-hermes-olympian/) · [原画5点の素材集](https://selinlee.github.io/ai-moe-atlas/packs/fuh-hermes-olympian.zip) · [作品ごとの確認記録](../content/research/2026-12-15/fuh-hermes-olympian-artwork-review.json)
+
 甶丶の MOSS 娘クラシック版に幻想・テクノロジーのちびキャラ原画2点を追加し、素材集は計6点に。アイコン2点と公募版はキャラクターページから作者の原画を閲覧できます。 [MOSS 娘クラシック版](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-moss/) · [原画と利用条件の記録](../content/research/2026-12-14/fuh-moss-classic-chibi-and-avatars.json)
 
 甶丶による小紅書「点点」の幻想側の標準立ち絵とちびキャラ2点を追加。素材集は原画6点で、丸型アイコン2点はキャラクターページから作者の原画を閲覧できます。 [小紅書「点点」](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-dots-note/) · [ファイルと利用条件](../content/research/2026-12-14/fuh-dots-note-portraits-and-chibi.json)
@@ -697,6 +699,10 @@ Hermes ペットと macOS スプライト版などを固定版の資料ととも
 <a id="sources"></a>
 
 ### 📚 作者の作品と出典
+
+既存の GPT-OSS 120B 項目に繁体字・英語・日本語の設定カード、17番のメイン立ち絵、横長と縦長の壁紙の計6点を追加で照合。再配布条件は引き続き確認中です。 [GPT-OSS 120B](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#larcgpt-gpt-oss-original) · [原画とハッシュ](../content/research/2026-12-15/larcgpt-gpt-oss-six-originals.json)
+
+OpenCode、LobeHub、ZCode など11候補について、ZipZipPipe の元投稿9件を再確認しました。利用条件に触れた作者の返信2件はクジラ娘のものです。開発ツールの擬人化作品は元の公開先を案内しています。 [作者コメントの確認](../content/research/2026-12-15/zipzippipe-priority-portraits-author-comments.json)
 
 りんくすの障子影絵の制作記事を追加しました。原文に絵コンテ、作者公開のカバー、完成映像の YouTube 埋め込みがあります。 [月詠学園 · 障子影絵奇譚『影の正体』](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#links-lt-tsukuyomi-shadow-play)
 

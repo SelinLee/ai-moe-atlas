@@ -6,7 +6,13 @@
 
 目标：先为索引内每个 AI 收集一张可展示、可溯源的已有形象，再扩充表情与素材。本站默认展示不表示官方、唯一或社区公认版本。
 
-**2026-12-14 · 51 个 AI 家族中，31 个已有可展示与下载的代表形象，20 个仍在核对。** [实时覆盖表](https://selinlee.github.io/ai-moe-atlas/zh/models/)
+**2026-12-15 · 52 个 AI 家族中，32 个已有可展示与下载的代表形象，20 个仍在核对。** [实时覆盖表](https://selinlee.github.io/ai-moe-atlas/zh/models/)
+
+- Hermes 纳入家族索引，选用甶丶的奇幻版。素材包收录三张立绘、Q 版和圆头像，均保留水印并采用 CC BY-NC-SA 4.0。奇幻三视图页首含独立翼标，可从作者原页查看。 [Hermes 娘 · 奥林匹斯神使](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-hermes-olympian/) · [5 张原图素材包](https://selinlee.github.io/ai-moe-atlas/packs/fuh-hermes-olympian.zip) · [逐件核验](../content/research/2026-12-15/fuh-hermes-olympian-artwork-review.json)
+
+- 为已收录的 GPT-OSS 120B 核对六张作者原图，包括繁中、英、日设定卡、17 号主立绘及横竖壁纸。逐件转载与分发许可待核。 [GPT-OSS 120B](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#larcgpt-gpt-oss-original) · [文件与校验值](../content/research/2026-12-15/larcgpt-gpt-oss-six-originals.json)
+
+- 复查 OpenCode、LobeHub、ZCode 等 11 个候选对应的 9 个 ZipZipPipe 原帖。两条涉及授权的作者回复明确指向鲸鱼娘。工具拟人作品仍保留原作入口。 [原帖评论复查](../content/research/2026-12-15/zipzippipe-priority-portraits-author-comments.json)
 
 - 新增 Nano Banana 娘双造型的两张立绘和两张三视图。MiMo 增补奇幻立绘和圆头像，Codex 增补科技侧三档对比图。 [Nano Banana](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-nano-banana/) · [MiMo](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-mimo/) · [Codex](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-codex-mechanical-dragon/)
 

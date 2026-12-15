@@ -1,0 +1,397 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "reviewedAt": "2026-12-15",
+  "author": "ZipZipPipe",
+  "scope": "Public Bilibili author comments within the first twenty returned top-level threads, and the nested replies included by Bilibili. The two retrieved licensing statements explicitly concern Whale Girl. No reuse grant for the eleven tool designs was located in these replies.",
+  "posts": [
+    {
+      "id": "1233069202138464289",
+      "source": {
+        "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1233069202138464289",
+        "observedAt": "2026-12-15T10:03:00.857Z",
+        "status": 200,
+        "sha256": "23ad0fb46dd3d24b4c05264213c1f97364298cb3b4fea6c89ad9ea5db19a5080",
+        "code": 0
+      },
+      "publication": "https://www.bilibili.com/opus/1233069202138464289",
+      "owner": {
+        "name": "ZipZipPipe",
+        "mid": 4168597,
+        "publishedAt": "1785934696"
+      },
+      "commentMetadata": {
+        "id": "404405432",
+        "type": 11
+      },
+      "comments": {
+        "url": "https://api.bilibili.com/x/v2/reply?type=11&oid=404405432&pn=1&ps=20&sort=1",
+        "observedAt": "2026-12-15T10:03:01.335Z",
+        "status": 200,
+        "code": 0,
+        "sha256": "08008fd2638049b57f810d9d01e4e1b8e55d9edbdc926a703c37f09e059458a9",
+        "checked": 8,
+        "authorReplies": [
+          {
+            "id": "310592304401",
+            "root": 0,
+            "author": "ZipZipPipe",
+            "text": "鲸鱼娘形象基于@上善无形 原创角色二创，依CC BY-NC-SA 4.0非商业使用，二创同协议授权。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1257825333538717705",
+      "source": {
+        "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1257825333538717705",
+        "observedAt": "2026-12-15T10:03:01.822Z",
+        "status": 200,
+        "sha256": "29f634cdacaa741a22f11b66fd9f84c530ee3a4ac2a4c1a3c4efde590a288804",
+        "code": 0
+      },
+      "publication": "https://www.bilibili.com/opus/1257825333538717705",
+      "owner": {
+        "name": "ZipZipPipe",
+        "mid": 4168597,
+        "publishedAt": "1791698682"
+      },
+      "commentMetadata": {
+        "id": "411932469",
+        "type": 11
+      },
+      "comments": {
+        "url": "https://api.bilibili.com/x/v2/reply?type=11&oid=411932469&pn=1&ps=20&sort=1",
+        "observedAt": "2026-12-15T10:03:02.276Z",
+        "status": 200,
+        "code": 0,
+        "sha256": "e8f26d9ae70d28594b6c720b17274104af32bda7c8c3e0d20328a8a6d1aa5ad2",
+        "checked": 11,
+        "authorReplies": [
+          {
+            "id": "316761032465",
+            "root": 316760721121,
+            "author": "ZipZipPipe",
+            "text": "我去，我又打错了"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1258988140077514757",
+      "source": {
+        "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1258988140077514757",
+        "observedAt": "2026-12-15T10:03:02.755Z",
+        "status": 200,
+        "sha256": "7fdc8942199ccb63e279b9dc9fca1e1caf68cc0ddd769b231943a6577220caef",
+        "code": 0
+      },
+      "publication": "https://www.bilibili.com/opus/1258988140077514757",
+      "owner": {
+        "name": "ZipZipPipe",
+        "mid": 4168597,
+        "publishedAt": "1791969419"
+      },
+      "commentMetadata": {
+        "id": "412212364",
+        "type": 11
+      },
+      "comments": {
+        "url": "https://api.bilibili.com/x/v2/reply?type=11&oid=412212364&pn=1&ps=20&sort=1",
+        "observedAt": "2026-12-15T10:03:03.199Z",
+        "status": 200,
+        "code": 0,
+        "sha256": "a64d2f31922e45b6b80c68b2666a5b5252156ff346152804b59271a2ecd55482",
+        "checked": 8,
+        "authorReplies": []
+      }
+    },
+    {
+      "id": "1254840996970102805",
+      "source": {
+        "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1254840996970102805",
+        "observedAt": "2026-12-15T10:03:03.733Z",
+        "status": 200,
+        "sha256": "0172c3ca11ac98be36f554adcf93be86ebde55dc17393b94ff1b6eddc12d38ef",
+        "code": 0
+      },
+      "publication": "https://www.bilibili.com/opus/1254840996970102805",
+      "owner": {
+        "name": "ZipZipPipe",
+        "mid": 4168597,
+        "publishedAt": "1791003837"
+      },
+      "commentMetadata": {
+        "id": "411117688",
+        "type": 11
+      },
+      "comments": {
+        "url": "https://api.bilibili.com/x/v2/reply?type=11&oid=411117688&pn=1&ps=20&sort=1",
+        "observedAt": "2026-12-15T10:03:04.283Z",
+        "status": 200,
+        "code": 0,
+        "sha256": "3d8182e450c447670e67212ec72ec9981c0f1c7c7aab32839726f9587abd001e",
+        "checked": 7,
+        "authorReplies": [
+          {
+            "id": "315861728241",
+            "root": 319436854480,
+            "author": "ZipZipPipe",
+            "text": "战狼（）"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1243825685770797113",
+      "source": {
+        "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1243825685770797113",
+        "observedAt": "2026-12-15T10:03:04.728Z",
+        "status": 200,
+        "sha256": "8cfb48eb7d5917d4d1c25d9b37aefd71e43cbf03eddd091907049425fd40b5a8",
+        "code": 0
+      },
+      "publication": "https://www.bilibili.com/opus/1243825685770797113",
+      "owner": {
+        "name": "ZipZipPipe",
+        "mid": 4168597,
+        "publishedAt": "1788439135"
+      },
+      "commentMetadata": {
+        "id": "407981037",
+        "type": 11
+      },
+      "comments": {
+        "url": "https://api.bilibili.com/x/v2/reply?type=11&oid=407981037&pn=1&ps=20&sort=1",
+        "observedAt": "2026-12-15T10:03:05.349Z",
+        "status": 200,
+        "code": 0,
+        "sha256": "46daa7f9851e25b33dc9bafff5d241e2a1408f93019f2cf5a3e86122750ea02f",
+        "checked": 6,
+        "authorReplies": [
+          {
+            "id": "312834939073",
+            "root": 316284030800,
+            "author": "ZipZipPipe",
+            "text": "是有点，主要是nai的主界面也这个配色，和肥鱼头发撞了"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1240327263126290448",
+      "source": {
+        "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1240327263126290448",
+        "observedAt": "2026-12-15T10:03:05.944Z",
+        "status": 200,
+        "sha256": "c33fc6b6a20a540ac473742124ba61bc321a55c70bb502cac77de4005a6ec633",
+        "code": 0
+      },
+      "publication": "https://www.bilibili.com/opus/1240327263126290448",
+      "owner": {
+        "name": "ZipZipPipe",
+        "mid": 4168597,
+        "publishedAt": "1787624595"
+      },
+      "commentMetadata": {
+        "id": "406818435",
+        "type": 11
+      },
+      "comments": {
+        "url": "https://api.bilibili.com/x/v2/reply?type=11&oid=406818435&pn=1&ps=20&sort=1",
+        "observedAt": "2026-12-15T10:03:06.436Z",
+        "status": 200,
+        "code": 0,
+        "sha256": "ab509622ff70d6f580096dfc2e570f852f2c263b1d1c0a460f5efcb7e577ba6c",
+        "checked": 4,
+        "authorReplies": []
+      }
+    },
+    {
+      "id": "1246404332576833541",
+      "source": {
+        "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1246404332576833541",
+        "observedAt": "2026-12-15T10:03:06.870Z",
+        "status": 200,
+        "sha256": "194510756085a0943aacc15bec3d11bbe54c01ab6925d68ad62894bd64dd386d",
+        "code": 0
+      },
+      "publication": "https://www.bilibili.com/opus/1246404332576833541",
+      "owner": {
+        "name": "ZipZipPipe",
+        "mid": 4168597,
+        "publishedAt": "1789039523"
+      },
+      "commentMetadata": {
+        "id": "408706750",
+        "type": 11
+      },
+      "comments": {
+        "url": "https://api.bilibili.com/x/v2/reply?type=11&oid=408706750&pn=1&ps=20&sort=1",
+        "observedAt": "2026-12-15T10:03:07.932Z",
+        "status": 200,
+        "code": 0,
+        "sha256": "f69b12248fcde3f1c43af960dcc9a1dbb04ad7e33f23bc892db9255f5acb51d6",
+        "checked": 3,
+        "authorReplies": []
+      }
+    },
+    {
+      "id": "1233310497725481001",
+      "source": {
+        "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1233310497725481001",
+        "observedAt": "2026-12-15T10:03:08.500Z",
+        "status": 200,
+        "sha256": "026ca88ad4e0073943b4e46dbbc0eebe5e94cf8f62135dca164e4038f5daf2a2",
+        "code": 0
+      },
+      "publication": "https://www.bilibili.com/opus/1233310497725481001",
+      "owner": {
+        "name": "ZipZipPipe",
+        "mid": 4168597,
+        "publishedAt": "1785990877"
+      },
+      "commentMetadata": {
+        "id": "404471171",
+        "type": 11
+      },
+      "comments": {
+        "url": "https://api.bilibili.com/x/v2/reply?type=11&oid=404471171&pn=1&ps=20&sort=1",
+        "observedAt": "2026-12-15T10:03:09.063Z",
+        "status": 200,
+        "code": 0,
+        "sha256": "50e67d1a7c7f0bc71a4c648353c98771cd337f5ded9089e638ab2f536e7a95c4",
+        "checked": 6,
+        "authorReplies": [
+          {
+            "id": "309121815633",
+            "root": 312445085776,
+            "author": "ZipZipPipe",
+            "text": "可能性不大，DeepSeek有自己的商标版权，而鲸鱼形象遵守CC BY-NC-SA 4.0协议"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1253808555541135367",
+      "source": {
+        "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1253808555541135367",
+        "observedAt": "2026-12-15T10:03:09.510Z",
+        "status": 200,
+        "sha256": "a3437a1ddf60a0b7daa133ed5112104f64eada607eb61fbadb28a5c584bd236a",
+        "code": 0
+      },
+      "publication": "https://www.bilibili.com/opus/1253808555541135367",
+      "owner": {
+        "name": "ZipZipPipe",
+        "mid": 4168597,
+        "publishedAt": "1790763453"
+      },
+      "commentMetadata": {
+        "id": "410804493",
+        "type": 11
+      },
+      "comments": {
+        "url": "https://api.bilibili.com/x/v2/reply?type=11&oid=410804493&pn=1&ps=20&sort=1",
+        "observedAt": "2026-12-15T10:03:10.084Z",
+        "status": 200,
+        "code": 0,
+        "sha256": "814204ff0939897498038b451aafdc8a080390b0462eb136664d4f3c46d13917",
+        "checked": 11,
+        "authorReplies": []
+      }
+    }
+  ],
+  "associations": [
+    {
+      "entity": "opencode",
+      "character": "zipzippipe-opencode",
+      "publication": "https://www.bilibili.com/opus/1233069202138464289"
+    },
+    {
+      "entity": "lobehub",
+      "character": "zipzippipe-lobehub",
+      "publication": "https://www.bilibili.com/opus/1257825333538717705"
+    },
+    {
+      "entity": "github-copilot",
+      "character": "zipzippipe-github-copilot",
+      "publication": "https://www.bilibili.com/opus/1258988140077514757"
+    },
+    {
+      "entity": "ascend",
+      "character": "zipzippipe-ascend",
+      "publication": "https://www.bilibili.com/opus/1254840996970102805"
+    },
+    {
+      "entity": "novelai",
+      "character": "zipzippipe-novelai",
+      "publication": "https://www.bilibili.com/opus/1243825685770797113"
+    },
+    {
+      "entity": "zcode",
+      "character": "zipzippipe-zcode",
+      "publication": "https://www.bilibili.com/opus/1240327263126290448"
+    },
+    {
+      "entity": "huggingface",
+      "character": "zipzippipe-huggingface",
+      "publication": "https://www.bilibili.com/opus/1246404332576833541"
+    },
+    {
+      "entity": "kiro",
+      "character": "zipzippipe-kiro",
+      "publication": "https://www.bilibili.com/opus/1233310497725481001"
+    },
+    {
+      "entity": "cursor",
+      "character": "zipzippipe-cursor",
+      "publication": "https://www.bilibili.com/opus/1233310497725481001"
+    },
+    {
+      "entity": "antigravity",
+      "character": "zipzippipe-antigravity",
+      "publication": "https://www.bilibili.com/opus/1233310497725481001"
+    },
+    {
+      "entity": "jev",
+      "character": "zipzippipe-jev",
+      "publication": "https://www.bilibili.com/opus/1253808555541135367"
+    }
+  ],
+  "separateTerms": [
+    {
+      "path": "角色/mai/设定.md",
+      "commit": "da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8",
+      "rawUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/mai/%E8%AE%BE%E5%AE%9A.md",
+      "httpStatus": 200,
+      "gitBlobSha": "989871889edf04ce80b03dcb426b3233179c3cc2",
+      "sourceSha256": "8ccd3d42ab6a77a19ec43abb5ea60cbeb2465242e3a12ddde0374cae32eaf26c",
+      "bytes": 2919,
+      "observedAt": "2026-12-15T10:00:39.172Z"
+    },
+    {
+      "path": "角色/nemotron/设定.md",
+      "commit": "da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8",
+      "rawUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/nemotron/%E8%AE%BE%E5%AE%9A.md",
+      "httpStatus": 200,
+      "gitBlobSha": "81bf9462ef817364689198e7d4d2d2743abd6fdd",
+      "sourceSha256": "9925e1c63e9e26a646dafe032532a286eb5fd3562e7e69a428c8413280961cf7",
+      "bytes": 4659,
+      "observedAt": "2026-12-15T10:00:39.197Z"
+    },
+    {
+      "path": "版权与授权.md",
+      "commit": "da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8",
+      "rawUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md",
+      "httpStatus": 200,
+      "gitBlobSha": "580a9e3bfddfc32f6a44c76904a3bf80208a8050",
+      "sourceSha256": "f27ef3bb7b3c65ab5103396b6d3aec4d65f9185b3226d4127043879ac3bd1ab4",
+      "bytes": 9411,
+      "observedAt": "2026-12-15T10:00:39.153Z"
+    }
+  ],
+  "keptLinkOnly": [
+    "Microsoft MAI",
+    "NVIDIA Nemotron"
+  ]
+}

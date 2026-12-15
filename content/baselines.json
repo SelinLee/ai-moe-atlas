@@ -142,7 +142,7 @@
   {
     "entity": "opencode",
     "characterId": "zipzippipe-opencode",
-    "reviewedAt": "2026-12-13",
+    "reviewedAt": "2026-12-15",
     "nextAction": {
       "zh": "已核对作者点名的第 9 张与 Pixiv 第 2 张。继续查找这张立绘的展示、转载和改编条件。",
       "en": "Bilibili image 9 matches Pixiv page 2. Check the artist’s terms for display, redistribution and adaptation.",
@@ -242,7 +242,7 @@
   {
     "entity": "lobehub",
     "characterId": "zipzippipe-lobehub",
-    "reviewedAt": "2026-12-13",
+    "reviewedAt": "2026-12-15",
     "nextAction": {
       "zh": "已对照原帖和 Pixiv 第 14 张。继续核实站内展示与分发条件。",
       "en": "Compared the original post with Pixiv page 14. Verify display and redistribution terms.",
@@ -302,7 +302,7 @@
   {
     "entity": "zcode",
     "characterId": "zipzippipe-zcode",
-    "reviewedAt": "2026-12-13",
+    "reviewedAt": "2026-12-15",
     "nextAction": {
       "zh": "已对照原帖和 Pixiv 第 16 张。继续核实站内展示与分发条件。",
       "en": "Compared the original post with Pixiv page 16. Verify display and redistribution terms.",
@@ -382,11 +382,11 @@
   {
     "entity": "gpt-oss",
     "characterId": "larcgpt-gpt-oss",
-    "reviewedAt": "2026-11-25",
+    "reviewedAt": "2026-12-15",
     "nextAction": {
-      "zh": "核实该作者具体图组展示和改编条件。",
-      "en": "Verify artwork-specific display and adaptation terms with the creator.",
-      "ja": "この画像群の表示・改変条件を作者に確認する。"
+      "zh": "已核对三语设定卡、17 号主立绘与横竖壁纸共六张。继续查找逐件美术许可。",
+      "en": "The three language cards, No. 17 portrait and two wallpapers are verified. Continue checking artwork reuse terms.",
+      "ja": "3言語の設定カード、17番の立ち絵、壁紙2点を確認。作品ごとの再利用条件を引き続き確認します。"
     }
   },
   {
@@ -507,6 +507,16 @@
       "zh": "作者在 v1.24 公开完整设定集。素材包选取奇幻版和科技版的标准形态立绘，以及对应的正、侧、背三视图。原件保留作者水印。",
       "en": "The artist published the full set in v1.24. This pack contains the standard portraits of both designs and their front, side and back views. The originals retain the artist’s watermark.",
       "ja": "作者は v1.24 で全設定画を発表。幻想版とテクノロジー版の標準形態立ち絵と、正面・側面・背面の三面図を収録。原画は作者の透かしを保持。"
+    }
+  },
+  {
+    "entity": "hermes",
+    "characterId": "fuh-hermes-olympian",
+    "reviewedAt": "2026-12-15",
+    "nextAction": {
+      "zh": "奇幻版已有五张可展示与下载的原图。继续查找作者公开的无独立翼标三视图。",
+      "en": "Five fantasy originals are ready for display and download. Look for a creator-published turnaround without the separate wing emblem.",
+      "ja": "幻想版の原画5点を表示・ダウンロードできます。独立した翼マークのない、作者公開の三面図を引き続き探します。"
     }
   }
 ]

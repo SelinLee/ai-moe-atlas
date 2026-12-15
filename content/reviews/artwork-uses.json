@@ -7490,8 +7490,8 @@
   },
   {
     "characterId": "larcgpt-gpt-oss",
-    "reviewedAt": "2026-11-25",
-    "reviewBasis": "Creator-published upstream AI-generated picture, pinned Git blob and SHA-256 verified; artwork-specific reuse unconfirmed.",
+    "reviewedAt": "2026-12-15",
+    "reviewBasis": "Creator-published upstream AI-generated picture, pinned Git blob and SHA-256 verified; artwork-specific reuse unconfirmed. The six creator files and the pinned settings are itemized in content/research/2026-12-15/larcgpt-gpt-oss-six-originals.json (SHA-256 775c5e6378c0c6bac7f3cd50b8ead331a46d448258f41eb76d4f14101daa1414).",
     "artworks": [],
     "evidence": [],
     "evidenceUrl": "https://github.com/larcgpt/ai-model-musume/blob/8899faddadb58f639722eb1db2e1e6458893246b/ChatGPT_GPT-OSS/ChatGPT_GPT-OSS_Main_1.png",
@@ -14732,6 +14732,135 @@
           "zh": "作者甶丶（Pixiv 72492206）以 CC BY-NC-SA 4.0 发布本包原图。非商业使用请保留署名、水印、固定版出处和许可链接。改编须注明改动并以相同许可共享。图鉴仅等比缩放、留边和转换格式，涉及产品名称和商标的权利另计。",
           "en": "The artist 甶丶 (Pixiv 72492206) released these originals under CC BY-NC-SA 4.0. For noncommercial use, retain the credit, watermark, pinned source and license links. Identify changes and share adaptations under the same license. The atlas only resizes, pads and converts formats. Product names and marks remain subject to their owners’ terms.",
           "ja": "原画は甶丶（Pixiv 72492206）が CC BY-NC-SA 4.0 で公開。非営利で利用し、作者名、透かし、固定版の出典、ライセンスリンクを保持してください。変更箇所を明記し、改変は同じライセンスで共有。図鑑での加工は等比リサイズ、余白追加、形式変換のみ。製品名と商標の権利は別途適用されます。"
+        }
+      }
+    }
+  },
+  {
+    "characterId": "fuh-hermes-olympian",
+    "reviewedAt": "2026-12-15",
+    "reviewBasis": "Five complete fantasy-branch originals were reviewed against the pinned creator setting and official Hermes wing references. The selected full portraits and chibis use the illustrator’s mythological hair feathers, caduceus and orbital globe. The fantasy turnaround has a separate blue wing emblem in its header. The turnaround, technology branch and mixed design sheet are linked through the creator source.",
+    "artworks": [
+      {
+        "assetId": "portrait",
+        "sha256": "c7be0a724d4d5cc8405566c6d38f2b38dcf78e98f5458f8494a3a8c23dbc3aee"
+      },
+      {
+        "assetId": "tall-portrait",
+        "sha256": "daca04eb42e3ab243182719215dfa867ca4dfdae6f1d075367ccebe8729383c6"
+      },
+      {
+        "assetId": "small-portrait",
+        "sha256": "b869d3c7a50f8a0d4e1daccae293aee43dbdaca09ef321b775f43012bfe72650"
+      },
+      {
+        "assetId": "chibi",
+        "sha256": "181f2e157ec731ff404d31c5076061c41675334e96447f6c3945f4cb3be0500b"
+      },
+      {
+        "assetId": "avatar",
+        "sha256": "9bfe3c714c10acff548404e762906407ea8acfc7a1182f6a8d94a1418c5e7ac8"
+      }
+    ],
+    "evidence": [
+      {
+        "sourceUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/hermes/%E8%AE%BE%E5%AE%9A.md",
+        "localPath": "collected/fuh-hermes-olympian/evidence/设定.md.txt",
+        "sha256": "8b49f3677a90c6ca874c07577c9fc663b1452a71dd258ed43fd01faf836c83ae"
+      },
+      {
+        "sourceUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md",
+        "localPath": "collected/fuh-hermes-olympian/evidence/版权与授权.md.txt",
+        "sha256": "f27ef3bb7b3c65ab5103396b6d3aec4d65f9185b3226d4127043879ac3bd1ab4"
+      },
+      {
+        "sourceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/hermes/%E8%AE%BE%E5%AE%9A.md",
+        "localPath": "collected/fuh-hermes-olympian/evidence/source-statement-1.json",
+        "sha256": "a45db110d484ed1b81ec5874155c8ac9219d4a1615fe5bb037235b2f846b5557"
+      },
+      {
+        "sourceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md",
+        "localPath": "collected/fuh-hermes-olympian/evidence/source-statement-2.json",
+        "sha256": "c228dd4a5ef59fdbc98e2c478c79bd6c117645011aaccfd8d28a99df27e2a7c2"
+      },
+      {
+        "sourceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/hermes/%E8%AE%BE%E5%AE%9A.md",
+        "localPath": "collected/fuh-hermes-olympian/evidence/source-statement-3.json",
+        "sha256": "5677acbb0f210d5eb937bd54074c486b75cdedfae15184b153c950b3b2913bff"
+      }
+    ],
+    "evidenceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/hermes/%E8%AE%BE%E5%AE%9A.md",
+    "attribution": [
+      {
+        "name": "甶丶",
+        "url": "https://www.pixiv.net/users/72492206",
+        "role": "original-character",
+        "publication": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/hermes/%E8%AE%BE%E5%AE%9A.md"
+      }
+    ],
+    "uses": {
+      "featured": {
+        "decision": "allowed",
+        "conditions": {
+          "zh": "甶丶以 CC BY-NC-SA 4.0 发布这五张奇幻版原图。限非商业使用，保留署名、水印、来源和许可链接，注明改动，改编作品采用相同许可。图鉴做等比缩放、留边和格式转换。",
+          "en": "甶丶 released the five fantasy originals under CC BY-NC-SA 4.0. Use them noncommercially, retain credit, watermarks, source and license links, and identify changes. Share adaptations under the same license. Atlas resizes proportionally, pads and converts formats.",
+          "ja": "幻想版の原画5点は甶丶が CC BY-NC-SA 4.0 で公開。非営利に限り、作者名・透かし・出典・ライセンスを保持し、変更を明記してください。改変作品は同じ条件で共有してください。図鑑は等比縮小・余白追加・形式変換を行っています。"
+        }
+      },
+      "social-cover": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "甶丶以 CC BY-NC-SA 4.0 发布这五张奇幻版原图。限非商业使用，保留署名、水印、来源和许可链接，注明改动，改编作品采用相同许可。图鉴做等比缩放、留边和格式转换。",
+          "en": "甶丶 released the five fantasy originals under CC BY-NC-SA 4.0. Use them noncommercially, retain credit, watermarks, source and license links, and identify changes. Share adaptations under the same license. Atlas resizes proportionally, pads and converts formats.",
+          "ja": "幻想版の原画5点は甶丶が CC BY-NC-SA 4.0 で公開。非営利に限り、作者名・透かし・出典・ライセンスを保持し、変更を明記してください。改変作品は同じ条件で共有してください。図鑑は等比縮小・余白追加・形式変換を行っています。"
+        }
+      },
+      "avatar-canvas": {
+        "decision": "allowed",
+        "conditions": {
+          "zh": "甶丶以 CC BY-NC-SA 4.0 发布这五张奇幻版原图。限非商业使用，保留署名、水印、来源和许可链接，注明改动，改编作品采用相同许可。图鉴做等比缩放、留边和格式转换。",
+          "en": "甶丶 released the five fantasy originals under CC BY-NC-SA 4.0. Use them noncommercially, retain credit, watermarks, source and license links, and identify changes. Share adaptations under the same license. Atlas resizes proportionally, pads and converts formats.",
+          "ja": "幻想版の原画5点は甶丶が CC BY-NC-SA 4.0 で公開。非営利に限り、作者名・透かし・出典・ライセンスを保持し、変更を明記してください。改変作品は同じ条件で共有してください。図鑑は等比縮小・余白追加・形式変換を行っています。"
+        }
+      },
+      "full-portrait": {
+        "decision": "allowed",
+        "conditions": {
+          "zh": "甶丶以 CC BY-NC-SA 4.0 发布这五张奇幻版原图。限非商业使用，保留署名、水印、来源和许可链接，注明改动，改编作品采用相同许可。图鉴做等比缩放、留边和格式转换。",
+          "en": "甶丶 released the five fantasy originals under CC BY-NC-SA 4.0. Use them noncommercially, retain credit, watermarks, source and license links, and identify changes. Share adaptations under the same license. Atlas resizes proportionally, pads and converts formats.",
+          "ja": "幻想版の原画5点は甶丶が CC BY-NC-SA 4.0 で公開。非営利に限り、作者名・透かし・出典・ライセンスを保持し、変更を明記してください。改変作品は同じ条件で共有してください。図鑑は等比縮小・余白追加・形式変換を行っています。"
+        }
+      },
+      "technical-canvas": {
+        "decision": "allowed",
+        "conditions": {
+          "zh": "甶丶以 CC BY-NC-SA 4.0 发布这五张奇幻版原图。限非商业使用，保留署名、水印、来源和许可链接，注明改动，改编作品采用相同许可。图鉴做等比缩放、留边和格式转换。",
+          "en": "甶丶 released the five fantasy originals under CC BY-NC-SA 4.0. Use them noncommercially, retain credit, watermarks, source and license links, and identify changes. Share adaptations under the same license. Atlas resizes proportionally, pads and converts formats.",
+          "ja": "幻想版の原画5点は甶丶が CC BY-NC-SA 4.0 で公開。非営利に限り、作者名・透かし・出典・ライセンスを保持し、変更を明記してください。改変作品は同じ条件で共有してください。図鑑は等比縮小・余白追加・形式変換を行っています。"
+        }
+      },
+      "intro-card": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "甶丶以 CC BY-NC-SA 4.0 发布这五张奇幻版原图。限非商业使用，保留署名、水印、来源和许可链接，注明改动，改编作品采用相同许可。图鉴做等比缩放、留边和格式转换。",
+          "en": "甶丶 released the five fantasy originals under CC BY-NC-SA 4.0. Use them noncommercially, retain credit, watermarks, source and license links, and identify changes. Share adaptations under the same license. Atlas resizes proportionally, pads and converts formats.",
+          "ja": "幻想版の原画5点は甶丶が CC BY-NC-SA 4.0 で公開。非営利に限り、作者名・透かし・出典・ライセンスを保持し、変更を明記してください。改変作品は同じ条件で共有してください。図鑑は等比縮小・余白追加・形式変換を行っています。"
+        }
+      },
+      "lineup-card": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "甶丶以 CC BY-NC-SA 4.0 发布这五张奇幻版原图。限非商业使用，保留署名、水印、来源和许可链接，注明改动，改编作品采用相同许可。图鉴做等比缩放、留边和格式转换。",
+          "en": "甶丶 released the five fantasy originals under CC BY-NC-SA 4.0. Use them noncommercially, retain credit, watermarks, source and license links, and identify changes. Share adaptations under the same license. Atlas resizes proportionally, pads and converts formats.",
+          "ja": "幻想版の原画5点は甶丶が CC BY-NC-SA 4.0 で公開。非営利に限り、作者名・透かし・出典・ライセンスを保持し、変更を明記してください。改変作品は同じ条件で共有してください。図鑑は等比縮小・余白追加・形式変換を行っています。"
+        }
+      },
+      "readme-demo": {
+        "decision": "allowed",
+        "conditions": {
+          "zh": "甶丶以 CC BY-NC-SA 4.0 发布这五张奇幻版原图。限非商业使用，保留署名、水印、来源和许可链接，注明改动，改编作品采用相同许可。图鉴做等比缩放、留边和格式转换。",
+          "en": "甶丶 released the five fantasy originals under CC BY-NC-SA 4.0. Use them noncommercially, retain credit, watermarks, source and license links, and identify changes. Share adaptations under the same license. Atlas resizes proportionally, pads and converts formats.",
+          "ja": "幻想版の原画5点は甶丶が CC BY-NC-SA 4.0 で公開。非営利に限り、作者名・透かし・出典・ライセンスを保持し、変更を明記してください。改変作品は同じ条件で共有してください。図鑑は等比縮小・余白追加・形式変換を行っています。"
         }
       }
     }
