@@ -1,0 +1,41 @@
+{
+  "bvid": "BV1LHCQzwE2u",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1LHCQzwE2u",
+  "httpStatus": 200,
+  "code": 0,
+  "observedAt": "2026-12-15T11:20:18.103Z",
+  "sourceSha256": "dd36c18eda330317e2ae999874444e4c298662be20dc86efefdd6db43785044b",
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E9%B2%B8%E9%B1%BC%E5%A8%98%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-15T11:15:46.912Z",
+    "httpStatus": 200,
+    "htmlSha256": "f26a7330efebc022f2354e5154899558b017f934c04eba258a75b9ccd14f4ddb",
+    "title": "午后的太阳、一条毯子，和说好要一起看的海【鱼猫小剧场 EP02】",
+    "publisher": "屿团子"
+  },
+  "metadata": {
+    "bvid": "BV1LHCQzwE2u",
+    "title": "午后的太阳、一条毯子，和说好要一起看的海【鱼猫小剧场 EP02】",
+    "owner": {
+      "name": "屿团子",
+      "mid": 3747574427158753
+    },
+    "pubdate": 1797216686,
+    "duration": 39
+  },
+  "descriptionSha256": "fce55bcff39c579e7c8a36c2b8b69cb9a1bab7d0a807bab2abacc44818a93fb4",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/a26276fbd17fc5e8aec4fd65668413cb826c38d8.png",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T11:20:19.641Z",
+    "sha256": "a2afb5a0b23952bc33820d1b5f6f43440bf26546a4db52db47aa32c47fb39f83",
+    "bytes": 1185382,
+    "width": 1280,
+    "height": 720,
+    "format": "png"
+  },
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1LHCQzwE2u/",
+  "accessedAt": "2026-12-15T11:20:18.103Z",
+  "scope": "The official Bilibili response confirms the upload identity, cumulative likes and declared cover; the returned image bytes were separately verified."
+}

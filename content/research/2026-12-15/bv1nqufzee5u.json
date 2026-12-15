@@ -1,0 +1,41 @@
+{
+  "bvid": "BV1NQUFzEE5U",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1NQUFzEE5U",
+  "httpStatus": 200,
+  "code": 0,
+  "observedAt": "2026-12-15T11:19:24.458Z",
+  "sourceSha256": "a14a9207dea6f018f09f34c33924d75a486e9032da8f7dd6318d85090fbad012",
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E6%89%8B%E4%B9%A6&order=pubdate",
+    "observedAt": "2026-12-15T11:15:40.724Z",
+    "httpStatus": 200,
+    "htmlSha256": "328308384b7fdd05996ba5792ded1d85fb0597d7c5bd815ea3aad162c6da344f",
+    "title": "【GPT-6.3 Astra+Gemini 4 Neon/AI拟人】国模AI娘们的散り散り",
+    "publisher": "A_CONSTANT"
+  },
+  "metadata": {
+    "bvid": "BV1NQUFzEE5U",
+    "title": "【GPT-6.3 Astra+Gemini 4 Neon/AI拟人】国模AI娘们的散り散り",
+    "owner": {
+      "name": "A_CONSTANT",
+      "mid": 289661701
+    },
+    "pubdate": 1797265526,
+    "duration": 120
+  },
+  "descriptionSha256": "11307700f4dd49421572ef0b3fce624001f4ebc1ef2363fc4783ac9a9668b176",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/e8e2896d030fdd790a866b2ac719f98ccde3a565.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T11:19:35.578Z",
+    "sha256": "edccca47bb23e41fbc22ed10dceee671dc0ec6574cf31d30440410ab3f25de49",
+    "bytes": 240863,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1NQUFzEE5U/",
+  "accessedAt": "2026-12-15T11:19:24.458Z",
+  "scope": "The official Bilibili response confirms the upload identity, cumulative likes and declared cover; the returned image bytes were separately verified."
+}

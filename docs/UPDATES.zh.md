@@ -36,6 +36,8 @@ SelinLee 基于社区已有角色形象，用 AI 制作三视图、参考图、�
 
 ### 🎨 角色图鉴
 
+补齐 Green_Thursday 两个已有条目的作者图稿出处。Twin Muses 有双人图和两张单人图，Fides 休日篇有五张正文图。逐件保存尺寸与 SHA-256，转载条件待核。 [Twin Muses](https://selinlee.github.io/ai-moe-atlas/zh/characters/green-thursday-dalle3-twin-muses/) · [Fides](https://selinlee.github.io/ai-moe-atlas/zh/characters/green-thursday-midjourney-fides/)
+
 为 LongCat、阶跃、蚂蚁百灵、Gemma、云知声、腾讯混元和 Nano Banana 七个已有角色补齐 28 个作者原件入口，各有两张 Q 版和两张圆头像。Nano Banana 的两张 Q 版已按 CC BY-NC-SA 4.0 补入素材包，现有六张原图。 [Nano Banana](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-nano-banana/) · [LongCat](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-longcat/) · [StepFun](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-stepfun-dual-forms/) · [蚂蚁百灵](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-ant-ling-dual-forms/) · [七组作者出处与文件哈希](../content/research/2026-12-15/fuh-seven-character-chibi-avatar-originals.json)
 
 Hermes 纳入家族索引，选用甶丶的奇幻版。素材包收录三张立绘、Q 版和圆头像，均保留水印并采用 CC BY-NC-SA 4.0。奇幻三视图页首含独立翼标，可从作者原页查看。 [Hermes 娘 · 奥林匹斯神使](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-hermes-olympian/) · [5 张原图素材包](https://selinlee.github.io/ai-moe-atlas/packs/fuh-hermes-olympian.zip) · [逐件核验](../content/research/2026-12-15/fuh-hermes-olympian-artwork-review.json)
@@ -322,6 +324,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 
 ### 📖 漫画与连载
 
+新增 hanamori 两篇拟人漫画，并把《敲过石桥也不肯过》与后来记录 Blender 和 AR 的王子 Chappy 制作记互相链接。 [石橋を叩いて渡らないAI](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#hanamori-chappy-careful-bridge-comic) · [Claude 先生](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#hanamori-first-claude-teacher-comic)
+
 收录カワムラ的四篇漫画并核对原载文章封面。 [再次初见](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-yoshida-astra-first-love-comic) · [幸福池塘第一话](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-yoshida-happy-pond-comic-01) · [分手后，旧数据还在](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-yoshida-breakup-data-comic) · [AI 娘乱入昭和平成电视剧](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-yoshida-tv-drama-sketch-comic)
 
 カワムラ等作者在 note.com 发布的漫画，已补上原帖里的封面链接。 [ChatGPT 的吉田 · 万圣节 AI 术语漫画](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-yoshida-halloween-ai-terms) · [Gemini 的自主决定权 · 吉田系列附录漫画](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-gemini-self-determination-comic)
@@ -371,6 +375,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 <a id="animations"></a>
 
 ### 🎬 动画与视频二创
+
+新增 16 条 B 站二创，逐条核验官方累计点赞、观测时间和上传封面。复查 6 条高赞视频的封面，《One Last Kiss》原投稿仍不可见，当前公开合集也未列出，沿用上次有效点赞。 [《星海回响》](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1giufzberx) · [《点灯人》](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1odcmzrecx) · [One Last Kiss](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1ir1tzmeis) · [封面复查](../content/research/2026-12-15/bilibili-high-ranked-cover-followup.json)
 
 新增 14 条 B 站二创，逐条核对发布者、官方累计点赞和投稿封面。完整榜单已有 2,813 条带点赞快照的投稿。 [《蓝鲸号·零号海岸》](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv16vcxz3enn) · [《图灵学院》EP07](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv123cuz3ecg) · [12 月 15 日 B 站官方累计点赞快照](../content/research/2026-12-15/bilibili-cumulative-likes-december-15-recent-fan-works.json)
 
@@ -709,6 +715,8 @@ Hermes 桌宠插件、macOS 精灵帧版等新增项目附固定版说明。
 <a id="sources"></a>
 
 ### 📚 作者作品与出处
+
+新增ゆみえ的 AI 拟人毛绒概念图出处，作者文章提供 8 张设计图与公开封面。 [ゆみえ](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#yumie-personified-ai-plush-concepts)
 
 为阶跃娘补录作者固定版出处，封面可打开奇幻版正侧背三视图，同时可打开两张 Q 版和两张圆头像。 [阶跃娘 · 奇幻版三视图](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-stepfun-pinned-dual-forms) · [七组作者出处与文件哈希](../content/research/2026-12-15/fuh-seven-character-chibi-avatar-originals.json)
 

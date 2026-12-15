@@ -1,0 +1,93 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "observedAt": "2026-12-15T11:14:19.895Z",
+  "observations": [
+    {
+      "bvid": "BV1iR1TzmEis",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1iR1TzmEis",
+      "observedAt": "2026-12-15T11:14:18.819Z",
+      "httpStatus": 200,
+      "code": 62002,
+      "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26"
+    },
+    {
+      "bvid": "BV1ei4865Ewc",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ei4865Ewc",
+      "observedAt": "2026-12-15T11:14:18.775Z",
+      "httpStatus": 200,
+      "code": -404,
+      "sourceSha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a"
+    },
+    {
+      "bvid": "BV1zpx967EKJ",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zpx967EKJ",
+      "observedAt": "2026-12-15T11:14:19.421Z",
+      "httpStatus": 200,
+      "code": 62002,
+      "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26"
+    },
+    {
+      "bvid": "BV1gBHb6xEnQ",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1gBHb6xEnQ",
+      "observedAt": "2026-12-15T11:14:19.339Z",
+      "httpStatus": 200,
+      "code": 62012,
+      "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34"
+    },
+    {
+      "bvid": "BV1Y1ysz9EZz",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Y1ysz9EZz",
+      "observedAt": "2026-12-15T11:14:19.343Z",
+      "httpStatus": 200,
+      "code": -404,
+      "sourceSha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a"
+    },
+    {
+      "bvid": "BV1nqWh6QEXZ",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1nqWh6QEXZ",
+      "observedAt": "2026-12-15T11:14:19.895Z",
+      "httpStatus": 200,
+      "code": 62012,
+      "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34"
+    }
+  ],
+  "season": {
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1p6au6UEBH",
+    "finalUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1p6au6UEBH",
+    "observedAt": "2026-12-15T11:14:18.936Z",
+    "status": 200,
+    "sha256": "855bd87bc01a83c81f71a1cc7a22bd27ebb10efa9219606a5ff47d8dd33638dd",
+    "summary": {
+      "responseCode": 0,
+      "archiveId": "BV1p6au6UEBH",
+      "owner": "星落落_oi",
+      "pic": "http://i0.hdslb.com/bfs/archive/a5e88cf9931ae06c5f4d517a24f7c31f63a45df4.jpg",
+      "firstFrame": "http://i1.hdslb.com/bfs/storyff/_000038btz9dxxlk4r2u7m5nmsyzrmtb_firsti.jpg",
+      "season": 8943838,
+      "episodes": 29
+    }
+  },
+  "playlist": {
+    "url": "https://api.bilibili.com/x/polymer/web-space/seasons_archives_list?mid=30584746&season_id=8943838&sort_reverse=false&page_num=1&page_size=100",
+    "finalUrl": "https://api.bilibili.com/x/polymer/web-space/seasons_archives_list?mid=30584746&season_id=8943838&sort_reverse=false&page_num=1&page_size=100",
+    "observedAt": "2026-12-15T11:14:19.849Z",
+    "status": 200,
+    "sha256": "fbfd2e54edbef2bf54ede158905d61ae39c50dbae2c87d8617c42f23508d3279",
+    "summary": {
+      "responseCode": 0,
+      "episodes": 0,
+      "archives": 29,
+      "page": {
+        "page_num": 1,
+        "page_size": 100,
+        "total": 29
+      }
+    }
+  },
+  "decision": "The six direct video responses did not expose a cover or a like count. The official creator season and full public playlist currently omit One Last Kiss. A neighboring episode cover must not be substituted.",
+  "earlierSongSource": {
+    "path": "content/research/2026-11-30/bv1ir1tzmeis.json",
+    "sha256": "8b8d132c80dbd363a78603664a159c91ddc68567789b6bf828334518fc26ffe2",
+    "kind": "browser-metadata-extract"
+  }
+}

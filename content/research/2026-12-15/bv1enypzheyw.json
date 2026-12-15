@@ -1,0 +1,41 @@
+{
+  "bvid": "BV1eNyPzhEyW",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1eNyPzhEyW",
+  "httpStatus": 200,
+  "code": 0,
+  "observedAt": "2026-12-15T11:21:23.282Z",
+  "sourceSha256": "3a6c5d44d76ead60e6bfc7116713d4f540f938dbe9b0386ba45777b156ebc363",
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E6%89%8B%E4%B9%A6&order=pubdate",
+    "observedAt": "2026-12-15T11:15:40.724Z",
+    "httpStatus": 200,
+    "htmlSha256": "328308384b7fdd05996ba5792ded1d85fb0597d7c5bd815ea3aad162c6da344f",
+    "title": "这竟然是 Python 画的？！2567 帧水彩动画，连配乐都是代码写的！【鲸鱼娘】",
+    "publisher": "道轲"
+  },
+  "metadata": {
+    "bvid": "BV1eNyPzhEyW",
+    "title": "这竟然是 Python 画的？！2567 帧水彩动画，连配乐都是代码写的！【鲸鱼娘】",
+    "owner": {
+      "name": "道轲",
+      "mid": 326454373
+    },
+    "pubdate": 1797063321,
+    "duration": 107
+  },
+  "descriptionSha256": "21902b2c6040fbda9f98223cc45ffb878d502a849ff43a8354c655f01250ad4c",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/5b7e21cff406d75d9754a9f2597d7df77ca70975.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T11:21:30.221Z",
+    "sha256": "8634b5c0972b19cb42d0d083605cc85a8cbef169f0f1453e0556a4508de8f903",
+    "bytes": 1220390,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1eNyPzhEyW/",
+  "accessedAt": "2026-12-15T11:21:23.282Z",
+  "scope": "The official Bilibili response confirms the upload identity, cumulative likes and declared cover; the returned image bytes were separately verified."
+}

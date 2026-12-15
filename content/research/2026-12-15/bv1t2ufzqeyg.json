@@ -1,0 +1,41 @@
+{
+  "bvid": "BV1T2UFzQEyG",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1T2UFzQEyG",
+  "httpStatus": 200,
+  "code": 0,
+  "observedAt": "2026-12-15T11:19:08.103Z",
+  "sourceSha256": "3ecefa7db12c11633a16e5b014116f09ec87e1509b7da8fce923c9986c44dad5",
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E6%89%8B%E4%B9%A6&order=pubdate",
+    "observedAt": "2026-12-15T11:15:40.724Z",
+    "httpStatus": 200,
+    "htmlSha256": "328308384b7fdd05996ba5792ded1d85fb0597d7c5bd815ea3aad162c6da344f",
+    "title": "ChatGPT认为你说得对，但不代表这回我不对！（本片由龙娘亲力亲为制作）",
+    "publisher": "Secmon是谁呢"
+  },
+  "metadata": {
+    "bvid": "BV1T2UFzQEyG",
+    "title": "ChatGPT认为你说得对，但不代表这回我不对！（本片由龙娘亲力亲为制作）",
+    "owner": {
+      "name": "Secmon是谁呢",
+      "mid": 1425369
+    },
+    "pubdate": 1797301800,
+    "duration": 241
+  },
+  "descriptionSha256": "c70d1cf363c360356f9601fe26a9b28515bcfc2a3e041ccc0b11bc05ff1b3a0d",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/ab74067eb38808f1f3dff8e67c857a4f273abd06.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T11:19:18.039Z",
+    "sha256": "fe2e2e31e887d2ff65732055173c43d7b4776e1f5d1640bb6197c2bfb4685d39",
+    "bytes": 385143,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1T2UFzQEyG/",
+  "accessedAt": "2026-12-15T11:19:08.103Z",
+  "scope": "The official Bilibili response confirms the upload identity, cumulative likes and declared cover; the returned image bytes were separately verified."
+}

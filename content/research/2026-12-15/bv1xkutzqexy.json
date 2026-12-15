@@ -1,0 +1,41 @@
+{
+  "bvid": "BV1xkUTzqEXY",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1xkUTzqEXY",
+  "httpStatus": 200,
+  "code": 0,
+  "observedAt": "2026-12-15T11:20:14.226Z",
+  "sourceSha256": "351aad4a4203775373a0dbf3e27a537d139ea54f11e465657807c43f2a60a097",
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E9%B2%B8%E9%B1%BC%E5%A8%98%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-15T11:15:46.912Z",
+    "httpStatus": 200,
+    "htmlSha256": "f26a7330efebc022f2354e5154899558b017f934c04eba258a75b9ccd14f4ddb",
+    "title": "省下的半碗饭，藏着一张去海边的车票【鱼猫小剧场 EP03】",
+    "publisher": "屿团子"
+  },
+  "metadata": {
+    "bvid": "BV1xkUTzqEXY",
+    "title": "省下的半碗饭，藏着一张去海边的车票【鱼猫小剧场 EP03】",
+    "owner": {
+      "name": "屿团子",
+      "mid": 3747574427158753
+    },
+    "pubdate": 1797328028,
+    "duration": 41
+  },
+  "descriptionSha256": "4ec1b3f187f6c74cd87434e7dc1c3badbcf084e6e1b622993c16c268b5c72bcc",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/8ff388c98ddba6ea95944564c540e92488b4c2cc.png",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T11:20:16.991Z",
+    "sha256": "3f396082711e3cb818db50745b1dc8a3f5a4586f52e13bae0b8cd0a3a96530a7",
+    "bytes": 1152564,
+    "width": 1280,
+    "height": 720,
+    "format": "png"
+  },
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1xkUTzqEXY/",
+  "accessedAt": "2026-12-15T11:20:14.226Z",
+  "scope": "The official Bilibili response confirms the upload identity, cumulative likes and declared cover; the returned image bytes were separately verified."
+}

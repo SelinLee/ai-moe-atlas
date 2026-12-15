@@ -1,0 +1,41 @@
+{
+  "bvid": "BV1r7C2zbE2U",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1r7C2zbE2U",
+  "httpStatus": 200,
+  "code": 0,
+  "observedAt": "2026-12-15T11:19:36.408Z",
+  "sourceSha256": "49a74de527d018fb54c4976d0ba72aa1f199822acce797e833754fc3e6450db1",
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E6%89%8B%E4%B9%A6&order=pubdate",
+    "observedAt": "2026-12-15T11:15:40.724Z",
+    "httpStatus": 200,
+    "htmlSha256": "328308384b7fdd05996ba5792ded1d85fb0597d7c5bd815ea3aad162c6da344f",
+    "title": "当 Google Gemini 变成猫耳双马尾萌妹，还自带一只 Nano 小香蕉…【原创 MV《星芒指令》】",
+    "publisher": "笨蛋Gemini酱"
+  },
+  "metadata": {
+    "bvid": "BV1r7C2zbE2U",
+    "title": "当 Google Gemini 变成猫耳双马尾萌妹，还自带一只 Nano 小香蕉…【原创 MV《星芒指令》】",
+    "owner": {
+      "name": "笨蛋Gemini酱",
+      "mid": 325038008
+    },
+    "pubdate": 1797166040,
+    "duration": 89
+  },
+  "descriptionSha256": "c9fa1c6f81b69ec500f50ccd99430219de2f021bd74cac866a78a4ab463e5ae2",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/4a3c885bb611b5cdd9951324c65252cb58740804.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T11:19:46.982Z",
+    "sha256": "7383928a63acd6bfc01926adafa58b5e6787c5461736fc412ca481a629399e78",
+    "bytes": 482311,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1r7C2zbE2U/",
+  "accessedAt": "2026-12-15T11:19:36.408Z",
+  "scope": "The official Bilibili response confirms the upload identity, cumulative likes and declared cover; the returned image bytes were separately verified."
+}

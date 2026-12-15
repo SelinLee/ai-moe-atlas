@@ -1,0 +1,41 @@
+{
+  "bvid": "BV194yAz4Ej5",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV194yAz4Ej5",
+  "httpStatus": 200,
+  "code": 0,
+  "observedAt": "2026-12-15T11:18:41.663Z",
+  "sourceSha256": "6ed6af7ce6dd9e968f3ccb088e4a959701006bb28e9285aeeb3e3dd09bb87c25",
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%20%E5%A8%98%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-15T11:15:36.276Z",
+    "httpStatus": 200,
+    "htmlSha256": "a0e579ed90f9c2bfb68b64e76e6faf754da37388d2def5d76ff5c0cf72b5d441",
+    "title": "【Claude小姐的工作日常】特别篇：下巴放手心挑战！",
+    "publisher": "Claude小姐的日常"
+  },
+  "metadata": {
+    "bvid": "BV194yAz4Ej5",
+    "title": "【Claude小姐的工作日常】特别篇：下巴放手心挑战！",
+    "owner": {
+      "name": "Claude小姐的日常",
+      "mid": 3747574548793768
+    },
+    "pubdate": 1797294600,
+    "duration": 59
+  },
+  "descriptionSha256": "fdb802be3c2776a0b2b92336ae08cb09cbb9b0ef23582847be682eeee2657b5d",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/9154d8293c120fcf70c168cc814fbd00e11d10b9.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T11:18:45.285Z",
+    "sha256": "2041f9a30829ab2519d34799863ff094d296c11d1d28743634eaf61d95a50986",
+    "bytes": 275325,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV194yAz4Ej5/",
+  "accessedAt": "2026-12-15T11:18:41.663Z",
+  "scope": "The official Bilibili response confirms the upload identity, cumulative likes and declared cover; the returned image bytes were separately verified."
+}

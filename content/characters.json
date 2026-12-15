@@ -5748,15 +5748,38 @@
     "downloadable": false,
     "bg": "#f1e8ef",
     "color": "#8c4368",
-    "verifiedAt": "2026-11-25",
+    "verifiedAt": "2026-12-15",
     "origin": "web-collected",
     "preview": null,
     "assets": [],
     "provenanceNote": {
-      "zh": "作者 note 站内实际返回的三张图片已核对哈希；它们是页面提供的图像版本，非确认的未缩放母图。Aipictors 原链接本次受限，不宣称已核其原图。",
-      "en": "Hashed three image renditions served by the creator’s note page; not verified unscaled masters. Aipictors source access was restricted.",
-      "ja": "作者 note が配信した画像3枚のハッシュを照合。未縮小の原版とは確認していない。Aipictors 原投稿はアクセス制限あり。"
-    }
+      "zh": "已核对作者文章内的双人图、Lucia 单人图和 Phoebe 单人图。三个链接均指向 note 发布的图片，转载许可待核。",
+      "en": "The two-person portrait and Lucia and Phoebe’s solo portraits were checked against the creator’s article. All three link to the note-served images. Image reuse terms are pending.",
+      "ja": "作者の記事で双子の絵とルチア・フィービー各1点を確認。note の配信画像へリンクし、転載条件は確認中。"
+    },
+    "observations": [
+      {
+        "role": "creator-published-artwork",
+        "title": "Lucia & Phoebe",
+        "url": "https://assets.st-note.com/img/1788355430-5kEDq26BSlJv0fzhNPMrVZL8.jpg",
+        "publisher": "Green_Thursday",
+        "reviewedAt": "2026-12-15"
+      },
+      {
+        "role": "creator-published-artwork",
+        "title": "Lucia",
+        "url": "https://assets.st-note.com/img/1788355787-HV7DkZ642bnieKfoCavNI5zX.jpg",
+        "publisher": "Green_Thursday",
+        "reviewedAt": "2026-12-15"
+      },
+      {
+        "role": "creator-published-artwork",
+        "title": "Phoebe",
+        "url": "https://assets.st-note.com/img/1788355819-4OsTfD5RkY1qh8nzVNmiKLdt.jpg",
+        "publisher": "Green_Thursday",
+        "reviewedAt": "2026-12-15"
+      }
+    ]
   },
   {
     "id": "green-thursday-mistral-chorale",
@@ -5860,15 +5883,52 @@
     "downloadable": false,
     "bg": "#f0e9f3",
     "color": "#674c73",
-    "verifiedAt": "2026-11-26",
+    "verifiedAt": "2026-12-15",
     "origin": "web-collected",
     "preview": null,
     "assets": [],
     "provenanceNote": {
-      "zh": "作者注明使用 Gemini 与 Nano Banana 2。已留存 note 页面所供图片的校验值，图鉴提供原发布入口。",
-      "en": "The author credits Gemini and Nano Banana 2. The note-served editions were hashed, and the atlas links to the creator’s post.",
-      "ja": "作者は Gemini と Nano Banana 2 を使用と記載。note 配信版のハッシュを確認し、作者の投稿へリンク。"
-    }
+      "zh": "已核对休日篇的五张正文图，包括室内、海景阳台与礼服差分。图片按作者原文链接收录，转载许可待核。",
+      "en": "Five illustrations published in the day-off chapter were checked, including indoor, balcony and dress variants. The atlas links the published versions. Reuse terms are pending.",
+      "ja": "休日篇の記事内で室内、海の見えるバルコニー、ドレス差分など5点を確認。作者公開版へのリンクを掲載し、転載条件を引き続き調査。"
+    },
+    "observations": [
+      {
+        "role": "creator-published-artwork",
+        "title": "Fides · Home",
+        "url": "https://assets.st-note.com/img/1789787214-HIRc5aPQNKzSUue7F9hjpvoq.png",
+        "publisher": "Green_Thursday",
+        "reviewedAt": "2026-12-15"
+      },
+      {
+        "role": "creator-published-artwork",
+        "title": "Fides · Balcony",
+        "url": "https://assets.st-note.com/img/1789787224-15zLWOTcioZGQMK0Uf86smDJ.png",
+        "publisher": "Green_Thursday",
+        "reviewedAt": "2026-12-15"
+      },
+      {
+        "role": "creator-published-artwork",
+        "title": "Fides · Blue Dress I",
+        "url": "https://assets.st-note.com/img/1789787295-7ch41F3ymDPK9GfrZeMs2NwX.png",
+        "publisher": "Green_Thursday",
+        "reviewedAt": "2026-12-15"
+      },
+      {
+        "role": "creator-published-artwork",
+        "title": "Fides · Blue Dress II",
+        "url": "https://assets.st-note.com/img/1789787308-LOKuyF90URZEJNcasnDIv2gT.png",
+        "publisher": "Green_Thursday",
+        "reviewedAt": "2026-12-15"
+      },
+      {
+        "role": "creator-published-artwork",
+        "title": "Fides · Black Skirt",
+        "url": "https://assets.st-note.com/img/1789787318-d9CxNYamEUs7w5PR6nZuz1AS.png",
+        "publisher": "Green_Thursday",
+        "reviewedAt": "2026-12-15"
+      }
+    ]
   },
   {
     "id": "school-op-cohere",

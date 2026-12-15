@@ -1,0 +1,41 @@
+{
+  "bvid": "BV1TwyNzpEuQ",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1TwyNzpEuQ",
+  "httpStatus": 200,
+  "code": 0,
+  "observedAt": "2026-12-15T11:19:47.841Z",
+  "sourceSha256": "f0862d1ca95c2f8eb27c0a658101238809a9bc9a0d77d1877f122db09e8c5559",
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E6%89%8B%E4%B9%A6&order=pubdate",
+    "observedAt": "2026-12-15T11:15:40.724Z",
+    "httpStatus": 200,
+    "htmlSha256": "328308384b7fdd05996ba5792ded1d85fb0597d7c5bd815ea3aad162c6da344f",
+    "title": "月蚀下的虚构舞会 ～The Dark Side of Kimi～（本片由龙娘大人独家制作）",
+    "publisher": "Secmon是谁呢"
+  },
+  "metadata": {
+    "bvid": "BV1TwyNzpEuQ",
+    "title": "月蚀下的虚构舞会 ～The Dark Side of Kimi～（本片由龙娘大人独家制作）",
+    "owner": {
+      "name": "Secmon是谁呢",
+      "mid": 1425369
+    },
+    "pubdate": 1797120000,
+    "duration": 170
+  },
+  "descriptionSha256": "ca4498dc9965d4dd63561397fcce411bd8edacbaf8479067d86cc049f6a7a8ab",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/bc81ecc69b549f0f5d703e68af57b76b4d26cb6e.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T11:19:55.344Z",
+    "sha256": "f4546fde73c1f90617046562da8dffc083f129bad27e9001549c910ce137e1e7",
+    "bytes": 357989,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1TwyNzpEuQ/",
+  "accessedAt": "2026-12-15T11:19:47.841Z",
+  "scope": "The official Bilibili response confirms the upload identity, cumulative likes and declared cover; the returned image bytes were separately verified."
+}

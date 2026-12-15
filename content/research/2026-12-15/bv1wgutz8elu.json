@@ -1,0 +1,41 @@
+{
+  "bvid": "BV1wgUTz8ELU",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wgUTz8ELU",
+  "httpStatus": 200,
+  "code": 0,
+  "observedAt": "2026-12-15T11:20:20.483Z",
+  "sourceSha256": "891ac72dda5d9b530ea8b55256d4730eb6d664086bc3108befc0430ee23d3c4f",
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E9%B2%B8%E9%B1%BC%E5%A8%98%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-15T11:15:46.912Z",
+    "httpStatus": 200,
+    "htmlSha256": "f26a7330efebc022f2354e5154899558b017f934c04eba258a75b9ccd14f4ddb",
+    "title": "【大肥鱼 3D MV】《工牌 NO.001》换上暖黄新毛衣推镜装高冷，裙后鲸鱼尾根本藏不住！",
+    "publisher": "-大肥鱼鱼-"
+  },
+  "metadata": {
+    "bvid": "BV1wgUTz8ELU",
+    "title": "【大肥鱼 3D MV】《工牌 NO.001》换上暖黄新毛衣推镜装高冷，裙后鲸鱼尾根本藏不住！",
+    "owner": {
+      "name": "-大肥鱼鱼-",
+      "mid": 479053570
+    },
+    "pubdate": 1797329551,
+    "duration": 105
+  },
+  "descriptionSha256": "0c8761823fe04d54863f41de39ab9d7f479bf36b152aaf6cef941027f17962c7",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/cba260ef99f1acb65d4ea8eb124099426883762a.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T11:20:22.301Z",
+    "sha256": "5a79f1de2e0c306108b2d0b34fe265c76bdc697d2c0315d403e06382eb319afe",
+    "bytes": 188965,
+    "width": 1280,
+    "height": 720,
+    "format": "jpeg"
+  },
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1wgUTz8ELU/",
+  "accessedAt": "2026-12-15T11:20:20.483Z",
+  "scope": "The official Bilibili response confirms the upload identity, cumulative likes and declared cover; the returned image bytes were separately verified."
+}

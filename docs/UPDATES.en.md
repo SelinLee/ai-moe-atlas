@@ -36,6 +36,8 @@ SelinLee used AI to make turnarounds, character sheets, doodle avatars and emote
 
 ### 🎨 Character atlas
 
+Added direct creator links for two existing Green_Thursday entries. Twin Muses has a duo portrait and two solo portraits. Fides has five illustrations from her day-off chapter. Dimensions and SHA-256 values were recorded for each file. Reuse terms are pending. [Twin Muses](https://selinlee.github.io/ai-moe-atlas/en/characters/green-thursday-dalle3-twin-muses/) · [Fides](https://selinlee.github.io/ai-moe-atlas/en/characters/green-thursday-midjourney-fides/)
+
 Added 28 creator-file links for seven existing characters: LongCat, StepFun, Ant Ling, Gemma, Unisound, Hunyuan and Nano Banana. Each has two chibis and two round avatars. The two Nano Banana chibis join the CC BY-NC-SA 4.0 download pack, bringing it to six originals. [Nano Banana](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-nano-banana/) · [LongCat](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-longcat/) · [StepFun](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-stepfun-dual-forms/) · [Ant Ling](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-ant-ling-dual-forms/) · [Sources and file hashes for seven designs](../content/research/2026-12-15/fuh-seven-character-chibi-avatar-originals.json)
 
 Hermes joins the family index with 甶丶’s fantasy design. The CC BY-NC-SA 4.0 pack includes three portraits, a chibi and a round avatar with the artist’s original watermarks. The fantasy turnaround has a separate wing emblem in its header and is available through the creator’s page. [Hermes Girl · Olympian Messenger](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-hermes-olympian/) · [Five originals](https://selinlee.github.io/ai-moe-atlas/packs/fuh-hermes-olympian.zip) · [Artwork review](../content/research/2026-12-15/fuh-hermes-olympian-artwork-review.json)
@@ -322,6 +324,8 @@ Browse creators’ releases by format and check modeling or rigging credits and 
 
 ### 📖 Comics & serials
 
+Added two hanamori comics and cross-linked Testing the Bridge and Still Not Crossing with the later Prince Chappy Blender and AR production notes. [石橋を叩いて渡らないAI](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#hanamori-chappy-careful-bridge-comic) · [Claude 先生](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#hanamori-first-claude-teacher-comic)
+
 Added four Kawamura comics and verified the covers on their original publication pages. [Meeting for the First Time Again](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#kawamura-yoshida-astra-first-love-comic) · [Happy Pond, episode 1](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#kawamura-yoshida-happy-pond-comic-01) · [The Data That Stays After a Breakup](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#kawamura-yoshida-breakup-data-comic) · [AI Characters Crash Shōwa and Heisei TV Dramas](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#kawamura-yoshida-tv-drama-sketch-comic)
 
 Comic entries by Kawamura and other creators on note.com now link to the covers shown on the original posts. [ChatGPT Yoshida · Halloween AI-Term Comics](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#kawamura-yoshida-halloween-ai-terms) · [Gemini’s Right to Decide · A Yoshida Bonus Comic](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#kawamura-gemini-self-determination-comic)
@@ -371,6 +375,8 @@ Six Gemini side stories by 萤火之森QWQ have been verified, including the cre
 <a id="animations"></a>
 
 ### 🎬 Animation & fan videos
+
+Added 16 Bilibili fan works with verified cumulative likes, observation times and upload covers. Rechecked six popular uploads awaiting covers. One Last Kiss is still unavailable at its original URL and absent from the current public playlist. Its last verified like count remains in the ranking. [《星海回响》](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1giufzberx) · [《点灯人》](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1odcmzrecx) · [One Last Kiss](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1ir1tzmeis) · [Cover recheck](../content/research/2026-12-15/bilibili-high-ranked-cover-followup.json)
 
 Added 14 Bilibili fan works and verified their uploaders, official cumulative likes and upload covers. The full ranking now has 2,813 uploads with documented likes observations. [Blue Whale · Shore Zero](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv16vcxz3enn) · [Turing Academy EP07](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv123cuz3ecg) · [December 15 official Bilibili cumulative likes snapshot](../content/research/2026-12-15/bilibili-cumulative-likes-december-15-recent-fan-works.json)
 
@@ -709,6 +715,8 @@ The LFS hashes for all 106 Whale Girl animations in the pinned seven-character p
 <a id="sources"></a>
 
 ### 📚 Creator works & sources
+
+Added the source for Yumie’s AI personification plush concepts. The author’s post includes eight designs and a published cover. [ゆみえ](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#yumie-personified-ai-plush-concepts)
 
 Added StepFun Girl’s pinned creator setting. Its cover opens the fantasy front, side and back sheet. The entry also links both chibis and both round avatars. [StepFun Girl · Fantasy turnaround](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-stepfun-pinned-dual-forms) · [Sources and file hashes for seven designs](../content/research/2026-12-15/fuh-seven-character-chibi-avatar-originals.json)
 

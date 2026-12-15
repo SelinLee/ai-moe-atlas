@@ -1,0 +1,41 @@
+{
+  "bvid": "BV1SFCyzAEpV",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SFCyzAEpV",
+  "httpStatus": 200,
+  "code": 0,
+  "observedAt": "2026-12-15T11:19:01.688Z",
+  "sourceSha256": "90b504ef9d6724845d38f439a2910a3b011d29994135c8d2bb789e19aed39cb9",
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%20%E5%A8%98%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-15T11:15:36.276Z",
+    "httpStatus": 200,
+    "htmlSha256": "a0e579ed90f9c2bfb68b64e76e6faf754da37388d2def5d76ff5c0cf72b5d441",
+    "title": "【原创动画】AI娘的下班时间 第二集",
+    "publisher": "二三彡叁"
+  },
+  "metadata": {
+    "bvid": "BV1SFCyzAEpV",
+    "title": "【原创动画】AI娘的下班时间 第二集",
+    "owner": {
+      "name": "二三彡叁",
+      "mid": 32262151
+    },
+    "pubdate": 1797159319,
+    "duration": 155
+  },
+  "descriptionSha256": "75781b9301d0d770f200219cd466af4ad9dac3ba620d09e15fbfde92d249d15c",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/764c2f98faa8300bc6c81cb1632860b470276720.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T11:19:07.230Z",
+    "sha256": "19db0fa643ccc55079b8e9337510e3019af4b5014877c25e15af2bae743ae073",
+    "bytes": 88513,
+    "width": 832,
+    "height": 468,
+    "format": "jpeg"
+  },
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1SFCyzAEpV/",
+  "accessedAt": "2026-12-15T11:19:01.688Z",
+  "scope": "The official Bilibili response confirms the upload identity, cumulative likes and declared cover; the returned image bytes were separately verified."
+}

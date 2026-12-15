@@ -1,0 +1,41 @@
+{
+  "bvid": "BV1jymfzPE9V",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jymfzPE9V",
+  "httpStatus": 200,
+  "code": 0,
+  "observedAt": "2026-12-15T11:19:18.878Z",
+  "sourceSha256": "da4bc9b021ae084c2baf1f3684d352f7a08ebf6e948bf6b9a70ff88880d2a294",
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E6%89%8B%E4%B9%A6&order=pubdate",
+    "observedAt": "2026-12-15T11:15:40.724Z",
+    "httpStatus": 200,
+    "htmlSha256": "328308384b7fdd05996ba5792ded1d85fb0597d7c5bd815ea3aad162c6da344f",
+    "title": "【AI娘纯代码手书】用代码给《纯属虚构。》做了个掌机MV",
+    "publisher": "基米氖Neon"
+  },
+  "metadata": {
+    "bvid": "BV1jymfzPE9V",
+    "title": "【AI娘纯代码手书】用代码给《纯属虚构。》做了个掌机MV",
+    "owner": {
+      "name": "基米氖Neon",
+      "mid": 3747587163162701
+    },
+    "pubdate": 1797272685,
+    "duration": 151
+  },
+  "descriptionSha256": "851fdcee71c79f0ea6ea23c31ad58b8dd09a31b01710579c155a59dd5c9839ba",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/1c33d4890f00ad0846164e81e1a20d9378d9b258.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T11:19:23.630Z",
+    "sha256": "dea81032db477cf1b33df8ede269cc07085672165825fe681521f2433324701c",
+    "bytes": 218002,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1jymfzPE9V/",
+  "accessedAt": "2026-12-15T11:19:18.878Z",
+  "scope": "The official Bilibili response confirms the upload identity, cumulative likes and declared cover; the returned image bytes were separately verified."
+}

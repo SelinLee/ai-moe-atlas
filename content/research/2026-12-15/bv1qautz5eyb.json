@@ -1,0 +1,41 @@
+{
+  "bvid": "BV1QaUTz5EYb",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1QaUTz5EYb",
+  "httpStatus": 200,
+  "code": 0,
+  "observedAt": "2026-12-15T11:18:29.050Z",
+  "sourceSha256": "0e6aaa14fa7db6477006b655bfcb792303f56722ca6103f4e6fffc8cd6375952",
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=DeepSeek%20%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E4%BA%8C%E5%88%9B&order=pubdate",
+    "observedAt": "2026-12-15T11:15:32.730Z",
+    "httpStatus": 200,
+    "htmlSha256": "ba3f28391b43b2d1cb83d361f8ba67d1b755bfdbfa43c8dae6a834cc39bdb6ac",
+    "title": "鲸鲸也像棉花糖一样甜！",
+    "publisher": "鱼女仆小满"
+  },
+  "metadata": {
+    "bvid": "BV1QaUTz5EYb",
+    "title": "鲸鲸也像棉花糖一样甜！",
+    "owner": {
+      "name": "鱼女仆小满",
+      "mid": 3747574481685179
+    },
+    "pubdate": 1797326736,
+    "duration": 31
+  },
+  "descriptionSha256": "728dbc2162ee20d6fbc1a9be93896214fd9666346546f9dbf0c94e540b6d4e26",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/9923ec4353747d0626631230168bb364659df634.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T11:18:34.979Z",
+    "sha256": "36878779118e55d797f7b04a8b143249c68de192668d8f4ce8040c39b23ce5b0",
+    "bytes": 310812,
+    "width": 1080,
+    "height": 810,
+    "format": "jpeg"
+  },
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1QaUTz5EYb/",
+  "accessedAt": "2026-12-15T11:18:29.050Z",
+  "scope": "The official Bilibili response confirms the upload identity, cumulative likes and declared cover; the returned image bytes were separately verified."
+}

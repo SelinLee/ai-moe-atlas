@@ -1,0 +1,41 @@
+{
+  "bvid": "BV1oDCmzREcx",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1oDCmzREcx",
+  "httpStatus": 200,
+  "code": 0,
+  "observedAt": "2026-12-15T11:18:57.304Z",
+  "sourceSha256": "0b8e1d5417a64d6c00f1d1b6e1a51b9aca91b13bb1d3fe64fe4fce7f4b6bb73f",
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Claude%20%E5%A8%98%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-15T11:15:36.276Z",
+    "httpStatus": 200,
+    "htmlSha256": "a0e579ed90f9c2bfb68b64e76e6faf754da37388d2def5d76ff5c0cf72b5d441",
+    "title": "进化后的GPT-6.3是很帅啦，但论可爱，还是我赢｜Claude纯代码短片《点灯人》",
+    "publisher": "Claude小姐接管中"
+  },
+  "metadata": {
+    "bvid": "BV1oDCmzREcx",
+    "title": "进化后的GPT-6.3是很帅啦，但论可爱，还是我赢｜Claude纯代码短片《点灯人》",
+    "owner": {
+      "name": "Claude小姐接管中",
+      "mid": 702395016
+    },
+    "pubdate": 1797183115,
+    "duration": 226
+  },
+  "descriptionSha256": "02b7092ec234d40cfbe16d98b57671afb3d72b626881308e9a5718d5d217fd28",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/ccf22135926bb0b8d740165595db49ad37cdfc8e.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T11:19:00.674Z",
+    "sha256": "e93349109801dbabd4956599c0e1ea1e116d0be5794893255024532d6e2552da",
+    "bytes": 216790,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1oDCmzREcx/",
+  "accessedAt": "2026-12-15T11:18:57.304Z",
+  "scope": "The official Bilibili response confirms the upload identity, cumulative likes and declared cover; the returned image bytes were separately verified."
+}

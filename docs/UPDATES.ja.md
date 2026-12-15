@@ -36,6 +36,8 @@ SelinLee がコミュニティのキャラクターを基に、AI で三面図�
 
 ### 🎨 キャラクター図鑑
 
+Green_Thursday の既存2項目に作者画像へのリンクを追加。Twin Muses は双子の絵と単体2点、Fides は休日篇の記事内画像5点。各画像の寸法と SHA-256 を記録し、転載条件は確認中。 [Twin Muses](https://selinlee.github.io/ai-moe-atlas/ja/characters/green-thursday-dalle3-twin-muses/) · [Fides](https://selinlee.github.io/ai-moe-atlas/ja/characters/green-thursday-midjourney-fides/)
+
 LongCat、StepFun、百霊、Gemma、Unisound、混元、Nano Banana の7組に、デフォルメ立ち絵と丸型アイコンを各2点、計28点の作者原画リンクを追加。Nano Banana のデフォルメ立ち絵2点を CC BY-NC-SA 4.0 の素材集に加え、原画は計6点になりました。 [Nano Banana](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-nano-banana/) · [LongCat](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-longcat/) · [StepFun](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-stepfun-dual-forms/) · [蟻グループ・百霊](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-ant-ling-dual-forms/) · [7組の出典とファイルハッシュ](../content/research/2026-12-15/fuh-seven-character-chibi-avatar-originals.json)
 
 Hermes を一覧に追加し、甶丶の幻想版を選びました。立ち絵3点、デフォルメ立ち絵と丸型アイコンの計5点は透かしを保持し、CC BY-NC-SA 4.0 で収録。幻想版の三面図は見出しに独立した翼のマークがあり、作者の公開ページから参照できます。 [Hermes 娘 · オリュンポスの神使](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-hermes-olympian/) · [原画5点の素材集](https://selinlee.github.io/ai-moe-atlas/packs/fuh-hermes-olympian.zip) · [作品ごとの確認記録](../content/research/2026-12-15/fuh-hermes-olympian-artwork-review.json)
@@ -322,6 +324,8 @@ Mao绒绒家园 と 狐宫静 の Live2D 原投稿を追加し、神宫凉子 �
 
 ### 📖 漫画と連載
 
+hanamori の擬人化漫画2本を追加。「石橋を叩いて渡らないAI」と、Blender・AR による王子チャッピーの制作記を相互にリンク。 [石橋を叩いて渡らないAI](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#hanamori-chappy-careful-bridge-comic) · [Claude 先生](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#hanamori-first-claude-teacher-comic)
+
 カワムラの漫画4本を追加し、初出記事のカバーを確認しました。 [はじめましてなのかな、愛してるよ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-yoshida-astra-first-love-comic) · [しあわせ池 第1話](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-yoshida-happy-pond-comic-01) · [別れたのに、別れてくれない男](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-yoshida-breakup-data-comic) · [AI たちが昭和・平成ドラマに出演](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-yoshida-tv-drama-sketch-comic)
 
 カワムラさんたちが note.com で公開した漫画に、各記事のカバー画像へのリンクを追加しました。 [ChatGPT のヨシダ · ハロウィン AI用語漫画](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-yoshida-halloween-ai-terms) · [Gemini の自己決定権 · ヨシダの付録漫画](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-gemini-self-determination-comic)
@@ -371,6 +375,8 @@ Workfine の制作回顧、カワムラ と Ali の AI 4コマなど、作者の
 <a id="animations"></a>
 
 ### 🎬 アニメ・動画二次創作
+
+Bilibili 二次創作 16 件の累計いいね数、観測日時、公開カバーを確認して追加。カバー未確認の人気動画6件を再調査。「One Last Kiss」は元の投稿を閲覧できず、現行の公開シリーズ一覧にも見当たらないため、最後に確認できた数値を掲載。 [《星海回响》](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1giufzberx) · [《点灯人》](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1odcmzrecx) · [One Last Kiss](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1ir1tzmeis) · [カバーの再確認](../content/research/2026-12-15/bilibili-high-ranked-cover-followup.json)
 
 bilibili の二次創作14本を追加し、投稿者、公式累計いいね、公開カバーを確認しました。いいねを記録したランキング掲載作品は2,813本です。 [『藍鯨号・零号海岸』](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv16vcxz3enn) · [『チューリング学院』第7話](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv123cuz3ecg) · [12月15日の bilibili 公式累計いいね記録](../content/research/2026-12-15/bilibili-cumulative-likes-december-15-recent-fan-works.json)
 
@@ -709,6 +715,8 @@ Hermes ペットと macOS スプライト版などを固定版の資料ととも
 <a id="sources"></a>
 
 ### 📚 作者の作品と出典
+
+ゆみえによる擬人化 AI のぬいぐるみ案の出典を追加。作者の記事にはコンセプト画像8点と公開カバーを掲載。 [ゆみえ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#yumie-personified-ai-plush-concepts)
 
 StepFun 娘の作者固定版を追加。カバーから幻想版の正面・側面・背面の三面図を開けます。詳細にはデフォルメ立ち絵と丸型アイコンを各2点掲載。 [StepFun 娘 · 幻想版の三面図](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-stepfun-pinned-dual-forms) · [7組の出典とファイルハッシュ](../content/research/2026-12-15/fuh-seven-character-chibi-avatar-originals.json)
 
