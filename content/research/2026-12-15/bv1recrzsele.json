@@ -1,0 +1,48 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1reCRzSELE/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-15T09:32:05.193Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1reCRzSELE",
+  "sourceSha256": "83b76ab6acf4475c0b2732502d55f1544d8236e01a873a25ded1a0f8542f216f",
+  "metadata": {
+    "bvid": "BV1reCRzSELE",
+    "title": "在你的kimi work上养一只看板娘",
+    "owner": {
+      "name": "十六夜桑松",
+      "mid": 34762510
+    },
+    "pubdate": 1797250977,
+    "duration": 72
+  },
+  "descriptionSha256": "e7239d06effa12ac1c0aca5ca1afa0a9283fc46ac7b23756d70c50e5b0427859",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/03787faef9095eae744758bac8dbd824d29b2f77.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T09:32:15.511Z",
+    "sha256": "4e9a4c7fa7779cc418dccabc6955b9fda6ed451dbadcd5112dae5f3b2e0ba2f4",
+    "bytes": 12293,
+    "width": 256,
+    "height": 144,
+    "format": "jpeg"
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Kimi%E5%A8%98&order=pubdate",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T09:28:54.673Z",
+    "htmlSha256": "0ed0cde9b690ed2659dd435857e650c76514e27f78cfe0205a99ec52860defe0",
+    "title": "在你的kimi work上养一只看板娘",
+    "publisher": "十六夜桑松"
+  },
+  "relatedProject": {
+    "url": "https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md",
+    "commit": "c38e55efb8a4d31a75997600d31f7e9f14a82fea",
+    "readmeSha256": "a29599e27f53247c237dc578fbc7f5c45fd87b59397e5a6739d9486abd98153b",
+    "matchBasis": [
+      "Public package name",
+      "Same credited reference project"
+    ]
+  },
+  "scope": "The official Bilibili video response confirms the uploader, title, publication time, cumulative likes and the original upload cover. This catalog entry links to the publisher."
+}

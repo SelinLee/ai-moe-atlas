@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-15",
+  "method": "GitHub public Git trees and release metadata, pinned raw READMEs, and official Bilibili view metadata in isolated headless Google Chrome",
+  "use": "Catalog follows up on author-published cover links.",
+  "projects": [
+    {
+      "id": "polaris-codex-pet",
+      "publication": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/README.md",
+      "publisher": "POLARIS0824",
+      "pinned": {
+        "commit": "84ab60c1595f5f11d0f70541d134e0d67226540e",
+        "treeUrl": "https://api.github.com/repos/POLARIS0824/Codex-Pet/git/trees/84ab60c1595f5f11d0f70541d134e0d67226540e?recursive=1",
+        "treeSha256": "9773cf564bd9b0210f9cd54cb266c85f50e4e3c8b8e45daa1bfff8f60b63befd",
+        "fileCount": 53,
+        "readme": {
+          "url": "https://raw.githubusercontent.com/POLARIS0824/Codex-Pet/84ab60c1595f5f11d0f70541d134e0d67226540e/README.md",
+          "sha256": "4cbc12eda8d803c6bb4c4911f587bab92eeecc9e83e01c6b8368b8662d060d8b",
+          "gitBlob": "735fa59bf73e1f495e88b339613c76af7a3fcfc7"
+        },
+        "imagePaths": []
+      },
+      "head": {
+        "id": "polaris-codex-pet",
+        "repo": "POLARIS0824/Codex-Pet",
+        "head": "84ab60c1595f5f11d0f70541d134e0d67226540e",
+        "homepage": "",
+        "branch": "main",
+        "updatedAt": "2026-08-23T00:56:17Z",
+        "treeUrl": "https://api.github.com/repos/POLARIS0824/Codex-Pet/git/trees/84ab60c1595f5f11d0f70541d134e0d67226540e?recursive=1",
+        "treeSha256": "9773cf564bd9b0210f9cd54cb266c85f50e4e3c8b8e45daa1bfff8f60b63befd",
+        "observedAt": "2026-12-15T09:45:28.770Z",
+        "infoUrl": "https://api.github.com/repos/POLARIS0824/Codex-Pet",
+        "releases": [],
+        "imagePaths": []
+      },
+      "evidence": {
+        "path": "content/research/2026-11-27/polaris-codex-pet.json",
+        "sha256": "0ddffeadeb3dfa83f83311bf02b1fe91d7f3d62de3ca4ebc4250a964ad3724c2",
+        "kind": "browser-metadata-extract"
+      },
+      "outcome": "No separately published preview image verified in the pinned or current tree, README, or listed releases."
+    },
+    {
+      "id": "c-ling-dsh-plugin-pet",
+      "publication": "https://github.com/c-ling/dsh-plugin-pet/blob/672c068626a460268cc3e5514e9ff912dc5630a6/README.md",
+      "publisher": "c-ling",
+      "pinned": {
+        "commit": "672c068626a460268cc3e5514e9ff912dc5630a6",
+        "treeUrl": "https://api.github.com/repos/c-ling/dsh-plugin-pet/git/trees/672c068626a460268cc3e5514e9ff912dc5630a6?recursive=1",
+        "treeSha256": "63cba2b5fb8ae8c6d75905e7de07723987606b77cf95c1f23c76a277a09988c7",
+        "fileCount": 18,
+        "readme": {
+          "url": "https://raw.githubusercontent.com/c-ling/dsh-plugin-pet/672c068626a460268cc3e5514e9ff912dc5630a6/README.md",
+          "sha256": "367b8a082608203f21fd7962466fedb0d88ece9d9262aa624762cd1fe6e332af",
+          "gitBlob": "7f5a6298ff9b00aa4ec44ec47deb1ed323d4b020"
+        },
+        "imagePaths": []
+      },
+      "head": {
+        "id": "c-ling-dsh-plugin-pet",
+        "repo": "c-ling/dsh-plugin-pet",
+        "head": "1032489eca0b6df577d9c97b09f60d118458692c",
+        "homepage": "https://github.com/c-ling/dsh-plugin-pet#readme",
+        "branch": "main",
+        "updatedAt": "2026-12-14T11:04:51Z",
+        "treeUrl": "https://api.github.com/repos/c-ling/dsh-plugin-pet/git/trees/1032489eca0b6df577d9c97b09f60d118458692c?recursive=1",
+        "treeSha256": "9e63a5970995b2f3ae8eac393627338dc577f29b94cf630c9c42fc090e70a743",
+        "observedAt": "2026-12-15T09:45:28.912Z",
+        "infoUrl": "https://api.github.com/repos/c-ling/dsh-plugin-pet",
+        "releases": [
+          {
+            "url": "https://github.com/c-ling/dsh-plugin-pet/releases/tag/v3.0.0",
+            "tag": "v3.0.0",
+            "assets": [],
+            "imageBodyLines": []
+          },
+          {
+            "url": "https://github.com/c-ling/dsh-plugin-pet/releases/tag/v2.0.0",
+            "tag": "v2.0.0",
+            "assets": [],
+            "imageBodyLines": []
+          },
+          {
+            "url": "https://github.com/c-ling/dsh-plugin-pet/releases/tag/v1.4.0",
+            "tag": "v1.4.0",
+            "assets": [],
+            "imageBodyLines": []
+          },
+          {
+            "url": "https://github.com/c-ling/dsh-plugin-pet/releases/tag/v1.3.0",
+            "tag": "v1.3.0",
+            "assets": [],
+            "imageBodyLines": []
+          },
+          {
+            "url": "https://github.com/c-ling/dsh-plugin-pet/releases/tag/v1.2.1",
+            "tag": "v1.2.1",
+            "assets": [],
+            "imageBodyLines": []
+          }
+        ],
+        "imagePaths": []
+      },
+      "evidence": {
+        "path": "content/research/2026-11-27/c-ling-dsh-plugin-pet.json",
+        "sha256": "52485ff8b46f76bb7257e5ec7422683c7cd94a73c1fe8d2872e6e27363f76471",
+        "kind": "browser-metadata-extract"
+      },
+      "outcome": "No separately published preview image verified in the pinned or current tree, README, or listed releases."
+    },
+    {
+      "id": "ikentrock-deskpet-cross-platform",
+      "publication": "https://github.com/ikentrock/deskpet/blob/12722887a45a57677f429c9eb1b2fd4ea4bed4bf/README.md",
+      "publisher": "ikentrock",
+      "pinned": {
+        "commit": "12722887a45a57677f429c9eb1b2fd4ea4bed4bf",
+        "treeUrl": "https://api.github.com/repos/ikentrock/deskpet/git/trees/12722887a45a57677f429c9eb1b2fd4ea4bed4bf?recursive=1",
+        "treeSha256": "f5e5176e1b954af0ed18822afc0ffed1b931c292e9d9db7012d3847219fe61ef",
+        "fileCount": 24,
+        "readme": {
+          "url": "https://raw.githubusercontent.com/ikentrock/deskpet/12722887a45a57677f429c9eb1b2fd4ea4bed4bf/README.md",
+          "sha256": "bfffb5d3d2e1e17f04cf47c6a2efab2d36902201ee4a69381f9f75f8ba4bd24e",
+          "gitBlob": "fe64b3f177155b79506ea750457d76e8ef914fa0"
+        },
+        "imagePaths": []
+      },
+      "head": {
+        "id": "ikentrock-deskpet-cross-platform",
+        "repo": "ikentrock/deskpet",
+        "head": "12722887a45a57677f429c9eb1b2fd4ea4bed4bf",
+        "homepage": "",
+        "branch": "main",
+        "updatedAt": "2026-05-17T19:11:34Z",
+        "treeUrl": "https://api.github.com/repos/ikentrock/deskpet/git/trees/12722887a45a57677f429c9eb1b2fd4ea4bed4bf?recursive=1",
+        "treeSha256": "f5e5176e1b954af0ed18822afc0ffed1b931c292e9d9db7012d3847219fe61ef",
+        "observedAt": "2026-12-15T09:45:28.763Z",
+        "infoUrl": "https://api.github.com/repos/ikentrock/deskpet",
+        "releases": [],
+        "imagePaths": []
+      },
+      "evidence": {
+        "path": "content/research/2026-11-27/ikentrock-deskpet-cross-platform.json",
+        "sha256": "457f8ebf9a8a1856a170902aeea4487e705d270f55587091b05ac692d8eda887",
+        "kind": "browser-metadata-extract"
+      },
+      "outcome": "No separately published preview image verified in the pinned or current tree, README, or listed releases."
+    },
+    {
+      "id": "zcode-persona-modes-gijinka",
+      "publication": "https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/README.md",
+      "publisher": "tzzzzzzzx",
+      "pinned": {
+        "commit": "084fce319f06847b2e62a118ba1906604bc8821c",
+        "treeUrl": "https://api.github.com/repos/tzzzzzzzx/zcode-persona-modes/git/trees/084fce319f06847b2e62a118ba1906604bc8821c?recursive=1",
+        "treeSha256": "e21b1759d66e355048345bb83e3beea96d7e63bdf099500ab221b8af88371d63",
+        "fileCount": 19,
+        "readme": {
+          "url": "https://raw.githubusercontent.com/tzzzzzzzx/zcode-persona-modes/084fce319f06847b2e62a118ba1906604bc8821c/README.md",
+          "sha256": "e67799437139a7fbb446889280ac789d12652198cdba6a60785a20d81d41ca96",
+          "gitBlob": "529524204e68a1313000c8593276cf1bbf2153d3"
+        },
+        "imagePaths": []
+      },
+      "head": {
+        "id": "zcode-persona-modes-gijinka",
+        "repo": "tzzzzzzzx/zcode-persona-modes",
+        "head": "084fce319f06847b2e62a118ba1906604bc8821c",
+        "homepage": null,
+        "branch": "main",
+        "updatedAt": "2026-11-08T15:54:55Z",
+        "treeUrl": "https://api.github.com/repos/tzzzzzzzx/zcode-persona-modes/git/trees/084fce319f06847b2e62a118ba1906604bc8821c?recursive=1",
+        "treeSha256": "e21b1759d66e355048345bb83e3beea96d7e63bdf099500ab221b8af88371d63",
+        "observedAt": "2026-12-15T09:45:28.787Z",
+        "infoUrl": "https://api.github.com/repos/tzzzzzzzx/zcode-persona-modes",
+        "releases": [],
+        "imagePaths": []
+      },
+      "evidence": {
+        "path": "content/research/2026-11-23/zcode-persona-modes-gijinka.json",
+        "sha256": "e05e275e08e1b4f0c90d5138f914528f9d6d99737198fb401bf2b324caeead0d",
+        "kind": "browser-metadata-extract"
+      },
+      "outcome": "No separately published preview image verified in the pinned or current tree, README, or listed releases."
+    }
+  ],
+  "song": {
+    "id": "glass-and-slow",
+    "bvid": "BV1tV1MzvEuq",
+    "publication": "https://www.bilibili.com/video/BV1tV1MzvEuq/",
+    "publisher": "鲸歌不吃鱼",
+    "evidence": {
+      "path": "content/research/2026-11-28/bv1tv1mzveuq.json",
+      "sha256": "150aecb0e5cc958fe6a8f2999e6d577c7d367b075c5a0fb874a27e3cb04ea79f",
+      "kind": "browser-metadata-extract"
+    },
+    "latestObservation": {
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tV1MzvEuq",
+      "observedAt": "2026-12-15T09:45:39.098Z",
+      "httpStatus": 200,
+      "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+      "code": 62002,
+      "message": "稿件不可见"
+    },
+    "result": "Source unavailable; prior credited release and like observation retained."
+  }
+}

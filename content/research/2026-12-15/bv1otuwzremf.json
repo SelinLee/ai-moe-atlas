@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1otUwzrEmf/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-15T09:32:02.489Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1otUwzrEmf",
+  "sourceSha256": "f6f7a676c8db141c72b97142bef4676dc0bc83f2371f8229593c71dff00aefbb",
+  "metadata": {
+    "bvid": "BV1otUwzrEmf",
+    "title": "AI娘都是怎么飞的?（评论区自取6只透明动图）",
+    "owner": {
+      "name": "洛月凝泠音",
+      "mid": 32166131
+    },
+    "pubdate": 1797282199,
+    "duration": 45
+  },
+  "descriptionSha256": "a04048248f8dfe0d8893b4ca484007299d086085ae786c97ade5759ec5b10567",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/4156a811a4229e9630504609fb7b603521ed0350.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T09:32:14.234Z",
+    "sha256": "fa819f08e80f5124c0a594a344b456b100330bad845a1dffed712e525119b4f4",
+    "bytes": 148172,
+    "width": 1280,
+    "height": 720,
+    "format": "jpeg"
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E6%8B%9F%E4%BA%BA&order=pubdate",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T09:28:51.311Z",
+    "htmlSha256": "af270227e128352bcd92cfa9d9f6593abae7e4450970295599444cb11a4c5252",
+    "title": "AI娘都是怎么飞的?（评论区自取6只透明动图）",
+    "publisher": "洛月凝泠音"
+  },
+  "scope": "The official Bilibili video response confirms the uploader, title, publication time, cumulative likes and the original upload cover. This catalog entry links to the publisher."
+}

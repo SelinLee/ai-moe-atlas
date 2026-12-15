@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1F2CLzuEgp/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-15T09:32:06.401Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1F2CLzuEgp",
+  "sourceSha256": "7d1c13f3301e58cfd46ce995804cea22c1dbdbdf7ae409f2de7247436f0bcb51",
+  "metadata": {
+    "bvid": "BV1F2CLzuEgp",
+    "title": "【AI娘校园物语 EP19】深宅初至：全员集合开启古宅度假！全新视听升级｜老宅度假篇",
+    "owner": {
+      "name": "说书人梁深寻",
+      "mid": 3747584772410830
+    },
+    "pubdate": 1797242400,
+    "duration": 567
+  },
+  "descriptionSha256": "267fd56ef0fc74400ad47b42c44e6f5f593333b9d9688d36500bdc8f9e6e6b98",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/94ac9919fe547938fac3f5209fae19208af96a7c.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T09:32:20.570Z",
+    "sha256": "7c5e0acc986273ec485e5666ed6fb686a471e6ad66dcf0e75411fd0b98097969",
+    "bytes": 708074,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg"
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E6%8B%9F%E4%BA%BA&order=pubdate",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T09:28:51.311Z",
+    "htmlSha256": "af270227e128352bcd92cfa9d9f6593abae7e4450970295599444cb11a4c5252",
+    "title": "【AI娘校园物语 EP19】深宅初至：全员集合开启古宅度假！全新视听升级｜老宅度假篇",
+    "publisher": "说书人梁深寻"
+  },
+  "scope": "The official Bilibili video response confirms the uploader, title, publication time, cumulative likes and the original upload cover. This catalog entry links to the publisher."
+}

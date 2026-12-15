@@ -1,0 +1,59 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1XiUFztEt2/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-15T09:32:00.962Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XiUFztEt2",
+  "sourceSha256": "238787e9174cfb6058f9d63d2dbf83769d78988a4d8ca569871317bc2c94b7ef",
+  "metadata": {
+    "bvid": "BV1XiUFztEt2",
+    "title": "我明明把你忘了，可眼泪比我更先认出你",
+    "owner": {
+      "name": "樱华辉月",
+      "mid": 2015579
+    },
+    "pubdate": 1797325200,
+    "duration": 172
+  },
+  "descriptionSha256": "35edd17b9186f12b76222256051975070fa1c9353566f379797b89b26dbc41f8",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/642d072799e20e484507690ba569e9aeab7d44c7.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T09:32:13.658Z",
+    "sha256": "b28fc0440588ac544ce902eddb5e405992a50496e9b9327156ad260937faa506",
+    "bytes": 107011,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T09:28:40.774Z",
+    "htmlSha256": "c5f24bf359467e975c147749d3f06f605247102635a69dcbbd54d36513c57cdf",
+    "title": "我明明把你忘了，可眼泪比我更先认出你",
+    "publisher": "樱华辉月"
+  },
+  "officialTags": {
+    "bvid": "BV1XiUFztEt2",
+    "url": "https://api.bilibili.com/x/tag/archive/tags?bvid=BV1XiUFztEt2",
+    "contextHttpStatus": 200,
+    "httpStatus": 200,
+    "code": 0,
+    "observedAt": "2026-12-15T09:34:59.514Z",
+    "sha256": "844a2574a3583eb9cfb9d79e4f86cd1e8a7ac648a75c4e9f9313ef2e26479cdc",
+    "tags": [
+      "治愈",
+      "剧情",
+      "纯爱",
+      "ai动画",
+      "Deepseek",
+      "Deepseek鲸鱼娘",
+      "鲸鱼娘",
+      "大肥鱼",
+      "AI整活放映厅"
+    ]
+  },
+  "scope": "The official Bilibili video response confirms the uploader, title, publication time, cumulative likes and the original upload cover. This catalog entry links to the publisher."
+}

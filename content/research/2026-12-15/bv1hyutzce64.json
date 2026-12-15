@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1hYUTzCE64/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-15T09:32:01.776Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hYUTzCE64",
+  "sourceSha256": "9d6afc57606a6eaafd39778edabf5acb94a19e7ef733225e0d3684a0278ee783",
+  "metadata": {
+    "bvid": "BV1hYUTzCE64",
+    "title": "当白龙娘听到下班铃，连尾巴都跟着跳起来了",
+    "owner": {
+      "name": "AHL龙",
+      "mid": 325421121
+    },
+    "pubdate": 1797326357,
+    "duration": 31
+  },
+  "descriptionSha256": "8b8bfaafe00dcdf076d3ed3469efc33bc4882433983224c654a7d83175569301",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/a6882393990eeb279daadc847ef6358957f4d5ae.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T09:32:15.004Z",
+    "sha256": "d851f2007963ded99d4756345e19d9012da59248e4b6471cac722d41cc243767",
+    "bytes": 87349,
+    "width": 720,
+    "height": 405,
+    "format": "jpeg"
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E6%8B%9F%E4%BA%BA&order=pubdate",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T09:28:51.311Z",
+    "htmlSha256": "af270227e128352bcd92cfa9d9f6593abae7e4450970295599444cb11a4c5252",
+    "title": "当白龙娘听到下班铃，连尾巴都跟着跳起来了",
+    "publisher": "AHL龙"
+  },
+  "scope": "The official Bilibili video response confirms the uploader, title, publication time, cumulative likes and the original upload cover. This catalog entry links to the publisher."
+}

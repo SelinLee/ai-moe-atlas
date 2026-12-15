@@ -158,6 +158,8 @@ Compare how different authors write a character’s voice and reactions. Both ZC
 
 ### 🎵 Songs
 
+Rechecked the original [Glass and Slow](https://selinlee.github.io/ai-moe-atlas/en/songs/#glass-and-slow) upload. Bilibili marked it unavailable. The entry keeps the previously verified credit and likes observation while the cover remains pending. [Five cover follow-ups](../content/research/2026-12-15/existing-project-and-song-cover-followup.json)
+
 Added 柑宝’s original Qwen Girl music video There’s No AI Like That and 一风之瑜’s Whale Girl cover of Bad Apple!!. [Song catalog](https://selinlee.github.io/ai-moe-atlas/en/songs/)
 
 Song entries also link to the cover source when it comes from a separate release page. [Shinunoga E-Wa](https://selinlee.github.io/ai-moe-atlas/en/songs/#shinunoga-e-wa) · [Fukashigi no Carte](https://selinlee.github.io/ai-moe-atlas/en/songs/#fukashigi-no-carte) · [For River · To the Moon](https://selinlee.github.io/ai-moe-atlas/en/songs/#for-river-to-the-moon)
@@ -252,6 +254,8 @@ Eleven tracks join the directory, including Fat Fish’s You There?, Claude Girl
 
 ### 🗨️ Stickers & reaction images
 
+Added six looping 512 × 512, 60-frame GIFs that 洛月凝泠音 posted in the original video comments. The creator invites saving them for chat reactions. Open the original GIFs from the entry. [Six Flying AI Girls sticker GIFs](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#luoyue-six-ai-girls-flight-stickers) · [Creator comment, file hashes and permitted use](../content/research/2026-12-15/luoyue-six-ai-girls-flight-stickers.json)
+
 Indexed nine MiniMax Girl chat stickers by 甶丶. Open each pinned PNG at the source, including the puzzled-face preview. Usage terms are on the entry. [MiniMax Girl · 9 chat stickers](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#fuh-minimax-chat-stickers) · [Source and file hashes](../content/research/2026-12-14/fuh-minimax-chat-stickers.json)
 
 Browse [20 Whale Girl reactions by ZipZipPipe](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#zipzippipe-deepseek-stickers) or pick from [48 wordless Gemini Cat Girl stickers in agy-meme](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#agy-meme-gemini-neko). Both entries link to the original releases.
@@ -284,6 +288,8 @@ Find chat stickers, paired reactions and expression variants by character or moo
 
 ### 🧩 Rigged models
 
+Added hanamori’s Prince Chappy production notes. The article shows finger bones, weight adjustments and the AR presentation, and the directory links the creator’s cover. [Prince Chappy · Blender and AR production notes](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#hanamori-chappy-prince-blender-production)
+
 [Claude the Little Crab · YSM model](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs&type=ysm#ccci202-claude-ysm) · See ccci202’s video for access instructions. The files and rig have yet to be tested.
 
 These three rig entries link to the preview images published in the pinned project versions. [GPT Dragon Girl · Live2D work companion](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#gpt-dragon-live2d-companion) · [DSH Live2D Pet · Whale Maid](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#brony-whale-maid-live2d) · [Claude Girl · 2.5D Rigged Desktop Pet](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#deanzhang-claude-2-5d-desktop-pet)
@@ -307,6 +313,8 @@ Browse creators’ releases by format and check modeling or rigging credits and 
 <a id="comics"></a>
 
 ### 📖 Comics & serials
+
+Added four Kawamura comics and verified the covers on their original publication pages. [Meeting for the First Time Again](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#kawamura-yoshida-astra-first-love-comic) · [Happy Pond, episode 1](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#kawamura-yoshida-happy-pond-comic-01) · [The Data That Stays After a Breakup](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#kawamura-yoshida-breakup-data-comic) · [AI Characters Crash Shōwa and Heisei TV Dramas](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#kawamura-yoshida-tv-drama-sketch-comic)
 
 Comic entries by Kawamura and other creators on note.com now link to the covers shown on the original posts. [ChatGPT Yoshida · Halloween AI-Term Comics](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#kawamura-yoshida-halloween-ai-terms) · [Gemini’s Right to Decide · A Yoshida Bonus Comic](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#kawamura-gemini-self-determination-comic)
 
@@ -355,6 +363,8 @@ Six Gemini side stories by 萤火之森QWQ have been verified, including the cre
 <a id="animations"></a>
 
 ### 🎬 Animation & fan videos
+
+Added 14 Bilibili fan works and verified their uploaders, official cumulative likes and upload covers. The full ranking now has 2,813 uploads with documented likes observations. [Blue Whale · Shore Zero](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv16vcxz3enn) · [Turing Academy EP07](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv123cuz3ecg) · [December 15 official Bilibili cumulative likes snapshot](../content/research/2026-12-15/bilibili-cumulative-likes-december-15-recent-fan-works.json)
 
 Rechecked 25 cataloged videos with missing upload covers. Bilibili still returned no verifiable cover, and each video retains its last verified like count. [Individual recheck results](../content/research/2026-12-15/bilibili-missing-upload-cover-recheck.json)
 
@@ -499,6 +509,8 @@ Two serials expanded · [冬冰 · AI Relay Station Apartment (23 episodes)](htt
 <a id="desktop-pets"></a>
 
 ### 🐾 Pets & interactive projects
+
+Rechecked the pinned versions, current file trees and public releases for Codex Pet, DSH Plugin Pet, DeskPet and ZCode Persona Modes. Each still needs a creator-published cover or screenshot that can be linked separately. [Five cover follow-ups](../content/research/2026-12-15/existing-project-and-song-cover-followup.json)
 
 Perch now links to the creator’s project banner and demo showing White Dragon Girl and Yingying. The updated README credits ZipZipPipe. The entry links to the v0.9.53 release and Yingying artwork notice. [Perch](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#mingtianyou-perch-desktop-pet) · [Cover and source records](../content/research/2026-12-15/mingtianyou-perch-desktop-supplement.json)
 
@@ -685,6 +697,8 @@ The LFS hashes for all 106 Whale Girl animations in the pinned seven-character p
 <a id="sources"></a>
 
 ### 📚 Creator works & sources
+
+Added the shadow-play production article by りんくす. The original post includes the storyboard, creator cover and the embedded finished short on YouTube. [Tsukuyomi Academy · The Shadow Behind the Shōji](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#links-lt-tsukuyomi-shadow-play)
 
 Added 甶丶’s MiniCPM Girl, Nanbeige Girl, Hermes Girl and Amazon Ergo Girl. Each entry links to 13 creator-published images including portraits, turnarounds, a design sheet, chibi art and avatars. Hermes Girl links to the artist’s Mercury companion design and a separate desktop pet for the same tool. [MiniCPM](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-minicpm-original) · [Nanbeige](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-nanbeige-original) · [Hermes](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-hermes-original) · [Amazon Ergo](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-amazon-ergo-original) · [MiniCPM Image provenance and hashes](../content/research/2026-12-15/fuh-minicpm-original.json) · [Nanbeige Image provenance and hashes](../content/research/2026-12-15/fuh-nanbeige-original.json) · [Hermes Image provenance and hashes](../content/research/2026-12-15/fuh-hermes-original.json) · [Amazon Ergo Image provenance and hashes](../content/research/2026-12-15/fuh-amazon-ergo-original.json)
 

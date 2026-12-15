@@ -1,0 +1,144 @@
+{
+  "url": "https://i0.hdslb.com/bfs/new_dyn/36f8e3df9d5cbe76d31a73eb8192bb2432166131.gif",
+  "method": "isolated-headless-google-chrome",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-15T09:37:20.585Z",
+  "creatorPost": {
+    "url": "https://www.bilibili.com/video/BV1otUwzrEmf/",
+    "bvid": "BV1otUwzrEmf",
+    "publisher": "洛月凝泠音",
+    "publisherId": 32166131,
+    "profile": "https://space.bilibili.com/32166131",
+    "evidence": {
+      "path": "content/research/2026-12-15/bv1otuwzremf.json",
+      "kind": "browser-metadata-extract",
+      "sha256": "8eb04e34814a0f675075d360f4fa9a2f98fc7ee79c4c4b6fb1d5f74ae14fd6d9"
+    }
+  },
+  "comment": {
+    "url": "https://api.bilibili.com/x/v2/reply/detail?type=1&oid=117786676300426&root=327063199952",
+    "author": "洛月凝泠音",
+    "authorId": 32166131,
+    "threadId": "327063199952",
+    "message": "六小只凑齐啦～",
+    "evidence": {
+      "url": "https://api.bilibili.com/x/v2/reply/detail?type=1&oid=117786676300426&root=327063199952",
+      "httpStatus": 200,
+      "code": 0,
+      "observedAt": "2026-12-15T09:37:20.585Z",
+      "sourceSha256": "41aca837ae2aefb509a2aeaf04f3f3448550536b6c9400dc1da9bf8f205d707a",
+      "reply": {
+        "threadId": "327063199952",
+        "authorId": 32166131,
+        "message": "六小只凑齐啦～",
+        "files": 6
+      }
+    },
+    "threadIndex": {
+      "url": "https://api.bilibili.com/x/v2/reply?type=1&oid=117786676300426&pn=1&ps=20&sort=1",
+      "httpStatus": 200,
+      "code": 0,
+      "observedAt": "2026-12-15T09:35:25.902Z",
+      "sha256": "b835e68465eed577dac38549a3a302d6c0cdb25a467ab6c541e3fc6295c3b7ff"
+    }
+  },
+  "citedDesign": {
+    "role": "credited-character-inspiration",
+    "title": "ZipZipPipe · 大AI和小AI们",
+    "url": "https://www.bilibili.com/video/BV1tE9XBbErS/"
+  },
+  "authorization": {
+    "source": "https://www.bilibili.com/video/BV1otUwzrEmf/",
+    "usageLine": "6只AI娘的纯绿幕无缝循环透明动图表情包（带白包边）已经放进评论区，欢迎直接保存拿去斗图～",
+    "rightsLine": "说明：角色形象灵感致谢 B 站 UP 主 @ZipZipPipe（胖次狐）《大AI和小AI们》二创设定；本片画面与配乐为个人使用 AI 工具创作剪辑的同人二创短片。",
+    "verifiedScope": "Personal reaction stickers shared by the uploader in the original comment.",
+    "publication": "External source links only."
+  },
+  "files": [
+    {
+      "position": 1,
+      "url": "https://i0.hdslb.com/bfs/new_dyn/36f8e3df9d5cbe76d31a73eb8192bb2432166131.gif",
+      "httpStatus": 200,
+      "observedAt": "2026-12-15T09:37:52.390Z",
+      "sourceSha256": "c84683e6ee185fe5b1f76e09e58c731f93dc98132e7e543bd6cbd22b1746b1c3",
+      "bytes": 2962820,
+      "width": 512,
+      "height": 512,
+      "format": "gif",
+      "frames": 60,
+      "loopDurationMs": 5960,
+      "character": "ChatGPT"
+    },
+    {
+      "position": 2,
+      "url": "https://i0.hdslb.com/bfs/new_dyn/a7d5e1bb89df92a7b5d436e9b11b9ba732166131.gif",
+      "httpStatus": 200,
+      "observedAt": "2026-12-15T09:38:55.476Z",
+      "sourceSha256": "d51b7292480cb4600d9b673e2ce3dec653b91f5d5a990294453b90c40b8a4fe4",
+      "bytes": 4497633,
+      "width": 512,
+      "height": 512,
+      "format": "gif",
+      "frames": 60,
+      "loopDurationMs": 5960,
+      "character": "DeepSeek"
+    },
+    {
+      "position": 3,
+      "url": "https://i0.hdslb.com/bfs/new_dyn/a7f57f06bc5714c251292412165301e732166131.gif",
+      "httpStatus": 200,
+      "observedAt": "2026-12-15T09:38:49.501Z",
+      "sourceSha256": "7738c28cc2dd91c8d8e514e753bcef026cd9c747cc4d008b765fefc85d6b05b0",
+      "bytes": 3853914,
+      "width": 512,
+      "height": 512,
+      "format": "gif",
+      "frames": 60,
+      "loopDurationMs": 5960,
+      "character": "GLM"
+    },
+    {
+      "position": 4,
+      "url": "https://i0.hdslb.com/bfs/new_dyn/cd37ddd3b8ce15eab94608fd0cd6100932166131.gif",
+      "httpStatus": 200,
+      "observedAt": "2026-12-15T09:38:45.077Z",
+      "sourceSha256": "4ffca30b821ebb83482114421cc19fe8df342bed5221dbf28e1e7eacad6da4e3",
+      "bytes": 3658198,
+      "width": 512,
+      "height": 512,
+      "format": "gif",
+      "frames": 60,
+      "loopDurationMs": 5960,
+      "character": "Gemini"
+    },
+    {
+      "position": 5,
+      "url": "https://i0.hdslb.com/bfs/new_dyn/fd6b8c8a90ebfe59352c42d468b6261c32166131.gif",
+      "httpStatus": 200,
+      "observedAt": "2026-12-15T09:38:56.634Z",
+      "sourceSha256": "d3ee3e91231d4b47632d484a4bbecd0acb01d9d40767937be91d7ac5d600c647",
+      "bytes": 3753998,
+      "width": 512,
+      "height": 512,
+      "format": "gif",
+      "frames": 60,
+      "loopDurationMs": 5960,
+      "character": "Mistral"
+    },
+    {
+      "position": 6,
+      "url": "https://i0.hdslb.com/bfs/new_dyn/e54ae511630733d767e624d18466dafc32166131.gif",
+      "httpStatus": 200,
+      "observedAt": "2026-12-15T09:39:09.385Z",
+      "sourceSha256": "7d3a8ca32046022cae19c77d6d4e64013b6df0d993b1f7dbcfcec96a095a85b8",
+      "bytes": 5616802,
+      "width": 512,
+      "height": 512,
+      "format": "gif",
+      "frames": 60,
+      "loopDurationMs": 5960,
+      "character": "Claude"
+    }
+  ],
+  "scope": "The public video identifies six characters and credits ZipZipPipe for the designs. The author of the original upload also posted the comment and attached six GIF files. Each original file returned HTTP 200 and was checked for dimensions, frame count, animation and SHA-256. The publisher invites personal chat use."
+}

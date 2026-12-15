@@ -158,6 +158,8 @@ Tokentaker キャラクター設定 · [DeepSeek](https://selinlee.github.io/ai-
 
 ### 🎵 楽曲
 
+原曲 [Glass and Slow](https://selinlee.github.io/ai-moe-atlas/ja/songs/#glass-and-slow) の投稿を再確認したところ、bilibili では閲覧不可でした。前回確認した作者表記といいねの記録を残し、カバーは引き続き確認中です。 [カバー5件の再確認記録](../content/research/2026-12-15/existing-project-and-song-cover-followup.json)
+
 柑宝の千問娘オリジナル MV「そんな AI はいない」と、一风之瑜によるクジラ娘の「Bad Apple!!」カバーを追加しました。 [楽曲一覧](https://selinlee.github.io/ai-moe-atlas/ja/songs/)
 
 別の公式ページで確認したジャケットには、楽曲項目に出典リンクがあります。 [死ぬのがいいわ](https://selinlee.github.io/ai-moe-atlas/ja/songs/#shinunoga-e-wa) · [不可思議のカルテ](https://selinlee.github.io/ai-moe-atlas/ja/songs/#fukashigi-no-carte) · [For River · To the Moon](https://selinlee.github.io/ai-moe-atlas/ja/songs/#for-river-to-the-moon)
@@ -252,6 +254,8 @@ Kimi 娘のオリジナルロック MV を追加。「雨愛」のクジラ版�
 
 ### 🗨️ スタンプとリアクション画像
 
+洛月凝泠音が元動画のコメント欄で公開したループ GIF 6点を追加。各画像は 512 × 512、60フレームです。作者はチャット用の保存を案内しており、項目から各原本を開けます。 [空を飛ぶ6人の AI 娘 GIF スタンプ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#luoyue-six-ai-girls-flight-stickers) · [作者コメント、ファイルのハッシュと利用範囲](../content/research/2026-12-15/luoyue-six-ai-girls-flight-stickers.json)
+
 甶丶の MiniMax 娘のチャット用スタンプ9点を追加。困惑顔のプレビューや各PNGを作者の固定版で開けます。利用条件も掲載しました。 [MiniMax 娘 · スタンプ9点](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#fuh-minimax-chat-stickers) · [出典とファイルのハッシュ](../content/research/2026-12-14/fuh-minimax-chat-stickers.json)
 
 ZipZipPipe の[クジラ娘の表情集20枚](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#zipzippipe-deepseek-stickers)と、agy-meme の[Gemini 猫娘の文字なしスタンプ48枚](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#agy-meme-gemini-neko)を掲載。どちらも原公開先へリンクしています。
@@ -284,6 +288,8 @@ GPT 白竜娘と Claude のチャットスタンプを追加。 [GPT 白竜娘](
 
 ### 🧩 可動モデルとリギング
 
+hanamori による王子チャッピーの制作記を追加。Blender の指のボーン、ウェイト調整、AR 展示が紹介され、作者公開のカバーにリンクしています。 [王子チャッピー · Blender と AR 制作記](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#hanamori-chappy-prince-blender-production)
+
 [カニの Claude · YSM モデル配布](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs&type=ysm#ccci202-claude-ysm) · ccci202 の紹介動画に入手方法があります。ファイルとリギングの動作は未確認です。
 
 以下の3件から、各プロジェクトの固定バージョンで公開されたプレビュー画像を開けます。 [GPT ドラゴン娘 · Live2D 作業コンパニオン](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#gpt-dragon-live2d-companion) · [DSH Live2D Pet · メイドクジラ娘](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#brony-whale-maid-live2d) · [Claude 娘 · 2.5D 自動リグのデスクトップペット](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#deanzhang-claude-2-5d-desktop-pet)
@@ -307,6 +313,8 @@ Mao绒绒家园 と 狐宫静 の Live2D 原投稿を追加し、神宫凉子 �
 <a id="comics"></a>
 
 ### 📖 漫画と連載
+
+カワムラの漫画4本を追加し、初出記事のカバーを確認しました。 [はじめましてなのかな、愛してるよ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-yoshida-astra-first-love-comic) · [しあわせ池 第1話](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-yoshida-happy-pond-comic-01) · [別れたのに、別れてくれない男](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-yoshida-breakup-data-comic) · [AI たちが昭和・平成ドラマに出演](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-yoshida-tv-drama-sketch-comic)
 
 カワムラさんたちが note.com で公開した漫画に、各記事のカバー画像へのリンクを追加しました。 [ChatGPT のヨシダ · ハロウィン AI用語漫画](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-yoshida-halloween-ai-terms) · [Gemini の自己決定権 · ヨシダの付録漫画](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-gemini-self-determination-comic)
 
@@ -355,6 +363,8 @@ Workfine の制作回顧、カワムラ と Ali の AI 4コマなど、作者の
 <a id="animations"></a>
 
 ### 🎬 アニメ・動画二次創作
+
+bilibili の二次創作14本を追加し、投稿者、公式累計いいね、公開カバーを確認しました。いいねを記録したランキング掲載作品は2,813本です。 [『藍鯨号・零号海岸』](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv16vcxz3enn) · [『チューリング学院』第7話](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv123cuz3ecg) · [12月15日の bilibili 公式累計いいね記録](../content/research/2026-12-15/bilibili-cumulative-likes-december-15-recent-fan-works.json)
 
 投稿時のカバーが未確認の収録作品 25 件を再確認しました。Bilibili から確認可能なカバーを取得できなかったため、各作品のいいね数には最後に確認できた値を掲載しています。 [作品ごとの再確認結果](../content/research/2026-12-15/bilibili-missing-upload-cover-recheck.json)
 
@@ -499,6 +509,8 @@ Claude の短編やインタラクティブ動画、カバーを含む27件を�
 <a id="desktop-pets"></a>
 
 ### 🐾 ペット・インタラクティブ作品
+
+Codex Pet、DSH Plugin Pet、DeskPet、ZCode Persona Modes の固定版、現行のファイル一覧、公開リリースを再確認しました。各作者によるカバーや個別にリンクできるスクリーンショットは引き続き確認中です。 [カバー5件の再確認記録](../content/research/2026-12-15/existing-project-and-song-cover-followup.json)
 
 Perch に、白竜娘と莹莹が登場する作者公開のカバーとデモへのリンクを追加しました。更新版 README には ZipZipPipe のクレジットがあり、項目から v0.9.53 のリリースと莹莹の素材利用条件を確認できます。 [Perch](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#mingtianyou-perch-desktop-pet) · [カバーと出典の記録](../content/research/2026-12-15/mingtianyou-perch-desktop-supplement.json)
 
@@ -685,6 +697,8 @@ Hermes ペットと macOS スプライト版などを固定版の資料ととも
 <a id="sources"></a>
 
 ### 📚 作者の作品と出典
+
+りんくすの障子影絵の制作記事を追加しました。原文に絵コンテ、作者公開のカバー、完成映像の YouTube 埋め込みがあります。 [月詠学園 · 障子影絵奇譚『影の正体』](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#links-lt-tsukuyomi-shadow-play)
 
 甶丶の面壁娘、南北閣娘、Hermes 娘、Amazon Ergo 娘を追加しました。各項目から、立ち絵、三面図、補足設定画、ちびキャラ、アイコンの作者原画像13点を開けます。Hermes 娘には、対になる Mercury 娘と同じツールに対応する別作者のデスクトップペットへのリンクも掲載。 [MiniCPM](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-minicpm-original) · [Nanbeige](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-nanbeige-original) · [Hermes](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-hermes-original) · [Amazon Ergo](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-amazon-ergo-original) · [MiniCPM 画像ごとの出典とハッシュ](../content/research/2026-12-15/fuh-minicpm-original.json) · [Nanbeige 画像ごとの出典とハッシュ](../content/research/2026-12-15/fuh-nanbeige-original.json) · [Hermes 画像ごとの出典とハッシュ](../content/research/2026-12-15/fuh-hermes-original.json) · [Amazon Ergo 画像ごとの出典とハッシュ](../content/research/2026-12-15/fuh-amazon-ergo-original.json)
 

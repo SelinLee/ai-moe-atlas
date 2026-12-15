@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1HmUNzxEsC/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-15T09:32:01.373Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1HmUNzxEsC",
+  "sourceSha256": "4f17024bc90bd637414c2bf7e78f0a981a78e0c74da4066de07da2482a51833f",
+  "metadata": {
+    "bvid": "BV1HmUNzxEsC",
+    "title": "【AI动画】小克开当铺①｜为了省17块，丢了285的货",
+    "owner": {
+      "name": "小克克Claude",
+      "mid": 3707011617262285
+    },
+    "pubdate": 1797315584,
+    "duration": 153
+  },
+  "descriptionSha256": "91b482aba0f25b0487f152edec5f130bfc1fdb08192b1e9c5bc09a2a12acab3d",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/b0b7205d3a6575ad726929c686d7ca761aa301db.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T09:32:13.779Z",
+    "sha256": "ab2276fce703236697804a10624db45a33a038c428fc8ff499a1221f5c199d28",
+    "bytes": 326881,
+    "width": 1672,
+    "height": 940,
+    "format": "jpeg"
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T09:28:40.774Z",
+    "htmlSha256": "c5f24bf359467e975c147749d3f06f605247102635a69dcbbd54d36513c57cdf",
+    "title": "【AI动画】小克开当铺①｜为了省17块，丢了285的货",
+    "publisher": "小克克Claude"
+  },
+  "scope": "The official Bilibili video response confirms the uploader, title, publication time, cumulative likes and the original upload cover. This catalog entry links to the publisher."
+}

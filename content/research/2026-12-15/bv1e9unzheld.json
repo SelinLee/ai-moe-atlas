@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1E9UNzHELD/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-15T09:32:00.155Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1E9UNzHELD",
+  "sourceSha256": "4bb4117a09be460d711aca438eca534ab2aebb209c750f5a35fd7abe2aac466a",
+  "metadata": {
+    "bvid": "BV1E9UNzHELD",
+    "title": "大肥鱼想买米？看我怎么整她！",
+    "owner": {
+      "name": "小龙娘开机了",
+      "mid": 490267321
+    },
+    "pubdate": 1797326100,
+    "duration": 29
+  },
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/4573e4a7758fce5789b9d803f02a7968e5ce86a3.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T09:32:13.153Z",
+    "sha256": "5467de188ac14827ad025ee224c58d5bf8415b289f8c1446b3b9803c3a0f4532",
+    "bytes": 224765,
+    "width": 1664,
+    "height": 936,
+    "format": "jpeg"
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T09:28:40.774Z",
+    "htmlSha256": "c5f24bf359467e975c147749d3f06f605247102635a69dcbbd54d36513c57cdf",
+    "title": "大肥鱼想买米？看我怎么整她！",
+    "publisher": "小龙娘开机了"
+  },
+  "scope": "The official Bilibili video response confirms the uploader, title, publication time, cumulative likes and the original upload cover. This catalog entry links to the publisher."
+}

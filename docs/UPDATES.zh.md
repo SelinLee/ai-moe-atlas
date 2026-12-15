@@ -158,6 +158,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 
 ### 🎵 歌曲
 
+复查了 [Glass and Slow](https://selinlee.github.io/ai-moe-atlas/zh/songs/#glass-and-slow) 的原投稿。B 站返回稿件不可见，条目保留上次核到的作者署名与点赞快照，封面继续待核。 [五条封面复查记录](../content/research/2026-12-15/existing-project-and-song-cover-followup.json)
+
 歌曲目录补入柑宝的千问娘原创 MV《根本没有这样的 AI》，另给《Bad Apple!!》增加一风之瑜的鲸鱼娘翻唱。 [歌曲目录](https://selinlee.github.io/ai-moe-atlas/zh/songs/)
 
 封面来自另一发行页或官方 MV 时，歌曲条目会列出封面出处。 [死ぬのがいいわ](https://selinlee.github.io/ai-moe-atlas/zh/songs/#shinunoga-e-wa) · [不可思议的病历](https://selinlee.github.io/ai-moe-atlas/zh/songs/#fukashigi-no-carte) · [For River · 去月球](https://selinlee.github.io/ai-moe-atlas/zh/songs/#for-river-to-the-moon)
@@ -252,6 +254,8 @@ Apple Music 曲目现在可从歌曲条目打开对应单曲或专辑的发行�
 
 ### 🗨️ 表情包与反应图
 
+收录洛月凝泠音在原视频评论区发布的 6 张循环 GIF，各为 512 × 512、60 帧。作者欢迎保存用于聊天表情，条目可逐张打开原件。 [六位 AI 娘飞行动图](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#luoyue-six-ai-girls-flight-stickers) · [作者评论、文件哈希与使用范围](../content/research/2026-12-15/luoyue-six-ai-girls-flight-stickers.json)
+
 甶丶的 MiniMax 娘新增 9 张群聊表情索引。可按张打开固定版本的作者 PNG，页面也附有疑惑表情的原件入口和使用条件。 [MiniMax 娘 · 9 张群聊表情](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#fuh-minimax-chat-stickers) · [来源与文件哈希](../content/research/2026-12-14/fuh-minimax-chat-stickers.json)
 
 看看 ZipZipPipe 的 [20 张鲸鱼娘表情](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#zipzippipe-deepseek-stickers)，或按心情挑选 agy-meme 的 [48 张 Gemini 猫娘无字贴纸](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#agy-meme-gemini-neko)。两套均提供原发布链接。
@@ -284,6 +288,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 
 ### 🧩 可动模型与绑定
 
+收录 hanamori 用 Blender 制作王子 Chappy 的记录。文章展示手指骨骼、权重调整和 AR 呈现，目录链接作者封面。 [王子 Chappy · Blender 与 AR 制作](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#hanamori-chappy-prince-blender-production)
+
 [小克螃蟹 · YSM 模型发布](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs&type=ysm#ccci202-claude-ysm) · 查看 ccci202 的模型介绍和获取说明。模型文件与绑定效果尚未测试。
 
 这三个可动模型条目可打开项目固定版本中的原预览图。 [GPT 龙娘 · Live2D 工作伴侣](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#gpt-dragon-live2d-companion) · [DSH Live2D Pet · 女仆鲸鱼娘](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#brony-whale-maid-live2d) · [Claude 娘 · 2.5D 自动绑定桌宠](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#deanzhang-claude-2-5d-desktop-pet)
@@ -307,6 +313,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 <a id="comics"></a>
 
 ### 📖 漫画与连载
+
+收录カワムラ的四篇漫画并核对原载文章封面。 [再次初见](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-yoshida-astra-first-love-comic) · [幸福池塘第一话](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-yoshida-happy-pond-comic-01) · [分手后，旧数据还在](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-yoshida-breakup-data-comic) · [AI 娘乱入昭和平成电视剧](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-yoshida-tv-drama-sketch-comic)
 
 カワムラ等作者在 note.com 发布的漫画，已补上原帖里的封面链接。 [ChatGPT 的吉田 · 万圣节 AI 术语漫画](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-yoshida-halloween-ai-terms) · [Gemini 的自主决定权 · 吉田系列附录漫画](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-gemini-self-determination-comic)
 
@@ -355,6 +363,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 <a id="animations"></a>
 
 ### 🎬 动画与视频二创
+
+新增 14 条 B 站二创，逐条核对发布者、官方累计点赞和投稿封面。完整榜单已有 2,813 条带点赞快照的投稿。 [《蓝鲸号·零号海岸》](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv16vcxz3enn) · [《图灵学院》EP07](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv123cuz3ecg) · [12 月 15 日 B 站官方累计点赞快照](../content/research/2026-12-15/bilibili-cumulative-likes-december-15-recent-fan-works.json)
 
 复查了目录里 25 支缺少原投稿封面的视频。B 站接口仍未返回可核验的封面，这些作品沿用上次有效的点赞记录。 [逐条复查结果](../content/research/2026-12-15/bilibili-missing-upload-cover-recheck.json)
 
@@ -499,6 +509,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 <a id="desktop-pets"></a>
 
 ### 🐾 桌宠与交互项目
+
+复查 Codex Pet、DSH Plugin Pet、DeskPet 和 ZCode Persona Modes 的固定版本、当前文件树和公开发布页。四条仍待作者公开可独立引用的封面或截图。 [五条封面复查记录](../content/research/2026-12-15/existing-project-and-song-cover-followup.json)
 
 Perch 补上作者发布的白龙娘与莹莹项目封面和角色演示。新版 README 署名 ZipZipPipe，原 v0.9.53 发布页和莹莹素材说明可从条目打开。 [Perch](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#mingtianyou-perch-desktop-pet) · [封面与来源记录](../content/research/2026-12-15/mingtianyou-perch-desktop-supplement.json)
 
@@ -685,6 +697,8 @@ Hermes 桌宠插件、macOS 精灵帧版等新增项目附固定版说明。
 <a id="sources"></a>
 
 ### 📚 作者作品与出处
+
+收录りんくす的障子影戏制作随笔。原文章有分镜、作者封面和嵌入的 YouTube 完成片。 [月咏学园 ·《影子的真身》](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#links-lt-tsukuyomi-shadow-play)
 
 收录甶丶的面壁娘、南北阁娘、Hermes 娘和 Amazon Ergo 娘。每套提供 13 个作者原图入口，包括立绘、三视图、补充设定、Q 版和头像。Hermes 娘关联作者的 Mercury 姊妹篇及同一工具的桌宠项目。 [MiniCPM](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-minicpm-original) · [Nanbeige](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-nanbeige-original) · [Hermes](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-hermes-original) · [Amazon Ergo](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-amazon-ergo-original) · [MiniCPM 逐图出处与哈希](../content/research/2026-12-15/fuh-minicpm-original.json) · [Nanbeige 逐图出处与哈希](../content/research/2026-12-15/fuh-nanbeige-original.json) · [Hermes 逐图出处与哈希](../content/research/2026-12-15/fuh-hermes-original.json) · [Amazon Ergo 逐图出处与哈希](../content/research/2026-12-15/fuh-amazon-ergo-original.json)
 

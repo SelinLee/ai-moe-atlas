@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1o8UwzgE3S/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-15T09:32:03.453Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1o8UwzgE3S",
+  "sourceSha256": "36f3ada3ab823bdd9d0ff411c2ebfc3fba172262d6a888413bdb9ae472039045",
+  "metadata": {
+    "bvid": "BV1o8UwzgE3S",
+    "title": "纯靠抽象口技给AI提编曲需求，它居然真听懂了？！【AI娘动画】",
+    "owner": {
+      "name": "洛月凝泠音",
+      "mid": 32166131
+    },
+    "pubdate": 1797281826,
+    "duration": 61
+  },
+  "descriptionSha256": "ace3e72e32838297b3733ec90f7d805e5282d2c4ab1c64d1e80712b0e8af9cc0",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/0b138b6d74fd8da90e2f77e9a50208a53a738ad3.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T09:32:14.615Z",
+    "sha256": "ff8750e964e6c870b0728d7ff4c9ca619c28e633fed14e232b3393c98a8683bb",
+    "bytes": 334023,
+    "width": 1600,
+    "height": 900,
+    "format": "jpeg"
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%20%E6%8B%9F%E4%BA%BA&order=pubdate",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T09:28:51.311Z",
+    "htmlSha256": "af270227e128352bcd92cfa9d9f6593abae7e4450970295599444cb11a4c5252",
+    "title": "纯靠抽象口技给AI提编曲需求，它居然真听懂了？！【AI娘动画】",
+    "publisher": "洛月凝泠音"
+  },
+  "scope": "The official Bilibili video response confirms the uploader, title, publication time, cumulative likes and the original upload cover. This catalog entry links to the publisher."
+}

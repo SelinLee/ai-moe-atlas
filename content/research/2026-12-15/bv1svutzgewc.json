@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1SvUTzGEwc/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-15T09:32:00.555Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SvUTzGEwc",
+  "sourceSha256": "a87a43ba22782d3681c113f14570117d0503de310477b6235e62989f997c7b7d",
+  "metadata": {
+    "bvid": "BV1SvUTzGEwc",
+    "title": "今天是赖床的大肥鱼",
+    "owner": {
+      "name": "o染墨",
+      "mid": 23269509
+    },
+    "pubdate": 1797325237,
+    "duration": 70
+  },
+  "descriptionSha256": "efbecb1e7c0bf9a6feacfd2afd304520b873bef9a32806e7283af58f7b4fb219",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/b2ccf3ee1684708b14d8c1f7bd53c99091e29a75.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T09:32:11.907Z",
+    "sha256": "3649a1182a7a8547bd6a925695c4bfb17af82805bdd5eeaab4370293e36b2d8c",
+    "bytes": 220648,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T09:28:40.774Z",
+    "htmlSha256": "c5f24bf359467e975c147749d3f06f605247102635a69dcbbd54d36513c57cdf",
+    "title": "今天是赖床的大肥鱼",
+    "publisher": "o染墨"
+  },
+  "scope": "The official Bilibili video response confirms the uploader, title, publication time, cumulative likes and the original upload cover. This catalog entry links to the publisher."
+}

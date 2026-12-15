@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV16vCXz3ENn/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-15T09:32:04.323Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV16vCXz3ENn",
+  "sourceSha256": "5666f94b4a39169298c2727402cc645edd76274bf13d1e5e06618e2a3953cfa0",
+  "metadata": {
+    "bvid": "BV16vCXz3ENn",
+    "title": "【原创AI动漫】17位大模型美少女的星际日常——《蓝鲸号·零号海岸》4分半先导预告",
+    "owner": {
+      "name": "Susbedo",
+      "mid": 15501553
+    },
+    "pubdate": 1797237129,
+    "duration": 271
+  },
+  "descriptionSha256": "8c1085d7949343119f9aa719c4b3fbf2c4ea37b62853f32ceeee601e89bbbadb",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/dceae66088c8506a38f31d28f51d0b607c314dc5.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T09:32:23.583Z",
+    "sha256": "b4f74edf72d814da3882c54066e0831937a9e9b06794b20fcb80ea670c51e1f9",
+    "bytes": 700118,
+    "width": 1671,
+    "height": 939,
+    "format": "jpeg"
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E5%A8%98%E5%8C%96&order=pubdate",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T09:28:44.659Z",
+    "htmlSha256": "49c527842ae0f6441c2b463287eba884e77ea1e094e94390a48ea8da2c5a3edb",
+    "title": "【原创AI动漫】17位大模型美少女的星际日常——《蓝鲸号·零号海岸》4分半先导预告",
+    "publisher": "Susbedo"
+  },
+  "scope": "The official Bilibili video response confirms the uploader, title, publication time, cumulative likes and the original upload cover. This catalog entry links to the publisher."
+}

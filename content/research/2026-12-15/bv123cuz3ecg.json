@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV123CUz3ECG/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-15T09:32:05.996Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV123CUz3ECG",
+  "sourceSha256": "ec5f304cd9bb4b0e129737df9a4c2e66e44da5e84a366e6c1fd98115dcbc4e7d",
+  "metadata": {
+    "bvid": "BV123CUz3ECG",
+    "title": "【AI娘校园漫剧】第一单元完结！8大AI娘齐聚答辩现场，GPT与Claude隔空交锋谁能赢？《图灵学院》EP07",
+    "owner": {
+      "name": "风破浪迹",
+      "mid": 512177325
+    },
+    "pubdate": 1797178979,
+    "duration": 174
+  },
+  "descriptionSha256": "fe2d2ef03a64ff125164cd1e30d34f3433766fbef6c02ad488675860791f12b1",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/3eff71ad4a62e4890b41ef59ea38ff6011ba364f.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T09:32:16.668Z",
+    "sha256": "931fc17e2ca51050caf1c9b289fcf1f198203af013843b3be98cda9e086dd764",
+    "bytes": 130772,
+    "width": 1080,
+    "height": 607,
+    "format": "jpeg"
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Kimi%E5%A8%98&order=pubdate",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T09:28:54.673Z",
+    "htmlSha256": "0ed0cde9b690ed2659dd435857e650c76514e27f78cfe0205a99ec52860defe0",
+    "title": "【AI娘校园漫剧】第一单元完结！8大AI娘齐聚答辩现场，GPT与Claude隔空交锋谁能赢？《图灵学院》EP07",
+    "publisher": "风破浪迹"
+  },
+  "scope": "The official Bilibili video response confirms the uploader, title, publication time, cumulative likes and the original upload cover. This catalog entry links to the publisher."
+}

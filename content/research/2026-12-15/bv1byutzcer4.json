@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1bYUTzCEr4/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-15T09:31:59.739Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bYUTzCEr4",
+  "sourceSha256": "680d15e58ca5bcf0742add3da38a79a47c8013dfdbe95ef6b284ba4d409ad183",
+  "metadata": {
+    "bvid": "BV1bYUTzCEr4",
+    "title": "1214DSH 做的 3D 大肥鲸翻车实录：骑自行车倒着蹬，车把是胸口的，建模是行为艺术的",
+    "owner": {
+      "name": "拍不到人的熊拍拍",
+      "mid": 26169745
+    },
+    "pubdate": 1797326380,
+    "duration": 61
+  },
+  "descriptionSha256": "401ee822431f4fd15755ea1d62e9362e1894c6ec9281606f99166c9e7a6e97d6",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/9b7e2f7b4798cbcad3e92fb3ee263213d7e9bee4.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T09:32:12.582Z",
+    "sha256": "437f7f0cdfd8e3c535e24e2bd3d818053e4b6583bd00d098c88f29bacf53352b",
+    "bytes": 244509,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T09:28:40.774Z",
+    "htmlSha256": "c5f24bf359467e975c147749d3f06f605247102635a69dcbbd54d36513c57cdf",
+    "title": "1214DSH 做的 3D 大肥鲸翻车实录：骑自行车倒着蹬，车把是胸口的，建模是行为艺术的",
+    "publisher": "拍不到人的熊拍拍"
+  },
+  "scope": "The official Bilibili video response confirms the uploader, title, publication time, cumulative likes and the original upload cover. This catalog entry links to the publisher."
+}

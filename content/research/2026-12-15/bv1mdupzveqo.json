@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1MDUPzvEqo/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-15T09:32:04.775Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1MDUPzvEqo",
+  "sourceSha256": "0efa713b8349e0f3a4551e7454da58f3c6c3bc159649a66b9963168a3a5dcc07",
+  "metadata": {
+    "bvid": "BV1MDUPzvEqo",
+    "title": "【温馨小短片】Ai娘们的上班",
+    "owner": {
+      "name": "火海vol2",
+      "mid": 2424803
+    },
+    "pubdate": 1797324017,
+    "duration": 115
+  },
+  "descriptionSha256": "adee0cc447f49900a650e3e9c252ba6678545ebd388c93b05ac5aac473d9491c",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/bdc72d7ab8281b43d8611ba9396649910e552562.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T09:32:15.874Z",
+    "sha256": "bd4f8a37e3c3d2debed1cf931096f0c9ef6ab12609851f3e25882614569a45e5",
+    "bytes": 93937,
+    "width": 1301,
+    "height": 732,
+    "format": "jpeg"
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Kimi%E5%A8%98&order=pubdate",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T09:28:54.673Z",
+    "htmlSha256": "0ed0cde9b690ed2659dd435857e650c76514e27f78cfe0205a99ec52860defe0",
+    "title": "【温馨小短片】Ai娘们的上班",
+    "publisher": "火海vol2"
+  },
+  "scope": "The official Bilibili video response confirms the uploader, title, publication time, cumulative likes and the original upload cover. This catalog entry links to the publisher."
+}

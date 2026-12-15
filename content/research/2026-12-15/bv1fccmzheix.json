@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1FCCmzhEiX/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-15T09:32:05.594Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1FCCmzhEiX",
+  "sourceSha256": "270e8cc18cd4a8f64e0f0136472a43e863a8f6d4ec324c6812b4e6d63b275b21",
+  "metadata": {
+    "bvid": "BV1FCCmzhEiX",
+    "title": "「月之交响」｜Kimi【AI娘PV】",
+    "owner": {
+      "name": "Lin1_9e97",
+      "mid": 24170331
+    },
+    "pubdate": 1797188470,
+    "duration": 33
+  },
+  "descriptionSha256": "3156d6fe49e2fa11369b46b778f8eb3985378923df89ae84e012e344de004db8",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/a81a9ba6f0d5276111b427e0cc834bb9bafc0bbd.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T09:32:18.870Z",
+    "sha256": "dd31c9b4d2a010444074169921df1cfb734ef7844163b95807674bf1139125c4",
+    "bytes": 350227,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg"
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=Kimi%E5%A8%98&order=pubdate",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T09:28:54.673Z",
+    "htmlSha256": "0ed0cde9b690ed2659dd435857e650c76514e27f78cfe0205a99ec52860defe0",
+    "title": "「月之交响」｜Kimi【AI娘PV】",
+    "publisher": "Lin1_9e97"
+  },
+  "scope": "The official Bilibili video response confirms the uploader, title, publication time, cumulative likes and the original upload cover. This catalog entry links to the publisher."
+}
