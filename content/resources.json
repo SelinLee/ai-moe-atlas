@@ -222940,6 +222940,66 @@
           "sha256": "83a13ff7d5db3e08df58c18296482adf15af4bcfcbc84d0b9040693e1d4d746d"
         }
       }
+    },
+    {
+      "id": "fuh-glm-three-forms-comparison",
+      "category": "sources",
+      "publisher": "甶丶",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/glm/02_%E5%AE%B6%E6%97%8F%E5%AF%B9%E6%AF%94%E5%9B%BE/%E9%A2%84%E8%A7%88_GLM%E4%B8%89%E6%A1%A3%E5%B9%B6%E6%8E%92%E5%AF%B9%E6%AF%94.png",
+      "title": {
+        "zh": "GLM 娘 · 甶丶三形态对照",
+        "en": "GLM Girl · 甶丶’s Three-Form Comparison",
+        "ja": "GLM 娘 · 甶丶の三形態比較"
+      },
+      "summary": {
+        "zh": "作者将 GLM-Flash、GLM-5.4 与 GLM-5.5 的狐耳女仆形态并排，从佩戴眼罩的怀表形态，到摘下眼罩的星轨形态。原图为 3550 × 2100。",
+        "en": "The creator places the GLM-Flash, GLM-5.4 and GLM-5.5 fox-eared maid designs side by side, from the pocket watch and eye mask to the orbital rings and removed mask. The image is 3550 × 2100.",
+        "ja": "GLM-Flash、GLM-5.4、GLM-5.5 の狐耳メイドを、懐中時計とアイマスクの姿から、アイマスクを外した星の軌道の姿まで並べた 3550 × 2100 の比較図です。"
+      },
+      "rights": {
+        "zh": "ZipZipPipe 原设，甶丶绘制衍生形态。发布说明要求保留双方署名，并将衍生图按 CC BY-NC-SA 4.0 共享。目录提供作者的固定版图档。",
+        "en": "Original design by ZipZipPipe and variants by 甶丶. The publication credits both creators and states CC BY-NC-SA 4.0 for the variant artwork. The catalog links to the pinned file.",
+        "ja": "キャラクター原案は ZipZipPipe、派生形態は 甶丶。公開時の説明では両者のクレジットを求め、派生画像に CC BY-NC-SA 4.0 を明記しています。図鑑は固定版の画像にリンクします。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-15",
+      "publicationDate": "2026-12-15",
+      "publicationDateBasis": "creator-changelog",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-15T08:40:56.702Z",
+        "scope": "Inspected the pinned 3550 × 2100 image and read the author’s design notes and terms. The source credits ZipZipPipe for the initial GLM Girl design and 甶丶 for these variants. The atlas links to the pinned artwork."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-15/fuh-glm-three-forms-comparison.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "644752273e43d28ab401fbf17db93431f3d358329f61ebbe8fa3937854d76c39"
+      },
+      "relations": [
+        {
+          "role": "design-notes",
+          "title": "GLM · 衍生改版说明",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/glm/%E8%AF%B4%E6%98%8E.md"
+        },
+        {
+          "role": "original-character",
+          "title": "ZipZipPipe · AI娘化 · #7",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "artwork-terms",
+          "title": "版权与授权",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md"
+        },
+        {
+          "role": "source-changelog",
+          "title": "v1.32.1 · CHANGELOG.md",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/CHANGELOG.md"
+        }
+      ]
     }
   ],
   "interactiveStarEvidence": {

@@ -1,0 +1,97 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "scope": "The first generated sample in each pinned publisher model card was visually reviewed and matched the previously retained file size, dimensions and SHA-256. The cover links to the pinned sample. The model card declaration and image provenance are recorded separately from the weight license and character design.",
+  "sources": [
+    {
+      "id": "lantian-moss-minimax-girl-lora",
+      "publication": "https://huggingface.co/lantianws666/moss-minimax-girl/blob/e5ae120a950216db93c94c2034069dc302c75d13/README.md",
+      "sourceUrl": "https://huggingface.co/lantianws666/moss-minimax-girl/blob/e5ae120a950216db93c94c2034069dc302c75d13/README.md",
+      "sourceRole": "source-publication",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-14/lantian-moss-minimax-girl-lora.json",
+        "sha256": "6ba8daea3a535dc1fc8cca59924fa84fc6f2a46f23b529729ae3c0c7572b8ac0"
+      },
+      "document": {
+        "url": "https://huggingface.co/lantianws666/moss-minimax-girl/blob/e5ae120a950216db93c94c2034069dc302c75d13/README.md",
+        "commit": "e5ae120a950216db93c94c2034069dc302c75d13",
+        "publisher": "lantianws666",
+        "title": "moss-minimax-girl · Hugging Face model card",
+        "httpStatus": 200,
+        "observedAt": "2026-12-15T08:34:25.727Z",
+        "sha256": "dc7b6761b8c42805dff07065d94dbbd16d9eeae729f24207ff97ab0b354c3db8",
+        "raw": {
+          "url": "https://huggingface.co/lantianws666/moss-minimax-girl/raw/e5ae120a950216db93c94c2034069dc302c75d13/README.md",
+          "httpStatus": 200,
+          "observedAt": "2026-12-15T08:34:25.727Z",
+          "sha256": "dc7b6761b8c42805dff07065d94dbbd16d9eeae729f24207ff97ab0b354c3db8",
+          "bytes": 10104
+        }
+      },
+      "declaration": {
+        "kind": "generated-example",
+        "line": 21,
+        "text": "| ![MiniMax 01 Native](samples/minimax_01_sft_native.png) | ![MiniMax 02 V6 Window](samples/minimax_02_sft_v6_window.png) | ![MiniMax 03 Velvet Bed](samples/minimax_03_velvet_bed.png) |",
+        "title": "MiniMax 01 Native",
+        "file": "samples/minimax_01_sft_native.png"
+      },
+      "image": {
+        "url": "https://huggingface.co/lantianws666/moss-minimax-girl/resolve/e5ae120a950216db93c94c2034069dc302c75d13/samples/minimax_01_sft_native.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-15T08:34:51.052Z",
+        "sha256": "4da21cc62e886f2fee27478ec93ede64e591ad77c4bf517d0afe4f9bf6a7869e",
+        "bytes": 2706005,
+        "width": 1216,
+        "height": 1712,
+        "mime": "image/png"
+      },
+      "kind": "model-card-example",
+      "publisher": "lantianws666"
+    },
+    {
+      "id": "lantian-moss-moss-girl-lora",
+      "publication": "https://huggingface.co/lantianws666/moss-moss-girl/blob/6ee556e6cbcf0cf8a0d05c66acdcb2e4436ccee4/README.md",
+      "sourceUrl": "https://huggingface.co/lantianws666/moss-moss-girl/blob/6ee556e6cbcf0cf8a0d05c66acdcb2e4436ccee4/README.md",
+      "sourceRole": "source-publication",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-14/lantian-moss-moss-girl-lora.json",
+        "sha256": "8eeadde33b97251f481d7417bb8450fe80cb3645a6c2f0c63688e3b92f72e0c1"
+      },
+      "document": {
+        "url": "https://huggingface.co/lantianws666/moss-moss-girl/blob/6ee556e6cbcf0cf8a0d05c66acdcb2e4436ccee4/README.md",
+        "commit": "6ee556e6cbcf0cf8a0d05c66acdcb2e4436ccee4",
+        "publisher": "lantianws666",
+        "title": "moss-moss-girl · Hugging Face model card",
+        "httpStatus": 200,
+        "observedAt": "2026-12-15T08:34:52.383Z",
+        "sha256": "ebb7764136cab37fdeee72549efe6e069f1d5280b8899008d5205a55d65aa8bd",
+        "raw": {
+          "url": "https://huggingface.co/lantianws666/moss-moss-girl/raw/6ee556e6cbcf0cf8a0d05c66acdcb2e4436ccee4/README.md",
+          "httpStatus": 200,
+          "observedAt": "2026-12-15T08:34:52.383Z",
+          "sha256": "ebb7764136cab37fdeee72549efe6e069f1d5280b8899008d5205a55d65aa8bd",
+          "bytes": 5096
+        }
+      },
+      "declaration": {
+        "kind": "generated-example",
+        "line": 21,
+        "text": "| ![MOSS 01](samples/moss_01_sft_atrium.png) | ![MOSS 02](samples/moss_02_v6_window.png) | ![MOSS 03](samples/moss_03_sft_realbg_desk.png) | ![MOSS 04](samples/moss_04_sft_realbg_v6_desk.png) |",
+        "title": "MOSS 01",
+        "file": "samples/moss_01_sft_atrium.png"
+      },
+      "image": {
+        "url": "https://huggingface.co/lantianws666/moss-moss-girl/resolve/6ee556e6cbcf0cf8a0d05c66acdcb2e4436ccee4/samples/moss_01_sft_atrium.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-15T08:35:18.963Z",
+        "sha256": "97cba4c2f7420bfc262f76059d6dede1cd95a6b55e5df83c2adbff3d36dc7b3d",
+        "bytes": 2767138,
+        "width": 1216,
+        "height": 1712,
+        "mime": "image/png"
+      },
+      "kind": "model-card-example",
+      "publisher": "lantianws666"
+    }
+  ]
+}

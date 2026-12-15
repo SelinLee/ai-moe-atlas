@@ -971,6 +971,35 @@ async function matchesProjectPublication(cover, record) {
   if (cover.sourceKind==='pinned-gallery-image') return matchesPinnedGalleryImage(cover,record,source);
   if (cover.sourceKind==='direct-artwork-file') return matchesDirectArtworkFile(cover,record,source);
   if (cover.sourceKind==='pixiv-publisher-preview') return matchesPixivPublisherPreview(cover,record,source);
+  if (cover.sourceKind==='model-card-example') {
+    const pin=record.url.match(/^https:\/\/huggingface\.co\/([\w.-]+)\/([\w.-]+)\/blob\/([a-f0-9]{40})\/README\.md$/);
+    const {document,declaration,image,earlierEvidence}=source;
+    const file=declaration?.file;
+    if (!pin || pin[1]!==record.publisher || source.id!==record.id ||
+        cover.sourceRole!=='source-publication' || cover.sourceUrl!==record.url ||
+        evidence.method!=='isolated-headless-google-chrome' || evidence.usage!=='external-link-only' ||
+        earlierEvidence?.path!==record.evidence.path || earlierEvidence.sha256!==record.evidence.sha256 ||
+        !/^samples\/[a-zA-Z0-9_-]+\.png$/.test(file) || declaration.kind!=='generated-example' ||
+        !Number.isSafeInteger(declaration.line) || declaration.line<1 ||
+        !declaration.title?.trim() || !declaration.text?.includes(`![${declaration.title}](${file})`)) return false;
+    const base=`https://huggingface.co/${pin[1]}/${pin[2]}`;
+    const commit=pin[3];
+    const earlier=await readEvidence(record.evidence,resourceRoot);
+    const example=earlier.example;
+    return earlier.url===record.url && earlier.publisher===record.publisher && earlier.commit===commit &&
+      document.url===record.url && document.commit===commit && document.publisher===record.publisher &&
+      document.httpStatus===cover.httpStatus && document.observedAt===cover.observedAt &&
+      document.raw?.url===`${base}/raw/${commit}/README.md` && document.raw.httpStatus===200 &&
+      document.raw.url===earlier.cardEvidence?.url && document.raw.sha256===document.sha256 &&
+      document.raw.sha256===earlier.cardEvidence.sourceSha256 && document.raw.bytes===earlier.cardEvidence.bytes &&
+      example?.listedInCard===true && example.file===file && example.url===cover.imageUrl &&
+      cover.imageUrl===`${base}/resolve/${commit}/${file}` &&
+      record.relations.some(link=>link.role==='generated-example' && link.url===example.url) &&
+      example.sourceSha256===image.sha256 && example.bytes===image.bytes &&
+      example.width===cover.width && image.width===cover.width &&
+      example.height===cover.height && image.height===cover.height &&
+      image.httpStatus===cover.imageHttpStatus && image.observedAt===cover.imageObservedAt && image.mime==='image/png';
+  }
   if (['pinned-project-artwork','generated-project-artwork'].includes(cover.sourceKind)) {
     return matchesPinnedProjectArtwork(cover,record,source,evidence);
   }
@@ -1404,7 +1433,7 @@ for (const cover of uploadCovers.projectExternalPreviews) {
   const record=recordsByUrl.get(cover.publication);
   const distributionDemo=cover.sourceKind==='bilibili-demo' && cover.sourceRole==='distribution-video' &&
     record?.category==='sources' && resourceCollections.rigs.some(rig=>rig.id===record.id);
-  const sourceArtwork=['publisher-article-image','publisher-release-cover','publisher-model-preview','pixiv-publisher-preview','creator-video-cover','collection-video-cover','bilibili-season-cover','archive-publication-image','pinned-gallery-image','direct-artwork-file'].includes(cover.sourceKind);
+  const sourceArtwork=['publisher-article-image','publisher-release-cover','publisher-model-preview','model-card-example','pixiv-publisher-preview','creator-video-cover','collection-video-cover','bilibili-season-cover','archive-publication-image','pinned-gallery-image','direct-artwork-file'].includes(cover.sourceKind);
   const matchingCategory=sourceArtwork ? record?.category==='sources' && record.usage==='source-only' :
     record?.category==='interactive' || distributionDemo;
   const directPublication=['source-publication','project-publication'].includes(cover.sourceRole) && cover.sourceUrl===record?.url;
@@ -1446,7 +1475,7 @@ for (const cover of uploadCovers.projectExternalPreviews) {
         throw new Error('Model cover differs from the retained creator distribution video: '+cover.publication);
       }
     }
-  } else if (['publisher-article-image','publisher-release-cover','publisher-model-preview','pixiv-publisher-preview','creator-video-cover','collection-video-cover','bilibili-season-cover','archive-publication-image','pinned-gallery-image','direct-artwork-file','itch-page','github-readme-image','github-release-image','creator-published-demo','creator-article-cover',
+  } else if (['publisher-article-image','publisher-release-cover','publisher-model-preview','model-card-example','pixiv-publisher-preview','creator-video-cover','collection-video-cover','bilibili-season-cover','archive-publication-image','pinned-gallery-image','direct-artwork-file','itch-page','github-readme-image','github-release-image','creator-published-demo','creator-article-cover',
       'creator-published-opening-artwork','host-published-idle-animation','github-linked-theme-preview','upstream-model-cover',
       'indexed-archive-sticker','pinned-project-artwork','generated-project-artwork','bilibili-toy-icon'].includes(cover.sourceKind)) {
     if (!await matchesProjectPublication(cover,record)) {

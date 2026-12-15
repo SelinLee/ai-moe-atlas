@@ -356,6 +356,8 @@ Workfine の制作回顧、カワムラ と Ali の AI 4コマなど、作者の
 
 ### 🎬 アニメ・動画二次創作
 
+投稿時のカバーが未確認の収録作品 25 件を再確認しました。Bilibili から確認可能なカバーを取得できなかったため、各作品のいいね数には最後に確認できた値を掲載しています。 [作品ごとの再確認結果](../content/research/2026-12-15/bilibili-missing-upload-cover-recheck.json)
+
 12 月 15 日に上位 20 件を再確認し、19 件の累計いいね数を更新しました。大きな魚の「One Last Kiss」カバーは前回の有効な観測値を掲載しています。「大肥魚が酔っぱらった」は 276,099 件で 7 位に上がりました。 [いいね観測と取得失敗の記録](../content/research/2026-12-15/bilibili-cumulative-likes-december-15-top-twenty.json)
 
 『AI 娘週刊』第8号の25作品を確認し、15件を追加しました。Bilibili 公式の累計いいね数、観測日時、元のカバー画像を掲載。残る10件は収録済みでした。 [『AI 娘週刊』第8号](https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-008/) · [Bilibili いいね数の観測記録](../content/research/2026-12-14/bilibili-cumulative-likes-december-14-weekly-008.json)
@@ -683,6 +685,10 @@ Hermes ペットと macOS スプライト版などを固定版の資料ととも
 <a id="sources"></a>
 
 ### 📚 作者の作品と出典
+
+甶丶が GLM-Flash、GLM-5.4、GLM-5.5 の狐耳メイドを並べた比較図を公開しました。3550 × 2100 の画像では ZipZipPipe がキャラクター原案としてクレジットされています。 [GLM 娘の三形態比較](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-glm-three-forms-comparison) · [出典とハッシュ](../content/research/2026-12-15/fuh-glm-three-forms-comparison.json)
+
+MiniMax 娘と MOSS 娘の LoRA に、公開者のモデルカードに掲載された生成例を追加しました。生成派生画像のリンクから固定版の原ファイルを開けます。キャラクター設定の出典とモデル重みのライセンスも各項目で確認できます。 [MiniMax 娘 LoRA](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#lantian-moss-minimax-girl-lora) · [MOSS 娘 LoRA](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#lantian-moss-moss-girl-lora) · [モデルカードと画像のハッシュ](../content/research/2026-12-15/moss-image-lora-card-cover-examples.json)
 
 甶丶の MOSS 娘公募版の立ち絵3点と三面図1点を確認。作者は CC BY-NC-SA 4.0 を明記しています。「小苔藓」マスコットの利用条件は別途確認中のため、図鑑は作者の原画にリンクします。 [MOSS 娘公募版](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-moss-community-submission)
 

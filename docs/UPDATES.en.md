@@ -356,6 +356,8 @@ Six Gemini side stories by 萤火之森QWQ have been verified, including the cre
 
 ### 🎬 Animation & fan videos
 
+Rechecked 25 cataloged videos with missing upload covers. Bilibili still returned no verifiable cover, and each video retains its last verified like count. [Individual recheck results](../content/research/2026-12-15/bilibili-missing-upload-cover-recheck.json)
+
 Rechecked the top 20 on December 15 and refreshed 19 cumulative like counts. The Fat Fish cover of “One Last Kiss” keeps its last verified count. “Big Fat Fish Had Too Much to Drink” moved to seventh with 276,099 likes. [Like observations and failed request](../content/research/2026-12-15/bilibili-cumulative-likes-december-15-top-twenty.json)
 
 Reviewed 25 works from AI Girl Weekly Issue 8. Fifteen new fan videos have original upload covers and official Bilibili like totals with observation times. Ten works already had entries. [AI Girl Weekly Issue 8](https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-008/) · [Bilibili like snapshot](../content/research/2026-12-14/bilibili-cumulative-likes-december-14-weekly-008.json)
@@ -683,6 +685,10 @@ The LFS hashes for all 106 Whale Girl animations in the pinned seven-character p
 <a id="sources"></a>
 
 ### 📚 Creator works & sources
+
+甶丶 published a side-by-side comparison of the GLM-Flash, GLM-5.4 and GLM-5.5 fox-eared maid designs. The 3550 × 2100 file credits ZipZipPipe for the original character design. [GLM Girl comparison](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-glm-three-forms-comparison) · [Sources and hash](../content/research/2026-12-15/fuh-glm-three-forms-comparison.json)
+
+The MiniMax Girl and MOSS Girl LoRA entries now link to generated examples from the publisher’s pinned model cards. Each example is labeled as a generated adaptation. The character-design credits and the model-weight license remain available in the entries. [MiniMax Girl LoRA](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#lantian-moss-minimax-girl-lora) · [MOSS Girl LoRA](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#lantian-moss-moss-girl-lora) · [Model card and image hashes](../content/research/2026-12-15/moss-image-lora-card-cover-examples.json)
 
 Verified the four images in 甶丶’s MOSS Girl community submission, including three portraits and one turnaround sheet. The artist states CC BY-NC-SA 4.0. The little moss mascot’s terms await a separate check. The entry links to the artist’s files. [MOSS Girl community submission](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-moss-community-submission)
 

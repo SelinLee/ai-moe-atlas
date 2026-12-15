@@ -356,6 +356,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 
 ### 🎬 动画与视频二创
 
+复查了目录里 25 支缺少原投稿封面的视频。B 站接口仍未返回可核验的封面，这些作品沿用上次有效的点赞记录。 [逐条复查结果](../content/research/2026-12-15/bilibili-missing-upload-cover-recheck.json)
+
 12 月 15 日复查榜单前 20 名，更新 19 条累计点赞。《One Last Kiss》大肥鱼翻唱暂时沿用上次有效观测。《大肥鱼喝大了》升至第 7 名，累计 276,099 赞。 [点赞快照与失败记录](../content/research/2026-12-15/bilibili-cumulative-likes-december-15-top-twenty.json)
 
 逐条核对《AI 娘周刊》第 8 期的 25 支作品。已有 10 条出处，新增 15 支动画与视频二创，全部附 B 站官方累计点赞、观测时刻和原投稿封面。 [《AI 娘周刊》第 8 期](https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-008/) · [B 站点赞快照](../content/research/2026-12-14/bilibili-cumulative-likes-december-14-weekly-008.json)
@@ -683,6 +685,10 @@ Hermes 桌宠插件、macOS 精灵帧版等新增项目附固定版说明。
 <a id="sources"></a>
 
 ### 📚 作者作品与出处
+
+甶丶发布 GLM-Flash、GLM-5.4 与 GLM-5.5 三种狐耳女仆形态的并排对照。原设署名 ZipZipPipe，目录提供 3550 × 2100 的固定版作者图档。 [GLM 娘 · 三形态对照](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-glm-three-forms-comparison) · [出处与哈希](../content/research/2026-12-15/fuh-glm-three-forms-comparison.json)
+
+MiniMax 娘和 MOSS 娘的角色 LoRA 各补上模型发布者公开的一张生成示例，均可直达固定版本原件。页面标注为生成派生图，并保留角色设定出处和模型权重许可。 [MiniMax 娘 LoRA](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#lantian-moss-minimax-girl-lora) · [MOSS 娘 LoRA](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#lantian-moss-moss-girl-lora) · [模型卡与图例哈希](../content/research/2026-12-15/moss-image-lora-card-cover-examples.json)
 
 核对甶丶的 MOSS 娘社区征集版四张原件，包括三种立绘和一张三视图。此版注明 CC BY-NC-SA 4.0，画中的「小苔藓」吉祥物使用条件仍待核，条目提供作者文件链接。 [MOSS 娘征集版](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-moss-community-submission)
 

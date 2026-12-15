@@ -349,6 +349,7 @@ try{
     'creator-article-cover':{zh:'作者文章封面',en:'Creator’s article cover',ja:'作者記事のカバー'},
     'publisher-release-cover':{zh:'发行封面',en:'Release cover',ja:'リリースのジャケット'},
     'publisher-model-preview':{zh:'项目预览',en:'Project preview',ja:'プロジェクトのプレビュー'},
+    'model-card-example':{zh:'生成派生图',en:'Generated adaptation',ja:'生成派生画像'},
     'pixiv-publisher-preview':{zh:'Pixiv 预览文件',en:'Pixiv preview file',ja:'Pixiv プレビュー画像ファイル'},
     'archive-publication-image':{zh:'档案配图',en:'Archive image',ja:'アーカイブ画像'},
     'indexed-archive-sticker':{zh:'档案配图',en:'Archive image',ja:'アーカイブ画像'},

@@ -103,7 +103,8 @@ try {
   const rwkvCard=page.locator('[data-card]:visible');
   assert.equal(await rwkvCard.count(),1);
   await rwkvCard.locator('a[href$="/characters/zipzippipe-rwkv/"]').first().click();
-  assert.ok(await page.locator('main a[href="https://www.pixiv.net/artworks/148186519"]').first().isVisible());
+  await page.waitForURL(`${origin}/${lang}/characters/zipzippipe-rwkv/`);
+  await page.locator('main a[href="https://www.pixiv.net/artworks/148186519"]').first().waitFor({state:'visible'});
   assert.ok(await page.locator('.detail-art img').isVisible());
   assert.ok(await page.locator('main a[download][href$="/packs/zipzippipe-rwkv.zip"]').isVisible());
   await page.goto(`${origin}/${lang}/?model=muse`,{waitUntil:'domcontentloaded'});
