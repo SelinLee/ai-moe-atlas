@@ -1,0 +1,87 @@
+{
+  "repository": "ikentrock/deskpet",
+  "package": {
+    "url": "https://raw.githubusercontent.com/ikentrock/deskpet/12722887a45a57677f429c9eb1b2fd4ea4bed4bf/pets/Ibera.lynx-pet.zip",
+    "finalUrl": "https://raw.githubusercontent.com/ikentrock/deskpet/12722887a45a57677f429c9eb1b2fd4ea4bed4bf/pets/Ibera.lynx-pet.zip",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T10:32:17.578Z",
+    "sha256": "0bbf1135083c1e34d992a5b5381a37109fec265066d87ee1c763ff7d82604b57",
+    "documentUrl": "https://github.com/ikentrock/deskpet/blob/12722887a45a57677f429c9eb1b2fd4ea4bed4bf/pets/Ibera.lynx-pet.zip",
+    "rawUrl": "https://raw.githubusercontent.com/ikentrock/deskpet/12722887a45a57677f429c9eb1b2fd4ea4bed4bf/pets/Ibera.lynx-pet.zip",
+    "path": "pets/Ibera.lynx-pet.zip",
+    "gitBlobSha": "d1572b4c580f961e9111abaa02a1c25f573421bb",
+    "commit": "12722887a45a57677f429c9eb1b2fd4ea4bed4bf",
+    "size": 2222984
+  },
+  "manifest": {
+    "path": "ibera/pet.json",
+    "card": {
+      "id": "ibera",
+      "displayName": "Ibera",
+      "description": "A compact Iberian Lynx Codex pet with tufted ears, cheek ruff, short bobbed tail, spotted tawny coat, bright alert eyes, and a calm clever personality.",
+      "spritesheetPath": "spritesheet.webp"
+    },
+    "sha256": "b8a960f15915cf59699a5da932d1f9d36d09e0f9ae85f1d80a87c7edd52db678"
+  },
+  "sprite": {
+    "path": "ibera/spritesheet.webp",
+    "bytes": 2220770,
+    "sha256": "3bef696a97fde8c806fdc71dd06b8dc679820d5fea2c1f0c32c668e53ae43daa",
+    "width": 1536,
+    "height": 1872,
+    "format": "webp"
+  },
+  "files": [
+    "__MACOSX/._ibera",
+    "ibera/spritesheet.webp",
+    "__MACOSX/ibera/._spritesheet.webp",
+    "ibera/pet.json",
+    "__MACOSX/ibera/._pet.json"
+  ],
+  "notice": {
+    "url": "https://raw.githubusercontent.com/ikentrock/deskpet/12722887a45a57677f429c9eb1b2fd4ea4bed4bf/THIRD_PARTY_NOTICES.md",
+    "finalUrl": "https://raw.githubusercontent.com/ikentrock/deskpet/12722887a45a57677f429c9eb1b2fd4ea4bed4bf/THIRD_PARTY_NOTICES.md",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T10:32:16.766Z",
+    "sha256": "91008ea837e5b5c163d520c03b7fc19eaa4de7032bb5cdb1e1d0dc9c4e8abe37",
+    "documentUrl": "https://github.com/ikentrock/deskpet/blob/12722887a45a57677f429c9eb1b2fd4ea4bed4bf/THIRD_PARTY_NOTICES.md",
+    "rawUrl": "https://raw.githubusercontent.com/ikentrock/deskpet/12722887a45a57677f429c9eb1b2fd4ea4bed4bf/THIRD_PARTY_NOTICES.md",
+    "path": "THIRD_PARTY_NOTICES.md",
+    "gitBlobSha": "f9b01a73f34b2aac560ed634d0081b6ddd8a3433",
+    "commit": "12722887a45a57677f429c9eb1b2fd4ea4bed4bf",
+    "size": 1555
+  },
+  "readme": {
+    "url": "https://raw.githubusercontent.com/ikentrock/deskpet/12722887a45a57677f429c9eb1b2fd4ea4bed4bf/README.md",
+    "finalUrl": "https://raw.githubusercontent.com/ikentrock/deskpet/12722887a45a57677f429c9eb1b2fd4ea4bed4bf/README.md",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T10:32:16.762Z",
+    "sha256": "bfffb5d3d2e1e17f04cf47c6a2efab2d36902201ee4a69381f9f75f8ba4bd24e",
+    "documentUrl": "https://github.com/ikentrock/deskpet/blob/12722887a45a57677f429c9eb1b2fd4ea4bed4bf/README.md",
+    "rawUrl": "https://raw.githubusercontent.com/ikentrock/deskpet/12722887a45a57677f429c9eb1b2fd4ea4bed4bf/README.md",
+    "path": "README.md",
+    "gitBlobSha": "fe64b3f177155b79506ea750457d76e8ef914fa0",
+    "commit": "12722887a45a57677f429c9eb1b2fd4ea4bed4bf",
+    "size": 5529
+  },
+  "url": "https://github.com/ikentrock/deskpet/blob/12722887a45a57677f429c9eb1b2fd4ea4bed4bf/README.md",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-15T10:32:17.578Z",
+  "method": "github-pinned-git-blob-and-isolated-headless-google-chrome",
+  "previousEvidence": {
+    "path": "content/research/2026-11-27/ikentrock-deskpet-cross-platform.json",
+    "sha256": "457f8ebf9a8a1856a170902aeea4487e705d270f55587091b05ac692d8eda887",
+    "kind": "browser-metadata-extract"
+  },
+  "scope": "The runtime repository’s pinned Ibera archive contains a manifest and a 1536 × 1872 WebP spritesheet. The files were inspected as archive data. The runtime README distinguishes the code terms from pet artwork and other assets.",
+  "rightsStatement": [
+    {
+      "line": 153,
+      "text": "sprites, logos, characters, mascots, artwork, animations, icons, sounds,"
+    },
+    {
+      "line": 154,
+      "text": "names, trademarks, screenshots, or branded assets."
+    }
+  ]
+}

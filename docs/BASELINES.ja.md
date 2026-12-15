@@ -8,6 +8,8 @@
 
 **2026年12月15日 · AI 52組のうち32組に表示・ダウンロード可能な代表画像があり、残り20組は確認中です。** [現在の一覧](https://selinlee.github.io/ai-moe-atlas/ja/models/)
 
+- LongCat、StepFun、百霊、Gemma、Unisound、混元、Nano Banana の7組に、デフォルメ立ち絵と丸型アイコンを各2点、計28点の作者原画リンクを追加。Nano Banana のデフォルメ立ち絵2点を CC BY-NC-SA 4.0 の素材集に加え、原画は計6点になりました。 [Nano Banana](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-nano-banana/) · [LongCat](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-longcat/) · [StepFun](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-stepfun-dual-forms/) · [蟻グループ・百霊](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-ant-ling-dual-forms/) · [7組の出典とファイルハッシュ](../content/research/2026-12-15/fuh-seven-character-chibi-avatar-originals.json)
+
 - Hermes を一覧に追加し、甶丶の幻想版を選びました。立ち絵3点、デフォルメ立ち絵と丸型アイコンの計5点は透かしを保持し、CC BY-NC-SA 4.0 で収録。幻想版の三面図は見出しに独立した翼のマークがあり、作者の公開ページから参照できます。 [Hermes 娘 · オリュンポスの神使](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-hermes-olympian/) · [原画5点の素材集](https://selinlee.github.io/ai-moe-atlas/packs/fuh-hermes-olympian.zip) · [作品ごとの確認記録](../content/research/2026-12-15/fuh-hermes-olympian-artwork-review.json)
 
 - 既存の GPT-OSS 120B 項目に繁体字・英語・日本語の設定カード、17番のメイン立ち絵、横長と縦長の壁紙の計6点を追加で照合。再配布条件は引き続き確認中です。 [GPT-OSS 120B](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#larcgpt-gpt-oss-original) · [原画とハッシュ](../content/research/2026-12-15/larcgpt-gpt-oss-six-originals.json)

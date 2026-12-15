@@ -91236,9 +91236,9 @@
         "ja": "DSH Plugin Pet · カスタムアトラス"
       },
       "summary": {
-        "zh": "DeepSeek Harness 插件随会话状态切换桌宠动作，支持用户自带图片和 Codex 格式图集。",
-        "en": "A DeepSeek Harness plugin animates pets with session state and accepts custom images or Codex-format atlases.",
-        "ja": "DeepSeek Harness のセッション状態でペットが動く。任意の画像や Codex 形式アトラスに対応。"
+        "zh": "桌宠会随 DeepSeek Harness 会话状态切换动作，也支持自带图片与 Codex 图集。v3.0.0 对应 DSH 0.3.0-rc.1 及以上，0.2.x 对应 v2.0.0。",
+        "en": "The pet changes animations with DeepSeek Harness sessions and supports custom images and Codex atlases. Use the v3.0.0 release for DSH 0.3.0-rc.1 and later, or v2.0.0 for DSH 0.2.x.",
+        "ja": "DeepSeek Harness のセッション状態に応じて動き、任意の画像や Codex アトラスに対応。DSH 0.3.0-rc.1 以降は v3.0.0、0.2.x は v2.0.0 に対応します。"
       },
       "rights": {
         "zh": "项目代码使用 MIT。导入图集按各自素材条款使用。",
@@ -91246,17 +91246,32 @@
         "ja": "コードは MIT。読み込むアトラスには個々の素材条件が適用。"
       },
       "publisher": "c-ling",
-      "url": "https://github.com/c-ling/dsh-plugin-pet/blob/672c068626a460268cc3e5514e9ff912dc5630a6/README.md",
+      "url": "https://github.com/c-ling/dsh-plugin-pet/blob/1032489eca0b6df577d9c97b09f60d118458692c/README.md",
       "relations": [
+        {
+          "role": "creator-release",
+          "title": "DSH Plugin Pet · v3.0.0",
+          "url": "https://github.com/c-ling/dsh-plugin-pet/releases/tag/v3.0.0"
+        },
+        {
+          "role": "previous-compatible-release",
+          "title": "DSH Plugin Pet · v2.0.0",
+          "url": "https://github.com/c-ling/dsh-plugin-pet/releases/tag/v2.0.0"
+        },
         {
           "role": "pinned-document",
           "title": "README-en.md",
-          "url": "https://github.com/c-ling/dsh-plugin-pet/blob/672c068626a460268cc3e5514e9ff912dc5630a6/README-en.md"
+          "url": "https://github.com/c-ling/dsh-plugin-pet/blob/1032489eca0b6df577d9c97b09f60d118458692c/README-en.md"
         },
         {
           "role": "pinned-document",
           "title": "LICENSE",
-          "url": "https://github.com/c-ling/dsh-plugin-pet/blob/672c068626a460268cc3e5514e9ff912dc5630a6/LICENSE"
+          "url": "https://github.com/c-ling/dsh-plugin-pet/blob/1032489eca0b6df577d9c97b09f60d118458692c/LICENSE"
+        },
+        {
+          "role": "earlier-version-documentation",
+          "title": "DSH Plugin Pet · Previous pinned README",
+          "url": "https://github.com/c-ling/dsh-plugin-pet/blob/672c068626a460268cc3e5514e9ff912dc5630a6/README.md"
         }
       ],
       "usage": "source-only",
@@ -91265,16 +91280,16 @@
       "publicationDate": "2026-08-14",
       "publicationDateBasis": "github-repository-created",
       "evidence": {
-        "path": "content/research/2026-11-27/c-ling-dsh-plugin-pet.json",
-        "sha256": "52485ff8b46f76bb7257e5ec7422683c7cd94a73c1fe8d2872e6e27363f76471",
-        "kind": "browser-metadata-extract"
+        "path": "content/research/2026-12-15/c-ling-dsh-plugin-pet-v3-release.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "4e5db35d6d6e24b3df26cc4a4f8a7315ebb770ab58f6da6e1fd3c406da30cfad"
       },
       "verification": {
         "result": "metadata-verified",
-        "method": "github-rest-tree-and-isolated-headless-google-chrome",
-        "attemptedAt": "2026-11-27T11:06:39.705Z",
+        "method": "github-release-metadata-and-isolated-headless-google-chrome",
         "httpStatus": 200,
-        "scope": "Pinned repository documentation and available permissions text were verified by Git blob and SHA-256. Feature descriptions follow the publisher."
+        "attemptedAt": "2026-12-15T10:32:15.918Z",
+        "scope": "Publisher release v3.0.0 and the README at the resolved tag agree on compatibility with DeepSeek Harness 0.3.0-rc.1+. The publisher directs DSH 0.2.x users to release v2.0.0. The pinned v3.0.0 README also documents user-supplied images and Codex-format atlases."
       }
     },
     {
@@ -101462,14 +101477,14 @@
       },
       "url": "https://github.com/ikentrock/deskpet/blob/12722887a45a57677f429c9eb1b2fd4ea4bed4bf/README.md",
       "summary": {
-        "zh": "macOS、Linux 和 Windows 桌宠宿主，作者文档说明可载入已有 Codex 宠物包。",
-        "en": "A macOS, Linux and Windows runtime that documents loading existing Codex pet bundles.",
-        "ja": "macOS・Linux・Windows 対応の宿主。既存の Codex ペットパックを読み込めると記載。"
+        "zh": "可在 macOS、Linux 和 Windows 载入 Codex 宠物包。仓库中的 Ibera 示例包包含 1536 × 1872 像素 WebP 图集与宠物清单。",
+        "en": "The macOS, Linux and Windows runtime loads Codex pet bundles. Its Ibera example contains a 1536 × 1872 WebP spritesheet and a pet manifest.",
+        "ja": "macOS・Linux・Windows 用の Codex ペット宿主。Ibera の例には 1536 × 1872 の WebP スプライトシートとペット情報ファイルを収録。"
       },
       "rights": {
-        "zh": "宿主代码附 Apache 2.0，另行载入的宠物包及图件按原发布方条件使用。",
-        "en": "The runtime code comes with Apache 2.0. Imported pet bundles and artwork follow the original releases’ terms.",
-        "ja": "宿主コードは Apache 2.0。読み込むペットや画像は各配布元の条件に従う。"
+        "zh": "宿主代码附 Apache 2.0。Ibera 图集的作者与转载条件待核，此条链接仓库发布的示例包。",
+        "en": "The runtime code comes with Apache 2.0. Ibera’s artwork authorship and redistribution terms are pending. This entry links to the repository example.",
+        "ja": "宿主コードは Apache 2.0。Ibera の画像作者と転載条件は確認中です。リポジトリのサンプル素材にリンクします。"
       },
       "relations": [
         {
@@ -101486,6 +101501,11 @@
           "role": "platform-documentation",
           "title": "Linux runtime",
           "url": "https://github.com/ikentrock/deskpet/blob/12722887a45a57677f429c9eb1b2fd4ea4bed4bf/platforms/linux/README.md"
+        },
+        {
+          "role": "creator-published-sample-bundle",
+          "title": "DeskPet · Ibera Codex sprite atlas",
+          "url": "https://github.com/ikentrock/deskpet/blob/12722887a45a57677f429c9eb1b2fd4ea4bed4bf/pets/Ibera.lynx-pet.zip"
         }
       ],
       "publisher": "ikentrock",
@@ -101495,16 +101515,16 @@
       "publicationDate": "2026-05-13",
       "publicationDateBasis": "github-repository-created",
       "evidence": {
-        "path": "content/research/2026-11-27/ikentrock-deskpet-cross-platform.json",
-        "sha256": "457f8ebf9a8a1856a170902aeea4487e705d270f55587091b05ac692d8eda887",
-        "kind": "browser-metadata-extract"
+        "path": "content/research/2026-12-15/ikentrock-deskpet-ibera-atlas-source.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "629af93caeefc5739b00b4c76e60e0d0612cd136d7291c848140fd39b72bfe2d"
       },
       "verification": {
         "result": "metadata-verified",
-        "method": "github-rest-tree-and-isolated-headless-google-chrome",
-        "attemptedAt": "2026-11-27T12:49:22.757Z",
+        "method": "github-pinned-git-blob-and-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-15T10:32:17.578Z",
         "httpStatus": 200,
-        "scope": "Reviewed pinned creator documentation and available rights notices. The retrieved document bytes match recorded Git blob and SHA-256 hashes."
+        "scope": "The runtime repository’s pinned Ibera archive contains a manifest and a 1536 × 1872 WebP spritesheet. The files were inspected as archive data. The runtime README distinguishes the code terms from pet artwork and other assets."
       }
     },
     {
@@ -221653,6 +221673,26 @@
           "role": "creator-file",
           "title": "nanobanana 三视图 科技.png",
           "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/02_%E4%B8%89%E8%A7%86%E5%9B%BE/nanobanana%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E6%8A%80.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "nanobanana Q版 a.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/04_Q%E7%89%88/nanobanana%20Q%E7%89%88%20a.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "nanobanana Q版 b.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/04_Q%E7%89%88/nanobanana%20Q%E7%89%88%20b.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "nanobanana 头像 a.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/05_%E5%A4%B4%E5%83%8F/nanobanana%20%E5%A4%B4%E5%83%8F%20a.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "nanobanana 头像 b.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/05_%E5%A4%B4%E5%83%8F/nanobanana%20%E5%A4%B4%E5%83%8F%20b.png"
         }
       ]
     },
@@ -224925,6 +224965,75 @@
         "sha256": "7d52d3a8a5180fff2608f2aaf626bedd022e7ee7ad79605deee946e0364067df"
       },
       "publicationDate": null
+    },
+    {
+      "id": "fuh-stepfun-pinned-dual-forms",
+      "category": "sources",
+      "publisher": "甶丶",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/step/%E8%AE%BE%E5%AE%9A.md",
+      "addedAt": "2026-12-15",
+      "publicationDate": null,
+      "usage": "source-only",
+      "downloadable": false,
+      "title": {
+        "zh": "阶跃娘 · 甶丶的奇幻与科技原设",
+        "en": "StepFun Girl · 甶丶’s Fantasy and Technology Designs",
+        "ja": "StepFun 娘 · 甶丶の幻想版とテクノロジー版"
+      },
+      "summary": {
+        "zh": "作者固定版列出两套造型。封面打开奇幻版的正、侧、背三视图，条目附两张 Q 版与两张圆头像原件。",
+        "en": "The pinned creator setting lists both designs. The cover opens the fantasy front, side and back sheet. Open the two chibis and two round avatars from the entry.",
+        "ja": "作者の固定版に二つの衣装を掲載。カバーは幻想版の正面・側面・背面の三面図で、詳細にデフォルメ立ち絵と丸型アイコンを各2点掲載しています。"
+      },
+      "rights": {
+        "zh": "设定图由甶丶以 CC BY-NC-SA 4.0 发布。图件链接至作者固定版。涉及产品标志的权利另计。",
+        "en": "甶丶 publishes the character artwork under CC BY-NC-SA 4.0. The images link to the pinned creator files. Product marks follow their respective terms.",
+        "ja": "設定画は甶丶が CC BY-NC-SA 4.0 で公開。画像は作者の固定版にリンクし、製品ロゴには個別の条件が適用されます。"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-15T10:31:26.093Z",
+        "httpStatus": 200,
+        "scope": "The creator’s fixed setting lists fantasy and technology designs. The fantasy turnaround is retained byte-for-byte in the current Atlas pack. The source entry links the creator artwork directly, including two chibis and two round avatars."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-15/fuh-stepfun-pinned-character-sheet.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "87f94cd1601524ff6a46f3fd88e238a1be2fabf161d77a3863494ac6d36615b3"
+      },
+      "relations": [
+        {
+          "role": "creator-file",
+          "title": "StepFun · Fantasy front, side and back",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/step/02_%E4%B8%89%E8%A7%86%E5%9B%BE/step%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E5%A5%87%E5%B9%BB.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "step Q版 a.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/step/04_Q%E7%89%88/step%20Q%E7%89%88%20a.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "step Q版 b.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/step/04_Q%E7%89%88/step%20Q%E7%89%88%20b.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "step 头像 a.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/step/05_%E5%A4%B4%E5%83%8F/step%20%E5%A4%B4%E5%83%8F%20a.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "step 头像 b.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/step/05_%E5%A4%B4%E5%83%8F/step%20%E5%A4%B4%E5%83%8F%20b.png"
+        },
+        {
+          "role": "prior-creator-publication",
+          "title": "甶丶 · 阶跃娘 · 早期 B 站发布",
+          "url": "https://www.bilibili.com/opus/1250303372583501829"
+        }
+      ]
     }
   ],
   "interactiveStarEvidence": {

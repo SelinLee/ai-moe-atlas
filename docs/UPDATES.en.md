@@ -36,6 +36,8 @@ SelinLee used AI to make turnarounds, character sheets, doodle avatars and emote
 
 ### 🎨 Character atlas
 
+Added 28 creator-file links for seven existing characters: LongCat, StepFun, Ant Ling, Gemma, Unisound, Hunyuan and Nano Banana. Each has two chibis and two round avatars. The two Nano Banana chibis join the CC BY-NC-SA 4.0 download pack, bringing it to six originals. [Nano Banana](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-nano-banana/) · [LongCat](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-longcat/) · [StepFun](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-stepfun-dual-forms/) · [Ant Ling](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-ant-ling-dual-forms/) · [Sources and file hashes for seven designs](../content/research/2026-12-15/fuh-seven-character-chibi-avatar-originals.json)
+
 Hermes joins the family index with 甶丶’s fantasy design. The CC BY-NC-SA 4.0 pack includes three portraits, a chibi and a round avatar with the artist’s original watermarks. The fantasy turnaround has a separate wing emblem in its header and is available through the creator’s page. [Hermes Girl · Olympian Messenger](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-hermes-olympian/) · [Five originals](https://selinlee.github.io/ai-moe-atlas/packs/fuh-hermes-olympian.zip) · [Artwork review](../content/research/2026-12-15/fuh-hermes-olympian-artwork-review.json)
 
 Added both original chibi designs to 甶丶’s classic MOSS Girl pack, bringing it to six images. The character page links to two avatars and the community submission at the artist’s source. [Classic MOSS Girl](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-moss/) · [Artwork and license evidence](../content/research/2026-12-14/fuh-moss-classic-chibi-and-avatars.json)
@@ -512,6 +514,8 @@ Two serials expanded · [冬冰 · AI Relay Station Apartment (23 episodes)](htt
 
 ### 🐾 Pets & interactive projects
 
+Checked DSH Plugin Pet v3.0.0 for DeepSeek Harness 0.3.0-rc.1 and later. The creator directs 0.2.x users to v2.0.0. DeskPet now links its Ibera example bundle. The 1536 × 1872 WebP and manifest were verified, and the artwork terms are under review. [DSH Plugin Pet v3.0.0](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#c-ling-dsh-plugin-pet) · [DeskPet · Ibera](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#ikentrock-deskpet-cross-platform) · [Ibera archive review](../content/research/2026-12-15/ikentrock-deskpet-ibera-atlas-source.json)
+
 Rechecked the pinned versions, current file trees and public releases for Codex Pet, DSH Plugin Pet, DeskPet and ZCode Persona Modes. Each still needs a creator-published cover or screenshot that can be linked separately. [Five cover follow-ups](../content/research/2026-12-15/existing-project-and-song-cover-followup.json)
 
 Perch now links to the creator’s project banner and demo showing White Dragon Girl and Yingying. The updated README credits ZipZipPipe. The entry links to the v0.9.53 release and Yingying artwork notice. [Perch](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#mingtianyou-perch-desktop-pet) · [Cover and source records](../content/research/2026-12-15/mingtianyou-perch-desktop-supplement.json)
@@ -699,6 +703,8 @@ The LFS hashes for all 106 Whale Girl animations in the pinned seven-character p
 <a id="sources"></a>
 
 ### 📚 Creator works & sources
+
+Added StepFun Girl’s pinned creator setting. Its cover opens the fantasy front, side and back sheet. The entry also links both chibis and both round avatars. [StepFun Girl · Fantasy turnaround](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-stepfun-pinned-dual-forms) · [Sources and file hashes for seven designs](../content/research/2026-12-15/fuh-seven-character-chibi-avatar-originals.json)
 
 Verified six creator originals for the existing GPT-OSS 120B entry: Traditional Chinese, English and Japanese character cards, the No. 17 main portrait and two wallpapers. Artwork redistribution terms are awaiting confirmation. [GPT-OSS 120B](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#larcgpt-gpt-oss-original) · [Files and hashes](../content/research/2026-12-15/larcgpt-gpt-oss-six-originals.json)
 

@@ -1,0 +1,79 @@
+{
+  "url": "https://github.com/c-ling/dsh-plugin-pet/blob/1032489eca0b6df577d9c97b09f60d118458692c/README.md",
+  "releaseApi": "https://api.github.com/repos/c-ling/dsh-plugin-pet/releases/tags/v3.0.0",
+  "observedAt": "2026-12-15T10:32:16.343Z",
+  "sha256": "1a28f483f7d6f19377bb1461577b452d42f014bbfd31f890e27a53bbfd24dfc7",
+  "tag": "v3.0.0",
+  "publisher": "c-ling",
+  "commit": "1032489eca0b6df577d9c97b09f60d118458692c",
+  "releaseTime": "2026-12-14T11:06:17Z",
+  "assets": [],
+  "releaseBody": "## v3.0.0\n\n### 更新内容（中文）\n- 适配 DeepSeek Harness 0.3.0-rc.1：`engines.dsh` 改为 `^0.3.0-rc.1`；DSH 0.2.x 不再受支持，请继续使用 v2.0.0。\n- 修复浏览器端插件未注册：客户端 `inject` 补齐 `uiSession.sessionStatus`。\n- 移除对 `@deepseek-ai/dsh-client-ui-primitives` 的运行期依赖，改用插件自带控件与样式（符合 0.3 插件规范）。\n- 补全自定义浮层与页头的窗口拖拽区域声明（`data-window-drag-exclude` / `data-window-drag`）。\n- 测试扩展至 88 项并全部通过。\n\n### Changes (English)\n- Support DeepSeek Harness 0.3.0-rc.1: `engines.dsh` is now `^0.3.0-rc.1`. DSH 0.2.x is no longer supported; stay on v2.0.0 for 0.2.x.\n- Fixed the browser plugin not registering: the Client `inject` now includes `uiSession.sessionStatus`.\n- Removed the runtime dependency on `@deepseek-ai/dsh-client-ui-primitives`; controls and styles are now shipped inside the plugin (aligned with the 0.3 plugin rules).\n- Added window drag-region declarations to the overlay and page header (`data-window-drag-exclude` / `data-window-drag`).\n- The test suite grew to 88 passing tests.\n",
+  "tree": {
+    "url": "https://api.github.com/repos/c-ling/dsh-plugin-pet/git/trees/1032489eca0b6df577d9c97b09f60d118458692c?recursive=1",
+    "sha256": "9e63a5970995b2f3ae8eac393627338dc577f29b94cf630c9c42fc090e70a743",
+    "illustrationFiles": []
+  },
+  "documents": [
+    {
+      "url": "https://raw.githubusercontent.com/c-ling/dsh-plugin-pet/1032489eca0b6df577d9c97b09f60d118458692c/README.md",
+      "finalUrl": "https://raw.githubusercontent.com/c-ling/dsh-plugin-pet/1032489eca0b6df577d9c97b09f60d118458692c/README.md",
+      "httpStatus": 200,
+      "observedAt": "2026-12-15T10:32:15.918Z",
+      "sha256": "da214935fcfe6d96d7ff89863f06f2b297caded291e4b7843a9284ae5b1c0a16",
+      "documentUrl": "https://github.com/c-ling/dsh-plugin-pet/blob/1032489eca0b6df577d9c97b09f60d118458692c/README.md",
+      "rawUrl": "https://raw.githubusercontent.com/c-ling/dsh-plugin-pet/1032489eca0b6df577d9c97b09f60d118458692c/README.md",
+      "path": "README.md",
+      "gitBlobSha": "43a1e878d137da1c8d45aef79ac0c3366a0efcc5",
+      "commit": "1032489eca0b6df577d9c97b09f60d118458692c",
+      "size": 11962
+    },
+    {
+      "url": "https://raw.githubusercontent.com/c-ling/dsh-plugin-pet/1032489eca0b6df577d9c97b09f60d118458692c/README-en.md",
+      "finalUrl": "https://raw.githubusercontent.com/c-ling/dsh-plugin-pet/1032489eca0b6df577d9c97b09f60d118458692c/README-en.md",
+      "httpStatus": 200,
+      "observedAt": "2026-12-15T10:32:16.340Z",
+      "sha256": "ee419edf70d021b1d529ef2f65624625f587efa871e9a98c488c913740ce4e11",
+      "documentUrl": "https://github.com/c-ling/dsh-plugin-pet/blob/1032489eca0b6df577d9c97b09f60d118458692c/README-en.md",
+      "rawUrl": "https://raw.githubusercontent.com/c-ling/dsh-plugin-pet/1032489eca0b6df577d9c97b09f60d118458692c/README-en.md",
+      "path": "README-en.md",
+      "gitBlobSha": "7e27fb9f515ad6ad1cf5587ffde1b3e4f56bac2d",
+      "commit": "1032489eca0b6df577d9c97b09f60d118458692c",
+      "size": 12266
+    },
+    {
+      "url": "https://raw.githubusercontent.com/c-ling/dsh-plugin-pet/1032489eca0b6df577d9c97b09f60d118458692c/LICENSE",
+      "finalUrl": "https://raw.githubusercontent.com/c-ling/dsh-plugin-pet/1032489eca0b6df577d9c97b09f60d118458692c/LICENSE",
+      "httpStatus": 200,
+      "observedAt": "2026-12-15T10:32:15.914Z",
+      "sha256": "883252789e40669f7b6b7e88add2dd7229a151c90c4d569654e03d2ce3d62064",
+      "documentUrl": "https://github.com/c-ling/dsh-plugin-pet/blob/1032489eca0b6df577d9c97b09f60d118458692c/LICENSE",
+      "rawUrl": "https://raw.githubusercontent.com/c-ling/dsh-plugin-pet/1032489eca0b6df577d9c97b09f60d118458692c/LICENSE",
+      "path": "LICENSE",
+      "gitBlobSha": "ea8d9b47212461f0e211c0ade18dd11bca946c43",
+      "commit": "1032489eca0b6df577d9c97b09f60d118458692c",
+      "size": 1065
+    }
+  ],
+  "oldReadme": "https://github.com/c-ling/dsh-plugin-pet/blob/672c068626a460268cc3e5514e9ff912dc5630a6/README.md",
+  "releaseUrl": "https://github.com/c-ling/dsh-plugin-pet/releases/tag/v3.0.0",
+  "method": "github-release-metadata-and-isolated-headless-google-chrome",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-15T10:32:15.918Z",
+  "oldEvidence": {
+    "path": "content/research/2026-11-27/c-ling-dsh-plugin-pet.json",
+    "sha256": "52485ff8b46f76bb7257e5ec7422683c7cd94a73c1fe8d2872e6e27363f76471",
+    "kind": "browser-metadata-extract"
+  },
+  "statement": [
+    {
+      "line": 36,
+      "text": "- 目标运行时：DeepSeek Harness **0.3.0-rc.1+**（`engines.dsh: ^0.3.0-rc.1`），桌面端与 Web profile 同一套代码。"
+    },
+    {
+      "line": 37,
+      "text": "- **3.0.0 起不再支持 0.2.x**：客户端按 React 19 运行，`inject` 增加 `uiSession.sessionStatus` 子服务（0.3 起未声明 inject 时读取会直接抛错），并补齐 macOS 窗口区域声明（浮层 `data-window-drag-exclude`、独立页页头 `data-window-drag`）。"
+    }
+  ],
+  "scope": "Publisher release v3.0.0 and the README at the resolved tag agree on compatibility with DeepSeek Harness 0.3.0-rc.1+. The publisher directs DSH 0.2.x users to release v2.0.0. The pinned v3.0.0 README also documents user-supplied images and Codex-format atlases."
+}

@@ -36,6 +36,8 @@ SelinLee 基于社区已有角色形象，用 AI 制作三视图、参考图、�
 
 ### 🎨 角色图鉴
 
+为 LongCat、阶跃、蚂蚁百灵、Gemma、云知声、腾讯混元和 Nano Banana 七个已有角色补齐 28 个作者原件入口，各有两张 Q 版和两张圆头像。Nano Banana 的两张 Q 版已按 CC BY-NC-SA 4.0 补入素材包，现有六张原图。 [Nano Banana](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-nano-banana/) · [LongCat](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-longcat/) · [StepFun](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-stepfun-dual-forms/) · [蚂蚁百灵](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-ant-ling-dual-forms/) · [七组作者出处与文件哈希](../content/research/2026-12-15/fuh-seven-character-chibi-avatar-originals.json)
+
 Hermes 纳入家族索引，选用甶丶的奇幻版。素材包收录三张立绘、Q 版和圆头像，均保留水印并采用 CC BY-NC-SA 4.0。奇幻三视图页首含独立翼标，可从作者原页查看。 [Hermes 娘 · 奥林匹斯神使](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-hermes-olympian/) · [5 张原图素材包](https://selinlee.github.io/ai-moe-atlas/packs/fuh-hermes-olympian.zip) · [逐件核验](../content/research/2026-12-15/fuh-hermes-olympian-artwork-review.json)
 
 甶丶的 MOSS 娘经典版补入奇幻、科技两张 Q 版原图，素材包现有六张。角色页还可直达两张头像和征集版的作者原件。 [MOSS 娘经典版](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-moss/) · [原画与授权证据](../content/research/2026-12-14/fuh-moss-classic-chibi-and-avatars.json)
@@ -512,6 +514,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 
 ### 🐾 桌宠与交互项目
 
+核对 DSH Plugin Pet 新版，v3.0.0 对应 DeepSeek Harness 0.3.0-rc.1 及以上，0.2.x 对应 v2.0.0。DeskPet 条目补上仓库的 Ibera 示例图集入口，已核对 1536 × 1872 WebP 与宠物清单，图件许可待核。 [DSH Plugin Pet v3.0.0](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#c-ling-dsh-plugin-pet) · [DeskPet · Ibera](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#ikentrock-deskpet-cross-platform) · [Ibera 包检验记录](../content/research/2026-12-15/ikentrock-deskpet-ibera-atlas-source.json)
+
 复查 Codex Pet、DSH Plugin Pet、DeskPet 和 ZCode Persona Modes 的固定版本、当前文件树和公开发布页。四条仍待作者公开可独立引用的封面或截图。 [五条封面复查记录](../content/research/2026-12-15/existing-project-and-song-cover-followup.json)
 
 Perch 补上作者发布的白龙娘与莹莹项目封面和角色演示。新版 README 署名 ZipZipPipe，原 v0.9.53 发布页和莹莹素材说明可从条目打开。 [Perch](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#mingtianyou-perch-desktop-pet) · [封面与来源记录](../content/research/2026-12-15/mingtianyou-perch-desktop-supplement.json)
@@ -699,6 +703,8 @@ Hermes 桌宠插件、macOS 精灵帧版等新增项目附固定版说明。
 <a id="sources"></a>
 
 ### 📚 作者作品与出处
+
+为阶跃娘补录作者固定版出处，封面可打开奇幻版正侧背三视图，同时可打开两张 Q 版和两张圆头像。 [阶跃娘 · 奇幻版三视图](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-stepfun-pinned-dual-forms) · [七组作者出处与文件哈希](../content/research/2026-12-15/fuh-seven-character-chibi-avatar-originals.json)
 
 为已收录的 GPT-OSS 120B 核对六张作者原图，包括繁中、英、日设定卡、17 号主立绘及横竖壁纸。逐件转载与分发许可待核。 [GPT-OSS 120B](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#larcgpt-gpt-oss-original) · [文件与校验值](../content/research/2026-12-15/larcgpt-gpt-oss-six-originals.json)
 

@@ -25,7 +25,7 @@
     "commercial": false,
     "evidenceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/%E8%AE%BE%E5%AE%9A.md",
     "reviewedBy": "AI Moe Atlas source review",
-    "reviewedAt": "2026-12-14",
+    "reviewedAt": "2026-12-15",
     "terms": {
       "zh": "作者甶丶（Pixiv 72492206）以 CC BY-NC-SA 4.0 发布本包原图。非商业使用请保留署名、水印、固定版出处和许可链接。改编须注明改动并以相同许可共享。图鉴仅等比缩放、留边和转换格式，涉及产品名称和商标的权利另计。",
       "en": "The artist 甶丶 (Pixiv 72492206) released these originals under CC BY-NC-SA 4.0. For noncommercial use, retain the credit, watermark, pinned source and license links. Identify changes and share adaptations under the same license. The atlas only resizes, pads and converts formats. Product names and marks remain subject to their owners’ terms.",
@@ -77,6 +77,13 @@
       "evidencePath": "content/research/2026-12-14/fuh-nano-banana-original-file-review.json",
       "sha256": "a1ba40c1b5a7d6a1446055bb9e5102c042ad088b4e7a609be407ee9c94ec99c4",
       "scope": "Four originals listed in the creator’s Nano Banana settings and licensed in the main character directory. Standard fantasy and technology portraits and their corresponding turnarounds were reviewed individually. The artist’s watermark and full compositions are retained."
+    },
+    {
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/%E8%AE%BE%E5%AE%9A.md",
+      "accessedAt": "2026-12-15T10:33:17.760Z",
+      "evidencePath": "content/research/2026-12-15/fuh-seven-character-chibi-avatar-originals.json",
+      "sha256": "886c5ba091015f93122c7b17e38737e9978613851f87fc8d7971e563eb61301d",
+      "scope": "The creator’s pinned main character setting names and licenses the two original Nano Banana chibis. Both files were reviewed by SHA-256 and Git blob; the complete artwork and watermarks are preserved."
     }
   ],
   "files": [
@@ -127,6 +134,30 @@
         "en": "Technology · Standard turnaround",
         "ja": "テクノロジー版 · 標準形態の三面図"
       }
+    },
+    {
+      "id": "fantasy-chibi",
+      "path": "角色/nanobanana/04_Q版/nanobanana Q版 a.png",
+      "sha256": "3e6223e6c16494835e12d607d36a96fa754c8f51f15b8dd02b47220672908e85",
+      "gitBlobSha": "c4a0fb11e952e8b03f00733098d45370edce243e",
+      "accessedAt": "2026-12-15T10:33:17.431Z",
+      "label": {
+        "zh": "奇幻版 · Q 版原图",
+        "en": "Fantasy · Chibi original",
+        "ja": "幻想版 · デフォルメ立ち絵原画"
+      }
+    },
+    {
+      "id": "tech-chibi",
+      "path": "角色/nanobanana/04_Q版/nanobanana Q版 b.png",
+      "sha256": "c75b6fb25faac42191f27e0a23d159cad7b42f44e378b5c6055d968da3ac5b78",
+      "gitBlobSha": "a6e9d4172aca4c4028490052c111345c0cd3b942",
+      "accessedAt": "2026-12-15T10:33:17.949Z",
+      "label": {
+        "zh": "科技版 · Q 版原图",
+        "en": "Technology · Chibi original",
+        "ja": "テクノロジー版 · デフォルメ立ち絵原画"
+      }
     }
   ],
   "retrievedAt": "2026-12-14T11:09:55.838Z",
@@ -165,6 +196,11 @@
       "sourceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/%E8%AE%BE%E5%AE%9A.md",
       "localPath": "collected/fuh-nano-banana/evidence/source-statement-4.json",
       "sha256": "e78a083e5fb02bb012f00d344a7c35335167f860a03bd432389f867d05eaa86b"
+    },
+    {
+      "sourceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/%E8%AE%BE%E5%AE%9A.md",
+      "localPath": "collected/fuh-nano-banana/evidence/source-statement-5.json",
+      "sha256": "5b0a8270b2a5d15c8a21b601d9208d5b86b0b8f3a8ae057635a2051d1a4ef172"
     }
   ],
   "originals": [
@@ -243,6 +279,44 @@
       "height": 1950,
       "alpha": false,
       "bytes": 3035910
+    },
+    {
+      "id": "fantasy-chibi",
+      "path": "角色/nanobanana/04_Q版/nanobanana Q版 a.png",
+      "sha256": "3e6223e6c16494835e12d607d36a96fa754c8f51f15b8dd02b47220672908e85",
+      "gitBlobSha": "c4a0fb11e952e8b03f00733098d45370edce243e",
+      "accessedAt": "2026-12-15T10:33:17.431Z",
+      "label": {
+        "zh": "奇幻版 · Q 版原图",
+        "en": "Fantasy · Chibi original",
+        "ja": "幻想版 · デフォルメ立ち絵原画"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/04_Q%E7%89%88/nanobanana%20Q%E7%89%88%20a.png",
+      "sourcePage": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/角色/nanobanana/04_Q版/nanobanana Q版 a.png",
+      "localPath": "collected/fuh-nano-banana/fantasy-chibi/original.png",
+      "width": 1343,
+      "height": 1469,
+      "alpha": false,
+      "bytes": 1341502
+    },
+    {
+      "id": "tech-chibi",
+      "path": "角色/nanobanana/04_Q版/nanobanana Q版 b.png",
+      "sha256": "c75b6fb25faac42191f27e0a23d159cad7b42f44e378b5c6055d968da3ac5b78",
+      "gitBlobSha": "a6e9d4172aca4c4028490052c111345c0cd3b942",
+      "accessedAt": "2026-12-15T10:33:17.949Z",
+      "label": {
+        "zh": "科技版 · Q 版原图",
+        "en": "Technology · Chibi original",
+        "ja": "テクノロジー版 · デフォルメ立ち絵原画"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/04_Q%E7%89%88/nanobanana%20Q%E7%89%88%20b.png",
+      "sourcePage": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/角色/nanobanana/04_Q版/nanobanana Q版 b.png",
+      "localPath": "collected/fuh-nano-banana/tech-chibi/original.png",
+      "width": 1343,
+      "height": 1469,
+      "alpha": false,
+      "bytes": 1422581
     }
   ]
 }
