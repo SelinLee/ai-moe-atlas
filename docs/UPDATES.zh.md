@@ -686,6 +686,8 @@ Hermes 桌宠插件、macOS 精灵帧版等新增项目附固定版说明。
 
 ### 📚 作者作品与出处
 
+Qoder 娘、HappyWan 娘和 Mercury 娘各补齐 9 张甶丶的作者原图入口。每套 13 张包含两种造型的 6 张立绘、2 张三视图、1 张补充设定、2 张 Q 版和 2 张头像。 [Qoder](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuzhu-qoder-character-design) · [HappyWan](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuzhu-happywan-character-design) · [Mercury](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-mercury-original) · [Qoder 逐图出处与哈希](../content/research/2026-12-15/fuzhu-qoder-character-design-complete-artwork.json) · [HappyWan 逐图出处与哈希](../content/research/2026-12-15/fuzhu-happywan-character-design-complete-artwork.json) · [Mercury 逐图出处与哈希](../content/research/2026-12-15/fuh-mercury-original-complete-artwork.json)
+
 甶丶发布 GLM-Flash、GLM-5.4 与 GLM-5.5 三种狐耳女仆形态的并排对照。原设署名 ZipZipPipe，目录提供 3550 × 2100 的固定版作者图档。 [GLM 娘 · 三形态对照](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-glm-three-forms-comparison) · [出处与哈希](../content/research/2026-12-15/fuh-glm-three-forms-comparison.json)
 
 MiniMax 娘和 MOSS 娘的角色 LoRA 各补上模型发布者公开的一张生成示例，均可直达固定版本原件。页面标注为生成派生图，并保留角色设定出处和模型权重许可。 [MiniMax 娘 LoRA](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#lantian-moss-minimax-girl-lora) · [MOSS 娘 LoRA](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#lantian-moss-moss-girl-lora) · [模型卡与图例哈希](../content/research/2026-12-15/moss-image-lora-card-cover-examples.json)

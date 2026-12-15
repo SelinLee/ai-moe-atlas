@@ -216772,9 +216772,9 @@
         "ja": "甶丶 · Qoder 娘の原作設定"
       },
       "summary": {
-        "zh": "作者发布的奇幻与科技双套设定。附两张立绘、两张 3000×1950 三视图与角色 PV，可沿设定页查阅保留的早期版本。",
-        "en": "The creator’s fantasy and technology designs, with two portraits, two 3000×1950 turnaround sheets, and the character PV. The setting page also links to the archived early design.",
-        "ja": "作者が公開したファンタジー版とテクノロジー版。立ち絵2点と 3000×1950 の三面図2点、キャラクター PV を掲載。設定ページには旧版のアーカイブもある。"
+        "zh": "作者发布的奇幻与科技两套造型。各有大、中、小三种立绘，以及对应三视图、Q 版和头像，另有一张补充设定图。共 13 张，链接到作者固定版本。",
+        "en": "The creator’s fantasy and technology designs each have three portrait variants, a turnaround, a chibi illustration and an avatar. A shared design sheet brings the set to 13 images, linked at the pinned version.",
+        "ja": "作者公開のファンタジー版とテクノロジー版。各版に大・中・小の立ち絵、三面図、ちびキャラ、アイコンがあり、共通の補足設定画を含む計13点の固定版にリンク。"
       },
       "rights": {
         "zh": "甶丶将这套原创同人设计按 CC BY-NC-SA 4.0 发布。改编须署名、非商业使用并按相同许可共享。作者设定页和原图链接已固定到同一提交。",
@@ -216787,16 +216787,16 @@
       "publicationDate": null,
       "publicationDateBasis": null,
       "evidence": {
-        "path": "content/research/2026-12-11/fuzhu-qoder-character-design.json",
+        "path": "content/research/2026-12-15/fuzhu-qoder-character-design-complete-artwork.json",
         "kind": "browser-metadata-extract",
-        "sha256": "d69c2cc2dfca59bac21349af1867ba1af922c46669a14a0db18dc1e9e0301a85"
+        "sha256": "bfaebac18698a1a290947f4c1d830e5d87730e0409512a4892a152e0914f220b"
       },
       "verification": {
         "result": "metadata-verified",
         "method": "isolated-headless-google-chrome",
         "httpStatus": 200,
-        "attemptedAt": "2026-12-11T10:08:15.605Z",
-        "scope": "The pinned creator settings identify the artist and artwork-specific terms. Two portraits and two turnaround sheets are linked with Git blob and image hashes."
+        "attemptedAt": "2026-12-15T08:56:51.621Z",
+        "scope": "The creator’s pinned settings and all 13 current artwork files are linked. The four previously retained files and the nine supplemental files agree with the author’s current Git tree. Supplemental PNGs were checked in isolated headless Chrome and matched to the exact Git blob and SHA-256."
       },
       "relations": [
         {
@@ -216806,8 +216806,33 @@
         },
         {
           "role": "creator-file",
+          "title": "qoder a 小.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/qoder/01_%E7%AB%8B%E7%BB%98/qoder%20a%20%E5%B0%8F.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "qoder a 中.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/qoder/01_%E7%AB%8B%E7%BB%98/qoder%20a%20%E4%B8%AD.png"
+        },
+        {
+          "role": "creator-file",
           "title": "立绘 B · Portrait B",
           "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/qoder/01_%E7%AB%8B%E7%BB%98/qoder%20b%20%E5%A4%A7.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "qoder b 小.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/qoder/01_%E7%AB%8B%E7%BB%98/qoder%20b%20%E5%B0%8F.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "qoder b 中.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/qoder/01_%E7%AB%8B%E7%BB%98/qoder%20b%20%E4%B8%AD.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "科技三视图 · Technology turnaround",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/qoder/02_%E4%B8%89%E8%A7%86%E5%9B%BE/qoder%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E6%8A%80.png"
         },
         {
           "role": "creator-file",
@@ -216816,8 +216841,28 @@
         },
         {
           "role": "creator-file",
-          "title": "科技三视图 · Technology turnaround",
-          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/qoder/02_%E4%B8%89%E8%A7%86%E5%9B%BE/qoder%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E6%8A%80.png"
+          "title": "qoder 补充设定.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/qoder/03_%E8%A1%A5%E5%85%85%E8%AE%BE%E5%AE%9A/qoder%20%E8%A1%A5%E5%85%85%E8%AE%BE%E5%AE%9A.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "qoder Q版 a.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/qoder/04_Q%E7%89%88/qoder%20Q%E7%89%88%20a.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "qoder Q版 b.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/qoder/04_Q%E7%89%88/qoder%20Q%E7%89%88%20b.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "qoder 头像 a.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/qoder/05_%E5%A4%B4%E5%83%8F/qoder%20%E5%A4%B4%E5%83%8F%20a.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "qoder 头像 b.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/qoder/05_%E5%A4%B4%E5%83%8F/qoder%20%E5%A4%B4%E5%83%8F%20b.png"
         },
         {
           "role": "artwork-specific-license",
@@ -216852,9 +216897,9 @@
         "ja": "甶丶 · HappyWan 娘の原作設定"
       },
       "summary": {
-        "zh": "作者发布的玄幻与科技双套设定。附两张立绘和两张 3000×1950 三视图，可从同一条目打开与 Qoder 娘同台的 PV。",
-        "en": "The creator’s fantasy and technology designs, with two portraits and two 3000×1950 turnaround sheets. The linked PV also features Qoder Girl.",
-        "ja": "作者が公開した幻想版とテクノロジー版。立ち絵2点と 3000×1950 の三面図2点を掲載。Qoder 娘と登場する PV にもリンク。"
+        "zh": "作者发布的玄幻与科技两套造型。各有大、中、小三种立绘，以及对应三视图、Q 版和头像，另有一张补充设定图。条目可打开 13 张原图和与 Qoder 娘同台的 PV。",
+        "en": "The creator’s fantasy and technology designs each have three portrait variants, a turnaround, a chibi illustration and an avatar. This entry links to all 13 source images, including the shared design sheet, and the PV with Qoder Girl.",
+        "ja": "作者公開の幻想版とテクノロジー版。大・中・小の立ち絵、三面図、ちびキャラ、アイコン、共通の補足設定画を合わせた原画像13点と、Qoder 娘と共演する PV にリンク。"
       },
       "rights": {
         "zh": "甶丶将这套原创同人设计按 CC BY-NC-SA 4.0 发布。改编须署名、非商业使用并按相同许可共享。作者设定页和原图链接已固定到同一提交。",
@@ -216867,16 +216912,16 @@
       "publicationDate": null,
       "publicationDateBasis": null,
       "evidence": {
-        "path": "content/research/2026-12-11/fuzhu-happywan-character-design.json",
+        "path": "content/research/2026-12-15/fuzhu-happywan-character-design-complete-artwork.json",
         "kind": "browser-metadata-extract",
-        "sha256": "15d7ff031c0aa87c25799115be3fe9635f7dd31c9bf0a3aab0c6280688bbd9a8"
+        "sha256": "6b35d94536a1405f4aebb0e02bb9aaa435d69990e5d52f8ef568e904423bd1d8"
       },
       "verification": {
         "result": "metadata-verified",
         "method": "isolated-headless-google-chrome",
         "httpStatus": 200,
-        "attemptedAt": "2026-12-11T10:08:59.181Z",
-        "scope": "The pinned creator settings identify the artist and artwork-specific terms. Two portraits and two turnaround sheets are linked with Git blob and image hashes."
+        "attemptedAt": "2026-12-15T08:56:51.925Z",
+        "scope": "The creator’s pinned settings and all 13 current artwork files are linked. The four previously retained files and the nine supplemental files agree with the author’s current Git tree. Supplemental PNGs were checked in isolated headless Chrome and matched to the exact Git blob and SHA-256."
       },
       "relations": [
         {
@@ -216886,8 +216931,33 @@
         },
         {
           "role": "creator-file",
+          "title": "wan a 小.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/wan/01_%E7%AB%8B%E7%BB%98/wan%20a%20%E5%B0%8F.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "wan a 中.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/wan/01_%E7%AB%8B%E7%BB%98/wan%20a%20%E4%B8%AD.png"
+        },
+        {
+          "role": "creator-file",
           "title": "立绘 B · Portrait B",
           "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/wan/01_%E7%AB%8B%E7%BB%98/wan%20b%20%E5%A4%A7.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "wan b 小.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/wan/01_%E7%AB%8B%E7%BB%98/wan%20b%20%E5%B0%8F.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "wan b 中.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/wan/01_%E7%AB%8B%E7%BB%98/wan%20b%20%E4%B8%AD.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "科技三视图 · Technology turnaround",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/wan/02_%E4%B8%89%E8%A7%86%E5%9B%BE/wan%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E6%8A%80.png"
         },
         {
           "role": "creator-file",
@@ -216896,8 +216966,28 @@
         },
         {
           "role": "creator-file",
-          "title": "科技三视图 · Technology turnaround",
-          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/wan/02_%E4%B8%89%E8%A7%86%E5%9B%BE/wan%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E6%8A%80.png"
+          "title": "wan 补充设定.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/wan/03_%E8%A1%A5%E5%85%85%E8%AE%BE%E5%AE%9A/wan%20%E8%A1%A5%E5%85%85%E8%AE%BE%E5%AE%9A.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "wan Q版 a.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/wan/04_Q%E7%89%88/wan%20Q%E7%89%88%20a.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "wan Q版 b.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/wan/04_Q%E7%89%88/wan%20Q%E7%89%88%20b.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "wan 头像 a.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/wan/05_%E5%A4%B4%E5%83%8F/wan%20%E5%A4%B4%E5%83%8F%20a.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "wan 头像 b.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fa179b0e2d880b0f5d8b36faa35d9866565e9e62/%E8%A7%92%E8%89%B2/wan/05_%E5%A4%B4%E5%83%8F/wan%20%E5%A4%B4%E5%83%8F%20b.png"
         },
         {
           "role": "artwork-specific-license",
@@ -221537,9 +221627,9 @@
       "publisher": "甶丶",
       "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/mercury/%E8%AE%BE%E5%AE%9A.md",
       "summary": {
-        "zh": "甶丶为 Inception Mercury 设计两种竞速造型。奇幻版是液银赛马骑师，科技版是毫秒竞速赛车手。设定集还列出标准立绘和对应三视图。",
-        "en": "甶丶 depicts Inception Mercury as a liquid-silver jockey and a futuristic racing driver. The settings list standard portraits and matching turnarounds.",
-        "ja": "甶丶が Inception Mercury を液銀の騎手と未来のレーサーに擬人化。設定資料には標準形態の立ち絵と対応する三面図を掲載。"
+        "zh": "甶丶为 Inception Mercury 设计液银骑师和毫秒竞速赛车手两种造型。各有大、中、小立绘、三视图、Q 版和头像，另有一张补充设定图，共 13 张作者原件。",
+        "en": "甶丶 portrays Inception Mercury as a liquid-silver jockey and a futuristic racing driver. Each design has three portrait variants, a turnaround, a chibi illustration and an avatar. The shared design sheet completes the 13-image set.",
+        "ja": "甶丶が Inception Mercury を液銀の騎手と未来のレーサーに擬人化。各版に大・中・小の立ち絵、三面図、ちびキャラ、アイコンがあり、共通の補足設定画を含む原画像13点を案内。"
       },
       "rights": {
         "zh": "作者将角色图以 CC BY-NC-SA 4.0 发布。涉及 Inception 棋盘格球图案的权利另行核对，本条提供作者文件链接。",
@@ -221547,9 +221637,9 @@
         "ja": "作者はキャラクター画像を CC BY-NC-SA 4.0 で公開。Inception の市松球体の利用条件は別途確認し、作者の画像へリンクします。"
       },
       "evidence": {
-        "path": "content/research/2026-12-14/fuh-mercury-original-source.json",
-        "sha256": "e22de45f2f192f6c4dce9e83d91cdd589714df62862835d5f50e285e315fb582",
-        "kind": "browser-metadata-extract"
+        "path": "content/research/2026-12-15/fuh-mercury-original-complete-artwork.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "dcacff30a21eb2cea33c55b8f6f620bf3b1fdb5cde4d05e8805301bb8692b758"
       },
       "usage": "source-only",
       "downloadable": false,
@@ -221560,10 +221650,75 @@
         "result": "metadata-verified",
         "method": "isolated-headless-google-chrome",
         "httpStatus": 200,
-        "attemptedAt": "2026-12-14T11:06:06.319Z",
-        "scope": "Checked four creator-listed assets against the pinned Git tree. The author identifies the curved checkerboard sphere as an Inception brand element. Retained linked sources only."
+        "attemptedAt": "2026-12-15T08:56:52.394Z",
+        "scope": "The creator’s pinned settings and all 13 current artwork files are linked. The four previously retained files and the nine supplemental files agree with the author’s current Git tree. Supplemental PNGs were checked in isolated headless Chrome and matched to the exact Git blob and SHA-256."
       },
       "relations": [
+        {
+          "role": "creator-file",
+          "title": "mercury a 大.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/mercury/01_%E7%AB%8B%E7%BB%98/mercury%20a%20%E5%A4%A7.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "mercury a 小.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/mercury/01_%E7%AB%8B%E7%BB%98/mercury%20a%20%E5%B0%8F.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "mercury a 中.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/mercury/01_%E7%AB%8B%E7%BB%98/mercury%20a%20%E4%B8%AD.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "mercury b 大.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/mercury/01_%E7%AB%8B%E7%BB%98/mercury%20b%20%E5%A4%A7.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "mercury b 小.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/mercury/01_%E7%AB%8B%E7%BB%98/mercury%20b%20%E5%B0%8F.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "mercury b 中.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/mercury/01_%E7%AB%8B%E7%BB%98/mercury%20b%20%E4%B8%AD.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "mercury 三视图 科技.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/mercury/02_%E4%B8%89%E8%A7%86%E5%9B%BE/mercury%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E6%8A%80.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "mercury 三视图 奇幻.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/mercury/02_%E4%B8%89%E8%A7%86%E5%9B%BE/mercury%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E5%A5%87%E5%B9%BB.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "mercury 补充设定.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/mercury/03_%E8%A1%A5%E5%85%85%E8%AE%BE%E5%AE%9A/mercury%20%E8%A1%A5%E5%85%85%E8%AE%BE%E5%AE%9A.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "mercury Q版 a.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/mercury/04_Q%E7%89%88/mercury%20Q%E7%89%88%20a.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "mercury Q版 b.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/mercury/04_Q%E7%89%88/mercury%20Q%E7%89%88%20b.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "mercury 头像 a.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/mercury/05_%E5%A4%B4%E5%83%8F/mercury%20%E5%A4%B4%E5%83%8F%20a.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "mercury 头像 b.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/mercury/05_%E5%A4%B4%E5%83%8F/mercury%20%E5%A4%B4%E5%83%8F%20b.png"
+        },
         {
           "role": "creator-profile",
           "title": "甶丶 · Pixiv 72492206",
@@ -221578,26 +221733,6 @@
           "role": "artwork-terms",
           "title": "CC BY-NC-SA 4.0",
           "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md"
-        },
-        {
-          "role": "creator-file",
-          "title": "mercury a 中.png",
-          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/mercury/01_%E7%AB%8B%E7%BB%98/mercury%20a%20%E4%B8%AD.png"
-        },
-        {
-          "role": "creator-file",
-          "title": "mercury b 中.png",
-          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/mercury/01_%E7%AB%8B%E7%BB%98/mercury%20b%20%E4%B8%AD.png"
-        },
-        {
-          "role": "creator-file",
-          "title": "mercury 三视图 奇幻.png",
-          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/mercury/02_%E4%B8%89%E8%A7%86%E5%9B%BE/mercury%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E5%A5%87%E5%B9%BB.png"
-        },
-        {
-          "role": "creator-file",
-          "title": "mercury 三视图 科技.png",
-          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/mercury/02_%E4%B8%89%E8%A7%86%E5%9B%BE/mercury%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E6%8A%80.png"
         }
       ]
     },

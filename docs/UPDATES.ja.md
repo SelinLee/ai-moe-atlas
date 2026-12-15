@@ -686,6 +686,8 @@ Hermes ペットと macOS スプライト版などを固定版の資料ととも
 
 ### 📚 作者の作品と出典
 
+Qoder 娘、HappyWan 娘、Mercury 娘に、甶丶の原画像へのリンクを各9点追加しました。各13点には2形態の立ち絵6点、三面図2点、共通の補足設定画1点、ちびキャラ2点、アイコン2点が含まれます。 [Qoder](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuzhu-qoder-character-design) · [HappyWan](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuzhu-happywan-character-design) · [Mercury](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-mercury-original) · [Qoder 画像ごとの出典とハッシュ](../content/research/2026-12-15/fuzhu-qoder-character-design-complete-artwork.json) · [HappyWan 画像ごとの出典とハッシュ](../content/research/2026-12-15/fuzhu-happywan-character-design-complete-artwork.json) · [Mercury 画像ごとの出典とハッシュ](../content/research/2026-12-15/fuh-mercury-original-complete-artwork.json)
+
 甶丶が GLM-Flash、GLM-5.4、GLM-5.5 の狐耳メイドを並べた比較図を公開しました。3550 × 2100 の画像では ZipZipPipe がキャラクター原案としてクレジットされています。 [GLM 娘の三形態比較](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-glm-three-forms-comparison) · [出典とハッシュ](../content/research/2026-12-15/fuh-glm-three-forms-comparison.json)
 
 MiniMax 娘と MOSS 娘の LoRA に、公開者のモデルカードに掲載された生成例を追加しました。生成派生画像のリンクから固定版の原ファイルを開けます。キャラクター設定の出典とモデル重みのライセンスも各項目で確認できます。 [MiniMax 娘 LoRA](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#lantian-moss-minimax-girl-lora) · [MOSS 娘 LoRA](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#lantian-moss-moss-girl-lora) · [モデルカードと画像のハッシュ](../content/research/2026-12-15/moss-image-lora-card-cover-examples.json)
