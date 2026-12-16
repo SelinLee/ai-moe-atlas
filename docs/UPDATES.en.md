@@ -318,6 +318,8 @@ Find chat stickers, paired reactions and expression variants by character or moo
 
 ### 🧩 Rigged models
 
+The Orange Dress Claude YSM entry links ZipZipPipe’s original illustration, cited by the model adapter as the outfit reference. The publication link and file SHA-256 are recorded. [Orange Dress Claude](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#muxueliunian-claude-orange-ysm) · [Verification](../content/research/2026-12-16/claude-orange-and-fat-fish-design-preview-links.json)
+
 Added two YSM releases. Mengde’s Bucket Fat Fish links to the distribution video, original cover, project files and model-maker credit. The audio-free Claude in an Orange Dress release records the creator’s terms, the upstream credits for Maks and Ykisan, and its dress reference. All 13 members match the Git files at the release tag. [Bucket Fat Fish](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#mengde-bucket-fat-fish-ysm) · [Claude in an Orange Dress](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#muxueliunian-claude-orange-ysm) · [Release verification](../content/research/2026-12-16/muxueliunian-claude-orange-ysm.json)
 
 The Andersen216 Whale Girl Live2D entry now links to the model maker’s publication by 氵六青, alongside the plugin’s terms and later demo. [Live2D source history](../content/research/2026-12-16/liu-qing-live2d-creator-publication-chain.json)
@@ -759,6 +761,10 @@ The LFS hashes for all 106 Whale Girl animations in the pinned seven-character p
 <a id="sources"></a>
 
 ### 📚 Creator works & sources
+
+Verified the December 11, 2026 revision of the Cosmic Princess Kaguya! fan guidelines and the October 21, 2026 revision listed by Magical Girl Witch Trials. Both entries link to the share image declared by the official site. [Cosmic Princess Kaguya!](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#cosmic-princess-kaguya-official-fan-guidelines) · [Magical Girl Witch Trials](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#magical-girl-witch-trials-official-fan-guidelines) · [Share image verification](../content/research/2026-12-16/official-fan-guideline-share-images.json)
+
+IceLeach’s Fat Fish voice guide links a Whale Girl illustration from the ZipZipPipe designs it credits. The image was checked against the recorded hash. [IceLeach’s Fat Fish voice guide](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#iceleach-fat-fish-persona-reference) · [Source verification](../content/research/2026-12-16/claude-orange-and-fat-fish-design-preview-links.json)
 
 Added links to IceLeach’s pinned Fat Fish voice guide, character notes and sample dialogue. The text’s redistribution terms remain unconfirmed. [IceLeach’s Fat Fish voice guide](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#iceleach-fat-fish-persona-reference)
 

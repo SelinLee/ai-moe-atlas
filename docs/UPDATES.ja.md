@@ -318,6 +318,8 @@ GPT 白竜娘と Claude のチャットスタンプを追加。 [GPT 白竜娘](
 
 ### 🧩 可動モデルとリギング
 
+オレンジのドレスの Claude YSM に衣装の出典を追加。改変作者が参照した ZipZipPipe の原画へのリンクを掲載し、公開ページとファイルの SHA-256 を記録しました。 [オレンジのドレスの Claude](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#muxueliunian-claude-orange-ysm) · [確認記録](../content/research/2026-12-16/claude-orange-and-fat-fish-design-preview-links.json)
+
 YSM モデルを2件追加。蒙德砍壬のバケツ大肥魚には配布動画、原カバー、プロジェクトとモデル制作者のクレジットを掲載。muxueliunian のオレンジのドレスの Claude は音声なしの版で、利用条件、Maks と Ykisan の原工程のクレジット、衣装の参考資料を確認できます。配布 ZIP の13ファイルはリリースタグの Git ファイルと一致しました。 [バケツ大肥魚](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#mengde-bucket-fat-fish-ysm) · [オレンジのドレスの Claude](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#muxueliunian-claude-orange-ysm) · [配布版の確認記録](../content/research/2026-12-16/muxueliunian-claude-orange-ysm.json)
 
 Andersen216 のクジラ娘 Live2D 項目に、モデル制作者である氵六青の公開動画を追加。プラグインの利用条件と後日のデモも確認できます。 [Live2D の出典](../content/research/2026-12-16/liu-qing-live2d-creator-publication-chain.json)
@@ -759,6 +761,10 @@ Hermes ペットと macOS スプライト版などを固定版の資料ととも
 <a id="sources"></a>
 
 ### 📚 作者の作品と出典
+
+『超かぐや姫！』の二次創作ガイドラインの2026年12月11日改定と、『魔法少女ノ魔女裁判』公式サイトに記載された2026年10月21日改定を確認。両項目に公式ページが指定するシェア画像へのリンクを追加しました。 [超かぐや姫！](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#cosmic-princess-kaguya-official-fan-guidelines) · [魔法少女ノ魔女裁判](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#magical-girl-witch-trials-official-fan-guidelines) · [シェア画像の確認](../content/research/2026-12-16/official-fan-guideline-share-images.json)
+
+IceLeach の大肥魚の口調設定に、作者が参照した ZipZipPipe の作品集とハッシュ照合済みのクジラ娘のイラストへのリンクを追加しました。 [IceLeach · 大肥魚の口調](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#iceleach-fat-fish-persona-reference) · [出典の確認](../content/research/2026-12-16/claude-orange-and-fat-fish-design-preview-links.json)
 
 IceLeach の大肥魚の口調設定、キャラクターノート、場面別の台詞例を収録。固定版原文へのリンクを掲載し、転載条件は確認中です。 [IceLeach · 大肥魚の口調](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#iceleach-fat-fish-persona-reference)
 

@@ -624,6 +624,8 @@ const publisherArticleImageOrigins = new Map([
   ['https://anxmusic.lnk.to', ['https://linkstorage.linkfire.com']],
   ['https://majotabi.jp', ['https://majotabi.jp']],
   ['https://chaim-videogames.itch.io', ['https://img.itch.zone']],
+  ['https://www.cho-kaguyahime.com', ['https://www.cho-kaguyahime.com']],
+  ['https://manosaba.com', ['https://storage.googleapis.com']],
 ]);
 
 const publisherReleaseCovers=new Map([
@@ -1172,8 +1174,12 @@ async function matchesProjectPublication(cover, record) {
           retained?.url!==cover.imageUrl || retained.sourceSha256!==cover.sha256 ||
           retained.bytes!==cover.bytes || retained.width!==cover.width || retained.height!==cover.height) return false;
     }
+    const manosabaShareImage = image => page?.origin==='https://manosaba.com' && page.pathname==='/guidelines' &&
+      image.origin==='https://storage.googleapis.com' &&
+      /^\/production-os-assets\/assets\/[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/.test(image.pathname) &&
+      source.image.mime==='image/png';
     const mediaAllowed=image=>allowed?.includes(image?.origin) && !image.username && !image.password && !image.hash &&
-      (pixai || /\.(jpe?g|png|webp)$/i.test(image.pathname)) &&
+      (pixai || manosabaShareImage(image) || /\.(jpe?g|png|webp)$/i.test(image.pathname)) &&
       (!image.search || (image.origin==='https://file.cdn.minimax.io' && image.search==='?x-oss-process=image/format,webp') ||
         (image.origin==='https://static.zenn.studio' && /^\?sha=[a-f0-9]{40}$/.test(image.search)));
     const originalGcoresImage=declared?.origin==='https://image.gcores.com' && !declared.search &&

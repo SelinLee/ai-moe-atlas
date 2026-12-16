@@ -69256,6 +69256,52 @@
         "kind": "browser-metadata-extract",
         "sha256": "b48c614e3995599b2582764cec83960f052ec187b0be497e43f88db1bbf76aca"
       }
+    },
+    {
+      "publication": "https://www.cho-kaguyahime.com/special/detail.html?id=1024",
+      "sourceUrl": "https://www.cho-kaguyahime.com/special/detail.html?id=1024",
+      "sourceRole": "source-publication",
+      "sourceKind": "publisher-article-image",
+      "publisher": "超かぐや姫！公式サイト",
+      "title": "二次創作ガイドライン - SPECIAL スペシャル｜Netflix映画『超かぐや姫！』公式サイト",
+      "httpStatus": 200,
+      "observedAt": "2026-12-16T05:33:10.848Z",
+      "sourceSha256": "f282f6e350d6007bb3052f86d4f1cda6c9b3a17640cda0d4296e396f6fad4221",
+      "imageUrl": "https://www.cho-kaguyahime.com/assets/og/ogp.jpg",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-16T05:33:38.343Z",
+      "sha256": "fc41c252b2f1a51f2066542bd1b4e7d6a67cb4c3f1d96aae982569b23b9de521",
+      "width": 1200,
+      "height": 630,
+      "bytes": 295551,
+      "previewEvidence": {
+        "path": "content/research/2026-12-16/official-fan-guideline-share-images.json",
+        "sha256": "2a18e8a3ca5d7c91327faad1810cdac30a0c3acae2d678c04a1049a48eb323f3",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "publication": "https://manosaba.com/guidelines",
+      "sourceUrl": "https://manosaba.com/guidelines",
+      "sourceRole": "source-publication",
+      "sourceKind": "publisher-article-image",
+      "publisher": "Acacia · Re,AER",
+      "title": "「魔法少女ノ魔女裁判」配信・二次創作ガイドライン | 公式",
+      "httpStatus": 200,
+      "observedAt": "2026-12-16T05:33:13.922Z",
+      "sourceSha256": "d8891ddc517e5d448e20ce1edec1b9f6312cf927119066c3ed8fd6c11aa8f253",
+      "imageUrl": "https://storage.googleapis.com/production-os-assets/assets/472fdf9d-2410-4ad7-a9d1-6a28f3f57d4a",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-16T05:33:45.706Z",
+      "sha256": "3adff30268f43b61cbaffdf969520492138e87eaba9804c896d09d0a5553938c",
+      "width": 2048,
+      "height": 1024,
+      "bytes": 2929473,
+      "previewEvidence": {
+        "path": "content/research/2026-12-16/official-fan-guideline-share-images.json",
+        "sha256": "2a18e8a3ca5d7c91327faad1810cdac30a0c3acae2d678c04a1049a48eb323f3",
+        "kind": "browser-metadata-extract"
+      }
     }
   ],
   "hatenaPostImages": [
@@ -69938,6 +69984,26 @@
       "evidence": {
         "path": "content/research/2026-12-14/linked-persona-and-turnaround-previews.json",
         "sha256": "adfae0f7beb5c1ae9980f0ecff94e27bfa7ce4c9e07ef6a84a660c3e46080619",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "publication": "https://github.com/muxueliunian/claude-orange-ysm/blob/3a94355656f1f800968d3cd902f140a6a3f160a6/README.md",
+      "referencedPublication": "https://xn--pssy23gqgbz2d718b.com/works/claude202610030001.html",
+      "relationRole": "credited-design-reference",
+      "evidence": {
+        "path": "content/research/2026-12-16/claude-orange-and-fat-fish-design-preview-links.json",
+        "sha256": "0660174fcf2ea9936fcc1e6ed369075a3eecd9726ac3b2164f07acd7d797943a",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "publication": "https://github.com/IceLeach/dafeiyu/blob/781f74744a74a1f055951f05d903099877a8c581/SKILL.md",
+      "referencedPublication": "https://www.pixiv.net/artworks/148186519",
+      "relationRole": "credited-character-designs",
+      "evidence": {
+        "path": "content/research/2026-12-16/claude-orange-and-fat-fish-design-preview-links.json",
+        "sha256": "0660174fcf2ea9936fcc1e6ed369075a3eecd9726ac3b2164f07acd7d797943a",
         "kind": "browser-metadata-extract"
       }
     }

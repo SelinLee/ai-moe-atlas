@@ -318,6 +318,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 
 ### 🧩 可动模型与绑定
 
+Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘白礼服原画，附原画发布页与文件 SHA-256。 [Claude 暖橙长裙](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#muxueliunian-claude-orange-ysm) · [核验记录](../content/research/2026-12-16/claude-orange-and-fat-fish-design-preview-links.json)
+
 新增两套 YSM 模型。蒙德砍壬的铁桶肥鱼附发布视频、原封面、工程入口和模型制作者署名。muxueliunian 的 Claude 暖橙长裙静音版附作者授权说明、Maks 与 Ykisan 的原工程署名和橘白礼服参考出处。发行包的 13 个文件均与发布标签下的 Git 文件一致。 [铁桶肥鱼](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#mengde-bucket-fat-fish-ysm) · [Claude 暖橙长裙](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#muxueliunian-claude-orange-ysm) · [发行包核验](../content/research/2026-12-16/muxueliunian-claude-orange-ysm.json)
 
 为 Andersen216 的鲸鱼娘 Live2D 条目补上模型制作者氵六青的发布视频，同时保留插件的使用条件和后续演示。 [Live2D 来源链](../content/research/2026-12-16/liu-qing-live2d-creator-publication-chain.json)
@@ -759,6 +761,10 @@ Hermes 桌宠插件、macOS 精灵帧版等新增项目附固定版说明。
 <a id="sources"></a>
 
 ### 📚 作者作品与出处
+
+核对《超辉夜姬！》2026 年 12 月 11 日版二创指南和《魔法少女的魔女审判》官网标注的 2026 年 10 月 21 日修订。两条均可打开官网声明的作品分享图。 [《超辉夜姬！》](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#cosmic-princess-kaguya-official-fan-guidelines) · [《魔法少女的魔女审判》](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#magical-girl-witch-trials-official-fan-guidelines) · [分享图核验](../content/research/2026-12-16/official-fan-guideline-share-images.json)
+
+IceLeach 的大肥鱼口吻条目增加 ZipZipPipe 设计出处预览，链接到已核对哈希的鲸鱼娘图稿。 [IceLeach · 大肥鱼口吻](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#iceleach-fat-fish-persona-reference) · [出处核验](../content/research/2026-12-16/claude-orange-and-fat-fish-design-preview-links.json)
 
 收录 IceLeach 的大肥鱼口吻说明、角色笔记和场景台词。图鉴提供固定版原文入口，提示词转载条件待核。 [IceLeach · 大肥鱼口吻](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#iceleach-fat-fish-persona-reference)
 

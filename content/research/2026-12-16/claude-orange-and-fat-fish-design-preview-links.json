@@ -1,0 +1,60 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "previews": [
+    {
+      "publication": "https://github.com/muxueliunian/claude-orange-ysm/blob/3a94355656f1f800968d3cd902f140a6a3f160a6/README.md",
+      "referencedPublication": "https://xn--pssy23gqgbz2d718b.com/works/claude202610030001.html",
+      "relationRole": "credited-design-reference",
+      "previousEvidence": {
+        "path": "content/research/2026-12-16/muxueliunian-claude-orange-ysm.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "17036a93a7534b8ed63c0b13b327c102138da7c73c4e3c0707a14f7b32b2a61d"
+      },
+      "referencedEvidence": {
+        "path": "content/research/2026-11-23/claude-orange-dress-source-chain.json",
+        "sha256": "58da1090f598ec69e4274e1c205cd1afaa1cb75b16c115927abb1329a407dd53",
+        "kind": "browser-metadata-extract"
+      },
+      "sourceUrl": "https://xn--pssy23gqgbz2d718b.com/works/claude202610030001.html",
+      "image": {
+        "url": "https://img.xn--pssy23gqgbz2d718b.com/originals/be/bec975c5feb5bb316bf80c25b562ddc7d477ed788616389ae8a9762d8fdd7c36.jpg",
+        "finalUrl": "https://img.xn--pssy23gqgbz2d718b.com/originals/be/bec975c5feb5bb316bf80c25b562ddc7d477ed788616389ae8a9762d8fdd7c36.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-16T05:31:31.042Z",
+        "sha256": "bec975c5feb5bb316bf80c25b562ddc7d477ed788616389ae8a9762d8fdd7c36",
+        "bytes": 7036217,
+        "width": 3072,
+        "height": 5504
+      }
+    },
+    {
+      "publication": "https://github.com/IceLeach/dafeiyu/blob/781f74744a74a1f055951f05d903099877a8c581/SKILL.md",
+      "referencedPublication": "https://www.pixiv.net/artworks/148186519",
+      "relationRole": "credited-character-designs",
+      "previousEvidence": {
+        "path": "content/research/2026-12-16/iceleach-fat-fish-persona-reference.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "22b46ce6d1f3ddb4fccd5c951bce485de7aa65ad7c5d6f4ca72669bb803b3f6d"
+      },
+      "referencedEvidence": {
+        "path": "content/research/2026-11-27/zipzippipe-pixiv-three-gallery-portraits-and-terms.json",
+        "sha256": "37b2bdb5d42bd0cbad0527adbd04e3ba1cc67db8bb848bdba3edb0cb1ca02ac6",
+        "kind": "browser-metadata-extract"
+      },
+      "sourceUrl": "https://github.com/HABAI182/ai-girls-atlas/blob/702e9ed1459220f3b712039586649548bd64654f/README.md",
+      "image": {
+        "url": "https://raw.githubusercontent.com/HABAI182/ai-girls-atlas/702e9ed1459220f3b712039586649548bd64654f/assets/zipzippipe/deepseek/normal-zipzippipe-pixiv-148186519-p00.jpg",
+        "finalUrl": "https://raw.githubusercontent.com/HABAI182/ai-girls-atlas/702e9ed1459220f3b712039586649548bd64654f/assets/zipzippipe/deepseek/normal-zipzippipe-pixiv-148186519-p00.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-16T05:33:48.030Z",
+        "mime": "image/jpeg",
+        "format": "jpeg",
+        "sha256": "73264faff3511347b1b9668d5d937cbb3f2402f8bb03cc158fc8a81bfc2d077c",
+        "bytes": 1825859,
+        "width": 1152,
+        "height": 2048
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "cosmic-princess-kaguya-official-fan-guidelines",
+      "publication": "https://www.cho-kaguyahime.com/special/detail.html?id=1024",
+      "publisher": "超かぐや姫！公式サイト",
+      "sourceUrl": "https://www.cho-kaguyahime.com/special/detail.html?id=1024",
+      "kind": "publisher-article-image",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-16/cosmic-princess-kaguya-official-fan-guidelines-december-recheck.json",
+        "sha256": "37752d1aba4a9c025c80105ff3125ccd8d7b0f9f70878b15d4afbb34d1b5bd92",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://www.cho-kaguyahime.com/special/detail.html?id=1024",
+        "title": "二次創作ガイドライン - SPECIAL スペシャル｜Netflix映画『超かぐや姫！』公式サイト",
+        "httpStatus": 200,
+        "observedAt": "2026-12-16T05:33:10.848Z",
+        "sha256": "f282f6e350d6007bb3052f86d4f1cda6c9b3a17640cda0d4296e396f6fad4221"
+      },
+      "declaration": {
+        "kind": "social-image",
+        "url": "https://www.cho-kaguyahime.com/assets/og/ogp.jpg",
+        "metadata": [
+          "og:image",
+          "twitter:image"
+        ]
+      },
+      "image": {
+        "url": "https://www.cho-kaguyahime.com/assets/og/ogp.jpg",
+        "finalUrl": "https://www.cho-kaguyahime.com/assets/og/ogp.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-16T05:33:38.343Z",
+        "mime": "image/jpeg",
+        "format": "jpeg",
+        "sha256": "fc41c252b2f1a51f2066542bd1b4e7d6a67cb4c3f1d96aae982569b23b9de521",
+        "bytes": 295551,
+        "width": 1200,
+        "height": 630
+      }
+    },
+    {
+      "id": "magical-girl-witch-trials-official-fan-guidelines",
+      "publication": "https://manosaba.com/guidelines",
+      "publisher": "Acacia · Re,AER",
+      "sourceUrl": "https://manosaba.com/guidelines",
+      "kind": "publisher-article-image",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-16/magical-girl-witch-trials-official-fan-guidelines-december-recheck.json",
+        "sha256": "97b48508e3848d9af93709454ff6bb180b1061308b44b8b22ff1094978325541",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://manosaba.com/guidelines",
+        "title": "「魔法少女ノ魔女裁判」配信・二次創作ガイドライン | 公式",
+        "httpStatus": 200,
+        "observedAt": "2026-12-16T05:33:13.922Z",
+        "sha256": "d8891ddc517e5d448e20ce1edec1b9f6312cf927119066c3ed8fd6c11aa8f253"
+      },
+      "declaration": {
+        "kind": "social-image",
+        "url": "https://storage.googleapis.com/production-os-assets/assets/472fdf9d-2410-4ad7-a9d1-6a28f3f57d4a",
+        "metadata": [
+          "og:image",
+          "twitter:image"
+        ]
+      },
+      "image": {
+        "url": "https://storage.googleapis.com/production-os-assets/assets/472fdf9d-2410-4ad7-a9d1-6a28f3f57d4a",
+        "finalUrl": "https://storage.googleapis.com/production-os-assets/assets/472fdf9d-2410-4ad7-a9d1-6a28f3f57d4a",
+        "httpStatus": 200,
+        "observedAt": "2026-12-16T05:33:45.706Z",
+        "mime": "image/png",
+        "format": "png",
+        "sha256": "3adff30268f43b61cbaffdf969520492138e87eaba9804c896d09d0a5553938c",
+        "bytes": 2929473,
+        "width": 2048,
+        "height": 1024
+      }
+    }
+  ]
+}
