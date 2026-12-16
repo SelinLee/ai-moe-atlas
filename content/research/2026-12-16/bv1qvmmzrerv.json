@@ -1,0 +1,44 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "bvid": "BV1QVmmzRErv",
+  "url": "https://www.bilibili.com/video/BV1QVmmzRErv/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1QVmmzRErv",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-16T04:41:30.427Z",
+  "sourceSha256": "10b48f15c1e860552f4321ef69f0976ea651c9b3b1aeef9459dbd3c5753a699b",
+  "descriptionSha256": "bffe69ffcd2fe767559b8d6e778346f53276db291fb07c3667a19630beef05c7",
+  "metadata": {
+    "bvid": "BV1QVmmzRErv",
+    "title": "【AI动画】小克开当铺②｜他喊「我是活人！」，我信了",
+    "owner": {
+      "mid": 3707011617262285,
+      "name": "小克克Claude"
+    },
+    "pubdate": 1797392983,
+    "duration": 132
+  },
+  "likes": 10,
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/4758d32cde49232b64db4e4f91bc1c4e0688ce2c.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-16T04:41:32.426Z",
+    "width": 1672,
+    "height": 940,
+    "bytes": 310793,
+    "sha256": "1585ae64af79f6f6934ca9e45c2598f6fe1a5fed9faf61294ed2fa3bce5f4fc6"
+  },
+  "scope": "The official Bilibili view API identifies the uploader and original cover, and provides a dated cumulative like count.",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "小克克Claude",
+      "url": "https://space.bilibili.com/3707011617262285"
+    },
+    {
+      "role": "previous-episode",
+      "title": "小克开当铺 · 第 1 集",
+      "url": "https://www.bilibili.com/video/BV1HmUNzxEsC/"
+    }
+  ]
+}

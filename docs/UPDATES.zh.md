@@ -178,6 +178,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 
 ### 🎵 歌曲
 
+新增《今生如夢》与《图灵之恋》。前者关联 Days 乐团的洛天依原作与鱼塘大味王的粤语翻唱，后者关联ナナヲアカリ与 Sou 的投稿及大肥鱼和 Claude 娘的改编 MV。 [今生如夢](https://selinlee.github.io/ai-moe-atlas/zh/songs/#this-life-is-like-a-dream) · [图灵之恋](https://selinlee.github.io/ai-moe-atlas/zh/songs/#turing-love)
+
 复查了 [Glass and Slow](https://selinlee.github.io/ai-moe-atlas/zh/songs/#glass-and-slow) 的原投稿。B 站返回稿件不可见，条目保留上次核到的作者署名与点赞快照，封面继续待核。 [五条封面复查记录](../content/research/2026-12-15/existing-project-and-song-cover-followup.json)
 
 歌曲目录补入柑宝的千问娘原创 MV《根本没有这样的 AI》，另给《Bad Apple!!》增加一风之瑜的鲸鱼娘翻唱。 [歌曲目录](https://selinlee.github.io/ai-moe-atlas/zh/songs/)
@@ -394,6 +396,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 
 ### 🎬 动画与视频二创
 
+新增 9 条视频二创，逐条保存原投稿封面和官方累计点赞。《小克开当铺》两集已互相连通，《Token 越多，责任越大》补上作者注明的参考视频。 [小克开当铺 02](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1qvmmzrerv) · [点赞与出处](../content/research/2026-12-16/bilibili-cumulative-likes-december-16-new-fan-works.json)
+
 定向复查《君にふれて》《肥鱼之旅》OP、肥鱼摇表情包完整版和《忘れてやらない》四条待核作品。官方接口均未返回投稿数据，继续跟踪原投稿编号。 [待核记录](../content/research/2026-12-16/bilibili-cumulative-likes-december-16-pending-selective.json)
 
 复查 GNwork 团队的鲸鱼娘模型演示及模型、动作绑定署名。12 月 16 日的官方累计点赞为 15,166。 [点赞快照](../content/research/2026-12-16/bilibili-cumulative-likes-december-16-model-demonstration.json)
@@ -549,6 +553,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 <a id="desktop-pets"></a>
 
 ### 🐾 桌宠与交互项目
+
+收录 Reverie 的 Cursor Pet，附作者公开的六状态预览及菜单截图。为已有的 POLARIS Codex Pet 补上九状态模板，为 ZCode 角色卡补齐 GLM、Gemini 两份提示词和设定考据入口。 [Cursor Pet](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#reverie-cursor-pet) · [ZCode 角色卡](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#zcode-persona-modes-gijinka)
 
 收录 cyanfish-x 的 DSH Live2D Pets，附项目主视觉、设置截图和 Live2D 示例模型条款。默认模型为 Hiyori。为已有的 QCYTSN 大肥鱼桌宠补上作者的插件配置截图。 [DSH Live2D Pets](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#cyanfish-x-dsh-live2d-pets) · [QCYTSN 大肥鱼](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#qcytsn-dsh-dafeiyu)
 
@@ -749,6 +755,8 @@ Hermes 桌宠插件、macOS 精灵帧版等新增项目附固定版说明。
 <a id="sources"></a>
 
 ### 📚 作者作品与出处
+
+收录 IceLeach 的大肥鱼口吻说明、角色笔记和场景台词。图鉴提供固定版原文入口，提示词转载条件待核。 [IceLeach · 大肥鱼口吻](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#iceleach-fat-fish-persona-reference)
 
 收录甶丶的 Gemini 十三形态合照与 13 张单人立绘，并把三张衍生立绘连回 ZipZipPipe 对应的 Argon、Carbon、Hydrogen。GLM 三形态对照补齐四张单人立绘，含未列入合照的经典旗舰版。 [Gemini 十三形态](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-gemini-thirteen-forms-comparison) · [GLM 对照与四张立绘](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-glm-three-forms-comparison)
 

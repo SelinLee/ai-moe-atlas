@@ -178,6 +178,8 @@ Compare how different authors write a character’s voice and reactions. Both ZC
 
 ### 🎵 Songs
 
+Added This Life Is Like a Dream and Turing Love. The former links the Days original sung by 洛天依 and the Cantonese cover credited to 鱼塘大味王. The latter links the official ナナヲアカリ and Sou upload and the Fat Fish and Claude Girl MV adaptation. [This Life Is Like a Dream](https://selinlee.github.io/ai-moe-atlas/en/songs/#this-life-is-like-a-dream) · [Turing Love](https://selinlee.github.io/ai-moe-atlas/en/songs/#turing-love)
+
 Rechecked the original [Glass and Slow](https://selinlee.github.io/ai-moe-atlas/en/songs/#glass-and-slow) upload. Bilibili marked it unavailable. The entry keeps the previously verified credit and likes observation while the cover remains pending. [Five cover follow-ups](../content/research/2026-12-15/existing-project-and-song-cover-followup.json)
 
 Added 柑宝’s original Qwen Girl music video There’s No AI Like That and 一风之瑜’s Whale Girl cover of Bad Apple!!. [Song catalog](https://selinlee.github.io/ai-moe-atlas/en/songs/)
@@ -394,6 +396,8 @@ Six Gemini side stories by 萤火之森QWQ have been verified, including the cre
 
 ### 🎬 Animation & fan videos
 
+Added nine fan videos with their uploader covers and dated official cumulative likes. The two Claude’s Pawnshop episodes now link to each other. With More Tokens Comes More Responsibility links the video cited by its creator. [Claude’s Pawnshop 02](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1qvmmzrerv) · [Like snapshot](../content/research/2026-12-16/bilibili-cumulative-likes-december-16-new-fan-works.json)
+
 Rechecked four pending submissions, including the “Kimi ni Furete” opening, the Big Fish Journey opening, the full Big Fish dance, and “Wasurete Yaranai.” The official endpoint returned no submission data for any of the four BV IDs. [Pending snapshot](../content/research/2026-12-16/bilibili-cumulative-likes-december-16-pending-selective.json)
 
 Rechecked the GNwork Whale Girl demo and its modeling and animation-rigging credits. Bilibili recorded 15,166 cumulative likes on December 16. [Like snapshot](../content/research/2026-12-16/bilibili-cumulative-likes-december-16-model-demonstration.json)
@@ -549,6 +553,8 @@ Two serials expanded · [冬冰 · AI Relay Station Apartment (23 episodes)](htt
 <a id="desktop-pets"></a>
 
 ### 🐾 Pets & interactive projects
+
+Added Reverie’s Cursor Pet with the author’s six-state preview and menu screenshot. The existing POLARIS Codex Pet entry links the nine-state templates, and ZCode Persona Modes now links its GLM and Gemini cards and research notes. [Cursor Pet](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#reverie-cursor-pet) · [ZCode Persona Modes](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#zcode-persona-modes-gijinka)
 
 Added cyanfish-x’s DSH Live2D Pets with its project artwork, settings screenshot and Live2D sample model terms. Its default model is Hiyori. The existing QCYTSN BigFish entry now links to the publisher’s plugin settings screenshot. [DSH Live2D Pets](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#cyanfish-x-dsh-live2d-pets) · [QCYTSN BigFish](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#qcytsn-dsh-dafeiyu)
 
@@ -749,6 +755,8 @@ The LFS hashes for all 106 Whale Girl animations in the pinned seven-character p
 <a id="sources"></a>
 
 ### 📚 Creator works & sources
+
+Added links to IceLeach’s pinned Fat Fish voice guide, character notes and sample dialogue. The text’s redistribution terms remain unconfirmed. [IceLeach’s Fat Fish voice guide](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#iceleach-fat-fish-persona-reference)
 
 Added 甶丶’s Gemini lineup and all 13 individual portraits. The Argon, Carbon and Hydrogen derivatives link back to ZipZipPipe’s respective designs. The GLM comparison now links all four individual portraits, including the classic flagship design outside the lineup. [Gemini lineup](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-gemini-thirteen-forms-comparison) · [GLM comparison and portraits](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-glm-three-forms-comparison)
 

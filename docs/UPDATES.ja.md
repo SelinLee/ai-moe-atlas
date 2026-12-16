@@ -178,6 +178,8 @@ Tokentaker キャラクター設定 · [DeepSeek](https://selinlee.github.io/ai-
 
 ### 🎵 楽曲
 
+「今生如夢」と「チューリングラブ」を追加。前者は洛天依が歌う Days 楽団の原曲と鱼塘大味王の広東語カバー、後者はナナヲアカリと Sou の投稿と大肥魚・Claude 娘の二次創作 MV を掲載。 [今生如夢](https://selinlee.github.io/ai-moe-atlas/ja/songs/#this-life-is-like-a-dream) · [チューリングラブ](https://selinlee.github.io/ai-moe-atlas/ja/songs/#turing-love)
+
 原曲 [Glass and Slow](https://selinlee.github.io/ai-moe-atlas/ja/songs/#glass-and-slow) の投稿を再確認したところ、bilibili では閲覧不可でした。前回確認した作者表記といいねの記録を残し、カバーは引き続き確認中です。 [カバー5件の再確認記録](../content/research/2026-12-15/existing-project-and-song-cover-followup.json)
 
 柑宝の千問娘オリジナル MV「そんな AI はいない」と、一风之瑜によるクジラ娘の「Bad Apple!!」カバーを追加しました。 [楽曲一覧](https://selinlee.github.io/ai-moe-atlas/ja/songs/)
@@ -394,6 +396,8 @@ Workfine の制作回顧、カワムラ と Ali の AI 4コマなど、作者の
 
 ### 🎬 アニメ・動画二次創作
 
+二次創作動画9件を追加し、投稿者の表紙と日時付きの公式累計いいねを保存しました。「Claude の質屋」第1話と第2話を相互にリンクし、「トークンが増えれば責任も増える」に作者の参照動画を追加しました。 [Claude の質屋 第2話](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1qvmmzrerv) · [いいねの記録](../content/research/2026-12-16/bilibili-cumulative-likes-december-16-new-fan-works.json)
+
 「君にふれて」のOP、「肥魚の旅」のOP、肥魚ダンスの完全版、「忘れてやらない」の計4件を再確認。いずれも公式APIから投稿データが返らず、BV番号で引き続き追跡します。 [確認待ちの記録](../content/research/2026-12-16/bilibili-cumulative-likes-december-16-pending-selective.json)
 
 GNwork のクジラ娘モデルのデモを再確認し、モデル制作とモーション設定のクレジットを確認。12月16日の公式累計いいね数は15,166でした。 [いいね数の記録](../content/research/2026-12-16/bilibili-cumulative-likes-december-16-model-demonstration.json)
@@ -549,6 +553,8 @@ Claude の短編やインタラクティブ動画、カバーを含む27件を�
 <a id="desktop-pets"></a>
 
 ### 🐾 ペット・インタラクティブ作品
+
+Reverie の Cursor Pet を収録し、6状態の作者画像とメニュー画面を掲載。既存の POLARIS Codex Pet に9状態のテンプレートを追加し、ZCode の項目に GLM・Gemini のキャラクターカードと考証を追加しました。 [Cursor Pet](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#reverie-cursor-pet) · [ZCode キャラクターカード](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#zcode-persona-modes-gijinka)
 
 cyanfish-x の DSH Live2D Pets を収録。プロジェクト画像、設定画面、Live2D サンプルの利用条件にリンクしています。初期モデルは Hiyori です。既存の QCYTSN のクジラペットにも作者の設定画面を追加しました。 [DSH Live2D Pets](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#cyanfish-x-dsh-live2d-pets) · [QCYTSN のクジラペット](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#qcytsn-dsh-dafeiyu)
 
@@ -749,6 +755,8 @@ Hermes ペットと macOS スプライト版などを固定版の資料ととも
 <a id="sources"></a>
 
 ### 📚 作者の作品と出典
+
+IceLeach の大肥魚の口調設定、キャラクターノート、場面別の台詞例を収録。固定版原文へのリンクを掲載し、転載条件は確認中です。 [IceLeach · 大肥魚の口調](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#iceleach-fat-fish-persona-reference)
 
 甶丶による Gemini の集合絵と単体の立ち絵13点を収録。Argon、Carbon、Hydrogen の派生版は ZipZipPipe の各原案と相互に参照できます。GLM の比較図には、集合絵に含まれないクラシック旗艦版を含む単体の立ち絵4点を追加しました。 [Gemini の13形態](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-gemini-thirteen-forms-comparison) · [GLM の比較図と立ち絵](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-glm-three-forms-comparison)
 

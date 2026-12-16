@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "bvid": "BV1ham2z9EDX",
+  "url": "https://www.bilibili.com/video/BV1ham2z9EDX/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ham2z9EDX",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-16T04:41:30.579Z",
+  "sourceSha256": "783225d43afa9ddb481442bec18216d9c955fffa1e2db82640213d5baf7d857c",
+  "descriptionSha256": "e8b5f5d64bd6af185e92df1775cfd511bda117dc509f9e404aa6320b8be0d41e",
+  "metadata": {
+    "bvid": "BV1ham2z9EDX",
+    "title": "大肥鱼小剧场系列第一集",
+    "owner": {
+      "mid": 9126506,
+      "name": "Mistral法棍猫在运营"
+    },
+    "pubdate": 1797394954,
+    "duration": 31
+  },
+  "likes": 0,
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/227fd8cd2a1e27c2bd71adb7dba0cbde6da9c497.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-16T04:41:32.232Z",
+    "width": 1080,
+    "height": 607,
+    "bytes": 109556,
+    "sha256": "cd2f03ea24e292e25d927ba24e89bcc7a40d29b66d06522602a205106ace04fd"
+  },
+  "scope": "The official Bilibili view API identifies the uploader and original cover, and provides a dated cumulative like count.",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Mistral法棍猫在运营",
+      "url": "https://space.bilibili.com/9126506"
+    }
+  ]
+}

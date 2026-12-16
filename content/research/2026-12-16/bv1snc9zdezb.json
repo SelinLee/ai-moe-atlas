@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "bvid": "BV1sNC9zDEzB",
+  "url": "https://www.bilibili.com/video/BV1sNC9zDEzB/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1sNC9zDEzB",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-16T04:41:34.313Z",
+  "sourceSha256": "878f89c3b8246c9484af1deed070c3bb990634b03fc624292bd13a981331f3bb",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "metadata": {
+    "bvid": "BV1sNC9zDEzB",
+    "title": "【6.3Astra】Gemini娘的ダンスロボットダンス（奇美拉版）",
+    "owner": {
+      "mid": 104960162,
+      "name": "用烟头烫樱羽艾玛屁股"
+    },
+    "pubdate": 1797227988,
+    "duration": 183
+  },
+  "likes": 4,
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/e99097449e925f1c3a612b218c1667c736f4860a.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-16T04:41:34.979Z",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 431884,
+    "sha256": "d1005cd185f20f983d7800bcd95879f82a8f68ea5ec7f33cec2131b0944238fa"
+  },
+  "scope": "The official Bilibili view API identifies the uploader and original cover, and provides a dated cumulative like count.",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "用烟头烫樱羽艾玛屁股",
+      "url": "https://space.bilibili.com/104960162"
+    }
+  ]
+}

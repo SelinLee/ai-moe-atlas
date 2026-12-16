@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "bvid": "BV1RummztE7P",
+  "url": "https://www.bilibili.com/video/BV1RummztE7P/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1RummztE7P",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-16T04:41:32.829Z",
+  "sourceSha256": "449b82875c2bbb6d65e3764aa6360186de2d69c37c82e6daf5cf5a2c6122c9c7",
+  "descriptionSha256": "48cd241f1b81aeb94a7ffd3fc10a25ed054178d15f94d5aa53d249236f4803e1",
+  "metadata": {
+    "bvid": "BV1RummztE7P",
+    "title": "大肥鱼升级了？真的假的？",
+    "owner": {
+      "mid": 14981860,
+      "name": "方休动画"
+    },
+    "pubdate": 1797392785,
+    "duration": 123
+  },
+  "likes": 2,
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/a1584234f21691c0184b8f367ca7029aa5741115.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-16T04:41:33.743Z",
+    "width": 1902,
+    "height": 1069,
+    "bytes": 217479,
+    "sha256": "131d51bfb0bdd5b3ac054175d99bb8f3990e43cfcf4c1894248e1356be7f8d54"
+  },
+  "scope": "The official Bilibili view API identifies the uploader and original cover, and provides a dated cumulative like count.",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "方休动画",
+      "url": "https://space.bilibili.com/14981860"
+    }
+  ]
+}

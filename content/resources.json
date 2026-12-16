@@ -55979,9 +55979,9 @@
         "ja": "プロジェクトはコードを MIT、カード・プロンプトを CC BY-NC-SA 4.0 と記載。参照する原画は各作者の出典を参照。"
       },
       "evidence": {
-        "path": "content/research/2026-11-23/zcode-persona-modes-gijinka.json",
-        "sha256": "e05e275e08e1b4f0c90d5138f914528f9d6d99737198fb401bf2b324caeead0d",
-        "kind": "browser-metadata-extract"
+        "path": "content/research/2026-12-16/zcode-persona-modes-browseable-character-files.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "1cfffd357d2ff290a19c00c8dd5450563993ccb3310390f808f84df6d6c83f8a"
       },
       "addedAt": "2026-11-23",
       "publicationDate": null,
@@ -56003,14 +56003,29 @@
           "role": "creator-artwork",
           "title": "ZipZipPipe · AI娘化",
           "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "project-persona-card",
+          "title": "GLM the fox · ZCode",
+          "url": "https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md"
+        },
+        {
+          "role": "project-persona-card",
+          "title": "Gemini the cat · ZCode",
+          "url": "https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/gemini_chan.md"
+        },
+        {
+          "role": "project-character-lore",
+          "title": "ZCode Persona Modes · Character lore",
+          "url": "https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/assets/ai-girls-lore.md"
         }
       ],
       "verification": {
         "result": "metadata-verified",
-        "method": "github-rest-tree-and-isolated-headless-google-chrome",
-        "attemptedAt": "2026-11-22T16:58:17.891Z",
+        "method": "isolated-headless-google-chrome",
         "httpStatus": 200,
-        "scope": "Pinned README, artwork references and separate license terms checked."
+        "attemptedAt": "2026-12-16T04:04:37.222Z",
+        "scope": "Pinned README and related Markdown distinguish the GLM and Gemini personality cards, the GLM illustration prompt and the upstream character lore."
       }
     },
     {
@@ -62658,6 +62673,11 @@
           "role": "license",
           "title": "CC BY-NC-SA 4.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        },
+        {
+          "role": "related-project-documentation",
+          "title": "ZCode Persona Modes · README",
+          "url": "https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/README.md"
         }
       ],
       "usage": "licensed-prompt-text",
@@ -62724,6 +62744,11 @@
           "role": "license",
           "title": "CC BY-NC-SA 4.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        },
+        {
+          "role": "related-project-documentation",
+          "title": "ZCode Persona Modes · README",
+          "url": "https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/README.md"
         }
       ],
       "usage": "licensed-prompt-text",
@@ -80641,6 +80666,11 @@
           "role": "upload-cited-by-publisher",
           "title": "BV1j6yVzbEHi",
           "url": "https://www.bilibili.com/video/BV1j6yVzbEHi/"
+        },
+        {
+          "role": "creator-related-song",
+          "title": "临时的Wing翼 ·《今生如夢》改编",
+          "url": "https://www.bilibili.com/video/BV1BAUGzzEyR/"
         }
       ],
       "usage": "source-only",
@@ -91501,9 +91531,9 @@
         "ja": "Codex Pet · 独立型ペットホスト"
       },
       "summary": {
-        "zh": "独立窗口读取 Codex 桌宠包，按文档播放九种动画状态。",
-        "en": "A standalone window loads Codex pet packages and documents nine animation states.",
-        "ja": "単独のウィンドウで Codex ペットパックを読み込み、説明には9種類の動作を記載。"
+        "zh": "独立窗口读取 Codex 桌宠包，按文档播放九种动画状态。作者公开了基础形象与九个状态的生成模板。",
+        "en": "A standalone window loads Codex pet packages and plays the nine documented sprite states. The author publishes templates for a base character image and each state.",
+        "ja": "独立したウィンドウで Codex ペットパックを読み込み、9種類の動作を再生。作者は基本画像と各状態の生成テンプレートを公開しています。"
       },
       "rights": {
         "zh": "图鉴提供固定的项目文档入口。素材授权以图集作者发布说明为准。",
@@ -91512,23 +91542,29 @@
       },
       "publisher": "POLARIS0824",
       "url": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/README.md",
-      "relations": [],
+      "relations": [
+        {
+          "role": "creator-animation-template",
+          "title": "POLARIS0824 · Nine-state sprite templates",
+          "url": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/prompt/README.md"
+        }
+      ],
       "usage": "source-only",
       "downloadable": false,
       "addedAt": "2026-11-27",
       "publicationDate": "2026-08-23",
       "publicationDateBasis": "github-repository-created",
       "evidence": {
-        "path": "content/research/2026-11-27/polaris-codex-pet.json",
-        "sha256": "0ddffeadeb3dfa83f83311bf02b1fe91d7f3d62de3ca4ebc4250a964ad3724c2",
-        "kind": "browser-metadata-extract"
+        "path": "content/research/2026-12-16/polaris-codex-pet-state-templates.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "c63b6eaa9a2e0a54914daeb19614098c5b1b8b18024d742778311cac2118eaf9"
       },
       "verification": {
         "result": "metadata-verified",
-        "method": "github-rest-tree-and-isolated-headless-google-chrome",
-        "attemptedAt": "2026-11-27T11:06:41.414Z",
+        "method": "isolated-headless-google-chrome",
         "httpStatus": 200,
-        "scope": "Pinned repository documentation and available permissions text were verified by Git blob and SHA-256. Feature descriptions follow the publisher."
+        "attemptedAt": "2026-12-16T04:40:16.742Z",
+        "scope": "Pinned top-level and prompt documentation identify a standalone compatible viewer, nine sprite states and an author-published generation template. The text documents those features."
       }
     },
     {
@@ -224633,6 +224669,11 @@
           "role": "uploader-profile",
           "title": "小克克Claude",
           "url": "https://space.bilibili.com/3707011617262285"
+        },
+        {
+          "role": "next-episode",
+          "title": "小克开当铺 · 第 2 集",
+          "url": "https://www.bilibili.com/video/BV1QVmmzRErv/"
         }
       ],
       "likes": {
@@ -228290,6 +228331,698 @@
           "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/gemini/01_%E5%B7%AE%E5%88%86%E7%AB%8B%E7%BB%98/gemini_xenon_%E7%AB%8B%E7%BB%98.png",
           "title": "gemini_xenon_立绘.png",
           "role": "creator-variant-portrait"
+        }
+      ]
+    },
+    {
+      "id": "bv1ham2z9edx",
+      "bvid": "BV1ham2z9EDX",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "大肥鱼小剧场 · 第 1 集",
+        "en": "Fat Fish Shorts · Episode 1",
+        "ja": "大肥魚の小劇場 · 第1話"
+      },
+      "sourceTitle": "大肥鱼小剧场系列第一集",
+      "url": "https://www.bilibili.com/video/BV1ham2z9EDX/",
+      "publisher": "Mistral法棍猫在运营",
+      "addedAt": "2026-12-16",
+      "publicationDate": "2026-12-16",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-16T04:22:34.000Z",
+      "durationSeconds": 31,
+      "summary": {
+        "zh": "Mistral法棍猫在运营发布的大肥鱼小剧场首集，时长约半分钟。",
+        "en": "The opening installment of Mistral法棍猫在运营’s Fat Fish Shorts runs about half a minute.",
+        "ja": "Mistral法棍猫在运营 が公開した「大肥魚の小劇場」第1話。長さは約30秒。"
+      },
+      "rights": {
+        "zh": "提供发布者原帖与上传封面链接。图像、动画与配乐的使用条件各见原出处。",
+        "en": "Links to the uploader’s post and cover. Artwork, animation and music follow their respective source terms.",
+        "ja": "投稿者の原投稿と表紙にリンク。画像、アニメーション、楽曲はそれぞれの出典の条件を参照。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "Mistral法棍猫在运营",
+          "url": "https://space.bilibili.com/9126506"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-16/bv1ham2z9edx.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "0bbf67bccff7b3c88fa26bbc88c98d38a59064c3092268ae2f7c3f38f9c81045"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-16T04:41:30.579Z",
+        "scope": "The official Bilibili view API identifies the uploader and original cover, and provides a dated cumulative like count."
+      },
+      "likes": {
+        "count": 0,
+        "observedAt": "2026-12-16T04:41:30.579Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ham2z9EDX",
+        "evidence": {
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-new-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "21ff7760376810eaed727d602945c777bfd99cbc34652fe20eaea4359b3c2f79"
+        }
+      }
+    },
+    {
+      "id": "bv1dvmmzrefn",
+      "bvid": "BV1DVmmzREfN",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "鲸鲸想要，鲸鲸得到！",
+        "en": "Whale Wants It, Whale Gets It!",
+        "ja": "クジラちゃんが欲しいものは手に入れる！"
+      },
+      "sourceTitle": "鲸鲸想要，鲸鲸得到！",
+      "url": "https://www.bilibili.com/video/BV1DVmmzREfN/",
+      "publisher": "四月于谎言",
+      "addedAt": "2026-12-16",
+      "publicationDate": "2026-12-16",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-16T03:53:29.000Z",
+      "durationSeconds": 61,
+      "summary": {
+        "zh": "四月于谎言发布的约一分钟鲸鱼娘短片。",
+        "en": "A roughly one-minute whale-girl short posted by 四月于谎言.",
+        "ja": "四月于谎言 が公開した、クジラ娘の約1分の短編。"
+      },
+      "rights": {
+        "zh": "提供发布者原帖与上传封面链接。图像、动画与配乐的使用条件各见原出处。",
+        "en": "Links to the uploader’s post and cover. Artwork, animation and music follow their respective source terms.",
+        "ja": "投稿者の原投稿と表紙にリンク。画像、アニメーション、楽曲はそれぞれの出典の条件を参照。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "四月于谎言",
+          "url": "https://space.bilibili.com/3690979477424344"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-16/bv1dvmmzrefn.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "e99cd1ccd6d9e265659fa76e583c7e205fc77819e9fd09c494b05bf40d8956ca"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-16T04:41:30.411Z",
+        "scope": "The official Bilibili view API identifies the uploader and original cover, and provides a dated cumulative like count."
+      },
+      "likes": {
+        "count": 179,
+        "observedAt": "2026-12-16T04:41:30.411Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1DVmmzREfN",
+        "evidence": {
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-new-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "21ff7760376810eaed727d602945c777bfd99cbc34652fe20eaea4359b3c2f79"
+        }
+      }
+    },
+    {
+      "id": "bv1qvmmzrerv",
+      "bvid": "BV1QVmmzRErv",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "小克开当铺 02 · 他喊「我是活人！」",
+        "en": "Claude’s Pawnshop 02 · “I’m a Real Person!”",
+        "ja": "Claude の質屋 第2話 · 「俺は生きてる！」"
+      },
+      "sourceTitle": "【AI动画】小克开当铺②｜他喊「我是活人！」，我信了",
+      "url": "https://www.bilibili.com/video/BV1QVmmzRErv/",
+      "publisher": "小克克Claude",
+      "addedAt": "2026-12-16",
+      "publicationDate": "2026-12-16",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-16T03:49:43.000Z",
+      "durationSeconds": 132,
+      "summary": {
+        "zh": "小克相信来店的客人，几天后另一位客人重复了同样的开场白。投稿者注明故事改编自《深空当铺》实况，部分角色和情节为动画新增。",
+        "en": "Claude trusts a customer who insists he is human. Days later, another customer repeats the same opening line. The uploader credits a Deep Space Pawn Shop playthrough and describes the scenes added for animation.",
+        "ja": "Claude は人間だと訴える客を信じる。数日後、別の客が同じ挨拶を繰り返す。投稿者は『深空当铺』のプレイを原案とし、アニメ版で追加した場面を説明。"
+      },
+      "rights": {
+        "zh": "提供发布者原帖与上传封面链接。图像、动画与配乐的使用条件各见原出处。",
+        "en": "Links to the uploader’s post and cover. Artwork, animation and music follow their respective source terms.",
+        "ja": "投稿者の原投稿と表紙にリンク。画像、アニメーション、楽曲はそれぞれの出典の条件を参照。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "小克克Claude",
+          "url": "https://space.bilibili.com/3707011617262285"
+        },
+        {
+          "role": "previous-episode",
+          "title": "小克开当铺 · 第 1 集",
+          "url": "https://www.bilibili.com/video/BV1HmUNzxEsC/"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-16/bv1qvmmzrerv.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "47c9e6b859699565acd13cf4b91eba8cbc8f4bff2c5eeb2a737ecf5dc4634537"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-16T04:41:30.427Z",
+        "scope": "The official Bilibili view API identifies the uploader and original cover, and provides a dated cumulative like count."
+      },
+      "likes": {
+        "count": 10,
+        "observedAt": "2026-12-16T04:41:30.427Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1QVmmzRErv",
+        "evidence": {
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-new-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "21ff7760376810eaed727d602945c777bfd99cbc34652fe20eaea4359b3c2f79"
+        }
+      }
+    },
+    {
+      "id": "bv1rummzte7p",
+      "bvid": "BV1RummztE7P",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "大肥鱼升级了？真的假的？",
+        "en": "Did Fat Fish Really Get an Upgrade?",
+        "ja": "大肥魚がアップグレードしたって本当？"
+      },
+      "sourceTitle": "大肥鱼升级了？真的假的？",
+      "url": "https://www.bilibili.com/video/BV1RummztE7P/",
+      "publisher": "方休动画",
+      "addedAt": "2026-12-16",
+      "publicationDate": "2026-12-16",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-16T03:46:25.000Z",
+      "durationSeconds": 123,
+      "summary": {
+        "zh": "方休动画发布的大肥鱼与 Claude 短片。作者说明，创作期间遇到 12 月 14 日发布的新版本，因此改写了剧情反转。",
+        "en": "A Fat Fish and Claude short by 方休动画. The creator says a December 14 update landed during production and prompted a rewrite of the twist.",
+        "ja": "方休动画 による大肥魚と Claude の短編。作者は制作中に12月14日の更新があり、終盤の展開を書き直したと説明。"
+      },
+      "rights": {
+        "zh": "提供发布者原帖与上传封面链接。图像、动画与配乐的使用条件各见原出处。",
+        "en": "Links to the uploader’s post and cover. Artwork, animation and music follow their respective source terms.",
+        "ja": "投稿者の原投稿と表紙にリンク。画像、アニメーション、楽曲はそれぞれの出典の条件を参照。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "方休动画",
+          "url": "https://space.bilibili.com/14981860"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-16/bv1rummzte7p.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "63f18f893376bb8fd315dafb817e7d91907c726c6f5218fc4e003ed10ed37103"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-16T04:41:32.829Z",
+        "scope": "The official Bilibili view API identifies the uploader and original cover, and provides a dated cumulative like count."
+      },
+      "likes": {
+        "count": 2,
+        "observedAt": "2026-12-16T04:41:32.829Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1RummztE7P",
+        "evidence": {
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-new-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "21ff7760376810eaed727d602945c777bfd99cbc34652fe20eaea4359b3c2f79"
+        }
+      }
+    },
+    {
+      "id": "bv1baugzzeyr",
+      "bvid": "BV1BAUGzzEyR",
+      "category": "animation",
+      "subtype": "mv",
+      "title": {
+        "zh": "今生如夢 · 大肥鱼粤语改编",
+        "en": "This Life Is Like a Dream · Fat Fish Cantonese Arrangement",
+        "ja": "今生如夢 · 大肥魚の広東語アレンジ"
+      },
+      "sourceTitle": "《今生如夢》民国风-大肥鱼唱粤语歌（鱼鱼和大小姐的故事）",
+      "url": "https://www.bilibili.com/video/BV1BAUGzzEyR/",
+      "publisher": "临时的Wing翼",
+      "addedAt": "2026-12-16",
+      "publicationDate": "2026-12-16",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-16T03:30:00.000Z",
+      "durationSeconds": 245,
+      "summary": {
+        "zh": "临时的Wing翼改编自己的旧作，鱼塘大味王负责翻唱，视频用民国风造型演绎大肥鱼与大小姐的故事。",
+        "en": "临时的Wing翼 rearranges an earlier song with a cover vocal credited to 鱼塘大味王. The MV tells a Fat Fish story in a Republican-era setting.",
+        "ja": "临时的Wing翼 が旧作を再編曲。カバー歌唱は 鱼塘大味王。大肥魚とお嬢様の物語を民国風の映像で描く。"
+      },
+      "rights": {
+        "zh": "提供发布者原帖与上传封面链接。图像、动画与配乐的使用条件各见原出处。",
+        "en": "Links to the uploader’s post and cover. Artwork, animation and music follow their respective source terms.",
+        "ja": "投稿者の原投稿と表紙にリンク。画像、アニメーション、楽曲はそれぞれの出典の条件を参照。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "临时的Wing翼",
+          "url": "https://space.bilibili.com/15312"
+        },
+        {
+          "role": "original-song",
+          "title": "【Days乐团】今生如梦（三月雨系列）-洛天依",
+          "url": "https://www.bilibili.com/video/BV1Lx411c7Eb/"
+        },
+        {
+          "role": "creator-related-song",
+          "title": "临时的Wing翼 ·《在？》",
+          "url": "https://www.bilibili.com/video/BV1oKy6ziEMX/"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-16/bv1baugzzeyr.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "ab1d8c2728856e82884c72b661363626e5f7d0498b71a9f4f26c212afccb98c7"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-16T04:41:32.842Z",
+        "scope": "The official Bilibili view API identifies the uploader and original cover, and provides a dated cumulative like count."
+      },
+      "likes": {
+        "count": 87,
+        "observedAt": "2026-12-16T04:41:32.842Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1BAUGzzEyR",
+        "evidence": {
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-new-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "21ff7760376810eaed727d602945c777bfd99cbc34652fe20eaea4359b3c2f79"
+        }
+      }
+    },
+    {
+      "id": "bv1h3umzmezx",
+      "bvid": "BV1h3UMzmEzx",
+      "category": "animation",
+      "subtype": "mv",
+      "title": {
+        "zh": "图灵之恋 · 大肥鱼与 Claude 娘",
+        "en": "Turing Love · Fat Fish and Claude Girl",
+        "ja": "チューリングラブ · 大肥魚と Claude 娘"
+      },
+      "sourceTitle": "【Deepseek大肥鱼&Claude娘】图灵之恋",
+      "url": "https://www.bilibili.com/video/BV1h3UMzmEzx/",
+      "publisher": "抽刀断水水水仙",
+      "addedAt": "2026-12-16",
+      "publicationDate": "2026-12-16",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-15T17:31:17.000Z",
+      "durationSeconds": 221,
+      "summary": {
+        "zh": "抽刀断水水水仙以大肥鱼与 Claude 娘改编原 MV。简介署名ナユタン星人作曲、ナナヲアカリ与 Sou 演唱，并注明上善无形、ZipZipPipe 的角色设计出处。",
+        "en": "抽刀断水水水仙 adapts the original MV with Fat Fish and Claude Girl. The description credits music by ナユタン星人, vocals by ナナヲアカリ and Sou, and character designs by 上善无形 and ZipZipPipe.",
+        "ja": "抽刀断水水水仙 による大肥魚と Claude 娘の MV 二次創作。作曲はナユタン星人、歌唱はナナヲアカリと Sou。キャラクターの出典として上善无形と ZipZipPipe を記載。"
+      },
+      "rights": {
+        "zh": "提供发布者原帖与上传封面链接。图像、动画与配乐的使用条件各见原出处。",
+        "en": "Links to the uploader’s post and cover. Artwork, animation and music follow their respective source terms.",
+        "ja": "投稿者の原投稿と表紙にリンク。画像、アニメーション、楽曲はそれぞれの出典の条件を参照。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "抽刀断水水水仙",
+          "url": "https://space.bilibili.com/26684524"
+        },
+        {
+          "role": "original-song",
+          "title": "チューリングラブ(图灵之恋) feat.Sou / 七音阿卡莉",
+          "url": "https://www.bilibili.com/video/BV1CRZNBPE8L/"
+        },
+        {
+          "role": "credited-character-origin",
+          "title": "上善无形 · 鲸鱼娘",
+          "url": "https://www.bilibili.com/opus/1231977657712771073"
+        },
+        {
+          "role": "credited-character-designs",
+          "title": "ZipZipPipe · AI娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-16/bv1h3umzmezx.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "fa6fe730d6a156156bc2db3a7fd742fd9a1881bfc1edb989b2c7f2d8bc3d3569"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-16T04:41:32.825Z",
+        "scope": "The official Bilibili view API identifies the uploader and original cover, and provides a dated cumulative like count."
+      },
+      "likes": {
+        "count": 38,
+        "observedAt": "2026-12-16T04:41:32.825Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1h3UMzmEzx",
+        "evidence": {
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-new-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "21ff7760376810eaed727d602945c777bfd99cbc34652fe20eaea4359b3c2f79"
+        }
+      }
+    },
+    {
+      "id": "bv1l2crzkeef",
+      "bvid": "BV1L2CRzkEEf",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "Token 越多，责任越大",
+        "en": "With More Tokens Comes More Responsibility",
+        "ja": "トークンが増えれば責任も増える"
+      },
+      "sourceTitle": "“Token 越多，责任越大。”",
+      "url": "https://www.bilibili.com/video/BV1L2CRzkEEf/",
+      "publisher": "本栖motusu",
+      "addedAt": "2026-12-16",
+      "publicationDate": "2026-12-14",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-14T10:40:53.000Z",
+      "durationSeconds": 39,
+      "summary": {
+        "zh": "本栖motusu 发布的 39 秒手书。简介标明参考视频、Codex 绘图以及 AE 和 Blender 动效。",
+        "en": "A 39-second fan animatic by 本栖motusu. The description cites the reference video and credits Codex for artwork and AE and Blender for animation.",
+        "ja": "本栖motusu の39秒の手描き風動画。参照動画、Codex による作画、AE と Blender による動作制作を概要欄に記載。"
+      },
+      "rights": {
+        "zh": "提供发布者原帖与上传封面链接。图像、动画与配乐的使用条件各见原出处。",
+        "en": "Links to the uploader’s post and cover. Artwork, animation and music follow their respective source terms.",
+        "ja": "投稿者の原投稿と表紙にリンク。画像、アニメーション、楽曲はそれぞれの出典の条件を参照。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "本栖motusu",
+          "url": "https://space.bilibili.com/174819243"
+        },
+        {
+          "role": "uploader-credited-video",
+          "title": "bro以为自己拥有超能力后vs实际上的bro",
+          "url": "https://www.bilibili.com/video/BV1eoGK6rE1j/"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-16/bv1l2crzkeef.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "bc7e1b34e8fecabebb7c0692f9f6de71bafb12b242921697816ff6b7ea44286c"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-16T04:41:34.313Z",
+        "scope": "The official Bilibili view API identifies the uploader and original cover, and provides a dated cumulative like count."
+      },
+      "likes": {
+        "count": 86,
+        "observedAt": "2026-12-16T04:41:34.313Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1L2CRzkEEf",
+        "evidence": {
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-new-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "21ff7760376810eaed727d602945c777bfd99cbc34652fe20eaea4359b3c2f79"
+        }
+      }
+    },
+    {
+      "id": "bv1snc9zdezb",
+      "bvid": "BV1sNC9zDEzB",
+      "category": "animation",
+      "subtype": "dance",
+      "title": {
+        "zh": "Gemini 娘 · ダンスロボットダンス（奇美拉版）",
+        "en": "Gemini Girl · Dance Robot Dance (Chimera Version)",
+        "ja": "Gemini 娘 · ダンスロボットダンス（キメラ版）"
+      },
+      "sourceTitle": "【6.3Astra】Gemini娘的ダンスロボットダンス（奇美拉版）",
+      "url": "https://www.bilibili.com/video/BV1sNC9zDEzB/",
+      "publisher": "用烟头烫樱羽艾玛屁股",
+      "addedAt": "2026-12-16",
+      "publicationDate": "2026-12-14",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-14T05:59:48.000Z",
+      "durationSeconds": 183,
+      "summary": {
+        "zh": "作者发布的 Gemini 娘舞蹈二创，原标题使用「6.3Astra」与「奇美拉版」作为作品标记。",
+        "en": "A Gemini Girl dance fan work. The uploader labels this version “6.3Astra” and “Chimera” in the title.",
+        "ja": "Gemini 娘によるダンス二次創作。投稿タイトルに「6.3Astra」と「キメラ版」の表記がある。"
+      },
+      "rights": {
+        "zh": "提供发布者原帖与上传封面链接。图像、动画与配乐的使用条件各见原出处。",
+        "en": "Links to the uploader’s post and cover. Artwork, animation and music follow their respective source terms.",
+        "ja": "投稿者の原投稿と表紙にリンク。画像、アニメーション、楽曲はそれぞれの出典の条件を参照。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "用烟头烫樱羽艾玛屁股",
+          "url": "https://space.bilibili.com/104960162"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-16/bv1snc9zdezb.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "eb2a184a49611464586cebd4cf9db100336973ec70437cf100da5daa52e4995a"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-16T04:41:34.313Z",
+        "scope": "The official Bilibili view API identifies the uploader and original cover, and provides a dated cumulative like count."
+      },
+      "likes": {
+        "count": 4,
+        "observedAt": "2026-12-16T04:41:34.313Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1sNC9zDEzB",
+        "evidence": {
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-new-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "21ff7760376810eaed727d602945c777bfd99cbc34652fe20eaea4359b3c2f79"
+        }
+      }
+    },
+    {
+      "id": "bv1wgckz7ee9",
+      "bvid": "BV1wGCkz7EE9",
+      "category": "animation",
+      "subtype": "dance",
+      "title": {
+        "zh": "Gemini 娘 · 光線チューニング",
+        "en": "Gemini Girl · Beam Tuning",
+        "ja": "Gemini 娘 · 光線チューニング"
+      },
+      "sourceTitle": "【6.3Astra】Gemini娘的光線チューニング",
+      "url": "https://www.bilibili.com/video/BV1wGCkz7EE9/",
+      "publisher": "用烟头烫樱羽艾玛屁股",
+      "addedAt": "2026-12-16",
+      "publicationDate": "2026-12-13",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-13T05:57:38.000Z",
+      "durationSeconds": 146,
+      "summary": {
+        "zh": "以 Gemini 娘为主角的《光線チューニング》舞蹈二创。作者用「6.3Astra」标注此版本。",
+        "en": "A Beam Tuning dance fan work featuring Gemini Girl. The uploader tags this version “6.3Astra.”",
+        "ja": "Gemini 娘が登場する「光線チューニング」のダンス二次創作。投稿には「6.3Astra」の表記がある。"
+      },
+      "rights": {
+        "zh": "提供发布者原帖与上传封面链接。图像、动画与配乐的使用条件各见原出处。",
+        "en": "Links to the uploader’s post and cover. Artwork, animation and music follow their respective source terms.",
+        "ja": "投稿者の原投稿と表紙にリンク。画像、アニメーション、楽曲はそれぞれの出典の条件を参照。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "用烟头烫樱羽艾玛屁股",
+          "url": "https://space.bilibili.com/104960162"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-16/bv1wgckz7ee9.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "8855b20cb4cee1b0b607de6215066c40a643fbc1ce2d0815150a83b7756bdf73"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-16T04:41:34.312Z",
+        "scope": "The official Bilibili view API identifies the uploader and original cover, and provides a dated cumulative like count."
+      },
+      "likes": {
+        "count": 5,
+        "observedAt": "2026-12-16T04:41:34.312Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wGCkz7EE9",
+        "evidence": {
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-new-fan-works.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "21ff7760376810eaed727d602945c777bfd99cbc34652fe20eaea4359b3c2f79"
+        }
+      }
+    },
+    {
+      "id": "reverie-cursor-pet",
+      "category": "interactive",
+      "title": {
+        "zh": "Cursor Pet · 六态桌宠",
+        "en": "Cursor Pet · Six-state companion",
+        "ja": "Cursor Pet · 6状態のデスクトップペット"
+      },
+      "sourceTitle": "cursor-pet",
+      "url": "https://github.com/Reverie-t/cursor-pet/blob/6396a9935b06675554c1f3405647ba49c2422fc0/README.md",
+      "publisher": "Reverie-t",
+      "addedAt": "2026-12-16",
+      "publicationDate": null,
+      "publicationDateBasis": "unknown",
+      "summary": {
+        "zh": "Windows 透明桌宠跟随 Cursor Agent 切换待机、思考、写代码、庆祝、叹气和拖拽等状态。项目文档附六种动作对照。",
+        "en": "A transparent Windows pet reacts to Cursor Agent activity. The project’s preview shows idle, thinking, coding, success, error and drag poses.",
+        "ja": "Windows の透過型ペット。Cursor Agent の動きに合わせて待機、思考、コーディング、成功、エラー、ドラッグの6状態が切り替わります。"
+      },
+      "rights": {
+        "zh": "MIT 适用于项目代码。六态图和菜单截图链接至作者固定版，角色图件另核使用条件。",
+        "en": "MIT applies to project code. The six-state artwork and menu screenshot link to the pinned creator files. Character artwork terms remain unconfirmed.",
+        "ja": "MIT はプロジェクトコードに適用。6状態の画像とメニュー画面は作者の固定版にリンクし、キャラクター素材の利用条件は確認中です。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "evidence": {
+        "path": "content/research/2026-12-16/reverie-cursor-pet.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "238311ee98d55eb92537d131bc6736863d47e078a2bc1cfce98b5336a57c9fa5"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-16T04:40:16.714Z",
+        "scope": "Pinned READMEs, code terms and project screenshots agree with their exact Git blobs and SHA-256."
+      },
+      "relations": [
+        {
+          "role": "project-code-license",
+          "title": "Reverie · MIT",
+          "url": "https://github.com/Reverie-t/cursor-pet/blob/6396a9935b06675554c1f3405647ba49c2422fc0/LICENSE"
+        },
+        {
+          "role": "project-documentation",
+          "title": "Cursor Pet · English",
+          "url": "https://github.com/Reverie-t/cursor-pet/blob/6396a9935b06675554c1f3405647ba49c2422fc0/README.en.md"
+        },
+        {
+          "role": "project-menu-screenshot",
+          "title": "Reverie · Context menu",
+          "url": "https://github.com/Reverie-t/cursor-pet/blob/6396a9935b06675554c1f3405647ba49c2422fc0/assets/screenshots/context-menu.png"
+        }
+      ]
+    },
+    {
+      "id": "iceleach-fat-fish-persona-reference",
+      "category": "sources",
+      "title": {
+        "zh": "大肥鱼 · IceLeach 的 DSH 角色口吻",
+        "en": "Fat Fish · IceLeach’s DSH character voice",
+        "ja": "大肥魚 · IceLeach の DSH 向け口調設定"
+      },
+      "sourceTitle": "大肥鱼人设",
+      "publisher": "IceLeach",
+      "url": "https://github.com/IceLeach/dafeiyu/blob/781f74744a74a1f055951f05d903099877a8c581/SKILL.md",
+      "addedAt": "2026-12-16",
+      "publicationDate": null,
+      "publicationDateBasis": "unknown",
+      "summary": {
+        "zh": "供 DeepSeek Harness 使用的社区大肥鱼口吻说明，附角色资料和场景台词。作者明确把角色口吻与任务正确性分开。",
+        "en": "A community Fat Fish voice guide for DeepSeek Harness, with character notes and example dialogue. The author treats the character tone and task correctness as separate concerns.",
+        "ja": "DeepSeek Harness 向けの大肥魚の口調設定。キャラクター資料と場面別の台詞例があり、作者は口調とタスクの正確さを区別しています。"
+      },
+      "rights": {
+        "zh": "图鉴链接作者固定版文档。提示词文本的转载条件待核，角色艺术按各原作者声明。",
+        "en": "The atlas links the pinned documents. Text redistribution terms are unconfirmed. Character artwork follows the original creators’ terms.",
+        "ja": "作者の固定版文書へリンク。テキストの転載条件は確認中です。キャラクター画像は各原作者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "evidence": {
+        "path": "content/research/2026-12-16/iceleach-fat-fish-persona-reference.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "22b46ce6d1f3ddb4fccd5c951bce485de7aa65ad7c5d6f4ca72669bb803b3f6d"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-16T04:04:37.207Z",
+        "scope": "Pinned skill text and its companion reference files are authored by the repository publisher. The skill cites community character designs. No separate text redistribution terms were located in the pinned tree."
+      },
+      "relations": [
+        {
+          "role": "character-notes",
+          "title": "IceLeach · Character lore",
+          "url": "https://github.com/IceLeach/dafeiyu/blob/781f74744a74a1f055951f05d903099877a8c581/references/lore.md"
+        },
+        {
+          "role": "example-dialogue",
+          "title": "IceLeach · Dialogue examples",
+          "url": "https://github.com/IceLeach/dafeiyu/blob/781f74744a74a1f055951f05d903099877a8c581/references/lines.md"
+        },
+        {
+          "role": "credited-character-origin",
+          "title": "上善无形 · 鲸鱼娘",
+          "url": "https://www.bilibili.com/opus/1231977657712771073"
+        },
+        {
+          "role": "credited-character-designs",
+          "title": "ZipZipPipe · AI娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
         }
       ]
     }

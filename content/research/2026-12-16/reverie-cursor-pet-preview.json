@@ -1,0 +1,41 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "publication": "https://github.com/Reverie-t/cursor-pet/blob/6396a9935b06675554c1f3405647ba49c2422fc0/README.md",
+  "earlierEvidence": {
+    "path": "content/research/2026-12-16/reverie-cursor-pet.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "238311ee98d55eb92537d131bc6736863d47e078a2bc1cfce98b5336a57c9fa5"
+  },
+  "document": {
+    "path": "README.md",
+    "commit": "6396a9935b06675554c1f3405647ba49c2422fc0",
+    "url": "https://github.com/Reverie-t/cursor-pet/blob/6396a9935b06675554c1f3405647ba49c2422fc0/README.md",
+    "rawUrl": "https://raw.githubusercontent.com/Reverie-t/cursor-pet/6396a9935b06675554c1f3405647ba49c2422fc0/README.md",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-16T04:40:16.714Z",
+    "bytes": 1665,
+    "gitBlobSha": "099aa1f1683fd95bcbf1273b6132fecd78c2684f",
+    "sourceSha256": "0549de3c4d1bf33613ac362a52949f101a8bf562953f714ca8e79dac6c2c7eb0",
+    "sha256": "0549de3c4d1bf33613ac362a52949f101a8bf562953f714ca8e79dac6c2c7eb0"
+  },
+  "declaration": {
+    "line": 12,
+    "text": "<img src=\"assets/screenshots/grok-preview.png\" width=\"820\" alt=\"六种动作：待机、思考、写代码、庆祝、叹气、拖拽\" />"
+  },
+  "files": [
+    {
+      "path": "assets/screenshots/grok-preview.png",
+      "commit": "6396a9935b06675554c1f3405647ba49c2422fc0",
+      "url": "https://github.com/Reverie-t/cursor-pet/blob/6396a9935b06675554c1f3405647ba49c2422fc0/assets/screenshots/grok-preview.png",
+      "rawUrl": "https://raw.githubusercontent.com/Reverie-t/cursor-pet/6396a9935b06675554c1f3405647ba49c2422fc0/assets/screenshots/grok-preview.png",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-16T04:40:17.392Z",
+      "bytes": 205129,
+      "gitBlobSha": "9799e2d248002a0be8dea988b509e602df216a78",
+      "sourceSha256": "139643b3405be7733c8ab6c21d1727cd5c1735e45c7f2dac112963000463d05c",
+      "width": 2160,
+      "height": 280,
+      "format": "png"
+    }
+  ]
+}

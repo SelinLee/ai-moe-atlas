@@ -1,0 +1,54 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "bvid": "BV1h3UMzmEzx",
+  "url": "https://www.bilibili.com/video/BV1h3UMzmEzx/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1h3UMzmEzx",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-16T04:41:32.825Z",
+  "sourceSha256": "0a97578bfa4d7e1e65660d1540720e454c61b796c45462c6b6df4006e7196692",
+  "descriptionSha256": "dce98382819b6af2bdfd2475b8f8c051b2f4b2e7f2418f23294c03fe625f5976",
+  "metadata": {
+    "bvid": "BV1h3UMzmEzx",
+    "title": "【Deepseek大肥鱼&Claude娘】图灵之恋",
+    "owner": {
+      "mid": 26684524,
+      "name": "抽刀断水水水仙"
+    },
+    "pubdate": 1797355877,
+    "duration": 221
+  },
+  "likes": 38,
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/c09c584a286871c4e5095e143febc250e5373bb7.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-16T04:41:33.199Z",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 366399,
+    "sha256": "dfb7475f76d4e91e33d26d158f0430cd65e2822e7a1e81b52d7438a98cb96959"
+  },
+  "scope": "The official Bilibili view API identifies the uploader and original cover, and provides a dated cumulative like count.",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "抽刀断水水水仙",
+      "url": "https://space.bilibili.com/26684524"
+    },
+    {
+      "role": "original-song",
+      "title": "チューリングラブ(图灵之恋) feat.Sou / 七音阿卡莉",
+      "url": "https://www.bilibili.com/video/BV1CRZNBPE8L/"
+    },
+    {
+      "role": "credited-character-origin",
+      "title": "上善无形 · 鲸鱼娘",
+      "url": "https://www.bilibili.com/opus/1231977657712771073"
+    },
+    {
+      "role": "credited-character-designs",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "bvid": "BV1BAUGzzEyR",
+  "url": "https://www.bilibili.com/video/BV1BAUGzzEyR/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1BAUGzzEyR",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-16T04:41:32.842Z",
+  "sourceSha256": "ee2db731c2599f4e9e1c71c9187b46c64f31bb0cc8a18f74ddb8b32858485f71",
+  "descriptionSha256": "fa62edfd4084abf87e6d69e39f93a10866a3dfcecbb267171336d3978c0d8ca6",
+  "metadata": {
+    "bvid": "BV1BAUGzzEyR",
+    "title": "《今生如夢》民国风-大肥鱼唱粤语歌（鱼鱼和大小姐的故事）",
+    "owner": {
+      "mid": 15312,
+      "name": "临时的Wing翼"
+    },
+    "pubdate": 1797391800,
+    "duration": 245
+  },
+  "likes": 87,
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/302b3f6f899d55cf0bf114f01fdec47879ba53f1.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-16T04:41:33.659Z",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 243753,
+    "sha256": "b73a53b0628be736406dea40efa5b5a07d70c5cb352e30d47fa126928846e284"
+  },
+  "scope": "The official Bilibili view API identifies the uploader and original cover, and provides a dated cumulative like count.",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "临时的Wing翼",
+      "url": "https://space.bilibili.com/15312"
+    },
+    {
+      "role": "original-song",
+      "title": "【Days乐团】今生如梦（三月雨系列）-洛天依",
+      "url": "https://www.bilibili.com/video/BV1Lx411c7Eb/"
+    },
+    {
+      "role": "creator-related-song",
+      "title": "临时的Wing翼 ·《在？》",
+      "url": "https://www.bilibili.com/video/BV1oKy6ziEMX/"
+    }
+  ]
+}

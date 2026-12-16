@@ -1,0 +1,44 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "bvid": "BV1L2CRzkEEf",
+  "url": "https://www.bilibili.com/video/BV1L2CRzkEEf/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1L2CRzkEEf",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-16T04:41:34.313Z",
+  "sourceSha256": "2fe671ae8d03af09af8ead3c8d4b878736c0bf0a4c163f839d656c07e4ba3c8a",
+  "descriptionSha256": "13cf697acc85f6f10a0c2e77c09f9d7e452feada1809ded3be140512c3210a5c",
+  "metadata": {
+    "bvid": "BV1L2CRzkEEf",
+    "title": "“Token 越多，责任越大。”",
+    "owner": {
+      "mid": 174819243,
+      "name": "本栖motusu"
+    },
+    "pubdate": 1797244853,
+    "duration": 39
+  },
+  "likes": 86,
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/25891fb49645c52a3ba80a56df56615d4ac73989.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-16T04:41:34.861Z",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 317706,
+    "sha256": "070b74e3d39a71c7306d92aead6a2a9944ac498996b461dbf353ed22d4c7cb7c"
+  },
+  "scope": "The official Bilibili view API identifies the uploader and original cover, and provides a dated cumulative like count.",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "本栖motusu",
+      "url": "https://space.bilibili.com/174819243"
+    },
+    {
+      "role": "uploader-credited-video",
+      "title": "bro以为自己拥有超能力后vs实际上的bro",
+      "url": "https://www.bilibili.com/video/BV1eoGK6rE1j/"
+    }
+  ]
+}
