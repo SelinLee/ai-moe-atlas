@@ -1,0 +1,211 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "observedAt": "2026-12-16T06:18:09.916Z",
+  "scope": "Matched the pinned projects’ published design credits with already reviewed character artwork. The atlas displays the original reference art with its artist credit and character source page.",
+  "references": [
+    {
+      "target": "persona-deepseek-linsport-coding",
+      "publication": "https://github.com/linsport/dsh-whale-persona/blob/431f34ab9410b467e3e44ce52c659c0130ca72e9/%E4%BA%BA%E8%AE%BE%E5%8E%9F%E6%96%87.md",
+      "character": "shangshan-whale",
+      "relationRole": "original-character",
+      "resourceEvidence": {
+        "path": "content/research/2026-11-25/persona-deepseek-linsport-coding.json",
+        "sha256": "b15bc4fbdfb91047e617583cb3ec67de606cf64eea261a879c7eeb571424e4f8",
+        "kind": "browser-metadata-extract"
+      },
+      "attributionDocument": {
+        "path": "LICENSE",
+        "url": "https://github.com/linsport/dsh-whale-persona/blob/431f34ab9410b467e3e44ce52c659c0130ca72e9/LICENSE",
+        "rawUrl": "https://raw.githubusercontent.com/linsport/dsh-whale-persona/431f34ab9410b467e3e44ce52c659c0130ca72e9/LICENSE",
+        "sourceSha256": "900af425b7b22539550beb60f69ea3f58dc7aad6bd8d852d4a6da1c7928c47b3",
+        "gitBlobSha": "7447b4fa10962e82c8dcb7fde2a994a5d0010516",
+        "bytes": 2517,
+        "commit": "431f34ab9410b467e3e44ce52c659c0130ca72e9",
+        "accessedAt": "2026-11-25T09:47:20.164Z",
+        "httpStatus": 200,
+        "observedAt": "2026-12-16T06:18:09.897Z",
+        "line": 33
+      },
+      "artwork": {
+        "url": "https://www.bilibili.com/opus/1231977657712771073",
+        "license": "CC-BY-NC-SA-4.0",
+        "preview": "collected/shangshan-whale/portrait/preview.webp",
+        "originalUrl": "https://i0.hdslb.com/bfs/new_dyn/3c682551e90b44b1a02c01ed337b22884456176.png",
+        "originalSha256": "527b8911e690686424415991ffeb2f9e979b5f2b87b4c56640599ec9928d9940",
+        "previewSha256": "7f9124384487df022648150f186859dd3a467c8188d4e99727bb543b088d49b6",
+        "httpStatus": 200,
+        "observedAt": "2026-12-16T06:18:14.311Z"
+      }
+    },
+    {
+      "target": "persona-deepseek-linsport-teaching",
+      "publication": "https://github.com/linsport/dsh-whale-persona/blob/431f34ab9410b467e3e44ce52c659c0130ca72e9/%E4%BA%BA%E8%AE%BE%E5%8E%9F%E6%96%87-%E6%95%99%E5%B8%88%E7%89%88.md",
+      "character": "shangshan-whale",
+      "relationRole": "original-character",
+      "resourceEvidence": {
+        "path": "content/research/2026-11-25/persona-deepseek-linsport-teaching.json",
+        "sha256": "5c2d8e0d8ac880880f3502368160fbe96f787b328fd38f488115e2e1d1374b3a",
+        "kind": "browser-metadata-extract"
+      },
+      "attributionDocument": {
+        "path": "LICENSE",
+        "url": "https://github.com/linsport/dsh-whale-persona/blob/431f34ab9410b467e3e44ce52c659c0130ca72e9/LICENSE",
+        "rawUrl": "https://raw.githubusercontent.com/linsport/dsh-whale-persona/431f34ab9410b467e3e44ce52c659c0130ca72e9/LICENSE",
+        "sourceSha256": "900af425b7b22539550beb60f69ea3f58dc7aad6bd8d852d4a6da1c7928c47b3",
+        "gitBlobSha": "7447b4fa10962e82c8dcb7fde2a994a5d0010516",
+        "bytes": 2517,
+        "commit": "431f34ab9410b467e3e44ce52c659c0130ca72e9",
+        "accessedAt": "2026-11-25T09:47:20.164Z",
+        "httpStatus": 200,
+        "observedAt": "2026-12-16T06:18:09.897Z",
+        "line": 33
+      },
+      "artwork": {
+        "url": "https://www.bilibili.com/opus/1231977657712771073",
+        "license": "CC-BY-NC-SA-4.0",
+        "preview": "collected/shangshan-whale/portrait/preview.webp",
+        "originalUrl": "https://i0.hdslb.com/bfs/new_dyn/3c682551e90b44b1a02c01ed337b22884456176.png",
+        "originalSha256": "527b8911e690686424415991ffeb2f9e979b5f2b87b4c56640599ec9928d9940",
+        "previewSha256": "7f9124384487df022648150f186859dd3a467c8188d4e99727bb543b088d49b6",
+        "httpStatus": 200,
+        "observedAt": "2026-12-16T06:18:14.311Z"
+      }
+    },
+    {
+      "target": "persona-deepseek-fanpack",
+      "publication": "https://github.com/xxnb0/deepseek-chan-fanpack/blob/ab55439a67e66424f4e1117c8951c2b0052360b0/prompts/system.md",
+      "character": "shangshan-whale",
+      "relationRole": "upstream-design",
+      "resourceEvidence": {
+        "path": "content/research/2026-11-25/persona-deepseek-fanpack.json",
+        "sha256": "63ada2c0215ab388e706e9e277c65bb2a435b64ecacf260b1ba396abd70efad3",
+        "kind": "browser-metadata-extract"
+      },
+      "attributionDocument": {
+        "path": "NOTICE.md",
+        "url": "https://github.com/xxnb0/deepseek-chan-fanpack/blob/ab55439a67e66424f4e1117c8951c2b0052360b0/NOTICE.md",
+        "rawUrl": "https://raw.githubusercontent.com/xxnb0/deepseek-chan-fanpack/ab55439a67e66424f4e1117c8951c2b0052360b0/NOTICE.md",
+        "sourceSha256": "cdef663b4a3493ad81bc257e54ce6d500e73adeb964ca58345062c12b539ae2e",
+        "gitBlobSha": "5b41d8455ca2f6f5c9990cf0cb519abf505e6c33",
+        "bytes": 908,
+        "commit": "ab55439a67e66424f4e1117c8951c2b0052360b0",
+        "accessedAt": "2026-11-25T09:12:01.435Z",
+        "httpStatus": 200,
+        "observedAt": "2026-12-16T06:18:09.899Z",
+        "line": 5
+      },
+      "artwork": {
+        "url": "https://www.bilibili.com/opus/1231977657712771073",
+        "license": "CC-BY-NC-SA-4.0",
+        "preview": "collected/shangshan-whale/portrait/preview.webp",
+        "originalUrl": "https://i0.hdslb.com/bfs/new_dyn/3c682551e90b44b1a02c01ed337b22884456176.png",
+        "originalSha256": "527b8911e690686424415991ffeb2f9e979b5f2b87b4c56640599ec9928d9940",
+        "previewSha256": "7f9124384487df022648150f186859dd3a467c8188d4e99727bb543b088d49b6",
+        "httpStatus": 200,
+        "observedAt": "2026-12-16T06:18:14.311Z"
+      }
+    },
+    {
+      "target": "zcode-persona-modes-gijinka",
+      "publication": "https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/README.md",
+      "character": "zipzippipe-glm",
+      "relationRole": "creator-artwork",
+      "resourceEvidence": {
+        "path": "content/research/2026-12-16/zcode-persona-modes-browseable-character-files.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "1cfffd357d2ff290a19c00c8dd5450563993ccb3310390f808f84df6d6c83f8a"
+      },
+      "attributionDocument": {
+        "path": "persona-modes/assets/glm-image-prompt.md",
+        "commit": "084fce319f06847b2e62a118ba1906604bc8821c",
+        "url": "https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/assets/glm-image-prompt.md",
+        "rawUrl": "https://raw.githubusercontent.com/tzzzzzzzx/zcode-persona-modes/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/assets/glm-image-prompt.md",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-16T04:04:37.220Z",
+        "bytes": 2071,
+        "gitBlobSha": "98480140b3d5fd6daad0168bfd092b8931e7ebe4",
+        "sourceSha256": "9ce5b5c98f2e1ce73810103d5ae4760262d65de2196183bd7d215216aa2dd96a",
+        "observedAt": "2026-12-16T06:18:09.851Z",
+        "line": 3
+      },
+      "artwork": {
+        "url": "https://www.pixiv.net/artworks/148186519",
+        "license": "LicenseRef-ZipZipPipe-NC",
+        "preview": "collected/zipzippipe-glm/portrait/preview.webp",
+        "originalUrl": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p6.jpg",
+        "originalSha256": "b15ddcb0cc9308087182da75e65e77b3ed14b8d20278b36f76e4712d2df965b8",
+        "previewSha256": "1cd3f36303bdd2ca02b2c76c70dbf2bddb3ba1fcd43c1a2a30129cde009eab98",
+        "httpStatus": 200,
+        "observedAt": "2026-12-16T06:18:14.648Z"
+      }
+    },
+    {
+      "target": "persona-glm-zcode",
+      "publication": "https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md",
+      "character": "zipzippipe-glm",
+      "relationRole": "credited-design-series",
+      "resourceEvidence": {
+        "path": "content/research/2026-11-25/persona-glm-zcode.json",
+        "sha256": "f19020035c88db656486caedadc3bc9d658aae561f49fe1b20afb865a974bc00",
+        "kind": "browser-metadata-extract"
+      },
+      "attributionDocument": {
+        "path": "persona-modes/assets/glm-image-prompt.md",
+        "commit": "084fce319f06847b2e62a118ba1906604bc8821c",
+        "url": "https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/assets/glm-image-prompt.md",
+        "rawUrl": "https://raw.githubusercontent.com/tzzzzzzzx/zcode-persona-modes/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/assets/glm-image-prompt.md",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-16T04:04:37.220Z",
+        "bytes": 2071,
+        "gitBlobSha": "98480140b3d5fd6daad0168bfd092b8931e7ebe4",
+        "sourceSha256": "9ce5b5c98f2e1ce73810103d5ae4760262d65de2196183bd7d215216aa2dd96a",
+        "observedAt": "2026-12-16T06:18:09.851Z",
+        "line": 3
+      },
+      "artwork": {
+        "url": "https://www.pixiv.net/artworks/148186519",
+        "license": "LicenseRef-ZipZipPipe-NC",
+        "preview": "collected/zipzippipe-glm/portrait/preview.webp",
+        "originalUrl": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p6.jpg",
+        "originalSha256": "b15ddcb0cc9308087182da75e65e77b3ed14b8d20278b36f76e4712d2df965b8",
+        "previewSha256": "1cd3f36303bdd2ca02b2c76c70dbf2bddb3ba1fcd43c1a2a30129cde009eab98",
+        "httpStatus": 200,
+        "observedAt": "2026-12-16T06:18:14.648Z"
+      }
+    },
+    {
+      "target": "persona-gemini-zcode",
+      "publication": "https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/gemini_chan.md",
+      "character": "zipzippipe-gemini",
+      "relationRole": "credited-design-series",
+      "resourceEvidence": {
+        "path": "content/research/2026-11-25/persona-gemini-zcode.json",
+        "sha256": "08134513b35135a0755a86c76018148565eac9c3833b8c4bf7f10dfad0337e93",
+        "kind": "browser-metadata-extract"
+      },
+      "attributionDocument": {
+        "path": "persona-modes/modes/gemini_chan.md",
+        "url": "https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/gemini_chan.md",
+        "rawUrl": "https://raw.githubusercontent.com/tzzzzzzzx/zcode-persona-modes/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/gemini_chan.md",
+        "sourceSha256": "c794d523bbc221bb71fab081624ff6fb57748ba9b8a040899b49ec8b6f4dfebb",
+        "gitBlobSha": "473d41d57e67c3cf18d72d098cbc0041f84e6052",
+        "bytes": 4782,
+        "commit": "084fce319f06847b2e62a118ba1906604bc8821c",
+        "accessedAt": "2026-11-25T09:12:03.470Z",
+        "httpStatus": 200,
+        "observedAt": "2026-12-16T06:18:09.869Z",
+        "line": 14
+      },
+      "artwork": {
+        "url": "https://www.pixiv.net/artworks/148186519",
+        "license": "LicenseRef-ZipZipPipe-NC",
+        "preview": "collected/zipzippipe-gemini/portrait/preview.webp",
+        "originalUrl": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p4.jpg",
+        "originalSha256": "1353cf80c62b1841f0b59671a693aef945a297c586c9ad32f1a36efc5e3e15ab",
+        "previewSha256": "9219fc38ae3a6dee2b2db068bfa6b5d94c924ff0f9e532f1f1e7f05e23a8a4cc",
+        "httpStatus": 200,
+        "observedAt": "2026-12-16T06:18:15.787Z"
+      }
+    }
+  ]
+}

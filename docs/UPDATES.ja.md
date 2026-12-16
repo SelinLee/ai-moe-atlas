@@ -164,6 +164,8 @@ Tokentaker キャラクター設定 · [DeepSeek](https://selinlee.github.io/ai-
 
 ### 💬 キャラクター性格プロンプト
 
+既存のプロンプトとインタラクティブ作品の計6件に出典画像を追加しました。linsport のコーディング版と教師版、xxnb0 の作業パートナー版には上善无形の「溟月」を掲載。ZCode のプロジェクトと GLM カードには ZipZipPipe の狐娘、Gemini カードには同じ作者の猫娘の立ち絵を掲載しました。 [出典と画像の照合](../content/research/2026-12-16/zcode-and-whale-persona-artwork-references.json) · [プロンプト一覧](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=personas)
+
 冬冰シリーズのデスクトップペット用プロンプト7件に、各キャラクターの観察に使われた原動画のリンクを追加しました。leto0309 の固定版観察索引を照合し、DeepSeek、Claude、GLM の3件には該当キャラクターが写る元投稿のカバーも追加しました。 [7件のプロンプト](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=personas&q=leto0309) · [場面の出典とカバー画像のハッシュ](../content/research/2026-12-16/leto-winter-ice-persona-episode-links.json)
 
 冬冰『5人の AI が Minecraft で遊ぶ』をもとにしたペット用プロンプト7点を追加。対象は DeepSeek、Claude、GPT、Gemini、Qwen、GLM、豆包。冬冰の原動画一覧、leto0309 の翻案クレジット、各ファイルのハッシュを記録。 [プロンプト7点](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=personas&q=leto0309) · [確認記録](../content/research/2026-12-15/persona-leto-winter-ice-deepseek.json)
@@ -561,6 +563,8 @@ Claude の短編やインタラクティブ動画、カバーを含む27件を�
 <a id="desktop-pets"></a>
 
 ### 🐾 ペット・インタラクティブ作品
+
+wrh-byte のクジラ娘 HUD v1.4.0 を収録。作者が指定したプラグインアイコンと透過立ち絵を固定版ファイルと照合し、配布パッケージのハッシュを確認しました。コードとキャラクター画像の利用条件をそれぞれ掲載しました。 [クジラ娘 HUD](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#wrh-byte-whale-girl-hud) · [配布パッケージの確認](../content/research/2026-12-16/wrh-byte-whale-girl-hud.json)
 
 Reverie の Cursor Pet を収録し、6状態の作者画像とメニュー画面を掲載。既存の POLARIS Codex Pet に9状態のテンプレートを追加し、ZCode の項目に GLM・Gemini のキャラクターカードと考証を追加しました。 [Cursor Pet](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#reverie-cursor-pet) · [ZCode キャラクターカード](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#zcode-persona-modes-gijinka)
 

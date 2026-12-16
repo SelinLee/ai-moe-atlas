@@ -1,0 +1,117 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://github.com/wrh-byte/Whale-girl-hud/blob/fd79692f9c7de25fd8f5541063688008ce469b91/README.md",
+  "publisher": "wrh-byte",
+  "repository": "wrh-byte/Whale-girl-hud",
+  "commit": "fd79692f9c7de25fd8f5541063688008ce469b91",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-16T06:21:22.468Z",
+  "projectVersion": "1.4.0",
+  "scope": "Verified the maintainer’s pinned documentation and package exports. The public release tarball matches GitHub’s SHA-256, and its icon, pet artwork and package manifest match the pinned Git files. The source license separates the software and artwork.",
+  "files": [
+    {
+      "url": "https://raw.githubusercontent.com/wrh-byte/Whale-girl-hud/fd79692f9c7de25fd8f5541063688008ce469b91/README.md",
+      "path": "README.md",
+      "commit": "fd79692f9c7de25fd8f5541063688008ce469b91",
+      "gitBlobSha": "82607b41d1b617e2c1600139225d4fa9b0662ba7",
+      "sourceSha256": "7892b6ce809a2dcaac09f034447f035e16a7d0ea3794f843db5cbde53706f3b7",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-16T06:21:22.468Z",
+      "bytes": 3429
+    },
+    {
+      "url": "https://raw.githubusercontent.com/wrh-byte/Whale-girl-hud/fd79692f9c7de25fd8f5541063688008ce469b91/LICENSE",
+      "path": "LICENSE",
+      "commit": "fd79692f9c7de25fd8f5541063688008ce469b91",
+      "gitBlobSha": "8bffbcf8f1ae15cb5ce34d611b892c9501715842",
+      "sourceSha256": "43285e36985413f689e0ee4e10acac97c47a65db1807f18f7f3f46275fea7782",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-16T06:21:22.965Z",
+      "bytes": 1526
+    },
+    {
+      "url": "https://raw.githubusercontent.com/wrh-byte/Whale-girl-hud/fd79692f9c7de25fd8f5541063688008ce469b91/package.json",
+      "path": "package.json",
+      "commit": "fd79692f9c7de25fd8f5541063688008ce469b91",
+      "gitBlobSha": "503e80da2f343875ec4f19fe4b2f55ba62a691ac",
+      "sourceSha256": "859370ef60bf65238c0b2b28680f0b4a3ff040994b32d9128fbee1805ce45ec5",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-16T06:21:23.150Z",
+      "bytes": 1258
+    },
+    {
+      "url": "https://raw.githubusercontent.com/wrh-byte/Whale-girl-hud/fd79692f9c7de25fd8f5541063688008ce469b91/assets/icon.png",
+      "path": "assets/icon.png",
+      "commit": "fd79692f9c7de25fd8f5541063688008ce469b91",
+      "gitBlobSha": "7f99d906b3dab8adb11f905eab91cbfaa69ef74a",
+      "sourceSha256": "e5d950c5940755354b55483acd3bb18cacd140d3969bb60a03538a60a09b10a7",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-16T06:21:23.294Z",
+      "bytes": 30500,
+      "width": 120,
+      "height": 120
+    },
+    {
+      "url": "https://raw.githubusercontent.com/wrh-byte/Whale-girl-hud/fd79692f9c7de25fd8f5541063688008ce469b91/assets/pet.webp",
+      "path": "assets/pet.webp",
+      "commit": "fd79692f9c7de25fd8f5541063688008ce469b91",
+      "gitBlobSha": "1a16ecd1432f78b39a80c1dded0831114514e7c6",
+      "sourceSha256": "3dbf6361b8ba1dddf82f189c8fe28535d3ad4d778f9c7c87f1e87416b936cb82",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-16T06:21:23.464Z",
+      "bytes": 48202,
+      "width": 300,
+      "height": 540
+    }
+  ],
+  "release": {
+    "url": "https://github.com/wrh-byte/Whale-girl-hud/releases/tag/whale-girl-hud-v1.4.0",
+    "tag": "whale-girl-hud-v1.4.0",
+    "publishedAt": "2026-10-30T07:17:02Z",
+    "assets": [
+      {
+        "name": "whale-girl-hud-1.4.0.tgz",
+        "url": "https://github.com/wrh-byte/Whale-girl-hud/releases/download/whale-girl-hud-v1.4.0/whale-girl-hud-1.4.0.tgz",
+        "size": 139069,
+        "digest": "sha256:1f5c1c103a310403d92e456153bf09232073e8e8b9a510c2dd683e23d5c5dc0e"
+      }
+    ],
+    "commit": "fd79692f9c7de25fd8f5541063688008ce469b91",
+    "download": {
+      "name": "whale-girl-hud-1.4.0.tgz",
+      "url": "https://github.com/wrh-byte/Whale-girl-hud/releases/download/whale-girl-hud-v1.4.0/whale-girl-hud-1.4.0.tgz",
+      "size": 139069,
+      "digest": "sha256:1f5c1c103a310403d92e456153bf09232073e8e8b9a510c2dd683e23d5c5dc0e",
+      "inspectedAt": "2026-12-16T06:22:02.844Z",
+      "httpStatus": 200
+    },
+    "members": [
+      {
+        "path": "package/assets/icon.png",
+        "sha256": "e5d950c5940755354b55483acd3bb18cacd140d3969bb60a03538a60a09b10a7",
+        "bytes": 30500
+      },
+      {
+        "path": "package/assets/pet.webp",
+        "sha256": "3dbf6361b8ba1dddf82f189c8fe28535d3ad4d778f9c7c87f1e87416b936cb82",
+        "bytes": 48202
+      },
+      {
+        "path": "package/package.json",
+        "sha256": "859370ef60bf65238c0b2b28680f0b4a3ff040994b32d9128fbee1805ce45ec5",
+        "bytes": 1258
+      }
+    ]
+  },
+  "credits": {
+    "originalCharacter": {
+      "creator": "上善无形",
+      "character": "溟月",
+      "url": "https://www.bilibili.com/opus/1231977657712771073"
+    },
+    "derivativeDesigner": "ZipZipPipe",
+    "softwareLicense": "MIT",
+    "artworkLicense": "CC BY-NC-SA 4.0",
+    "licenseUrl": "https://github.com/wrh-byte/Whale-girl-hud/blob/fd79692f9c7de25fd8f5541063688008ce469b91/LICENSE"
+  }
+}

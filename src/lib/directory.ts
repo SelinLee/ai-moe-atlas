@@ -41,9 +41,9 @@ const portraits = new Map(characters.filter(c => c.preview && canUse(c.id, 'feat
 const projectImages = new Map(categoryArtwork.assets.map(a => [a.target, a]));
 const videoCovers = new Map(douyinCovers.covers.map(cover => [cover.publication, cover.preview.path]));
 const artworkById = new Map(categoryArtwork.assets.map(a => [a.id, a]));
-const linkedPortraits = new Map<string, string>();
+const linkedPortraits = new Map<string, { id: string; reference: boolean }>();
 for (const link of categoryArtwork.linkedCovers) {
-  if (link.character) linkedPortraits.set(link.target, link.character);
+  if (link.character) linkedPortraits.set(link.target, { id: link.character, reference: Boolean(link.referenceEvidence) });
   const asset = link.asset && artworkById.get(link.asset);
   if (asset) projectImages.set(link.target, asset);
 }
@@ -84,8 +84,8 @@ export function resourceCover(resource: {id: string; url: string}, lang: Locale)
     credit: `${artwork.preview.kind === 'frame' ? n.spriteFrame : n.projectArt} · ${artwork.credit}`,
     source: artwork.terms,
   };
-  const character = linkedPortraits.get(resource.id);
-  return character ? portrait(character, n.productionArt, lang) : portrait(exactPortrait(resource.url), n.artCredit, lang);
+  const linked = linkedPortraits.get(resource.id);
+  return linked ? portrait(linked.id, linked.reference ? n.sourceArtwork : n.productionArt, lang) : portrait(exactPortrait(resource.url), n.artCredit, lang);
 }
 
 export function directoryIndex(lang: Locale) {

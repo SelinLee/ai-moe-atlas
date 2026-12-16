@@ -1,0 +1,42 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "publication": "https://github.com/wrh-byte/Whale-girl-hud/blob/fd79692f9c7de25fd8f5541063688008ce469b91/README.md",
+  "earlierEvidence": {
+    "path": "content/research/2026-12-16/wrh-byte-whale-girl-hud.json",
+    "sha256": "162a429e0aca70e9948169ef280105f27e423de08561840a18e8b8d2c7bf67c1",
+    "kind": "browser-metadata-extract"
+  },
+  "document": {
+    "path": "package.json",
+    "url": "https://github.com/wrh-byte/Whale-girl-hud/blob/fd79692f9c7de25fd8f5541063688008ce469b91/package.json",
+    "rawUrl": "https://raw.githubusercontent.com/wrh-byte/Whale-girl-hud/fd79692f9c7de25fd8f5541063688008ce469b91/package.json",
+    "gitBlob": "503e80da2f343875ec4f19fe4b2f55ba62a691ac",
+    "sha256": "859370ef60bf65238c0b2b28680f0b4a3ff040994b32d9128fbee1805ce45ec5",
+    "httpStatus": 200
+  },
+  "declaration": {
+    "field": "exports./icon",
+    "value": "./assets/icon.png"
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/wrh-byte/Whale-girl-hud/fd79692f9c7de25fd8f5541063688008ce469b91/assets/icon.png",
+    "path": "assets/icon.png",
+    "commit": "fd79692f9c7de25fd8f5541063688008ce469b91",
+    "gitBlobSha": "7f99d906b3dab8adb11f905eab91cbfaa69ef74a",
+    "sourceSha256": "e5d950c5940755354b55483acd3bb18cacd140d3969bb60a03538a60a09b10a7",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-16T06:21:23.294Z",
+    "bytes": 30500,
+    "width": 120,
+    "height": 120
+  },
+  "release": {
+    "url": "https://github.com/wrh-byte/Whale-girl-hud/releases/tag/whale-girl-hud-v1.4.0",
+    "member": {
+      "path": "package/assets/icon.png",
+      "sha256": "e5d950c5940755354b55483acd3bb18cacd140d3969bb60a03538a60a09b10a7",
+      "bytes": 30500
+    }
+  }
+}

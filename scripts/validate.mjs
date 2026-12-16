@@ -1898,12 +1898,26 @@ for (const link of categoryArtwork.linkedCovers) {
   const record=resources.records.find(r=>r.id===link.target);
   const character=chars.find(c=>c.id===link.character);
   const asset=coverAssets.get(link.asset);
+  const review=reviews.find(r=>r.characterId===character?.id);
   const matchesArtwork=asset && link.evidence.startsWith(asset.source.url.split('/blob/')[0]+'/blob/'+asset.source.commit+'/');
   const matchesPortrait=character?.preview && [character.source,character.originalPublication].includes(link.evidence) &&
-    reviews.find(r=>r.characterId===character.id)?.uses.featured.decision==='allowed';
+    review?.uses.featured.decision==='allowed';
   if (!record || coverTargets.has(link.target) || Boolean(link.asset) === Boolean(link.character) ||
       ![record.url,...record.relations.map(r=>r.url)].includes(link.evidence) || !(matchesArtwork || matchesPortrait)) {
     throw new Error(`Missing or ambiguous artwork evidence for ${link.target}`);
+  }
+  if (link.referenceEvidence) {
+    const proof=await readEvidence(link.referenceEvidence,resourceRoot);
+    const reference=proof.references?.find(row=>row.target===record.id);
+    if (!matchesPortrait || proof.method!=='isolated-headless-google-chrome' ||
+        reference?.character!==character.id || reference.publication!==record.url ||
+        reference.resourceEvidence?.path!==record.evidence.path || reference.resourceEvidence.sha256!==record.evidence.sha256 ||
+        !record.relations.some(relation=>relation.url===link.evidence && relation.role===reference.relationRole) ||
+        reference.artwork?.url!==link.evidence || reference.artwork.preview!==character.preview ||
+        !review.artworks.some(original=>original.sha256===reference.artwork.originalSha256) ||
+        sha256(await readFile(`public/${character.preview}`))!==reference.artwork.previewSha256) {
+      throw new Error(`Artwork reference differs from the reviewed source: ${link.target}`);
+    }
   }
   coverTargets.add(link.target);
 }

@@ -164,6 +164,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 
 ### 💬 角色性格提示词
 
+六条现有提示词和交互项目条目补上出处配图。linsport 的编码版、教学版及 xxnb0 的工作搭档版关联上善无形的《溟月》。ZCode 项目和 GLM 卡关联 ZipZipPipe 的狐娘立绘，Gemini 卡关联同一作者的猫娘立绘。 [出处与图件核验](../content/research/2026-12-16/zcode-and-whale-persona-artwork-references.json) · [提示词目录](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=personas)
+
 冬冰系列的七份桌宠提示词都接入对应原片。按 leto0309 固定版观察索引核对集数和角色片段，为 DeepSeek、Claude 和 GLM 补上画到对应角色的原投稿封面。 [七份提示词](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=personas&q=leto0309) · [片段出处和封面哈希](../content/research/2026-12-16/leto-winter-ice-persona-episode-links.json)
 
 为已收录的冬冰《五个 AI 玩我的世界》来源新增 7 份桌宠性格提示词入口，覆盖 DeepSeek、Claude、GPT、Gemini、千问、GLM 和豆包。保留冬冰原视频索引、leto0309 的改编署名与每份文字的原件哈希。 [7 份提示词](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=personas&q=leto0309) · [核验记录](../content/research/2026-12-15/persona-leto-winter-ice-deepseek.json)
@@ -561,6 +563,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 <a id="desktop-pets"></a>
 
 ### 🐾 桌宠与交互项目
+
+收录 wrh-byte 的小鲸鱼娘 HUD v1.4.0。核对了作者声明的插件图标、透明底立绘和发行包哈希，并记录 MIT 代码与角色美术的逐项条件。 [小鲸鱼娘 HUD](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#wrh-byte-whale-girl-hud) · [发行包核验](../content/research/2026-12-16/wrh-byte-whale-girl-hud.json)
 
 收录 Reverie 的 Cursor Pet，附作者公开的六状态预览及菜单截图。为已有的 POLARIS Codex Pet 补上九状态模板，为 ZCode 角色卡补齐 GLM、Gemini 两份提示词和设定考据入口。 [Cursor Pet](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#reverie-cursor-pet) · [ZCode 角色卡](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#zcode-persona-modes-gijinka)
 

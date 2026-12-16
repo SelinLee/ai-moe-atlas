@@ -1229,6 +1229,66 @@
       "target": "bv1nfag6xehq",
       "character": "school-op-copilot",
       "evidence": "https://github.com/lshhhhhhh/ai-school-op/blob/379e83eebe0f5c34eefa81ca4ef8203c1c54ae64/cast/README.md"
+    },
+    {
+      "target": "persona-deepseek-linsport-coding",
+      "character": "shangshan-whale",
+      "evidence": "https://www.bilibili.com/opus/1231977657712771073",
+      "referenceEvidence": {
+        "path": "content/research/2026-12-16/zcode-and-whale-persona-artwork-references.json",
+        "sha256": "ed69f1037394187fc5e583328f02d07e5cf38f76c3e7c363677751bc9dfa69e9",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "target": "persona-deepseek-linsport-teaching",
+      "character": "shangshan-whale",
+      "evidence": "https://www.bilibili.com/opus/1231977657712771073",
+      "referenceEvidence": {
+        "path": "content/research/2026-12-16/zcode-and-whale-persona-artwork-references.json",
+        "sha256": "ed69f1037394187fc5e583328f02d07e5cf38f76c3e7c363677751bc9dfa69e9",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "target": "persona-deepseek-fanpack",
+      "character": "shangshan-whale",
+      "evidence": "https://www.bilibili.com/opus/1231977657712771073",
+      "referenceEvidence": {
+        "path": "content/research/2026-12-16/zcode-and-whale-persona-artwork-references.json",
+        "sha256": "ed69f1037394187fc5e583328f02d07e5cf38f76c3e7c363677751bc9dfa69e9",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "target": "zcode-persona-modes-gijinka",
+      "character": "zipzippipe-glm",
+      "evidence": "https://www.pixiv.net/artworks/148186519",
+      "referenceEvidence": {
+        "path": "content/research/2026-12-16/zcode-and-whale-persona-artwork-references.json",
+        "sha256": "ed69f1037394187fc5e583328f02d07e5cf38f76c3e7c363677751bc9dfa69e9",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "target": "persona-glm-zcode",
+      "character": "zipzippipe-glm",
+      "evidence": "https://www.pixiv.net/artworks/148186519",
+      "referenceEvidence": {
+        "path": "content/research/2026-12-16/zcode-and-whale-persona-artwork-references.json",
+        "sha256": "ed69f1037394187fc5e583328f02d07e5cf38f76c3e7c363677751bc9dfa69e9",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "target": "persona-gemini-zcode",
+      "character": "zipzippipe-gemini",
+      "evidence": "https://www.pixiv.net/artworks/148186519",
+      "referenceEvidence": {
+        "path": "content/research/2026-12-16/zcode-and-whale-persona-artwork-references.json",
+        "sha256": "ed69f1037394187fc5e583328f02d07e5cf38f76c3e7c363677751bc9dfa69e9",
+        "kind": "browser-metadata-extract"
+      }
     }
   ]
 }

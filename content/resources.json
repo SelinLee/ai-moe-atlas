@@ -229302,6 +229302,72 @@
           "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/c308da301d0aa9a8eb804718b863b3ad2ab1a2bb/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/qwen/03_%E6%97%A7%E7%89%8827B%E4%B8%8E%E6%97%A7%E5%9B%9B%E6%A1%A3%E5%AF%B9%E6%AF%94%E5%BD%92%E6%A1%A3_1216/%E9%A2%84%E8%A7%88_Qwen%E5%9B%9B%E6%A1%A3%E5%B9%B6%E6%8E%92%E5%AF%B9%E6%AF%94_%E6%97%A7%E7%89%881125.png"
         }
       ]
+    },
+    {
+      "id": "wrh-byte-whale-girl-hud",
+      "category": "interactive",
+      "publisher": "wrh-byte",
+      "url": "https://github.com/wrh-byte/Whale-girl-hud/blob/fd79692f9c7de25fd8f5541063688008ce469b91/README.md",
+      "sourceTitle": "Whale Girl HUD",
+      "title": {
+        "zh": "小鲸鱼娘 HUD · DSH 状态桌宠",
+        "en": "Whale Girl HUD · DSH Companion",
+        "ja": "クジラ娘 HUD · DSH のステータスペット"
+      },
+      "summary": {
+        "zh": "wrh-byte 为 DeepSeek Harness 发布的可拖动鲸鱼娘挂件。作者说明可点击查看会话状态及账号额度。v1.4.0 发行包内的插件图标和透明立绘与固定版仓库文件一致。",
+        "en": "wrh-byte’s draggable Whale Girl companion for DeepSeek Harness. The maintainer documents a status bubble for the current session and account credits. The v1.4.0 icon and transparent portrait match the pinned source files.",
+        "ja": "wrh-byte が公開した、DeepSeek Harness 向けのドラッグ可能なクジラ娘ペットです。作者の説明ではクリックでセッション状態とアカウント残高を確認できます。v1.4.0 のアイコンと透過立ち絵は固定版のファイルと一致します。"
+      },
+      "rights": {
+        "zh": "项目许可文件将 MIT 代码与 CC BY-NC-SA 4.0 角色美术分开。溟月原设署名上善无形，女仆版二创署名 ZipZipPipe。目录提供作者发布的图标链接。",
+        "en": "The project license lists MIT for software and CC BY-NC-SA 4.0 for character artwork. It credits 上善无形 for 溟月 and ZipZipPipe for the maid redesign. The atlas links the publisher’s icon.",
+        "ja": "プロジェクトの許諾文書ではコードは MIT、キャラクター画像は CC BY-NC-SA 4.0。溟月の原案は上善无形、メイド版は ZipZipPipe です。図鑑は作者公開のアイコンへリンクしています。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-16",
+      "publicationDate": "2026-10-30",
+      "publicationDateBasis": "github-release",
+      "evidence": {
+        "path": "content/research/2026-12-16/wrh-byte-whale-girl-hud.json",
+        "sha256": "162a429e0aca70e9948169ef280105f27e423de08561840a18e8b8d2c7bf67c1",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-16T06:21:22.468Z",
+        "httpStatus": 200,
+        "scope": "Verified the creator’s pinned documentation and compared three package members with the matching release and Git files."
+      },
+      "relations": [
+        {
+          "role": "creator-release",
+          "title": "wrh-byte · Whale Girl HUD v1.4.0",
+          "url": "https://github.com/wrh-byte/Whale-girl-hud/releases/tag/whale-girl-hud-v1.4.0"
+        },
+        {
+          "role": "project-artwork-declaration",
+          "title": "package.json · exports./icon",
+          "url": "https://github.com/wrh-byte/Whale-girl-hud/blob/fd79692f9c7de25fd8f5541063688008ce469b91/package.json"
+        },
+        {
+          "role": "project-license",
+          "title": "LICENSE · MIT / CC BY-NC-SA 4.0",
+          "url": "https://github.com/wrh-byte/Whale-girl-hud/blob/fd79692f9c7de25fd8f5541063688008ce469b91/LICENSE"
+        },
+        {
+          "role": "original-character",
+          "title": "上善无形 · 溟月",
+          "url": "https://www.bilibili.com/opus/1231977657712771073"
+        },
+        {
+          "role": "project-asset",
+          "title": "wrh-byte · pet.webp",
+          "url": "https://github.com/wrh-byte/Whale-girl-hud/blob/fd79692f9c7de25fd8f5541063688008ce469b91/assets/pet.webp"
+        }
+      ]
     }
   ],
   "interactiveStarEvidence": {

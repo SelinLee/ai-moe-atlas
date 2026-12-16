@@ -164,6 +164,8 @@ New creator-published character entries (source links only) · [Gemma · larcgpt
 
 ### 💬 Character personality prompts
 
+Added source artwork to six existing prompt and project entries. Linsport’s coding and teaching prompts and xxnb0’s work companion link to 上善无形’s 溟月. ZCode and its GLM card use ZipZipPipe’s fox-girl design as a reference, and the Gemini card links the same artist’s cat-girl design. [Source and image verification](../content/research/2026-12-16/zcode-and-whale-persona-artwork-references.json) · [Prompt directory](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=personas)
+
 All seven Winter Ice desktop pet prompts now link to an episode cited for that character. The episode links follow leto0309’s pinned observation index. The original upload covers for DeepSeek, Claude, and GLM show the corresponding characters. [Seven prompts](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=personas&q=leto0309) · [Episode sources and cover hashes](../content/research/2026-12-16/leto-winter-ice-persona-episode-links.json)
 
 Added seven desktop pet prompts derived from Winter Ice’s Five AIs Play Minecraft, covering DeepSeek, Claude, GPT, Gemini, Qwen, GLM, and Doubao. The entries link Winter Ice’s original video index, credit leto0309’s adaptations, and retain hashes for each text file. [Seven prompts](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=personas&q=leto0309) · [Evidence](../content/research/2026-12-15/persona-leto-winter-ice-deepseek.json)
@@ -561,6 +563,8 @@ Two serials expanded · [冬冰 · AI Relay Station Apartment (23 episodes)](htt
 <a id="desktop-pets"></a>
 
 ### 🐾 Pets & interactive projects
+
+Added wrh-byte’s Whale Girl HUD v1.4.0 with the publisher’s icon. The icon and transparent portrait were matched to the pinned Git files and the published package hash. Software and character artwork terms are linked separately. [Whale Girl HUD](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#wrh-byte-whale-girl-hud) · [Release verification](../content/research/2026-12-16/wrh-byte-whale-girl-hud.json)
 
 Added Reverie’s Cursor Pet with the author’s six-state preview and menu screenshot. The existing POLARIS Codex Pet entry links the nine-state templates, and ZCode Persona Modes now links its GLM and Gemini cards and research notes. [Cursor Pet](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#reverie-cursor-pet) · [ZCode Persona Modes](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#zcode-persona-modes-gijinka)
 

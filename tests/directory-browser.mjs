@@ -242,7 +242,7 @@ try {
       const id = row.href.split('/').at(-2);
       assert.ok(allowsUse(reviews,id,'featured'),id);
     }
-    assert.equal(index.find(row=>row.href.endsWith('#persona-glm-zcode')).image, undefined);
+    assert.equal(index.find(row=>row.href.endsWith('#persona-glm-deslop')).image, undefined);
     assert.equal(index.find(row=>row.href.endsWith('/songs/#humans-are-cats')).image, undefined);
     for (const {target,preview,terms} of covers.assets) {
       const row = index.find(row => row.href.endsWith('#'+target));
@@ -256,9 +256,14 @@ try {
       },row.image.src);
       assert.deepEqual(dimensions,[preview.width,preview.height],target);
     }
-    for (const {target,asset,character} of covers.linkedCovers) {
+    for (const {target,asset,character,referenceEvidence} of covers.linkedCovers) {
       const row = index.find(row => row.href.endsWith('#'+target));
       assert.ok(row?.image?.src.includes(asset ? '/category-previews/'+asset+'/' : '/collected/'+character+'/'),target);
+      if (referenceEvidence) {
+        const label = {zh:'出处配图',en:'Source artwork',ja:'出典の画像'}[lang];
+        assert.ok(row.image.credit.startsWith(label+' · '),target);
+        assert.ok(row.image.source.endsWith(`/characters/${character}/`),target);
+      }
     }
     assert.ok(index.find(row=>row.href.endsWith('#lukamaga-tamagent')).image.src.includes('/tamagent-byte/'));
     assert.ok(index.find(row=>row.href.endsWith('#pitter-gpt-reasoning-desktop-pet')).image.src.includes('/pitter-gpt-high/'));
