@@ -70697,21 +70697,21 @@
       "id": "qinv-gemini-flash-creator-submission",
       "category": "sources",
       "title": {
-        "zh": "Gemini Flash · 三张投稿图（标题与正文待澄清）",
-        "en": "Gemini Flash · Three Submitted Images (Title/Body Conflict)",
-        "ja": "Gemini Flash · 投稿画像3枚（題名と本文の相違）"
+        "zh": "Gemini Flash · GitHub 投稿三图",
+        "en": "Gemini Flash · Three GitHub submission images",
+        "ja": "Gemini Flash · GitHub 投稿画像3点"
       },
       "publisher": "我已经有杰米奈了",
       "url": "https://github.com/lmy414/ai-girl-stickers/issues/119",
       "summary": {
-        "zh": "作者提交了三张与 Pro 第118号不同的 PNG：浅发草帽立绘、玩偶图、双人插画。已逐张比对固定档案字节，不将其混入 Pro 素材包。",
-        "en": "Three PNGs distinct from Pro issue #118: a light-haired straw-hat portrait, plush illustration and two-character illustration. Each matched its pinned archive bytes; excluded from the Pro pack.",
-        "ja": "Pro 第118号とは異なる PNG 3枚（淡い髪と麦わら帽子の立ち絵・ぬいぐるみ・二人絵）。固定アーカイブとバイト照合し、Pro パックとは分離。"
+        "zh": "三张 PNG 与固定版档案逐件相符。现可对照作者另发的 Gemini Flash ver1.00 Pixiv 原帖。",
+        "en": "The three PNGs match the pinned archive. The catalog also links the artist’s separate Gemini Flash ver1.00 post on Pixiv.",
+        "ja": "PNG 3点を固定版アーカイブと照合済み。作者による Gemini Flash ver1.00 の Pixiv 投稿へもリンクしています。"
       },
       "rights": {
-        "zh": "第119号原帖标题写 Gemini Flash、正文却引用 Gemini Pro 的 Pixiv 原帖，虽有 CC BY-NC-SA 4.0 文字，具体适用图组待澄清。仅链接原投稿。",
-        "en": "Issue #119 is titled Gemini Flash but its body refers to the Gemini Pro Pixiv post. Although it contains CC BY-NC-SA 4.0 wording, its image-specific scope is unresolved; link only.",
-        "ja": "第119号の題名は Gemini Flash、本文は Gemini Pro の Pixiv 投稿を参照。CC BY-NC-SA 4.0 の記載はあるが、画像別の適用範囲は未確認。出典のみ。"
+        "zh": "投稿正文仍引用 Gemini Pro 的 Pixiv 地址。附件保留原帖入口，独立的 Flash 原帖按其自身声明核验。",
+        "en": "The submission still references the Gemini Pro Pixiv post. The attachments link to the submission. The separate Flash gallery follows its own terms.",
+        "ja": "投稿本文には Gemini Pro の Pixiv URL が残っています。添付画像は原投稿へ、Flash の作品集は個別の利用条件へ案内します。"
       },
       "evidence": {
         "path": "content/research/2026-11-25/qinv-gemini-flash-creator-submission.json",
@@ -70750,6 +70750,26 @@
           "role": "pinned-archive-image",
           "title": "Image 3",
           "url": "https://github.com/lmy414/ai-girl-stickers/blob/a63fc3d9536dfc46b7941d61b14efcdf8adddc20/dist/submissions/originals/gemini/bd0308d679ca0dd2.png"
+        },
+        {
+          "role": "artist-pixiv-edition",
+          "title": "Gemini Flash ver1.00",
+          "url": "https://www.pixiv.net/artworks/150323953"
+        },
+        {
+          "role": "receiving-archive-item",
+          "title": "蓝色大肥鱼 · 草帽立绘",
+          "url": "https://xn--pssy23gqgbz2d718b.com/works/gemini202610130004.html"
+        },
+        {
+          "role": "receiving-archive-item",
+          "title": "蓝色大肥鱼 · 草帽玩偶",
+          "url": "https://xn--pssy23gqgbz2d718b.com/works/gemini202610130005.html"
+        },
+        {
+          "role": "receiving-archive-item",
+          "title": "蓝色大肥鱼 · 双人插画",
+          "url": "https://xn--pssy23gqgbz2d718b.com/works/gemini202610130006.html"
         }
       ],
       "usage": "source-only",
@@ -225823,16 +225843,16 @@
       "id": "mk21-muse-miemie-chat-stickers",
       "category": "sources",
       "title": {
-        "zh": "咩咩（Meta Muse）· 9 张聊天表情",
-        "en": "Miemie (Meta Muse) · 9 Chat Stickers",
-        "ja": "咩咩（Meta Muse）· チャット用スタンプ9点"
+        "zh": "咩咩（Meta Muse）· 静态与动态表情",
+        "en": "Miemie (Meta Muse) · Still and Animated Stickers",
+        "ja": "咩咩（Meta Muse）· 静止・動くスタンプ"
       },
       "url": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/miemie-stickers-v1.png",
       "publisher": "MK-21 与咩咩 (Muse)",
       "summary": {
-        "zh": "从「哈哈哈」到「谢谢」的九宫格和 9 张 418 × 418 单图，逐张与作者九宫格原件核对。",
-        "en": "A nine-panel sheet and nine 418 × 418 files, from laughter to thanks. Each standalone sticker matches its tile pixel for pixel.",
-        "ja": "「哈哈哈」から「谢谢」までの9コマ一覧と各418 × 418の単体画像。単体画像は作者の一覧と画素単位で照合済み。"
+        "zh": "九宫格与九张 418 × 418 静态图已补入角色素材包。作者另发布九张同尺寸循环 GIF，条目提供逐张原件入口。",
+        "en": "The character pack now includes the sheet and nine 418 × 418 still stickers. The creator also published nine looping GIFs at the same size. Each has an original-file link.",
+        "ja": "9コマ一覧と418 × 418の静止スタンプ9点を素材パックに収録。作者が同じサイズで公開したループ GIF 9点は各原本にリンクしています。"
       },
       "rights": {
         "zh": "作者仓库的图片按 CC BY 4.0 发布。请署名「MK-21 与咩咩 (Muse)」，附原仓库和许可链接，并注明改动。",
@@ -225898,6 +225918,66 @@
           "role": "sticker-original",
           "title": "谢谢 · sticker-09-xiexie.png",
           "url": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/stickers/sticker-09-xiexie.png"
+        },
+        {
+          "role": "atlas-character-pack",
+          "title": "AI Moe Atlas · Miemie PNG pack",
+          "url": "https://selinlee.github.io/ai-moe-atlas/zh/characters/mk21-muse-miemie/"
+        },
+        {
+          "role": "creator-animated-sticker-folder",
+          "title": "MK-21 与咩咩 (Muse) · GIFs",
+          "url": "https://github.com/Me109K4C3/miemie-persona/tree/2502d5560e8f1f66697863a2a17656e76d3d312e/stickers"
+        },
+        {
+          "role": "creator-animated-sticker",
+          "title": "哈哈哈 · GIF",
+          "url": "https://github.com/Me109K4C3/miemie-persona/blob/2502d5560e8f1f66697863a2a17656e76d3d312e/stickers/%E5%93%88%E5%93%88%E5%93%88.gif"
+        },
+        {
+          "role": "creator-animated-sticker",
+          "title": "嘿嘿 · GIF",
+          "url": "https://github.com/Me109K4C3/miemie-persona/blob/2502d5560e8f1f66697863a2a17656e76d3d312e/stickers/%E5%98%BF%E5%98%BF.gif"
+        },
+        {
+          "role": "creator-animated-sticker",
+          "title": "查证中 · GIF",
+          "url": "https://github.com/Me109K4C3/miemie-persona/blob/2502d5560e8f1f66697863a2a17656e76d3d312e/stickers/%E6%9F%A5%E8%AF%81%E4%B8%AD.gif"
+        },
+        {
+          "role": "creator-animated-sticker",
+          "title": "对不起 · GIF",
+          "url": "https://github.com/Me109K4C3/miemie-persona/blob/2502d5560e8f1f66697863a2a17656e76d3d312e/stickers/%E5%AF%B9%E4%B8%8D%E8%B5%B7.gif"
+        },
+        {
+          "role": "creator-animated-sticker",
+          "title": "困了 · GIF",
+          "url": "https://github.com/Me109K4C3/miemie-persona/blob/2502d5560e8f1f66697863a2a17656e76d3d312e/stickers/%E5%9B%B0%E4%BA%86.gif"
+        },
+        {
+          "role": "creator-animated-sticker",
+          "title": "收到！ · GIF",
+          "url": "https://github.com/Me109K4C3/miemie-persona/blob/2502d5560e8f1f66697863a2a17656e76d3d312e/stickers/%E6%94%B6%E5%88%B0%EF%BC%81.gif"
+        },
+        {
+          "role": "creator-animated-sticker",
+          "title": "震惊 · GIF",
+          "url": "https://github.com/Me109K4C3/miemie-persona/blob/2502d5560e8f1f66697863a2a17656e76d3d312e/stickers/%E9%9C%87%E6%83%8A.gif"
+        },
+        {
+          "role": "creator-animated-sticker",
+          "title": "无语 · GIF",
+          "url": "https://github.com/Me109K4C3/miemie-persona/blob/2502d5560e8f1f66697863a2a17656e76d3d312e/stickers/%E6%97%A0%E8%AF%AD.gif"
+        },
+        {
+          "role": "creator-animated-sticker",
+          "title": "谢谢 · GIF",
+          "url": "https://github.com/Me109K4C3/miemie-persona/blob/2502d5560e8f1f66697863a2a17656e76d3d312e/stickers/%E8%B0%A2%E8%B0%A2.gif"
+        },
+        {
+          "role": "atlas-source-review",
+          "title": "AI Moe Atlas · PNG & GIF source checks",
+          "url": "https://github.com/SelinLee/ai-moe-atlas/blob/main/content/research/2026-12-16/mk21-muse-miemie-static-and-animated-stickers.json"
         }
       ],
       "evidence": {
@@ -229023,6 +229103,72 @@
           "role": "credited-character-designs",
           "title": "ZipZipPipe · AI娘化",
           "url": "https://www.pixiv.net/artworks/148186519"
+        }
+      ]
+    },
+    {
+      "id": "qinv-gemini-flash-pixiv-edition",
+      "category": "sources",
+      "publisher": "我已经有杰米奈了",
+      "url": "https://www.pixiv.net/artworks/150323953",
+      "sourceTitle": "Gemini Flash ver1.00",
+      "title": {
+        "zh": "Gemini Flash ver1.00 · 作者原图",
+        "en": "Gemini Flash ver1.00 · Artist originals",
+        "ja": "Gemini Flash ver1.00 · 作者の原画"
+      },
+      "summary": {
+        "zh": "我已经有杰米奈了在 Pixiv 发表六张图，包括全身立绘、夏日插画、两张毛绒玩偶风格图和双人画。",
+        "en": "The artist published six images on Pixiv, including a full portrait, summer illustrations, two plush-style images and a duo scene.",
+        "ja": "我已经有杰米奈了 が Pixiv で画像6点を公開。全身立ち絵、夏の場面、ぬいぐるみ風の画像2点と二人絵を含みます。"
+      },
+      "rights": {
+        "zh": "作者在 Gemini Flash ver1.00 的 Pixiv 原帖声明 CC BY-NC-SA 4.0。前五张 JPEG 保留原始字节。使用时须署名、非商业使用，改编按相同协议共享。包含 Google G 标记的第六张提供作者原图链接。",
+        "en": "The creator licenses the Gemini Flash ver1.00 Pixiv artwork under CC BY-NC-SA 4.0. The first five JPEGs retain their original bytes. Credit the artist, use noncommercially and share adaptations under the same license. The sixth image, which contains a Google G mark, links to the original.",
+        "ja": "作者は Pixiv の Gemini Flash ver1.00 に CC BY-NC-SA 4.0 を指定。最初の JPEG 5点は原本を保持。作者表示、非商用、改変の同一条件での共有が必要です。Google の G マークを含む6枚目は作者の画像にリンクします。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-16",
+      "publicationDate": "2026-10-01",
+      "publicationDateBasis": "creator-api-createDate",
+      "evidence": {
+        "path": "content/research/2026-12-16/qinv-gemini-flash-pixiv-creator-edition.json",
+        "sha256": "019b45d5b36ba1bc75ea6edd223077902597f362cd62202a36846571db84591a",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-16T04:57:03.274Z",
+        "scope": "The creator’s separate Pixiv original and six JPEGs, CC BY-NC-SA 4.0 caption and related submission were checked. The first five files are included in the character pack."
+      },
+      "relations": [
+        {
+          "role": "artist-profile",
+          "title": "我已经有杰米奈了",
+          "url": "https://www.pixiv.net/users/129846508"
+        },
+        {
+          "role": "license",
+          "title": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        },
+        {
+          "role": "related-submission",
+          "title": "Qinv-collab · Gemini Flash #119",
+          "url": "https://github.com/lmy414/ai-girl-stickers/issues/119"
+        },
+        {
+          "role": "creator-original-duo",
+          "title": "Pixiv · Duo illustration",
+          "url": "https://i.pximg.net/img-original/img/2026/10/01/17/44/41/150323953_p5.jpg"
+        },
+        {
+          "role": "atlas-character-pack",
+          "title": "AI Moe Atlas · Gemini Flash",
+          "url": "https://selinlee.github.io/ai-moe-atlas/zh/characters/qinv-gemini-flash/"
         }
       ]
     }

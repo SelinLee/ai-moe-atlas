@@ -122,7 +122,8 @@ try {
   assert.ok(miemieCredit.includes('MK-21 与咩咩 (Muse)'));
   assert.ok(miemieCredit.includes('https://github.com/Me109K4C3/miemie-persona'));
   assert.ok(miemieCredit.includes('https://creativecommons.org/licenses/by/4.0/'));
-  assert.equal(await page.locator('a[download][href$="/original.png"]').count(),3);
+  assert.equal(await page.locator('a[download][href$="/original.png"]').count(),13);
+  assert.ok(await page.locator('a[download][href$="/sticker-sheet/original.png"]').isVisible());
   assert.ok(await page.locator('a[download][href$="/packs/mk21-muse-miemie.zip"]').isVisible());
   await page.goto(`${origin}/${lang}/?model=muse`,{waitUntil:'domcontentloaded'});
   await openCharacter(museCard,'shizhi-muse');

@@ -7207,82 +7207,117 @@
   },
   {
     "characterId": "qinv-gemini-flash",
-    "reviewedAt": "2026-11-25",
-    "reviewBasis": "Three distinct creator submission attachments match pinned files byte-for-byte; title and license scope conflict remains unresolved.",
-    "artworks": [],
-    "evidence": [],
-    "evidenceUrl": "https://github.com/lmy414/ai-girl-stickers/issues/119",
+    "reviewedAt": "2026-12-16",
+    "reviewBasis": "The five exact JPEG originals are published on the artist’s dedicated Gemini Flash Pixiv page with an explicit CC BY-NC-SA 4.0 caption. The sixth JPEG carries a product mark and is linked to the external original. Earlier Issue #119 PNGs were not added to this Pixiv edition pack.",
+    "artworks": [
+      {
+        "assetId": "portrait",
+        "sha256": "7432b73af041544e96962e40d258874da9672fa893b42ff3118693693c287c10"
+      },
+      {
+        "assetId": "beach",
+        "sha256": "8485eb2bc6d1299e5146309372e6b77d8583c553d88de11c56b4e6a90a866328"
+      },
+      {
+        "assetId": "plush-wink",
+        "sha256": "4c707840a5c781c75938217bc5c3009742ca01b82d0a302e3c50f7b269277d21"
+      },
+      {
+        "assetId": "plush-seated",
+        "sha256": "bc351bab59b7272603ff7fb63767cca3fafa6b6cd14a310bc95e368a990481de"
+      },
+      {
+        "assetId": "summer-room",
+        "sha256": "157b97475cb1f19918cd3371f3b2271a26bd5738faf02d93c3e74c1554dc8f26"
+      }
+    ],
+    "evidence": [
+      {
+        "sourceUrl": "https://www.pixiv.net/artworks/150323953",
+        "localPath": "collected/qinv-gemini-flash/evidence/source-statement-1.json",
+        "sha256": "721f586d19c95f8e7b8aebc3d4489177018d863dc9e1bd2d715ace8da869b7d5"
+      }
+    ],
+    "evidenceUrl": "https://www.pixiv.net/artworks/150323953",
     "attribution": [
       {
         "name": "我已经有杰米奈了",
-        "url": "https://github.com/Qinv-collab",
+        "url": "https://www.pixiv.net/users/129846508",
         "role": "original-character",
-        "publication": "https://github.com/lmy414/ai-girl-stickers/issues/119"
+        "publication": "https://www.pixiv.net/artworks/150323953"
       }
     ],
     "uses": {
       "featured": {
-        "decision": "unconfirmed",
+        "decision": "allowed",
+        "reviewedAt": "2026-12-16",
         "conditions": {
-          "zh": "第119号原帖标题写 Gemini Flash、正文却引用 Gemini Pro 的 Pixiv 原帖，虽有 CC BY-NC-SA 4.0 文字，具体适用图组待澄清。仅链接原投稿。",
-          "en": "Issue #119 is titled Gemini Flash but its body refers to the Gemini Pro Pixiv post. Although it contains CC BY-NC-SA 4.0 wording, its image-specific scope is unresolved; link only.",
-          "ja": "第119号の題名は Gemini Flash、本文は Gemini Pro の Pixiv 投稿を参照。CC BY-NC-SA 4.0 の記載はあるが、画像別の適用範囲は未確認。出典のみ。"
+          "zh": "作者在 Gemini Flash ver1.00 的 Pixiv 原帖声明 CC BY-NC-SA 4.0。前五张 JPEG 保留原始字节。使用时须署名、非商业使用，改编按相同协议共享。包含 Google G 标记的第六张提供作者原图链接。",
+          "en": "The creator licenses the Gemini Flash ver1.00 Pixiv artwork under CC BY-NC-SA 4.0. The first five JPEGs retain their original bytes. Credit the artist, use noncommercially and share adaptations under the same license. The sixth image, which contains a Google G mark, links to the original.",
+          "ja": "作者は Pixiv の Gemini Flash ver1.00 に CC BY-NC-SA 4.0 を指定。最初の JPEG 5点は原本を保持。作者表示、非商用、改変の同一条件での共有が必要です。Google の G マークを含む6枚目は作者の画像にリンクします。"
         }
       },
       "social-cover": {
-        "decision": "unconfirmed",
+        "decision": "allowed",
+        "reviewedAt": "2026-12-16",
         "conditions": {
-          "zh": "第119号原帖标题写 Gemini Flash、正文却引用 Gemini Pro 的 Pixiv 原帖，虽有 CC BY-NC-SA 4.0 文字，具体适用图组待澄清。仅链接原投稿。",
-          "en": "Issue #119 is titled Gemini Flash but its body refers to the Gemini Pro Pixiv post. Although it contains CC BY-NC-SA 4.0 wording, its image-specific scope is unresolved; link only.",
-          "ja": "第119号の題名は Gemini Flash、本文は Gemini Pro の Pixiv 投稿を参照。CC BY-NC-SA 4.0 の記載はあるが、画像別の適用範囲は未確認。出典のみ。"
+          "zh": "作者在 Gemini Flash ver1.00 的 Pixiv 原帖声明 CC BY-NC-SA 4.0。前五张 JPEG 保留原始字节。使用时须署名、非商业使用，改编按相同协议共享。包含 Google G 标记的第六张提供作者原图链接。",
+          "en": "The creator licenses the Gemini Flash ver1.00 Pixiv artwork under CC BY-NC-SA 4.0. The first five JPEGs retain their original bytes. Credit the artist, use noncommercially and share adaptations under the same license. The sixth image, which contains a Google G mark, links to the original.",
+          "ja": "作者は Pixiv の Gemini Flash ver1.00 に CC BY-NC-SA 4.0 を指定。最初の JPEG 5点は原本を保持。作者表示、非商用、改変の同一条件での共有が必要です。Google の G マークを含む6枚目は作者の画像にリンクします。"
         }
       },
       "avatar-canvas": {
-        "decision": "unconfirmed",
+        "decision": "allowed",
+        "reviewedAt": "2026-12-16",
         "conditions": {
-          "zh": "第119号原帖标题写 Gemini Flash、正文却引用 Gemini Pro 的 Pixiv 原帖，虽有 CC BY-NC-SA 4.0 文字，具体适用图组待澄清。仅链接原投稿。",
-          "en": "Issue #119 is titled Gemini Flash but its body refers to the Gemini Pro Pixiv post. Although it contains CC BY-NC-SA 4.0 wording, its image-specific scope is unresolved; link only.",
-          "ja": "第119号の題名は Gemini Flash、本文は Gemini Pro の Pixiv 投稿を参照。CC BY-NC-SA 4.0 の記載はあるが、画像別の適用範囲は未確認。出典のみ。"
+          "zh": "作者在 Gemini Flash ver1.00 的 Pixiv 原帖声明 CC BY-NC-SA 4.0。前五张 JPEG 保留原始字节。使用时须署名、非商业使用，改编按相同协议共享。包含 Google G 标记的第六张提供作者原图链接。",
+          "en": "The creator licenses the Gemini Flash ver1.00 Pixiv artwork under CC BY-NC-SA 4.0. The first five JPEGs retain their original bytes. Credit the artist, use noncommercially and share adaptations under the same license. The sixth image, which contains a Google G mark, links to the original.",
+          "ja": "作者は Pixiv の Gemini Flash ver1.00 に CC BY-NC-SA 4.0 を指定。最初の JPEG 5点は原本を保持。作者表示、非商用、改変の同一条件での共有が必要です。Google の G マークを含む6枚目は作者の画像にリンクします。"
         }
       },
       "full-portrait": {
-        "decision": "unconfirmed",
+        "decision": "allowed",
+        "reviewedAt": "2026-12-16",
         "conditions": {
-          "zh": "第119号原帖标题写 Gemini Flash、正文却引用 Gemini Pro 的 Pixiv 原帖，虽有 CC BY-NC-SA 4.0 文字，具体适用图组待澄清。仅链接原投稿。",
-          "en": "Issue #119 is titled Gemini Flash but its body refers to the Gemini Pro Pixiv post. Although it contains CC BY-NC-SA 4.0 wording, its image-specific scope is unresolved; link only.",
-          "ja": "第119号の題名は Gemini Flash、本文は Gemini Pro の Pixiv 投稿を参照。CC BY-NC-SA 4.0 の記載はあるが、画像別の適用範囲は未確認。出典のみ。"
+          "zh": "作者在 Gemini Flash ver1.00 的 Pixiv 原帖声明 CC BY-NC-SA 4.0。前五张 JPEG 保留原始字节。使用时须署名、非商业使用，改编按相同协议共享。包含 Google G 标记的第六张提供作者原图链接。",
+          "en": "The creator licenses the Gemini Flash ver1.00 Pixiv artwork under CC BY-NC-SA 4.0. The first five JPEGs retain their original bytes. Credit the artist, use noncommercially and share adaptations under the same license. The sixth image, which contains a Google G mark, links to the original.",
+          "ja": "作者は Pixiv の Gemini Flash ver1.00 に CC BY-NC-SA 4.0 を指定。最初の JPEG 5点は原本を保持。作者表示、非商用、改変の同一条件での共有が必要です。Google の G マークを含む6枚目は作者の画像にリンクします。"
         }
       },
       "intro-card": {
-        "decision": "unconfirmed",
+        "decision": "allowed",
+        "reviewedAt": "2026-12-16",
         "conditions": {
-          "zh": "第119号原帖标题写 Gemini Flash、正文却引用 Gemini Pro 的 Pixiv 原帖，虽有 CC BY-NC-SA 4.0 文字，具体适用图组待澄清。仅链接原投稿。",
-          "en": "Issue #119 is titled Gemini Flash but its body refers to the Gemini Pro Pixiv post. Although it contains CC BY-NC-SA 4.0 wording, its image-specific scope is unresolved; link only.",
-          "ja": "第119号の題名は Gemini Flash、本文は Gemini Pro の Pixiv 投稿を参照。CC BY-NC-SA 4.0 の記載はあるが、画像別の適用範囲は未確認。出典のみ。"
+          "zh": "作者在 Gemini Flash ver1.00 的 Pixiv 原帖声明 CC BY-NC-SA 4.0。前五张 JPEG 保留原始字节。使用时须署名、非商业使用，改编按相同协议共享。包含 Google G 标记的第六张提供作者原图链接。",
+          "en": "The creator licenses the Gemini Flash ver1.00 Pixiv artwork under CC BY-NC-SA 4.0. The first five JPEGs retain their original bytes. Credit the artist, use noncommercially and share adaptations under the same license. The sixth image, which contains a Google G mark, links to the original.",
+          "ja": "作者は Pixiv の Gemini Flash ver1.00 に CC BY-NC-SA 4.0 を指定。最初の JPEG 5点は原本を保持。作者表示、非商用、改変の同一条件での共有が必要です。Google の G マークを含む6枚目は作者の画像にリンクします。"
         }
       },
       "lineup-card": {
-        "decision": "unconfirmed",
+        "decision": "allowed",
+        "reviewedAt": "2026-12-16",
         "conditions": {
-          "zh": "第119号原帖标题写 Gemini Flash、正文却引用 Gemini Pro 的 Pixiv 原帖，虽有 CC BY-NC-SA 4.0 文字，具体适用图组待澄清。仅链接原投稿。",
-          "en": "Issue #119 is titled Gemini Flash but its body refers to the Gemini Pro Pixiv post. Although it contains CC BY-NC-SA 4.0 wording, its image-specific scope is unresolved; link only.",
-          "ja": "第119号の題名は Gemini Flash、本文は Gemini Pro の Pixiv 投稿を参照。CC BY-NC-SA 4.0 の記載はあるが、画像別の適用範囲は未確認。出典のみ。"
+          "zh": "作者在 Gemini Flash ver1.00 的 Pixiv 原帖声明 CC BY-NC-SA 4.0。前五张 JPEG 保留原始字节。使用时须署名、非商业使用，改编按相同协议共享。包含 Google G 标记的第六张提供作者原图链接。",
+          "en": "The creator licenses the Gemini Flash ver1.00 Pixiv artwork under CC BY-NC-SA 4.0. The first five JPEGs retain their original bytes. Credit the artist, use noncommercially and share adaptations under the same license. The sixth image, which contains a Google G mark, links to the original.",
+          "ja": "作者は Pixiv の Gemini Flash ver1.00 に CC BY-NC-SA 4.0 を指定。最初の JPEG 5点は原本を保持。作者表示、非商用、改変の同一条件での共有が必要です。Google の G マークを含む6枚目は作者の画像にリンクします。"
         }
       },
       "readme-demo": {
-        "decision": "unconfirmed",
+        "decision": "allowed",
+        "reviewedAt": "2026-12-16",
         "conditions": {
-          "zh": "第119号原帖标题写 Gemini Flash、正文却引用 Gemini Pro 的 Pixiv 原帖，虽有 CC BY-NC-SA 4.0 文字，具体适用图组待澄清。仅链接原投稿。",
-          "en": "Issue #119 is titled Gemini Flash but its body refers to the Gemini Pro Pixiv post. Although it contains CC BY-NC-SA 4.0 wording, its image-specific scope is unresolved; link only.",
-          "ja": "第119号の題名は Gemini Flash、本文は Gemini Pro の Pixiv 投稿を参照。CC BY-NC-SA 4.0 の記載はあるが、画像別の適用範囲は未確認。出典のみ。"
+          "zh": "作者在 Gemini Flash ver1.00 的 Pixiv 原帖声明 CC BY-NC-SA 4.0。前五张 JPEG 保留原始字节。使用时须署名、非商业使用，改编按相同协议共享。包含 Google G 标记的第六张提供作者原图链接。",
+          "en": "The creator licenses the Gemini Flash ver1.00 Pixiv artwork under CC BY-NC-SA 4.0. The first five JPEGs retain their original bytes. Credit the artist, use noncommercially and share adaptations under the same license. The sixth image, which contains a Google G mark, links to the original.",
+          "ja": "作者は Pixiv の Gemini Flash ver1.00 に CC BY-NC-SA 4.0 を指定。最初の JPEG 5点は原本を保持。作者表示、非商用、改変の同一条件での共有が必要です。Google の G マークを含む6枚目は作者の画像にリンクします。"
         }
       },
       "technical-canvas": {
-        "decision": "unconfirmed",
+        "decision": "allowed",
+        "reviewedAt": "2026-12-16",
         "conditions": {
-          "zh": "第119号原帖标题写 Gemini Flash、正文却引用 Gemini Pro 的 Pixiv 原帖，虽有 CC BY-NC-SA 4.0 文字，具体适用图组待澄清。仅链接原投稿。",
-          "en": "Issue #119 is titled Gemini Flash but its body refers to the Gemini Pro Pixiv post. Although it contains CC BY-NC-SA 4.0 wording, its image-specific scope is unresolved; link only.",
-          "ja": "第119号の題名は Gemini Flash、本文は Gemini Pro の Pixiv 投稿を参照。CC BY-NC-SA 4.0 の記載はあるが、画像別の適用範囲は未確認。出典のみ。"
+          "zh": "作者在 Gemini Flash ver1.00 的 Pixiv 原帖声明 CC BY-NC-SA 4.0。前五张 JPEG 保留原始字节。使用时须署名、非商业使用，改编按相同协议共享。包含 Google G 标记的第六张提供作者原图链接。",
+          "en": "The creator licenses the Gemini Flash ver1.00 Pixiv artwork under CC BY-NC-SA 4.0. The first five JPEGs retain their original bytes. Credit the artist, use noncommercially and share adaptations under the same license. The sixth image, which contains a Google G mark, links to the original.",
+          "ja": "作者は Pixiv の Gemini Flash ver1.00 に CC BY-NC-SA 4.0 を指定。最初の JPEG 5点は原本を保持。作者表示、非商用、改変の同一条件での共有が必要です。Google の G マークを含む6枚目は作者の画像にリンクします。"
         }
       }
     }
@@ -14388,8 +14423,8 @@
   },
   {
     "characterId": "mk21-muse-miemie",
-    "reviewedAt": "2026-12-09",
-    "reviewBasis": "The pinned creator README and LICENSE cover the three updated PNG masters under CC BY 4.0. Original bytes match the Git blobs. The Bilibili link is supplemental and outside this license review.",
+    "reviewedAt": "2026-12-16",
+    "reviewBasis": "Thirteen preserved PNGs are covered by the exact CC BY 4.0 note. The ten sticker originals are byte-identical to the pinned creator versions. The separately linked GIFs and the Bilibili publication are outside this packaged PNG use review.",
     "artworks": [
       {
         "assetId": "portrait",
@@ -14402,6 +14437,46 @@
       {
         "assetId": "live2d-base",
         "sha256": "97158c79ec25643ee3b4588c6f7de442e79a23e7e3f45a957e7c1ba2118fbd96"
+      },
+      {
+        "assetId": "sticker-sheet",
+        "sha256": "6d35c8133b660f6d7cb5f56992e95fceb80c449cbf0cd2ef8a96c2c9fc2fa506"
+      },
+      {
+        "assetId": "sticker-01-hahaha",
+        "sha256": "80d555fa8a5ed7f9fc1226b5415ecbf3ea74cec177073ec81ba02ba5d02abf45"
+      },
+      {
+        "assetId": "sticker-02-heihei",
+        "sha256": "e3ec843e056fa2a8e25554b8ba6da3bd97763f1cc6a1046f77cb6c595df47258"
+      },
+      {
+        "assetId": "sticker-03-chazhengzhong",
+        "sha256": "19ad7ae6b2ae106e7d9e72aedf5acd7a7998cec6638a12b55e3194740bc22443"
+      },
+      {
+        "assetId": "sticker-04-duibuqi",
+        "sha256": "2ab271ee5454002f0b3df24b9c782b893c49821c10024ec4fc8bc085bb5125ee"
+      },
+      {
+        "assetId": "sticker-05-kunle",
+        "sha256": "9605f178a92a2e0bf5eb601617e8ecd8fa3910fbac2d3aced2675436f9896137"
+      },
+      {
+        "assetId": "sticker-06-shoudao",
+        "sha256": "685020f07a2b762d3275137482adec4773d0bba0c26b6d09eb3b4046daeb897d"
+      },
+      {
+        "assetId": "sticker-07-zhenjing",
+        "sha256": "c02dbff33c6cbbd6d61f0cbf3b07595e5eb42368995f3a8e4f21d219b45d7a9e"
+      },
+      {
+        "assetId": "sticker-08-wuyu",
+        "sha256": "3023efadfbf968b19cd3625919b60e1979920847376c882a44b7fbf2e5a4b8d8"
+      },
+      {
+        "assetId": "sticker-09-xiexie",
+        "sha256": "fb13e9e1e0dca01fa3312e2f21e3c3148e5d1b8706b0625abbf0006a4746e3ca"
       }
     ],
     "evidence": [
@@ -14419,6 +14494,11 @@
         "sourceUrl": "https://github.com/SelinLee/ai-moe-atlas/issues/4#issuecomment-7483051193",
         "localPath": "collected/mk21-muse-miemie/evidence/source-statement-1.json",
         "sha256": "38c56be52c29ed39a29f64a3cf403ebbf248b53c8521b88f84960c2b220d1182"
+      },
+      {
+        "sourceUrl": "https://github.com/Me109K4C3/miemie-persona/blob/2502d5560e8f1f66697863a2a17656e76d3d312e/LICENSE",
+        "localPath": "collected/mk21-muse-miemie/evidence/source-statement-2.json",
+        "sha256": "3476a8a24d3467134c098429e2831d1abfda5a4fb2ef881f11d50e052b8639d1"
       }
     ],
     "evidenceUrl": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/LICENSE",
@@ -14433,11 +14513,11 @@
     "uses": {
       "featured": {
         "decision": "allowed",
-        "reviewedAt": "2026-12-09",
+        "reviewedAt": "2026-12-16",
         "conditions": {
-          "zh": "三张图按 CC BY 4.0 发布，可分享、改编和商用。请署名「MK-21 与咩咩 (Muse)」，附上原仓库和许可链接，并注明改动。",
-          "en": "The three images are available under CC BY 4.0 for sharing, adaptation and commercial use. Credit “MK-21 and Miemie (Muse)”, link to the repository and license, and indicate any changes.",
-          "ja": "画像3点は CC BY 4.0 で公開され、再配布・改変・商用利用が可能です。「MK-21 与咩咩 (Muse)」と表記し、原作リポジトリとライセンスへのリンクを添え、変更点を明記してください。"
+          "zh": "作者按 CC BY 4.0 发布素材包所收录的 13 张原始 PNG。请署名「MK-21 与咩咩 (Muse)」，附原仓库和许可链接，注明改动。图鉴仅做等比缩放、留白和格式转换，产品标识的权利另计。",
+          "en": "The creators release the 13 original PNGs under CC BY 4.0. Credit “MK-21 与咩咩 (Muse)”, link to the source repository and license, and indicate changes. Atlas processing uses proportional scaling, padding and format conversion. Product marks have separate rights.",
+          "ja": "作者は原本 PNG 13点を CC BY 4.0 で公開。「MK-21 与咩咩 (Muse)」をクレジットし、原作・ライセンスへのリンクと変更点を明記。図鑑の加工は比率を保つリサイズ、余白追加、形式変換です。製品マークの権利は別途適用されます。"
         }
       },
       "social-cover": {
@@ -14496,11 +14576,11 @@
       },
       "readme-demo": {
         "decision": "allowed",
-        "reviewedAt": "2026-12-09",
+        "reviewedAt": "2026-12-16",
         "conditions": {
-          "zh": "三张图按 CC BY 4.0 发布，可分享、改编和商用。请署名「MK-21 与咩咩 (Muse)」，附上原仓库和许可链接，并注明改动。",
-          "en": "The three images are available under CC BY 4.0 for sharing, adaptation and commercial use. Credit “MK-21 and Miemie (Muse)”, link to the repository and license, and indicate any changes.",
-          "ja": "画像3点は CC BY 4.0 で公開され、再配布・改変・商用利用が可能です。「MK-21 与咩咩 (Muse)」と表記し、原作リポジトリとライセンスへのリンクを添え、変更点を明記してください。"
+          "zh": "作者按 CC BY 4.0 发布素材包所收录的 13 张原始 PNG。请署名「MK-21 与咩咩 (Muse)」，附原仓库和许可链接，注明改动。图鉴仅做等比缩放、留白和格式转换，产品标识的权利另计。",
+          "en": "The creators release the 13 original PNGs under CC BY 4.0. Credit “MK-21 与咩咩 (Muse)”, link to the source repository and license, and indicate changes. Atlas processing uses proportional scaling, padding and format conversion. Product marks have separate rights.",
+          "ja": "作者は原本 PNG 13点を CC BY 4.0 で公開。「MK-21 与咩咩 (Muse)」をクレジットし、原作・ライセンスへのリンクと変更点を明記。図鑑の加工は比率を保つリサイズ、余白追加、形式変換です。製品マークの権利は別途適用されます。"
         }
       }
     }

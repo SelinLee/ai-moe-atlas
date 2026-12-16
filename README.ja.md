@@ -27,7 +27,7 @@
 
 <!-- overview:start -->
 
-[![170 キャラクター · 110 収録原画 · 42 素材パック · 代表キャラを配布中の AI ファミリー 33/58](docs/screenshots/overview-ja.svg)](https://selinlee.github.io/ai-moe-atlas/ja/models/)
+[![170 キャラクター · 125 収録原画 · 43 素材パック · 代表キャラを配布中の AI ファミリー 33/58](docs/screenshots/overview-ja.svg)](https://selinlee.github.io/ai-moe-atlas/ja/models/)
 
 <sub>[クジラ娘の指ハート · AI 生成スタンプのベクター化](https://selinlee.github.io/ai-moe-atlas/ja/emotes/) · SelinLee · [上善无形](https://www.bilibili.com/opus/1231977657712771073) → [ZipZipPipe](https://t.bilibili.com/1231980045693616162) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)</sub>
 
@@ -42,7 +42,7 @@
 <tr><td><a id="rigs"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/ja/collection/?category=rigs">🧩 モデル</a></strong> 24</td><td><a href="https://www.bilibili.com/video/BV1djx46iEuH/">欧鲸鲸 Live2D</a> · <a href="https://www.aplaybox.com/details/model/j9z4quaACJV1">青い大きな魚 MMD</a> · <a href="https://www.aplaybox.com/details/model/ayXkRzVflmnd">青い小さな魚 VRM</a></td></tr>
 <tr><td><a id="desktop-pets"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/ja/collection/?category=interactive">🐾 ペット</a></strong> 304</td><td><a href="https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md">ピクセルクジラ Deepy</a> · <a href="https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md">Copiwaifu</a> · <a href="https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md">Kimi 娘のタスク通知</a></td></tr>
 <tr><td><a id="references"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/ja/collection/?category=references">🧸 制作物</a></strong> 46</td><td><a href="https://selinlee.github.io/ai-moe-atlas/ja/chibi/">三面図</a> · <a href="docs/DOODLE.ja.md">落書き</a> · <a href="https://selinlee.github.io/ai-moe-atlas/ja/emotes/">スタンプ</a> · <a href="https://selinlee.github.io/ai-moe-atlas/ja/douyin/">動画</a> · <a href="https://www.douyin.com/user/MS4wLjABAAAAa3lc_FI5WmPENMLwdN7Ij4r5iNxAM09Ny0rPcB2Ow4E">抖音ホーム</a> · <a href="https://space.bilibili.com/3706970263521942">Bilibili ホーム</a></td></tr>
-<tr><td><a id="sources"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/ja/collection/?category=sources">🔎 出典</a></strong> 450</td><td><a href="https://www.bilibili.com/opus/1231977657712771073">上善无形のクジラ娘</a> · <a href="https://www.bilibili.com/opus/1273349110528737288">ZipZipPipe の Gemini 集合絵</a> · <a href="https://note.com/chatgpt_ysd/n/n8f944ccfc36e">カワムラのヨシコ</a></td></tr>
+<tr><td><a id="sources"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/ja/collection/?category=sources">🔎 出典</a></strong> 451</td><td><a href="https://www.bilibili.com/opus/1231977657712771073">上善无形のクジラ娘</a> · <a href="https://www.bilibili.com/opus/1273349110528737288">ZipZipPipe の Gemini 集合絵</a> · <a href="https://note.com/chatgpt_ysd/n/n8f944ccfc36e">カワムラのヨシコ</a></td></tr>
 </table>
 
 <p><a id="contributors"></a>💗 <strong>コミュニティ貢献者</strong>　<a href="https://github.com/YukiTojo">@YukiTojo</a> <a href="https://selinlee.github.io/ai-moe-atlas/ja/characters/reiyuki-gemini-chan/">Geminiちゃん</a> <a href="https://github.com/SelinLee/ai-moe-atlas/issues/5">#5</a>　·　<a href="https://github.com/Me109K4C3">@Me109K4C3</a> <a href="https://selinlee.github.io/ai-moe-atlas/ja/characters/mk21-muse-miemie/">咩咩 · Meta Muse</a> <a href="https://github.com/SelinLee/ai-moe-atlas/issues/4">#4</a></p>

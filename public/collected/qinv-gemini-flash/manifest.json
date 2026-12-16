@@ -1,0 +1,480 @@
+{
+  "version": 1,
+  "characterId": "qinv-gemini-flash",
+  "source": {
+    "id": "qinv-gemini-flash",
+    "characterId": "qinv-gemini-flash",
+    "platform": "pixiv",
+    "revision": "pixiv-150323953-2026-12-16",
+    "pageUrl": "https://www.pixiv.net/artworks/150323953",
+    "originalPublication": "https://www.pixiv.net/artworks/150323953",
+    "collectedAt": "2026-12-16",
+    "attribution": [
+      {
+        "name": "我已经有杰米奈了",
+        "url": "https://www.pixiv.net/users/129846508",
+        "role": "original-character",
+        "publication": "https://www.pixiv.net/artworks/150323953"
+      }
+    ],
+    "provenanceStatus": "creator-published",
+    "rights": {
+      "license": "CC-BY-NC-SA-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "scope": "artwork",
+      "display": true,
+      "redistribute": true,
+      "modify": true,
+      "commercial": false,
+      "evidenceUrl": "https://www.pixiv.net/artworks/150323953",
+      "reviewedBy": "AI Moe Atlas source review",
+      "reviewedAt": "2026-12-16",
+      "terms": {
+        "zh": "作者在 Gemini Flash ver1.00 的 Pixiv 原帖声明 CC BY-NC-SA 4.0。前五张 JPEG 保留原始字节。使用时须署名、非商业使用，改编按相同协议共享。包含 Google G 标记的第六张提供作者原图链接。",
+        "en": "The creator licenses the Gemini Flash ver1.00 Pixiv artwork under CC BY-NC-SA 4.0. The first five JPEGs retain their original bytes. Credit the artist, use noncommercially and share adaptations under the same license. The sixth image, which contains a Google G mark, links to the original.",
+        "ja": "作者は Pixiv の Gemini Flash ver1.00 に CC BY-NC-SA 4.0 を指定。最初の JPEG 5点は原本を保持。作者表示、非商用、改変の同一条件での共有が必要です。Google の G マークを含む6枚目は作者の画像にリンクします。"
+      }
+    },
+    "evidenceSnapshots": [
+      {
+        "url": "https://www.pixiv.net/artworks/150323953",
+        "apiUrl": "https://www.pixiv.net/ajax/illust/150323953?lang=zh",
+        "accessedAt": "2026-12-16T04:57:03.274Z",
+        "title": "Gemini Flash ver1.00",
+        "author": "我已经有杰米奈了",
+        "authorUrl": "https://www.pixiv.net/users/129846508",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "scope": "Creator’s work caption for the six images in the Pixiv gallery.",
+        "captionExcerpt": "允许转载、分享和改编，但须注明作者，不得用于商业用途；改编作品须以相同许可证发布。",
+        "metadataSha256": "88fdd0d495d6029c2491d67cd22b352b865a8c20303504188e2a9bb204eae370",
+        "artworkEvidence": {
+          "path": "content/research/2026-12-16/qinv-gemini-flash-pixiv-creator-edition.json",
+          "sha256": "019b45d5b36ba1bc75ea6edd223077902597f362cd62202a36846571db84591a",
+          "kind": "browser-metadata-extract"
+        },
+        "selectedPages": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "files": [
+      {
+        "id": "portrait",
+        "path": "150323953_p0.jpg",
+        "url": "https://i.pximg.net/img-original/img/2026/10/01/17/44/41/150323953_p0.jpg",
+        "sha256": "7432b73af041544e96962e40d258874da9672fa893b42ff3118693693c287c10",
+        "pageNumber": 1,
+        "label": {
+          "zh": "夏日草帽 · 全身立绘",
+          "en": "Summer straw hat · Full-body portrait",
+          "ja": "麦わら帽子 · 全身立ち絵"
+        }
+      },
+      {
+        "id": "beach",
+        "path": "150323953_p1.jpg",
+        "url": "https://i.pximg.net/img-original/img/2026/10/01/17/44/41/150323953_p1.jpg",
+        "sha256": "8485eb2bc6d1299e5146309372e6b77d8583c553d88de11c56b4e6a90a866328",
+        "pageNumber": 2,
+        "label": {
+          "zh": "海边插画",
+          "en": "At the beach",
+          "ja": "海辺のイラスト"
+        }
+      },
+      {
+        "id": "plush-wink",
+        "path": "150323953_p2.jpg",
+        "url": "https://i.pximg.net/img-original/img/2026/10/01/17/44/41/150323953_p2.jpg",
+        "sha256": "4c707840a5c781c75938217bc5c3009742ca01b82d0a302e3c50f7b269277d21",
+        "pageNumber": 3,
+        "label": {
+          "zh": "草帽玩偶 · 眨眼",
+          "en": "Straw-hat plush · Wink",
+          "ja": "麦わら帽子のぬいぐるみ · ウィンク"
+        }
+      },
+      {
+        "id": "plush-seated",
+        "path": "150323953_p3.jpg",
+        "url": "https://i.pximg.net/img-original/img/2026/10/01/17/44/41/150323953_p3.jpg",
+        "sha256": "bc351bab59b7272603ff7fb63767cca3fafa6b6cd14a310bc95e368a990481de",
+        "pageNumber": 4,
+        "label": {
+          "zh": "草帽玩偶 · 坐姿",
+          "en": "Straw-hat plush · Seated",
+          "ja": "麦わら帽子のぬいぐるみ · おすわり"
+        }
+      },
+      {
+        "id": "summer-room",
+        "path": "150323953_p4.jpg",
+        "url": "https://i.pximg.net/img-original/img/2026/10/01/17/44/41/150323953_p4.jpg",
+        "sha256": "157b97475cb1f19918cd3371f3b2271a26bd5738faf02d93c3e74c1554dc8f26",
+        "pageNumber": 5,
+        "label": {
+          "zh": "午后房间",
+          "en": "Summer afternoon indoors",
+          "ja": "夏の午後の室内"
+        }
+      }
+    ],
+    "retrievedAt": "2026-12-16T05:01:39.011Z",
+    "evidence": [
+      {
+        "sourceUrl": "https://www.pixiv.net/artworks/150323953",
+        "localPath": "collected/qinv-gemini-flash/evidence/source-statement-1.json",
+        "sha256": "721f586d19c95f8e7b8aebc3d4489177018d863dc9e1bd2d715ace8da869b7d5"
+      }
+    ],
+    "originals": [
+      {
+        "id": "portrait",
+        "path": "150323953_p0.jpg",
+        "url": "https://i.pximg.net/img-original/img/2026/10/01/17/44/41/150323953_p0.jpg",
+        "sha256": "7432b73af041544e96962e40d258874da9672fa893b42ff3118693693c287c10",
+        "pageNumber": 1,
+        "label": {
+          "zh": "夏日草帽 · 全身立绘",
+          "en": "Summer straw hat · Full-body portrait",
+          "ja": "麦わら帽子 · 全身立ち絵"
+        },
+        "sourceUrl": "https://i.pximg.net/img-original/img/2026/10/01/17/44/41/150323953_p0.jpg",
+        "sourcePage": "https://www.pixiv.net/artworks/150323953",
+        "localPath": "collected/qinv-gemini-flash/portrait/original.jpg",
+        "width": 1076,
+        "height": 1462,
+        "alpha": false,
+        "bytes": 1282217
+      },
+      {
+        "id": "beach",
+        "path": "150323953_p1.jpg",
+        "url": "https://i.pximg.net/img-original/img/2026/10/01/17/44/41/150323953_p1.jpg",
+        "sha256": "8485eb2bc6d1299e5146309372e6b77d8583c553d88de11c56b4e6a90a866328",
+        "pageNumber": 2,
+        "label": {
+          "zh": "海边插画",
+          "en": "At the beach",
+          "ja": "海辺のイラスト"
+        },
+        "sourceUrl": "https://i.pximg.net/img-original/img/2026/10/01/17/44/41/150323953_p1.jpg",
+        "sourcePage": "https://www.pixiv.net/artworks/150323953",
+        "localPath": "collected/qinv-gemini-flash/beach/original.jpg",
+        "width": 784,
+        "height": 1345,
+        "alpha": false,
+        "bytes": 698218
+      },
+      {
+        "id": "plush-wink",
+        "path": "150323953_p2.jpg",
+        "url": "https://i.pximg.net/img-original/img/2026/10/01/17/44/41/150323953_p2.jpg",
+        "sha256": "4c707840a5c781c75938217bc5c3009742ca01b82d0a302e3c50f7b269277d21",
+        "pageNumber": 3,
+        "label": {
+          "zh": "草帽玩偶 · 眨眼",
+          "en": "Straw-hat plush · Wink",
+          "ja": "麦わら帽子のぬいぐるみ · ウィンク"
+        },
+        "sourceUrl": "https://i.pximg.net/img-original/img/2026/10/01/17/44/41/150323953_p2.jpg",
+        "sourcePage": "https://www.pixiv.net/artworks/150323953",
+        "localPath": "collected/qinv-gemini-flash/plush-wink/original.jpg",
+        "width": 1310,
+        "height": 1200,
+        "alpha": false,
+        "bytes": 1538663
+      },
+      {
+        "id": "plush-seated",
+        "path": "150323953_p3.jpg",
+        "url": "https://i.pximg.net/img-original/img/2026/10/01/17/44/41/150323953_p3.jpg",
+        "sha256": "bc351bab59b7272603ff7fb63767cca3fafa6b6cd14a310bc95e368a990481de",
+        "pageNumber": 4,
+        "label": {
+          "zh": "草帽玩偶 · 坐姿",
+          "en": "Straw-hat plush · Seated",
+          "ja": "麦わら帽子のぬいぐるみ · おすわり"
+        },
+        "sourceUrl": "https://i.pximg.net/img-original/img/2026/10/01/17/44/41/150323953_p3.jpg",
+        "sourcePage": "https://www.pixiv.net/artworks/150323953",
+        "localPath": "collected/qinv-gemini-flash/plush-seated/original.jpg",
+        "width": 1310,
+        "height": 1200,
+        "alpha": false,
+        "bytes": 1437116
+      },
+      {
+        "id": "summer-room",
+        "path": "150323953_p4.jpg",
+        "url": "https://i.pximg.net/img-original/img/2026/10/01/17/44/41/150323953_p4.jpg",
+        "sha256": "157b97475cb1f19918cd3371f3b2271a26bd5738faf02d93c3e74c1554dc8f26",
+        "pageNumber": 5,
+        "label": {
+          "zh": "午后房间",
+          "en": "Summer afternoon indoors",
+          "ja": "夏の午後の室内"
+        },
+        "sourceUrl": "https://i.pximg.net/img-original/img/2026/10/01/17/44/41/150323953_p4.jpg",
+        "sourcePage": "https://www.pixiv.net/artworks/150323953",
+        "localPath": "collected/qinv-gemini-flash/summer-room/original.jpg",
+        "width": 1312,
+        "height": 1199,
+        "alpha": false,
+        "bytes": 1990702
+      }
+    ]
+  },
+  "normalization": {
+    "tool": "sharp 0.34.5",
+    "policy": "preserve-original-identity",
+    "generative": false,
+    "notes": "Fit complete original to canvas. No new pose, expression, costume, background removal, or invented detail. 2x output is resampling, not recovered detail."
+  },
+  "assets": [
+    {
+      "id": "portrait",
+      "label": {
+        "zh": "夏日草帽 · 全身立绘",
+        "en": "Summer straw hat · Full-body portrait",
+        "ja": "麦わら帽子 · 全身立ち絵"
+      },
+      "original": "collected/qinv-gemini-flash/portrait/original.jpg",
+      "originalSha256": "7432b73af041544e96962e40d258874da9672fa893b42ff3118693693c287c10",
+      "outputs": [
+        {
+          "path": "collected/qinv-gemini-flash/portrait/standard.png",
+          "sha256": "f97f29b3afe015f824abc7a914bcc4a3a86a285ac58de646cf4c2a33c2da08b3",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "7432b73af041544e96962e40d258874da9672fa893b42ff3118693693c287c10"
+        },
+        {
+          "path": "collected/qinv-gemini-flash/portrait/preview.webp",
+          "sha256": "7c8da2e116e1fe58152c44c9fe40611963eabc5ccd6d5136256889fb6ecf918a",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "7432b73af041544e96962e40d258874da9672fa893b42ff3118693693c287c10"
+        },
+        {
+          "path": "collected/qinv-gemini-flash/portrait/avatar.png",
+          "sha256": "bf5b7e35c493444a2d594b45d2aea8a0d89435490f5e16d0087ea86cfa6ae54a",
+          "width": 256,
+          "height": 256,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "7432b73af041544e96962e40d258874da9672fa893b42ff3118693693c287c10"
+        },
+        {
+          "path": "collected/qinv-gemini-flash/portrait/large-1024.png",
+          "sha256": "b8fda16291686a55c13808a92fe36e1db55407bac2f33043f15819f6056a740a",
+          "width": 1024,
+          "height": 1024,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "7432b73af041544e96962e40d258874da9672fa893b42ff3118693693c287c10"
+        }
+      ]
+    },
+    {
+      "id": "beach",
+      "label": {
+        "zh": "海边插画",
+        "en": "At the beach",
+        "ja": "海辺のイラスト"
+      },
+      "original": "collected/qinv-gemini-flash/beach/original.jpg",
+      "originalSha256": "8485eb2bc6d1299e5146309372e6b77d8583c553d88de11c56b4e6a90a866328",
+      "outputs": [
+        {
+          "path": "collected/qinv-gemini-flash/beach/standard.png",
+          "sha256": "dd85c8abb7acfe92636934e92afbc148e67bb9cb571488404684bee661eca25f",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "8485eb2bc6d1299e5146309372e6b77d8583c553d88de11c56b4e6a90a866328"
+        },
+        {
+          "path": "collected/qinv-gemini-flash/beach/preview.webp",
+          "sha256": "ea6e678716549e4328d60fea44bfc1dd9fa14ee08d02c1d736a4a9e26c081831",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "8485eb2bc6d1299e5146309372e6b77d8583c553d88de11c56b4e6a90a866328"
+        },
+        {
+          "path": "collected/qinv-gemini-flash/beach/avatar.png",
+          "sha256": "4aaf316f31f0f0bf08555e9e20f3e8dc9b6a4efc3c0bf2537a58791eb000e696",
+          "width": 256,
+          "height": 256,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "8485eb2bc6d1299e5146309372e6b77d8583c553d88de11c56b4e6a90a866328"
+        },
+        {
+          "path": "collected/qinv-gemini-flash/beach/large-1024.png",
+          "sha256": "cef393919cadf834e6a22629e883de799799e4facd19a820f7c2c2da0ed3fa1d",
+          "width": 1024,
+          "height": 1024,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "8485eb2bc6d1299e5146309372e6b77d8583c553d88de11c56b4e6a90a866328"
+        }
+      ]
+    },
+    {
+      "id": "plush-wink",
+      "label": {
+        "zh": "草帽玩偶 · 眨眼",
+        "en": "Straw-hat plush · Wink",
+        "ja": "麦わら帽子のぬいぐるみ · ウィンク"
+      },
+      "original": "collected/qinv-gemini-flash/plush-wink/original.jpg",
+      "originalSha256": "4c707840a5c781c75938217bc5c3009742ca01b82d0a302e3c50f7b269277d21",
+      "outputs": [
+        {
+          "path": "collected/qinv-gemini-flash/plush-wink/standard.png",
+          "sha256": "8ab733853aa39c1596a6c0a1bf31588e7f4ed417decc42b91612268b02cc3387",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "4c707840a5c781c75938217bc5c3009742ca01b82d0a302e3c50f7b269277d21"
+        },
+        {
+          "path": "collected/qinv-gemini-flash/plush-wink/preview.webp",
+          "sha256": "8a03ce1cb904178c777c21d1f0325b18e0e282dcb183ad4f2fe9f1fcb0f2072c",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "4c707840a5c781c75938217bc5c3009742ca01b82d0a302e3c50f7b269277d21"
+        },
+        {
+          "path": "collected/qinv-gemini-flash/plush-wink/avatar.png",
+          "sha256": "a3e7e694295acdc7b402a5c6d885487a1e93811412706dfd50a68c34821e1928",
+          "width": 256,
+          "height": 256,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "4c707840a5c781c75938217bc5c3009742ca01b82d0a302e3c50f7b269277d21"
+        },
+        {
+          "path": "collected/qinv-gemini-flash/plush-wink/large-1024.png",
+          "sha256": "aedc32a5edf81b6eb5ac4903a5d63b4048d010dbf0896c68007d88864cb3e403",
+          "width": 1024,
+          "height": 1024,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "4c707840a5c781c75938217bc5c3009742ca01b82d0a302e3c50f7b269277d21"
+        }
+      ]
+    },
+    {
+      "id": "plush-seated",
+      "label": {
+        "zh": "草帽玩偶 · 坐姿",
+        "en": "Straw-hat plush · Seated",
+        "ja": "麦わら帽子のぬいぐるみ · おすわり"
+      },
+      "original": "collected/qinv-gemini-flash/plush-seated/original.jpg",
+      "originalSha256": "bc351bab59b7272603ff7fb63767cca3fafa6b6cd14a310bc95e368a990481de",
+      "outputs": [
+        {
+          "path": "collected/qinv-gemini-flash/plush-seated/standard.png",
+          "sha256": "6517d8294705bda951e422e618e4241508587c7faa1d9b8add4e9ec6dff946d6",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "bc351bab59b7272603ff7fb63767cca3fafa6b6cd14a310bc95e368a990481de"
+        },
+        {
+          "path": "collected/qinv-gemini-flash/plush-seated/preview.webp",
+          "sha256": "5deb2aa0da8081a08ad30e69ccab1fe04683ada69a52445c102632a78d4bf5ae",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "bc351bab59b7272603ff7fb63767cca3fafa6b6cd14a310bc95e368a990481de"
+        },
+        {
+          "path": "collected/qinv-gemini-flash/plush-seated/avatar.png",
+          "sha256": "4e114560f1bfbcd31adcf748d6809edef7d36edbc5517eff375bcd56ee8506e9",
+          "width": 256,
+          "height": 256,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "bc351bab59b7272603ff7fb63767cca3fafa6b6cd14a310bc95e368a990481de"
+        },
+        {
+          "path": "collected/qinv-gemini-flash/plush-seated/large-1024.png",
+          "sha256": "e1e79ee6e9c816c2c26188420e83a2c86f9f718c65e7964b1e94faf72d691768",
+          "width": 1024,
+          "height": 1024,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "bc351bab59b7272603ff7fb63767cca3fafa6b6cd14a310bc95e368a990481de"
+        }
+      ]
+    },
+    {
+      "id": "summer-room",
+      "label": {
+        "zh": "午后房间",
+        "en": "Summer afternoon indoors",
+        "ja": "夏の午後の室内"
+      },
+      "original": "collected/qinv-gemini-flash/summer-room/original.jpg",
+      "originalSha256": "157b97475cb1f19918cd3371f3b2271a26bd5738faf02d93c3e74c1554dc8f26",
+      "outputs": [
+        {
+          "path": "collected/qinv-gemini-flash/summer-room/standard.png",
+          "sha256": "e1ca0036064ecc0f8f93965297656d9e657cd558100411c4b22b8b45c523dddc",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "157b97475cb1f19918cd3371f3b2271a26bd5738faf02d93c3e74c1554dc8f26"
+        },
+        {
+          "path": "collected/qinv-gemini-flash/summer-room/preview.webp",
+          "sha256": "9eacabb3647a936fab0ce06b448c102e99340d27fa4ccc5523c04eefbbeffefc",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "157b97475cb1f19918cd3371f3b2271a26bd5738faf02d93c3e74c1554dc8f26"
+        },
+        {
+          "path": "collected/qinv-gemini-flash/summer-room/avatar.png",
+          "sha256": "64ed5ccf4279b3a082623df373121c64af5d2f0c19154c808689bb7b08ef51b5",
+          "width": 256,
+          "height": 256,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "157b97475cb1f19918cd3371f3b2271a26bd5738faf02d93c3e74c1554dc8f26"
+        },
+        {
+          "path": "collected/qinv-gemini-flash/summer-room/large-1024.png",
+          "sha256": "79806838c41b4da48409cef83e5f14b29fc3294678fad21935093255f4d3b487",
+          "width": 1024,
+          "height": 1024,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "157b97475cb1f19918cd3371f3b2271a26bd5738faf02d93c3e74c1554dc8f26"
+        }
+      ]
+    }
+  ]
+}

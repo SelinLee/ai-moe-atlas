@@ -36,11 +36,11 @@
       "commercial": true,
       "evidenceUrl": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/LICENSE",
       "reviewedBy": "AI Moe Atlas source review",
-      "reviewedAt": "2026-12-09",
+      "reviewedAt": "2026-12-16",
       "terms": {
-        "zh": "三张图按 CC BY 4.0 发布，可分享、改编和商用。请署名「MK-21 与咩咩 (Muse)」，附上原仓库和许可链接，并注明改动。",
-        "en": "The three images are available under CC BY 4.0 for sharing, adaptation and commercial use. Credit “MK-21 and Miemie (Muse)”, link to the repository and license, and indicate any changes.",
-        "ja": "画像3点は CC BY 4.0 で公開され、再配布・改変・商用利用が可能です。「MK-21 与咩咩 (Muse)」と表記し、原作リポジトリとライセンスへのリンクを添え、変更点を明記してください。"
+        "zh": "作者按 CC BY 4.0 发布素材包所收录的 13 张原始 PNG。请署名「MK-21 与咩咩 (Muse)」，附原仓库和许可链接，注明改动。图鉴仅做等比缩放、留白和格式转换，产品标识的权利另计。",
+        "en": "The creators release the 13 original PNGs under CC BY 4.0. Credit “MK-21 与咩咩 (Muse)”, link to the source repository and license, and indicate changes. Atlas processing uses proportional scaling, padding and format conversion. Product marks have separate rights.",
+        "ja": "作者は原本 PNG 13点を CC BY 4.0 で公開。「MK-21 与咩咩 (Muse)」をクレジットし、原作・ライセンスへのリンクと変更点を明記。図鑑の加工は比率を保つリサイズ、余白追加、形式変換です。製品マークの権利は別途適用されます。"
       }
     },
     "evidenceFiles": [
@@ -64,6 +64,17 @@
           "reportedBy": "https://github.com/SelinLee/ai-moe-atlas/issues/4#issuecomment-7482463279",
           "status": "contributor-reported-link-only"
         }
+      },
+      {
+        "url": "https://github.com/Me109K4C3/miemie-persona/blob/2502d5560e8f1f66697863a2a17656e76d3d312e/LICENSE",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "credit": "MK-21 与咩咩 (Muse)",
+        "sha256": "6775684bb731d65606bf44f6af919627e1c7b8cda542f207fe4f83d8114ca78c",
+        "gitBlobSha": "65c6cc5d8599e6e5ce98bbf9e5c8d41d5f65a764",
+        "accessedAt": "2026-12-16T04:56:00.504Z",
+        "evidencePath": "content/research/2026-12-16/mk21-muse-miemie-static-and-animated-stickers.json",
+        "evidenceSha256": "7b316df03de1dd211cae16a51e4fae9a713b5f850d44de7c482f7fabab3738a3",
+        "scope": "The same CC BY 4.0 creator license covers the fixed static sticker files and the latest creator-published GIFs. The 13-PNG package preserves the original portrait, reference sheet and Live2D base."
       }
     ],
     "files": [
@@ -96,6 +107,126 @@
           "en": "Live2D front view v1 · Static PNG",
           "ja": "Live2D 用正面原画 v1 · 静止 PNG"
         }
+      },
+      {
+        "id": "sticker-sheet",
+        "path": "miemie-stickers-v1.png",
+        "sha256": "6d35c8133b660f6d7cb5f56992e95fceb80c449cbf0cd2ef8a96c2c9fc2fa506",
+        "gitBlobSha": "11cf8d4e7ddbfc9df2b5f6bcaffe5376367b9874",
+        "accessedAt": "2026-12-16T04:55:59.536Z",
+        "label": {
+          "zh": "聊天表情 · 九宫格",
+          "en": "Chat stickers · 3 × 3 sheet",
+          "ja": "チャット用スタンプ · 9コマ一覧"
+        }
+      },
+      {
+        "id": "sticker-01-hahaha",
+        "path": "stickers/sticker-01-hahaha.png",
+        "sha256": "80d555fa8a5ed7f9fc1226b5415ecbf3ea74cec177073ec81ba02ba5d02abf45",
+        "gitBlobSha": "7df6b7673f4e60783b6fd836fce08bacd1f690fc",
+        "accessedAt": "2026-12-16T04:55:59.152Z",
+        "label": {
+          "zh": "哈哈哈",
+          "en": "Laughing",
+          "ja": "大笑い"
+        }
+      },
+      {
+        "id": "sticker-02-heihei",
+        "path": "stickers/sticker-02-heihei.png",
+        "sha256": "e3ec843e056fa2a8e25554b8ba6da3bd97763f1cc6a1046f77cb6c595df47258",
+        "gitBlobSha": "32a2d47900dcb45000f7822852da0a3f1dfa591b",
+        "accessedAt": "2026-12-16T04:55:59.077Z",
+        "label": {
+          "zh": "嘿嘿",
+          "en": "Hehe",
+          "ja": "えへへ"
+        }
+      },
+      {
+        "id": "sticker-03-chazhengzhong",
+        "path": "stickers/sticker-03-chazhengzhong.png",
+        "sha256": "19ad7ae6b2ae106e7d9e72aedf5acd7a7998cec6638a12b55e3194740bc22443",
+        "gitBlobSha": "b0000f31db2d35b1e3142c64cb51d9717aafe48e",
+        "accessedAt": "2026-12-16T04:55:59.172Z",
+        "label": {
+          "zh": "查证中",
+          "en": "Checking facts",
+          "ja": "確認中"
+        }
+      },
+      {
+        "id": "sticker-04-duibuqi",
+        "path": "stickers/sticker-04-duibuqi.png",
+        "sha256": "2ab271ee5454002f0b3df24b9c782b893c49821c10024ec4fc8bc085bb5125ee",
+        "gitBlobSha": "5661e27cc87ae2f43aba5602368860c6e9265132",
+        "accessedAt": "2026-12-16T04:55:59.906Z",
+        "label": {
+          "zh": "对不起",
+          "en": "Sorry",
+          "ja": "ごめん"
+        }
+      },
+      {
+        "id": "sticker-05-kunle",
+        "path": "stickers/sticker-05-kunle.png",
+        "sha256": "9605f178a92a2e0bf5eb601617e8ecd8fa3910fbac2d3aced2675436f9896137",
+        "gitBlobSha": "7112b4fa511f9393b6a50507dd44b10e5fa6bdf9",
+        "accessedAt": "2026-12-16T04:56:00.165Z",
+        "label": {
+          "zh": "困了",
+          "en": "Sleepy",
+          "ja": "眠い"
+        }
+      },
+      {
+        "id": "sticker-06-shoudao",
+        "path": "stickers/sticker-06-shoudao.png",
+        "sha256": "685020f07a2b762d3275137482adec4773d0bba0c26b6d09eb3b4046daeb897d",
+        "gitBlobSha": "0b5fc33f3fc3d6dfd07f511b674712b16d2d65c0",
+        "accessedAt": "2026-12-16T04:56:00.042Z",
+        "label": {
+          "zh": "收到！",
+          "en": "Got it!",
+          "ja": "了解！"
+        }
+      },
+      {
+        "id": "sticker-07-zhenjing",
+        "path": "stickers/sticker-07-zhenjing.png",
+        "sha256": "c02dbff33c6cbbd6d61f0cbf3b07595e5eb42368995f3a8e4f21d219b45d7a9e",
+        "gitBlobSha": "8388f40ae9087ef1f3f7759ba8f3303e8772992b",
+        "accessedAt": "2026-12-16T04:55:59.981Z",
+        "label": {
+          "zh": "震惊",
+          "en": "Shocked",
+          "ja": "びっくり"
+        }
+      },
+      {
+        "id": "sticker-08-wuyu",
+        "path": "stickers/sticker-08-wuyu.png",
+        "sha256": "3023efadfbf968b19cd3625919b60e1979920847376c882a44b7fbf2e5a4b8d8",
+        "gitBlobSha": "f471080e343a2d68c14f0cb7400e3d860870963d",
+        "accessedAt": "2026-12-16T04:56:00.737Z",
+        "label": {
+          "zh": "无语",
+          "en": "Speechless",
+          "ja": "言葉が出ない"
+        }
+      },
+      {
+        "id": "sticker-09-xiexie",
+        "path": "stickers/sticker-09-xiexie.png",
+        "sha256": "fb13e9e1e0dca01fa3312e2f21e3c3148e5d1b8706b0625abbf0006a4746e3ca",
+        "gitBlobSha": "595979f903f3ccda7b2e6304d9344c83c222f9ad",
+        "accessedAt": "2026-12-16T04:56:00.585Z",
+        "label": {
+          "zh": "谢谢",
+          "en": "Thank you",
+          "ja": "ありがとう"
+        }
       }
     ],
     "retrievedAt": "2026-12-09T13:04:43.120Z",
@@ -114,6 +245,11 @@
         "sourceUrl": "https://github.com/SelinLee/ai-moe-atlas/issues/4#issuecomment-7483051193",
         "localPath": "collected/mk21-muse-miemie/evidence/source-statement-1.json",
         "sha256": "38c56be52c29ed39a29f64a3cf403ebbf248b53c8521b88f84960c2b220d1182"
+      },
+      {
+        "sourceUrl": "https://github.com/Me109K4C3/miemie-persona/blob/2502d5560e8f1f66697863a2a17656e76d3d312e/LICENSE",
+        "localPath": "collected/mk21-muse-miemie/evidence/source-statement-2.json",
+        "sha256": "3476a8a24d3467134c098429e2831d1abfda5a4fb2ef881f11d50e052b8639d1"
       }
     ],
     "originals": [
@@ -167,6 +303,196 @@
         "height": 1536,
         "alpha": false,
         "bytes": 1389061
+      },
+      {
+        "id": "sticker-sheet",
+        "path": "miemie-stickers-v1.png",
+        "sha256": "6d35c8133b660f6d7cb5f56992e95fceb80c449cbf0cd2ef8a96c2c9fc2fa506",
+        "gitBlobSha": "11cf8d4e7ddbfc9df2b5f6bcaffe5376367b9874",
+        "accessedAt": "2026-12-16T04:55:59.536Z",
+        "label": {
+          "zh": "聊天表情 · 九宫格",
+          "en": "Chat stickers · 3 × 3 sheet",
+          "ja": "チャット用スタンプ · 9コマ一覧"
+        },
+        "sourceUrl": "https://raw.githubusercontent.com/Me109K4C3/miemie-persona/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/miemie-stickers-v1.png",
+        "sourcePage": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/miemie-stickers-v1.png",
+        "localPath": "collected/mk21-muse-miemie/sticker-sheet/original.png",
+        "width": 1254,
+        "height": 1254,
+        "alpha": false,
+        "bytes": 2313169
+      },
+      {
+        "id": "sticker-01-hahaha",
+        "path": "stickers/sticker-01-hahaha.png",
+        "sha256": "80d555fa8a5ed7f9fc1226b5415ecbf3ea74cec177073ec81ba02ba5d02abf45",
+        "gitBlobSha": "7df6b7673f4e60783b6fd836fce08bacd1f690fc",
+        "accessedAt": "2026-12-16T04:55:59.152Z",
+        "label": {
+          "zh": "哈哈哈",
+          "en": "Laughing",
+          "ja": "大笑い"
+        },
+        "sourceUrl": "https://raw.githubusercontent.com/Me109K4C3/miemie-persona/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/stickers/sticker-01-hahaha.png",
+        "sourcePage": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/stickers/sticker-01-hahaha.png",
+        "localPath": "collected/mk21-muse-miemie/sticker-01-hahaha/original.png",
+        "width": 418,
+        "height": 418,
+        "alpha": false,
+        "bytes": 243061
+      },
+      {
+        "id": "sticker-02-heihei",
+        "path": "stickers/sticker-02-heihei.png",
+        "sha256": "e3ec843e056fa2a8e25554b8ba6da3bd97763f1cc6a1046f77cb6c595df47258",
+        "gitBlobSha": "32a2d47900dcb45000f7822852da0a3f1dfa591b",
+        "accessedAt": "2026-12-16T04:55:59.077Z",
+        "label": {
+          "zh": "嘿嘿",
+          "en": "Hehe",
+          "ja": "えへへ"
+        },
+        "sourceUrl": "https://raw.githubusercontent.com/Me109K4C3/miemie-persona/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/stickers/sticker-02-heihei.png",
+        "sourcePage": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/stickers/sticker-02-heihei.png",
+        "localPath": "collected/mk21-muse-miemie/sticker-02-heihei/original.png",
+        "width": 418,
+        "height": 418,
+        "alpha": false,
+        "bytes": 240039
+      },
+      {
+        "id": "sticker-03-chazhengzhong",
+        "path": "stickers/sticker-03-chazhengzhong.png",
+        "sha256": "19ad7ae6b2ae106e7d9e72aedf5acd7a7998cec6638a12b55e3194740bc22443",
+        "gitBlobSha": "b0000f31db2d35b1e3142c64cb51d9717aafe48e",
+        "accessedAt": "2026-12-16T04:55:59.172Z",
+        "label": {
+          "zh": "查证中",
+          "en": "Checking facts",
+          "ja": "確認中"
+        },
+        "sourceUrl": "https://raw.githubusercontent.com/Me109K4C3/miemie-persona/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/stickers/sticker-03-chazhengzhong.png",
+        "sourcePage": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/stickers/sticker-03-chazhengzhong.png",
+        "localPath": "collected/mk21-muse-miemie/sticker-03-chazhengzhong/original.png",
+        "width": 418,
+        "height": 418,
+        "alpha": false,
+        "bytes": 238283
+      },
+      {
+        "id": "sticker-04-duibuqi",
+        "path": "stickers/sticker-04-duibuqi.png",
+        "sha256": "2ab271ee5454002f0b3df24b9c782b893c49821c10024ec4fc8bc085bb5125ee",
+        "gitBlobSha": "5661e27cc87ae2f43aba5602368860c6e9265132",
+        "accessedAt": "2026-12-16T04:55:59.906Z",
+        "label": {
+          "zh": "对不起",
+          "en": "Sorry",
+          "ja": "ごめん"
+        },
+        "sourceUrl": "https://raw.githubusercontent.com/Me109K4C3/miemie-persona/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/stickers/sticker-04-duibuqi.png",
+        "sourcePage": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/stickers/sticker-04-duibuqi.png",
+        "localPath": "collected/mk21-muse-miemie/sticker-04-duibuqi/original.png",
+        "width": 418,
+        "height": 418,
+        "alpha": false,
+        "bytes": 237026
+      },
+      {
+        "id": "sticker-05-kunle",
+        "path": "stickers/sticker-05-kunle.png",
+        "sha256": "9605f178a92a2e0bf5eb601617e8ecd8fa3910fbac2d3aced2675436f9896137",
+        "gitBlobSha": "7112b4fa511f9393b6a50507dd44b10e5fa6bdf9",
+        "accessedAt": "2026-12-16T04:56:00.165Z",
+        "label": {
+          "zh": "困了",
+          "en": "Sleepy",
+          "ja": "眠い"
+        },
+        "sourceUrl": "https://raw.githubusercontent.com/Me109K4C3/miemie-persona/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/stickers/sticker-05-kunle.png",
+        "sourcePage": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/stickers/sticker-05-kunle.png",
+        "localPath": "collected/mk21-muse-miemie/sticker-05-kunle/original.png",
+        "width": 418,
+        "height": 418,
+        "alpha": false,
+        "bytes": 234932
+      },
+      {
+        "id": "sticker-06-shoudao",
+        "path": "stickers/sticker-06-shoudao.png",
+        "sha256": "685020f07a2b762d3275137482adec4773d0bba0c26b6d09eb3b4046daeb897d",
+        "gitBlobSha": "0b5fc33f3fc3d6dfd07f511b674712b16d2d65c0",
+        "accessedAt": "2026-12-16T04:56:00.042Z",
+        "label": {
+          "zh": "收到！",
+          "en": "Got it!",
+          "ja": "了解！"
+        },
+        "sourceUrl": "https://raw.githubusercontent.com/Me109K4C3/miemie-persona/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/stickers/sticker-06-shoudao.png",
+        "sourcePage": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/stickers/sticker-06-shoudao.png",
+        "localPath": "collected/mk21-muse-miemie/sticker-06-shoudao/original.png",
+        "width": 418,
+        "height": 418,
+        "alpha": false,
+        "bytes": 241728
+      },
+      {
+        "id": "sticker-07-zhenjing",
+        "path": "stickers/sticker-07-zhenjing.png",
+        "sha256": "c02dbff33c6cbbd6d61f0cbf3b07595e5eb42368995f3a8e4f21d219b45d7a9e",
+        "gitBlobSha": "8388f40ae9087ef1f3f7759ba8f3303e8772992b",
+        "accessedAt": "2026-12-16T04:55:59.981Z",
+        "label": {
+          "zh": "震惊",
+          "en": "Shocked",
+          "ja": "びっくり"
+        },
+        "sourceUrl": "https://raw.githubusercontent.com/Me109K4C3/miemie-persona/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/stickers/sticker-07-zhenjing.png",
+        "sourcePage": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/stickers/sticker-07-zhenjing.png",
+        "localPath": "collected/mk21-muse-miemie/sticker-07-zhenjing/original.png",
+        "width": 418,
+        "height": 418,
+        "alpha": false,
+        "bytes": 245678
+      },
+      {
+        "id": "sticker-08-wuyu",
+        "path": "stickers/sticker-08-wuyu.png",
+        "sha256": "3023efadfbf968b19cd3625919b60e1979920847376c882a44b7fbf2e5a4b8d8",
+        "gitBlobSha": "f471080e343a2d68c14f0cb7400e3d860870963d",
+        "accessedAt": "2026-12-16T04:56:00.737Z",
+        "label": {
+          "zh": "无语",
+          "en": "Speechless",
+          "ja": "言葉が出ない"
+        },
+        "sourceUrl": "https://raw.githubusercontent.com/Me109K4C3/miemie-persona/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/stickers/sticker-08-wuyu.png",
+        "sourcePage": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/stickers/sticker-08-wuyu.png",
+        "localPath": "collected/mk21-muse-miemie/sticker-08-wuyu/original.png",
+        "width": 418,
+        "height": 418,
+        "alpha": false,
+        "bytes": 238049
+      },
+      {
+        "id": "sticker-09-xiexie",
+        "path": "stickers/sticker-09-xiexie.png",
+        "sha256": "fb13e9e1e0dca01fa3312e2f21e3c3148e5d1b8706b0625abbf0006a4746e3ca",
+        "gitBlobSha": "595979f903f3ccda7b2e6304d9344c83c222f9ad",
+        "accessedAt": "2026-12-16T04:56:00.585Z",
+        "label": {
+          "zh": "谢谢",
+          "en": "Thank you",
+          "ja": "ありがとう"
+        },
+        "sourceUrl": "https://raw.githubusercontent.com/Me109K4C3/miemie-persona/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/stickers/sticker-09-xiexie.png",
+        "sourcePage": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/stickers/sticker-09-xiexie.png",
+        "localPath": "collected/mk21-muse-miemie/sticker-09-xiexie/original.png",
+        "width": 418,
+        "height": 418,
+        "alpha": false,
+        "bytes": 244087
       }
     ]
   },
@@ -318,6 +644,486 @@
           "operation": "contain-resample",
           "upscaled": false,
           "parentSha256": "97158c79ec25643ee3b4588c6f7de442e79a23e7e3f45a957e7c1ba2118fbd96"
+        }
+      ]
+    },
+    {
+      "id": "sticker-sheet",
+      "label": {
+        "zh": "聊天表情 · 九宫格",
+        "en": "Chat stickers · 3 × 3 sheet",
+        "ja": "チャット用スタンプ · 9コマ一覧"
+      },
+      "original": "collected/mk21-muse-miemie/sticker-sheet/original.png",
+      "originalSha256": "6d35c8133b660f6d7cb5f56992e95fceb80c449cbf0cd2ef8a96c2c9fc2fa506",
+      "outputs": [
+        {
+          "path": "collected/mk21-muse-miemie/sticker-sheet/standard.png",
+          "sha256": "129b0eceda9417d375e09f5d5edc2f6a012f410023830de53b1f2c318d8fd6ad",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "6d35c8133b660f6d7cb5f56992e95fceb80c449cbf0cd2ef8a96c2c9fc2fa506"
+        },
+        {
+          "path": "collected/mk21-muse-miemie/sticker-sheet/preview.webp",
+          "sha256": "8a465c1d3ff5a9a8fc7bd88f78beca342f518ac161794268e5cb6e053362368c",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "6d35c8133b660f6d7cb5f56992e95fceb80c449cbf0cd2ef8a96c2c9fc2fa506"
+        },
+        {
+          "path": "collected/mk21-muse-miemie/sticker-sheet/avatar.png",
+          "sha256": "7010f11ccd3aac1c20eb80a4ee20a0433a085071dedd77d6d219f0e5aaf4a32f",
+          "width": 256,
+          "height": 256,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "6d35c8133b660f6d7cb5f56992e95fceb80c449cbf0cd2ef8a96c2c9fc2fa506"
+        },
+        {
+          "path": "collected/mk21-muse-miemie/sticker-sheet/large-1024.png",
+          "sha256": "ca4d60bbc1e52ce9a7c1c6ae9c284ccc33ea42da33f32d5c29198f82932db3e1",
+          "width": 1024,
+          "height": 1024,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "6d35c8133b660f6d7cb5f56992e95fceb80c449cbf0cd2ef8a96c2c9fc2fa506"
+        }
+      ]
+    },
+    {
+      "id": "sticker-01-hahaha",
+      "label": {
+        "zh": "哈哈哈",
+        "en": "Laughing",
+        "ja": "大笑い"
+      },
+      "original": "collected/mk21-muse-miemie/sticker-01-hahaha/original.png",
+      "originalSha256": "80d555fa8a5ed7f9fc1226b5415ecbf3ea74cec177073ec81ba02ba5d02abf45",
+      "outputs": [
+        {
+          "path": "collected/mk21-muse-miemie/sticker-01-hahaha/standard.png",
+          "sha256": "53d7aad88c5b48d89978b87272f87dc009db930463585f58aa4619511f22afec",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": true,
+          "parentSha256": "80d555fa8a5ed7f9fc1226b5415ecbf3ea74cec177073ec81ba02ba5d02abf45"
+        },
+        {
+          "path": "collected/mk21-muse-miemie/sticker-01-hahaha/preview.webp",
+          "sha256": "83311b1132fb19b21db74ac8fe3339baf05232eb3f09ebbf8f80ac14eda9cfb5",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": true,
+          "parentSha256": "80d555fa8a5ed7f9fc1226b5415ecbf3ea74cec177073ec81ba02ba5d02abf45"
+        },
+        {
+          "path": "collected/mk21-muse-miemie/sticker-01-hahaha/avatar.png",
+          "sha256": "95df5079d71ca6b9e45a2554d041311e3b857c331078fae190da31af4212ef68",
+          "width": 256,
+          "height": 256,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "80d555fa8a5ed7f9fc1226b5415ecbf3ea74cec177073ec81ba02ba5d02abf45"
+        },
+        {
+          "path": "collected/mk21-muse-miemie/sticker-01-hahaha/large-1024.png",
+          "sha256": "342969277efca5dfe045a1cc8a69729e9fbf5ef012bb15bce6b09f6a0614238c",
+          "width": 1024,
+          "height": 1024,
+          "operation": "contain-resample",
+          "upscaled": true,
+          "parentSha256": "80d555fa8a5ed7f9fc1226b5415ecbf3ea74cec177073ec81ba02ba5d02abf45"
+        }
+      ]
+    },
+    {
+      "id": "sticker-02-heihei",
+      "label": {
+        "zh": "嘿嘿",
+        "en": "Hehe",
+        "ja": "えへへ"
+      },
+      "original": "collected/mk21-muse-miemie/sticker-02-heihei/original.png",
+      "originalSha256": "e3ec843e056fa2a8e25554b8ba6da3bd97763f1cc6a1046f77cb6c595df47258",
+      "outputs": [
+        {
+          "path": "collected/mk21-muse-miemie/sticker-02-heihei/standard.png",
+          "sha256": "b249de5c1edf9c9af112da10a725ea6a8de93bcc1e454ca7588fd73807695879",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": true,
+          "parentSha256": "e3ec843e056fa2a8e25554b8ba6da3bd97763f1cc6a1046f77cb6c595df47258"
+        },
+        {
+          "path": "collected/mk21-muse-miemie/sticker-02-heihei/preview.webp",
+          "sha256": "c9eb7bda3d8ed76a8fb581e842370d105a5fdc84870a121515505d8f7ba4918c",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": true,
+          "parentSha256": "e3ec843e056fa2a8e25554b8ba6da3bd97763f1cc6a1046f77cb6c595df47258"
+        },
+        {
+          "path": "collected/mk21-muse-miemie/sticker-02-heihei/avatar.png",
+          "sha256": "bea103565144c94a69c9071d7fa2d30a976fa97c90d4012ea1db7eba22ad1eaf",
+          "width": 256,
+          "height": 256,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "e3ec843e056fa2a8e25554b8ba6da3bd97763f1cc6a1046f77cb6c595df47258"
+        },
+        {
+          "path": "collected/mk21-muse-miemie/sticker-02-heihei/large-1024.png",
+          "sha256": "381abb091d83e1f22117583981359649d5540e98071f3c31950c8ad018448452",
+          "width": 1024,
+          "height": 1024,
+          "operation": "contain-resample",
+          "upscaled": true,
+          "parentSha256": "e3ec843e056fa2a8e25554b8ba6da3bd97763f1cc6a1046f77cb6c595df47258"
+        }
+      ]
+    },
+    {
+      "id": "sticker-03-chazhengzhong",
+      "label": {
+        "zh": "查证中",
+        "en": "Checking facts",
+        "ja": "確認中"
+      },
+      "original": "collected/mk21-muse-miemie/sticker-03-chazhengzhong/original.png",
+      "originalSha256": "19ad7ae6b2ae106e7d9e72aedf5acd7a7998cec6638a12b55e3194740bc22443",
+      "outputs": [
+        {
+          "path": "collected/mk21-muse-miemie/sticker-03-chazhengzhong/standard.png",
+          "sha256": "770a338e3467f3cad8b37a89541f985163d12b94c17e3ba3ca32c6f3a200a981",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": true,
+          "parentSha256": "19ad7ae6b2ae106e7d9e72aedf5acd7a7998cec6638a12b55e3194740bc22443"
+        },
+        {
+          "path": "collected/mk21-muse-miemie/sticker-03-chazhengzhong/preview.webp",
+          "sha256": "dad80c4e302165fadadee5ef969165fa1deac3687401f47db9d4b56129ad955b",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": true,
+          "parentSha256": "19ad7ae6b2ae106e7d9e72aedf5acd7a7998cec6638a12b55e3194740bc22443"
+        },
+        {
+          "path": "collected/mk21-muse-miemie/sticker-03-chazhengzhong/avatar.png",
+          "sha256": "8cccf0b7ee7020887128a4bc66321595d7a6b523f2ace94da3e6e2483e6b4585",
+          "width": 256,
+          "height": 256,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "19ad7ae6b2ae106e7d9e72aedf5acd7a7998cec6638a12b55e3194740bc22443"
+        },
+        {
+          "path": "collected/mk21-muse-miemie/sticker-03-chazhengzhong/large-1024.png",
+          "sha256": "2343eb93a91fca7a5b3291d832cce357873854aa47eeaf11573f9c341bc87f8e",
+          "width": 1024,
+          "height": 1024,
+          "operation": "contain-resample",
+          "upscaled": true,
+          "parentSha256": "19ad7ae6b2ae106e7d9e72aedf5acd7a7998cec6638a12b55e3194740bc22443"
+        }
+      ]
+    },
+    {
+      "id": "sticker-04-duibuqi",
+      "label": {
+        "zh": "对不起",
+        "en": "Sorry",
+        "ja": "ごめん"
+      },
+      "original": "collected/mk21-muse-miemie/sticker-04-duibuqi/original.png",
+      "originalSha256": "2ab271ee5454002f0b3df24b9c782b893c49821c10024ec4fc8bc085bb5125ee",
+      "outputs": [
+        {
+          "path": "collected/mk21-muse-miemie/sticker-04-duibuqi/standard.png",
+          "sha256": "9b0ed21ad84b28b6d134eb701cf25adb46f78cf21b07a14ba90494a42b8ab840",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": true,
+          "parentSha256": "2ab271ee5454002f0b3df24b9c782b893c49821c10024ec4fc8bc085bb5125ee"
+        },
+        {
+          "path": "collected/mk21-muse-miemie/sticker-04-duibuqi/preview.webp",
+          "sha256": "e634fd86915115771ac1c6003ac8f4e78842a11eb7471ec69f7cfaf7cda6ec98",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": true,
+          "parentSha256": "2ab271ee5454002f0b3df24b9c782b893c49821c10024ec4fc8bc085bb5125ee"
+        },
+        {
+          "path": "collected/mk21-muse-miemie/sticker-04-duibuqi/avatar.png",
+          "sha256": "9d9cb9e7f1013c792144c70fc3295851667836f33aa6830562a93484cef7fbee",
+          "width": 256,
+          "height": 256,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "2ab271ee5454002f0b3df24b9c782b893c49821c10024ec4fc8bc085bb5125ee"
+        },
+        {
+          "path": "collected/mk21-muse-miemie/sticker-04-duibuqi/large-1024.png",
+          "sha256": "451d36f697862a4d73e11f82dd2853b5f59a8fe04c3e2b94e4a1e4ea3bc9fada",
+          "width": 1024,
+          "height": 1024,
+          "operation": "contain-resample",
+          "upscaled": true,
+          "parentSha256": "2ab271ee5454002f0b3df24b9c782b893c49821c10024ec4fc8bc085bb5125ee"
+        }
+      ]
+    },
+    {
+      "id": "sticker-05-kunle",
+      "label": {
+        "zh": "困了",
+        "en": "Sleepy",
+        "ja": "眠い"
+      },
+      "original": "collected/mk21-muse-miemie/sticker-05-kunle/original.png",
+      "originalSha256": "9605f178a92a2e0bf5eb601617e8ecd8fa3910fbac2d3aced2675436f9896137",
+      "outputs": [
+        {
+          "path": "collected/mk21-muse-miemie/sticker-05-kunle/standard.png",
+          "sha256": "bede651f1000e04b875c9732127269e0a8447a761ea746727664bfbbd2b683a8",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": true,
+          "parentSha256": "9605f178a92a2e0bf5eb601617e8ecd8fa3910fbac2d3aced2675436f9896137"
+        },
+        {
+          "path": "collected/mk21-muse-miemie/sticker-05-kunle/preview.webp",
+          "sha256": "ee149fa9b42cc30385a22eed904e6fd1a036d89353c39e4d1f40fed943f064d1",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": true,
+          "parentSha256": "9605f178a92a2e0bf5eb601617e8ecd8fa3910fbac2d3aced2675436f9896137"
+        },
+        {
+          "path": "collected/mk21-muse-miemie/sticker-05-kunle/avatar.png",
+          "sha256": "91168a5db29ad1745ea68bdb8b1ac76d7dfff80b38f431f45e858b00f65442c0",
+          "width": 256,
+          "height": 256,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "9605f178a92a2e0bf5eb601617e8ecd8fa3910fbac2d3aced2675436f9896137"
+        },
+        {
+          "path": "collected/mk21-muse-miemie/sticker-05-kunle/large-1024.png",
+          "sha256": "c592fbada7b57a02696b886d004f8ec47d549a8bdcf1dd6398b8eb218d90ecfe",
+          "width": 1024,
+          "height": 1024,
+          "operation": "contain-resample",
+          "upscaled": true,
+          "parentSha256": "9605f178a92a2e0bf5eb601617e8ecd8fa3910fbac2d3aced2675436f9896137"
+        }
+      ]
+    },
+    {
+      "id": "sticker-06-shoudao",
+      "label": {
+        "zh": "收到！",
+        "en": "Got it!",
+        "ja": "了解！"
+      },
+      "original": "collected/mk21-muse-miemie/sticker-06-shoudao/original.png",
+      "originalSha256": "685020f07a2b762d3275137482adec4773d0bba0c26b6d09eb3b4046daeb897d",
+      "outputs": [
+        {
+          "path": "collected/mk21-muse-miemie/sticker-06-shoudao/standard.png",
+          "sha256": "98ad9593699d86fc7d251b7bb5d516a3cb372975fc9df2ff369f965d9ea3cdd9",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": true,
+          "parentSha256": "685020f07a2b762d3275137482adec4773d0bba0c26b6d09eb3b4046daeb897d"
+        },
+        {
+          "path": "collected/mk21-muse-miemie/sticker-06-shoudao/preview.webp",
+          "sha256": "de52b6b1df7d0d92b19e4ce08f3d766661ff2f48158a47867a1b556152ef007f",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": true,
+          "parentSha256": "685020f07a2b762d3275137482adec4773d0bba0c26b6d09eb3b4046daeb897d"
+        },
+        {
+          "path": "collected/mk21-muse-miemie/sticker-06-shoudao/avatar.png",
+          "sha256": "72bf960ee477ce66dd97409a569a7b3cd1627faacc3b2181cc982e6da2164b26",
+          "width": 256,
+          "height": 256,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "685020f07a2b762d3275137482adec4773d0bba0c26b6d09eb3b4046daeb897d"
+        },
+        {
+          "path": "collected/mk21-muse-miemie/sticker-06-shoudao/large-1024.png",
+          "sha256": "b5ef91879a6472b4ec02b7011c8c8a6777430e2f78b6d7ef013e0e0d3ac26606",
+          "width": 1024,
+          "height": 1024,
+          "operation": "contain-resample",
+          "upscaled": true,
+          "parentSha256": "685020f07a2b762d3275137482adec4773d0bba0c26b6d09eb3b4046daeb897d"
+        }
+      ]
+    },
+    {
+      "id": "sticker-07-zhenjing",
+      "label": {
+        "zh": "震惊",
+        "en": "Shocked",
+        "ja": "びっくり"
+      },
+      "original": "collected/mk21-muse-miemie/sticker-07-zhenjing/original.png",
+      "originalSha256": "c02dbff33c6cbbd6d61f0cbf3b07595e5eb42368995f3a8e4f21d219b45d7a9e",
+      "outputs": [
+        {
+          "path": "collected/mk21-muse-miemie/sticker-07-zhenjing/standard.png",
+          "sha256": "24ceddf78cb9f23f914f7e8056ef840fa20686b016127739dc124e941ce2b920",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": true,
+          "parentSha256": "c02dbff33c6cbbd6d61f0cbf3b07595e5eb42368995f3a8e4f21d219b45d7a9e"
+        },
+        {
+          "path": "collected/mk21-muse-miemie/sticker-07-zhenjing/preview.webp",
+          "sha256": "38b9e622d344116dde5a25921c2b71c594314df79f04a3535683db9b9436e5dc",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": true,
+          "parentSha256": "c02dbff33c6cbbd6d61f0cbf3b07595e5eb42368995f3a8e4f21d219b45d7a9e"
+        },
+        {
+          "path": "collected/mk21-muse-miemie/sticker-07-zhenjing/avatar.png",
+          "sha256": "f17c135945620f07a46b8bdbe564d7329696ca1dab484409cb47f54d1529450e",
+          "width": 256,
+          "height": 256,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "c02dbff33c6cbbd6d61f0cbf3b07595e5eb42368995f3a8e4f21d219b45d7a9e"
+        },
+        {
+          "path": "collected/mk21-muse-miemie/sticker-07-zhenjing/large-1024.png",
+          "sha256": "b0ff48b87efa80fc943b1b50a46c3691767a8c8bc42496365d0841fdb5c8ee80",
+          "width": 1024,
+          "height": 1024,
+          "operation": "contain-resample",
+          "upscaled": true,
+          "parentSha256": "c02dbff33c6cbbd6d61f0cbf3b07595e5eb42368995f3a8e4f21d219b45d7a9e"
+        }
+      ]
+    },
+    {
+      "id": "sticker-08-wuyu",
+      "label": {
+        "zh": "无语",
+        "en": "Speechless",
+        "ja": "言葉が出ない"
+      },
+      "original": "collected/mk21-muse-miemie/sticker-08-wuyu/original.png",
+      "originalSha256": "3023efadfbf968b19cd3625919b60e1979920847376c882a44b7fbf2e5a4b8d8",
+      "outputs": [
+        {
+          "path": "collected/mk21-muse-miemie/sticker-08-wuyu/standard.png",
+          "sha256": "a040d90ef1deb3f2715ce7a169ad98f4c7288b4ee38e2206882e34986228ecc2",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": true,
+          "parentSha256": "3023efadfbf968b19cd3625919b60e1979920847376c882a44b7fbf2e5a4b8d8"
+        },
+        {
+          "path": "collected/mk21-muse-miemie/sticker-08-wuyu/preview.webp",
+          "sha256": "12bc48ff478af2d69666384998fd2bab003893781fd73143509ac27037c616bb",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": true,
+          "parentSha256": "3023efadfbf968b19cd3625919b60e1979920847376c882a44b7fbf2e5a4b8d8"
+        },
+        {
+          "path": "collected/mk21-muse-miemie/sticker-08-wuyu/avatar.png",
+          "sha256": "935bd2481cc76bcb8fa0568e027ae74706fcfc483d7e790aaa94cdcc8c668a8b",
+          "width": 256,
+          "height": 256,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "3023efadfbf968b19cd3625919b60e1979920847376c882a44b7fbf2e5a4b8d8"
+        },
+        {
+          "path": "collected/mk21-muse-miemie/sticker-08-wuyu/large-1024.png",
+          "sha256": "3c22b61d995b1bba73b1d6eab1883eeaeb5d74824457660b2ce97f56c95568a8",
+          "width": 1024,
+          "height": 1024,
+          "operation": "contain-resample",
+          "upscaled": true,
+          "parentSha256": "3023efadfbf968b19cd3625919b60e1979920847376c882a44b7fbf2e5a4b8d8"
+        }
+      ]
+    },
+    {
+      "id": "sticker-09-xiexie",
+      "label": {
+        "zh": "谢谢",
+        "en": "Thank you",
+        "ja": "ありがとう"
+      },
+      "original": "collected/mk21-muse-miemie/sticker-09-xiexie/original.png",
+      "originalSha256": "fb13e9e1e0dca01fa3312e2f21e3c3148e5d1b8706b0625abbf0006a4746e3ca",
+      "outputs": [
+        {
+          "path": "collected/mk21-muse-miemie/sticker-09-xiexie/standard.png",
+          "sha256": "993f8c9ee7ce1d473c62062a0b31ffb7233f1ab4a91854e2bcae4031b345bb37",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": true,
+          "parentSha256": "fb13e9e1e0dca01fa3312e2f21e3c3148e5d1b8706b0625abbf0006a4746e3ca"
+        },
+        {
+          "path": "collected/mk21-muse-miemie/sticker-09-xiexie/preview.webp",
+          "sha256": "4fc34aa9e68964aba5710a7e9be5fa7a37845f1666d129b0436f14d5d2383c59",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": true,
+          "parentSha256": "fb13e9e1e0dca01fa3312e2f21e3c3148e5d1b8706b0625abbf0006a4746e3ca"
+        },
+        {
+          "path": "collected/mk21-muse-miemie/sticker-09-xiexie/avatar.png",
+          "sha256": "74db510e74b17c1335ce4b4d5f20c3fb3b0e6095996dd071d15c88e66a424b02",
+          "width": 256,
+          "height": 256,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "fb13e9e1e0dca01fa3312e2f21e3c3148e5d1b8706b0625abbf0006a4746e3ca"
+        },
+        {
+          "path": "collected/mk21-muse-miemie/sticker-09-xiexie/large-1024.png",
+          "sha256": "a01a02e07d3deac9e4bddaeaaf9031d8475bfe178da5623d127522abb3ad134a",
+          "width": 1024,
+          "height": 1024,
+          "operation": "contain-resample",
+          "upscaled": true,
+          "parentSha256": "fb13e9e1e0dca01fa3312e2f21e3c3148e5d1b8706b0625abbf0006a4746e3ca"
         }
       ]
     }

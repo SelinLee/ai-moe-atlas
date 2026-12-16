@@ -10,9 +10,11 @@ MK-21 与咩咩 (Muse) — original-character — https://github.com/Me109K4C3/m
 
 ## 使用条件 / Terms / 利用条件
 CC-BY-4.0
-三张图按 CC BY 4.0 发布，可分享、改编和商用。请署名「MK-21 与咩咩 (Muse)」，附上原仓库和许可链接，并注明改动。
-The three images are available under CC BY 4.0 for sharing, adaptation and commercial use. Credit “MK-21 and Miemie (Muse)”, link to the repository and license, and indicate any changes.
-画像3点は CC BY 4.0 で公開され、再配布・改変・商用利用が可能です。「MK-21 与咩咩 (Muse)」と表記し、原作リポジトリとライセンスへのリンクを添え、変更点を明記してください。
+https://creativecommons.org/licenses/by/4.0/
+https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/LICENSE
+作者按 CC BY 4.0 发布素材包所收录的 13 张原始 PNG。请署名「MK-21 与咩咩 (Muse)」，附原仓库和许可链接，注明改动。图鉴仅做等比缩放、留白和格式转换，产品标识的权利另计。
+The creators release the 13 original PNGs under CC BY 4.0. Credit “MK-21 与咩咩 (Muse)”, link to the source repository and license, and indicate changes. Atlas processing uses proportional scaling, padding and format conversion. Product marks have separate rights.
+作者は原本 PNG 13点を CC BY 4.0 で公開。「MK-21 与咩咩 (Muse)」をクレジットし、原作・ライセンスへのリンクと変更点を明記。図鑑の加工は比率を保つリサイズ、余白追加、形式変換です。製品マークの権利は別途適用されます。
 Read the original terms and notices in evidence/; Bilibili sources include the creator’s permission statement and license link.
 
 ## 加工 / Processing / 加工内容

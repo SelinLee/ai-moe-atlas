@@ -36,6 +36,8 @@ SelinLee used AI to make turnarounds, character sheets, doodle avatars and emote
 
 ### 🎨 Character atlas
 
+Added the creator’s dedicated Gemini Flash ver1.00 Pixiv post. Five original JPEGs include the straw-hat portrait, a beach illustration, two plush-style images and an afternoon scene. The separate duo illustration with a product mark links to the artist’s file. [Gemini Flash](https://selinlee.github.io/ai-moe-atlas/en/characters/qinv-gemini-flash/) · [Artwork review](../content/research/2026-12-16/qinv-gemini-flash-pixiv-creator-edition.json)
+
 Qoder’s character page links all 13 pinned creator files, grouped by fantasy, tech and design notes. The creator’s source has both 3000 × 1950 turnarounds. [Qoder originals](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-qoder-cloud-messenger/)
 
 Reviewed 20 fantasy originals by 甶丶 across HappyWan, Mercury, MiniCPM, Nanbeige and Amazon Ergo. Each character’s portrait, chibi, round avatar and turnaround was checked against the pinned design notes and terms. The character pages identify the brand elements and link to the creator’s files. [Artwork review](../content/research/2026-12-16/fuh-five-families-fantasy-artwork-review.json)
@@ -275,6 +277,8 @@ Eleven tracks join the directory, including Fat Fish’s You There?, Claude Girl
 <a id="stickers"></a>
 
 ### 🗨️ Stickers & reaction images
+
+Miemie’s download now includes the grid and nine still stickers, for 13 original PNGs. Nine looping creator GIFs link to their pinned files. The pack preserves the CC BY 4.0 attribution. [Miemie PNG pack](https://selinlee.github.io/ai-moe-atlas/en/characters/mk21-muse-miemie/) · [Still and animated stickers](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#mk21-muse-miemie-chat-stickers)
 
 Added the 18 Hooded Gemini gallery pages and verified 17 image hashes. The remaining file returned bytes that differed from its declared hash. The anonymous submission credits 古明四季 for the original design. Reuse terms are pending. The six takeoff GIFs by 洛月凝泠音 now have a link to the publisher’s animated example. [兜帽基米](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#hooded-gemini-archive-sticker-series) · [洛月凝泠音](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#luoyue-six-ai-girls-flight-stickers)
 

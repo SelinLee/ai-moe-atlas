@@ -5487,7 +5487,7 @@
   {
     "id": "qinv-gemini-flash",
     "entity": "gemini",
-    "kind": "reference",
+    "kind": "collected",
     "style": "anime",
     "official": false,
     "name": {
@@ -5496,49 +5496,109 @@
       "ja": "Gemini Flash · 我已经有杰米奈了"
     },
     "description": {
-      "zh": "以 Gemini Flash 为投稿标题的独立拟人画组。",
-      "en": "A separate personification set submitted under the title Gemini Flash.",
-      "ja": "Gemini Flash の題で投稿された独立した擬人化画像群。"
+      "zh": "浅发、草帽和彩色折光飘带的 Gemini Flash 夏日形象。",
+      "en": "A summer Gemini Flash with pale hair, a straw hat and iridescent ribbons.",
+      "ja": "淡い髪、麦わら帽子、虹色のリボンが特徴の夏の Gemini Flash。"
     },
     "story": {
-      "zh": "作者提交了三张与 Pro 第118号不同的 PNG：浅发草帽立绘、玩偶图、双人插画。已逐张比对固定档案字节，不将其混入 Pro 素材包。",
-      "en": "Three PNGs distinct from Pro issue #118: a light-haired straw-hat portrait, plush illustration and two-character illustration. Each matched its pinned archive bytes; excluded from the Pro pack.",
-      "ja": "Pro 第118号とは異なる PNG 3枚（淡い髪と麦わら帽子の立ち絵・ぬいぐるみ・二人絵）。固定アーカイブとバイト照合し、Pro パックとは分離。"
+      "zh": "我已经有杰米奈了在 Pixiv 发表六张图，包括全身立绘、夏日插画、两张毛绒玩偶风格图和双人画。",
+      "en": "The artist published six images on Pixiv, including a full portrait, summer illustrations, two plush-style images and a duo scene.",
+      "ja": "我已经有杰米奈了 が Pixiv で画像6点を公開。全身立ち絵、夏の場面、ぬいぐるみ風の画像2点と二人絵を含みます。"
     },
     "features": {
-      "zh": "浅色长发、草帽、浅色外衣及彩色折光裙饰；附玩偶和双人画。",
-      "en": "Light hair, straw hat, light jacket and iridescent skirt accents; plush and duo illustrations.",
-      "ja": "淡い長髪、麦わら帽子、淡色の上着、虹色のスカート飾り。ぬいぐるみと二人絵。"
+      "zh": "紫瞳带星形高光，草帽下带双子座发饰，透明飘带随光线变色。",
+      "en": "Star-shaped highlights appear in the violet eyes. A Gemini ornament sits beneath the straw hat, and translucent ribbons shift color in the light.",
+      "ja": "紫の瞳の星形ハイライト、麦わら帽子の下の双子座の髪飾り、光で色が変わる透明なリボンが特徴。"
     },
     "author": "我已经有杰米奈了",
-    "authorUrl": "https://github.com/Qinv-collab",
-    "source": "https://github.com/lmy414/ai-girl-stickers/issues/119",
-    "sourceTitle": "AI拟人化形象——Gemini Flash",
-    "originalPublication": "https://github.com/lmy414/ai-girl-stickers/issues/119",
+    "authorUrl": "https://www.pixiv.net/users/129846508",
+    "source": "https://www.pixiv.net/artworks/150323953",
+    "sourceTitle": "Gemini Flash ver1.00",
+    "originalPublication": "https://www.pixiv.net/artworks/150323953",
     "sourceStatus": "creator-published",
     "attribution": [
       {
         "name": "我已经有杰米奈了",
-        "url": "https://github.com/Qinv-collab",
+        "url": "https://www.pixiv.net/users/129846508",
         "role": "original-character",
-        "publication": "https://github.com/lmy414/ai-girl-stickers/issues/119"
+        "publication": "https://www.pixiv.net/artworks/150323953"
       }
     ],
-    "method": "not-disclosed",
-    "license": "source-only",
-    "licenseUrl": "https://github.com/lmy414/ai-girl-stickers/issues/119",
-    "downloadable": false,
+    "method": "upstream-ai-assisted",
+    "license": "CC-BY-NC-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "downloadable": true,
     "bg": "#f2eafa",
     "color": "#7860a0",
-    "verifiedAt": "2026-11-25",
+    "verifiedAt": "2026-12-16",
     "origin": "web-collected",
-    "preview": null,
-    "assets": [],
+    "preview": "collected/qinv-gemini-flash/portrait/preview.webp",
+    "assets": [
+      {
+        "id": "portrait",
+        "label": {
+          "zh": "夏日草帽 · 全身立绘",
+          "en": "Summer straw hat · Full-body portrait",
+          "ja": "麦わら帽子 · 全身立ち絵"
+        }
+      },
+      {
+        "id": "beach",
+        "label": {
+          "zh": "海边插画",
+          "en": "At the beach",
+          "ja": "海辺のイラスト"
+        }
+      },
+      {
+        "id": "plush-wink",
+        "label": {
+          "zh": "草帽玩偶 · 眨眼",
+          "en": "Straw-hat plush · Wink",
+          "ja": "麦わら帽子のぬいぐるみ · ウィンク"
+        }
+      },
+      {
+        "id": "plush-seated",
+        "label": {
+          "zh": "草帽玩偶 · 坐姿",
+          "en": "Straw-hat plush · Seated",
+          "ja": "麦わら帽子のぬいぐるみ · おすわり"
+        }
+      },
+      {
+        "id": "summer-room",
+        "label": {
+          "zh": "午后房间",
+          "en": "Summer afternoon indoors",
+          "ja": "夏の午後の室内"
+        }
+      }
+    ],
     "provenanceNote": {
-      "zh": "第119号原帖标题写 Gemini Flash、正文却引用 Gemini Pro 的 Pixiv 原帖，虽有 CC BY-NC-SA 4.0 文字，具体适用图组待澄清。仅链接原投稿。",
-      "en": "Issue #119 is titled Gemini Flash but its body refers to the Gemini Pro Pixiv post. Although it contains CC BY-NC-SA 4.0 wording, its image-specific scope is unresolved; link only.",
-      "ja": "第119号の題名は Gemini Flash、本文は Gemini Pro の Pixiv 投稿を参照。CC BY-NC-SA 4.0 の記載はあるが、画像別の適用範囲は未確認。出典のみ。"
-    }
+      "zh": "作者在 Gemini Flash ver1.00 的 Pixiv 原帖声明 CC BY-NC-SA 4.0。前五张 JPEG 保留原始字节。使用时须署名、非商业使用，改编按相同协议共享。包含 Google G 标记的第六张提供作者原图链接。",
+      "en": "The creator licenses the Gemini Flash ver1.00 Pixiv artwork under CC BY-NC-SA 4.0. The first five JPEGs retain their original bytes. Credit the artist, use noncommercially and share adaptations under the same license. The sixth image, which contains a Google G mark, links to the original.",
+      "ja": "作者は Pixiv の Gemini Flash ver1.00 に CC BY-NC-SA 4.0 を指定。最初の JPEG 5点は原本を保持。作者表示、非商用、改変の同一条件での共有が必要です。Google の G マークを含む6枚目は作者の画像にリンクします。"
+    },
+    "licenseLabel": {
+      "zh": "CC BY-NC-SA 4.0 · 署名、非商业、相同方式共享",
+      "en": "CC BY-NC-SA 4.0 · Attribution, noncommercial, ShareAlike",
+      "ja": "CC BY-NC-SA 4.0 · 作者表示・非営利・継承"
+    },
+    "observations": [
+      {
+        "title": "Gemini Flash · 双人插画 / Duo illustration / 二人絵",
+        "url": "https://i.pximg.net/img-original/img/2026/10/01/17/44/41/150323953_p5.jpg",
+        "publisher": "我已经有杰米奈了",
+        "reviewedAt": "2026-12-16"
+      },
+      {
+        "title": "Qinv-collab · Gemini Flash #119",
+        "url": "https://github.com/lmy414/ai-girl-stickers/issues/119",
+        "publisher": "Qinv-collab",
+        "reviewedAt": "2026-12-16"
+      }
+    ]
   },
   {
     "id": "larcgpt-gemma",
@@ -10632,7 +10692,7 @@
     "downloadable": true,
     "bg": "#fff4ee",
     "color": "#985342",
-    "verifiedAt": "2026-12-09",
+    "verifiedAt": "2026-12-16",
     "origin": "web-collected",
     "preview": "collected/mk21-muse-miemie/portrait/preview.webp",
     "assets": [
@@ -10659,18 +10719,106 @@
           "en": "Live2D front view v1 · Static PNG",
           "ja": "Live2D 用正面原画 v1 · 静止 PNG"
         }
+      },
+      {
+        "id": "sticker-sheet",
+        "label": {
+          "zh": "聊天表情 · 九宫格",
+          "en": "Chat stickers · 3 × 3 sheet",
+          "ja": "チャット用スタンプ · 9コマ一覧"
+        }
+      },
+      {
+        "id": "sticker-01-hahaha",
+        "label": {
+          "zh": "哈哈哈",
+          "en": "Laughing",
+          "ja": "大笑い"
+        }
+      },
+      {
+        "id": "sticker-02-heihei",
+        "label": {
+          "zh": "嘿嘿",
+          "en": "Hehe",
+          "ja": "えへへ"
+        }
+      },
+      {
+        "id": "sticker-03-chazhengzhong",
+        "label": {
+          "zh": "查证中",
+          "en": "Checking facts",
+          "ja": "確認中"
+        }
+      },
+      {
+        "id": "sticker-04-duibuqi",
+        "label": {
+          "zh": "对不起",
+          "en": "Sorry",
+          "ja": "ごめん"
+        }
+      },
+      {
+        "id": "sticker-05-kunle",
+        "label": {
+          "zh": "困了",
+          "en": "Sleepy",
+          "ja": "眠い"
+        }
+      },
+      {
+        "id": "sticker-06-shoudao",
+        "label": {
+          "zh": "收到！",
+          "en": "Got it!",
+          "ja": "了解！"
+        }
+      },
+      {
+        "id": "sticker-07-zhenjing",
+        "label": {
+          "zh": "震惊",
+          "en": "Shocked",
+          "ja": "びっくり"
+        }
+      },
+      {
+        "id": "sticker-08-wuyu",
+        "label": {
+          "zh": "无语",
+          "en": "Speechless",
+          "ja": "言葉が出ない"
+        }
+      },
+      {
+        "id": "sticker-09-xiexie",
+        "label": {
+          "zh": "谢谢",
+          "en": "Thank you",
+          "ja": "ありがとう"
+        }
       }
     ],
     "provenanceNote": {
-      "zh": "这是社区创作的角色，图中的「官方模型图」指作者自己的设定稿，非 Meta 官方发布。咩咩（Muse）撰写设定，MK-21 用 ChatGPT 生成图片并逐版选定。收录作者更新的三张 PNG 母版，Live2D 底图未绑定。",
-      "en": "This is a fan design. The “official model sheet” label refers to the creators’ own design, with no endorsement from Meta. Miemie (Muse) wrote the brief. MK-21 generated and selected the images using ChatGPT. The three updated PNG masters include an unrigged Live2D base.",
-      "ja": "ファンによる創作です。図中の「官方模型图」は作者自身の設定画を指し、Meta 公式の作品ではありません。咩咩（Muse）が設定を書き、MK-21 が ChatGPT で画像を生成して選定しました。更新版の PNG 原画3点を収録し、Live2D 用の正面画は未リギングです。"
+      "zh": "咩咩（Muse）撰写设定，MK-21 用 ChatGPT 生图并选定原稿。素材包收录 13 张原始 PNG，其中包括九宫格和九张静态表情。九张 GIF 可从作者固定版本查看。",
+      "en": "Miemie (Muse) wrote the character notes. MK-21 generated images with ChatGPT and selected the artwork. The pack contains 13 original PNGs, including the sheet and nine still stickers. The pinned creator release also provides nine GIFs.",
+      "ja": "咩咩（Muse）が設定を執筆し、MK-21 が ChatGPT で画像を生成・選定。9コマ一覧と静止スタンプ9点を含む原本 PNG 13点を収録。GIF 9点は作者の固定版で確認できます。"
     },
     "terms": {
       "zh": "三张图按 CC BY 4.0 发布，可分享、改编和商用。请署名「MK-21 与咩咩 (Muse)」，附上原仓库和许可链接，并注明改动。",
       "en": "The three images are available under CC BY 4.0 for sharing, adaptation and commercial use. Credit “MK-21 and Miemie (Muse)”, link to the repository and license, and indicate any changes.",
       "ja": "画像3点は CC BY 4.0 で公開され、再配布・改変・商用利用が可能です。「MK-21 与咩咩 (Muse)」と表記し、原作リポジトリとライセンスへのリンクを添え、変更点を明記してください。"
-    }
+    },
+    "observations": [
+      {
+        "title": "MK-21 与咩咩 (Muse) · 静态 PNG / 动态 GIF",
+        "url": "https://github.com/Me109K4C3/miemie-persona/tree/2502d5560e8f1f66697863a2a17656e76d3d312e/stickers",
+        "publisher": "MK-21 与咩咩 (Muse)",
+        "reviewedAt": "2026-12-16"
+      }
+    ]
   },
   {
     "id": "reiyuki-gemini-chan",

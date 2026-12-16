@@ -36,6 +36,8 @@ SelinLee 基于社区已有角色形象，用 AI 制作三视图、参考图、�
 
 ### 🎨 角色图鉴
 
+补齐 Gemini Flash ver1.00 的作者 Pixiv 原帖。从独立的 CC BY-NC-SA 4.0 作品集中收录五张 JPEG 原图，含草帽立绘、海边插画、两张玩偶图和午后插画。带产品标记的双人画保留原图链接。 [Gemini Flash](https://selinlee.github.io/ai-moe-atlas/zh/characters/qinv-gemini-flash/) · [逐件核验](../content/research/2026-12-16/qinv-gemini-flash-pixiv-creator-edition.json)
+
 Qoder 娘的角色页接入 13 张固定版作者原图，按奇幻、科技和补充设定浏览。两张三视图为 3000 × 1950，可从作者原页打开。 [Qoder 娘原图](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-qoder-cloud-messenger/)
 
 复核甶丶的 HappyWan、Mercury、MiniCPM、南北阁、Amazon Ergo。每个角色对照固定版设定和条款，逐件核对奇幻版立绘、Q 版、圆头像和三视图，共 20 张。角色页注明品牌元素，原图从作者页打开。 [逐件核验](../content/research/2026-12-16/fuh-five-families-fantasy-artwork-review.json)
@@ -275,6 +277,8 @@ Apple Music 曲目现在可从歌曲条目打开对应单曲或专辑的发行�
 <a id="stickers"></a>
 
 ### 🗨️ 表情包与反应图
+
+咩咩素材包加入九宫格和九张静态表情，现可下载 13 张原始 PNG。另核对作者发布的九张循环 GIF，表情条目提供逐件固定版入口，CC BY 4.0 署名随包保留。 [咩咩素材包](https://selinlee.github.io/ai-moe-atlas/zh/characters/mk21-muse-miemie/) · [静态与动态表情](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#mk21-muse-miemie-chat-stickers)
 
 收录「兜帽基米」专题的 18 个作品页，其中 17 张档案版图片通过哈希校验，另 1 张的返回文件与声明哈希不一致。帖子注明原形象来自古明四季，投稿匿名，转载和改编条件待核。另为洛月凝泠音的六只起飞 GIF 补上评论区公开动图入口。 [兜帽基米](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#hooded-gemini-archive-sticker-series) · [洛月凝泠音](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#luoyue-six-ai-girls-flight-stickers)
 

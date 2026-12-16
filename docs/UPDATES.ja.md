@@ -36,6 +36,8 @@ SelinLee がコミュニティのキャラクターを基に、AI で三面図�
 
 ### 🎨 キャラクター図鑑
 
+作者による Gemini Flash ver1.00 の Pixiv 原作を確認。麦わら帽子の立ち絵、海辺、ぬいぐるみ風2点と午後の室内を描いた原本 JPEG 5点を収録しました。製品マークを含む二人絵は作者の原画にリンク。 [Gemini Flash](https://selinlee.github.io/ai-moe-atlas/ja/characters/qinv-gemini-flash/) · [画像ごとの確認記録](../content/research/2026-12-16/qinv-gemini-flash-pixiv-creator-edition.json)
+
 Qoder 娘のキャラクターページに、作者の固定版原画13点を追加。幻想版、科技版、補足設定ごとに表示し、3000 × 1950の三面図2点も作者のページで確認できます。 [Qoder 娘の原画](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-qoder-cloud-messenger/)
 
 甶丶による HappyWan、Mercury、MiniCPM、南北閣、Amazon Ergo の幻想版原画20点を確認。各キャラクターの立ち絵、ちびキャラ、丸型アイコン、三面図を固定版の設定・利用条件と照合しました。キャラクターページでは製品マークの箇所を説明し、作者の原画にリンクしています。 [画像ごとの確認記録](../content/research/2026-12-16/fuh-five-families-fantasy-artwork-review.json)
@@ -275,6 +277,8 @@ Kimi 娘のオリジナルロック MV を追加。「雨愛」のクジラ版�
 <a id="stickers"></a>
 
 ### 🗨️ スタンプとリアクション画像
+
+咩咩の素材パックに9コマ一覧と静止スタンプ9点を追加し、原本 PNG は13点になりました。作者のループ GIF 9点は固定版に個別リンクし、パック内に CC BY 4.0 のクレジットを保持しています。 [咩咩の PNG 素材パック](https://selinlee.github.io/ai-moe-atlas/ja/characters/mk21-muse-miemie/) · [静止・動くスタンプ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#mk21-muse-miemie-chat-stickers)
 
 「兜帽基米」の作品ページ18件を追加し、配信画像17点のハッシュが一致し、残る1点は宣言ハッシュと不一致。匿名投稿では原案として古明四季を記載。転載・翻案の条件は確認中です。洛月凝泠音の離陸 GIF 6点の項目には作者コメント欄の公開 GIF への入口を追加。 [兜帽基米](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#hooded-gemini-archive-sticker-series) · [洛月凝泠音](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#luoyue-six-ai-girls-flight-stickers)
 
