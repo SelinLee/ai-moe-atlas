@@ -39,7 +39,7 @@ npm run build
 | Source URLs, hashes, lineage | `public/collected/<id>/manifest.json` |
 | Download pack | `public/packs/<id>.zip` |
 
-Full-size artwork inputs for directory cards are retained in Git. The site build publishes WebP previews, attribution and source links. Character packs and original downloads use their existing URLs.
+Full-size artwork inputs for directory cards are retained in Git. The site build publishes WebP previews, attribution, source links, and individual originals. To keep the GitHub Pages deployment smaller, published character pack links point to the original ZIP in the deployed commit. Local builds serve ZIPs locally for offline checks. Old pack addresses forward to the corresponding ZIP in browsers. Scripts can use the pinned ZIP links from character pages or the asset library.
 
 Collection accepts only reviewed artwork permissions. Pin GitHub revisions. For Bilibili retain original image URLs, permission snapshots, and byte hashes; public pages are mutable, so the snapshot is evidence at collection time, not an immutability claim. Never overwrite originals; assign a new ID when they change.
 

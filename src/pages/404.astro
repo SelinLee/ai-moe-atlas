@@ -1,0 +1,38 @@
+---
+import { characters } from '../lib/data';
+import { locales, t } from '../lib/i18n';
+import { packDownload, pagesPackRevision } from '../lib/pack-downloads';
+import { path } from '../lib/paths';
+
+const legacyPacks = pagesPackRevision && Object.fromEntries(
+  characters.filter(character => character.downloadable)
+    .map(({ id }) => [path(`packs/${id}.zip`), packDownload(id)]),
+);
+---
+<!doctype html>
+<html lang="zh">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>404 · AI Moe Atlas</title>
+  </head>
+  <body>
+    <main>
+      <h1>404 · AI Moe Atlas</h1>
+      <p><a id="pack-download" hidden download></a></p>
+      <ul>
+        {locales.map(lang => <li lang={lang}><a href={path(`${lang}/assets/`)}>{t(lang).assets}</a></li>)}
+      </ul>
+    </main>
+    {legacyPacks && <script define:vars={{ legacyPacks }}>
+      const oldPath = location.pathname.replace(/\/$/, '');
+      if (Object.hasOwn(legacyPacks, oldPath)) {
+        const link = document.querySelector('#pack-download');
+        link.href = legacyPacks[oldPath];
+        link.textContent = oldPath.split('/').at(-1);
+        link.hidden = false;
+        addEventListener('load', () => location.replace(link.href), { once: true });
+      }
+    </script>}
+  </body>
+</html>

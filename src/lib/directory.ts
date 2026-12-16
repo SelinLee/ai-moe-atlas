@@ -12,6 +12,7 @@ import categoryArtwork from '../../content/category-preview-artwork.json';
 import douyinCovers from '../../content/douyin-work-covers.json';
 import { canUse } from './usage';
 import { path, repo } from './paths';
+import { packDownload } from './pack-downloads';
 import { navigation } from './navigation';
 import { resourceText } from './resource-text';
 import { isProjectDouyinWork } from './project-videos.mjs';
@@ -102,7 +103,7 @@ export function directoryIndex(lang: Locale) {
       c.sourceTitle, c.source, ...c.attribution.map(a => a.name),
     ].join(' '),
     action: c.downloadable
-      ? { label: n.pack, href: path(`packs/${c.id}.zip`), download: true }
+      ? { label: n.pack, href: packDownload(c.id), download: true }
       : { label: s.viewSource, href: c.source },
     sourceHref: c.sourceStatus === 'creator-published' && c.originalPublication ? c.originalPublication : c.source,
   }));

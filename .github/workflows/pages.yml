@@ -23,6 +23,8 @@ jobs:
       - name: Install CJK fonts for localized share covers
         run: sudo apt-get update && sudo apt-get install -y fonts-noto-cjk
       - run: npm run build
+        env:
+          PUBLIC_ATLAS_PAGES_PACK_REVISION: ${{ github.event_name != 'pull_request' && github.sha || '' }}
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'pull_request'
         with:
