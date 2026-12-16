@@ -1,0 +1,42 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "creatorPublication": {
+    "url": "https://www.bilibili.com/video/BV16yYi69EQT/",
+    "accessedAt": "2026-12-16T03:47:46.105Z",
+    "metadata": {
+      "bvid": "BV16yYi69EQT",
+      "title": "大肥鱼！丨免费Live2d模型",
+      "owner": {
+        "mid": 11272072,
+        "name": "氵六青"
+      },
+      "pubdate": 1789724400,
+      "duration": 106
+    },
+    "sourceSha256": "3e4248323e17f67f7ba11996be9f622ceca2d36467caa2bc6c1563e459925033",
+    "image": {
+      "url": "https://i2.hdslb.com/bfs/archive/589bc554d6d240baeaf93057ee96553770762e4c.jpg",
+      "httpStatus": 200,
+      "observedAt": "2026-12-16T03:47:58.089Z",
+      "width": 2038,
+      "height": 1146,
+      "bytes": 173173,
+      "sha256": "085e314d2ce1b39947f8709aff69c1ba607de12012d8d1313b629e511bcc4945"
+    }
+  },
+  "connectedProject": "https://github.com/Andersen216/dsh-whale-girl-live2d/blob/f977bef508690e75ba6535cd8f4ce18e7f6ba9b0/README.md",
+  "projectEvidence": {
+    "path": "content/research/2026-11-08/andersen-whale-live2d.json",
+    "sha256": "e434711b451488f5945037396e426e65cd41b23db77b867d0b92e315924da2f8",
+    "kind": "browser-metadata-extract"
+  },
+  "laterDemo": {
+    "url": "https://www.bilibili.com/video/BV1oWHK6iELQ/",
+    "accessedAt": "2026-12-16T03:47:58.504Z",
+    "sourceSha256": "e9e80b41a4b74746309cdba46eb2b5d35fdabeaa591873e0ff4f530861032880",
+    "descriptionSha256": "f83c0f28c54b4710bdea16357e0d0699426f80c1b45e3a98b5fab0f649f22d0f",
+    "creditedModelMaker": "氵六青",
+    "citedProject": "Andersen216/dsh-whale-girl-live2d"
+  },
+  "scope": "The original free-model video and the plugin documentation credit the same model maker. The later demo explicitly cites the plugin and maker. The links identify those sources without asserting a binary match between packages."
+}

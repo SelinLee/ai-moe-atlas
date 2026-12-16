@@ -12436,6 +12436,11 @@
           "role": "character-reference",
           "title": "ZipZipPipe · AI娘化",
           "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "related-model-adaptation",
+          "title": "Claude · YSM 0.2.1",
+          "url": "https://github.com/muxueliunian/claude-orange-ysm/blob/3a94355656f1f800968d3cd902f140a6a3f160a6/README.md"
         }
       ],
       "verification": {
@@ -12454,13 +12459,13 @@
       "subtype": "game",
       "sourceTitle": "【deepseek】在mc里领养一只软萌鲸鱼娘？体验太完美！|| B站AI创造公开赛",
       "likes": {
-        "count": 15155,
-        "observedAt": "2026-12-11T04:35:51.039Z",
+        "count": 15166,
+        "observedAt": "2026-12-16T03:48:42.813Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rzgW6FEnN",
         "evidence": {
-          "path": "content/research/2026-12-11/bilibili-cumulative-likes-ranks-241-640.json",
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-model-demonstration.json",
           "kind": "browser-metadata-extract",
-          "sha256": "d6007095976761ddc82cb8e6a2aa64fbc9c485f0a5f412dd60f0beb7ede5e13e"
+          "sha256": "1b0a7f4ca2aeb4b45b519a1b2d8fdd5b16cc49c89e27c5b60d97ffa2b93204b1"
         }
       },
       "publishedAt": "2026-08-14T04:00:00.000Z"
@@ -15734,6 +15739,11 @@
           "role": "model-demonstration",
           "title": "想睡觉的大肥鱼 · Live2D",
           "url": "https://www.bilibili.com/video/BV1oWHK6iELQ/"
+        },
+        {
+          "role": "model-creator-publication",
+          "title": "氵六青 · 大肥鱼 Live2D",
+          "url": "https://www.bilibili.com/video/BV16yYi69EQT/"
         }
       ],
       "verification": {
@@ -57583,6 +57593,11 @@
           "role": "creator-wallpaper",
           "title": "ZipZipPipe · Claude桌面壁纸",
           "url": "https://www.bilibili.com/opus/1239937623660691478"
+        },
+        {
+          "role": "documented-model-adaptation",
+          "title": "Claude · YSM 0.2.1",
+          "url": "https://github.com/muxueliunian/claude-orange-ysm/blob/3a94355656f1f800968d3cd902f140a6a3f160a6/README.md"
         }
       ],
       "addedAt": "2026-11-23",
@@ -215178,6 +215193,11 @@
           "role": "creator-profile",
           "title": "氵六青",
           "url": "https://space.bilibili.com/11272072"
+        },
+        {
+          "role": "related-live2d-integration",
+          "title": "Andersen216 · Live2D for DeepSeek Harness",
+          "url": "https://github.com/Andersen216/dsh-whale-girl-live2d/blob/f977bef508690e75ba6535cd8f4ce18e7f6ba9b0/README.md"
         }
       ]
     },
@@ -227869,6 +227889,132 @@
         }
       },
       "durationSeconds": 35
+    },
+    {
+      "id": "mengde-bucket-fat-fish-ysm",
+      "category": "sources",
+      "title": {
+        "zh": "铁桶肥鱼 · 蒙德砍壬 YSM 配布",
+        "en": "Bucket Fat Fish · Mengde’s YSM release",
+        "ja": "バケツ大肥魚 · 蒙德砍壬の YSM 配布"
+      },
+      "sourceTitle": "【ysm免费分享/完全开源】【deepseek】在mc养一只呆傻的铁桶肥鱼？分享整个工程，欢迎二创和使用",
+      "url": "https://www.bilibili.com/video/BV1AdhF69E9L/",
+      "publisher": "蒙德砍壬",
+      "addedAt": "2026-12-16",
+      "publicationDate": "2026-08-27",
+      "summary": {
+        "zh": "蒙德砍壬发布的 Minecraft YSM 工程。简介列出上善无形、ZipZipPipe 与蒙德砍壬的形象来源，并署名羊毛猫为模型制作者。",
+        "en": "Mengde’s YSM project for Minecraft credits designs by 上善无形, ZipZipPipe and 蒙德砍壬, and modeling by 羊毛猫.",
+        "ja": "蒙德砍壬 が公開した Minecraft 向け YSM プロジェクト。原案に上善无形、ZipZipPipe、蒙德砍壬、モデル制作に羊毛猫を記載。"
+      },
+      "rights": {
+        "zh": "作者免费分享工程，并请改模创作者告知。下载与再利用条件见原投稿及包内说明。",
+        "en": "The uploader offers the project for free and asks to be notified of model edits. See the original post and package for download and reuse terms.",
+        "ja": "投稿者はプロジェクトを無料配布し、改変時の連絡を求めています。ダウンロードと再利用の条件は原投稿および同梱文書を参照。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "evidence": {
+        "path": "content/research/2026-12-16/mengde-bucket-fat-fish-ysm.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "43e00a441e75611eb94e6769142638e1cf7c6651412164941d402f4ef0002c86"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-16T03:47:42.131Z",
+        "scope": "Bilibili identifies the uploader and declares the original cover. The description credits the character designs and the model maker and links dsV4P.zip through the uploader’s Quark share."
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "蒙德砍壬",
+          "url": "https://space.bilibili.com/1931150416"
+        },
+        {
+          "role": "creator-distribution",
+          "title": "dsV4P.zip · Quark",
+          "url": "https://pan.quark.cn/s/1e1861a5553a"
+        },
+        {
+          "role": "character-original",
+          "title": "上善无形 · 鲸鱼娘",
+          "url": "https://www.bilibili.com/opus/1231977657712771073"
+        },
+        {
+          "role": "character-reference",
+          "title": "ZipZipPipe · AI娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        }
+      ],
+      "bvid": "BV1AdhF69E9L"
+    },
+    {
+      "id": "muxueliunian-claude-orange-ysm",
+      "category": "sources",
+      "title": {
+        "zh": "Claude 暖橙长裙 · YSM 0.2.1",
+        "en": "Claude in an Orange Dress · YSM 0.2.1",
+        "ja": "オレンジのドレスの Claude · YSM 0.2.1"
+      },
+      "sourceTitle": "claude-orange-ysm",
+      "url": "https://github.com/muxueliunian/claude-orange-ysm/blob/3a94355656f1f800968d3cd902f140a6a3f160a6/README.md",
+      "publisher": "muxueliunian",
+      "addedAt": "2026-12-16",
+      "publicationDate": "2026-10-13",
+      "summary": {
+        "zh": "基于 ds_whale 鲸鱼娘工程制作的 Claude 拟人玩家模型。Maks 负责原模型，Ykisan 负责原动画，muxueliunian 改造服装与发型。0.2.1 为静音版。",
+        "en": "A Claude player model adapted from ds_whale. Maks made the original model, Ykisan made the original animations, and muxueliunian adapted the outfit and hair. Version 0.2.1 is the audio-free release.",
+        "ja": "クジラ娘 ds_whale を元にした Claude のプレイヤーモデル。原モデルは Maks、原モーションは Ykisan、衣装と髪型の改変は muxueliunian。0.2.1 は音声を含まない版。"
+      },
+      "rights": {
+        "zh": "保留所有权利，允许个人自用。转载、整合进整合包或公开发布改编须先获作者同意。",
+        "en": "All rights reserved. Personal use is permitted. Redistribution, inclusion in modpacks, and publication of adapted versions require permission.",
+        "ja": "著作権はすべて留保。個人利用は可能です。転載、Mod パックへの同梱、改変版の公開には許可が必要です。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "evidence": {
+        "path": "content/research/2026-12-16/muxueliunian-claude-orange-ysm.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "17036a93a7534b8ed63c0b13b327c102138da7c73c4e3c0707a14f7b32b2a61d"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-16T03:49:21.770Z",
+        "scope": "The creator’s pinned README, credits and rights statement were verified. All thirteen release members match Git blobs at the release tag, and the downloaded ZIP matches GitHub’s published SHA-256."
+      },
+      "relations": [
+        {
+          "role": "creator-release",
+          "title": "claude_orange.zip · v0.2.1",
+          "url": "https://github.com/muxueliunian/claude-orange-ysm/releases/tag/v0.2.1"
+        },
+        {
+          "role": "artwork-terms",
+          "title": "muxueliunian · LICENSE",
+          "url": "https://github.com/muxueliunian/claude-orange-ysm/blob/3a94355656f1f800968d3cd902f140a6a3f160a6/LICENSE.md"
+        },
+        {
+          "role": "creator-credits",
+          "title": "Maks, Ykisan & muxueliunian · 作者与来源",
+          "url": "https://github.com/muxueliunian/claude-orange-ysm/blob/3a94355656f1f800968d3cd902f140a6a3f160a6/%E4%BD%9C%E8%80%85%E4%B8%8E%E6%9D%A5%E6%BA%90.txt"
+        },
+        {
+          "role": "credited-design-reference",
+          "title": "Claude 橘白礼服 · ZipZipPipe",
+          "url": "https://xn--pssy23gqgbz2d718b.com/works/claude202610030001.html"
+        },
+        {
+          "role": "upstream-credits-demonstration",
+          "title": "GNwork · Maks & Ykisan",
+          "url": "https://www.bilibili.com/video/BV1rzgW6FEnN/"
+        }
+      ]
     }
   ],
   "interactiveStarEvidence": {

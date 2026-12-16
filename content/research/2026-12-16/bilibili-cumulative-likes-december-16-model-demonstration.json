@@ -1,0 +1,26 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "contextUrl": "https://www.bilibili.com/",
+  "contextHttpStatus": 200,
+  "capturedAt": "2026-12-16T03:48:49.972Z",
+  "metric": "total-likes",
+  "source": "bilibili-view-api",
+  "field": "data.stat.like",
+  "scope": "selected-catalog-and-candidates",
+  "videos": [
+    {
+      "bvid": "BV1rzgW6FEnN",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rzgW6FEnN",
+      "observedAt": "2026-12-16T03:48:42.813Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "【deepseek】在mc里领养一只软萌鲸鱼娘？体验太完美！|| B站AI创造公开赛",
+      "publisher": "GNwork团队",
+      "publisherId": 403097853,
+      "publicationDate": "2026-08-14",
+      "pubdate": 1786680000,
+      "likes": 15166
+    }
+  ],
+  "refreshFailures": []
+}

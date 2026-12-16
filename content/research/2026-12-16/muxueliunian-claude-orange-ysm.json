@@ -1,0 +1,192 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://github.com/muxueliunian/claude-orange-ysm/blob/3a94355656f1f800968d3cd902f140a6a3f160a6/README.md",
+  "publisher": "muxueliunian",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-16T03:49:21.770Z",
+  "scope": "The creator’s pinned README, credits and rights statement were verified. All thirteen release members match Git blobs at the release tag, and the downloaded ZIP matches GitHub’s published SHA-256.",
+  "pinnedDocument": {
+    "path": "README.md",
+    "commit": "3a94355656f1f800968d3cd902f140a6a3f160a6",
+    "url": "https://github.com/muxueliunian/claude-orange-ysm/blob/3a94355656f1f800968d3cd902f140a6a3f160a6/README.md",
+    "rawUrl": "https://raw.githubusercontent.com/muxueliunian/claude-orange-ysm/3a94355656f1f800968d3cd902f140a6a3f160a6/README.md",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-16T03:49:21.770Z",
+    "gitBlobSha": "6e434eb7c0ef0f8b349197a0fe6e344de8a73098",
+    "bytes": 3847,
+    "sourceSha256": "a541aaab0fc7ebcfd4e32313fd6ae234410964bbc8ddb889b58ac95e7faa470c"
+  },
+  "documentation": [
+    {
+      "path": "README.md",
+      "commit": "3a94355656f1f800968d3cd902f140a6a3f160a6",
+      "url": "https://github.com/muxueliunian/claude-orange-ysm/blob/3a94355656f1f800968d3cd902f140a6a3f160a6/README.md",
+      "rawUrl": "https://raw.githubusercontent.com/muxueliunian/claude-orange-ysm/3a94355656f1f800968d3cd902f140a6a3f160a6/README.md",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-16T03:49:21.770Z",
+      "gitBlobSha": "6e434eb7c0ef0f8b349197a0fe6e344de8a73098",
+      "bytes": 3847,
+      "sourceSha256": "a541aaab0fc7ebcfd4e32313fd6ae234410964bbc8ddb889b58ac95e7faa470c"
+    },
+    {
+      "path": "LICENSE.md",
+      "commit": "3a94355656f1f800968d3cd902f140a6a3f160a6",
+      "url": "https://github.com/muxueliunian/claude-orange-ysm/blob/3a94355656f1f800968d3cd902f140a6a3f160a6/LICENSE.md",
+      "rawUrl": "https://raw.githubusercontent.com/muxueliunian/claude-orange-ysm/3a94355656f1f800968d3cd902f140a6a3f160a6/LICENSE.md",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-16T03:49:21.769Z",
+      "gitBlobSha": "b69a791d78d83376621f7c75e64cff65cbc3face",
+      "bytes": 989,
+      "sourceSha256": "3088dee803ad11b822e6e16bf5f0137d8c1a020956a3dfb765ad3b3bdb06cef3"
+    },
+    {
+      "path": "作者与来源.txt",
+      "commit": "3a94355656f1f800968d3cd902f140a6a3f160a6",
+      "url": "https://github.com/muxueliunian/claude-orange-ysm/blob/3a94355656f1f800968d3cd902f140a6a3f160a6/%E4%BD%9C%E8%80%85%E4%B8%8E%E6%9D%A5%E6%BA%90.txt",
+      "rawUrl": "https://raw.githubusercontent.com/muxueliunian/claude-orange-ysm/3a94355656f1f800968d3cd902f140a6a3f160a6/%E4%BD%9C%E8%80%85%E4%B8%8E%E6%9D%A5%E6%BA%90.txt",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-16T03:49:22.209Z",
+      "gitBlobSha": "ebad3db7d1d5ee1ea36217f86a056a331de7afc8",
+      "bytes": 2234,
+      "sourceSha256": "762a64dba1b3ab4ac356e282e6b8f6ba818e8c8a74b5712521ccda5c8c065a85"
+    },
+    {
+      "path": "先读我.txt",
+      "commit": "3a94355656f1f800968d3cd902f140a6a3f160a6",
+      "url": "https://github.com/muxueliunian/claude-orange-ysm/blob/3a94355656f1f800968d3cd902f140a6a3f160a6/%E5%85%88%E8%AF%BB%E6%88%91.txt",
+      "rawUrl": "https://raw.githubusercontent.com/muxueliunian/claude-orange-ysm/3a94355656f1f800968d3cd902f140a6a3f160a6/%E5%85%88%E8%AF%BB%E6%88%91.txt",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-16T03:49:21.770Z",
+      "gitBlobSha": "e4d41fcc4a43aa8934c0659e71ac1e901af19ea8",
+      "bytes": 3755,
+      "sourceSha256": "2d7cd5f90f2b7bdcbf0f2c2939110f63a427f75403ce5c5612467d5b241e4457"
+    }
+  ],
+  "release": {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/muxueliunian/claude-orange-ysm/releases/download/v0.2.1/claude_orange.zip",
+        "digest": "sha256:0c844774fb1eff3a6e8c2d96aa8afa3957bf520e77f661eab054ff4b0c7ec233",
+        "name": "claude_orange.zip",
+        "size": 1043387
+      }
+    ],
+    "author": "github-actions[bot]",
+    "html_url": "https://github.com/muxueliunian/claude-orange-ysm/releases/tag/v0.2.1",
+    "published_at": "2026-10-12T19:27:37Z",
+    "tag_name": "v0.2.1",
+    "target_commitish": "main",
+    "tagCommit": "d99ef936d79be7de2126e9766ecd170c45a54976",
+    "verifiedSha256": "0c844774fb1eff3a6e8c2d96aa8afa3957bf520e77f661eab054ff4b0c7ec233",
+    "members": [
+      {
+        "name": "animations/arm.animation.json",
+        "bytes": 150859,
+        "gitBlobSha": "dd18798cd18ca96f1949f9584ae4b62b1dbcb5e3",
+        "sha256": "71a787b5bcbca0c528fc9106f07ee93ec15597cb289fc81027a00358943806b1"
+      },
+      {
+        "name": "animations/extra.animation.json",
+        "bytes": 504579,
+        "gitBlobSha": "1f479e042bc6ee80777b2407ca9502e80f0ef30d",
+        "sha256": "63e5a00bda90862504d0d7371a74341cde7919b298151420cf43e467d9562db0"
+      },
+      {
+        "name": "animations/main.animation.json",
+        "bytes": 344895,
+        "gitBlobSha": "d0c048d47c3071fd963e43f897b7c236a2041dd6",
+        "sha256": "be74f91fb2089777d7afe0ea85d1d401b9de758cb21ae5293b0021763ea42fa9"
+      },
+      {
+        "name": "animations/slashblade.animation.json",
+        "bytes": 2027463,
+        "gitBlobSha": "d553d0ffd943d3bc700e3147cddda4ee1aef7db8",
+        "sha256": "f1dd4726914f544561eb75a27e0d53006532e92e559e941619da0b5a5af17066"
+      },
+      {
+        "name": "animations/tac.animation.json",
+        "bytes": 198317,
+        "gitBlobSha": "2a08893600943e3dced54d8e4edc752e66b2daaa",
+        "sha256": "aacac07bf78601dc627ee61ac88cb416d92ba54a1abf061d4b1782eb3b5d53cc"
+      },
+      {
+        "name": "animations/tlm.animation.json",
+        "bytes": 52138,
+        "gitBlobSha": "d19239fdbf7cec58b8165cd3a7d9e70ccd6b6362",
+        "sha256": "45cd4262cf8b3563d99fdb9c7b89e5ebdc517ac5e5c68bae4486847f9f69f384"
+      },
+      {
+        "name": "avatar/Maks.png",
+        "bytes": 20653,
+        "gitBlobSha": "955b104b1b0909e775883d985ecfe3023c1aae90",
+        "sha256": "a2f29ba0d412e2f6b9175dde307438f6f9293fb08f715fb29302190224981f98"
+      },
+      {
+        "name": "avatar/Ykisan.png",
+        "bytes": 23839,
+        "gitBlobSha": "3852c82b20c81a82c2230460e8ad48d6cfcab9bb",
+        "sha256": "db03ea7ff57a2c66ab99518ea4a5f6a177ee3e59b717f166d8f6070f411496fa"
+      },
+      {
+        "name": "controller/controllers.json",
+        "bytes": 9066,
+        "gitBlobSha": "7000938e4e23f8789daa5f80606b58a76a89da0c",
+        "sha256": "167abfb3b422bf0a06df2a0c2d17d0d497dfb53d031138e44a0c955d348944ea"
+      },
+      {
+        "name": "models/arm.json",
+        "bytes": 68438,
+        "gitBlobSha": "e63b5667c689268babb5944098003b385cb4b6a5",
+        "sha256": "65d2495f13d9094f03c5d66a10ed1afa8bbe9d7f33d7295f446e411e3a9642e8"
+      },
+      {
+        "name": "models/main.json",
+        "bytes": 1352481,
+        "gitBlobSha": "353c35adca9736ab9435d671d6efbc7b6375711c",
+        "sha256": "651b8ebd400e74a70c55eede9926e35055278bfef7df319380acabc57d73f12c"
+      },
+      {
+        "name": "textures/default.png",
+        "bytes": 292373,
+        "gitBlobSha": "7154afba9b383138bfad1dd2a2f4147dff315336",
+        "sha256": "61ef5662e4addf23f0d8fa6fe9879deb1a1877a444cd97d97201959a5e7120f7"
+      },
+      {
+        "name": "ysm.json",
+        "bytes": 6345,
+        "gitBlobSha": "360ee4d8c6016b7c0c501f08fb71aba0233a039c",
+        "sha256": "8444a1582993c6e0d304be494530f7830e4729d66fda8fa563ec86857de4845f"
+      }
+    ],
+    "geometry": [
+      {
+        "identifier": "geometry.claude_orange.main",
+        "boneCount": 170
+      }
+    ],
+    "hasAudio": false
+  },
+  "attribution": {
+    "model": "Maks",
+    "animation": "Ykisan",
+    "adaptation": "muxueliunian"
+  },
+  "referencedArtwork": {
+    "declaredUrl": "https://xn--pssy23gqgbz2d718b.com/zh-hant/works/claude202610030001.html",
+    "catalogedUrl": "https://xn--pssy23gqgbz2d718b.com/works/claude202610030001.html",
+    "evidence": {
+      "path": "content/research/2026-11-23/claude-orange-dress-source-chain.json",
+      "sha256": "58da1090f598ec69e4274e1c205cd1afaa1cb75b16c115927abb1329a407dd53",
+      "kind": "browser-metadata-extract"
+    }
+  },
+  "relatedModelDemonstration": {
+    "url": "https://www.bilibili.com/video/BV1rzgW6FEnN/",
+    "sourceSha256": "21af60ff76afcb41695cd98752bf39c84ebd69dfa39e2e1975b14dc19146020c",
+    "descriptionSha256": "2cae24bc640fb4730172918644e1eb76461c204edc0aff33f617c06621043376",
+    "credits": {
+      "model": "Maks",
+      "rigging": "Ykisan"
+    }
+  }
+}

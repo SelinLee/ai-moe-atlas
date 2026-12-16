@@ -306,6 +306,10 @@ GPT 白竜娘と Claude のチャットスタンプを追加。 [GPT 白竜娘](
 
 ### 🧩 可動モデルとリギング
 
+YSM モデルを2件追加。蒙德砍壬のバケツ大肥魚には配布動画、原カバー、プロジェクトとモデル制作者のクレジットを掲載。muxueliunian のオレンジのドレスの Claude は音声なしの版で、利用条件、Maks と Ykisan の原工程のクレジット、衣装の参考資料を確認できます。配布 ZIP の13ファイルはリリースタグの Git ファイルと一致しました。 [バケツ大肥魚](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#mengde-bucket-fat-fish-ysm) · [オレンジのドレスの Claude](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#muxueliunian-claude-orange-ysm) · [配布版の確認記録](../content/research/2026-12-16/muxueliunian-claude-orange-ysm.json)
+
+Andersen216 のクジラ娘 Live2D 項目に、モデル制作者である氵六青の公開動画を追加。プラグインの利用条件と後日のデモも確認できます。 [Live2D の出典](../content/research/2026-12-16/liu-qing-live2d-creator-publication-chain.json)
+
 hanamori による王子チャッピーの制作記を追加。Blender の指のボーン、ウェイト調整、AR 展示が紹介され、作者公開のカバーにリンクしています。 [王子チャッピー · Blender と AR 制作記](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#hanamori-chappy-prince-blender-production)
 
 [カニの Claude · YSM モデル配布](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs&type=ysm#ccci202-claude-ysm) · ccci202 の紹介動画に入手方法があります。ファイルとリギングの動作は未確認です。
@@ -383,6 +387,8 @@ Workfine の制作回顧、カワムラ と Ali の AI 4コマなど、作者の
 <a id="animations"></a>
 
 ### 🎬 アニメ・動画二次創作
+
+GNwork のクジラ娘モデルのデモを再確認し、モデル制作とモーション設定のクレジットを確認。12月16日の公式累計いいね数は15,166でした。 [いいね数の記録](../content/research/2026-12-16/bilibili-cumulative-likes-december-16-model-demonstration.json)
 
 12月16日に再確認対象50本を調べ、47本の累計いいね数を更新。最新データが得られなかった3本は前回の確認値を掲載しています。未ランクの候補18本も確認待ちです。 タイトル内の話数が変わった2本は原投稿カバーも確認しました。 [いいね数の記録](../content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json)
 

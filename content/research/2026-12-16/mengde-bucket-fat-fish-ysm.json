@@ -1,0 +1,46 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "bvid": "BV1AdhF69E9L",
+  "url": "https://www.bilibili.com/video/BV1AdhF69E9L/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1AdhF69E9L",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-16T03:47:42.131Z",
+  "sourceSha256": "7fb1e9b810c0fd06a6b3d73058843cf5fdf75ab0512d5942b619d1d18b61b150",
+  "descriptionSha256": "b41f7ec21a1602f48ecc84b3049e1f7af6e7b78d7bbc18763d7e2fbc87a65a7a",
+  "metadata": {
+    "bvid": "BV1AdhF69E9L",
+    "title": "【ysm免费分享/完全开源】【deepseek】在mc养一只呆傻的铁桶肥鱼？分享整个工程，欢迎二创和使用",
+    "owner": {
+      "mid": 1931150416,
+      "name": "蒙德砍壬"
+    },
+    "pubdate": 1787801003,
+    "duration": 90
+  },
+  "likes": 2622,
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/67a1f88be2b5601b1ccc4755e69aa813357af559.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-16T03:47:45.671Z",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 278651,
+    "sha256": "fe2cf4a2dca10e80a4b3b2aacb7fe6f029cf4479e831af1caec53a1afbedf834"
+  },
+  "scope": "Bilibili identifies the uploader and declares the original cover. The description credits the character designs and the model maker and links dsV4P.zip through the uploader’s Quark share.",
+  "attribution": {
+    "uploader": "蒙德砍壬",
+    "modelMaker": "羊毛猫老师",
+    "designs": [
+      "上善无形",
+      "ZipZipPipe",
+      "蒙德砍壬"
+    ]
+  },
+  "distribution": {
+    "url": "https://pan.quark.cn/s/1e1861a5553a",
+    "archiveName": "dsV4P.zip",
+    "terms": "The uploader asks to be notified about model alterations. Follow the original video and package terms."
+  }
+}

@@ -306,6 +306,10 @@ Find chat stickers, paired reactions and expression variants by character or moo
 
 ### 🧩 Rigged models
 
+Added two YSM releases. Mengde’s Bucket Fat Fish links to the distribution video, original cover, project files and model-maker credit. The audio-free Claude in an Orange Dress release records the creator’s terms, the upstream credits for Maks and Ykisan, and its dress reference. All 13 members match the Git files at the release tag. [Bucket Fat Fish](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#mengde-bucket-fat-fish-ysm) · [Claude in an Orange Dress](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#muxueliunian-claude-orange-ysm) · [Release verification](../content/research/2026-12-16/muxueliunian-claude-orange-ysm.json)
+
+The Andersen216 Whale Girl Live2D entry now links to the model maker’s publication by 氵六青, alongside the plugin’s terms and later demo. [Live2D source history](../content/research/2026-12-16/liu-qing-live2d-creator-publication-chain.json)
+
 Added hanamori’s Prince Chappy production notes. The article shows finger bones, weight adjustments and the AR presentation, and the directory links the creator’s cover. [Prince Chappy · Blender and AR production notes](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#hanamori-chappy-prince-blender-production)
 
 [Claude the Little Crab · YSM model](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs&type=ysm#ccci202-claude-ysm) · See ccci202’s video for access instructions. The files and rig have yet to be tested.
@@ -383,6 +387,8 @@ Six Gemini side stories by 萤火之森QWQ have been verified, including the cre
 <a id="animations"></a>
 
 ### 🎬 Animation & fan videos
+
+Rechecked the GNwork Whale Girl demo and its modeling and animation-rigging credits. Bilibili recorded 15,166 cumulative likes on December 16. [Like snapshot](../content/research/2026-12-16/bilibili-cumulative-likes-december-16-model-demonstration.json)
 
 On December 16, 50 due uploads were checked and 47 cumulative like counts were refreshed. The last verified counts remain on 3 uploads whose latest data was unavailable. There are 18 unranked candidates awaiting verification. The episode number and original cover were rechecked for two retitled uploads. [Like snapshot](../content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json)
 

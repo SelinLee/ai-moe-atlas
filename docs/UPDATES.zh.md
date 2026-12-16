@@ -306,6 +306,10 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 
 ### 🧩 可动模型与绑定
 
+新增两套 YSM 模型。蒙德砍壬的铁桶肥鱼附发布视频、原封面、工程入口和模型制作者署名。muxueliunian 的 Claude 暖橙长裙静音版附作者授权说明、Maks 与 Ykisan 的原工程署名和橘白礼服参考出处。发行包的 13 个文件均与发布标签下的 Git 文件一致。 [铁桶肥鱼](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#mengde-bucket-fat-fish-ysm) · [Claude 暖橙长裙](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#muxueliunian-claude-orange-ysm) · [发行包核验](../content/research/2026-12-16/muxueliunian-claude-orange-ysm.json)
+
+为 Andersen216 的鲸鱼娘 Live2D 条目补上模型制作者氵六青的发布视频，同时保留插件的使用条件和后续演示。 [Live2D 来源链](../content/research/2026-12-16/liu-qing-live2d-creator-publication-chain.json)
+
 收录 hanamori 用 Blender 制作王子 Chappy 的记录。文章展示手指骨骼、权重调整和 AR 呈现，目录链接作者封面。 [王子 Chappy · Blender 与 AR 制作](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#hanamori-chappy-prince-blender-production)
 
 [小克螃蟹 · YSM 模型发布](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs&type=ysm#ccci202-claude-ysm) · 查看 ccci202 的模型介绍和获取说明。模型文件与绑定效果尚未测试。
@@ -383,6 +387,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 <a id="animations"></a>
 
 ### 🎬 动画与视频二创
+
+复查 GNwork 团队的鲸鱼娘模型演示及模型、动作绑定署名。12 月 16 日的官方累计点赞为 15,166。 [点赞快照](../content/research/2026-12-16/bilibili-cumulative-likes-december-16-model-demonstration.json)
 
 12 月 16 日复查 50 条到期作品，更新 47 条累计点赞。3 条未取得新数据，保留上次有效记录。另有 18 条未入榜候选待核。同时核对两条修改过期数的投稿及其原封面。 [榜单快照](../content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json)
 
