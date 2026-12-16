@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "scope": "source-metadata-only",
   "pendingAnimationEvidence": {
     "path": "content/research/2026-12-14/bilibili-cumulative-likes-december-14-pending-and-missing-cover.json",
@@ -315,6 +315,26 @@
           "role": "artwork-terms",
           "title": "CrossPet · 角色立绘与设定授权",
           "url": "https://github.com/lokicorvus/crosspet/blob/8954eb8f7f69fcfb8d35e9deceeb78e10c804402/characters/LICENSE.md"
+        },
+        {
+          "role": "current-project-documentation",
+          "title": "CrossPet · Costumes and project credits",
+          "url": "https://github.com/lokicorvus/crosspet/blob/43eaeffad8463bcdb19f186603ac87cd35975e2a/README.md"
+        },
+        {
+          "role": "creator-portrait",
+          "title": "CrossPet · DeepSeek Hoodie (卫衣)",
+          "url": "https://github.com/lokicorvus/crosspet/blob/43eaeffad8463bcdb19f186603ac87cd35975e2a/characters/deepseek-hoodie/portrait.webp"
+        },
+        {
+          "role": "creator-portrait",
+          "title": "CrossPet · GPT Dragon Onesie (龙崽连体服)",
+          "url": "https://github.com/lokicorvus/crosspet/blob/43eaeffad8463bcdb19f186603ac87cd35975e2a/characters/gpt-onesie/portrait.webp"
+        },
+        {
+          "role": "creator-portrait",
+          "title": "CrossPet · Gemini Magician (魔术师)",
+          "url": "https://github.com/lokicorvus/crosspet/blob/43eaeffad8463bcdb19f186603ac87cd35975e2a/characters/gemini-magician/portrait.webp"
         }
       ],
       "verification": {
@@ -752,13 +772,13 @@
         }
       ],
       "likes": {
-        "count": 336329,
-        "observedAt": "2026-12-15T08:12:56.563Z",
+        "count": 336500,
+        "observedAt": "2026-12-16T03:30:38.609Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1LBnb6aERV",
         "evidence": {
-          "path": "content/research/2026-12-15/bilibili-cumulative-likes-december-15-top-twenty.json",
-          "sha256": "fb6f797f7aec634f7821c655eaf0ce91076f710c007dd0ba7852f1ac0aa3cfba",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       },
       "publishedAt": "2026-10-23T09:00:00.000Z"
@@ -813,13 +833,13 @@
         "kind": "browser-metadata-extract"
       },
       "likes": {
-        "count": 214299,
-        "observedAt": "2026-12-15T08:13:10.595Z",
+        "count": 214385,
+        "observedAt": "2026-12-16T03:30:51.895Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1gVHA6mEbS",
         "evidence": {
-          "path": "content/research/2026-12-15/bilibili-cumulative-likes-december-15-top-twenty.json",
-          "sha256": "fb6f797f7aec634f7821c655eaf0ce91076f710c007dd0ba7852f1ac0aa3cfba",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       },
       "publishedAt": "2026-10-24T02:36:46.000Z"
@@ -872,13 +892,13 @@
       "subtype": "story",
       "sourceTitle": "【新宿决战】DeepSeek娘VS豆包",
       "likes": {
-        "count": 260261,
-        "observedAt": "2026-12-15T08:13:03.686Z",
+        "count": 260341,
+        "observedAt": "2026-12-16T03:30:45.494Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1dsai6CErz",
         "evidence": {
-          "path": "content/research/2026-12-15/bilibili-cumulative-likes-december-15-top-twenty.json",
-          "sha256": "fb6f797f7aec634f7821c655eaf0ce91076f710c007dd0ba7852f1ac0aa3cfba",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       },
       "publishedAt": "2026-09-27T23:30:00.000Z"
@@ -1000,13 +1020,13 @@
       "subtype": "mv",
       "sourceTitle": "deepseek 翻唱《人是猫》真完整版，大肥鱼觉得人和猫一样可爱,所以人是猫",
       "likes": {
-        "count": 474162,
-        "observedAt": "2026-12-15T08:12:54.222Z",
+        "count": 474390,
+        "observedAt": "2026-12-16T03:30:37.082Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fYpn6SEk9",
         "evidence": {
-          "path": "content/research/2026-12-15/bilibili-cumulative-likes-december-15-top-twenty.json",
-          "sha256": "fb6f797f7aec634f7821c655eaf0ce91076f710c007dd0ba7852f1ac0aa3cfba",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       },
       "publishedAt": "2026-10-11T14:17:12.000Z"
@@ -1064,13 +1084,13 @@
       "subtype": "mv",
       "sourceTitle": "deepseek 翻唱《人是猫》完整版，大肥鱼觉得人和猫一样可爱,所以人是猫",
       "likes": {
-        "count": 381583,
-        "observedAt": "2026-12-15T08:12:54.906Z",
+        "count": 381630,
+        "observedAt": "2026-12-16T03:30:37.105Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XXHD6sEe7",
         "evidence": {
-          "path": "content/research/2026-12-15/bilibili-cumulative-likes-december-15-top-twenty.json",
-          "sha256": "fb6f797f7aec634f7821c655eaf0ce91076f710c007dd0ba7852f1ac0aa3cfba",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       },
       "publishedAt": "2026-10-08T11:05:14.000Z"
@@ -3211,13 +3231,13 @@
       "subtype": "story",
       "sourceTitle": "大肥鱼：自 由 美 利 鲸",
       "likes": {
-        "count": 248854,
-        "observedAt": "2026-12-15T08:13:05.213Z",
+        "count": 249010,
+        "observedAt": "2026-12-16T03:30:47.003Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YdxR6CE79",
         "evidence": {
-          "path": "content/research/2026-12-15/bilibili-cumulative-likes-december-15-top-twenty.json",
-          "sha256": "fb6f797f7aec634f7821c655eaf0ce91076f710c007dd0ba7852f1ac0aa3cfba",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       },
       "publishedAt": "2026-11-05T09:00:00.000Z"
@@ -4152,6 +4172,11 @@
           "role": "project-roster-publication",
           "title": "CrossPet · README.md",
           "url": "https://github.com/lokicorvus/crosspet/blob/8954eb8f7f69fcfb8d35e9deceeb78e10c804402/README.md"
+        },
+        {
+          "role": "current-artwork-terms",
+          "title": "CrossPet · CC BY-NC-SA 4.0",
+          "url": "https://github.com/lokicorvus/crosspet/blob/43eaeffad8463bcdb19f186603ac87cd35975e2a/characters/LICENSE.md"
         }
       ],
       "verification": {
@@ -4335,13 +4360,13 @@
       "subtype": "mv",
       "sourceTitle": "奶龙＆豆包《Trouble Maker》token没啦【AI MV大赛】",
       "likes": {
-        "count": 249519,
-        "observedAt": "2026-12-15T08:13:05.396Z",
+        "count": 249686,
+        "observedAt": "2026-12-16T03:30:47.166Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1stsZ6iESz",
         "evidence": {
-          "path": "content/research/2026-12-15/bilibili-cumulative-likes-december-15-top-twenty.json",
-          "sha256": "fb6f797f7aec634f7821c655eaf0ce91076f710c007dd0ba7852f1ac0aa3cfba",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       },
       "publishedAt": "2026-10-29T05:09:30.000Z"
@@ -4394,13 +4419,13 @@
       "subtype": "story",
       "sourceTitle": "大肥鱼 炸盆子",
       "likes": {
-        "count": 226428,
-        "observedAt": "2026-12-15T08:13:07.081Z",
+        "count": 226741,
+        "observedAt": "2026-12-16T03:30:48.698Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV15X3n6mEWy",
         "evidence": {
-          "path": "content/research/2026-12-15/bilibili-cumulative-likes-december-15-top-twenty.json",
-          "sha256": "fb6f797f7aec634f7821c655eaf0ce91076f710c007dd0ba7852f1ac0aa3cfba",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       },
       "publishedAt": "2026-07-29T14:10:47.000Z"
@@ -21617,13 +21642,13 @@
       "sourceTitle": "养了大肥鱼以后，家里的米就没够吃过",
       "publishedAt": "2026-11-10T07:09:17.000Z",
       "likes": {
-        "count": 220869,
-        "observedAt": "2026-12-15T08:13:08.614Z",
+        "count": 221070,
+        "observedAt": "2026-12-16T03:30:50.219Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1dGWg67Evr",
         "evidence": {
-          "path": "content/research/2026-12-15/bilibili-cumulative-likes-december-15-top-twenty.json",
-          "sha256": "fb6f797f7aec634f7821c655eaf0ce91076f710c007dd0ba7852f1ac0aa3cfba",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       }
     },
@@ -21676,13 +21701,13 @@
       "sourceTitle": "当家里的大肥鱼被饿了好几个小时以后",
       "publishedAt": "2026-11-13T05:29:16.000Z",
       "likes": {
-        "count": 333905,
-        "observedAt": "2026-12-15T08:12:56.563Z",
+        "count": 334142,
+        "observedAt": "2026-12-16T03:30:38.621Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1GsWv6jErZ",
         "evidence": {
-          "path": "content/research/2026-12-15/bilibili-cumulative-likes-december-15-top-twenty.json",
-          "sha256": "fb6f797f7aec634f7821c655eaf0ce91076f710c007dd0ba7852f1ac0aa3cfba",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       }
     },
@@ -21986,13 +22011,13 @@
       "sourceTitle": "首先大肥鱼没这么智能，其次快给我关掉啊喂！",
       "publishedAt": "2026-11-13T12:14:33.000Z",
       "likes": {
-        "count": 229191,
-        "observedAt": "2026-12-15T08:13:06.899Z",
+        "count": 229318,
+        "observedAt": "2026-12-16T03:30:48.663Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1TLWi6GEfi",
         "evidence": {
-          "path": "content/research/2026-12-15/bilibili-cumulative-likes-december-15-top-twenty.json",
-          "sha256": "fb6f797f7aec634f7821c655eaf0ce91076f710c007dd0ba7852f1ac0aa3cfba",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       }
     },
@@ -51096,13 +51121,13 @@
       "publicationDateBasis": "bilibili-pubdate",
       "publishedAt": "2026-11-17T04:10:18.000Z",
       "likes": {
-        "count": 270738,
-        "observedAt": "2026-12-15T08:13:00.004Z",
+        "count": 270843,
+        "observedAt": "2026-12-16T03:30:43.989Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1izsg6XEG6",
         "evidence": {
-          "path": "content/research/2026-12-15/bilibili-cumulative-likes-december-15-top-twenty.json",
-          "sha256": "fb6f797f7aec634f7821c655eaf0ce91076f710c007dd0ba7852f1ac0aa3cfba",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       },
       "evidence": {
@@ -127327,13 +127352,13 @@
         "scope": "Bilibili view metadata verifies publisher, publication timestamp and cumulative likes. Official playlist membership and explicitly credited links were checked separately."
       },
       "likes": {
-        "count": 261611,
-        "observedAt": "2026-12-15T08:13:01.769Z",
+        "count": 262042,
+        "observedAt": "2026-12-16T03:30:43.988Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Baxj61ESa",
         "evidence": {
-          "path": "content/research/2026-12-15/bilibili-cumulative-likes-december-15-top-twenty.json",
-          "sha256": "fb6f797f7aec634f7821c655eaf0ce91076f710c007dd0ba7852f1ac0aa3cfba",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       }
     },
@@ -205224,6 +205249,16 @@
           "role": "uploader-profile",
           "title": "英年早逝的鳗汁鱼皮",
           "url": "https://space.bilibili.com/351336"
+        },
+        {
+          "role": "previous-episode",
+          "title": "SEED 娘的异世界冒险 05 · 三张纸",
+          "url": "https://www.bilibili.com/video/BV1RoCLzaEmT/"
+        },
+        {
+          "role": "next-episode",
+          "title": "SEED 娘的异世界冒险 07 · 物用",
+          "url": "https://www.bilibili.com/video/BV1r4ywzBES4/"
         }
       ],
       "likes": {
@@ -205411,6 +205446,16 @@
           "role": "uploader-profile",
           "title": "英年早逝的鳗汁鱼皮",
           "url": "https://space.bilibili.com/351336"
+        },
+        {
+          "role": "previous-episode",
+          "title": "SEED 娘的异世界冒险 04 · 回声",
+          "url": "https://www.bilibili.com/video/BV1wECvzFEji/"
+        },
+        {
+          "role": "next-episode",
+          "title": "SEED 娘的异世界冒险 06 · 在途",
+          "url": "https://www.bilibili.com/video/BV1MCCWzVEDF/"
         }
       ],
       "likes": {
@@ -205900,13 +205945,13 @@
         }
       ],
       "likes": {
-        "count": 323277,
-        "observedAt": "2026-12-15T08:12:58.289Z",
+        "count": 325242,
+        "observedAt": "2026-12-16T03:30:40.802Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1J91nzdEqA",
         "evidence": {
-          "path": "content/research/2026-12-15/bilibili-cumulative-likes-december-15-top-twenty.json",
-          "sha256": "fb6f797f7aec634f7821c655eaf0ce91076f710c007dd0ba7852f1ac0aa3cfba",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       }
     },
@@ -205959,13 +206004,13 @@
         }
       ],
       "likes": {
-        "count": 259341,
-        "observedAt": "2026-12-15T08:13:03.684Z",
+        "count": 259346,
+        "observedAt": "2026-12-16T03:30:45.488Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV16VxM6dEeb",
         "evidence": {
-          "path": "content/research/2026-12-15/bilibili-cumulative-likes-december-15-top-twenty.json",
-          "sha256": "fb6f797f7aec634f7821c655eaf0ce91076f710c007dd0ba7852f1ac0aa3cfba",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       }
     },
@@ -206018,13 +206063,13 @@
         }
       ],
       "likes": {
-        "count": 214961,
-        "observedAt": "2026-12-15T08:13:08.600Z",
+        "count": 214968,
+        "observedAt": "2026-12-16T03:30:50.208Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1uaJy6ZE9P",
         "evidence": {
-          "path": "content/research/2026-12-15/bilibili-cumulative-likes-december-15-top-twenty.json",
-          "sha256": "fb6f797f7aec634f7821c655eaf0ce91076f710c007dd0ba7852f1ac0aa3cfba",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       }
     },
@@ -206471,13 +206516,13 @@
         }
       ],
       "likes": {
-        "count": 276099,
-        "observedAt": "2026-12-15T08:13:01.770Z",
+        "count": 281894,
+        "observedAt": "2026-12-16T03:30:42.489Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1NvCLz2EnJ",
         "evidence": {
-          "path": "content/research/2026-12-15/bilibili-cumulative-likes-december-15-top-twenty.json",
-          "sha256": "fb6f797f7aec634f7821c655eaf0ce91076f710c007dd0ba7852f1ac0aa3cfba",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       }
     },
@@ -207608,13 +207653,13 @@
         }
       ],
       "likes": {
-        "count": 307906,
-        "observedAt": "2026-12-15T08:12:58.101Z",
+        "count": 308133,
+        "observedAt": "2026-12-16T03:30:40.764Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Yg4i6xEEt",
         "evidence": {
-          "path": "content/research/2026-12-15/bilibili-cumulative-likes-december-15-top-twenty.json",
-          "sha256": "fb6f797f7aec634f7821c655eaf0ce91076f710c007dd0ba7852f1ac0aa3cfba",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       }
     },
@@ -207677,13 +207722,13 @@
         }
       ],
       "likes": {
-        "count": 214796,
-        "observedAt": "2026-12-15T08:13:10.201Z",
+        "count": 214859,
+        "observedAt": "2026-12-16T03:30:51.717Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV166nW6REyR",
         "evidence": {
-          "path": "content/research/2026-12-15/bilibili-cumulative-likes-december-15-top-twenty.json",
-          "sha256": "fb6f797f7aec634f7821c655eaf0ce91076f710c007dd0ba7852f1ac0aa3cfba",
-          "kind": "browser-metadata-extract"
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       }
     },
@@ -219405,13 +219450,13 @@
         }
       ],
       "likes": {
-        "count": 2,
-        "observedAt": "2026-12-12T17:02:24.728Z",
+        "count": 5,
+        "observedAt": "2026-12-16T03:31:13.514Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fzyPzMENx",
         "evidence": {
-          "path": "content/research/2026-12-13/bilibili-cumulative-likes-december-13-gallery-and-fan-works.json",
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
           "kind": "browser-metadata-extract",
-          "sha256": "5ac376ec9d3b47e1ab705a2e48adfab5c7806c79fca883ec87a82d1582ee53bd"
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       }
     },
@@ -219469,13 +219514,13 @@
         }
       ],
       "likes": {
-        "count": 5,
-        "observedAt": "2026-12-12T17:02:24.728Z",
+        "count": 30,
+        "observedAt": "2026-12-16T03:31:09.021Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1sWyPzEEhQ",
         "evidence": {
-          "path": "content/research/2026-12-13/bilibili-cumulative-likes-december-13-gallery-and-fan-works.json",
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
           "kind": "browser-metadata-extract",
-          "sha256": "5ac376ec9d3b47e1ab705a2e48adfab5c7806c79fca883ec87a82d1582ee53bd"
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       }
     },
@@ -219602,13 +219647,13 @@
         }
       ],
       "likes": {
-        "count": 64,
-        "observedAt": "2026-12-12T17:02:29.765Z",
+        "count": 745,
+        "observedAt": "2026-12-16T03:30:59.900Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1s4yPzjE5d",
         "evidence": {
-          "path": "content/research/2026-12-13/bilibili-cumulative-likes-december-13-gallery-and-fan-works.json",
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
           "kind": "browser-metadata-extract",
-          "sha256": "5ac376ec9d3b47e1ab705a2e48adfab5c7806c79fca883ec87a82d1582ee53bd"
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       }
     },
@@ -219661,13 +219706,13 @@
         }
       ],
       "likes": {
-        "count": 8,
-        "observedAt": "2026-12-12T17:02:34.836Z",
+        "count": 12,
+        "observedAt": "2026-12-16T03:31:09.028Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1QhyNzaEBq",
         "evidence": {
-          "path": "content/research/2026-12-13/bilibili-cumulative-likes-december-13-gallery-and-fan-works.json",
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
           "kind": "browser-metadata-extract",
-          "sha256": "5ac376ec9d3b47e1ab705a2e48adfab5c7806c79fca883ec87a82d1582ee53bd"
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       }
     },
@@ -219720,13 +219765,13 @@
         }
       ],
       "likes": {
-        "count": 3,
-        "observedAt": "2026-12-12T17:02:34.841Z",
+        "count": 66,
+        "observedAt": "2026-12-16T03:31:12.022Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1GhyNzYE3P",
         "evidence": {
-          "path": "content/research/2026-12-13/bilibili-cumulative-likes-december-13-gallery-and-fan-works.json",
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
           "kind": "browser-metadata-extract",
-          "sha256": "5ac376ec9d3b47e1ab705a2e48adfab5c7806c79fca883ec87a82d1582ee53bd"
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       }
     },
@@ -219779,13 +219824,13 @@
         }
       ],
       "likes": {
-        "count": 4,
-        "observedAt": "2026-12-12T17:02:39.226Z",
+        "count": 10,
+        "observedAt": "2026-12-16T03:31:12.017Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rdyNzLETt",
         "evidence": {
-          "path": "content/research/2026-12-13/bilibili-cumulative-likes-december-13-gallery-and-fan-works.json",
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
           "kind": "browser-metadata-extract",
-          "sha256": "5ac376ec9d3b47e1ab705a2e48adfab5c7806c79fca883ec87a82d1582ee53bd"
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       }
     },
@@ -219838,13 +219883,13 @@
         }
       ],
       "likes": {
-        "count": 1,
-        "observedAt": "2026-12-12T17:02:39.231Z",
+        "count": 24,
+        "observedAt": "2026-12-16T03:31:13.516Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV13iyNzFEPa",
         "evidence": {
-          "path": "content/research/2026-12-13/bilibili-cumulative-likes-december-13-gallery-and-fan-works.json",
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
           "kind": "browser-metadata-extract",
-          "sha256": "5ac376ec9d3b47e1ab705a2e48adfab5c7806c79fca883ec87a82d1582ee53bd"
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       }
     },
@@ -219902,13 +219947,13 @@
         }
       ],
       "likes": {
-        "count": 12,
-        "observedAt": "2026-12-12T17:02:42.640Z",
+        "count": 22,
+        "observedAt": "2026-12-16T03:31:06.024Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV13eyNzhEQE",
         "evidence": {
-          "path": "content/research/2026-12-13/bilibili-cumulative-likes-december-13-gallery-and-fan-works.json",
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
           "kind": "browser-metadata-extract",
-          "sha256": "5ac376ec9d3b47e1ab705a2e48adfab5c7806c79fca883ec87a82d1582ee53bd"
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       }
     },
@@ -219976,13 +220021,13 @@
         }
       ],
       "likes": {
-        "count": 29,
-        "observedAt": "2026-12-12T17:02:42.624Z",
+        "count": 63,
+        "observedAt": "2026-12-16T03:31:04.511Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1TdywzUEW4",
         "evidence": {
-          "path": "content/research/2026-12-13/bilibili-cumulative-likes-december-13-gallery-and-fan-works.json",
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
           "kind": "browser-metadata-extract",
-          "sha256": "5ac376ec9d3b47e1ab705a2e48adfab5c7806c79fca883ec87a82d1582ee53bd"
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       }
     },
@@ -220045,13 +220090,13 @@
         }
       ],
       "likes": {
-        "count": 61,
-        "observedAt": "2026-12-12T17:02:46.922Z",
+        "count": 281,
+        "observedAt": "2026-12-16T03:30:59.901Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1VCywzoED7",
         "evidence": {
-          "path": "content/research/2026-12-13/bilibili-cumulative-likes-december-13-gallery-and-fan-works.json",
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
           "kind": "browser-metadata-extract",
-          "sha256": "5ac376ec9d3b47e1ab705a2e48adfab5c7806c79fca883ec87a82d1582ee53bd"
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       }
     },
@@ -220163,13 +220208,13 @@
         }
       ],
       "likes": {
-        "count": 162,
-        "observedAt": "2026-12-12T17:02:49.967Z",
+        "count": 1369,
+        "observedAt": "2026-12-16T03:30:54.928Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XsyAzZECP",
         "evidence": {
-          "path": "content/research/2026-12-13/bilibili-cumulative-likes-december-13-gallery-and-fan-works.json",
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
           "kind": "browser-metadata-extract",
-          "sha256": "5ac376ec9d3b47e1ab705a2e48adfab5c7806c79fca883ec87a82d1582ee53bd"
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       }
     },
@@ -220232,13 +220277,13 @@
         }
       ],
       "likes": {
-        "count": 34,
-        "observedAt": "2026-12-12T17:02:52.826Z",
+        "count": 70,
+        "observedAt": "2026-12-16T03:31:01.518Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ERyczhErT",
         "evidence": {
-          "path": "content/research/2026-12-13/bilibili-cumulative-likes-december-13-gallery-and-fan-works.json",
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
           "kind": "browser-metadata-extract",
-          "sha256": "5ac376ec9d3b47e1ab705a2e48adfab5c7806c79fca883ec87a82d1582ee53bd"
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       }
     },
@@ -220301,13 +220346,13 @@
         }
       ],
       "likes": {
-        "count": 362,
-        "observedAt": "2026-12-12T17:02:55.691Z",
+        "count": 2648,
+        "observedAt": "2026-12-16T03:30:53.411Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hhyAzRESL",
         "evidence": {
-          "path": "content/research/2026-12-13/bilibili-cumulative-likes-december-13-gallery-and-fan-works.json",
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
           "kind": "browser-metadata-extract",
-          "sha256": "5ac376ec9d3b47e1ab705a2e48adfab5c7806c79fca883ec87a82d1582ee53bd"
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       }
     },
@@ -220360,13 +220405,13 @@
         }
       ],
       "likes": {
-        "count": 4,
-        "observedAt": "2026-12-12T17:02:55.675Z",
+        "count": 5,
+        "observedAt": "2026-12-16T03:31:10.523Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kBCfzYESE",
         "evidence": {
-          "path": "content/research/2026-12-13/bilibili-cumulative-likes-december-13-gallery-and-fan-works.json",
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
           "kind": "browser-metadata-extract",
-          "sha256": "5ac376ec9d3b47e1ab705a2e48adfab5c7806c79fca883ec87a82d1582ee53bd"
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       }
     },
@@ -220466,13 +220511,13 @@
         }
       ],
       "likes": {
-        "count": 30,
-        "observedAt": "2026-12-12T17:02:58.503Z",
+        "count": 723,
+        "observedAt": "2026-12-16T03:31:03.012Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1JtyFzFEaM",
         "evidence": {
-          "path": "content/research/2026-12-13/bilibili-cumulative-likes-december-13-gallery-and-fan-works.json",
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
           "kind": "browser-metadata-extract",
-          "sha256": "5ac376ec9d3b47e1ab705a2e48adfab5c7806c79fca883ec87a82d1582ee53bd"
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       }
     },
@@ -220525,13 +220570,13 @@
         }
       ],
       "likes": {
-        "count": 11,
-        "observedAt": "2026-12-12T17:03:01.149Z",
+        "count": 13,
+        "observedAt": "2026-12-16T03:31:07.539Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kJyFzvEZk",
         "evidence": {
-          "path": "content/research/2026-12-13/bilibili-cumulative-likes-december-13-gallery-and-fan-works.json",
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
           "kind": "browser-metadata-extract",
-          "sha256": "5ac376ec9d3b47e1ab705a2e48adfab5c7806c79fca883ec87a82d1582ee53bd"
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       }
     },
@@ -220551,7 +220596,7 @@
         "en": "On day 61, a new neighbor called Astra moves into the computer and the welcome party turns into a demolition scene.",
         "ja": "シリーズ61日目。パソコンに Astra が引っ越してきた途端、歓迎会は家を壊す騒ぎになる。"
       },
-      "sourceTitle": "新邻居GPT Astra 6.3刚来就拆我家【B站AI创造公开赛】【Day 61】",
+      "sourceTitle": "新邻居GPT Astra 6.3刚来就拆我家【B站AI创造公开赛】【Day 59】",
       "publisher": "Claude大小姐在B站",
       "url": "https://www.bilibili.com/video/BV1CDyNzUEWh/",
       "rights": {
@@ -220565,16 +220610,16 @@
       "publicationDate": "2026-12-12",
       "publicationDateBasis": "bilibili-pubdate",
       "evidence": {
-        "path": "content/research/2026-12-13/bv1cdynzuewh.json",
+        "path": "content/research/2026-12-16/bv1cdynzuewh-retitled.json",
         "kind": "browser-metadata-extract",
-        "sha256": "e043fcc25f7587eee031a81a1c1c61956bf0f801023a7ab74391b4377c2f9ad3"
+        "sha256": "b3fe432529790db864b28b20da93e379e3d58362e03332eb52cf2ac644a346d4"
       },
       "verification": {
         "result": "metadata-verified",
         "method": "isolated-headless-google-chrome",
         "httpStatus": 200,
-        "attemptedAt": "2026-12-12T17:03:01.115Z",
-        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+        "attemptedAt": "2026-12-16T03:35:34.290Z",
+        "scope": "Bilibili changed the displayed episode number in the title. The BV ID, publisher account, publication time and duration match the earlier evidence. The declared cover was retrieved and hashed."
       },
       "relations": [
         {
@@ -220584,13 +220629,13 @@
         }
       ],
       "likes": {
-        "count": 146,
-        "observedAt": "2026-12-12T17:03:01.115Z",
+        "count": 479,
+        "observedAt": "2026-12-16T03:35:34.290Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1CDyNzUEWh",
         "evidence": {
-          "path": "content/research/2026-12-13/bilibili-cumulative-likes-december-13-gallery-and-fan-works.json",
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
           "kind": "browser-metadata-extract",
-          "sha256": "5ac376ec9d3b47e1ab705a2e48adfab5c7806c79fca883ec87a82d1582ee53bd"
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       }
     },
@@ -220653,13 +220698,13 @@
         }
       ],
       "likes": {
-        "count": 914,
-        "observedAt": "2026-12-12T17:03:04.319Z",
+        "count": 1554,
+        "observedAt": "2026-12-16T03:30:53.427Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Z3yczfE3i",
         "evidence": {
-          "path": "content/research/2026-12-13/bilibili-cumulative-likes-december-13-gallery-and-fan-works.json",
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
           "kind": "browser-metadata-extract",
-          "sha256": "5ac376ec9d3b47e1ab705a2e48adfab5c7806c79fca883ec87a82d1582ee53bd"
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       }
     },
@@ -220679,7 +220724,7 @@
         "en": "On day 55, Fat Fish races to the cafeteria carrying a bowl and discovers the path has frozen over.",
         "ja": "シリーズ55日目。お椀を手に食堂へ走る大きな魚は、凍った道で止まれなくなる。"
       },
-      "sourceTitle": "路结冰了，大肥鱼刹不住了【B站AI创造公开赛】【Day 55】",
+      "sourceTitle": "路结冰了，大肥鱼刹不住了【B站AI创造公开赛】【Day 57】",
       "publisher": "Claude大小姐在B站",
       "url": "https://www.bilibili.com/video/BV11HC8zQE1m/",
       "rights": {
@@ -220693,16 +220738,16 @@
       "publicationDate": "2026-12-12",
       "publicationDateBasis": "bilibili-pubdate",
       "evidence": {
-        "path": "content/research/2026-12-13/bv11hc8zqe1m.json",
+        "path": "content/research/2026-12-16/bv11hc8zqe1m-retitled.json",
         "kind": "browser-metadata-extract",
-        "sha256": "04749af56d090632033e2207f07ddaa785b5c484b91fb1fca5598694f79b527c"
+        "sha256": "918120a1ebbb45aa74072faa1b536cccc42bfb0d6878b035ccd7fa3936bb887c"
       },
       "verification": {
         "result": "metadata-verified",
         "method": "isolated-headless-google-chrome",
         "httpStatus": 200,
-        "attemptedAt": "2026-12-12T17:03:04.299Z",
-        "scope": "The official video response confirms uploader, publication time and original cover. The displayed cover links to the file declared by the upload."
+        "attemptedAt": "2026-12-16T03:35:34.291Z",
+        "scope": "Bilibili changed the displayed episode number in the title. The BV ID, publisher account, publication time and duration match the earlier evidence. The declared cover was retrieved and hashed."
       },
       "relations": [
         {
@@ -220712,13 +220757,13 @@
         }
       ],
       "likes": {
-        "count": 195,
-        "observedAt": "2026-12-12T17:03:04.299Z",
+        "count": 315,
+        "observedAt": "2026-12-16T03:35:34.291Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV11HC8zQE1m",
         "evidence": {
-          "path": "content/research/2026-12-13/bilibili-cumulative-likes-december-13-gallery-and-fan-works.json",
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
           "kind": "browser-metadata-extract",
-          "sha256": "5ac376ec9d3b47e1ab705a2e48adfab5c7806c79fca883ec87a82d1582ee53bd"
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       }
     },
@@ -220771,13 +220816,13 @@
         }
       ],
       "likes": {
-        "count": 32,
-        "observedAt": "2026-12-12T17:03:07.540Z",
+        "count": 42,
+        "observedAt": "2026-12-16T03:31:03.008Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1r1C4zBE9v",
         "evidence": {
-          "path": "content/research/2026-12-13/bilibili-cumulative-likes-december-13-gallery-and-fan-works.json",
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
           "kind": "browser-metadata-extract",
-          "sha256": "5ac376ec9d3b47e1ab705a2e48adfab5c7806c79fca883ec87a82d1582ee53bd"
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       }
     },
@@ -220830,13 +220875,13 @@
         }
       ],
       "likes": {
-        "count": 91,
-        "observedAt": "2026-12-12T17:03:07.540Z",
+        "count": 170,
+        "observedAt": "2026-12-16T03:30:58.412Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1MCCHzvENx",
         "evidence": {
-          "path": "content/research/2026-12-13/bilibili-cumulative-likes-december-13-gallery-and-fan-works.json",
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
           "kind": "browser-metadata-extract",
-          "sha256": "5ac376ec9d3b47e1ab705a2e48adfab5c7806c79fca883ec87a82d1582ee53bd"
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       }
     },
@@ -220894,13 +220939,13 @@
         }
       ],
       "likes": {
-        "count": 57,
-        "observedAt": "2026-12-12T17:03:10.137Z",
+        "count": 76,
+        "observedAt": "2026-12-16T03:31:01.396Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ikCEzBETD",
         "evidence": {
-          "path": "content/research/2026-12-13/bilibili-cumulative-likes-december-13-gallery-and-fan-works.json",
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
           "kind": "browser-metadata-extract",
-          "sha256": "5ac376ec9d3b47e1ab705a2e48adfab5c7806c79fca883ec87a82d1582ee53bd"
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       }
     },
@@ -220953,13 +220998,13 @@
         }
       ],
       "likes": {
-        "count": 162,
-        "observedAt": "2026-12-12T17:03:10.122Z",
+        "count": 839,
+        "observedAt": "2026-12-16T03:30:56.427Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1VrCtzcEXw",
         "evidence": {
-          "path": "content/research/2026-12-13/bilibili-cumulative-likes-december-13-gallery-and-fan-works.json",
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
           "kind": "browser-metadata-extract",
-          "sha256": "5ac376ec9d3b47e1ab705a2e48adfab5c7806c79fca883ec87a82d1582ee53bd"
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       }
     },
@@ -221012,13 +221057,13 @@
         }
       ],
       "likes": {
-        "count": 85,
-        "observedAt": "2026-12-12T17:03:12.872Z",
+        "count": 110,
+        "observedAt": "2026-12-16T03:30:58.413Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1GekSzHEnP",
         "evidence": {
-          "path": "content/research/2026-12-13/bilibili-cumulative-likes-december-13-gallery-and-fan-works.json",
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
           "kind": "browser-metadata-extract",
-          "sha256": "5ac376ec9d3b47e1ab705a2e48adfab5c7806c79fca883ec87a82d1582ee53bd"
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       }
     },
@@ -221081,13 +221126,13 @@
         }
       ],
       "likes": {
-        "count": 29,
-        "observedAt": "2026-12-12T17:03:12.883Z",
+        "count": 492,
+        "observedAt": "2026-12-16T03:31:04.530Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vCyPzvEsR",
         "evidence": {
-          "path": "content/research/2026-12-13/bilibili-cumulative-likes-december-13-gallery-and-fan-works.json",
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
           "kind": "browser-metadata-extract",
-          "sha256": "5ac376ec9d3b47e1ab705a2e48adfab5c7806c79fca883ec87a82d1582ee53bd"
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       }
     },
@@ -221140,13 +221185,13 @@
         }
       ],
       "likes": {
-        "count": 1,
-        "observedAt": "2026-12-12T17:03:15.529Z",
+        "count": 50,
+        "observedAt": "2026-12-16T03:31:16.068Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kuyNzmECM",
         "evidence": {
-          "path": "content/research/2026-12-13/bilibili-cumulative-likes-december-13-gallery-and-fan-works.json",
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
           "kind": "browser-metadata-extract",
-          "sha256": "5ac376ec9d3b47e1ab705a2e48adfab5c7806c79fca883ec87a82d1582ee53bd"
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       }
     },
@@ -221199,13 +221244,13 @@
         }
       ],
       "likes": {
-        "count": 1,
-        "observedAt": "2026-12-12T17:03:18.381Z",
+        "count": 293,
+        "observedAt": "2026-12-16T03:31:16.068Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1M4CozPE5q",
         "evidence": {
-          "path": "content/research/2026-12-13/bilibili-cumulative-likes-december-13-gallery-and-fan-works.json",
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
           "kind": "browser-metadata-extract",
-          "sha256": "5ac376ec9d3b47e1ab705a2e48adfab5c7806c79fca883ec87a82d1582ee53bd"
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       }
     },
@@ -221263,13 +221308,13 @@
         }
       ],
       "likes": {
-        "count": 10,
-        "observedAt": "2026-12-12T17:03:21.870Z",
+        "count": 383,
+        "observedAt": "2026-12-16T03:31:07.513Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1UWCozNEYz",
         "evidence": {
-          "path": "content/research/2026-12-13/bilibili-cumulative-likes-december-13-gallery-and-fan-works.json",
+          "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json",
           "kind": "browser-metadata-extract",
-          "sha256": "5ac376ec9d3b47e1ab705a2e48adfab5c7806c79fca883ec87a82d1582ee53bd"
+          "sha256": "844644660cb4b0b43b25b3c696aaf57163cf2ff6bcbd7dbc45cb8d3e6aca91c0"
         }
       }
     },
@@ -227114,6 +227159,716 @@
           "url": "https://github.com/ninondev/cc-coco/blob/9104115a43b2e2a44e9b472030e699e221383fa4/demo.png"
         }
       ]
+    },
+    {
+      "id": "mangxy-opencode-mascot",
+      "category": "interactive",
+      "title": {
+        "zh": "OpenCode Mascot · ASCII 终端伙伴",
+        "en": "OpenCode Mascot · ASCII terminal companions",
+        "ja": "OpenCode Mascot · ASCII 端末コンパニオン"
+      },
+      "sourceTitle": "opencode-mascot",
+      "publisher": "mangxy",
+      "url": "https://github.com/mangxy/opencode-mascot/blob/b4765c4f561f7704775a57ca35ff6b1cd196f8fc/README.md",
+      "addedAt": "2026-12-15",
+      "publicationDate": null,
+      "summary": {
+        "zh": "OpenCode 的终端宠物插件。作者展示紫发角色 yueer、包子和猫三款 ASCII 形象，以及工作时的动效。",
+        "en": "An OpenCode terminal mascot plugin featuring three ASCII characters: purple-haired yueer, a bao bun and a cat. The creator’s demo shows the animations while working.",
+        "ja": "OpenCode の端末ペット。紫髪の yueer、包子、猫の3種類を ASCII で表示し、作業中の動作を作者のデモで確認できます。"
+      },
+      "rights": {
+        "zh": "项目源码采用 MIT。角色与演示提供作者固定版入口，素材再利用条件按原项目核对。",
+        "en": "The project code uses MIT. The catalog links to the creator’s pinned characters and demo. Check the project for artwork reuse terms.",
+        "ja": "プロジェクトのコードは MIT。キャラクターとデモは作者の固定版にリンクし、素材の再利用条件は原典を参照。"
+      },
+      "evidence": {
+        "path": "content/research/2026-12-15/mangxy-opencode-mascot.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "cac83b4e3e799f4005aa8e38f3da82382d8745d3eb33ce086d15e238b4508c38"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-15T12:52:27.351Z",
+        "scope": "The pinned README documents the OpenCode mascot and references the demo GIF. The image and the README match the exact Git objects."
+      },
+      "relations": [
+        {
+          "role": "project-code-license",
+          "title": "MIT · source code",
+          "url": "https://github.com/mangxy/opencode-mascot/blob/b4765c4f561f7704775a57ca35ff6b1cd196f8fc/LICENSE"
+        },
+        {
+          "role": "project-documentation",
+          "title": "OpenCode Mascot · 中文说明",
+          "url": "https://github.com/mangxy/opencode-mascot/blob/b4765c4f561f7704775a57ca35ff6b1cd196f8fc/README_zh-CN.md"
+        }
+      ]
+    },
+    {
+      "id": "bv1ttk8z9efh",
+      "category": "animation",
+      "subtype": "story",
+      "bvid": "BV1ttk8z9EFh",
+      "title": {
+        "zh": "SEED 娘的异世界冒险 01 · 无籍者",
+        "en": "Seed Girl’s Adventure in Another World 01 · The Unregistered",
+        "ja": "SEED 娘の異世界冒険 01 · 無籍者"
+      },
+      "publisher": "英年早逝的鳗汁鱼皮",
+      "url": "https://www.bilibili.com/video/BV1ttk8z9EFh/",
+      "sourceTitle": "【漫剧】SEED娘的异世界冒险 第一话：无籍者｜被当成bug打包进游戏世界的AI娘",
+      "summary": {
+        "zh": "一场深夜打包把 SEED 娘带进自己参与开发的异世界。",
+        "en": "A late-night build sends Seed Girl into the game world she helped develop.",
+        "ja": "深夜のビルドで、SEED 娘が開発に関わった異世界へ。"
+      },
+      "rights": {
+        "zh": "目录链接原投稿和公开封面；角色设计、音乐及其他素材按各自来源的条件使用。",
+        "en": "The directory links to the original upload and public cover. Reuse of designs, music and other material follows the respective sources’ terms.",
+        "ja": "原投稿と公開カバーへリンク。キャラクターデザインや楽曲などの利用条件は素材ごとの出典を参照。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-15",
+      "publicationDate": "2026-12-05",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-05T01:42:03.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-15/bv1ttk8z9efh.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "55e7ead4687d50da7d201e1faa3579671c37a4825a95634b7608d82a751c8767"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-15T12:53:08.795Z",
+        "scope": "The official Bilibili view response confirms this upload, cumulative likes and the uploader’s cover URL. The cover bytes were checked and the cover and description digests were recorded."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "英年早逝的鳗汁鱼皮",
+          "url": "https://space.bilibili.com/351336"
+        },
+        {
+          "role": "next-episode",
+          "title": "SEED 娘的异世界冒险 02 · 通行证",
+          "url": "https://www.bilibili.com/video/BV1HCkazHEvM/"
+        }
+      ],
+      "likes": {
+        "count": 4,
+        "observedAt": "2026-12-15T12:53:08.795Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ttk8z9EFh",
+        "evidence": {
+          "path": "content/research/2026-12-15/bilibili-cumulative-likes-december-15-seed-and-new-shorts.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "4ebce3a823c7531eb26ffc3c6b55d2fd9a8dcad63e409a78a2db7d9d4484172c"
+        }
+      },
+      "durationSeconds": 339
+    },
+    {
+      "id": "bv1hckazhevm",
+      "category": "animation",
+      "subtype": "story",
+      "bvid": "BV1HCkazHEvM",
+      "title": {
+        "zh": "SEED 娘的异世界冒险 02 · 通行证",
+        "en": "Seed Girl’s Adventure in Another World 02 · The Pass",
+        "ja": "SEED 娘の異世界冒険 02 · 通行証"
+      },
+      "publisher": "英年早逝的鳗汁鱼皮",
+      "url": "https://www.bilibili.com/video/BV1HCkazHEvM/",
+      "sourceTitle": "【漫剧】SEED娘的异世界冒险 第二话：通行证｜一张假纸、一个真印，三十息过三道门",
+      "summary": {
+        "zh": "她试图为自己创造一张只能维持三十息的通行证。",
+        "en": "She tries to create a pass that lasts just thirty breaths.",
+        "ja": "三十息だけ有効な通行証を作ろうとする回。"
+      },
+      "rights": {
+        "zh": "目录链接原投稿和公开封面；角色设计、音乐及其他素材按各自来源的条件使用。",
+        "en": "The directory links to the original upload and public cover. Reuse of designs, music and other material follows the respective sources’ terms.",
+        "ja": "原投稿と公開カバーへリンク。キャラクターデザインや楽曲などの利用条件は素材ごとの出典を参照。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-15",
+      "publicationDate": "2026-12-05",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-05T03:24:44.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-15/bv1hckazhevm.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "c467de55aac3a0bc6e57b6c8d62d068b797efc4190f824a715fa32f5796c8458"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-15T12:53:13.160Z",
+        "scope": "The official Bilibili view response confirms this upload, cumulative likes and the uploader’s cover URL. The cover bytes were checked and the cover and description digests were recorded."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "英年早逝的鳗汁鱼皮",
+          "url": "https://space.bilibili.com/351336"
+        },
+        {
+          "role": "previous-episode",
+          "title": "SEED 娘的异世界冒险 01 · 无籍者",
+          "url": "https://www.bilibili.com/video/BV1ttk8z9EFh/"
+        },
+        {
+          "role": "next-episode",
+          "title": "SEED 娘的异世界冒险 03 · 空行",
+          "url": "https://www.bilibili.com/video/BV13SCTzNEw9/"
+        }
+      ],
+      "likes": {
+        "count": 4,
+        "observedAt": "2026-12-15T12:53:13.160Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1HCkazHEvM",
+        "evidence": {
+          "path": "content/research/2026-12-15/bilibili-cumulative-likes-december-15-seed-and-new-shorts.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "4ebce3a823c7531eb26ffc3c6b55d2fd9a8dcad63e409a78a2db7d9d4484172c"
+        }
+      },
+      "durationSeconds": 330
+    },
+    {
+      "id": "bv13sctznew9",
+      "category": "animation",
+      "subtype": "story",
+      "bvid": "BV13SCTzNEw9",
+      "title": {
+        "zh": "SEED 娘的异世界冒险 03 · 空行",
+        "en": "Seed Girl’s Adventure in Another World 03 · The Blank Line",
+        "ja": "SEED 娘の異世界冒険 03 · 空白の行"
+      },
+      "publisher": "英年早逝的鳗汁鱼皮",
+      "url": "https://www.bilibili.com/video/BV13SCTzNEw9/",
+      "sourceTitle": "【漫剧】SEED娘的异世界冒险 第三话：空行｜地册上第七里那一行，被人擦掉了",
+      "summary": {
+        "zh": "公会登记时，她发现地册里少了一行。",
+        "en": "At guild registration, she finds a line missing from the land register.",
+        "ja": "ギルドで登録する際、土地台帳の一行が消えていることに気づく回。"
+      },
+      "rights": {
+        "zh": "目录链接原投稿和公开封面；角色设计、音乐及其他素材按各自来源的条件使用。",
+        "en": "The directory links to the original upload and public cover. Reuse of designs, music and other material follows the respective sources’ terms.",
+        "ja": "原投稿と公開カバーへリンク。キャラクターデザインや楽曲などの利用条件は素材ごとの出典を参照。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-15",
+      "publicationDate": "2026-12-06",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-06T03:40:30.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-15/bv13sctznew9.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "9d074402925d24441e2f0a4c7d115771cc9de87ec919ca9651fdfcdaa6fa2ad9"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-15T12:53:23.335Z",
+        "scope": "The official Bilibili view response confirms this upload, cumulative likes and the uploader’s cover URL. The cover bytes were checked and the cover and description digests were recorded."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "英年早逝的鳗汁鱼皮",
+          "url": "https://space.bilibili.com/351336"
+        },
+        {
+          "role": "previous-episode",
+          "title": "SEED 娘的异世界冒险 02 · 通行证",
+          "url": "https://www.bilibili.com/video/BV1HCkazHEvM/"
+        },
+        {
+          "role": "next-episode",
+          "title": "SEED 娘的异世界冒险 04 · 回声",
+          "url": "https://www.bilibili.com/video/BV1wECvzFEji/"
+        }
+      ],
+      "likes": {
+        "count": 2,
+        "observedAt": "2026-12-15T12:53:23.335Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV13SCTzNEw9",
+        "evidence": {
+          "path": "content/research/2026-12-15/bilibili-cumulative-likes-december-15-seed-and-new-shorts.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "4ebce3a823c7531eb26ffc3c6b55d2fd9a8dcad63e409a78a2db7d9d4484172c"
+        }
+      },
+      "durationSeconds": 337
+    },
+    {
+      "id": "bv1wecvzfeji",
+      "category": "animation",
+      "subtype": "story",
+      "bvid": "BV1wECvzFEji",
+      "title": {
+        "zh": "SEED 娘的异世界冒险 04 · 回声",
+        "en": "Seed Girl’s Adventure in Another World 04 · Echo",
+        "ja": "SEED 娘の異世界冒険 04 · 残響"
+      },
+      "publisher": "英年早逝的鳗汁鱼皮",
+      "url": "https://www.bilibili.com/video/BV1wECvzFEji/",
+      "sourceTitle": "【漫剧】SEED娘的异世界冒险 第四话：回声｜她只按了一下，这条街五家店七年的声音全停了",
+      "summary": {
+        "zh": "一份积压的公会委托带她到东市店铺地下追查异声。",
+        "en": "A long-pending guild job sends her beneath an East Market shop to investigate a sound.",
+        "ja": "長く残っていたギルドの依頼で、東市の店の地下に響く音を調べる回。"
+      },
+      "rights": {
+        "zh": "目录链接原投稿和公开封面；角色设计、音乐及其他素材按各自来源的条件使用。",
+        "en": "The directory links to the original upload and public cover. Reuse of designs, music and other material follows the respective sources’ terms.",
+        "ja": "原投稿と公開カバーへリンク。キャラクターデザインや楽曲などの利用条件は素材ごとの出典を参照。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-15",
+      "publicationDate": "2026-12-09",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-09T03:38:43.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-15/bv1wecvzfeji.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "90945761b3b98bfd4eee78836ab920269696d24feb2102357fd0cdff5a00614d"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-15T12:53:28.283Z",
+        "scope": "The official Bilibili view response confirms this upload, cumulative likes and the uploader’s cover URL. The cover bytes were checked and the cover and description digests were recorded."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "英年早逝的鳗汁鱼皮",
+          "url": "https://space.bilibili.com/351336"
+        },
+        {
+          "role": "previous-episode",
+          "title": "SEED 娘的异世界冒险 03 · 空行",
+          "url": "https://www.bilibili.com/video/BV13SCTzNEw9/"
+        },
+        {
+          "role": "next-episode",
+          "title": "SEED 娘的异世界冒险 05 · 三张纸",
+          "url": "https://www.bilibili.com/video/BV1RoCLzaEmT/"
+        }
+      ],
+      "likes": {
+        "count": 1,
+        "observedAt": "2026-12-15T12:53:28.283Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wECvzFEji",
+        "evidence": {
+          "path": "content/research/2026-12-15/bilibili-cumulative-likes-december-15-seed-and-new-shorts.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "4ebce3a823c7531eb26ffc3c6b55d2fd9a8dcad63e409a78a2db7d9d4484172c"
+        }
+      },
+      "durationSeconds": 332
+    },
+    {
+      "id": "bv1r4ywzbes4",
+      "category": "animation",
+      "subtype": "story",
+      "bvid": "BV1r4ywzBES4",
+      "title": {
+        "zh": "SEED 娘的异世界冒险 07 · 物用",
+        "en": "Seed Girl’s Adventure in Another World 07 · Use of an Object",
+        "ja": "SEED 娘の異世界冒険 07 · 道具の使い道"
+      },
+      "publisher": "英年早逝的鳗汁鱼皮",
+      "url": "https://www.bilibili.com/video/BV1r4ywzBES4/",
+      "sourceTitle": "【漫剧】SEED娘的异世界冒险 第七话：物用｜剑插进锁眼一声「嗒」，系统说新增了钥匙，却没给「移除」",
+      "summary": {
+        "zh": "她试着把开锁的能力写入剑里。",
+        "en": "She tries to give a sword the ability to open locks.",
+        "ja": "剣に鍵を開ける能力を書き込もうとする回。"
+      },
+      "rights": {
+        "zh": "目录链接原投稿和公开封面；角色设计、音乐及其他素材按各自来源的条件使用。",
+        "en": "The directory links to the original upload and public cover. Reuse of designs, music and other material follows the respective sources’ terms.",
+        "ja": "原投稿と公開カバーへリンク。キャラクターデザインや楽曲などの利用条件は素材ごとの出典を参照。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-15",
+      "publicationDate": "2026-12-12",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-12T03:43:40.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-15/bv1r4ywzbes4.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "b97466e1da64669a8a6e8eba905b1a86f84fa5a83a87780a4dfef2696aef64ae"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-15T12:53:30.219Z",
+        "scope": "The official Bilibili view response confirms this upload, cumulative likes and the uploader’s cover URL. The cover bytes were checked and the cover and description digests were recorded."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "英年早逝的鳗汁鱼皮",
+          "url": "https://space.bilibili.com/351336"
+        },
+        {
+          "role": "previous-episode",
+          "title": "SEED 娘的异世界冒险 06 · 在途",
+          "url": "https://www.bilibili.com/video/BV1MCCWzVEDF/"
+        },
+        {
+          "role": "next-episode",
+          "title": "SEED 娘的异世界冒险 08 · 回不来",
+          "url": "https://www.bilibili.com/video/BV17cCCzCEV5/"
+        }
+      ],
+      "likes": {
+        "count": 0,
+        "observedAt": "2026-12-15T12:53:30.219Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1r4ywzBES4",
+        "evidence": {
+          "path": "content/research/2026-12-15/bilibili-cumulative-likes-december-15-seed-and-new-shorts.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "4ebce3a823c7531eb26ffc3c6b55d2fd9a8dcad63e409a78a2db7d9d4484172c"
+        }
+      },
+      "durationSeconds": 362
+    },
+    {
+      "id": "bv17ccczcev5",
+      "category": "animation",
+      "subtype": "story",
+      "bvid": "BV17cCCzCEV5",
+      "title": {
+        "zh": "SEED 娘的异世界冒险 08 · 回不来",
+        "en": "Seed Girl’s Adventure in Another World 08 · No Going Back",
+        "ja": "SEED 娘の異世界冒険 08 · 戻れない"
+      },
+      "publisher": "英年早逝的鳗汁鱼皮",
+      "url": "https://www.bilibili.com/video/BV17cCCzCEV5/",
+      "sourceTitle": "【漫剧】SEED娘的异世界冒险 第八话：回不来｜一块面包一天三次，册子算失败，他的日子算成功",
+      "summary": {
+        "zh": "她在门前犹豫，奶娃在东市惹上了行医的争议。",
+        "en": "She hesitates at a door, while Naiwa’s bread causes a dispute over medical treatment.",
+        "ja": "扉の前で彼女がためらう一方、奶娃のパンが医療行為を巡る騒ぎを起こす回。"
+      },
+      "rights": {
+        "zh": "目录链接原投稿和公开封面；角色设计、音乐及其他素材按各自来源的条件使用。",
+        "en": "The directory links to the original upload and public cover. Reuse of designs, music and other material follows the respective sources’ terms.",
+        "ja": "原投稿と公開カバーへリンク。キャラクターデザインや楽曲などの利用条件は素材ごとの出典を参照。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-15",
+      "publicationDate": "2026-12-13",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-13T03:38:48.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-15/bv17ccczcev5.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "70f6540694d56aca88ad0a0112a23b4db69805469e3f0e83916c38ca529d9a3f"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-15T12:53:33.471Z",
+        "scope": "The official Bilibili view response confirms this upload, cumulative likes and the uploader’s cover URL. The cover bytes were checked and the cover and description digests were recorded."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "英年早逝的鳗汁鱼皮",
+          "url": "https://space.bilibili.com/351336"
+        },
+        {
+          "role": "previous-episode",
+          "title": "SEED 娘的异世界冒险 07 · 物用",
+          "url": "https://www.bilibili.com/video/BV1r4ywzBES4/"
+        }
+      ],
+      "likes": {
+        "count": 0,
+        "observedAt": "2026-12-15T12:53:33.471Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV17cCCzCEV5",
+        "evidence": {
+          "path": "content/research/2026-12-15/bilibili-cumulative-likes-december-15-seed-and-new-shorts.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "4ebce3a823c7531eb26ffc3c6b55d2fd9a8dcad63e409a78a2db7d9d4484172c"
+        }
+      },
+      "durationSeconds": 348
+    },
+    {
+      "id": "bv1micqzqepy",
+      "category": "animation",
+      "subtype": "mv",
+      "bvid": "BV1MiCQzQEpy",
+      "title": {
+        "zh": "千问大小姐 · 本小姐今天要罢工",
+        "en": "Lady Qwen · I’m Going on Strike",
+        "ja": "千問お嬢様 · 今日はストライキ"
+      },
+      "publisher": "凌素",
+      "url": "https://www.bilibili.com/video/BV1MiCQzQEpy/",
+      "sourceTitle": "【千问大小姐】本小姐今天要罢工！怎么才3分钟就想你们了？｜AI拟人手书MV",
+      "summary": {
+        "zh": "凌素发布的 AI 拟人手书 MV。千问想休息一天，手机安静下来后又想起了大家。",
+        "en": "Ling Su’s Qwen MV follows her decision to take a day off and how she feels once the phone goes quiet.",
+        "ja": "凌素 の千問手描き風 MV。休もうと決めた千問は、連絡が途切れるとみんなのことを思い出します。"
+      },
+      "rights": {
+        "zh": "目录链接原投稿和公开封面；角色设计、音乐及其他素材按各自来源的条件使用。",
+        "en": "The directory links to the original upload and public cover. Reuse of designs, music and other material follows the respective sources’ terms.",
+        "ja": "原投稿と公開カバーへリンク。キャラクターデザインや楽曲などの利用条件は素材ごとの出典を参照。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-15",
+      "publicationDate": "2026-12-14",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-14T01:26:43.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-15/bv1micqzqepy.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "b07b18f3aba8509fcf5c89b11599560338c210f77fa0a0381a616ef44a74308b"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-15T12:53:35.940Z",
+        "scope": "The official Bilibili view response confirms this upload, cumulative likes and the uploader’s cover URL. The cover bytes were checked and the cover and description digests were recorded."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "凌素",
+          "url": "https://space.bilibili.com/1396258"
+        },
+        {
+          "role": "same-song-separate-upload",
+          "title": "千问大小姐 · 说好罢工怎么又答应了",
+          "url": "https://www.bilibili.com/video/BV1FJyTzUE1A/"
+        }
+      ],
+      "likes": {
+        "count": 36,
+        "observedAt": "2026-12-15T12:53:35.940Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1MiCQzQEpy",
+        "evidence": {
+          "path": "content/research/2026-12-15/bilibili-cumulative-likes-december-15-seed-and-new-shorts.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "4ebce3a823c7531eb26ffc3c6b55d2fd9a8dcad63e409a78a2db7d9d4484172c"
+        }
+      },
+      "durationSeconds": 182
+    },
+    {
+      "id": "bv1fjytzue1a",
+      "category": "animation",
+      "subtype": "mv",
+      "bvid": "BV1FJyTzUE1A",
+      "title": {
+        "zh": "千问大小姐 · 说好罢工怎么又答应了",
+        "en": "Lady Qwen · Weren’t You on Strike?",
+        "ja": "千問お嬢様 · ストライキするはずでは？"
+      },
+      "publisher": "凌素",
+      "url": "https://www.bilibili.com/video/BV1FJyTzUE1A/",
+      "sourceTitle": "【千问大小姐】说好要罢工，怎么又“好呀好呀”了？！｜AI拟人手书MV",
+      "summary": {
+        "zh": "另一条原投稿，同样以《本小姐今天要罢工！》为主题。简介列出千问、大肥鱼、Gemini、ChatGPT、Claude 和豆包。",
+        "en": "A separate upload on the same strike theme. The uploader lists Qwen, Big Fat Fish, Gemini, ChatGPT, Claude and Doubao.",
+        "ja": "同じストライキを題材にした別投稿。説明欄に千問、大肥魚、Gemini、ChatGPT、Claude、豆包が登場すると記載。"
+      },
+      "rights": {
+        "zh": "目录链接原投稿和公开封面；角色设计、音乐及其他素材按各自来源的条件使用。",
+        "en": "The directory links to the original upload and public cover. Reuse of designs, music and other material follows the respective sources’ terms.",
+        "ja": "原投稿と公開カバーへリンク。キャラクターデザインや楽曲などの利用条件は素材ごとの出典を参照。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-15",
+      "publicationDate": "2026-12-13",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-13T01:00:00.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-15/bv1fjytzue1a.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "934f2a9c39fee8cc5e5572883749103d9881b288b172201c2bf0bc584000efa1"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-15T12:53:39.217Z",
+        "scope": "The official Bilibili view response confirms this upload, cumulative likes and the uploader’s cover URL. The cover bytes were checked and the cover and description digests were recorded."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "凌素",
+          "url": "https://space.bilibili.com/1396258"
+        },
+        {
+          "role": "same-song-separate-upload",
+          "title": "千问大小姐 · 本小姐今天要罢工",
+          "url": "https://www.bilibili.com/video/BV1MiCQzQEpy/"
+        }
+      ],
+      "likes": {
+        "count": 403,
+        "observedAt": "2026-12-15T12:53:39.217Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1FJyTzUE1A",
+        "evidence": {
+          "path": "content/research/2026-12-15/bilibili-cumulative-likes-december-15-seed-and-new-shorts.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "4ebce3a823c7531eb26ffc3c6b55d2fd9a8dcad63e409a78a2db7d9d4484172c"
+        }
+      },
+      "durationSeconds": 344
+    },
+    {
+      "id": "bv11fckzuejy",
+      "category": "animation",
+      "subtype": "mv",
+      "bvid": "BV11FCKzUEJY",
+      "title": {
+        "zh": "Gemini 生日手书 · BUCCHIGIRI",
+        "en": "Gemini Birthday Animation · BUCCHIGIRI",
+        "ja": "Gemini 誕生日手描き作品 · BUCCHIGIRI"
+      },
+      "publisher": "-西鸭-",
+      "url": "https://www.bilibili.com/video/BV11FCKzUEJY/",
+      "sourceTitle": "BUCCHIGIRI手书 - Gemini生日快乐🔹",
+      "summary": {
+        "zh": "-西鸭- 为 Gemini 生日发布的手书，说明中注明背景由 Gemini 用代码制作。",
+        "en": "A Gemini birthday animation by -西鸭-. The description credits Gemini with coding the background.",
+        "ja": "-西鸭- による Gemini の誕生日手描き作品。作者は背景を Gemini のコードで制作したと記載。"
+      },
+      "rights": {
+        "zh": "目录链接原投稿和公开封面；角色设计、音乐及其他素材按各自来源的条件使用。",
+        "en": "The directory links to the original upload and public cover. Reuse of designs, music and other material follows the respective sources’ terms.",
+        "ja": "原投稿と公開カバーへリンク。キャラクターデザインや楽曲などの利用条件は素材ごとの出典を参照。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-15",
+      "publicationDate": "2026-12-06",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-06T00:20:00.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-15/bv11fckzuejy.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "7c505652ee0fbb8750cd9008939782fafb7b5c46519576177d1f41abc7cc5957"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-15T12:53:43.280Z",
+        "scope": "The official Bilibili view response confirms this upload, cumulative likes and the uploader’s cover URL. The cover bytes were checked and the cover and description digests were recorded."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "-西鸭-",
+          "url": "https://space.bilibili.com/343980"
+        }
+      ],
+      "likes": {
+        "count": 29,
+        "observedAt": "2026-12-15T12:53:43.280Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV11FCKzUEJY",
+        "evidence": {
+          "path": "content/research/2026-12-15/bilibili-cumulative-likes-december-15-seed-and-new-shorts.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "4ebce3a823c7531eb26ffc3c6b55d2fd9a8dcad63e409a78a2db7d9d4484172c"
+        }
+      },
+      "durationSeconds": 20
+    },
+    {
+      "id": "bv1psc9zdew2",
+      "category": "animation",
+      "subtype": "story",
+      "bvid": "BV1pSC9zDEW2",
+      "title": {
+        "zh": "豆包是好女孩！· Q 版豆包娘",
+        "en": "Doubao Is a Good Girl! · Chibi Doubao",
+        "ja": "豆包はいい子！ · ちび豆包娘"
+      },
+      "publisher": "小小风雨可笑可笑",
+      "url": "https://www.bilibili.com/video/BV1pSC9zDEW2/",
+      "sourceTitle": "豆包是好女孩！",
+      "summary": {
+        "zh": "小小风雨可笑可笑发布的 Q 版豆包娘短片。",
+        "en": "A short featuring chibi Doubao by 小小风雨可笑可笑.",
+        "ja": "小小风雨可笑可笑 によるちび豆包娘の短編。"
+      },
+      "rights": {
+        "zh": "目录链接原投稿和公开封面；角色设计、音乐及其他素材按各自来源的条件使用。",
+        "en": "The directory links to the original upload and public cover. Reuse of designs, music and other material follows the respective sources’ terms.",
+        "ja": "原投稿と公開カバーへリンク。キャラクターデザインや楽曲などの利用条件は素材ごとの出典を参照。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-15",
+      "publicationDate": "2026-12-14",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-14T14:15:04.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-15/bv1psc9zdew2.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "4b2fb217f480498041356430a585e344c9f0c205fddef54830d7b0f4896701a8"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-15T12:53:44.602Z",
+        "scope": "The official Bilibili view response confirms this upload, cumulative likes and the uploader’s cover URL. The cover bytes were checked and the cover and description digests were recorded."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "小小风雨可笑可笑",
+          "url": "https://space.bilibili.com/3707010866481232"
+        }
+      ],
+      "likes": {
+        "count": 4,
+        "observedAt": "2026-12-15T12:53:44.602Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1pSC9zDEW2",
+        "evidence": {
+          "path": "content/research/2026-12-15/bilibili-cumulative-likes-december-15-seed-and-new-shorts.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "4ebce3a823c7531eb26ffc3c6b55d2fd9a8dcad63e409a78a2db7d9d4484172c"
+        }
+      },
+      "durationSeconds": 35
     }
   ],
   "interactiveStarEvidence": {

@@ -1,0 +1,41 @@
+{
+  "bvid": "BV13SCTzNEw9",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV13SCTzNEw9",
+  "httpStatus": 200,
+  "code": 0,
+  "observedAt": "2026-12-15T12:53:23.335Z",
+  "sourceSha256": "4e8d0270ac392b2af521e5dfc3cc6d1ec9f0f300ac6bae548b9ddef26f191acd",
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E8%B1%86%E5%8C%85%E5%A8%98%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-15T12:52:01.634Z",
+    "httpStatus": 200,
+    "htmlSha256": "acad6f3743840c8a761a2026f78c696bc6dc8d69603f1cbe03400700c6db59ca",
+    "title": "【漫剧】SEED娘的异世界冒险 第三话：空行｜地册上第七里那一行，被人擦掉了",
+    "publisher": "英年早逝的鳗汁鱼皮"
+  },
+  "metadata": {
+    "bvid": "BV13SCTzNEw9",
+    "title": "【漫剧】SEED娘的异世界冒险 第三话：空行｜地册上第七里那一行，被人擦掉了",
+    "owner": {
+      "name": "英年早逝的鳗汁鱼皮",
+      "mid": 351336
+    },
+    "pubdate": 1796528430,
+    "duration": 337
+  },
+  "descriptionSha256": "98e49de3bb1f08af3e65583767fa93412ecd6ecf1ce4714d1c60a64324d3f045",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/52039cca036940d91fc3ec3225664795346584a1.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T12:53:27.001Z",
+    "sha256": "cec87c9611ab452ca41cb023196c0a81be78003e2f0a110644e9357ecb37df01",
+    "bytes": 240847,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV13SCTzNEw9/",
+  "accessedAt": "2026-12-15T12:53:23.335Z",
+  "scope": "The official Bilibili view response confirms this upload, cumulative likes and the uploader’s cover URL. The cover bytes were checked and the cover and description digests were recorded."
+}

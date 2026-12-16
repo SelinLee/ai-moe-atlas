@@ -1,0 +1,41 @@
+{
+  "bvid": "BV1FJyTzUE1A",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1FJyTzUE1A",
+  "httpStatus": 200,
+  "code": 0,
+  "observedAt": "2026-12-15T12:53:39.217Z",
+  "sourceSha256": "cbf296b199ad716b1478b6822d135a3a5773f571dc5df39dd50639068e4f2b3a",
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E6%8B%9F%E4%BA%BA%20%E6%89%8B%E4%B9%A6&order=pubdate",
+    "observedAt": "2026-12-15T12:52:09.784Z",
+    "httpStatus": 200,
+    "htmlSha256": "e06f0b891b86c296e25a36d580cbe05a6457dee35962d2738291e5d3ad303011",
+    "title": "【千问大小姐】说好要罢工，怎么又“好呀好呀”了？！｜AI拟人手书MV",
+    "publisher": "凌素"
+  },
+  "metadata": {
+    "bvid": "BV1FJyTzUE1A",
+    "title": "【千问大小姐】说好要罢工，怎么又“好呀好呀”了？！｜AI拟人手书MV",
+    "owner": {
+      "name": "凌素",
+      "mid": 1396258
+    },
+    "pubdate": 1797123600,
+    "duration": 344
+  },
+  "descriptionSha256": "15accf5cd65148c5fa0510ae4c7d94170d0ce6e30780a2724b7195dee2125667",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/92f6d570b8009adbfc97b2d34fdf157046924580.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T12:53:42.440Z",
+    "sha256": "645d83ffa14b91ef825a7cb6c41ffadee288a96ca7a837db1089c33c27b0b6b7",
+    "bytes": 300752,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1FJyTzUE1A/",
+  "accessedAt": "2026-12-15T12:53:39.217Z",
+  "scope": "The official Bilibili view response confirms this upload, cumulative likes and the uploader’s cover URL. The cover bytes were checked and the cover and description digests were recorded."
+}

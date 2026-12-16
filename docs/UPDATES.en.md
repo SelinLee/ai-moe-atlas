@@ -384,6 +384,10 @@ Six Gemini side stories by 萤火之森QWQ have been verified, including the cre
 
 ### 🎬 Animation & fan videos
 
+On December 16, 50 due uploads were checked and 47 cumulative like counts were refreshed. The last verified counts remain on 3 uploads whose latest data was unavailable. There are 18 unranked candidates awaiting verification. The episode number and original cover were rechecked for two retitled uploads. [Like snapshot](../content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json)
+
+Added Episodes 1–4, 7 and 8 of Seed Girl’s Adventure in Another World and linked adjacent episodes across the eight-part run. Also added two Lady Qwen MVs, a Gemini birthday animation and a chibi Doubao short. All ten new ranked works include the official cumulative likes, observation time and original cover. [Seed Girl’s Adventure in Another World · Episode 1](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1ttk8z9efh) · [Cumulative like snapshots](../content/research/2026-12-15/bilibili-cumulative-likes-december-15-seed-and-new-shorts.json)
+
 Added 16 Bilibili fan works with verified cumulative likes, observation times and upload covers. Rechecked six popular uploads awaiting covers. One Last Kiss is still unavailable at its original URL and absent from the current public playlist. Its last verified like count remains in the ranking. [《星海回响》](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1giufzberx) · [《点灯人》](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1odcmzrecx) · [One Last Kiss](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1ir1tzmeis) · [Cover recheck](../content/research/2026-12-15/bilibili-high-ranked-cover-followup.json)
 
 Added 14 Bilibili fan works and verified their uploaders, official cumulative likes and upload covers. The full ranking now has 2,813 uploads with documented likes observations. [Blue Whale · Shore Zero](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv16vcxz3enn) · [Turing Academy EP07](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv123cuz3ecg) · [December 15 official Bilibili cumulative likes snapshot](../content/research/2026-12-15/bilibili-cumulative-likes-december-15-recent-fan-works.json)
@@ -531,6 +535,8 @@ Two serials expanded · [冬冰 · AI Relay Station Apartment (23 episodes)](htt
 <a id="desktop-pets"></a>
 
 ### 🐾 Pets & interactive projects
+
+CrossPet now links to the pinned artwork for DeepSeek’s Claude hoodie, GPT’s dragon onesie and Gemini’s magician costume, with project and upstream credits. The OpenCode Mascot entry links to the creator’s work demo of its ASCII terminal companions. [CrossPet costumes](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#crosspet) · [Three verified originals](../content/research/2026-12-15/crosspet-three-pinned-costume-portraits.json) · [OpenCode Mascot demo](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#mangxy-opencode-mascot)
 
 Added Ninon’s Coco terminal companion and desktop pet for Claude Code, with the author’s demo. The project documents MIT code, CC BY-NC 4.0 Coco artwork and separate terms for Claudie, Blue Fat Fish and product marks. [Desktop pet entry](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#ninondev-cc-coco) · [Project review](../content/research/2026-12-15/ninondev-cc-coco.json)
 

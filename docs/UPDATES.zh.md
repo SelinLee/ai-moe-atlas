@@ -384,6 +384,10 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 
 ### 🎬 动画与视频二创
 
+12 月 16 日复查 50 条到期作品，更新 47 条累计点赞。3 条未取得新数据，保留上次有效记录。另有 18 条未入榜候选待核。同时核对两条修改过期数的投稿及其原封面。 [榜单快照](../content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json)
+
+补齐《SEED 娘的异世界冒险》第 1–4、7、8 集，为共八集加入相邻集入口；另收录两条千问大小姐手书 MV、Gemini 生日手书和 Q 版豆包短片。新入榜的 10 条作品均记录了官方累计点赞、采集时间与原投稿封面。 [SEED 娘的异世界冒险 · 第一话](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1ttk8z9efh) · [累计点赞快照](../content/research/2026-12-15/bilibili-cumulative-likes-december-15-seed-and-new-shorts.json)
+
 新增 16 条 B 站二创，逐条核验官方累计点赞、观测时间和上传封面。复查 6 条高赞视频的封面，《One Last Kiss》原投稿仍不可见，当前公开合集也未列出，沿用上次有效点赞。 [《星海回响》](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1giufzberx) · [《点灯人》](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1odcmzrecx) · [One Last Kiss](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1ir1tzmeis) · [封面复查](../content/research/2026-12-15/bilibili-high-ranked-cover-followup.json)
 
 新增 14 条 B 站二创，逐条核对发布者、官方累计点赞和投稿封面。完整榜单已有 2,813 条带点赞快照的投稿。 [《蓝鲸号·零号海岸》](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv16vcxz3enn) · [《图灵学院》EP07](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv123cuz3ecg) · [12 月 15 日 B 站官方累计点赞快照](../content/research/2026-12-15/bilibili-cumulative-likes-december-15-recent-fan-works.json)
@@ -531,6 +535,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 <a id="desktop-pets"></a>
 
 ### 🐾 桌宠与交互项目
+
+CrossPet 补齐 Claude 卫衣大肥鱼、GPT 龙崽连体服和魔术师 Gemini 的固定版立绘入口，保留项目和原设署名。新增 OpenCode Mascot 的 ASCII 终端伙伴条目，附作者 README 的工作演示。 [CrossPet 三套服装](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#crosspet) · [三张原图核验](../content/research/2026-12-15/crosspet-three-pinned-costume-portraits.json) · [OpenCode Mascot 演示](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#mangxy-opencode-mascot)
 
 收录 Ninon 的 Claude Code 终端伙伴和小克 Coco 桌宠，目录可打开作者演示。许可证分别说明 MIT 源码、CC BY-NC 4.0 小克美术以及 Claudie、大肥鱼和产品标志的适用条件。 [桌宠条目](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#ninondev-cc-coco) · [项目核验](../content/research/2026-12-15/ninondev-cc-coco.json)
 

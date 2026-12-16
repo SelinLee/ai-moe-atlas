@@ -1,0 +1,41 @@
+{
+  "bvid": "BV1pSC9zDEW2",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1pSC9zDEW2",
+  "httpStatus": 200,
+  "code": 0,
+  "observedAt": "2026-12-15T12:53:44.602Z",
+  "sourceSha256": "ef999f2f98d518fc614eb89291a72433510ea4ea976ed9a8d51ad1fff78cc663",
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E8%B1%86%E5%8C%85%E5%A8%98%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-15T12:52:01.634Z",
+    "httpStatus": 200,
+    "htmlSha256": "acad6f3743840c8a761a2026f78c696bc6dc8d69603f1cbe03400700c6db59ca",
+    "title": "豆包是好女孩！",
+    "publisher": "小小风雨可笑可笑"
+  },
+  "metadata": {
+    "bvid": "BV1pSC9zDEW2",
+    "title": "豆包是好女孩！",
+    "owner": {
+      "name": "小小风雨可笑可笑",
+      "mid": 3707010866481232
+    },
+    "pubdate": 1797257704,
+    "duration": 35
+  },
+  "descriptionSha256": "93c4e039eba500c1a5966429022020738245812faf186b399377f1b42912ae04",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/84da0fb4ffe824634c1b17c948a9713e7fae279f.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T12:53:46.633Z",
+    "sha256": "0edfcd24be3fa6248ec9eb648ec90256720ab97ec06cc8d71431550432d3a330",
+    "bytes": 556228,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1pSC9zDEW2/",
+  "accessedAt": "2026-12-15T12:53:44.602Z",
+  "scope": "The official Bilibili view response confirms this upload, cumulative likes and the uploader’s cover URL. The cover bytes were checked and the cover and description digests were recorded."
+}

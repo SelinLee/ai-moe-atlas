@@ -1,0 +1,41 @@
+{
+  "bvid": "BV1r4ywzBES4",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1r4ywzBES4",
+  "httpStatus": 200,
+  "code": 0,
+  "observedAt": "2026-12-15T12:53:30.219Z",
+  "sourceSha256": "fd88f26f4186026b55a967201efb45c5fb5643f5ffd944ef9abe47d0e5f9f1a7",
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E8%B1%86%E5%8C%85%E5%A8%98%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-15T12:52:01.634Z",
+    "httpStatus": 200,
+    "htmlSha256": "acad6f3743840c8a761a2026f78c696bc6dc8d69603f1cbe03400700c6db59ca",
+    "title": "【漫剧】SEED娘的异世界冒险 第七话：物用｜剑插进锁眼一声「嗒」，系统说新增了钥匙，却没给「移除」",
+    "publisher": "英年早逝的鳗汁鱼皮"
+  },
+  "metadata": {
+    "bvid": "BV1r4ywzBES4",
+    "title": "【漫剧】SEED娘的异世界冒险 第七话：物用｜剑插进锁眼一声「嗒」，系统说新增了钥匙，却没给「移除」",
+    "owner": {
+      "name": "英年早逝的鳗汁鱼皮",
+      "mid": 351336
+    },
+    "pubdate": 1797047020,
+    "duration": 362
+  },
+  "descriptionSha256": "aff59952dcfc012103d179cf059b62dda428e4ca8a713ccf138b685cddc9a16a",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/f72b51850898dda56e8216fb1b98d9b6c7e604e0.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T12:53:32.229Z",
+    "sha256": "3488bf8b1d5e034a74fa70147ea55ff845c5d4bde50ae104eda32d7c509b9a37",
+    "bytes": 225953,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1r4ywzBES4/",
+  "accessedAt": "2026-12-15T12:53:30.219Z",
+  "scope": "The official Bilibili view response confirms this upload, cumulative likes and the uploader’s cover URL. The cover bytes were checked and the cover and description digests were recorded."
+}

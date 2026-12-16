@@ -1,0 +1,115 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "publication": "https://github.com/lokicorvus/crosspet/blob/8954eb8f7f69fcfb8d35e9deceeb78e10c804402/README.md",
+  "publisher": "lokicorvus / CrossPet contributors",
+  "observedAt": "2026-12-15T12:52:27.359Z",
+  "priorEvidence": {
+    "path": "content/research/2026-11-06/crosspet.json",
+    "sha256": "49c66155bae837e1594c976cff4f89d20f3b0ae4b898bdfc037577ca18a0b815",
+    "kind": "browser-metadata-extract"
+  },
+  "readme": {
+    "path": "README.md",
+    "commit": "43eaeffad8463bcdb19f186603ac87cd35975e2a",
+    "url": "https://github.com/lokicorvus/crosspet/blob/43eaeffad8463bcdb19f186603ac87cd35975e2a/README.md",
+    "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/43eaeffad8463bcdb19f186603ac87cd35975e2a/README.md",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-15T12:52:27.359Z",
+    "gitBlobSha": "b1855b3ef4865ef0c3a6be05ce84b9ed697d00ad",
+    "sourceSha256": "35b90884a942b8ea6b18d9e8a1c0ae3d026b9f5581a87226d1774010c8e9b05d",
+    "bytes": 42584
+  },
+  "artworkTerms": {
+    "path": "characters/LICENSE.md",
+    "commit": "43eaeffad8463bcdb19f186603ac87cd35975e2a",
+    "url": "https://github.com/lokicorvus/crosspet/blob/43eaeffad8463bcdb19f186603ac87cd35975e2a/characters/LICENSE.md",
+    "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/43eaeffad8463bcdb19f186603ac87cd35975e2a/characters/LICENSE.md",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-15T12:52:27.337Z",
+    "gitBlobSha": "5a94b7447ca96fbd421cecdee5343015a0b3e654",
+    "sourceSha256": "6d6b1f0242a14dc8559fd4eb1f3e639521126a2d5c90fb35a1753928d919fbc4",
+    "bytes": 3095
+  },
+  "licenseDeclaration": {
+    "line": 296,
+    "text": "- 本项目有权授权的角色立绘、文字设定与提示词（`characters/`、`docs/prompts/`、`docs/images/`）：[CC BY-NC-SA 4.0](characters/LICENSE.md)。转载和改编须署名、**不得商用**；公开分享改编素材时按同一协议发布。社区既有设定及第三方作品的权利以各自来源为准。"
+  },
+  "variants": [
+    {
+      "id": "deepseek-hoodie",
+      "title": "CrossPet · DeepSeek Hoodie (卫衣)",
+      "document": {
+        "commit": "43eaeffad8463bcdb19f186603ac87cd35975e2a",
+        "url": "https://github.com/lokicorvus/crosspet/blob/43eaeffad8463bcdb19f186603ac87cd35975e2a/README.md",
+        "line": 196,
+        "text": "## 皮肤：穿 Claude 卫衣的大肥鱼"
+      },
+      "file": {
+        "path": "characters/deepseek-hoodie/portrait.webp",
+        "commit": "43eaeffad8463bcdb19f186603ac87cd35975e2a",
+        "url": "https://github.com/lokicorvus/crosspet/blob/43eaeffad8463bcdb19f186603ac87cd35975e2a/characters/deepseek-hoodie/portrait.webp",
+        "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/43eaeffad8463bcdb19f186603ac87cd35975e2a/characters/deepseek-hoodie/portrait.webp",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-15T12:52:27.860Z",
+        "gitBlobSha": "23477b938153eb0112ad898e585fa0d12c44826d",
+        "sourceSha256": "727afc4bd676dd65d88e884c89b73231f49a09d95aeb5b83ef0fa078a627629d",
+        "bytes": 84102,
+        "width": 512,
+        "height": 768,
+        "format": "webp",
+        "frames": 1
+      }
+    },
+    {
+      "id": "gpt-onesie",
+      "title": "CrossPet · GPT Dragon Onesie (龙崽连体服)",
+      "document": {
+        "commit": "43eaeffad8463bcdb19f186603ac87cd35975e2a",
+        "url": "https://github.com/lokicorvus/crosspet/blob/43eaeffad8463bcdb19f186603ac87cd35975e2a/README.md",
+        "line": 202,
+        "text": "## 皮肤：降智龙崽"
+      },
+      "file": {
+        "path": "characters/gpt-onesie/portrait.webp",
+        "commit": "43eaeffad8463bcdb19f186603ac87cd35975e2a",
+        "url": "https://github.com/lokicorvus/crosspet/blob/43eaeffad8463bcdb19f186603ac87cd35975e2a/characters/gpt-onesie/portrait.webp",
+        "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/43eaeffad8463bcdb19f186603ac87cd35975e2a/characters/gpt-onesie/portrait.webp",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-15T12:52:27.768Z",
+        "gitBlobSha": "d9eda127c6a4c1dfc803a5d8f45be9d242ae55a8",
+        "sourceSha256": "0360592b5e1a0e9792630abf239dca5c776bb4b2164897c1400e0906509e8aac",
+        "bytes": 75608,
+        "width": 512,
+        "height": 768,
+        "format": "webp",
+        "frames": 1
+      }
+    },
+    {
+      "id": "gemini-magician",
+      "title": "CrossPet · Gemini Magician (魔术师)",
+      "document": {
+        "commit": "43eaeffad8463bcdb19f186603ac87cd35975e2a",
+        "url": "https://github.com/lokicorvus/crosspet/blob/43eaeffad8463bcdb19f186603ac87cd35975e2a/README.md",
+        "line": 220,
+        "text": "## 皮肤：魔术师 Gemini"
+      },
+      "file": {
+        "path": "characters/gemini-magician/portrait.webp",
+        "commit": "43eaeffad8463bcdb19f186603ac87cd35975e2a",
+        "url": "https://github.com/lokicorvus/crosspet/blob/43eaeffad8463bcdb19f186603ac87cd35975e2a/characters/gemini-magician/portrait.webp",
+        "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/43eaeffad8463bcdb19f186603ac87cd35975e2a/characters/gemini-magician/portrait.webp",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-15T12:52:27.782Z",
+        "gitBlobSha": "76a44d275da1c634cbe25fa0369379153b917ba9",
+        "sourceSha256": "e10a5cf1a712e434da57285f88f3eca01f61849ab9b5766be7d9bd243d881a7f",
+        "bytes": 99448,
+        "width": 512,
+        "height": 768,
+        "format": "webp",
+        "frames": 1
+      }
+    }
+  ],
+  "scope": "The three costume portraits match the creator’s pinned Git objects. The project artwork terms apply to the work CrossPet can license. The atlas links each original and retains the upstream credit statement."
+}

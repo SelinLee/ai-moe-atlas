@@ -1,0 +1,41 @@
+{
+  "bvid": "BV1MiCQzQEpy",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1MiCQzQEpy",
+  "httpStatus": 200,
+  "code": 0,
+  "observedAt": "2026-12-15T12:53:35.940Z",
+  "sourceSha256": "fab0f4d0c607b0c0b43c1db70d668799ce19f53bb0bc725a63259747c10b59cd",
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E6%8B%9F%E4%BA%BA%20%E6%89%8B%E4%B9%A6&order=pubdate",
+    "observedAt": "2026-12-15T12:52:09.784Z",
+    "httpStatus": 200,
+    "htmlSha256": "e06f0b891b86c296e25a36d580cbe05a6457dee35962d2738291e5d3ad303011",
+    "title": "【千问大小姐】本小姐今天要罢工！怎么才3分钟就想你们了？｜AI拟人手书MV",
+    "publisher": "凌素"
+  },
+  "metadata": {
+    "bvid": "BV1MiCQzQEpy",
+    "title": "【千问大小姐】本小姐今天要罢工！怎么才3分钟就想你们了？｜AI拟人手书MV",
+    "owner": {
+      "name": "凌素",
+      "mid": 1396258
+    },
+    "pubdate": 1797211603,
+    "duration": 182
+  },
+  "descriptionSha256": "746a57640516d353485ef69daf26adccd4721b857cfb431723635e237c5a083a",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/a82d1b69485c9f21f548057f6b99cc482381bf0b.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T12:53:38.376Z",
+    "sha256": "10d19eee580cd371510c9620931cd1b7cca5fcfc649ddb0fcbfdae38a31f7fec",
+    "bytes": 261490,
+    "width": 1448,
+    "height": 814,
+    "format": "jpeg"
+  },
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1MiCQzQEpy/",
+  "accessedAt": "2026-12-15T12:53:35.940Z",
+  "scope": "The official Bilibili view response confirms this upload, cumulative likes and the uploader’s cover URL. The cover bytes were checked and the cover and description digests were recorded."
+}

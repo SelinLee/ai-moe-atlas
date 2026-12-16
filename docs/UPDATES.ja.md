@@ -384,6 +384,10 @@ Workfine の制作回顧、カワムラ と Ali の AI 4コマなど、作者の
 
 ### 🎬 アニメ・動画二次創作
 
+12月16日に再確認対象50本を調べ、47本の累計いいね数を更新。最新データが得られなかった3本は前回の確認値を掲載しています。未ランクの候補18本も確認待ちです。 タイトル内の話数が変わった2本は原投稿カバーも確認しました。 [いいね数の記録](../content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json)
+
+「SEED 娘の異世界冒険」の第1〜4・7・8話を追加し、第1〜8話に前後の話へのリンクを掲載。千問お嬢様の MV 2本、Gemini の誕生日手描き作品、ちび豆包娘の短編も収録。新規10作品の公式累計いいね数、確認時刻、原投稿カバーを記録。 [SEED 娘の異世界冒険 · 第1話](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1ttk8z9efh) · [累計いいね数の記録](../content/research/2026-12-15/bilibili-cumulative-likes-december-15-seed-and-new-shorts.json)
+
 Bilibili 二次創作 16 件の累計いいね数、観測日時、公開カバーを確認して追加。カバー未確認の人気動画6件を再調査。「One Last Kiss」は元の投稿を閲覧できず、現行の公開シリーズ一覧にも見当たらないため、最後に確認できた数値を掲載。 [《星海回响》](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1giufzberx) · [《点灯人》](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1odcmzrecx) · [One Last Kiss](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1ir1tzmeis) · [カバーの再確認](../content/research/2026-12-15/bilibili-high-ranked-cover-followup.json)
 
 bilibili の二次創作14本を追加し、投稿者、公式累計いいね、公開カバーを確認しました。いいねを記録したランキング掲載作品は2,813本です。 [『藍鯨号・零号海岸』](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv16vcxz3enn) · [『チューリング学院』第7話](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv123cuz3ecg) · [12月15日の bilibili 公式累計いいね記録](../content/research/2026-12-15/bilibili-cumulative-likes-december-15-recent-fan-works.json)
@@ -531,6 +535,8 @@ Claude の短編やインタラクティブ動画、カバーを含む27件を�
 <a id="desktop-pets"></a>
 
 ### 🐾 ペット・インタラクティブ作品
+
+CrossPet に Claude のパーカー姿の大肥魚、竜の着ぐるみの GPT、マジシャン風 Gemini の固定版立ち絵を追加。プロジェクトと原案のクレジットを保持。OpenCode Mascot の ASCII 端末コンパニオンと作者のデモも収録。 [CrossPet の衣装3種](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#crosspet) · [原画3点の確認記録](../content/research/2026-12-15/crosspet-three-pinned-costume-portraits.json) · [OpenCode Mascot のデモ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#mangxy-opencode-mascot)
 
 Ninon の Claude Code 向け端末コンパニオンとデスクトップペット「ココ」を収録し、作者のデモを案内。コードは MIT、ココの美術は CC BY-NC 4.0。Claudie、青い大きな魚、製品マークの条件は作者の個別記載を参照。 [デスクトップペット項目](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#ninondev-cc-coco) · [プロジェクトの確認](../content/research/2026-12-15/ninondev-cc-coco.json)
 

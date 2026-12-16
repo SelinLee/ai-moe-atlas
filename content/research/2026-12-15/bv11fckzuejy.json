@@ -1,0 +1,41 @@
+{
+  "bvid": "BV11FCKzUEJY",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV11FCKzUEJY",
+  "httpStatus": 200,
+  "code": 0,
+  "observedAt": "2026-12-15T12:53:43.280Z",
+  "sourceSha256": "d60c37b372ab92c9f3270f1f394cba975c182bf04d7ed9ab6179c2dbff546699",
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=AI%E6%8B%9F%E4%BA%BA%20%E6%89%8B%E4%B9%A6&order=pubdate",
+    "observedAt": "2026-12-15T12:52:09.784Z",
+    "httpStatus": 200,
+    "htmlSha256": "e06f0b891b86c296e25a36d580cbe05a6457dee35962d2738291e5d3ad303011",
+    "title": "BUCCHIGIRI手书 - Gemini生日快乐🔹",
+    "publisher": "-西鸭-"
+  },
+  "metadata": {
+    "bvid": "BV11FCKzUEJY",
+    "title": "BUCCHIGIRI手书 - Gemini生日快乐🔹",
+    "owner": {
+      "name": "-西鸭-",
+      "mid": 343980
+    },
+    "pubdate": 1796516400,
+    "duration": 20
+  },
+  "descriptionSha256": "5d5d39b0b86ae8d8f27a839725cf2e297ae5c0e7811d43cc935ec932fbb9d98d",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/4f81935bedd948e21540e956046579dd4164e5a2.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T12:53:43.758Z",
+    "sha256": "1e0963c23613a27e8c91eeafcef477185da0792d46cfeeaefbcb05bcbbdddf6e",
+    "bytes": 41800,
+    "width": 1083,
+    "height": 609,
+    "format": "jpeg"
+  },
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV11FCKzUEJY/",
+  "accessedAt": "2026-12-15T12:53:43.280Z",
+  "scope": "The official Bilibili view response confirms this upload, cumulative likes and the uploader’s cover URL. The cover bytes were checked and the cover and description digests were recorded."
+}

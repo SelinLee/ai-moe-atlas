@@ -1,0 +1,41 @@
+{
+  "bvid": "BV1wECvzFEji",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wECvzFEji",
+  "httpStatus": 200,
+  "code": 0,
+  "observedAt": "2026-12-15T12:53:28.283Z",
+  "sourceSha256": "8d30d4cb09f490c37f43d47fc28180a2c8ec86dd9bbb5618f50b383b5d4a9297",
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E8%B1%86%E5%8C%85%E5%A8%98%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-15T12:52:01.634Z",
+    "httpStatus": 200,
+    "htmlSha256": "acad6f3743840c8a761a2026f78c696bc6dc8d69603f1cbe03400700c6db59ca",
+    "title": "【漫剧】SEED娘的异世界冒险 第四话：回声｜她只按了一下，这条街五家店七年的声音全停了",
+    "publisher": "英年早逝的鳗汁鱼皮"
+  },
+  "metadata": {
+    "bvid": "BV1wECvzFEji",
+    "title": "【漫剧】SEED娘的异世界冒险 第四话：回声｜她只按了一下，这条街五家店七年的声音全停了",
+    "owner": {
+      "name": "英年早逝的鳗汁鱼皮",
+      "mid": 351336
+    },
+    "pubdate": 1796787523,
+    "duration": 332
+  },
+  "descriptionSha256": "3044f164abe26e30feb4a04966be145a3b78007e11e1a55f2c00dc9c8cec186b",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/23eb7fcd36074fabca29eaab35143531df6183b4.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T12:53:29.368Z",
+    "sha256": "4f0fdcbc5893f9d54d62c7935bee76a38cc030054f16a7f71445bf85b9fad880",
+    "bytes": 178778,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1wECvzFEji/",
+  "accessedAt": "2026-12-15T12:53:28.283Z",
+  "scope": "The official Bilibili view response confirms this upload, cumulative likes and the uploader’s cover URL. The cover bytes were checked and the cover and description digests were recorded."
+}

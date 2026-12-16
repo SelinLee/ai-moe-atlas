@@ -1,0 +1,41 @@
+{
+  "bvid": "BV17cCCzCEV5",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV17cCCzCEV5",
+  "httpStatus": 200,
+  "code": 0,
+  "observedAt": "2026-12-15T12:53:33.471Z",
+  "sourceSha256": "021300ac0a6472ac92bc56981ce995f7c5dadffb9bc6ac1f82c5040a915317cb",
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E8%B1%86%E5%8C%85%E5%A8%98%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-15T12:52:01.634Z",
+    "httpStatus": 200,
+    "htmlSha256": "acad6f3743840c8a761a2026f78c696bc6dc8d69603f1cbe03400700c6db59ca",
+    "title": "【漫剧】SEED娘的异世界冒险 第八话：回不来｜一块面包一天三次，册子算失败，他的日子算成功",
+    "publisher": "英年早逝的鳗汁鱼皮"
+  },
+  "metadata": {
+    "bvid": "BV17cCCzCEV5",
+    "title": "【漫剧】SEED娘的异世界冒险 第八话：回不来｜一块面包一天三次，册子算失败，他的日子算成功",
+    "owner": {
+      "name": "英年早逝的鳗汁鱼皮",
+      "mid": 351336
+    },
+    "pubdate": 1797133128,
+    "duration": 348
+  },
+  "descriptionSha256": "bd3f81f00ac420b10331cb85206685004e4e6b553b04e66464a50a5633f5f48d",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/c80d6aa756c6b6139fadfbe2c81fbee6ffa8c484.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T12:53:35.101Z",
+    "sha256": "f3964538f74a89c190f3dfa3a4ea351133647a1e94862f9991a0d912695da3a4",
+    "bytes": 281873,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV17cCCzCEV5/",
+  "accessedAt": "2026-12-15T12:53:33.471Z",
+  "scope": "The official Bilibili view response confirms this upload, cumulative likes and the uploader’s cover URL. The cover bytes were checked and the cover and description digests were recorded."
+}

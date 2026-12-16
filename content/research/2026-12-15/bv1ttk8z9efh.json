@@ -1,0 +1,41 @@
+{
+  "bvid": "BV1ttk8z9EFh",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ttk8z9EFh",
+  "httpStatus": 200,
+  "code": 0,
+  "observedAt": "2026-12-15T12:53:08.795Z",
+  "sourceSha256": "4bb142b2eeb8942d9d75e9f35ee7455f1019715f9213b02f4b7fac1dfb1b3b6c",
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E8%B1%86%E5%8C%85%E5%A8%98%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-15T12:52:01.634Z",
+    "httpStatus": 200,
+    "htmlSha256": "acad6f3743840c8a761a2026f78c696bc6dc8d69603f1cbe03400700c6db59ca",
+    "title": "【漫剧】SEED娘的异世界冒险 第一话：无籍者｜被当成bug打包进游戏世界的AI娘",
+    "publisher": "英年早逝的鳗汁鱼皮"
+  },
+  "metadata": {
+    "bvid": "BV1ttk8z9EFh",
+    "title": "【漫剧】SEED娘的异世界冒险 第一话：无籍者｜被当成bug打包进游戏世界的AI娘",
+    "owner": {
+      "name": "英年早逝的鳗汁鱼皮",
+      "mid": 351336
+    },
+    "pubdate": 1796434923,
+    "duration": 339
+  },
+  "descriptionSha256": "ed75f706e00ba57dbc0e333a0ac2b9fad9ca600f9bfbeaa20c445589ebf7e21a",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/97ddd0dc69ed60f7ce3ec4b824802c924a85fd4c.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T12:53:12.285Z",
+    "sha256": "093a6aebe0f2399696ef065d334f6be857404915d643c77946530995e7fb6b54",
+    "bytes": 237157,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1ttk8z9EFh/",
+  "accessedAt": "2026-12-15T12:53:08.795Z",
+  "scope": "The official Bilibili view response confirms this upload, cumulative likes and the uploader’s cover URL. The cover bytes were checked and the cover and description digests were recorded."
+}

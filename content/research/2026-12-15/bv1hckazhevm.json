@@ -1,0 +1,41 @@
+{
+  "bvid": "BV1HCkazHEvM",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1HCkazHEvM",
+  "httpStatus": 200,
+  "code": 0,
+  "observedAt": "2026-12-15T12:53:13.160Z",
+  "sourceSha256": "0e2887a076adcf9911953ed5f9ce2620697fdd8175a984f258df186f7610c941",
+  "discovery": {
+    "url": "https://search.bilibili.com/all?keyword=%E8%B1%86%E5%8C%85%E5%A8%98%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "observedAt": "2026-12-15T12:52:01.634Z",
+    "httpStatus": 200,
+    "htmlSha256": "acad6f3743840c8a761a2026f78c696bc6dc8d69603f1cbe03400700c6db59ca",
+    "title": "【漫剧】SEED娘的异世界冒险 第二话：通行证｜一张假纸、一个真印，三十息过三道门",
+    "publisher": "英年早逝的鳗汁鱼皮"
+  },
+  "metadata": {
+    "bvid": "BV1HCkazHEvM",
+    "title": "【漫剧】SEED娘的异世界冒险 第二话：通行证｜一张假纸、一个真印，三十息过三道门",
+    "owner": {
+      "name": "英年早逝的鳗汁鱼皮",
+      "mid": 351336
+    },
+    "pubdate": 1796441084,
+    "duration": 330
+  },
+  "descriptionSha256": "b3ac332d13f1d1d329629b1b8071fb85ecdd586277474eb42ff412f26c431054",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/81cb4849506e489958092d74d7404c29742b807c.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-15T12:53:22.492Z",
+    "sha256": "abe7d33f8519582b0e9a7c97b415f57e41ba834f083bd5a7870783cb747e4d64",
+    "bytes": 261026,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1HCkazHEvM/",
+  "accessedAt": "2026-12-15T12:53:13.160Z",
+  "scope": "The official Bilibili view response confirms this upload, cumulative likes and the uploader’s cover URL. The cover bytes were checked and the cover and description digests were recorded."
+}

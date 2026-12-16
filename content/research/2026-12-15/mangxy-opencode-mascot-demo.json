@@ -1,0 +1,42 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "publication": "https://github.com/mangxy/opencode-mascot/blob/b4765c4f561f7704775a57ca35ff6b1cd196f8fc/README.md",
+  "earlierEvidence": {
+    "path": "content/research/2026-12-15/mangxy-opencode-mascot.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "cac83b4e3e799f4005aa8e38f3da82382d8745d3eb33ce086d15e238b4508c38"
+  },
+  "document": {
+    "path": "README.md",
+    "commit": "b4765c4f561f7704775a57ca35ff6b1cd196f8fc",
+    "url": "https://github.com/mangxy/opencode-mascot/blob/b4765c4f561f7704775a57ca35ff6b1cd196f8fc/README.md",
+    "rawUrl": "https://raw.githubusercontent.com/mangxy/opencode-mascot/b4765c4f561f7704775a57ca35ff6b1cd196f8fc/README.md",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-15T12:52:27.351Z",
+    "gitBlobSha": "35e0bc9555000ddf560b36b309bf3c7a24e4330a",
+    "sourceSha256": "605beb561ff2bea2974a611b4e43f3ee6fc3fdf0b5c00676481697bf29c83259",
+    "bytes": 11780,
+    "sha256": "605beb561ff2bea2974a611b4e43f3ee6fc3fdf0b5c00676481697bf29c83259"
+  },
+  "declaration": {
+    "line": 20,
+    "text": "![work demo](./assets/demo-work.gif)"
+  },
+  "files": [
+    {
+      "path": "assets/demo-work.gif",
+      "commit": "b4765c4f561f7704775a57ca35ff6b1cd196f8fc",
+      "url": "https://github.com/mangxy/opencode-mascot/blob/b4765c4f561f7704775a57ca35ff6b1cd196f8fc/assets/demo-work.gif",
+      "rawUrl": "https://raw.githubusercontent.com/mangxy/opencode-mascot/b4765c4f561f7704775a57ca35ff6b1cd196f8fc/assets/demo-work.gif",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-15T12:52:27.823Z",
+      "gitBlobSha": "5568af916023d01b5ff8ca11099e52d739e05c64",
+      "sourceSha256": "6aac314303066c19709906d956d5ddb3d5cad1910b1753ad44be934d578a850a",
+      "bytes": 117625,
+      "width": 435,
+      "height": 939,
+      "format": "gif",
+      "frames": 177
+    }
+  ]
+}
