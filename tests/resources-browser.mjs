@@ -14,10 +14,10 @@ const songs=JSON.parse(await readFile('content/songs.json','utf8'));
 const collections=JSON.parse(await readFile('content/resource-collections.json','utf8'));
 const uploadEvidence=JSON.parse(await readFile('content/upload-cover-links.json','utf8'));
 const uploadCoverTargets=new Map([...uploadEvidence.covers, ...uploadEvidence.bilibiliFirstFrames,...uploadEvidence.bilibiliPostImages, ...uploadEvidence.githubIssueImages,...uploadEvidence.hatenaPostImages,...uploadEvidence.noteCovers, ...uploadEvidence.githubCovers, ...uploadEvidence.projectExternalPreviews, ...uploadEvidence.steamCovers, ...uploadEvidence.youtubeCovers, ...uploadEvidence.appleMusicCovers, ...uploadEvidence.niconicoCovers, ...uploadEvidence.musicPageCovers].map(cover=>[cover.publication,cover.linkUrl??cover.imageUrl]));
-const registeredProjectCovers=new Map([...uploadEvidence.githubCovers,...uploadEvidence.projectExternalPreviews]
+const registeredSourceCovers=new Map([...uploadEvidence.covers,...uploadEvidence.githubCovers,...uploadEvidence.projectExternalPreviews]
   .map(cover=>[cover.publication,cover]));
 for(const link of uploadEvidence.linkedSourcePreviews){
-  const cover=registeredProjectCovers.get(link.referencedPublication);
+  const cover=registeredSourceCovers.get(link.referencedPublication);
   uploadCoverTargets.set(link.publication,cover.linkUrl??cover.imageUrl);
 }
 const songCoverSources=new Map([...uploadEvidence.musicPageCovers,...uploadEvidence.youtubeCovers]
@@ -417,7 +417,7 @@ try{
     }
   }
   for(const link of uploadEvidence.linkedSourcePreviews){
-    const registered=registeredProjectCovers.get(link.referencedPublication);
+    const registered=registeredSourceCovers.get(link.referencedPublication);
     const card=page.locator('#'+registry.records.find(record=>record.url===link.publication).id);
     const label={zh:'出处预览',en:'Source preview',ja:'出典のプレビュー'}[lang];
     const source=registered.sourceUrl??link.referencedPublication;

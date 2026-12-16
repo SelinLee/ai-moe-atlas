@@ -164,6 +164,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 
 ### 💬 角色性格提示词
 
+冬冰系列的七份桌宠提示词都接入对应原片。按 leto0309 固定版观察索引核对集数和角色片段，为 DeepSeek、Claude 和 GLM 补上画到对应角色的原投稿封面。 [七份提示词](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=personas&q=leto0309) · [片段出处和封面哈希](../content/research/2026-12-16/leto-winter-ice-persona-episode-links.json)
+
 为已收录的冬冰《五个 AI 玩我的世界》来源新增 7 份桌宠性格提示词入口，覆盖 DeepSeek、Claude、GPT、Gemini、千问、GLM 和豆包。保留冬冰原视频索引、leto0309 的改编署名与每份文字的原件哈希。 [7 份提示词](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=personas&q=leto0309) · [核验记录](../content/research/2026-12-15/persona-leto-winter-ice-deepseek.json)
 
 按作者版本比较角色怎么说话、怎样回应。ZCode 的两张角色卡和两张 QQ 聊天版可以在站内复制中文正文，每张卡都提供固定版本的原文和许可来源。 [按角色或口吻搜索](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=personas)

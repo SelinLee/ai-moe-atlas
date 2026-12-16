@@ -1645,15 +1645,16 @@ for(const cover of uploadCovers.musicPageCovers) {
   }
   coverPublications.add(cover.publication);
 }
-const registeredProjectCovers=new Map(
-  [...uploadCovers.githubCovers,...uploadCovers.projectExternalPreviews].map(cover=>[cover.publication,cover]),
+const registeredSourceCovers=new Map(
+  [...uploadCovers.covers,...uploadCovers.githubCovers,...uploadCovers.projectExternalPreviews].map(cover=>[cover.publication,cover]),
 );
 for(const link of uploadCovers.linkedSourcePreviews){
   const record=recordsByUrl.get(link.publication);
   const referenced=recordsByUrl.get(link.referencedPublication);
-  const cover=registeredProjectCovers.get(link.referencedPublication);
-  const personaPreview=record?.category==='personas' && link.relationRole==='project-documentation';
-  const eligible=personaPreview
+  const cover=registeredSourceCovers.get(link.referencedPublication);
+  const personaProjectPreview=record?.category==='personas' && link.relationRole==='project-documentation';
+  const personaVideoPreview=record?.category==='personas' && referenced?.category==='animation' && link.relationRole==='original-video';
+  const eligible=personaProjectPreview || personaVideoPreview
     ? ['source-only','licensed-prompt-text'].includes(record.usage)
     : record?.usage==='source-only' && ['sources','interactive'].includes(record.category);
   if(!eligible || record.downloadable!==false || !referenced || !cover ||
@@ -1676,7 +1677,7 @@ for(const link of uploadCovers.linkedSourcePreviews){
     image.height!==cover.height || image.bytes!==cover.bytes || !Number.isFinite(Date.parse(image.observedAt))){
     throw new Error('Source preview differs from its retained evidence: '+link.publication);
   }
-  if(personaPreview){
+  if(personaProjectPreview){
     const persona=await readEvidence(record.evidence,resourceRoot);
     const projectPath=referenced.url.match(/^(https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/blob\/([a-f0-9]{40})\/)README\.md$/);
     const document=observation.personaDocument;
@@ -1687,6 +1688,21 @@ for(const link of uploadCovers.linkedSourcePreviews){
       !digestPattern.test(document.sha256) || !/^[a-f0-9]{40}$/.test(document.gitBlobSha) ||
       image.gitBlobSha!==cover.imageGitBlob || observation.document?.commit!==projectPath[2]){
       throw new Error('Persona preview must come from its pinned project: '+link.publication);
+    }
+  }
+  if(personaVideoPreview){
+    const persona=await readEvidence(record.evidence,resourceRoot);
+    const document=retained.sourceList;
+    const episode=observation.episode;
+    if(document?.url!==persona.sourceList?.url || document?.rawUrl!==persona.sourceList?.rawUrl ||
+      document?.commit!==persona.pinnedDocument?.commit || document?.sha256!==persona.sourceList?.sourceSha256 ||
+      document?.gitBlobSha!==persona.sourceList?.gitBlobSha || document?.httpStatus!==200 ||
+      !record.relations.some(relation=>relation.role==='source-list' && relation.url===document.url) ||
+      episode?.bvid!==referenced.bvid || cover.bvid!==referenced.bvid ||
+      !record.relations.some(relation=>relation.role==='original-video-creator' && relation.url===`https://space.bilibili.com/${cover.publisherId}/`) ||
+      !/^V[1-9]\d*$/.test(episode.number) || !Number.isSafeInteger(episode.line) || episode.line<1 ||
+      !Number.isSafeInteger(observation.characterLine) || observation.characterLine<=episode.line){
+      throw new Error('Persona video preview must match its pinned observation index: '+link.publication);
     }
   }
   coverPublications.add(link.publication);

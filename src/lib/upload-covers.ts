@@ -2,11 +2,11 @@ import evidence from '../../content/upload-cover-links.json';
 import type { Locale } from './i18n';
 import { navigation } from './navigation';
 
-const registeredProjectCovers = new Map(
-  [...evidence.githubCovers, ...evidence.projectExternalPreviews].map(cover => [cover.publication, cover] as const),
+const registeredSourceCovers = new Map(
+  [...evidence.covers, ...evidence.githubCovers, ...evidence.projectExternalPreviews].map(cover => [cover.publication, cover] as const),
 );
 const linkedSourcePreviews = evidence.linkedSourcePreviews.flatMap(link => {
-  const cover = registeredProjectCovers.get(link.referencedPublication);
+  const cover = registeredSourceCovers.get(link.referencedPublication);
   if (!cover) return [];
   const sourceUrl = ('sourceUrl' in cover && cover.sourceUrl) || cover.publication;
   const linkUrl = ('linkUrl' in cover && cover.linkUrl) || cover.imageUrl;

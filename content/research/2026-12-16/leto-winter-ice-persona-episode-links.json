@@ -1,0 +1,284 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sourceList": {
+    "url": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/SOURCES.md",
+    "rawUrl": "https://raw.githubusercontent.com/leto0309/ai-girl-desktop-pet-prompts/b3e6caffe1d1059b03a49924371997e0a51f2db9/SOURCES.md",
+    "commit": "b3e6caffe1d1059b03a49924371997e0a51f2db9",
+    "gitBlobSha": "949104a2689bec7c20e21f8e59b36a03063b6ed2",
+    "sha256": "edeb6a8863c09ca7d5b158d4523039970bb72560d529130b164608c8fe714828",
+    "httpStatus": 200,
+    "observedAt": "2026-12-16T05:48:59.353Z"
+  },
+  "scope": "Compared each pinned prompt with its editor’s character observation index and a cited episode. The selected cover links depict the corresponding character and point to the original video publisher’s cover.",
+  "observations": [
+    {
+      "publication": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/prompts/01-deepseek.txt",
+      "referencedPublication": "https://www.bilibili.com/video/BV1QqaB6VEgc/",
+      "relationRole": "original-video",
+      "previousEvidence": {
+        "path": "content/research/2026-12-15/persona-leto-winter-ice-deepseek.json",
+        "sha256": "4ace9b93f8f1b6ccbe08f8a712bb9f604b231676438ec011c26b8e2ae9f498e1",
+        "kind": "browser-metadata-extract"
+      },
+      "referencedEvidence": {
+        "path": "content/research/2026-11-21/bv1qqab6vegc.json",
+        "sha256": "4969467b2459df42d7544a7b8099a21309d9cb69e195669469993e4a32818459",
+        "kind": "browser-metadata-extract"
+      },
+      "episode": {
+        "number": "V1",
+        "bvid": "BV1QqaB6VEgc",
+        "line": 13
+      },
+      "character": "DeepSeek",
+      "characterLine": 45,
+      "scene": "00:25–01:40"
+    },
+    {
+      "publication": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/prompts/02-claude.txt",
+      "referencedPublication": "https://www.bilibili.com/video/BV1PPHs6PEvZ/",
+      "relationRole": "original-video",
+      "previousEvidence": {
+        "path": "content/research/2026-12-15/persona-leto-winter-ice-claude.json",
+        "sha256": "d977890d31a631d07fc54ad563c0c3ea4fd44a6f74a89a29a24e430edd9df9c6",
+        "kind": "browser-metadata-extract"
+      },
+      "referencedEvidence": {
+        "path": "content/research/2026-11-21/bv1pphs6pevz.json",
+        "sha256": "c65d8d29b38e8073bbb2ed79b561bb566ec19e0425665ceee2c6de32f08fb309",
+        "kind": "browser-metadata-extract"
+      },
+      "episode": {
+        "number": "V5",
+        "bvid": "BV1PPHs6PEvZ",
+        "line": 17
+      },
+      "character": "Claude",
+      "characterLine": 46,
+      "scene": "02:44; 03:23"
+    },
+    {
+      "publication": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/prompts/03-gpt.txt",
+      "referencedPublication": "https://www.bilibili.com/video/BV1H9am6WEbs/",
+      "relationRole": "original-video",
+      "previousEvidence": {
+        "path": "content/research/2026-12-15/persona-leto-winter-ice-gpt.json",
+        "sha256": "a1f922f5fc7ee33db152888d912995a2510b359feafc2babbba8d2260b8fda83",
+        "kind": "browser-metadata-extract"
+      },
+      "referencedEvidence": {
+        "path": "content/research/2026-11-21/bv1h9am6webs.json",
+        "sha256": "e0008ea67ee02e7280844bc8e2cbd9909b5fe7110abe45fc9c18f2bb8987c415",
+        "kind": "browser-metadata-extract"
+      },
+      "episode": {
+        "number": "V2",
+        "bvid": "BV1H9am6WEbs",
+        "line": 14
+      },
+      "character": "GPT",
+      "characterLine": 47,
+      "scene": "Opening; 01:10"
+    },
+    {
+      "publication": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/prompts/04-gemini.txt",
+      "referencedPublication": "https://www.bilibili.com/video/BV12HHq6uEeq/",
+      "relationRole": "original-video",
+      "previousEvidence": {
+        "path": "content/research/2026-12-15/persona-leto-winter-ice-gemini.json",
+        "sha256": "5b421c447213ed1c3f54046e05717d7ed39a4d63707519a11a79de3301f4de57",
+        "kind": "browser-metadata-extract"
+      },
+      "referencedEvidence": {
+        "path": "content/research/2026-11-21/bv12hhq6ueeq.json",
+        "sha256": "cf92de951658f7b9b5b68184dd90db5de233cb4e73760061eaab66f3fb32cb03",
+        "kind": "browser-metadata-extract"
+      },
+      "episode": {
+        "number": "V3",
+        "bvid": "BV12HHq6uEeq",
+        "line": 15
+      },
+      "character": "Gemini",
+      "characterLine": 48,
+      "scene": "Creeper scene"
+    },
+    {
+      "publication": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/prompts/05-qwen.txt",
+      "referencedPublication": "https://www.bilibili.com/video/BV1PPHs6PEvZ/",
+      "relationRole": "original-video",
+      "previousEvidence": {
+        "path": "content/research/2026-12-15/persona-leto-winter-ice-qwen.json",
+        "sha256": "e4ed88871ec9fbea7ed94b2a8df87a7ad9ab70ec357c7a22462ccca131aabcd7",
+        "kind": "browser-metadata-extract"
+      },
+      "referencedEvidence": {
+        "path": "content/research/2026-11-21/bv1pphs6pevz.json",
+        "sha256": "c65d8d29b38e8073bbb2ed79b561bb566ec19e0425665ceee2c6de32f08fb309",
+        "kind": "browser-metadata-extract"
+      },
+      "episode": {
+        "number": "V5",
+        "bvid": "BV1PPHs6PEvZ",
+        "line": 17
+      },
+      "character": "通义千问",
+      "characterLine": 49,
+      "scene": "Opening; 00:50; after 03:10"
+    },
+    {
+      "publication": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/prompts/06-glm.txt",
+      "referencedPublication": "https://www.bilibili.com/video/BV1r3HL6iEXZ/",
+      "relationRole": "original-video",
+      "previousEvidence": {
+        "path": "content/research/2026-12-15/persona-leto-winter-ice-glm.json",
+        "sha256": "5fcb770b6d6eb26eda972c2c4b36a97767e8e595f765f522f5abf57b5089276c",
+        "kind": "browser-metadata-extract"
+      },
+      "referencedEvidence": {
+        "path": "content/research/2026-11-21/bv1r3hl6iexz.json",
+        "sha256": "4822d7f69a77370467c52936a7f607043ad309b1fa943a1c878a67efd5575230",
+        "kind": "browser-metadata-extract"
+      },
+      "episode": {
+        "number": "V4",
+        "bvid": "BV1r3HL6iEXZ",
+        "line": 16
+      },
+      "character": "GLM / 智谱",
+      "characterLine": 50,
+      "scene": "00:15–00:55; 02:34"
+    },
+    {
+      "publication": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/prompts/07-doubao.txt",
+      "referencedPublication": "https://www.bilibili.com/video/BV1r3HL6iEXZ/",
+      "relationRole": "original-video",
+      "previousEvidence": {
+        "path": "content/research/2026-12-15/persona-leto-winter-ice-doubao.json",
+        "sha256": "8ca3c996a87383af5c7ca89be79e90f9792f98f398adf5a1dcbe3d198ed3c5b6",
+        "kind": "browser-metadata-extract"
+      },
+      "referencedEvidence": {
+        "path": "content/research/2026-11-21/bv1r3hl6iexz.json",
+        "sha256": "4822d7f69a77370467c52936a7f607043ad309b1fa943a1c878a67efd5575230",
+        "kind": "browser-metadata-extract"
+      },
+      "episode": {
+        "number": "V4",
+        "bvid": "BV1r3HL6iEXZ",
+        "line": 16
+      },
+      "character": "豆包",
+      "characterLine": 51,
+      "scene": "02:53"
+    }
+  ],
+  "previews": [
+    {
+      "publication": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/prompts/01-deepseek.txt",
+      "referencedPublication": "https://www.bilibili.com/video/BV1QqaB6VEgc/",
+      "relationRole": "original-video",
+      "previousEvidence": {
+        "path": "content/research/2026-12-15/persona-leto-winter-ice-deepseek.json",
+        "sha256": "4ace9b93f8f1b6ccbe08f8a712bb9f604b231676438ec011c26b8e2ae9f498e1",
+        "kind": "browser-metadata-extract"
+      },
+      "referencedEvidence": {
+        "path": "content/research/2026-11-21/bv1qqab6vegc.json",
+        "sha256": "4969467b2459df42d7544a7b8099a21309d9cb69e195669469993e4a32818459",
+        "kind": "browser-metadata-extract"
+      },
+      "episode": {
+        "number": "V1",
+        "bvid": "BV1QqaB6VEgc",
+        "line": 13
+      },
+      "character": "DeepSeek",
+      "characterLine": 45,
+      "scene": "00:25–01:40",
+      "sourceUrl": "https://www.bilibili.com/video/BV1QqaB6VEgc/",
+      "coverDepiction": "DeepSeek holding a bowl",
+      "image": {
+        "url": "https://i1.hdslb.com/bfs/archive/3068cfbf0222c016e0ee4510a75330f457721810.jpg",
+        "finalUrl": "https://i1.hdslb.com/bfs/archive/3068cfbf0222c016e0ee4510a75330f457721810.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-16T05:49:02.408Z",
+        "sha256": "3931cb20963511e20011e0e8fe2ad4a51cb54f14383d59a9537b271438a04f22",
+        "bytes": 186866,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "publication": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/prompts/02-claude.txt",
+      "referencedPublication": "https://www.bilibili.com/video/BV1PPHs6PEvZ/",
+      "relationRole": "original-video",
+      "previousEvidence": {
+        "path": "content/research/2026-12-15/persona-leto-winter-ice-claude.json",
+        "sha256": "d977890d31a631d07fc54ad563c0c3ea4fd44a6f74a89a29a24e430edd9df9c6",
+        "kind": "browser-metadata-extract"
+      },
+      "referencedEvidence": {
+        "path": "content/research/2026-11-21/bv1pphs6pevz.json",
+        "sha256": "c65d8d29b38e8073bbb2ed79b561bb566ec19e0425665ceee2c6de32f08fb309",
+        "kind": "browser-metadata-extract"
+      },
+      "episode": {
+        "number": "V5",
+        "bvid": "BV1PPHs6PEvZ",
+        "line": 17
+      },
+      "character": "Claude",
+      "characterLine": 46,
+      "scene": "02:44; 03:23",
+      "sourceUrl": "https://www.bilibili.com/video/BV1PPHs6PEvZ/",
+      "coverDepiction": "Claude and DeepSeek",
+      "image": {
+        "url": "https://i2.hdslb.com/bfs/archive/c9e7f6b44d0eed99688762c50ef9556f503b5187.jpg",
+        "finalUrl": "https://i2.hdslb.com/bfs/archive/c9e7f6b44d0eed99688762c50ef9556f503b5187.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-16T05:49:00.914Z",
+        "sha256": "57d7ef34369f19d5203fc474dedf8a35f43c638c418930082bd93550fc6eb16d",
+        "bytes": 252365,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "publication": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/prompts/06-glm.txt",
+      "referencedPublication": "https://www.bilibili.com/video/BV1r3HL6iEXZ/",
+      "relationRole": "original-video",
+      "previousEvidence": {
+        "path": "content/research/2026-12-15/persona-leto-winter-ice-glm.json",
+        "sha256": "5fcb770b6d6eb26eda972c2c4b36a97767e8e595f765f522f5abf57b5089276c",
+        "kind": "browser-metadata-extract"
+      },
+      "referencedEvidence": {
+        "path": "content/research/2026-11-21/bv1r3hl6iexz.json",
+        "sha256": "4822d7f69a77370467c52936a7f607043ad309b1fa943a1c878a67efd5575230",
+        "kind": "browser-metadata-extract"
+      },
+      "episode": {
+        "number": "V4",
+        "bvid": "BV1r3HL6iEXZ",
+        "line": 16
+      },
+      "character": "GLM / 智谱",
+      "characterLine": 50,
+      "scene": "00:15–00:55; 02:34",
+      "sourceUrl": "https://www.bilibili.com/video/BV1r3HL6iEXZ/",
+      "coverDepiction": "GLM in the egg scene",
+      "image": {
+        "url": "https://i2.hdslb.com/bfs/archive/e537b9a46509f660871aafb6c711ce406d3ac0cd.jpg",
+        "finalUrl": "https://i2.hdslb.com/bfs/archive/e537b9a46509f660871aafb6c711ce406d3ac0cd.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-16T05:49:00.832Z",
+        "sha256": "0f78e25f43cfdaa3aee81576181580dce4b915d7743f6ae2d29ca6f7e2c5da6c",
+        "bytes": 230612,
+        "width": 1920,
+        "height": 1080
+      }
+    }
+  ]
+}

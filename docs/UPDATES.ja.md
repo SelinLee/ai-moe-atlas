@@ -164,6 +164,8 @@ Tokentaker キャラクター設定 · [DeepSeek](https://selinlee.github.io/ai-
 
 ### 💬 キャラクター性格プロンプト
 
+冬冰シリーズのデスクトップペット用プロンプト7件に、各キャラクターの観察に使われた原動画のリンクを追加しました。leto0309 の固定版観察索引を照合し、DeepSeek、Claude、GLM の3件には該当キャラクターが写る元投稿のカバーも追加しました。 [7件のプロンプト](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=personas&q=leto0309) · [場面の出典とカバー画像のハッシュ](../content/research/2026-12-16/leto-winter-ice-persona-episode-links.json)
+
 冬冰『5人の AI が Minecraft で遊ぶ』をもとにしたペット用プロンプト7点を追加。対象は DeepSeek、Claude、GPT、Gemini、Qwen、GLM、豆包。冬冰の原動画一覧、leto0309 の翻案クレジット、各ファイルのハッシュを記録。 [プロンプト7点](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=personas&q=leto0309) · [確認記録](../content/research/2026-12-15/persona-leto-winter-ice-deepseek.json)
 
 同じキャラクターでも、作者の版によって口調や反応がどう違うかを読み比べられます。ZCode の2枚と QQ チャット版2枚はサイトで中国語本文をコピーできます。全件に固定版の原文と利用条件のリンクがあります。 [キャラクターや口調から探す](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=personas)

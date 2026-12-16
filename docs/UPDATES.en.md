@@ -164,6 +164,8 @@ New creator-published character entries (source links only) · [Gemma · larcgpt
 
 ### 💬 Character personality prompts
 
+All seven Winter Ice desktop pet prompts now link to an episode cited for that character. The episode links follow leto0309’s pinned observation index. The original upload covers for DeepSeek, Claude, and GLM show the corresponding characters. [Seven prompts](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=personas&q=leto0309) · [Episode sources and cover hashes](../content/research/2026-12-16/leto-winter-ice-persona-episode-links.json)
+
 Added seven desktop pet prompts derived from Winter Ice’s Five AIs Play Minecraft, covering DeepSeek, Claude, GPT, Gemini, Qwen, GLM, and Doubao. The entries link Winter Ice’s original video index, credit leto0309’s adaptations, and retain hashes for each text file. [Seven prompts](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=personas&q=leto0309) · [Evidence](../content/research/2026-12-15/persona-leto-winter-ice-deepseek.json)
 
 Compare how different authors write a character’s voice and reactions. Both ZCode cards and two QQ chat cards have Chinese prompt text you can copy in the directory. Each entry links to the pinned source and terms. [Search by character or voice](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=personas)
