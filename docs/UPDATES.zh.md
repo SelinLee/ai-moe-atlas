@@ -764,6 +764,8 @@ Hermes 桌宠插件、macOS 精灵帧版等新增项目附固定版说明。
 
 ### 📚 作者作品与出处
 
+收录甶丶 12 月 16 日发布的千问娘四档对照，核对海派小书童、Flash、Plus、Max 四张单人立绘、现行对照图和两张旧版存档。条目保留 ZipZipPipe 原设与甶丶衍生绘制的署名，并链接作者固定版文件。 [千问娘四档对照](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-qwen-four-form-comparison) · [七张图件核验](../content/research/2026-12-16/fuh-qwen-four-form-comparison.json)
+
 核对《超辉夜姬！》2026 年 12 月 11 日版二创指南和《魔法少女的魔女审判》官网标注的 2026 年 10 月 21 日修订。两条均可打开官网声明的作品分享图。 [《超辉夜姬！》](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#cosmic-princess-kaguya-official-fan-guidelines) · [《魔法少女的魔女审判》](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#magical-girl-witch-trials-official-fan-guidelines) · [分享图核验](../content/research/2026-12-16/official-fan-guideline-share-images.json)
 
 IceLeach 的大肥鱼口吻条目增加 ZipZipPipe 设计出处预览，链接到已核对哈希的鲸鱼娘图稿。 [IceLeach · 大肥鱼口吻](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#iceleach-fat-fish-persona-reference) · [出处核验](../content/research/2026-12-16/claude-orange-and-fat-fish-design-preview-links.json)

@@ -764,6 +764,8 @@ The LFS hashes for all 106 Whale Girl animations in the pinned seven-character p
 
 ### 📚 Creator works & sources
 
+Added 甶丶’s December 16 four-form Qwen Girl comparison. The pinned files include the Shanghai-style schoolchild, Flash, Plus and Max portraits, the current lineup and two archived images. The entry credits ZipZipPipe’s original design and 甶丶’s reinterpretations. [Qwen Girl’s four forms](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-qwen-four-form-comparison) · [Seven verified files](../content/research/2026-12-16/fuh-qwen-four-form-comparison.json)
+
 Verified the December 11, 2026 revision of the Cosmic Princess Kaguya! fan guidelines and the October 21, 2026 revision listed by Magical Girl Witch Trials. Both entries link to the share image declared by the official site. [Cosmic Princess Kaguya!](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#cosmic-princess-kaguya-official-fan-guidelines) · [Magical Girl Witch Trials](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#magical-girl-witch-trials-official-fan-guidelines) · [Share image verification](../content/research/2026-12-16/official-fan-guideline-share-images.json)
 
 IceLeach’s Fat Fish voice guide links a Whale Girl illustration from the ZipZipPipe designs it credits. The image was checked against the recorded hash. [IceLeach’s Fat Fish voice guide](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#iceleach-fat-fish-persona-reference) · [Source verification](../content/research/2026-12-16/claude-orange-and-fat-fish-design-preview-links.json)

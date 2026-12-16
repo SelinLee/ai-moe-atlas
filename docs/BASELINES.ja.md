@@ -6,7 +6,9 @@
 
 各 AI について、出典が明確で表示できる既存画像をまず一枚集めてから、素材を増やします。サイトの標準表示は公式・唯一・広く認定されたデザインという意味ではありません。
 
-**2026年12月15日 · AI 52組のうち32組に表示・ダウンロード可能な代表画像があり、残り20組は確認中です。** [現在の一覧](https://selinlee.github.io/ai-moe-atlas/ja/models/)
+**2026年12月16日 · AI 58組のうち33組に表示・ダウンロード可能な代表画像があり、残り25組は確認中です。** [現在の一覧](https://selinlee.github.io/ai-moe-atlas/ja/models/)
+
+- 千問娘の原案ページから、甶丶の4形態比較へリンクしました。新しい上海風の書童、Flash、Plus、Max の立ち絵と、旧27Bおよび旧比較図の固定版を参照できます。 [千問娘の原案](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-qwen/) · [立ち絵と比較図](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-qwen-four-form-comparison)
 
 - LongCat、StepFun、百霊、Gemma、Unisound、混元、Nano Banana の7組に、デフォルメ立ち絵と丸型アイコンを各2点、計28点の作者原画リンクを追加。Nano Banana のデフォルメ立ち絵2点を CC BY-NC-SA 4.0 の素材集に加え、原画は計6点になりました。 [Nano Banana](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-nano-banana/) · [LongCat](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-longcat/) · [StepFun](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-stepfun-dual-forms/) · [蟻グループ・百霊](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-ant-ling-dual-forms/) · [7組の出典とファイルハッシュ](../content/research/2026-12-15/fuh-seven-character-chibi-avatar-originals.json)
 

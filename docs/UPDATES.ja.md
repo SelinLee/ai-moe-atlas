@@ -764,6 +764,8 @@ Hermes ペットと macOS スプライト版などを固定版の資料ととも
 
 ### 📚 作者の作品と出典
 
+甶丶が12月16日に公開した千問娘の4形態比較を収録しました。上海風の書童、Flash、Plus、Max の立ち絵、現行の比較図、旧版2点を照合。ZipZipPipe の原案と甶丶の派生イラストのクレジットを掲載し、作者の固定版ファイルへリンクしています。 [千問娘の4形態](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-qwen-four-form-comparison) · [画像7点の確認記録](../content/research/2026-12-16/fuh-qwen-four-form-comparison.json)
+
 『超かぐや姫！』の二次創作ガイドラインの2026年12月11日改定と、『魔法少女ノ魔女裁判』公式サイトに記載された2026年10月21日改定を確認。両項目に公式ページが指定するシェア画像へのリンクを追加しました。 [超かぐや姫！](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#cosmic-princess-kaguya-official-fan-guidelines) · [魔法少女ノ魔女裁判](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#magical-girl-witch-trials-official-fan-guidelines) · [シェア画像の確認](../content/research/2026-12-16/official-fan-guideline-share-images.json)
 
 IceLeach の大肥魚の口調設定に、作者が参照した ZipZipPipe の作品集とハッシュ照合済みのクジラ娘のイラストへのリンクを追加しました。 [IceLeach · 大肥魚の口調](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#iceleach-fat-fish-persona-reference) · [出典の確認](../content/research/2026-12-16/claude-orange-and-fat-fish-design-preview-links.json)

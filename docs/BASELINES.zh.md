@@ -6,7 +6,9 @@
 
 目标：先为索引内每个 AI 收集一张可展示、可溯源的已有形象，再扩充表情与素材。本站默认展示不表示官方、唯一或社区公认版本。
 
-**2026-12-15 · 52 个 AI 家族中，32 个已有可展示与下载的代表形象，20 个仍在核对。** [实时覆盖表](https://selinlee.github.io/ai-moe-atlas/zh/models/)
+**2026-12-16 · 58 个 AI 家族中，33 个已有可展示与下载的代表形象，25 个仍在核对。** [实时覆盖表](https://selinlee.github.io/ai-moe-atlas/zh/models/)
+
+- 千问原设条目补上甶丶的四档衍生对照，有新版海派小书童、Flash、Plus 和 Max 四张立绘，及旧 27B 与旧对照图的固定版入口。 [千问原设](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-qwen/) · [立绘与对照](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-qwen-four-form-comparison)
 
 - 为 LongCat、阶跃、蚂蚁百灵、Gemma、云知声、腾讯混元和 Nano Banana 七个已有角色补齐 28 个作者原件入口，各有两张 Q 版和两张圆头像。Nano Banana 的两张 Q 版已按 CC BY-NC-SA 4.0 补入素材包，现有六张原图。 [Nano Banana](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-nano-banana/) · [LongCat](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-longcat/) · [StepFun](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-stepfun-dual-forms/) · [蚂蚁百灵](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-ant-ling-dual-forms/) · [七组作者出处与文件哈希](../content/research/2026-12-15/fuh-seven-character-chibi-avatar-originals.json)
 

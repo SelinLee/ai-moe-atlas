@@ -6,7 +6,9 @@
 
 Collect one existing, traceable image that can be displayed for each AI before expanding asset variants. A site default is not an official, exclusive or universally accepted design.
 
-**December 15, 2026 · 32 of 52 AI families have a representative ready for display and download. The remaining 20 are under review.** [Current coverage](https://selinlee.github.io/ai-moe-atlas/en/models/)
+**December 16, 2026 · 33 of 58 AI families have a representative ready for display and download. The remaining 25 are under review.** [Current coverage](https://selinlee.github.io/ai-moe-atlas/en/models/)
+
+- The Qwen Girl entry now links to 甶丶’s four-form comparison. Follow the pinned files for the new Shanghai-style schoolchild, Flash, Plus and Max portraits, plus the archived 27B design and earlier lineup. [Qwen Girl’s original design](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-qwen/) · [Portraits and comparison](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-qwen-four-form-comparison)
 
 - Added 28 creator-file links for seven existing characters: LongCat, StepFun, Ant Ling, Gemma, Unisound, Hunyuan and Nano Banana. Each has two chibis and two round avatars. The two Nano Banana chibis join the CC BY-NC-SA 4.0 download pack, bringing it to six originals. [Nano Banana](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-nano-banana/) · [LongCat](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-longcat/) · [StepFun](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-stepfun-dual-forms/) · [Ant Ling](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-ant-ling-dual-forms/) · [Sources and file hashes for seven designs](../content/research/2026-12-15/fuh-seven-character-chibi-avatar-originals.json)
 

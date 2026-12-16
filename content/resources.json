@@ -229206,6 +229206,102 @@
           "url": "https://selinlee.github.io/ai-moe-atlas/zh/characters/qinv-gemini-flash/"
         }
       ]
+    },
+    {
+      "id": "fuh-qwen-four-form-comparison",
+      "category": "sources",
+      "publisher": "甶丶",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/c308da301d0aa9a8eb804718b863b3ad2ab1a2bb/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/qwen/02_%E5%AE%B6%E6%97%8F%E5%AF%B9%E6%AF%94%E5%9B%BE/%E9%A2%84%E8%A7%88_Qwen%E5%9B%9B%E6%A1%A3%E5%B9%B6%E6%8E%92%E5%AF%B9%E6%AF%94.png",
+      "title": {
+        "zh": "千问娘 · 甶丶四档对照",
+        "en": "Qwen Girl · 甶丶’s Four-Form Comparison",
+        "ja": "千問娘 · 甶丶の4形態比較"
+      },
+      "sourceTitle": "预览_Qwen四档并排对比.png",
+      "summary": {
+        "zh": "甶丶将 ZipZipPipe 的千问娘绘成海派小书童、Flash、Plus 与 Max 四款造型。这版对照图等头高排列，附四张单人立绘及旧版 27B 和旧对照图。档位名称沿用作者的同人设定。",
+        "en": "甶丶 drew four looks for ZipZipPipe’s Qwen Girl: a Shanghai-style schoolchild, Flash, Plus and Max. The lineup uses a consistent head scale and links four individual portraits, the older 27B design and the earlier comparison. Tier names follow the artist’s fan concept.",
+        "ja": "甶丶が ZipZipPipe の千問娘をもとに、上海風の書童、Flash、Plus、Max の4形態を描きました。頭の高さをそろえた比較図、単体の立ち絵4点、旧27Bと旧比較図にリンクしています。各形態の名称は作者のファン設定に準じます。"
+      },
+      "rights": {
+        "zh": "ZipZipPipe 原设，甶丶以 AI 辅助绘制并人工迭代。作者将差分图按 CC BY-NC-SA 4.0 发布，要求保留两位作者署名和水印。含产品标志的图件从作者固定版文件打开。",
+        "en": "Original design by ZipZipPipe, with AI-assisted artwork and manual iteration by 甶丶. The variant files are published under CC BY-NC-SA 4.0 with both credits and the watermark retained. The atlas links to the creator’s pinned files for the artwork bearing product marks.",
+        "ja": "原キャラクターデザインは ZipZipPipe、AI 補助と手作業で派生イラストを制作したのは甶丶。作者は CC BY-NC-SA 4.0 を示し、両者のクレジットと透かしの保持を求めています。製品ロゴを含む画像は作者の固定版ファイルで確認できます。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-16",
+      "publicationDate": "2026-12-16",
+      "publicationDateBasis": "creator-changelog",
+      "evidence": {
+        "path": "content/research/2026-12-16/fuh-qwen-four-form-comparison.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "d761b88ff6abffcbf3588e367549ad2dbbab4bb7db9ae90b245ab86d813474c2"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "github-rest-tree-and-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-16T06:03:22.271Z",
+        "httpStatus": 200,
+        "scope": "Matched seven PNG files to the artist’s pinned Git blobs and SHA-256. Checked the revision and the derivative-art terms in the artist’s release documents."
+      },
+      "relations": [
+        {
+          "role": "original-character",
+          "title": "ZipZipPipe · AI娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "creator-profile",
+          "title": "甶丶 · Pixiv",
+          "url": "https://www.pixiv.net/users/72492206"
+        },
+        {
+          "role": "creator-revision",
+          "title": "甶丶 · v1.33",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/c308da301d0aa9a8eb804718b863b3ad2ab1a2bb/CHANGELOG.md#v133--2026-12-16"
+        },
+        {
+          "role": "artist-variant-notes",
+          "title": "甶丶 · 衍生差分区 README",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/c308da301d0aa9a8eb804718b863b3ad2ab1a2bb/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/README.md"
+        },
+        {
+          "role": "artwork-terms",
+          "title": "甶丶 · 版权与授权",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/c308da301d0aa9a8eb804718b863b3ad2ab1a2bb/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md"
+        },
+        {
+          "role": "creator-variant-portrait",
+          "title": "Qwen4-35B-A3B · 海派小书童",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/c308da301d0aa9a8eb804718b863b3ad2ab1a2bb/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/qwen/01_%E5%B7%AE%E5%88%86%E7%AB%8B%E7%BB%98/qwen4_35b_a3b_%E7%AB%8B%E7%BB%98.png"
+        },
+        {
+          "role": "creator-variant-portrait",
+          "title": "Qwen Flash",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/c308da301d0aa9a8eb804718b863b3ad2ab1a2bb/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/qwen/01_%E5%B7%AE%E5%88%86%E7%AB%8B%E7%BB%98/qwen_flash_%E7%AB%8B%E7%BB%98.png"
+        },
+        {
+          "role": "creator-variant-portrait",
+          "title": "Qwen Plus",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/c308da301d0aa9a8eb804718b863b3ad2ab1a2bb/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/qwen/01_%E5%B7%AE%E5%88%86%E7%AB%8B%E7%BB%98/qwen_plus_%E7%AB%8B%E7%BB%98.png"
+        },
+        {
+          "role": "creator-variant-portrait",
+          "title": "Qwen Max",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/c308da301d0aa9a8eb804718b863b3ad2ab1a2bb/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/qwen/01_%E5%B7%AE%E5%88%86%E7%AB%8B%E7%BB%98/qwen_max_%E7%AB%8B%E7%BB%98.png"
+        },
+        {
+          "role": "archived-creator-artwork",
+          "title": "Qwen 27B · 2026-11-25 归档",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/c308da301d0aa9a8eb804718b863b3ad2ab1a2bb/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/qwen/03_%E6%97%A7%E7%89%8827B%E4%B8%8E%E6%97%A7%E5%9B%9B%E6%A1%A3%E5%AF%B9%E6%AF%94%E5%BD%92%E6%A1%A3_1216/qwen_27b_%E7%AB%8B%E7%BB%98.png"
+        },
+        {
+          "role": "archived-creator-artwork",
+          "title": "四档旧对照 · 2026-11-25 归档",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/c308da301d0aa9a8eb804718b863b3ad2ab1a2bb/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/qwen/03_%E6%97%A7%E7%89%8827B%E4%B8%8E%E6%97%A7%E5%9B%9B%E6%A1%A3%E5%AF%B9%E6%AF%94%E5%BD%92%E6%A1%A3_1216/%E9%A2%84%E8%A7%88_Qwen%E5%9B%9B%E6%A1%A3%E5%B9%B6%E6%8E%92%E5%AF%B9%E6%AF%94_%E6%97%A7%E7%89%881125.png"
+        }
+      ]
     }
   ],
   "interactiveStarEvidence": {
