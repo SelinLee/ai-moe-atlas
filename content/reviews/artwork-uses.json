@@ -14699,8 +14699,8 @@
   },
   {
     "characterId": "fuh-nano-banana",
-    "reviewedAt": "2026-12-15",
-    "reviewBasis": "The four previously reviewed Nano Banana originals and two exact chibis share the pinned artist grant. Keep creator credit, watermark, source and license; use noncommercially and share adaptations under the same license. The two round avatars remain creator links.",
+    "reviewedAt": "2026-12-16",
+    "reviewBasis": "All 13 originals in the pinned artist edition were checked. The design sheet expressly applies CC BY-NC-SA 4.0 to the set. Preserve the artist credit and watermark, cite the pinned source, keep reuse noncommercial and share adaptations under the same license.",
     "artworks": [
       {
         "assetId": "fantasy-portrait",
@@ -14711,6 +14711,22 @@
         "sha256": "8d26769cb51ec2b123f04713b933785895b287fc1a8560d6570da5be6cc3f23e"
       },
       {
+        "assetId": "fantasy-tall-portrait",
+        "sha256": "93b6f55ee1b6747e2ede7fc33561cf189ead412dfdbe234521534f6254e497aa"
+      },
+      {
+        "assetId": "fantasy-small-portrait",
+        "sha256": "46616d5ac92a8d69385bb4fdb5e245d1498b2f472c93559c0b7bffcc0fb8a60f"
+      },
+      {
+        "assetId": "tech-tall-portrait",
+        "sha256": "694379ba62a6885a6df51a09ea9f842a4b1edd99b4d9d361dec2088dbfa07d7d"
+      },
+      {
+        "assetId": "tech-small-portrait",
+        "sha256": "6776350159302b5e5c6c940a9f11f3ef076091edcd6154178b8d26a3c28fd170"
+      },
+      {
         "assetId": "fantasy-turnaround",
         "sha256": "5a3077b96e37b9d71d0facfe3a4bb5039bafbdc66fd021065d4c3fcf491e7e75"
       },
@@ -14719,12 +14735,24 @@
         "sha256": "25058da64a266566b0fd0a81ed4a059ed75811d1a04ecff77702d801db939307"
       },
       {
+        "assetId": "design-sheet",
+        "sha256": "e3c61248bc7c541f642684f51382a79f95821a8d0e3fc3dba6a1978b0ba3a4f7"
+      },
+      {
         "assetId": "fantasy-chibi",
         "sha256": "3e6223e6c16494835e12d607d36a96fa754c8f51f15b8dd02b47220672908e85"
       },
       {
         "assetId": "tech-chibi",
         "sha256": "c75b6fb25faac42191f27e0a23d159cad7b42f44e378b5c6055d968da3ac5b78"
+      },
+      {
+        "assetId": "fantasy-avatar",
+        "sha256": "03c4a6e12ea71c3cf29e4dfaee5c06110080189b2298f6013a9fa20b68c16089"
+      },
+      {
+        "assetId": "tech-avatar",
+        "sha256": "4992b2f46f8e9dfaaf4ca04f033a2d7e993c6064b6d652ccb3a5dda563bd80c9"
       }
     ],
     "evidence": [
@@ -14767,6 +14795,11 @@
         "sourceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/%E8%AE%BE%E5%AE%9A.md",
         "localPath": "collected/fuh-nano-banana/evidence/source-statement-5.json",
         "sha256": "5b0a8270b2a5d15c8a21b601d9208d5b86b0b8f3a8ae057635a2051d1a4ef172"
+      },
+      {
+        "sourceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/%E8%AE%BE%E5%AE%9A.md",
+        "localPath": "collected/fuh-nano-banana/evidence/source-statement-6.json",
+        "sha256": "dbc9822da5f77b90d843d910ac5f6c971bf21f44990a215bfa1e54d90769ef38"
       }
     ],
     "evidenceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/%E8%AE%BE%E5%AE%9A.md",
@@ -14781,7 +14814,7 @@
     "uses": {
       "featured": {
         "decision": "allowed",
-        "reviewedAt": "2026-12-14",
+        "reviewedAt": "2026-12-16",
         "conditions": {
           "zh": "作者甶丶（Pixiv 72492206）以 CC BY-NC-SA 4.0 发布本包原图。非商业使用请保留署名、水印、固定版出处和许可链接。改编须注明改动并以相同许可共享。图鉴仅等比缩放、留边和转换格式，涉及产品名称和商标的权利另计。",
           "en": "The artist 甶丶 (Pixiv 72492206) released these originals under CC BY-NC-SA 4.0. For noncommercial use, retain the credit, watermark, pinned source and license links. Identify changes and share adaptations under the same license. The atlas only resizes, pads and converts formats. Product names and marks remain subject to their owners’ terms.",
@@ -14790,16 +14823,16 @@
       },
       "social-cover": {
         "decision": "unconfirmed",
-        "reviewedAt": "2026-12-12",
+        "reviewedAt": "2026-12-16",
         "conditions": {
-          "zh": "四张原图适用 CC BY-NC-SA 4.0。与其他素材合成时，须另核署名、非商业和相同方式共享条件是否兼容。",
-          "en": "The four originals use CC BY-NC-SA 4.0. Check credit, noncommercial use and ShareAlike compatibility before combining them with other assets.",
-          "ja": "原画4点は CC BY-NC-SA 4.0 です。他の素材との合成には、表示・非営利・継承条件の両立を別途確認してください。"
+          "zh": "素材包原图采用 CC BY-NC-SA 4.0。与其他素材合成时，须另核署名、非商业和相同方式共享条件是否兼容。",
+          "en": "The pack originals use CC BY-NC-SA 4.0. For a composite, check whether attribution, noncommercial use and ShareAlike terms are compatible across all materials.",
+          "ja": "素材集の原画は CC BY-NC-SA 4.0 です。他の素材との合成では、作者表示・非営利・継承の条件が両立するか確認してください。"
         }
       },
       "avatar-canvas": {
         "decision": "allowed",
-        "reviewedAt": "2026-12-14",
+        "reviewedAt": "2026-12-16",
         "conditions": {
           "zh": "作者甶丶（Pixiv 72492206）以 CC BY-NC-SA 4.0 发布本包原图。非商业使用请保留署名、水印、固定版出处和许可链接。改编须注明改动并以相同许可共享。图鉴仅等比缩放、留边和转换格式，涉及产品名称和商标的权利另计。",
           "en": "The artist 甶丶 (Pixiv 72492206) released these originals under CC BY-NC-SA 4.0. For noncommercial use, retain the credit, watermark, pinned source and license links. Identify changes and share adaptations under the same license. The atlas only resizes, pads and converts formats. Product names and marks remain subject to their owners’ terms.",
@@ -14808,7 +14841,7 @@
       },
       "full-portrait": {
         "decision": "allowed",
-        "reviewedAt": "2026-12-14",
+        "reviewedAt": "2026-12-16",
         "conditions": {
           "zh": "作者甶丶（Pixiv 72492206）以 CC BY-NC-SA 4.0 发布本包原图。非商业使用请保留署名、水印、固定版出处和许可链接。改编须注明改动并以相同许可共享。图鉴仅等比缩放、留边和转换格式，涉及产品名称和商标的权利另计。",
           "en": "The artist 甶丶 (Pixiv 72492206) released these originals under CC BY-NC-SA 4.0. For noncommercial use, retain the credit, watermark, pinned source and license links. Identify changes and share adaptations under the same license. The atlas only resizes, pads and converts formats. Product names and marks remain subject to their owners’ terms.",
@@ -14817,7 +14850,7 @@
       },
       "technical-canvas": {
         "decision": "allowed",
-        "reviewedAt": "2026-12-14",
+        "reviewedAt": "2026-12-16",
         "conditions": {
           "zh": "作者甶丶（Pixiv 72492206）以 CC BY-NC-SA 4.0 发布本包原图。非商业使用请保留署名、水印、固定版出处和许可链接。改编须注明改动并以相同许可共享。图鉴仅等比缩放、留边和转换格式，涉及产品名称和商标的权利另计。",
           "en": "The artist 甶丶 (Pixiv 72492206) released these originals under CC BY-NC-SA 4.0. For noncommercial use, retain the credit, watermark, pinned source and license links. Identify changes and share adaptations under the same license. The atlas only resizes, pads and converts formats. Product names and marks remain subject to their owners’ terms.",
@@ -14826,25 +14859,25 @@
       },
       "intro-card": {
         "decision": "unconfirmed",
-        "reviewedAt": "2026-12-12",
+        "reviewedAt": "2026-12-16",
         "conditions": {
-          "zh": "四张原图适用 CC BY-NC-SA 4.0。与其他素材合成时，须另核署名、非商业和相同方式共享条件是否兼容。",
-          "en": "The four originals use CC BY-NC-SA 4.0. Check credit, noncommercial use and ShareAlike compatibility before combining them with other assets.",
-          "ja": "原画4点は CC BY-NC-SA 4.0 です。他の素材との合成には、表示・非営利・継承条件の両立を別途確認してください。"
+          "zh": "素材包原图采用 CC BY-NC-SA 4.0。与其他素材合成时，须另核署名、非商业和相同方式共享条件是否兼容。",
+          "en": "The pack originals use CC BY-NC-SA 4.0. For a composite, check whether attribution, noncommercial use and ShareAlike terms are compatible across all materials.",
+          "ja": "素材集の原画は CC BY-NC-SA 4.0 です。他の素材との合成では、作者表示・非営利・継承の条件が両立するか確認してください。"
         }
       },
       "lineup-card": {
         "decision": "unconfirmed",
-        "reviewedAt": "2026-12-12",
+        "reviewedAt": "2026-12-16",
         "conditions": {
-          "zh": "四张原图适用 CC BY-NC-SA 4.0。与其他素材合成时，须另核署名、非商业和相同方式共享条件是否兼容。",
-          "en": "The four originals use CC BY-NC-SA 4.0. Check credit, noncommercial use and ShareAlike compatibility before combining them with other assets.",
-          "ja": "原画4点は CC BY-NC-SA 4.0 です。他の素材との合成には、表示・非営利・継承条件の両立を別途確認してください。"
+          "zh": "素材包原图采用 CC BY-NC-SA 4.0。与其他素材合成时，须另核署名、非商业和相同方式共享条件是否兼容。",
+          "en": "The pack originals use CC BY-NC-SA 4.0. For a composite, check whether attribution, noncommercial use and ShareAlike terms are compatible across all materials.",
+          "ja": "素材集の原画は CC BY-NC-SA 4.0 です。他の素材との合成では、作者表示・非営利・継承の条件が両立するか確認してください。"
         }
       },
       "readme-demo": {
         "decision": "allowed",
-        "reviewedAt": "2026-12-14",
+        "reviewedAt": "2026-12-16",
         "conditions": {
           "zh": "作者甶丶（Pixiv 72492206）以 CC BY-NC-SA 4.0 发布本包原图。非商业使用请保留署名、水印、固定版出处和许可链接。改编须注明改动并以相同许可共享。图鉴仅等比缩放、留边和转换格式，涉及产品名称和商标的权利另计。",
           "en": "The artist 甶丶 (Pixiv 72492206) released these originals under CC BY-NC-SA 4.0. For noncommercial use, retain the credit, watermark, pinned source and license links. Identify changes and share adaptations under the same license. The atlas only resizes, pads and converts formats. Product names and marks remain subject to their owners’ terms.",

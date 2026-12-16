@@ -27,7 +27,7 @@ Discover how artists imagine AI characters, from their first sketches to fan vid
 
 <!-- overview:start -->
 
-[![170 Characters · 125 Originals · 43 Asset packs · AI families with a downloadable design 33/58](docs/screenshots/overview-en.svg)](https://selinlee.github.io/ai-moe-atlas/en/models/)
+[![170 Characters · 132 Originals · 43 Asset packs · AI families with a downloadable design 33/58](docs/screenshots/overview-en.svg)](https://selinlee.github.io/ai-moe-atlas/en/models/)
 
 <sub>[Whale Girl · Vector redraw of an AI emote](https://selinlee.github.io/ai-moe-atlas/en/emotes/) · SelinLee · [上善无形](https://www.bilibili.com/opus/1231977657712771073) → [ZipZipPipe](https://t.bilibili.com/1231980045693616162) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)</sub>
 

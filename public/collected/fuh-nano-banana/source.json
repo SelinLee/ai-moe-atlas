@@ -25,7 +25,7 @@
     "commercial": false,
     "evidenceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/%E8%AE%BE%E5%AE%9A.md",
     "reviewedBy": "AI Moe Atlas source review",
-    "reviewedAt": "2026-12-15",
+    "reviewedAt": "2026-12-16",
     "terms": {
       "zh": "作者甶丶（Pixiv 72492206）以 CC BY-NC-SA 4.0 发布本包原图。非商业使用请保留署名、水印、固定版出处和许可链接。改编须注明改动并以相同许可共享。图鉴仅等比缩放、留边和转换格式，涉及产品名称和商标的权利另计。",
       "en": "The artist 甶丶 (Pixiv 72492206) released these originals under CC BY-NC-SA 4.0. For noncommercial use, retain the credit, watermark, pinned source and license links. Identify changes and share adaptations under the same license. The atlas only resizes, pads and converts formats. Product names and marks remain subject to their owners’ terms.",
@@ -84,6 +84,19 @@
       "evidencePath": "content/research/2026-12-15/fuh-seven-character-chibi-avatar-originals.json",
       "sha256": "886c5ba091015f93122c7b17e38737e9978613851f87fc8d7971e563eb61301d",
       "scope": "The creator’s pinned main character setting names and licenses the two original Nano Banana chibis. Both files were reviewed by SHA-256 and Git blob; the complete artwork and watermarks are preserved."
+    },
+    {
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/%E8%AE%BE%E5%AE%9A.md",
+      "accessedAt": "2026-12-16T06:34:09.452Z",
+      "evidencePath": "content/research/2026-12-16/fuh-nano-banana-complete-original-set.json",
+      "sha256": "6ecb679e3a240845677ea4c51d1ac471ef844addf2491300ece683d363434b94",
+      "creator": {
+        "name": "甶丶",
+        "url": "https://www.pixiv.net/users/72492206",
+        "pixivId": "72492206"
+      },
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "scope": "Artwork-specific verification for the complete 13-file creator set, including the original design sheet and the artist’s statement of scope."
     }
   ],
   "files": [
@@ -112,6 +125,54 @@
       }
     },
     {
+      "id": "fantasy-tall-portrait",
+      "label": {
+        "zh": "奇幻版 · 大体型艺术总监",
+        "en": "Fantasy · Tall art director",
+        "ja": "幻想版 · 大型のアートディレクター"
+      },
+      "path": "角色/nanobanana/01_立绘/nanobanana a 大.png",
+      "sha256": "93b6f55ee1b6747e2ede7fc33561cf189ead412dfdbe234521534f6254e497aa",
+      "gitBlobSha": "c434f97ee24cfc87382c1a707ae44ee0bcc43d1c",
+      "accessedAt": "2026-12-16T06:35:51.331Z"
+    },
+    {
+      "id": "fantasy-small-portrait",
+      "label": {
+        "zh": "奇幻版 · 小体型涂鸦猫",
+        "en": "Fantasy · Small sketching cat",
+        "ja": "幻想版 · 小型の落書き猫"
+      },
+      "path": "角色/nanobanana/01_立绘/nanobanana a 小.png",
+      "sha256": "46616d5ac92a8d69385bb4fdb5e245d1498b2f472c93559c0b7bffcc0fb8a60f",
+      "gitBlobSha": "1e5d1c2949bfece8ac1bdd72f38c0388b7dff030",
+      "accessedAt": "2026-12-16T06:35:51.435Z"
+    },
+    {
+      "id": "tech-tall-portrait",
+      "label": {
+        "zh": "科技版 · 大体型全息创意总监",
+        "en": "Technology · Tall holographic art director",
+        "ja": "テクノロジー版 · 大型のホログラム制作監督"
+      },
+      "path": "角色/nanobanana/01_立绘/nanobanana b 大.png",
+      "sha256": "694379ba62a6885a6df51a09ea9f842a4b1edd99b4d9d361dec2088dbfa07d7d",
+      "gitBlobSha": "35c7655940ffb5bec6b016cf451472fa4d1f1743",
+      "accessedAt": "2026-12-16T06:35:50.662Z"
+    },
+    {
+      "id": "tech-small-portrait",
+      "label": {
+        "zh": "科技版 · 小体型数位画师",
+        "en": "Technology · Small digital artist",
+        "ja": "テクノロジー版 · 小型のデジタル絵師"
+      },
+      "path": "角色/nanobanana/01_立绘/nanobanana b 小.png",
+      "sha256": "6776350159302b5e5c6c940a9f11f3ef076091edcd6154178b8d26a3c28fd170",
+      "gitBlobSha": "7536c75b8a442332e2c3715c121a4a4f601ad9cf",
+      "accessedAt": "2026-12-16T06:35:50.966Z"
+    },
+    {
       "id": "fantasy-turnaround",
       "path": "角色/nanobanana/02_三视图/nanobanana 三视图 奇幻.png",
       "sha256": "5a3077b96e37b9d71d0facfe3a4bb5039bafbdc66fd021065d4c3fcf491e7e75",
@@ -136,6 +197,18 @@
       }
     },
     {
+      "id": "design-sheet",
+      "label": {
+        "zh": "补充设定 · 色板、体型与造型对照",
+        "en": "Design sheet · Colors, proportions and outfits",
+        "ja": "補足設定画 · 配色・体形・衣装比較"
+      },
+      "path": "角色/nanobanana/03_补充设定/nanobanana 补充设定.png",
+      "sha256": "e3c61248bc7c541f642684f51382a79f95821a8d0e3fc3dba6a1978b0ba3a4f7",
+      "gitBlobSha": "b7fda31fea9c0bae89ed6c72640fd1b6ad54ad30",
+      "accessedAt": "2026-12-16T06:35:52.895Z"
+    },
+    {
       "id": "fantasy-chibi",
       "path": "角色/nanobanana/04_Q版/nanobanana Q版 a.png",
       "sha256": "3e6223e6c16494835e12d607d36a96fa754c8f51f15b8dd02b47220672908e85",
@@ -158,6 +231,30 @@
         "en": "Technology · Chibi original",
         "ja": "テクノロジー版 · デフォルメ立ち絵原画"
       }
+    },
+    {
+      "id": "fantasy-avatar",
+      "label": {
+        "zh": "奇幻版 · 奶油金圆头像",
+        "en": "Fantasy · Cream-gold round avatar",
+        "ja": "幻想版 · クリーム金の丸型アイコン"
+      },
+      "path": "角色/nanobanana/05_头像/nanobanana 头像 a.png",
+      "sha256": "03c4a6e12ea71c3cf29e4dfaee5c06110080189b2298f6013a9fa20b68c16089",
+      "gitBlobSha": "fc014900ac09d12dc687cd48df18d574ac2877c4",
+      "accessedAt": "2026-12-16T06:34:02.388Z"
+    },
+    {
+      "id": "tech-avatar",
+      "label": {
+        "zh": "科技版 · 黑巧青蓝圆头像",
+        "en": "Technology · Dark chocolate and cyan round avatar",
+        "ja": "テクノロジー版 · チョコ色とシアンの丸型アイコン"
+      },
+      "path": "角色/nanobanana/05_头像/nanobanana 头像 b.png",
+      "sha256": "4992b2f46f8e9dfaaf4ca04f033a2d7e993c6064b6d652ccb3a5dda563bd80c9",
+      "gitBlobSha": "6fb1242b5ba2c157f291d810bb80fc212597e45b",
+      "accessedAt": "2026-12-16T06:34:09.105Z"
     }
   ],
   "retrievedAt": "2026-12-14T11:09:55.838Z",
@@ -201,6 +298,11 @@
       "sourceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/%E8%AE%BE%E5%AE%9A.md",
       "localPath": "collected/fuh-nano-banana/evidence/source-statement-5.json",
       "sha256": "5b0a8270b2a5d15c8a21b601d9208d5b86b0b8f3a8ae057635a2051d1a4ef172"
+    },
+    {
+      "sourceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/%E8%AE%BE%E5%AE%9A.md",
+      "localPath": "collected/fuh-nano-banana/evidence/source-statement-6.json",
+      "sha256": "dbc9822da5f77b90d843d910ac5f6c971bf21f44990a215bfa1e54d90769ef38"
     }
   ],
   "originals": [
@@ -243,6 +345,82 @@
       "bytes": 1682230
     },
     {
+      "id": "fantasy-tall-portrait",
+      "label": {
+        "zh": "奇幻版 · 大体型艺术总监",
+        "en": "Fantasy · Tall art director",
+        "ja": "幻想版 · 大型のアートディレクター"
+      },
+      "path": "角色/nanobanana/01_立绘/nanobanana a 大.png",
+      "sha256": "93b6f55ee1b6747e2ede7fc33561cf189ead412dfdbe234521534f6254e497aa",
+      "gitBlobSha": "c434f97ee24cfc87382c1a707ae44ee0bcc43d1c",
+      "accessedAt": "2026-12-16T06:35:51.331Z",
+      "sourceUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/01_%E7%AB%8B%E7%BB%98/nanobanana%20a%20%E5%A4%A7.png",
+      "sourcePage": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/角色/nanobanana/01_立绘/nanobanana a 大.png",
+      "localPath": "collected/fuh-nano-banana/fantasy-tall-portrait/original.png",
+      "width": 1344,
+      "height": 1792,
+      "alpha": false,
+      "bytes": 1852950
+    },
+    {
+      "id": "fantasy-small-portrait",
+      "label": {
+        "zh": "奇幻版 · 小体型涂鸦猫",
+        "en": "Fantasy · Small sketching cat",
+        "ja": "幻想版 · 小型の落書き猫"
+      },
+      "path": "角色/nanobanana/01_立绘/nanobanana a 小.png",
+      "sha256": "46616d5ac92a8d69385bb4fdb5e245d1498b2f472c93559c0b7bffcc0fb8a60f",
+      "gitBlobSha": "1e5d1c2949bfece8ac1bdd72f38c0388b7dff030",
+      "accessedAt": "2026-12-16T06:35:51.435Z",
+      "sourceUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/01_%E7%AB%8B%E7%BB%98/nanobanana%20a%20%E5%B0%8F.png",
+      "sourcePage": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/角色/nanobanana/01_立绘/nanobanana a 小.png",
+      "localPath": "collected/fuh-nano-banana/fantasy-small-portrait/original.png",
+      "width": 1344,
+      "height": 1792,
+      "alpha": false,
+      "bytes": 1823218
+    },
+    {
+      "id": "tech-tall-portrait",
+      "label": {
+        "zh": "科技版 · 大体型全息创意总监",
+        "en": "Technology · Tall holographic art director",
+        "ja": "テクノロジー版 · 大型のホログラム制作監督"
+      },
+      "path": "角色/nanobanana/01_立绘/nanobanana b 大.png",
+      "sha256": "694379ba62a6885a6df51a09ea9f842a4b1edd99b4d9d361dec2088dbfa07d7d",
+      "gitBlobSha": "35c7655940ffb5bec6b016cf451472fa4d1f1743",
+      "accessedAt": "2026-12-16T06:35:50.662Z",
+      "sourceUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/01_%E7%AB%8B%E7%BB%98/nanobanana%20b%20%E5%A4%A7.png",
+      "sourcePage": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/角色/nanobanana/01_立绘/nanobanana b 大.png",
+      "localPath": "collected/fuh-nano-banana/tech-tall-portrait/original.png",
+      "width": 1344,
+      "height": 1792,
+      "alpha": false,
+      "bytes": 1392991
+    },
+    {
+      "id": "tech-small-portrait",
+      "label": {
+        "zh": "科技版 · 小体型数位画师",
+        "en": "Technology · Small digital artist",
+        "ja": "テクノロジー版 · 小型のデジタル絵師"
+      },
+      "path": "角色/nanobanana/01_立绘/nanobanana b 小.png",
+      "sha256": "6776350159302b5e5c6c940a9f11f3ef076091edcd6154178b8d26a3c28fd170",
+      "gitBlobSha": "7536c75b8a442332e2c3715c121a4a4f601ad9cf",
+      "accessedAt": "2026-12-16T06:35:50.966Z",
+      "sourceUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/01_%E7%AB%8B%E7%BB%98/nanobanana%20b%20%E5%B0%8F.png",
+      "sourcePage": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/角色/nanobanana/01_立绘/nanobanana b 小.png",
+      "localPath": "collected/fuh-nano-banana/tech-small-portrait/original.png",
+      "width": 1344,
+      "height": 1792,
+      "alpha": false,
+      "bytes": 1536238
+    },
+    {
       "id": "fantasy-turnaround",
       "path": "角色/nanobanana/02_三视图/nanobanana 三视图 奇幻.png",
       "sha256": "5a3077b96e37b9d71d0facfe3a4bb5039bafbdc66fd021065d4c3fcf491e7e75",
@@ -281,6 +459,25 @@
       "bytes": 3035910
     },
     {
+      "id": "design-sheet",
+      "label": {
+        "zh": "补充设定 · 色板、体型与造型对照",
+        "en": "Design sheet · Colors, proportions and outfits",
+        "ja": "補足設定画 · 配色・体形・衣装比較"
+      },
+      "path": "角色/nanobanana/03_补充设定/nanobanana 补充设定.png",
+      "sha256": "e3c61248bc7c541f642684f51382a79f95821a8d0e3fc3dba6a1978b0ba3a4f7",
+      "gitBlobSha": "b7fda31fea9c0bae89ed6c72640fd1b6ad54ad30",
+      "accessedAt": "2026-12-16T06:35:52.895Z",
+      "sourceUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/03_%E8%A1%A5%E5%85%85%E8%AE%BE%E5%AE%9A/nanobanana%20%E8%A1%A5%E5%85%85%E8%AE%BE%E5%AE%9A.png",
+      "sourcePage": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/角色/nanobanana/03_补充设定/nanobanana 补充设定.png",
+      "localPath": "collected/fuh-nano-banana/design-sheet/original.png",
+      "width": 3000,
+      "height": 2050,
+      "alpha": false,
+      "bytes": 2612814
+    },
+    {
       "id": "fantasy-chibi",
       "path": "角色/nanobanana/04_Q版/nanobanana Q版 a.png",
       "sha256": "3e6223e6c16494835e12d607d36a96fa754c8f51f15b8dd02b47220672908e85",
@@ -317,6 +514,44 @@
       "height": 1469,
       "alpha": false,
       "bytes": 1422581
+    },
+    {
+      "id": "fantasy-avatar",
+      "label": {
+        "zh": "奇幻版 · 奶油金圆头像",
+        "en": "Fantasy · Cream-gold round avatar",
+        "ja": "幻想版 · クリーム金の丸型アイコン"
+      },
+      "path": "角色/nanobanana/05_头像/nanobanana 头像 a.png",
+      "sha256": "03c4a6e12ea71c3cf29e4dfaee5c06110080189b2298f6013a9fa20b68c16089",
+      "gitBlobSha": "fc014900ac09d12dc687cd48df18d574ac2877c4",
+      "accessedAt": "2026-12-16T06:34:02.388Z",
+      "sourceUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/05_%E5%A4%B4%E5%83%8F/nanobanana%20%E5%A4%B4%E5%83%8F%20a.png",
+      "sourcePage": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/角色/nanobanana/05_头像/nanobanana 头像 a.png",
+      "localPath": "collected/fuh-nano-banana/fantasy-avatar/original.png",
+      "width": 1379,
+      "height": 1379,
+      "alpha": false,
+      "bytes": 1750756
+    },
+    {
+      "id": "tech-avatar",
+      "label": {
+        "zh": "科技版 · 黑巧青蓝圆头像",
+        "en": "Technology · Dark chocolate and cyan round avatar",
+        "ja": "テクノロジー版 · チョコ色とシアンの丸型アイコン"
+      },
+      "path": "角色/nanobanana/05_头像/nanobanana 头像 b.png",
+      "sha256": "4992b2f46f8e9dfaaf4ca04f033a2d7e993c6064b6d652ccb3a5dda563bd80c9",
+      "gitBlobSha": "6fb1242b5ba2c157f291d810bb80fc212597e45b",
+      "accessedAt": "2026-12-16T06:34:09.105Z",
+      "sourceUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/05_%E5%A4%B4%E5%83%8F/nanobanana%20%E5%A4%B4%E5%83%8F%20b.png",
+      "sourcePage": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/角色/nanobanana/05_头像/nanobanana 头像 b.png",
+      "localPath": "collected/fuh-nano-banana/tech-avatar/original.png",
+      "width": 1379,
+      "height": 1379,
+      "alpha": false,
+      "bytes": 1749828
     }
   ]
 }

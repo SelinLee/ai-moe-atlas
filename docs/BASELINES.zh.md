@@ -8,9 +8,11 @@
 
 **2026-12-16 · 58 个 AI 家族中，33 个已有可展示与下载的代表形象，25 个仍在核对。** [实时覆盖表](https://selinlee.github.io/ai-moe-atlas/zh/models/)
 
+- Nano Banana 娘补齐甶丶 v1.24 全套 13 张原图，包括两种造型各三张立绘、两张三视图、两张 Q 版、两张圆头像和补充设定。 [角色页与素材包](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-nano-banana/) · [许可与原件哈希](../content/research/2026-12-16/fuh-nano-banana-complete-original-set.json)
+
 - 千问原设条目补上甶丶的四档衍生对照，有新版海派小书童、Flash、Plus 和 Max 四张立绘，及旧 27B 与旧对照图的固定版入口。 [千问原设](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-qwen/) · [立绘与对照](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-qwen-four-form-comparison)
 
-- 为 LongCat、阶跃、蚂蚁百灵、Gemma、云知声、腾讯混元和 Nano Banana 七个已有角色补齐 28 个作者原件入口，各有两张 Q 版和两张圆头像。Nano Banana 的两张 Q 版已按 CC BY-NC-SA 4.0 补入素材包，现有六张原图。 [Nano Banana](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-nano-banana/) · [LongCat](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-longcat/) · [StepFun](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-stepfun-dual-forms/) · [蚂蚁百灵](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-ant-ling-dual-forms/) · [七组作者出处与文件哈希](../content/research/2026-12-15/fuh-seven-character-chibi-avatar-originals.json)
+- 为 LongCat、阶跃、蚂蚁百灵、Gemma、云知声、腾讯混元和 Nano Banana 七个已有角色补齐 28 个作者原件入口，各有两张 Q 版和两张圆头像。Nano Banana 的两张 Q 版已按 CC BY-NC-SA 4.0 补入素材包，当时共六张原图。 [Nano Banana](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-nano-banana/) · [LongCat](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-longcat/) · [StepFun](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-stepfun-dual-forms/) · [蚂蚁百灵](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-ant-ling-dual-forms/) · [七组作者出处与文件哈希](../content/research/2026-12-15/fuh-seven-character-chibi-avatar-originals.json)
 
 - Hermes 纳入家族索引，选用甶丶的奇幻版。素材包收录三张立绘、Q 版和圆头像，均保留水印并采用 CC BY-NC-SA 4.0。奇幻三视图页首含独立翼标，可从作者原页查看。 [Hermes 娘 · 奥林匹斯神使](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-hermes-olympian/) · [5 张原图素材包](https://selinlee.github.io/ai-moe-atlas/packs/fuh-hermes-olympian.zip) · [逐件核验](../content/research/2026-12-15/fuh-hermes-olympian-artwork-review.json)
 

@@ -36,6 +36,8 @@ SelinLee がコミュニティのキャラクターを基に、AI で三面図�
 
 ### 🎨 キャラクター図鑑
 
+甶丶の Nano Banana 娘 v1.24 の原画集を補完しました。体形の異なる立ち絵4点、丸型アイコン2点、補足設定画1点を加え、原画 PNG 全13点になりました。作者の透かし、固定版の出典、CC BY-NC-SA 4.0 の利用条件を保持しています。 [Nano Banana 娘](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-nano-banana/) · [全原画の確認記録](../content/research/2026-12-16/fuh-nano-banana-complete-original-set.json)
+
 作者による Gemini Flash ver1.00 の Pixiv 原作を確認。麦わら帽子の立ち絵、海辺、ぬいぐるみ風2点と午後の室内を描いた原本 JPEG 5点を収録しました。製品マークを含む二人絵は作者の原画にリンク。 [Gemini Flash](https://selinlee.github.io/ai-moe-atlas/ja/characters/qinv-gemini-flash/) · [画像ごとの確認記録](../content/research/2026-12-16/qinv-gemini-flash-pixiv-creator-edition.json)
 
 Qoder 娘のキャラクターページに、作者の固定版原画13点を追加。幻想版、科技版、補足設定ごとに表示し、3000 × 1950の三面図2点も作者のページで確認できます。 [Qoder 娘の原画](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-qoder-cloud-messenger/)
@@ -52,7 +54,7 @@ GitHub Copilot の旧マスコットに、2023年のデザインカンファレ�
 
 Green_Thursday の既存2項目に作者画像へのリンクを追加。Twin Muses は双子の絵と単体2点、Fides は休日篇の記事内画像5点。各画像の寸法と SHA-256 を記録し、転載条件は確認中。 [Twin Muses](https://selinlee.github.io/ai-moe-atlas/ja/characters/green-thursday-dalle3-twin-muses/) · [Fides](https://selinlee.github.io/ai-moe-atlas/ja/characters/green-thursday-midjourney-fides/)
 
-LongCat、StepFun、百霊、Gemma、Unisound、混元、Nano Banana の7組に、デフォルメ立ち絵と丸型アイコンを各2点、計28点の作者原画リンクを追加。Nano Banana のデフォルメ立ち絵2点を CC BY-NC-SA 4.0 の素材集に加え、原画は計6点になりました。 [Nano Banana](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-nano-banana/) · [LongCat](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-longcat/) · [StepFun](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-stepfun-dual-forms/) · [蟻グループ・百霊](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-ant-ling-dual-forms/) · [7組の出典とファイルハッシュ](../content/research/2026-12-15/fuh-seven-character-chibi-avatar-originals.json)
+LongCat、StepFun、百霊、Gemma、Unisound、混元、Nano Banana の7組に、デフォルメ立ち絵と丸型アイコンを各2点、計28点の作者原画リンクを追加。Nano Banana のデフォルメ立ち絵2点を CC BY-NC-SA 4.0 の素材集に加え、当時の原画は計6点になりました。 [Nano Banana](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-nano-banana/) · [LongCat](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-longcat/) · [StepFun](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-stepfun-dual-forms/) · [蟻グループ・百霊](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-ant-ling-dual-forms/) · [7組の出典とファイルハッシュ](../content/research/2026-12-15/fuh-seven-character-chibi-avatar-originals.json)
 
 Hermes を一覧に追加し、甶丶の幻想版を選びました。立ち絵3点、デフォルメ立ち絵と丸型アイコンの計5点は透かしを保持し、CC BY-NC-SA 4.0 で収録。幻想版の三面図は見出しに独立した翼のマークがあり、作者の公開ページから参照できます。 [Hermes 娘 · オリュンポスの神使](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-hermes-olympian/) · [原画5点の素材集](https://selinlee.github.io/ai-moe-atlas/packs/fuh-hermes-olympian.zip) · [作品ごとの確認記録](../content/research/2026-12-15/fuh-hermes-olympian-artwork-review.json)
 

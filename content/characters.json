@@ -10964,7 +10964,7 @@
     "downloadable": true,
     "bg": "#fff3d8",
     "color": "#80531e",
-    "verifiedAt": "2026-12-15",
+    "verifiedAt": "2026-12-16",
     "origin": "web-collected",
     "preview": "collected/fuh-nano-banana/fantasy-portrait/preview.webp",
     "assets": [
@@ -10985,6 +10985,38 @@
         }
       },
       {
+        "id": "fantasy-tall-portrait",
+        "label": {
+          "zh": "奇幻版 · 大体型艺术总监",
+          "en": "Fantasy · Tall art director",
+          "ja": "幻想版 · 大型のアートディレクター"
+        }
+      },
+      {
+        "id": "fantasy-small-portrait",
+        "label": {
+          "zh": "奇幻版 · 小体型涂鸦猫",
+          "en": "Fantasy · Small sketching cat",
+          "ja": "幻想版 · 小型の落書き猫"
+        }
+      },
+      {
+        "id": "tech-tall-portrait",
+        "label": {
+          "zh": "科技版 · 大体型全息创意总监",
+          "en": "Technology · Tall holographic art director",
+          "ja": "テクノロジー版 · 大型のホログラム制作監督"
+        }
+      },
+      {
+        "id": "tech-small-portrait",
+        "label": {
+          "zh": "科技版 · 小体型数位画师",
+          "en": "Technology · Small digital artist",
+          "ja": "テクノロジー版 · 小型のデジタル絵師"
+        }
+      },
+      {
         "id": "fantasy-turnaround",
         "label": {
           "zh": "奇幻版 · 标准形态三视图",
@@ -10998,6 +11030,14 @@
           "zh": "科技版 · 标准形态三视图",
           "en": "Technology · Standard turnaround",
           "ja": "テクノロジー版 · 標準形態の三面図"
+        }
+      },
+      {
+        "id": "design-sheet",
+        "label": {
+          "zh": "补充设定 · 色板、体型与造型对照",
+          "en": "Design sheet · Colors, proportions and outfits",
+          "ja": "補足設定画 · 配色・体形・衣装比較"
         }
       },
       {
@@ -11015,12 +11055,28 @@
           "en": "Technology · Chibi original",
           "ja": "テクノロジー版 · デフォルメ立ち絵原画"
         }
+      },
+      {
+        "id": "fantasy-avatar",
+        "label": {
+          "zh": "奇幻版 · 奶油金圆头像",
+          "en": "Fantasy · Cream-gold round avatar",
+          "ja": "幻想版 · クリーム金の丸型アイコン"
+        }
+      },
+      {
+        "id": "tech-avatar",
+        "label": {
+          "zh": "科技版 · 黑巧青蓝圆头像",
+          "en": "Technology · Dark chocolate and cyan round avatar",
+          "ja": "テクノロジー版 · チョコ色とシアンの丸型アイコン"
+        }
       }
     ],
     "provenanceNote": {
-      "zh": "作者在 v1.24 公开完整设定集。素材包有两张标准立绘、两张正侧背三视图和两张 Q 版，均保留原始水印。圆头像可从「补充核对来源」逐张打开。",
-      "en": "The artist published the full set in v1.24. The pack contains two standard portraits, two turnarounds and two chibis. The originals retain the artist’s watermarks. Open both round avatars from the source panel.",
-      "ja": "作者は v1.24 で全設定画を発表。素材集は標準立ち絵2点、三面図2点、デフォルメ立ち絵2点で、原画の透かしを保持。丸型アイコン2点は出典欄から開けます。"
+      "zh": "素材包保留 v1.24 全套 13 张原始 PNG，包括两种造型各三张立绘、两张三视图、补充设定、两张 Q 版和两张圆头像。图件保留作者水印并按 CC BY-NC-SA 4.0 提供。",
+      "en": "The pack preserves all 13 PNGs from v1.24: three portraits for each outfit, two turnarounds, a design sheet, two chibis and two round avatars. The files retain the artist’s watermark and follow CC BY-NC-SA 4.0.",
+      "ja": "v1.24 の原画 PNG 全13点を収録。両衣装の立ち絵各3点、三面図2点、補足設定画、デフォルメ2点、丸型アイコン2点です。作者の透かしを保持し、CC BY-NC-SA 4.0 で提供します。"
     },
     "observations": [
       {
@@ -11034,30 +11090,6 @@
         "url": "https://deepmind.google/models/nano-banana/",
         "publisher": "Google DeepMind",
         "reviewedAt": "2026-12-14"
-      },
-      {
-        "title": "nanobanana Q版 a.png",
-        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/04_Q%E7%89%88/nanobanana%20Q%E7%89%88%20a.png",
-        "publisher": "甶丶",
-        "reviewedAt": "2026-12-15"
-      },
-      {
-        "title": "nanobanana Q版 b.png",
-        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/04_Q%E7%89%88/nanobanana%20Q%E7%89%88%20b.png",
-        "publisher": "甶丶",
-        "reviewedAt": "2026-12-15"
-      },
-      {
-        "title": "nanobanana 头像 a.png",
-        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/05_%E5%A4%B4%E5%83%8F/nanobanana%20%E5%A4%B4%E5%83%8F%20a.png",
-        "publisher": "甶丶",
-        "reviewedAt": "2026-12-15"
-      },
-      {
-        "title": "nanobanana 头像 b.png",
-        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/05_%E5%A4%B4%E5%83%8F/nanobanana%20%E5%A4%B4%E5%83%8F%20b.png",
-        "publisher": "甶丶",
-        "reviewedAt": "2026-12-15"
       }
     ],
     "licenseLabel": {

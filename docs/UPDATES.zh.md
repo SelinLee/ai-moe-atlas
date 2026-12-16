@@ -36,6 +36,8 @@ SelinLee 基于社区已有角色形象，用 AI 制作三视图、参考图、�
 
 ### 🎨 角色图鉴
 
+补齐甶丶的 Nano Banana 娘 v1.24。新增四张不同体型的立绘、两张圆头像和一张补充设定图。素材包现有全套 13 张原始 PNG，保留作者水印、固定版出处和 CC BY-NC-SA 4.0 许可。 [Nano Banana 娘](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-nano-banana/) · [全套原图核验](../content/research/2026-12-16/fuh-nano-banana-complete-original-set.json)
+
 补齐 Gemini Flash ver1.00 的作者 Pixiv 原帖。从独立的 CC BY-NC-SA 4.0 作品集中收录五张 JPEG 原图，含草帽立绘、海边插画、两张玩偶图和午后插画。带产品标记的双人画保留原图链接。 [Gemini Flash](https://selinlee.github.io/ai-moe-atlas/zh/characters/qinv-gemini-flash/) · [逐件核验](../content/research/2026-12-16/qinv-gemini-flash-pixiv-creator-edition.json)
 
 Qoder 娘的角色页接入 13 张固定版作者原图，按奇幻、科技和补充设定浏览。两张三视图为 3000 × 1950，可从作者原页打开。 [Qoder 娘原图](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-qoder-cloud-messenger/)
@@ -52,7 +54,7 @@ GitHub Copilot 旧吉祥物的角色页补上 2023 年设计大会文章和现�
 
 补齐 Green_Thursday 两个已有条目的作者图稿出处。Twin Muses 有双人图和两张单人图，Fides 休日篇有五张正文图。逐件保存尺寸与 SHA-256，转载条件待核。 [Twin Muses](https://selinlee.github.io/ai-moe-atlas/zh/characters/green-thursday-dalle3-twin-muses/) · [Fides](https://selinlee.github.io/ai-moe-atlas/zh/characters/green-thursday-midjourney-fides/)
 
-为 LongCat、阶跃、蚂蚁百灵、Gemma、云知声、腾讯混元和 Nano Banana 七个已有角色补齐 28 个作者原件入口，各有两张 Q 版和两张圆头像。Nano Banana 的两张 Q 版已按 CC BY-NC-SA 4.0 补入素材包，现有六张原图。 [Nano Banana](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-nano-banana/) · [LongCat](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-longcat/) · [StepFun](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-stepfun-dual-forms/) · [蚂蚁百灵](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-ant-ling-dual-forms/) · [七组作者出处与文件哈希](../content/research/2026-12-15/fuh-seven-character-chibi-avatar-originals.json)
+为 LongCat、阶跃、蚂蚁百灵、Gemma、云知声、腾讯混元和 Nano Banana 七个已有角色补齐 28 个作者原件入口，各有两张 Q 版和两张圆头像。Nano Banana 的两张 Q 版已按 CC BY-NC-SA 4.0 补入素材包，当时共六张原图。 [Nano Banana](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-nano-banana/) · [LongCat](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-longcat/) · [StepFun](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-stepfun-dual-forms/) · [蚂蚁百灵](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-ant-ling-dual-forms/) · [七组作者出处与文件哈希](../content/research/2026-12-15/fuh-seven-character-chibi-avatar-originals.json)
 
 Hermes 纳入家族索引，选用甶丶的奇幻版。素材包收录三张立绘、Q 版和圆头像，均保留水印并采用 CC BY-NC-SA 4.0。奇幻三视图页首含独立翼标，可从作者原页查看。 [Hermes 娘 · 奥林匹斯神使](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-hermes-olympian/) · [5 张原图素材包](https://selinlee.github.io/ai-moe-atlas/packs/fuh-hermes-olympian.zip) · [逐件核验](../content/research/2026-12-15/fuh-hermes-olympian-artwork-review.json)
 

@@ -74,6 +74,29 @@ for (const id of [
   });
 }
 
+test('Nano Banana retains the complete 13-file edition released by 甶丶', async () => {
+  const id = 'fuh-nano-banana';
+  const spec = await json(`content/sources/${id}.json`);
+  const archive = await JSZip.loadAsync(await read(`public/packs/${id}.zip`));
+  const { source } = JSON.parse(await archive.file('manifest.json').async('string'));
+  const proof = spec.evidenceSnapshots.find(s => s.evidencePath?.endsWith('fuh-nano-banana-complete-original-set.json'));
+  const bytes = await read(proof.evidencePath);
+  assert.equal(hash(bytes), proof.sha256);
+  const report = JSON.parse(bytes);
+  assert.equal(report.commit, spec.revision);
+  assert.equal(report.license.id, 'CC-BY-NC-SA-4.0');
+  assert.equal(source.rights.commercial, false);
+  assert.equal(source.originals.length, 13);
+  assert.equal(report.files.length, 13);
+  assert.equal(report.files.filter(f => f.disposition === 'added-original').length, 7);
+  assert.deepEqual(source.originals.map(o => o.id), report.files.map(f => f.id));
+  for (const file of report.files) {
+    const original = await archive.file(`${file.id}/original.png`).async('nodebuffer');
+    assert.equal(hash(original), file.sourceSha256, file.path);
+    assert.equal(hash(await read(`public/collected/${id}/${file.id}/original.png`)), file.sourceSha256, file.path);
+  }
+});
+
 test('ReiYuki’s Gemini is a separate design with two Pixiv originals and the artist’s grant', async () => {
   const id = 'reiyuki-gemini-chan';
   const entry = (await json('content/characters.json')).find(c => c.id === id);

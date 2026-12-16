@@ -8,9 +8,11 @@
 
 **2026年12月16日 · AI 58組のうち33組に表示・ダウンロード可能な代表画像があり、残り25組は確認中です。** [現在の一覧](https://selinlee.github.io/ai-moe-atlas/ja/models/)
 
+- Nano Banana 娘に甶丶の v1.24 原画全13点を収録。両衣装の立ち絵各3点、三面図2点、デフォルメ2点、丸型アイコン2点、補足設定画です。 [キャラクターと素材集](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-nano-banana/) · [利用条件と原画ハッシュ](../content/research/2026-12-16/fuh-nano-banana-complete-original-set.json)
+
 - 千問娘の原案ページから、甶丶の4形態比較へリンクしました。新しい上海風の書童、Flash、Plus、Max の立ち絵と、旧27Bおよび旧比較図の固定版を参照できます。 [千問娘の原案](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-qwen/) · [立ち絵と比較図](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-qwen-four-form-comparison)
 
-- LongCat、StepFun、百霊、Gemma、Unisound、混元、Nano Banana の7組に、デフォルメ立ち絵と丸型アイコンを各2点、計28点の作者原画リンクを追加。Nano Banana のデフォルメ立ち絵2点を CC BY-NC-SA 4.0 の素材集に加え、原画は計6点になりました。 [Nano Banana](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-nano-banana/) · [LongCat](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-longcat/) · [StepFun](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-stepfun-dual-forms/) · [蟻グループ・百霊](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-ant-ling-dual-forms/) · [7組の出典とファイルハッシュ](../content/research/2026-12-15/fuh-seven-character-chibi-avatar-originals.json)
+- LongCat、StepFun、百霊、Gemma、Unisound、混元、Nano Banana の7組に、デフォルメ立ち絵と丸型アイコンを各2点、計28点の作者原画リンクを追加。Nano Banana のデフォルメ立ち絵2点を CC BY-NC-SA 4.0 の素材集に加え、当時の原画は計6点になりました。 [Nano Banana](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-nano-banana/) · [LongCat](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-longcat/) · [StepFun](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-stepfun-dual-forms/) · [蟻グループ・百霊](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-ant-ling-dual-forms/) · [7組の出典とファイルハッシュ](../content/research/2026-12-15/fuh-seven-character-chibi-avatar-originals.json)
 
 - Hermes を一覧に追加し、甶丶の幻想版を選びました。立ち絵3点、デフォルメ立ち絵と丸型アイコンの計5点は透かしを保持し、CC BY-NC-SA 4.0 で収録。幻想版の三面図は見出しに独立した翼のマークがあり、作者の公開ページから参照できます。 [Hermes 娘 · オリュンポスの神使](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-hermes-olympian/) · [原画5点の素材集](https://selinlee.github.io/ai-moe-atlas/packs/fuh-hermes-olympian.zip) · [作品ごとの確認記録](../content/research/2026-12-15/fuh-hermes-olympian-artwork-review.json)
 
