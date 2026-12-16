@@ -1,0 +1,54 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "bvid": "BV1cPyczvEkq",
+  "url": "https://www.bilibili.com/video/BV1cPyczvEkq/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1cPyczvEkq",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-16T15:53:21.636Z",
+  "sourceSha256": "8b39fb1a550addc8d196ee0acf60d3e73b827cbde9bc2871dcd429c3a1c736a6",
+  "descriptionSha256": "3af9c693ecfa5ebea90ab445a866634b4471ce716dad99e9629ceaf10296c5f5",
+  "metadata": {
+    "bvid": "BV1cPyczvEkq",
+    "title": "【DeepSeek娘×卡点手书】别按刷新啦蓝鲸娘要晕倒了！《服务器繁忙，请稍后再试》",
+    "owner": {
+      "mid": 412142712,
+      "name": "鲸歌不吃鱼"
+    },
+    "pubdate": 1797059720,
+    "duration": 158
+  },
+  "likes": 1438,
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/6d94acee19dafaa9b714a9b3c5b157cfc4c3f354.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-16T15:53:23.641Z",
+    "width": 1280,
+    "height": 720,
+    "bytes": 210683,
+    "sha256": "32a91fddd1a8e899e09abd1a8f290a28d355caa05c0dec0588f70149d31e5b5d"
+  },
+  "scope": "The official Bilibili view API identifies the uploader and original cover, and provides a dated cumulative like count.",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "鲸歌不吃鱼",
+      "url": "https://space.bilibili.com/412142712"
+    },
+    {
+      "role": "credited-character-origin",
+      "title": "上善无形 · 鲸鱼娘",
+      "url": "https://www.bilibili.com/opus/1231977657712771073"
+    },
+    {
+      "role": "credited-character-designs",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    },
+    {
+      "role": "uploader-credited-video",
+      "title": "蒙德砍壬 · BV15X3n6mEWy",
+      "url": "https://www.bilibili.com/video/BV15X3n6mEWy/"
+    }
+  ]
+}

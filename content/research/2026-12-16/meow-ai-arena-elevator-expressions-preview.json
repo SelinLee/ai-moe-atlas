@@ -1,0 +1,44 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "meow-ai-arena-elevator-expressions",
+      "publication": "https://github.com/chen-006/meow-ai-arena/blob/804b8d8bb7192ce8da0b6f0f414f82c508ad8382/art/outfits/elevator/README.md",
+      "publisher": "喵了个猫了个咪了个猫",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-16/meow-ai-arena-elevator-expressions.json",
+        "sha256": "7622f6bfc91feef1113a6a510b2051eaa232e37a8c259269c40528925296cf08",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "path": "art/outfits/elevator/README.md",
+        "url": "https://github.com/chen-006/meow-ai-arena/blob/804b8d8bb7192ce8da0b6f0f414f82c508ad8382/art/outfits/elevator/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/chen-006/meow-ai-arena/804b8d8bb7192ce8da0b6f0f414f82c508ad8382/art/outfits/elevator/README.md",
+        "commit": "804b8d8bb7192ce8da0b6f0f414f82c508ad8382",
+        "gitBlobSha": "c3cd7702710b6418de1232afc00266f30b650df5",
+        "sourceSha256": "b2f163b828091c3e53982e3157e84774f914a1cd218e531a7bbb3408a6cdb8b3",
+        "bytes": 3027,
+        "httpStatus": 200,
+        "accessedAt": "2026-12-16T15:48:01.928Z"
+      },
+      "image": {
+        "path": "art/outfits/elevator/差分总览.jpg",
+        "url": "https://github.com/chen-006/meow-ai-arena/blob/804b8d8bb7192ce8da0b6f0f414f82c508ad8382/art/outfits/elevator/%E5%B7%AE%E5%88%86%E6%80%BB%E8%A7%88.jpg",
+        "rawUrl": "https://raw.githubusercontent.com/chen-006/meow-ai-arena/804b8d8bb7192ce8da0b6f0f414f82c508ad8382/art/outfits/elevator/%E5%B7%AE%E5%88%86%E6%80%BB%E8%A7%88.jpg",
+        "commit": "804b8d8bb7192ce8da0b6f0f414f82c508ad8382",
+        "gitBlobSha": "34db3e07c81814511cee1908ab4047cc1c8bc1c4",
+        "sourceSha256": "32995d4e705df3f401d90425d35ae529d1c36e8074482d7cddffecb9269d2713",
+        "bytes": 930174,
+        "httpStatus": 200,
+        "accessedAt": "2026-12-16T15:48:01.143Z",
+        "width": 2400,
+        "height": 1800
+      },
+      "declaration": {
+        "line": 14,
+        "text": "| [差分总览.jpg](差分总览.jpg) | 全员预览 |"
+      }
+    }
+  ]
+}

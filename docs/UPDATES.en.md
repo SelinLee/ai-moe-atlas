@@ -36,6 +36,8 @@ SelinLee used AI to make turnarounds, character sheets, doodle avatars and emote
 
 ### 🎨 Character atlas
 
+Rechecked Senpibi’s portrait of Nōton and linked the follow-up article that uses the same Gemini Notebook fan character. The post labels the portrait as AI-generated. The 833 × 833 blog PNG matched the previously recorded SHA-256. [Nōton profile](https://selinlee.github.io/ai-moe-atlas/en/characters/senpibi-notebook-nooton/) · [Portrait verification](../content/research/2026-12-16/senpibi-nooton-author-portrait-link.json)
+
 Completed the original-image pack for 甶丶’s Nano Banana Girl v1.24. Four portraits of different proportions, two round avatars and a design sheet bring the pack to all 13 original PNGs. The files retain the artist’s watermark, pinned sources and CC BY-NC-SA 4.0 terms. [Nano Banana Girl](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-nano-banana/) · [Complete set verification](../content/research/2026-12-16/fuh-nano-banana-complete-original-set.json)
 
 Added the creator’s dedicated Gemini Flash ver1.00 Pixiv post. Five original JPEGs include the straw-hat portrait, a beach illustration, two plush-style images and an afternoon scene. The separate duo illustration with a product mark links to the artist’s file. [Gemini Flash](https://selinlee.github.io/ai-moe-atlas/en/characters/qinv-gemini-flash/) · [Artwork review](../content/research/2026-12-16/qinv-gemini-flash-pixiv-creator-edition.json)
@@ -186,6 +188,8 @@ Compare how different authors write a character’s voice and reactions. Both ZC
 
 ### 🎵 Songs
 
+Added 鲸歌不吃鱼’s Server Busy, Please Try Again and linked 猫说一般’s Whale Girl animatic to the original For Someone Like Me. [Server Busy, Please Try Again](https://selinlee.github.io/ai-moe-atlas/en/songs/#server-busy-try-later) · [For Someone Like Me](https://selinlee.github.io/ai-moe-atlas/en/songs/#for-someone-like-me)
+
 Added This Life Is Like a Dream and Turing Love. The former links the Days original sung by 洛天依 and the Cantonese cover credited to 鱼塘大味王. The latter links the official ナナヲアカリ and Sou upload and the Fat Fish and Claude Girl MV adaptation. [This Life Is Like a Dream](https://selinlee.github.io/ai-moe-atlas/en/songs/#this-life-is-like-a-dream) · [Turing Love](https://selinlee.github.io/ai-moe-atlas/en/songs/#turing-love)
 
 Rechecked the original [Glass and Slow](https://selinlee.github.io/ai-moe-atlas/en/songs/#glass-and-slow) upload. Bilibili marked it unavailable. The entry keeps the previously verified credit and likes observation while the cover remains pending. [Five cover follow-ups](../content/research/2026-12-15/existing-project-and-song-cover-followup.json)
@@ -283,6 +287,8 @@ Eleven tracks join the directory, including Fat Fish’s You There?, Claude Girl
 <a id="stickers"></a>
 
 ### 🗨️ Stickers & reaction images
+
+Connected the existing Elevator Challenge episode to the production team’s expression sheets. Eight characters have plaid-shirt and suit outfits. All 16 portraits and 192 expressions were checked for pinned file identity, SHA-256 and dimensions. The directory links to the overview, eight character folders and the producer’s terms. [Outfits and expressions](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#meow-ai-arena-elevator-expressions) · [File inventory](../content/research/2026-12-16/meow-ai-arena-elevator-expressions.json)
 
 Miemie’s download now includes the grid and nine still stickers, for 13 original PNGs. Nine looping creator GIFs link to their pinned files. The pack preserves the CC BY 4.0 attribution. [Miemie PNG pack](https://selinlee.github.io/ai-moe-atlas/en/characters/mk21-muse-miemie/) · [Still and animated stickers](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#mk21-muse-miemie-chat-stickers)
 
@@ -407,6 +413,8 @@ Six Gemini side stories by 萤火之森QWQ have been verified, including the cre
 <a id="animations"></a>
 
 ### 🎬 Animation & fan videos
+
+Added eight fan videos with Bilibili cumulative likes and uploader covers. They include a Whale Girl animatic set to For Someone Like Me, a Live2D group photo, and a Gemini Antigravity fan PV set to 1/6. [Eight like snapshots](../content/research/2026-12-16/bilibili-cumulative-likes-december-16-late-discoveries.json) · [Live2D group photo](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1c7ufzre3a) · [1/6 fan PV](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1yycyz6el4)
 
 Added nine fan videos with their uploader covers and dated official cumulative likes. The two Claude’s Pawnshop episodes now link to each other. With More Tokens Comes More Responsibility links the video cited by its creator. [Claude’s Pawnshop 02](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1qvmmzrerv) · [Like snapshot](../content/research/2026-12-16/bilibili-cumulative-likes-december-16-new-fan-works.json)
 

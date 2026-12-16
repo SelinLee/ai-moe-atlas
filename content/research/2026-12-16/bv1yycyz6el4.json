@@ -1,0 +1,54 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "bvid": "BV1YYCyz6EL4",
+  "url": "https://www.bilibili.com/video/BV1YYCyz6EL4/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YYCyz6EL4",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-16T15:53:34.040Z",
+  "sourceSha256": "25c0e21bd5be63b77c24e9ded41521b03d90df2e72f93f7a596ea508ed9085ae",
+  "descriptionSha256": "afe99ab55d0c2b7b97bbb64bbb82b8d2ed9067680d953c62ecf8c93f92ae5b3b",
+  "metadata": {
+    "bvid": "BV1YYCyz6EL4",
+    "title": "【GPT-6.3 Astra】如果连悲伤也能变成六分之一【1/6 -out of the gravity-】【Gemini Antigravity 同人二创】",
+    "owner": {
+      "mid": 1755807517,
+      "name": "正定二次元"
+    },
+    "pubdate": 1797150644,
+    "duration": 266
+  },
+  "likes": 28,
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/0ebb6fbafd0f7e6d849eb03cf8957aedfef1555f.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-16T15:53:34.537Z",
+    "width": 1440,
+    "height": 810,
+    "bytes": 217484,
+    "sha256": "39a752c69cfc3dd5e04d975886b8db3894ae9f60bf1c98bdc5f63ddcc188361e"
+  },
+  "scope": "The official Bilibili view API identifies the uploader and original cover, and provides a dated cumulative like count.",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "正定二次元",
+      "url": "https://space.bilibili.com/1755807517"
+    },
+    {
+      "role": "original-song",
+      "title": "ぼーかりおどP feat. 初音ミク · 1/6",
+      "url": "https://www.nicovideo.jp/watch/nm6971638"
+    },
+    {
+      "role": "uploader-credited-design",
+      "title": "ZipZipPipe · 第 5 张",
+      "url": "https://www.bilibili.com/opus/1233069202138464289"
+    },
+    {
+      "role": "credited-character-origin",
+      "title": "上善无形 · 鲸鱼娘",
+      "url": "https://www.bilibili.com/opus/1231977657712771073"
+    }
+  ]
+}

@@ -36,6 +36,8 @@ SelinLee 基于社区已有角色形象，用 AI 制作三视图、参考图、�
 
 ### 🎨 角色图鉴
 
+复核 Gemini Notebook 社区拟人「の～とん」的作者头像，在角色页补上次日使用同一形象的作者文章。原帖标明这张头像为 AI 生成，博客发布的 833 × 833 PNG 与前次留存的 SHA-256 一致。 [の～とん词条](https://selinlee.github.io/ai-moe-atlas/zh/characters/senpibi-notebook-nooton/) · [头像核验](../content/research/2026-12-16/senpibi-nooton-author-portrait-link.json)
+
 补齐甶丶的 Nano Banana 娘 v1.24。新增四张不同体型的立绘、两张圆头像和一张补充设定图。素材包现有全套 13 张原始 PNG，保留作者水印、固定版出处和 CC BY-NC-SA 4.0 许可。 [Nano Banana 娘](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-nano-banana/) · [全套原图核验](../content/research/2026-12-16/fuh-nano-banana-complete-original-set.json)
 
 补齐 Gemini Flash ver1.00 的作者 Pixiv 原帖。从独立的 CC BY-NC-SA 4.0 作品集中收录五张 JPEG 原图，含草帽立绘、海边插画、两张玩偶图和午后插画。带产品标记的双人画保留原图链接。 [Gemini Flash](https://selinlee.github.io/ai-moe-atlas/zh/characters/qinv-gemini-flash/) · [逐件核验](../content/research/2026-12-16/qinv-gemini-flash-pixiv-creator-edition.json)
@@ -186,6 +188,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 
 ### 🎵 歌曲
 
+新增鲸歌不吃鱼的《服务器繁忙，请稍后再试》，并将猫说一般的鲸鱼娘手书关联到《譬如我》原曲。 [服务器繁忙，请稍后再试](https://selinlee.github.io/ai-moe-atlas/zh/songs/#server-busy-try-later) · [譬如我](https://selinlee.github.io/ai-moe-atlas/zh/songs/#for-someone-like-me)
+
 新增《今生如夢》与《图灵之恋》。前者关联 Days 乐团的洛天依原作与鱼塘大味王的粤语翻唱，后者关联ナナヲアカリ与 Sou 的投稿及大肥鱼和 Claude 娘的改编 MV。 [今生如夢](https://selinlee.github.io/ai-moe-atlas/zh/songs/#this-life-is-like-a-dream) · [图灵之恋](https://selinlee.github.io/ai-moe-atlas/zh/songs/#turing-love)
 
 复查了 [Glass and Slow](https://selinlee.github.io/ai-moe-atlas/zh/songs/#glass-and-slow) 的原投稿。B 站返回稿件不可见，条目保留上次核到的作者署名与点赞快照，封面继续待核。 [五条封面复查记录](../content/research/2026-12-15/existing-project-and-song-cover-followup.json)
@@ -283,6 +287,8 @@ Apple Music 曲目现在可从歌曲条目打开对应单曲或专辑的发行�
 <a id="stickers"></a>
 
 ### 🗨️ 表情包与反应图
+
+给已收录的《电梯埋雷》接入节目组发布的表情差分。八位角色各有格子衫和西装两套造型，共核对 16 张立绘和 192 张表情，逐件记录固定版文件、SHA-256 和尺寸。目录链接节目组的总览、八个角色文件夹与许可说明。 [服装与表情差分](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#meow-ai-arena-elevator-expressions) · [文件核验清单](../content/research/2026-12-16/meow-ai-arena-elevator-expressions.json)
 
 咩咩素材包加入九宫格和九张静态表情，现可下载 13 张原始 PNG。另核对作者发布的九张循环 GIF，表情条目提供逐件固定版入口，CC BY 4.0 署名随包保留。 [咩咩素材包](https://selinlee.github.io/ai-moe-atlas/zh/characters/mk21-muse-miemie/) · [静态与动态表情](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#mk21-muse-miemie-chat-stickers)
 
@@ -407,6 +413,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 <a id="animations"></a>
 
 ### 🎬 动画与视频二创
+
+新增八条二创，核对 B 站累计点赞与上传封面。其中包括《譬如我》鲸鱼娘手书、四位 AI 娘的 Live2D 合照和 Gemini Antigravity 的《1/6》同人 PV。 [八条点赞快照](../content/research/2026-12-16/bilibili-cumulative-likes-december-16-late-discoveries.json) · [Live2D 合照](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1c7ufzre3a) · [《1/6》同人 PV](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1yycyz6el4)
 
 新增 9 条视频二创，逐条保存原投稿封面和官方累计点赞。《小克开当铺》两集已互相连通，《Token 越多，责任越大》补上作者注明的参考视频。 [小克开当铺 02](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1qvmmzrerv) · [点赞与出处](../content/research/2026-12-16/bilibili-cumulative-likes-december-16-new-fan-works.json)
 

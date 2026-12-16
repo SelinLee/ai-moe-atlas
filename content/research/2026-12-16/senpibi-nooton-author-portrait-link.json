@@ -1,0 +1,41 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "articles": [
+    {
+      "publication": "https://cent-p2b2.hatenablog.com/entry/2026/07/11/043612",
+      "publisher": "せんぴび",
+      "observedAt": "2026-12-16T15:45:57.933Z",
+      "priorEvidence": {
+        "path": "content/research/2026-11-26/senpibi-notebook-nooton-original.json",
+        "sha256": "21d6693a0a4c0bf00389f206cb454254252c7b44373096576c1d67c7ba569027",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://cent-p2b2.hatenablog.com/entry/2026/07/11/043612",
+        "finalUrl": "https://cent-p2b2.hatenablog.com/entry/2026/07/11/043612",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-16T15:45:57.933Z",
+        "bytes": 68377,
+        "sha256": "7ad526c4a3837c3b86c440962b0e36c428f357aa2230fb634e9408821f7eb8d3",
+        "declaration": {
+          "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20260711/20260711041724.png",
+          "alt": "生成されたの～とんのイラスト"
+        }
+      },
+      "image": {
+        "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20260711/20260711041724.png",
+        "finalUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20260711/20260711041724.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-16T15:47:34.119Z",
+        "bytes": 1064960,
+        "sha256": "568930f97a510180ad69cdbb116730efca80188787be40096f1964b1e871ff33",
+        "format": "png",
+        "width": 833,
+        "height": 833,
+        "hasAlpha": true
+      }
+    }
+  ],
+  "scope": "Matches the author’s labeled image against the previously recorded file digest. Publisher-hosted image linked as served."
+}

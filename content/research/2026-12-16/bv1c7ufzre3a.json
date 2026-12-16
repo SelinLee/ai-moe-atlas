@@ -1,0 +1,64 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "bvid": "BV1c7UFzrE3a",
+  "url": "https://www.bilibili.com/video/BV1c7UFzrE3a/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1c7UFzrE3a",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-16T15:53:34.027Z",
+  "sourceSha256": "2526e80d853624e3916f6c5e4de7f9a153264b728b880d965ba8a975c170452f",
+  "descriptionSha256": "de790fbd33b2c08d9a260824b3bb5bf3c4f8bc8da77a1576a4d6edfc1dcb0f6d",
+  "metadata": {
+    "bvid": "BV1c7UFzrE3a",
+    "title": "嘴上说随便拍，结果顺手换了身裙子！四位AI娘的第一张Live2D合照",
+    "owner": {
+      "mid": 50112,
+      "name": "TetrominoWolf"
+    },
+    "pubdate": 1797268053,
+    "duration": 59
+  },
+  "likes": 9,
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/9e403daf59103950065efac638ffd3de2ba0a6df.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-16T15:53:34.728Z",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 365638,
+    "sha256": "485a4ff0d0003e7053f8e32a0975a30404094f7a5e9ebeb3e92619e9eec94133"
+  },
+  "scope": "The official Bilibili view API identifies the uploader and original cover, and provides a dated cumulative like count.",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "TetrominoWolf",
+      "url": "https://space.bilibili.com/50112"
+    },
+    {
+      "role": "credited-character-designs",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    },
+    {
+      "role": "credited-design-video",
+      "title": "ZipZipPipe · 大AI和小AI们",
+      "url": "https://www.bilibili.com/video/BV1tE9XBbErS/"
+    },
+    {
+      "role": "credited-character-release",
+      "title": "ZipZipPipe · GPT-6 Astra",
+      "url": "https://www.bilibili.com/opus/1244428286878023718"
+    },
+    {
+      "role": "credited-turnaround-reference",
+      "title": "lmy414/ai-chan-sheets",
+      "url": "https://github.com/lmy414/ai-chan-sheets"
+    },
+    {
+      "role": "uploader-cited-usage-statement",
+      "title": "ZipZipPipe · 大肥鱼非商用声明",
+      "url": "https://www.bilibili.com/opus/1247156596114456581"
+    }
+  ]
+}

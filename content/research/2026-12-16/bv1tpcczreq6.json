@@ -1,0 +1,49 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "bvid": "BV1TPCczrEQ6",
+  "url": "https://www.bilibili.com/video/BV1TPCczrEQ6/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1TPCczrEQ6",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-16T15:53:27.017Z",
+  "sourceSha256": "b399e835200e9d6c7165e3d16e1928bc6ee31882171208e407d2cdd57fcb6ee0",
+  "descriptionSha256": "b3c8228504bf0bf7567021a60bf025d8409996a54bcf888ec1876185fb8d6e7d",
+  "metadata": {
+    "bvid": "BV1TPCczrEQ6",
+    "title": "四位AI娘62秒高能秀场！大肥鱼海滨/千问青花/Grok电音/Gemini星穹零对白直出【AI MV大赛】",
+    "owner": {
+      "mid": 10706217,
+      "name": "穿睡衣的小白白"
+    },
+    "pubdate": 1797331800,
+    "duration": 63
+  },
+  "likes": 16,
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/82542e6a409bf04c9e32e104a07f771c5ddd12de.png",
+    "httpStatus": 200,
+    "observedAt": "2026-12-16T15:53:33.527Z",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 3185869,
+    "sha256": "ae15c5ab7e462cbbe5f37325d32d02527f3682646f8cb1470cb8e7bfac766327"
+  },
+  "scope": "The official Bilibili view API identifies the uploader and original cover, and provides a dated cumulative like count.",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "穿睡衣的小白白",
+      "url": "https://space.bilibili.com/10706217"
+    },
+    {
+      "role": "credited-character-designs",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    },
+    {
+      "role": "credited-character-origin",
+      "title": "上善无形 · 鲸鱼娘",
+      "url": "https://www.bilibili.com/opus/1231977657712771073"
+    }
+  ]
+}

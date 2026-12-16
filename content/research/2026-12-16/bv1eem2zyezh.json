@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "bvid": "BV1EEm2zYEzH",
+  "url": "https://www.bilibili.com/video/BV1EEm2zYEzH/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1EEm2zYEzH",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-16T15:53:21.650Z",
+  "sourceSha256": "d543bf1c14019353d7232ff989131bd3cc1996798b3f17c5fc26c2c2adef8c70",
+  "descriptionSha256": "c87b2adcaa33b0795a8511d5197aeb0e2aa98d383b5e8dd8a641ca8080b5b48e",
+  "metadata": {
+    "bvid": "BV1EEm2zYEzH",
+    "title": "【2027 AI娘新春会后台】第8集：你千问姐又请喝奶茶了",
+    "owner": {
+      "mid": 351758677,
+      "name": "憨的婴儿车"
+    },
+    "pubdate": 1797402231,
+    "duration": 109
+  },
+  "likes": 102,
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/34b8ad0d5e15377e737438d25ec54ce8d12fc23f.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-16T15:53:25.034Z",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 190406,
+    "sha256": "8841bdfb215adddb33320510efd30007daaff0b143ea9f89fbc1d5a7690191a6"
+  },
+  "scope": "The official Bilibili view API identifies the uploader and original cover, and provides a dated cumulative like count.",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "憨的婴儿车",
+      "url": "https://space.bilibili.com/351758677"
+    }
+  ]
+}

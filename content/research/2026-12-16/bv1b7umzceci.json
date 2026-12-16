@@ -1,0 +1,44 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "bvid": "BV1b7UMzCECi",
+  "url": "https://www.bilibili.com/video/BV1b7UMzCECi/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1b7UMzCECi",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-16T15:53:21.663Z",
+  "sourceSha256": "c4fcbc4c226702285796cf4cbd9d896738db69516a1e65d37efd32e9155acd16",
+  "descriptionSha256": "39547d4117f0e51036080b6ddf363ef3e7fe1af368ed4793d9821dd7ba641246",
+  "metadata": {
+    "bvid": "BV1b7UMzCECi",
+    "title": "可那些没有天赋的人呢？｜《譬如我》DeepSeek 鲸鱼娘手书",
+    "owner": {
+      "mid": 1154558465,
+      "name": "猫说一般"
+    },
+    "pubdate": 1797350716,
+    "duration": 32
+  },
+  "likes": 63,
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/a917fd168e4349166a611bac1908f34d229d4eb1.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-16T15:53:26.418Z",
+    "width": 1440,
+    "height": 810,
+    "bytes": 154743,
+    "sha256": "d53a6cd4a891cc0725600fce68a9e91511854707dcc572d6da8a6cbefc2566c3"
+  },
+  "scope": "The official Bilibili view API identifies the uploader and original cover, and provides a dated cumulative like count.",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "猫说一般",
+      "url": "https://space.bilibili.com/1154558465"
+    },
+    {
+      "role": "original-song",
+      "title": "洛天依 · 姜洄 ·《譬如我》",
+      "url": "https://www.bilibili.com/video/BV1SKsK6fEg5/"
+    }
+  ]
+}

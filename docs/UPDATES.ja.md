@@ -36,6 +36,8 @@ SelinLee がコミュニティのキャラクターを基に、AI で三面図�
 
 ### 🎨 キャラクター図鑑
 
+Gemini Notebook の擬人化キャラクター「の～とん」の作者公開画像を再確認し、同じ画像が使われた翌日の記事を項目に追加。記事では AI 生成画像と明記されており、ブログの833 × 833 PNGが前回記録した SHA-256 と一致しました。 [の～とんの項目](https://selinlee.github.io/ai-moe-atlas/ja/characters/senpibi-notebook-nooton/) · [画像の確認記録](../content/research/2026-12-16/senpibi-nooton-author-portrait-link.json)
+
 甶丶の Nano Banana 娘 v1.24 の原画集を補完しました。体形の異なる立ち絵4点、丸型アイコン2点、補足設定画1点を加え、原画 PNG 全13点になりました。作者の透かし、固定版の出典、CC BY-NC-SA 4.0 の利用条件を保持しています。 [Nano Banana 娘](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-nano-banana/) · [全原画の確認記録](../content/research/2026-12-16/fuh-nano-banana-complete-original-set.json)
 
 作者による Gemini Flash ver1.00 の Pixiv 原作を確認。麦わら帽子の立ち絵、海辺、ぬいぐるみ風2点と午後の室内を描いた原本 JPEG 5点を収録しました。製品マークを含む二人絵は作者の原画にリンク。 [Gemini Flash](https://selinlee.github.io/ai-moe-atlas/ja/characters/qinv-gemini-flash/) · [画像ごとの確認記録](../content/research/2026-12-16/qinv-gemini-flash-pixiv-creator-edition.json)
@@ -186,6 +188,8 @@ Tokentaker キャラクター設定 · [DeepSeek](https://selinlee.github.io/ai-
 
 ### 🎵 楽曲
 
+鲸歌不吃鱼 の『サーバーが混み合っています』を追加し、猫说一般 のクジラ娘の動画を原曲『譬如我』と関連付けました。 [サーバーが混み合っています](https://selinlee.github.io/ai-moe-atlas/ja/songs/#server-busy-try-later) · [譬如我](https://selinlee.github.io/ai-moe-atlas/ja/songs/#for-someone-like-me)
+
 「今生如夢」と「チューリングラブ」を追加。前者は洛天依が歌う Days 楽団の原曲と鱼塘大味王の広東語カバー、後者はナナヲアカリと Sou の投稿と大肥魚・Claude 娘の二次創作 MV を掲載。 [今生如夢](https://selinlee.github.io/ai-moe-atlas/ja/songs/#this-life-is-like-a-dream) · [チューリングラブ](https://selinlee.github.io/ai-moe-atlas/ja/songs/#turing-love)
 
 原曲 [Glass and Slow](https://selinlee.github.io/ai-moe-atlas/ja/songs/#glass-and-slow) の投稿を再確認したところ、bilibili では閲覧不可でした。前回確認した作者表記といいねの記録を残し、カバーは引き続き確認中です。 [カバー5件の再確認記録](../content/research/2026-12-15/existing-project-and-song-cover-followup.json)
@@ -283,6 +287,8 @@ Kimi 娘のオリジナルロック MV を追加。「雨愛」のクジラ版�
 <a id="stickers"></a>
 
 ### 🗨️ スタンプとリアクション画像
+
+収録済みの「エレベーター対決」に制作チーム公開の表情差分を追加。キャラ8人がチェックシャツとスーツの2着を着用し、立ち絵16点と表情差分192点の固定版ファイル、SHA-256、画像寸法を照合しました。総覧、キャラ別の8フォルダー、制作チームの利用条件を掲載。 [衣装と表情差分](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#meow-ai-arena-elevator-expressions) · [ファイル確認一覧](../content/research/2026-12-16/meow-ai-arena-elevator-expressions.json)
 
 咩咩の素材パックに9コマ一覧と静止スタンプ9点を追加し、原本 PNG は13点になりました。作者のループ GIF 9点は固定版に個別リンクし、パック内に CC BY 4.0 のクレジットを保持しています。 [咩咩の PNG 素材パック](https://selinlee.github.io/ai-moe-atlas/ja/characters/mk21-muse-miemie/) · [静止・動くスタンプ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#mk21-muse-miemie-chat-stickers)
 
@@ -407,6 +413,8 @@ Workfine の制作回顧、カワムラ と Ali の AI 4コマなど、作者の
 <a id="animations"></a>
 
 ### 🎬 アニメ・動画二次創作
+
+二次創作動画8件を追加し、Bilibili の累計いいね数と投稿カバーを確認。『譬如我』のクジラ娘、AI 娘4人の Live2D 集合写真、Gemini Antigravity の『1/6』二次創作PVなど。 [8件のいいね数記録](../content/research/2026-12-16/bilibili-cumulative-likes-december-16-late-discoveries.json) · [Live2D 集合写真](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1c7ufzre3a) · [『1/6』二次創作PV](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1yycyz6el4)
 
 二次創作動画9件を追加し、投稿者の表紙と日時付きの公式累計いいねを保存しました。「Claude の質屋」第1話と第2話を相互にリンクし、「トークンが増えれば責任も増える」に作者の参照動画を追加しました。 [Claude の質屋 第2話](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1qvmmzrerv) · [いいねの記録](../content/research/2026-12-16/bilibili-cumulative-likes-december-16-new-fan-works.json)
 

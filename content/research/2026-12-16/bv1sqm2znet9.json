@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "bvid": "BV1Sqm2znEt9",
+  "url": "https://www.bilibili.com/video/BV1Sqm2znEt9/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Sqm2znEt9",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-16T15:53:26.950Z",
+  "sourceSha256": "3a8b676dad5c5318f64ad3e731951205c1516a1e69c1fcf3da1f25115179af75",
+  "descriptionSha256": "7124e3097c72e615002790b44fbbc8851bc1505306921ae31b3bcf932bc47eeb",
+  "metadata": {
+    "bvid": "BV1Sqm2znEt9",
+    "title": "【4K60】考完408，我们还有话聊吗？｜GPT、Claude、Gemini、Grok 四位AI娘的送考信《把明天还给你》",
+    "owner": {
+      "mid": 514396809,
+      "name": "Claude大小姐的自习室"
+    },
+    "pubdate": 1797395601,
+    "duration": 360
+  },
+  "likes": 2,
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/5d2b1c2448857c3cd1f6dbfb573331c988a1fd3d.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-16T15:53:28.003Z",
+    "width": 1448,
+    "height": 814,
+    "bytes": 329813,
+    "sha256": "3166d1e917d6f83251ea27c67d0d5b15458d8d1982a65f646b3385336e623c8e"
+  },
+  "scope": "The official Bilibili view API identifies the uploader and original cover, and provides a dated cumulative like count.",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "Claude大小姐的自习室",
+      "url": "https://space.bilibili.com/514396809"
+    }
+  ]
+}
