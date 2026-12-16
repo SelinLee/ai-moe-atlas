@@ -1,0 +1,45 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "bvid": "BV1wFC4zgERp",
+  "url": "https://www.bilibili.com/video/BV1wFC4zgERp/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wFC4zgERp",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-16T16:10:43.048Z",
+  "sourceSha256": "7aa9816e6839b45679bdac0853fcb8a67fd9a4a70f76a1593da89d709cdd8cc5",
+  "descriptionSha256": "03da069a302b1941a62db04b1ecf7c2dc9fe65a3210f0ebd793d7f44060c7345",
+  "metadata": {
+    "bvid": "BV1wFC4zgERp",
+    "title": "那个午后，她抱着笔记本敲响了我的门｜《请你扮演昨天的自己吧》01",
+    "owner": {
+      "mid": 279355840,
+      "name": "特别周不太特别"
+    },
+    "pubdate": 1796966010,
+    "duration": 84
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/8b2653b8c601cbe5c8d565b5f97394d006b75ea6.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-16T16:10:44.478Z",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 145083,
+    "sha256": "b26e69471d8eaf977dae9084d0351bcc72643670721da11ab8baba8fcb45b1c1"
+  },
+  "previous": {
+    "title": "那个午后，她抱着笔记本敲响了我的门｜《请你扮演昨天的自己吧》01",
+    "publisher": "Specialweek8",
+    "evidence": {
+      "path": "content/research/2026-12-11/bv1wfc4zgerp.json",
+      "kind": "browser-metadata-extract",
+      "sha256": "83cd9c1e35bc4f262de148f7a2002f72eee3af82c056688dfb2f2e6bd0244d99"
+    },
+    "cover": {
+      "url": "https://i1.hdslb.com/bfs/archive/8b2653b8c601cbe5c8d565b5f97394d006b75ea6.jpg",
+      "sha256": "b26e69471d8eaf977dae9084d0351bcc72643670721da11ab8baba8fcb45b1c1",
+      "observedAt": "2026-12-11T08:38:30.441Z"
+    }
+  },
+  "scope": "The official Bilibili view API confirms the same BV ID, uploader and publication time after an upload title edit. Refreshed the upload cover and preserved the prior evidence."
+}

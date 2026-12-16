@@ -414,6 +414,8 @@ Six Gemini side stories by 萤火之森QWQ have been verified, including the cre
 
 ### 🎬 Animation & fan videos
 
+Checked all 298 uploads due on December 17. Updated 296 official cumulative like counts, including 19 of the top 20. Two unavailable uploads retain their last verified observations. Eight uploads with edited titles were updated and their covers were rechecked. [Like snapshots and failed checks](../content/research/2026-12-17/bilibili-cumulative-likes-december-17-due-catalog.json)
+
 Added eight fan videos with Bilibili cumulative likes and uploader covers. They include a Whale Girl animatic set to For Someone Like Me, a Live2D group photo, and a Gemini Antigravity fan PV set to 1/6. [Eight like snapshots](../content/research/2026-12-16/bilibili-cumulative-likes-december-16-late-discoveries.json) · [Live2D group photo](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1c7ufzre3a) · [1/6 fan PV](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1yycyz6el4)
 
 Added nine fan videos with their uploader covers and dated official cumulative likes. The two Claude’s Pawnshop episodes now link to each other. With More Tokens Comes More Responsibility links the video cited by its creator. [Claude’s Pawnshop 02](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1qvmmzrerv) · [Like snapshot](../content/research/2026-12-16/bilibili-cumulative-likes-december-16-new-fan-works.json)
@@ -777,6 +779,8 @@ The LFS hashes for all 106 Whale Girl animations in the pinned seven-character p
 <a id="sources"></a>
 
 ### 📚 Creator works & sources
+
+Linked the Chinese, English and Japanese 2027 AI Girls Lunar New Year Gala submission pages and their group illustration to Taoliya’s original call for submissions. Qwen Girl and Gemini Girl host, and the listed deadline is tentatively January 5, 2027. [Submission pages and illustration](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#ai-girls-lunar-new-year-gala-2027) · [Illustration verification](../content/research/2026-12-17/ai-girls-lunar-new-year-gala-2027-poster.json)
 
 Added 甶丶’s December 16 four-form Qwen Girl comparison. The pinned files include the Shanghai-style schoolchild, Flash, Plus and Max portraits, the current lineup and two archived images. The entry credits ZipZipPipe’s original design and 甶丶’s reinterpretations. [Qwen Girl’s four forms](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-qwen-four-form-comparison) · [Seven verified files](../content/research/2026-12-16/fuh-qwen-four-form-comparison.json)
 

@@ -1,0 +1,45 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "bvid": "BV1n2CPzzEMH",
+  "url": "https://www.bilibili.com/video/BV1n2CPzzEMH/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1n2CPzzEMH",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-16T16:10:43.071Z",
+  "sourceSha256": "555ca47c0024cf9904760b6ccc419610d38d5007f4d26fc34e119113fe996359",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "metadata": {
+    "bvid": "BV1n2CPzzEMH",
+    "title": "Gemini热唱:喵喵霓虹！// ニャン・ニャン・ネオン！",
+    "owner": {
+      "mid": 512412890,
+      "name": "极其极其极其Cat"
+    },
+    "pubdate": 1796489752,
+    "duration": 147
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/586d0021c805c4156ee0f8691b4104f0c0c4efae.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-16T16:10:43.739Z",
+    "width": 1200,
+    "height": 675,
+    "bytes": 168558,
+    "sha256": "cd06ab3909fed62a5b9a1afc088d3c8d3b9450d18be414832eb79adbbdc1a9a8"
+  },
+  "previous": {
+    "title": "【Gemini娘原创术曲MV】喵喵霓虹！// ニャン・ニャン・ネオン！",
+    "publisher": "极其极其极其Cat",
+    "evidence": {
+      "path": "content/research/2026-12-11/bv1n2cpzzemh.json",
+      "kind": "browser-metadata-extract",
+      "sha256": "db8fc6efee5b04777ad6fa37e6e159b430ed332499c3bc68b5a3b7056bc2cd45"
+    },
+    "cover": {
+      "url": "https://i0.hdslb.com/bfs/archive/586d0021c805c4156ee0f8691b4104f0c0c4efae.jpg",
+      "sha256": "cd06ab3909fed62a5b9a1afc088d3c8d3b9450d18be414832eb79adbbdc1a9a8",
+      "observedAt": "2026-12-11T07:41:00.861Z"
+    }
+  },
+  "scope": "The official Bilibili view API confirms the same BV ID, uploader and publication time after an upload title edit. Refreshed the upload cover and preserved the prior evidence."
+}

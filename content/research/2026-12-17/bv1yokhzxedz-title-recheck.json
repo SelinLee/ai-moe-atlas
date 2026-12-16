@@ -1,0 +1,45 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "bvid": "BV1yokhzXEdz",
+  "url": "https://www.bilibili.com/video/BV1yokhzXEdz/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yokhzXEdz",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-16T16:02:32.146Z",
+  "sourceSha256": "b117696ecd4e337cbfc9f226c933dc6b1c99c1b8a0040deffcfb91abb95de9e8",
+  "descriptionSha256": "a645f53fe20c7faf6b5c2b04ac7afb7ebe68a3bf5206e6d841e372250c240655",
+  "metadata": {
+    "bvid": "BV1yokhzXEdz",
+    "title": "【AI娘在大学】5~8集合集篇【AI整活放映厅】",
+    "owner": {
+      "mid": 11647303,
+      "name": "互联网即现实"
+    },
+    "pubdate": 1796451621,
+    "duration": 371
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/035e965b19077705d04ef389af061082322c2a82.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-16T16:02:35.013Z",
+    "width": 1672,
+    "height": 940,
+    "bytes": 360682,
+    "sha256": "8b968be784358afd7c56964e02c662feaf31a625a76d5b3df6c7870e1c9f9b7a"
+  },
+  "previous": {
+    "title": "【AI娘在大学】5~8集合集篇",
+    "publisher": "互联网即现实",
+    "evidence": {
+      "path": "content/research/2026-12-11/bv1yokhzxedz.json",
+      "kind": "browser-metadata-extract",
+      "sha256": "b420ace54618a8af5532b6e0daa3ab0ed624af92823fdef50ba3647167f3fc79"
+    },
+    "cover": {
+      "url": "https://i1.hdslb.com/bfs/archive/035e965b19077705d04ef389af061082322c2a82.jpg",
+      "sha256": "8b968be784358afd7c56964e02c662feaf31a625a76d5b3df6c7870e1c9f9b7a",
+      "observedAt": "2026-12-11T04:24:07.586Z"
+    }
+  },
+  "scope": "The official Bilibili view API confirms the same BV ID, uploader and publication time after an upload title edit. Refreshed the upload cover and preserved the prior evidence."
+}

@@ -1,0 +1,45 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "bvid": "BV1JWkbzBEba",
+  "url": "https://www.bilibili.com/video/BV1JWkbzBEba/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1JWkbzBEba",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-16T16:10:45.028Z",
+  "sourceSha256": "c7741ea677649bf6babe9ba39dce1d04a29aa882daebc307a2c5e30e4e2ffed8",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "metadata": {
+    "bvid": "BV1JWkbzBEba",
+    "title": "Gemini热唱《好好好！我错了！》极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其",
+    "owner": {
+      "mid": 512412890,
+      "name": "极其极其极其Cat"
+    },
+    "pubdate": 1796407879,
+    "duration": 144
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/84384c11338b750f91636e02fcacbbbf8016ae2d.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-16T16:10:45.484Z",
+    "width": 1600,
+    "height": 900,
+    "bytes": 208354,
+    "sha256": "caf4fb1ef5f69702fa776af13d45b43c5d34ba5238dd4cdeb202f72fdd87aa58"
+  },
+  "previous": {
+    "title": "【AI猫娘手书】《好好好！我错了！》极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其极其",
+    "publisher": "极其极其极其Cat",
+    "evidence": {
+      "path": "content/research/2026-12-11/bv1jwkbzbeba.json",
+      "kind": "browser-metadata-extract",
+      "sha256": "61630beae7880c7a566dcbd0d3a1a43cff9a74c6b7aefbb2f6000429daaf0240"
+    },
+    "cover": {
+      "url": "https://i0.hdslb.com/bfs/archive/84384c11338b750f91636e02fcacbbbf8016ae2d.jpg",
+      "sha256": "caf4fb1ef5f69702fa776af13d45b43c5d34ba5238dd4cdeb202f72fdd87aa58",
+      "observedAt": "2026-12-11T09:04:36.140Z"
+    }
+  },
+  "scope": "The official Bilibili view API confirms the same BV ID, uploader and publication time after an upload title edit. Refreshed the upload cover and preserved the prior evidence."
+}

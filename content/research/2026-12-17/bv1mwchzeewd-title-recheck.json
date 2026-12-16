@@ -1,0 +1,45 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "bvid": "BV1MwCHzeEWd",
+  "url": "https://www.bilibili.com/video/BV1MwCHzeEWd/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1MwCHzeEWd",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-16T16:10:43.078Z",
+  "sourceSha256": "03443d9db34efa090cd86ece5d38b68cd128ffb16b4d8f7c3a954a5973d7cf52",
+  "descriptionSha256": "13d15564be6be919e074dc21976d9a2d84a9bcab32d116011b44b982f5f78356",
+  "metadata": {
+    "bvid": "BV1MwCHzeEWd",
+    "title": "【求生吧！蓝色大肥鱼】第三集 那种事情不要啊！【AI整活放映厅】",
+    "owner": {
+      "mid": 3493270426486789,
+      "name": "忘了退货"
+    },
+    "pubdate": 1796959500,
+    "duration": 736
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/0a7030ccd809a341da66f7681e1d6743e5c8ba42.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-16T16:10:44.620Z",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 197909,
+    "sha256": "1fc1dd6adc84a8640a00da87c2aafdc06ca32c72f7369c8f9977d71c8136986b"
+  },
+  "previous": {
+    "title": "【求生吧！蓝色大肥鱼】第三集 深度求索要完蛋了！【AI整活放映厅】",
+    "publisher": "忘了退货",
+    "evidence": {
+      "path": "content/research/2026-12-11/bv1mwchzeewd.json",
+      "kind": "browser-metadata-extract",
+      "sha256": "5ae6e19a72567a24b0b7ecc17521accf5d985605dc03a9ca2fd35a31c0a6feb5"
+    },
+    "cover": {
+      "url": "https://i1.hdslb.com/bfs/archive/0a7030ccd809a341da66f7681e1d6743e5c8ba42.jpg",
+      "sha256": "1fc1dd6adc84a8640a00da87c2aafdc06ca32c72f7369c8f9977d71c8136986b",
+      "observedAt": "2026-12-11T09:19:58.704Z"
+    }
+  },
+  "scope": "The official Bilibili view API confirms the same BV ID, uploader and publication time after an upload title edit. Refreshed the upload cover and preserved the prior evidence."
+}

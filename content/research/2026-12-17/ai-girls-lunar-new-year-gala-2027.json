@@ -1,0 +1,90 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://xn--pssy23gqgbz2d718b.com/events/new-year-gala-2027",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-16T16:09:31.019Z",
+  "publisher": "蓝色大肥鱼",
+  "scope": "The three linked event pages name the organizer and host characters, present a provisional deadline, and point to a single publisher-hosted illustration.",
+  "documents": [
+    {
+      "url": "https://xn--pssy23gqgbz2d718b.com/events/new-year-gala-2027",
+      "finalUrl": "https://xn--pssy23gqgbz2d718b.com/events/new-year-gala-2027",
+      "httpStatus": 200,
+      "canonical": "https://xn--pssy23gqgbz2d718b.com/events/new-year-gala-2027",
+      "accessedAt": "2026-12-16T16:09:31.019Z",
+      "bytes": 146424,
+      "sha256": "385fd5e546570c4f02beedb3675fa771f0595f8a8a5a7b20b79c9d6b88454f72",
+      "lang": "zh-CN",
+      "heading": "2027 AI娘拜年祭",
+      "title": "2027 AI娘拜年祭 · 蓝色大肥鱼",
+      "ogImage": "https://img.xn--pssy23gqgbz2d718b.com/assets/site/events/new-year-gala-2027.webp"
+    },
+    {
+      "url": "https://xn--pssy23gqgbz2d718b.com/en/events/new-year-gala-2027",
+      "finalUrl": "https://xn--pssy23gqgbz2d718b.com/en/events/new-year-gala-2027",
+      "httpStatus": 200,
+      "canonical": "https://xn--pssy23gqgbz2d718b.com/en/events/new-year-gala-2027",
+      "accessedAt": "2026-12-16T16:09:30.815Z",
+      "bytes": 147145,
+      "sha256": "2609edd3701a7a359ab6063d3b13bb4de2a1760f1438c424e164ae2dbd80ca56",
+      "lang": "en",
+      "heading": "2027 AI Girls Lunar New Year Gala",
+      "title": "2027 AI Girls Lunar New Year Gala · DeepSeek Chan",
+      "ogImage": "https://img.xn--pssy23gqgbz2d718b.com/assets/site/events/new-year-gala-2027.webp"
+    },
+    {
+      "url": "https://xn--pssy23gqgbz2d718b.com/ja/events/new-year-gala-2027",
+      "finalUrl": "https://xn--pssy23gqgbz2d718b.com/ja/events/new-year-gala-2027",
+      "httpStatus": 200,
+      "canonical": "https://xn--pssy23gqgbz2d718b.com/ja/events/new-year-gala-2027",
+      "accessedAt": "2026-12-16T16:09:31.019Z",
+      "bytes": 149455,
+      "sha256": "127ac9eecb9ff922f37a1a20a6e9bc5738f79c6d2617183bc5694d83a0d35840",
+      "lang": "ja",
+      "heading": "2027 AI娘春節祭",
+      "title": "2027 AI娘春節祭 · DeepSeek Chan",
+      "ogImage": "https://img.xn--pssy23gqgbz2d718b.com/assets/site/events/new-year-gala-2027.webp"
+    }
+  ],
+  "event": {
+    "organizer": "桃莉鸭",
+    "hosts": [
+      "Qwen",
+      "Gemini"
+    ],
+    "deadline": "2027-01-05",
+    "deadlineStatus": "tentative",
+    "timeZone": "Asia/Shanghai",
+    "submissionFormats": [
+      "animation",
+      "music",
+      "MMD",
+      "illustration"
+    ],
+    "announcement": {
+      "url": "https://www.bilibili.com/video/BV1C2k1zoEhG/",
+      "bvid": "BV1C2k1zoEhG",
+      "evidence": {
+        "path": "content/research/2026-12-11/taoliya-ai-girls-2027-gala-call.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "47b706fa049adfeb8fcea2078b3eaa63bb975380be896c3915df1b4d12b13672"
+      }
+    }
+  },
+  "image": {
+    "url": "https://img.xn--pssy23gqgbz2d718b.com/assets/site/events/new-year-gala-2027.webp",
+    "finalUrl": "https://img.xn--pssy23gqgbz2d718b.com/assets/site/events/new-year-gala-2027.webp",
+    "httpStatus": 200,
+    "observedAt": "2026-12-16T16:09:33.233Z",
+    "sha256": "f625d5537856c4db500b8d4873186a60dbb6f655023b80da0d5602d502f17443",
+    "bytes": 494648,
+    "width": 1280,
+    "height": 853,
+    "format": "webp",
+    "declaredBy": {
+      "src": "https://img.xn--pssy23gqgbz2d718b.com/assets/site/events/new-year-gala-2027.webp",
+      "alt": "2027 AI娘拜年祭全体 AI 娘新春贺图"
+    }
+  },
+  "processing": "Retained the publisher URL, dimensions and SHA-256 from the delivered WebP bytes."
+}

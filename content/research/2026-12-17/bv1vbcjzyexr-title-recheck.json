@@ -1,0 +1,45 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "bvid": "BV1vBCjzYEXR",
+  "url": "https://www.bilibili.com/video/BV1vBCjzYEXR/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vBCjzYEXR",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-16T16:10:39.497Z",
+  "sourceSha256": "cb00e0f40174c8445a48306ceeca037514a0b24ed3efe4de72aa50273f36ebfe",
+  "descriptionSha256": "ff9f6aee08a3c8dd241ae1a865a4e7d2862244c9139c81f0c6a1dc671efcacba",
+  "metadata": {
+    "bvid": "BV1vBCjzYEXR",
+    "title": "大肥鱼观察日志：筑巢行为【迪普西可野生大肥鱼自然保护区】",
+    "owner": {
+      "mid": 3747574481685179,
+      "name": "鱼女仆小满"
+    },
+    "pubdate": 1796894884,
+    "duration": 31
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/e84e7a14a6f85062a42946eca12b63a53778277a.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-16T16:10:42.066Z",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 636749,
+    "sha256": "0b16fb1ba2818558ed3e97902fe0c1d728d65418bd852f0ff88a43e2fd08c155"
+  },
+  "previous": {
+    "title": "大肥鱼观察日志：筑巢行为",
+    "publisher": "鱼女仆小满",
+    "evidence": {
+      "path": "content/research/2026-12-11/bv1vbcjzyexr.json",
+      "kind": "browser-metadata-extract",
+      "sha256": "643463f6d234bb0a6b66dfcd93cdc1b1b85ecbb086429c14af5669b650f443ad"
+    },
+    "cover": {
+      "url": "https://i0.hdslb.com/bfs/archive/e84e7a14a6f85062a42946eca12b63a53778277a.jpg",
+      "sha256": "0b16fb1ba2818558ed3e97902fe0c1d728d65418bd852f0ff88a43e2fd08c155",
+      "observedAt": "2026-12-11T07:15:34.289Z"
+    }
+  },
+  "scope": "The official Bilibili view API confirms the same BV ID, uploader and publication time after an upload title edit. Refreshed the upload cover and preserved the prior evidence."
+}

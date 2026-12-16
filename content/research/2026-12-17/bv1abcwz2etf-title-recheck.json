@@ -1,0 +1,45 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "bvid": "BV1aBCWz2Etf",
+  "url": "https://www.bilibili.com/video/BV1aBCWz2Etf/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1aBCWz2Etf",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-16T16:10:39.512Z",
+  "sourceSha256": "989d76a4036b4f04a0e56208e2a9fed37c62e2796efe30f2fe6a56b33b0500c5",
+  "descriptionSha256": "93fb56113e401ee30f4b6868f0076196341999516aacf8ac0bbe0d527aa46f11",
+  "metadata": {
+    "bvid": "BV1aBCWz2Etf",
+    "title": "大肥鱼观察日志：社会行为【迪普西可野生大肥鱼自然保护区】",
+    "owner": {
+      "mid": 3747574481685179,
+      "name": "鱼女仆小满"
+    },
+    "pubdate": 1796956736,
+    "duration": 51
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/3110c9b7646ce25588f338aa0bbb858274b650aa.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-16T16:10:41.197Z",
+    "width": 2560,
+    "height": 1440,
+    "bytes": 432501,
+    "sha256": "b870d2bb8f81f3ddae7d9e31c1176ee740c4c93ea945034b6659e6819bcddf78"
+  },
+  "previous": {
+    "title": "大肥鱼观察日志：社会行为",
+    "publisher": "鱼女仆小满",
+    "evidence": {
+      "path": "content/research/2026-12-11/bv1abcwz2etf.json",
+      "kind": "browser-metadata-extract",
+      "sha256": "8ce90dda59bbeb7cced203de68764ff8bb3acbd981c470c4c22a8d26514b9e21"
+    },
+    "cover": {
+      "url": "https://i0.hdslb.com/bfs/archive/3110c9b7646ce25588f338aa0bbb858274b650aa.jpg",
+      "sha256": "b870d2bb8f81f3ddae7d9e31c1176ee740c4c93ea945034b6659e6819bcddf78",
+      "observedAt": "2026-12-11T06:00:49.033Z"
+    }
+  },
+  "scope": "The official Bilibili view API confirms the same BV ID, uploader and publication time after an upload title edit. Refreshed the upload cover and preserved the prior evidence."
+}

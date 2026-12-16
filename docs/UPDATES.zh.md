@@ -414,6 +414,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 
 ### 🎬 动画与视频二创
 
+12 月 17 日完成 298 条到期复查，更新 296 条官方累计点赞，另 2 条稿件不可见，沿用上次有效观测。前 20 名中的 19 条取得新数据。8 条实际改过标题的投稿已更新原标题，并逐条复核上传封面。 [点赞快照与失败记录](../content/research/2026-12-17/bilibili-cumulative-likes-december-17-due-catalog.json)
+
 新增八条二创，核对 B 站累计点赞与上传封面。其中包括《譬如我》鲸鱼娘手书、四位 AI 娘的 Live2D 合照和 Gemini Antigravity 的《1/6》同人 PV。 [八条点赞快照](../content/research/2026-12-16/bilibili-cumulative-likes-december-16-late-discoveries.json) · [Live2D 合照](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1c7ufzre3a) · [《1/6》同人 PV](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1yycyz6el4)
 
 新增 9 条视频二创，逐条保存原投稿封面和官方累计点赞。《小克开当铺》两集已互相连通，《Token 越多，责任越大》补上作者注明的参考视频。 [小克开当铺 02](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1qvmmzrerv) · [点赞与出处](../content/research/2026-12-16/bilibili-cumulative-likes-december-16-new-fan-works.json)
@@ -777,6 +779,8 @@ Hermes 桌宠插件、macOS 精灵帧版等新增项目附固定版说明。
 <a id="sources"></a>
 
 ### 📚 作者作品与出处
+
+接入《2027 AI 娘拜年祭》的中英日征稿页与新春贺图，并与桃莉鸭的原征稿视频互链。千问娘与 Gemini 娘联合主持，页面标明暂定 2027 年 1 月 5 日截稿。 [征稿与新春贺图](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#ai-girls-lunar-new-year-gala-2027) · [配图核验](../content/research/2026-12-17/ai-girls-lunar-new-year-gala-2027-poster.json)
 
 收录甶丶 12 月 16 日发布的千问娘四档对照，核对海派小书童、Flash、Plus、Max 四张单人立绘、现行对照图和两张旧版存档。条目保留 ZipZipPipe 原设与甶丶衍生绘制的署名，并链接作者固定版文件。 [千问娘四档对照](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-qwen-four-form-comparison) · [七张图件核验](../content/research/2026-12-16/fuh-qwen-four-form-comparison.json)
 

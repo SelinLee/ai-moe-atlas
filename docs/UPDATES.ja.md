@@ -414,6 +414,8 @@ Workfine の制作回顧、カワムラ と Ali の AI 4コマなど、作者の
 
 ### 🎬 アニメ・動画二次創作
 
+12月17日の再確認対象298件を照合し、公式の累計いいね数296件を更新しました。上位20件では19件で新しい数値を確認。閲覧できなかった2件は前回の確認値を掲載し、タイトルが変更された8件は元の投稿タイトルとカバー画像を照合しました。 [いいね数と再確認結果](../content/research/2026-12-17/bilibili-cumulative-likes-december-17-due-catalog.json)
+
 二次創作動画8件を追加し、Bilibili の累計いいね数と投稿カバーを確認。『譬如我』のクジラ娘、AI 娘4人の Live2D 集合写真、Gemini Antigravity の『1/6』二次創作PVなど。 [8件のいいね数記録](../content/research/2026-12-16/bilibili-cumulative-likes-december-16-late-discoveries.json) · [Live2D 集合写真](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1c7ufzre3a) · [『1/6』二次創作PV](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1yycyz6el4)
 
 二次創作動画9件を追加し、投稿者の表紙と日時付きの公式累計いいねを保存しました。「Claude の質屋」第1話と第2話を相互にリンクし、「トークンが増えれば責任も増える」に作者の参照動画を追加しました。 [Claude の質屋 第2話](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1qvmmzrerv) · [いいねの記録](../content/research/2026-12-16/bilibili-cumulative-likes-december-16-new-fan-works.json)
@@ -777,6 +779,8 @@ Hermes ペットと macOS スプライト版などを固定版の資料ととも
 <a id="sources"></a>
 
 ### 📚 作者の作品と出典
+
+「2027 AI 娘春節祭」の中国語・英語・日本語の募集ページと集合イラストを、桃莉鸭による元の募集動画と相互にリンク。千問娘と Gemini 娘が司会を務め、暫定締切は2027年1月5日です。 [募集要項と集合イラスト](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#ai-girls-lunar-new-year-gala-2027) · [イラスト確認記録](../content/research/2026-12-17/ai-girls-lunar-new-year-gala-2027-poster.json)
 
 甶丶が12月16日に公開した千問娘の4形態比較を収録しました。上海風の書童、Flash、Plus、Max の立ち絵、現行の比較図、旧版2点を照合。ZipZipPipe の原案と甶丶の派生イラストのクレジットを掲載し、作者の固定版ファイルへリンクしています。 [千問娘の4形態](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-qwen-four-form-comparison) · [画像7点の確認記録](../content/research/2026-12-16/fuh-qwen-four-form-comparison.json)
 

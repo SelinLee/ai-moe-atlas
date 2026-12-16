@@ -626,6 +626,7 @@ const publisherArticleImageOrigins = new Map([
   ['https://chaim-videogames.itch.io', ['https://img.itch.zone']],
   ['https://www.cho-kaguyahime.com', ['https://www.cho-kaguyahime.com']],
   ['https://manosaba.com', ['https://storage.googleapis.com']],
+  ['https://xn--pssy23gqgbz2d718b.com', ['https://img.xn--pssy23gqgbz2d718b.com']],
 ]);
 
 const publisherReleaseCovers=new Map([
