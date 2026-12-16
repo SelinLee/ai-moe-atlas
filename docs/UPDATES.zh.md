@@ -36,6 +36,8 @@ SelinLee 基于社区已有角色形象，用 AI 制作三视图、参考图、�
 
 ### 🎨 角色图鉴
 
+Qoder 娘的角色页接入 13 张固定版作者原图，按奇幻、科技和补充设定浏览。两张三视图为 3000 × 1950，可从作者原页打开。 [Qoder 娘原图](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-qoder-cloud-messenger/)
+
 复核甶丶的 HappyWan、Mercury、MiniCPM、南北阁、Amazon Ergo。每个角色对照固定版设定和条款，逐件核对奇幻版立绘、Q 版、圆头像和三视图，共 20 张。角色页注明品牌元素，原图从作者页打开。 [逐件核验](../content/research/2026-12-16/fuh-five-families-fantasy-artwork-review.json)
 
 GitHub Copilot 旧吉祥物的角色页补上 2023 年设计大会文章和现行退役说明。大会文章记录了 Copilot 在 Octocat Universe 的登场，并附与 Mona 互动的历史插图。 [旧吉祥物](https://selinlee.github.io/ai-moe-atlas/zh/characters/github-copilot-retired-mascot/)
@@ -392,6 +394,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 
 ### 🎬 动画与视频二创
 
+定向复查《君にふれて》《肥鱼之旅》OP、肥鱼摇表情包完整版和《忘れてやらない》四条待核作品。官方接口均未返回投稿数据，继续跟踪原投稿编号。 [待核记录](../content/research/2026-12-16/bilibili-cumulative-likes-december-16-pending-selective.json)
+
 复查 GNwork 团队的鲸鱼娘模型演示及模型、动作绑定署名。12 月 16 日的官方累计点赞为 15,166。 [点赞快照](../content/research/2026-12-16/bilibili-cumulative-likes-december-16-model-demonstration.json)
 
 12 月 16 日复查 50 条到期作品，更新 47 条累计点赞。3 条未取得新数据，保留上次有效记录。另有 18 条未入榜候选待核。同时核对两条修改过期数的投稿及其原封面。 [榜单快照](../content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json)
@@ -745,6 +749,8 @@ Hermes 桌宠插件、macOS 精灵帧版等新增项目附固定版说明。
 <a id="sources"></a>
 
 ### 📚 作者作品与出处
+
+收录甶丶的 Gemini 十三形态合照与 13 张单人立绘，并把三张衍生立绘连回 ZipZipPipe 对应的 Argon、Carbon、Hydrogen。GLM 三形态对照补齐四张单人立绘，含未列入合照的经典旗舰版。 [Gemini 十三形态](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-gemini-thirteen-forms-comparison) · [GLM 对照与四张立绘](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-glm-three-forms-comparison)
 
 Gemini Pro 校园制服的两次投稿已核对为同一张 PNG。保留一个条目并附两次投稿及蓝色大肥鱼的收录页。 [Qinv · Gemini Pro](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#qinv-gemini-school-uniform-source) · [校验记录](../content/research/2026-12-15/qinv-school-uniform-submission-dedup.json)
 

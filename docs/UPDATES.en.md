@@ -36,6 +36,8 @@ SelinLee used AI to make turnarounds, character sheets, doodle avatars and emote
 
 ### 🎨 Character atlas
 
+Qoder’s character page links all 13 pinned creator files, grouped by fantasy, tech and design notes. The creator’s source has both 3000 × 1950 turnarounds. [Qoder originals](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-qoder-cloud-messenger/)
+
 Reviewed 20 fantasy originals by 甶丶 across HappyWan, Mercury, MiniCPM, Nanbeige and Amazon Ergo. Each character’s portrait, chibi, round avatar and turnaround was checked against the pinned design notes and terms. The character pages identify the brand elements and link to the creator’s files. [Artwork review](../content/research/2026-12-16/fuh-five-families-fantasy-artwork-review.json)
 
 The retired GitHub Copilot mascot entry now links to the 2023 Design Conference report and the current retirement notice. The conference report describes Copilot’s arrival in the Octocat Universe and depicts its interactions with Mona. [Retired mascot](https://selinlee.github.io/ai-moe-atlas/en/characters/github-copilot-retired-mascot/)
@@ -392,6 +394,8 @@ Six Gemini side stories by 萤火之森QWQ have been verified, including the cre
 
 ### 🎬 Animation & fan videos
 
+Rechecked four pending submissions, including the “Kimi ni Furete” opening, the Big Fish Journey opening, the full Big Fish dance, and “Wasurete Yaranai.” The official endpoint returned no submission data for any of the four BV IDs. [Pending snapshot](../content/research/2026-12-16/bilibili-cumulative-likes-december-16-pending-selective.json)
+
 Rechecked the GNwork Whale Girl demo and its modeling and animation-rigging credits. Bilibili recorded 15,166 cumulative likes on December 16. [Like snapshot](../content/research/2026-12-16/bilibili-cumulative-likes-december-16-model-demonstration.json)
 
 On December 16, 50 due uploads were checked and 47 cumulative like counts were refreshed. The last verified counts remain on 3 uploads whose latest data was unavailable. There are 18 unranked candidates awaiting verification. The episode number and original cover were rechecked for two retitled uploads. [Like snapshot](../content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json)
@@ -745,6 +749,8 @@ The LFS hashes for all 106 Whale Girl animations in the pinned seven-character p
 <a id="sources"></a>
 
 ### 📚 Creator works & sources
+
+Added 甶丶’s Gemini lineup and all 13 individual portraits. The Argon, Carbon and Hydrogen derivatives link back to ZipZipPipe’s respective designs. The GLM comparison now links all four individual portraits, including the classic flagship design outside the lineup. [Gemini lineup](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-gemini-thirteen-forms-comparison) · [GLM comparison and portraits](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-glm-three-forms-comparison)
 
 The two Gemini Pro school uniform submissions contain an identical PNG. A single catalog entry links both submissions and the Blue Fat Fish archive entry. [Qinv · Gemini Pro](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#qinv-gemini-school-uniform-source) · [Verification](../content/research/2026-12-15/qinv-school-uniform-submission-dedup.json)
 

@@ -10,6 +10,7 @@ import mercuryFiles from '../../content/research/2026-12-15/fuh-mercury-original
 import minicpmFiles from '../../content/research/2026-12-15/fuh-minicpm-original.json';
 import nanbeigeFiles from '../../content/research/2026-12-15/fuh-nanbeige-original.json';
 import ergoFiles from '../../content/research/2026-12-15/fuh-amazon-ergo-original.json';
+import qoderFiles from '../../content/research/2026-12-15/fuzhu-qoder-character-design-complete-artwork.json';
 
 export const creatorGalleries = new Map([
   ['fuh-mai-dual-forms', creatorGallery('mai', maiPost, maiFiles)],
@@ -20,4 +21,5 @@ export const creatorGalleries = new Map([
   ['fuh-minicpm-stargazer', pinnedCreatorGallery('minicpm', minicpmFiles)],
   ['fuh-nanbeige-ink-architect', pinnedCreatorGallery('nanbeige', nanbeigeFiles)],
   ['fuh-amazon-ergo-rail-conductor', pinnedCreatorGallery('ergo', ergoFiles)],
+  ['fuh-qoder-cloud-messenger', pinnedCreatorGallery('qoder', qoderFiles)],
 ]);

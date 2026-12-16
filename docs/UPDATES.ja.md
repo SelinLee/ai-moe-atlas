@@ -36,6 +36,8 @@ SelinLee がコミュニティのキャラクターを基に、AI で三面図�
 
 ### 🎨 キャラクター図鑑
 
+Qoder 娘のキャラクターページに、作者の固定版原画13点を追加。幻想版、科技版、補足設定ごとに表示し、3000 × 1950の三面図2点も作者のページで確認できます。 [Qoder 娘の原画](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-qoder-cloud-messenger/)
+
 甶丶による HappyWan、Mercury、MiniCPM、南北閣、Amazon Ergo の幻想版原画20点を確認。各キャラクターの立ち絵、ちびキャラ、丸型アイコン、三面図を固定版の設定・利用条件と照合しました。キャラクターページでは製品マークの箇所を説明し、作者の原画にリンクしています。 [画像ごとの確認記録](../content/research/2026-12-16/fuh-five-families-fantasy-artwork-review.json)
 
 GitHub Copilot の旧マスコットに、2023年のデザインカンファレンス記事と現行ガイドの廃止告知を追加しました。カンファレンス記事では Octocat Universe への登場と、Mona とのやり取りを描いた挿絵を確認できます。 [旧マスコット](https://selinlee.github.io/ai-moe-atlas/ja/characters/github-copilot-retired-mascot/)
@@ -392,6 +394,8 @@ Workfine の制作回顧、カワムラ と Ali の AI 4コマなど、作者の
 
 ### 🎬 アニメ・動画二次創作
 
+「君にふれて」のOP、「肥魚の旅」のOP、肥魚ダンスの完全版、「忘れてやらない」の計4件を再確認。いずれも公式APIから投稿データが返らず、BV番号で引き続き追跡します。 [確認待ちの記録](../content/research/2026-12-16/bilibili-cumulative-likes-december-16-pending-selective.json)
+
 GNwork のクジラ娘モデルのデモを再確認し、モデル制作とモーション設定のクレジットを確認。12月16日の公式累計いいね数は15,166でした。 [いいね数の記録](../content/research/2026-12-16/bilibili-cumulative-likes-december-16-model-demonstration.json)
 
 12月16日に再確認対象50本を調べ、47本の累計いいね数を更新。最新データが得られなかった3本は前回の確認値を掲載しています。未ランクの候補18本も確認待ちです。 タイトル内の話数が変わった2本は原投稿カバーも確認しました。 [いいね数の記録](../content/research/2026-12-16/bilibili-cumulative-likes-december-16-tiered.json)
@@ -745,6 +749,8 @@ Hermes ペットと macOS スプライト版などを固定版の資料ととも
 <a id="sources"></a>
 
 ### 📚 作者の作品と出典
+
+甶丶による Gemini の集合絵と単体の立ち絵13点を収録。Argon、Carbon、Hydrogen の派生版は ZipZipPipe の各原案と相互に参照できます。GLM の比較図には、集合絵に含まれないクラシック旗艦版を含む単体の立ち絵4点を追加しました。 [Gemini の13形態](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-gemini-thirteen-forms-comparison) · [GLM の比較図と立ち絵](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-glm-three-forms-comparison)
 
 Gemini Pro の制服を投稿した2件の PNG が一致。1つの項目に両方の投稿と藍色大肥魚の掲載先を案内。 [Qinv · Gemini Pro](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#qinv-gemini-school-uniform-source) · [確認記録](../content/research/2026-12-15/qinv-school-uniform-submission-dedup.json)
 
