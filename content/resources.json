@@ -86050,6 +86050,11 @@
           "role": "historical-production-notes",
           "title": "GitHub Blog · Copilot CLI ASCII animation",
           "url": "https://blog.github.com/engineering/from-pixels-to-characters-the-engineering-behind-github-copilot-clis-animated-ascii-banner/"
+        },
+        {
+          "role": "historical-character-publication",
+          "title": "GitHub Blog · 2023 Design Conference",
+          "url": "https://blog.github.com/engineering/user-experience/exploring-developer-happiness-inclusion-and-productivity-at-githubs-design-conference/"
         }
       ],
       "usage": "source-only",
@@ -86058,16 +86063,16 @@
       "publicationDate": null,
       "publicationDateBasis": "unknown",
       "evidence": {
-        "path": "content/research/2026-11-27/github-copilot-retired-mascot-original.json",
-        "sha256": "09b4788080cad36a6bbb2459dca9558901839476c43bff6de3d4302ec561d2d2",
-        "kind": "browser-metadata-extract"
+        "path": "content/research/2026-12-16/github-copilot-retired-mascot-publication-history.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "7625b269c2973f3dca19a4534ac9baf6dbaf64ce13a778c2c247fb944157dc29"
       },
       "verification": {
         "result": "metadata-verified",
         "method": "isolated-headless-google-chrome",
-        "attemptedAt": "2026-11-27T10:02:58.224Z",
         "httpStatus": 200,
-        "scope": "The current GitHub Brand Toolkit explicitly identifies and depicts the retired Copilot mascot and directs readers to use approved current assets. The served historic image was hashed and is retained only as private source evidence."
+        "attemptedAt": "2026-12-16T04:03:09.886Z",
+        "scope": "Review records the official design conference article and the current retirement notice as source links."
       }
     },
     {
@@ -94063,6 +94068,16 @@
           "role": "credited-upstream",
           "title": "PC2005-cloud · dsh-pet / WebM",
           "url": "https://github.com/PC2005-cloud/dsh-pet/tree/549fff2ea33c2acfb16612c76912c6137da4a758/dsh-pet/assets/webm"
+        },
+        {
+          "role": "project-settings-screenshot",
+          "title": "QCYTSN · DSH 大肥鱼 Settings",
+          "url": "https://github.com/QCYTSN/dsh-dafeiyu/blob/084323845ab82b68d5388d5c638bec09d8544a8a/docs/images/dsh-bigfish-settings.png"
+        },
+        {
+          "role": "atlas-source-review",
+          "title": "AI Moe Atlas · Screenshot provenance",
+          "url": "https://github.com/SelinLee/ai-moe-atlas/blob/main/content/research/2026-12-16/qcytsn-dsh-dafeiyu-settings-screenshot.json"
         }
       ],
       "usage": "source-only",
@@ -217177,9 +217192,9 @@
         "ja": "作者公開の幻想版とテクノロジー版。大・中・小の立ち絵、三面図、ちびキャラ、アイコン、共通の補足設定画を合わせた原画像13点と、Qoder 娘と共演する PV にリンク。"
       },
       "rights": {
-        "zh": "甶丶将这套原创同人设计按 CC BY-NC-SA 4.0 发布。改编须署名、非商业使用并按相同许可共享。作者设定页和原图链接已固定到同一提交。",
-        "en": "甶丶 publishes these original fan designs under CC BY-NC-SA 4.0. Adaptations require attribution, noncommercial use and sharing under the same license. The setting page and source files are pinned to one commit.",
-        "ja": "甶丶 はこのオリジナル二次創作デザインを CC BY-NC-SA 4.0 で公開。翻案にはクレジット、非商用利用、同じ条件での共有が必要。設定ページと原画像は同じコミットに固定。"
+        "zh": "已核对四张奇幻版原件和作者条款。代表图中HappyWan 星芒在灯笼上，旧通义万相星标在发饰上。产品标志的使用条件另计，图鉴提供作者原件入口。",
+        "en": "Four fantasy originals were checked against the creator’s terms. The artwork shows the HappyWan star on the lantern and the earlier Wan star in the hair ornament. The marks have separate terms. The atlas links to the creator’s files.",
+        "ja": "幻想版の原画4点を作者の条件と照合。代表画像には灯籠に HappyWan の星形、髪飾りに旧通義万相の星形があります。製品マークの条件は別途適用されます。図鑑は作者の原画にリンクします。"
       },
       "usage": "source-only",
       "downloadable": false,
@@ -217288,6 +217303,11 @@
           "role": "atlas-character",
           "title": "HappyWan 娘 · 走马灯幻戏师",
           "url": "https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-happywan-shadow-lantern/"
+        },
+        {
+          "role": "atlas-source-review",
+          "title": "AI Moe Atlas · Fantasy artwork and marks",
+          "url": "https://github.com/SelinLee/ai-moe-atlas/blob/main/content/research/2026-12-16/fuh-happywan-shadow-lantern-brand-artwork-review.json"
         }
       ]
     },
@@ -221932,9 +221952,9 @@
         "ja": "甶丶が Inception Mercury を液銀の騎手と未来のレーサーに擬人化。各版に大・中・小の立ち絵、三面図、ちびキャラ、アイコンがあり、共通の補足設定画を含む原画像13点を案内。"
       },
       "rights": {
-        "zh": "作者将角色图以 CC BY-NC-SA 4.0 发布。涉及 Inception 棋盘格球图案的权利另行核对，本条提供作者文件链接。",
-        "en": "The artist releases the character art under CC BY-NC-SA 4.0. The Inception checkerboard sphere has separate rights to verify. This record links to the artist’s files.",
-        "ja": "作者はキャラクター画像を CC BY-NC-SA 4.0 で公開。Inception の市松球体の利用条件は別途確認し、作者の画像へリンクします。"
+        "zh": "已核对四张奇幻版原件和作者条款。代表图中棋盘格球出现在帽饰和轨道环上。产品标志的使用条件另计，图鉴提供作者原件入口。",
+        "en": "Four fantasy originals were checked against the creator’s terms. The artwork shows the checkered sphere on the hat and orbital ring. The marks have separate terms. The atlas links to the creator’s files.",
+        "ja": "幻想版の原画4点を作者の条件と照合。代表画像には帽子の飾りと軌道輪に市松模様の球があります。製品マークの条件は別途適用されます。図鑑は作者の原画にリンクします。"
       },
       "evidence": {
         "path": "content/research/2026-12-15/fuh-mercury-original-complete-artwork.json",
@@ -222043,6 +222063,11 @@
           "role": "atlas-character",
           "title": "Mercury 娘 · 液银竞速",
           "url": "https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-mercury-silver-racer/"
+        },
+        {
+          "role": "atlas-source-review",
+          "title": "AI Moe Atlas · Fantasy artwork and marks",
+          "url": "https://github.com/SelinLee/ai-moe-atlas/blob/main/content/research/2026-12-16/fuh-mercury-silver-racer-brand-artwork-review.json"
         }
       ]
     },
@@ -223462,9 +223487,9 @@
         "ja": "甶丶が MiniCPM を、星を観る剣仙と冬の守り手の二つの姿にデザイン。どちらも星の軌道の髪飾りと濃紺の星空模様を取り入れています。作者原画像13点へのリンクを収録。"
       },
       "rights": {
-        "zh": "甶丶按 CC BY-NC-SA 4.0 发布同人设定图。MiniCPM 与 OpenBMB的使用条件需另行核对。此条链接至作者的固定版本。",
-        "en": "甶丶 publishes the fan artwork under CC BY-NC-SA 4.0. Check the terms for MiniCPM and OpenBMB separately. This entry links to the artist’s pinned release.",
-        "ja": "甶丶は二次創作の設定画を CC BY-NC-SA 4.0 で公開しています。MiniCPM と OpenBMBの利用条件は別途確認してください。作者の固定版にリンクします。"
+        "zh": "已核对四张奇幻版原件和作者条款。代表图中围巾带 OpenBMB 砖形标，手持道具带 MiniCPM 星芒。产品标志的使用条件另计，图鉴提供作者原件入口。",
+        "en": "Four fantasy originals were checked against the creator’s terms. The artwork shows the OpenBMB brick emblem on the scarf and the MiniCPM star motif on the prop. The marks have separate terms. The atlas links to the creator’s files.",
+        "ja": "幻想版の原画4点を作者の条件と照合。代表画像にはマフラーに OpenBMB のレンガ形、手持ちの小道具に MiniCPM の星形があります。製品マークの条件は別途適用されます。図鑑は作者の原画にリンクします。"
       },
       "usage": "source-only",
       "downloadable": false,
@@ -223573,6 +223598,11 @@
           "role": "atlas-character",
           "title": "MiniCPM 娘 · 观星守望者",
           "url": "https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-minicpm-stargazer/"
+        },
+        {
+          "role": "atlas-source-review",
+          "title": "AI Moe Atlas · Fantasy artwork and marks",
+          "url": "https://github.com/SelinLee/ai-moe-atlas/blob/main/content/research/2026-12-16/fuh-minicpm-stargazer-brand-artwork-review.json"
         }
       ]
     },
@@ -223592,9 +223622,9 @@
         "ja": "甶丶が Nanbeige を、筆を持つ霊牛と未来建築のアーキテクトの二つの姿にデザイン。白髪、墨玉色の角、五本柱の楼閣模様が両形態を結びます。作者原画像13点へのリンクを収録。"
       },
       "rights": {
-        "zh": "甶丶按 CC BY-NC-SA 4.0 发布同人设定图。南北阁五柱标的使用条件需另行核对。此条链接至作者的固定版本。",
-        "en": "甶丶 publishes the fan artwork under CC BY-NC-SA 4.0. Check the terms for Nanbeige’s five-pillar mark separately. This entry links to the artist’s pinned release.",
-        "ja": "甶丶は二次創作の設定画を CC BY-NC-SA 4.0 で公開しています。南北閣の五本柱のマークの利用条件は別途確認してください。作者の固定版にリンクします。"
+        "zh": "已核对四张奇幻版原件和作者条款。代表图中腰扣带南北阁五柱标，圆头像也单独绘出该标志。产品标志的使用条件另计，图鉴提供作者原件入口。",
+        "en": "Four fantasy originals were checked against the creator’s terms. The artwork shows the Nanbeige five-column emblem on the belt buckle and in the round avatar. The marks have separate terms. The atlas links to the creator’s files.",
+        "ja": "幻想版の原画4点を作者の条件と照合。代表画像には帯留めと丸型アイコンに南北閣の五柱マークがあります。製品マークの条件は別途適用されます。図鑑は作者の原画にリンクします。"
       },
       "usage": "source-only",
       "downloadable": false,
@@ -223703,6 +223733,11 @@
           "role": "atlas-character",
           "title": "南北阁娘 · 执笔灵牛与双环架构师",
           "url": "https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-nanbeige-ink-architect/"
+        },
+        {
+          "role": "atlas-source-review",
+          "title": "AI Moe Atlas · Fantasy artwork and marks",
+          "url": "https://github.com/SelinLee/ai-moe-atlas/blob/main/content/research/2026-12-16/fuh-nanbeige-ink-architect-brand-artwork-review.json"
         }
       ]
     },
@@ -223862,9 +223897,9 @@
         "ja": "甶丶が Amazon Ergo を、蒸気機関車の車掌と磁気浮上鉄道の運行指令員にデザイン。暖かなオレンジ色の星形、トランク、列車が両形態を結びます。作者原画像13点へのリンクを収録。"
       },
       "rights": {
-        "zh": "甶丶按 CC BY-NC-SA 4.0 发布同人设定图。Amazon 与 Ergo 图案的使用条件需另行核对。此条链接至作者的固定版本。",
-        "en": "甶丶 publishes the fan artwork under CC BY-NC-SA 4.0. Check the terms for Amazon and Ergo marks separately. This entry links to the artist’s pinned release.",
-        "ja": "甶丶は二次創作の設定画を CC BY-NC-SA 4.0 で公開しています。Amazon と Ergo のマークの利用条件は別途確認してください。作者の固定版にリンクします。"
+        "zh": "已核对四张奇幻版原件和作者条款。代表图中帽徽和货箱上有 Amazon 笑箭，帽徽另有 Ergo 星形图案。产品标志的使用条件另计，图鉴提供作者原件入口。",
+        "en": "Four fantasy originals were checked against the creator’s terms. The artwork shows the Amazon smile on the hat badge and crate, and the Ergo star on the badge. The marks have separate terms. The atlas links to the creator’s files.",
+        "ja": "幻想版の原画4点を作者の条件と照合。代表画像には帽章と貨物箱に Amazon のスマイル、帽章に Ergo の星形があります。製品マークの条件は別途適用されます。図鑑は作者の原画にリンクします。"
       },
       "usage": "source-only",
       "downloadable": false,
@@ -223973,6 +224008,11 @@
           "role": "atlas-character",
           "title": "Amazon Ergo 娘 · 双时代列车长",
           "url": "https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-amazon-ergo-rail-conductor/"
+        },
+        {
+          "role": "atlas-source-review",
+          "title": "AI Moe Atlas · Fantasy artwork and marks",
+          "url": "https://github.com/SelinLee/ai-moe-atlas/blob/main/content/research/2026-12-16/fuh-amazon-ergo-rail-conductor-brand-artwork-review.json"
         }
       ]
     },
@@ -228013,6 +228053,62 @@
           "role": "upstream-credits-demonstration",
           "title": "GNwork · Maks & Ykisan",
           "url": "https://www.bilibili.com/video/BV1rzgW6FEnN/"
+        }
+      ]
+    },
+    {
+      "id": "cyanfish-x-dsh-live2d-pets",
+      "category": "interactive",
+      "publisher": "cyanfish-x",
+      "url": "https://github.com/cyanfish-x/dsh-live2d-pets/blob/6af6f021354afbf30394e363f23caafc800f2b28/README.md",
+      "sourceTitle": "dsh-live2d-pets",
+      "title": {
+        "zh": "DSH Live2D Pets · 任务状态桌宠",
+        "en": "DSH Live2D Pets · Agent status companion",
+        "ja": "DSH Live2D Pets · タスク状態を表示するデスクトップペット"
+      },
+      "summary": {
+        "zh": "DeepSeek Harness 的 Live2D 桌宠插件，按思考、完成、报错等状态切换动作。支持五款官方示例模型和自定义模型，默认使用 Hiyori。",
+        "en": "A DeepSeek Harness plugin that animates a Live2D companion as the agent thinks, completes a task, or encounters an error. It supports five official sample models and custom models. Hiyori is the default.",
+        "ja": "DeepSeek Harness 用の Live2D ペット。思考中、完了、エラーなどに応じて動作が切り替わります。公式サンプル5点と追加モデルに対応し、初期設定は Hiyori です。"
+      },
+      "rights": {
+        "zh": "作者在说明中将插件代码标为 MIT，示例模型适用 Live2D 自身条款。鲸鱼娘项目图与设置截图提供作者固定版入口，图像的复用条件待核。",
+        "en": "The README identifies the plugin code as MIT. The sample models follow Live2D’s terms. The atlas links the pinned whale-maid project artwork and settings screenshot. Image reuse terms are unconfirmed.",
+        "ja": "作者の説明ではプラグインのコードは MIT、サンプルモデルには Live2D の条件が適用されます。クジラメイドのプロジェクト画像と設定画面は作者の固定版にリンクし、画像の再利用条件は未確認です。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-16",
+      "publicationDate": null,
+      "publicationDateBasis": "unknown",
+      "evidence": {
+        "path": "content/research/2026-12-16/cyanfish-x-dsh-live2d-pets.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "6b43823c013b9e3cfacc199714a5eefad4028d952158c83345043b0fa482d0ed"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-16T04:04:37.206Z",
+        "scope": "Pinned READMEs, project artwork and settings screenshot matched the Git objects and SHA-256. Preset model and code statements are from the pinned README."
+      },
+      "relations": [
+        {
+          "role": "project-documentation",
+          "title": "dsh-live2d-pets · English README",
+          "url": "https://github.com/cyanfish-x/dsh-live2d-pets/blob/6af6f021354afbf30394e363f23caafc800f2b28/README.en.md"
+        },
+        {
+          "role": "project-settings-screenshot",
+          "title": "dsh-live2d-pets · Settings screenshot",
+          "url": "https://github.com/cyanfish-x/dsh-live2d-pets/blob/6af6f021354afbf30394e363f23caafc800f2b28/docs/media/settings-pet-config.png"
+        },
+        {
+          "role": "model-usage-terms",
+          "title": "Live2D · Sample model terms",
+          "url": "https://www.live2d.com/eula/live2d-sample-model-terms_cn.html"
         }
       ]
     }

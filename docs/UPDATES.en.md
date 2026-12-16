@@ -36,6 +36,10 @@ SelinLee used AI to make turnarounds, character sheets, doodle avatars and emote
 
 ### 🎨 Character atlas
 
+Reviewed 20 fantasy originals by 甶丶 across HappyWan, Mercury, MiniCPM, Nanbeige and Amazon Ergo. Each character’s portrait, chibi, round avatar and turnaround was checked against the pinned design notes and terms. The character pages identify the brand elements and link to the creator’s files. [Artwork review](../content/research/2026-12-16/fuh-five-families-fantasy-artwork-review.json)
+
+The retired GitHub Copilot mascot entry now links to the 2023 Design Conference report and the current retirement notice. The conference report describes Copilot’s arrival in the Octocat Universe and depicts its interactions with Mona. [Retired mascot](https://selinlee.github.io/ai-moe-atlas/en/characters/github-copilot-retired-mascot/)
+
 Coco’s character page now previews the terminal portrait, front-and-back design sheet and eight expressions. The three original PNGs match the pinned archive. Submissions #120 and #130 record Ninon’s credit, CC BY-NC 4.0, GPT generation and a friend’s hairclip retouch. [Coco](https://selinlee.github.io/ai-moe-atlas/en/characters/ninon-coco/) · [Artwork review](../content/research/2026-12-15/ninon-coco-artwork-review.json)
 
 Five character pages now open all 13 of 甶丶’s originals for each design. Browse fantasy and tech portraits, turnarounds, chibi art, avatars and design notes. Art with product marks is available at the artist’s original source. [HappyWan](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-happywan-shadow-lantern/) · [Mercury](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-mercury-silver-racer/) · [MiniCPM](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-minicpm-stargazer/) · [Nanbeige](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-nanbeige-ink-architect/) · [Amazon Ergo](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-amazon-ergo-rail-conductor/) · [Pinned gallery evidence](../content/research/2026-12-15/fuh-six-families-creator-coverage-review.json)
@@ -541,6 +545,8 @@ Two serials expanded · [冬冰 · AI Relay Station Apartment (23 episodes)](htt
 <a id="desktop-pets"></a>
 
 ### 🐾 Pets & interactive projects
+
+Added cyanfish-x’s DSH Live2D Pets with its project artwork, settings screenshot and Live2D sample model terms. Its default model is Hiyori. The existing QCYTSN BigFish entry now links to the publisher’s plugin settings screenshot. [DSH Live2D Pets](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#cyanfish-x-dsh-live2d-pets) · [QCYTSN BigFish](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#qcytsn-dsh-dafeiyu)
 
 CrossPet now links to the pinned artwork for DeepSeek’s Claude hoodie, GPT’s dragon onesie and Gemini’s magician costume, with project and upstream credits. The OpenCode Mascot entry links to the creator’s work demo of its ASCII terminal companions. [CrossPet costumes](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#crosspet) · [Three verified originals](../content/research/2026-12-15/crosspet-three-pinned-costume-portraits.json) · [OpenCode Mascot demo](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#mangxy-opencode-mascot)
 

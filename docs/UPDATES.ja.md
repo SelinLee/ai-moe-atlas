@@ -36,6 +36,10 @@ SelinLee がコミュニティのキャラクターを基に、AI で三面図�
 
 ### 🎨 キャラクター図鑑
 
+甶丶による HappyWan、Mercury、MiniCPM、南北閣、Amazon Ergo の幻想版原画20点を確認。各キャラクターの立ち絵、ちびキャラ、丸型アイコン、三面図を固定版の設定・利用条件と照合しました。キャラクターページでは製品マークの箇所を説明し、作者の原画にリンクしています。 [画像ごとの確認記録](../content/research/2026-12-16/fuh-five-families-fantasy-artwork-review.json)
+
+GitHub Copilot の旧マスコットに、2023年のデザインカンファレンス記事と現行ガイドの廃止告知を追加しました。カンファレンス記事では Octocat Universe への登場と、Mona とのやり取りを描いた挿絵を確認できます。 [旧マスコット](https://selinlee.github.io/ai-moe-atlas/ja/characters/github-copilot-retired-mascot/)
+
 ココのキャラクターページに端末の立ち絵、正面・背面の設定表、表情8種を追加。元の PNG 3点を閲覧・ダウンロードできます。投稿 #120・#130 と固定版を照合し、Ninon のクレジット、CC BY-NC 4.0、GPT 生成と友人によるヘアクリップ修正の記録を保持。 [ココ](https://selinlee.github.io/ai-moe-atlas/ja/characters/ninon-coco/) · [画像ごとの確認記録](../content/research/2026-12-15/ninon-coco-artwork-review.json)
 
 甶丶のキャラクター5件に原画各13点へのリンクを追加。幻想版・科技版の立ち絵、三面図、ちびキャラ、アイコン、補足設定を確認できます。製品マークのある画像は作者の公開元を参照。 [HappyWan](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-happywan-shadow-lantern/) · [Mercury](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-mercury-silver-racer/) · [MiniCPM](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-minicpm-stargazer/) · [南北閣](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-nanbeige-ink-architect/) · [Amazon Ergo](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-amazon-ergo-rail-conductor/) · [固定版の図集の記録](../content/research/2026-12-15/fuh-six-families-creator-coverage-review.json)
@@ -541,6 +545,8 @@ Claude の短編やインタラクティブ動画、カバーを含む27件を�
 <a id="desktop-pets"></a>
 
 ### 🐾 ペット・インタラクティブ作品
+
+cyanfish-x の DSH Live2D Pets を収録。プロジェクト画像、設定画面、Live2D サンプルの利用条件にリンクしています。初期モデルは Hiyori です。既存の QCYTSN のクジラペットにも作者の設定画面を追加しました。 [DSH Live2D Pets](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#cyanfish-x-dsh-live2d-pets) · [QCYTSN のクジラペット](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#qcytsn-dsh-dafeiyu)
 
 CrossPet に Claude のパーカー姿の大肥魚、竜の着ぐるみの GPT、マジシャン風 Gemini の固定版立ち絵を追加。プロジェクトと原案のクレジットを保持。OpenCode Mascot の ASCII 端末コンパニオンと作者のデモも収録。 [CrossPet の衣装3種](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#crosspet) · [原画3点の確認記録](../content/research/2026-12-15/crosspet-three-pinned-costume-portraits.json) · [OpenCode Mascot のデモ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#mangxy-opencode-mascot)
 

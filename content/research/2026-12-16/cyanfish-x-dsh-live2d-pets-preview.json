@@ -1,0 +1,41 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "publication": "https://github.com/cyanfish-x/dsh-live2d-pets/blob/6af6f021354afbf30394e363f23caafc800f2b28/README.md",
+  "earlierEvidence": {
+    "path": "content/research/2026-12-16/cyanfish-x-dsh-live2d-pets.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "6b43823c013b9e3cfacc199714a5eefad4028d952158c83345043b0fa482d0ed"
+  },
+  "document": {
+    "path": "README.md",
+    "commit": "6af6f021354afbf30394e363f23caafc800f2b28",
+    "url": "https://github.com/cyanfish-x/dsh-live2d-pets/blob/6af6f021354afbf30394e363f23caafc800f2b28/README.md",
+    "rawUrl": "https://raw.githubusercontent.com/cyanfish-x/dsh-live2d-pets/6af6f021354afbf30394e363f23caafc800f2b28/README.md",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-16T04:04:37.206Z",
+    "bytes": 7419,
+    "gitBlobSha": "6c359c2d96e56303e07f96d3d414e96cafbaef07",
+    "sourceSha256": "b5c8152752501c4769ab70d6cfc2adbfe8dcfe24b78de09c495036de6d06fb53",
+    "sha256": "b5c8152752501c4769ab70d6cfc2adbfe8dcfe24b78de09c495036de6d06fb53"
+  },
+  "declaration": {
+    "line": 14,
+    "text": "<img src=\"docs/media/hero.jpg\" alt=\"dsh-live2d-pets 主视觉\" width=\"920\" />"
+  },
+  "files": [
+    {
+      "path": "docs/media/hero.jpg",
+      "commit": "6af6f021354afbf30394e363f23caafc800f2b28",
+      "url": "https://github.com/cyanfish-x/dsh-live2d-pets/blob/6af6f021354afbf30394e363f23caafc800f2b28/docs/media/hero.jpg",
+      "rawUrl": "https://raw.githubusercontent.com/cyanfish-x/dsh-live2d-pets/6af6f021354afbf30394e363f23caafc800f2b28/docs/media/hero.jpg",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-16T04:04:37.577Z",
+      "bytes": 168537,
+      "gitBlobSha": "c1ca46b38302bcecc85bcc31dc7c9f80ab0e69b7",
+      "sourceSha256": "20e5f189241026075c5f78192380e9c998deeb4eccce53b69abcba32bbbb8bc6",
+      "width": 1280,
+      "height": 720,
+      "format": "jpeg"
+    }
+  ]
+}

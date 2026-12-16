@@ -1,0 +1,85 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "repository": "cyanfish-x/dsh-live2d-pets",
+  "commit": "6af6f021354afbf30394e363f23caafc800f2b28",
+  "files": [
+    {
+      "path": "README.md",
+      "commit": "6af6f021354afbf30394e363f23caafc800f2b28",
+      "url": "https://github.com/cyanfish-x/dsh-live2d-pets/blob/6af6f021354afbf30394e363f23caafc800f2b28/README.md",
+      "rawUrl": "https://raw.githubusercontent.com/cyanfish-x/dsh-live2d-pets/6af6f021354afbf30394e363f23caafc800f2b28/README.md",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-16T04:04:37.206Z",
+      "bytes": 7419,
+      "gitBlobSha": "6c359c2d96e56303e07f96d3d414e96cafbaef07",
+      "sourceSha256": "b5c8152752501c4769ab70d6cfc2adbfe8dcfe24b78de09c495036de6d06fb53"
+    },
+    {
+      "path": "README.en.md",
+      "commit": "6af6f021354afbf30394e363f23caafc800f2b28",
+      "url": "https://github.com/cyanfish-x/dsh-live2d-pets/blob/6af6f021354afbf30394e363f23caafc800f2b28/README.en.md",
+      "rawUrl": "https://raw.githubusercontent.com/cyanfish-x/dsh-live2d-pets/6af6f021354afbf30394e363f23caafc800f2b28/README.en.md",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-16T04:04:37.325Z",
+      "bytes": 6914,
+      "gitBlobSha": "81847d536ca1244f1ae9c08bc622367058b4dba0",
+      "sourceSha256": "73c2e9a2baf652b7b25b3af416462f81e64cea7b41f1fb6ae55827a31384f5e5"
+    },
+    {
+      "path": "docs/media/hero.jpg",
+      "commit": "6af6f021354afbf30394e363f23caafc800f2b28",
+      "url": "https://github.com/cyanfish-x/dsh-live2d-pets/blob/6af6f021354afbf30394e363f23caafc800f2b28/docs/media/hero.jpg",
+      "rawUrl": "https://raw.githubusercontent.com/cyanfish-x/dsh-live2d-pets/6af6f021354afbf30394e363f23caafc800f2b28/docs/media/hero.jpg",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-16T04:04:37.577Z",
+      "bytes": 168537,
+      "gitBlobSha": "c1ca46b38302bcecc85bcc31dc7c9f80ab0e69b7",
+      "sourceSha256": "20e5f189241026075c5f78192380e9c998deeb4eccce53b69abcba32bbbb8bc6",
+      "width": 1280,
+      "height": 720,
+      "format": "jpeg"
+    },
+    {
+      "path": "docs/media/settings-pet-config.png",
+      "commit": "6af6f021354afbf30394e363f23caafc800f2b28",
+      "url": "https://github.com/cyanfish-x/dsh-live2d-pets/blob/6af6f021354afbf30394e363f23caafc800f2b28/docs/media/settings-pet-config.png",
+      "rawUrl": "https://raw.githubusercontent.com/cyanfish-x/dsh-live2d-pets/6af6f021354afbf30394e363f23caafc800f2b28/docs/media/settings-pet-config.png",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-16T04:04:37.416Z",
+      "bytes": 42554,
+      "gitBlobSha": "37796c0c26d912939455cb8b97e0188e75486942",
+      "sourceSha256": "8cdf729d442647270e60dbfe7112673905b23f425e36e7013b46bd71b7ee28d4",
+      "width": 1024,
+      "height": 492,
+      "format": "jpeg"
+    }
+  ],
+  "url": "https://github.com/cyanfish-x/dsh-live2d-pets/blob/6af6f021354afbf30394e363f23caafc800f2b28/README.md",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-16T04:04:37.206Z",
+  "publisher": "cyanfish-x",
+  "projectTerms": {
+    "code": {
+      "name": "MIT",
+      "declaration": {
+        "line": 117,
+        "text": "- **插件代码**：MIT"
+      }
+    },
+    "models": {
+      "url": "https://www.live2d.com/eula/live2d-sample-model-terms_cn.html",
+      "defaults": [
+        "Hiyori",
+        "Haru",
+        "Mao",
+        "Mark",
+        "Natori"
+      ],
+      "declaration": {
+        "line": 119,
+        "text": "- **内置模型 Hiyori / Haru / Mao / Mark / Natori**：Live2D 官方示例模型，按[示例模型条款](https://www.live2d.com/eula/live2d-sample-model-terms_cn.html)使用（免费商用可，需标注著作权）"
+      }
+    },
+    "cover": "Author’s README artwork featuring a whale-maid; listed preset models are documented separately."
+  }
+}

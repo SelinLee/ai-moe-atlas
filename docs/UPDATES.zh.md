@@ -36,6 +36,10 @@ SelinLee 基于社区已有角色形象，用 AI 制作三视图、参考图、�
 
 ### 🎨 角色图鉴
 
+复核甶丶的 HappyWan、Mercury、MiniCPM、南北阁、Amazon Ergo。每个角色对照固定版设定和条款，逐件核对奇幻版立绘、Q 版、圆头像和三视图，共 20 张。角色页注明品牌元素，原图从作者页打开。 [逐件核验](../content/research/2026-12-16/fuh-five-families-fantasy-artwork-review.json)
+
+GitHub Copilot 旧吉祥物的角色页补上 2023 年设计大会文章和现行退役说明。大会文章记录了 Copilot 在 Octocat Universe 的登场，并附与 Mona 互动的历史插图。 [旧吉祥物](https://selinlee.github.io/ai-moe-atlas/zh/characters/github-copilot-retired-mascot/)
+
 小克 Coco 的角色页加入终端立绘、正背面设定表和八种表情，可预览或下载三张原始 PNG。逐张核对第 120、130 号投稿与固定版档案，保留 Ninon 的署名、CC BY-NC 4.0、GPT 生成和朋友修整发夹的说明。 [小克 Coco](https://selinlee.github.io/ai-moe-atlas/zh/characters/ninon-coco/) · [逐件核验](../content/research/2026-12-15/ninon-coco-artwork-review.json)
 
 甶丶的五个角色页各提供 13 张作者原图入口。可按奇幻、科技版查看各规格立绘、三视图、Q 版、头像及补充设定。带产品标志的图件由作者原页提供。 [HappyWan](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-happywan-shadow-lantern/) · [Mercury](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-mercury-silver-racer/) · [MiniCPM](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-minicpm-stargazer/) · [南北阁](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-nanbeige-ink-architect/) · [Amazon Ergo](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-amazon-ergo-rail-conductor/) · [固定版图集证据](../content/research/2026-12-15/fuh-six-families-creator-coverage-review.json)
@@ -541,6 +545,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 <a id="desktop-pets"></a>
 
 ### 🐾 桌宠与交互项目
+
+收录 cyanfish-x 的 DSH Live2D Pets，附项目主视觉、设置截图和 Live2D 示例模型条款。默认模型为 Hiyori。为已有的 QCYTSN 大肥鱼桌宠补上作者的插件配置截图。 [DSH Live2D Pets](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#cyanfish-x-dsh-live2d-pets) · [QCYTSN 大肥鱼](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#qcytsn-dsh-dafeiyu)
 
 CrossPet 补齐 Claude 卫衣大肥鱼、GPT 龙崽连体服和魔术师 Gemini 的固定版立绘入口，保留项目和原设署名。新增 OpenCode Mascot 的 ASCII 终端伙伴条目，附作者 README 的工作演示。 [CrossPet 三套服装](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#crosspet) · [三张原图核验](../content/research/2026-12-15/crosspet-three-pinned-costume-portraits.json) · [OpenCode Mascot 演示](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#mangxy-opencode-mascot)
 

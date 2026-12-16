@@ -1,0 +1,50 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://github.com/QCYTSN/dsh-dafeiyu/blob/084323845ab82b68d5388d5c638bec09d8544a8a/README.md",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-16T04:04:37.925Z",
+  "earlierEvidence": {
+    "path": "content/research/2026-11-27/qcytsn-dsh-dafeiyu.json",
+    "sha256": "cb210bd314ae82d89c8329389e2c57eefe6e1d8d10e508dd9ad7c212d3f596c6",
+    "kind": "browser-metadata-extract"
+  },
+  "scope": "Publisher’s pinned repository screenshot shows the settings panel and whale-maid. Link to the original project file.",
+  "files": [
+    {
+      "path": "README.md",
+      "commit": "084323845ab82b68d5388d5c638bec09d8544a8a",
+      "url": "https://github.com/QCYTSN/dsh-dafeiyu/blob/084323845ab82b68d5388d5c638bec09d8544a8a/README.md",
+      "rawUrl": "https://raw.githubusercontent.com/QCYTSN/dsh-dafeiyu/084323845ab82b68d5388d5c638bec09d8544a8a/README.md",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-16T04:04:37.235Z",
+      "bytes": 13646,
+      "gitBlobSha": "d836fdd6e0dd1c838877c25708b39980f2b08154",
+      "sourceSha256": "ec2da8b9dd2944040473c5b688b41306b7ebfaf662aff327a02bd34b6df427dc"
+    },
+    {
+      "path": "ASSET_LICENSE.md",
+      "commit": "084323845ab82b68d5388d5c638bec09d8544a8a",
+      "url": "https://github.com/QCYTSN/dsh-dafeiyu/blob/084323845ab82b68d5388d5c638bec09d8544a8a/ASSET_LICENSE.md",
+      "rawUrl": "https://raw.githubusercontent.com/QCYTSN/dsh-dafeiyu/084323845ab82b68d5388d5c638bec09d8544a8a/ASSET_LICENSE.md",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-16T04:04:37.204Z",
+      "bytes": 5214,
+      "gitBlobSha": "1ae240430099fb4b80614c77c0cb9f810db6d565",
+      "sourceSha256": "d7e7fe4c606ec4af247cd8ca231be70b91454607622fb16f6744f80ce2d3d18c"
+    },
+    {
+      "path": "docs/images/dsh-bigfish-settings.png",
+      "commit": "084323845ab82b68d5388d5c638bec09d8544a8a",
+      "url": "https://github.com/QCYTSN/dsh-dafeiyu/blob/084323845ab82b68d5388d5c638bec09d8544a8a/docs/images/dsh-bigfish-settings.png",
+      "rawUrl": "https://raw.githubusercontent.com/QCYTSN/dsh-dafeiyu/084323845ab82b68d5388d5c638bec09d8544a8a/docs/images/dsh-bigfish-settings.png",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-16T04:04:37.925Z",
+      "bytes": 385822,
+      "gitBlobSha": "4b4c88a9d855ed8e97346fd9bd5ea04fca65281f",
+      "sourceSha256": "ee5504d602081be15f6d78909ce483a2402b65846d36f7a2d13800e2b5402cb3",
+      "width": 2203,
+      "height": 1440,
+      "format": "png"
+    }
+  ]
+}
