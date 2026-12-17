@@ -1,0 +1,126 @@
+{
+  "method": "GitHub release metadata, full ranged binary digest and Zstandard decompression",
+  "url": "https://github.com/KayaThyia/DeepSeek-Maid-3D/releases/tag/v1.0",
+  "tag": "v1.0",
+  "publishedAt": "2026-11-27T23:07:34Z",
+  "releaseMetadata": {
+    "url": "https://api.github.com/repos/KayaThyia/DeepSeek-Maid-3D/releases/tags/v1.0",
+    "sha256": "5f4ace400edbc2e2fec04622c1d1ed9040ee6546143c9da7130491ff27ef9670"
+  },
+  "previousEvidence": {
+    "path": "content/research/2026-12-11/kaya-thyia-deepseek-maid-blender-model.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "e90b59cea8864620dbcffc62fb10b9b83db4d9068bb96447e7165a432bceaf09"
+  },
+  "authorReadme": {
+    "url": "https://github.com/KayaThyia/DeepSeek-Maid-3D/blob/e7746dd63f6547dee02a19b0cdf725350bac0ec6/README.md",
+    "rawUrl": "https://raw.githubusercontent.com/KayaThyia/DeepSeek-Maid-3D/e7746dd63f6547dee02a19b0cdf725350bac0ec6/README.md",
+    "commit": "e7746dd63f6547dee02a19b0cdf725350bac0ec6",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-17T04:10:58.718Z",
+    "sha256": "973bc8d5e03e8a847dca9f7f4610779ec318abe73208a3da32a7e2fa6d1ea07d",
+    "gitBlobSha": "c0b196f4271b794ee55ba966013afe792d7e3205",
+    "bytes": 4895,
+    "claims": [
+      {
+        "line": 19,
+        "text": "- **角色原设致谢**：角色形象原设来自 B 站 UP 主 **[@ZipZipPipe](https://space.bilibili.com/)**，本仓库为同人 3D 衍生二创作品，仅限学习、交流与非商业二次创作使用。"
+      },
+      {
+        "line": 41,
+        "text": "  - `DeepSeek_Maid_v1.0_Full_550K.blend`：完整 55 万面长卷发影视展示版（推荐用于渲染与动画制作）。"
+      },
+      {
+        "line": 42,
+        "text": "  - `DeepSeek_Maid_v1.0_Lite_100K.blend`：10 万面轻量化分支（推荐用于低显存预览、导出 VRM / Unity / Godot 或制作 3D 桌宠）。"
+      },
+      {
+        "line": 48,
+        "text": "1. 推荐使用 **Blender 4.5+ / 5.4+** 打开 `.blend` 文件（所有贴图均已打包内置）。"
+      },
+      {
+        "line": 62,
+        "text": "├── LICENSE                         # CC BY-NC-SA 4.0 非商业同人分享协议"
+      },
+      {
+        "line": 65,
+        "text": "└── releases/ (见 GitHub Releases)   # 完整版 (550K) 与轻量化版 (100K) 打包 .blend 模型"
+      },
+      {
+        "line": 72,
+        "text": "- [x] 完成全绑定 190 骨 3D 模型（Full 550K & Lite 100K）"
+      },
+      {
+        "line": 80,
+        "text": "- 角色原设版权归 B 站原作者 **@ZipZipPipe** 所有；DeepSeek 品牌与标识归 DeepSeek 官方所有。"
+      },
+      {
+        "line": 81,
+        "text": "- 本仓库内的 3D 模型、绑定与衍生代码基于 **CC BY-NC-SA 4.0（署名-非商业性使用-相同方式共享）** 开源分享，禁止用于任何商业用途，二创请保留原设作者与本项目署名。"
+      }
+    ]
+  },
+  "terms": {
+    "url": "https://github.com/KayaThyia/DeepSeek-Maid-3D/blob/e7746dd63f6547dee02a19b0cdf725350bac0ec6/LICENSE",
+    "rawUrl": "https://raw.githubusercontent.com/KayaThyia/DeepSeek-Maid-3D/e7746dd63f6547dee02a19b0cdf725350bac0ec6/LICENSE",
+    "commit": "e7746dd63f6547dee02a19b0cdf725350bac0ec6",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-17T04:10:58.709Z",
+    "sha256": "4d7fac88b26cf0b246a647174c6c1325233dbc1065ed52dfa47309ea624bc1ba",
+    "gitBlobSha": "3ebbad3c7e8428945a1419d218835382fecf8257",
+    "bytes": 544,
+    "claims": [
+      {
+        "line": 1,
+        "text": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)"
+      },
+      {
+        "line": 4,
+        "text": "- Original character design belongs to Bilibili creator @ZipZipPipe."
+      },
+      {
+        "line": 8,
+        "text": "Full license text: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "name": "DeepSeek_Maid_v1.0_Full_550K.blend",
+      "url": "https://github.com/KayaThyia/DeepSeek-Maid-3D/releases/download/v1.0/DeepSeek_Maid_v1.0_Full_550K.blend",
+      "bytes": 257003181,
+      "publishedDigest": "sha256:fbeaffa5dc5403631f53ecc2aa4f04c76c1a96e5612ed151fd256d43520817e6",
+      "sourceSha256": "fbeaffa5dc5403631f53ecc2aa4f04c76c1a96e5612ed151fd256d43520817e6",
+      "httpStatus": 206,
+      "ranges": 62,
+      "observedAt": "2026-12-17T04:11:47.610363+00:00",
+      "releaseAssetId": 802386485,
+      "format": {
+        "name": "DeepSeek_Maid_v1.0_Full_550K.blend",
+        "compression": "zstd",
+        "decodedBytes": 432451037,
+        "headerHex": "424c454e44455231372d3031763035303452454e440000000010000000000000",
+        "headerPrefix": "BLENDER17-01v0504"
+      }
+    },
+    {
+      "name": "DeepSeek_Maid_v1.0_Lite_100K.blend",
+      "url": "https://github.com/KayaThyia/DeepSeek-Maid-3D/releases/download/v1.0/DeepSeek_Maid_v1.0_Lite_100K.blend",
+      "bytes": 227031999,
+      "publishedDigest": "sha256:6edc84bfaf77998cb258bdc6caa033c5000a34c81c044396eafc8ff0d956aae8",
+      "sourceSha256": "6edc84bfaf77998cb258bdc6caa033c5000a34c81c044396eafc8ff0d956aae8",
+      "httpStatus": 206,
+      "ranges": 55,
+      "observedAt": "2026-12-17T04:11:47.735333+00:00",
+      "releaseAssetId": 802386474,
+      "format": {
+        "name": "DeepSeek_Maid_v1.0_Lite_100K.blend",
+        "compression": "zstd",
+        "decodedBytes": 363786837,
+        "headerHex": "424c454e44455231372d3031763035303452454e440000000010000000000000",
+        "headerPrefix": "BLENDER17-01v0504"
+      }
+    }
+  ],
+  "scope": "Reassembled the entire byte stream of each publicly distributed project, matched SHA-256 to GitHub’s release digest and decoded both Zstandard streams. This confirms the distribution files and Blender headers. Rig behavior is described by the creator."
+}

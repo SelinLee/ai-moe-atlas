@@ -239,7 +239,7 @@ GPT、Gemini、Claude、Kimi、Qwen 的社区设计：ZipZipPipe；DeepSeek：�
 
 图片使用条件按作品分别标注，请查看角色页或下载包内的署名和许可。仓库的 MIT 许可仅适用于项目自有代码等内容。
 
-[收录与核验记录](docs/UPDATES.zh.md) · [投稿指南](CONTRIBUTING.md) · [素材许可](RIGHTS.md) · [采集手册](docs/COLLECTION.zh.md) · [本项目创作与出处](public/generated/README.md#zh)
+[收录与核验记录](docs/UPDATES.zh.md) · [模型配布核验](docs/UPDATES.zh.md#rigs) · [投稿指南](CONTRIBUTING.md) · [素材许可](RIGHTS.md) · [采集手册](docs/COLLECTION.zh.md) · [本项目创作与出处](public/generated/README.md#zh)
 
 <details>
 <summary>本地运行与维护</summary>

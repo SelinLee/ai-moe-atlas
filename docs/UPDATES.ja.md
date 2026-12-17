@@ -336,6 +336,10 @@ GPT 白竜娘と Claude のチャットスタンプを追加。 [GPT 白竜娘](
 
 ### 🧩 可動モデルとリギング
 
+クジラメイドの Blender v1.0 は55万面の完全版と10万面の軽量版の両方で、ファイル全体の SHA-256 が公式配布の値と一致しました。作者の配布ファイル2点と CC BY-NC-SA 4.0 の条件に直接リンクしています。 [クジラメイドの Blender モデル](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#kaya-thyia-deepseek-maid-blender-model) · [原ファイルの照合記録](../content/research/2026-12-17/kaya-thyia-blender-release-originals.json)
+
+木子悪魔の「蓝色小肥鱼」と「小小鲸鱼娘」は、各配布ページに相互リンクを追加しました。VRM Pet 3D の同梱モデルは VRM 1.0 で、ヒューマノイドボーンは53項目。圧縮・展開後の SHA-256、同梱許可の記載、MuJoCo 版のクレジットを記録しています。 [蓝色小肥鱼](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#blue-fat-fish-vrm) · [VRM の照合記録](../content/research/2026-12-17/muzi-emo-vrm-plugin-source-chain.json)
+
 オレンジのドレスの Claude YSM に衣装の出典を追加。改変作者が参照した ZipZipPipe の原画へのリンクを掲載し、公開ページとファイルの SHA-256 を記録しました。 [オレンジのドレスの Claude](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#muxueliunian-claude-orange-ysm) · [確認記録](../content/research/2026-12-16/claude-orange-and-fat-fish-design-preview-links.json)
 
 YSM モデルを2件追加。蒙德砍壬のバケツ大肥魚には配布動画、原カバー、プロジェクトとモデル制作者のクレジットを掲載。muxueliunian のオレンジのドレスの Claude は音声なしの版で、利用条件、Maks と Ykisan の原工程のクレジット、衣装の参考資料を確認できます。配布 ZIP の13ファイルはリリースタグの Git ファイルと一致しました。 [バケツ大肥魚](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#mengde-bucket-fat-fish-ysm) · [オレンジのドレスの Claude](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#muxueliunian-claude-orange-ysm) · [配布版の確認記録](../content/research/2026-12-16/muxueliunian-claude-orange-ysm.json)

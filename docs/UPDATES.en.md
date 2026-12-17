@@ -336,6 +336,10 @@ Find chat stickers, paired reactions and expression variants by character or moo
 
 ### 🧩 Rigged models
 
+The full 550K-face and lightweight 100K-face Whale Maid Blender v1.0 files both match their published SHA-256 checksums. The directory links directly to the two creator files and the CC BY-NC-SA 4.0 terms. [Whale Maid Blender](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#kaya-thyia-deepseek-maid-blender-model) · [Original file verification](../content/research/2026-12-17/kaya-thyia-blender-release-originals.json)
+
+The two Muzi Emo VRM releases now cross-link by publication. The asset bundled with VRM Pet 3D was verified as VRM 1.0 with 53 mapped humanoid bones. The record includes hashes for the compressed and decoded files, the reported bundling permission and the MuJoCo adaptation credit. [Blue Little Fat Fish](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#blue-fat-fish-vrm) · [VRM verification](../content/research/2026-12-17/muzi-emo-vrm-plugin-source-chain.json)
+
 The Orange Dress Claude YSM entry links ZipZipPipe’s original illustration, cited by the model adapter as the outfit reference. The publication link and file SHA-256 are recorded. [Orange Dress Claude](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#muxueliunian-claude-orange-ysm) · [Verification](../content/research/2026-12-16/claude-orange-and-fat-fish-design-preview-links.json)
 
 Added two YSM releases. Mengde’s Bucket Fat Fish links to the distribution video, original cover, project files and model-maker credit. The audio-free Claude in an Orange Dress release records the creator’s terms, the upstream credits for Maks and Ykisan, and its dress reference. All 13 members match the Git files at the release tag. [Bucket Fat Fish](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#mengde-bucket-fat-fish-ysm) · [Claude in an Orange Dress](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#muxueliunian-claude-orange-ysm) · [Release verification](../content/research/2026-12-16/muxueliunian-claude-orange-ysm.json)

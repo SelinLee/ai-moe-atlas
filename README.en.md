@@ -239,7 +239,7 @@ Recorded in local Chrome, with five steps held for 3 seconds each: filter by sty
 
 Each work has its own terms. Check the credits and license on the character page or in the download. The project’s MIT license excludes third-party artwork.
 
-[Collection and review log](docs/UPDATES.en.md) · [Contribution guide](docs/CONTRIBUTING.en.md) · [Artwork terms](RIGHTS.md) · [Collection guide](docs/COLLECTION.en.md) · [Atlas creations and sources](public/generated/README.md#en)
+[Collection and review log](docs/UPDATES.en.md) · [Model release verification](docs/UPDATES.en.md#rigs) · [Contribution guide](docs/CONTRIBUTING.en.md) · [Artwork terms](RIGHTS.md) · [Collection guide](docs/COLLECTION.en.md) · [Atlas creations and sources](public/generated/README.md#en)
 
 <details>
 <summary>Local development and maintenance</summary>

@@ -336,6 +336,10 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 
 ### 🧩 可动模型与绑定
 
+鲸鱼女仆 Blender v1.0 的 55 万面完整版和 10 万面轻量版已逐份核对全文件 SHA-256，与发布页一致。目录可直达两份作者原件与 CC BY-NC-SA 4.0 条款。 [鲸鱼女仆 Blender](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#kaya-thyia-deepseek-maid-blender-model) · [原件核验](../content/research/2026-12-17/kaya-thyia-blender-release-originals.json)
+
+木子恶魔的《蓝色小肥鱼》和《小小鲸鱼娘》已补上各自配布入口的关联。核对 VRM Pet 3D 随包模型为 VRM 1.0，共 53 个人形骨骼槽位，记录压缩包与解压后文件的 SHA-256、插件分发授权说明和 MuJoCo 改编署名。 [蓝色小肥鱼](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#blue-fat-fish-vrm) · [VRM 核验](../content/research/2026-12-17/muzi-emo-vrm-plugin-source-chain.json)
+
 Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘白礼服原画，附原画发布页与文件 SHA-256。 [Claude 暖橙长裙](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#muxueliunian-claude-orange-ysm) · [核验记录](../content/research/2026-12-16/claude-orange-and-fat-fish-design-preview-links.json)
 
 新增两套 YSM 模型。蒙德砍壬的铁桶肥鱼附发布视频、原封面、工程入口和模型制作者署名。muxueliunian 的 Claude 暖橙长裙静音版附作者授权说明、Maks 与 Ykisan 的原工程署名和橘白礼服参考出处。发行包的 13 个文件均与发布标签下的 Git 文件一致。 [铁桶肥鱼](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#mengde-bucket-fat-fish-ysm) · [Claude 暖橙长裙](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#muxueliunian-claude-orange-ysm) · [发行包核验](../content/research/2026-12-16/muxueliunian-claude-orange-ysm.json)

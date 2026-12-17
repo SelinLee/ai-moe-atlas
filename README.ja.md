@@ -239,7 +239,7 @@ GPT・Gemini・Claude・Kimi・Qwen のコミュニティデザイン：ZipZipPi
 
 画像の利用条件は作品ごとに異なります。キャラクターのページか素材集で作者名とライセンスをご確認ください。第三者の作品はリポジトリの MIT ライセンスの対象外です。
 
-[収録・確認記録](docs/UPDATES.ja.md) · [投稿ガイド](docs/CONTRIBUTING.ja.md) · [素材の利用条件](RIGHTS.md) · [収集マニュアル](docs/COLLECTION.ja.md) · [図鑑の制作物と出典](public/generated/README.md#ja)
+[収録・確認記録](docs/UPDATES.ja.md) · [モデル配布の確認記録](docs/UPDATES.ja.md#rigs) · [投稿ガイド](docs/CONTRIBUTING.ja.md) · [素材の利用条件](RIGHTS.md) · [収集マニュアル](docs/COLLECTION.ja.md) · [図鑑の制作物と出典](public/generated/README.md#ja)
 
 <details>
 <summary>ローカルでの起動と保守</summary>

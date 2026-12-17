@@ -1,0 +1,336 @@
+{
+  "method": "pinned creator and downstream credits, matching Git blobs and decoded VRM metadata",
+  "originalPublication": {
+    "url": "https://www.aplaybox.com/details/model/ayXkRzVflmnd",
+    "creator": "木子恶魔",
+    "publicationDate": "2026-10-07",
+    "evidence": {
+      "path": "content/research/2026-11-07/blue-fat-fish-vrm.json",
+      "sha256": "3e5a74248cab66b6a2736a186a372d07ea6533addf8c74f8149ab4c2b6f80a9c",
+      "kind": "browser-metadata-extract"
+    }
+  },
+  "relatedCreatorPublication": {
+    "url": "https://www.aplaybox.com/details/model/l3pOc25dyDCm",
+    "creator": "木子恶魔",
+    "publicationDate": "2026-10-08",
+    "evidence": {
+      "path": "content/research/2026-12-11/muzi-emo-little-whale-vrm-release.json",
+      "kind": "browser-metadata-extract",
+      "sha256": "90a6f199a73e7670d19ca8d26c56187c89862e6cd54391b29a3673bf0eaf874b"
+    }
+  },
+  "plugin": {
+    "url": "https://github.com/drliuhuan/dsh-plugin-vrmpet3d/blob/462bda9bcdcd4d0d14a4c33ab675bffbfadbcffc/README.md",
+    "previousEvidence": {
+      "path": "content/research/2026-11-07/vrm-pet-3d.json",
+      "sha256": "fcc121032a2ec4fb0a1dc81500b49b331f58ec7a52e60438887cafae549a6f3d",
+      "kind": "browser-metadata-extract"
+    },
+    "readme": {
+      "url": "https://github.com/drliuhuan/dsh-plugin-vrmpet3d/blob/462bda9bcdcd4d0d14a4c33ab675bffbfadbcffc/README.md",
+      "rawUrl": "https://raw.githubusercontent.com/drliuhuan/dsh-plugin-vrmpet3d/462bda9bcdcd4d0d14a4c33ab675bffbfadbcffc/README.md",
+      "commit": "462bda9bcdcd4d0d14a4c33ab675bffbfadbcffc",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-17T04:10:58.723Z",
+      "sha256": "c3e477967ddf7e54a08475a95b74314e110a535bd4d46dc5a4cbc8a974c6c3b2",
+      "gitBlobSha": "182d6ab58610a883aae9dbf728ffc9cde160fb59",
+      "bytes": 18219,
+      "claims": [
+        {
+          "line": 5,
+          "text": "自带两款模型和 VRMA 动作包，安装后即可使用。可导入自己的模型，设置动作、表情、视线和物理效果，也可以让宠物说预设台词或使用 AI 生成碎碎念。"
+        },
+        {
+          "line": 7,
+          "text": "[安装与使用](#安装) · [问题反馈](https://github.com/drliuhuan/dsh-plugin-vrmpet3d/issues) · [MIT 许可证](LICENSE)"
+        },
+        {
+          "line": 27,
+          "text": "展示模型为 **BlueFatFish / 蓝色小肥鱼Deepseek**，作者 **木子恶魔**，"
+        },
+        {
+          "line": 28,
+          "text": "[原始发布页](https://www.aplaybox.com/details/model/ayXkRzVflmnd)。**经作者授权随本插件分发，需注明来源与作者。**"
+        },
+        {
+          "line": 39,
+          "text": "| 模型 | VRM 1.0 / 0.x，兼容普通 glTF/GLB；人体动作播放需要 VRM 骨架 |"
+        },
+        {
+          "line": 40,
+          "text": "| 动作 | 自带 VRMA 动作包，可按状态配置循环、单次、速度、表情、口型和凝视 |"
+        },
+        {
+          "line": 61,
+          "text": "   github:drliuhuan/dsh-plugin-vrmpet3d#main"
+        },
+        {
+          "line": 64,
+          "text": "2. 也可以[下载 main 分支 ZIP](https://github.com/drliuhuan/dsh-plugin-vrmpet3d/archive/refs/heads/main.zip)，解压后在插件管理器中添加包含 `package.json` 的文件夹，或填写 `link:<插件文件夹的绝对路径>`。"
+        },
+        {
+          "line": 93,
+          "text": "自带默认模型 **蓝色小肥鱼Deepseek（木子恶魔）**，以及备用模型 **ヴィータ（VRoid プロジェクト）**。来源和授权见下方许可证说明及[模型说明](assets/models/README.md)。"
+        },
+        {
+          "line": 99,
+          "text": "| 模型文件 | `BlueFatFish.vrm.br`（加载时解压为 VRM） |"
+        },
+        {
+          "line": 101,
+          "text": "| 作者 | 木子恶魔 |"
+        },
+        {
+          "line": 102,
+          "text": "| 来源 | [Aplaybox 原始发布页](https://www.aplaybox.com/details/model/ayXkRzVflmnd) |"
+        },
+        {
+          "line": 107,
+          "text": "模型支持 `.vrm`、`.glb`、`.gltf`，动作支持 `.vrma`；不支持 PMX/PMD 或 VMD。普通 glTF/GLB 没有 VRM 人体骨架时，不能播放 VRMA 人体动作。自带模型与动作使用 Brotli 压缩存储，加载时自动解压。"
+        },
+        {
+          "line": 119,
+          "text": "- **模型不播放动作**：确认使用 VRM 模型，状态下选有动作，并开启模型动作。反馈时请附上完整错误提示。"
+        },
+        {
+          "line": 122,
+          "text": "请通过 [GitHub Issues](https://github.com/drliuhuan/dsh-plugin-vrmpet3d/issues) 提交问题，附上 DSH 版本、操作系统、内置/外置显示方式、复现顺序与预期结果。请勿上传 API Key 或私人会话内容。"
+        },
+        {
+          "line": 128,
+          "text": "Two models and a VRMA motion pack are included. You can import your own models, configure motions, expressions, gaze and physics, and let the pet speak preset lines or generate AI chatter."
+        },
+        {
+          "line": 130,
+          "text": "[Installation and usage](#installation) · [Report an issue](https://github.com/drliuhuan/dsh-plugin-vrmpet3d/issues) · [MIT license](LICENSE)"
+        },
+        {
+          "line": 144,
+          "text": "The model shown is **BlueFatFish / 蓝色小肥鱼Deepseek**, by **木子恶魔**. See the [original release](https://www.aplaybox.com/details/model/ayXkRzVflmnd). **The author authorized distribution with this plugin, provided the source and author are credited.** The model remains the author's work and is covered separately from the plugin's MIT license. The same attribution, authorization and source are shown in the model picker and the first-run guide."
+        },
+        {
+          "line": 154,
+          "text": "| Models | VRM 1.0 / 0.x and regular glTF/GLB; humanoid VRM bones are required for character motions |"
+        },
+        {
+          "line": 155,
+          "text": "| Motions | Included VRMA pack with per-state loop, one-shot, speed, expression, lip-sync and gaze settings |"
+        },
+        {
+          "line": 175,
+          "text": "   github:drliuhuan/dsh-plugin-vrmpet3d#main"
+        },
+        {
+          "line": 178,
+          "text": "2. You can also [download the `main` branch ZIP](https://github.com/drliuhuan/dsh-plugin-vrmpet3d/archive/refs/heads/main.zip), extract it and add the folder containing `package.json` in the plugin manager, or enter `link:<absolute path to the plugin folder>`."
+        },
+        {
+          "line": 207,
+          "text": "The bundled default model is **蓝色小肥鱼Deepseek by 木子恶魔**. The alternate model is **ヴィータ by VRoid プロジェクト**. See the license notes below and the [model documentation](assets/models/README.md) for their sources and terms."
+        },
+        {
+          "line": 213,
+          "text": "| Model file | `BlueFatFish.vrm.br` (decompressed to VRM when loaded) |"
+        },
+        {
+          "line": 215,
+          "text": "| Author | 木子恶魔 |"
+        },
+        {
+          "line": 216,
+          "text": "| Source | [Original Aplaybox release](https://www.aplaybox.com/details/model/ayXkRzVflmnd) |"
+        }
+      ]
+    },
+    "bundle": {
+      "method": "isolated-headless-google-chrome and Brotli/glTF inspection",
+      "repository": "drliuhuan/dsh-plugin-vrmpet3d",
+      "commit": "462bda9bcdcd4d0d14a4c33ab675bffbfadbcffc",
+      "robotSourceCommit": "13cb2a2532ce34fa7dfd6ff2715da4f50565b161",
+      "model": {
+        "path": "assets/models/BlueFatFish.vrm.br",
+        "url": "https://github.com/drliuhuan/dsh-plugin-vrmpet3d/blob/462bda9bcdcd4d0d14a4c33ab675bffbfadbcffc/assets/models/BlueFatFish.vrm.br",
+        "rawUrl": "https://raw.githubusercontent.com/drliuhuan/dsh-plugin-vrmpet3d/462bda9bcdcd4d0d14a4c33ab675bffbfadbcffc/assets/models/BlueFatFish.vrm.br",
+        "commit": "462bda9bcdcd4d0d14a4c33ab675bffbfadbcffc",
+        "httpStatus": 200,
+        "observedAt": "2026-12-17T04:12:26.603Z",
+        "bytes": 15411050,
+        "sourceSha256": "3f969250025cfac02388f333ea82a2a22805eead385c5395233597f8eda97d8b",
+        "gitBlobSha": "221b258ae09db8063a213ab7b2d6592827b40d51"
+      },
+      "terms": {
+        "path": "assets/models/README.md",
+        "url": "https://github.com/drliuhuan/dsh-plugin-vrmpet3d/blob/462bda9bcdcd4d0d14a4c33ab675bffbfadbcffc/assets/models/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/drliuhuan/dsh-plugin-vrmpet3d/462bda9bcdcd4d0d14a4c33ab675bffbfadbcffc/assets/models/README.md",
+        "commit": "462bda9bcdcd4d0d14a4c33ab675bffbfadbcffc",
+        "httpStatus": 200,
+        "observedAt": "2026-12-17T04:12:23.992Z",
+        "bytes": 5164,
+        "sourceSha256": "76fab2d55270a50afb274a652024f2e8f71ef547db19180035faf9c2c31411a7",
+        "gitBlobSha": "61583ffb4db61a7b82590405adc439e54a5b1282"
+      },
+      "manifest": {
+        "path": "assets/models/vrmpet3d-models.json",
+        "url": "https://github.com/drliuhuan/dsh-plugin-vrmpet3d/blob/462bda9bcdcd4d0d14a4c33ab675bffbfadbcffc/assets/models/vrmpet3d-models.json",
+        "rawUrl": "https://raw.githubusercontent.com/drliuhuan/dsh-plugin-vrmpet3d/462bda9bcdcd4d0d14a4c33ab675bffbfadbcffc/assets/models/vrmpet3d-models.json",
+        "commit": "462bda9bcdcd4d0d14a4c33ab675bffbfadbcffc",
+        "httpStatus": 200,
+        "observedAt": "2026-12-17T04:12:24.042Z",
+        "bytes": 2456,
+        "sourceSha256": "4bf4c746115682be05195e8d9b20c8e1bf9d7b6a7410ce95bb9df200a4012df9",
+        "gitBlobSha": "3ad42ef2e6635778c374d9e8541d67aa22163458"
+      },
+      "claims": [
+        {
+          "line": 10,
+          "text": "`BlueFatFish.vrm` is the model a fresh profile resolves to; `SampleModel.vrm` is the fallback. Each ships for a"
+        },
+        {
+          "line": 16,
+          "text": "### `BlueFatFish.vrm` — 蓝色小肥鱼Deepseek, by 木子恶魔"
+        },
+        {
+          "line": 21,
+          "text": "| author | 木子恶魔 |"
+        },
+        {
+          "line": 22,
+          "text": "| source | <https://www.aplaybox.com/details/model/ayXkRzVflmnd> |"
+        },
+        {
+          "line": 23,
+          "text": "| terms | 经作者授权分发，需注明来源与作者 — it ships inside this plugin with the author's permission, and this credit travels with it |"
+        },
+        {
+          "line": 26,
+          "text": "It became the plugin's default model on 2026-10-13 (「把BlueFatFish作为默认模型」). The permission covers distribution as"
+        },
+        {
+          "line": 30,
+          "text": "**授权说明：** BlueFatFish / 蓝色小肥鱼Deepseek 的作者为 **木子恶魔**，来源为上方 Aplaybox 原始发布页。"
+        },
+        {
+          "line": 31,
+          "text": "本项目获得的是随本插件分发模型的授权，并保留来源与作者署名；模型不因收录于本仓库而改用 MIT 许可证。"
+        },
+        {
+          "line": 32,
+          "text": "其他用途以模型作者的原始条款和另行授权为准。README 展示区、模型选择页和首次引导的模型步骤均保留这些信息。"
+        },
+        {
+          "line": 94,
+          "text": "picks the catalogued model named `BlueFatFish.vrm` first — the bundled one, or yours"
+        }
+      ],
+      "decoded": {
+        "bytes": 18480432,
+        "sha256": "c14879ff5c42501043896aae03ce971b2c11eee2e76106d47ee98741aa842ff5",
+        "gltfVersion": "2.0",
+        "vrmSpec": "1.0",
+        "extensions": [
+          "KHR_materials_unlit",
+          "KHR_materials_emissive_strength",
+          "VRMC_materials_mtoon",
+          "VRMC_vrm",
+          "VRMC_springBone"
+        ],
+        "meta": {
+          "name": "蓝色小肥鱼Deepseek",
+          "authors": [
+            "木子恶魔"
+          ],
+          "version": "undefined",
+          "licenseUrl": "https://vrm.dev/licenses/1.0/",
+          "creditNotation": "required",
+          "allowRedistribution": false,
+          "commercialUsage": "personalNonProfit"
+        },
+        "skins": 1,
+        "humanoidBones": 53
+      }
+    },
+    "matchingBlobAtRobotSource": {
+      "commit": "13cb2a2532ce34fa7dfd6ff2715da4f50565b161",
+      "path": "assets/models/BlueFatFish.vrm.br",
+      "gitBlobSha": "221b258ae09db8063a213ab7b2d6592827b40d51"
+    }
+  },
+  "robot": {
+    "url": "https://github.com/cyanseek/deepseek-whalechan-robot/blob/10d4193d441a5d565cd251683c9ba074ae911f76/README.md",
+    "previousEvidence": {
+      "path": "content/research/2026-11-08/whalechan-robot.json",
+      "sha256": "f1c4765cc437f0a9543646653ef3fec819d701b24b14802f831c02f096587b08",
+      "kind": "browser-metadata-extract"
+    },
+    "readme": {
+      "url": "https://github.com/cyanseek/deepseek-whalechan-robot/blob/10d4193d441a5d565cd251683c9ba074ae911f76/README.md",
+      "rawUrl": "https://raw.githubusercontent.com/cyanseek/deepseek-whalechan-robot/10d4193d441a5d565cd251683c9ba074ae911f76/README.md",
+      "commit": "10d4193d441a5d565cd251683c9ba074ae911f76",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-17T04:10:58.794Z",
+      "sha256": "b32eecac6e52b10a62860cf06a26ee84049636ac37993c0f6387179db0114594",
+      "gitBlobSha": "4772f3f6b041014d410e06169f21f28a55416e77",
+      "bytes": 11023,
+      "claims": [
+        {
+          "line": 138,
+          "text": "- **二次元形象与生成图参考**：[Neko3000 / DeepSeek Whale-chan](https://github.com/Neko3000/deepseek-whalechan) 与 [YunYueSama / codex-deepseek-pet](https://github.com/YunYueSama/codex-deepseek-pet)。其中 Neko 的[角色来源说明](https://github.com/Neko3000/deepseek-whalechan/blob/main/THIRD-PARTY-NOTICES.md)列出了 B 站创作者 [ZipZipPipe](https://space.bilibili.com/4168597) 和 [上善无形](https://space.bilibili.com/4456176)。在上述参考基础上，我们也使用 GPT 辅助开展形象方案补充与细节完善。"
+        },
+        {
+          "line": 139,
+          "text": "- **基础模型与原画**：木子恶魔的[大肥鱼作品](https://www.aplaybox.com/details/model/ayXkRzVflmnd)；原文件取得渠道为 [dsh-plugin-vrmpet3d](https://github.com/drliuhuan/dsh-plugin-vrmpet3d/tree/13cb2a2532ce34fa7dfd6ff2715da4f50565b161)。"
+        }
+      ]
+    },
+    "notice": {
+      "url": "https://github.com/cyanseek/deepseek-whalechan-robot/blob/10d4193d441a5d565cd251683c9ba074ae911f76/NOTICE.md",
+      "rawUrl": "https://raw.githubusercontent.com/cyanseek/deepseek-whalechan-robot/10d4193d441a5d565cd251683c9ba074ae911f76/NOTICE.md",
+      "commit": "10d4193d441a5d565cd251683c9ba074ae911f76",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-17T04:10:58.709Z",
+      "sha256": "567986cf9123733993d38b4b968fac9106c6eb226a52b97da9e75bbf94f98f8b",
+      "gitBlobSha": "98c7e51dd3ae3707305c0a53558b47f9df28f4ab",
+      "bytes": 1552,
+      "claims": [
+        {
+          "line": 8,
+          "text": "Base model and artwork: **木子恶魔** — [original work](https://www.aplaybox.com/details/model/ayXkRzVflmnd)."
+        },
+        {
+          "line": 9,
+          "text": "The original file was obtained through [dsh-plugin-vrmpet3d](https://github.com/drliuhuan/dsh-plugin-vrmpet3d/tree/13cb2a2532ce34fa7dfd6ff2715da4f50565b161)."
+        },
+        {
+          "line": 24,
+          "text": "This release does not bundle their code, robot models or learned policies."
+        }
+      ]
+    },
+    "assets": {
+      "url": "https://github.com/cyanseek/deepseek-whalechan-robot/blob/10d4193d441a5d565cd251683c9ba074ae911f76/docs/ASSETS.md",
+      "rawUrl": "https://raw.githubusercontent.com/cyanseek/deepseek-whalechan-robot/10d4193d441a5d565cd251683c9ba074ae911f76/docs/ASSETS.md",
+      "commit": "10d4193d441a5d565cd251683c9ba074ae911f76",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-17T04:10:58.793Z",
+      "sha256": "edc03b4bd2d384e6ff1fbca70d81c9d73f567ce1880beb6e2c754f2b72df1af1",
+      "gitBlobSha": "d8268cc736111cb1666314340a17fbbe018ae0fa",
+      "bytes": 3484,
+      "claims": [
+        {
+          "line": 30,
+          "text": "├── ASSET_BUNDLE.json"
+        },
+        {
+          "line": 45,
+          "text": "The preview binding is an input to the dynamic-body builder. Run the project launcher for the current VD24 simulation. AR2 retains AR1's visual/runtime dependency bytes while excluding authoring files, duplicate VRM data and production records. Controllers and runtime clothing are in the code repository."
+        },
+        {
+          "line": 62,
+          "text": "Base model/art: 木子恶魔. The original file distribution channel is dsh-plugin-vrmpet3d. Full attribution is in the [README](../README.md#来源与许可) and [NOTICE](../NOTICE.md)."
+        }
+      ]
+    }
+  },
+  "scope": "The verified bytes are the plugin bundle. The downstream robot credits the earlier plugin revision with the same recorded Git blob. The separate Aplaybox publications have distinct model ids, publication dates and source snapshots."
+}

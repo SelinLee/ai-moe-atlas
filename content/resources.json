@@ -2256,15 +2256,20 @@
       "usage": "source-only",
       "downloadable": false,
       "rights": {
-        "zh": "项目说明该模型获准随插件分发并须署名。其他用途按作者原发布页核对，插件代码的 MIT 许可与模型授权分开。",
-        "en": "The project reports permission to bundle this model with attribution. Other uses follow the creator’s terms. The code’s MIT license applies separately.",
-        "ja": "プロジェクトは作者表示を条件とした同梱許諾を記載。その他の用途は作者の公開条件を確認。コードの MIT ライセンスは別。"
+        "zh": "插件使用 MIT。项目注明《蓝色小肥鱼》经作者授权随本插件分发，并附模型原发布与署名；模型的其他用途遵循原作者条款。",
+        "en": "The plugin uses MIT. The project credits the original Blue Little Fat Fish release and says the creator authorized bundling in this plugin. Other model uses follow the creator’s terms.",
+        "ja": "プラグインは MIT。プロジェクトは「蓝色小肥鱼」の原配布と作者を明記し、同プラグインへの同梱許可を得たと説明しています。その他の用途には原作者の利用条件が適用されます。"
       },
       "relations": [
         {
           "role": "model-source",
           "title": "木子恶魔 · 蓝色小肥鱼Deepseek",
           "url": "https://www.aplaybox.com/details/model/ayXkRzVflmnd"
+        },
+        {
+          "role": "model-bundling-terms",
+          "title": "BlueFatFish · model credits",
+          "url": "https://github.com/drliuhuan/dsh-plugin-vrmpet3d/blob/462bda9bcdcd4d0d14a4c33ab675bffbfadbcffc/assets/models/README.md"
         }
       ],
       "verification": {
@@ -2291,9 +2296,9 @@
       "url": "https://www.aplaybox.com/details/model/ayXkRzVflmnd",
       "publisher": "木子恶魔",
       "summary": {
-        "zh": "VRM Pet 3D 所用小肥鱼模型的作者发布页，注明制作人、更新记录和配布条件。",
-        "en": "The creator’s release page for the Fat Fish model used by VRM Pet 3D, with credits, revision history and distribution terms.",
-        "ja": "VRM Pet 3D に同梱される小さな魚モデルの作者公開ページ。制作者、更新履歴、配布条件を掲載。"
+        "zh": "木子恶魔于 10 月 7 日发布的《蓝色小肥鱼》。VRM Pet 3D 的随包版已核对为 VRM 1.0，含 53 个人形骨骼槽位。Whale-chan Robot 也注明以这份配布为基础。",
+        "en": "Muzi Emo’s October 7 Blue Little Fat Fish release. The copy bundled with VRM Pet 3D was verified as VRM 1.0 with 53 mapped humanoid bones. Whale-chan Robot also credits this publication as its base.",
+        "ja": "木子悪魔が10月7日に公開した「蓝色小肥鱼」。VRM Pet 3D の同梱版は VRM 1.0 で、ヒューマノイドボーン53項目を確認。Whale-chan Robot もこの配布版を元モデルとしてクレジットしています。"
       },
       "addedAt": "2026-11-07",
       "publicationDate": "2026-10-07",
@@ -2305,7 +2310,28 @@
         "en": "The creator page allows modifications and uses beyond video, requires full credits, and prohibits commercial use and redistribution.",
         "ja": "作者ページは改変と動画制作以外の利用を認め、完全なクレジットを要求。商用利用と再配布は禁止。"
       },
-      "relations": [],
+      "relations": [
+        {
+          "role": "verified-adaptation",
+          "title": "VRM Pet 3D · DSH",
+          "url": "https://github.com/drliuhuan/dsh-plugin-vrmpet3d/blob/462bda9bcdcd4d0d14a4c33ab675bffbfadbcffc/README.md"
+        },
+        {
+          "role": "model-bundling-terms",
+          "title": "VRM Pet 3D · model credits",
+          "url": "https://github.com/drliuhuan/dsh-plugin-vrmpet3d/blob/462bda9bcdcd4d0d14a4c33ab675bffbfadbcffc/assets/models/README.md"
+        },
+        {
+          "role": "verified-adaptation",
+          "title": "Whale-chan Robot · MuJoCo",
+          "url": "https://github.com/cyanseek/deepseek-whalechan-robot/blob/10d4193d441a5d565cd251683c9ba074ae911f76/README.md"
+        },
+        {
+          "role": "related-creator-release",
+          "title": "木子恶魔 · 【VRM】Deepseek 小小鲸鱼娘",
+          "url": "https://www.aplaybox.com/details/model/l3pOc25dyDCm"
+        }
+      ],
       "verification": {
         "result": "metadata-verified",
         "method": "isolated-headless-google-chrome",
@@ -17155,6 +17181,11 @@
           "role": "model-notice",
           "title": "Whale-chan Robot · NOTICE",
           "url": "https://github.com/cyanseek/deepseek-whalechan-robot/blob/10d4193d441a5d565cd251683c9ba074ae911f76/NOTICE.md"
+        },
+        {
+          "role": "credited-asset-source",
+          "title": "VRM Pet 3D · 13cb2a2",
+          "url": "https://github.com/drliuhuan/dsh-plugin-vrmpet3d/tree/13cb2a2532ce34fa7dfd6ff2715da4f50565b161"
         }
       ],
       "verification": {
@@ -205786,9 +205817,9 @@
         "ja": "DeepSeek-Maid 3D · クジラメイドの Blender モデル"
       },
       "summary": {
-        "zh": "ThyiaKaya 的展示包含表情、动捕和 190 骨绑定。发布页提供高精度与轻量两套 Blender 工程。",
-        "en": "ThyiaKaya demonstrates expressions, motion capture and a 190-bone rig. The release lists full and lightweight Blender projects.",
-        "ja": "ThyiaKaya が表情、モーションキャプチャー、190ボーンのリグを実演。配布ページに高精細版と軽量版の Blender プロジェクトを掲載。"
+        "zh": "ThyiaKaya 的演示包含表情、动捕和 190 骨绑定。v1.0 提供 55 万面影视版和 10 万面轻量版，两份 Blender 工程均已核对全文件 SHA-256。",
+        "en": "ThyiaKaya demonstrates expressions, motion capture and a 190-bone rig. Both Blender v1.0 projects, the 550K-face production version and the 100K-face lightweight version, have verified full-file SHA-256 checksums.",
+        "ja": "ThyiaKaya の動画では表情、モーションキャプチャ、190 ボーンのリグを紹介。v1.0 の55万面の制作版と10万面の軽量版は、Blender ファイル全体の SHA-256 を確認済みです。"
       },
       "sourceTitle": "全绑定 DeepSeek 女仆大肥鱼3D模型展示 · 表情 / 动捕 / 190骨拆解",
       "publisher": "ThyiaKaya",
@@ -205840,6 +205871,16 @@
           "role": "credited-character-creator",
           "title": "ZipZipPipe",
           "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "release-file",
+          "title": "Full 550K · .blend · 257 MB",
+          "url": "https://github.com/KayaThyia/DeepSeek-Maid-3D/releases/download/v1.0/DeepSeek_Maid_v1.0_Full_550K.blend"
+        },
+        {
+          "role": "release-file",
+          "title": "Lite 100K · .blend · 227 MB",
+          "url": "https://github.com/KayaThyia/DeepSeek-Maid-3D/releases/download/v1.0/DeepSeek_Maid_v1.0_Lite_100K.blend"
         }
       ]
     },
@@ -210772,6 +210813,11 @@
           "role": "uploader-demonstration",
           "title": "【VRM】蓝色小肥鱼模型展示║Deepseek 鲸鱼娘",
           "url": "https://www.bilibili.com/video/BV1pkpb62EE6/"
+        },
+        {
+          "role": "related-creator-release",
+          "title": "木子恶魔 · 【MZEM】蓝色小肥鱼 Deepseek 鲸鱼娘",
+          "url": "https://www.aplaybox.com/details/model/ayXkRzVflmnd"
         }
       ]
     },
