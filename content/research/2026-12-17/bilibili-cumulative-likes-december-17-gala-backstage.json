@@ -1,0 +1,64 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "contextUrl": "https://www.bilibili.com/zh-Hans",
+  "contextHttpStatus": 200,
+  "capturedAt": "2026-12-16T16:15:24.633Z",
+  "metric": "total-likes",
+  "source": "bilibili-view-api",
+  "field": "data.stat.like",
+  "scope": "selected-catalog-and-candidates",
+  "videos": [
+    {
+      "bvid": "BV15nycz9ErJ",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV15nycz9ErJ",
+      "observedAt": "2026-12-16T16:15:22.216Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "【2027 AI娘新春会后台】第4集：小克：我兜不住了！",
+      "publisher": "AI娘新春会",
+      "publisherId": 204549255,
+      "publicationDate": "2026-12-12",
+      "pubdate": 1797060882,
+      "likes": 704
+    },
+    {
+      "bvid": "BV1smCkzpEvF",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1smCkzpEvF",
+      "observedAt": "2026-12-16T16:15:22.215Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "【2027 AI娘新春会后台】第5集：青梅牛马",
+      "publisher": "AI娘新春会",
+      "publisherId": 204549255,
+      "publicationDate": "2026-12-13",
+      "pubdate": 1797138544,
+      "likes": 540
+    },
+    {
+      "bvid": "BV18aCQzsEo6",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV18aCQzsEo6",
+      "observedAt": "2026-12-16T16:15:22.217Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "【2027 AI娘新春会后台】第6集：强者喝大水",
+      "publisher": "AI娘新春会",
+      "publisherId": 204549255,
+      "publicationDate": "2026-12-14",
+      "pubdate": 1797211932,
+      "likes": 83
+    },
+    {
+      "bvid": "BV1icUKz2ETp",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1icUKz2ETp",
+      "observedAt": "2026-12-16T16:15:24.633Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "【2027 AI娘新春会后台】第7集：今日店长",
+      "publisher": "AI娘新春会",
+      "publisherId": 204549255,
+      "publicationDate": "2026-12-15",
+      "pubdate": 1797309180,
+      "likes": 90
+    }
+  ]
+}

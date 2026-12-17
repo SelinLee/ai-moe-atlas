@@ -288,6 +288,8 @@ Eleven tracks join the directory, including Fat Fish’s You There?, Claude Girl
 
 ### 🗨️ Stickers & reaction images
 
+Added AnimaVN’s five pinned expression sets: ten portraits each for DeepSeek and Claude, and fifteen each for Gemini, GPT and Qwen. Verified the SHA-256 of all 65 WebP files and linked the credits and terms for each set. [Five expression sets](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#animavn-five-character-expressions) · [File inventory](../content/research/2026-12-17/animavn-five-character-expressions.json)
+
 Connected the existing Elevator Challenge episode to the production team’s expression sheets. Eight characters have plaid-shirt and suit outfits. All 16 portraits and 192 expressions were checked for pinned file identity, SHA-256 and dimensions. The directory links to the overview, eight character folders and the producer’s terms. [Outfits and expressions](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#meow-ai-arena-elevator-expressions) · [File inventory](../content/research/2026-12-16/meow-ai-arena-elevator-expressions.json)
 
 Miemie’s download now includes the grid and nine still stickers, for 13 original PNGs. Nine looping creator GIFs link to their pinned files. The pack preserves the CC BY 4.0 attribution. [Miemie PNG pack](https://selinlee.github.io/ai-moe-atlas/en/characters/mk21-muse-miemie/) · [Still and animated stickers](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#mk21-muse-miemie-chat-stickers)
@@ -413,6 +415,8 @@ Six Gemini side stories by 萤火之森QWQ have been verified, including the cre
 <a id="animations"></a>
 
 ### 🎬 Animation & fan videos
+
+Added episodes 4–7 of AI Girls New Year Backstage, with official Bilibili cumulative likes, observation times and original covers. The records now link between episodes 1–8 in the published order. [Start at episode 1](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1vccqzje39) · [Four like snapshots](../content/research/2026-12-17/bilibili-cumulative-likes-december-17-gala-backstage.json)
 
 Checked all 298 uploads due on December 17. Updated 296 official cumulative like counts, including 19 of the top 20. Two unavailable uploads retain their last verified observations. Eight uploads with edited titles were updated and their covers were rechecked. [Like snapshots and failed checks](../content/research/2026-12-17/bilibili-cumulative-likes-december-17-due-catalog.json)
 
@@ -575,6 +579,8 @@ Two serials expanded · [冬冰 · AI Relay Station Apartment (23 episodes)](htt
 <a id="desktop-pets"></a>
 
 ### 🐾 Pets & interactive projects
+
+Added JayziLi’s AnimaVN visual novel engine with its pinned title screen and GitHub release page. The project record links to the expression index for its five sample characters. [AnimaVN](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#animavn-visual-novel-engine)
 
 Added wrh-byte’s Whale Girl HUD v1.4.0 with the publisher’s icon. The icon and transparent portrait were matched to the pinned Git files and the published package hash. Software and character artwork terms are linked separately. [Whale Girl HUD](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#wrh-byte-whale-girl-hud) · [Release verification](../content/research/2026-12-16/wrh-byte-whale-girl-hud.json)
 
@@ -779,6 +785,8 @@ The LFS hashes for all 106 Whale Girl animations in the pinned seven-character p
 <a id="sources"></a>
 
 ### 📚 Creator works & sources
+
+Linked the Honey Pie template credited in 鲸歌不吃鱼’s Server Busy, Please Try Again. The two AE projects, preview and 47 PNG files were verified, with the terms for code, project structure and artwork recorded from the publisher. [Honey Pie template](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#honey-pie-whale-girl-ae-template) · [Project and file verification](../content/research/2026-12-17/honey-pie-whale-girl-ae-template.json)
 
 Linked the Chinese, English and Japanese 2027 AI Girls Lunar New Year Gala submission pages and their group illustration to Taoliya’s original call for submissions. Qwen Girl and Gemini Girl host, and the listed deadline is tentatively January 5, 2027. [Submission pages and illustration](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#ai-girls-lunar-new-year-gala-2027) · [Illustration verification](../content/research/2026-12-17/ai-girls-lunar-new-year-gala-2027-poster.json)
 

@@ -288,6 +288,8 @@ Kimi 娘のオリジナルロック MV を追加。「雨愛」のクジラ版�
 
 ### 🗨️ スタンプとリアクション画像
 
+AnimaVN の表情差分5セットを追加。DeepSeek と Claude は各10点、Gemini、GPT、千問は各15点です。WebP計65点の SHA-256 を照合し、セットごとのクレジットと利用条件を掲載。 [表情差分5セット](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#animavn-five-character-expressions) · [ファイル確認記録](../content/research/2026-12-17/animavn-five-character-expressions.json)
+
 収録済みの「エレベーター対決」に制作チーム公開の表情差分を追加。キャラ8人がチェックシャツとスーツの2着を着用し、立ち絵16点と表情差分192点の固定版ファイル、SHA-256、画像寸法を照合しました。総覧、キャラ別の8フォルダー、制作チームの利用条件を掲載。 [衣装と表情差分](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#meow-ai-arena-elevator-expressions) · [ファイル確認一覧](../content/research/2026-12-16/meow-ai-arena-elevator-expressions.json)
 
 咩咩の素材パックに9コマ一覧と静止スタンプ9点を追加し、原本 PNG は13点になりました。作者のループ GIF 9点は固定版に個別リンクし、パック内に CC BY 4.0 のクレジットを保持しています。 [咩咩の PNG 素材パック](https://selinlee.github.io/ai-moe-atlas/ja/characters/mk21-muse-miemie/) · [静止・動くスタンプ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#mk21-muse-miemie-chat-stickers)
@@ -413,6 +415,8 @@ Workfine の制作回顧、カワムラ と Ali の AI 4コマなど、作者の
 <a id="animations"></a>
 
 ### 🎬 アニメ・動画二次創作
+
+「AI 娘新春会の舞台裏」の第4〜7話を追加し、Bilibili 公式の累計いいね数、観測日時、投稿カバーを掲載。第1〜8話の項目を元の話数順に相互リンクしました。 [第1話から見る](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1vccqzje39) · [4件のいいね数記録](../content/research/2026-12-17/bilibili-cumulative-likes-december-17-gala-backstage.json)
 
 12月17日の再確認対象298件を照合し、公式の累計いいね数296件を更新しました。上位20件では19件で新しい数値を確認。閲覧できなかった2件は前回の確認値を掲載し、タイトルが変更された8件は元の投稿タイトルとカバー画像を照合しました。 [いいね数と再確認結果](../content/research/2026-12-17/bilibili-cumulative-likes-december-17-due-catalog.json)
 
@@ -575,6 +579,8 @@ Claude の短編やインタラクティブ動画、カバーを含む27件を�
 <a id="desktop-pets"></a>
 
 ### 🐾 ペット・インタラクティブ作品
+
+JayziLi のノベルエンジン AnimaVN を追加。固定版のタイトル画面と GitHub リリースを確認し、付属キャラ5人の表情一覧へのリンクを掲載しました。 [AnimaVN](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#animavn-visual-novel-engine)
 
 wrh-byte のクジラ娘 HUD v1.4.0 を収録。作者が指定したプラグインアイコンと透過立ち絵を固定版ファイルと照合し、配布パッケージのハッシュを確認しました。コードとキャラクター画像の利用条件をそれぞれ掲載しました。 [クジラ娘 HUD](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#wrh-byte-whale-girl-hud) · [配布パッケージの確認](../content/research/2026-12-16/wrh-byte-whale-girl-hud.json)
 
@@ -779,6 +785,8 @@ Hermes ペットと macOS スプライト版などを固定版の資料ととも
 <a id="sources"></a>
 
 ### 📚 作者の作品と出典
+
+鲸歌不吃鱼 の『サーバーが混み合っています』で明記された Honey Pie テンプレートを追加。デモ版と空の AE プロジェクト、プレビュー、PNG47点を照合し、コード、プロジェクト構造、画像の利用条件を掲載。 [Honey Pie テンプレート](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#honey-pie-whale-girl-ae-template) · [ファイル確認記録](../content/research/2026-12-17/honey-pie-whale-girl-ae-template.json)
 
 「2027 AI 娘春節祭」の中国語・英語・日本語の募集ページと集合イラストを、桃莉鸭による元の募集動画と相互にリンク。千問娘と Gemini 娘が司会を務め、暫定締切は2027年1月5日です。 [募集要項と集合イラスト](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#ai-girls-lunar-new-year-gala-2027) · [イラスト確認記録](../content/research/2026-12-17/ai-girls-lunar-new-year-gala-2027-poster.json)
 

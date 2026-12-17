@@ -1,0 +1,45 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "bvid": "BV1smCkzpEvF",
+  "url": "https://www.bilibili.com/video/BV1smCkzpEvF/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1smCkzpEvF",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-16T16:15:22.215Z",
+  "sourceSha256": "7fb5a8c78a1307a48d3f48bd29010250661d020c12263211cc49e09936a1cd5c",
+  "descriptionSha256": "1f1a14ee555f9b76f2b82cdd2c344df4c01d00584806c964088313fa2477b968",
+  "metadata": {
+    "bvid": "BV1smCkzpEvF",
+    "title": "【2027 AI娘新春会后台】第5集：青梅牛马",
+    "owner": {
+      "mid": 204549255,
+      "name": "AI娘新春会"
+    },
+    "pubdate": 1797138544,
+    "duration": 101
+  },
+  "likes": 540,
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/5a94e3fac3b2aafa4359397c32638becfd3eb5bd.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-16T16:15:23.959Z",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 240939,
+    "sha256": "6d5e77bd2ccd2bcf5886990627ded216f35be6ac01991e54430b568b9710f4c5"
+  },
+  "series": {
+    "title": "2027 AI 娘新春会后台",
+    "episode": 5,
+    "sourceSeriesTitle": "【2027 AI娘新春会后台】第5集：青梅牛马"
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/zh-Hans/all?keyword=2027%20AI%E5%A8%98%E6%96%B0%E6%98%A5%E4%BC%9A%E5%90%8E%E5%8F%B0&order=pubdate",
+    "accessedAt": "2026-12-16T16:14:36.303Z",
+    "httpStatus": 200,
+    "htmlSha256": "7efacfd3a6e80e6278f400adb6545bc9ec82976eda4ca8b538a72b5dc4a093b1",
+    "title": "【2027 AI娘新春会后台】第5集：青梅牛马",
+    "publisher": "AI娘新春会"
+  },
+  "scope": "Official Bilibili upload metadata and publisher-declared cover, verified in Chrome. The numbered episodes are connected using the original titles."
+}

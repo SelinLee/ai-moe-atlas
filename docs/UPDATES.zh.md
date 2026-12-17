@@ -288,6 +288,8 @@ Apple Music 曲目现在可从歌曲条目打开对应单曲或专辑的发行�
 
 ### 🗨️ 表情包与反应图
 
+补入 AnimaVN 的五套固定版表情：DeepSeek 与 Claude 各 10 张，Gemini、GPT、千问各 15 张。逐件核对 65 个 WebP 的 SHA-256，并保留各套署名与使用条件的入口。 [五套表情](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#animavn-five-character-expressions) · [文件核验](../content/research/2026-12-17/animavn-five-character-expressions.json)
+
 给已收录的《电梯埋雷》接入节目组发布的表情差分。八位角色各有格子衫和西装两套造型，共核对 16 张立绘和 192 张表情，逐件记录固定版文件、SHA-256 和尺寸。目录链接节目组的总览、八个角色文件夹与许可说明。 [服装与表情差分](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#meow-ai-arena-elevator-expressions) · [文件核验清单](../content/research/2026-12-16/meow-ai-arena-elevator-expressions.json)
 
 咩咩素材包加入九宫格和九张静态表情，现可下载 13 张原始 PNG。另核对作者发布的九张循环 GIF，表情条目提供逐件固定版入口，CC BY 4.0 署名随包保留。 [咩咩素材包](https://selinlee.github.io/ai-moe-atlas/zh/characters/mk21-muse-miemie/) · [静态与动态表情](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#mk21-muse-miemie-chat-stickers)
@@ -413,6 +415,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 <a id="animations"></a>
 
 ### 🎬 动画与视频二创
+
+补齐《AI 娘新春会后台》第 4–7 集。四条均附 B 站官方累计点赞、观测时间及原投稿封面。第 1–8 集已按原集数加入相邻集入口。 [从第一集开始](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1vccqzje39) · [四条点赞快照](../content/research/2026-12-17/bilibili-cumulative-likes-december-17-gala-backstage.json)
 
 12 月 17 日完成 298 条到期复查，更新 296 条官方累计点赞，另 2 条稿件不可见，沿用上次有效观测。前 20 名中的 19 条取得新数据。8 条实际改过标题的投稿已更新原标题，并逐条复核上传封面。 [点赞快照与失败记录](../content/research/2026-12-17/bilibili-cumulative-likes-december-17-due-catalog.json)
 
@@ -575,6 +579,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 <a id="desktop-pets"></a>
 
 ### 🐾 桌宠与交互项目
+
+收录 JayziLi 的 AnimaVN 视觉小说引擎，核对固定版标题画面和 GitHub 发版入口。可从项目条目打开五位示例角色的表情目录。 [AnimaVN](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#animavn-visual-novel-engine)
 
 收录 wrh-byte 的小鲸鱼娘 HUD v1.4.0。核对了作者声明的插件图标、透明底立绘和发行包哈希，并记录 MIT 代码与角色美术的逐项条件。 [小鲸鱼娘 HUD](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#wrh-byte-whale-girl-hud) · [发行包核验](../content/research/2026-12-16/wrh-byte-whale-girl-hud.json)
 
@@ -779,6 +785,8 @@ Hermes 桌宠插件、macOS 精灵帧版等新增项目附固定版说明。
 <a id="sources"></a>
 
 ### 📚 作者作品与出处
+
+补上鲸歌不吃鱼在《服务器繁忙，请稍后再试》中注明使用的 Honey Pie 模板。核对演示版和空白版两个 AE 工程、预览以及 47 张 PNG，并分别记录代码、工程结构与美术的使用条件。 [Honey Pie 模板](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#honey-pie-whale-girl-ae-template) · [工程与文件核验](../content/research/2026-12-17/honey-pie-whale-girl-ae-template.json)
 
 接入《2027 AI 娘拜年祭》的中英日征稿页与新春贺图，并与桃莉鸭的原征稿视频互链。千问娘与 Gemini 娘联合主持，页面标明暂定 2027 年 1 月 5 日截稿。 [征稿与新春贺图](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#ai-girls-lunar-new-year-gala-2027) · [配图核验](../content/research/2026-12-17/ai-girls-lunar-new-year-gala-2027-poster.json)
 
