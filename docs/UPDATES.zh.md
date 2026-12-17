@@ -36,6 +36,8 @@ SelinLee 基于社区已有角色形象，用 AI 制作三视图、参考图、�
 
 ### 🎨 角色图鉴
 
+收录甶丶的可灵娘。奇幻点灵画仙与科幻全息导演各有三档立绘，并附两套三视图、设定、Q 版和头像。13 张作者原图已逐件核对 SHA-256；含快手与可灵标志的图件通过作者固定版链接查看。 [可灵娘](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-kling/) · [逐件核验](../content/research/2026-12-17/fuh-kling-complete-original-set.json)
+
 复核 Gemini Notebook 社区拟人「の～とん」的作者头像，在角色页补上次日使用同一形象的作者文章。原帖标明这张头像为 AI 生成，博客发布的 833 × 833 PNG 与前次留存的 SHA-256 一致。 [の～とん词条](https://selinlee.github.io/ai-moe-atlas/zh/characters/senpibi-notebook-nooton/) · [头像核验](../content/research/2026-12-16/senpibi-nooton-author-portrait-link.json)
 
 补齐甶丶的 Nano Banana 娘 v1.24。新增四张不同体型的立绘、两张圆头像和一张补充设定图。素材包现有全套 13 张原始 PNG，保留作者水印、固定版出处和 CC BY-NC-SA 4.0 许可。 [Nano Banana 娘](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-nano-banana/) · [全套原图核验](../content/research/2026-12-16/fuh-nano-banana-complete-original-set.json)
@@ -785,6 +787,8 @@ Hermes 桌宠插件、macOS 精灵帧版等新增项目附固定版说明。
 <a id="sources"></a>
 
 ### 📚 作者作品与出处
+
+甶丶的 Gemini 对照新增 Titanium，更新为十四档。14 张单人立绘和新对照图均已核对，原十三档对照与作者归档版的 SHA-256 一致。保留 ZipZipPipe 原设与甶丶绘制的署名。 [十四档对照](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-gemini-fourteen-forms-comparison) · [十三档旧版](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-gemini-thirteen-forms-comparison) · [版本核验](../content/research/2026-12-17/fuh-gemini-fourteen-forms-comparison.json)
 
 补上鲸歌不吃鱼在《服务器繁忙，请稍后再试》中注明使用的 Honey Pie 模板。核对演示版和空白版两个 AE 工程、预览以及 47 张 PNG，并分别记录代码、工程结构与美术的使用条件。 [Honey Pie 模板](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#honey-pie-whale-girl-ae-template) · [工程与文件核验](../content/research/2026-12-17/honey-pie-whale-girl-ae-template.json)
 

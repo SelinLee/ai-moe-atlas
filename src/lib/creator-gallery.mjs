@@ -8,7 +8,7 @@ function identify(filename) {
   const icon = filename.match(/^(Q版|头像) ([ab])$/);
   if (icon) return { kind: icon[1] === 'Q版' ? 'chibi' : 'avatar', variant: icon[2] === 'a' ? 'fantasy' : 'tech' };
   if (filename === '三视图 奇幻' || filename === '三视图 玄幻') return { kind: 'views', variant: 'fantasy' };
-  if (filename === '三视图 科技') return { kind: 'views', variant: 'tech' };
+  if (filename === '三视图 科技' || filename === '三视图 科幻') return { kind: 'views', variant: 'tech' };
   if (filename === '补充设定') return { kind: 'notes', variant: null };
   throw new Error('Unknown gallery artwork: ' + filename);
 }

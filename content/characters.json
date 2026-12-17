@@ -1173,6 +1173,13 @@
         "evidenceKind": "browser-screenshot",
         "evidenceSha256": "7de6834be7a3da1395cde070a88276f67a0640488a7a813d7ef897b15aa423a5",
         "reviewedAt": "2026-09-28"
+      },
+      {
+        "role": "creator-published-derivative-artwork",
+        "title": "甶丶 · Gemini 十四档对照与 Titanium",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/c5af9a6f94f16a3926699d0121da71637dad3d27/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/gemini/02_%E5%AE%B6%E6%97%8F%E5%AF%B9%E6%AF%94%E5%9B%BE/%E9%A2%84%E8%A7%88_Gemini%E5%8D%81%E5%9B%9B%E6%A1%A3%E5%85%A8%E5%91%98%E5%85%A8%E5%AE%B6%E7%A6%8F%E5%AF%B9%E6%AF%94.png",
+        "publisher": "甶丶",
+        "reviewedAt": "2026-12-17"
       }
     ],
     "terms": {
@@ -11572,6 +11579,62 @@
       "zh": "已核对四张奇幻版原件和作者条款。代表图中帽徽和货箱上有 Amazon 笑箭，帽徽另有 Ergo 星形图案。产品标志的使用条件另计，图鉴提供作者原件入口。",
       "en": "Four fantasy originals were checked against the creator’s terms. The artwork shows the Amazon smile on the hat badge and crate, and the Ergo star on the badge. The marks have separate terms. The atlas links to the creator’s files.",
       "ja": "幻想版の原画4点を作者の条件と照合。代表画像には帽章と貨物箱に Amazon のスマイル、帽章に Ergo の星形があります。製品マークの条件は別途適用されます。図鑑は作者の原画にリンクします。"
+    }
+  },
+  {
+    "id": "fuh-kling",
+    "entity": "kling",
+    "kind": "reference",
+    "style": "anime",
+    "official": false,
+    "name": {
+      "zh": "可灵娘 · 甶丶",
+      "en": "Kling Girl · 甶丶",
+      "ja": "可霊（Kling）娘 · 甶丶"
+    },
+    "description": {
+      "zh": "甶丶绘制的点灵画仙和全息导演，两条设计线各有三种体型。",
+      "en": "甶丶’s painting spirit and holographic director, each drawn in three forms.",
+      "ja": "画仙とホログラム映画監督を描いた甶丶の設定。二つの衣装にそれぞれ三つの体型があります。"
+    },
+    "story": {
+      "zh": "金翠长发、摄影机发卡和极光环贯穿两套造型。玄幻版是点灵画仙，科幻版是全息导演。作者发布六张立绘、两张三视图，以及设定、Q 版和头像共 13 张。",
+      "en": "Jade-green hair, a camera hair clip and an aurora ring tie the two designs together. The fantasy version animates paintings and the sci-fi version directs holographic films. The thirteen published PNGs include six portraits, two turnarounds, a design sheet, chibis and avatars.",
+      "ja": "翠色の長髪、カメラの髪飾り、オーロラ色の輪を持つ二形態。幻想版は絵に命を吹き込む画仙、SF版はホログラム映画の監督です。作者は立ち絵6点、三面図2点、設定画、ちびキャラ、アイコンの計13点を公開。"
+    },
+    "features": {
+      "zh": "翠青渐变长发、橙色摄影机发卡，画笔勾出墨鸟，数位笔带起胶片。",
+      "en": "Gradient green hair and an orange camera clip. The fantasy brush draws ink birds and the sci-fi stylus trails film frames.",
+      "ja": "翠色のグラデーションの髪とオレンジのカメラ型髪飾り。画筆は墨絵の鳥、デジタルペンはフィルムを描きます。"
+    },
+    "author": "甶丶",
+    "authorUrl": "https://www.pixiv.net/users/72492206",
+    "source": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/e330c702dc57d01ae1e52bdf93186e8beaf91e7b/%E8%A7%92%E8%89%B2/kling/%E8%AE%BE%E5%AE%9A.md",
+    "sourceTitle": "可灵 / Kling 娘角色设定",
+    "originalPublication": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/e330c702dc57d01ae1e52bdf93186e8beaf91e7b/%E8%A7%92%E8%89%B2/kling/%E8%AE%BE%E5%AE%9A.md",
+    "sourceStatus": "creator-published",
+    "attribution": [
+      {
+        "name": "甶丶",
+        "url": "https://www.pixiv.net/users/72492206",
+        "role": "original-character",
+        "publication": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/e330c702dc57d01ae1e52bdf93186e8beaf91e7b/%E8%A7%92%E8%89%B2/kling/%E8%AE%BE%E5%AE%9A.md"
+      }
+    ],
+    "method": "upstream-ai-assisted",
+    "license": "source-only",
+    "licenseUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/e330c702dc57d01ae1e52bdf93186e8beaf91e7b/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md",
+    "downloadable": false,
+    "bg": "#ddf7ee",
+    "color": "#185e50",
+    "verifiedAt": "2026-12-17",
+    "origin": "web-collected",
+    "preview": null,
+    "assets": [],
+    "provenanceNote": {
+      "zh": "甶丶注明图件采用 CC BY-NC-SA 4.0。设定标出快手摄影机发卡与可灵双翼环。目录提供作者固定版文件链接。",
+      "en": "甶丶 lists CC BY-NC-SA 4.0 for the artwork. The design notes identify the Kuaishou camera clip and Kling winged ring as product marks. The atlas links to the author’s pinned files.",
+      "ja": "甶丶は画像に CC BY-NC-SA 4.0 を明記。設定には快手のカメラ型髪飾りと Kling の翼付きリングが製品マークとして記載されています。作者の固定版ファイルへリンクします。"
     }
   }
 ]

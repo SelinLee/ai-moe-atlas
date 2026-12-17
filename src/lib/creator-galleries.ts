@@ -12,6 +12,7 @@ import nanbeigeFiles from '../../content/research/2026-12-15/fuh-nanbeige-origin
 import ergoFiles from '../../content/research/2026-12-15/fuh-amazon-ergo-original.json';
 import qoderFiles from '../../content/research/2026-12-15/fuzhu-qoder-character-design-complete-artwork.json';
 import nanoBananaFiles from '../../content/research/2026-12-16/fuh-nano-banana-complete-original-set.json';
+import klingFiles from '../../content/research/2026-12-17/fuh-kling-complete-original-set.json';
 
 export const creatorGalleries = new Map([
   ['fuh-mai-dual-forms', creatorGallery('mai', maiPost, maiFiles)],
@@ -24,4 +25,5 @@ export const creatorGalleries = new Map([
   ['fuh-amazon-ergo-rail-conductor', pinnedCreatorGallery('ergo', ergoFiles)],
   ['fuh-qoder-cloud-messenger', pinnedCreatorGallery('qoder', qoderFiles)],
   ['fuh-nano-banana', pinnedCreatorGallery('nanobanana', nanoBananaFiles)],
+  ['fuh-kling', pinnedCreatorGallery('kling', klingFiles)],
 ]);

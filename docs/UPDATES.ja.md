@@ -36,6 +36,8 @@ SelinLee がコミュニティのキャラクターを基に、AI で三面図�
 
 ### 🎨 キャラクター図鑑
 
+甶丶の Kling 娘を追加。幻想版の画仙とSF版のホログラム監督に各3形態の立ち絵があり、三面図2点、設定画、ちびキャラ、アイコンも掲載。原画13点の SHA-256 を照合しました。快手と Kling のマークを含む絵は作者の固定版ファイルにリンクしています。 [Kling 娘](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-kling/) · [ファイル確認記録](../content/research/2026-12-17/fuh-kling-complete-original-set.json)
+
 Gemini Notebook の擬人化キャラクター「の～とん」の作者公開画像を再確認し、同じ画像が使われた翌日の記事を項目に追加。記事では AI 生成画像と明記されており、ブログの833 × 833 PNGが前回記録した SHA-256 と一致しました。 [の～とんの項目](https://selinlee.github.io/ai-moe-atlas/ja/characters/senpibi-notebook-nooton/) · [画像の確認記録](../content/research/2026-12-16/senpibi-nooton-author-portrait-link.json)
 
 甶丶の Nano Banana 娘 v1.24 の原画集を補完しました。体形の異なる立ち絵4点、丸型アイコン2点、補足設定画1点を加え、原画 PNG 全13点になりました。作者の透かし、固定版の出典、CC BY-NC-SA 4.0 の利用条件を保持しています。 [Nano Banana 娘](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-nano-banana/) · [全原画の確認記録](../content/research/2026-12-16/fuh-nano-banana-complete-original-set.json)
@@ -785,6 +787,8 @@ Hermes ペットと macOS スプライト版などを固定版の資料ととも
 <a id="sources"></a>
 
 ### 📚 作者の作品と出典
+
+甶丶の Gemini 比較図に Titanium が加わり、14形態になりました。全14点の立ち絵と新しい比較図を確認。旧13形態の画像は作者のアーカイブ版と SHA-256 が一致します。原案の ZipZipPipe と派生制作の甶丶を記載。 [14形態の比較](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-gemini-fourteen-forms-comparison) · [旧13形態の比較](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-gemini-thirteen-forms-comparison) · [版の確認記録](../content/research/2026-12-17/fuh-gemini-fourteen-forms-comparison.json)
 
 鲸歌不吃鱼 の『サーバーが混み合っています』で明記された Honey Pie テンプレートを追加。デモ版と空の AE プロジェクト、プレビュー、PNG47点を照合し、コード、プロジェクト構造、画像の利用条件を掲載。 [Honey Pie テンプレート](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#honey-pie-whale-girl-ae-template) · [ファイル確認記録](../content/research/2026-12-17/honey-pie-whale-girl-ae-template.json)
 

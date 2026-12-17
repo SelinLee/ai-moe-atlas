@@ -36,6 +36,8 @@ SelinLee used AI to make turnarounds, character sheets, doodle avatars and emote
 
 ### 🎨 Character atlas
 
+Added 甶丶’s Kling Girl. The fantasy painting spirit and sci-fi holographic director each have three portraits, with two turnarounds, a design sheet, chibis and avatars. All thirteen originals were checked by SHA-256. Artwork containing Kuaishou and Kling marks links to the author’s pinned revision. [Kling Girl](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-kling/) · [File verification](../content/research/2026-12-17/fuh-kling-complete-original-set.json)
+
 Rechecked Senpibi’s portrait of Nōton and linked the follow-up article that uses the same Gemini Notebook fan character. The post labels the portrait as AI-generated. The 833 × 833 blog PNG matched the previously recorded SHA-256. [Nōton profile](https://selinlee.github.io/ai-moe-atlas/en/characters/senpibi-notebook-nooton/) · [Portrait verification](../content/research/2026-12-16/senpibi-nooton-author-portrait-link.json)
 
 Completed the original-image pack for 甶丶’s Nano Banana Girl v1.24. Four portraits of different proportions, two round avatars and a design sheet bring the pack to all 13 original PNGs. The files retain the artist’s watermark, pinned sources and CC BY-NC-SA 4.0 terms. [Nano Banana Girl](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-nano-banana/) · [Complete set verification](../content/research/2026-12-16/fuh-nano-banana-complete-original-set.json)
@@ -785,6 +787,8 @@ The LFS hashes for all 106 Whale Girl animations in the pinned seven-character p
 <a id="sources"></a>
 
 ### 📚 Creator works & sources
+
+Added Titanium to 甶丶’s Gemini comparison. All fourteen individual portraits and the new lineup were checked. The archived thirteen-form image matches the earlier SHA-256. Credits identify ZipZipPipe for the original design and 甶丶 for the variants. [Fourteen forms](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-gemini-fourteen-forms-comparison) · [Earlier thirteen forms](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-gemini-thirteen-forms-comparison) · [Verification](../content/research/2026-12-17/fuh-gemini-fourteen-forms-comparison.json)
 
 Linked the Honey Pie template credited in 鲸歌不吃鱼’s Server Busy, Please Try Again. The two AE projects, preview and 47 PNG files were verified, with the terms for code, project structure and artwork recorded from the publisher. [Honey Pie template](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#honey-pie-whale-girl-ae-template) · [Project and file verification](../content/research/2026-12-17/honey-pie-whale-girl-ae-template.json)
 

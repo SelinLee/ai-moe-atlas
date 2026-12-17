@@ -60,3 +60,12 @@ test('pinned artist gallery sorts both forms and rejects files from another revi
   archive.files[0].commit = '0'.repeat(40);
   assert.throws(() => pinnedCreatorGallery('wan', archive), /Unverified pinned gallery image/);
 });
+
+test('Kling groups the author’s sci-fi turnaround with the technology artwork', async () => {
+  const archive = await json('research/2026-12-17/fuh-kling-complete-original-set.json');
+  const { pages } = pinnedCreatorGallery('kling', archive);
+  assert.equal(pages.length, 13);
+  const views = pages.filter(item => item.kind === 'views');
+  assert.deepEqual(views.map(item => item.variant), ['fantasy', 'tech']);
+  assert.equal(decodeURIComponent(views[1].url).split('/').at(-1), 'kling 三视图 科幻.png');
+});
