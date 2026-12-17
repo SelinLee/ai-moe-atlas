@@ -1,0 +1,47 @@
+{
+  "httpStatus": 200,
+  "accessedAt": "2026-12-17T04:18:56.076Z",
+  "url": "https://www.bilibili.com/video/BV1FSknzUEaK/",
+  "method": "isolated-headless-google-chrome",
+  "officialVideo": {
+    "bvid": "BV1FSknzUEaK",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1FSknzUEaK",
+    "observedAt": "2026-12-17T04:18:56.076Z",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "《新来的邻居》",
+    "publisher": "萤火之森QWQ",
+    "publisherId": 482116663,
+    "publicationDate": "2026-12-04",
+    "pubdate": 1796356662,
+    "likes": 495,
+    "responseSha256": "5aab4f30e02a71f6c716f527ebee4656019ea2ad76b90febb9b7f8faf3c8f4d3"
+  },
+  "cover": {
+    "declaredUrl": "http://i1.hdslb.com/bfs/archive/a2105b8cd4248c654b77e9cf34fe1502c1c84d29.jpg",
+    "url": "https://i1.hdslb.com/bfs/archive/a2105b8cd4248c654b77e9cf34fe1502c1c84d29.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-17T04:20:25.535Z",
+    "sha256": "effc754b412523955fd7980c42ca04266ab1b8dfecf1ebfd7fb30917be3183e6",
+    "sha1": "a2105b8cd4248c654b77e9cf34fe1502c1c84d29",
+    "bytes": 613937,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg"
+  },
+  "descriptionSha256": "3ee3553977d92a44e0994e0c0b43d764b9e6ef673181364683f1badd0ff72358",
+  "durationSeconds": 148,
+  "sourceSeries": {
+    "url": "https://api.bilibili.com/x/polymer/web-space/seasons_archives_list?mid=482116663&season_id=9320273&sort_reverse=false&page_num=1&page_size=100",
+    "id": 9320273,
+    "mid": 482116663,
+    "responseSha256": "7d8914f9b575078989d69d0c1c68aec1adb9503282f6d9d9e267d87df9bc9ff2",
+    "observedAt": "2026-12-17T04:18:02.675Z",
+    "total": 64,
+    "orderVerifiedThrough": 52,
+    "uploadOrder": 62,
+    "publication": "https://space.bilibili.com/482116663/lists/9320273?type=season",
+    "author": "萤火之森QWQ"
+  },
+  "scope": "Official video metadata and original cover match the creator’s current collection. The recorded sequence is publication order."
+}

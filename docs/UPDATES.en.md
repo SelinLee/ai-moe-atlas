@@ -372,6 +372,8 @@ Browse creators’ releases by format and check modeling or rigging credits and 
 
 ### 📖 Comics & serials
 
+Added uploads 53–64 from 萤火之森QWQ’s official AI GIRLS collection. All 12 entries include the original cover, a cumulative like observation and links to neighboring uploads. [Start at upload 53](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#ai-girls-upload-53-original) · [Collection and like observations](../content/research/2026-12-17/ai-girls-official-collection.json)
+
 Added two hanamori comics and cross-linked Testing the Bridge and Still Not Crossing with the later Prince Chappy Blender and AR production notes. [石橋を叩いて渡らないAI](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#hanamori-chappy-careful-bridge-comic) · [Claude 先生](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#hanamori-first-claude-teacher-comic)
 
 Added four Kawamura comics and verified the covers on their original publication pages. [Meeting for the First Time Again](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#kawamura-yoshida-astra-first-love-comic) · [Happy Pond, episode 1](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#kawamura-yoshida-happy-pond-comic-01) · [The Data That Stays After a Breakup](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#kawamura-yoshida-breakup-data-comic) · [AI Characters Crash Shōwa and Heisei TV Dramas](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#kawamura-yoshida-tv-drama-sketch-comic)

@@ -372,6 +372,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 
 ### 📖 漫画与连载
 
+萤火之森QWQ 的《AI GIRLS》补齐官方合集第 53 至 64 条投稿。12 条均附原投稿封面、累计点赞观测和相邻投稿入口，按合集投稿顺序浏览。 [从第 53 条开始](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#ai-girls-upload-53-original) · [合集与点赞核验](../content/research/2026-12-17/ai-girls-official-collection.json)
+
 新增 hanamori 两篇拟人漫画，并把《敲过石桥也不肯过》与后来记录 Blender 和 AR 的王子 Chappy 制作记互相链接。 [石橋を叩いて渡らないAI](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#hanamori-chappy-careful-bridge-comic) · [Claude 先生](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#hanamori-first-claude-teacher-comic)
 
 收录カワムラ的四篇漫画并核对原载文章封面。 [再次初见](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-yoshida-astra-first-love-comic) · [幸福池塘第一话](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-yoshida-happy-pond-comic-01) · [分手后，旧数据还在](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-yoshida-breakup-data-comic) · [AI 娘乱入昭和平成电视剧](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-yoshida-tv-drama-sketch-comic)

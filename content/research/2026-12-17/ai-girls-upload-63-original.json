@@ -1,0 +1,47 @@
+{
+  "httpStatus": 200,
+  "accessedAt": "2026-12-17T04:18:58.306Z",
+  "url": "https://www.bilibili.com/video/BV1NgCczqE84/",
+  "method": "isolated-headless-google-chrome",
+  "officialVideo": {
+    "bvid": "BV1NgCczqE84",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1NgCczqE84",
+    "observedAt": "2026-12-17T04:18:58.306Z",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "《雨滴比赛》",
+    "publisher": "萤火之森QWQ",
+    "publisherId": 482116663,
+    "publicationDate": "2026-12-08",
+    "pubdate": 1796726294,
+    "likes": 318,
+    "responseSha256": "d1c9d0c0fe0eb0951bdaa40f29a0c3384e1df7a7397f2a706ad756029d4f74c9"
+  },
+  "cover": {
+    "declaredUrl": "http://i1.hdslb.com/bfs/archive/37cb141c67463a53c03e6b397caea17472b80542.jpg",
+    "url": "https://i1.hdslb.com/bfs/archive/37cb141c67463a53c03e6b397caea17472b80542.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-17T04:20:26.872Z",
+    "sha256": "139562f63eb66adca5a7cf134c347bffb2b8e1cf5f243a6625a700c509682cf7",
+    "sha1": "37cb141c67463a53c03e6b397caea17472b80542",
+    "bytes": 635795,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg"
+  },
+  "descriptionSha256": "83ac0b90b231479f56cca76c46726e9bfb1320c617ab2adc88cc5c3a2f867407",
+  "durationSeconds": 151,
+  "sourceSeries": {
+    "url": "https://api.bilibili.com/x/polymer/web-space/seasons_archives_list?mid=482116663&season_id=9320273&sort_reverse=false&page_num=1&page_size=100",
+    "id": 9320273,
+    "mid": 482116663,
+    "responseSha256": "7d8914f9b575078989d69d0c1c68aec1adb9503282f6d9d9e267d87df9bc9ff2",
+    "observedAt": "2026-12-17T04:18:02.675Z",
+    "total": 64,
+    "orderVerifiedThrough": 52,
+    "uploadOrder": 63,
+    "publication": "https://space.bilibili.com/482116663/lists/9320273?type=season",
+    "author": "萤火之森QWQ"
+  },
+  "scope": "Official video metadata and original cover match the creator’s current collection. The recorded sequence is publication order."
+}

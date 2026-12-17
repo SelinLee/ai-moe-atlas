@@ -1,0 +1,47 @@
+{
+  "httpStatus": 200,
+  "accessedAt": "2026-12-17T04:18:58.340Z",
+  "url": "https://www.bilibili.com/video/BV1bwCdzhE3M/",
+  "method": "isolated-headless-google-chrome",
+  "officialVideo": {
+    "bvid": "BV1bwCdzhE3M",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bwCdzhE3M",
+    "observedAt": "2026-12-17T04:18:58.340Z",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "《你们才是挑战者》",
+    "publisher": "萤火之森QWQ",
+    "publisherId": 482116663,
+    "publicationDate": "2026-12-14",
+    "pubdate": 1797245465,
+    "likes": 1959,
+    "responseSha256": "5d14b1ee608dcc6a7af79ad6fdcdf86de423ef82a334d9f2331e8ca0b7cc34c3"
+  },
+  "cover": {
+    "declaredUrl": "http://i2.hdslb.com/bfs/archive/1af5c279ebd918c93481d3da36bea17c414c8e90.jpg",
+    "url": "https://i2.hdslb.com/bfs/archive/1af5c279ebd918c93481d3da36bea17c414c8e90.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-17T04:20:25.500Z",
+    "sha256": "7830b5b3f1bd835fa9ae0207f9e8e8c4f261a151426284f9ea9dec538ab7b547",
+    "sha1": "1af5c279ebd918c93481d3da36bea17c414c8e90",
+    "bytes": 502415,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg"
+  },
+  "descriptionSha256": "33cd1a9c3ce4daeb18af441d4a6815744170ff49193dcf3e2058475c67fd6157",
+  "durationSeconds": 146,
+  "sourceSeries": {
+    "url": "https://api.bilibili.com/x/polymer/web-space/seasons_archives_list?mid=482116663&season_id=9320273&sort_reverse=false&page_num=1&page_size=100",
+    "id": 9320273,
+    "mid": 482116663,
+    "responseSha256": "7d8914f9b575078989d69d0c1c68aec1adb9503282f6d9d9e267d87df9bc9ff2",
+    "observedAt": "2026-12-17T04:18:02.675Z",
+    "total": 64,
+    "orderVerifiedThrough": 52,
+    "uploadOrder": 64,
+    "publication": "https://space.bilibili.com/482116663/lists/9320273?type=season",
+    "author": "萤火之森QWQ"
+  },
+  "scope": "Official video metadata and original cover match the creator’s current collection. The recorded sequence is publication order."
+}

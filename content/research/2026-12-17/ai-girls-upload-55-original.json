@@ -1,0 +1,47 @@
+{
+  "httpStatus": 200,
+  "accessedAt": "2026-12-17T04:18:51.074Z",
+  "url": "https://www.bilibili.com/video/BV1Uey2zrEq6/",
+  "method": "isolated-headless-google-chrome",
+  "officialVideo": {
+    "bvid": "BV1Uey2zrEq6",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Uey2zrEq6",
+    "observedAt": "2026-12-17T04:18:51.074Z",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "《迷你高尔夫》",
+    "publisher": "萤火之森QWQ",
+    "publisherId": 482116663,
+    "publicationDate": "2026-11-26",
+    "pubdate": 1795668968,
+    "likes": 279,
+    "responseSha256": "645fcc92323c8bcf10e4a4564b8a83a534bb5ce2c0143d80c8186480ed7d5c6b"
+  },
+  "cover": {
+    "declaredUrl": "http://i0.hdslb.com/bfs/archive/a5ecf517279cd07c4850d3fc6c0ed94a02c2d0e1.jpg",
+    "url": "https://i0.hdslb.com/bfs/archive/a5ecf517279cd07c4850d3fc6c0ed94a02c2d0e1.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-17T04:20:20.899Z",
+    "sha256": "cc72263f156b82ad293ec8ddc25cc49b3da0a5c5d0272199e22bc7c6e51c48ef",
+    "sha1": "a5ecf517279cd07c4850d3fc6c0ed94a02c2d0e1",
+    "bytes": 667693,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg"
+  },
+  "descriptionSha256": "2c49cebed84ef2d498382fc7f0001503e1d04fabaa04eb97cfa81fdb972dff22",
+  "durationSeconds": 137,
+  "sourceSeries": {
+    "url": "https://api.bilibili.com/x/polymer/web-space/seasons_archives_list?mid=482116663&season_id=9320273&sort_reverse=false&page_num=1&page_size=100",
+    "id": 9320273,
+    "mid": 482116663,
+    "responseSha256": "7d8914f9b575078989d69d0c1c68aec1adb9503282f6d9d9e267d87df9bc9ff2",
+    "observedAt": "2026-12-17T04:18:02.675Z",
+    "total": 64,
+    "orderVerifiedThrough": 52,
+    "uploadOrder": 55,
+    "publication": "https://space.bilibili.com/482116663/lists/9320273?type=season",
+    "author": "萤火之森QWQ"
+  },
+  "scope": "Official video metadata and original cover match the creator’s current collection. The recorded sequence is publication order."
+}

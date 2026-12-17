@@ -1,0 +1,47 @@
+{
+  "httpStatus": 200,
+  "accessedAt": "2026-12-17T04:18:52.715Z",
+  "url": "https://www.bilibili.com/video/BV1Nk1uzvEyV/",
+  "method": "isolated-headless-google-chrome",
+  "officialVideo": {
+    "bvid": "BV1Nk1uzvEyV",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Nk1uzvEyV",
+    "observedAt": "2026-12-17T04:18:52.715Z",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "《全员猫娘》",
+    "publisher": "萤火之森QWQ",
+    "publisherId": 482116663,
+    "publicationDate": "2026-11-28",
+    "pubdate": 1795868020,
+    "likes": 620,
+    "responseSha256": "2841656dc3f0d4fda26be580bcfa238d5b35797ad158e11b1eaa72449015f664"
+  },
+  "cover": {
+    "declaredUrl": "http://i2.hdslb.com/bfs/archive/8f8b34f696d00f1a09cf8ae032923de4e256bc79.jpg",
+    "url": "https://i2.hdslb.com/bfs/archive/8f8b34f696d00f1a09cf8ae032923de4e256bc79.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-17T04:20:23.013Z",
+    "sha256": "3ef609587efa48d7bbe38fc53a1351ac91a36d17c1e4df44b4b4c10d2c1c1609",
+    "sha1": "8f8b34f696d00f1a09cf8ae032923de4e256bc79",
+    "bytes": 440779,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg"
+  },
+  "descriptionSha256": "a8be7b65c3677856335bbe3fb6c0d76f34700f39d9c88184edf47b86595113ce",
+  "durationSeconds": 172,
+  "sourceSeries": {
+    "url": "https://api.bilibili.com/x/polymer/web-space/seasons_archives_list?mid=482116663&season_id=9320273&sort_reverse=false&page_num=1&page_size=100",
+    "id": 9320273,
+    "mid": 482116663,
+    "responseSha256": "7d8914f9b575078989d69d0c1c68aec1adb9503282f6d9d9e267d87df9bc9ff2",
+    "observedAt": "2026-12-17T04:18:02.675Z",
+    "total": 64,
+    "orderVerifiedThrough": 52,
+    "uploadOrder": 57,
+    "publication": "https://space.bilibili.com/482116663/lists/9320273?type=season",
+    "author": "萤火之森QWQ"
+  },
+  "scope": "Official video metadata and original cover match the creator’s current collection. The recorded sequence is publication order."
+}

@@ -1,0 +1,47 @@
+{
+  "httpStatus": 200,
+  "accessedAt": "2026-12-17T04:18:49.372Z",
+  "url": "https://www.bilibili.com/video/BV187yBznEVb/",
+  "method": "isolated-headless-google-chrome",
+  "officialVideo": {
+    "bvid": "BV187yBznEVb",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV187yBznEVb",
+    "observedAt": "2026-12-17T04:18:49.372Z",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "《猫咖》",
+    "publisher": "萤火之森QWQ",
+    "publisherId": 482116663,
+    "publicationDate": "2026-11-25",
+    "pubdate": 1795588306,
+    "likes": 329,
+    "responseSha256": "0216149febc9101ce775f0e25d903852cd8faa132bae66eb414ef9319b70f0e0"
+  },
+  "cover": {
+    "declaredUrl": "http://i0.hdslb.com/bfs/archive/e44fbfc73cd88ba1cf65d2644e5ce2b8045bccff.jpg",
+    "url": "https://i0.hdslb.com/bfs/archive/e44fbfc73cd88ba1cf65d2644e5ce2b8045bccff.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-17T04:20:20.851Z",
+    "sha256": "eadc16ec1497b6f187c93b6c32b0930fce5ac01fc4bc3945ffb386e55c4de593",
+    "sha1": "e44fbfc73cd88ba1cf65d2644e5ce2b8045bccff",
+    "bytes": 699729,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg"
+  },
+  "descriptionSha256": "54c4477631d9c7e1f10544359edae83f962745d37055ddf6987c6b29033b8280",
+  "durationSeconds": 130,
+  "sourceSeries": {
+    "url": "https://api.bilibili.com/x/polymer/web-space/seasons_archives_list?mid=482116663&season_id=9320273&sort_reverse=false&page_num=1&page_size=100",
+    "id": 9320273,
+    "mid": 482116663,
+    "responseSha256": "7d8914f9b575078989d69d0c1c68aec1adb9503282f6d9d9e267d87df9bc9ff2",
+    "observedAt": "2026-12-17T04:18:02.675Z",
+    "total": 64,
+    "orderVerifiedThrough": 52,
+    "uploadOrder": 54,
+    "publication": "https://space.bilibili.com/482116663/lists/9320273?type=season",
+    "author": "萤火之森QWQ"
+  },
+  "scope": "Official video metadata and original cover match the creator’s current collection. The recorded sequence is publication order."
+}

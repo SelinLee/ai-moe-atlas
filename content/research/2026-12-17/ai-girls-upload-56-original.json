@@ -1,0 +1,47 @@
+{
+  "httpStatus": 200,
+  "accessedAt": "2026-12-17T04:18:51.122Z",
+  "url": "https://www.bilibili.com/video/BV1nc1xzqEPD/",
+  "method": "isolated-headless-google-chrome",
+  "officialVideo": {
+    "bvid": "BV1nc1xzqEPD",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1nc1xzqEPD",
+    "observedAt": "2026-12-17T04:18:51.122Z",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "《折叠帐篷》",
+    "publisher": "萤火之森QWQ",
+    "publisherId": 482116663,
+    "publicationDate": "2026-11-27",
+    "pubdate": 1795781441,
+    "likes": 318,
+    "responseSha256": "d0b7bbd9bcf8737c772cf414d8c2edc3efbb057ab8d6e1f329e01ecee232ed5c"
+  },
+  "cover": {
+    "declaredUrl": "http://i0.hdslb.com/bfs/archive/35d6b71647e9c642d92326445c564636bc5ed5fe.jpg",
+    "url": "https://i0.hdslb.com/bfs/archive/35d6b71647e9c642d92326445c564636bc5ed5fe.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-17T04:20:21.543Z",
+    "sha256": "fe855c0ed188b813c9b6a0961fe216bc2c73c8beb2662ef3f3fa110860546e13",
+    "sha1": "35d6b71647e9c642d92326445c564636bc5ed5fe",
+    "bytes": 588569,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg"
+  },
+  "descriptionSha256": "553e24c1305964c9bae6b516dac687ed5819ed839f6ced94749628ae96968674",
+  "durationSeconds": 152,
+  "sourceSeries": {
+    "url": "https://api.bilibili.com/x/polymer/web-space/seasons_archives_list?mid=482116663&season_id=9320273&sort_reverse=false&page_num=1&page_size=100",
+    "id": 9320273,
+    "mid": 482116663,
+    "responseSha256": "7d8914f9b575078989d69d0c1c68aec1adb9503282f6d9d9e267d87df9bc9ff2",
+    "observedAt": "2026-12-17T04:18:02.675Z",
+    "total": 64,
+    "orderVerifiedThrough": 52,
+    "uploadOrder": 56,
+    "publication": "https://space.bilibili.com/482116663/lists/9320273?type=season",
+    "author": "萤火之森QWQ"
+  },
+  "scope": "Official video metadata and original cover match the creator’s current collection. The recorded sequence is publication order."
+}

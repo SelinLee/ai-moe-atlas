@@ -1,0 +1,47 @@
+{
+  "httpStatus": 200,
+  "accessedAt": "2026-12-17T04:18:52.715Z",
+  "url": "https://www.bilibili.com/video/BV1cP1jzyEyb/",
+  "method": "isolated-headless-google-chrome",
+  "officialVideo": {
+    "bvid": "BV1cP1jzyEyb",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1cP1jzyEyb",
+    "observedAt": "2026-12-17T04:18:52.715Z",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "《KTV》",
+    "publisher": "萤火之森QWQ",
+    "publisherId": 482116663,
+    "publicationDate": "2026-11-29",
+    "pubdate": 1795939522,
+    "likes": 311,
+    "responseSha256": "3443bcf58850ac5568dc99ca057bd0fd429d00e56c343c1befc2e0329cb23c5c"
+  },
+  "cover": {
+    "declaredUrl": "http://i2.hdslb.com/bfs/archive/b62b7f047a32f518af4372f94246932c7640fb1e.jpg",
+    "url": "https://i2.hdslb.com/bfs/archive/b62b7f047a32f518af4372f94246932c7640fb1e.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-17T04:20:22.927Z",
+    "sha256": "6c60680a91af55d42a5b653be74479a65a839e61140d48792f7120967f310bb9",
+    "sha1": "b62b7f047a32f518af4372f94246932c7640fb1e",
+    "bytes": 637681,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg"
+  },
+  "descriptionSha256": "65a5ed34c1faaa44a526d31e134c1de641fb635a6f2a8343562dfffb14330fd0",
+  "durationSeconds": 152,
+  "sourceSeries": {
+    "url": "https://api.bilibili.com/x/polymer/web-space/seasons_archives_list?mid=482116663&season_id=9320273&sort_reverse=false&page_num=1&page_size=100",
+    "id": 9320273,
+    "mid": 482116663,
+    "responseSha256": "7d8914f9b575078989d69d0c1c68aec1adb9503282f6d9d9e267d87df9bc9ff2",
+    "observedAt": "2026-12-17T04:18:02.675Z",
+    "total": 64,
+    "orderVerifiedThrough": 52,
+    "uploadOrder": 58,
+    "publication": "https://space.bilibili.com/482116663/lists/9320273?type=season",
+    "author": "萤火之森QWQ"
+  },
+  "scope": "Official video metadata and original cover match the creator’s current collection. The recorded sequence is publication order."
+}

@@ -1,0 +1,47 @@
+{
+  "httpStatus": 200,
+  "accessedAt": "2026-12-17T04:18:56.108Z",
+  "url": "https://www.bilibili.com/video/BV12AkizNE2x/",
+  "method": "isolated-headless-google-chrome",
+  "officialVideo": {
+    "bvid": "BV12AkizNE2x",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV12AkizNE2x",
+    "observedAt": "2026-12-17T04:18:56.108Z",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "《GPT妈妈》",
+    "publisher": "萤火之森QWQ",
+    "publisherId": 482116663,
+    "publicationDate": "2026-12-02",
+    "pubdate": 1796214467,
+    "likes": 940,
+    "responseSha256": "69b4c5d696019647989efe240210be7a345d9dc8b5d1a235407ce02a7c899c0c"
+  },
+  "cover": {
+    "declaredUrl": "http://i0.hdslb.com/bfs/archive/f3b4292d97716eb49b006fc6de44a2037b5c0a53.jpg",
+    "url": "https://i0.hdslb.com/bfs/archive/f3b4292d97716eb49b006fc6de44a2037b5c0a53.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-17T04:20:23.554Z",
+    "sha256": "2f23a9ff694796cbc82c1963473c49ade9e3f9d7ab95ec5e1574ca3deb128f23",
+    "sha1": "f3b4292d97716eb49b006fc6de44a2037b5c0a53",
+    "bytes": 461331,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg"
+  },
+  "descriptionSha256": "8f19a98865bba27fcff9bdfa335ee6c436ff160c28b9282833b8d00a74ba364a",
+  "durationSeconds": 200,
+  "sourceSeries": {
+    "url": "https://api.bilibili.com/x/polymer/web-space/seasons_archives_list?mid=482116663&season_id=9320273&sort_reverse=false&page_num=1&page_size=100",
+    "id": 9320273,
+    "mid": 482116663,
+    "responseSha256": "7d8914f9b575078989d69d0c1c68aec1adb9503282f6d9d9e267d87df9bc9ff2",
+    "observedAt": "2026-12-17T04:18:02.675Z",
+    "total": 64,
+    "orderVerifiedThrough": 52,
+    "uploadOrder": 61,
+    "publication": "https://space.bilibili.com/482116663/lists/9320273?type=season",
+    "author": "萤火之森QWQ"
+  },
+  "scope": "Official video metadata and original cover match the creator’s current collection. The recorded sequence is publication order."
+}

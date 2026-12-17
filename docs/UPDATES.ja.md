@@ -372,6 +372,8 @@ Mao绒绒家园 と 狐宫静 の Live2D 原投稿を追加し、神宫凉子 �
 
 ### 📖 漫画と連載
 
+萤火之森QWQ の『AI GIRLS』公式シリーズから投稿順53〜64の12件を追加。元投稿のカバー、累計いいねの観測記録、前後の投稿へのリンクを掲載しました。 [投稿順53から見る](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#ai-girls-upload-53-original) · [シリーズといいねの照合記録](../content/research/2026-12-17/ai-girls-official-collection.json)
+
 hanamori の擬人化漫画2本を追加。「石橋を叩いて渡らないAI」と、Blender・AR による王子チャッピーの制作記を相互にリンク。 [石橋を叩いて渡らないAI](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#hanamori-chappy-careful-bridge-comic) · [Claude 先生](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#hanamori-first-claude-teacher-comic)
 
 カワムラの漫画4本を追加し、初出記事のカバーを確認しました。 [はじめましてなのかな、愛してるよ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-yoshida-astra-first-love-comic) · [しあわせ池 第1話](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-yoshida-happy-pond-comic-01) · [別れたのに、別れてくれない男](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-yoshida-breakup-data-comic) · [AI たちが昭和・平成ドラマに出演](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-yoshida-tv-drama-sketch-comic)
