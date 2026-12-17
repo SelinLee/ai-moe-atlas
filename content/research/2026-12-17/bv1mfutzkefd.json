@@ -1,0 +1,44 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "bvid": "BV1mFUTzKEFd",
+  "url": "https://www.bilibili.com/video/BV1mFUTzKEFd/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1mFUTzKEFd",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-17T04:33:21.317Z",
+  "sourceSha256": "e448e709cddd4fa22271240e5423c9fc553c30a7cdf16fca0a3c937eb374fe6c",
+  "descriptionSha256": "f1cb147eb81e1586237147e57c3936a6c27039ba43ed4cf9266dcd9ca3a71329",
+  "metadata": {
+    "bvid": "BV1mFUTzKEFd",
+    "title": "下雪了，8个AI第一次出门堆雪人",
+    "owner": {
+      "mid": 3744982187904965,
+      "name": "一支小馋猫"
+    },
+    "pubdate": 1797335509,
+    "duration": 123
+  },
+  "likes": 460,
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/03eef2f44ec535c6c6ef8d5b4baca2efcb28bd51.png",
+    "httpStatus": 200,
+    "observedAt": "2026-12-17T04:33:40.984Z",
+    "sha256": "5b6531ed880002f6169e59a2570b0c726d35dbddbba6f18a1ec1f7800ef8d2ae",
+    "bytes": 2877849,
+    "width": 1920,
+    "height": 1080
+  },
+  "descriptionCredits": [
+    {
+      "role": "credited-character-design",
+      "title": "冬冰 · AI 中转站",
+      "url": "https://space.bilibili.com/44748304"
+    },
+    {
+      "role": "credited-character-design",
+      "title": "ZipZipPipe · Kimi",
+      "url": "https://space.bilibili.com/4168597"
+    }
+  ],
+  "scope": "Verified the official Bilibili upload metadata, description credits, cumulative likes and original cover."
+}

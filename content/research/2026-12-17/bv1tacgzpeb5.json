@@ -1,0 +1,42 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1TACgzPEb5/",
+  "bvid": "BV1TACgzPEb5",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1TACgzPEb5",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-17T04:33:32.242Z",
+  "code": 0,
+  "sourceSha256": "8e1ad2c5644829cd4dae5f0505309bfa75f4f6fefb2284dcd6632814457a2030",
+  "descriptionSha256": "c337ae98483155fd1bec9b4ec1e0edce111df502b7732df92acfbda8ab55f777",
+  "metadata": {
+    "bvid": "BV1TACgzPEb5",
+    "title": "大肥与的合租日常 第二季（9），我叫unitree,你们可以叫我小树q(≧▽≦q)",
+    "owner": {
+      "name": "干物鱼小鲸",
+      "mid": 3537113121294356
+    },
+    "pubdate": 1796568653,
+    "duration": 150
+  },
+  "likes": 221,
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/aeb1c08878b56c37e3dda33c60e31ed6611cda21.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-17T04:33:39.889Z",
+    "sha256": "87ee772af013014a323f05de28af512fb7f1b14025ac361cdb848c0afa0f161c",
+    "bytes": 215343,
+    "width": 1920,
+    "height": 1080
+  },
+  "series": {
+    "url": "https://api.bilibili.com/x/polymer/web-space/seasons_archives_list?mid=3537113121294356&season_id=9640917&sort_reverse=false&page_num=1&page_size=100",
+    "responseSha256": "fe0bb844b78f0b5f2c7a75cf2d109cbb2e1ca6aa1f4a47cb78d263cdf0854066",
+    "observedAt": "2026-12-17T04:32:53.892Z",
+    "id": 9640917,
+    "title": "大肥鱼的合租日常，第二季",
+    "publisherId": 3537113121294356,
+    "total": 13,
+    "episode": 9
+  },
+  "scope": "Official cumulative likes, upload identity, and original cover were verified against Bilibili. The creator collection confirms series membership and upload order."
+}

@@ -426,6 +426,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 
 ### 🎬 动画与视频二创
 
+补齐《大肥鱼的合租日常》第二季第 7–10 集及 1–9 集合辑。第 6 集可接着打开第 7 集，合辑收录各集原投稿入口。另新增堆雪人、千问大小姐和小小姐三条二创，按官赞入榜并补齐原封面。 [第二季第 7 集](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1jt1izfejq) · [1–9 集合辑](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1d8cczxesq) · [合租日常点赞快照](../content/research/2026-12-17/bilibili-cumulative-likes-december-17-fat-fish-roommates-s2.json) · [堆雪人与千问点赞快照](../content/research/2026-12-17/bilibili-cumulative-likes-december-17-snow-and-qwen.json)
+
 补齐《AI 娘新春会后台》第 4–7 集。四条均附 B 站官方累计点赞、观测时间及原投稿封面。第 1–8 集已按原集数加入相邻集入口。 [从第一集开始](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1vccqzje39) · [四条点赞快照](../content/research/2026-12-17/bilibili-cumulative-likes-december-17-gala-backstage.json)
 
 12 月 17 日完成 298 条到期复查，更新 296 条官方累计点赞，另 2 条稿件不可见，沿用上次有效观测。前 20 名中的 19 条取得新数据。8 条实际改过标题的投稿已更新原标题，并逐条复核上传封面。 [点赞快照与失败记录](../content/research/2026-12-17/bilibili-cumulative-likes-december-17-due-catalog.json)
@@ -589,6 +591,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 <a id="desktop-pets"></a>
 
 ### 🐾 桌宠与交互项目
+
+收录 DeskDorm 的白龙、哈基米和小克。核对项目原封面、三张头像及头像使用条件，保留 ZipZipPipe 与小克设定图作者家妻是一里的署名。发行页 SHA-256 与作者另附校验值一致。 [DeskDorm](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#desk-dorm-ai-girls) · [封面与署名核验](../content/research/2026-12-17/deskdorm-ai-girls.json)
 
 收录 JayziLi 的 AnimaVN 视觉小说引擎，核对固定版标题画面和 GitHub 发版入口。可从项目条目打开五位示例角色的表情目录。 [AnimaVN](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#animavn-visual-novel-engine)
 

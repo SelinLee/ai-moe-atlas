@@ -1,0 +1,42 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1jt1izfEjq/",
+  "bvid": "BV1jt1izfEjq",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jt1izfEjq",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-17T04:33:30.396Z",
+  "code": 0,
+  "sourceSha256": "67b674cb7d17079a252f527156b21343dd0bc927d442f7497e076b8064329b84",
+  "descriptionSha256": "c337ae98483155fd1bec9b4ec1e0edce111df502b7732df92acfbda8ab55f777",
+  "metadata": {
+    "bvid": "BV1jt1izfEjq",
+    "title": "大肥鱼的合租日常 第二季（7），小克你好香(●'◡'●)",
+    "owner": {
+      "name": "干物鱼小鲸",
+      "mid": 3537113121294356
+    },
+    "pubdate": 1796134475,
+    "duration": 206
+  },
+  "likes": 908,
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/d005bea9fd833d0a2925f6c2fb75299ce028bd58.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-17T04:33:36.987Z",
+    "sha256": "bb76d3e24a4e75fcde6e79671aff718ee354441b76bf6ba953837ea10e070b75",
+    "bytes": 187307,
+    "width": 1920,
+    "height": 1080
+  },
+  "series": {
+    "url": "https://api.bilibili.com/x/polymer/web-space/seasons_archives_list?mid=3537113121294356&season_id=9640917&sort_reverse=false&page_num=1&page_size=100",
+    "responseSha256": "fe0bb844b78f0b5f2c7a75cf2d109cbb2e1ca6aa1f4a47cb78d263cdf0854066",
+    "observedAt": "2026-12-17T04:32:53.892Z",
+    "id": 9640917,
+    "title": "大肥鱼的合租日常，第二季",
+    "publisherId": 3537113121294356,
+    "total": 13,
+    "episode": 7
+  },
+  "scope": "Official cumulative likes, upload identity, and original cover were verified against Bilibili. The creator collection confirms series membership and upload order."
+}

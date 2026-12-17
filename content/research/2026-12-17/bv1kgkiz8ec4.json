@@ -1,0 +1,42 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1kgkiz8EC4/",
+  "bvid": "BV1kgkiz8EC4",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kgkiz8EC4",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-17T04:33:30.376Z",
+  "code": 0,
+  "sourceSha256": "3a0bae3b490c3624a48dc2dee021c238d2c3d8ee656593b0c141742d7f393ff3",
+  "descriptionSha256": "6fa557980ab079b27cdaac5f79667cbda921696b2edd420ca98c5db76293072b",
+  "metadata": {
+    "bvid": "BV1kgkiz8EC4",
+    "title": "大肥鱼的合租日常 第二季（8），新朋友，女仆机器人，小树q(≧▽≦q)",
+    "owner": {
+      "name": "干物鱼小鲸",
+      "mid": 3537113121294356
+    },
+    "pubdate": 1796212881,
+    "duration": 177
+  },
+  "likes": 452,
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/8004e29e1de3204eb88d3891f435c364cbc35af0.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-17T04:33:38.418Z",
+    "sha256": "4ab900a69de9d619850cd7a287f854f080c5851d4e246fe31eada3d5625e952e",
+    "bytes": 158893,
+    "width": 1576,
+    "height": 886
+  },
+  "series": {
+    "url": "https://api.bilibili.com/x/polymer/web-space/seasons_archives_list?mid=3537113121294356&season_id=9640917&sort_reverse=false&page_num=1&page_size=100",
+    "responseSha256": "fe0bb844b78f0b5f2c7a75cf2d109cbb2e1ca6aa1f4a47cb78d263cdf0854066",
+    "observedAt": "2026-12-17T04:32:53.892Z",
+    "id": 9640917,
+    "title": "大肥鱼的合租日常，第二季",
+    "publisherId": 3537113121294356,
+    "total": 13,
+    "episode": 8
+  },
+  "scope": "Official cumulative likes, upload identity, and original cover were verified against Bilibili. The creator collection confirms series membership and upload order."
+}

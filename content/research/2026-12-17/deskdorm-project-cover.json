@@ -1,0 +1,110 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "publication": "https://github.com/shikuawo/DeskDorm/blob/969eb6bf1d02519f3855211b57076a9bc6504ec1/README.md",
+  "earlierEvidence": {
+    "path": "content/research/2026-12-17/deskdorm-ai-girls.json",
+    "sha256": "77ecaae1a5db623fcc01eac90d1c8536c632c27a222fbe990b13db5ea0fe5fa9",
+    "kind": "browser-metadata-extract"
+  },
+  "document": {
+    "path": "README.md",
+    "url": "https://github.com/shikuawo/DeskDorm/blob/969eb6bf1d02519f3855211b57076a9bc6504ec1/README.md",
+    "rawUrl": "https://raw.githubusercontent.com/shikuawo/DeskDorm/969eb6bf1d02519f3855211b57076a9bc6504ec1/README.md",
+    "sha256": "63158d583475b77658047b8a0f8a793353748465394d41b7dd1d47f9967dae3e",
+    "gitBlob": "d6e3808f87452d87cfb4270b7bd6ea61a67a7f2b",
+    "bytes": 10656,
+    "httpStatus": 200,
+    "observedAt": "2026-12-17T04:34:24.420Z",
+    "claims": [
+      {
+        "line": 3,
+        "text": "![DeskDorm：三只 AI 娘，住进你的桌面](docs/images/cover.webp)"
+      },
+      {
+        "line": 5,
+        "text": "![Windows 10/11](https://img.shields.io/badge/Windows-10%2F11-lightgrey) ![v1.0.0 15fps](https://img.shields.io/badge/v1.0.0-15%20fps%20%E7%89%88-blueviolet) [![代码 MIT](https://img.shields.io/badge/%E4%BB%A3%E7%A0%81-MIT-blue)](LICENSE) [![角色 CC BY-NC-SA 4.0](https://img.shields.io/badge/%E8%A7%92%E8%89%B2-CC%20BY--NC--SA%204.0-orange)](LICENSE-ART.md)"
+      },
+      {
+        "line": 9,
+        "text": "![小克、白龙、哈基米](docs/images/characters.webp)"
+      },
+      {
+        "line": 11,
+        "text": "> 非官方同人，与 Anthropic、OpenAI、Google 无关。角色出自 B 站 ZipZipPipe 的 AI 拟人二创，见[作者与致谢](#作者与致谢)。"
+      },
+      {
+        "line": 15,
+        "text": "![认真摸鱼：打扫、伸懒腰、盯尾巴、哼歌、偷偷练飞](docs/images/daily.webp)"
+      },
+      {
+        "line": 21,
+        "text": "![能拎能甩：哈基米被拎起来还挺开心](docs/images/grab.webp)"
+      },
+      {
+        "line": 23,
+        "text": "![戳多了会生气：扭过头去不理你](docs/images/poke.webp)"
+      },
+      {
+        "line": 29,
+        "text": "![越熟越不一样：刚认识的白龙，摸个头都僵着](docs/images/bond.webp)"
+      },
+      {
+        "line": 31,
+        "text": "![能聊会记：说一句「周五要交报告」，她记进待办和倒数日](docs/images/chat.webp)"
+      },
+      {
+        "line": 33,
+        "text": "![小克和哈基米的面板](docs/images/panels.webp)"
+      },
+      {
+        "line": 125,
+        "text": "## 作者与致谢"
+      },
+      {
+        "line": 127,
+        "text": "- **共同作者**：[家妻是一里](https://space.bilibili.com/394862112)（B 站），做了小克的多视图设定图。"
+      },
+      {
+        "line": 128,
+        "text": "- **角色出处**：B 站 **ZipZipPipe** 的 AI 拟人二创。白龙是 GPT 娘，小克是 Claude 娘，哈基米是 Gemini 娘。DeskDorm 按这些设定用 AI 生图工具重画了立绘和动作图，性格、台词和动作是 DeskDorm 的二创。原作者有异议请提 Issue，会马上改或下架。"
+      },
+      {
+        "line": 131,
+        "text": "## 授权"
+      },
+      {
+        "line": 133,
+        "text": "- **代码**：[MIT](LICENSE)，面板上的小图标也算在里面。"
+      },
+      {
+        "line": 134,
+        "text": "- **角色**（立绘、头像、图标里的角色形象，以及名字、人设、台词）：[CC BY-NC-SA 4.0](LICENSE-ART.md)，署名、不商用、相同方式共享。"
+      },
+      {
+        "line": 135,
+        "text": "- 包里的 `godot\\` 是 Godot 4.7.2 原版程序（MIT），许可见 `godot\\LICENSE.txt`。"
+      }
+    ],
+    "gitBlobSha": "d6e3808f87452d87cfb4270b7bd6ea61a67a7f2b",
+    "commit": "969eb6bf1d02519f3855211b57076a9bc6504ec1"
+  },
+  "declaration": {
+    "line": 3,
+    "text": "![DeskDorm：三只 AI 娘，住进你的桌面](docs/images/cover.webp)"
+  },
+  "image": {
+    "path": "docs/images/cover.webp",
+    "url": "https://github.com/shikuawo/DeskDorm/blob/969eb6bf1d02519f3855211b57076a9bc6504ec1/docs/images/cover.webp",
+    "rawUrl": "https://raw.githubusercontent.com/shikuawo/DeskDorm/969eb6bf1d02519f3855211b57076a9bc6504ec1/docs/images/cover.webp",
+    "commit": "969eb6bf1d02519f3855211b57076a9bc6504ec1",
+    "gitBlob": "2ee2b8f770ec906da370e534ac23750fd28cb2b9",
+    "sha256": "b05cb1cc6ac66f68b867a4789342fa3ec5043c4a0a1a7f90c0d861169795c903",
+    "bytes": 34920,
+    "width": 1280,
+    "height": 720,
+    "format": "webp",
+    "httpStatus": 200,
+    "observedAt": "2026-12-17T04:36:13.684Z",
+    "gitBlobSha": "2ee2b8f770ec906da370e534ac23750fd28cb2b9"
+  }
+}

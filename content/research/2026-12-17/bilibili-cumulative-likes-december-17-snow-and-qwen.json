@@ -1,0 +1,51 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "contextUrl": "https://www.bilibili.com/zh-Hans",
+  "contextHttpStatus": 200,
+  "capturedAt": "2026-12-17T04:33:25.048Z",
+  "source": "bilibili-view-api",
+  "metric": "total-likes",
+  "field": "data.stat.like",
+  "scope": "selected-catalog-and-candidates",
+  "videos": [
+    {
+      "bvid": "BV1mFUTzKEFd",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1mFUTzKEFd",
+      "observedAt": "2026-12-17T04:33:21.317Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "下雪了，8个AI第一次出门堆雪人",
+      "publisher": "一支小馋猫",
+      "publisherId": 3744982187904965,
+      "pubdate": 1797335509,
+      "publicationDate": "2026-12-15",
+      "likes": 460
+    },
+    {
+      "bvid": "BV1Hq15zVE4F",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Hq15zVE4F",
+      "observedAt": "2026-12-17T04:33:22.922Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "家养ai太花token了:千问大小姐驾到！【AI整活放映厅】",
+      "publisher": "中分_背带裤",
+      "publisherId": 3706939525564443,
+      "pubdate": 1795917142,
+      "publicationDate": "2026-11-29",
+      "likes": 2358
+    },
+    {
+      "bvid": "BV1HuCMzHECS",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1HuCMzHECS",
+      "observedAt": "2026-12-17T04:33:25.048Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "家养ai太花token了:千问小小姐来啦【AI整活放映厅】",
+      "publisher": "中分_背带裤",
+      "publisherId": 3706939525564443,
+      "pubdate": 1796525297,
+      "publicationDate": "2026-12-06",
+      "likes": 2160
+    }
+  ]
+}

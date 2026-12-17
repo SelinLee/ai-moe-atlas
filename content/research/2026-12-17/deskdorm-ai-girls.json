@@ -1,0 +1,367 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://github.com/shikuawo/DeskDorm/blob/969eb6bf1d02519f3855211b57076a9bc6504ec1/README.md",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-17T04:34:24.420Z",
+  "repository": "shikuawo/DeskDorm",
+  "commit": "969eb6bf1d02519f3855211b57076a9bc6504ec1",
+  "treeResponseSha256": "990fb88b82d6607b6c863c14af55624d625df203898c9a5eef03b35aab10fc43",
+  "pinnedReadme": {
+    "path": "README.md",
+    "url": "https://github.com/shikuawo/DeskDorm/blob/969eb6bf1d02519f3855211b57076a9bc6504ec1/README.md",
+    "rawUrl": "https://raw.githubusercontent.com/shikuawo/DeskDorm/969eb6bf1d02519f3855211b57076a9bc6504ec1/README.md",
+    "sha256": "63158d583475b77658047b8a0f8a793353748465394d41b7dd1d47f9967dae3e",
+    "gitBlob": "d6e3808f87452d87cfb4270b7bd6ea61a67a7f2b",
+    "bytes": 10656,
+    "httpStatus": 200,
+    "observedAt": "2026-12-17T04:34:24.420Z",
+    "claims": [
+      {
+        "line": 3,
+        "text": "![DeskDorm：三只 AI 娘，住进你的桌面](docs/images/cover.webp)"
+      },
+      {
+        "line": 5,
+        "text": "![Windows 10/11](https://img.shields.io/badge/Windows-10%2F11-lightgrey) ![v1.0.0 15fps](https://img.shields.io/badge/v1.0.0-15%20fps%20%E7%89%88-blueviolet) [![代码 MIT](https://img.shields.io/badge/%E4%BB%A3%E7%A0%81-MIT-blue)](LICENSE) [![角色 CC BY-NC-SA 4.0](https://img.shields.io/badge/%E8%A7%92%E8%89%B2-CC%20BY--NC--SA%204.0-orange)](LICENSE-ART.md)"
+      },
+      {
+        "line": 9,
+        "text": "![小克、白龙、哈基米](docs/images/characters.webp)"
+      },
+      {
+        "line": 11,
+        "text": "> 非官方同人，与 Anthropic、OpenAI、Google 无关。角色出自 B 站 ZipZipPipe 的 AI 拟人二创，见[作者与致谢](#作者与致谢)。"
+      },
+      {
+        "line": 15,
+        "text": "![认真摸鱼：打扫、伸懒腰、盯尾巴、哼歌、偷偷练飞](docs/images/daily.webp)"
+      },
+      {
+        "line": 21,
+        "text": "![能拎能甩：哈基米被拎起来还挺开心](docs/images/grab.webp)"
+      },
+      {
+        "line": 23,
+        "text": "![戳多了会生气：扭过头去不理你](docs/images/poke.webp)"
+      },
+      {
+        "line": 29,
+        "text": "![越熟越不一样：刚认识的白龙，摸个头都僵着](docs/images/bond.webp)"
+      },
+      {
+        "line": 31,
+        "text": "![能聊会记：说一句「周五要交报告」，她记进待办和倒数日](docs/images/chat.webp)"
+      },
+      {
+        "line": 33,
+        "text": "![小克和哈基米的面板](docs/images/panels.webp)"
+      },
+      {
+        "line": 125,
+        "text": "## 作者与致谢"
+      },
+      {
+        "line": 127,
+        "text": "- **共同作者**：[家妻是一里](https://space.bilibili.com/394862112)（B 站），做了小克的多视图设定图。"
+      },
+      {
+        "line": 128,
+        "text": "- **角色出处**：B 站 **ZipZipPipe** 的 AI 拟人二创。白龙是 GPT 娘，小克是 Claude 娘，哈基米是 Gemini 娘。DeskDorm 按这些设定用 AI 生图工具重画了立绘和动作图，性格、台词和动作是 DeskDorm 的二创。原作者有异议请提 Issue，会马上改或下架。"
+      },
+      {
+        "line": 131,
+        "text": "## 授权"
+      },
+      {
+        "line": 133,
+        "text": "- **代码**：[MIT](LICENSE)，面板上的小图标也算在里面。"
+      },
+      {
+        "line": 134,
+        "text": "- **角色**（立绘、头像、图标里的角色形象，以及名字、人设、台词）：[CC BY-NC-SA 4.0](LICENSE-ART.md)，署名、不商用、相同方式共享。"
+      },
+      {
+        "line": 135,
+        "text": "- 包里的 `godot\\` 是 Godot 4.7.2 原版程序（MIT），许可见 `godot\\LICENSE.txt`。"
+      }
+    ]
+  },
+  "codeTerms": {
+    "path": "LICENSE",
+    "url": "https://github.com/shikuawo/DeskDorm/blob/969eb6bf1d02519f3855211b57076a9bc6504ec1/LICENSE",
+    "rawUrl": "https://raw.githubusercontent.com/shikuawo/DeskDorm/969eb6bf1d02519f3855211b57076a9bc6504ec1/LICENSE",
+    "sha256": "c9ec60eaaffb7b0062bbfa3edb5c1d3e36a650915fa30ef12a7ece59e860a7fd",
+    "gitBlob": "27284594d04bce79d12a799dbbc8d7ac378abf69",
+    "bytes": 1401,
+    "httpStatus": 200,
+    "observedAt": "2026-12-17T04:34:24.418Z",
+    "claims": [
+      {
+        "line": 1,
+        "text": "MIT License"
+      },
+      {
+        "line": 7,
+        "text": "in the Software without restriction, including without limitation the rights"
+      },
+      {
+        "line": 8,
+        "text": "to use, copy, modify, merge, publish, distribute, sublicense, and/or sell"
+      },
+      {
+        "line": 9,
+        "text": "copies of the Software, and to permit persons to whom the Software is"
+      },
+      {
+        "line": 16,
+        "text": "IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,"
+      },
+      {
+        "line": 24,
+        "text": "The MIT License above covers the source code only. Character artwork and"
+      },
+      {
+        "line": 25,
+        "text": "character designs (the sprite sets pets/*/sprites_*/, pets/*/ui/face.png,"
+      },
+      {
+        "line": 26,
+        "text": "pets/*/icon.png, pets/*/icon.ico, manager/hub.ico, and the characters' names,"
+      },
+      {
+        "line": 27,
+        "text": "personas and dialogue) are licensed separately under CC BY-NC-SA 4.0 — see"
+      },
+      {
+        "line": 28,
+        "text": "LICENSE-ART.md."
+      }
+    ]
+  },
+  "artTerms": {
+    "path": "LICENSE-ART.md",
+    "url": "https://github.com/shikuawo/DeskDorm/blob/969eb6bf1d02519f3855211b57076a9bc6504ec1/LICENSE-ART.md",
+    "rawUrl": "https://raw.githubusercontent.com/shikuawo/DeskDorm/969eb6bf1d02519f3855211b57076a9bc6504ec1/LICENSE-ART.md",
+    "sha256": "82a3da019246ae03c5ffe0ffecd5332aa2e5b350f8d1ff699c543a6876cc078d",
+    "gitBlob": "4b87a7648eb811ca61aa275770877727020ae0d8",
+    "bytes": 1997,
+    "httpStatus": 200,
+    "observedAt": "2026-12-17T04:34:24.417Z",
+    "claims": [
+      {
+        "line": 1,
+        "text": "# 角色立绘与设定授权 · CC BY-NC-SA 4.0"
+      },
+      {
+        "line": 3,
+        "text": "DeskDorm 里的角色立绘与设定采用"
+      },
+      {
+        "line": 4,
+        "text": "**[知识共享 署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)**，包括："
+      },
+      {
+        "line": 7,
+        "text": "- 面板头像（`pets/*/ui/face.png`）、桌宠图标（`pets/*/icon.png`、`pets/*/icon.ico`）、管理器图标（`manager/hub.ico`）；"
+      },
+      {
+        "line": 10,
+        "text": "程序代码（含面板上的小图标 `pets/*/ui/menu/`）按 [MIT](LICENSE)。"
+      },
+      {
+        "line": 14,
+        "text": "- **署名**：注明 DeskDorm 以及下面列出的原作者；"
+      },
+      {
+        "line": 16,
+        "text": "- **相同方式共享**：基于这些素材的衍生作品也要用 CC BY-NC-SA 4.0 发布。"
+      },
+      {
+        "line": 18,
+        "text": "## 原作者与来源"
+      },
+      {
+        "line": 20,
+        "text": "这些角色都是社区对 AI 产品的拟人二创，DeskDorm 的立绘由 AI 生图工具按以下设定重新绘制："
+      },
+      {
+        "line": 22,
+        "text": "| 角色 | 设定来源 |"
+      },
+      {
+        "line": 24,
+        "text": "| 白龙 | GPT 娘：B 站 **ZipZipPipe**（冷静话少、嘴硬心软的性格，台词和动作是 DeskDorm 的二创） |"
+      },
+      {
+        "line": 25,
+        "text": "| 小克 | Claude 娘：B 站 **ZipZipPipe**（慢慢跟你熟起来的性格，台词和动作是 DeskDorm 的二创）；多视图设定图：[家妻是一里](https://space.bilibili.com/394862112)（B 站），DeskDorm 共同作者 |"
+      },
+      {
+        "line": 26,
+        "text": "| 哈基米 | Gemini 娘：B 站 **ZipZipPipe**（元气又有点小坏的猫猫性格，台词和动作是 DeskDorm 的二创） |"
+      },
+      {
+        "line": 28,
+        "text": "社区既有设定的权利以原作者为准。"
+      },
+      {
+        "line": 32,
+        "text": "如果你是原作者并且对使用方式有异议，请在 GitHub 提 Issue，我们会第一时间修改或移除。"
+      }
+    ]
+  },
+  "releasedArtwork": [
+    {
+      "path": "docs/images/characters.webp",
+      "url": "https://github.com/shikuawo/DeskDorm/blob/969eb6bf1d02519f3855211b57076a9bc6504ec1/docs/images/characters.webp",
+      "rawUrl": "https://raw.githubusercontent.com/shikuawo/DeskDorm/969eb6bf1d02519f3855211b57076a9bc6504ec1/docs/images/characters.webp",
+      "commit": "969eb6bf1d02519f3855211b57076a9bc6504ec1",
+      "gitBlob": "87f0bc0e5dbe024e1af06e54f74fe0e7fbb549ad",
+      "sha256": "b6545d0f0b25f90a5c6115daf74e5c171f979bcfb11c1c85c3031770421a66c3",
+      "bytes": 53688,
+      "width": 1280,
+      "height": 595,
+      "format": "webp",
+      "httpStatus": 200,
+      "observedAt": "2026-12-17T04:36:13.708Z"
+    },
+    {
+      "path": "docs/images/cover.webp",
+      "url": "https://github.com/shikuawo/DeskDorm/blob/969eb6bf1d02519f3855211b57076a9bc6504ec1/docs/images/cover.webp",
+      "rawUrl": "https://raw.githubusercontent.com/shikuawo/DeskDorm/969eb6bf1d02519f3855211b57076a9bc6504ec1/docs/images/cover.webp",
+      "commit": "969eb6bf1d02519f3855211b57076a9bc6504ec1",
+      "gitBlob": "2ee2b8f770ec906da370e534ac23750fd28cb2b9",
+      "sha256": "b05cb1cc6ac66f68b867a4789342fa3ec5043c4a0a1a7f90c0d861169795c903",
+      "bytes": 34920,
+      "width": 1280,
+      "height": 720,
+      "format": "webp",
+      "httpStatus": 200,
+      "observedAt": "2026-12-17T04:36:13.684Z"
+    },
+    {
+      "path": "pets/bailong/ui/face.png",
+      "url": "https://github.com/shikuawo/DeskDorm/blob/969eb6bf1d02519f3855211b57076a9bc6504ec1/pets/bailong/ui/face.png",
+      "rawUrl": "https://raw.githubusercontent.com/shikuawo/DeskDorm/969eb6bf1d02519f3855211b57076a9bc6504ec1/pets/bailong/ui/face.png",
+      "commit": "969eb6bf1d02519f3855211b57076a9bc6504ec1",
+      "gitBlob": "3b2cebeda1ad98c36db01fab980dde83f7dc8a13",
+      "sha256": "cfb8a2c45dc2c0c8f6cbe5f49ba645e3056727981afba6d793c499d4aad80465",
+      "bytes": 463130,
+      "width": 512,
+      "height": 512,
+      "format": "png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-17T04:36:14.164Z"
+    },
+    {
+      "path": "pets/hajimi/ui/face.png",
+      "url": "https://github.com/shikuawo/DeskDorm/blob/969eb6bf1d02519f3855211b57076a9bc6504ec1/pets/hajimi/ui/face.png",
+      "rawUrl": "https://raw.githubusercontent.com/shikuawo/DeskDorm/969eb6bf1d02519f3855211b57076a9bc6504ec1/pets/hajimi/ui/face.png",
+      "commit": "969eb6bf1d02519f3855211b57076a9bc6504ec1",
+      "gitBlob": "8fbf33b3d39fd8fb96339e6dcb9c170046a19f9e",
+      "sha256": "3d416ebcbab9d0eba717468e7aa9c5c3ccc1a7cd5251d584eeea2c75ddd1de70",
+      "bytes": 435403,
+      "width": 512,
+      "height": 512,
+      "format": "png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-17T04:36:14.287Z"
+    },
+    {
+      "path": "pets/xiaoke/ui/face.png",
+      "url": "https://github.com/shikuawo/DeskDorm/blob/969eb6bf1d02519f3855211b57076a9bc6504ec1/pets/xiaoke/ui/face.png",
+      "rawUrl": "https://raw.githubusercontent.com/shikuawo/DeskDorm/969eb6bf1d02519f3855211b57076a9bc6504ec1/pets/xiaoke/ui/face.png",
+      "commit": "969eb6bf1d02519f3855211b57076a9bc6504ec1",
+      "gitBlob": "0d93ad047d67d628fbae06c1e8dea081f4b3dabb",
+      "sha256": "4de4dbadbbc2d4ac1fa7fe3bfef91da3156f610918e83b4c95e9f797cc771caa",
+      "bytes": 473060,
+      "width": 512,
+      "height": 512,
+      "format": "png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-17T04:36:14.253Z"
+    }
+  ],
+  "projectIcons": [
+    {
+      "path": "pets/bailong/icon.png",
+      "url": "https://github.com/shikuawo/DeskDorm/blob/969eb6bf1d02519f3855211b57076a9bc6504ec1/pets/bailong/icon.png",
+      "rawUrl": "https://raw.githubusercontent.com/shikuawo/DeskDorm/969eb6bf1d02519f3855211b57076a9bc6504ec1/pets/bailong/icon.png",
+      "sha256": "7403bdb8ec98778b8a2da665bc1b818507eb42378cf632c015fa357d694d4e36",
+      "gitBlob": "998ca3c6272f08d8fde489758c80e3d2650b41b1",
+      "bytes": 89930,
+      "httpStatus": 200,
+      "observedAt": "2026-12-17T04:34:24.554Z",
+      "width": 256,
+      "height": 256,
+      "format": "png"
+    },
+    {
+      "path": "pets/hajimi/icon.png",
+      "url": "https://github.com/shikuawo/DeskDorm/blob/969eb6bf1d02519f3855211b57076a9bc6504ec1/pets/hajimi/icon.png",
+      "rawUrl": "https://raw.githubusercontent.com/shikuawo/DeskDorm/969eb6bf1d02519f3855211b57076a9bc6504ec1/pets/hajimi/icon.png",
+      "sha256": "e7782842548d97f3bc3876a49caf01c28be724386a3e2a97cb1e2ac1c8ff6ad2",
+      "gitBlob": "2c393048c7a9d36e071bea89dcfa6815180cf887",
+      "bytes": 94833,
+      "httpStatus": 200,
+      "observedAt": "2026-12-17T04:34:24.680Z",
+      "width": 256,
+      "height": 256,
+      "format": "png"
+    },
+    {
+      "path": "pets/xiaoke/icon.png",
+      "url": "https://github.com/shikuawo/DeskDorm/blob/969eb6bf1d02519f3855211b57076a9bc6504ec1/pets/xiaoke/icon.png",
+      "rawUrl": "https://raw.githubusercontent.com/shikuawo/DeskDorm/969eb6bf1d02519f3855211b57076a9bc6504ec1/pets/xiaoke/icon.png",
+      "sha256": "fa24a4a9bbc8fe304251e00dd4e569fed4541137a977ba7c7a1b78756667ab00",
+      "gitBlob": "e088edb4acc002dbc1195ca3d9df0a9007f30c74",
+      "bytes": 89799,
+      "httpStatus": 200,
+      "observedAt": "2026-12-17T04:34:24.600Z",
+      "width": 256,
+      "height": 256,
+      "format": "png"
+    }
+  ],
+  "release": {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/shikuawo/DeskDorm/releases/download/v1.0.0/DeskDorm-v1.0.0-win64-15fps.zip",
+        "digest": "sha256:70e5bd5913d162774f763e1a1089791e37c977fd5338c2264e89f6ebcdc90151",
+        "name": "DeskDorm-v1.0.0-win64-15fps.zip",
+        "size": 1156488314
+      },
+      {
+        "browser_download_url": "https://github.com/shikuawo/DeskDorm/releases/download/v1.0.0/DeskDorm-v1.0.0-win64-15fps.zip.sha256",
+        "digest": "sha256:7eed13c10d0c8f241c7bab52dbbbb4aa606acb8b287ce7698100b074fbfe1f61",
+        "name": "DeskDorm-v1.0.0-win64-15fps.zip.sha256",
+        "size": 99
+      }
+    ],
+    "html_url": "https://github.com/shikuawo/DeskDorm/releases/tag/v1.0.0",
+    "published_at": "2026-12-13T16:08:33Z",
+    "tag_name": "v1.0.0",
+    "ref": {
+      "object": {
+        "sha": "49052c30c3cd98668128aff4e85e1dc43fb67633",
+        "type": "commit",
+        "url": "https://api.github.com/repos/shikuawo/DeskDorm/git/commits/49052c30c3cd98668128aff4e85e1dc43fb67633"
+      },
+      "ref": "refs/tags/v1.0.0"
+    },
+    "checksum": {
+      "officialRelease": "https://github.com/shikuawo/DeskDorm/releases/tag/v1.0.0",
+      "tag": "v1.0.0",
+      "officialZipDigest": "sha256:70e5bd5913d162774f763e1a1089791e37c977fd5338c2264e89f6ebcdc90151",
+      "zipBytes": 1156488314,
+      "checksumDocument": {
+        "browser_download_url": "https://github.com/shikuawo/DeskDorm/releases/download/v1.0.0/DeskDorm-v1.0.0-win64-15fps.zip.sha256",
+        "digest": "sha256:7eed13c10d0c8f241c7bab52dbbbb4aa606acb8b287ce7698100b074fbfe1f61",
+        "name": "DeskDorm-v1.0.0-win64-15fps.zip.sha256",
+        "size": 99
+      },
+      "recordedDeclaration": "70e5bd5913d162774f763e1a1089791e37c977fd5338c2264e89f6ebcdc90151  DeskDorm-v1.0.0-win64-15fps.zip"
+    }
+  },
+  "scope": "Verified fixed GitHub documentation, cover and three character avatars. The official release digest matches the separate publisher-supplied checksum declaration."
+}

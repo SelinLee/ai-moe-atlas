@@ -1,0 +1,77 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "contextUrl": "https://www.bilibili.com/zh-Hans",
+  "contextHttpStatus": 200,
+  "capturedAt": "2026-12-17T04:33:32.242Z",
+  "metric": "total-likes",
+  "source": "bilibili-view-api",
+  "field": "data.stat.like",
+  "scope": "selected-catalog-and-candidates",
+  "videos": [
+    {
+      "bvid": "BV1jt1izfEjq",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jt1izfEjq",
+      "observedAt": "2026-12-17T04:33:30.396Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "大肥鱼的合租日常 第二季（7），小克你好香(●'◡'●)",
+      "publisher": "干物鱼小鲸",
+      "publisherId": 3537113121294356,
+      "publicationDate": "2026-12-01",
+      "pubdate": 1796134475,
+      "likes": 908
+    },
+    {
+      "bvid": "BV1kgkiz8EC4",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kgkiz8EC4",
+      "observedAt": "2026-12-17T04:33:30.376Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "大肥鱼的合租日常 第二季（8），新朋友，女仆机器人，小树q(≧▽≦q)",
+      "publisher": "干物鱼小鲸",
+      "publisherId": 3537113121294356,
+      "publicationDate": "2026-12-02",
+      "pubdate": 1796212881,
+      "likes": 452
+    },
+    {
+      "bvid": "BV1TACgzPEb5",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1TACgzPEb5",
+      "observedAt": "2026-12-17T04:33:32.242Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "大肥与的合租日常 第二季（9），我叫unitree,你们可以叫我小树q(≧▽≦q)",
+      "publisher": "干物鱼小鲸",
+      "publisherId": 3537113121294356,
+      "publicationDate": "2026-12-06",
+      "pubdate": 1796568653,
+      "likes": 221
+    },
+    {
+      "bvid": "BV1d8CczXEsq",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1d8CczXEsq",
+      "observedAt": "2026-12-17T04:33:32.222Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "合租日常第二季1~9合集",
+      "publisher": "干物鱼小鲸",
+      "publisherId": 3537113121294356,
+      "publicationDate": "2026-12-08",
+      "pubdate": 1796718845,
+      "likes": 934
+    },
+    {
+      "bvid": "BV1nJmUz6E6R",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1nJmUz6E6R",
+      "observedAt": "2026-12-17T04:33:21.327Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "大肥鱼的合租日常第二季（10）”你也是我们家的一员嘛q(≧▽≦q)“",
+      "publisher": "干物鱼小鲸",
+      "publisherId": 3537113121294356,
+      "publicationDate": "2026-12-16",
+      "pubdate": 1797414920,
+      "likes": 379
+    }
+  ]
+}

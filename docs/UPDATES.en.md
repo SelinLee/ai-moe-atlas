@@ -426,6 +426,8 @@ Six Gemini side stories by 萤火之森QWQ have been verified, including the cre
 
 ### 🎬 Animation & fan videos
 
+Added Fat Fish’s Shared Apartment season 2 episodes 7–10 and the episodes 1–9 compilation. Episode 6 links to episode 7, and the compilation links to the originals. Three more fan videos feature snowmen, Lady Qwen and Little Miss Qwen, with official cumulative likes and original covers. [Season 2 episode 7](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1jt1izfejq) · [Episodes 1–9 compilation](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1d8cczxesq) · [Shared Apartment like observations](../content/research/2026-12-17/bilibili-cumulative-likes-december-17-fat-fish-roommates-s2.json) · [Snowmen and Qwen like observations](../content/research/2026-12-17/bilibili-cumulative-likes-december-17-snow-and-qwen.json)
+
 Added episodes 4–7 of AI Girls New Year Backstage, with official Bilibili cumulative likes, observation times and original covers. The records now link between episodes 1–8 in the published order. [Start at episode 1](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1vccqzje39) · [Four like snapshots](../content/research/2026-12-17/bilibili-cumulative-likes-december-17-gala-backstage.json)
 
 Checked all 298 uploads due on December 17. Updated 296 official cumulative like counts, including 19 of the top 20. Two unavailable uploads retain their last verified observations. Eight uploads with edited titles were updated and their covers were rechecked. [Like snapshots and failed checks](../content/research/2026-12-17/bilibili-cumulative-likes-december-17-due-catalog.json)
@@ -589,6 +591,8 @@ Two serials expanded · [冬冰 · AI Relay Station Apartment (23 episodes)](htt
 <a id="desktop-pets"></a>
 
 ### 🐾 Pets & interactive projects
+
+Added DeskDorm’s GPT, Gemini and Claude desktop pets. Verified the project cover, three avatars and their terms, with credit to ZipZipPipe and Claude’s multi-view artist 家妻是一里. The release digest matches the publisher’s separate checksum file. [DeskDorm](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#desk-dorm-ai-girls) · [Cover and credits verification](../content/research/2026-12-17/deskdorm-ai-girls.json)
 
 Added JayziLi’s AnimaVN visual novel engine with its pinned title screen and GitHub release page. The project record links to the expression index for its five sample characters. [AnimaVN](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#animavn-visual-novel-engine)
 

@@ -426,6 +426,8 @@ Workfine の制作回顧、カワムラ と Ali の AI 4コマなど、作者の
 
 ### 🎬 アニメ・動画二次創作
 
+「大きな魚のシェア生活」第2期の第7〜10話と第1〜9話の総集編を追加。第6話から第7話へ移動でき、総集編から各話の元投稿を開けます。雪だるま、千問お嬢様、ちび千問の3本も、公式の累計いいねと元カバーを確認して追加しました。 [第2期 第7話](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1jt1izfejq) · [第1〜9話の総集編](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1d8cczxesq) · [シェア生活のいいね観測](../content/research/2026-12-17/bilibili-cumulative-likes-december-17-fat-fish-roommates-s2.json) · [雪だるまと千問のいいね観測](../content/research/2026-12-17/bilibili-cumulative-likes-december-17-snow-and-qwen.json)
+
 「AI 娘新春会の舞台裏」の第4〜7話を追加し、Bilibili 公式の累計いいね数、観測日時、投稿カバーを掲載。第1〜8話の項目を元の話数順に相互リンクしました。 [第1話から見る](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1vccqzje39) · [4件のいいね数記録](../content/research/2026-12-17/bilibili-cumulative-likes-december-17-gala-backstage.json)
 
 12月17日の再確認対象298件を照合し、公式の累計いいね数296件を更新しました。上位20件では19件で新しい数値を確認。閲覧できなかった2件は前回の確認値を掲載し、タイトルが変更された8件は元の投稿タイトルとカバー画像を照合しました。 [いいね数と再確認結果](../content/research/2026-12-17/bilibili-cumulative-likes-december-17-due-catalog.json)
@@ -589,6 +591,8 @@ Claude の短編やインタラクティブ動画、カバーを含む27件を�
 <a id="desktop-pets"></a>
 
 ### 🐾 ペット・インタラクティブ作品
+
+DeskDorm の白竜、ハキミ、小克を追加。公開カバー、アバター3点と利用条件を照合し、ZipZipPipe と小克の設定画を手がけた家妻是一里のクレジットを記録しました。リリースの SHA-256 は作者のチェックサムファイルの記載と一致しました。 [DeskDorm](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#desk-dorm-ai-girls) · [カバーとクレジットの照合記録](../content/research/2026-12-17/deskdorm-ai-girls.json)
 
 JayziLi のノベルエンジン AnimaVN を追加。固定版のタイトル画面と GitHub リリースを確認し、付属キャラ5人の表情一覧へのリンクを掲載しました。 [AnimaVN](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#animavn-visual-novel-engine)
 

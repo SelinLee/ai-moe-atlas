@@ -1,0 +1,42 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1nJmUz6E6R/",
+  "bvid": "BV1nJmUz6E6R",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1nJmUz6E6R",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-17T04:33:21.327Z",
+  "code": 0,
+  "sourceSha256": "97d7f93aa74bb60f48f4fdffd66689e22cb26e6c874999756c41446bde9a88ca",
+  "descriptionSha256": "e3e2015aff88b1b8f74fd716edd51b4388f73caa98b377d9a048149a43d8c027",
+  "metadata": {
+    "bvid": "BV1nJmUz6E6R",
+    "title": "大肥鱼的合租日常第二季（10）”你也是我们家的一员嘛q(≧▽≦q)“",
+    "owner": {
+      "name": "干物鱼小鲸",
+      "mid": 3537113121294356
+    },
+    "pubdate": 1797414920,
+    "duration": 142
+  },
+  "likes": 379,
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/61c598e1fe922dbb1bd71bb8f5e63d1bebc1b8d1.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-17T04:33:28.693Z",
+    "sha256": "c7d2cc653165544d1c8006e3af12cadb50aa8201918ed0a23b1e7cb19d9223ec",
+    "bytes": 250445,
+    "width": 1920,
+    "height": 1080
+  },
+  "series": {
+    "url": "https://api.bilibili.com/x/polymer/web-space/seasons_archives_list?mid=3537113121294356&season_id=9640917&sort_reverse=false&page_num=1&page_size=100",
+    "responseSha256": "fe0bb844b78f0b5f2c7a75cf2d109cbb2e1ca6aa1f4a47cb78d263cdf0854066",
+    "observedAt": "2026-12-17T04:32:53.892Z",
+    "id": 9640917,
+    "title": "大肥鱼的合租日常，第二季",
+    "publisherId": 3537113121294356,
+    "total": 13,
+    "episode": 10
+  },
+  "scope": "Official cumulative likes, upload identity, and original cover were verified against Bilibili. The creator collection confirms series membership and upload order."
+}
