@@ -170,6 +170,8 @@ Tokentaker キャラクター設定 · [DeepSeek](https://selinlee.github.io/ai-
 
 ### 💬 キャラクター性格プロンプト
 
+AnimaVN の DeepSeek、Claude、Gemini、GPT、千問のキャラクターカードを追加しました。各カードと対応するアバターの固定版、クレジット、SHA-256 を照合し、作品本体と表情差分65点の出典を関連付けました。カード本文の転載条件は確認中です。各項目から作者の原文を開けます。 [キャラクターカード5件](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=personas&q=AnimaVN) · [作品本体](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#animavn-visual-novel-engine) · [表情差分65点](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#animavn-five-character-expressions) · [アバターの照合記録](../content/research/2026-12-17/animavn-character-card-avatars.json)
+
 既存のプロンプトとインタラクティブ作品の計6件に出典画像を追加しました。linsport のコーディング版と教師版、xxnb0 の作業パートナー版には上善无形の「溟月」を掲載。ZCode のプロジェクトと GLM カードには ZipZipPipe の狐娘、Gemini カードには同じ作者の猫娘の立ち絵を掲載しました。 [出典と画像の照合](../content/research/2026-12-16/zcode-and-whale-persona-artwork-references.json) · [プロンプト一覧](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=personas)
 
 冬冰シリーズのデスクトップペット用プロンプト7件に、各キャラクターの観察に使われた原動画のリンクを追加しました。leto0309 の固定版観察索引を照合し、DeepSeek、Claude、GLM の3件には該当キャラクターが写る元投稿のカバーも追加しました。 [7件のプロンプト](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=personas&q=leto0309) · [場面の出典とカバー画像のハッシュ](../content/research/2026-12-16/leto-winter-ice-persona-episode-links.json)

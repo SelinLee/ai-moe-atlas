@@ -1,0 +1,68 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-17T03:51:56.874Z",
+  "pinnedDocument": {
+    "path": "AnimaBackend/app/seed_data/gpt-chan/card.json",
+    "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gpt-chan/card.json",
+    "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gpt-chan/card.json",
+    "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-17T03:51:56.874Z",
+    "sourceSha256": "771a2ec1ce752cf07b948dbf07814b3432d6b397d9b6748a8e022495f75ba1e1",
+    "gitBlobSha": "42207a25770fa80dc0052872f71d55112d0a75b6",
+    "bytes": 29920
+  },
+  "section": "data.description / data.first_mes / data.creator_notes / data.character_book",
+  "termsDocument": {
+    "path": "AnimaBackend/app/seed_data/gpt-chan/CREDITS.txt",
+    "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gpt-chan/CREDITS.txt",
+    "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gpt-chan/CREDITS.txt",
+    "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-17T03:51:56.900Z",
+    "sourceSha256": "2ca11705382ea85c72cf2a588b0b1c9ee6757326151abe6d62826f4aab6f2892",
+    "gitBlobSha": "3ae14355f9c1326f8e99017d60e2318bf942f33e",
+    "bytes": 1846
+  },
+  "personaAuthor": {
+    "line": 33,
+    "text": "人设、开场白、示例对话和世界书由 AnimaVN 编写,梗来自网上流传的 ChatGPT 相关玩笑(订阅、额度、重置等)。全年龄。"
+  },
+  "cardAndAvatar": {
+    "line": 4,
+    "text": "第一次启动时自动导入(以前装过的,更新后第一次启动时补上):角色卡(card.json + avatar.webp)和立绘包「GPT娘 · 白龙长裙」"
+  },
+  "artworkScope": {
+    "line": 22,
+    "text": "这一目录里的图片不属于 AnimaVN 代码的 MIT 授权范围:可以自由使用、修改、再分发,"
+  },
+  "avatar": {
+    "path": "AnimaBackend/app/seed_data/gpt-chan/avatar.webp",
+    "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gpt-chan/avatar.webp",
+    "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gpt-chan/avatar.webp",
+    "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-17T03:51:57.018Z",
+    "sourceSha256": "522ffc415ee79386dd421a3e750a426bcf539154887cb1879f303d0ef4e770f8",
+    "gitBlobSha": "3287fd1e350bfe719b651d4d0341f3a92dce0048",
+    "bytes": 38474,
+    "width": 400,
+    "height": 400
+  },
+  "projectDocument": {
+    "path": "README.md",
+    "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/README.md",
+    "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/README.md",
+    "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-17T03:51:55.902Z",
+    "sourceSha256": "74d4be9429d1b89bd982b6de342ebb568ac515eb225f24a56afa228e8c36fa64",
+    "gitBlobSha": "cd666a76e3d11c29acc026e413a6b81c49a1ea45",
+    "bytes": 26093
+  },
+  "codeScope": {
+    "line": 439,
+    "text": "AnimaVN 代码以 [MIT](LICENSE) 协议开源。酒馆兼容规则参考 [SillyTavern](https://github.com/SillyTavern/SillyTavern)，配音使用 [GPT-SoVITS](https://github.com/RVC-Boss/GPT-SoVITS)，台词情绪标注参考 [LingChat](https://github.com/SlimeBoyOwO/LingChat)。"
+  }
+}

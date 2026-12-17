@@ -170,6 +170,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 
 ### 💬 角色性格提示词
 
+收录 AnimaVN 的 DeepSeek、Claude、Gemini、GPT 和千问角色卡。五张卡与对应头像均已核对固定版本、署名和 SHA-256，与互动项目和 65 张表情互链。角色卡正文的转载范围待核，可从条目打开作者原件。 [五张角色卡](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=personas&q=AnimaVN) · [互动项目](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#animavn-visual-novel-engine) · [65 张表情](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#animavn-five-character-expressions) · [头像核验](../content/research/2026-12-17/animavn-character-card-avatars.json)
+
 六条现有提示词和交互项目条目补上出处配图。linsport 的编码版、教学版及 xxnb0 的工作搭档版关联上善无形的《溟月》。ZCode 项目和 GLM 卡关联 ZipZipPipe 的狐娘立绘，Gemini 卡关联同一作者的猫娘立绘。 [出处与图件核验](../content/research/2026-12-16/zcode-and-whale-persona-artwork-references.json) · [提示词目录](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=personas)
 
 冬冰系列的七份桌宠提示词都接入对应原片。按 leto0309 固定版观察索引核对集数和角色片段，为 DeepSeek、Claude 和 GLM 补上画到对应角色的原投稿封面。 [七份提示词](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=personas&q=leto0309) · [片段出处和封面哈希](../content/research/2026-12-16/leto-winter-ice-persona-episode-links.json)

@@ -993,6 +993,35 @@ async function matchesProjectPublication(cover, record) {
   if (cover.sourceKind==='pinned-gallery-image') return matchesPinnedGalleryImage(cover,record,source);
   if (cover.sourceKind==='direct-artwork-file') return matchesDirectArtworkFile(cover,record,source);
   if (cover.sourceKind==='pixiv-publisher-preview') return matchesPixivPublisherPreview(cover,record,source);
+  if (cover.sourceKind==='pinned-persona-avatar') {
+    const pin=record.url.match(/^https:\/\/github\.com\/([\w.-]+\/[\w.-]+)\/blob\/([a-f0-9]{40})\/((?:[\w-]+\/)+)card\.json$/);
+    if (!pin || cover.sourceRole!=='usage-terms' || cover.publisher!==record.publisher ||
+        source.id!==record.id || source.earlierEvidence?.path!==record.evidence.path ||
+        source.earlierEvidence.sha256!==record.evidence.sha256 ||
+        evidence.method!=='isolated-headless-google-chrome' || evidence.usage!=='external-link-only') return false;
+
+    const [,repository,commit,folder]=pin;
+    const blob=`https://github.com/${repository}/blob/${commit}/${folder}`;
+    const raw=`https://raw.githubusercontent.com/${repository}/${commit}/${folder}`;
+    const {termsDocument,avatar,cardAndAvatar}=await readEvidence(record.evidence,resourceRoot);
+    const {document,image}=source;
+    return termsDocument?.url===blob+'CREDITS.txt' && termsDocument.url===cover.sourceUrl &&
+      termsDocument.rawUrl===raw+'CREDITS.txt' && termsDocument.commit===commit &&
+      document.url===termsDocument.url && document.rawUrl===termsDocument.rawUrl && document.commit===commit &&
+      termsDocument.sourceSha256===cover.sourceSha256 && /^[a-f0-9]{40}$/.test(termsDocument.gitBlobSha) &&
+      document.gitBlobSha===termsDocument.gitBlobSha && termsDocument.accessedAt===cover.observedAt &&
+      document.observedAt===cover.observedAt && document.httpStatus===cover.httpStatus &&
+      termsDocument.httpStatus===cover.httpStatus && Number.isSafeInteger(cardAndAvatar?.line) &&
+      cardAndAvatar.line>0 && cardAndAvatar.text?.includes('card.json + avatar.webp') &&
+      avatar?.url===blob+'avatar.webp' && avatar.rawUrl===raw+'avatar.webp' && image.url===avatar.rawUrl &&
+      avatar.commit===commit && image.commit===commit && /^[a-f0-9]{40}$/.test(avatar.gitBlobSha) &&
+      image.gitBlobSha===avatar.gitBlobSha && avatar.sourceSha256===cover.sha256 &&
+      avatar.bytes===cover.bytes && avatar.width===cover.width && avatar.height===cover.height &&
+      image.width===cover.width && image.height===cover.height &&
+      avatar.httpStatus===cover.imageHttpStatus && image.httpStatus===cover.imageHttpStatus &&
+      avatar.accessedAt===cover.imageObservedAt && image.observedAt===cover.imageObservedAt &&
+      record.relations.some(link=>link.role==='card-avatar' && link.url===avatar.url);
+  }
   if (cover.sourceKind==='model-card-example') {
     const pin=record.url.match(/^https:\/\/huggingface\.co\/([\w.-]+)\/([\w.-]+)\/blob\/([a-f0-9]{40})\/README\.md$/);
     const {document,declaration,image,earlierEvidence}=source;
@@ -1460,7 +1489,9 @@ for (const cover of uploadCovers.projectExternalPreviews) {
   const distributionDemo=cover.sourceKind==='bilibili-demo' && cover.sourceRole==='distribution-video' &&
     record?.category==='sources' && resourceCollections.rigs.some(rig=>rig.id===record.id);
   const sourceArtwork=['publisher-article-image','publisher-release-cover','publisher-model-preview','model-card-example','pixiv-publisher-preview','creator-video-cover','collection-video-cover','bilibili-season-cover','archive-publication-image','pinned-gallery-image','direct-artwork-file'].includes(cover.sourceKind);
+  const personaAvatar=cover.sourceKind==='pinned-persona-avatar';
   const matchingCategory=sourceArtwork ? record?.category==='sources' && record.usage==='source-only' :
+    personaAvatar ? record?.category==='personas' && record.usage==='source-only' :
     record?.category==='interactive' || distributionDemo;
   const directPublication=['source-publication','project-publication'].includes(cover.sourceRole) && cover.sourceUrl===record?.url;
   if (!matchingCategory || coverPublications.has(cover.publication) ||
@@ -1501,7 +1532,7 @@ for (const cover of uploadCovers.projectExternalPreviews) {
         throw new Error('Model cover differs from the retained creator distribution video: '+cover.publication);
       }
     }
-  } else if (['publisher-article-image','publisher-release-cover','publisher-model-preview','model-card-example','pixiv-publisher-preview','creator-video-cover','collection-video-cover','bilibili-season-cover','archive-publication-image','pinned-gallery-image','direct-artwork-file','itch-page','github-readme-image','github-release-image','creator-published-demo','creator-article-cover',
+  } else if (personaAvatar || ['publisher-article-image','publisher-release-cover','publisher-model-preview','model-card-example','pixiv-publisher-preview','creator-video-cover','collection-video-cover','bilibili-season-cover','archive-publication-image','pinned-gallery-image','direct-artwork-file','itch-page','github-readme-image','github-release-image','creator-published-demo','creator-article-cover',
       'creator-published-opening-artwork','host-published-idle-animation','github-linked-theme-preview','upstream-model-cover',
       'indexed-archive-sticker','pinned-project-artwork','generated-project-artwork','bilibili-toy-icon'].includes(cover.sourceKind)) {
     if (!await matchesProjectPublication(cover,record)) {

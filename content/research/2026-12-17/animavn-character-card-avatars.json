@@ -1,0 +1,206 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "persona-animavn-deepseek",
+      "publication": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan/card.json",
+      "publisher": "JayziLi",
+      "sourceUrl": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan/CREDITS.txt",
+      "kind": "pinned-persona-avatar",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-17/persona-animavn-deepseek.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "08498ae4ea57f71b51aa714938365b12c4c826ac2d8b24474799b59ad678a89e"
+      },
+      "document": {
+        "path": "AnimaBackend/app/seed_data/deepseek-chan/CREDITS.txt",
+        "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan/CREDITS.txt",
+        "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan/CREDITS.txt",
+        "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-17T03:51:56.225Z",
+        "sourceSha256": "7c6a8b8330330bf813aba0f7a7ff1ba2163880d8cf13ce278e25003cd9a87ff9",
+        "gitBlobSha": "407fece97437e151496191a30ccbc5c9c25de862",
+        "bytes": 1915,
+        "sha256": "7c6a8b8330330bf813aba0f7a7ff1ba2163880d8cf13ce278e25003cd9a87ff9",
+        "observedAt": "2026-12-17T03:51:56.225Z"
+      },
+      "image": {
+        "path": "AnimaBackend/app/seed_data/deepseek-chan/avatar.webp",
+        "url": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan/avatar.webp",
+        "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan/avatar.webp",
+        "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-17T03:51:56.944Z",
+        "sourceSha256": "46026848d223a83ec0552fa80782765ba28a01c3ad474ff4bde9e3b79036ffe9",
+        "gitBlobSha": "e1b7280e0c74e06019b0774dd98e7986ee56a1f3",
+        "bytes": 35630,
+        "width": 400,
+        "height": 400,
+        "sha256": "46026848d223a83ec0552fa80782765ba28a01c3ad474ff4bde9e3b79036ffe9",
+        "observedAt": "2026-12-17T03:51:56.944Z"
+      }
+    },
+    {
+      "id": "persona-animavn-claude",
+      "publication": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/claude-chan/card.json",
+      "publisher": "JayziLi",
+      "sourceUrl": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/claude-chan/CREDITS.txt",
+      "kind": "pinned-persona-avatar",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-17/persona-animavn-claude.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "f9346ee093116fa84ef63a6cbd8f2caf7c843690fcadf278cb94e55b9697cc2b"
+      },
+      "document": {
+        "path": "AnimaBackend/app/seed_data/claude-chan/CREDITS.txt",
+        "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/claude-chan/CREDITS.txt",
+        "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/claude-chan/CREDITS.txt",
+        "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-17T03:51:56.875Z",
+        "sourceSha256": "11295a3491bbe16f0ae8d2c91ead5d592bace61fe8303bfc219a06cc3dc04951",
+        "gitBlobSha": "9ae960037eb30ccaefe1282b351241614944828e",
+        "bytes": 1443,
+        "sha256": "11295a3491bbe16f0ae8d2c91ead5d592bace61fe8303bfc219a06cc3dc04951",
+        "observedAt": "2026-12-17T03:51:56.875Z"
+      },
+      "image": {
+        "path": "AnimaBackend/app/seed_data/claude-chan/avatar.webp",
+        "url": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/claude-chan/avatar.webp",
+        "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/claude-chan/avatar.webp",
+        "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-17T03:51:57.018Z",
+        "sourceSha256": "2f802bde88de0444ffd27f6f6557c4e70e1be41f4eeeb6f3e2c03393c65a0dbd",
+        "gitBlobSha": "9dcdf7ef0c74a72727a0898eccf93af785d071fc",
+        "bytes": 37466,
+        "width": 400,
+        "height": 400,
+        "sha256": "2f802bde88de0444ffd27f6f6557c4e70e1be41f4eeeb6f3e2c03393c65a0dbd",
+        "observedAt": "2026-12-17T03:51:57.018Z"
+      }
+    },
+    {
+      "id": "persona-animavn-gemini",
+      "publication": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gemini-chan/card.json",
+      "publisher": "JayziLi",
+      "sourceUrl": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gemini-chan/CREDITS.txt",
+      "kind": "pinned-persona-avatar",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-17/persona-animavn-gemini.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "3811387836fa91f342af55b21eb1b0e7a096156f9f177d905a5ff152b21e6748"
+      },
+      "document": {
+        "path": "AnimaBackend/app/seed_data/gemini-chan/CREDITS.txt",
+        "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gemini-chan/CREDITS.txt",
+        "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gemini-chan/CREDITS.txt",
+        "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-17T03:51:56.867Z",
+        "sourceSha256": "05863488a49b9f912e6448798e0654fb963095a27ef0c00385607c64e843aa35",
+        "gitBlobSha": "3ba00dc64777c0042d4ad909f12b601f8d9a2b45",
+        "bytes": 1539,
+        "sha256": "05863488a49b9f912e6448798e0654fb963095a27ef0c00385607c64e843aa35",
+        "observedAt": "2026-12-17T03:51:56.867Z"
+      },
+      "image": {
+        "path": "AnimaBackend/app/seed_data/gemini-chan/avatar.webp",
+        "url": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gemini-chan/avatar.webp",
+        "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gemini-chan/avatar.webp",
+        "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-17T03:51:56.989Z",
+        "sourceSha256": "0e117eafcfec3d611f924b4ca7313d5540ae24fdd9558334b5ef6631474104ed",
+        "gitBlobSha": "c03ef79652e57829306aa30c6b2e0b7c4f8fd21c",
+        "bytes": 43890,
+        "width": 400,
+        "height": 400,
+        "sha256": "0e117eafcfec3d611f924b4ca7313d5540ae24fdd9558334b5ef6631474104ed",
+        "observedAt": "2026-12-17T03:51:56.989Z"
+      }
+    },
+    {
+      "id": "persona-animavn-gpt",
+      "publication": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gpt-chan/card.json",
+      "publisher": "JayziLi",
+      "sourceUrl": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gpt-chan/CREDITS.txt",
+      "kind": "pinned-persona-avatar",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-17/persona-animavn-gpt.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "b11202c6cbc44ef3d8ab75b3bb77b8ab29ccbf3d4c92a99545fbc4f8f26fb7b2"
+      },
+      "document": {
+        "path": "AnimaBackend/app/seed_data/gpt-chan/CREDITS.txt",
+        "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gpt-chan/CREDITS.txt",
+        "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gpt-chan/CREDITS.txt",
+        "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-17T03:51:56.900Z",
+        "sourceSha256": "2ca11705382ea85c72cf2a588b0b1c9ee6757326151abe6d62826f4aab6f2892",
+        "gitBlobSha": "3ae14355f9c1326f8e99017d60e2318bf942f33e",
+        "bytes": 1846,
+        "sha256": "2ca11705382ea85c72cf2a588b0b1c9ee6757326151abe6d62826f4aab6f2892",
+        "observedAt": "2026-12-17T03:51:56.900Z"
+      },
+      "image": {
+        "path": "AnimaBackend/app/seed_data/gpt-chan/avatar.webp",
+        "url": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gpt-chan/avatar.webp",
+        "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gpt-chan/avatar.webp",
+        "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-17T03:51:57.018Z",
+        "sourceSha256": "522ffc415ee79386dd421a3e750a426bcf539154887cb1879f303d0ef4e770f8",
+        "gitBlobSha": "3287fd1e350bfe719b651d4d0341f3a92dce0048",
+        "bytes": 38474,
+        "width": 400,
+        "height": 400,
+        "sha256": "522ffc415ee79386dd421a3e750a426bcf539154887cb1879f303d0ef4e770f8",
+        "observedAt": "2026-12-17T03:51:57.018Z"
+      }
+    },
+    {
+      "id": "persona-animavn-qwen",
+      "publication": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/qwen-chan/card.json",
+      "publisher": "JayziLi",
+      "sourceUrl": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/qwen-chan/CREDITS.txt",
+      "kind": "pinned-persona-avatar",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-17/persona-animavn-qwen.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "1227a85eed4d8e62f4c67a5289f3486f638cf6f372a075f58c17d640279ee4fc"
+      },
+      "document": {
+        "path": "AnimaBackend/app/seed_data/qwen-chan/CREDITS.txt",
+        "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/qwen-chan/CREDITS.txt",
+        "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/qwen-chan/CREDITS.txt",
+        "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-17T03:51:56.917Z",
+        "sourceSha256": "544b28fcf8af172b70e6e7130b9ac7245d43d4963a5fe7ac9d1f0e02b4a01829",
+        "gitBlobSha": "697a5a54e314a7aefe7b4013460cd8cd6ab1899b",
+        "bytes": 1889,
+        "sha256": "544b28fcf8af172b70e6e7130b9ac7245d43d4963a5fe7ac9d1f0e02b4a01829",
+        "observedAt": "2026-12-17T03:51:56.917Z"
+      },
+      "image": {
+        "path": "AnimaBackend/app/seed_data/qwen-chan/avatar.webp",
+        "url": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/qwen-chan/avatar.webp",
+        "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/qwen-chan/avatar.webp",
+        "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-17T03:51:57.008Z",
+        "sourceSha256": "d5ca8f5ebd5a2a45cada8e2ca71fb63aa961da6409ffcf747ff0fb2bc7c97ec7",
+        "gitBlobSha": "c06129ef85fe9c97b376e0adeeab7009220b1ac2",
+        "bytes": 38772,
+        "width": 400,
+        "height": 400,
+        "sha256": "d5ca8f5ebd5a2a45cada8e2ca71fb63aa961da6409ffcf747ff0fb2bc7c97ec7",
+        "observedAt": "2026-12-17T03:51:57.008Z"
+      }
+    }
+  ]
+}

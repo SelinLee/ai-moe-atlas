@@ -1,0 +1,68 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-17T03:51:56.917Z",
+  "pinnedDocument": {
+    "path": "AnimaBackend/app/seed_data/qwen-chan/card.json",
+    "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/qwen-chan/card.json",
+    "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/qwen-chan/card.json",
+    "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-17T03:51:56.917Z",
+    "sourceSha256": "06c2f82e10eede802ef56d8f278f19c04f705f9107e9a5557ea38a40df8a595c",
+    "gitBlobSha": "0243dc751f9c82b0504851811c53f050ad01f6a4",
+    "bytes": 20402
+  },
+  "section": "data.description / data.first_mes / data.creator_notes / data.character_book",
+  "termsDocument": {
+    "path": "AnimaBackend/app/seed_data/qwen-chan/CREDITS.txt",
+    "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/qwen-chan/CREDITS.txt",
+    "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/qwen-chan/CREDITS.txt",
+    "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-17T03:51:56.917Z",
+    "sourceSha256": "544b28fcf8af172b70e6e7130b9ac7245d43d4963a5fe7ac9d1f0e02b4a01829",
+    "gitBlobSha": "697a5a54e314a7aefe7b4013460cd8cd6ab1899b",
+    "bytes": 1889
+  },
+  "personaAuthor": {
+    "line": 37,
+    "text": "人设、开场白、示例对话和世界书由 AnimaVN 编写,梗来自网上流传的千问相关玩笑(春节请喝奶茶、开源小模型等)。全年龄。"
+  },
+  "cardAndAvatar": {
+    "line": 4,
+    "text": "第一次启动时自动导入(以前装过的,更新后第一次启动时补上):角色卡(card.json + avatar.webp)和立绘包「千问娘 · 青花汉服」"
+  },
+  "artworkScope": {
+    "line": 20,
+    "text": "这一目录里的图片不属于 AnimaVN 代码的 MIT 授权范围:可以自由使用、修改、再分发,"
+  },
+  "avatar": {
+    "path": "AnimaBackend/app/seed_data/qwen-chan/avatar.webp",
+    "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/qwen-chan/avatar.webp",
+    "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/qwen-chan/avatar.webp",
+    "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-17T03:51:57.008Z",
+    "sourceSha256": "d5ca8f5ebd5a2a45cada8e2ca71fb63aa961da6409ffcf747ff0fb2bc7c97ec7",
+    "gitBlobSha": "c06129ef85fe9c97b376e0adeeab7009220b1ac2",
+    "bytes": 38772,
+    "width": 400,
+    "height": 400
+  },
+  "projectDocument": {
+    "path": "README.md",
+    "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/README.md",
+    "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/README.md",
+    "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-17T03:51:55.902Z",
+    "sourceSha256": "74d4be9429d1b89bd982b6de342ebb568ac515eb225f24a56afa228e8c36fa64",
+    "gitBlobSha": "cd666a76e3d11c29acc026e413a6b81c49a1ea45",
+    "bytes": 26093
+  },
+  "codeScope": {
+    "line": 439,
+    "text": "AnimaVN 代码以 [MIT](LICENSE) 协议开源。酒馆兼容规则参考 [SillyTavern](https://github.com/SillyTavern/SillyTavern)，配音使用 [GPT-SoVITS](https://github.com/RVC-Boss/GPT-SoVITS)，台词情绪标注参考 [LingChat](https://github.com/SlimeBoyOwO/LingChat)。"
+  }
+}
