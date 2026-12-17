@@ -1,0 +1,159 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "observedAt": "2026-12-17T05:20:42.887Z",
+  "scope": "Pinned deslop source notes and selected portraits from the existing credited atlas collection. The artwork illustrates the character design referenced or described in the cards.",
+  "source": {
+    "publication": "https://www.pixiv.net/artworks/148186519",
+    "publisher": "ZipZipPipe",
+    "publisherId": "18604994",
+    "title": "AI娘化",
+    "terms": "作为保存用，方便所有人取用，需要标注作者，不可商用。",
+    "workResponse": {
+      "url": "https://www.pixiv.net/ajax/illust/148186519",
+      "finalUrl": "https://www.pixiv.net/ajax/illust/148186519",
+      "httpStatus": 200,
+      "sha256": "fc28e2192c1a145ba13b9a449f9434517c474360b326a8a427fb2ddc5bb0864a",
+      "observedAt": "2026-12-17T05:17:30.732Z",
+      "title": ""
+    },
+    "originalPagesResponse": {
+      "url": "https://www.pixiv.net/ajax/illust/148186519/pages",
+      "finalUrl": "https://www.pixiv.net/ajax/illust/148186519/pages",
+      "httpStatus": 200,
+      "sha256": "10bf5f1cb1a2cf72a64dcf20b2e274b3e6d3466e11c2ca659ac4b8432b090d7c",
+      "observedAt": "2026-12-17T05:17:31.247Z",
+      "title": ""
+    }
+  },
+  "references": [
+    {
+      "target": "persona-claude-deslop",
+      "publication": "https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md",
+      "character": "zipzippipe-claude",
+      "relationRole": "character-design-reference",
+      "resourceEvidence": {
+        "path": "content/research/2026-11-25/persona-claude-deslop.json",
+        "sha256": "60034e22f5de8ad20b9077e0ee4ebc4185175ac6be41ef53505fd9ade02e2304",
+        "kind": "browser-metadata-extract"
+      },
+      "attributionDocument": {
+        "url": "https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md",
+        "rawUrl": "https://raw.githubusercontent.com/Charliechen114514/deslop/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md",
+        "path": "example/personas/claude-girl.md",
+        "commit": "70e6a9478baaa270f3c5ca3868e58502d32e6e8c",
+        "httpStatus": 200,
+        "sourceSha256": "0582ce82fdd923264751c95479fd89b1cd0950df00540c7aaa7499ba19a1eb6c",
+        "gitBlobSha": "6e0a91d879e7204bf9026a9f8f4b18795d1b294c",
+        "bytes": 4691,
+        "observedAt": "2026-12-17T05:14:22.623Z",
+        "line": 64,
+        "sourcePhrase": "橘白礼服知性款（橘发、礼裙、书籍、向日葵纹饰"
+      },
+      "citedCommunityGallery": {
+        "url": "https://xn--pssy23gqgbz2d718b.com/characters/claude",
+        "finalUrl": "https://xn--pssy23gqgbz2d718b.com/characters/claude",
+        "httpStatus": 200,
+        "sha256": "4351079462be182de172c99155f867d6f9ca808a95b8829c3cf633d6efaeb91e",
+        "observedAt": "2026-12-17T05:18:13.800Z",
+        "title": "Claude娘（克劳德娘 / Claude娘化）表情包、立绘与设定图档案 · 蓝色大肥鱼",
+        "canonical": "https://xn--pssy23gqgbz2d718b.com/characters/claude"
+      },
+      "rationale": "The card identifies the orange-haired dress-and-book design among several versions and names ZipZipPipe in its source notes. His page 3 matches those motifs. The portrait illustrates that design as context for the card.",
+      "artwork": {
+        "url": "https://www.pixiv.net/artworks/148186519",
+        "publisher": "ZipZipPipe",
+        "pageNumber": 3,
+        "originalUrl": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p2.jpg",
+        "width": 3072,
+        "height": 5504,
+        "originalSha256": "6fb3d6568ccd23cea1437226947276ab052bcdd47d6b7d55d8b5ca148c779782",
+        "license": "LicenseRef-ZipZipPipe-NC",
+        "preview": "collected/zipzippipe-claude/portrait/preview.webp",
+        "previewSha256": "d92adeca21da38cb26c390937869c458e9922e6d4d257852acc9873b4e679488"
+      }
+    },
+    {
+      "target": "persona-gpt-deslop",
+      "publication": "https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/gpt-girl.md",
+      "character": "zipzippipe-chatgpt",
+      "relationRole": "character-design-reference",
+      "resourceEvidence": {
+        "path": "content/research/2026-11-25/persona-gpt-deslop.json",
+        "sha256": "02979d5ddc8100ab6aaf5f51511eaf206e47e8989d80968e0e79ec4a6c4fe612",
+        "kind": "browser-metadata-extract"
+      },
+      "attributionDocument": {
+        "url": "https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/gpt-girl.md",
+        "rawUrl": "https://raw.githubusercontent.com/Charliechen114514/deslop/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/gpt-girl.md",
+        "path": "example/personas/gpt-girl.md",
+        "commit": "70e6a9478baaa270f3c5ca3868e58502d32e6e8c",
+        "httpStatus": 200,
+        "sourceSha256": "16cde5227934ca09fef91ddfae17b1f77f32c457210e722b873856bc7fd78f8f",
+        "gitBlobSha": "21a453c32610da25674b94bf2cf9a3fd15d7667f",
+        "bytes": 4155,
+        "observedAt": "2026-12-17T05:14:23.724Z",
+        "line": 64,
+        "sourcePhrase": "社区通行形象以 ZipZipPipe 的 AI 娘全家设定为参考系"
+      },
+      "rationale": "The card explicitly references ZipZipPipe’s family designs and describes a dragon girl. His page 4 is the white dragon portrait.",
+      "artwork": {
+        "url": "https://www.pixiv.net/artworks/148186519",
+        "publisher": "ZipZipPipe",
+        "pageNumber": 4,
+        "originalUrl": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p3.jpg",
+        "width": 3072,
+        "height": 5504,
+        "originalSha256": "c47948cd25efcf7ad4a5179288c8452445d57d6dfc379fb27ab6e809a6970157",
+        "license": "LicenseRef-ZipZipPipe-NC",
+        "preview": "collected/zipzippipe-chatgpt/portrait/preview.webp",
+        "previewSha256": "adcc2e97edc91a112c15edfcd180ea64961c0d25fb7b253196ea83bda38cf08f"
+      }
+    },
+    {
+      "target": "persona-glm-deslop",
+      "publication": "https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/fox-girl.md",
+      "character": "zipzippipe-glm",
+      "relationRole": "character-design-reference",
+      "resourceEvidence": {
+        "path": "content/research/2026-11-25/persona-glm-deslop.json",
+        "sha256": "a1858ff7c01b794b54c56535d5afe7ff70bb14a9e3e7d97d39797647e6c419c4",
+        "kind": "browser-metadata-extract"
+      },
+      "attributionDocument": {
+        "url": "https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/fox-girl.md",
+        "rawUrl": "https://raw.githubusercontent.com/Charliechen114514/deslop/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/fox-girl.md",
+        "path": "example/personas/fox-girl.md",
+        "commit": "70e6a9478baaa270f3c5ca3868e58502d32e6e8c",
+        "httpStatus": 200,
+        "sourceSha256": "e39d952f0a6dc0dcc58114c236d530af23769beb440d133e4f51cfed5f8d005f",
+        "gitBlobSha": "f0fc25f550d032ca95966ca07f65c8343839375b",
+        "bytes": 4437,
+        "observedAt": "2026-12-17T05:14:24.121Z",
+        "line": 85,
+        "sourcePhrase": "社区给 GLM 拟的形象就是狐耳女仆"
+      },
+      "citedCommunityGallery": {
+        "url": "https://xn--pssy23gqgbz2d718b.com/characters/glm",
+        "finalUrl": "https://xn--pssy23gqgbz2d718b.com/characters/glm",
+        "httpStatus": 200,
+        "sha256": "4de90e44a6123614814aeeeec7549bd351bb176508a711d96ff44c6edf343fc1",
+        "observedAt": "2026-12-17T05:18:14.455Z",
+        "title": "GLM娘（智谱娘 / 智谱清言娘）表情包、立绘与设定图档案 · 蓝色大肥鱼",
+        "canonical": "https://xn--pssy23gqgbz2d718b.com/characters/glm"
+      },
+      "rationale": "The card describes the community fox-eared maid and Z insignia without identifying a single original. His page 7 is an example of that design tradition, as shown by the fox ears, maid dress and Z marks.",
+      "artwork": {
+        "url": "https://www.pixiv.net/artworks/148186519",
+        "publisher": "ZipZipPipe",
+        "pageNumber": 7,
+        "originalUrl": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p6.jpg",
+        "width": 1152,
+        "height": 2048,
+        "originalSha256": "b15ddcb0cc9308087182da75e65e77b3ed14b8d20278b36f76e4712d2df965b8",
+        "license": "LicenseRef-ZipZipPipe-NC",
+        "preview": "collected/zipzippipe-glm/portrait/preview.webp",
+        "previewSha256": "1cd3f36303bdd2ca02b2c76c70dbf2bddb3ba1fcd43c1a2a30129cde009eab98"
+      }
+    }
+  ]
+}

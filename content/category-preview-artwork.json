@@ -1289,6 +1289,36 @@
         "sha256": "ed69f1037394187fc5e583328f02d07e5cf38f76c3e7c363677751bc9dfa69e9",
         "kind": "browser-metadata-extract"
       }
+    },
+    {
+      "target": "persona-claude-deslop",
+      "character": "zipzippipe-claude",
+      "evidence": "https://www.pixiv.net/artworks/148186519",
+      "referenceEvidence": {
+        "path": "content/research/2026-12-17/deslop-character-design-references.json",
+        "sha256": "0a928ef7636820d562ce876f48f384dff18283f29b2786fdbc3589cb1b7e34bf",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "target": "persona-gpt-deslop",
+      "character": "zipzippipe-chatgpt",
+      "evidence": "https://www.pixiv.net/artworks/148186519",
+      "referenceEvidence": {
+        "path": "content/research/2026-12-17/deslop-character-design-references.json",
+        "sha256": "0a928ef7636820d562ce876f48f384dff18283f29b2786fdbc3589cb1b7e34bf",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "target": "persona-glm-deslop",
+      "character": "zipzippipe-glm",
+      "evidence": "https://www.pixiv.net/artworks/148186519",
+      "referenceEvidence": {
+        "path": "content/research/2026-12-17/deslop-character-design-references.json",
+        "sha256": "0a928ef7636820d562ce876f48f384dff18283f29b2786fdbc3589cb1b7e34bf",
+        "kind": "browser-metadata-extract"
+      }
     }
   ]
 }

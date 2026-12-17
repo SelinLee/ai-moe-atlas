@@ -1,0 +1,141 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1VcUKz2Ekv/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1VcUKz2Ekv",
+  "bvid": "BV1VcUKz2Ekv",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-17T04:33:22.930Z",
+  "sourceSha256": "0407628d55ebcd08cf64638b163fe393f6f82e4e819c41cc2099de42ed7acfc6",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "metadata": {
+    "bvid": "BV1VcUKz2Ekv",
+    "title": "梁圣带大肥鱼和GPT送圣诞礼物【AI整活放映厅】",
+    "owner": {
+      "mid": 701790342,
+      "name": "恶之魔法少女"
+    },
+    "pubdate": 1797309234,
+    "duration": 210
+  },
+  "likes": 473,
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/66e62f00ee4046c82bb05ed5d9be043bc51d7311.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-17T04:33:42.606Z",
+    "sha256": "160774aacdee86b0bcb1d440ffd2facf7db865ea6a6f10d60e0b90a92e94266c",
+    "bytes": 487101,
+    "width": 2560,
+    "height": 1440
+  },
+  "viewDetails": {
+    "url": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1VcUKz2Ekv",
+    "observedAt": "2026-12-17T04:55:35.118Z",
+    "responseSha256": "57815ad4d3a20c424f6b0ebb9cf45da6b0cf4b18396c12d4cf6a3b4820575136",
+    "status": 200,
+    "tags": [
+      {
+        "name": "发现《快乐圣诞节日气氛 - Merry Christmas Instrumental 》",
+        "id": 0
+      },
+      {
+        "name": "AI整活放映厅",
+        "id": 1351905
+      },
+      {
+        "name": "可爱",
+        "id": 2423
+      },
+      {
+        "name": "圣诞",
+        "id": 5099
+      },
+      {
+        "name": "AI影视",
+        "id": 36873952
+      },
+      {
+        "name": "Deepseek",
+        "id": 52566035
+      },
+      {
+        "name": "梁文峰",
+        "id": 71323386
+      },
+      {
+        "name": "gpt6.3",
+        "id": 107251128
+      },
+      {
+        "name": "大肥鱼",
+        "id": 7760972
+      }
+    ]
+  },
+  "openingReview": [
+    {
+      "bvid": "BV1VcUKz2Ekv",
+      "kind": "cover thumbnail",
+      "url": "https://i1.hdslb.com/bfs/archive/66e62f00ee4046c82bb05ed5d9be043bc51d7311.jpg@384w_216h_1c.webp",
+      "observedAt": "2026-12-17T04:56:55.470Z",
+      "bytes": 12304,
+      "sha256": "5e81ae697d9538f714730492d6c7fa79022686d43d7615f328bc9b0a52f19b7b",
+      "width": 384,
+      "height": 216
+    },
+    {
+      "bvid": "BV1VcUKz2Ekv",
+      "kind": "publisher first frame",
+      "url": "https://i1.hdslb.com/bfs/storyff/_000010upqcnyg2u732t3kbeuzn3kfub_firsti.jpg",
+      "observedAt": "2026-12-17T04:56:57.627Z",
+      "bytes": 42525,
+      "sha256": "30409d3e14b6035cce3f8a47bce4a56e81adc155cdeba53b25257f192bf473d4",
+      "width": 1280,
+      "height": 712
+    }
+  ],
+  "scope": "Official video identity, original cover and cumulative likes matched the Bilibili response. The cover and publisher first frame were reviewed for the catalog entry.",
+  "earlierEvidence": {
+    "path": "content/research/2026-12-17/bv1vcukz2ekv.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "e88ba675b3ee8c1fe7323ec391f50bb9ad3f5849dda50a06465fe228e73b0c10"
+  },
+  "musicIdentification": {
+    "scope": "Bilibili platform music metadata associates this track with the upload. The music is indexed as a soundtrack credit.",
+    "method": "isolated-headless-google-chrome",
+    "title": "快乐圣诞节日气氛 - Merry Christmas Instrumental",
+    "artist": "ArtArea",
+    "musicId": "MA581961940377548145",
+    "videoDetail": {
+      "url": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1VcUKz2Ekv",
+      "httpStatus": 200,
+      "code": 0,
+      "observedAt": "2026-12-17T05:06:31.565Z",
+      "sha256": "f8e8de3fbcf0d174b247155d8e8297930820ea714a2a5a2a3e7b6a9f3653e7e1",
+      "tag": {
+        "tag_id": 0,
+        "tag_name": "发现《快乐圣诞节日气氛 - Merry Christmas Instrumental 》",
+        "music_id": "MA581961940377548145",
+        "tag_type": "bgm",
+        "jump_url": "https://music.bilibili.com/h5/music-detail?music_id=MA581961940377548145&cid=44464603305&aid=117788437908995&na_close_hide=1"
+      }
+    },
+    "trackPage": {
+      "url": "https://music.bilibili.com/h5/music-detail?music_id=MA581961940377548145&cid=44464603305&aid=117788437908995&na_close_hide=1",
+      "finalUrl": "https://music.bilibili.com/pc/music-detail?music_id=MA581961940377548145&cid=44464603305&aid=117788437908995&na_close_hide=1",
+      "httpStatus": 200,
+      "sha256": "0873910c353f461f9017785412f2161b13d4146c1b6b844b321a3fb105dda042",
+      "observedAt": "2026-12-17T05:07:34.820Z",
+      "title": "音乐详情页"
+    },
+    "trackResponse": {
+      "url": "https://api.bilibili.com/x/copyright-music-publicity/bgm/detail?music_id=MA581961940377548145&relation_from=bgm_page&web_location=333.1180&w_rid=9b7917d87cebf318766409d97275fa92&wts=1797484054",
+      "httpStatus": 200,
+      "observedAt": "2026-12-17T05:07:34.820Z",
+      "sha256": "275be8e6868aa583efbac52bd52121d94a4f33dee916c067a59a615ca0c37930",
+      "title": "快乐圣诞节日气氛 - Merry Christmas Instrumental ",
+      "artist": "ArtArea",
+      "releaseDateShown": "2022-10-20"
+    }
+  }
+}

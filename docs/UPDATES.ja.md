@@ -170,6 +170,8 @@ Tokentaker キャラクター設定 · [DeepSeek](https://selinlee.github.io/ai-
 
 ### 💬 キャラクター性格プロンプト
 
+deslop の小克、Gちゃん、小雪のカードに、ZipZipPipe のキャラクター参考画像を追加しました。カード末尾の出典、Pixiv の掲載ページ、原画像のハッシュを照合しました。 [deslop のカード3件](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=personas&q=deslop) · [画像とクレジットの照合](../content/research/2026-12-17/deslop-character-design-references.json)
+
 AnimaVN の DeepSeek、Claude、Gemini、GPT、千問のキャラクターカードを追加しました。各カードと対応するアバターの固定版、クレジット、SHA-256 を照合し、作品本体と表情差分65点の出典を関連付けました。カード本文の転載条件は確認中です。各項目から作者の原文を開けます。 [キャラクターカード5件](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=personas&q=AnimaVN) · [作品本体](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#animavn-visual-novel-engine) · [表情差分65点](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#animavn-five-character-expressions) · [アバターの照合記録](../content/research/2026-12-17/animavn-character-card-avatars.json)
 
 既存のプロンプトとインタラクティブ作品の計6件に出典画像を追加しました。linsport のコーディング版と教師版、xxnb0 の作業パートナー版には上善无形の「溟月」を掲載。ZCode のプロジェクトと GLM カードには ZipZipPipe の狐娘、Gemini カードには同じ作者の猫娘の立ち絵を掲載しました。 [出典と画像の照合](../content/research/2026-12-16/zcode-and-whale-persona-artwork-references.json) · [プロンプト一覧](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=personas)
@@ -425,6 +427,8 @@ Workfine の制作回顧、カワムラ と Ali の AI 4コマなど、作者の
 <a id="animations"></a>
 
 ### 🎬 アニメ・動画二次創作
+
+収録済みの短編2本に使用曲の出典を追加しました。『AI 智械危機 学園編』第1話では、Bilibili が shino feat. 初音ミクの「バケモノの唄」を識別。shino の2020年の原投稿にリンクしました。クリスマス短編の使用曲は ArtArea の「Merry Christmas Instrumental」と表示されています。 [shino の原投稿](https://www.nicovideo.jp/watch/sm36389366) · [学園編の楽曲照合](../content/research/2026-12-17/bv1t5ctzue5z-music-source.json) · [クリスマス短編の楽曲照合](../content/research/2026-12-17/bv1vcukz2ekv-music-source.json)
 
 大きな魚のクリスマス配達、『AI 機械危機・学園編』第1話、千問の入れ替わり短編を追加。元投稿、カバー、冒頭の画像、公式の累計いいねを照合しました。 [クリスマスの配達](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1vcukz2ekv) · [機械危機・学園編](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1t5ctzue5z) · [千問の入れ替わり](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1sm1ezmejw) · [いいねの観測記録](../content/research/2026-12-17/bilibili-cumulative-likes-december-17-christmas-school-and-qwen.json)
 

@@ -242,7 +242,7 @@ try {
       const id = row.href.split('/').at(-2);
       assert.ok(allowsUse(reviews,id,'featured'),id);
     }
-    assert.equal(index.find(row=>row.href.endsWith('#persona-glm-deslop')).image, undefined);
+    assert.equal(index.find(row=>row.href.endsWith('#persona-deepseek-zexuan-qq')).image, undefined);
     assert.equal(index.find(row=>row.href.endsWith('/songs/#humans-are-cats')).image, undefined);
     for (const {target,preview,terms} of covers.assets) {
       const row = index.find(row => row.href.endsWith('#'+target));

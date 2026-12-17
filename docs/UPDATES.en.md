@@ -170,6 +170,8 @@ New creator-published character entries (source links only) · [Gemma · larcgpt
 
 ### 💬 Character personality prompts
 
+The deslop cards for Xiao Ke, G-chan and Xiaoxue now show character reference art by ZipZipPipe. The records identify the relevant source notes and Pixiv gallery pages and retain the original file hashes. [Three deslop cards](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=personas&q=deslop) · [Artwork and credit review](../content/research/2026-12-17/deslop-character-design-references.json)
+
 Added the AnimaVN cards for DeepSeek, Claude, Gemini, GPT and Qwen. Each pinned card and its avatar has verified credits and SHA-256, with links to the interactive project and 65 expressions. The entries link to the original cards while redistribution terms for the text are being verified. [Five character cards](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=personas&q=AnimaVN) · [Interactive project](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#animavn-visual-novel-engine) · [65 expressions](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#animavn-five-character-expressions) · [Avatar verification](../content/research/2026-12-17/animavn-character-card-avatars.json)
 
 Added source artwork to six existing prompt and project entries. Linsport’s coding and teaching prompts and xxnb0’s work companion link to 上善无形’s 溟月. ZCode and its GLM card use ZipZipPipe’s fox-girl design as a reference, and the Gemini card links the same artist’s cat-girl design. [Source and image verification](../content/research/2026-12-16/zcode-and-whale-persona-artwork-references.json) · [Prompt directory](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=personas)
@@ -425,6 +427,8 @@ Six Gemini side stories by 萤火之森QWQ have been verified, including the cre
 <a id="animations"></a>
 
 ### 🎬 Animation & fan videos
+
+Added the music sources for two existing short films. Bilibili identifies “バケモノの唄” by shino featuring Hatsune Miku in the first AI Machine Crisis at School episode. The entry links shino’s 2020 upload. Bilibili identifies ArtArea’s “Merry Christmas Instrumental” in the Christmas short. [shino’s original upload](https://www.nicovideo.jp/watch/sm36389366) · [School episode music evidence](../content/research/2026-12-17/bv1t5ctzue5z-music-source.json) · [Christmas short music evidence](../content/research/2026-12-17/bv1vcukz2ekv-music-source.json)
 
 Added the Fat Fish Christmas delivery short, episode 1 of the AI Machine Crisis school arc, and Qwen’s body-swap short. Verified the original uploads, covers, opening frames and official cumulative likes. [Christmas delivery](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1vcukz2ekv) · [AI Machine Crisis](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1t5ctzue5z) · [Qwen’s body swap](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1sm1ezmejw) · [Like observations](../content/research/2026-12-17/bilibili-cumulative-likes-december-17-christmas-school-and-qwen.json)
 

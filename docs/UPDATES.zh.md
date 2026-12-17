@@ -170,6 +170,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 
 ### 💬 角色性格提示词
 
+为 deslop 的小克、G 酱和小雪角色卡加入 ZipZipPipe 的角色出处配图。逐条核对卡片末尾的设定来源、Pixiv 图集页码和原件哈希。 [三份 deslop 角色卡](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=personas&q=deslop) · [配图与署名核验](../content/research/2026-12-17/deslop-character-design-references.json)
+
 收录 AnimaVN 的 DeepSeek、Claude、Gemini、GPT 和千问角色卡。五张卡与对应头像均已核对固定版本、署名和 SHA-256，与互动项目和 65 张表情互链。角色卡正文的转载范围待核，可从条目打开作者原件。 [五张角色卡](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=personas&q=AnimaVN) · [互动项目](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#animavn-visual-novel-engine) · [65 张表情](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#animavn-five-character-expressions) · [头像核验](../content/research/2026-12-17/animavn-character-card-avatars.json)
 
 六条现有提示词和交互项目条目补上出处配图。linsport 的编码版、教学版及 xxnb0 的工作搭档版关联上善无形的《溟月》。ZCode 项目和 GLM 卡关联 ZipZipPipe 的狐娘立绘，Gemini 卡关联同一作者的猫娘立绘。 [出处与图件核验](../content/research/2026-12-16/zcode-and-whale-persona-artwork-references.json) · [提示词目录](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=personas)
@@ -425,6 +427,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 <a id="animations"></a>
 
 ### 🎬 动画与视频二创
+
+补齐两支已收录短片的配乐出处。B 站为《AI 智械危机校园篇》第 1 集识别到 shino 与初音未来的《バケモノの唄》，可直达 shino 的 2020 年原投稿。圣诞短片的配乐标为 ArtArea 的《快乐圣诞节日气氛》。 [shino 原投稿](https://www.nicovideo.jp/watch/sm36389366) · [校园篇配乐证据](../content/research/2026-12-17/bv1t5ctzue5z-music-source.json) · [圣诞短片配乐证据](../content/research/2026-12-17/bv1vcukz2ekv-music-source.json)
 
 新增大肥鱼圣诞送礼、《AI 智械危机校园篇》第 1 集和千问互换身体短片。三条均核对了原投稿、原封面、开场画面及官方累计点赞。 [圣诞送礼](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1vcukz2ekv) · [智械危机校园篇](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1t5ctzue5z) · [千问互换身体](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1sm1ezmejw) · [点赞快照](../content/research/2026-12-17/bilibili-cumulative-likes-december-17-christmas-school-and-qwen.json)
 
