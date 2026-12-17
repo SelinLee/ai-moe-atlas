@@ -232824,11 +232824,103 @@
           "url": "https://github.com/shikuawo/DeskDorm/blob/969eb6bf1d02519f3855211b57076a9bc6504ec1/pets/xiaoke/ui/face.png"
         }
       ]
+    },
+    {
+      "id": "dsh-thinking-dial-whale-poses",
+      "category": "interactive",
+      "publisher": "3410708040",
+      "publisherUrl": "https://github.com/3410708040",
+      "url": "https://github.com/3410708040/dsh-thinking-dial/blob/834d0b7c75f2f738916f51e2f6fed9be62d8d6e9/README.md",
+      "sourceTitle": "dsh-thinking-dial",
+      "title": {
+        "zh": "dsh-thinking-dial · 鲸鱼娘推理四态",
+        "en": "dsh-thinking-dial · Four Whale Girl Reasoning Poses",
+        "ja": "dsh-thinking-dial · クジラ娘の推論4ポーズ"
+      },
+      "summary": {
+        "zh": "DeepSeek Harness 插件在输入框旁随推理等级切换鲸鱼娘立绘，提供困倦、半醒、清醒、亢奋四态。作者注明立绘派生自 Maid Atelier。",
+        "en": "A DeepSeek Harness plugin changes the Whale Girl portrait beside the composer with the reasoning level. Its four states range from sleepy to fired up. The author credits Maid Atelier as the source artwork.",
+        "ja": "DeepSeek Harness の入力欄の横で、推論レベルに応じてクジラ娘の4ポーズを切り替えるプラグイン。作者は立ち絵の出典に Maid Atelier を挙げています。"
+      },
+      "rights": {
+        "zh": "插件代码采用 MIT。四态立绘可沿作者链接查看，作者注明再分发须遵守 Maid Atelier 原作条款。",
+        "en": "The plugin code is MIT. The pose links open the author’s published files. The author directs redistribution of the artwork to the upstream Maid Atelier terms.",
+        "ja": "プラグインのコードは MIT。4ポーズは作者公開の画像にリンクしています。画像の再配布については Maid Atelier の利用条件が案内されています。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-17",
+      "publicationDate": "2026-12-16",
+      "publicationDateBasis": "github-release",
+      "evidence": {
+        "path": "content/research/2026-12-17/dsh-thinking-dial-whale-poses.json",
+        "sha256": "7defaef8084e1b7847dff8536428d10111e4b55812efa1773efe7e4b13457873",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-17T04:43:42.434Z",
+        "httpStatus": 200,
+        "scope": "The pinned README and four transparent WebP files were verified against Git blobs. The author names Maid Atelier as the source of the poses, and its artwork terms match the version already retained by the atlas."
+      },
+      "relations": [
+        {
+          "role": "creator-release",
+          "title": "dsh-thinking-dial v0.3.0",
+          "url": "https://github.com/3410708040/dsh-thinking-dial/releases/tag/v0.3.0"
+        },
+        {
+          "role": "code-license",
+          "title": "MIT · LICENSE",
+          "url": "https://github.com/3410708040/dsh-thinking-dial/blob/834d0b7c75f2f738916f51e2f6fed9be62d8d6e9/LICENSE"
+        },
+        {
+          "role": "upstream-artwork-terms",
+          "title": "Maid Atelier · LICENSE-ARTWORK",
+          "url": "https://github.com/Small-tailqwq/dsh-deep-whale/blob/1325c62dc2a8b59a7ab969522ae1e74b64c852e1/maid-atelier/LICENSE-ARTWORK"
+        },
+        {
+          "role": "upstream-pinned-artwork",
+          "title": "Small-tailqwq · Maid Atelier",
+          "url": "https://github.com/Small-tailqwq/dsh-deep-whale/tree/825d02b0e569c370ae15ceed12d9393559b3e4f4/maid-atelier"
+        },
+        {
+          "role": "original-character",
+          "title": "上善无形 · 溟月",
+          "url": "https://www.bilibili.com/opus/1231977657712771073"
+        },
+        {
+          "role": "credited-secondary-design",
+          "title": "ZipZipPipe · 鲸鱼娘女仆设计",
+          "url": "https://t.bilibili.com/1231980045693616162"
+        },
+        {
+          "role": "linked-pose-artwork",
+          "title": "困 / Sleepy · sleep.webp",
+          "url": "https://github.com/3410708040/dsh-thinking-dial/blob/834d0b7c75f2f738916f51e2f6fed9be62d8d6e9/assets/faces/sleep.webp"
+        },
+        {
+          "role": "linked-pose-artwork",
+          "title": "半醒 / Half awake · half.webp",
+          "url": "https://github.com/3410708040/dsh-thinking-dial/blob/834d0b7c75f2f738916f51e2f6fed9be62d8d6e9/assets/faces/half.webp"
+        },
+        {
+          "role": "linked-pose-artwork",
+          "title": "清醒 / Alert · open.webp",
+          "url": "https://github.com/3410708040/dsh-thinking-dial/blob/834d0b7c75f2f738916f51e2f6fed9be62d8d6e9/assets/faces/open.webp"
+        },
+        {
+          "role": "linked-pose-artwork",
+          "title": "燃 / Fired up · burn.webp",
+          "url": "https://github.com/3410708040/dsh-thinking-dial/blob/834d0b7c75f2f738916f51e2f6fed9be62d8d6e9/assets/faces/burn.webp"
+        }
+      ]
     }
   ],
   "interactiveStarEvidence": {
-    "path": "content/research/2026-12-17/github-interactive-stars-deskdorm.json",
-    "sha256": "19ab623716344ee77ec29eeaffc376a5ae6aea9eb24918691d51229a88867380",
+    "path": "content/research/2026-12-17/github-interactive-stars-thinking-dial.json",
+    "sha256": "f2ab902d12dd6b03fc1c0e058f79469f727ea5ee1b29585d20049cdce118ced9",
     "kind": "browser-metadata-extract"
   }
 }

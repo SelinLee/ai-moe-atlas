@@ -1,0 +1,253 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://github.com/3410708040/dsh-thinking-dial/blob/834d0b7c75f2f738916f51e2f6fed9be62d8d6e9/README.md",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-17T04:43:42.434Z",
+  "repository": "3410708040/dsh-thinking-dial",
+  "commit": "834d0b7c75f2f738916f51e2f6fed9be62d8d6e9",
+  "pinnedReadme": {
+    "path": "README.md",
+    "url": "https://github.com/3410708040/dsh-thinking-dial/blob/834d0b7c75f2f738916f51e2f6fed9be62d8d6e9/README.md",
+    "rawUrl": "https://raw.githubusercontent.com/3410708040/dsh-thinking-dial/834d0b7c75f2f738916f51e2f6fed9be62d8d6e9/README.md",
+    "commit": "834d0b7c75f2f738916f51e2f6fed9be62d8d6e9",
+    "gitBlobSha": "6e128ed86d3b2afb972a8d6b018c8074b4b3a389",
+    "sha256": "b7107eae1ecf964e7448ff34baf73cf1906725f78532fe4776151faa6d084cbe",
+    "bytes": 11974,
+    "httpStatus": 200,
+    "publicationTable": {
+      "line": 9,
+      "text": "| ![sleep](assets/faces/sleep.webp) | ![half](assets/faces/half.webp) | ![open](assets/faces/open.webp) | ![burn](assets/faces/burn.webp) |"
+    }
+  },
+  "codeLicense": {
+    "path": "LICENSE",
+    "url": "https://github.com/3410708040/dsh-thinking-dial/blob/834d0b7c75f2f738916f51e2f6fed9be62d8d6e9/LICENSE",
+    "rawUrl": "https://raw.githubusercontent.com/3410708040/dsh-thinking-dial/834d0b7c75f2f738916f51e2f6fed9be62d8d6e9/LICENSE",
+    "commit": "834d0b7c75f2f738916f51e2f6fed9be62d8d6e9",
+    "gitBlobSha": "9b6fe70c564f112a61654ea50911288611e6e8b1",
+    "sha256": "51b766ce5c7ff956850fd617be54ce9c9c3eebf994571cad84b1435d0c18c027",
+    "bytes": 1086,
+    "httpStatus": 200,
+    "accessedAt": "2026-12-17T04:43:42.364Z"
+  },
+  "publishedPackage": {
+    "path": "package.json",
+    "url": "https://github.com/3410708040/dsh-thinking-dial/blob/834d0b7c75f2f738916f51e2f6fed9be62d8d6e9/package.json",
+    "rawUrl": "https://raw.githubusercontent.com/3410708040/dsh-thinking-dial/834d0b7c75f2f738916f51e2f6fed9be62d8d6e9/package.json",
+    "commit": "834d0b7c75f2f738916f51e2f6fed9be62d8d6e9",
+    "gitBlobSha": "e8f8a4589788eca64955aadfe344763b07fdcf0f",
+    "sha256": "bd5eacf2e0f35465d8139184bff30256c8a0d72901b36e37a588425b30e91b3d",
+    "bytes": 1585,
+    "httpStatus": 200,
+    "accessedAt": "2026-12-17T04:43:42.432Z",
+    "declaredFields": {
+      "name": "dsh-thinking-dial",
+      "version": "0.3.0",
+      "description": "A whale-maid portrait beside the DSH composer that changes pose with the reasoning effort level.",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/3410708040/dsh-thinking-dial.git"
+      }
+    }
+  },
+  "release": {
+    "assets": [],
+    "html_url": "https://github.com/3410708040/dsh-thinking-dial/releases/tag/v0.3.0",
+    "published_at": "2026-12-16T14:04:51Z",
+    "tag_name": "v0.3.0"
+  },
+  "images": [
+    {
+      "state": "sleep",
+      "localized": {
+        "zh": "困",
+        "en": "Sleepy",
+        "ja": "眠そう"
+      },
+      "path": "assets/faces/sleep.webp",
+      "url": "https://github.com/3410708040/dsh-thinking-dial/blob/834d0b7c75f2f738916f51e2f6fed9be62d8d6e9/assets/faces/sleep.webp",
+      "rawUrl": "https://raw.githubusercontent.com/3410708040/dsh-thinking-dial/834d0b7c75f2f738916f51e2f6fed9be62d8d6e9/assets/faces/sleep.webp",
+      "commit": "834d0b7c75f2f738916f51e2f6fed9be62d8d6e9",
+      "gitBlobSha": "7781c5b8414342d4fa0430113ce4a720e4fe59b4",
+      "sha256": "535f0b129732ab938cb3c93245a43d7950e57737e508da5d42adfae56c5f4af4",
+      "bytes": 32336,
+      "httpStatus": 200,
+      "accessedAt": "2026-12-17T04:43:42.581Z",
+      "width": 327,
+      "height": 432,
+      "format": "webp",
+      "hasAlpha": true
+    },
+    {
+      "state": "half",
+      "localized": {
+        "zh": "半醒",
+        "en": "Half awake",
+        "ja": "半分寝起き"
+      },
+      "path": "assets/faces/half.webp",
+      "url": "https://github.com/3410708040/dsh-thinking-dial/blob/834d0b7c75f2f738916f51e2f6fed9be62d8d6e9/assets/faces/half.webp",
+      "rawUrl": "https://raw.githubusercontent.com/3410708040/dsh-thinking-dial/834d0b7c75f2f738916f51e2f6fed9be62d8d6e9/assets/faces/half.webp",
+      "commit": "834d0b7c75f2f738916f51e2f6fed9be62d8d6e9",
+      "gitBlobSha": "8241f0c03857f95f4706fbbc5ee9f2d038ab244f",
+      "sha256": "76fcbdd7c815fcbb7f36bda2a362aafd9c434132503e6243ed2a3eed5a8e52b5",
+      "bytes": 27376,
+      "httpStatus": 200,
+      "accessedAt": "2026-12-17T04:43:45.494Z",
+      "width": 251,
+      "height": 432,
+      "format": "webp",
+      "hasAlpha": true
+    },
+    {
+      "state": "open",
+      "localized": {
+        "zh": "清醒",
+        "en": "Alert",
+        "ja": "はっきり"
+      },
+      "path": "assets/faces/open.webp",
+      "url": "https://github.com/3410708040/dsh-thinking-dial/blob/834d0b7c75f2f738916f51e2f6fed9be62d8d6e9/assets/faces/open.webp",
+      "rawUrl": "https://raw.githubusercontent.com/3410708040/dsh-thinking-dial/834d0b7c75f2f738916f51e2f6fed9be62d8d6e9/assets/faces/open.webp",
+      "commit": "834d0b7c75f2f738916f51e2f6fed9be62d8d6e9",
+      "gitBlobSha": "a5226d2f19e17d1a4b51f0eb3a4e32045303a50f",
+      "sha256": "836cda24982a5081f2ec9921c680a273fffe0b2581585bd89ebf2c33c8408625",
+      "bytes": 30824,
+      "httpStatus": 200,
+      "accessedAt": "2026-12-17T04:43:42.546Z",
+      "width": 224,
+      "height": 432,
+      "format": "webp",
+      "hasAlpha": true
+    },
+    {
+      "state": "burn",
+      "localized": {
+        "zh": "燃",
+        "en": "Fired up",
+        "ja": "やる気十分"
+      },
+      "path": "assets/faces/burn.webp",
+      "url": "https://github.com/3410708040/dsh-thinking-dial/blob/834d0b7c75f2f738916f51e2f6fed9be62d8d6e9/assets/faces/burn.webp",
+      "rawUrl": "https://raw.githubusercontent.com/3410708040/dsh-thinking-dial/834d0b7c75f2f738916f51e2f6fed9be62d8d6e9/assets/faces/burn.webp",
+      "commit": "834d0b7c75f2f738916f51e2f6fed9be62d8d6e9",
+      "gitBlobSha": "8d2c0a3dbae32948bf3bfeca2fd5b9bc0f6062d2",
+      "sha256": "73944112867f9b56e223bef1fe4f8b0ff67024e1e0f6f330e1ac50faa69572e2",
+      "bytes": 37640,
+      "httpStatus": 200,
+      "accessedAt": "2026-12-17T04:43:43.080Z",
+      "width": 290,
+      "height": 430,
+      "format": "webp",
+      "hasAlpha": true
+    }
+  ],
+  "creatorAttribution": [
+    {
+      "line": 190,
+      "text": "## 素材署名"
+    },
+    {
+      "line": 192,
+      "text": "鲸鱼娘形象来自皮肤 [`@smalltailqwq/dsh-client-ui-skin-maid-atelier`](https://github.com/Small-tailqwq/dsh-deep-whale) 的立绘母版，四种姿势由该母版衍生。皮肤作者未参与本插件；如果你要再分发立绘，请遵守原作者的授权。"
+    }
+  ],
+  "upstream": {
+    "characterId": "deep-whale-maid",
+    "pinnedArtwork": "https://github.com/Small-tailqwq/dsh-deep-whale/tree/825d02b0e569c370ae15ceed12d9393559b3e4f4/maid-atelier",
+    "retainedArtworkTerms": "https://github.com/Small-tailqwq/dsh-deep-whale/blob/825d02b0e569c370ae15ceed12d9393559b3e4f4/maid-atelier/LICENSE-ARTWORK",
+    "currentTerms": {
+      "commit": "1325c62dc2a8b59a7ab969522ae1e74b64c852e1",
+      "path": "maid-atelier/LICENSE-ARTWORK",
+      "url": "https://raw.githubusercontent.com/Small-tailqwq/dsh-deep-whale/1325c62dc2a8b59a7ab969522ae1e74b64c852e1/maid-atelier/LICENSE-ARTWORK",
+      "publication": "https://github.com/Small-tailqwq/dsh-deep-whale/blob/1325c62dc2a8b59a7ab969522ae1e74b64c852e1/maid-atelier/LICENSE-ARTWORK",
+      "httpStatus": 200,
+      "sha256": "52de7059eb8d02acd9ad8bb5e3a8d3b3e4f018c9c0826bd676483e54de31345e",
+      "observedAt": "2026-12-17T04:45:23.277Z",
+      "bytes": 20905,
+      "claims": [
+        {
+          "line": 38,
+          "text": "    wiki.creativecommons.org/Considerations_for_licensors"
+        },
+        {
+          "line": 55,
+          "text": "    wiki.creativecommons.org/Considerations_for_licensees"
+        },
+        {
+          "line": 90,
+          "text": "     creativecommons.org/compatiblelicenses, approved by Creative"
+        },
+        {
+          "line": 291,
+          "text": "          license with the same License Elements, this version or"
+        },
+        {
+          "line": 430,
+          "text": "creativecommons.org/policies, Creative Commons does not authorize the"
+        },
+        {
+          "line": 439,
+          "text": "Creative Commons may be contacted at creativecommons.org."
+        }
+      ]
+    },
+    "previousTerms": {
+      "commit": "825d02b0e569c370ae15ceed12d9393559b3e4f4",
+      "path": "maid-atelier/LICENSE-ARTWORK",
+      "url": "https://raw.githubusercontent.com/Small-tailqwq/dsh-deep-whale/825d02b0e569c370ae15ceed12d9393559b3e4f4/maid-atelier/LICENSE-ARTWORK",
+      "publication": "https://github.com/Small-tailqwq/dsh-deep-whale/blob/825d02b0e569c370ae15ceed12d9393559b3e4f4/maid-atelier/LICENSE-ARTWORK",
+      "httpStatus": 200,
+      "sha256": "52de7059eb8d02acd9ad8bb5e3a8d3b3e4f018c9c0826bd676483e54de31345e",
+      "observedAt": "2026-12-17T04:45:23.226Z",
+      "bytes": 20905,
+      "claims": [
+        {
+          "line": 38,
+          "text": "    wiki.creativecommons.org/Considerations_for_licensors"
+        },
+        {
+          "line": 55,
+          "text": "    wiki.creativecommons.org/Considerations_for_licensees"
+        },
+        {
+          "line": 90,
+          "text": "     creativecommons.org/compatiblelicenses, approved by Creative"
+        },
+        {
+          "line": 291,
+          "text": "          license with the same License Elements, this version or"
+        },
+        {
+          "line": 430,
+          "text": "creativecommons.org/policies, Creative Commons does not authorize the"
+        },
+        {
+          "line": 439,
+          "text": "Creative Commons may be contacted at creativecommons.org."
+        }
+      ]
+    },
+    "sourceAttributions": [
+      {
+        "name": "上善无形",
+        "url": "https://space.bilibili.com/4456176",
+        "role": "original-character",
+        "publication": "https://www.bilibili.com/opus/1231977657712771073"
+      },
+      {
+        "name": "ZipZipPipe",
+        "url": "https://space.bilibili.com/4168597",
+        "role": "secondary-design",
+        "publication": "https://t.bilibili.com/1231980045693616162"
+      },
+      {
+        "name": "Small-tailqwq",
+        "url": "https://github.com/Small-tailqwq",
+        "role": "published-adaptation"
+      }
+    ]
+  },
+  "scope": "The pinned README and four transparent WebP files were verified against Git blobs. The author names Maid Atelier as the source of the poses, and its artwork terms match the version already retained by the atlas."
+}

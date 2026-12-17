@@ -592,6 +592,8 @@ Two serials expanded · [冬冰 · AI Relay Station Apartment (23 episodes)](htt
 
 ### 🐾 Pets & interactive projects
 
+Added dsh-thinking-dial, a DeepSeek Harness plugin that changes its transparent portrait with the reasoning level. All four pinned files have verified SHA-256 checksums and links to the credited Maid Atelier artwork and its terms. The upstream character page links back to the derivative project. [Four-pose plugin](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#dsh-thinking-dial-whale-poses) · [Image and credit verification](../content/research/2026-12-17/dsh-thinking-dial-whale-poses.json) · [Maid Atelier character page](https://selinlee.github.io/ai-moe-atlas/en/characters/deep-whale-maid/)
+
 Added DeskDorm’s GPT, Gemini and Claude desktop pets. Verified the project cover, three avatars and their terms, with credit to ZipZipPipe and Claude’s multi-view artist 家妻是一里. The release digest matches the publisher’s separate checksum file. [DeskDorm](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#desk-dorm-ai-girls) · [Cover and credits verification](../content/research/2026-12-17/deskdorm-ai-girls.json)
 
 Added JayziLi’s AnimaVN visual novel engine with its pinned title screen and GitHub release page. The project record links to the expression index for its five sample characters. [AnimaVN](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#animavn-visual-novel-engine)

@@ -1,0 +1,44 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "publication": "https://github.com/3410708040/dsh-thinking-dial/blob/834d0b7c75f2f738916f51e2f6fed9be62d8d6e9/README.md",
+  "earlierEvidence": {
+    "path": "content/research/2026-12-17/dsh-thinking-dial-whale-poses.json",
+    "sha256": "7defaef8084e1b7847dff8536428d10111e4b55812efa1773efe7e4b13457873",
+    "kind": "browser-metadata-extract"
+  },
+  "document": {
+    "path": "README.md",
+    "url": "https://github.com/3410708040/dsh-thinking-dial/blob/834d0b7c75f2f738916f51e2f6fed9be62d8d6e9/README.md",
+    "rawUrl": "https://raw.githubusercontent.com/3410708040/dsh-thinking-dial/834d0b7c75f2f738916f51e2f6fed9be62d8d6e9/README.md",
+    "commit": "834d0b7c75f2f738916f51e2f6fed9be62d8d6e9",
+    "gitBlobSha": "6e128ed86d3b2afb972a8d6b018c8074b4b3a389",
+    "sha256": "b7107eae1ecf964e7448ff34baf73cf1906725f78532fe4776151faa6d084cbe",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-17T04:43:42.434Z"
+  },
+  "declaration": {
+    "line": 9,
+    "text": "| ![sleep](assets/faces/sleep.webp) | ![half](assets/faces/half.webp) | ![open](assets/faces/open.webp) | ![burn](assets/faces/burn.webp) |"
+  },
+  "image": {
+    "state": "open",
+    "localized": {
+      "zh": "清醒",
+      "en": "Alert",
+      "ja": "はっきり"
+    },
+    "path": "assets/faces/open.webp",
+    "url": "https://github.com/3410708040/dsh-thinking-dial/blob/834d0b7c75f2f738916f51e2f6fed9be62d8d6e9/assets/faces/open.webp",
+    "rawUrl": "https://raw.githubusercontent.com/3410708040/dsh-thinking-dial/834d0b7c75f2f738916f51e2f6fed9be62d8d6e9/assets/faces/open.webp",
+    "commit": "834d0b7c75f2f738916f51e2f6fed9be62d8d6e9",
+    "gitBlobSha": "a5226d2f19e17d1a4b51f0eb3a4e32045303a50f",
+    "sha256": "836cda24982a5081f2ec9921c680a273fffe0b2581585bd89ebf2c33c8408625",
+    "bytes": 30824,
+    "httpStatus": 200,
+    "accessedAt": "2026-12-17T04:43:42.546Z",
+    "width": 224,
+    "height": 432,
+    "format": "webp",
+    "hasAlpha": true
+  }
+}

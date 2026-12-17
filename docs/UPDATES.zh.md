@@ -592,6 +592,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 
 ### 🐾 桌宠与交互项目
 
+收录 dsh-thinking-dial。它在 DeepSeek Harness 输入框旁随推理等级切换四张透明立绘。逐图核对了固定版 SHA-256，保留发布者注明的 Maid Atelier 出处及上游美术许可，并从原角色页接入衍生出处。 [四态立绘插件](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#dsh-thinking-dial-whale-poses) · [图件与署名核验](../content/research/2026-12-17/dsh-thinking-dial-whale-poses.json) · [Maid Atelier 角色页](https://selinlee.github.io/ai-moe-atlas/zh/characters/deep-whale-maid/)
+
 收录 DeskDorm 的白龙、哈基米和小克。核对项目原封面、三张头像及头像使用条件，保留 ZipZipPipe 与小克设定图作者家妻是一里的署名。发行页 SHA-256 与作者另附校验值一致。 [DeskDorm](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#desk-dorm-ai-girls) · [封面与署名核验](../content/research/2026-12-17/deskdorm-ai-girls.json)
 
 收录 JayziLi 的 AnimaVN 视觉小说引擎，核对固定版标题画面和 GitHub 发版入口。可从项目条目打开五位示例角色的表情目录。 [AnimaVN](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#animavn-visual-novel-engine)

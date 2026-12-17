@@ -218,8 +218,9 @@ for (const row of uploadCovers.notePending) {
 function githubCoverDeclarationMatches(cover, rawReadme) {
   const declaration=cover.imageDeclaration;
   if (declaration===`- \`${cover.assetPath}\`：封面`) return true;
+  const markdownImage=/^!\[[^\]\n]*\]\(\s*<?([^<>\s()]+)>?(?:\s+"[^"\n]*")?\s*\)$/;
   const source=declaration?.match(/<img\b[^>]*?\bsrc\s*=\s*["']([^"']+)["']/i)?.[1] ??
-    declaration?.match(/^!\[[^\]\n]*\]\(\s*<?([^<>\s()]+)>?(?:\s+"[^"\n]*")?\s*\)$/)?.[1] ??
+    declaration?.match(markdownImage)?.[1] ??
     (cover.kind==='source-artwork' ? (
       declaration?.match(/^\|\s+\[[^\]\n]+\]\(([^<>\s()]+)\)\s*\|/)?.[1] ??
       declaration?.match(/^\|\s+`([^<>\s`]+)`\s*\|/)?.[1]
@@ -227,7 +228,10 @@ function githubCoverDeclarationMatches(cover, rawReadme) {
   const listedFiles=cover.kind==='source-artwork' && declaration?.startsWith('- [')
     ? Array.from(declaration.matchAll(/\[[^\]\n]+\]\(([^<>\s()]+)\)/g),match=>match[1])
     : [];
-  return [source,...listedFiles].some(file=>file && URL.canParse(file,rawReadme) &&
+  const tableImages=declaration?.startsWith('|')
+    ? declaration.split('|').map(cell=>cell.trim().match(markdownImage)?.[1])
+    : [];
+  return [source,...listedFiles,...tableImages].some(file=>file && URL.canParse(file,rawReadme) &&
     new URL(file,rawReadme).href===cover.imageUrl);
 }
 

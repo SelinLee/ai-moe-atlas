@@ -592,6 +592,8 @@ Claude の短編やインタラクティブ動画、カバーを含む27件を�
 
 ### 🐾 ペット・インタラクティブ作品
 
+DeepSeek Harness の入力欄で推論レベルに応じて透過立ち絵が切り替わる dsh-thinking-dial を収録。固定版の4画像の SHA-256 と、作者が記載した Maid Atelier の出典・利用条件を確認しました。元キャラクターのページから派生作品にもアクセスできます。 [4ポーズのプラグイン](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#dsh-thinking-dial-whale-poses) · [画像とクレジットの確認記録](../content/research/2026-12-17/dsh-thinking-dial-whale-poses.json) · [Maid Atelier のキャラクター](https://selinlee.github.io/ai-moe-atlas/ja/characters/deep-whale-maid/)
+
 DeskDorm の白竜、ハキミ、小克を追加。公開カバー、アバター3点と利用条件を照合し、ZipZipPipe と小克の設定画を手がけた家妻是一里のクレジットを記録しました。リリースの SHA-256 は作者のチェックサムファイルの記載と一致しました。 [DeskDorm](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#desk-dorm-ai-girls) · [カバーとクレジットの照合記録](../content/research/2026-12-17/deskdorm-ai-girls.json)
 
 JayziLi のノベルエンジン AnimaVN を追加。固定版のタイトル画面と GitHub リリースを確認し、付属キャラ5人の表情一覧へのリンクを掲載しました。 [AnimaVN](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#animavn-visual-novel-engine)
