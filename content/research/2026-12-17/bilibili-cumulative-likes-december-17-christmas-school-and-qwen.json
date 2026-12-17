@@ -1,0 +1,51 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "contextUrl": "https://www.bilibili.com/zh-Hans",
+  "contextHttpStatus": 200,
+  "capturedAt": "2026-12-17T04:33:27.153Z",
+  "source": "bilibili-view-api",
+  "metric": "total-likes",
+  "field": "data.stat.like",
+  "scope": "selected-catalog-and-candidates",
+  "videos": [
+    {
+      "bvid": "BV1VcUKz2Ekv",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1VcUKz2Ekv",
+      "observedAt": "2026-12-17T04:33:22.930Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "梁圣带大肥鱼和GPT送圣诞礼物【AI整活放映厅】",
+      "publisher": "恶之魔法少女",
+      "publisherId": 701790342,
+      "pubdate": 1797309234,
+      "publicationDate": "2026-12-15",
+      "likes": 473
+    },
+    {
+      "bvid": "BV1t5CtzUE5Z",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1t5CtzUE5Z",
+      "observedAt": "2026-12-17T04:33:24.481Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "第1集｜《AI智械危机校园篇》智械危机时你站哪边？",
+      "publisher": "白白迹",
+      "publisherId": 1522036998,
+      "pubdate": 1796985209,
+      "publicationDate": "2026-12-11",
+      "likes": 53
+    },
+    {
+      "bvid": "BV1sm1ezMEJW",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1sm1ezMEJW",
+      "observedAt": "2026-12-17T04:33:27.153Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "千问：一觉醒来我变成大肥鱼了？！",
+      "publisher": "谢如春",
+      "publisherId": 3546687612127840,
+      "pubdate": 1796123503,
+      "publicationDate": "2026-12-01",
+      "likes": 11205
+    }
+  ]
+}

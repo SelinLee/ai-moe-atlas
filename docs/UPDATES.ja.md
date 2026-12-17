@@ -426,6 +426,8 @@ Workfine の制作回顧、カワムラ と Ali の AI 4コマなど、作者の
 
 ### 🎬 アニメ・動画二次創作
 
+大きな魚のクリスマス配達、『AI 機械危機・学園編』第1話、千問の入れ替わり短編を追加。元投稿、カバー、冒頭の画像、公式の累計いいねを照合しました。 [クリスマスの配達](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1vcukz2ekv) · [機械危機・学園編](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1t5ctzue5z) · [千問の入れ替わり](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1sm1ezmejw) · [いいねの観測記録](../content/research/2026-12-17/bilibili-cumulative-likes-december-17-christmas-school-and-qwen.json)
+
 「大きな魚のシェア生活」第2期の第7〜10話と第1〜9話の総集編を追加。第6話から第7話へ移動でき、総集編から各話の元投稿を開けます。雪だるま、千問お嬢様、ちび千問の3本も、公式の累計いいねと元カバーを確認して追加しました。 [第2期 第7話](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1jt1izfejq) · [第1〜9話の総集編](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1d8cczxesq) · [シェア生活のいいね観測](../content/research/2026-12-17/bilibili-cumulative-likes-december-17-fat-fish-roommates-s2.json) · [雪だるまと千問のいいね観測](../content/research/2026-12-17/bilibili-cumulative-likes-december-17-snow-and-qwen.json)
 
 「AI 娘新春会の舞台裏」の第4〜7話を追加し、Bilibili 公式の累計いいね数、観測日時、投稿カバーを掲載。第1〜8話の項目を元の話数順に相互リンクしました。 [第1話から見る](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1vccqzje39) · [4件のいいね数記録](../content/research/2026-12-17/bilibili-cumulative-likes-december-17-gala-backstage.json)

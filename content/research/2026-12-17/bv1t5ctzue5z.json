@@ -1,0 +1,82 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1t5CtzUE5Z/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1t5CtzUE5Z",
+  "bvid": "BV1t5CtzUE5Z",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-17T04:33:24.481Z",
+  "sourceSha256": "49eeb425c1a00052a7444289a0618505c8e21b49b4a6d32188c9bf65789a35a8",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "metadata": {
+    "bvid": "BV1t5CtzUE5Z",
+    "title": "第1集｜《AI智械危机校园篇》智械危机时你站哪边？",
+    "owner": {
+      "mid": 1522036998,
+      "name": "白白迹"
+    },
+    "pubdate": 1796985209,
+    "duration": 359
+  },
+  "likes": 53,
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/266d069234a1436d9b3d62928987a1bdbf8eb838.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-17T04:33:48.231Z",
+    "sha256": "226e487a95387c0bd814710d9967af2fd7f995ac08b34c02956cbbdfdc9e1e18",
+    "bytes": 1225450,
+    "width": 1920,
+    "height": 1080
+  },
+  "viewDetails": {
+    "url": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1t5CtzUE5Z",
+    "observedAt": "2026-12-17T04:55:35.754Z",
+    "responseSha256": "8fea71e3de485fbcd1f0081591367018c9e1aa62a97a8a5884cc8a34f57ea998",
+    "status": 200,
+    "tags": [
+      {
+        "name": "发现《バケモノの唄》",
+        "id": 0
+      },
+      {
+        "name": "智能",
+        "id": 41161
+      },
+      {
+        "name": "AI",
+        "id": 54148
+      },
+      {
+        "name": "人工智能",
+        "id": 46183
+      },
+      {
+        "name": "机器人",
+        "id": 564
+      }
+    ]
+  },
+  "openingReview": [
+    {
+      "bvid": "BV1t5CtzUE5Z",
+      "kind": "cover thumbnail",
+      "url": "https://i1.hdslb.com/bfs/archive/266d069234a1436d9b3d62928987a1bdbf8eb838.jpg@384w_216h_1c.webp",
+      "observedAt": "2026-12-17T04:56:59.213Z",
+      "bytes": 15740,
+      "sha256": "43fa6f582aeff4d4ab9fe2bedc75b23c7f41305ab22c5d095668baaa9f1c23d4",
+      "width": 384,
+      "height": 216
+    },
+    {
+      "bvid": "BV1t5CtzUE5Z",
+      "kind": "publisher first frame",
+      "url": "https://i1.hdslb.com/bfs/storyff/_00002ov3vbajpl42x2e9rlwhc0t5chb_firsti.jpg",
+      "observedAt": "2026-12-17T04:57:04.449Z",
+      "bytes": 86358,
+      "sha256": "2f5673acec0c2a2473593fab6a8c729a48fc7df29289dc67553b21c3c1e2361b",
+      "width": 1280,
+      "height": 720
+    }
+  ],
+  "scope": "Official video identity, original cover and cumulative likes matched the Bilibili response. The cover and publisher first frame were reviewed for the catalog entry."
+}

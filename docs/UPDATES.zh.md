@@ -426,6 +426,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 
 ### 🎬 动画与视频二创
 
+新增大肥鱼圣诞送礼、《AI 智械危机校园篇》第 1 集和千问互换身体短片。三条均核对了原投稿、原封面、开场画面及官方累计点赞。 [圣诞送礼](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1vcukz2ekv) · [智械危机校园篇](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1t5ctzue5z) · [千问互换身体](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1sm1ezmejw) · [点赞快照](../content/research/2026-12-17/bilibili-cumulative-likes-december-17-christmas-school-and-qwen.json)
+
 补齐《大肥鱼的合租日常》第二季第 7–10 集及 1–9 集合辑。第 6 集可接着打开第 7 集，合辑收录各集原投稿入口。另新增堆雪人、千问大小姐和小小姐三条二创，按官赞入榜并补齐原封面。 [第二季第 7 集](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1jt1izfejq) · [1–9 集合辑](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1d8cczxesq) · [合租日常点赞快照](../content/research/2026-12-17/bilibili-cumulative-likes-december-17-fat-fish-roommates-s2.json) · [堆雪人与千问点赞快照](../content/research/2026-12-17/bilibili-cumulative-likes-december-17-snow-and-qwen.json)
 
 补齐《AI 娘新春会后台》第 4–7 集。四条均附 B 站官方累计点赞、观测时间及原投稿封面。第 1–8 集已按原集数加入相邻集入口。 [从第一集开始](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1vccqzje39) · [四条点赞快照](../content/research/2026-12-17/bilibili-cumulative-likes-december-17-gala-backstage.json)

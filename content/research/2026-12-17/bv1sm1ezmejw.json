@@ -1,0 +1,86 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1sm1ezMEJW/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1sm1ezMEJW",
+  "bvid": "BV1sm1ezMEJW",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-17T04:33:27.153Z",
+  "sourceSha256": "806bd9b883f45a3ec5b12cf1df1ae58a11cbd100a5e21b32cd68b10976d31edf",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "metadata": {
+    "bvid": "BV1sm1ezMEJW",
+    "title": "千问：一觉醒来我变成大肥鱼了？！",
+    "owner": {
+      "mid": 3546687612127840,
+      "name": "谢如春"
+    },
+    "pubdate": 1796123503,
+    "duration": 100
+  },
+  "likes": 11205,
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/ed40c7966b21474051e5f4b6282abcc59d091baa.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-17T04:33:56.673Z",
+    "sha256": "5f8329416ea761e999dc0ef2e39250af43ae1fcacb36d7fc653878a52e7b041e",
+    "bytes": 307283,
+    "width": 1672,
+    "height": 940
+  },
+  "viewDetails": {
+    "url": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1sm1ezMEJW",
+    "observedAt": "2026-12-17T04:55:36.495Z",
+    "responseSha256": "9184f5b0ac51702c8b3dcc151bba3ea71686376f5bf28aa5ee22533842ea5a90",
+    "status": 200,
+    "tags": [
+      {
+        "name": "生活记录",
+        "id": 1057109
+      },
+      {
+        "name": "视频",
+        "id": 693
+      },
+      {
+        "name": "千问",
+        "id": 38082850
+      },
+      {
+        "name": "ai拟人",
+        "id": 44695100
+      },
+      {
+        "name": "记录",
+        "id": 37366
+      },
+      {
+        "name": "大肥鱼",
+        "id": 7760972
+      }
+    ]
+  },
+  "openingReview": [
+    {
+      "bvid": "BV1sm1ezMEJW",
+      "kind": "cover thumbnail",
+      "url": "https://i1.hdslb.com/bfs/archive/ed40c7966b21474051e5f4b6282abcc59d091baa.jpg@384w_216h_1c.webp",
+      "observedAt": "2026-12-17T04:57:05.917Z",
+      "bytes": 21434,
+      "sha256": "de8b8fb5cf2f44015d2beb5cafcd120c30cb31f7b75206abdcac7cb8ad3415d0",
+      "width": 384,
+      "height": 216
+    },
+    {
+      "bvid": "BV1sm1ezMEJW",
+      "kind": "publisher first frame",
+      "url": "https://i1.hdslb.com/bfs/storyff/_00000ffyfwmrmcagm29yxu9dxx6il0b_firsti.jpg",
+      "observedAt": "2026-12-17T04:57:06.424Z",
+      "bytes": 59671,
+      "sha256": "5a8efcf739837a7c19d6783ec910c956f2edbc941ecdb1e37fcbb4f808eb4742",
+      "width": 1280,
+      "height": 720
+    }
+  ],
+  "scope": "Official video identity, original cover and cumulative likes matched the Bilibili response. The cover and publisher first frame were reviewed for the catalog entry."
+}
