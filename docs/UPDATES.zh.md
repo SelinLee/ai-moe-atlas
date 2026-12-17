@@ -170,6 +170,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 
 ### 💬 角色性格提示词
 
+冬冰系列的 GPT、Gemini、千问和豆包提示词卡加入 ZipZipPipe 的原设配图。冬冰在投稿简介里列出形象参考作者，图鉴核对对应角色的 Pixiv 图集页码、署名和原图哈希。四张图作角色参考，卡片仍可直达冬冰原片。 [七份角色提示词](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=personas&q=leto0309) · [原作与署名核验](../content/research/2026-12-17/leto-winter-ice-four-character-art-references.json)
+
 为 deslop 的小克、G 酱和小雪角色卡加入 ZipZipPipe 的角色出处配图。逐条核对卡片末尾的设定来源、Pixiv 图集页码和原件哈希。 [三份 deslop 角色卡](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=personas&q=deslop) · [配图与署名核验](../content/research/2026-12-17/deslop-character-design-references.json)
 
 收录 AnimaVN 的 DeepSeek、Claude、Gemini、GPT 和千问角色卡。五张卡与对应头像均已核对固定版本、署名和 SHA-256，与互动项目和 65 张表情互链。角色卡正文的转载范围待核，可从条目打开作者原件。 [五张角色卡](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=personas&q=AnimaVN) · [互动项目](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#animavn-visual-novel-engine) · [65 张表情](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#animavn-five-character-expressions) · [头像核验](../content/research/2026-12-17/animavn-character-card-avatars.json)

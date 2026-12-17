@@ -1319,6 +1319,46 @@
         "sha256": "0a928ef7636820d562ce876f48f384dff18283f29b2786fdbc3589cb1b7e34bf",
         "kind": "browser-metadata-extract"
       }
+    },
+    {
+      "target": "persona-leto-winter-ice-gpt",
+      "character": "zipzippipe-chatgpt",
+      "evidence": "https://www.pixiv.net/artworks/148186519",
+      "referenceEvidence": {
+        "path": "content/research/2026-12-17/leto-winter-ice-four-character-art-references.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "89ceafeec3cf7c5dfe2e676b89875847b807fd2f34501456e93d2e395aa3b3ee"
+      }
+    },
+    {
+      "target": "persona-leto-winter-ice-gemini",
+      "character": "zipzippipe-gemini",
+      "evidence": "https://www.pixiv.net/artworks/148186519",
+      "referenceEvidence": {
+        "path": "content/research/2026-12-17/leto-winter-ice-four-character-art-references.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "89ceafeec3cf7c5dfe2e676b89875847b807fd2f34501456e93d2e395aa3b3ee"
+      }
+    },
+    {
+      "target": "persona-leto-winter-ice-qwen",
+      "character": "zipzippipe-qwen",
+      "evidence": "https://www.pixiv.net/artworks/148186519",
+      "referenceEvidence": {
+        "path": "content/research/2026-12-17/leto-winter-ice-four-character-art-references.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "89ceafeec3cf7c5dfe2e676b89875847b807fd2f34501456e93d2e395aa3b3ee"
+      }
+    },
+    {
+      "target": "persona-leto-winter-ice-doubao",
+      "character": "zipzippipe-doubao",
+      "evidence": "https://www.pixiv.net/artworks/148186519",
+      "referenceEvidence": {
+        "path": "content/research/2026-12-17/leto-winter-ice-four-character-art-references.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "89ceafeec3cf7c5dfe2e676b89875847b807fd2f34501456e93d2e395aa3b3ee"
+      }
     }
   ]
 }

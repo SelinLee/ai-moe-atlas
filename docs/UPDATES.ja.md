@@ -170,6 +170,8 @@ Tokentaker キャラクター設定 · [DeepSeek](https://selinlee.github.io/ai-
 
 ### 💬 キャラクター性格プロンプト
 
+冬冰シリーズの GPT、Gemini、千問、豆包のカードに、ZipZipPipe のキャラクター参考画像を追加しました。冬冰が動画概要欄で同氏を参照元の一人に挙げています。Pixiv の掲載ページ、クレジット、原画像のハッシュを照合し、各カードから冬冰の原動画を開けます。 [7件のキャラクタープロンプト](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=personas&q=leto0309) · [原画とクレジットの照合](../content/research/2026-12-17/leto-winter-ice-four-character-art-references.json)
+
 deslop の小克、Gちゃん、小雪のカードに、ZipZipPipe のキャラクター参考画像を追加しました。カード末尾の出典、Pixiv の掲載ページ、原画像のハッシュを照合しました。 [deslop のカード3件](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=personas&q=deslop) · [画像とクレジットの照合](../content/research/2026-12-17/deslop-character-design-references.json)
 
 AnimaVN の DeepSeek、Claude、Gemini、GPT、千問のキャラクターカードを追加しました。各カードと対応するアバターの固定版、クレジット、SHA-256 を照合し、作品本体と表情差分65点の出典を関連付けました。カード本文の転載条件は確認中です。各項目から作者の原文を開けます。 [キャラクターカード5件](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=personas&q=AnimaVN) · [作品本体](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#animavn-visual-novel-engine) · [表情差分65点](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#animavn-five-character-expressions) · [アバターの照合記録](../content/research/2026-12-17/animavn-character-card-avatars.json)

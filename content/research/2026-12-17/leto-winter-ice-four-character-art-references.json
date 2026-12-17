@@ -1,0 +1,258 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "observedAt": "2026-12-17T05:36:56.510Z",
+  "scope": "Series credit and pinned observation index identify the design tradition and characters. Four already-reviewed ZipZipPipe portraits illustrate the named characters as reference artwork; the publisher credits multiple design sources for the series.",
+  "sourceList": {
+    "url": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/SOURCES.md",
+    "rawUrl": "https://raw.githubusercontent.com/leto0309/ai-girl-desktop-pet-prompts/b3e6caffe1d1059b03a49924371997e0a51f2db9/SOURCES.md",
+    "commit": "b3e6caffe1d1059b03a49924371997e0a51f2db9",
+    "gitBlobSha": "949104a2689bec7c20e21f8e59b36a03063b6ed2",
+    "sha256": "edeb6a8863c09ca7d5b158d4523039970bb72560d529130b164608c8fe714828",
+    "httpStatus": 200,
+    "observedAt": "2026-12-17T05:35:41.764Z",
+    "finalUrl": "https://raw.githubusercontent.com/leto0309/ai-girl-desktop-pet-prompts/b3e6caffe1d1059b03a49924371997e0a51f2db9/SOURCES.md",
+    "bytes": 4787
+  },
+  "originalArtwork": {
+    "url": "https://www.pixiv.net/ajax/illust/148186519",
+    "finalUrl": "https://www.pixiv.net/ajax/illust/148186519",
+    "httpStatus": 200,
+    "observedAt": "2026-12-17T05:35:41.947Z",
+    "sha256": "8a4b68daa4a53269f6b1ae1f58876930757df509492a81c09c23e73c6166c20b",
+    "bytes": 28293,
+    "id": "148186519",
+    "title": "AI娘化",
+    "author": "ZipZipPipe",
+    "authorId": "18604994",
+    "terms": "作为保存用，方便所有人取用，需要标注作者，不可商用。",
+    "source": "https://www.pixiv.net/artworks/148186519"
+  },
+  "originalFilesResponse": {
+    "url": "https://www.pixiv.net/ajax/illust/148186519/pages",
+    "finalUrl": "https://www.pixiv.net/ajax/illust/148186519/pages",
+    "httpStatus": 200,
+    "observedAt": "2026-12-17T05:35:41.900Z",
+    "sha256": "10bf5f1cb1a2cf72a64dcf20b2e274b3e6d3466e11c2ca659ac4b8432b090d7c",
+    "bytes": 8257
+  },
+  "playbackAttempts": [
+    {
+      "character": "gpt",
+      "bvid": "BV1H9am6WEbs",
+      "url": "https://www.bilibili.com/video/BV1H9am6WEbs/?t=70",
+      "httpStatus": 412,
+      "htmlSha256": "e7badcc8c88ee24673ace7d93d15543ef41a0f6db1f93d17a2b1fe8ef6d8ee01"
+    },
+    {
+      "character": "gemini",
+      "bvid": "BV1r3HL6iEXZ",
+      "url": "https://www.bilibili.com/video/BV1r3HL6iEXZ/?t=134",
+      "httpStatus": 412,
+      "htmlSha256": "e7badcc8c88ee24673ace7d93d15543ef41a0f6db1f93d17a2b1fe8ef6d8ee01"
+    },
+    {
+      "character": "qwen",
+      "bvid": "BV1PPHs6PEvZ",
+      "url": "https://www.bilibili.com/video/BV1PPHs6PEvZ/?t=50",
+      "httpStatus": 412,
+      "htmlSha256": "e7badcc8c88ee24673ace7d93d15543ef41a0f6db1f93d17a2b1fe8ef6d8ee01"
+    },
+    {
+      "character": "doubao",
+      "bvid": "BV1r3HL6iEXZ",
+      "url": "https://www.bilibili.com/video/BV1r3HL6iEXZ/?t=173",
+      "httpStatus": 412,
+      "htmlSha256": "e7badcc8c88ee24673ace7d93d15543ef41a0f6db1f93d17a2b1fe8ef6d8ee01"
+    }
+  ],
+  "references": [
+    {
+      "target": "persona-leto-winter-ice-gpt",
+      "publication": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/prompts/03-gpt.txt",
+      "character": "zipzippipe-chatgpt",
+      "relationRole": "character-design-reference",
+      "resourceEvidence": {
+        "path": "content/research/2026-12-15/persona-leto-winter-ice-gpt.json",
+        "sha256": "a1f922f5fc7ee33db152888d912995a2510b359feafc2babbba8d2260b8fda83",
+        "kind": "browser-metadata-extract"
+      },
+      "observation": {
+        "episode": {
+          "number": "V2",
+          "bvid": "BV1H9am6WEbs",
+          "line": 14
+        },
+        "character": "GPT",
+        "characterLine": 47,
+        "scene": "Opening; 01:10"
+      },
+      "videoCredit": {
+        "publication": "https://www.bilibili.com/video/BV1H9am6WEbs/",
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1H9am6WEbs",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-17T05:35:47.956Z",
+        "bvid": "BV1H9am6WEbs",
+        "publisher": "冬冰",
+        "publisherId": 44748304,
+        "responseSha256": "0bf5c14c48df1196ca16447e91c954d35f9066a7aa376a24737b31f4c3f5db6a",
+        "descriptionSha256": "c369a482986439667b78f5d0a096d3f204cc85c73cb6f20ab6d4263bd04cf74c",
+        "creditLine": "视频内容仅供娱乐，不代表对任何AI产品的商业评价或技术评测。角色形象参考来自b站up：@ZipZipPipe   @这个刀子真甜   @上善无形"
+      },
+      "artwork": {
+        "url": "https://www.pixiv.net/artworks/148186519",
+        "publisher": "ZipZipPipe",
+        "pageNumber": 4,
+        "originalUrl": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p3.jpg",
+        "width": 3072,
+        "height": 5504,
+        "originalSha256": "c47948cd25efcf7ad4a5179288c8452445d57d6dfc379fb27ab6e809a6970157",
+        "license": "LicenseRef-ZipZipPipe-NC",
+        "preview": "collected/zipzippipe-chatgpt/portrait/preview.webp",
+        "previewSha256": "adcc2e97edc91a112c15edfcd180ea64961c0d25fb7b253196ea83bda38cf08f",
+        "motifs": "Silver-haired dragon girl with wings and a white gown."
+      }
+    },
+    {
+      "target": "persona-leto-winter-ice-gemini",
+      "publication": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/prompts/04-gemini.txt",
+      "character": "zipzippipe-gemini",
+      "relationRole": "character-design-reference",
+      "resourceEvidence": {
+        "path": "content/research/2026-12-15/persona-leto-winter-ice-gemini.json",
+        "sha256": "5b421c447213ed1c3f54046e05717d7ed39a4d63707519a11a79de3301f4de57",
+        "kind": "browser-metadata-extract"
+      },
+      "observation": {
+        "episode": {
+          "number": "V3",
+          "bvid": "BV12HHq6uEeq",
+          "line": 15
+        },
+        "character": "Gemini",
+        "characterLine": 48,
+        "scene": "Creeper scene"
+      },
+      "videoCredit": {
+        "publication": "https://www.bilibili.com/video/BV12HHq6uEeq/",
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV12HHq6uEeq",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-17T05:35:48.437Z",
+        "bvid": "BV12HHq6uEeq",
+        "publisher": "冬冰",
+        "publisherId": 44748304,
+        "responseSha256": "fc5c81be6348e64a383c79f22de161c5c1785cb9b2e1bd6c569a56568b578a4e",
+        "descriptionSha256": "03d77f2b73256f292d369fe17728e973279c0677f8560ab3179ca0fdffff1277",
+        "creditLine": "视频内容仅供娱乐，不代表对任何AI产品的商业评价或技术评测。角色形象参考来自b站up：@ZipZipPipe @这个刀子真甜 @上善无形"
+      },
+      "artwork": {
+        "url": "https://www.pixiv.net/artworks/148186519",
+        "publisher": "ZipZipPipe",
+        "pageNumber": 5,
+        "originalUrl": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p4.jpg",
+        "width": 3072,
+        "height": 5504,
+        "originalSha256": "1353cf80c62b1841f0b59671a693aef945a297c586c9ad32f1a36efc5e3e15ab",
+        "license": "LicenseRef-ZipZipPipe-NC",
+        "preview": "collected/zipzippipe-gemini/portrait/preview.webp",
+        "previewSha256": "9219fc38ae3a6dee2b2db068bfa6b5d94c924ff0f9e532f1f1e7f05e23a8a4cc",
+        "motifs": "Blue-violet cat ears, matching tail and Gemini stars."
+      }
+    },
+    {
+      "target": "persona-leto-winter-ice-qwen",
+      "publication": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/prompts/05-qwen.txt",
+      "character": "zipzippipe-qwen",
+      "relationRole": "character-design-reference",
+      "resourceEvidence": {
+        "path": "content/research/2026-12-15/persona-leto-winter-ice-qwen.json",
+        "sha256": "e4ed88871ec9fbea7ed94b2a8df87a7ad9ab70ec357c7a22462ccca131aabcd7",
+        "kind": "browser-metadata-extract"
+      },
+      "observation": {
+        "episode": {
+          "number": "V5",
+          "bvid": "BV1PPHs6PEvZ",
+          "line": 17
+        },
+        "character": "通义千问",
+        "characterLine": 49,
+        "scene": "Opening; 00:50; after 03:10"
+      },
+      "videoCredit": {
+        "publication": "https://www.bilibili.com/video/BV1PPHs6PEvZ/",
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1PPHs6PEvZ",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-17T05:35:48.918Z",
+        "bvid": "BV1PPHs6PEvZ",
+        "publisher": "冬冰",
+        "publisherId": 44748304,
+        "responseSha256": "f8acc1a5ee4cd031da09ccabc9515190acd30d7a2ec891fe2a8042a964b85b23",
+        "descriptionSha256": "c369a482986439667b78f5d0a096d3f204cc85c73cb6f20ab6d4263bd04cf74c",
+        "creditLine": "视频内容仅供娱乐，不代表对任何AI产品的商业评价或技术评测。角色形象参考来自b站up：@ZipZipPipe   @这个刀子真甜   @上善无形"
+      },
+      "artwork": {
+        "url": "https://www.pixiv.net/artworks/148186519",
+        "publisher": "ZipZipPipe",
+        "pageNumber": 13,
+        "originalUrl": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p12.jpg",
+        "width": 3072,
+        "height": 5504,
+        "originalSha256": "3dfe6fafc0531d1bf3fd0a72556c91d53253b377ac52355bb127e54020d55114",
+        "license": "LicenseRef-ZipZipPipe-NC",
+        "preview": "collected/zipzippipe-qwen/portrait/preview.webp",
+        "previewSha256": "9bc45e710063edbf61818c93696df5c19ad6fb6317a0e6af6f50ae43a601a00e",
+        "motifs": "Blue-violet hair, rounded headpiece, pleated blue and white outfit and hand fan."
+      }
+    },
+    {
+      "target": "persona-leto-winter-ice-doubao",
+      "publication": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/prompts/07-doubao.txt",
+      "character": "zipzippipe-doubao",
+      "relationRole": "character-design-reference",
+      "resourceEvidence": {
+        "path": "content/research/2026-12-15/persona-leto-winter-ice-doubao.json",
+        "sha256": "8ca3c996a87383af5c7ca89be79e90f9792f98f398adf5a1dcbe3d198ed3c5b6",
+        "kind": "browser-metadata-extract"
+      },
+      "observation": {
+        "episode": {
+          "number": "V4",
+          "bvid": "BV1r3HL6iEXZ",
+          "line": 16
+        },
+        "character": "豆包",
+        "characterLine": 51,
+        "scene": "02:53"
+      },
+      "videoCredit": {
+        "publication": "https://www.bilibili.com/video/BV1r3HL6iEXZ/",
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1r3HL6iEXZ",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-17T05:35:49.399Z",
+        "bvid": "BV1r3HL6iEXZ",
+        "publisher": "冬冰",
+        "publisherId": 44748304,
+        "responseSha256": "5d9d56c85face930d6e8e30574cf4cace6c147703729f04e2fb1b157346cfb47",
+        "descriptionSha256": "c369a482986439667b78f5d0a096d3f204cc85c73cb6f20ab6d4263bd04cf74c",
+        "creditLine": "视频内容仅供娱乐，不代表对任何AI产品的商业评价或技术评测。角色形象参考来自b站up：@ZipZipPipe   @这个刀子真甜   @上善无形"
+      },
+      "artwork": {
+        "url": "https://www.pixiv.net/artworks/148186519",
+        "publisher": "ZipZipPipe",
+        "pageNumber": 11,
+        "originalUrl": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p10.jpg",
+        "width": 3072,
+        "height": 5504,
+        "originalSha256": "a923dd580c161ecb0f869b8c0457deaece480a74d0f0f00e4abadf55521d99ce",
+        "license": "LicenseRef-ZipZipPipe-NC",
+        "preview": "collected/zipzippipe-doubao/portrait/preview.webp",
+        "previewSha256": "51a398bb17a627b0af7fff12dabab65bf6290ab22521676d94f363a0634e2a7c",
+        "motifs": "Lavender-haired design with blue and white clothing and a Doubao mascot cushion."
+      }
+    }
+  ]
+}
