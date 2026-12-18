@@ -13,6 +13,7 @@ const collections = JSON.parse(await readFile('content/resource-collections.json
 const emotes = JSON.parse(await readFile('public/generated/doodle-emotes-v1/manifest.json', 'utf8'));
 const channels = JSON.parse(await readFile('content/project-video-channels.json', 'utf8'));
 const covers = JSON.parse(await readFile('content/category-preview-artwork.json', 'utf8'));
+const externalReviews = new Map(JSON.parse(await readFile('content/external-cover-reviews.json', 'utf8')).map(review => [review.target, review]));
 const uploadEvidence = JSON.parse(await readFile('content/upload-cover-links.json', 'utf8'));
 const coversByPublication = new Map([...uploadEvidence.covers, ...uploadEvidence.bilibiliFirstFrames, ...uploadEvidence.bilibiliPostImages, ...uploadEvidence.githubIssueImages, ...uploadEvidence.hatenaPostImages, ...uploadEvidence.noteCovers, ...uploadEvidence.githubCovers, ...uploadEvidence.projectExternalPreviews, ...uploadEvidence.steamCovers, ...uploadEvidence.youtubeCovers, ...uploadEvidence.appleMusicCovers, ...uploadEvidence.niconicoCovers, ...uploadEvidence.musicPageCovers, ...uploadEvidence.characterCovers].map(c => [c.publication, c.linkUrl ?? c.imageUrl]));
 for (const link of uploadEvidence.linkedSourcePreviews) {
@@ -184,6 +185,18 @@ try {
     const indexUrl = new URL(await page.locator('#directory-results').getAttribute('data-index'), root);
     assert.equal(indexUrl.searchParams.get('v'), createHash('sha256').update(JSON.stringify(index)).digest('hex').slice(0,16));
     for (const row of index) assert.equal(row.uploadCover, coversByPublication.get(row.sourceHref));
+    assert.equal(index.filter(row => row.externalCover).length, externalReviews.size);
+    for (const row of index) {
+      const review = externalReviews.get(row.href.split('#')[1]);
+      if (!review) assert.equal(row.externalCover, undefined);
+      else {
+        assert.equal(row.sourceHref, review.publication);
+        assert.equal(row.image, undefined);
+        assert.ok(row.externalCover.credit.includes(review.credit));
+        assert.equal(row.externalCover.source, review.termsUrl);
+        assert.equal(row.externalCover.src, row.uploadCover);
+      }
+    }
     assert.ok(index.some(row=>row.categories.includes('songs') && row.uploadCover));
     const artworkPage = await browser.newPage({ viewport:{width:390,height:844} });
     try {
@@ -221,16 +234,25 @@ try {
       ])),expected);
       const defaults = page.locator('.directory-list .directory-card:not([data-picture])');
       assert.equal(await defaults.count(), Math.min(30, rows.length) - expected.length);
-      for (const item of await defaults.evaluateAll(cards => cards.map(card => ({
+      const expectedFallbacks = rows.slice(0,30).filter(row => !row.image);
+      const fallbacks = await defaults.evaluateAll(cards => cards.map(card => ({
         graphic: card.querySelector('.cover-prop').getAttribute('src'),
-        mascot: card.querySelector('.cover-mascot').getAttribute('src'),
-        reference: card.querySelector('.directory-cover-credit').getAttribute('href'),
-        label: card.querySelector('.cover-default').textContent,
-      })))) {
+        mascot: card.querySelector('.cover-mascot')?.getAttribute('src'),
+        credit: card.querySelector('.directory-cover-credit').hidden ? null : card.querySelector('.directory-cover-credit').getAttribute('href'),
+        labelHidden: card.querySelector('.cover-default').hidden,
+        linked: card.hasAttribute('data-linked-cover'),
+      })));
+      for (const [i, item] of fallbacks.entries()) {
         assert.match(item.graphic, /\/cover-graphics\/[a-z]+\.webp$/);
-        assert.match(item.mascot, /\/cover-graphics\/whale-maid\.webp$/);
-        assert.ok(item.reference.endsWith('/chibi/#deepseek'));
-        assert.ok(item.label.trim());
+        assert.equal(item.linked, Boolean(expectedFallbacks[i].uploadCover));
+        assert.equal(item.labelHidden, item.linked);
+        if (item.linked) {
+          assert.equal(item.mascot, undefined);
+          assert.equal(item.credit, null);
+        } else {
+          assert.match(item.mascot, /\/cover-graphics\/whale-maid\.webp$/);
+          assert.ok(item.credit.endsWith('/chibi/#deepseek'));
+        }
       }
     }
     await checkPreviews(index);
@@ -256,10 +278,11 @@ try {
       },row.image.src);
       assert.deepEqual(dimensions,[preview.width,preview.height],target);
     }
-    for (const {target,asset,character,referenceEvidence} of covers.linkedCovers) {
+    for (const {target,asset,character,referenceEvidence,assetId} of [...covers.linkedCovers, ...covers.matchedCovers]) {
       const row = index.find(row => row.href.endsWith('#'+target));
       assert.ok(row?.image?.src.includes(asset ? '/category-previews/'+asset+'/' : '/collected/'+character+'/'),target);
-      if (referenceEvidence) {
+      if (assetId) assert.ok(row.image.src.endsWith('/'+assetId+'/preview.webp'),target);
+      if (referenceEvidence || assetId) {
         const label = {zh:'出处配图',en:'Source artwork',ja:'出典の画像'}[lang];
         assert.ok(row.image.credit.startsWith(label+' · '),target);
         assert.ok(row.image.source.endsWith(`/characters/${character}/`),target);
@@ -353,6 +376,33 @@ try {
       if (hash) assert.equal(await page.locator(hash + ' a[download]').count(),1);
     }
   }
+  const coverPage = await browser.newPage();
+  const directory = origin + '/zh/collection/';
+  const rows = await (await coverPage.request.get(directory + 'index.json')).json();
+  const external = rows.find(row => row.href.endsWith('#octane-maodie-codex-pet'));
+  let fail = false;
+  await coverPage.route(external.externalCover.src, async route => {
+    assert.equal(route.request().headers().referer, undefined);
+    if (fail) await route.abort();
+    else await route.fulfill({ path: 'public/cover-graphics/desktop.webp' });
+  });
+  const route = directory + '?q=octane-maodie-codex-pet';
+  await coverPage.goto(route);
+  const card = coverPage.locator('.directory-list .directory-card').filter({has:coverPage.locator(`a[href="${external.sourceHref}"]`)});
+  await card.locator('.cover-resource').scrollIntoViewIfNeeded();
+  await card.locator('.directory-credit').waitFor();
+  assert.equal(await card.getAttribute('data-external-cover-loaded'), '');
+  assert.equal(await card.locator('.cover-scene').isVisible(), false);
+  assert.equal(await card.locator('.directory-credit').getAttribute('href'), external.externalCover.source);
+  fail = true;
+  await coverPage.reload();
+  await card.waitFor();
+  await card.scrollIntoViewIfNeeded();
+  await card.locator('.cover-resource').waitFor({state:'detached'});
+  assert.equal(await card.locator('.cover-scene').isVisible(), true);
+  assert.equal(await card.locator('.directory-credit').isVisible(), false);
+  assert.equal(await card.locator('.upload-cover-link').getAttribute('href'), external.uploadCover);
+  await coverPage.close();
   const root = origin + '/zh/collection/';
   await page.goto(root);
   const indexUrl = new URL(await page.locator('#directory-results').getAttribute('data-index'), root).href;

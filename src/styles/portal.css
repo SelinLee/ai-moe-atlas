@@ -115,6 +115,7 @@
 .portal .directory-art::before { content: ''; position: absolute; z-index: -1; inset: 0; opacity: .23; background: radial-gradient(var(--ink) .8px,transparent 1.2px) 100% 0 / 7px 7px; mask-image: linear-gradient(100deg,transparent 25%,black); }
 .portal .directory-art::after { content: ''; position: absolute; z-index: -1; width: 61%; aspect-ratio: 1; right: -19%; bottom: -50%; border: 1px solid #ffffffa1; border-radius: 50%; box-shadow: 0 0 0 8px #ffffff1c,0 0 0 9px #ffffff6b,0 0 0 22px #ffffff12,0 0 0 23px #ffffff66,0 0 0 36px #ffffff15; }
 .portal .directory-art .cover-resource { display: block; width: 100%; height: 100%; object-fit: contain; padding: 5px; }
+.portal .directory-art .cover-resource[data-external-src] { position: absolute; inset: 0; opacity: 0; }
 .portal .directory-card[data-palette="0"] { --cover-shade: #2a2b5e; --cover-glow: #7275b8; }
 .portal .directory-card[data-palette="1"] { --cover-shade: #3e2555; --cover-glow: #b46ea6; }
 .portal .directory-card[data-palette="2"] { --cover-shade: #1a4243; --cover-glow: #5db4a6; }
@@ -151,6 +152,11 @@
   position: absolute; right: 7px; top: 7px; font-size: .69rem; line-height: 1.3; color: #fff;
   background: #171c30bb; padding: 3px 5px; border-radius: 4px;
 }
+.portal [data-linked-cover] .cover-scene .cover-prop {
+  width: 48%; height: 80%; right: -6%; bottom: 2%; opacity: .62;
+}
+.portal [data-linked-cover][data-layout="1"] .cover-scene .cover-prop { right: -2%; bottom: 12%; }
+.portal [data-linked-cover] .directory-art .cover-title { width: 68%; }
 .portal .directory-art .cover-category, .portal .directory-art .cover-platform, .portal .directory-art .cover-format { position: absolute; font-size: .72rem; font-weight: 620; line-height: 1.3; padding: 3px 6px; border-radius: 4px; }
 .portal .cover-category { top: 8px; left: 8px; background: #f8fafaed; color: #293c3e; }
 .portal .cover-platform, .portal .cover-format { bottom: 7px; background: #172327df; color: white; }
@@ -165,6 +171,10 @@
 .portal .card-links { display: flex; flex-wrap: wrap; align-items: baseline; gap: 1px 9px; margin-top: 3px; }
 .portal .directory-credit, .portal .directory-action, .portal .directory-cover-credit, .portal .card-links :is(.upload-cover-link, .cover-source-link) { color: light-dark(#52685c, #a8b6bb); text-decoration: none; display: inline; }
 .portal .card-links a:hover { color: var(--aqua); text-decoration: underline; }
+.portal [data-linked-cover] .card-links .upload-cover-link {
+  padding: 3px 7px; border: 1px solid currentColor; border-radius: 5px;
+  color: light-dark(#315a49, #b5dbcf); font-weight: 600;
+}
 .portal .directory-action::after { content: none; }
 .portal .directory-heading { margin: 26px 0 18px; }
 .portal .directory-sidebar { background: var(--panel); border-color: var(--line); }

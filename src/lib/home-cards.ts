@@ -7,7 +7,9 @@ export function shuffled<T>(items: readonly T[]): T[] {
   return copy;
 }
 
-export function pickHomeCards<T extends { sourceHref: string; by: string; categories: string[] }>(candidates: T[], seen: Set<string>, shelf?: string, limit = 4) {
+type HomeCard = { sourceHref: string; by: string; categories: string[] };
+
+export function pickHomeCards<T extends HomeCard>(candidates: T[], seen: Set<string>, shelf?: string, limit = 4) {
   const picks: T[] = [];
   if (shelf === 'references') {
     const available = candidates.filter(row => !seen.has(row.sourceHref));
@@ -28,4 +30,10 @@ export function pickHomeCards<T extends { sourceHref: string; by: string; catego
     }
   }
   return picks;
+}
+
+export function pickHomeShelfCards<T extends HomeCard & { image?: unknown; externalCover?: unknown }>(candidates: T[], seen: Set<string>, shelf: string) {
+  const illustrated = candidates.find(row => (row.image || row.externalCover) && !seen.has(row.sourceHref));
+  const ordered = illustrated ? [illustrated, ...candidates.filter(row => row !== illustrated)] : candidates;
+  return pickHomeCards(ordered, seen, shelf);
 }

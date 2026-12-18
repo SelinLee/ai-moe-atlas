@@ -6,7 +6,7 @@ import { resources, animationRanks, stickerEntries, rigEntries, rigFormats, comi
 import { chibiCollection } from './chibi';
 import { referenceCollection } from './references';
 import doodles from '../../public/generated/rough-doodle-v1/manifest.json';
-import { projectCoverSources, uploadCoverByPublication, uploadCoverLabelFor } from './upload-covers';
+import { projectCoverSources, reviewedExternalCover, uploadCoverByPublication, uploadCoverLabelFor } from './upload-covers';
 import songs from '../../content/songs.json';
 import categoryArtwork from '../../content/category-preview-artwork.json';
 import douyinCovers from '../../content/douyin-work-covers.json';
@@ -19,6 +19,8 @@ import { isProjectDouyinWork } from './project-videos.mjs';
 import { t, type Locale } from './i18n';
 import { searchText } from './search-text';
 
+type CardImage = { src: string; credit: string; source: string };
+
 export type SearchResult = {
   title: string;
   by: string;
@@ -28,7 +30,8 @@ export type SearchResult = {
   uploadCover?: string;
   uploadCoverLabel?: string;
   uploadCoverSource?: string;
-  image?: { src: string; credit: string; source: string };
+  image?: CardImage;
+  externalCover?: CardImage;
   mediaLabel?: string;
   coverType?: string;
   ranking?: { place: number; count: number; observedAt: string };
@@ -41,9 +44,14 @@ const portraits = new Map(characters.filter(c => c.preview && canUse(c.id, 'feat
 const projectImages = new Map(categoryArtwork.assets.map(a => [a.target, a]));
 const videoCovers = new Map(douyinCovers.covers.map(cover => [cover.publication, cover.preview.path]));
 const artworkById = new Map(categoryArtwork.assets.map(a => [a.id, a]));
-const linkedPortraits = new Map<string, { id: string; reference: boolean }>();
+const linkedPortraits = new Map<string, { id: string; reference: boolean; assetId?: string }>();
 for (const link of categoryArtwork.linkedCovers) {
   if (link.character) linkedPortraits.set(link.target, { id: link.character, reference: Boolean(link.referenceEvidence) });
+  const asset = link.asset && artworkById.get(link.asset);
+  if (asset) projectImages.set(link.target, asset);
+}
+for (const link of categoryArtwork.matchedCovers) {
+  if (link.character) linkedPortraits.set(link.target, { id: link.character, reference: true, assetId: link.assetId });
   const asset = link.asset && artworkById.get(link.asset);
   if (asset) projectImages.set(link.target, asset);
 }
@@ -64,11 +72,11 @@ function exactPortrait(url: string) {
   return ids?.size === 1 ? ids.values().next().value : undefined;
 }
 
-function portrait(id: string | undefined, kind: string, lang: Locale): SearchResult['image'] {
+function portrait(id: string | undefined, kind: string, lang: Locale, assetId?: string): SearchResult['image'] {
   const c = id ? portraits.get(id) : undefined;
   if (!c?.preview) return;
   return {
-    src: path(c.preview),
+    src: path(assetId ? `collected/${c.id}/${assetId}/preview.webp` : c.preview),
     credit: `${kind} · ${c.attribution.map(a => a.name).join(' → ')}`,
     source: path(`${lang}/characters/${c.id}/`),
   };
@@ -85,7 +93,7 @@ export function resourceCover(resource: {id: string; url: string}, lang: Locale)
     source: artwork.terms,
   };
   const linked = linkedPortraits.get(resource.id);
-  return linked ? portrait(linked.id, linked.reference ? n.sourceArtwork : n.productionArt, lang) : portrait(exactPortrait(resource.url), n.artCredit, lang);
+  return linked ? portrait(linked.id, linked.reference ? n.sourceArtwork : n.productionArt, lang, linked.assetId) : portrait(exactPortrait(resource.url), n.artCredit, lang);
 }
 
 export function directoryIndex(lang: Locale) {
@@ -179,6 +187,7 @@ export function directoryIndex(lang: Locale) {
     });
   }
   for (const r of resources) {
+    const image = resourceCover(r, lang);
     const sticker = stickerEntries.get(r.id);
     const rig = rigEntries.get(r.id);
     const comic = comicEntries.get(r.id);
@@ -206,7 +215,8 @@ export function directoryIndex(lang: Locale) {
         comic?.series, comic?.episode && rs.comicEpisode(comic.episode), comic?.sequence && rs.comicSequence(comic.sequence), ...(sticker?.characters ?? []),
         ...(sticker?.tags ?? []).map(tag => rs.stickerTags[tag as keyof typeof rs.stickerTags]),
       ].filter(Boolean).join(' '),
-      image: resourceCover(r, lang),
+      image,
+      externalCover: image ? undefined : reviewedExternalCover(r.id, r.url, lang),
       mediaLabel,
       coverType: r.subtype,
       ranking: r.likes && animationRanks.has(r.id) ? {
@@ -221,12 +231,12 @@ export function directoryIndex(lang: Locale) {
     row.uploadCoverLabel = uploadCoverLabelFor(row.sourceHref, lang);
     row.uploadCoverSource = projectCoverSources.get(row.sourceHref);
     const labels = row.categories.map(c => rs.category[c].title);
-    row.keywords = searchText([row.title, row.by, row.image?.credit, row.sourceHref, row.keywords, ...labels].join(' '));
+    row.keywords = searchText([row.title, row.by, row.image?.credit ?? row.externalCover?.credit, row.sourceHref, row.keywords, ...labels].join(' '));
   }
   const comicOrder = (row: SearchResult) => comicEntries.get(row.href.split('#').at(-1) ?? '')?.order ?? Number.MAX_SAFE_INTEGER;
   rows.sort((a, b) => categories.indexOf(a.categories[0]) - categories.indexOf(b.categories[0])
     || (a.categories[0] === 'comics' && b.categories[0] === 'comics'
-      ? comicOrder(a) - comicOrder(b) : Number(Boolean(b.image)) - Number(Boolean(a.image))));
+      ? comicOrder(a) - comicOrder(b) : Number(Boolean(b.image || b.externalCover)) - Number(Boolean(a.image || a.externalCover))));
   // Show one illustrated entry from each available category when browsing everything.
   const highlights = new Set(categories.filter(c => c !== 'comics').map(c => rows.find(row => row.categories[0] === c && row.image)).filter(row => row !== undefined));
   return [...highlights, ...rows.filter(row => !highlights.has(row))];

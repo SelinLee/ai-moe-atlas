@@ -1197,6 +1197,140 @@
         "kind": "frame",
         "process": "Extract the first 192 × 208 cell. Crop transparent margins to (41, 50, 126, 158). Encode as lossless WebP."
       }
+    },
+    {
+      "id": "whale-girl-hud-portrait",
+      "target": "wrh-byte-whale-girl-hud",
+      "credit": "上善无形 → ZipZipPipe → wrh-byte · CC BY-NC-SA 4.0",
+      "usage": "The transparent pet illustration included in the maintainer’s release. The pinned README and LICENSE identify the illustration license separately from the software.",
+      "source": {
+        "url": "https://github.com/wrh-byte/Whale-girl-hud/blob/fd79692f9c7de25fd8f5541063688008ce469b91/assets/pet.webp",
+        "rawUrl": "https://raw.githubusercontent.com/wrh-byte/Whale-girl-hud/fd79692f9c7de25fd8f5541063688008ce469b91/assets/pet.webp",
+        "path": "assets/pet.webp",
+        "commit": "fd79692f9c7de25fd8f5541063688008ce469b91",
+        "gitBlobSha1": "1a16ecd1432f78b39a80c1dded0831114514e7c6",
+        "bytes": 48202,
+        "sourceSha256": "3dbf6361b8ba1dddf82f189c8fe28535d3ad4d778f9c7c87f1e87416b936cb82",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-18T02:53:59.284Z",
+        "width": 300,
+        "height": 540,
+        "format": "webp",
+        "hasAlpha": true
+      },
+      "terms": "https://github.com/wrh-byte/Whale-girl-hud/blob/fd79692f9c7de25fd8f5541063688008ce469b91/LICENSE",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "original": {
+        "path": "category-previews/whale-girl-hud-portrait/original.webp",
+        "sha256": "3dbf6361b8ba1dddf82f189c8fe28535d3ad4d778f9c7c87f1e87416b936cb82"
+      },
+      "notices": [
+        {
+          "path": "category-previews/whale-girl-hud-portrait/LICENSE",
+          "sha256": "43285e36985413f689e0ee4e10acac97c47a65db1807f18f7f3f46275fea7782"
+        }
+      ],
+      "preview": {
+        "path": "category-previews/whale-girl-hud-portrait/preview.webp",
+        "sha256": "8084e76d8e25ff101def9889de3ffab1b318cb2d8cbcf2fc161efe53c65155e7",
+        "parentSha256": "3dbf6361b8ba1dddf82f189c8fe28535d3ad4d778f9c7c87f1e87416b936cb82",
+        "width": 284,
+        "height": 512,
+        "kind": "still",
+        "process": "Keep the complete image and transparency. Fit proportionally within 720 × 512 without enlargement, then encode as lossless WebP."
+      }
+    },
+    {
+      "id": "deskdorm-bailong-avatar",
+      "target": "desk-dorm-ai-girls",
+      "credit": "ZipZipPipe → DeskDorm (shikuawo) · CC BY-NC-SA 4.0",
+      "usage": "The creator-published Bailong panel avatar. LICENSE-ART.md explicitly lists the pets/*/ui/face.png avatars. ZipZipPipe’s upstream design is credited under the retained attribution and noncommercial use statement.",
+      "source": {
+        "url": "https://github.com/shikuawo/DeskDorm/blob/969eb6bf1d02519f3855211b57076a9bc6504ec1/pets/bailong/ui/face.png",
+        "rawUrl": "https://raw.githubusercontent.com/shikuawo/DeskDorm/969eb6bf1d02519f3855211b57076a9bc6504ec1/pets/bailong/ui/face.png",
+        "path": "pets/bailong/ui/face.png",
+        "commit": "969eb6bf1d02519f3855211b57076a9bc6504ec1",
+        "gitBlobSha1": "3b2cebeda1ad98c36db01fab980dde83f7dc8a13",
+        "bytes": 463130,
+        "sourceSha256": "cfb8a2c45dc2c0c8f6cbe5f49ba645e3056727981afba6d793c499d4aad80465",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-18T02:54:12.351Z",
+        "width": 512,
+        "height": 512,
+        "format": "png",
+        "hasAlpha": true
+      },
+      "terms": "https://github.com/shikuawo/DeskDorm/blob/969eb6bf1d02519f3855211b57076a9bc6504ec1/LICENSE-ART.md",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "original": {
+        "path": "category-previews/deskdorm-bailong-avatar/original.png",
+        "sha256": "cfb8a2c45dc2c0c8f6cbe5f49ba645e3056727981afba6d793c499d4aad80465"
+      },
+      "notices": [
+        {
+          "path": "category-previews/deskdorm-bailong-avatar/LICENSE",
+          "sha256": "82a3da019246ae03c5ffe0ffecd5332aa2e5b350f8d1ff699c543a6876cc078d"
+        },
+        {
+          "path": "category-previews/deskdorm-bailong-avatar/NOTICE.md",
+          "sha256": "05d9295393a08f96cea8efc8a1852745ea8d8ab6793f6ae20affaf9d91ba393e"
+        }
+      ],
+      "preview": {
+        "path": "category-previews/deskdorm-bailong-avatar/preview.webp",
+        "sha256": "85868c7a5568cf4aaf620c5f0f2a33c8bf7f93c1554573bcd54687fc95112dbc",
+        "parentSha256": "cfb8a2c45dc2c0c8f6cbe5f49ba645e3056727981afba6d793c499d4aad80465",
+        "width": 512,
+        "height": 512,
+        "kind": "still",
+        "process": "Keep the complete image and transparency. Fit proportionally within 720 × 512 without enlargement, then encode as lossless WebP."
+      }
+    },
+    {
+      "id": "thinking-dial-alert-pose",
+      "target": "dsh-thinking-dial-whale-poses",
+      "credit": "上善无形 → ZipZipPipe → Small-tailqwq → 3410708040 · CC BY-NC-SA 4.0",
+      "usage": "The alert pose from the four states published by 3410708040. The project directs redistribution of the Maid Atelier derivatives to the upstream artwork terms.",
+      "source": {
+        "url": "https://github.com/3410708040/dsh-thinking-dial/blob/834d0b7c75f2f738916f51e2f6fed9be62d8d6e9/assets/faces/open.webp",
+        "rawUrl": "https://raw.githubusercontent.com/3410708040/dsh-thinking-dial/834d0b7c75f2f738916f51e2f6fed9be62d8d6e9/assets/faces/open.webp",
+        "path": "assets/faces/open.webp",
+        "commit": "834d0b7c75f2f738916f51e2f6fed9be62d8d6e9",
+        "gitBlobSha1": "a5226d2f19e17d1a4b51f0eb3a4e32045303a50f",
+        "bytes": 30824,
+        "sourceSha256": "836cda24982a5081f2ec9921c680a273fffe0b2581585bd89ebf2c33c8408625",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-18T02:53:59.249Z",
+        "width": 224,
+        "height": 432,
+        "format": "webp",
+        "hasAlpha": true
+      },
+      "terms": "https://github.com/3410708040/dsh-thinking-dial/blob/834d0b7c75f2f738916f51e2f6fed9be62d8d6e9/README.md",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "original": {
+        "path": "category-previews/thinking-dial-alert-pose/original.webp",
+        "sha256": "836cda24982a5081f2ec9921c680a273fffe0b2581585bd89ebf2c33c8408625"
+      },
+      "notices": [
+        {
+          "path": "category-previews/thinking-dial-alert-pose/LICENSE",
+          "sha256": "52de7059eb8d02acd9ad8bb5e3a8d3b3e4f018c9c0826bd676483e54de31345e"
+        },
+        {
+          "path": "category-previews/thinking-dial-alert-pose/NOTICE.md",
+          "sha256": "0e87711c7afdc34d9546d4f0c695b6f892cf79187f70f6ed9c01b0b1ce0749ac"
+        }
+      ],
+      "preview": {
+        "path": "category-previews/thinking-dial-alert-pose/preview.webp",
+        "sha256": "9f1bc2cf078f60f47c129e60862354e5be4ba8c11605b36629d251dc1122e2ac",
+        "parentSha256": "836cda24982a5081f2ec9921c680a273fffe0b2581585bd89ebf2c33c8408625",
+        "width": 224,
+        "height": 432,
+        "kind": "still",
+        "process": "Keep the complete image and transparency. Fit proportionally within 720 × 512 without enlargement, then encode as lossless WebP."
+      }
     }
   ],
   "linkedCovers": [
@@ -1359,6 +1493,41 @@
         "kind": "browser-metadata-extract",
         "sha256": "89ceafeec3cf7c5dfe2e676b89875847b807fd2f34501456e93d2e395aa3b3ee"
       }
+    }
+  ],
+  "matchedCovers": [
+    {
+      "target": "ai-girls-archive",
+      "character": "zipzippipe-mistral-first-portrait",
+      "assetId": "portrait"
+    },
+    {
+      "target": "zipzippipe-pixiv-ai-girls-gallery",
+      "character": "zipzippipe-deepseek",
+      "assetId": "portrait"
+    },
+    {
+      "target": "habai182-ai-girls-atlas-source-index",
+      "character": "zipzippipe-gemini",
+      "assetId": "portrait"
+    },
+    {
+      "target": "fuh-longcat-pinned-setting",
+      "character": "fuh-longcat",
+      "assetId": "tech-turnaround"
+    },
+    {
+      "target": "mk21-muse-miemie-chat-stickers",
+      "character": "mk21-muse-miemie",
+      "assetId": "sticker-sheet"
+    },
+    {
+      "target": "mizuki-live2d-fat-fish-shell",
+      "asset": "andersen-whale-model"
+    },
+    {
+      "target": "sunniop-ds-whale-pet",
+      "asset": "andersen-whale-model"
     }
   ]
 }

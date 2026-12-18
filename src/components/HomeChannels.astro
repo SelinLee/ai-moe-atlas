@@ -8,7 +8,7 @@ import { discoveryText } from '../lib/discovery-text';
 import { path, repo } from '../lib/paths';
 import { categoryIcons } from '../lib/resources';
 import { homeBatchCount, homeCategories, homeShelfPools } from '../lib/home-shelves';
-import { pickHomeCards } from '../lib/home-cards';
+import { pickHomeCards, pickHomeShelfCards } from '../lib/home-cards';
 import { referenceCollection, referenceText } from '../lib/references';
 import { chibiCollection, chibiText } from '../lib/chibi';
 import projectChannels from '../../content/project-video-channels.json';
@@ -27,7 +27,7 @@ const shelves = homeCategories.map(category => ({
   id: sectionIds[category] ?? `home-${category}`,
   heading: category === 'references' ? 'heading-creations' : `heading-${category}`,
   title: category === 'references' ? rs.referenceTitle : n.shortCategory[category],
-  picks: pickHomeCards(pools[category], seen, category),
+  picks: pickHomeShelfCards(pools[category], seen, category),
 }));
 const project = rows.filter(row => row.categories[0] === 'references');
 const doodleGuide = `${repo}/blob/889e2cc17f5f3da3a064c3dfe627a55c68ac1b05/docs/DOODLE.${lang}.md`;
@@ -77,7 +77,7 @@ const albums = [
   <template><DirectoryCard {lang}/></template>
 </div>
 <script>
-  import { pickHomeCards, shuffled } from '../lib/home-cards';
+  import { pickHomeCards, pickHomeShelfCards, shuffled } from '../lib/home-cards';
   import { initHomeChart } from '../scripts/home-chart';
   import { renderCard, type CardData } from '../scripts/resource-card';
 
@@ -101,7 +101,9 @@ const albums = [
     const template = home.querySelector('template')!;
     const seen = new Set<string>();
     for (const shelf of home.querySelectorAll<HTMLElement>('[data-home-shelf]')) {
-      const picks = pickHomeCards(shuffled(pools[shelf.dataset.homeShelf!] ?? []), seen, shelf.dataset.homeShelf);
+      const category = shelf.dataset.homeShelf!;
+      const candidates = shuffled(pools[category] ?? []);
+      const picks = category === 'recent' ? pickHomeCards(candidates, seen) : pickHomeShelfCards(candidates, seen, category);
       if (!picks.length) continue;
       const cards = picks.map(row => {
         const kind = shelf.dataset.homeShelf === 'recent' ? row.categories[0] : shelf.dataset.homeShelf!;

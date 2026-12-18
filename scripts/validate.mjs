@@ -1745,6 +1745,34 @@ for(const link of uploadCovers.linkedSourcePreviews){
 }
 console.log(`Validated ${coverPublications.size} external links to upload and release covers.`);
 
+const externalCoverReviews = JSON.parse(await readFile('content/external-cover-reviews.json', 'utf8'));
+const pinnedExternalCovers = new Map([...uploadCovers.githubCovers, ...uploadCovers.projectExternalPreviews]
+  .map(cover => [cover.publication, cover]));
+const reviewedExternalPublications = new Set();
+for (const review of externalCoverReviews) {
+  const cover = pinnedExternalCovers.get(review.publication);
+  const record = recordsByUrl.get(review.publication);
+  if (!record || record.id !== review.target || !cover || cover.sha256 !== review.imageSha256 || reviewedExternalPublications.has(review.publication) ||
+      !review.credit?.trim() || !['CC BY 4.0', 'CC BY-NC 4.0', 'CC BY-NC-SA 4.0'].includes(review.license) ||
+      !/^[a-f0-9]{40}$/.test(review.termsGitBlob) ||
+      !digestPattern.test(review.termsSha256) || !Number.isFinite(Date.parse(review.reviewedAt))) {
+    throw new Error(`Invalid external cover display review: ${review.publication}`);
+  }
+  const image = new URL(cover.imageUrl);
+  const [owner, repository, commit] = image.pathname.split('/').slice(1, 4);
+  const termsPrefix = `https://github.com/${owner}/${repository}/blob/${commit}/`;
+  if (image.origin !== 'https://raw.githubusercontent.com' || !/^[a-f0-9]{40}$/.test(commit) ||
+      !review.termsUrl?.startsWith(termsPrefix) || review.termsUrl.length === termsPrefix.length) {
+    throw new Error(`External cover and its artwork terms must share a pinned source: ${review.publication}`);
+  }
+  const proof = await readEvidence(record.evidence, resourceRoot);
+  if (!hasRetainedFile(proof, [review.termsUrl], review.termsSha256, review.termsGitBlob)) {
+    throw new Error(`External cover terms differ from retained evidence: ${review.target}`);
+  }
+  reviewedExternalPublications.add(review.publication);
+}
+console.log(`Validated ${reviewedExternalPublications.size} reviewed external cover displays.`);
+
 const categoryArtworkLicenses=new Set([
   'https://creativecommons.org/licenses/by-nc-sa/4.0/',
   'https://creativecommons.org/licenses/by-nc/4.0/',
@@ -1756,7 +1784,7 @@ const categoryArtwork=JSON.parse(await readFile('content/category-preview-artwor
 if (categoryArtwork.schemaVersion !== 1 || categoryArtwork.scope !== 'noncommercial-category-display') {
   throw new Error('Invalid category artwork scope');
 }
-const coverTargets=new Set();
+const coverTargets=new Set(externalCoverReviews.map(review=>review.target));
 const coverAssets=new Map();
 for (const asset of categoryArtwork.assets) {
   const {id,target,credit,source,terms,license,original,preview,notices=[]}=asset;
@@ -1955,6 +1983,21 @@ for (const link of categoryArtwork.linkedCovers) {
       throw new Error(`Artwork reference differs from the reviewed source: ${link.target}`);
     }
   }
+  coverTargets.add(link.target);
+}
+for (const link of categoryArtwork.matchedCovers) {
+  const record=resources.records.find(r=>r.id===link.target);
+  const cover=pinnedExternalCovers.get(record?.url);
+  const asset=coverAssets.get(link.asset);
+  const character=chars.find(c=>c.id===link.character);
+  const review=reviews.find(r=>r.characterId===character?.id);
+  const original=review?.artworks.find(art=>art.assetId===link.assetId);
+  const approvedPortrait=character?.preview && review?.uses.featured.decision==='allowed' && original;
+  if (!cover || coverTargets.has(link.target) || Boolean(link.asset)===Boolean(link.character) ||
+      cover.sha256!==(asset?.original.sha256 ?? approvedPortrait?.sha256)) {
+    throw new Error(`Cover must match a reviewed original: ${link.target}`);
+  }
+  if (approvedPortrait) await access(`public/collected/${character.id}/${original.assetId}/preview.webp`);
   coverTargets.add(link.target);
 }
 const songVersions=new Map(resources.records.map(record=>[record.id,record.url]));

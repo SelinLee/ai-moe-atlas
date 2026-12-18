@@ -1,10 +1,25 @@
 import evidence from '../../content/upload-cover-links.json';
+import displayReviews from '../../content/external-cover-reviews.json';
 import type { Locale } from './i18n';
 import { navigation } from './navigation';
 
 const registeredSourceCovers = new Map(
   [...evidence.covers, ...evidence.githubCovers, ...evidence.projectExternalPreviews].map(cover => [cover.publication, cover] as const),
 );
+const displayReviewsByTarget = new Map(displayReviews.map(review => [review.target, review]));
+const unmodified = { zh: '原图未修改', en: 'Unmodified image', ja: '元画像・改変なし' };
+
+export function reviewedExternalCover(target: string, publication: string, lang: Locale) {
+  const review = displayReviewsByTarget.get(target);
+  const cover = registeredSourceCovers.get(publication);
+  if (review?.publication !== publication || cover?.sha256 !== review.imageSha256) return;
+  return {
+    src: cover.imageUrl,
+    credit: `${review.credit} · ${review.license} · ${unmodified[lang]}`,
+    source: review.termsUrl,
+  };
+}
+
 const linkedSourcePreviews = evidence.linkedSourcePreviews.flatMap(link => {
   const cover = registeredSourceCovers.get(link.referencedPublication);
   if (!cover) return [];

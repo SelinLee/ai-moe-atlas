@@ -9,7 +9,7 @@
 - 上善无形原始声明：https://www.bilibili.com/opus/1231977657712771073
 - ZipZipPipe 二创声明：https://t.bilibili.com/1231980045693616162
 - Small-tailqwq 加工素材及完整署名链：各 `public/collected/*/evidence/NOTICE.txt` 与 `LICENSE-ARTWORK.txt`。
-- 其他条目仅提供原作链接，不表示允许下载、转载、改编或商用。视频的角色许可不自动涵盖整段视频、音乐和其他元素。
+- 展示条件尚未确认的图片仅提供原作链接，不表示允许下载、转载、改编或商用。视频的角色许可不自动涵盖整段视频、音乐和其他元素。
 - 修改图片、使用 AI 或放大尺寸都不会自动改变原有条件。原图保留不等于取得未授出的权利。
 - 对署名、来源、许可或移除有疑问，请提交仓库的纠错/移除 Issue，不要公开上传身份证明等敏感资料。
 
@@ -60,6 +60,14 @@ MX1951 は千問の学園風立ち絵に CC0 を指定。素材パックには 9
 [cc0]: https://creativecommons.org/publicdomain/zero/1.0/
 
 ## Category preview artwork
+
+只有逐张核对过展示条件的封面才会从作者仓库直接加载。作者署名和许可说明随原图展示。已收录同一原件时，优先使用站内预览。[外链封面审核记录][external-covers]
+
+Only individually reviewed covers load directly from creators’ repositories. Each unmodified image is shown with its credit and a link to the artwork terms. We prefer a local preview when the identical original is already archived. [External cover reviews][external-covers]
+
+作者のリポジトリから直接読み込むのは、掲載条件を個別に確認した表紙のみです。元画像を改変せず、作者名と利用条件へのリンクを添えます。同一の原本を収録済みの場合はサイト内のプレビューを優先します。[外部画像の確認記録][external-covers]
+
+[external-covers]: content/external-cover-reviews.json
 
 分类预览中的四张鲸鱼娘图和一张 Claude 剪影按 CC BY-NC-SA 4.0 作非商业展示。鲸鱼娘原设「溟月」由上善无形创作，女仆版由 ZipZipPipe 设计。待机图为 CrossPet 重绘，PV 立绘和夜间桌宠为 Small-tailqwq 的作品，分别来自 MisakaZentai 的制作包和昼夜工坊。WorkBuddy 好奇差分由 Vast-Beyond-Space/pet-app 的静态贴图经 capricornus9527 裁边、等比缩放和重命名。Claude 三色剪影由 Nyankomint 生成制作。保留项目发布的源文件，预览只做等比缩放、补透明边距和转换编码。[CrossPet 声明][crosspet-art] · [PV 声明][misaka-art] · [昼夜工坊声明][day-night-art] · [WorkBuddy 声明][workbuddy-art] · [声明存档][workbuddy-art-archive] · [贴图上游许可][vast-art] · [Claude 剪影署名][nyankomint-art] · [文件及校验记录][preview-art]
 

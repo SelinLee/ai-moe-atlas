@@ -5,6 +5,24 @@ import type { SearchResult } from '../lib/directory';
 export type CardData = Omit<SearchResult, 'keywords' | 'action'>;
 const date = new Intl.DateTimeFormat('en-CA', {timeZone:'Asia/Shanghai'});
 
+export function loadExternalCover(image: HTMLImageElement, src: string) {
+  if (image.hasAttribute('src')) return;
+  const card = image.closest<HTMLLIElement>('.directory-card')!;
+  image.dataset.externalSrc = src;
+  image.referrerPolicy = 'no-referrer';
+  image.hidden = false;
+  image.addEventListener('load', () => {
+    delete image.dataset.externalSrc;
+    delete card.dataset.palette;
+    card.dataset.externalCoverLoaded = '';
+    card.querySelector<HTMLElement>('.cover-scene')!.hidden = true;
+    card.querySelector<HTMLElement>('.cover-title')!.hidden = true;
+    card.querySelector<HTMLAnchorElement>('.directory-credit')!.hidden = false;
+  }, { once: true });
+  image.addEventListener('error', () => image.remove(), { once: true });
+  image.src = src;
+}
+
 export function renderCard(cardTemplate: HTMLTemplateElement, row: CardData, kind: string, categoryLabel: string, likesLabel: string) {
   const item = cardTemplate.content.firstElementChild!.cloneNode(true) as HTMLLIElement;
   item.dataset.kind = kind;
@@ -19,14 +37,25 @@ export function renderCard(cardTemplate: HTMLTemplateElement, row: CardData, kin
     credit.textContent = row.image.credit;
     credit.hidden = false;
   } else {
-    image.remove();
+    if (row.externalCover) {
+      credit.href = row.externalCover.source;
+      credit.textContent = row.externalCover.credit;
+      loadExternalCover(image, row.externalCover.src);
+    } else {
+      image.remove();
+    }
     const design = coverDesign(row);
     item.dataset.palette = String(design.palette);
     item.dataset.layout = String(design.layout);
     item.querySelector<HTMLImageElement>('.cover-prop')!.src = design.graphic;
     item.querySelector<HTMLElement>('.cover-scene')!.hidden = false;
-    item.querySelector<HTMLElement>('.cover-default')!.hidden = false;
-    item.querySelector<HTMLElement>('.directory-cover-credit')!.hidden = false;
+    if (row.uploadCover) {
+      item.dataset.linkedCover = '';
+      item.querySelector('.cover-mascot')!.remove();
+    } else {
+      item.querySelector<HTMLElement>('.cover-default')!.hidden = false;
+      item.querySelector<HTMLElement>('.directory-cover-credit')!.hidden = false;
+    }
   }
   const uploadCover = item.querySelector<HTMLAnchorElement>('.upload-cover-link')!;
   if (row.uploadCover) {

@@ -1,0 +1,1 @@
+Upstream design by [ZipZipPipe](https://space.bilibili.com/4168597). Use statement retained at https://t.bilibili.com/1231980045693616162. The DeskDorm project redraw of Bailong is credited to [shikuawo](https://github.com/shikuawo).
