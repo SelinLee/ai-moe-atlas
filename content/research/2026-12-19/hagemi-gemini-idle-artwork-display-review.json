@@ -1,0 +1,81 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "publication": "https://github.com/KCFindstr/hagemi-pet-agy/blob/3e9420c948077a0b3771e02e3bf0580fd7925129/README.md",
+  "accessedAt": "2026-12-19T10:18:46.628Z",
+  "earlierEvidence": {
+    "path": "content/research/2026-11-18/hagemi-pet-agy.json",
+    "sha256": "1bff0b025a3528f4882b9dd432a441b99d75ec5310e572828fe65ec5eaa4f964",
+    "kind": "browser-metadata-extract"
+  },
+  "selectedFile": {
+    "id": "hagemi-idle",
+    "url": "https://github.com/KCFindstr/hagemi-pet-agy/blob/3e9420c948077a0b3771e02e3bf0580fd7925129/sidecars/pet/art/idle.webp",
+    "rawUrl": "https://raw.githubusercontent.com/KCFindstr/hagemi-pet-agy/3e9420c948077a0b3771e02e3bf0580fd7925129/sidecars/pet/art/idle.webp",
+    "path": "sidecars/pet/art/idle.webp",
+    "commit": "3e9420c948077a0b3771e02e3bf0580fd7925129",
+    "gitBlobSha": "e99915a718c90e02023ebbe23003fac00cc94f21",
+    "bytes": 103710,
+    "sourceSha256": "fa0c2937114fdd283a65d113a356626c1f02d8a1ba892d8ca85f50b97d7b44f4",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T10:18:46.628Z"
+  },
+  "artworkTerms": {
+    "id": "hagemi-pet-agy",
+    "path": "NOTICE.md",
+    "url": "https://github.com/KCFindstr/hagemi-pet-agy/blob/3e9420c948077a0b3771e02e3bf0580fd7925129/NOTICE.md",
+    "rawUrl": "https://raw.githubusercontent.com/KCFindstr/hagemi-pet-agy/3e9420c948077a0b3771e02e3bf0580fd7925129/NOTICE.md",
+    "commit": "3e9420c948077a0b3771e02e3bf0580fd7925129",
+    "sourceSha256": "70235c35e0de9b33ed38c614a31c9d25c2aa14b4a0101fb1350b362cb7765746",
+    "gitBlobSha": "70ab9f4a949fd95559098df35ff320193f59be27",
+    "bytes": 3149,
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T10:13:22.464Z"
+  },
+  "upstream": {
+    "original": {
+      "id": "crosspet-idle",
+      "url": "https://github.com/lokicorvus/crosspet/blob/6e98970f6ff9b44e8ac85215241cabcd78f67d92/characters/gemini/idle.webp",
+      "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/6e98970f6ff9b44e8ac85215241cabcd78f67d92/characters/gemini/idle.webp",
+      "path": "characters/gemini/idle.webp",
+      "commit": "6e98970f6ff9b44e8ac85215241cabcd78f67d92",
+      "gitBlobSha": "e99915a718c90e02023ebbe23003fac00cc94f21",
+      "bytes": 103710,
+      "sourceSha256": "fa0c2937114fdd283a65d113a356626c1f02d8a1ba892d8ca85f50b97d7b44f4",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T10:18:46.622Z"
+    },
+    "sourceLicense": {
+      "id": "crosspet-license",
+      "url": "https://github.com/lokicorvus/crosspet/blob/6e98970f6ff9b44e8ac85215241cabcd78f67d92/characters/LICENSE.md",
+      "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/6e98970f6ff9b44e8ac85215241cabcd78f67d92/characters/LICENSE.md",
+      "path": "characters/LICENSE.md",
+      "commit": "6e98970f6ff9b44e8ac85215241cabcd78f67d92",
+      "gitBlobSha": "a89a13f32364301a9316e4f98e86f38f8b0a3e61",
+      "bytes": 2162,
+      "sourceSha256": "45a526f6ea84394937392df30601bb0c2565150485b3a766288fc08a4a151578",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T10:18:46.298Z"
+    },
+    "designReference": "https://www.bilibili.com/opus/1233069202138464289",
+    "publicCreatorStatement": {
+      "bvid": "BV1bARXBYEZz",
+      "publication": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bARXBYEZz",
+      "observedAt": "2026-12-19T10:16:02.072Z",
+      "title": "“亿万”身家的她们",
+      "publisher": "ZipZipPipe",
+      "publisherId": 4168597,
+      "pubdate": 1778304094,
+      "descriptionSha256": "b7eff30dae4aea6d79caf5724af895c3ded424ced7fbb4f5a6a23c98eb77d07b",
+      "responseSha256": "4fba48d9a39e55a874e223454f1c00ca308d745751abd04f66dd232a063979b0",
+      "httpStatus": 200,
+      "code": 0,
+      "id": "BV1bARXBYEZz"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credit": "社区 Gemini 猫娘设定 / Community design → CrossPet (lokicorvus & contributors) → KCFindstr · CC BY-NC-SA 4.0",
+  "scope": "The Hagemi and CrossPet idle files have the same Git blob and SHA-256. The Hagemi notice singles out the art directory. CrossPet identifies the community Gemini design and requires attribution, noncommercial use and ShareAlike.",
+  "originalSha256": "fa0c2937114fdd283a65d113a356626c1f02d8a1ba892d8ca85f50b97d7b44f4",
+  "previewSha256": "d11665d95c0f5473c5f238d00a385ada3584fb737eb0dc156031fcd7768b2d1e"
+}

@@ -1,0 +1,79 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "publication": "https://github.com/deanzhang2026-max/claude-chan-desktop-pet/blob/333898b36c591037d8716b8e4d408abb5fd7045c/README.md",
+  "accessedAt": "2026-12-19T10:13:26.312Z",
+  "earlierEvidence": {
+    "path": "content/research/2026-11-25/deanzhang-claude-2-5d-desktop-pet.json",
+    "sha256": "5a9b496cf44138cfbc81246e0d778f44cde7fedaf1e81d23b70c3fe1fe3d3019",
+    "kind": "browser-metadata-extract"
+  },
+  "selectedFile": {
+    "id": "deanzhang-claude-2-5d-desktop-pet",
+    "path": "docs/preview.png",
+    "url": "https://github.com/deanzhang2026-max/claude-chan-desktop-pet/blob/333898b36c591037d8716b8e4d408abb5fd7045c/docs/preview.png",
+    "rawUrl": "https://raw.githubusercontent.com/deanzhang2026-max/claude-chan-desktop-pet/333898b36c591037d8716b8e4d408abb5fd7045c/docs/preview.png",
+    "commit": "333898b36c591037d8716b8e4d408abb5fd7045c",
+    "sourceSha256": "424574e220daaeec9d0e1697de9de42379ad2bd95aa7e8755b8549ecd6b8ad17",
+    "gitBlobSha": "888208cddee2bea137050e71d08801987545eab5",
+    "bytes": 514783,
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T10:13:26.312Z",
+    "width": 608,
+    "height": 960,
+    "format": "png",
+    "frames": 1
+  },
+  "artworkTerms": {
+    "id": "deanzhang-claude-2-5d-desktop-pet",
+    "path": "LICENSE",
+    "url": "https://github.com/deanzhang2026-max/claude-chan-desktop-pet/blob/333898b36c591037d8716b8e4d408abb5fd7045c/LICENSE",
+    "rawUrl": "https://raw.githubusercontent.com/deanzhang2026-max/claude-chan-desktop-pet/333898b36c591037d8716b8e4d408abb5fd7045c/LICENSE",
+    "commit": "333898b36c591037d8716b8e4d408abb5fd7045c",
+    "sourceSha256": "e66c269d4819aaab34b49ef5220c4ddab6756f21bb5180761a4eb8561f2b7bbd",
+    "gitBlobSha": "7cdbe0b482f604a06a0988dad8877ae8d9257f7d",
+    "bytes": 20850,
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T10:13:26.250Z"
+  },
+  "upstream": {
+    "projectScope": {
+      "id": "deanzhang-claude-2-5d-desktop-pet",
+      "path": "README.md",
+      "url": "https://github.com/deanzhang2026-max/claude-chan-desktop-pet/blob/333898b36c591037d8716b8e4d408abb5fd7045c/README.md",
+      "rawUrl": "https://raw.githubusercontent.com/deanzhang2026-max/claude-chan-desktop-pet/333898b36c591037d8716b8e4d408abb5fd7045c/README.md",
+      "commit": "333898b36c591037d8716b8e4d408abb5fd7045c",
+      "sourceSha256": "db126e8f482a5fc0ecc086e71ad715fefd8aab89a61f24237e8b58b1d4f5c226",
+      "gitBlobSha": "c78ba26431881f8dc738fa9e66194bbd9fcd7692",
+      "bytes": 6603,
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T10:13:25.812Z"
+    },
+    "initialDesign": {
+      "url": "https://www.pixiv.net/artworks/148186519",
+      "author": "ZipZipPipe",
+      "publicationTitle": "AI娘化",
+      "position": 3,
+      "snapshotSha256": "be1322bb3502754025abed0c967273585cc311a4c10aeae7c150bf9b72371ce3"
+    },
+    "publicCreatorStatement": {
+      "bvid": "BV1bARXBYEZz",
+      "publication": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bARXBYEZz",
+      "observedAt": "2026-12-19T10:16:02.072Z",
+      "title": "“亿万”身家的她们",
+      "publisher": "ZipZipPipe",
+      "publisherId": 4168597,
+      "pubdate": 1778304094,
+      "descriptionSha256": "b7eff30dae4aea6d79caf5724af895c3ded424ced7fbb4f5a6a23c98eb77d07b",
+      "responseSha256": "4fba48d9a39e55a874e223454f1c00ca308d745751abd04f66dd232a063979b0",
+      "httpStatus": 200,
+      "code": 0,
+      "id": "BV1bARXBYEZz"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credit": "ZipZipPipe → deanzhang2026-max · CC BY-NC-SA 4.0",
+  "scope": "The project README names ZipZipPipe, attributes permission for a derivative, and applies CC BY-NC-SA 4.0 to the project artwork. The original creator’s Pixiv caption requires attribution and noncommercial use. Their separate published statement welcomes adaptations. The screenshot belongs to the documented 2.5D adaptation.",
+  "originalSha256": "424574e220daaeec9d0e1697de9de42379ad2bd95aa7e8755b8549ecd6b8ad17",
+  "previewSha256": "ace491919a0c135006b659848b38a7bed4273a90bf42567a1a6e2e9dd794c210"
+}

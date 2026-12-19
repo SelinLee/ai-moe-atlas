@@ -646,6 +646,12 @@ Claude の短編やインタラクティブ動画、カバーを含む27件を�
 
 ### 🐾 ペット・インタラクティブ作品
 
+個別の利用条件を確認した3点をプレビューに追加。StevenYang37 の Gemini 猫娘の座りポーズ、Hagemi の待機立ち絵、deanzhang2026-max の Claude 娘デスクトップペット画面です。Hagemi の待機画像は固定版 CrossPet の原画像とバイト単位で一致。全体の構図と作者名を保持しました。 [Gemini 猫娘テーマ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#steven-dsh-gemini-cat-theme) · [Hagemi](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#hagemi-pet-agy) · [Claude 娘ペット](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#deanzhang-claude-2-5d-desktop-pet)
+
+YaKun9 のオリジナルペット5体の元画像リンクを布布のプレビューに変更。Scout、涛涛、小満、バスケ兄さんのプレビューへのリンクも追加しました。 [オリジナルペット5体](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#yakun9-original-codex-pets) · [元プレビュー照合](../content/research/2026-12-19/yakun9-five-original-pet-preview-sources.json)
+
+MiMo 残高ウィジェットの既定画像は、MeteorNOX の先行画像から透明な余白を除いたもので、非透明部分244,029ピクセルがすべて一致しました。元の告知では画像に MIT は適用されません。図鑑に元画像と利用条件のリンクを追加しました。 [MiMo の比較記録](../content/research/2026-12-19/bilisq-default-whale-crop-and-upstream-terms.json)
+
 公式デスクトップペットの Mochi と、Kiro Desktop Pet、Kiro Buddy、GNOME のゴースト拡張を追加。Mochi は移行先リポジトリ、外観マニフェスト、状態画像4点へ案内します。Kimi ちゃん、GLORIA、紫璃も公開元のプレビューと条件を掲載。Kimi ちゃんの追加美術は CC BY-NC 4.0、補助コードは MIT。GLORIA のオリジナルスプライトの権利は留保され、紫璃の参考画像の出典は確認待ちです。 [Mochi ペット](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#kirocrew-app-mochi) · [Kimi ちゃんペット](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#momoyeyu-kimi-chan-pet)
 
 JMCAI Comfypet v1.3.1 を追加。表情と色で ComfyUI の状態を知らせるペットです。公開元の固定版説明と Windows・macOS の配布ページへ案内します。配布ページは閲覧でき、実装リポジトリへのリンクは確認時に404を返しました。 [Comfypet](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#allen-jmc-comfypet)

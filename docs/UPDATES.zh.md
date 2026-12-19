@@ -646,6 +646,12 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 
 ### 🐾 桌宠与交互项目
 
+目录新增三张有逐件许可的预览，分别为 StevenYang37 的 Gemini 猫娘坐姿、Hagemi 的待机立绘及 deanzhang2026-max 的 Claude 娘桌宠截图。Hagemi 待机原件与 CrossPet 固定版逐字节一致。预览保留全图和原作者署名。 [Gemini 猫娘主题](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#steven-dsh-gemini-cat-theme) · [Hagemi](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#hagemi-pet-agy) · [Claude 娘桌宠](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#deanzhang-claude-2-5d-desktop-pet)
+
+YaKun9 的五只原创桌宠将原图入口改到布布，并增加 Scout、涛涛、小满和篮球哥哥的独立预览来源。 [五只原创桌宠](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#yakun9-original-codex-pets) · [各原预览证据](../content/research/2026-12-19/yakun9-five-original-pet-preview-sources.json)
+
+MiMo 余额挂件的默认鲸鱼图移除透明边缘后，与 MeteorNOX 较早发布的原图在 244,029 个非透明像素上完全一致。上游将该图排除在 MIT 之外，条目已补上原图和上游使用说明。 [MiMo 出处比对](../content/research/2026-12-19/bilisq-default-whale-crop-and-upstream-terms.json)
+
 补入 Mochi 官方桌宠及 Kiro Desktop Pet、Kiro Buddy、GNOME 状态栏幽灵三个社区项目。Mochi 的形象清单和四张状态图已核对，条目链接迁移后的发布仓库。另收录 Kimi 酱、GLORIA 和紫璃，保留各自的作者预览与许可说明。Kimi 酱的 README 区分新增美术的 CC BY-NC 4.0 和辅助代码的 MIT，GLORIA 的原始精灵图保留所有权利，紫璃的参考图出处待补。 [Mochi 桌宠](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#kirocrew-app-mochi) · [Kimi 酱桌宠](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#momoyeyu-kimi-chan-pet)
 
 收录 JMCAI Comfypet v1.3.1，链接 ComfyUI 桌宠的发布者固定说明和 Windows、macOS 原始发行页。条目记录表情与颜色如何反馈实例状态。公开分发页可访问，说明中的主仓库复核时返回 404。 [Comfypet 桌宠](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#allen-jmc-comfypet)

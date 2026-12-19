@@ -18572,9 +18572,9 @@
       "usage": "source-only",
       "downloadable": false,
       "rights": {
-        "zh": "发布者将代码列为 MIT，菜谱数据与插画列为 CC0 1.0。",
-        "en": "The publisher lists MIT for the code and CC0 1.0 for menu data and illustrations.",
-        "ja": "コードは MIT、レシピのデータとイラストは CC0 1.0 と記載。"
+        "zh": "代码为 MIT，内置菜单数据与菜品插画为 CC0 1.0。README 样式示例保留发布者原图链接。",
+        "en": "Code uses MIT. The bundled menu data and dish illustrations use CC0 1.0. The README style sample links the publisher’s original file.",
+        "ja": "コードは MIT、内蔵メニューのデータと料理イラストは CC0 1.0。README のスタイル例は公開元の画像へのリンクを掲載。"
       },
       "relations": [
         {
@@ -27187,6 +27187,16 @@
           "role": "artwork-terms",
           "title": "KCFindstr · NOTICE.md",
           "url": "https://github.com/KCFindstr/hagemi-pet-agy/blob/3e9420c948077a0b3771e02e3bf0580fd7925129/NOTICE.md"
+        },
+        {
+          "role": "upstream-artwork-terms",
+          "title": "CrossPet · Artwork terms",
+          "url": "https://github.com/lokicorvus/crosspet/blob/6e98970f6ff9b44e8ac85215241cabcd78f67d92/characters/LICENSE.md"
+        },
+        {
+          "role": "upstream-source-artwork",
+          "title": "CrossPet · Gemini idle pose",
+          "url": "https://github.com/lokicorvus/crosspet/blob/6e98970f6ff9b44e8ac85215241cabcd78f67d92/characters/gemini/idle.webp"
         }
       ],
       "verification": {
@@ -41698,6 +41708,11 @@
           "role": "creator-artwork",
           "title": "ApprenTice · Gemini-Chibi.png",
           "url": "https://github.com/Apprentice-Geo/AI-Fanworks/blob/0f25324e4b01199a6e1b41b0e9dd8fa9fddb6142/ApprenTice/images/Gemini-Chibi.png"
+        },
+        {
+          "role": "upstream-artwork-terms",
+          "title": "ApprenTice · Artwork terms",
+          "url": "https://github.com/Apprentice-Geo/AI-Fanworks/blob/0f25324e4b01199a6e1b41b0e9dd8fa9fddb6142/ApprenTice/README.md"
         }
       ]
     },
@@ -46636,14 +46651,14 @@
         "ja": "MiMo の残高とセッション使用量を表示する Windows ウィジェット。クジラと着せ替えに対応。小米姫風スキンの固定版を確認。"
       },
       "rights": {
-        "zh": "代码和默认鲸鱼分列为 MIT。小米姬风格等角色皮肤标为 CC BY-NC-SA 4.0，底层角色权利另有归属。",
-        "en": "The code and default whale are separately listed as MIT. Optional skins are marked CC BY-NC-SA 4.0, with underlying character rights held separately.",
-        "ja": "コードと標準クジラ画像は個別に MIT と記載。着せ替え画像は CC BY-NC-SA 4.0 で、元キャラクターの権利は別途帰属。"
+        "zh": "项目代码列为 MIT，小米姬等选用皮肤标为 CC BY-NC-SA 4.0。默认鲸鱼图是 MeteorNOX 项目图件的逐像素裁边，上游声明仅随插件运行且不授予再许可。默认图件提供出处链接。",
+        "en": "The project lists MIT for code and CC BY-NC-SA 4.0 for optional skins. The default whale is an exact transparent-border crop of a MeteorNOX asset. The earlier publication supplies that artwork for its plugin and states no sublicensing. The catalog links its source.",
+        "ja": "コードは MIT、着せ替え画像は CC BY-NC-SA 4.0 と記載。既定のクジラは MeteorNOX の画像の透明余白を除いたもので、元の公開元は実行用として配布し再許諾を認めていません。出典リンクを掲載。"
       },
       "evidence": {
-        "path": "content/research/2026-11-22/bilisq-mimo-balance-widget.json",
-        "sha256": "8303fc7aceb999214918ef3b27000b41c672965bf5cb55bb70e8382b0399864d",
-        "kind": "browser-metadata-extract"
+        "path": "content/research/2026-12-19/bilisq-default-whale-crop-and-upstream-terms.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "1466d534842b9924a5eea459254af4b5311d11ce9251df2980a729677a763955"
       },
       "addedAt": "2026-11-22",
       "publicationDate": null,
@@ -46653,9 +46668,9 @@
       "verification": {
         "result": "metadata-verified",
         "method": "github-rest-tree-and-isolated-headless-google-chrome",
-        "attemptedAt": "2026-11-20T17:06:09.010Z",
+        "attemptedAt": "2026-12-19T10:17:32.590Z",
         "httpStatus": 200,
-        "scope": "Pinned README and available code and artwork terms checked."
+        "scope": "The default image matches the original plugin asset after removing transparent margins. The upstream provenance notice separates its image terms from the source-code license."
       },
       "relations": [
         {
@@ -46672,6 +46687,16 @@
           "role": "asset-provenance",
           "title": "artwork-nc/README.md",
           "url": "https://github.com/bilisq/mimo-balance-widget/blob/a594066a4e7ba3afef624323d22ccd39016c74a7/artwork-nc/README.md"
+        },
+        {
+          "role": "upstream-default-artwork",
+          "title": "MeteorNOX · Default whale source PNG",
+          "url": "https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget/blob/5247dd6813d6e4430728f39ccc63d43cda046022/assets/DSniang1.png"
+        },
+        {
+          "role": "upstream-artwork-terms",
+          "title": "MeteorNOX · Original artwork provenance",
+          "url": "https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget/blob/5247dd6813d6e4430728f39ccc63d43cda046022/PROVENANCE.md"
         }
       ]
     },
@@ -74799,9 +74824,9 @@
         "ja": "Windows ペットは Claude Code の状態に連動。固定版は PSD 分割と Anime2.5DRig で瞬き・呼吸・読書。Live2D は今後の計画。"
       },
       "rights": {
-        "zh": "项目自有代码和美术按 CC BY-NC-SA 4.0；README 称原型来自 ZipZipPipe 并获得二创许可。Anime2.5DRig 运行时另为 MIT。具体上游复用范围待核，仅提供项目链接。",
-        "en": "Project’s own code and art use CC BY-NC-SA 4.0; README credits ZipZipPipe and claims derivative permission. Anime2.5DRig runtime is MIT. Upstream reuse scope remains individual; link only.",
-        "ja": "自作コード・画像は CC BY-NC-SA 4.0。README は ZipZipPipe の原型と二次創作許可を記載。Anime2.5DRig は MIT。上流の範囲は個別確認、出典のみ。"
+        "zh": "ZipZipPipe 原设署名，deanzhang2026-max 的 2.5D 改编及项目预览按 CC BY-NC-SA 4.0，Anime2.5DRig 运行时另为 MIT。目录预览保留原图构图。",
+        "en": "Credit ZipZipPipe for the design and deanzhang2026-max for the 2.5D adaptation. The publisher lists its artwork under CC BY-NC-SA 4.0 and the Anime2.5DRig runtime under MIT. The catalog preview keeps the full composition.",
+        "ja": "原案は ZipZipPipe、2.5D 化は deanzhang2026-max。公開元は美術を CC BY-NC-SA 4.0、Anime2.5DRig を MIT と記載。プレビューは画像全体を表示します。"
       },
       "evidence": {
         "path": "content/research/2026-11-25/deanzhang-claude-2-5d-desktop-pet.json",
@@ -74840,6 +74865,16 @@
           "role": "third-party-runtime",
           "title": "Anime2.5DRig",
           "url": "https://github.com/852wa/Anime2.5DRig"
+        },
+        {
+          "role": "credited-design-gallery",
+          "title": "ZipZipPipe · AI 娘化 · Claude source gallery",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "upstream-derivative-use-statement",
+          "title": "ZipZipPipe · Creator sharing statement",
+          "url": "https://www.bilibili.com/video/BV1bARXBYEZz/"
         }
       ],
       "addedAt": "2026-11-25",
@@ -131481,6 +131516,31 @@
           "role": "pet-manifest",
           "title": "篮球哥哥 / Basketball Chicken · v2",
           "url": "https://github.com/YaKun9/codex-pets/blob/03ca775063bc417bd987b9d58057c0cdd02d53ad/original-zongzhu-basketball-chicken/pet.json"
+        },
+        {
+          "role": "creator-pet-preview",
+          "title": "布布 / Bubu · xxhh0822 · preview.webp",
+          "url": "https://github.com/YaKun9/codex-pets/blob/03ca775063bc417bd987b9d58057c0cdd02d53ad/original-bubu-codebrew-bear/preview.webp"
+        },
+        {
+          "role": "creator-pet-preview",
+          "title": "Scout · fanslead · preview.webp",
+          "url": "https://github.com/YaKun9/codex-pets/blob/03ca775063bc417bd987b9d58057c0cdd02d53ad/original-scout-corgi/preview.webp"
+        },
+        {
+          "role": "creator-pet-preview",
+          "title": "涛涛 / Taotao · GitXMING · preview.webp",
+          "url": "https://github.com/YaKun9/codex-pets/blob/03ca775063bc417bd987b9d58057c0cdd02d53ad/original-taotao/preview.webp"
+        },
+        {
+          "role": "creator-pet-preview",
+          "title": "小满 / Xiaoman · YaKun9 · preview.webp",
+          "url": "https://github.com/YaKun9/codex-pets/blob/03ca775063bc417bd987b9d58057c0cdd02d53ad/original-xiaoman/preview.webp"
+        },
+        {
+          "role": "creator-pet-preview",
+          "title": "篮球哥哥 / Basketball Chicken · YaKun9 · preview.webp",
+          "url": "https://github.com/YaKun9/codex-pets/blob/03ca775063bc417bd987b9d58057c0cdd02d53ad/original-zongzhu-basketball-chicken/preview.webp"
         }
       ],
       "usage": "source-only",
@@ -199294,9 +199354,9 @@
         "ja": "予定や集中の通知を備えたデスクトップペット。アニメーション一覧ではリンク先のGIFを休憩に使用。"
       },
       "rights": {
-        "zh": "仓库分别列出 MIT 代码许可和表情素材的 CC BY-NC-SA 4.0 声明，并注明原型、二创形象与表情制作署名。图鉴提供原文件链接。",
-        "en": "The repository lists MIT for code and states CC BY-NC-SA 4.0 for its stickers. It credits the prototype, personification and sticker maker. The atlas links the published file.",
-        "ja": "リポジトリはコードに MIT、スタンプに CC BY-NC-SA 4.0 と記載し、原型・擬人化・スタンプ制作の出典を明記。図鑑は公開ファイルへ案内。"
+        "zh": "项目将代码列为 MIT，表情动图列为 CC BY-NC-SA 4.0，并保留原设、二创与表情作者署名。赤风RED 原投稿的逐件许可待核，图鉴提供原发布入口。",
+        "en": "The project states MIT for code and CC BY-NC-SA 4.0 for stickers, crediting the original design, redesign and sticker maker. Separate artwork permission at 赤风RED’s original release remains unconfirmed. The atlas links that publication.",
+        "ja": "コードは MIT、スタンプは CC BY-NC-SA 4.0 とプロジェクトが記載し、原案・二次デザイン・スタンプ作者を明記。赤风RED の元投稿での個別利用条件は確認待ちで、公開先にリンク。"
       },
       "usage": "source-only",
       "downloadable": false,

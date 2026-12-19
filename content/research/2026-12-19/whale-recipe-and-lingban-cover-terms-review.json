@@ -1,0 +1,109 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "observedAt": "2026-12-19T10:22:44.801Z",
+  "reviews": [
+    {
+      "target": "whale-recipe-interaction",
+      "publication": "https://github.com/et766675769-source/dsh-whale-recipe/blob/4afb01038034c4fcd0db5edaab7e9c163fd031a3/README.md",
+      "publishedPreview": {
+        "id": "whale-recipe-interaction",
+        "path": "docs/preview.png",
+        "url": "https://github.com/et766675769-source/dsh-whale-recipe/blob/4afb01038034c4fcd0db5edaab7e9c163fd031a3/docs/preview.png",
+        "rawUrl": "https://raw.githubusercontent.com/et766675769-source/dsh-whale-recipe/4afb01038034c4fcd0db5edaab7e9c163fd031a3/docs/preview.png",
+        "commit": "4afb01038034c4fcd0db5edaab7e9c163fd031a3",
+        "sourceSha256": "2d37ea41c326519604928147fd2029433adce8b73a82cfdf692660f7b1e81dd2",
+        "gitBlobSha": "c3a2bf9f945ab35487d05896bd839a966c9b6d34",
+        "bytes": 1495691,
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T10:13:23.133Z",
+        "width": 1254,
+        "height": 1254,
+        "format": "png",
+        "frames": 1
+      },
+      "license": {
+        "id": "whale-recipe-interaction",
+        "path": "LICENSE",
+        "url": "https://github.com/et766675769-source/dsh-whale-recipe/blob/4afb01038034c4fcd0db5edaab7e9c163fd031a3/LICENSE",
+        "rawUrl": "https://raw.githubusercontent.com/et766675769-source/dsh-whale-recipe/4afb01038034c4fcd0db5edaab7e9c163fd031a3/LICENSE",
+        "commit": "4afb01038034c4fcd0db5edaab7e9c163fd031a3",
+        "sourceSha256": "de43f27d30308f048270fd5ca160914e61cc7cf9867738af1e3b3aec29f06a62",
+        "gitBlobSha": "fa3ea2f1ad2e6645ed5fbac60c142bb977c6c71e",
+        "bytes": 1426,
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T10:13:21.874Z"
+      },
+      "dataset": {
+        "id": "recipe-data",
+        "url": "https://github.com/et766675769-source/dsh-whale-recipe/blob/4afb01038034c4fcd0db5edaab7e9c163fd031a3/lib/data.js",
+        "rawUrl": "https://raw.githubusercontent.com/et766675769-source/dsh-whale-recipe/4afb01038034c4fcd0db5edaab7e9c163fd031a3/lib/data.js",
+        "path": "lib/data.js",
+        "commit": "4afb01038034c4fcd0db5edaab7e9c163fd031a3",
+        "gitBlobSha": "bc6edc85e2224e46373119aa613d316e05774d9b",
+        "bytes": 845154,
+        "sourceSha256": "3614f5b434376be5545868d0b3c371bdc1d64b8992a49d23e35d597f024a7548",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T10:16:03.257Z"
+      },
+      "comparison": {
+        "sample": "All 116 embedded dish images",
+        "method": "40 × 40 RGB thumbnail mean absolute difference",
+        "nearest": [
+          "kids_menu_063",
+          "南瓜粥",
+          15.292916666666667
+        ],
+        "samePictureEstablished": false
+      },
+      "scope": "The license expressly labels bundled dish illustrations and data CC0. The separate README style image did not match the embedded menu art, and its precise reuse scope remains unconfirmed."
+    },
+    {
+      "target": "miaohahanie-lingban-spirit-mate",
+      "publication": "https://github.com/miaohahanie/lingban/blob/05239d4f44ce08276102b4370eeacac1df633edc/README.md",
+      "publishedPreview": {
+        "id": "miaohahanie-lingban-spirit-mate",
+        "path": "resources/pet-anims/休息ing.gif",
+        "url": "https://github.com/miaohahanie/lingban/blob/05239d4f44ce08276102b4370eeacac1df633edc/resources/pet-anims/%E4%BC%91%E6%81%AFing.gif",
+        "rawUrl": "https://raw.githubusercontent.com/miaohahanie/lingban/05239d4f44ce08276102b4370eeacac1df633edc/resources/pet-anims/%E4%BC%91%E6%81%AFing.gif",
+        "commit": "05239d4f44ce08276102b4370eeacac1df633edc",
+        "sourceSha256": "7806d99f6e48513d36925671d0b023e5b63b0ebb00b5f9a6413ff276aae698a1",
+        "gitBlobSha": "2793f7c3fc2b6c7c7a8877d6a58e3e64b822e9d6",
+        "bytes": 1703829,
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T10:13:28.136Z",
+        "width": 500,
+        "height": 500,
+        "format": "gif",
+        "frames": 39
+      },
+      "license": {
+        "id": "miaohahanie-lingban-spirit-mate",
+        "path": "LICENSE-ASSETS",
+        "url": "https://github.com/miaohahanie/lingban/blob/05239d4f44ce08276102b4370eeacac1df633edc/LICENSE-ASSETS",
+        "rawUrl": "https://raw.githubusercontent.com/miaohahanie/lingban/05239d4f44ce08276102b4370eeacac1df633edc/LICENSE-ASSETS",
+        "commit": "05239d4f44ce08276102b4370eeacac1df633edc",
+        "sourceSha256": "d455bb34e42871be4a496d6ac2b6e05666cfc04580c41f49c868252c163e6162",
+        "gitBlobSha": "86ba906288281d5aafd8b9d87b150d7b4ef9131c",
+        "bytes": 20710,
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T10:13:27.178Z"
+      },
+      "creatorPost": {
+        "bvid": "BV1V88G6TEvg",
+        "publication": "https://www.bilibili.com/video/BV1V88G6TEvg/",
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1V88G6TEvg",
+        "observedAt": "2026-12-19T10:16:02.064Z",
+        "title": "?!🐳蓝色大肥鱼表情包🐳!?",
+        "publisher": "赤风RED",
+        "publisherId": 356746604,
+        "pubdate": 1787054704,
+        "descriptionSha256": "0670826ef1e7238db363fa8abb9b4a6f4e5d641f73679d4aa9c8301963b018f9",
+        "responseSha256": "1b1d7bf82321944cadfaa9dce119d00f2d147858412efccd7110694f2e23f75b",
+        "httpStatus": 200,
+        "code": 0,
+        "id": "BV1V88G6TEvg"
+      },
+      "scope": "The plugin lists CC BY-NC-SA 4.0 for its sticker directory and names 赤风RED as sticker creator. The creator page confirms the pack but has no artwork reuse statement in the observed upload description. The catalog keeps the original preview link."
+    }
+  ]
+}

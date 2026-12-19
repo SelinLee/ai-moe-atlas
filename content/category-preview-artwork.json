@@ -1331,6 +1331,159 @@
         "kind": "still",
         "process": "Keep the complete image and transparency. Fit proportionally within 720 × 512 without enlargement, then encode as lossless WebP."
       }
+    },
+    {
+      "id": "steven-gemini-seated",
+      "target": "steven-dsh-gemini-cat-theme",
+      "credit": "ZipZipPipe → ApprenTice → StevenYang37 · CC BY-NC-SA 4.0",
+      "usage": "The seated Gemini adaptation named in ASSETS.md. Display with the full creator chain under its stated noncommercial terms.",
+      "source": {
+        "url": "https://github.com/StevenYang37/dsh-gemini-cat-theme/blob/8e3642615564fe9e5027444d43c5d795ac51cd26/plugin/gemini-cat-theme/assets/gemini-sidebar-seated-v1.png",
+        "rawUrl": "https://raw.githubusercontent.com/StevenYang37/dsh-gemini-cat-theme/8e3642615564fe9e5027444d43c5d795ac51cd26/plugin/gemini-cat-theme/assets/gemini-sidebar-seated-v1.png",
+        "commit": "8e3642615564fe9e5027444d43c5d795ac51cd26",
+        "path": "plugin/gemini-cat-theme/assets/gemini-sidebar-seated-v1.png",
+        "gitBlobSha1": "aef0c062daacd0063f2a741d51443625c1ac273a",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-19T10:13:23.848Z",
+        "sourceSha256": "a98702c1ea30ff3590110a1cc2d90b2284310a209a2385d0cbbbdfb6ca751219",
+        "bytes": 2268844,
+        "width": 1254,
+        "height": 1254,
+        "format": "png",
+        "hasAlpha": true,
+        "evidence": {
+          "path": "content/research/2026-12-19/steven-gemini-seated-artwork-display-review.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "b85ab3ead1c128785504fe38919dc8004952456c0ceb077528f1d5308f102b8c"
+        }
+      },
+      "terms": "https://github.com/StevenYang37/dsh-gemini-cat-theme/blob/8e3642615564fe9e5027444d43c5d795ac51cd26/plugin/gemini-cat-theme/ASSETS.md",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "original": {
+        "path": "category-previews/steven-gemini-seated/original.png",
+        "sha256": "a98702c1ea30ff3590110a1cc2d90b2284310a209a2385d0cbbbdfb6ca751219"
+      },
+      "notices": [
+        {
+          "path": "category-previews/steven-gemini-seated/NOTICE.md",
+          "sha256": "1dd95b0a7ca59e54c589c53bdb18bdcfd0b30815e19ba84e8f5fecd9b4e9ab9a"
+        },
+        {
+          "path": "category-previews/steven-gemini-seated/LICENSE",
+          "sha256": "d990fec8eca0aff8df7c309772805f301e550e7eba8e85ec3456fab51d7c2e97"
+        }
+      ],
+      "preview": {
+        "path": "category-previews/steven-gemini-seated/preview.webp",
+        "sha256": "eec9e1c79c9b0100c56faef26d01fc45c8d72658eb884a00b64c846262891b42",
+        "parentSha256": "a98702c1ea30ff3590110a1cc2d90b2284310a209a2385d0cbbbdfb6ca751219",
+        "width": 640,
+        "height": 640,
+        "kind": "still",
+        "process": "Resize the full source image to fit within 640 × 640 without upscaling or cropping, then encode as lossless WebP."
+      }
+    },
+    {
+      "id": "hagemi-gemini-idle",
+      "target": "hagemi-pet-agy",
+      "credit": "社区 Gemini 猫娘设定 / Community design → CrossPet (lokicorvus & contributors) → KCFindstr · CC BY-NC-SA 4.0",
+      "usage": "The exact CrossPet idle portrait distributed in the Hagemi app under its path-specific artwork notice.",
+      "source": {
+        "url": "https://github.com/KCFindstr/hagemi-pet-agy/blob/3e9420c948077a0b3771e02e3bf0580fd7925129/sidecars/pet/art/idle.webp",
+        "rawUrl": "https://raw.githubusercontent.com/KCFindstr/hagemi-pet-agy/3e9420c948077a0b3771e02e3bf0580fd7925129/sidecars/pet/art/idle.webp",
+        "commit": "3e9420c948077a0b3771e02e3bf0580fd7925129",
+        "path": "sidecars/pet/art/idle.webp",
+        "gitBlobSha1": "e99915a718c90e02023ebbe23003fac00cc94f21",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-19T10:18:46.628Z",
+        "sourceSha256": "fa0c2937114fdd283a65d113a356626c1f02d8a1ba892d8ca85f50b97d7b44f4",
+        "bytes": 103710,
+        "width": 555,
+        "height": 640,
+        "format": "webp",
+        "hasAlpha": true,
+        "evidence": {
+          "path": "content/research/2026-12-19/hagemi-gemini-idle-artwork-display-review.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "138d9cfc11ecec0b9e14639d73e506775e13e7fbfeb44daf776cce28c2e4c58a"
+        }
+      },
+      "terms": "https://github.com/KCFindstr/hagemi-pet-agy/blob/3e9420c948077a0b3771e02e3bf0580fd7925129/NOTICE.md",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "original": {
+        "path": "category-previews/hagemi-gemini-idle/original.webp",
+        "sha256": "fa0c2937114fdd283a65d113a356626c1f02d8a1ba892d8ca85f50b97d7b44f4"
+      },
+      "notices": [
+        {
+          "path": "category-previews/hagemi-gemini-idle/NOTICE.md",
+          "sha256": "91f7a359ad83242675f34f3357da64b2cff8a2379a52a3bbaed4df8fa3a70d03"
+        },
+        {
+          "path": "category-previews/hagemi-gemini-idle/LICENSE",
+          "sha256": "70235c35e0de9b33ed38c614a31c9d25c2aa14b4a0101fb1350b362cb7765746"
+        }
+      ],
+      "preview": {
+        "path": "category-previews/hagemi-gemini-idle/preview.webp",
+        "sha256": "d11665d95c0f5473c5f238d00a385ada3584fb737eb0dc156031fcd7768b2d1e",
+        "parentSha256": "fa0c2937114fdd283a65d113a356626c1f02d8a1ba892d8ca85f50b97d7b44f4",
+        "width": 555,
+        "height": 640,
+        "kind": "still",
+        "process": "Resize the full source image to fit within 640 × 640 without upscaling or cropping, then encode as lossless WebP."
+      }
+    },
+    {
+      "id": "deanzhang-claude-project-preview",
+      "target": "deanzhang-claude-2-5d-desktop-pet",
+      "credit": "ZipZipPipe → deanzhang2026-max · CC BY-NC-SA 4.0",
+      "usage": "The illustrated project screenshot declared in the publisher’s README, with the original design and the 2.5D adaptation credited.",
+      "source": {
+        "url": "https://github.com/deanzhang2026-max/claude-chan-desktop-pet/blob/333898b36c591037d8716b8e4d408abb5fd7045c/docs/preview.png",
+        "rawUrl": "https://raw.githubusercontent.com/deanzhang2026-max/claude-chan-desktop-pet/333898b36c591037d8716b8e4d408abb5fd7045c/docs/preview.png",
+        "commit": "333898b36c591037d8716b8e4d408abb5fd7045c",
+        "path": "docs/preview.png",
+        "gitBlobSha1": "888208cddee2bea137050e71d08801987545eab5",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-19T10:13:26.312Z",
+        "sourceSha256": "424574e220daaeec9d0e1697de9de42379ad2bd95aa7e8755b8549ecd6b8ad17",
+        "bytes": 514783,
+        "width": 608,
+        "height": 960,
+        "format": "png",
+        "hasAlpha": false,
+        "evidence": {
+          "path": "content/research/2026-12-19/deanzhang-claude-project-preview-artwork-display-review.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "e53fb78d0dab4dd2b099829ad5d141c9a6980741b45e1ac3e8151dcc69aefb71"
+        }
+      },
+      "terms": "https://github.com/deanzhang2026-max/claude-chan-desktop-pet/blob/333898b36c591037d8716b8e4d408abb5fd7045c/LICENSE",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "original": {
+        "path": "category-previews/deanzhang-claude-project-preview/original.png",
+        "sha256": "424574e220daaeec9d0e1697de9de42379ad2bd95aa7e8755b8549ecd6b8ad17"
+      },
+      "notices": [
+        {
+          "path": "category-previews/deanzhang-claude-project-preview/NOTICE.md",
+          "sha256": "1cf6e9b8909dafef91cac4170129e9aee905a13d2e506b8da1a30f09807c264d"
+        },
+        {
+          "path": "category-previews/deanzhang-claude-project-preview/LICENSE",
+          "sha256": "e66c269d4819aaab34b49ef5220c4ddab6756f21bb5180761a4eb8561f2b7bbd"
+        }
+      ],
+      "preview": {
+        "path": "category-previews/deanzhang-claude-project-preview/preview.webp",
+        "sha256": "ace491919a0c135006b659848b38a7bed4273a90bf42567a1a6e2e9dd794c210",
+        "parentSha256": "424574e220daaeec9d0e1697de9de42379ad2bd95aa7e8755b8549ecd6b8ad17",
+        "width": 405,
+        "height": 640,
+        "kind": "still",
+        "process": "Resize the full source image to fit within 640 × 640 without upscaling or cropping, then encode as lossless WebP."
+      }
     }
   ],
   "linkedCovers": [

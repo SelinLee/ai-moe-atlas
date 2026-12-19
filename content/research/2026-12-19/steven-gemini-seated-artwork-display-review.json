@@ -1,0 +1,108 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "publication": "https://github.com/StevenYang37/dsh-gemini-cat-theme/blob/8e3642615564fe9e5027444d43c5d795ac51cd26/README.md",
+  "accessedAt": "2026-12-19T10:13:23.848Z",
+  "earlierEvidence": {
+    "path": "content/research/2026-11-21/steven-dsh-gemini-cat-theme.json",
+    "sha256": "73a467e7775402fa42fd6ed86ab68dd3ea9ff07b40b56c7609a7fc15bb40122c",
+    "kind": "browser-metadata-extract"
+  },
+  "selectedFile": {
+    "id": "steven-dsh-gemini-cat-theme",
+    "path": "plugin/gemini-cat-theme/assets/gemini-sidebar-seated-v1.png",
+    "url": "https://github.com/StevenYang37/dsh-gemini-cat-theme/blob/8e3642615564fe9e5027444d43c5d795ac51cd26/plugin/gemini-cat-theme/assets/gemini-sidebar-seated-v1.png",
+    "rawUrl": "https://raw.githubusercontent.com/StevenYang37/dsh-gemini-cat-theme/8e3642615564fe9e5027444d43c5d795ac51cd26/plugin/gemini-cat-theme/assets/gemini-sidebar-seated-v1.png",
+    "commit": "8e3642615564fe9e5027444d43c5d795ac51cd26",
+    "sourceSha256": "a98702c1ea30ff3590110a1cc2d90b2284310a209a2385d0cbbbdfb6ca751219",
+    "gitBlobSha": "aef0c062daacd0063f2a741d51443625c1ac273a",
+    "bytes": 2268844,
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T10:13:23.848Z",
+    "width": 1254,
+    "height": 1254,
+    "format": "png",
+    "frames": 1
+  },
+  "artworkTerms": {
+    "id": "steven-dsh-gemini-cat-theme",
+    "path": "plugin/gemini-cat-theme/ASSETS.md",
+    "url": "https://github.com/StevenYang37/dsh-gemini-cat-theme/blob/8e3642615564fe9e5027444d43c5d795ac51cd26/plugin/gemini-cat-theme/ASSETS.md",
+    "rawUrl": "https://raw.githubusercontent.com/StevenYang37/dsh-gemini-cat-theme/8e3642615564fe9e5027444d43c5d795ac51cd26/plugin/gemini-cat-theme/ASSETS.md",
+    "commit": "8e3642615564fe9e5027444d43c5d795ac51cd26",
+    "sourceSha256": "d990fec8eca0aff8df7c309772805f301e550e7eba8e85ec3456fab51d7c2e97",
+    "gitBlobSha": "f8de8ac73505323bf0da6bb63f8b29d180e1d109",
+    "bytes": 2389,
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T10:13:22.485Z"
+  },
+  "upstream": {
+    "copy": {
+      "id": "steven-apprentice-copy",
+      "url": "https://github.com/StevenYang37/dsh-gemini-cat-theme/blob/8e3642615564fe9e5027444d43c5d795ac51cd26/plugin/gemini-cat-theme/assets/gemini-apprentice-chibi-original.png",
+      "rawUrl": "https://raw.githubusercontent.com/StevenYang37/dsh-gemini-cat-theme/8e3642615564fe9e5027444d43c5d795ac51cd26/plugin/gemini-cat-theme/assets/gemini-apprentice-chibi-original.png",
+      "path": "plugin/gemini-cat-theme/assets/gemini-apprentice-chibi-original.png",
+      "commit": "8e3642615564fe9e5027444d43c5d795ac51cd26",
+      "gitBlobSha": "9d47c0c7b35a1438f076a66013c91dc80d3718dd",
+      "bytes": 2044385,
+      "sourceSha256": "dbb28bb51caa3889291130a138899daf3d2f50ba9acf94f530cb9ee60b6a2ffe",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T10:16:03.437Z"
+    },
+    "original": {
+      "id": "apprentice-gemini",
+      "url": "https://github.com/Apprentice-Geo/AI-Fanworks/blob/0f25324e4b01199a6e1b41b0e9dd8fa9fddb6142/ApprenTice/images/Gemini-Chibi.png",
+      "rawUrl": "https://raw.githubusercontent.com/Apprentice-Geo/AI-Fanworks/0f25324e4b01199a6e1b41b0e9dd8fa9fddb6142/ApprenTice/images/Gemini-Chibi.png",
+      "path": "ApprenTice/images/Gemini-Chibi.png",
+      "commit": "0f25324e4b01199a6e1b41b0e9dd8fa9fddb6142",
+      "gitBlobSha": "9d47c0c7b35a1438f076a66013c91dc80d3718dd",
+      "bytes": 2044385,
+      "sourceSha256": "dbb28bb51caa3889291130a138899daf3d2f50ba9acf94f530cb9ee60b6a2ffe",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T10:16:03.709Z"
+    },
+    "sourceLicense": {
+      "id": "apprentice-readme",
+      "url": "https://github.com/Apprentice-Geo/AI-Fanworks/blob/0f25324e4b01199a6e1b41b0e9dd8fa9fddb6142/ApprenTice/README.md",
+      "rawUrl": "https://raw.githubusercontent.com/Apprentice-Geo/AI-Fanworks/0f25324e4b01199a6e1b41b0e9dd8fa9fddb6142/ApprenTice/README.md",
+      "path": "ApprenTice/README.md",
+      "commit": "0f25324e4b01199a6e1b41b0e9dd8fa9fddb6142",
+      "gitBlobSha": "7447db4d78cc8da491afa57ee975f6283091f318",
+      "bytes": 1492,
+      "sourceSha256": "f8264005b1dbe76bf726f320aa389e3b66f3457c2c5acc143376079e441774f8",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T10:16:02.566Z"
+    },
+    "adaptationNotice": {
+      "id": "steven-dsh-gemini-cat-theme",
+      "path": "plugin/gemini-cat-theme/assets/ApprenTice-NOTICE.md",
+      "url": "https://github.com/StevenYang37/dsh-gemini-cat-theme/blob/8e3642615564fe9e5027444d43c5d795ac51cd26/plugin/gemini-cat-theme/assets/ApprenTice-NOTICE.md",
+      "rawUrl": "https://raw.githubusercontent.com/StevenYang37/dsh-gemini-cat-theme/8e3642615564fe9e5027444d43c5d795ac51cd26/plugin/gemini-cat-theme/assets/ApprenTice-NOTICE.md",
+      "commit": "8e3642615564fe9e5027444d43c5d795ac51cd26",
+      "sourceSha256": "d3a9b66ce37828b5eddf4560859a0fb048b81e35cf5d44e22c338c1c397eef39",
+      "gitBlobSha": "3ddd7cd8f18a1155a5ec1a26b8cb402df72bc84b",
+      "bytes": 1525,
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T10:13:23.541Z"
+    },
+    "publicCreatorStatement": {
+      "bvid": "BV1bARXBYEZz",
+      "publication": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bARXBYEZz",
+      "observedAt": "2026-12-19T10:16:02.072Z",
+      "title": "“亿万”身家的她们",
+      "publisher": "ZipZipPipe",
+      "publisherId": 4168597,
+      "pubdate": 1778304094,
+      "descriptionSha256": "b7eff30dae4aea6d79caf5724af895c3ded424ced7fbb4f5a6a23c98eb77d07b",
+      "responseSha256": "4fba48d9a39e55a874e223454f1c00ca308d745751abd04f66dd232a063979b0",
+      "httpStatus": 200,
+      "code": 0,
+      "id": "BV1bARXBYEZz"
+    }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credit": "ZipZipPipe → ApprenTice → StevenYang37 · CC BY-NC-SA 4.0",
+  "scope": "The release table names this particular seated file. It distinguishes the ApprenTice-derived illustration from the separate ZipZipPipe images licensed for the DSH theme. The retained upstream PNG and the package reference are byte-identical.",
+  "originalSha256": "a98702c1ea30ff3590110a1cc2d90b2284310a209a2385d0cbbbdfb6ca751219",
+  "previewSha256": "eec9e1c79c9b0100c56faef26d01fc45c8d72658eb884a00b64c846262891b42"
+}
