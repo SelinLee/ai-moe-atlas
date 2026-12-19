@@ -1,0 +1,32 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1vPx86GE56/",
+  "bvid": "BV1vPx86GE56",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vPx86GE56",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-19T10:55:55.553Z",
+  "sourceSha256": "d3b81271285a0ad4745f50cd2942cd4cdef8c793595a86083ed91a921a49b2d8",
+  "metadata": {
+    "bvid": "BV1vPx86GE56",
+    "title": "AI娘论破【12人12种立绘】",
+    "owner": {
+      "mid": 1850202243,
+      "name": "画外之音-旁白"
+    },
+    "pubdate": 1793566414,
+    "duration": 124
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/437b9c5887cdd073dc4baa63e860d2f54f8dd478.jpg",
+    "httpStatus": 200,
+    "sha256": "e2a5efebc0f9f5ba6262f11cc119b06cc306db4f14fd5cfad1633c8ba9fe8b85",
+    "bytes": 140770,
+    "width": 1586,
+    "height": 892,
+    "format": "jpeg",
+    "observedAt": "2026-12-19T10:55:55.553Z"
+  },
+  "descriptionSha256": "52efb659a490eb20ec999c57c0c52f8108324f83b96794f6bdd7f96d9bc77ded",
+  "scope": "The public Bilibili view response verifies uploader, publication and the platform cover. Credits and content notes follow the original description. Artwork is linked to the first-party source."
+}

@@ -1484,6 +1484,57 @@
         "kind": "still",
         "process": "Resize the full source image to fit within 640 × 640 without upscaling or cropping, then encode as lossless WebP."
       }
+    },
+    {
+      "id": "fuh-claude-five-forms",
+      "target": "fuh-claude-five-forms-comparison",
+      "credit": "ZipZipPipe → 甶丶 · CC BY-NC-SA 4.0",
+      "usage": "Noncommercial catalog preview of the credited, pinned five-variant comparison.",
+      "source": {
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8b07252bc796c216afcd25dfaec5fcfa6e7efb08/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/claude/02_%E5%AE%B6%E6%97%8F%E5%AF%B9%E6%AF%94%E5%9B%BE/%E9%A2%84%E8%A7%88_Claude%E4%BA%94%E6%A1%A3%E5%B9%B6%E6%8E%92%E5%AF%B9%E6%AF%94.png",
+        "rawUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/8b07252bc796c216afcd25dfaec5fcfa6e7efb08/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/claude/02_%E5%AE%B6%E6%97%8F%E5%AF%B9%E6%AF%94%E5%9B%BE/%E9%A2%84%E8%A7%88_Claude%E4%BA%94%E6%A1%A3%E5%B9%B6%E6%8E%92%E5%AF%B9%E6%AF%94.png",
+        "commit": "8b07252bc796c216afcd25dfaec5fcfa6e7efb08",
+        "path": "衍生差分区/claude/02_家族对比图/预览_Claude五档并排对比.png",
+        "gitBlobSha1": "4e4a9f7122fab3e1aff2e1a64a8a39b0c3620f9a",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-19T10:52:09.114Z",
+        "sourceSha256": "a1d71e3365430bdaa62199e93e929f3fa37a9a17f335b6a820edf2a163c52b2c",
+        "bytes": 3374522,
+        "width": 3380,
+        "height": 1465,
+        "format": "png",
+        "hasAlpha": false,
+        "evidence": {
+          "path": "content/research/2026-12-19/fuh-claude-five-forms-display-review.json",
+          "sha256": "a682aac8df6c39731113fcec9a3e97eb425b19e82fb73e1841da7be23c26eb0f",
+          "kind": "browser-metadata-extract"
+        }
+      },
+      "terms": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8b07252bc796c216afcd25dfaec5fcfa6e7efb08/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/claude/%E8%AF%B4%E6%98%8E.md",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "original": {
+        "path": "category-previews/fuh-claude-five-forms/original.png",
+        "sha256": "a1d71e3365430bdaa62199e93e929f3fa37a9a17f335b6a820edf2a163c52b2c"
+      },
+      "notices": [
+        {
+          "path": "category-previews/fuh-claude-five-forms/NOTICE.md",
+          "sha256": "8d8bc389643b0d9b6995cbfa77c5c848c4e1c3a0048b80666bd393f857309171"
+        },
+        {
+          "path": "category-previews/fuh-claude-five-forms/LICENSE",
+          "sha256": "600ca4e25fe11762b75a97e714707fab48bb778374e92d24c6ca068791661c11"
+        }
+      ],
+      "preview": {
+        "path": "category-previews/fuh-claude-five-forms/preview.webp",
+        "sha256": "6ee55fa48338e1685ba053e09f29813c6f9cc239446975e045b3e563d3fb7cc2",
+        "parentSha256": "a1d71e3365430bdaa62199e93e929f3fa37a9a17f335b6a820edf2a163c52b2c",
+        "width": 760,
+        "height": 329,
+        "kind": "still",
+        "process": "Fit full source within 760 × 640 without upscaling or cropping, then encode lossless WebP."
+      }
     }
   ],
   "linkedCovers": [

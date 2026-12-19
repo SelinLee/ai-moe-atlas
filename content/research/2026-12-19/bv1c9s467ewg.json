@@ -1,0 +1,32 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1C9s467EWg/",
+  "bvid": "BV1C9s467EWg",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1C9s467EWg",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-19T10:55:55.541Z",
+  "sourceSha256": "b6f566a3da7babc4bf5578e079f630931c93484a08f55ea0c1f96a06a33bf1c9",
+  "metadata": {
+    "bvid": "BV1C9s467EWg",
+    "title": "把小克（Claude娘）装进 Claude Code 桌面端：13 套日常与四季外观 mod",
+    "owner": {
+      "mid": 1757619,
+      "name": "bananaeat"
+    },
+    "pubdate": 1795052590,
+    "duration": 66
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/a5286a5dac8015e719a76e5682271e36a724a51f.jpg",
+    "httpStatus": 200,
+    "sha256": "739a7abe65cca5283ce439105161b21b335b2f87ef805493776e2d0935e1a917",
+    "bytes": 299481,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "observedAt": "2026-12-19T10:55:55.541Z"
+  },
+  "descriptionSha256": "93de9fe1d9b46cc538c2e069c1298d77295fc2e551eeaba9c2c924c80f648727",
+  "scope": "The public Bilibili view response verifies uploader, publication and the platform cover. Credits and content notes follow the original description. Artwork is linked to the first-party source."
+}

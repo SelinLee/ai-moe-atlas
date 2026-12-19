@@ -36,6 +36,8 @@ SelinLee がコミュニティのキャラクターを基に、AI で三面図�
 
 ### 🎨 キャラクター図鑑
 
+Nemotron、MAI、MiniCPM、Kling、ACE Music の候補5種について、ちびキャラとアイコン計20点を確認。固定版の出典、画像に見えるマーク、SHA-256 を記録し、キャラクターのページから作者の原画像へ案内します。 [ファミリー収集状況](https://selinlee.github.io/ai-moe-atlas/ja/models/) · [画像の照合](../content/research/2026-12-19/fuh-five-family-chibi-avatar-brand-recheck.json)
+
 Kiro の公式サイトに掲載されたゴーストを追加。117 × 173 の PNG と Kiro Crew の固定版にあるベクター画像8点を照合しました。公式キャラと ZipZipPipe の非公式擬人化はそれぞれ出典を掲載。個別掲載と再配布の条件は確認待ちです。 [Kiro 公式ゴースト](https://selinlee.github.io/ai-moe-atlas/ja/characters/kiro-official-ghost/) · [出典と画像ハッシュ](../content/research/2026-12-19/kiro-official-ghost-artwork.json)
 
 GitHub の2023年デザインカンファレンス記事に載った Mona と Copilot の挿絵2点を確認。いずれも2500 × 2500で、図鑑から該当箇所へのリンクを追加しました。ZipZipPipe の Pixiv 作品集も2件を照合し、『AI娘化』の作者表記・非商用条件と、『一些更新』にある ComfyUI、OpenCode、Kiro の出典を記録しました。 [旧 Copilot の挿絵](https://selinlee.github.io/ai-moe-atlas/ja/characters/github-copilot-retired-mascot/) · [Pixiv の条件確認](../content/research/2026-12-19/zipzippipe-pixiv-gallery-permission-scope.json)
@@ -472,6 +474,8 @@ Workfine の制作回顧、カワムラ と Ali の AI 4コマなど、作者の
 
 ### 🎬 アニメ・動画二次創作
 
+ファン作品とデモ4件を収録し、Bilibili 投稿の元カバーと累計いいねを確認。「Claude の目に映る海」は1,326件、Claude 娘の FUMO アニメは552件、小克テーマデモは440件、立ち絵12点の紹介は35件。 [いいねの観測](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-claude-work-and-character-portraits.json) · [全ランキング](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation)
+
 Kimi ちゃん、GLORIA、紫璃のペット紹介動画3本について、投稿者、カバー、公開時刻と累計いいねを照合。各動画から制作プロジェクトを参照できます。 [ペット紹介動画](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1g3sy63exr) · [累計いいねの観測記録](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-desktop-pet-demos.json)
 
 Bilibili の二次創作と短編14件に、公式の累計いいね数・北京時間の観測日時・元投稿のカバー出典を追加しました。芝麻凛故事馆 の『青い大きな魚』公式リスト7件を収録。第4話の予告を含み、前後の投稿へ移動できます。第6話には作者が挙げた原作『レ・ミゼラブル』へのリンクも掲載。ランキング全体は2,895件です。 [第1話から見る](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1kksf66edv) · [第6話と原作](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv11ccqz1eab) · [今回のいいね観測](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-blue-big-fish-series-and-shorts.json)
@@ -649,6 +653,8 @@ Claude の短編やインタラクティブ動画、カバーを含む27件を�
 <a id="desktop-pets"></a>
 
 ### 🐾 ペット・インタラクティブ作品
+
+bananaeat の小克デスクトップテーマを収録。ベクター化前のイラスト13点、作者のスクリーンショット、Bilibili のデモに案内します。コードは MIT、イラスト、スクリーンショット、背景画は個別の非商用条件で公開。 [小克の日常と四季](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#bananaeat-xiaoke-look)
 
 個別の利用条件を確認した3点をプレビューに追加。StevenYang37 の Gemini 猫娘の座りポーズ、Hagemi の待機立ち絵、deanzhang2026-max の Claude 娘デスクトップペット画面です。Hagemi の待機画像は固定版 CrossPet の原画像とバイト単位で一致。全体の構図と作者名を保持しました。 [Gemini 猫娘テーマ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#steven-dsh-gemini-cat-theme) · [Hagemi](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#hagemi-pet-agy) · [Claude 娘ペット](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#deanzhang-claude-2-5d-desktop-pet)
 
@@ -875,6 +881,8 @@ Hermes ペットと macOS スプライト版などを固定版の資料ととも
 <a id="sources"></a>
 
 ### 📚 作者の作品と出典
+
+甶丶の Claude 娘5種の比較図を収録。原案は ZipZipPipe、派生イラストは甶丶。新版は Haiku、Sonnet、Opus、Fable、Mythos の立ち絵5点と比較図1点。旧版の6点は更新前の Git 記録と一致。新版の比較図をプレビューし、キャラクターページから作者の固定版に案内します。 [5種の比較](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-claude-five-forms-comparison) · [原画と旧版の照合](../content/research/2026-12-19/fuh-claude-five-forms-comparison.json)
 
 りんくすの制作記から「2億4千万の供物」と「FOUR SIGNS IGNITE」の YouTube 原動画を追加しました。公開サムネイル、キャラ設定、世界観と完成記念4コマへリンクします。 [2億4千万の供物](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#links-lt-240-million-offerings-original-mv) · [FOUR SIGNS IGNITE](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#links-lt-four-signs-ignite-original-mv) · [制作記](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#links-lt-axis-four-mv-production-comic)
 

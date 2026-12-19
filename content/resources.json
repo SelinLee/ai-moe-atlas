@@ -239828,6 +239828,503 @@
           "kind": "browser-metadata-extract"
         }
       }
+    },
+    {
+      "id": "fuh-claude-five-forms-comparison",
+      "category": "sources",
+      "publisher": "甶丶",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8b07252bc796c216afcd25dfaec5fcfa6e7efb08/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/claude/02_%E5%AE%B6%E6%97%8F%E5%AF%B9%E6%AF%94%E5%9B%BE/%E9%A2%84%E8%A7%88_Claude%E4%BA%94%E6%A1%A3%E5%B9%B6%E6%8E%92%E5%AF%B9%E6%AF%94.png",
+      "title": {
+        "zh": "Claude 娘 · 五档立绘对照",
+        "en": "Claude Girl · Five Design Variants",
+        "ja": "Claude 娘 · 5種の立ち絵比較"
+      },
+      "sourceTitle": "预览_Claude五档并排对比.png",
+      "summary": {
+        "zh": "甶丶以 ZipZipPipe 的 Claude 娘为原设，重绘 Haiku、Sonnet、Opus、Fable、Mythos 五张立绘。新版对照图采用一致的头部标尺，旧版五张立绘及对照图均保留作者归档链接。",
+        "en": "甶丶 reworked five variants of ZipZipPipe’s Claude Girl: Haiku, Sonnet, Opus, Fable and Mythos. The lineup uses a common head scale and links the five archived portraits and their earlier lineup.",
+        "ja": "甶丶が ZipZipPipe の Claude 娘をもとに Haiku、Sonnet、Opus、Fable、Mythos の立ち絵を改版。新版は頭の大きさを揃えた比較で、旧版5点と旧比較図の作者アーカイブへ案内。"
+      },
+      "rights": {
+        "zh": "ZipZipPipe 原设，甶丶 AI 辅助衍生绘制。作者按 CC BY-NC-SA 4.0 共享，须同时保留两位作者署名。目录预览保留新版对照图的完整构图。",
+        "en": "Original design by ZipZipPipe and AI-assisted variants by 甶丶. The artist shares them under CC BY-NC-SA 4.0 with both artists credited. The preview preserves the full current lineup.",
+        "ja": "原案は ZipZipPipe、AI を用いた派生イラストは甶丶。作者は CC BY-NC-SA 4.0 で公開し、両者のクレジットを指定。プレビューは新版比較図の全体を掲載。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-12-19",
+      "publicationDateBasis": "visible-page-date",
+      "evidence": {
+        "path": "content/research/2026-12-19/fuh-claude-five-forms-comparison.json",
+        "sha256": "e7720b703172ca079135766fe9278a512565ac0dcfc5368b586f6a1fb665b269",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T10:52:09.114Z",
+        "httpStatus": 200,
+        "scope": "The 2026-12-19 creator revision declares five portraits, its lineup, and the archived 2026-11-25 edition. Each PNG was checked against its pinned Git blob and SHA-256. The six archive files match their paths before the upgrade."
+      },
+      "relations": [
+        {
+          "role": "artist-variant-notes",
+          "title": "甶丶 · Claude 五档改版说明",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8b07252bc796c216afcd25dfaec5fcfa6e7efb08/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/claude/%E8%AF%B4%E6%98%8E.md"
+        },
+        {
+          "role": "artwork-terms",
+          "title": "甶丶 · 作品许可",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8b07252bc796c216afcd25dfaec5fcfa6e7efb08/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md"
+        },
+        {
+          "role": "credited-source-design",
+          "title": "ZipZipPipe · AI娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "creator-current-portrait",
+          "title": "Claude Haiku · 2026-12-19",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8b07252bc796c216afcd25dfaec5fcfa6e7efb08/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/claude/01_%E5%B7%AE%E5%88%86%E7%AB%8B%E7%BB%98/claude_haiku_%E7%AB%8B%E7%BB%98.png"
+        },
+        {
+          "role": "creator-current-portrait",
+          "title": "Claude Sonnet · 2026-12-19",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8b07252bc796c216afcd25dfaec5fcfa6e7efb08/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/claude/01_%E5%B7%AE%E5%88%86%E7%AB%8B%E7%BB%98/claude_sonnet_%E7%AB%8B%E7%BB%98.png"
+        },
+        {
+          "role": "creator-current-portrait",
+          "title": "Claude Opus · 2026-12-19",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8b07252bc796c216afcd25dfaec5fcfa6e7efb08/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/claude/01_%E5%B7%AE%E5%88%86%E7%AB%8B%E7%BB%98/claude_opus_%E7%AB%8B%E7%BB%98.png"
+        },
+        {
+          "role": "creator-current-portrait",
+          "title": "Claude Fable · 2026-12-19",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8b07252bc796c216afcd25dfaec5fcfa6e7efb08/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/claude/01_%E5%B7%AE%E5%88%86%E7%AB%8B%E7%BB%98/claude_fable_%E7%AB%8B%E7%BB%98.png"
+        },
+        {
+          "role": "creator-current-portrait",
+          "title": "Claude Mythos · 2026-12-19",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8b07252bc796c216afcd25dfaec5fcfa6e7efb08/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/claude/01_%E5%B7%AE%E5%88%86%E7%AB%8B%E7%BB%98/claude_mythos_%E7%AB%8B%E7%BB%98.png"
+        },
+        {
+          "role": "creator-archived-comparison",
+          "title": "Claude · 2026-11-25",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8b07252bc796c216afcd25dfaec5fcfa6e7efb08/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/claude/03_%E6%97%A7%E7%89%88%E4%BA%94%E6%A1%A3%E4%B8%8E%E5%AF%B9%E6%AF%94%E5%BD%92%E6%A1%A3_1219/%E9%A2%84%E8%A7%88_Claude%E4%BA%94%E6%A1%A3%E5%B9%B6%E6%8E%92%E5%AF%B9%E6%AF%94_%E6%97%A7%E7%89%88_1125.png"
+        },
+        {
+          "role": "creator-archived-portrait",
+          "title": "Claude Haiku · 2026-11-25",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8b07252bc796c216afcd25dfaec5fcfa6e7efb08/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/claude/03_%E6%97%A7%E7%89%88%E4%BA%94%E6%A1%A3%E4%B8%8E%E5%AF%B9%E6%AF%94%E5%BD%92%E6%A1%A3_1219/claude_haiku_%E7%AB%8B%E7%BB%98_%E6%97%A7%E7%89%88_1125.png"
+        },
+        {
+          "role": "creator-archived-portrait",
+          "title": "Claude Sonnet · 2026-11-25",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8b07252bc796c216afcd25dfaec5fcfa6e7efb08/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/claude/03_%E6%97%A7%E7%89%88%E4%BA%94%E6%A1%A3%E4%B8%8E%E5%AF%B9%E6%AF%94%E5%BD%92%E6%A1%A3_1219/claude_sonnet_%E7%AB%8B%E7%BB%98_%E6%97%A7%E7%89%88_1125.png"
+        },
+        {
+          "role": "creator-archived-portrait",
+          "title": "Claude Opus · 2026-11-25",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8b07252bc796c216afcd25dfaec5fcfa6e7efb08/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/claude/03_%E6%97%A7%E7%89%88%E4%BA%94%E6%A1%A3%E4%B8%8E%E5%AF%B9%E6%AF%94%E5%BD%92%E6%A1%A3_1219/claude_opus_%E7%AB%8B%E7%BB%98_%E6%97%A7%E7%89%88_1125.png"
+        },
+        {
+          "role": "creator-archived-portrait",
+          "title": "Claude Fable · 2026-11-25",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8b07252bc796c216afcd25dfaec5fcfa6e7efb08/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/claude/03_%E6%97%A7%E7%89%88%E4%BA%94%E6%A1%A3%E4%B8%8E%E5%AF%B9%E6%AF%94%E5%BD%92%E6%A1%A3_1219/claude_fable_%E7%AB%8B%E7%BB%98_%E6%97%A7%E7%89%88_1125.png"
+        },
+        {
+          "role": "creator-archived-portrait",
+          "title": "Claude Mythos · 2026-11-25",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8b07252bc796c216afcd25dfaec5fcfa6e7efb08/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/claude/03_%E6%97%A7%E7%89%88%E4%BA%94%E6%A1%A3%E4%B8%8E%E5%AF%B9%E6%AF%94%E5%BD%92%E6%A1%A3_1219/claude_mythos_%E7%AB%8B%E7%BB%98_%E6%97%A7%E7%89%88_1125.png"
+        }
+      ]
+    },
+    {
+      "id": "bv11lho67ezw",
+      "bvid": "BV11Lho67EZW",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "Claude 娘 · FUMO 动画",
+        "en": "Claude Girl · FUMO animation",
+        "ja": "Claude 娘 · FUMO アニメ"
+      },
+      "url": "https://www.bilibili.com/video/BV11Lho67EZW/",
+      "publisher": "识知不失智",
+      "sourceTitle": "用opus5.5 做的 Claude娘 fumo 动画",
+      "summary": {
+        "zh": "识知不失智用 Opus 制作了约一分钟的 Claude 娘玩偶动画。投稿简介注明非商业制作。",
+        "en": "识知不失智 used Opus to make a one-minute Claude Girl plush animation. The description identifies it as a noncommercial production.",
+        "ja": "识知不失智が Opus を使って制作した約1分の Claude 娘ぬいぐるみアニメ。投稿説明では非商用制作と明記。"
+      },
+      "rights": {
+        "zh": "提供原投稿与对应封面链接。画面、配乐和角色图件依对应作者及权利方说明使用。",
+        "en": "Links to the upload and its original cover. Footage, music and character art follow the applicable creators’ terms.",
+        "ja": "元の投稿とカバーへ案内。映像、楽曲、キャラ画像はそれぞれの権利者の条件を参照。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "识知不失智",
+          "url": "https://space.bilibili.com/6348099"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-19/bv11lho67ezw.json",
+        "sha256": "021b916df3944f6bb6b9048b4290a1710ed35f0a0978952eec35faccda095be8",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T10:55:49.589Z",
+        "httpStatus": 200,
+        "scope": "The public Bilibili view response verifies uploader, publication and the platform cover. Credits and content notes follow the original description. Artwork is linked to the first-party source."
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-09-26",
+      "publicationDateBasis": "bilibili-view-api",
+      "publishedAt": "2026-09-26T14:01:41.000Z",
+      "durationSeconds": 61,
+      "likes": {
+        "count": 552,
+        "observedAt": "2026-12-19T10:54:03.068Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV11Lho67EZW",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-claude-work-and-character-portraits.json",
+          "sha256": "c4c2e732497d39ac8cc29d17d0d11820a2416f068202e0301b516f6586219346",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1x6ak6oebw",
+      "bvid": "BV1X6ak6oEBW",
+      "category": "animation",
+      "subtype": "mv",
+      "title": {
+        "zh": "Claude 眼中的海",
+        "en": "The Sea Through Claude’s Eyes",
+        "ja": "Claude の目に映る海"
+      },
+      "url": "https://www.bilibili.com/video/BV1X6ak6oEBW/",
+      "publisher": "Atraks1FallenEXO",
+      "sourceTitle": "【Opus5.5 MV】Claude眼中的海",
+      "summary": {
+        "zh": "Atraks1FallenEXO 发布的音乐短片。简介记录用 Opus 制作海面动画，并列出配乐《He drowns in the She》。",
+        "en": "Atraks1FallenEXO’s music video credits Opus-assisted ocean animation and lists the soundtrack as “He drowns in the She”.",
+        "ja": "Atraks1FallenEXO の MV。投稿説明に Opus を用いた海面アニメと「He drowns in the She」の楽曲名を記載。"
+      },
+      "rights": {
+        "zh": "提供原投稿与对应封面链接。画面、配乐和角色图件依对应作者及权利方说明使用。",
+        "en": "Links to the upload and its original cover. Footage, music and character art follow the applicable creators’ terms.",
+        "ja": "元の投稿とカバーへ案内。映像、楽曲、キャラ画像はそれぞれの権利者の条件を参照。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "Atraks1FallenEXO",
+          "url": "https://space.bilibili.com/54168583"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1x6ak6oebw.json",
+        "sha256": "e26e0c3adda678621b080e02d0f13094aa49977845ce1bf99cf30eb07e354e38",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T10:55:49.590Z",
+        "httpStatus": 200,
+        "scope": "The public Bilibili view response verifies uploader, publication and the platform cover. Credits and content notes follow the original description. Artwork is linked to the first-party source."
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-10-02",
+      "publicationDateBasis": "bilibili-view-api",
+      "publishedAt": "2026-10-01T17:40:13.000Z",
+      "durationSeconds": 223,
+      "likes": {
+        "count": 1326,
+        "observedAt": "2026-12-19T10:54:03.075Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1X6ak6oEBW",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-claude-work-and-character-portraits.json",
+          "sha256": "c4c2e732497d39ac8cc29d17d0d11820a2416f068202e0301b516f6586219346",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1vpx86ge56",
+      "bvid": "BV1vPx86GE56",
+      "category": "animation",
+      "subtype": "commentary",
+      "title": {
+        "zh": "AI 娘论破 · 12 张立绘展示",
+        "en": "AI Girls · 12 Character Portraits",
+        "ja": "AI 娘論破 · 立ち絵12点"
+      },
+      "url": "https://www.bilibili.com/video/BV1vPx86GE56/",
+      "publisher": "画外之音-旁白",
+      "sourceTitle": "AI娘论破【12人12种立绘】",
+      "summary": {
+        "zh": "画外之音-旁白展示 12 张立绘，简介列出上善无形、ZipZipPipe、甶丶与所参考的角色档案。",
+        "en": "画外之音-旁白 presents twelve character portraits and credits 上善无形, ZipZipPipe, 甶丶 and the referenced archives.",
+        "ja": "画外之音-旁白による立ち絵12点の紹介。上善无形、ZipZipPipe、甶丶や参照した資料を投稿説明に記載。"
+      },
+      "rights": {
+        "zh": "提供原投稿与对应封面链接。画面、配乐和角色图件依对应作者及权利方说明使用。",
+        "en": "Links to the upload and its original cover. Footage, music and character art follow the applicable creators’ terms.",
+        "ja": "元の投稿とカバーへ案内。映像、楽曲、キャラ画像はそれぞれの権利者の条件を参照。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "画外之音-旁白",
+          "url": "https://space.bilibili.com/1850202243"
+        },
+        {
+          "role": "credited-atlas",
+          "title": "AI 萌化百科 / AI Moe Atlas",
+          "url": "https://github.com/SelinLee/ai-moe-atlas"
+        },
+        {
+          "role": "credited-design-reference",
+          "title": "牢大百科 · BV1NiHn6RExP",
+          "url": "https://www.bilibili.com/video/BV1NiHn6RExP/"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1vpx86ge56.json",
+        "sha256": "ef9999539175a905a64cd8ad5d5a193e3eaf690f8469d13bd122ae76c355e2ef",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T10:55:55.553Z",
+        "httpStatus": 200,
+        "scope": "The public Bilibili view response verifies uploader, publication and the platform cover. Credits and content notes follow the original description. Artwork is linked to the first-party source."
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-11-02",
+      "publicationDateBasis": "bilibili-view-api",
+      "publishedAt": "2026-11-01T20:53:34.000Z",
+      "durationSeconds": 124,
+      "likes": {
+        "count": 35,
+        "observedAt": "2026-12-19T10:54:04.639Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vPx86GE56",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-claude-work-and-character-portraits.json",
+          "sha256": "c4c2e732497d39ac8cc29d17d0d11820a2416f068202e0301b516f6586219346",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1c9s467ewg",
+      "bvid": "BV1C9s467EWg",
+      "category": "animation",
+      "subtype": "commentary",
+      "title": {
+        "zh": "小克 · 13 套桌面主题演示",
+        "en": "Xiaoke · Thirteen Desktop Looks Demo",
+        "ja": "小克 · デスクトップ外観13種のデモ"
+      },
+      "url": "https://www.bilibili.com/video/BV1C9s467EWg/",
+      "publisher": "bananaeat",
+      "sourceTitle": "把小克（Claude娘）装进 Claude Code 桌面端：13 套日常与四季外观 mod",
+      "summary": {
+        "zh": "bananaeat 展示 Claude Code 桌面端的 13 套小克同人外观。简介注明 ZipZipPipe 原设，并链接项目。",
+        "en": "bananaeat demonstrates thirteen fan-made Xiaoke looks for Claude Code Desktop. The description credits ZipZipPipe and links the project.",
+        "ja": "bananaeat の Claude Code デスクトップ向けファン制作外観13種。投稿説明に ZipZipPipe の原案とプロジェクトを記載。"
+      },
+      "rights": {
+        "zh": "提供原投稿与对应封面链接。画面、配乐和角色图件依对应作者及权利方说明使用。",
+        "en": "Links to the upload and its original cover. Footage, music and character art follow the applicable creators’ terms.",
+        "ja": "元の投稿とカバーへ案内。映像、楽曲、キャラ画像はそれぞれの権利者の条件を参照。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "bananaeat",
+          "url": "https://space.bilibili.com/1757619"
+        },
+        {
+          "role": "creator-project",
+          "title": "bananaeat · xiaoke-look",
+          "url": "https://github.com/bananaeat/xiaoke-look/blob/9ada65a1c378f8696f75acb7b63d9860d6f66a92/README.md"
+        },
+        {
+          "role": "credited-original-design",
+          "title": "ZipZipPipe · AI娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1c9s467ewg.json",
+        "sha256": "4e2e36e7b0acd62681c8306e9759daef4240e1624afd60f4bcc6b38f96fbe7ee",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T10:55:55.541Z",
+        "httpStatus": 200,
+        "scope": "The public Bilibili view response verifies uploader, publication and the platform cover. Credits and content notes follow the original description. Artwork is linked to the first-party source."
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-11-19",
+      "publicationDateBasis": "bilibili-view-api",
+      "publishedAt": "2026-11-19T01:43:10.000Z",
+      "durationSeconds": 66,
+      "likes": {
+        "count": 440,
+        "observedAt": "2026-12-19T10:54:04.569Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1C9s467EWg",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-claude-work-and-character-portraits.json",
+          "sha256": "c4c2e732497d39ac8cc29d17d0d11820a2416f068202e0301b516f6586219346",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bananaeat-xiaoke-look",
+      "category": "interactive",
+      "publisher": "bananaeat",
+      "url": "https://github.com/bananaeat/xiaoke-look/blob/9ada65a1c378f8696f75acb7b63d9860d6f66a92/README.md",
+      "title": {
+        "zh": "小克 · 日常与四季桌面主题",
+        "en": "Xiaoke · Daily and Seasonal Desktop Looks",
+        "ja": "小克 · 日常と四季のデスクトップテーマ"
+      },
+      "sourceTitle": "xiaoke-look",
+      "summary": {
+        "zh": "Claude Code 桌面端的 13 套小克同人主题。作者提供描摹成背景矢量图前的 13 张绘图原件，以及演示和项目截图。",
+        "en": "Thirteen Xiaoke fan themes for Claude Code Desktop. The creator links 13 illustrations made before vector tracing, a demo and a project screenshot.",
+        "ja": "Claude Code デスクトップ向けの小克ファンテーマ13種。ベクター化前の絵13点、デモ、プロジェクトのスクリーンショットを公開。"
+      },
+      "rights": {
+        "zh": "原设为 ZipZipPipe，主题插画为 bananaeat 的 AI 辅助衍生创作。代码为 MIT，插画、截图和背景绘图另列为非商业用途。",
+        "en": "Original design by ZipZipPipe; AI-assisted theme illustrations by bananaeat. Code uses MIT. Illustrations, screenshots and backdrop drawings have separate noncommercial terms.",
+        "ja": "原案は ZipZipPipe、AI を用いたテーマ用イラストは bananaeat。コードは MIT、イラスト、スクリーンショットと背景画は個別の非商用条件。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-11-19",
+      "publicationDateBasis": "visible-page-date",
+      "relations": [
+        {
+          "role": "creator-gallery",
+          "title": "bananaeat · Illustrations",
+          "url": "https://github.com/bananaeat/xiaoke-look/blob/9ada65a1c378f8696f75acb7b63d9860d6f66a92/illustrations/README.md"
+        },
+        {
+          "role": "artwork-terms",
+          "title": "bananaeat · LICENSE",
+          "url": "https://github.com/bananaeat/xiaoke-look/blob/9ada65a1c378f8696f75acb7b63d9860d6f66a92/LICENSE"
+        },
+        {
+          "role": "credited-original-design",
+          "title": "ZipZipPipe · AI娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "project-demo",
+          "title": "bananaeat · BV1C9s467EWg",
+          "url": "https://www.bilibili.com/video/BV1C9s467EWg/"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "bananaeat · morning",
+          "url": "https://github.com/bananaeat/xiaoke-look/blob/9ada65a1c378f8696f75acb7b63d9860d6f66a92/illustrations/morning.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "bananaeat · afternoon",
+          "url": "https://github.com/bananaeat/xiaoke-look/blob/9ada65a1c378f8696f75acb7b63d9860d6f66a92/illustrations/afternoon.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "bananaeat · cafe",
+          "url": "https://github.com/bananaeat/xiaoke-look/blob/9ada65a1c378f8696f75acb7b63d9860d6f66a92/illustrations/cafe.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "bananaeat · rain",
+          "url": "https://github.com/bananaeat/xiaoke-look/blob/9ada65a1c378f8696f75acb7b63d9860d6f66a92/illustrations/rain.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "bananaeat · dusk",
+          "url": "https://github.com/bananaeat/xiaoke-look/blob/9ada65a1c378f8696f75acb7b63d9860d6f66a92/illustrations/dusk.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "bananaeat · night",
+          "url": "https://github.com/bananaeat/xiaoke-look/blob/9ada65a1c378f8696f75acb7b63d9860d6f66a92/illustrations/night.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "bananaeat · code",
+          "url": "https://github.com/bananaeat/xiaoke-look/blob/9ada65a1c378f8696f75acb7b63d9860d6f66a92/illustrations/code.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "bananaeat · detective",
+          "url": "https://github.com/bananaeat/xiaoke-look/blob/9ada65a1c378f8696f75acb7b63d9860d6f66a92/illustrations/detective.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "bananaeat · spring",
+          "url": "https://github.com/bananaeat/xiaoke-look/blob/9ada65a1c378f8696f75acb7b63d9860d6f66a92/illustrations/spring.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "bananaeat · festival",
+          "url": "https://github.com/bananaeat/xiaoke-look/blob/9ada65a1c378f8696f75acb7b63d9860d6f66a92/illustrations/festival.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "bananaeat · autumn",
+          "url": "https://github.com/bananaeat/xiaoke-look/blob/9ada65a1c378f8696f75acb7b63d9860d6f66a92/illustrations/autumn.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "bananaeat · snow",
+          "url": "https://github.com/bananaeat/xiaoke-look/blob/9ada65a1c378f8696f75acb7b63d9860d6f66a92/illustrations/snow.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "bananaeat · holiday",
+          "url": "https://github.com/bananaeat/xiaoke-look/blob/9ada65a1c378f8696f75acb7b63d9860d6f66a92/illustrations/holiday.png"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-19/bananaeat-xiaoke-look-pinned-illustrations.json",
+        "sha256": "d06a27ada47fa73c69281837ce1c6413c205c155a1a9112e98a0a87b57e9f3bc",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T10:56:45.028Z",
+        "httpStatus": 200,
+        "scope": "The fourteen linked image files and the README, software license and illustrations roster were matched to the pinned Git blobs and SHA-256. The documentation distinguishes the vector app backgrounds from the thirteen before-tracing originals and separates the artwork terms from software."
+      }
     }
   ],
   "interactiveStarEvidence": {

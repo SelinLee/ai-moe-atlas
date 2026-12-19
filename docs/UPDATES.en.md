@@ -36,6 +36,8 @@ SelinLee used AI to make turnarounds, character sheets, doodle avatars and emote
 
 ### 🎨 Character atlas
 
+Reviewed twenty original chibi and avatar files across five candidate families: Nemotron, MAI, MiniCPM, Kling and ACE Music. Each entry preserves the pinned source, visible mark and SHA-256. The character pages link to the artist’s originals. [Family coverage](https://selinlee.github.io/ai-moe-atlas/en/models/) · [File review](../content/research/2026-12-19/fuh-five-family-chibi-avatar-brand-recheck.json)
+
 Added the ghost mascot identified on Kiro’s official site. Verified its 117 × 173 PNG and eight pinned vector poses from Kiro Crew. The official mascot and ZipZipPipe’s fan design have separate source links. Standalone display and redistribution terms for the mascot are still unconfirmed. [Kiro’s ghost mascot](https://selinlee.github.io/ai-moe-atlas/en/characters/kiro-official-ghost/) · [Source and artwork hashes](../content/research/2026-12-19/kiro-official-ghost-artwork.json)
 
 Verified two 2500 × 2500 illustrations of Mona and Copilot in GitHub’s 2023 Design Conference recap. The character page links to the relevant section. Also compared ZipZipPipe’s two Pixiv galleries. The first states attribution and non-commercial conditions. The second contains the source art for ComfyUI, OpenCode and Kiro. [Historical Copilot illustrations](https://selinlee.github.io/ai-moe-atlas/en/characters/github-copilot-retired-mascot/) · [Pixiv terms review](../content/research/2026-12-19/zipzippipe-pixiv-gallery-permission-scope.json)
@@ -472,6 +474,8 @@ Six Gemini side stories by 萤火之森QWQ have been verified, including the cre
 
 ### 🎬 Animation & fan videos
 
+Added four fan works and demos with original Bilibili covers and cumulative likes. The Sea Through Claude’s Eyes had 1,326 likes, the Claude FUMO animation 552, the Xiaoke desktop demo 440 and the twelve-portrait showcase 35. [Like snapshot](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-claude-work-and-character-portraits.json) · [Full ranking](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation)
+
 Verified the authors, covers, publication times and cumulative likes for three desktop pet demos featuring Kimi-chan, GLORIA and Zili. Each entry links its project source. [Desktop pet demo](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1g3sy63exr) · [Cumulative like observations](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-desktop-pet-demos.json)
 
 Added 14 Bilibili fan shorts and animations with official cumulative likes, Beijing observation times and original cover links. All seven uploads in 芝麻凛故事馆’s Blue Big Fish playlist are now indexed, including the episode-four teaser. Each entry links adjacent uploads, and episode six links the source novel, Les Misérables. The full ranking now has 2,895 entries. [Start with episode one](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1kksf66edv) · [Episode six and its source](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv11ccqz1eab) · [Like snapshot](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-blue-big-fish-series-and-shorts.json)
@@ -649,6 +653,8 @@ Two serials expanded · [冬冰 · AI Relay Station Apartment (23 episodes)](htt
 <a id="desktop-pets"></a>
 
 ### 🐾 Pets & interactive projects
+
+Added bananaeat’s Xiaoke theme with thirteen illustrations from before vector tracing, the creator’s screenshot and the Bilibili demo. The project lists MIT for the code and separate noncommercial terms for the illustrations, screenshots and backdrop drawings. [Xiaoke Daily and Seasonal Desktop Looks](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#bananaeat-xiaoke-look)
 
 Added three previews with file-specific terms: StevenYang37’s seated Gemini Cat Girl, Hagemi’s idle pose, and deanzhang2026-max’s Claude Girl screenshot. The Hagemi idle file matches the pinned CrossPet original byte for byte. The previews preserve the full images and creator credits. [Gemini Cat Girl theme](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#steven-dsh-gemini-cat-theme) · [Hagemi](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#hagemi-pet-agy) · [Claude Girl desktop pet](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#deanzhang-claude-2-5d-desktop-pet)
 
@@ -875,6 +881,8 @@ The LFS hashes for all 106 Whale Girl animations in the pinned seven-character p
 <a id="sources"></a>
 
 ### 📚 Creator works & sources
+
+Added 甶丶’s five-variant Claude lineup with ZipZipPipe credited for the original design. The current revision contains five portraits and a lineup for Haiku, Sonnet, Opus, Fable and Mythos. The six archived files match the pre-update Git records. The catalog previews the current lineup and the character page links the pinned source. [Claude lineup](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-claude-five-forms-comparison) · [Originals and archive](../content/research/2026-12-19/fuh-claude-five-forms-comparison.json)
 
 Linked the original YouTube releases of 240 Million Offerings and FOUR SIGNS IGNITE from the creator’s production diary. Both movies link their public covers, the existing character guide and the worldbuilding comic. [240 Million Offerings](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#links-lt-240-million-offerings-original-mv) · [FOUR SIGNS IGNITE](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#links-lt-four-signs-ignite-original-mv) · [Production diary](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#links-lt-axis-four-mv-production-comic)
 

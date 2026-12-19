@@ -1,0 +1,64 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "contextUrl": "https://www.bilibili.com/zh-Hans",
+  "contextHttpStatus": 200,
+  "capturedAt": "2026-12-19T10:54:04.641Z",
+  "metric": "total-likes",
+  "source": "bilibili-view-api",
+  "field": "data.stat.like",
+  "scope": "selected-catalog-and-candidates",
+  "videos": [
+    {
+      "bvid": "BV11Lho67EZW",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV11Lho67EZW",
+      "observedAt": "2026-12-19T10:54:03.068Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "用opus5.5 做的 Claude娘 fumo 动画",
+      "publisher": "识知不失智",
+      "publisherId": 6348099,
+      "pubdate": 1790431301,
+      "publicationDate": "2026-09-26",
+      "likes": 552
+    },
+    {
+      "bvid": "BV1X6ak6oEBW",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1X6ak6oEBW",
+      "observedAt": "2026-12-19T10:54:03.075Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "【Opus5.5 MV】Claude眼中的海",
+      "publisher": "Atraks1FallenEXO",
+      "publisherId": 54168583,
+      "pubdate": 1790876413,
+      "publicationDate": "2026-10-02",
+      "likes": 1326
+    },
+    {
+      "bvid": "BV1vPx86GE56",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vPx86GE56",
+      "observedAt": "2026-12-19T10:54:04.639Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "AI娘论破【12人12种立绘】",
+      "publisher": "画外之音-旁白",
+      "publisherId": 1850202243,
+      "pubdate": 1793566414,
+      "publicationDate": "2026-11-02",
+      "likes": 35
+    },
+    {
+      "bvid": "BV1C9s467EWg",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1C9s467EWg",
+      "observedAt": "2026-12-19T10:54:04.569Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "把小克（Claude娘）装进 Claude Code 桌面端：13 套日常与四季外观 mod",
+      "publisher": "bananaeat",
+      "publisherId": 1757619,
+      "pubdate": 1795052590,
+      "publicationDate": "2026-11-19",
+      "likes": 440
+    }
+  ]
+}

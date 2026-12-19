@@ -1,0 +1,32 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV11Lho67EZW/",
+  "bvid": "BV11Lho67EZW",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV11Lho67EZW",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-19T10:55:49.589Z",
+  "sourceSha256": "48fc84c7a74c79780eca0045cc060e1afd3981f62daf01b320519ab2a0ef14e0",
+  "metadata": {
+    "bvid": "BV11Lho67EZW",
+    "title": "用opus5.5 做的 Claude娘 fumo 动画",
+    "owner": {
+      "mid": 6348099,
+      "name": "识知不失智"
+    },
+    "pubdate": 1790431301,
+    "duration": 61
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/1fd7b32297e2327ffa2e96d3500328e2b580f1ce.jpg",
+    "httpStatus": 200,
+    "sha256": "3340bedb653ddbeceea13b612fea5a776f8ac7249067402a9af27a5e78f187f6",
+    "bytes": 314127,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "observedAt": "2026-12-19T10:55:49.589Z"
+  },
+  "descriptionSha256": "379bcec8f2faebdec5cd9dbab799e84ba8ecdc54a975a69f404491a233517963",
+  "scope": "The public Bilibili view response verifies uploader, publication and the platform cover. Credits and content notes follow the original description. Artwork is linked to the first-party source."
+}

@@ -1,0 +1,32 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1X6ak6oEBW/",
+  "bvid": "BV1X6ak6oEBW",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1X6ak6oEBW",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-19T10:55:49.590Z",
+  "sourceSha256": "ee36261460bee741b2904651f4c33500f0d8eeb8680d87e4120761c1e78712b4",
+  "metadata": {
+    "bvid": "BV1X6ak6oEBW",
+    "title": "【Opus5.5 MV】Claude眼中的海",
+    "owner": {
+      "mid": 54168583,
+      "name": "Atraks1FallenEXO"
+    },
+    "pubdate": 1790876413,
+    "duration": 223
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/6a6a53b2d1fb6c556395a7f806693a865f55bd2e.jpg",
+    "httpStatus": 200,
+    "sha256": "fa4c9f780804e8a526381517f752a1b770e7fbbd2c727c409e4686fde6830a5a",
+    "bytes": 548075,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "observedAt": "2026-12-19T10:55:49.590Z"
+  },
+  "descriptionSha256": "99c176b3bf490aed4117a7d90324325281aa1ec6e11813b849183be714875839",
+  "scope": "The public Bilibili view response verifies uploader, publication and the platform cover. Credits and content notes follow the original description. Artwork is linked to the first-party source."
+}

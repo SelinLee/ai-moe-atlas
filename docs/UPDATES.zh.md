@@ -36,6 +36,8 @@ SelinLee 基于社区已有角色形象，用 AI 制作三视图、参考图、�
 
 ### 🎨 角色图鉴
 
+核对甶丶发布的 20 张 Q 版与头像，覆盖 Nemotron、MAI、MiniCPM、可灵和 ACE Music 五个候选家族。逐张保存固定版、标识位置和 SHA-256，页面继续提供作者原图入口。 [家族覆盖表](https://selinlee.github.io/ai-moe-atlas/zh/models/) · [逐件复核](../content/research/2026-12-19/fuh-five-family-chibi-avatar-brand-recheck.json)
+
 收录 Kiro 官网标注的幽灵吉祥物，核对 117 × 173 PNG 与 Kiro Crew 固定版的 8 张矢量姿势。官方形象和 ZipZipPipe 社区拟人各有出处。吉祥物图件的独立展示与再分发条件待核。 [Kiro 官方幽灵](https://selinlee.github.io/ai-moe-atlas/zh/characters/kiro-official-ghost/) · [来源与图件哈希](../content/research/2026-12-19/kiro-official-ghost-artwork.json)
 
 复核 GitHub 2023 年设计大会文章中 Mona 与 Copilot 同框的两张 2500 × 2500 插画，角色页直达文章对应章节。另对照 ZipZipPipe 两本 Pixiv 原集，《AI娘化》载有署名、非商用条件，ComfyUI、OpenCode 和 Kiro 的《一些更新》提供作者原图出处。 [Copilot 历史插画](https://selinlee.github.io/ai-moe-atlas/zh/characters/github-copilot-retired-mascot/) · [Pixiv 条件核对](../content/research/2026-12-19/zipzippipe-pixiv-gallery-permission-scope.json)
@@ -472,6 +474,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 
 ### 🎬 动画与视频二创
 
+补录四支二创及演示，复核 B 站累计点赞与原投稿封面。Claude《眼中的海》观测为 1,326 赞，Claude 娘 FUMO 动画 552 赞，小克桌面主题演示 440 赞，《AI 娘论破》立绘展示 35 赞。 [点赞快照](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-claude-work-and-character-portraits.json) · [完整榜单](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation)
+
 为 Kimi 酱、GLORIA 和紫璃三支桌宠演示核对发布者、原投稿封面、时间与累计点赞，并关联项目出处。 [桌宠演示](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1g3sy63exr) · [累计点赞快照](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-desktop-pet-demos.json)
 
 新增 14 条 B 站二创及短片，逐条保存官方累计点赞、北京时间与原投稿封面出处。芝麻凛故事馆《蓝色大肥鱼｜老林家的故事》收录官方合集的 7 条投稿，含第 4 集预告。各集可打开相邻投稿，第 6 集另附作者提到的《悲惨世界》原作。完整榜单现有 2,895 条。 [从第一集看起](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1kksf66edv) · [第六集与原作](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv11ccqz1eab) · [本批点赞快照](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-blue-big-fish-series-and-shorts.json)
@@ -649,6 +653,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 <a id="desktop-pets"></a>
 
 ### 🐾 桌宠与交互项目
+
+收录 bananaeat 的「小克」桌面主题。补齐 13 张描摹前插画、作者项目截图和 B 站演示入口。项目许可注明代码为 MIT，插画、截图和背景图按非商业条件共享。 [小克日常与四季桌面主题](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#bananaeat-xiaoke-look)
 
 目录新增三张有逐件许可的预览，分别为 StevenYang37 的 Gemini 猫娘坐姿、Hagemi 的待机立绘及 deanzhang2026-max 的 Claude 娘桌宠截图。Hagemi 待机原件与 CrossPet 固定版逐字节一致。预览保留全图和原作者署名。 [Gemini 猫娘主题](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#steven-dsh-gemini-cat-theme) · [Hagemi](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#hagemi-pet-agy) · [Claude 娘桌宠](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#deanzhang-claude-2-5d-desktop-pet)
 
@@ -875,6 +881,8 @@ Hermes 桌宠插件、macOS 精灵帧版等新增项目附固定版说明。
 <a id="sources"></a>
 
 ### 📚 作者作品与出处
+
+新增甶丶的 Claude 五档立绘对照，保留 ZipZipPipe 原设及衍生绘制署名。新版有 Haiku、Sonnet、Opus、Fable、Mythos 五张立绘和一张对照图。旧版六张文件与改版前 Git 记录一致。目录展示新版对照，角色页可以打开作者固定版。 [五档对照](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-claude-five-forms-comparison) · [原图和归档记录](../content/research/2026-12-19/fuh-claude-five-forms-comparison.json)
 
 从りんくす的制作日志补齐《2 亿 4 千万的供物》与《FOUR SIGNS IGNITE》的 YouTube 原版 MV。两条都有官方发布封面，可回到已有的角色设定与世界观四格。 [2 亿 4 千万的供物](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#links-lt-240-million-offerings-original-mv) · [FOUR SIGNS IGNITE](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#links-lt-four-signs-ignite-original-mv) · [制作笔记](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#links-lt-axis-four-mv-production-comic)
 
