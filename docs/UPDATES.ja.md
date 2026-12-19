@@ -36,6 +36,8 @@ SelinLee がコミュニティのキャラクターを基に、AI で三面図�
 
 ### 🎨 キャラクター図鑑
 
+甶丶による ACE Music 娘を収録しました。幻想版の指揮者と科技版の音楽プロデューサーの二形態です。立ち絵6点、三面図2点、補足設定、ちびキャラ、アイコンの計13点を作者の固定版と SHA-256 で確認しました。美術素材は作者表記で CC BY-NC-SA 4.0。原画へリンクし、ac/e の製品バッジの利用条件は別途確認しています。 [ACE Music 娘](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-ace-music/) · [作者の作品集の出典](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-ace-music-character-design)
+
 甶丶の混元、蚂蚁百灵、雲知声、Gemma、StepFun、LongCat に作者の原画リンクを追加しました。各13点を幻想版・科技版・補足設定に分け、計78点の固定版、原寸、SHA-256 を確認しました。 [混元](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-hunyuan-dual-forms/) · [蚂蚁百灵](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-ant-ling-dual-forms/) · [雲知声](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-unisound-dual-forms/) · [Gemma](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-gemma-dual-forms/) · [StepFun](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-stepfun-dual-forms/) · [LongCat](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-longcat/)
 
 Llama 素材集に ZipZipPipe の「AI娘化」15枚目を追加しました。3072 × 5504 の JPEG 原本は、LangCore のポケットに手を入れた姿のリグが使う立ち絵と一致します。2枚とも作者名と非商用条件を保持し、最初の作品集17枚すべての原本を個別に照合・保存しました。 [Llama キャラクターページ](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-llama/) · [ポケットに手を入れた姿のリグ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs&type=langcore#langcore-ai-llama-cozy) · [原本と作者の声明](../content/research/2026-12-19/zipzippipe-llama-hoodie-portrait.json)
@@ -201,6 +203,8 @@ AnimaVN の DeepSeek、Claude、Gemini、GPT、千問のキャラクターカー
 <a id="songs"></a>
 
 ### 🎵 楽曲
+
+「初次见面，好久不见」「小恶魔鲸鱼娘之夜」「未来寄来一封信」の制作クレジットを再確認しました。最初の作品は ACE-Step 1.5、残る2作は ACE-Step と記載。各項目に対応する公式資料のリンクと累計いいねの最新観測を追加しました。ACE Music V1 Flash は公式資料に基づきコードとモデル重みの条件を記録しました。 [MV 3件のいいね観測](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-ace-step-music-credits.json) · [ACE-Step 公式資料](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#ace-step-official-models) · [ACE Music V1 Flash](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#ace-music-v1-flash-official)
 
 原曲341件のうち、340件で公式リリースまたは作者のカバー出典を確認しました。「Glass and Slow」は Bilibili の照会先で引き続き閲覧不可と表示されます。鲸歌の署名、元投稿、最後に取得できた累計いいね数を保持しています。 [Glass and Slow の出典確認](../content/research/2026-12-19/glass-and-slow-cover-source-check.json)
 

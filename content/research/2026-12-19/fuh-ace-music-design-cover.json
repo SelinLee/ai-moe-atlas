@@ -1,0 +1,54 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "fuh-ace-music-character-design",
+      "publication": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8b07252bc796c216afcd25dfaec5fcfa6e7efb08/%E8%A7%92%E8%89%B2/acemusic/%E8%AE%BE%E5%AE%9A.md",
+      "publisher": "甶丶",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-19/fuh-ace-music-pinned-gallery.json",
+        "sha256": "a061f72ade2542144fc87a4b036f723eb77086d6539ecdae17589ba9f92f49d0",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "path": "角色/acemusic/设定.md",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8b07252bc796c216afcd25dfaec5fcfa6e7efb08/%E8%A7%92%E8%89%B2/acemusic/%E8%AE%BE%E5%AE%9A.md",
+        "rawUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/8b07252bc796c216afcd25dfaec5fcfa6e7efb08/%E8%A7%92%E8%89%B2/acemusic/%E8%AE%BE%E5%AE%9A.md",
+        "gitBlobSha": "e4dcbf9ac56ed7d9e4e18ff0b799919c473c0a1f",
+        "sourceSha256": "d21915ec4ce1f9c54888098810c2c83f36cf864f55acf9e4a5649d6da6f073d2",
+        "observedAt": "2026-12-19T09:04:48.924Z",
+        "httpStatus": 200,
+        "commit": "8b07252bc796c216afcd25dfaec5fcfa6e7efb08",
+        "bytes": 8607,
+        "accessedAt": "2026-12-19T09:04:48.924Z"
+      },
+      "image": {
+        "path": "角色/acemusic/03_补充设定/ace 补充设定.png",
+        "gitBlobSha": "32da2ffad6fd807b76f257f334e029d4667964b9",
+        "bytes": 2199696,
+        "commit": "8b07252bc796c216afcd25dfaec5fcfa6e7efb08",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8b07252bc796c216afcd25dfaec5fcfa6e7efb08/%E8%A7%92%E8%89%B2/acemusic/03_%E8%A1%A5%E5%85%85%E8%AE%BE%E5%AE%9A/ace%20%E8%A1%A5%E5%85%85%E8%AE%BE%E5%AE%9A.png",
+        "rawUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/8b07252bc796c216afcd25dfaec5fcfa6e7efb08/%E8%A7%92%E8%89%B2/acemusic/03_%E8%A1%A5%E5%85%85%E8%AE%BE%E5%AE%9A/ace%20%E8%A1%A5%E5%85%85%E8%AE%BE%E5%AE%9A.png",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-19T09:05:51.867Z",
+        "sourceSha256": "68718f8b348b4040fd2eb261b2bbdc7b1c2a8cd9771c4c977f8d4117af03db07",
+        "width": 3000,
+        "height": 2050,
+        "format": "png"
+      },
+      "artworkRoster": {
+        "line": 60,
+        "text": "| 补充设定（1 张） | `ace 补充设定.png` | `3000×2050` 品牌基因设定卡＋色盘＋双 Q/头像＋6 档 1:1 等头校准总览 |"
+      },
+      "artistEvidence": {
+        "line": 5,
+        "text": "- **角色设计 / 出品**：**@甶丶**（fú，pixiv `72492206`）"
+      },
+      "rightsEvidence": {
+        "line": 6,
+        "text": "- **授权协议**：CC BY-NC-SA 4.0（非官方同人拟人设计，所有角色均为成年虚构角色）"
+      }
+    }
+  ]
+}

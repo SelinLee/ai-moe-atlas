@@ -36,6 +36,8 @@ SelinLee used AI to make turnarounds, character sheets, doodle avatars and emote
 
 ### 🎨 Character atlas
 
+Added 甶丶’s ACE Music Girl, with fantasy conductor and technology-themed producer designs. All 13 originals were verified against the creator’s pinned revision and SHA-256, including six portraits, two turnarounds, design notes, chibis and avatars. The creator lists CC BY-NC-SA 4.0 for the artwork. The gallery links the originals, and the ac/e product badge has separate terms. [ACE Music Girl](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-ace-music/) · [Creator gallery record](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-ace-music-character-design)
+
 Added complete original-art links for six of 甶丶’s designs: Tencent Hunyuan, Ant Ling, Unisound, Gemma, StepFun and LongCat. Each gallery links 13 originals by fantasy, technology and design notes. All 78 files were checked against a pinned revision for native dimensions and SHA-256. [Tencent Hunyuan](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-hunyuan-dual-forms/) · [Ant Ling](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-ant-ling-dual-forms/) · [Unisound](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-unisound-dual-forms/) · [Gemma](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-gemma-dual-forms/) · [StepFun](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-stepfun-dual-forms/) · [LongCat](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-longcat/)
 
 The Llama pack now includes image 15 of ZipZipPipe’s AI Girls gallery, the 3072 × 5504 JPEG used by the LangCore hoodie-pocket rig. Both originals retain the creator’s credit and noncommercial terms. All 17 originals from the first gallery are now archived with per-image verification. [Llama character page](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-llama/) · [Hoodie-pocket rig](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs&type=langcore#langcore-ai-llama-cozy) · [Original and creator statement](../content/research/2026-12-19/zipzippipe-llama-hoodie-portrait.json)
@@ -201,6 +203,8 @@ Compare how different authors write a character’s voice and reactions. Both ZC
 <a id="songs"></a>
 
 ### 🎵 Songs
+
+Rechecked the production credits for Nice to Meet You, Long Time No See, Little Devil Whale Girl’s Night, and A Letter from the Future. The first names ACE-Step 1.5, and the other two name ACE-Step. Each entry now links the corresponding official documentation and has a refreshed cumulative-like timestamp. The official ACE Music V1 Flash documentation records separate terms for repository code and model weights. [Like snapshot for the three MVs](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-ace-step-music-credits.json) · [ACE-Step documentation](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#ace-step-official-models) · [ACE Music V1 Flash](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#ace-music-v1-flash-official)
 
 Checked 341 original song entries. Of these, 340 have a documented release or creator cover source. The Bilibili endpoint still reports Glass and Slow as unavailable, so the entry retains 鲸歌’s credit, the original upload and the last successful like observation. [Glass and Slow source review](../content/research/2026-12-19/glass-and-slow-cover-source-check.json)
 

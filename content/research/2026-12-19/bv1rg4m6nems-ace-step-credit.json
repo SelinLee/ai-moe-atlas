@@ -1,0 +1,50 @@
+{
+  "url": "https://www.bilibili.com/video/BV1RG4M6nEmS/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1RG4M6nEmS",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-19T09:13:34.585Z",
+  "scope": "The official Bilibili response matched the original upload and cover metadata. The uploader’s music-tool credit and dated cumulative likes were rechecked.",
+  "metadata": {
+    "bvid": "BV1RG4M6nEmS",
+    "title": "【AI儿歌】咕咕嘎嘎×大肥鱼《未来寄来一封信》双声部萌系童声MV🐧🐳",
+    "owner": {
+      "name": "咕嘎的一天",
+      "mid": 3747566795622447
+    },
+    "pubdate": 1793684827,
+    "duration": 101
+  },
+  "descriptionSha256": "e081eed968dbc0668bc1035e6a51fd2da7a85ee8e001a294390986af95a82501",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "咕嘎的一天",
+      "url": "https://space.bilibili.com/3747566795622447"
+    }
+  ],
+  "method": "isolated-headless-google-chrome",
+  "sourceSha256": "c398cf7a00c6ec19c0b3be8e38411a26ff2f622a9a77aa63f98c6ae37f158c2a",
+  "toolCredits": [
+    {
+      "line": 6,
+      "text": "作词作曲｜ACE-Step"
+    }
+  ],
+  "toolSource": {
+    "path": "README.md",
+    "commit": "2571b814cadfee592e10db0daa14a629148981e9",
+    "url": "https://github.com/ACE-Music/ACE-Step/blob/2571b814cadfee592e10db0daa14a629148981e9/README.md",
+    "rawUrl": "https://raw.githubusercontent.com/ACE-Music/ACE-Step/2571b814cadfee592e10db0daa14a629148981e9/README.md",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T09:15:14.392Z",
+    "bytes": 19092,
+    "gitBlobSha": "ac1ce83f9ccd73137f4182ce9b0e4608a1909523",
+    "sourceSha256": "80f98662203cc302d19d68d53fab5d880a2dca38fa45a6b2fdad10b8971e9c55"
+  },
+  "previousEvidence": {
+    "path": "content/research/2026-11-29/bv1rg4m6nems.json",
+    "sha256": "9b2858603be4e6da8c3bdd0d8f3ca022e051e10458472aaaf2ee89842e76f469",
+    "kind": "browser-metadata-extract"
+  }
+}

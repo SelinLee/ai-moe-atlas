@@ -11653,5 +11653,75 @@
       "en": "甶丶 lists CC BY-NC-SA 4.0 for the artwork. The design notes identify the Kuaishou camera clip and Kling winged ring as product marks. The atlas links to the author’s pinned files.",
       "ja": "甶丶は画像に CC BY-NC-SA 4.0 を明記。設定には快手のカメラ型髪飾りと Kling の翼付きリングが製品マークとして記載されています。作者の固定版ファイルへリンクします。"
     }
+  },
+  {
+    "id": "fuh-ace-music",
+    "entity": "ace-music",
+    "kind": "reference",
+    "style": "anime",
+    "official": false,
+    "name": {
+      "zh": "ACE Music 娘 · 甶丶",
+      "en": "ACE Music Girl · 甶丶",
+      "ja": "ACE Music 娘 · 甶丶"
+    },
+    "description": {
+      "zh": "甶丶创作的 ACE Music 社区拟人，分为奇幻指挥和科技音乐制作人两版。",
+      "en": "甶丶’s fan personification of ACE Music, with a fantasy conductor and a technology-themed producer.",
+      "ja": "甶丶による ACE Music のファン擬人化。幻想版の指揮者と科技版の音楽プロデューサーの二形態です。"
+    },
+    "story": {
+      "zh": "甶丶为 ACE Music 设计奇幻指挥和科技制作人。作者固定版有六张立绘、两张三视图、设定、Q 版和头像，共 13 张。",
+      "en": "甶丶’s ACE Music designs depict a fantasy conductor and a technology-themed producer. The pinned set contains six portraits, two turnarounds, design notes, chibis and avatars, for 13 originals.",
+      "ja": "甶丶による ACE Music の幻想版指揮者と科技版の音楽プロデューサー。固定版には立ち絵6点、三面図2点、設定画、ちびキャラ、アイコンの計13点があります。"
+    },
+    "features": {
+      "zh": "钢琴键纹样、蓝金双声道配色，奇幻版持指挥棒，科技版使用合成器。设定说明胸前别有 ac/e 徽章。",
+      "en": "Piano-key patterns and blue-and-gold stereo colors. The fantasy form carries a conductor’s baton and the technology form uses a synthesizer. The design notes identify an ac/e badge.",
+      "ja": "鍵盤の模様と青・金のステレオ配色。幻想版は指揮棒、科技版はシンセサイザーを使います。設定には胸元の ac/e バッジが記載されています。"
+    },
+    "author": "甶丶",
+    "authorUrl": "https://www.pixiv.net/users/72492206",
+    "source": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8b07252bc796c216afcd25dfaec5fcfa6e7efb08/%E8%A7%92%E8%89%B2/acemusic/%E8%AE%BE%E5%AE%9A.md",
+    "sourceTitle": "ACE Music 娘角色设定",
+    "originalPublication": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8b07252bc796c216afcd25dfaec5fcfa6e7efb08/%E8%A7%92%E8%89%B2/acemusic/%E8%AE%BE%E5%AE%9A.md",
+    "sourceStatus": "creator-published",
+    "attribution": [
+      {
+        "name": "甶丶",
+        "url": "https://www.pixiv.net/users/72492206",
+        "role": "original-character",
+        "publication": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8b07252bc796c216afcd25dfaec5fcfa6e7efb08/%E8%A7%92%E8%89%B2/acemusic/%E8%AE%BE%E5%AE%9A.md"
+      }
+    ],
+    "method": "upstream-ai-assisted",
+    "license": "source-only",
+    "licenseUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8b07252bc796c216afcd25dfaec5fcfa6e7efb08/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md",
+    "downloadable": false,
+    "bg": "#fff2de",
+    "color": "#4b4c91",
+    "verifiedAt": "2026-12-19",
+    "origin": "web-collected",
+    "preview": null,
+    "assets": [],
+    "provenanceNote": {
+      "zh": "署名甶丶。作者对美术声明 CC BY-NC-SA 4.0。设定标有 ac/e 产品徽章，品牌标识的使用条件另计。图鉴链接作者固定版原图。",
+      "en": "Credit 甶丶. The creator lists CC BY-NC-SA 4.0 for the artwork. The design identifies an ac/e product badge with separate terms. The atlas links the creator’s pinned files.",
+      "ja": "作者は甶丶。美術素材に CC BY-NC-SA 4.0 を明記。設定に登場する ac/e の製品バッジには別途利用条件が適用されます。作者の固定版原画へリンクします。"
+    },
+    "observations": [
+      {
+        "title": "ACE Music · Official product",
+        "url": "https://acemusic.ai/",
+        "publisher": "ACE Music",
+        "reviewedAt": "2026-12-19"
+      },
+      {
+        "title": "ACE Music · V1 Flash",
+        "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/9ceb015365da1b90dbeaab9e64f8e75ca6db1e83/README.md",
+        "publisher": "ACE Music",
+        "reviewedAt": "2026-12-19"
+      }
+    ]
   }
 ]

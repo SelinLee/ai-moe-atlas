@@ -1,0 +1,50 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/9ceb015365da1b90dbeaab9e64f8e75ca6db1e83/README.md",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T09:15:02.761Z",
+  "publisher": "ACE Music",
+  "repository": "ACE-Music/ACE-Music-V1-Flash",
+  "homepage": "https://acemusic.ai",
+  "revision": "9ceb015365da1b90dbeaab9e64f8e75ca6db1e83",
+  "repositoryTerms": "Apache-2.0",
+  "pinnedDocument": {
+    "path": "README.md",
+    "commit": "9ceb015365da1b90dbeaab9e64f8e75ca6db1e83",
+    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/9ceb015365da1b90dbeaab9e64f8e75ca6db1e83/README.md",
+    "rawUrl": "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/9ceb015365da1b90dbeaab9e64f8e75ca6db1e83/README.md",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T09:15:02.761Z",
+    "bytes": 15952,
+    "gitBlobSha": "6e7bb0742188f4c7a6de0340d8d9938128349f14",
+    "sourceSha256": "7cab03d055b84dae6ac7fb05d37b3a921284d0111c8b895fc29c7ab4f268ceff"
+  },
+  "licenseDocument": {
+    "path": "LICENSE",
+    "commit": "9ceb015365da1b90dbeaab9e64f8e75ca6db1e83",
+    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/9ceb015365da1b90dbeaab9e64f8e75ca6db1e83/LICENSE",
+    "rawUrl": "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/9ceb015365da1b90dbeaab9e64f8e75ca6db1e83/LICENSE",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T09:15:02.258Z",
+    "bytes": 11358,
+    "gitBlobSha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+    "sourceSha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  "tree": {
+    "url": "https://api.github.com/repos/ACE-Music/ACE-Music-V1-Flash/git/trees/6eaa41e2f801ee50dd0b3746d367808272296a02",
+    "sha256": "5b0b360a08128f8c7ea8cc337afad073ad9be7d65dce8c28c14ba0b95009af74"
+  },
+  "modelTerms": {
+    "method": "isolated-headless-google-chrome",
+    "product": "ACE-Music/ACE-Music-V1-Flash",
+    "api": "https://huggingface.co/api/models/ACE-Music/ACE-Music-V1-Flash",
+    "commit": "24af681c6be59f85cca8213a898de2e0b854ea04",
+    "publication": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash/blob/24af681c6be59f85cca8213a898de2e0b854ea04/LICENSE",
+    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash/raw/24af681c6be59f85cca8213a898de2e0b854ea04/LICENSE",
+    "httpStatus": 200,
+    "label": "ACE Music V1 Flash Community License Agreement",
+    "observedAt": "2026-12-19T09:15:42.841Z",
+    "sha256": "a1a67b8bb86ac2b13a203a5029acf119c79b72f6e7c8715d848d5fe1316a4f16"
+  },
+  "scope": "The official pinned repository and the separate weight license were verified. The publisher identifies Apache-2.0 for repository source code and provides a separate community agreement for Flash model weights."
+}

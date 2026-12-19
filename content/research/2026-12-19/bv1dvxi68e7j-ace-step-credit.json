@@ -1,0 +1,50 @@
+{
+  "url": "https://www.bilibili.com/video/BV1dVxi68E7j/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1dVxi68E7j",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-19T09:13:32.601Z",
+  "scope": "The official Bilibili response matched the original upload and cover metadata. The uploader’s music-tool credit and dated cumulative likes were rechecked.",
+  "metadata": {
+    "bvid": "BV1dVxi68E7j",
+    "title": "【大肥鱼】万圣节原创曲《小恶魔鲸鱼娘之夜》Q版&成熟双形态变装对口型",
+    "owner": {
+      "name": "咕嘎的一天",
+      "mid": 3747566795622447
+    },
+    "pubdate": 1793372744,
+    "duration": 112
+  },
+  "descriptionSha256": "d9620ee5372cf3273bc4d393ebbda7d22983abdf2b6b8f830bba0dd2733bc883",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "咕嘎的一天",
+      "url": "https://space.bilibili.com/3747566795622447"
+    }
+  ],
+  "method": "isolated-headless-google-chrome",
+  "sourceSha256": "958f88097a07b80aaa3211e8777059af1ed85af8d093c5d5c2fa65d3603434d0",
+  "toolCredits": [
+    {
+      "line": 4,
+      "text": "歌曲：AI创作（ACE-Step）"
+    }
+  ],
+  "toolSource": {
+    "path": "README.md",
+    "commit": "2571b814cadfee592e10db0daa14a629148981e9",
+    "url": "https://github.com/ACE-Music/ACE-Step/blob/2571b814cadfee592e10db0daa14a629148981e9/README.md",
+    "rawUrl": "https://raw.githubusercontent.com/ACE-Music/ACE-Step/2571b814cadfee592e10db0daa14a629148981e9/README.md",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T09:15:14.392Z",
+    "bytes": 19092,
+    "gitBlobSha": "ac1ce83f9ccd73137f4182ce9b0e4608a1909523",
+    "sourceSha256": "80f98662203cc302d19d68d53fab5d880a2dca38fa45a6b2fdad10b8971e9c55"
+  },
+  "previousEvidence": {
+    "path": "content/research/2026-11-29/bv1dvxi68e7j.json",
+    "sha256": "108b0409087f470edb357af87c97904fbda9c1b23318c93c121f1aadbd852c72",
+    "kind": "browser-metadata-extract"
+  }
+}

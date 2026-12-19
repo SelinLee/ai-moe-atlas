@@ -36,6 +36,8 @@ SelinLee 基于社区已有角色形象，用 AI 制作三视图、参考图、�
 
 ### 🎨 角色图鉴
 
+收录甶丶的 ACE Music 娘，含奇幻指挥与科技音乐制作人两套造型。六张立绘、两张三视图、补充设定、Q 版与头像共 13 张，均核对作者固定版及 SHA-256。作者声明美术采用 CC BY-NC-SA 4.0，图库从原作者链接打开。服装上的 ac/e 产品徽章另有权利条件。 [ACE Music 娘](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-ace-music/) · [作者图集出处](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-ace-music-character-design)
+
 为甶丶的腾讯混元、蚂蚁百灵、云知声、Gemma、阶跃和 LongCat 补齐作者图集入口。每个角色可按奇幻版、科技版和补充设定查看 13 张原图，共 78 张，逐件核对了固定版本、尺寸和 SHA-256。 [腾讯混元](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-hunyuan-dual-forms/) · [蚂蚁百灵](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-ant-ling-dual-forms/) · [云知声](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-unisound-dual-forms/) · [Gemma](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-gemma-dual-forms/) · [阶跃](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-stepfun-dual-forms/) · [LongCat](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-longcat/)
 
 Llama 素材包补入 ZipZipPipe《AI娘化》第 15 张插兜立绘。3072 × 5504 的原始 JPG 与 LangCore 插兜版使用的立绘一致，角色页和模型目录可查看。两张 Llama 原图均保留作者署名和非商业条件，首辑 17 张现均有逐件核对的原图存档。 [Llama 角色页](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-llama/) · [插兜版绑定](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs&type=langcore#langcore-ai-llama-cozy) · [原图与作者声明](../content/research/2026-12-19/zipzippipe-llama-hoodie-portrait.json)
@@ -201,6 +203,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 <a id="songs"></a>
 
 ### 🎵 歌曲
+
+复核《初次见面，好久不见》《小恶魔鲸鱼娘之夜》和《未来寄来一封信》三支 MV 的制作署名。第一支明确注明 ACE-Step 1.5，另外两支注明 ACE-Step。条目已接入对应官方文档，并更新三条累计点赞的观测时间。另核对 ACE Music V1 Flash 的官方文档、代码许可与独立的模型权重条款。 [三支 MV 的点赞快照](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-ace-step-music-credits.json) · [ACE-Step 官方文档](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#ace-step-official-models) · [ACE Music V1 Flash](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#ace-music-v1-flash-official)
 
 复核歌曲目录的 341 条原曲记录，340 条有可核对的原发行或作者封面出处。《Glass and Slow》的 B 站接口仍返回稿件不可见，保留鲸歌署名、原投稿入口和最后一次有效点赞。 [《Glass and Slow》来源核对](../content/research/2026-12-19/glass-and-slow-cover-source-check.json)
 

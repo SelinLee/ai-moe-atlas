@@ -1,0 +1,51 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "contextUrl": "https://www.bilibili.com/zh-Hans",
+  "contextHttpStatus": 200,
+  "capturedAt": "2026-12-19T09:13:34.585Z",
+  "metric": "total-likes",
+  "source": "bilibili-view-api",
+  "field": "data.stat.like",
+  "scope": "selected-catalog-and-candidates",
+  "videos": [
+    {
+      "bvid": "BV1b5nh6dEkV",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1b5nh6dEkV",
+      "observedAt": "2026-12-19T09:13:30.894Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "她每天都会忘记你，却给你写了满墙的便签｜小克原创曲《初次见面，好久不见》完整MV【AI MV大赛】",
+      "publisher": "愿天降伊卡洛斯",
+      "publisherId": 268663647,
+      "publicationDate": "2026-10-23",
+      "pubdate": 1792754994,
+      "likes": 29
+    },
+    {
+      "bvid": "BV1dVxi68E7j",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1dVxi68E7j",
+      "observedAt": "2026-12-19T09:13:32.601Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "【大肥鱼】万圣节原创曲《小恶魔鲸鱼娘之夜》Q版&成熟双形态变装对口型",
+      "publisher": "咕嘎的一天",
+      "publisherId": 3747566795622447,
+      "publicationDate": "2026-10-30",
+      "pubdate": 1793372744,
+      "likes": 15
+    },
+    {
+      "bvid": "BV1RG4M6nEmS",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1RG4M6nEmS",
+      "observedAt": "2026-12-19T09:13:34.585Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "【AI儿歌】咕咕嘎嘎×大肥鱼《未来寄来一封信》双声部萌系童声MV🐧🐳",
+      "publisher": "咕嘎的一天",
+      "publisherId": 3747566795622447,
+      "publicationDate": "2026-11-03",
+      "pubdate": 1793684827,
+      "likes": 12
+    }
+  ]
+}

@@ -132904,6 +132904,11 @@
           "role": "short-version",
           "title": "同一发布者的短版 · Short version",
           "url": "https://www.bilibili.com/video/BV1Zon86ME4i/"
+        },
+        {
+          "role": "uploader-credited-music-model",
+          "title": "ACE-Step 1.5 · Official documentation",
+          "url": "https://github.com/ACE-Music/ACE-Step-1.5/blob/2e59c9d00d62c86ddb3d3b779203a20663f001f7/README.md"
         }
       ],
       "usage": "source-only",
@@ -132913,8 +132918,8 @@
       "publicationDateBasis": "bilibili-pubdate",
       "publishedAt": "2026-10-23T11:29:54.000Z",
       "evidence": {
-        "path": "content/research/2026-11-29/bv1b5nh6dekv.json",
-        "sha256": "e8b1d2b23eaba462701493dc8519e7b91ff9d7dcb03499953a8378a49553ab54",
+        "path": "content/research/2026-12-19/bv1b5nh6dekv-ace-step-credit.json",
+        "sha256": "0dbe62844771ef76a16ba1c53c75a572f675e042ca8ebd876f3076a52e3fb608",
         "kind": "browser-metadata-extract"
       },
       "rights": {
@@ -132930,18 +132935,18 @@
       "verification": {
         "result": "metadata-verified",
         "method": "bilibili-view-api-via-isolated-headless-google-chrome",
-        "attemptedAt": "2026-11-29T14:40:21.219Z",
+        "attemptedAt": "2026-12-19T09:13:30.894Z",
         "httpStatus": 200,
-        "scope": "Bilibili official metadata verifies the upload, publisher and cumulative likes. Work and character credits are as declared in the upload description."
+        "scope": "The official Bilibili response matched the original upload and cover metadata. The uploader’s music-tool credit and dated cumulative likes were rechecked."
       },
       "likes": {
         "count": 29,
-        "observedAt": "2026-12-11T05:22:15.343Z",
+        "observedAt": "2026-12-19T09:13:30.894Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1b5nh6dEkV",
         "evidence": {
-          "path": "content/research/2026-12-11/bilibili-cumulative-likes-ranks-1751-2389.json",
-          "kind": "browser-metadata-extract",
-          "sha256": "ffe8c9e040854fd952555109227f577d4292deeb9b32337a57c2d0c5c4820b94"
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-ace-step-music-credits.json",
+          "sha256": "3209c44e21a31d797fb33c23f6176e7473d5f43d175b47e630560292ae32486c",
+          "kind": "browser-metadata-extract"
         }
       }
     },
@@ -137966,6 +137971,11 @@
           "role": "uploader-profile",
           "title": "咕嘎的一天",
           "url": "https://space.bilibili.com/3747566795622447"
+        },
+        {
+          "role": "uploader-credited-music-model",
+          "title": "ACE-Step · Official project",
+          "url": "https://github.com/ACE-Music/ACE-Step/blob/2571b814cadfee592e10db0daa14a629148981e9/README.md"
         }
       ],
       "usage": "source-only",
@@ -137975,25 +137985,25 @@
       "publicationDateBasis": "bilibili-pubdate",
       "publishedAt": "2026-10-30T15:05:44.000Z",
       "evidence": {
-        "path": "content/research/2026-11-29/bv1dvxi68e7j.json",
-        "sha256": "108b0409087f470edb357af87c97904fbda9c1b23318c93c121f1aadbd852c72",
+        "path": "content/research/2026-12-19/bv1dvxi68e7j-ace-step-credit.json",
+        "sha256": "b86aa73a4a75ed7907464a9bdb82660d6e101f1fe2889413e80cb4d4cdfc8ac8",
         "kind": "browser-metadata-extract"
       },
       "verification": {
         "result": "metadata-verified",
         "method": "bilibili-view-api-via-isolated-headless-google-chrome",
-        "attemptedAt": "2026-11-29T15:18:32.259Z",
+        "attemptedAt": "2026-12-19T09:13:32.601Z",
         "httpStatus": 200,
-        "scope": "Bilibili’s official view metadata verifies the publication, uploader and total likes. Character and music links are based on the uploader’s credits."
+        "scope": "The official Bilibili response matched the original upload and cover metadata. The uploader’s music-tool credit and dated cumulative likes were rechecked."
       },
       "likes": {
         "count": 15,
-        "observedAt": "2026-12-11T05:35:09.848Z",
+        "observedAt": "2026-12-19T09:13:32.601Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1dVxi68E7j",
         "evidence": {
-          "path": "content/research/2026-12-11/bilibili-cumulative-likes-ranks-1751-2389.json",
-          "kind": "browser-metadata-extract",
-          "sha256": "ffe8c9e040854fd952555109227f577d4292deeb9b32337a57c2d0c5c4820b94"
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-ace-step-music-credits.json",
+          "sha256": "3209c44e21a31d797fb33c23f6176e7473d5f43d175b47e630560292ae32486c",
+          "kind": "browser-metadata-extract"
         }
       }
     },
@@ -139520,6 +139530,11 @@
           "role": "uploader-profile",
           "title": "咕嘎的一天",
           "url": "https://space.bilibili.com/3747566795622447"
+        },
+        {
+          "role": "uploader-credited-music-model",
+          "title": "ACE-Step · Official project",
+          "url": "https://github.com/ACE-Music/ACE-Step/blob/2571b814cadfee592e10db0daa14a629148981e9/README.md"
         }
       ],
       "rights": {
@@ -139539,25 +139554,25 @@
       "publicationDateBasis": "bilibili-pubdate",
       "publishedAt": "2026-11-03T05:47:07.000Z",
       "evidence": {
-        "path": "content/research/2026-11-29/bv1rg4m6nems.json",
-        "sha256": "9b2858603be4e6da8c3bdd0d8f3ca022e051e10458472aaaf2ee89842e76f469",
+        "path": "content/research/2026-12-19/bv1rg4m6nems-ace-step-credit.json",
+        "sha256": "6b6b2fae63f14b84b706e1fc90d2fdc24eee1d66e107590b83f55f42a1ee151c",
         "kind": "browser-metadata-extract"
       },
       "verification": {
         "result": "metadata-verified",
         "method": "bilibili-view-api-via-isolated-headless-google-chrome",
-        "attemptedAt": "2026-11-29T15:33:07.414Z",
+        "attemptedAt": "2026-12-19T09:13:34.585Z",
         "httpStatus": 200,
-        "scope": "Official Bilibili view metadata verifies the uploader, publication and cumulative likes. Descriptions and credits follow the uploader’s original post."
+        "scope": "The official Bilibili response matched the original upload and cover metadata. The uploader’s music-tool credit and dated cumulative likes were rechecked."
       },
       "likes": {
         "count": 12,
-        "observedAt": "2026-12-11T05:36:08.204Z",
+        "observedAt": "2026-12-19T09:13:34.585Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1RG4M6nEmS",
         "evidence": {
-          "path": "content/research/2026-12-11/bilibili-cumulative-likes-ranks-1751-2389.json",
-          "kind": "browser-metadata-extract",
-          "sha256": "ffe8c9e040854fd952555109227f577d4292deeb9b32337a57c2d0c5c4820b94"
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-ace-step-music-credits.json",
+          "sha256": "3209c44e21a31d797fb33c23f6176e7473d5f43d175b47e630560292ae32486c",
+          "kind": "browser-metadata-extract"
         }
       }
     },
@@ -237477,6 +237492,256 @@
           "sha256": "29155df4f6138df5f839f87cdea25487b8a1bf92a6b4b1ddbbf20296294fa2b8",
           "kind": "browser-metadata-extract"
         }
+      }
+    },
+    {
+      "id": "fuh-ace-music-character-design",
+      "category": "sources",
+      "title": {
+        "zh": "ACE Music 娘 · 甶丶",
+        "en": "ACE Music Girl · 甶丶",
+        "ja": "ACE Music 娘 · 甶丶"
+      },
+      "sourceTitle": "ACE Music 娘 · 甶丶",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8b07252bc796c216afcd25dfaec5fcfa6e7efb08/%E8%A7%92%E8%89%B2/acemusic/%E8%AE%BE%E5%AE%9A.md",
+      "publisher": "甶丶",
+      "summary": {
+        "zh": "甶丶为 ACE Music 设计奇幻指挥和科技制作人。作者固定版有六张立绘、两张三视图、设定、Q 版和头像，共 13 张。",
+        "en": "甶丶’s ACE Music designs depict a fantasy conductor and a technology-themed producer. The pinned set contains six portraits, two turnarounds, design notes, chibis and avatars, for 13 originals.",
+        "ja": "甶丶による ACE Music の幻想版指揮者と科技版の音楽プロデューサー。固定版には立ち絵6点、三面図2点、設定画、ちびキャラ、アイコンの計13点があります。"
+      },
+      "rights": {
+        "zh": "署名甶丶。作者对美术声明 CC BY-NC-SA 4.0。设定标有 ac/e 产品徽章，品牌标识的使用条件另计。图鉴链接作者固定版原图。",
+        "en": "Credit 甶丶. The creator lists CC BY-NC-SA 4.0 for the artwork. The design identifies an ac/e product badge with separate terms. The atlas links the creator’s pinned files.",
+        "ja": "作者は甶丶。美術素材に CC BY-NC-SA 4.0 を明記。設定に登場する ac/e の製品バッジには別途利用条件が適用されます。作者の固定版原画へリンクします。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": null,
+      "relations": [
+        {
+          "role": "artwork-terms",
+          "title": "甶丶 · 版权与授权",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8b07252bc796c216afcd25dfaec5fcfa6e7efb08/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md"
+        },
+        {
+          "role": "license-deed",
+          "title": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        },
+        {
+          "role": "creator-profile",
+          "title": "甶丶 · Pixiv",
+          "url": "https://www.pixiv.net/users/72492206"
+        },
+        {
+          "role": "model-family-source",
+          "title": "ACE Music",
+          "url": "https://acemusic.ai/"
+        },
+        {
+          "role": "creator-named-model",
+          "title": "ACE Music V1 Flash",
+          "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/9ceb015365da1b90dbeaab9e64f8e75ca6db1e83/README.md"
+        },
+        {
+          "role": "creator-file",
+          "title": "ace a 中.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8b07252bc796c216afcd25dfaec5fcfa6e7efb08/%E8%A7%92%E8%89%B2/acemusic/01_%E7%AB%8B%E7%BB%98/ace%20a%20%E4%B8%AD.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "ace a 大.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8b07252bc796c216afcd25dfaec5fcfa6e7efb08/%E8%A7%92%E8%89%B2/acemusic/01_%E7%AB%8B%E7%BB%98/ace%20a%20%E5%A4%A7.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "ace a 小.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8b07252bc796c216afcd25dfaec5fcfa6e7efb08/%E8%A7%92%E8%89%B2/acemusic/01_%E7%AB%8B%E7%BB%98/ace%20a%20%E5%B0%8F.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "ace b 中.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8b07252bc796c216afcd25dfaec5fcfa6e7efb08/%E8%A7%92%E8%89%B2/acemusic/01_%E7%AB%8B%E7%BB%98/ace%20b%20%E4%B8%AD.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "ace b 大.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8b07252bc796c216afcd25dfaec5fcfa6e7efb08/%E8%A7%92%E8%89%B2/acemusic/01_%E7%AB%8B%E7%BB%98/ace%20b%20%E5%A4%A7.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "ace b 小.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8b07252bc796c216afcd25dfaec5fcfa6e7efb08/%E8%A7%92%E8%89%B2/acemusic/01_%E7%AB%8B%E7%BB%98/ace%20b%20%E5%B0%8F.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "ace 三视图 奇幻.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8b07252bc796c216afcd25dfaec5fcfa6e7efb08/%E8%A7%92%E8%89%B2/acemusic/02_%E4%B8%89%E8%A7%86%E5%9B%BE/ace%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E5%A5%87%E5%B9%BB.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "ace 三视图 科幻.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8b07252bc796c216afcd25dfaec5fcfa6e7efb08/%E8%A7%92%E8%89%B2/acemusic/02_%E4%B8%89%E8%A7%86%E5%9B%BE/ace%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E5%B9%BB.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "ace 补充设定.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8b07252bc796c216afcd25dfaec5fcfa6e7efb08/%E8%A7%92%E8%89%B2/acemusic/03_%E8%A1%A5%E5%85%85%E8%AE%BE%E5%AE%9A/ace%20%E8%A1%A5%E5%85%85%E8%AE%BE%E5%AE%9A.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "ace Q版 a.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8b07252bc796c216afcd25dfaec5fcfa6e7efb08/%E8%A7%92%E8%89%B2/acemusic/04_Q%E7%89%88/ace%20Q%E7%89%88%20a.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "ace Q版 b.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8b07252bc796c216afcd25dfaec5fcfa6e7efb08/%E8%A7%92%E8%89%B2/acemusic/04_Q%E7%89%88/ace%20Q%E7%89%88%20b.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "ace 头像 a.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8b07252bc796c216afcd25dfaec5fcfa6e7efb08/%E8%A7%92%E8%89%B2/acemusic/05_%E5%A4%B4%E5%83%8F/ace%20%E5%A4%B4%E5%83%8F%20a.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "ace 头像 b.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8b07252bc796c216afcd25dfaec5fcfa6e7efb08/%E8%A7%92%E8%89%B2/acemusic/05_%E5%A4%B4%E5%83%8F/ace%20%E5%A4%B4%E5%83%8F%20b.png"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T09:04:48.924Z",
+        "httpStatus": 200,
+        "scope": "The pinned illustrator settings, creator credit and thirteen original PNGs were verified against their Git blobs and SHA-256. The original files are linked. The product badge was recorded separately from the illustrator’s terms."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-19/fuh-ace-music-pinned-gallery.json",
+        "sha256": "a061f72ade2542144fc87a4b036f723eb77086d6539ecdae17589ba9f92f49d0",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "ace-music-v1-flash-official",
+      "category": "sources",
+      "title": {
+        "zh": "ACE Music V1 Flash · 官方模型文档",
+        "en": "ACE Music V1 Flash · Official Model Documentation",
+        "ja": "ACE Music V1 Flash · 公式モデル資料"
+      },
+      "sourceTitle": "ACE Music V1 Flash · 官方模型文档",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/9ceb015365da1b90dbeaab9e64f8e75ca6db1e83/README.md",
+      "publisher": "ACE Music",
+      "summary": {
+        "zh": "ACE Music 官方的本地音乐生成模型文档。作者项目将 Flash 描述为支持整曲流式输出的本地版本。",
+        "en": "Official documentation for ACE Music’s local music generator. The publisher describes Flash as the local edition with streamed full-song output.",
+        "ja": "ACE Music のローカル楽曲生成モデルの公式資料。Flash は全曲をストリーミング出力できるローカル版と説明されています。"
+      },
+      "rights": {
+        "zh": "仓库代码采用 Apache 2.0。Flash 模型权重使用独立的社区许可，见固定版权重条款。",
+        "en": "Repository code is licensed under Apache 2.0. The Flash weights use a separate community license, linked at a pinned revision.",
+        "ja": "リポジトリのコードは Apache 2.0。Flash の重みには別のコミュニティライセンスがあり、固定版の条件を参照できます。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": null,
+      "relations": [
+        {
+          "role": "publisher-profile",
+          "title": "ACE Music · GitHub",
+          "url": "https://github.com/ACE-Music"
+        },
+        {
+          "role": "official-product",
+          "title": "ACE Music",
+          "url": "https://acemusic.ai/"
+        },
+        {
+          "role": "code-license",
+          "title": "Apache 2.0 · Repository license",
+          "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/9ceb015365da1b90dbeaab9e64f8e75ca6db1e83/LICENSE"
+        },
+        {
+          "role": "model-weight-license",
+          "title": "ACE Music V1 Flash Community License Agreement",
+          "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash/blob/24af681c6be59f85cca8213a898de2e0b854ea04/LICENSE"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T09:15:02.761Z",
+        "httpStatus": 200,
+        "scope": "Official model README, code license and separately pinned model-weight terms verified."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-19/ace-music-v1-flash-official.json",
+        "sha256": "5ed368b210d2c88a6702e2477c57abcabfb28943a88fbf629855fbecfe45d837",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "ace-step-official-models",
+      "category": "sources",
+      "title": {
+        "zh": "ACE-Step · 官方项目与 1.5 文档",
+        "en": "ACE-Step · Official Project and 1.5 Documentation",
+        "ja": "ACE-Step · 公式プロジェクトと 1.5 資料"
+      },
+      "sourceTitle": "ACE-Step · 官方项目与 1.5 文档",
+      "url": "https://github.com/ACE-Music/ACE-Step/blob/2571b814cadfee592e10db0daa14a629148981e9/README.md",
+      "publisher": "ACE Music",
+      "summary": {
+        "zh": "ACE-Step 音乐生成项目的固定版入口，另附 ACE-Step 1.5 的独立文档。",
+        "en": "Pinned documentation for the ACE-Step music generation project and its separate 1.5 release.",
+        "ja": "音楽生成プロジェクト ACE-Step の固定版資料と、独立した 1.5 の資料へのリンク。"
+      },
+      "rights": {
+        "zh": "项目仓库采用 Apache 2.0，ACE-Step 1.5 仓库采用 MIT。权重与各作品的素材条件请分别查阅对应发布页。",
+        "en": "The project repository uses Apache 2.0 and the ACE-Step 1.5 repository uses MIT. Check the relevant publications for model weights and artwork terms.",
+        "ja": "プロジェクト側のリポジトリは Apache 2.0、ACE-Step 1.5 のリポジトリは MIT。重みや各作品の素材はそれぞれの公開条件を確認してください。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": null,
+      "relations": [
+        {
+          "role": "publisher-profile",
+          "title": "ACE Music · GitHub",
+          "url": "https://github.com/ACE-Music"
+        },
+        {
+          "role": "release-documentation",
+          "title": "ACE-Step 1.5",
+          "url": "https://github.com/ACE-Music/ACE-Step-1.5/blob/2e59c9d00d62c86ddb3d3b779203a20663f001f7/README.md"
+        },
+        {
+          "role": "code-license",
+          "title": "ACE-Step · Apache 2.0",
+          "url": "https://github.com/ACE-Music/ACE-Step/blob/2571b814cadfee592e10db0daa14a629148981e9/LICENSE"
+        },
+        {
+          "role": "release-code-license",
+          "title": "ACE-Step 1.5 · MIT",
+          "url": "https://github.com/ACE-Music/ACE-Step-1.5/blob/2e59c9d00d62c86ddb3d3b779203a20663f001f7/LICENSE"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T09:15:14.392Z",
+        "httpStatus": 200,
+        "scope": "The ACE-Step and ACE-Step 1.5 repositories and LICENSE files were verified at distinct pinned revisions."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-19/ace-step-official-model-sources.json",
+        "sha256": "66556b8a6ca751206dcef54647ef7e52e470fdfa836e752bb1814c8c21b4bd00",
+        "kind": "browser-metadata-extract"
       }
     }
   ],

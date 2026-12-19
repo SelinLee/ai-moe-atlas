@@ -19,6 +19,7 @@ import unisoundFiles from '../../content/research/2026-12-19/fuh-unisound-dual-f
 import gemmaFiles from '../../content/research/2026-12-19/fuh-gemma-dual-forms-pinned-gallery.json';
 import stepfunFiles from '../../content/research/2026-12-19/fuh-stepfun-dual-forms-pinned-gallery.json';
 import longCatFiles from '../../content/research/2026-12-19/fuh-longcat-pinned-gallery.json';
+import aceMusicFiles from '../../content/research/2026-12-19/fuh-ace-music-pinned-gallery.json';
 
 export const creatorGalleries = new Map([
   ['fuh-mai-dual-forms', creatorGallery('mai', maiPost, maiFiles)],
@@ -38,4 +39,5 @@ export const creatorGalleries = new Map([
   ['fuh-gemma-dual-forms', pinnedCreatorGallery('gemma', gemmaFiles)],
   ['fuh-stepfun-dual-forms', pinnedCreatorGallery('step', stepfunFiles)],
   ['fuh-longcat', pinnedCreatorGallery('longcat', longCatFiles, new Map(Object.entries(longCatFiles.artworkNames)))],
+  ['fuh-ace-music', pinnedCreatorGallery('acemusic', aceMusicFiles, new Map(Object.entries(aceMusicFiles.artworkNames)))],
 ]);
