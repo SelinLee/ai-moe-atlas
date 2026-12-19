@@ -2330,12 +2330,16 @@
   },
   {
     "characterId": "zipzippipe-llama",
-    "reviewedAt": "2026-09-29",
-    "reviewBasis": "retained-evidence-only; no new creator contact or live verification",
+    "reviewedAt": "2026-12-19",
+    "reviewBasis": "Rechecked the creator’s Pixiv statement and both exact gallery originals. The page 15 JPEG also matches the LangCore archive.",
     "artworks": [
       {
         "assetId": "portrait",
         "sha256": "efe928d775e432353cd9067a54f4fe4cf5a5bf7a9dd3611b27fb9f2b3867a120"
+      },
+      {
+        "assetId": "hoodie-pocket",
+        "sha256": "f144102cedd84852de6fbf5153d646ffb3fa3b5b1982575315b5f2d035eff575"
       }
     ],
     "evidence": [
@@ -2343,6 +2347,11 @@
         "sourceUrl": "https://www.pixiv.net/artworks/148186519",
         "localPath": "collected/zipzippipe-llama/evidence/source-statement-1.json",
         "sha256": "4e59fa2db092637a0640250f3d298a72240d804c9a62a94d60c911fe36c6a478"
+      },
+      {
+        "sourceUrl": "https://www.pixiv.net/artworks/148186519",
+        "localPath": "collected/zipzippipe-llama/evidence/source-statement-2.json",
+        "sha256": "161e5a78610f4d4aa6f6f8319629f5f341d204e0385536549df6a5cbaa20c3b2"
       }
     ],
     "evidenceUrl": "https://www.pixiv.net/artworks/148186519",

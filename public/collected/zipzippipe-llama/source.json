@@ -30,7 +30,7 @@
       "ja": "作者の条件に従い ZipZipPipe のクレジットが必須で、商用利用は不可。縦横比を保つリサイズ・余白・形式変換のみを行い、それ以外の改変許可は未確認です。DeepSeek 以外の項目は CC BY-NC-SA とは表記しません。同声明は DeepSeek に関するものです。"
     },
     "evidenceUrl": "https://www.pixiv.net/artworks/148186519",
-    "reviewedAt": "2026-09-29",
+    "reviewedAt": "2026-12-19",
     "reviewedBy": "AI Moe Atlas source review",
     "reviewNote": "Creator offers these files for everyone to take and use, with attribution and no commercial use. Only content-preserving technical processing is performed; no general creative adaptation or CC license is inferred. The page was re-checked against the whole 17-image collection so each character could be matched to its page."
   },
@@ -51,6 +51,26 @@
       "width": 3072,
       "height": 5504,
       "apiResponseSha256": "1891c15b87b355a33e8f9f9432ee4e48e22792bcc0032ee59a6679f7ad68e254"
+    },
+    {
+      "url": "https://www.pixiv.net/artworks/148186519",
+      "apiUrl": "https://www.pixiv.net/ajax/illust/148186519?lang=zh",
+      "observedAt": "2026-12-19T08:30:42.237Z",
+      "method": "isolated Google Chrome public artwork metadata and hash-verified page image",
+      "author": "ZipZipPipe",
+      "authorId": "18604994",
+      "title": "AI娘化",
+      "publishedAt": "2026-08-08T16:18:00+00:00",
+      "permissionText": "作为保存用，方便所有人取用，需要标注作者，不可商用。",
+      "pageCount": 17,
+      "aiType": 2,
+      "selectedPage": 15,
+      "originalUrl": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p14.jpg",
+      "width": 3072,
+      "height": 5504,
+      "apiResponseSha256": "96813da0fb2cabe7f4be1f4d455577e40da3b8dc87c56043a4f9368b95e7cfe2",
+      "pageApiResponseSha256": "10bf5f1cb1a2cf72a64dcf20b2e274b3e6d3466e11c2ca659ac4b8432b090d7c",
+      "sourceSha256": "f144102cedd84852de6fbf5153d646ffb3fa3b5b1982575315b5f2d035eff575"
     }
   ],
   "files": [
@@ -65,6 +85,18 @@
         "en": "Creator-published full portrait",
         "ja": "作者公開の全身立ち絵"
       }
+    },
+    {
+      "id": "hoodie-pocket",
+      "path": "148186519_p14.jpg",
+      "url": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p14.jpg",
+      "sha256": "f144102cedd84852de6fbf5153d646ffb3fa3b5b1982575315b5f2d035eff575",
+      "pageNumber": 15,
+      "label": {
+        "zh": "作者立绘 · 卫衣插兜版",
+        "en": "Creator portrait · Hoodie-pocket pose",
+        "ja": "作者の立ち絵 · パーカーのポケットに手を入れた姿"
+      }
     }
   ],
   "retrievedAt": "2026-09-28T17:56:36.218Z",
@@ -73,6 +105,11 @@
       "sourceUrl": "https://www.pixiv.net/artworks/148186519",
       "localPath": "collected/zipzippipe-llama/evidence/source-statement-1.json",
       "sha256": "4e59fa2db092637a0640250f3d298a72240d804c9a62a94d60c911fe36c6a478"
+    },
+    {
+      "sourceUrl": "https://www.pixiv.net/artworks/148186519",
+      "localPath": "collected/zipzippipe-llama/evidence/source-statement-2.json",
+      "sha256": "161e5a78610f4d4aa6f6f8319629f5f341d204e0385536549df6a5cbaa20c3b2"
     }
   ],
   "originals": [
@@ -94,6 +131,25 @@
       "height": 5504,
       "alpha": false,
       "bytes": 7841142
+    },
+    {
+      "id": "hoodie-pocket",
+      "path": "148186519_p14.jpg",
+      "url": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p14.jpg",
+      "sha256": "f144102cedd84852de6fbf5153d646ffb3fa3b5b1982575315b5f2d035eff575",
+      "pageNumber": 15,
+      "label": {
+        "zh": "作者立绘 · 卫衣插兜版",
+        "en": "Creator portrait · Hoodie-pocket pose",
+        "ja": "作者の立ち絵 · パーカーのポケットに手を入れた姿"
+      },
+      "sourceUrl": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p14.jpg",
+      "sourcePage": "https://www.pixiv.net/artworks/148186519",
+      "localPath": "collected/zipzippipe-llama/hoodie-pocket/original.jpg",
+      "width": 3072,
+      "height": 5504,
+      "alpha": false,
+      "bytes": 7392573
     }
   ]
 }

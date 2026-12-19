@@ -36,6 +36,8 @@ SelinLee がコミュニティのキャラクターを基に、AI で三面図�
 
 ### 🎨 キャラクター図鑑
 
+Llama 素材集に ZipZipPipe の「AI娘化」15枚目を追加しました。3072 × 5504 の JPEG 原本は、LangCore のポケットに手を入れた姿のリグが使う立ち絵と一致します。2枚とも作者名と非商用条件を保持し、最初の作品集17枚すべての原本を個別に照合・保存しました。 [Llama キャラクターページ](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-llama/) · [ポケットに手を入れた姿のリグ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs&type=langcore#langcore-ai-llama-cozy) · [原本と作者の声明](../content/research/2026-12-19/zipzippipe-llama-hoodie-portrait.json)
+
 ComfyUI 娘のキャラクターページから LangCore の試用ページを開けます。スタジオの保存画像は ZipZipPipe の『一些更新』5枚目と同一です。サイト掲載や再配布は作者が個別素材に示す条件を確認します。 [ComfyUI 娘のページ](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-comfyui/) · [ComfyUI 娘のモデル](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs&type=langcore#langcore-ai-claude-work)
 
 甶丶の Kling 娘を追加。幻想版の画仙とSF版のホログラム監督に各3形態の立ち絵があり、三面図2点、設定画、ちびキャラ、アイコンも掲載。原画13点の SHA-256 を照合しました。快手と Kling のマークを含む絵は作者の固定版ファイルにリンクしています。 [Kling 娘](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-kling/) · [ファイル確認記録](../content/research/2026-12-17/fuh-kling-complete-original-set.json)

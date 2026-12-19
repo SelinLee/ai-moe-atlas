@@ -1870,9 +1870,9 @@
       "ja": "銀白色の長髪、リャマの耳と尾、生成りのパーカーとスカート、衣装の「∞」マーク。"
     },
     "story": {
-      "zh": "采集自 ZipZipPipe 本人发布的《AI娘化》图集第 14 张，作者文件尺寸为 3072 × 5504。公开整理指出该形象即 Meta 的羊驼角色；本站不把 llama.cpp 的吉祥物混入 Meta 条目。保留原文件，不声称该文件是作者的最早发布版本。",
-      "en": "Collected from image 14 of ZipZipPipe's own “AI娘化” collection at 3072 × 5504. Public write-ups identify this as Meta's llama character. Atlas keeps the llama.cpp mascot separate from the Meta entry.Original bytes are preserved; this is not a claim of earliest publication.",
-      "ja": "ZipZipPipe 本人の「AI娘化」第 14 枚を収集（3072 × 5504）。公開の整理記事では Meta のリャマキャラクターとされています。llama.cpp のマスコットとは区別します。原本を保存し、最初の公開版とは断定しません。"
+      "zh": "ZipZipPipe 的《AI娘化》第 14、15 张，均为 3072 × 5504。第 15 张是插兜版，与 LangCore 收录的原画逐字节一致。",
+      "en": "Images 14 and 15 from ZipZipPipe’s AI Girls gallery, both 3072 × 5504. The hoodie-pocket portrait on page 15 is byte-identical to the illustration archived by LangCore.",
+      "ja": "ZipZipPipe の「AI娘化」14・15枚目はいずれも3072 × 5504。15枚目はポケットに手を入れた姿で、LangCore が収録した原画とバイト列が一致します。"
     },
     "features": {
       "zh": "银白长发、羊驼耳与尾巴，米白卫衣与长裙，衣饰上的“∞”标识。",
@@ -1902,7 +1902,7 @@
     "downloadable": true,
     "bg": "#f7f2ea",
     "color": "#8a7a62",
-    "verifiedAt": "2026-09-29",
+    "verifiedAt": "2026-12-19",
     "origin": "web-collected",
     "preview": "collected/zipzippipe-llama/portrait/preview.webp",
     "assets": [
@@ -1913,12 +1913,20 @@
           "en": "Creator-published full portrait",
           "ja": "作者公開の全身立ち絵"
         }
+      },
+      {
+        "id": "hoodie-pocket",
+        "label": {
+          "zh": "作者立绘 · 卫衣插兜版",
+          "en": "Creator portrait · Hoodie-pocket pose",
+          "ja": "作者の立ち絵 · パーカーのポケットに手を入れた姿"
+        }
       }
     ],
     "provenanceNote": {
-      "zh": "作者主页、图集与独立原文件已核验。保留原始 JPG 白底，未抠图、重绘或生成新细节。",
-      "en": "Creator profile, collection and standalone original file verified. The original white-background JPEG is preserved without background removal, redrawing or generated detail.",
-      "ja": "作者プロフィール・作品集・個別原画像を確認。白背景の JPG 原本を保持し、背景除去・描き直し・細部生成は行っていません。"
+      "zh": "保留作者两张白底 JPG 原件。插兜版从 Pixiv 原图、先前档案与 LangCore 固定版三方核对 SHA-256。预览仅调整尺寸、留白与格式。",
+      "en": "Both white-background JPEGs are preserved. The hoodie-pocket pose matches the Pixiv original, earlier catalogue evidence and the pinned LangCore copy by SHA-256. The preview only resizes, pads and converts formats.",
+      "ja": "白背景の JPEG 原本を2枚保存。ポケットに手を入れた姿は Pixiv の原画・既存の収集記録・固定版 LangCore の SHA-256 を照合しています。プレビューは寸法・余白・形式のみ調整。"
     },
     "terms": {
       "zh": "按作者原文取用：须署名 ZipZipPipe，不可商用。本站仅做等比缩放、留边和格式转换；未确认其他改绘许可。本图集除 DeepSeek 外的条目均不标作 CC BY-NC-SA，图集中的该协议说明专指 DeepSeek。",

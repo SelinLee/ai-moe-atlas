@@ -36,6 +36,8 @@ SelinLee 基于社区已有角色形象，用 AI 制作三视图、参考图、�
 
 ### 🎨 角色图鉴
 
+Llama 素材包补入 ZipZipPipe《AI娘化》第 15 张插兜立绘。3072 × 5504 的原始 JPG 与 LangCore 插兜版使用的立绘一致，角色页和模型目录可查看。两张 Llama 原图均保留作者署名和非商业条件，首辑 17 张现均有逐件核对的原图存档。 [Llama 角色页](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-llama/) · [插兜版绑定](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs&type=langcore#langcore-ai-llama-cozy) · [原图与作者声明](../content/research/2026-12-19/zipzippipe-llama-hoodie-portrait.json)
+
 ComfyUI 娘角色页已关联 LangCore 试玩。原图为 ZipZipPipe《一些更新》第 5 张，与工作台存档逐字节一致。站内展示和再分发仍按作者对具体图件的使用条件核对。 [ComfyUI 娘角色页](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-comfyui/) · [ComfyUI 娘模型](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs&type=langcore#langcore-ai-claude-work)
 
 收录甶丶的可灵娘。奇幻点灵画仙与科幻全息导演各有三档立绘，并附两套三视图、设定、Q 版和头像。13 张作者原图已逐件核对 SHA-256；含快手与可灵标志的图件通过作者固定版链接查看。 [可灵娘](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-kling/) · [逐件核验](../content/research/2026-12-17/fuh-kling-complete-original-set.json)

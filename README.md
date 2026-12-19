@@ -27,7 +27,7 @@
 
 <!-- overview:start -->
 
-[![171 角色词条 · 132 收录原图 · 43 素材包 · 可下载代表形象的 AI 家族 33/59](docs/screenshots/overview-zh.svg)](https://selinlee.github.io/ai-moe-atlas/zh/models/)
+[![171 角色词条 · 133 收录原图 · 43 素材包 · 可下载代表形象的 AI 家族 33/59](docs/screenshots/overview-zh.svg)](https://selinlee.github.io/ai-moe-atlas/zh/models/)
 
 <sub>[鲸鱼娘比心 · AI 表情矢量改绘](https://selinlee.github.io/ai-moe-atlas/zh/emotes/) · SelinLee · [上善无形](https://www.bilibili.com/opus/1231977657712771073) → [ZipZipPipe](https://t.bilibili.com/1231980045693616162) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)</sub>
 

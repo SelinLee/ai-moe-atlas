@@ -1,0 +1,67 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "reviewedAt": "2026-12-19T08:22:39.499Z",
+  "title": "AI娘化",
+  "gallery": "https://www.pixiv.net/artworks/148186519",
+  "author": "ZipZipPipe",
+  "authorId": "18604994",
+  "position": 15,
+  "earlier": {
+    "path": "content/research/2026-11-23/zipzippipe-pixiv-first-gallery-rwkv.json",
+    "sha256": "8cb4cefcb9cfa4a43aa44ee0de094986cde82b1e25628049b2bc2705920e3e56"
+  },
+  "langcore": {
+    "path": "content/research/2026-12-19/langcore-ai-llama-cozy.json",
+    "sha256": "ad31b31077327134d810cfc095df97ddb81dc8dca1b67dc65fa6eef1427cc807"
+  },
+  "metadata": {
+    "url": "https://www.pixiv.net/ajax/illust/148186519?lang=zh",
+    "httpStatus": 200,
+    "sha256": "75d57ab5fda339ac89485c2096204788b90d64b170b7f2a5a14b52270382a194"
+  },
+  "pages": {
+    "url": "https://www.pixiv.net/ajax/illust/148186519/pages?lang=zh",
+    "httpStatus": 200,
+    "sha256": "10bf5f1cb1a2cf72a64dcf20b2e274b3e6d3466e11c2ca659ac4b8432b090d7c"
+  },
+  "original": {
+    "url": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p14.jpg",
+    "httpStatus": 200,
+    "sha256": "f144102cedd84852de6fbf5153d646ffb3fa3b5b1982575315b5f2d035eff575",
+    "bytes": 7392573,
+    "height": 5504,
+    "width": 3072
+  },
+  "displayTerms": {
+    "attributionRequired": true,
+    "noncommercial": true,
+    "source": "https://www.pixiv.net/artworks/148186519",
+    "changeScope": "technical-format-and-size-only"
+  },
+  "currentStatement": {
+    "url": "https://www.pixiv.net/artworks/148186519",
+    "apiUrl": "https://www.pixiv.net/ajax/illust/148186519?lang=zh",
+    "observedAt": "2026-12-19T08:30:42.237Z",
+    "method": "isolated Google Chrome public artwork metadata and hash-verified page image",
+    "author": "ZipZipPipe",
+    "authorId": "18604994",
+    "title": "AI娘化",
+    "publishedAt": "2026-08-08T16:18:00+00:00",
+    "permissionText": "作为保存用，方便所有人取用，需要标注作者，不可商用。",
+    "pageCount": 17,
+    "aiType": 2,
+    "selectedPage": 15,
+    "originalUrl": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p14.jpg",
+    "width": 3072,
+    "height": 5504,
+    "apiResponseSha256": "96813da0fb2cabe7f4be1f4d455577e40da3b8dc87c56043a4f9368b95e7cfe2",
+    "pageApiResponseSha256": "10bf5f1cb1a2cf72a64dcf20b2e274b3e6d3466e11c2ca659ac4b8432b090d7c",
+    "sourceSha256": "f144102cedd84852de6fbf5153d646ffb3fa3b5b1982575315b5f2d035eff575"
+  },
+  "existingOriginal": {
+    "position": 14,
+    "sha256": "efe928d775e432353cd9067a54f4fe4cf5a5bf7a9dd3611b27fb9f2b3867a120"
+  },
+  "coverTarget": "langcore-ai-llama-cozy",
+  "reviewScope": "Display of the full creator-published illustration with attribution and noncommercial terms. The model stages and derived animation are covered by the separate pack information."
+}

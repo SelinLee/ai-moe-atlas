@@ -36,6 +36,8 @@ SelinLee used AI to make turnarounds, character sheets, doodle avatars and emote
 
 ### 🎨 Character atlas
 
+The Llama pack now includes image 15 of ZipZipPipe’s AI Girls gallery, the 3072 × 5504 JPEG used by the LangCore hoodie-pocket rig. Both originals retain the creator’s credit and noncommercial terms. All 17 originals from the first gallery are now archived with per-image verification. [Llama character page](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-llama/) · [Hoodie-pocket rig](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs&type=langcore#langcore-ai-llama-cozy) · [Original and creator statement](../content/research/2026-12-19/zipzippipe-llama-hoodie-portrait.json)
+
 The ComfyUI character page now links its LangCore demo. The studio archive is byte-identical to ZipZipPipe’s original on page five of Some Updates. On-site display and redistribution remain subject to confirmation for that artwork. [ComfyUI character page](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-comfyui/) · [ComfyUI pack](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs&type=langcore#langcore-ai-claude-work)
 
 Added 甶丶’s Kling Girl. The fantasy painting spirit and sci-fi holographic director each have three portraits, with two turnarounds, a design sheet, chibis and avatars. All thirteen originals were checked by SHA-256. Artwork containing Kuaishou and Kling marks links to the author’s pinned revision. [Kling Girl](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-kling/) · [File verification](../content/research/2026-12-17/fuh-kling-complete-original-set.json)

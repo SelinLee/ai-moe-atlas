@@ -27,7 +27,7 @@
 
 <!-- overview:start -->
 
-[![171 キャラクター · 132 収録原画 · 43 素材パック · 代表キャラを配布中の AI ファミリー 33/59](docs/screenshots/overview-ja.svg)](https://selinlee.github.io/ai-moe-atlas/ja/models/)
+[![171 キャラクター · 133 収録原画 · 43 素材パック · 代表キャラを配布中の AI ファミリー 33/59](docs/screenshots/overview-ja.svg)](https://selinlee.github.io/ai-moe-atlas/ja/models/)
 
 <sub>[クジラ娘の指ハート · AI 生成スタンプのベクター化](https://selinlee.github.io/ai-moe-atlas/ja/emotes/) · SelinLee · [上善无形](https://www.bilibili.com/opus/1231977657712771073) → [ZipZipPipe](https://t.bilibili.com/1231980045693616162) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)</sub>
 
