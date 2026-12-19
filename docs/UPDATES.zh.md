@@ -36,6 +36,8 @@ SelinLee 基于社区已有角色形象，用 AI 制作三视图、参考图、�
 
 ### 🎨 角色图鉴
 
+收录 Kiro 官网标注的幽灵吉祥物，核对 117 × 173 PNG 与 Kiro Crew 固定版的 8 张矢量姿势。官方形象和 ZipZipPipe 社区拟人各有出处。吉祥物图件的独立展示与再分发条件待核。 [Kiro 官方幽灵](https://selinlee.github.io/ai-moe-atlas/zh/characters/kiro-official-ghost/) · [来源与图件哈希](../content/research/2026-12-19/kiro-official-ghost-artwork.json)
+
 复核 GitHub 2023 年设计大会文章中 Mona 与 Copilot 同框的两张 2500 × 2500 插画，角色页直达文章对应章节。另对照 ZipZipPipe 两本 Pixiv 原集，《AI娘化》载有署名、非商用条件，ComfyUI、OpenCode 和 Kiro 的《一些更新》提供作者原图出处。 [Copilot 历史插画](https://selinlee.github.io/ai-moe-atlas/zh/characters/github-copilot-retired-mascot/) · [Pixiv 条件核对](../content/research/2026-12-19/zipzippipe-pixiv-gallery-permission-scope.json)
 
 收录甶丶的 ACE Music 娘，含奇幻指挥与科技音乐制作人两套造型。六张立绘、两张三视图、补充设定、Q 版与头像共 13 张，均核对作者固定版及 SHA-256。作者声明美术采用 CC BY-NC-SA 4.0，图库从原作者链接打开。服装上的 ac/e 产品徽章另有权利条件。 [ACE Music 娘](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-ace-music/) · [作者图集出处](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-ace-music-character-design)
@@ -466,6 +468,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 
 ### 🎬 动画与视频二创
 
+为 Kimi 酱、GLORIA 和紫璃三支桌宠演示核对发布者、原投稿封面、时间与累计点赞，并关联项目出处。 [桌宠演示](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1g3sy63exr) · [累计点赞快照](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-desktop-pet-demos.json)
+
 新增 14 条 B 站二创及短片，逐条保存官方累计点赞、北京时间与原投稿封面出处。芝麻凛故事馆《蓝色大肥鱼｜老林家的故事》收录官方合集的 7 条投稿，含第 4 集预告。各集可打开相邻投稿，第 6 集另附作者提到的《悲惨世界》原作。完整榜单现有 2,895 条。 [从第一集看起](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1kksf66edv) · [第六集与原作](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv11ccqz1eab) · [本批点赞快照](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-blue-big-fish-series-and-shorts.json)
 
 收录 10 支 B 站二创，每条保存官方累计点赞、北京时间观测和原投稿封面。本批包括 Eigenia 的原创音乐动画、小克短片、鲸鱼娘试播集、MiMo 娘与两支手书。 [新收录二创](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1tlubz4etl) · [官方点赞快照](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-ten-fan-uploads.json)
@@ -641,6 +645,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 <a id="desktop-pets"></a>
 
 ### 🐾 桌宠与交互项目
+
+补入 Mochi 官方桌宠及 Kiro Desktop Pet、Kiro Buddy、GNOME 状态栏幽灵三个社区项目。Mochi 的形象清单和四张状态图已核对，条目链接迁移后的发布仓库。另收录 Kimi 酱、GLORIA 和紫璃，保留各自的作者预览与许可说明。Kimi 酱的 README 区分新增美术的 CC BY-NC 4.0 和辅助代码的 MIT，GLORIA 的原始精灵图保留所有权利，紫璃的参考图出处待补。 [Mochi 桌宠](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#kirocrew-app-mochi) · [Kimi 酱桌宠](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#momoyeyu-kimi-chan-pet)
 
 收录 JMCAI Comfypet v1.3.1，链接 ComfyUI 桌宠的发布者固定说明和 Windows、macOS 原始发行页。条目记录表情与颜色如何反馈实例状态。公开分发页可访问，说明中的主仓库复核时返回 404。 [Comfypet 桌宠](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#allen-jmc-comfypet)
 

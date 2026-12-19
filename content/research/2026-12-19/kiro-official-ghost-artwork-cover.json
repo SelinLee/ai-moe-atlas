@@ -1,0 +1,46 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "kiro-official-ghost-artwork",
+      "publisher": "Kiro",
+      "publication": "https://kiro.dev/about/",
+      "sourceUrl": "https://kiro.dev/about/",
+      "kind": "publisher-article-image",
+      "document": {
+        "url": "https://kiro.dev/about/",
+        "finalUrl": "https://kiro.dev/about/",
+        "title": "About - Kiro",
+        "observedAt": "2026-12-19T09:49:27.276Z",
+        "httpStatus": 200,
+        "sha256": "7963aa50c647f0885da7dc0d47273615624bdee568a3f1a7ede3e3c844967983"
+      },
+      "declaration": {
+        "kind": "body-image",
+        "url": "https://kiro.dev/images/about-banner-ghost.png",
+        "alt": "Kiro ghost mascot"
+      },
+      "image": {
+        "key": "official-ghost",
+        "path": "",
+        "url": "https://kiro.dev/images/about-banner-ghost.png",
+        "observedAt": "2026-12-19T09:51:34.351Z",
+        "httpStatus": 200,
+        "sha256": "e655ec2e55b01ff04c061da2b95485e641e664d13fec46deeb389e07083a7b6f",
+        "bytes": 2207,
+        "mime": "image/png",
+        "width": 117,
+        "height": 173,
+        "format": "png",
+        "frames": 1,
+        "finalUrl": "https://kiro.dev/images/about-banner-ghost.png"
+      },
+      "earlierEvidence": {
+        "path": "content/research/2026-12-19/kiro-official-ghost-artwork.json",
+        "sha256": "566c8dea8fd10f3e3d2aa8ceaefe7f841e86cc63f4ae016153692fd8e982f0c6",
+        "kind": "browser-metadata-extract"
+      }
+    }
+  ]
+}

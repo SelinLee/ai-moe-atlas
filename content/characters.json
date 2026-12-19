@@ -1602,6 +1602,12 @@
         "evidenceKind": "browser-screenshot",
         "evidenceSha256": "f12a47b624e687e56966cddcabbaaba5bdfb95029d93c5cd30a867b73b131c50",
         "reviewedAt": "2026-09-28"
+      },
+      {
+        "title": "Kimi-chan pet · Momoyeyu",
+        "url": "https://github.com/Momoyeyu/kimi-chan-pet/blob/3649a7b7bfa8ea6191938634e69d8ac8945103c3/README.md",
+        "publisher": "Momoyeyu",
+        "reviewedAt": "2026-12-19"
       }
     ],
     "terms": {
@@ -5203,6 +5209,24 @@
         "title": "一些更新 · 7 / 20",
         "publisher": "ZipZipPipe",
         "reviewedAt": "2026-12-13"
+      },
+      {
+        "title": "Kiro · Official ghost mascot",
+        "url": "https://kiro.dev/about/",
+        "publisher": "Kiro",
+        "reviewedAt": "2026-12-19"
+      },
+      {
+        "title": "Mochi · Kiro Crew",
+        "url": "https://github.com/KiroCrewCaptain/kirocrew-app-mochi/blob/39acfd8d7846354773d548de8fb3e12972aadd97/README.md",
+        "publisher": "Kiro Crew",
+        "reviewedAt": "2026-12-19"
+      },
+      {
+        "title": "Kiro Buddy · Jagatees",
+        "url": "https://github.com/Jagatees/kiro-buddy/blob/d3859ae17138717f8854f1fb0c4f4a2cd168c7c8/README.md",
+        "publisher": "Jagatees",
+        "reviewedAt": "2026-12-19"
       }
     ]
   },
@@ -11742,6 +11766,130 @@
         "title": "ACE Music · V1 Flash",
         "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/9ceb015365da1b90dbeaab9e64f8e75ca6db1e83/README.md",
         "publisher": "ACE Music",
+        "reviewedAt": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "kiro-official-ghost",
+    "entity": "kiro",
+    "kind": "reference",
+    "style": "mascot",
+    "official": true,
+    "name": {
+      "zh": "Kiro · 官方幽灵吉祥物",
+      "en": "Kiro · Official Ghost Mascot",
+      "ja": "Kiro · 公式ゴーストマスコット"
+    },
+    "description": {
+      "zh": "Kiro 官网在团队介绍中标注的幽灵吉祥物。可查看官网 PNG 和 Kiro Crew 固定版本中的 8 张矢量姿势。",
+      "en": "The ghost mascot identified on Kiro’s About page. See the published PNG and eight vector poses in the pinned Kiro Crew source.",
+      "ja": "Kiro の About ページが公式マスコットとして示すゴースト。公開 PNG と、Kiro Crew 固定版の8種のベクターポーズを確認できます。"
+    },
+    "story": {
+      "zh": "官方介绍称 Kiro 由 AWS 团队开发。官网提供现行吉祥物图，Kiro Crew 的仓库也记录了多种姿势。",
+      "en": "Kiro’s About page identifies AWS as the team behind the product. The mascot appears there and in multiple poses in the Kiro Crew repository.",
+      "ja": "Kiro の About ページは AWS 内のチームによる開発と記載。公開ページと Kiro Crew のリポジトリで複数のポーズを確認できます。"
+    },
+    "features": {
+      "zh": "垂下的幽灵轮廓与深色圆眼，细节随姿势和载体变化。",
+      "en": "A draped ghost silhouette with dark eyes whose details vary across poses and publications.",
+      "ja": "垂れたシルエットと黒い目が特徴。ポーズや媒体により細部が異なります。"
+    },
+    "author": "Kiro",
+    "authorUrl": "https://kiro.dev/",
+    "source": "https://kiro.dev/about/",
+    "sourceTitle": "About - Kiro",
+    "originalPublication": "https://kiro.dev/about/",
+    "sourceStatus": "creator-published",
+    "attribution": [
+      {
+        "name": "Kiro",
+        "url": "https://kiro.dev/",
+        "role": "publisher",
+        "publication": "https://kiro.dev/about/"
+      }
+    ],
+    "method": "not-disclosed",
+    "license": "source-only",
+    "licenseUrl": "https://kiro.dev/license/",
+    "downloadable": false,
+    "bg": "#efe9fc",
+    "color": "#6f43a6",
+    "verifiedAt": "2026-12-19",
+    "origin": "web-collected",
+    "preview": null,
+    "assets": [],
+    "provenanceNote": {
+      "zh": "原图可从 Kiro 的公开页面打开。Kiro IDE、CLI 与 Kiro Crew 的软件条款分别记录，吉祥物图件的独立展示、转载和再分发条件待核。",
+      "en": "Open the creator-published artwork at Kiro. The IDE, CLI and Crew software terms are documented. Separate display and redistribution terms for the mascot remain unconfirmed.",
+      "ja": "Kiro の公開ページから元画像を参照。IDE、CLI、Crew のソフトウェア条件を記録しています。マスコットの個別掲載・転載・再配布条件は確認待ち。"
+    },
+    "observations": [
+      {
+        "title": "Kiro · Introducing Kiro",
+        "url": "https://kiro.dev/blog/introducing-kiro/",
+        "publisher": "Kiro",
+        "reviewedAt": "2026-12-19"
+      },
+      {
+        "title": "Kiro Crew · Eight ghost poses",
+        "url": "https://github.com/kirodotdev/KiroCrew/tree/7fe6733e1acf0c305ef003c5f5778df1fa0d6f67/website/src/assets/ghost-poses",
+        "publisher": "Kiro Crew",
+        "reviewedAt": "2026-12-19"
+      },
+      {
+        "title": "Kiro Crew · pose 1",
+        "url": "https://github.com/kirodotdev/KiroCrew/blob/7fe6733e1acf0c305ef003c5f5778df1fa0d6f67/website/src/assets/ghost-poses/pose-1.svg",
+        "publisher": "Kiro Crew",
+        "reviewedAt": "2026-12-19"
+      },
+      {
+        "title": "Kiro Crew · pose 2",
+        "url": "https://github.com/kirodotdev/KiroCrew/blob/7fe6733e1acf0c305ef003c5f5778df1fa0d6f67/website/src/assets/ghost-poses/pose-2.svg",
+        "publisher": "Kiro Crew",
+        "reviewedAt": "2026-12-19"
+      },
+      {
+        "title": "Kiro Crew · pose 3",
+        "url": "https://github.com/kirodotdev/KiroCrew/blob/7fe6733e1acf0c305ef003c5f5778df1fa0d6f67/website/src/assets/ghost-poses/pose-3.svg",
+        "publisher": "Kiro Crew",
+        "reviewedAt": "2026-12-19"
+      },
+      {
+        "title": "Kiro Crew · pose 4",
+        "url": "https://github.com/kirodotdev/KiroCrew/blob/7fe6733e1acf0c305ef003c5f5778df1fa0d6f67/website/src/assets/ghost-poses/pose-4.svg",
+        "publisher": "Kiro Crew",
+        "reviewedAt": "2026-12-19"
+      },
+      {
+        "title": "Kiro Crew · pose 5",
+        "url": "https://github.com/kirodotdev/KiroCrew/blob/7fe6733e1acf0c305ef003c5f5778df1fa0d6f67/website/src/assets/ghost-poses/pose-5.svg",
+        "publisher": "Kiro Crew",
+        "reviewedAt": "2026-12-19"
+      },
+      {
+        "title": "Kiro Crew · pose 6",
+        "url": "https://github.com/kirodotdev/KiroCrew/blob/7fe6733e1acf0c305ef003c5f5778df1fa0d6f67/website/src/assets/ghost-poses/pose-6.svg",
+        "publisher": "Kiro Crew",
+        "reviewedAt": "2026-12-19"
+      },
+      {
+        "title": "Kiro Crew · pose 7",
+        "url": "https://github.com/kirodotdev/KiroCrew/blob/7fe6733e1acf0c305ef003c5f5778df1fa0d6f67/website/src/assets/ghost-poses/pose-7.svg",
+        "publisher": "Kiro Crew",
+        "reviewedAt": "2026-12-19"
+      },
+      {
+        "title": "Kiro Crew · pose 8",
+        "url": "https://github.com/kirodotdev/KiroCrew/blob/7fe6733e1acf0c305ef003c5f5778df1fa0d6f67/website/src/assets/ghost-poses/pose-8.svg",
+        "publisher": "Kiro Crew",
+        "reviewedAt": "2026-12-19"
+      },
+      {
+        "title": "Mochi · Kiro Crew",
+        "url": "https://github.com/KiroCrewCaptain/kirocrew-app-mochi/blob/39acfd8d7846354773d548de8fb3e12972aadd97/README.md",
+        "publisher": "Kiro Crew",
         "reviewedAt": "2026-12-19"
       }
     ]

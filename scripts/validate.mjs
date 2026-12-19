@@ -630,6 +630,7 @@ const publisherArticleImageOrigins = new Map([
   ['https://news.microsoft.com', ['https://news.microsoft.com', 'https://sourceemea.thesourcemediaassets.com']],
   ['https://www.minimax.io', ['https://file.cdn.minimax.io']],
   ['https://www.krea.ai', ['https://s.krea.ai']],
+  ['https://kiro.dev', ['https://kiro.dev']],
   ['https://www.gcores.com', ['https://image.gcores.com']],
   ['https://bookwalker.jp', ['https://c.bookwalker.jp']],
   ['https://zenn.dev', ['https://static.zenn.studio']],

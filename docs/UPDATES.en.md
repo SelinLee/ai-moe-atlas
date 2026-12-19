@@ -36,6 +36,8 @@ SelinLee used AI to make turnarounds, character sheets, doodle avatars and emote
 
 ### 🎨 Character atlas
 
+Added the ghost mascot identified on Kiro’s official site. Verified its 117 × 173 PNG and eight pinned vector poses from Kiro Crew. The official mascot and ZipZipPipe’s fan design have separate source links. Standalone display and redistribution terms for the mascot are still unconfirmed. [Kiro’s ghost mascot](https://selinlee.github.io/ai-moe-atlas/en/characters/kiro-official-ghost/) · [Source and artwork hashes](../content/research/2026-12-19/kiro-official-ghost-artwork.json)
+
 Verified two 2500 × 2500 illustrations of Mona and Copilot in GitHub’s 2023 Design Conference recap. The character page links to the relevant section. Also compared ZipZipPipe’s two Pixiv galleries. The first states attribution and non-commercial conditions. The second contains the source art for ComfyUI, OpenCode and Kiro. [Historical Copilot illustrations](https://selinlee.github.io/ai-moe-atlas/en/characters/github-copilot-retired-mascot/) · [Pixiv terms review](../content/research/2026-12-19/zipzippipe-pixiv-gallery-permission-scope.json)
 
 Added 甶丶’s ACE Music Girl, with fantasy conductor and technology-themed producer designs. All 13 originals were verified against the creator’s pinned revision and SHA-256, including six portraits, two turnarounds, design notes, chibis and avatars. The creator lists CC BY-NC-SA 4.0 for the artwork. The gallery links the originals, and the ac/e product badge has separate terms. [ACE Music Girl](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-ace-music/) · [Creator gallery record](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-ace-music-character-design)
@@ -466,6 +468,8 @@ Six Gemini side stories by 萤火之森QWQ have been verified, including the cre
 
 ### 🎬 Animation & fan videos
 
+Verified the authors, covers, publication times and cumulative likes for three desktop pet demos featuring Kimi-chan, GLORIA and Zili. Each entry links its project source. [Desktop pet demo](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1g3sy63exr) · [Cumulative like observations](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-desktop-pet-demos.json)
+
 Added 14 Bilibili fan shorts and animations with official cumulative likes, Beijing observation times and original cover links. All seven uploads in 芝麻凛故事馆’s Blue Big Fish playlist are now indexed, including the episode-four teaser. Each entry links adjacent uploads, and episode six links the source novel, Les Misérables. The full ranking now has 2,895 entries. [Start with episode one](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1kksf66edv) · [Episode six and its source](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv11ccqz1eab) · [Like snapshot](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-blue-big-fish-series-and-shorts.json)
 
 Added ten Bilibili fan uploads with verified cumulative likes, Beijing-time observations and original covers. The batch includes Eigenia’s original animated MV, a Claude short, a Whale Girl pilot, MiMo Girl and two fan MVs. [New fan uploads](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1tlubz4etl) · [Official like snapshot](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-ten-fan-uploads.json)
@@ -641,6 +645,8 @@ Two serials expanded · [冬冰 · AI Relay Station Apartment (23 episodes)](htt
 <a id="desktop-pets"></a>
 
 ### 🐾 Pets & interactive projects
+
+Added the first-party Mochi pet and three community projects, Kiro Desktop Pet, Kiro Buddy and the GNOME status ghost. Mochi’s entry links its successor repository, appearance manifest and four state images. Also added Kimi-chan, GLORIA and Zili with their creator previews and terms. Kimi-chan’s README uses CC BY-NC 4.0 for new artwork and MIT for helper code. GLORIA’s original sprites reserve all rights, and Zili’s reference provenance remains unconfirmed. [Mochi desktop pet](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#kirocrew-app-mochi) · [Kimi-chan desktop pet](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#momoyeyu-kimi-chan-pet)
 
 Added JMCAI Comfypet v1.3.1 with pinned publisher documentation and the original Windows and macOS release. The desktop pet uses expressions and color to show instance status. The public distribution page was available. Its linked implementation repository returned 404 at review time. [Comfypet desktop companion](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#allen-jmc-comfypet)
 

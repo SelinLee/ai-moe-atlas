@@ -36,6 +36,8 @@ SelinLee がコミュニティのキャラクターを基に、AI で三面図�
 
 ### 🎨 キャラクター図鑑
 
+Kiro の公式サイトに掲載されたゴーストを追加。117 × 173 の PNG と Kiro Crew の固定版にあるベクター画像8点を照合しました。公式キャラと ZipZipPipe の非公式擬人化はそれぞれ出典を掲載。個別掲載と再配布の条件は確認待ちです。 [Kiro 公式ゴースト](https://selinlee.github.io/ai-moe-atlas/ja/characters/kiro-official-ghost/) · [出典と画像ハッシュ](../content/research/2026-12-19/kiro-official-ghost-artwork.json)
+
 GitHub の2023年デザインカンファレンス記事に載った Mona と Copilot の挿絵2点を確認。いずれも2500 × 2500で、図鑑から該当箇所へのリンクを追加しました。ZipZipPipe の Pixiv 作品集も2件を照合し、『AI娘化』の作者表記・非商用条件と、『一些更新』にある ComfyUI、OpenCode、Kiro の出典を記録しました。 [旧 Copilot の挿絵](https://selinlee.github.io/ai-moe-atlas/ja/characters/github-copilot-retired-mascot/) · [Pixiv の条件確認](../content/research/2026-12-19/zipzippipe-pixiv-gallery-permission-scope.json)
 
 甶丶による ACE Music 娘を収録しました。幻想版の指揮者と科技版の音楽プロデューサーの二形態です。立ち絵6点、三面図2点、補足設定、ちびキャラ、アイコンの計13点を作者の固定版と SHA-256 で確認しました。美術素材は作者表記で CC BY-NC-SA 4.0。原画へリンクし、ac/e の製品バッジの利用条件は別途確認しています。 [ACE Music 娘](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-ace-music/) · [作者の作品集の出典](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-ace-music-character-design)
@@ -466,6 +468,8 @@ Workfine の制作回顧、カワムラ と Ali の AI 4コマなど、作者の
 
 ### 🎬 アニメ・動画二次創作
 
+Kimi ちゃん、GLORIA、紫璃のペット紹介動画3本について、投稿者、カバー、公開時刻と累計いいねを照合。各動画から制作プロジェクトを参照できます。 [ペット紹介動画](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1g3sy63exr) · [累計いいねの観測記録](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-desktop-pet-demos.json)
+
 Bilibili の二次創作と短編14件に、公式の累計いいね数・北京時間の観測日時・元投稿のカバー出典を追加しました。芝麻凛故事馆 の『青い大きな魚』公式リスト7件を収録。第4話の予告を含み、前後の投稿へ移動できます。第6話には作者が挙げた原作『レ・ミゼラブル』へのリンクも掲載。ランキング全体は2,895件です。 [第1話から見る](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1kksf66edv) · [第6話と原作](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv11ccqz1eab) · [今回のいいね観測](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-blue-big-fish-series-and-shorts.json)
 
 Bilibili の二次創作10件を追加し、公式累計いいね、北京時間の観測記録、原投稿のカバーを保存しました。Eigenia のオリジナル音楽アニメ、小克の短編、クジラ娘のパイロット、MiMo 娘と手描きMV2本を収録。 [追加した二次創作](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1tlubz4etl) · [公式いいねの記録](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-ten-fan-uploads.json)
@@ -641,6 +645,8 @@ Claude の短編やインタラクティブ動画、カバーを含む27件を�
 <a id="desktop-pets"></a>
 
 ### 🐾 ペット・インタラクティブ作品
+
+公式デスクトップペットの Mochi と、Kiro Desktop Pet、Kiro Buddy、GNOME のゴースト拡張を追加。Mochi は移行先リポジトリ、外観マニフェスト、状態画像4点へ案内します。Kimi ちゃん、GLORIA、紫璃も公開元のプレビューと条件を掲載。Kimi ちゃんの追加美術は CC BY-NC 4.0、補助コードは MIT。GLORIA のオリジナルスプライトの権利は留保され、紫璃の参考画像の出典は確認待ちです。 [Mochi ペット](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#kirocrew-app-mochi) · [Kimi ちゃんペット](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#momoyeyu-kimi-chan-pet)
 
 JMCAI Comfypet v1.3.1 を追加。表情と色で ComfyUI の状態を知らせるペットです。公開元の固定版説明と Windows・macOS の配布ページへ案内します。配布ページは閲覧でき、実装リポジトリへのリンクは確認時に404を返しました。 [Comfypet](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#allen-jmc-comfypet)
 

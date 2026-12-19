@@ -1,0 +1,42 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1XhYM6fETF/",
+  "bvid": "BV1XhYM6fETF",
+  "httpStatus": 200,
+  "code": 0,
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XhYM6fETF",
+  "accessedAt": "2026-12-19T09:54:08.091Z",
+  "sourceSha256": "1b69eee63323798403bd98a698d11b32d50b94e6a9be9206a1f8c7a43bda09c7",
+  "descriptionSha256": "8e93bef9be4f6d6aa6d04b23de9c6611451ccf41911a3205cab3ed8eeebd800b",
+  "declaredImage": "https://i2.hdslb.com/bfs/archive/85b63183f10f7934fe7aa18faa7d991c29e09769.jpg",
+  "metadata": {
+    "bvid": "BV1XhYM6fETF",
+    "title": "曼波带你装小龙娘！紫璃 Codex 宠物效果与安装",
+    "owner": {
+      "name": "多睡觉DSJ",
+      "mid": 206793391
+    },
+    "pubdate": 1789021922,
+    "duration": 208
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/85b63183f10f7934fe7aa18faa7d991c29e09769.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T09:54:09.875Z",
+    "sha256": "ad8967aa706079352f66236e6bbe543ed432edff2097a53e5d695ad85f85314d",
+    "bytes": 112432,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "likes": 439,
+  "project": {
+    "url": "https://github.com/2846182283/zili-codex-pet/blob/2fb1dd5ec8fba10de775c9ee5f3111bc5cfd7af5/README.md",
+    "evidence": {
+      "path": "content/research/2026-12-19/zili-codex-pet.json",
+      "sha256": "5f0fbf2d580d8649ff62dc311a67df22a4b7efa9b5c24eb8b7bbb08cc5edb997",
+      "kind": "browser-metadata-extract"
+    }
+  },
+  "scope": "The official video endpoint supplies the uploader, post identity, original cover and cumulative like count. Publisher links were checked against the pinned project documentation."
+}

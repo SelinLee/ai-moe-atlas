@@ -1,0 +1,42 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1g3sY63EXr/",
+  "bvid": "BV1g3sY63EXr",
+  "httpStatus": 200,
+  "code": 0,
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1g3sY63EXr",
+  "accessedAt": "2026-12-19T09:54:04.054Z",
+  "sourceSha256": "77b867918ed5d849d2eec056a1e4ae4b905a21f0dd311f9bf5d23d45f02a92a5",
+  "descriptionSha256": "0c714f52d70a998aa5ce887a85e9729658aad229bb3955f1dbd030d79df85b55",
+  "declaredImage": "https://i1.hdslb.com/bfs/archive/40d2136f66fb3c5050061dab7607874be1153324.jpg",
+  "metadata": {
+    "bvid": "BV1g3sY63EXr",
+    "title": "很内向，在工位不敢工作｜kimi酱桌宠",
+    "owner": {
+      "name": "墨末夜羽",
+      "mid": 171878754
+    },
+    "pubdate": 1795098101,
+    "duration": 27
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/40d2136f66fb3c5050061dab7607874be1153324.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T09:54:05.965Z",
+    "sha256": "ac2a96c665518ed2971e52581049fd06ab74ffa459a0cb8e81ed6bd041e2772d",
+    "bytes": 115885,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "likes": 89,
+  "project": {
+    "url": "https://github.com/Momoyeyu/kimi-chan-pet/blob/3649a7b7bfa8ea6191938634e69d8ac8945103c3/README.md",
+    "evidence": {
+      "path": "content/research/2026-12-19/momoyeyu-kimi-chan-pet.json",
+      "sha256": "ea012baee6d1992b76019aab6e2cb6e86225a9633c9f6578f9e3196b138be4e7",
+      "kind": "browser-metadata-extract"
+    }
+  },
+  "scope": "The official video endpoint supplies the uploader, post identity, original cover and cumulative like count. Publisher links were checked against the pinned project documentation."
+}

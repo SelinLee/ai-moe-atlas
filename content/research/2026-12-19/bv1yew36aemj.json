@@ -1,0 +1,42 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1yEW36AEMj/",
+  "bvid": "BV1yEW36AEMj",
+  "httpStatus": 200,
+  "code": 0,
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yEW36AEMj",
+  "accessedAt": "2026-12-19T09:54:04.031Z",
+  "sourceSha256": "1b3ab4ea2777324aa4e002a3bffe7081bb576ba5e8d46d3f069d7bbaa68ffdc2",
+  "descriptionSha256": "f79728cdf24dd0948cadf0dd532af60f212baf9ca9e09911a157ffb5708ba852",
+  "declaredImage": "https://i0.hdslb.com/bfs/archive/00b2c730ef66c76cb3735f772f445129a95c518d.jpg",
+  "metadata": {
+    "bvid": "BV1yEW36AEMj",
+    "title": "【开源赛博桌宠】快给你的 Codex/CC/DSH 装个桌宠化身｜跨Agent互动、Computer Use模拟动画、跟随音乐起舞【B站AI创造公开赛】",
+    "owner": {
+      "name": "SeASnAkEss",
+      "mid": 486682682
+    },
+    "pubdate": 1794316192,
+    "duration": 247
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/00b2c730ef66c76cb3735f772f445129a95c518d.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T09:54:06.274Z",
+    "sha256": "f5bcc773645f9c36a49834470afc4d03c6c8e6de44e05dcce3bc640ea50344f7",
+    "bytes": 303470,
+    "width": 2160,
+    "height": 1214,
+    "format": "jpeg"
+  },
+  "likes": 51,
+  "project": {
+    "url": "https://github.com/seasnakes/gloria-mac-pet/blob/dc3d2d09d492d803a1e36ae7c608b61097bc23f6/README.md",
+    "evidence": {
+      "path": "content/research/2026-12-19/seasnakes-gloria-mac-pet.json",
+      "sha256": "204643cdfeea96c744407175287c91056b3b771bd191a90f490fd7df0d203064",
+      "kind": "browser-metadata-extract"
+    }
+  },
+  "scope": "The official video endpoint supplies the uploader, post identity, original cover and cumulative like count. Publisher links were checked against the pinned project documentation."
+}

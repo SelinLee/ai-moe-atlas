@@ -1,0 +1,51 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "contextUrl": "https://www.bilibili.com/zh-Hans",
+  "contextHttpStatus": 200,
+  "capturedAt": "2026-12-19T09:54:08.091Z",
+  "metric": "total-likes",
+  "source": "bilibili-view-api",
+  "field": "data.stat.like",
+  "scope": "selected-catalog-and-candidates",
+  "videos": [
+    {
+      "bvid": "BV1g3sY63EXr",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1g3sY63EXr",
+      "observedAt": "2026-12-19T09:54:04.054Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "很内向，在工位不敢工作｜kimi酱桌宠",
+      "publisher": "墨末夜羽",
+      "publisherId": 171878754,
+      "publicationDate": "2026-11-19",
+      "pubdate": 1795098101,
+      "likes": 89
+    },
+    {
+      "bvid": "BV1yEW36AEMj",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yEW36AEMj",
+      "observedAt": "2026-12-19T09:54:04.031Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "【开源赛博桌宠】快给你的 Codex/CC/DSH 装个桌宠化身｜跨Agent互动、Computer Use模拟动画、跟随音乐起舞【B站AI创造公开赛】",
+      "publisher": "SeASnAkEss",
+      "publisherId": 486682682,
+      "publicationDate": "2026-11-10",
+      "pubdate": 1794316192,
+      "likes": 51
+    },
+    {
+      "bvid": "BV1XhYM6fETF",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XhYM6fETF",
+      "observedAt": "2026-12-19T09:54:08.091Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "曼波带你装小龙娘！紫璃 Codex 宠物效果与安装",
+      "publisher": "多睡觉DSJ",
+      "publisherId": 206793391,
+      "publicationDate": "2026-09-10",
+      "pubdate": 1789021922,
+      "likes": 439
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://github.com/Jagatees/kiro-buddy/blob/d3859ae17138717f8854f1fb0c4f4a2cd168c7c8/README.md",
+  "publisher": "Jagatees",
+  "accessedAt": "2026-12-19T09:51:33.319Z",
+  "httpStatus": 200,
+  "pinnedDocument": {
+    "path": "README.md",
+    "url": "https://github.com/Jagatees/kiro-buddy/blob/d3859ae17138717f8854f1fb0c4f4a2cd168c7c8/README.md",
+    "rawUrl": "https://raw.githubusercontent.com/Jagatees/kiro-buddy/d3859ae17138717f8854f1fb0c4f4a2cd168c7c8/README.md",
+    "sourceSha256": "efa814986856774633c091c8aee27ba8ede736d7edd312075a4a50e592924929",
+    "gitBlobSha": "4b053e5438b65c6bcb9d115a4ead3edaa0b50f7a",
+    "bytes": 3974,
+    "commit": "d3859ae17138717f8854f1fb0c4f4a2cd168c7c8",
+    "accessedAt": "2026-12-19T09:51:33.319Z",
+    "httpStatus": 200
+  },
+  "files": [
+    {
+      "key": "kiro-buddy-kiro-buddy_package.json",
+      "path": "kiro-buddy/package.json",
+      "url": "https://raw.githubusercontent.com/Jagatees/kiro-buddy/d3859ae17138717f8854f1fb0c4f4a2cd168c7c8/kiro-buddy/package.json",
+      "observedAt": "2026-12-19T09:51:33.851Z",
+      "httpStatus": 200,
+      "sha256": "5d1299544fca9857c638d5ac23566758e5bda4757eb95e3ea77fdd9696b0f3a2",
+      "bytes": 2995,
+      "mime": "text/plain; charset=utf-8",
+      "publication": "https://github.com/Jagatees/kiro-buddy/blob/d3859ae17138717f8854f1fb0c4f4a2cd168c7c8/kiro-buddy/package.json",
+      "commit": "d3859ae17138717f8854f1fb0c4f4a2cd168c7c8",
+      "gitBlobSha": "a9d7919f2ae12b972631f3101630113284162af9"
+    },
+    {
+      "key": "kiro-buddy-kiro-buddy_assets_pet_asking_asking_000.png",
+      "path": "kiro-buddy/assets/pet/asking/asking_000.png",
+      "url": "https://raw.githubusercontent.com/Jagatees/kiro-buddy/d3859ae17138717f8854f1fb0c4f4a2cd168c7c8/kiro-buddy/assets/pet/asking/asking_000.png",
+      "observedAt": "2026-12-19T09:51:33.884Z",
+      "httpStatus": 200,
+      "sha256": "0712630165f93bcd982624ffd3af7d14f57b6f8ad20faa6def600f9bd04010ec",
+      "bytes": 27341,
+      "mime": "image/png",
+      "publication": "https://github.com/Jagatees/kiro-buddy/blob/d3859ae17138717f8854f1fb0c4f4a2cd168c7c8/kiro-buddy/assets/pet/asking/asking_000.png",
+      "commit": "d3859ae17138717f8854f1fb0c4f4a2cd168c7c8",
+      "gitBlobSha": "77db3bd08c9bf8d944cf5e585813af8887f4bdad",
+      "width": 256,
+      "height": 256,
+      "format": "png",
+      "frames": 1
+    }
+  ],
+  "sources": [
+    {
+      "id": "jagatees-kiro-buddy",
+      "publisher": "Jagatees",
+      "kind": "github-readme-image",
+      "publication": "https://github.com/Jagatees/kiro-buddy/blob/d3859ae17138717f8854f1fb0c4f4a2cd168c7c8/README.md",
+      "sourceUrl": "https://github.com/Jagatees/kiro-buddy/blob/d3859ae17138717f8854f1fb0c4f4a2cd168c7c8/README.md",
+      "document": {
+        "url": "https://github.com/Jagatees/kiro-buddy/blob/d3859ae17138717f8854f1fb0c4f4a2cd168c7c8/README.md",
+        "observedAt": "2026-12-19T09:51:33.319Z",
+        "sha256": "efa814986856774633c091c8aee27ba8ede736d7edd312075a4a50e592924929",
+        "commit": "d3859ae17138717f8854f1fb0c4f4a2cd168c7c8",
+        "gitBlob": "4b053e5438b65c6bcb9d115a4ead3edaa0b50f7a",
+        "httpStatus": 200
+      },
+      "declaration": "![Kiro Buddy command hook demo](https://kiro-buddy-website.vercel.app/assets/demo/kiro-buddy-command-hook.gif)",
+      "image": {
+        "key": "buddy-demo",
+        "path": "",
+        "url": "https://kiro-buddy-website.vercel.app/assets/demo/kiro-buddy-command-hook.gif",
+        "observedAt": "2026-12-19T09:51:35.697Z",
+        "httpStatus": 200,
+        "sha256": "6488f416a966ee41388b88793bc7c0da7636e39ee2cb4187d7970baf349c8c2e",
+        "bytes": 6097725,
+        "mime": "image/gif",
+        "width": 760,
+        "height": 494,
+        "format": "gif",
+        "frames": 277,
+        "finalUrl": "https://kiro-buddy-website.vercel.app/assets/demo/kiro-buddy-command-hook.gif"
+      }
+    }
+  ],
+  "scope": "The pinned project README identifies the publisher and declares the demo GIF on its linked website. The original animation and selected repository frame were verified."
+}

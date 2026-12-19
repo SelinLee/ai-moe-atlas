@@ -238898,6 +238898,701 @@
         "attemptedAt": "2026-12-19T09:32:55.678Z",
         "scope": "Verified the public pinned distribution README and original release metadata. The README describes the pet’s visual status feedback and lists Windows and macOS packages. The linked implementation repository returned 404 at review time."
       }
+    },
+    {
+      "id": "kiro-official-ghost-artwork",
+      "category": "sources",
+      "title": {
+        "zh": "Kiro · 官方幽灵吉祥物",
+        "en": "Kiro · Official Ghost Mascot",
+        "ja": "Kiro · 公式ゴーストマスコット"
+      },
+      "sourceTitle": "About - Kiro",
+      "publisher": "Kiro",
+      "url": "https://kiro.dev/about/",
+      "summary": {
+        "zh": "Kiro 官网在团队介绍中标注的幽灵吉祥物。可查看官网 PNG 和 Kiro Crew 固定版本中的 8 张矢量姿势。",
+        "en": "The ghost mascot identified on Kiro’s About page. See the published PNG and eight vector poses in the pinned Kiro Crew source.",
+        "ja": "Kiro の About ページが公式マスコットとして示すゴースト。公開 PNG と、Kiro Crew 固定版の8種のベクターポーズを確認できます。"
+      },
+      "rights": {
+        "zh": "原图可从 Kiro 的公开页面打开。Kiro IDE、CLI 与 Kiro Crew 的软件条款分别记录，吉祥物图件的独立展示、转载和再分发条件待核。",
+        "en": "Open the creator-published artwork at Kiro. The IDE, CLI and Crew software terms are documented. Separate display and redistribution terms for the mascot remain unconfirmed.",
+        "ja": "Kiro の公開ページから元画像を参照。IDE、CLI、Crew のソフトウェア条件を記録しています。マスコットの個別掲載・転載・再配布条件は確認待ち。"
+      },
+      "publicationDate": null,
+      "evidence": {
+        "path": "content/research/2026-12-19/kiro-official-ghost-artwork.json",
+        "sha256": "566c8dea8fd10f3e3d2aa8ceaefe7f841e86cc63f4ae016153692fd8e982f0c6",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "official-product-launch",
+          "title": "Kiro · Introducing Kiro",
+          "url": "https://kiro.dev/blog/introducing-kiro/"
+        },
+        {
+          "role": "official-vector-artwork",
+          "title": "Kiro Crew · Eight ghost poses",
+          "url": "https://github.com/kirodotdev/KiroCrew/tree/7fe6733e1acf0c305ef003c5f5778df1fa0d6f67/website/src/assets/ghost-poses"
+        },
+        {
+          "role": "product-software-terms",
+          "title": "Kiro · IDE and CLI license",
+          "url": "https://kiro.dev/license/"
+        },
+        {
+          "role": "site-terms",
+          "title": "AWS · Site Terms",
+          "url": "https://aws.amazon.com/terms/"
+        },
+        {
+          "role": "crew-software-terms",
+          "title": "Kiro Crew · Apache-2.0",
+          "url": "https://github.com/kirodotdev/KiroCrew/blob/7fe6733e1acf0c305ef003c5f5778df1fa0d6f67/LICENSE"
+        }
+      ],
+      "addedAt": "2026-12-19",
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T09:49:27.276Z",
+        "scope": "The Kiro About page explicitly labels the published PNG as its ghost mascot. Eight SVG files were matched to Git blobs in the official Kiro Crew repository. The linked IDE/CLI and repository software terms do not establish separate permission to publish the mascot."
+      }
+    },
+    {
+      "id": "kirocrew-app-mochi",
+      "category": "interactive",
+      "publisher": "Kiro Crew",
+      "url": "https://github.com/KiroCrewCaptain/kirocrew-app-mochi/blob/39acfd8d7846354773d548de8fb3e12972aadd97/README.md",
+      "sourceTitle": "Mochi",
+      "title": {
+        "zh": "Mochi · Kiro Crew 官方桌宠",
+        "en": "Mochi · First-party Kiro Crew desktop pet",
+        "ja": "Mochi · Kiro Crew 公式デスクトップペット"
+      },
+      "summary": {
+        "zh": "Kiro Crew 的紫色幽灵桌宠。提供待机、工作、开心和睡眠的矢量原件入口；项目从内置应用迁到独立仓库。",
+        "en": "Kiro Crew’s purple ghost desktop pet. The catalog links the idle, working, happy and sleepy artwork and the project’s move from a built-in to its own repository.",
+        "ja": "Kiro Crew の紫色のゴーストペット。待機、作業中、喜び、睡眠の画像と、内蔵から独立リポジトリへ移った経緯を確認できます。"
+      },
+      "rights": {
+        "zh": "项目采用 Apache-2.0 软件许可，原始桌宠图件和截图从发布者固定版本查看。独立的美术再使用条件待核。",
+        "en": "Apache-2.0 covers the project software. The catalog links the original artwork and screenshot at pinned publisher revisions. Separate artwork reuse terms remain unconfirmed.",
+        "ja": "ソフトウェアは Apache-2.0。元画像とスクリーンショットは、公開元の固定版から参照できます。個別の美術利用条件は確認待ち。"
+      },
+      "publicationDate": null,
+      "evidence": {
+        "path": "content/research/2026-12-19/kirocrew-app-mochi.json",
+        "sha256": "0462fb31b2e55e815857a56dbebc4e5f477b27db6c21ddadf65bb80fcde947f7",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "official-mascot",
+          "title": "Kiro · Official ghost mascot",
+          "url": "https://kiro.dev/about/"
+        },
+        {
+          "role": "official-main-repository",
+          "title": "Kiro Crew · Mochi migration",
+          "url": "https://github.com/kirodotdev/KiroCrew/blob/7fe6733e1acf0c305ef003c5f5778df1fa0d6f67/website/src/apps/mochi/README.md"
+        },
+        {
+          "role": "official-appearance-manifest",
+          "title": "Kiro Crew · Default Mochi manifest",
+          "url": "https://github.com/kirodotdev/KiroCrew/blob/7fe6733e1acf0c305ef003c5f5778df1fa0d6f67/website/src/apps/mochi/assets/appearances/default-mochi/manifest.json"
+        },
+        {
+          "role": "project-code-license",
+          "title": "Mochi · Apache-2.0",
+          "url": "https://github.com/KiroCrewCaptain/kirocrew-app-mochi/blob/39acfd8d7846354773d548de8fb3e12972aadd97/LICENSE"
+        },
+        {
+          "role": "creator-pet-appearance",
+          "title": "Mochi · idle",
+          "url": "https://github.com/KiroCrewCaptain/kirocrew-app-mochi/blob/39acfd8d7846354773d548de8fb3e12972aadd97/ui/src/assets/animations/mochi_idle.svg"
+        },
+        {
+          "role": "creator-pet-appearance",
+          "title": "Mochi · working",
+          "url": "https://github.com/KiroCrewCaptain/kirocrew-app-mochi/blob/39acfd8d7846354773d548de8fb3e12972aadd97/ui/src/assets/animations/mochi_working.svg"
+        },
+        {
+          "role": "creator-pet-appearance",
+          "title": "Mochi · happy",
+          "url": "https://github.com/KiroCrewCaptain/kirocrew-app-mochi/blob/39acfd8d7846354773d548de8fb3e12972aadd97/ui/src/assets/animations/mochi_done.svg"
+        },
+        {
+          "role": "creator-pet-appearance",
+          "title": "Mochi · sleepy",
+          "url": "https://github.com/KiroCrewCaptain/kirocrew-app-mochi/blob/39acfd8d7846354773d548de8fb3e12972aadd97/ui/src/assets/animations/mochi_sleeping.svg"
+        }
+      ],
+      "addedAt": "2026-12-19",
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T09:53:17.439Z",
+        "scope": "The Kiro Crew source explicitly names its first-party successor repository. The default appearance manifest identifies Mochi and the selected states. The idle, working and happy SVGs match the copies in the Crew source byte for byte. The original README screenshot and artwork-specific source bytes were retained as evidence."
+      }
+    },
+    {
+      "id": "ethanvibe-kiro-desktop-pet",
+      "category": "interactive",
+      "publisher": "Ethanvibe",
+      "url": "https://github.com/Ethanvibe/kiro-desktop-pet/blob/dd1bcedb01c54c02c90fc71f3639f9eecad8445a/README.md",
+      "sourceTitle": "Kiro Desktop Pet",
+      "title": {
+        "zh": "Kiro Desktop Pet · 商务与休闲双造型",
+        "en": "Kiro Desktop Pet · Business and Casual",
+        "ja": "Kiro Desktop Pet · ビジネスとカジュアルの2衣装"
+      },
+      "summary": {
+        "zh": "Ethanvibe 发布的 Kiro Crew 社区扩展，在 macOS 桌面悬浮。两套造型可点击切换，项目提供固定版界面截图。",
+        "en": "Ethanvibe’s community extension floats on the macOS desktop as part of Kiro Crew. Clicking switches between two outfits. The catalog links the pinned project screenshot.",
+        "ja": "Ethanvibe の Kiro Crew 向けコミュニティ拡張。macOS のデスクトップに浮かび、クリックで2種類の衣装を切り替えられます。"
+      },
+      "rights": {
+        "zh": "项目列出 MIT 许可。界面截图和两套造型链接发布者原件，图件独立再使用条件待核。",
+        "en": "The project lists MIT. The screenshot and both outfits link to the publisher’s files. Separate artwork reuse terms remain unconfirmed.",
+        "ja": "プロジェクトは MIT と記載。画面と2種類の衣装は公開元のファイルへリンクし、画像の個別利用条件は確認待ち。"
+      },
+      "publicationDate": null,
+      "evidence": {
+        "path": "content/research/2026-12-19/ethanvibe-kiro-desktop-pet.json",
+        "sha256": "41eddef6015b271fda2d36a8caa88931a2df03fa9a5f2014bb50ded8d755ac91",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "official-project",
+          "title": "Kiro Crew · Official website",
+          "url": "https://kiro.dev/crew/"
+        },
+        {
+          "role": "project-code-license",
+          "title": "MIT · project license",
+          "url": "https://github.com/Ethanvibe/kiro-desktop-pet/blob/dd1bcedb01c54c02c90fc71f3639f9eecad8445a/LICENSE"
+        },
+        {
+          "role": "project-app-manifest",
+          "title": "Kiro Desktop Pet · App manifest",
+          "url": "https://github.com/Ethanvibe/kiro-desktop-pet/blob/dd1bcedb01c54c02c90fc71f3639f9eecad8445a/app/app.json"
+        },
+        {
+          "role": "published-project-artwork",
+          "title": "Ethanvibe · business outfit",
+          "url": "https://github.com/Ethanvibe/kiro-desktop-pet/blob/dd1bcedb01c54c02c90fc71f3639f9eecad8445a/app/ui/assets/business.png"
+        },
+        {
+          "role": "published-project-artwork",
+          "title": "Ethanvibe · casual outfit",
+          "url": "https://github.com/Ethanvibe/kiro-desktop-pet/blob/dd1bcedb01c54c02c90fc71f3639f9eecad8445a/app/ui/assets/casual.png"
+        }
+      ],
+      "addedAt": "2026-12-19",
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T09:51:32.295Z",
+        "scope": "Pinned project documentation and app manifest name the two outfits and identify the macOS runtime. The project screenshot and both PNGs match their Git blobs."
+      }
+    },
+    {
+      "id": "totoshko88-kiro-crew-gnome",
+      "category": "interactive",
+      "publisher": "totoshko88",
+      "url": "https://github.com/totoshko88/kiro-crew-gnome/blob/ae71bba716250a8d01288c7d125453ae575e41f0/README.md",
+      "sourceTitle": "Kiro Crew — command your crew from the GNOME top bar",
+      "title": {
+        "zh": "Kiro Crew · GNOME 状态栏幽灵",
+        "en": "Kiro Crew · GNOME status ghost",
+        "ja": "Kiro Crew · GNOME トップバーのゴースト"
+      },
+      "summary": {
+        "zh": "第三方 GNOME 扩展，以顶部栏的小幽灵显示 Kiro Crew 会话状态。作者原帖附实际状态栏与面板截图。",
+        "en": "A third-party GNOME extension with a small ghost in the top bar showing Kiro Crew session activity. The author’s screenshot shows the bar and status panel.",
+        "ja": "トップバーの小さなゴーストが Kiro Crew のセッション状態を知らせるサードパーティー製 GNOME 拡張。公開元にバーとパネルの画像があります。"
+      },
+      "rights": {
+        "zh": "README 标明软件为 GPL-2.0-or-later。截图和图标以发布者原件为准，图件独立再使用条件待核。",
+        "en": "The README states GPL-2.0-or-later for the software. Open the screenshot or icon at the publisher. Separate artwork reuse terms remain unconfirmed.",
+        "ja": "README はソフトウェアを GPL-2.0-or-later と記載。スクリーンショットとアイコンは公開元へリンクし、個別の利用条件は確認待ち。"
+      },
+      "publicationDate": null,
+      "evidence": {
+        "path": "content/research/2026-12-19/totoshko88-kiro-crew-gnome.json",
+        "sha256": "dd214bfebedb3c26506998272b7a8c8c16d355cef8f10aa49cb4646d5573a7e6",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "official-project",
+          "title": "Kiro Crew · Official website",
+          "url": "https://kiro.dev/crew/"
+        },
+        {
+          "role": "extension-listing",
+          "title": "GNOME Extensions · Kiro Crew",
+          "url": "https://extensions.gnome.org/extension/11123/kiro-crew/"
+        },
+        {
+          "role": "project-code-license",
+          "title": "Kiro Crew GNOME · GPL",
+          "url": "https://github.com/totoshko88/kiro-crew-gnome/blob/ae71bba716250a8d01288c7d125453ae575e41f0/LICENSE"
+        }
+      ],
+      "addedAt": "2026-12-19",
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T09:51:33.400Z",
+        "scope": "The pinned README describes the GNOME status ghost and declares the selected screenshot. The screenshot and icon match their pinned Git objects."
+      }
+    },
+    {
+      "id": "jagatees-kiro-buddy",
+      "category": "interactive",
+      "publisher": "Jagatees",
+      "url": "https://github.com/Jagatees/kiro-buddy/blob/d3859ae17138717f8854f1fb0c4f4a2cd168c7c8/README.md",
+      "sourceTitle": "Kiro Buddy",
+      "publicationDate": null,
+      "title": {
+        "zh": "Kiro Buddy · Kiro 会话状态桌宠",
+        "en": "Kiro Buddy · Kiro session companion",
+        "ja": "Kiro Buddy · Kiro セッション連動ペット"
+      },
+      "summary": {
+        "zh": "第三方浮窗桌宠，利用 Kiro IDE 钩子与 CLI 状态切换动作。发布者动画演示了桌宠收到命令后的反馈。",
+        "en": "A third-party floating pet that reacts to Kiro IDE hooks and CLI activity. The author’s GIF shows how the companion responds to a command.",
+        "ja": "Kiro IDE のフックや CLI の状態に反応する非公式のフローティングペット。公開元の GIF でコマンドへの反応を確認できます。"
+      },
+      "rights": {
+        "zh": "图鉴提供发布者固定版本与原预览。图件独立再使用条件待核。",
+        "en": "The atlas links the publisher’s pinned release and original preview. Separate artwork reuse terms await confirmation.",
+        "ja": "公開元の固定版と元プレビューへリンク。画像の個別再利用条件は確認待ち。"
+      },
+      "evidence": {
+        "path": "content/research/2026-12-19/jagatees-kiro-buddy.json",
+        "sha256": "fa4d4e3a5e587ed7241c0b379925f628f8d4107925b8c813f912812ff173c2d3",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "official-mascot",
+          "title": "Kiro · Official ghost mascot",
+          "url": "https://kiro.dev/about/"
+        },
+        {
+          "role": "project-website",
+          "title": "Kiro Buddy · Publisher website",
+          "url": "https://kiro-buddy-website.vercel.app/"
+        },
+        {
+          "role": "package-listing",
+          "title": "Kiro Buddy · npm",
+          "url": "https://www.npmjs.com/package/@jagatees/kiro-buddy"
+        }
+      ],
+      "addedAt": "2026-12-19",
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T09:51:33.319Z",
+        "scope": "The pinned project README identifies the publisher and declares the demo GIF on its linked website. The original animation and selected repository frame were verified."
+      }
+    },
+    {
+      "id": "momoyeyu-kimi-chan-pet",
+      "category": "interactive",
+      "publisher": "Momoyeyu",
+      "url": "https://github.com/Momoyeyu/kimi-chan-pet/blob/3649a7b7bfa8ea6191938634e69d8ac8945103c3/README.md",
+      "sourceTitle": "kimi-chan pet",
+      "title": {
+        "zh": "Kimi 酱桌宠 · 待机与长笛",
+        "en": "Kimi-chan pet · Idle and flute",
+        "ja": "Kimi ちゃんペット · 待機とフルート"
+      },
+      "summary": {
+        "zh": "墨末夜羽基于 ZipZipPipe 的 Kimi 设计制作的同人桌宠。v1.2.0 文档列出九组动作和 67 帧，可从发布者原件查看待机与长笛动图。",
+        "en": "Momoyeyu’s fan desktop pet based on ZipZipPipe’s Kimi design. Its v1.2.0 documentation lists nine animations and 67 frames, with the author’s idle and flute previews.",
+        "ja": "ZipZipPipe の Kimi をもとに墨末夜羽が制作したファン作品。v1.2.0 の説明では9種類・67フレーム。待機とフルートの公開プレビューを確認できます。"
+      },
+      "rights": {
+        "zh": "ZipZipPipe 要求署名、非商用，并在 B 站原帖说明可以再创作。Momoyeyu 将新增美术按 CC BY-NC 4.0 发布，辅助代码为 MIT。图鉴链接原件并保留双方署名与许可说明。",
+        "en": "ZipZipPipe requests attribution and non-commercial use and states that adaptations are welcome. Momoyeyu uses CC BY-NC 4.0 for the added artwork and MIT for helper code. Links retain both creators and their terms.",
+        "ja": "ZipZipPipe は作者表記と非商用を求め、二次創作を認めています。Momoyeyu の追加素材は CC BY-NC 4.0、補助コードは MIT。両者の出典と条件を記録しています。"
+      },
+      "publicationDate": null,
+      "evidence": {
+        "path": "content/research/2026-12-19/momoyeyu-kimi-chan-pet.json",
+        "sha256": "ea012baee6d1992b76019aab6e2cb6e86225a9633c9f6578f9e3196b138be4e7",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "creator-original-artwork",
+          "title": "ZipZipPipe · AI娘化 第 6 页",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "upstream-derivative-use-statement",
+          "title": "ZipZipPipe · 素材分享与再创作",
+          "url": "https://www.bilibili.com/video/BV1bARXBYEZz/"
+        },
+        {
+          "role": "artwork-notice",
+          "title": "Momoyeyu · Attribution and artwork scope",
+          "url": "https://github.com/Momoyeyu/kimi-chan-pet/blob/3649a7b7bfa8ea6191938634e69d8ac8945103c3/NOTICE.md"
+        },
+        {
+          "role": "artwork-license",
+          "title": "Momoyeyu · CC BY-NC 4.0",
+          "url": "https://github.com/Momoyeyu/kimi-chan-pet/blob/3649a7b7bfa8ea6191938634e69d8ac8945103c3/LICENSE"
+        },
+        {
+          "role": "project-code-license",
+          "title": "Momoyeyu · MIT helper code",
+          "url": "https://github.com/Momoyeyu/kimi-chan-pet/blob/3649a7b7bfa8ea6191938634e69d8ac8945103c3/LICENSE-CODE"
+        },
+        {
+          "role": "creator-flute-preview",
+          "title": "Kimi-chan · Flute preview",
+          "url": "https://github.com/Momoyeyu/kimi-chan-pet/blob/3649a7b7bfa8ea6191938634e69d8ac8945103c3/assets/flute_playing-preview.gif"
+        },
+        {
+          "role": "creator-video",
+          "title": "墨末夜羽 · Kimi-chan pet demo",
+          "url": "https://www.bilibili.com/video/BV1g3sY63EXr/"
+        }
+      ],
+      "addedAt": "2026-12-19",
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T09:54:54.244Z",
+        "scope": "Creator video and pinned project document identify the same pet. The downstream NOTICE and art/license files identify the exact scope of the licensed preview. The original Pixiv and Bilibili captions were reviewed separately. The README and earlier video describe different frame totals."
+      }
+    },
+    {
+      "id": "seasnakes-gloria-mac-pet",
+      "category": "interactive",
+      "publisher": "seasnakes",
+      "url": "https://github.com/seasnakes/gloria-mac-pet/blob/dc3d2d09d492d803a1e36ae7c608b61097bc23f6/README.md",
+      "sourceTitle": "GLORIA",
+      "title": {
+        "zh": "GLORIA · 多角色 Agent 桌宠",
+        "en": "GLORIA · Multi-character agent pets",
+        "ja": "GLORIA · 複数キャラのエージェントペット"
+      },
+      "summary": {
+        "zh": "四个角色用不同的表现方式反馈编码助手忙闲，从逐帧动画到 Live2D、照片骨骼绑定和实时 3D。图鉴保留作者的项目图标、角色对照和发布视频入口。",
+        "en": "Four companions visualize agent activity using frame animation, Live2D, photo rigging and realtime 3D. The atlas links the creator’s icon, cast sheet and demo.",
+        "ja": "コーディング支援の状態を4体のペットで表示。フレームアニメ、Live2D、写真のリグ、リアルタイム3Dを使い分けます。公開元のアイコン、キャラ紹介とデモへリンク。"
+      },
+      "rights": {
+        "zh": "项目代码采用 MIT。作者另列各角色来源，GLORIA 自制精灵图保留所有权利，其余角色和标志依各自出处的条件。",
+        "en": "The code uses MIT. The creator documents each character’s source and reserves all rights for the original GLORIA sprites. Other artworks and marks follow their own terms.",
+        "ja": "コードは MIT。作者が各キャラの出典を記載し、オリジナルの GLORIA スプライトの権利を留保。その他のキャラやマークは個別の条件に従います。"
+      },
+      "publicationDate": null,
+      "evidence": {
+        "path": "content/research/2026-12-19/seasnakes-gloria-mac-pet.json",
+        "sha256": "204643cdfeea96c744407175287c91056b3b771bd191a90f490fd7df0d203064",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "project-code-license",
+          "title": "GLORIA · MIT",
+          "url": "https://github.com/seasnakes/gloria-mac-pet/blob/dc3d2d09d492d803a1e36ae7c608b61097bc23f6/LICENSE"
+        },
+        {
+          "role": "publisher-cast-preview",
+          "title": "GLORIA · Cast and reactions",
+          "url": "https://github.com/seasnakes/gloria-mac-pet/blob/dc3d2d09d492d803a1e36ae7c608b61097bc23f6/docs/cast.png"
+        },
+        {
+          "role": "creator-video",
+          "title": "SeASnAkEss · GLORIA demo",
+          "url": "https://www.bilibili.com/video/BV1yEW36AEMj/"
+        }
+      ],
+      "addedAt": "2026-12-19",
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T09:54:55.031Z",
+        "scope": "The creator’s video links the project. The pinned README separates code and individual artworks and explicitly reserves rights in the original GLORIA sprites. The project icon and cast preview match their exact Git objects."
+      }
+    },
+    {
+      "id": "zili-codex-pet",
+      "category": "interactive",
+      "publisher": "2846182283",
+      "url": "https://github.com/2846182283/zili-codex-pet/blob/2fb1dd5ec8fba10de775c9ee5f3111bc5cfd7af5/README.md",
+      "sourceTitle": "紫璃 Codex Pet",
+      "title": {
+        "zh": "紫璃 · Codex 龙娘桌宠",
+        "en": "Zili · Codex desktop dragon girl",
+        "ja": "紫璃 · Codex の竜娘ペット"
+      },
+      "summary": {
+        "zh": "白发紫瞳的小龙娘桌宠。仓库提供挥手动图、动作图集和安装说明，作者视频展示九组动作和十六个视线方向。",
+        "en": "A white-haired, violet-eyed dragon girl for the Codex desktop. The repository links a waving preview, an animation atlas and setup notes. The creator video shows nine actions and sixteen gaze directions.",
+        "ja": "白髪と紫の瞳の Codex 用竜娘ペット。手振りプレビュー、動作アトラスと導入案内を掲載。作者の動画は9種類の動作と16方向の視線を紹介します。"
+      },
+      "rights": {
+        "zh": "发布者说明参考图作者、原帖和许可待补，项目没有为这些图件声明再使用许可。本站提供作者的固定版本与公开预览入口。",
+        "en": "The publisher says the reference creator, original post and reuse terms remain unverified. The atlas links the pinned publication and public preview.",
+        "ja": "参考画像の原作者、元の投稿と利用条件は確認待ちと公開元が記載。図鑑は固定版と公開プレビューにリンクします。"
+      },
+      "publicationDate": null,
+      "evidence": {
+        "path": "content/research/2026-12-19/zili-codex-pet.json",
+        "sha256": "5f0fbf2d580d8649ff62dc311a67df22a4b7efa9b5c24eb8b7bbb08cc5edb997",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "artwork-notice",
+          "title": "Zili · Attribution and reference status",
+          "url": "https://github.com/2846182283/zili-codex-pet/blob/2fb1dd5ec8fba10de775c9ee5f3111bc5cfd7af5/CREDITS.md"
+        },
+        {
+          "role": "creator-video",
+          "title": "多睡觉DSJ · 紫璃 Codex Pet demo",
+          "url": "https://www.bilibili.com/video/BV1XhYM6fETF/"
+        }
+      ],
+      "addedAt": "2026-12-19",
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T09:54:54.226Z",
+        "scope": "The creator video points to the pinned project. The exact animated WebP is declared in the README, and CREDITS describes the unresolved reference origin and artwork terms."
+      }
+    },
+    {
+      "id": "bv1g3sy63exr",
+      "category": "animation",
+      "subtype": "commentary",
+      "title": {
+        "zh": "Kimi 酱桌宠 · 同人动作演示",
+        "en": "Kimi-chan desktop pet · Fan animation demo",
+        "ja": "Kimi ちゃんペット · ファン制作の動作紹介"
+      },
+      "sourceTitle": "很内向，在工位不敢工作｜kimi酱桌宠",
+      "bvid": "BV1g3sY63EXr",
+      "url": "https://www.bilibili.com/video/BV1g3sY63EXr/",
+      "publisher": "墨末夜羽",
+      "summary": {
+        "zh": "墨末夜羽演示 Kimi 酱的待命、奔跑、读书、打瞌睡和长笛动作。原投稿注明 ZipZipPipe 的原画署名和作者的动画加工。",
+        "en": "Momoyeyu demonstrates Kimi-chan’s standby, running, reading, dozing and flute animations, with credits for ZipZipPipe’s original design and the newer animated frames.",
+        "ja": "墨末夜羽が待機、走り、読書、居眠りとフルートの動作を紹介。ZipZipPipe の原案と追加制作の出典を投稿に明記。"
+      },
+      "rights": {
+        "zh": "图鉴提供原投稿、发布者和封面。角色、视频画面与声音的使用条件以对应权利方说明为准。",
+        "en": "Links lead to the original upload, creator and cover. Character artwork, footage and audio follow their respective rights holders’ terms.",
+        "ja": "元の投稿、公開元とカバーへリンク。キャラ画像・映像・音声の利用条件は各権利者の案内に従います。"
+      },
+      "publicationDate": "2026-11-19",
+      "publishedAt": "2026-11-19T14:21:41.000Z",
+      "publicationDateBasis": "bilibili-view-api",
+      "durationSeconds": 27,
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "墨末夜羽",
+          "url": "https://space.bilibili.com/171878754"
+        },
+        {
+          "role": "creator-project",
+          "title": "kimi-chan pet",
+          "url": "https://github.com/Momoyeyu/kimi-chan-pet/blob/3649a7b7bfa8ea6191938634e69d8ac8945103c3/README.md"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1g3sy63exr.json",
+        "sha256": "312c59eaeac88043efc36c6f487fb46b85664aedb5e8815ccbcc96ea740c2da0",
+        "kind": "browser-metadata-extract"
+      },
+      "likes": {
+        "count": 89,
+        "observedAt": "2026-12-19T09:54:04.054Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1g3sY63EXr",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-desktop-pet-demos.json",
+          "sha256": "6f1e7c27daa64cccf5660d8a0d59191b57608edcedbbb95febcc8707ceccfb47",
+          "kind": "browser-metadata-extract"
+        }
+      },
+      "addedAt": "2026-12-19",
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T09:54:04.054Z",
+        "scope": "The official video endpoint supplies the uploader, post identity, original cover and cumulative like count. Publisher links were checked against the pinned project documentation."
+      }
+    },
+    {
+      "id": "bv1yew36aemj",
+      "category": "animation",
+      "subtype": "commentary",
+      "title": {
+        "zh": "GLORIA · 四种桌宠动画演示",
+        "en": "GLORIA · Four desktop pet animation styles",
+        "ja": "GLORIA · 4種類のペットアニメーション"
+      },
+      "sourceTitle": "【开源赛博桌宠】快给你的 Codex/CC/DSH 装个桌宠化身｜跨Agent互动、Computer Use模拟动画、跟随音乐起舞【B站AI创造公开赛】",
+      "bvid": "BV1yEW36AEMj",
+      "url": "https://www.bilibili.com/video/BV1yEW36AEMj/",
+      "publisher": "SeASnAkEss",
+      "summary": {
+        "zh": "发布者演示 GLORIA、Doro、乌萨奇和 GrokBot 的四种动画方式，并展示助手状态和角色传递信封的画面。",
+        "en": "The publisher demonstrates four animation approaches for GLORIA, Doro, Usagi and GrokBot, including status feedback and envelope handoffs.",
+        "ja": "GLORIA、Doro、うさぎ、GrokBot の4種類の表現と、エージェントの状態通知や封筒の受け渡しを公開元が実演。"
+      },
+      "rights": {
+        "zh": "图鉴提供原投稿、发布者和封面。角色、视频画面与声音的使用条件以对应权利方说明为准。",
+        "en": "Links lead to the original upload, creator and cover. Character artwork, footage and audio follow their respective rights holders’ terms.",
+        "ja": "元の投稿、公開元とカバーへリンク。キャラ画像・映像・音声の利用条件は各権利者の案内に従います。"
+      },
+      "publicationDate": "2026-11-10",
+      "publishedAt": "2026-11-10T13:09:52.000Z",
+      "publicationDateBasis": "bilibili-view-api",
+      "durationSeconds": 247,
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "SeASnAkEss",
+          "url": "https://space.bilibili.com/486682682"
+        },
+        {
+          "role": "creator-project",
+          "title": "GLORIA",
+          "url": "https://github.com/seasnakes/gloria-mac-pet/blob/dc3d2d09d492d803a1e36ae7c608b61097bc23f6/README.md"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1yew36aemj.json",
+        "sha256": "3e6088677283acd752f51a2f64d266cafeb64504da661535cebb2722ea30c0a1",
+        "kind": "browser-metadata-extract"
+      },
+      "likes": {
+        "count": 51,
+        "observedAt": "2026-12-19T09:54:04.031Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yEW36AEMj",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-desktop-pet-demos.json",
+          "sha256": "6f1e7c27daa64cccf5660d8a0d59191b57608edcedbbb95febcc8707ceccfb47",
+          "kind": "browser-metadata-extract"
+        }
+      },
+      "addedAt": "2026-12-19",
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T09:54:04.031Z",
+        "scope": "The official video endpoint supplies the uploader, post identity, original cover and cumulative like count. Publisher links were checked against the pinned project documentation."
+      }
+    },
+    {
+      "id": "bv1xhym6fetf",
+      "category": "animation",
+      "subtype": "commentary",
+      "title": {
+        "zh": "紫璃 · Codex 龙娘桌宠动作演示",
+        "en": "Zili · Codex dragon pet animation demo",
+        "ja": "紫璃 · Codex 竜娘ペットの動作紹介"
+      },
+      "sourceTitle": "曼波带你装小龙娘！紫璃 Codex 宠物效果与安装",
+      "bvid": "BV1XhYM6fETF",
+      "url": "https://www.bilibili.com/video/BV1XhYM6fETF/",
+      "publisher": "多睡觉DSJ",
+      "summary": {
+        "zh": "多睡觉DSJ 展示紫璃的九组动作、十六方向视线和安装说明。说明标注画面使用存档动画和示意图。",
+        "en": "多睡觉DSJ shows Zili’s nine actions, sixteen gaze directions and setup with saved animations and diagrams.",
+        "ja": "多睡觉DSJ が紫璃の9種類の動作、16方向の視線と導入手順を、保存済みのアニメと図で紹介。"
+      },
+      "rights": {
+        "zh": "图鉴提供原投稿、发布者和封面。角色、视频画面与声音的使用条件以对应权利方说明为准。",
+        "en": "Links lead to the original upload, creator and cover. Character artwork, footage and audio follow their respective rights holders’ terms.",
+        "ja": "元の投稿、公開元とカバーへリンク。キャラ画像・映像・音声の利用条件は各権利者の案内に従います。"
+      },
+      "publicationDate": "2026-09-10",
+      "publishedAt": "2026-09-10T06:32:02.000Z",
+      "publicationDateBasis": "bilibili-view-api",
+      "durationSeconds": 208,
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "多睡觉DSJ",
+          "url": "https://space.bilibili.com/206793391"
+        },
+        {
+          "role": "creator-project",
+          "title": "紫璃 Codex Pet",
+          "url": "https://github.com/2846182283/zili-codex-pet/blob/2fb1dd5ec8fba10de775c9ee5f3111bc5cfd7af5/README.md"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1xhym6fetf.json",
+        "sha256": "c5ceee26ed36b21a8ad49f5f49a4722036ba6f77ea6cda06c5bea9c31f6c287d",
+        "kind": "browser-metadata-extract"
+      },
+      "likes": {
+        "count": 439,
+        "observedAt": "2026-12-19T09:54:08.091Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XhYM6fETF",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-desktop-pet-demos.json",
+          "sha256": "6f1e7c27daa64cccf5660d8a0d59191b57608edcedbbb95febcc8707ceccfb47",
+          "kind": "browser-metadata-extract"
+        }
+      },
+      "addedAt": "2026-12-19",
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T09:54:08.091Z",
+        "scope": "The official video endpoint supplies the uploader, post identity, original cover and cumulative like count. Publisher links were checked against the pinned project documentation."
+      }
     }
   ],
   "interactiveStarEvidence": {
