@@ -350,6 +350,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 
 ### 🧩 可动模型与绑定
 
+12 套 LangCore 绑定已接入对应立绘。逐件核对项目原图、本站存档及可展示审查的 SHA-256，沿用带原作者署名的预览。DeepSeek 清单版使用清单立绘。LangCore 命名为 Seedance 娘的绑定使用豆包／Seed 条目的同一张原图，可从两页互相打开。 [LangCore 模型目录](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs&type=langcore) · [豆包／Seed 原图](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-doubao/)
+
 将 LangCore 的 17 套角色包收入模型目录。每套都有试玩入口、作者原图、固定版绑定文件及逐包许可。已核对 17 张原图的 SHA-256，并确认线上试玩与仓库版本的绑定数据一致。线上使用的部分贴图转为 WebP，贴图路径另存证据。 [LangCore 模型目录](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs&type=langcore) · [工作台](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#misakago-langcore-live2d-studio)
 
 收录 Hidcote 的鲸鲸分层角色包和大颗乃two 发布的 GPT 龙娘 YSM v1.0。鲸鲸的 48 张透明图层逐件匹配固定版本，并在 LangCore Studio 中确认指针跟随。GPT 龙娘附 YSM、Blockbench 工程、公开 ZIP 和许可文件。模型目录可按 LangCore 或 YSM 过滤。 [鲸鲸分层包](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#hidcote-jingjing-langcore-rig) · [GPT 龙娘 YSM](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#daketo-gpt-dragon-ysm)
@@ -621,6 +623,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 <a id="desktop-pets"></a>
 
 ### 🐾 桌宠与交互项目
+
+可查看 DSH Plugin Pet 固定版源码里的 14 款内置 SVG，默认形象为蓝色 Blob。Codex Pet 补上托盘图标的出处，图标取自所选宠物的静帧。DeskPet 补上项目对代码和图件的使用条件说明，Ibera 仍提供固定版示例包入口。 [DSH Plugin Pet](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#c-ling-dsh-plugin-pet) · [Codex Pet](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#polaris-codex-pet) · [DeskPet](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#ikentrock-deskpet-cross-platform) · [逐件核验](../content/research/2026-12-19/desktop-pet-inline-artwork-and-rights.json)
 
 收录 Misakago 的 LangCore Studio 工作台和桌宠模式说明，附固定版截图、鲸鲸试玩入口及逐包署名。代码采用 AGPL-3.0，内置美术的使用条件按素材条款查看。 [LangCore Studio](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#misakago-langcore-live2d-studio) · [鲸鲸试玩](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#hidcote-jingjing-langcore-rig)
 

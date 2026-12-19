@@ -350,6 +350,8 @@ GPT 白竜娘と Claude のチャットスタンプを追加。 [GPT 白竜娘](
 
 ### 🧩 可動モデルとリギング
 
+LangCore の12リグに対応する立ち絵を表示。固定版の原画、図鑑の原本、掲載確認記録の SHA-256 が一致し、作者名付きのプレビューを使用しています。DeepSeek のメモ版にはチェックリストを持つ立ち絵を採用。LangCore の Seedance リグと豆包／Seed の項目は同じ原画を使い、相互にリンクしています。 [LangCore モデル](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs&type=langcore) · [豆包／Seed の原画](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-doubao/)
+
 LangCore の17パックをモデル一覧に追加。試用ページ、作者の原画、固定版リグ、パック別利用条件にリンクします。原画17点の SHA-256 と、公開デモと固定版のリグ設定を照合。配信時に WebP 化されたテクスチャのパスは別途記録しています。 [LangCore モデル一覧](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs&type=langcore) · [スタジオ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#misakago-langcore-live2d-studio)
 
 Hidcote の鲸鲸分割パックと、大颗乃two が公開した GPT 竜娘 YSM v1.0 を追加。鲸鲸の透過レイヤー48点を固定版と照合し、LangCore Studio でポインター追従を確認しました。GPT 竜娘には YSM、Blockbench プロジェクト、公開 ZIP、ライセンスへのリンクがあります。LangCore と YSM でモデルを絞り込めます。 [鲸鲸の分割パック](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#hidcote-jingjing-langcore-rig) · [GPT 竜娘 YSM](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#daketo-gpt-dragon-ysm)
@@ -621,6 +623,8 @@ Claude の短編やインタラクティブ動画、カバーを含む27件を�
 <a id="desktop-pets"></a>
 
 ### 🐾 ペット・インタラクティブ作品
+
+DSH Plugin Pet の固定版ソースにある内蔵 SVG 14種にリンク。標準の外観は青い Blob です。Codex Pet は選択したペットの静止フレームをトレイに使う実装にリンクしています。DeskPet にはコードと美術素材の利用条件、および Ibera の固定版サンプルへのリンクを掲載しました。 [DSH Plugin Pet](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#c-ling-dsh-plugin-pet) · [Codex Pet](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#polaris-codex-pet) · [DeskPet](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#ikentrock-deskpet-cross-platform) · [出典の確認記録](../content/research/2026-12-19/desktop-pet-inline-artwork-and-rights.json)
 
 Misakago の LangCore Studio とデスクトップペットの案内を追加。固定版のスクリーンショット、鲸鲸の試用ページ、パック別のクレジットを掲載しました。コードは AGPL-3.0、同梱画像は素材ごとの条件に従います。 [LangCore Studio](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#misakago-langcore-live2d-studio) · [鲸鲸を試す](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#hidcote-jingjing-langcore-rig)
 

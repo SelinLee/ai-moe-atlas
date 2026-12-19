@@ -1,0 +1,306 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "observedAt": "2026-12-19T08:20:03.158Z",
+  "sources": [
+    {
+      "target": "c-ling-dsh-plugin-pet",
+      "publication": "https://github.com/c-ling/dsh-plugin-pet/blob/1032489eca0b6df577d9c97b09f60d118458692c/README.md",
+      "publisher": "c-ling",
+      "priorEvidence": {
+        "path": "content/research/2026-12-15/c-ling-dsh-plugin-pet-v3-release.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "4e5db35d6d6e24b3df26cc4a4f8a7315ebb770ab58f6da6e1fd3c406da30cfad"
+      },
+      "sourceUrl": "https://github.com/c-ling/dsh-plugin-pet/blob/1032489eca0b6df577d9c97b09f60d118458692c/lib/client.js#L119-L134",
+      "files": [
+        {
+          "path": "lib/client.js",
+          "url": "https://github.com/c-ling/dsh-plugin-pet/blob/1032489eca0b6df577d9c97b09f60d118458692c/lib/client.js",
+          "rawUrl": "https://raw.githubusercontent.com/c-ling/dsh-plugin-pet/1032489eca0b6df577d9c97b09f60d118458692c/lib/client.js",
+          "commit": "1032489eca0b6df577d9c97b09f60d118458692c",
+          "sha256": "33d4f88e98afd2021338fb91c39237b2ace934ee8c88e2882fb1633fa5e1840d",
+          "gitBlobSha": "b9a20170de4cd9973083b5a4ab61e98d7a76ccf5",
+          "bytes": 183670,
+          "httpStatus": 200,
+          "observedAt": "2026-12-19T08:16:20.282Z"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/c-ling/dsh-plugin-pet/blob/1032489eca0b6df577d9c97b09f60d118458692c/LICENSE",
+          "rawUrl": "https://raw.githubusercontent.com/c-ling/dsh-plugin-pet/1032489eca0b6df577d9c97b09f60d118458692c/LICENSE",
+          "commit": "1032489eca0b6df577d9c97b09f60d118458692c",
+          "sha256": "883252789e40669f7b6b7e88add2dd7229a151c90c4d569654e03d2ce3d62064",
+          "gitBlobSha": "ea8d9b47212461f0e211c0ade18dd11bca946c43",
+          "bytes": 1065,
+          "httpStatus": 200,
+          "observedAt": "2026-12-19T08:18:19.937Z"
+        }
+      ],
+      "defaultBuiltin": {
+        "id": "blob",
+        "line": 1542
+      },
+      "builtins": [
+        {
+          "id": "blob",
+          "line": 120,
+          "sha256": "f4f42d45441d739d741394b3e7bbd8e5f73de20a1bc32bb5a4af641a57a023da",
+          "bytes": 1623,
+          "viewBox": [
+            0,
+            0,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "cat",
+          "line": 121,
+          "sha256": "b6c8ea053e11cbced314da3f3b0ae84581ce5c52f466e49ff9203ad23a9110ed",
+          "bytes": 2016,
+          "viewBox": [
+            0,
+            0,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "duck",
+          "line": 122,
+          "sha256": "381d82c157e4400d3953fb4826d4210d6be3b56704cdc39ab985dc745fba0841",
+          "bytes": 1433,
+          "viewBox": [
+            0,
+            0,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "robot",
+          "line": 123,
+          "sha256": "9b6bf7912c3508206d1cd21df0f831e505a82ccec352e1e976a1bdb2990e3f9b",
+          "bytes": 2046,
+          "viewBox": [
+            0,
+            0,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "axolotl",
+          "line": 124,
+          "sha256": "2b1033e18cd59eaa5a4d7d2e3838c1712ce332b4be31a583d43408798ffe9531",
+          "bytes": 2571,
+          "viewBox": [
+            0,
+            0,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "ghost",
+          "line": 125,
+          "sha256": "35bc76ac69ae9ed1828abef7fab67e02928ed70ae16c89dceb0384c8b3bd225d",
+          "bytes": 1890,
+          "viewBox": [
+            0,
+            0,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "panda",
+          "line": 126,
+          "sha256": "55ef491c33821845ed710ad1f435128fd3d48679c9155797b9d3da08c6ca3819",
+          "bytes": 1930,
+          "viewBox": [
+            0,
+            0,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "shiba",
+          "line": 127,
+          "sha256": "8357ac2076a4eea96e8c621fa0e42f387163202da6f900df26f5128006e9461d",
+          "bytes": 1805,
+          "viewBox": [
+            0,
+            0,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "fox",
+          "line": 128,
+          "sha256": "d14e4cf7d2b67f28532966c34226343d06aa69f926fd3fb3fdd0e63bc986def5",
+          "bytes": 1773,
+          "viewBox": [
+            0,
+            0,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "bunny",
+          "line": 129,
+          "sha256": "65b4da4f4160daf3ba5be498e5e0a666a621deea79a66179cd9e09b8c0b603bd",
+          "bytes": 2009,
+          "viewBox": [
+            0,
+            0,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "penguin",
+          "line": 130,
+          "sha256": "6584d07fc8fc9fad040096d41de94800fd5efeaaa6227bafe02770608c07e6a7",
+          "bytes": 1459,
+          "viewBox": [
+            0,
+            0,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "frog",
+          "line": 131,
+          "sha256": "2f905fa01c1829b52959b6092df8ab1f772dcbb24f7d0fce249c2b66ffba25e3",
+          "bytes": 1829,
+          "viewBox": [
+            0,
+            0,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "owl",
+          "line": 132,
+          "sha256": "885fc3fc65e8b607cababe67bcadd4717e432585d51927cdc0607f40346f6c5d",
+          "bytes": 1630,
+          "viewBox": [
+            0,
+            0,
+            64,
+            64
+          ]
+        },
+        {
+          "id": "slime",
+          "line": 133,
+          "sha256": "93c057249494aeeea72b940bb9620b236f50425a6131940e8051d2fd1732213b",
+          "bytes": 1878,
+          "viewBox": [
+            0,
+            0,
+            64,
+            64
+          ]
+        }
+      ],
+      "scope": "The 14 visual definitions are inline SVGs in the pinned release. The plugin uses blob as the default and fallback. Atlas links the original definitions while separate artwork reuse terms are unconfirmed."
+    },
+    {
+      "target": "polaris-codex-pet",
+      "publication": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/README.md",
+      "publisher": "POLARIS0824",
+      "priorEvidence": {
+        "path": "content/research/2026-12-16/polaris-codex-pet-state-templates.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "c63b6eaa9a2e0a54914daeb19614098c5b1b8b18024d742778311cac2118eaf9"
+      },
+      "sourceUrl": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/src/codex_pet/app.py#L826",
+      "files": [
+        {
+          "path": "src/codex_pet/tray.py",
+          "url": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/src/codex_pet/tray.py",
+          "rawUrl": "https://raw.githubusercontent.com/POLARIS0824/Codex-Pet/84ab60c1595f5f11d0f70541d134e0d67226540e/src/codex_pet/tray.py",
+          "commit": "84ab60c1595f5f11d0f70541d134e0d67226540e",
+          "sha256": "c10fe58d1b1bf674c14428524728afb5cfc7eb89c86e9395da1ad1c941b0b4ae",
+          "gitBlobSha": "f3e5cf06f9a02a18b839374882c89222540e9b15",
+          "bytes": 16518,
+          "httpStatus": 200,
+          "observedAt": "2026-12-19T08:16:20.282Z"
+        },
+        {
+          "path": "src/codex_pet/app.py",
+          "url": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/src/codex_pet/app.py",
+          "rawUrl": "https://raw.githubusercontent.com/POLARIS0824/Codex-Pet/84ab60c1595f5f11d0f70541d134e0d67226540e/src/codex_pet/app.py",
+          "commit": "84ab60c1595f5f11d0f70541d134e0d67226540e",
+          "sha256": "54cc0fb6c09f610df11d0ff380f64eee5c970abfa2020ee58e527e10fca7774f",
+          "gitBlobSha": "ff9fdad41de2f7a6f720b27bd08f86064a1356da",
+          "bytes": 38553,
+          "httpStatus": 200,
+          "observedAt": "2026-12-19T08:18:19.967Z"
+        }
+      ],
+      "fallbackIcon": {
+        "width": 32,
+        "height": 32,
+        "line": 77
+      },
+      "importedFrameLine": 826,
+      "scope": "The launcher draws a filled placeholder at startup and uses the selected pet’s static frame for the tray. The displayed pet art is supplied by the chosen pet pack."
+    },
+    {
+      "target": "ikentrock-deskpet-cross-platform",
+      "publication": "https://github.com/ikentrock/deskpet/blob/12722887a45a57677f429c9eb1b2fd4ea4bed4bf/README.md",
+      "publisher": "ikentrock",
+      "priorEvidence": {
+        "path": "content/research/2026-12-15/ikentrock-deskpet-ibera-atlas-source.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "629af93caeefc5739b00b4c76e60e0d0612cd136d7291c848140fd39b72bfe2d"
+      },
+      "sourceUrl": "https://github.com/ikentrock/deskpet/blob/12722887a45a57677f429c9eb1b2fd4ea4bed4bf/README.md#licensing",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/ikentrock/deskpet/blob/12722887a45a57677f429c9eb1b2fd4ea4bed4bf/README.md",
+          "rawUrl": "https://raw.githubusercontent.com/ikentrock/deskpet/12722887a45a57677f429c9eb1b2fd4ea4bed4bf/README.md",
+          "commit": "12722887a45a57677f429c9eb1b2fd4ea4bed4bf",
+          "sha256": "bfffb5d3d2e1e17f04cf47c6a2efab2d36902201ee4a69381f9f75f8ba4bd24e",
+          "gitBlobSha": "fe64b3f177155b79506ea750457d76e8ef914fa0",
+          "bytes": 5529,
+          "httpStatus": 200,
+          "observedAt": "2026-12-19T08:18:19.973Z"
+        },
+        {
+          "path": "NOTICE",
+          "url": "https://github.com/ikentrock/deskpet/blob/12722887a45a57677f429c9eb1b2fd4ea4bed4bf/NOTICE",
+          "rawUrl": "https://raw.githubusercontent.com/ikentrock/deskpet/12722887a45a57677f429c9eb1b2fd4ea4bed4bf/NOTICE",
+          "commit": "12722887a45a57677f429c9eb1b2fd4ea4bed4bf",
+          "sha256": "52345255334d60203612b16853dd0a17d901152f6065e372bac063e768530779",
+          "gitBlobSha": "644e23beb10bb39a276a78df39837b13ea121832",
+          "bytes": 491,
+          "httpStatus": 200,
+          "observedAt": "2026-12-19T08:16:20.282Z"
+        }
+      ],
+      "maintainerIssue": {
+        "id": "desk-asset-rules",
+        "url": "https://github.com/ikentrock/deskpet/issues/4",
+        "finalUrl": "https://github.com/ikentrock/deskpet/issues/4",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T08:18:25.789Z",
+        "sha256": "a0cb91eb65cee92db486f05bccc899ae4f6cfec2fe6c620a88eeed6760651fce",
+        "bytes": 171381,
+        "title": "Define pet bundle format and asset licensing rules",
+        "contentPresent": true,
+        "publisher": "ikentrock"
+      },
+      "scope": "The runtime README limits its license scope to source code. The maintainer tracks asset terms in issue 4. The existing fixed Ibera example remains an archive link."
+    }
+  ]
+}

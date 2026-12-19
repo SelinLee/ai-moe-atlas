@@ -91567,14 +91567,14 @@
         "ja": "DSH Plugin Pet · カスタムアトラス"
       },
       "summary": {
-        "zh": "桌宠会随 DeepSeek Harness 会话状态切换动作，也支持自带图片与 Codex 图集。v3.0.0 对应 DSH 0.3.0-rc.1 及以上，0.2.x 对应 v2.0.0。",
-        "en": "The pet changes animations with DeepSeek Harness sessions and supports custom images and Codex atlases. Use the v3.0.0 release for DSH 0.3.0-rc.1 and later, or v2.0.0 for DSH 0.2.x.",
-        "ja": "DeepSeek Harness のセッション状態に応じて動き、任意の画像や Codex アトラスに対応。DSH 0.3.0-rc.1 以降は v3.0.0、0.2.x は v2.0.0 に対応します。"
+        "zh": "随 DeepSeek Harness 会话状态切换动作，支持 14 款内置形象、自带图片与 Codex 图集。v3.0.0 对应 DSH 0.3.0-rc.1 及以上，0.2.x 对应 v2.0.0。",
+        "en": "A DeepSeek Harness companion with 14 built-in appearances, custom images and Codex atlases. Use v3.0.0 with DSH 0.3.0-rc.1 or later and v2.0.0 with 0.2.x.",
+        "ja": "DeepSeek Harness の状態に連動するデスクトップペット。14 種の内蔵外観、持ち込み画像、Codex アトラスに対応。DSH 0.3.0-rc.1 以降は v3.0.0、0.2.x は v2.0.0。"
       },
       "rights": {
-        "zh": "项目代码使用 MIT。导入图集按各自素材条款使用。",
-        "en": "Code uses MIT. Imported atlases follow their own asset terms.",
-        "ja": "コードは MIT。読み込むアトラスには個々の素材条件が適用。"
+        "zh": "项目代码采用 MIT。内置 SVG 可从固定版源码查看，单独美术使用条件待核。导入图集按各自作者条款使用。",
+        "en": "The project uses MIT for its code. See the pinned source for built-in SVGs. Separate artwork terms remain unconfirmed, and imported atlases follow their creators’ terms.",
+        "ja": "コードは MIT。内蔵 SVG は固定版のソースを参照できます。個別の美術利用条件は確認中で、持ち込みアトラスは各作者の条件に従います。"
       },
       "publisher": "c-ling",
       "url": "https://github.com/c-ling/dsh-plugin-pet/blob/1032489eca0b6df577d9c97b09f60d118458692c/README.md",
@@ -91603,6 +91603,11 @@
           "role": "earlier-version-documentation",
           "title": "DSH Plugin Pet · Previous pinned README",
           "url": "https://github.com/c-ling/dsh-plugin-pet/blob/672c068626a460268cc3e5514e9ff912dc5630a6/README.md"
+        },
+        {
+          "role": "built-in-appearance-source",
+          "title": "c-ling · Built-in pet SVG source",
+          "url": "https://github.com/c-ling/dsh-plugin-pet/blob/1032489eca0b6df577d9c97b09f60d118458692c/lib/client.js#L119-L134"
         }
       ],
       "usage": "source-only",
@@ -91637,9 +91642,9 @@
         "ja": "独立したウィンドウで Codex ペットパックを読み込み、9種類の動作を再生。作者は基本画像と各状態の生成テンプレートを公開しています。"
       },
       "rights": {
-        "zh": "图鉴提供固定的项目文档入口。素材授权以图集作者发布说明为准。",
-        "en": "The atlas links the pinned documentation. Artwork permissions follow the atlas creator’s terms.",
-        "ja": "固定版のプロジェクト文書を掲載。画像はアトラス作者の利用条件に従います。"
+        "zh": "托盘图标取自用户选择的宠物图集静帧。图件使用条件以该宠物包作者的说明为准。",
+        "en": "The tray icon uses a still from the selected pet atlas. Artwork use follows the pet pack author’s terms.",
+        "ja": "トレイアイコンは選択したペットのアトラスの静止フレームを使用します。素材はペットパック作者の条件に従います。"
       },
       "publisher": "POLARIS0824",
       "url": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/README.md",
@@ -91648,6 +91653,11 @@
           "role": "creator-animation-template",
           "title": "POLARIS0824 · Nine-state sprite templates",
           "url": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/prompt/README.md"
+        },
+        {
+          "role": "tray-artwork-source",
+          "title": "POLARIS0824 · Tray artwork source",
+          "url": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/src/codex_pet/app.py#L826"
         }
       ],
       "usage": "source-only",
@@ -101853,6 +101863,16 @@
           "role": "creator-published-sample-bundle",
           "title": "DeskPet · Ibera Codex sprite atlas",
           "url": "https://github.com/ikentrock/deskpet/blob/12722887a45a57677f429c9eb1b2fd4ea4bed4bf/pets/Ibera.lynx-pet.zip"
+        },
+        {
+          "role": "asset-license-scope",
+          "title": "DeskPet · Artwork and code terms",
+          "url": "https://github.com/ikentrock/deskpet/blob/12722887a45a57677f429c9eb1b2fd4ea4bed4bf/README.md#licensing"
+        },
+        {
+          "role": "asset-rights-tracking",
+          "title": "DeskPet · Pet bundle licensing discussion",
+          "url": "https://github.com/ikentrock/deskpet/issues/4"
         }
       ],
       "publisher": "ikentrock",
@@ -236455,9 +236475,9 @@
         "ja": "Seedance 娘 · LangCore"
       },
       "summary": {
-        "zh": "LangCore 工作台的 41 层角色包。条目提供试玩、固定版绑定数据、作者原帖及与存档哈希一致的立绘。",
-        "en": "A 41-layer pack in the LangCore studio, with a playable demo, pinned rig, creator’s post and hash-verified source illustration.",
-        "ja": "LangCore Studio の41レイヤーパック。試用ページ、固定版リグ、作者の原投稿、ハッシュ照合済み立ち絵にリンクします。"
+        "zh": "LangCore 将这套 41 层绑定命名为 Seedance 娘。它使用 ZipZipPipe《AI娘化》第 11 张，原图与豆包／Seed 图鉴条目逐字节一致。",
+        "en": "LangCore calls this 41-layer rig Seedance Girl. It uses image 11 of ZipZipPipe’s AI Girls gallery, byte-identical to the Doubao / Seed portrait in the atlas.",
+        "ja": "LangCore で Seedance 娘と呼ばれる41レイヤーのリグ。ZipZipPipe の「AI娘化」11枚目を使い、図鑑の豆包／Seed 原画とバイト単位で一致します。"
       },
       "rights": {
         "zh": "立绘署名 ZipZipPipe，工程逐包说明引用作者的署名与非商业分享条件。展示、改编及再分发按具体图件和作者说明核对。",

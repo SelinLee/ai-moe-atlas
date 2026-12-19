@@ -350,6 +350,8 @@ Find chat stickers, paired reactions and expression variants by character or moo
 
 ### 🧩 Rigged models
 
+Twelve LangCore rigs now display the underlying portraits. The pinned originals matched the SHA-256 in the atlas archive and each display review, so the previews retain their artwork credits. DeepSeek Memo uses the checklist portrait. LangCore’s Seedance rig uses the same original as the Doubao / Seed entry, and the pages link to each other. [LangCore models](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs&type=langcore) · [Doubao / Seed portrait](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-doubao/)
+
 Added all 17 LangCore packs to the rigged model catalog. Each entry has a playable demo, original artwork, pinned rig and the pack-specific terms. All 17 illustrations match the published SHA-256 values, and the live demos use the same rig configuration as the pinned files. The evidence records the optimized WebP texture paths separately. [LangCore models](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs&type=langcore) · [Studio](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#misakago-langcore-live2d-studio)
 
 Added Hidcote’s Jingjing layered character pack and the GPT Dragon Girl YSM v1.0 release by 大颗乃two. All 48 Jingjing layers match the pinned release, and pointer tracking was verified in LangCore Studio. The Dragon Girl entry links the YSM file, editable Blockbench project, public ZIP and license. Filter the model catalog by LangCore or YSM. [Jingjing pack](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#hidcote-jingjing-langcore-rig) · [GPT Dragon Girl YSM](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#daketo-gpt-dragon-ysm)
@@ -621,6 +623,8 @@ Two serials expanded · [冬冰 · AI Relay Station Apartment (23 episodes)](htt
 <a id="desktop-pets"></a>
 
 ### 🐾 Pets & interactive projects
+
+The DSH Plugin Pet entry links to all 14 built-in SVG definitions in the pinned release, including the default blue Blob. Codex Pet links to the tray code that uses the selected pet’s still frame. DeskPet links to the project’s code and artwork terms alongside the pinned Ibera example bundle. [DSH Plugin Pet](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#c-ling-dsh-plugin-pet) · [Codex Pet](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#polaris-codex-pet) · [DeskPet](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#ikentrock-deskpet-cross-platform) · [Source review](../content/research/2026-12-19/desktop-pet-inline-artwork-and-rights.json)
 
 Added Misakago’s LangCore Studio and its desktop pet documentation, with the pinned screenshot, a live Jingjing preview and per-pack credits. Its code uses AGPL-3.0, while bundled artwork follows the asset terms. [LangCore Studio](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#misakago-langcore-live2d-studio) · [Try Jingjing](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#hidcote-jingjing-langcore-rig)
 
