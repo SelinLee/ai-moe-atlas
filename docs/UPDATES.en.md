@@ -36,6 +36,8 @@ SelinLee used AI to make turnarounds, character sheets, doodle avatars and emote
 
 ### 🎨 Character atlas
 
+Reviewed the ComfyUI, OpenCode and Kiro family candidates. The ComfyUI and OpenCode brand pages list logo assets. Kiro’s license page covers IDE and CLI software. Standalone display and redistribution terms for the three fan portraits and Kiro’s official ghost remain unverified. [Family coverage](https://selinlee.github.io/ai-moe-atlas/en/models/) · [Review evidence](../content/research/2026-12-19/family-and-interactive-cover-gap-review.json)
+
 The retired Copilot mascot page now links both original illustrations from GitHub’s 2023 Design Conference article. It preserves the SHA-256 of the two 2500 × 2500 files and the link to the current retirement guidance. [Retired mascot archive](https://selinlee.github.io/ai-moe-atlas/en/characters/github-copilot-retired-mascot/)
 
 Reviewed twenty original chibi and avatar files across five candidate families: Nemotron, MAI, MiniCPM, Kling and ACE Music. Each entry preserves the pinned source, visible mark and SHA-256. The character pages link to the artist’s originals. [Family coverage](https://selinlee.github.io/ai-moe-atlas/en/models/) · [File review](../content/research/2026-12-19/fuh-five-family-chibi-avatar-brand-recheck.json)
@@ -478,6 +480,8 @@ Six Gemini side stories by 萤火之森QWQ have been verified, including the cre
 
 ### 🎬 Animation & fan videos
 
+Added the Aurora Cat and BigFish pet demo, the White Dragon Girl roommate short and episode one of GPT Dragon Girl’s Stardew Valley Days. Official Bilibili totals observed on December 19 were 3, 294 and 2 likes. Each entry retains its observation time and publisher’s cover. The full ranking contains 2,912 entries. [Full ranking](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation) · [Like snapshots](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-aurora-and-white-dragon.json)
+
 Added the Model Girls eye-animation comparison by 赎罪利亚 and Jawward’s Claude Girl music video with their original covers and December 19 counts of 253 and 382 likes. The track behind the latter video remains unconfirmed. Eighteen further cover rechecks still returned unavailable public sources. Their last verified like counts are retained. [New video snapshot](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-model-girls-and-claude-mv.json) · [Cover recheck](../content/research/2026-12-19/bilibili-december-19-missing-cover-and-scope-review.json)
 
 Added four rigging demos with their publisher covers. Bilibili’s December 19 cumulative counts were 11 for Gemini, 10 for GPT Dragon Girl, 7 for Whale Maid and 4 for Jingjing. The LangCore studio entry links the GPT Dragon Girl and Gemini demos. [GPT Dragon Girl demo](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1obuezcegp) · [Official like snapshot](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-layered-character-demos.json)
@@ -661,6 +665,10 @@ Two serials expanded · [冬冰 · AI Relay Station Apartment (23 episodes)](htt
 <a id="desktop-pets"></a>
 
 ### 🐾 Pets & interactive projects
+
+Added JimmyMo123’s Aurora Cat and BigFish companion and MoonHugo’s seven workspace pets. Aurora’s four BigFish frames and bundled notice match KuroCat’s pinned files. QCYTSN labels the runtime artwork MIT. The pinned PC2005-cloud source specifies noncommercial use and attribution for the original animation assets. Both entries link to the upstream terms. [Aurora Cat](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#jimmymo-aurora-cat) · [Seven workspace pets](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#moonhugo-comfyui-desk-pet) · [Files and licensing chain](../content/research/2026-12-19/jimmymo-aurora-cat-sprite-provenance.json)
+
+Reviewed five interactive projects with missing covers. The OpenCode pixel cat entry now links Elthen’s original animation as a sprite preview. DSH Plugin Pet, Codex Pet, DeskPet and JMCAI Comfypet retain their pinned code, sample or release links while project covers remain unverified. [Artist preview](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#mufid2225-opencode-cat-companion) · [Review of five entries](../content/research/2026-12-19/family-and-interactive-cover-gap-review.json)
 
 Added Cursor Desktop Pet and Mufid2225’s OpenCode pixel cat. The Cursor entry links four original idle GIFs at the pinned revision. The OpenCode entry links Elthen’s source sprites and identifies the separately MIT-licensed plugin code. [Cursor themes](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#maizi-ya-cursor-desktop-pet) · [OpenCode pixel cat](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#mufid2225-opencode-cat-companion)
 
@@ -893,6 +901,8 @@ The LFS hashes for all 106 Whale Girl animations in the pinned seven-character p
 <a id="sources"></a>
 
 ### 📚 Creator works & sources
+
+Linked lmy414’s White Dragon Girl landscape sheet and all four panels. The manifest identifies a turnaround and 4K wallpaper as inputs and describes redrawn views and inferred details. A separate 2286 × 4096 portrait contributed by firefly9077 was verified against the pinned revision and SHA-256. Its first publisher and permissions remain unverified. [White Dragon Girl sheets](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#ai-chan-white-dragon-reconstructed-sheets) · [File evidence](../content/research/2026-12-19/ai-chan-white-dragon-reconstructed-sheets.json)
 
 The official ACE Music V1 Flash and ACE-Step entries now link the publisher’s pinned app demonstrations and project diagrams. Verified the README references, source dimensions, Git blobs and SHA-256. [ACE Music V1 Flash](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#ace-music-v1-flash-official) · [ACE-Step](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#ace-step-official-models)
 

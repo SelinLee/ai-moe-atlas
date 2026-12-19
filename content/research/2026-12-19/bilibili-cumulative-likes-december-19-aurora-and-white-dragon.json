@@ -1,0 +1,51 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "contextUrl": "https://www.bilibili.com/zh-Hans",
+  "contextHttpStatus": 200,
+  "capturedAt": "2026-12-19T11:44:24.401Z",
+  "metric": "total-likes",
+  "source": "bilibili-view-api",
+  "field": "data.stat.like",
+  "scope": "selected-catalog-and-candidates",
+  "videos": [
+    {
+      "bvid": "BV1xq1XzoEhf",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1xq1XzoEhf",
+      "observedAt": "2026-12-19T11:44:17.083Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "comfyUI中也能养桌宠：大肥鱼和极光猫！不仅是桌宠还是Agent助手，能帮你搭建、排查、运行、追踪工作流等，好看，好玩，好帮手",
+      "publisher": "JimmyMo_吉米猫",
+      "publisherId": 350739616,
+      "pubdate": 1796042154,
+      "publicationDate": "2026-11-30",
+      "likes": 3
+    },
+    {
+      "bvid": "BV1g2mXzBEHu",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1g2mXzBEHu",
+      "observedAt": "2026-12-19T11:44:17.059Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "合租危机：新室友竟是天降青梅白龙娘？一致对外不过三秒！",
+      "publisher": "小溯和她的氖龙室友",
+      "publisherId": 294115607,
+      "pubdate": 1797467673,
+      "publicationDate": "2026-12-17",
+      "likes": 294
+    },
+    {
+      "bvid": "BV1jnyAzaEuN",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jnyAzaEuN",
+      "observedAt": "2026-12-19T11:44:24.399Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "GPT龙娘的星露谷日和 01",
+      "publisher": "TT的AI存档同步中",
+      "publisherId": 77049270,
+      "pubdate": 1797075060,
+      "publicationDate": "2026-12-12",
+      "likes": 2
+    }
+  ]
+}

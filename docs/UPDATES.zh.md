@@ -36,6 +36,8 @@ SelinLee 基于社区已有角色形象，用 AI 制作三视图、参考图、�
 
 ### 🎨 角色图鉴
 
+复核 ComfyUI、OpenCode 和 Kiro 三个家族候选。ComfyUI 与 OpenCode 的官方品牌页提供标志资料，Kiro 的许可页说明 IDE 与 CLI 软件条款。三款社区立绘及 Kiro 官方幽灵的独立展示和再分发条件待核。 [家族覆盖表](https://selinlee.github.io/ai-moe-atlas/zh/models/) · [复核记录](../content/research/2026-12-19/family-and-interactive-cover-gap-review.json)
+
 GitHub Copilot 旧吉祥物的角色页增加两张 2023 年设计大会插画的原图入口，均可回到发布者原文。保留两张 2500 × 2500 原图的 SHA-256 与现行退役说明。 [旧吉祥物档案](https://selinlee.github.io/ai-moe-atlas/zh/characters/github-copilot-retired-mascot/)
 
 核对甶丶发布的 20 张 Q 版与头像，覆盖 Nemotron、MAI、MiniCPM、可灵和 ACE Music 五个候选家族。逐张保存固定版、标识位置和 SHA-256，页面继续提供作者原图入口。 [家族覆盖表](https://selinlee.github.io/ai-moe-atlas/zh/models/) · [逐件复核](../content/research/2026-12-19/fuh-five-family-chibi-avatar-brand-recheck.json)
@@ -478,6 +480,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 
 ### 🎬 动画与视频二创
 
+收录极光猫与大肥鱼桌宠演示、白龙娘合租短片和《GPT 龙娘的星露谷日和》第一集。12 月 19 日 B 站官方累计点赞分别为 3、294、2，逐条记录观测时间与原投稿封面。完整榜单共 2,912 条。 [完整榜单](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation) · [点赞快照](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-aurora-and-white-dragon.json)
+
 补录赎罪利亚的《模型娘物语》眼部效果对照和 Jawward 的《窗中之王》Claude 娘音乐短片，保留原投稿封面和 12 月 19 日的累计 253、382 赞。《窗中之王》的原曲出处待核。同日另复查 18 个有缺口的封面，公开接口仍未返回可用的原封面，保留上次有效点赞。 [新作点赞快照](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-model-girls-and-claude-mv.json) · [封面复查](../content/research/2026-12-19/bilibili-december-19-missing-cover-and-scope-review.json)
 
 新增 4 支可动角色制作演示及原投稿封面。12 月 19 日核对的 B 站累计点赞为 Gemini 11、GPT 龙娘 10、鲸耳女仆 7、鲸鲸 4。LangCore 工作台条目已连到 GPT 龙娘和 Gemini 制作演示。 [GPT 龙娘制作](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1obuezcegp) · [官方点赞快照](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-layered-character-demos.json)
@@ -661,6 +665,10 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 <a id="desktop-pets"></a>
 
 ### 🐾 桌宠与交互项目
+
+收录 JimmyMo123 的极光猫与大肥鱼，以及 MoonHugo 的七种工作区桌宠。极光猫的四张大肥鱼帧及附带声明与 KuroCat 固定版文件一致。QCYTSN 的声明将运行用图件标为 MIT，原始运行素材的 PC2005-cloud 固定版另列非商业和署名条件。两处条目都链接上游条件。 [极光猫](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#jimmymo-aurora-cat) · [七种工作区桌宠](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#moonhugo-comfyui-desk-pet) · [文件与授权链](../content/research/2026-12-19/jimmymo-aurora-cat-sprite-provenance.json)
+
+复核五个缺封面的互动项目。OpenCode 像素猫条目接入 Elthen 发布的原始动画预览，注明这是精灵图示例。DSH Plugin Pet、Codex Pet、DeskPet 和 JMCAI Comfypet 保留固定版源码、图集或发行链接，独立项目封面仍待补。 [原画预览](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#mufid2225-opencode-cat-companion) · [五项复查](../content/research/2026-12-19/family-and-interactive-cover-gap-review.json)
 
 收录 Cursor Desktop Pet 与 Mufid2225 的 OpenCode 像素猫。Cursor 条目的四套主题可打开固定版待机 GIF；OpenCode 条目提供 Elthen 的精灵图发布页和单独的 MIT 插件代码出处。 [Cursor 四主题](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#maizi-ya-cursor-desktop-pet) · [OpenCode 像素猫](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#mufid2225-opencode-cat-companion)
 
@@ -893,6 +901,8 @@ Hermes 桌宠插件、macOS 精灵帧版等新增项目附固定版说明。
 <a id="sources"></a>
 
 ### 📚 作者作品与出处
+
+补齐 lmy414 白龙娘横版设定图和四个分区入口。制作清单列出三视图和 4K 壁纸两张参考，另标明重绘及推定补全处。firefly9077 另提交了一张 2286 × 4096 的立绘，已核对固定版和 SHA-256，首发作者与许可待追溯。 [白龙娘设定图](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#ai-chan-white-dragon-reconstructed-sheets) · [原件核验](../content/research/2026-12-19/ai-chan-white-dragon-reconstructed-sheets.json)
 
 为 ACE Music V1 Flash 和 ACE-Step 补上固定版本中的官方应用演示和项目示意图。核对 README 声明、原图尺寸、Git blob 和 SHA-256。 [ACE Music V1 Flash](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#ace-music-v1-flash-official) · [ACE-Step](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#ace-step-official-models)
 

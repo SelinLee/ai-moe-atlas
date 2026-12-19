@@ -177,7 +177,7 @@ try {
   assert.ok(await page.locator('main a[href="https://www.bilibili.com/opus/1270053526331981826"]').first().isVisible());
   assert.equal(await page.locator('main a[download], .detail-art img').count(),0);
   await page.goto(`${origin}/${lang}/characters/zipzippipe-chatgpt/`,{waitUntil:'domcontentloaded'});
-  assert.equal(await page.locator('.observation-panel a').getAttribute('href'),'https://www.bilibili.com/video/BV14phK66Ejw/');
+  assert.ok(await page.locator('.observation-panel a[href="https://www.bilibili.com/video/BV14phK66Ejw/"]').isVisible());
   await page.goto(`${origin}/${lang}/catalog/`,{waitUntil:'domcontentloaded'});
   await page.locator('#search').fill('ZipZipPipe');
   const expectedCreatorMatches=chars.filter(c=>[c.author,...Object.values(c.name),...Object.values(c.description)]

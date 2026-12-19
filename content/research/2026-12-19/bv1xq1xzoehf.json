@@ -1,0 +1,32 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1xq1XzoEhf/",
+  "bvid": "BV1xq1XzoEhf",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1xq1XzoEhf",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-19T11:44:06.965Z",
+  "sourceSha256": "eb6e1f78fb84b5507fca0055dc6ff38b819d48a428b0e63d0f383c59d0fd8d13",
+  "descriptionSha256": "6b32f04864b88fcce9a3ee8fb8c202b095dbdeaf354bde38fdad7a4d6f33ef2f",
+  "metadata": {
+    "bvid": "BV1xq1XzoEhf",
+    "title": "comfyUI中也能养桌宠：大肥鱼和极光猫！不仅是桌宠还是Agent助手，能帮你搭建、排查、运行、追踪工作流等，好看，好玩，好帮手",
+    "owner": {
+      "mid": 350739616,
+      "name": "JimmyMo_吉米猫"
+    },
+    "pubdate": 1796042154,
+    "duration": 111
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/2935c076ee8379e60386dafeef8f299444456b9e.jpg",
+    "httpStatus": 200,
+    "sha256": "4b13e5e10a8581891b2b4bd80cbdc0c8d9d82a6c836788e98bd650d27f204f5f",
+    "bytes": 461436,
+    "width": 2243,
+    "height": 1262,
+    "format": "jpeg",
+    "observedAt": "2026-12-19T11:44:06.965Z"
+  },
+  "scope": "Publisher, cover, publication time and cumulative likes verified against official Bilibili metadata. Related designs are catalog context when not explicitly credited by the uploader."
+}

@@ -1858,6 +1858,11 @@
           "role": "artwork-terms",
           "title": "版权与授权.md",
           "url": "https://github.com/lmy414/ai-chan-sheets/blob/0e9ad13d9b276e701bf753705b9cab7a260ba836/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md"
+        },
+        {
+          "role": "related-reconstructed-sheet",
+          "title": "lmy414 · GPT 白龙娘横版设定图",
+          "url": "https://github.com/lmy414/ai-chan-sheets/blob/9854f42f17dbe189cfa04f7625ebffec0b56893d/%E8%AE%BE%E5%AE%9A%E5%9B%BE/02_GPT%E5%A8%98_%E7%99%BD%E9%BE%99%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg"
         }
       ],
       "verification": {
@@ -94274,9 +94279,9 @@
         "ja": "DSH が起動する透過の最前面ウィンドウでタスク状態と進捗を表示。v0.1.23 の文書を確認。"
       },
       "rights": {
-        "zh": "清单把 MIT 代码、当前由 dsh-pet 转码的鲸尾女仆帧、授权受限的旧版大肥鱼帧分别列出。",
-        "en": "The notice distinguishes MIT code, the current whale-maid frames converted from dsh-pet and restricted legacy BigFish frames.",
-        "ja": "声明は MIT コード、dsh-pet から変換した現行のクジラメイドのフレーム、利用制限付き旧版フレームを区別。"
+        "zh": "项目代码为 MIT。项目将运行用图件标为 MIT，并将旧版帧单独归档。运行图件所溯及的 PC2005-cloud 固定版另列非商业使用和署名条件。目录提供出处。",
+        "en": "The project uses MIT for code, labels its runtime artwork MIT, and archives older frames separately. The pinned PC2005-cloud artwork source specifies noncommercial use and attribution. The catalog links the publications.",
+        "ja": "コードは MIT。プロジェクトは実行時画像を MIT と表示し、旧フレームを別途保管。上流 PC2005-cloud の固定版は画像に非商用とクレジットを指定。出典へ案内。"
       },
       "publisher": "QCYTSN",
       "url": "https://github.com/QCYTSN/dsh-dafeiyu/blob/084323845ab82b68d5388d5c638bec09d8544a8a/README.md",
@@ -94305,6 +94310,21 @@
           "role": "atlas-source-review",
           "title": "AI Moe Atlas · Screenshot provenance",
           "url": "https://github.com/SelinLee/ai-moe-atlas/blob/main/content/research/2026-12-16/qcytsn-dsh-dafeiyu-settings-screenshot.json"
+        },
+        {
+          "role": "upstream-runtime-terms",
+          "title": "PC2005-cloud · Original runtime artwork terms",
+          "url": "https://github.com/PC2005-cloud/dsh-pet/blob/549fff2ea33c2acfb16612c76912c6137da4a758/README.md"
+        },
+        {
+          "role": "character-use-terms",
+          "title": "ZipZipPipe · 大肥鱼使用说明",
+          "url": "https://www.bilibili.com/opus/1247156596114456581"
+        },
+        {
+          "role": "related-downstream-project",
+          "title": "JimmyMo123 · ComfyUI Aurora Cat",
+          "url": "https://github.com/JimmyMo123/ComfyUI-AuroraCat/blob/780d097aa9f6dbda7ba6f0a3278b0023a23303d1/README.md"
         }
       ],
       "usage": "source-only",
@@ -240851,6 +240871,11 @@
           "role": "local-asset-rule",
           "title": "Mufid2225 · .gitignore",
           "url": "https://github.com/Mufid2225/opencode-mascot/blob/fd6ff25aefa1b3e2c90be1284a5441de363b9c8e/.gitignore"
+        },
+        {
+          "role": "creator-original-sprite-preview",
+          "title": "Elthen · Original cat animation preview · GIF",
+          "url": "https://img.itch.zone/aW1nLzYxMzA0MDAuZ2lm/original/P%2Fntrf.gif"
         }
       ]
     },
@@ -240982,6 +241007,451 @@
           "sha256": "9c298394b25a4c131ceddacffef56c38b8e20c7950f11f1f8b330de799529a03",
           "kind": "browser-metadata-extract"
         }
+      }
+    },
+    {
+      "id": "ai-chan-white-dragon-reconstructed-sheets",
+      "category": "sources",
+      "publisher": "lmy414",
+      "url": "https://github.com/lmy414/ai-chan-sheets/blob/9854f42f17dbe189cfa04f7625ebffec0b56893d/%E8%AE%BE%E5%AE%9A%E5%9B%BE/02_GPT%E5%A8%98_%E7%99%BD%E9%BE%99%E5%A8%98/%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_%E6%B5%8F%E8%A7%88%E9%A2%84%E8%A7%88.jpg",
+      "title": {
+        "zh": "白龙娘 · 横版设定图重绘与补全",
+        "en": "White Dragon Girl · Redrawn and reconstructed sheets",
+        "ja": "白竜娘 · 横長設定画の描き起こしと補完"
+      },
+      "summary": {
+        "zh": "横版总图和分区图整理了白龙娘的三视图、表情、服装及道具。制作清单记录了重绘参考和推定补全处，另可查看社区提交的立绘。",
+        "en": "The landscape board and four panels cover the white dragon’s turnaround, expressions, costume and props. The manifest identifies redrawn references and inferred details. A separately submitted portrait is linked.",
+        "ja": "横長の全体図と4区画に三面図、表情、衣装、小物を掲載。制作リストに参照画像と推定補完箇所を記録し、別途投稿された立ち絵にも案内。"
+      },
+      "rights": {
+        "zh": "原设可回到 ZipZipPipe 的发布页。重绘图和附加立绘只提供固定版出处。附加立绘的首发与逐件许可待核。",
+        "en": "ZipZipPipe’s original design publication is linked. Redraws and the added portrait link to pinned sources. The added portrait’s first publication and reuse terms remain unverified.",
+        "ja": "原案は ZipZipPipe の公開ページを参照。描き起こしと追加立ち絵は固定版へ案内。追加立ち絵の初出と個別の利用条件は確認中。"
+      },
+      "relations": [
+        {
+          "role": "redrawn-view",
+          "title": "横版完整设定图_01_三视图_查看用",
+          "url": "https://github.com/lmy414/ai-chan-sheets/blob/9854f42f17dbe189cfa04f7625ebffec0b56893d/%E8%AE%BE%E5%AE%9A%E5%9B%BE/02_GPT%E5%A8%98_%E7%99%BD%E9%BE%99%E5%A8%98/%E4%BE%BF%E4%BA%8E%E6%9F%A5%E7%9C%8B/%E6%A8%AA%E7%89%88%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_01_%E4%B8%89%E8%A7%86%E5%9B%BE_%E6%9F%A5%E7%9C%8B%E7%94%A8.jpg"
+        },
+        {
+          "role": "redrawn-view",
+          "title": "横版完整设定图_02_表情_查看用",
+          "url": "https://github.com/lmy414/ai-chan-sheets/blob/9854f42f17dbe189cfa04f7625ebffec0b56893d/%E8%AE%BE%E5%AE%9A%E5%9B%BE/02_GPT%E5%A8%98_%E7%99%BD%E9%BE%99%E5%A8%98/%E4%BE%BF%E4%BA%8E%E6%9F%A5%E7%9C%8B/%E6%A8%AA%E7%89%88%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_02_%E8%A1%A8%E6%83%85_%E6%9F%A5%E7%9C%8B%E7%94%A8.jpg"
+        },
+        {
+          "role": "redrawn-view",
+          "title": "横版完整设定图_03_服装_查看用",
+          "url": "https://github.com/lmy414/ai-chan-sheets/blob/9854f42f17dbe189cfa04f7625ebffec0b56893d/%E8%AE%BE%E5%AE%9A%E5%9B%BE/02_GPT%E5%A8%98_%E7%99%BD%E9%BE%99%E5%A8%98/%E4%BE%BF%E4%BA%8E%E6%9F%A5%E7%9C%8B/%E6%A8%AA%E7%89%88%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_03_%E6%9C%8D%E8%A3%85_%E6%9F%A5%E7%9C%8B%E7%94%A8.jpg"
+        },
+        {
+          "role": "redrawn-view",
+          "title": "横版完整设定图_04_道具细节_查看用",
+          "url": "https://github.com/lmy414/ai-chan-sheets/blob/9854f42f17dbe189cfa04f7625ebffec0b56893d/%E8%AE%BE%E5%AE%9A%E5%9B%BE/02_GPT%E5%A8%98_%E7%99%BD%E9%BE%99%E5%A8%98/%E4%BE%BF%E4%BA%8E%E6%9F%A5%E7%9C%8B/%E6%A8%AA%E7%89%88%E5%AE%8C%E6%95%B4%E8%AE%BE%E5%AE%9A%E5%9B%BE_04_%E9%81%93%E5%85%B7%E7%BB%86%E8%8A%82_%E6%9F%A5%E7%9C%8B%E7%94%A8.jpg"
+        },
+        {
+          "role": "production-manifest",
+          "title": "制作清单 / Production manifest",
+          "url": "https://github.com/lmy414/ai-chan-sheets/blob/9854f42f17dbe189cfa04f7625ebffec0b56893d/%E8%AE%BE%E5%AE%9A%E5%9B%BE/02_GPT%E5%A8%98_%E7%99%BD%E9%BE%99%E5%A8%98/%E5%88%B6%E4%BD%9C%E6%B8%85%E5%8D%95.json"
+        },
+        {
+          "role": "assembly-index",
+          "title": "拼接布局与素材索引 / Layout and asset index",
+          "url": "https://github.com/lmy414/ai-chan-sheets/blob/9854f42f17dbe189cfa04f7625ebffec0b56893d/%E8%AE%BE%E5%AE%9A%E5%9B%BE/02_GPT%E5%A8%98_%E7%99%BD%E9%BE%99%E5%A8%98/%E6%8B%BC%E6%8E%A5%E5%B8%83%E5%B1%80%E4%B8%8E%E7%B4%A0%E6%9D%90%E7%B4%A2%E5%BC%95.json"
+        },
+        {
+          "role": "creator-original-design",
+          "title": "ZipZipPipe · AI娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "contributor-reference",
+          "title": "firefly9077 · 白龙唤云 · 2286 × 4096",
+          "url": "https://github.com/lmy414/ai-chan-sheets/blob/9854f42f17dbe189cfa04f7625ebffec0b56893d/%E5%8F%82%E8%80%83%E5%8E%9F%E5%9B%BE/02_GPT%E5%A8%98_%E7%99%BD%E9%BE%99%E5%A8%98/%E5%8E%9F%E5%9B%BE_%E7%AB%8B%E7%BB%98_%E7%99%BD%E9%BE%99%E5%94%A4%E4%BA%91.jpg"
+        },
+        {
+          "role": "contributor-submission",
+          "title": "firefly9077 · Pull request #12",
+          "url": "https://github.com/lmy414/ai-chan-sheets/pull/12"
+        },
+        {
+          "role": "publisher-terms",
+          "title": "版权与授权 / Collection terms",
+          "url": "https://github.com/lmy414/ai-chan-sheets/blob/9854f42f17dbe189cfa04f7625ebffec0b56893d/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "evidence": {
+        "path": "content/research/2026-12-19/ai-chan-white-dragon-reconstructed-sheets.json",
+        "sha256": "d5fc7ffa79e4b9cb3ddf848cfb599fa5084815d63ddbf915a55816269613c2b2",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T11:43:07.592Z",
+        "httpStatus": 200,
+        "scope": "The pinned publisher manifest distinguishes redrawn views and reconstructed costume details from the referenced art. It names the adult turnaround and 4K wallpaper as inputs. PR #12 adds a separate JPEG whose initial publisher and reuse terms are unverified."
+      },
+      "publicationDate": null,
+      "publicationDateBasis": null
+    },
+    {
+      "id": "jimmymo-aurora-cat",
+      "category": "interactive",
+      "publisher": "JimmyMo123",
+      "url": "https://github.com/JimmyMo123/ComfyUI-AuroraCat/blob/780d097aa9f6dbda7ba6f0a3278b0023a23303d1/README.md",
+      "title": {
+        "zh": "ComfyUI Aurora Cat · 极光猫与大肥鱼",
+        "en": "ComfyUI Aurora Cat · Aurora and BigFish",
+        "ja": "ComfyUI Aurora Cat · オーロラ猫と大肥魚"
+      },
+      "summary": {
+        "zh": "在 ComfyUI 画布中跟随工作流节点和执行状态的桌宠，有极光猫与大肥鱼两种形象。",
+        "en": "A ComfyUI canvas companion that reacts to workflow activity, with Aurora Cat and BigFish appearances.",
+        "ja": "ComfyUI キャンバス上でワークフローの動作に反応する桌上ペット。オーロラ猫と大肥魚の2種類。"
+      },
+      "rights": {
+        "zh": "项目代码为 GPL-3.0。仓库附有大肥鱼图件的下游 MIT 声明，上游 PC2005-cloud 对动画素材另列非商业和署名条件。四张图均从原作者链的固定版打开。",
+        "en": "Project code uses GPL-3.0. The bundled BigFish notice states MIT; upstream PC2005-cloud separately requires noncommercial use and attribution for animation assets. The four images link to pinned publisher files.",
+        "ja": "プロジェクトのコードは GPL-3.0。大肥魚の付属文書は MIT と記載し、上流の PC2005-cloud はアニメ素材に非商用・クレジット条件を定める。4点とも固定版へ案内。"
+      },
+      "relations": [
+        {
+          "role": "creator-demo",
+          "title": "JimmyMo_吉米猫 · ComfyUI Aurora Cat",
+          "url": "https://www.bilibili.com/video/BV1xq1XzoEhf/"
+        },
+        {
+          "role": "code-license",
+          "title": "ComfyUI Aurora Cat · GPL-3.0",
+          "url": "https://github.com/JimmyMo123/ComfyUI-AuroraCat/blob/780d097aa9f6dbda7ba6f0a3278b0023a23303d1/LICENSE"
+        },
+        {
+          "role": "bundled-asset-notice",
+          "title": "ComfyUI Aurora Cat · Bundled sprite notice",
+          "url": "https://github.com/JimmyMo123/ComfyUI-AuroraCat/blob/780d097aa9f6dbda7ba6f0a3278b0023a23303d1/web/assets/dafeiyu/LICENSE-MIT.txt"
+        },
+        {
+          "role": "repackaged-runtime-terms",
+          "title": "QCYTSN · Asset license",
+          "url": "https://github.com/QCYTSN/dsh-dafeiyu/blob/084323845ab82b68d5388d5c638bec09d8544a8a/ASSET_LICENSE.md"
+        },
+        {
+          "role": "upstream-runtime-terms",
+          "title": "PC2005-cloud · Artwork terms",
+          "url": "https://github.com/PC2005-cloud/dsh-pet/blob/549fff2ea33c2acfb16612c76912c6137da4a758/README.md"
+        },
+        {
+          "role": "original-runtime-project",
+          "title": "PC2005-cloud · dsh-pet",
+          "url": "https://github.com/PC2005-cloud/dsh-pet"
+        },
+        {
+          "role": "character-use-terms",
+          "title": "ZipZipPipe · 大肥鱼使用说明",
+          "url": "https://www.bilibili.com/opus/1247156596114456581"
+        },
+        {
+          "role": "creator-published-frame",
+          "title": "notail_blink.webp · 224 × 278",
+          "url": "https://github.com/JimmyMo123/ComfyUI-AuroraCat/blob/780d097aa9f6dbda7ba6f0a3278b0023a23303d1/web/assets/dafeiyu/notail_blink.webp"
+        },
+        {
+          "role": "creator-published-frame",
+          "title": "notail_idle.webp · 224 × 278",
+          "url": "https://github.com/JimmyMo123/ComfyUI-AuroraCat/blob/780d097aa9f6dbda7ba6f0a3278b0023a23303d1/web/assets/dafeiyu/notail_idle.webp"
+        },
+        {
+          "role": "creator-published-frame",
+          "title": "notail_shy.webp · 224 × 278",
+          "url": "https://github.com/JimmyMo123/ComfyUI-AuroraCat/blob/780d097aa9f6dbda7ba6f0a3278b0023a23303d1/web/assets/dafeiyu/notail_shy.webp"
+        },
+        {
+          "role": "creator-published-frame",
+          "title": "notail_happy2.webp · 224 × 278",
+          "url": "https://github.com/JimmyMo123/ComfyUI-AuroraCat/blob/780d097aa9f6dbda7ba6f0a3278b0023a23303d1/web/assets/dafeiyu/notail_happy2.webp"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "evidence": {
+        "path": "content/research/2026-12-19/jimmymo-aurora-cat-sprite-provenance.json",
+        "sha256": "254b35593683b7d2840083cf62f32df7093159fb43156d9c6bd61052d538ba04",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T11:43:06.047Z",
+        "httpStatus": 200,
+        "scope": "Aurora and KuroCat ship the same four WebP Git blobs and identical notice. KuroCat points to the QCYTSN runtime directory and PC2005-cloud. The pinned original runtime README restricts art to noncommercial use and requires attribution. The character design also carries noncommercial terms. The linked files remain at their publishers."
+      },
+      "publicationDate": null,
+      "publicationDateBasis": null
+    },
+    {
+      "id": "moonhugo-comfyui-desk-pet",
+      "category": "interactive",
+      "publisher": "MoonHugo",
+      "url": "https://github.com/MoonHugo/ComfyUI-Desk-Pet/blob/2b6503fd8b97998d5818191ad819d8d5036cca8b/README.md",
+      "title": {
+        "zh": "ComfyUI Desk Pet · 七种工作区桌宠",
+        "en": "ComfyUI Desk Pet · Seven workspace animals",
+        "ja": "ComfyUI Desk Pet · 7種のワークスペースペット"
+      },
+      "summary": {
+        "zh": "七种可拖动动物，支持视线跟随鼠标和工作流完成提示。可在项目设置中切换形象。",
+        "en": "Seven draggable animals with cursor-following eyes and a workflow completion chime. Switch appearances in the project settings.",
+        "ja": "ドラッグ可能な7種の動物。視線がカーソルを追い、ワークフロー完了を音で通知する。設定で姿を切り替えられる。"
+      },
+      "rights": {
+        "zh": "代码许可为 MIT。工作区示例和图件从作者固定版打开，逐件转载条件待核。",
+        "en": "The code license is MIT. Gallery artwork links to pinned publisher files. File-specific redistribution terms are unverified.",
+        "ja": "コードは MIT。作例と画像は固定版へ案内し、個別の転載条件は確認中。"
+      },
+      "relations": [
+        {
+          "role": "pinned-document",
+          "title": "MoonHugo · 简体中文说明",
+          "url": "https://github.com/MoonHugo/ComfyUI-Desk-Pet/blob/2b6503fd8b97998d5818191ad819d8d5036cca8b/README_CN.md"
+        },
+        {
+          "role": "code-license",
+          "title": "MoonHugo · MIT",
+          "url": "https://github.com/MoonHugo/ComfyUI-Desk-Pet/blob/2b6503fd8b97998d5818191ad819d8d5036cca8b/LICENSE"
+        },
+        {
+          "role": "creator-project-preview",
+          "title": "MoonHugo · Cat workspace preview",
+          "url": "https://github.com/MoonHugo/ComfyUI-Desk-Pet/blob/2b6503fd8b97998d5818191ad819d8d5036cca8b/assets/demo1.png"
+        },
+        {
+          "role": "project-artwork",
+          "title": "MoonHugo · assets/1.png",
+          "url": "https://github.com/MoonHugo/ComfyUI-Desk-Pet/blob/2b6503fd8b97998d5818191ad819d8d5036cca8b/assets/1.png"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "evidence": {
+        "path": "content/research/2026-12-19/moonhugo-comfyui-desk-pet.json",
+        "sha256": "128652ca9421dd74f4d265f5ddcb5f0bbbe569414fa0fe3dc89f862683e1280e",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T11:43:06.058Z",
+        "httpStatus": 200,
+        "scope": "The pinned publisher README names seven workspace pets. The Cat screenshot is its first declared gallery item. The pinned source files and MIT code license were checked; separate artwork reuse was not verified."
+      },
+      "publicationDate": null,
+      "publicationDateBasis": null
+    },
+    {
+      "id": "bv1xq1xzoehf",
+      "bvid": "BV1xq1XzoEhf",
+      "category": "animation",
+      "subtype": "commentary",
+      "url": "https://www.bilibili.com/video/BV1xq1XzoEhf/",
+      "publisher": "JimmyMo_吉米猫",
+      "sourceTitle": "comfyUI中也能养桌宠：大肥鱼和极光猫！不仅是桌宠还是Agent助手，能帮你搭建、排查、运行、追踪工作流等，好看，好玩，好帮手",
+      "title": {
+        "zh": "极光猫与大肥鱼 · ComfyUI 桌宠演示",
+        "en": "Aurora Cat and BigFish · ComfyUI pet demo",
+        "ja": "オーロラ猫と大肥魚 · ComfyUI ペット実演"
+      },
+      "summary": {
+        "zh": "开发者演示了两款随工作流响应的工作区桌宠。",
+        "en": "The developer demonstrates two pets that react to workflow activity.",
+        "ja": "開発者によるワークフロー連動ペット2種の実演。"
+      },
+      "rights": {
+        "zh": "提供原投稿与原封面入口，图件、视频及配乐按各权利方条件使用。",
+        "en": "Links the original upload and cover. Artwork, footage, and music follow their respective rights terms.",
+        "ja": "元投稿とカバーへ案内。画像、映像、音楽には各権利者の条件が適用される。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "JimmyMo_吉米猫",
+          "url": "https://space.bilibili.com/350739616"
+        },
+        {
+          "role": "creator-project",
+          "title": "JimmyMo123 · ComfyUI Aurora Cat",
+          "url": "https://github.com/JimmyMo123/ComfyUI-AuroraCat/blob/780d097aa9f6dbda7ba6f0a3278b0023a23303d1/README.md"
+        }
+      ],
+      "publicationDate": "2026-11-30",
+      "publicationDateBasis": "bilibili-view-api",
+      "publishedAt": "2026-11-30T12:35:54.000Z",
+      "durationSeconds": 111,
+      "likes": {
+        "count": 3,
+        "observedAt": "2026-12-19T11:44:17.083Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1xq1XzoEhf",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-aurora-and-white-dragon.json",
+          "sha256": "a3b3393d65c55a148e5336558295bf6839b958f9df3d52934cfc5581c28eab8c",
+          "kind": "browser-metadata-extract"
+        }
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1xq1xzoehf.json",
+        "sha256": "2426056a7bba09fed067ce29a134984df2002034362282323685cf8bcb681e57",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T11:44:06.965Z",
+        "httpStatus": 200,
+        "scope": "Publisher, cover, publication time and cumulative likes verified against official Bilibili metadata. Related designs are catalog context when not explicitly credited by the uploader."
+      }
+    },
+    {
+      "id": "bv1g2mxzbehu",
+      "bvid": "BV1g2mXzBEHu",
+      "category": "animation",
+      "subtype": "story",
+      "url": "https://www.bilibili.com/video/BV1g2mXzBEHu/",
+      "publisher": "小溯和她的氖龙室友",
+      "sourceTitle": "合租危机：新室友竟是天降青梅白龙娘？一致对外不过三秒！",
+      "title": {
+        "zh": "合租危机 · 新室友竟是白龙娘？",
+        "en": "Roommate crisis · The new roommate is White Dragon Girl?",
+        "ja": "ルームシェアの危機 · 新しい同居人は白竜娘？"
+      },
+      "summary": {
+        "zh": "小溯和她的氖龙室友发布的 GPT 白龙娘叙事短片。",
+        "en": "A GPT White Dragon Girl narrative short by Xiaosu and Her Neon Dragon Roommate.",
+        "ja": "小溯和她的氖龙室友による GPT 白竜娘のショートストーリー。"
+      },
+      "rights": {
+        "zh": "提供原投稿与原封面入口，图件、视频及配乐按各权利方条件使用。",
+        "en": "Links the original upload and cover. Artwork, footage, and music follow their respective rights terms.",
+        "ja": "元投稿とカバーへ案内。画像、映像、音楽には各権利者の条件が適用される。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "小溯和她的氖龙室友",
+          "url": "https://space.bilibili.com/294115607"
+        },
+        {
+          "role": "related-character-reference",
+          "title": "ZipZipPipe · GPT 白龙娘 / White Dragon Girl",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        }
+      ],
+      "publicationDate": "2026-12-17",
+      "publicationDateBasis": "bilibili-view-api",
+      "publishedAt": "2026-12-17T00:34:33.000Z",
+      "durationSeconds": 85,
+      "likes": {
+        "count": 294,
+        "observedAt": "2026-12-19T11:44:17.059Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1g2mXzBEHu",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-aurora-and-white-dragon.json",
+          "sha256": "a3b3393d65c55a148e5336558295bf6839b958f9df3d52934cfc5581c28eab8c",
+          "kind": "browser-metadata-extract"
+        }
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1g2mxzbehu.json",
+        "sha256": "7191d3f22c055b201d9d29ffd966de10ebd6aef8eaf4d2b4250ec82cc6a73a8b",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T11:44:06.950Z",
+        "httpStatus": 200,
+        "scope": "Publisher, cover, publication time and cumulative likes verified against official Bilibili metadata. Related designs are catalog context when not explicitly credited by the uploader."
+      }
+    },
+    {
+      "id": "bv1jnyazaeun",
+      "bvid": "BV1jnyAzaEuN",
+      "category": "animation",
+      "subtype": "game",
+      "url": "https://www.bilibili.com/video/BV1jnyAzaEuN/",
+      "publisher": "TT的AI存档同步中",
+      "sourceTitle": "GPT龙娘的星露谷日和 01",
+      "title": {
+        "zh": "GPT 龙娘的星露谷日和 · 01",
+        "en": "GPT Dragon Girl’s Stardew Valley Days · 01",
+        "ja": "GPT 竜娘のスターデューバレー日和 · 01"
+      },
+      "summary": {
+        "zh": "实机游玩剪辑，使用 AI 辅助制作的角色画面。",
+        "en": "Edited gameplay with AI-assisted character visuals.",
+        "ja": "実機プレイを編集し、AI補助で制作したキャラクター画像を使用。"
+      },
+      "rights": {
+        "zh": "提供原投稿与原封面入口，图件、视频及配乐按各权利方条件使用。",
+        "en": "Links the original upload and cover. Artwork, footage, and music follow their respective rights terms.",
+        "ja": "元投稿とカバーへ案内。画像、映像、音楽には各権利者の条件が適用される。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "TT的AI存档同步中",
+          "url": "https://space.bilibili.com/77049270"
+        },
+        {
+          "role": "related-character-reference",
+          "title": "ZipZipPipe · GPT 白龙娘 / White Dragon Girl",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "credited-music",
+          "title": "BGMer · Published track",
+          "url": "https://bgmer.net/music/277/"
+        }
+      ],
+      "publicationDate": "2026-12-12",
+      "publicationDateBasis": "bilibili-view-api",
+      "publishedAt": "2026-12-12T11:31:00.000Z",
+      "durationSeconds": 1376,
+      "likes": {
+        "count": 2,
+        "observedAt": "2026-12-19T11:44:24.399Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jnyAzaEuN",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-aurora-and-white-dragon.json",
+          "sha256": "a3b3393d65c55a148e5336558295bf6839b958f9df3d52934cfc5581c28eab8c",
+          "kind": "browser-metadata-extract"
+        }
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1jnyazaeun.json",
+        "sha256": "84d646b2cfcecb7a938a8fc47c50507c3fccea2e60521d3586fbce5b1095cdaf",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T11:44:10.117Z",
+        "httpStatus": 200,
+        "scope": "Publisher, cover, publication time and cumulative likes verified against official Bilibili metadata. Related designs are catalog context when not explicitly credited by the uploader."
       }
     }
   ],

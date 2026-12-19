@@ -1,0 +1,32 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1g2mXzBEHu/",
+  "bvid": "BV1g2mXzBEHu",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1g2mXzBEHu",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-19T11:44:06.950Z",
+  "sourceSha256": "16fc5047463a5d6e4695e3c9ec4c4691607d8c1e892fb6b39dd9f93a2f056370",
+  "descriptionSha256": "9e28f9853e4ef725cd5b4990e6bd0e699adf21d1c98dc504e60891fed391f4e9",
+  "metadata": {
+    "bvid": "BV1g2mXzBEHu",
+    "title": "合租危机：新室友竟是天降青梅白龙娘？一致对外不过三秒！",
+    "owner": {
+      "mid": 294115607,
+      "name": "小溯和她的氖龙室友"
+    },
+    "pubdate": 1797467673,
+    "duration": 85
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/3331d5d1a97a8178dbb1ec9ff9e849e1303114a6.jpg",
+    "httpStatus": 200,
+    "sha256": "6e5cb187e5fc5b11819e0a54f5b12cf7fe5b861fcc0f78809d6535e037c1e734",
+    "bytes": 68506,
+    "width": 1280,
+    "height": 720,
+    "format": "jpeg",
+    "observedAt": "2026-12-19T11:44:06.950Z"
+  },
+  "scope": "Publisher, cover, publication time and cumulative likes verified against official Bilibili metadata. Related designs are catalog context when not explicitly credited by the uploader."
+}

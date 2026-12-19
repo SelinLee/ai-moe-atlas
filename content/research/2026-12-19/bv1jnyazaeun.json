@@ -1,0 +1,32 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1jnyAzaEuN/",
+  "bvid": "BV1jnyAzaEuN",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jnyAzaEuN",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-19T11:44:10.117Z",
+  "sourceSha256": "e7924592fefe01fc95fb3c4e8c1394c56845c14a7c72248f81973249f25e4592",
+  "descriptionSha256": "f3d22e24e752f54d74b405e605db0b6f11a4e1854b93c8e76f739e7eee4ac24e",
+  "metadata": {
+    "bvid": "BV1jnyAzaEuN",
+    "title": "GPT龙娘的星露谷日和 01",
+    "owner": {
+      "mid": 77049270,
+      "name": "TT的AI存档同步中"
+    },
+    "pubdate": 1797075060,
+    "duration": 1376
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/492b62d352f7e1d59e7f8e1e59b5724ed6d72cbd.jpg",
+    "httpStatus": 200,
+    "sha256": "6bf62aa739d534d03461beba2944919f109e5314730583b80c1264da69db1ea3",
+    "bytes": 292327,
+    "width": 1600,
+    "height": 900,
+    "format": "jpeg",
+    "observedAt": "2026-12-19T11:44:10.117Z"
+  },
+  "scope": "Publisher, cover, publication time and cumulative likes verified against official Bilibili metadata. Related designs are catalog context when not explicitly credited by the uploader."
+}

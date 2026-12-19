@@ -1,0 +1,182 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "reviewedAt": "2026-12-19",
+  "baselineChecks": [
+    {
+      "entity": "comfyui",
+      "source": {
+        "url": "https://www.comfy.org/brand",
+        "finalUrl": "https://comfy.org/brand",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T11:52:47.938Z",
+        "sha256": "e69dd87ada9ab619381e866667aaac2e5a6fe2e04fd73ea48e29779e1cb821ed",
+        "title": "Brand — Comfy",
+        "fragments": [
+          "Our color palette helps build brand recognition. When people think of Comfy, we want them to associate it with the following colors."
+        ],
+        "share": "https://media.comfy.org/website/comfy.webp",
+        "artLinks": []
+      },
+      "characterId": "zipzippipe-comfyui",
+      "artworkPublication": "https://www.pixiv.net/artworks/150718881"
+    },
+    {
+      "entity": "opencode",
+      "source": {
+        "url": "https://opencode.ai/brand",
+        "finalUrl": "https://opencode.ai/brand",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T11:52:46.359Z",
+        "sha256": "ea894e07ce298038c2cea868eb9457c2c1d32db7ec9ed89f497ba50467607e05",
+        "title": "OpenCode | Brand guidelines, logos, wordmarks and colors",
+        "fragments": [
+          "Resources and assets to help you work with the OpenCode brand."
+        ],
+        "share": "https://opencode.ai/files/site/og/brand-4e61968505.png",
+        "artLinks": []
+      },
+      "characterId": "zipzippipe-opencode",
+      "artworkPublication": "https://www.bilibili.com/opus/1233069202138464289"
+    },
+    {
+      "entity": "kiro",
+      "source": {
+        "url": "https://kiro.dev/license/",
+        "finalUrl": "https://kiro.dev/license/",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T11:52:46.802Z",
+        "sha256": "d116bd4d4f60a090b39facf22135234b2bdf6a2fb9eb0613b774aacf00dfd387",
+        "title": "License - Kiro",
+        "fragments": [
+          "The Kiro IDE and Kiro CLI are each licensed to you as “AWS Content” under the AWS Customer Agreement or other written agreement with us governing your use of AWS services, and the AWS Intellectual Property License.",
+          "In the Kiro IDE, refer to the “View License” page in the Kiro “Help” Toolbar. Kiro uses Chromium as its underlying engine. Download the Chromium v124.0.6367.243 source code for GPL compliance. Chromium is licensed under the BSD License and other open source licenses.",
+          "In the Kiro CLI, run kiro-cli dashboard. Go to preferences, then click the “Show License” button at the bottom of the page. Kiro uses Bun to power Kiro CLI's frontend. Bun itself is licensed under the MIT license, but it statically links JavaScriptCore and WebKit, which are licensed under the GNU Lesser General Public License v2 (LGPL-2), and tinycc, which is licensed under the GNU Lesser General Public License v2.1. In accordance with LGPL-2, users may obtain the object files and relinking instructions for JavaScriptCore and WebKit as used by Bun here , and users can obtain relinking instructions for tinycc at the same Bun WebKit repository link above."
+        ],
+        "share": "https://kiro.dev/images/pages/license.png",
+        "artLinks": []
+      },
+      "characterId": "zipzippipe-kiro",
+      "artworkPublication": "https://www.bilibili.com/opus/1233310497725481001"
+    }
+  ],
+  "projects": [
+    {
+      "id": "c-ling-dsh-plugin-pet",
+      "source": {
+        "url": "https://github.com/c-ling/dsh-plugin-pet/releases/tag/v3.0.0",
+        "finalUrl": "https://github.com/c-ling/dsh-plugin-pet/releases/tag/v3.0.0",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T11:50:17.168Z",
+        "sha256": "67b33f4b82354dd764139bce0e4a26f29378dff28914b2761ec02df22ba8e73d",
+        "title": "Release v3.0.0 · c-ling/dsh-plugin-pet · GitHub",
+        "fragments": [],
+        "share": "https://opengraph.githubassets.com/134261f7a93f54ff805d22d3aebcb1190b9b140d1a63bda67367273a33d111f0/c-ling/dsh-plugin-pet/releases/tag/v3.0.0",
+        "artLinks": []
+      },
+      "status": "The release links to the project. The default Blob has a pinned inline SVG source; no separately published cover was found in the checked release."
+    },
+    {
+      "id": "polaris-codex-pet",
+      "source": {
+        "url": "https://github.com/POLARIS0824/Codex-Pet",
+        "finalUrl": "https://github.com/POLARIS0824/Codex-Pet",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T11:50:20.735Z",
+        "sha256": "38aff44387d2c595875593afb3176c57458409ba66d9742f920fe0b092ffe5bf",
+        "title": "GitHub - POLARIS0824/Codex-Pet: 兼容 Codex 宠物格式的互动桌面宠物 | An interactive desktop pet for Codex-format pets · GitHub",
+        "fragments": [],
+        "share": "https://opengraph.githubassets.com/14116ec0125592105b0aa488eece6adaec2689336a84c8973ebf06c5f828e670/POLARIS0824/Codex-Pet",
+        "artLinks": []
+      },
+      "status": "The tray artwork depends on the installed pet. The checked repository page did not supply a project image to use as its cover."
+    },
+    {
+      "id": "ikentrock-deskpet-cross-platform",
+      "source": {
+        "url": "https://github.com/ikentrock/deskpet/issues/4",
+        "finalUrl": "https://github.com/ikentrock/deskpet/issues/4",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T11:50:20.633Z",
+        "sha256": "fb07645c9c15681a83eafd5c51615712ea5b90925d7b86184361eb38b27d847c",
+        "title": "Define pet bundle format and asset licensing rules · Issue #4 · ikentrock/deskpet · GitHub",
+        "fragments": [
+          "Define pet bundle format and asset licensing rules",
+          "Formally document the .codex-pet.zip bundle format specification. Establish clear rules for what asset licenses are acceptable for bundles distributed with or through this project. Consider how third-party bundle authors should indicate their license."
+        ],
+        "share": "https://opengraph.githubassets.com/ac10233e6191da9a7c27f7a035a3d0b8d1f26f37f1bde619165bd0cafad8c0bb/ikentrock/deskpet/issues/4",
+        "artLinks": []
+      },
+      "status": "The checked bundle issue proposes asset licensing rules. The pinned Ibera sample remains available as a package link."
+    },
+    {
+      "id": "allen-jmc-comfypet",
+      "source": {
+        "url": "https://github.com/allen-Jmc/comfypet-jmcai-Dist/releases/tag/v1.3.1",
+        "finalUrl": "https://github.com/allen-Jmc/comfypet-jmcai-Dist/releases/tag/v1.3.1",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T11:50:20.529Z",
+        "sha256": "faad47334bf54bf20c2878cf64de8321e0521fcf5778effd50c08b38f3c727aa",
+        "title": "Release 1.3.1 · allen-Jmc/comfypet-jmcai-Dist · GitHub",
+        "fragments": [],
+        "share": "https://opengraph.githubassets.com/ad6bbb9226343959574100cc7c0463c101e5b60ea5c530f0432f7283b4d43c0f/allen-Jmc/comfypet-jmcai-Dist/releases/tag/v1.3.1",
+        "artLinks": []
+      },
+      "status": "The distribution release links to installer archives. No independent cover was found in that release."
+    },
+    {
+      "id": "mufid2225-opencode-cat-companion",
+      "source": {
+        "url": "https://elthen.itch.io/2d-pixel-art-cat-sprites",
+        "finalUrl": "https://elthen.itch.io/2d-pixel-art-cat-sprites",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T11:50:12.848Z",
+        "sha256": "e1baa8daf906aa4b9d1a5a2b46a892d100146ece38edd2e9cbead846f3e54e55",
+        "title": "2D Pixel Art Cat Sprites by Elthen's Pixel Art Shop",
+        "fragments": [
+          "Feel free to use the sprites in commercial/non-commercial projects! If you do, please consider tipping, or at least dropping a comment down below.  Happy developing!",
+          "You can read about licensing here!"
+        ],
+        "share": "https://img.itch.zone/aW1nLzYxMzA0MDAuZ2lm/original/P%2Fntrf.gif",
+        "artLinks": [
+          {
+            "href": "https://img.itch.zone/aW1nLzYxMzA0MDAuZ2lm/original/P%2Fntrf.gif",
+            "alt": ""
+          }
+        ],
+        "image": {
+          "url": "https://img.itch.zone/aW1nLzYxMzA0MDAuZ2lm/original/P%2Fntrf.gif",
+          "httpStatus": 200,
+          "observedAt": "2026-12-19T11:50:13.777Z",
+          "sha256": "7a792f36b7224c90157dfb181634b16a8df0396ef3b483ff6c1cc3dd116a2d97",
+          "width": 350,
+          "height": 200,
+          "format": "gif",
+          "bytes": 11403
+        }
+      },
+      "status": "The independent sprite artist publishes the original cat animation preview. This image shows Elthen’s artwork and does not show the OpenCode plugin."
+    }
+  ],
+  "elthenDetailedTerms": {
+    "url": "https://www.patreon.com/posts/27430241",
+    "finalUrl": "https://www.patreon.com/posts/27430241?__cf_chl_rt_tk=CvKemUErTHmHB8NKd-ziEbhr86mqnNZV-CjLHlMOi3hmqLO-hDy6B-jHNnrluatRNdaiz3ID1yCWq3wXa9RR1aM2bwml_W9RVSXyU-lBatLRNek5fVv0vp_uwxM7jq8u4SWhp8-sB10pfDVPu75s7hSDLqZN3tKbEI1kMtE",
+    "httpStatus": 403,
+    "observedAt": "2026-12-19T11:52:46.047Z",
+    "sha256": "0800b50843d6af8bf768872941a3e236322480515a9c79dbf945a233777a6086",
+    "title": "Just a moment...",
+    "fragments": [],
+    "artLinks": []
+  },
+  "elthenPreview": {
+    "artist": "Elthen",
+    "kind": "original-artwork-preview",
+    "url": "https://img.itch.zone/aW1nLzYxMzA0MDAuZ2lm/original/P%2Fntrf.gif",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T11:50:13.777Z",
+    "sha256": "7a792f36b7224c90157dfb181634b16a8df0396ef3b483ff6c1cc3dd116a2d97",
+    "width": 350,
+    "height": 200,
+    "format": "gif",
+    "bytes": 11403
+  }
+}
