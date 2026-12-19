@@ -1,0 +1,1754 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "reviewedAt": "2026-12-19",
+  "priorEvidence": "content/research/2026-12-19/sonata-langcore-pinned-browser-model-checks.json",
+  "observations": [
+    {
+      "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493&char=deepseek",
+      "finalUrl": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493&char=deepseek",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T12:43:20.300Z",
+      "documentTitle": "LangCore Live2D Studio · DeepSeek 娘",
+      "id": "deepseek",
+      "expectedTextures": 56,
+      "textureResponses": [
+        {
+          "name": "back_hair.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/back_hair.png"
+        },
+        {
+          "name": "tail_tip.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/tail_tip.png"
+        },
+        {
+          "name": "hair_back_R.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/hair_back_R.png"
+        },
+        {
+          "name": "tail_base.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/tail_base.png"
+        },
+        {
+          "name": "hair_back_L.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/hair_back_L.png"
+        },
+        {
+          "name": "waist_ribbon.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/waist_ribbon.png"
+        },
+        {
+          "name": "leg_R.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/leg_R.png"
+        },
+        {
+          "name": "leg_L.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/leg_L.png"
+        },
+        {
+          "name": "skirt_pleated.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/skirt_pleated.png"
+        },
+        {
+          "name": "apron_front.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/apron_front.png"
+        },
+        {
+          "name": "arm_R.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/arm_R.png"
+        },
+        {
+          "name": "arm_L.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/arm_L.png"
+        },
+        {
+          "name": "body_inner.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/body_inner.png"
+        },
+        {
+          "name": "body_neck_light.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/body_neck_light.png"
+        },
+        {
+          "name": "neck_shadow.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/neck_shadow.png"
+        },
+        {
+          "name": "head_fin_R.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/head_fin_R.png"
+        },
+        {
+          "name": "head_fin_L.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/head_fin_L.png"
+        },
+        {
+          "name": "face_base.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/face_base.png"
+        },
+        {
+          "name": "face_left.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/face_left.png"
+        },
+        {
+          "name": "face_sky.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/face_sky.png"
+        },
+        {
+          "name": "face_right.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/face_right.png"
+        },
+        {
+          "name": "blush_R.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/blush_R.png"
+        },
+        {
+          "name": "blush_L.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/blush_L.png"
+        },
+        {
+          "name": "nose_tip.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/nose_tip.png"
+        },
+        {
+          "name": "eye_R_sclera.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/eye_R_sclera.png"
+        },
+        {
+          "name": "eye_R_iris.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/eye_R_iris.png"
+        },
+        {
+          "name": "eye_R_highlight_sub.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/eye_R_highlight_sub.png"
+        },
+        {
+          "name": "eye_R_highlight_main.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/eye_R_highlight_main.png"
+        },
+        {
+          "name": "eye_R_crease.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/eye_R_crease.png"
+        },
+        {
+          "name": "eye_R_lashes_upper.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/eye_R_lashes_upper.png"
+        },
+        {
+          "name": "eye_R_lashes_lower.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/eye_R_lashes_lower.png"
+        },
+        {
+          "name": "eye_R_closed.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/eye_R_closed.png"
+        },
+        {
+          "name": "brow_R.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/brow_R.png"
+        },
+        {
+          "name": "eye_R_starry.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/eye_R_starry.png"
+        },
+        {
+          "name": "eye_L_sclera.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/eye_L_sclera.png"
+        },
+        {
+          "name": "eye_L_highlight_main.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/eye_L_highlight_main.png"
+        },
+        {
+          "name": "eye_L_iris.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/eye_L_iris.png"
+        },
+        {
+          "name": "eye_L_highlight_sub.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/eye_L_highlight_sub.png"
+        },
+        {
+          "name": "eye_L_crease.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/eye_L_crease.png"
+        },
+        {
+          "name": "eye_L_lashes_lower.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/eye_L_lashes_lower.png"
+        },
+        {
+          "name": "eye_L_starry.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/eye_L_starry.png"
+        },
+        {
+          "name": "eye_L_lashes_upper.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/eye_L_lashes_upper.png"
+        },
+        {
+          "name": "mouth_tongue.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/mouth_tongue.png"
+        },
+        {
+          "name": "mouth_cavity.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/mouth_cavity.png"
+        },
+        {
+          "name": "eye_L_closed.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/eye_L_closed.png"
+        },
+        {
+          "name": "brow_L.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/brow_L.png"
+        },
+        {
+          "name": "mouth_teeth.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/mouth_teeth.png"
+        },
+        {
+          "name": "mouth_pout.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/mouth_pout.png"
+        },
+        {
+          "name": "mouth_lip_open.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/mouth_lip_open.png"
+        },
+        {
+          "name": "mouth_closed.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/mouth_closed.png"
+        },
+        {
+          "name": "hair_side_R.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/hair_side_R.png"
+        },
+        {
+          "name": "hair_side_L.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/hair_side_L.png"
+        },
+        {
+          "name": "hair_bangs.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/hair_bangs.png"
+        },
+        {
+          "name": "maid_headdress.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/maid_headdress.png"
+        },
+        {
+          "name": "headdress_bow.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/headdress_bow.png"
+        },
+        {
+          "name": "ahoge.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/parts/ahoge.png"
+        }
+      ],
+      "manifests": {
+        "pack.json": 200,
+        "rig.json": 200
+      },
+      "canvases": [
+        {
+          "width": 320,
+          "height": 200,
+          "rect": {
+            "x": 26,
+            "y": 491.5,
+            "width": 236,
+            "height": 146.75
+          },
+          "area": 34633
+        },
+        {
+          "width": 300,
+          "height": 150,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1120,
+            "height": 870
+          },
+          "area": 974400
+        }
+      ],
+      "frames": [
+        "77dc0255a27e29dfab3af44bf2a3beddbbff3e45110d628305c98a7577cd5bcb",
+        "ed993648ccf6ff9e79d127dd94e734dd9a36d7ea4f6ae00f6bccd4fb0976d173"
+      ]
+    },
+    {
+      "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493&char=kimi",
+      "finalUrl": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493&char=kimi",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T12:43:36.389Z",
+      "documentTitle": "LangCore Live2D Studio · Kimi 娘",
+      "id": "kimi",
+      "expectedTextures": 59,
+      "textureResponses": [
+        {
+          "name": "skirt_panel_R.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/skirt_panel_R.png"
+        },
+        {
+          "name": "skirt_panel_L.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/skirt_panel_L.png"
+        },
+        {
+          "name": "hair_back_L.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/hair_back_L.png"
+        },
+        {
+          "name": "hair_back_R.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/hair_back_R.png"
+        },
+        {
+          "name": "back_hair.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/back_hair.png"
+        },
+        {
+          "name": "skirt_pleated.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/skirt_pleated.png"
+        },
+        {
+          "name": "skirt_lining.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/skirt_lining.png"
+        },
+        {
+          "name": "leg_R.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/leg_R.png"
+        },
+        {
+          "name": "leg_L.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/leg_L.png"
+        },
+        {
+          "name": "body_inner.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/body_inner.png"
+        },
+        {
+          "name": "body_waist_chain.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/body_waist_chain.png"
+        },
+        {
+          "name": "arm_R.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/arm_R.png"
+        },
+        {
+          "name": "arm_L.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/arm_L.png"
+        },
+        {
+          "name": "neck_shadow.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/neck_shadow.png"
+        },
+        {
+          "name": "body_cape_R.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/body_cape_R.png"
+        },
+        {
+          "name": "ear_R.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/ear_R.png"
+        },
+        {
+          "name": "body_cape_L.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/body_cape_L.png"
+        },
+        {
+          "name": "ear_L.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/ear_L.png"
+        },
+        {
+          "name": "body_neck_light.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/body_neck_light.png"
+        },
+        {
+          "name": "blush_R.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/blush_R.png"
+        },
+        {
+          "name": "blush_L.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/blush_L.png"
+        },
+        {
+          "name": "nose_tip.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/nose_tip.png"
+        },
+        {
+          "name": "eye_R_iris.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/eye_R_iris.png"
+        },
+        {
+          "name": "eye_R_sclera.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/eye_R_sclera.png"
+        },
+        {
+          "name": "face_base.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/face_base.png"
+        },
+        {
+          "name": "face_sky.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/face_sky.png"
+        },
+        {
+          "name": "face_left.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/face_left.png"
+        },
+        {
+          "name": "mouth_cavity.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/mouth_cavity.png"
+        },
+        {
+          "name": "eye_R_highlight_main.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/eye_R_highlight_main.png"
+        },
+        {
+          "name": "eye_R_highlight_sub.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/eye_R_highlight_sub.png"
+        },
+        {
+          "name": "eye_R_starry.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/eye_R_starry.png"
+        },
+        {
+          "name": "face_right.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/face_right.png"
+        },
+        {
+          "name": "eye_R_crease.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/eye_R_crease.png"
+        },
+        {
+          "name": "eye_R_lashes_lower.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/eye_R_lashes_lower.png"
+        },
+        {
+          "name": "eye_L_iris.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/eye_L_iris.png"
+        },
+        {
+          "name": "eye_R_closed.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/eye_R_closed.png"
+        },
+        {
+          "name": "brow_R.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/brow_R.png"
+        },
+        {
+          "name": "eye_L_sclera.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/eye_L_sclera.png"
+        },
+        {
+          "name": "eye_R_lashes_upper.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/eye_R_lashes_upper.png"
+        },
+        {
+          "name": "eye_L_highlight_sub.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/eye_L_highlight_sub.png"
+        },
+        {
+          "name": "eye_L_starry.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/eye_L_starry.png"
+        },
+        {
+          "name": "eye_L_highlight_main.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/eye_L_highlight_main.png"
+        },
+        {
+          "name": "eye_L_lashes_lower.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/eye_L_lashes_lower.png"
+        },
+        {
+          "name": "eye_L_closed.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/eye_L_closed.png"
+        },
+        {
+          "name": "eye_L_lashes_upper.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/eye_L_lashes_upper.png"
+        },
+        {
+          "name": "eye_L_crease.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/eye_L_crease.png"
+        },
+        {
+          "name": "brow_L.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/brow_L.png"
+        },
+        {
+          "name": "mouth_tongue.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/mouth_tongue.png"
+        },
+        {
+          "name": "mouth_teeth.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/mouth_teeth.png"
+        },
+        {
+          "name": "mouth_lip_open.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/mouth_lip_open.png"
+        },
+        {
+          "name": "mouth_pout.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/mouth_pout.png"
+        },
+        {
+          "name": "maid_headdress.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/maid_headdress.png"
+        },
+        {
+          "name": "hair_side_R.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/hair_side_R.png"
+        },
+        {
+          "name": "hair_side_L.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/hair_side_L.png"
+        },
+        {
+          "name": "bow_head_L_note.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/bow_head_L_note.png"
+        },
+        {
+          "name": "headdress_prism.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/headdress_prism.png"
+        },
+        {
+          "name": "headdress_ribbon.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/headdress_ribbon.png"
+        },
+        {
+          "name": "hair_bangs.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/hair_bangs.png"
+        },
+        {
+          "name": "mouth_closed.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/parts/mouth_closed.png"
+        }
+      ],
+      "manifests": {
+        "pack.json": 200,
+        "rig.json": 200
+      },
+      "canvases": [
+        {
+          "width": 320,
+          "height": 200,
+          "rect": {
+            "x": 26,
+            "y": 491.5,
+            "width": 236,
+            "height": 146.75
+          },
+          "area": 34633
+        },
+        {
+          "width": 1120,
+          "height": 870,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1120,
+            "height": 870
+          },
+          "area": 974400
+        }
+      ],
+      "frames": [
+        "24eaee7e9bf17f399afa5eb26b61d2e5a6064649d6625bf45b891b4829b4e7a1",
+        "66fb326e5a9c1f27e754860c53717d12f838eb1c048dad38a4e5fc26268d3c2b"
+      ]
+    },
+    {
+      "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9&char=claude",
+      "finalUrl": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9&char=claude",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T12:43:52.943Z",
+      "documentTitle": "LangCore Live2D Studio · Claude 娘",
+      "id": "claude",
+      "expectedTextures": 64,
+      "textureResponses": [
+        {
+          "name": "back_hair.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/back_hair.png"
+        },
+        {
+          "name": "hair_back_R.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/hair_back_R.png"
+        },
+        {
+          "name": "hair_back_L.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/hair_back_L.png"
+        },
+        {
+          "name": "hair_temple.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/hair_temple.png"
+        },
+        {
+          "name": "leg_R.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/leg_R.png"
+        },
+        {
+          "name": "leg_L.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/leg_L.png"
+        },
+        {
+          "name": "skirt_pleated.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/skirt_pleated.png"
+        },
+        {
+          "name": "body_inner.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/body_inner.png"
+        },
+        {
+          "name": "body_waist_chain.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/body_waist_chain.png"
+        },
+        {
+          "name": "hip_pouch_ribbon_L.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/hip_pouch_ribbon_L.png"
+        },
+        {
+          "name": "body_cape_R.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/body_cape_R.png"
+        },
+        {
+          "name": "arm_L.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/arm_L.png"
+        },
+        {
+          "name": "body_cape_L.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/body_cape_L.png"
+        },
+        {
+          "name": "neck_shadow.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/neck_shadow.png"
+        },
+        {
+          "name": "face_jaw.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/face_jaw.png"
+        },
+        {
+          "name": "face_zenith.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/face_zenith.png"
+        },
+        {
+          "name": "face_leftsky.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/face_leftsky.png"
+        },
+        {
+          "name": "face_rise.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/face_rise.png"
+        },
+        {
+          "name": "hair_side_R.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/hair_side_R.png"
+        },
+        {
+          "name": "body_neck_rose.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/body_neck_rose.png"
+        },
+        {
+          "name": "ear_R.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/ear_R.png"
+        },
+        {
+          "name": "bow_head_L_earring.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/bow_head_L_earring.png"
+        },
+        {
+          "name": "arm_R.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/arm_R.png"
+        },
+        {
+          "name": "face_base.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/face_base.png"
+        },
+        {
+          "name": "blush_R.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/blush_R.png"
+        },
+        {
+          "name": "nose_tip.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/nose_tip.png"
+        },
+        {
+          "name": "nose_soft.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/nose_soft.png"
+        },
+        {
+          "name": "mouth_closed.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/mouth_closed.png"
+        },
+        {
+          "name": "mouth_closed_soft.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/mouth_closed_soft.png"
+        },
+        {
+          "name": "hair_side_L.png",
+          "status": 403,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/hair_side_L.png"
+        },
+        {
+          "name": "blush_L.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/blush_L.png"
+        },
+        {
+          "name": "mouth_cavity.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/mouth_cavity.png"
+        },
+        {
+          "name": "nose_rise.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/nose_rise.png"
+        },
+        {
+          "name": "eye_R_sclera.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/eye_R_sclera.png"
+        },
+        {
+          "name": "ear_L.png",
+          "status": 403,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/ear_L.png"
+        },
+        {
+          "name": "eye_R_iris.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/eye_R_iris.png"
+        },
+        {
+          "name": "eye_R_highlight_main.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/eye_R_highlight_main.png"
+        },
+        {
+          "name": "eye_R_highlight_sub.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/eye_R_highlight_sub.png"
+        },
+        {
+          "name": "eye_R_starry.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/eye_R_starry.png"
+        },
+        {
+          "name": "brow_R.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/brow_R.png"
+        },
+        {
+          "name": "eye_R_lashes_upper.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/eye_R_lashes_upper.png"
+        },
+        {
+          "name": "eye_R_closed.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/eye_R_closed.png"
+        },
+        {
+          "name": "eye_R_crease.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/eye_R_crease.png"
+        },
+        {
+          "name": "eye_L_iris.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/eye_L_iris.png"
+        },
+        {
+          "name": "eye_L_highlight_main.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/eye_L_highlight_main.png"
+        },
+        {
+          "name": "eye_L_highlight_sub.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/eye_L_highlight_sub.png"
+        },
+        {
+          "name": "eye_L_starry.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/eye_L_starry.png"
+        },
+        {
+          "name": "eye_L_lashes_lower.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/eye_L_lashes_lower.png"
+        },
+        {
+          "name": "eye_L_crease.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/eye_L_crease.png"
+        },
+        {
+          "name": "eye_R_lashes_lower.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/eye_R_lashes_lower.png"
+        },
+        {
+          "name": "eye_L_lashes_upper.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/eye_L_lashes_upper.png"
+        },
+        {
+          "name": "eye_L_closed.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/eye_L_closed.png"
+        },
+        {
+          "name": "brow_L.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/brow_L.png"
+        },
+        {
+          "name": "mouth_tongue.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/mouth_tongue.png"
+        },
+        {
+          "name": "eye_L_sclera.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/eye_L_sclera.png"
+        },
+        {
+          "name": "mouth_teeth.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/mouth_teeth.png"
+        },
+        {
+          "name": "mouth_pout.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/mouth_pout.png"
+        },
+        {
+          "name": "mouth_lip_open.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/mouth_lip_open.png"
+        },
+        {
+          "name": "mouth_closed_rise.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/mouth_closed_rise.png"
+        },
+        {
+          "name": "hair_bangs.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/hair_bangs.png"
+        },
+        {
+          "name": "hair_low_clean.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/hair_low_clean.png"
+        },
+        {
+          "name": "bow_head_L_tassel.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/bow_head_L_tassel.png"
+        },
+        {
+          "name": "headdress_ribbon.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/headdress_ribbon.png"
+        },
+        {
+          "name": "headdress_sun.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/headdress_sun.png"
+        }
+      ],
+      "manifests": {
+        "pack.json": 200,
+        "rig.json": 200
+      },
+      "canvases": [
+        {
+          "width": 320,
+          "height": 200,
+          "rect": {
+            "x": 26,
+            "y": 491.5,
+            "width": 236,
+            "height": 146.75
+          },
+          "area": 34633
+        },
+        {
+          "width": 300,
+          "height": 150,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1120,
+            "height": 870
+          },
+          "area": 974400
+        }
+      ],
+      "frames": [
+        "e0347e12bae90538c7e93af8853055061feb2ffa1a7fb42e2a390242666d18a9",
+        "e7cb208b72ddedaf57df12f9764ca16f517e589f2c6509270783eb644eb1a06c"
+      ]
+    },
+    {
+      "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9&char=gemini",
+      "finalUrl": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9&char=gemini",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T12:44:06.114Z",
+      "documentTitle": "LangCore Live2D Studio · Gemini 娘",
+      "id": "gemini",
+      "expectedTextures": 60,
+      "textureResponses": [
+        {
+          "name": "tail_base.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/tail_base.png"
+        },
+        {
+          "name": "tail_tip.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/tail_tip.png"
+        },
+        {
+          "name": "hair_back_R.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/hair_back_R.png"
+        },
+        {
+          "name": "hair_back_L.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/hair_back_L.png"
+        },
+        {
+          "name": "back_hair.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/back_hair.png"
+        },
+        {
+          "name": "skirt_panel_R.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/skirt_panel_R.png"
+        },
+        {
+          "name": "skirt_panel_L.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/skirt_panel_L.png"
+        },
+        {
+          "name": "leg_R.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/leg_R.png"
+        },
+        {
+          "name": "leg_L.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/leg_L.png"
+        },
+        {
+          "name": "skirt_panel_R_front.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/skirt_panel_R_front.png"
+        },
+        {
+          "name": "arm_R.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/arm_R.png"
+        },
+        {
+          "name": "body_neck_light.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/body_neck_light.png"
+        },
+        {
+          "name": "skirt_pleated.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/skirt_pleated.png"
+        },
+        {
+          "name": "body_inner.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/body_inner.png"
+        },
+        {
+          "name": "body_waist_chain.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/body_waist_chain.png"
+        },
+        {
+          "name": "arm_L.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/arm_L.png"
+        },
+        {
+          "name": "hair_back_R_bun.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/hair_back_R_bun.png"
+        },
+        {
+          "name": "neck_shadow.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/neck_shadow.png"
+        },
+        {
+          "name": "hair_back_L_bun.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/hair_back_L_bun.png"
+        },
+        {
+          "name": "face_left.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/face_left.png"
+        },
+        {
+          "name": "eye_R_iris.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/eye_R_iris.png"
+        },
+        {
+          "name": "blush_R.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/blush_R.png"
+        },
+        {
+          "name": "eye_R_highlight_sub.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/eye_R_highlight_sub.png"
+        },
+        {
+          "name": "head_fin_R.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/head_fin_R.png"
+        },
+        {
+          "name": "eye_R_sclera.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/eye_R_sclera.png"
+        },
+        {
+          "name": "nose_tip.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/nose_tip.png"
+        },
+        {
+          "name": "face_sky.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/face_sky.png"
+        },
+        {
+          "name": "blush_L.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/blush_L.png"
+        },
+        {
+          "name": "eye_R_lashes_upper.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/eye_R_lashes_upper.png"
+        },
+        {
+          "name": "face_right.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/face_right.png"
+        },
+        {
+          "name": "head_fin_L.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/head_fin_L.png"
+        },
+        {
+          "name": "eye_R_closed.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/eye_R_closed.png"
+        },
+        {
+          "name": "eye_R_starry.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/eye_R_starry.png"
+        },
+        {
+          "name": "eye_R_crease.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/eye_R_crease.png"
+        },
+        {
+          "name": "eye_R_lashes_lower.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/eye_R_lashes_lower.png"
+        },
+        {
+          "name": "eye_R_highlight_main.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/eye_R_highlight_main.png"
+        },
+        {
+          "name": "face_base.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/face_base.png"
+        },
+        {
+          "name": "brow_R.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/brow_R.png"
+        },
+        {
+          "name": "eye_L_iris.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/eye_L_iris.png"
+        },
+        {
+          "name": "eye_L_sclera.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/eye_L_sclera.png"
+        },
+        {
+          "name": "brow_L.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/brow_L.png"
+        },
+        {
+          "name": "mouth_closed.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/mouth_closed.png"
+        },
+        {
+          "name": "mouth_lip_open.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/mouth_lip_open.png"
+        },
+        {
+          "name": "mouth_pout.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/mouth_pout.png"
+        },
+        {
+          "name": "mouth_tongue.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/mouth_tongue.png"
+        },
+        {
+          "name": "eye_L_crease.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/eye_L_crease.png"
+        },
+        {
+          "name": "eye_L_highlight_main.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/eye_L_highlight_main.png"
+        },
+        {
+          "name": "mouth_cavity.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/mouth_cavity.png"
+        },
+        {
+          "name": "mouth_teeth.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/mouth_teeth.png"
+        },
+        {
+          "name": "eye_L_starry.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/eye_L_starry.png"
+        },
+        {
+          "name": "eye_L_lashes_upper.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/eye_L_lashes_upper.png"
+        },
+        {
+          "name": "eye_L_closed.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/eye_L_closed.png"
+        },
+        {
+          "name": "eye_L_lashes_lower.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/eye_L_lashes_lower.png"
+        },
+        {
+          "name": "hair_side_R.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/hair_side_R.png"
+        },
+        {
+          "name": "hair_bangs.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/hair_bangs.png"
+        },
+        {
+          "name": "headdress_star.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/headdress_star.png"
+        },
+        {
+          "name": "hair_side_L.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/hair_side_L.png"
+        },
+        {
+          "name": "bow_head_L_earring.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/bow_head_L_earring.png"
+        },
+        {
+          "name": "ahoge.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/ahoge.png"
+        },
+        {
+          "name": "eye_L_highlight_sub.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/parts/eye_L_highlight_sub.png"
+        }
+      ],
+      "manifests": {
+        "pack.json": 200,
+        "rig.json": 200
+      },
+      "canvases": [
+        {
+          "width": 320,
+          "height": 200,
+          "rect": {
+            "x": 26,
+            "y": 491.5,
+            "width": 236,
+            "height": 146.75
+          },
+          "area": 34633
+        },
+        {
+          "width": 1120,
+          "height": 870,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1120,
+            "height": 870
+          },
+          "area": 974400
+        }
+      ],
+      "frames": [
+        "a9f9371f2d76947655a5c510db2c3683c8678b8fba0ddcd4c6a7a983e453815c",
+        "7df4843a513bb8500ca82848ad059e2a4cf9478d1f99d8ca1fe6930b5670f0e3"
+      ]
+    },
+    {
+      "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9&char=grok",
+      "finalUrl": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9&char=grok",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T12:44:19.596Z",
+      "documentTitle": "LangCore Live2D Studio · Grok 娘",
+      "id": "grok",
+      "expectedTextures": 58,
+      "textureResponses": [
+        {
+          "name": "twintail_R.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/twintail_R.png"
+        },
+        {
+          "name": "twintail_L.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/twintail_L.png"
+        },
+        {
+          "name": "back_hair.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/back_hair.png"
+        },
+        {
+          "name": "body_collar_back.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/body_collar_back.png"
+        },
+        {
+          "name": "skirt_lining.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/skirt_lining.png"
+        },
+        {
+          "name": "leg_L.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/leg_L.png"
+        },
+        {
+          "name": "skirt_pleated.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/skirt_pleated.png"
+        },
+        {
+          "name": "leg_R.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/leg_R.png"
+        },
+        {
+          "name": "body_inner.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/body_inner.png"
+        },
+        {
+          "name": "body_neck_light.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/body_neck_light.png"
+        },
+        {
+          "name": "body_waist_chain.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/body_waist_chain.png"
+        },
+        {
+          "name": "arm_R.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/arm_R.png"
+        },
+        {
+          "name": "arm_L.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/arm_L.png"
+        },
+        {
+          "name": "neck_shadow.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/neck_shadow.png"
+        },
+        {
+          "name": "headdress_bow_R.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/headdress_bow_R.png"
+        },
+        {
+          "name": "headdress_bow_L.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/headdress_bow_L.png"
+        },
+        {
+          "name": "head_fin_L.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/head_fin_L.png"
+        },
+        {
+          "name": "ear_R.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/ear_R.png"
+        },
+        {
+          "name": "ear_L.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/ear_L.png"
+        },
+        {
+          "name": "face_base.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/face_base.png"
+        },
+        {
+          "name": "face_sky.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/face_sky.png"
+        },
+        {
+          "name": "face_left.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/face_left.png"
+        },
+        {
+          "name": "face_right.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/face_right.png"
+        },
+        {
+          "name": "blush_R.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/blush_R.png"
+        },
+        {
+          "name": "nose_tip.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/nose_tip.png"
+        },
+        {
+          "name": "blush_L.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/blush_L.png"
+        },
+        {
+          "name": "head_fin_R.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/head_fin_R.png"
+        },
+        {
+          "name": "eye_R_sclera.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/eye_R_sclera.png"
+        },
+        {
+          "name": "eye_R_iris.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/eye_R_iris.png"
+        },
+        {
+          "name": "eye_R_highlight_main.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/eye_R_highlight_main.png"
+        },
+        {
+          "name": "eye_R_highlight_sub.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/eye_R_highlight_sub.png"
+        },
+        {
+          "name": "eye_R_crease.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/eye_R_crease.png"
+        },
+        {
+          "name": "eye_R_lashes_lower.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/eye_R_lashes_lower.png"
+        },
+        {
+          "name": "eye_R_closed.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/eye_R_closed.png"
+        },
+        {
+          "name": "eye_R_starry.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/eye_R_starry.png"
+        },
+        {
+          "name": "brow_R.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/brow_R.png"
+        },
+        {
+          "name": "eye_L_sclera.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/eye_L_sclera.png"
+        },
+        {
+          "name": "eye_R_lashes_upper.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/eye_R_lashes_upper.png"
+        },
+        {
+          "name": "eye_L_iris.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/eye_L_iris.png"
+        },
+        {
+          "name": "mouth_cavity.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/mouth_cavity.png"
+        },
+        {
+          "name": "eye_L_highlight_sub.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/eye_L_highlight_sub.png"
+        },
+        {
+          "name": "eye_L_highlight_main.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/eye_L_highlight_main.png"
+        },
+        {
+          "name": "eye_L_starry.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/eye_L_starry.png"
+        },
+        {
+          "name": "eye_L_lashes_lower.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/eye_L_lashes_lower.png"
+        },
+        {
+          "name": "eye_L_lashes_upper.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/eye_L_lashes_upper.png"
+        },
+        {
+          "name": "eye_L_crease.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/eye_L_crease.png"
+        },
+        {
+          "name": "eye_L_closed.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/eye_L_closed.png"
+        },
+        {
+          "name": "brow_L.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/brow_L.png"
+        },
+        {
+          "name": "mouth_lip_open.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/mouth_lip_open.png"
+        },
+        {
+          "name": "mouth_pout.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/mouth_pout.png"
+        },
+        {
+          "name": "mouth_closed.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/mouth_closed.png"
+        },
+        {
+          "name": "mouth_tongue.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/mouth_tongue.png"
+        },
+        {
+          "name": "hair_side_R.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/hair_side_R.png"
+        },
+        {
+          "name": "mouth_teeth.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/mouth_teeth.png"
+        },
+        {
+          "name": "hair_bangs.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/hair_bangs.png"
+        },
+        {
+          "name": "ahoge.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/ahoge.png"
+        },
+        {
+          "name": "headdress_crown.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/headdress_crown.png"
+        },
+        {
+          "name": "hair_side_L.png",
+          "status": 200,
+          "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/parts/hair_side_L.png"
+        }
+      ],
+      "manifests": {
+        "pack.json": 200,
+        "rig.json": 200
+      },
+      "canvases": [
+        {
+          "width": 320,
+          "height": 200,
+          "rect": {
+            "x": 26,
+            "y": 491.5,
+            "width": 236,
+            "height": 146.75
+          },
+          "area": 34633
+        },
+        {
+          "width": 1120,
+          "height": 870,
+          "rect": {
+            "x": 6.05755615234375,
+            "y": 4.705413818359375,
+            "width": 1107.884765625,
+            "height": 860.589111328125
+          },
+          "area": 953433.5659031868
+        }
+      ],
+      "frames": [
+        "1a0416f7615e5155eaaeaea96b7bdb07e7d0293f2f01d3faecd66b925ab5354d",
+        "141e792bb091e61b076cba46368054521b28176a2be5be74727cc8ed952eae76"
+      ]
+    }
+  ],
+  "completeModels": [
+    "glm",
+    "minimax",
+    "qwen",
+    "astra",
+    "deepseek",
+    "kimi",
+    "gemini",
+    "grok"
+  ],
+  "claude": {
+    "cdnResponses": [
+      {
+        "name": "hair_side_L.png",
+        "status": 403,
+        "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/hair_side_L.png"
+      },
+      {
+        "name": "ear_L.png",
+        "status": 403,
+        "url": "https://cdn.jsdelivr.net/gh/Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/ear_L.png"
+      }
+    ],
+    "pinnedSourceObservations": [
+      {
+        "id": "claude",
+        "path": "characters/claude/parts/hair_side_L.png",
+        "url": "https://raw.githubusercontent.com/Sonata1015/aigirls-live2d-usmodels/13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/hair_side_L.png",
+        "workbenchStatus": 403,
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T12:35:25.808Z",
+        "gitBlobSha": "5e088b08c157eace0ca4848ceff8ed1cfc182a1d",
+        "sha256": "400d7dd15c0aacb53060934eabe2b944485d7a07bb11902cb4290b612bf9172d"
+      },
+      {
+        "id": "claude",
+        "path": "characters/claude/parts/ear_L.png",
+        "url": "https://raw.githubusercontent.com/Sonata1015/aigirls-live2d-usmodels/13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/parts/ear_L.png",
+        "workbenchStatus": 403,
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T12:35:26.909Z",
+        "gitBlobSha": "89eaacb2d30a2fa6138d6e979e3ecec586f51636",
+        "sha256": "1206eec4d2af57145df36175fd4555f28ab69860b83d58900b0920f5a3b92565"
+      }
+    ]
+  },
+  "scope": "Four of the five models with incomplete previous checks now have all expected texture responses and two different canvas frames. For Claude the pinned repository file bytes matched for both textures that returned 403 at the external runtime CDN."
+}

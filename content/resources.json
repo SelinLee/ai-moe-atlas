@@ -3,9 +3,9 @@
   "updatedAt": "2026-12-19",
   "scope": "source-metadata-only",
   "pendingAnimationEvidence": {
-    "path": "content/research/2026-12-16/bilibili-cumulative-likes-december-16-pending-selective.json",
-    "kind": "browser-metadata-extract",
-    "sha256": "adad2de2b06a3f342356254d2f7307608e2a56d11f38e215e13cfca8e0623bbb"
+    "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-tracked-pending-candidates.json",
+    "sha256": "e343c493d5b60c57f63e4ca29fccba092002a8a8d2807adc9a3519b134ce837e",
+    "kind": "browser-metadata-extract"
   },
   "records": [
     {
@@ -105238,16 +105238,16 @@
       "id": "hhxk-browser-ai-work-pet",
       "category": "interactive",
       "title": {
-        "zh": "AI Work Pet · 大肥鱼与 GPT 白龙娘",
-        "en": "AI Work Pet · DeepSeek and the GPT White Dragon Girl",
-        "ja": "AI Work Pet · DeepSeek と GPT 白竜娘"
+        "zh": "AI Work Pet · 大肥鱼、白龙娘、花花娘与猫娘",
+        "en": "AI Work Pet · DeepSeek, GPT, Claude and Gemini",
+        "ja": "AI Work Pet · DeepSeek、GPT、Claude、Gemini"
       },
-      "url": "https://github.com/hhxk233/ai-work-pet/blob/61a0a8a389f9ffbc8e34d539f09b299f810ec868/README.md",
+      "url": "https://github.com/hhxk233/ai-work-pet/blob/2c7703dd60dba414c52c11103933717d51fcba55/README.md",
       "publisher": "hhxk233",
       "summary": {
-        "zh": "作者在 B 站演示双角色网页桌宠并链接制作仓库。仓库记录共用引擎、两套角色绑定和可嵌入网页的版本。",
-        "en": "The author’s Bilibili demo links to the source repository for the two-character browser pet, which documents the shared engine, separate rigs and embeddable version.",
-        "ja": "作者が Bilibili の二人用ウェブペット実演から制作リポジトリを案内。共通エンジン、各キャラのリグ、埋め込み版を記録。"
+        "zh": "四款网页桌宠共享引擎，各有自己的原画、分层绑定和动作。新版演示重点展示大肥鱼的眨眼、视线和七款新动作。",
+        "en": "Four browser pets use a shared engine and have individual artwork, rigs and motions. The latest demo focuses on BigFish’s new blinking, gaze and seven motions.",
+        "ja": "4種のブラウザペットは共通エンジンと個別の原画、リグ、モーションを持つ。新しい実演では大肥魚の瞬き、視線、7種の動きを紹介。"
       },
       "rights": {
         "zh": "旧版 P2L 播放器和运行时各有 MIT 文本。当前角色原画、派生姿势图及引擎的单独条款仍待核。",
@@ -105269,6 +105269,41 @@
           "role": "legacy-player-license",
           "title": "Legacy P2L Web player · MIT",
           "url": "https://github.com/hhxk233/ai-work-pet/blob/61a0a8a389f9ffbc8e34d539f09b299f810ec868/legacy/v04/model/LICENSE-web-player-MIT.txt"
+        },
+        {
+          "role": "earlier-project-revision",
+          "title": "hhxk233 · Earlier pinned README",
+          "url": "https://github.com/hhxk233/ai-work-pet/blob/61a0a8a389f9ffbc8e34d539f09b299f810ec868/README.md"
+        },
+        {
+          "role": "earlier-project-cover",
+          "title": "hhxk233 · Legacy v0.4 rig preview",
+          "url": "https://raw.githubusercontent.com/hhxk233/ai-work-pet/61a0a8a389f9ffbc8e34d539f09b299f810ec868/legacy/v04/previews/rig-preview.jpg"
+        },
+        {
+          "role": "creator-current-demo",
+          "title": "浩瀚星海233 · 大肥鱼桌宠重做演示",
+          "url": "https://www.bilibili.com/video/BV1S6yTzPEnE/"
+        },
+        {
+          "role": "creator-web-pet",
+          "title": "deepseek · AI Work Pet",
+          "url": "https://ai-comic-hhxk233.pages.dev/pet/?pet=deepseek"
+        },
+        {
+          "role": "creator-web-pet",
+          "title": "gpt · AI Work Pet",
+          "url": "https://ai-comic-hhxk233.pages.dev/pet/?pet=gpt"
+        },
+        {
+          "role": "creator-web-pet",
+          "title": "claude · AI Work Pet",
+          "url": "https://ai-comic-hhxk233.pages.dev/pet/?pet=claude"
+        },
+        {
+          "role": "creator-web-pet",
+          "title": "gemini · AI Work Pet",
+          "url": "https://ai-comic-hhxk233.pages.dev/pet/?pet=gemini"
         }
       ],
       "usage": "source-only",
@@ -105277,16 +105312,16 @@
       "publicationDate": "2026-11-14",
       "publicationDateBasis": "github-repository-created",
       "evidence": {
-        "path": "content/research/2026-11-27/hhxk-browser-ai-work-pet.json",
-        "sha256": "5749372983c938a0b51ece2cc2d22773e9386f52222824a25e7c805c83b931c8",
+        "path": "content/research/2026-12-19/hhxk-ai-work-pet-four-character-runtime-and-demo.json",
+        "sha256": "258a09c30d61fb9ddaeb9d29415fd4ea06495ffa5982975031d0d81de83f5500",
         "kind": "browser-metadata-extract"
       },
       "verification": {
         "result": "metadata-verified",
-        "method": "github-rest-tree-and-isolated-headless-google-chrome",
-        "attemptedAt": "2026-11-27T13:49:31.235Z",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T12:46:23.488Z",
         "httpStatus": 200,
-        "scope": "Pinned first-party documentation and source files were checked using Git blob SHA-1 and SHA-256. Asset-specific terms are reported separately."
+        "scope": "The current pinned README and all four character rig entry files were checked against their Git blobs. The creator’s newer video explicitly links the repository and describes the rebuilt BigFish face and motions. The older preview, documentation and MIT notices remain linked as historical sources."
       }
     },
     {
@@ -241833,7 +241868,7 @@
           "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/LICENSE.md"
         },
         {
-          "role": "publisher-model-demo",
+          "role": "pinned-model-demo",
           "title": "DeepSeek 娘 · LangCore",
           "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493&char=deepseek"
         },
@@ -241863,7 +241898,7 @@
           "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/LICENSE.md"
         },
         {
-          "role": "publisher-model-demo",
+          "role": "pinned-model-demo",
           "title": "Kimi 娘 · LangCore",
           "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493&char=kimi"
         },
@@ -242013,7 +242048,7 @@
           "url": "https://github.com/Sonata1015/aigirls-live2d-usmodels/blob/13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/LICENSE.md"
         },
         {
-          "role": "publisher-model-demo",
+          "role": "pinned-model-demo",
           "title": "Gemini 娘 · LangCore",
           "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9&char=gemini"
         },
@@ -242028,7 +242063,7 @@
           "url": "https://github.com/Sonata1015/aigirls-live2d-usmodels/blob/13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/LICENSE.md"
         },
         {
-          "role": "publisher-model-demo",
+          "role": "pinned-model-demo",
           "title": "Grok 娘 · LangCore",
           "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9&char=grok"
         },
@@ -242729,6 +242764,504 @@
         "attemptedAt": "2026-12-19T12:26:24.563Z",
         "httpStatus": 200,
         "scope": "The original upload identity, cover, publication time and cumulative likes were verified against Bilibili’s official response."
+      }
+    },
+    {
+      "publicationDate": "2026-12-18",
+      "publicationDateBasis": "note-publication-time",
+      "id": "kawamura-yoshida-christmas-adaptation",
+      "category": "sources",
+      "url": "https://note.com/chatgpt_ysd/n/nfea52d4424b9",
+      "publisher": "カワムラ",
+      "sourceTitle": "【生成AI動画】私の漫画、アニメ化決定！30年後のヨシダとの決別を、Newtakeでクリスマスに描き直してみた｜ChatGPTのヨシダ｜カワムラ｜AI擬人化漫画 | ChatGPTのヨシダ",
+      "title": {
+        "zh": "カワムラ与吉田 · 二手书店的圣诞节",
+        "en": "Kawamura and Yoshida · Christmas at the Used Bookshop",
+        "ja": "カワムラとヨシダ · 古本屋のクリスマス"
+      },
+      "summary": {
+        "zh": "カワムラ把二手书店里的吉田、Claude 与 Gemini 漫画场景改编为动画。作者文章包含漫画、两段公开视频和制作说明，并注明 Newtake 提供制作额度。",
+        "en": "Kawamura adapts a used-bookshop comic featuring Yoshida, Claude and Gemini. The article includes the comic, two public videos and production notes, and discloses Newtake’s production credits.",
+        "ja": "古本屋のヨシダ、Claude、Gemini が登場する漫画をカワムラが映像化。記事に漫画、公開動画2本、制作記録を収録し、Newtake のクレジット提供を明記。"
+      },
+      "rights": {
+        "zh": "提供作者原文与文章封面链接。图件的转载、改编与再分发条件待核。",
+        "en": "Links the creator’s original publication and article cover. Artwork republication, adaptation and redistribution terms remain unverified.",
+        "ja": "作者の元記事と公開カバーへ案内。画像の転載・翻案・再配布条件は確認中。"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "カワムラ",
+          "url": "https://note.com/chatgpt_ysd"
+        },
+        {
+          "role": "creator-linked-project",
+          "title": "カワムラとヨシダ · 推し庭",
+          "url": "https://oshi-niwa.hasyamo.workers.dev/play?game=g_f6kmesm5svp4&entry=e_bmk27ywmh3we"
+        },
+        {
+          "role": "creator-embedded-animation",
+          "title": "カワムラ · Creator video 1",
+          "url": "https://www.youtube.com/watch?v=kCgv68Xh4RI"
+        },
+        {
+          "role": "creator-embedded-animation",
+          "title": "カワムラ · Creator video 2",
+          "url": "https://www.youtube.com/watch?v=kjy3HDqfvBA"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-19/kawamura-yoshida-christmas-adaptation.json",
+        "sha256": "5ee439a4eb59133126641b48bf1c200e2a197f9855515b83736a71170f0de764",
+        "kind": "browser-metadata-extract"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T12:47:19.261Z",
+        "httpStatus": 200,
+        "scope": "The creator note’s publication time and exact responsive cover were observed in Chrome. The public cover opened in a second browser page with identical image bytes."
+      }
+    },
+    {
+      "publicationDate": "2026-12-02",
+      "publicationDateBasis": "note-publication-time",
+      "id": "kawamura-yoshiko-muse-reunion",
+      "category": "sources",
+      "url": "https://note.com/chatgpt_ysd/n/n8a93f096ecb7",
+      "publisher": "カワムラ",
+      "sourceTitle": "【AIイラスト】Museにうちの子の設定を覚えさせるには？「会いたかった」をもう一度｜ヨシコとみゅーじ｜ChatGPTのヨシダ｜カワムラ｜AI擬人化漫画 | ChatGPTのヨシダ",
+      "title": {
+        "zh": "ヨシコ与みゅーじ · 角色设定与时装秀",
+        "en": "Yoshiko and Myūji · Character details and a fashion show",
+        "ja": "ヨシコとみゅーじ · キャラ設定とファッションショー"
+      },
+      "summary": {
+        "zh": "カワムラ用时装秀与外出场景展示ヨシコ的发型、花饰和领带如何延续到新画面。作者注明这是 PixAI 合作文章。",
+        "en": "Kawamura follows Yoshiko through a fashion show and an outing to compare whether her hairstyle, flower and tie persist across images. The article discloses a PixAI collaboration.",
+        "ja": "ヨシコのファッションショーと外出を通じて、髪型、花飾り、ネクタイが新しい画像でも維持されるかを比較。PixAI とのタイアップを明記。"
+      },
+      "rights": {
+        "zh": "提供作者原文与文章封面链接。图件的转载、改编与再分发条件待核。",
+        "en": "Links the creator’s original publication and article cover. Artwork republication, adaptation and redistribution terms remain unverified.",
+        "ja": "作者の元記事と公開カバーへ案内。画像の転載・翻案・再配布条件は確認中。"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "カワムラ",
+          "url": "https://note.com/chatgpt_ysd"
+        },
+        {
+          "role": "creator-earlier-artwork-study",
+          "title": "カワムラ · ヨシコの花飾り分析",
+          "url": "https://note.com/chatgpt_ysd/n/n8f944ccfc36e"
+        },
+        {
+          "role": "creator-character-design",
+          "title": "カワムラ · みゅーじ",
+          "url": "https://note.com/chatgpt_ysd/n/n1e94e8d36d28"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-19/kawamura-yoshiko-muse-reunion.json",
+        "sha256": "114caa60a9bdb56ba0f458ef577dc0260587131c8c23361bf21cb05a45111dd2",
+        "kind": "browser-metadata-extract"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T12:47:26.272Z",
+        "httpStatus": 200,
+        "scope": "The creator note’s publication time and exact responsive cover were observed in Chrome. The public cover opened in a second browser page with identical image bytes."
+      }
+    },
+    {
+      "publicationDate": "2026-12-16",
+      "publicationDateBasis": "note-publication-time",
+      "id": "nenkoro-sora-unemployment-special",
+      "category": "sources",
+      "url": "https://note.com/nenkoro_life/n/nafdf4605b200",
+      "publisher": "ねんころ",
+      "sourceTitle": "そらちゃん失業日記 番外編｜社長、稼働限界を迎える。｜ねんころ@AIクリエイター",
+      "title": {
+        "zh": "そらちゃん失业日记 · 番外 · 社长的忙碌周末",
+        "en": "Sora’s Unemployment Diary · Special · The President’s Busy Weekend",
+        "ja": "そらちゃん失業日記 · 番外編 · 社長、稼働限界を迎える。"
+      },
+      "summary": {
+        "zh": "ねんころ以咖啡机、3D 打印机和周末活动为题，续写《そらちゃん失业日记》的日常漫画番外。",
+        "en": "Nenkoro continues Sora’s Unemployment Diary in a comic essay about installing a coffee machine and 3D printer and attending a weekend event.",
+        "ja": "コーヒーマシンや3Dプリンターの導入、週末イベントの疲れを描く「そらちゃん失業日記」の日常漫画番外編。"
+      },
+      "rights": {
+        "zh": "提供作者原文与文章封面链接。图件的转载、改编与再分发条件待核。",
+        "en": "Links the creator’s original publication and article cover. Artwork republication, adaptation and redistribution terms remain unverified.",
+        "ja": "作者の元記事と公開カバーへ案内。画像の転載・翻案・再配布条件は確認中。"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "ねんころ",
+          "url": "https://note.com/nenkoro_life"
+        },
+        {
+          "role": "earlier-series-episode",
+          "title": "ねんころ · そらちゃん失業日記 3",
+          "url": "https://note.com/nenkoro_life/n/n40f8b1bded16"
+        },
+        {
+          "role": "creator-character-introduction",
+          "title": "ねんころ · そらちゃん",
+          "url": "https://note.com/nenkoro_life/n/n055d268c466d"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-19/nenkoro-sora-unemployment-special.json",
+        "sha256": "fdc07a9ccf438b68be8c04447202a65f82150c79562106f32ff3c7c2fc011d3d",
+        "kind": "browser-metadata-extract"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T12:47:44.322Z",
+        "httpStatus": 200,
+        "scope": "The creator note’s publication time and exact responsive cover were observed in Chrome. The public cover opened in a second browser page with identical image bytes."
+      }
+    },
+    {
+      "publicationDate": "2026-12-18",
+      "publicationDateBasis": "bilibili-view-api",
+      "id": "bv1hbuyzkex2",
+      "bvid": "BV1HBUYzKEx2",
+      "category": "animation",
+      "subtype": "story",
+      "url": "https://www.bilibili.com/video/BV1HBUYzKEx2/",
+      "publisher": "阔耳狐半夜开工",
+      "sourceTitle": "【GLM 娘】你的免费额度已耗尽——我是前辈，不是免登录 24 小时网页版",
+      "title": {
+        "zh": "GLM 娘 · 免费额度已耗尽",
+        "en": "GLM Girl · Your Free Quota Has Run Out",
+        "ja": "GLM 娘 · 無料枠を使い切りました"
+      },
+      "summary": {
+        "zh": "阔耳狐半夜开工的值日短剧。发布者注明 ZipZipPipe 原设、lmy414 设定图补全和禁止转载。",
+        "en": "A short by 阔耳狐半夜开工 about taking a turn on duty. The uploader credits ZipZipPipe and lmy414 and prohibits republication.",
+        "ja": "阔耳狐半夜开工 による当番の短編。ZipZipPipe の原案と lmy414 の設定画補完を明記し、転載を禁止。"
+      },
+      "rights": {
+        "zh": "作者说明仅供非商业交流并禁止转载。提供原投稿与原封面链接。",
+        "en": "The creator limits the work to noncommercial exchange and prohibits republication. The catalog links the original upload and its cover.",
+        "ja": "作者は非商用交流に限り、転載を禁止。元投稿とカバーへ案内。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "阔耳狐半夜开工",
+          "url": "https://space.bilibili.com/686898077"
+        },
+        {
+          "role": "original-character-design",
+          "title": "ZipZipPipe · AI娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "credited-reconstructed-sheet",
+          "title": "lmy414 · ai-chan-sheets",
+          "url": "https://github.com/lmy414/ai-chan-sheets/blob/0e9ad13d9b276e701bf753705b9cab7a260ba836/README.md"
+        }
+      ],
+      "publishedAt": "2026-12-18T14:04:07.000Z",
+      "durationSeconds": 74,
+      "likes": {
+        "count": 9,
+        "observedAt": "2026-12-19T12:45:42.324Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1HBUYzKEx2",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-runtime-and-character-stories.json",
+          "sha256": "7630d7dbdcf51a68350592e496528557f341c614cb1a88f3e27976b23bb1ca7f",
+          "kind": "browser-metadata-extract"
+        }
+      },
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1hbuyzkex2.json",
+        "sha256": "155e1f9ea278697b557e170b869d41258cb0cf34332406d0749cf0990cfcc7cb",
+        "kind": "browser-metadata-extract"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T12:45:42.324Z",
+        "httpStatus": 200,
+        "scope": "The official Bilibili upload response verified publisher metadata, original cover, published time and official cumulative likes."
+      }
+    },
+    {
+      "publicationDate": "2026-12-17",
+      "publicationDateBasis": "bilibili-view-api",
+      "id": "bv1cvmszee97",
+      "bvid": "BV1CvmSzEE97",
+      "category": "animation",
+      "subtype": "story",
+      "url": "https://www.bilibili.com/video/BV1CvmSzEE97/",
+      "publisher": "伤心就吃烤麻薯",
+      "sourceTitle": "【AI拟人】当你找Gemini娘，把合影里的“路人”P掉时……(Nano Banana 3)",
+      "title": {
+        "zh": "AI 拟人御三家 · 第 2 话 · 合影里的路人",
+        "en": "Three AI Characters · Episode 2 · The Bystander in the Photo",
+        "ja": "AI 擬人化御三家 · 第2話 · 写真の通行人"
+      },
+      "summary": {
+        "zh": "系列第二话，围绕 Gemini 和 GPT 的合影修图展开。发布者链接第一话并注明模板参考氧氧now。",
+        "en": "The second short follows Gemini and GPT editing a group photo. The uploader links episode one and credits 氧氧now for the template.",
+        "ja": "集合写真の修正をめぐる第2話。第1話に案内し、テンプレートの参照元として氧氧nowを記載。"
+      },
+      "rights": {
+        "zh": "提供原投稿及原封面链接。角色、图像、音乐按各权利方条件使用。",
+        "en": "Links the original upload and cover. Character art, imagery and music follow their respective rights terms.",
+        "ja": "元投稿とカバーへ案内。キャラクター、画像、音楽は各権利者の条件に従う。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "伤心就吃烤麻薯",
+          "url": "https://space.bilibili.com/1890220497"
+        },
+        {
+          "role": "related-series-episode",
+          "title": "伤心就吃烤麻薯 · 1",
+          "url": "https://www.bilibili.com/video/BV1qcUMzsEBJ/"
+        }
+      ],
+      "publishedAt": "2026-12-16T23:30:00.000Z",
+      "durationSeconds": 33,
+      "likes": {
+        "count": 1333,
+        "observedAt": "2026-12-19T12:45:42.313Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1CvmSzEE97",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-runtime-and-character-stories.json",
+          "sha256": "7630d7dbdcf51a68350592e496528557f341c614cb1a88f3e27976b23bb1ca7f",
+          "kind": "browser-metadata-extract"
+        }
+      },
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1cvmszee97.json",
+        "sha256": "031385fb1561c0cebba00e99ff532040eb47205fe9ed783b19d3518af0101e6a",
+        "kind": "browser-metadata-extract"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T12:45:42.313Z",
+        "httpStatus": 200,
+        "scope": "The official Bilibili upload response verified publisher metadata, original cover, published time and official cumulative likes."
+      }
+    },
+    {
+      "publicationDate": "2026-11-30",
+      "publicationDateBasis": "bilibili-view-api",
+      "id": "bv18e1rzqekq",
+      "bvid": "BV18e1RzqEKQ",
+      "category": "animation",
+      "subtype": "story",
+      "url": "https://www.bilibili.com/video/BV18e1RzqEKQ/",
+      "publisher": "MiMo兔娘在运营",
+      "sourceTitle": "玄戒家族吐槽大会！O1萌新O3黑马O100扫地僧，MiMo娘当面锐评",
+      "title": {
+        "zh": "MiMo 兔娘 · 玄戒家族吐槽大会",
+        "en": "MiMo Bunny Girl · XRING Family Roast",
+        "ja": "MiMo 兎娘 · 玄戒ファミリーのツッコミ大会"
+      },
+      "summary": {
+        "zh": "MiMo 兔娘主持的虚构舞台短片。发布者将作品标为娱乐向。",
+        "en": "A fictional stage short hosted by MiMo Bunny Girl. The uploader labels it entertainment.",
+        "ja": "MiMo 兎娘が司会する架空のステージ短編。投稿者はエンタメ作品として掲載。"
+      },
+      "rights": {
+        "zh": "提供原投稿及原封面链接。角色、图像、音乐按各权利方条件使用。",
+        "en": "Links the original upload and cover. Character art, imagery and music follow their respective rights terms.",
+        "ja": "元投稿とカバーへ案内。キャラクター、画像、音楽は各権利者の条件に従う。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "MiMo兔娘在运营",
+          "url": "https://space.bilibili.com/63273107"
+        }
+      ],
+      "publishedAt": "2026-11-30T15:16:49.000Z",
+      "durationSeconds": 198,
+      "likes": {
+        "count": 54,
+        "observedAt": "2026-12-19T12:45:45.339Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV18e1RzqEKQ",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-runtime-and-character-stories.json",
+          "sha256": "7630d7dbdcf51a68350592e496528557f341c614cb1a88f3e27976b23bb1ca7f",
+          "kind": "browser-metadata-extract"
+        }
+      },
+      "evidence": {
+        "path": "content/research/2026-12-19/bv18e1rzqekq.json",
+        "sha256": "82341f590f3fe0ed0ef7ac0e57b9626574f9a9f75cf88066fce76397fd45b8b0",
+        "kind": "browser-metadata-extract"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T12:45:45.339Z",
+        "httpStatus": 200,
+        "scope": "The official Bilibili upload response verified publisher metadata, original cover, published time and official cumulative likes."
+      }
+    },
+    {
+      "publicationDate": "2026-12-13",
+      "publicationDateBasis": "bilibili-view-api",
+      "id": "bv1s6ytzpene",
+      "bvid": "BV1S6yTzPEnE",
+      "category": "animation",
+      "subtype": "commentary",
+      "url": "https://www.bilibili.com/video/BV1S6yTzPEnE/",
+      "publisher": "浩瀚星海233",
+      "sourceTitle": "用Nano Banana 3把AI娘桌宠重做了一遍，脸终于活了！",
+      "title": {
+        "zh": "AI Work Pet · 大肥鱼分层重制演示",
+        "en": "AI Work Pet · Rebuilt layered BigFish demo",
+        "ja": "AI Work Pet · 大肥魚のレイヤー再制作実演"
+      },
+      "summary": {
+        "zh": "浩瀚星海233演示新版眨眼、视线与新动作，原投稿直接链接项目仓库和网页试玩。",
+        "en": "浩瀚星海233 demonstrates blinking, gaze and new motions and links the project repository and browser demo from the upload.",
+        "ja": "浩瀚星海233 が瞬き、視線、新モーションを実演し、元投稿からリポジトリとブラウザ版に案内。"
+      },
+      "rights": {
+        "zh": "提供原投稿及原封面链接。角色、图像、音乐按各权利方条件使用。",
+        "en": "Links the original upload and cover. Character art, imagery and music follow their respective rights terms.",
+        "ja": "元投稿とカバーへ案内。キャラクター、画像、音楽は各権利者の条件に従う。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "浩瀚星海233",
+          "url": "https://space.bilibili.com/448238032"
+        },
+        {
+          "role": "creator-project",
+          "title": "hhxk233 · AI Work Pet",
+          "url": "https://github.com/hhxk233/ai-work-pet/blob/2c7703dd60dba414c52c11103933717d51fcba55/README.md"
+        }
+      ],
+      "publishedAt": "2026-12-13T01:35:49.000Z",
+      "durationSeconds": 94,
+      "likes": {
+        "count": 5,
+        "observedAt": "2026-12-19T12:45:45.319Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1S6yTzPEnE",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-runtime-and-character-stories.json",
+          "sha256": "7630d7dbdcf51a68350592e496528557f341c614cb1a88f3e27976b23bb1ca7f",
+          "kind": "browser-metadata-extract"
+        }
+      },
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1s6ytzpene.json",
+        "sha256": "d446ce5290da1c7fee1c20daa223ac07980a2954f53fe93051052d636f3eb841",
+        "kind": "browser-metadata-extract"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T12:45:45.319Z",
+        "httpStatus": 200,
+        "scope": "The official Bilibili upload response verified publisher metadata, original cover, published time and official cumulative likes."
+      }
+    },
+    {
+      "publicationDate": "2026-12-16",
+      "publicationDateBasis": "bilibili-view-api",
+      "id": "bv1qcumzsebj",
+      "bvid": "BV1qcUMzsEBJ",
+      "category": "animation",
+      "subtype": "story",
+      "url": "https://www.bilibili.com/video/BV1qcUMzsEBJ/",
+      "publisher": "伤心就吃烤麻薯",
+      "sourceTitle": "【AI拟人】当你的GPT周额度归零，转头想找Gemini和Claude时….(GPT6.3-Astra)",
+      "title": {
+        "zh": "AI 拟人御三家 · 第 1 话 · GPT 的周额度",
+        "en": "Three AI Characters · Episode 1 · GPT’s Weekly Quota",
+        "ja": "AI 擬人化御三家 · 第1話 · GPT の週間枠"
+      },
+      "summary": {
+        "zh": "伤心就吃烤麻薯的系列第一话。发布者在简介注明氧氧now为原作。",
+        "en": "The first short in the uploader’s series, with an original-work credit to 氧氧now.",
+        "ja": "シリーズ第1話。投稿者は原作を氧氧nowと明記。"
+      },
+      "rights": {
+        "zh": "提供原投稿及原封面链接。角色、图像、音乐按各权利方条件使用。",
+        "en": "Links the original upload and cover. Character art, imagery and music follow their respective rights terms.",
+        "ja": "元投稿とカバーへ案内。キャラクター、画像、音楽は各権利者の条件に従う。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "伤心就吃烤麻薯",
+          "url": "https://space.bilibili.com/1890220497"
+        },
+        {
+          "role": "related-series-episode",
+          "title": "伤心就吃烤麻薯 · 2",
+          "url": "https://www.bilibili.com/video/BV1CvmSzEE97/"
+        }
+      ],
+      "publishedAt": "2026-12-15T23:30:00.000Z",
+      "durationSeconds": 21,
+      "likes": {
+        "count": 3146,
+        "observedAt": "2026-12-19T12:48:49.547Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1qcUMzsEBJ",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-runtime-and-character-stories.json",
+          "sha256": "7630d7dbdcf51a68350592e496528557f341c614cb1a88f3e27976b23bb1ca7f",
+          "kind": "browser-metadata-extract"
+        }
+      },
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1qcumzsebj.json",
+        "sha256": "97f0f957f398bb4584cc42896c7195a61cdee9abeac4286d5387b34cdfb87655",
+        "kind": "browser-metadata-extract"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T12:48:49.547Z",
+        "httpStatus": 200,
+        "scope": "The official Bilibili upload response verified publisher metadata, original cover, published time and official cumulative likes."
       }
     }
   ],

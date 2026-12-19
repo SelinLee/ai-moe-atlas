@@ -1,0 +1,42 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV18e1RzqEKQ/",
+  "bvid": "BV18e1RzqEKQ",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV18e1RzqEKQ",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-19T12:45:45.339Z",
+  "sourceSha256": "c1792aef6d56f0fdfe378e1dc6979f1bacd2115df7dae4b6b5c186a39ae16535",
+  "descriptionSha256": "9a3747b79bdc7c090062e19193139fb7ecfa333beab35ef3cb23a5319cdaa9aa",
+  "metadata": {
+    "bvid": "BV18e1RzqEKQ",
+    "title": "玄戒家族吐槽大会！O1萌新O3黑马O100扫地僧，MiMo娘当面锐评",
+    "owner": {
+      "mid": 63273107,
+      "name": "MiMo兔娘在运营"
+    },
+    "pubdate": 1796051809,
+    "duration": 198
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/76266949d5b971c16ca5f8ce34922a8931639fe7.png",
+    "httpStatus": 200,
+    "sha256": "5a825107ecb36fb5172e245bda13c54a94dc232f0f5f3c86895383ada4b830b6",
+    "bytes": 967350,
+    "width": 1920,
+    "height": 1080,
+    "format": "png",
+    "observedAt": "2026-12-19T12:45:45.339Z"
+  },
+  "scope": "The official Bilibili upload response verified publisher metadata, original cover, published time and official cumulative likes.",
+  "officialLikeObservations": [
+    {
+      "likes": 54,
+      "observedAt": "2026-12-19T12:44:53.382Z"
+    },
+    {
+      "likes": 54,
+      "observedAt": "2026-12-19T12:45:45.339Z"
+    }
+  ]
+}

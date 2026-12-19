@@ -1,0 +1,42 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1CvmSzEE97/",
+  "bvid": "BV1CvmSzEE97",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1CvmSzEE97",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-19T12:45:42.313Z",
+  "sourceSha256": "8178168d41ab8542505336192aaa6c233cff5441182ded39bfb325e9b51212fe",
+  "descriptionSha256": "525a1ea840eab6990975a932902632f3369c60522ea9eeb7720f1da7db84f072",
+  "metadata": {
+    "bvid": "BV1CvmSzEE97",
+    "title": "【AI拟人】当你找Gemini娘，把合影里的“路人”P掉时……(Nano Banana 3)",
+    "owner": {
+      "mid": 1890220497,
+      "name": "伤心就吃烤麻薯"
+    },
+    "pubdate": 1797463800,
+    "duration": 33
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/17097cf0832377dd8ee1b2b4d97da3eddac97200.jpg",
+    "httpStatus": 200,
+    "sha256": "43d2237fad34682d95393909781ed696791a41dddf35918148fd477e44ae9f5d",
+    "bytes": 67282,
+    "width": 1080,
+    "height": 607,
+    "format": "jpeg",
+    "observedAt": "2026-12-19T12:45:42.313Z"
+  },
+  "scope": "The official Bilibili upload response verified publisher metadata, original cover, published time and official cumulative likes.",
+  "officialLikeObservations": [
+    {
+      "likes": 1331,
+      "observedAt": "2026-12-19T12:44:51.790Z"
+    },
+    {
+      "likes": 1333,
+      "observedAt": "2026-12-19T12:45:42.313Z"
+    }
+  ]
+}

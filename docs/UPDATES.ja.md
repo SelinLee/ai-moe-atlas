@@ -382,6 +382,8 @@ GPT 白竜娘と Claude のチャットスタンプを追加。 [GPT 白竜娘](
 
 ### 🧩 可動モデルとリギング
 
+Sonata1015 の固定版を再確認。DeepSeek、Kimi、Gemini、Grok の想定テクスチャが全件読み込まれ、全9体中8体を確認。Claude は作業台の jsDelivr で2枚が403を返した。GitHub 固定版の元ファイルは記録したハッシュと一致。 [中国モデル](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#sonata-langcore-cn-models) · [米国モデル](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#sonata-langcore-us-models) · [再確認記録](../content/research/2026-12-19/sonata-langcore-pinned-runtime-followup.json)
+
 Sonata1015 の LangCore パック2件、計9体を収録。各リグ、テクスチャ参照、作者の条件を照合。DeepSeek のアイコンを CC BY-NC-SA 4.0 で掲載し、上善无形、ZipZipPipe、Sonata1015 を明記。固定版の実演で GLM、MiniMax、Qwen、GPT の想定テクスチャを全件確認。他の5体は一部の応答が未確認。 [中国モデル5種](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#sonata-langcore-cn-models) · [米国モデル4種](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#sonata-langcore-us-models) · [実演確認](../content/research/2026-12-19/sonata-langcore-pinned-browser-model-checks.json)
 
 鲸鲸パックに作者のカバープレビューとアイコン原本へのリンクを追加。公開中の LangCore Studio で固定版を再確認し、48レイヤーすべてを読み込みました。DeepSeek、Claude、GPT のキャラクターページから、鲸鲸、2.5D デスクトップペット、YSM モデルに案内します。 [鲸鲸パック](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#hidcote-jingjing-langcore-rig) · [公開スタジオの再確認](../content/research/2026-12-19/misakago-langcore-player-and-jingjing-recheck.json)
@@ -427,6 +429,8 @@ Mao绒绒家园 と 狐宫静 の Live2D 原投稿を追加し、神宫凉子 �
 <a id="comics"></a>
 
 ### 📖 漫画と連載
+
+カワムラの「古本屋のクリスマス」とねんころの「そらちゃん失業日記」番外編を追加。元記事、カバー、関連作品に案内。クリスマス編には作者が埋め込んだ動画2本へのリンクを掲載。 [クリスマス編](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-yoshida-christmas-adaptation) · [失業日記番外編](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#nenkoro-sora-unemployment-special)
 
 おすすめ漫画 2 本に作者公開の本文画像へのリンクを追加。「月詠学園の四天王たち」第1回は、キャラ紹介と第1〜4話の6枚。「吉田のハロウィン」は、16話の漫画を本文順に掲載元へ案内します。表紙の出典と各画像の SHA-256 を記録しました。 [月詠学園 第1回](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#links-lt-tsukuyomi-01) · [吉田のハロウィン](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-yoshida-halloween-ai-terms)
 
@@ -489,6 +493,8 @@ Workfine の制作回顧、カワムラ と Ali の AI 4コマなど、作者の
 <a id="animations"></a>
 
 ### 🎬 アニメ・動画二次創作
+
+「AI 擬人化御三家」の第1話と第2話、GLM 狐娘、MiMo 兎娘、AI Work Pet の3作品を収録。12月19日の公式累計いいね数と元投稿カバーを確認し、全ランキングは2,930件。候補18件を再確認したが有効ないいね数は得られず、過去の記録と今回の応答を保存。 [全ランキング](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation) · [新規取得記録](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-runtime-and-character-stories.json) · [候補の再確認](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-tracked-pending-candidates.json)
 
 二次創作・実演9件を追加。12月19日の Bilibili 公式累計いいね数は My-neuro の大肥魚実演4,888、Kimi と Qwen の同居短編919、月見 K の壁紙173、LangCore の9体実演165。全ランキングは2,925件。 [全ランキング](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation) · [いいね取得記録](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-langcore-and-character-fanworks.json)
 
@@ -679,6 +685,8 @@ Claude の短編やインタラクティブ動画、カバーを含む27件を�
 <a id="desktop-pets"></a>
 
 ### 🐾 ペット・インタラクティブ作品
+
+AI Work Pet を作者の固定版に更新し、大肥魚のレイヤー再制作を紹介する元投稿カバーに接続。独立したヘッドレス Chrome で大肥魚、白竜娘、花花娘、猫娘を開き、テクスチャ応答とキャンバスを確認。旧版の文書、プレビュー、MIT 文書にも案内。 [AI Work Pet](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#hhxk-browser-ai-work-pet) · [固定版と実演の確認](../content/research/2026-12-19/hhxk-ai-work-pet-four-character-runtime-and-demo.json)
 
 My-neuro の固定版と作者の実演を収録。投稿者は大肥魚モデルの作者を木子恶魔と明記。元カバー、モデルのクレジット、ソフトウェアのライセンスへ案内。 [My-neuro](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#morettt-my-neuro-desktop-companion) · [出典記録](../content/research/2026-12-19/morettt-my-neuro-bigfish-demo-project.json)
 
@@ -919,6 +927,8 @@ Hermes ペットと macOS スプライト版などを固定版の資料ととも
 <a id="sources"></a>
 
 ### 📚 作者の作品と出典
+
+カワムラによるヨシコとみゅーじのファッションショー記事を収録。髪型、花飾り、ネクタイをイラスト間で比較し、PixAI とのタイアップを明記。資料一覧とみゅーじのキャラページから作者の記事に案内。 [作者の記事](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#kawamura-yoshiko-muse-reunion)
 
 白竜娘の横長設定画とキャラクターページに、制作リストに記載された2048 × 1152の成体三面図と3840 × 2160の壁紙を追加。Git のファイル識別子と SHA-256 が lmy414 の固定版と一致。キャラクター原案は ZipZipPipe の公開ページに別途案内。 [白竜娘の設定画](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#ai-chan-white-dragon-reconstructed-sheets) · [参照画像2点の確認](../content/research/2026-12-19/white-dragon-production-reference-inputs.json)
 

@@ -1,0 +1,77 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "contextUrl": "https://www.bilibili.com/zh-Hans",
+  "contextHttpStatus": 200,
+  "capturedAt": "2026-12-19T12:47:56.406Z",
+  "metric": "total-likes",
+  "source": "bilibili-view-api",
+  "field": "data.stat.like",
+  "scope": "selected-catalog-and-candidates",
+  "videos": [
+    {
+      "bvid": "BV1HBUYzKEx2",
+      "title": "【GLM 娘】你的免费额度已耗尽——我是前辈，不是免登录 24 小时网页版",
+      "publisher": "阔耳狐半夜开工",
+      "publisherId": 686898077,
+      "pubdate": 1797602647,
+      "likes": 9,
+      "observedAt": "2026-12-19T12:45:42.324Z",
+      "publicationDate": "2026-12-18",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1HBUYzKEx2",
+      "httpStatus": 200,
+      "code": 0
+    },
+    {
+      "bvid": "BV1CvmSzEE97",
+      "title": "【AI拟人】当你找Gemini娘，把合影里的“路人”P掉时……(Nano Banana 3)",
+      "publisher": "伤心就吃烤麻薯",
+      "publisherId": 1890220497,
+      "pubdate": 1797463800,
+      "likes": 1333,
+      "observedAt": "2026-12-19T12:45:42.313Z",
+      "publicationDate": "2026-12-17",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1CvmSzEE97",
+      "httpStatus": 200,
+      "code": 0
+    },
+    {
+      "bvid": "BV18e1RzqEKQ",
+      "title": "玄戒家族吐槽大会！O1萌新O3黑马O100扫地僧，MiMo娘当面锐评",
+      "publisher": "MiMo兔娘在运营",
+      "publisherId": 63273107,
+      "pubdate": 1796051809,
+      "likes": 54,
+      "observedAt": "2026-12-19T12:45:45.339Z",
+      "publicationDate": "2026-11-30",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV18e1RzqEKQ",
+      "httpStatus": 200,
+      "code": 0
+    },
+    {
+      "bvid": "BV1S6yTzPEnE",
+      "title": "用Nano Banana 3把AI娘桌宠重做了一遍，脸终于活了！",
+      "publisher": "浩瀚星海233",
+      "publisherId": 448238032,
+      "pubdate": 1797125749,
+      "likes": 5,
+      "observedAt": "2026-12-19T12:45:45.319Z",
+      "publicationDate": "2026-12-13",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1S6yTzPEnE",
+      "httpStatus": 200,
+      "code": 0
+    },
+    {
+      "bvid": "BV1qcUMzsEBJ",
+      "title": "【AI拟人】当你的GPT周额度归零，转头想找Gemini和Claude时….(GPT6.3-Astra)",
+      "publisher": "伤心就吃烤麻薯",
+      "publisherId": 1890220497,
+      "pubdate": 1797377400,
+      "likes": 3146,
+      "observedAt": "2026-12-19T12:48:49.547Z",
+      "publicationDate": "2026-12-16",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1qcUMzsEBJ",
+      "httpStatus": 200,
+      "code": 0
+    }
+  ]
+}

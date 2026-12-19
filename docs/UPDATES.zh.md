@@ -382,6 +382,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 
 ### 🧩 可动模型与绑定
 
+复查小军 Amya 的固定版 LangCore 模型。DeepSeek、Kimi、Gemini 和 Grok 补通过完整贴图检查，现有九款中的八款通过。Claude 的两张贴图在工作台使用的 jsDelivr 返回 403，GitHub 固定版原件已核对哈希。 [中国模型](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#sonata-langcore-cn-models) · [美国模型](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#sonata-langcore-us-models) · [复查记录](../content/research/2026-12-19/sonata-langcore-pinned-runtime-followup.json)
+
 收录小军 Amya 的两套 LangCore 模型，共九款。逐款核对绑定数据、图层文件索引和作者许可。DeepSeek 头像经核可按 CC BY-NC-SA 4.0 展示，附上善无形、ZipZipPipe 和 Sonata1015 署名。固定版试玩中，GLM、MiniMax、Qwen、GPT 的预期贴图均成功加载，另五款仍有贴图响应不完整。 [五款中国模型](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#sonata-langcore-cn-models) · [四款美国模型](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#sonata-langcore-us-models) · [试玩记录](../content/research/2026-12-19/sonata-langcore-pinned-browser-model-checks.json)
 
 鲸鲸角色包新增作者封面预览和头像出处。已在当前线上 LangCore 工作台重新打开固定版，48 个图层均正常加载。DeepSeek 鲸鱼娘、Claude 娘和 GPT 龙娘角色页分别接入鲸鲸、2.5D 桌宠和 YSM 模型入口。 [鲸鲸模型](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#hidcote-jingjing-langcore-rig) · [线上试玩复核](../content/research/2026-12-19/misakago-langcore-player-and-jingjing-recheck.json)
@@ -427,6 +429,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 <a id="comics"></a>
 
 ### 📖 漫画与连载
+
+补录カワムラ的《二手书店的圣诞节》和ねんころ的《そらちゃん失业日记》番外，保留原文、文章封面与关联作品链接。圣诞篇接入作者嵌入的两段动画。 [圣诞篇](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-yoshida-christmas-adaptation) · [失业日记番外](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#nenkoro-sora-unemployment-special)
 
 补齐两部精选漫画的正文图件入口。《月咏学园四天王》第 1 辑可打开人物设定及第 1–4 话的 6 张图。《吉田的万圣节》按原文顺序链接 16 幅短篇漫画。保留作者原封面及正文图件 SHA-256，正文图从作者发布站打开。 [《月咏学园》第 1 辑](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#links-lt-tsukuyomi-01) · [《吉田的万圣节》](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-yoshida-halloween-ai-terms)
 
@@ -489,6 +493,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 <a id="animations"></a>
 
 ### 🎬 动画与视频二创
+
+收录《AI 拟人御三家》前两话，并补入 GLM 狐娘、MiMo 兔娘和 AI Work Pet 的三支发布作品。逐件核对 12 月 19 日官方累计点赞与原投稿封面，完整榜单现有 2,930 条。同日复查 18 条待核候选，官方接口仍未返回有效点赞，保留上次观测和此次状态。 [完整榜单](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation) · [新增快照](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-runtime-and-character-stories.json) · [待核复查](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-tracked-pending-candidates.json)
 
 新增九条二创和演示，保存 12 月 19 日 B 站官方累计点赞与原投稿封面。其中 My-neuro 大肥鱼演示 4,888 赞，Kimi 与千问合住短片 919 赞，月见 K 动态壁纸 173 赞，九款 LangCore 模型演示 165 赞。完整榜单共 2,925 条。 [完整榜单](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation) · [点赞快照](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-langcore-and-character-fanworks.json)
 
@@ -679,6 +685,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 <a id="desktop-pets"></a>
 
 ### 🐾 桌宠与交互项目
+
+AI Work Pet 更新到发布者固定版，条目接入大肥鱼分层重制演示的原投稿封面。独立无头 Chrome 打开了大肥鱼、白龙娘、花花娘和猫娘四个入口，并观察到角色贴图和渲染画布。旧版文档、预览和 MIT 许可保留出处。 [AI Work Pet](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#hhxk-browser-ai-work-pet) · [新版核验](../content/research/2026-12-19/hhxk-ai-work-pet-four-character-runtime-and-demo.json)
 
 收录 My-neuro 桌宠工作台的固定版和创作者演示。演示作者注明大肥鱼模型由木子恶魔制作，条目保留原投稿封面、模型署名和代码许可。 [My-neuro](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#morettt-my-neuro-desktop-companion) · [出处核验](../content/research/2026-12-19/morettt-my-neuro-bigfish-demo-project.json)
 
@@ -919,6 +927,8 @@ Hermes 桌宠插件、macOS 精灵帧版等新增项目附固定版说明。
 <a id="sources"></a>
 
 ### 📚 作者作品与出处
+
+补入カワムラ的ヨシコ与みゅーじ时装秀。作者对照多幅插画中的发型、花饰和领带，文章注明为 PixAI 合作。目录和みゅーじ角色页均可打开原文及封面出处。 [作者文章](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#kawamura-yoshiko-muse-reunion)
 
 白龙娘横版设定图及角色页接入制作清单所列的两份固定版参考：2048 × 1152 成年三视图与 3840 × 2160 壁纸。逐件记录 Git 文件标识和 SHA-256。图件来源标为 lmy414 档案副本，角色原设出处另见 ZipZipPipe 发布页。 [白龙娘设定图](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#ai-chan-white-dragon-reconstructed-sheets) · [两份参考核验](../content/research/2026-12-19/white-dragon-production-reference-inputs.json)
 

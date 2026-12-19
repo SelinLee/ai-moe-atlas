@@ -382,6 +382,8 @@ Find chat stickers, paired reactions and expression variants by character or moo
 
 ### 🧩 Rigged models
 
+Rechecked Sonata1015’s pinned LangCore models. DeepSeek, Kimi, Gemini and Grok now load every expected texture, bringing the count to eight of nine. The workbench’s jsDelivr endpoint returned 403 for two Claude textures. The pinned GitHub copies matched their recorded hashes. [Chinese pack](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#sonata-langcore-cn-models) · [US pack](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#sonata-langcore-us-models) · [Playback follow-up](../content/research/2026-12-19/sonata-langcore-pinned-runtime-followup.json)
+
 Added both Sonata1015 LangCore packs, covering nine models with checked rig files, texture inventories and artwork terms. The DeepSeek avatar is displayed under CC BY-NC-SA 4.0 with credits to 上善无形, ZipZipPipe and Sonata1015. All expected textures loaded for GLM, MiniMax, Qwen and GPT in the pinned workbench. The other five runs had incomplete texture responses. [Five Chinese models](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#sonata-langcore-cn-models) · [Four US models](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#sonata-langcore-us-models) · [Workbench observations](../content/research/2026-12-19/sonata-langcore-pinned-browser-model-checks.json)
 
 The Jingjing pack now has its creator’s cover preview and a link to the original avatar. The live LangCore studio passed a recheck of all 48 layers using the pinned pack. The DeepSeek, Claude and GPT character pages now link to Jingjing, the 2.5D pet and the YSM model respectively. [Jingjing pack](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#hidcote-jingjing-langcore-rig) · [Live studio recheck](../content/research/2026-12-19/misakago-langcore-player-and-jingjing-recheck.json)
@@ -427,6 +429,8 @@ Browse creators’ releases by format and check modeling or rigging credits and 
 <a id="comics"></a>
 
 ### 📖 Comics & serials
+
+Added Kawamura’s Christmas at the Used Bookshop and Nenkoro’s Sora’s Unemployment Diary special, with the original articles, covers and related publications. The Christmas entry links two videos embedded by the author. [Christmas comic and videos](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#kawamura-yoshida-christmas-adaptation) · [Sora’s special](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#nenkoro-sora-unemployment-special)
 
 Two featured comics now link the creator-published images within each article. Tsukuyomi Academy Vol. 1 has six image links for the character introduction and episodes 1–4. Yoshida’s Halloween links all sixteen strips in reading order. The original covers and image SHA-256 values are recorded, with the article images hosted by the creators’ publishing platform. [Tsukuyomi Academy Vol. 1](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#links-lt-tsukuyomi-01) · [Yoshida’s Halloween](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#kawamura-yoshida-halloween-ai-terms)
 
@@ -489,6 +493,8 @@ Six Gemini side stories by 萤火之森QWQ have been verified, including the cre
 <a id="animations"></a>
 
 ### 🎬 Animation & fan videos
+
+Added the first two Three AI Characters episodes and three uploads featuring GLM Fox Girl, MiMo Bunny Girl and AI Work Pet. Official December 19 cumulative likes and original covers were checked, bringing the full ranking to 2,930. A separate check of 18 tracked candidates returned no valid like figures. Earlier evidence and the new responses are retained. [Full ranking](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation) · [New snapshots](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-runtime-and-character-stories.json) · [Candidate recheck](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-tracked-pending-candidates.json)
 
 Added nine fan videos and demos with original covers and official Bilibili totals observed on December 19. My-neuro’s BigFish demo had 4,888 likes, the Kimi and Qwen roommate short 919, the Tsukimi K wallpaper 173 and the nine-model LangCore demo 165. The full ranking has 2,925 entries. [Full ranking](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation) · [Like snapshots](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-langcore-and-character-fanworks.json)
 
@@ -679,6 +685,8 @@ Two serials expanded · [冬冰 · AI Relay Station Apartment (23 episodes)](htt
 <a id="desktop-pets"></a>
 
 ### 🐾 Pets & interactive projects
+
+Updated AI Work Pet to the creator’s pinned release and linked the cover of the rebuilt BigFish demo. Isolated headless Chrome opened the DeepSeek, GPT, Claude and Gemini appearances and observed their textures and canvas. The earlier documents, preview and MIT notices are still accessible from the entry. [AI Work Pet](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#hhxk-browser-ai-work-pet) · [Publisher and runtime evidence](../content/research/2026-12-19/hhxk-ai-work-pet-four-character-runtime-and-demo.json)
 
 Added the pinned My-neuro desktop avatar workbench and creator demo. The uploader credits 木子恶魔 for the BigFish model. The catalog links the original cover, credits and software license. [My-neuro](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#morettt-my-neuro-desktop-companion) · [Source evidence](../content/research/2026-12-19/morettt-my-neuro-bigfish-demo-project.json)
 
@@ -919,6 +927,8 @@ The LFS hashes for all 106 Whale Girl animations in the pinned seven-character p
 <a id="sources"></a>
 
 ### 📚 Creator works & sources
+
+Added Kawamura’s Yoshiko and Myūji fashion show article. It compares the character’s hair, flower and tie across illustrations and discloses a PixAI collaboration. The source catalog and Myūji character page link the author article and cover provenance. [Creator article](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#kawamura-yoshiko-muse-reunion)
 
 Linked the two pinned inputs named by the White Dragon Girl landscape board on both the sheet and character pages. They include a 2048 × 1152 adult turnaround and a 3840 × 2160 wallpaper. The recorded Git blobs and SHA-256 checksums identify the lmy414 archive copies. ZipZipPipe’s original character publication is credited separately. [White Dragon Girl sheets](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#ai-chan-white-dragon-reconstructed-sheets) · [Two input files](../content/research/2026-12-19/white-dragon-production-reference-inputs.json)
 

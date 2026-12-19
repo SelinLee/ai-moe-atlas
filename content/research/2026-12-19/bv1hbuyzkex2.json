@@ -1,0 +1,42 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1HBUYzKEx2/",
+  "bvid": "BV1HBUYzKEx2",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1HBUYzKEx2",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-19T12:45:42.324Z",
+  "sourceSha256": "9db3cff159f8a9ec826880ae6bacd3aebde31344aad944905ece0e24b08fe639",
+  "descriptionSha256": "e8ae662ac8217e81fb407e006c5020441fb6ab1453617f1f3d37b30a12645899",
+  "metadata": {
+    "bvid": "BV1HBUYzKEx2",
+    "title": "【GLM 娘】你的免费额度已耗尽——我是前辈，不是免登录 24 小时网页版",
+    "owner": {
+      "mid": 686898077,
+      "name": "阔耳狐半夜开工"
+    },
+    "pubdate": 1797602647,
+    "duration": 74
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/245e9d1d9aad08fdc3c49e2d8d2bfdc496c3e5bd.jpg",
+    "httpStatus": 200,
+    "sha256": "e30ecf2c7ec33df270aa022e0368721329641d8886eabf97e10717d129d27598",
+    "bytes": 273355,
+    "width": 1280,
+    "height": 720,
+    "format": "jpeg",
+    "observedAt": "2026-12-19T12:45:42.324Z"
+  },
+  "scope": "The official Bilibili upload response verified publisher metadata, original cover, published time and official cumulative likes.",
+  "officialLikeObservations": [
+    {
+      "likes": 9,
+      "observedAt": "2026-12-19T12:44:51.790Z"
+    },
+    {
+      "likes": 9,
+      "observedAt": "2026-12-19T12:45:42.324Z"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1S6yTzPEnE/",
+  "bvid": "BV1S6yTzPEnE",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1S6yTzPEnE",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-19T12:45:45.319Z",
+  "sourceSha256": "e8d49839db5e52722ca070814af7355209dac66dba64c1d2970f40f82c7e2cd5",
+  "descriptionSha256": "160e261f41e4a637abda1d20c3a2cc8738c8bf624a0a1becb30ec80e026d7dd5",
+  "metadata": {
+    "bvid": "BV1S6yTzPEnE",
+    "title": "用Nano Banana 3把AI娘桌宠重做了一遍，脸终于活了！",
+    "owner": {
+      "mid": 448238032,
+      "name": "浩瀚星海233"
+    },
+    "pubdate": 1797125749,
+    "duration": 94
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/6eb737c7fe4d008ddaed5aaefe5998453905c217.jpg",
+    "httpStatus": 200,
+    "sha256": "00fc5d745d42b0e616e32d632b218be4cc7b39c094ab791f9a751c690658a499",
+    "bytes": 158304,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "observedAt": "2026-12-19T12:45:45.319Z"
+  },
+  "scope": "The official Bilibili upload response verified publisher metadata, original cover, published time and official cumulative likes.",
+  "officialLikeObservations": [
+    {
+      "likes": 5,
+      "observedAt": "2026-12-19T12:44:53.394Z"
+    },
+    {
+      "likes": 5,
+      "observedAt": "2026-12-19T12:45:45.319Z"
+    }
+  ]
+}

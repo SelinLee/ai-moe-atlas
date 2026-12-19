@@ -1,0 +1,42 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1qcUMzsEBJ/",
+  "bvid": "BV1qcUMzsEBJ",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1qcUMzsEBJ",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-19T12:48:49.547Z",
+  "sourceSha256": "ff3ab55a25bafa4b3b2a3a7e1d68ef789bbf8d28a6fb9afbd220966de5b91000",
+  "descriptionSha256": "e01462af3698c4c9e194e1b0464d8b39a47b2582edd7b511f79a112306430eb2",
+  "metadata": {
+    "bvid": "BV1qcUMzsEBJ",
+    "title": "【AI拟人】当你的GPT周额度归零，转头想找Gemini和Claude时….(GPT6.3-Astra)",
+    "owner": {
+      "mid": 1890220497,
+      "name": "伤心就吃烤麻薯"
+    },
+    "pubdate": 1797377400,
+    "duration": 21
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/398221d7ce57cc8f7a2e5657a82af2276a01efdb.jpg",
+    "httpStatus": 200,
+    "sha256": "6fc2abd313a3044e54f1060fe18aaee02da4884677df4ec789d8e032005feccd",
+    "bytes": 321630,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "observedAt": "2026-12-19T12:48:49.547Z"
+  },
+  "scope": "The official Bilibili upload response verified publisher metadata, original cover, published time and official cumulative likes.",
+  "officialLikeObservations": [
+    {
+      "likes": 3146,
+      "observedAt": "2026-12-19T12:47:56.404Z"
+    },
+    {
+      "likes": 3146,
+      "observedAt": "2026-12-19T12:48:49.547Z"
+    }
+  ]
+}

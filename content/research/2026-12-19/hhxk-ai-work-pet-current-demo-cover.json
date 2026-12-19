@@ -1,0 +1,31 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "previews": [
+    {
+      "publication": "https://github.com/hhxk233/ai-work-pet/blob/2c7703dd60dba414c52c11103933717d51fcba55/README.md",
+      "referencedPublication": "https://www.bilibili.com/video/BV1S6yTzPEnE/",
+      "relationRole": "creator-current-demo",
+      "previousEvidence": {
+        "path": "content/research/2026-12-19/hhxk-ai-work-pet-four-character-runtime-and-demo.json",
+        "sha256": "258a09c30d61fb9ddaeb9d29415fd4ea06495ffa5982975031d0d81de83f5500",
+        "kind": "browser-metadata-extract"
+      },
+      "referencedEvidence": {
+        "path": "content/research/2026-12-19/bv1s6ytzpene.json",
+        "sha256": "d446ce5290da1c7fee1c20daa223ac07980a2954f53fe93051052d636f3eb841",
+        "kind": "browser-metadata-extract"
+      },
+      "sourceUrl": "https://www.bilibili.com/video/BV1S6yTzPEnE/",
+      "image": {
+        "url": "https://i0.hdslb.com/bfs/archive/6eb737c7fe4d008ddaed5aaefe5998453905c217.jpg",
+        "sha256": "00fc5d745d42b0e616e32d632b218be4cc7b39c094ab791f9a751c690658a499",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T12:45:45.319Z",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 158304
+      }
+    }
+  ]
+}
