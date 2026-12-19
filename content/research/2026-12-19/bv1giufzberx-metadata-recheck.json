@@ -1,0 +1,45 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "bvid": "BV1GiUFzbERX",
+  "url": "https://www.bilibili.com/video/BV1GiUFzbERX/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1GiUFzbERX",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-19T05:43:18.683Z",
+  "sourceSha256": "271283fe7d97ac21f92d1c14357f4b5ba61e480cedeb431e005e8c539ac0c558",
+  "descriptionSha256": "e85162aeead12d8d277d87be006c542c2e2aef54ede709798771bf6caad8fd13",
+  "metadata": {
+    "bvid": "BV1GiUFzbERX",
+    "title": "六个AI娘自导自演！《星海回响》首播（OP+第0集+第1集）",
+    "owner": {
+      "mid": 102291087,
+      "name": "角呱呱"
+    },
+    "pubdate": 1797265352,
+    "duration": 261
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/abbced1ea22473c6c75bd25ae416c4f722dd9e0e.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T05:43:20.474Z",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 530798,
+    "sha256": "24521e78224d28c31ca3104e7a9931ca947ba76fc1012f464ea5dce7fedd94b4"
+  },
+  "previous": {
+    "title": "【原创AI番剧】六个AI娘自导自演！《星海回响》首播（OP+第0集+第1集）",
+    "publisher": "角呱呱",
+    "evidence": {
+      "path": "content/research/2026-12-15/bv1giufzberx.json",
+      "kind": "browser-metadata-extract",
+      "sha256": "2a1fdd1bd9de69c3162787abd95ee604413b37d0c9549604c14d70d6bcf726e3"
+    },
+    "cover": {
+      "url": "https://i0.hdslb.com/bfs/archive/abbced1ea22473c6c75bd25ae416c4f722dd9e0e.jpg",
+      "sha256": "24521e78224d28c31ca3104e7a9931ca947ba76fc1012f464ea5dce7fedd94b4",
+      "observedAt": "2026-12-15T11:18:56.300Z"
+    }
+  },
+  "scope": "The official Bilibili view API confirms the same BV ID, uploader account and publication time. The current title, uploader name and cover were verified with the previous evidence preserved."
+}

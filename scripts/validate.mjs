@@ -180,10 +180,14 @@ const noteImage = /^https:\/\/assets\.st-note\.com\/production\/uploads\/images\
 const noteFigureImage = /^https:\/\/assets\.st-note\.com\/img\/\d+-[A-Za-z0-9_-]+\.(jpe?g|png|webp)$/;
 for (const cover of uploadCovers.noteCovers) {
   const record=recordsByUrl.get(cover.publication);
+  const [imagePath, imageQuery]=cover.imageUrl.split('?');
+  const responsive=cover.kind==='responsive-header';
   const validImage=cover.kind==='article-figure'
     ? noteFigureImage.test(cover.imageUrl) && cover.declaredImage?.split('?')[0]===cover.imageUrl
-    : cover.kind===undefined && noteImage.test(cover.imageUrl) &&
-      cover.shareImage?.split('?')[0]===cover.imageUrl && cover.headerImage?.split('?')[0]===cover.imageUrl;
+    : noteImage.test(imagePath) && cover.shareImage?.split('?')[0]===imagePath &&
+      cover.headerImage?.split('?')[0]===imagePath &&
+      (responsive ? /^width=[1-9]\d{0,3}$/.test(imageQuery) && cover.imageUrl===`${imagePath}?${imageQuery}` :
+        cover.kind===undefined && cover.imageUrl===imagePath);
   if (!record || coverPublications.has(cover.publication) ||
       cover.publication.match(notePublication)?.[1]!==cover.publisherUrl ||
       !cover.publisher?.trim() || !cover.title?.trim() ||
@@ -201,6 +205,17 @@ for (const cover of uploadCovers.noteCovers) {
     : cover.publishedAt.endsWith('+09:00') && cover.publishedAt.slice(0,10)===record.publicationDate;
   if (observation.url!==record.url || !samePublicationTime) {
     throw new Error('Note.com cover differs from retained publication: '+cover.publication);
+  }
+  if (responsive) {
+    const { metadata, rendered, direct, image }=observation.cover ?? {};
+    if (metadata?.canonical!==record.url || metadata.share!==cover.shareImage || metadata.declared!==cover.headerImage ||
+        metadata.current!==cover.imageUrl || observation.htmlSha256!==cover.htmlSha256 ||
+        ![rendered,direct].every(response=>response?.url===cover.imageUrl && response.httpStatus===200 && response.sha256===cover.sha256) ||
+        image?.url!==cover.imageUrl || image.sha256!==cover.sha256 || image.bytes!==cover.bytes ||
+        image.width!==cover.width || image.height!==cover.height ||
+        image.observedAt!==cover.imageObservedAt) {
+      throw new Error('Note.com responsive cover differs from retained browser observations: '+cover.publication);
+    }
   }
   coverPublications.add(cover.publication);
 }

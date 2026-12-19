@@ -376,6 +376,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 
 ### 📖 漫画与连载
 
+收录カワムラ与吉田的漫画随笔《AI 时代的蜘蛛之丝》。保留作者发布页、文章封面和这篇作品的《推し庭》入口。 [《AI 时代的蜘蛛之丝》](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-yoshida-ai-era-spider-thread)
+
 萤火之森QWQ 的《AI GIRLS》补齐官方合集第 53 至 64 条投稿。12 条均附原投稿封面、累计点赞观测和相邻投稿入口，按合集投稿顺序浏览。 [从第 53 条开始](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#ai-girls-upload-53-original) · [合集与点赞核验](../content/research/2026-12-17/ai-girls-official-collection.json)
 
 新增 hanamori 两篇拟人漫画，并把《敲过石桥也不肯过》与后来记录 Blender 和 AR 的王子 Chappy 制作记互相链接。 [石橋を叩いて渡らないAI](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#hanamori-chappy-careful-bridge-comic) · [Claude 先生](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#hanamori-first-claude-teacher-comic)
@@ -429,6 +431,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 <a id="animations"></a>
 
 ### 🎬 动画与视频二创
+
+12 月 19 日复查全部 133 条到期作品。102 条更新官方累计点赞，31 条因稿件状态无法取得新数据，保留上次有效观测及失败记录。前 20 名中 19 条取得新数据。另核对 2 条投稿标题和 2 个账号昵称的变更，四张投稿封面的文件哈希与前次一致。 [点赞快照与失败记录](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-due-catalog.json)
 
 补齐两支已收录短片的配乐出处。B 站为《AI 智械危机校园篇》第 1 集识别到 shino 与初音未来的《バケモノの唄》，可直达 shino 的 2020 年原投稿。圣诞短片的配乐标为 ArtArea 的《快乐圣诞节日气氛》。 [shino 原投稿](https://www.nicovideo.jp/watch/sm36389366) · [校园篇配乐证据](../content/research/2026-12-17/bv1t5ctzue5z-music-source.json) · [圣诞短片配乐证据](../content/research/2026-12-17/bv1vcukz2ekv-music-source.json)
 
@@ -809,6 +813,8 @@ Hermes 桌宠插件、macOS 精灵帧版等新增项目附固定版说明。
 <a id="sources"></a>
 
 ### 📚 作者作品与出处
+
+补入カワムラ时尚日记第 3 话和りんくす的月咏学园短片制作笔记。两篇都有作者发布页及页面展示的封面链接。 [插画透明背景](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#kawamura-pixai-transparent-background-3) · [月咏学园短片制作](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#links-lt-tsukuyomi-voice-video-production)
 
 甶丶的 Gemini 对照新增 Titanium，更新为十四档。14 张单人立绘和新对照图均已核对，原十三档对照与作者归档版的 SHA-256 一致。保留 ZipZipPipe 原设与甶丶绘制的署名。 [十四档对照](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-gemini-fourteen-forms-comparison) · [十三档旧版](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-gemini-thirteen-forms-comparison) · [版本核验](../content/research/2026-12-17/fuh-gemini-fourteen-forms-comparison.json)
 

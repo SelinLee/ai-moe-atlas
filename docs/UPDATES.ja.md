@@ -376,6 +376,8 @@ Mao绒绒家园 と 狐宫静 の Live2D 原投稿を追加し、神宫凉子 �
 
 ### 📖 漫画と連載
 
+カワムラとヨシダのコミックエッセイ『AI時代の蜘蛛の糸』を追加しました。作者の記事、公開カバー、この作品の「推し庭」への入口を掲載。 [AI時代の蜘蛛の糸](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-yoshida-ai-era-spider-thread)
+
 萤火之森QWQ の『AI GIRLS』公式シリーズから投稿順53〜64の12件を追加。元投稿のカバー、累計いいねの観測記録、前後の投稿へのリンクを掲載しました。 [投稿順53から見る](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#ai-girls-upload-53-original) · [シリーズといいねの照合記録](../content/research/2026-12-17/ai-girls-official-collection.json)
 
 hanamori の擬人化漫画2本を追加。「石橋を叩いて渡らないAI」と、Blender・AR による王子チャッピーの制作記を相互にリンク。 [石橋を叩いて渡らないAI](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#hanamori-chappy-careful-bridge-comic) · [Claude 先生](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#hanamori-first-claude-teacher-comic)
@@ -429,6 +431,8 @@ Workfine の制作回顧、カワムラ と Ali の AI 4コマなど、作者の
 <a id="animations"></a>
 
 ### 🎬 アニメ・動画二次創作
+
+12月19日に確認期限を迎えた133件をすべて再確認しました。102件の累計いいね数を更新し、取得できなかった31件は直近の有効値と今回の失敗記録を保持。上位20件では19件を更新しました。投稿タイトル2件と投稿者の表示名2件の変更を確認し、4件のカバーのハッシュは前回と一致しました。 [いいね数と取得失敗の記録](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-due-catalog.json)
 
 収録済みの短編2本に使用曲の出典を追加しました。『AI 智械危機 学園編』第1話では、Bilibili が shino feat. 初音ミクの「バケモノの唄」を識別。shino の2020年の原投稿にリンクしました。クリスマス短編の使用曲は ArtArea の「Merry Christmas Instrumental」と表示されています。 [shino の原投稿](https://www.nicovideo.jp/watch/sm36389366) · [学園編の楽曲照合](../content/research/2026-12-17/bv1t5ctzue5z-music-source.json) · [クリスマス短編の楽曲照合](../content/research/2026-12-17/bv1vcukz2ekv-music-source.json)
 
@@ -809,6 +813,8 @@ Hermes ペットと macOS スプライト版などを固定版の資料ととも
 <a id="sources"></a>
 
 ### 📚 作者の作品と出典
+
+カワムラの転生日記第3話と、りんくすの月詠学園の短編制作記録を追加しました。両記事の公開ページと、そこに表示されるカバーへリンクします。 [イラストの背景透過](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#kawamura-pixai-transparent-background-3) · [月詠学園の制作記録](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#links-lt-tsukuyomi-voice-video-production)
 
 甶丶の Gemini 比較図に Titanium が加わり、14形態になりました。全14点の立ち絵と新しい比較図を確認。旧13形態の画像は作者のアーカイブ版と SHA-256 が一致します。原案の ZipZipPipe と派生制作の甶丶を記載。 [14形態の比較](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-gemini-fourteen-forms-comparison) · [旧13形態の比較](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-gemini-thirteen-forms-comparison) · [版の確認記録](../content/research/2026-12-17/fuh-gemini-fourteen-forms-comparison.json)
 

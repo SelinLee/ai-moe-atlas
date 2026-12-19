@@ -376,6 +376,8 @@ Browse creators’ releases by format and check modeling or rigging credits and 
 
 ### 📖 Comics & serials
 
+Added Kawamura and Yoshida’s comic essay “The Spider’s Thread in the AI Era,” with the creator’s article, its published cover and the essay’s Oshi-niwa entry. [The Spider’s Thread in the AI Era](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#kawamura-yoshida-ai-era-spider-thread)
+
 Added uploads 53–64 from 萤火之森QWQ’s official AI GIRLS collection. All 12 entries include the original cover, a cumulative like observation and links to neighboring uploads. [Start at upload 53](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#ai-girls-upload-53-original) · [Collection and like observations](../content/research/2026-12-17/ai-girls-official-collection.json)
 
 Added two hanamori comics and cross-linked Testing the Bridge and Still Not Crossing with the later Prince Chappy Blender and AR production notes. [石橋を叩いて渡らないAI](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#hanamori-chappy-careful-bridge-comic) · [Claude 先生](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#hanamori-first-claude-teacher-comic)
@@ -429,6 +431,8 @@ Six Gemini side stories by 萤火之森QWQ have been verified, including the cre
 <a id="animations"></a>
 
 ### 🎬 Animation & fan videos
+
+On December 19, the atlas checked all 133 uploads due for review. Bilibili returned updated cumulative likes for 102 uploads, including 19 of the top 20. The other 31 retain their last verified counts and the latest failure records. Two upload title edits and two account name changes were verified. All four cover hashes match the previous captures. [Like snapshot and failures](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-due-catalog.json)
 
 Added the music sources for two existing short films. Bilibili identifies “バケモノの唄” by shino featuring Hatsune Miku in the first AI Machine Crisis at School episode. The entry links shino’s 2020 upload. Bilibili identifies ArtArea’s “Merry Christmas Instrumental” in the Christmas short. [shino’s original upload](https://www.nicovideo.jp/watch/sm36389366) · [School episode music evidence](../content/research/2026-12-17/bv1t5ctzue5z-music-source.json) · [Christmas short music evidence](../content/research/2026-12-17/bv1vcukz2ekv-music-source.json)
 
@@ -809,6 +813,8 @@ The LFS hashes for all 106 Whale Girl animations in the pinned seven-character p
 <a id="sources"></a>
 
 ### 📚 Creator works & sources
+
+Added episode 3 of Kawamura’s fashion diary and りんくす’s Tsukuyomi Academy production notes. Both entries link to the creator’s article and the cover it displays. [Illustration transparency](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#kawamura-pixai-transparent-background-3) · [Tsukuyomi Academy production notes](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#links-lt-tsukuyomi-voice-video-production)
 
 Added Titanium to 甶丶’s Gemini comparison. All fourteen individual portraits and the new lineup were checked. The archived thirteen-form image matches the earlier SHA-256. Credits identify ZipZipPipe for the original design and 甶丶 for the variants. [Fourteen forms](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-gemini-fourteen-forms-comparison) · [Earlier thirteen forms](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-gemini-thirteen-forms-comparison) · [Verification](../content/research/2026-12-17/fuh-gemini-fourteen-forms-comparison.json)
 

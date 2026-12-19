@@ -1,0 +1,45 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "bvid": "BV1jymfzPE9V",
+  "url": "https://www.bilibili.com/video/BV1jymfzPE9V/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jymfzPE9V",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-19T05:43:18.697Z",
+  "sourceSha256": "36134f279cbedc8c1f37acb91956224d5484849f4d98471eb5744b7190d32dbd",
+  "descriptionSha256": "851fdcee71c79f0ea6ea23c31ad58b8dd09a31b01710579c155a59dd5c9839ba",
+  "metadata": {
+    "bvid": "BV1jymfzPE9V",
+    "title": "【AI娘纯代码手书】用代码给《纯属虚构。》做了个掌机MV",
+    "owner": {
+      "mid": 3747587163162701,
+      "name": "霓珀Neper"
+    },
+    "pubdate": 1797272685,
+    "duration": 151
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/1c33d4890f00ad0846164e81e1a20d9378d9b258.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T05:43:20.318Z",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 218002,
+    "sha256": "dea81032db477cf1b33df8ede269cc07085672165825fe681521f2433324701c"
+  },
+  "previous": {
+    "title": "【AI娘纯代码手书】用代码给《纯属虚构。》做了个掌机MV",
+    "publisher": "基米氖Neon",
+    "evidence": {
+      "path": "content/research/2026-12-15/bv1jymfzpe9v.json",
+      "kind": "browser-metadata-extract",
+      "sha256": "7a445d6047da2a792cf091b563c64855289eaf3db9ae2cc4b858698231ceb164"
+    },
+    "cover": {
+      "url": "https://i2.hdslb.com/bfs/archive/1c33d4890f00ad0846164e81e1a20d9378d9b258.jpg",
+      "sha256": "dea81032db477cf1b33df8ede269cc07085672165825fe681521f2433324701c",
+      "observedAt": "2026-12-15T11:19:23.630Z"
+    }
+  },
+  "scope": "The official Bilibili view API confirms the same BV ID, uploader account and publication time. The current title, uploader name and cover were verified with the previous evidence preserved."
+}
