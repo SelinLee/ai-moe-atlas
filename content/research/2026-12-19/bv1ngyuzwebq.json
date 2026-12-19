@@ -1,0 +1,36 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1NGyuzwEbQ/",
+  "bvid": "BV1NGyuzwEbQ",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1NGyuzwEbQ",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T07:15:16.288Z",
+  "code": 0,
+  "sourceSha256": "2a38eaf0b10d98d083296e8f2609bfa9a5b29584750d61e7763dd7be98fee530",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "declaredImage": "http://i0.hdslb.com/bfs/archive/9b3ffbc38f7a0a0362f5656277712017bf6924ab.jpg",
+  "metadata": {
+    "bvid": "BV1NGyuzwEbQ",
+    "title": "【DeepSeek手书｜薛之谦“AI”】",
+    "owner": {
+      "name": "幸运_阿晨",
+      "mid": 518681136
+    },
+    "pubdate": 1797114498,
+    "duration": 50
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/9b3ffbc38f7a0a0362f5656277712017bf6924ab.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T07:15:42.165Z",
+    "sha256": "8c24b4bfd92218d3c4801b6a8eaabac31d7b9cd6da9b2ab4797a046cd2fe01ae",
+    "bytes": 930406,
+    "width": 1858,
+    "height": 1048
+  },
+  "likes": 111,
+  "scope": "The Bilibili view API returned the official upload identity, cumulative likes and cover. The original cover bytes were verified. The evidence retains the relevant credit or publication scope.",
+  "facts": {
+    "musicAttributionBasis": "The uploader identifies Joker Xue and AI in the video title. The Apple Music listing confirms them as artist and track on 守村人."
+  }
+}

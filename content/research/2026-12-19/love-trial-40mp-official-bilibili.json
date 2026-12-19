@@ -1,0 +1,57 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1hg4y1q73Q/",
+  "bvid": "BV1hg4y1q73Q",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hg4y1q73Q",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T07:17:04.512Z",
+  "code": 0,
+  "sourceSha256": "7c44ad50c447800984b0cab08191b308e8481655b17391dc9c043fe60bb04eb8",
+  "descriptionSha256": "8a98bc374607ad3c71735165abf3d9c3b7256a3294af3b3abf226b216b61a568",
+  "declaredImage": "http://i2.hdslb.com/bfs/archive/9e976b09698c03fa176818dd3b24ee14fcbd5475.jpg",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/9e976b09698c03fa176818dd3b24ee14fcbd5475.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T07:17:11.007Z",
+    "sha256": "613631d33e8531974dfed82d78bdc8d0763c5d3bd5bf89580c0063c451d978cf",
+    "bytes": 68225,
+    "width": 864,
+    "height": 486
+  },
+  "scope": "The official 40mP Bilibili upload identifies Hatsune Miku, 40mP and Tama in its credits and matches the song released on Niconico in 2014.",
+  "credits": {
+    "music": "40mP",
+    "vocal": "初音ミク",
+    "illustrationAndAnimation": "たま"
+  },
+  "niconico": {
+    "url": "https://www.nicovideo.jp/watch/sm23750267",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T07:17:10.402Z",
+    "sha256": "bd426bafb62328b47703fcc4a68da4db9cc774a5050a0088b9228eecd27683b7",
+    "publisher": "40mP",
+    "publishedAt": "2014-06-10T19:59:28+09:00"
+  },
+  "relations": [
+    {
+      "role": "original-music",
+      "title": "40mP feat. 初音ミク · 恋愛裁判",
+      "url": "https://www.nicovideo.jp/watch/sm23750267"
+    },
+    {
+      "role": "cataloged-fan-mv",
+      "title": "恋爱裁判 · Claude × DeepSeek 手书",
+      "url": "https://www.bilibili.com/video/BV11FUTzKEjq/"
+    }
+  ],
+  "officialVideo": {
+    "bvid": "BV1hg4y1q73Q",
+    "title": "【40mP】恋愛裁判 Love Trial【初音ミク】",
+    "owner": {
+      "name": "40mP_公式",
+      "mid": 601613427
+    },
+    "pubdate": 1592193629,
+    "duration": 222
+  }
+}

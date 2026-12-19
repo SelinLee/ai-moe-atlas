@@ -1,0 +1,33 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1bbUqzZEy5/",
+  "bvid": "BV1bbUqzZEy5",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bbUqzZEy5",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T07:15:10.782Z",
+  "code": 0,
+  "sourceSha256": "0ce4cc3bdaec245d716df374ef1ac127e0d563bb2e6c5173bd11e428fe8eadbb",
+  "descriptionSha256": "08c3c748e8e943a15c9db4f116d73542ca7e118efc4b8ef4b16a54de8a42be21",
+  "declaredImage": "http://i1.hdslb.com/bfs/archive/06868f6464859a35d59b202e5f6298874a25a1ce.jpg",
+  "metadata": {
+    "bvid": "BV1bbUqzZEy5",
+    "title": "【AI娘原创动画】你好，世界｜你教我认星星，我却把你家的灯也圈了进去",
+    "owner": {
+      "name": "小小昔涟喵",
+      "mid": 485384259
+    },
+    "pubdate": 1797651900,
+    "duration": 221
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/06868f6464859a35d59b202e5f6298874a25a1ce.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T07:15:28.480Z",
+    "sha256": "ccd52b131289804bf4decdc947cd0a95b9a08acb3c3fdc5a2b15ff518b520749",
+    "bytes": 261404,
+    "width": 1920,
+    "height": 1080
+  },
+  "likes": 6,
+  "scope": "The Bilibili view API returned the official upload identity, cumulative likes and cover. The original cover bytes were verified."
+}

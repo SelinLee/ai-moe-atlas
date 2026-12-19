@@ -1,0 +1,33 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1JTU5zyEHB/",
+  "bvid": "BV1JTU5zyEHB",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1JTU5zyEHB",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T07:15:14.656Z",
+  "code": 0,
+  "sourceSha256": "6ed4153df010127ce51797fc3637bd7932d993b705f927faf63f162de4538028",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "declaredImage": "http://i2.hdslb.com/bfs/archive/9eb38598b2b371477a92e2878716053d06640b46.jpg",
+  "metadata": {
+    "bvid": "BV1JTU5zyEHB",
+    "title": "圣诞夜里，和大肥鱼",
+    "owner": {
+      "name": "MENG梦JIAN",
+      "mid": 3546606211173171
+    },
+    "pubdate": 1797652976,
+    "duration": 93
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/9eb38598b2b371477a92e2878716053d06640b46.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T07:15:34.536Z",
+    "sha256": "40c081dbba50016affa6b1c4eeab1230d65b23ec9a53a4d2f2d5ed198efc56b2",
+    "bytes": 290842,
+    "width": 2560,
+    "height": 1440
+  },
+  "likes": 7,
+  "scope": "The Bilibili view API returned the official upload identity, cumulative likes and cover. The original cover bytes were verified."
+}

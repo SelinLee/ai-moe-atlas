@@ -1,0 +1,43 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1DiUazmEnK/",
+  "bvid": "BV1DiUazmEnK",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1DiUazmEnK",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T07:15:09.147Z",
+  "code": 0,
+  "sourceSha256": "7e8f6f5e704309f17d8db2dabed9dc2d38600a2399d96168d32344151c5ad1d1",
+  "descriptionSha256": "0eb39a22db288e3cc3d7dae9c285fadf0996d5990878906a8bb9848c195cdfeb",
+  "declaredImage": "http://i1.hdslb.com/bfs/archive/c99726ddeae33505833afa3457dfba58a34a141d.jpg",
+  "metadata": {
+    "bvid": "BV1DiUazmEnK",
+    "title": "一个掉线，一个降智？今天到底是谁出故障了｜《AI GIRLS》日常篇 第18话",
+    "owner": {
+      "name": "是一只啾咪酱呀",
+      "mid": 3546930036607803
+    },
+    "pubdate": 1797652800,
+    "duration": 292
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/c99726ddeae33505833afa3457dfba58a34a141d.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T07:15:21.937Z",
+    "sha256": "802b45d5dcbd27d18febe2765e57277f5f2cfd46e8647be7b64ed871db635393",
+    "bytes": 269653,
+    "width": 2560,
+    "height": 1440
+  },
+  "likes": 3,
+  "scope": "The Bilibili view API returned the official upload identity, cumulative likes and cover. The original cover bytes were verified. The evidence retains the relevant credit or publication scope.",
+  "facts": {
+    "declaredOriginalBvid": "BV1V9ng6zETW",
+    "matchedOriginal": {
+      "path": "content/research/2026-11-25/ai-girls-upload-18-original.json",
+      "sha256": "c8d2053bc3e27220d1462079528012eaf1466dfcea7ca167ecd82ddf56a2925c",
+      "kind": "browser-metadata-extract"
+    },
+    "creatorId": 482116663,
+    "permissionBasis": "Uploader reports receiving the comic creator’s approval for this noncommercial adaptation. No broader artwork grant is inferred from that statement."
+  }
+}

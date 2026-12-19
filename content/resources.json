@@ -70886,6 +70886,11 @@
           "role": "design-creator",
           "title": "ZipZipPipe",
           "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "fan-animation-adaptation",
+          "title": "AI GIRLS 日常篇第 18 话 · 一个掉线，一个降智？",
+          "url": "https://www.bilibili.com/video/BV1DiUazmEnK/"
         }
       ],
       "usage": "source-only",
@@ -234298,6 +234303,692 @@
         "httpStatus": 200,
         "attemptedAt": "2026-12-19T07:07:39.592Z",
         "scope": "Public YouTube oEmbed verifies the video ID, title and uploader. The creator’s note article embeds the same video. The thumbnail is verified against the URL returned by oEmbed."
+      }
+    },
+    {
+      "id": "bv1tlubz4etl",
+      "bvid": "BV1TLUBz4EtL",
+      "category": "animation",
+      "subtype": "mv",
+      "title": {
+        "zh": "未完成的生命 · 人类留给她的最后一道指令",
+        "en": "An Unfinished Life · Humanity’s Last Instruction",
+        "ja": "未完成の命 · 人類が彼女に残した最後の指令"
+      },
+      "sourceTitle": "【大肥鱼同人动画】人类留给她的最后一道指令",
+      "publisher": "Eigenia",
+      "url": "https://www.bilibili.com/video/BV1TLUBz4EtL/",
+      "summary": {
+        "zh": "Eigenia 发布的原创音乐动画。文明消逝后，DeepSeek 独自在宇宙中寻找人类留给她的最后一道指令。",
+        "en": "An original animated music video posted by Eigenia. After civilization falls, DeepSeek searches the universe for humanity’s last instruction to her.",
+        "ja": "Eigenia が公開したオリジナル音楽アニメ。文明が滅んだ後、DeepSeek は人類が残した最後の指令を宇宙で探します。"
+      },
+      "rights": {
+        "zh": "图鉴提供原投稿、署名和封面出处。涉及角色设定、配乐与视频画面的使用，须按各权利方的条件核对。",
+        "en": "The atlas links the upload, credits and cover. Check the applicable terms for character designs, music and video frames.",
+        "ja": "原投稿・クレジット・カバーの出典にリンクします。キャラクター、楽曲、映像の利用は各権利者の条件をご確認ください。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-12-19",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-19T04:00:00.000Z",
+      "durationSeconds": 323,
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1tlubz4etl.json",
+        "sha256": "942a52756a8fbb39133845091a10e6b8cb37f28d257fef1401b01971fc93e7bc",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T07:15:09.157Z",
+        "httpStatus": 200,
+        "scope": "The Bilibili view API returned the official upload identity, cumulative likes and cover. The original cover bytes were verified. The evidence retains the relevant credit or publication scope."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "Eigenia",
+          "url": "https://space.bilibili.com/430755284"
+        }
+      ],
+      "likes": {
+        "count": 7,
+        "observedAt": "2026-12-19T07:15:09.157Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1TLUBz4EtL",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-ten-fan-uploads.json",
+          "sha256": "f7d2fdf23db5d40db74e32a5d7c94c4b1ad2c3f6e91082841c0714687b4b5c72",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1diuazmenk",
+      "bvid": "BV1DiUazmEnK",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "AI GIRLS 日常篇第 18 话 · 一个掉线，一个降智？",
+        "en": "AI GIRLS Slice of Life, Episode 18 · One Offline, One Losing Intelligence?",
+        "ja": "AI GIRLS 日常編 第18話 · 一人は接続不能、一人は性能低下？"
+      },
+      "sourceTitle": "一个掉线，一个降智？今天到底是谁出故障了｜《AI GIRLS》日常篇 第18话",
+      "publisher": "是一只啾咪酱呀",
+      "url": "https://www.bilibili.com/video/BV1DiUazmEnK/",
+      "summary": {
+        "zh": "是一只啾咪酱呀将萤火之森QWQ的第 18 条连载改编成动画。作品围绕 DeepSeek 掉线和 GPT 状态异常展开，条目与原作互链。",
+        "en": "是一只啾咪酱呀 adapts installment 18 of 萤火之森QWQ’s comic. The episode follows DeepSeek’s connection outage and GPT’s unusual behavior, with links in both directions.",
+        "ja": "是一只啾咪酱呀 が萤火之森QWQの連載第18話をアニメ化。DeepSeek の接続不良と GPT の異変を描き、原作と相互リンクします。"
+      },
+      "rights": {
+        "zh": "投稿者说明在开工前取得原作者同意，按非商业二创发布。该说明对应本次改编。图鉴提供动画、原作与封面出处。",
+        "en": "The uploader says the original creator approved this noncommercial adaptation before production began. The atlas links that upload, the original and the cover.",
+        "ja": "投稿者は制作前に原作者から了承を得て非営利で公開したと説明しています。図鑑ではこの映像、原作、カバーにリンクします。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-12-19",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-19T04:00:00.000Z",
+      "durationSeconds": 292,
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1diuazmenk.json",
+        "sha256": "b4798803752bfbdc717ccbc21cd820588cbbd2dfa551e50d8352718c651a2e3a",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T07:15:09.147Z",
+        "httpStatus": 200,
+        "scope": "The Bilibili view API returned the official upload identity, cumulative likes and cover. The original cover bytes were verified. The evidence retains the relevant credit or publication scope."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "是一只啾咪酱呀",
+          "url": "https://space.bilibili.com/3546930036607803"
+        },
+        {
+          "role": "creator-comic-source",
+          "title": "AI GIRLS · 一个崩了，一个降智",
+          "url": "https://www.bilibili.com/video/BV1V9ng6zETW/"
+        },
+        {
+          "role": "original-comic-creator",
+          "title": "萤火之森QWQ",
+          "url": "https://space.bilibili.com/482116663"
+        }
+      ],
+      "likes": {
+        "count": 3,
+        "observedAt": "2026-12-19T07:15:09.147Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1DiUazmEnK",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-ten-fan-uploads.json",
+          "sha256": "f7d2fdf23db5d40db74e32a5d7c94c4b1ad2c3f6e91082841c0714687b4b5c72",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1btuqzbeed",
+      "bvid": "BV1btUqzbEed",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "不许欺负小克！",
+        "en": "Don’t Pick On Claude!",
+        "ja": "小克をいじめないで！"
+      },
+      "sourceTitle": "不许欺负小克！（8分钟超长原创动画）",
+      "publisher": "之月天狐official",
+      "url": "https://www.bilibili.com/video/BV1btUqzbEed/",
+      "summary": {
+        "zh": "之月天狐official 发布、以小克为主角的原创动画，原投稿时长 8 分 36 秒。",
+        "en": "An original animation posted by 之月天狐official starring Claude. The upload runs for 8 minutes and 36 seconds.",
+        "ja": "之月天狐official が投稿した小克を主役にしたオリジナルアニメ。動画は8分36秒です。"
+      },
+      "rights": {
+        "zh": "图鉴提供原投稿、署名和封面出处。涉及角色设定、配乐与视频画面的使用，须按各权利方的条件核对。",
+        "en": "The atlas links the upload, credits and cover. Check the applicable terms for character designs, music and video frames.",
+        "ja": "原投稿・クレジット・カバーの出典にリンクします。キャラクター、楽曲、映像の利用は各権利者の条件をご確認ください。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-12-19",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-19T03:50:00.000Z",
+      "durationSeconds": 516,
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1btuqzbeed.json",
+        "sha256": "4f345617785d4af6834aa919d7e1dd34be2495c4e51760e31b14890c11eae9c5",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T07:15:10.785Z",
+        "httpStatus": 200,
+        "scope": "The Bilibili view API returned the official upload identity, cumulative likes and cover. The original cover bytes were verified."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "之月天狐official",
+          "url": "https://space.bilibili.com/487966040"
+        }
+      ],
+      "likes": {
+        "count": 65,
+        "observedAt": "2026-12-19T07:15:10.785Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1btUqzbEed",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-ten-fan-uploads.json",
+          "sha256": "f7d2fdf23db5d40db74e32a5d7c94c4b1ad2c3f6e91082841c0714687b4b5c72",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1bbuqzzey5",
+      "bvid": "BV1bbUqzZEy5",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "你好，世界 · 你教我认星星",
+        "en": "Hello, World · You Taught Me the Stars",
+        "ja": "こんにちは、世界 · 星を教えてくれた君へ"
+      },
+      "sourceTitle": "【AI娘原创动画】你好，世界｜你教我认星星，我却把你家的灯也圈了进去",
+      "publisher": "小小昔涟喵",
+      "url": "https://www.bilibili.com/video/BV1bbUqzZEy5/",
+      "summary": {
+        "zh": "小小昔涟喵发布的 AI 娘原创动画。她从学习辨认星辰开始，逐渐理解人与 AI 如何一起探索未知。",
+        "en": "小小昔涟喵’s original AI-girl animation follows an AI learning to recognize stars and explore the unknown alongside a person.",
+        "ja": "小小昔涟喵 のオリジナル AI 娘アニメ。AI は星を覚え、人と一緒に未知を探ることを学びます。"
+      },
+      "rights": {
+        "zh": "图鉴提供原投稿、署名和封面出处。涉及角色设定、配乐与视频画面的使用，须按各权利方的条件核对。",
+        "en": "The atlas links the upload, credits and cover. Check the applicable terms for character designs, music and video frames.",
+        "ja": "原投稿・クレジット・カバーの出典にリンクします。キャラクター、楽曲、映像の利用は各権利者の条件をご確認ください。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-12-19",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-19T03:45:00.000Z",
+      "durationSeconds": 221,
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1bbuqzzey5.json",
+        "sha256": "dea00d1c26c213ab93b558f074226d0029e546989b312179faa272377c3521f8",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T07:15:10.782Z",
+        "httpStatus": 200,
+        "scope": "The Bilibili view API returned the official upload identity, cumulative likes and cover. The original cover bytes were verified."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "小小昔涟喵",
+          "url": "https://space.bilibili.com/485384259"
+        }
+      ],
+      "likes": {
+        "count": 6,
+        "observedAt": "2026-12-19T07:15:10.782Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bbUqzZEy5",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-ten-fan-uploads.json",
+          "sha256": "f7d2fdf23db5d40db74e32a5d7c94c4b1ad2c3f6e91082841c0714687b4b5c72",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1pauzzsev7",
+      "bvid": "BV1PAUzzsEV7",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "鲸鱼娘的深夜小店 · 试播集 01",
+        "en": "Whale Girl’s Late-Night Shop · Pilot 01",
+        "ja": "クジラ娘の深夜の小さなお店 · パイロット01"
+      },
+      "sourceTitle": "偷吃白饭被当场抓包！本鱼才没有偷吃｜《鲸鱼娘的深夜小店》试播集01",
+      "publisher": "鲸鱼娘运营日志",
+      "url": "https://www.bilibili.com/video/BV1PAUzzsEV7/",
+      "summary": {
+        "zh": "鲸鱼娘「小满」在深夜小店偷吃白饭被发现。发布者列出配音和原创配乐，标注画面和声音使用 AI 生成。",
+        "en": "Xiaoman, the whale girl, is caught sneaking a bite of rice at a late-night shop. The publisher describes the voice and original score and labels the visuals and audio AI-generated.",
+        "ja": "深夜の小さなお店でご飯をつまみ食いしたクジラ娘「小満」が見つかる。投稿者は音声とオリジナル音楽を記載し、映像と音声を AI 生成と表示。"
+      },
+      "rights": {
+        "zh": "图鉴提供原投稿、署名和封面出处。涉及角色设定、配乐与视频画面的使用，须按各权利方的条件核对。",
+        "en": "The atlas links the upload, credits and cover. Check the applicable terms for character designs, music and video frames.",
+        "ja": "原投稿・クレジット・カバーの出典にリンクします。キャラクター、楽曲、映像の利用は各権利者の条件をご確認ください。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-12-19",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-19T02:20:24.000Z",
+      "durationSeconds": 30,
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1pauzzsev7.json",
+        "sha256": "ee4bad41b62448c26a0dc1ea86566c2762bbc4a046815dcc43be367bbebf7e03",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T07:15:13.048Z",
+        "httpStatus": 200,
+        "scope": "The Bilibili view API returned the official upload identity, cumulative likes and cover. The original cover bytes were verified. The evidence retains the relevant credit or publication scope."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "鲸鱼娘运营日志",
+          "url": "https://space.bilibili.com/3493279211456617"
+        }
+      ],
+      "likes": {
+        "count": 20,
+        "observedAt": "2026-12-19T07:15:13.048Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1PAUzzsEV7",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-ten-fan-uploads.json",
+          "sha256": "f7d2fdf23db5d40db74e32a5d7c94c4b1ad2c3f6e91082841c0714687b4b5c72",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1zeubzvelh",
+      "bvid": "BV1ZeUBzVELh",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "MiMo 娘，我要去找 GPT6.3Astra 了",
+        "en": "MiMo Girl, I’m Going to See GPT6.3Astra",
+        "ja": "MiMo 娘、GPT6.3Astra に会いに行くよ"
+      },
+      "sourceTitle": "MiMo娘，我要去找GPT6.3Astra了",
+      "publisher": "Wwhds",
+      "url": "https://www.bilibili.com/video/BV1ZeUBzVELh/",
+      "summary": {
+        "zh": "Wwhds 发布的 MiMo 娘拟人短片，标题把她与 GPT 放进同一段故事。",
+        "en": "In this anthropomorphized short by Wwhds, the title places MiMo Girl and GPT in the same story.",
+        "ja": "Wwhds の擬人化短編。題名では MiMo 娘と GPT が同じ物語に登場します。"
+      },
+      "rights": {
+        "zh": "图鉴提供原投稿、署名和封面出处。涉及角色设定、配乐与视频画面的使用，须按各权利方的条件核对。",
+        "en": "The atlas links the upload, credits and cover. Check the applicable terms for character designs, music and video frames.",
+        "ja": "原投稿・クレジット・カバーの出典にリンクします。キャラクター、楽曲、映像の利用は各権利者の条件をご確認ください。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-12-19",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-19T04:00:00.000Z",
+      "durationSeconds": 78,
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1zeubzvelh.json",
+        "sha256": "65f45f35408ffb17144b0ff24f51576403c3840b7c9613cf2ef5719ab9fc37e1",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T07:15:13.041Z",
+        "httpStatus": 200,
+        "scope": "The Bilibili view API returned the official upload identity, cumulative likes and cover. The original cover bytes were verified. The evidence retains the relevant credit or publication scope."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "Wwhds",
+          "url": "https://space.bilibili.com/85778548"
+        },
+        {
+          "role": "related-character-family",
+          "title": "MiMo · 已收录模型家族",
+          "url": "https://selinlee.github.io/ai-moe-atlas/zh/catalog/?model=mimo"
+        }
+      ],
+      "likes": {
+        "count": 204,
+        "observedAt": "2026-12-19T07:15:13.041Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ZeUBzVELh",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-ten-fan-uploads.json",
+          "sha256": "f7d2fdf23db5d40db74e32a5d7c94c4b1ad2c3f6e91082841c0714687b4b5c72",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1jtu5zyehb",
+      "bvid": "BV1JTU5zyEHB",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "圣诞夜里，和大肥鱼",
+        "en": "Christmas Night with Fat Fish",
+        "ja": "大きな魚と過ごすクリスマスの夜"
+      },
+      "sourceTitle": "圣诞夜里，和大肥鱼",
+      "publisher": "MENG梦JIAN",
+      "url": "https://www.bilibili.com/video/BV1JTU5zyEHB/",
+      "summary": {
+        "zh": "MENG梦JIAN 发布的大肥鱼圣诞短片，附原投稿与封面。",
+        "en": "A Fat Fish Christmas short posted by MENG梦JIAN, with its original upload and cover linked.",
+        "ja": "MENG梦JIAN が投稿した大きな魚のクリスマス短編。原投稿とカバーを掲載。"
+      },
+      "rights": {
+        "zh": "图鉴提供原投稿、署名和封面出处。涉及角色设定、配乐与视频画面的使用，须按各权利方的条件核对。",
+        "en": "The atlas links the upload, credits and cover. Check the applicable terms for character designs, music and video frames.",
+        "ja": "原投稿・クレジット・カバーの出典にリンクします。キャラクター、楽曲、映像の利用は各権利者の条件をご確認ください。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-12-19",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-19T04:02:56.000Z",
+      "durationSeconds": 93,
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1jtu5zyehb.json",
+        "sha256": "81c69333daf18539c7e3418abab8e3819f49177d618a605894fe7a4c6e6d1138",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T07:15:14.656Z",
+        "httpStatus": 200,
+        "scope": "The Bilibili view API returned the official upload identity, cumulative likes and cover. The original cover bytes were verified."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "MENG梦JIAN",
+          "url": "https://space.bilibili.com/3546606211173171"
+        }
+      ],
+      "likes": {
+        "count": 7,
+        "observedAt": "2026-12-19T07:15:14.656Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1JTU5zyEHB",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-ten-fan-uploads.json",
+          "sha256": "f7d2fdf23db5d40db74e32a5d7c94c4b1ad2c3f6e91082841c0714687b4b5c72",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1a5uezrevt",
+      "bvid": "BV1A5UezrEvt",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "小肥鱼与小克与 GPT 的圣诞前夕",
+        "en": "Little Fat Fish, Claude and GPT on Christmas Eve",
+        "ja": "小肥魚・小克・GPT のクリスマスイブ"
+      },
+      "sourceTitle": "小肥鱼与小克与GPT的圣诞前夕",
+      "publisher": "等琪宝回家的屑舰长",
+      "url": "https://www.bilibili.com/video/BV1A5UezrEvt/",
+      "summary": {
+        "zh": "等琪宝回家的屑舰长发布的圣诞前夕短片，标题列出小肥鱼、小克和 GPT。",
+        "en": "A Christmas Eve short posted by 等琪宝回家的屑舰长, with Little Fat Fish, Claude and GPT named in the upload title.",
+        "ja": "等琪宝回家的屑舰长 のクリスマスイブ短編。題名には小肥魚、小克、GPT が記されています。"
+      },
+      "rights": {
+        "zh": "图鉴提供原投稿、署名和封面出处。涉及角色设定、配乐与视频画面的使用，须按各权利方的条件核对。",
+        "en": "The atlas links the upload, credits and cover. Check the applicable terms for character designs, music and video frames.",
+        "ja": "原投稿・クレジット・カバーの出典にリンクします。キャラクター、楽曲、映像の利用は各権利者の条件をご確認ください。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-12-18",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-18T11:41:38.000Z",
+      "durationSeconds": 114,
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1a5uezrevt.json",
+        "sha256": "927be206997fe1832cf31eede0b60c0bd11df32001b3461e287bffcbe09507e9",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T07:15:14.669Z",
+        "httpStatus": 200,
+        "scope": "The Bilibili view API returned the official upload identity, cumulative likes and cover. The original cover bytes were verified."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "等琪宝回家的屑舰长",
+          "url": "https://space.bilibili.com/19248728"
+        }
+      ],
+      "likes": {
+        "count": 27,
+        "observedAt": "2026-12-19T07:15:14.669Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1A5UezrEvt",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-ten-fan-uploads.json",
+          "sha256": "f7d2fdf23db5d40db74e32a5d7c94c4b1ad2c3f6e91082841c0714687b4b5c72",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv11futzkejq",
+      "bvid": "BV11FUTzKEjq",
+      "category": "animation",
+      "subtype": "mv",
+      "title": {
+        "zh": "恋爱裁判 · Claude × DeepSeek 手书",
+        "en": "Love Trial · Claude × DeepSeek Fan MV",
+        "ja": "恋愛裁判 · Claude × DeepSeek の手描き MV"
+      },
+      "sourceTitle": "【恋爱裁判/AI拟人】Claude × DeepSeek",
+      "publisher": "雨落时光_",
+      "url": "https://www.bilibili.com/video/BV11FUTzKEjq/",
+      "summary": {
+        "zh": "雨落时光_参考 40mP 的原版 MV 创作 Claude 和 DeepSeek 手书，投稿署名初音未来演唱与たま的原版动画和插画。",
+        "en": "雨落时光_ recreates the original Love Trial MV with Claude and DeepSeek, crediting Hatsune Miku’s vocals and Tama’s original animation and illustrations.",
+        "ja": "雨落时光_ が原版 MV を参考に Claude と DeepSeek の手描き動画を制作。初音ミクの歌唱と、たまによる原版の映像・イラストを記載。"
+      },
+      "rights": {
+        "zh": "图鉴提供原投稿、署名和封面出处。涉及角色设定、配乐与视频画面的使用，须按各权利方的条件核对。",
+        "en": "The atlas links the upload, credits and cover. Check the applicable terms for character designs, music and video frames.",
+        "ja": "原投稿・クレジット・カバーの出典にリンクします。キャラクター、楽曲、映像の利用は各権利者の条件をご確認ください。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-12-15",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-15T11:48:16.000Z",
+      "durationSeconds": 222,
+      "evidence": {
+        "path": "content/research/2026-12-19/bv11futzkejq.json",
+        "sha256": "7dae9cbe1f8f7641bc62bbc6d49dae66c13bb4cefa74ea542e398331247554f0",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T07:15:16.283Z",
+        "httpStatus": 200,
+        "scope": "The Bilibili view API returned the official upload identity, cumulative likes and cover. The original cover bytes were verified. The evidence retains the relevant credit or publication scope."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "雨落时光_",
+          "url": "https://space.bilibili.com/250076646"
+        },
+        {
+          "role": "original-music",
+          "title": "40mP feat. 初音ミク · 恋愛裁判",
+          "url": "https://www.nicovideo.jp/watch/sm23750267"
+        },
+        {
+          "role": "creator-bilibili-release",
+          "title": "40mP_公式 · 恋愛裁判",
+          "url": "https://www.bilibili.com/video/BV1hg4y1q73Q/"
+        }
+      ],
+      "likes": {
+        "count": 26,
+        "observedAt": "2026-12-19T07:15:16.283Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV11FUTzKEjq",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-ten-fan-uploads.json",
+          "sha256": "f7d2fdf23db5d40db74e32a5d7c94c4b1ad2c3f6e91082841c0714687b4b5c72",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1ngyuzwebq",
+      "bvid": "BV1NGyuzwEbQ",
+      "category": "animation",
+      "subtype": "mv",
+      "title": {
+        "zh": "薛之谦《AI》· DeepSeek 手书",
+        "en": "AI by Joker Xue · DeepSeek Fan MV",
+        "ja": "薛之謙「AI」 · DeepSeek の手描き MV"
+      },
+      "sourceTitle": "【DeepSeek手书｜薛之谦“AI”】",
+      "publisher": "幸运_阿晨",
+      "url": "https://www.bilibili.com/video/BV1NGyuzwEbQ/",
+      "summary": {
+        "zh": "幸运_阿晨以薛之谦的《AI》为题发布 DeepSeek 手书。原曲出处指向专辑《守村人》的正式发行页。",
+        "en": "幸运_阿晨’s DeepSeek hand-drawn video names Joker Xue’s AI in the title. The entry links to the track’s official release on 守村人.",
+        "ja": "幸运_阿晨 による DeepSeek の手描き動画。題名に薛之謙の「AI」を記載し、アルバム「守村人」の配信ページにもリンク。"
+      },
+      "rights": {
+        "zh": "图鉴提供原投稿、署名和封面出处。涉及角色设定、配乐与视频画面的使用，须按各权利方的条件核对。",
+        "en": "The atlas links the upload, credits and cover. Check the applicable terms for character designs, music and video frames.",
+        "ja": "原投稿・クレジット・カバーの出典にリンクします。キャラクター、楽曲、映像の利用は各権利者の条件をご確認ください。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-12-13",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-12T22:28:18.000Z",
+      "durationSeconds": 50,
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1ngyuzwebq.json",
+        "sha256": "59d8868381b5b17d5aca3df1dd66aea748613172705758c3128424af666b49c2",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T07:15:16.288Z",
+        "httpStatus": 200,
+        "scope": "The Bilibili view API returned the official upload identity, cumulative likes and cover. The original cover bytes were verified. The evidence retains the relevant credit or publication scope."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "幸运_阿晨",
+          "url": "https://space.bilibili.com/518681136"
+        },
+        {
+          "role": "original-music",
+          "title": "薛之谦 · AI · 守村人",
+          "url": "https://music.apple.com/tw/song/1787930103"
+        }
+      ],
+      "likes": {
+        "count": 111,
+        "observedAt": "2026-12-19T07:15:16.288Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1NGyuzwEbQ",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-ten-fan-uploads.json",
+          "sha256": "f7d2fdf23db5d40db74e32a5d7c94c4b1ad2c3f6e91082841c0714687b4b5c72",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "love-trial-40mp-official-bilibili",
+      "category": "sources",
+      "title": {
+        "zh": "恋爱裁判 · 40mP 的 B 站原版 MV",
+        "en": "Love Trial · 40mP’s Official Bilibili MV",
+        "ja": "恋愛裁判 · 40mP の Bilibili 公式 MV"
+      },
+      "summary": {
+        "zh": "40mP 的 B 站官方投稿，与 2014 年发布于 Niconico 的版本互证。主唱初音未来，视频和插画由たま制作。",
+        "en": "40mP’s official Bilibili upload matches the song released on Niconico in 2014. Hatsune Miku sings and Tama provides the animation and illustration.",
+        "ja": "40mP の Bilibili 公式投稿。2014年のニコニコ投稿と同じ楽曲で、歌唱は初音ミク、映像・イラストはたま。"
+      },
+      "rights": {
+        "zh": "图鉴提供原投稿、署名和封面出处。涉及角色设定、配乐与视频画面的使用，须按各权利方的条件核对。",
+        "en": "The atlas links the upload, credits and cover. Check the applicable terms for character designs, music and video frames.",
+        "ja": "原投稿・クレジット・カバーの出典にリンクします。キャラクター、楽曲、映像の利用は各権利者の条件をご確認ください。"
+      },
+      "publisher": "40mP_公式",
+      "url": "https://www.bilibili.com/video/BV1hg4y1q73Q/",
+      "sourceTitle": "【40mP】恋愛裁判 Love Trial【初音ミク】",
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "40mP_公式",
+          "url": "https://space.bilibili.com/601613427"
+        },
+        {
+          "role": "original-music",
+          "title": "40mP feat. 初音ミク · 恋愛裁判",
+          "url": "https://www.nicovideo.jp/watch/sm23750267"
+        },
+        {
+          "role": "cataloged-fan-mv",
+          "title": "恋爱裁判 · Claude × DeepSeek 手书",
+          "url": "https://www.bilibili.com/video/BV11FUTzKEjq/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2020-06-15",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-19/love-trial-40mp-official-bilibili.json",
+        "sha256": "1bfc9bd05d769a1e2906f8aeaa8e72c047ccc9f29a5e1a9249fa02cef5f7fbe4",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T07:17:04.512Z",
+        "httpStatus": 200,
+        "scope": "The official 40mP Bilibili upload identifies Hatsune Miku, 40mP and Tama in its credits and matches the song released on Niconico in 2014."
       }
     }
   ],

@@ -1,0 +1,33 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1btUqzbEed/",
+  "bvid": "BV1btUqzbEed",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1btUqzbEed",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T07:15:10.785Z",
+  "code": 0,
+  "sourceSha256": "3dd38dcfa927f26adb5651d4c6132c027ed0beb4818db560cbe8165b2417e581",
+  "descriptionSha256": "8a8449dac8c772b567264145d25c5cc889168a722628ee250843b134b5c8ecd6",
+  "declaredImage": "http://i0.hdslb.com/bfs/archive/c1189132d9af7f87e89d4e922ce5b23190db8ca3.jpg",
+  "metadata": {
+    "bvid": "BV1btUqzbEed",
+    "title": "不许欺负小克！（8分钟超长原创动画）",
+    "owner": {
+      "name": "之月天狐official",
+      "mid": 487966040
+    },
+    "pubdate": 1797652200,
+    "duration": 516
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/c1189132d9af7f87e89d4e922ce5b23190db8ca3.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T07:15:26.083Z",
+    "sha256": "dfae83e6f7b8dfe65d2f5bdaf0769add06626078d621f3794181391eaa0cab7c",
+    "bytes": 359624,
+    "width": 2560,
+    "height": 1440
+  },
+  "likes": 65,
+  "scope": "The Bilibili view API returned the official upload identity, cumulative likes and cover. The original cover bytes were verified."
+}

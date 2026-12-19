@@ -1,0 +1,134 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "observedAt": "2026-12-19T07:27:03.073Z",
+  "loveTrial": {
+    "nicovideo": {
+      "page": {
+        "url": "https://www.nicovideo.jp/watch/sm23750267",
+        "sha256": "7538a7899b85bdb3a8ef54225c41dfbd9a4cb52b065f226688a2f41bbcfc58d1",
+        "observedAt": "2026-12-19T07:17:10.966Z"
+      },
+      "officialMetadata": {
+        "url": "https://ext.nicovideo.jp/api/getthumbinfo/sm23750267",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T07:17:10.402Z",
+        "sha256": "bd426bafb62328b47703fcc4a68da4db9cc774a5050a0088b9228eecd27683b7",
+        "status": "ok",
+        "metadata": {
+          "id": "sm23750267",
+          "title": "【初音ミク】 恋愛裁判 【オリジナルMV】",
+          "creator": "40mP",
+          "creatorId": "3343223",
+          "publishedAt": "2014-06-10T19:59:28+09:00",
+          "imageUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/23750267/23750267",
+          "watchUrl": "https://www.nicovideo.jp/watch/sm23750267"
+        }
+      },
+      "cover": {
+        "url": "https://nicovideo.cdn.nimg.jp/thumbnails/23750267/23750267",
+        "finalUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/23750267/23750267",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T07:20:55.762Z",
+        "sha256": "55dc6d627db4dd4ac269a71c43dedde6219b1df0003ad91e3f12528b64dddbe2",
+        "bytes": 4749,
+        "width": 130,
+        "height": 100,
+        "format": "jpeg"
+      }
+    },
+    "bilibili": {
+      "path": "content/research/2026-12-19/love-trial-40mp-official-bilibili.json",
+      "sha256": "34bdb074c0906c09be8295a1ba92eb17967062fdde004b2a73335e2cde28506c",
+      "kind": "browser-metadata-extract"
+    },
+    "fan": {
+      "id": "bv11futzkejq",
+      "url": "https://www.bilibili.com/video/BV11FUTzKEjq/",
+      "cover": "https://i1.hdslb.com/bfs/archive/29fe5ee9cd5b08ac529a06109f4ec6ca57610117.jpg",
+      "likes": {
+        "count": 26,
+        "observedAt": "2026-12-19T07:15:16.283Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV11FUTzKEjq",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-ten-fan-uploads.json",
+          "sha256": "f7d2fdf23db5d40db74e32a5d7c94c4b1ad2c3f6e91082841c0714687b4b5c72",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    }
+  },
+  "aiJokerXue": {
+    "officialRelease": {
+      "cover": {
+        "publication": "https://music.apple.com/tw/song/1787930103",
+        "store": "tw",
+        "releaseKind": "song",
+        "recordId": 1787930103,
+        "title": "AI",
+        "albumTitle": "守村人",
+        "albumId": 1787930095,
+        "albumUrl": "https://music.apple.com/tw/album/ai/1787930095",
+        "trackUrl": "https://music.apple.com/tw/album/ai/1787930095?i=1787930103&uo=4",
+        "publisher": "薛之謙",
+        "artistId": 160809474,
+        "snapshotUrl": "https://itunes.apple.com/lookup?id=1787930103&country=TW",
+        "observedAt": "2026-12-19T07:24:35.499Z",
+        "httpStatus": 200,
+        "sourceSha256": "613eacd1f15d05f94674003745f8d05d3b46de7747e7b504cde40741618c4034",
+        "lookupArt": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f6/a9/0d/f6a90ded-ee5b-94f3-1cba-376129a1668e/4894972505108.jpg/100x100bb.jpg",
+        "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f6/a9/0d/f6a90ded-ee5b-94f3-1cba-376129a1668e/4894972505108.jpg/600x600bb.webp",
+        "imageObservedAt": "2026-12-19T07:24:45.657Z",
+        "imageHttpStatus": 200,
+        "width": 600,
+        "height": 600,
+        "format": "webp",
+        "sha256": "df203bfd6cb502dac6bb369d35decf157f66f7deb4019746f8e3c84e1dd82f45",
+        "bytes": 81732,
+        "htmlSha256": "2ec46de2b8c4571d2d44f7861c9530eeba4f0f21ee336b9e03f0386571c78c4d",
+        "artworkPage": "https://music.apple.com/tw/song/ai/1787930103",
+        "albumArtDeclared": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f6/a9/0d/f6a90ded-ee5b-94f3-1cba-376129a1668e/4894972505108.jpg/1200x630wp-60.jpg",
+        "pageObservedAt": "2026-12-19T07:24:39.866Z"
+      },
+      "trackTitle": "AI",
+      "publisher": "薛之謙",
+      "releaseDate": "2024-02-14T12:00:00Z",
+      "releaseText": "‎〈AI〉- 由薛之謙演唱（附歌詞）- Apple Music"
+    },
+    "fan": {
+      "id": "bv1ngyuzwebq",
+      "url": "https://www.bilibili.com/video/BV1NGyuzwEbQ/",
+      "cover": "https://i0.hdslb.com/bfs/archive/9b3ffbc38f7a0a0362f5656277712017bf6924ab.jpg",
+      "likes": {
+        "count": 111,
+        "observedAt": "2026-12-19T07:15:16.288Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1NGyuzwEbQ",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-ten-fan-uploads.json",
+          "sha256": "f7d2fdf23db5d40db74e32a5d7c94c4b1ad2c3f6e91082841c0714687b4b5c72",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    }
+  },
+  "anUnfinishedLife": {
+    "artistDescriptionSource": {
+      "id": "bv1tlubz4etl",
+      "url": "https://www.bilibili.com/video/BV1TLUBz4EtL/",
+      "cover": "https://i0.hdslb.com/bfs/archive/29d9c0ace36fda38a4942680c88ea76414a97520.jpg",
+      "likes": {
+        "count": 7,
+        "observedAt": "2026-12-19T07:15:09.157Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1TLUBz4EtL",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-ten-fan-uploads.json",
+          "sha256": "f7d2fdf23db5d40db74e32a5d7c94c4b1ad2c3f6e91082841c0714687b4b5c72",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    "originalPublication": {
+      "credit": "Eigenia",
+      "url": "https://www.bilibili.com/video/BV1TLUBz4EtL/"
+    }
+  }
+}

@@ -196,6 +196,8 @@ AnimaVN の DeepSeek、Claude、Gemini、GPT、千問のキャラクターカー
 
 ### 🎵 楽曲
 
+Eigenia の「未完成の命」と、手描き MV 2本の原曲を追加。「恋愛裁判」は 40mP のニコニコ初投稿と Bilibili の公式版、「AI」は薛之謙のアルバム「守村人」の配信ページとジャケットにリンクします。 [未完成の命](https://selinlee.github.io/ai-moe-atlas/ja/songs/#an-unfinished-life-eigenia) · [恋愛裁判](https://selinlee.github.io/ai-moe-atlas/ja/songs/#love-trial-40mp) · [AI](https://selinlee.github.io/ai-moe-atlas/ja/songs/#ai-joker-xue) · [原曲とカバーの照合](../content/research/2026-12-19/fan-animation-original-music-lineage.json)
+
 A_CONSTANT の「散り散り」二次創作 MV に読谷あかね feat. 重音テトの原曲を関連付けました。2023年のニコニコ初出、作者の Bilibili 公式投稿と、それぞれの公開カバーを案内します。 [楽曲「散り散り」](https://selinlee.github.io/ai-moe-atlas/ja/songs/#chirichiri-yomitanakane) · [作者の Bilibili 投稿](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#yomitanakane-chirichiri-bilibili)
 
 収録済みの二次創作動画4本に、原曲、クレジットと公開カバーへのリンクを追加しました。霓珀Neper の携帯ゲーム機風 MV は Chenomio feat. 重音テトの「フィクションです。」、希茶TVTEA の3人の動画は hya の「Under My Heel」を使用。正定二次元の Gemini 同人 PV にはぼーかりおどPのニコニコ初出、Qalaisa の二次創作には Aiobahn +81 公式 MV へのリンクを掲載。 [フィクションです。](https://selinlee.github.io/ai-moe-atlas/ja/songs/#fiction-chenomio) · [Under My Heel](https://selinlee.github.io/ai-moe-atlas/ja/songs/#under-my-heel-hya) · [1/6](https://selinlee.github.io/ai-moe-atlas/ja/songs/#one-sixth-out-of-the-gravity) · [天天天国地獄国](https://selinlee.github.io/ai-moe-atlas/ja/songs/#ten-ten-tengoku-jigokukoku) · [原曲とカバーの照合](../content/research/2026-12-19/four-song-originals-and-fan-videos.json)
@@ -382,6 +384,8 @@ Mao绒绒家园 と 狐宫静 の Live2D 原投稿を追加し、神宫凉子 �
 
 ### 📖 漫画と連載
 
+「AI GIRLS」日常編の第18話と、是一只啾咪酱呀 によるアニメ化を相互リンクしました。投稿者は原作者の萤火之森QWQを記載し、今回の非営利の翻案について事前に了承を得たと説明しています。 [第18話の原作](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#ai-girls-upload-18-original) · [アニメ版](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1diuazmenk)
+
 カワムラとヨシダのコミックエッセイ『AI時代の蜘蛛の糸』を追加しました。作者の記事、公開カバー、この作品の「推し庭」への入口を掲載。 [AI時代の蜘蛛の糸](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-yoshida-ai-era-spider-thread)
 
 萤火之森QWQ の『AI GIRLS』公式シリーズから投稿順53〜64の12件を追加。元投稿のカバー、累計いいねの観測記録、前後の投稿へのリンクを掲載しました。 [投稿順53から見る](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#ai-girls-upload-53-original) · [シリーズといいねの照合記録](../content/research/2026-12-17/ai-girls-official-collection.json)
@@ -437,6 +441,8 @@ Workfine の制作回顧、カワムラ と Ali の AI 4コマなど、作者の
 <a id="animations"></a>
 
 ### 🎬 アニメ・動画二次創作
+
+Bilibili の二次創作10件を追加し、公式累計いいね、北京時間の観測記録、原投稿のカバーを保存しました。Eigenia のオリジナル音楽アニメ、小克の短編、クジラ娘のパイロット、MiMo 娘と手描きMV2本を収録。 [追加した二次創作](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1tlubz4etl) · [公式いいねの記録](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-ten-fan-uploads.json)
 
 12月19日に確認期限を迎えた133件をすべて再確認しました。102件の累計いいね数を更新し、取得できなかった31件は直近の有効値と今回の失敗記録を保持。上位20件では19件を更新しました。投稿タイトル2件と投稿者の表示名2件の変更を確認し、4件のカバーのハッシュは前回と一致しました。 [いいね数と取得失敗の記録](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-due-catalog.json)
 

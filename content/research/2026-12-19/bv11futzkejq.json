@@ -1,0 +1,41 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV11FUTzKEjq/",
+  "bvid": "BV11FUTzKEjq",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV11FUTzKEjq",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T07:15:16.283Z",
+  "code": 0,
+  "sourceSha256": "a15f88d6f87229087267215a9d286310d777d998959f331559f4459e2a60b945",
+  "descriptionSha256": "7a99cbe6d618dabc5f93df2421458964b30101bd9f71c03c3ff3ad37ceb6ce40",
+  "declaredImage": "http://i1.hdslb.com/bfs/archive/29fe5ee9cd5b08ac529a06109f4ec6ca57610117.jpg",
+  "metadata": {
+    "bvid": "BV11FUTzKEjq",
+    "title": "【恋爱裁判/AI拟人】Claude × DeepSeek",
+    "owner": {
+      "name": "雨落时光_",
+      "mid": 250076646
+    },
+    "pubdate": 1797335296,
+    "duration": 222
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/29fe5ee9cd5b08ac529a06109f4ec6ca57610117.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T07:15:40.096Z",
+    "sha256": "73377e8355bfe08739599f1ff9f54a606e589616f69cbf636fc3bdf4fc3442fc",
+    "bytes": 286552,
+    "width": 1920,
+    "height": 1080
+  },
+  "likes": 26,
+  "scope": "The Bilibili view API returned the official upload identity, cumulative likes and cover. The original cover bytes were verified. The evidence retains the relevant credit or publication scope.",
+  "facts": {
+    "creditsFromDescription": {
+      "referenceBvid": "BV1hg4y1q73Q",
+      "vocals": "初音ミク",
+      "songwriterArranger": "40mP",
+      "originalAnimationAndIllustration": "たま"
+    }
+  }
+}

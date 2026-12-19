@@ -1,0 +1,36 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1TLUBz4EtL/",
+  "bvid": "BV1TLUBz4EtL",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1TLUBz4EtL",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T07:15:09.157Z",
+  "code": 0,
+  "sourceSha256": "24f3f3cb44511b15fab683f0d033faa0f551133bc9fc639246df6a2b023abd2e",
+  "descriptionSha256": "46a9c498be947a0311b65a8ef376c8388ec97239ba08febb318a58ad64944e3b",
+  "declaredImage": "http://i0.hdslb.com/bfs/archive/29d9c0ace36fda38a4942680c88ea76414a97520.jpg",
+  "metadata": {
+    "bvid": "BV1TLUBz4EtL",
+    "title": "【大肥鱼同人动画】人类留给她的最后一道指令",
+    "owner": {
+      "name": "Eigenia",
+      "mid": 430755284
+    },
+    "pubdate": 1797652800,
+    "duration": 323
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/29d9c0ace36fda38a4942680c88ea76414a97520.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T07:15:19.733Z",
+    "sha256": "3d1bbff2ef99b099b09e47156f616b7034c7de59773fbdd01bcf29a146a9a436",
+    "bytes": 178012,
+    "width": 1920,
+    "height": 1080
+  },
+  "likes": 7,
+  "scope": "The Bilibili view API returned the official upload identity, cumulative likes and cover. The original cover bytes were verified. The evidence retains the relevant credit or publication scope.",
+  "facts": {
+    "creatorDescription": "Identifies the video as the original animated music video 未完成的生命."
+  }
+}

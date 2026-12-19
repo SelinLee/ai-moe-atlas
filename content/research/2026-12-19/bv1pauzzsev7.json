@@ -1,0 +1,37 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1PAUzzsEV7/",
+  "bvid": "BV1PAUzzsEV7",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1PAUzzsEV7",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T07:15:13.048Z",
+  "code": 0,
+  "sourceSha256": "5b97a3ccd1753917fd4008a7281453b9e1749c4f85afaf957e6c7faed302df32",
+  "descriptionSha256": "22366909fe0cbe4de828139f3750c7f63ed9d87ed019247a17fcaab5d487ad94",
+  "declaredImage": "http://i1.hdslb.com/bfs/archive/977c4541c055215c9a51eb14b7333385116dab72.jpg",
+  "metadata": {
+    "bvid": "BV1PAUzzsEV7",
+    "title": "偷吃白饭被当场抓包！本鱼才没有偷吃｜《鲸鱼娘的深夜小店》试播集01",
+    "owner": {
+      "name": "鲸鱼娘运营日志",
+      "mid": 3493279211456617
+    },
+    "pubdate": 1797646824,
+    "duration": 30
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/977c4541c055215c9a51eb14b7333385116dab72.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T07:15:30.539Z",
+    "sha256": "c32d9301a90827d1a7cc9bc4337b915599875edbdb53302dfea5edc8a357c549",
+    "bytes": 241813,
+    "width": 1920,
+    "height": 1080
+  },
+  "likes": 20,
+  "scope": "The Bilibili view API returned the official upload identity, cumulative likes and cover. The original cover bytes were verified. The evidence retains the relevant credit or publication scope.",
+  "facts": {
+    "creatorCreditFromDescription": "大肥鱼「小满」原创制作",
+    "musicOrigin": "The uploader credits an original SF2 sampled instrumental score."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1ZeUBzVELh/",
+  "bvid": "BV1ZeUBzVELh",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ZeUBzVELh",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T07:15:13.041Z",
+  "code": 0,
+  "sourceSha256": "bd968e16c3da721825a56fea09b69023293c7eacf531f8dc41eb502f72769e31",
+  "descriptionSha256": "e527437b8c589db8b1dcdbba4a7a0116749c708ed5008b578b9822d5ba99fdcc",
+  "declaredImage": "http://i0.hdslb.com/bfs/archive/4e78566ecfab57868ce89942b7e0a2d0296044b4.jpg",
+  "metadata": {
+    "bvid": "BV1ZeUBzVELh",
+    "title": "MiMo娘，我要去找GPT6.3Astra了",
+    "owner": {
+      "name": "Wwhds",
+      "mid": 85778548
+    },
+    "pubdate": 1797652800,
+    "duration": 78
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/4e78566ecfab57868ce89942b7e0a2d0296044b4.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T07:15:32.474Z",
+    "sha256": "7d37c3b1bc64694ff67d8e0b1f3e0f6e806ce6c340ddb2a6ef779c9cb65ac761",
+    "bytes": 132301,
+    "width": 1080,
+    "height": 607
+  },
+  "likes": 204,
+  "scope": "The Bilibili view API returned the official upload identity, cumulative likes and cover. The original cover bytes were verified. The evidence retains the relevant credit or publication scope.",
+  "facts": {
+    "scope": "GPT6.3Astra is the uploader’s title wording and is not verified product metadata."
+  }
+}

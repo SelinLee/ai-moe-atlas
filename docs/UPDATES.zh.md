@@ -196,6 +196,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 
 ### 🎵 歌曲
 
+收录《未完成的生命》的作者原片，并补齐两支手书对应的原曲。《恋爱裁判》链接 40mP 的 Niconico 首发及 B 站原版 MV。《AI》链接薛之谦《守村人》的正式发行页，附唱片封面。 [未完成的生命](https://selinlee.github.io/ai-moe-atlas/zh/songs/#an-unfinished-life-eigenia) · [恋爱裁判](https://selinlee.github.io/ai-moe-atlas/zh/songs/#love-trial-40mp) · [AI](https://selinlee.github.io/ai-moe-atlas/zh/songs/#ai-joker-xue) · [原曲与封面证据](../content/research/2026-12-19/fan-animation-original-music-lineage.json)
+
 为 A_CONSTANT 的《散り散り》手书补齐読谷あかね与重音テト的原曲出处。收录 2023 年 Niconico 首发和作者 B 站投稿的公开封面，并把首发和同人版本归到同一曲目。 [《散り散り》歌曲条目](https://selinlee.github.io/ai-moe-atlas/zh/songs/#chirichiri-yomitanakane) · [作者 B 站投稿](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#yomitanakane-chirichiri-bilibili)
 
 为四支已经收录的手书与同人 PV 补齐原曲、署名和原发布封面。霓珀Neper 的掌机手书使用 Chenomio 与重音テト的《纯属虚构。》；希茶TVTEA 的御三家手书使用 hya 的《Under My Heel》。正定二次元的 Gemini 同人 PV 链到ぼーかりおどP 的 Niconico 首发，Qalaisa 的二创另补上 Aiobahn +81 的官方 MV。 [纯属虚构。](https://selinlee.github.io/ai-moe-atlas/zh/songs/#fiction-chenomio) · [Under My Heel](https://selinlee.github.io/ai-moe-atlas/zh/songs/#under-my-heel-hya) · [1/6](https://selinlee.github.io/ai-moe-atlas/zh/songs/#one-sixth-out-of-the-gravity) · [天天天国地獄国](https://selinlee.github.io/ai-moe-atlas/zh/songs/#ten-ten-tengoku-jigokukoku) · [原作与封面核验](../content/research/2026-12-19/four-song-originals-and-fan-videos.json)
@@ -382,6 +384,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 
 ### 📖 漫画与连载
 
+《AI GIRLS》日常篇第 18 话已与是一只啾咪酱呀的动画改编互链。改编投稿署名萤火之森QWQ，并说明本次非商业改编已征得原作者同意。 [第 18 话原作](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#ai-girls-upload-18-original) · [动画改编](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1diuazmenk)
+
 收录カワムラ与吉田的漫画随笔《AI 时代的蜘蛛之丝》。保留作者发布页、文章封面和这篇作品的《推し庭》入口。 [《AI 时代的蜘蛛之丝》](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-yoshida-ai-era-spider-thread)
 
 萤火之森QWQ 的《AI GIRLS》补齐官方合集第 53 至 64 条投稿。12 条均附原投稿封面、累计点赞观测和相邻投稿入口，按合集投稿顺序浏览。 [从第 53 条开始](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#ai-girls-upload-53-original) · [合集与点赞核验](../content/research/2026-12-17/ai-girls-official-collection.json)
@@ -437,6 +441,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 <a id="animations"></a>
 
 ### 🎬 动画与视频二创
+
+收录 10 支 B 站二创，每条保存官方累计点赞、北京时间观测和原投稿封面。本批包括 Eigenia 的原创音乐动画、小克短片、鲸鱼娘试播集、MiMo 娘与两支手书。 [新收录二创](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1tlubz4etl) · [官方点赞快照](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-ten-fan-uploads.json)
 
 12 月 19 日复查全部 133 条到期作品。102 条更新官方累计点赞，31 条因稿件状态无法取得新数据，保留上次有效观测及失败记录。前 20 名中 19 条取得新数据。另核对 2 条投稿标题和 2 个账号昵称的变更，四张投稿封面的文件哈希与前次一致。 [点赞快照与失败记录](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-due-catalog.json)
 

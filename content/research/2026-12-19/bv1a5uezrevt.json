@@ -1,0 +1,33 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1A5UezrEvt/",
+  "bvid": "BV1A5UezrEvt",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1A5UezrEvt",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T07:15:14.669Z",
+  "code": 0,
+  "sourceSha256": "1a529bb4d25ac0ebcac07ea63928650b2512f2fc1882a88b029fa8bb254f3e85",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "declaredImage": "http://i1.hdslb.com/bfs/archive/ee0241745915b78f065e325f257927f6dc0758e6.jpg",
+  "metadata": {
+    "bvid": "BV1A5UezrEvt",
+    "title": "小肥鱼与小克与GPT的圣诞前夕",
+    "owner": {
+      "name": "等琪宝回家的屑舰长",
+      "mid": 19248728
+    },
+    "pubdate": 1797594098,
+    "duration": 114
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/ee0241745915b78f065e325f257927f6dc0758e6.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T07:15:37.844Z",
+    "sha256": "a81655b089557c292c9537fb597ad3f4bc7c4303da28de3dbe7c4861f60d7d81",
+    "bytes": 512943,
+    "width": 2304,
+    "height": 1296
+  },
+  "likes": 27,
+  "scope": "The Bilibili view API returned the official upload identity, cumulative likes and cover. The original cover bytes were verified."
+}

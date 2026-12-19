@@ -196,6 +196,8 @@ Compare how different authors write a character’s voice and reactions. Both ZC
 
 ### 🎵 Songs
 
+Added Eigenia’s original An Unfinished Life and traced the music in two fan MVs. Love Trial links 40mP’s Niconico premiere and official Bilibili MV. AI links Joker Xue’s track on 守村人 and its release artwork. [An Unfinished Life](https://selinlee.github.io/ai-moe-atlas/en/songs/#an-unfinished-life-eigenia) · [Love Trial](https://selinlee.github.io/ai-moe-atlas/en/songs/#love-trial-40mp) · [AI](https://selinlee.github.io/ai-moe-atlas/en/songs/#ai-joker-xue) · [Music and cover evidence](../content/research/2026-12-19/fan-animation-original-music-lineage.json)
+
 Added Yomitan Akane and Kasane Teto’s original recording to A_CONSTANT’s Chirijiri fan MV. The catalog links the 2023 Niconico debut, the artist’s official Bilibili upload and their published covers. [Chirijiri in the song catalog](https://selinlee.github.io/ai-moe-atlas/en/songs/#chirichiri-yomitanakane) · [Artist’s Bilibili upload](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#yomitanakane-chirichiri-bilibili)
 
 Added original releases, credits and published cover links for four existing fan videos. 霓珀Neper’s handheld MV uses Chenomio and Kasane Teto’s “Entirely Fictional,” and 希茶TVTEA’s trio animation uses hya’s “Under My Heel.” 正定二次元’s Gemini PV links to noa’s original Niconico upload, and Qalaisa’s animation links to the official Aiobahn +81 MV. [Entirely Fictional](https://selinlee.github.io/ai-moe-atlas/en/songs/#fiction-chenomio) · [Under My Heel](https://selinlee.github.io/ai-moe-atlas/en/songs/#under-my-heel-hya) · [1/6](https://selinlee.github.io/ai-moe-atlas/en/songs/#one-sixth-out-of-the-gravity) · [天天天国地獄国](https://selinlee.github.io/ai-moe-atlas/en/songs/#ten-ten-tengoku-jigokukoku) · [Release and cover evidence](../content/research/2026-12-19/four-song-originals-and-fan-videos.json)
@@ -382,6 +384,8 @@ Browse creators’ releases by format and check modeling or rigging credits and 
 
 ### 📖 Comics & serials
 
+Episode 18 of AI GIRLS Slice of Life now links to the animated adaptation by 是一只啾咪酱呀. The uploader credits 萤火之森QWQ and reports obtaining the creator’s approval for this noncommercial adaptation. [Episode 18 original](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#ai-girls-upload-18-original) · [Animated adaptation](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1diuazmenk)
+
 Added Kawamura and Yoshida’s comic essay “The Spider’s Thread in the AI Era,” with the creator’s article, its published cover and the essay’s Oshi-niwa entry. [The Spider’s Thread in the AI Era](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#kawamura-yoshida-ai-era-spider-thread)
 
 Added uploads 53–64 from 萤火之森QWQ’s official AI GIRLS collection. All 12 entries include the original cover, a cumulative like observation and links to neighboring uploads. [Start at upload 53](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#ai-girls-upload-53-original) · [Collection and like observations](../content/research/2026-12-17/ai-girls-official-collection.json)
@@ -437,6 +441,8 @@ Six Gemini side stories by 萤火之森QWQ have been verified, including the cre
 <a id="animations"></a>
 
 ### 🎬 Animation & fan videos
+
+Added ten Bilibili fan uploads with verified cumulative likes, Beijing-time observations and original covers. The batch includes Eigenia’s original animated MV, a Claude short, a Whale Girl pilot, MiMo Girl and two fan MVs. [New fan uploads](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1tlubz4etl) · [Official like snapshot](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-ten-fan-uploads.json)
 
 On December 19, the atlas checked all 133 uploads due for review. Bilibili returned updated cumulative likes for 102 uploads, including 19 of the top 20. The other 31 retain their last verified counts and the latest failure records. Two upload title edits and two account name changes were verified. All four cover hashes match the previous captures. [Like snapshot and failures](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-due-catalog.json)
 
