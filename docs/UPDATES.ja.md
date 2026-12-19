@@ -218,6 +218,8 @@ AnimaVN の DeepSeek、Claude、Gemini、GPT、千問のキャラクターカー
 
 ### 🎵 楽曲
 
+「Glass and Slow」は鲸歌不吃鱼が11月30日に公開した動画とカバーへ案内します。現在閲覧できない11月28日の投稿の記録も保持し、いいね数は投稿ごとに集計します。公開版は12月19日時点で771件。「後會友期」は許飛が歌う番組エンディング曲の配信ページとジャケットを追加し、MiMo うさぎ娘のカバーと関連付けました。カバー動画のサムネイルは確認中です。 [Glass and Slow](https://selinlee.github.io/ai-moe-atlas/ja/songs/#glass-and-slow) · [後會友期](https://selinlee.github.io/ai-moe-atlas/ja/songs/#hou-hui-you-qi) · [いいね数の記録](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-glass-and-slow.json) · [配信記録](../content/research/2026-12-19/hou-hui-you-qi-xu-fei-original-release.json)
+
 「Order Made」に RADWIMPS の日本版原シングルとジャケット、阿格里巴S君の Dark Souls／Bloodborne の元手描き動画を追加。Vinisme の AI 娘版から元動画を参照できる。 [楽曲](https://selinlee.github.io/ai-moe-atlas/ja/songs/#order-made-radwimps) · [原シングルとジャケット](../content/research/2026-12-19/order-made-radwimps-original-single.json)
 
 千霜捏による白竜娘のカバー「風の手紙」を追加。周杰倫の原曲「蒲公英的約定」とアルバム「我很忙」に接続し、アルバムのジャケットと投稿カバーの出典をそれぞれ掲載。 [楽曲とカバー](https://selinlee.github.io/ai-moe-atlas/ja/songs/#dandelion-promise-jay-chou) · [原曲の確認](../content/research/2026-12-19/dandelion-promise-jay-chou-release-cover.json)
@@ -333,6 +335,8 @@ Kimi 娘のオリジナルロック MV を追加。「雨愛」のクジラ版�
 <a id="stickers"></a>
 
 ### 🗨️ スタンプとリアクション画像
+
+AnimaVN のクジラ娘「メイド v2」から、背景透過の立ち絵10点（810 × 1440）とカード用アイコン1点（400 × 400）を収録。原案は上善无形、メイド姿のデザインは ZipZipPipe、表情差分は AnimaVN。画像11点のライセンスは CC BY-NC-SA 4.0 です。 [プレビューと素材集](https://selinlee.github.io/ai-moe-atlas/ja/characters/animavn-deepseek-maid-expressions/) · [5人の表情集](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#animavn-five-character-expressions) · [クレジットとハッシュ](../content/research/2026-12-19/animavn-deepseek-maid-expressions.json)
 
 『月詠学園』の原記事から人外四天王 LINE スタンプ第2弾・第3弾を確認。それぞれ24点のプレビューと公開カバーを掲載。第2弾はアクシス、アニマ、ナマズ、第3弾はペンタクルとヤヌスです。 [第2弾](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#links-lt-line-volume-two) · [第3弾](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#links-lt-line-volume-three)
 
@@ -493,6 +497,8 @@ Workfine の制作回顧、カワムラ と Ali の AI 4コマなど、作者の
 <a id="animations"></a>
 
 ### 🎬 アニメ・動画二次創作
+
+「おとぼけな大きな魚と白竜娘」に「AI娘周刊」第3号のアーカイブ画像へのリンクを追加。BV ID、投稿者、タイトルが一致しました。Bilibili のサムネイルは引き続き確認中です。 [動画](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1ei4865ewc) · [照合記録](../content/research/2026-12-19/weekly-003-fat-fish-white-dragon-archive-preview.json)
 
 「AI 擬人化御三家」の第1話と第2話、GLM 狐娘、MiMo 兎娘、AI Work Pet の3作品を収録。12月19日の公式累計いいね数と元投稿カバーを確認し、全ランキングは2,930件。候補18件を再確認したが有効ないいね数は得られず、過去の記録と今回の応答を保存。 [全ランキング](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation) · [新規取得記録](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-runtime-and-character-stories.json) · [候補の再確認](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-tracked-pending-candidates.json)
 

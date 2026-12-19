@@ -12077,5 +12077,175 @@
         "reviewedAt": "2026-12-19"
       }
     ]
+  },
+  {
+    "id": "animavn-deepseek-maid-expressions",
+    "entity": "deepseek",
+    "name": {
+      "zh": "DeepSeek 鲸鱼娘 · AnimaVN 表情包",
+      "en": "DeepSeek Whale Girl · AnimaVN Expressions",
+      "ja": "DeepSeek クジラ娘 · AnimaVN 表情集"
+    },
+    "description": {
+      "zh": "鲸鱼娘穿着蓝白女仆裙，从微笑、害羞到捧碗吃白饭，一共 10 张透明背景立绘，另附角色卡头像。",
+      "en": "Whale Girl in a blue and white maid dress, smiling, blushing and eating rice. The set includes ten transparent portraits and a character card avatar.",
+      "ja": "青と白のメイド服を着たクジラ娘。微笑み、照れ、ご飯を食べる姿など、背景透過の立ち絵10点とカード用アイコンを収録。"
+    },
+    "story": {
+      "zh": "上善无形创作了鲸鱼娘「溟月」。ZipZipPipe 设计了 DeepSeek 女仆造型，AnimaVN 参考这套设计重绘了十种表情，供视觉小说中的角色使用。",
+      "en": "上善无形 created the whale character 溟月. ZipZipPipe designed her DeepSeek maid outfit. AnimaVN redrew ten expressions based on that design for use in visual novels.",
+      "ja": "上善无形のクジラ娘「溟月」をもとに、ZipZipPipe が DeepSeek のメイド姿をデザイン。AnimaVN がその姿を参考にノベルゲーム用の表情差分10点を描きました。"
+    },
+    "features": {
+      "zh": "蓝色长发、白色发箍和鲸鱼图案围裙。表情立绘为 810 × 1440，头像为 400 × 400。",
+      "en": "Long blue hair, a white headband and a whale motif on the apron. Each portrait is 810 × 1440 pixels. The avatar is 400 × 400.",
+      "ja": "青い長髪、白いヘッドドレス、クジラ柄のエプロン。立ち絵は各810 × 1440、アイコンは400 × 400ピクセル。"
+    },
+    "kind": "collected",
+    "style": "anime",
+    "official": false,
+    "author": "AnimaVN / JayziLi",
+    "authorUrl": "https://github.com/JayziLi/AnimaVN",
+    "source": "https://github.com/JayziLi/AnimaVN/tree/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan",
+    "sourceTitle": "AnimaVN · DeepSeek娘 · 女仆 v2",
+    "originalPublication": "https://github.com/JayziLi/AnimaVN/tree/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan",
+    "sourceStatus": "upstream-chain-verified",
+    "attribution": [
+      {
+        "name": "上善无形",
+        "url": "https://space.bilibili.com/4456176",
+        "role": "original-character",
+        "publication": "https://www.bilibili.com/opus/1231977657712771073"
+      },
+      {
+        "name": "ZipZipPipe",
+        "url": "https://space.bilibili.com/4168597",
+        "role": "maid-design",
+        "publication": "https://www.pixiv.net/artworks/148186519"
+      },
+      {
+        "name": "AnimaVN / JayziLi",
+        "url": "https://github.com/JayziLi/AnimaVN",
+        "role": "published-adaptation"
+      }
+    ],
+    "method": "collected-normalized",
+    "license": "CC-BY-NC-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "downloadable": true,
+    "bg": "#e9f1fb",
+    "color": "#365783",
+    "verifiedAt": "2026-12-19",
+    "origin": "web-collected",
+    "preview": "collected/animavn-deepseek-maid-expressions/expression-00/preview.webp",
+    "assets": [
+      {
+        "id": "avatar",
+        "label": {
+          "zh": "角色卡头像",
+          "en": "Character card avatar",
+          "ja": "キャラクターカードのアイコン"
+        }
+      },
+      {
+        "id": "expression-00",
+        "label": {
+          "zh": "微笑",
+          "en": "Smile",
+          "ja": "微笑み"
+        }
+      },
+      {
+        "id": "expression-01",
+        "label": {
+          "zh": "喜爱",
+          "en": "Fondness",
+          "ja": "好意"
+        }
+      },
+      {
+        "id": "expression-02",
+        "label": {
+          "zh": "担心",
+          "en": "Concern",
+          "ja": "心配"
+        }
+      },
+      {
+        "id": "expression-03",
+        "label": {
+          "zh": "惊讶",
+          "en": "Surprise",
+          "ja": "驚き"
+        }
+      },
+      {
+        "id": "expression-04",
+        "label": {
+          "zh": "害羞",
+          "en": "Shy",
+          "ja": "照れ"
+        }
+      },
+      {
+        "id": "expression-05",
+        "label": {
+          "zh": "疑惑",
+          "en": "Puzzled",
+          "ja": "疑問"
+        }
+      },
+      {
+        "id": "expression-06",
+        "label": {
+          "zh": "思考",
+          "en": "Thinking",
+          "ja": "考え中"
+        }
+      },
+      {
+        "id": "expression-07",
+        "label": {
+          "zh": "傻笑",
+          "en": "Goofy smile",
+          "ja": "にこにこ"
+        }
+      },
+      {
+        "id": "expression-08",
+        "label": {
+          "zh": "装傻",
+          "en": "Playing dumb",
+          "ja": "とぼけ顔"
+        }
+      },
+      {
+        "id": "expression-09",
+        "label": {
+          "zh": "吃白饭",
+          "en": "Eating rice",
+          "ja": "白ご飯を食べる"
+        }
+      }
+    ],
+    "provenanceNote": {
+      "zh": "11 张 WebP 原件取自 AnimaVN 的「女仆 v2」角色目录。图片按 CC BY-NC-SA 4.0 使用，表情名称沿用发布者的索引。",
+      "en": "The eleven WebP originals come from AnimaVN’s Maid v2 character directory. The images use CC BY-NC-SA 4.0. Expression names follow the publisher’s index.",
+      "ja": "WebP 原本11点は AnimaVN の「メイド v2」から収録。画像の利用条件は CC BY-NC-SA 4.0。表情名は配布元の一覧に準拠しています。"
+    },
+    "observations": [
+      {
+        "title": "AnimaVN · CREDITS.txt",
+        "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan/CREDITS.txt",
+        "publisher": "JayziLi",
+        "reviewedAt": "2026-12-19"
+      },
+      {
+        "title": "AnimaVN · sprites.json",
+        "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan/sprites.json",
+        "publisher": "JayziLi",
+        "reviewedAt": "2026-12-19"
+      }
+    ]
   }
 ]

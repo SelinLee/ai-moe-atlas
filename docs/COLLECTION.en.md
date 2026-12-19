@@ -4,12 +4,12 @@ Add batch notes, corrections, source checks and open items to the [collection an
 
 ## Long-term project goals
 
-Maintain AI Moe Atlas in on-demand batches. Start with the existing collection so readers can find a work, trace its source and check its reuse terms.
+Prioritize covers, original publications and work-specific permissions for existing entries. Start with GitHub category picks, popular works and series links. If a post is restricted, check other releases by the same creator, keep the earlier record and credit any archive image separately. Record which gaps were closed and which AI families gained a usable representative in each batch.
 
 1. **Complete existing entries.** Seek creator-published high-resolution originals, front/side/back sheets and covers. Verify the original artist, credits and permissions for each work. Aim for one displayable representative per AI family. The [family index](https://selinlee.github.io/ai-moe-atlas/en/models/) tracks pending candidates separately.
 2. **Expand the collection.** Seek stickers, character personality prompts, rigged models, original designs, comics, songs and international works. Discover new personifications and notable fan works. Distinguish static bases from rigged models and generated adaptations from creator originals.
 3. **Connect search results to their sources.** Link characters, creators, originals and fan works. Deduplicate by platform ID and original URL, compare files by hash and retain distinct versions and their credits. Track restricted, unavailable and unverified sources separately. Keep the last verified evidence.
-4. **Maintain the charts.** Rank by official cumulative likes. Bilibili ties use the newer publication date, then the BV ID. Each README shows the top ten. The site provides the [full chart](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation), timestamps and snapshots. Keep submissions without comparable observations separate.
+4. **Refresh charts when due.** Use `--plan` to check the schedule each batch and `--due` to refresh eligible entries. Verify official cumulative likes on intake. Keep the last valid observation and record any failed check. Rank by cumulative likes. Bilibili ties use the newer publication date, then the BV ID. Each README shows the top ten. The site provides the [full chart](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation), timestamps and snapshots. Keep submissions without comparable observations separate.
 5. **Verify each release.** Update Chinese, English and Japanese together. Check sources, permissions, collection dates, original SHA-256 hashes and processing history. Run `npm test`, `npm run build` and regression tests in an isolated headless Google Chrome session before publishing. Verify the deployed commit, check affected live pages, rankings and downloads, and record additions, corrections and open issues.
 
 ## Collection workflow

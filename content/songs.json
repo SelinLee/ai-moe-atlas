@@ -1311,8 +1311,8 @@
   {
     "id": "glass-and-slow",
     "title": {"zh": "Glass and Slow", "en": "Glass and Slow", "ja": "Glass and Slow"},
-    "original": {"credit": "鲸歌", "url": "https://www.bilibili.com/video/BV1tV1MzvEuq/"},
-    "versions": [{"id": "bv1tv1mzveuq", "type": "original-mv"}]
+    "original": {"credit": "鲸歌", "url": "https://www.bilibili.com/video/BV1jw1dzEEBt/"},
+    "versions": [{"id": "bv1jw1dzeebt", "type": "original-mv"}, {"id": "bv1tv1mzveuq", "type": "original-mv"}]
   },
   {
     "id": "matteruyo-ruruka",
@@ -2397,5 +2397,11 @@
     "title": {"zh":"Order Made · 定制","en":"Order Made","ja":"オーダーメイド"},
     "original": {"credit":"RADWIMPS","url":"https://music.apple.com/jp/song/720530773"},
     "versions": [{"id":"bv1ztmqzlerz","type":"mv"}]
+  },
+  {
+    "id": "hou-hui-you-qi",
+    "title": {"zh":"后会友期","en":"Hou Hui You Qi · See You Again","ja":"後會友期"},
+    "original": {"credit":"许飞 · Xu Fei","url":"https://music.apple.com/tw/song/6828768814"},
+    "versions": [{"id":"bv1m64q69enp","type":"cover"}]
   }
 ]

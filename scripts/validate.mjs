@@ -1013,6 +1013,25 @@ async function matchesProjectPublication(cover, record) {
   if (cover.sourceKind==='pinned-gallery-image') return matchesPinnedGalleryImage(cover,record,source);
   if (cover.sourceKind==='direct-artwork-file') return matchesDirectArtworkFile(cover,record,source);
   if (cover.sourceKind==='pixiv-publisher-preview') return matchesPixivPublisherPreview(cover,record,source);
+  if (cover.sourceKind==='weekly-editorial-image') {
+    const weekly='https://weekly.xn--pssy23gqgbz2d718b.com';
+    const {document,declaration,image}=source;
+    const page=URL.parse(cover.sourceUrl);
+    const issue=page?.pathname.match(/^\/issues\/(weekly-[0-9]{3})\/$/)?.[1];
+    const cardId=`work-${record.bvid}`;
+    return cover.sourceRole==='historical-editorial-index' && page?.origin===weekly && issue &&
+      pendingCoverIds.has(record.bvid) && cover.title===record.sourceTitle &&
+      evidence.usage==='external-link-only' && evidence.method===uploadCovers.method &&
+      page.hash===`#${cardId}` && source.id===record.id && source.earlierEvidence?.path===record.evidence.path &&
+      source.earlierEvidence.sha256===record.evidence.sha256 && document.url===cover.sourceUrl &&
+      Number.isSafeInteger(document.issue) && issue===`weekly-${String(document.issue).padStart(3,'0')}` &&
+      document.httpStatus===cover.httpStatus && document.observedAt===cover.observedAt &&
+      declaration?.cardId===cardId && declaration.target===record.url && declaration.author===record.publisher &&
+      declaration.title===record.sourceTitle && declaration.alt===declaration.title &&
+      declaration.img===cover.imageUrl && cover.imageUrl===`${weekly}/assets/issues/${issue}/${record.bvid}.webp` &&
+      image.format==='webp' && image.httpStatus===cover.imageHttpStatus && image.observedAt===cover.imageObservedAt &&
+      image.width===cover.width && image.height===cover.height;
+  }
   if (cover.sourceKind==='langcore-source-artwork') {
     const pack=record.url.match(/^https:\/\/langcore-live2d-studio\.togetherconsider\.workers\.dev\/\?char=(ai-[a-z0-9-]+)$/)?.[1];
     const collection=cover.sourceUrl.match(/^https:\/\/github\.com\/Misakago\/langcore-live2d-studio\/blob\/([a-f0-9]{40})\/artwork\/ai-girls\/(ai-[a-z0-9-]+\.(?:jpg|png))$/);
@@ -1568,8 +1587,10 @@ for (const cover of uploadCovers.projectExternalPreviews) {
     record?.category==='sources' && resourceCollections.rigs.some(rig=>rig.id===record.id);
   const sourceArtwork=['publisher-article-image','publisher-release-cover','publisher-model-preview','model-card-example','pixiv-publisher-preview','creator-video-cover','collection-video-cover','bilibili-season-cover','archive-publication-image','pinned-gallery-image','direct-artwork-file','line-store-cover','langcore-source-artwork','itch-artwork-preview'].includes(cover.sourceKind);
   const personaAvatar=cover.sourceKind==='pinned-persona-avatar';
+  const weeklyEditorialCover=cover.sourceKind==='weekly-editorial-image';
   const matchingCategory=sourceArtwork ? record?.category==='sources' && record.usage==='source-only' :
     personaAvatar ? record?.category==='personas' && record.usage==='source-only' :
+    weeklyEditorialCover ? record?.category==='animation' && record.usage==='source-only' :
     record?.category==='interactive' || distributionDemo;
   const directPublication=['source-publication','project-publication'].includes(cover.sourceRole) && cover.sourceUrl===record?.url;
   if (!matchingCategory || coverPublications.has(cover.publication) ||
@@ -1610,7 +1631,7 @@ for (const cover of uploadCovers.projectExternalPreviews) {
         throw new Error('Model cover differs from the retained creator distribution video: '+cover.publication);
       }
     }
-  } else if (personaAvatar || sourceArtwork || ['itch-page','github-readme-image','github-release-image','creator-published-demo','creator-article-cover',
+  } else if (personaAvatar || sourceArtwork || weeklyEditorialCover || ['itch-page','github-readme-image','github-release-image','creator-published-demo','creator-article-cover',
       'creator-published-opening-artwork','host-published-idle-animation','github-linked-theme-preview','upstream-model-cover',
       'indexed-archive-sticker','pinned-project-artwork','generated-project-artwork','bilibili-toy-icon'].includes(cover.sourceKind)) {
     if (!await matchesProjectPublication(cover,record)) {
@@ -2093,7 +2114,23 @@ for (const link of categoryArtwork.matchedCovers) {
   if (approvedPortrait) await access(`public/collected/${character.id}/${original.assetId}/preview.webp`);
   coverTargets.add(link.target);
 }
-const songVersions=new Map(resources.records.map(record=>[record.id,record.url]));
+const songVersions=new Map(resources.records.map(record=>[record.id,record]));
+function matchesSongVersion(version, song) {
+  const record=songVersions.get(version.id);
+  if (!record) return false;
+  if (version.type!=='original-mv') {
+    return ['cover','arrangement','mv','remix','dance'].includes(version.type) && record.url!==song.original.url;
+  }
+  if (record.url===song.original.url) return true;
+  // An artist may publish another copy when the earlier upload becomes unavailable.
+  const current=recordsByUrl.get(song.original.url);
+  const artist=record.relations.find(link=>link.role==='uploader-profile');
+  return artist && current && record.publishedAt<current.publishedAt &&
+    song.versions.some(item=>item.id===current.id && item.type==='original-mv') &&
+    current.relations.some(link=>link.role==='uploader-profile' && link.url===artist.url) &&
+    current.relations.some(link=>link.role==='earlier-creator-upload' && link.url===record.url) &&
+    record.relations.some(link=>link.role==='verified-creator-publication' && link.url===current.url);
+}
 const displayableSongImages=chars.filter(character=>reviews.find(review=>review.characterId===character.id)?.uses.featured.decision==='allowed');
 const songImages=new Set([...displayableSongImages.map(character=>character.preview),...categoryArtwork.assets.map(asset=>asset.preview.path)]);
 const songIds=new Set();
@@ -2106,9 +2143,7 @@ for(const song of songs){
    !['zh','en','ja'].every(lang=>song.title?.[lang]?.trim())||!song.original?.credit?.trim()||!publicLink(song.original.url))throw new Error(`Invalid song source: ${song.id}`);
  songIds.add(song.id);
  if(!song.versions.length||new Set(song.versions.map(version=>version.id)).size!==song.versions.length||
-   song.versions.some(version=>!songVersions.has(version.id)||
-    (version.type==='original-mv' ? songVersions.get(version.id)!==song.original.url : songVersions.get(version.id)===song.original.url)||
-    !['cover','arrangement','mv','original-mv','remix','dance'].includes(version.type)))throw new Error(`Invalid song versions: ${song.id}`);
+   song.versions.some(version=>!matchesSongVersion(version,song)))throw new Error(`Invalid song versions: ${song.id}`);
  if(song.image&&(!songImages.has(song.image.path)||!['characterReference','productionArt'].includes(song.image.kind)||
    !song.image.credit?.trim()||!publicLink(song.image.source)))throw new Error(`Invalid song artwork: ${song.id}`);
 }

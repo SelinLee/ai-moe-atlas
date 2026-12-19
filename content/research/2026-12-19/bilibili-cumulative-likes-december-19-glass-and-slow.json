@@ -1,0 +1,25 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "contextUrl": "https://www.bilibili.com/zh-Hans",
+  "contextHttpStatus": 200,
+  "capturedAt": "2026-12-19T13:05:39.343Z",
+  "metric": "total-likes",
+  "source": "bilibili-view-api",
+  "field": "data.stat.like",
+  "scope": "selected-catalog-and-candidates",
+  "videos": [
+    {
+      "bvid": "BV1jw1dzEEBt",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jw1dzEEBt",
+      "observedAt": "2026-12-19T13:05:37.788Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "这一次，她不再唱别人的歌 | Glass and Slow，鲸歌第一首原创歌曲。【AI MV 大赛】",
+      "publisher": "鲸歌不吃鱼",
+      "publisherId": 412142712,
+      "publicationDate": "2026-11-30",
+      "pubdate": 1796047823,
+      "likes": 771
+    }
+  ]
+}

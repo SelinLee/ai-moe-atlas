@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1jw1dzEEBt/",
+  "bvid": "BV1jw1dzEEBt",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jw1dzEEBt",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-19T13:05:36.815Z",
+  "sourceSha256": "9a7dd8b1e48bd194ab0ef7dca1c38cf85df2a32b0510f5ce5d65ef8a2373a534",
+  "descriptionSha256": "7ae00cbe74466f2a32d66ec69d77d8adc7ffae8ebf2d7fa34abb44a7d4a394ef",
+  "metadata": {
+    "bvid": "BV1jw1dzEEBt",
+    "title": "这一次，她不再唱别人的歌 | Glass and Slow，鲸歌第一首原创歌曲。【AI MV 大赛】",
+    "owner": {
+      "mid": 412142712,
+      "name": "鲸歌不吃鱼"
+    },
+    "pubdate": 1796047823,
+    "duration": 170
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/62b46b8c9a34677da0ac6e1bf217e7ca683afb75.jpg",
+    "httpStatus": 200,
+    "sha256": "40ab62e7a1f9b5acfb2df965576c5d41353f1d3b2d124ff1f06c06c25a6eb8b9",
+    "bytes": 137587,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "observedAt": "2026-12-19T13:05:36.815Z"
+  },
+  "earlierPublication": "https://www.bilibili.com/video/BV1tV1MzvEuq/",
+  "earlierEvidence": {
+    "path": "content/research/2026-11-28/bv1tv1mzveuq.json",
+    "sha256": "150aecb0e5cc958fe6a8f2999e6d577c7d367b075c5a0fb874a27e3cb04ea79f",
+    "kind": "browser-metadata-extract"
+  },
+  "priorCoverCheck": "content/research/2026-12-19/glass-and-slow-cover-source-check.json",
+  "scope": "The two uploads match on creator account, song title and duration. The newer public upload supplies the song link and cover. Each BV ID retains its own publication and like history."
+}

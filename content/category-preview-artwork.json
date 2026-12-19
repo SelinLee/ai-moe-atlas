@@ -1799,6 +1799,16 @@
         "kind": "browser-metadata-extract",
         "sha256": "89ceafeec3cf7c5dfe2e676b89875847b807fd2f34501456e93d2e395aa3b3ee"
       }
+    },
+    {
+      "target": "animavn-five-character-expressions",
+      "character": "animavn-deepseek-maid-expressions",
+      "evidence": "https://github.com/JayziLi/AnimaVN/tree/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan",
+      "referenceEvidence": {
+        "path": "content/research/2026-12-19/animavn-expression-set-cover.json",
+        "sha256": "ba4c0250d478380eaccbe52ad76db71d83830c6ec86c5e78c57bf6d367e9726b",
+        "kind": "browser-metadata-extract"
+      }
     }
   ],
   "matchedCovers": [
@@ -1899,6 +1909,11 @@
       "target": "langcore-ai-llama-cozy",
       "character": "zipzippipe-llama",
       "assetId": "hoodie-pocket"
+    },
+    {
+      "target": "persona-animavn-deepseek",
+      "character": "animavn-deepseek-maid-expressions",
+      "assetId": "avatar"
     }
   ]
 }

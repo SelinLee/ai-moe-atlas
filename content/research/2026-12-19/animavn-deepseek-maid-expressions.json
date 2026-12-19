@@ -1,0 +1,284 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://github.com/JayziLi/AnimaVN/tree/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan",
+  "publisher": "JayziLi",
+  "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T13:08:37.099Z",
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "creditNotice": {
+    "path": "AnimaBackend/app/seed_data/deepseek-chan/CREDITS.txt",
+    "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan/CREDITS.txt",
+    "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan/CREDITS.txt",
+    "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-19T13:08:37.099Z",
+    "bytes": 1915,
+    "sourceSha256": "7c6a8b8330330bf813aba0f7a7ff1ba2163880d8cf13ce278e25003cd9a87ff9",
+    "gitBlobSha": "407fece97437e151496191a30ccbc5c9c25de862"
+  },
+  "expressionManifest": {
+    "path": "AnimaBackend/app/seed_data/deepseek-chan/sprites.json",
+    "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan/sprites.json",
+    "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan/sprites.json",
+    "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-19T13:08:37.210Z",
+    "bytes": 5574,
+    "sourceSha256": "1d06baf27308d5b3607b83acc03a27e5d3ca0de1f7d920254f698a1e21f5f932",
+    "gitBlobSha": "a888cab0a047d3faf06b95f072f70fab25968011"
+  },
+  "attribution": [
+    {
+      "name": "上善无形",
+      "url": "https://space.bilibili.com/4456176",
+      "role": "original-character",
+      "publication": "https://www.bilibili.com/opus/1231977657712771073"
+    },
+    {
+      "name": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597",
+      "role": "maid-design",
+      "publication": "https://www.pixiv.net/artworks/148186519"
+    },
+    {
+      "name": "AnimaVN / JayziLi",
+      "url": "https://github.com/JayziLi/AnimaVN",
+      "role": "published-adaptation"
+    }
+  ],
+  "files": [
+    {
+      "path": "AnimaBackend/app/seed_data/deepseek-chan/avatar.webp",
+      "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan/avatar.webp",
+      "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan/avatar.webp",
+      "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-19T13:08:37.424Z",
+      "bytes": 35630,
+      "sourceSha256": "46026848d223a83ec0552fa80782765ba28a01c3ad474ff4bde9e3b79036ffe9",
+      "gitBlobSha": "e1b7280e0c74e06019b0774dd98e7986ee56a1f3",
+      "width": 400,
+      "height": 400,
+      "hasAlpha": false,
+      "format": "webp",
+      "id": "avatar",
+      "label": {
+        "zh": "角色卡头像",
+        "en": "Character card avatar",
+        "ja": "キャラクターカードのアイコン"
+      }
+    },
+    {
+      "path": "AnimaBackend/app/seed_data/deepseek-chan/sprites/00.webp",
+      "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan/sprites/00.webp",
+      "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan/sprites/00.webp",
+      "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-19T13:08:38.155Z",
+      "bytes": 172074,
+      "sourceSha256": "9495061454b74598c64ac09df4e49dadd326a553fd1949d7c8d21c390c5dbdc0",
+      "gitBlobSha": "c378d9f9810afbdb51c234bcfcb804a3b212ef42",
+      "width": 810,
+      "height": 1440,
+      "hasAlpha": true,
+      "format": "webp",
+      "id": "expression-00",
+      "label": {
+        "zh": "微笑",
+        "en": "Smile",
+        "ja": "微笑み"
+      }
+    },
+    {
+      "path": "AnimaBackend/app/seed_data/deepseek-chan/sprites/01.webp",
+      "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan/sprites/01.webp",
+      "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan/sprites/01.webp",
+      "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-19T13:08:38.525Z",
+      "bytes": 184572,
+      "sourceSha256": "5a25009af3c8ec60e9a5b0dac700383dd725b6beec9b2b76e5f6c985884c56bd",
+      "gitBlobSha": "74b3b9774278e7b958f77b4c0848e3130060027d",
+      "width": 810,
+      "height": 1440,
+      "hasAlpha": true,
+      "format": "webp",
+      "id": "expression-01",
+      "label": {
+        "zh": "喜爱",
+        "en": "Fondness",
+        "ja": "好意"
+      }
+    },
+    {
+      "path": "AnimaBackend/app/seed_data/deepseek-chan/sprites/02.webp",
+      "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan/sprites/02.webp",
+      "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan/sprites/02.webp",
+      "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-19T13:08:39.010Z",
+      "bytes": 164802,
+      "sourceSha256": "598686c22b37c2819fb0dbeab0402fba338c44efe9fa2376f09fc10b53f5a384",
+      "gitBlobSha": "9330d2b3252ae5f6891987f3d959e335f8ee2ecf",
+      "width": 810,
+      "height": 1440,
+      "hasAlpha": true,
+      "format": "webp",
+      "id": "expression-02",
+      "label": {
+        "zh": "担心",
+        "en": "Concern",
+        "ja": "心配"
+      }
+    },
+    {
+      "path": "AnimaBackend/app/seed_data/deepseek-chan/sprites/03.webp",
+      "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan/sprites/03.webp",
+      "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan/sprites/03.webp",
+      "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-19T13:08:39.473Z",
+      "bytes": 168820,
+      "sourceSha256": "7138990113e4a105fd7b57b0ddb02e07d582967da5105ce73ff807a8e349c464",
+      "gitBlobSha": "1333c3305364f3f314a2b42f754d4389bf6379dc",
+      "width": 810,
+      "height": 1440,
+      "hasAlpha": true,
+      "format": "webp",
+      "id": "expression-03",
+      "label": {
+        "zh": "惊讶",
+        "en": "Surprise",
+        "ja": "驚き"
+      }
+    },
+    {
+      "path": "AnimaBackend/app/seed_data/deepseek-chan/sprites/04.webp",
+      "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan/sprites/04.webp",
+      "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan/sprites/04.webp",
+      "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-19T13:08:39.500Z",
+      "bytes": 165584,
+      "sourceSha256": "7334c22691357e2469ad7666bceb7f8ef082e950cc9832248fbdf1d92769c3c3",
+      "gitBlobSha": "e106397a97f0c9cbb54ed5d1369e04bdc055f52e",
+      "width": 810,
+      "height": 1440,
+      "hasAlpha": true,
+      "format": "webp",
+      "id": "expression-04",
+      "label": {
+        "zh": "害羞",
+        "en": "Shy",
+        "ja": "照れ"
+      }
+    },
+    {
+      "path": "AnimaBackend/app/seed_data/deepseek-chan/sprites/05.webp",
+      "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan/sprites/05.webp",
+      "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan/sprites/05.webp",
+      "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-19T13:08:39.458Z",
+      "bytes": 166202,
+      "sourceSha256": "4c23558e0d10752361754b98681e36dc6ea17b021e0aa11b60fd8d09e4d6ff59",
+      "gitBlobSha": "711b2580e6be7a8668f65ec15f1bf94da5da0a2b",
+      "width": 810,
+      "height": 1440,
+      "hasAlpha": true,
+      "format": "webp",
+      "id": "expression-05",
+      "label": {
+        "zh": "疑惑",
+        "en": "Puzzled",
+        "ja": "疑問"
+      }
+    },
+    {
+      "path": "AnimaBackend/app/seed_data/deepseek-chan/sprites/06.webp",
+      "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan/sprites/06.webp",
+      "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan/sprites/06.webp",
+      "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-19T13:08:40.005Z",
+      "bytes": 176240,
+      "sourceSha256": "3c111b92ff09f8f51f28e0486e895d23752902d3b349d2a0d71bbb8ab11d7829",
+      "gitBlobSha": "110018311fb6934e5e977366e5a828b046699d0a",
+      "width": 810,
+      "height": 1440,
+      "hasAlpha": true,
+      "format": "webp",
+      "id": "expression-06",
+      "label": {
+        "zh": "思考",
+        "en": "Thinking",
+        "ja": "考え中"
+      }
+    },
+    {
+      "path": "AnimaBackend/app/seed_data/deepseek-chan/sprites/07.webp",
+      "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan/sprites/07.webp",
+      "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan/sprites/07.webp",
+      "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-19T13:08:39.938Z",
+      "bytes": 165018,
+      "sourceSha256": "a9667f34832a140534992c0502d6c11ec8942bb1a5268457854f81a479d4e868",
+      "gitBlobSha": "1ab19875b645b811424c65f4482bd2fd44aeb8df",
+      "width": 810,
+      "height": 1440,
+      "hasAlpha": true,
+      "format": "webp",
+      "id": "expression-07",
+      "label": {
+        "zh": "傻笑",
+        "en": "Goofy smile",
+        "ja": "にこにこ"
+      }
+    },
+    {
+      "path": "AnimaBackend/app/seed_data/deepseek-chan/sprites/08.webp",
+      "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan/sprites/08.webp",
+      "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan/sprites/08.webp",
+      "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-19T13:08:39.949Z",
+      "bytes": 174518,
+      "sourceSha256": "3c3ef41a07508023b5ef0a2aa4544bf8090bd9f3c304c487101801ed56d6a0f5",
+      "gitBlobSha": "3c15e8a73ba52ee7404e19155575e14931c8f224",
+      "width": 810,
+      "height": 1440,
+      "hasAlpha": true,
+      "format": "webp",
+      "id": "expression-08",
+      "label": {
+        "zh": "装傻",
+        "en": "Playing dumb",
+        "ja": "とぼけ顔"
+      }
+    },
+    {
+      "path": "AnimaBackend/app/seed_data/deepseek-chan/sprites/09.webp",
+      "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan/sprites/09.webp",
+      "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan/sprites/09.webp",
+      "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-19T13:08:40.449Z",
+      "bytes": 169390,
+      "sourceSha256": "8f0026d9e7cac53a0771652ee338fca3d036a2eb559cdd10dd269f16776d698c",
+      "gitBlobSha": "a917b9878d720e6e81c91d5e00475da002f9e5a4",
+      "width": 810,
+      "height": 1440,
+      "hasAlpha": true,
+      "format": "webp",
+      "id": "expression-09",
+      "label": {
+        "zh": "吃白饭",
+        "en": "Eating rice",
+        "ja": "白ご飯を食べる"
+      }
+    }
+  ],
+  "scope": "Exact pinned artwork-only collection. The CREDITS file grants CC BY-NC-SA 4.0 for images in the character directory. The ten expression names follow sprites.json. The role text, voice files and music are outside this artwork pack."
+}

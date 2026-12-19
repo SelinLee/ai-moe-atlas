@@ -19617,7 +19617,13 @@
         "en": "Original post and credits only. Review the character, music and video terms separately.",
         "ja": "原投稿とクレジットを掲載。キャラクター、音楽、動画の利用条件は個別に確認。"
       },
-      "relations": [],
+      "relations": [
+        {
+          "role": "original-music",
+          "title": "許飛 · 後會友期 (綜藝《後會友期》片尾曲)",
+          "url": "https://music.apple.com/tw/song/6828768814"
+        }
+      ],
       "verification": {
         "result": "metadata-verified",
         "method": "isolated-headless-google-chrome",
@@ -107101,9 +107107,9 @@
       "category": "animation",
       "subtype": "mv",
       "title": {
-        "zh": "Glass and Slow · 鲸歌原创曲",
-        "en": "Glass and Slow · Original by 鲸歌",
-        "ja": "Glass and Slow · 鲸歌のオリジナル曲"
+        "zh": "Glass and Slow · 鲸歌早期投稿（暂不可见）",
+        "en": "Glass and Slow · Earlier upload by 鲸歌 (unavailable)",
+        "ja": "Glass and Slow · 鲸歌の初期投稿（現在非公開）"
       },
       "url": "https://www.bilibili.com/video/BV1tV1MzvEuq/",
       "publisher": "鲸歌不吃鱼",
@@ -107123,6 +107129,11 @@
           "role": "uploader-profile",
           "title": "鲸歌不吃鱼",
           "url": "https://space.bilibili.com/412142712"
+        },
+        {
+          "role": "verified-creator-publication",
+          "title": "鲸歌 · Glass and Slow · 2026-11-30",
+          "url": "https://www.bilibili.com/video/BV1jw1dzEEBt/"
         }
       ],
       "usage": "source-only",
@@ -243262,6 +243273,71 @@
         "attemptedAt": "2026-12-19T12:48:49.547Z",
         "httpStatus": 200,
         "scope": "The official Bilibili upload response verified publisher metadata, original cover, published time and official cumulative likes."
+      }
+    },
+    {
+      "id": "bv1jw1dzeebt",
+      "bvid": "BV1jw1dzEEBt",
+      "category": "animation",
+      "subtype": "mv",
+      "url": "https://www.bilibili.com/video/BV1jw1dzEEBt/",
+      "publisher": "鲸歌不吃鱼",
+      "sourceTitle": "这一次，她不再唱别人的歌 | Glass and Slow，鲸歌第一首原创歌曲。【AI MV 大赛】",
+      "title": {
+        "zh": "Glass and Slow · 玻璃里的慢时光",
+        "en": "Glass and Slow · Original MV by 鲸歌",
+        "ja": "Glass and Slow · 鲸歌のオリジナル MV"
+      },
+      "summary": {
+        "zh": "鲸歌的首支原创曲。作者写词、剪辑并混音，使用 AI 生成曲调、歌声与画面。11 月 28 日另有同名投稿。",
+        "en": "The first original song by 鲸歌. The creator wrote the lyrics, edited the video and mixed the track, using AI for the melody, vocals and visuals. An earlier upload appeared on November 28.",
+        "ja": "鲸歌の初のオリジナル曲。作者が作詞、編集、ミックスを担当し、メロディー、歌声、映像は AI で制作。11月28日にも同名の投稿がある。"
+      },
+      "rights": {
+        "zh": "提供原投稿与封面链接。图像、音乐与视频的再利用条件需分别核对。",
+        "en": "Links point to the creator’s upload and cover. Check reuse terms separately for artwork, music and video.",
+        "ja": "作者の投稿とカバーへ案内。画像、楽曲、動画の再利用条件は個別にご確認ください。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "鲸歌不吃鱼",
+          "url": "https://space.bilibili.com/412142712"
+        },
+        {
+          "role": "earlier-creator-upload",
+          "title": "鲸歌 · Glass and Slow · 2026-11-28",
+          "url": "https://www.bilibili.com/video/BV1tV1MzvEuq/"
+        }
+      ],
+      "publicationDate": "2026-11-30",
+      "publicationDateBasis": "bilibili-view-api",
+      "publishedAt": "2026-11-30T14:10:23.000Z",
+      "durationSeconds": 170,
+      "likes": {
+        "count": 771,
+        "observedAt": "2026-12-19T13:05:37.788Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jw1dzEEBt",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-glass-and-slow.json",
+          "sha256": "495ea0d010320c6e4a81a08e49a75609b01ecd098b7c9bf1ffd90ef89e8f6768",
+          "kind": "browser-metadata-extract"
+        }
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1jw1dzeebt.json",
+        "sha256": "ab10ba97c55286fe8dff7a82e70c4d953e0adad295a6da38f85879996b293b5a",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "method": "isolated-headless-google-chrome",
+        "result": "metadata-verified",
+        "attemptedAt": "2026-12-19T13:05:36.815Z",
+        "httpStatus": 200,
+        "scope": "The two uploads match on creator account, song title and duration. The newer public upload supplies the song link and cover. Each BV ID retains its own publication and like history."
       }
     }
   ],

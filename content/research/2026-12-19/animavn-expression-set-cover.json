@@ -1,0 +1,22 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "references": [
+    {
+      "target": "animavn-five-character-expressions",
+      "character": "animavn-deepseek-maid-expressions",
+      "publication": "https://github.com/JayziLi/AnimaVN/tree/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data",
+      "resourceEvidence": {
+        "path": "content/research/2026-12-17/animavn-five-character-expressions.json",
+        "sha256": "a6143d51757276736da012fbf6e5724873d07e0fe803124d4b1eb08c2c169bae",
+        "kind": "browser-metadata-extract"
+      },
+      "relationRole": "pinned-expression-folder",
+      "artwork": {
+        "url": "https://github.com/JayziLi/AnimaVN/tree/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan",
+        "preview": "collected/animavn-deepseek-maid-expressions/expression-00/preview.webp",
+        "originalSha256": "9495061454b74598c64ac09df4e49dadd326a553fd1949d7c8d21c390c5dbdc0",
+        "previewSha256": "8aa31a486689f7be23e55f258ec47585e3ffc74070e74a67ea1f9eac05f5a864"
+      }
+    }
+  ]
+}

@@ -218,6 +218,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 
 ### 🎵 歌曲
 
+《Glass and Slow》可从鲸歌不吃鱼 11 月 30 日的公开投稿打开原曲和封面。保留 11 月 28 日暂不可见的早期投稿，两个版本各自记录点赞。12 月 19 日核对时，公开版累计 771 赞。《后会友期》补齐许飞原唱的综艺片尾曲发行页和封面，关联 MiMo 兔娘翻唱。翻唱视频的原封面仍待补。 [Glass and Slow](https://selinlee.github.io/ai-moe-atlas/zh/songs/#glass-and-slow) · [后会友期](https://selinlee.github.io/ai-moe-atlas/zh/songs/#hou-hui-you-qi) · [投稿与点赞](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-glass-and-slow.json) · [发行记录](../content/research/2026-12-19/hou-hui-you-qi-xu-fei-original-release.json)
+
 《Order Made》接到 RADWIMPS 的日本原单曲发行、唱片封面，以及阿格里巴S君的《黑暗之魂／血源诅咒》原手书。Vinisme 的 AI 娘版本列为二创，原手书作出处。 [歌曲](https://selinlee.github.io/ai-moe-atlas/zh/songs/#order-made-radwimps) · [原单曲与封面](../content/research/2026-12-19/order-made-radwimps-original-single.json)
 
 补录千霜捏的白龙娘翻唱《风的来信》，接到周杰伦《蒲公英的约定》的原发行和《我很忙》唱片封面。原曲和翻唱分别提供发行封面与投稿封面的出处。 [歌曲与两个版本](https://selinlee.github.io/ai-moe-atlas/zh/songs/#dandelion-promise-jay-chou) · [原发行核验](../content/research/2026-12-19/dandelion-promise-jay-chou-release-cover.json)
@@ -333,6 +335,8 @@ Apple Music 曲目现在可从歌曲条目打开对应单曲或专辑的发行�
 <a id="stickers"></a>
 
 ### 🗨️ 表情包与反应图
+
+AnimaVN 鲸鱼娘「女仆 v2」收录 10 张 810 × 1440 透明表情立绘和 1 张 400 × 400 角色卡头像。上善无形原设，ZipZipPipe 设计女仆造型，AnimaVN 重绘表情。11 张图按 CC BY-NC-SA 4.0 发布。 [预览与素材包](https://selinlee.github.io/ai-moe-atlas/zh/characters/animavn-deepseek-maid-expressions/) · [五人表情集](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#animavn-five-character-expressions) · [署名与原件校验](../content/research/2026-12-19/animavn-deepseek-maid-expressions.json)
 
 从《月咏学园》的原帖追到人外四天王 LINE 贴纸第 2、3 弹。各核对 24 张商店预览和公开封面，第 2 弹收录 Axis、Anima 与 Namazu，第 3 弹收录 Pentacle 与 Janus。 [第 2 弹](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#links-lt-line-volume-two) · [第 3 弹](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#links-lt-line-volume-three)
 
@@ -493,6 +497,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 <a id="animations"></a>
 
 ### 🎬 动画与视频二创
+
+《傻傻的大肥鱼和傻傻的白龙娘》补入《AI 娘周刊》第 3 期的档案配图链接。已核对 BV 号、投稿人和标题，B 站原封面仍待补。 [视频条目](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1ei4865ewc) · [档案配图核验](../content/research/2026-12-19/weekly-003-fat-fish-white-dragon-archive-preview.json)
 
 收录《AI 拟人御三家》前两话，并补入 GLM 狐娘、MiMo 兔娘和 AI Work Pet 的三支发布作品。逐件核对 12 月 19 日官方累计点赞与原投稿封面，完整榜单现有 2,930 条。同日复查 18 条待核候选，官方接口仍未返回有效点赞，保留上次观测和此次状态。 [完整榜单](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation) · [新增快照](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-runtime-and-character-stories.json) · [待核复查](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-tracked-pending-candidates.json)
 

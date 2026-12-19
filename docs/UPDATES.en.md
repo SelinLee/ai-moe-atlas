@@ -218,6 +218,8 @@ Compare how different authors write a character’s voice and reactions. Both ZC
 
 ### 🎵 Songs
 
+Glass and Slow now links to the November 30 release by 鲸歌不吃鱼 and its cover. The unavailable November 28 upload retains its own like history. The public version had 771 likes on December 19. Hou Hui You Qi pairs Xu Fei’s original ending theme and release artwork with the MiMo cover performance. The video artwork for that performance is still pending. [Glass and Slow](https://selinlee.github.io/ai-moe-atlas/en/songs/#glass-and-slow) · [Hou Hui You Qi](https://selinlee.github.io/ai-moe-atlas/en/songs/#hou-hui-you-qi) · [Like snapshot](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-glass-and-slow.json) · [Release record](../content/research/2026-12-19/hou-hui-you-qi-xu-fei-original-release.json)
+
 Linked Order Made to the original Japanese RADWIMPS single and artwork, and to Agrippa’s hand-drawn Dark Souls and Bloodborne video. Vinisme’s AI Girl adaptation is listed as a fan version, with Agrippa’s video as a source. [Song](https://selinlee.github.io/ai-moe-atlas/en/songs/#order-made-radwimps) · [Single and cover evidence](../content/research/2026-12-19/order-made-radwimps-original-single.json)
 
 Added 千霜捏’s White Dragon Girl cover A Letter from the Wind and linked Jay Chou’s original Dandelion’s Promise from On the Run. The song page links the original album artwork and the fan upload’s cover separately. [Song and cover version](https://selinlee.github.io/ai-moe-atlas/en/songs/#dandelion-promise-jay-chou) · [Release evidence](../content/research/2026-12-19/dandelion-promise-jay-chou-release-cover.json)
@@ -333,6 +335,8 @@ Eleven tracks join the directory, including Fat Fish’s You There?, Claude Girl
 <a id="stickers"></a>
 
 ### 🗨️ Stickers & reaction images
+
+AnimaVN’s Maid v2 set includes ten transparent 810 × 1440 portraits and one 400 × 400 card avatar. 上善无形 created Whale Girl, ZipZipPipe designed her maid outfit and AnimaVN redrew the expressions. The eleven images use CC BY-NC-SA 4.0. [Previews and pack](https://selinlee.github.io/ai-moe-atlas/en/characters/animavn-deepseek-maid-expressions/) · [Five-character set](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#animavn-five-character-expressions) · [Credits and hashes](../content/research/2026-12-19/animavn-deepseek-maid-expressions.json)
 
 Traced Axis Four LINE Sticker Volumes 2 and 3 to the creator’s Tsukuyomi Academy posts. Each storefront lists 24 sticker previews and a public cover. Volume 2 features Axis, Anima and Namazu. Volume 3 features Pentacle and Janus. [Volume 2](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#links-lt-line-volume-two) · [Volume 3](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#links-lt-line-volume-three)
 
@@ -493,6 +497,8 @@ Six Gemini side stories by 萤火之森QWQ have been verified, including the cre
 <a id="animations"></a>
 
 ### 🎬 Animation & fan videos
+
+Silly Fat Fish and the Silly White Dragon Girl links to the archive image in issue 3 of AI娘周刊. The BV ID, uploader and title match the video. The Bilibili cover remains pending. [Video](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1ei4865ewc) · [Image record](../content/research/2026-12-19/weekly-003-fat-fish-white-dragon-archive-preview.json)
 
 Added the first two Three AI Characters episodes and three uploads featuring GLM Fox Girl, MiMo Bunny Girl and AI Work Pet. Official December 19 cumulative likes and original covers were checked, bringing the full ranking to 2,930. A separate check of 18 tracked candidates returned no valid like figures. Earlier evidence and the new responses are retained. [Full ranking](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation) · [New snapshots](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-runtime-and-character-stories.json) · [Candidate recheck](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-tracked-pending-candidates.json)
 

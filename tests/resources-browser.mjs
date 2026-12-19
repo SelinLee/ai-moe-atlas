@@ -360,6 +360,7 @@ try{
     'model-card-example':{zh:'生成派生图',en:'Generated adaptation',ja:'生成派生画像'},
     'pixiv-publisher-preview':{zh:'Pixiv 预览文件',en:'Pixiv preview file',ja:'Pixiv プレビュー画像ファイル'},
     'archive-publication-image':{zh:'档案配图',en:'Archive image',ja:'アーカイブ画像'},
+    'weekly-editorial-image':{zh:'档案配图',en:'Archive image',ja:'アーカイブ画像'},
     'indexed-archive-sticker':{zh:'档案配图',en:'Archive image',ja:'アーカイブ画像'},
     'pinned-project-artwork':{zh:'出处配图',en:'Source artwork',ja:'出典の画像'},
     'generated-project-artwork':{zh:'生成派生图',en:'Generated adaptation',ja:'生成派生画像'},
