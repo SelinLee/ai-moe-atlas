@@ -208,6 +208,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 
 ### 🎵 歌曲
 
+歌曲页的翻唱、混音和 MV 版本现在可直接打开各自已核验的原投稿封面。补录蒙德砍壬的《人是猫》完整动画，附 2026-12-19 的 B 站累计 2,132 赞，并与张卡斯原曲、星落落_oi 翻唱互链。《催眠师》同人条目补录サツキ在 B 站原投稿中注明的 niconico 原版。《Glass and Slow》等七个封面待补视频复查时仍未返回公开封面，保留既有记录。 [《人是猫》](https://selinlee.github.io/ai-moe-atlas/zh/songs/#humans-are-cats) · [《催眠师》](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1a84g6seu6) · [点赞快照](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-mengde-humans-are-cats.json) · [封面与出处核验](../content/research/2026-12-19/featured-song-and-comic-cover-recheck.json)
+
 复核《初次见面，好久不见》《小恶魔鲸鱼娘之夜》和《未来寄来一封信》三支 MV 的制作署名。第一支明确注明 ACE-Step 1.5，另外两支注明 ACE-Step。条目已接入对应官方文档，并更新三条累计点赞的观测时间。另核对 ACE Music V1 Flash 的官方文档、代码许可与独立的模型权重条款。 [三支 MV 的点赞快照](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-ace-step-music-credits.json) · [ACE-Step 官方文档](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#ace-step-official-models) · [ACE Music V1 Flash](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#ace-music-v1-flash-official)
 
 复核歌曲目录的 341 条原曲记录，340 条有可核对的原发行或作者封面出处。《Glass and Slow》的 B 站接口仍返回稿件不可见，保留鲸歌署名、原投稿入口和最后一次有效点赞。 [《Glass and Slow》来源核对](../content/research/2026-12-19/glass-and-slow-cover-source-check.json)
@@ -407,6 +409,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 <a id="comics"></a>
 
 ### 📖 漫画与连载
+
+补齐两部精选漫画的正文图件入口。《月咏学园四天王》第 1 辑可打开人物设定及第 1–4 话的 6 张图。《吉田的万圣节》按原文顺序链接 16 幅短篇漫画。保留作者原封面及正文图件 SHA-256，正文图从作者发布站打开。 [《月咏学园》第 1 辑](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#links-lt-tsukuyomi-01) · [《吉田的万圣节》](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-yoshida-halloween-ai-terms)
 
 核对りんくす在 note 发布的《月咏学园四天王》作者合集。按原合集顺序接入 14 篇原帖和封面，其中 11 篇进入漫画目录，另外 3 篇是对话番外、动画提案制作和服装设定。连载第 5 辑和私生活篇已接回 Namazu 角色页。 [从第 1 辑开始](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#links-lt-tsukuyomi-01) · [作者合集核验](../content/research/2026-12-19/links-lt-tsukuyomi-magazine-index.json)
 

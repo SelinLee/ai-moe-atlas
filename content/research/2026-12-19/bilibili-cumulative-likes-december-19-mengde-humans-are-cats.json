@@ -1,0 +1,25 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "contextUrl": "https://www.bilibili.com/zh-Hans",
+  "contextHttpStatus": 200,
+  "capturedAt": "2026-12-19T10:37:42.296Z",
+  "metric": "total-likes",
+  "source": "bilibili-view-api",
+  "field": "data.stat.like",
+  "scope": "selected-catalog-and-candidates",
+  "videos": [
+    {
+      "bvid": "BV1drpn65ErX",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1drpn65ErX",
+      "observedAt": "2026-12-19T10:37:42.294Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "deepseek《人是猫》原版完整版，翻唱版要等一下，大肥鱼很可爱，所以大肥鱼也是猫！",
+      "publisher": "蒙德砍壬",
+      "publisherId": 1931150416,
+      "publicationDate": "2026-10-11",
+      "pubdate": 1791722152,
+      "likes": 2132
+    }
+  ]
+}

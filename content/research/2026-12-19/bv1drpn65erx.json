@@ -1,0 +1,40 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1drpn65ErX/",
+  "bvid": "BV1drpn65ErX",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1drpn65ErX",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-19T10:36:47.965Z",
+  "sourceSha256": "5c19985dfa64c40da6189b3c99d7689c58daad964d315a58fd3d2f5e4f73b6ee",
+  "descriptionSha256": "aadd73b61d76d82b978ad605885f77b6132e5a9f763335bfb225cafe2828a407",
+  "metadata": {
+    "bvid": "BV1drpn65ErX",
+    "title": "deepseek《人是猫》原版完整版，翻唱版要等一下，大肥鱼很可爱，所以大肥鱼也是猫！",
+    "owner": {
+      "name": "蒙德砍壬",
+      "mid": 1931150416
+    },
+    "pubdate": 1791722152,
+    "duration": 133
+  },
+  "credits": {
+    "music": "张卡斯",
+    "vocals": "洛天依",
+    "animation": "蒙德砍壬",
+    "characterDesign": "ZipZipPipe",
+    "musicUrl": "https://www.bilibili.com/video/BV1Bfjq6LEDi/",
+    "laterCover": "https://www.bilibili.com/video/BV1fYpn6SEk9/"
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/5e4c95499a74e44f5b52aaa5b36342953dfcd0db.jpg",
+    "httpStatus": 200,
+    "sha256": "701b4541f41eb6935273b2e0caae67b0f88f723e2b8b2fe9f27b8a3660933a17",
+    "bytes": 87630,
+    "width": 1672,
+    "height": 940,
+    "format": "jpeg",
+    "observedAt": "2026-12-19T10:36:47.965Z"
+  },
+  "scope": "Bilibili official view metadata verifies the animation uploader, original music and character credits, original cover and publication time. The later cover separately credits this animation and its voice reference."
+}

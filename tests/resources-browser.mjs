@@ -231,12 +231,12 @@ try{
   assert.ok(page.url().endsWith(`/${lang}/songs/`));
   await page.locator('[data-song]').first().waitFor({state:'attached'});
   assert.deepEqual(await page.locator('[data-song]').evaluateAll(cards=>cards.map(card=>card.id)),rankedSongs.map(({song})=>song.id));
-  const songCovers=await page.locator('[data-song] .upload-cover-link').evaluateAll(links=>links.map(a=>[a.closest('article').id,a.href]).sort());
+  const songCovers=await page.locator('[data-song-original] ~ .upload-cover-link').evaluateAll(links=>links.map(a=>[a.closest('article').id,a.href]).sort());
   assert.deepEqual(songCovers,songs.filter(song=>uploadCoverTargets.has(song.original.url)).map(song=>[song.id,uploadCoverTargets.get(song.original.url)]).sort());
   const frameLabel={zh:'视频首帧',en:'First video frame',ja:'動画の最初のフレーム'}[lang];
   for(const frame of uploadEvidence.bilibiliFirstFrames){
     for(const song of songs.filter(s=>s.original.url===frame.publication)){
-      assert.equal(await page.locator('#'+song.id+' .upload-cover-link').textContent(),frameLabel+' ↗');
+      assert.equal(await page.locator('#'+song.id+' [data-song-original] ~ .upload-cover-link').textContent(),frameLabel+' ↗');
     }
   }
   const [firstSong]=rankedSongs;
@@ -253,6 +253,14 @@ try{
    assert.deepEqual(await card.locator('[data-song-version]').evaluateAll(links=>links.map(link=>link.href)),
     song.versions.map(version=>registry.records.find(record=>record.id===version.id).url));
   }
+  const songVersionCovers = await page.locator('[data-song-version] + .upload-cover-link').evaluateAll(links =>
+   links.map(link=>[link.closest('article').id,link.previousElementSibling.dataset.songVersion,link.href]));
+  const expectedVersionCovers = rankedSongs.flatMap(({song}) => song.versions.flatMap(version => {
+   const record = registry.records.find(record=>record.id===version.id);
+   const cover = uploadCoverTargets.get(record.url);
+   return cover && record.url !== song.original.url ? [[song.id,version.id,cover]] : [];
+  }));
+  assert.deepEqual(songVersionCovers,expectedVersionCovers);
   const otherSongLanguage=lang==='ja'?'en':'ja';
   await page.locator('.language-switch a').filter({hasText:lang==='ja'?'English':'日本語'}).click();
   await page.waitForURL(`${origin}/${otherSongLanguage}/songs/`);

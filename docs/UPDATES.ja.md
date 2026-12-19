@@ -208,6 +208,8 @@ AnimaVN の DeepSeek、Claude、Gemini、GPT、千問のキャラクターカー
 
 ### 🎵 楽曲
 
+楽曲ページのカバー演奏、リミックス、MV の各行から、確認済みの投稿カバーを直接開けます。蒙德砍壬の「人は猫」フルアニメを収録し、2026年12月19日時点の Bilibili 累計いいね 2,132 件を記録。张卡斯の原曲、星落落_oi のカバーと相互に案内しています。「メズマライザー」の二次創作には、サツキの公式 Bilibili 投稿が案内するニコニコ原版を追加。「Glass and Slow」など再確認した 7 件では公開カバーを取得できませんでした。 [人は猫](https://selinlee.github.io/ai-moe-atlas/ja/songs/#humans-are-cats) · [メズマライザー](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1a84g6seu6) · [いいねの観測](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-mengde-humans-are-cats.json) · [カバーと出典の確認](../content/research/2026-12-19/featured-song-and-comic-cover-recheck.json)
+
 「初次见面，好久不见」「小恶魔鲸鱼娘之夜」「未来寄来一封信」の制作クレジットを再確認しました。最初の作品は ACE-Step 1.5、残る2作は ACE-Step と記載。各項目に対応する公式資料のリンクと累計いいねの最新観測を追加しました。ACE Music V1 Flash は公式資料に基づきコードとモデル重みの条件を記録しました。 [MV 3件のいいね観測](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-ace-step-music-credits.json) · [ACE-Step 公式資料](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#ace-step-official-models) · [ACE Music V1 Flash](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#ace-music-v1-flash-official)
 
 原曲341件のうち、340件で公式リリースまたは作者のカバー出典を確認しました。「Glass and Slow」は Bilibili の照会先で引き続き閲覧不可と表示されます。鲸歌の署名、元投稿、最後に取得できた累計いいね数を保持しています。 [Glass and Slow の出典確認](../content/research/2026-12-19/glass-and-slow-cover-source-check.json)
@@ -407,6 +409,8 @@ Mao绒绒家园 と 狐宫静 の Live2D 原投稿を追加し、神宫凉子 �
 <a id="comics"></a>
 
 ### 📖 漫画と連載
+
+おすすめ漫画 2 本に作者公開の本文画像へのリンクを追加。「月詠学園の四天王たち」第1回は、キャラ紹介と第1〜4話の6枚。「吉田のハロウィン」は、16話の漫画を本文順に掲載元へ案内します。表紙の出典と各画像の SHA-256 を記録しました。 [月詠学園 第1回](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#links-lt-tsukuyomi-01) · [吉田のハロウィン](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-yoshida-halloween-ai-terms)
 
 りんくすの note マガジン『月詠学園の四天王たち』で公開を確認した14記事と、そのカバーを収録。11件はマガジンの順番で漫画一覧に追加。残りは対話の番外編、アニメ化の企画資料、衣装設定です。第5回と私生活篇はナマズの図鑑ページからも読めます。 [第1回から読む](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#links-lt-tsukuyomi-01) · [作者マガジンの確認記録](../content/research/2026-12-19/links-lt-tsukuyomi-magazine-index.json)
 

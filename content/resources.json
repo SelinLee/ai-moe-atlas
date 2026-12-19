@@ -973,9 +973,9 @@
       "url": "https://www.bilibili.com/video/BV1fYpn6SEk9/",
       "publisher": "星落落_oi",
       "summary": {
-        "zh": "同一发布者的扩展版本，单独保留原投稿及点赞记录。",
-        "en": "The same uploader’s extended edition, with its own upload and like snapshot.",
-        "ja": "同じ投稿者による拡張版。投稿・いいねの記録は別に掲載。"
+        "zh": "星落落_oi 的真完整版保留张卡斯原曲出处，注明蒙德砍壬提供动画、ZipZipPipe 的大肥鱼形象和此前的 SSR 音色参考。",
+        "en": "The extended cover links 张卡斯’s original song and credits 蒙德砍壬’s animation, ZipZipPipe’s whale design and the earlier SSR voice reference.",
+        "ja": "拡張カバーは张卡斯の原曲、蒙德砍壬のアニメ、ZipZipPipe のクジラの姿と以前の SSR 音色を出典としている。"
       },
       "addedAt": "2026-11-07",
       "publicationDate": "2026-10-11",
@@ -1002,6 +1002,21 @@
           "role": "creator-playlist",
           "title": "作者合集「大肥鱼完整的一生 · 星落落」",
           "url": "https://space.bilibili.com/30584746/lists/8943838?type=season"
+        },
+        {
+          "role": "credited-original-release",
+          "title": "张卡斯 · 洛天依 · 人是猫",
+          "url": "https://www.bilibili.com/video/BV1Bfjq6LEDi/"
+        },
+        {
+          "role": "credited-animation",
+          "title": "蒙德砍壬 · 人是猫",
+          "url": "https://www.bilibili.com/video/BV1drpn65ErX/"
+        },
+        {
+          "role": "credited-voice-reference",
+          "title": "星落落_oi · SSR 大肥鱼音色",
+          "url": "https://www.bilibili.com/video/BV1PPYM6EEUR/"
         }
       ],
       "verification": {
@@ -103679,9 +103694,9 @@
         "ja": "ChatGPT のヨシダ · ハロウィン AI用語漫画"
       },
       "summary": {
-        "zh": "吉田、Claude 和 Gemini 在万圣节短漫画中演示幻觉等 AI 用语。",
-        "en": "Yoshida, Claude and Gemini illustrate AI terms such as hallucination in Halloween strips.",
-        "ja": "ヨシダ、Claude、Gemini がハロウィン短編でハルシネーションなどの AI 用語を紹介。"
+        "zh": "吉田、Gemini 与 Claude 换上万圣节装束，通过 16 个短篇介绍 AI 术语。每篇都可打开对应的漫画原图。",
+        "en": "Yoshida, Gemini and Claude explain AI terms in 16 costumed Halloween scenes. The source files follow the the order of the 16 scenes.",
+        "ja": "ヨシダ、Gemini、クロードが仮装し、16の短編でAI用語を紹介。16話の漫画原画像へ記事順にリンク。"
       },
       "rights": {
         "zh": "作者原文和图件以原发布入口收录。图鉴的单独转载与再分发条件仍待确认。",
@@ -103709,28 +103724,83 @@
         },
         {
           "role": "creator-original-file",
-          "title": "カワムラ · 1",
+          "title": "カワムラ · 01",
           "url": "https://assets.st-note.com/img/1791812583-R5Gn3LNFVOiJXT8Qe2CtpuBz.jpg"
         },
         {
           "role": "creator-original-file",
-          "title": "カワムラ · 2",
-          "url": "https://assets.st-note.com/img/1791814217-xgpsdDZLEOmaUN7c8HBbCofi.png"
-        },
-        {
-          "role": "creator-original-file",
-          "title": "カワムラ · 3",
+          "title": "カワムラ · 02",
           "url": "https://assets.st-note.com/img/1791812607-KOPJGeSyTcF03g96CBaozr8X.jpg"
         },
         {
           "role": "creator-original-file",
-          "title": "カワムラ · 4",
+          "title": "カワムラ · 03",
           "url": "https://assets.st-note.com/img/1791812657-wTsSu6vmqzIMr120oFGZyWQb.jpg"
         },
         {
           "role": "creator-original-file",
-          "title": "カワムラ · 5",
-          "url": "https://assets.st-note.com/img/1791814247-YMW50cQG3leOodUjHZsS9Tu2.png"
+          "title": "カワムラ · 04",
+          "url": "https://assets.st-note.com/img/1791813097-rWjUFybKVY2lx30o4tAQGzCD.jpg"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "カワムラ · 05",
+          "url": "https://assets.st-note.com/img/1791813121-x5cet2CLk4zw0vRyTBJZMnDr.jpg"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "カワムラ · 06",
+          "url": "https://assets.st-note.com/img/1791813145-u9VeF8GW0zKpaPmjsRDlSrfA.jpg"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "カワムラ · 07",
+          "url": "https://assets.st-note.com/img/1791813162-nSRUZN0YHtiVj7LshDI4fTz1.jpg"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "カワムラ · 08",
+          "url": "https://assets.st-note.com/img/1791813181-4qnHMCSX8imD3fVzd6cI0veZ.jpg"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "カワムラ · 09",
+          "url": "https://assets.st-note.com/img/1791813405-nXApzGwQPdhEkv2Vx4YUeScF.jpg"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "カワムラ · 10",
+          "url": "https://assets.st-note.com/img/1791813424-u85QMBKricxmEqheNC76p4XH.jpg"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "カワムラ · 11",
+          "url": "https://assets.st-note.com/img/1791813447-wj6mu1Hq0bW7OxIBZVEsAyze.jpg"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "カワムラ · 12",
+          "url": "https://assets.st-note.com/img/1791813462-gtmQ5SiWJ9raK4oLYsyBpOIX.jpg"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "カワムラ · 13",
+          "url": "https://assets.st-note.com/img/1791813488-GJKfPrxhTS7EFCvmloc9VqRj.jpg"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "カワムラ · 14",
+          "url": "https://assets.st-note.com/img/1791813504-NBE9O1RuxDo4ymc0zwHpJZth.jpg"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "カワムラ · 15",
+          "url": "https://assets.st-note.com/img/1791813533-Yi5jl2SCqynGpBFIRUwLdbfg.jpg"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "カワムラ · 16",
+          "url": "https://assets.st-note.com/img/1791813554-GYD2QJ8rtWkdv7EsAhj1yuf0.jpg"
         }
       ],
       "usage": "source-only",
@@ -103739,8 +103809,8 @@
       "publicationDate": "2026-10-19",
       "publicationDateBasis": "creator-publication-page",
       "evidence": {
-        "path": "content/research/2026-11-27/kawamura-yoshida-halloween-ai-terms.json",
-        "sha256": "2f2be3dd28b856c0626db24e1cf59bb72acaaae436404745f8e718de00b0f669",
+        "path": "content/research/2026-12-19/kawamura-yoshida-halloween-ai-terms-original-figures.json",
+        "sha256": "0ec377e62678a817f0d6a2f2bfe246395d46f07a5f9a9fd056e0b5d8e6eab1be",
         "kind": "browser-metadata-extract"
       },
       "verification": {
@@ -184571,6 +184641,11 @@
           "role": "credited-original-release",
           "title": "サツキ · メズマライザー",
           "url": "https://www.bilibili.com/video/BV15J4m1A7qy/"
+        },
+        {
+          "role": "alternate-official-release",
+          "title": "サツキ · メズマライザー · ニコニコ",
+          "url": "https://www.nicovideo.jp/watch/sm43708803"
         }
       ],
       "evidence": {
@@ -237826,9 +237901,9 @@
       },
       "sourceTitle": "私立　月詠学園の四天王たち①｜４コマ漫画　学園もの",
       "summary": {
-        "zh": "第 1 至 4 话讲到作业、班委选举、午休抢购和期中考试。",
-        "en": "Strips 1–4 cover homework, a class election, the lunch rush and midterm results.",
-        "ja": "第1〜4話は提出物、学級委員選挙、昼休みの購買と中間テスト。"
+        "zh": "连载第 1 辑包含人物设定和第 1–4 话，每话可直接打开作者发布的四格原图。",
+        "en": "Volume one introduces the cast and episodes 1–4. Each four-panel strip links to its creator-published file.",
+        "ja": "第1巻にはキャラ設定と第1〜4話を掲載。各4コマは作者公開の画像を開ける。"
       },
       "rights": {
         "zh": "公开条目链接作者原帖。独立展示、改编和再分发图件的条件仍待确认。",
@@ -237838,9 +237913,9 @@
       "publicationDate": "2026-04-19",
       "publicationDateBasis": "creator-publication-page",
       "evidence": {
-        "path": "content/research/2026-12-19/links-lt-tsukuyomi-01.json",
-        "kind": "browser-metadata-extract",
-        "sha256": "51a4c446a95e6c752f1f28a71224c7e6554758dc34084e3f4d49639a1fd7cc0a"
+        "path": "content/research/2026-12-19/links-lt-tsukuyomi-01-original-figures.json",
+        "sha256": "f6655f0c65c53b12eff1d128abdd7db3c0486ace34b9b94e5a48059d6ba37c3a",
+        "kind": "browser-metadata-extract"
       },
       "relations": [
         {
@@ -237862,6 +237937,36 @@
           "role": "next-publication",
           "title": "私立　月詠学園の四天王たち②　第５話　第６話｜ヤヌスとペンタクル登場｜４コマ漫画",
           "url": "https://note.com/links_lt/n/necdedb774085"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 人外四天王",
+          "url": "https://assets.st-note.com/img/1776059656-2baQEXv8uCFBhUzRYDkNWwmn.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 第1話",
+          "url": "https://assets.st-note.com/img/1776056116-sK7oAQV5wFRCfOg3xB1vGtuk.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 第2話",
+          "url": "https://assets.st-note.com/img/1776057752-iPuU8VChHxA4YX0zJ3laDOKW.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 第3話",
+          "url": "https://assets.st-note.com/img/1776058959-gVUFapb2YAzfcX1BstNCIko6.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 第4話",
+          "url": "https://assets.st-note.com/img/1776060057-zcbXKpIRda6sVj3g5oFOq4xG.jpg"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 第4話 · 2",
+          "url": "https://assets.st-note.com/img/1776059958-CflcUoz4g6jVsi2F7ueJGhQn.jpg"
         }
       ],
       "addedAt": "2026-12-19",
@@ -239652,6 +239757,76 @@
         "httpStatus": 200,
         "attemptedAt": "2026-12-19T09:54:08.091Z",
         "scope": "The official video endpoint supplies the uploader, post identity, original cover and cumulative like count. Publisher links were checked against the pinned project documentation."
+      }
+    },
+    {
+      "id": "bv1drpn65erx",
+      "bvid": "BV1drpn65ErX",
+      "category": "animation",
+      "subtype": "mv",
+      "url": "https://www.bilibili.com/video/BV1drpn65ErX/",
+      "sourceTitle": "deepseek《人是猫》原版完整版，翻唱版要等一下，大肥鱼很可爱，所以大肥鱼也是猫！",
+      "publisher": "蒙德砍壬",
+      "title": {
+        "zh": "人是猫 · 蒙德砍壬大肥鱼动画",
+        "en": "Humans Are Cats · 蒙德砍壬’s whale animation",
+        "ja": "人は猫 · 蒙德砍壬のクジラアニメ"
+      },
+      "summary": {
+        "zh": "蒙德砍壬先发布采用张卡斯原曲的完整动画，模型来源标注 ZipZipPipe。随后星落落_oi 的大肥鱼翻唱在简介中引用了这支动画。",
+        "en": "蒙德砍壬 published this full animation using 张卡斯’s original song and credited ZipZipPipe for the model. 星落落_oi’s later whale cover credits this animation.",
+        "ja": "蒙德砍壬が张卡斯の原曲を使ったフルアニメを公開し、モデルの出典に ZipZipPipe を記載。星落落_oi の後発カバーはこのアニメを出典としている。"
+      },
+      "rights": {
+        "zh": "图鉴提供发布页、封面和署名出处。画面、模型与音乐依各权利方的使用条件。",
+        "en": "The atlas links the upload, cover and credits. Footage, model and music follow their respective rights holders’ terms.",
+        "ja": "投稿、カバー、クレジットの出典を案内。映像・モデル・音楽は各権利者の条件を参照。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "蒙德砍壬",
+          "url": "https://space.bilibili.com/1931150416"
+        },
+        {
+          "role": "credited-original-release",
+          "title": "张卡斯 · 洛天依 · 人是猫",
+          "url": "https://www.bilibili.com/video/BV1Bfjq6LEDi/"
+        },
+        {
+          "role": "fan-cover",
+          "title": "星落落_oi · 人是猫",
+          "url": "https://www.bilibili.com/video/BV1fYpn6SEk9/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-10-11",
+      "publicationDateBasis": "bilibili-view-api",
+      "publishedAt": "2026-10-11T12:35:52.000Z",
+      "durationSeconds": 133,
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1drpn65erx.json",
+        "sha256": "0aebc0d2c1438e0c202f109238cb057ae0a5f7f5c4c07ad656a5dccffeb281ce",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T10:36:47.965Z",
+        "httpStatus": 200,
+        "scope": "Bilibili official view metadata verifies the animation uploader, original music and character credits, original cover and publication time. The later cover separately credits this animation and its voice reference."
+      },
+      "likes": {
+        "count": 2132,
+        "observedAt": "2026-12-19T10:37:42.294Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1drpn65ErX",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-mengde-humans-are-cats.json",
+          "sha256": "39d9405435e16b327d8468a3a4041d33a1564d9e61227bd97fbb789f2e930b82",
+          "kind": "browser-metadata-extract"
+        }
       }
     }
   ],

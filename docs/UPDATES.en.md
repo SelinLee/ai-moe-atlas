@@ -208,6 +208,8 @@ Compare how different authors write a character’s voice and reactions. Both ZC
 
 ### 🎵 Songs
 
+Song pages link each available verified cover beside its own cover performance, remix or music video. 蒙德砍壬’s full Humans Are Cats animation joins the catalog with 2,132 cumulative Bilibili likes observed on December 19, 2026, alongside 张卡斯’s source song and 星落落_oi’s cover. The Mesmerizer adaptation links the niconico release named in Satsuki’s official Bilibili upload. Seven pending videos, including Glass and Slow, still had no available cover on recheck. [Humans Are Cats](https://selinlee.github.io/ai-moe-atlas/en/songs/#humans-are-cats) · [Mesmerizer](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1a84g6seu6) · [Like snapshot](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-mengde-humans-are-cats.json) · [Cover and source review](../content/research/2026-12-19/featured-song-and-comic-cover-recheck.json)
+
 Rechecked the production credits for Nice to Meet You, Long Time No See, Little Devil Whale Girl’s Night, and A Letter from the Future. The first names ACE-Step 1.5, and the other two name ACE-Step. Each entry now links the corresponding official documentation and has a refreshed cumulative-like timestamp. The official ACE Music V1 Flash documentation records separate terms for repository code and model weights. [Like snapshot for the three MVs](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-ace-step-music-credits.json) · [ACE-Step documentation](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#ace-step-official-models) · [ACE Music V1 Flash](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#ace-music-v1-flash-official)
 
 Checked 341 original song entries. Of these, 340 have a documented release or creator cover source. The Bilibili endpoint still reports Glass and Slow as unavailable, so the entry retains 鲸歌’s credit, the original upload and the last successful like observation. [Glass and Slow source review](../content/research/2026-12-19/glass-and-slow-cover-source-check.json)
@@ -407,6 +409,8 @@ Browse creators’ releases by format and check modeling or rigging credits and 
 <a id="comics"></a>
 
 ### 📖 Comics & serials
+
+Two featured comics now link the creator-published images within each article. Tsukuyomi Academy Vol. 1 has six image links for the character introduction and episodes 1–4. Yoshida’s Halloween links all sixteen strips in reading order. The original covers and image SHA-256 values are recorded, with the article images hosted by the creators’ publishing platform. [Tsukuyomi Academy Vol. 1](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#links-lt-tsukuyomi-01) · [Yoshida’s Halloween](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#kawamura-yoshida-halloween-ai-terms)
 
 Indexed all 14 posts visible in りんくす’s Tsukuyomi Academy magazine on note and checked their original covers. Eleven comics follow the magazine order. The other three posts cover illustrated dialogue, production and costume designs. Volume 5 and Off Campus now link from Namazu’s profile. [Start with volume 1](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#links-lt-tsukuyomi-01) · [Creator magazine verification](../content/research/2026-12-19/links-lt-tsukuyomi-magazine-index.json)
 
