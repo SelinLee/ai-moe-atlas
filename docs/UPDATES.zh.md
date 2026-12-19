@@ -36,6 +36,8 @@ SelinLee 基于社区已有角色形象，用 AI 制作三视图、参考图、�
 
 ### 🎨 角色图鉴
 
+GitHub Copilot 旧吉祥物的角色页增加两张 2023 年设计大会插画的原图入口，均可回到发布者原文。保留两张 2500 × 2500 原图的 SHA-256 与现行退役说明。 [旧吉祥物档案](https://selinlee.github.io/ai-moe-atlas/zh/characters/github-copilot-retired-mascot/)
+
 核对甶丶发布的 20 张 Q 版与头像，覆盖 Nemotron、MAI、MiniCPM、可灵和 ACE Music 五个候选家族。逐张保存固定版、标识位置和 SHA-256，页面继续提供作者原图入口。 [家族覆盖表](https://selinlee.github.io/ai-moe-atlas/zh/models/) · [逐件复核](../content/research/2026-12-19/fuh-five-family-chibi-avatar-brand-recheck.json)
 
 收录 Kiro 官网标注的幽灵吉祥物，核对 117 × 173 PNG 与 Kiro Crew 固定版的 8 张矢量姿势。官方形象和 ZipZipPipe 社区拟人各有出处。吉祥物图件的独立展示与再分发条件待核。 [Kiro 官方幽灵](https://selinlee.github.io/ai-moe-atlas/zh/characters/kiro-official-ghost/) · [来源与图件哈希](../content/research/2026-12-19/kiro-official-ghost-artwork.json)
@@ -476,6 +478,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 
 ### 🎬 动画与视频二创
 
+补录赎罪利亚的《模型娘物语》眼部效果对照和 Jawward 的《窗中之王》Claude 娘音乐短片，保留原投稿封面和 12 月 19 日的累计 253、382 赞。《窗中之王》的原曲出处待核。同日另复查 18 个有缺口的封面，公开接口仍未返回可用的原封面，保留上次有效点赞。 [新作点赞快照](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-model-girls-and-claude-mv.json) · [封面复查](../content/research/2026-12-19/bilibili-december-19-missing-cover-and-scope-review.json)
+
 新增 4 支可动角色制作演示及原投稿封面。12 月 19 日核对的 B 站累计点赞为 Gemini 11、GPT 龙娘 10、鲸耳女仆 7、鲸鲸 4。LangCore 工作台条目已连到 GPT 龙娘和 Gemini 制作演示。 [GPT 龙娘制作](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1obuezcegp) · [官方点赞快照](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-layered-character-demos.json)
 
 补录四支二创及演示，复核 B 站累计点赞与原投稿封面。Claude《眼中的海》观测为 1,326 赞，Claude 娘 FUMO 动画 552 赞，小克桌面主题演示 440 赞，《AI 娘论破》立绘展示 35 赞。 [点赞快照](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-claude-work-and-character-portraits.json) · [完整榜单](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation)
@@ -657,6 +661,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 <a id="desktop-pets"></a>
 
 ### 🐾 桌宠与交互项目
+
+收录 Cursor Desktop Pet 与 Mufid2225 的 OpenCode 像素猫。Cursor 条目的四套主题可打开固定版待机 GIF；OpenCode 条目提供 Elthen 的精灵图发布页和单独的 MIT 插件代码出处。 [Cursor 四主题](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#maizi-ya-cursor-desktop-pet) · [OpenCode 像素猫](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#mufid2225-opencode-cat-companion)
 
 收录 HSJ-BanFan 的鲸耳女仆 WebGL2 工作台，核对 43 层绑定配置、原演示 GIF 及逐件资产说明。项目将源代码列为 AGPL-3.0，图层、绑定配置和演示图另列为 CC BY-NC-ND 4.0。 [鲸耳女仆工作台](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#hsj-banfan-whale-maid-webgl2)
 
@@ -887,6 +893,8 @@ Hermes 桌宠插件、macOS 精灵帧版等新增项目附固定版说明。
 <a id="sources"></a>
 
 ### 📚 作者作品与出处
+
+为 ACE Music V1 Flash 和 ACE-Step 补上固定版本中的官方应用演示和项目示意图。核对 README 声明、原图尺寸、Git blob 和 SHA-256。 [ACE Music V1 Flash](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#ace-music-v1-flash-official) · [ACE-Step](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#ace-step-official-models)
 
 新增甶丶的 Claude 五档立绘对照，保留 ZipZipPipe 原设及衍生绘制署名。新版有 Haiku、Sonnet、Opus、Fable、Mythos 五张立绘和一张对照图。旧版六张文件与改版前 Git 记录一致。目录展示新版对照，角色页可以打开作者固定版。 [五档对照](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-claude-five-forms-comparison) · [原图和归档记录](../content/research/2026-12-19/fuh-claude-five-forms-comparison.json)
 

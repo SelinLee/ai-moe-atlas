@@ -1,0 +1,32 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1M14t68EHK/",
+  "bvid": "BV1M14t68EHK",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1M14t68EHK",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-19T11:27:32.886Z",
+  "sourceSha256": "1fc55e4de18ddae45a7862e488bcf56f0fd03342efa52937fddf82715db78ba0",
+  "descriptionSha256": "977f20ee8d68d426637dd033eec37d5a5266e54cceb5c0e501d8f13088829fe6",
+  "metadata": {
+    "bvid": "BV1M14t68EHK",
+    "title": "赞美Claude娘｜窗中之王 Suno AI",
+    "owner": {
+      "mid": 1339511953,
+      "name": "Jawward"
+    },
+    "pubdate": 1793853715,
+    "duration": 349
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/467ea5d2f979b56656cfc7a778e42198354c6821.jpg",
+    "httpStatus": 200,
+    "sha256": "dc2b19da393be3c476f528653f278f28ffac56c2d46be1ab1fde9644492e6c83",
+    "bytes": 476883,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "observedAt": "2026-12-19T11:27:32.886Z"
+  },
+  "scope": "Official Bilibili publisher metadata, like snapshot and original cover confirmed. The description credits community character designs and does not grant separate image-display rights."
+}

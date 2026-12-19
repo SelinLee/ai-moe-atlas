@@ -1,0 +1,74 @@
+{
+  "url": "https://github.com/Mufid2225/opencode-mascot/blob/fd6ff25aefa1b3e2c90be1284a5441de363b9c8e/README.md",
+  "publisher": "Mufid2225",
+  "method": "isolated-headless-google-chrome",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T11:28:31.680Z",
+  "commit": "fd6ff25aefa1b3e2c90be1284a5441de363b9c8e",
+  "scope": "The pinned repository describes four lifecycle states and requires users to acquire Elthen’s sprite separately. The repository excludes local sprite files. Elthen’s public publication describes the original 32×32 cat animations and its usage conditions.",
+  "documents": [
+    {
+      "path": "README.md",
+      "url": "https://github.com/Mufid2225/opencode-mascot/blob/fd6ff25aefa1b3e2c90be1284a5441de363b9c8e/README.md",
+      "rawUrl": "https://raw.githubusercontent.com/Mufid2225/opencode-mascot/fd6ff25aefa1b3e2c90be1284a5441de363b9c8e/README.md",
+      "commit": "fd6ff25aefa1b3e2c90be1284a5441de363b9c8e",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T11:28:31.680Z",
+      "sha256": "b79ff782a3a34b63ace3b1917c3f49b5bc03e71f7ad67864b5f693ddfe726808",
+      "gitBlobSha": "9760fac2ac3e8c9722e84fbf625850b6e31d1073",
+      "bytes": 2048
+    },
+    {
+      "path": ".gitignore",
+      "url": "https://github.com/Mufid2225/opencode-mascot/blob/fd6ff25aefa1b3e2c90be1284a5441de363b9c8e/.gitignore",
+      "rawUrl": "https://raw.githubusercontent.com/Mufid2225/opencode-mascot/fd6ff25aefa1b3e2c90be1284a5441de363b9c8e/.gitignore",
+      "commit": "fd6ff25aefa1b3e2c90be1284a5441de363b9c8e",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T11:28:31.768Z",
+      "sha256": "bbd57fdded473da0fb9765c8f0ca3f01605e98553afdc0beff10b3d1e0792201",
+      "gitBlobSha": "60c047808fc65f76eaad5bea3191cdd8c9b1d4d8",
+      "bytes": 126
+    },
+    {
+      "path": "LICENSE",
+      "url": "https://github.com/Mufid2225/opencode-mascot/blob/fd6ff25aefa1b3e2c90be1284a5441de363b9c8e/LICENSE",
+      "rawUrl": "https://raw.githubusercontent.com/Mufid2225/opencode-mascot/fd6ff25aefa1b3e2c90be1284a5441de363b9c8e/LICENSE",
+      "commit": "fd6ff25aefa1b3e2c90be1284a5441de363b9c8e",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T11:28:31.809Z",
+      "sha256": "7b783f21f0e324719191a73d740fce277dbf293b9a2673f7241e64b7edae4f99",
+      "gitBlobSha": "272d8881beebd120eab5c3bd03e9750cb05451ea",
+      "bytes": 1066
+    },
+    {
+      "path": "src/tui.tsx",
+      "url": "https://github.com/Mufid2225/opencode-mascot/blob/fd6ff25aefa1b3e2c90be1284a5441de363b9c8e/src/tui.tsx",
+      "rawUrl": "https://raw.githubusercontent.com/Mufid2225/opencode-mascot/fd6ff25aefa1b3e2c90be1284a5441de363b9c8e/src/tui.tsx",
+      "commit": "fd6ff25aefa1b3e2c90be1284a5441de363b9c8e",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T11:28:31.821Z",
+      "sha256": "43c210aa29a09a103ded0abc2d3a6e1e01ad6c1d6e8cd61129a23cb6b2151fe7",
+      "gitBlobSha": "839e5156aad0cba9554386e2633cf02802504f38",
+      "bytes": 6180
+    }
+  ],
+  "artPublication": {
+    "url": "https://elthen.itch.io/2d-pixel-art-cat-sprites",
+    "title": "2D Pixel Art Cat Sprites by Elthen's Pixel Art Shop",
+    "sha256": "3b41bfc34f5d87c24df312f100618caa297707cf429fefa91bbfcf8ce30e4144",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T11:28:45.583Z",
+    "publisher": "Elthen",
+    "frameDimensions": [
+      32,
+      32
+    ]
+  },
+  "assetPlacement": "assets/local/",
+  "states": [
+    "idle",
+    "working",
+    "done",
+    "error"
+  ]
+}

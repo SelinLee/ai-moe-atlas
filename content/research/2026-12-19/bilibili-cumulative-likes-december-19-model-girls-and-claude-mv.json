@@ -1,0 +1,38 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "contextUrl": "https://www.bilibili.com/zh-Hans",
+  "contextHttpStatus": 200,
+  "capturedAt": "2026-12-19T11:28:05.789Z",
+  "metric": "total-likes",
+  "source": "bilibili-view-api",
+  "field": "data.stat.like",
+  "scope": "selected-catalog-and-candidates",
+  "videos": [
+    {
+      "bvid": "BV1STCjz9ELs",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1STCjz9ELs",
+      "observedAt": "2026-12-19T11:28:03.221Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "模型娘物语系列 为了风格一致性基本有zipzippipe设计的 都只用zipzippipe设计的zipzippipe没设计的模型娘我就自己设计一个至于其…",
+      "publisher": "赎罪利亚",
+      "publisherId": 3744974940147600,
+      "pubdate": 1796867245,
+      "publicationDate": "2026-12-10",
+      "likes": 253
+    },
+    {
+      "bvid": "BV1M14t68EHK",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1M14t68EHK",
+      "observedAt": "2026-12-19T11:28:05.787Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "赞美Claude娘｜窗中之王 Suno AI",
+      "publisher": "Jawward",
+      "publisherId": 1339511953,
+      "pubdate": 1793853715,
+      "publicationDate": "2026-11-05",
+      "likes": 382
+    }
+  ]
+}

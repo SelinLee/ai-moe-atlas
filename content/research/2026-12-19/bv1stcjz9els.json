@@ -1,0 +1,32 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1STCjz9ELs/",
+  "bvid": "BV1STCjz9ELs",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1STCjz9ELs",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-19T11:27:29.237Z",
+  "sourceSha256": "64d5b395912db91203024204471fa63dd27a1fef082f0a4a4ec3e8f1321f4ea3",
+  "descriptionSha256": "edf65c39e0b197edd64f17bd83a1771e96d64e857844363ca901642746350721",
+  "metadata": {
+    "bvid": "BV1STCjz9ELs",
+    "title": "模型娘物语系列 为了风格一致性基本有zipzippipe设计的 都只用zipzippipe设计的zipzippipe没设计的模型娘我就自己设计一个至于其…",
+    "owner": {
+      "mid": 3744974940147600,
+      "name": "赎罪利亚"
+    },
+    "pubdate": 1796867245,
+    "duration": 4
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/f45da937925ee1a77243c3b065c6487c1773bab4.jpg",
+    "httpStatus": 200,
+    "sha256": "9297a8501e47474cc6be36075c84ce46caaedbcd8728a61fe7f7960116affd90",
+    "bytes": 1268300,
+    "width": 1862,
+    "height": 748,
+    "format": "jpeg",
+    "observedAt": "2026-12-19T11:27:29.237Z"
+  },
+  "scope": "Official Bilibili publisher metadata, like snapshot and original cover confirmed. The description credits community character designs and does not grant separate image-display rights."
+}

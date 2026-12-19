@@ -86246,6 +86246,16 @@
           "role": "historical-character-publication",
           "title": "GitHub Blog · 2023 Design Conference",
           "url": "https://blog.github.com/engineering/user-experience/exploring-developer-happiness-inclusion-and-productivity-at-githubs-design-conference/#designing-for-joyful-developer-experiences"
+        },
+        {
+          "role": "historical-publisher-illustration",
+          "title": "GitHub Design Conference 2023 · Mona & Copilot",
+          "url": "https://blog.github.com/wp-content/uploads/2023/07/253059544-ee940c1a-e582-42d2-9ce2-03f6277400b5-1.png"
+        },
+        {
+          "role": "historical-publisher-illustration",
+          "title": "GitHub Design Conference 2023 · Hubot, Mona & Copilot",
+          "url": "https://blog.github.com/wp-content/uploads/2023/07/253059568-8b6581da-0f60-49e4-930d-4da6139a332d.png"
         }
       ],
       "usage": "source-only",
@@ -237849,18 +237859,28 @@
           "role": "model-weight-license",
           "title": "ACE Music V1 Flash Community License Agreement",
           "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash/blob/24af681c6be59f85cca8213a898de2e0b854ea04/LICENSE"
+        },
+        {
+          "role": "publisher-original-preview",
+          "title": "ACE Music V1 Flash · Official App Demo",
+          "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/9ceb015365da1b90dbeaab9e64f8e75ca6db1e83/docs/images/app-page.gif"
+        },
+        {
+          "role": "publisher-original-diagram",
+          "title": "ACE Music V1 Flash · Overview",
+          "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/9ceb015365da1b90dbeaab9e64f8e75ca6db1e83/docs/images/overview.png"
         }
       ],
       "verification": {
         "result": "metadata-verified",
         "method": "isolated-headless-google-chrome",
-        "attemptedAt": "2026-12-19T09:15:02.761Z",
+        "attemptedAt": "2026-12-19T11:28:31.839Z",
         "httpStatus": 200,
-        "scope": "Official model README, code license and separately pinned model-weight terms verified."
+        "scope": "The official pinned README declares the exact demo image and accompanying illustration. Both files match their Git blob and retained SHA-256. The catalog provides original links."
       },
       "evidence": {
-        "path": "content/research/2026-12-19/ace-music-v1-flash-official.json",
-        "sha256": "5ed368b210d2c88a6702e2477c57abcabfb28943a88fbf629855fbecfe45d837",
+        "path": "content/research/2026-12-19/ace-music-v1-flash-official-publisher-preview.json",
+        "sha256": "29a47d732cf2591bca46a8dda945bba683cb46cd9250dc6859c0bf6a18497469",
         "kind": "browser-metadata-extract"
       }
     },
@@ -237909,18 +237929,28 @@
           "role": "release-code-license",
           "title": "ACE-Step 1.5 · MIT",
           "url": "https://github.com/ACE-Music/ACE-Step-1.5/blob/2e59c9d00d62c86ddb3d3b779203a20663f001f7/LICENSE"
+        },
+        {
+          "role": "publisher-original-preview",
+          "title": "ACE-Step · Demo Interface",
+          "url": "https://github.com/ACE-Music/ACE-Step/blob/2571b814cadfee592e10db0daa14a629148981e9/assets/demo_interface.png"
+        },
+        {
+          "role": "publisher-original-diagram",
+          "title": "ACE-Step · Application Map",
+          "url": "https://github.com/ACE-Music/ACE-Step/blob/2571b814cadfee592e10db0daa14a629148981e9/assets/application_map.png"
         }
       ],
       "verification": {
         "result": "metadata-verified",
         "method": "isolated-headless-google-chrome",
-        "attemptedAt": "2026-12-19T09:15:14.392Z",
+        "attemptedAt": "2026-12-19T11:28:31.795Z",
         "httpStatus": 200,
-        "scope": "The ACE-Step and ACE-Step 1.5 repositories and LICENSE files were verified at distinct pinned revisions."
+        "scope": "The official pinned README declares the exact demo image and accompanying illustration. Both files match their Git blob and retained SHA-256. The catalog provides original links."
       },
       "evidence": {
-        "path": "content/research/2026-12-19/ace-step-official-model-sources.json",
-        "sha256": "66556b8a6ca751206dcef54647ef7e52e470fdfa836e752bb1814c8c21b4bd00",
+        "path": "content/research/2026-12-19/ace-step-official-models-publisher-preview.json",
+        "sha256": "da32b08c08b30f06c60074c39db3e5790f3fbf4574374facccecaaafb3b9040b",
         "kind": "browser-metadata-extract"
       }
     },
@@ -240693,6 +240723,263 @@
         "evidence": {
           "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-layered-character-demos.json",
           "sha256": "1a84f8c385e2472cc10adaa373f21d75d0bed857cc687ecd825deda59f61b942",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "maizi-ya-cursor-desktop-pet",
+      "category": "interactive",
+      "publisher": "Maizi-ya",
+      "url": "https://github.com/Maizi-ya/cursor-desktop-pet/blob/b8839f0e84eb6d07a5eedae9b93838f2fedd05f2/README.md",
+      "title": {
+        "zh": "Cursor Desktop Pet · 四套动画主题",
+        "en": "Cursor Desktop Pet · Four Animated Themes",
+        "ja": "Cursor Desktop Pet · アニメーション4テーマ"
+      },
+      "sourceTitle": "Cursor Desktop Pet",
+      "summary": {
+        "zh": "桌宠随 Cursor 会话状态播放动画。固定版提供像素机兵、养鸡队长、Heeler 日常和慵懒午后四套主题的原待机图。",
+        "en": "The desktop pet animates in response to Cursor sessions. The pinned release links the original idle GIF for the robot, chicken, heeler and lo-fi themes.",
+        "ja": "Cursor のセッション状態でアニメーションが変わるデスクトップペット。ロボット、ニワトリ、ヒーラー、ローファイの4テーマの待機GIFを案内。"
+      },
+      "rights": {
+        "zh": "仓库附 MIT 许可。各主题图件通过发布者固定版查看，脱离项目使用的条件待核。",
+        "en": "The repository includes MIT terms. The individual theme images link to the pinned publisher files while standalone artwork reuse awaits confirmation.",
+        "ja": "リポジトリには MIT の条件を掲載。テーマ画像は公開元の固定版へ案内し、画像単体の再利用条件は確認待ち。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-06-24",
+      "publicationDateBasis": "visible-page-date",
+      "evidence": {
+        "path": "content/research/2026-12-19/maizi-ya-cursor-desktop-pet-pinned-theme-originals.json",
+        "sha256": "69f06dc4d36575f1ebcc4920fdd9b807b013c6522193bbcc4724161053cc58a1",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T11:28:31.658Z",
+        "httpStatus": 200,
+        "scope": "The pinned publisher roster names four artwork themes. Each original idle GIF was checked against its Git blob and SHA-256. Pixelbot is the generic robot preview for the catalog. Independent illustration reuse terms are unconfirmed."
+      },
+      "relations": [
+        {
+          "role": "publisher-account",
+          "title": "Maizi-ya",
+          "url": "https://github.com/Maizi-ya"
+        },
+        {
+          "role": "published-license",
+          "title": "LICENSE · MIT",
+          "url": "https://github.com/Maizi-ya/cursor-desktop-pet/blob/b8839f0e84eb6d07a5eedae9b93838f2fedd05f2/LICENSE"
+        },
+        {
+          "role": "creator-published-idle-gif",
+          "title": "像素机兵",
+          "url": "https://github.com/Maizi-ya/cursor-desktop-pet/blob/b8839f0e84eb6d07a5eedae9b93838f2fedd05f2/assets/themes/pixelbot/idle.gif"
+        },
+        {
+          "role": "creator-published-idle-gif",
+          "title": "养鸡队长",
+          "url": "https://github.com/Maizi-ya/cursor-desktop-pet/blob/b8839f0e84eb6d07a5eedae9b93838f2fedd05f2/assets/themes/chicken/idle.gif"
+        },
+        {
+          "role": "creator-published-idle-gif",
+          "title": "Heeler 日常",
+          "url": "https://github.com/Maizi-ya/cursor-desktop-pet/blob/b8839f0e84eb6d07a5eedae9b93838f2fedd05f2/assets/themes/heeler/idle.gif"
+        },
+        {
+          "role": "creator-published-idle-gif",
+          "title": "慵懒午后",
+          "url": "https://github.com/Maizi-ya/cursor-desktop-pet/blob/b8839f0e84eb6d07a5eedae9b93838f2fedd05f2/assets/themes/lofi/idle.gif"
+        }
+      ]
+    },
+    {
+      "id": "mufid2225-opencode-cat-companion",
+      "category": "interactive",
+      "publisher": "Mufid2225",
+      "url": "https://github.com/Mufid2225/opencode-mascot/blob/fd6ff25aefa1b3e2c90be1284a5441de363b9c8e/README.md",
+      "sourceTitle": "opencode-mascot",
+      "title": {
+        "zh": "OpenCode Mascot · 像素猫终端伙伴",
+        "en": "OpenCode Mascot · Terminal Pixel Cat",
+        "ja": "OpenCode Mascot · ターミナルのピクセル猫"
+      },
+      "summary": {
+        "zh": "独立插件在 OpenCode 终端侧栏显示像素猫。对应待机、工作、完成与错误四种状态，猫图使用 Elthen 的原发布资源。",
+        "en": "A standalone plugin renders a pixel cat in the OpenCode terminal sidebar for idle, working, done and error states, using Elthen’s published sprite art.",
+        "ja": "OpenCode の端末サイドバーに Elthen のピクセル猫を表示する独立プラグイン。待機、作業、完了、エラーの4状態に対応。"
+      },
+      "rights": {
+        "zh": "插件代码采用 MIT。原精灵图由 Elthen 独立发布，目录提供作者页面。图像素材不会随插件仓库分发。",
+        "en": "The plugin code uses MIT. Elthen publishes the sprite separately and the catalog links the creator’s page. The plugin repository excludes the sprite files.",
+        "ja": "プラグインのコードは MIT。画像は Elthen が別途公開し、図鑑は作者ページへ案内。プラグインのリポジトリには画像を同梱していません。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-12-01",
+      "publicationDateBasis": "visible-page-date",
+      "evidence": {
+        "path": "content/research/2026-12-19/mufid2225-opencode-cat-companion-asset-provenance.json",
+        "sha256": "8e4e874d56fbb120efcc7c2ef13f12815039471fd5859a78d2a376dd4aa4333a",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T11:28:31.680Z",
+        "httpStatus": 200,
+        "scope": "The pinned repository describes four lifecycle states and requires users to acquire Elthen’s sprite separately. The repository excludes local sprite files. Elthen’s public publication describes the original 32×32 cat animations and its usage conditions."
+      },
+      "relations": [
+        {
+          "role": "creator-artwork",
+          "title": "Elthen · 2D Pixel Art Cat Sprites",
+          "url": "https://elthen.itch.io/2d-pixel-art-cat-sprites"
+        },
+        {
+          "role": "code-license",
+          "title": "Mufid2225 · MIT",
+          "url": "https://github.com/Mufid2225/opencode-mascot/blob/fd6ff25aefa1b3e2c90be1284a5441de363b9c8e/LICENSE"
+        },
+        {
+          "role": "local-asset-rule",
+          "title": "Mufid2225 · .gitignore",
+          "url": "https://github.com/Mufid2225/opencode-mascot/blob/fd6ff25aefa1b3e2c90be1284a5441de363b9c8e/.gitignore"
+        }
+      ]
+    },
+    {
+      "id": "bv1stcjz9els",
+      "bvid": "BV1STCjz9ELs",
+      "category": "animation",
+      "subtype": "commentary",
+      "url": "https://www.bilibili.com/video/BV1STCjz9ELs/",
+      "publisher": "赎罪利亚",
+      "sourceTitle": "模型娘物语系列 为了风格一致性基本有zipzippipe设计的 都只用zipzippipe设计的zipzippipe没设计的模型娘我就自己设计一个至于其…",
+      "title": {
+        "zh": "模型娘物语 · 新旧眼部效果对照",
+        "en": "Model Girls · Eye Animation Comparison",
+        "ja": "モデル娘物語 · 旧版と新版の目の比較"
+      },
+      "summary": {
+        "zh": "赎罪利亚的《模型娘物语》系列短片，封面对照两版眼部效果。发布者注明以 ZipZipPipe 设定为主，缺少原设时会另行设计。",
+        "en": "赎罪利亚’s Model Girls short compares two eye treatments on the cover. The uploader credits ZipZipPipe’s designs and says they design characters where needed.",
+        "ja": "赎罪利亚の「モデル娘物語」短編。カバーで目の表現を比較。公開者は ZipZipPipe の既存デザインと自身のデザインを説明しています。"
+      },
+      "rights": {
+        "zh": "提供发布页与原投稿封面入口。角色、画面及音频以各权利方条款为准。",
+        "en": "Links the original upload and cover. Character art, footage and audio follow their respective terms.",
+        "ja": "元投稿と公開元カバーへ案内。画像、映像、音声は各権利者の条件を参照。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "赎罪利亚",
+          "url": "https://space.bilibili.com/3744974940147600"
+        },
+        {
+          "role": "credited-character-design",
+          "title": "ZipZipPipe · AI娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-12-10",
+      "publicationDateBasis": "bilibili-view-api",
+      "publishedAt": "2026-12-10T01:47:25.000Z",
+      "durationSeconds": 4,
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1stcjz9els.json",
+        "sha256": "8f1dd4906bda01a5ca10d64176fd063b3c1137960cfa577c2e78f7b32ad53600",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T11:27:29.237Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili publisher metadata, like snapshot and original cover confirmed. The description credits community character designs and does not grant separate image-display rights."
+      },
+      "likes": {
+        "count": 253,
+        "observedAt": "2026-12-19T11:28:03.221Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1STCjz9ELs",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-model-girls-and-claude-mv.json",
+          "sha256": "9c298394b25a4c131ceddacffef56c38b8e20c7950f11f1f8b330de799529a03",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1m14t68ehk",
+      "bvid": "BV1M14t68EHK",
+      "category": "animation",
+      "subtype": "mv",
+      "url": "https://www.bilibili.com/video/BV1M14t68EHK/",
+      "publisher": "Jawward",
+      "sourceTitle": "赞美Claude娘｜窗中之王 Suno AI",
+      "title": {
+        "zh": "窗中之王 · 赞美 Claude 娘",
+        "en": "Sovereign of the Window · Claude Girl",
+        "ja": "窓の王 · Claude 娘を讃えて"
+      },
+      "summary": {
+        "zh": "Jawward 以 Claude 娘为中心制作的 Suno 音乐短片。简介列出引用的梗、名画和 ZipZipPipe 的角色设计。原曲出处仍待核。",
+        "en": "Jawward’s Suno music video centers on Claude Girl. The description lists referenced memes, paintings and ZipZipPipe’s character designs. The track’s source remains unconfirmed.",
+        "ja": "Jawward による Claude 娘が中心の Suno 楽曲映像。説明欄にミーム、名画、ZipZipPipe のキャラクターを記載。原曲出典は確認待ち。"
+      },
+      "rights": {
+        "zh": "提供发布页与原投稿封面入口。角色、画面及音频以各权利方条款为准。",
+        "en": "Links the original upload and cover. Character art, footage and audio follow their respective terms.",
+        "ja": "元投稿と公開元カバーへ案内。画像、映像、音声は各権利者の条件を参照。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "Jawward",
+          "url": "https://space.bilibili.com/1339511953"
+        },
+        {
+          "role": "credited-character-design",
+          "title": "ZipZipPipe · AI娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-11-05",
+      "publicationDateBasis": "bilibili-view-api",
+      "publishedAt": "2026-11-05T04:41:55.000Z",
+      "durationSeconds": 349,
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1m14t68ehk.json",
+        "sha256": "c729527ae1cc862881e53436154f9255efd9dc228b05f3db79ac9bf0d973d3c9",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T11:27:32.886Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili publisher metadata, like snapshot and original cover confirmed. The description credits community character designs and does not grant separate image-display rights."
+      },
+      "likes": {
+        "count": 382,
+        "observedAt": "2026-12-19T11:28:05.787Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1M14t68EHK",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-model-girls-and-claude-mv.json",
+          "sha256": "9c298394b25a4c131ceddacffef56c38b8e20c7950f11f1f8b330de799529a03",
           "kind": "browser-metadata-extract"
         }
       }

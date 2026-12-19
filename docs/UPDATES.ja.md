@@ -36,6 +36,8 @@ SelinLee がコミュニティのキャラクターを基に、AI で三面図�
 
 ### 🎨 キャラクター図鑑
 
+GitHub Copilot 旧マスコットのページに、2023 年デザインカンファレンスの記事に掲載されたイラスト2点の原画像リンクを追加。2500 × 2500 の画像の SHA-256 と現行の廃止案内を記録しています。 [旧マスコットの資料](https://selinlee.github.io/ai-moe-atlas/ja/characters/github-copilot-retired-mascot/)
+
 Nemotron、MAI、MiniCPM、Kling、ACE Music の候補5種について、ちびキャラとアイコン計20点を確認。固定版の出典、画像に見えるマーク、SHA-256 を記録し、キャラクターのページから作者の原画像へ案内します。 [ファミリー収集状況](https://selinlee.github.io/ai-moe-atlas/ja/models/) · [画像の照合](../content/research/2026-12-19/fuh-five-family-chibi-avatar-brand-recheck.json)
 
 Kiro の公式サイトに掲載されたゴーストを追加。117 × 173 の PNG と Kiro Crew の固定版にあるベクター画像8点を照合しました。公式キャラと ZipZipPipe の非公式擬人化はそれぞれ出典を掲載。個別掲載と再配布の条件は確認待ちです。 [Kiro 公式ゴースト](https://selinlee.github.io/ai-moe-atlas/ja/characters/kiro-official-ghost/) · [出典と画像ハッシュ](../content/research/2026-12-19/kiro-official-ghost-artwork.json)
@@ -476,6 +478,8 @@ Workfine の制作回顧、カワムラ と Ali の AI 4コマなど、作者の
 
 ### 🎬 アニメ・動画二次創作
 
+赎罪利亚の「モデル娘物語」の目の表現比較と、Jawward の Claude 娘を描いた MV を収録。元投稿のカバーと12月19日の累計いいね253件、382件を記録しました。MV の原曲は確認待ちです。別途18件のカバーを再調査し、公開元から画像を取得できなかった作品は前回の確認済みいいねを保持しています。 [新作のいいね観測](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-model-girls-and-claude-mv.json) · [カバー再確認](../content/research/2026-12-19/bilibili-december-19-missing-cover-and-scope-review.json)
+
 可動キャラクターの制作デモ4件と元投稿のカバーを追加。12月19日の Bilibili 累計いいねは Gemini 11件、GPT 竜娘10件、クジラ耳メイド7件、鲸鲸4件。LangCore スタジオの項目から、GPT 竜娘と Gemini の制作デモを開けます。 [GPT 竜娘のデモ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1obuezcegp) · [公式いいねの観測](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-layered-character-demos.json)
 
 ファン作品とデモ4件を収録し、Bilibili 投稿の元カバーと累計いいねを確認。「Claude の目に映る海」は1,326件、Claude 娘の FUMO アニメは552件、小克テーマデモは440件、立ち絵12点の紹介は35件。 [いいねの観測](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-claude-work-and-character-portraits.json) · [全ランキング](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation)
@@ -657,6 +661,8 @@ Claude の短編やインタラクティブ動画、カバーを含む27件を�
 <a id="desktop-pets"></a>
 
 ### 🐾 ペット・インタラクティブ作品
+
+Cursor Desktop Pet と Mufid2225 の OpenCode ピクセル猫を収録。Cursor の4テーマは固定版の待機GIFを、OpenCode は Elthen の原画の公開先と MIT のプラグインコードを案内します。 [Cursor の4テーマ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#maizi-ya-cursor-desktop-pet) · [OpenCode ピクセル猫](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#mufid2225-opencode-cat-companion)
 
 HSJ-BanFan のクジラ耳メイド WebGL2 スタジオを収録し、43レイヤーのリグ、元のデモGIF、素材の条件を照合。ソースコードは AGPL-3.0、レイヤー、リグとデモ画像は CC BY-NC-ND 4.0 と個別に記載されています。 [クジラ耳メイドのスタジオ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#hsj-banfan-whale-maid-webgl2)
 
@@ -887,6 +893,8 @@ Hermes ペットと macOS スプライト版などを固定版の資料ととも
 <a id="sources"></a>
 
 ### 📚 作者の作品と出典
+
+ACE Music V1 Flash と ACE-Step の公式アプリデモ、説明図の固定版リンクを追加。README の掲載箇所、元画像の寸法、Git blob と SHA-256 を照合しました。 [ACE Music V1 Flash](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#ace-music-v1-flash-official) · [ACE-Step](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#ace-step-official-models)
 
 甶丶の Claude 娘5種の比較図を収録。原案は ZipZipPipe、派生イラストは甶丶。新版は Haiku、Sonnet、Opus、Fable、Mythos の立ち絵5点と比較図1点。旧版の6点は更新前の Git 記録と一致。新版の比較図をプレビューし、キャラクターページから作者の固定版に案内します。 [5種の比較](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-claude-five-forms-comparison) · [原画と旧版の照合](../content/research/2026-12-19/fuh-claude-five-forms-comparison.json)
 

@@ -36,6 +36,8 @@ SelinLee used AI to make turnarounds, character sheets, doodle avatars and emote
 
 ### 🎨 Character atlas
 
+The retired Copilot mascot page now links both original illustrations from GitHub’s 2023 Design Conference article. It preserves the SHA-256 of the two 2500 × 2500 files and the link to the current retirement guidance. [Retired mascot archive](https://selinlee.github.io/ai-moe-atlas/en/characters/github-copilot-retired-mascot/)
+
 Reviewed twenty original chibi and avatar files across five candidate families: Nemotron, MAI, MiniCPM, Kling and ACE Music. Each entry preserves the pinned source, visible mark and SHA-256. The character pages link to the artist’s originals. [Family coverage](https://selinlee.github.io/ai-moe-atlas/en/models/) · [File review](../content/research/2026-12-19/fuh-five-family-chibi-avatar-brand-recheck.json)
 
 Added the ghost mascot identified on Kiro’s official site. Verified its 117 × 173 PNG and eight pinned vector poses from Kiro Crew. The official mascot and ZipZipPipe’s fan design have separate source links. Standalone display and redistribution terms for the mascot are still unconfirmed. [Kiro’s ghost mascot](https://selinlee.github.io/ai-moe-atlas/en/characters/kiro-official-ghost/) · [Source and artwork hashes](../content/research/2026-12-19/kiro-official-ghost-artwork.json)
@@ -476,6 +478,8 @@ Six Gemini side stories by 萤火之森QWQ have been verified, including the cre
 
 ### 🎬 Animation & fan videos
 
+Added the Model Girls eye-animation comparison by 赎罪利亚 and Jawward’s Claude Girl music video with their original covers and December 19 counts of 253 and 382 likes. The track behind the latter video remains unconfirmed. Eighteen further cover rechecks still returned unavailable public sources. Their last verified like counts are retained. [New video snapshot](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-model-girls-and-claude-mv.json) · [Cover recheck](../content/research/2026-12-19/bilibili-december-19-missing-cover-and-scope-review.json)
+
 Added four rigging demos with their publisher covers. Bilibili’s December 19 cumulative counts were 11 for Gemini, 10 for GPT Dragon Girl, 7 for Whale Maid and 4 for Jingjing. The LangCore studio entry links the GPT Dragon Girl and Gemini demos. [GPT Dragon Girl demo](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1obuezcegp) · [Official like snapshot](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-layered-character-demos.json)
 
 Added four fan works and demos with original Bilibili covers and cumulative likes. The Sea Through Claude’s Eyes had 1,326 likes, the Claude FUMO animation 552, the Xiaoke desktop demo 440 and the twelve-portrait showcase 35. [Like snapshot](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-claude-work-and-character-portraits.json) · [Full ranking](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation)
@@ -657,6 +661,8 @@ Two serials expanded · [冬冰 · AI Relay Station Apartment (23 episodes)](htt
 <a id="desktop-pets"></a>
 
 ### 🐾 Pets & interactive projects
+
+Added Cursor Desktop Pet and Mufid2225’s OpenCode pixel cat. The Cursor entry links four original idle GIFs at the pinned revision. The OpenCode entry links Elthen’s source sprites and identifies the separately MIT-licensed plugin code. [Cursor themes](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#maizi-ya-cursor-desktop-pet) · [OpenCode pixel cat](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#mufid2225-opencode-cat-companion)
 
 Cataloged HSJ-BanFan’s Whale Maid WebGL2 studio with its 43-layer rig, original demo GIF and asset terms. The project lists source code under AGPL-3.0 and the layers, rig and demo image separately under CC BY-NC-ND 4.0. [Whale Maid studio](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#hsj-banfan-whale-maid-webgl2)
 
@@ -887,6 +893,8 @@ The LFS hashes for all 106 Whale Girl animations in the pinned seven-character p
 <a id="sources"></a>
 
 ### 📚 Creator works & sources
+
+The official ACE Music V1 Flash and ACE-Step entries now link the publisher’s pinned app demonstrations and project diagrams. Verified the README references, source dimensions, Git blobs and SHA-256. [ACE Music V1 Flash](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#ace-music-v1-flash-official) · [ACE-Step](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#ace-step-official-models)
 
 Added 甶丶’s five-variant Claude lineup with ZipZipPipe credited for the original design. The current revision contains five portraits and a lineup for Haiku, Sonnet, Opus, Fable and Mythos. The six archived files match the pre-update Git records. The catalog previews the current lineup and the character page links the pinned source. [Claude lineup](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-claude-five-forms-comparison) · [Originals and archive](../content/research/2026-12-19/fuh-claude-five-forms-comparison.json)
 
