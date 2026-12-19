@@ -1,0 +1,32 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1WumZzuECL/",
+  "bvid": "BV1WumZzuECL",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1WumZzuECL",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-19T12:26:08.688Z",
+  "sourceSha256": "0781ecca05dd5095e02117ec4bb3fe37716eb723a062fca80dad9268969bb38a",
+  "descriptionSha256": "b444f3627bd586c8246eda678d79e50b1683260f215c4e235a674b60bd247364",
+  "metadata": {
+    "bvid": "BV1WumZzuECL",
+    "title": "6.3 Astra + Nano Banana 3神力！我把9位AI娘做成了Live2D（已开源）",
+    "owner": {
+      "mid": 930862,
+      "name": "小军Amya"
+    },
+    "pubdate": 1797519019,
+    "duration": 157
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/55521ca125173b0efac391c2dbf20a49dae4bc59.jpg",
+    "httpStatus": 200,
+    "sha256": "e1d98bfda6ee2e67ccd7cb5262073b4304ef01240b4c91fc53b02ec107b148c5",
+    "bytes": 404878,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "observedAt": "2026-12-19T12:26:08.688Z"
+  },
+  "scope": "The original upload identity, cover, publication time and cumulative likes were verified against Bilibili’s official response."
+}

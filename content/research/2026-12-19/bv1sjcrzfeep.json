@@ -1,0 +1,32 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1SJCRzFEEP/",
+  "bvid": "BV1SJCRzFEEP",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SJCRzFEEP",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-19T12:26:14.494Z",
+  "sourceSha256": "8ff377dac5d5b90b62735ce8dddfbdf603cdcc70fdf1fae89165910049172b57",
+  "descriptionSha256": "dbd2f718ba27953e344e47af4b2f909e6ec41ff99122b5bc95205537b2e258d5",
+  "metadata": {
+    "bvid": "BV1SJCRzFEEP",
+    "title": "【GLM小狐娘】折星星：十九个粉丝的每一句话，本狐都记着",
+    "owner": {
+      "mid": 686898077,
+      "name": "阔耳狐半夜开工"
+    },
+    "pubdate": 1797248479,
+    "duration": 43
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/f656d302801f2947617c8cbc6757010b528953b5.jpg",
+    "httpStatus": 200,
+    "sha256": "9ecfaf6226ab2cf07fd0eacf67a0198981ed24d785cd256f91bfdfea242810e9",
+    "bytes": 137539,
+    "width": 1146,
+    "height": 716,
+    "format": "jpeg",
+    "observedAt": "2026-12-19T12:26:14.494Z"
+  },
+  "scope": "The original upload identity, cover, publication time and cumulative likes were verified against Bilibili’s official response."
+}

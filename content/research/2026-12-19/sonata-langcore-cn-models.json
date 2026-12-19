@@ -1,0 +1,633 @@
+{
+  "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/README.md",
+  "accessedAt": "2026-12-19T12:25:44.889Z",
+  "httpStatus": 200,
+  "method": "isolated-headless-google-chrome",
+  "publisher": "Sonata1015",
+  "commit": "56cfa05797a4a439d534031e1a4fbc7a56d37493",
+  "pinnedDocument": {
+    "path": "README.md",
+    "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/README.md",
+    "rawUrl": "https://raw.githubusercontent.com/Sonata1015/aigirls-live2d-cnmodels/56cfa05797a4a439d534031e1a4fbc7a56d37493/README.md",
+    "commit": "56cfa05797a4a439d534031e1a4fbc7a56d37493",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T12:25:44.889Z",
+    "bytes": 3605,
+    "sha256": "7fc8e179989d71b21f47f70498356a7a0e0c2b3abb45e91d6c84485e246c5ff8",
+    "gitBlobSha": "1b7f3da1f4b865a148ffe2aaca0787b203caafd9",
+    "sourceSha256": "7fc8e179989d71b21f47f70498356a7a0e0c2b3abb45e91d6c84485e246c5ff8",
+    "accessedAt": "2026-12-19T12:25:44.889Z"
+  },
+  "files": [
+    {
+      "path": "LICENSE.md",
+      "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/LICENSE.md",
+      "rawUrl": "https://raw.githubusercontent.com/Sonata1015/aigirls-live2d-cnmodels/56cfa05797a4a439d534031e1a4fbc7a56d37493/LICENSE.md",
+      "commit": "56cfa05797a4a439d534031e1a4fbc7a56d37493",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T12:25:43.861Z",
+      "bytes": 1546,
+      "sha256": "a4290ea77135538e4b928f0942e6c47a3b2a9d0e62e0fd515302aec3d3711850",
+      "gitBlobSha": "696013775a4b82fe94616bbd4cfd88071e466ef8"
+    },
+    {
+      "path": "README.md",
+      "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/README.md",
+      "rawUrl": "https://raw.githubusercontent.com/Sonata1015/aigirls-live2d-cnmodels/56cfa05797a4a439d534031e1a4fbc7a56d37493/README.md",
+      "commit": "56cfa05797a4a439d534031e1a4fbc7a56d37493",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T12:25:44.889Z",
+      "bytes": 3605,
+      "sha256": "7fc8e179989d71b21f47f70498356a7a0e0c2b3abb45e91d6c84485e246c5ff8",
+      "gitBlobSha": "1b7f3da1f4b865a148ffe2aaca0787b203caafd9"
+    },
+    {
+      "path": "preview.png",
+      "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/preview.png",
+      "rawUrl": "https://raw.githubusercontent.com/Sonata1015/aigirls-live2d-cnmodels/56cfa05797a4a439d534031e1a4fbc7a56d37493/preview.png",
+      "commit": "56cfa05797a4a439d534031e1a4fbc7a56d37493",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T12:25:46.210Z",
+      "bytes": 2338152,
+      "sha256": "c6bb38f8050c05d366604559f9a42b38bb2971995c2560a572c273a9432ff048",
+      "gitBlobSha": "38c1973ee4de72c48787d548f11349f5cb54ecc5",
+      "width": 2664,
+      "height": 711,
+      "format": "png"
+    },
+    {
+      "path": "characters/deepseek/LICENSE.md",
+      "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/LICENSE.md",
+      "rawUrl": "https://raw.githubusercontent.com/Sonata1015/aigirls-live2d-cnmodels/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/LICENSE.md",
+      "commit": "56cfa05797a4a439d534031e1a4fbc7a56d37493",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T12:25:46.709Z",
+      "bytes": 1348,
+      "sha256": "98a66a164d9e1c275e2eb3a96c4ad077a263cfbcadaa8a0bc816e7a9f4ad8dbe",
+      "gitBlobSha": "e25f1bf9e39926fca7ee1d41283557474048c33b"
+    },
+    {
+      "path": "characters/glm/LICENSE.md",
+      "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/glm/LICENSE.md",
+      "rawUrl": "https://raw.githubusercontent.com/Sonata1015/aigirls-live2d-cnmodels/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/glm/LICENSE.md",
+      "commit": "56cfa05797a4a439d534031e1a4fbc7a56d37493",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T12:25:46.709Z",
+      "bytes": 1123,
+      "sha256": "8ee60044ab1c00555dcc8455d8098a121ba84d9b698078d571d209a000b723d7",
+      "gitBlobSha": "21f22013829b6e4ede0264071123570ee3d4e47f"
+    },
+    {
+      "path": "characters/deepseek/rig.json",
+      "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/rig.json",
+      "rawUrl": "https://raw.githubusercontent.com/Sonata1015/aigirls-live2d-cnmodels/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/rig.json",
+      "commit": "56cfa05797a4a439d534031e1a4fbc7a56d37493",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T12:25:47.057Z",
+      "bytes": 429303,
+      "sha256": "7c0e644679c2839e8673271f875dcf2375f93ffc9929ab09a81673f2c09348bd",
+      "gitBlobSha": "77660255839bca895704d41e661433399a3c6afd",
+      "rig": {
+        "keys": [
+          "schema",
+          "modelName",
+          "version",
+          "headPivot",
+          "neckPivot",
+          "eyeLCenter",
+          "eyeRCenter",
+          "mouthCenter",
+          "head9Axis",
+          "bust",
+          "faceTurn",
+          "canvasWidth",
+          "canvasHeight",
+          "parts"
+        ],
+        "version": "2.0.0",
+        "layerCount": 0,
+        "layerIds": [],
+        "shapeKeys": []
+      }
+    },
+    {
+      "path": "characters/kimi/rig.json",
+      "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/rig.json",
+      "rawUrl": "https://raw.githubusercontent.com/Sonata1015/aigirls-live2d-cnmodels/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/rig.json",
+      "commit": "56cfa05797a4a439d534031e1a4fbc7a56d37493",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T12:25:47.477Z",
+      "bytes": 453561,
+      "sha256": "5ab7e54a004361241e87c8c6b0fd2aa24e1c3403042d635fb6482d63a6c463ea",
+      "gitBlobSha": "3ede980915d11ef168c64c7eaee64e1cf15d9eef",
+      "rig": {
+        "keys": [
+          "schema",
+          "modelName",
+          "version",
+          "headPivot",
+          "neckPivot",
+          "eyeLCenter",
+          "eyeRCenter",
+          "mouthCenter",
+          "head9Axis",
+          "bust",
+          "faceTurn",
+          "canvasWidth",
+          "canvasHeight",
+          "parts"
+        ],
+        "version": "2.0.0",
+        "layerCount": 0,
+        "layerIds": [],
+        "shapeKeys": []
+      }
+    },
+    {
+      "path": "characters/kimi/LICENSE.md",
+      "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/LICENSE.md",
+      "rawUrl": "https://raw.githubusercontent.com/Sonata1015/aigirls-live2d-cnmodels/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/LICENSE.md",
+      "commit": "56cfa05797a4a439d534031e1a4fbc7a56d37493",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T12:25:47.483Z",
+      "bytes": 1124,
+      "sha256": "a4d9ce169f6e51ce6dd5eb1f4841fe09305483293cd04ff0b07cadc1ed490038",
+      "gitBlobSha": "35eaaa80ff0982d0c50e846df1072bc9335ada33"
+    },
+    {
+      "path": "characters/glm/rig.json",
+      "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/glm/rig.json",
+      "rawUrl": "https://raw.githubusercontent.com/Sonata1015/aigirls-live2d-cnmodels/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/glm/rig.json",
+      "commit": "56cfa05797a4a439d534031e1a4fbc7a56d37493",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T12:25:47.634Z",
+      "bytes": 444952,
+      "sha256": "4a2033c2dc990d469f3e25bf8cc6c5801df9dd792c4b2eb4037591a47fe288c8",
+      "gitBlobSha": "ca8f53a51dd4bc82546bdb8c37d3a49d01e0c35a",
+      "rig": {
+        "keys": [
+          "schema",
+          "modelName",
+          "version",
+          "headPivot",
+          "neckPivot",
+          "eyeLCenter",
+          "eyeRCenter",
+          "mouthCenter",
+          "head9Axis",
+          "bust",
+          "faceTurn",
+          "canvasWidth",
+          "canvasHeight",
+          "parts"
+        ],
+        "version": "2.0.0",
+        "layerCount": 0,
+        "layerIds": [],
+        "shapeKeys": []
+      }
+    },
+    {
+      "path": "characters/minimax/LICENSE.md",
+      "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/minimax/LICENSE.md",
+      "rawUrl": "https://raw.githubusercontent.com/Sonata1015/aigirls-live2d-cnmodels/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/minimax/LICENSE.md",
+      "commit": "56cfa05797a4a439d534031e1a4fbc7a56d37493",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T12:25:48.043Z",
+      "bytes": 1128,
+      "sha256": "a14da0d4dcf63c7ced99d89ed40aeb8e97126a92da5ab1126b9b88fea1322c83",
+      "gitBlobSha": "7969b6b6b734568d71253fa4948eae06467f4d13"
+    },
+    {
+      "path": "characters/qwen/LICENSE.md",
+      "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/qwen/LICENSE.md",
+      "rawUrl": "https://raw.githubusercontent.com/Sonata1015/aigirls-live2d-cnmodels/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/qwen/LICENSE.md",
+      "commit": "56cfa05797a4a439d534031e1a4fbc7a56d37493",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T12:25:48.048Z",
+      "bytes": 1136,
+      "sha256": "330d5b1b5e8b8b5065e8591c01a39d44d4c164b3ef3492bc9fe75a70d9440eae",
+      "gitBlobSha": "9796675f3286c254ad825cff2a8250a61c9aea0f"
+    },
+    {
+      "path": "characters/minimax/rig.json",
+      "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/minimax/rig.json",
+      "rawUrl": "https://raw.githubusercontent.com/Sonata1015/aigirls-live2d-cnmodels/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/minimax/rig.json",
+      "commit": "56cfa05797a4a439d534031e1a4fbc7a56d37493",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T12:25:48.411Z",
+      "bytes": 438727,
+      "sha256": "12e48860ce74e90ccf9b9a3ec4e160bd352c462c5d898a1ef8d354384270fa9b",
+      "gitBlobSha": "dd1cbbc46b36be77659690d13ccd7c0c3639a2d5",
+      "rig": {
+        "keys": [
+          "schema",
+          "modelName",
+          "version",
+          "headPivot",
+          "neckPivot",
+          "eyeLCenter",
+          "eyeRCenter",
+          "mouthCenter",
+          "head9Axis",
+          "bust",
+          "faceTurn",
+          "canvasWidth",
+          "canvasHeight",
+          "parts"
+        ],
+        "version": "2.0.0",
+        "layerCount": 0,
+        "layerIds": [],
+        "shapeKeys": []
+      }
+    },
+    {
+      "path": "characters/qwen/rig.json",
+      "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/qwen/rig.json",
+      "rawUrl": "https://raw.githubusercontent.com/Sonata1015/aigirls-live2d-cnmodels/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/qwen/rig.json",
+      "commit": "56cfa05797a4a439d534031e1a4fbc7a56d37493",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T12:25:48.985Z",
+      "bytes": 437208,
+      "sha256": "e0d742480afbafc1862696c67167ab5f48e350c8af80d78a45f49ff1b907225a",
+      "gitBlobSha": "774971fb206e5cb45d2323a109cbc43e2d47e94e",
+      "rig": {
+        "keys": [
+          "schema",
+          "modelName",
+          "version",
+          "headPivot",
+          "neckPivot",
+          "eyeLCenter",
+          "eyeRCenter",
+          "mouthCenter",
+          "head9Axis",
+          "bust",
+          "faceTurn",
+          "canvasWidth",
+          "canvasHeight",
+          "parts"
+        ],
+        "version": "2.0.0",
+        "layerCount": 0,
+        "layerIds": [],
+        "shapeKeys": []
+      }
+    }
+  ],
+  "rigs": [
+    {
+      "id": "deepseek",
+      "name": "DeepSeek 娘",
+      "version": "2.0.0",
+      "layerCount": 72,
+      "textureCount": 56,
+      "canvas": [
+        1728,
+        2304
+      ],
+      "manifest": {
+        "rawUrl": "https://raw.githubusercontent.com/Sonata1015/aigirls-live2d-cnmodels/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/pack.json",
+        "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/pack.json",
+        "path": "characters/deepseek/pack.json",
+        "commit": "56cfa05797a4a439d534031e1a4fbc7a56d37493",
+        "gitBlobSha": "96d08a2648c801f5fcf417c795e843c721f9792a",
+        "sha256": "df519f0f2693270b8713176c9be555a9da11ccab03c9cd2a73e19ef994bf27e5",
+        "bytes": 3027,
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T12:27:24.418Z"
+      },
+      "sources": [
+        {
+          "path": "characters/deepseek/LICENSE.md",
+          "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/LICENSE.md",
+          "rawUrl": "https://raw.githubusercontent.com/Sonata1015/aigirls-live2d-cnmodels/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/LICENSE.md",
+          "commit": "56cfa05797a4a439d534031e1a4fbc7a56d37493",
+          "httpStatus": 200,
+          "observedAt": "2026-12-19T12:25:46.709Z",
+          "bytes": 1348,
+          "sha256": "98a66a164d9e1c275e2eb3a96c4ad077a263cfbcadaa8a0bc816e7a9f4ad8dbe",
+          "gitBlobSha": "e25f1bf9e39926fca7ee1d41283557474048c33b"
+        },
+        {
+          "path": "characters/deepseek/rig.json",
+          "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/rig.json",
+          "rawUrl": "https://raw.githubusercontent.com/Sonata1015/aigirls-live2d-cnmodels/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/rig.json",
+          "commit": "56cfa05797a4a439d534031e1a4fbc7a56d37493",
+          "httpStatus": 200,
+          "observedAt": "2026-12-19T12:25:47.057Z",
+          "bytes": 429303,
+          "sha256": "7c0e644679c2839e8673271f875dcf2375f93ffc9929ab09a81673f2c09348bd",
+          "gitBlobSha": "77660255839bca895704d41e661433399a3c6afd",
+          "rig": {
+            "keys": [
+              "schema",
+              "modelName",
+              "version",
+              "headPivot",
+              "neckPivot",
+              "eyeLCenter",
+              "eyeRCenter",
+              "mouthCenter",
+              "head9Axis",
+              "bust",
+              "faceTurn",
+              "canvasWidth",
+              "canvasHeight",
+              "parts"
+            ],
+            "version": "2.0.0",
+            "layerCount": 0,
+            "layerIds": [],
+            "shapeKeys": []
+          }
+        }
+      ],
+      "artworkLicense": "CC BY-NC-SA 4.0"
+    },
+    {
+      "id": "glm",
+      "name": "GLM 娘",
+      "version": "2.0.0",
+      "layerCount": 71,
+      "textureCount": 57,
+      "canvas": [
+        1728,
+        2304
+      ],
+      "manifest": {
+        "rawUrl": "https://raw.githubusercontent.com/Sonata1015/aigirls-live2d-cnmodels/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/glm/pack.json",
+        "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/glm/pack.json",
+        "path": "characters/glm/pack.json",
+        "commit": "56cfa05797a4a439d534031e1a4fbc7a56d37493",
+        "gitBlobSha": "0f32d74fa146e42cc2dcd8fe4d3da76171e3c852",
+        "sha256": "8d85ea011d9ec1956ec41a1c1eb784056e18c7d0bccc577e5dfa05226dc815ca",
+        "bytes": 2956,
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T12:27:24.420Z"
+      },
+      "sources": [
+        {
+          "path": "characters/glm/LICENSE.md",
+          "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/glm/LICENSE.md",
+          "rawUrl": "https://raw.githubusercontent.com/Sonata1015/aigirls-live2d-cnmodels/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/glm/LICENSE.md",
+          "commit": "56cfa05797a4a439d534031e1a4fbc7a56d37493",
+          "httpStatus": 200,
+          "observedAt": "2026-12-19T12:25:46.709Z",
+          "bytes": 1123,
+          "sha256": "8ee60044ab1c00555dcc8455d8098a121ba84d9b698078d571d209a000b723d7",
+          "gitBlobSha": "21f22013829b6e4ede0264071123570ee3d4e47f"
+        },
+        {
+          "path": "characters/glm/rig.json",
+          "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/glm/rig.json",
+          "rawUrl": "https://raw.githubusercontent.com/Sonata1015/aigirls-live2d-cnmodels/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/glm/rig.json",
+          "commit": "56cfa05797a4a439d534031e1a4fbc7a56d37493",
+          "httpStatus": 200,
+          "observedAt": "2026-12-19T12:25:47.634Z",
+          "bytes": 444952,
+          "sha256": "4a2033c2dc990d469f3e25bf8cc6c5801df9dd792c4b2eb4037591a47fe288c8",
+          "gitBlobSha": "ca8f53a51dd4bc82546bdb8c37d3a49d01e0c35a",
+          "rig": {
+            "keys": [
+              "schema",
+              "modelName",
+              "version",
+              "headPivot",
+              "neckPivot",
+              "eyeLCenter",
+              "eyeRCenter",
+              "mouthCenter",
+              "head9Axis",
+              "bust",
+              "faceTurn",
+              "canvasWidth",
+              "canvasHeight",
+              "parts"
+            ],
+            "version": "2.0.0",
+            "layerCount": 0,
+            "layerIds": [],
+            "shapeKeys": []
+          }
+        }
+      ],
+      "artworkLicense": "Non-commercial · See LICENSE.md"
+    },
+    {
+      "id": "kimi",
+      "name": "Kimi 娘",
+      "version": "2.0.0",
+      "layerCount": 73,
+      "textureCount": 59,
+      "canvas": [
+        1728,
+        2304
+      ],
+      "manifest": {
+        "rawUrl": "https://raw.githubusercontent.com/Sonata1015/aigirls-live2d-cnmodels/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/pack.json",
+        "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/pack.json",
+        "path": "characters/kimi/pack.json",
+        "commit": "56cfa05797a4a439d534031e1a4fbc7a56d37493",
+        "gitBlobSha": "911a4de8b4f337329f7bffa9dfa929bef161cd1d",
+        "sha256": "3d32e609b1c579e649c707d5b79a70eef360d7670f06267eca8b4ab0d4765431",
+        "bytes": 2992,
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T12:27:24.415Z"
+      },
+      "sources": [
+        {
+          "path": "characters/kimi/rig.json",
+          "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/rig.json",
+          "rawUrl": "https://raw.githubusercontent.com/Sonata1015/aigirls-live2d-cnmodels/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/rig.json",
+          "commit": "56cfa05797a4a439d534031e1a4fbc7a56d37493",
+          "httpStatus": 200,
+          "observedAt": "2026-12-19T12:25:47.477Z",
+          "bytes": 453561,
+          "sha256": "5ab7e54a004361241e87c8c6b0fd2aa24e1c3403042d635fb6482d63a6c463ea",
+          "gitBlobSha": "3ede980915d11ef168c64c7eaee64e1cf15d9eef",
+          "rig": {
+            "keys": [
+              "schema",
+              "modelName",
+              "version",
+              "headPivot",
+              "neckPivot",
+              "eyeLCenter",
+              "eyeRCenter",
+              "mouthCenter",
+              "head9Axis",
+              "bust",
+              "faceTurn",
+              "canvasWidth",
+              "canvasHeight",
+              "parts"
+            ],
+            "version": "2.0.0",
+            "layerCount": 0,
+            "layerIds": [],
+            "shapeKeys": []
+          }
+        },
+        {
+          "path": "characters/kimi/LICENSE.md",
+          "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/LICENSE.md",
+          "rawUrl": "https://raw.githubusercontent.com/Sonata1015/aigirls-live2d-cnmodels/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/LICENSE.md",
+          "commit": "56cfa05797a4a439d534031e1a4fbc7a56d37493",
+          "httpStatus": 200,
+          "observedAt": "2026-12-19T12:25:47.483Z",
+          "bytes": 1124,
+          "sha256": "a4d9ce169f6e51ce6dd5eb1f4841fe09305483293cd04ff0b07cadc1ed490038",
+          "gitBlobSha": "35eaaa80ff0982d0c50e846df1072bc9335ada33"
+        }
+      ],
+      "artworkLicense": "Non-commercial · See LICENSE.md"
+    },
+    {
+      "id": "minimax",
+      "name": "MiniMax 娘",
+      "version": "2.0.0",
+      "layerCount": 72,
+      "textureCount": 57,
+      "canvas": [
+        1728,
+        2304
+      ],
+      "manifest": {
+        "rawUrl": "https://raw.githubusercontent.com/Sonata1015/aigirls-live2d-cnmodels/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/minimax/pack.json",
+        "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/minimax/pack.json",
+        "path": "characters/minimax/pack.json",
+        "commit": "56cfa05797a4a439d534031e1a4fbc7a56d37493",
+        "gitBlobSha": "2fe48fa0dca0c0d6ebf84fcdfa1d743d60945b86",
+        "sha256": "41eb8148db7c4c92e3ce7abf38a36b0edcde0e08f5fb68e78078c5787b00fc3d",
+        "bytes": 3049,
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T12:27:24.411Z"
+      },
+      "sources": [
+        {
+          "path": "characters/minimax/LICENSE.md",
+          "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/minimax/LICENSE.md",
+          "rawUrl": "https://raw.githubusercontent.com/Sonata1015/aigirls-live2d-cnmodels/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/minimax/LICENSE.md",
+          "commit": "56cfa05797a4a439d534031e1a4fbc7a56d37493",
+          "httpStatus": 200,
+          "observedAt": "2026-12-19T12:25:48.043Z",
+          "bytes": 1128,
+          "sha256": "a14da0d4dcf63c7ced99d89ed40aeb8e97126a92da5ab1126b9b88fea1322c83",
+          "gitBlobSha": "7969b6b6b734568d71253fa4948eae06467f4d13"
+        },
+        {
+          "path": "characters/minimax/rig.json",
+          "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/minimax/rig.json",
+          "rawUrl": "https://raw.githubusercontent.com/Sonata1015/aigirls-live2d-cnmodels/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/minimax/rig.json",
+          "commit": "56cfa05797a4a439d534031e1a4fbc7a56d37493",
+          "httpStatus": 200,
+          "observedAt": "2026-12-19T12:25:48.411Z",
+          "bytes": 438727,
+          "sha256": "12e48860ce74e90ccf9b9a3ec4e160bd352c462c5d898a1ef8d354384270fa9b",
+          "gitBlobSha": "dd1cbbc46b36be77659690d13ccd7c0c3639a2d5",
+          "rig": {
+            "keys": [
+              "schema",
+              "modelName",
+              "version",
+              "headPivot",
+              "neckPivot",
+              "eyeLCenter",
+              "eyeRCenter",
+              "mouthCenter",
+              "head9Axis",
+              "bust",
+              "faceTurn",
+              "canvasWidth",
+              "canvasHeight",
+              "parts"
+            ],
+            "version": "2.0.0",
+            "layerCount": 0,
+            "layerIds": [],
+            "shapeKeys": []
+          }
+        }
+      ],
+      "artworkLicense": "Non-commercial · See LICENSE.md"
+    },
+    {
+      "id": "qwen",
+      "name": "Qwen 娘",
+      "version": "2.0.0",
+      "layerCount": 70,
+      "textureCount": 58,
+      "canvas": [
+        1728,
+        2304
+      ],
+      "manifest": {
+        "rawUrl": "https://raw.githubusercontent.com/Sonata1015/aigirls-live2d-cnmodels/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/qwen/pack.json",
+        "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/qwen/pack.json",
+        "path": "characters/qwen/pack.json",
+        "commit": "56cfa05797a4a439d534031e1a4fbc7a56d37493",
+        "gitBlobSha": "b1314df77a045c006afb1f04c6df01c1f321b3ce",
+        "sha256": "2e051b261b713e9096eabb6218673ea4e7eff54654145f0be3511b341b282e18",
+        "bytes": 2944,
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T12:27:24.414Z"
+      },
+      "sources": [
+        {
+          "path": "characters/qwen/LICENSE.md",
+          "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/qwen/LICENSE.md",
+          "rawUrl": "https://raw.githubusercontent.com/Sonata1015/aigirls-live2d-cnmodels/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/qwen/LICENSE.md",
+          "commit": "56cfa05797a4a439d534031e1a4fbc7a56d37493",
+          "httpStatus": 200,
+          "observedAt": "2026-12-19T12:25:48.048Z",
+          "bytes": 1136,
+          "sha256": "330d5b1b5e8b8b5065e8591c01a39d44d4c164b3ef3492bc9fe75a70d9440eae",
+          "gitBlobSha": "9796675f3286c254ad825cff2a8250a61c9aea0f"
+        },
+        {
+          "path": "characters/qwen/rig.json",
+          "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/qwen/rig.json",
+          "rawUrl": "https://raw.githubusercontent.com/Sonata1015/aigirls-live2d-cnmodels/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/qwen/rig.json",
+          "commit": "56cfa05797a4a439d534031e1a4fbc7a56d37493",
+          "httpStatus": 200,
+          "observedAt": "2026-12-19T12:25:48.985Z",
+          "bytes": 437208,
+          "sha256": "e0d742480afbafc1862696c67167ab5f48e350c8af80d78a45f49ff1b907225a",
+          "gitBlobSha": "774971fb206e5cb45d2323a109cbc43e2d47e94e",
+          "rig": {
+            "keys": [
+              "schema",
+              "modelName",
+              "version",
+              "headPivot",
+              "neckPivot",
+              "eyeLCenter",
+              "eyeRCenter",
+              "mouthCenter",
+              "head9Axis",
+              "bust",
+              "faceTurn",
+              "canvasWidth",
+              "canvasHeight",
+              "parts"
+            ],
+            "version": "2.0.0",
+            "layerCount": 0,
+            "layerIds": [],
+            "shapeKeys": []
+          }
+        }
+      ],
+      "artworkLicense": "Non-commercial · See LICENSE.md"
+    }
+  ],
+  "previewDeclaration": "[![DeepSeek、GLM、Kimi、MiniMax、Qwen · 工作台实渲](preview.png)](https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-cnmodels&char=deepseek)",
+  "studioProof": {
+    "path": "content/research/2026-12-19/sonata-langcore-pinned-browser-model-checks.json",
+    "sha256": "8bc81c1374ec739dbdf7e1ca40e7062555b8b021e88616caf268745d5abdabd5",
+    "kind": "browser-metadata-extract"
+  },
+  "scope": "Read the pinned repository preview, each model manifest, the nine-view LangCore rig structure, referenced PNG paths and separate artwork conditions. Group images remain links to their publisher. The DeepSeek avatar alone has its own CC BY-NC-SA review."
+}

@@ -1,0 +1,32 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1ZTmQzLERZ/",
+  "bvid": "BV1ZTmQzLERZ",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ZTmQzLERZ",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-19T12:26:21.991Z",
+  "sourceSha256": "8aca58056bea019280601ff859928f3f0b06783ea39ed8c5da001c8fee434bca",
+  "descriptionSha256": "ef10aa0f49394ba01612d74e15aee4c6437fbbfc1d9bbac6f90352f8a2775120",
+  "metadata": {
+    "bvid": "BV1ZTmQzLERZ",
+    "title": "【AI娘手书】Order Made 如果眼泪也是一项可选功能",
+    "owner": {
+      "mid": 10479090,
+      "name": "Vinisme"
+    },
+    "pubdate": 1797448329,
+    "duration": 724
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/028390d4337a01421319ede8977694bbe190e1c3.jpg",
+    "httpStatus": 200,
+    "sha256": "c89994060447012155dde990daa1c585a089c8b5d2bec6ec05a2fc981fb242da",
+    "bytes": 121687,
+    "width": 1672,
+    "height": 940,
+    "format": "jpeg",
+    "observedAt": "2026-12-19T12:26:21.991Z"
+  },
+  "scope": "The original upload identity, cover, publication time and cumulative likes were verified against Bilibili’s official response."
+}

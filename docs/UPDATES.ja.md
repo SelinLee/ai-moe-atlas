@@ -36,6 +36,8 @@ SelinLee がコミュニティのキャラクターを基に、AI で三面図�
 
 ### 🎨 キャラクター図鑑
 
+Namazu の作者りんくすが、設定記事のキャラクター設定プロンプトの利用を許可していることを確認。利用者による制作物の公開時には記事へのリンクを歓迎している。画像の掲載・再配布条件は確認中。 [Namazu のキャラクターページ](https://selinlee.github.io/ai-moe-atlas/ja/characters/links-lt-namazu-leonis/) · [作者の説明](../content/research/2026-12-19/namazu-prompt-use-and-artwork-scope.json)
+
 甶丶の Mercury と HappyWan のSF版・中サイズ立ち絵を確認。Mercury の市松模様の球形マークと HappyWan の星形マークが残っている。位置を索引に記録し、作者の固定版へ案内。 [ファミリー索引](https://selinlee.github.io/ai-moe-atlas/ja/models/) · [図版の確認](../content/research/2026-12-19/happywan-and-mercury-sci-fi-mark-review.json)
 
 ComfyUI、OpenCode、Kiro の候補を再確認。ComfyUI と OpenCode の公式ブランドページにはロゴ素材、Kiro のライセンスページには IDE と CLI のソフトウェア条件を掲載。非公式の立ち絵3点と公式ゴースト画像の掲載・再配布条件は確認中。 [ファミリー網羅状況](https://selinlee.github.io/ai-moe-atlas/ja/models/) · [確認記録](../content/research/2026-12-19/family-and-interactive-cover-gap-review.json)
@@ -216,6 +218,8 @@ AnimaVN の DeepSeek、Claude、Gemini、GPT、千問のキャラクターカー
 
 ### 🎵 楽曲
 
+「Order Made」に RADWIMPS の日本版原シングルとジャケット、阿格里巴S君の Dark Souls／Bloodborne の元手描き動画を追加。Vinisme の AI 娘版から元動画を参照できる。 [楽曲](https://selinlee.github.io/ai-moe-atlas/ja/songs/#order-made-radwimps) · [原シングルとジャケット](../content/research/2026-12-19/order-made-radwimps-original-single.json)
+
 千霜捏による白竜娘のカバー「風の手紙」を追加。周杰倫の原曲「蒲公英的約定」とアルバム「我很忙」に接続し、アルバムのジャケットと投稿カバーの出典をそれぞれ掲載。 [楽曲とカバー](https://selinlee.github.io/ai-moe-atlas/ja/songs/#dandelion-promise-jay-chou) · [原曲の確認](../content/research/2026-12-19/dandelion-promise-jay-chou-release-cover.json)
 
 楽曲ページのカバー演奏、リミックス、MV の各行から、確認済みの投稿カバーを直接開けます。蒙德砍壬の「人は猫」フルアニメを収録し、2026年12月19日時点の Bilibili 累計いいね 2,132 件を記録。张卡斯の原曲、星落落_oi のカバーと相互に案内しています。「メズマライザー」の二次創作には、サツキの公式 Bilibili 投稿が案内するニコニコ原版を追加。「Glass and Slow」など再確認した 7 件では公開カバーを取得できませんでした。 [人は猫](https://selinlee.github.io/ai-moe-atlas/ja/songs/#humans-are-cats) · [メズマライザー](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1a84g6seu6) · [いいねの観測](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-mengde-humans-are-cats.json) · [カバーと出典の確認](../content/research/2026-12-19/featured-song-and-comic-cover-recheck.json)
@@ -378,6 +382,8 @@ GPT 白竜娘と Claude のチャットスタンプを追加。 [GPT 白竜娘](
 
 ### 🧩 可動モデルとリギング
 
+Sonata1015 の LangCore パック2件、計9体を収録。各リグ、テクスチャ参照、作者の条件を照合。DeepSeek のアイコンを CC BY-NC-SA 4.0 で掲載し、上善无形、ZipZipPipe、Sonata1015 を明記。固定版の実演で GLM、MiniMax、Qwen、GPT の想定テクスチャを全件確認。他の5体は一部の応答が未確認。 [中国モデル5種](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#sonata-langcore-cn-models) · [米国モデル4種](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#sonata-langcore-us-models) · [実演確認](../content/research/2026-12-19/sonata-langcore-pinned-browser-model-checks.json)
+
 鲸鲸パックに作者のカバープレビューとアイコン原本へのリンクを追加。公開中の LangCore Studio で固定版を再確認し、48レイヤーすべてを読み込みました。DeepSeek、Claude、GPT のキャラクターページから、鲸鲸、2.5D デスクトップペット、YSM モデルに案内します。 [鲸鲸パック](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#hidcote-jingjing-langcore-rig) · [公開スタジオの再確認](../content/research/2026-12-19/misakago-langcore-player-and-jingjing-recheck.json)
 
 LangCore の12リグに対応する立ち絵を表示。固定版の原画、図鑑の原本、掲載確認記録の SHA-256 が一致し、作者名付きのプレビューを使用しています。DeepSeek のメモ版にはチェックリストを持つ立ち絵を採用。LangCore の Seedance リグと豆包／Seed の項目は同じ原画を使い、相互にリンクしています。 [LangCore モデル](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs&type=langcore) · [豆包／Seed の原画](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-doubao/)
@@ -483,6 +489,8 @@ Workfine の制作回顧、カワムラ と Ali の AI 4コマなど、作者の
 <a id="animations"></a>
 
 ### 🎬 アニメ・動画二次創作
+
+二次創作・実演9件を追加。12月19日の Bilibili 公式累計いいね数は My-neuro の大肥魚実演4,888、Kimi と Qwen の同居短編919、月見 K の壁紙173、LangCore の9体実演165。全ランキングは2,925件。 [全ランキング](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation) · [いいね取得記録](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-langcore-and-character-fanworks.json)
 
 二次創作動画4件と投稿元のカバーを追加。12月19日に取得した Bilibili の公式累計いいね数は「太陽を呑む竜」10、「ChatGPT の鎧の白竜」503、「大肥魚のご飯」47、「風の手紙」8。全ランキングは2,916件。 [全ランキング](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation) · [いいね取得記録](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-dragon-and-bigfish-fanworks.json)
 
@@ -671,6 +679,8 @@ Claude の短編やインタラクティブ動画、カバーを含む27件を�
 <a id="desktop-pets"></a>
 
 ### 🐾 ペット・インタラクティブ作品
+
+My-neuro の固定版と作者の実演を収録。投稿者は大肥魚モデルの作者を木子恶魔と明記。元カバー、モデルのクレジット、ソフトウェアのライセンスへ案内。 [My-neuro](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#morettt-my-neuro-desktop-companion) · [出典記録](../content/research/2026-12-19/morettt-my-neuro-bigfish-demo-project.json)
 
 OpenCode のピクセル猫の出典プレビューから、Elthen が公開した8フレームのアニメーションを開ける。プラグイン開発者とスプライト作者を個別に掲載。 [OpenCode のピクセル猫](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#mufid2225-opencode-cat-companion) · [作者画像の確認](../content/research/2026-12-19/elthen-cat-sprite-original-preview.json)
 

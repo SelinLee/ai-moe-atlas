@@ -1,0 +1,32 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1Pmx76sEEg/",
+  "bvid": "BV1Pmx76sEEg",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Pmx76sEEg",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-19T12:26:24.563Z",
+  "sourceSha256": "307ba0e34ebfe130e0ba4fa7c000148487f6a0d66dc964c83a087db9fa4b8ed8",
+  "descriptionSha256": "574b1bd960ec4ab51c009e5866693c994c5de32d57d74ddff7b43bedde295d72",
+  "metadata": {
+    "bvid": "BV1Pmx76sEEg",
+    "title": "【开源桌宠】我做出了一个会自由控制身体的大肥鱼！！【B站AI创造公开赛】",
+    "owner": {
+      "mid": 195042558,
+      "name": "自负的魔方"
+    },
+    "pubdate": 1793192447,
+    "duration": 539
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/838ee95bf8e5e2bceb8f8e6cc42c0858965a1e80.jpg",
+    "httpStatus": 200,
+    "sha256": "94103d45219814f358de1b67ee206594009a5b98f6d886ac6fb885ddab402d9e",
+    "bytes": 146917,
+    "width": 1448,
+    "height": 814,
+    "format": "jpeg",
+    "observedAt": "2026-12-19T12:26:24.563Z"
+  },
+  "scope": "The original upload identity, cover, publication time and cumulative likes were verified against Bilibili’s official response."
+}

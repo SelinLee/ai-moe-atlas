@@ -1,0 +1,46 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "source": {
+    "rawUrl": "https://raw.githubusercontent.com/Sonata1015/aigirls-live2d-cnmodels/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/avatar.png",
+    "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/avatar.png",
+    "path": "characters/deepseek/avatar.png",
+    "commit": "56cfa05797a4a439d534031e1a4fbc7a56d37493",
+    "gitBlobSha": "c2febe628fbc555f445548f63ba1bb2a16e19caf",
+    "sha256": "99ee1747a12a3ee623a77c957c4e53312d2bec851ad8eb68529e6e436784731b",
+    "bytes": 255598,
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T12:27:25.519Z",
+    "width": 448,
+    "height": 448,
+    "format": "png",
+    "hasAlpha": true
+  },
+  "packEvidence": {
+    "path": "content/research/2026-12-19/sonata-langcore-cn-models.json",
+    "sha256": "4ca689c7d988c981d628ce550555736dcbc5262b997d9a726266a2dcb13033cf",
+    "kind": "browser-metadata-extract"
+  },
+  "terms": {
+    "path": "characters/deepseek/LICENSE.md",
+    "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/LICENSE.md",
+    "rawUrl": "https://raw.githubusercontent.com/Sonata1015/aigirls-live2d-cnmodels/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/LICENSE.md",
+    "commit": "56cfa05797a4a439d534031e1a4fbc7a56d37493",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T12:25:46.709Z",
+    "bytes": 1348,
+    "sha256": "98a66a164d9e1c275e2eb3a96c4ad077a263cfbcadaa8a0bc816e7a9f4ad8dbe",
+    "gitBlobSha": "e25f1bf9e39926fca7ee1d41283557474048c33b"
+  },
+  "upstreamTerms": {
+    "url": "https://www.bilibili.com/opus/1247156596114456581",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-19T11:44:42.734Z",
+    "sha256": "7813977e32c910a62c2dc7086fa16c326d05aab699290ae77f55fd1a0c2f6015",
+    "title": "ZipZipPipe的动态 - 哔哩哔哩"
+  },
+  "credit": "上善无形 → ZipZipPipe → Sonata1015 · CC BY-NC-SA 4.0",
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "usage": "Noncommercial display of the file declared by the pinned DeepSeek manifest, with the original design and all adaptations credited.",
+  "originalSha256": "99ee1747a12a3ee623a77c957c4e53312d2bec851ad8eb68529e6e436784731b",
+  "previewSha256": "627a5cba9246358fdee63a2d27100caf8a4aa89c9131f8afb91b000fd05eacb7"
+}

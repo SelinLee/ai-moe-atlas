@@ -1,0 +1,32 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV152yPzYEaX/",
+  "bvid": "BV152yPzYEaX",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV152yPzYEaX",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-19T12:26:08.690Z",
+  "sourceSha256": "7008cdbfdd414c17f69ebcc1fb57772e21d4bd9445af13eb9588c3ef6cef33fa",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "metadata": {
+    "bvid": "BV152yPzYEaX",
+    "title": "1张图→64图层！我用Banana3把小米MiMo娘做成了Live2D",
+    "owner": {
+      "mid": 29150778,
+      "name": "EpiscopalChurch"
+    },
+    "pubdate": 1797089216,
+    "duration": 139
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/147bce255f59405b839cfa7bb5410fd4b8782b65.jpg",
+    "httpStatus": 200,
+    "sha256": "6596c6b2c0a498fae136f8afe66180915bf74ec1002ae588b2530b399e823450",
+    "bytes": 201157,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "observedAt": "2026-12-19T12:26:08.690Z"
+  },
+  "scope": "The original upload identity, cover, publication time and cumulative likes were verified against Bilibili’s official response."
+}

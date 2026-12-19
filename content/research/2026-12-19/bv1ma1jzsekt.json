@@ -1,0 +1,32 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1ma1jzsEKT/",
+  "bvid": "BV1ma1jzsEKT",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ma1jzsEKT",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-19T12:26:21.993Z",
+  "sourceSha256": "a6a157d9f1f9e5767238b6961e8b3ec7c1daf6da8ed6d542e8e06b89787e8d82",
+  "descriptionSha256": "0e5766caf4dbfd5fa3ecbcf158791e54b651c9897e27ab16b0ca276e9c6d5afa",
+  "metadata": {
+    "bvid": "BV1ma1jzsEKT",
+    "title": "『AI父愁者』Kimi竟然来千问大小姐家住了，这是暂时还是永久呢？",
+    "owner": {
+      "mid": 3493115463731679,
+      "name": "Gemini极其可爱"
+    },
+    "pubdate": 1795936087,
+    "duration": 200
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/3b5fcb47ca0306f54ba39daa9a6f00f657279485.jpg",
+    "httpStatus": 200,
+    "sha256": "905cccbd2aa346c84570eefa654ab19a5888c97304a0e22915ff84564dfd2d80",
+    "bytes": 851539,
+    "width": 2560,
+    "height": 1439,
+    "format": "jpeg",
+    "observedAt": "2026-12-19T12:26:21.993Z"
+  },
+  "scope": "The original upload identity, cover, publication time and cumulative likes were verified against Bilibili’s official response."
+}

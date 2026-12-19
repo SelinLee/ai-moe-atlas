@@ -36,6 +36,8 @@ SelinLee 基于社区已有角色形象，用 AI 制作三视图、参考图、�
 
 ### 🎨 角色图鉴
 
+补记 Namazu 作者りんくす对角色设定提示词的说明。原文允许使用提示词，并欢迎在发表自己的创作时附上原文链接。图件展示和再分发条件待核。 [Namazu 角色页](https://selinlee.github.io/ai-moe-atlas/zh/characters/links-lt-namazu-leonis/) · [作者声明核验](../content/research/2026-12-19/namazu-prompt-use-and-artwork-scope.json)
+
 复核甶丶的 Mercury 与 HappyWan 科幻版中号立绘。Mercury 的棋盘格球标、HappyWan 的星芒仍在图中。家族页补记图中位置与固定版设定，原图继续从作者处打开。 [家族覆盖](https://selinlee.github.io/ai-moe-atlas/zh/models/) · [图件核验](../content/research/2026-12-19/happywan-and-mercury-sci-fi-mark-review.json)
 
 复核 ComfyUI、OpenCode 和 Kiro 三个家族候选。ComfyUI 与 OpenCode 的官方品牌页提供标志资料，Kiro 的许可页说明 IDE 与 CLI 软件条款。三款社区立绘及 Kiro 官方幽灵的独立展示和再分发条件待核。 [家族覆盖表](https://selinlee.github.io/ai-moe-atlas/zh/models/) · [复核记录](../content/research/2026-12-19/family-and-interactive-cover-gap-review.json)
@@ -216,6 +218,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 
 ### 🎵 歌曲
 
+《Order Made》接到 RADWIMPS 的日本原单曲发行、唱片封面，以及阿格里巴S君的《黑暗之魂／血源诅咒》原手书。Vinisme 的 AI 娘版本列为二创，原手书作出处。 [歌曲](https://selinlee.github.io/ai-moe-atlas/zh/songs/#order-made-radwimps) · [原单曲与封面](../content/research/2026-12-19/order-made-radwimps-original-single.json)
+
 补录千霜捏的白龙娘翻唱《风的来信》，接到周杰伦《蒲公英的约定》的原发行和《我很忙》唱片封面。原曲和翻唱分别提供发行封面与投稿封面的出处。 [歌曲与两个版本](https://selinlee.github.io/ai-moe-atlas/zh/songs/#dandelion-promise-jay-chou) · [原发行核验](../content/research/2026-12-19/dandelion-promise-jay-chou-release-cover.json)
 
 歌曲页的翻唱、混音和 MV 版本现在可直接打开各自已核验的原投稿封面。补录蒙德砍壬的《人是猫》完整动画，附 2026-12-19 的 B 站累计 2,132 赞，并与张卡斯原曲、星落落_oi 翻唱互链。《催眠师》同人条目补录サツキ在 B 站原投稿中注明的 niconico 原版。《Glass and Slow》等七个封面待补视频复查时仍未返回公开封面，保留既有记录。 [《人是猫》](https://selinlee.github.io/ai-moe-atlas/zh/songs/#humans-are-cats) · [《催眠师》](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1a84g6seu6) · [点赞快照](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-mengde-humans-are-cats.json) · [封面与出处核验](../content/research/2026-12-19/featured-song-and-comic-cover-recheck.json)
@@ -378,6 +382,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 
 ### 🧩 可动模型与绑定
 
+收录小军 Amya 的两套 LangCore 模型，共九款。逐款核对绑定数据、图层文件索引和作者许可。DeepSeek 头像经核可按 CC BY-NC-SA 4.0 展示，附上善无形、ZipZipPipe 和 Sonata1015 署名。固定版试玩中，GLM、MiniMax、Qwen、GPT 的预期贴图均成功加载，另五款仍有贴图响应不完整。 [五款中国模型](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#sonata-langcore-cn-models) · [四款美国模型](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#sonata-langcore-us-models) · [试玩记录](../content/research/2026-12-19/sonata-langcore-pinned-browser-model-checks.json)
+
 鲸鲸角色包新增作者封面预览和头像出处。已在当前线上 LangCore 工作台重新打开固定版，48 个图层均正常加载。DeepSeek 鲸鱼娘、Claude 娘和 GPT 龙娘角色页分别接入鲸鲸、2.5D 桌宠和 YSM 模型入口。 [鲸鲸模型](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#hidcote-jingjing-langcore-rig) · [线上试玩复核](../content/research/2026-12-19/misakago-langcore-player-and-jingjing-recheck.json)
 
 12 套 LangCore 绑定已接入对应立绘。逐件核对项目原图、本站存档及可展示审查的 SHA-256，沿用带原作者署名的预览。DeepSeek 清单版使用清单立绘。LangCore 命名为 Seedance 娘的绑定使用豆包／Seed 条目的同一张原图，可从两页互相打开。 [LangCore 模型目录](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs&type=langcore) · [豆包／Seed 原图](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-doubao/)
@@ -483,6 +489,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 <a id="animations"></a>
 
 ### 🎬 动画与视频二创
+
+新增九条二创和演示，保存 12 月 19 日 B 站官方累计点赞与原投稿封面。其中 My-neuro 大肥鱼演示 4,888 赞，Kimi 与千问合住短片 919 赞，月见 K 动态壁纸 173 赞，九款 LangCore 模型演示 165 赞。完整榜单共 2,925 条。 [完整榜单](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation) · [点赞快照](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-langcore-and-character-fanworks.json)
 
 新增四条二创视频与原投稿封面。12 月 19 日的 B 站官方累计点赞为《吞日之龙弥珥》10、《ChatGPT 防御白龙的双面人生》503、《大肥鱼 · 赶紧回家吃白饭》47、《风的来信》8。完整榜单共 2,916 条。 [完整榜单](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation) · [累计点赞快照](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-dragon-and-bigfish-fanworks.json)
 
@@ -671,6 +679,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 <a id="desktop-pets"></a>
 
 ### 🐾 桌宠与交互项目
+
+收录 My-neuro 桌宠工作台的固定版和创作者演示。演示作者注明大肥鱼模型由木子恶魔制作，条目保留原投稿封面、模型署名和代码许可。 [My-neuro](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#morettt-my-neuro-desktop-companion) · [出处核验](../content/research/2026-12-19/morettt-my-neuro-bigfish-demo-project.json)
 
 OpenCode 像素猫条目的出处预览直达 Elthen 公开的 8 帧动画，旁边可打开精灵图作者页。目录分别标注插件开发者与原始图件作者。 [OpenCode 像素猫](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#mufid2225-opencode-cat-companion) · [作者图件核验](../content/research/2026-12-19/elthen-cat-sprite-original-preview.json)
 

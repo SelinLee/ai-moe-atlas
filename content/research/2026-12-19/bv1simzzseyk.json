@@ -1,0 +1,32 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1SimZzSEyK/",
+  "bvid": "BV1SimZzSEyK",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SimZzSEyK",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-19T12:26:18.225Z",
+  "sourceSha256": "a33dbdd5faa9ffe0ea067ac4ce1ca3b9bf7b8625940f64831a41a0b89a72afe5",
+  "descriptionSha256": "3b407ce3704bd4afeb1298c34b14a25623e0bd97dcd50db7dda69264cd8ed4e9",
+  "metadata": {
+    "bvid": "BV1SimZzSEyK",
+    "title": "千问大小姐驾到！含提示词&人物三视图",
+    "owner": {
+      "mid": 8800101,
+      "name": "老鱼游戏工作室"
+    },
+    "pubdate": 1797513345,
+    "duration": 61
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/75272be64eba9683aba07174c6119e0f6654c226.jpg",
+    "httpStatus": 200,
+    "sha256": "108c3025f6d03237db8cee3d27cdc69b2e7bdaacd8b19d65666109d839e9ae4a",
+    "bytes": 248033,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "observedAt": "2026-12-19T12:26:18.225Z"
+  },
+  "scope": "The original upload identity, cover, publication time and cumulative likes were verified against Bilibili’s official response."
+}

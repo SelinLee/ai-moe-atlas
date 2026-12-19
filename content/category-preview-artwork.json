@@ -1586,6 +1586,57 @@
         "kind": "still",
         "process": "Resize the entire original to fit within 640 × 640, then encode lossless WebP."
       }
+    },
+    {
+      "id": "sonata-deepseek-whale-maid-avatar",
+      "target": "sonata-langcore-cn-models",
+      "credit": "上善无形 → ZipZipPipe → Sonata1015 · CC BY-NC-SA 4.0",
+      "usage": "DeepSeek avatar authentic to its published LangCore model, for noncommercial catalog display.",
+      "source": {
+        "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/avatar.png",
+        "rawUrl": "https://raw.githubusercontent.com/Sonata1015/aigirls-live2d-cnmodels/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/avatar.png",
+        "commit": "56cfa05797a4a439d534031e1a4fbc7a56d37493",
+        "path": "characters/deepseek/avatar.png",
+        "gitBlobSha1": "c2febe628fbc555f445548f63ba1bb2a16e19caf",
+        "sourceSha256": "99ee1747a12a3ee623a77c957c4e53312d2bec851ad8eb68529e6e436784731b",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-19T12:27:25.519Z",
+        "bytes": 255598,
+        "width": 448,
+        "height": 448,
+        "format": "png",
+        "hasAlpha": true,
+        "evidence": {
+          "path": "content/research/2026-12-19/sonata-deepseek-whale-maid-avatar-display-review.json",
+          "sha256": "53e2f591b4337a3a243f4cef4bba3458b9419bad822a9147bfd868515ffff49e",
+          "kind": "browser-metadata-extract"
+        }
+      },
+      "terms": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/LICENSE.md",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "original": {
+        "path": "category-previews/sonata-deepseek-whale-maid-avatar/original.png",
+        "sha256": "99ee1747a12a3ee623a77c957c4e53312d2bec851ad8eb68529e6e436784731b"
+      },
+      "notices": [
+        {
+          "path": "category-previews/sonata-deepseek-whale-maid-avatar/NOTICE.md",
+          "sha256": "63a8247aaacc71e9295654805fa92f289ba76e1271b3ee7aaf8aa38be3f4f69c"
+        },
+        {
+          "path": "category-previews/sonata-deepseek-whale-maid-avatar/LICENSE",
+          "sha256": "98a66a164d9e1c275e2eb3a96c4ad077a263cfbcadaa8a0bc816e7a9f4ad8dbe"
+        }
+      ],
+      "preview": {
+        "path": "category-previews/sonata-deepseek-whale-maid-avatar/preview.webp",
+        "sha256": "627a5cba9246358fdee63a2d27100caf8a4aa89c9131f8afb91b000fd05eacb7",
+        "parentSha256": "99ee1747a12a3ee623a77c957c4e53312d2bec851ad8eb68529e6e436784731b",
+        "width": 448,
+        "height": 448,
+        "kind": "still",
+        "process": "Encode the full 448 × 448 PNG as lossless WebP without crop or resize."
+      }
     }
   ],
   "linkedCovers": [

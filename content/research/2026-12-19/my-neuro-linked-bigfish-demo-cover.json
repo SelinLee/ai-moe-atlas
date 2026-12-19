@@ -1,0 +1,31 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "previews": [
+    {
+      "publication": "https://github.com/morettt/my-neuro/blob/c9ec73f814920965554558d2f4f9ab1b59ca7bc3/README.md",
+      "referencedPublication": "https://www.bilibili.com/video/BV1Pmx76sEEg/",
+      "relationRole": "creator-demonstration",
+      "previousEvidence": {
+        "path": "content/research/2026-12-19/morettt-my-neuro-bigfish-demo-project.json",
+        "sha256": "24533e1669267e441b808c07bf6e97babdab1918b0e30f29da3752f382c9a992",
+        "kind": "browser-metadata-extract"
+      },
+      "referencedEvidence": {
+        "path": "content/research/2026-12-19/bv1pmx76seeg.json",
+        "sha256": "371ca6e8a1b4f933752c49e890d769333bd662ec00c9f614cab82acd90b3721d",
+        "kind": "browser-metadata-extract"
+      },
+      "sourceUrl": "https://www.bilibili.com/video/BV1Pmx76sEEg/",
+      "image": {
+        "url": "https://i1.hdslb.com/bfs/archive/838ee95bf8e5e2bceb8f8e6cc42c0858965a1e80.jpg",
+        "sha256": "94103d45219814f358de1b67ee206594009a5b98f6d886ac6fb885ddab402d9e",
+        "width": 1448,
+        "height": 814,
+        "bytes": 146917,
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T12:26:24.563Z"
+      }
+    }
+  ]
+}

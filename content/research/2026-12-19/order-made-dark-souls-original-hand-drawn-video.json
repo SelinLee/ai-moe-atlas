@@ -1,0 +1,36 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1vp411d7Dh/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vp411d7Dh",
+  "bvid": "BV1vp411d7Dh",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-19T12:26:24.545Z",
+  "sourceSha256": "39a82e2402cdd5e0c4f8aa9f747f993e26d6d8dc885654c925e6b4d68ad7a6e2",
+  "descriptionSha256": "6582bd01ddf0e781657063e108f341a75a7dc529c7da1495363d54fb74ebbc36",
+  "metadata": {
+    "bvid": "BV1vp411d7Dh",
+    "title": "【黑暗之魂/血源诅咒 手书】Order Made",
+    "owner": {
+      "mid": 485476,
+      "name": "阿格里巴S君"
+    },
+    "pubdate": 1527163235
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/6c8f723c10fe64a7f0e1db650634cdeb876e780d.jpg",
+    "httpStatus": 200,
+    "sha256": "fcf6ba00dfb8acac2e86c980338539d4121be5e92ebdf7089202eda563cc8147",
+    "bytes": 113227,
+    "width": 1728,
+    "height": 1080,
+    "format": "jpeg",
+    "observedAt": "2026-12-19T12:26:24.545Z"
+  },
+  "musicEvidence": {
+    "path": "content/research/2026-12-19/order-made-radwimps-original-single.json",
+    "sha256": "f0577ee5fa94724b78d5e5bf4910ad0e7d4a4247d3bd0fcca0781b8219822656",
+    "kind": "browser-metadata-extract"
+  },
+  "scope": "The AI adaptation names this earlier Dark Souls and Bloodborne hand-drawn video as its source. The earlier creator credits RADWIMPS. This entry tracks the original outside the AI fan ranking."
+}

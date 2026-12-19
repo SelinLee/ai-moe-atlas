@@ -1,0 +1,2497 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "reviewedAt": "2026-12-19",
+  "results": [
+    {
+      "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493&char=deepseek",
+      "finalUrl": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493&char=deepseek",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T12:28:40.954Z",
+      "documentTitle": "LangCore Live2D Studio · 语核酱",
+      "id": "deepseek",
+      "expectedTextures": 56,
+      "textureResponses": [
+        {
+          "name": "tail_tip.png",
+          "status": 200
+        },
+        {
+          "name": "leg_R.png",
+          "status": 200
+        },
+        {
+          "name": "leg_L.png",
+          "status": 200
+        },
+        {
+          "name": "waist_ribbon.png",
+          "status": 200
+        },
+        {
+          "name": "hair_back_L.png",
+          "status": 200
+        },
+        {
+          "name": "tail_base.png",
+          "status": 200
+        },
+        {
+          "name": "back_hair.png",
+          "status": 200
+        },
+        {
+          "name": "hair_back_R.png",
+          "status": 200
+        },
+        {
+          "name": "apron_front.png",
+          "status": 200
+        },
+        {
+          "name": "skirt_pleated.png",
+          "status": 200
+        },
+        {
+          "name": "arm_L.png",
+          "status": 200
+        },
+        {
+          "name": "arm_R.png",
+          "status": 200
+        },
+        {
+          "name": "body_inner.png",
+          "status": 200
+        },
+        {
+          "name": "neck_shadow.png",
+          "status": 200
+        },
+        {
+          "name": "body_neck_light.png",
+          "status": 200
+        },
+        {
+          "name": "head_fin_R.png",
+          "status": 200
+        },
+        {
+          "name": "head_fin_L.png",
+          "status": 200
+        },
+        {
+          "name": "blush_R.png",
+          "status": 200
+        },
+        {
+          "name": "face_left.png",
+          "status": 200
+        },
+        {
+          "name": "face_sky.png",
+          "status": 200
+        },
+        {
+          "name": "face_right.png",
+          "status": 200
+        },
+        {
+          "name": "blush_L.png",
+          "status": 200
+        },
+        {
+          "name": "nose_tip.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_iris.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_sclera.png",
+          "status": 200
+        },
+        {
+          "name": "face_base.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_highlight_main.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_highlight_sub.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_starry.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_lashes_upper.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_crease.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_closed.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_lashes_lower.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_sclera.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_highlight_main.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_iris.png",
+          "status": 200
+        },
+        {
+          "name": "brow_R.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_highlight_sub.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_starry.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_crease.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_lashes_lower.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_lashes_upper.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_teeth.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_tongue.png",
+          "status": 200
+        },
+        {
+          "name": "brow_L.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_lip_open.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_closed.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_cavity.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_pout.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_closed.png",
+          "status": 200
+        },
+        {
+          "name": "ahoge.png",
+          "status": 200
+        },
+        {
+          "name": "headdress_bow.png",
+          "status": 200
+        },
+        {
+          "name": "maid_headdress.png",
+          "status": 200
+        },
+        {
+          "name": "hair_side_R.png",
+          "status": 200
+        }
+      ],
+      "manifests": {
+        "pack.json": 200,
+        "rig.json": 200
+      },
+      "canvases": [
+        {
+          "width": 320,
+          "height": 200,
+          "rect": {
+            "x": 26,
+            "y": 500.5,
+            "width": 236,
+            "height": 146.75
+          },
+          "area": 34633
+        },
+        {
+          "width": 1120,
+          "height": 870,
+          "rect": {
+            "x": 8.39996337890625,
+            "y": 6.524993896484375,
+            "width": 1103.2001953125,
+            "height": 856.949951171875
+          },
+          "area": 945387.3535058498
+        }
+      ],
+      "frames": [
+        "67726bcdd4ea094999062fa447832b5b5238f25ad8338ec72ced6c8109b84a67",
+        "313e2a8151e4705e761b8be959b0efc206e4ea6ed058ab58413eb08f4c4818fb"
+      ]
+    },
+    {
+      "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493&char=glm",
+      "finalUrl": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493&char=glm",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T12:28:43.296Z",
+      "documentTitle": "LangCore Live2D Studio · GLM 娘",
+      "id": "glm",
+      "expectedTextures": 57,
+      "textureResponses": [
+        {
+          "name": "back_hair.png",
+          "status": 200
+        },
+        {
+          "name": "tail_tip.png",
+          "status": 200
+        },
+        {
+          "name": "tail_base.png",
+          "status": 200
+        },
+        {
+          "name": "hair_back_L.png",
+          "status": 200
+        },
+        {
+          "name": "hair_back_R.png",
+          "status": 200
+        },
+        {
+          "name": "leg_R.png",
+          "status": 200
+        },
+        {
+          "name": "leg_L.png",
+          "status": 200
+        },
+        {
+          "name": "arm_L.png",
+          "status": 200
+        },
+        {
+          "name": "skirt_pleated.png",
+          "status": 200
+        },
+        {
+          "name": "arm_R.png",
+          "status": 200
+        },
+        {
+          "name": "arm_R_cuff.png",
+          "status": 200
+        },
+        {
+          "name": "body_waist_chain.png",
+          "status": 200
+        },
+        {
+          "name": "arm_L_cuff.png",
+          "status": 200
+        },
+        {
+          "name": "neck_shadow.png",
+          "status": 200
+        },
+        {
+          "name": "body_inner.png",
+          "status": 200
+        },
+        {
+          "name": "body_neck_light.png",
+          "status": 200
+        },
+        {
+          "name": "head_fin_R.png",
+          "status": 200
+        },
+        {
+          "name": "head_fin_L.png",
+          "status": 200
+        },
+        {
+          "name": "blush_R.png",
+          "status": 200
+        },
+        {
+          "name": "face_base.png",
+          "status": 200
+        },
+        {
+          "name": "face_right.png",
+          "status": 200
+        },
+        {
+          "name": "face_sky.png",
+          "status": 200
+        },
+        {
+          "name": "face_left.png",
+          "status": 200
+        },
+        {
+          "name": "blush_L.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_iris.png",
+          "status": 200
+        },
+        {
+          "name": "nose_tip.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_sclera.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_highlight_main.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_highlight_sub.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_starry.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_lashes_lower.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_closed.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_iris.png",
+          "status": 200
+        },
+        {
+          "name": "brow_L.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_crease.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_teeth.png",
+          "status": 200
+        },
+        {
+          "name": "hair_side_L.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_crease.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_cavity.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_lashes_lower.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_tongue.png",
+          "status": 200
+        },
+        {
+          "name": "hair_side_R.png",
+          "status": 200
+        },
+        {
+          "name": "headdress_z.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_highlight_sub.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_pout.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_lip_open.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_closed.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_sclera.png",
+          "status": 200
+        },
+        {
+          "name": "bow_head_L_bells.png",
+          "status": 200
+        },
+        {
+          "name": "maid_headdress.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_starry.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_lashes_upper.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_lashes_upper.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_closed.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_highlight_main.png",
+          "status": 200
+        },
+        {
+          "name": "hair_bangs.png",
+          "status": 200
+        },
+        {
+          "name": "brow_R.png",
+          "status": 200
+        }
+      ],
+      "manifests": {
+        "pack.json": 200,
+        "rig.json": 200
+      },
+      "canvases": [
+        {
+          "width": 320,
+          "height": 200,
+          "rect": {
+            "x": 26,
+            "y": 491.5,
+            "width": 236,
+            "height": 146.75
+          },
+          "area": 34633
+        },
+        {
+          "width": 1120,
+          "height": 870,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1120,
+            "height": 870
+          },
+          "area": 974400
+        }
+      ],
+      "frames": []
+    },
+    {
+      "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493&char=minimax",
+      "finalUrl": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493&char=minimax",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T12:29:12.363Z",
+      "documentTitle": "LangCore Live2D Studio · MiniMax 娘",
+      "id": "minimax",
+      "expectedTextures": 57,
+      "textureResponses": [
+        {
+          "name": "leg_R.png",
+          "status": 200
+        },
+        {
+          "name": "jacket_lining.png",
+          "status": 200
+        },
+        {
+          "name": "hair_back_R.png",
+          "status": 200
+        },
+        {
+          "name": "back_hair.png",
+          "status": 200
+        },
+        {
+          "name": "hair_back_L.png",
+          "status": 200
+        },
+        {
+          "name": "leg_L.png",
+          "status": 200
+        },
+        {
+          "name": "arm_R.png",
+          "status": 200
+        },
+        {
+          "name": "skirt_pleated.png",
+          "status": 200
+        },
+        {
+          "name": "jacket_torso.png",
+          "status": 200
+        },
+        {
+          "name": "body_inner.png",
+          "status": 200
+        },
+        {
+          "name": "body_satchel.png",
+          "status": 200
+        },
+        {
+          "name": "body_badge.png",
+          "status": 200
+        },
+        {
+          "name": "neck_shadow.png",
+          "status": 200
+        },
+        {
+          "name": "arm_L_cuff.png",
+          "status": 200
+        },
+        {
+          "name": "arm_L.png",
+          "status": 200
+        },
+        {
+          "name": "arm_R_cuff.png",
+          "status": 200
+        },
+        {
+          "name": "ear_R.png",
+          "status": 200
+        },
+        {
+          "name": "bow_head_R_earring.png",
+          "status": 200
+        },
+        {
+          "name": "bow_head_L_earring.png",
+          "status": 200
+        },
+        {
+          "name": "ear_L.png",
+          "status": 200
+        },
+        {
+          "name": "body_neck_light.png",
+          "status": 200
+        },
+        {
+          "name": "blush_L.png",
+          "status": 200
+        },
+        {
+          "name": "face_base.png",
+          "status": 200
+        },
+        {
+          "name": "blush_R.png",
+          "status": 200
+        },
+        {
+          "name": "nose_tip.png",
+          "status": 200
+        },
+        {
+          "name": "face_left.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_iris.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_sclera.png",
+          "status": 200
+        },
+        {
+          "name": "face_sky.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_highlight_main.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_highlight_sub.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_starry.png",
+          "status": 200
+        },
+        {
+          "name": "face_right.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_lashes_lower.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_sclera.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_lashes_upper.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_crease.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_iris.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_closed.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_highlight_main.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_starry.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_crease.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_highlight_sub.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_lashes_lower.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_closed.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_lashes_upper.png",
+          "status": 200
+        },
+        {
+          "name": "brow_R.png",
+          "status": 200
+        },
+        {
+          "name": "brow_L.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_cavity.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_tongue.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_lip_open.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_closed.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_teeth.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_pout.png",
+          "status": 200
+        },
+        {
+          "name": "headdress_butterfly.png",
+          "status": 200
+        },
+        {
+          "name": "hair_bangs.png",
+          "status": 200
+        },
+        {
+          "name": "maid_headdress.png",
+          "status": 200
+        }
+      ],
+      "manifests": {
+        "pack.json": 200,
+        "rig.json": 200
+      },
+      "canvases": [
+        {
+          "width": 320,
+          "height": 200,
+          "rect": {
+            "x": 26,
+            "y": 491.5,
+            "width": 236,
+            "height": 146.75
+          },
+          "area": 34633
+        },
+        {
+          "width": 300,
+          "height": 150,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1120,
+            "height": 870
+          },
+          "area": 974400
+        }
+      ],
+      "frames": []
+    },
+    {
+      "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493&char=kimi",
+      "finalUrl": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493&char=kimi",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T12:29:12.401Z",
+      "documentTitle": "LangCore Live2D Studio · Kimi 娘",
+      "id": "kimi",
+      "expectedTextures": 59,
+      "textureResponses": [
+        {
+          "name": "hair_back_L.png",
+          "status": 200
+        },
+        {
+          "name": "back_hair.png",
+          "status": 200
+        },
+        {
+          "name": "skirt_panel_R.png",
+          "status": 200
+        },
+        {
+          "name": "hair_back_R.png",
+          "status": 200
+        },
+        {
+          "name": "skirt_panel_L.png",
+          "status": 200
+        },
+        {
+          "name": "leg_L.png",
+          "status": 200
+        },
+        {
+          "name": "leg_R.png",
+          "status": 200
+        },
+        {
+          "name": "skirt_lining.png",
+          "status": 200
+        },
+        {
+          "name": "body_inner.png",
+          "status": 200
+        },
+        {
+          "name": "skirt_pleated.png",
+          "status": 200
+        },
+        {
+          "name": "body_neck_light.png",
+          "status": 200
+        },
+        {
+          "name": "arm_L.png",
+          "status": 200
+        },
+        {
+          "name": "body_cape_R.png",
+          "status": 200
+        },
+        {
+          "name": "arm_R.png",
+          "status": 200
+        },
+        {
+          "name": "body_cape_L.png",
+          "status": 200
+        },
+        {
+          "name": "body_waist_chain.png",
+          "status": 200
+        },
+        {
+          "name": "neck_shadow.png",
+          "status": 200
+        },
+        {
+          "name": "ear_R.png",
+          "status": 200
+        },
+        {
+          "name": "blush_R.png",
+          "status": 200
+        },
+        {
+          "name": "blush_L.png",
+          "status": 200
+        },
+        {
+          "name": "ear_L.png",
+          "status": 200
+        },
+        {
+          "name": "nose_tip.png",
+          "status": 200
+        },
+        {
+          "name": "face_left.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_sclera.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_iris.png",
+          "status": 200
+        },
+        {
+          "name": "face_base.png",
+          "status": 200
+        },
+        {
+          "name": "face_sky.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_highlight_main.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_highlight_sub.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_cavity.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_starry.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_lashes_lower.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_crease.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_closed.png",
+          "status": 200
+        },
+        {
+          "name": "brow_R.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_lashes_upper.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_highlight_main.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_iris.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_sclera.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_starry.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_highlight_sub.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_lashes_upper.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_closed.png",
+          "status": 200
+        },
+        {
+          "name": "brow_L.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_crease.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_lashes_lower.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_tongue.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_teeth.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_lip_open.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_pout.png",
+          "status": 200
+        },
+        {
+          "name": "hair_side_R.png",
+          "status": 200
+        },
+        {
+          "name": "headdress_prism.png",
+          "status": 200
+        },
+        {
+          "name": "maid_headdress.png",
+          "status": 200
+        },
+        {
+          "name": "hair_side_L.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_closed.png",
+          "status": 200
+        },
+        {
+          "name": "face_right.png",
+          "status": 403
+        },
+        {
+          "name": "hair_bangs.png",
+          "status": 200
+        },
+        {
+          "name": "headdress_ribbon.png",
+          "status": 200
+        },
+        {
+          "name": "bow_head_L_note.png",
+          "status": 200
+        }
+      ],
+      "manifests": {
+        "pack.json": 200,
+        "rig.json": 200
+      },
+      "canvases": [
+        {
+          "width": 320,
+          "height": 200,
+          "rect": {
+            "x": 26,
+            "y": 491.5,
+            "width": 236,
+            "height": 146.75
+          },
+          "area": 34633
+        },
+        {
+          "width": 300,
+          "height": 150,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1120,
+            "height": 870
+          },
+          "area": 974400
+        }
+      ],
+      "frames": []
+    },
+    {
+      "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493&char=qwen",
+      "finalUrl": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493&char=qwen",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T12:29:27.302Z",
+      "documentTitle": "LangCore Live2D Studio · Qwen 娘",
+      "id": "qwen",
+      "expectedTextures": 58,
+      "textureResponses": [
+        {
+          "name": "leg_L.png",
+          "status": 200
+        },
+        {
+          "name": "leg_R.png",
+          "status": 200
+        },
+        {
+          "name": "hair_back_R.png",
+          "status": 200
+        },
+        {
+          "name": "back_hair.png",
+          "status": 200
+        },
+        {
+          "name": "hair_back_L.png",
+          "status": 200
+        },
+        {
+          "name": "body_inner.png",
+          "status": 200
+        },
+        {
+          "name": "skirt_ribbon_L.png",
+          "status": 200
+        },
+        {
+          "name": "skirt_pleated.png",
+          "status": 200
+        },
+        {
+          "name": "skirt_ribbon_front.png",
+          "status": 200
+        },
+        {
+          "name": "body_sash.png",
+          "status": 200
+        },
+        {
+          "name": "arm_R.png",
+          "status": 200
+        },
+        {
+          "name": "skirt_ribbon_R.png",
+          "status": 200
+        },
+        {
+          "name": "body_neck_light.png",
+          "status": 200
+        },
+        {
+          "name": "neck_shadow.png",
+          "status": 200
+        },
+        {
+          "name": "ear_R.png",
+          "status": 200
+        },
+        {
+          "name": "bow_head_R_earring.png",
+          "status": 200
+        },
+        {
+          "name": "arm_L.png",
+          "status": 200
+        },
+        {
+          "name": "ear_L.png",
+          "status": 200
+        },
+        {
+          "name": "hair_side_L.png",
+          "status": 200
+        },
+        {
+          "name": "hair_side_R.png",
+          "status": 200
+        },
+        {
+          "name": "bow_head_L_earring.png",
+          "status": 200
+        },
+        {
+          "name": "blush_R.png",
+          "status": 200
+        },
+        {
+          "name": "face_left.png",
+          "status": 200
+        },
+        {
+          "name": "face_sky.png",
+          "status": 200
+        },
+        {
+          "name": "blush_L.png",
+          "status": 200
+        },
+        {
+          "name": "face_right.png",
+          "status": 200
+        },
+        {
+          "name": "face_base.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_iris.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_sclera.png",
+          "status": 200
+        },
+        {
+          "name": "nose_tip.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_highlight_main.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_starry.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_highlight_sub.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_lashes_lower.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_sclera.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_highlight_main.png",
+          "status": 200
+        },
+        {
+          "name": "brow_R.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_closed.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_lashes_upper.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_highlight_sub.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_crease.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_iris.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_lashes_lower.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_lashes_upper.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_crease.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_closed.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_starry.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_tongue.png",
+          "status": 200
+        },
+        {
+          "name": "brow_L.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_closed.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_teeth.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_lip_open.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_pout.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_cavity.png",
+          "status": 200
+        },
+        {
+          "name": "headdress_hat.png",
+          "status": 200
+        },
+        {
+          "name": "bow_head_R_tassel.png",
+          "status": 200
+        },
+        {
+          "name": "body_knot.png",
+          "status": 200
+        },
+        {
+          "name": "hair_bangs.png",
+          "status": 200
+        }
+      ],
+      "manifests": {
+        "pack.json": 200,
+        "rig.json": 200
+      },
+      "canvases": [
+        {
+          "width": 320,
+          "height": 200,
+          "rect": {
+            "x": 26,
+            "y": 491.5,
+            "width": 236,
+            "height": 146.75
+          },
+          "area": 34633
+        },
+        {
+          "width": 1120,
+          "height": 870,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1120,
+            "height": 870
+          },
+          "area": 974400
+        }
+      ],
+      "frames": []
+    },
+    {
+      "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9&char=astra",
+      "finalUrl": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9&char=astra",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T12:29:27.248Z",
+      "documentTitle": "LangCore Live2D Studio · GPT 娘",
+      "id": "astra",
+      "expectedTextures": 64,
+      "textureResponses": [
+        {
+          "name": "body_wing_R.png",
+          "status": 200
+        },
+        {
+          "name": "hair_back_L_flourish.png",
+          "status": 200
+        },
+        {
+          "name": "hair_back_R_flourish.png",
+          "status": 200
+        },
+        {
+          "name": "tail_base.png",
+          "status": 200
+        },
+        {
+          "name": "hair_back_L.png",
+          "status": 200
+        },
+        {
+          "name": "body_wing_L.png",
+          "status": 200
+        },
+        {
+          "name": "back_hair.png",
+          "status": 200
+        },
+        {
+          "name": "leg_L.png",
+          "status": 200
+        },
+        {
+          "name": "hair_back_R.png",
+          "status": 200
+        },
+        {
+          "name": "leg_R.png",
+          "status": 200
+        },
+        {
+          "name": "skirt_lining.png",
+          "status": 200
+        },
+        {
+          "name": "body_inner.png",
+          "status": 200
+        },
+        {
+          "name": "skirt_pleated.png",
+          "status": 200
+        },
+        {
+          "name": "body_neck_light.png",
+          "status": 200
+        },
+        {
+          "name": "hip_pouch_ribbon_L.png",
+          "status": 200
+        },
+        {
+          "name": "body_waist_chain.png",
+          "status": 200
+        },
+        {
+          "name": "skirt_flounce_L.png",
+          "status": 200
+        },
+        {
+          "name": "arm_R.png",
+          "status": 200
+        },
+        {
+          "name": "arm_L.png",
+          "status": 200
+        },
+        {
+          "name": "tail_tip.png",
+          "status": 200
+        },
+        {
+          "name": "neck_shadow.png",
+          "status": 200
+        },
+        {
+          "name": "ear_L.png",
+          "status": 200
+        },
+        {
+          "name": "head_fin_R.png",
+          "status": 200
+        },
+        {
+          "name": "ear_R.png",
+          "status": 200
+        },
+        {
+          "name": "head_fin_L.png",
+          "status": 200
+        },
+        {
+          "name": "blush_L.png",
+          "status": 200
+        },
+        {
+          "name": "blush_R.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_sclera.png",
+          "status": 200
+        },
+        {
+          "name": "nose_tip.png",
+          "status": 200
+        },
+        {
+          "name": "face_sky.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_highlight_sub.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_iris.png",
+          "status": 200
+        },
+        {
+          "name": "face_left.png",
+          "status": 200
+        },
+        {
+          "name": "face_base.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_highlight_main.png",
+          "status": 200
+        },
+        {
+          "name": "face_right.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_starry.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_lashes_upper.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_lashes_lower.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_crease.png",
+          "status": 200
+        },
+        {
+          "name": "brow_R.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_closed.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_sclera.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_iris.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_highlight_main.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_starry.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_lashes_lower.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_lashes_upper.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_highlight_sub.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_crease.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_cavity.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_closed.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_tongue.png",
+          "status": 200
+        },
+        {
+          "name": "brow_L.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_lip_open.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_pout.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_teeth.png",
+          "status": 200
+        },
+        {
+          "name": "ahoge.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_closed.png",
+          "status": 200
+        },
+        {
+          "name": "bow_head_L_tassel.png",
+          "status": 200
+        },
+        {
+          "name": "hair_side_L.png",
+          "status": 200
+        },
+        {
+          "name": "headdress_rosette.png",
+          "status": 200
+        },
+        {
+          "name": "hair_side_R.png",
+          "status": 200
+        },
+        {
+          "name": "hair_bangs.png",
+          "status": 200
+        }
+      ],
+      "manifests": {
+        "pack.json": 200,
+        "rig.json": 200
+      },
+      "canvases": [
+        {
+          "width": 320,
+          "height": 200,
+          "rect": {
+            "x": 26,
+            "y": 491.5,
+            "width": 236,
+            "height": 146.75
+          },
+          "area": 34633
+        },
+        {
+          "width": 1120,
+          "height": 870,
+          "rect": {
+            "x": 6.05462646484375,
+            "y": 4.703125,
+            "width": 1107.890625,
+            "height": 860.59375
+          },
+          "area": 953443.7475585938
+        }
+      ],
+      "frames": [
+        "05ef86c0b307b98299320d0202e6792e03a4e66b5a6c606901b08cd76db57bbf",
+        "dccea2f7477bdee89a83247061421b3f5614828dd6d9751a13feaf60bd482f0c"
+      ]
+    },
+    {
+      "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9&char=claude",
+      "finalUrl": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9&char=claude",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T12:29:45.748Z",
+      "documentTitle": "LangCore Live2D Studio · Claude 娘",
+      "id": "claude",
+      "expectedTextures": 64,
+      "textureResponses": [
+        {
+          "name": "eye_R_highlight_sub.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_highlight_sub.png",
+          "status": 200
+        },
+        {
+          "name": "blush_R.png",
+          "status": 200
+        },
+        {
+          "name": "nose_rise.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_starry.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_closed.png",
+          "status": 200
+        },
+        {
+          "name": "nose_tip.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_crease.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_closed_rise.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_lip_open.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_closed_soft.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_teeth.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_pout.png",
+          "status": 200
+        },
+        {
+          "name": "neck_shadow.png",
+          "status": 200
+        },
+        {
+          "name": "hip_pouch_ribbon_L.png",
+          "status": 200
+        },
+        {
+          "name": "body_waist_chain.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_highlight_main.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_highlight_main.png",
+          "status": 200
+        },
+        {
+          "name": "body_cape_L.png",
+          "status": 200
+        },
+        {
+          "name": "body_cape_R.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_tongue.png",
+          "status": 200
+        },
+        {
+          "name": "bow_head_L_earring.png",
+          "status": 200
+        },
+        {
+          "name": "brow_L.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_crease.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_starry.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_cavity.png",
+          "status": 200
+        },
+        {
+          "name": "brow_R.png",
+          "status": 200
+        },
+        {
+          "name": "nose_soft.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_iris.png",
+          "status": 200
+        },
+        {
+          "name": "leg_R.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_closed.png",
+          "status": 200
+        },
+        {
+          "name": "headdress_ribbon.png",
+          "status": 200
+        },
+        {
+          "name": "headdress_sun.png",
+          "status": 200
+        },
+        {
+          "name": "leg_L.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_closed.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_lashes_lower.png",
+          "status": 200
+        },
+        {
+          "name": "arm_L.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_sclera.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_iris.png",
+          "status": 200
+        },
+        {
+          "name": "bow_head_L_tassel.png",
+          "status": 200
+        },
+        {
+          "name": "hair_side_R.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_lashes_upper.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_lashes_upper.png",
+          "status": 200
+        },
+        {
+          "name": "face_jaw.png",
+          "status": 200
+        },
+        {
+          "name": "hair_back_R.png",
+          "status": 200
+        },
+        {
+          "name": "hair_back_L.png",
+          "status": 200
+        },
+        {
+          "name": "face_leftsky.png",
+          "status": 200
+        },
+        {
+          "name": "face_base.png",
+          "status": 200
+        },
+        {
+          "name": "back_hair.png",
+          "status": 200
+        },
+        {
+          "name": "skirt_pleated.png",
+          "status": 200
+        },
+        {
+          "name": "hair_low_clean.png",
+          "status": 200
+        },
+        {
+          "name": "hair_temple.png",
+          "status": 200
+        },
+        {
+          "name": "face_rise.png",
+          "status": 200
+        },
+        {
+          "name": "face_zenith.png",
+          "status": 200
+        },
+        {
+          "name": "hair_bangs.png",
+          "status": 200
+        },
+        {
+          "name": "body_inner.png",
+          "status": 200
+        },
+        {
+          "name": "ear_R.png",
+          "status": 403
+        },
+        {
+          "name": "eye_R_lashes_lower.png",
+          "status": 403
+        },
+        {
+          "name": "body_neck_rose.png",
+          "status": 403
+        },
+        {
+          "name": "ear_L.png",
+          "status": 403
+        },
+        {
+          "name": "blush_L.png",
+          "status": 403
+        },
+        {
+          "name": "eye_L_sclera.png",
+          "status": 403
+        },
+        {
+          "name": "arm_R.png",
+          "status": 403
+        },
+        {
+          "name": "hair_side_L.png",
+          "status": 403
+        }
+      ],
+      "manifests": {
+        "pack.json": 200,
+        "rig.json": 200
+      },
+      "canvases": [
+        {
+          "width": 320,
+          "height": 200,
+          "rect": {
+            "x": 26,
+            "y": 491.5,
+            "width": 236,
+            "height": 146.75
+          },
+          "area": 34633
+        },
+        {
+          "width": 300,
+          "height": 150,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1120,
+            "height": 870
+          },
+          "area": 974400
+        }
+      ],
+      "frames": []
+    },
+    {
+      "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9&char=gemini",
+      "finalUrl": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9&char=gemini",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T12:29:45.759Z",
+      "documentTitle": "LangCore Live2D Studio · Gemini 娘",
+      "id": "gemini",
+      "expectedTextures": 60,
+      "textureResponses": [
+        {
+          "name": "eye_R_highlight_sub.png",
+          "status": 200
+        },
+        {
+          "name": "neck_shadow.png",
+          "status": 200
+        },
+        {
+          "name": "blush_R.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_crease.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_starry.png",
+          "status": 200
+        },
+        {
+          "name": "nose_tip.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_lip_open.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_highlight_main.png",
+          "status": 200
+        },
+        {
+          "name": "head_fin_L.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_cavity.png",
+          "status": 200
+        },
+        {
+          "name": "headdress_star.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_teeth.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_sclera.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_starry.png",
+          "status": 200
+        },
+        {
+          "name": "hair_back_L_bun.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_lashes_lower.png",
+          "status": 200
+        },
+        {
+          "name": "brow_L.png",
+          "status": 200
+        },
+        {
+          "name": "tail_base.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_closed.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_iris.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_lashes_lower.png",
+          "status": 200
+        },
+        {
+          "name": "brow_R.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_lashes_upper.png",
+          "status": 200
+        },
+        {
+          "name": "hair_back_R_bun.png",
+          "status": 200
+        },
+        {
+          "name": "body_waist_chain.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_iris.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_closed.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_lashes_upper.png",
+          "status": 200
+        },
+        {
+          "name": "blush_L.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_pout.png",
+          "status": 200
+        },
+        {
+          "name": "bow_head_L_earring.png",
+          "status": 200
+        },
+        {
+          "name": "ahoge.png",
+          "status": 200
+        },
+        {
+          "name": "skirt_panel_R.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_tongue.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_crease.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_closed.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_sclera.png",
+          "status": 200
+        },
+        {
+          "name": "hair_bangs.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_highlight_main.png",
+          "status": 200
+        },
+        {
+          "name": "leg_L.png",
+          "status": 200
+        },
+        {
+          "name": "head_fin_R.png",
+          "status": 200
+        },
+        {
+          "name": "tail_tip.png",
+          "status": 200
+        },
+        {
+          "name": "arm_R.png",
+          "status": 200
+        },
+        {
+          "name": "skirt_panel_L.png",
+          "status": 200
+        },
+        {
+          "name": "skirt_panel_R_front.png",
+          "status": 200
+        },
+        {
+          "name": "arm_L.png",
+          "status": 200
+        },
+        {
+          "name": "leg_R.png",
+          "status": 200
+        },
+        {
+          "name": "skirt_pleated.png",
+          "status": 200
+        },
+        {
+          "name": "hair_side_R.png",
+          "status": 200
+        },
+        {
+          "name": "body_neck_light.png",
+          "status": 200
+        },
+        {
+          "name": "face_left.png",
+          "status": 200
+        },
+        {
+          "name": "face_base.png",
+          "status": 200
+        },
+        {
+          "name": "face_sky.png",
+          "status": 200
+        },
+        {
+          "name": "hair_back_R.png",
+          "status": 200
+        },
+        {
+          "name": "hair_side_L.png",
+          "status": 200
+        },
+        {
+          "name": "face_right.png",
+          "status": 200
+        },
+        {
+          "name": "body_inner.png",
+          "status": 200
+        },
+        {
+          "name": "back_hair.png",
+          "status": 200
+        },
+        {
+          "name": "hair_back_L.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_highlight_sub.png",
+          "status": 403
+        }
+      ],
+      "manifests": {
+        "pack.json": 200,
+        "rig.json": 200
+      },
+      "canvases": [
+        {
+          "width": 320,
+          "height": 200,
+          "rect": {
+            "x": 26,
+            "y": 491.5,
+            "width": 236,
+            "height": 146.75
+          },
+          "area": 34633
+        },
+        {
+          "width": 300,
+          "height": 150,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1120,
+            "height": 870
+          },
+          "area": 974400
+        }
+      ],
+      "frames": []
+    },
+    {
+      "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9&char=grok",
+      "finalUrl": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9&char=grok",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T12:30:00.815Z",
+      "documentTitle": "LangCore Live2D Studio · Grok 娘",
+      "id": "grok",
+      "expectedTextures": 58,
+      "textureResponses": [
+        {
+          "name": "body_collar_back.png",
+          "status": 200
+        },
+        {
+          "name": "twintail_L.png",
+          "status": 200
+        },
+        {
+          "name": "twintail_R.png",
+          "status": 200
+        },
+        {
+          "name": "back_hair.png",
+          "status": 200
+        },
+        {
+          "name": "leg_R.png",
+          "status": 200
+        },
+        {
+          "name": "leg_L.png",
+          "status": 200
+        },
+        {
+          "name": "skirt_lining.png",
+          "status": 200
+        },
+        {
+          "name": "body_inner.png",
+          "status": 200
+        },
+        {
+          "name": "body_waist_chain.png",
+          "status": 200
+        },
+        {
+          "name": "skirt_pleated.png",
+          "status": 200
+        },
+        {
+          "name": "arm_R.png",
+          "status": 200
+        },
+        {
+          "name": "arm_L.png",
+          "status": 200
+        },
+        {
+          "name": "neck_shadow.png",
+          "status": 200
+        },
+        {
+          "name": "body_neck_light.png",
+          "status": 200
+        },
+        {
+          "name": "headdress_bow_R.png",
+          "status": 200
+        },
+        {
+          "name": "headdress_bow_L.png",
+          "status": 200
+        },
+        {
+          "name": "head_fin_L.png",
+          "status": 200
+        },
+        {
+          "name": "ear_L.png",
+          "status": 200
+        },
+        {
+          "name": "ear_R.png",
+          "status": 200
+        },
+        {
+          "name": "blush_R.png",
+          "status": 200
+        },
+        {
+          "name": "blush_L.png",
+          "status": 200
+        },
+        {
+          "name": "face_base.png",
+          "status": 200
+        },
+        {
+          "name": "head_fin_R.png",
+          "status": 403
+        },
+        {
+          "name": "face_sky.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_sclera.png",
+          "status": 200
+        },
+        {
+          "name": "face_right.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_iris.png",
+          "status": 200
+        },
+        {
+          "name": "face_left.png",
+          "status": 200
+        },
+        {
+          "name": "nose_tip.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_highlight_sub.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_highlight_main.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_crease.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_lashes_lower.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_starry.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_lashes_upper.png",
+          "status": 200
+        },
+        {
+          "name": "eye_R_closed.png",
+          "status": 200
+        },
+        {
+          "name": "brow_R.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_cavity.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_sclera.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_iris.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_highlight_main.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_starry.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_highlight_sub.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_lashes_lower.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_crease.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_closed.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_lip_open.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_teeth.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_tongue.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_pout.png",
+          "status": 200
+        },
+        {
+          "name": "mouth_closed.png",
+          "status": 200
+        },
+        {
+          "name": "hair_side_R.png",
+          "status": 200
+        },
+        {
+          "name": "eye_L_lashes_upper.png",
+          "status": 200
+        },
+        {
+          "name": "brow_L.png",
+          "status": 200
+        },
+        {
+          "name": "hair_side_L.png",
+          "status": 200
+        },
+        {
+          "name": "headdress_crown.png",
+          "status": 200
+        },
+        {
+          "name": "hair_bangs.png",
+          "status": 200
+        },
+        {
+          "name": "ahoge.png",
+          "status": 200
+        }
+      ],
+      "manifests": {
+        "pack.json": 200,
+        "rig.json": 200
+      },
+      "canvases": [
+        {
+          "width": 320,
+          "height": 200,
+          "rect": {
+            "x": 26,
+            "y": 491.5,
+            "width": 236,
+            "height": 146.75
+          },
+          "area": 34633
+        },
+        {
+          "width": 300,
+          "height": 150,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1120,
+            "height": 870
+          },
+          "area": 974400
+        }
+      ],
+      "frames": []
+    }
+  ],
+  "scope": "Observed the pinned workbench links in separate Chrome contexts. Each response reports the part texture requests for the selected character. The two group leads also have separate canvas frame hashes."
+}

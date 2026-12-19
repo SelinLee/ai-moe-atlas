@@ -36,6 +36,8 @@ SelinLee used AI to make turnarounds, character sheets, doodle avatars and emote
 
 ### 🎨 Character atlas
 
+Documented りんくす’s permission to use the Namazu article’s character setup prompts. The author welcomes links back when users share their own creations. Standalone display and redistribution terms for the artwork remain unverified. [Namazu character page](https://selinlee.github.io/ai-moe-atlas/en/characters/links-lt-namazu-leonis/) · [Creator statement](../content/research/2026-12-19/namazu-prompt-use-and-artwork-scope.json)
+
 Reviewed 甶丶’s medium-size sci-fi portraits for Mercury and HappyWan. The Mercury checkerboard sphere and the HappyWan starburst are present. The family index records their placement and links the pinned artist publications. [Family coverage](https://selinlee.github.io/ai-moe-atlas/en/models/) · [Artwork review](../content/research/2026-12-19/happywan-and-mercury-sci-fi-mark-review.json)
 
 Reviewed the ComfyUI, OpenCode and Kiro family candidates. The ComfyUI and OpenCode brand pages list logo assets. Kiro’s license page covers IDE and CLI software. Standalone display and redistribution terms for the three fan portraits and Kiro’s official ghost remain unverified. [Family coverage](https://selinlee.github.io/ai-moe-atlas/en/models/) · [Review evidence](../content/research/2026-12-19/family-and-interactive-cover-gap-review.json)
@@ -216,6 +218,8 @@ Compare how different authors write a character’s voice and reactions. Both ZC
 
 ### 🎵 Songs
 
+Linked Order Made to the original Japanese RADWIMPS single and artwork, and to Agrippa’s hand-drawn Dark Souls and Bloodborne video. Vinisme’s AI Girl adaptation is listed as a fan version, with Agrippa’s video as a source. [Song](https://selinlee.github.io/ai-moe-atlas/en/songs/#order-made-radwimps) · [Single and cover evidence](../content/research/2026-12-19/order-made-radwimps-original-single.json)
+
 Added 千霜捏’s White Dragon Girl cover A Letter from the Wind and linked Jay Chou’s original Dandelion’s Promise from On the Run. The song page links the original album artwork and the fan upload’s cover separately. [Song and cover version](https://selinlee.github.io/ai-moe-atlas/en/songs/#dandelion-promise-jay-chou) · [Release evidence](../content/research/2026-12-19/dandelion-promise-jay-chou-release-cover.json)
 
 Song pages link each available verified cover beside its own cover performance, remix or music video. 蒙德砍壬’s full Humans Are Cats animation joins the catalog with 2,132 cumulative Bilibili likes observed on December 19, 2026, alongside 张卡斯’s source song and 星落落_oi’s cover. The Mesmerizer adaptation links the niconico release named in Satsuki’s official Bilibili upload. Seven pending videos, including Glass and Slow, still had no available cover on recheck. [Humans Are Cats](https://selinlee.github.io/ai-moe-atlas/en/songs/#humans-are-cats) · [Mesmerizer](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1a84g6seu6) · [Like snapshot](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-mengde-humans-are-cats.json) · [Cover and source review](../content/research/2026-12-19/featured-song-and-comic-cover-recheck.json)
@@ -378,6 +382,8 @@ Find chat stickers, paired reactions and expression variants by character or moo
 
 ### 🧩 Rigged models
 
+Added both Sonata1015 LangCore packs, covering nine models with checked rig files, texture inventories and artwork terms. The DeepSeek avatar is displayed under CC BY-NC-SA 4.0 with credits to 上善无形, ZipZipPipe and Sonata1015. All expected textures loaded for GLM, MiniMax, Qwen and GPT in the pinned workbench. The other five runs had incomplete texture responses. [Five Chinese models](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#sonata-langcore-cn-models) · [Four US models](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#sonata-langcore-us-models) · [Workbench observations](../content/research/2026-12-19/sonata-langcore-pinned-browser-model-checks.json)
+
 The Jingjing pack now has its creator’s cover preview and a link to the original avatar. The live LangCore studio passed a recheck of all 48 layers using the pinned pack. The DeepSeek, Claude and GPT character pages now link to Jingjing, the 2.5D pet and the YSM model respectively. [Jingjing pack](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#hidcote-jingjing-langcore-rig) · [Live studio recheck](../content/research/2026-12-19/misakago-langcore-player-and-jingjing-recheck.json)
 
 Twelve LangCore rigs now display the underlying portraits. The pinned originals matched the SHA-256 in the atlas archive and each display review, so the previews retain their artwork credits. DeepSeek Memo uses the checklist portrait. LangCore’s Seedance rig uses the same original as the Doubao / Seed entry, and the pages link to each other. [LangCore models](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs&type=langcore) · [Doubao / Seed portrait](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-doubao/)
@@ -483,6 +489,8 @@ Six Gemini side stories by 萤火之森QWQ have been verified, including the cre
 <a id="animations"></a>
 
 ### 🎬 Animation & fan videos
+
+Added nine fan videos and demos with original covers and official Bilibili totals observed on December 19. My-neuro’s BigFish demo had 4,888 likes, the Kimi and Qwen roommate short 919, the Tsukimi K wallpaper 173 and the nine-model LangCore demo 165. The full ranking has 2,925 entries. [Full ranking](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation) · [Like snapshots](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-langcore-and-character-fanworks.json)
 
 Added four fan videos and their publisher covers. Bilibili’s official cumulative totals observed on December 19 were 10 for The Sun-Eating Dragon, 503 for ChatGPT’s Armored White Dragon, 47 for BigFish’s rice short, and 8 for A Letter from the Wind. The complete ranking now has 2,916 entries. [Full ranking](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation) · [Like snapshots](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-dragon-and-bigfish-fanworks.json)
 
@@ -671,6 +679,8 @@ Two serials expanded · [冬冰 · AI Relay Station Apartment (23 episodes)](htt
 <a id="desktop-pets"></a>
 
 ### 🐾 Pets & interactive projects
+
+Added the pinned My-neuro desktop avatar workbench and creator demo. The uploader credits 木子恶魔 for the BigFish model. The catalog links the original cover, credits and software license. [My-neuro](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#morettt-my-neuro-desktop-companion) · [Source evidence](../content/research/2026-12-19/morettt-my-neuro-bigfish-demo-project.json)
 
 The OpenCode pixel cat card now links Elthen’s original eight-frame animation as a source preview and links the artist’s sprite publication alongside it. The plugin developer and the sprite creator have separate credits. [OpenCode pixel cat](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#mufid2225-opencode-cat-companion) · [Artist preview evidence](../content/research/2026-12-19/elthen-cat-sprite-original-preview.json)
 

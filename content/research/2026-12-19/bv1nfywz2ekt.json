@@ -1,0 +1,32 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1Nfywz2Ekt/",
+  "bvid": "BV1Nfywz2Ekt",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Nfywz2Ekt",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-19T12:26:18.267Z",
+  "sourceSha256": "3b901249ecbe1835f0f716e4e49fde56da53798a7e036044a3e824773816aa71",
+  "descriptionSha256": "fd995621ba0ac91fcf6a72f46e9b182f12a523da54a41d52e1926146a16f4320",
+  "metadata": {
+    "bvid": "BV1Nfywz2Ekt",
+    "title": "【Kimi娘/月见K】绝美星月女仆！45秒治愈系动态壁纸，已接入你的云端书房～",
+    "owner": {
+      "mid": 27797127,
+      "name": "夙梦精灵"
+    },
+    "pubdate": 1797077597,
+    "duration": 46
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/5bc2fdff52ea0020f8931e452a86be4effd98f40.jpg",
+    "httpStatus": 200,
+    "sha256": "c7e7a0a68895023c7116c0cb2fff0f52b2a25988365c8a7eccc04aaf8f323352",
+    "bytes": 133119,
+    "width": 1440,
+    "height": 810,
+    "format": "jpeg",
+    "observedAt": "2026-12-19T12:26:18.267Z"
+  },
+  "scope": "The original upload identity, cover, publication time and cumulative likes were verified against Bilibili’s official response."
+}

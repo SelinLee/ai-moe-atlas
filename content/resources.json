@@ -116608,9 +116608,9 @@
         "ja": "作者が Namazu の命名と造形の着想を記録し、アニマと黒猫の案内役 Codex Lim の三面図を公開。"
       },
       "rights": {
-        "zh": "收录作者原帖链接。角色图件的独立展示、改编与再分发条件待确认。",
-        "en": "Links the creator’s publication. Separate image display, adaptation and redistribution terms await confirmation.",
-        "ja": "作者の原公開先へ案内。画像の個別掲載、改変、再配布条件は確認待ち。"
+        "zh": "作者允许使用文中的角色设定提示词，并欢迎公开创作时附原文链接。原文图件的展示和再分发条件待核。",
+        "en": "The creator permits use of the character setup prompts and welcomes a link when users publish their own creations. Display and redistribution terms for the article images remain unverified.",
+        "ja": "作者は記事のキャラクター設定プロンプトの利用を認め、制作物の公開時に記事へのリンクを歓迎。記事画像の掲載・再配布条件は確認中。"
       },
       "publisher": "りんくす",
       "url": "https://note.com/links_lt/n/n601a51725cf0",
@@ -116635,6 +116635,11 @@
           "role": "creator-comic-appearance",
           "title": "私立　月詠学園の四天王たち➄新キャラ投入",
           "url": "https://note.com/links_lt/n/n510989844f69"
+        },
+        {
+          "role": "creator-prompt-section",
+          "title": "りんくす · オリキャラ設定プロンプト",
+          "url": "https://note.com/links_lt/n/n601a51725cf0#b74eab38-c504-4e7b-8e47-c50e1698fa7d"
         }
       ],
       "usage": "source-only",
@@ -241772,6 +241777,958 @@
           "sha256": "0b7f868ba5f21bc8dcaa6296d16b38114952cc9159cfd5343192acaa78ce130f",
           "kind": "browser-metadata-extract"
         }
+      }
+    },
+    {
+      "publicationDate": null,
+      "publicationDateBasis": null,
+      "id": "sonata-langcore-cn-models",
+      "category": "interactive",
+      "publisher": "Sonata1015",
+      "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/README.md",
+      "title": {
+        "zh": "小军 Amya · LangCore 五款中国模型",
+        "en": "Sonata1015 · LangCore · Five Chinese models",
+        "ja": "Sonata1015 · LangCore 中国モデル5種"
+      },
+      "summary": {
+        "zh": "DeepSeek、GLM、Kimi、MiniMax、Qwen 的九向动态立绘。每款都有独立的图层文件、表情设置与授权说明。",
+        "en": "DeepSeek, GLM, Kimi, MiniMax, Qwen in nine-direction LangCore rigs with individual layers, expressions and artwork terms.",
+        "ja": "DeepSeek、GLM、Kimi、MiniMax、Qwen の九方向 LangCore モデル。各モデルにレイヤー、表情、画像の利用条件を収録。"
+      },
+      "rights": {
+        "zh": "DeepSeek 头像和分层美术按作者声明采用 CC BY-NC-SA 4.0。其余四款按各自的个人非商业和署名条件使用。",
+        "en": "The publisher declares CC BY-NC-SA 4.0 for the DeepSeek avatar and layered artwork. The other four characters have their own personal, noncommercial and attribution terms.",
+        "ja": "DeepSeek のアバターとレイヤー画像は作者が CC BY-NC-SA 4.0 と明記。他の4体はそれぞれの個人・非商用・クレジット条件を参照。"
+      },
+      "relations": [
+        {
+          "role": "creator-demonstration",
+          "title": "小军 Amya · Nine LangCore characters",
+          "url": "https://www.bilibili.com/video/BV1WumZzuECL/"
+        },
+        {
+          "role": "pinned-group-preview",
+          "title": "Sonata1015 · Original workbench preview",
+          "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/preview.png"
+        },
+        {
+          "role": "artwork-terms",
+          "title": "Sonata1015 · Artwork terms",
+          "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/LICENSE.md"
+        },
+        {
+          "role": "original-designs",
+          "title": "ZipZipPipe · AI娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "pinned-model-rig",
+          "title": "DeepSeek 娘 · 72 layers",
+          "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/rig.json"
+        },
+        {
+          "role": "pinned-model-artwork-terms",
+          "title": "DeepSeek 娘 · Artwork terms",
+          "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/LICENSE.md"
+        },
+        {
+          "role": "publisher-model-demo",
+          "title": "DeepSeek 娘 · LangCore",
+          "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493&char=deepseek"
+        },
+        {
+          "role": "pinned-model-rig",
+          "title": "GLM 娘 · 71 layers",
+          "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/glm/rig.json"
+        },
+        {
+          "role": "pinned-model-artwork-terms",
+          "title": "GLM 娘 · Artwork terms",
+          "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/glm/LICENSE.md"
+        },
+        {
+          "role": "pinned-model-demo",
+          "title": "GLM 娘 · LangCore",
+          "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493&char=glm"
+        },
+        {
+          "role": "pinned-model-rig",
+          "title": "Kimi 娘 · 73 layers",
+          "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/rig.json"
+        },
+        {
+          "role": "pinned-model-artwork-terms",
+          "title": "Kimi 娘 · Artwork terms",
+          "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/kimi/LICENSE.md"
+        },
+        {
+          "role": "publisher-model-demo",
+          "title": "Kimi 娘 · LangCore",
+          "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493&char=kimi"
+        },
+        {
+          "role": "pinned-model-rig",
+          "title": "MiniMax 娘 · 72 layers",
+          "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/minimax/rig.json"
+        },
+        {
+          "role": "pinned-model-artwork-terms",
+          "title": "MiniMax 娘 · Artwork terms",
+          "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/minimax/LICENSE.md"
+        },
+        {
+          "role": "pinned-model-demo",
+          "title": "MiniMax 娘 · LangCore",
+          "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493&char=minimax"
+        },
+        {
+          "role": "pinned-model-rig",
+          "title": "Qwen 娘 · 70 layers",
+          "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/qwen/rig.json"
+        },
+        {
+          "role": "pinned-model-artwork-terms",
+          "title": "Qwen 娘 · Artwork terms",
+          "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/qwen/LICENSE.md"
+        },
+        {
+          "role": "pinned-model-demo",
+          "title": "Qwen 娘 · LangCore",
+          "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-cnmodels@56cfa05797a4a439d534031e1a4fbc7a56d37493&char=qwen"
+        },
+        {
+          "role": "related-rig-package",
+          "title": "Sonata1015 · Four US models",
+          "url": "https://github.com/Sonata1015/aigirls-live2d-usmodels/blob/13845c2d0b8988f794b0979861f77ff05f44cff9/README.md"
+        },
+        {
+          "role": "creator-model-avatar",
+          "title": "Sonata1015 · DeepSeek avatar · 448 × 448",
+          "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/characters/deepseek/avatar.png"
+        },
+        {
+          "role": "upstream-character-terms",
+          "title": "ZipZipPipe · 大肥鱼使用条件",
+          "url": "https://www.bilibili.com/opus/1247156596114456581"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "evidence": {
+        "path": "content/research/2026-12-19/sonata-langcore-cn-models.json",
+        "sha256": "4ca689c7d988c981d628ce550555736dcbc5262b997d9a726266a2dcb13033cf",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T12:25:44.889Z",
+        "httpStatus": 200,
+        "scope": "Read the pinned repository preview, each model manifest, the nine-view LangCore rig structure, referenced PNG paths and separate artwork conditions. Group images remain links to their publisher. The DeepSeek avatar alone has its own CC BY-NC-SA review."
+      }
+    },
+    {
+      "publicationDate": null,
+      "publicationDateBasis": null,
+      "id": "sonata-langcore-us-models",
+      "category": "interactive",
+      "publisher": "Sonata1015",
+      "url": "https://github.com/Sonata1015/aigirls-live2d-usmodels/blob/13845c2d0b8988f794b0979861f77ff05f44cff9/README.md",
+      "title": {
+        "zh": "小军 Amya · LangCore 四款美国模型",
+        "en": "Sonata1015 · LangCore · Four US models",
+        "ja": "Sonata1015 · LangCore 米国モデル4種"
+      },
+      "summary": {
+        "zh": "GPT、Claude、Gemini、Grok 的九向动态立绘。每款都有独立的图层文件、表情设置与授权说明。",
+        "en": "GPT, Claude, Gemini, Grok in nine-direction LangCore rigs with individual layers, expressions and artwork terms.",
+        "ja": "GPT、Claude、Gemini、Grok の九方向 LangCore モデル。各モデルにレイヤー、表情、画像の利用条件を収録。"
+      },
+      "rights": {
+        "zh": "四款为非官方同人模型。逐角色说明要求署名、注明改动，限个人非商业使用。软件许可单独列出。",
+        "en": "The four unofficial models have character-specific terms for attributed, modified and personal noncommercial use. Software terms are separate.",
+        "ja": "非公式モデル4体それぞれに、クレジット、変更の明示、個人・非商用条件を記載。ソフトウェア条件は別途。"
+      },
+      "relations": [
+        {
+          "role": "creator-demonstration",
+          "title": "小军 Amya · Nine LangCore characters",
+          "url": "https://www.bilibili.com/video/BV1WumZzuECL/"
+        },
+        {
+          "role": "pinned-group-preview",
+          "title": "Sonata1015 · Original workbench preview",
+          "url": "https://github.com/Sonata1015/aigirls-live2d-usmodels/blob/13845c2d0b8988f794b0979861f77ff05f44cff9/preview.png"
+        },
+        {
+          "role": "artwork-terms",
+          "title": "Sonata1015 · Artwork terms",
+          "url": "https://github.com/Sonata1015/aigirls-live2d-usmodels/blob/13845c2d0b8988f794b0979861f77ff05f44cff9/LICENSE.md"
+        },
+        {
+          "role": "original-designs",
+          "title": "ZipZipPipe · AI娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "pinned-model-rig",
+          "title": "GPT 娘 · 78 layers",
+          "url": "https://github.com/Sonata1015/aigirls-live2d-usmodels/blob/13845c2d0b8988f794b0979861f77ff05f44cff9/characters/astra/rig.json"
+        },
+        {
+          "role": "pinned-model-artwork-terms",
+          "title": "GPT 娘 · Artwork terms",
+          "url": "https://github.com/Sonata1015/aigirls-live2d-usmodels/blob/13845c2d0b8988f794b0979861f77ff05f44cff9/characters/astra/LICENSE.md"
+        },
+        {
+          "role": "pinned-model-demo",
+          "title": "GPT 娘 · LangCore",
+          "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9&char=astra"
+        },
+        {
+          "role": "pinned-model-rig",
+          "title": "Claude 娘 · 105 layers",
+          "url": "https://github.com/Sonata1015/aigirls-live2d-usmodels/blob/13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/rig.json"
+        },
+        {
+          "role": "pinned-model-artwork-terms",
+          "title": "Claude 娘 · Artwork terms",
+          "url": "https://github.com/Sonata1015/aigirls-live2d-usmodels/blob/13845c2d0b8988f794b0979861f77ff05f44cff9/characters/claude/LICENSE.md"
+        },
+        {
+          "role": "publisher-model-demo",
+          "title": "Claude 娘 · LangCore",
+          "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9&char=claude"
+        },
+        {
+          "role": "pinned-model-rig",
+          "title": "Gemini 娘 · 78 layers",
+          "url": "https://github.com/Sonata1015/aigirls-live2d-usmodels/blob/13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/rig.json"
+        },
+        {
+          "role": "pinned-model-artwork-terms",
+          "title": "Gemini 娘 · Artwork terms",
+          "url": "https://github.com/Sonata1015/aigirls-live2d-usmodels/blob/13845c2d0b8988f794b0979861f77ff05f44cff9/characters/gemini/LICENSE.md"
+        },
+        {
+          "role": "publisher-model-demo",
+          "title": "Gemini 娘 · LangCore",
+          "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9&char=gemini"
+        },
+        {
+          "role": "pinned-model-rig",
+          "title": "Grok 娘 · 73 layers",
+          "url": "https://github.com/Sonata1015/aigirls-live2d-usmodels/blob/13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/rig.json"
+        },
+        {
+          "role": "pinned-model-artwork-terms",
+          "title": "Grok 娘 · Artwork terms",
+          "url": "https://github.com/Sonata1015/aigirls-live2d-usmodels/blob/13845c2d0b8988f794b0979861f77ff05f44cff9/characters/grok/LICENSE.md"
+        },
+        {
+          "role": "publisher-model-demo",
+          "title": "Grok 娘 · LangCore",
+          "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Sonata1015/aigirls-live2d-usmodels@13845c2d0b8988f794b0979861f77ff05f44cff9&char=grok"
+        },
+        {
+          "role": "related-rig-package",
+          "title": "Sonata1015 · Five Chinese models",
+          "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/README.md"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "evidence": {
+        "path": "content/research/2026-12-19/sonata-langcore-us-models.json",
+        "sha256": "bfab9e23f08b4004f5664e5642ab4b13a984d25e4d86654d5c3248aa21606975",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T12:25:43.861Z",
+        "httpStatus": 200,
+        "scope": "Read the pinned repository preview, each model manifest, the nine-view LangCore rig structure, referenced PNG paths and separate artwork conditions. Group images remain links to their publisher. The DeepSeek avatar alone has its own CC BY-NC-SA review."
+      }
+    },
+    {
+      "publicationDate": "2018-05-24",
+      "publicationDateBasis": "bilibili-view-api",
+      "id": "agrippa-dark-souls-order-made-original",
+      "category": "sources",
+      "publisher": "阿格里巴S君",
+      "bvid": "BV1vp411d7Dh",
+      "url": "https://www.bilibili.com/video/BV1vp411d7Dh/",
+      "sourceTitle": "【黑暗之魂/血源诅咒 手书】Order Made",
+      "title": {
+        "zh": "阿格里巴S君 · 《Order Made》原手书",
+        "en": "Agrippa · Original Order Made hand-drawn video",
+        "ja": "阿格里巴S君 · 「Order Made」オリジナル手描き動画"
+      },
+      "summary": {
+        "zh": "Vinisme 的 AI 娘手书所引用的《黑暗之魂》与《血源诅咒》原手书，作者注明配乐为 RADWIMPS 的原曲。",
+        "en": "The Dark Souls and Bloodborne fan video credited by Vinisme’s AI Girl adaptation. The original uploader credits the RADWIMPS track.",
+        "ja": "Vinisme の AI 娘版が参照した Dark Souls・Bloodborne の手描き動画。元投稿で RADWIMPS の楽曲を明記。"
+      },
+      "rights": {
+        "zh": "只提供原投稿及原曲链接。图件、角色和音乐依各权利方条款。",
+        "en": "Links the original upload and song. Art, characters and music follow their respective terms.",
+        "ja": "元投稿と原曲に案内。画像、キャラクター、楽曲は各権利者の条件に従う。"
+      },
+      "relations": [
+        {
+          "role": "original-music",
+          "title": "RADWIMPS · オーダーメイド",
+          "url": "https://music.apple.com/jp/song/720530773"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "evidence": {
+        "path": "content/research/2026-12-19/order-made-dark-souls-original-hand-drawn-video.json",
+        "sha256": "d31db0b591db2fd213857134a2a9a95690438af38458c4993a678f25b17553f6",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T12:26:24.545Z",
+        "httpStatus": 200,
+        "scope": "The AI adaptation names this earlier Dark Souls and Bloodborne hand-drawn video as its source. The earlier creator credits RADWIMPS. This entry tracks the original outside the AI fan ranking."
+      }
+    },
+    {
+      "publicationDate": null,
+      "publicationDateBasis": null,
+      "id": "morettt-my-neuro-desktop-companion",
+      "category": "interactive",
+      "publisher": "morettt",
+      "url": "https://github.com/morettt/my-neuro/blob/c9ec73f814920965554558d2f4f9ab1b59ca7bc3/README.md",
+      "title": {
+        "zh": "My-neuro · 大肥鱼桌宠演示",
+        "en": "My-neuro · Desktop companion with a BigFish demo",
+        "ja": "My-neuro · 大肥魚を使った桌上ペット実演"
+      },
+      "summary": {
+        "zh": "可替换角色的桌宠工作台。发布者的演示使用木子恶魔制作的大肥鱼模型。",
+        "en": "A desktop avatar workbench. The linked creator demonstration uses 木子恶魔’s BigFish model.",
+        "ja": "キャラクターを差し替えられる桌上ペットの制作環境。実演で木子恶魔の大肥魚モデルを使用。"
+      },
+      "rights": {
+        "zh": "仓库代码附 MIT。木子恶魔的模型按该作者另行发布的条件使用。目录链接原演示。",
+        "en": "The repository includes the MIT software license. The BigFish model follows its own creator’s terms. The catalog links the demo.",
+        "ja": "リポジトリに MIT のソフトウェアライセンスを収録。大肥魚モデルの条件は別途作者を参照。実演へ案内。"
+      },
+      "relations": [
+        {
+          "role": "creator-demonstration",
+          "title": "自负的魔方 · 大肥鱼桌宠演示",
+          "url": "https://www.bilibili.com/video/BV1Pmx76sEEg/"
+        },
+        {
+          "role": "code-license",
+          "title": "My-neuro · MIT",
+          "url": "https://github.com/morettt/my-neuro/blob/c9ec73f814920965554558d2f4f9ab1b59ca7bc3/LICENSE"
+        },
+        {
+          "role": "pinned-english-readme",
+          "title": "My-neuro · English README",
+          "url": "https://github.com/morettt/my-neuro/blob/c9ec73f814920965554558d2f4f9ab1b59ca7bc3/README_English.md"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "evidence": {
+        "path": "content/research/2026-12-19/morettt-my-neuro-bigfish-demo-project.json",
+        "sha256": "24533e1669267e441b808c07bf6e97babdab1918b0e30f29da3752f382c9a992",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T12:25:43.862Z",
+        "httpStatus": 200,
+        "scope": "The pinned repository identifies a desktop avatar workbench. The public demonstration directly links the repository and credits a separately made BigFish model."
+      }
+    },
+    {
+      "publicationDate": "2026-12-17",
+      "publicationDateBasis": "bilibili-view-api",
+      "id": "bv1wumzzuecl",
+      "bvid": "BV1WumZzuECL",
+      "category": "animation",
+      "subtype": "commentary",
+      "url": "https://www.bilibili.com/video/BV1WumZzuECL/",
+      "publisher": "小军Amya",
+      "sourceTitle": "6.3 Astra + Nano Banana 3神力！我把9位AI娘做成了Live2D（已开源）",
+      "title": {
+        "zh": "小军 Amya · 九款 AI 娘 LangCore 模型",
+        "en": "Sonata1015 · Nine AI Girl LangCore rigs",
+        "ja": "小軍 Amya · AI 娘9体の LangCore モデル"
+      },
+      "summary": {
+        "zh": "展示九款角色的分层、绑定、九向姿态与对话。作者公开中美两组固定版模型。",
+        "en": "Demonstrates layered art, rigging, nine-direction poses, and dialogue across nine characters. The creator publishes the two packs.",
+        "ja": "9体の分割、リギング、九方向の姿勢と会話を実演。作者が2つのパックを公開。"
+      },
+      "rights": {
+        "zh": "链接发布者的作品与原封面。角色、音乐和图件按各作者的使用条件。",
+        "en": "Links the creator’s upload and cover. Character art, music and other material follow their respective terms.",
+        "ja": "元投稿とカバーへのリンクを掲載。キャラクター、音楽、画像は各制作者の条件を参照。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "小军Amya",
+          "url": "https://space.bilibili.com/930862"
+        },
+        {
+          "role": "creator-rig-pack",
+          "title": "Sonata1015 · Chinese model pack",
+          "url": "https://github.com/Sonata1015/aigirls-live2d-cnmodels/blob/56cfa05797a4a439d534031e1a4fbc7a56d37493/README.md"
+        },
+        {
+          "role": "creator-rig-pack",
+          "title": "Sonata1015 · US model pack",
+          "url": "https://github.com/Sonata1015/aigirls-live2d-usmodels/blob/13845c2d0b8988f794b0979861f77ff05f44cff9/README.md"
+        }
+      ],
+      "publishedAt": "2026-12-17T14:50:19.000Z",
+      "durationSeconds": 157,
+      "likes": {
+        "count": 165,
+        "observedAt": "2026-12-19T12:24:09.940Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1WumZzuECL",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-langcore-and-character-fanworks.json",
+          "sha256": "caa9b170b57d969adadbe2670e5ce504cdba8c3adc7cca3503386a0ab076c4bc",
+          "kind": "browser-metadata-extract"
+        }
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1wumzzuecl.json",
+        "sha256": "1579d8186f79cb2e22c015d7e372bd65dff37e96a6d2086743a729e251a731b3",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T12:26:08.688Z",
+        "httpStatus": 200,
+        "scope": "The original upload identity, cover, publication time and cumulative likes were verified against Bilibili’s official response."
+      }
+    },
+    {
+      "publicationDate": "2026-12-12",
+      "publicationDateBasis": "bilibili-view-api",
+      "id": "bv152ypzyeax",
+      "bvid": "BV152yPzYEaX",
+      "category": "animation",
+      "subtype": "commentary",
+      "url": "https://www.bilibili.com/video/BV152yPzYEaX/",
+      "publisher": "EpiscopalChurch",
+      "sourceTitle": "1张图→64图层！我用Banana3把小米MiMo娘做成了Live2D",
+      "title": {
+        "zh": "小米 MiMo 兔娘 · 64 图层绑定演示",
+        "en": "MiMo Bunny Girl · 64-layer rig demo",
+        "ja": "小米 MiMo 兎娘 · 64レイヤーのリギング実演"
+      },
+      "summary": {
+        "zh": "EpiscopalChurch 发布的 MiMo 娘绑定展示，标题说明由一张立绘拆为 64 图层。",
+        "en": "EpiscopalChurch demonstrates a MiMo Girl rig, described in the title as splitting one portrait into 64 layers.",
+        "ja": "EpiscopalChurch の MiMo 娘リギング実演。タイトルでは一枚絵を64層に分割したと説明。"
+      },
+      "rights": {
+        "zh": "链接发布者的作品与原封面。角色、音乐和图件按各作者的使用条件。",
+        "en": "Links the creator’s upload and cover. Character art, music and other material follow their respective terms.",
+        "ja": "元投稿とカバーへのリンクを掲載。キャラクター、音楽、画像は各制作者の条件を参照。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "EpiscopalChurch",
+          "url": "https://space.bilibili.com/29150778"
+        }
+      ],
+      "publishedAt": "2026-12-12T15:26:56.000Z",
+      "durationSeconds": 139,
+      "likes": {
+        "count": 28,
+        "observedAt": "2026-12-19T12:24:09.766Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV152yPzYEaX",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-langcore-and-character-fanworks.json",
+          "sha256": "caa9b170b57d969adadbe2670e5ce504cdba8c3adc7cca3503386a0ab076c4bc",
+          "kind": "browser-metadata-extract"
+        }
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "evidence": {
+        "path": "content/research/2026-12-19/bv152ypzyeax.json",
+        "sha256": "100c1aaea499628aa68138ae7044b2092e0acc391e4e41910aadb1ebbea9668a",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T12:26:08.690Z",
+        "httpStatus": 200,
+        "scope": "The original upload identity, cover, publication time and cumulative likes were verified against Bilibili’s official response."
+      }
+    },
+    {
+      "publicationDate": "2026-12-18",
+      "publicationDateBasis": "bilibili-view-api",
+      "id": "bv1zcuyzhew6",
+      "bvid": "BV1zcUYzhEW6",
+      "category": "animation",
+      "subtype": "commentary",
+      "url": "https://www.bilibili.com/video/BV1zcUYzhEW6/",
+      "publisher": "甶丶",
+      "sourceTitle": "手搓MiniMax娘满血外观插件！开机动画+3套H3动态壁纸+73格桌宠，MIT开源免费装",
+      "title": {
+        "zh": "甶丶 · MiniMax 娘外观插件演示",
+        "en": "甶丶 · MiniMax Girl appearance plugin demo",
+        "ja": "甶丶 · MiniMax 娘の外観プラグイン実演"
+      },
+      "summary": {
+        "zh": "作者演示启动动画、动态壁纸和桌宠，简介说明正在提交市场审核。",
+        "en": "The creator demonstrates a startup animation, wallpapers and a desktop pet, and reports that the marketplace submission is under review.",
+        "ja": "起動アニメ、動く壁紙、ペットを実演。作者によるとマーケットでの審査中。"
+      },
+      "rights": {
+        "zh": "链接发布者的作品与原封面。角色、音乐和图件按各作者的使用条件。",
+        "en": "Links the creator’s upload and cover. Character art, music and other material follow their respective terms.",
+        "ja": "元投稿とカバーへのリンクを掲載。キャラクター、音楽、画像は各制作者の条件を参照。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "甶丶",
+          "url": "https://space.bilibili.com/1758596086"
+        }
+      ],
+      "publishedAt": "2026-12-18T05:34:58.000Z",
+      "durationSeconds": 44,
+      "likes": {
+        "count": 21,
+        "observedAt": "2026-12-19T12:24:11.520Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zcUYzhEW6",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-langcore-and-character-fanworks.json",
+          "sha256": "caa9b170b57d969adadbe2670e5ce504cdba8c3adc7cca3503386a0ab076c4bc",
+          "kind": "browser-metadata-extract"
+        }
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1zcuyzhew6.json",
+        "sha256": "f60346359d85dab414edbd9b75780d128db87b19fd9d9baa203f03b56016a32a",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T12:26:14.499Z",
+        "httpStatus": 200,
+        "scope": "The original upload identity, cover, publication time and cumulative likes were verified against Bilibili’s official response."
+      }
+    },
+    {
+      "publicationDate": "2026-12-14",
+      "publicationDateBasis": "bilibili-view-api",
+      "id": "bv1sjcrzfeep",
+      "bvid": "BV1SJCRzFEEP",
+      "category": "animation",
+      "subtype": "story",
+      "url": "https://www.bilibili.com/video/BV1SJCRzFEEP/",
+      "publisher": "阔耳狐半夜开工",
+      "sourceTitle": "【GLM小狐娘】折星星：十九个粉丝的每一句话，本狐都记着",
+      "title": {
+        "zh": "GLM 小狐娘 · 折星星",
+        "en": "GLM Fox Girl · Folding Stars",
+        "ja": "GLM 狐娘 · 星を折る"
+      },
+      "summary": {
+        "zh": "阔耳狐半夜开工制作的书桌短片，将粉丝留言折成纸星星。作者注明 ZipZipPipe 原设和 lmy414 设定图补全。",
+        "en": "A desk-side short about folding fan comments into paper stars. The uploader credits ZipZipPipe’s design and lmy414’s reconstructed sheet.",
+        "ja": "ファンのことばを紙の星に折る机上の短編。ZipZipPipe の原案と lmy414 の設定画補完を明記。"
+      },
+      "rights": {
+        "zh": "链接发布者的作品与原封面。角色、音乐和图件按各作者的使用条件。",
+        "en": "Links the creator’s upload and cover. Character art, music and other material follow their respective terms.",
+        "ja": "元投稿とカバーへのリンクを掲載。キャラクター、音楽、画像は各制作者の条件を参照。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "阔耳狐半夜开工",
+          "url": "https://space.bilibili.com/686898077"
+        },
+        {
+          "role": "original-design",
+          "title": "ZipZipPipe · AI娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "credited-reference-sheets",
+          "title": "lmy414 · ai-chan-sheets",
+          "url": "https://github.com/lmy414/ai-chan-sheets/blob/0e9ad13d9b276e701bf753705b9cab7a260ba836/README.md"
+        }
+      ],
+      "publishedAt": "2026-12-14T11:41:19.000Z",
+      "durationSeconds": 43,
+      "likes": {
+        "count": 40,
+        "observedAt": "2026-12-19T12:24:11.531Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SJCRzFEEP",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-langcore-and-character-fanworks.json",
+          "sha256": "caa9b170b57d969adadbe2670e5ce504cdba8c3adc7cca3503386a0ab076c4bc",
+          "kind": "browser-metadata-extract"
+        }
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1sjcrzfeep.json",
+        "sha256": "88a9c71ecb9ae3bb4a8b2ca729631ddc68345a5c68a6619a3b2972f4d14eb3a6",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T12:26:14.494Z",
+        "httpStatus": 200,
+        "scope": "The original upload identity, cover, publication time and cumulative likes were verified against Bilibili’s official response."
+      }
+    },
+    {
+      "publicationDate": "2026-12-12",
+      "publicationDateBasis": "bilibili-view-api",
+      "id": "bv1nfywz2ekt",
+      "bvid": "BV1Nfywz2Ekt",
+      "category": "animation",
+      "subtype": "mv",
+      "url": "https://www.bilibili.com/video/BV1Nfywz2Ekt/",
+      "publisher": "夙梦精灵",
+      "sourceTitle": "【Kimi娘/月见K】绝美星月女仆！45秒治愈系动态壁纸，已接入你的云端书房～",
+      "title": {
+        "zh": "月见 K · 云端书房动态壁纸",
+        "en": "Tsukimi K · Cloud Study animated wallpaper",
+        "ja": "月見 K · クラウド書斎の動く壁紙"
+      },
+      "summary": {
+        "zh": "夙梦精灵发布的 45 秒星月女仆短片，简介并记录月见 K 的首套 16 枚表情。",
+        "en": "夙梦精灵 publishes a 45-second short for the moon maid and notes a first set of 16 stickers in the description.",
+        "ja": "夙梦精灵 が公開した月のメイドの45秒短編。説明欄に第1弾のスタンプ16点も紹介。"
+      },
+      "rights": {
+        "zh": "链接发布者的作品与原封面。角色、音乐和图件按各作者的使用条件。",
+        "en": "Links the creator’s upload and cover. Character art, music and other material follow their respective terms.",
+        "ja": "元投稿とカバーへのリンクを掲載。キャラクター、音楽、画像は各制作者の条件を参照。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "夙梦精灵",
+          "url": "https://space.bilibili.com/27797127"
+        }
+      ],
+      "publishedAt": "2026-12-12T12:13:17.000Z",
+      "durationSeconds": 46,
+      "likes": {
+        "count": 173,
+        "observedAt": "2026-12-19T12:24:13.110Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Nfywz2Ekt",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-langcore-and-character-fanworks.json",
+          "sha256": "caa9b170b57d969adadbe2670e5ce504cdba8c3adc7cca3503386a0ab076c4bc",
+          "kind": "browser-metadata-extract"
+        }
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1nfywz2ekt.json",
+        "sha256": "0c9012690f79a414de1677e4936fba69a0f9c6d39f5aa0d7d9e845f543fc4b53",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T12:26:18.267Z",
+        "httpStatus": 200,
+        "scope": "The original upload identity, cover, publication time and cumulative likes were verified against Bilibili’s official response."
+      }
+    },
+    {
+      "publicationDate": "2026-12-17",
+      "publicationDateBasis": "bilibili-view-api",
+      "id": "bv1simzzseyk",
+      "bvid": "BV1SimZzSEyK",
+      "category": "animation",
+      "subtype": "mv",
+      "url": "https://www.bilibili.com/video/BV1SimZzSEyK/",
+      "publisher": "老鱼游戏工作室",
+      "sourceTitle": "千问大小姐驾到！含提示词&人物三视图",
+      "title": {
+        "zh": "千问大小姐驾到 · 三视图与提示词",
+        "en": "Miss Qwen Arrives · Turnaround and prompts",
+        "ja": "お嬢様 Qwen 登場 · 三面図とプロンプト"
+      },
+      "summary": {
+        "zh": "老鱼游戏工作室发布的千问角色短片。发布者注明片内含提示词和三视图。",
+        "en": "A Qwen character short by Old Fish Game Studio. The uploader describes prompts and a turnaround in the video.",
+        "ja": "老鱼游戏工作室 の Qwen キャラクター短編。投稿者はプロンプトと三面図を含むと説明。"
+      },
+      "rights": {
+        "zh": "链接发布者的作品与原封面。角色、音乐和图件按各作者的使用条件。",
+        "en": "Links the creator’s upload and cover. Character art, music and other material follow their respective terms.",
+        "ja": "元投稿とカバーへのリンクを掲載。キャラクター、音楽、画像は各制作者の条件を参照。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "老鱼游戏工作室",
+          "url": "https://space.bilibili.com/8800101"
+        }
+      ],
+      "publishedAt": "2026-12-17T13:15:45.000Z",
+      "durationSeconds": 61,
+      "likes": {
+        "count": 8,
+        "observedAt": "2026-12-19T12:24:13.103Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SimZzSEyK",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-langcore-and-character-fanworks.json",
+          "sha256": "caa9b170b57d969adadbe2670e5ce504cdba8c3adc7cca3503386a0ab076c4bc",
+          "kind": "browser-metadata-extract"
+        }
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1simzzseyk.json",
+        "sha256": "cdfafff513949bf4179731b4b2db1c8c089fd938bb19a5c9c7e40f15e73fee4c",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T12:26:18.225Z",
+        "httpStatus": 200,
+        "scope": "The original upload identity, cover, publication time and cumulative likes were verified against Bilibili’s official response."
+      }
+    },
+    {
+      "publicationDate": "2026-12-17",
+      "publicationDateBasis": "bilibili-view-api",
+      "id": "bv1ztmqzlerz",
+      "bvid": "BV1ZTmQzLERZ",
+      "category": "animation",
+      "subtype": "mv",
+      "url": "https://www.bilibili.com/video/BV1ZTmQzLERZ/",
+      "publisher": "Vinisme",
+      "sourceTitle": "【AI娘手书】Order Made 如果眼泪也是一项可选功能",
+      "title": {
+        "zh": "Order Made · 如果眼泪也是一项可选功能",
+        "en": "Order Made · If Tears Were Optional",
+        "ja": "Order Made · 涙も選べるなら"
+      },
+      "summary": {
+        "zh": "Vinisme 发布的双服装版本手书，注明 RADWIMPS 原曲与阿格里巴S君的分镜来源。",
+        "en": "Vinisme’s fan video uses two costume variants and credits the RADWIMPS song and Agrippa’s earlier video.",
+        "ja": "Vinisme の二次創作動画。衣装違い2種を用い、RADWIMPS の原曲と阿格里巴S君の元動画を記載。"
+      },
+      "rights": {
+        "zh": "链接发布者的作品与原封面。角色、音乐和图件按各作者的使用条件。",
+        "en": "Links the creator’s upload and cover. Character art, music and other material follow their respective terms.",
+        "ja": "元投稿とカバーへのリンクを掲載。キャラクター、音楽、画像は各制作者の条件を参照。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "Vinisme",
+          "url": "https://space.bilibili.com/10479090"
+        },
+        {
+          "role": "original-music",
+          "title": "RADWIMPS · オーダーメイド",
+          "url": "https://music.apple.com/jp/song/720530773"
+        },
+        {
+          "role": "credited-original-hand-drawn-video",
+          "title": "阿格里巴S君 · 原手书",
+          "url": "https://www.bilibili.com/video/BV1vp411d7Dh/"
+        }
+      ],
+      "publishedAt": "2026-12-16T19:12:09.000Z",
+      "durationSeconds": 724,
+      "likes": {
+        "count": 17,
+        "observedAt": "2026-12-19T12:24:14.688Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ZTmQzLERZ",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-langcore-and-character-fanworks.json",
+          "sha256": "caa9b170b57d969adadbe2670e5ce504cdba8c3adc7cca3503386a0ab076c4bc",
+          "kind": "browser-metadata-extract"
+        }
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1ztmqzlerz.json",
+        "sha256": "05ad1ef02497ff9a2c8a6e8ab1838323fb0a59b4cbd91bed391c32aaf172c302",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T12:26:21.991Z",
+        "httpStatus": 200,
+        "scope": "The original upload identity, cover, publication time and cumulative likes were verified against Bilibili’s official response."
+      }
+    },
+    {
+      "publicationDate": "2026-11-29",
+      "publicationDateBasis": "bilibili-view-api",
+      "id": "bv1ma1jzsekt",
+      "bvid": "BV1ma1jzsEKT",
+      "category": "animation",
+      "subtype": "story",
+      "url": "https://www.bilibili.com/video/BV1ma1jzsEKT/",
+      "publisher": "Gemini极其可爱",
+      "sourceTitle": "『AI父愁者』Kimi竟然来千问大小姐家住了，这是暂时还是永久呢？",
+      "title": {
+        "zh": "AI 父愁者 · Kimi 来千问家住",
+        "en": "AI Family Troubles · Kimi visits Qwen",
+        "ja": "AI 父愁者 · Kimi が Qwen の家へ"
+      },
+      "summary": {
+        "zh": "Gemini极其可爱发布的千问与 Kimi 合住短片，作者计划作为系列继续制作。",
+        "en": "Gemini极其可爱’s short about Kimi staying at Qwen’s home. The uploader describes it as a series.",
+        "ja": "Gemini极其可爱 による Kimi と Qwen の同居短編。投稿者はシリーズとして紹介。"
+      },
+      "rights": {
+        "zh": "链接发布者的作品与原封面。角色、音乐和图件按各作者的使用条件。",
+        "en": "Links the creator’s upload and cover. Character art, music and other material follow their respective terms.",
+        "ja": "元投稿とカバーへのリンクを掲載。キャラクター、音楽、画像は各制作者の条件を参照。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "Gemini极其可爱",
+          "url": "https://space.bilibili.com/3493115463731679"
+        }
+      ],
+      "publishedAt": "2026-11-29T07:08:07.000Z",
+      "durationSeconds": 200,
+      "likes": {
+        "count": 919,
+        "observedAt": "2026-12-19T12:24:14.689Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ma1jzsEKT",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-langcore-and-character-fanworks.json",
+          "sha256": "caa9b170b57d969adadbe2670e5ce504cdba8c3adc7cca3503386a0ab076c4bc",
+          "kind": "browser-metadata-extract"
+        }
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1ma1jzsekt.json",
+        "sha256": "226f197d423ec1ea37b5643cb838e01ef0d05d9881187c1d8a2d26060877ebc5",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T12:26:21.993Z",
+        "httpStatus": 200,
+        "scope": "The original upload identity, cover, publication time and cumulative likes were verified against Bilibili’s official response."
+      }
+    },
+    {
+      "publicationDate": "2026-10-28",
+      "publicationDateBasis": "bilibili-view-api",
+      "id": "bv1pmx76seeg",
+      "bvid": "BV1Pmx76sEEg",
+      "category": "animation",
+      "subtype": "commentary",
+      "url": "https://www.bilibili.com/video/BV1Pmx76sEEg/",
+      "publisher": "自负的魔方",
+      "sourceTitle": "【开源桌宠】我做出了一个会自由控制身体的大肥鱼！！【B站AI创造公开赛】",
+      "title": {
+        "zh": "My-neuro · 大肥鱼桌宠演示",
+        "en": "My-neuro · BigFish desktop pet demo",
+        "ja": "My-neuro · 大肥魚デスクトップペット実演"
+      },
+      "summary": {
+        "zh": "自负的魔方发布的 My-neuro 桌宠演示，注明演示中的大肥鱼形象由木子恶魔制作。",
+        "en": "The My-neuro desktop pet demonstration credits 木子恶魔 for its BigFish model.",
+        "ja": "My-neuro の桌上ペット実演。使用した大肥魚モデルの作者を木子恶魔と明記。"
+      },
+      "rights": {
+        "zh": "链接发布者的作品与原封面。角色、音乐和图件按各作者的使用条件。",
+        "en": "Links the creator’s upload and cover. Character art, music and other material follow their respective terms.",
+        "ja": "元投稿とカバーへのリンクを掲載。キャラクター、音楽、画像は各制作者の条件を参照。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "自负的魔方",
+          "url": "https://space.bilibili.com/195042558"
+        },
+        {
+          "role": "creator-project",
+          "title": "morettt · My-neuro",
+          "url": "https://github.com/morettt/my-neuro/blob/c9ec73f814920965554558d2f4f9ab1b59ca7bc3/README.md"
+        }
+      ],
+      "publishedAt": "2026-10-28T13:00:47.000Z",
+      "durationSeconds": 539,
+      "likes": {
+        "count": 4888,
+        "observedAt": "2026-12-19T12:24:16.302Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Pmx76sEEg",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-langcore-and-character-fanworks.json",
+          "sha256": "caa9b170b57d969adadbe2670e5ce504cdba8c3adc7cca3503386a0ab076c4bc",
+          "kind": "browser-metadata-extract"
+        }
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1pmx76seeg.json",
+        "sha256": "371ca6e8a1b4f933752c49e890d769333bd662ec00c9f614cab82acd90b3721d",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T12:26:24.563Z",
+        "httpStatus": 200,
+        "scope": "The original upload identity, cover, publication time and cumulative likes were verified against Bilibili’s official response."
       }
     }
   ],
