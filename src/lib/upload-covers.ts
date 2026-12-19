@@ -49,6 +49,7 @@ export const projectCoverSources = new Map<string, string>([
 const projectPreviewLabels = {
   'publisher-article-image': 'articleImage',
   'publisher-release-cover': 'releaseCover',
+  'line-store-cover': 'releaseCover',
   'publisher-model-preview': 'projectPreview',
   'model-card-example': 'generatedArt',
   'pixiv-publisher-preview': 'pixivPreviewFile',

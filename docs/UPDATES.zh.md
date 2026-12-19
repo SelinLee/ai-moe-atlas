@@ -300,6 +300,8 @@ Apple Music 曲目现在可从歌曲条目打开对应单曲或专辑的发行�
 
 ### 🗨️ 表情包与反应图
 
+收录りんくす在 LINE STORE 发布的 6 套贴纸。首弹和日常问候各 40 张，圣诞、游戏、Nexus 与 Axis 各 24 张，共核对了 176 张预览的条目编号。六套均有商店原封面链接，Nexus 贴纸与《月咏学园》登场四格互链。 [首弹贴纸](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#links-lt-line-volume-one) · [日常问候](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#links-lt-line-daily-greetings) · [Nexus 贴纸](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#links-lt-line-nexus-adventures) · [登场四格](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#links-lt-tsukuyomi-nexus-debut)
+
 补入 AnimaVN 的五套固定版表情：DeepSeek 与 Claude 各 10 张，Gemini、GPT、千问各 15 张。逐件核对 65 个 WebP 的 SHA-256，并保留各套署名与使用条件的入口。 [五套表情](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#animavn-five-character-expressions) · [文件核验](../content/research/2026-12-17/animavn-five-character-expressions.json)
 
 给已收录的《电梯埋雷》接入节目组发布的表情差分。八位角色各有格子衫和西装两套造型，共核对 16 张立绘和 192 张表情，逐件记录固定版文件、SHA-256 和尺寸。目录链接节目组的总览、八个角色文件夹与许可说明。 [服装与表情差分](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#meow-ai-arena-elevator-expressions) · [文件核验清单](../content/research/2026-12-16/meow-ai-arena-elevator-expressions.json)
@@ -819,6 +821,8 @@ Hermes 桌宠插件、macOS 精灵帧版等新增项目附固定版说明。
 <a id="sources"></a>
 
 ### 📚 作者作品与出处
+
+从りんくす的制作日志补齐《2 亿 4 千万的供物》与《FOUR SIGNS IGNITE》的 YouTube 原版 MV。两条都有官方发布封面，可回到已有的角色设定与世界观四格。 [2 亿 4 千万的供物](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#links-lt-240-million-offerings-original-mv) · [FOUR SIGNS IGNITE](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#links-lt-four-signs-ignite-original-mv) · [制作笔记](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#links-lt-axis-four-mv-production-comic)
 
 甶丶的 Gemini 十四档对照已换用新版 Helium，并保留两次改版前的图。Kimi 与 Mistral 各收录两张单人立绘和一张新对照。原设为 ZipZipPipe，衍生绘制为甶丶。 [Gemini 十四档](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-gemini-fourteen-forms-comparison) · [Kimi 双档](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-kimi-two-forms-comparison) · [Mistral 双档](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-mistral-two-forms-comparison)
 

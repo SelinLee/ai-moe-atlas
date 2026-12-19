@@ -1012,6 +1012,23 @@ async function matchesProjectPublication(cover, record) {
   if (cover.sourceKind==='pinned-gallery-image') return matchesPinnedGalleryImage(cover,record,source);
   if (cover.sourceKind==='direct-artwork-file') return matchesDirectArtworkFile(cover,record,source);
   if (cover.sourceKind==='pixiv-publisher-preview') return matchesPixivPublisherPreview(cover,record,source);
+  if (cover.sourceKind==='line-store-cover') {
+    const product=record.url.match(/^https:\/\/store\.line\.me\/stickershop\/product\/([1-9]\d*)\/ja$/)?.[1];
+    const {document,image}=source;
+    const expectedImage=`https://stickershop.line-scdn.net/stickershop/v1/product/${product}/LINEStorePC/main.png?v=1`;
+    return Boolean(product) && record.usage==='source-only' && cover.sourceRole==='source-publication' &&
+      cover.sourceUrl===record.url && source.id===record.id &&
+      cover.previewEvidence.path===record.evidence.path && cover.previewEvidence.sha256===record.evidence.sha256 &&
+      document.url===record.url && document.canonical===record.url && document.httpStatus===cover.httpStatus &&
+      document.observedAt===cover.observedAt && document.publisher===record.publisher &&
+      document.title===record.sourceTitle &&
+      /^https:\/\/store\.line\.me\/stickershop\/author\/[1-9]\d*\/ja$/.test(document.publisherUrl) &&
+      record.relations.some(link=>link.role==='creator-storefront' && link.url===document.publisherUrl) &&
+      String(document.cover.id)===product && document.cover.url===expectedImage && document.ogImage===expectedImage &&
+      cover.imageUrl===expectedImage && image.finalUrl===expectedImage && image.format==='png' &&
+      image.httpStatus===cover.imageHttpStatus && image.observedAt===cover.imageObservedAt &&
+      image.width===cover.width && image.height===cover.height;
+  }
   if (cover.sourceKind==='pinned-persona-avatar') {
     const pin=record.url.match(/^https:\/\/github\.com\/([\w.-]+\/[\w.-]+)\/blob\/([a-f0-9]{40})\/((?:[\w-]+\/)+)card\.json$/);
     if (!pin || cover.sourceRole!=='usage-terms' || cover.publisher!==record.publisher ||
@@ -1507,7 +1524,7 @@ for (const cover of uploadCovers.projectExternalPreviews) {
   const record=recordsByUrl.get(cover.publication);
   const distributionDemo=cover.sourceKind==='bilibili-demo' && cover.sourceRole==='distribution-video' &&
     record?.category==='sources' && resourceCollections.rigs.some(rig=>rig.id===record.id);
-  const sourceArtwork=['publisher-article-image','publisher-release-cover','publisher-model-preview','model-card-example','pixiv-publisher-preview','creator-video-cover','collection-video-cover','bilibili-season-cover','archive-publication-image','pinned-gallery-image','direct-artwork-file'].includes(cover.sourceKind);
+  const sourceArtwork=['publisher-article-image','publisher-release-cover','publisher-model-preview','model-card-example','pixiv-publisher-preview','creator-video-cover','collection-video-cover','bilibili-season-cover','archive-publication-image','pinned-gallery-image','direct-artwork-file','line-store-cover'].includes(cover.sourceKind);
   const personaAvatar=cover.sourceKind==='pinned-persona-avatar';
   const matchingCategory=sourceArtwork ? record?.category==='sources' && record.usage==='source-only' :
     personaAvatar ? record?.category==='personas' && record.usage==='source-only' :
@@ -1551,7 +1568,7 @@ for (const cover of uploadCovers.projectExternalPreviews) {
         throw new Error('Model cover differs from the retained creator distribution video: '+cover.publication);
       }
     }
-  } else if (personaAvatar || ['publisher-article-image','publisher-release-cover','publisher-model-preview','model-card-example','pixiv-publisher-preview','creator-video-cover','collection-video-cover','bilibili-season-cover','archive-publication-image','pinned-gallery-image','direct-artwork-file','itch-page','github-readme-image','github-release-image','creator-published-demo','creator-article-cover',
+  } else if (personaAvatar || sourceArtwork || ['itch-page','github-readme-image','github-release-image','creator-published-demo','creator-article-cover',
       'creator-published-opening-artwork','host-published-idle-animation','github-linked-theme-preview','upstream-model-cover',
       'indexed-archive-sticker','pinned-project-artwork','generated-project-artwork','bilibili-toy-icon'].includes(cover.sourceKind)) {
     if (!await matchesProjectPublication(cover,record)) {
@@ -1596,8 +1613,10 @@ for (const cover of uploadCovers.youtubeCovers) {
   const image=cover.imageUrl.match(/^https:\/\/(?:i\.ytimg|img\.youtube)\.com\/vi\/([a-zA-Z0-9_-]{11})\/(?:hqdefault|sddefault|maxresdefault)\.jpg$/);
   const snapshotUrl='https://www.youtube.com/oembed?'+new URLSearchParams({url:source,format:'json'});
   const publisherUrl=/^https:\/\/www\.youtube\.com\/(?:@(?:[a-zA-Z0-9_.-]|%[a-fA-F0-9]{2})+|channel\/UC[a-zA-Z0-9_-]{22}|user\/[a-zA-Z0-9_.-]+|c\/[a-zA-Z0-9_.-]+)$/;
+  const record=recordsByUrl.get(cover.publication);
+  const sourceVideo=record?.category==='sources' && record.usage==='source-only' && cover.documentUrl===undefined;
   if (!videoId || cover.videoId!==videoId || image?.[1]!==videoId ||
-      !songPublications.has(cover.publication) || coverPublications.has(cover.publication) ||
+      (!songPublications.has(cover.publication) && !sourceVideo) || coverPublications.has(cover.publication) ||
       (cover.documentUrl!==undefined && !tracksMatch(cover.tracks,songsAt(cover.publication))) ||
       !cover.title?.trim() || !cover.publisher?.trim() || !publisherUrl.test(cover.publisherUrl) ||
       cover.snapshotUrl!==snapshotUrl || cover.httpStatus!==200 || cover.imageHttpStatus!==200 ||
@@ -1605,7 +1624,19 @@ for (const cover of uploadCovers.youtubeCovers) {
       ![cover.width,cover.height,cover.bytes].every(value=>Number.isSafeInteger(value)&&value>0) ||
       cover.width<480 || cover.height<270 ||
       !Number.isFinite(Date.parse(cover.observedAt)) || !(Date.parse(cover.imageObservedAt)>=Date.parse(cover.observedAt))) {
-    throw new Error('Invalid YouTube song cover evidence: '+cover.publication);
+    throw new Error('Invalid YouTube cover evidence: '+cover.publication);
+  }
+  if (sourceVideo) {
+    const retained=await readEvidence(record.evidence,resourceRoot);
+    if (retained.url!==source || retained.oembed!==snapshotUrl || retained.httpStatus!==cover.httpStatus ||
+        retained.accessedAt!==cover.observedAt || retained.sha256!==cover.sourceSha256 ||
+        retained.metadata?.title!==cover.title || retained.metadata.author_name!==record.publisher ||
+        retained.metadata.author_name!==cover.publisher || retained.metadata.author_url!==cover.publisherUrl ||
+        retained.metadata.thumbnail_url!==cover.imageUrl || retained.cover?.url!==cover.imageUrl ||
+        retained.cover.httpStatus!==cover.imageHttpStatus || retained.cover.observedAt!==cover.imageObservedAt ||
+        !['sha256','bytes','width','height'].every(field=>retained.cover[field]===cover[field])) {
+      throw new Error('YouTube source cover differs from retained publication: '+cover.publication);
+    }
   }
   coverPublications.add(cover.publication);
 }

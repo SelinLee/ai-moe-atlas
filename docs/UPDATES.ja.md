@@ -300,6 +300,8 @@ Kimi 娘のオリジナルロック MV を追加。「雨愛」のクジラ版�
 
 ### 🗨️ スタンプとリアクション画像
 
+りんくすの LINE スタンプ6組を収録。第1弾と日常あいさつは各40点、クリスマス、ゲーム、ネクサス、アクシスは各24点で、計176点のプレビュー番号を確認しました。各組に公式カバーのリンクを掲載し、ネクサスは月詠学園の登場4コマと相互リンクしました。 [第1弾](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#links-lt-line-volume-one) · [日常あいさつ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#links-lt-line-daily-greetings) · [ネクサスのスタンプ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#links-lt-line-nexus-adventures) · [登場4コマ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#links-lt-tsukuyomi-nexus-debut)
+
 AnimaVN の表情差分5セットを追加。DeepSeek と Claude は各10点、Gemini、GPT、千問は各15点です。WebP計65点の SHA-256 を照合し、セットごとのクレジットと利用条件を掲載。 [表情差分5セット](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#animavn-five-character-expressions) · [ファイル確認記録](../content/research/2026-12-17/animavn-five-character-expressions.json)
 
 収録済みの「エレベーター対決」に制作チーム公開の表情差分を追加。キャラ8人がチェックシャツとスーツの2着を着用し、立ち絵16点と表情差分192点の固定版ファイル、SHA-256、画像寸法を照合しました。総覧、キャラ別の8フォルダー、制作チームの利用条件を掲載。 [衣装と表情差分](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#meow-ai-arena-elevator-expressions) · [ファイル確認一覧](../content/research/2026-12-16/meow-ai-arena-elevator-expressions.json)
@@ -819,6 +821,8 @@ Hermes ペットと macOS スプライト版などを固定版の資料ととも
 <a id="sources"></a>
 
 ### 📚 作者の作品と出典
+
+りんくすの制作記から「2億4千万の供物」と「FOUR SIGNS IGNITE」の YouTube 原動画を追加しました。公開サムネイル、キャラ設定、世界観と完成記念4コマへリンクします。 [2億4千万の供物](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#links-lt-240-million-offerings-original-mv) · [FOUR SIGNS IGNITE](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#links-lt-four-signs-ignite-original-mv) · [制作記](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#links-lt-axis-four-mv-production-comic)
 
 Gemini の14形態比較に最新版の Helium を反映し、改版前の集合図2点も保存。Kimi と Mistral にはそれぞれ個別立ち絵2点と比較図を追加しました。原案は ZipZipPipe、派生イラストは甶丶です。 [Gemini 14形態](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-gemini-fourteen-forms-comparison) · [Kimi 2形態](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-kimi-two-forms-comparison) · [Mistral 2形態](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-mistral-two-forms-comparison)
 

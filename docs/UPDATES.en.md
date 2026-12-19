@@ -300,6 +300,8 @@ Eleven tracks join the directory, including Fat Fish’s You There?, Claude Girl
 
 ### 🗨️ Stickers & reaction images
 
+Added six official LINE sticker sets by りんくす. The first volume and Everyday Greetings have 40 stickers each. Christmas, gaming, Nexus and Axis have 24 each. The storefronts identify 176 distinct previews across the six sets and provide their covers. The Nexus release links to his Tsukuyomi Academy debut comic. [First sticker volume](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#links-lt-line-volume-one) · [Everyday Greetings](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#links-lt-line-daily-greetings) · [Nexus stickers](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#links-lt-line-nexus-adventures) · [Nexus debut comic](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#links-lt-tsukuyomi-nexus-debut)
+
 Added AnimaVN’s five pinned expression sets: ten portraits each for DeepSeek and Claude, and fifteen each for Gemini, GPT and Qwen. Verified the SHA-256 of all 65 WebP files and linked the credits and terms for each set. [Five expression sets](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#animavn-five-character-expressions) · [File inventory](../content/research/2026-12-17/animavn-five-character-expressions.json)
 
 Connected the existing Elevator Challenge episode to the production team’s expression sheets. Eight characters have plaid-shirt and suit outfits. All 16 portraits and 192 expressions were checked for pinned file identity, SHA-256 and dimensions. The directory links to the overview, eight character folders and the producer’s terms. [Outfits and expressions](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#meow-ai-arena-elevator-expressions) · [File inventory](../content/research/2026-12-16/meow-ai-arena-elevator-expressions.json)
@@ -819,6 +821,8 @@ The LFS hashes for all 106 Whale Girl animations in the pinned seven-character p
 <a id="sources"></a>
 
 ### 📚 Creator works & sources
+
+Linked the original YouTube releases of 240 Million Offerings and FOUR SIGNS IGNITE from the creator’s production diary. Both movies link their public covers, the existing character guide and the worldbuilding comic. [240 Million Offerings](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#links-lt-240-million-offerings-original-mv) · [FOUR SIGNS IGNITE](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#links-lt-four-signs-ignite-original-mv) · [Production diary](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#links-lt-axis-four-mv-production-comic)
 
 The current Gemini lineup uses the revised Helium portrait and preserves two earlier lineups. The Kimi and Mistral entries each link two portraits and a new comparison. ZipZipPipe created the original designs, and 甶丶 drew the variants. [Gemini lineup](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-gemini-fourteen-forms-comparison) · [Two Kimi designs](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-kimi-two-forms-comparison) · [Two Mistral designs](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-mistral-two-forms-comparison)
 
