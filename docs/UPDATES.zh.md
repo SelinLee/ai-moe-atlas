@@ -36,6 +36,8 @@ SelinLee 基于社区已有角色形象，用 AI 制作三视图、参考图、�
 
 ### 🎨 角色图鉴
 
+ComfyUI 娘角色页已关联 LangCore 试玩。原图为 ZipZipPipe《一些更新》第 5 张，与工作台存档逐字节一致。站内展示和再分发仍按作者对具体图件的使用条件核对。 [ComfyUI 娘角色页](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-comfyui/) · [ComfyUI 娘模型](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs&type=langcore#langcore-ai-claude-work)
+
 收录甶丶的可灵娘。奇幻点灵画仙与科幻全息导演各有三档立绘，并附两套三视图、设定、Q 版和头像。13 张作者原图已逐件核对 SHA-256；含快手与可灵标志的图件通过作者固定版链接查看。 [可灵娘](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-kling/) · [逐件核验](../content/research/2026-12-17/fuh-kling-complete-original-set.json)
 
 复核 Gemini Notebook 社区拟人「の～とん」的作者头像，在角色页补上次日使用同一形象的作者文章。原帖标明这张头像为 AI 生成，博客发布的 833 × 833 PNG 与前次留存的 SHA-256 一致。 [の～とん词条](https://selinlee.github.io/ai-moe-atlas/zh/characters/senpibi-notebook-nooton/) · [头像核验](../content/research/2026-12-16/senpibi-nooton-author-portrait-link.json)
@@ -347,6 +349,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 <a id="rigs"></a>
 
 ### 🧩 可动模型与绑定
+
+将 LangCore 的 17 套角色包收入模型目录。每套都有试玩入口、作者原图、固定版绑定文件及逐包许可。已核对 17 张原图的 SHA-256，并确认线上试玩与仓库版本的绑定数据一致。线上使用的部分贴图转为 WebP，贴图路径另存证据。 [LangCore 模型目录](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs&type=langcore) · [工作台](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#misakago-langcore-live2d-studio)
 
 收录 Hidcote 的鲸鲸分层角色包和大颗乃two 发布的 GPT 龙娘 YSM v1.0。鲸鲸的 48 张透明图层逐件匹配固定版本，并在 LangCore Studio 中确认指针跟随。GPT 龙娘附 YSM、Blockbench 工程、公开 ZIP 和许可文件。模型目录可按 LangCore 或 YSM 过滤。 [鲸鲸分层包](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#hidcote-jingjing-langcore-rig) · [GPT 龙娘 YSM](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#daketo-gpt-dragon-ysm)
 

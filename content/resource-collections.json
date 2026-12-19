@@ -436,6 +436,90 @@
     {
       "id": "daketo-gpt-dragon-ysm",
       "format": "ysm"
+    },
+    {
+      "id": "langcore-ai-claude",
+      "format": "langcore",
+      "characterId": "zipzippipe-claude"
+    },
+    {
+      "id": "langcore-ai-claude-work",
+      "format": "langcore",
+      "characterId": "zipzippipe-comfyui"
+    },
+    {
+      "id": "langcore-ai-deepseek",
+      "format": "langcore",
+      "characterId": "zipzippipe-deepseek"
+    },
+    {
+      "id": "langcore-ai-deepseek-memo",
+      "format": "langcore",
+      "characterId": "zipzippipe-deepseek"
+    },
+    {
+      "id": "langcore-ai-deepseek-mini",
+      "format": "langcore",
+      "characterId": "zipzippipe-deepseek"
+    },
+    {
+      "id": "langcore-ai-gemini",
+      "format": "langcore",
+      "characterId": "zipzippipe-gemini"
+    },
+    {
+      "id": "langcore-ai-glm",
+      "format": "langcore",
+      "characterId": "zipzippipe-glm"
+    },
+    {
+      "id": "langcore-ai-gpt",
+      "format": "langcore",
+      "characterId": "zipzippipe-chatgpt"
+    },
+    {
+      "id": "langcore-ai-grok",
+      "format": "langcore",
+      "characterId": "zipzippipe-grok"
+    },
+    {
+      "id": "langcore-ai-hunyuan",
+      "format": "langcore",
+      "characterId": "zipzippipe-hunyuan"
+    },
+    {
+      "id": "langcore-ai-kimi",
+      "format": "langcore",
+      "characterId": "zipzippipe-kimi"
+    },
+    {
+      "id": "langcore-ai-llama",
+      "format": "langcore",
+      "characterId": "zipzippipe-llama"
+    },
+    {
+      "id": "langcore-ai-llama-cozy",
+      "format": "langcore",
+      "characterId": "zipzippipe-llama"
+    },
+    {
+      "id": "langcore-ai-mimo",
+      "format": "langcore",
+      "characterId": "fuh-mimo"
+    },
+    {
+      "id": "langcore-ai-minimax",
+      "format": "langcore",
+      "characterId": "zipzippipe-minimax"
+    },
+    {
+      "id": "langcore-ai-mistral",
+      "format": "langcore",
+      "characterId": "zipzippipe-mistral-first-portrait"
+    },
+    {
+      "id": "langcore-ai-seed",
+      "format": "langcore"
     }
   ],
   "comics": [

@@ -235138,6 +235138,16 @@
           "role": "character-credits",
           "title": "角色署名与逐包许可",
           "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/CREDITS.md"
+        },
+        {
+          "role": "studio-original-art-index",
+          "title": "LangCore · AI 娘合集原图与可编辑图层",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/README.md"
+        },
+        {
+          "role": "studio-original-sources",
+          "title": "LangCore · sources.json",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/sources.json"
         }
       ],
       "usage": "source-only",
@@ -235232,6 +235242,1281 @@
         "httpStatus": 200,
         "attemptedAt": "2026-12-19T07:33:08.228Z",
         "scope": "Bilibili confirms the creator upload and original cover. The linked release page identifies the YSM package, editable Blockbench project, scoped license and standing preview. The public ZIP matched the declared download hash and was inventoried without running game scripts."
+      }
+    },
+    {
+      "id": "langcore-ai-claude",
+      "category": "sources",
+      "publisher": "Misakago",
+      "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-claude",
+      "title": {
+        "zh": "Claude 娘 · 礼服版 · LangCore",
+        "en": "Claude Girl · Dress Version · LangCore",
+        "ja": "Claude 娘 · ドレス版 · LangCore"
+      },
+      "summary": {
+        "zh": "LangCore 工作台的 41 层角色包。条目提供试玩、固定版绑定数据、作者原帖及与存档哈希一致的立绘。",
+        "en": "A 41-layer pack in the LangCore studio, with a playable demo, pinned rig, creator’s post and hash-verified source illustration.",
+        "ja": "LangCore Studio の41レイヤーパック。試用ページ、固定版リグ、作者の原投稿、ハッシュ照合済み立ち絵にリンクします。"
+      },
+      "rights": {
+        "zh": "立绘署名 ZipZipPipe，工程逐包说明引用作者的署名与非商业分享条件。展示、改编及再分发按具体图件和作者说明核对。",
+        "en": "The pack credits ZipZipPipe for the illustration and cites the creator’s attributed, noncommercial sharing terms. Check the applicable terms for display, adaptations and redistribution for each image.",
+        "ja": "立ち絵は ZipZipPipe。パックは作者のクレジット付き非営利共有条件を引用しています。個別素材の表示・改変・再配布は作者の条件を確認してください。"
+      },
+      "sourceTitle": "LangCore Live2D Studio · Claude 娘",
+      "relations": [
+        {
+          "role": "originating-artwork",
+          "title": "ZipZipPipe · Pixiv · #3",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "pinned-base-artwork",
+          "title": "ai-claude.jpg",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-claude.jpg"
+        },
+        {
+          "role": "pinned-rig-data",
+          "title": "LangCore · rig.json",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-claude/rig.json"
+        },
+        {
+          "role": "artwork-license",
+          "title": "LICENSE.md",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-claude/LICENSE.md"
+        },
+        {
+          "role": "studio-runtime",
+          "title": "Misakago · LangCore Live2D Studio",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/README.md"
+        },
+        {
+          "role": "studio-original-art-index",
+          "title": "LangCore · AI 娘合集原图与可编辑图层",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/README.md"
+        },
+        {
+          "role": "studio-character-credits",
+          "title": "LangCore · 逐包署名",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/CREDITS.md#ai-%E5%A8%98%E5%90%88%E9%9B%86--ai-girls-collection"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": null,
+      "evidence": {
+        "path": "content/research/2026-12-19/langcore-ai-claude.json",
+        "sha256": "1594c961f39c3230dd2c8315e6e0f265f62c6aaf503e62615af46ddb74c4bdc2",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T07:55:15.199Z",
+        "scope": "The pinned original illustration matches the collection SHA-256. The pinned rig and artwork terms match their Git blobs. The public demo loaded a layer and matches the pinned rig configuration after accounting for deployed WebP texture paths."
+      }
+    },
+    {
+      "id": "langcore-ai-claude-work",
+      "category": "sources",
+      "publisher": "Misakago",
+      "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-claude-work",
+      "title": {
+        "zh": "ComfyUI 娘 · LangCore",
+        "en": "ComfyUI Girl · LangCore",
+        "ja": "ComfyUI 娘 · LangCore"
+      },
+      "summary": {
+        "zh": "LangCore 工作台的 44 层角色包。条目提供试玩、固定版绑定数据、作者原帖及与存档哈希一致的立绘。原图为 Pixiv 图集第 5 张，工程保留 ai-claude-work 包名。",
+        "en": "A 44-layer pack in the LangCore studio, with a playable demo, pinned rig, creator’s post and hash-verified source illustration. The art is on page five of the Pixiv gallery. The project retains the package ID ai-claude-work.",
+        "ja": "LangCore Studio の44レイヤーパック。試用ページ、固定版リグ、作者の原投稿、ハッシュ照合済み立ち絵にリンクします。原画は Pixiv の5枚目。パック ID は ai-claude-work です。"
+      },
+      "rights": {
+        "zh": "立绘署名 ZipZipPipe，工程逐包说明引用作者的署名与非商业分享条件。展示、改编及再分发按具体图件和作者说明核对。",
+        "en": "The pack credits ZipZipPipe for the illustration and cites the creator’s attributed, noncommercial sharing terms. Check the applicable terms for display, adaptations and redistribution for each image.",
+        "ja": "立ち絵は ZipZipPipe。パックは作者のクレジット付き非営利共有条件を引用しています。個別素材の表示・改変・再配布は作者の条件を確認してください。"
+      },
+      "sourceTitle": "LangCore Live2D Studio · ComfyUI 娘",
+      "relations": [
+        {
+          "role": "originating-artwork",
+          "title": "ZipZipPipe · Pixiv · #5",
+          "url": "https://www.pixiv.net/artworks/150718881"
+        },
+        {
+          "role": "pinned-base-artwork",
+          "title": "ai-claude-work.jpg",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-claude-work.jpg"
+        },
+        {
+          "role": "pinned-rig-data",
+          "title": "LangCore · rig.json",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-claude-work/rig.json"
+        },
+        {
+          "role": "artwork-license",
+          "title": "LICENSE.md",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-claude-work/LICENSE.md"
+        },
+        {
+          "role": "studio-runtime",
+          "title": "Misakago · LangCore Live2D Studio",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/README.md"
+        },
+        {
+          "role": "studio-original-art-index",
+          "title": "LangCore · AI 娘合集原图与可编辑图层",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/README.md"
+        },
+        {
+          "role": "studio-character-credits",
+          "title": "LangCore · 逐包署名",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/CREDITS.md#ai-%E5%A8%98%E5%90%88%E9%9B%86--ai-girls-collection"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": null,
+      "evidence": {
+        "path": "content/research/2026-12-19/langcore-ai-claude-work.json",
+        "sha256": "07adfd6ee05c1a7437b696d57740ee2b9f307c63af22ff816c92d0e7d0307543",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T07:55:13.652Z",
+        "scope": "The pinned original illustration matches the collection SHA-256. The pinned rig and artwork terms match their Git blobs. The public demo loaded a layer and matches the pinned rig configuration after accounting for deployed WebP texture paths."
+      }
+    },
+    {
+      "id": "langcore-ai-deepseek",
+      "category": "sources",
+      "publisher": "Misakago",
+      "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-deepseek",
+      "title": {
+        "zh": "DeepSeek 娘 · 女仆版 · LangCore",
+        "en": "DeepSeek Girl · Maid Version · LangCore",
+        "ja": "DeepSeek 娘 · メイド版 · LangCore"
+      },
+      "summary": {
+        "zh": "LangCore 工作台的 39 层角色包。条目提供试玩、固定版绑定数据、作者原帖及与存档哈希一致的立绘。",
+        "en": "A 39-layer pack in the LangCore studio, with a playable demo, pinned rig, creator’s post and hash-verified source illustration.",
+        "ja": "LangCore Studio の39レイヤーパック。試用ページ、固定版リグ、作者の原投稿、ハッシュ照合済み立ち絵にリンクします。"
+      },
+      "rights": {
+        "zh": "角色原案署名上善无形，女仆二次设计及立绘署名 ZipZipPipe。项目逐包说明列出 CC BY-NC-SA 4.0，相关使用须保留署名、遵守非商业与相同方式共享条件。",
+        "en": "The pack credits 上善无形 for the original whale girl and ZipZipPipe for the maid redesign and illustration. Its artwork notice lists CC BY-NC-SA 4.0, with attribution, noncommercial use and ShareAlike.",
+        "ja": "原案は上善无形、メイド版の二次デザインと立ち絵は ZipZipPipe。個別の素材条件は CC BY-NC-SA 4.0 で、クレジット、非営利、継承条件に従います。"
+      },
+      "sourceTitle": "LangCore Live2D Studio · DeepSeek 娘",
+      "relations": [
+        {
+          "role": "originating-artwork",
+          "title": "上善无形 · ZipZipPipe · Pixiv · #1",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "pinned-base-artwork",
+          "title": "ai-deepseek.jpg",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-deepseek.jpg"
+        },
+        {
+          "role": "pinned-rig-data",
+          "title": "LangCore · rig.json",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-deepseek/rig.json"
+        },
+        {
+          "role": "artwork-license",
+          "title": "LICENSE.md",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-deepseek/LICENSE.md"
+        },
+        {
+          "role": "studio-runtime",
+          "title": "Misakago · LangCore Live2D Studio",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/README.md"
+        },
+        {
+          "role": "studio-original-art-index",
+          "title": "LangCore · AI 娘合集原图与可编辑图层",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/README.md"
+        },
+        {
+          "role": "studio-character-credits",
+          "title": "LangCore · 逐包署名",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/CREDITS.md#ai-%E5%A8%98%E5%90%88%E9%9B%86--ai-girls-collection"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": null,
+      "evidence": {
+        "path": "content/research/2026-12-19/langcore-ai-deepseek.json",
+        "sha256": "8789c394dd0f9ca2f59858fb5d9e15fd141f0d39c61d9b5290b9fe560f9163a8",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T07:55:15.147Z",
+        "scope": "The pinned original illustration matches the collection SHA-256. The pinned rig and artwork terms match their Git blobs. The public demo loaded a layer and matches the pinned rig configuration after accounting for deployed WebP texture paths."
+      }
+    },
+    {
+      "id": "langcore-ai-deepseek-memo",
+      "category": "sources",
+      "publisher": "Misakago",
+      "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-deepseek-memo",
+      "title": {
+        "zh": "DeepSeek 娘 · 记事本 · LangCore",
+        "en": "DeepSeek Girl · Notebook · LangCore",
+        "ja": "DeepSeek 娘 · メモ帳 · LangCore"
+      },
+      "summary": {
+        "zh": "LangCore 工作台的 40 层角色包。条目提供试玩、固定版绑定数据、作者原帖及与存档哈希一致的立绘。",
+        "en": "A 40-layer pack in the LangCore studio, with a playable demo, pinned rig, creator’s post and hash-verified source illustration.",
+        "ja": "LangCore Studio の40レイヤーパック。試用ページ、固定版リグ、作者の原投稿、ハッシュ照合済み立ち絵にリンクします。"
+      },
+      "rights": {
+        "zh": "角色原案署名上善无形，女仆二次设计及立绘署名 ZipZipPipe。项目逐包说明列出 CC BY-NC-SA 4.0，相关使用须保留署名、遵守非商业与相同方式共享条件。",
+        "en": "The pack credits 上善无形 for the original whale girl and ZipZipPipe for the maid redesign and illustration. Its artwork notice lists CC BY-NC-SA 4.0, with attribution, noncommercial use and ShareAlike.",
+        "ja": "原案は上善无形、メイド版の二次デザインと立ち絵は ZipZipPipe。個別の素材条件は CC BY-NC-SA 4.0 で、クレジット、非営利、継承条件に従います。"
+      },
+      "sourceTitle": "LangCore Live2D Studio · DeepSeek 娘 · 记事本",
+      "relations": [
+        {
+          "role": "originating-artwork",
+          "title": "上善无形 · ZipZipPipe · Pixiv · #2",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "pinned-base-artwork",
+          "title": "ai-deepseek-memo.jpg",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-deepseek-memo.jpg"
+        },
+        {
+          "role": "pinned-rig-data",
+          "title": "LangCore · rig.json",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-deepseek-memo/rig.json"
+        },
+        {
+          "role": "artwork-license",
+          "title": "LICENSE.md",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-deepseek-memo/LICENSE.md"
+        },
+        {
+          "role": "studio-runtime",
+          "title": "Misakago · LangCore Live2D Studio",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/README.md"
+        },
+        {
+          "role": "studio-original-art-index",
+          "title": "LangCore · AI 娘合集原图与可编辑图层",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/README.md"
+        },
+        {
+          "role": "studio-character-credits",
+          "title": "LangCore · 逐包署名",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/CREDITS.md#ai-%E5%A8%98%E5%90%88%E9%9B%86--ai-girls-collection"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": null,
+      "evidence": {
+        "path": "content/research/2026-12-19/langcore-ai-deepseek-memo.json",
+        "sha256": "4fe357ea3211518441f2c9b0aedf4fb020f818323ed606621a8f6969906bb370",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T07:55:16.176Z",
+        "scope": "The pinned original illustration matches the collection SHA-256. The pinned rig and artwork terms match their Git blobs. The public demo loaded a layer and matches the pinned rig configuration after accounting for deployed WebP texture paths."
+      }
+    },
+    {
+      "id": "langcore-ai-deepseek-mini",
+      "category": "sources",
+      "publisher": "Misakago",
+      "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-deepseek-mini",
+      "title": {
+        "zh": "DeepSeek 娘 · 短裙 · LangCore",
+        "en": "DeepSeek Girl · Short Skirt · LangCore",
+        "ja": "DeepSeek 娘 · ミニスカート · LangCore"
+      },
+      "summary": {
+        "zh": "LangCore 工作台的 39 层角色包。条目提供试玩、固定版绑定数据、作者原帖及与存档哈希一致的立绘。",
+        "en": "A 39-layer pack in the LangCore studio, with a playable demo, pinned rig, creator’s post and hash-verified source illustration.",
+        "ja": "LangCore Studio の39レイヤーパック。試用ページ、固定版リグ、作者の原投稿、ハッシュ照合済み立ち絵にリンクします。"
+      },
+      "rights": {
+        "zh": "角色原案署名上善无形，女仆二次设计及立绘署名 ZipZipPipe。项目逐包说明列出 CC BY-NC-SA 4.0，相关使用须保留署名、遵守非商业与相同方式共享条件。",
+        "en": "The pack credits 上善无形 for the original whale girl and ZipZipPipe for the maid redesign and illustration. Its artwork notice lists CC BY-NC-SA 4.0, with attribution, noncommercial use and ShareAlike.",
+        "ja": "原案は上善无形、メイド版の二次デザインと立ち絵は ZipZipPipe。個別の素材条件は CC BY-NC-SA 4.0 で、クレジット、非営利、継承条件に従います。"
+      },
+      "sourceTitle": "LangCore Live2D Studio · DeepSeek 娘 · 短裙",
+      "relations": [
+        {
+          "role": "originating-artwork",
+          "title": "上善无形 · ZipZipPipe · Bilibili · #8",
+          "url": "https://www.bilibili.com/opus/1236803362705375305"
+        },
+        {
+          "role": "pinned-base-artwork",
+          "title": "ai-deepseek-mini.jpg",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-deepseek-mini.jpg"
+        },
+        {
+          "role": "pinned-rig-data",
+          "title": "LangCore · rig.json",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-deepseek-mini/rig.json"
+        },
+        {
+          "role": "artwork-license",
+          "title": "LICENSE.md",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-deepseek-mini/LICENSE.md"
+        },
+        {
+          "role": "studio-runtime",
+          "title": "Misakago · LangCore Live2D Studio",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/README.md"
+        },
+        {
+          "role": "studio-original-art-index",
+          "title": "LangCore · AI 娘合集原图与可编辑图层",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/README.md"
+        },
+        {
+          "role": "studio-character-credits",
+          "title": "LangCore · 逐包署名",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/CREDITS.md#ai-%E5%A8%98%E5%90%88%E9%9B%86--ai-girls-collection"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": null,
+      "evidence": {
+        "path": "content/research/2026-12-19/langcore-ai-deepseek-mini.json",
+        "sha256": "9ca1531c8c78892d92ad4a0f37458335aeaa552cddbc7828cc889725b0a060bc",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T07:55:16.144Z",
+        "scope": "The pinned original illustration matches the collection SHA-256. The pinned rig and artwork terms match their Git blobs. The public demo loaded a layer and matches the pinned rig configuration after accounting for deployed WebP texture paths."
+      }
+    },
+    {
+      "id": "langcore-ai-gemini",
+      "category": "sources",
+      "publisher": "Misakago",
+      "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-gemini",
+      "title": {
+        "zh": "Gemini 娘 · LangCore",
+        "en": "Gemini Girl · LangCore",
+        "ja": "Gemini 娘 · LangCore"
+      },
+      "summary": {
+        "zh": "LangCore 工作台的 39 层角色包。条目提供试玩、固定版绑定数据、作者原帖及与存档哈希一致的立绘。",
+        "en": "A 39-layer pack in the LangCore studio, with a playable demo, pinned rig, creator’s post and hash-verified source illustration.",
+        "ja": "LangCore Studio の39レイヤーパック。試用ページ、固定版リグ、作者の原投稿、ハッシュ照合済み立ち絵にリンクします。"
+      },
+      "rights": {
+        "zh": "立绘署名 ZipZipPipe，工程逐包说明引用作者的署名与非商业分享条件。展示、改编及再分发按具体图件和作者说明核对。",
+        "en": "The pack credits ZipZipPipe for the illustration and cites the creator’s attributed, noncommercial sharing terms. Check the applicable terms for display, adaptations and redistribution for each image.",
+        "ja": "立ち絵は ZipZipPipe。パックは作者のクレジット付き非営利共有条件を引用しています。個別素材の表示・改変・再配布は作者の条件を確認してください。"
+      },
+      "sourceTitle": "LangCore Live2D Studio · Gemini 娘",
+      "relations": [
+        {
+          "role": "originating-artwork",
+          "title": "ZipZipPipe · Pixiv · #5",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "pinned-base-artwork",
+          "title": "ai-gemini.jpg",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-gemini.jpg"
+        },
+        {
+          "role": "pinned-rig-data",
+          "title": "LangCore · rig.json",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-gemini/rig.json"
+        },
+        {
+          "role": "artwork-license",
+          "title": "LICENSE.md",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-gemini/LICENSE.md"
+        },
+        {
+          "role": "studio-runtime",
+          "title": "Misakago · LangCore Live2D Studio",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/README.md"
+        },
+        {
+          "role": "studio-original-art-index",
+          "title": "LangCore · AI 娘合集原图与可编辑图层",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/README.md"
+        },
+        {
+          "role": "studio-character-credits",
+          "title": "LangCore · 逐包署名",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/CREDITS.md#ai-%E5%A8%98%E5%90%88%E9%9B%86--ai-girls-collection"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": null,
+      "evidence": {
+        "path": "content/research/2026-12-19/langcore-ai-gemini.json",
+        "sha256": "e0bcef32099b099e8a39a905b737f201ba7130ce6ba3081239e72a734b5ab22f",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T07:55:16.207Z",
+        "scope": "The pinned original illustration matches the collection SHA-256. The pinned rig and artwork terms match their Git blobs. The public demo loaded a layer and matches the pinned rig configuration after accounting for deployed WebP texture paths."
+      }
+    },
+    {
+      "id": "langcore-ai-glm",
+      "category": "sources",
+      "publisher": "Misakago",
+      "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-glm",
+      "title": {
+        "zh": "GLM 娘 · LangCore",
+        "en": "GLM Girl · LangCore",
+        "ja": "GLM 娘 · LangCore"
+      },
+      "summary": {
+        "zh": "LangCore 工作台的 40 层角色包。条目提供试玩、固定版绑定数据、作者原帖及与存档哈希一致的立绘。",
+        "en": "A 40-layer pack in the LangCore studio, with a playable demo, pinned rig, creator’s post and hash-verified source illustration.",
+        "ja": "LangCore Studio の40レイヤーパック。試用ページ、固定版リグ、作者の原投稿、ハッシュ照合済み立ち絵にリンクします。"
+      },
+      "rights": {
+        "zh": "立绘署名 ZipZipPipe，工程逐包说明引用作者的署名与非商业分享条件。展示、改编及再分发按具体图件和作者说明核对。",
+        "en": "The pack credits ZipZipPipe for the illustration and cites the creator’s attributed, noncommercial sharing terms. Check the applicable terms for display, adaptations and redistribution for each image.",
+        "ja": "立ち絵は ZipZipPipe。パックは作者のクレジット付き非営利共有条件を引用しています。個別素材の表示・改変・再配布は作者の条件を確認してください。"
+      },
+      "sourceTitle": "LangCore Live2D Studio · GLM 娘",
+      "relations": [
+        {
+          "role": "originating-artwork",
+          "title": "ZipZipPipe · Pixiv · #7",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "pinned-base-artwork",
+          "title": "ai-glm.jpg",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-glm.jpg"
+        },
+        {
+          "role": "pinned-rig-data",
+          "title": "LangCore · rig.json",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-glm/rig.json"
+        },
+        {
+          "role": "artwork-license",
+          "title": "LICENSE.md",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-glm/LICENSE.md"
+        },
+        {
+          "role": "studio-runtime",
+          "title": "Misakago · LangCore Live2D Studio",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/README.md"
+        },
+        {
+          "role": "studio-original-art-index",
+          "title": "LangCore · AI 娘合集原图与可编辑图层",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/README.md"
+        },
+        {
+          "role": "studio-character-credits",
+          "title": "LangCore · 逐包署名",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/CREDITS.md#ai-%E5%A8%98%E5%90%88%E9%9B%86--ai-girls-collection"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": null,
+      "evidence": {
+        "path": "content/research/2026-12-19/langcore-ai-glm.json",
+        "sha256": "ada291bebb61c7537a8e68df2607acb3d9c49ce4572e642fdaacca9e2457b52f",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T07:55:17.173Z",
+        "scope": "The pinned original illustration matches the collection SHA-256. The pinned rig and artwork terms match their Git blobs. The public demo loaded a layer and matches the pinned rig configuration after accounting for deployed WebP texture paths."
+      }
+    },
+    {
+      "id": "langcore-ai-gpt",
+      "category": "sources",
+      "publisher": "Misakago",
+      "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-gpt",
+      "title": {
+        "zh": "GPT 娘 · LangCore",
+        "en": "GPT Girl · LangCore",
+        "ja": "GPT 娘 · LangCore"
+      },
+      "summary": {
+        "zh": "LangCore 工作台的 41 层角色包。条目提供试玩、固定版绑定数据、作者原帖及与存档哈希一致的立绘。",
+        "en": "A 41-layer pack in the LangCore studio, with a playable demo, pinned rig, creator’s post and hash-verified source illustration.",
+        "ja": "LangCore Studio の41レイヤーパック。試用ページ、固定版リグ、作者の原投稿、ハッシュ照合済み立ち絵にリンクします。"
+      },
+      "rights": {
+        "zh": "立绘署名 ZipZipPipe，工程逐包说明引用作者的署名与非商业分享条件。展示、改编及再分发按具体图件和作者说明核对。",
+        "en": "The pack credits ZipZipPipe for the illustration and cites the creator’s attributed, noncommercial sharing terms. Check the applicable terms for display, adaptations and redistribution for each image.",
+        "ja": "立ち絵は ZipZipPipe。パックは作者のクレジット付き非営利共有条件を引用しています。個別素材の表示・改変・再配布は作者の条件を確認してください。"
+      },
+      "sourceTitle": "LangCore Live2D Studio · GPT 娘",
+      "relations": [
+        {
+          "role": "originating-artwork",
+          "title": "ZipZipPipe · Pixiv · #4",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "pinned-base-artwork",
+          "title": "ai-gpt.jpg",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-gpt.jpg"
+        },
+        {
+          "role": "pinned-rig-data",
+          "title": "LangCore · rig.json",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-gpt/rig.json"
+        },
+        {
+          "role": "artwork-license",
+          "title": "LICENSE.md",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-gpt/LICENSE.md"
+        },
+        {
+          "role": "studio-runtime",
+          "title": "Misakago · LangCore Live2D Studio",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/README.md"
+        },
+        {
+          "role": "studio-original-art-index",
+          "title": "LangCore · AI 娘合集原图与可编辑图层",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/README.md"
+        },
+        {
+          "role": "studio-character-credits",
+          "title": "LangCore · 逐包署名",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/CREDITS.md#ai-%E5%A8%98%E5%90%88%E9%9B%86--ai-girls-collection"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": null,
+      "evidence": {
+        "path": "content/research/2026-12-19/langcore-ai-gpt.json",
+        "sha256": "9e3af1a827f7140262b730a83fa42c25d32665ca2b4f597e4dc3f96dd2cce2ac",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T07:55:17.211Z",
+        "scope": "The pinned original illustration matches the collection SHA-256. The pinned rig and artwork terms match their Git blobs. The public demo loaded a layer and matches the pinned rig configuration after accounting for deployed WebP texture paths."
+      }
+    },
+    {
+      "id": "langcore-ai-grok",
+      "category": "sources",
+      "publisher": "Misakago",
+      "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-grok",
+      "title": {
+        "zh": "Grok 娘 · LangCore",
+        "en": "Grok Girl · LangCore",
+        "ja": "Grok 娘 · LangCore"
+      },
+      "summary": {
+        "zh": "LangCore 工作台的 41 层角色包。条目提供试玩、固定版绑定数据、作者原帖及与存档哈希一致的立绘。",
+        "en": "A 41-layer pack in the LangCore studio, with a playable demo, pinned rig, creator’s post and hash-verified source illustration.",
+        "ja": "LangCore Studio の41レイヤーパック。試用ページ、固定版リグ、作者の原投稿、ハッシュ照合済み立ち絵にリンクします。"
+      },
+      "rights": {
+        "zh": "立绘署名 ZipZipPipe，工程逐包说明引用作者的署名与非商业分享条件。展示、改编及再分发按具体图件和作者说明核对。",
+        "en": "The pack credits ZipZipPipe for the illustration and cites the creator’s attributed, noncommercial sharing terms. Check the applicable terms for display, adaptations and redistribution for each image.",
+        "ja": "立ち絵は ZipZipPipe。パックは作者のクレジット付き非営利共有条件を引用しています。個別素材の表示・改変・再配布は作者の条件を確認してください。"
+      },
+      "sourceTitle": "LangCore Live2D Studio · Grok 娘",
+      "relations": [
+        {
+          "role": "originating-artwork",
+          "title": "ZipZipPipe · Pixiv · #8",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "pinned-base-artwork",
+          "title": "ai-grok.jpg",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-grok.jpg"
+        },
+        {
+          "role": "pinned-rig-data",
+          "title": "LangCore · rig.json",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-grok/rig.json"
+        },
+        {
+          "role": "artwork-license",
+          "title": "LICENSE.md",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-grok/LICENSE.md"
+        },
+        {
+          "role": "studio-runtime",
+          "title": "Misakago · LangCore Live2D Studio",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/README.md"
+        },
+        {
+          "role": "studio-original-art-index",
+          "title": "LangCore · AI 娘合集原图与可编辑图层",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/README.md"
+        },
+        {
+          "role": "studio-character-credits",
+          "title": "LangCore · 逐包署名",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/CREDITS.md#ai-%E5%A8%98%E5%90%88%E9%9B%86--ai-girls-collection"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": null,
+      "evidence": {
+        "path": "content/research/2026-12-19/langcore-ai-grok.json",
+        "sha256": "5a3b662fafa8024408b977b7d7a94cafce2bedb3cbd7d2d2c9603f948e42954a",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T07:55:17.173Z",
+        "scope": "The pinned original illustration matches the collection SHA-256. The pinned rig and artwork terms match their Git blobs. The public demo loaded a layer and matches the pinned rig configuration after accounting for deployed WebP texture paths."
+      }
+    },
+    {
+      "id": "langcore-ai-hunyuan",
+      "category": "sources",
+      "publisher": "Misakago",
+      "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-hunyuan",
+      "title": {
+        "zh": "混元娘 · LangCore",
+        "en": "Hunyuan Girl · LangCore",
+        "ja": "混元娘 · LangCore"
+      },
+      "summary": {
+        "zh": "LangCore 工作台的 41 层角色包。条目提供试玩、固定版绑定数据、作者原帖及与存档哈希一致的立绘。",
+        "en": "A 41-layer pack in the LangCore studio, with a playable demo, pinned rig, creator’s post and hash-verified source illustration.",
+        "ja": "LangCore Studio の41レイヤーパック。試用ページ、固定版リグ、作者の原投稿、ハッシュ照合済み立ち絵にリンクします。"
+      },
+      "rights": {
+        "zh": "立绘署名 ZipZipPipe，工程逐包说明引用作者的署名与非商业分享条件。展示、改编及再分发按具体图件和作者说明核对。",
+        "en": "The pack credits ZipZipPipe for the illustration and cites the creator’s attributed, noncommercial sharing terms. Check the applicable terms for display, adaptations and redistribution for each image.",
+        "ja": "立ち絵は ZipZipPipe。パックは作者のクレジット付き非営利共有条件を引用しています。個別素材の表示・改変・再配布は作者の条件を確認してください。"
+      },
+      "sourceTitle": "LangCore Live2D Studio · 混元娘",
+      "relations": [
+        {
+          "role": "originating-artwork",
+          "title": "ZipZipPipe · Pixiv · #4",
+          "url": "https://www.pixiv.net/artworks/150718881"
+        },
+        {
+          "role": "pinned-base-artwork",
+          "title": "ai-hunyuan.jpg",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-hunyuan.jpg"
+        },
+        {
+          "role": "pinned-rig-data",
+          "title": "LangCore · rig.json",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-hunyuan/rig.json"
+        },
+        {
+          "role": "artwork-license",
+          "title": "LICENSE.md",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-hunyuan/LICENSE.md"
+        },
+        {
+          "role": "studio-runtime",
+          "title": "Misakago · LangCore Live2D Studio",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/README.md"
+        },
+        {
+          "role": "studio-original-art-index",
+          "title": "LangCore · AI 娘合集原图与可编辑图层",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/README.md"
+        },
+        {
+          "role": "studio-character-credits",
+          "title": "LangCore · 逐包署名",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/CREDITS.md#ai-%E5%A8%98%E5%90%88%E9%9B%86--ai-girls-collection"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": null,
+      "evidence": {
+        "path": "content/research/2026-12-19/langcore-ai-hunyuan.json",
+        "sha256": "6cc09865c8eb9b29477af70fdcaf2ef9906f315c694cd543d002841c7710da80",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T07:55:18.167Z",
+        "scope": "The pinned original illustration matches the collection SHA-256. The pinned rig and artwork terms match their Git blobs. The public demo loaded a layer and matches the pinned rig configuration after accounting for deployed WebP texture paths."
+      }
+    },
+    {
+      "id": "langcore-ai-kimi",
+      "category": "sources",
+      "publisher": "Misakago",
+      "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-kimi",
+      "title": {
+        "zh": "Kimi 娘 · LangCore",
+        "en": "Kimi Girl · LangCore",
+        "ja": "Kimi 娘 · LangCore"
+      },
+      "summary": {
+        "zh": "LangCore 工作台的 41 层角色包。条目提供试玩、固定版绑定数据、作者原帖及与存档哈希一致的立绘。",
+        "en": "A 41-layer pack in the LangCore studio, with a playable demo, pinned rig, creator’s post and hash-verified source illustration.",
+        "ja": "LangCore Studio の41レイヤーパック。試用ページ、固定版リグ、作者の原投稿、ハッシュ照合済み立ち絵にリンクします。"
+      },
+      "rights": {
+        "zh": "立绘署名 ZipZipPipe，工程逐包说明引用作者的署名与非商业分享条件。展示、改编及再分发按具体图件和作者说明核对。",
+        "en": "The pack credits ZipZipPipe for the illustration and cites the creator’s attributed, noncommercial sharing terms. Check the applicable terms for display, adaptations and redistribution for each image.",
+        "ja": "立ち絵は ZipZipPipe。パックは作者のクレジット付き非営利共有条件を引用しています。個別素材の表示・改変・再配布は作者の条件を確認してください。"
+      },
+      "sourceTitle": "LangCore Live2D Studio · Kimi 娘",
+      "relations": [
+        {
+          "role": "originating-artwork",
+          "title": "ZipZipPipe · Pixiv · #6",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "pinned-base-artwork",
+          "title": "ai-kimi.jpg",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-kimi.jpg"
+        },
+        {
+          "role": "pinned-rig-data",
+          "title": "LangCore · rig.json",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-kimi/rig.json"
+        },
+        {
+          "role": "artwork-license",
+          "title": "LICENSE.md",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-kimi/LICENSE.md"
+        },
+        {
+          "role": "studio-runtime",
+          "title": "Misakago · LangCore Live2D Studio",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/README.md"
+        },
+        {
+          "role": "studio-original-art-index",
+          "title": "LangCore · AI 娘合集原图与可编辑图层",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/README.md"
+        },
+        {
+          "role": "studio-character-credits",
+          "title": "LangCore · 逐包署名",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/CREDITS.md#ai-%E5%A8%98%E5%90%88%E9%9B%86--ai-girls-collection"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": null,
+      "evidence": {
+        "path": "content/research/2026-12-19/langcore-ai-kimi.json",
+        "sha256": "ddb6afeaa1d01575f956b6664533d70ba0309135ac9de88e4469f5c766060429",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T07:55:18.206Z",
+        "scope": "The pinned original illustration matches the collection SHA-256. The pinned rig and artwork terms match their Git blobs. The public demo loaded a layer and matches the pinned rig configuration after accounting for deployed WebP texture paths."
+      }
+    },
+    {
+      "id": "langcore-ai-llama",
+      "category": "sources",
+      "publisher": "Misakago",
+      "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-llama",
+      "title": {
+        "zh": "Llama 娘 · LangCore",
+        "en": "Llama Girl · LangCore",
+        "ja": "Llama 娘 · LangCore"
+      },
+      "summary": {
+        "zh": "LangCore 工作台的 39 层角色包。条目提供试玩、固定版绑定数据、作者原帖及与存档哈希一致的立绘。",
+        "en": "A 39-layer pack in the LangCore studio, with a playable demo, pinned rig, creator’s post and hash-verified source illustration.",
+        "ja": "LangCore Studio の39レイヤーパック。試用ページ、固定版リグ、作者の原投稿、ハッシュ照合済み立ち絵にリンクします。"
+      },
+      "rights": {
+        "zh": "立绘署名 ZipZipPipe，工程逐包说明引用作者的署名与非商业分享条件。展示、改编及再分发按具体图件和作者说明核对。",
+        "en": "The pack credits ZipZipPipe for the illustration and cites the creator’s attributed, noncommercial sharing terms. Check the applicable terms for display, adaptations and redistribution for each image.",
+        "ja": "立ち絵は ZipZipPipe。パックは作者のクレジット付き非営利共有条件を引用しています。個別素材の表示・改変・再配布は作者の条件を確認してください。"
+      },
+      "sourceTitle": "LangCore Live2D Studio · Llama 娘",
+      "relations": [
+        {
+          "role": "originating-artwork",
+          "title": "ZipZipPipe · Pixiv · #14",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "pinned-base-artwork",
+          "title": "ai-llama.jpg",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-llama.jpg"
+        },
+        {
+          "role": "pinned-rig-data",
+          "title": "LangCore · rig.json",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-llama/rig.json"
+        },
+        {
+          "role": "artwork-license",
+          "title": "LICENSE.md",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-llama/LICENSE.md"
+        },
+        {
+          "role": "studio-runtime",
+          "title": "Misakago · LangCore Live2D Studio",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/README.md"
+        },
+        {
+          "role": "studio-original-art-index",
+          "title": "LangCore · AI 娘合集原图与可编辑图层",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/README.md"
+        },
+        {
+          "role": "studio-character-credits",
+          "title": "LangCore · 逐包署名",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/CREDITS.md#ai-%E5%A8%98%E5%90%88%E9%9B%86--ai-girls-collection"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": null,
+      "evidence": {
+        "path": "content/research/2026-12-19/langcore-ai-llama.json",
+        "sha256": "a9d499f18911d9e9a7da2496ec98905365f1a784e415980c359789f0257fe0d2",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T07:55:18.239Z",
+        "scope": "The pinned original illustration matches the collection SHA-256. The pinned rig and artwork terms match their Git blobs. The public demo loaded a layer and matches the pinned rig configuration after accounting for deployed WebP texture paths."
+      }
+    },
+    {
+      "id": "langcore-ai-llama-cozy",
+      "category": "sources",
+      "publisher": "Misakago",
+      "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-llama-cozy",
+      "title": {
+        "zh": "Llama 娘 · 插兜 · LangCore",
+        "en": "Llama Girl · Hands in Pockets · LangCore",
+        "ja": "Llama 娘 · ポケットに手 · LangCore"
+      },
+      "summary": {
+        "zh": "LangCore 工作台的 39 层角色包。条目提供试玩、固定版绑定数据、作者原帖及与存档哈希一致的立绘。",
+        "en": "A 39-layer pack in the LangCore studio, with a playable demo, pinned rig, creator’s post and hash-verified source illustration.",
+        "ja": "LangCore Studio の39レイヤーパック。試用ページ、固定版リグ、作者の原投稿、ハッシュ照合済み立ち絵にリンクします。"
+      },
+      "rights": {
+        "zh": "立绘署名 ZipZipPipe，工程逐包说明引用作者的署名与非商业分享条件。展示、改编及再分发按具体图件和作者说明核对。",
+        "en": "The pack credits ZipZipPipe for the illustration and cites the creator’s attributed, noncommercial sharing terms. Check the applicable terms for display, adaptations and redistribution for each image.",
+        "ja": "立ち絵は ZipZipPipe。パックは作者のクレジット付き非営利共有条件を引用しています。個別素材の表示・改変・再配布は作者の条件を確認してください。"
+      },
+      "sourceTitle": "LangCore Live2D Studio · Llama 娘 · 插兜",
+      "relations": [
+        {
+          "role": "originating-artwork",
+          "title": "ZipZipPipe · Pixiv · #15",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "pinned-base-artwork",
+          "title": "ai-llama-cozy.jpg",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-llama-cozy.jpg"
+        },
+        {
+          "role": "pinned-rig-data",
+          "title": "LangCore · rig.json",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-llama-cozy/rig.json"
+        },
+        {
+          "role": "artwork-license",
+          "title": "LICENSE.md",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-llama-cozy/LICENSE.md"
+        },
+        {
+          "role": "studio-runtime",
+          "title": "Misakago · LangCore Live2D Studio",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/README.md"
+        },
+        {
+          "role": "studio-original-art-index",
+          "title": "LangCore · AI 娘合集原图与可编辑图层",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/README.md"
+        },
+        {
+          "role": "studio-character-credits",
+          "title": "LangCore · 逐包署名",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/CREDITS.md#ai-%E5%A8%98%E5%90%88%E9%9B%86--ai-girls-collection"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": null,
+      "evidence": {
+        "path": "content/research/2026-12-19/langcore-ai-llama-cozy.json",
+        "sha256": "ad31b31077327134d810cfc095df97ddb81dc8dca1b67dc65fa6eef1427cc807",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T07:55:19.285Z",
+        "scope": "The pinned original illustration matches the collection SHA-256. The pinned rig and artwork terms match their Git blobs. The public demo loaded a layer and matches the pinned rig configuration after accounting for deployed WebP texture paths."
+      }
+    },
+    {
+      "id": "langcore-ai-mimo",
+      "category": "sources",
+      "publisher": "Misakago",
+      "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-mimo",
+      "title": {
+        "zh": "MiMo 娘 · LangCore",
+        "en": "MiMo Girl · LangCore",
+        "ja": "MiMo 娘 · LangCore"
+      },
+      "summary": {
+        "zh": "LangCore 工作台的 39 层角色包。条目提供试玩、固定版绑定数据、作者原帖及与存档哈希一致的立绘。",
+        "en": "A 39-layer pack in the LangCore studio, with a playable demo, pinned rig, creator’s post and hash-verified source illustration.",
+        "ja": "LangCore Studio の39レイヤーパック。試用ページ、固定版リグ、作者の原投稿、ハッシュ照合済み立ち絵にリンクします。"
+      },
+      "rights": {
+        "zh": "立绘署名甶丶。逐包说明记录作者声明为 CC BY-NC，原帖未标明版本。该入口保留原帖、绑定数据与逐包使用说明。",
+        "en": "The illustration is credited to 甶丶. The pack records the creator’s CC BY-NC declaration with no version stated in the original. The entry links the original post, rig data and pack terms.",
+        "ja": "立ち絵は甶丶。個別パックには、バージョン指定のない作者の CC BY-NC 表記が記載されています。原投稿、リグ、素材条件へリンクします。"
+      },
+      "sourceTitle": "LangCore Live2D Studio · MiMo 娘",
+      "relations": [
+        {
+          "role": "originating-artwork",
+          "title": "甶丶 · Bilibili",
+          "url": "https://www.bilibili.com/opus/1242097128919007239"
+        },
+        {
+          "role": "pinned-base-artwork",
+          "title": "ai-mimo.png",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-mimo.png"
+        },
+        {
+          "role": "pinned-rig-data",
+          "title": "LangCore · rig.json",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-mimo/rig.json"
+        },
+        {
+          "role": "artwork-license",
+          "title": "LICENSE.md",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-mimo/LICENSE.md"
+        },
+        {
+          "role": "studio-runtime",
+          "title": "Misakago · LangCore Live2D Studio",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/README.md"
+        },
+        {
+          "role": "studio-original-art-index",
+          "title": "LangCore · AI 娘合集原图与可编辑图层",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/README.md"
+        },
+        {
+          "role": "studio-character-credits",
+          "title": "LangCore · 逐包署名",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/CREDITS.md#ai-%E5%A8%98%E5%90%88%E9%9B%86--ai-girls-collection"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": null,
+      "evidence": {
+        "path": "content/research/2026-12-19/langcore-ai-mimo.json",
+        "sha256": "35ca41759fe6471c281221ee96cfc39f6d1380b7fc6fc8bdfeb74b337cbdcb3b",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T07:55:19.233Z",
+        "scope": "The pinned original illustration matches the collection SHA-256. The pinned rig and artwork terms match their Git blobs. The public demo loaded a layer and matches the pinned rig configuration after accounting for deployed WebP texture paths."
+      }
+    },
+    {
+      "id": "langcore-ai-minimax",
+      "category": "sources",
+      "publisher": "Misakago",
+      "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-minimax",
+      "title": {
+        "zh": "MiniMax 娘 · LangCore",
+        "en": "MiniMax Girl · LangCore",
+        "ja": "MiniMax 娘 · LangCore"
+      },
+      "summary": {
+        "zh": "LangCore 工作台的 41 层角色包。条目提供试玩、固定版绑定数据、作者原帖及与存档哈希一致的立绘。",
+        "en": "A 41-layer pack in the LangCore studio, with a playable demo, pinned rig, creator’s post and hash-verified source illustration.",
+        "ja": "LangCore Studio の41レイヤーパック。試用ページ、固定版リグ、作者の原投稿、ハッシュ照合済み立ち絵にリンクします。"
+      },
+      "rights": {
+        "zh": "立绘署名 ZipZipPipe，工程逐包说明引用作者的署名与非商业分享条件。展示、改编及再分发按具体图件和作者说明核对。",
+        "en": "The pack credits ZipZipPipe for the illustration and cites the creator’s attributed, noncommercial sharing terms. Check the applicable terms for display, adaptations and redistribution for each image.",
+        "ja": "立ち絵は ZipZipPipe。パックは作者のクレジット付き非営利共有条件を引用しています。個別素材の表示・改変・再配布は作者の条件を確認してください。"
+      },
+      "sourceTitle": "LangCore Live2D Studio · MiniMax 娘",
+      "relations": [
+        {
+          "role": "originating-artwork",
+          "title": "ZipZipPipe · Pixiv · #16",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "pinned-base-artwork",
+          "title": "ai-minimax.jpg",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-minimax.jpg"
+        },
+        {
+          "role": "pinned-rig-data",
+          "title": "LangCore · rig.json",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-minimax/rig.json"
+        },
+        {
+          "role": "artwork-license",
+          "title": "LICENSE.md",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-minimax/LICENSE.md"
+        },
+        {
+          "role": "studio-runtime",
+          "title": "Misakago · LangCore Live2D Studio",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/README.md"
+        },
+        {
+          "role": "studio-original-art-index",
+          "title": "LangCore · AI 娘合集原图与可编辑图层",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/README.md"
+        },
+        {
+          "role": "studio-character-credits",
+          "title": "LangCore · 逐包署名",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/CREDITS.md#ai-%E5%A8%98%E5%90%88%E9%9B%86--ai-girls-collection"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": null,
+      "evidence": {
+        "path": "content/research/2026-12-19/langcore-ai-minimax.json",
+        "sha256": "a05dbff313296327360a80edbb26b293d0983ad7b5e3a72e3409c5c6185d0ecd",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T07:55:19.213Z",
+        "scope": "The pinned original illustration matches the collection SHA-256. The pinned rig and artwork terms match their Git blobs. The public demo loaded a layer and matches the pinned rig configuration after accounting for deployed WebP texture paths."
+      }
+    },
+    {
+      "id": "langcore-ai-mistral",
+      "category": "sources",
+      "publisher": "Misakago",
+      "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-mistral",
+      "title": {
+        "zh": "Mistral 法棍猫娘 · LangCore",
+        "en": "Mistral Baguette Catgirl · LangCore",
+        "ja": "Mistral バゲット猫娘 · LangCore"
+      },
+      "summary": {
+        "zh": "LangCore 工作台的 40 层角色包。条目提供试玩、固定版绑定数据、作者原帖及与存档哈希一致的立绘。",
+        "en": "A 40-layer pack in the LangCore studio, with a playable demo, pinned rig, creator’s post and hash-verified source illustration.",
+        "ja": "LangCore Studio の40レイヤーパック。試用ページ、固定版リグ、作者の原投稿、ハッシュ照合済み立ち絵にリンクします。"
+      },
+      "rights": {
+        "zh": "立绘署名 ZipZipPipe，工程逐包说明引用作者的署名与非商业分享条件。展示、改编及再分发按具体图件和作者说明核对。",
+        "en": "The pack credits ZipZipPipe for the illustration and cites the creator’s attributed, noncommercial sharing terms. Check the applicable terms for display, adaptations and redistribution for each image.",
+        "ja": "立ち絵は ZipZipPipe。パックは作者のクレジット付き非営利共有条件を引用しています。個別素材の表示・改変・再配布は作者の条件を確認してください。"
+      },
+      "sourceTitle": "LangCore Live2D Studio · Mistral 娘",
+      "relations": [
+        {
+          "role": "originating-artwork",
+          "title": "ZipZipPipe · Pixiv · #10",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "pinned-base-artwork",
+          "title": "ai-mistral.jpg",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-mistral.jpg"
+        },
+        {
+          "role": "pinned-rig-data",
+          "title": "LangCore · rig.json",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-mistral/rig.json"
+        },
+        {
+          "role": "artwork-license",
+          "title": "LICENSE.md",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-mistral/LICENSE.md"
+        },
+        {
+          "role": "studio-runtime",
+          "title": "Misakago · LangCore Live2D Studio",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/README.md"
+        },
+        {
+          "role": "studio-original-art-index",
+          "title": "LangCore · AI 娘合集原图与可编辑图层",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/README.md"
+        },
+        {
+          "role": "studio-character-credits",
+          "title": "LangCore · 逐包署名",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/CREDITS.md#ai-%E5%A8%98%E5%90%88%E9%9B%86--ai-girls-collection"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": null,
+      "evidence": {
+        "path": "content/research/2026-12-19/langcore-ai-mistral.json",
+        "sha256": "359c2cb8d940bf2028b9a647e6f6337406b55465990cef35d83909fc41c73b5b",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T07:55:20.270Z",
+        "scope": "The pinned original illustration matches the collection SHA-256. The pinned rig and artwork terms match their Git blobs. The public demo loaded a layer and matches the pinned rig configuration after accounting for deployed WebP texture paths."
+      }
+    },
+    {
+      "id": "langcore-ai-seed",
+      "category": "sources",
+      "publisher": "Misakago",
+      "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-seed",
+      "title": {
+        "zh": "Seedance 娘 · LangCore",
+        "en": "Seedance Girl · LangCore",
+        "ja": "Seedance 娘 · LangCore"
+      },
+      "summary": {
+        "zh": "LangCore 工作台的 41 层角色包。条目提供试玩、固定版绑定数据、作者原帖及与存档哈希一致的立绘。",
+        "en": "A 41-layer pack in the LangCore studio, with a playable demo, pinned rig, creator’s post and hash-verified source illustration.",
+        "ja": "LangCore Studio の41レイヤーパック。試用ページ、固定版リグ、作者の原投稿、ハッシュ照合済み立ち絵にリンクします。"
+      },
+      "rights": {
+        "zh": "立绘署名 ZipZipPipe，工程逐包说明引用作者的署名与非商业分享条件。展示、改编及再分发按具体图件和作者说明核对。",
+        "en": "The pack credits ZipZipPipe for the illustration and cites the creator’s attributed, noncommercial sharing terms. Check the applicable terms for display, adaptations and redistribution for each image.",
+        "ja": "立ち絵は ZipZipPipe。パックは作者のクレジット付き非営利共有条件を引用しています。個別素材の表示・改変・再配布は作者の条件を確認してください。"
+      },
+      "sourceTitle": "LangCore Live2D Studio · Seedance 娘",
+      "relations": [
+        {
+          "role": "originating-artwork",
+          "title": "ZipZipPipe · Pixiv · #11",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "pinned-base-artwork",
+          "title": "ai-seed.jpg",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-seed.jpg"
+        },
+        {
+          "role": "pinned-rig-data",
+          "title": "LangCore · rig.json",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-seed/rig.json"
+        },
+        {
+          "role": "artwork-license",
+          "title": "LICENSE.md",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-seed/LICENSE.md"
+        },
+        {
+          "role": "studio-runtime",
+          "title": "Misakago · LangCore Live2D Studio",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/README.md"
+        },
+        {
+          "role": "studio-original-art-index",
+          "title": "LangCore · AI 娘合集原图与可编辑图层",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/README.md"
+        },
+        {
+          "role": "studio-character-credits",
+          "title": "LangCore · 逐包署名",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/CREDITS.md#ai-%E5%A8%98%E5%90%88%E9%9B%86--ai-girls-collection"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": null,
+      "evidence": {
+        "path": "content/research/2026-12-19/langcore-ai-seed.json",
+        "sha256": "84fecdd29804e5f5efb23c0c871d8d33c3989068fbb6355ad60b278e5ceab0c2",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T07:55:20.212Z",
+        "scope": "The pinned original illustration matches the collection SHA-256. The pinned rig and artwork terms match their Git blobs. The public demo loaded a layer and matches the pinned rig configuration after accounting for deployed WebP texture paths."
       }
     }
   ],

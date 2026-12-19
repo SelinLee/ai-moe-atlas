@@ -1,0 +1,309 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "publisher": "Misakago",
+  "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-mimo",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T07:55:19.233Z",
+  "originalDeclaration": {
+    "id": "ai-mimo",
+    "file": "ai-mimo.png",
+    "sha256": "93e675bcee1937c06c6b621e84e16dd276420d60b651b3e9cc0928372c6f0cf1",
+    "source": "https://www.bilibili.com/opus/1242097128919007239",
+    "page": null,
+    "license": "../../public/characters/ai-mimo/LICENSE.md",
+    "displayPage": null
+  },
+  "hostCommit": "4277af990ea4eb9384a86b8e243709d49cc2f598",
+  "treeSha256": "103c191f7c1ec2fa50fb083eb289122c7786899efae52bbc7c680130e5373e26",
+  "author": {
+    "name": "甶丶",
+    "role": "character design and illustration"
+  },
+  "rigFormat": {
+    "schema": 2,
+    "width": 1152,
+    "height": 1536,
+    "parts": 39,
+    "name": "ai-mimo-nb3-native-rgba"
+  },
+  "scope": "The pinned original illustration matches the collection SHA-256. The pinned rig and artwork terms match their Git blobs. The public demo loaded a layer and matches the pinned rig configuration after accounting for deployed WebP texture paths.",
+  "sources": [
+    {
+      "id": "langcore-ai-mimo",
+      "publisher": "Misakago",
+      "kind": "langcore-source-artwork",
+      "publication": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-mimo",
+      "sourceUrl": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-mimo.png",
+      "document": {
+        "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-mimo.png",
+        "sha256": "93e675bcee1937c06c6b621e84e16dd276420d60b651b3e9cc0928372c6f0cf1",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T07:46:42.249Z"
+      },
+      "image": {
+        "path": "artwork/ai-girls/ai-mimo.png",
+        "url": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-mimo.png",
+        "publication": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-mimo.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T07:46:42.249Z",
+        "sha256": "93e675bcee1937c06c6b621e84e16dd276420d60b651b3e9cc0928372c6f0cf1",
+        "gitBlobSha": "e4e6eb86e91df08f7010df819cc94800dcef45e0",
+        "bytes": 1177875,
+        "width": 1024,
+        "height": 1536,
+        "format": "png",
+        "finalUrl": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-mimo.png"
+      },
+      "rig": {
+        "path": "public/characters/ai-mimo/rig.json",
+        "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-mimo/rig.json",
+        "rawUrl": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-mimo/rig.json",
+        "commit": "4277af990ea4eb9384a86b8e243709d49cc2f598",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-19T07:55:09.861Z",
+        "sourceSha256": "bebb26eee7ddd042c057475ec3f03d7f8fae3ed3157b802534074b83ce757930",
+        "bytes": 17966,
+        "gitBlobSha": "5552e56dc07f8cde3431caf95961e952b9e14ac5"
+      },
+      "license": {
+        "path": "public/characters/ai-mimo/LICENSE.md",
+        "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-mimo/LICENSE.md",
+        "rawUrl": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-mimo/LICENSE.md",
+        "commit": "4277af990ea4eb9384a86b8e243709d49cc2f598",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-19T07:55:09.856Z",
+        "sourceSha256": "1e74503cd216c2cdbd53c8a7dbb56bd9f6fb35687317d67568b5a38e4c45a1c0",
+        "bytes": 2561,
+        "gitBlobSha": "23f967d12b5ad4294af19bc7eacf3682c41b4253"
+      },
+      "runtime": {
+        "id": "ai-mimo",
+        "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-mimo",
+        "finalUrl": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-mimo",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T07:55:19.233Z",
+        "title": "LangCore Live2D Studio · MiMo 娘",
+        "rig": {
+          "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/characters/ai-mimo/rig.json",
+          "httpStatus": 200,
+          "sha256": "7177d4d23ef2f88d52fef9b9f72bdfc7ce7e722dd5d0fdcaf82ba40dae6a7660",
+          "observedAt": "2026-12-19T07:57:47.367Z",
+          "pinnedSha256": "bebb26eee7ddd042c057475ec3f03d7f8fae3ed3157b802534074b83ce757930",
+          "sameRigConfiguration": true,
+          "optimizedWebpLayers": 39,
+          "aliases": [
+            {
+              "part": "back_hair",
+              "source": "./characters/ai-mimo/parts/back_hair.png",
+              "deployed": "./assets/opt/characters/ai-mimo/parts/back_hair.b5e25514.webp"
+            },
+            {
+              "part": "body_inner",
+              "source": "./characters/ai-mimo/parts/body_inner.png",
+              "deployed": "./assets/opt/characters/ai-mimo/parts/body_inner.e9c7197b.webp"
+            },
+            {
+              "part": "neck_shadow",
+              "source": "./characters/ai-mimo/parts/neck_shadow.png",
+              "deployed": "./assets/opt/characters/ai-mimo/parts/neck_shadow.ecca5801.webp"
+            },
+            {
+              "part": "skirt_pleated",
+              "source": "./characters/ai-mimo/parts/skirt_pleated.png",
+              "deployed": "./assets/opt/characters/ai-mimo/parts/skirt_pleated.26824d62.webp"
+            },
+            {
+              "part": "jacket_torso",
+              "source": "./characters/ai-mimo/parts/jacket_torso.png",
+              "deployed": "./assets/opt/characters/ai-mimo/parts/jacket_torso.55751dab.webp"
+            },
+            {
+              "part": "collar_front",
+              "source": "./characters/ai-mimo/parts/collar_front.png",
+              "deployed": "./assets/opt/characters/ai-mimo/parts/collar_front.24e5a835.webp"
+            },
+            {
+              "part": "plush_bunny",
+              "source": "./characters/ai-mimo/parts/plush_bunny.png",
+              "deployed": "./assets/opt/characters/ai-mimo/parts/plush_bunny.12082cd9.webp"
+            },
+            {
+              "part": "arm_R",
+              "source": "./characters/ai-mimo/parts/arm_R.png",
+              "deployed": "./assets/opt/characters/ai-mimo/parts/arm_R.92fd133f.webp"
+            },
+            {
+              "part": "arm_L",
+              "source": "./characters/ai-mimo/parts/arm_L.png",
+              "deployed": "./assets/opt/characters/ai-mimo/parts/arm_L.a4c28443.webp"
+            },
+            {
+              "part": "face_base",
+              "source": "./characters/ai-mimo/parts/face_base.png",
+              "deployed": "./assets/opt/characters/ai-mimo/parts/face_base.74f6a6c5.webp"
+            },
+            {
+              "part": "nose",
+              "source": "./characters/ai-mimo/parts/nose.png",
+              "deployed": "./assets/opt/characters/ai-mimo/parts/nose.79afb4d6.webp"
+            },
+            {
+              "part": "eye_R_sclera",
+              "source": "./characters/ai-mimo/parts/eye_R_sclera.png",
+              "deployed": "./assets/opt/characters/ai-mimo/parts/eye_R_sclera.fb4fa4ed.webp"
+            },
+            {
+              "part": "eye_R_iris",
+              "source": "./characters/ai-mimo/parts/eye_R_iris.png",
+              "deployed": "./assets/opt/characters/ai-mimo/parts/eye_R_iris.526e43cc.webp"
+            },
+            {
+              "part": "eye_R_highlight_main",
+              "source": "./characters/ai-mimo/parts/eye_R_highlight_main.png",
+              "deployed": "./assets/opt/characters/ai-mimo/parts/eye_R_highlight_main.a68f0776.webp"
+            },
+            {
+              "part": "eye_R_starry",
+              "source": "./characters/ai-mimo/parts/eye_R_starry.png",
+              "deployed": "./assets/opt/characters/ai-mimo/parts/eye_R_starry.b9e21689.webp"
+            },
+            {
+              "part": "eye_R_lashes_lower",
+              "source": "./characters/ai-mimo/parts/eye_R_lashes_lower.png",
+              "deployed": "./assets/opt/characters/ai-mimo/parts/eye_R_lashes_lower.c86e86fa.webp"
+            },
+            {
+              "part": "eye_R_lashes_upper",
+              "source": "./characters/ai-mimo/parts/eye_R_lashes_upper.png",
+              "deployed": "./assets/opt/characters/ai-mimo/parts/eye_R_lashes_upper.5523c27b.webp"
+            },
+            {
+              "part": "eye_R_crease",
+              "source": "./characters/ai-mimo/parts/eye_R_crease.png",
+              "deployed": "./assets/opt/characters/ai-mimo/parts/eye_R_crease.7086d267.webp"
+            },
+            {
+              "part": "eye_R_closed",
+              "source": "./characters/ai-mimo/parts/eye_R_closed.png",
+              "deployed": "./assets/opt/characters/ai-mimo/parts/eye_R_closed.cdcb7a4d.webp"
+            },
+            {
+              "part": "eye_L_sclera",
+              "source": "./characters/ai-mimo/parts/eye_L_sclera.png",
+              "deployed": "./assets/opt/characters/ai-mimo/parts/eye_L_sclera.d0605531.webp"
+            },
+            {
+              "part": "eye_L_iris",
+              "source": "./characters/ai-mimo/parts/eye_L_iris.png",
+              "deployed": "./assets/opt/characters/ai-mimo/parts/eye_L_iris.e72c1851.webp"
+            },
+            {
+              "part": "eye_L_highlight_main",
+              "source": "./characters/ai-mimo/parts/eye_L_highlight_main.png",
+              "deployed": "./assets/opt/characters/ai-mimo/parts/eye_L_highlight_main.b1ce8417.webp"
+            },
+            {
+              "part": "eye_L_starry",
+              "source": "./characters/ai-mimo/parts/eye_L_starry.png",
+              "deployed": "./assets/opt/characters/ai-mimo/parts/eye_L_starry.3954fcb6.webp"
+            },
+            {
+              "part": "eye_L_lashes_lower",
+              "source": "./characters/ai-mimo/parts/eye_L_lashes_lower.png",
+              "deployed": "./assets/opt/characters/ai-mimo/parts/eye_L_lashes_lower.b0661d45.webp"
+            },
+            {
+              "part": "eye_L_lashes_upper",
+              "source": "./characters/ai-mimo/parts/eye_L_lashes_upper.png",
+              "deployed": "./assets/opt/characters/ai-mimo/parts/eye_L_lashes_upper.6b361c13.webp"
+            },
+            {
+              "part": "eye_L_crease",
+              "source": "./characters/ai-mimo/parts/eye_L_crease.png",
+              "deployed": "./assets/opt/characters/ai-mimo/parts/eye_L_crease.96b8a395.webp"
+            },
+            {
+              "part": "eye_L_closed",
+              "source": "./characters/ai-mimo/parts/eye_L_closed.png",
+              "deployed": "./assets/opt/characters/ai-mimo/parts/eye_L_closed.9b02aa12.webp"
+            },
+            {
+              "part": "mouth_cavity",
+              "source": "./characters/ai-mimo/parts/mouth_cavity.png",
+              "deployed": "./assets/opt/characters/ai-mimo/parts/mouth_cavity.bd7bce13.webp"
+            },
+            {
+              "part": "mouth_tongue",
+              "source": "./characters/ai-mimo/parts/mouth_tongue.png",
+              "deployed": "./assets/opt/characters/ai-mimo/parts/mouth_tongue.a195dfaf.webp"
+            },
+            {
+              "part": "mouth_teeth",
+              "source": "./characters/ai-mimo/parts/mouth_teeth.png",
+              "deployed": "./assets/opt/characters/ai-mimo/parts/mouth_teeth.47b87520.webp"
+            },
+            {
+              "part": "mouth_lip_open",
+              "source": "./characters/ai-mimo/parts/mouth_lip_open.png",
+              "deployed": "./assets/opt/characters/ai-mimo/parts/mouth_lip_open.4e302629.webp"
+            },
+            {
+              "part": "mouth_pout",
+              "source": "./characters/ai-mimo/parts/mouth_pout.png",
+              "deployed": "./assets/opt/characters/ai-mimo/parts/mouth_pout.884f8750.webp"
+            },
+            {
+              "part": "mouth_closed",
+              "source": "./characters/ai-mimo/parts/mouth_closed.png",
+              "deployed": "./assets/opt/characters/ai-mimo/parts/mouth_closed.b3051c68.webp"
+            },
+            {
+              "part": "brow_R",
+              "source": "./characters/ai-mimo/parts/brow_R.png",
+              "deployed": "./assets/opt/characters/ai-mimo/parts/brow_R.4ed69bfb.webp"
+            },
+            {
+              "part": "brow_L",
+              "source": "./characters/ai-mimo/parts/brow_L.png",
+              "deployed": "./assets/opt/characters/ai-mimo/parts/brow_L.040c5364.webp"
+            },
+            {
+              "part": "hair_side_R",
+              "source": "./characters/ai-mimo/parts/hair_side_R.png",
+              "deployed": "./assets/opt/characters/ai-mimo/parts/hair_side_R.b5f20700.webp"
+            },
+            {
+              "part": "hair_side_L",
+              "source": "./characters/ai-mimo/parts/hair_side_L.png",
+              "deployed": "./assets/opt/characters/ai-mimo/parts/hair_side_L.21434318.webp"
+            },
+            {
+              "part": "hair_bangs",
+              "source": "./characters/ai-mimo/parts/hair_bangs.png",
+              "deployed": "./assets/opt/characters/ai-mimo/parts/hair_bangs.124f6c90.webp"
+            },
+            {
+              "part": "headdress_main",
+              "source": "./characters/ai-mimo/parts/headdress_main.png",
+              "deployed": "./assets/opt/characters/ai-mimo/parts/headdress_main.d7a9b363.webp"
+            }
+          ]
+        },
+        "originalArtSrc": "https://www.bilibili.com/opus/1242097128919007239",
+        "layerRequests": [
+          {
+            "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/assets/opt/characters/ai-mimo/parts/back_hair.b5e25514.webp",
+            "status": 200
+          }
+        ],
+        "verifiedRenderedAssets": [
+          {
+            "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/assets/opt/characters/ai-mimo/parts/back_hair.b5e25514.webp",
+            "status": 200
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -36,6 +36,8 @@ SelinLee がコミュニティのキャラクターを基に、AI で三面図�
 
 ### 🎨 キャラクター図鑑
 
+ComfyUI 娘のキャラクターページから LangCore の試用ページを開けます。スタジオの保存画像は ZipZipPipe の『一些更新』5枚目と同一です。サイト掲載や再配布は作者が個別素材に示す条件を確認します。 [ComfyUI 娘のページ](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-comfyui/) · [ComfyUI 娘のモデル](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs&type=langcore#langcore-ai-claude-work)
+
 甶丶の Kling 娘を追加。幻想版の画仙とSF版のホログラム監督に各3形態の立ち絵があり、三面図2点、設定画、ちびキャラ、アイコンも掲載。原画13点の SHA-256 を照合しました。快手と Kling のマークを含む絵は作者の固定版ファイルにリンクしています。 [Kling 娘](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-kling/) · [ファイル確認記録](../content/research/2026-12-17/fuh-kling-complete-original-set.json)
 
 Gemini Notebook の擬人化キャラクター「の～とん」の作者公開画像を再確認し、同じ画像が使われた翌日の記事を項目に追加。記事では AI 生成画像と明記されており、ブログの833 × 833 PNGが前回記録した SHA-256 と一致しました。 [の～とんの項目](https://selinlee.github.io/ai-moe-atlas/ja/characters/senpibi-notebook-nooton/) · [画像の確認記録](../content/research/2026-12-16/senpibi-nooton-author-portrait-link.json)
@@ -347,6 +349,8 @@ GPT 白竜娘と Claude のチャットスタンプを追加。 [GPT 白竜娘](
 <a id="rigs"></a>
 
 ### 🧩 可動モデルとリギング
+
+LangCore の17パックをモデル一覧に追加。試用ページ、作者の原画、固定版リグ、パック別利用条件にリンクします。原画17点の SHA-256 と、公開デモと固定版のリグ設定を照合。配信時に WebP 化されたテクスチャのパスは別途記録しています。 [LangCore モデル一覧](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs&type=langcore) · [スタジオ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#misakago-langcore-live2d-studio)
 
 Hidcote の鲸鲸分割パックと、大颗乃two が公開した GPT 竜娘 YSM v1.0 を追加。鲸鲸の透過レイヤー48点を固定版と照合し、LangCore Studio でポインター追従を確認しました。GPT 竜娘には YSM、Blockbench プロジェクト、公開 ZIP、ライセンスへのリンクがあります。LangCore と YSM でモデルを絞り込めます。 [鲸鲸の分割パック](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#hidcote-jingjing-langcore-rig) · [GPT 竜娘 YSM](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#daketo-gpt-dragon-ysm)
 

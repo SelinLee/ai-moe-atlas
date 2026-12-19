@@ -1,0 +1,318 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "publisher": "Misakago",
+  "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-minimax",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T07:55:19.213Z",
+  "originalDeclaration": {
+    "id": "ai-minimax",
+    "file": "ai-minimax.jpg",
+    "sha256": "04febfc86453a5668d20cf2f2bc8ec5e80c5baeb4260df52f705a7926f9001a5",
+    "source": "https://www.pixiv.net/artworks/148186519",
+    "page": 15,
+    "license": "../../public/characters/ai-minimax/LICENSE.md",
+    "displayPage": 16
+  },
+  "hostCommit": "4277af990ea4eb9384a86b8e243709d49cc2f598",
+  "treeSha256": "103c191f7c1ec2fa50fb083eb289122c7786899efae52bbc7c680130e5373e26",
+  "author": {
+    "name": "ZipZipPipe",
+    "role": "character design and illustration"
+  },
+  "rigFormat": {
+    "schema": 2,
+    "width": 1152,
+    "height": 1536,
+    "parts": 41,
+    "name": "ai-minimax-nb3-native-rgba"
+  },
+  "scope": "The pinned original illustration matches the collection SHA-256. The pinned rig and artwork terms match their Git blobs. The public demo loaded a layer and matches the pinned rig configuration after accounting for deployed WebP texture paths.",
+  "sources": [
+    {
+      "id": "langcore-ai-minimax",
+      "publisher": "Misakago",
+      "kind": "langcore-source-artwork",
+      "publication": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-minimax",
+      "sourceUrl": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-minimax.jpg",
+      "document": {
+        "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-minimax.jpg",
+        "sha256": "04febfc86453a5668d20cf2f2bc8ec5e80c5baeb4260df52f705a7926f9001a5",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T07:51:25.999Z"
+      },
+      "image": {
+        "path": "artwork/ai-girls/ai-minimax.jpg",
+        "url": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-minimax.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T07:51:25.999Z",
+        "width": 3072,
+        "height": 5504,
+        "format": "jpeg",
+        "bytes": 8499425,
+        "sha256": "04febfc86453a5668d20cf2f2bc8ec5e80c5baeb4260df52f705a7926f9001a5",
+        "gitBlobSha": "690dbb2736f3eb9f2be98e10a56e8e4eccec00f2",
+        "finalUrl": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-minimax.jpg"
+      },
+      "rig": {
+        "path": "public/characters/ai-minimax/rig.json",
+        "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-minimax/rig.json",
+        "rawUrl": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-minimax/rig.json",
+        "commit": "4277af990ea4eb9384a86b8e243709d49cc2f598",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-19T07:55:09.862Z",
+        "sourceSha256": "41b658da15d9af237ae499397de58e79e652b27d165589c75af475be4907d823",
+        "bytes": 18749,
+        "gitBlobSha": "0490fdbb8f93dbdf155c666e23b7738bceaea30f"
+      },
+      "license": {
+        "path": "public/characters/ai-minimax/LICENSE.md",
+        "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-minimax/LICENSE.md",
+        "rawUrl": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-minimax/LICENSE.md",
+        "commit": "4277af990ea4eb9384a86b8e243709d49cc2f598",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-19T07:55:09.851Z",
+        "sourceSha256": "a3d0fafa5c53ce024109d9e133757c64bac24df4267297035f77d4eb602a9461",
+        "bytes": 2714,
+        "gitBlobSha": "eccc2a90f951ff7ee454f6e8ead7f9617891b92b"
+      },
+      "runtime": {
+        "id": "ai-minimax",
+        "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-minimax",
+        "finalUrl": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-minimax",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T07:55:19.213Z",
+        "title": "LangCore Live2D Studio · MiniMax 娘",
+        "rig": {
+          "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/characters/ai-minimax/rig.json",
+          "httpStatus": 200,
+          "sha256": "0a53d191fb0f7c095e1115bea4d38911db7656429ee142925a99af0300f53b02",
+          "observedAt": "2026-12-19T07:57:47.376Z",
+          "pinnedSha256": "41b658da15d9af237ae499397de58e79e652b27d165589c75af475be4907d823",
+          "sameRigConfiguration": true,
+          "optimizedWebpLayers": 41,
+          "aliases": [
+            {
+              "part": "back_hair",
+              "source": "./characters/ai-minimax/parts/back_hair.png",
+              "deployed": "./assets/opt/characters/ai-minimax/parts/back_hair.4629a904.webp"
+            },
+            {
+              "part": "body_coat",
+              "source": "./characters/ai-minimax/parts/body_coat.png",
+              "deployed": "./assets/opt/characters/ai-minimax/parts/body_coat.956f639c.webp"
+            },
+            {
+              "part": "body_inner",
+              "source": "./characters/ai-minimax/parts/body_inner.png",
+              "deployed": "./assets/opt/characters/ai-minimax/parts/body_inner.70830597.webp"
+            },
+            {
+              "part": "neck_shadow",
+              "source": "./characters/ai-minimax/parts/neck_shadow.png",
+              "deployed": "./assets/opt/characters/ai-minimax/parts/neck_shadow.a103e1e6.webp"
+            },
+            {
+              "part": "skirt_pleated",
+              "source": "./characters/ai-minimax/parts/skirt_pleated.png",
+              "deployed": "./assets/opt/characters/ai-minimax/parts/skirt_pleated.28278c8f.webp"
+            },
+            {
+              "part": "jacket_torso",
+              "source": "./characters/ai-minimax/parts/jacket_torso.png",
+              "deployed": "./assets/opt/characters/ai-minimax/parts/jacket_torso.ada4f9ca.webp"
+            },
+            {
+              "part": "collar_front",
+              "source": "./characters/ai-minimax/parts/collar_front.png",
+              "deployed": "./assets/opt/characters/ai-minimax/parts/collar_front.109c27a1.webp"
+            },
+            {
+              "part": "arm_R",
+              "source": "./characters/ai-minimax/parts/arm_R.png",
+              "deployed": "./assets/opt/characters/ai-minimax/parts/arm_R.bb45df72.webp"
+            },
+            {
+              "part": "arm_L",
+              "source": "./characters/ai-minimax/parts/arm_L.png",
+              "deployed": "./assets/opt/characters/ai-minimax/parts/arm_L.cf658043.webp"
+            },
+            {
+              "part": "ear_R",
+              "source": "./characters/ai-minimax/parts/ear_R.png",
+              "deployed": "./assets/opt/characters/ai-minimax/parts/ear_R.8ed07dad.webp"
+            },
+            {
+              "part": "ear_L",
+              "source": "./characters/ai-minimax/parts/ear_L.png",
+              "deployed": "./assets/opt/characters/ai-minimax/parts/ear_L.a4faf0e7.webp"
+            },
+            {
+              "part": "face_base",
+              "source": "./characters/ai-minimax/parts/face_base.png",
+              "deployed": "./assets/opt/characters/ai-minimax/parts/face_base.4944ef82.webp"
+            },
+            {
+              "part": "nose",
+              "source": "./characters/ai-minimax/parts/nose.png",
+              "deployed": "./assets/opt/characters/ai-minimax/parts/nose.99516797.webp"
+            },
+            {
+              "part": "eye_R_sclera",
+              "source": "./characters/ai-minimax/parts/eye_R_sclera.png",
+              "deployed": "./assets/opt/characters/ai-minimax/parts/eye_R_sclera.0f5d7639.webp"
+            },
+            {
+              "part": "eye_R_iris",
+              "source": "./characters/ai-minimax/parts/eye_R_iris.png",
+              "deployed": "./assets/opt/characters/ai-minimax/parts/eye_R_iris.526b5bad.webp"
+            },
+            {
+              "part": "eye_R_highlight_main",
+              "source": "./characters/ai-minimax/parts/eye_R_highlight_main.png",
+              "deployed": "./assets/opt/characters/ai-minimax/parts/eye_R_highlight_main.2abde558.webp"
+            },
+            {
+              "part": "eye_R_starry",
+              "source": "./characters/ai-minimax/parts/eye_R_starry.png",
+              "deployed": "./assets/opt/characters/ai-minimax/parts/eye_R_starry.0fb6cc9e.webp"
+            },
+            {
+              "part": "eye_R_lashes_lower",
+              "source": "./characters/ai-minimax/parts/eye_R_lashes_lower.png",
+              "deployed": "./assets/opt/characters/ai-minimax/parts/eye_R_lashes_lower.dda77844.webp"
+            },
+            {
+              "part": "eye_R_lashes_upper",
+              "source": "./characters/ai-minimax/parts/eye_R_lashes_upper.png",
+              "deployed": "./assets/opt/characters/ai-minimax/parts/eye_R_lashes_upper.7d3d0ff8.webp"
+            },
+            {
+              "part": "eye_R_crease",
+              "source": "./characters/ai-minimax/parts/eye_R_crease.png",
+              "deployed": "./assets/opt/characters/ai-minimax/parts/eye_R_crease.5f14283e.webp"
+            },
+            {
+              "part": "eye_R_closed",
+              "source": "./characters/ai-minimax/parts/eye_R_closed.png",
+              "deployed": "./assets/opt/characters/ai-minimax/parts/eye_R_closed.406dbe5a.webp"
+            },
+            {
+              "part": "eye_L_sclera",
+              "source": "./characters/ai-minimax/parts/eye_L_sclera.png",
+              "deployed": "./assets/opt/characters/ai-minimax/parts/eye_L_sclera.c4f9a3b1.webp"
+            },
+            {
+              "part": "eye_L_iris",
+              "source": "./characters/ai-minimax/parts/eye_L_iris.png",
+              "deployed": "./assets/opt/characters/ai-minimax/parts/eye_L_iris.00aaefdb.webp"
+            },
+            {
+              "part": "eye_L_highlight_main",
+              "source": "./characters/ai-minimax/parts/eye_L_highlight_main.png",
+              "deployed": "./assets/opt/characters/ai-minimax/parts/eye_L_highlight_main.a19a9658.webp"
+            },
+            {
+              "part": "eye_L_starry",
+              "source": "./characters/ai-minimax/parts/eye_L_starry.png",
+              "deployed": "./assets/opt/characters/ai-minimax/parts/eye_L_starry.6c6bacbe.webp"
+            },
+            {
+              "part": "eye_L_lashes_lower",
+              "source": "./characters/ai-minimax/parts/eye_L_lashes_lower.png",
+              "deployed": "./assets/opt/characters/ai-minimax/parts/eye_L_lashes_lower.d40858a1.webp"
+            },
+            {
+              "part": "eye_L_lashes_upper",
+              "source": "./characters/ai-minimax/parts/eye_L_lashes_upper.png",
+              "deployed": "./assets/opt/characters/ai-minimax/parts/eye_L_lashes_upper.bfbac658.webp"
+            },
+            {
+              "part": "eye_L_crease",
+              "source": "./characters/ai-minimax/parts/eye_L_crease.png",
+              "deployed": "./assets/opt/characters/ai-minimax/parts/eye_L_crease.ebacdbbb.webp"
+            },
+            {
+              "part": "eye_L_closed",
+              "source": "./characters/ai-minimax/parts/eye_L_closed.png",
+              "deployed": "./assets/opt/characters/ai-minimax/parts/eye_L_closed.d3eaf452.webp"
+            },
+            {
+              "part": "mouth_cavity",
+              "source": "./characters/ai-minimax/parts/mouth_cavity.png",
+              "deployed": "./assets/opt/characters/ai-minimax/parts/mouth_cavity.e1d5a4ce.webp"
+            },
+            {
+              "part": "mouth_tongue",
+              "source": "./characters/ai-minimax/parts/mouth_tongue.png",
+              "deployed": "./assets/opt/characters/ai-minimax/parts/mouth_tongue.722385cc.webp"
+            },
+            {
+              "part": "mouth_teeth",
+              "source": "./characters/ai-minimax/parts/mouth_teeth.png",
+              "deployed": "./assets/opt/characters/ai-minimax/parts/mouth_teeth.6e59c64f.webp"
+            },
+            {
+              "part": "mouth_lip_open",
+              "source": "./characters/ai-minimax/parts/mouth_lip_open.png",
+              "deployed": "./assets/opt/characters/ai-minimax/parts/mouth_lip_open.26afbe9b.webp"
+            },
+            {
+              "part": "mouth_pout",
+              "source": "./characters/ai-minimax/parts/mouth_pout.png",
+              "deployed": "./assets/opt/characters/ai-minimax/parts/mouth_pout.88dbaa59.webp"
+            },
+            {
+              "part": "mouth_closed",
+              "source": "./characters/ai-minimax/parts/mouth_closed.png",
+              "deployed": "./assets/opt/characters/ai-minimax/parts/mouth_closed.887d34b9.webp"
+            },
+            {
+              "part": "brow_R",
+              "source": "./characters/ai-minimax/parts/brow_R.png",
+              "deployed": "./assets/opt/characters/ai-minimax/parts/brow_R.6bf52f6d.webp"
+            },
+            {
+              "part": "brow_L",
+              "source": "./characters/ai-minimax/parts/brow_L.png",
+              "deployed": "./assets/opt/characters/ai-minimax/parts/brow_L.8531caba.webp"
+            },
+            {
+              "part": "hair_side_R",
+              "source": "./characters/ai-minimax/parts/hair_side_R.png",
+              "deployed": "./assets/opt/characters/ai-minimax/parts/hair_side_R.ccc8b923.webp"
+            },
+            {
+              "part": "hair_side_L",
+              "source": "./characters/ai-minimax/parts/hair_side_L.png",
+              "deployed": "./assets/opt/characters/ai-minimax/parts/hair_side_L.434598a5.webp"
+            },
+            {
+              "part": "hair_bangs",
+              "source": "./characters/ai-minimax/parts/hair_bangs.png",
+              "deployed": "./assets/opt/characters/ai-minimax/parts/hair_bangs.69922acc.webp"
+            },
+            {
+              "part": "headdress_main",
+              "source": "./characters/ai-minimax/parts/headdress_main.png",
+              "deployed": "./assets/opt/characters/ai-minimax/parts/headdress_main.73c741e5.webp"
+            }
+          ]
+        },
+        "originalArtSrc": "https://www.pixiv.net/artworks/148186519",
+        "layerRequests": [
+          {
+            "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/assets/opt/characters/ai-minimax/parts/back_hair.4629a904.webp",
+            "status": 200
+          }
+        ],
+        "verifiedRenderedAssets": [
+          {
+            "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/assets/opt/characters/ai-minimax/parts/back_hair.4629a904.webp",
+            "status": 200
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,326 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "publisher": "Misakago",
+  "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-claude",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T07:55:15.199Z",
+  "originalDeclaration": {
+    "id": "ai-claude",
+    "file": "ai-claude.jpg",
+    "sha256": "6fb3d6568ccd23cea1437226947276ab052bcdd47d6b7d55d8b5ca148c779782",
+    "source": "https://www.pixiv.net/artworks/148186519",
+    "page": 2,
+    "license": "../../public/characters/ai-claude/LICENSE.md",
+    "displayPage": 3
+  },
+  "hostCommit": "4277af990ea4eb9384a86b8e243709d49cc2f598",
+  "treeSha256": "103c191f7c1ec2fa50fb083eb289122c7786899efae52bbc7c680130e5373e26",
+  "author": {
+    "name": "ZipZipPipe",
+    "role": "character design and illustration"
+  },
+  "rigFormat": {
+    "schema": 2,
+    "width": 1152,
+    "height": 1536,
+    "parts": 41,
+    "name": "ai-claude-nb3-native-rgba"
+  },
+  "scope": "The pinned original illustration matches the collection SHA-256. The pinned rig and artwork terms match their Git blobs. The public demo loaded a layer and matches the pinned rig configuration after accounting for deployed WebP texture paths.",
+  "sources": [
+    {
+      "id": "langcore-ai-claude",
+      "publisher": "Misakago",
+      "kind": "langcore-source-artwork",
+      "publication": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-claude",
+      "sourceUrl": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-claude.jpg",
+      "document": {
+        "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-claude.jpg",
+        "sha256": "6fb3d6568ccd23cea1437226947276ab052bcdd47d6b7d55d8b5ca148c779782",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T07:51:15.488Z"
+      },
+      "image": {
+        "path": "artwork/ai-girls/ai-claude.jpg",
+        "url": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-claude.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T07:51:15.488Z",
+        "width": 3072,
+        "height": 5504,
+        "format": "jpeg",
+        "bytes": 10689595,
+        "sha256": "6fb3d6568ccd23cea1437226947276ab052bcdd47d6b7d55d8b5ca148c779782",
+        "gitBlobSha": "a6871839f4de6b16417c373e8f44bbb5cb90baad",
+        "finalUrl": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-claude.jpg"
+      },
+      "rig": {
+        "path": "public/characters/ai-claude/rig.json",
+        "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-claude/rig.json",
+        "rawUrl": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-claude/rig.json",
+        "commit": "4277af990ea4eb9384a86b8e243709d49cc2f598",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-19T07:55:09.231Z",
+        "sourceSha256": "0a54f52ed3fdbe0b952f0107e6221acfde02a52e2306912980cbe419d3e920b1",
+        "bytes": 18831,
+        "gitBlobSha": "3959970ab9e2dfb4940473cec13562a964c71be7"
+      },
+      "license": {
+        "path": "public/characters/ai-claude/LICENSE.md",
+        "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-claude/LICENSE.md",
+        "rawUrl": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-claude/LICENSE.md",
+        "commit": "4277af990ea4eb9384a86b8e243709d49cc2f598",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-19T07:55:09.237Z",
+        "sourceSha256": "58f6fd097a66f2a2e79bf186c46188b6d6e81f9e3a92ab3915a20337b1c02ecc",
+        "bytes": 2709,
+        "gitBlobSha": "6005465a684fbd4e97fbef0ba17844ba209e127d"
+      },
+      "runtime": {
+        "id": "ai-claude",
+        "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-claude",
+        "finalUrl": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-claude",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T07:55:15.199Z",
+        "title": "LangCore Live2D Studio · Claude 娘",
+        "rig": {
+          "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/characters/ai-claude/rig.json",
+          "httpStatus": 200,
+          "sha256": "f50b730641262a7ded7a64904bd1df46cc9051d112c8bbf28a525769639be57c",
+          "observedAt": "2026-12-19T07:57:46.348Z",
+          "pinnedSha256": "0a54f52ed3fdbe0b952f0107e6221acfde02a52e2306912980cbe419d3e920b1",
+          "sameRigConfiguration": true,
+          "optimizedWebpLayers": 41,
+          "aliases": [
+            {
+              "part": "back_hair",
+              "source": "./characters/ai-claude/parts/back_hair.png",
+              "deployed": "./assets/opt/characters/ai-claude/parts/back_hair.147ad6ab.webp"
+            },
+            {
+              "part": "body_inner",
+              "source": "./characters/ai-claude/parts/body_inner.png",
+              "deployed": "./assets/opt/characters/ai-claude/parts/body_inner.34481f1b.webp"
+            },
+            {
+              "part": "neck_shadow",
+              "source": "./characters/ai-claude/parts/neck_shadow.png",
+              "deployed": "./assets/opt/characters/ai-claude/parts/neck_shadow.8d1027d1.webp"
+            },
+            {
+              "part": "skirt_pleated",
+              "source": "./characters/ai-claude/parts/skirt_pleated.png",
+              "deployed": "./assets/opt/characters/ai-claude/parts/skirt_pleated.e2c609ef.webp"
+            },
+            {
+              "part": "jacket_torso",
+              "source": "./characters/ai-claude/parts/jacket_torso.png",
+              "deployed": "./assets/opt/characters/ai-claude/parts/jacket_torso.a8674ea7.webp"
+            },
+            {
+              "part": "apron_recovered",
+              "source": "./characters/ai-claude/parts/apron_recovered.png",
+              "deployed": "./assets/opt/characters/ai-claude/parts/apron_recovered.c769b1cd.webp"
+            },
+            {
+              "part": "collar_front",
+              "source": "./characters/ai-claude/parts/collar_front.png",
+              "deployed": "./assets/opt/characters/ai-claude/parts/collar_front.28cc9eab.webp"
+            },
+            {
+              "part": "arm_R",
+              "source": "./characters/ai-claude/parts/arm_R.png",
+              "deployed": "./assets/opt/characters/ai-claude/parts/arm_R.ef8879bc.webp"
+            },
+            {
+              "part": "arm_L",
+              "source": "./characters/ai-claude/parts/arm_L.png",
+              "deployed": "./assets/opt/characters/ai-claude/parts/arm_L.32ac8469.webp"
+            },
+            {
+              "part": "ear_R",
+              "source": "./characters/ai-claude/parts/ear_R.png",
+              "deployed": "./assets/opt/characters/ai-claude/parts/ear_R.661e79e1.webp"
+            },
+            {
+              "part": "ear_L",
+              "source": "./characters/ai-claude/parts/ear_L.png",
+              "deployed": "./assets/opt/characters/ai-claude/parts/ear_L.49671f88.webp"
+            },
+            {
+              "part": "face_base",
+              "source": "./characters/ai-claude/parts/face_base.png",
+              "deployed": "./assets/opt/characters/ai-claude/parts/face_base.46f82906.webp"
+            },
+            {
+              "part": "nose",
+              "source": "./characters/ai-claude/parts/nose.png",
+              "deployed": "./assets/opt/characters/ai-claude/parts/nose.959342c1.webp"
+            },
+            {
+              "part": "eye_R_sclera",
+              "source": "./characters/ai-claude/parts/eye_R_sclera.png",
+              "deployed": "./assets/opt/characters/ai-claude/parts/eye_R_sclera.75c7026d.webp"
+            },
+            {
+              "part": "eye_R_iris",
+              "source": "./characters/ai-claude/parts/eye_R_iris.png",
+              "deployed": "./assets/opt/characters/ai-claude/parts/eye_R_iris.616a456f.webp"
+            },
+            {
+              "part": "eye_R_highlight_main",
+              "source": "./characters/ai-claude/parts/eye_R_highlight_main.png",
+              "deployed": "./assets/opt/characters/ai-claude/parts/eye_R_highlight_main.9cb4a167.webp"
+            },
+            {
+              "part": "eye_R_starry",
+              "source": "./characters/ai-claude/parts/eye_R_starry.png",
+              "deployed": "./assets/opt/characters/ai-claude/parts/eye_R_starry.7788c959.webp"
+            },
+            {
+              "part": "eye_R_lashes_lower",
+              "source": "./characters/ai-claude/parts/eye_R_lashes_lower.png",
+              "deployed": "./assets/opt/characters/ai-claude/parts/eye_R_lashes_lower.f82cf3bd.webp"
+            },
+            {
+              "part": "eye_R_lashes_upper",
+              "source": "./characters/ai-claude/parts/eye_R_lashes_upper.png",
+              "deployed": "./assets/opt/characters/ai-claude/parts/eye_R_lashes_upper.3b833c21.webp"
+            },
+            {
+              "part": "eye_R_crease",
+              "source": "./characters/ai-claude/parts/eye_R_crease.png",
+              "deployed": "./assets/opt/characters/ai-claude/parts/eye_R_crease.aa50ec06.webp"
+            },
+            {
+              "part": "eye_R_closed",
+              "source": "./characters/ai-claude/parts/eye_R_closed.png",
+              "deployed": "./assets/opt/characters/ai-claude/parts/eye_R_closed.b0f76c77.webp"
+            },
+            {
+              "part": "eye_L_sclera",
+              "source": "./characters/ai-claude/parts/eye_L_sclera.png",
+              "deployed": "./assets/opt/characters/ai-claude/parts/eye_L_sclera.396c62a4.webp"
+            },
+            {
+              "part": "eye_L_iris",
+              "source": "./characters/ai-claude/parts/eye_L_iris.png",
+              "deployed": "./assets/opt/characters/ai-claude/parts/eye_L_iris.5492552e.webp"
+            },
+            {
+              "part": "eye_L_highlight_main",
+              "source": "./characters/ai-claude/parts/eye_L_highlight_main.png",
+              "deployed": "./assets/opt/characters/ai-claude/parts/eye_L_highlight_main.816a46f4.webp"
+            },
+            {
+              "part": "eye_L_starry",
+              "source": "./characters/ai-claude/parts/eye_L_starry.png",
+              "deployed": "./assets/opt/characters/ai-claude/parts/eye_L_starry.0ee0ded4.webp"
+            },
+            {
+              "part": "eye_L_lashes_lower",
+              "source": "./characters/ai-claude/parts/eye_L_lashes_lower.png",
+              "deployed": "./assets/opt/characters/ai-claude/parts/eye_L_lashes_lower.ed171c3e.webp"
+            },
+            {
+              "part": "eye_L_lashes_upper",
+              "source": "./characters/ai-claude/parts/eye_L_lashes_upper.png",
+              "deployed": "./assets/opt/characters/ai-claude/parts/eye_L_lashes_upper.955a04a2.webp"
+            },
+            {
+              "part": "eye_L_crease",
+              "source": "./characters/ai-claude/parts/eye_L_crease.png",
+              "deployed": "./assets/opt/characters/ai-claude/parts/eye_L_crease.5eb917aa.webp"
+            },
+            {
+              "part": "eye_L_closed",
+              "source": "./characters/ai-claude/parts/eye_L_closed.png",
+              "deployed": "./assets/opt/characters/ai-claude/parts/eye_L_closed.f83230d5.webp"
+            },
+            {
+              "part": "mouth_cavity",
+              "source": "./characters/ai-claude/parts/mouth_cavity.png",
+              "deployed": "./assets/opt/characters/ai-claude/parts/mouth_cavity.50ed190c.webp"
+            },
+            {
+              "part": "mouth_tongue",
+              "source": "./characters/ai-claude/parts/mouth_tongue.png",
+              "deployed": "./assets/opt/characters/ai-claude/parts/mouth_tongue.c95e19cf.webp"
+            },
+            {
+              "part": "mouth_teeth",
+              "source": "./characters/ai-claude/parts/mouth_teeth.png",
+              "deployed": "./assets/opt/characters/ai-claude/parts/mouth_teeth.0fb46042.webp"
+            },
+            {
+              "part": "mouth_lip_open",
+              "source": "./characters/ai-claude/parts/mouth_lip_open.png",
+              "deployed": "./assets/opt/characters/ai-claude/parts/mouth_lip_open.2e1ff754.webp"
+            },
+            {
+              "part": "mouth_pout",
+              "source": "./characters/ai-claude/parts/mouth_pout.png",
+              "deployed": "./assets/opt/characters/ai-claude/parts/mouth_pout.4e94f2d2.webp"
+            },
+            {
+              "part": "mouth_closed",
+              "source": "./characters/ai-claude/parts/mouth_closed.png",
+              "deployed": "./assets/opt/characters/ai-claude/parts/mouth_closed.92d6502e.webp"
+            },
+            {
+              "part": "brow_R",
+              "source": "./characters/ai-claude/parts/brow_R.png",
+              "deployed": "./assets/opt/characters/ai-claude/parts/brow_R.5056c145.webp"
+            },
+            {
+              "part": "brow_L",
+              "source": "./characters/ai-claude/parts/brow_L.png",
+              "deployed": "./assets/opt/characters/ai-claude/parts/brow_L.a6a42a37.webp"
+            },
+            {
+              "part": "hair_side_R",
+              "source": "./characters/ai-claude/parts/hair_side_R.png",
+              "deployed": "./assets/opt/characters/ai-claude/parts/hair_side_R.2523e89d.webp"
+            },
+            {
+              "part": "hair_side_L",
+              "source": "./characters/ai-claude/parts/hair_side_L.png",
+              "deployed": "./assets/opt/characters/ai-claude/parts/hair_side_L.fc98c899.webp"
+            },
+            {
+              "part": "hair_bangs",
+              "source": "./characters/ai-claude/parts/hair_bangs.png",
+              "deployed": "./assets/opt/characters/ai-claude/parts/hair_bangs.aa67454f.webp"
+            },
+            {
+              "part": "headdress_main",
+              "source": "./characters/ai-claude/parts/headdress_main.png",
+              "deployed": "./assets/opt/characters/ai-claude/parts/headdress_main.0add5f1c.webp"
+            }
+          ]
+        },
+        "originalArtSrc": "https://www.pixiv.net/artworks/148186519",
+        "layerRequests": [
+          {
+            "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/assets/opt/characters/ai-claude/parts/apron_recovered.c769b1cd.webp",
+            "status": 200
+          },
+          {
+            "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/assets/opt/characters/ai-claude/parts/back_hair.147ad6ab.webp",
+            "status": 200
+          }
+        ],
+        "verifiedRenderedAssets": [
+          {
+            "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/assets/opt/characters/ai-claude/parts/apron_recovered.c769b1cd.webp",
+            "status": 200
+          },
+          {
+            "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/assets/opt/characters/ai-claude/parts/back_hair.147ad6ab.webp",
+            "status": 200
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,318 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "publisher": "Misakago",
+  "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-kimi",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T07:55:18.206Z",
+  "originalDeclaration": {
+    "id": "ai-kimi",
+    "file": "ai-kimi.jpg",
+    "sha256": "14eb96127c1c7233d3b649f946decdfd8eebb169da2b357b928dd301624186a7",
+    "source": "https://www.pixiv.net/artworks/148186519",
+    "page": 5,
+    "license": "../../public/characters/ai-kimi/LICENSE.md",
+    "displayPage": 6
+  },
+  "hostCommit": "4277af990ea4eb9384a86b8e243709d49cc2f598",
+  "treeSha256": "103c191f7c1ec2fa50fb083eb289122c7786899efae52bbc7c680130e5373e26",
+  "author": {
+    "name": "ZipZipPipe",
+    "role": "character design and illustration"
+  },
+  "rigFormat": {
+    "schema": 2,
+    "width": 1152,
+    "height": 1536,
+    "parts": 41,
+    "name": "ai-kimi-nb3-native-rgba"
+  },
+  "scope": "The pinned original illustration matches the collection SHA-256. The pinned rig and artwork terms match their Git blobs. The public demo loaded a layer and matches the pinned rig configuration after accounting for deployed WebP texture paths.",
+  "sources": [
+    {
+      "id": "langcore-ai-kimi",
+      "publisher": "Misakago",
+      "kind": "langcore-source-artwork",
+      "publication": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-kimi",
+      "sourceUrl": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-kimi.jpg",
+      "document": {
+        "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-kimi.jpg",
+        "sha256": "14eb96127c1c7233d3b649f946decdfd8eebb169da2b357b928dd301624186a7",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T07:51:20.583Z"
+      },
+      "image": {
+        "path": "artwork/ai-girls/ai-kimi.jpg",
+        "url": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-kimi.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T07:51:20.583Z",
+        "width": 1152,
+        "height": 2048,
+        "format": "jpeg",
+        "bytes": 2161152,
+        "sha256": "14eb96127c1c7233d3b649f946decdfd8eebb169da2b357b928dd301624186a7",
+        "gitBlobSha": "3507ee69a009948e3c296c7671e80175f9787087",
+        "finalUrl": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-kimi.jpg"
+      },
+      "rig": {
+        "path": "public/characters/ai-kimi/rig.json",
+        "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-kimi/rig.json",
+        "rawUrl": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-kimi/rig.json",
+        "commit": "4277af990ea4eb9384a86b8e243709d49cc2f598",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-19T07:55:09.862Z",
+        "sourceSha256": "01cde68b0d498358fd619edf3783628f2144f13ddfd597f5646593d2ad21b9b2",
+        "bytes": 18647,
+        "gitBlobSha": "d9a758d128e3d3e2f4094543671e8fa106c1e9ab"
+      },
+      "license": {
+        "path": "public/characters/ai-kimi/LICENSE.md",
+        "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-kimi/LICENSE.md",
+        "rawUrl": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-kimi/LICENSE.md",
+        "commit": "4277af990ea4eb9384a86b8e243709d49cc2f598",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-19T07:55:09.852Z",
+        "sourceSha256": "8f1dce968283f9ee3027e5a0806fb4ee8ce8b4be7bbbaeb5b7071de3e36457ea",
+        "bytes": 2829,
+        "gitBlobSha": "b7b98930a982f5ae46ec8ff5a0c77830ff4fd9c4"
+      },
+      "runtime": {
+        "id": "ai-kimi",
+        "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-kimi",
+        "finalUrl": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-kimi",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T07:55:18.206Z",
+        "title": "LangCore Live2D Studio · Kimi 娘",
+        "rig": {
+          "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/characters/ai-kimi/rig.json",
+          "httpStatus": 200,
+          "sha256": "7001fd9be71cc5c50925e45ff262076476ece4e95ef17bf6e7af99ed0a78c848",
+          "observedAt": "2026-12-19T07:57:47.030Z",
+          "pinnedSha256": "01cde68b0d498358fd619edf3783628f2144f13ddfd597f5646593d2ad21b9b2",
+          "sameRigConfiguration": true,
+          "optimizedWebpLayers": 41,
+          "aliases": [
+            {
+              "part": "back_hair",
+              "source": "./characters/ai-kimi/parts/back_hair.png",
+              "deployed": "./assets/opt/characters/ai-kimi/parts/back_hair.d02d7914.webp"
+            },
+            {
+              "part": "body_cape",
+              "source": "./characters/ai-kimi/parts/body_cape.png",
+              "deployed": "./assets/opt/characters/ai-kimi/parts/body_cape.12acd283.webp"
+            },
+            {
+              "part": "body_inner",
+              "source": "./characters/ai-kimi/parts/body_inner.png",
+              "deployed": "./assets/opt/characters/ai-kimi/parts/body_inner.18fc26eb.webp"
+            },
+            {
+              "part": "neck_shadow",
+              "source": "./characters/ai-kimi/parts/neck_shadow.png",
+              "deployed": "./assets/opt/characters/ai-kimi/parts/neck_shadow.857001ed.webp"
+            },
+            {
+              "part": "skirt_pleated",
+              "source": "./characters/ai-kimi/parts/skirt_pleated.png",
+              "deployed": "./assets/opt/characters/ai-kimi/parts/skirt_pleated.2786d76b.webp"
+            },
+            {
+              "part": "jacket_torso",
+              "source": "./characters/ai-kimi/parts/jacket_torso.png",
+              "deployed": "./assets/opt/characters/ai-kimi/parts/jacket_torso.d99d6b5e.webp"
+            },
+            {
+              "part": "collar_front",
+              "source": "./characters/ai-kimi/parts/collar_front.png",
+              "deployed": "./assets/opt/characters/ai-kimi/parts/collar_front.dc41343a.webp"
+            },
+            {
+              "part": "arm_R",
+              "source": "./characters/ai-kimi/parts/arm_R.png",
+              "deployed": "./assets/opt/characters/ai-kimi/parts/arm_R.44bfbb3c.webp"
+            },
+            {
+              "part": "arm_L",
+              "source": "./characters/ai-kimi/parts/arm_L.png",
+              "deployed": "./assets/opt/characters/ai-kimi/parts/arm_L.338530b3.webp"
+            },
+            {
+              "part": "ear_R",
+              "source": "./characters/ai-kimi/parts/ear_R.png",
+              "deployed": "./assets/opt/characters/ai-kimi/parts/ear_R.ce5ea8c4.webp"
+            },
+            {
+              "part": "ear_L",
+              "source": "./characters/ai-kimi/parts/ear_L.png",
+              "deployed": "./assets/opt/characters/ai-kimi/parts/ear_L.71bc814b.webp"
+            },
+            {
+              "part": "face_base",
+              "source": "./characters/ai-kimi/parts/face_base.png",
+              "deployed": "./assets/opt/characters/ai-kimi/parts/face_base.f90f4ea9.webp"
+            },
+            {
+              "part": "nose",
+              "source": "./characters/ai-kimi/parts/nose.png",
+              "deployed": "./assets/opt/characters/ai-kimi/parts/nose.1a4bbd90.webp"
+            },
+            {
+              "part": "eye_R_sclera",
+              "source": "./characters/ai-kimi/parts/eye_R_sclera.png",
+              "deployed": "./assets/opt/characters/ai-kimi/parts/eye_R_sclera.b1135f69.webp"
+            },
+            {
+              "part": "eye_R_iris",
+              "source": "./characters/ai-kimi/parts/eye_R_iris.png",
+              "deployed": "./assets/opt/characters/ai-kimi/parts/eye_R_iris.2718680c.webp"
+            },
+            {
+              "part": "eye_R_highlight_main",
+              "source": "./characters/ai-kimi/parts/eye_R_highlight_main.png",
+              "deployed": "./assets/opt/characters/ai-kimi/parts/eye_R_highlight_main.8ab7705d.webp"
+            },
+            {
+              "part": "eye_R_starry",
+              "source": "./characters/ai-kimi/parts/eye_R_starry.png",
+              "deployed": "./assets/opt/characters/ai-kimi/parts/eye_R_starry.be4fd1be.webp"
+            },
+            {
+              "part": "eye_R_lashes_lower",
+              "source": "./characters/ai-kimi/parts/eye_R_lashes_lower.png",
+              "deployed": "./assets/opt/characters/ai-kimi/parts/eye_R_lashes_lower.59019af8.webp"
+            },
+            {
+              "part": "eye_R_lashes_upper",
+              "source": "./characters/ai-kimi/parts/eye_R_lashes_upper.png",
+              "deployed": "./assets/opt/characters/ai-kimi/parts/eye_R_lashes_upper.ddf824e8.webp"
+            },
+            {
+              "part": "eye_R_crease",
+              "source": "./characters/ai-kimi/parts/eye_R_crease.png",
+              "deployed": "./assets/opt/characters/ai-kimi/parts/eye_R_crease.2dfb7d9a.webp"
+            },
+            {
+              "part": "eye_R_closed",
+              "source": "./characters/ai-kimi/parts/eye_R_closed.png",
+              "deployed": "./assets/opt/characters/ai-kimi/parts/eye_R_closed.c26c1ba0.webp"
+            },
+            {
+              "part": "eye_L_sclera",
+              "source": "./characters/ai-kimi/parts/eye_L_sclera.png",
+              "deployed": "./assets/opt/characters/ai-kimi/parts/eye_L_sclera.73c8c2ea.webp"
+            },
+            {
+              "part": "eye_L_iris",
+              "source": "./characters/ai-kimi/parts/eye_L_iris.png",
+              "deployed": "./assets/opt/characters/ai-kimi/parts/eye_L_iris.9124e73e.webp"
+            },
+            {
+              "part": "eye_L_highlight_main",
+              "source": "./characters/ai-kimi/parts/eye_L_highlight_main.png",
+              "deployed": "./assets/opt/characters/ai-kimi/parts/eye_L_highlight_main.796e68df.webp"
+            },
+            {
+              "part": "eye_L_starry",
+              "source": "./characters/ai-kimi/parts/eye_L_starry.png",
+              "deployed": "./assets/opt/characters/ai-kimi/parts/eye_L_starry.6f39d440.webp"
+            },
+            {
+              "part": "eye_L_lashes_lower",
+              "source": "./characters/ai-kimi/parts/eye_L_lashes_lower.png",
+              "deployed": "./assets/opt/characters/ai-kimi/parts/eye_L_lashes_lower.f3619f82.webp"
+            },
+            {
+              "part": "eye_L_lashes_upper",
+              "source": "./characters/ai-kimi/parts/eye_L_lashes_upper.png",
+              "deployed": "./assets/opt/characters/ai-kimi/parts/eye_L_lashes_upper.50855052.webp"
+            },
+            {
+              "part": "eye_L_crease",
+              "source": "./characters/ai-kimi/parts/eye_L_crease.png",
+              "deployed": "./assets/opt/characters/ai-kimi/parts/eye_L_crease.c19092a4.webp"
+            },
+            {
+              "part": "eye_L_closed",
+              "source": "./characters/ai-kimi/parts/eye_L_closed.png",
+              "deployed": "./assets/opt/characters/ai-kimi/parts/eye_L_closed.f6314d51.webp"
+            },
+            {
+              "part": "mouth_cavity",
+              "source": "./characters/ai-kimi/parts/mouth_cavity.png",
+              "deployed": "./assets/opt/characters/ai-kimi/parts/mouth_cavity.85bb8f48.webp"
+            },
+            {
+              "part": "mouth_tongue",
+              "source": "./characters/ai-kimi/parts/mouth_tongue.png",
+              "deployed": "./assets/opt/characters/ai-kimi/parts/mouth_tongue.d4882c4f.webp"
+            },
+            {
+              "part": "mouth_teeth",
+              "source": "./characters/ai-kimi/parts/mouth_teeth.png",
+              "deployed": "./assets/opt/characters/ai-kimi/parts/mouth_teeth.4ced779e.webp"
+            },
+            {
+              "part": "mouth_lip_open",
+              "source": "./characters/ai-kimi/parts/mouth_lip_open.png",
+              "deployed": "./assets/opt/characters/ai-kimi/parts/mouth_lip_open.22a0d265.webp"
+            },
+            {
+              "part": "mouth_pout",
+              "source": "./characters/ai-kimi/parts/mouth_pout.png",
+              "deployed": "./assets/opt/characters/ai-kimi/parts/mouth_pout.b5a3ffd7.webp"
+            },
+            {
+              "part": "mouth_closed",
+              "source": "./characters/ai-kimi/parts/mouth_closed.png",
+              "deployed": "./assets/opt/characters/ai-kimi/parts/mouth_closed.66c7828b.webp"
+            },
+            {
+              "part": "brow_R",
+              "source": "./characters/ai-kimi/parts/brow_R.png",
+              "deployed": "./assets/opt/characters/ai-kimi/parts/brow_R.adbe18df.webp"
+            },
+            {
+              "part": "brow_L",
+              "source": "./characters/ai-kimi/parts/brow_L.png",
+              "deployed": "./assets/opt/characters/ai-kimi/parts/brow_L.37633a2e.webp"
+            },
+            {
+              "part": "hair_side_R",
+              "source": "./characters/ai-kimi/parts/hair_side_R.png",
+              "deployed": "./assets/opt/characters/ai-kimi/parts/hair_side_R.8670b547.webp"
+            },
+            {
+              "part": "hair_side_L",
+              "source": "./characters/ai-kimi/parts/hair_side_L.png",
+              "deployed": "./assets/opt/characters/ai-kimi/parts/hair_side_L.7833c466.webp"
+            },
+            {
+              "part": "hair_bangs",
+              "source": "./characters/ai-kimi/parts/hair_bangs.png",
+              "deployed": "./assets/opt/characters/ai-kimi/parts/hair_bangs.bfafc9ab.webp"
+            },
+            {
+              "part": "headdress_main",
+              "source": "./characters/ai-kimi/parts/headdress_main.png",
+              "deployed": "./assets/opt/characters/ai-kimi/parts/headdress_main.5cce4003.webp"
+            }
+          ]
+        },
+        "originalArtSrc": "https://www.pixiv.net/artworks/148186519",
+        "layerRequests": [
+          {
+            "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/assets/opt/characters/ai-kimi/parts/back_hair.d02d7914.webp",
+            "status": 200
+          }
+        ],
+        "verifiedRenderedAssets": [
+          {
+            "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/assets/opt/characters/ai-kimi/parts/back_hair.d02d7914.webp",
+            "status": 200
+          }
+        ]
+      }
+    }
+  ]
+}

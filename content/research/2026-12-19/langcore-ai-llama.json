@@ -1,0 +1,324 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "publisher": "Misakago",
+  "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-llama",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T07:55:18.239Z",
+  "originalDeclaration": {
+    "id": "ai-llama",
+    "file": "ai-llama.jpg",
+    "sha256": "efe928d775e432353cd9067a54f4fe4cf5a5bf7a9dd3611b27fb9f2b3867a120",
+    "source": "https://www.pixiv.net/artworks/148186519",
+    "page": 13,
+    "license": "../../public/characters/ai-llama/LICENSE.md",
+    "displayPage": 14
+  },
+  "hostCommit": "4277af990ea4eb9384a86b8e243709d49cc2f598",
+  "treeSha256": "103c191f7c1ec2fa50fb083eb289122c7786899efae52bbc7c680130e5373e26",
+  "author": {
+    "name": "ZipZipPipe",
+    "role": "character design and illustration"
+  },
+  "rigFormat": {
+    "schema": 2,
+    "width": 1152,
+    "height": 1536,
+    "parts": 39,
+    "name": "ai-llama-nb3-native-rgba"
+  },
+  "scope": "The pinned original illustration matches the collection SHA-256. The pinned rig and artwork terms match their Git blobs. The public demo loaded a layer and matches the pinned rig configuration after accounting for deployed WebP texture paths.",
+  "sources": [
+    {
+      "id": "langcore-ai-llama",
+      "publisher": "Misakago",
+      "kind": "langcore-source-artwork",
+      "publication": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-llama",
+      "sourceUrl": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-llama.jpg",
+      "document": {
+        "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-llama.jpg",
+        "sha256": "efe928d775e432353cd9067a54f4fe4cf5a5bf7a9dd3611b27fb9f2b3867a120",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T07:51:22.136Z"
+      },
+      "image": {
+        "path": "artwork/ai-girls/ai-llama.jpg",
+        "url": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-llama.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T07:51:22.136Z",
+        "width": 3072,
+        "height": 5504,
+        "format": "jpeg",
+        "bytes": 7841142,
+        "sha256": "efe928d775e432353cd9067a54f4fe4cf5a5bf7a9dd3611b27fb9f2b3867a120",
+        "gitBlobSha": "5683c3bae946922aa001cca19f67df42cf86789a",
+        "finalUrl": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-llama.jpg"
+      },
+      "rig": {
+        "path": "public/characters/ai-llama/rig.json",
+        "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-llama/rig.json",
+        "rawUrl": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-llama/rig.json",
+        "commit": "4277af990ea4eb9384a86b8e243709d49cc2f598",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-19T07:55:09.862Z",
+        "sourceSha256": "d7ba8843bb733a14a32843067611c3226cbbae212c4b12ffd7d7353e3ba237af",
+        "bytes": 17907,
+        "gitBlobSha": "6d9126b4b13b9b2fdc8bf9765ff2729a8422d1a3"
+      },
+      "license": {
+        "path": "public/characters/ai-llama/LICENSE.md",
+        "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-llama/LICENSE.md",
+        "rawUrl": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-llama/LICENSE.md",
+        "commit": "4277af990ea4eb9384a86b8e243709d49cc2f598",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-19T07:55:09.861Z",
+        "sourceSha256": "ee34eba7ce8df50f0980c29730a273b5aadd3ce1885de997e1e23a9103488cc1",
+        "bytes": 2834,
+        "gitBlobSha": "e08bf0d5ec80136a9754cda277155dee7d53ee25"
+      },
+      "runtime": {
+        "id": "ai-llama",
+        "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-llama",
+        "finalUrl": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-llama",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T07:55:18.239Z",
+        "title": "LangCore Live2D Studio · Llama 娘",
+        "rig": {
+          "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/characters/ai-llama/rig.json",
+          "httpStatus": 200,
+          "sha256": "a773f50e1b3d82e608a77afefc41902540791ef7204f21da43a96f11446036a1",
+          "observedAt": "2026-12-19T07:57:47.040Z",
+          "pinnedSha256": "d7ba8843bb733a14a32843067611c3226cbbae212c4b12ffd7d7353e3ba237af",
+          "sameRigConfiguration": true,
+          "optimizedWebpLayers": 39,
+          "aliases": [
+            {
+              "part": "body_tail",
+              "source": "./characters/ai-llama/parts/body_tail.png",
+              "deployed": "./assets/opt/characters/ai-llama/parts/body_tail.f095a72e.webp"
+            },
+            {
+              "part": "back_hair",
+              "source": "./characters/ai-llama/parts/back_hair.png",
+              "deployed": "./assets/opt/characters/ai-llama/parts/back_hair.5c491237.webp"
+            },
+            {
+              "part": "body_inner",
+              "source": "./characters/ai-llama/parts/body_inner.png",
+              "deployed": "./assets/opt/characters/ai-llama/parts/body_inner.a2abc1f6.webp"
+            },
+            {
+              "part": "neck_shadow",
+              "source": "./characters/ai-llama/parts/neck_shadow.png",
+              "deployed": "./assets/opt/characters/ai-llama/parts/neck_shadow.31cd0134.webp"
+            },
+            {
+              "part": "skirt_pleated",
+              "source": "./characters/ai-llama/parts/skirt_pleated.png",
+              "deployed": "./assets/opt/characters/ai-llama/parts/skirt_pleated.2525df3b.webp"
+            },
+            {
+              "part": "jacket_torso",
+              "source": "./characters/ai-llama/parts/jacket_torso.png",
+              "deployed": "./assets/opt/characters/ai-llama/parts/jacket_torso.76f8ca01.webp"
+            },
+            {
+              "part": "collar_front",
+              "source": "./characters/ai-llama/parts/collar_front.png",
+              "deployed": "./assets/opt/characters/ai-llama/parts/collar_front.bc0fb2de.webp"
+            },
+            {
+              "part": "arm_L",
+              "source": "./characters/ai-llama/parts/arm_L.png",
+              "deployed": "./assets/opt/characters/ai-llama/parts/arm_L.a47868b4.webp"
+            },
+            {
+              "part": "face_base",
+              "source": "./characters/ai-llama/parts/face_base.png",
+              "deployed": "./assets/opt/characters/ai-llama/parts/face_base.c350d9c2.webp"
+            },
+            {
+              "part": "nose",
+              "source": "./characters/ai-llama/parts/nose.png",
+              "deployed": "./assets/opt/characters/ai-llama/parts/nose.a815e0b1.webp"
+            },
+            {
+              "part": "eye_R_sclera",
+              "source": "./characters/ai-llama/parts/eye_R_sclera.png",
+              "deployed": "./assets/opt/characters/ai-llama/parts/eye_R_sclera.22dbc277.webp"
+            },
+            {
+              "part": "eye_R_iris",
+              "source": "./characters/ai-llama/parts/eye_R_iris.png",
+              "deployed": "./assets/opt/characters/ai-llama/parts/eye_R_iris.022f97ef.webp"
+            },
+            {
+              "part": "eye_R_highlight_main",
+              "source": "./characters/ai-llama/parts/eye_R_highlight_main.png",
+              "deployed": "./assets/opt/characters/ai-llama/parts/eye_R_highlight_main.2d91523a.webp"
+            },
+            {
+              "part": "eye_R_starry",
+              "source": "./characters/ai-llama/parts/eye_R_starry.png",
+              "deployed": "./assets/opt/characters/ai-llama/parts/eye_R_starry.009b6308.webp"
+            },
+            {
+              "part": "eye_R_lashes_lower",
+              "source": "./characters/ai-llama/parts/eye_R_lashes_lower.png",
+              "deployed": "./assets/opt/characters/ai-llama/parts/eye_R_lashes_lower.1b80516a.webp"
+            },
+            {
+              "part": "eye_R_lashes_upper",
+              "source": "./characters/ai-llama/parts/eye_R_lashes_upper.png",
+              "deployed": "./assets/opt/characters/ai-llama/parts/eye_R_lashes_upper.40335540.webp"
+            },
+            {
+              "part": "eye_R_crease",
+              "source": "./characters/ai-llama/parts/eye_R_crease.png",
+              "deployed": "./assets/opt/characters/ai-llama/parts/eye_R_crease.a6aa2dc5.webp"
+            },
+            {
+              "part": "eye_R_closed",
+              "source": "./characters/ai-llama/parts/eye_R_closed.png",
+              "deployed": "./assets/opt/characters/ai-llama/parts/eye_R_closed.51506637.webp"
+            },
+            {
+              "part": "eye_L_sclera",
+              "source": "./characters/ai-llama/parts/eye_L_sclera.png",
+              "deployed": "./assets/opt/characters/ai-llama/parts/eye_L_sclera.af9c2d82.webp"
+            },
+            {
+              "part": "eye_L_iris",
+              "source": "./characters/ai-llama/parts/eye_L_iris.png",
+              "deployed": "./assets/opt/characters/ai-llama/parts/eye_L_iris.335a5000.webp"
+            },
+            {
+              "part": "eye_L_highlight_main",
+              "source": "./characters/ai-llama/parts/eye_L_highlight_main.png",
+              "deployed": "./assets/opt/characters/ai-llama/parts/eye_L_highlight_main.ddfa0c12.webp"
+            },
+            {
+              "part": "eye_L_starry",
+              "source": "./characters/ai-llama/parts/eye_L_starry.png",
+              "deployed": "./assets/opt/characters/ai-llama/parts/eye_L_starry.9602f949.webp"
+            },
+            {
+              "part": "eye_L_lashes_lower",
+              "source": "./characters/ai-llama/parts/eye_L_lashes_lower.png",
+              "deployed": "./assets/opt/characters/ai-llama/parts/eye_L_lashes_lower.08bdc173.webp"
+            },
+            {
+              "part": "eye_L_lashes_upper",
+              "source": "./characters/ai-llama/parts/eye_L_lashes_upper.png",
+              "deployed": "./assets/opt/characters/ai-llama/parts/eye_L_lashes_upper.b7dd5f1f.webp"
+            },
+            {
+              "part": "eye_L_crease",
+              "source": "./characters/ai-llama/parts/eye_L_crease.png",
+              "deployed": "./assets/opt/characters/ai-llama/parts/eye_L_crease.f2f9ae01.webp"
+            },
+            {
+              "part": "eye_L_closed",
+              "source": "./characters/ai-llama/parts/eye_L_closed.png",
+              "deployed": "./assets/opt/characters/ai-llama/parts/eye_L_closed.acd247f9.webp"
+            },
+            {
+              "part": "mouth_cavity",
+              "source": "./characters/ai-llama/parts/mouth_cavity.png",
+              "deployed": "./assets/opt/characters/ai-llama/parts/mouth_cavity.8f16703c.webp"
+            },
+            {
+              "part": "mouth_tongue",
+              "source": "./characters/ai-llama/parts/mouth_tongue.png",
+              "deployed": "./assets/opt/characters/ai-llama/parts/mouth_tongue.4666613a.webp"
+            },
+            {
+              "part": "mouth_teeth",
+              "source": "./characters/ai-llama/parts/mouth_teeth.png",
+              "deployed": "./assets/opt/characters/ai-llama/parts/mouth_teeth.a1006017.webp"
+            },
+            {
+              "part": "mouth_lip_open",
+              "source": "./characters/ai-llama/parts/mouth_lip_open.png",
+              "deployed": "./assets/opt/characters/ai-llama/parts/mouth_lip_open.ac84ead9.webp"
+            },
+            {
+              "part": "mouth_pout",
+              "source": "./characters/ai-llama/parts/mouth_pout.png",
+              "deployed": "./assets/opt/characters/ai-llama/parts/mouth_pout.0e474ade.webp"
+            },
+            {
+              "part": "mouth_closed",
+              "source": "./characters/ai-llama/parts/mouth_closed.png",
+              "deployed": "./assets/opt/characters/ai-llama/parts/mouth_closed.93c96845.webp"
+            },
+            {
+              "part": "brow_R",
+              "source": "./characters/ai-llama/parts/brow_R.png",
+              "deployed": "./assets/opt/characters/ai-llama/parts/brow_R.142dd9dd.webp"
+            },
+            {
+              "part": "brow_L",
+              "source": "./characters/ai-llama/parts/brow_L.png",
+              "deployed": "./assets/opt/characters/ai-llama/parts/brow_L.aafb2eef.webp"
+            },
+            {
+              "part": "hair_side_R",
+              "source": "./characters/ai-llama/parts/hair_side_R.png",
+              "deployed": "./assets/opt/characters/ai-llama/parts/hair_side_R.05ac589f.webp"
+            },
+            {
+              "part": "hair_side_L",
+              "source": "./characters/ai-llama/parts/hair_side_L.png",
+              "deployed": "./assets/opt/characters/ai-llama/parts/hair_side_L.9985a282.webp"
+            },
+            {
+              "part": "hair_bangs",
+              "source": "./characters/ai-llama/parts/hair_bangs.png",
+              "deployed": "./assets/opt/characters/ai-llama/parts/hair_bangs.be476879.webp"
+            },
+            {
+              "part": "headdress_main",
+              "source": "./characters/ai-llama/parts/headdress_main.png",
+              "deployed": "./assets/opt/characters/ai-llama/parts/headdress_main.e910a319.webp"
+            },
+            {
+              "part": "arm_R",
+              "source": "./characters/ai-llama/parts/arm_R.png",
+              "deployed": "./assets/opt/characters/ai-llama/parts/arm_R.d698b180.webp"
+            }
+          ]
+        },
+        "originalArtSrc": "https://www.pixiv.net/artworks/148186519",
+        "layerRequests": [
+          {
+            "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/assets/opt/characters/ai-llama/parts/body_tail.f095a72e.webp",
+            "status": 200
+          },
+          {
+            "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/assets/opt/characters/ai-llama/parts/back_hair.5c491237.webp",
+            "status": 200
+          },
+          {
+            "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/assets/opt/characters/ai-llama/parts/neck_shadow.31cd0134.webp",
+            "status": 200
+          }
+        ],
+        "verifiedRenderedAssets": [
+          {
+            "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/assets/opt/characters/ai-llama/parts/body_tail.f095a72e.webp",
+            "status": 200
+          },
+          {
+            "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/assets/opt/characters/ai-llama/parts/back_hair.5c491237.webp",
+            "status": 200
+          },
+          {
+            "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/assets/opt/characters/ai-llama/parts/neck_shadow.31cd0134.webp",
+            "status": 200
+          }
+        ]
+      }
+    }
+  ]
+}

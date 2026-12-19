@@ -1012,6 +1012,31 @@ async function matchesProjectPublication(cover, record) {
   if (cover.sourceKind==='pinned-gallery-image') return matchesPinnedGalleryImage(cover,record,source);
   if (cover.sourceKind==='direct-artwork-file') return matchesDirectArtworkFile(cover,record,source);
   if (cover.sourceKind==='pixiv-publisher-preview') return matchesPixivPublisherPreview(cover,record,source);
+  if (cover.sourceKind==='langcore-source-artwork') {
+    const pack=record.url.match(/^https:\/\/langcore-live2d-studio\.togetherconsider\.workers\.dev\/\?char=(ai-[a-z0-9-]+)$/)?.[1];
+    const collection=cover.sourceUrl.match(/^https:\/\/github\.com\/Misakago\/langcore-live2d-studio\/blob\/([a-f0-9]{40})\/artwork\/ai-girls\/(ai-[a-z0-9-]+\.(?:jpg|png))$/);
+    if (!pack || !collection || collection[2].split('.')[0]!==pack) return false;
+    const commit=collection[1];
+    const raw=`https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/${commit}/`;
+    const blob=`https://github.com/Misakago/langcore-live2d-studio/blob/${commit}/`;
+    const artPath=`artwork/ai-girls/${collection[2]}`;
+    const licensePath=`public/characters/${pack}/LICENSE.md`;
+    const rigPath=`public/characters/${pack}/rig.json`;
+    const {document,image,rig,license,runtime}=source;
+    return cover.sourceRole==='pinned-base-artwork' && source.id===record.id &&
+      cover.previewEvidence.path===record.evidence.path && cover.previewEvidence.sha256===record.evidence.sha256 &&
+      document.url===cover.sourceUrl && document.observedAt===cover.observedAt && document.httpStatus===cover.httpStatus &&
+      image.url===raw+artPath && image.finalUrl===image.url && /^[a-f0-9]{40}$/.test(image.gitBlobSha) &&
+      image.httpStatus===cover.imageHttpStatus && image.observedAt===cover.imageObservedAt &&
+      image.width===cover.width && image.height===cover.height &&
+      rig.url===blob+rigPath && rig.rawUrl===raw+rigPath && rig.httpStatus===200 && digestPattern.test(rig.sourceSha256) &&
+      license.url===blob+licensePath && license.rawUrl===raw+licensePath && license.httpStatus===200 && digestPattern.test(license.sourceSha256) &&
+      record.relations.some(link=>link.role==='artwork-license' && link.url===license.url) &&
+      runtime.finalUrl===record.url && runtime.httpStatus===200 && runtime.rig.httpStatus===200 &&
+      runtime.rig.url===`https://langcore-live2d-studio.togetherconsider.workers.dev/characters/${pack}/rig.json` &&
+      digestPattern.test(runtime.rig.sha256) && runtime.rig.pinnedSha256===rig.sourceSha256 &&
+      runtime.rig.sameRigConfiguration===true && runtime.verifiedRenderedAssets?.some(asset=>asset.status===200);
+  }
   if (cover.sourceKind==='line-store-cover') {
     const product=record.url.match(/^https:\/\/store\.line\.me\/stickershop\/product\/([1-9]\d*)\/ja$/)?.[1];
     const {document,image}=source;
@@ -1524,7 +1549,7 @@ for (const cover of uploadCovers.projectExternalPreviews) {
   const record=recordsByUrl.get(cover.publication);
   const distributionDemo=cover.sourceKind==='bilibili-demo' && cover.sourceRole==='distribution-video' &&
     record?.category==='sources' && resourceCollections.rigs.some(rig=>rig.id===record.id);
-  const sourceArtwork=['publisher-article-image','publisher-release-cover','publisher-model-preview','model-card-example','pixiv-publisher-preview','creator-video-cover','collection-video-cover','bilibili-season-cover','archive-publication-image','pinned-gallery-image','direct-artwork-file','line-store-cover'].includes(cover.sourceKind);
+  const sourceArtwork=['publisher-article-image','publisher-release-cover','publisher-model-preview','model-card-example','pixiv-publisher-preview','creator-video-cover','collection-video-cover','bilibili-season-cover','archive-publication-image','pinned-gallery-image','direct-artwork-file','line-store-cover','langcore-source-artwork'].includes(cover.sourceKind);
   const personaAvatar=cover.sourceKind==='pinned-persona-avatar';
   const matchingCategory=sourceArtwork ? record?.category==='sources' && record.usage==='source-only' :
     personaAvatar ? record?.category==='personas' && record.usage==='source-only' :
@@ -1907,6 +1932,11 @@ for(const file of [...directoryCovers.assets, directoryCovers.mascot.reference, 
 
 const reviews=JSON.parse(await readFile('content/reviews/artwork-uses.json','utf8'));
 const chars=JSON.parse(await readFile('content/characters.json','utf8'));
+for (const rig of resourceCollections.rigs) {
+  if (rig.characterId!==undefined && !chars.some(character=>character.id===rig.characterId)) {
+    throw new Error(`Rig links to an unknown character: ${rig.id}`);
+  }
+}
 
 function matchesCharacterProjectPreview(cover, character) {
   const project=recordsByUrl.get(cover.sourceUrl);

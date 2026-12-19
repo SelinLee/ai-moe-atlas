@@ -36,6 +36,8 @@ SelinLee used AI to make turnarounds, character sheets, doodle avatars and emote
 
 ### 🎨 Character atlas
 
+The ComfyUI character page now links its LangCore demo. The studio archive is byte-identical to ZipZipPipe’s original on page five of Some Updates. On-site display and redistribution remain subject to confirmation for that artwork. [ComfyUI character page](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-comfyui/) · [ComfyUI pack](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs&type=langcore#langcore-ai-claude-work)
+
 Added 甶丶’s Kling Girl. The fantasy painting spirit and sci-fi holographic director each have three portraits, with two turnarounds, a design sheet, chibis and avatars. All thirteen originals were checked by SHA-256. Artwork containing Kuaishou and Kling marks links to the author’s pinned revision. [Kling Girl](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-kling/) · [File verification](../content/research/2026-12-17/fuh-kling-complete-original-set.json)
 
 Rechecked Senpibi’s portrait of Nōton and linked the follow-up article that uses the same Gemini Notebook fan character. The post labels the portrait as AI-generated. The 833 × 833 blog PNG matched the previously recorded SHA-256. [Nōton profile](https://selinlee.github.io/ai-moe-atlas/en/characters/senpibi-notebook-nooton/) · [Portrait verification](../content/research/2026-12-16/senpibi-nooton-author-portrait-link.json)
@@ -347,6 +349,8 @@ Find chat stickers, paired reactions and expression variants by character or moo
 <a id="rigs"></a>
 
 ### 🧩 Rigged models
+
+Added all 17 LangCore packs to the rigged model catalog. Each entry has a playable demo, original artwork, pinned rig and the pack-specific terms. All 17 illustrations match the published SHA-256 values, and the live demos use the same rig configuration as the pinned files. The evidence records the optimized WebP texture paths separately. [LangCore models](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs&type=langcore) · [Studio](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#misakago-langcore-live2d-studio)
 
 Added Hidcote’s Jingjing layered character pack and the GPT Dragon Girl YSM v1.0 release by 大颗乃two. All 48 Jingjing layers match the pinned release, and pointer tracking was verified in LangCore Studio. The Dragon Girl entry links the YSM file, editable Blockbench project, public ZIP and license. Filter the model catalog by LangCore or YSM. [Jingjing pack](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#hidcote-jingjing-langcore-rig) · [GPT Dragon Girl YSM](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#daketo-gpt-dragon-ysm)
 

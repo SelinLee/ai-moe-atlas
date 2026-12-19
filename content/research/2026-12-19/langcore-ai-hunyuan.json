@@ -1,0 +1,318 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "publisher": "Misakago",
+  "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-hunyuan",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T07:55:18.167Z",
+  "originalDeclaration": {
+    "id": "ai-hunyuan",
+    "file": "ai-hunyuan.jpg",
+    "sha256": "795b61234e6b7f6d315aaf784e1cbd97c9d4eb2d572d1dba46d23601f2485679",
+    "source": "https://www.pixiv.net/artworks/150718881",
+    "page": 3,
+    "license": "../../public/characters/ai-hunyuan/LICENSE.md",
+    "displayPage": 4
+  },
+  "hostCommit": "4277af990ea4eb9384a86b8e243709d49cc2f598",
+  "treeSha256": "103c191f7c1ec2fa50fb083eb289122c7786899efae52bbc7c680130e5373e26",
+  "author": {
+    "name": "ZipZipPipe",
+    "role": "character design and illustration"
+  },
+  "rigFormat": {
+    "schema": 2,
+    "width": 1152,
+    "height": 1536,
+    "parts": 41,
+    "name": "ai-hunyuan-nb3-native-rgba"
+  },
+  "scope": "The pinned original illustration matches the collection SHA-256. The pinned rig and artwork terms match their Git blobs. The public demo loaded a layer and matches the pinned rig configuration after accounting for deployed WebP texture paths.",
+  "sources": [
+    {
+      "id": "langcore-ai-hunyuan",
+      "publisher": "Misakago",
+      "kind": "langcore-source-artwork",
+      "publication": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-hunyuan",
+      "sourceUrl": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-hunyuan.jpg",
+      "document": {
+        "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-hunyuan.jpg",
+        "sha256": "795b61234e6b7f6d315aaf784e1cbd97c9d4eb2d572d1dba46d23601f2485679",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T07:51:16.782Z"
+      },
+      "image": {
+        "path": "artwork/ai-girls/ai-hunyuan.jpg",
+        "url": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-hunyuan.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T07:51:16.782Z",
+        "width": 1152,
+        "height": 2048,
+        "format": "jpeg",
+        "bytes": 1777100,
+        "sha256": "795b61234e6b7f6d315aaf784e1cbd97c9d4eb2d572d1dba46d23601f2485679",
+        "gitBlobSha": "5b0b3409944534071b84e0204e7c618980d6aded",
+        "finalUrl": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-hunyuan.jpg"
+      },
+      "rig": {
+        "path": "public/characters/ai-hunyuan/rig.json",
+        "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-hunyuan/rig.json",
+        "rawUrl": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-hunyuan/rig.json",
+        "commit": "4277af990ea4eb9384a86b8e243709d49cc2f598",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-19T07:55:09.548Z",
+        "sourceSha256": "c2de703dee8fd957d683b586d0ac031d754466beafca1f8da726cd4c096b7aca",
+        "bytes": 18751,
+        "gitBlobSha": "864b084123ba993e9da2673ceebd1fcf5ede3c20"
+      },
+      "license": {
+        "path": "public/characters/ai-hunyuan/LICENSE.md",
+        "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-hunyuan/LICENSE.md",
+        "rawUrl": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-hunyuan/LICENSE.md",
+        "commit": "4277af990ea4eb9384a86b8e243709d49cc2f598",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-19T07:55:09.546Z",
+        "sourceSha256": "fd6d604fc33a585b91dc4e7c677a0cb411748d2331e88274d91338a843f94dd1",
+        "bytes": 2711,
+        "gitBlobSha": "5c7c653df6af78a1a738d93093a7407b997d5e6b"
+      },
+      "runtime": {
+        "id": "ai-hunyuan",
+        "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-hunyuan",
+        "finalUrl": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-hunyuan",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T07:55:18.167Z",
+        "title": "LangCore Live2D Studio · 混元娘",
+        "rig": {
+          "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/characters/ai-hunyuan/rig.json",
+          "httpStatus": 200,
+          "sha256": "301e047cfed47bb44f570cea4d6d36f38348b0f55ab1360df791de1639685077",
+          "observedAt": "2026-12-19T07:57:47.050Z",
+          "pinnedSha256": "c2de703dee8fd957d683b586d0ac031d754466beafca1f8da726cd4c096b7aca",
+          "sameRigConfiguration": true,
+          "optimizedWebpLayers": 41,
+          "aliases": [
+            {
+              "part": "back_hair",
+              "source": "./characters/ai-hunyuan/parts/back_hair.png",
+              "deployed": "./assets/opt/characters/ai-hunyuan/parts/back_hair.9b5a478f.webp"
+            },
+            {
+              "part": "body_inner",
+              "source": "./characters/ai-hunyuan/parts/body_inner.png",
+              "deployed": "./assets/opt/characters/ai-hunyuan/parts/body_inner.72fc3026.webp"
+            },
+            {
+              "part": "neck_shadow",
+              "source": "./characters/ai-hunyuan/parts/neck_shadow.png",
+              "deployed": "./assets/opt/characters/ai-hunyuan/parts/neck_shadow.215138e1.webp"
+            },
+            {
+              "part": "skirt_pleated",
+              "source": "./characters/ai-hunyuan/parts/skirt_pleated.png",
+              "deployed": "./assets/opt/characters/ai-hunyuan/parts/skirt_pleated.cd38ebc6.webp"
+            },
+            {
+              "part": "jacket_torso",
+              "source": "./characters/ai-hunyuan/parts/jacket_torso.png",
+              "deployed": "./assets/opt/characters/ai-hunyuan/parts/jacket_torso.a542f4ea.webp"
+            },
+            {
+              "part": "collar_front",
+              "source": "./characters/ai-hunyuan/parts/collar_front.png",
+              "deployed": "./assets/opt/characters/ai-hunyuan/parts/collar_front.d75f85a1.webp"
+            },
+            {
+              "part": "arm_R",
+              "source": "./characters/ai-hunyuan/parts/arm_R.png",
+              "deployed": "./assets/opt/characters/ai-hunyuan/parts/arm_R.1629eeb2.webp"
+            },
+            {
+              "part": "arm_R_pendant",
+              "source": "./characters/ai-hunyuan/parts/arm_R_pendant.png",
+              "deployed": "./assets/opt/characters/ai-hunyuan/parts/arm_R_pendant.fdbc1a4a.webp"
+            },
+            {
+              "part": "arm_L",
+              "source": "./characters/ai-hunyuan/parts/arm_L.png",
+              "deployed": "./assets/opt/characters/ai-hunyuan/parts/arm_L.2fec31bc.webp"
+            },
+            {
+              "part": "ear_R",
+              "source": "./characters/ai-hunyuan/parts/ear_R.png",
+              "deployed": "./assets/opt/characters/ai-hunyuan/parts/ear_R.dbd3bb94.webp"
+            },
+            {
+              "part": "ear_L",
+              "source": "./characters/ai-hunyuan/parts/ear_L.png",
+              "deployed": "./assets/opt/characters/ai-hunyuan/parts/ear_L.182494f9.webp"
+            },
+            {
+              "part": "face_base",
+              "source": "./characters/ai-hunyuan/parts/face_base.png",
+              "deployed": "./assets/opt/characters/ai-hunyuan/parts/face_base.06fd5834.webp"
+            },
+            {
+              "part": "nose",
+              "source": "./characters/ai-hunyuan/parts/nose.png",
+              "deployed": "./assets/opt/characters/ai-hunyuan/parts/nose.5e3ecb76.webp"
+            },
+            {
+              "part": "eye_R_sclera",
+              "source": "./characters/ai-hunyuan/parts/eye_R_sclera.png",
+              "deployed": "./assets/opt/characters/ai-hunyuan/parts/eye_R_sclera.288d5cbd.webp"
+            },
+            {
+              "part": "eye_R_iris",
+              "source": "./characters/ai-hunyuan/parts/eye_R_iris.png",
+              "deployed": "./assets/opt/characters/ai-hunyuan/parts/eye_R_iris.d8f7af7e.webp"
+            },
+            {
+              "part": "eye_R_highlight_main",
+              "source": "./characters/ai-hunyuan/parts/eye_R_highlight_main.png",
+              "deployed": "./assets/opt/characters/ai-hunyuan/parts/eye_R_highlight_main.c19c82db.webp"
+            },
+            {
+              "part": "eye_R_starry",
+              "source": "./characters/ai-hunyuan/parts/eye_R_starry.png",
+              "deployed": "./assets/opt/characters/ai-hunyuan/parts/eye_R_starry.82e3d57a.webp"
+            },
+            {
+              "part": "eye_R_lashes_lower",
+              "source": "./characters/ai-hunyuan/parts/eye_R_lashes_lower.png",
+              "deployed": "./assets/opt/characters/ai-hunyuan/parts/eye_R_lashes_lower.c081f324.webp"
+            },
+            {
+              "part": "eye_R_lashes_upper",
+              "source": "./characters/ai-hunyuan/parts/eye_R_lashes_upper.png",
+              "deployed": "./assets/opt/characters/ai-hunyuan/parts/eye_R_lashes_upper.102d94d6.webp"
+            },
+            {
+              "part": "eye_R_crease",
+              "source": "./characters/ai-hunyuan/parts/eye_R_crease.png",
+              "deployed": "./assets/opt/characters/ai-hunyuan/parts/eye_R_crease.68a35b05.webp"
+            },
+            {
+              "part": "eye_R_closed",
+              "source": "./characters/ai-hunyuan/parts/eye_R_closed.png",
+              "deployed": "./assets/opt/characters/ai-hunyuan/parts/eye_R_closed.f5efb408.webp"
+            },
+            {
+              "part": "eye_L_sclera",
+              "source": "./characters/ai-hunyuan/parts/eye_L_sclera.png",
+              "deployed": "./assets/opt/characters/ai-hunyuan/parts/eye_L_sclera.b23c6ca6.webp"
+            },
+            {
+              "part": "eye_L_iris",
+              "source": "./characters/ai-hunyuan/parts/eye_L_iris.png",
+              "deployed": "./assets/opt/characters/ai-hunyuan/parts/eye_L_iris.f3c6b6fc.webp"
+            },
+            {
+              "part": "eye_L_highlight_main",
+              "source": "./characters/ai-hunyuan/parts/eye_L_highlight_main.png",
+              "deployed": "./assets/opt/characters/ai-hunyuan/parts/eye_L_highlight_main.66d48fa6.webp"
+            },
+            {
+              "part": "eye_L_starry",
+              "source": "./characters/ai-hunyuan/parts/eye_L_starry.png",
+              "deployed": "./assets/opt/characters/ai-hunyuan/parts/eye_L_starry.212039f4.webp"
+            },
+            {
+              "part": "eye_L_lashes_lower",
+              "source": "./characters/ai-hunyuan/parts/eye_L_lashes_lower.png",
+              "deployed": "./assets/opt/characters/ai-hunyuan/parts/eye_L_lashes_lower.3dd6e285.webp"
+            },
+            {
+              "part": "eye_L_lashes_upper",
+              "source": "./characters/ai-hunyuan/parts/eye_L_lashes_upper.png",
+              "deployed": "./assets/opt/characters/ai-hunyuan/parts/eye_L_lashes_upper.3e4ba3e7.webp"
+            },
+            {
+              "part": "eye_L_crease",
+              "source": "./characters/ai-hunyuan/parts/eye_L_crease.png",
+              "deployed": "./assets/opt/characters/ai-hunyuan/parts/eye_L_crease.d61b4e85.webp"
+            },
+            {
+              "part": "eye_L_closed",
+              "source": "./characters/ai-hunyuan/parts/eye_L_closed.png",
+              "deployed": "./assets/opt/characters/ai-hunyuan/parts/eye_L_closed.8ba2ded5.webp"
+            },
+            {
+              "part": "mouth_cavity",
+              "source": "./characters/ai-hunyuan/parts/mouth_cavity.png",
+              "deployed": "./assets/opt/characters/ai-hunyuan/parts/mouth_cavity.ff767231.webp"
+            },
+            {
+              "part": "mouth_tongue",
+              "source": "./characters/ai-hunyuan/parts/mouth_tongue.png",
+              "deployed": "./assets/opt/characters/ai-hunyuan/parts/mouth_tongue.5cce6088.webp"
+            },
+            {
+              "part": "mouth_teeth",
+              "source": "./characters/ai-hunyuan/parts/mouth_teeth.png",
+              "deployed": "./assets/opt/characters/ai-hunyuan/parts/mouth_teeth.baf83b29.webp"
+            },
+            {
+              "part": "mouth_lip_open",
+              "source": "./characters/ai-hunyuan/parts/mouth_lip_open.png",
+              "deployed": "./assets/opt/characters/ai-hunyuan/parts/mouth_lip_open.16f696de.webp"
+            },
+            {
+              "part": "mouth_pout",
+              "source": "./characters/ai-hunyuan/parts/mouth_pout.png",
+              "deployed": "./assets/opt/characters/ai-hunyuan/parts/mouth_pout.f809861d.webp"
+            },
+            {
+              "part": "mouth_closed",
+              "source": "./characters/ai-hunyuan/parts/mouth_closed.png",
+              "deployed": "./assets/opt/characters/ai-hunyuan/parts/mouth_closed.c0a4e0fc.webp"
+            },
+            {
+              "part": "brow_R",
+              "source": "./characters/ai-hunyuan/parts/brow_R.png",
+              "deployed": "./assets/opt/characters/ai-hunyuan/parts/brow_R.a846b773.webp"
+            },
+            {
+              "part": "brow_L",
+              "source": "./characters/ai-hunyuan/parts/brow_L.png",
+              "deployed": "./assets/opt/characters/ai-hunyuan/parts/brow_L.2d719d8a.webp"
+            },
+            {
+              "part": "hair_side_R",
+              "source": "./characters/ai-hunyuan/parts/hair_side_R.png",
+              "deployed": "./assets/opt/characters/ai-hunyuan/parts/hair_side_R.f354efca.webp"
+            },
+            {
+              "part": "hair_side_L",
+              "source": "./characters/ai-hunyuan/parts/hair_side_L.png",
+              "deployed": "./assets/opt/characters/ai-hunyuan/parts/hair_side_L.df4b9e9e.webp"
+            },
+            {
+              "part": "hair_bangs",
+              "source": "./characters/ai-hunyuan/parts/hair_bangs.png",
+              "deployed": "./assets/opt/characters/ai-hunyuan/parts/hair_bangs.5a14ab5b.webp"
+            },
+            {
+              "part": "headdress_main",
+              "source": "./characters/ai-hunyuan/parts/headdress_main.png",
+              "deployed": "./assets/opt/characters/ai-hunyuan/parts/headdress_main.839d1acd.webp"
+            }
+          ]
+        },
+        "originalArtSrc": "https://www.pixiv.net/artworks/150718881",
+        "layerRequests": [
+          {
+            "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/assets/opt/characters/ai-hunyuan/parts/body_inner.72fc3026.webp",
+            "status": 200
+          }
+        ],
+        "verifiedRenderedAssets": [
+          {
+            "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/assets/opt/characters/ai-hunyuan/parts/body_inner.72fc3026.webp",
+            "status": 200
+          }
+        ]
+      }
+    }
+  ]
+}

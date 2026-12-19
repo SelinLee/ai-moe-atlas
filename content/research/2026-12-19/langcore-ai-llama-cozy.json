@@ -1,0 +1,316 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "publisher": "Misakago",
+  "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-llama-cozy",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T07:55:19.285Z",
+  "originalDeclaration": {
+    "id": "ai-llama-cozy",
+    "file": "ai-llama-cozy.jpg",
+    "sha256": "f144102cedd84852de6fbf5153d646ffb3fa3b5b1982575315b5f2d035eff575",
+    "source": "https://www.pixiv.net/artworks/148186519",
+    "page": 14,
+    "license": "../../public/characters/ai-llama-cozy/LICENSE.md",
+    "displayPage": 15
+  },
+  "hostCommit": "4277af990ea4eb9384a86b8e243709d49cc2f598",
+  "treeSha256": "103c191f7c1ec2fa50fb083eb289122c7786899efae52bbc7c680130e5373e26",
+  "author": {
+    "name": "ZipZipPipe",
+    "role": "character design and illustration"
+  },
+  "rigFormat": {
+    "schema": 2,
+    "width": 1152,
+    "height": 1536,
+    "parts": 39,
+    "name": "ai-llama-cozy-nb3-native-rgba"
+  },
+  "scope": "The pinned original illustration matches the collection SHA-256. The pinned rig and artwork terms match their Git blobs. The public demo loaded a layer and matches the pinned rig configuration after accounting for deployed WebP texture paths.",
+  "sources": [
+    {
+      "id": "langcore-ai-llama-cozy",
+      "publisher": "Misakago",
+      "kind": "langcore-source-artwork",
+      "publication": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-llama-cozy",
+      "sourceUrl": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-llama-cozy.jpg",
+      "document": {
+        "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-llama-cozy.jpg",
+        "sha256": "f144102cedd84852de6fbf5153d646ffb3fa3b5b1982575315b5f2d035eff575",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T07:51:24.307Z"
+      },
+      "image": {
+        "path": "artwork/ai-girls/ai-llama-cozy.jpg",
+        "url": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-llama-cozy.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T07:51:24.307Z",
+        "width": 3072,
+        "height": 5504,
+        "format": "jpeg",
+        "bytes": 7392573,
+        "sha256": "f144102cedd84852de6fbf5153d646ffb3fa3b5b1982575315b5f2d035eff575",
+        "gitBlobSha": "6dd191f0024e731979110b85173f98aeeccb09e2",
+        "finalUrl": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-llama-cozy.jpg"
+      },
+      "rig": {
+        "path": "public/characters/ai-llama-cozy/rig.json",
+        "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-llama-cozy/rig.json",
+        "rawUrl": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-llama-cozy/rig.json",
+        "commit": "4277af990ea4eb9384a86b8e243709d49cc2f598",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-19T07:55:09.863Z",
+        "sourceSha256": "fa1f69d1c074678577eb426f9971cd4353e1c8c8520226adf39dbad59b74cfe7",
+        "bytes": 18192,
+        "gitBlobSha": "9e985e9226c72c2805f5975cfc7e7249c128cb89"
+      },
+      "license": {
+        "path": "public/characters/ai-llama-cozy/LICENSE.md",
+        "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-llama-cozy/LICENSE.md",
+        "rawUrl": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-llama-cozy/LICENSE.md",
+        "commit": "4277af990ea4eb9384a86b8e243709d49cc2f598",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-19T07:55:09.856Z",
+        "sourceSha256": "a6f9554a422f6bc62841a8897566488c8ed9369f4f68cff95a08c643b25abcd6",
+        "bytes": 2746,
+        "gitBlobSha": "24a485a3837246d97f37372254431d65cf8db213"
+      },
+      "runtime": {
+        "id": "ai-llama-cozy",
+        "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-llama-cozy",
+        "finalUrl": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-llama-cozy",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T07:55:19.285Z",
+        "title": "LangCore Live2D Studio · Llama 娘 · 插兜",
+        "rig": {
+          "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/characters/ai-llama-cozy/rig.json",
+          "httpStatus": 200,
+          "sha256": "1a59536ab5c79d42c828a59f4f2d0408625f7485800cfdf36c651851ba4c1d5a",
+          "observedAt": "2026-12-19T07:57:47.384Z",
+          "pinnedSha256": "fa1f69d1c074678577eb426f9971cd4353e1c8c8520226adf39dbad59b74cfe7",
+          "sameRigConfiguration": true,
+          "optimizedWebpLayers": 39,
+          "aliases": [
+            {
+              "part": "body_tail",
+              "source": "./characters/ai-llama-cozy/parts/body_tail.png",
+              "deployed": "./assets/opt/characters/ai-llama-cozy/parts/body_tail.0f799576.webp"
+            },
+            {
+              "part": "back_hair",
+              "source": "./characters/ai-llama-cozy/parts/back_hair.png",
+              "deployed": "./assets/opt/characters/ai-llama-cozy/parts/back_hair.58c2022d.webp"
+            },
+            {
+              "part": "body_inner",
+              "source": "./characters/ai-llama-cozy/parts/body_inner.png",
+              "deployed": "./assets/opt/characters/ai-llama-cozy/parts/body_inner.52915ca8.webp"
+            },
+            {
+              "part": "neck_shadow",
+              "source": "./characters/ai-llama-cozy/parts/neck_shadow.png",
+              "deployed": "./assets/opt/characters/ai-llama-cozy/parts/neck_shadow.43065102.webp"
+            },
+            {
+              "part": "skirt_pleated",
+              "source": "./characters/ai-llama-cozy/parts/skirt_pleated.png",
+              "deployed": "./assets/opt/characters/ai-llama-cozy/parts/skirt_pleated.1b7ffb64.webp"
+            },
+            {
+              "part": "arm_R",
+              "source": "./characters/ai-llama-cozy/parts/arm_R.png",
+              "deployed": "./assets/opt/characters/ai-llama-cozy/parts/arm_R.43ef18d4.webp"
+            },
+            {
+              "part": "jacket_torso",
+              "source": "./characters/ai-llama-cozy/parts/jacket_torso.png",
+              "deployed": "./assets/opt/characters/ai-llama-cozy/parts/jacket_torso.b2d4e49f.webp"
+            },
+            {
+              "part": "collar_front",
+              "source": "./characters/ai-llama-cozy/parts/collar_front.png",
+              "deployed": "./assets/opt/characters/ai-llama-cozy/parts/collar_front.ec81b980.webp"
+            },
+            {
+              "part": "arm_L",
+              "source": "./characters/ai-llama-cozy/parts/arm_L.png",
+              "deployed": "./assets/opt/characters/ai-llama-cozy/parts/arm_L.36486499.webp"
+            },
+            {
+              "part": "face_base",
+              "source": "./characters/ai-llama-cozy/parts/face_base.png",
+              "deployed": "./assets/opt/characters/ai-llama-cozy/parts/face_base.d3463d2c.webp"
+            },
+            {
+              "part": "nose",
+              "source": "./characters/ai-llama-cozy/parts/nose.png",
+              "deployed": "./assets/opt/characters/ai-llama-cozy/parts/nose.c315bd93.webp"
+            },
+            {
+              "part": "eye_R_sclera",
+              "source": "./characters/ai-llama-cozy/parts/eye_R_sclera.png",
+              "deployed": "./assets/opt/characters/ai-llama-cozy/parts/eye_R_sclera.06e0e0d4.webp"
+            },
+            {
+              "part": "eye_R_iris",
+              "source": "./characters/ai-llama-cozy/parts/eye_R_iris.png",
+              "deployed": "./assets/opt/characters/ai-llama-cozy/parts/eye_R_iris.0564c1b7.webp"
+            },
+            {
+              "part": "eye_R_highlight_main",
+              "source": "./characters/ai-llama-cozy/parts/eye_R_highlight_main.png",
+              "deployed": "./assets/opt/characters/ai-llama-cozy/parts/eye_R_highlight_main.5ea76f4d.webp"
+            },
+            {
+              "part": "eye_R_starry",
+              "source": "./characters/ai-llama-cozy/parts/eye_R_starry.png",
+              "deployed": "./assets/opt/characters/ai-llama-cozy/parts/eye_R_starry.e01c32d5.webp"
+            },
+            {
+              "part": "eye_R_lashes_lower",
+              "source": "./characters/ai-llama-cozy/parts/eye_R_lashes_lower.png",
+              "deployed": "./assets/opt/characters/ai-llama-cozy/parts/eye_R_lashes_lower.b357eb7a.webp"
+            },
+            {
+              "part": "eye_R_lashes_upper",
+              "source": "./characters/ai-llama-cozy/parts/eye_R_lashes_upper.png",
+              "deployed": "./assets/opt/characters/ai-llama-cozy/parts/eye_R_lashes_upper.abca30a3.webp"
+            },
+            {
+              "part": "eye_R_crease",
+              "source": "./characters/ai-llama-cozy/parts/eye_R_crease.png",
+              "deployed": "./assets/opt/characters/ai-llama-cozy/parts/eye_R_crease.bcc8b21f.webp"
+            },
+            {
+              "part": "eye_R_closed",
+              "source": "./characters/ai-llama-cozy/parts/eye_R_closed.png",
+              "deployed": "./assets/opt/characters/ai-llama-cozy/parts/eye_R_closed.32563a5d.webp"
+            },
+            {
+              "part": "eye_L_sclera",
+              "source": "./characters/ai-llama-cozy/parts/eye_L_sclera.png",
+              "deployed": "./assets/opt/characters/ai-llama-cozy/parts/eye_L_sclera.d7db4d38.webp"
+            },
+            {
+              "part": "eye_L_iris",
+              "source": "./characters/ai-llama-cozy/parts/eye_L_iris.png",
+              "deployed": "./assets/opt/characters/ai-llama-cozy/parts/eye_L_iris.34b87a81.webp"
+            },
+            {
+              "part": "eye_L_highlight_main",
+              "source": "./characters/ai-llama-cozy/parts/eye_L_highlight_main.png",
+              "deployed": "./assets/opt/characters/ai-llama-cozy/parts/eye_L_highlight_main.6b15b005.webp"
+            },
+            {
+              "part": "eye_L_starry",
+              "source": "./characters/ai-llama-cozy/parts/eye_L_starry.png",
+              "deployed": "./assets/opt/characters/ai-llama-cozy/parts/eye_L_starry.173d17f8.webp"
+            },
+            {
+              "part": "eye_L_lashes_lower",
+              "source": "./characters/ai-llama-cozy/parts/eye_L_lashes_lower.png",
+              "deployed": "./assets/opt/characters/ai-llama-cozy/parts/eye_L_lashes_lower.14eb132f.webp"
+            },
+            {
+              "part": "eye_L_lashes_upper",
+              "source": "./characters/ai-llama-cozy/parts/eye_L_lashes_upper.png",
+              "deployed": "./assets/opt/characters/ai-llama-cozy/parts/eye_L_lashes_upper.09962046.webp"
+            },
+            {
+              "part": "eye_L_crease",
+              "source": "./characters/ai-llama-cozy/parts/eye_L_crease.png",
+              "deployed": "./assets/opt/characters/ai-llama-cozy/parts/eye_L_crease.7eb843b5.webp"
+            },
+            {
+              "part": "eye_L_closed",
+              "source": "./characters/ai-llama-cozy/parts/eye_L_closed.png",
+              "deployed": "./assets/opt/characters/ai-llama-cozy/parts/eye_L_closed.d058203b.webp"
+            },
+            {
+              "part": "mouth_cavity",
+              "source": "./characters/ai-llama-cozy/parts/mouth_cavity.png",
+              "deployed": "./assets/opt/characters/ai-llama-cozy/parts/mouth_cavity.b668e52c.webp"
+            },
+            {
+              "part": "mouth_tongue",
+              "source": "./characters/ai-llama-cozy/parts/mouth_tongue.png",
+              "deployed": "./assets/opt/characters/ai-llama-cozy/parts/mouth_tongue.17125a26.webp"
+            },
+            {
+              "part": "mouth_teeth",
+              "source": "./characters/ai-llama-cozy/parts/mouth_teeth.png",
+              "deployed": "./assets/opt/characters/ai-llama-cozy/parts/mouth_teeth.dda36ff0.webp"
+            },
+            {
+              "part": "mouth_lip_open",
+              "source": "./characters/ai-llama-cozy/parts/mouth_lip_open.png",
+              "deployed": "./assets/opt/characters/ai-llama-cozy/parts/mouth_lip_open.00f7ce0b.webp"
+            },
+            {
+              "part": "mouth_pout",
+              "source": "./characters/ai-llama-cozy/parts/mouth_pout.png",
+              "deployed": "./assets/opt/characters/ai-llama-cozy/parts/mouth_pout.6912053c.webp"
+            },
+            {
+              "part": "mouth_closed",
+              "source": "./characters/ai-llama-cozy/parts/mouth_closed.png",
+              "deployed": "./assets/opt/characters/ai-llama-cozy/parts/mouth_closed.c9f33bdf.webp"
+            },
+            {
+              "part": "brow_R",
+              "source": "./characters/ai-llama-cozy/parts/brow_R.png",
+              "deployed": "./assets/opt/characters/ai-llama-cozy/parts/brow_R.99e4a5dd.webp"
+            },
+            {
+              "part": "brow_L",
+              "source": "./characters/ai-llama-cozy/parts/brow_L.png",
+              "deployed": "./assets/opt/characters/ai-llama-cozy/parts/brow_L.872ef670.webp"
+            },
+            {
+              "part": "hair_side_R",
+              "source": "./characters/ai-llama-cozy/parts/hair_side_R.png",
+              "deployed": "./assets/opt/characters/ai-llama-cozy/parts/hair_side_R.eb4521fa.webp"
+            },
+            {
+              "part": "hair_side_L",
+              "source": "./characters/ai-llama-cozy/parts/hair_side_L.png",
+              "deployed": "./assets/opt/characters/ai-llama-cozy/parts/hair_side_L.84b475d1.webp"
+            },
+            {
+              "part": "hair_bangs",
+              "source": "./characters/ai-llama-cozy/parts/hair_bangs.png",
+              "deployed": "./assets/opt/characters/ai-llama-cozy/parts/hair_bangs.57e18fe9.webp"
+            },
+            {
+              "part": "headdress_main",
+              "source": "./characters/ai-llama-cozy/parts/headdress_main.png",
+              "deployed": "./assets/opt/characters/ai-llama-cozy/parts/headdress_main.30ad940a.webp"
+            }
+          ]
+        },
+        "originalArtSrc": "https://www.pixiv.net/artworks/148186519",
+        "layerRequests": [
+          {
+            "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/assets/opt/characters/ai-llama-cozy/parts/body_tail.0f799576.webp",
+            "status": 200
+          },
+          {
+            "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/assets/opt/characters/ai-llama-cozy/parts/back_hair.58c2022d.webp",
+            "status": 200
+          }
+        ],
+        "verifiedRenderedAssets": [
+          {
+            "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/assets/opt/characters/ai-llama-cozy/parts/body_tail.0f799576.webp",
+            "status": 200
+          },
+          {
+            "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/assets/opt/characters/ai-llama-cozy/parts/back_hair.58c2022d.webp",
+            "status": 200
+          }
+        ]
+      }
+    }
+  ]
+}

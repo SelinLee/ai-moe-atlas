@@ -1,0 +1,309 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "publisher": "Misakago",
+  "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-deepseek",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T07:55:15.147Z",
+  "originalDeclaration": {
+    "id": "ai-deepseek",
+    "file": "ai-deepseek.jpg",
+    "sha256": "73264faff3511347b1b9668d5d937cbb3f2402f8bb03cc158fc8a81bfc2d077c",
+    "source": "https://www.pixiv.net/artworks/148186519",
+    "page": 0,
+    "license": "../../public/characters/ai-deepseek/LICENSE.md",
+    "displayPage": 1
+  },
+  "hostCommit": "4277af990ea4eb9384a86b8e243709d49cc2f598",
+  "treeSha256": "103c191f7c1ec2fa50fb083eb289122c7786899efae52bbc7c680130e5373e26",
+  "author": {
+    "name": "上善无形 · ZipZipPipe",
+    "role": "上善无形: original character; ZipZipPipe: maid redesign and illustration"
+  },
+  "rigFormat": {
+    "schema": 2,
+    "width": 1152,
+    "height": 1536,
+    "parts": 39,
+    "name": "ai-deepseek-nb3-native-rgba"
+  },
+  "scope": "The pinned original illustration matches the collection SHA-256. The pinned rig and artwork terms match their Git blobs. The public demo loaded a layer and matches the pinned rig configuration after accounting for deployed WebP texture paths.",
+  "sources": [
+    {
+      "id": "langcore-ai-deepseek",
+      "publisher": "Misakago",
+      "kind": "langcore-source-artwork",
+      "publication": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-deepseek",
+      "sourceUrl": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-deepseek.jpg",
+      "document": {
+        "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-deepseek.jpg",
+        "sha256": "73264faff3511347b1b9668d5d937cbb3f2402f8bb03cc158fc8a81bfc2d077c",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T07:46:42.482Z"
+      },
+      "image": {
+        "path": "artwork/ai-girls/ai-deepseek.jpg",
+        "url": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-deepseek.jpg",
+        "publication": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-deepseek.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T07:46:42.482Z",
+        "sha256": "73264faff3511347b1b9668d5d937cbb3f2402f8bb03cc158fc8a81bfc2d077c",
+        "gitBlobSha": "2241fb69a9f37c2836b2c6ae442311e2c79b6fe0",
+        "bytes": 1825859,
+        "width": 1152,
+        "height": 2048,
+        "format": "jpeg",
+        "finalUrl": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-deepseek.jpg"
+      },
+      "rig": {
+        "path": "public/characters/ai-deepseek/rig.json",
+        "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-deepseek/rig.json",
+        "rawUrl": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-deepseek/rig.json",
+        "commit": "4277af990ea4eb9384a86b8e243709d49cc2f598",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-19T07:55:09.228Z",
+        "sourceSha256": "b5722c2bffac9741a73e2c6e13dae095f7c9ac24ac4f58974435e778d329bb48",
+        "bytes": 18111,
+        "gitBlobSha": "25c6a01bc3533910cc9115e32893c5c982fed20d"
+      },
+      "license": {
+        "path": "public/characters/ai-deepseek/LICENSE.md",
+        "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-deepseek/LICENSE.md",
+        "rawUrl": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-deepseek/LICENSE.md",
+        "commit": "4277af990ea4eb9384a86b8e243709d49cc2f598",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-19T07:55:09.233Z",
+        "sourceSha256": "6eb2a6c2d5e24387db87261969c9cdea95a30f25e7a2b4baaa0ca25937024248",
+        "bytes": 3142,
+        "gitBlobSha": "b5404d7d78ed9f0a8d431d06ae415da6606f6cbf"
+      },
+      "runtime": {
+        "id": "ai-deepseek",
+        "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-deepseek",
+        "finalUrl": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-deepseek",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T07:55:15.147Z",
+        "title": "LangCore Live2D Studio · DeepSeek 娘",
+        "rig": {
+          "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/characters/ai-deepseek/rig.json",
+          "httpStatus": 200,
+          "sha256": "dbb9446fb9cab313dcef67c25e0f15e161c14bd8950e7d8ad06ea5cc25abd6bb",
+          "observedAt": "2026-12-19T07:57:46.357Z",
+          "pinnedSha256": "b5722c2bffac9741a73e2c6e13dae095f7c9ac24ac4f58974435e778d329bb48",
+          "sameRigConfiguration": true,
+          "optimizedWebpLayers": 39,
+          "aliases": [
+            {
+              "part": "whale_tail",
+              "source": "./characters/ai-deepseek/parts/whale_tail.png",
+              "deployed": "./assets/opt/characters/ai-deepseek/parts/whale_tail.0502a611.webp"
+            },
+            {
+              "part": "back_hair",
+              "source": "./characters/ai-deepseek/parts/back_hair.png",
+              "deployed": "./assets/opt/characters/ai-deepseek/parts/back_hair.a25031fc.webp"
+            },
+            {
+              "part": "body_inner",
+              "source": "./characters/ai-deepseek/parts/body_inner.png",
+              "deployed": "./assets/opt/characters/ai-deepseek/parts/body_inner.2e7b02ea.webp"
+            },
+            {
+              "part": "neck_shadow",
+              "source": "./characters/ai-deepseek/parts/neck_shadow.png",
+              "deployed": "./assets/opt/characters/ai-deepseek/parts/neck_shadow.b4e20a67.webp"
+            },
+            {
+              "part": "skirt_pleated",
+              "source": "./characters/ai-deepseek/parts/skirt_pleated.png",
+              "deployed": "./assets/opt/characters/ai-deepseek/parts/skirt_pleated.f9173c4c.webp"
+            },
+            {
+              "part": "jacket_torso",
+              "source": "./characters/ai-deepseek/parts/jacket_torso.png",
+              "deployed": "./assets/opt/characters/ai-deepseek/parts/jacket_torso.a5d6322a.webp"
+            },
+            {
+              "part": "collar_front",
+              "source": "./characters/ai-deepseek/parts/collar_front.png",
+              "deployed": "./assets/opt/characters/ai-deepseek/parts/collar_front.3ba0d0b0.webp"
+            },
+            {
+              "part": "arm_R",
+              "source": "./characters/ai-deepseek/parts/arm_R.png",
+              "deployed": "./assets/opt/characters/ai-deepseek/parts/arm_R.95febbcf.webp"
+            },
+            {
+              "part": "arm_L",
+              "source": "./characters/ai-deepseek/parts/arm_L.png",
+              "deployed": "./assets/opt/characters/ai-deepseek/parts/arm_L.1e1a2e12.webp"
+            },
+            {
+              "part": "face_base",
+              "source": "./characters/ai-deepseek/parts/face_base.png",
+              "deployed": "./assets/opt/characters/ai-deepseek/parts/face_base.6b22b7a2.webp"
+            },
+            {
+              "part": "nose",
+              "source": "./characters/ai-deepseek/parts/nose.png",
+              "deployed": "./assets/opt/characters/ai-deepseek/parts/nose.7eb2fbe7.webp"
+            },
+            {
+              "part": "eye_R_sclera",
+              "source": "./characters/ai-deepseek/parts/eye_R_sclera.png",
+              "deployed": "./assets/opt/characters/ai-deepseek/parts/eye_R_sclera.01890861.webp"
+            },
+            {
+              "part": "eye_R_iris",
+              "source": "./characters/ai-deepseek/parts/eye_R_iris.png",
+              "deployed": "./assets/opt/characters/ai-deepseek/parts/eye_R_iris.aab262d4.webp"
+            },
+            {
+              "part": "eye_R_highlight_main",
+              "source": "./characters/ai-deepseek/parts/eye_R_highlight_main.png",
+              "deployed": "./assets/opt/characters/ai-deepseek/parts/eye_R_highlight_main.9b7ee7f3.webp"
+            },
+            {
+              "part": "eye_R_starry",
+              "source": "./characters/ai-deepseek/parts/eye_R_starry.png",
+              "deployed": "./assets/opt/characters/ai-deepseek/parts/eye_R_starry.4734d7a0.webp"
+            },
+            {
+              "part": "eye_R_lashes_lower",
+              "source": "./characters/ai-deepseek/parts/eye_R_lashes_lower.png",
+              "deployed": "./assets/opt/characters/ai-deepseek/parts/eye_R_lashes_lower.263990a5.webp"
+            },
+            {
+              "part": "eye_R_lashes_upper",
+              "source": "./characters/ai-deepseek/parts/eye_R_lashes_upper.png",
+              "deployed": "./assets/opt/characters/ai-deepseek/parts/eye_R_lashes_upper.048ac67e.webp"
+            },
+            {
+              "part": "eye_R_crease",
+              "source": "./characters/ai-deepseek/parts/eye_R_crease.png",
+              "deployed": "./assets/opt/characters/ai-deepseek/parts/eye_R_crease.aa895351.webp"
+            },
+            {
+              "part": "eye_R_closed",
+              "source": "./characters/ai-deepseek/parts/eye_R_closed.png",
+              "deployed": "./assets/opt/characters/ai-deepseek/parts/eye_R_closed.72c6f46d.webp"
+            },
+            {
+              "part": "eye_L_sclera",
+              "source": "./characters/ai-deepseek/parts/eye_L_sclera.png",
+              "deployed": "./assets/opt/characters/ai-deepseek/parts/eye_L_sclera.4de3fcdb.webp"
+            },
+            {
+              "part": "eye_L_iris",
+              "source": "./characters/ai-deepseek/parts/eye_L_iris.png",
+              "deployed": "./assets/opt/characters/ai-deepseek/parts/eye_L_iris.28b4a3ae.webp"
+            },
+            {
+              "part": "eye_L_highlight_main",
+              "source": "./characters/ai-deepseek/parts/eye_L_highlight_main.png",
+              "deployed": "./assets/opt/characters/ai-deepseek/parts/eye_L_highlight_main.83d9db33.webp"
+            },
+            {
+              "part": "eye_L_starry",
+              "source": "./characters/ai-deepseek/parts/eye_L_starry.png",
+              "deployed": "./assets/opt/characters/ai-deepseek/parts/eye_L_starry.b25a37c8.webp"
+            },
+            {
+              "part": "eye_L_lashes_lower",
+              "source": "./characters/ai-deepseek/parts/eye_L_lashes_lower.png",
+              "deployed": "./assets/opt/characters/ai-deepseek/parts/eye_L_lashes_lower.ecd9d2ae.webp"
+            },
+            {
+              "part": "eye_L_lashes_upper",
+              "source": "./characters/ai-deepseek/parts/eye_L_lashes_upper.png",
+              "deployed": "./assets/opt/characters/ai-deepseek/parts/eye_L_lashes_upper.416a9022.webp"
+            },
+            {
+              "part": "eye_L_crease",
+              "source": "./characters/ai-deepseek/parts/eye_L_crease.png",
+              "deployed": "./assets/opt/characters/ai-deepseek/parts/eye_L_crease.8fe584af.webp"
+            },
+            {
+              "part": "eye_L_closed",
+              "source": "./characters/ai-deepseek/parts/eye_L_closed.png",
+              "deployed": "./assets/opt/characters/ai-deepseek/parts/eye_L_closed.81470744.webp"
+            },
+            {
+              "part": "mouth_cavity",
+              "source": "./characters/ai-deepseek/parts/mouth_cavity.png",
+              "deployed": "./assets/opt/characters/ai-deepseek/parts/mouth_cavity.145010ea.webp"
+            },
+            {
+              "part": "mouth_tongue",
+              "source": "./characters/ai-deepseek/parts/mouth_tongue.png",
+              "deployed": "./assets/opt/characters/ai-deepseek/parts/mouth_tongue.e13d0fe2.webp"
+            },
+            {
+              "part": "mouth_teeth",
+              "source": "./characters/ai-deepseek/parts/mouth_teeth.png",
+              "deployed": "./assets/opt/characters/ai-deepseek/parts/mouth_teeth.430b3fe7.webp"
+            },
+            {
+              "part": "mouth_lip_open",
+              "source": "./characters/ai-deepseek/parts/mouth_lip_open.png",
+              "deployed": "./assets/opt/characters/ai-deepseek/parts/mouth_lip_open.946ec223.webp"
+            },
+            {
+              "part": "mouth_pout",
+              "source": "./characters/ai-deepseek/parts/mouth_pout.png",
+              "deployed": "./assets/opt/characters/ai-deepseek/parts/mouth_pout.d009c7d6.webp"
+            },
+            {
+              "part": "mouth_closed",
+              "source": "./characters/ai-deepseek/parts/mouth_closed.png",
+              "deployed": "./assets/opt/characters/ai-deepseek/parts/mouth_closed.100966de.webp"
+            },
+            {
+              "part": "brow_R",
+              "source": "./characters/ai-deepseek/parts/brow_R.png",
+              "deployed": "./assets/opt/characters/ai-deepseek/parts/brow_R.dc181fb6.webp"
+            },
+            {
+              "part": "brow_L",
+              "source": "./characters/ai-deepseek/parts/brow_L.png",
+              "deployed": "./assets/opt/characters/ai-deepseek/parts/brow_L.a6bfe3cc.webp"
+            },
+            {
+              "part": "hair_side_R",
+              "source": "./characters/ai-deepseek/parts/hair_side_R.png",
+              "deployed": "./assets/opt/characters/ai-deepseek/parts/hair_side_R.20a44be8.webp"
+            },
+            {
+              "part": "hair_side_L",
+              "source": "./characters/ai-deepseek/parts/hair_side_L.png",
+              "deployed": "./assets/opt/characters/ai-deepseek/parts/hair_side_L.e9bd0353.webp"
+            },
+            {
+              "part": "hair_bangs",
+              "source": "./characters/ai-deepseek/parts/hair_bangs.png",
+              "deployed": "./assets/opt/characters/ai-deepseek/parts/hair_bangs.ee6f7347.webp"
+            },
+            {
+              "part": "headdress_main",
+              "source": "./characters/ai-deepseek/parts/headdress_main.png",
+              "deployed": "./assets/opt/characters/ai-deepseek/parts/headdress_main.5fa0a22d.webp"
+            }
+          ]
+        },
+        "originalArtSrc": "https://www.pixiv.net/artworks/148186519",
+        "layerRequests": [
+          {
+            "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/assets/opt/characters/ai-deepseek/parts/whale_tail.0502a611.webp",
+            "status": 200
+          }
+        ],
+        "verifiedRenderedAssets": [
+          {
+            "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/assets/opt/characters/ai-deepseek/parts/whale_tail.0502a611.webp",
+            "status": 200
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,308 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "publisher": "Misakago",
+  "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-gemini",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T07:55:16.207Z",
+  "originalDeclaration": {
+    "id": "ai-gemini",
+    "file": "ai-gemini.jpg",
+    "sha256": "1353cf80c62b1841f0b59671a693aef945a297c586c9ad32f1a36efc5e3e15ab",
+    "source": "https://www.pixiv.net/artworks/148186519",
+    "page": 4,
+    "license": "../../public/characters/ai-gemini/LICENSE.md",
+    "displayPage": 5
+  },
+  "hostCommit": "4277af990ea4eb9384a86b8e243709d49cc2f598",
+  "treeSha256": "103c191f7c1ec2fa50fb083eb289122c7786899efae52bbc7c680130e5373e26",
+  "author": {
+    "name": "ZipZipPipe",
+    "role": "character design and illustration"
+  },
+  "rigFormat": {
+    "schema": 2,
+    "width": 1152,
+    "height": 1536,
+    "parts": 39,
+    "name": "ai-gemini-nb3-native-rgba"
+  },
+  "scope": "The pinned original illustration matches the collection SHA-256. The pinned rig and artwork terms match their Git blobs. The public demo loaded a layer and matches the pinned rig configuration after accounting for deployed WebP texture paths.",
+  "sources": [
+    {
+      "id": "langcore-ai-gemini",
+      "publisher": "Misakago",
+      "kind": "langcore-source-artwork",
+      "publication": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-gemini",
+      "sourceUrl": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-gemini.jpg",
+      "document": {
+        "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-gemini.jpg",
+        "sha256": "1353cf80c62b1841f0b59671a693aef945a297c586c9ad32f1a36efc5e3e15ab",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T07:51:15.923Z"
+      },
+      "image": {
+        "path": "artwork/ai-girls/ai-gemini.jpg",
+        "url": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-gemini.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T07:51:15.923Z",
+        "width": 3072,
+        "height": 5504,
+        "format": "jpeg",
+        "bytes": 9087735,
+        "sha256": "1353cf80c62b1841f0b59671a693aef945a297c586c9ad32f1a36efc5e3e15ab",
+        "gitBlobSha": "a4e5f8404978d9121682c8761a7a22163d3bc194",
+        "finalUrl": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-gemini.jpg"
+      },
+      "rig": {
+        "path": "public/characters/ai-gemini/rig.json",
+        "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-gemini/rig.json",
+        "rawUrl": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-gemini/rig.json",
+        "commit": "4277af990ea4eb9384a86b8e243709d49cc2f598",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-19T07:55:09.553Z",
+        "sourceSha256": "d57de98bc864ee2bee50e0b7c6cfbc3278758c5f986cba2fe745b94fbe9e389d",
+        "bytes": 17998,
+        "gitBlobSha": "6678e8876972b0652a54b39b37ce0b5f65286997"
+      },
+      "license": {
+        "path": "public/characters/ai-gemini/LICENSE.md",
+        "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-gemini/LICENSE.md",
+        "rawUrl": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-gemini/LICENSE.md",
+        "commit": "4277af990ea4eb9384a86b8e243709d49cc2f598",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-19T07:55:09.552Z",
+        "sourceSha256": "5bacf1709b2b9ce92110a412aa9bcc1f30da209f45c2d65cdd90578de91897be",
+        "bytes": 2709,
+        "gitBlobSha": "8b2092cdbebc0866786505cb9440af9ba2ceea43"
+      },
+      "runtime": {
+        "id": "ai-gemini",
+        "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-gemini",
+        "finalUrl": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-gemini",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T07:55:16.207Z",
+        "title": "LangCore Live2D Studio · Gemini 娘",
+        "rig": {
+          "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/characters/ai-gemini/rig.json",
+          "httpStatus": 200,
+          "sha256": "d33d36ec0f7777866cc0255036e49de389858dcd566d2ff581e1d8f3430697d2",
+          "observedAt": "2026-12-19T07:57:46.688Z",
+          "pinnedSha256": "d57de98bc864ee2bee50e0b7c6cfbc3278758c5f986cba2fe745b94fbe9e389d",
+          "sameRigConfiguration": true,
+          "optimizedWebpLayers": 39,
+          "aliases": [
+            {
+              "part": "back_hair",
+              "source": "./characters/ai-gemini/parts/back_hair.png",
+              "deployed": "./assets/opt/characters/ai-gemini/parts/back_hair.27895b80.webp"
+            },
+            {
+              "part": "cat_tail",
+              "source": "./characters/ai-gemini/parts/cat_tail.png",
+              "deployed": "./assets/opt/characters/ai-gemini/parts/cat_tail.26bc33db.webp"
+            },
+            {
+              "part": "body_inner",
+              "source": "./characters/ai-gemini/parts/body_inner.png",
+              "deployed": "./assets/opt/characters/ai-gemini/parts/body_inner.4f0bcf9e.webp"
+            },
+            {
+              "part": "neck_shadow",
+              "source": "./characters/ai-gemini/parts/neck_shadow.png",
+              "deployed": "./assets/opt/characters/ai-gemini/parts/neck_shadow.9fc11f84.webp"
+            },
+            {
+              "part": "skirt_ribbons",
+              "source": "./characters/ai-gemini/parts/skirt_ribbons.png",
+              "deployed": "./assets/opt/characters/ai-gemini/parts/skirt_ribbons.9b20395d.webp"
+            },
+            {
+              "part": "skirt_pleated",
+              "source": "./characters/ai-gemini/parts/skirt_pleated.png",
+              "deployed": "./assets/opt/characters/ai-gemini/parts/skirt_pleated.619cc9c7.webp"
+            },
+            {
+              "part": "jacket_torso",
+              "source": "./characters/ai-gemini/parts/jacket_torso.png",
+              "deployed": "./assets/opt/characters/ai-gemini/parts/jacket_torso.53a9dff6.webp"
+            },
+            {
+              "part": "arm_L",
+              "source": "./characters/ai-gemini/parts/arm_L.png",
+              "deployed": "./assets/opt/characters/ai-gemini/parts/arm_L.78e73461.webp"
+            },
+            {
+              "part": "face_base",
+              "source": "./characters/ai-gemini/parts/face_base.png",
+              "deployed": "./assets/opt/characters/ai-gemini/parts/face_base.d7afa9b5.webp"
+            },
+            {
+              "part": "nose",
+              "source": "./characters/ai-gemini/parts/nose.png",
+              "deployed": "./assets/opt/characters/ai-gemini/parts/nose.4ce406fb.webp"
+            },
+            {
+              "part": "eye_R_sclera",
+              "source": "./characters/ai-gemini/parts/eye_R_sclera.png",
+              "deployed": "./assets/opt/characters/ai-gemini/parts/eye_R_sclera.85b2e740.webp"
+            },
+            {
+              "part": "eye_R_iris",
+              "source": "./characters/ai-gemini/parts/eye_R_iris.png",
+              "deployed": "./assets/opt/characters/ai-gemini/parts/eye_R_iris.4d302752.webp"
+            },
+            {
+              "part": "eye_R_highlight_main",
+              "source": "./characters/ai-gemini/parts/eye_R_highlight_main.png",
+              "deployed": "./assets/opt/characters/ai-gemini/parts/eye_R_highlight_main.08f8a35c.webp"
+            },
+            {
+              "part": "eye_R_starry",
+              "source": "./characters/ai-gemini/parts/eye_R_starry.png",
+              "deployed": "./assets/opt/characters/ai-gemini/parts/eye_R_starry.6d3594eb.webp"
+            },
+            {
+              "part": "eye_R_lashes_lower",
+              "source": "./characters/ai-gemini/parts/eye_R_lashes_lower.png",
+              "deployed": "./assets/opt/characters/ai-gemini/parts/eye_R_lashes_lower.f83fe3b5.webp"
+            },
+            {
+              "part": "eye_R_lashes_upper",
+              "source": "./characters/ai-gemini/parts/eye_R_lashes_upper.png",
+              "deployed": "./assets/opt/characters/ai-gemini/parts/eye_R_lashes_upper.25ce1717.webp"
+            },
+            {
+              "part": "eye_R_crease",
+              "source": "./characters/ai-gemini/parts/eye_R_crease.png",
+              "deployed": "./assets/opt/characters/ai-gemini/parts/eye_R_crease.67d35572.webp"
+            },
+            {
+              "part": "eye_R_closed",
+              "source": "./characters/ai-gemini/parts/eye_R_closed.png",
+              "deployed": "./assets/opt/characters/ai-gemini/parts/eye_R_closed.8267258c.webp"
+            },
+            {
+              "part": "eye_L_sclera",
+              "source": "./characters/ai-gemini/parts/eye_L_sclera.png",
+              "deployed": "./assets/opt/characters/ai-gemini/parts/eye_L_sclera.20a8208e.webp"
+            },
+            {
+              "part": "eye_L_iris",
+              "source": "./characters/ai-gemini/parts/eye_L_iris.png",
+              "deployed": "./assets/opt/characters/ai-gemini/parts/eye_L_iris.71a343f6.webp"
+            },
+            {
+              "part": "eye_L_highlight_main",
+              "source": "./characters/ai-gemini/parts/eye_L_highlight_main.png",
+              "deployed": "./assets/opt/characters/ai-gemini/parts/eye_L_highlight_main.9943b27e.webp"
+            },
+            {
+              "part": "eye_L_starry",
+              "source": "./characters/ai-gemini/parts/eye_L_starry.png",
+              "deployed": "./assets/opt/characters/ai-gemini/parts/eye_L_starry.6be69ba2.webp"
+            },
+            {
+              "part": "eye_L_lashes_lower",
+              "source": "./characters/ai-gemini/parts/eye_L_lashes_lower.png",
+              "deployed": "./assets/opt/characters/ai-gemini/parts/eye_L_lashes_lower.4b7da8da.webp"
+            },
+            {
+              "part": "eye_L_lashes_upper",
+              "source": "./characters/ai-gemini/parts/eye_L_lashes_upper.png",
+              "deployed": "./assets/opt/characters/ai-gemini/parts/eye_L_lashes_upper.d03ab524.webp"
+            },
+            {
+              "part": "eye_L_crease",
+              "source": "./characters/ai-gemini/parts/eye_L_crease.png",
+              "deployed": "./assets/opt/characters/ai-gemini/parts/eye_L_crease.4d867eb1.webp"
+            },
+            {
+              "part": "eye_L_closed",
+              "source": "./characters/ai-gemini/parts/eye_L_closed.png",
+              "deployed": "./assets/opt/characters/ai-gemini/parts/eye_L_closed.3d90e39d.webp"
+            },
+            {
+              "part": "mouth_cavity",
+              "source": "./characters/ai-gemini/parts/mouth_cavity.png",
+              "deployed": "./assets/opt/characters/ai-gemini/parts/mouth_cavity.31822eee.webp"
+            },
+            {
+              "part": "mouth_tongue",
+              "source": "./characters/ai-gemini/parts/mouth_tongue.png",
+              "deployed": "./assets/opt/characters/ai-gemini/parts/mouth_tongue.fc9ccabe.webp"
+            },
+            {
+              "part": "mouth_teeth",
+              "source": "./characters/ai-gemini/parts/mouth_teeth.png",
+              "deployed": "./assets/opt/characters/ai-gemini/parts/mouth_teeth.31ba7659.webp"
+            },
+            {
+              "part": "mouth_lip_open",
+              "source": "./characters/ai-gemini/parts/mouth_lip_open.png",
+              "deployed": "./assets/opt/characters/ai-gemini/parts/mouth_lip_open.01366b3c.webp"
+            },
+            {
+              "part": "mouth_pout",
+              "source": "./characters/ai-gemini/parts/mouth_pout.png",
+              "deployed": "./assets/opt/characters/ai-gemini/parts/mouth_pout.0579ef30.webp"
+            },
+            {
+              "part": "mouth_closed",
+              "source": "./characters/ai-gemini/parts/mouth_closed.png",
+              "deployed": "./assets/opt/characters/ai-gemini/parts/mouth_closed.1eb71163.webp"
+            },
+            {
+              "part": "brow_R",
+              "source": "./characters/ai-gemini/parts/brow_R.png",
+              "deployed": "./assets/opt/characters/ai-gemini/parts/brow_R.704bd5ff.webp"
+            },
+            {
+              "part": "brow_L",
+              "source": "./characters/ai-gemini/parts/brow_L.png",
+              "deployed": "./assets/opt/characters/ai-gemini/parts/brow_L.df64ab27.webp"
+            },
+            {
+              "part": "hair_side_R",
+              "source": "./characters/ai-gemini/parts/hair_side_R.png",
+              "deployed": "./assets/opt/characters/ai-gemini/parts/hair_side_R.82c38fa1.webp"
+            },
+            {
+              "part": "hair_side_L",
+              "source": "./characters/ai-gemini/parts/hair_side_L.png",
+              "deployed": "./assets/opt/characters/ai-gemini/parts/hair_side_L.8882dff3.webp"
+            },
+            {
+              "part": "hair_bangs",
+              "source": "./characters/ai-gemini/parts/hair_bangs.png",
+              "deployed": "./assets/opt/characters/ai-gemini/parts/hair_bangs.a1888d75.webp"
+            },
+            {
+              "part": "headdress_main",
+              "source": "./characters/ai-gemini/parts/headdress_main.png",
+              "deployed": "./assets/opt/characters/ai-gemini/parts/headdress_main.1189823a.webp"
+            },
+            {
+              "part": "arm_R",
+              "source": "./characters/ai-gemini/parts/arm_R.png",
+              "deployed": "./assets/opt/characters/ai-gemini/parts/arm_R.a857ce9d.webp"
+            }
+          ]
+        },
+        "originalArtSrc": "https://www.pixiv.net/artworks/148186519",
+        "layerRequests": [
+          {
+            "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/assets/opt/characters/ai-gemini/parts/neck_shadow.9fc11f84.webp",
+            "status": 200
+          }
+        ],
+        "verifiedRenderedAssets": [
+          {
+            "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/assets/opt/characters/ai-gemini/parts/neck_shadow.9fc11f84.webp",
+            "status": 200
+          }
+        ]
+      }
+    }
+  ]
+}

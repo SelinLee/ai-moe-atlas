@@ -1,0 +1,318 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "publisher": "Misakago",
+  "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-gpt",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T07:55:17.211Z",
+  "originalDeclaration": {
+    "id": "ai-gpt",
+    "file": "ai-gpt.jpg",
+    "sha256": "c47948cd25efcf7ad4a5179288c8452445d57d6dfc379fb27ab6e809a6970157",
+    "source": "https://www.pixiv.net/artworks/148186519",
+    "page": 3,
+    "license": "../../public/characters/ai-gpt/LICENSE.md",
+    "displayPage": 4
+  },
+  "hostCommit": "4277af990ea4eb9384a86b8e243709d49cc2f598",
+  "treeSha256": "103c191f7c1ec2fa50fb083eb289122c7786899efae52bbc7c680130e5373e26",
+  "author": {
+    "name": "ZipZipPipe",
+    "role": "character design and illustration"
+  },
+  "rigFormat": {
+    "schema": 2,
+    "width": 1152,
+    "height": 1536,
+    "parts": 41,
+    "name": "ai-gpt-nb3-native-rgba"
+  },
+  "scope": "The pinned original illustration matches the collection SHA-256. The pinned rig and artwork terms match their Git blobs. The public demo loaded a layer and matches the pinned rig configuration after accounting for deployed WebP texture paths.",
+  "sources": [
+    {
+      "id": "langcore-ai-gpt",
+      "publisher": "Misakago",
+      "kind": "langcore-source-artwork",
+      "publication": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-gpt",
+      "sourceUrl": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-gpt.jpg",
+      "document": {
+        "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-gpt.jpg",
+        "sha256": "c47948cd25efcf7ad4a5179288c8452445d57d6dfc379fb27ab6e809a6970157",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T07:51:19.479Z"
+      },
+      "image": {
+        "path": "artwork/ai-girls/ai-gpt.jpg",
+        "url": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-gpt.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T07:51:19.479Z",
+        "width": 3072,
+        "height": 5504,
+        "format": "jpeg",
+        "bytes": 9828690,
+        "sha256": "c47948cd25efcf7ad4a5179288c8452445d57d6dfc379fb27ab6e809a6970157",
+        "gitBlobSha": "21f6e70f2e9d82c4a9acde3d254745329cbd6910",
+        "finalUrl": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/ai-gpt.jpg"
+      },
+      "rig": {
+        "path": "public/characters/ai-gpt/rig.json",
+        "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-gpt/rig.json",
+        "rawUrl": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-gpt/rig.json",
+        "commit": "4277af990ea4eb9384a86b8e243709d49cc2f598",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-19T07:55:09.551Z",
+        "sourceSha256": "8d4e54df3693e7afa3e298157a8498a9b30a4d41a3b1c71c77aeb9b636399fc4",
+        "bytes": 18555,
+        "gitBlobSha": "b9e702c3110b4c91da54bf008d7d9db45c82f08c"
+      },
+      "license": {
+        "path": "public/characters/ai-gpt/LICENSE.md",
+        "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-gpt/LICENSE.md",
+        "rawUrl": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/ai-gpt/LICENSE.md",
+        "commit": "4277af990ea4eb9384a86b8e243709d49cc2f598",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-19T07:55:09.552Z",
+        "sourceSha256": "00cb09ae8e0bc97f6e4d0a4bb4f25e40957bb2de4b6617cfbca4dd50a9be2a20",
+        "bytes": 2825,
+        "gitBlobSha": "5731b2e51f31247be9d161cc1704ec41f96e4947"
+      },
+      "runtime": {
+        "id": "ai-gpt",
+        "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-gpt",
+        "finalUrl": "https://langcore-live2d-studio.togetherconsider.workers.dev/?char=ai-gpt",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T07:55:17.211Z",
+        "title": "LangCore Live2D Studio · GPT 娘",
+        "rig": {
+          "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/characters/ai-gpt/rig.json",
+          "httpStatus": 200,
+          "sha256": "751dd6c4bd504f2cc61cf655c789b9cfb02360df1a5b66561939c5f680d5a1b0",
+          "observedAt": "2026-12-19T07:57:46.685Z",
+          "pinnedSha256": "8d4e54df3693e7afa3e298157a8498a9b30a4d41a3b1c71c77aeb9b636399fc4",
+          "sameRigConfiguration": true,
+          "optimizedWebpLayers": 41,
+          "aliases": [
+            {
+              "part": "dragon_tail",
+              "source": "./characters/ai-gpt/parts/dragon_tail.png",
+              "deployed": "./assets/opt/characters/ai-gpt/parts/dragon_tail.fb269173.webp"
+            },
+            {
+              "part": "dragon_wings",
+              "source": "./characters/ai-gpt/parts/dragon_wings.png",
+              "deployed": "./assets/opt/characters/ai-gpt/parts/dragon_wings.803f69e8.webp"
+            },
+            {
+              "part": "back_hair",
+              "source": "./characters/ai-gpt/parts/back_hair.png",
+              "deployed": "./assets/opt/characters/ai-gpt/parts/back_hair.c8a70cd6.webp"
+            },
+            {
+              "part": "skirt_back",
+              "source": "./characters/ai-gpt/parts/skirt_back.png",
+              "deployed": "./assets/opt/characters/ai-gpt/parts/skirt_back.f263b200.webp"
+            },
+            {
+              "part": "body_inner",
+              "source": "./characters/ai-gpt/parts/body_inner.png",
+              "deployed": "./assets/opt/characters/ai-gpt/parts/body_inner.a4efae95.webp"
+            },
+            {
+              "part": "neck_shadow",
+              "source": "./characters/ai-gpt/parts/neck_shadow.png",
+              "deployed": "./assets/opt/characters/ai-gpt/parts/neck_shadow.d8663c72.webp"
+            },
+            {
+              "part": "skirt_pleated",
+              "source": "./characters/ai-gpt/parts/skirt_pleated.png",
+              "deployed": "./assets/opt/characters/ai-gpt/parts/skirt_pleated.d06fbcb1.webp"
+            },
+            {
+              "part": "jacket_torso",
+              "source": "./characters/ai-gpt/parts/jacket_torso.png",
+              "deployed": "./assets/opt/characters/ai-gpt/parts/jacket_torso.b16b800f.webp"
+            },
+            {
+              "part": "arm_R",
+              "source": "./characters/ai-gpt/parts/arm_R.png",
+              "deployed": "./assets/opt/characters/ai-gpt/parts/arm_R.9db1ef9f.webp"
+            },
+            {
+              "part": "arm_L",
+              "source": "./characters/ai-gpt/parts/arm_L.png",
+              "deployed": "./assets/opt/characters/ai-gpt/parts/arm_L.09b81c8e.webp"
+            },
+            {
+              "part": "ear_L",
+              "source": "./characters/ai-gpt/parts/ear_L.png",
+              "deployed": "./assets/opt/characters/ai-gpt/parts/ear_L.d76f78f7.webp"
+            },
+            {
+              "part": "face_base",
+              "source": "./characters/ai-gpt/parts/face_base.png",
+              "deployed": "./assets/opt/characters/ai-gpt/parts/face_base.92f7c083.webp"
+            },
+            {
+              "part": "nose",
+              "source": "./characters/ai-gpt/parts/nose.png",
+              "deployed": "./assets/opt/characters/ai-gpt/parts/nose.4fc41a4c.webp"
+            },
+            {
+              "part": "eye_R_sclera",
+              "source": "./characters/ai-gpt/parts/eye_R_sclera.png",
+              "deployed": "./assets/opt/characters/ai-gpt/parts/eye_R_sclera.d52398e3.webp"
+            },
+            {
+              "part": "eye_R_iris",
+              "source": "./characters/ai-gpt/parts/eye_R_iris.png",
+              "deployed": "./assets/opt/characters/ai-gpt/parts/eye_R_iris.13e1f580.webp"
+            },
+            {
+              "part": "eye_R_highlight_main",
+              "source": "./characters/ai-gpt/parts/eye_R_highlight_main.png",
+              "deployed": "./assets/opt/characters/ai-gpt/parts/eye_R_highlight_main.d63f8895.webp"
+            },
+            {
+              "part": "eye_R_starry",
+              "source": "./characters/ai-gpt/parts/eye_R_starry.png",
+              "deployed": "./assets/opt/characters/ai-gpt/parts/eye_R_starry.1ef28352.webp"
+            },
+            {
+              "part": "eye_R_lashes_lower",
+              "source": "./characters/ai-gpt/parts/eye_R_lashes_lower.png",
+              "deployed": "./assets/opt/characters/ai-gpt/parts/eye_R_lashes_lower.6970fdd8.webp"
+            },
+            {
+              "part": "eye_R_lashes_upper",
+              "source": "./characters/ai-gpt/parts/eye_R_lashes_upper.png",
+              "deployed": "./assets/opt/characters/ai-gpt/parts/eye_R_lashes_upper.0db1d925.webp"
+            },
+            {
+              "part": "eye_R_crease",
+              "source": "./characters/ai-gpt/parts/eye_R_crease.png",
+              "deployed": "./assets/opt/characters/ai-gpt/parts/eye_R_crease.82e4337b.webp"
+            },
+            {
+              "part": "eye_R_closed",
+              "source": "./characters/ai-gpt/parts/eye_R_closed.png",
+              "deployed": "./assets/opt/characters/ai-gpt/parts/eye_R_closed.9fefcd2b.webp"
+            },
+            {
+              "part": "eye_L_sclera",
+              "source": "./characters/ai-gpt/parts/eye_L_sclera.png",
+              "deployed": "./assets/opt/characters/ai-gpt/parts/eye_L_sclera.8224f340.webp"
+            },
+            {
+              "part": "eye_L_iris",
+              "source": "./characters/ai-gpt/parts/eye_L_iris.png",
+              "deployed": "./assets/opt/characters/ai-gpt/parts/eye_L_iris.2b668325.webp"
+            },
+            {
+              "part": "eye_L_highlight_main",
+              "source": "./characters/ai-gpt/parts/eye_L_highlight_main.png",
+              "deployed": "./assets/opt/characters/ai-gpt/parts/eye_L_highlight_main.aa513f4b.webp"
+            },
+            {
+              "part": "eye_L_starry",
+              "source": "./characters/ai-gpt/parts/eye_L_starry.png",
+              "deployed": "./assets/opt/characters/ai-gpt/parts/eye_L_starry.a65e15d7.webp"
+            },
+            {
+              "part": "eye_L_lashes_lower",
+              "source": "./characters/ai-gpt/parts/eye_L_lashes_lower.png",
+              "deployed": "./assets/opt/characters/ai-gpt/parts/eye_L_lashes_lower.5125afbb.webp"
+            },
+            {
+              "part": "eye_L_lashes_upper",
+              "source": "./characters/ai-gpt/parts/eye_L_lashes_upper.png",
+              "deployed": "./assets/opt/characters/ai-gpt/parts/eye_L_lashes_upper.5a266048.webp"
+            },
+            {
+              "part": "eye_L_crease",
+              "source": "./characters/ai-gpt/parts/eye_L_crease.png",
+              "deployed": "./assets/opt/characters/ai-gpt/parts/eye_L_crease.e534e174.webp"
+            },
+            {
+              "part": "eye_L_closed",
+              "source": "./characters/ai-gpt/parts/eye_L_closed.png",
+              "deployed": "./assets/opt/characters/ai-gpt/parts/eye_L_closed.0d87ee87.webp"
+            },
+            {
+              "part": "mouth_cavity",
+              "source": "./characters/ai-gpt/parts/mouth_cavity.png",
+              "deployed": "./assets/opt/characters/ai-gpt/parts/mouth_cavity.045a9e28.webp"
+            },
+            {
+              "part": "mouth_tongue",
+              "source": "./characters/ai-gpt/parts/mouth_tongue.png",
+              "deployed": "./assets/opt/characters/ai-gpt/parts/mouth_tongue.c065a970.webp"
+            },
+            {
+              "part": "mouth_teeth",
+              "source": "./characters/ai-gpt/parts/mouth_teeth.png",
+              "deployed": "./assets/opt/characters/ai-gpt/parts/mouth_teeth.26126864.webp"
+            },
+            {
+              "part": "mouth_lip_open",
+              "source": "./characters/ai-gpt/parts/mouth_lip_open.png",
+              "deployed": "./assets/opt/characters/ai-gpt/parts/mouth_lip_open.7c72f8ec.webp"
+            },
+            {
+              "part": "mouth_pout",
+              "source": "./characters/ai-gpt/parts/mouth_pout.png",
+              "deployed": "./assets/opt/characters/ai-gpt/parts/mouth_pout.9d33c658.webp"
+            },
+            {
+              "part": "mouth_closed",
+              "source": "./characters/ai-gpt/parts/mouth_closed.png",
+              "deployed": "./assets/opt/characters/ai-gpt/parts/mouth_closed.89344551.webp"
+            },
+            {
+              "part": "brow_R",
+              "source": "./characters/ai-gpt/parts/brow_R.png",
+              "deployed": "./assets/opt/characters/ai-gpt/parts/brow_R.4807167f.webp"
+            },
+            {
+              "part": "brow_L",
+              "source": "./characters/ai-gpt/parts/brow_L.png",
+              "deployed": "./assets/opt/characters/ai-gpt/parts/brow_L.6914088f.webp"
+            },
+            {
+              "part": "hair_side_R",
+              "source": "./characters/ai-gpt/parts/hair_side_R.png",
+              "deployed": "./assets/opt/characters/ai-gpt/parts/hair_side_R.28f8728e.webp"
+            },
+            {
+              "part": "hair_side_L",
+              "source": "./characters/ai-gpt/parts/hair_side_L.png",
+              "deployed": "./assets/opt/characters/ai-gpt/parts/hair_side_L.d1deb69a.webp"
+            },
+            {
+              "part": "hair_bangs",
+              "source": "./characters/ai-gpt/parts/hair_bangs.png",
+              "deployed": "./assets/opt/characters/ai-gpt/parts/hair_bangs.3c230cdd.webp"
+            },
+            {
+              "part": "headdress_main",
+              "source": "./characters/ai-gpt/parts/headdress_main.png",
+              "deployed": "./assets/opt/characters/ai-gpt/parts/headdress_main.9f1b58d8.webp"
+            }
+          ]
+        },
+        "originalArtSrc": "https://www.pixiv.net/artworks/148186519",
+        "layerRequests": [
+          {
+            "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/assets/opt/characters/ai-gpt/parts/back_hair.c8a70cd6.webp",
+            "status": 200
+          }
+        ],
+        "verifiedRenderedAssets": [
+          {
+            "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/assets/opt/characters/ai-gpt/parts/back_hair.c8a70cd6.webp",
+            "status": 200
+          }
+        ]
+      }
+    }
+  ]
+}
