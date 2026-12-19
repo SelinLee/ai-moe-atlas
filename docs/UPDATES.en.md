@@ -370,6 +370,8 @@ Find chat stickers, paired reactions and expression variants by character or moo
 
 ### 🧩 Rigged models
 
+The Jingjing pack now has its creator’s cover preview and a link to the original avatar. The live LangCore studio passed a recheck of all 48 layers using the pinned pack. The DeepSeek, Claude and GPT character pages now link to Jingjing, the 2.5D pet and the YSM model respectively. [Jingjing pack](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#hidcote-jingjing-langcore-rig) · [Live studio recheck](../content/research/2026-12-19/misakago-langcore-player-and-jingjing-recheck.json)
+
 Twelve LangCore rigs now display the underlying portraits. The pinned originals matched the SHA-256 in the atlas archive and each display review, so the previews retain their artwork credits. DeepSeek Memo uses the checklist portrait. LangCore’s Seedance rig uses the same original as the Doubao / Seed entry, and the pages link to each other. [LangCore models](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs&type=langcore) · [Doubao / Seed portrait](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-doubao/)
 
 Added all 17 LangCore packs to the rigged model catalog. Each entry has a playable demo, original artwork, pinned rig and the pack-specific terms. All 17 illustrations match the published SHA-256 values, and the live demos use the same rig configuration as the pinned files. The evidence records the optimized WebP texture paths separately. [LangCore models](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs&type=langcore) · [Studio](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#misakago-langcore-live2d-studio)
@@ -473,6 +475,8 @@ Six Gemini side stories by 萤火之森QWQ have been verified, including the cre
 <a id="animations"></a>
 
 ### 🎬 Animation & fan videos
+
+Added four rigging demos with their publisher covers. Bilibili’s December 19 cumulative counts were 11 for Gemini, 10 for GPT Dragon Girl, 7 for Whale Maid and 4 for Jingjing. The LangCore studio entry links the GPT Dragon Girl and Gemini demos. [GPT Dragon Girl demo](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1obuezcegp) · [Official like snapshot](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-layered-character-demos.json)
 
 Added four fan works and demos with original Bilibili covers and cumulative likes. The Sea Through Claude’s Eyes had 1,326 likes, the Claude FUMO animation 552, the Xiaoke desktop demo 440 and the twelve-portrait showcase 35. [Like snapshot](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-claude-work-and-character-portraits.json) · [Full ranking](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation)
 
@@ -653,6 +657,8 @@ Two serials expanded · [冬冰 · AI Relay Station Apartment (23 episodes)](htt
 <a id="desktop-pets"></a>
 
 ### 🐾 Pets & interactive projects
+
+Cataloged HSJ-BanFan’s Whale Maid WebGL2 studio with its 43-layer rig, original demo GIF and asset terms. The project lists source code under AGPL-3.0 and the layers, rig and demo image separately under CC BY-NC-ND 4.0. [Whale Maid studio](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#hsj-banfan-whale-maid-webgl2)
 
 Added bananaeat’s Xiaoke theme with thirteen illustrations from before vector tracing, the creator’s screenshot and the Bilibili demo. The project lists MIT for the code and separate noncommercial terms for the illustrations, screenshots and backdrop drawings. [Xiaoke Daily and Seasonal Desktop Looks](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#bananaeat-xiaoke-look)
 

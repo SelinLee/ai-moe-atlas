@@ -1535,6 +1535,57 @@
         "kind": "still",
         "process": "Fit full source within 760 × 640 without upscaling or cropping, then encode lossless WebP."
       }
+    },
+    {
+      "id": "hidcote-jingjing-creator-cover",
+      "target": "hidcote-jingjing-langcore-rig",
+      "credit": "上善无形 · 溟月 → ZipZipPipe → Hidcote · CC BY-NC-SA 4.0",
+      "usage": "Noncommercial illustration preview for the creator’s 48-layer Jingjing pack.",
+      "source": {
+        "url": "https://github.com/Hidcote/cute-jingjing-live2d/blob/87038f4360ef19b2a92bd136b37a6b3f7681ba48/cover.png",
+        "rawUrl": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/cover.png",
+        "commit": "87038f4360ef19b2a92bd136b37a6b3f7681ba48",
+        "path": "cover.png",
+        "gitBlobSha1": "3bda4968c0eaf6564e4bfcd7a5af1d609e48d48a",
+        "sourceSha256": "f0e809624cc28b87f53f99dbd7cda9c705579bbcf702f7f02aece5ab6274f086",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-19T11:10:34.385Z",
+        "bytes": 464043,
+        "width": 864,
+        "height": 1152,
+        "format": "png",
+        "hasAlpha": false,
+        "evidence": {
+          "path": "content/research/2026-12-19/hidcote-jingjing-creator-cover-display-review.json",
+          "sha256": "059ebc0799d7c54e36718e89af08478fb9f0a0f4471747fe8f789673c2368a25",
+          "kind": "browser-metadata-extract"
+        }
+      },
+      "terms": "https://github.com/Hidcote/cute-jingjing-live2d/blob/87038f4360ef19b2a92bd136b37a6b3f7681ba48/LICENSE.md",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "original": {
+        "path": "category-previews/hidcote-jingjing-creator-cover/original.png",
+        "sha256": "f0e809624cc28b87f53f99dbd7cda9c705579bbcf702f7f02aece5ab6274f086"
+      },
+      "notices": [
+        {
+          "path": "category-previews/hidcote-jingjing-creator-cover/NOTICE.md",
+          "sha256": "74b3e7c0ba47a58f66af7c5442af6d6b5ff7df381017631dfa56f851e503de3d"
+        },
+        {
+          "path": "category-previews/hidcote-jingjing-creator-cover/LICENSE",
+          "sha256": "6892d8b3c31bd8fe85c602fc6d766467729f3f3131797236e2e9412d4d464b71"
+        }
+      ],
+      "preview": {
+        "path": "category-previews/hidcote-jingjing-creator-cover/preview.webp",
+        "sha256": "bc7cfd4c80ff987e06ea83cc51754187e5e1668ace13a34bc918a974b284bd31",
+        "parentSha256": "f0e809624cc28b87f53f99dbd7cda9c705579bbcf702f7f02aece5ab6274f086",
+        "width": 480,
+        "height": 640,
+        "kind": "still",
+        "process": "Resize the entire original to fit within 640 × 640, then encode lossless WebP."
+      }
     }
   ],
   "linkedCovers": [

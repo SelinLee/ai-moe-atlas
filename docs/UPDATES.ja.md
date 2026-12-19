@@ -370,6 +370,8 @@ GPT 白竜娘と Claude のチャットスタンプを追加。 [GPT 白竜娘](
 
 ### 🧩 可動モデルとリギング
 
+鲸鲸パックに作者のカバープレビューとアイコン原本へのリンクを追加。公開中の LangCore Studio で固定版を再確認し、48レイヤーすべてを読み込みました。DeepSeek、Claude、GPT のキャラクターページから、鲸鲸、2.5D デスクトップペット、YSM モデルに案内します。 [鲸鲸パック](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#hidcote-jingjing-langcore-rig) · [公開スタジオの再確認](../content/research/2026-12-19/misakago-langcore-player-and-jingjing-recheck.json)
+
 LangCore の12リグに対応する立ち絵を表示。固定版の原画、図鑑の原本、掲載確認記録の SHA-256 が一致し、作者名付きのプレビューを使用しています。DeepSeek のメモ版にはチェックリストを持つ立ち絵を採用。LangCore の Seedance リグと豆包／Seed の項目は同じ原画を使い、相互にリンクしています。 [LangCore モデル](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs&type=langcore) · [豆包／Seed の原画](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-doubao/)
 
 LangCore の17パックをモデル一覧に追加。試用ページ、作者の原画、固定版リグ、パック別利用条件にリンクします。原画17点の SHA-256 と、公開デモと固定版のリグ設定を照合。配信時に WebP 化されたテクスチャのパスは別途記録しています。 [LangCore モデル一覧](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs&type=langcore) · [スタジオ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#misakago-langcore-live2d-studio)
@@ -473,6 +475,8 @@ Workfine の制作回顧、カワムラ と Ali の AI 4コマなど、作者の
 <a id="animations"></a>
 
 ### 🎬 アニメ・動画二次創作
+
+可動キャラクターの制作デモ4件と元投稿のカバーを追加。12月19日の Bilibili 累計いいねは Gemini 11件、GPT 竜娘10件、クジラ耳メイド7件、鲸鲸4件。LangCore スタジオの項目から、GPT 竜娘と Gemini の制作デモを開けます。 [GPT 竜娘のデモ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1obuezcegp) · [公式いいねの観測](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-layered-character-demos.json)
 
 ファン作品とデモ4件を収録し、Bilibili 投稿の元カバーと累計いいねを確認。「Claude の目に映る海」は1,326件、Claude 娘の FUMO アニメは552件、小克テーマデモは440件、立ち絵12点の紹介は35件。 [いいねの観測](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-claude-work-and-character-portraits.json) · [全ランキング](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation)
 
@@ -653,6 +657,8 @@ Claude の短編やインタラクティブ動画、カバーを含む27件を�
 <a id="desktop-pets"></a>
 
 ### 🐾 ペット・インタラクティブ作品
+
+HSJ-BanFan のクジラ耳メイド WebGL2 スタジオを収録し、43レイヤーのリグ、元のデモGIF、素材の条件を照合。ソースコードは AGPL-3.0、レイヤー、リグとデモ画像は CC BY-NC-ND 4.0 と個別に記載されています。 [クジラ耳メイドのスタジオ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#hsj-banfan-whale-maid-webgl2)
 
 bananaeat の小克デスクトップテーマを収録。ベクター化前のイラスト13点、作者のスクリーンショット、Bilibili のデモに案内します。コードは MIT、イラスト、スクリーンショット、背景画は個別の非商用条件で公開。 [小克の日常と四季](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#bananaeat-xiaoke-look)
 

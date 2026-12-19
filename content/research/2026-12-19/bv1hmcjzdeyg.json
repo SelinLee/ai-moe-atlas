@@ -1,0 +1,32 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1HMCJzDEyG/",
+  "bvid": "BV1HMCJzDEyG",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1HMCJzDEyG",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-19T11:10:08.371Z",
+  "sourceSha256": "a0b631273fd891e37e698da1c04c6f3e55f78d620503c4f3a11fe8c31a08c092",
+  "descriptionSha256": "e5f153d782a9c8306b0ee178eb84507d9ba39e3861c89a3707a02cd2e53a29d8",
+  "metadata": {
+    "bvid": "BV1HMCJzDEyG",
+    "title": "一个参考项目一张人物图用 agy 和大香蕉3实现大肥鱼 Live2D效果 WebGL2 项目已开源",
+    "owner": {
+      "mid": 123705919,
+      "name": "奶茶味的香草"
+    },
+    "pubdate": 1796903639,
+    "duration": 19
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/f47d2bc5092f3d6a5c001f2fb7144ec3b2215f49.jpg",
+    "httpStatus": 200,
+    "sha256": "8fe9aeba624a0d18665ddabcbe8abdbc6405309dd81429be89ce91dc49727496",
+    "bytes": 202043,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "observedAt": "2026-12-19T11:10:08.371Z"
+  },
+  "scope": "Official view metadata and publisher cover verified. The uploader description identifies the demonstration and related source links."
+}

@@ -370,6 +370,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 
 ### 🧩 可动模型与绑定
 
+鲸鲸角色包新增作者封面预览和头像出处。已在当前线上 LangCore 工作台重新打开固定版，48 个图层均正常加载。DeepSeek 鲸鱼娘、Claude 娘和 GPT 龙娘角色页分别接入鲸鲸、2.5D 桌宠和 YSM 模型入口。 [鲸鲸模型](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#hidcote-jingjing-langcore-rig) · [线上试玩复核](../content/research/2026-12-19/misakago-langcore-player-and-jingjing-recheck.json)
+
 12 套 LangCore 绑定已接入对应立绘。逐件核对项目原图、本站存档及可展示审查的 SHA-256，沿用带原作者署名的预览。DeepSeek 清单版使用清单立绘。LangCore 命名为 Seedance 娘的绑定使用豆包／Seed 条目的同一张原图，可从两页互相打开。 [LangCore 模型目录](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs&type=langcore) · [豆包／Seed 原图](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-doubao/)
 
 将 LangCore 的 17 套角色包收入模型目录。每套都有试玩入口、作者原图、固定版绑定文件及逐包许可。已核对 17 张原图的 SHA-256，并确认线上试玩与仓库版本的绑定数据一致。线上使用的部分贴图转为 WebP，贴图路径另存证据。 [LangCore 模型目录](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs&type=langcore) · [工作台](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#misakago-langcore-live2d-studio)
@@ -473,6 +475,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 <a id="animations"></a>
 
 ### 🎬 动画与视频二创
+
+新增 4 支可动角色制作演示及原投稿封面。12 月 19 日核对的 B 站累计点赞为 Gemini 11、GPT 龙娘 10、鲸耳女仆 7、鲸鲸 4。LangCore 工作台条目已连到 GPT 龙娘和 Gemini 制作演示。 [GPT 龙娘制作](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1obuezcegp) · [官方点赞快照](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-layered-character-demos.json)
 
 补录四支二创及演示，复核 B 站累计点赞与原投稿封面。Claude《眼中的海》观测为 1,326 赞，Claude 娘 FUMO 动画 552 赞，小克桌面主题演示 440 赞，《AI 娘论破》立绘展示 35 赞。 [点赞快照](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-claude-work-and-character-portraits.json) · [完整榜单](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation)
 
@@ -653,6 +657,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 <a id="desktop-pets"></a>
 
 ### 🐾 桌宠与交互项目
+
+收录 HSJ-BanFan 的鲸耳女仆 WebGL2 工作台，核对 43 层绑定配置、原演示 GIF 及逐件资产说明。项目将源代码列为 AGPL-3.0，图层、绑定配置和演示图另列为 CC BY-NC-ND 4.0。 [鲸耳女仆工作台](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#hsj-banfan-whale-maid-webgl2)
 
 收录 bananaeat 的「小克」桌面主题。补齐 13 张描摹前插画、作者项目截图和 B 站演示入口。项目许可注明代码为 MIT，插画、截图和背景图按非商业条件共享。 [小克日常与四季桌面主题](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#bananaeat-xiaoke-look)
 

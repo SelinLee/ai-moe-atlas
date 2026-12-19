@@ -235247,6 +235247,21 @@
           "role": "other-implementation",
           "title": "欧鲸鲸 · Live2D 模型配布",
           "url": "https://www.bilibili.com/video/BV1djx46iEuH/"
+        },
+        {
+          "role": "creator-avatar",
+          "title": "Hidcote · 鲸鲸头像",
+          "url": "https://github.com/Hidcote/cute-jingjing-live2d/blob/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/avatar.png"
+        },
+        {
+          "role": "credited-upstream-design",
+          "title": "上善无形 · 溟月",
+          "url": "https://www.bilibili.com/opus/1231977657712771073"
+        },
+        {
+          "role": "credited-original-design",
+          "title": "ZipZipPipe · DeepSeek · AI娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
         }
       ],
       "usage": "source-only",
@@ -235328,6 +235343,26 @@
           "role": "studio-original-sources",
           "title": "LangCore · sources.json",
           "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/artwork/ai-girls/sources.json"
+        },
+        {
+          "role": "current-engine-dependency",
+          "title": "LangCore · banana-live2d-player 0.8.0",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/111835d33f718d6caca733e8ec3a12bee6b5366a/package.json"
+        },
+        {
+          "role": "workshop-index",
+          "title": "LangCore · Workshop source index",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/111835d33f718d6caca733e8ec3a12bee6b5366a/src/workshop/pieces.json"
+        },
+        {
+          "role": "workshop-demo",
+          "title": "AlwaysAhhhhh · GPT 龙娘",
+          "url": "https://www.bilibili.com/video/BV1obUezcEGp/"
+        },
+        {
+          "role": "workshop-reference",
+          "title": "会飞的萌新6 · Gemini",
+          "url": "https://www.bilibili.com/video/BV1QvUazEEE3/"
         }
       ],
       "usage": "source-only",
@@ -240324,6 +240359,342 @@
         "attemptedAt": "2026-12-19T10:56:45.028Z",
         "httpStatus": 200,
         "scope": "The fourteen linked image files and the README, software license and illustrations roster were matched to the pinned Git blobs and SHA-256. The documentation distinguishes the vector app backgrounds from the thirteen before-tracing originals and separates the artwork terms from software."
+      }
+    },
+    {
+      "id": "hsj-banfan-whale-maid-webgl2",
+      "category": "interactive",
+      "publisher": "HSJ-BanFan",
+      "url": "https://github.com/HSJ-BanFan/whale-maid-live2d-studio/blob/b605036a6519ac4738e80638ac01f1913b900e4d/README.md",
+      "title": {
+        "zh": "鲸耳女仆 · 43 层 WebGL2 工作台",
+        "en": "Whale Maid · 43-Layer WebGL2 Studio",
+        "ja": "クジラ耳メイド · 43レイヤー WebGL2 スタジオ"
+      },
+      "sourceTitle": "Whale Maid Live2D Studio",
+      "summary": {
+        "zh": "基于 LangCore 的鲸耳女仆网页工作台。固定版的绑定文件包含 43 张图层的配置，原项目提供跟随、眨眼和口型切换演示。",
+        "en": "A browser whale-maid studio based on LangCore. The pinned rig defines 43 layers, and the original project demonstrates tracking, blinking and mouth shapes.",
+        "ja": "LangCore を参考にしたクジラ耳メイドのブラウザスタジオ。固定版リグは43レイヤー。元のプロジェクトで追従、まばたき、口形のデモを確認できます。"
+      },
+      "rights": {
+        "zh": "项目源码列为 AGPL-3.0，绑定文件、分层 PNG 和演示 GIF 列为 CC BY-NC-ND 4.0。目录提供固定版原件与作者演示入口。",
+        "en": "The source is listed under AGPL-3.0, with the rig, layered PNGs and demo GIF covered separately by CC BY-NC-ND 4.0. The catalog links the pinned sources and creator demo.",
+        "ja": "ソースコードは AGPL-3.0、リグ・分割PNG・デモGIFは CC BY-NC-ND 4.0 と記載。固定版の原本と作者のデモに案内。"
+      },
+      "relations": [
+        {
+          "role": "creator-demo",
+          "title": "奶茶味的香草 · WebGL2 演示",
+          "url": "https://www.bilibili.com/video/BV1HMCJzDEyG/"
+        },
+        {
+          "role": "upstream-runtime",
+          "title": "Misakago · LangCore",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/README.md"
+        },
+        {
+          "role": "pinned-rig-data",
+          "title": "public/model/rig.json",
+          "url": "https://github.com/HSJ-BanFan/whale-maid-live2d-studio/blob/b605036a6519ac4738e80638ac01f1913b900e4d/public/model/rig.json"
+        },
+        {
+          "role": "artwork-terms",
+          "title": "ASSETS_LICENSE.md",
+          "url": "https://github.com/HSJ-BanFan/whale-maid-live2d-studio/blob/b605036a6519ac4738e80638ac01f1913b900e4d/ASSETS_LICENSE.md"
+        },
+        {
+          "role": "code-license",
+          "title": "LICENSE · AGPL-3.0",
+          "url": "https://github.com/HSJ-BanFan/whale-maid-live2d-studio/blob/b605036a6519ac4738e80638ac01f1913b900e4d/LICENSE"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-12-10",
+      "publicationDateBasis": "visible-page-date",
+      "evidence": {
+        "path": "content/research/2026-12-19/hsj-banfan-whale-maid-webgl2.json",
+        "sha256": "7ad203958f00b350ac106c48b77119a5a1a60aaed1d6d8b938fa8fd11479a86c",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T11:11:15.320Z",
+        "httpStatus": 200,
+        "scope": "Pinned creator README, 43-entry rig, exact original GIF and separate artwork terms were verified."
+      }
+    },
+    {
+      "id": "bv1obuezcegp",
+      "bvid": "BV1obUezcEGp",
+      "category": "animation",
+      "subtype": "commentary",
+      "url": "https://www.bilibili.com/video/BV1obUezcEGp/",
+      "publisher": "AlwaysAhhhhh",
+      "title": {
+        "zh": "GPT 龙娘 · 47 部件 LangCore 演示",
+        "en": "GPT Dragon Girl · 47-Part LangCore Demo",
+        "ja": "GPT 竜娘 · 47パーツの LangCore デモ"
+      },
+      "sourceTitle": "做皮套最简单的一集【LangCore Live2D Studio】",
+      "summary": {
+        "zh": "AlwaysAhhhhh 使用 LangCore 和 Nano Banana 3 制作 GPT 龙娘。发布者介绍其拆件和绑定流程，并展示包含 47 个部件的第一版。",
+        "en": "AlwaysAhhhhh describes making a GPT Dragon Girl in LangCore with Nano Banana 3. The video shows the first rig with 47 parts.",
+        "ja": "AlwaysAhhhhh が LangCore と Nano Banana 3 で作った GPT 竜娘。分割・リグ制作の説明と、47パーツの初版デモを掲載。"
+      },
+      "rights": {
+        "zh": "目录链接原投稿和发布者封面。角色、成片和音频遵循各自的使用条件。",
+        "en": "The catalog links the original upload and its publisher cover. Character art, footage and audio follow their respective terms.",
+        "ja": "元投稿と公開元のカバーへ案内。キャラクター、映像、音声にはそれぞれの条件が適用されます。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-12-18",
+      "publicationDateBasis": "bilibili-view-api",
+      "publishedAt": "2026-12-18T11:42:16.000Z",
+      "durationSeconds": 30,
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1obuezcegp.json",
+        "sha256": "ea20325fb4f3d2b091cb9fb2785c4a2d7bd836e7cf2300e91d45d83ba8f16ec9",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T11:10:01.776Z",
+        "httpStatus": 200,
+        "scope": "Official view metadata and publisher cover verified. The uploader description identifies the demonstration and related source links."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "AlwaysAhhhhh",
+          "url": "https://space.bilibili.com/1719874519"
+        },
+        {
+          "role": "studio-reference",
+          "title": "Misakago · LangCore Workshop",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/111835d33f718d6caca733e8ec3a12bee6b5366a/src/workshop/pieces.json"
+        }
+      ],
+      "likes": {
+        "count": 10,
+        "observedAt": "2026-12-19T11:09:44.369Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1obUezcEGp",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-layered-character-demos.json",
+          "sha256": "1a84f8c385e2472cc10adaa373f21d75d0bed857cc687ecd825deda59f61b942",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1qvuazeee3",
+      "bvid": "BV1QvUazEEE3",
+      "category": "animation",
+      "subtype": "commentary",
+      "url": "https://www.bilibili.com/video/BV1QvUazEEE3/",
+      "publisher": "会飞的萌新6",
+      "title": {
+        "zh": "Gemini 娘 · Live2D 制作演示",
+        "en": "Gemini Girl · Live2D Production Demo",
+        "ja": "Gemini 娘 · Live2D 制作デモ"
+      },
+      "sourceTitle": "【Live2D模型展示】坏了，Gemini学会用Banana 3给自己做Live 2D模型了！",
+      "summary": {
+        "zh": "会飞的萌新6 展示 Gemini 角色的眨眼、表情和转头。简介注明 ZipZipPipe 原设以及 LangCore 和 Live2D-AutoRig 制作参考。",
+        "en": "会飞的萌新6 shows blinking, expressions and head turns. The description credits ZipZipPipe’s design and references LangCore and Live2D-AutoRig.",
+        "ja": "会飞的萌新6 が Gemini のまばたき、表情、首振りを展示。原案は ZipZipPipe、制作参考は LangCore と Live2D-AutoRig と記載。"
+      },
+      "rights": {
+        "zh": "目录链接原投稿和发布者封面。角色、成片和音频遵循各自的使用条件。",
+        "en": "The catalog links the original upload and its publisher cover. Character art, footage and audio follow their respective terms.",
+        "ja": "元投稿と公開元のカバーへ案内。キャラクター、映像、音声にはそれぞれの条件が適用されます。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-12-18",
+      "publicationDateBasis": "bilibili-view-api",
+      "publishedAt": "2026-12-18T08:12:59.000Z",
+      "durationSeconds": 53,
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1qvuazeee3.json",
+        "sha256": "559d6f973feb65df6bbbd8aff1dae59e26bd8bc04ed641dc076be54908c15b9d",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T11:10:01.793Z",
+        "httpStatus": 200,
+        "scope": "Official view metadata and publisher cover verified. The uploader description identifies the demonstration and related source links."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "会飞的萌新6",
+          "url": "https://space.bilibili.com/455995829"
+        },
+        {
+          "role": "studio-reference",
+          "title": "Misakago · LangCore Workshop",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/111835d33f718d6caca733e8ec3a12bee6b5366a/src/workshop/pieces.json"
+        },
+        {
+          "role": "credited-original-design",
+          "title": "ZipZipPipe · Gemini",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        }
+      ],
+      "likes": {
+        "count": 11,
+        "observedAt": "2026-12-19T11:09:44.353Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1QvUazEEE3",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-layered-character-demos.json",
+          "sha256": "1a84f8c385e2472cc10adaa373f21d75d0bed857cc687ecd825deda59f61b942",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv12oupz8eqv",
+      "bvid": "BV12oUPz8Eqv",
+      "category": "animation",
+      "subtype": "commentary",
+      "url": "https://www.bilibili.com/video/BV12oUPz8Eqv/",
+      "publisher": "Hidcote",
+      "title": {
+        "zh": "鲸鲸 · 48 图层角色包演示",
+        "en": "Jingjing · 48-Layer Pack Demo",
+        "ja": "鲸鲸 · 48レイヤーパックのデモ"
+      },
+      "sourceTitle": "做了一个简单的鲸鲸live2d",
+      "summary": {
+        "zh": "Hidcote 演示鲸鲸的 LangCore 角色包，简介提供原项目、试玩链接以及星落落_oi 的《Let Me Go》配乐署名。",
+        "en": "Hidcote demonstrates the Jingjing pack for LangCore and links the repository, playable demo and 星落落_oi’s “Let Me Go” credit.",
+        "ja": "Hidcote による LangCore の鲸鲸デモ。配布元、試用ページと星落落_oi「Let Me Go」の楽曲クレジットを掲載。"
+      },
+      "rights": {
+        "zh": "目录链接原投稿和发布者封面。角色、成片和音频遵循各自的使用条件。",
+        "en": "The catalog links the original upload and its publisher cover. Character art, footage and audio follow their respective terms.",
+        "ja": "元投稿と公開元のカバーへ案内。キャラクター、映像、音声にはそれぞれの条件が適用されます。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-12-15",
+      "publicationDateBasis": "bilibili-view-api",
+      "publishedAt": "2026-12-15T08:19:42.000Z",
+      "durationSeconds": 32,
+      "evidence": {
+        "path": "content/research/2026-12-19/bv12oupz8eqv.json",
+        "sha256": "d4ad4a73a0c455b1cc95c8d01fccaacf72c85da62d20cbb1f8aa076833a91788",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T11:10:08.375Z",
+        "httpStatus": 200,
+        "scope": "Official view metadata and publisher cover verified. The uploader description identifies the demonstration and related source links."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "Hidcote",
+          "url": "https://space.bilibili.com/159791"
+        },
+        {
+          "role": "creator-character-pack",
+          "title": "Hidcote · 鲸鲸 v1.0.0",
+          "url": "https://github.com/Hidcote/cute-jingjing-live2d/blob/87038f4360ef19b2a92bd136b37a6b3f7681ba48/README.md"
+        },
+        {
+          "role": "pinned-runtime-demo",
+          "title": "LangCore Studio · 鲸鲸",
+          "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Hidcote/cute-jingjing-live2d@87038f4360ef19b2a92bd136b37a6b3f7681ba48"
+        }
+      ],
+      "likes": {
+        "count": 4,
+        "observedAt": "2026-12-19T11:09:45.951Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV12oUPz8Eqv",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-layered-character-demos.json",
+          "sha256": "1a84f8c385e2472cc10adaa373f21d75d0bed857cc687ecd825deda59f61b942",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1hmcjzdeyg",
+      "bvid": "BV1HMCJzDEyG",
+      "category": "animation",
+      "subtype": "commentary",
+      "url": "https://www.bilibili.com/video/BV1HMCJzDEyG/",
+      "publisher": "奶茶味的香草",
+      "title": {
+        "zh": "鲸耳女仆 · WebGL2 工作台演示",
+        "en": "Whale Maid · WebGL2 Studio Demo",
+        "ja": "クジラ耳メイド · WebGL2 スタジオのデモ"
+      },
+      "sourceTitle": "一个参考项目一张人物图用 agy 和大香蕉3实现大肥鱼 Live2D效果 WebGL2 项目已开源",
+      "summary": {
+        "zh": "奶茶味的香草演示鲸耳女仆网页工作台，展示鼠标跟随、眨眼、单独摆动的鲸鱼耳饰与浮动玩偶。",
+        "en": "奶茶味的香草 demonstrates pointer tracking, blinking, independently moving whale-ear accessories and a floating plushie.",
+        "ja": "奶茶味的香草がポインター追従、まばたき、個別に揺れるクジラ耳アクセサリー、浮かぶぬいぐるみを展示。"
+      },
+      "rights": {
+        "zh": "目录链接原投稿和发布者封面。角色、成片和音频遵循各自的使用条件。",
+        "en": "The catalog links the original upload and its publisher cover. Character art, footage and audio follow their respective terms.",
+        "ja": "元投稿と公開元のカバーへ案内。キャラクター、映像、音声にはそれぞれの条件が適用されます。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-12-10",
+      "publicationDateBasis": "bilibili-view-api",
+      "publishedAt": "2026-12-10T11:53:59.000Z",
+      "durationSeconds": 19,
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1hmcjzdeyg.json",
+        "sha256": "facf322cc5bfd44b7969fd708adfb3b1c691e43b128b2f72715570abd43b2dd4",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T11:10:08.371Z",
+        "httpStatus": 200,
+        "scope": "Official view metadata and publisher cover verified. The uploader description identifies the demonstration and related source links."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "奶茶味的香草",
+          "url": "https://space.bilibili.com/123705919"
+        },
+        {
+          "role": "creator-project",
+          "title": "HSJ-BanFan · Whale Maid Studio",
+          "url": "https://github.com/HSJ-BanFan/whale-maid-live2d-studio/blob/b605036a6519ac4738e80638ac01f1913b900e4d/README.md"
+        }
+      ],
+      "likes": {
+        "count": 7,
+        "observedAt": "2026-12-19T11:09:45.950Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1HMCJzDEyG",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-layered-character-demos.json",
+          "sha256": "1a84f8c385e2472cc10adaa373f21d75d0bed857cc687ecd825deda59f61b942",
+          "kind": "browser-metadata-extract"
+        }
       }
     }
   ],

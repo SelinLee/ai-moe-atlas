@@ -1,0 +1,32 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV12oUPz8Eqv/",
+  "bvid": "BV12oUPz8Eqv",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV12oUPz8Eqv",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-19T11:10:08.375Z",
+  "sourceSha256": "2b906300119e2df715e99bebab8916e9cd1934ec18b7127e89b43c564cee47a9",
+  "descriptionSha256": "a194abaacd4358d3d3716d2214f5ebce8fc8129f6df5d4077c3792100390535f",
+  "metadata": {
+    "bvid": "BV12oUPz8Eqv",
+    "title": "做了一个简单的鲸鲸live2d",
+    "owner": {
+      "mid": 159791,
+      "name": "Hidcote"
+    },
+    "pubdate": 1797322782,
+    "duration": 32
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/183122665115fd0da8d0b95ea3542774a3bdd52e.jpg",
+    "httpStatus": 200,
+    "sha256": "2cc2a5255e00b46423fd57877ef361193ecc0219b2d51b3b80f35fa5c1917c3f",
+    "bytes": 153635,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "observedAt": "2026-12-19T11:10:08.375Z"
+  },
+  "scope": "Official view metadata and publisher cover verified. The uploader description identifies the demonstration and related source links."
+}

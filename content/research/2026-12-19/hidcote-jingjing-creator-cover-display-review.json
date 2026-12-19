@@ -1,0 +1,109 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "publication": "https://github.com/Hidcote/cute-jingjing-live2d/blob/87038f4360ef19b2a92bd136b37a6b3f7681ba48/README.md",
+  "earlierEvidence": {
+    "path": "content/research/2026-12-19/hidcote-jingjing-langcore-rig.json",
+    "sha256": "0b6206648641123ed9553536cd310702afe4be122d102dd754cf98616c82b330",
+    "kind": "browser-metadata-extract"
+  },
+  "retrieved": "2026-12-19T11:10:34.385Z",
+  "sourceImage": {
+    "path": "cover.png",
+    "url": "https://github.com/Hidcote/cute-jingjing-live2d/blob/87038f4360ef19b2a92bd136b37a6b3f7681ba48/cover.png",
+    "rawUrl": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/cover.png",
+    "commit": "87038f4360ef19b2a92bd136b37a6b3f7681ba48",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-19T11:10:34.385Z",
+    "sourceSha256": "f0e809624cc28b87f53f99dbd7cda9c705579bbcf702f7f02aece5ab6274f086",
+    "gitBlobSha": "3bda4968c0eaf6564e4bfcd7a5af1d609e48d48a",
+    "bytes": 464043,
+    "width": 864,
+    "height": 1152,
+    "format": "png",
+    "hasAlpha": false
+  },
+  "releaseTerms": {
+    "path": "LICENSE.md",
+    "url": "https://github.com/Hidcote/cute-jingjing-live2d/blob/87038f4360ef19b2a92bd136b37a6b3f7681ba48/LICENSE.md",
+    "rawUrl": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/LICENSE.md",
+    "commit": "87038f4360ef19b2a92bd136b37a6b3f7681ba48",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-19T11:10:33.622Z",
+    "sourceSha256": "6892d8b3c31bd8fe85c602fc6d766467729f3f3131797236e2e9412d4d464b71",
+    "gitBlobSha": "0c4ed665a7a1dc81a4739cc3d982ac766e7c38fc",
+    "bytes": 935
+  },
+  "staticPreview": {
+    "path": "characters/jingjing/preview.png",
+    "url": "https://github.com/Hidcote/cute-jingjing-live2d/blob/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/preview.png",
+    "rawUrl": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/preview.png",
+    "commit": "87038f4360ef19b2a92bd136b37a6b3f7681ba48",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-19T11:10:34.418Z",
+    "sourceSha256": "e60fefbb63a36fe8507d4f4e9128d21ddcdd30b59e74623e105e38d49f9b9e89",
+    "gitBlobSha": "459b2c4e01149ec3c42b21931afb62abe088b4e2",
+    "bytes": 465050,
+    "width": 864,
+    "height": 1152,
+    "format": "png",
+    "hasAlpha": false
+  },
+  "avatar": {
+    "path": "characters/jingjing/avatar.png",
+    "url": "https://github.com/Hidcote/cute-jingjing-live2d/blob/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/avatar.png",
+    "rawUrl": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/avatar.png",
+    "commit": "87038f4360ef19b2a92bd136b37a6b3f7681ba48",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-19T11:10:34.072Z",
+    "sourceSha256": "3b4b4ea90a16ca685982272d4eed4b4b4683fc13bca3071199563145dcd530c9",
+    "gitBlobSha": "34bec78b5cc86d487f42f6ed8b3ab23e87a1b9dc",
+    "bytes": 135116,
+    "width": 390,
+    "height": 410,
+    "format": "png",
+    "hasAlpha": false
+  },
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credit": "上善无形 · 溟月 → ZipZipPipe → Hidcote · CC BY-NC-SA 4.0",
+  "upstream": [
+    {
+      "source": "https://www.bilibili.com/opus/1231977657712771073",
+      "rights": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "artwork",
+        "display": true,
+        "redistribute": true,
+        "modify": true,
+        "commercial": false,
+        "evidenceUrl": "https://www.bilibili.com/opus/1231977657712771073",
+        "noticeUrl": "https://www.bilibili.com/opus/1231977657712771073",
+        "reviewedBy": "AI Moe Atlas source review",
+        "reviewedAt": "2026-09-28"
+      },
+      "reference": "content/sources/shangshan-whale.json"
+    },
+    {
+      "source": "https://www.pixiv.net/artworks/148186519",
+      "rights": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "artwork",
+        "display": true,
+        "redistribute": true,
+        "modify": true,
+        "commercial": false,
+        "terms": {
+          "zh": "仅收录《AI娘化》第 1、2 张。原设上善无形，二次设计 ZipZipPipe。按 CC BY-NC-SA 4.0 署名、非商业使用，改编时注明变动并以相同许可共享。原始 JPEG 未改动，预览仅等比缩放、留白及转换格式。",
+          "en": "Pages 1 and 2 of AI娘化 only. Credit 上善无形 for the original design and ZipZipPipe for the adaptation. Under CC BY-NC-SA 4.0, use noncommercially, indicate changes and share adaptations under the same license. Original JPEGs are unchanged. Previews only resize proportionally, add padding and convert formats.",
+          "ja": "「AI娘化」の1・2枚目のみ。原案は上善无形、二次デザインは ZipZipPipe。CC BY-NC-SA 4.0 に従い、出典を明記して非営利で利用し、改変時は変更点を示して同一条件で共有してください。元の JPEG は未変更。プレビューは縦横比を保つ縮小、余白追加、形式変換のみ。"
+        },
+        "evidenceUrl": "https://www.bilibili.com/opus/1231980045693616162",
+        "reviewedAt": "2026-12-13",
+        "reviewedBy": "AI Moe Atlas source review",
+        "reviewNote": "Specific to the two Whale Girl designs on pages 1 and 2. Both author statements and the Pixiv caption were checked. Preserve the upstream attribution chain. No permissions inferred for other files or marks."
+      },
+      "reference": "content/sources/zipzippipe-deepseek.json"
+    }
+  ],
+  "scope": "The exact cover is declared by the package README. The artwork-specific notice licenses the creator’s AI-assisted chibi design and credits the upstream whale designs. The catalog preview retains the full composition.",
+  "previewSha256": "bc7cfd4c80ff987e06ea83cc51754187e5e1668ace13a34bc918a974b284bd31"
+}

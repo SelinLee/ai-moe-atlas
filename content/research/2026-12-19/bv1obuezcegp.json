@@ -1,0 +1,32 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1obUezcEGp/",
+  "bvid": "BV1obUezcEGp",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1obUezcEGp",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-19T11:10:01.776Z",
+  "sourceSha256": "c4e1be692bbc88ed82234b2d7bc3f2c1f851806e0ed1e140b777a62e1c33acf7",
+  "descriptionSha256": "58bfe872412f80457487d14cfa99aa6d9af0cdab47b15a4ddf1894fdecde37b9",
+  "metadata": {
+    "bvid": "BV1obUezcEGp",
+    "title": "做皮套最简单的一集【LangCore Live2D Studio】",
+    "owner": {
+      "mid": 1719874519,
+      "name": "AlwaysAhhhhh"
+    },
+    "pubdate": 1797594136,
+    "duration": 30
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/86729331398ade083dd8352d928542cda9b37439.jpg",
+    "httpStatus": 200,
+    "sha256": "3028c930a34edc069e3385673a3f96b85ef461dcd6796755c214b499e17b35a8",
+    "bytes": 204818,
+    "width": 1498,
+    "height": 842,
+    "format": "jpeg",
+    "observedAt": "2026-12-19T11:10:01.776Z"
+  },
+  "scope": "Official view metadata and publisher cover verified. The uploader description identifies the demonstration and related source links."
+}

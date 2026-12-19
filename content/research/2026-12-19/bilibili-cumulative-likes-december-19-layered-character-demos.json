@@ -1,0 +1,64 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "contextUrl": "https://www.bilibili.com/zh-Hans",
+  "contextHttpStatus": 200,
+  "capturedAt": "2026-12-19T11:09:45.952Z",
+  "metric": "total-likes",
+  "source": "bilibili-view-api",
+  "field": "data.stat.like",
+  "scope": "selected-catalog-and-candidates",
+  "videos": [
+    {
+      "bvid": "BV1obUezcEGp",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1obUezcEGp",
+      "observedAt": "2026-12-19T11:09:44.369Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "做皮套最简单的一集【LangCore Live2D Studio】",
+      "publisher": "AlwaysAhhhhh",
+      "publisherId": 1719874519,
+      "publicationDate": "2026-12-18",
+      "pubdate": 1797594136,
+      "likes": 10
+    },
+    {
+      "bvid": "BV1QvUazEEE3",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1QvUazEEE3",
+      "observedAt": "2026-12-19T11:09:44.353Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "【Live2D模型展示】坏了，Gemini学会用Banana 3给自己做Live 2D模型了！",
+      "publisher": "会飞的萌新6",
+      "publisherId": 455995829,
+      "publicationDate": "2026-12-18",
+      "pubdate": 1797581579,
+      "likes": 11
+    },
+    {
+      "bvid": "BV12oUPz8Eqv",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV12oUPz8Eqv",
+      "observedAt": "2026-12-19T11:09:45.951Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "做了一个简单的鲸鲸live2d",
+      "publisher": "Hidcote",
+      "publisherId": 159791,
+      "publicationDate": "2026-12-15",
+      "pubdate": 1797322782,
+      "likes": 4
+    },
+    {
+      "bvid": "BV1HMCJzDEyG",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1HMCJzDEyG",
+      "observedAt": "2026-12-19T11:09:45.950Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "一个参考项目一张人物图用 agy 和大香蕉3实现大肥鱼 Live2D效果 WebGL2 项目已开源",
+      "publisher": "奶茶味的香草",
+      "publisherId": 123705919,
+      "publicationDate": "2026-12-10",
+      "pubdate": 1796903639,
+      "likes": 7
+    }
+  ]
+}

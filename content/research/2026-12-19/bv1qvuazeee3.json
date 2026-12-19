@@ -1,0 +1,32 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1QvUazEEE3/",
+  "bvid": "BV1QvUazEEE3",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1QvUazEEE3",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-19T11:10:01.793Z",
+  "sourceSha256": "8bfd5c96fee1bb2a5cb639e9539a88e5514d8efa34ab1f32b3eeb05d65c6e1ea",
+  "descriptionSha256": "5a97736c1002c87202ab1c67bb99b04a7d39d121c159aadd5b487d807e2999ca",
+  "metadata": {
+    "bvid": "BV1QvUazEEE3",
+    "title": "【Live2D模型展示】坏了，Gemini学会用Banana 3给自己做Live 2D模型了！",
+    "owner": {
+      "mid": 455995829,
+      "name": "会飞的萌新6"
+    },
+    "pubdate": 1797581579,
+    "duration": 53
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/26f2ebbb099b966db68eaad264e5a71006f68ef3.jpg",
+    "httpStatus": 200,
+    "sha256": "2881080f67a9ea8fa48cb38444372db6177129bb9b5218497d495face7dd76bc",
+    "bytes": 397482,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "observedAt": "2026-12-19T11:10:01.793Z"
+  },
+  "scope": "Official view metadata and publisher cover verified. The uploader description identifies the demonstration and related source links."
+}

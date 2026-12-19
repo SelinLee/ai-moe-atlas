@@ -1,0 +1,328 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "commit": "111835d33f718d6caca733e8ec3a12bee6b5366a",
+  "studio": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/README.md",
+  "package": {
+    "path": "package.json",
+    "url": "https://github.com/Misakago/langcore-live2d-studio/blob/111835d33f718d6caca733e8ec3a12bee6b5366a/package.json",
+    "rawUrl": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/111835d33f718d6caca733e8ec3a12bee6b5366a/package.json",
+    "commit": "111835d33f718d6caca733e8ec3a12bee6b5366a",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-19T11:10:33.224Z",
+    "sourceSha256": "c0619ec47f1c9bfae8ec036b4d1f91a1ced41e1694ac3dfbfeaad05940db19f3",
+    "gitBlobSha": "a58686627ef8f1c350c597b37529212919f48b38",
+    "bytes": 1617
+  },
+  "rendererDependency": {
+    "name": "banana-live2d-player",
+    "version": "0.8.0"
+  },
+  "workshop": {
+    "path": "src/workshop/pieces.json",
+    "url": "https://github.com/Misakago/langcore-live2d-studio/blob/111835d33f718d6caca733e8ec3a12bee6b5366a/src/workshop/pieces.json",
+    "rawUrl": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/111835d33f718d6caca733e8ec3a12bee6b5366a/src/workshop/pieces.json",
+    "commit": "111835d33f718d6caca733e8ec3a12bee6b5366a",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-19T11:10:33.223Z",
+    "sourceSha256": "355fd2a3d76415f9cb4bf231ec1fdee551d38b01e382c9f16f58722b554ba58b",
+    "gitBlobSha": "68352b19a9ec5a0b2366bbce669b06cc8e79fc28",
+    "bytes": 19238,
+    "selected": [
+      {
+        "id": "bv1hmcjzdeyg",
+        "platform": "bilibili",
+        "cover": "bv1hmcjzdeyg.jpg",
+        "href": "https://www.bilibili.com/video/BV1HMCJzDEyG/",
+        "author": "奶茶味的香草",
+        "date": "2026-12-10",
+        "title": {
+          "zh-CN": "大肥鱼 WebGL2",
+          "zh-TW": "大肥魚 WebGL2",
+          "en": "Dafeiyu WebGL2",
+          "ja": "大肥魚 WebGL2",
+          "ko": "다페이위 WebGL2"
+        }
+      },
+      {
+        "id": "bv1obuezcegp",
+        "platform": "bilibili",
+        "cover": "bv1obuezcegp-link.svg",
+        "coverRatio": 1.7777777777777777,
+        "href": "https://www.bilibili.com/video/BV1obUezcEGp/",
+        "author": "AlwaysAhhhhh",
+        "date": "2026-12-18",
+        "title": {
+          "zh-CN": "做皮套最简单的一集 · GPT 龙娘",
+          "zh-TW": "做皮套最簡單的一集 · GPT 龍娘",
+          "en": "An Easy Live2D Rig · GPT Dragon Girl",
+          "ja": "かんたん Live2D 制作 · GPT の竜娘",
+          "ko": "쉬운 Live2D 모델 제작 · GPT 용 소녀"
+        }
+      },
+      {
+        "id": "bv1qvuazeee3",
+        "platform": "bilibili",
+        "cover": "bv1qvuazeee3-reference.svg",
+        "coverRatio": 1.7777777777777777,
+        "href": "https://www.bilibili.com/video/BV1QvUazEEE3/",
+        "author": "会飞的萌新6",
+        "date": "2026-12-18",
+        "title": {
+          "zh-CN": "相关参考 · Gemini 模型展示",
+          "zh-TW": "相關參考 · Gemini 模型展示",
+          "en": "Related Reference · Gemini Model Showcase",
+          "ja": "関連資料 · Gemini モデル紹介",
+          "ko": "관련 참고 · Gemini 모델 쇼케이스"
+        }
+      }
+    ]
+  },
+  "currentAssetTerms": {
+    "path": "docs/ASSETS_LICENSE.md",
+    "url": "https://github.com/Misakago/langcore-live2d-studio/blob/111835d33f718d6caca733e8ec3a12bee6b5366a/docs/ASSETS_LICENSE.md",
+    "rawUrl": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/111835d33f718d6caca733e8ec3a12bee6b5366a/docs/ASSETS_LICENSE.md",
+    "commit": "111835d33f718d6caca733e8ec3a12bee6b5366a",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-19T11:10:33.224Z",
+    "sourceSha256": "5f03548342caaa0d99dffe6096812ae9501f5262d888298ebc5d5497d769798f",
+    "gitBlobSha": "da324e867043da2ce874af2bda9a0e0eb97919ca",
+    "bytes": 8213
+  },
+  "publicRuntime": {
+    "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Hidcote/cute-jingjing-live2d@87038f4360ef19b2a92bd136b37a6b3f7681ba48",
+    "finalUrl": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Hidcote/cute-jingjing-live2d@87038f4360ef19b2a92bd136b37a6b3f7681ba48",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T11:10:38.963Z",
+    "title": "LangCore Live2D Studio · 鲸鲸",
+    "canvases": [
+      {
+        "width": 320,
+        "height": 200,
+        "rect": {
+          "x": 26,
+          "y": 453.5,
+          "width": 236,
+          "height": 146.75
+        },
+        "id": "",
+        "area": 34633
+      },
+      {
+        "width": 1440,
+        "height": 1000,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 1000
+        },
+        "id": "",
+        "area": 1440000
+      }
+    ],
+    "canvas": {
+      "width": 1440,
+      "height": 1000,
+      "frames": [
+        "2d088ea8bb56851666f8c22b59fc40116d58fc5e43fd8699d156e7079ffdd456",
+        "13d45b891c8c52b53df40d2f04cdeaec52326fbbf927741512ab39d08c2ce729"
+      ],
+      "repainted": true
+    },
+    "layerRequests": [
+      {
+        "name": "back_hair.png",
+        "status": 200
+      },
+      {
+        "name": "leg_R.png",
+        "status": 200
+      },
+      {
+        "name": "ahoge.png",
+        "status": 200
+      },
+      {
+        "name": "whale_tail.png",
+        "status": 200
+      },
+      {
+        "name": "leg_L.png",
+        "status": 200
+      },
+      {
+        "name": "skirt_pleated.png",
+        "status": 200
+      },
+      {
+        "name": "hip_pouch_ribbon_L.png",
+        "status": 200
+      },
+      {
+        "name": "neck_shadow.png",
+        "status": 200
+      },
+      {
+        "name": "strap_R.png",
+        "status": 200
+      },
+      {
+        "name": "strap_L.png",
+        "status": 200
+      },
+      {
+        "name": "face_base.png",
+        "status": 200
+      },
+      {
+        "name": "nose.png",
+        "status": 200
+      },
+      {
+        "name": "eye_R_sclera.png",
+        "status": 200
+      },
+      {
+        "name": "eye_R_iris.png",
+        "status": 200
+      },
+      {
+        "name": "eye_R_highlight_sub.png",
+        "status": 200
+      },
+      {
+        "name": "eye_R_highlight_main.png",
+        "status": 200
+      },
+      {
+        "name": "eye_R_starry.png",
+        "status": 200
+      },
+      {
+        "name": "eye_R_lashes_lower.png",
+        "status": 200
+      },
+      {
+        "name": "eye_R_closed.png",
+        "status": 200
+      },
+      {
+        "name": "eye_L_sclera.png",
+        "status": 200
+      },
+      {
+        "name": "eye_L_iris.png",
+        "status": 200
+      },
+      {
+        "name": "eye_L_highlight_sub.png",
+        "status": 200
+      },
+      {
+        "name": "eye_L_highlight_main.png",
+        "status": 200
+      },
+      {
+        "name": "eye_L_starry.png",
+        "status": 200
+      },
+      {
+        "name": "eye_L_lashes_upper.png",
+        "status": 200
+      },
+      {
+        "name": "eye_L_lashes_lower.png",
+        "status": 200
+      },
+      {
+        "name": "brow_R.png",
+        "status": 200
+      },
+      {
+        "name": "eye_L_closed.png",
+        "status": 200
+      },
+      {
+        "name": "brow_L.png",
+        "status": 200
+      },
+      {
+        "name": "mouth_cavity.png",
+        "status": 200
+      },
+      {
+        "name": "mouth_tongue.png",
+        "status": 200
+      },
+      {
+        "name": "mouth_teeth.png",
+        "status": 200
+      },
+      {
+        "name": "mouth_pout.png",
+        "status": 200
+      },
+      {
+        "name": "mouth_lip_open.png",
+        "status": 200
+      },
+      {
+        "name": "mouth_closed.png",
+        "status": 200
+      },
+      {
+        "name": "head_fin_L.png",
+        "status": 200
+      },
+      {
+        "name": "head_fin_R.png",
+        "status": 200
+      },
+      {
+        "name": "bow_head_L.png",
+        "status": 200
+      },
+      {
+        "name": "maid_headdress.png",
+        "status": 200
+      },
+      {
+        "name": "eye_R_lashes_upper.png",
+        "status": 200
+      },
+      {
+        "name": "arm_L.png",
+        "status": 200
+      },
+      {
+        "name": "arm_R.png",
+        "status": 200
+      },
+      {
+        "name": "body_inner.png",
+        "status": 200
+      },
+      {
+        "name": "apron_main.png",
+        "status": 200
+      },
+      {
+        "name": "bodice_chest.png",
+        "status": 200
+      },
+      {
+        "name": "hair_side_R.png",
+        "status": 200
+      },
+      {
+        "name": "hair_side_L.png",
+        "status": 200
+      },
+      {
+        "name": "hair_bangs.png",
+        "status": 200
+      }
+    ]
+  },
+  "scope": "The newer pinned repository revision declares banana-live2d-player 0.8.0. The public studio separately loaded the pinned Jingjing pack, served all 48 layer requests and rendered changing frames. The public test does not identify the deployed source commit."
+}
