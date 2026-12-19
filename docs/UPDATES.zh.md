@@ -196,6 +196,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 
 ### 🎵 歌曲
 
+为四支已经收录的手书与同人 PV 补齐原曲、署名和原发布封面。霓珀Neper 的掌机手书使用 Chenomio 与重音テト的《纯属虚构。》；希茶TVTEA 的御三家手书使用 hya 的《Under My Heel》。正定二次元的 Gemini 同人 PV 链到ぼーかりおどP 的 Niconico 首发，Qalaisa 的二创另补上 Aiobahn +81 的官方 MV。 [纯属虚构。](https://selinlee.github.io/ai-moe-atlas/zh/songs/#fiction-chenomio) · [Under My Heel](https://selinlee.github.io/ai-moe-atlas/zh/songs/#under-my-heel-hya) · [1/6](https://selinlee.github.io/ai-moe-atlas/zh/songs/#one-sixth-out-of-the-gravity) · [天天天国地獄国](https://selinlee.github.io/ai-moe-atlas/zh/songs/#ten-ten-tengoku-jigokukoku) · [原作与封面核验](../content/research/2026-12-19/four-song-originals-and-fan-videos.json)
+
 新增鲸歌不吃鱼的《服务器繁忙，请稍后再试》，并将猫说一般的鲸鱼娘手书关联到《譬如我》原曲。 [服务器繁忙，请稍后再试](https://selinlee.github.io/ai-moe-atlas/zh/songs/#server-busy-try-later) · [譬如我](https://selinlee.github.io/ai-moe-atlas/zh/songs/#for-someone-like-me)
 
 新增《今生如夢》与《图灵之恋》。前者关联 Days 乐团的洛天依原作与鱼塘大味王的粤语翻唱，后者关联ナナヲアカリ与 Sou 的投稿及大肥鱼和 Claude 娘的改编 MV。 [今生如夢](https://selinlee.github.io/ai-moe-atlas/zh/songs/#this-life-is-like-a-dream) · [图灵之恋](https://selinlee.github.io/ai-moe-atlas/zh/songs/#turing-love)

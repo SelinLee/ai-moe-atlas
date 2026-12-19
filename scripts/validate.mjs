@@ -1643,7 +1643,7 @@ for (const cover of uploadCovers.appleMusicCovers) {
   coverPublications.add(cover.publication);
 }
 for (const cover of uploadCovers.niconicoCovers) {
-  const publication=cover.publication.match(/^https:\/\/www\.nicovideo\.jp\/watch\/(sm(\d+))$/);
+  const publication=cover.publication.match(/^https:\/\/www\.nicovideo\.jp\/watch\/((?:sm|nm)(\d+))$/);
   const image=cover.imageUrl.match(/^https:\/\/nicovideo\.cdn\.nimg\.jp\/thumbnails\/(\d+)\/(\d+)(?:\.\d+)?(\.[LM])?$/);
   const size=image?.[3]==='.L' ? 'large' : image?.[3]==='.M' ? 'middle' : 'normal';
   const publisherId=cover.publisherType==='user' ? /^[1-9]\d*$/.test(cover.publisherId) :

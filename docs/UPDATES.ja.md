@@ -196,6 +196,8 @@ AnimaVN の DeepSeek、Claude、Gemini、GPT、千問のキャラクターカー
 
 ### 🎵 楽曲
 
+収録済みの二次創作動画4本に、原曲、クレジットと公開カバーへのリンクを追加しました。霓珀Neper の携帯ゲーム機風 MV は Chenomio feat. 重音テトの「フィクションです。」、希茶TVTEA の3人の動画は hya の「Under My Heel」を使用。正定二次元の Gemini 同人 PV にはぼーかりおどPのニコニコ初出、Qalaisa の二次創作には Aiobahn +81 公式 MV へのリンクを掲載。 [フィクションです。](https://selinlee.github.io/ai-moe-atlas/ja/songs/#fiction-chenomio) · [Under My Heel](https://selinlee.github.io/ai-moe-atlas/ja/songs/#under-my-heel-hya) · [1/6](https://selinlee.github.io/ai-moe-atlas/ja/songs/#one-sixth-out-of-the-gravity) · [天天天国地獄国](https://selinlee.github.io/ai-moe-atlas/ja/songs/#ten-ten-tengoku-jigokukoku) · [原曲とカバーの照合](../content/research/2026-12-19/four-song-originals-and-fan-videos.json)
+
 鲸歌不吃鱼 の『サーバーが混み合っています』を追加し、猫说一般 のクジラ娘の動画を原曲『譬如我』と関連付けました。 [サーバーが混み合っています](https://selinlee.github.io/ai-moe-atlas/ja/songs/#server-busy-try-later) · [譬如我](https://selinlee.github.io/ai-moe-atlas/ja/songs/#for-someone-like-me)
 
 「今生如夢」と「チューリングラブ」を追加。前者は洛天依が歌う Days 楽団の原曲と鱼塘大味王の広東語カバー、後者はナナヲアカリと Sou の投稿と大肥魚・Claude 娘の二次創作 MV を掲載。 [今生如夢](https://selinlee.github.io/ai-moe-atlas/ja/songs/#this-life-is-like-a-dream) · [チューリングラブ](https://selinlee.github.io/ai-moe-atlas/ja/songs/#turing-love)

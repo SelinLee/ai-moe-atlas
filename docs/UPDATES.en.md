@@ -196,6 +196,8 @@ Compare how different authors write a character’s voice and reactions. Both ZC
 
 ### 🎵 Songs
 
+Added original releases, credits and published cover links for four existing fan videos. 霓珀Neper’s handheld MV uses Chenomio and Kasane Teto’s “Entirely Fictional,” and 希茶TVTEA’s trio animation uses hya’s “Under My Heel.” 正定二次元’s Gemini PV links to noa’s original Niconico upload, and Qalaisa’s animation links to the official Aiobahn +81 MV. [Entirely Fictional](https://selinlee.github.io/ai-moe-atlas/en/songs/#fiction-chenomio) · [Under My Heel](https://selinlee.github.io/ai-moe-atlas/en/songs/#under-my-heel-hya) · [1/6](https://selinlee.github.io/ai-moe-atlas/en/songs/#one-sixth-out-of-the-gravity) · [天天天国地獄国](https://selinlee.github.io/ai-moe-atlas/en/songs/#ten-ten-tengoku-jigokukoku) · [Release and cover evidence](../content/research/2026-12-19/four-song-originals-and-fan-videos.json)
+
 Added 鲸歌不吃鱼’s Server Busy, Please Try Again and linked 猫说一般’s Whale Girl animatic to the original For Someone Like Me. [Server Busy, Please Try Again](https://selinlee.github.io/ai-moe-atlas/en/songs/#server-busy-try-later) · [For Someone Like Me](https://selinlee.github.io/ai-moe-atlas/en/songs/#for-someone-like-me)
 
 Added This Life Is Like a Dream and Turing Love. The former links the Days original sung by 洛天依 and the Cantonese cover credited to 鱼塘大味王. The latter links the official ナナヲアカリ and Sou upload and the Fat Fish and Claude Girl MV adaptation. [This Life Is Like a Dream](https://selinlee.github.io/ai-moe-atlas/en/songs/#this-life-is-like-a-dream) · [Turing Love](https://selinlee.github.io/ai-moe-atlas/en/songs/#turing-love)
