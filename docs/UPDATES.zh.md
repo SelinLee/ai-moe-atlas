@@ -608,6 +608,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 
 ### 🐾 桌宠与交互项目
 
+复查 Codex Pet、DSH Plugin Pet 和 DeskPet 的作者仓库。DeskPet 可从条目打开固定版 Ibera 示例包，独立发布的图仍待核。前两项保留公开项目文档入口。也复查了大肥鱼 QQ 配置包的素材出处。 [桌宠与配置包复核](../content/research/2026-12-19/existing-pet-cover-sources-december-19.json)
+
 收录 dsh-thinking-dial。它在 DeepSeek Harness 输入框旁随推理等级切换四张透明立绘。逐图核对了固定版 SHA-256，保留发布者注明的 Maid Atelier 出处及上游美术许可，并从原角色页接入衍生出处。 [四态立绘插件](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#dsh-thinking-dial-whale-poses) · [图件与署名核验](../content/research/2026-12-17/dsh-thinking-dial-whale-poses.json) · [Maid Atelier 角色页](https://selinlee.github.io/ai-moe-atlas/zh/characters/deep-whale-maid/)
 
 收录 DeskDorm 的白龙、哈基米和小克。核对项目原封面、三张头像及头像使用条件，保留 ZipZipPipe 与小克设定图作者家妻是一里的署名。发行页 SHA-256 与作者另附校验值一致。 [DeskDorm](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#desk-dorm-ai-girls) · [封面与署名核验](../content/research/2026-12-17/deskdorm-ai-girls.json)
@@ -817,6 +819,10 @@ Hermes 桌宠插件、macOS 精灵帧版等新增项目附固定版说明。
 <a id="sources"></a>
 
 ### 📚 作者作品与出处
+
+甶丶的 Gemini 十四档对照已换用新版 Helium，并保留两次改版前的图。Kimi 与 Mistral 各收录两张单人立绘和一张新对照。原设为 ZipZipPipe，衍生绘制为甶丶。 [Gemini 十四档](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-gemini-fourteen-forms-comparison) · [Kimi 双档](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-kimi-two-forms-comparison) · [Mistral 双档](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-mistral-two-forms-comparison)
+
+复核甶丶 12 月 19 日版授权说明，并在可灵、MAI、Nemotron 等 8 个家族的作者出处加入固定版链接。作者分别说明原创主库和衍生差分的使用条件，品牌标识须向相应权利方另核。 [新版授权说明](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-artwork-terms-december-19)
 
 收录《散り散り》PV 重建工程的固定版本。可查阅分层渲染、字幕编排、角色署名及三张 1080p 渲染示例。项目的 MIT 条款适用于作者有权授权的内容；预览图提供出处链接。 [制作工程](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#a-constant-chirichiri-pv-reconstruction) · [原作与文件核验](../content/research/2026-12-19/a-constant-chirichiri-pv-reconstruction.json)
 

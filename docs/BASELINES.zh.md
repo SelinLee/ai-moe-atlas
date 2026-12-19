@@ -6,7 +6,9 @@
 
 目标：先为索引内每个 AI 收集一张可展示、可溯源的已有形象，再扩充表情与素材。本站默认展示不表示官方、唯一或社区公认版本。
 
-**2026-12-16 · 58 个 AI 家族中，33 个已有可展示与下载的代表形象，25 个仍在核对。** [实时覆盖表](https://selinlee.github.io/ai-moe-atlas/zh/models/)
+**2026-12-19 · 59 个 AI 家族中，33 个已有可展示与下载的代表形象，26 个已有候选。** [实时覆盖表](https://selinlee.github.io/ai-moe-atlas/zh/models/)
+
+- 已复核可灵、MAI、Nemotron、MiniCPM、Mercury、南北阁、通义万相和 Amazon Ergo 的作者新版使用说明。作品沿用作者公布的 CC BY-NC-SA 4.0，品牌标识的使用条件仍待逐件核对。八个家族均可打开作者原件。 [新版授权说明](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-artwork-terms-december-19)
 
 - Nano Banana 娘补齐甶丶 v1.24 全套 13 张原图，包括两种造型各三张立绘、两张三视图、两张 Q 版、两张圆头像和补充设定。 [角色页与素材包](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-nano-banana/) · [许可与原件哈希](../content/research/2026-12-16/fuh-nano-banana-complete-original-set.json)
 

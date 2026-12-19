@@ -6,7 +6,9 @@
 
 各 AI について、出典が明確で表示できる既存画像をまず一枚集めてから、素材を増やします。サイトの標準表示は公式・唯一・広く認定されたデザインという意味ではありません。
 
-**2026年12月16日 · AI 58組のうち33組に表示・ダウンロード可能な代表画像があり、残り25組は確認中です。** [現在の一覧](https://selinlee.github.io/ai-moe-atlas/ja/models/)
+**2026年12月19日 · AI 59組のうち33組に表示・ダウンロード可能な代表画像があり、残り26組に候補があります。** [現在の一覧](https://selinlee.github.io/ai-moe-atlas/ja/models/)
+
+- Kling、MAI、Nemotron、MiniCPM、Mercury、Nanbeige、HappyWan、Amazon Ergo について、作者が更新した利用条件を確認しました。作者が許諾できる範囲では CC BY-NC-SA 4.0 が適用されます。ブランド標識は個別確認が必要で、8組とも作者の原ファイルへリンクします。 [更新された利用条件](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-artwork-terms-december-19)
 
 - Nano Banana 娘に甶丶の v1.24 原画全13点を収録。両衣装の立ち絵各3点、三面図2点、デフォルメ2点、丸型アイコン2点、補足設定画です。 [キャラクターと素材集](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-nano-banana/) · [利用条件と原画ハッシュ](../content/research/2026-12-16/fuh-nano-banana-complete-original-set.json)
 

@@ -1,0 +1,149 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "reviewedAt": "2026-12-19",
+  "scope": "Exact public repository trees and pinned documents for three pet-related entries and one QQ persona. DeskPet links the existing Ibera bundle, whose independent artwork permission is still pending.",
+  "projects": [
+    {
+      "repository": "zexuanw958-svg/dafeiyu-config-pack",
+      "commit": "8c01b0361b8a4baff5be3d2bc67ed55108953086",
+      "tree": {
+        "url": "https://api.github.com/repos/zexuanw958-svg/dafeiyu-config-pack/git/trees/8c01b0361b8a4baff5be3d2bc67ed55108953086?recursive=1",
+        "sha256": "3ed62942840f3ca9ebb84fec5cb9aa3d4b7a1812008989a1eea235baf39eb725"
+      },
+      "documents": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/zexuanw958-svg/dafeiyu-config-pack/blob/8c01b0361b8a4baff5be3d2bc67ed55108953086/README.md",
+          "rawUrl": "https://raw.githubusercontent.com/zexuanw958-svg/dafeiyu-config-pack/8c01b0361b8a4baff5be3d2bc67ed55108953086/README.md",
+          "sourceSha256": "8376b55f3f6f7d6ef042443ac6e45e11cb2ceba9cb676de67b7365ea9424e8e2",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-19T06:48:18.224Z",
+          "bytes": 11500,
+          "commit": "8c01b0361b8a4baff5be3d2bc67ed55108953086",
+          "gitBlobSha": "5a2d1c8bc275eaed9fdc6dc26e2e37d170ad6b63"
+        }
+      ],
+      "imageOrArchivePaths": [],
+      "coverDecision": "Retain the public documentation. The reviewed tree and documents provide no independently published project artwork."
+    },
+    {
+      "repository": "c-ling/dsh-plugin-pet",
+      "commit": "1032489eca0b6df577d9c97b09f60d118458692c",
+      "tree": {
+        "url": "https://api.github.com/repos/c-ling/dsh-plugin-pet/git/trees/1032489eca0b6df577d9c97b09f60d118458692c?recursive=1",
+        "sha256": "9e63a5970995b2f3ae8eac393627338dc577f29b94cf630c9c42fc090e70a743"
+      },
+      "documents": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/c-ling/dsh-plugin-pet/blob/1032489eca0b6df577d9c97b09f60d118458692c/README.md",
+          "rawUrl": "https://raw.githubusercontent.com/c-ling/dsh-plugin-pet/1032489eca0b6df577d9c97b09f60d118458692c/README.md",
+          "sourceSha256": "da214935fcfe6d96d7ff89863f06f2b297caded291e4b7843a9284ae5b1c0a16",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-19T06:48:17.539Z",
+          "bytes": 11962,
+          "commit": "1032489eca0b6df577d9c97b09f60d118458692c",
+          "gitBlobSha": "43a1e878d137da1c8d45aef79ac0c3366a0efcc5"
+        },
+        {
+          "path": "README-en.md",
+          "url": "https://github.com/c-ling/dsh-plugin-pet/blob/1032489eca0b6df577d9c97b09f60d118458692c/README-en.md",
+          "rawUrl": "https://raw.githubusercontent.com/c-ling/dsh-plugin-pet/1032489eca0b6df577d9c97b09f60d118458692c/README-en.md",
+          "sourceSha256": "ee419edf70d021b1d529ef2f65624625f587efa871e9a98c488c913740ce4e11",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-19T06:48:18.411Z",
+          "bytes": 12266,
+          "commit": "1032489eca0b6df577d9c97b09f60d118458692c",
+          "gitBlobSha": "7e27fb9f515ad6ad1cf5587ffde1b3e4f56bac2d"
+        }
+      ],
+      "imageOrArchivePaths": [],
+      "coverDecision": "Retain the public documentation. The reviewed tree and documents provide no independently published project artwork."
+    },
+    {
+      "repository": "POLARIS0824/Codex-Pet",
+      "commit": "84ab60c1595f5f11d0f70541d134e0d67226540e",
+      "tree": {
+        "url": "https://api.github.com/repos/POLARIS0824/Codex-Pet/git/trees/84ab60c1595f5f11d0f70541d134e0d67226540e?recursive=1",
+        "sha256": "9773cf564bd9b0210f9cd54cb266c85f50e4e3c8b8e45daa1bfff8f60b63befd"
+      },
+      "documents": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/README.md",
+          "rawUrl": "https://raw.githubusercontent.com/POLARIS0824/Codex-Pet/84ab60c1595f5f11d0f70541d134e0d67226540e/README.md",
+          "sourceSha256": "4cbc12eda8d803c6bb4c4911f587bab92eeecc9e83e01c6b8368b8662d060d8b",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-19T06:48:16.882Z",
+          "bytes": 12183,
+          "commit": "84ab60c1595f5f11d0f70541d134e0d67226540e",
+          "gitBlobSha": "735fa59bf73e1f495e88b339613c76af7a3fcfc7"
+        },
+        {
+          "path": "prompt/README.md",
+          "url": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/prompt/README.md",
+          "rawUrl": "https://raw.githubusercontent.com/POLARIS0824/Codex-Pet/84ab60c1595f5f11d0f70541d134e0d67226540e/prompt/README.md",
+          "sourceSha256": "766df57b29af14a8f77252d1a9d1f55a4c78940859144f261a09c7b7c68bfc61",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-19T06:48:17.253Z",
+          "bytes": 7026,
+          "commit": "84ab60c1595f5f11d0f70541d134e0d67226540e",
+          "gitBlobSha": "c6338a5e3cdd7d9db9f995f69a4751b2d3a9e977"
+        }
+      ],
+      "imageOrArchivePaths": [],
+      "coverDecision": "Retain the public documentation. The reviewed tree and documents provide no independently published project artwork."
+    },
+    {
+      "repository": "ikentrock/deskpet",
+      "commit": "12722887a45a57677f429c9eb1b2fd4ea4bed4bf",
+      "tree": {
+        "url": "https://api.github.com/repos/ikentrock/deskpet/git/trees/12722887a45a57677f429c9eb1b2fd4ea4bed4bf?recursive=1",
+        "sha256": "f5e5176e1b954af0ed18822afc0ffed1b931c292e9d9db7012d3847219fe61ef"
+      },
+      "documents": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/ikentrock/deskpet/blob/12722887a45a57677f429c9eb1b2fd4ea4bed4bf/README.md",
+          "rawUrl": "https://raw.githubusercontent.com/ikentrock/deskpet/12722887a45a57677f429c9eb1b2fd4ea4bed4bf/README.md",
+          "sourceSha256": "bfffb5d3d2e1e17f04cf47c6a2efab2d36902201ee4a69381f9f75f8ba4bd24e",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-19T06:48:16.781Z",
+          "bytes": 5529,
+          "commit": "12722887a45a57677f429c9eb1b2fd4ea4bed4bf",
+          "gitBlobSha": "fe64b3f177155b79506ea750457d76e8ef914fa0"
+        },
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "url": "https://github.com/ikentrock/deskpet/blob/12722887a45a57677f429c9eb1b2fd4ea4bed4bf/THIRD_PARTY_NOTICES.md",
+          "rawUrl": "https://raw.githubusercontent.com/ikentrock/deskpet/12722887a45a57677f429c9eb1b2fd4ea4bed4bf/THIRD_PARTY_NOTICES.md",
+          "sourceSha256": "91008ea837e5b5c163d520c03b7fc19eaa4de7032bb5cdb1e1d0dc9c4e8abe37",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-19T06:48:17.354Z",
+          "bytes": 1555,
+          "commit": "12722887a45a57677f429c9eb1b2fd4ea4bed4bf",
+          "gitBlobSha": "f9b01a73f34b2aac560ed634d0081b6ddd8a3433"
+        },
+        {
+          "path": "platforms/linux/README.md",
+          "url": "https://github.com/ikentrock/deskpet/blob/12722887a45a57677f429c9eb1b2fd4ea4bed4bf/platforms/linux/README.md",
+          "rawUrl": "https://raw.githubusercontent.com/ikentrock/deskpet/12722887a45a57677f429c9eb1b2fd4ea4bed4bf/platforms/linux/README.md",
+          "sourceSha256": "a644212814f5ca4799f5236a8fa6fef89832204a603be44eb17c51a9f6fb37c4",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-19T06:48:17.111Z",
+          "bytes": 1495,
+          "commit": "12722887a45a57677f429c9eb1b2fd4ea4bed4bf",
+          "gitBlobSha": "b5c12e8c35f8b7da6c3fa2fc8f0d99bf3d59facb"
+        }
+      ],
+      "imageOrArchivePaths": [
+        {
+          "path": "pets/Ibera.lynx-pet.zip",
+          "sha": "d1572b4c580f961e9111abaa02a1c25f573421bb",
+          "size": 2222984
+        }
+      ],
+      "coverDecision": "Keep the pinned Ibera source archive under related links."
+    }
+  ]
+}

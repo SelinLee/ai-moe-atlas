@@ -608,6 +608,8 @@ Claude の短編やインタラクティブ動画、カバーを含む27件を�
 
 ### 🐾 ペット・インタラクティブ作品
 
+Codex Pet、DSH Plugin Pet、DeskPet のリポジトリを再確認。DeskPet は固定版の Ibera サンプルにリンクし、単体で公開された画像は確認中です。ほかの2件はプロジェクト文書を掲載。大きな魚の QQ 設定パックの素材出典も確認しました。 [ペットと設定パックの再確認](../content/research/2026-12-19/existing-pet-cover-sources-december-19.json)
+
 DeepSeek Harness の入力欄で推論レベルに応じて透過立ち絵が切り替わる dsh-thinking-dial を収録。固定版の4画像の SHA-256 と、作者が記載した Maid Atelier の出典・利用条件を確認しました。元キャラクターのページから派生作品にもアクセスできます。 [4ポーズのプラグイン](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#dsh-thinking-dial-whale-poses) · [画像とクレジットの確認記録](../content/research/2026-12-17/dsh-thinking-dial-whale-poses.json) · [Maid Atelier のキャラクター](https://selinlee.github.io/ai-moe-atlas/ja/characters/deep-whale-maid/)
 
 DeskDorm の白竜、ハキミ、小克を追加。公開カバー、アバター3点と利用条件を照合し、ZipZipPipe と小克の設定画を手がけた家妻是一里のクレジットを記録しました。リリースの SHA-256 は作者のチェックサムファイルの記載と一致しました。 [DeskDorm](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#desk-dorm-ai-girls) · [カバーとクレジットの照合記録](../content/research/2026-12-17/deskdorm-ai-girls.json)
@@ -817,6 +819,10 @@ Hermes ペットと macOS スプライト版などを固定版の資料ととも
 <a id="sources"></a>
 
 ### 📚 作者の作品と出典
+
+Gemini の14形態比較に最新版の Helium を反映し、改版前の集合図2点も保存。Kimi と Mistral にはそれぞれ個別立ち絵2点と比較図を追加しました。原案は ZipZipPipe、派生イラストは甶丶です。 [Gemini 14形態](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-gemini-fourteen-forms-comparison) · [Kimi 2形態](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-kimi-two-forms-comparison) · [Mistral 2形態](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-mistral-two-forms-comparison)
+
+甶丶の12月19日版の利用条件を確認し、Kling、MAI、Nemotron など8組の原作ページから固定版にリンクしました。オリジナルと派生作品には別々の条件があり、第三者のブランド標識には別途確認が必要です。 [更新された利用条件](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-artwork-terms-december-19)
 
 「散り散り」PV 再構成プロジェクトの固定版を追加しました。レイヤー描画、字幕構成、キャラクターのクレジットと1080pのプレビュー3点を確認できます。MIT の対象は作者が許諾できる素材で、プレビューは公開元へリンクします。 [再構成プロジェクト](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#a-constant-chirichiri-pv-reconstruction) · [原投稿とファイルの照合](../content/research/2026-12-19/a-constant-chirichiri-pv-reconstruction.json)
 

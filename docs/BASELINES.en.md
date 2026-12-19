@@ -6,7 +6,9 @@
 
 Collect one existing, traceable image that can be displayed for each AI before expanding asset variants. A site default is not an official, exclusive or universally accepted design.
 
-**December 16, 2026 · 33 of 58 AI families have a representative ready for display and download. The remaining 25 are under review.** [Current coverage](https://selinlee.github.io/ai-moe-atlas/en/models/)
+**December 19, 2026 · 33 of 59 AI families have a representative ready for display and download. The other 26 have candidates.** [Current coverage](https://selinlee.github.io/ai-moe-atlas/en/models/)
+
+- Reviewed the author’s updated terms for Kling, MAI, Nemotron, MiniCPM, Mercury, Nanbeige, HappyWan and Amazon Ergo. The creator’s CC BY-NC-SA 4.0 applies within their rights. Third-party brand marks still need an individual review, and all eight families link to the original files. [Updated terms](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-artwork-terms-december-19)
 
 - Nano Banana Girl now has all 13 originals from 甶丶’s v1.24 release, including three portraits per outfit, two turnarounds, two chibis, two round avatars and a design sheet. [Character and pack](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-nano-banana/) · [License and original hashes](../content/research/2026-12-16/fuh-nano-banana-complete-original-set.json)
 
