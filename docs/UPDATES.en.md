@@ -36,6 +36,8 @@ SelinLee used AI to make turnarounds, character sheets, doodle avatars and emote
 
 ### 🎨 Character atlas
 
+Added complete original-art links for six of 甶丶’s designs: Tencent Hunyuan, Ant Ling, Unisound, Gemma, StepFun and LongCat. Each gallery links 13 originals by fantasy, technology and design notes. All 78 files were checked against a pinned revision for native dimensions and SHA-256. [Tencent Hunyuan](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-hunyuan-dual-forms/) · [Ant Ling](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-ant-ling-dual-forms/) · [Unisound](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-unisound-dual-forms/) · [Gemma](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-gemma-dual-forms/) · [StepFun](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-stepfun-dual-forms/) · [LongCat](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-longcat/)
+
 The Llama pack now includes image 15 of ZipZipPipe’s AI Girls gallery, the 3072 × 5504 JPEG used by the LangCore hoodie-pocket rig. Both originals retain the creator’s credit and noncommercial terms. All 17 originals from the first gallery are now archived with per-image verification. [Llama character page](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-llama/) · [Hoodie-pocket rig](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs&type=langcore#langcore-ai-llama-cozy) · [Original and creator statement](../content/research/2026-12-19/zipzippipe-llama-hoodie-portrait.json)
 
 The ComfyUI character page now links its LangCore demo. The studio archive is byte-identical to ZipZipPipe’s original on page five of Some Updates. On-site display and redistribution remain subject to confirmation for that artwork. [ComfyUI character page](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-comfyui/) · [ComfyUI pack](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs&type=langcore#langcore-ai-claude-work)
@@ -199,6 +201,8 @@ Compare how different authors write a character’s voice and reactions. Both ZC
 <a id="songs"></a>
 
 ### 🎵 Songs
+
+Checked 341 original song entries. Of these, 340 have a documented release or creator cover source. The Bilibili endpoint still reports Glass and Slow as unavailable, so the entry retains 鲸歌’s credit, the original upload and the last successful like observation. [Glass and Slow source review](../content/research/2026-12-19/glass-and-slow-cover-source-check.json)
 
 Added Eigenia’s original An Unfinished Life and traced the music in two fan MVs. Love Trial links 40mP’s Niconico premiere and official Bilibili MV. AI links Joker Xue’s track on 守村人 and its release artwork. [An Unfinished Life](https://selinlee.github.io/ai-moe-atlas/en/songs/#an-unfinished-life-eigenia) · [Love Trial](https://selinlee.github.io/ai-moe-atlas/en/songs/#love-trial-40mp) · [AI](https://selinlee.github.io/ai-moe-atlas/en/songs/#ai-joker-xue) · [Music and cover evidence](../content/research/2026-12-19/fan-animation-original-music-lineage.json)
 

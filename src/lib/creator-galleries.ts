@@ -13,6 +13,12 @@ import ergoFiles from '../../content/research/2026-12-15/fuh-amazon-ergo-origina
 import qoderFiles from '../../content/research/2026-12-15/fuzhu-qoder-character-design-complete-artwork.json';
 import nanoBananaFiles from '../../content/research/2026-12-16/fuh-nano-banana-complete-original-set.json';
 import klingFiles from '../../content/research/2026-12-17/fuh-kling-complete-original-set.json';
+import hunyuanFiles from '../../content/research/2026-12-19/fuh-hunyuan-dual-forms-pinned-gallery.json';
+import lingFiles from '../../content/research/2026-12-19/fuh-ant-ling-dual-forms-pinned-gallery.json';
+import unisoundFiles from '../../content/research/2026-12-19/fuh-unisound-dual-forms-pinned-gallery.json';
+import gemmaFiles from '../../content/research/2026-12-19/fuh-gemma-dual-forms-pinned-gallery.json';
+import stepfunFiles from '../../content/research/2026-12-19/fuh-stepfun-dual-forms-pinned-gallery.json';
+import longCatFiles from '../../content/research/2026-12-19/fuh-longcat-pinned-gallery.json';
 
 export const creatorGalleries = new Map([
   ['fuh-mai-dual-forms', creatorGallery('mai', maiPost, maiFiles)],
@@ -26,4 +32,10 @@ export const creatorGalleries = new Map([
   ['fuh-qoder-cloud-messenger', pinnedCreatorGallery('qoder', qoderFiles)],
   ['fuh-nano-banana', pinnedCreatorGallery('nanobanana', nanoBananaFiles)],
   ['fuh-kling', pinnedCreatorGallery('kling', klingFiles)],
+  ['fuh-hunyuan-dual-forms', pinnedCreatorGallery('hunyuan', hunyuanFiles)],
+  ['fuh-ant-ling-dual-forms', pinnedCreatorGallery('ling', lingFiles)],
+  ['fuh-unisound-dual-forms', pinnedCreatorGallery('unisound', unisoundFiles)],
+  ['fuh-gemma-dual-forms', pinnedCreatorGallery('gemma', gemmaFiles)],
+  ['fuh-stepfun-dual-forms', pinnedCreatorGallery('step', stepfunFiles)],
+  ['fuh-longcat', pinnedCreatorGallery('longcat', longCatFiles, new Map(Object.entries(longCatFiles.artworkNames)))],
 ]);

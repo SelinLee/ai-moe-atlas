@@ -36,6 +36,8 @@ SelinLee 基于社区已有角色形象，用 AI 制作三视图、参考图、�
 
 ### 🎨 角色图鉴
 
+为甶丶的腾讯混元、蚂蚁百灵、云知声、Gemma、阶跃和 LongCat 补齐作者图集入口。每个角色可按奇幻版、科技版和补充设定查看 13 张原图，共 78 张，逐件核对了固定版本、尺寸和 SHA-256。 [腾讯混元](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-hunyuan-dual-forms/) · [蚂蚁百灵](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-ant-ling-dual-forms/) · [云知声](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-unisound-dual-forms/) · [Gemma](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-gemma-dual-forms/) · [阶跃](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-stepfun-dual-forms/) · [LongCat](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-longcat/)
+
 Llama 素材包补入 ZipZipPipe《AI娘化》第 15 张插兜立绘。3072 × 5504 的原始 JPG 与 LangCore 插兜版使用的立绘一致，角色页和模型目录可查看。两张 Llama 原图均保留作者署名和非商业条件，首辑 17 张现均有逐件核对的原图存档。 [Llama 角色页](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-llama/) · [插兜版绑定](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs&type=langcore#langcore-ai-llama-cozy) · [原图与作者声明](../content/research/2026-12-19/zipzippipe-llama-hoodie-portrait.json)
 
 ComfyUI 娘角色页已关联 LangCore 试玩。原图为 ZipZipPipe《一些更新》第 5 张，与工作台存档逐字节一致。站内展示和再分发仍按作者对具体图件的使用条件核对。 [ComfyUI 娘角色页](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-comfyui/) · [ComfyUI 娘模型](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs&type=langcore#langcore-ai-claude-work)
@@ -199,6 +201,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 <a id="songs"></a>
 
 ### 🎵 歌曲
+
+复核歌曲目录的 341 条原曲记录，340 条有可核对的原发行或作者封面出处。《Glass and Slow》的 B 站接口仍返回稿件不可见，保留鲸歌署名、原投稿入口和最后一次有效点赞。 [《Glass and Slow》来源核对](../content/research/2026-12-19/glass-and-slow-cover-source-check.json)
 
 收录《未完成的生命》的作者原片，并补齐两支手书对应的原曲。《恋爱裁判》链接 40mP 的 Niconico 首发及 B 站原版 MV。《AI》链接薛之谦《守村人》的正式发行页，附唱片封面。 [未完成的生命](https://selinlee.github.io/ai-moe-atlas/zh/songs/#an-unfinished-life-eigenia) · [恋爱裁判](https://selinlee.github.io/ai-moe-atlas/zh/songs/#love-trial-40mp) · [AI](https://selinlee.github.io/ai-moe-atlas/zh/songs/#ai-joker-xue) · [原曲与封面证据](../content/research/2026-12-19/fan-animation-original-music-lineage.json)
 

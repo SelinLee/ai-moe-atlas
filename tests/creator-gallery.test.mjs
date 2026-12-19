@@ -69,3 +69,20 @@ test('Kling groups the author’s sci-fi turnaround with the technology artwork'
   assert.deepEqual(views.map(item => item.variant), ['fantasy', 'tech']);
   assert.equal(decodeURIComponent(views[1].url).split('/').at(-1), 'kling 三视图 科幻.png');
 });
+
+test('pinned galleries preserve composite and legacy filenames in the correct form', async () => {
+  const examples = [
+    ['ling', 'fuh-ant-ling-dual-forms', 'ling 三视图 拼接版 奇幻.png', 'ling 三视图 拼接版 科技.png'],
+    ['unisound', 'fuh-unisound-dual-forms', 'unisound 三视图 拼接版 奇幻.png', 'unisound 三视图 拼接版 全息.png'],
+    ['longcat', 'fuh-longcat', 'lca_三视图_含部件.png', 'lcb_三视图_含部件.png'],
+  ];
+  for (const [folder, id, fantasy, tech] of examples) {
+    const archive = await json(`research/2026-12-19/${id}-pinned-gallery.json`);
+    const { pages } = pinnedCreatorGallery(folder, archive, new Map(Object.entries(archive.artworkNames ?? {})));
+    assert.equal(pages.length, 13);
+    const views = pages.filter(item => item.kind === 'views');
+    assert.deepEqual(views.map(item => item.variant), ['fantasy', 'tech']);
+    assert.deepEqual(views.map(item => decodeURIComponent(item.url).split('/').at(-1)), [fantasy, tech]);
+    assert.equal(new Set(pages.map(item => item.url)).size, 13);
+  }
+});

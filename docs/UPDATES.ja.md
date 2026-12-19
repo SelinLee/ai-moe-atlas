@@ -36,6 +36,8 @@ SelinLee がコミュニティのキャラクターを基に、AI で三面図�
 
 ### 🎨 キャラクター図鑑
 
+甶丶の混元、蚂蚁百灵、雲知声、Gemma、StepFun、LongCat に作者の原画リンクを追加しました。各13点を幻想版・科技版・補足設定に分け、計78点の固定版、原寸、SHA-256 を確認しました。 [混元](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-hunyuan-dual-forms/) · [蚂蚁百灵](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-ant-ling-dual-forms/) · [雲知声](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-unisound-dual-forms/) · [Gemma](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-gemma-dual-forms/) · [StepFun](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-stepfun-dual-forms/) · [LongCat](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-longcat/)
+
 Llama 素材集に ZipZipPipe の「AI娘化」15枚目を追加しました。3072 × 5504 の JPEG 原本は、LangCore のポケットに手を入れた姿のリグが使う立ち絵と一致します。2枚とも作者名と非商用条件を保持し、最初の作品集17枚すべての原本を個別に照合・保存しました。 [Llama キャラクターページ](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-llama/) · [ポケットに手を入れた姿のリグ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs&type=langcore#langcore-ai-llama-cozy) · [原本と作者の声明](../content/research/2026-12-19/zipzippipe-llama-hoodie-portrait.json)
 
 ComfyUI 娘のキャラクターページから LangCore の試用ページを開けます。スタジオの保存画像は ZipZipPipe の『一些更新』5枚目と同一です。サイト掲載や再配布は作者が個別素材に示す条件を確認します。 [ComfyUI 娘のページ](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-comfyui/) · [ComfyUI 娘のモデル](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs&type=langcore#langcore-ai-claude-work)
@@ -199,6 +201,8 @@ AnimaVN の DeepSeek、Claude、Gemini、GPT、千問のキャラクターカー
 <a id="songs"></a>
 
 ### 🎵 楽曲
+
+原曲341件のうち、340件で公式リリースまたは作者のカバー出典を確認しました。「Glass and Slow」は Bilibili の照会先で引き続き閲覧不可と表示されます。鲸歌の署名、元投稿、最後に取得できた累計いいね数を保持しています。 [Glass and Slow の出典確認](../content/research/2026-12-19/glass-and-slow-cover-source-check.json)
 
 Eigenia の「未完成の命」と、手描き MV 2本の原曲を追加。「恋愛裁判」は 40mP のニコニコ初投稿と Bilibili の公式版、「AI」は薛之謙のアルバム「守村人」の配信ページとジャケットにリンクします。 [未完成の命](https://selinlee.github.io/ai-moe-atlas/ja/songs/#an-unfinished-life-eigenia) · [恋愛裁判](https://selinlee.github.io/ai-moe-atlas/ja/songs/#love-trial-40mp) · [AI](https://selinlee.github.io/ai-moe-atlas/ja/songs/#ai-joker-xue) · [原曲とカバーの照合](../content/research/2026-12-19/fan-animation-original-music-lineage.json)
 

@@ -1,0 +1,48 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "observedAt": "2026-12-19T08:58:29.866Z",
+  "songsAudited": 341,
+  "withRegisteredOriginalCover": 340,
+  "publication": "https://www.bilibili.com/video/BV1tV1MzvEuq/",
+  "uploader": "鲸歌不吃鱼",
+  "previousPublicationEvidence": {
+    "path": "content/research/2026-11-28/bv1tv1mzveuq.json",
+    "sha256": "150aecb0e5cc958fe6a8f2999e6d577c7d367b075c5a0fb874a27e3cb04ea79f"
+  },
+  "currentOriginal": {
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tV1MzvEuq",
+    "httpStatus": 200,
+    "sha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+    "code": 62002,
+    "message": "稿件不可见"
+  },
+  "publicSearches": [
+    {
+      "source": "bilibili",
+      "url": "https://search.bilibili.com/zh-Hans/all?keyword=Glass%20and%20Slow%20%E9%B2%B8%E6%AD%8C",
+      "httpStatus": 200,
+      "sha256": "08537cc7f2e2c96a8d6076d625c6985b55480304c5fe4b0785644e0da8ae1eed",
+      "checkedResultCount": 12,
+      "exactTitleResults": []
+    },
+    {
+      "source": "apple",
+      "url": "https://itunes.apple.com/search?term=Glass%20and%20Slow&entity=song&country=us&limit=20",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T09:00:37.297Z",
+      "sha256": "578f2a37ecdf876fe7aa76f71d43406971a0d5f1709deada17f4f13ee333f3a3",
+      "checkedResultCount": 20,
+      "exactTitleResults": []
+    },
+    {
+      "source": "youtube",
+      "url": "https://www.youtube.com/results?search_query=%22Glass+and+Slow%22+%22%E9%B2%B8%E6%AD%8C%22",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T09:00:50.603Z",
+      "sha256": "0e50c6d3b52e0a49e37149faee7cacab80ceb3aeaa80fded402bd140973426c5",
+      "checkedResultCount": 0,
+      "matchedTitleResults": []
+    }
+  ],
+  "outcome": "The Bilibili endpoint reports that the upload is not visible. The checked public sources did not establish a separate release by the same creator. Retain the original publication credit and last successful like observation."
+}
