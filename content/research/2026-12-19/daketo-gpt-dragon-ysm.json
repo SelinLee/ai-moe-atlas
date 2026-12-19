@@ -1,0 +1,172 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "publisher": "大颗乃two",
+  "url": "https://www.bilibili.com/video/BV12zm9zwEVZ/",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T07:33:08.228Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV12zm9zwEVZ",
+  "code": 0,
+  "sourceSha256": "1ab3353fe2b842642c24d072a76006180940a1d298d300f2a85f99e6894b8cea",
+  "descriptionSha256": "26af5310dc8b7b2b60c116ef8749c41fe40f5b241926aaa7b0b5f4f1ceec9c96",
+  "officialVideo": {
+    "bvid": "BV12zm9zwEVZ",
+    "title": "YSM模型配布：由GPT制作的GPT龙娘",
+    "publisherId": 11691052,
+    "owner": {
+      "name": "大颗乃two",
+      "mid": 11691052
+    },
+    "pubdate": 1797459966
+  },
+  "scope": "Bilibili confirms the creator upload and original cover. The linked release page identifies the YSM package, editable Blockbench project, scoped license and standing preview. The public ZIP matched the declared download hash and was inventoried without running game scripts.",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/bed305414dd09afad95b4654d4e2631d3bdd993c.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T07:33:18.525Z",
+    "sha256": "9e0f5048c349ca1149856e31fbe7f1bce1e0256c6ecc48e348c7b21b7b1756ac",
+    "bytes": 384476,
+    "width": 1920,
+    "height": 1080
+  },
+  "release": {
+    "page": {
+      "url": "https://gpt-dragon-ysm.dasdagtjb.chatgpt.site/",
+      "htmlSha256": "3a25e8058576d48e3b0d8a7b9b6cb94ec81fedeb13cb75b56fa1ce2de00330ed",
+      "observedAt": "2026-12-19T07:35:05.186Z",
+      "status": 200,
+      "title": "GPT龙娘 · YSM 模型配布"
+    },
+    "downloads": [
+      {
+        "url": "https://gpt-dragon-ysm.dasdagtjb.chatgpt.site/files/LICENSE.txt",
+        "httpStatus": 200,
+        "finalUrl": "https://gpt-dragon-ysm.dasdagtjb.chatgpt.site/files/LICENSE.txt",
+        "observedAt": "2026-12-19T07:35:36.106Z",
+        "contentType": "text/plain",
+        "sha256": "744f8b0d6d08a3980fd73e0a4dad86c95d76813aec0ee48049bc59e4b8026ec6",
+        "bytes": 1447
+      },
+      {
+        "url": "https://gpt-dragon-ysm.dasdagtjb.chatgpt.site/files/gpt_dragon.ysm",
+        "httpStatus": 200,
+        "finalUrl": "https://gpt-dragon-ysm.dasdagtjb.chatgpt.site/files/gpt_dragon.ysm",
+        "observedAt": "2026-12-19T07:35:37.068Z",
+        "contentType": "application/octet-stream",
+        "sha256": "d41c5b2fee6c793202fcfe9503e982dc72429948c5080a211f5fc41e202fd7f1",
+        "bytes": 445461
+      },
+      {
+        "url": "https://gpt-dragon-ysm.dasdagtjb.chatgpt.site/files/GPT-Dragon.bbmodel",
+        "httpStatus": 200,
+        "finalUrl": "https://gpt-dragon-ysm.dasdagtjb.chatgpt.site/files/GPT-Dragon.bbmodel",
+        "observedAt": "2026-12-19T07:35:37.061Z",
+        "contentType": "application/octet-stream",
+        "sha256": "092e9358398f3dc3174a5c7306fb0289c4bcc4aa44a41965eeb1531fb0231ff8",
+        "bytes": 374833,
+        "summary": {
+          "name": "GPT龙娘 v1.0 · 模型源文件",
+          "meta": {
+            "format_version": "5.0",
+            "model_format": "free",
+            "box_uv": false
+          },
+          "elements": 490
+        }
+      },
+      {
+        "url": "https://gpt-dragon-ysm.dasdagtjb.chatgpt.site/files/gpt_dragon.zip",
+        "httpStatus": 200,
+        "finalUrl": "https://gpt-dragon-ysm.dasdagtjb.chatgpt.site/files/gpt_dragon.zip",
+        "observedAt": "2026-12-19T07:35:37.021Z",
+        "contentType": "application/zip",
+        "sha256": "ebf8e4751bef8d4cecc229101bbb823b467a1f29d2c9a72801e1b3486eaad60a",
+        "bytes": 586500
+      }
+    ],
+    "archive": {
+      "url": "https://gpt-dragon-ysm.dasdagtjb.chatgpt.site/files/gpt_dragon.zip",
+      "entries": [
+        {
+          "path": "animations/arm.animation.json",
+          "bytes": 4984248,
+          "sha256": "150e7e28689b5916108fb64623ce9ca3a8711d7aa6fde68438587163b2c48d6d"
+        },
+        {
+          "path": "animations/extra.animation.json",
+          "bytes": 1103540,
+          "sha256": "4bc3b4adffd886c9eb02d8bf3204b2ef98d1d27abc8bba4fe0c71e37e90af283"
+        },
+        {
+          "path": "animations/fp.arm.animation.json",
+          "bytes": 249,
+          "sha256": "b5c33414dbae81448c21052a34a4b677e1a1d184fe3d666455c9192028afeb0c"
+        },
+        {
+          "path": "animations/main.animation.json",
+          "bytes": 529434,
+          "sha256": "b952a6b0a0492bb0c3884053085480ae3b9cb3c04a32441019b4d95eb4b59459"
+        },
+        {
+          "path": "functions/state@player_init.molang",
+          "bytes": 380,
+          "sha256": "c68a7553ccd8d4e39f3fd30313ecf7301f7dc3559df9b3aefbf93b52a2cd5c43"
+        },
+        {
+          "path": "functions/state@player_update.molang",
+          "bytes": 2126,
+          "sha256": "0441f17065f82a076ed41c318799772ad3d0049bba32bcc8bd91a3cbdb996432"
+        },
+        {
+          "path": "models/arm.json",
+          "bytes": 6959,
+          "sha256": "d1195fde9a89d06aae86a28ab69f3b30151ca958836375101514bafba5f72b17"
+        },
+        {
+          "path": "models/main.json",
+          "bytes": 174639,
+          "sha256": "45339dbe5f2ff9474eb10f465fa090cd700244a6841c2722f9f2d6f2028960fe"
+        },
+        {
+          "path": "textures/gpt_dragon.png",
+          "bytes": 9962,
+          "sha256": "c70751f915bd872f87e11ad22b122bf6573080cc413834b19f8cc5cf6fef3f02"
+        },
+        {
+          "path": "ysm.json",
+          "bytes": 2345,
+          "sha256": "6a43d72c5a21fcaf3243b4651614f836a42e25f574dc697d972712a3c9908650"
+        }
+      ]
+    },
+    "images": [
+      {
+        "url": "https://gpt-dragon-ysm.dasdagtjb.chatgpt.site/assets/logotype.svg",
+        "finalUrl": "https://gpt-dragon-ysm.dasdagtjb.chatgpt.site/assets/logotype.svg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T07:38:55.157Z",
+        "width": 82,
+        "height": 21,
+        "format": "svg",
+        "bytes": 1655,
+        "sha256": "da7ed4955fc9131198831c6b1beb28dc33adab15e002b68646bcc805da6d4155"
+      },
+      {
+        "url": "https://gpt-dragon-ysm.dasdagtjb.chatgpt.site/assets/idle.png",
+        "finalUrl": "https://gpt-dragon-ysm.dasdagtjb.chatgpt.site/assets/idle.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T07:38:56.686Z",
+        "width": 880,
+        "height": 960,
+        "format": "png",
+        "bytes": 138696,
+        "sha256": "e7eddf77b5a371bc429cefdc3bf92aaf7968a29b2f242d7b70a08891d73f07db"
+      }
+    ]
+  },
+  "credits": {
+    "publisher": "大颗乃two",
+    "characterDesigner": "ZipZipPipe",
+    "productionCreditFromRelease": "GPT-6.3 Astra",
+    "licenseOfOriginalModelData": "CC BY-NC-SA 4.0"
+  }
+}

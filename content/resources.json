@@ -109631,6 +109631,11 @@
           "role": "music-used",
           "title": "失心 · 已深度想你",
           "url": "https://www.bilibili.com/video/BV1JaJo6jEqH/"
+        },
+        {
+          "role": "related-whale-girl-model",
+          "title": "Hidcote · 鲸鲸 LangCore 分层角色包",
+          "url": "https://github.com/Hidcote/cute-jingjing-live2d/blob/87038f4360ef19b2a92bd136b37a6b3f7681ba48/README.md"
         }
       ],
       "usage": "source-only",
@@ -234989,6 +234994,244 @@
         "attemptedAt": "2026-12-19T07:17:04.512Z",
         "httpStatus": 200,
         "scope": "The official 40mP Bilibili upload identifies Hatsune Miku, 40mP and Tama in its credits and matches the song released on Niconico in 2014."
+      }
+    },
+    {
+      "id": "hidcote-jingjing-langcore-rig",
+      "category": "sources",
+      "title": {
+        "zh": "鲸鲸 · LangCore 48 层角色包",
+        "en": "Jingjing · 48-Layer LangCore Character Pack",
+        "ja": "鲸鲸 · LangCore 48レイヤーキャラクターパック"
+      },
+      "summary": {
+        "zh": "Hidcote 的 Q 版鲸鱼女仆，包含 864 × 1152 画布、48 张透明 PNG 与 schema 2 绑定数据。固定版本可在 LangCore Studio 中试玩，支持指针跟随。",
+        "en": "Hidcote’s chibi whale maid has an 864 × 1152 canvas, 48 transparent PNG layers and a schema 2 rig. Open the pinned pack in LangCore Studio to try its pointer tracking.",
+        "ja": "Hidcote のちびクジラメイド。864 × 1152 のキャンバス、透過 PNG 48点、schema 2 のリグを収録。固定版を LangCore Studio で開き、ポインター追従を試せます。"
+      },
+      "rights": {
+        "zh": "作者以 CC BY-NC-SA 4.0 发布分层包，须保留 Hidcote、ZipZipPipe、溟月和上善无形的署名。角色立绘为 AI 辅助生成，拆层与绑定依作者工程所示。",
+        "en": "The author lists CC BY-NC-SA 4.0 for the layered pack. Retain credits to Hidcote, ZipZipPipe, 溟月 and 上善无形. The author discloses AI-assisted artwork and documents layer separation and rigging.",
+        "ja": "作者は分割パックに CC BY-NC-SA 4.0 を指定。Hidcote、ZipZipPipe、溟月、上善无形をクレジットしてください。AI を用いた原画制作、レイヤー分け、リグの工程を明記。"
+      },
+      "publisher": "Hidcote",
+      "url": "https://github.com/Hidcote/cute-jingjing-live2d/blob/87038f4360ef19b2a92bd136b37a6b3f7681ba48/README.md",
+      "sourceTitle": "鲸鲸 · Q 版角色包",
+      "relations": [
+        {
+          "role": "project-author",
+          "title": "Hidcote",
+          "url": "https://github.com/Hidcote"
+        },
+        {
+          "role": "creator-demo",
+          "title": "Hidcote · 鲸鲸演示",
+          "url": "https://www.bilibili.com/video/BV12oUPz8Eqv/"
+        },
+        {
+          "role": "pinned-runtime-demo",
+          "title": "LangCore Studio · 鲸鲸",
+          "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Hidcote/cute-jingjing-live2d@87038f4360ef19b2a92bd136b37a6b3f7681ba48"
+        },
+        {
+          "role": "langcore-runtime",
+          "title": "LangCore Live2D Studio · Misakago",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/README.md"
+        },
+        {
+          "role": "artwork-license",
+          "title": "LICENSE.md · CC BY-NC-SA 4.0",
+          "url": "https://github.com/Hidcote/cute-jingjing-live2d/blob/87038f4360ef19b2a92bd136b37a6b3f7681ba48/LICENSE.md"
+        },
+        {
+          "role": "layered-preview",
+          "title": "鲸鲸 · 合成预览",
+          "url": "https://github.com/Hidcote/cute-jingjing-live2d/blob/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/preview.png"
+        },
+        {
+          "role": "rig-configuration",
+          "title": "LangCore · rig.json",
+          "url": "https://github.com/Hidcote/cute-jingjing-live2d/blob/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/rig.json"
+        },
+        {
+          "role": "upstream-creator",
+          "title": "上善无形 · 鲸鱼娘原作",
+          "url": "https://www.bilibili.com/opus/1231977657712771073"
+        },
+        {
+          "role": "related-character-artwork",
+          "title": "ZipZipPipe · AI娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "other-implementation",
+          "title": "欧鲸鲸 · Live2D 模型配布",
+          "url": "https://www.bilibili.com/video/BV1djx46iEuH/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-12-15",
+      "publicationDateBasis": "creator-publication-page",
+      "evidence": {
+        "path": "content/research/2026-12-19/hidcote-jingjing-langcore-rig.json",
+        "sha256": "0b6206648641123ed9553536cd310702afe4be122d102dd754cf98616c82b330",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T07:35:05.053Z",
+        "scope": "The pinned repository preserves the declared README cover, 48 alpha-bearing PNG layers and their exact size, schema 2 rig, and author license. Each layer matches the release Git blob and the rig bounds. The pinned kit loads all 48 layers in LangCore Studio and repaints in response to pointer movement."
+      }
+    },
+    {
+      "id": "misakago-langcore-live2d-studio",
+      "category": "interactive",
+      "title": {
+        "zh": "语核酱 · LangCore Live2D Studio",
+        "en": "LangCore Live2D Studio",
+        "ja": "LangCore Live2D Studio"
+      },
+      "summary": {
+        "zh": "Misakago 发布的角色工作台，可在浏览器中加载分层角色包，并提供 Windows 桌宠模式说明。已核对鲸鲸扩展包在官方工作台的加载。",
+        "en": "Misakago’s browser studio loads layered character packs and documents a Windows desktop pet mode. The pinned Jingjing extension was tested in the official studio.",
+        "ja": "Misakago のブラウザー向けキャラクタースタジオ。分割パックを読み込め、Windows のデスクトップペットモードも案内。公式スタジオで鲸鲸の固定版を照合。"
+      },
+      "rights": {
+        "zh": "代码采用 AGPL-3.0，内置美术默认采用 CC BY-NC-ND 4.0。社区角色以各自素材包的署名与条款为准。",
+        "en": "The code uses AGPL-3.0. Bundled artwork defaults to CC BY-NC-ND 4.0. Community artwork follows the credits and terms of the respective pack.",
+        "ja": "コードは AGPL-3.0。同梱画像の既定は CC BY-NC-ND 4.0 で、コミュニティ作品は各パックのクレジットと条件に従います。"
+      },
+      "publisher": "Misakago",
+      "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/README.md",
+      "sourceTitle": "LangCore Live2D Studio",
+      "relations": [
+        {
+          "role": "online-demo",
+          "title": "LangCore Studio",
+          "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/"
+        },
+        {
+          "role": "creator-character-pack",
+          "title": "Hidcote · 鲸鲸项目",
+          "url": "https://github.com/Hidcote/cute-jingjing-live2d/blob/87038f4360ef19b2a92bd136b37a6b3f7681ba48/README.md"
+        },
+        {
+          "role": "pinned-runtime-demo",
+          "title": "LangCore Studio · 鲸鲸",
+          "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Hidcote/cute-jingjing-live2d@87038f4360ef19b2a92bd136b37a6b3f7681ba48"
+        },
+        {
+          "role": "code-license",
+          "title": "AGPL-3.0",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/LICENSE"
+        },
+        {
+          "role": "artwork-terms",
+          "title": "Artwork & Credits · ASSETS_LICENSE.md",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/docs/ASSETS_LICENSE.md"
+        },
+        {
+          "role": "character-credits",
+          "title": "角色署名与逐包许可",
+          "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/CREDITS.md"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-12-09",
+      "publicationDateBasis": "github-repository-created",
+      "evidence": {
+        "path": "content/research/2026-12-19/misakago-langcore-live2d-studio.json",
+        "sha256": "f6c5016e16cf7947450747b741078a9dbe648d4a4c2f4a54e1088029014237fe",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T07:41:38.434Z",
+        "scope": "Verified the maintainer’s pinned project, README-declared desktop preview, code license, asset terms and per-character credits. The official browser studio loaded the separately published Jingjing kit at its pinned revision."
+      }
+    },
+    {
+      "id": "daketo-gpt-dragon-ysm",
+      "category": "sources",
+      "title": {
+        "zh": "GPT 龙娘 · YSM 模型 v1.0",
+        "en": "GPT Dragon Girl · YSM Model v1.0",
+        "ja": "GPT 竜娘 · YSM モデル v1.0"
+      },
+      "summary": {
+        "zh": "大颗乃two 发布的 Minecraft Java 版 YSM 模型。发布页提供可导入的 YSM 文件、Blockbench 工程、公开 ZIP 和待机预览。ZIP 含模型、贴图与 4 份动画文件。",
+        "en": "A YSM model for Minecraft Java Edition released by 大颗乃two. The release provides an importable YSM file, a Blockbench project, a public ZIP and an idle preview. The ZIP contains model data, a texture and four animation files.",
+        "ja": "大颗乃two が公開した Minecraft Java Edition 向け YSM モデル。導入用 YSM、Blockbench プロジェクト、公開 ZIP と待機プレビューを掲載。ZIP にモデル、テクスチャ、アニメーション4点を収録。"
+      },
+      "rights": {
+        "zh": "原设署名 ZipZipPipe，发布页的模型制作署名为 GPT-6.3 Astra。许可文件将模型、骨骼、贴图与原创动画数据列入 CC BY-NC-SA 4.0，第三方内容按各自条款使用。",
+        "en": "The release credits ZipZipPipe for the character design and GPT-6.3 Astra for model production. Its license assigns CC BY-NC-SA 4.0 to original model, rig, texture and animation data. Third-party content follows its own terms.",
+        "ja": "原案は ZipZipPipe。公開ページではモデル制作を GPT-6.3 Astra と記載。オリジナルのモデル、骨格、テクスチャ、アニメーションの条件は CC BY-NC-SA 4.0 で、第三者の素材には各条件が適用。"
+      },
+      "publisher": "大颗乃two",
+      "url": "https://www.bilibili.com/video/BV12zm9zwEVZ/",
+      "sourceTitle": "YSM模型配布：由GPT制作的GPT龙娘",
+      "relations": [
+        {
+          "role": "creator-model-release",
+          "title": "GPT 龙娘 · 配布页",
+          "url": "https://gpt-dragon-ysm.dasdagtjb.chatgpt.site/"
+        },
+        {
+          "role": "distributor-profile",
+          "title": "大颗乃two",
+          "url": "https://space.bilibili.com/11691052"
+        },
+        {
+          "role": "original-character-design",
+          "title": "ZipZipPipe · AI娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "project-model",
+          "title": "gpt_dragon.ysm",
+          "url": "https://gpt-dragon-ysm.dasdagtjb.chatgpt.site/files/gpt_dragon.ysm"
+        },
+        {
+          "role": "editable-blockbench-project",
+          "title": "GPT-Dragon.bbmodel",
+          "url": "https://gpt-dragon-ysm.dasdagtjb.chatgpt.site/files/GPT-Dragon.bbmodel"
+        },
+        {
+          "role": "artwork-license",
+          "title": "许可与署名 · LICENSE.txt",
+          "url": "https://gpt-dragon-ysm.dasdagtjb.chatgpt.site/files/LICENSE.txt"
+        },
+        {
+          "role": "creator-still-preview",
+          "title": "GPT 龙娘 · 待机预览",
+          "url": "https://gpt-dragon-ysm.dasdagtjb.chatgpt.site/assets/idle.png"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-12-17",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-19/daketo-gpt-dragon-ysm.json",
+        "sha256": "97a7952d6726721550bab16dfd7b19373ac9034380b64cc25451479930830ca4",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T07:33:08.228Z",
+        "scope": "Bilibili confirms the creator upload and original cover. The linked release page identifies the YSM package, editable Blockbench project, scoped license and standing preview. The public ZIP matched the declared download hash and was inventoried without running game scripts."
       }
     }
   ],

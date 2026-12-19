@@ -348,6 +348,8 @@ GPT 白竜娘と Claude のチャットスタンプを追加。 [GPT 白竜娘](
 
 ### 🧩 可動モデルとリギング
 
+Hidcote の鲸鲸分割パックと、大颗乃two が公開した GPT 竜娘 YSM v1.0 を追加。鲸鲸の透過レイヤー48点を固定版と照合し、LangCore Studio でポインター追従を確認しました。GPT 竜娘には YSM、Blockbench プロジェクト、公開 ZIP、ライセンスへのリンクがあります。LangCore と YSM でモデルを絞り込めます。 [鲸鲸の分割パック](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#hidcote-jingjing-langcore-rig) · [GPT 竜娘 YSM](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#daketo-gpt-dragon-ysm)
+
 クジラメイドの Blender v1.0 は55万面の完全版と10万面の軽量版の両方で、ファイル全体の SHA-256 が公式配布の値と一致しました。作者の配布ファイル2点と CC BY-NC-SA 4.0 の条件に直接リンクしています。 [クジラメイドの Blender モデル](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#kaya-thyia-deepseek-maid-blender-model) · [原ファイルの照合記録](../content/research/2026-12-17/kaya-thyia-blender-release-originals.json)
 
 木子悪魔の「蓝色小肥鱼」と「小小鲸鱼娘」は、各配布ページに相互リンクを追加しました。VRM Pet 3D の同梱モデルは VRM 1.0 で、ヒューマノイドボーンは53項目。圧縮・展開後の SHA-256、同梱許可の記載、MuJoCo 版のクレジットを記録しています。 [蓝色小肥鱼](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#blue-fat-fish-vrm) · [VRM の照合記録](../content/research/2026-12-17/muzi-emo-vrm-plugin-source-chain.json)
@@ -615,6 +617,8 @@ Claude の短編やインタラクティブ動画、カバーを含む27件を�
 <a id="desktop-pets"></a>
 
 ### 🐾 ペット・インタラクティブ作品
+
+Misakago の LangCore Studio とデスクトップペットの案内を追加。固定版のスクリーンショット、鲸鲸の試用ページ、パック別のクレジットを掲載しました。コードは AGPL-3.0、同梱画像は素材ごとの条件に従います。 [LangCore Studio](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#misakago-langcore-live2d-studio) · [鲸鲸を試す](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#hidcote-jingjing-langcore-rig)
 
 Codex Pet、DSH Plugin Pet、DeskPet のリポジトリを再確認。DeskPet は固定版の Ibera サンプルにリンクし、単体で公開された画像は確認中です。ほかの2件はプロジェクト文書を掲載。大きな魚の QQ 設定パックの素材出典も確認しました。 [ペットと設定パックの再確認](../content/research/2026-12-19/existing-pet-cover-sources-december-19.json)
 

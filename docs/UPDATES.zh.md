@@ -348,6 +348,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 
 ### 🧩 可动模型与绑定
 
+收录 Hidcote 的鲸鲸分层角色包和大颗乃two 发布的 GPT 龙娘 YSM v1.0。鲸鲸的 48 张透明图层逐件匹配固定版本，并在 LangCore Studio 中确认指针跟随。GPT 龙娘附 YSM、Blockbench 工程、公开 ZIP 和许可文件。模型目录可按 LangCore 或 YSM 过滤。 [鲸鲸分层包](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#hidcote-jingjing-langcore-rig) · [GPT 龙娘 YSM](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#daketo-gpt-dragon-ysm)
+
 鲸鱼女仆 Blender v1.0 的 55 万面完整版和 10 万面轻量版已逐份核对全文件 SHA-256，与发布页一致。目录可直达两份作者原件与 CC BY-NC-SA 4.0 条款。 [鲸鱼女仆 Blender](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#kaya-thyia-deepseek-maid-blender-model) · [原件核验](../content/research/2026-12-17/kaya-thyia-blender-release-originals.json)
 
 木子恶魔的《蓝色小肥鱼》和《小小鲸鱼娘》已补上各自配布入口的关联。核对 VRM Pet 3D 随包模型为 VRM 1.0，共 53 个人形骨骼槽位，记录压缩包与解压后文件的 SHA-256、插件分发授权说明和 MuJoCo 改编署名。 [蓝色小肥鱼](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#blue-fat-fish-vrm) · [VRM 核验](../content/research/2026-12-17/muzi-emo-vrm-plugin-source-chain.json)
@@ -615,6 +617,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 <a id="desktop-pets"></a>
 
 ### 🐾 桌宠与交互项目
+
+收录 Misakago 的 LangCore Studio 工作台和桌宠模式说明，附固定版截图、鲸鲸试玩入口及逐包署名。代码采用 AGPL-3.0，内置美术的使用条件按素材条款查看。 [LangCore Studio](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#misakago-langcore-live2d-studio) · [鲸鲸试玩](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#hidcote-jingjing-langcore-rig)
 
 复查 Codex Pet、DSH Plugin Pet 和 DeskPet 的作者仓库。DeskPet 可从条目打开固定版 Ibera 示例包，独立发布的图仍待核。前两项保留公开项目文档入口。也复查了大肥鱼 QQ 配置包的素材出处。 [桌宠与配置包复核](../content/research/2026-12-19/existing-pet-cover-sources-december-19.json)
 

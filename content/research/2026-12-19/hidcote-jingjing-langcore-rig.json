@@ -1,0 +1,900 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "publisher": "Hidcote",
+  "url": "https://github.com/Hidcote/cute-jingjing-live2d/blob/87038f4360ef19b2a92bd136b37a6b3f7681ba48/README.md",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T07:35:05.053Z",
+  "scope": "The pinned repository preserves the declared README cover, 48 alpha-bearing PNG layers and their exact size, schema 2 rig, and author license. Each layer matches the release Git blob and the rig bounds. The pinned kit loads all 48 layers in LangCore Studio and repaints in response to pointer movement.",
+  "pinnedDocument": {
+    "path": "README.md",
+    "url": "https://github.com/Hidcote/cute-jingjing-live2d/blob/87038f4360ef19b2a92bd136b37a6b3f7681ba48/README.md",
+    "rawUrl": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/README.md",
+    "commit": "87038f4360ef19b2a92bd136b37a6b3f7681ba48",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-19T07:35:05.053Z",
+    "bytes": 11200,
+    "gitBlobSha": "906400a3688a6750d3f260e7f924cd35555e0c8f",
+    "sourceSha256": "636601b4263da500cd38153e9d57e4e705ecadb1d66c429450e3743b09f40169"
+  },
+  "release": "v1.0.0",
+  "releaseRevision": "87038f4360ef19b2a92bd136b37a6b3f7681ba48",
+  "gitTree": "https://api.github.com/repos/Hidcote/cute-jingjing-live2d/git/trees/87038f4360ef19b2a92bd136b37a6b3f7681ba48?recursive=1",
+  "treeSha256": "f45cb2f0c98e61bed3c31dbbfc6906dabc381d0dd9e91464655f8a646c539981",
+  "releaseTreeSha256": "f45cb2f0c98e61bed3c31dbbfc6906dabc381d0dd9e91464655f8a646c539981",
+  "canvas": {
+    "width": 864,
+    "height": 1152
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/README.md",
+      "publication": "https://github.com/Hidcote/cute-jingjing-live2d/blob/87038f4360ef19b2a92bd136b37a6b3f7681ba48/README.md",
+      "httpStatus": 200,
+      "sha256": "636601b4263da500cd38153e9d57e4e705ecadb1d66c429450e3743b09f40169",
+      "bytes": 11200,
+      "gitBlobSha": "906400a3688a6750d3f260e7f924cd35555e0c8f",
+      "observedAt": "2026-12-19T07:35:05.053Z"
+    },
+    {
+      "path": "LICENSE.md",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/LICENSE.md",
+      "publication": "https://github.com/Hidcote/cute-jingjing-live2d/blob/87038f4360ef19b2a92bd136b37a6b3f7681ba48/LICENSE.md",
+      "httpStatus": 200,
+      "sha256": "6892d8b3c31bd8fe85c602fc6d766467729f3f3131797236e2e9412d4d464b71",
+      "bytes": 935,
+      "gitBlobSha": "0c4ed665a7a1dc81a4739cc3d982ac766e7c38fc",
+      "observedAt": "2026-12-19T07:35:05.058Z"
+    },
+    {
+      "path": "langcore.json",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/langcore.json",
+      "publication": "https://github.com/Hidcote/cute-jingjing-live2d/blob/87038f4360ef19b2a92bd136b37a6b3f7681ba48/langcore.json",
+      "httpStatus": 200,
+      "sha256": "daa2a2dc25874cae194b53c4636491a52a1c424f2e3b9224ccf54bd6c52954bf",
+      "bytes": 610,
+      "gitBlobSha": "e8c53b1c87c003a72e3c3f43656e8d99780bee56",
+      "observedAt": "2026-12-19T07:35:05.058Z"
+    },
+    {
+      "path": "cover.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/cover.png",
+      "publication": "https://github.com/Hidcote/cute-jingjing-live2d/blob/87038f4360ef19b2a92bd136b37a6b3f7681ba48/cover.png",
+      "httpStatus": 200,
+      "sha256": "f0e809624cc28b87f53f99dbd7cda9c705579bbcf702f7f02aece5ab6274f086",
+      "bytes": 464043,
+      "gitBlobSha": "3bda4968c0eaf6564e4bfcd7a5af1d609e48d48a",
+      "observedAt": "2026-12-19T07:35:05.948Z",
+      "width": 864,
+      "height": 1152,
+      "format": "png"
+    },
+    {
+      "path": "characters/jingjing/pack.json",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/pack.json",
+      "publication": "https://github.com/Hidcote/cute-jingjing-live2d/blob/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/pack.json",
+      "httpStatus": 200,
+      "sha256": "29b4b35cce293fa9ff1ffc7074b36c4219a09c5dbd3eea48987a9a42e8401233",
+      "bytes": 2079,
+      "gitBlobSha": "324a877173952f493b276bb4f092962f72d89ddf",
+      "observedAt": "2026-12-19T07:35:05.039Z"
+    },
+    {
+      "path": "characters/jingjing/rig.json",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/rig.json",
+      "publication": "https://github.com/Hidcote/cute-jingjing-live2d/blob/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/rig.json",
+      "httpStatus": 200,
+      "sha256": "0626c0eb85a634623ac0724372e60d5785c4c447921c5460932cc952f79bd366",
+      "bytes": 22515,
+      "gitBlobSha": "d8a529879d419d791bd9adc1c7e3e623c7ce490e",
+      "observedAt": "2026-12-19T07:35:05.040Z"
+    },
+    {
+      "path": "characters/jingjing/preview.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/preview.png",
+      "publication": "https://github.com/Hidcote/cute-jingjing-live2d/blob/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/preview.png",
+      "httpStatus": 200,
+      "sha256": "e60fefbb63a36fe8507d4f4e9128d21ddcdd30b59e74623e105e38d49f9b9e89",
+      "bytes": 465050,
+      "gitBlobSha": "459b2c4e01149ec3c42b21931afb62abe088b4e2",
+      "observedAt": "2026-12-19T07:35:05.922Z",
+      "width": 864,
+      "height": 1152,
+      "format": "png"
+    },
+    {
+      "path": "characters/jingjing/avatar.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/avatar.png",
+      "publication": "https://github.com/Hidcote/cute-jingjing-live2d/blob/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/avatar.png",
+      "httpStatus": 200,
+      "sha256": "3b4b4ea90a16ca685982272d4eed4b4b4683fc13bca3071199563145dcd530c9",
+      "bytes": 135116,
+      "gitBlobSha": "34bec78b5cc86d487f42f6ed8b3ab23e87a1b9dc",
+      "observedAt": "2026-12-19T07:35:05.610Z",
+      "width": 390,
+      "height": 410,
+      "format": "png"
+    }
+  ],
+  "layers": [
+    {
+      "path": "characters/jingjing/parts/ahoge.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/ahoge.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:38:59.472Z",
+      "width": 153,
+      "height": 104,
+      "bytes": 9073,
+      "sourceSha256": "5c005da99fa8993a54d753a32a8942436a2d2b25f810c8590c65dc23d8327c05",
+      "gitBlobSha": "5d2fa6591f614b634063409218f9d9c3725aa002"
+    },
+    {
+      "path": "characters/jingjing/parts/whale_tail.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/whale_tail.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:38:59.441Z",
+      "width": 218,
+      "height": 265,
+      "bytes": 14534,
+      "sourceSha256": "da52e5d80f1eb8d17ea5634cb47629f97b30ef4a5ea2fdd8fec1b8dc1173612d",
+      "gitBlobSha": "cca457630cc98b387895ac11008f8e726d8d1949"
+    },
+    {
+      "path": "characters/jingjing/parts/back_hair.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/back_hair.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:00.189Z",
+      "width": 581,
+      "height": 621,
+      "bytes": 317376,
+      "sourceSha256": "df9b94dec7f8661f7c48eaf50892ab7dc0af25733c7f53b32e37c13b4ec8701f",
+      "gitBlobSha": "4a681e419dced10b42604c4ad802d6450c147db4"
+    },
+    {
+      "path": "characters/jingjing/parts/neck_shadow.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/neck_shadow.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:38:59.378Z",
+      "width": 43,
+      "height": 36,
+      "bytes": 2074,
+      "sourceSha256": "21f2d3965952d25abd88038ab687ecadfee9df933b9de653a6337ba0093e90fb",
+      "gitBlobSha": "34e12f85ca90b5fdf711ab099cd58e90b355d0f1"
+    },
+    {
+      "path": "characters/jingjing/parts/leg_R.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/leg_R.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:38:59.497Z",
+      "width": 82,
+      "height": 230,
+      "bytes": 17498,
+      "sourceSha256": "edee99de084658d5b5cf29cb4a3d4b3d582af24679fb98b2817777a97b8a1d79",
+      "gitBlobSha": "1feece8b689834847db76337b4efcdcb3e9c3175"
+    },
+    {
+      "path": "characters/jingjing/parts/leg_L.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/leg_L.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:38:59.508Z",
+      "width": 83,
+      "height": 230,
+      "bytes": 17938,
+      "sourceSha256": "578a515fd66f4687a960da62ac1179e4b8bb51dd6d8d9da51156775d5cd7a901",
+      "gitBlobSha": "816d2e239a7278341d308297e7e6fd3dbd7ba7ff"
+    },
+    {
+      "path": "characters/jingjing/parts/skirt_pleated.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/skirt_pleated.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:00.061Z",
+      "width": 540,
+      "height": 414,
+      "bytes": 217068,
+      "sourceSha256": "25f17f0172588bd2aed061713d58eb65201604a5935ef0569e0917e83440c2bf",
+      "gitBlobSha": "0a1e409c20243bd2ff49e705eb8ef5bf45fcbd2e"
+    },
+    {
+      "path": "characters/jingjing/parts/hip_pouch_ribbon_L.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/hip_pouch_ribbon_L.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:38:59.453Z",
+      "width": 71,
+      "height": 85,
+      "bytes": 7015,
+      "sourceSha256": "5b25cfc2f7f32310d9b23e2ba037baf79e4646b9f3712fa7d76af266c8caf605",
+      "gitBlobSha": "e0b7ba9ac3ad4ae04d217b550926286bdfaadb11"
+    },
+    {
+      "path": "characters/jingjing/parts/strap_R.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/strap_R.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:00.636Z",
+      "width": 59,
+      "height": 116,
+      "bytes": 8500,
+      "sourceSha256": "3a5e722df6e469189f492237154c45320786b2efa46b1a8c5aacbfc8e5120c1d",
+      "gitBlobSha": "ce2ff451ee94dadeeaed8982296c0173d73e1296"
+    },
+    {
+      "path": "characters/jingjing/parts/strap_L.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/strap_L.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:00.612Z",
+      "width": 53,
+      "height": 130,
+      "bytes": 7871,
+      "sourceSha256": "00d51e14b7c83c6b21bc5346d655f2b113d88bb2c571a8c81f6e840437986571",
+      "gitBlobSha": "b60d22f5706d4233aa8994b1d58a4854bc9dde37"
+    },
+    {
+      "path": "characters/jingjing/parts/face_base.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/face_base.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:01.339Z",
+      "width": 240,
+      "height": 278,
+      "bytes": 43660,
+      "sourceSha256": "cc2a2863883df1284aaa7f4cc177ab2304ba57e802f1fa6e5f1082cd6ef2f79f",
+      "gitBlobSha": "b3ab16cd8a93aca60f7139048cd588e1ea9d7aa7"
+    },
+    {
+      "path": "characters/jingjing/parts/nose.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/nose.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:00.596Z",
+      "width": 23,
+      "height": 25,
+      "bytes": 476,
+      "sourceSha256": "56823c0f64d931de54c7e2923141b9d7cea6ad41b6c7854d98794415c948693b",
+      "gitBlobSha": "eb93d9f27b28bab9c0f8c505be43c1731c6377a6"
+    },
+    {
+      "path": "characters/jingjing/parts/eye_R_sclera.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/eye_R_sclera.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:00.640Z",
+      "width": 70,
+      "height": 62,
+      "bytes": 4523,
+      "sourceSha256": "b9bb4539287f23c3de2c1379e5c312fe9573a07e4e39eb8e6549573a5e412e62",
+      "gitBlobSha": "42e16e48076cc66c10fe1a3fefd9fdd513fbf4ad"
+    },
+    {
+      "path": "characters/jingjing/parts/eye_R_iris.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/eye_R_iris.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:00.612Z",
+      "width": 57,
+      "height": 65,
+      "bytes": 4789,
+      "sourceSha256": "d80a6163dcb6dabe67f55de0dbbaf661fdb410eeed42f83e38bae9ff56b6db62",
+      "gitBlobSha": "b4ddf123d7878226f55c9cb89413404d6ab92030"
+    },
+    {
+      "path": "characters/jingjing/parts/eye_R_highlight_sub.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/eye_R_highlight_sub.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:00.603Z",
+      "width": 21,
+      "height": 23,
+      "bytes": 371,
+      "sourceSha256": "633aa7f41a851eef7eff87523d7db2535cd4f9859760833c4dcf2dcbd77a4d27",
+      "gitBlobSha": "efc61bfd133ac69c2785e0d5e8d7eef5e2e50bdb"
+    },
+    {
+      "path": "characters/jingjing/parts/eye_R_highlight_main.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/eye_R_highlight_main.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:00.626Z",
+      "width": 22,
+      "height": 23,
+      "bytes": 370,
+      "sourceSha256": "cbf74080da4321bbaebfa0cb599aa3fc1fd076d8c5c4205b2f69f0b691cc6399",
+      "gitBlobSha": "689cf9537b5c7ba7195f6fc7e3c005ada519cebf"
+    },
+    {
+      "path": "characters/jingjing/parts/eye_R_starry.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/eye_R_starry.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:01.768Z",
+      "width": 47,
+      "height": 55,
+      "bytes": 3179,
+      "sourceSha256": "ee48ba9e50bd36c87bd84952557764307f8fc76be5250e39af35bbdb489b3812",
+      "gitBlobSha": "a07ad834ac5f60556af24d6238d35ef0c7d27bce"
+    },
+    {
+      "path": "characters/jingjing/parts/eye_R_lashes_lower.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/eye_R_lashes_lower.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:01.776Z",
+      "width": 79,
+      "height": 74,
+      "bytes": 3150,
+      "sourceSha256": "a4f04a41b163f0cadd643be30612112f9a5bf36155e798fb6161320f527b8834",
+      "gitBlobSha": "fd3626b01f498b9fa48d15151a32ba26a6b1fd00"
+    },
+    {
+      "path": "characters/jingjing/parts/eye_R_closed.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/eye_R_closed.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:01.769Z",
+      "width": 83,
+      "height": 43,
+      "bytes": 3113,
+      "sourceSha256": "581cd58cea4334c5f6fdf8b56fd0160b7ea0bac9d3fb2847430ec3b5f9312de4",
+      "gitBlobSha": "180bbad01da06cdc38534dc50a28bf5812a5beef"
+    },
+    {
+      "path": "characters/jingjing/parts/eye_L_sclera.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/eye_L_sclera.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:01.769Z",
+      "width": 71,
+      "height": 62,
+      "bytes": 4825,
+      "sourceSha256": "5bb474acf88fedd83cfd4b23dbeb38141bdc69824a3a59b4cf6ae05f2bef6c1c",
+      "gitBlobSha": "934731b3fadda3b75c2b5c6f4ec86c7e69c7356d"
+    },
+    {
+      "path": "characters/jingjing/parts/eye_L_iris.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/eye_L_iris.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:01.811Z",
+      "width": 57,
+      "height": 64,
+      "bytes": 4597,
+      "sourceSha256": "660fed552dda9fbccfa94b65eddeba77d4a289f608dc66c38b265a235ae9f016",
+      "gitBlobSha": "322f264308b9a1c9dfb9eb19e3ef352cea6c2284"
+    },
+    {
+      "path": "characters/jingjing/parts/eye_L_highlight_sub.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/eye_L_highlight_sub.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:01.769Z",
+      "width": 23,
+      "height": 23,
+      "bytes": 417,
+      "sourceSha256": "6cb30a9714af6964202942835bbc59324bc2d85b230e0cdf7a1744e0df784510",
+      "gitBlobSha": "d59ecbc5a62e71b8b964a64db165f9bf48e67403"
+    },
+    {
+      "path": "characters/jingjing/parts/eye_L_highlight_main.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/eye_L_highlight_main.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:01.767Z",
+      "width": 22,
+      "height": 23,
+      "bytes": 366,
+      "sourceSha256": "5addf25ef7d1460d6744f035c9baa75936dda2c2c746bcda6e5691fa1fafed3e",
+      "gitBlobSha": "a46665593d3ae275bdc5dc92493edbeb2ffbd45e"
+    },
+    {
+      "path": "characters/jingjing/parts/eye_L_starry.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/eye_L_starry.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:01.779Z",
+      "width": 47,
+      "height": 53,
+      "bytes": 3565,
+      "sourceSha256": "d3dc7054ddb43692a582402875d129d970c694200b7749e24949eb18c85a74f9",
+      "gitBlobSha": "121a470b7c09e15d255f48d323fba9281e32b01a"
+    },
+    {
+      "path": "characters/jingjing/parts/eye_L_lashes_lower.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/eye_L_lashes_lower.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:02.218Z",
+      "width": 37,
+      "height": 21,
+      "bytes": 444,
+      "sourceSha256": "f757837e6a8a3f4aabb87529607b00aa2c0cbea849bdbe7a874079a21bf8db2d",
+      "gitBlobSha": "b1032d09d9a2e80bfaffeedcec3b7b3ad57cc622"
+    },
+    {
+      "path": "characters/jingjing/parts/eye_L_lashes_upper.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/eye_L_lashes_upper.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:02.243Z",
+      "width": 81,
+      "height": 61,
+      "bytes": 3783,
+      "sourceSha256": "6b59b5c1483bf94b7ca8d2247e5416beb64ba152242b01d3191d0f46e9913dc8",
+      "gitBlobSha": "ad6003fe8c1cad4fa7c47977841375ed20b64220"
+    },
+    {
+      "path": "characters/jingjing/parts/eye_L_closed.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/eye_L_closed.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:02.239Z",
+      "width": 83,
+      "height": 43,
+      "bytes": 3530,
+      "sourceSha256": "6f319f3b74606f46fa1873320fc62a236607523f1c430b3595d2e52f0a1e3e16",
+      "gitBlobSha": "22d8209f268021de3a15516e89edd7a17fb5a30d"
+    },
+    {
+      "path": "characters/jingjing/parts/brow_R.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/brow_R.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:02.218Z",
+      "width": 68,
+      "height": 29,
+      "bytes": 1169,
+      "sourceSha256": "138ca211abf02ff40b3a2d80297260b9372d542c6960293973cf713c9171def3",
+      "gitBlobSha": "2e3e7f520517b308d9a71351149d3e77dd93ab72"
+    },
+    {
+      "path": "characters/jingjing/parts/brow_L.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/brow_L.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:02.286Z",
+      "width": 74,
+      "height": 29,
+      "bytes": 1287,
+      "sourceSha256": "186cd4b8f45452d85ecaf4f3018bb3f6b5794ab6eb18c8856ee93dd192f0e4d6",
+      "gitBlobSha": "94c98b9aadd2d99b429cdea064576bba105185c9"
+    },
+    {
+      "path": "characters/jingjing/parts/mouth_cavity.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/mouth_cavity.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:02.228Z",
+      "width": 47,
+      "height": 40,
+      "bytes": 2268,
+      "sourceSha256": "b558c28898796b3f06fdb968a8a292ebbe7a1ccce4ec90afa171091d18af30bc",
+      "gitBlobSha": "4f0d79706185c91663ce039cf297503ff90ecd3e"
+    },
+    {
+      "path": "characters/jingjing/parts/mouth_tongue.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/mouth_tongue.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:02.227Z",
+      "width": 49,
+      "height": 42,
+      "bytes": 2165,
+      "sourceSha256": "c416dfbbf9aea7ed9072ebc968c966c16f1b813ba01ca67f47bf00545f1f75eb",
+      "gitBlobSha": "0ec21fc972e1fc872a5f229eb26778daf0c4cb12"
+    },
+    {
+      "path": "characters/jingjing/parts/mouth_teeth.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/mouth_teeth.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:02.215Z",
+      "width": 56,
+      "height": 30,
+      "bytes": 1825,
+      "sourceSha256": "dec047e59b9d055cb8448037b8d71abcd8c5118e0901a2c9ad123d01a4adf762",
+      "gitBlobSha": "4f4dfc3d422965c9297c6473b1985b15c2ccef2b"
+    },
+    {
+      "path": "characters/jingjing/parts/mouth_lip_open.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/mouth_lip_open.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:02.792Z",
+      "width": 53,
+      "height": 50,
+      "bytes": 2193,
+      "sourceSha256": "ddc83e04b716412cc3b679323c06fc1e44f81f08aa1e0e1b5b4aab7b71a85b30",
+      "gitBlobSha": "d3dd70eddd1eddf3e743ba152a4cdcdc989fdef1"
+    },
+    {
+      "path": "characters/jingjing/parts/mouth_pout.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/mouth_pout.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:02.792Z",
+      "width": 39,
+      "height": 29,
+      "bytes": 846,
+      "sourceSha256": "eab33d74285e291ce6226ad74ff8a9724e7f11bda3697d3becae98ee100f297b",
+      "gitBlobSha": "911cd87e59cede320eff4883952412651ba69140"
+    },
+    {
+      "path": "characters/jingjing/parts/mouth_closed.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/mouth_closed.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:02.790Z",
+      "width": 50,
+      "height": 20,
+      "bytes": 677,
+      "sourceSha256": "cbda742263cb68973aa38c4e6637505c0b80fcb5ed880fc3925aa3a01c440f87",
+      "gitBlobSha": "6429457200a92800d04ea82336fb7c0e11804454"
+    },
+    {
+      "path": "characters/jingjing/parts/head_fin_R.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/head_fin_R.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:02.792Z",
+      "width": 110,
+      "height": 94,
+      "bytes": 7969,
+      "sourceSha256": "da31265d96f26058c9eca79366061cc9f8ac31737c8776f8741eacb57cbf1166",
+      "gitBlobSha": "7e7e05cc289800150202bd311022c08e716eabfa"
+    },
+    {
+      "path": "characters/jingjing/parts/head_fin_L.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/head_fin_L.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:02.791Z",
+      "width": 120,
+      "height": 100,
+      "bytes": 9493,
+      "sourceSha256": "8ae12732f17ff350255758d6766b5422ffdd11a710f5ab24f3b2029c9a78d725",
+      "gitBlobSha": "dc61e1305ed7acddf497f0f1686c02afbcc0032f"
+    },
+    {
+      "path": "characters/jingjing/parts/maid_headdress.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/maid_headdress.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:02.911Z",
+      "width": 325,
+      "height": 244,
+      "bytes": 38632,
+      "sourceSha256": "fc62927c8982494ba74ee34281bcb73decc8011a9d99838b562dc4a9e48d0462",
+      "gitBlobSha": "66b556fc4fb9bef08171177dc3e0e00a7b90abc1"
+    },
+    {
+      "path": "characters/jingjing/parts/bow_head_L.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/bow_head_L.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:02.792Z",
+      "width": 74,
+      "height": 77,
+      "bytes": 7191,
+      "sourceSha256": "d8816880fb526ae83151968c771c39e03547c990a323b217fdba0e8e9fe30a34",
+      "gitBlobSha": "38496cd4297c2f69cdbd9999dd3fa0474401463e"
+    },
+    {
+      "path": "characters/jingjing/parts/eye_R_lashes_upper.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/eye_R_lashes_upper.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:02.792Z",
+      "width": 80,
+      "height": 64,
+      "bytes": 3563,
+      "sourceSha256": "0f87622c82dca0a639b2ef6147a0d4f69f9ae5bfbf353635c28fed964a3767e9",
+      "gitBlobSha": "3f39abd1e3300fc5f69d60f836e4e9d34c77cbad"
+    },
+    {
+      "path": "characters/jingjing/parts/arm_R.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/arm_R.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:03.388Z",
+      "width": 160,
+      "height": 304,
+      "bytes": 31743,
+      "sourceSha256": "ef30a9fa61658ae7b1cb8620885f726623dc7c612e7ac2dd9fa82c3b63e0b9f1",
+      "gitBlobSha": "cf4d8c2b6efaa78c8c499710d24c0d0bf0f86521"
+    },
+    {
+      "path": "characters/jingjing/parts/arm_L.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/arm_L.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:03.469Z",
+      "width": 156,
+      "height": 306,
+      "bytes": 31569,
+      "sourceSha256": "b4e0076d40968e890fbf4549888a3e1e75a5340e5509f626a5bd4adbe5c461d1",
+      "gitBlobSha": "3411dbad56ede4d5000557a0e755799d13bdc07b"
+    },
+    {
+      "path": "characters/jingjing/parts/body_inner.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/body_inner.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:03.498Z",
+      "width": 152,
+      "height": 147,
+      "bytes": 38244,
+      "sourceSha256": "633d4b76ffbb4c5c534fdd8d677c95af060d6fbcba2e7e349e617512d7e886d9",
+      "gitBlobSha": "5989aecba88a7b724874c9cdf5cdb68e2cf71dd6"
+    },
+    {
+      "path": "characters/jingjing/parts/apron_main.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/apron_main.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:03.713Z",
+      "width": 862,
+      "height": 1149,
+      "bytes": 89952,
+      "sourceSha256": "a4f04f24a4c70535481534da00451b110d40d58a155351b824cb1446166c5b47",
+      "gitBlobSha": "5ce20a3227f2a84cc15747019f643a3f1d699ecb"
+    },
+    {
+      "path": "characters/jingjing/parts/bodice_chest.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/bodice_chest.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:03.339Z",
+      "width": 139,
+      "height": 180,
+      "bytes": 20827,
+      "sourceSha256": "866095ef6e675a1b3ee463e4de4af91c87decdd51fc43124307256f11a44a090",
+      "gitBlobSha": "34033c35e68356ea5786550d8fc41b08059f69ba"
+    },
+    {
+      "path": "characters/jingjing/parts/hair_side_R.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/hair_side_R.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:03.322Z",
+      "width": 148,
+      "height": 378,
+      "bytes": 13609,
+      "sourceSha256": "488162fa39f10448f7766d32a7374960763a224ebcc33e546ba29d6a64a20431",
+      "gitBlobSha": "c5f4e6df9cc202a23e3324c8b64abdda9e226b31"
+    },
+    {
+      "path": "characters/jingjing/parts/hair_side_L.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/hair_side_L.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:03.369Z",
+      "width": 283,
+      "height": 558,
+      "bytes": 25089,
+      "sourceSha256": "280bce2d4e3c0d3eba7462c8267c5908555ebc98c0843ac0319d72a6a828287f",
+      "gitBlobSha": "8b81c17abfb7003d5bc7cbf94e2725e4958181e9"
+    },
+    {
+      "path": "characters/jingjing/parts/hair_bangs.png",
+      "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/characters/jingjing/parts/hair_bangs.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T07:39:03.678Z",
+      "width": 319,
+      "height": 259,
+      "bytes": 77964,
+      "sourceSha256": "a2f87ec588d5126bff581be1cde3a5ac7265e8b505fad99d9b356bdf19db23e3",
+      "gitBlobSha": "ad54f255478c306c4bac50d606cb78dbffd43e42"
+    }
+  ],
+  "upstreamCredits": [
+    "ZipZipPipe",
+    "溟月",
+    "上善无形"
+  ],
+  "author": "Hidcote",
+  "artworkDeclaration": "CC BY-NC-SA 4.0 applies to the published character pack subject to attribution and upstream conditions.",
+  "studio": {
+    "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Hidcote/cute-jingjing-live2d@87038f4360ef19b2a92bd136b37a6b3f7681ba48",
+    "finalUrl": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Hidcote/cute-jingjing-live2d@87038f4360ef19b2a92bd136b37a6b3f7681ba48",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T07:40:43.213Z",
+    "title": "LangCore Live2D Studio · 鲸鲸",
+    "canvases": [
+      {
+        "width": 320,
+        "height": 200,
+        "rect": {
+          "x": 26,
+          "y": 453.5,
+          "width": 236,
+          "height": 146.75
+        },
+        "id": "",
+        "area": 34633
+      },
+      {
+        "width": 1440,
+        "height": 1000,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 1000
+        },
+        "id": "",
+        "area": 1440000
+      }
+    ],
+    "canvas": {
+      "width": 1440,
+      "height": 1000,
+      "frames": [
+        "566d9cee0e5e2d2f9332b5e00762c96b3b494b37718064a97eb1b96b9c0fef6c",
+        "fa673427456479292be24d00639af9089038bb89f37d5fafbd1769c3fbaca1c0"
+      ],
+      "repainted": true
+    },
+    "layerRequests": [
+      {
+        "name": "ahoge.png",
+        "status": 200
+      },
+      {
+        "name": "apron_main.png",
+        "status": 200
+      },
+      {
+        "name": "arm_L.png",
+        "status": 200
+      },
+      {
+        "name": "arm_R.png",
+        "status": 200
+      },
+      {
+        "name": "back_hair.png",
+        "status": 200
+      },
+      {
+        "name": "bodice_chest.png",
+        "status": 200
+      },
+      {
+        "name": "body_inner.png",
+        "status": 200
+      },
+      {
+        "name": "bow_head_L.png",
+        "status": 200
+      },
+      {
+        "name": "brow_L.png",
+        "status": 200
+      },
+      {
+        "name": "brow_R.png",
+        "status": 200
+      },
+      {
+        "name": "eye_L_closed.png",
+        "status": 200
+      },
+      {
+        "name": "eye_L_highlight_main.png",
+        "status": 200
+      },
+      {
+        "name": "eye_L_highlight_sub.png",
+        "status": 200
+      },
+      {
+        "name": "eye_L_iris.png",
+        "status": 200
+      },
+      {
+        "name": "eye_L_lashes_lower.png",
+        "status": 200
+      },
+      {
+        "name": "eye_L_lashes_upper.png",
+        "status": 200
+      },
+      {
+        "name": "eye_L_sclera.png",
+        "status": 200
+      },
+      {
+        "name": "eye_L_starry.png",
+        "status": 200
+      },
+      {
+        "name": "eye_R_closed.png",
+        "status": 200
+      },
+      {
+        "name": "eye_R_highlight_main.png",
+        "status": 200
+      },
+      {
+        "name": "eye_R_highlight_sub.png",
+        "status": 200
+      },
+      {
+        "name": "eye_R_iris.png",
+        "status": 200
+      },
+      {
+        "name": "eye_R_lashes_lower.png",
+        "status": 200
+      },
+      {
+        "name": "eye_R_lashes_upper.png",
+        "status": 200
+      },
+      {
+        "name": "eye_R_sclera.png",
+        "status": 200
+      },
+      {
+        "name": "eye_R_starry.png",
+        "status": 200
+      },
+      {
+        "name": "face_base.png",
+        "status": 200
+      },
+      {
+        "name": "hair_bangs.png",
+        "status": 200
+      },
+      {
+        "name": "hair_side_L.png",
+        "status": 200
+      },
+      {
+        "name": "hair_side_R.png",
+        "status": 200
+      },
+      {
+        "name": "head_fin_L.png",
+        "status": 200
+      },
+      {
+        "name": "head_fin_R.png",
+        "status": 200
+      },
+      {
+        "name": "hip_pouch_ribbon_L.png",
+        "status": 200
+      },
+      {
+        "name": "leg_L.png",
+        "status": 200
+      },
+      {
+        "name": "leg_R.png",
+        "status": 200
+      },
+      {
+        "name": "maid_headdress.png",
+        "status": 200
+      },
+      {
+        "name": "mouth_cavity.png",
+        "status": 200
+      },
+      {
+        "name": "mouth_closed.png",
+        "status": 200
+      },
+      {
+        "name": "mouth_lip_open.png",
+        "status": 200
+      },
+      {
+        "name": "mouth_pout.png",
+        "status": 200
+      },
+      {
+        "name": "mouth_teeth.png",
+        "status": 200
+      },
+      {
+        "name": "mouth_tongue.png",
+        "status": 200
+      },
+      {
+        "name": "neck_shadow.png",
+        "status": 200
+      },
+      {
+        "name": "nose.png",
+        "status": 200
+      },
+      {
+        "name": "skirt_pleated.png",
+        "status": 200
+      },
+      {
+        "name": "strap_L.png",
+        "status": 200
+      },
+      {
+        "name": "strap_R.png",
+        "status": 200
+      },
+      {
+        "name": "whale_tail.png",
+        "status": 200
+      }
+    ]
+  },
+  "relatedAuthorDemo": {
+    "url": "https://www.bilibili.com/video/BV12oUPz8Eqv/",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV12oUPz8Eqv",
+    "observedAt": "2026-12-19T07:33:08.215Z",
+    "sourceSha256": "2b906300119e2df715e99bebab8916e9cd1934ec18b7127e89b43c564cee47a9",
+    "publisherId": 159791,
+    "descriptionSha256": "a194abaacd4358d3d3716d2214f5ebce8fc8129f6df5d4077c3792100390535f"
+  }
+}

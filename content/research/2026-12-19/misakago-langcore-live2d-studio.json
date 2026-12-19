@@ -1,0 +1,105 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "publisher": "Misakago",
+  "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/README.md",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T07:41:38.434Z",
+  "scope": "Verified the maintainer’s pinned project, README-declared desktop preview, code license, asset terms and per-character credits. The official browser studio loaded the separately published Jingjing kit at its pinned revision.",
+  "pinnedDocument": {
+    "path": "README.md",
+    "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/README.md",
+    "rawUrl": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/README.md",
+    "commit": "4277af990ea4eb9384a86b8e243709d49cc2f598",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-19T07:41:38.434Z",
+    "bytes": 33634,
+    "gitBlobSha": "ae0bc10bb335df464cd72fc34d66fa55e45a6e0e",
+    "sourceSha256": "ec69555eeebbb833ed488b5e63e3610bccafb454ecba982e94b0928e802179db"
+  },
+  "gitTree": "https://api.github.com/repos/Misakago/langcore-live2d-studio/git/trees/4277af990ea4eb9384a86b8e243709d49cc2f598?recursive=1",
+  "treeSha256": "103c191f7c1ec2fa50fb083eb289122c7786899efae52bbc7c680130e5373e26",
+  "files": [
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/README.md",
+      "publication": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/README.md",
+      "commit": "4277af990ea4eb9384a86b8e243709d49cc2f598",
+      "observedAt": "2026-12-19T07:41:38.434Z",
+      "httpStatus": 200,
+      "gitBlobSha": "ae0bc10bb335df464cd72fc34d66fa55e45a6e0e",
+      "bytes": 33634,
+      "sha256": "ec69555eeebbb833ed488b5e63e3610bccafb454ecba982e94b0928e802179db"
+    },
+    {
+      "path": "README.en.md",
+      "url": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/README.en.md",
+      "publication": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/README.en.md",
+      "commit": "4277af990ea4eb9384a86b8e243709d49cc2f598",
+      "observedAt": "2026-12-19T07:41:38.424Z",
+      "httpStatus": 200,
+      "gitBlobSha": "62778e24e72fb04ee6870d00a824d78cf1c0a344",
+      "bytes": 31229,
+      "sha256": "3627cc3f8618d2fc1d96ea0e572166ff0505fbd78349ed97df9f3465aa9deeca"
+    },
+    {
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/LICENSE",
+      "publication": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/LICENSE",
+      "commit": "4277af990ea4eb9384a86b8e243709d49cc2f598",
+      "observedAt": "2026-12-19T07:41:38.443Z",
+      "httpStatus": 200,
+      "gitBlobSha": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
+      "bytes": 34523,
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+    },
+    {
+      "path": "package.json",
+      "url": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/package.json",
+      "publication": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/package.json",
+      "commit": "4277af990ea4eb9384a86b8e243709d49cc2f598",
+      "observedAt": "2026-12-19T07:41:38.408Z",
+      "httpStatus": 200,
+      "gitBlobSha": "bc3487f9caad474e189e5bc23a826d91d7e086cf",
+      "bytes": 1573,
+      "sha256": "c3789c402e4a304a90760817692ad06c0b172fd0abc54c8b2cb34dbfb0c04321"
+    },
+    {
+      "path": "docs/ASSETS_LICENSE.md",
+      "url": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/docs/ASSETS_LICENSE.md",
+      "publication": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/docs/ASSETS_LICENSE.md",
+      "commit": "4277af990ea4eb9384a86b8e243709d49cc2f598",
+      "observedAt": "2026-12-19T07:41:38.505Z",
+      "httpStatus": 200,
+      "gitBlobSha": "da324e867043da2ce874af2bda9a0e0eb97919ca",
+      "bytes": 8213,
+      "sha256": "5f03548342caaa0d99dffe6096812ae9501f5262d888298ebc5d5497d769798f"
+    },
+    {
+      "path": "public/characters/CREDITS.md",
+      "url": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/CREDITS.md",
+      "publication": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/CREDITS.md",
+      "commit": "4277af990ea4eb9384a86b8e243709d49cc2f598",
+      "observedAt": "2026-12-19T07:41:38.504Z",
+      "httpStatus": 200,
+      "gitBlobSha": "176f26cb34fadd498cd8e509dccf572e405afa57",
+      "bytes": 9529,
+      "sha256": "6c65a6663fdfda6f67e3e1ccc79167d04d76518df3a4dd320bad0ea1b5a8ec26"
+    }
+  ],
+  "originalProject": {
+    "createdAt": "2026-12-09T12:17:22Z",
+    "home": "https://langcore-live2d-studio.togetherconsider.workers.dev/"
+  },
+  "runtimeCheck": {
+    "url": "https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=Hidcote/cute-jingjing-live2d@87038f4360ef19b2a92bd136b37a6b3f7681ba48",
+    "observedAt": "2026-12-19T07:40:43.213Z",
+    "displayTitle": "LangCore Live2D Studio · 鲸鲸",
+    "assetRequests": 48,
+    "repainted": true
+  },
+  "licenseScopes": {
+    "code": "AGPL-3.0-only",
+    "bundledArt": "CC BY-NC-ND 4.0 unless a pack has its own terms",
+    "characterCredits": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/public/characters/CREDITS.md"
+  }
+}

@@ -54873,6 +54873,25 @@
       "bytes": 68225,
       "width": 864,
       "height": 486
+    },
+    {
+      "publication": "https://www.bilibili.com/video/BV12zm9zwEVZ/",
+      "bvid": "BV12zm9zwEVZ",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV12zm9zwEVZ",
+      "observedAt": "2026-12-19T07:33:08.228Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "YSM模型配布：由GPT制作的GPT龙娘",
+      "publisher": "大颗乃two",
+      "publisherId": 11691052,
+      "pubdate": 1797459966,
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/bed305414dd09afad95b4654d4e2631d3bdd993c.jpg",
+      "imageObservedAt": "2026-12-19T07:33:18.525Z",
+      "imageHttpStatus": 200,
+      "sha256": "9e0f5048c349ca1149856e31fbe7f1bce1e0256c6ecc48e348c7b21b7b1756ac",
+      "bytes": 384476,
+      "width": 1920,
+      "height": 1080
     }
   ],
   "pending": [
@@ -62691,6 +62710,48 @@
         "path": "content/research/2026-12-19/a-constant-chirichiri-pv-reconstruction-cover.json",
         "kind": "browser-metadata-extract",
         "sha256": "c7a714f64b666a8093057b40130c3fcf1d742c733307c3b03c8f8a0caa97dc99"
+      }
+    },
+    {
+      "publication": "https://github.com/Hidcote/cute-jingjing-live2d/blob/87038f4360ef19b2a92bd136b37a6b3f7681ba48/README.md",
+      "kind": "project-preview",
+      "commit": "87038f4360ef19b2a92bd136b37a6b3f7681ba48",
+      "publisher": "Hidcote",
+      "assetPath": "cover.png",
+      "imageUrl": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/cover.png",
+      "imageGitBlob": "3bda4968c0eaf6564e4bfcd7a5af1d609e48d48a",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-19T07:35:05.948Z",
+      "sha256": "f0e809624cc28b87f53f99dbd7cda9c705579bbcf702f7f02aece5ab6274f086",
+      "bytes": 464043,
+      "width": 864,
+      "height": 1152,
+      "imageDeclaration": "![cover](cover.png)",
+      "previewEvidence": {
+        "path": "content/research/2026-12-19/hidcote-jingjing-langcore-rig-cover.json",
+        "sha256": "d103c97f94354810b3ac793bda6d3bddc3975945a443be0f0fb836c7ce1ba6d4",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "publication": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/README.md",
+      "kind": "project-preview",
+      "commit": "4277af990ea4eb9384a86b8e243709d49cc2f598",
+      "publisher": "Misakago",
+      "assetPath": "docs/previews/studio-desktop.webp",
+      "imageUrl": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/docs/previews/studio-desktop.webp",
+      "imageGitBlob": "0cee3545f0bd3b0ddfeed43277e451b0bf5e8d5b",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-19T07:41:41.407Z",
+      "sha256": "3b85cb2c0cdc74f7d6240a38cde87631a20ea9d760fad0c4205ead2225d86bbe",
+      "bytes": 1245954,
+      "width": 800,
+      "height": 500,
+      "imageDeclaration": "<a href=\"https://langcore-live2d-studio.togetherconsider.workers.dev/?char=langcore&amp;mode=demo\"><img src=\"./docs/previews/studio-desktop.webp\" alt=\"桌面端工作台 · 语核酱 · 角色选择、表情切换与线框预览\" width=\"76.04%\" /></a>",
+      "previewEvidence": {
+        "path": "content/research/2026-12-19/misakago-langcore-live2d-studio-cover.json",
+        "sha256": "c61216f2d417c82a73044160793ac851292bb342444a8294c654d45ad4719c65",
+        "kind": "browser-metadata-extract"
       }
     }
   ],

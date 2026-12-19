@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "publication": "https://github.com/Hidcote/cute-jingjing-live2d/blob/87038f4360ef19b2a92bd136b37a6b3f7681ba48/README.md",
+  "earlierEvidence": {
+    "path": "content/research/2026-12-19/hidcote-jingjing-langcore-rig.json",
+    "sha256": "0b6206648641123ed9553536cd310702afe4be122d102dd754cf98616c82b330",
+    "kind": "browser-metadata-extract"
+  },
+  "document": {
+    "path": "README.md",
+    "url": "https://github.com/Hidcote/cute-jingjing-live2d/blob/87038f4360ef19b2a92bd136b37a6b3f7681ba48/README.md",
+    "rawUrl": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/README.md",
+    "commit": "87038f4360ef19b2a92bd136b37a6b3f7681ba48",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-19T07:35:05.053Z",
+    "bytes": 11200,
+    "gitBlobSha": "906400a3688a6750d3f260e7f924cd35555e0c8f",
+    "sourceSha256": "636601b4263da500cd38153e9d57e4e705ecadb1d66c429450e3743b09f40169",
+    "sha256": "636601b4263da500cd38153e9d57e4e705ecadb1d66c429450e3743b09f40169"
+  },
+  "image": {
+    "path": "cover.png",
+    "url": "https://raw.githubusercontent.com/Hidcote/cute-jingjing-live2d/87038f4360ef19b2a92bd136b37a6b3f7681ba48/cover.png",
+    "publication": "https://github.com/Hidcote/cute-jingjing-live2d/blob/87038f4360ef19b2a92bd136b37a6b3f7681ba48/cover.png",
+    "httpStatus": 200,
+    "sha256": "f0e809624cc28b87f53f99dbd7cda9c705579bbcf702f7f02aece5ab6274f086",
+    "bytes": 464043,
+    "gitBlobSha": "3bda4968c0eaf6564e4bfcd7a5af1d609e48d48a",
+    "observedAt": "2026-12-19T07:35:05.948Z",
+    "width": 864,
+    "height": 1152,
+    "format": "png",
+    "gitBlob": "3bda4968c0eaf6564e4bfcd7a5af1d609e48d48a"
+  },
+  "declaration": {
+    "line": 5,
+    "text": "![cover](cover.png)"
+  }
+}

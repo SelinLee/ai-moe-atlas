@@ -1,0 +1,40 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "publication": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/README.md",
+  "earlierEvidence": {
+    "path": "content/research/2026-12-19/misakago-langcore-live2d-studio.json",
+    "sha256": "f6c5016e16cf7947450747b741078a9dbe648d4a4c2f4a54e1088029014237fe",
+    "kind": "browser-metadata-extract"
+  },
+  "document": {
+    "path": "README.md",
+    "url": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/README.md",
+    "rawUrl": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/README.md",
+    "commit": "4277af990ea4eb9384a86b8e243709d49cc2f598",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-19T07:41:38.434Z",
+    "bytes": 33634,
+    "gitBlobSha": "ae0bc10bb335df464cd72fc34d66fa55e45a6e0e",
+    "sourceSha256": "ec69555eeebbb833ed488b5e63e3610bccafb454ecba982e94b0928e802179db",
+    "sha256": "ec69555eeebbb833ed488b5e63e3610bccafb454ecba982e94b0928e802179db"
+  },
+  "image": {
+    "path": "docs/previews/studio-desktop.webp",
+    "url": "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/4277af990ea4eb9384a86b8e243709d49cc2f598/docs/previews/studio-desktop.webp",
+    "publication": "https://github.com/Misakago/langcore-live2d-studio/blob/4277af990ea4eb9384a86b8e243709d49cc2f598/docs/previews/studio-desktop.webp",
+    "commit": "4277af990ea4eb9384a86b8e243709d49cc2f598",
+    "observedAt": "2026-12-19T07:41:41.407Z",
+    "httpStatus": 200,
+    "gitBlobSha": "0cee3545f0bd3b0ddfeed43277e451b0bf5e8d5b",
+    "bytes": 1245954,
+    "sha256": "3b85cb2c0cdc74f7d6240a38cde87631a20ea9d760fad0c4205ead2225d86bbe",
+    "width": 800,
+    "height": 500,
+    "format": "webp",
+    "gitBlob": "0cee3545f0bd3b0ddfeed43277e451b0bf5e8d5b"
+  },
+  "declaration": {
+    "text": "<a href=\"https://langcore-live2d-studio.togetherconsider.workers.dev/?char=langcore&amp;mode=demo\"><img src=\"./docs/previews/studio-desktop.webp\" alt=\"桌面端工作台 · 语核酱 · 角色选择、表情切换与线框预览\" width=\"76.04%\" /></a>",
+    "line": 31
+  }
+}

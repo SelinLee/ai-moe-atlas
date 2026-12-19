@@ -348,6 +348,8 @@ Find chat stickers, paired reactions and expression variants by character or moo
 
 ### 🧩 Rigged models
 
+Added Hidcote’s Jingjing layered character pack and the GPT Dragon Girl YSM v1.0 release by 大颗乃two. All 48 Jingjing layers match the pinned release, and pointer tracking was verified in LangCore Studio. The Dragon Girl entry links the YSM file, editable Blockbench project, public ZIP and license. Filter the model catalog by LangCore or YSM. [Jingjing pack](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#hidcote-jingjing-langcore-rig) · [GPT Dragon Girl YSM](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#daketo-gpt-dragon-ysm)
+
 The full 550K-face and lightweight 100K-face Whale Maid Blender v1.0 files both match their published SHA-256 checksums. The directory links directly to the two creator files and the CC BY-NC-SA 4.0 terms. [Whale Maid Blender](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#kaya-thyia-deepseek-maid-blender-model) · [Original file verification](../content/research/2026-12-17/kaya-thyia-blender-release-originals.json)
 
 The two Muzi Emo VRM releases now cross-link by publication. The asset bundled with VRM Pet 3D was verified as VRM 1.0 with 53 mapped humanoid bones. The record includes hashes for the compressed and decoded files, the reported bundling permission and the MuJoCo adaptation credit. [Blue Little Fat Fish](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#blue-fat-fish-vrm) · [VRM verification](../content/research/2026-12-17/muzi-emo-vrm-plugin-source-chain.json)
@@ -615,6 +617,8 @@ Two serials expanded · [冬冰 · AI Relay Station Apartment (23 episodes)](htt
 <a id="desktop-pets"></a>
 
 ### 🐾 Pets & interactive projects
+
+Added Misakago’s LangCore Studio and its desktop pet documentation, with the pinned screenshot, a live Jingjing preview and per-pack credits. Its code uses AGPL-3.0, while bundled artwork follows the asset terms. [LangCore Studio](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#misakago-langcore-live2d-studio) · [Try Jingjing](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#hidcote-jingjing-langcore-rig)
 
 Rechecked the Codex Pet, DSH Plugin Pet and DeskPet repositories. DeskPet links the pinned Ibera bundle and is still awaiting an independently published image. The other two link project documentation. The review also covers the source of assets for the Fat Fish QQ config pack. [Pet and config pack review](../content/research/2026-12-19/existing-pet-cover-sources-december-19.json)
 
