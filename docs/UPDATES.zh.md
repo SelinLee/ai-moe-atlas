@@ -16,7 +16,7 @@
 
 **[🧩 可动模型与绑定](#rigs)** · [欧鲸鲸 · Live2D 配布原帖](https://www.bilibili.com/video/BV1djx46iEuH/) · [水原镜 · 蓝色大肥鱼 MMD 模型配布](https://www.aplaybox.com/details/model/j9z4quaACJV1) · [木子恶魔 · 蓝色小肥鱼 VRM 原发布](https://www.aplaybox.com/details/model/ayXkRzVflmnd)
 
-**[📖 漫画与连载](#comics)** · [AI GIRLS · 初见 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ ·《吉田的万圣节》](https://note.com/chatgpt_ysd/n/n43469edeace1) · [カワムラ · Gemini 的自主决定权](https://note.com/chatgpt_ysd/n/na1af2456310d)
+**[📖 漫画与连载](#comics)** · [AI GIRLS · 初见 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ ·《吉田的万圣节》](https://note.com/chatgpt_ysd/n/n43469edeace1) · [りんくす · 月咏学园四天王第 1 辑](https://note.com/links_lt/n/nb3798ef72232)
 
 **[🎬 动画与视频二创](#animations)** · [如果聊天窗口就是她的整个世界](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大肥鱼的合租日常 · 第二季 1–6 集合集](https://www.bilibili.com/video/BV14F1uzPEPH/) · [第十一夜 · 不情愿的龙](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
@@ -35,6 +35,8 @@ SelinLee 基于社区已有角色形象，用 AI 制作三视图、参考图、�
 <a id="characters"></a>
 
 ### 🎨 角色图鉴
+
+复核 GitHub 2023 年设计大会文章中 Mona 与 Copilot 同框的两张 2500 × 2500 插画，角色页直达文章对应章节。另对照 ZipZipPipe 两本 Pixiv 原集，《AI娘化》载有署名、非商用条件，ComfyUI、OpenCode 和 Kiro 的《一些更新》提供作者原图出处。 [Copilot 历史插画](https://selinlee.github.io/ai-moe-atlas/zh/characters/github-copilot-retired-mascot/) · [Pixiv 条件核对](../content/research/2026-12-19/zipzippipe-pixiv-gallery-permission-scope.json)
 
 收录甶丶的 ACE Music 娘，含奇幻指挥与科技音乐制作人两套造型。六张立绘、两张三视图、补充设定、Q 版与头像共 13 张，均核对作者固定版及 SHA-256。作者声明美术采用 CC BY-NC-SA 4.0，图库从原作者链接打开。服装上的 ac/e 产品徽章另有权利条件。 [ACE Music 娘](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-ace-music/) · [作者图集出处](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-ace-music-character-design)
 
@@ -314,6 +316,8 @@ Apple Music 曲目现在可从歌曲条目打开对应单曲或专辑的发行�
 
 ### 🗨️ 表情包与反应图
 
+从《月咏学园》的原帖追到人外四天王 LINE 贴纸第 2、3 弹。各核对 24 张商店预览和公开封面，第 2 弹收录 Axis、Anima 与 Namazu，第 3 弹收录 Pentacle 与 Janus。 [第 2 弹](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#links-lt-line-volume-two) · [第 3 弹](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#links-lt-line-volume-three)
+
 收录りんくす在 LINE STORE 发布的 6 套贴纸。首弹和日常问候各 40 张，圣诞、游戏、Nexus 与 Axis 各 24 张，共核对了 176 张预览的条目编号。六套均有商店原封面链接，Nexus 贴纸与《月咏学园》登场四格互链。 [首弹贴纸](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#links-lt-line-volume-one) · [日常问候](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#links-lt-line-daily-greetings) · [Nexus 贴纸](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#links-lt-line-nexus-adventures) · [登场四格](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#links-lt-tsukuyomi-nexus-debut)
 
 补入 AnimaVN 的五套固定版表情：DeepSeek 与 Claude 各 10 张，Gemini、GPT、千问各 15 张。逐件核对 65 个 WebP 的 SHA-256，并保留各套署名与使用条件的入口。 [五套表情](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#animavn-five-character-expressions) · [文件核验](../content/research/2026-12-17/animavn-five-character-expressions.json)
@@ -401,6 +405,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 <a id="comics"></a>
 
 ### 📖 漫画与连载
+
+核对りんくす在 note 发布的《月咏学园四天王》作者合集。按原合集顺序接入 14 篇原帖和封面，其中 11 篇进入漫画目录，另外 3 篇是对话番外、动画提案制作和服装设定。连载第 5 辑和私生活篇已接回 Namazu 角色页。 [从第 1 辑开始](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#links-lt-tsukuyomi-01) · [作者合集核验](../content/research/2026-12-19/links-lt-tsukuyomi-magazine-index.json)
 
 《AI GIRLS》日常篇第 18 话已与是一只啾咪酱呀的动画改编互链。改编投稿署名萤火之森QWQ，并说明本次非商业改编已征得原作者同意。 [第 18 话原作](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#ai-girls-upload-18-original) · [动画改编](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1diuazmenk)
 
@@ -635,6 +641,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 <a id="desktop-pets"></a>
 
 ### 🐾 桌宠与交互项目
+
+收录 JMCAI Comfypet v1.3.1，链接 ComfyUI 桌宠的发布者固定说明和 Windows、macOS 原始发行页。条目记录表情与颜色如何反馈实例状态。公开分发页可访问，说明中的主仓库复核时返回 404。 [Comfypet 桌宠](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#allen-jmc-comfypet)
 
 可查看 DSH Plugin Pet 固定版源码里的 14 款内置 SVG，默认形象为蓝色 Blob。Codex Pet 补上托盘图标的出处，图标取自所选宠物的静帧。DeskPet 补上项目对代码和图件的使用条件说明，Ibera 仍提供固定版示例包入口。 [DSH Plugin Pet](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#c-ling-dsh-plugin-pet) · [Codex Pet](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#polaris-codex-pet) · [DeskPet](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#ikentrock-deskpet-cross-platform) · [逐件核验](../content/research/2026-12-19/desktop-pet-inline-artwork-and-rights.json)
 

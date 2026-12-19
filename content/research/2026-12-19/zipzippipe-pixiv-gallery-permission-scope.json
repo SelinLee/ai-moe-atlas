@@ -1,0 +1,52 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "artist": "ZipZipPipe",
+  "publisherId": "18604994",
+  "galleries": [
+    {
+      "url": "https://www.pixiv.net/artworks/148186519",
+      "title": "AI娘化",
+      "scope": "The caption permits reuse with attribution for noncommercial use. The caption separately identifies terms for the DeepSeek derivative.",
+      "observation": {
+        "key": "first",
+        "url": "https://www.pixiv.net/ajax/illust/148186519?lang=zh",
+        "finalUrl": "https://www.pixiv.net/ajax/illust/148186519?lang=zh",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T09:29:30.212Z",
+        "mime": "application/json; charset=utf-8",
+        "sha256": "d460825bb67eeea2b9ba8f87278b878f7b4c07c8f3d4c20b1e67f8682ec37884",
+        "bytes": 28105
+      }
+    },
+    {
+      "url": "https://www.pixiv.net/artworks/150718881",
+      "title": "一些更新",
+      "scope": "The caption identifies the images as AI-generated. The caption does not state display, redistribution or adaptation terms.",
+      "observation": {
+        "key": "second",
+        "url": "https://www.pixiv.net/ajax/illust/150718881?lang=zh",
+        "finalUrl": "https://www.pixiv.net/ajax/illust/150718881?lang=zh",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T09:29:30.212Z",
+        "mime": "application/json; charset=utf-8",
+        "sha256": "b87909e0a10263d2f2e796fbb01cf76487f4e2719f11ca8ea3dccb63fcd064b8",
+        "bytes": 29106
+      },
+      "relevantPages": [
+        {
+          "position": 2,
+          "character": "OpenCode"
+        },
+        {
+          "position": 5,
+          "character": "ComfyUI"
+        },
+        {
+          "position": 7,
+          "character": "Kiro"
+        }
+      ]
+    }
+  ],
+  "review": "The reuse statement in AI娘化 applies to that publication. The second publication remains source-only pending separate artwork terms."
+}

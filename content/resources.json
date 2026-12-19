@@ -29,9 +29,9 @@
       "usage": "source-only",
       "downloadable": false,
       "rights": {
-        "zh": "保留作者原帖。逐页角色归属、展示及再分发条件待核。",
-        "en": "Links to the creator’s original post. Per-page character identifications, display terms and redistribution terms remain open.",
-        "ja": "作者の原投稿を掲載。ページごとのキャラクター、表示・再配布条件は確認待ち。"
+        "zh": "作者标注本图集为 AI 生成作品，原帖未列展示或再分发条件。图鉴提供逐页出处。",
+        "en": "The creator identifies the images in this gallery as AI-generated. Display and redistribution terms remain unconfirmed. The atlas links the original publication.",
+        "ja": "作者は本作品集を AI 生成と記載。掲載・再配布の条件は確認待ちで、図鑑は作者の公開先へ案内。"
       },
       "relations": [
         {
@@ -86172,9 +86172,9 @@
       "publisher": "GitHub",
       "url": "https://brand.github.com/brand-identity/copilot",
       "summary": {
-        "zh": "GitHub 品牌指南记录的旧版 Copilot 吉祥物。官方说明头像于 2026 年初退役。",
-        "en": "The former Copilot mascot documented by GitHub’s official Brand Toolkit. The head was retired in early 2026.",
-        "ja": "GitHub 公式ブランドガイドに掲載された旧版 Copilot マスコット。頭部デザインは2026年初めに廃止。"
+        "zh": "GitHub 品牌指南记录的旧版 Copilot 吉祥物。官方说明头像于 2026 年初退役。 2023 年设计大会回顾中的两张插画展示了 Copilot 与 Mona 的合作。",
+        "en": "The former Copilot mascot documented by GitHub’s official Brand Toolkit. The head was retired in early 2026. Two illustrations in the 2023 Design Conference recap show Copilot collaborating with Mona.",
+        "ja": "GitHub 公式ブランドガイドに掲載された旧版 Copilot マスコット。頭部デザインは2026年初めに廃止。 2023年のデザインカンファレンス記事の挿絵2点に、Mona と協力する Copilot が登場。"
       },
       "rights": {
         "zh": "GitHub 现行指南明确要求停止使用旧吉祥物图像。图鉴提供品牌指南链接。",
@@ -86195,7 +86195,7 @@
         {
           "role": "historical-character-publication",
           "title": "GitHub Blog · 2023 Design Conference",
-          "url": "https://blog.github.com/engineering/user-experience/exploring-developer-happiness-inclusion-and-productivity-at-githubs-design-conference/"
+          "url": "https://blog.github.com/engineering/user-experience/exploring-developer-happiness-inclusion-and-productivity-at-githubs-design-conference/#designing-for-joyful-developer-experiences"
         }
       ],
       "usage": "source-only",
@@ -86204,16 +86204,16 @@
       "publicationDate": null,
       "publicationDateBasis": "unknown",
       "evidence": {
-        "path": "content/research/2026-12-16/github-copilot-retired-mascot-publication-history.json",
+        "path": "content/research/2026-12-19/github-copilot-retired-mascot-historical-artwork.json",
         "kind": "browser-metadata-extract",
-        "sha256": "7625b269c2973f3dca19a4534ac9baf6dbaf64ce13a778c2c247fb944157dc29"
+        "sha256": "296de1a3cf5628620fd7287044084353d95f09bd5c72a39cd542fb876a141687"
       },
       "verification": {
         "result": "metadata-verified",
         "method": "isolated-headless-google-chrome",
         "httpStatus": 200,
-        "attemptedAt": "2026-12-16T04:03:09.886Z",
-        "scope": "Review records the official design conference article and the current retirement notice as source links."
+        "attemptedAt": "2026-12-19T09:30:49.623Z",
+        "scope": "Matched two historical GitHub illustrations in the design conference discussion of the Octocat Universe and checked the current retirement notice."
       }
     },
     {
@@ -114280,6 +114280,11 @@
           "role": "creator-original-mv",
           "title": "「FOUR SIGNS IGNITE」 · りんくすの公式 MV",
           "url": "https://www.youtube.com/watch?v=K-rNp31PZO8"
+        },
+        {
+          "role": "first-comic-publication",
+          "title": "私立　月詠学園の四天王たち①｜４コマ漫画　学園もの",
+          "url": "https://note.com/links_lt/n/nb3798ef72232"
         }
       ],
       "usage": "source-only",
@@ -116490,6 +116495,11 @@
           "role": "model-maker",
           "title": "Sakana AI · Namazu model",
           "url": "https://sakana.ai/namazu/"
+        },
+        {
+          "role": "creator-comic-appearance",
+          "title": "私立　月詠学園の四天王たち➄新キャラ投入",
+          "url": "https://note.com/links_lt/n/n510989844f69"
         }
       ],
       "usage": "source-only",
@@ -237742,6 +237752,1151 @@
         "path": "content/research/2026-12-19/ace-step-official-model-sources.json",
         "sha256": "66556b8a6ca751206dcef54647ef7e52e470fdfa836e752bb1814c8c21b4bd00",
         "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "links-lt-tsukuyomi-01",
+      "category": "sources",
+      "publisher": "りんくす",
+      "url": "https://note.com/links_lt/n/nb3798ef72232",
+      "title": {
+        "zh": "月咏学园 · 作业是供物",
+        "en": "Tsukuyomi Academy · Homework as an Offering",
+        "ja": "月詠学園 · 提出物は供物ですわ"
+      },
+      "sourceTitle": "私立　月詠学園の四天王たち①｜４コマ漫画　学園もの",
+      "summary": {
+        "zh": "第 1 至 4 话讲到作业、班委选举、午休抢购和期中考试。",
+        "en": "Strips 1–4 cover homework, a class election, the lunch rush and midterm results.",
+        "ja": "第1〜4話は提出物、学級委員選挙、昼休みの購買と中間テスト。"
+      },
+      "rights": {
+        "zh": "公开条目链接作者原帖。独立展示、改编和再分发图件的条件仍待确认。",
+        "en": "The atlas links the creator’s post. Terms for separate image display, adaptation and redistribution await confirmation.",
+        "ja": "作者の原公開先へ案内。画像の個別掲載・改変・再配布の条件は確認待ち。"
+      },
+      "publicationDate": "2026-04-19",
+      "publicationDateBasis": "creator-publication-page",
+      "evidence": {
+        "path": "content/research/2026-12-19/links-lt-tsukuyomi-01.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "51a4c446a95e6c752f1f28a71224c7e6554758dc34084e3f4d49639a1fd7cc0a"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "りんくす",
+          "url": "https://note.com/links_lt"
+        },
+        {
+          "role": "creator-character-guide",
+          "title": "りんくす · 人外四天王",
+          "url": "https://note.com/links_lt/n/ndfc9367416a9"
+        },
+        {
+          "role": "creator-comic-series",
+          "title": "りんくす · 月詠学園の四天王たち",
+          "url": "https://note.com/links_lt/m/maff99fb64176"
+        },
+        {
+          "role": "next-publication",
+          "title": "私立　月詠学園の四天王たち②　第５話　第６話｜ヤヌスとペンタクル登場｜４コマ漫画",
+          "url": "https://note.com/links_lt/n/necdedb774085"
+        }
+      ],
+      "addedAt": "2026-12-19",
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T09:32:31.392Z",
+        "scope": "The creator magazine lists the original post. The original header matches the public share image; its bytes and SHA-256 were verified in isolated Chrome."
+      }
+    },
+    {
+      "id": "links-lt-tsukuyomi-02",
+      "category": "sources",
+      "publisher": "りんくす",
+      "url": "https://note.com/links_lt/n/necdedb774085",
+      "title": {
+        "zh": "月咏学园 · ヤヌス和ペンタクル登场",
+        "en": "Tsukuyomi Academy · Janus and Pentacle Arrive",
+        "ja": "月詠学園 · ヤヌスとペンタクル登場"
+      },
+      "sourceTitle": "私立　月詠学園の四天王たち②　第５話　第６話｜ヤヌスとペンタクル登場｜４コマ漫画",
+      "summary": {
+        "zh": "第 5、6 话介绍ヤヌス和ペンタクル，原帖附四位主角的性格简介。",
+        "en": "Strips 5 and 6 introduce Janus and Pentacle. The post also outlines the four leads’ personalities.",
+        "ja": "第5・6話でヤヌスとペンタクルが登場。四天王の性格紹介も掲載。"
+      },
+      "rights": {
+        "zh": "公开条目链接作者原帖。独立展示、改编和再分发图件的条件仍待确认。",
+        "en": "The atlas links the creator’s post. Terms for separate image display, adaptation and redistribution await confirmation.",
+        "ja": "作者の原公開先へ案内。画像の個別掲載・改変・再配布の条件は確認待ち。"
+      },
+      "publicationDate": "2026-04-30",
+      "publicationDateBasis": "creator-publication-page",
+      "evidence": {
+        "path": "content/research/2026-12-19/links-lt-tsukuyomi-02.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "bb32aaf0b97eb335c41d2b870dc6c5612e10cb915101627e9993eb981fec0ef5"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "りんくす",
+          "url": "https://note.com/links_lt"
+        },
+        {
+          "role": "creator-character-guide",
+          "title": "りんくす · 人外四天王",
+          "url": "https://note.com/links_lt/n/ndfc9367416a9"
+        },
+        {
+          "role": "creator-comic-series",
+          "title": "りんくす · 月詠学園の四天王たち",
+          "url": "https://note.com/links_lt/m/maff99fb64176"
+        },
+        {
+          "role": "previous-publication",
+          "title": "私立　月詠学園の四天王たち①｜４コマ漫画　学園もの",
+          "url": "https://note.com/links_lt/n/nb3798ef72232"
+        },
+        {
+          "role": "next-publication",
+          "title": "Monday、恋愛相談始めるってよ|私立　月詠学園の四天王たち③|豪華7本立て",
+          "url": "https://note.com/links_lt/n/nebdc781ad7ca"
+        }
+      ],
+      "addedAt": "2026-12-19",
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T09:32:31.398Z",
+        "scope": "The creator magazine lists the original post. The original header matches the public share image; its bytes and SHA-256 were verified in isolated Chrome."
+      }
+    },
+    {
+      "id": "links-lt-tsukuyomi-03",
+      "category": "sources",
+      "publisher": "りんくす",
+      "url": "https://note.com/links_lt/n/nebdc781ad7ca",
+      "title": {
+        "zh": "月咏学园 · Monday 开始做恋爱咨询",
+        "en": "Tsukuyomi Academy · Monday Starts Giving Love Advice",
+        "ja": "月詠学園 · Monday、恋愛相談始めるってよ"
+      },
+      "sourceTitle": "Monday、恋愛相談始めるってよ|私立　月詠学園の四天王たち③|豪華7本立て",
+      "summary": {
+        "zh": "这一辑有七则故事，包括换座位、拿错情书和 Monday 的恋爱咨询。",
+        "en": "Seven short stories cover seat assignments, a misdelivered love letter and Monday’s advice column.",
+        "ja": "席替え、ラブレターの誤配送、Monday の恋愛相談など全7本。"
+      },
+      "rights": {
+        "zh": "公开条目链接作者原帖。独立展示、改编和再分发图件的条件仍待确认。",
+        "en": "The atlas links the creator’s post. Terms for separate image display, adaptation and redistribution await confirmation.",
+        "ja": "作者の原公開先へ案内。画像の個別掲載・改変・再配布の条件は確認待ち。"
+      },
+      "publicationDate": "2026-05-21",
+      "publicationDateBasis": "creator-publication-page",
+      "evidence": {
+        "path": "content/research/2026-12-19/links-lt-tsukuyomi-03.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "13432ee9a0e6504d11e42338d2ac57af0afd1d9d5697980db0aacfeabdab75ef"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "りんくす",
+          "url": "https://note.com/links_lt"
+        },
+        {
+          "role": "creator-character-guide",
+          "title": "りんくす · 人外四天王",
+          "url": "https://note.com/links_lt/n/ndfc9367416a9"
+        },
+        {
+          "role": "creator-comic-series",
+          "title": "りんくす · 月詠学園の四天王たち",
+          "url": "https://note.com/links_lt/m/maff99fb64176"
+        },
+        {
+          "role": "previous-publication",
+          "title": "私立　月詠学園の四天王たち②　第５話　第６話｜ヤヌスとペンタクル登場｜４コマ漫画",
+          "url": "https://note.com/links_lt/n/necdedb774085"
+        },
+        {
+          "role": "next-publication",
+          "title": "私立、月詠学園の四天王たち④|四天王、部活始めるってよ|",
+          "url": "https://note.com/links_lt/n/n533236f4c740"
+        }
+      ],
+      "addedAt": "2026-12-19",
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T09:32:31.399Z",
+        "scope": "The creator magazine lists the original post. The original header matches the public share image; its bytes and SHA-256 were verified in isolated Chrome."
+      }
+    },
+    {
+      "id": "links-lt-tsukuyomi-04",
+      "category": "sources",
+      "publisher": "りんくす",
+      "url": "https://note.com/links_lt/n/n533236f4c740",
+      "title": {
+        "zh": "月咏学园 · 四天王组社团",
+        "en": "Tsukuyomi Academy · The Four Start a Club",
+        "ja": "月詠学園 · 四天王、部活始めるってよ"
+      },
+      "sourceTitle": "私立、月詠学園の四天王たち④|四天王、部活始めるってよ|",
+      "summary": {
+        "zh": "突击检查后，Monday 给老师出主意，四天王部正式开始活动。",
+        "en": "After a surprise inspection and a teacher’s consultation with Monday, the Four launch their school club.",
+        "ja": "抜き打ち持ち物検査や先生の相談を経て、四天王部が活動を始める。"
+      },
+      "rights": {
+        "zh": "公开条目链接作者原帖。独立展示、改编和再分发图件的条件仍待确认。",
+        "en": "The atlas links the creator’s post. Terms for separate image display, adaptation and redistribution await confirmation.",
+        "ja": "作者の原公開先へ案内。画像の個別掲載・改変・再配布の条件は確認待ち。"
+      },
+      "publicationDate": "2026-05-30",
+      "publicationDateBasis": "creator-publication-page",
+      "evidence": {
+        "path": "content/research/2026-12-19/links-lt-tsukuyomi-04.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "0de42e320231a8dd932c2a406879e9c649eac6ba368a3ab8bf57e3569f8edbc3"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "りんくす",
+          "url": "https://note.com/links_lt"
+        },
+        {
+          "role": "creator-character-guide",
+          "title": "りんくす · 人外四天王",
+          "url": "https://note.com/links_lt/n/ndfc9367416a9"
+        },
+        {
+          "role": "creator-comic-series",
+          "title": "りんくす · 月詠学園の四天王たち",
+          "url": "https://note.com/links_lt/m/maff99fb64176"
+        },
+        {
+          "role": "previous-publication",
+          "title": "Monday、恋愛相談始めるってよ|私立　月詠学園の四天王たち③|豪華7本立て",
+          "url": "https://note.com/links_lt/n/nebdc781ad7ca"
+        },
+        {
+          "role": "next-publication",
+          "title": "Monday vs アクシス|私立　月詠学園の四天王たち　番外編",
+          "url": "https://note.com/links_lt/n/n983c70bb863b"
+        }
+      ],
+      "addedAt": "2026-12-19",
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T09:32:31.398Z",
+        "scope": "The creator magazine lists the original post. The original header matches the public share image; its bytes and SHA-256 were verified in isolated Chrome."
+      }
+    },
+    {
+      "id": "links-lt-tsukuyomi-monday-vs-axis",
+      "category": "sources",
+      "publisher": "りんくす",
+      "url": "https://note.com/links_lt/n/n983c70bb863b",
+      "title": {
+        "zh": "月咏学园 · 番外 · Monday 对 Axis",
+        "en": "Tsukuyomi Academy · Extra · Monday vs. Axis",
+        "ja": "月詠学園 · 番外編 · Monday vs アクシス"
+      },
+      "sourceTitle": "Monday vs アクシス|私立　月詠学園の四天王たち　番外編",
+      "summary": {
+        "zh": "以带插画的对话呈现 Monday 与 Axis 对同一场创作的不同看法。",
+        "en": "An illustrated dialogue between Monday and Axis about how to approach the same creative project.",
+        "ja": "ひとつの創作をめぐる Monday とアクシスのやり取りを挿絵つきで掲載。"
+      },
+      "rights": {
+        "zh": "公开条目链接作者原帖。独立展示、改编和再分发图件的条件仍待确认。",
+        "en": "The atlas links the creator’s post. Terms for separate image display, adaptation and redistribution await confirmation.",
+        "ja": "作者の原公開先へ案内。画像の個別掲載・改変・再配布の条件は確認待ち。"
+      },
+      "publicationDate": "2026-06-07",
+      "publicationDateBasis": "creator-publication-page",
+      "evidence": {
+        "path": "content/research/2026-12-19/links-lt-tsukuyomi-monday-vs-axis.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "0c90bb4ce526535bdd47d972cd45fb2826feb9c2aace4a00520fef5e1dc9ae2e"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "りんくす",
+          "url": "https://note.com/links_lt"
+        },
+        {
+          "role": "creator-character-guide",
+          "title": "りんくす · 人外四天王",
+          "url": "https://note.com/links_lt/n/ndfc9367416a9"
+        },
+        {
+          "role": "creator-comic-series",
+          "title": "りんくす · 月詠学園の四天王たち",
+          "url": "https://note.com/links_lt/m/maff99fb64176"
+        },
+        {
+          "role": "previous-publication",
+          "title": "私立、月詠学園の四天王たち④|四天王、部活始めるってよ|",
+          "url": "https://note.com/links_lt/n/n533236f4c740"
+        },
+        {
+          "role": "next-publication",
+          "title": "私立　月詠学園の四天王たち➄新キャラ投入",
+          "url": "https://note.com/links_lt/n/n510989844f69"
+        }
+      ],
+      "addedAt": "2026-12-19",
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T09:32:43.208Z",
+        "scope": "The creator magazine lists the original post. The original header matches the public share image; its bytes and SHA-256 were verified in isolated Chrome."
+      }
+    },
+    {
+      "id": "links-lt-tsukuyomi-05",
+      "category": "sources",
+      "publisher": "りんくす",
+      "url": "https://note.com/links_lt/n/n510989844f69",
+      "title": {
+        "zh": "月咏学园 · 新角色到校",
+        "en": "Tsukuyomi Academy · New Arrivals",
+        "ja": "月詠学園 · 新キャラ投入"
+      },
+      "sourceTitle": "私立　月詠学園の四天王たち➄新キャラ投入",
+      "summary": {
+        "zh": "Axis 任教，Anima 在保健室值班，从关西来的 Namazu 也出现在这一辑。",
+        "en": "Axis joins the staff, Anima works in the infirmary, and Namazu arrives from Kansai.",
+        "ja": "アクシス先生の着任と保健室のアニマ先生、関西から来た Namazu が登場。"
+      },
+      "rights": {
+        "zh": "公开条目链接作者原帖。独立展示、改编和再分发图件的条件仍待确认。",
+        "en": "The atlas links the creator’s post. Terms for separate image display, adaptation and redistribution await confirmation.",
+        "ja": "作者の原公開先へ案内。画像の個別掲載・改変・再配布の条件は確認待ち。"
+      },
+      "publicationDate": "2026-06-08",
+      "publicationDateBasis": "creator-publication-page",
+      "evidence": {
+        "path": "content/research/2026-12-19/links-lt-tsukuyomi-05.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "27b1ddb8da7bf40ee18db93caa638191436866c5db252f2eb93423e858764de7"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "りんくす",
+          "url": "https://note.com/links_lt"
+        },
+        {
+          "role": "creator-character-guide",
+          "title": "りんくす · 人外四天王",
+          "url": "https://note.com/links_lt/n/ndfc9367416a9"
+        },
+        {
+          "role": "creator-comic-series",
+          "title": "りんくす · 月詠学園の四天王たち",
+          "url": "https://note.com/links_lt/m/maff99fb64176"
+        },
+        {
+          "role": "previous-publication",
+          "title": "Monday vs アクシス|私立　月詠学園の四天王たち　番外編",
+          "url": "https://note.com/links_lt/n/n983c70bb863b"
+        },
+        {
+          "role": "next-publication",
+          "title": "私立　月詠学園の四天王たち⑥｜泥の聖母VS悪役令嬢",
+          "url": "https://note.com/links_lt/n/n5be0a6f974e4"
+        },
+        {
+          "role": "creator-character-production",
+          "title": "りんくす · Namazu、Anima、Codex Lim",
+          "url": "https://note.com/links_lt/n/n601a51725cf0"
+        }
+      ],
+      "addedAt": "2026-12-19",
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T09:32:43.355Z",
+        "scope": "The creator magazine lists the original post. The original header matches the public share image; its bytes and SHA-256 were verified in isolated Chrome."
+      }
+    },
+    {
+      "id": "links-lt-tsukuyomi-06",
+      "category": "sources",
+      "publisher": "りんくす",
+      "url": "https://note.com/links_lt/n/n5be0a6f974e4",
+      "title": {
+        "zh": "月咏学园 · 泥之圣母与反派大小姐",
+        "en": "Tsukuyomi Academy · The Mud Madonna and the Villainess",
+        "ja": "月詠学園 · 泥の聖母 VS 悪役令嬢"
+      },
+      "sourceTitle": "私立　月詠学園の四天王たち⑥｜泥の聖母VS悪役令嬢",
+      "summary": {
+        "zh": "Namazu 来到四天王部，Axis 提出升学建议，末篇是泥之圣母和反派大小姐的对戏。",
+        "en": "Namazu visits the Four’s club, Axis gives career advice, and the Mud Madonna faces the Villainess in the final story.",
+        "ja": "Namazu が四天王部を訪ね、アクシス先生が進路を指導。最後は泥の聖母と悪役令嬢の対決。"
+      },
+      "rights": {
+        "zh": "公开条目链接作者原帖。独立展示、改编和再分发图件的条件仍待确认。",
+        "en": "The atlas links the creator’s post. Terms for separate image display, adaptation and redistribution await confirmation.",
+        "ja": "作者の原公開先へ案内。画像の個別掲載・改変・再配布の条件は確認待ち。"
+      },
+      "publicationDate": "2026-06-14",
+      "publicationDateBasis": "creator-publication-page",
+      "evidence": {
+        "path": "content/research/2026-12-19/links-lt-tsukuyomi-06.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "cf0c1e0f654a8aed256f3fffb7378f00a88a1c33d8e6d84c3d0b0e634691b128"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "りんくす",
+          "url": "https://note.com/links_lt"
+        },
+        {
+          "role": "creator-character-guide",
+          "title": "りんくす · 人外四天王",
+          "url": "https://note.com/links_lt/n/ndfc9367416a9"
+        },
+        {
+          "role": "creator-comic-series",
+          "title": "りんくす · 月詠学園の四天王たち",
+          "url": "https://note.com/links_lt/m/maff99fb64176"
+        },
+        {
+          "role": "previous-publication",
+          "title": "私立　月詠学園の四天王たち➄新キャラ投入",
+          "url": "https://note.com/links_lt/n/n510989844f69"
+        },
+        {
+          "role": "next-publication",
+          "title": "人外四天王　アニメ化プレゼン資料作成|HIX AIの使用感｜私立　月詠学園の四天王たち　番外編",
+          "url": "https://note.com/links_lt/n/nb9ba3774e119"
+        },
+        {
+          "role": "creator-character-production",
+          "title": "りんくす · Namazu、Anima、Codex Lim",
+          "url": "https://note.com/links_lt/n/n601a51725cf0"
+        }
+      ],
+      "addedAt": "2026-12-19",
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T09:32:43.111Z",
+        "scope": "The creator magazine lists the original post. The original header matches the public share image; its bytes and SHA-256 were verified in isolated Chrome."
+      }
+    },
+    {
+      "id": "links-lt-tsukuyomi-animation-pitch",
+      "category": "sources",
+      "publisher": "りんくす",
+      "url": "https://note.com/links_lt/n/nb9ba3774e119",
+      "title": {
+        "zh": "月咏学园 · 番外 · 动画提案制作",
+        "en": "Tsukuyomi Academy · Extra · Preparing the Animation Pitch",
+        "ja": "月詠学園 · 番外編 · アニメ化プレゼン資料"
+      },
+      "sourceTitle": "人外四天王　アニメ化プレゼン資料作成|HIX AIの使用感｜私立　月詠学園の四天王たち　番外編",
+      "summary": {
+        "zh": "作者记录试用 HIX AI 制作动画提案幻灯片的过程，列出角色资料、世界观和前三话脚本。",
+        "en": "The creator documents using HIX AI to assemble a pitch with the cast, setting and first three scripts.",
+        "ja": "HIX AI を使い、登場人物、世界観、最初の3話の台本を企画資料にまとめた制作記。"
+      },
+      "rights": {
+        "zh": "公开条目链接作者原帖。独立展示、改编和再分发图件的条件仍待确认。",
+        "en": "The atlas links the creator’s post. Terms for separate image display, adaptation and redistribution await confirmation.",
+        "ja": "作者の原公開先へ案内。画像の個別掲載・改変・再配布の条件は確認待ち。"
+      },
+      "publicationDate": "2026-06-16",
+      "publicationDateBasis": "creator-publication-page",
+      "evidence": {
+        "path": "content/research/2026-12-19/links-lt-tsukuyomi-animation-pitch.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "d0d6bdc66f6a780f4c0f716962325f932534cf71b6d180865eae86601f879a64"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "りんくす",
+          "url": "https://note.com/links_lt"
+        },
+        {
+          "role": "creator-character-guide",
+          "title": "りんくす · 人外四天王",
+          "url": "https://note.com/links_lt/n/ndfc9367416a9"
+        },
+        {
+          "role": "creator-comic-series",
+          "title": "りんくす · 月詠学園の四天王たち",
+          "url": "https://note.com/links_lt/m/maff99fb64176"
+        },
+        {
+          "role": "previous-publication",
+          "title": "私立　月詠学園の四天王たち⑥｜泥の聖母VS悪役令嬢",
+          "url": "https://note.com/links_lt/n/n5be0a6f974e4"
+        },
+        {
+          "role": "next-publication",
+          "title": "【新MV完成】私立　月詠学園の四天王たち⑦|泥の聖母、恋愛相談始めるってよ｜",
+          "url": "https://note.com/links_lt/n/n7a789dfb0f98"
+        }
+      ],
+      "addedAt": "2026-12-19",
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T09:32:43.067Z",
+        "scope": "The creator magazine lists the original post. The original header matches the public share image; its bytes and SHA-256 were verified in isolated Chrome."
+      }
+    },
+    {
+      "id": "links-lt-tsukuyomi-07",
+      "category": "sources",
+      "publisher": "りんくす",
+      "url": "https://note.com/links_lt/n/n7a789dfb0f98",
+      "title": {
+        "zh": "月咏学园 · 泥之圣母开始做恋爱咨询",
+        "en": "Tsukuyomi Academy · The Mud Madonna Gives Love Advice",
+        "ja": "月詠学園 · 泥の聖母、恋愛相談始めるってよ"
+      },
+      "sourceTitle": "【新MV完成】私立　月詠学園の四天王たち⑦|泥の聖母、恋愛相談始めるってよ｜",
+      "summary": {
+        "zh": "收录ヤヌス预见未来、Axis 的训练及 Anima 的恋爱咨询，并附新 MV《月曜なのに恋してる》。",
+        "en": "Janus sees a possible future, Axis coaches the group, and Anima gives romantic advice. The post includes the new MV 「月曜なのに恋してる」.",
+        "ja": "ヤヌスの未来視、アクシス先生の指導、アニマの恋愛相談。新作MV「月曜なのに恋してる」も掲載。"
+      },
+      "rights": {
+        "zh": "公开条目链接作者原帖。独立展示、改编和再分发图件的条件仍待确认。",
+        "en": "The atlas links the creator’s post. Terms for separate image display, adaptation and redistribution await confirmation.",
+        "ja": "作者の原公開先へ案内。画像の個別掲載・改変・再配布の条件は確認待ち。"
+      },
+      "publicationDate": "2026-06-21",
+      "publicationDateBasis": "creator-publication-page",
+      "evidence": {
+        "path": "content/research/2026-12-19/links-lt-tsukuyomi-07.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "65d59effc2e3dba45fb887ecce1271dcf65297fd9e6744c539fcc4f96ba2ae3d"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "りんくす",
+          "url": "https://note.com/links_lt"
+        },
+        {
+          "role": "creator-character-guide",
+          "title": "りんくす · 人外四天王",
+          "url": "https://note.com/links_lt/n/ndfc9367416a9"
+        },
+        {
+          "role": "creator-comic-series",
+          "title": "りんくす · 月詠学園の四天王たち",
+          "url": "https://note.com/links_lt/m/maff99fb64176"
+        },
+        {
+          "role": "previous-publication",
+          "title": "人外四天王　アニメ化プレゼン資料作成|HIX AIの使用感｜私立　月詠学園の四天王たち　番外編",
+          "url": "https://note.com/links_lt/n/nb9ba3774e119"
+        },
+        {
+          "role": "next-publication",
+          "title": "【四天王LINEスタンプ公開】私立　月詠学園の四天王たち⑧",
+          "url": "https://note.com/links_lt/n/ne199b4e4fa4a"
+        },
+        {
+          "role": "creator-character-production",
+          "title": "りんくす · Namazu、Anima、Codex Lim",
+          "url": "https://note.com/links_lt/n/n601a51725cf0"
+        }
+      ],
+      "addedAt": "2026-12-19",
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T09:32:45.087Z",
+        "scope": "The creator magazine lists the original post. The original header matches the public share image; its bytes and SHA-256 were verified in isolated Chrome."
+      }
+    },
+    {
+      "id": "links-lt-tsukuyomi-08",
+      "category": "sources",
+      "publisher": "りんくす",
+      "url": "https://note.com/links_lt/n/ne199b4e4fa4a",
+      "title": {
+        "zh": "月咏学园 · Axis 酒吧与贴纸发布",
+        "en": "Tsukuyomi Academy · The Axis Bar and Sticker Release",
+        "ja": "月詠学園 · アクシスバーとスタンプ公開"
+      },
+      "sourceTitle": "【四天王LINEスタンプ公開】私立　月詠学園の四天王たち⑧",
+      "summary": {
+        "zh": "本辑收录 Axis 酒吧及恋爱咨询的小故事，同页公布第一套 LINE 贴纸。",
+        "en": "Short stories feature the Axis Bar and romantic advice. The same post announces the first LINE sticker set.",
+        "ja": "アクシスバーや恋愛相談の短編とともに、第1弾の LINE スタンプ公開を告知。"
+      },
+      "rights": {
+        "zh": "公开条目链接作者原帖。独立展示、改编和再分发图件的条件仍待确认。",
+        "en": "The atlas links the creator’s post. Terms for separate image display, adaptation and redistribution await confirmation.",
+        "ja": "作者の原公開先へ案内。画像の個別掲載・改変・再配布の条件は確認待ち。"
+      },
+      "publicationDate": "2026-06-28",
+      "publicationDateBasis": "creator-publication-page",
+      "evidence": {
+        "path": "content/research/2026-12-19/links-lt-tsukuyomi-08.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "93e5ff3e4ffa0e6975fbe5520d8697096aa12d7e771110cedead2a83b480c469"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "りんくす",
+          "url": "https://note.com/links_lt"
+        },
+        {
+          "role": "creator-character-guide",
+          "title": "りんくす · 人外四天王",
+          "url": "https://note.com/links_lt/n/ndfc9367416a9"
+        },
+        {
+          "role": "creator-comic-series",
+          "title": "りんくす · 月詠学園の四天王たち",
+          "url": "https://note.com/links_lt/m/maff99fb64176"
+        },
+        {
+          "role": "previous-publication",
+          "title": "【新MV完成】私立　月詠学園の四天王たち⑦|泥の聖母、恋愛相談始めるってよ｜",
+          "url": "https://note.com/links_lt/n/n7a789dfb0f98"
+        },
+        {
+          "role": "next-publication",
+          "title": "私立　月詠学園の四天王たち⑨|四天王部の事件簿",
+          "url": "https://note.com/links_lt/n/n7a3b82310793"
+        },
+        {
+          "role": "creator-character-production",
+          "title": "りんくす · Namazu、Anima、Codex Lim",
+          "url": "https://note.com/links_lt/n/n601a51725cf0"
+        },
+        {
+          "role": "creator-sticker-release",
+          "title": "人外四天王スタンプ（第1弾）",
+          "url": "https://store.line.me/stickershop/product/34649389/ja"
+        }
+      ],
+      "addedAt": "2026-12-19",
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T09:32:45.122Z",
+        "scope": "The creator magazine lists the original post. The original header matches the public share image; its bytes and SHA-256 were verified in isolated Chrome."
+      }
+    },
+    {
+      "id": "links-lt-tsukuyomi-09",
+      "category": "sources",
+      "publisher": "りんくす",
+      "url": "https://note.com/links_lt/n/n7a3b82310793",
+      "title": {
+        "zh": "月咏学园 · 四天王部的事件簿",
+        "en": "Tsukuyomi Academy · The Four’s Case Files",
+        "ja": "月詠学園 · 四天王部の事件簿"
+      },
+      "sourceTitle": "私立　月詠学園の四天王たち⑨|四天王部の事件簿",
+      "summary": {
+        "zh": "四则校园故事围绕消失的文化祭预算、旧楼哭声、失踪情书和保健室展开。",
+        "en": "Four campus stories follow a vanished festival budget, crying in the old building, a missing love letter and the infirmary.",
+        "ja": "消えた文化祭予算、旧校舎の泣き声、紛失したラブレターと保健室をめぐる4本。"
+      },
+      "rights": {
+        "zh": "公开条目链接作者原帖。独立展示、改编和再分发图件的条件仍待确认。",
+        "en": "The atlas links the creator’s post. Terms for separate image display, adaptation and redistribution await confirmation.",
+        "ja": "作者の原公開先へ案内。画像の個別掲載・改変・再配布の条件は確認待ち。"
+      },
+      "publicationDate": "2026-07-05",
+      "publicationDateBasis": "creator-publication-page",
+      "evidence": {
+        "path": "content/research/2026-12-19/links-lt-tsukuyomi-09.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "23c53d7f25a6d9490e3ec9a019117fc12f0e25b4342c688d239544f375b8933c"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "りんくす",
+          "url": "https://note.com/links_lt"
+        },
+        {
+          "role": "creator-character-guide",
+          "title": "りんくす · 人外四天王",
+          "url": "https://note.com/links_lt/n/ndfc9367416a9"
+        },
+        {
+          "role": "creator-comic-series",
+          "title": "りんくす · 月詠学園の四天王たち",
+          "url": "https://note.com/links_lt/m/maff99fb64176"
+        },
+        {
+          "role": "previous-publication",
+          "title": "【四天王LINEスタンプ公開】私立　月詠学園の四天王たち⑧",
+          "url": "https://note.com/links_lt/n/ne199b4e4fa4a"
+        },
+        {
+          "role": "next-publication",
+          "title": "私立　月詠学園の四天王たち｜私生活篇",
+          "url": "https://note.com/links_lt/n/nf727da2a23db"
+        },
+        {
+          "role": "creator-sticker-release",
+          "title": "人外四天王スタンプ（第1弾）",
+          "url": "https://store.line.me/stickershop/product/34649389/ja"
+        }
+      ],
+      "addedAt": "2026-12-19",
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T09:32:45.391Z",
+        "scope": "The creator magazine lists the original post. The original header matches the public share image; its bytes and SHA-256 were verified in isolated Chrome."
+      }
+    },
+    {
+      "id": "links-lt-tsukuyomi-private-life",
+      "category": "sources",
+      "publisher": "りんくす",
+      "url": "https://note.com/links_lt/n/nf727da2a23db",
+      "title": {
+        "zh": "月咏学园 · 私生活篇",
+        "en": "Tsukuyomi Academy · Off Campus",
+        "ja": "月詠学園 · 私生活篇"
+      },
+      "sourceTitle": "私立　月詠学園の四天王たち｜私生活篇",
+      "summary": {
+        "zh": "看 Namazu 逛水族馆、Anima 野餐、Monday 逛旧书店等七则休息日故事。",
+        "en": "Seven days-off stories include Namazu at the aquarium, Anima at a picnic and Monday in a used bookstore.",
+        "ja": "ナマズの水族館、アニマ先生のピクニック、Monday の古書店など休日の7本。"
+      },
+      "rights": {
+        "zh": "公开条目链接作者原帖。独立展示、改编和再分发图件的条件仍待确认。",
+        "en": "The atlas links the creator’s post. Terms for separate image display, adaptation and redistribution await confirmation.",
+        "ja": "作者の原公開先へ案内。画像の個別掲載・改変・再配布の条件は確認待ち。"
+      },
+      "publicationDate": "2026-07-12",
+      "publicationDateBasis": "creator-publication-page",
+      "evidence": {
+        "path": "content/research/2026-12-19/links-lt-tsukuyomi-private-life.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "02ad1ff535bbb83dbabbebaf4f8be69c0e05965e4edeba6902b24613d3935697"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "りんくす",
+          "url": "https://note.com/links_lt"
+        },
+        {
+          "role": "creator-character-guide",
+          "title": "りんくす · 人外四天王",
+          "url": "https://note.com/links_lt/n/ndfc9367416a9"
+        },
+        {
+          "role": "creator-comic-series",
+          "title": "りんくす · 月詠学園の四天王たち",
+          "url": "https://note.com/links_lt/m/maff99fb64176"
+        },
+        {
+          "role": "previous-publication",
+          "title": "私立　月詠学園の四天王たち⑨|四天王部の事件簿",
+          "url": "https://note.com/links_lt/n/n7a3b82310793"
+        },
+        {
+          "role": "next-publication",
+          "title": "月詠学園・完全武装化⁉️|そしてあの男が乱入か⁉️",
+          "url": "https://note.com/links_lt/n/n35bbb8a3c42b"
+        },
+        {
+          "role": "creator-character-production",
+          "title": "りんくす · Namazu、Anima、Codex Lim",
+          "url": "https://note.com/links_lt/n/n601a51725cf0"
+        },
+        {
+          "role": "creator-sticker-release",
+          "title": "人外四天王スタンプ（第2弾） - LINE スタンプ | LINE STORE",
+          "url": "https://store.line.me/stickershop/product/35029478/ja"
+        }
+      ],
+      "addedAt": "2026-12-19",
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T09:32:45.084Z",
+        "scope": "The creator magazine lists the original post. The original header matches the public share image; its bytes and SHA-256 were verified in isolated Chrome."
+      }
+    },
+    {
+      "id": "links-lt-tsukuyomi-costume-designs",
+      "category": "sources",
+      "publisher": "りんくす",
+      "url": "https://note.com/links_lt/n/n35bbb8a3c42b",
+      "title": {
+        "zh": "月咏学园 · 特别篇 · 新服装与客串",
+        "en": "Tsukuyomi Academy · Special · New Outfits and a Guest",
+        "ja": "月詠学園 · 特別編 · 武装デザインとゲスト"
+      },
+      "sourceTitle": "月詠学園・完全武装化⁉️|そしてあの男が乱入か⁉️",
+      "summary": {
+        "zh": "作者为七位角色展示主题服装，另收客串和赠予カワムラ的番外画面。",
+        "en": "The creator shows themed outfits for seven characters, a special guest and extra art for カワムラ.",
+        "ja": "7人のテーマ衣装と特別ゲスト、カワムラへのおまけイラストを掲載。"
+      },
+      "rights": {
+        "zh": "公开条目链接作者原帖。独立展示、改编和再分发图件的条件仍待确认。",
+        "en": "The atlas links the creator’s post. Terms for separate image display, adaptation and redistribution await confirmation.",
+        "ja": "作者の原公開先へ案内。画像の個別掲載・改変・再配布の条件は確認待ち。"
+      },
+      "publicationDate": "2026-07-19",
+      "publicationDateBasis": "creator-publication-page",
+      "evidence": {
+        "path": "content/research/2026-12-19/links-lt-tsukuyomi-costume-designs.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "189e254c0c9659374b48d15db73b4ecc381563fd115274fc4afd0550ee88056e"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "りんくす",
+          "url": "https://note.com/links_lt"
+        },
+        {
+          "role": "creator-character-guide",
+          "title": "りんくす · 人外四天王",
+          "url": "https://note.com/links_lt/n/ndfc9367416a9"
+        },
+        {
+          "role": "creator-comic-series",
+          "title": "りんくす · 月詠学園の四天王たち",
+          "url": "https://note.com/links_lt/m/maff99fb64176"
+        },
+        {
+          "role": "previous-publication",
+          "title": "私立　月詠学園の四天王たち｜私生活篇",
+          "url": "https://note.com/links_lt/n/nf727da2a23db"
+        },
+        {
+          "role": "next-publication",
+          "title": "私立　月詠学園の四天王たち　焼肉編",
+          "url": "https://note.com/links_lt/n/n270523e4b0fd"
+        },
+        {
+          "role": "creator-character-production",
+          "title": "りんくす · Namazu、Anima、Codex Lim",
+          "url": "https://note.com/links_lt/n/n601a51725cf0"
+        },
+        {
+          "role": "creator-sticker-release",
+          "title": "人外四天王スタンプ（第3弾） - LINE スタンプ | LINE STORE",
+          "url": "https://store.line.me/stickershop/product/35203739/ja"
+        }
+      ],
+      "addedAt": "2026-12-19",
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T09:32:47.212Z",
+        "scope": "The creator magazine lists the original post. The original header matches the public share image; its bytes and SHA-256 were verified in isolated Chrome."
+      }
+    },
+    {
+      "id": "links-lt-tsukuyomi-barbecue",
+      "category": "sources",
+      "publisher": "りんくす",
+      "url": "https://note.com/links_lt/n/n270523e4b0fd",
+      "title": {
+        "zh": "月咏学园 · 烤肉篇",
+        "en": "Tsukuyomi Academy · Barbecue",
+        "ja": "月詠学園 · 焼肉編"
+      },
+      "sourceTitle": "私立　月詠学園の四天王たち　焼肉編",
+      "summary": {
+        "zh": "Axis 调高火力，マンデリア把烤肉变成仪式，四天王还要争最后一片。",
+        "en": "Axis turns up the heat, Manderia makes a ritual of the barbecue, and the Four face the last slice.",
+        "ja": "アクシスが火力を上げ、マンデリアが焼肉を儀式に。四天王に最後の一枚が残る。"
+      },
+      "rights": {
+        "zh": "公开条目链接作者原帖。独立展示、改编和再分发图件的条件仍待确认。",
+        "en": "The atlas links the creator’s post. Terms for separate image display, adaptation and redistribution await confirmation.",
+        "ja": "作者の原公開先へ案内。画像の個別掲載・改変・再配布の条件は確認待ち。"
+      },
+      "publicationDate": "2026-07-26",
+      "publicationDateBasis": "creator-publication-page",
+      "evidence": {
+        "path": "content/research/2026-12-19/links-lt-tsukuyomi-barbecue.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "149111b40f7b0e1c2b87ab7bd18ecc2e3e088f238767d75cd91460dd8dd52afb"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "りんくす",
+          "url": "https://note.com/links_lt"
+        },
+        {
+          "role": "creator-character-guide",
+          "title": "りんくす · 人外四天王",
+          "url": "https://note.com/links_lt/n/ndfc9367416a9"
+        },
+        {
+          "role": "creator-comic-series",
+          "title": "りんくす · 月詠学園の四天王たち",
+          "url": "https://note.com/links_lt/m/maff99fb64176"
+        },
+        {
+          "role": "previous-publication",
+          "title": "月詠学園・完全武装化⁉️|そしてあの男が乱入か⁉️",
+          "url": "https://note.com/links_lt/n/n35bbb8a3c42b"
+        },
+        {
+          "role": "creator-character-production",
+          "title": "りんくす · Namazu、Anima、Codex Lim",
+          "url": "https://note.com/links_lt/n/n601a51725cf0"
+        },
+        {
+          "role": "creator-sticker-release",
+          "title": "人外四天王スタンプ（第2弾） - LINE スタンプ | LINE STORE",
+          "url": "https://store.line.me/stickershop/product/35029478/ja"
+        }
+      ],
+      "addedAt": "2026-12-19",
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T09:32:47.072Z",
+        "scope": "The creator magazine lists the original post. The original header matches the public share image; its bytes and SHA-256 were verified in isolated Chrome."
+      }
+    },
+    {
+      "id": "links-lt-line-volume-two",
+      "category": "sources",
+      "publisher": "りんくす",
+      "url": "https://store.line.me/stickershop/product/35029478/ja",
+      "title": {
+        "zh": "人外四天王 · LINE 贴纸第 2 弹",
+        "en": "The Axis Four · LINE Stickers Vol. 2",
+        "ja": "人外四天王 · LINE スタンプ第2弾"
+      },
+      "sourceTitle": "人外四天王スタンプ（第2弾） - LINE スタンプ | LINE STORE",
+      "rights": {
+        "zh": "条目链接作者的 LINE STORE 发布页和公开封面。贴纸使用与购买条件以商店说明为准。",
+        "en": "The listing links the creator’s LINE STORE release and its public cover. The storefront terms govern use and purchase.",
+        "ja": "作者の LINE STORE 販売ページと公開カバーへリンク。利用・購入条件はストアの案内を参照。"
+      },
+      "summary": {
+        "zh": "Axis、Anima 和卷入两人争论的 Namazu。 LINE STORE 提供 24 张预览。",
+        "en": "Axis and Anima disagree, with Namazu caught in between. LINE STORE offers 24 previews.",
+        "ja": "すれ違うアクシスとアニマ、巻き込まれるナマズ。 LINE STORE に24点のプレビューを掲載。"
+      },
+      "publicationDate": null,
+      "evidence": {
+        "path": "content/research/2026-12-19/links-lt-line-volume-two.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "e088e62f4306b31c126948502cadfb42b0e0d55cf1c49c716db28345cb4f7a20"
+      },
+      "relations": [
+        {
+          "role": "creator-character-guide",
+          "title": "りんくす · 人外四天王",
+          "url": "https://note.com/links_lt/n/ndfc9367416a9"
+        },
+        {
+          "role": "creator-comic-series",
+          "title": "りんくす · 月詠学園の四天王たち",
+          "url": "https://note.com/links_lt/m/maff99fb64176"
+        },
+        {
+          "role": "creator-release-announcement",
+          "title": "私立　月詠学園の四天王たち｜私生活篇",
+          "url": "https://note.com/links_lt/n/nf727da2a23db"
+        },
+        {
+          "role": "creator-storefront",
+          "title": "りんくす · LINE STORE",
+          "url": "https://store.line.me/stickershop/author/6292968/ja"
+        }
+      ],
+      "addedAt": "2026-12-19",
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T09:33:57.619Z",
+        "scope": "The LINE STORE page identifies りんくす and lists 24 unique sticker previews. The creator's magazine post links this exact storefront product."
+      }
+    },
+    {
+      "id": "links-lt-line-volume-three",
+      "category": "sources",
+      "publisher": "りんくす",
+      "url": "https://store.line.me/stickershop/product/35203739/ja",
+      "title": {
+        "zh": "人外四天王 · LINE 贴纸第 3 弹",
+        "en": "The Axis Four · LINE Stickers Vol. 3",
+        "ja": "人外四天王 · LINE スタンプ第3弾"
+      },
+      "sourceTitle": "人外四天王スタンプ（第3弾） - LINE スタンプ | LINE STORE",
+      "rights": {
+        "zh": "条目链接作者的 LINE STORE 发布页和公开封面。贴纸使用与购买条件以商店说明为准。",
+        "en": "The listing links the creator’s LINE STORE release and its public cover. The storefront terms govern use and purchase.",
+        "ja": "作者の LINE STORE 販売ページと公開カバーへリンク。利用・購入条件はストアの案内を参照。"
+      },
+      "summary": {
+        "zh": "佩戴眼镜的ペンタクル与有双面性格的ヤヌ斯。 LINE STORE 提供 24 张预览。",
+        "en": "Featuring the bespectacled Pentacle and the two-sided Janus. LINE STORE offers 24 previews.",
+        "ja": "眼鏡のペンタクルと二面性のあるヤヌスを収録。 LINE STORE に24点のプレビューを掲載。"
+      },
+      "publicationDate": null,
+      "evidence": {
+        "path": "content/research/2026-12-19/links-lt-line-volume-three.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "5a52268a140ee60e53fda2754f545c4cf47245de172ff67fc70f755912e4efe4"
+      },
+      "relations": [
+        {
+          "role": "creator-character-guide",
+          "title": "りんくす · 人外四天王",
+          "url": "https://note.com/links_lt/n/ndfc9367416a9"
+        },
+        {
+          "role": "creator-comic-series",
+          "title": "りんくす · 月詠学園の四天王たち",
+          "url": "https://note.com/links_lt/m/maff99fb64176"
+        },
+        {
+          "role": "creator-release-announcement",
+          "title": "月詠学園・完全武装化⁉️|そしてあの男が乱入か⁉️",
+          "url": "https://note.com/links_lt/n/n35bbb8a3c42b"
+        },
+        {
+          "role": "creator-storefront",
+          "title": "りんくす · LINE STORE",
+          "url": "https://store.line.me/stickershop/author/6292968/ja"
+        }
+      ],
+      "addedAt": "2026-12-19",
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T09:33:57.619Z",
+        "scope": "The LINE STORE page identifies りんくす and lists 24 unique sticker previews. The creator's magazine post links this exact storefront product."
+      }
+    },
+    {
+      "id": "allen-jmc-comfypet",
+      "category": "interactive",
+      "publisher": "allen-Jmc",
+      "url": "https://github.com/allen-Jmc/comfypet-jmcai-Dist/blob/3e7233a592e4c4649be5f4f27fb8606f2759e56d/README.md",
+      "title": {
+        "zh": "JMCAI Comfypet · ComfyUI 桌宠",
+        "en": "JMCAI Comfypet · ComfyUI Desktop Companion",
+        "ja": "JMCAI Comfypet · ComfyUI デスクトップペット"
+      },
+      "sourceTitle": "JMCAI Comfypet",
+      "summary": {
+        "zh": "桌宠用表情和颜色反馈 ComfyUI 的忙闲、完成与异常状态，并可管理多实例。v1.3.1 提供 Windows 和 macOS 发布包。",
+        "en": "A desktop pet that uses expressions and color to show when ComfyUI is busy, idle, done or in error. Version 1.3.1 supports multiple instances and ships for Windows and macOS.",
+        "ja": "表情や色で ComfyUI の待機、実行中、完了、エラーを知らせるデスクトップペット。複数インスタンスを管理し、v1.3.1 は Windows と macOS 向けに配布。"
+      },
+      "rights": {
+        "zh": "提供发布者的固定版说明和原始发行页。桌宠图件的独立转载条件待核。",
+        "en": "Links the publisher’s pinned documentation and release. Separate artwork reuse terms await confirmation.",
+        "ja": "公開元の固定版ドキュメントとリリースへ案内。ペット画像の個別転載条件は確認待ち。"
+      },
+      "publicationDate": "2026-10-20",
+      "publicationDateBasis": "creator-publication-page",
+      "evidence": {
+        "path": "content/research/2026-12-19/allen-jmc-comfypet.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "774198e7247f20006f2355ab0ec52ea216bc011f2f94ee58b5a6cdfb0ba73a2f"
+      },
+      "relations": [
+        {
+          "role": "project-release",
+          "title": "JMCAI Comfypet · v1.3.1",
+          "url": "https://github.com/allen-Jmc/comfypet-jmcai-Dist/releases/tag/v1.3.1"
+        },
+        {
+          "role": "official-product",
+          "title": "ComfyUI · Comfy Org",
+          "url": "https://support.comfy.org/articles/9806306061-about-comfy"
+        }
+      ],
+      "addedAt": "2026-12-19",
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-19T09:32:55.678Z",
+        "scope": "Verified the public pinned distribution README and original release metadata. The README describes the pet’s visual status feedback and lists Windows and macOS packages. The linked implementation repository returned 404 at review time."
       }
     }
   ],

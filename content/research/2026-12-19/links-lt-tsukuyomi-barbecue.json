@@ -1,0 +1,36 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "url": "https://note.com/links_lt/n/n270523e4b0fd",
+  "publisher": "りんくす",
+  "publisherUrl": "https://note.com/links_lt",
+  "title": "私立　月詠学園の四天王たち　焼肉編",
+  "observedAt": "2026-12-19T09:32:47.072Z",
+  "httpStatus": 200,
+  "htmlSha256": "d976063bf6b6a3ed42874c7e61d8c0872aef998c4fb1cd7e575222ddc6661bbf",
+  "publishedAt": "2026-07-26T07:00:00.000+09:00",
+  "sourceSeries": {
+    "url": "https://note.com/links_lt/m/maff99fb64176",
+    "sequence": 14,
+    "indexEvidence": {
+      "path": "content/research/2026-12-19/links-lt-tsukuyomi-magazine-index.json",
+      "kind": "browser-metadata-extract",
+      "sha256": "4b7af6396ab4adea31e87b40f2387dfe3c67f7e873f9a8b0093812d223c69887"
+    },
+    "number": null
+  },
+  "cover": {
+    "url": "https://assets.st-note.com/production/uploads/images/295155341/rectangle_large_type_2_0730957ab277a6db484fccfe21f38526.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T09:32:47.974Z",
+    "sha256": "30c7e220e8ff263a1601a545a16dff5a7bf6a20e664d1b19664945b9a6343b2d",
+    "bytes": 318828,
+    "width": 1280,
+    "height": 670,
+    "format": "jpeg",
+    "header": "https://assets.st-note.com/production/uploads/images/295155341/rectangle_large_type_2_0730957ab277a6db484fccfe21f38526.jpg?width=1200",
+    "share": "https://assets.st-note.com/production/uploads/images/295155341/rectangle_large_type_2_0730957ab277a6db484fccfe21f38526.jpg?fit=bounds&quality=85&width=1280"
+  },
+  "scope": "The creator magazine lists the original post. The original header matches the public share image; its bytes and SHA-256 were verified in isolated Chrome.",
+  "accessedAt": "2026-12-19T09:32:47.072Z"
+}

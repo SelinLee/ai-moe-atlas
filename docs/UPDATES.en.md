@@ -16,7 +16,7 @@ This archive groups additions, corrections and source checks by category. See th
 
 **[🧩 Rigged models](#rigs)** · [Oujingjing · Live2D original release](https://www.bilibili.com/video/BV1djx46iEuH/) · [水原镜 · Blue Fat Fish MMD distribution](https://www.aplaybox.com/details/model/j9z4quaACJV1) · [木子恶魔 · Blue Fat Fish VRM original release](https://www.aplaybox.com/details/model/ayXkRzVflmnd)
 
-**[📖 Comics & serials](#comics)** · [AI GIRLS · First Meeting · Original Comic](https://www.bilibili.com/video/BV15Npa6zE44/) · [Kawamura · Yoshida’s Halloween](https://note.com/chatgpt_ysd/n/n43469edeace1) · [Kawamura · Gemini’s Right to Decide](https://note.com/chatgpt_ysd/n/na1af2456310d)
+**[📖 Comics & serials](#comics)** · [AI GIRLS · First Meeting · Original Comic](https://www.bilibili.com/video/BV15Npa6zE44/) · [Kawamura · Yoshida’s Halloween](https://note.com/chatgpt_ysd/n/n43469edeace1) · [りんくす · Tsukuyomi Academy Vol. 1](https://note.com/links_lt/n/nb3798ef72232)
 
 **[🎬 Animation & fan videos](#animations)** · [What If the Chat Window Were Her Whole World?](https://www.bilibili.com/video/BV1xCai6aE9g/) · [Fat Fish’s Shared Apartment · Season 2 compilation](https://www.bilibili.com/video/BV14F1uzPEPH/) · [Night Eleven · The Reluctant Dragon](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
@@ -35,6 +35,8 @@ SelinLee used AI to make turnarounds, character sheets, doodle avatars and emote
 <a id="characters"></a>
 
 ### 🎨 Character atlas
+
+Verified two 2500 × 2500 illustrations of Mona and Copilot in GitHub’s 2023 Design Conference recap. The character page links to the relevant section. Also compared ZipZipPipe’s two Pixiv galleries. The first states attribution and non-commercial conditions. The second contains the source art for ComfyUI, OpenCode and Kiro. [Historical Copilot illustrations](https://selinlee.github.io/ai-moe-atlas/en/characters/github-copilot-retired-mascot/) · [Pixiv terms review](../content/research/2026-12-19/zipzippipe-pixiv-gallery-permission-scope.json)
 
 Added 甶丶’s ACE Music Girl, with fantasy conductor and technology-themed producer designs. All 13 originals were verified against the creator’s pinned revision and SHA-256, including six portraits, two turnarounds, design notes, chibis and avatars. The creator lists CC BY-NC-SA 4.0 for the artwork. The gallery links the originals, and the ac/e product badge has separate terms. [ACE Music Girl](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-ace-music/) · [Creator gallery record](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-ace-music-character-design)
 
@@ -314,6 +316,8 @@ Eleven tracks join the directory, including Fat Fish’s You There?, Claude Girl
 
 ### 🗨️ Stickers & reaction images
 
+Traced Axis Four LINE Sticker Volumes 2 and 3 to the creator’s Tsukuyomi Academy posts. Each storefront lists 24 sticker previews and a public cover. Volume 2 features Axis, Anima and Namazu. Volume 3 features Pentacle and Janus. [Volume 2](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#links-lt-line-volume-two) · [Volume 3](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#links-lt-line-volume-three)
+
 Added six official LINE sticker sets by りんくす. The first volume and Everyday Greetings have 40 stickers each. Christmas, gaming, Nexus and Axis have 24 each. The storefronts identify 176 distinct previews across the six sets and provide their covers. The Nexus release links to his Tsukuyomi Academy debut comic. [First sticker volume](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#links-lt-line-volume-one) · [Everyday Greetings](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#links-lt-line-daily-greetings) · [Nexus stickers](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#links-lt-line-nexus-adventures) · [Nexus debut comic](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#links-lt-tsukuyomi-nexus-debut)
 
 Added AnimaVN’s five pinned expression sets: ten portraits each for DeepSeek and Claude, and fifteen each for Gemini, GPT and Qwen. Verified the SHA-256 of all 65 WebP files and linked the credits and terms for each set. [Five expression sets](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#animavn-five-character-expressions) · [File inventory](../content/research/2026-12-17/animavn-five-character-expressions.json)
@@ -401,6 +405,8 @@ Browse creators’ releases by format and check modeling or rigging credits and 
 <a id="comics"></a>
 
 ### 📖 Comics & serials
+
+Indexed all 14 posts visible in りんくす’s Tsukuyomi Academy magazine on note and checked their original covers. Eleven comics follow the magazine order. The other three posts cover illustrated dialogue, production and costume designs. Volume 5 and Off Campus now link from Namazu’s profile. [Start with volume 1](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#links-lt-tsukuyomi-01) · [Creator magazine verification](../content/research/2026-12-19/links-lt-tsukuyomi-magazine-index.json)
 
 Episode 18 of AI GIRLS Slice of Life now links to the animated adaptation by 是一只啾咪酱呀. The uploader credits 萤火之森QWQ and reports obtaining the creator’s approval for this noncommercial adaptation. [Episode 18 original](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#ai-girls-upload-18-original) · [Animated adaptation](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1diuazmenk)
 
@@ -635,6 +641,8 @@ Two serials expanded · [冬冰 · AI Relay Station Apartment (23 episodes)](htt
 <a id="desktop-pets"></a>
 
 ### 🐾 Pets & interactive projects
+
+Added JMCAI Comfypet v1.3.1 with pinned publisher documentation and the original Windows and macOS release. The desktop pet uses expressions and color to show instance status. The public distribution page was available. Its linked implementation repository returned 404 at review time. [Comfypet desktop companion](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#allen-jmc-comfypet)
 
 The DSH Plugin Pet entry links to all 14 built-in SVG definitions in the pinned release, including the default blue Blob. Codex Pet links to the tray code that uses the selected pet’s still frame. DeskPet links to the project’s code and artwork terms alongside the pinned Ibera example bundle. [DSH Plugin Pet](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#c-ling-dsh-plugin-pet) · [Codex Pet](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#polaris-codex-pet) · [DeskPet](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#ikentrock-deskpet-cross-platform) · [Source review](../content/research/2026-12-19/desktop-pet-inline-artwork-and-rights.json)
 

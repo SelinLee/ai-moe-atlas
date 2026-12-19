@@ -1,0 +1,36 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "url": "https://note.com/links_lt/n/nb3798ef72232",
+  "publisher": "りんくす",
+  "publisherUrl": "https://note.com/links_lt",
+  "title": "私立　月詠学園の四天王たち①｜４コマ漫画　学園もの",
+  "observedAt": "2026-12-19T09:32:31.392Z",
+  "httpStatus": 200,
+  "htmlSha256": "643cf3f6af67db4c8337c8843d68296cdd189a762ddfbf1b018626ca85a32863",
+  "publishedAt": "2026-04-19T07:00:00.000+09:00",
+  "sourceSeries": {
+    "url": "https://note.com/links_lt/m/maff99fb64176",
+    "sequence": 1,
+    "indexEvidence": {
+      "path": "content/research/2026-12-19/links-lt-tsukuyomi-magazine-index.json",
+      "kind": "browser-metadata-extract",
+      "sha256": "4b7af6396ab4adea31e87b40f2387dfe3c67f7e873f9a8b0093812d223c69887"
+    },
+    "number": 1
+  },
+  "cover": {
+    "url": "https://assets.st-note.com/production/uploads/images/267411215/rectangle_large_type_2_250a061930b25e479a0233fe4baa93c7.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T09:32:35.943Z",
+    "sha256": "0deae1ccb969c28ea8a8947ccd99a658c39833a77329e3661959dd86c3ae981a",
+    "bytes": 218729,
+    "width": 1280,
+    "height": 670,
+    "format": "jpeg",
+    "header": "https://assets.st-note.com/production/uploads/images/267411215/rectangle_large_type_2_250a061930b25e479a0233fe4baa93c7.jpg?width=1200",
+    "share": "https://assets.st-note.com/production/uploads/images/267411215/rectangle_large_type_2_250a061930b25e479a0233fe4baa93c7.jpg?fit=bounds&quality=85&width=1280"
+  },
+  "scope": "The creator magazine lists the original post. The original header matches the public share image; its bytes and SHA-256 were verified in isolated Chrome.",
+  "accessedAt": "2026-12-19T09:32:31.392Z"
+}

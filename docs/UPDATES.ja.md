@@ -16,7 +16,7 @@
 
 **[🧩 可動モデルとリギング](#rigs)** · [欧鲸鲸 · Live2D 作者配布](https://www.bilibili.com/video/BV1djx46iEuH/) · [水原镜 · 青い大きな魚 MMD モデル配布](https://www.aplaybox.com/details/model/j9z4quaACJV1) · [木子悪魔 · 青い小さな魚 VRM の作者公開ページ](https://www.aplaybox.com/details/model/ayXkRzVflmnd)
 
-**[📖 漫画と連載](#comics)** · [AI GIRLS · 初対面 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ · 吉田のハロウィン漫画](https://note.com/chatgpt_ysd/n/n43469edeace1) · [カワムラ · Gemini の自己決定権](https://note.com/chatgpt_ysd/n/na1af2456310d)
+**[📖 漫画と連載](#comics)** · [AI GIRLS · 初対面 · 原作漫画](https://www.bilibili.com/video/BV15Npa6zE44/) · [カワムラ · 吉田のハロウィン漫画](https://note.com/chatgpt_ysd/n/n43469edeace1) · [りんくす · 月詠学園の四天王たち第1回](https://note.com/links_lt/n/nb3798ef72232)
 
 **[🎬 アニメ・動画二次創作](#animations)** · [チャット画面が彼女の世界のすべてだったら](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大きな魚のシェア生活 · 第2期1〜6話まとめ](https://www.bilibili.com/video/BV14F1uzPEPH/) · [第11夜 · 嫌々ながらの竜](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
@@ -35,6 +35,8 @@ SelinLee がコミュニティのキャラクターを基に、AI で三面図�
 <a id="characters"></a>
 
 ### 🎨 キャラクター図鑑
+
+GitHub の2023年デザインカンファレンス記事に載った Mona と Copilot の挿絵2点を確認。いずれも2500 × 2500で、図鑑から該当箇所へのリンクを追加しました。ZipZipPipe の Pixiv 作品集も2件を照合し、『AI娘化』の作者表記・非商用条件と、『一些更新』にある ComfyUI、OpenCode、Kiro の出典を記録しました。 [旧 Copilot の挿絵](https://selinlee.github.io/ai-moe-atlas/ja/characters/github-copilot-retired-mascot/) · [Pixiv の条件確認](../content/research/2026-12-19/zipzippipe-pixiv-gallery-permission-scope.json)
 
 甶丶による ACE Music 娘を収録しました。幻想版の指揮者と科技版の音楽プロデューサーの二形態です。立ち絵6点、三面図2点、補足設定、ちびキャラ、アイコンの計13点を作者の固定版と SHA-256 で確認しました。美術素材は作者表記で CC BY-NC-SA 4.0。原画へリンクし、ac/e の製品バッジの利用条件は別途確認しています。 [ACE Music 娘](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-ace-music/) · [作者の作品集の出典](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-ace-music-character-design)
 
@@ -314,6 +316,8 @@ Kimi 娘のオリジナルロック MV を追加。「雨愛」のクジラ版�
 
 ### 🗨️ スタンプとリアクション画像
 
+『月詠学園』の原記事から人外四天王 LINE スタンプ第2弾・第3弾を確認。それぞれ24点のプレビューと公開カバーを掲載。第2弾はアクシス、アニマ、ナマズ、第3弾はペンタクルとヤヌスです。 [第2弾](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#links-lt-line-volume-two) · [第3弾](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#links-lt-line-volume-three)
+
 りんくすの LINE スタンプ6組を収録。第1弾と日常あいさつは各40点、クリスマス、ゲーム、ネクサス、アクシスは各24点で、計176点のプレビュー番号を確認しました。各組に公式カバーのリンクを掲載し、ネクサスは月詠学園の登場4コマと相互リンクしました。 [第1弾](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#links-lt-line-volume-one) · [日常あいさつ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#links-lt-line-daily-greetings) · [ネクサスのスタンプ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#links-lt-line-nexus-adventures) · [登場4コマ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#links-lt-tsukuyomi-nexus-debut)
 
 AnimaVN の表情差分5セットを追加。DeepSeek と Claude は各10点、Gemini、GPT、千問は各15点です。WebP計65点の SHA-256 を照合し、セットごとのクレジットと利用条件を掲載。 [表情差分5セット](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#animavn-five-character-expressions) · [ファイル確認記録](../content/research/2026-12-17/animavn-five-character-expressions.json)
@@ -401,6 +405,8 @@ Mao绒绒家园 と 狐宫静 の Live2D 原投稿を追加し、神宫凉子 �
 <a id="comics"></a>
 
 ### 📖 漫画と連載
+
+りんくすの note マガジン『月詠学園の四天王たち』で公開を確認した14記事と、そのカバーを収録。11件はマガジンの順番で漫画一覧に追加。残りは対話の番外編、アニメ化の企画資料、衣装設定です。第5回と私生活篇はナマズの図鑑ページからも読めます。 [第1回から読む](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#links-lt-tsukuyomi-01) · [作者マガジンの確認記録](../content/research/2026-12-19/links-lt-tsukuyomi-magazine-index.json)
 
 「AI GIRLS」日常編の第18話と、是一只啾咪酱呀 によるアニメ化を相互リンクしました。投稿者は原作者の萤火之森QWQを記載し、今回の非営利の翻案について事前に了承を得たと説明しています。 [第18話の原作](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#ai-girls-upload-18-original) · [アニメ版](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1diuazmenk)
 
@@ -635,6 +641,8 @@ Claude の短編やインタラクティブ動画、カバーを含む27件を�
 <a id="desktop-pets"></a>
 
 ### 🐾 ペット・インタラクティブ作品
+
+JMCAI Comfypet v1.3.1 を追加。表情と色で ComfyUI の状態を知らせるペットです。公開元の固定版説明と Windows・macOS の配布ページへ案内します。配布ページは閲覧でき、実装リポジトリへのリンクは確認時に404を返しました。 [Comfypet](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#allen-jmc-comfypet)
 
 DSH Plugin Pet の固定版ソースにある内蔵 SVG 14種にリンク。標準の外観は青い Blob です。Codex Pet は選択したペットの静止フレームをトレイに使う実装にリンクしています。DeskPet にはコードと美術素材の利用条件、および Ibera の固定版サンプルへのリンクを掲載しました。 [DSH Plugin Pet](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#c-ling-dsh-plugin-pet) · [Codex Pet](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#polaris-codex-pet) · [DeskPet](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#ikentrock-deskpet-cross-platform) · [出典の確認記録](../content/research/2026-12-19/desktop-pet-inline-artwork-and-rights.json)
 

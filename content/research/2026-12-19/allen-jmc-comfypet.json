@@ -1,0 +1,53 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://github.com/allen-Jmc/comfypet-jmcai-Dist/blob/3e7233a592e4c4649be5f4f27fb8606f2759e56d/README.md",
+  "observedAt": "2026-12-19T09:32:55.678Z",
+  "httpStatus": 200,
+  "publisher": "allen-Jmc",
+  "pinnedDocument": {
+    "url": "https://github.com/allen-Jmc/comfypet-jmcai-Dist/blob/3e7233a592e4c4649be5f4f27fb8606f2759e56d/README.md",
+    "commit": "3e7233a592e4c4649be5f4f27fb8606f2759e56d",
+    "rawUrl": "https://raw.githubusercontent.com/allen-Jmc/comfypet-jmcai-Dist/3e7233a592e4c4649be5f4f27fb8606f2759e56d/README.md",
+    "gitBlobSha": "56e1dffe83f1b90b2b8f2a43a0566ab60fd42278",
+    "bytes": 6004,
+    "sourceSha256": "95fdf1ff1b9dff36842261121e268fee978a1540106249c749cd528335c158c6"
+  },
+  "release": {
+    "assets": [
+      {
+        "digest": "sha256:1d2cf19a2422d248f7a1938fe22c61022a06ba439e8c01b1f312ebc8003b7eb7",
+        "name": "JMCAI-1.3.1-portable.exe",
+        "size": 101149644
+      },
+      {
+        "digest": "sha256:d1b2b6eed1e4670f48f1284999c543acb081ca656aeb77539a84908adfea73b3",
+        "name": "JMCAI-1.3.1-setup.exe",
+        "size": 101423191
+      },
+      {
+        "digest": "sha256:1a0b24da9ebfdba486307fe1c17cebabea1e409b94c562f378cc3632c4c14a45",
+        "name": "JMCAI-1.3.1-universal-mac.zip",
+        "size": 204604348
+      },
+      {
+        "digest": "sha256:19a1f4fcc16959d03376db72404b44908417074ce397d33839ce2dd777443909",
+        "name": "JMCAI-1.3.1.dmg",
+        "size": 211931674
+      }
+    ],
+    "author": "allen-Jmc",
+    "html_url": "https://github.com/allen-Jmc/comfypet-jmcai-Dist/releases/tag/v1.3.1",
+    "name": "1.3.1",
+    "published_at": "2026-10-20T19:34:31Z",
+    "tag_name": "v1.3.1"
+  },
+  "treePaths": [
+    "README.md"
+  ],
+  "implementationRepository": {
+    "url": "https://github.com/allen-Jmc/Comfypet-JMCAI",
+    "status": 404
+  },
+  "scope": "Verified the public pinned distribution README and original release metadata. The README describes the pet’s visual status feedback and lists Windows and macOS packages. The linked implementation repository returned 404 at review time.",
+  "accessedAt": "2026-12-19T09:32:55.678Z"
+}

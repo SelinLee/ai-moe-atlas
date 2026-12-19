@@ -1,0 +1,60 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://brand.github.com/brand-identity/copilot",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T09:30:49.623Z",
+  "previousEvidence": {
+    "path": "content/research/2026-11-27/github-copilot-retired-mascot-original.json",
+    "sha256": "09b4788080cad36a6bbb2459dca9558901839476c43bff6de3d4302ec561d2d2",
+    "kind": "browser-metadata-extract"
+  },
+  "brandGuide": {
+    "section": "https://brand.github.com/brand-identity/copilot#deprecated-copilot-mascot",
+    "htmlSha256": "31326d2160fac18560f168cd7bac6c30fc215d26a21d0fa9a03986fcd0ea1dfa",
+    "accessedAt": "2026-12-19T09:29:30.212Z",
+    "retired": "early 2026"
+  },
+  "historicalPublication": {
+    "url": "https://blog.github.com/engineering/user-experience/exploring-developer-happiness-inclusion-and-productivity-at-githubs-design-conference/",
+    "resolvedCapture": "https://blog.github.com/engineering/exploring-developer-happiness-inclusion-and-productivity-at-githubs-design-conference/",
+    "title": "Exploring developer happiness, inclusion, and productivity at GitHub’s Design Conference",
+    "htmlSha256": "dda30416698fd3e44b9e5497768a712a013fc0fa318037b5d030d111c4dcc675",
+    "httpStatus": 200,
+    "publicationDate": "2023-07-19",
+    "accessedAt": "2026-12-19T09:30:49.623Z",
+    "editorialSubheading": "The Octocat Universe",
+    "speaker": "Cameron Foxly",
+    "editedSummary": "The account of the design talk describes Copilot joining the Octocat Universe as Mona’s assistant. Two article illustrations depict Mona and Copilot.",
+    "section": "https://blog.github.com/engineering/user-experience/exploring-developer-happiness-inclusion-and-productivity-at-githubs-design-conference/#designing-for-joyful-developer-experiences",
+    "artwork": [
+      {
+        "url": "https://blog.github.com/wp-content/uploads/2023/07/253059544-ee940c1a-e582-42d2-9ce2-03f6277400b5-1.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T09:32:49.866Z",
+        "sha256": "5f5216c115999d1d2ee2f106e49c9a4496cdca27cf0d5697d48f3f49aaf44854",
+        "bytes": 2685565,
+        "width": 2500,
+        "height": 2500,
+        "format": "png",
+        "subject": "Mona and Copilot filter notifications."
+      },
+      {
+        "url": "https://blog.github.com/wp-content/uploads/2023/07/253059568-8b6581da-0f60-49e4-930d-4da6139a332d.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T09:32:49.861Z",
+        "sha256": "d76db360cd6095ef2150a767e242d3b2c6799f04d556c626dfca8ea879afb543",
+        "bytes": 2445545,
+        "width": 2500,
+        "height": 2500,
+        "format": "png",
+        "subject": "Hubot, Mona and Copilot complete a task list."
+      }
+    ]
+  },
+  "scope": "Two exact images in the publisher’s 2023 article were verified. The current brand guide directs readers to stop using the retired mascot. The catalog points to the publisher’s article section.",
+  "previousHistory": {
+    "path": "content/research/2026-12-16/github-copilot-retired-mascot-publication-history.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "7625b269c2973f3dca19a4534ac9baf6dbaf64ce13a778c2c247fb944157dc29"
+  }
+}
