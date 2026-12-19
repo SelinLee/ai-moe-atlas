@@ -54645,6 +54645,25 @@
       "height": 1080,
       "bytes": 1107185,
       "sha256": "b4f3297e92222b16065af29cec739ac57e94340fd9812d96b4dac1759a8765ba"
+    },
+    {
+      "publication": "https://www.bilibili.com/video/BV1CyFpzDEub/",
+      "bvid": "BV1CyFpzDEub",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1CyFpzDEub",
+      "observedAt": "2026-12-19T06:20:52.426Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "散り散り/重音テト【官方投稿】",
+      "publisher": "読谷あかね",
+      "publisherId": 3493282275395793,
+      "pubdate": 1770445590,
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/cca8824654428d724a2dc7458aa71a28f9215da4.jpg",
+      "imageObservedAt": "2026-12-19T06:33:24.758Z",
+      "imageHttpStatus": 200,
+      "sha256": "053417d9a16828e01e007aee71faba66594016e6e25bece54b4ee2bb720ae272",
+      "bytes": 100724,
+      "width": 1920,
+      "height": 1080
     }
   ],
   "pending": [
@@ -62443,6 +62462,27 @@
         "sha256": "7115537c722676eede5b19fa8219514fb34c549b2ecf96b54b983ee28ab5678b",
         "kind": "browser-metadata-extract"
       }
+    },
+    {
+      "publication": "https://github.com/A-C0NSTANT/Chirichiri_PV/blob/72be97aa988dbc317429b5b749e1d1ffc355b079/README.md",
+      "kind": "project-preview",
+      "commit": "72be97aa988dbc317429b5b749e1d1ffc355b079",
+      "publisher": "A_CONSTANT",
+      "assetPath": "docs/preview/F0845.png",
+      "imageUrl": "https://raw.githubusercontent.com/A-C0NSTANT/Chirichiri_PV/72be97aa988dbc317429b5b749e1d1ffc355b079/docs/preview/F0845.png",
+      "imageGitBlob": "5e3a9d8e660da2af19979251695f4c57b4a8e8eb",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-19T06:33:24.299Z",
+      "sha256": "f4a3a5d80740b94e6fe2a9e4735caa31473fecce225a17dbdc2dadacd109af68",
+      "bytes": 2619468,
+      "width": 1920,
+      "height": 1080,
+      "imageDeclaration": "![F0845 · 教室群像，前排坐姿与椅背遮挡](docs/preview/F0845.png)",
+      "previewEvidence": {
+        "path": "content/research/2026-12-19/a-constant-chirichiri-pv-reconstruction-cover.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "c7a714f64b666a8093057b40130c3fcf1d742c733307c3b03c8f8a0caa97dc99"
+      }
     }
   ],
   "steamCovers": [
@@ -65085,6 +65125,33 @@
       "imageObservedAt": "2026-12-19T06:09:52.973Z",
       "sha256": "cafe7facb19feddcf873b52c8229e6ad6ce1da27c5c941402867c1a8daa7d125",
       "bytes": 4141,
+      "width": 130,
+      "height": 100
+    },
+    {
+      "publication": "https://www.nicovideo.jp/watch/sm42309316",
+      "videoId": "sm42309316",
+      "httpStatus": 200,
+      "htmlSha256": "f0187d10980014401591ff17a1e03c17c7610e2a237f53042e21147c784640d5",
+      "observedAt": "2026-12-19T06:17:05.907Z",
+      "canonical": "https://www.nicovideo.jp/watch/sm42309316",
+      "shareUrl": "https://www.nicovideo.jp/watch/sm42309316",
+      "sourceTitle": "散り散り / 重音テト",
+      "publisher": "読谷あかね",
+      "publisherId": "118174928",
+      "publisherType": "user",
+      "declared": {
+        "normal": "https://nicovideo.cdn.nimg.jp/thumbnails/42309316/42309316.77570507"
+      },
+      "title": "散り散り / 重音テト",
+      "publishedAt": "2023-06-04T14:50:02+09:00",
+      "publisherUrl": "https://www.nicovideo.jp/user/118174928",
+      "imageUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/42309316/42309316.77570507",
+      "selectedSize": "normal",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-19T06:33:23.864Z",
+      "sha256": "609b1969e0e203d9686d0be4b12cfca475c78b31878b93cc1591224e16da22b0",
+      "bytes": 3318,
       "width": 130,
       "height": 100
     }

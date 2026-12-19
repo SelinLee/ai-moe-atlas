@@ -196,6 +196,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 
 ### 🎵 歌曲
 
+为 A_CONSTANT 的《散り散り》手书补齐読谷あかね与重音テト的原曲出处。收录 2023 年 Niconico 首发和作者 B 站投稿的公开封面，并把首发和同人版本归到同一曲目。 [《散り散り》歌曲条目](https://selinlee.github.io/ai-moe-atlas/zh/songs/#chirichiri-yomitanakane) · [作者 B 站投稿](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#yomitanakane-chirichiri-bilibili)
+
 为四支已经收录的手书与同人 PV 补齐原曲、署名和原发布封面。霓珀Neper 的掌机手书使用 Chenomio 与重音テト的《纯属虚构。》；希茶TVTEA 的御三家手书使用 hya 的《Under My Heel》。正定二次元的 Gemini 同人 PV 链到ぼーかりおどP 的 Niconico 首发，Qalaisa 的二创另补上 Aiobahn +81 的官方 MV。 [纯属虚构。](https://selinlee.github.io/ai-moe-atlas/zh/songs/#fiction-chenomio) · [Under My Heel](https://selinlee.github.io/ai-moe-atlas/zh/songs/#under-my-heel-hya) · [1/6](https://selinlee.github.io/ai-moe-atlas/zh/songs/#one-sixth-out-of-the-gravity) · [天天天国地獄国](https://selinlee.github.io/ai-moe-atlas/zh/songs/#ten-ten-tengoku-jigokukoku) · [原作与封面核验](../content/research/2026-12-19/four-song-originals-and-fan-videos.json)
 
 新增鲸歌不吃鱼的《服务器繁忙，请稍后再试》，并将猫说一般的鲸鱼娘手书关联到《譬如我》原曲。 [服务器繁忙，请稍后再试](https://selinlee.github.io/ai-moe-atlas/zh/songs/#server-busy-try-later) · [譬如我](https://selinlee.github.io/ai-moe-atlas/zh/songs/#for-someone-like-me)
@@ -815,6 +817,8 @@ Hermes 桌宠插件、macOS 精灵帧版等新增项目附固定版说明。
 <a id="sources"></a>
 
 ### 📚 作者作品与出处
+
+收录《散り散り》PV 重建工程的固定版本。可查阅分层渲染、字幕编排、角色署名及三张 1080p 渲染示例。项目的 MIT 条款适用于作者有权授权的内容；预览图提供出处链接。 [制作工程](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#a-constant-chirichiri-pv-reconstruction) · [原作与文件核验](../content/research/2026-12-19/a-constant-chirichiri-pv-reconstruction.json)
 
 补入カワムラ时尚日记第 3 话和りんくす的月咏学园短片制作笔记。两篇都有作者发布页及页面展示的封面链接。 [插画透明背景](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#kawamura-pixai-transparent-background-3) · [月咏学园短片制作](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#links-lt-tsukuyomi-voice-video-production)
 

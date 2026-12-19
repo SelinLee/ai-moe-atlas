@@ -196,6 +196,8 @@ AnimaVN の DeepSeek、Claude、Gemini、GPT、千問のキャラクターカー
 
 ### 🎵 楽曲
 
+A_CONSTANT の「散り散り」二次創作 MV に読谷あかね feat. 重音テトの原曲を関連付けました。2023年のニコニコ初出、作者の Bilibili 公式投稿と、それぞれの公開カバーを案内します。 [楽曲「散り散り」](https://selinlee.github.io/ai-moe-atlas/ja/songs/#chirichiri-yomitanakane) · [作者の Bilibili 投稿](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#yomitanakane-chirichiri-bilibili)
+
 収録済みの二次創作動画4本に、原曲、クレジットと公開カバーへのリンクを追加しました。霓珀Neper の携帯ゲーム機風 MV は Chenomio feat. 重音テトの「フィクションです。」、希茶TVTEA の3人の動画は hya の「Under My Heel」を使用。正定二次元の Gemini 同人 PV にはぼーかりおどPのニコニコ初出、Qalaisa の二次創作には Aiobahn +81 公式 MV へのリンクを掲載。 [フィクションです。](https://selinlee.github.io/ai-moe-atlas/ja/songs/#fiction-chenomio) · [Under My Heel](https://selinlee.github.io/ai-moe-atlas/ja/songs/#under-my-heel-hya) · [1/6](https://selinlee.github.io/ai-moe-atlas/ja/songs/#one-sixth-out-of-the-gravity) · [天天天国地獄国](https://selinlee.github.io/ai-moe-atlas/ja/songs/#ten-ten-tengoku-jigokukoku) · [原曲とカバーの照合](../content/research/2026-12-19/four-song-originals-and-fan-videos.json)
 
 鲸歌不吃鱼 の『サーバーが混み合っています』を追加し、猫说一般 のクジラ娘の動画を原曲『譬如我』と関連付けました。 [サーバーが混み合っています](https://selinlee.github.io/ai-moe-atlas/ja/songs/#server-busy-try-later) · [譬如我](https://selinlee.github.io/ai-moe-atlas/ja/songs/#for-someone-like-me)
@@ -815,6 +817,8 @@ Hermes ペットと macOS スプライト版などを固定版の資料ととも
 <a id="sources"></a>
 
 ### 📚 作者の作品と出典
+
+「散り散り」PV 再構成プロジェクトの固定版を追加しました。レイヤー描画、字幕構成、キャラクターのクレジットと1080pのプレビュー3点を確認できます。MIT の対象は作者が許諾できる素材で、プレビューは公開元へリンクします。 [再構成プロジェクト](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#a-constant-chirichiri-pv-reconstruction) · [原投稿とファイルの照合](../content/research/2026-12-19/a-constant-chirichiri-pv-reconstruction.json)
 
 カワムラの転生日記第3話と、りんくすの月詠学園の短編制作記録を追加しました。両記事の公開ページと、そこに表示されるカバーへリンクします。 [イラストの背景透過](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#kawamura-pixai-transparent-background-3) · [月詠学園の制作記録](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#links-lt-tsukuyomi-voice-video-production)
 

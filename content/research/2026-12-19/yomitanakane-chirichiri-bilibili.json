@@ -1,0 +1,68 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1CyFpzDEub/",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T06:20:52.426Z",
+  "scope": "Verified the creator’s official Bilibili account, upload identity and declared cover with original file SHA-256. Niconico’s original post credits the same creator and Kasane Teto.",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1CyFpzDEub",
+  "sourceSha256": "539c6f9f534d738e0a3dea8ff95cc64db936907cc1bc931b86109cd86b79ebbe",
+  "descriptionSha256": "897f272e21fc00b3f545f7805751d6931d848ea4908b3d0842fe0a7c194eb736",
+  "metadata": {
+    "bvid": "BV1CyFpzDEub",
+    "title": "散り散り/重音テト【官方投稿】",
+    "owner": {
+      "mid": 3493282275395793,
+      "name": "読谷あかね"
+    },
+    "pubdate": 1770445590,
+    "duration": 120
+  },
+  "cover": {
+    "url": "https://i0.hdslb.com/bfs/archive/cca8824654428d724a2dc7458aa71a28f9215da4.jpg",
+    "finalUrl": "https://i0.hdslb.com/bfs/archive/cca8824654428d724a2dc7458aa71a28f9215da4.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T06:33:24.758Z",
+    "sha256": "053417d9a16828e01e007aee71faba66594016e6e25bece54b4ee2bb720ae272",
+    "bytes": 100724,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "originalNiconico": {
+    "watch": "https://www.nicovideo.jp/watch/sm42309316",
+    "htmlSha256": "f0187d10980014401591ff17a1e03c17c7610e2a237f53042e21147c784640d5",
+    "thumbinfo": {
+      "url": "https://ext.nicovideo.jp/api/getthumbinfo/sm42309316",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T06:17:06.205Z",
+      "sha256": "35a137d59aff84c440cb8fb8f93ab35a15c68aaefc40ca93964a2675c2805b51",
+      "status": "ok",
+      "metadata": {
+        "id": "sm42309316",
+        "title": "散り散り / 重音テト",
+        "creator": "読谷あかね",
+        "creatorId": "118174928",
+        "publishedAt": "2023-06-04T14:50:02+09:00",
+        "imageUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/42309316/42309316.77570507",
+        "watchUrl": "https://www.nicovideo.jp/watch/sm42309316"
+      }
+    },
+    "cover": {
+      "url": "https://nicovideo.cdn.nimg.jp/thumbnails/42309316/42309316.77570507",
+      "finalUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/42309316/42309316.77570507",
+      "httpStatus": 200,
+      "observedAt": "2026-12-19T06:33:23.864Z",
+      "sha256": "609b1969e0e203d9686d0be4b12cfca475c78b31878b93cc1591224e16da22b0",
+      "bytes": 3318,
+      "width": 130,
+      "height": 100,
+      "format": "jpeg"
+    }
+  },
+  "credits": {
+    "music": "読谷あかね",
+    "vocals": "重音テト",
+    "illustrationAndVideo": "読谷あかね"
+  },
+  "usage": "external-link-only"
+}

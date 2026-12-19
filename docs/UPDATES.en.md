@@ -196,6 +196,8 @@ Compare how different authors write a character’s voice and reactions. Both ZC
 
 ### 🎵 Songs
 
+Added Yomitan Akane and Kasane Teto’s original recording to A_CONSTANT’s Chirijiri fan MV. The catalog links the 2023 Niconico debut, the artist’s official Bilibili upload and their published covers. [Chirijiri in the song catalog](https://selinlee.github.io/ai-moe-atlas/en/songs/#chirichiri-yomitanakane) · [Artist’s Bilibili upload](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#yomitanakane-chirichiri-bilibili)
+
 Added original releases, credits and published cover links for four existing fan videos. 霓珀Neper’s handheld MV uses Chenomio and Kasane Teto’s “Entirely Fictional,” and 希茶TVTEA’s trio animation uses hya’s “Under My Heel.” 正定二次元’s Gemini PV links to noa’s original Niconico upload, and Qalaisa’s animation links to the official Aiobahn +81 MV. [Entirely Fictional](https://selinlee.github.io/ai-moe-atlas/en/songs/#fiction-chenomio) · [Under My Heel](https://selinlee.github.io/ai-moe-atlas/en/songs/#under-my-heel-hya) · [1/6](https://selinlee.github.io/ai-moe-atlas/en/songs/#one-sixth-out-of-the-gravity) · [天天天国地獄国](https://selinlee.github.io/ai-moe-atlas/en/songs/#ten-ten-tengoku-jigokukoku) · [Release and cover evidence](../content/research/2026-12-19/four-song-originals-and-fan-videos.json)
 
 Added 鲸歌不吃鱼’s Server Busy, Please Try Again and linked 猫说一般’s Whale Girl animatic to the original For Someone Like Me. [Server Busy, Please Try Again](https://selinlee.github.io/ai-moe-atlas/en/songs/#server-busy-try-later) · [For Someone Like Me](https://selinlee.github.io/ai-moe-atlas/en/songs/#for-someone-like-me)
@@ -815,6 +817,8 @@ The LFS hashes for all 106 Whale Girl animations in the pinned seven-character p
 <a id="sources"></a>
 
 ### 📚 Creator works & sources
+
+Added the pinned Chirijiri PV reconstruction project, with layered rendering, lyric timing, character credits and three 1080p examples. The project’s MIT grant covers material the author may license. The catalog links to the published previews. [Reconstruction project](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#a-constant-chirichiri-pv-reconstruction) · [Original releases and file evidence](../content/research/2026-12-19/a-constant-chirichiri-pv-reconstruction.json)
 
 Added episode 3 of Kawamura’s fashion diary and りんくす’s Tsukuyomi Academy production notes. Both entries link to the creator’s article and the cover it displays. [Illustration transparency](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#kawamura-pixai-transparent-background-3) · [Tsukuyomi Academy production notes](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#links-lt-tsukuyomi-voice-video-production)
 

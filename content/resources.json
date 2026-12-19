@@ -226788,9 +226788,9 @@
       "url": "https://www.bilibili.com/video/BV1NQUFzEE5U/",
       "sourceTitle": "【GPT-6.3 Astra+Gemini 4 Neon/AI拟人】国模AI娘们的散り散り",
       "summary": {
-        "zh": "A_CONSTANT 发布的 AI 拟人手书，原投稿标题列出 GPT Astra 与 Gemini Neon。",
-        "en": "A_CONSTANT’s AI personification animation names GPT Astra and Gemini Neon in the original title.",
-        "ja": "A_CONSTANT の AI 擬人化アニメ。原投稿タイトルには GPT Astra と Gemini Neon を記載。"
+        "zh": "A_CONSTANT 重建《散り散り》的镜头、人物分层和字幕，角色设计参考 ZipZipPipe 与甶丶。原曲由読谷あかね创作、重音テト演唱。",
+        "en": "A_CONSTANT reconstructs the shots, character layers and captions of Chirijiri, crediting ZipZipPipe and 甶丶 for character design references. Yomitan Akane’s original features Kasane Teto.",
+        "ja": "A_CONSTANT が「散り散り」のカメラ、キャラクターのレイヤーと字幕を再構成。キャラクターの出典は ZipZipPipe と甶丶。原曲は読谷あかね、歌唱は重音テト。"
       },
       "rights": {
         "zh": "链接原投稿和公开封面。使用角色设计、音乐及其他素材时，按各自的出处条件办理。",
@@ -226830,6 +226830,26 @@
           "role": "uploader-credited-character-design",
           "title": "甶丶",
           "url": "https://github.com/fuzhu-ai-chan"
+        },
+        {
+          "role": "original-music",
+          "title": "読谷あかね feat. 重音テト · 散り散り",
+          "url": "https://www.nicovideo.jp/watch/sm42309316"
+        },
+        {
+          "role": "artist-bilibili-upload",
+          "title": "読谷あかね · 散り散り / 重音テト",
+          "url": "https://www.bilibili.com/video/BV1CyFpzDEub/"
+        },
+        {
+          "role": "creator-pinned-project",
+          "title": "A-C0NSTANT · Chirichiri_PV",
+          "url": "https://github.com/A-C0NSTANT/Chirichiri_PV/blob/72be97aa988dbc317429b5b749e1d1ffc355b079/README.md"
+        },
+        {
+          "role": "asset-notice",
+          "title": "CREDITS.md",
+          "url": "https://github.com/A-C0NSTANT/Chirichiri_PV/blob/72be97aa988dbc317429b5b749e1d1ffc355b079/CREDITS.md"
         }
       ],
       "likes": {
@@ -233318,6 +233338,149 @@
         "attemptedAt": "2026-12-19T05:41:24.471Z",
         "httpStatus": 200,
         "scope": "The creator publication and the responsive article cover were checked. The image was also opened directly and matched by SHA-256."
+      }
+    },
+    {
+      "id": "a-constant-chirichiri-pv-reconstruction",
+      "category": "sources",
+      "title": {
+        "zh": "A_CONSTANT ·《散り散り》PV 重建工程",
+        "en": "A_CONSTANT · Chirichiri PV Reconstruction",
+        "ja": "A_CONSTANT ·「散り散り」PV 再構成プロジェクト"
+      },
+      "summary": {
+        "zh": "作者公开 Python 分层渲染、镜头测量与字幕编排工程。固定版文档展示教室群像、空位回声与字幕墙三张 1080p 示例。",
+        "en": "The creator publishes the Python project for layered rendering, camera measurement and lyric timing. Its pinned README shows three 1080p examples of the classroom ensemble, the empty-seat echo and the lyric wall.",
+        "ja": "Python によるレイヤー描画、カメラ計測、字幕構成の制作プロジェクト。固定版 README で教室の群像、空席の残響、歌詞の壁の1080pプレビュー3点を公開。"
+      },
+      "rights": {
+        "zh": "提供作者的固定版文档与预览出处。MIT 适用于作者有权授权的代码、文档和编排数据；画面里的第三方角色设计、歌词及字体各有使用条件。",
+        "en": "Links to the pinned documentation and previews. MIT covers code, documentation and arrangement data the author may license. Third-party character designs, lyrics and typefaces have their own terms.",
+        "ja": "固定版の文書とプレビューへリンク。MIT は作者が許諾できるコード・文書・構成データが対象です。第三者のキャラクターデザイン・歌詞・書体には個別の条件があります。"
+      },
+      "publisher": "A_CONSTANT",
+      "url": "https://github.com/A-C0NSTANT/Chirichiri_PV/blob/72be97aa988dbc317429b5b749e1d1ffc355b079/README.md",
+      "sourceTitle": "《散り散り》PV 重建",
+      "relations": [
+        {
+          "role": "creator-fan-video",
+          "title": "A_CONSTANT · AI 娘手书《散り散り》",
+          "url": "https://www.bilibili.com/video/BV1NQUFzEE5U/"
+        },
+        {
+          "role": "original-music",
+          "title": "読谷あかね feat. 重音テト · 散り散り",
+          "url": "https://www.nicovideo.jp/watch/sm42309316"
+        },
+        {
+          "role": "artist-bilibili-upload",
+          "title": "読谷あかね · 散り散り / 重音テト",
+          "url": "https://www.bilibili.com/video/BV1CyFpzDEub/"
+        },
+        {
+          "role": "asset-notice",
+          "title": "CREDITS.md",
+          "url": "https://github.com/A-C0NSTANT/Chirichiri_PV/blob/72be97aa988dbc317429b5b749e1d1ffc355b079/CREDITS.md"
+        },
+        {
+          "role": "code-license",
+          "title": "MIT · LICENSE",
+          "url": "https://github.com/A-C0NSTANT/Chirichiri_PV/blob/72be97aa988dbc317429b5b749e1d1ffc355b079/LICENSE"
+        },
+        {
+          "role": "creator-preview-frame",
+          "title": "F0845 · Classroom ensemble",
+          "url": "https://github.com/A-C0NSTANT/Chirichiri_PV/blob/72be97aa988dbc317429b5b749e1d1ffc355b079/docs/preview/F0845.png"
+        },
+        {
+          "role": "creator-preview-frame",
+          "title": "F1098 · Empty seat and echo",
+          "url": "https://github.com/A-C0NSTANT/Chirichiri_PV/blob/72be97aa988dbc317429b5b749e1d1ffc355b079/docs/preview/F1098.png"
+        },
+        {
+          "role": "creator-preview-frame",
+          "title": "F2858 · Lyric wall",
+          "url": "https://github.com/A-C0NSTANT/Chirichiri_PV/blob/72be97aa988dbc317429b5b749e1d1ffc355b079/docs/preview/F2858.png"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-12-15",
+      "publicationDateBasis": "github-commit",
+      "evidence": {
+        "path": "content/research/2026-12-19/a-constant-chirichiri-pv-reconstruction.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "dc5b8b9913f60f89030acecfcea461dd54912db5c5b1213c17e9a9b9bf5db3c1"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T06:33:22.358Z",
+        "httpStatus": 200,
+        "scope": "Publisher-linked GitHub repository verified at the pinned commit. README, license, asset credit and three declared screenshots were checked against Git blobs and SHA-256. The screenshots contain material with separate upstream rights."
+      }
+    },
+    {
+      "id": "yomitanakane-chirichiri-bilibili",
+      "category": "sources",
+      "bvid": "BV1CyFpzDEub",
+      "title": {
+        "zh": "読谷あかね ·《散り散り》B 站官方投稿",
+        "en": "Yomitan Akane · Chirichiri Official Bilibili Upload",
+        "ja": "読谷あかね ·「散り散り」Bilibili 公式投稿"
+      },
+      "summary": {
+        "zh": "読谷あかね在 B 站发布《散り散り》，曲、图与影像由作者制作，由重音テト演唱。原曲最早可追溯到 2023 年的 Niconico 投稿。",
+        "en": "Yomitan Akane’s official Bilibili upload credits Kasane Teto on vocals. The creator made the song, illustration and video. The Niconico publication dates to 2023.",
+        "ja": "読谷あかねによる Bilibili 公式投稿。曲・絵・映像は読谷あかね、歌唱は重音テト。ニコニコの原投稿は2023年に公開。"
+      },
+      "rights": {
+        "zh": "提供作者原帖和公开封面的出处链接。音乐、影像与美术的再利用条件以作者说明为准。",
+        "en": "Links to the creator’s upload and cover. Reuse of music, visuals and artwork follows the relevant creator terms.",
+        "ja": "作者の投稿と公開カバーへリンク。楽曲・映像・イラストの再利用は各権利者の条件に従います。"
+      },
+      "publisher": "読谷あかね",
+      "url": "https://www.bilibili.com/video/BV1CyFpzDEub/",
+      "sourceTitle": "散り散り/重音テト【官方投稿】",
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "読谷あかね",
+          "url": "https://space.bilibili.com/3493282275395793"
+        },
+        {
+          "role": "original-music",
+          "title": "読谷あかね feat. 重音テト · 散り散り",
+          "url": "https://www.nicovideo.jp/watch/sm42309316"
+        },
+        {
+          "role": "creator-fan-video",
+          "title": "A_CONSTANT · AI 娘手书《散り散り》",
+          "url": "https://www.bilibili.com/video/BV1NQUFzEE5U/"
+        },
+        {
+          "role": "creator-pinned-project",
+          "title": "A-C0NSTANT · Chirichiri_PV",
+          "url": "https://github.com/A-C0NSTANT/Chirichiri_PV/blob/72be97aa988dbc317429b5b749e1d1ffc355b079/README.md"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-02-07",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-19/yomitanakane-chirichiri-bilibili.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "f02e769235402d9be90cb6b49d4f4712da0aa46c2e9738b73c1ecc3c027ce98e"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T06:20:52.426Z",
+        "httpStatus": 200,
+        "scope": "Verified the creator’s official Bilibili account, upload identity and declared cover with original file SHA-256. Niconico’s original post credits the same creator and Kasane Teto."
       }
     }
   ],
