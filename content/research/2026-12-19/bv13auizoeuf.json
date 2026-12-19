@@ -1,0 +1,38 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV13AUizoEUF/",
+  "bvid": "BV13AUizoEUF",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV13AUizoEUF",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T08:35:40.083Z",
+  "code": 0,
+  "sourceSha256": "1f99fac9389345c4fb503aae184b0fadb8d5f8ee813af173a4d6f0b77e0972c7",
+  "descriptionSha256": "d0bf4e7c538c7bc2fd2d2df7ceca73dcc4cf444e64c573b4539edc308db83a37",
+  "declaredImage": "https://i2.hdslb.com/bfs/archive/06c670d0ca2eb807624763930df279f3fe8132d0.jpg",
+  "metadata": {
+    "bvid": "BV13AUizoEUF",
+    "title": "GPT龙娘 VS Claude小姐，原来她一直在等加载完成？！",
+    "owner": {
+      "name": "将辰的大肥鱼",
+      "mid": 3707017818540851
+    },
+    "pubdate": 1797608036,
+    "duration": 38
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/06c670d0ca2eb807624763930df279f3fe8132d0.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T08:35:40.881Z",
+    "sha256": "9ddc612ea9c5e89c85df48a56c71b708b3c031fd4857490cf159733e588e1e51",
+    "bytes": 160696,
+    "width": 1280,
+    "height": 720,
+    "format": "jpeg"
+  },
+  "likes": 4,
+  "scope": "The Bilibili view endpoint confirmed upload identity, publisher, publication time, cumulative likes and original cover. The cover bytes were verified. Story notes are limited to the publication text or cover.",
+  "facts": {
+    "descriptionScope": "The creator identifies episode one of AI Brawl, points out the loading circle and discloses AI animation and voice content.",
+    "episode": 1
+  }
+}

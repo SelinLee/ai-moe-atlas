@@ -452,6 +452,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 
 ### 🎬 动画与视频二创
 
+新增 14 条 B 站二创及短片，逐条保存官方累计点赞、北京时间与原投稿封面出处。芝麻凛故事馆《蓝色大肥鱼｜老林家的故事》收录官方合集的 7 条投稿，含第 4 集预告。各集可打开相邻投稿，第 6 集另附作者提到的《悲惨世界》原作。完整榜单现有 2,895 条。 [从第一集看起](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1kksf66edv) · [第六集与原作](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv11ccqz1eab) · [本批点赞快照](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-blue-big-fish-series-and-shorts.json)
+
 收录 10 支 B 站二创，每条保存官方累计点赞、北京时间观测和原投稿封面。本批包括 Eigenia 的原创音乐动画、小克短片、鲸鱼娘试播集、MiMo 娘与两支手书。 [新收录二创](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1tlubz4etl) · [官方点赞快照](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-ten-fan-uploads.json)
 
 12 月 19 日复查全部 133 条到期作品。102 条更新官方累计点赞，31 条因稿件状态无法取得新数据，保留上次有效观测及失败记录。前 20 名中 19 条取得新数据。另核对 2 条投稿标题和 2 个账号昵称的变更，四张投稿封面的文件哈希与前次一致。 [点赞快照与失败记录](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-due-catalog.json)

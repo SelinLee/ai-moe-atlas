@@ -1,0 +1,37 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1RBUBz6EfX/",
+  "bvid": "BV1RBUBz6EfX",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1RBUBz6EfX",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T08:35:23.886Z",
+  "code": 0,
+  "sourceSha256": "a0cc0742978238e040d5676fb7614a439a41b7bf284c426cec0db140c6b796fa",
+  "descriptionSha256": "8188cc03f75d3f14a1f3c42cf610cb9bc9378c3b9776ea37ef2d8632173e9c95",
+  "declaredImage": "https://i0.hdslb.com/bfs/archive/68b0eb3f33b91f58d5c809c8a21dd41209c8e900.jpg",
+  "metadata": {
+    "bvid": "BV1RBUBz6EfX",
+    "title": "抢了大肥鱼的显卡？你们给我等着",
+    "owner": {
+      "name": "AI阿鲁巴",
+      "mid": 125940
+    },
+    "pubdate": 1797669000,
+    "duration": 34
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/68b0eb3f33b91f58d5c809c8a21dd41209c8e900.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T08:35:31.484Z",
+    "sha256": "0d858dbd5848b628408d3fc7bb17b9caee73b5da3c0fa960a9eebacc115fe214",
+    "bytes": 270354,
+    "width": 1672,
+    "height": 940,
+    "format": "jpeg"
+  },
+  "likes": 0,
+  "scope": "The Bilibili view endpoint confirmed upload identity, publisher, publication time, cumulative likes and original cover. The cover bytes were verified. Story notes are limited to the publication text or cover.",
+  "facts": {
+    "descriptionScope": "The uploader describes the premise and credits the tools used for direction, production, filming and graphic design."
+  }
+}

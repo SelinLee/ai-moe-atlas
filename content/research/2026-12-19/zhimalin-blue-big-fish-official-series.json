@@ -1,0 +1,109 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XFUVz8EBT",
+  "httpStatus": 200,
+  "observedAt": "2026-12-19T08:42:36.519Z",
+  "code": 0,
+  "bvid": "BV1XFUVz8EBT",
+  "publisherId": 12184399,
+  "sourceSha256": "bde9003118213beab3ced869f0a05d8cf1b8e0c48373ff1d3e1c37bc4a549e1c",
+  "series": {
+    "id": 9749284,
+    "title": "蓝色大肥鱼｜老林家的故事",
+    "sections": [
+      {
+        "title": "正片",
+        "episodes": [
+          {
+            "bvid": "BV1UpCFzzE3a",
+            "title": "《灶台边，也有一片蓝天》｜蓝色大肥鱼 第5集",
+            "pubdate": 1796734181,
+            "likes": 22
+          },
+          {
+            "bvid": "BV1urkSz2ESv",
+            "title": "复仇者之饭｜蓝色大肥鱼·第四集",
+            "pubdate": 1796635657,
+            "likes": 7
+          },
+          {
+            "bvid": "BV1f2kzzaEg8",
+            "title": "翘班吧，大小姐！｜蓝色大肥鱼·第三集",
+            "pubdate": 1796276198,
+            "likes": 19
+          },
+          {
+            "bvid": "BV1CaWQ61EYZ",
+            "title": "蓝色大肥鱼2",
+            "pubdate": 1794446458,
+            "likes": 28
+          },
+          {
+            "bvid": "BV1KKsf66EDV",
+            "title": "蓝色大肥鱼",
+            "pubdate": 1793247837,
+            "likes": 72
+          },
+          {
+            "bvid": "BV11cCQz1EaB",
+            "title": "街垒上的晚餐｜蓝色大肥鱼·第六集",
+            "pubdate": 1797221254,
+            "likes": 14
+          },
+          {
+            "bvid": "BV1XFUVz8EBT",
+            "title": "妈妈要失业了？！这次来的新同事，好像有点不对劲……｜蓝色大肥鱼·第七集",
+            "pubdate": 1797668162,
+            "likes": 4
+          }
+        ]
+      }
+    ]
+  },
+  "officialPlaylist": "https://space.bilibili.com/12184399/lists/9749284?type=season",
+  "sequence": [
+    {
+      "episode": 1,
+      "bvid": "BV1KKsf66EDV",
+      "title": "蓝色大肥鱼",
+      "pubdate": 1793247837
+    },
+    {
+      "episode": 2,
+      "bvid": "BV1CaWQ61EYZ",
+      "title": "蓝色大肥鱼2",
+      "pubdate": 1794446458
+    },
+    {
+      "episode": 3,
+      "bvid": "BV1f2kzzaEg8",
+      "title": "翘班吧，大小姐！｜蓝色大肥鱼·第三集",
+      "pubdate": 1796276198
+    },
+    {
+      "episode": 4,
+      "bvid": "BV1urkSz2ESv",
+      "title": "复仇者之饭｜蓝色大肥鱼·第四集",
+      "pubdate": 1796635657
+    },
+    {
+      "episode": 5,
+      "bvid": "BV1UpCFzzE3a",
+      "title": "《灶台边，也有一片蓝天》｜蓝色大肥鱼 第5集",
+      "pubdate": 1796734181
+    },
+    {
+      "episode": 6,
+      "bvid": "BV11cCQz1EaB",
+      "title": "街垒上的晚餐｜蓝色大肥鱼·第六集",
+      "pubdate": 1797221254
+    },
+    {
+      "episode": 7,
+      "bvid": "BV1XFUVz8EBT",
+      "title": "妈妈要失业了？！这次来的新同事，好像有点不对劲……｜蓝色大肥鱼·第七集",
+      "pubdate": 1797668162
+    }
+  ],
+  "scope": "The Bilibili view endpoint returns the uploader’s official series roster. Store the platform order and the episode sequence separately, using the uploader’s numbered titles and opening episodes in publication order."
+}

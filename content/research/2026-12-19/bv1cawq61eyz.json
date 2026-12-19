@@ -1,0 +1,49 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1CaWQ61EYZ/",
+  "bvid": "BV1CaWQ61EYZ",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1CaWQ61EYZ",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T08:43:58.558Z",
+  "code": 0,
+  "sourceSha256": "596c19f8ff9b781f62cad771bb2ea981847d898e9db55062b816ffef7933c26a",
+  "descriptionSha256": "c603485c76ef9a6dfc33c61b808f1d04387ad97d458d67852da49f29538ea755",
+  "declaredImage": "https://i0.hdslb.com/bfs/archive/45b33734b1d49689992f6f076b5843a51ad59734.jpg",
+  "metadata": {
+    "bvid": "BV1CaWQ61EYZ",
+    "title": "蓝色大肥鱼2",
+    "owner": {
+      "name": "芝麻凛故事馆",
+      "mid": 12184399
+    },
+    "pubdate": 1794446458,
+    "duration": 360
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/45b33734b1d49689992f6f076b5843a51ad59734.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T08:44:01.865Z",
+    "sha256": "42c01f697d0a5362047e3be9a89b98449a7ecaffd44d086fc2773172e42f9073",
+    "bytes": 256171,
+    "width": 1672,
+    "height": 940,
+    "format": "jpeg"
+  },
+  "likes": 28,
+  "scope": "The Bilibili view endpoint confirmed upload identity, publisher, publication time, cumulative likes and original cover. The cover bytes were verified. Story notes are limited to the publication text or cover.",
+  "facts": {
+    "episode": 2,
+    "descriptionScope": "The uploader recounts episode one and describes the contest over the last bowl of rice."
+  },
+  "series": {
+    "seasonId": 9749284,
+    "episode": 2,
+    "playlist": "https://space.bilibili.com/12184399/lists/9749284?type=season",
+    "playlistTitle": "蓝色大肥鱼2",
+    "rosterEvidence": {
+      "path": "content/research/2026-12-19/zhimalin-blue-big-fish-official-series.json",
+      "sha256": "a3ed311ed56acf2eeab188e3075e2fb7a3516f59fe10443d04bdf1610521432b",
+      "kind": "browser-metadata-extract"
+    }
+  }
+}

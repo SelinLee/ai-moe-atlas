@@ -1,0 +1,49 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1f2kzzaEg8/",
+  "bvid": "BV1f2kzzaEg8",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1f2kzzaEg8",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T08:43:58.559Z",
+  "code": 0,
+  "sourceSha256": "7d8ffdf65f6caefeb49b2c777b78bcd5aeb77c5630c4587252e6f506239f7e09",
+  "descriptionSha256": "1c4f9be29e8b986ec626739546c4d282567260b790f50adaef7fe4b216d641cb",
+  "declaredImage": "https://i2.hdslb.com/bfs/archive/ffdcbc69ab209e3267d6dd333107456c34f35d05.jpg",
+  "metadata": {
+    "bvid": "BV1f2kzzaEg8",
+    "title": "翘班吧，大小姐！｜蓝色大肥鱼·第三集",
+    "owner": {
+      "name": "芝麻凛故事馆",
+      "mid": 12184399
+    },
+    "pubdate": 1796276198,
+    "duration": 189
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/ffdcbc69ab209e3267d6dd333107456c34f35d05.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T08:43:59.566Z",
+    "sha256": "7560cebaa345f5259495c6d65fe9eec07e2ffa232795ef18f9ee83be540825b1",
+    "bytes": 323567,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "likes": 19,
+  "scope": "The Bilibili view endpoint confirmed upload identity, publisher, publication time, cumulative likes and original cover. The cover bytes were verified. Story notes are limited to the publication text or cover.",
+  "facts": {
+    "episode": 3,
+    "descriptionScope": "The publisher explicitly names episode three and describes the broken rice cooker, red carpet and Claude."
+  },
+  "series": {
+    "seasonId": 9749284,
+    "episode": 3,
+    "playlist": "https://space.bilibili.com/12184399/lists/9749284?type=season",
+    "playlistTitle": "翘班吧，大小姐！｜蓝色大肥鱼·第三集",
+    "rosterEvidence": {
+      "path": "content/research/2026-12-19/zhimalin-blue-big-fish-official-series.json",
+      "sha256": "a3ed311ed56acf2eeab188e3075e2fb7a3516f59fe10443d04bdf1610521432b",
+      "kind": "browser-metadata-extract"
+    }
+  }
+}

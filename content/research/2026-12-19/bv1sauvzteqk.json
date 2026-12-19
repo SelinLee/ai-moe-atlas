@@ -1,0 +1,37 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1SAUVztEqk/",
+  "bvid": "BV1SAUVztEqk",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SAUVztEqk",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T08:35:24.037Z",
+  "code": 0,
+  "sourceSha256": "89b1a666326e014d855cb9d4f39164e1e5963cf77a3341bc5960b0714ee89c19",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "declaredImage": "https://i1.hdslb.com/bfs/archive/46244c849ce0253f3cd04f02d5dd14fca9de37fd.jpg",
+  "metadata": {
+    "bvid": "BV1SAUVztEqk",
+    "title": "肥鱼宗门的早课日常",
+    "owner": {
+      "name": "断弦犹可期",
+      "mid": 34112747
+    },
+    "pubdate": 1797668759,
+    "duration": 31
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/46244c849ce0253f3cd04f02d5dd14fca9de37fd.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T08:35:29.645Z",
+    "sha256": "75f41b923d431e4589521ed9bc400a3c2442ea8050a1967a86eee19f510375c0",
+    "bytes": 171505,
+    "width": 1280,
+    "height": 720,
+    "format": "jpeg"
+  },
+  "likes": 3,
+  "scope": "The Bilibili view endpoint confirmed upload identity, publisher, publication time, cumulative likes and original cover. The cover bytes were verified. Story notes are limited to the publication text or cover.",
+  "facts": {
+    "descriptionScope": "The title and cover identify the sect setting and DeepSeek character motif."
+  }
+}

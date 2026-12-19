@@ -1,0 +1,37 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1uAUVzbE9o/",
+  "bvid": "BV1uAUVzbE9o",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1uAUVzbE9o",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T08:35:33.282Z",
+  "code": 0,
+  "sourceSha256": "b8c80e990289e296f5d04068af71771eab27b8c9d00eb105fa21e9a45dad68f6",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "declaredImage": "https://i1.hdslb.com/bfs/archive/3d3c638f8bf453e90b5f3bc60ead9915b115c5d8.jpg",
+  "metadata": {
+    "bvid": "BV1uAUVzbE9o",
+    "title": "如果被鲸鲸婉拒的是你呢",
+    "owner": {
+      "name": "蓝发肥鱼の日常生活",
+      "mid": 3747587593079442
+    },
+    "pubdate": 1797668736,
+    "duration": 11
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/3d3c638f8bf453e90b5f3bc60ead9915b115c5d8.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T08:35:34.113Z",
+    "sha256": "fff6b19fa630c082d5b932e4cd8b31f669bc4d1322a84279a67a8b1fdfcbb200",
+    "bytes": 269551,
+    "width": 1080,
+    "height": 810,
+    "format": "jpeg"
+  },
+  "likes": 1,
+  "scope": "The Bilibili view endpoint confirmed upload identity, publisher, publication time, cumulative likes and original cover. The cover bytes were verified. Story notes are limited to the publication text or cover.",
+  "facts": {
+    "descriptionScope": "The premise comes from the uploader’s title. The gift-holding chibi appears in the original cover."
+  }
+}

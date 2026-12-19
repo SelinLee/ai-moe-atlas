@@ -1,0 +1,37 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1BGUzz7ErK/",
+  "bvid": "BV1BGUzz7ErK",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1BGUzz7ErK",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T08:35:33.316Z",
+  "code": 0,
+  "sourceSha256": "1386cf34d3c94d79f88d8f366c4ae0b8a0c637e3d7ac1b4bb09f022247251c6e",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "declaredImage": "https://i0.hdslb.com/bfs/archive/d4bb38a1e6710eb981ab6d856261496305bc911a.jpg",
+  "metadata": {
+    "bvid": "BV1BGUzz7ErK",
+    "title": "下雪了，和鲸鲸一起玩雪吧！୧₍˄·͈༝·͈˄₎୨",
+    "owner": {
+      "name": "爱丽丝的小白兔",
+      "mid": 11096547
+    },
+    "pubdate": 1797668400,
+    "duration": 64
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/d4bb38a1e6710eb981ab6d856261496305bc911a.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T08:35:34.474Z",
+    "sha256": "eea0292656d69a31777bf1851a099367a4878efd2dc7d598fcabb4de9704941f",
+    "bytes": 323761,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg"
+  },
+  "likes": 3,
+  "scope": "The Bilibili view endpoint confirmed upload identity, publisher, publication time, cumulative likes and original cover. The cover bytes were verified. Story notes are limited to the publication text or cover.",
+  "facts": {
+    "descriptionScope": "The winter setting is named in the upload title and shown on the cover."
+  }
+}

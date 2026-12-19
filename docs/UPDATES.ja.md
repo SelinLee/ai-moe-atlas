@@ -452,6 +452,8 @@ Workfine の制作回顧、カワムラ と Ali の AI 4コマなど、作者の
 
 ### 🎬 アニメ・動画二次創作
 
+Bilibili の二次創作と短編14件に、公式の累計いいね数・北京時間の観測日時・元投稿のカバー出典を追加しました。芝麻凛故事馆 の『青い大きな魚』公式リスト7件を収録。第4話の予告を含み、前後の投稿へ移動できます。第6話には作者が挙げた原作『レ・ミゼラブル』へのリンクも掲載。ランキング全体は2,895件です。 [第1話から見る](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1kksf66edv) · [第6話と原作](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv11ccqz1eab) · [今回のいいね観測](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-blue-big-fish-series-and-shorts.json)
+
 Bilibili の二次創作10件を追加し、公式累計いいね、北京時間の観測記録、原投稿のカバーを保存しました。Eigenia のオリジナル音楽アニメ、小克の短編、クジラ娘のパイロット、MiMo 娘と手描きMV2本を収録。 [追加した二次創作](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1tlubz4etl) · [公式いいねの記録](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-ten-fan-uploads.json)
 
 12月19日に確認期限を迎えた133件をすべて再確認しました。102件の累計いいね数を更新し、取得できなかった31件は直近の有効値と今回の失敗記録を保持。上位20件では19件を更新しました。投稿タイトル2件と投稿者の表示名2件の変更を確認し、4件のカバーのハッシュは前回と一致しました。 [いいね数と取得失敗の記録](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-due-catalog.json)

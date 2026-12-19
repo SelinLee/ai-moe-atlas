@@ -1,0 +1,49 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1urkSz2ESv/",
+  "bvid": "BV1urkSz2ESv",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1urkSz2ESv",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T08:43:46.511Z",
+  "code": 0,
+  "sourceSha256": "d842b0dc2fb092142af8e3bf1c9be8cc43edb4107b5023e3471bc60e81a6d8f5",
+  "descriptionSha256": "77b51560d9c7ee554bee5af880df9a44d5b6fbd2fae1b572cee6e54d33fb96d3",
+  "declaredImage": "https://i1.hdslb.com/bfs/archive/c5900d513cc25c9aa76472b0a70d24866c77d3cf.jpg",
+  "metadata": {
+    "bvid": "BV1urkSz2ESv",
+    "title": "复仇者之饭｜蓝色大肥鱼·第四集",
+    "owner": {
+      "name": "芝麻凛故事馆",
+      "mid": 12184399
+    },
+    "pubdate": 1796635657,
+    "duration": 77
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/c5900d513cc25c9aa76472b0a70d24866c77d3cf.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T08:43:56.667Z",
+    "sha256": "3ae6af324933efdf6c95abba0ee47dc6a4555b9b03a0a4127e04ae2eaee5e820",
+    "bytes": 373308,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "likes": 7,
+  "scope": "The Bilibili view endpoint confirmed upload identity, publisher, publication time, cumulative likes and original cover. The cover bytes were verified. Story notes are limited to the publication text or cover.",
+  "facts": {
+    "episode": 4,
+    "descriptionScope": "The uploader explicitly calls this episode-four post a parody promotional trailer."
+  },
+  "series": {
+    "seasonId": 9749284,
+    "episode": 4,
+    "playlist": "https://space.bilibili.com/12184399/lists/9749284?type=season",
+    "playlistTitle": "复仇者之饭｜蓝色大肥鱼·第四集",
+    "rosterEvidence": {
+      "path": "content/research/2026-12-19/zhimalin-blue-big-fish-official-series.json",
+      "sha256": "a3ed311ed56acf2eeab188e3075e2fb7a3516f59fe10443d04bdf1610521432b",
+      "kind": "browser-metadata-extract"
+    }
+  }
+}

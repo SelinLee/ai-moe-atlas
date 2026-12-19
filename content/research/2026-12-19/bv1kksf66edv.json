@@ -1,0 +1,49 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1KKsf66EDV/",
+  "bvid": "BV1KKsf66EDV",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1KKsf66EDV",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T08:44:03.759Z",
+  "code": 0,
+  "sourceSha256": "271b3b188b7d08a8cf18fec9803c086bd7989106a9ce5fff715bff52112631ad",
+  "descriptionSha256": "8d4742f47048712ea583808f3b02d1a8d067822be800550f5fe80766966a3f91",
+  "declaredImage": "https://i1.hdslb.com/bfs/archive/92bb33342eaaef0af1af2cfe1009a2e5988963ad.jpg",
+  "metadata": {
+    "bvid": "BV1KKsf66EDV",
+    "title": "蓝色大肥鱼",
+    "owner": {
+      "name": "芝麻凛故事馆",
+      "mid": 12184399
+    },
+    "pubdate": 1793247837,
+    "duration": 312
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/92bb33342eaaef0af1af2cfe1009a2e5988963ad.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T08:44:04.824Z",
+    "sha256": "23ba2be601bd301de2d72c1dca1adeb19f68b26427f248e18573bf45ccb07873",
+    "bytes": 435521,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg"
+  },
+  "likes": 72,
+  "scope": "The Bilibili view endpoint confirmed upload identity, publisher, publication time, cumulative likes and original cover. The cover bytes were verified. Story notes are limited to the publication text or cover.",
+  "facts": {
+    "episode": 1,
+    "descriptionScope": "The original post describes the robot arriving at Lin Xu’s home. Episode two’s recap identifies this event as the preceding story."
+  },
+  "series": {
+    "seasonId": 9749284,
+    "episode": 1,
+    "playlist": "https://space.bilibili.com/12184399/lists/9749284?type=season",
+    "playlistTitle": "蓝色大肥鱼",
+    "rosterEvidence": {
+      "path": "content/research/2026-12-19/zhimalin-blue-big-fish-official-series.json",
+      "sha256": "a3ed311ed56acf2eeab188e3075e2fb7a3516f59fe10443d04bdf1610521432b",
+      "kind": "browser-metadata-extract"
+    }
+  }
+}

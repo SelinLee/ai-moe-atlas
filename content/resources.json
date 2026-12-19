@@ -236538,6 +236538,946 @@
         "attemptedAt": "2026-12-19T07:55:20.212Z",
         "scope": "The pinned original illustration matches the collection SHA-256. The pinned rig and artwork terms match their Git blobs. The public demo loaded a layer and matches the pinned rig configuration after accounting for deployed WebP texture paths."
       }
+    },
+    {
+      "id": "bv1rbubz6efx",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "抢了大肥鱼的显卡？你们给我等着",
+        "en": "You took Big Fish’s graphics card?",
+        "ja": "大きな魚のグラボを奪ったの？"
+      },
+      "sourceTitle": "抢了大肥鱼的显卡？你们给我等着",
+      "bvid": "BV1RBUBz6EfX",
+      "url": "https://www.bilibili.com/video/BV1RBUBz6EfX/",
+      "publisher": "AI阿鲁巴",
+      "summary": {
+        "zh": "AI阿鲁巴发布的短片，以大肥鱼的显卡被抢为开场。投稿说明列出导演、拍摄和平面设计的工具署名。",
+        "en": "AI阿鲁巴 opens the short with Big Fish’s graphics card being taken. The upload notes list the tools credited for direction, filming and graphic design.",
+        "ja": "AI阿鲁巴 の短編。大きな魚がグラフィックボードを奪われる場面から始まる。投稿の説明欄に監督・撮影・グラフィック制作で使ったツールの記載がある。"
+      },
+      "rights": {
+        "zh": "图鉴提供原投稿、发布者和封面入口。视频画面、音频及角色素材的再使用依各权利方说明。",
+        "en": "Links lead to the original upload, uploader and cover. Reuse of footage, audio and character artwork follows the applicable rights holders’ terms.",
+        "ja": "元の投稿、投稿者、カバーの出典にリンク。映像・音声・キャラクター素材の再利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-12-19",
+      "publishedAt": "2026-12-19T08:30:00.000Z",
+      "publicationDateBasis": "bilibili-view-api",
+      "durationSeconds": 34,
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "AI阿鲁巴",
+          "url": "https://space.bilibili.com/125940"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T08:35:23.886Z",
+        "httpStatus": 200,
+        "scope": "The Bilibili view endpoint confirmed upload identity, publisher, publication time, cumulative likes and original cover. The cover bytes were verified. Story notes are limited to the publication text or cover."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1rbubz6efx.json",
+        "sha256": "2e676c5fac333bbfb1183570bc0f0899591f30e41abeaf6925824fb70ca83cf7",
+        "kind": "browser-metadata-extract"
+      },
+      "likes": {
+        "count": 0,
+        "observedAt": "2026-12-19T08:35:23.886Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1RBUBz6EfX",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-blue-big-fish-series-and-shorts.json",
+          "sha256": "29155df4f6138df5f839f87cdea25487b8a1bf92a6b4b1ddbbf20296294fa2b8",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1sauvzteqk",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "肥鱼宗门的早课日常",
+        "en": "Morning class at the Big Fish sect",
+        "ja": "大きな魚の門派の朝稽古"
+      },
+      "sourceTitle": "肥鱼宗门的早课日常",
+      "bvid": "BV1SAUVztEqk",
+      "url": "https://www.bilibili.com/video/BV1SAUVztEqk/",
+      "publisher": "断弦犹可期",
+      "summary": {
+        "zh": "大肥鱼来到修仙宗门的早课。原封面展示列队的 Q 版角色与 DeepSeek 宗门旗。",
+        "en": "Big Fish attends morning class at a cultivation sect. The upload cover shows chibi characters lined up beneath DeepSeek banners.",
+        "ja": "大きな魚が仙術を学ぶ門派の朝稽古に参加する短編。原投稿のカバーには、DeepSeek の旗の下に並ぶちびキャラが描かれている。"
+      },
+      "rights": {
+        "zh": "图鉴提供原投稿、发布者和封面入口。视频画面、音频及角色素材的再使用依各权利方说明。",
+        "en": "Links lead to the original upload, uploader and cover. Reuse of footage, audio and character artwork follows the applicable rights holders’ terms.",
+        "ja": "元の投稿、投稿者、カバーの出典にリンク。映像・音声・キャラクター素材の再利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-12-19",
+      "publishedAt": "2026-12-19T08:25:59.000Z",
+      "publicationDateBasis": "bilibili-view-api",
+      "durationSeconds": 31,
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "断弦犹可期",
+          "url": "https://space.bilibili.com/34112747"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T08:35:24.037Z",
+        "httpStatus": 200,
+        "scope": "The Bilibili view endpoint confirmed upload identity, publisher, publication time, cumulative likes and original cover. The cover bytes were verified. Story notes are limited to the publication text or cover."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1sauvzteqk.json",
+        "sha256": "cbcd17f3eb0a60b8d7cece988fdd22f3451e8a3e7f0a6837ebe85955160cb210",
+        "kind": "browser-metadata-extract"
+      },
+      "likes": {
+        "count": 3,
+        "observedAt": "2026-12-19T08:35:24.037Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SAUVztEqk",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-blue-big-fish-series-and-shorts.json",
+          "sha256": "29155df4f6138df5f839f87cdea25487b8a1bf92a6b4b1ddbbf20296294fa2b8",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1uauvzbe9o",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "如果被鲸鲸婉拒的是你呢",
+        "en": "What if Jingjing turned you down?",
+        "ja": "もしジンジンにやんわり断られたら"
+      },
+      "sourceTitle": "如果被鲸鲸婉拒的是你呢",
+      "bvid": "BV1uAUVzbE9o",
+      "url": "https://www.bilibili.com/video/BV1uAUVzbE9o/",
+      "publisher": "蓝发肥鱼の日常生活",
+      "summary": {
+        "zh": "蓝发肥鱼の日常生活发布的 11 秒小短片，以鲸鲸婉拒对方为题。原封面是抱着礼物的 Q 版鲸鱼娘。",
+        "en": "An 11-second short from 蓝发肥鱼の日常生活 about Jingjing gently turning someone down. The cover shows a chibi whale girl holding a gift.",
+        "ja": "蓝发肥鱼の日常生活 が投稿した11秒の短編。ジンジンが相手をやんわり断る場面を題材にした作品で、カバーではちびクジラ娘が贈り物を抱えている。"
+      },
+      "rights": {
+        "zh": "图鉴提供原投稿、发布者和封面入口。视频画面、音频及角色素材的再使用依各权利方说明。",
+        "en": "Links lead to the original upload, uploader and cover. Reuse of footage, audio and character artwork follows the applicable rights holders’ terms.",
+        "ja": "元の投稿、投稿者、カバーの出典にリンク。映像・音声・キャラクター素材の再利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-12-19",
+      "publishedAt": "2026-12-19T08:25:36.000Z",
+      "publicationDateBasis": "bilibili-view-api",
+      "durationSeconds": 11,
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "蓝发肥鱼の日常生活",
+          "url": "https://space.bilibili.com/3747587593079442"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T08:35:33.282Z",
+        "httpStatus": 200,
+        "scope": "The Bilibili view endpoint confirmed upload identity, publisher, publication time, cumulative likes and original cover. The cover bytes were verified. Story notes are limited to the publication text or cover."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1uauvzbe9o.json",
+        "sha256": "fa44d21033d11ad58e6335307837b88350d633f608e6b5cdc3d713b5b5daa19d",
+        "kind": "browser-metadata-extract"
+      },
+      "likes": {
+        "count": 1,
+        "observedAt": "2026-12-19T08:35:33.282Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1uAUVzbE9o",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-blue-big-fish-series-and-shorts.json",
+          "sha256": "29155df4f6138df5f839f87cdea25487b8a1bf92a6b4b1ddbbf20296294fa2b8",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1bguzz7erk",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "下雪了，和鲸鲸一起玩雪吧！",
+        "en": "It’s snowing. Let’s play with Jingjing!",
+        "ja": "雪だ、ジンジンと雪遊びしよう！"
+      },
+      "sourceTitle": "下雪了，和鲸鲸一起玩雪吧！୧₍˄·͈༝·͈˄₎୨",
+      "bvid": "BV1BGUzz7ErK",
+      "url": "https://www.bilibili.com/video/BV1BGUzz7ErK/",
+      "publisher": "爱丽丝的小白兔",
+      "summary": {
+        "zh": "爱丽丝的小白兔发布的鲸鲸雪天短片。原封面用两个 Q 版角色和雪人呈现玩雪场景。",
+        "en": "A snowy Jingjing short posted by 爱丽丝的小白兔. The cover sets the scene with two chibi characters and a snowman.",
+        "ja": "爱丽丝的小白兔 が投稿した、ジンジンの雪遊び短編。元のカバーには2人のちびキャラと雪だるまが登場する。"
+      },
+      "rights": {
+        "zh": "图鉴提供原投稿、发布者和封面入口。视频画面、音频及角色素材的再使用依各权利方说明。",
+        "en": "Links lead to the original upload, uploader and cover. Reuse of footage, audio and character artwork follows the applicable rights holders’ terms.",
+        "ja": "元の投稿、投稿者、カバーの出典にリンク。映像・音声・キャラクター素材の再利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-12-19",
+      "publishedAt": "2026-12-19T08:20:00.000Z",
+      "publicationDateBasis": "bilibili-view-api",
+      "durationSeconds": 64,
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "爱丽丝的小白兔",
+          "url": "https://space.bilibili.com/11096547"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T08:35:33.316Z",
+        "httpStatus": 200,
+        "scope": "The Bilibili view endpoint confirmed upload identity, publisher, publication time, cumulative likes and original cover. The cover bytes were verified. Story notes are limited to the publication text or cover."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1bguzz7erk.json",
+        "sha256": "b537fe5482f370953520d4748cf05f02afea5c1e95af91944fc7a5a55c459179",
+        "kind": "browser-metadata-extract"
+      },
+      "likes": {
+        "count": 3,
+        "observedAt": "2026-12-19T08:35:33.316Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1BGUzz7ErK",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-blue-big-fish-series-and-shorts.json",
+          "sha256": "29155df4f6138df5f839f87cdea25487b8a1bf92a6b4b1ddbbf20296294fa2b8",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1xfuvz8ebt",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "蓝色大肥鱼第 7 集 · 家里来了位新同事",
+        "en": "Blue Big Fish, episode 7 · A new coworker comes home",
+        "ja": "青い大きな魚 第7話 · 家に来た新しい同僚"
+      },
+      "sourceTitle": "妈妈要失业了？！这次来的新同事，好像有点不对劲……｜蓝色大肥鱼·第七集",
+      "bvid": "BV1XFUVz8EBT",
+      "url": "https://www.bilibili.com/video/BV1XFUVz8EBT/",
+      "publisher": "芝麻凛故事馆",
+      "summary": {
+        "zh": "芝麻凛故事馆的《蓝色大肥鱼》第 7 集。家里来了位随叫随到的新同事，大肥鱼担心自己要失业，也渐渐留意到对方的秘密。",
+        "en": "Episode seven of 芝麻凛故事馆’s Blue Big Fish. A new coworker is always on call, and Big Fish starts to worry about losing her job as she notices the newcomer’s secret.",
+        "ja": "芝麻凛故事馆 の『青い大きな魚』第7話。いつでも呼べる新しい同僚が家に来て、大きな魚は失職を心配しながら相手の秘密に気づき始める。"
+      },
+      "rights": {
+        "zh": "图鉴提供原投稿、发布者和封面入口。视频画面、音频及角色素材的再使用依各权利方说明。",
+        "en": "Links lead to the original upload, uploader and cover. Reuse of footage, audio and character artwork follows the applicable rights holders’ terms.",
+        "ja": "元の投稿、投稿者、カバーの出典にリンク。映像・音声・キャラクター素材の再利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-12-19",
+      "publishedAt": "2026-12-19T08:16:02.000Z",
+      "publicationDateBasis": "bilibili-view-api",
+      "durationSeconds": 362,
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "芝麻凛故事馆",
+          "url": "https://space.bilibili.com/12184399"
+        },
+        {
+          "role": "official-series-playlist",
+          "title": "蓝色大肥鱼｜老林家的故事",
+          "url": "https://space.bilibili.com/12184399/lists/9749284?type=season"
+        },
+        {
+          "role": "earlier-episode",
+          "title": "街垒上的晚餐｜蓝色大肥鱼·第六集",
+          "url": "https://www.bilibili.com/video/BV11cCQz1EaB/"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T08:35:36.272Z",
+        "httpStatus": 200,
+        "scope": "The Bilibili view endpoint confirmed upload identity, publisher, publication time, cumulative likes and original cover. The cover bytes were verified. Story notes are limited to the publication text or cover."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1xfuvz8ebt.json",
+        "sha256": "f400601373a8e86a4509fe9330c5cc69a2680c8b12190fa2b8c2bfd3985a9608",
+        "kind": "browser-metadata-extract"
+      },
+      "likes": {
+        "count": 4,
+        "observedAt": "2026-12-19T08:35:36.272Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XFUVz8EBT",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-blue-big-fish-series-and-shorts.json",
+          "sha256": "29155df4f6138df5f839f87cdea25487b8a1bf92a6b4b1ddbbf20296294fa2b8",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1gsu5zaedx",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "世纪之战 · DeepSeek 对阵 Claude",
+        "en": "Battle of the century · DeepSeek vs. Claude",
+        "ja": "世紀の対決 · DeepSeek 対 Claude"
+      },
+      "sourceTitle": "【AI动画】世纪之战！DeepSeek VS Claude （为什么说Kling4.5是神）",
+      "bvid": "BV1gsU5zAEdx",
+      "url": "https://www.bilibili.com/video/BV1gsU5zAEdx/",
+      "publisher": "再喂一口就唱歌",
+      "summary": {
+        "zh": "再喂一口就唱歌发布的奇幻战斗动画。投稿说明从一场唱歌对决写起，画面以橙金色魔法与深蓝海洋交锋为设定。",
+        "en": "A fantasy battle animation by 再喂一口就唱歌. The upload description starts with a singing challenge and sets the clash against orange-gold magic and a deep-blue ocean.",
+        "ja": "再喂一口就唱歌 のファンタジーバトル。投稿の説明は歌の勝負から始まり、橙色の魔法と深い青の海がぶつかる場面を描く。"
+      },
+      "rights": {
+        "zh": "图鉴提供原投稿、发布者和封面入口。视频画面、音频及角色素材的再使用依各权利方说明。",
+        "en": "Links lead to the original upload, uploader and cover. Reuse of footage, audio and character artwork follows the applicable rights holders’ terms.",
+        "ja": "元の投稿、投稿者、カバーの出典にリンク。映像・音声・キャラクター素材の再利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-12-19",
+      "publishedAt": "2026-12-19T04:41:38.000Z",
+      "publicationDateBasis": "bilibili-view-api",
+      "durationSeconds": 46,
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "再喂一口就唱歌",
+          "url": "https://space.bilibili.com/3706926105888935"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T08:35:36.262Z",
+        "httpStatus": 200,
+        "scope": "The Bilibili view endpoint confirmed upload identity, publisher, publication time, cumulative likes and original cover. The cover bytes were verified. Story notes are limited to the publication text or cover."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1gsu5zaedx.json",
+        "sha256": "9ad75d860406deeb6f929c2259d02eac0ab463c99bf71bac3e815907f2737e61",
+        "kind": "browser-metadata-extract"
+      },
+      "likes": {
+        "count": 6,
+        "observedAt": "2026-12-19T08:35:36.262Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1gsU5zAEdx",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-blue-big-fish-series-and-shorts.json",
+          "sha256": "29155df4f6138df5f839f87cdea25487b8a1bf92a6b4b1ddbbf20296294fa2b8",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv14euqzsevv",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "AI 娘小剧场 · 氢基米遇到新版本",
+        "en": "AI Girls Mini Theater · Helium meets a new version",
+        "ja": "AI 娘ミニ劇場 · ヘリウム、新バージョンに出会う"
+      },
+      "sourceTitle": "谷歌突袭上线 Gemini 4 Helium！氢基米惨遭优化？！【Ai娘小剧场】",
+      "bvid": "BV14eUqzsEvV",
+      "url": "https://www.bilibili.com/video/BV14eUqzsEvV/",
+      "publisher": "月下暗影丶",
+      "summary": {
+        "zh": "月下暗影丶发布的 Gemini 拟人小剧场。投稿以「氢基米」遇到角色更替为情节，原封面呈现两位拟人角色。",
+        "en": "A Gemini personification skit posted by 月下暗影丶. Its premise is a character change for Helium, with two personified characters pictured on the cover.",
+        "ja": "月下暗影丶 による Gemini 擬人化の小劇場。ヘリウムがキャラクター交代に直面する設定で、元のカバーには2人の擬人化キャラが登場する。"
+      },
+      "rights": {
+        "zh": "图鉴提供原投稿、发布者和封面入口。视频画面、音频及角色素材的再使用依各权利方说明。",
+        "en": "Links lead to the original upload, uploader and cover. Reuse of footage, audio and character artwork follows the applicable rights holders’ terms.",
+        "ja": "元の投稿、投稿者、カバーの出典にリンク。映像・音声・キャラクター素材の再利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-12-19",
+      "publishedAt": "2026-12-18T20:29:31.000Z",
+      "publicationDateBasis": "bilibili-view-api",
+      "durationSeconds": 56,
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "月下暗影丶",
+          "url": "https://space.bilibili.com/43944095"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T08:35:40.081Z",
+        "httpStatus": 200,
+        "scope": "The Bilibili view endpoint confirmed upload identity, publisher, publication time, cumulative likes and original cover. The cover bytes were verified. Story notes are limited to the publication text or cover."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-19/bv14euqzsevv.json",
+        "sha256": "5692395083c1a62f53a995fab0ad5518872cf2e9903290bbef412fe26a0776fc",
+        "kind": "browser-metadata-extract"
+      },
+      "likes": {
+        "count": 128,
+        "observedAt": "2026-12-19T08:35:40.081Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV14eUqzsEvV",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-blue-big-fish-series-and-shorts.json",
+          "sha256": "29155df4f6138df5f839f87cdea25487b8a1bf92a6b4b1ddbbf20296294fa2b8",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv13auizoeuf",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "AI 大乱斗第 1 集 · GPT 龙娘对阵 Claude",
+        "en": "AI Brawl, episode 1 · GPT Dragon Girl vs. Claude",
+        "ja": "AI 大乱闘 第1話 · GPT の竜娘 対 Claude"
+      },
+      "sourceTitle": "GPT龙娘 VS Claude小姐，原来她一直在等加载完成？！",
+      "bvid": "BV13AUizoEUF",
+      "url": "https://www.bilibili.com/video/BV13AUizoEUF/",
+      "publisher": "将辰的大肥鱼",
+      "summary": {
+        "zh": "将辰的大肥鱼发布的《AI 大乱斗》首集。GPT 龙娘手指上的加载圆圈是作者提示的伏笔，投稿说明注明动画、配音及虚构的战斗设定。",
+        "en": "The first AI Brawl episode from 将辰的大肥鱼. The creator points to the loading circle on GPT Dragon Girl’s fingertip as a clue and describes the animation, voice work and fictional battle setup.",
+        "ja": "将辰的大肥鱼 による『AI 大乱闘』第1話。GPT の竜娘の指先にあるロード表示が作者の示す伏線。説明欄にアニメ・音声の制作と架空の対決設定が記されている。"
+      },
+      "rights": {
+        "zh": "图鉴提供原投稿、发布者和封面入口。视频画面、音频及角色素材的再使用依各权利方说明。",
+        "en": "Links lead to the original upload, uploader and cover. Reuse of footage, audio and character artwork follows the applicable rights holders’ terms.",
+        "ja": "元の投稿、投稿者、カバーの出典にリンク。映像・音声・キャラクター素材の再利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-12-18",
+      "publishedAt": "2026-12-18T15:33:56.000Z",
+      "publicationDateBasis": "bilibili-view-api",
+      "durationSeconds": 38,
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "将辰的大肥鱼",
+          "url": "https://space.bilibili.com/3707017818540851"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T08:35:40.083Z",
+        "httpStatus": 200,
+        "scope": "The Bilibili view endpoint confirmed upload identity, publisher, publication time, cumulative likes and original cover. The cover bytes were verified. Story notes are limited to the publication text or cover."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-19/bv13auizoeuf.json",
+        "sha256": "15195317e4dbe37926f3dfa7675d258388b8654f46b187bff6fb20fdd7259ccd",
+        "kind": "browser-metadata-extract"
+      },
+      "likes": {
+        "count": 4,
+        "observedAt": "2026-12-19T08:35:40.083Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV13AUizoEUF",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-blue-big-fish-series-and-shorts.json",
+          "sha256": "29155df4f6138df5f839f87cdea25487b8a1bf92a6b4b1ddbbf20296294fa2b8",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1upcfzze3a",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "蓝色大肥鱼第 5 集 · 灶台边，也有一片蓝天",
+        "en": "Blue Big Fish, episode 5 · Blue sky from the kitchen",
+        "ja": "青い大きな魚 第5話 · 台所にも青い空"
+      },
+      "sourceTitle": "灶台边，也有一片蓝天｜蓝色大肥鱼 第5集",
+      "bvid": "BV1UpCFzzE3a",
+      "url": "https://www.bilibili.com/video/BV1UpCFzzE3a/",
+      "publisher": "芝麻凛故事馆",
+      "summary": {
+        "zh": "小肥鱼跟着拎黑箱子的老林来到海边。箱里是一架木头飞机，机翼上的蓝鲸是小满小时候画的。",
+        "en": "The little fish follows Old Lin and his black case to the seaside. Inside is a wooden plane with a blue whale that Xiaoman painted as a child.",
+        "ja": "小さな魚は黒い箱を持った老林を追って海辺へ。箱の中は木の飛行機で、翼の青いクジラは幼い頃の小満が描いたものだった。"
+      },
+      "rights": {
+        "zh": "图鉴提供原投稿、发布者和封面入口。视频画面、音频及角色素材的再使用依各权利方说明。",
+        "en": "Links lead to the original upload, uploader and cover. Reuse of footage, audio and character artwork follows the applicable rights holders’ terms.",
+        "ja": "元の投稿、投稿者、カバーの出典にリンク。映像・音声・キャラクター素材の再利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-12-08",
+      "publishedAt": "2026-12-08T12:49:41.000Z",
+      "publicationDateBasis": "bilibili-view-api",
+      "durationSeconds": 212,
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "芝麻凛故事馆",
+          "url": "https://space.bilibili.com/12184399"
+        },
+        {
+          "role": "official-series-playlist",
+          "title": "蓝色大肥鱼｜老林家的故事",
+          "url": "https://space.bilibili.com/12184399/lists/9749284?type=season"
+        },
+        {
+          "role": "earlier-episode",
+          "title": "复仇者之饭｜蓝色大肥鱼·第四集",
+          "url": "https://www.bilibili.com/video/BV1urkSz2ESv/"
+        },
+        {
+          "role": "related-series-episode",
+          "title": "街垒上的晚餐｜蓝色大肥鱼·第六集",
+          "url": "https://www.bilibili.com/video/BV11cCQz1EaB/"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T08:43:46.492Z",
+        "httpStatus": 200,
+        "scope": "The Bilibili view endpoint confirmed upload identity, publisher, publication time, cumulative likes and original cover. The cover bytes were verified. Story notes are limited to the publication text or cover."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1upcfzze3a.json",
+        "sha256": "2b8faaa54f46b495edfb6eb8d13593412ce88668341bc766d9566df9ee84116b",
+        "kind": "browser-metadata-extract"
+      },
+      "likes": {
+        "count": 22,
+        "observedAt": "2026-12-19T08:43:46.492Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1UpCFzzE3a",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-blue-big-fish-series-and-shorts.json",
+          "sha256": "29155df4f6138df5f839f87cdea25487b8a1bf92a6b4b1ddbbf20296294fa2b8",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1urksz2esv",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "蓝色大肥鱼第 4 集预告 · 复仇者之饭",
+        "en": "Blue Big Fish, episode 4 teaser · Avengers of the dinner table",
+        "ja": "青い大きな魚 第4話予告 · アベンジャーズのご飯"
+      },
+      "sourceTitle": "复仇者之饭｜蓝色大肥鱼·第四集",
+      "bvid": "BV1urkSz2ESv",
+      "url": "https://www.bilibili.com/video/BV1urkSz2ESv/",
+      "publisher": "芝麻凛故事馆",
+      "summary": {
+        "zh": "芝麻凛故事馆把第 4 集的饭桌故事做成一支《复仇者联盟》风格的预告。",
+        "en": "芝麻凛故事馆 presents the episode-four dinner-table story as an Avengers-style teaser.",
+        "ja": "芝麻凛故事馆 が第4話の食卓の物語を『アベンジャーズ』風の予告に仕立てた。"
+      },
+      "rights": {
+        "zh": "图鉴提供原投稿、发布者和封面入口。视频画面、音频及角色素材的再使用依各权利方说明。",
+        "en": "Links lead to the original upload, uploader and cover. Reuse of footage, audio and character artwork follows the applicable rights holders’ terms.",
+        "ja": "元の投稿、投稿者、カバーの出典にリンク。映像・音声・キャラクター素材の再利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-12-07",
+      "publishedAt": "2026-12-07T09:27:37.000Z",
+      "publicationDateBasis": "bilibili-view-api",
+      "durationSeconds": 77,
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "芝麻凛故事馆",
+          "url": "https://space.bilibili.com/12184399"
+        },
+        {
+          "role": "official-series-playlist",
+          "title": "蓝色大肥鱼｜老林家的故事",
+          "url": "https://space.bilibili.com/12184399/lists/9749284?type=season"
+        },
+        {
+          "role": "earlier-episode",
+          "title": "翘班吧，大小姐！｜蓝色大肥鱼·第三集",
+          "url": "https://www.bilibili.com/video/BV1f2kzzaEg8/"
+        },
+        {
+          "role": "related-series-episode",
+          "title": "《灶台边，也有一片蓝天》｜蓝色大肥鱼 第5集",
+          "url": "https://www.bilibili.com/video/BV1UpCFzzE3a/"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T08:43:46.511Z",
+        "httpStatus": 200,
+        "scope": "The Bilibili view endpoint confirmed upload identity, publisher, publication time, cumulative likes and original cover. The cover bytes were verified. Story notes are limited to the publication text or cover."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1urksz2esv.json",
+        "sha256": "e8e96170280855c631fd202ae7fe99f3d19e09e81d942e065f6dc2faf891926c",
+        "kind": "browser-metadata-extract"
+      },
+      "likes": {
+        "count": 7,
+        "observedAt": "2026-12-19T08:43:46.511Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1urkSz2ESv",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-blue-big-fish-series-and-shorts.json",
+          "sha256": "29155df4f6138df5f839f87cdea25487b8a1bf92a6b4b1ddbbf20296294fa2b8",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1f2kzzaeg8",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "蓝色大肥鱼第 3 集 · 翘班吧，大小姐！",
+        "en": "Blue Big Fish, episode 3 · Let’s skip work, miss!",
+        "ja": "青い大きな魚 第3話 · お嬢さま、仕事を抜け出そう！"
+      },
+      "sourceTitle": "翘班吧，大小姐！｜蓝色大肥鱼·第三集",
+      "bvid": "BV1f2kzzaEg8",
+      "url": "https://www.bilibili.com/video/BV1f2kzzaEg8/",
+      "publisher": "芝麻凛故事馆",
+      "summary": {
+        "zh": "家里的电饭锅坏了。母女俩出门修锅时，小肥鱼的饭盆滚上红毯，引来克劳德小姐。",
+        "en": "The rice cooker breaks. On the way to get it fixed, the little fish’s rice bowl rolls onto a red carpet and catches Claude’s attention.",
+        "ja": "炊飯器が壊れ、母娘は修理に出かける。小さな魚のお茶碗がレッドカーペットに転がり込み、クロードお嬢さまの目に留まる。"
+      },
+      "rights": {
+        "zh": "图鉴提供原投稿、发布者和封面入口。视频画面、音频及角色素材的再使用依各权利方说明。",
+        "en": "Links lead to the original upload, uploader and cover. Reuse of footage, audio and character artwork follows the applicable rights holders’ terms.",
+        "ja": "元の投稿、投稿者、カバーの出典にリンク。映像・音声・キャラクター素材の再利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-12-03",
+      "publishedAt": "2026-12-03T05:36:38.000Z",
+      "publicationDateBasis": "bilibili-view-api",
+      "durationSeconds": 189,
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "芝麻凛故事馆",
+          "url": "https://space.bilibili.com/12184399"
+        },
+        {
+          "role": "official-series-playlist",
+          "title": "蓝色大肥鱼｜老林家的故事",
+          "url": "https://space.bilibili.com/12184399/lists/9749284?type=season"
+        },
+        {
+          "role": "earlier-episode",
+          "title": "蓝色大肥鱼2",
+          "url": "https://www.bilibili.com/video/BV1CaWQ61EYZ/"
+        },
+        {
+          "role": "related-series-episode",
+          "title": "复仇者之饭｜蓝色大肥鱼·第四集",
+          "url": "https://www.bilibili.com/video/BV1urkSz2ESv/"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T08:43:58.559Z",
+        "httpStatus": 200,
+        "scope": "The Bilibili view endpoint confirmed upload identity, publisher, publication time, cumulative likes and original cover. The cover bytes were verified. Story notes are limited to the publication text or cover."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1f2kzzaeg8.json",
+        "sha256": "52df00bc0b9e57b3cd3ffe6e0c656ae6eca9e9a247101714379d7a8a1d646d0e",
+        "kind": "browser-metadata-extract"
+      },
+      "likes": {
+        "count": 19,
+        "observedAt": "2026-12-19T08:43:58.559Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1f2kzzaEg8",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-blue-big-fish-series-and-shorts.json",
+          "sha256": "29155df4f6138df5f839f87cdea25487b8a1bf92a6b4b1ddbbf20296294fa2b8",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1cawq61eyz",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "蓝色大肥鱼第 2 集 · 最后一碗饭",
+        "en": "Blue Big Fish, episode 2 · The last bowl of rice",
+        "ja": "青い大きな魚 第2話 · 最後の一杯"
+      },
+      "sourceTitle": "蓝色大肥鱼2",
+      "bvid": "BV1CaWQ61EYZ",
+      "url": "https://www.bilibili.com/video/BV1CaWQ61EYZ/",
+      "publisher": "芝麻凛故事馆",
+      "summary": {
+        "zh": "从医院回来的小满推开门，撞见大肥鱼和林序绕着桌子争抢最后一碗饭。",
+        "en": "Xiaoman returns from the hospital to find Big Fish and Lin Xu circling the table, competing for the last bowl of rice.",
+        "ja": "病院から帰った小満は、大きな魚と林序が最後の一杯をめぐって食卓の周りを駆け回るのを目撃する。"
+      },
+      "rights": {
+        "zh": "图鉴提供原投稿、发布者和封面入口。视频画面、音频及角色素材的再使用依各权利方说明。",
+        "en": "Links lead to the original upload, uploader and cover. Reuse of footage, audio and character artwork follows the applicable rights holders’ terms.",
+        "ja": "元の投稿、投稿者、カバーの出典にリンク。映像・音声・キャラクター素材の再利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-11-12",
+      "publishedAt": "2026-11-12T01:20:58.000Z",
+      "publicationDateBasis": "bilibili-view-api",
+      "durationSeconds": 360,
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "芝麻凛故事馆",
+          "url": "https://space.bilibili.com/12184399"
+        },
+        {
+          "role": "official-series-playlist",
+          "title": "蓝色大肥鱼｜老林家的故事",
+          "url": "https://space.bilibili.com/12184399/lists/9749284?type=season"
+        },
+        {
+          "role": "earlier-episode",
+          "title": "蓝色大肥鱼",
+          "url": "https://www.bilibili.com/video/BV1KKsf66EDV/"
+        },
+        {
+          "role": "related-series-episode",
+          "title": "翘班吧，大小姐！｜蓝色大肥鱼·第三集",
+          "url": "https://www.bilibili.com/video/BV1f2kzzaEg8/"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T08:43:58.558Z",
+        "httpStatus": 200,
+        "scope": "The Bilibili view endpoint confirmed upload identity, publisher, publication time, cumulative likes and original cover. The cover bytes were verified. Story notes are limited to the publication text or cover."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1cawq61eyz.json",
+        "sha256": "397d25e938286f5f479acf77399fb72f730a329de5b0f44d6f591c0c247af51f",
+        "kind": "browser-metadata-extract"
+      },
+      "likes": {
+        "count": 28,
+        "observedAt": "2026-12-19T08:43:58.558Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1CaWQ61EYZ",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-blue-big-fish-series-and-shorts.json",
+          "sha256": "29155df4f6138df5f839f87cdea25487b8a1bf92a6b4b1ddbbf20296294fa2b8",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1kksf66edv",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "蓝色大肥鱼第 1 集 · 家里来了个机器人",
+        "en": "Blue Big Fish, episode 1 · A robot comes home",
+        "ja": "青い大きな魚 第1話 · 家にロボットが来た"
+      },
+      "sourceTitle": "蓝色大肥鱼",
+      "bvid": "BV1KKsf66EDV",
+      "url": "https://www.bilibili.com/video/BV1KKsf66EDV/",
+      "publisher": "芝麻凛故事馆",
+      "summary": {
+        "zh": "林序家新来的机器人大肥鱼会顶嘴，也爱偷吃白米饭。一场意外后，林序和老周试着修好她。",
+        "en": "Lin Xu’s new household robot Big Fish talks back and sneaks bites of rice. After an accident, Lin Xu and Old Zhou try to repair her.",
+        "ja": "林序の家に来たロボットの大きな魚は口答えもするし、白ご飯もつまみ食いする。事故の後、林序と老周は彼女を修理しようとする。"
+      },
+      "rights": {
+        "zh": "图鉴提供原投稿、发布者和封面入口。视频画面、音频及角色素材的再使用依各权利方说明。",
+        "en": "Links lead to the original upload, uploader and cover. Reuse of footage, audio and character artwork follows the applicable rights holders’ terms.",
+        "ja": "元の投稿、投稿者、カバーの出典にリンク。映像・音声・キャラクター素材の再利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-10-29",
+      "publishedAt": "2026-10-29T04:23:57.000Z",
+      "publicationDateBasis": "bilibili-view-api",
+      "durationSeconds": 312,
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "芝麻凛故事馆",
+          "url": "https://space.bilibili.com/12184399"
+        },
+        {
+          "role": "official-series-playlist",
+          "title": "蓝色大肥鱼｜老林家的故事",
+          "url": "https://space.bilibili.com/12184399/lists/9749284?type=season"
+        },
+        {
+          "role": "related-series-episode",
+          "title": "蓝色大肥鱼2",
+          "url": "https://www.bilibili.com/video/BV1CaWQ61EYZ/"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T08:44:03.759Z",
+        "httpStatus": 200,
+        "scope": "The Bilibili view endpoint confirmed upload identity, publisher, publication time, cumulative likes and original cover. The cover bytes were verified. Story notes are limited to the publication text or cover."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1kksf66edv.json",
+        "sha256": "ebde28a8524403003eb1149e5d295ca4518c8ac7e3ceff8d00cd111ac950e467",
+        "kind": "browser-metadata-extract"
+      },
+      "likes": {
+        "count": 72,
+        "observedAt": "2026-12-19T08:44:03.759Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1KKsf66EDV",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-blue-big-fish-series-and-shorts.json",
+          "sha256": "29155df4f6138df5f839f87cdea25487b8a1bf92a6b4b1ddbbf20296294fa2b8",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv11ccqz1eab",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "蓝色大肥鱼第 6 集 · 街垒上的晚餐",
+        "en": "Blue Big Fish, episode 6 · Supper on the barricade",
+        "ja": "青い大きな魚 第6話 · バリケードの晩ご飯"
+      },
+      "sourceTitle": "街垒上的晚餐｜蓝色大肥鱼·第六集",
+      "bvid": "BV11cCQz1EaB",
+      "url": "https://www.bilibili.com/video/BV11cCQz1EaB/",
+      "publisher": "芝麻凛故事馆",
+      "summary": {
+        "zh": "社区戏剧节上，大肥鱼一家排演自己的《悲惨世界》。克劳德饰演追捕犯人的警探，小肥鱼把半块面包留给了妈妈。",
+        "en": "The family stages its own take on Les Misérables for the community theater festival. Claude plays a pursuing detective, and the little fish saves half a piece of bread for her mother.",
+        "ja": "地域の演劇祭で、大きな魚の一家が自分たちの『レ・ミゼラブル』を上演する。クロードは犯人を追う刑事を演じ、小さな魚は母にパンの半分を残す。"
+      },
+      "rights": {
+        "zh": "图鉴提供原投稿、发布者和封面入口。视频画面、音频及角色素材的再使用依各权利方说明。",
+        "en": "Links lead to the original upload, uploader and cover. Reuse of footage, audio and character artwork follows the applicable rights holders’ terms.",
+        "ja": "元の投稿、投稿者、カバーの出典にリンク。映像・音声・キャラクター素材の再利用は各権利者の条件に従います。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-12-14",
+      "publishedAt": "2026-12-14T04:07:34.000Z",
+      "publicationDateBasis": "bilibili-view-api",
+      "durationSeconds": 387,
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "芝麻凛故事馆",
+          "url": "https://space.bilibili.com/12184399"
+        },
+        {
+          "role": "official-series-playlist",
+          "title": "蓝色大肥鱼｜老林家的故事",
+          "url": "https://space.bilibili.com/12184399/lists/9749284?type=season"
+        },
+        {
+          "role": "earlier-episode",
+          "title": "《灶台边，也有一片蓝天》｜蓝色大肥鱼 第5集",
+          "url": "https://www.bilibili.com/video/BV1UpCFzzE3a/"
+        },
+        {
+          "role": "related-series-episode",
+          "title": "妈妈要失业了？！这次来的新同事，好像有点不对劲……｜蓝色大肥鱼·第七集",
+          "url": "https://www.bilibili.com/video/BV1XFUVz8EBT/"
+        },
+        {
+          "role": "adapted-work",
+          "title": "Victor Hugo · Les Misérables",
+          "url": "https://www.gutenberg.org/ebooks/135"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T08:44:03.748Z",
+        "httpStatus": 200,
+        "scope": "The Bilibili view endpoint confirmed upload identity, publisher, publication time, cumulative likes and original cover. The cover bytes were verified. Story notes are limited to the publication text or cover."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-19/bv11ccqz1eab.json",
+        "sha256": "8a9e3399ac13bf072fe6483d0f2a43e94cd403acdce0a1485162b7ec8b261a61",
+        "kind": "browser-metadata-extract"
+      },
+      "likes": {
+        "count": 14,
+        "observedAt": "2026-12-19T08:44:03.748Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV11cCQz1EaB",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-blue-big-fish-series-and-shorts.json",
+          "sha256": "29155df4f6138df5f839f87cdea25487b8a1bf92a6b4b1ddbbf20296294fa2b8",
+          "kind": "browser-metadata-extract"
+        }
+      }
     }
   ],
   "interactiveStarEvidence": {

@@ -1,0 +1,37 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV14eUqzsEvV/",
+  "bvid": "BV14eUqzsEvV",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV14eUqzsEvV",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T08:35:40.081Z",
+  "code": 0,
+  "sourceSha256": "456b1489cf5c50134e2b1ec22c0f678a1866a9adf0dce938761238b607b342fa",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "declaredImage": "https://i0.hdslb.com/bfs/archive/e565b51dc2b241220cafe5bb456a4c21fc246f73.jpg",
+  "metadata": {
+    "bvid": "BV14eUqzsEvV",
+    "title": "谷歌突袭上线 Gemini 4 Helium！氢基米惨遭优化？！【Ai娘小剧场】",
+    "owner": {
+      "name": "月下暗影丶",
+      "mid": 43944095
+    },
+    "pubdate": 1797625771,
+    "duration": 56
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/e565b51dc2b241220cafe5bb456a4c21fc246f73.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T08:35:40.528Z",
+    "sha256": "bf79a209273bb462e393bb333968590008d94f0ba324d93806250740988fd407",
+    "bytes": 375178,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "likes": 128,
+  "scope": "The Bilibili view endpoint confirmed upload identity, publisher, publication time, cumulative likes and original cover. The cover bytes were verified. Story notes are limited to the publication text or cover.",
+  "facts": {
+    "descriptionScope": "The publisher labels the upload an AI Girls skit. The product names in its title are treated as elements of the story."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1UpCFzzE3a/",
+  "bvid": "BV1UpCFzzE3a",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1UpCFzzE3a",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T08:43:46.492Z",
+  "code": 0,
+  "sourceSha256": "e33c8beca9bd7d266af41617421c50ca24ff1fc4c93481b364afa6d598217177",
+  "descriptionSha256": "fe2e199594d28be1189f7fc5a9cc4c7b8c44bfe26b2f97399e888868f9e380c6",
+  "declaredImage": "https://i2.hdslb.com/bfs/archive/d1261195619a20a070f42600692404e53da82b6d.jpg",
+  "metadata": {
+    "bvid": "BV1UpCFzzE3a",
+    "title": "灶台边，也有一片蓝天｜蓝色大肥鱼 第5集",
+    "owner": {
+      "name": "芝麻凛故事馆",
+      "mid": 12184399
+    },
+    "pubdate": 1796734181,
+    "duration": 212
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/d1261195619a20a070f42600692404e53da82b6d.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T08:43:51.903Z",
+    "sha256": "7e5e96a6cfcc80c372ecedf97a31c94264590e3cb4d1a6c6670ada9d1748b518",
+    "bytes": 246874,
+    "width": 1672,
+    "height": 940,
+    "format": "jpeg"
+  },
+  "likes": 22,
+  "scope": "The Bilibili view endpoint confirmed upload identity, publisher, publication time, cumulative likes and original cover. The cover bytes were verified. Story notes are limited to the publication text or cover.",
+  "facts": {
+    "episode": 5,
+    "descriptionScope": "The publisher labels it episode five and describes the seaside, wooden plane and childhood whale drawing."
+  },
+  "series": {
+    "seasonId": 9749284,
+    "episode": 5,
+    "playlist": "https://space.bilibili.com/12184399/lists/9749284?type=season",
+    "playlistTitle": "《灶台边，也有一片蓝天》｜蓝色大肥鱼 第5集",
+    "rosterEvidence": {
+      "path": "content/research/2026-12-19/zhimalin-blue-big-fish-official-series.json",
+      "sha256": "a3ed311ed56acf2eeab188e3075e2fb7a3516f59fe10443d04bdf1610521432b",
+      "kind": "browser-metadata-extract"
+    }
+  }
+}

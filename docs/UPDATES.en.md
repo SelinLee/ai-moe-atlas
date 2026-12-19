@@ -452,6 +452,8 @@ Six Gemini side stories by 萤火之森QWQ have been verified, including the cre
 
 ### 🎬 Animation & fan videos
 
+Added 14 Bilibili fan shorts and animations with official cumulative likes, Beijing observation times and original cover links. All seven uploads in 芝麻凛故事馆’s Blue Big Fish playlist are now indexed, including the episode-four teaser. Each entry links adjacent uploads, and episode six links the source novel, Les Misérables. The full ranking now has 2,895 entries. [Start with episode one](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1kksf66edv) · [Episode six and its source](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv11ccqz1eab) · [Like snapshot](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-blue-big-fish-series-and-shorts.json)
+
 Added ten Bilibili fan uploads with verified cumulative likes, Beijing-time observations and original covers. The batch includes Eigenia’s original animated MV, a Claude short, a Whale Girl pilot, MiMo Girl and two fan MVs. [New fan uploads](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1tlubz4etl) · [Official like snapshot](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-ten-fan-uploads.json)
 
 On December 19, the atlas checked all 133 uploads due for review. Bilibili returned updated cumulative likes for 102 uploads, including 19 of the top 20. The other 31 retain their last verified counts and the latest failure records. Two upload title edits and two account name changes were verified. All four cover hashes match the previous captures. [Like snapshot and failures](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-due-catalog.json)

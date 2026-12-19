@@ -1,0 +1,37 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1gsU5zAEdx/",
+  "bvid": "BV1gsU5zAEdx",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1gsU5zAEdx",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T08:35:36.262Z",
+  "code": 0,
+  "sourceSha256": "fd111a50f2ff46d61d945c49556be1d2021a1043a10669025318637f0237d09a",
+  "descriptionSha256": "53a289e3e6984bd8d4994c1950d96d9967b280f9a68b07664a7d575dc4c6ebb9",
+  "declaredImage": "https://i2.hdslb.com/bfs/archive/204cdb7a5ca3afd3774db92365affccdf6cf12f0.jpg",
+  "metadata": {
+    "bvid": "BV1gsU5zAEdx",
+    "title": "【AI动画】世纪之战！DeepSeek VS Claude （为什么说Kling4.5是神）",
+    "owner": {
+      "name": "再喂一口就唱歌",
+      "mid": 3706926105888935
+    },
+    "pubdate": 1797655298,
+    "duration": 46
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/204cdb7a5ca3afd3774db92365affccdf6cf12f0.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T08:35:38.280Z",
+    "sha256": "425b55d6ad0f860f8350897dab216f0affbe627499b63b74a05df1c8f09f4ee8",
+    "bytes": 180625,
+    "width": 1900,
+    "height": 1068,
+    "format": "jpeg"
+  },
+  "likes": 6,
+  "scope": "The Bilibili view endpoint confirmed upload identity, publisher, publication time, cumulative likes and original cover. The cover bytes were verified. Story notes are limited to the publication text or cover.",
+  "facts": {
+    "descriptionScope": "The uploader names DeepSeek and Claude and describes the singing challenge and fantasy-battle setting."
+  }
+}

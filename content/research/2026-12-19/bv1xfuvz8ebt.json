@@ -1,0 +1,49 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1XFUVz8EBT/",
+  "bvid": "BV1XFUVz8EBT",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XFUVz8EBT",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T08:35:36.272Z",
+  "code": 0,
+  "sourceSha256": "d2d9b38d1cbc795d16faac8ac4d6e4195f3c8c4bd94a4fcaac3933b78a7f8b95",
+  "descriptionSha256": "1c12913344ddace18dc450ba9f1e9a5f9ab6412378bbc0de6e348910fc37f4e2",
+  "declaredImage": "https://i1.hdslb.com/bfs/archive/4f7e3a09328445f21d253810aee2284e2d9945d8.jpg",
+  "metadata": {
+    "bvid": "BV1XFUVz8EBT",
+    "title": "妈妈要失业了？！这次来的新同事，好像有点不对劲……｜蓝色大肥鱼·第七集",
+    "owner": {
+      "name": "芝麻凛故事馆",
+      "mid": 12184399
+    },
+    "pubdate": 1797668162,
+    "duration": 362
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/4f7e3a09328445f21d253810aee2284e2d9945d8.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T08:35:37.421Z",
+    "sha256": "684cce1639481d2cc38fc70baf23b3caedbb8d27d5614b0eeab926e5b68b80aa",
+    "bytes": 247241,
+    "width": 1664,
+    "height": 936,
+    "format": "jpeg"
+  },
+  "likes": 4,
+  "scope": "The Bilibili view endpoint confirmed upload identity, publisher, publication time, cumulative likes and original cover. The cover bytes were verified. Story notes are limited to the publication text or cover.",
+  "facts": {
+    "descriptionScope": "Both the uploader’s title and description identify the seventh episode of Blue Big Fish and its new coworker premise.",
+    "episode": 7
+  },
+  "series": {
+    "seasonId": 9749284,
+    "episode": 7,
+    "playlist": "https://space.bilibili.com/12184399/lists/9749284?type=season",
+    "playlistTitle": "妈妈要失业了？！这次来的新同事，好像有点不对劲……｜蓝色大肥鱼·第七集",
+    "rosterEvidence": {
+      "path": "content/research/2026-12-19/zhimalin-blue-big-fish-official-series.json",
+      "sha256": "a3ed311ed56acf2eeab188e3075e2fb7a3516f59fe10443d04bdf1610521432b",
+      "kind": "browser-metadata-extract"
+    }
+  }
+}
