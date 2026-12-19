@@ -1,0 +1,32 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1WWmRzAEbf/",
+  "bvid": "BV1WWmRzAEbf",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1WWmRzAEbf",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-19T12:07:58.858Z",
+  "sourceSha256": "5242ddf028ac60ea5dbd530ebd27441344ccb377607fc0817406f0001a77d6bb",
+  "descriptionSha256": "19a3fc10ebcb203a523bb18cc006bdea4d66f6a2faa980cd966b2b85a273518c",
+  "metadata": {
+    "bvid": "BV1WWmRzAEbf",
+    "title": "astra 6.3-AI 做的 Boss，AI 自己打！｜GPT 白龙娘 × 泰拉瑞亚 · 吞日之龙弥珥",
+    "owner": {
+      "mid": 1023892102,
+      "name": "春风吹又寒"
+    },
+    "pubdate": 1797481118,
+    "duration": 190
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/b9244e92f694d384f35eb11ee81105bec0ee9f8b.jpg",
+    "httpStatus": 200,
+    "sha256": "17429ee7a3ef7f28869bbaf766b1d8f60546f2569935b8975acd38e825e0207c",
+    "bytes": 454444,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "observedAt": "2026-12-19T12:07:58.858Z"
+  },
+  "scope": "Bilibili’s view endpoint verified the upload identity and cumulative likes. The public cover is linked to the original upload."
+}

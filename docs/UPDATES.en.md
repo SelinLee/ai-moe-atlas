@@ -36,6 +36,8 @@ SelinLee used AI to make turnarounds, character sheets, doodle avatars and emote
 
 ### 🎨 Character atlas
 
+Reviewed 甶丶’s medium-size sci-fi portraits for Mercury and HappyWan. The Mercury checkerboard sphere and the HappyWan starburst are present. The family index records their placement and links the pinned artist publications. [Family coverage](https://selinlee.github.io/ai-moe-atlas/en/models/) · [Artwork review](../content/research/2026-12-19/happywan-and-mercury-sci-fi-mark-review.json)
+
 Reviewed the ComfyUI, OpenCode and Kiro family candidates. The ComfyUI and OpenCode brand pages list logo assets. Kiro’s license page covers IDE and CLI software. Standalone display and redistribution terms for the three fan portraits and Kiro’s official ghost remain unverified. [Family coverage](https://selinlee.github.io/ai-moe-atlas/en/models/) · [Review evidence](../content/research/2026-12-19/family-and-interactive-cover-gap-review.json)
 
 The retired Copilot mascot page now links both original illustrations from GitHub’s 2023 Design Conference article. It preserves the SHA-256 of the two 2500 × 2500 files and the link to the current retirement guidance. [Retired mascot archive](https://selinlee.github.io/ai-moe-atlas/en/characters/github-copilot-retired-mascot/)
@@ -213,6 +215,8 @@ Compare how different authors write a character’s voice and reactions. Both ZC
 <a id="songs"></a>
 
 ### 🎵 Songs
+
+Added 千霜捏’s White Dragon Girl cover A Letter from the Wind and linked Jay Chou’s original Dandelion’s Promise from On the Run. The song page links the original album artwork and the fan upload’s cover separately. [Song and cover version](https://selinlee.github.io/ai-moe-atlas/en/songs/#dandelion-promise-jay-chou) · [Release evidence](../content/research/2026-12-19/dandelion-promise-jay-chou-release-cover.json)
 
 Song pages link each available verified cover beside its own cover performance, remix or music video. 蒙德砍壬’s full Humans Are Cats animation joins the catalog with 2,132 cumulative Bilibili likes observed on December 19, 2026, alongside 张卡斯’s source song and 星落落_oi’s cover. The Mesmerizer adaptation links the niconico release named in Satsuki’s official Bilibili upload. Seven pending videos, including Glass and Slow, still had no available cover on recheck. [Humans Are Cats](https://selinlee.github.io/ai-moe-atlas/en/songs/#humans-are-cats) · [Mesmerizer](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1a84g6seu6) · [Like snapshot](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-mengde-humans-are-cats.json) · [Cover and source review](../content/research/2026-12-19/featured-song-and-comic-cover-recheck.json)
 
@@ -480,6 +484,8 @@ Six Gemini side stories by 萤火之森QWQ have been verified, including the cre
 
 ### 🎬 Animation & fan videos
 
+Added four fan videos and their publisher covers. Bilibili’s official cumulative totals observed on December 19 were 10 for The Sun-Eating Dragon, 503 for ChatGPT’s Armored White Dragon, 47 for BigFish’s rice short, and 8 for A Letter from the Wind. The complete ranking now has 2,916 entries. [Full ranking](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation) · [Like snapshots](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-dragon-and-bigfish-fanworks.json)
+
 Added the Aurora Cat and BigFish pet demo, the White Dragon Girl roommate short and episode one of GPT Dragon Girl’s Stardew Valley Days. Official Bilibili totals observed on December 19 were 3, 294 and 2 likes. Each entry retains its observation time and publisher’s cover. The full ranking contains 2,912 entries. [Full ranking](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation) · [Like snapshots](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-aurora-and-white-dragon.json)
 
 Added the Model Girls eye-animation comparison by 赎罪利亚 and Jawward’s Claude Girl music video with their original covers and December 19 counts of 253 and 382 likes. The track behind the latter video remains unconfirmed. Eighteen further cover rechecks still returned unavailable public sources. Their last verified like counts are retained. [New video snapshot](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-model-girls-and-claude-mv.json) · [Cover recheck](../content/research/2026-12-19/bilibili-december-19-missing-cover-and-scope-review.json)
@@ -665,6 +671,8 @@ Two serials expanded · [冬冰 · AI Relay Station Apartment (23 episodes)](htt
 <a id="desktop-pets"></a>
 
 ### 🐾 Pets & interactive projects
+
+The OpenCode pixel cat card now links Elthen’s original eight-frame animation as a source preview and links the artist’s sprite publication alongside it. The plugin developer and the sprite creator have separate credits. [OpenCode pixel cat](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#mufid2225-opencode-cat-companion) · [Artist preview evidence](../content/research/2026-12-19/elthen-cat-sprite-original-preview.json)
 
 Added JimmyMo123’s Aurora Cat and BigFish companion and MoonHugo’s seven workspace pets. Aurora’s four BigFish frames and bundled notice match KuroCat’s pinned files. QCYTSN labels the runtime artwork MIT. The pinned PC2005-cloud source specifies noncommercial use and attribution for the original animation assets. Both entries link to the upstream terms. [Aurora Cat](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#jimmymo-aurora-cat) · [Seven workspace pets](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#moonhugo-comfyui-desk-pet) · [Files and licensing chain](../content/research/2026-12-19/jimmymo-aurora-cat-sprite-provenance.json)
 
@@ -901,6 +909,8 @@ The LFS hashes for all 106 Whale Girl animations in the pinned seven-character p
 <a id="sources"></a>
 
 ### 📚 Creator works & sources
+
+Linked the two pinned inputs named by the White Dragon Girl landscape board on both the sheet and character pages. They include a 2048 × 1152 adult turnaround and a 3840 × 2160 wallpaper. The recorded Git blobs and SHA-256 checksums identify the lmy414 archive copies. ZipZipPipe’s original character publication is credited separately. [White Dragon Girl sheets](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#ai-chan-white-dragon-reconstructed-sheets) · [Two input files](../content/research/2026-12-19/white-dragon-production-reference-inputs.json)
 
 Linked lmy414’s White Dragon Girl landscape sheet and all four panels. The manifest identifies a turnaround and 4K wallpaper as inputs and describes redrawn views and inferred details. A separate 2286 × 4096 portrait contributed by firefly9077 was verified against the pinned revision and SHA-256. Its first publisher and permissions remain unverified. [White Dragon Girl sheets](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#ai-chan-white-dragon-reconstructed-sheets) · [File evidence](../content/research/2026-12-19/ai-chan-white-dragon-reconstructed-sheets.json)
 

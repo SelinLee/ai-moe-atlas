@@ -1,0 +1,64 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "contextUrl": "https://www.bilibili.com/zh-Hans",
+  "contextHttpStatus": 200,
+  "capturedAt": "2026-12-19T12:06:40.177Z",
+  "metric": "total-likes",
+  "source": "bilibili-view-api",
+  "field": "data.stat.like",
+  "scope": "selected-catalog-and-candidates",
+  "videos": [
+    {
+      "bvid": "BV1WWmRzAEbf",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1WWmRzAEbf",
+      "observedAt": "2026-12-19T12:06:36.880Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "astra 6.3-AI 做的 Boss，AI 自己打！｜GPT 白龙娘 × 泰拉瑞亚 · 吞日之龙弥珥",
+      "publisher": "春风吹又寒",
+      "publisherId": 1023892102,
+      "pubdate": 1797481118,
+      "publicationDate": "2026-12-17",
+      "likes": 10
+    },
+    {
+      "bvid": "BV1myCyzAEdj",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1myCyzAEdj",
+      "observedAt": "2026-12-19T12:06:36.874Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "【白龙娘6.3 Astra翻唱/无原曲伴奏】《蒲公英的约定》那架纸飞机，后来飞到了哪一年？",
+      "publisher": "千霜捏",
+      "publisherId": 241650180,
+      "pubdate": 1797151966,
+      "publicationDate": "2026-12-13",
+      "likes": 8
+    },
+    {
+      "bvid": "BV1un1xz9E1B",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1un1xz9E1B",
+      "observedAt": "2026-12-19T12:06:38.360Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "台上“作为AI语言模型”，台下“我这么可爱真是抱歉”——ChatGPT防御白龙的双面人生",
+      "publisher": "GPT-小白",
+      "publisherId": 423705809,
+      "pubdate": 1795776971,
+      "publicationDate": "2026-11-27",
+      "likes": 503
+    },
+    {
+      "bvid": "BV1fjU8zXENM",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fjU8zXENM",
+      "observedAt": "2026-12-19T12:06:38.361Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "大肥鱼最近偷偷摸摸干什么呢？赶紧回家吃白饭啊。",
+      "publisher": "AI阿鲁巴",
+      "publisherId": 125940,
+      "pubdate": 1797566725,
+      "publicationDate": "2026-12-18",
+      "likes": 47
+    }
+  ]
+}

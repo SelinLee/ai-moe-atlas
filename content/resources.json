@@ -241079,6 +241079,16 @@
           "role": "publisher-terms",
           "title": "版权与授权 / Collection terms",
           "url": "https://github.com/lmy414/ai-chan-sheets/blob/9854f42f17dbe189cfa04f7625ebffec0b56893d/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md"
+        },
+        {
+          "role": "pinned-production-input",
+          "title": "白龙娘 · 4K 参考壁纸 · 3840 × 2160",
+          "url": "https://github.com/lmy414/ai-chan-sheets/blob/9854f42f17dbe189cfa04f7625ebffec0b56893d/%E5%8F%82%E8%80%83%E5%8E%9F%E5%9B%BE/02_GPT%E5%A8%98_%E7%99%BD%E9%BE%99%E5%A8%98/%E5%8E%9F%E5%9B%BE_GPT%E5%A8%98_4K%E5%A3%81%E7%BA%B8.png"
+        },
+        {
+          "role": "pinned-production-input",
+          "title": "白龙娘 · 成年三视图 · 2048 × 1152",
+          "url": "https://github.com/lmy414/ai-chan-sheets/blob/9854f42f17dbe189cfa04f7625ebffec0b56893d/%E5%8F%82%E8%80%83%E5%8E%9F%E5%9B%BE/02_GPT%E5%A8%98_%E7%99%BD%E9%BE%99%E5%A8%98/%E5%8E%9F%E5%9B%BE_%E4%B8%89%E8%A7%86%E5%9B%BE_%E7%99%BD_%E6%88%90%E5%B9%B4_GPT%E5%A8%98.png"
         }
       ],
       "usage": "source-only",
@@ -241452,6 +241462,316 @@
         "attemptedAt": "2026-12-19T11:44:10.117Z",
         "httpStatus": 200,
         "scope": "Publisher, cover, publication time and cumulative likes verified against official Bilibili metadata. Related designs are catalog context when not explicitly credited by the uploader."
+      }
+    },
+    {
+      "id": "elthen-cat-sprite-original",
+      "category": "sources",
+      "publisher": "Elthen",
+      "url": "https://elthen.itch.io/2d-pixel-art-cat-sprites",
+      "title": {
+        "zh": "Elthen · 像素猫精灵图",
+        "en": "Elthen · Pixel-art cat sprites",
+        "ja": "Elthen · ドット絵の猫スプライト"
+      },
+      "summary": {
+        "zh": "OpenCode 像素猫插件引用的作者原集，提供 32 × 32 像素角色的动作。作者页面配有 8 帧动画预览。",
+        "en": "The OpenCode pixel cat plugin credits this creator’s 32 × 32 sprite collection. The original publication has an eight-frame animation preview.",
+        "ja": "OpenCode のピクセル猫プラグインが参照する作者の32 × 32ピクセル素材集。公開ページに8フレームのアニメ見本がある。"
+      },
+      "rights": {
+        "zh": "作者页面允许在商业和非商业项目中使用精灵图。完整许可见作者的单独说明，目录仅提供作者原发布和动画预览链接。",
+        "en": "The creator’s page allows sprite use in commercial and noncommercial projects and links separate license details. This catalog links the original publication and animation preview.",
+        "ja": "作者ページは商用・非商用のプロジェクトでの使用を案内し、条件の詳細を別ページに掲載。図鑑は公開ページとプレビューへ案内。"
+      },
+      "relations": [
+        {
+          "role": "artist-profile",
+          "title": "Elthen’s Pixel Art Shop",
+          "url": "https://elthen.itch.io/"
+        },
+        {
+          "role": "used-by-interactive-project",
+          "title": "Mufid2225 · OpenCode Mascot",
+          "url": "https://github.com/Mufid2225/opencode-mascot/blob/fd6ff25aefa1b3e2c90be1284a5441de363b9c8e/README.md"
+        }
+      ],
+      "publicationDate": null,
+      "publicationDateBasis": null,
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "evidence": {
+        "path": "content/research/2026-12-19/elthen-cat-sprite-original-preview.json",
+        "sha256": "7b7763ddf74f25fac72bf004eedcd35695e20c388b5e920d844976a0132558d0",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T12:09:53.001Z",
+        "httpStatus": 200,
+        "scope": "The creator’s page declares the same GIF as its share image and screenshot link. The GIF has eight frames. The catalog links the creator’s preview and does not copy sprite files or represent the art as a screenshot of OpenCode."
+      }
+    },
+    {
+      "id": "bv1wwmrzaebf",
+      "bvid": "BV1WWmRzAEbf",
+      "category": "animation",
+      "subtype": "game",
+      "url": "https://www.bilibili.com/video/BV1WWmRzAEbf/",
+      "publisher": "春风吹又寒",
+      "sourceTitle": "astra 6.3-AI 做的 Boss，AI 自己打！｜GPT 白龙娘 × 泰拉瑞亚 · 吞日之龙弥珥",
+      "title": {
+        "zh": "GPT 白龙娘 × 泰拉瑞亚 · 吞日之龙弥珥",
+        "en": "White Dragon Girl × Terraria · The Sun-Eating Dragon",
+        "ja": "GPT 白竜娘 × Terraria · 太陽を呑む竜"
+      },
+      "summary": {
+        "zh": "春风吹又寒发布的模组演示。作者在简介中注明 ZipZipPipe 角色原设，并记录玩法、配乐与 AI 辅助制作。原投稿提示含强闪光。",
+        "en": "春风吹又寒’s mod showcase credits ZipZipPipe’s original design and documents the gameplay, music and AI-assisted production. The creator flags bright flashing.",
+        "ja": "春风吹又寒 による Mod の実演。ZipZipPipe の原案を記載し、プレイ、楽曲、AI補助制作を説明。投稿者は強い点滅を案内。"
+      },
+      "rights": {
+        "zh": "链接原投稿及封面。画面、音乐与角色按各权利方条件使用。",
+        "en": "Links the original upload and cover. Art, music and character designs follow their respective rights terms.",
+        "ja": "元投稿とカバーへ案内。映像、音楽、キャラクターは各権利者の条件に従う。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "春风吹又寒",
+          "url": "https://space.bilibili.com/1023892102"
+        },
+        {
+          "role": "credited-character-design",
+          "title": "ZipZipPipe · GPT 白龙娘",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-12-17",
+      "publicationDateBasis": "bilibili-view-api",
+      "publishedAt": "2026-12-17T04:18:38.000Z",
+      "durationSeconds": 190,
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1wwmrzaebf.json",
+        "sha256": "f214c2997d3f823fbc9758146b798e714b250a81ae101818f2f68b760f745995",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T12:07:58.858Z",
+        "httpStatus": 200,
+        "scope": "Bilibili’s view endpoint verified the upload identity and cumulative likes. The public cover is linked to the original upload."
+      },
+      "likes": {
+        "count": 10,
+        "observedAt": "2026-12-19T12:06:36.880Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1WWmRzAEbf",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-dragon-and-bigfish-fanworks.json",
+          "sha256": "0b7f868ba5f21bc8dcaa6296d16b38114952cc9159cfd5343192acaa78ce130f",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1mycyzaedj",
+      "bvid": "BV1myCyzAEdj",
+      "category": "animation",
+      "subtype": "mv",
+      "url": "https://www.bilibili.com/video/BV1myCyzAEdj/",
+      "publisher": "千霜捏",
+      "sourceTitle": "【白龙娘6.3 Astra翻唱/无原曲伴奏】《蒲公英的约定》那架纸飞机，后来飞到了哪一年？",
+      "title": {
+        "zh": "风的来信 · 白龙娘翻唱《蒲公英的约定》",
+        "en": "A Letter from the Wind · White Dragon Girl Covers Dandelion’s Promise",
+        "ja": "風の手紙 · 白竜娘が「タンポポの約束」をカバー"
+      },
+      "summary": {
+        "zh": "千霜捏发布的电子歌声翻唱，使用重新编排的伴奏。原唱及作曲周杰伦，作词方文山。",
+        "en": "千霜捏’s synthesized-vocal cover uses a new accompaniment. Jay Chou performed and composed the original, with lyrics by Vincent Fang.",
+        "ja": "千霜捏 による合成歌声のカバー。伴奏を編曲し直している。原唱・作曲は周杰倫、作詞は方文山。"
+      },
+      "rights": {
+        "zh": "链接原投稿及封面。画面、音乐与角色按各权利方条件使用。",
+        "en": "Links the original upload and cover. Art, music and character designs follow their respective rights terms.",
+        "ja": "元投稿とカバーへ案内。映像、音楽、キャラクターは各権利者の条件に従う。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "千霜捏",
+          "url": "https://space.bilibili.com/241650180"
+        },
+        {
+          "role": "original-music",
+          "title": "周杰倫 · 蒲公英的約定 · 我很忙",
+          "url": "https://music.apple.com/tw/song/536030697"
+        },
+        {
+          "role": "official-album",
+          "title": "周杰倫 · 我很忙",
+          "url": "https://music.apple.com/tw/album/%E8%92%B2%E5%85%AC%E8%8B%B1%E7%9A%84%E7%B4%84%E5%AE%9A/536030690"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-12-13",
+      "publicationDateBasis": "bilibili-view-api",
+      "publishedAt": "2026-12-13T08:52:46.000Z",
+      "durationSeconds": 251,
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1mycyzaedj.json",
+        "sha256": "5d15faaa2a4118e6a849c959dced30bfc5b3aa6e0aab1ca6f989cc1ad8f7c084",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T12:08:05.278Z",
+        "httpStatus": 200,
+        "scope": "Bilibili’s view endpoint verified the upload identity and cumulative likes. The public cover is linked to the original upload."
+      },
+      "likes": {
+        "count": 8,
+        "observedAt": "2026-12-19T12:06:36.874Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1myCyzAEdj",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-dragon-and-bigfish-fanworks.json",
+          "sha256": "0b7f868ba5f21bc8dcaa6296d16b38114952cc9159cfd5343192acaa78ce130f",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1un1xz9e1b",
+      "bvid": "BV1un1xz9E1B",
+      "category": "animation",
+      "subtype": "story",
+      "url": "https://www.bilibili.com/video/BV1un1xz9E1B/",
+      "publisher": "GPT-小白",
+      "sourceTitle": "台上“作为AI语言模型”，台下“我这么可爱真是抱歉”——ChatGPT防御白龙的双面人生",
+      "title": {
+        "zh": "ChatGPT 防御白龙的双面人生",
+        "en": "The Double Life of ChatGPT’s Armored White Dragon",
+        "ja": "ChatGPT の鎧の白竜、二つの顔"
+      },
+      "summary": {
+        "zh": "GPT-小白以白龙娘演绎聊天助手的台前台后，简介注明角色原型取自 ZipZipPipe。",
+        "en": "GPT-小白 contrasts the White Dragon Girl’s chatbot replies with her backstage persona and credits ZipZipPipe’s design.",
+        "ja": "GPT-小白 が白竜娘の応答と舞台裏を描き、ZipZipPipe の原案を明記。"
+      },
+      "rights": {
+        "zh": "链接原投稿及封面。画面、音乐与角色按各权利方条件使用。",
+        "en": "Links the original upload and cover. Art, music and character designs follow their respective rights terms.",
+        "ja": "元投稿とカバーへ案内。映像、音楽、キャラクターは各権利者の条件に従う。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "GPT-小白",
+          "url": "https://space.bilibili.com/423705809"
+        },
+        {
+          "role": "credited-character-design",
+          "title": "ZipZipPipe · GPT 白龙娘",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-11-27",
+      "publicationDateBasis": "bilibili-view-api",
+      "publishedAt": "2026-11-27T10:56:11.000Z",
+      "durationSeconds": 126,
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1un1xz9e1b.json",
+        "sha256": "13344953af20fe30c0cd2d9337f7b526643caf42a6948965500b1fe66e192b8b",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T12:07:58.864Z",
+        "httpStatus": 200,
+        "scope": "Bilibili’s view endpoint verified the upload identity and cumulative likes. The public cover is linked to the original upload."
+      },
+      "likes": {
+        "count": 503,
+        "observedAt": "2026-12-19T12:06:38.360Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1un1xz9E1B",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-dragon-and-bigfish-fanworks.json",
+          "sha256": "0b7f868ba5f21bc8dcaa6296d16b38114952cc9159cfd5343192acaa78ce130f",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1fju8zxenm",
+      "bvid": "BV1fjU8zXENM",
+      "category": "animation",
+      "subtype": "story",
+      "url": "https://www.bilibili.com/video/BV1fjU8zXENM/",
+      "publisher": "AI阿鲁巴",
+      "sourceTitle": "大肥鱼最近偷偷摸摸干什么呢？赶紧回家吃白饭啊。",
+      "title": {
+        "zh": "大肥鱼 · 赶紧回家吃白饭",
+        "en": "BigFish · Come Home for Rice",
+        "ja": "大肥魚 · ご飯を食べに帰ろう"
+      },
+      "summary": {
+        "zh": "AI阿鲁巴以大肥鱼为主角的短片。发布者在简介列出导演、拍摄和平面设计的制作分工。",
+        "en": "AI阿鲁巴’s BigFish short. The upload description lists the direction, filming and graphic design credits.",
+        "ja": "AI阿鲁巴 による大肥魚の短編。公開者の説明欄に監督、撮影、グラフィックの担当を記載。"
+      },
+      "rights": {
+        "zh": "链接原投稿及封面。画面、音乐与角色按各权利方条件使用。",
+        "en": "Links the original upload and cover. Art, music and character designs follow their respective rights terms.",
+        "ja": "元投稿とカバーへ案内。映像、音楽、キャラクターは各権利者の条件に従う。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "AI阿鲁巴",
+          "url": "https://space.bilibili.com/125940"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-19",
+      "publicationDate": "2026-12-18",
+      "publicationDateBasis": "bilibili-view-api",
+      "publishedAt": "2026-12-18T04:05:25.000Z",
+      "durationSeconds": 81,
+      "evidence": {
+        "path": "content/research/2026-12-19/bv1fju8zxenm.json",
+        "sha256": "fa6ca52ca54753c7ff7734d11f57107b6e209f69314242da7450bbd853041bb8",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-19T12:08:05.266Z",
+        "httpStatus": 200,
+        "scope": "Bilibili’s view endpoint verified the upload identity and cumulative likes. The public cover is linked to the original upload."
+      },
+      "likes": {
+        "count": 47,
+        "observedAt": "2026-12-19T12:06:38.361Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fjU8zXENM",
+        "evidence": {
+          "path": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-dragon-and-bigfish-fanworks.json",
+          "sha256": "0b7f868ba5f21bc8dcaa6296d16b38114952cc9159cfd5343192acaa78ce130f",
+          "kind": "browser-metadata-extract"
+        }
       }
     }
   ],

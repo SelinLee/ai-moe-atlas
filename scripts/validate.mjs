@@ -1438,6 +1438,22 @@ async function matchesProjectPublication(cover, record) {
       source.document.url===cover.sourceUrl && source.declaration===cover.imageUrl;
   }
 
+  if (cover.sourceKind==='itch-artwork-preview') {
+    const {document,image}=source;
+    const publication=URL.parse(record.url);
+    return cover.sourceRole==='source-publication' && cover.sourceUrl===record.url &&
+      publication?.hostname===`${record.publisher.toLowerCase()}.itch.io` &&
+      source.id===record.id && source.earlierEvidence?.path===record.evidence.path &&
+      source.earlierEvidence.sha256===record.evidence.sha256 && document.url===record.url &&
+      document.canonical===record.url && document.authorLink===`${publication.origin}/` &&
+      document.httpStatus===cover.httpStatus && document.observedAt===cover.observedAt &&
+      document.shareImage===cover.imageUrl && document.screenshots?.includes(cover.imageUrl) &&
+      /^https:\/\/img\.itch\.zone\/[A-Za-z0-9_=+-]+\/original\/(?:[A-Za-z0-9_.-]|%2F)+\.gif$/.test(cover.imageUrl) &&
+      image.format==='gif' && Number.isSafeInteger(image.frames) && image.frames>1 &&
+      image.httpStatus===cover.imageHttpStatus && image.observedAt===cover.imageObservedAt &&
+      image.width===cover.width && image.height===cover.height;
+  }
+
   if (cover.sourceKind==='creator-published-demo') {
     return cover.sourceRole==='creator-development-notes' && notePublication.test(cover.sourceUrl) &&
       source.document.url===cover.sourceUrl && source.document.link===record.url &&
@@ -1550,7 +1566,7 @@ for (const cover of uploadCovers.projectExternalPreviews) {
   const record=recordsByUrl.get(cover.publication);
   const distributionDemo=cover.sourceKind==='bilibili-demo' && cover.sourceRole==='distribution-video' &&
     record?.category==='sources' && resourceCollections.rigs.some(rig=>rig.id===record.id);
-  const sourceArtwork=['publisher-article-image','publisher-release-cover','publisher-model-preview','model-card-example','pixiv-publisher-preview','creator-video-cover','collection-video-cover','bilibili-season-cover','archive-publication-image','pinned-gallery-image','direct-artwork-file','line-store-cover','langcore-source-artwork'].includes(cover.sourceKind);
+  const sourceArtwork=['publisher-article-image','publisher-release-cover','publisher-model-preview','model-card-example','pixiv-publisher-preview','creator-video-cover','collection-video-cover','bilibili-season-cover','archive-publication-image','pinned-gallery-image','direct-artwork-file','line-store-cover','langcore-source-artwork','itch-artwork-preview'].includes(cover.sourceKind);
   const personaAvatar=cover.sourceKind==='pinned-persona-avatar';
   const matchingCategory=sourceArtwork ? record?.category==='sources' && record.usage==='source-only' :
     personaAvatar ? record?.category==='personas' && record.usage==='source-only' :

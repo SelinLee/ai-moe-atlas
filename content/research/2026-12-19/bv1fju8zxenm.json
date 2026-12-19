@@ -1,0 +1,32 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1fjU8zXENM/",
+  "bvid": "BV1fjU8zXENM",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fjU8zXENM",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-19T12:08:05.266Z",
+  "sourceSha256": "0e2dba5713e47a45f78cd78ab4048453b7c07b661e2de7a2cc54b39986b8f71b",
+  "descriptionSha256": "965eb610b285d6be3fdaa09b34351db73c387687467a536c24a30f1e9de0e1f4",
+  "metadata": {
+    "bvid": "BV1fjU8zXENM",
+    "title": "大肥鱼最近偷偷摸摸干什么呢？赶紧回家吃白饭啊。",
+    "owner": {
+      "mid": 125940,
+      "name": "AI阿鲁巴"
+    },
+    "pubdate": 1797566725,
+    "duration": 81
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/9cc673dcfe9e744215afff144a2e4d3def50b14d.jpg",
+    "httpStatus": 200,
+    "sha256": "809cacfc10de1c502e4f26bd0dd46e956961b6588a45cde00c3a8454574ae371",
+    "bytes": 90947,
+    "width": 943,
+    "height": 530,
+    "format": "jpeg",
+    "observedAt": "2026-12-19T12:08:05.266Z"
+  },
+  "scope": "Bilibili’s view endpoint verified the upload identity and cumulative likes. The public cover is linked to the original upload."
+}

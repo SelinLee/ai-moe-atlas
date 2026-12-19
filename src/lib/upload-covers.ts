@@ -65,6 +65,7 @@ const projectPreviewLabels = {
   'bilibili-toy-icon': 'projectIcon',
   'official-website': 'projectPreview',
   'itch-page': 'projectCover',
+  'itch-artwork-preview': 'sourceArtwork',
   'github-readme-image': 'projectPreview',
   'github-release-image': 'coverFile',
   'creator-published-demo': 'projectPreview',

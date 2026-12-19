@@ -1,0 +1,37 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1myCyzAEdj/",
+  "bvid": "BV1myCyzAEdj",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1myCyzAEdj",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-19T12:08:05.278Z",
+  "sourceSha256": "3a1239107f8f0ac2da0959385ac83fc4d42695a18724dbe83fef5de169bfc332",
+  "descriptionSha256": "6e06cf856384b0a7d34fc83c78ec1560a3720bcba7d6094b4c2bfc50f94e92aa",
+  "metadata": {
+    "bvid": "BV1myCyzAEdj",
+    "title": "【白龙娘6.3 Astra翻唱/无原曲伴奏】《蒲公英的约定》那架纸飞机，后来飞到了哪一年？",
+    "owner": {
+      "mid": 241650180,
+      "name": "千霜捏"
+    },
+    "pubdate": 1797151966,
+    "duration": 251
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/9fce77f0752d10cea8fdeffba08617c8995d452f.jpg",
+    "httpStatus": 200,
+    "sha256": "a350913cab1cc7f3beb8b8d2ff6a8c9c32db7fdc4267674f2b41777c6a395d24",
+    "bytes": 269587,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "observedAt": "2026-12-19T12:08:05.278Z"
+  },
+  "originalReleaseEvidence": {
+    "path": "content/research/2026-12-19/dandelion-promise-jay-chou-release-cover.json",
+    "sha256": "e8d65e426ce6404a57fc3ba934337f7751310e774ff898aadd8987df622d52d1",
+    "kind": "browser-metadata-extract"
+  },
+  "scope": "Bilibili’s view endpoint verified the upload identity and cumulative likes. The public cover is linked to the original upload."
+}

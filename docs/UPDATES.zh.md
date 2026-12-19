@@ -36,6 +36,8 @@ SelinLee 基于社区已有角色形象，用 AI 制作三视图、参考图、�
 
 ### 🎨 角色图鉴
 
+复核甶丶的 Mercury 与 HappyWan 科幻版中号立绘。Mercury 的棋盘格球标、HappyWan 的星芒仍在图中。家族页补记图中位置与固定版设定，原图继续从作者处打开。 [家族覆盖](https://selinlee.github.io/ai-moe-atlas/zh/models/) · [图件核验](../content/research/2026-12-19/happywan-and-mercury-sci-fi-mark-review.json)
+
 复核 ComfyUI、OpenCode 和 Kiro 三个家族候选。ComfyUI 与 OpenCode 的官方品牌页提供标志资料，Kiro 的许可页说明 IDE 与 CLI 软件条款。三款社区立绘及 Kiro 官方幽灵的独立展示和再分发条件待核。 [家族覆盖表](https://selinlee.github.io/ai-moe-atlas/zh/models/) · [复核记录](../content/research/2026-12-19/family-and-interactive-cover-gap-review.json)
 
 GitHub Copilot 旧吉祥物的角色页增加两张 2023 年设计大会插画的原图入口，均可回到发布者原文。保留两张 2500 × 2500 原图的 SHA-256 与现行退役说明。 [旧吉祥物档案](https://selinlee.github.io/ai-moe-atlas/zh/characters/github-copilot-retired-mascot/)
@@ -213,6 +215,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 <a id="songs"></a>
 
 ### 🎵 歌曲
+
+补录千霜捏的白龙娘翻唱《风的来信》，接到周杰伦《蒲公英的约定》的原发行和《我很忙》唱片封面。原曲和翻唱分别提供发行封面与投稿封面的出处。 [歌曲与两个版本](https://selinlee.github.io/ai-moe-atlas/zh/songs/#dandelion-promise-jay-chou) · [原发行核验](../content/research/2026-12-19/dandelion-promise-jay-chou-release-cover.json)
 
 歌曲页的翻唱、混音和 MV 版本现在可直接打开各自已核验的原投稿封面。补录蒙德砍壬的《人是猫》完整动画，附 2026-12-19 的 B 站累计 2,132 赞，并与张卡斯原曲、星落落_oi 翻唱互链。《催眠师》同人条目补录サツキ在 B 站原投稿中注明的 niconico 原版。《Glass and Slow》等七个封面待补视频复查时仍未返回公开封面，保留既有记录。 [《人是猫》](https://selinlee.github.io/ai-moe-atlas/zh/songs/#humans-are-cats) · [《催眠师》](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1a84g6seu6) · [点赞快照](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-mengde-humans-are-cats.json) · [封面与出处核验](../content/research/2026-12-19/featured-song-and-comic-cover-recheck.json)
 
@@ -480,6 +484,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 
 ### 🎬 动画与视频二创
 
+新增四条二创视频与原投稿封面。12 月 19 日的 B 站官方累计点赞为《吞日之龙弥珥》10、《ChatGPT 防御白龙的双面人生》503、《大肥鱼 · 赶紧回家吃白饭》47、《风的来信》8。完整榜单共 2,916 条。 [完整榜单](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation) · [累计点赞快照](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-dragon-and-bigfish-fanworks.json)
+
 收录极光猫与大肥鱼桌宠演示、白龙娘合租短片和《GPT 龙娘的星露谷日和》第一集。12 月 19 日 B 站官方累计点赞分别为 3、294、2，逐条记录观测时间与原投稿封面。完整榜单共 2,912 条。 [完整榜单](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation) · [点赞快照](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-aurora-and-white-dragon.json)
 
 补录赎罪利亚的《模型娘物语》眼部效果对照和 Jawward 的《窗中之王》Claude 娘音乐短片，保留原投稿封面和 12 月 19 日的累计 253、382 赞。《窗中之王》的原曲出处待核。同日另复查 18 个有缺口的封面，公开接口仍未返回可用的原封面，保留上次有效点赞。 [新作点赞快照](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-model-girls-and-claude-mv.json) · [封面复查](../content/research/2026-12-19/bilibili-december-19-missing-cover-and-scope-review.json)
@@ -665,6 +671,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 <a id="desktop-pets"></a>
 
 ### 🐾 桌宠与交互项目
+
+OpenCode 像素猫条目的出处预览直达 Elthen 公开的 8 帧动画，旁边可打开精灵图作者页。目录分别标注插件开发者与原始图件作者。 [OpenCode 像素猫](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#mufid2225-opencode-cat-companion) · [作者图件核验](../content/research/2026-12-19/elthen-cat-sprite-original-preview.json)
 
 收录 JimmyMo123 的极光猫与大肥鱼，以及 MoonHugo 的七种工作区桌宠。极光猫的四张大肥鱼帧及附带声明与 KuroCat 固定版文件一致。QCYTSN 的声明将运行用图件标为 MIT，原始运行素材的 PC2005-cloud 固定版另列非商业和署名条件。两处条目都链接上游条件。 [极光猫](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#jimmymo-aurora-cat) · [七种工作区桌宠](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#moonhugo-comfyui-desk-pet) · [文件与授权链](../content/research/2026-12-19/jimmymo-aurora-cat-sprite-provenance.json)
 
@@ -901,6 +909,8 @@ Hermes 桌宠插件、macOS 精灵帧版等新增项目附固定版说明。
 <a id="sources"></a>
 
 ### 📚 作者作品与出处
+
+白龙娘横版设定图及角色页接入制作清单所列的两份固定版参考：2048 × 1152 成年三视图与 3840 × 2160 壁纸。逐件记录 Git 文件标识和 SHA-256。图件来源标为 lmy414 档案副本，角色原设出处另见 ZipZipPipe 发布页。 [白龙娘设定图](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#ai-chan-white-dragon-reconstructed-sheets) · [两份参考核验](../content/research/2026-12-19/white-dragon-production-reference-inputs.json)
 
 补齐 lmy414 白龙娘横版设定图和四个分区入口。制作清单列出三视图和 4K 壁纸两张参考，另标明重绘及推定补全处。firefly9077 另提交了一张 2286 × 4096 的立绘，已核对固定版和 SHA-256，首发作者与许可待追溯。 [白龙娘设定图](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#ai-chan-white-dragon-reconstructed-sheets) · [原件核验](../content/research/2026-12-19/ai-chan-white-dragon-reconstructed-sheets.json)
 

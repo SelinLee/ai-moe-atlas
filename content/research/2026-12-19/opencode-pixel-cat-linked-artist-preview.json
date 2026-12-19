@@ -1,0 +1,50 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "previews": [
+    {
+      "publication": "https://github.com/Mufid2225/opencode-mascot/blob/fd6ff25aefa1b3e2c90be1284a5441de363b9c8e/README.md",
+      "referencedPublication": "https://elthen.itch.io/2d-pixel-art-cat-sprites",
+      "relationRole": "creator-artwork",
+      "previousEvidence": {
+        "path": "content/research/2026-12-19/mufid2225-opencode-cat-companion-asset-provenance.json",
+        "sha256": "8e4e874d56fbb120efcc7c2ef13f12815039471fd5859a78d2a376dd4aa4333a",
+        "kind": "browser-metadata-extract"
+      },
+      "referencedEvidence": {
+        "path": "content/research/2026-12-19/elthen-cat-sprite-original-preview.json",
+        "sha256": "7b7763ddf74f25fac72bf004eedcd35695e20c388b5e920d844976a0132558d0",
+        "kind": "browser-metadata-extract"
+      },
+      "sourceUrl": "https://elthen.itch.io/2d-pixel-art-cat-sprites",
+      "document": {
+        "title": "2D Pixel Art Cat Sprites by Elthen's Pixel Art Shop",
+        "url": "https://elthen.itch.io/2d-pixel-art-cat-sprites",
+        "canonical": "https://elthen.itch.io/2d-pixel-art-cat-sprites",
+        "shareImage": "https://img.itch.zone/aW1nLzYxMzA0MDAuZ2lm/original/P%2Fntrf.gif",
+        "screenshots": [
+          "https://img.itch.zone/aW1nLzYxMzA0MDAuZ2lm/original/P%2Fntrf.gif"
+        ],
+        "authorLink": "https://elthen.itch.io/",
+        "terms": [
+          "Feel free to use the sprites in commercial/non-commercial projects! If you do, please consider tipping, or at least dropping a comment down below.  Happy developing!"
+        ],
+        "describedStates": [],
+        "sha256": "c90f2b246f411784428240a23dbdebcca5df6cff7a6d4806a95db85453bab75d",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T12:09:53.001Z"
+      },
+      "image": {
+        "url": "https://img.itch.zone/aW1nLzYxMzA0MDAuZ2lm/original/P%2Fntrf.gif",
+        "sha256": "7a792f36b7224c90157dfb181634b16a8df0396ef3b483ff6c1cc3dd116a2d97",
+        "httpStatus": 200,
+        "observedAt": "2026-12-19T12:09:54.473Z",
+        "format": "gif",
+        "frames": 8,
+        "width": 350,
+        "height": 200,
+        "bytes": 11403
+      }
+    }
+  ]
+}

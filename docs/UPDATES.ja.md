@@ -36,6 +36,8 @@ SelinLee がコミュニティのキャラクターを基に、AI で三面図�
 
 ### 🎨 キャラクター図鑑
 
+甶丶の Mercury と HappyWan のSF版・中サイズ立ち絵を確認。Mercury の市松模様の球形マークと HappyWan の星形マークが残っている。位置を索引に記録し、作者の固定版へ案内。 [ファミリー索引](https://selinlee.github.io/ai-moe-atlas/ja/models/) · [図版の確認](../content/research/2026-12-19/happywan-and-mercury-sci-fi-mark-review.json)
+
 ComfyUI、OpenCode、Kiro の候補を再確認。ComfyUI と OpenCode の公式ブランドページにはロゴ素材、Kiro のライセンスページには IDE と CLI のソフトウェア条件を掲載。非公式の立ち絵3点と公式ゴースト画像の掲載・再配布条件は確認中。 [ファミリー網羅状況](https://selinlee.github.io/ai-moe-atlas/ja/models/) · [確認記録](../content/research/2026-12-19/family-and-interactive-cover-gap-review.json)
 
 GitHub Copilot 旧マスコットのページに、2023 年デザインカンファレンスの記事に掲載されたイラスト2点の原画像リンクを追加。2500 × 2500 の画像の SHA-256 と現行の廃止案内を記録しています。 [旧マスコットの資料](https://selinlee.github.io/ai-moe-atlas/ja/characters/github-copilot-retired-mascot/)
@@ -213,6 +215,8 @@ AnimaVN の DeepSeek、Claude、Gemini、GPT、千問のキャラクターカー
 <a id="songs"></a>
 
 ### 🎵 楽曲
+
+千霜捏による白竜娘のカバー「風の手紙」を追加。周杰倫の原曲「蒲公英的約定」とアルバム「我很忙」に接続し、アルバムのジャケットと投稿カバーの出典をそれぞれ掲載。 [楽曲とカバー](https://selinlee.github.io/ai-moe-atlas/ja/songs/#dandelion-promise-jay-chou) · [原曲の確認](../content/research/2026-12-19/dandelion-promise-jay-chou-release-cover.json)
 
 楽曲ページのカバー演奏、リミックス、MV の各行から、確認済みの投稿カバーを直接開けます。蒙德砍壬の「人は猫」フルアニメを収録し、2026年12月19日時点の Bilibili 累計いいね 2,132 件を記録。张卡斯の原曲、星落落_oi のカバーと相互に案内しています。「メズマライザー」の二次創作には、サツキの公式 Bilibili 投稿が案内するニコニコ原版を追加。「Glass and Slow」など再確認した 7 件では公開カバーを取得できませんでした。 [人は猫](https://selinlee.github.io/ai-moe-atlas/ja/songs/#humans-are-cats) · [メズマライザー](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1a84g6seu6) · [いいねの観測](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-mengde-humans-are-cats.json) · [カバーと出典の確認](../content/research/2026-12-19/featured-song-and-comic-cover-recheck.json)
 
@@ -480,6 +484,8 @@ Workfine の制作回顧、カワムラ と Ali の AI 4コマなど、作者の
 
 ### 🎬 アニメ・動画二次創作
 
+二次創作動画4件と投稿元のカバーを追加。12月19日に取得した Bilibili の公式累計いいね数は「太陽を呑む竜」10、「ChatGPT の鎧の白竜」503、「大肥魚のご飯」47、「風の手紙」8。全ランキングは2,916件。 [全ランキング](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation) · [いいね取得記録](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-dragon-and-bigfish-fanworks.json)
+
 オーロラ猫と大肥魚のペット実演、白竜娘のルームシェア短編、「GPT 竜娘のスターデューバレー日和」第1話を収録。12月19日の Bilibili 公式累計いいね数は順に3、294、2。取得時刻と投稿元カバーを保存し、全ランキングは2,912件。 [全ランキング](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation) · [いいね取得記録](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-aurora-and-white-dragon.json)
 
 赎罪利亚の「モデル娘物語」の目の表現比較と、Jawward の Claude 娘を描いた MV を収録。元投稿のカバーと12月19日の累計いいね253件、382件を記録しました。MV の原曲は確認待ちです。別途18件のカバーを再調査し、公開元から画像を取得できなかった作品は前回の確認済みいいねを保持しています。 [新作のいいね観測](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-model-girls-and-claude-mv.json) · [カバー再確認](../content/research/2026-12-19/bilibili-december-19-missing-cover-and-scope-review.json)
@@ -665,6 +671,8 @@ Claude の短編やインタラクティブ動画、カバーを含む27件を�
 <a id="desktop-pets"></a>
 
 ### 🐾 ペット・インタラクティブ作品
+
+OpenCode のピクセル猫の出典プレビューから、Elthen が公開した8フレームのアニメーションを開ける。プラグイン開発者とスプライト作者を個別に掲載。 [OpenCode のピクセル猫](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#mufid2225-opencode-cat-companion) · [作者画像の確認](../content/research/2026-12-19/elthen-cat-sprite-original-preview.json)
 
 JimmyMo123 のオーロラ猫と大肥魚、MoonHugo のワークスペースペット7種を収録。大肥魚の4フレームと付属文書は KuroCat の固定版と一致。QCYTSN は実行時画像を MIT と表示し、上流の PC2005-cloud は元のアニメ素材に非商用とクレジットを指定する。両条目に上流の条件を追加。 [オーロラ猫](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#jimmymo-aurora-cat) · [7種のペット](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#moonhugo-comfyui-desk-pet) · [画像と利用条件](../content/research/2026-12-19/jimmymo-aurora-cat-sprite-provenance.json)
 
@@ -901,6 +909,8 @@ Hermes ペットと macOS スプライト版などを固定版の資料ととも
 <a id="sources"></a>
 
 ### 📚 作者の作品と出典
+
+白竜娘の横長設定画とキャラクターページに、制作リストに記載された2048 × 1152の成体三面図と3840 × 2160の壁紙を追加。Git のファイル識別子と SHA-256 が lmy414 の固定版と一致。キャラクター原案は ZipZipPipe の公開ページに別途案内。 [白竜娘の設定画](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#ai-chan-white-dragon-reconstructed-sheets) · [参照画像2点の確認](../content/research/2026-12-19/white-dragon-production-reference-inputs.json)
 
 lmy414 による白竜娘の横長設定画と4区画へのリンクを追加。制作リストに三面図と4K壁紙の参照元、描き起こしと推定補完箇所を記録。firefly9077 が別途追加した2286 × 4096の立ち絵は固定版と SHA-256 を照合済みで、初出と利用条件は確認中。 [白竜娘の設定画](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#ai-chan-white-dragon-reconstructed-sheets) · [画像の確認記録](../content/research/2026-12-19/ai-chan-white-dragon-reconstructed-sheets.json)
 

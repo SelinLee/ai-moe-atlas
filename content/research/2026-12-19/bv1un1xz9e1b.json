@@ -1,0 +1,32 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1un1xz9E1B/",
+  "bvid": "BV1un1xz9E1B",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1un1xz9E1B",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-19T12:07:58.864Z",
+  "sourceSha256": "a0b2d8eab4a1b407955c2cd36954d6453a23e5a1f6192d45595da193c3d2cfa9",
+  "descriptionSha256": "12c2b8651bc7306745ece81611d734681a541dee3ee791911e8f2b8910b984b8",
+  "metadata": {
+    "bvid": "BV1un1xz9E1B",
+    "title": "台上“作为AI语言模型”，台下“我这么可爱真是抱歉”——ChatGPT防御白龙的双面人生",
+    "owner": {
+      "mid": 423705809,
+      "name": "GPT-小白"
+    },
+    "pubdate": 1795776971,
+    "duration": 126
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/1b6316064d154f480e164ad42c906fc6d02b24ae.jpg",
+    "httpStatus": 200,
+    "sha256": "0a3aea9e9d36af70b6b4e7376f9bff4d585a3d74a74841238e86076a64aa4d32",
+    "bytes": 261318,
+    "width": 1448,
+    "height": 814,
+    "format": "jpeg",
+    "observedAt": "2026-12-19T12:07:58.864Z"
+  },
+  "scope": "Bilibili’s view endpoint verified the upload identity and cumulative likes. The public cover is linked to the original upload."
+}
