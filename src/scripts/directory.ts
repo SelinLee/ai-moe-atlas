@@ -14,6 +14,8 @@ const more = document.querySelector<HTMLButtonElement>('#directory-more')!;
 const retry = document.querySelector<HTMLButtonElement>('#directory-retry')!;
 const clear = document.querySelector<HTMLAnchorElement>('#directory-clear')!;
 const whaleEntrance = document.getElementById('directory-whale')!;
+const songEntrance = document.querySelector<HTMLElement>('[data-reading-topic="song"]')!;
+const riceEntrance = document.querySelector<HTMLElement>('[data-reading-topic="rice"]')!;
 const tabs = [...document.querySelectorAll<HTMLAnchorElement>('.directory-sidebar a')];
 const scopes = new Map(tabs.map(tab => [tab.dataset.scope!, {
   label: tab.getAttribute('aria-label') ?? tab.textContent.trim(),
@@ -65,6 +67,8 @@ async function refresh(keepFirstPage = false) {
   box.value = (params.get('q') ?? '').slice(0, box.maxLength);
   const query = normalizeSearch(box.value.trim());
   whaleEntrance.hidden = !isWhaleTopic(query);
+  songEntrance.hidden = !/人是[猫貓]|人は猫|humans\s+are\s+cats/.test(query);
+  riceEntrance.hidden = !/白[饭飯米]|白いご飯|白ご飯|plain rice/.test(query);
   const current = scopes.get(category)!;
   title.textContent = ranked ? area.dataset.chart! : current.label;
   chartLink.hidden = category !== 'animation';

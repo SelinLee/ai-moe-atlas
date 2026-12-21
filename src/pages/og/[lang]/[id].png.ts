@@ -4,12 +4,17 @@ import { locales } from '../../../lib/i18n';
 import { discoveryText } from '../../../lib/discovery-text';
 import { profiles } from '../../../lib/whale';
 import { whaleText } from '../../../lib/whale-text';
+import { readingText } from '../../../lib/reading-routes';
+import memeEntries from '../../../../content/memes.json';
 
 export function getStaticPaths() {
   return locales.flatMap(lang=>[
     {params:{lang,id:'index'},props:{title:discoveryText[lang].title,subtitle:discoveryText[lang].intro}},
     {params:{lang,id:'families-deepseek'},props:{title:whaleText(lang).name,subtitle:whaleText(lang).family}},
     {params:{lang,id:'features-blue-fat-fish'},props:{title:whaleText(lang).feature,subtitle:whaleText(lang).family}},
+    {params:{lang,id:'analysis'},props:{title:readingText(lang).analysis,subtitle:readingText(lang).analysisDeck}},
+    {params:{lang,id:'features-humans-are-cats'},props:{title:readingText(lang).song,subtitle:readingText(lang).songDeck}},
+    ...memeEntries.map(entry=>({params:{lang,id:'memes-'+entry.id},props:{title:entry.title[lang],subtitle:readingText(lang).memes}})),
     ...profiles.map(p=>({params:{lang,id:'creators-'+p.slug},props:{title:p.name,subtitle:whaleText(lang).profile}})),
     ...characters.map(c=>({params:{lang,id:c.id},props:{title:c.name[lang],subtitle:c.author}})),
   ]);

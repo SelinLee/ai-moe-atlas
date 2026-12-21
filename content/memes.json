@@ -1,0 +1,117 @@
+[
+  {
+    "id": "plain-rice",
+    "character": "animavn-deepseek-maid-expressions",
+    "title": {
+      "zh": "大肥鱼吃白饭",
+      "en": "Blue Fat Fish eats plain rice",
+      "ja": "大肥魚が白いご飯を食べる"
+    },
+    "aliases": {
+      "zh": [
+        "大白饭",
+        "吃白饭"
+      ],
+      "en": [
+        "a bowl of rice",
+        "plain rice"
+      ],
+      "ja": [
+        "白ご飯",
+        "白いご飯"
+      ]
+    },
+    "intro": {
+      "zh": "同人作品里常让大肥鱼端起饭碗、讨一口白饭，或者把白饭当成奖励。这个梗出现在短片、游戏主题曲和角色表情里。",
+      "en": "In fan works, Blue Fat Fish holds a rice bowl, asks for a bite or gets rice as a reward. The joke appears in shorts, a game theme song and character expressions.",
+      "ja": "ファン作品で大肥魚がご飯茶碗を手にしたり、一口ほしいとせがんだり、ご褒美にご飯をもらったりするネタです。短編やゲームの主題歌、表情差分に登場します。"
+    },
+    "origin": {
+      "zh": "本站能核实的一条早期用例，是繁花星空awa 在 2026 年 8 月 16 日发布的短片。原投稿标题已同时写到大肥鱼和吃白饭。梗最初由谁提出、是否有更早的作品或对话，仍待考证。",
+      "en": "An early documented example is a short posted by 繁花星空awa on August 16, 2026. The upload title names Fat Fish and eating rice. The person who started the joke and any earlier work or conversation remain unconfirmed.",
+      "ja": "確認できた初期の用例の一つは、繁花星空awa が2026年8月16日に公開した短編です。投稿のタイトルに大肥魚と白いご飯の両方が出ています。発案者やそれより早い作品・会話は未確認です。"
+    },
+    "uses": [
+      {
+        "title": {
+          "zh": "日常笑点",
+          "en": "An everyday gag",
+          "ja": "日常のギャグ"
+        },
+        "note": {
+          "zh": "小猪P_ 把“免费白饭的代价”写进短片标题，白饭在这里成了情节的引子。",
+          "en": "小猪P_ makes the price of free rice the premise of a short.",
+          "ja": "小猪P_ の短編では、無料のご飯の代償が物語のきっかけです。"
+        },
+        "resource": "bv1uhxs6ee3r",
+        "evidence": "content/research/2026-11-07/bv1uhxs6ee3r.json"
+      },
+      {
+        "title": {
+          "zh": "把 Token 比作白饭",
+          "en": "Rice as a metaphor for tokens",
+          "ja": "トークンを白いご飯に例える"
+        },
+        "note": {
+          "zh": "镜花Mirror 的作品标题直接把 Token 和白饭并列。这是有明确出处的一种用法。",
+          "en": "镜花Mirror explicitly pairs tokens and rice in the upload title.",
+          "ja": "镜花Mirror は投稿のタイトルでトークンと白いご飯を並べて表現しています。"
+        },
+        "resource": "bv153ad6se1s",
+        "evidence": "content/research/2026-11-26/bv153ad6se1s.json"
+      },
+      {
+        "title": {
+          "zh": "变成可重复播放的动作",
+          "en": "A repeatable character animation",
+          "ja": "繰り返し再生できる動作"
+        },
+        "note": {
+          "zh": "Godot 演示把吃饭做成像素动作，和待机、行走、跳舞一起放进动作集。",
+          "en": "The Godot demo makes eating a pixel animation alongside idle, walking and dance loops.",
+          "ja": "Godot のデモは食事をピクセルアニメにし、待機・歩行・ダンスと同じ動作集に入れています。"
+        },
+        "resource": "bv179nq6weis",
+        "evidence": "content/research/2026-11-22/bv179nq6weis.json"
+      }
+    ],
+    "timeline": [
+      {
+        "resource": "bv1bjbu6oem2",
+        "note": {
+          "zh": "原题希望大肥鱼能永远吃到白饭。",
+          "en": "The upload title hopes Fat Fish can eat rice forever.",
+          "ja": "投稿者がタイトルで、大肥魚がずっと白いご飯を食べられるよう願っています。"
+        },
+        "evidence": "content/research/2026-11-27/bv1bjbu6oem2.json"
+      },
+      {
+        "resource": "bv1qa8o6aed1",
+        "note": {
+          "zh": "白饭出现在大肥鱼与 GPT 的互动短片里。",
+          "en": "Rice becomes part of a short about Fat Fish and GPT.",
+          "ja": "大肥魚と GPT のやり取りを描く短編に白いご飯が登場します。"
+        },
+        "evidence": "content/research/2026-11-27/bv1qa8o6aed1.json"
+      },
+      {
+        "resource": "bv1ffan68e1d",
+        "note": {
+          "zh": "《鲸鱼娘养成计划》主题曲 PV 把大白饭写进歌名。",
+          "en": "The Whale Girl raising game’s theme PV puts rice in the song title.",
+          "ja": "クジラ娘の育成ゲームの主題歌PVが曲名に白いご飯を入れています。"
+        },
+        "evidence": "content/research/2026-11-27/bv1ffan68e1d.json"
+      }
+    ],
+    "artwork": {
+      "asset": "expression-09",
+      "evidence": "content/research/2026-12-19/animavn-deepseek-maid-expressions.json",
+      "note": {
+        "zh": "AnimaVN 把鲸鱼娘捧碗吃白饭做进表情集，饭碗上的鲸鱼图案呼应女仆围裙。下方日期是本站核验图件的日期。",
+        "en": "AnimaVN added a rice bowl expression to the set. The whale on the bowl echoes the maid apron. The date below records the atlas’s artwork check.",
+        "ja": "AnimaVN の表情集にもご飯を食べる立ち絵があります。茶碗のクジラはエプロンの模様と呼応します。下の日付は図版の確認日です。"
+      }
+    }
+  }
+]

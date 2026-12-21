@@ -4,6 +4,10 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 二创观察、歌曲专题与热梗考据
+
+二创观察按原发布日期分组，对照视频类型、B 站有点赞观测的样本和高赞作品，提供可复算的 JSON 快照。《人是猫》专题整理原曲、蒙德砍壬的动画、星落落_oi 的不同翻唱投稿与 Claude 娘的音轨引用。GLM 版引用的 DeepSeek 投稿本次返回 HTTP 412，具体录音仍待核。白饭词条收录 2026 年 8 月 16 日的早期用例，保留梗源待考。 [二创观察](https://selinlee.github.io/ai-moe-atlas/zh/analysis/) · [《人是猫》的改编关系](https://selinlee.github.io/ai-moe-atlas/zh/features/humans-are-cats/) · [大肥鱼吃白饭](https://selinlee.github.io/ai-moe-atlas/zh/memes/plain-rice/)
+
 ### DeepSeek 角色百科
 
 蓝色大肥鱼作为第一个家族专题，串联 9 个角色词条、8 份署名档案和 20 条作品与出处。专题根据原帖与署名文件追溯溟月、女仆造型和后续改编。原角色最初绘制的时间、昵称及白饭梗的最早出处仍待考。 [DeepSeek 角色百科](https://selinlee.github.io/ai-moe-atlas/zh/families/deepseek/) · [蓝色大肥鱼的诞生与演变](https://selinlee.github.io/ai-moe-atlas/zh/features/blue-fat-fish/)

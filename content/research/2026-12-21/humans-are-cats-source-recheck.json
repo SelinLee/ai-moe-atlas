@@ -1,0 +1,36 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "scope": "HTTP 412 restricted the API and public pages during this follow-up. This does not establish removal or the target recording in the GLM cover credits.",
+  "originalEvidence": "content/research/2026-12-19/featured-song-and-comic-cover-recheck.json",
+  "glmDescriptionEvidence": "content/research/2026-11-27/bv11kh76mezy.json",
+  "captures": [
+    {
+      "bvid": "BV1Bfjq6LEDi",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Bfjq6LEDi",
+      "accessedAt": "2026-12-21T09:43:01.596Z",
+      "httpStatus": 412,
+      "sha256": "e7badcc8c88ee24673ace7d93d15543ef41a0f6db1f93d17a2b1fe8ef6d8ee01"
+    },
+    {
+      "bvid": "BV1KmMy6tEJd",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1KmMy6tEJd",
+      "accessedAt": "2026-12-21T09:43:04.572Z",
+      "httpStatus": 412,
+      "sha256": "e7badcc8c88ee24673ace7d93d15543ef41a0f6db1f93d17a2b1fe8ef6d8ee01"
+    },
+    {
+      "bvid": "BV1Bfjq6LEDi",
+      "requestUrl": "https://www.bilibili.com/video/BV1Bfjq6LEDi/",
+      "accessedAt": "2026-12-21T09:46:43.177Z",
+      "httpStatus": 412,
+      "sha256": "e7badcc8c88ee24673ace7d93d15543ef41a0f6db1f93d17a2b1fe8ef6d8ee01"
+    },
+    {
+      "bvid": "BV1KmMy6tEJd",
+      "requestUrl": "https://www.bilibili.com/video/BV1KmMy6tEJd/",
+      "accessedAt": "2026-12-21T09:46:45.635Z",
+      "httpStatus": 412,
+      "sha256": "e7badcc8c88ee24673ace7d93d15543ef41a0f6db1f93d17a2b1fe8ef6d8ee01"
+    }
+  ]
+}

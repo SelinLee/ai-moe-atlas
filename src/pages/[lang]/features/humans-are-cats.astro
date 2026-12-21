@@ -1,0 +1,177 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import { locales,t,type Locale } from '../../../lib/i18n';
+import { path } from '../../../lib/paths';
+import { analysisRoute,catSongRoute,readingText } from '../../../lib/reading-routes';
+import { readingRecord,readingRecordUrl,evidenceUrl } from '../../../lib/reading-sources';
+import { familyRoute,translate } from '../../../lib/whale-text';
+import { beijingTime,byPublicationTime } from '../../../lib/resources';
+import { resourceText } from '../../../lib/resource-text';
+import songs from '../../../../content/songs.json';
+import '../../../styles/reading.css';
+
+export function getStaticPaths() { return locales.map(lang=>({params:{lang}})); }
+const lang=Astro.params.lang as Locale;
+const s=readingText(lang), tr=translate(lang);
+const song=songs.find(row=>row.id==='humans-are-cats')!;
+const songIndex=path(`${lang}/songs/#${song.id}`);
+const date=(value:string)=>beijingTime.format(new Date(value)).slice(0,16);
+const versionTypes=resourceText[lang].songs.types;
+const versions=song.versions.map(({id,type})=>({row:readingRecord(id),type:type as keyof typeof versionTypes}))
+  .sort((a,b)=>byPublicationTime(b.row,a.row));
+const animation=readingRecord('bv1drpn65erx');
+const extended=readingRecord('bv1fypn6sek9');
+const darth=readingRecord('bv1tujd63ejp');
+const glm=readingRecord('bv11kh76mezy');
+const wishlist=readingRecord('bv1jn4y1z7hu');
+const early=readingRecord('bv1q4pm6keyp');
+const complete=readingRecord('bv1xxhd6see7');
+const gemini=readingRecord('bv1nzynzcefb');
+const citedDeepSeek=glm.relations.find(link=>link.role==='uploader-cited-upload')!;
+const originalEvidence='content/research/2026-12-19/featured-song-and-comic-cover-recheck.json';
+const steps = [
+  {
+    role:tr('原曲','Original recording','原曲'), title:song.title[lang], by:song.original.credit,
+    date:null, timestamp:null, url:song.original.url, evidence:originalEvidence
+  },
+  {
+    role:tr('用原曲做动画','Animation set to the original','原曲を使ったアニメ'), title:animation.title[lang], by:animation.publisher,
+    date:date(animation.publishedAt!), timestamp:animation.publishedAt, url:animation.url, evidence:'content/research/2026-12-19/bv1drpn65erx.json'
+  },
+  {
+    role:tr('引用上一步动画','Credits that animation','映像の出典を明記'), title:extended.title[lang], by:extended.publisher,
+    date:date(extended.publishedAt!), timestamp:extended.publishedAt, url:extended.url, evidence:originalEvidence
+  },
+  {
+    role:tr('沿用上一步翻唱的音轨','Uses that cover’s audio','カバー音源を使用'), title:darth.title[lang], by:darth.publisher,
+    date:date(darth.publishedAt!), timestamp:darth.publishedAt, url:darth.url, evidence:'content/research/2026-11-27/bv1tujd63ejp.json'
+  },
+];
+---
+<Layout {lang} title={s.song} description={s.songDeck} active="resources" route={catSongRoute}>
+  <article class="reading song-feature">
+    <nav class="reading-crumbs" aria-label={s.reading}>
+      <a href={path(`${lang}/`)}>{t(lang).brand}</a> / <a href={songIndex}>{resourceText[lang].category.songs.title}</a> / {s.song}
+    </nav>
+    <header class="reading-hero">
+      <h1>{s.song}</h1>
+      <p class="reading-lead">{s.songDeck}</p>
+      <div class="reading-links">
+        <a class="reading-link" href="#credits">{tr('看署名关系','Follow the credits','クレジットをたどる')} ↓</a>
+        <a class="reading-link" href="#versions">{tr('看全部收录版本','See all listed versions','収録バージョンを見る')} ↓</a>
+      </div>
+    </header>
+
+    <section class="reading-section" id="credits">
+      <h2>{tr('画面和音轨的出处','Where the animation and audio came from','映像と音源の出典')}</h2>
+      <p class="reading-note">{tr('每一步的依据来自发布者列出的原曲、动画或具体投稿。时间按北京时间显示。','Each connection follows the uploader’s credit to the song, animation or a specific post. Times use Beijing time.','曲・映像・投稿のつながりを公開元のクレジットから確認しました。時刻は北京時間です。')}</p>
+      <ol class="credit-flow">
+        {steps.map(step=><li>
+          <span class="credit-role">{step.role}</span>
+          <h3><a href={step.url} target="_blank" rel="noopener noreferrer">{step.title} ↗</a></h3>
+          <p>{step.by}</p>
+          {step.timestamp && <time datetime={step.timestamp}>{step.date}</time>}
+          <a class="reading-link proof" href={evidenceUrl(step.evidence)}>{s.evidence} ↗</a>
+        </li>)}
+      </ol>
+    </section>
+    <div class="essay">
+      <section class="reading-section" id="releases">
+        <h2>{tr('“真完整版”之前还有什么？','What came before the extended edition?','「真完整版」の前に何があった？')}</h2>
+        <p>{tr('星落落_oi 在 10 月 7 日已经发过大肥鱼翻唱，10 月 8 日又上传了一条标题带“完整版”的投稿。10 月 11 日的“真完整版”在简介里引用了早期完整版、蒙德砍壬的动画和 SSR 大肥鱼音色参考。它们是同一首歌的多次投稿记录。',
+          '星落落_oi posted a Fat Fish cover on October 7 and a “complete edition” on October 8. The October 11 extended edition credits the earlier complete edition, 蒙德砍壬’s animation and a previous SSR voice reference. These are separate uploads grouped under one song.',
+          '星落落_oi は10月7日に大肥魚のカバー、8日に「完整版」を投稿しました。11日の「真完整版」は以前の完整版、蒙德砍壬のアニメ、SSR 大肥魚の声の参考元を挙げています。同じ曲に複数の投稿記録があります。')}</p>
+        <p>{tr('10 月 11 日晚发布的蒙德砍壬版本使用张卡斯原曲，简介注明 ZipZipPipe 的角色设计。约 1 小时 41 分钟后，星落落_oi 的“真完整版”挂出了这条动画的署名。10 月 16 日，DarthMol 的猫耳 Claude 娘 MV 又把“真完整版”的 BV 号写进音轨出处。',
+          'On October 11, 蒙德砍壬 used the original song and credited ZipZipPipe for the character. About 101 minutes later, the extended cover credited that animation. On October 16, DarthMol named the extended edition’s exact video ID in the audio credits for a cat-eared Claude MV.',
+          '10月11日、蒙德砍壬のアニメは原曲を使い、デザインの出典を ZipZipPipe と記しました。約1時間41分後、星落落_oi の「真完整版」がそのアニメを明記。16日には DarthMol が猫耳 Claude のMVで「真完整版」のBV番号を音源の出典として挙げました。')}</p>
+        <div class="reading-links">
+          <a class="reading-link" href={readingRecordUrl(lang,early)}>{early.title[lang]} →</a>
+          <a class="reading-link" href={readingRecordUrl(lang,complete)}>{complete.title[lang]} →</a>
+        </div>
+      </section>
+      <section class="reading-section" id="branches">
+        <h2>{tr('还有两条不同的引用线索','Other credits lead to different uploads','別の投稿にたどり着く二つの手がかり')}</h2>
+        <div class="side-credits">
+          <div class="reading-panel">
+            <h3>{tr('GLM 狐狸娘','GLM Fox Girl','GLM キツネ娘')}</h3>
+            <p>{tr('猫柚无无在 10 月 5 日发布翻唱。现存简介同时列出张卡斯原曲和另一个 DeepSeek 投稿。这个引用的 BV 号有记录，目标投稿的作者、发布日期和具体音源仍待核实。',
+              '猫柚无无’s October 5 cover lists the original song and a separate DeepSeek upload. The exact uploader, date and recording in that cited video remain unconfirmed.',
+              '猫柚无无の10月5日のカバーは原曲と別の DeepSeek 投稿を明記しています。その参照先の投稿者、公開日、音源は確認中です。')}</p>
+            <div class="reading-links">
+              <a class="reading-link" href={readingRecordUrl(lang,glm)}>{s.catalog} →</a>
+              <a class="reading-link" href={citedDeepSeek.url}>BV1KmMy6tEJd ↗</a>
+              <a class="reading-link" href={evidenceUrl('content/research/2026-11-27/bv11kh76mezy.json')}>{s.evidence} ↗</a>
+            </div>
+          </div>
+          <div class="reading-panel">
+            <h3>{tr('Claude 娘许愿版','Claude’s wish edition','Claude 娘の「願い事」版')}</h3>
+            <p>{tr('朝霜暮雪且何妨在 10 月 12 日的投稿里列了原曲、10 月 8 日的早期完整版和蒙德砍壬的动画。现存出处能确认这些是投稿者引用的作品，实际采用哪一条翻唱录音仍待核对。',
+              'The October 12 post by 朝霜暮雪且何妨 lists the original song, the October 8 complete edition and 蒙德砍壬’s animation. The references establish which posts are cited. The exact recording used remains unconfirmed.',
+              '朝霜暮雪且何妨の10月12日の投稿は、原曲、10月8日の完整版、蒙德砍壬のアニメを挙げています。引用先は確認でき、実際に使ったカバー音源は確認中です。')}</p>
+            <div class="reading-links">
+              <a class="reading-link" href={readingRecordUrl(lang,wishlist)}>{s.catalog} →</a>
+              <a class="reading-link" href={evidenceUrl('content/research/2026-11-27/bv1jn4y1z7hu.json')}>{s.evidence} ↗</a>
+            </div>
+          </div>
+        </div>
+        <p>{tr('11 月的 Gemini YSM 手书也指向原曲。把这些作品归到《人是猫》下，可以比较同一首歌怎样被改成翻唱、手书和模型演出。具体借用了哪条录音或画面，要回到各投稿的署名。',
+          'The November Gemini YSM video also credits the original song. Grouping the versions reveals covers, illustrated videos and model performances built around the same song. Each post’s credits tell us which recording or images are documented.',
+          '11月の Gemini の YSM 手描き動画も原曲を挙げています。同じ曲のカバー、手描き動画、モデルを使った演出を並べて比べられます。使われた音源や映像は各投稿のクレジットで確認します。')}</p>
+        <a class="reading-link" href={readingRecordUrl(lang,gemini)}>{gemini.title[lang]} →</a>
+      </section>
+    </div>
+
+    <section class="reading-section" id="versions">
+      <h2>{tr('收录版本','Versions in the atlas','収録バージョン')} · {versions.length}</h2>
+      <p class="reading-note">{tr('按原投稿日期排列。每条通往原发布和百科记录。','Ordered by publication date. Each row links to the upload and catalog entry.','公開日順に表示。元の投稿と図鑑の記録に移動できます。')}</p>
+      <ul class="version-timeline">
+        {versions.map(({row,type})=><li id={row.id} data-cat-version>
+          <div class="timeline-date"><time datetime={row.publishedAt??row.publicationDate}>{row.publicationDate}</time><span>{versionTypes[type]}</span></div>
+          <div>
+            <h3><a href={row.url} target="_blank" rel="noopener noreferrer">{row.title[lang]} ↗</a></h3>
+            <div class="reading-caption">{row.publisher} · <a class="reading-link" href={readingRecordUrl(lang,row)}>{s.catalog} →</a></div>
+          </div>
+        </li>)}
+      </ul>
+    </section>
+
+    <section class="reading-panel" id="sources">
+      <h2>{tr('出处与核验范围','Sources and verification','出典と確認範囲')}</h2>
+      <p class="reading-note">{tr('专题依据原投稿署名、已经保存的元数据和曲目分组。GLM 版引用的 DeepSeek 投稿本次未能取回元数据，保留简介中的引用地址。各作品的转载与素材许可请查看发布说明。',
+        'This feature uses upload credits, saved metadata and the song index. The latest check could not retrieve the DeepSeek post referenced by the GLM version, so its credited URL remains available. Check the releases for artwork and media terms.',
+        '投稿のクレジット、保存したメタデータ、楽曲索引に基づいています。GLM 版が参照する DeepSeek 投稿の情報は今回取得できず、説明欄の引用リンクを掲載しています。素材や転載の条件は公開元で確認できます。')}</p>
+      <div class="reading-links">
+        <a class="reading-link" href={evidenceUrl('content/research/2026-12-21/humans-are-cats-source-recheck.json')}>{tr('本次访问记录','Latest access check','今回のアクセス記録')} ↗</a>
+        <a class="reading-link" href={songIndex}>{resourceText[lang].category.songs.title} →</a>
+        <a class="reading-link" href={path(`${lang}/${analysisRoute}#songs`)}>{s.analysis} →</a>
+        <a class="reading-link" href={path(`${lang}/${familyRoute}`)}>DeepSeek →</a>
+      </div>
+    </section>
+  </article>
+</Layout>
+<style>
+  .song-feature {--reading-wash:light-dark(#f7eee3,#362d29);--reading-ink:light-dark(#3f2b27,#ffeadb);--reading-link:light-dark(#8b4125,#ffc19d)}
+  .credit-flow {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;list-style:none;margin:20px 0 0;padding:0}
+  .credit-flow li {position:relative;display:flex;flex-direction:column;gap:6px;padding:16px;border:1px solid var(--border);border-top:3px solid var(--reading-link);background:var(--surface);border-radius:12px;min-width:0}
+  .credit-flow li:not(:last-child)::after {content:"";position:absolute;top:42%;left:100%;width:23px;height:1px;background:var(--reading-link)}
+  .credit-role {font-size:13px;color:var(--reading-link);font-weight:700}
+  .credit-flow h3 {font-size:16px}
+  .credit-flow h3 a:hover,.version-timeline h3 a:hover {text-decoration:underline}
+  .credit-flow p,.credit-flow time {color:var(--muted);font-size:13px}
+  .proof {font-size:12px;margin-top:auto;padding-top:6px}
+  .essay {max-width:880px;margin-inline:auto}
+  .essay p {font-size:16px;line-height:1.9;margin:10px 0}
+  .side-credits {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+  .side-credits p {font-size:14px;line-height:1.8}
+  .version-timeline {list-style:none;margin:16px 0 0;padding:0}
+  .version-timeline li {display:grid;grid-template-columns:minmax(9rem,.3fr) 1fr;gap:8px 18px;align-items:baseline;padding:13px 0;border-top:1px solid var(--border);scroll-margin-top:24px}
+  .version-timeline li:target {background:var(--reading-wash)}
+  .version-timeline h3 {font-size:16px;font-weight:650}
+  .timeline-date {display:flex;flex-wrap:wrap;gap:4px 10px;font-size:13px;color:var(--muted)}
+  @media(max-width:820px){.credit-flow{grid-template-columns:repeat(2,minmax(0,1fr))}.credit-flow li:nth-child(2)::after{display:none}}
+  @media(max-width:560px){
+    .credit-flow,.side-credits{grid-template-columns:minmax(0,1fr)}
+    .credit-flow li:not(:last-child)::after{display:block;top:100%;left:24px;width:1px;height:23px}
+    .version-timeline li{grid-template-columns:minmax(0,1fr);gap:5px}
+  }
+</style>

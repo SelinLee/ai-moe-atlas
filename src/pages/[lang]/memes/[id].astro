@@ -1,0 +1,112 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import WhaleArt from '../../../components/WhaleArt.astro';
+import { locales,t,type Locale } from '../../../lib/i18n';
+import { memes } from '../../../lib/memes';
+import { path } from '../../../lib/paths';
+import { memeRoute,readingText } from '../../../lib/reading-routes';
+import { readingRecordUrl,evidenceUrl } from '../../../lib/reading-sources';
+import { familyRoute,featureRoute,translate } from '../../../lib/whale-text';
+import { preview } from '../../../lib/whale';
+import '../../../styles/reading.css';
+
+export function getStaticPaths() {
+  return locales.flatMap(lang=>memes.map(entry=>({params:{lang,id:entry.id},props:{entry}})));
+}
+const lang=Astro.params.lang as Locale;
+const {entry}=Astro.props as {entry:typeof memes[number]};
+const s=readingText(lang), tr=translate(lang);
+const {character,artwork}=entry;
+const illustration=character?.assets.find(asset=>asset.id===artwork?.asset);
+const hasPortrait=character&&artwork&&Boolean(preview(character,artwork.asset));
+const undated=tr('发布日期待核','Publication date unconfirmed','公開日未確認');
+const sections={
+  origin:tr('早期出处','Early sources','初期の出典'),
+  usage:tr('同人里怎么用','How fans use it','ファン作品での用例'),
+  ...(artwork ? {artwork:tr('图像例子','Art example','図版の例')} : {}),
+};
+---
+<Layout {lang} title={entry.title[lang]} description={entry.intro[lang]} route={memeRoute(entry.id)} active="resources">
+  <article class="reading meme">
+    <nav class="reading-crumbs" aria-label={s.reading}>
+      <a href={path(`${lang}/`)}>{t(lang).brand}</a> / {s.memes}
+      {character?.entity==='deepseek' && <> / <a href={path(`${lang}/${familyRoute}`)}>DeepSeek</a></>}
+    </nav>
+    <header class:list={['reading-hero','meme-hero',{'has-portrait':hasPortrait}]}>
+      <div>
+        <h1>{entry.title[lang]}</h1>
+        <p class="reading-lead">{entry.intro[lang]}</p>
+        <p class="reading-caption">{tr('常见写法','Also called','別の表記')} · {entry.aliases[lang].join(' · ')}</p>
+        <nav class="reading-links" aria-label={tr('本页目录','On this page','ページ内目次')}>
+          {Object.entries(sections).map(([id,title])=><a class="reading-link" href={'#'+id}>{title} ↓</a>)}
+        </nav>
+      </div>
+      {hasPortrait && character && artwork && <WhaleArt {lang} c={character} asset={artwork.asset} label={illustration?.label[lang]} eager/>}
+    </header>
+
+    <section class="reading-section" id="origin">
+      <h2>{sections.origin}</h2>
+      <p class="entry-copy">{entry.origin[lang]}</p>
+      {entry.timeline.length>0 && <ol class="meme-timeline">
+        {entry.timeline.map(item=><li id={item.record.id} data-meme-example>
+          {item.record.publicationDate ? <time datetime={item.record.publicationDate}>{item.record.publicationDate}</time> : <span class="reading-note">{undated}</span>}
+          <div>
+            <h3>{item.record.title[lang]}</h3>
+            <p>{item.note[lang]}</p>
+            <div class="reading-links">
+              <span>{item.record.publisher}</span>
+              <a class="reading-link" href={item.record.url} target="_blank" rel="noopener noreferrer">{s.original} ↗</a>
+              <a class="reading-link" href={readingRecordUrl(lang,item.record)}>{s.catalog} →</a>
+              <a class="reading-link" href={evidenceUrl(item.evidence)}>{s.evidence} ↗</a>
+            </div>
+          </div>
+        </li>)}
+      </ol>}
+    </section>
+
+    <section class="reading-section" id="usage">
+      <h2>{sections.usage}</h2>
+      <div class="uses">
+        {entry.uses.map(item=><div class="reading-panel" id={item.record.id} data-meme-example>
+          <h3>{item.title[lang]}</h3>
+          <p class="reading-note">{item.note[lang]}</p>
+          <p class="reading-caption">{item.record.publisher} · {item.record.publicationDate ? <time datetime={item.record.publicationDate}>{item.record.publicationDate}</time> : undated}</p>
+          <div class="reading-links">
+            <a class="reading-link" href={readingRecordUrl(lang,item.record)}>{item.record.title[lang]} →</a>
+            <a class="reading-link" href={evidenceUrl(item.evidence)}>{s.evidence} ↗</a>
+          </div>
+        </div>)}
+      </div>
+    </section>
+
+    {artwork && character && <section class="reading-section reading-panel" id="artwork">
+      <h2>{sections.artwork}</h2>
+      <p class="reading-note">{artwork.note[lang]}</p>
+      <div class="reading-links">
+        <span>{tr('馆藏核验日','Artwork checked','図版の確認日')} · <time datetime={character.verifiedAt}>{character.verifiedAt}</time></span>
+        <a class="reading-link" href={path(`${lang}/characters/${character.id}/#${character.id}--${artwork.asset}`)}>{character.name[lang]} →</a>
+        <a class="reading-link" href={evidenceUrl(artwork.evidence)}>{s.evidence} ↗</a>
+      </div>
+    </section>}
+    {character?.entity==='deepseek' && <footer class="reading-links">
+      <a class="reading-link" href={path(`${lang}/${familyRoute}`)}>DeepSeek →</a>
+      <a class="reading-link" href={path(`${lang}/${featureRoute}#rice`)}>{tr('阅读大肥鱼的形象沿革','Read the character’s design history','大肥魚のデザインの変遷を読む')} →</a>
+    </footer>}
+  </article>
+</Layout>
+<style>
+  .meme {--reading-wash:light-dark(#f1edf8,#322840);--reading-ink:light-dark(#34284c,#f4eafd);--reading-link:light-dark(#62428d,#d8b8fa)}
+  .meme-hero.has-portrait {display:grid;grid-template-columns:minmax(0,1.8fr) minmax(215px,1fr);gap:22px;align-items:center;--wh-paper:transparent;--wh-height:250px}
+  .meme-hero :global(figure){text-align:center}
+  .entry-copy {font-size:16px;line-height:1.9;max-width:56em}
+  .meme-timeline {list-style:none;margin:20px 0 0;padding:0}
+  .meme-timeline li {display:grid;grid-template-columns:minmax(100px,.22fr) minmax(0,1fr);gap:6px 17px;padding:16px 0;border-top:1px solid var(--border);scroll-margin-top:24px}
+  .meme-timeline time {font-size:13px;font-weight:700;color:var(--reading-link)}
+  .meme-timeline p {margin-top:5px;color:var(--muted)}
+  .meme-timeline .reading-links,.uses .reading-links {margin-top:7px}
+  .meme-timeline .reading-links span {color:var(--muted)}
+  .uses {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+  .uses .reading-panel {scroll-margin-top:24px}
+  .uses p {margin-top:8px}
+  @media(max-width:700px){.meme-hero.has-portrait,.uses{grid-template-columns:minmax(0,1fr)}.meme-hero.has-portrait{--wh-height:195px}.meme-timeline li{grid-template-columns:minmax(0,1fr)}}
+</style>

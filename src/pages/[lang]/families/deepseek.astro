@@ -7,6 +7,7 @@ import { locales, t, type Locale } from '../../../lib/i18n';
 import { path } from '../../../lib/paths';
 import { whales, game, branches, profiles, works, whaleLinks, lineage, whale, work } from '../../../lib/whale';
 import { familyRoute, whaleText, translate } from '../../../lib/whale-text';
+import { riceRoute, readingText } from '../../../lib/reading-routes';
 import '../../../styles/whale.css';
 
 export function getStaticPaths(){return locales.map(lang=>({params:{lang}}))}
@@ -86,7 +87,7 @@ const caption:Record<string,string>={
             'Rice shows up in the title of a fan short and in an AnimaVN expression. The whale on the bowl echoes the motif on ZipZipPipe’s apron. The earliest source of the joke remains unknown.',
             'ファンの短編のタイトルにも AnimaVN の表情差分にも白いご飯が登場します。茶碗のクジラは ZipZipPipe のエプロンの模様と呼応します。このネタの起源は未確認です。')}</p>
           <ul>
-            <li><a class="wh-link" href={url.story+'#rice'}>{tr('读白饭的出处考据','Read the rice section','白いご飯の出典を読む')} →</a></li>
+            <li><a class="wh-link" href={path(`${lang}/${riceRoute}`)}>{readingText(lang).rice} →</a></li>
           </ul>
         </div>
       </div>

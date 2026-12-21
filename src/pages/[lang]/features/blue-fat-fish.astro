@@ -5,6 +5,7 @@ import { locales, t, type Locale } from '../../../lib/i18n';
 import { path } from '../../../lib/paths';
 import { origin, maid, game, atelier, orca, whaleLinks, work, lineage } from '../../../lib/whale';
 import { featureRoute, whaleText, translate } from '../../../lib/whale-text';
+import { catSongRoute, riceRoute, readingText } from '../../../lib/reading-routes';
 import { historyChapters } from '../../../lib/whale-history';
 import '../../../styles/whale.css';
 export function getStaticPaths(){return locales.map(lang=>({params:{lang}}))}
@@ -64,7 +65,9 @@ const sourcesLabel=tr('资料与原发布','Records and sources','資料と公�
             })}
             {ch.id==='origin' && <a class="wh-link" href={proof(game.id)}>AnimaVN · CREDITS.txt ↗</a>}
             {ch.id==='song' && <a class="wh-link" href={url.song('humans-are-cats')}>{s.song} →</a>}
+            {ch.id==='song' && <a class="wh-link" href={path(`${lang}/${catSongRoute}`)}>{readingText(lang).song} →</a>}
             {ch.id==='rice' && <a class="wh-link" href={url.character(game)}>{game.name[lang]} →</a>}
+            {ch.id==='rice' && <a class="wh-link" href={path(`${lang}/${riceRoute}`)}>{readingText(lang).rice} →</a>}
           </aside>
         </section>)}
         <div class="wh-info">

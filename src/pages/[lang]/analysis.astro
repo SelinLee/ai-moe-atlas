@@ -1,0 +1,177 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { locales, t, type Locale } from '../../lib/i18n';
+import { path } from '../../lib/paths';
+import { beijingTime, resources } from '../../lib/resources';
+import { resourceText } from '../../lib/resource-text';
+import { analysisRoute, catSongRoute, readingText } from '../../lib/reading-routes';
+import { fanAnalysisText } from '../../lib/fan-analysis-text';
+import { analyzeFanCatalog } from '../../lib/fan-analysis.mjs';
+import registry from '../../../content/resources.json';
+import songs from '../../../content/songs.json';
+import '../../styles/reading.css';
+
+export function getStaticPaths() { return locales.map(lang => ({params:{lang}})); }
+const lang=Astro.params.lang as Locale;
+const reading=readingText(lang), text=fanAnalysisText(lang), labels=resourceText[lang];
+const snapshot=analyzeFanCatalog(registry,songs);
+const [all]=snapshot.periods;
+const number=new Intl.NumberFormat(lang);
+const percent=new Intl.NumberFormat(lang,{style:'percent',maximumFractionDigits:1});
+const monthFormat=new Intl.DateTimeFormat(lang,{year:'numeric',month:'long',timeZone:'UTC'});
+const n=(value:number)=>number.format(value);
+const share=(value:number,total:number)=>total ? percent.format(value/total) : '—';
+const measure=(value:number,total:number)=>total ? 100*value/total : 0;
+const periodLabel=(id:string)=>id==='all' ? text.all : id==='unknown' ? text.unknown : monthFormat.format(new Date(id+'-01T00:00:00Z'));
+const platformLabel=(id:string)=>id==='bilibili' ? 'Bilibili' : id==='douyin' ? ({zh:'抖音',en:'Douyin',ja:'抖音（Douyin）'}[lang]) : id;
+const typeLabel=(id:string)=>labels.types[id as keyof typeof labels.types]??text.other;
+const byId=new Map(resources.map(row=>[row.id,row]));
+const songById=new Map(songs.map(row=>[row.id,row]));
+const catIds=new Set(songById.get('humans-are-cats')?.versions.map(row=>row.id));
+const catInTop=all.top.filter(row=>catIds.has(row.id)).length;
+const videoPage=path(`${lang}/resources/?category=animation`);
+const mostCommon=all.types[0];
+const excess=(r:typeof mostCommon)=>r.topCount/all.top.length-r.observedCount/all.observedCount;
+const aboveShare=all.top.length ? [...all.types].sort((a,b)=>excess(b)-excess(a))[0] : undefined;
+---
+<Layout {lang} title={reading.analysis} description={reading.analysisDeck} route={analysisRoute} active="resources">
+  <div class="reading">
+    <nav class="reading-crumbs" aria-label={reading.reading}>
+      <a href={path(`${lang}/`)}>{t(lang).brand}</a> / {reading.analysis}
+    </nav>
+    <header class="reading-hero">
+      <h1>{reading.analysis}</h1>
+      <p class="reading-lead">{reading.analysisDeck}</p>
+      <dl class="totals">
+        <div><dt>{text.videos}</dt><dd>{n(all.count)}</dd></div>
+        <div><dt>{text.observed}</dt><dd>{n(all.observedCount)}</dd></div>
+        <div><dt>{text.tracks}</dt><dd>{n(snapshot.songs.count)}</dd></div>
+      </dl>
+      <p class="reading-caption">{text.updated} · <time datetime={snapshot.updatedAt}>{snapshot.updatedAt}</time></p>
+    </header>
+
+    <section class="reading-section" id="videos">
+      <div class="analysis-head">
+        <h2>{text.types}</h2>
+        <label id="analysis-controls" hidden>{text.period}
+          <select id="analysis-period">
+            {snapshot.periods.map(group=><option value={group.id}>{periodLabel(group.id)}</option>)}
+          </select>
+        </label>
+      </div>
+      {mostCommon && <p class="reading-note observation" id="analysis-finding">
+        {text.finding(typeLabel(mostCommon.type),share(mostCommon.count,all.count))}
+        {aboveShare && excess(aboveShare)>0 && <> {text.comparison(typeLabel(aboveShare.type),share(aboveShare.observedCount,all.observedCount),n(aboveShare.topCount),n(all.top.length))}</>}
+      </p>}
+      <p class="visually-hidden" id="analysis-status" role="status"></p>
+      {snapshot.periods.map(group=><section data-analysis-group={group.id} hidden={group.id!=='all'} aria-label={periodLabel(group.id)}>
+        <p class="reading-note group-caption" data-group-summary>{text.counts(n(group.count),n(group.observedCount),n(group.bilibiliCount))}</p>
+        <p class="reading-caption">{text.platformScope} · {Object.entries(group.platformCounts).sort((a,b)=>b[1]-a[1]).map(([id,count])=>`${platformLabel(id)} ${n(count)}`).join(' · ')}</p>
+        <p class="reading-caption">
+          {group.observedFrom ? <>{text.observations} · {group.observedFrom}{group.observedFrom!==group.observedTo && ` – ${group.observedTo}`}</> : text.noLikes}
+        </p>
+        <dl class="analysis-chart" aria-label={text.types}>
+          {group.types.map(row=><div class="chart-type" data-type={row.type}>
+            <dt>{typeLabel(row.type)}</dt>
+            <dd>
+              <div class="chart-label"><span>{text.roster}</span><strong>{n(row.count)} · {share(row.count,group.count)}</strong></div>
+              <div class="chart-track" aria-hidden="true"><div style={`--width:${measure(row.count,group.count)}%`}></div></div>
+              {group.observedCount>0 && <>
+                <div class="chart-label"><span>{text.ranked}</span><strong>{n(row.observedCount)} · {share(row.observedCount,group.observedCount)}</strong></div>
+                <div class="chart-track measured" aria-hidden="true"><div style={`--width:${measure(row.observedCount,group.observedCount)}%`}></div></div>
+                <div class="chart-label"><span>{text.top}</span><strong>{n(row.topCount)} / {n(group.top.length)} · {share(row.topCount,group.top.length)}</strong></div>
+                <div class="chart-track top" aria-hidden="true"><div style={`--width:${measure(row.topCount,group.top.length)}%`}></div></div>
+              </>}
+            </dd>
+          </div>)}
+        </dl>
+        {group.top.length>0 && <details class="reading-panel sample">
+          <summary>{text.samples}</summary>
+          <p class="reading-note">{text.topNote}</p>
+          <ol>
+            {group.top.map(item=><li>
+              <a class="reading-link" href={`${videoPage}#${item.id}`}>{byId.get(item.id)?.title[lang]}</a>
+              <div class="reading-caption">{n(item.likes)} {labels.likes} · {text.observedAt} <time datetime={item.observedAt}>{beijingTime.format(new Date(item.observedAt))}</time></div>
+            </li>)}
+          </ol>
+        </details>}
+      </section>)}
+    </section>
+
+    <section class="reading-section" id="songs">
+      <h2>{text.songs}</h2>
+      <p class="reading-note">{text.songSummary(n(snapshot.songs.count),n(snapshot.songs.multipleVersionGroups),n(snapshot.songs.versionCount))} {text.songNote}</p>
+      <ol class="version-list">
+        {snapshot.songs.mostVersions.map(item=><li>
+          <a class="reading-link" href={path(`${lang}/songs/#${item.id}`)}>{songById.get(item.id)?.title[lang]}</a>
+          <strong>{n(item.versions)} {text.versions}</strong>
+        </li>)}
+      </ol>
+      <p class="reading-note">{catInTop>1 && text.songInTop(n(catInTop),n(all.top.length))} <a class="reading-link" href={path(`${lang}/${catSongRoute}`)}>{reading.song} →</a></p>
+    </section>
+
+    <section class="reading-panel" id="methods">
+      <h2>{text.methods}</h2>
+      <p class="reading-note">{text.methodText} {text.limits}</p>
+      <div class="reading-links">
+        <a class="reading-link" href={videoPage+'#like-evidence'}>{text.rawRanking} →</a>
+        <a class="reading-link" href={path('analysis/snapshot.json')}>{text.snapshot}</a>
+      </div>
+    </section>
+  </div>
+</Layout>
+<script>
+  const control = document.querySelector<HTMLSelectElement>('#analysis-period')!;
+  const panels = [...document.querySelectorAll<HTMLElement>('[data-analysis-group]')];
+  const finding = document.getElementById('analysis-finding');
+  const status = document.getElementById('analysis-status')!;
+  function show(value: string, announce: boolean) {
+    const selected = panels.find(panel => panel.dataset.analysisGroup === value) ?? panels[0];
+    control.value = selected.dataset.analysisGroup!;
+    for (const panel of panels) panel.hidden = panel !== selected;
+    if (finding) finding.hidden = control.value !== 'all';
+    if (announce) status.textContent = selected.querySelector('[data-group-summary]')?.textContent ?? '';
+  }
+  const restore = () => show(new URL(location.href).searchParams.get('month') ?? 'all',false);
+  restore();
+  document.getElementById('analysis-controls')!.hidden = false;
+  control.addEventListener('change',() => {
+    show(control.value,true);
+    const url = new URL(location.href);
+    if (control.value==='all') url.searchParams.delete('month');
+    else url.searchParams.set('month',control.value);
+    history.replaceState(null,'',url);
+    for (const link of document.querySelectorAll<HTMLAnchorElement>('.language-switch a')) link.search = url.search;
+  });
+  window.addEventListener('popstate',restore);
+</script>
+<style>
+  .totals {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin:25px 0 9px}
+  .totals div {display:flex;flex-direction:column-reverse;align-items:start;justify-content:start;min-width:0}
+  .totals dt {color:var(--muted);font-size:14px}
+  .totals dd {margin:0;color:var(--reading-ink);font-size:clamp(29px,4.1vw,54px);font-weight:750;font-variant-numeric:tabular-nums;line-height:1.25}
+  .analysis-head {display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 30px}
+  .analysis-head label {display:flex;flex-wrap:wrap;align-items:center;gap:8px;color:var(--muted);font-size:14px}
+  select {max-width:100%;min-height:42px;padding:7px 10px;background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:8px}
+  .observation {padding:12px 16px;margin:12px 0;background:var(--reading-wash);border-radius:9px}
+  .group-caption {margin-top:12px}
+  .analysis-chart {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:16px 0}
+  .chart-type {min-width:0;padding:15px 18px;background:var(--surface);border:1px solid var(--border);border-radius:12px}
+  .chart-type dt {font-size:17px;font-weight:650;color:var(--reading-ink);margin-bottom:8px}
+  .chart-type dd {margin:0}
+  .chart-label {display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:0 8px;font-size:13px;color:var(--muted)}
+  .chart-label strong {color:var(--text);font-variant-numeric:tabular-nums}
+  .chart-track {margin:4px 0 9px;background:var(--reading-wash);border-radius:5px;height:7px}
+  .chart-track div {width:var(--width);height:100%;background:light-dark(#587889,#8dadbf);border-radius:inherit}
+  .chart-track.measured div {background:light-dark(#257279,#76c9ca)}
+  .chart-track.top div {background:light-dark(#a45424,#f2aa6d)}
+  .sample summary {cursor:pointer;color:var(--reading-link);font-size:14px;font-weight:650}
+  .sample ol {padding-inline-start:22px;margin-bottom:0}
+  .sample li {padding:7px 0}
+  .sample .reading-caption {margin-top:0}
+  .version-list {padding-inline-start:22px}
+  .version-list li {padding:7px 0}
+  .version-list strong {display:inline-block;margin-inline-start:10px;color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}
+  @media(max-width:650px){.analysis-chart{grid-template-columns:minmax(0,1fr)}.chart-type{padding:12px 14px}}
+  @media(max-width:480px){.totals{gap:8px}.totals dt{font-size:12px}.totals dd{font-size:clamp(22px,7vw,29px)}}
+</style>

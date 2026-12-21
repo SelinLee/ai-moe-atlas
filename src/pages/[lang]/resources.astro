@@ -6,6 +6,9 @@ import {locales,type Locale} from '../../lib/i18n';
 import {resourceText} from '../../lib/resource-text';
 import {workById, whaleLinks, work} from '../../lib/whale';
 import {whaleText} from '../../lib/whale-text';
+import {analysisRoute,catSongRoute,memeRoute,readingText} from '../../lib/reading-routes';
+import {memesByResource} from '../../lib/memes';
+import songs from '../../../content/songs.json';
 import {resourceCover} from '../../lib/directory';
 import {path} from '../../lib/paths';
 import {repo} from '../../lib/repo.mjs';
@@ -16,6 +19,8 @@ import {latestLikeFailures,readLikeArchive} from '../../../scripts/lib/like-arch
 export function getStaticPaths(){return locales.map(lang=>({params:{lang}}));}
 const lang=Astro.params.lang as Locale,s=resourceText[lang];
 const ws=whaleText(lang), wu=whaleLinks(lang);
+const reading=readingText(lang);
+const catVersions = new Set(songs.find(song=>song.id==='humans-are-cats')?.versions.map(row=>row.id));
 const ordered=[...animations,...resources.filter(r=>r.category!=='animation').sort(byPublicationDate)];
 const recentOrder=new Map([...animations].sort(byPublicationTime).map((r,index)=>[r.id,index]));
 const root=new URL('../../../',import.meta.url);
@@ -34,7 +39,7 @@ const pendingMusicSources=resources.filter(record=>record.category==='sources')
     <div>
       <h1 id="resource-heading" data-title={s.directory}>{s.directory}</h1>
       <p class="lead" data-resource-intro="default">{s.directoryIntro}</p>
-      <p class="lead" data-resource-intro="animation" hidden>{s.latestIntro}</p>
+      <p class="lead" data-resource-intro="animation" hidden>{s.latestIntro} <a class="text-link" href={path(`${lang}/${analysisRoute}`)}>{reading.analysis} →</a></p>
       <p class="lead" data-resource-intro="interactive" hidden>{s.interactiveStars.intro} <a class="text-link" href={`${repo}/blob/main/${registry.interactiveStarEvidence.path}`}>{s.snapshot} ↗</a></p>
       {directoryCategories.filter(c=>c!=='animation'&&c!=='interactive').map(category=><p class="lead" data-resource-intro={category} hidden>{s.category[category].description}</p>)}
     </div>
@@ -113,6 +118,7 @@ const pendingMusicSources=resources.filter(record=>record.category==='sources')
       const stars=interactiveRanks.get(r.id);
       const sticker=stickerEntries.get(r.id);
       const connection=workById.get(r.id);
+      const relatedMemes=memesByResource.get(r.id);
       const rig=rigEntries.get(r.id);
       const format=rig&&rigFormats[rig.format as keyof typeof rigFormats];
       const comic=comicEntries.get(r.id);
@@ -157,6 +163,10 @@ const pendingMusicSources=resources.filter(record=>record.category==='sources')
         {connection.via && <a href={wu.work(connection.via)}>{work(connection.via).record.title[lang]} →</a>}
         {connection.song && <a href={wu.song(connection.song)}>{ws.song} →</a>}
       </div>}
+      {(catVersions.has(r.id)||relatedMemes?.length) && <p class="reading-record-links">
+        {catVersions.has(r.id) && <a class="text-link" href={path(`${lang}/${catSongRoute}#${r.id}`)}>{reading.song} →</a>}
+        {relatedMemes?.map(meme=><a class="text-link" href={path(`${lang}/${memeRoute(meme.id)}#${r.id}`)}>{meme.title[lang]} →</a>)}
+      </p>}
       {sticker&&<ul class="sticker-tags">{[...sticker.characters,...stickerTags(lang)].map(tag=><li>{tag}</li>)}</ul>}
       {comic?.adaptation&&<p><a class="text-link" data-comic-adaptation href={path(`${lang}/resources/?category=animation#${comic.adaptation}`)}>{s.comicAdaptation} ↗</a></p>}
       {r.promptArchive && <PersonaPrompt archive={r.promptArchive} lang={lang} credit={r.rights[lang]}/>}
@@ -175,6 +185,7 @@ const pendingMusicSources=resources.filter(record=>record.category==='sources')
   <p class="empty-state" id="resource-empty" hidden>{s.empty}</p>
 </Layout>
 <style>
+  .reading-record-links{display:flex;flex-wrap:wrap;gap:6px 12px}
   .whale-backlink{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;overflow-wrap:anywhere;background:var(--mint);color:var(--green);font-size:13px;margin:12px 0;padding:10px 12px;border-radius:8px}
   .whale-backlink a{font-weight:600;text-decoration:underline;text-underline-offset:3px}
   .work-cover{margin:12px 0}

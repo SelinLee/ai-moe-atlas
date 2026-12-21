@@ -10,6 +10,7 @@ import { beijingTime, resources } from '../../lib/resources';
 import { rankSongsByLikes } from '../../lib/song-ranking.mjs';
 import songs from '../../../content/songs.json';
 import { featureRoute, whaleText } from '../../lib/whale-text';
+import { analysisRoute,catSongRoute,readingText } from '../../lib/reading-routes';
 
 export function getStaticPaths() { return locales.map(lang => ({ params: { lang } })); }
 
@@ -26,7 +27,10 @@ const rankedSongs = rankSongsByLikes(songs, records);
       <h1>{title}</h1>
       <p class="lead">{labels.intro}</p>
     </div>
-    <a class="button secondary heading-action" href={path(`${lang}/resources/?category=animation`)}>{labels.animation} ↗</a>
+    <div class="song-actions">
+      <a class="button secondary heading-action" href={path(`${lang}/${analysisRoute}#songs`)}>{readingText(lang).analysis} →</a>
+      <a class="button secondary heading-action" href={path(`${lang}/resources/?category=animation`)}>{labels.animation} ↗</a>
+    </div>
   </section>
 
   <nav class="song-jumps" aria-label={title}>
@@ -40,7 +44,10 @@ const rankedSongs = rankSongsByLikes(songs, records);
         <figcaption>{labels[song.image.kind as 'characterReference' | 'productionArt']} · <a class="text-link" href={song.image.source}>{song.image.credit}</a></figcaption>
       </figure>}
       <h2>{song.title[lang]}</h2>
-      {song.id==='humans-are-cats'&&<p><a class="text-link" href={path(`${lang}/${featureRoute}#song`)}>{whaleText(lang).feature} →</a></p>}
+      {song.id==='humans-are-cats'&&<p class="song-reading">
+        <a class="text-link" href={path(`${lang}/${catSongRoute}`)}>{readingText(lang).song} →</a>
+        <a class="text-link" href={path(`${lang}/${featureRoute}#song`)}>{whaleText(lang).feature} →</a>
+      </p>}
       <p>
         <a class="text-link" href={song.original.url} data-song-original>{labels.original} ↗</a> · {song.original.credit}
         <UploadCoverLink publication={song.original.url} lang={lang}/>
@@ -67,6 +74,7 @@ const rankedSongs = rankSongsByLikes(songs, records);
   </div>
 </Layout>
 <style>
+  .song-actions,.song-reading{display:flex;flex-wrap:wrap;gap:8px 14px}
   .song-jumps{display:flex;flex-wrap:wrap;gap:8px}
   .song-jumps a{padding:6px 11px;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--green);font-size:13px;overflow-wrap:anywhere}
   .song-list h2{margin-top:0}

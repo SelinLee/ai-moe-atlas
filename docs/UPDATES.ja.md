@@ -4,6 +4,10 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 二次創作の集計・楽曲の特集・ファンネタの出典
+
+集計ページでは公開月別に動画の種類、Bilibili のいいね観測、上位サンプルを比較し、再集計用 JSON を公開しました。「人は猫」の特集では原曲、蒙德砍壬のアニメ、星落落_oi のカバー、Claude のMVでの音源利用をたどります。GLM 版が引用する DeepSeek の投稿は再確認で HTTP 412 が返り、録音は未確認です。白いご飯の項目は2026年8月16日の初期用例を掲載し、ネタの起源は調査中です。 [数字で見る二次創作](https://selinlee.github.io/ai-moe-atlas/ja/analysis/) · [「人は猫」の派生作品をたどる](https://selinlee.github.io/ai-moe-atlas/ja/features/humans-are-cats/) · [大肥魚が白いご飯を食べる](https://selinlee.github.io/ai-moe-atlas/ja/memes/plain-rice/)
+
 ### DeepSeek キャラクター事典
 
 青い大きな魚を最初のファミリー特集として、キャラクター9項目、クレジット8件、作品と出典20件をつなぎました。特集では作者の投稿とクレジットから、溟月、メイド姿、後の派生作品をたどります。原画の制作日と愛称、白いご飯のネタの起源は確認中です。 [DeepSeek キャラクター事典](https://selinlee.github.io/ai-moe-atlas/ja/families/deepseek/) · [青い大きな魚の誕生と変遷](https://selinlee.github.io/ai-moe-atlas/ja/features/blue-fat-fish/)

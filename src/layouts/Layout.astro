@@ -7,11 +7,13 @@ import DirectorySearch from '../components/DirectorySearch.astro';
 import { t, locales, htmlLang, languageNames, type Locale } from '../lib/i18n';
 import { path, repo } from '../lib/paths';
 import { navigation } from '../lib/navigation';
+import { analysisRoute } from '../lib/reading-routes';
 const { lang, title, description, active = 'atlas', route = '' } = Astro.props as {lang: Locale;title: string;description?: string;active?: string;route?: string};
 const s = t(lang);
 const pageURL = new URL(path(`${lang}/${route}`), Astro.site);
 const coverId = route.startsWith('characters/') ? route.split('/')[1]
-  : /^(families|features|creators)\//.test(route) ? route.split('/').slice(0,2).join('-') : 'index';
+  : route===analysisRoute ? 'analysis'
+  : /^(families|features|creators|memes)\//.test(route) ? route.split('/').slice(0,2).join('-') : 'index';
 const imageURL = new URL(path(`og/${lang}/${coverId}.png`), Astro.site);
 const n = navigation[lang];
 const portal = route === '' || route === 'collection/' || route === 'douyin/';
@@ -27,7 +29,7 @@ const section = ['references/', 'chibi/', 'models/'].includes(route) ? 'resource
     <link rel="icon" type="image/svg+xml" href={path('favicon.svg')}/>
     <link rel="canonical" href={pageURL}/>
     {locales.map(l => <link rel="alternate" hreflang={htmlLang[l]} href={new URL(path(`${l}/${route}`), Astro.site)}/>)}
-    <meta property="og:title" content={`${title} · ${s.brand}`}/><meta property="og:description" content={description ?? s.intro}/><meta property="og:type" content={route.startsWith('features/')?'article':'website'}/>
+    <meta property="og:title" content={`${title} · ${s.brand}`}/><meta property="og:description" content={description ?? s.intro}/><meta property="og:type" content={/^(features|memes)\//.test(route)?'article':'website'}/>
     <meta property="og:url" content={pageURL}/><meta property="og:image" content={imageURL}/>
     <meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta property="og:image:type" content="image/png"/><meta property="og:image:alt" content={title}/>
     <meta name="twitter:card" content="summary_large_image"/>

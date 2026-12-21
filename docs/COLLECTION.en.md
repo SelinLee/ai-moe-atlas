@@ -12,6 +12,12 @@ Prioritize covers, original publications and work-specific permissions for exist
 4. **Refresh charts when due.** Use `--plan` to check the schedule each batch and `--due` to refresh eligible entries. Verify official cumulative likes on intake. Keep the last valid observation and record any failed check. Rank by cumulative likes. Bilibili ties use the newer publication date, then the BV ID. Each README shows the top ten. The site provides the [full chart](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation), timestamps and snapshots. Keep submissions without comparable observations separate.
 5. **Verify each release.** Update Chinese, English and Japanese together. Check sources, permissions, collection dates, original SHA-256 hashes and processing history. Run `npm test`, `npm run build` and regression tests in an isolated headless Google Chrome session before publishing. Verify the deployed commit, check affected live pages, rankings and downloads, and record additions, corrections and open issues.
 
+## Add a meme entry
+
+Use the [rice entry](../content/memes.json) as a template. Add a unique `id` and supply the name, aliases, definition and source notes in all three languages. Use `timeline` for documented early examples and `uses` for representative cases. Link each example to an existing resource ID and its retained evidence. Dates come from the resource entries. An early example establishes a documented use. A claim about who began a joke needs its own source.
+
+The optional `character` links an atlas entry. Optional `artwork` uses an image cleared for display and its evidence. The same entry generates Chinese, English and Japanese pages, including text-only entries.
+
 ## Collection workflow
 
 Existing online artwork → lead queue → creator and artwork-permission review → original collection → normalization → reviewed publication.

@@ -9,10 +9,12 @@ import { categories, categoryURL, categoryIcons } from '../../lib/resources';
 import { resourceText } from '../../lib/resource-text';
 import { portalText } from '../../lib/portal-text';
 import { navigation } from '../../lib/navigation';
+import { catSongRoute,riceRoute,readingText } from '../../lib/reading-routes';
 import { path } from '../../lib/paths';
 export function getStaticPaths() { return locales.map(lang => ({ params: { lang } })); }
 const lang = Astro.params.lang as Locale;
 const n = navigation[lang], rs = resourceText[lang];
+const reading=readingText(lang);
 const url = path(`${lang}/collection/`);
 const rows = directoryIndex(lang);
 const pageSize = 30;
@@ -41,6 +43,10 @@ const pageSize = 30;
         <a id="directory-clear" href={url} hidden>{rs.clear}</a>
       </div>
       <div id="directory-whale" hidden><WhaleEntrance {lang} compact/></div>
+      <div id="directory-reading">
+        <a data-reading-topic="song" href={path(`${lang}/${catSongRoute}`)} hidden>{reading.song} →</a>
+        <a data-reading-topic="rice" href={path(`${lang}/${riceRoute}`)} hidden>{reading.rice} →</a>
+      </div>
       <ul class="directory-list">
         {rows.slice(0, pageSize).map(row => <DirectoryCard row={row} lang={lang}/>)}
       </ul>
@@ -50,6 +56,11 @@ const pageSize = 30;
     </section>
   </div>
 </Layout>
+<style>
+  #directory-reading {display:flex;flex-wrap:wrap;gap:7px 12px}
+  #directory-reading a {margin-bottom:12px;padding:6px 12px;border-radius:8px;background:var(--mint);color:var(--green);font-weight:600;font-size:14px}
+  #directory-reading a:hover {text-decoration:underline}
+</style>
 <script>
   import '../../scripts/directory';
 </script>
