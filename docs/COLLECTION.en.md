@@ -16,6 +16,8 @@ Prioritize covers, original publications and work-specific permissions for exist
 
 Use the [rice entry](../content/memes.json) as a template. Add a unique `id` and supply the name, aliases, definition and source notes in all three languages. Use `timeline` for documented early examples and `uses` for representative cases. Link each example to an existing resource ID and its retained evidence. Dates come from the resource entries. An early example establishes a documented use. A claim about who began a joke needs its own source.
 
+The timeline combines both lists in publication order, with undated examples last. Use each resource ID once. Each event can have a short localized `label` and an `icon` name from `Icon.astro`. The defaults are the work title and a book icon.
+
 The optional `character` links an atlas entry. Optional `artwork` uses an image cleared for display and its evidence. The same entry generates Chinese, English and Japanese pages, including text-only entries.
 
 ## Collection workflow

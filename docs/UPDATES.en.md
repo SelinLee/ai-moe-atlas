@@ -4,6 +4,10 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### Feature timelines and video publication months
+
+Explore dated sources in the [Blue Fat Fish](https://selinlee.github.io/ai-moe-atlas/en/features/blue-fat-fish/#timeline) and [plain rice](https://selinlee.github.io/ai-moe-atlas/en/memes/plain-rice/#timeline) timelines. Compare credited audio and visuals in [Humans Are Cats](https://selinlee.github.io/ai-moe-atlas/en/features/humans-are-cats/#credits) against the [release timeline](https://selinlee.github.io/ai-moe-atlas/en/features/humans-are-cats/#timeline). The [fan works chart](https://selinlee.github.io/ai-moe-atlas/en/analysis/#timeline) filters listed videos by publication month and keeps undated entries separate. The original drawing date and first rice joke remain unconfirmed.
+
 ### Fan works in numbers, song credits and meme sources
 
 The analysis page compares video categories, Bilibili like observations and the most-liked sample by publication month. Its JSON snapshot can reproduce the figures. The Humans Are Cats feature traces the original song, 蒙德砍壬’s animation, covers by 星落落_oi and Claude’s reuse of the audio. The DeepSeek upload cited in the GLM version returned HTTP 412 on recheck. The exact recording remains unconfirmed. The rice entry records an early example dated August 16, 2026, with the origin still open. [Fan works in numbers](https://selinlee.github.io/ai-moe-atlas/en/analysis/) · [The many versions of Humans Are Cats](https://selinlee.github.io/ai-moe-atlas/en/features/humans-are-cats/) · [Blue Fat Fish eats plain rice](https://selinlee.github.io/ai-moe-atlas/en/memes/plain-rice/)

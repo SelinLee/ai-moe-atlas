@@ -9,6 +9,14 @@ export function fanAnalysisText(lang: Locale) {
     tracks: tr('收录曲目','Song groups','楽曲グループ'),
     updated: tr('目录更新','Catalog updated','収録更新日'),
     platformScope: tr('视频来源','Video platforms','動画の公開先'),
+    timeline: tr('收录视频集中在哪几个月？','When were these videos published?','収録動画の公開が集中した月は？'),
+    scope: tr('仅展示有收录的发布月份。数据截至','Only months with listed videos are shown. Catalog through','収録のある公開月のみ表示。集計日'),
+    choose: tr('点选柱子查看当月类型和高赞作品','Select a bar for categories and top posts','棒を選ぶとその月の種類と上位作品を表示'),
+    peak(month:string, count:string, fraction:string) {
+      return tr(`${month}发布的有 ${count} 条，占已知发布月份视频的 ${fraction}。`,
+        `${month} accounts for ${count} videos, or ${fraction} of those with a known release month.`,
+        `${month}公開の動画は ${count} 件で、公開月が判明した動画の ${fraction} を占めます。`);
+    },
     types: tr('哪种视频收录最多？','Which video categories are most common?','収録が多い動画の種類は？'),
     period: tr('按发布月份查看','Publication month','公開月で表示'),
     all: tr('全部月份','All months','すべての月'),

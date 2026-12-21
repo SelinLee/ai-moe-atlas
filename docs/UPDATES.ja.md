@@ -4,6 +4,10 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 特集の年表と動画の公開月
+
+[大肥魚](https://selinlee.github.io/ai-moe-atlas/ja/features/blue-fat-fish/#timeline)と[白いご飯](https://selinlee.github.io/ai-moe-atlas/ja/memes/plain-rice/#timeline)は公開日順に並べ、各項目から出典を確認できます。[「人は猫」](https://selinlee.github.io/ai-moe-atlas/ja/features/humans-are-cats/#credits)ではクレジットに基づく音源と映像のつながりを矢印で示し、[各版の年表](https://selinlee.github.io/ai-moe-atlas/ja/features/humans-are-cats/#timeline)と照らし合わせられます。[二次創作のグラフ](https://selinlee.github.io/ai-moe-atlas/ja/analysis/#timeline)では収録動画を公開月で絞り込み、公開月が不明なものを別に表示します。原画の制作日とご飯ネタの発端は未確認です。
+
 ### 二次創作の集計・楽曲の特集・ファンネタの出典
 
 集計ページでは公開月別に動画の種類、Bilibili のいいね観測、上位サンプルを比較し、再集計用 JSON を公開しました。「人は猫」の特集では原曲、蒙德砍壬のアニメ、星落落_oi のカバー、Claude のMVでの音源利用をたどります。GLM 版が引用する DeepSeek の投稿は再確認で HTTP 412 が返り、録音は未確認です。白いご飯の項目は2026年8月16日の初期用例を掲載し、ネタの起源は調査中です。 [数字で見る二次創作](https://selinlee.github.io/ai-moe-atlas/ja/analysis/) · [「人は猫」の派生作品をたどる](https://selinlee.github.io/ai-moe-atlas/ja/features/humans-are-cats/) · [大肥魚が白いご飯を食べる](https://selinlee.github.io/ai-moe-atlas/ja/memes/plain-rice/)

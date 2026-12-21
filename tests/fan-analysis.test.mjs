@@ -55,7 +55,10 @@ test('the rice meme template resolves each example to its retained publication e
   ]);
   const records = new Map(registry.records.map(row=>[row.id,row]));
   for (const meme of memes) {
-    for(const item of [...meme.timeline,...meme.uses]) {
+    const events = [...meme.timeline,...meme.uses];
+    assert.equal(new Set(events.map(item=>item.resource)).size,events.length,'Timeline anchors must be unique');
+    for(const item of events) {
+      if (item.label) for (const lang of ['zh','en','ja']) assert.ok(item.label[lang]?.trim(),item.resource);
       const resource = records.get(item.resource);
       assert.ok(resource, item.resource);
       const evidence = await read(item.evidence);

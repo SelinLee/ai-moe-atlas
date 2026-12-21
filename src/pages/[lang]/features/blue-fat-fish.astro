@@ -1,5 +1,7 @@
 ---
 import Layout from '../../../layouts/Layout.astro';
+import PublicationTimeline from '../../../components/PublicationTimeline.astro';
+import { readingRecord } from '../../../lib/reading-sources';
 import WhaleArt from '../../../components/WhaleArt.astro';
 import { locales, t, type Locale } from '../../../lib/i18n';
 import { path } from '../../../lib/paths';
@@ -13,6 +15,26 @@ const lang=Astro.params.lang as Locale;
 const s=whaleText(lang), tr=translate(lang), url=whaleLinks(lang);
 const chapters=historyChapters(lang);
 const proof=(id:string)=>lineage.find(e=>e.to===id)!.evidence;
+const timelineTitle=tr('大肥鱼作品时间线','Blue Fat Fish release timeline','大肥魚の公開記録');
+const milestones=[
+  {record:work('bv1te9xbbers').record, icon:'play', label:tr('九位 AI 同台','Nine AIs on screen','9人のAIが共演'),
+    note:tr('在 ZipZipPipe 展示的九位角色中，DeepSeek 第一个出场。三个月后，馆藏的原画帖和署名声明才公开。','DeepSeek leads ZipZipPipe’s cast of nine. The archived illustration post and design statement appeared three months later.','ZipZipPipe が紹介した9人の先頭は DeepSeek。収録した原画の投稿とクレジット表記が公開されたのはその3か月後です。'),
+    related:{href:'#dates',label:tr('为什么视频更早？','Why was the video earlier?','動画の方が早いのはなぜ？')}},
+  {record:work('bili-original').record, icon:'assets', label:tr('原画与署名','Art and credits','原画と出典'),
+    note:tr('上善无形发布鲸鱼娘原画。同一天，ZipZipPipe 在声明里注明角色原作者为上善无形。','上善无形 posted the original Whale Girl art. On the same day, ZipZipPipe named 上善无形 as the character’s creator.','上善无形 がクジラ娘の原画を公開。同日、ZipZipPipe が原作者を 上善无形 と明記しました。'),
+    related:{href:url.work('bili-statement'),label:tr('同日署名声明','Same-day credit statement','同日のクレジット表記')}},
+  {record:work('zipzippipe-deepseek-stickers').record, icon:'sticker', label:tr('20 张表情','20 reactions','表情集20枚')},
+  {record:readingRecord('bv1bjbu6oem2'), icon:'rice', label:tr('白饭入题','Rice in a title','題名に白いご飯'),
+    note:tr('繁花星空awa 把大肥鱼和白饭一起写进了标题。这是目前能核实的早期用例之一。','繁花星空awa named Fat Fish and rice together in the title, one of the early examples on record.','繁花星空awa のタイトルには大肥魚と白いご飯が登場。確認できた初期の用例の一つです。'),
+    related:{href:path(`${lang}/${riceRoute}#timeline`),label:readingText(lang).rice}},
+  {record:work('bv1pgt36veeg').record, icon:'chat', label:tr('蓝色大肥鱼','Blue Fat Fish','青い大きな魚'),
+    note:tr('ZipZipPipe 在钓鱼视频的标题中用了“蓝色大肥鱼”。最早是谁取了这个昵称，仍待考证。','ZipZipPipe used “Blue Fat Fish” in a fishing video title. Who coined the name is still unknown.','ZipZipPipe の釣り動画の題名に「蓝色大肥鱼」が登場。名付け親は未確認です。')},
+  {record:work('bv1drpn65erx').record, icon:'music', label:tr('《人是猫》','Humans Are Cats','「人は猫」'),
+    related:{href:path(`${lang}/${catSongRoute}#credits`),label:readingText(lang).song}},
+  {record:work('mizuhara-fat-fish-mmd').record, icon:'rig', label:tr('MMD 模型','MMD model','MMDモデル')},
+  {record:work('dsh-thinking-dial-whale-poses').record, icon:'code', label:tr('推理四态','Four poses','推論の4段階'),
+    related:{href:'#branches',label:tr('看形象分支','Design branches','派生の経緯')}},
+];
 const sourcesLabel=tr('资料与原发布','Records and sources','資料と公開元');
 ---
 <Layout {lang} route={featureRoute} title={s.feature} description={s.deck} active="resources">
@@ -23,6 +45,7 @@ const sourcesLabel=tr('资料与原发布','Records and sources','資料と公�
     <header>
       <h1>{s.feature}</h1>
       <p>{s.deck}</p>
+      <a class="wh-link quick" href="#timeline">{tr('看作品时间线','View the release timeline','公開年表を見る')} ↓</a>
     </header>
     <fieldset class="compare">
       <legend>{s.compare}</legend>
@@ -41,8 +64,14 @@ const sourcesLabel=tr('资料与原发布','Records and sources','資料と公�
         </div>
       </div>
     </fieldset>
+    <section class="wh-section" id="timeline">
+      <h2 class="wh-title">{timelineTitle}</h2>
+      <p class="wh-note">{tr('五月的视频里已经有了 DeepSeek，八月才有馆藏的原画帖。「溟月」最初画成的日期仍待考证。','DeepSeek appears in a May video. The archived original illustration was posted in August. When Mingyue was first drawn remains unknown.','5月の動画にはすでに DeepSeek が登場し、収録した原画が投稿されたのは8月です。「溟月」の制作日は未確認です。')}</p>
+      <PublicationTimeline {lang} events={milestones}/>
+    </section>
     <div class="article-body">
       <nav class="toc" aria-label={tr('文章目录','Contents','目次')}>
+        <a class="wh-link" href="#timeline">{timelineTitle} ↑</a>
         {chapters.map(ch=><a href={'#'+ch.id}>{ch.title}</a>)}
       </nav>
       <div>
@@ -85,6 +114,7 @@ const sourcesLabel=tr('资料与原发布','Records and sources','資料と公�
   header {margin:40px auto 24px;text-align:center}
   header h1 {font-size:clamp(32px,4vw,52px)}
   header p {font-size:18px;margin:16px auto 0;color:var(--muted);line-height:1.8;max-width:42em}
+  .quick {display:inline-block;margin-top:12px}
   .compare {min-width:0;margin:0;padding:16px clamp(16px,2.2vw,30px) 22px;border:1px solid var(--border);border-radius:20px;background:var(--surface);--wh-height:clamp(200px,23vw,280px);text-align:center}
   legend {font-size:13px;color:var(--wh-sea);padding:0 9px;font-weight:700}
   label {display:inline-flex;align-items:center;gap:5px;padding:8px 13px;border:1px solid var(--border);border-radius:24px;font-size:14px;cursor:pointer;margin:0 3px 6px}
@@ -97,7 +127,7 @@ const sourcesLabel=tr('资料与原发布','Records and sources','資料と公�
   .toc {display:grid;gap:14px;font-size:14px;color:var(--muted);position:sticky;top:24px}
   .toc a:hover {color:var(--wh-sea);text-decoration:underline}
   section {scroll-margin-top:24px;margin-bottom:52px}
-  section p {font-size:17px;line-height:2;margin-top:16px}
+  .article-body section p {font-size:17px;line-height:2;margin-top:16px}
   .pair {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:22px;--wh-height:178px}
   aside {margin-top:22px;padding:6px 0 6px 16px;border-left:3px solid var(--border);display:grid;gap:7px}
   aside h3 {font-size:13px;color:var(--muted)}
@@ -109,7 +139,7 @@ const sourcesLabel=tr('资料与原发布','Records and sources','資料と公�
     .toc{position:static;gap:8px}
     .wh-gallery{gap:12px}
     section{margin-bottom:34px}
-    section p{font-size:16px;line-height:1.9}
+    .article-body section p{font-size:16px;line-height:1.9}
   }
   @media(max-width:700px){
     header{margin:24px auto;text-align:start} header p{font-size:16px}

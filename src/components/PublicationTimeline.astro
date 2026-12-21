@@ -1,0 +1,148 @@
+---
+import Icon from './Icon.astro';
+import type { Locale } from '../lib/i18n';
+import type { Resource } from '../lib/resources';
+import { readingText } from '../lib/reading-routes';
+import { readingRecordUrl, evidenceUrl } from '../lib/reading-sources';
+import { translate } from '../lib/whale-text';
+
+interface Props {
+  lang: Locale;
+  events: {
+    record: Resource;
+    label: string;
+    icon: string;
+    usage?: string;
+    note?: string;
+    evidence?: string;
+    related?: {href: string; label: string};
+  }[];
+}
+const {lang, events} = Astro.props;
+const tr = translate(lang), s = readingText(lang);
+const ordered = events.toSorted(({record:a},{record:b}) =>
+  (a.publicationDate ?? '9999').localeCompare(b.publicationDate ?? '9999')
+  || (a.publishedAt ?? '').localeCompare(b.publishedAt ?? ''));
+const years = new Set(ordered.map(e=>e.record.publicationDate?.slice(0,4)).filter(Boolean));
+const date = new Intl.DateTimeFormat(lang, {timeZone:'UTC',year:years.size>1?'numeric':undefined,month:'short',day:'numeric'});
+const undated = tr('日期待核','Undated','日付未確認');
+---
+<div class="chronology" data-chronology>
+  <div class="rail-caption">
+    {years.size===1 && <strong>{[...years][0]}</strong>}
+    <span>{tr('按原发布日排列','Ordered by publication date','公開日順')}</span>
+    <span class="hint">{tr('点选节点查看出处','Select a milestone to see its source','各項目を選ぶと出典を表示')}</span>
+  </div>
+  <ol class:list={['rail',{compact:ordered.length<=8 && years.size<=1}]} style={`--steps:${ordered.length}`}>
+    {ordered.map(({record,label,icon,note,usage,evidence,related})=><li>
+      <a class="marker" id={record.id} href={'#'+record.id} aria-controls={'post-'+record.id}>
+        <span class="stamp">{record.publicationDate
+          ? <time datetime={record.publicationDate}>{date.format(new Date(record.publicationDate))}</time>
+          : undated}</span>
+        <span class="medallion"><Icon name={icon} size={20}/></span>
+        <strong>{label}</strong>
+      </a>
+      <div class="event" id={'post-'+record.id} aria-labelledby={record.id} role="group">
+        <h3>{record.title[lang]}</h3>
+        <p>{usage && <strong>{usage} · </strong>}{note ?? record.summary[lang]}</p>
+        <div class="refs">
+          <span>{record.publisher}{record.publicationDate && <> · {record.publicationDate}</>}</span>
+          <a href={record.url} target="_blank" rel="noopener noreferrer">{s.original} ↗</a>
+          <a href={readingRecordUrl(lang,record)}>{s.catalog} →</a>
+          {evidence && <a href={evidenceUrl(evidence)}>{s.evidence} ↗</a>}
+          {related && <a href={related.href}>{related.label} →</a>}
+        </div>
+      </div>
+    </li>)}
+  </ol>
+</div>
+<script>
+  for (const root of document.querySelectorAll<HTMLElement>('[data-chronology]')) {
+    const links = [...root.querySelectorAll<HTMLAnchorElement>('.marker')];
+    const panels = [...root.querySelectorAll<HTMLElement>('.event')];
+    function select(link: HTMLAnchorElement) {
+      for (const [i, item] of links.entries()) {
+        if (item === link) item.setAttribute('aria-current','step');
+        else item.removeAttribute('aria-current');
+        panels[i].hidden = item !== link;
+      }
+    }
+    function restore() {
+      const link = links.find(item=>item.hash===location.hash);
+      if (link) select(link);
+    }
+    select(links.find(item=>item.hash===location.hash) ?? links[0]);
+    root.dataset.interactive = '';
+    window.addEventListener('hashchange',restore);
+    for (const link of links) {
+      link.addEventListener('click',event=>{
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        select(link);
+        history.replaceState(history.state,'',link.hash);
+        for (const alt of document.querySelectorAll<HTMLAnchorElement>('.language-switch a')) alt.hash = link.hash;
+        // On a narrow screen closing an earlier event can move the new one out of view.
+        const detail = panels[links.indexOf(link)];
+        if (link.getBoundingClientRect().top < 0 || detail.getBoundingClientRect().bottom > innerHeight) {
+          link.scrollIntoView({block:'start'});
+        }
+      });
+    }
+  }
+</script>
+<style>
+  .chronology {
+    --accent:var(--reading-link,var(--wh-sea));
+    --wash:var(--reading-wash,var(--wh-paper));
+    --line:color-mix(in srgb,var(--accent) 37%,var(--page));
+    margin-top:20px;
+    container-type:inline-size;
+  }
+  .rail-caption,.refs {display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 16px;color:var(--muted);font-size:13px}
+  .rail-caption strong {font-size:20px;font-variant-numeric:tabular-nums;color:var(--accent)}
+  .hint {display:none;margin-inline-start:auto}
+  [data-interactive] .hint {display:inline}
+  .event strong {color:var(--accent)}
+  .rail {margin:12px 0 0;padding:0;list-style:none}
+  li {position:relative;min-width:0;padding-block:6px}
+  li:not(:last-child)::before {content:"";position:absolute;inset:25px auto -25px 19px;width:2px;background:var(--line)}
+  .marker {display:grid;grid-template-columns:40px auto 1fr;gap:12px;align-items:center;position:relative;scroll-margin-top:80px;font-size:15px;line-height:1.45;border-radius:9px}
+  .medallion {grid-area:1/1;display:grid;place-items:center;background:var(--surface);color:var(--accent);border:2px solid var(--line);border-radius:50%;width:40px;height:40px}
+  .stamp {color:var(--muted);font-size:14px;font-weight:650;font-variant-numeric:tabular-nums}
+  .marker:is(:hover,:focus-visible,[aria-current]) {color:var(--accent)}
+  .marker:is(:hover,:focus-visible) .medallion {border-color:var(--accent)}
+  .marker[aria-current] .medallion {color:var(--surface);background:var(--accent);border-color:var(--accent);box-shadow:0 0 0 5px var(--wash)}
+  .marker[aria-current] .stamp {color:inherit}
+  .marker[aria-current] strong {text-decoration:underline;text-underline-offset:4px}
+  .event {margin:10px 0 6px 52px;background:var(--wash);border-radius:14px;padding:16px 20px;min-width:0}
+  .event p {line-height:1.8;font-size:15px;margin:6px 0}
+  .refs a {color:var(--accent);font-weight:650;text-decoration:underline;text-underline-offset:3px}
+  @container (max-width:480px) {
+    .hint {margin:0}
+    .marker {font-size:14px;gap:9px}
+    .stamp {font-size:13px}
+    .event {padding:14px;margin-left:42px}
+    .event h3 {font-size:16px}
+    .refs {gap:7px 12px}
+    .refs span {width:100%}
+  }
+  @container (min-width:810px) {
+    [data-interactive] .compact {
+      display:grid;grid-template-columns:repeat(var(--steps),minmax(0,1fr));row-gap:16px;
+    }
+    [data-interactive] .compact li {display:contents}
+    [data-interactive] .compact li::before {display:none}
+    [data-interactive] .compact .marker {
+      grid-row:1;grid-template-columns:minmax(0,1fr);grid-template-rows:auto 40px 1fr;
+      justify-items:center;text-align:center;align-items:start;gap:9px;padding-block:4px;
+    }
+    [data-interactive] .compact .marker strong {padding-inline:5px}
+    [data-interactive] .compact .medallion {grid-area:2/1;z-index:1}
+    [data-interactive] .compact .marker::before {
+      content:"";grid-area:2/1;place-self:center stretch;height:2px;background:var(--line);
+    }
+    [data-interactive] .compact li:first-child .marker::before {margin-left:50%}
+    [data-interactive] .compact li:last-child .marker::before {margin-right:50%}
+    [data-interactive] .compact .event {grid-row:2;grid-column:1/-1;margin:0;padding:20px 26px}
+  }
+</style>

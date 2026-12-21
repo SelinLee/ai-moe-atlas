@@ -1,4 +1,5 @@
 ---
+import Icon from '../../../components/Icon.astro';
 import Layout from '../../../layouts/Layout.astro';
 import { locales,t,type Locale } from '../../../lib/i18n';
 import { path } from '../../../lib/paths';
@@ -15,7 +16,7 @@ const lang=Astro.params.lang as Locale;
 const s=readingText(lang), tr=translate(lang);
 const song=songs.find(row=>row.id==='humans-are-cats')!;
 const songIndex=path(`${lang}/songs/#${song.id}`);
-const date=(value:string)=>beijingTime.format(new Date(value)).slice(0,16);
+const date=(value:string)=>beijingTime.format(new Date(value));
 const versionTypes=resourceText[lang].songs.types;
 const versions=song.versions.map(({id,type})=>({row:readingRecord(id),type:type as keyof typeof versionTypes}))
   .sort((a,b)=>byPublicationTime(b.row,a.row));
@@ -29,21 +30,29 @@ const complete=readingRecord('bv1xxhd6see7');
 const gemini=readingRecord('bv1nzynzcefb');
 const citedDeepSeek=glm.relations.find(link=>link.role==='uploader-cited-upload')!;
 const originalEvidence='content/research/2026-12-19/featured-song-and-comic-cover-recheck.json';
+const originalSong=tr('张卡斯 · 洛天依','张卡斯 · Luo Tianyi','張卡斯・洛天依');
+const cover=tr('星落落_oi 翻唱','星落落_oi cover','星落落_oi のカバー');
+const video=tr('蒙德砍壬动画','Animation by 蒙德砍壬','蒙德砍壬 のアニメ');
+const month=new Intl.DateTimeFormat(lang,{year:'numeric',month:'long',timeZone:'UTC'});
 const steps = [
   {
     role:tr('原曲','Original recording','原曲'), title:song.title[lang], by:song.original.credit,
+    audio:originalSong, visual:null, via:null, id:'original',
     date:null, timestamp:null, url:song.original.url, evidence:originalEvidence
   },
   {
     role:tr('用原曲做动画','Animation set to the original','原曲を使ったアニメ'), title:animation.title[lang], by:animation.publisher,
+    audio:originalSong, visual:video, via:'audio', id:animation.id,
     date:date(animation.publishedAt!), timestamp:animation.publishedAt, url:animation.url, evidence:'content/research/2026-12-19/bv1drpn65erx.json'
   },
   {
-    role:tr('引用上一步动画','Credits that animation','映像の出典を明記'), title:extended.title[lang], by:extended.publisher,
+    role:tr('保留动画，换上翻唱','Same animation, new vocals','映像を引き継ぎ、歌を変更'), title:extended.title[lang], by:extended.publisher,
+    audio:cover, visual:video, via:'visual', id:extended.id,
     date:date(extended.publishedAt!), timestamp:extended.publishedAt, url:extended.url, evidence:originalEvidence
   },
   {
-    role:tr('沿用上一步翻唱的音轨','Uses that cover’s audio','カバー音源を使用'), title:darth.title[lang], by:darth.publisher,
+    role:tr('保留翻唱，换成新画面','Same cover, new visuals','カバー音源を引き継ぎ、映像を変更'), title:darth.title[lang], by:darth.publisher,
+    audio:cover, visual:tr('猫耳 Claude','Cat-eared Claude','猫耳 Claude'), via:'audio', id:darth.id,
     date:date(darth.publishedAt!), timestamp:darth.publishedAt, url:darth.url, evidence:'content/research/2026-11-27/bv1tujd63ejp.json'
   },
 ];
@@ -58,20 +67,34 @@ const steps = [
       <p class="reading-lead">{s.songDeck}</p>
       <div class="reading-links">
         <a class="reading-link" href="#credits">{tr('看署名关系','Follow the credits','クレジットをたどる')} ↓</a>
-        <a class="reading-link" href="#versions">{tr('看全部收录版本','See all listed versions','収録バージョンを見る')} ↓</a>
+        <a class="reading-link" href="#versions">{tr('看版本时间线','See the release timeline','公開年表を見る')} ↓</a>
       </div>
     </header>
 
     <section class="reading-section" id="credits">
       <h2>{tr('画面和音轨的出处','Where the animation and audio came from','映像と音源の出典')}</h2>
-      <p class="reading-note">{tr('每一步的依据来自发布者列出的原曲、动画或具体投稿。时间按北京时间显示。','Each connection follows the uploader’s credit to the song, animation or a specific post. Times use Beijing time.','曲・映像・投稿のつながりを公開元のクレジットから確認しました。時刻は北京時間です。')}</p>
+      <p class="reading-note">{tr('顺着箭头看每次改编沿用了什么。音符代表音轨，画框代表画面。时间为北京时间。','Follow the arrows to see what each post reused. Notes mark audio, frames mark visuals. Times are in Beijing time.','矢印は前の作品から引き継いだものを示します。音符は音源、額縁は映像です。時刻は北京時間です。')}</p>
       <ol class="credit-flow">
-        {steps.map(step=><li>
-          <span class="credit-role">{step.role}</span>
-          <h3><a href={step.url} target="_blank" rel="noopener noreferrer">{step.title} ↗</a></h3>
-          <p>{step.by}</p>
-          {step.timestamp && <time datetime={step.timestamp}>{step.date}</time>}
-          <a class="reading-link proof" href={evidenceUrl(step.evidence)}>{s.evidence} ↗</a>
+        {steps.map((step,i)=><li id={'credit-'+step.id}>
+          <div class="credit-date">
+            <b>{i+1}</b>
+            {step.timestamp ? <time datetime={step.timestamp}>{step.date}</time> : step.role}
+          </div>
+          <h3>{i ? step.role : song.title[lang]}</h3>
+          <div class:list={['track','audio',{carry:step.via==='audio'}]}>
+            <Icon name="music" size={17}/><span>{step.audio}</span>
+          </div>
+          <div class:list={['track','visual',{carry:step.via==='visual',empty:!step.visual}]}>
+            {step.visual && <><Icon name="assets" size={17}/><span>{step.visual}</span></>}
+          </div>
+          <div class="credit-source">
+            <a href={step.url} target="_blank" rel="noopener noreferrer">{step.title} ↗</a>
+            <p>{step.by}</p>
+          </div>
+          <div class="proof">
+            <a class="reading-link" href={evidenceUrl(step.evidence)}>{s.evidence} ↗</a>
+            {i>0 && <a class="reading-link" href={'#'+step.id}>{tr('看时间线','Timeline','年表')} ↓</a>}
+          </div>
         </li>)}
       </ol>
     </section>
@@ -122,17 +145,36 @@ const steps = [
     </div>
 
     <section class="reading-section" id="versions">
-      <h2>{tr('收录版本','Versions in the atlas','収録バージョン')} · {versions.length}</h2>
-      <p class="reading-note">{tr('按原投稿日期排列。每条通往原发布和百科记录。','Ordered by publication date. Each row links to the upload and catalog entry.','公開日順に表示。元の投稿と図鑑の記録に移動できます。')}</p>
-      <ul class="version-timeline">
-        {versions.map(({row,type})=><li id={row.id} data-cat-version>
-          <div class="timeline-date"><time datetime={row.publishedAt??row.publicationDate}>{row.publicationDate}</time><span>{versionTypes[type]}</span></div>
-          <div>
-            <h3><a href={row.url} target="_blank" rel="noopener noreferrer">{row.title[lang]} ↗</a></h3>
-            <div class="reading-caption">{row.publisher} · <a class="reading-link" href={readingRecordUrl(lang,row)}>{s.catalog} →</a></div>
-          </div>
-        </li>)}
-      </ul>
+      <h2 id="timeline">{tr('版本发布时间线','Release timeline','各バージョンの公開年表')} · {versions.length}</h2>
+      <p class="reading-note">{tr('按北京时间排列。10 月 11 日晚，动画和“真完整版”相隔约 101 分钟发布。','Listed in Beijing time. On October 11, the animation and extended cover appeared about 101 minutes apart.','北京時間順に表示。10月11日夜、アニメと「真完整版」の投稿間隔は約101分でした。')}</p>
+      <ol class="version-timeline">
+        {versions.map(({row,type},index)=>{
+          const credit=steps.find(step=>step.id===row.id);
+          const day=row.publicationDate;
+          const newMonth=day && day.slice(0,7)!==versions[index-1]?.row.publicationDate?.slice(0,7);
+          return <li class:list={{mv:type==='mv'}} id={row.id} data-cat-version>
+            {newMonth && <strong class="month">{month.format(new Date(day))}</strong>}
+            <div class="version">
+              <div class="when">
+                {day ? <time datetime={row.publishedAt??day}>
+                  {day.slice(5).replace('-',' / ')}
+                  {row.publishedAt && <span>{date(row.publishedAt).slice(-8)}</span>}
+                </time> : s.unknown}
+              </div>
+              <span class="pin"><Icon name={type==='mv'?'assets':'music'} size={16}/></span>
+              <div class="version-title">
+                <span class="version-type">{versionTypes[type]}</span>
+                <h3><a href={row.url} target="_blank" rel="noopener noreferrer">{row.title[lang]} ↗</a></h3>
+                <div class="byline">
+                  <span>{row.publisher}</span>
+                  <a class="reading-link" href={readingRecordUrl(lang,row)}>{s.catalog} →</a>
+                  {credit && <a class="reading-link" href={'#credit-'+row.id}>{credit.role} ↑</a>}
+                </div>
+              </div>
+            </div>
+          </li>
+        })}
+      </ol>
     </section>
 
     <section class="reading-panel" id="sources">
@@ -150,28 +192,74 @@ const steps = [
   </article>
 </Layout>
 <style>
-  .song-feature {--reading-wash:light-dark(#f7eee3,#362d29);--reading-ink:light-dark(#3f2b27,#ffeadb);--reading-link:light-dark(#8b4125,#ffc19d)}
-  .credit-flow {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;list-style:none;margin:20px 0 0;padding:0}
-  .credit-flow li {position:relative;display:flex;flex-direction:column;gap:6px;padding:16px;border:1px solid var(--border);border-top:3px solid var(--reading-link);background:var(--surface);border-radius:12px;min-width:0}
-  .credit-flow li:not(:last-child)::after {content:"";position:absolute;top:42%;left:100%;width:23px;height:1px;background:var(--reading-link)}
-  .credit-role {font-size:13px;color:var(--reading-link);font-weight:700}
-  .credit-flow h3 {font-size:16px}
-  .credit-flow h3 a:hover,.version-timeline h3 a:hover {text-decoration:underline}
-  .credit-flow p,.credit-flow time {color:var(--muted);font-size:13px}
-  .proof {font-size:12px;margin-top:auto;padding-top:6px}
+  .song-feature {
+    --reading-wash:light-dark(#f7eee3,#362d29);
+    --reading-ink:light-dark(#3f2b27,#ffeadb);
+    --reading-link:light-dark(#8b4125,#ffc19d);
+    --audio:light-dark(#9c471f,#ffc29a);
+    --visual:light-dark(#146963,#92e1d5);
+    --visual-wash:light-dark(#dff2ee,#173d3a);
+  }
+  .credit-flow {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 34px;list-style:none;margin:24px 0 0;padding:0}
+  .credit-flow li {display:grid;grid-row:span 6;grid-template-rows:subgrid;min-width:0;scroll-margin-top:32px}
+  .credit-date,.proof,.track,.byline {display:flex;gap:5px 10px;align-items:center}
+  .credit-date {color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}
+  .credit-date b {display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--reading-ink);color:var(--page)}
+  .credit-flow h3 {font-size:17px;align-self:center}
+  .track {position:relative;color:var(--audio);background:var(--reading-wash);font-size:14px;font-weight:650;padding:11px 14px;border-radius:8px;line-height:1.5}
+  .track :global(svg) {flex-shrink:0}
+  .visual {color:var(--visual);background:var(--visual-wash)}
+  .empty {visibility:hidden}
+  .carry::before,.carry::after {content:"";position:absolute;top:50%}
+  .carry::before {width:24px;height:2px;left:-29px;background:currentColor;transform:translateY(-50%)}
+  .carry::after {width:7px;height:7px;left:-14px;border:solid currentColor;border-width:2px 2px 0 0;transform:translateY(-50%) rotate(45deg)}
+  .credit-source {font-size:14px;font-weight:600;line-height:1.55}
+  .credit-source p,.proof,.byline {font-size:13px;color:var(--muted);font-weight:400}
+  .proof,.byline {flex-wrap:wrap;column-gap:16px}
+  .credit-source a:hover,.version-title h3 a:hover {text-decoration:underline}
+  .credit-flow li:target .credit-date b {box-shadow:0 0 0 5px var(--reading-wash)}
   .essay {max-width:880px;margin-inline:auto}
   .essay p {font-size:16px;line-height:1.9;margin:10px 0}
   .side-credits {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
   .side-credits p {font-size:14px;line-height:1.8}
-  .version-timeline {list-style:none;margin:16px 0 0;padding:0}
-  .version-timeline li {display:grid;grid-template-columns:minmax(9rem,.3fr) 1fr;gap:8px 18px;align-items:baseline;padding:13px 0;border-top:1px solid var(--border);scroll-margin-top:24px}
-  .version-timeline li:target {background:var(--reading-wash)}
-  .version-timeline h3 {font-size:16px;font-weight:650}
-  .timeline-date {display:flex;flex-wrap:wrap;gap:4px 10px;font-size:13px;color:var(--muted)}
-  @media(max-width:820px){.credit-flow{grid-template-columns:repeat(2,minmax(0,1fr))}.credit-flow li:nth-child(2)::after{display:none}}
-  @media(max-width:560px){
-    .credit-flow,.side-credits{grid-template-columns:minmax(0,1fr)}
-    .credit-flow li:not(:last-child)::after{display:block;top:100%;left:24px;width:1px;height:23px}
-    .version-timeline li{grid-template-columns:minmax(0,1fr);gap:5px}
+  #timeline,.version-timeline li {scroll-margin-top:26px}
+  #versions {max-width:880px;margin-inline:auto}
+  .version-timeline {list-style:none;margin:0;padding:0;--day:98px;--gap:18px;--offset:calc(var(--day) + var(--gap) + 16px)}
+  .version-timeline li {--tone:var(--audio);--tint:var(--reading-wash);position:relative}
+  .version-timeline .mv {--tone:var(--visual);--tint:var(--visual-wash)}
+  .month {display:block;position:relative;padding:22px 0 8px;font-size:17px;color:var(--reading-ink);background:var(--page)}
+  .version {position:relative;display:grid;grid-template-columns:var(--day) 32px minmax(0,1fr);column-gap:var(--gap);align-items:start;padding:14px 0}
+  .version-timeline li:not(:last-child) .version::before {content:"";position:absolute;left:calc(var(--offset) - 1px);top:30px;bottom:-30px;width:2px;background:var(--border)}
+  .version-timeline li:has(+ li .month) .version::before {display:none}
+  .when {text-align:right;font-size:15px;font-weight:700;line-height:1.35;font-variant-numeric:tabular-nums}
+  .when span {display:block;font-size:13px;color:var(--muted);font-weight:500}
+  .pin {position:relative;display:grid;place-items:center;border-radius:50%;width:32px;height:32px;color:var(--tone);background:var(--tint);border:1px solid currentColor}
+  .version-title {min-width:0}
+  .version-title h3 {display:inline;font-size:17px;vertical-align:middle}
+  .version-type {display:inline-block;vertical-align:middle;margin-inline-end:10px;padding:2px 9px;font-size:13px;font-weight:650;color:var(--tone);background:var(--tint);border-radius:6px}
+  .byline {margin-top:4px}
+  li:target .version {background:var(--tint);border-radius:10px}
+  li:target .pin {color:var(--surface);background:var(--tone)}
+  @media(max-width:900px){
+    .credit-flow {grid-template-columns:minmax(0,1fr);row-gap:0}
+    .credit-flow li {position:relative;display:flex;flex-direction:column;gap:7px;padding:0 0 25px 42px}
+    .credit-flow li:not(:last-child)::before {content:"";position:absolute;top:24px;bottom:0;left:12px;width:2px;background:var(--border)}
+    .credit-flow li:last-child {padding-bottom:0}
+    .credit-date {min-height:26px}
+    .credit-date b {position:absolute;left:0;top:0}
+    .credit-flow h3 {align-self:start}
+    .track {padding:8px 11px}
+    .empty {display:none}
+    .carry::before,.carry::after {display:none}
+    .carry {border-inline-start:4px solid currentColor;padding-inline-start:7px}
+    .carry span::before {content:"↳ ";font-weight:750}
+  }
+  @media(max-width:580px){
+    .side-credits{grid-template-columns:minmax(0,1fr)}
+    .version-timeline {--day:58px;--gap:8px}
+    .version-title h3 {display:block;margin-top:5px;font-size:16px}
+    .when {font-size:13px}
+    .when span {font-size:12px}
+    .byline {column-gap:10px}
   }
 </style>

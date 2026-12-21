@@ -4,6 +4,10 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 专题时间线与月份分布
+
+[大肥鱼](https://selinlee.github.io/ai-moe-atlas/zh/features/blue-fat-fish/#timeline)和[白饭梗](https://selinlee.github.io/ai-moe-atlas/zh/memes/plain-rice/#timeline)按原发布日排列，点选节点可查出处。[《人是猫》](https://selinlee.github.io/ai-moe-atlas/zh/features/humans-are-cats/#credits)用箭头标出有署名依据的音轨与画面引用，可对照[版本时间线](https://selinlee.github.io/ai-moe-atlas/zh/features/humans-are-cats/#timeline)。[二创观察](https://selinlee.github.io/ai-moe-atlas/zh/analysis/#timeline)的月份图按馆藏视频的原发布月份筛选，日期待核的另列。原画的创作日和白饭梗的首发仍待考。
+
 ### 二创观察、歌曲专题与热梗考据
 
 二创观察按原发布日期分组，对照视频类型、B 站有点赞观测的样本和高赞作品，提供可复算的 JSON 快照。《人是猫》专题整理原曲、蒙德砍壬的动画、星落落_oi 的不同翻唱投稿与 Claude 娘的音轨引用。GLM 版引用的 DeepSeek 投稿本次返回 HTTP 412，具体录音仍待核。白饭词条收录 2026 年 8 月 16 日的早期用例，保留梗源待考。 [二创观察](https://selinlee.github.io/ai-moe-atlas/zh/analysis/) · [《人是猫》的改编关系](https://selinlee.github.io/ai-moe-atlas/zh/features/humans-are-cats/) · [大肥鱼吃白饭](https://selinlee.github.io/ai-moe-atlas/zh/memes/plain-rice/)
