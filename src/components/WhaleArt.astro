@@ -1,0 +1,36 @@
+---
+import { t, type Locale } from '../lib/i18n';
+import { preview, profileFor, whaleLinks, type origin } from '../lib/whale';
+import { whaleText } from '../lib/whale-text';
+const {lang,c,asset,label,eager=false} = Astro.props as {
+  lang: Locale; c: typeof origin; asset?: string; label?: string; eager?: boolean;
+};
+const url = whaleLinks(lang);
+const s = whaleText(lang);
+const src = preview(c, asset);
+const generated = c.method === 'ai-generated' ||
+  (c.id === 'deep-whale-orca' && src?.endsWith('/repair/preview.webp'));
+const alt = [c.name[lang], c.assets.find(a=>a.id===asset)?.label[lang]].filter(Boolean).join(' · ');
+---
+<figure class="wh-art" data-portrait={c.id}>
+  {src && <a class="wh-picture" href={url.character(c)}><img src={src} alt={alt} loading={eager?'eager':'lazy'} width="512" height="512"/></a>}
+  <figcaption>
+    {label && <strong><a href={url.character(c)}>{label} →</a></strong>}
+    <span>{c.attribution.map((credit,i)=>{
+      const profile = profileFor(credit);
+      return <>{i>0 && ' → '}<a href={profile ? url.creator(profile.slug) : credit.url}>{credit.name}</a></>
+    })}</span>
+    <span>
+      {generated && <>{s.generated} · </>}
+      <a href={c.source} target="_blank" rel="noopener noreferrer">{s.source} ↗</a> · <a href={c.licenseUrl}>{c.downloadable ? c.license.replace('CC-BY-NC-SA-4.0','CC BY-NC-SA 4.0') : t(lang).sourceOnly}</a>
+    </span>
+  </figcaption>
+</figure>
+<style>
+  figure {margin:0; min-width:0}
+  .wh-picture {display:block; background:var(--wh-paper,var(--page)); border-radius:14px}
+  img {display:block; width:100%; height:var(--wh-height,228px); object-fit:contain}
+  figcaption {display:grid; gap:3px; margin-top:11px; color:var(--muted); font-size:12px; line-height:1.5; overflow-wrap:anywhere}
+  strong {color:var(--text);font-size:16px; margin-bottom:3px}
+  figcaption a:hover {color:var(--green);text-decoration:underline}
+</style>

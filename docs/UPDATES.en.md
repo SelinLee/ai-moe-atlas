@@ -4,6 +4,10 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### DeepSeek character guide
+
+Blue Fat Fish is the first family guide, connecting 9 character entries, 8 credit profiles and 20 works and source records. The feature traces Mingyue, the maid design and later adaptations through the creators’ posts and credit notices. The original drawing date and the origins of the nickname and rice joke remain open questions. [DeepSeek character guide](https://selinlee.github.io/ai-moe-atlas/en/families/deepseek/) · [How Blue Fat Fish took shape](https://selinlee.github.io/ai-moe-atlas/en/features/blue-fat-fish/)
+
 **[🧸 Project creations](#references)** · [Character turnarounds](https://selinlee.github.io/ai-moe-atlas/en/chibi/) · [Doodle avatars](DOODLE.en.md) · [Doodle emotes](https://selinlee.github.io/ai-moe-atlas/en/emotes/) · [SelinLee’s Douyin videos](https://selinlee.github.io/ai-moe-atlas/en/douyin/) · [AI fan videos on Douyin](https://www.douyin.com/user/MS4wLjABAAAAa3lc_FI5WmPENMLwdN7Ij4r5iNxAM09Ny0rPcB2Ow4E) · [AI fan videos on Bilibili](https://space.bilibili.com/3706970263521942)
 
 **[🎨 Character atlas](#characters)** · [GPT · ZipZipPipe](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-chatgpt/) · [Gemini Pro · Portrait and expressions](https://selinlee.github.io/ai-moe-atlas/en/characters/qinv-gemini-pro/) · [Qibai · Codex Dragon-Girl Pet](https://selinlee.github.io/ai-moe-atlas/en/characters/qibai-codex-dragon-girl/)

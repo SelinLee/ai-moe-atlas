@@ -2,10 +2,15 @@ import sharp from 'sharp';
 import { characters } from '../../../lib/data';
 import { locales } from '../../../lib/i18n';
 import { discoveryText } from '../../../lib/discovery-text';
+import { profiles } from '../../../lib/whale';
+import { whaleText } from '../../../lib/whale-text';
 
 export function getStaticPaths() {
   return locales.flatMap(lang=>[
     {params:{lang,id:'index'},props:{title:discoveryText[lang].title,subtitle:discoveryText[lang].intro}},
+    {params:{lang,id:'families-deepseek'},props:{title:whaleText(lang).name,subtitle:whaleText(lang).family}},
+    {params:{lang,id:'features-blue-fat-fish'},props:{title:whaleText(lang).feature,subtitle:whaleText(lang).family}},
+    ...profiles.map(p=>({params:{lang,id:'creators-'+p.slug},props:{title:p.name,subtitle:whaleText(lang).profile}})),
     ...characters.map(c=>({params:{lang,id:c.id},props:{title:c.name[lang],subtitle:c.author}})),
   ]);
 }

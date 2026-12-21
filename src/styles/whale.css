@@ -1,0 +1,43 @@
+.whale {
+  --wh-sea:light-dark(#1a5e80,#a4daf5);
+  --wh-ink:light-dark(#152e48,#e1efff);
+  --wh-paper:light-dark(#edf5fa,#203341);
+  max-width:1160px;
+  margin:0 auto;
+  color:var(--text);
+  overflow-wrap:anywhere;
+}
+.whale :is(h1,h2,h3) {line-height:1.32; text-wrap:balance; color:var(--wh-ink)}
+.whale h1 {font-size:clamp(33px,4.9vw,64px);letter-spacing:-.03em}
+.whale h2 {font-size:clamp(22px,2.5vw,30px);letter-spacing:-.02em}
+.whale h3 {font-size:18px}
+.whale .wh-crumbs,.whale .wh-actions,.whale .wh-row {display:flex; flex-wrap:wrap; align-items:center; gap:9px 18px}
+.whale .wh-crumbs {font-size:14px; color:var(--muted); margin-bottom:22px;gap:5px 12px}
+.whale .wh-crumbs a:hover,.whale .wh-link:hover,.whale .wh-row a:hover {text-decoration:underline; text-underline-offset:4px}
+.whale .wh-label {color:var(--wh-sea); font-size:13px; font-weight:700; letter-spacing:.07em; margin-bottom:12px}
+.whale .wh-link {color:var(--wh-sea); font-weight:600; font-size:14px}
+.whale .wh-actions {margin-top:24px}
+.whale .wh-primary {background:var(--wh-ink); color:var(--surface); display:inline-flex; align-items:center; gap:12px; padding:12px 20px; border-radius:10px; font-size:15px; line-height:1.45; font-weight:600}
+.whale .wh-primary:hover {background:var(--wh-sea)}
+.whale .wh-section {margin-top:48px;scroll-margin-top:24px}
+.whale .wh-row {justify-content:space-between;margin-bottom:16px}
+.whale .wh-note {color:var(--muted);font-size:14px;line-height:1.85}
+.whale .wh-title {margin-bottom:15px}
+.whale .wh-info {margin-top:30px;padding:22px 26px;border-radius:14px;background:var(--surface);border:1px solid var(--border)}
+.whale .wh-info p {font-size:14px;line-height:1.9;color:var(--muted);margin-top:7px}
+.whale .wh-info a {color:var(--green);text-decoration:underline;text-underline-offset:3px}
+.whale .wh-gallery {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.whale .wh-index {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px;padding:0;list-style:none;margin:16px 0}
+.whale .wh-index li {border-top:1px solid var(--border);padding:15px 0;line-height:1.6}
+.whale .wh-index a {font-weight:600}
+.whale .wh-index a:hover {color:var(--wh-sea);text-decoration:underline}
+.whale .wh-index small {display:block;color:var(--muted);margin-top:4px}
+@media(max-width:700px) {
+  .whale .wh-crumbs {font-size:13px;margin-bottom:16px}
+  .whale .wh-section {margin-top:34px}
+  .whale .wh-gallery {grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 14px;--wh-height:170px}
+  .whale .wh-info {padding:17px}
+  .whale .wh-actions {gap:12px;margin-top:16px}
+  .whale .wh-primary {font-size:14px;padding:12px 14px}
+  .whale .wh-index {grid-template-columns:minmax(0,1fr)}
+}

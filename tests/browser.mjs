@@ -210,7 +210,13 @@ try {
   assert.ok(await animeMatches.locator('a[href$="/characters/ninon-coco/"]').first().isVisible());
   await page.goBack({waitUntil:'domcontentloaded'});assert.equal(await page.locator('#style-filter').inputValue(),'pixel');assert.equal(await clawdMatches.count(),2);
   await page.goForward({waitUntil:'domcontentloaded'});assert.equal(await page.locator('#style-filter').inputValue(),'anime');
-  const to=lang==='ja'?'en':'ja';await page.locator(`.language-switch a[hreflang="${to}"]`).click();
+  const to=lang==='ja'?'en':'ja';
+  const localizedCatalog=new URL(`${origin}/${to}/catalog/`);
+  localizedCatalog.search=new URL(page.url()).search;
+  await Promise.all([
+   page.waitForURL(localizedCatalog.href,{waitUntil:'domcontentloaded'}),
+   page.locator(`.language-switch a[hreflang="${to}"]`).click(),
+  ]);
   assert.equal(await page.locator('#style-filter').inputValue(),'anime');assert.equal(await page.locator('#search').inputValue(),'Clawd');
   await page.locator('#reset-filters').click();assert.equal(new URL(page.url()).search,'');assert.equal(await page.locator('[data-card]:visible').count(),chars.length);
   await page.locator('#search').pressSequentially('Clawd');

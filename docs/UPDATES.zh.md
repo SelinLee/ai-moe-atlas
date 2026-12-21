@@ -4,6 +4,10 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### DeepSeek 角色百科
+
+蓝色大肥鱼作为第一个家族专题，串联 9 个角色词条、8 份署名档案和 20 条作品与出处。专题根据原帖与署名文件追溯溟月、女仆造型和后续改编。原角色最初绘制的时间、昵称及白饭梗的最早出处仍待考。 [DeepSeek 角色百科](https://selinlee.github.io/ai-moe-atlas/zh/families/deepseek/) · [蓝色大肥鱼的诞生与演变](https://selinlee.github.io/ai-moe-atlas/zh/features/blue-fat-fish/)
+
 **[🧸 本项目创作](#references)** · [角色三视图](https://selinlee.github.io/ai-moe-atlas/zh/chibi/) · [涂鸦头像](DOODLE.zh.md) · [涂鸦表情包](https://selinlee.github.io/ai-moe-atlas/zh/emotes/) · [SelinLee 的抖音作品](https://selinlee.github.io/ai-moe-atlas/zh/douyin/) · [AI 视频二创 · 抖音主页](https://www.douyin.com/user/MS4wLjABAAAAa3lc_FI5WmPENMLwdN7Ij4r5iNxAM09Ny0rPcB2Ow4E) · [AI 视频二创 · B 站主页](https://space.bilibili.com/3706970263521942)
 
 **[🎨 角色图鉴](#characters)** · [GPT · ZipZipPipe](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-chatgpt/) · [Gemini Pro · 原作立绘与表情](https://selinlee.github.io/ai-moe-atlas/zh/characters/qinv-gemini-pro/) · [绮白 · Codex 龙女桌宠](https://selinlee.github.io/ai-moe-atlas/zh/characters/qibai-codex-dragon-girl/)

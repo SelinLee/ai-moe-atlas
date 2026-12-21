@@ -4,6 +4,10 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### DeepSeek キャラクター事典
+
+青い大きな魚を最初のファミリー特集として、キャラクター9項目、クレジット8件、作品と出典20件をつなぎました。特集では作者の投稿とクレジットから、溟月、メイド姿、後の派生作品をたどります。原画の制作日と愛称、白いご飯のネタの起源は確認中です。 [DeepSeek キャラクター事典](https://selinlee.github.io/ai-moe-atlas/ja/families/deepseek/) · [青い大きな魚の誕生と変遷](https://selinlee.github.io/ai-moe-atlas/ja/features/blue-fat-fish/)
+
 **[🧸 プロジェクト制作作品](#references)** · [キャラクター三面図](https://selinlee.github.io/ai-moe-atlas/ja/chibi/) · [落書き風アイコン](DOODLE.ja.md) · [落書き風スタンプ](https://selinlee.github.io/ai-moe-atlas/ja/emotes/) · [SelinLee の抖音作品](https://selinlee.github.io/ai-moe-atlas/ja/douyin/) · [AI 二次創作動画 · 抖音ホーム](https://www.douyin.com/user/MS4wLjABAAAAa3lc_FI5WmPENMLwdN7Ij4r5iNxAM09Ny0rPcB2Ow4E) · [AI 二次創作動画 · Bilibili ホーム](https://space.bilibili.com/3706970263521942)
 
 **[🎨 キャラクター図鑑](#characters)** · [GPT · ZipZipPipe](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-chatgpt/) · [Gemini Pro · 原画と表情](https://selinlee.github.io/ai-moe-atlas/ja/characters/qinv-gemini-pro/) · [綺白 · Codex の竜娘ペット](https://selinlee.github.io/ai-moe-atlas/ja/characters/qibai-codex-dragon-girl/)

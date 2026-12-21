@@ -1,0 +1,142 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import Icon from '../../../components/Icon.astro';
+import WhaleArt from '../../../components/WhaleArt.astro';
+import WhaleWorks from '../../../components/WhaleWorks.astro';
+import { locales, t, type Locale } from '../../../lib/i18n';
+import { path } from '../../../lib/paths';
+import { whales, game, branches, profiles, works, whaleLinks, lineage, whale, work } from '../../../lib/whale';
+import { familyRoute, whaleText, translate } from '../../../lib/whale-text';
+import '../../../styles/whale.css';
+
+export function getStaticPaths(){return locales.map(lang=>({params:{lang}}))}
+const lang=Astro.params.lang as Locale;
+const s=whaleText(lang), tr=translate(lang), url=whaleLinks(lang);
+const others=whales.filter(c=>!branches.includes(c));
+const picks=works.filter(w=>w.pick);
+const motifs=tr('设定与常见梗','Character portrayals and motifs','設定とよく登場するネタ');
+const sections = {designs:s.versions, motifs, people:s.credits, works:s.works, usage:s.guide};
+const caption:Record<string,string>={
+  'shangshan-whale':tr('镰刀与鲸尾','Scythe and whale tail','大鎌とクジラの尾'),
+  'zipzippipe-deepseek':tr('女仆裙与清单','Maid dress and checklist','メイド服とメモ帳'),
+  'animavn-deepseek-maid-expressions':tr('视觉小说表情','Visual novel expressions','ノベルゲームの表情差分'),
+  'deep-whale-maid':tr('深海女仆工坊图标','Maid Atelier icons','Maid Atelier のアイコン'),
+  'deep-whale-orca':tr('ORCA LINK 状态图','ORCA LINK status art','ORCA LINK の状態表示')
+};
+---
+<Layout {lang} route={familyRoute} title={s.family+' · '+s.name} description={s.lead} active="resources">
+  <div class="whale">
+    <nav class="wh-crumbs" aria-label={s.family}>
+      <a href={path(`${lang}/`)}>{t(lang).brand}</a> / <a href={path(`${lang}/models/`)}>{t(lang).models}</a> / DeepSeek
+    </nav>
+    <header class="wh-hub">
+      <div class="intro">
+        <div class="wh-label">{s.family}　·　{t(lang).unofficial}</div>
+        <h1>{s.name}</h1>
+        <p>{s.lead}</p>
+        <div class="wh-actions">
+          <a class="wh-primary" href={url.story}><Icon name="book" size={18}/>{s.feature}</a>
+          <a class="wh-link" href={url.work('bili-statement')}>{s.proof} →</a>
+        </div>
+      </div>
+      <WhaleArt {lang} c={game} asset="expression-09" label={tr('AnimaVN · 吃白饭','AnimaVN · Eating rice','AnimaVN · 白いご飯')} eager/>
+    </header>
+    <nav class="jump" aria-label={tr('本页目录','On this page','ページ内目次')}>
+      {Object.entries(sections).map(([anchor,label])=><a href={'#'+anchor}>{label}</a>)}
+    </nav>
+    <section class="wh-section" id="designs">
+      <div class="wh-row">
+        <h2>{s.versions}</h2>
+        <a class="wh-link" href={path(`${lang}/catalog/?model=deepseek`)}>{t(lang).atlas} · {whales.length} →</a>
+      </div>
+      <p class="wh-note">{tr('同一位鲸鱼娘有两条不同的改编路径。ORCA LINK 的署名直接追溯到上善无形，深海女仆工坊和 AnimaVN 则都注明了 ZipZipPipe 的女仆设计。',
+        'Two branches share the same starting point. ORCA LINK credits 上善无形 directly. Both Maid Atelier and AnimaVN also credit ZipZipPipe for the maid design.',
+        '同じクジラ娘から二つの系統が生まれました。ORCA LINK は上善无形を原作者とし、Maid Atelier と AnimaVN はさらにメイド姿のデザインを ZipZipPipe と明記しています。')}</p>
+      <div class="versions">
+        {branches.map(c=>{
+          const edge=lineage.find(e=>e.to===c.id);
+          return <div>
+            <WhaleArt {lang} {c} asset={c.id==='zipzippipe-deepseek'?'checklist':undefined} label={caption[c.id]}/>
+            {edge && <div class="ref"><a href={url.character(whale(edge.from))}>{s.parent} · {whale(edge.from).attribution.at(-1)?.name}</a> <a href={edge.evidence}>{s.proof} ↗</a></div>}
+          </div>
+        })}
+      </div>
+      <h3>{s.more}</h3>
+      <p class="wh-note">{tr('以下版本按 DeepSeek 归类，具体设计来源以各自发布说明为准。','These entries share the DeepSeek label. Each release has its own design credits.','以下は DeepSeek として分類した作品です。各デザインの出典はそれぞれの公開情報をご覧ください。')}</p>
+      <ul class="wh-index">
+        {others.map(c=><li><a href={url.character(c)}>{c.name[lang]} →</a><small>{c.description[lang]}</small></li>)}
+      </ul>
+    </section>
+    <section class="wh-section" id="motifs">
+      <h2 class="wh-title">{motifs}</h2>
+      <div class="motifs">
+        <div>
+          <h3>{tr('女仆设定随作品变化','The maid in different stories','作品ごとのメイド設定')}</h3>
+          <p class="wh-note">{tr('AnimaVN 为视觉小说版编写了对话、性格和世界书。《AI GIRLS》第 15 话里的她则找老熟人外包任务。角色在每部作品里的性格和经历由该作作者设定。',
+            'AnimaVN wrote a personality, dialogue and lorebook for its visual novel character. In episode 15 of AI GIRLS, she asks old acquaintances for help with an assignment. Each work gives her its own story.',
+            'AnimaVN はノベルゲーム版の会話、性格、世界観ブックを用意しています。「AI GIRLS」第15話では、彼女が旧知の相手に仕事を外注します。性格や来歴は作品ごとの設定です。')}</p>
+          <ul>
+            <li><a class="wh-link" href={url.work('persona-animavn-deepseek')}>{work('persona-animavn-deepseek').record.title[lang]} →</a></li>
+            <li><a class="wh-link" href={url.work('ai-girls-episode-15-original')}>{work('ai-girls-episode-15-original').record.title[lang]} →</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>{tr('为什么总在吃白饭？','What’s with the rice?','なぜ白いご飯を食べているの？')}</h3>
+          <p class="wh-note">{tr('白饭出现在同人短片的标题里，也成了 AnimaVN 的一张表情立绘。饭碗上的小鲸鱼呼应了 ZipZipPipe 女仆围裙的图案。这个梗的最早出处仍待核。',
+            'Rice shows up in the title of a fan short and in an AnimaVN expression. The whale on the bowl echoes the motif on ZipZipPipe’s apron. The earliest source of the joke remains unknown.',
+            'ファンの短編のタイトルにも AnimaVN の表情差分にも白いご飯が登場します。茶碗のクジラは ZipZipPipe のエプロンの模様と呼応します。このネタの起源は未確認です。')}</p>
+          <ul>
+            <li><a class="wh-link" href={url.story+'#rice'}>{tr('读白饭的出处考据','Read the rice section','白いご飯の出典を読む')} →</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="wh-section" id="people">
+      <h2 class="wh-title">{s.credits}</h2>
+      <div class="people">
+        {profiles.map(p=>{
+          const roles=new Set(p.entries.filter(e=>e.character.entity==='deepseek').map(e=>s.roleNames[e.credit.role]));
+          return <a href={url.creator(p.slug)} data-creator={p.slug}><strong>{p.name} →</strong><small>{[...roles].join(' · ')}</small></a>
+        })}
+      </div>
+    </section>
+    <section class="wh-section" id="works">
+      <div class="wh-row"><h2>{s.works}</h2><a class="wh-link" href={url.search}>{s.all} →</a></div>
+      <WhaleWorks {lang} items={picks} expanded/>
+    </section>
+    <section class="wh-info wh-section" id="usage">
+      <h2>{s.guide}</h2>
+      <p>{s.notice} {tr('上方五个图鉴版本采用 CC BY-NC-SA 4.0。请在各版本的词条内复制署名、下载原件并查看加工记录。视频、歌曲、模型和角色卡的使用条件请分别查阅原发布。','The five illustrated entries use CC BY-NC-SA 4.0. Open an entry for attribution, original files and the processing log. Check the separate terms for videos, songs, models and character cards at their sources.','上の図版5点は CC BY-NC-SA 4.0 です。各項目でクレジットのコピー、原本のダウンロード、加工記録の確認ができます。動画・楽曲・モデル・キャラクターカードの条件はそれぞれの公開元でご確認ください。')}</p>
+      <p><a href={work('bili-original').record.url}>{s.source} · 上善无形 ↗</a>　<a href={work('bili-statement').record.url}>{s.proof} · ZipZipPipe ↗</a>　<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0 ↗</a></p>
+    </section>
+  </div>
+</Layout>
+<style>
+  .wh-hub {display:grid;grid-template-columns:minmax(0,1.45fr) minmax(290px,1fr);align-items:center;background:radial-gradient(ellipse 28% 75% at 78% 42%,light-dark(#ffffff,#345771),transparent),linear-gradient(120deg,var(--wh-paper),light-dark(#cfe9f5,#163242));border-radius:22px;overflow:hidden;--wh-height:320px}
+  .intro {padding:clamp(24px,4vw,56px);padding-right:8px}
+  .intro p {font-size:clamp(16px,1.36vw,18px);line-height:1.95;margin-top:18px;max-width:34em}
+  .wh-hub :global(.wh-art) {padding:18px 14px; text-align:center; --wh-paper:transparent}
+  .wh-hub :global(figcaption) {margin-top:3px;color:var(--wh-ink)}
+  .jump {display:flex;flex-wrap:wrap;gap:0 26px; padding:8px 0;border-bottom:1px solid var(--border)}
+  .jump a {font-weight:600; color:var(--wh-sea);font-size:14px; padding:11px 0}
+  .jump a:hover,.ref a:hover {text-decoration:underline;text-underline-offset:4px}
+  .versions {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px; margin:20px 0 30px;--wh-height:198px}
+  .ref {display:flex;flex-wrap:wrap;gap:4px 10px;font-size:12px;color:var(--green);margin-top:7px}
+  h3 {margin-bottom:5px}
+  .people {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+  .people a {display:grid;align-content:start;padding:15px 18px;border:1px solid var(--border);background:var(--surface);border-radius:12px}
+  .people a:hover {border-color:var(--wh-sea)}
+  .people small {color:var(--muted);margin-top:4px}
+  .motifs {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+  .motifs>div {border-block-start:2px solid var(--border);padding-block-start:16px}
+  .motifs ul {list-style:none;margin:10px 0 0;padding:0;display:grid;gap:5px}
+  @media(max-width:930px){.versions{grid-template-columns:repeat(3,minmax(0,1fr))}.people{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:720px){
+    .wh-hub{grid-template-columns:minmax(0,1fr);--wh-height:205px}
+    .intro{padding:24px 22px 0}.intro p{font-size:15px;margin-top:10px}
+    .jump{gap:0 18px}.jump a{font-size:13px}
+    .versions{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px;--wh-height:155px}
+    .people a{padding:12px;font-size:14px}
+    .motifs{grid-template-columns:minmax(0,1fr)}
+  }
+</style>

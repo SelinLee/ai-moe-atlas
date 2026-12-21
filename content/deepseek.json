@@ -1,0 +1,40 @@
+{
+  "creators": {
+    "shangshan": ["https://space.bilibili.com/4456176"],
+    "zipzippipe": ["https://www.pixiv.net/users/18604994", "https://space.bilibili.com/4168597"],
+    "small-tailqwq": ["https://github.com/Small-tailqwq"],
+    "animavn": ["https://github.com/JayziLi/AnimaVN"],
+    "mx1951": ["https://github.com/MX1951"],
+    "linguanus": ["https://x.com/linguanus"],
+    "awesomehou": ["https://github.com/AwesomeHou"],
+    "yunyuesama": ["https://github.com/YunYueSama"]
+  },
+  "lineage": [
+    {"from":"shangshan-whale","to":"zipzippipe-deepseek","evidence":"https://www.pixiv.net/artworks/148186519"},
+    {"from":"zipzippipe-deepseek","to":"animavn-deepseek-maid-expressions","evidence":"https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan/CREDITS.txt"},
+    {"from":"zipzippipe-deepseek","to":"deep-whale-maid","evidence":"https://github.com/Small-tailqwq/dsh-deep-whale/blob/825d02b0e569c370ae15ceed12d9393559b3e4f4/maid-atelier/NOTICE"},
+    {"from":"shangshan-whale","to":"deep-whale-orca","evidence":"https://github.com/Small-tailqwq/dsh-deep-whale/blob/825d02b0e569c370ae15ceed12d9393559b3e4f4/orca-link/NOTICE"}
+  ],
+  "works": [
+    {"id":"bili-original","character":"shangshan-whale","link":"original"},
+    {"id":"bili-statement","character":"zipzippipe-deepseek","link":"statement"},
+    {"id":"bv1te9xbbers","character":"zipzippipe-deepseek","link":"showcase"},
+    {"id":"zipzippipe-pixiv-ai-girls-gallery","character":"zipzippipe-deepseek","link":"portraits"},
+    {"id":"zipzippipe-deepseek-stickers","character":"zipzippipe-deepseek","link":"expressions","pick":true},
+    {"id":"bv1pgt36veeg","character":"zipzippipe-deepseek","link":"nickname","pick":true},
+    {"id":"bv1drpn65erx","character":"zipzippipe-deepseek","link":"animation","song":"humans-are-cats"},
+    {"id":"bv1fypn6sek9","character":"zipzippipe-deepseek","link":"cover","song":"humans-are-cats","via":"bv1drpn65erx","pick":true},
+    {"id":"bv1tujd63ejp","link":"audio","song":"humans-are-cats","via":"bv1fypn6sek9"},
+    {"id":"ai-girls-episode-15-original","character":"zipzippipe-deepseek","link":"comic","pick":true},
+    {"id":"bv1uhxs6ee3r","character":"zipzippipe-deepseek","link":"rice","pick":true},
+    {"id":"mizuhara-fat-fish-mmd","character":"zipzippipe-deepseek","link":"model","pick":true},
+    {"id":"dsh-thinking-dial-whale-poses","character":"deep-whale-maid","link":"poses","pick":true},
+    {"id":"persona-animavn-deepseek","character":"animavn-deepseek-maid-expressions","link":"persona","pick":true},
+    {"id":"animavn-five-character-expressions","character":"animavn-deepseek-maid-expressions","link":"pack"},
+    {"id":"dayu-whale","character":"dayu-whale","link":"pet"},
+    {"id":"brony-whale-maid-live2d","character":"dayu-whale","link":"live2d","pick":true},
+    {"id":"openpet-project","character":"openpet-deepseek","link":"pet"},
+    {"id":"linguanus-tokentaker-source","character":"linguanus-tokentaker-deepseek","link":"submission"},
+    {"id":"mx1951-deepseek-submission","character":"mx1951-deepseek","link":"submission"}
+  ]
+}

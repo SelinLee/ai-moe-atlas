@@ -7,6 +7,11 @@ const aliases = [
   [/\b(?:deepseek|whale girl|(?:blue )?fat fish)\b|大肥[鱼魚]|[鲸鯨][鱼魚]娘|クジラ娘/, 'deepseek whale girl blue fat fish 大肥鱼 大肥魚 鲸鱼娘 鯨魚娘 クジラ娘'],
 ] as const;
 
+// Suggest the guide separately from resource matches so counts and rankings stay unchanged.
+export function isWhaleTopic(text: string) {
+  return /deep\s*seek|深度求索|溟月|大肥[鱼魚]|[鲸鯨][鱼魚]娘|クジラ娘|whale girl|fat fish|青い大きな魚/.test(normalizeSearch(text));
+}
+
 export function searchText(value: string) {
   const text = normalizeSearch(value);
   return [text, ...aliases.filter(([pattern]) => pattern.test(text)).map(([, names]) => names)].join(' ');

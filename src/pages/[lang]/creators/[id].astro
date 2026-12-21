@@ -1,0 +1,63 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import WhaleArt from '../../../components/WhaleArt.astro';
+import WhaleWorks from '../../../components/WhaleWorks.astro';
+import { locales, t, type Locale } from '../../../lib/i18n';
+import { path } from '../../../lib/paths';
+import { profiles, works, whaleLinks, preview } from '../../../lib/whale';
+import { creatorRoute, whaleText } from '../../../lib/whale-text';
+import '../../../styles/whale.css';
+
+export function getStaticPaths() {
+  return locales.flatMap(lang=>profiles.map(profile=>({params:{lang,id:profile.slug},props:{profile}})));
+}
+const lang=Astro.params.lang as Locale;
+const {profile}=Astro.props;
+const s=whaleText(lang), url=whaleLinks(lang);
+const family=profile.entries.filter(e=>e.character.entity==='deepseek');
+const others=profile.entries.filter(e=>e.character.entity!=='deepseek');
+const related=works.filter(w=>family.some(e=>w.character===e.character.id));
+const title=profile.name+' · '+s.profile;
+---
+<Layout {lang} route={creatorRoute(profile.slug)} {title} description={profile.name+' · '+family.map(e=>e.character.name[lang]).join(' / ')} active="resources">
+  <div class="whale">
+    <nav class="wh-crumbs" aria-label={s.profile}><a href={path(`${lang}/`)}>{t(lang).brand}</a> / <a href={url.family+'#people'}>{s.family}</a> / {s.profile}</nav>
+    <header>
+      <p class="wh-label">{s.profile}</p>
+      <h1>{profile.name}</h1>
+      <div class="wh-actions">
+        {profile.urls.map(href=><a class="wh-link" href={href} target="_blank" rel="noopener noreferrer">{new URL(href).hostname.replace(/^www\./,'')} ↗</a>)}
+      </div>
+      <p class="wh-note">{s.alsoNote}</p>
+    </header>
+    <section class="wh-section">
+      <div class="wh-row"><h2>DeepSeek</h2><a class="wh-link" href={url.story}>{s.feature} →</a></div>
+      <div class="wh-gallery">
+        {family.map(({character:c,credit})=><div class="entry">
+          <div class="wh-label">{s.roleNames[credit.role]}</div>
+          <WhaleArt {lang} {c} label={c.name[lang]}/>
+          {!preview(c)&&<p class="wh-note">{c.description[lang]}</p>}
+        </div>)}
+      </div>
+      {family.some(e=>preview(e.character)) && <p class="wh-note">{s.notice}</p>}
+    </section>
+    {others.length>0 && <section class="wh-section">
+      <h2>{s.also} · {others.length}</h2>
+      <ul class="wh-index">
+        {others.map(({character:c,credit})=><li><a href={url.character(c)}>{c.name[lang]} →</a><small>{s.roleNames[credit.role]}</small></li>)}
+      </ul>
+    </section>}
+    {related.length>0 && <section class="wh-section">
+      <h2 class="wh-title">{s.related}</h2>
+      <WhaleWorks {lang} items={related}/>
+    </section>}
+  </div>
+</Layout>
+<style>
+  header {background:var(--wh-paper);border-radius:20px;padding:clamp(20px,3.5vw,44px)}
+  header h1 {font-size:clamp(30px,4vw,48px)}
+  header .wh-actions {margin-top:14px}
+  .wh-note {margin-top:14px}
+  .entry {background:var(--surface);border:1px solid var(--border);border-radius:15px;padding:17px}
+  @media(max-width:720px){.wh-gallery{grid-template-columns:minmax(0,1fr)}}
+</style>

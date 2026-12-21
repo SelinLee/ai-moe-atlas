@@ -1,6 +1,6 @@
 import type { SearchResult } from '../lib/directory';
 import { renderCard } from './resource-card';
-import { normalizeSearch } from '../lib/search-text';
+import { normalizeSearch, isWhaleTopic } from '../lib/search-text';
 
 const form = document.querySelector<HTMLFormElement>('.directory-form')!;
 const box = form.elements.namedItem('q') as HTMLInputElement;
@@ -13,6 +13,7 @@ const chartLink = document.querySelector<HTMLAnchorElement>('#directory-chart')!
 const more = document.querySelector<HTMLButtonElement>('#directory-more')!;
 const retry = document.querySelector<HTMLButtonElement>('#directory-retry')!;
 const clear = document.querySelector<HTMLAnchorElement>('#directory-clear')!;
+const whaleEntrance = document.getElementById('directory-whale')!;
 const tabs = [...document.querySelectorAll<HTMLAnchorElement>('.directory-sidebar a')];
 const scopes = new Map(tabs.map(tab => [tab.dataset.scope!, {
   label: tab.getAttribute('aria-label') ?? tab.textContent.trim(),
@@ -63,6 +64,7 @@ async function refresh(keepFirstPage = false) {
   ranked = category === 'animation' && params.get('sort') === 'likes';
   box.value = (params.get('q') ?? '').slice(0, box.maxLength);
   const query = normalizeSearch(box.value.trim());
+  whaleEntrance.hidden = !isWhaleTopic(query);
   const current = scopes.get(category)!;
   title.textContent = ranked ? area.dataset.chart! : current.label;
   chartLink.hidden = category !== 'animation';

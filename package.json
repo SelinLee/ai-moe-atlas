@@ -17,6 +17,7 @@
     "test:browser": "node tests/browser.mjs",
     "test:resources": "node tests/resources-browser.mjs",
     "test:directory": "node tests/directory-browser.mjs",
+    "test:whale": "node tests/whale-browser.mjs",
     "test:studio": "npm run test:directory",
     "test:contribute": "node tests/contribute-browser.mjs",
     "collect": "node scripts/collect.mjs",

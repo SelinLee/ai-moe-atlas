@@ -1,5 +1,6 @@
 ---
 import Icon from './Icon.astro';
+import WhaleEntrance from './WhaleEntrance.astro';
 import CommunityContributors from './CommunityContributors.astro';
 import HomeChannels from './HomeChannels.astro';
 import ResourceCategories from './ResourceCategories.astro';
@@ -57,6 +58,7 @@ const chart = formatChart(rows.filter(isRanked).filter(row => row.ranking.place 
     </a></li>)}</ol>
   </section>
 </div>
+<WhaleEntrance {lang}/>
 <CommunityContributors {lang}/>
 <HomeChannels {lang} {rows}/>
 <script>

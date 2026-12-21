@@ -1,0 +1,20 @@
+---
+import type { Locale } from '../lib/i18n';
+import { familyRoute, featureRoute, whaleText } from '../lib/whale-text';
+import { path } from '../lib/paths';
+import Icon from './Icon.astro';
+const {lang, compact=false}=Astro.props as {lang:Locale;compact?:boolean};
+const s=whaleText(lang);
+---
+<div class:list={['whale-entrance',{compact}]} data-whale-entrance>
+  <a href={path(`${lang}/${familyRoute}`)}><Icon name="book" size={19}/>{s.family}<Icon name="right" size={14}/></a>
+  <a href={path(`${lang}/${featureRoute}`)}><span>{s.featureLabel}</span>{s.feature} →</a>
+</div>
+<style>
+  .whale-entrance {margin-top:22px; display:flex; flex-wrap:wrap; align-items:center; gap:1px 26px; padding:8px 20px; border-radius:12px; background:light-dark(#e5f2f8,#1e3440);color:light-dark(#20556e,#bddff3);font-size:15px}
+  .compact {margin:4px 0 15px;padding:5px 15px; font-size:14px}
+  a {display:flex; align-items:center; min-height:38px; gap:9px; font-weight:600}
+  span {font-size:12px; font-weight:500; white-space:nowrap}
+  a:hover{text-decoration:underline;text-underline-offset:3px}
+  @media(max-width:600px){.whale-entrance{font-size:14px;padding:6px 12px}span{display:none}}
+</style>

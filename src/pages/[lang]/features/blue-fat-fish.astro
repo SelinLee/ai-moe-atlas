@@ -1,0 +1,121 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import WhaleArt from '../../../components/WhaleArt.astro';
+import { locales, t, type Locale } from '../../../lib/i18n';
+import { path } from '../../../lib/paths';
+import { origin, maid, game, atelier, orca, whaleLinks, work, lineage } from '../../../lib/whale';
+import { featureRoute, whaleText, translate } from '../../../lib/whale-text';
+import { historyChapters } from '../../../lib/whale-history';
+import '../../../styles/whale.css';
+export function getStaticPaths(){return locales.map(lang=>({params:{lang}}))}
+const lang=Astro.params.lang as Locale;
+const s=whaleText(lang), tr=translate(lang), url=whaleLinks(lang);
+const chapters=historyChapters(lang);
+const proof=(id:string)=>lineage.find(e=>e.to===id)!.evidence;
+const sourcesLabel=tr('资料与原发布','Records and sources','資料と公開元');
+---
+<Layout {lang} route={featureRoute} title={s.feature} description={s.deck} active="resources">
+  <article class="whale history">
+    <nav class="wh-crumbs" aria-label={s.featureLabel}>
+      <a href={path(`${lang}/`)}>{t(lang).brand}</a> / <a href={url.family}>{s.family}</a> / {s.featureLabel}
+    </nav>
+    <header>
+      <h1>{s.feature}</h1>
+      <p>{s.deck}</p>
+    </header>
+    <fieldset class="compare">
+      <legend>{s.compare}</legend>
+      <label><input type="radio" name="branch" value="rice" checked/> {tr('吃白饭立绘','Rice bowl portrait','ご飯の立ち絵')}</label>
+      <label><input type="radio" name="branch" value="icon"/> {tr('托腮头像','Chin-in-hands icon','頬づえのアイコン')}</label>
+      <div class="wh-gallery">
+        <WhaleArt {lang} c={origin} label={tr('原角色 · 溟月','Original · Mingyue','原案 · 溟月')} eager/>
+        <WhaleArt {lang} c={maid} label={tr('二次设计 · 女仆装','Redesign · Maid outfit','二次デザイン · メイド服')} eager/>
+        <div class="rice">
+          <WhaleArt {lang} c={game} asset="expression-09" label={tr('表情重绘 · 吃白饭','Redrawn · Eating rice','表情差分 · 白いご飯')} eager/>
+          <a class="wh-link" href={proof(game.id)}>{s.proof} ↗</a>
+        </div>
+        <div class="icon">
+          <WhaleArt {lang} c={atelier} label={tr('应用图标 · 开心','App icon · Delighted','アイコン · 喜び')}/>
+          <a class="wh-link" href={proof(atelier.id)}>{s.proof} ↗</a>
+        </div>
+      </div>
+    </fieldset>
+    <div class="article-body">
+      <nav class="toc" aria-label={tr('文章目录','Contents','目次')}>
+        {chapters.map(ch=><a href={'#'+ch.id}>{ch.title}</a>)}
+      </nav>
+      <div>
+        {chapters.map(ch=><section id={ch.id}>
+          <h2>{ch.title}</h2>
+          {ch.paragraphs.map(p=><p>{p}</p>)}
+          {ch.id==='branches' && <div class="pair">
+            <div><WhaleArt {lang} c={orca} label="ORCA LINK"/><a class="wh-link" href={proof(orca.id)}>{s.proof} ↗</a></div>
+            <div><WhaleArt {lang} c={atelier} asset="sleepy" label={tr('深海女仆工坊','Maid Atelier','Maid Atelier')}/><a class="wh-link" href={proof(atelier.id)}>{s.proof} ↗</a></div>
+          </div>}
+          <aside aria-label={sourcesLabel}>
+            <h3>{sourcesLabel}</h3>
+            {ch.sources.map(id=>{
+              const r=work(id).record;
+              return <div class="citation">
+                <a href={url.work(id)}>{r.title[lang]}</a>
+                <small>{r.publisher}{r.publicationDate && <> · <time datetime={r.publicationDate}>{r.publicationDate}</time></>}</small>
+                <a href={r.url} target="_blank" rel="noopener noreferrer">{s.source} ↗</a>
+              </div>
+            })}
+            {ch.id==='origin' && <a class="wh-link" href={proof(game.id)}>AnimaVN · CREDITS.txt ↗</a>}
+            {ch.id==='song' && <a class="wh-link" href={url.song('humans-are-cats')}>{s.song} →</a>}
+            {ch.id==='rice' && <a class="wh-link" href={url.character(game)}>{game.name[lang]} →</a>}
+          </aside>
+        </section>)}
+        <div class="wh-info">
+          <h3>{tr('关于这篇考据','About this feature','この記事について')}</h3>
+          <p>{tr('文中日期取自馆藏发布记录。改编关系依据作者声明和项目署名，造型对比为编辑观察。文中的作品只是收录样本。','Dates refer to releases in the archive. Adaptation credits come from creator statements and project notices. Visual comparisons are editorial observations on selected works.','日付は収録した公開記録に基づきます。派生関係は作者の説明とクレジットに従い、造形の比較には編集部の見解を含みます。紹介したのは収録作品の一部です。')}</p>
+          <p>{s.notice} <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0 ↗</a></p>
+        </div>
+        <div class="wh-actions"><a class="wh-primary" href={url.family}>{s.family} →</a><a class="wh-link" href={url.family+'#works'}>{s.works} →</a></div>
+      </div>
+    </div>
+  </article>
+</Layout>
+<style>
+  .history {max-width:1040px}
+  header {margin:40px auto 24px;text-align:center}
+  header h1 {font-size:clamp(32px,4vw,52px)}
+  header p {font-size:18px;margin:16px auto 0;color:var(--muted);line-height:1.8;max-width:42em}
+  .compare {min-width:0;margin:0;padding:16px clamp(16px,2.2vw,30px) 22px;border:1px solid var(--border);border-radius:20px;background:var(--surface);--wh-height:clamp(200px,23vw,280px);text-align:center}
+  legend {font-size:13px;color:var(--wh-sea);padding:0 9px;font-weight:700}
+  label {display:inline-flex;align-items:center;gap:5px;padding:8px 13px;border:1px solid var(--border);border-radius:24px;font-size:14px;cursor:pointer;margin:0 3px 6px}
+  label:has(:checked) {background:var(--wh-paper);border-color:var(--wh-sea);color:var(--wh-sea);font-weight:600}
+  input {accent-color:var(--wh-sea);margin:0}
+  .compare:has([value=rice]:checked) .icon,.compare:has([value=icon]:checked) .rice {display:none}
+  .wh-gallery {text-align:start;margin-top:12px}
+  .wh-gallery .wh-link,.pair .wh-link {font-size:12px}
+  .article-body {display:grid;grid-template-columns:240px minmax(0,1fr);gap:clamp(30px,5vw,68px);margin-top:42px;align-items:start}
+  .toc {display:grid;gap:14px;font-size:14px;color:var(--muted);position:sticky;top:24px}
+  .toc a:hover {color:var(--wh-sea);text-decoration:underline}
+  section {scroll-margin-top:24px;margin-bottom:52px}
+  section p {font-size:17px;line-height:2;margin-top:16px}
+  .pair {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:22px;--wh-height:178px}
+  aside {margin-top:22px;padding:6px 0 6px 16px;border-left:3px solid var(--border);display:grid;gap:7px}
+  aside h3 {font-size:13px;color:var(--muted)}
+  .citation {display:flex;align-items:baseline;gap:3px 12px;flex-wrap:wrap;font-size:14px;color:var(--wh-sea)}
+  .citation small {color:var(--muted)}
+  .citation a:hover {text-decoration:underline}
+  @media(max-width:860px){
+    .article-body{grid-template-columns:minmax(0,1fr);margin-top:28px}
+    .toc{position:static;gap:8px}
+    .wh-gallery{gap:12px}
+    section{margin-bottom:34px}
+    section p{font-size:16px;line-height:1.9}
+  }
+  @media(max-width:700px){
+    header{margin:24px auto;text-align:start} header p{font-size:16px}
+    .compare{padding:10px 12px 16px}
+    label{font-size:13px;padding:8px 9px}
+    .wh-gallery{display:grid;grid-template-columns:minmax(0,1fr);--wh-height:138px}
+    .wh-gallery :global(figure){display:grid;grid-template-columns:38% minmax(0,1fr);gap:15px;align-items:center}
+    .wh-gallery :global(figcaption){margin-top:0}
+    .wh-gallery .wh-link{display:block;text-align:end}
+    .pair{--wh-height:130px}
+  }
+</style>

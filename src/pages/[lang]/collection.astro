@@ -1,6 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import DirectoryCard from '../../components/DirectoryCard.astro';
+import WhaleEntrance from '../../components/WhaleEntrance.astro';
 import Icon from '../../components/Icon.astro';
 import { locales, type Locale } from '../../lib/i18n';
 import { directoryIndex, directoryIndexURL } from '../../lib/directory';
@@ -39,6 +40,7 @@ const pageSize = 30;
         <p role="status">{rows.length} {rs.results}</p>
         <a id="directory-clear" href={url} hidden>{rs.clear}</a>
       </div>
+      <div id="directory-whale" hidden><WhaleEntrance {lang} compact/></div>
       <ul class="directory-list">
         {rows.slice(0, pageSize).map(row => <DirectoryCard row={row} lang={lang}/>)}
       </ul>
