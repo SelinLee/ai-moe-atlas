@@ -1,0 +1,27 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "url": "https://www.bilibili.com/video/BV1M14t68EHK/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1M14t68EHK",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-20T05:48:37.053Z",
+  "sourceSha256": "b5d7d0e7b0a7b094a986ddf1b8f58dc2271e0559c178f50974dbca68b9915d89",
+  "descriptionSha256": "977f20ee8d68d426637dd033eec37d5a5266e54cceb5c0e501d8f13088829fe6",
+  "earlierEvidence": {
+    "path": "content/research/2026-12-19/bv1m14t68ehk.json",
+    "sha256": "c729527ae1cc862881e53436154f9255efd9dc228b05f3db79ac9bf0d973d3c9",
+    "kind": "browser-metadata-extract"
+  },
+  "creditedWork": {
+    "bvid": "BV1stsZ6iESz",
+    "url": "https://www.bilibili.com/video/BV1stsZ6iESz/",
+    "publisher": "青时晚",
+    "title": "奶龙＆豆包《Trouble Maker》token没啦【AI MV大赛】",
+    "evidence": {
+      "path": "content/research/2026-11-07/bv1stsz6iesz.json",
+      "sha256": "78ed45db8a1bd93c88dfdd6b8dad417891f3d962d91e3cb58a149f8085e0a602",
+      "kind": "browser-metadata-extract"
+    }
+  },
+  "scope": "The uploader credits 青时晚’s Trouble Maker animation as a visual joke reference. The description leaves the source song unnamed."
+}

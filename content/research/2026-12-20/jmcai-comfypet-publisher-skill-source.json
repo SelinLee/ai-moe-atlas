@@ -1,0 +1,29 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "reviewedAt": "2026-12-20",
+  "desktopApp": "https://github.com/allen-Jmc/comfypet-jmcai-Dist/blob/3e7233a592e4c4649be5f4f27fb8606f2759e56d/README.md",
+  "earlierEvidence": {
+    "path": "content/research/2026-12-19/allen-jmc-comfypet.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "774198e7247f20006f2355ab0ec52ea216bc011f2f94ee58b5a6cdfb0ba73a2f"
+  },
+  "publication": {
+    "id": "comfypet",
+    "url": "https://clawhub.ai/allen-jmc/skills/comfypet-jmcai-skill",
+    "finalUrl": "https://clawhub.ai/allen-jmc/skills/comfypet-jmcai-skill",
+    "httpStatus": 200,
+    "observedAt": "2026-12-20T05:45:40.851Z",
+    "sourceSha256": "34907c8500c5c7506bf753b4c9ce1cc92cb671ad90f684ca86bd542ce48e2bd8",
+    "title": "JMCAI Comfypet — ClawHub",
+    "videos": [],
+    "link": "https://github.com/allen-Jmc/comfypet-jmcai-Dist",
+    "mentions": [
+      "Version",
+      "MIT-0",
+      "Latest: v1.2.6",
+      "[!IMPORTANT] Dependency Requirement: This skill MUST be used with the JMCAI Comfypet Desktop Application. Download the desktop app here: https://github.com/allen-Jmc/comfypet-jmcai-Dist",
+      "Version history"
+    ]
+  },
+  "scope": "The publisher’s ClawHub listing links the same desktop app and marks the companion skill MIT-0. The skill license is separate from the desktop pet artwork."
+}

@@ -48,6 +48,8 @@ SelinLee がコミュニティのキャラクターを基に、AI で三面図�
 
 ### 🎨 キャラクター図鑑
 
+GPT-OSS 120B 娘のページから、作者の3言語の設定カード、縦横の壁紙、設定文書、利用案内へアクセスできます。README は画像のダウンロードと利用を案内。公開掲載、再配布、改変の詳細条件は確認中です。 [GPT-OSS 120B 娘](https://selinlee.github.io/ai-moe-atlas/ja/characters/larcgpt-gpt-oss/) · [出典と利用条件](../content/research/2026-12-20/larcgpt-gpt-oss-source-entrances-and-usage-review.json)
+
 Namazu の作者りんくすが、設定記事のキャラクター設定プロンプトの利用を許可していることを確認。利用者による制作物の公開時には記事へのリンクを歓迎している。画像の掲載・再配布条件は確認中。 [Namazu のキャラクターページ](https://selinlee.github.io/ai-moe-atlas/ja/characters/links-lt-namazu-leonis/) · [作者の説明](../content/research/2026-12-19/namazu-prompt-use-and-artwork-scope.json)
 
 甶丶の Mercury と HappyWan のSF版・中サイズ立ち絵を確認。Mercury の市松模様の球形マークと HappyWan の星形マークが残っている。位置を索引に記録し、作者の固定版へ案内。 [ファミリー索引](https://selinlee.github.io/ai-moe-atlas/ja/models/) · [図版の確認](../content/research/2026-12-19/happywan-and-mercury-sci-fi-mark-review.json)
@@ -204,6 +206,8 @@ Tokentaker キャラクター設定 · [DeepSeek](https://selinlee.github.io/ai-
 
 ### 💬 キャラクター性格プロンプト
 
+クジラ娘の開発版・教師版を作者の新しい固定版に更新し、旧版へのリンクも保持。MIT の説明では、開発版のうちプロジェクト独自の文章を明記しています。教師版全文の転載条件は確認中です。 [開発版](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=personas#persona-deepseek-linsport-coding) · [教師版](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=personas#persona-deepseek-linsport-teaching)
+
 冬冰シリーズの GPT、Gemini、千問、豆包のカードに、ZipZipPipe のキャラクター参考画像を追加しました。冬冰が動画概要欄で同氏を参照元の一人に挙げています。Pixiv の掲載ページ、クレジット、原画像のハッシュを照合し、各カードから冬冰の原動画を開けます。 [7件のキャラクタープロンプト](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=personas&q=leto0309) · [原画とクレジットの照合](../content/research/2026-12-17/leto-winter-ice-four-character-art-references.json)
 
 deslop の小克、Gちゃん、小雪のカードに、ZipZipPipe のキャラクター参考画像を追加しました。カード末尾の出典、Pixiv の掲載ページ、原画像のハッシュを照合しました。 [deslop のカード3件](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=personas&q=deslop) · [画像とクレジットの照合](../content/research/2026-12-17/deslop-character-design-references.json)
@@ -229,6 +233,8 @@ AnimaVN の DeepSeek、Claude、Gemini、GPT、千問のキャラクターカー
 <a id="songs"></a>
 
 ### 🎵 楽曲
+
+鲸歌のオリジナル曲「夜里归我」の投稿とカバーを収録。MiMo 版「後會友期」のサムネイルを Bilibili で再確認しましたが取得できず、楽曲ページには許飛の原曲配信とジャケットを掲載しています。 [夜里归我](https://selinlee.github.io/ai-moe-atlas/ja/songs/#ye-li-gui-wo) · [後會友期](https://selinlee.github.io/ai-moe-atlas/ja/songs/#hou-hui-you-qi) · [再確認記録](../content/research/2026-12-20/mimo-hou-hui-you-qi-cover-recheck.json)
 
 「Glass and Slow」は鲸歌不吃鱼が11月30日に公開した動画とカバーへ案内します。現在閲覧できない11月28日の投稿の記録も保持し、いいね数は投稿ごとに集計します。公開版は12月19日時点で771件。「後會友期」は許飛が歌う番組エンディング曲の配信ページとジャケットを追加し、MiMo うさぎ娘のカバーと関連付けました。カバー動画のサムネイルは確認中です。 [Glass and Slow](https://selinlee.github.io/ai-moe-atlas/ja/songs/#glass-and-slow) · [後會友期](https://selinlee.github.io/ai-moe-atlas/ja/songs/#hou-hui-you-qi) · [いいね数の記録](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-glass-and-slow.json) · [配信記録](../content/research/2026-12-19/hou-hui-you-qi-xu-fei-original-release.json)
 
@@ -347,6 +353,8 @@ Kimi 娘のオリジナルロック MV を追加。「雨愛」のクジラ版�
 <a id="stickers"></a>
 
 ### 🗨️ スタンプとリアクション画像
+
+AnimaVN の Claude、Gemini、GPT、千問の4セットに、固定版の表情一覧と先頭画像へのリンクを追加。表情番号は計55点を確認しました。配布元の画像とクレジットを案内し、原案の改変許諾は引き続き確認します。 [表情集](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#animavn-five-character-expressions) · [確認記録](../content/research/2026-12-20/animavn-four-expression-indexes-and-artwork-scope.json)
 
 AnimaVN のクジラ娘「メイド v2」から、背景透過の立ち絵10点（810 × 1440）とカード用アイコン1点（400 × 400）を収録。原案は上善无形、メイド姿のデザインは ZipZipPipe、表情差分は AnimaVN。画像11点のライセンスは CC BY-NC-SA 4.0 です。 [プレビューと素材集](https://selinlee.github.io/ai-moe-atlas/ja/characters/animavn-deepseek-maid-expressions/) · [5人の表情集](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#animavn-five-character-expressions) · [クレジットとハッシュ](../content/research/2026-12-19/animavn-deepseek-maid-expressions.json)
 
@@ -509,6 +517,10 @@ Workfine の制作回顧、カワムラ と Ali の AI 4コマなど、作者の
 <a id="animations"></a>
 
 ### 🎬 アニメ・動画二次創作
+
+12月22日に期日が来た146本を再確認し、137本の公式累計いいね数を更新。9本は前回の確認値を保持しました。ランキングと二次創作の分析には2,933本の観測値を反映。「お米のいたずら」は同じアカウント ID と投稿カバーを照合し、投稿者の表示名を 小龙娘开机了 から 紫陌拾鳞 に更新しました。 未ランクの候補18本も再確認し、いいね数は引き続き確認待ちです。 [二次創作の分析](https://selinlee.github.io/ai-moe-atlas/ja/analysis/) · [公式の記録](../content/research/2026-12-22/bilibili-cumulative-likes-december-22-due-catalog.json) · [投稿者の照合](../content/research/2026-12-22/bv1e9unzheld-publisher-name-recheck.json) · [候補の再確認](../content/research/2026-12-22/bilibili-cumulative-likes-december-22-tracked-candidates.json)
+
+12月20日に期日が来た261本を再確認し、260本の公式累計いいね数を更新。「One Last Kiss」の閲覧できない投稿は前回の確認値を保持。鲸歌のオリジナル MV 2本を加え、ランキングは2,933本になりました。「窗中之王」には投稿者が映像の参考として挙げた青时晚の「Trouble Maker」を追加し、原曲は確認中です。 [全順位](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation) · [定期確認](../content/research/2026-12-20/bilibili-cumulative-likes-december-20-due-catalog.json) · [追加投稿](../content/research/2026-12-20/bilibili-cumulative-likes-december-20-whale-original-mvs.json) · [映像の出典](../content/research/2026-12-20/jawward-window-king-credited-motif.json)
 
 「おとぼけな大きな魚と白竜娘」に「AI娘周刊」第3号のアーカイブ画像へのリンクを追加。BV ID、投稿者、タイトルが一致しました。Bilibili のサムネイルは引き続き確認中です。 [動画](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1ei4865ewc) · [照合記録](../content/research/2026-12-19/weekly-003-fat-fish-white-dragon-archive-preview.json)
 
@@ -703,6 +715,8 @@ Claude の短編やインタラクティブ動画、カバーを含む27件を�
 <a id="desktop-pets"></a>
 
 ### 🐾 ペット・インタラクティブ作品
+
+JMCAI Comfypet の項目に、公開元が ClawHub に掲載する連携スキルを追加。スキルは MIT-0 と表示されています。ペット画像の転載条件は引き続き確認中です。 [デスクトップペット](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#allen-jmc-comfypet) · [公開記録](../content/research/2026-12-20/jmcai-comfypet-publisher-skill-source.json)
 
 AI Work Pet を作者の固定版に更新し、大肥魚のレイヤー再制作を紹介する元投稿カバーに接続。独立したヘッドレス Chrome で大肥魚、白竜娘、花花娘、猫娘を開き、テクスチャ応答とキャンバスを確認。旧版の文書、プレビュー、MIT 文書にも案内。 [AI Work Pet](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#hhxk-browser-ai-work-pet) · [固定版と実演の確認](../content/research/2026-12-19/hhxk-ai-work-pet-four-character-runtime-and-demo.json)
 

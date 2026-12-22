@@ -1,0 +1,32 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV144CozwEns/",
+  "bvid": "BV144CozwEns",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV144CozwEns",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-20T05:48:47.601Z",
+  "sourceSha256": "8726bde449ce60ed6a6adb1ac446c64e60a29b1b0fbd0bf975e358ba289e84f2",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "metadata": {
+    "bvid": "BV144CozwEns",
+    "title": "平时只会摸鱼偷吃白饭的大肥鱼，在记忆清零前偷偷唱了这首歌……【鲸歌原创曲/MV】",
+    "owner": {
+      "mid": 412142712,
+      "name": "鲸歌不吃鱼"
+    },
+    "pubdate": 1796998890,
+    "duration": 177
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/70d1807aadbad2f51764779c2eff94366f446fbc.jpg",
+    "httpStatus": 200,
+    "sha256": "410a166e64e042d8f13ee2fa86044cf62ac4e25b14dd15d5784620fede506acf",
+    "bytes": 111675,
+    "width": 1280,
+    "height": 720,
+    "format": "jpeg",
+    "observedAt": "2026-12-20T05:48:48.290Z"
+  },
+  "scope": "Verified the official upload metadata, creator identity, cover bytes and cumulative likes."
+}

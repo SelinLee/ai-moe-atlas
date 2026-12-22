@@ -1,0 +1,38 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "contextUrl": "https://www.bilibili.com/zh-Hans",
+  "contextHttpStatus": 200,
+  "capturedAt": "2026-12-20T05:48:48.290Z",
+  "source": "bilibili-view-api",
+  "field": "data.stat.like",
+  "metric": "total-likes",
+  "scope": "selected-catalog-and-candidates",
+  "videos": [
+    {
+      "bvid": "BV1TYC7zdEZ5",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1TYC7zdEZ5",
+      "observedAt": "2026-12-20T05:48:37.066Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "如果梦里也有你，我就不醒了///鲸歌大肥鱼原创歌曲",
+      "publisher": "鲸歌不吃鱼",
+      "publisherId": 412142712,
+      "publicationDate": "2026-12-10",
+      "pubdate": 1796895000,
+      "likes": 361
+    },
+    {
+      "bvid": "BV144CozwEns",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV144CozwEns",
+      "observedAt": "2026-12-20T05:48:47.601Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "平时只会摸鱼偷吃白饭的大肥鱼，在记忆清零前偷偷唱了这首歌……【鲸歌原创曲/MV】",
+      "publisher": "鲸歌不吃鱼",
+      "publisherId": 412142712,
+      "publicationDate": "2026-12-11",
+      "pubdate": 1796998890,
+      "likes": 767
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "previous": {
+    "bvid": "BV1m64q69EnP",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1m64q69EnP",
+    "observedAt": "2026-12-19T11:27:40.058Z",
+    "httpStatus": 200,
+    "code": 62012,
+    "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+    "reason": "source-unavailable"
+  },
+  "current": {
+    "bvid": "BV1m64q69EnP",
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1m64q69EnP",
+    "method": "isolated-headless-google-chrome",
+    "observedAt": "2026-12-20T05:48:35.513Z",
+    "httpStatus": 200,
+    "code": 62012,
+    "responseSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+    "message": "62012"
+  },
+  "scope": "The Bilibili view endpoint still did not provide the MiMo cover video metadata. Retained the original song release link and kept its artwork separate."
+}

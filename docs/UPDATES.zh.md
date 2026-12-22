@@ -48,6 +48,8 @@ SelinLee 基于社区已有角色形象，用 AI 制作三视图、参考图、�
 
 ### 🎨 角色图鉴
 
+GPT-OSS 120B 娘的角色页补齐作者的三语设定卡、横竖壁纸、设定文档和使用说明入口。README 说明可直接下载使用，公开展示、转载及改绘的具体条件仍待核。 [GPT-OSS 120B 娘](https://selinlee.github.io/ai-moe-atlas/zh/characters/larcgpt-gpt-oss/) · [授权与原件核对](../content/research/2026-12-20/larcgpt-gpt-oss-source-entrances-and-usage-review.json)
+
 补记 Namazu 作者りんくす对角色设定提示词的说明。原文允许使用提示词，并欢迎在发表自己的创作时附上原文链接。图件展示和再分发条件待核。 [Namazu 角色页](https://selinlee.github.io/ai-moe-atlas/zh/characters/links-lt-namazu-leonis/) · [作者声明核验](../content/research/2026-12-19/namazu-prompt-use-and-artwork-scope.json)
 
 复核甶丶的 Mercury 与 HappyWan 科幻版中号立绘。Mercury 的棋盘格球标、HappyWan 的星芒仍在图中。家族页补记图中位置与固定版设定，原图继续从作者处打开。 [家族覆盖](https://selinlee.github.io/ai-moe-atlas/zh/models/) · [图件核验](../content/research/2026-12-19/happywan-and-mercury-sci-fi-mark-review.json)
@@ -204,6 +206,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 
 ### 💬 角色性格提示词
 
+鲸鱼娘编码版和教师版切换到作者固定修订，保留此前原文入口。许可文件明确把编码文档中作者原创的文字纳入 MIT，教师版全文转载条件仍待核。 [编码版](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=personas#persona-deepseek-linsport-coding) · [教师版](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=personas#persona-deepseek-linsport-teaching)
+
 冬冰系列的 GPT、Gemini、千问和豆包提示词卡加入 ZipZipPipe 的原设配图。冬冰在投稿简介里列出形象参考作者，图鉴核对对应角色的 Pixiv 图集页码、署名和原图哈希。四张图作角色参考，卡片仍可直达冬冰原片。 [七份角色提示词](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=personas&q=leto0309) · [原作与署名核验](../content/research/2026-12-17/leto-winter-ice-four-character-art-references.json)
 
 为 deslop 的小克、G 酱和小雪角色卡加入 ZipZipPipe 的角色出处配图。逐条核对卡片末尾的设定来源、Pixiv 图集页码和原件哈希。 [三份 deslop 角色卡](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=personas&q=deslop) · [配图与署名核验](../content/research/2026-12-17/deslop-character-design-references.json)
@@ -229,6 +233,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 <a id="songs"></a>
 
 ### 🎵 歌曲
+
+收录鲸歌原创曲《夜里归我》的原投稿与封面。复查《后会友期》的 MiMo 翻唱时，B 站仍未返回原封面，歌曲页保留许飞原发行及其封面。 [夜里归我](https://selinlee.github.io/ai-moe-atlas/zh/songs/#ye-li-gui-wo) · [后会友期](https://selinlee.github.io/ai-moe-atlas/zh/songs/#hou-hui-you-qi) · [翻唱封面复查](../content/research/2026-12-20/mimo-hou-hui-you-qi-cover-recheck.json)
 
 《Glass and Slow》可从鲸歌不吃鱼 11 月 30 日的公开投稿打开原曲和封面。保留 11 月 28 日暂不可见的早期投稿，两个版本各自记录点赞。12 月 19 日核对时，公开版累计 771 赞。《后会友期》补齐许飞原唱的综艺片尾曲发行页和封面，关联 MiMo 兔娘翻唱。翻唱视频的原封面仍待补。 [Glass and Slow](https://selinlee.github.io/ai-moe-atlas/zh/songs/#glass-and-slow) · [后会友期](https://selinlee.github.io/ai-moe-atlas/zh/songs/#hou-hui-you-qi) · [投稿与点赞](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-glass-and-slow.json) · [发行记录](../content/research/2026-12-19/hou-hui-you-qi-xu-fei-original-release.json)
 
@@ -347,6 +353,8 @@ Apple Music 曲目现在可从歌曲条目打开对应单曲或专辑的发行�
 <a id="stickers"></a>
 
 ### 🗨️ 表情包与反应图
+
+补齐 AnimaVN 的 Claude、Gemini、GPT 和千问四套表情的固定版索引及第一张原图入口，核对共 55 项表情编号。目录引向发布者原图与署名文件，上游改绘许可继续核对。 [AnimaVN 表情集](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#animavn-five-character-expressions) · [逐套核验](../content/research/2026-12-20/animavn-four-expression-indexes-and-artwork-scope.json)
 
 AnimaVN 鲸鱼娘「女仆 v2」收录 10 张 810 × 1440 透明表情立绘和 1 张 400 × 400 角色卡头像。上善无形原设，ZipZipPipe 设计女仆造型，AnimaVN 重绘表情。11 张图按 CC BY-NC-SA 4.0 发布。 [预览与素材包](https://selinlee.github.io/ai-moe-atlas/zh/characters/animavn-deepseek-maid-expressions/) · [五人表情集](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#animavn-five-character-expressions) · [署名与原件校验](../content/research/2026-12-19/animavn-deepseek-maid-expressions.json)
 
@@ -509,6 +517,10 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 <a id="animations"></a>
 
 ### 🎬 动画与视频二创
+
+12 月 22 日复查 146 条到期视频，137 条取得新的官方累计点赞，9 条沿用上次有效值。榜单现有 2,933 条，二创观察页已更新同批数据。核对投稿账号 ID 与原封面后，将《买米恶作剧》的投稿人显示名由 小龙娘开机了 更新为 紫陌拾鳞。 18 条未入榜候选亦已复查，仍待有效点赞。 [二创观察](https://selinlee.github.io/ai-moe-atlas/zh/analysis/) · [官方快照](../content/research/2026-12-22/bilibili-cumulative-likes-december-22-due-catalog.json) · [投稿人复核](../content/research/2026-12-22/bv1e9unzheld-publisher-name-recheck.json) · [候选复查](../content/research/2026-12-22/bilibili-cumulative-likes-december-22-tracked-candidates.json)
+
+12 月 20 日复查 261 条到期视频，260 条刷新官方累计点赞。《One Last Kiss》沿用上次有效数据并记录失败。新增两支鲸歌原创 MV 后共 2,933 条入榜。《窗中之王》补上投稿人致谢的青时晚《Trouble Maker》二创，原曲继续核查。 [完整榜单](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation) · [到期复查](../content/research/2026-12-20/bilibili-cumulative-likes-december-20-due-catalog.json) · [新增点赞快照](../content/research/2026-12-20/bilibili-cumulative-likes-december-20-whale-original-mvs.json) · [《窗中之王》出处](../content/research/2026-12-20/jawward-window-king-credited-motif.json)
 
 《傻傻的大肥鱼和傻傻的白龙娘》补入《AI 娘周刊》第 3 期的档案配图链接。已核对 BV 号、投稿人和标题，B 站原封面仍待补。 [视频条目](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1ei4865ewc) · [档案配图核验](../content/research/2026-12-19/weekly-003-fat-fish-white-dragon-archive-preview.json)
 
@@ -703,6 +715,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 <a id="desktop-pets"></a>
 
 ### 🐾 桌宠与交互项目
+
+JMCAI Comfypet 桌宠补上作者在 ClawHub 的配套技能入口。发布者将技能标为 MIT-0，桌宠图件的转载条件仍待核。 [桌宠条目](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#allen-jmc-comfypet) · [发布者核验](../content/research/2026-12-20/jmcai-comfypet-publisher-skill-source.json)
 
 AI Work Pet 更新到发布者固定版，条目接入大肥鱼分层重制演示的原投稿封面。独立无头 Chrome 打开了大肥鱼、白龙娘、花花娘和猫娘四个入口，并观察到角色贴图和渲染画布。旧版文档、预览和 MIT 许可保留出处。 [AI Work Pet](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#hhxk-browser-ai-work-pet) · [新版核验](../content/research/2026-12-19/hhxk-ai-work-pet-four-character-runtime-and-demo.json)
 

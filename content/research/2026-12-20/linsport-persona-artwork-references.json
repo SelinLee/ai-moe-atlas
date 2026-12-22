@@ -1,0 +1,175 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "reviewedAt": "2026-12-20",
+  "earlierReview": {
+    "path": "content/research/2026-12-16/zcode-and-whale-persona-artwork-references.json",
+    "sha256": "ed69f1037394187fc5e583328f02d07e5cf38f76c3e7c363677751bc9dfa69e9",
+    "kind": "browser-metadata-extract"
+  },
+  "references": [
+    {
+      "target": "persona-deepseek-linsport-coding",
+      "publication": "https://github.com/linsport/dsh-whale-persona/blob/313374c830c07f2607021b2efd35d0cba0527ece/%E4%BA%BA%E8%AE%BE%E5%8E%9F%E6%96%87.md",
+      "character": "shangshan-whale",
+      "relationRole": "original-character",
+      "resourceEvidence": {
+        "path": "content/research/2026-12-20/persona-deepseek-linsport-coding-revision.json",
+        "sha256": "5f440a8dd3e948fe15b9c5b769dc332fe583231a1fdc0e75e25c46367aaf5274",
+        "kind": "browser-metadata-extract"
+      },
+      "attributionDocument": {
+        "path": "LICENSE",
+        "url": "https://github.com/linsport/dsh-whale-persona/blob/313374c830c07f2607021b2efd35d0cba0527ece/LICENSE",
+        "rawUrl": "https://raw.githubusercontent.com/linsport/dsh-whale-persona/313374c830c07f2607021b2efd35d0cba0527ece/LICENSE",
+        "commit": "313374c830c07f2607021b2efd35d0cba0527ece",
+        "httpStatus": 200,
+        "sourceSha256": "900af425b7b22539550beb60f69ea3f58dc7aad6bd8d852d4a6da1c7928c47b3",
+        "gitBlobSha": "7447b4fa10962e82c8dcb7fde2a994a5d0010516",
+        "bytes": 2517,
+        "headings": [
+          "## 关于美术素材与人设文本（重要，请一并阅读）"
+        ],
+        "licenseLines": [
+          {
+            "line": 1,
+            "text": "MIT License"
+          },
+          {
+            "line": 7,
+            "text": "in the Software without restriction, including without limitation the rights"
+          },
+          {
+            "line": 9,
+            "text": "copies of the Software, and to permit persons to whom the Software is"
+          },
+          {
+            "line": 16,
+            "text": "IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,"
+          },
+          {
+            "line": 27,
+            "text": "本 MIT 许可**仅覆盖本项目自己撰写的部分**：即 `cordis.patch.yml` 的预设装配代码、"
+          },
+          {
+            "line": 29,
+            "text": "由本项目原创的文字表述。"
+          },
+          {
+            "line": 31,
+            "text": "以下内容**不在** MIT 覆盖范围内："
+          },
+          {
+            "line": 34,
+            "text": "   「上善无形」的原创角色，后续由 ZipZipPipe 等人二次设计。该形象的权利归原始"
+          },
+          {
+            "line": 36,
+            "text": "   相关形象的使用（尤其商业用途）请自行确认授权。"
+          },
+          {
+            "line": 39,
+            "text": "   声明由官方 standard 预设派生，官方代码以 MIT 许可发布，本项目在此依其条款"
+          },
+          {
+            "line": 46,
+            "text": "如果你是本项目所引用内容的权利人，认为此处使用不当，请开 issue 说明，我们会"
+          }
+        ],
+        "accessedAt": "2026-12-20T05:44:44.846Z",
+        "line": 33
+      },
+      "artwork": {
+        "url": "https://www.bilibili.com/opus/1231977657712771073",
+        "license": "CC-BY-NC-SA-4.0",
+        "preview": "collected/shangshan-whale/portrait/preview.webp",
+        "originalUrl": "https://i0.hdslb.com/bfs/new_dyn/3c682551e90b44b1a02c01ed337b22884456176.png",
+        "originalSha256": "527b8911e690686424415991ffeb2f9e979b5f2b87b4c56640599ec9928d9940",
+        "previewSha256": "7f9124384487df022648150f186859dd3a467c8188d4e99727bb543b088d49b6",
+        "httpStatus": 200,
+        "observedAt": "2026-12-16T06:18:14.311Z"
+      }
+    },
+    {
+      "target": "persona-deepseek-linsport-teaching",
+      "publication": "https://github.com/linsport/dsh-whale-persona/blob/313374c830c07f2607021b2efd35d0cba0527ece/%E4%BA%BA%E8%AE%BE%E5%8E%9F%E6%96%87-%E6%95%99%E5%B8%88%E7%89%88.md",
+      "character": "shangshan-whale",
+      "relationRole": "original-character",
+      "resourceEvidence": {
+        "path": "content/research/2026-12-20/persona-deepseek-linsport-teaching-revision.json",
+        "sha256": "b95401ee2497d701aa8fd00a5742ffbf2738cc47cfb89db01187ec99ddbc4513",
+        "kind": "browser-metadata-extract"
+      },
+      "attributionDocument": {
+        "path": "LICENSE",
+        "url": "https://github.com/linsport/dsh-whale-persona/blob/313374c830c07f2607021b2efd35d0cba0527ece/LICENSE",
+        "rawUrl": "https://raw.githubusercontent.com/linsport/dsh-whale-persona/313374c830c07f2607021b2efd35d0cba0527ece/LICENSE",
+        "commit": "313374c830c07f2607021b2efd35d0cba0527ece",
+        "httpStatus": 200,
+        "sourceSha256": "900af425b7b22539550beb60f69ea3f58dc7aad6bd8d852d4a6da1c7928c47b3",
+        "gitBlobSha": "7447b4fa10962e82c8dcb7fde2a994a5d0010516",
+        "bytes": 2517,
+        "headings": [
+          "## 关于美术素材与人设文本（重要，请一并阅读）"
+        ],
+        "licenseLines": [
+          {
+            "line": 1,
+            "text": "MIT License"
+          },
+          {
+            "line": 7,
+            "text": "in the Software without restriction, including without limitation the rights"
+          },
+          {
+            "line": 9,
+            "text": "copies of the Software, and to permit persons to whom the Software is"
+          },
+          {
+            "line": 16,
+            "text": "IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,"
+          },
+          {
+            "line": 27,
+            "text": "本 MIT 许可**仅覆盖本项目自己撰写的部分**：即 `cordis.patch.yml` 的预设装配代码、"
+          },
+          {
+            "line": 29,
+            "text": "由本项目原创的文字表述。"
+          },
+          {
+            "line": 31,
+            "text": "以下内容**不在** MIT 覆盖范围内："
+          },
+          {
+            "line": 34,
+            "text": "   「上善无形」的原创角色，后续由 ZipZipPipe 等人二次设计。该形象的权利归原始"
+          },
+          {
+            "line": 36,
+            "text": "   相关形象的使用（尤其商业用途）请自行确认授权。"
+          },
+          {
+            "line": 39,
+            "text": "   声明由官方 standard 预设派生，官方代码以 MIT 许可发布，本项目在此依其条款"
+          },
+          {
+            "line": 46,
+            "text": "如果你是本项目所引用内容的权利人，认为此处使用不当，请开 issue 说明，我们会"
+          }
+        ],
+        "accessedAt": "2026-12-20T05:44:44.846Z",
+        "line": 33
+      },
+      "artwork": {
+        "url": "https://www.bilibili.com/opus/1231977657712771073",
+        "license": "CC-BY-NC-SA-4.0",
+        "preview": "collected/shangshan-whale/portrait/preview.webp",
+        "originalUrl": "https://i0.hdslb.com/bfs/new_dyn/3c682551e90b44b1a02c01ed337b22884456176.png",
+        "originalSha256": "527b8911e690686424415991ffeb2f9e979b5f2b87b4c56640599ec9928d9940",
+        "previewSha256": "7f9124384487df022648150f186859dd3a467c8188d4e99727bb543b088d49b6",
+        "httpStatus": 200,
+        "observedAt": "2026-12-16T06:18:14.311Z"
+      }
+    }
+  ]
+}

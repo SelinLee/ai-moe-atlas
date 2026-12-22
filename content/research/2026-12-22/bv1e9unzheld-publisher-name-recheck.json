@@ -1,0 +1,45 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1E9UNzHELD/",
+  "bvid": "BV1E9UNzHELD",
+  "httpStatus": 200,
+  "code": 0,
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1E9UNzHELD",
+  "accessedAt": "2026-12-22T06:40:13.069Z",
+  "sourceSha256": "1cab0fe84028575c21285e7424a0cc67acd69773610ca93dba3d5d89c5645388",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "metadata": {
+    "bvid": "BV1E9UNzHELD",
+    "title": "大肥鱼想买米？看我怎么整她！",
+    "owner": {
+      "mid": 490267321,
+      "name": "紫陌拾鳞"
+    },
+    "pubdate": 1797326100,
+    "duration": 29
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/4573e4a7758fce5789b9d803f02a7968e5ce86a3.jpg",
+    "httpStatus": 200,
+    "sha256": "5467de188ac14827ad025ee224c58d5bf8415b289f8c1446b3b9803c3a0f4532",
+    "bytes": 224765,
+    "width": 1664,
+    "height": 936,
+    "format": "jpeg",
+    "observedAt": "2026-12-22T06:40:16.731Z"
+  },
+  "previous": {
+    "publisher": "小龙娘开机了",
+    "title": "大肥鱼想买米？看我怎么整她！",
+    "evidence": {
+      "path": "content/research/2026-12-15/bv1e9unzheld.json",
+      "kind": "browser-metadata-extract",
+      "sha256": "da0a6466aa094952a8a3f6c216a435b239c309d1c38ed47a2ed84534454e40c3"
+    },
+    "cover": {
+      "url": "https://i1.hdslb.com/bfs/archive/4573e4a7758fce5789b9d803f02a7968e5ce86a3.jpg",
+      "sha256": "5467de188ac14827ad025ee224c58d5bf8415b289f8c1446b3b9803c3a0f4532"
+    }
+  },
+  "scope": "The official response identifies the same upload, publication time and author account after its public display name changed. The uploader name, cover evidence and cumulative likes were checked again."
+}

@@ -1,0 +1,32 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1TYC7zdEZ5/",
+  "bvid": "BV1TYC7zdEZ5",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1TYC7zdEZ5",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-20T05:48:37.066Z",
+  "sourceSha256": "623a03a1f4f5b297467e08d8c3ff5584420172274714996ace6bf03b905d92ab",
+  "descriptionSha256": "7854cddd87c17f500908256b5f9681d2362ad3a4d17b8cb57a5245dfe80c77fa",
+  "metadata": {
+    "bvid": "BV1TYC7zdEZ5",
+    "title": "如果梦里也有你，我就不醒了///鲸歌大肥鱼原创歌曲",
+    "owner": {
+      "mid": 412142712,
+      "name": "鲸歌不吃鱼"
+    },
+    "pubdate": 1796895000,
+    "duration": 234
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/2a5d964a5f92926e43892555f67c047f33188adb.jpg",
+    "httpStatus": 200,
+    "sha256": "834ca7d3408e45a04574b6db95d5051de9cb7c3b3ee6c34edfb9e76634e6bb73",
+    "bytes": 75366,
+    "width": 1146,
+    "height": 644,
+    "format": "jpeg",
+    "observedAt": "2026-12-20T05:48:45.407Z"
+  },
+  "scope": "Verified the official upload metadata, creator identity, cover bytes and cumulative likes."
+}

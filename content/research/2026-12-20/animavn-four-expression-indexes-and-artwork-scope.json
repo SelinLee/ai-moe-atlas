@@ -1,0 +1,568 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "reviewedAt": "2026-12-20",
+  "usage": "external-link-only",
+  "sets": [
+    {
+      "id": "persona-animavn-claude",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-17/persona-animavn-claude.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "f9346ee093116fa84ef63a6cbd8f2caf7c843690fcadf278cb94e55b9697cc2b"
+      },
+      "upstream": {
+        "artist": "ZipZipPipe",
+        "publication": "https://www.pixiv.net/artworks/148186519",
+        "page": 3
+      },
+      "credits": {
+        "path": "AnimaBackend/app/seed_data/claude-chan/CREDITS.txt",
+        "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/claude-chan/CREDITS.txt",
+        "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/claude-chan/CREDITS.txt",
+        "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+        "httpStatus": 200,
+        "observedAt": "2026-12-20T05:44:42.187Z",
+        "sourceSha256": "11295a3491bbe16f0ae8d2c91ead5d592bace61fe8303bfc219a06cc3dc04951",
+        "gitBlobSha": "9ae960037eb30ccaefe1282b351241614944828e",
+        "bytes": 1443,
+        "headings": [],
+        "licenseLines": [
+          {
+            "line": 21,
+            "text": "这一目录里的图片不属于 AnimaVN 代码的 MIT 授权范围:可以自由使用、修改、再分发,"
+          }
+        ],
+        "noticeLines": [
+          {
+            "line": 21,
+            "text": "这一目录里的图片不属于 AnimaVN 代码的 MIT 授权范围:可以自由使用、修改、再分发,"
+          },
+          {
+            "line": 22,
+            "text": "但要署上面的名字、不能商用。"
+          }
+        ]
+      },
+      "manifest": {
+        "path": "AnimaBackend/app/seed_data/claude-chan/sprites.json",
+        "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/claude-chan/sprites.json",
+        "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/claude-chan/sprites.json",
+        "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+        "httpStatus": 200,
+        "observedAt": "2026-12-20T05:44:42.422Z",
+        "sourceSha256": "5398e687a261d7d2904514cb96b10dc9b36a2d5b5dc2bc3365c4191a2ef815d8",
+        "gitBlobSha": "adf646bb97f9cb7f4ceeba0dc825b38f0c97c9d4",
+        "bytes": 4919,
+        "headings": []
+      },
+      "entries": [
+        {
+          "label": "平静",
+          "file": "00.webp"
+        },
+        {
+          "label": "喜爱",
+          "file": "01.webp"
+        },
+        {
+          "label": "担心",
+          "file": "02.webp"
+        },
+        {
+          "label": "生气",
+          "file": "03.webp"
+        },
+        {
+          "label": "害羞",
+          "file": "04.webp"
+        },
+        {
+          "label": "慌张",
+          "file": "05.webp"
+        },
+        {
+          "label": "惊讶",
+          "file": "06.webp"
+        },
+        {
+          "label": "撒娇",
+          "file": "07.webp"
+        },
+        {
+          "label": "难过",
+          "file": "08.webp"
+        },
+        {
+          "label": "哭",
+          "file": "09.webp"
+        }
+      ],
+      "firstImage": {
+        "path": "AnimaBackend/app/seed_data/claude-chan/sprites/00.webp",
+        "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/claude-chan/sprites/00.webp",
+        "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/claude-chan/sprites/00.webp",
+        "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+        "label": "平静",
+        "observedAt": "2026-12-20T05:46:01.932Z",
+        "httpStatus": 200,
+        "sourceSha256": "24a1256dc55faef4bf81c801ebb0e062c76b0b6f8645fa320e65646b8154fe97",
+        "gitBlobSha": "62f6db58b12a5ff37ecdb827b677968ea2139dad",
+        "width": 1601,
+        "height": 2560,
+        "format": "webp",
+        "hasAlpha": true,
+        "bytes": 647168
+      },
+      "avatar": {
+        "path": "AnimaBackend/app/seed_data/claude-chan/avatar.webp",
+        "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/claude-chan/avatar.webp",
+        "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/claude-chan/avatar.webp",
+        "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+        "httpStatus": 200,
+        "observedAt": "2026-12-20T05:44:42.569Z",
+        "sourceSha256": "2f802bde88de0444ffd27f6f6557c4e70e1be41f4eeeb6f3e2c03393c65a0dbd",
+        "gitBlobSha": "9dcdf7ef0c74a72727a0898eccf93af785d071fc",
+        "bytes": 37466
+      }
+    },
+    {
+      "id": "persona-animavn-gemini",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-17/persona-animavn-gemini.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "3811387836fa91f342af55b21eb1b0e7a096156f9f177d905a5ff152b21e6748"
+      },
+      "upstream": {
+        "artist": "ZipZipPipe",
+        "publication": "https://www.pixiv.net/artworks/148186519",
+        "page": 5
+      },
+      "credits": {
+        "path": "AnimaBackend/app/seed_data/gemini-chan/CREDITS.txt",
+        "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gemini-chan/CREDITS.txt",
+        "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gemini-chan/CREDITS.txt",
+        "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+        "httpStatus": 200,
+        "observedAt": "2026-12-20T05:44:42.881Z",
+        "sourceSha256": "05863488a49b9f912e6448798e0654fb963095a27ef0c00385607c64e843aa35",
+        "gitBlobSha": "3ba00dc64777c0042d4ad909f12b601f8d9a2b45",
+        "bytes": 1539,
+        "headings": [],
+        "licenseLines": [
+          {
+            "line": 10,
+            "text": "这个声音模型来自 AI Hobbyist 的 GPT-SoVITS 模型合集(CC BY-NC),只能非商业使用。"
+          },
+          {
+            "line": 22,
+            "text": "这一目录里的图片不属于 AnimaVN 代码的 MIT 授权范围:可以自由使用、修改、再分发,"
+          }
+        ],
+        "noticeLines": [
+          {
+            "line": 22,
+            "text": "这一目录里的图片不属于 AnimaVN 代码的 MIT 授权范围:可以自由使用、修改、再分发,"
+          },
+          {
+            "line": 23,
+            "text": "但要署上面的名字、不能商用。"
+          }
+        ]
+      },
+      "manifest": {
+        "path": "AnimaBackend/app/seed_data/gemini-chan/sprites.json",
+        "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gemini-chan/sprites.json",
+        "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gemini-chan/sprites.json",
+        "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+        "httpStatus": 200,
+        "observedAt": "2026-12-20T05:44:42.975Z",
+        "sourceSha256": "8e76736c1a9b9b01845d0c5d23c39fbad1b2c245228f79d05091adbe63b77ea2",
+        "gitBlobSha": "4f969d8deb4ec265694f02ace586bf2104965630",
+        "bytes": 7678,
+        "headings": []
+      },
+      "entries": [
+        {
+          "label": "微笑",
+          "file": "00.webp"
+        },
+        {
+          "label": "开心",
+          "file": "01.webp"
+        },
+        {
+          "label": "温柔",
+          "file": "02.webp"
+        },
+        {
+          "label": "喜爱",
+          "file": "03.webp"
+        },
+        {
+          "label": "认真",
+          "file": "04.webp"
+        },
+        {
+          "label": "担心",
+          "file": "05.webp"
+        },
+        {
+          "label": "难过",
+          "file": "06.webp"
+        },
+        {
+          "label": "哭",
+          "file": "07.webp"
+        },
+        {
+          "label": "惊讶",
+          "file": "08.webp"
+        },
+        {
+          "label": "慌张",
+          "file": "09.webp"
+        },
+        {
+          "label": "害羞",
+          "file": "10.webp"
+        },
+        {
+          "label": "疑惑",
+          "file": "11.webp"
+        },
+        {
+          "label": "生气",
+          "file": "12.webp"
+        },
+        {
+          "label": "调皮",
+          "file": "13.webp"
+        },
+        {
+          "label": "撒娇",
+          "file": "14.webp"
+        }
+      ],
+      "firstImage": {
+        "path": "AnimaBackend/app/seed_data/gemini-chan/sprites/00.webp",
+        "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gemini-chan/sprites/00.webp",
+        "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gemini-chan/sprites/00.webp",
+        "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+        "label": "微笑",
+        "observedAt": "2026-12-20T05:46:01.616Z",
+        "httpStatus": 200,
+        "sourceSha256": "e83a3ea70f2939aeda41e8aa788ac728f9fea8eb2381fa91bae7ac704b024e53",
+        "gitBlobSha": "9dd53626bb4e8c7106185ed1d762608dfedbb2eb",
+        "width": 1522,
+        "height": 2560,
+        "format": "webp",
+        "hasAlpha": true,
+        "bytes": 424246
+      },
+      "avatar": {
+        "path": "AnimaBackend/app/seed_data/gemini-chan/avatar.webp",
+        "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gemini-chan/avatar.webp",
+        "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gemini-chan/avatar.webp",
+        "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+        "httpStatus": 200,
+        "observedAt": "2026-12-20T05:44:43.189Z",
+        "sourceSha256": "0e117eafcfec3d611f924b4ca7313d5540ae24fdd9558334b5ef6631474104ed",
+        "gitBlobSha": "c03ef79652e57829306aa30c6b2e0b7c4f8fd21c",
+        "bytes": 43890
+      }
+    },
+    {
+      "id": "persona-animavn-gpt",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-17/persona-animavn-gpt.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "b11202c6cbc44ef3d8ab75b3bb77b8ab29ccbf3d4c92a99545fbc4f8f26fb7b2"
+      },
+      "upstream": {
+        "artist": "ZipZipPipe",
+        "publication": "https://www.pixiv.net/artworks/148186519",
+        "page": 4
+      },
+      "credits": {
+        "path": "AnimaBackend/app/seed_data/gpt-chan/CREDITS.txt",
+        "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gpt-chan/CREDITS.txt",
+        "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gpt-chan/CREDITS.txt",
+        "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+        "httpStatus": 200,
+        "observedAt": "2026-12-20T05:44:43.466Z",
+        "sourceSha256": "2ca11705382ea85c72cf2a588b0b1c9ee6757326151abe6d62826f4aab6f2892",
+        "gitBlobSha": "3ae14355f9c1326f8e99017d60e2318bf942f33e",
+        "bytes": 1846,
+        "headings": [],
+        "licenseLines": [
+          {
+            "line": 22,
+            "text": "这一目录里的图片不属于 AnimaVN 代码的 MIT 授权范围:可以自由使用、修改、再分发,"
+          },
+          {
+            "line": 28,
+            "text": "背景「现代日常」是 AnimaVN 原创的图;音乐是 OtoLogic 的曲子(CC BY 4.0),详见 modern-daily、music-b 两个文件夹里的 CREDITS.txt。"
+          }
+        ],
+        "noticeLines": [
+          {
+            "line": 22,
+            "text": "这一目录里的图片不属于 AnimaVN 代码的 MIT 授权范围:可以自由使用、修改、再分发,"
+          },
+          {
+            "line": 23,
+            "text": "但要署上面的名字、不能商用。"
+          }
+        ]
+      },
+      "manifest": {
+        "path": "AnimaBackend/app/seed_data/gpt-chan/sprites.json",
+        "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gpt-chan/sprites.json",
+        "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gpt-chan/sprites.json",
+        "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+        "httpStatus": 200,
+        "observedAt": "2026-12-20T05:44:43.597Z",
+        "sourceSha256": "0cade2eda49fbabffd032457caffc5d83d3d8b420d8fcf0fa121e6573b7689a7",
+        "gitBlobSha": "ed7613128e869d947964e2e4cff8ca73e76e33f1",
+        "bytes": 7449,
+        "headings": []
+      },
+      "entries": [
+        {
+          "label": "微笑",
+          "file": "00.webp"
+        },
+        {
+          "label": "开心",
+          "file": "01.webp"
+        },
+        {
+          "label": "温柔",
+          "file": "02.webp"
+        },
+        {
+          "label": "喜爱",
+          "file": "03.webp"
+        },
+        {
+          "label": "认真",
+          "file": "04.webp"
+        },
+        {
+          "label": "担心",
+          "file": "05.webp"
+        },
+        {
+          "label": "难过",
+          "file": "06.webp"
+        },
+        {
+          "label": "哭",
+          "file": "07.webp"
+        },
+        {
+          "label": "惊讶",
+          "file": "08.webp"
+        },
+        {
+          "label": "慌张",
+          "file": "09.webp"
+        },
+        {
+          "label": "害羞",
+          "file": "10.webp"
+        },
+        {
+          "label": "疑惑",
+          "file": "11.webp"
+        },
+        {
+          "label": "生气",
+          "file": "12.webp"
+        },
+        {
+          "label": "调皮",
+          "file": "13.webp"
+        },
+        {
+          "label": "撒娇",
+          "file": "14.webp"
+        }
+      ],
+      "firstImage": {
+        "path": "AnimaBackend/app/seed_data/gpt-chan/sprites/00.webp",
+        "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gpt-chan/sprites/00.webp",
+        "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gpt-chan/sprites/00.webp",
+        "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+        "label": "微笑",
+        "observedAt": "2026-12-20T05:46:01.755Z",
+        "httpStatus": 200,
+        "sourceSha256": "db0fe45931eaecf5ff889f5704202abded35e97092afe6207a28f60c3b68bce4",
+        "gitBlobSha": "2d33a5ae299b305719e0f0c876646fcd00a0cd0f",
+        "width": 1566,
+        "height": 2560,
+        "format": "webp",
+        "hasAlpha": true,
+        "bytes": 434304
+      },
+      "avatar": {
+        "path": "AnimaBackend/app/seed_data/gpt-chan/avatar.webp",
+        "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gpt-chan/avatar.webp",
+        "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gpt-chan/avatar.webp",
+        "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+        "httpStatus": 200,
+        "observedAt": "2026-12-20T05:44:43.670Z",
+        "sourceSha256": "522ffc415ee79386dd421a3e750a426bcf539154887cb1879f303d0ef4e770f8",
+        "gitBlobSha": "3287fd1e350bfe719b651d4d0341f3a92dce0048",
+        "bytes": 38474
+      }
+    },
+    {
+      "id": "persona-animavn-qwen",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-17/persona-animavn-qwen.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "1227a85eed4d8e62f4c67a5289f3486f638cf6f372a075f58c17d640279ee4fc"
+      },
+      "upstream": {
+        "artist": "ZipZipPipe",
+        "publication": "https://www.pixiv.net/artworks/148186519",
+        "page": 13
+      },
+      "credits": {
+        "path": "AnimaBackend/app/seed_data/qwen-chan/CREDITS.txt",
+        "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/qwen-chan/CREDITS.txt",
+        "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/qwen-chan/CREDITS.txt",
+        "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+        "httpStatus": 200,
+        "observedAt": "2026-12-20T05:44:43.940Z",
+        "sourceSha256": "544b28fcf8af172b70e6e7130b9ac7245d43d4963a5fe7ac9d1f0e02b4a01829",
+        "gitBlobSha": "697a5a54e314a7aefe7b4013460cd8cd6ab1899b",
+        "bytes": 1889,
+        "headings": [],
+        "licenseLines": [
+          {
+            "line": 20,
+            "text": "这一目录里的图片不属于 AnimaVN 代码的 MIT 授权范围:可以自由使用、修改、再分发,"
+          },
+          {
+            "line": 32,
+            "text": "背景「现代日常」是 AnimaVN 原创的图;音乐是 OtoLogic 的曲子(CC BY 4.0),详见 modern-daily、music-c 两个文件夹里的 CREDITS.txt。"
+          }
+        ],
+        "noticeLines": [
+          {
+            "line": 20,
+            "text": "这一目录里的图片不属于 AnimaVN 代码的 MIT 授权范围:可以自由使用、修改、再分发,"
+          },
+          {
+            "line": 21,
+            "text": "但要署上面的名字、不能商用。"
+          }
+        ]
+      },
+      "manifest": {
+        "path": "AnimaBackend/app/seed_data/qwen-chan/sprites.json",
+        "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/qwen-chan/sprites.json",
+        "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/qwen-chan/sprites.json",
+        "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+        "httpStatus": 200,
+        "observedAt": "2026-12-20T05:44:44.045Z",
+        "sourceSha256": "8736e4881da2f572d1ee8e5f7a813dbae5334f52b677d69e1c93217babd3a6ea",
+        "gitBlobSha": "55ae44d8837f6215802cc22944a897d2bbf2d151",
+        "bytes": 7263,
+        "headings": []
+      },
+      "entries": [
+        {
+          "label": "微笑",
+          "file": "00.webp"
+        },
+        {
+          "label": "开心",
+          "file": "01.webp"
+        },
+        {
+          "label": "温柔",
+          "file": "02.webp"
+        },
+        {
+          "label": "喜爱",
+          "file": "03.webp"
+        },
+        {
+          "label": "认真",
+          "file": "04.webp"
+        },
+        {
+          "label": "担心",
+          "file": "05.webp"
+        },
+        {
+          "label": "难过",
+          "file": "06.webp"
+        },
+        {
+          "label": "惊讶",
+          "file": "07.webp"
+        },
+        {
+          "label": "慌张",
+          "file": "08.webp"
+        },
+        {
+          "label": "害羞",
+          "file": "09.webp"
+        },
+        {
+          "label": "害羞·捏裙",
+          "file": "10.webp"
+        },
+        {
+          "label": "疑惑",
+          "file": "11.webp"
+        },
+        {
+          "label": "生气",
+          "file": "12.webp"
+        },
+        {
+          "label": "调皮",
+          "file": "13.webp"
+        },
+        {
+          "label": "撒娇",
+          "file": "14.webp"
+        }
+      ],
+      "firstImage": {
+        "path": "AnimaBackend/app/seed_data/qwen-chan/sprites/00.webp",
+        "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/qwen-chan/sprites/00.webp",
+        "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/qwen-chan/sprites/00.webp",
+        "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+        "label": "微笑",
+        "observedAt": "2026-12-20T05:46:01.810Z",
+        "httpStatus": 200,
+        "sourceSha256": "f0dcae39479c254e6c2dbb4f54f78426cbeda195bc73645655622c7752df6f00",
+        "gitBlobSha": "1a7c638f2c8574b1e687223bf1c194916c876a15",
+        "width": 1362,
+        "height": 2560,
+        "format": "webp",
+        "hasAlpha": true,
+        "bytes": 501426
+      },
+      "avatar": {
+        "path": "AnimaBackend/app/seed_data/qwen-chan/avatar.webp",
+        "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/qwen-chan/avatar.webp",
+        "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/qwen-chan/avatar.webp",
+        "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+        "httpStatus": 200,
+        "observedAt": "2026-12-20T05:44:44.147Z",
+        "sourceSha256": "d5ca8f5ebd5a2a45cada8e2ca71fb63aa961da6409ffcf747ff0fb2bc7c97ec7",
+        "gitBlobSha": "c06129ef85fe9c97b376e0adeeab7009220b1ac2",
+        "bytes": 38772
+      }
+    }
+  ],
+  "scope": "Verified the four per-character notices, expression indexes and first WebP originals. AnimaVN offers its directory images with credit and noncommercial use. Upstream permissions for creative adaptations still need confirmation on these designs. Card text and audio have separate scope."
+}

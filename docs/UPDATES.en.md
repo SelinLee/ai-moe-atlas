@@ -48,6 +48,8 @@ SelinLee used AI to make turnarounds, character sheets, doodle avatars and emote
 
 ### 🎨 Character atlas
 
+The GPT-OSS 120B character page links the original cards in three languages, both wallpapers, the character notes and the creator’s usage instructions. The README offers the files for direct download and use. Public display, redistribution and adaptation terms remain pending. [GPT-OSS 120B](https://selinlee.github.io/ai-moe-atlas/en/characters/larcgpt-gpt-oss/) · [Source review](../content/research/2026-12-20/larcgpt-gpt-oss-source-entrances-and-usage-review.json)
+
 Documented りんくす’s permission to use the Namazu article’s character setup prompts. The author welcomes links back when users share their own creations. Standalone display and redistribution terms for the artwork remain unverified. [Namazu character page](https://selinlee.github.io/ai-moe-atlas/en/characters/links-lt-namazu-leonis/) · [Creator statement](../content/research/2026-12-19/namazu-prompt-use-and-artwork-scope.json)
 
 Reviewed 甶丶’s medium-size sci-fi portraits for Mercury and HappyWan. The Mercury checkerboard sphere and the HappyWan starburst are present. The family index records their placement and links the pinned artist publications. [Family coverage](https://selinlee.github.io/ai-moe-atlas/en/models/) · [Artwork review](../content/research/2026-12-19/happywan-and-mercury-sci-fi-mark-review.json)
@@ -204,6 +206,8 @@ New creator-published character entries (source links only) · [Gemma · larcgpt
 
 ### 💬 Character personality prompts
 
+The Whale Girl coding and teaching personas now link to the author’s newer pinned revision and retain earlier text links. The MIT notice explicitly covers project-authored wording in the coding document. Full redistribution terms for the teaching edition are pending. [Coding edition](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=personas#persona-deepseek-linsport-coding) · [Teaching edition](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=personas#persona-deepseek-linsport-teaching)
+
 The GPT, Gemini, Qwen and Doubao cards from 冬冰’s series now show reference portraits by ZipZipPipe, one of the designers credited in the video descriptions. The atlas checked the corresponding Pixiv pages, artwork terms and original file hashes. Each card links to 冬冰’s episode. [Seven persona prompts](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=personas&q=leto0309) · [Artwork and credit review](../content/research/2026-12-17/leto-winter-ice-four-character-art-references.json)
 
 The deslop cards for Xiao Ke, G-chan and Xiaoxue now show character reference art by ZipZipPipe. The records identify the relevant source notes and Pixiv gallery pages and retain the original file hashes. [Three deslop cards](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=personas&q=deslop) · [Artwork and credit review](../content/research/2026-12-17/deslop-character-design-references.json)
@@ -229,6 +233,8 @@ Compare how different authors write a character’s voice and reactions. Both ZC
 <a id="songs"></a>
 
 ### 🎵 Songs
+
+Added 鲸歌’s original upload and cover for Ye Li Gui Wo. The Bilibili API still did not supply a thumbnail for the MiMo cover of Hou Hui You Qi. The song page links Xu Fei’s original release and artwork. [Ye Li Gui Wo](https://selinlee.github.io/ai-moe-atlas/en/songs/#ye-li-gui-wo) · [Hou Hui You Qi](https://selinlee.github.io/ai-moe-atlas/en/songs/#hou-hui-you-qi) · [Cover recheck](../content/research/2026-12-20/mimo-hou-hui-you-qi-cover-recheck.json)
 
 Glass and Slow now links to the November 30 release by 鲸歌不吃鱼 and its cover. The unavailable November 28 upload retains its own like history. The public version had 771 likes on December 19. Hou Hui You Qi pairs Xu Fei’s original ending theme and release artwork with the MiMo cover performance. The video artwork for that performance is still pending. [Glass and Slow](https://selinlee.github.io/ai-moe-atlas/en/songs/#glass-and-slow) · [Hou Hui You Qi](https://selinlee.github.io/ai-moe-atlas/en/songs/#hou-hui-you-qi) · [Like snapshot](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-glass-and-slow.json) · [Release record](../content/research/2026-12-19/hou-hui-you-qi-xu-fei-original-release.json)
 
@@ -347,6 +353,8 @@ Eleven tracks join the directory, including Fat Fish’s You There?, Claude Girl
 <a id="stickers"></a>
 
 ### 🗨️ Stickers & reaction images
+
+Added pinned expression indexes and first-image links for AnimaVN’s Claude, Gemini, GPT and Qwen sets. Checked 55 indexed expressions in all. The catalog links the publisher’s images and credits while upstream adaptation permission is reviewed. [AnimaVN expressions](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#animavn-five-character-expressions) · [Set-by-set evidence](../content/research/2026-12-20/animavn-four-expression-indexes-and-artwork-scope.json)
 
 AnimaVN’s Maid v2 set includes ten transparent 810 × 1440 portraits and one 400 × 400 card avatar. 上善无形 created Whale Girl, ZipZipPipe designed her maid outfit and AnimaVN redrew the expressions. The eleven images use CC BY-NC-SA 4.0. [Previews and pack](https://selinlee.github.io/ai-moe-atlas/en/characters/animavn-deepseek-maid-expressions/) · [Five-character set](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#animavn-five-character-expressions) · [Credits and hashes](../content/research/2026-12-19/animavn-deepseek-maid-expressions.json)
 
@@ -509,6 +517,10 @@ Six Gemini side stories by 萤火之森QWQ have been verified, including the cre
 <a id="animations"></a>
 
 ### 🎬 Animation & fan videos
+
+On December 22, 137 of the 146 scheduled videos returned new official cumulative like counts. Nine kept the last verified values. The ranking and analysis now use 2,933 ranked videos. The uploader of The Rice Prank now appears as 紫陌拾鳞, previously 小龙娘开机了, verified against the same account ID and upload cover. All 18 unranked candidates were also rechecked and still await verified like counts. [Fan work analysis](https://selinlee.github.io/ai-moe-atlas/en/analysis/) · [Official snapshot](../content/research/2026-12-22/bilibili-cumulative-likes-december-22-due-catalog.json) · [Uploader review](../content/research/2026-12-22/bv1e9unzheld-publisher-name-recheck.json) · [Candidate recheck](../content/research/2026-12-22/bilibili-cumulative-likes-december-22-tracked-candidates.json)
+
+Rechecked 261 due videos on December 20. Official cumulative likes were refreshed for 260. The inaccessible One Last Kiss upload retained its last verified count. Two original MVs by 鲸歌 brought the ranking to 2,933 videos. The King in the Window now links 青时晚’s Trouble Maker animation, which the uploader credits as a visual reference. Its source song is still unidentified. [Full ranking](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation) · [Scheduled snapshot](../content/research/2026-12-20/bilibili-cumulative-likes-december-20-due-catalog.json) · [Added uploads](../content/research/2026-12-20/bilibili-cumulative-likes-december-20-whale-original-mvs.json) · [Credited work](../content/research/2026-12-20/jawward-window-king-credited-motif.json)
 
 Silly Fat Fish and the Silly White Dragon Girl links to the archive image in issue 3 of AI娘周刊. The BV ID, uploader and title match the video. The Bilibili cover remains pending. [Video](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1ei4865ewc) · [Image record](../content/research/2026-12-19/weekly-003-fat-fish-white-dragon-archive-preview.json)
 
@@ -703,6 +715,8 @@ Two serials expanded · [冬冰 · AI Relay Station Apartment (23 episodes)](htt
 <a id="desktop-pets"></a>
 
 ### 🐾 Pets & interactive projects
+
+The JMCAI Comfypet entry links the publisher’s companion skill on ClawHub. The publisher lists the skill as MIT-0. Desktop pet artwork reuse terms are still pending. [Desktop pet](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#allen-jmc-comfypet) · [Publisher record](../content/research/2026-12-20/jmcai-comfypet-publisher-skill-source.json)
 
 Updated AI Work Pet to the creator’s pinned release and linked the cover of the rebuilt BigFish demo. Isolated headless Chrome opened the DeepSeek, GPT, Claude and Gemini appearances and observed their textures and canvas. The earlier documents, preview and MIT notices are still accessible from the entry. [AI Work Pet](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#hhxk-browser-ai-work-pet) · [Publisher and runtime evidence](../content/research/2026-12-19/hhxk-ai-work-pet-four-character-runtime-and-demo.json)
 

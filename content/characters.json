@@ -6030,7 +6030,7 @@
     "downloadable": false,
     "bg": "#e5f3ed",
     "color": "#346d63",
-    "verifiedAt": "2026-12-15",
+    "verifiedAt": "2026-12-20",
     "origin": "web-collected",
     "preview": null,
     "assets": [],
@@ -6038,7 +6038,61 @@
       "zh": "已逐一核对固定版本的六张作者原图。原始入口是 17 号主立绘，三语设定卡与横竖壁纸见资源目录。美术转载及分发许可待核。",
       "en": "Six creator originals were checked at the pinned commit. The source opens the No. 17 main portrait. The resource directory links the three language cards and wallpapers. Artwork reuse terms remain pending.",
       "ja": "固定版の作者原画6点を個別に確認。原出典は17番のメイン立ち絵で、3言語の設定カードと壁紙は資料一覧から参照できます。転載・再配布条件は確認待ちです。"
-    }
+    },
+    "observations": [
+      {
+        "title": "larcgpt · README · 如何使用",
+        "publisher": "larcgpt",
+        "url": "https://github.com/larcgpt/ai-model-musume/blob/8899faddadb58f639722eb1db2e1e6458893246b/README.md#%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8",
+        "reviewedAt": "2026-12-20"
+      },
+      {
+        "title": "larcgpt · settings.md",
+        "publisher": "larcgpt",
+        "url": "https://github.com/larcgpt/ai-model-musume/blob/8899faddadb58f639722eb1db2e1e6458893246b/settings.md",
+        "reviewedAt": "2026-12-20"
+      },
+      {
+        "title": "GPT-OSS 120B · English character card",
+        "publisher": "larcgpt",
+        "url": "https://github.com/larcgpt/ai-model-musume/blob/8899faddadb58f639722eb1db2e1e6458893246b/ChatGPT_GPT-OSS/ChatGPT_GPT-OSS_English_%E8%A7%92%E8%89%B2%E8%A8%AD%E5%AE%9A.png",
+        "reviewedAt": "2026-12-20",
+        "evidenceKind": "browser-metadata-extract",
+        "evidenceSha256": "8026221ce7b39f6e07d616365408d354d3e523c5426f6b8066e3cc4ef799b4e7"
+      },
+      {
+        "title": "GPT-OSS 120B · Desktop wallpaper",
+        "publisher": "larcgpt",
+        "url": "https://github.com/larcgpt/ai-model-musume/blob/8899faddadb58f639722eb1db2e1e6458893246b/ChatGPT_GPT-OSS/ChatGPT_GPT-OSS_Wallpaper_1.png",
+        "reviewedAt": "2026-12-20",
+        "evidenceKind": "browser-metadata-extract",
+        "evidenceSha256": "8026221ce7b39f6e07d616365408d354d3e523c5426f6b8066e3cc4ef799b4e7"
+      },
+      {
+        "title": "GPT-OSS 120B · 日本語のキャラクター設定",
+        "publisher": "larcgpt",
+        "url": "https://github.com/larcgpt/ai-model-musume/blob/8899faddadb58f639722eb1db2e1e6458893246b/ChatGPT_GPT-OSS/ChatGPT_GPT-OSS_%E6%97%A5%E6%96%87_%E8%A7%92%E8%89%B2%E8%A8%AD%E5%AE%9A.png",
+        "reviewedAt": "2026-12-20",
+        "evidenceKind": "browser-metadata-extract",
+        "evidenceSha256": "8026221ce7b39f6e07d616365408d354d3e523c5426f6b8066e3cc4ef799b4e7"
+      },
+      {
+        "title": "GPT-OSS 120B · 繁體中文角色設定",
+        "publisher": "larcgpt",
+        "url": "https://github.com/larcgpt/ai-model-musume/blob/8899faddadb58f639722eb1db2e1e6458893246b/ChatGPT_GPT-OSS/ChatGPT_GPT-OSS_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87_%E8%A7%92%E8%89%B2%E8%A8%AD%E5%AE%9A.png",
+        "reviewedAt": "2026-12-20",
+        "evidenceKind": "browser-metadata-extract",
+        "evidenceSha256": "8026221ce7b39f6e07d616365408d354d3e523c5426f6b8066e3cc4ef799b4e7"
+      },
+      {
+        "title": "GPT-OSS 120B · Mobile wallpaper",
+        "publisher": "larcgpt",
+        "url": "https://github.com/larcgpt/ai-model-musume/blob/8899faddadb58f639722eb1db2e1e6458893246b/ChatGPT_GPT-OSS/Mobile_Wallpaper_1.png",
+        "reviewedAt": "2026-12-20",
+        "evidenceKind": "browser-metadata-extract",
+        "evidenceSha256": "8026221ce7b39f6e07d616365408d354d3e523c5426f6b8066e3cc4ef799b4e7"
+      }
+    ]
   },
   {
     "id": "green-thursday-dalle3-twin-muses",
