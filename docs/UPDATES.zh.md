@@ -962,6 +962,10 @@ Hermes 桌宠插件、macOS 精灵帧版等新增项目附固定版说明。
 
 ### 📚 作者作品与出处
 
+补齐 Nano Banana 原设条目的奇幻版三视图封面，并复核固定版原图和作者许可。Muse 原设新增 Ember、Wonder Full 双线立绘和四档新版对照图，旧版入口保留。 [Nano Banana 三视图](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-nano-banana-original) · [Muse 新版设定](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-muse-ember-wonder-december-revision)
+
+MiMo 兔娘新增两张圣诞立绘，Muse 娘新增《圣夜礼单大审官》。分图记录出处、哈希、作者许可和图中标识，均从作者原图打开。 [Muse 圣夜礼单](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-muse-christmas-wish-list) · [MiMo 拆封礼盒](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-mimo-christmas-surprise-gift) · [MiMo 暖炉热可可](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-mimo-christmas-hot-cocoa)
+
 补齐甶丶发布的 Kimi K3.2 Flash／Pro、GPT 白龙娘四档、千问娘四档和 Google 猫娘 16 人新版对照。Kimi、千问、Gemini 连回旧版，角色页同步更新原图入口。保留 ZipZipPipe 原设与甶丶衍生绘制署名、逐件哈希和作者使用说明。 [Kimi](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-kimi-k32-flash-pro-comparison) · [GPT](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-gpt-four-forms-comparison) · [千问](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-qwen-four-forms-december-21) · [Gemini](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-gemini-google-sixteen-character-lineup)
 
 FLUX 娘新增为候选，已核对甶丶发布的 13 张原图和角色设定，包括奇幻版、科幻版各一张三视图。作者设定含 BFL 标识，先提供固定版原图入口。 [FLUX 娘角色页](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-flux/)

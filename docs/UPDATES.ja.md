@@ -962,6 +962,10 @@ Hermes ペットと macOS スプライト版などを固定版の資料ととも
 
 ### 📚 作者の作品と出典
 
+Nano Banana の出典に幻想版の三面図を追加し、作者の固定版原画と利用条件を再確認しました。Muse の Ember・Wonder Full の新しい立ち絵と4形態比較図にリンクし、旧版への案内も残しています。 [Nano Banana の三面図](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-nano-banana-original) · [Muse 新版設定画](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-muse-ember-wonder-december-revision)
+
+MiMo うさぎ娘のクリスマス立ち絵2点と、Muse 娘の「聖夜の願いごとリスト審査官」を追加しました。各画像のハッシュ、作者の利用条件、マークの位置を記録し、原画に案内しています。 [Muse の願いごとリスト](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-muse-christmas-wish-list) · [MiMo のプレゼント箱](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-mimo-christmas-surprise-gift) · [MiMo のホットココア](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-mimo-christmas-hot-cocoa)
+
 甶丶の Kimi Flash／Pro、GPT 4形態、千問4形態、Google 猫娘16人の新版比較図を追加しました。Kimi・千問・Gemini の旧版にもリンクしています。各キャラクターページから新版の原画を確認でき、ZipZipPipe と甶丶のクレジット、ファイルのハッシュ、作者の利用条件を記録しています。 [Kimi](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-kimi-k32-flash-pro-comparison) · [GPT](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-gpt-four-forms-comparison) · [千問](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-qwen-four-forms-december-21) · [Gemini](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-gemini-google-sixteen-character-lineup)
 
 FLUX 娘を候補に追加し、甶丶の原画13点とキャラクター設定を確認しました。幻想版とSF版の三面図は各1点です。設定に BFL のブランド表示が記載されており、作者の固定版原画に案内しています。 [FLUX 娘のキャラクターページ](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-flux/)

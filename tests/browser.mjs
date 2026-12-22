@@ -228,12 +228,18 @@ try {
   assert.equal(await page.locator('#featured .directory-card').count(),4);
   assert.equal(await page.locator('#identities .directory-card[data-picture]').count(),6);
   assert.equal(await page.locator('#chibi .directory-card[data-picture]').count(),7);
-  await page.locator('#chibi .directory-action[href$="/chibi/#gemini"]').click();
+  await Promise.all([
+   page.waitForURL(`${origin}/${lang}/chibi/#gemini`,{waitUntil:'domcontentloaded'}),
+   page.locator('#chibi .directory-action[href$="/chibi/#gemini"]').click(),
+  ]);
   assert.ok(page.url().endsWith(`/${lang}/chibi/#gemini`));
   assert.equal(await page.locator('[data-chibi-record]').count(),7);
   assert.ok((await page.locator('#gemini > a').getAttribute('href')).endsWith('turnaround-v2.png'));
   await page.goto(`${origin}/${lang}/`);
-  await page.locator('#identities .directory-action[href$="/references/#openai"]').click();
+  await Promise.all([
+   page.waitForURL(`${origin}/${lang}/references/#openai`,{waitUntil:'domcontentloaded'}),
+   page.locator('#identities .directory-action[href$="/references/#openai"]').click(),
+  ]);
   assert.ok(page.url().endsWith(`/${lang}/references/#openai`));
   assert.equal(await page.locator('[data-reference-record]').count(),6);
   await page.goto(`${origin}/${lang}/`);

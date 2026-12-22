@@ -1,0 +1,52 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "scope": "Rechecked the author’s fixed character settings and the original fantasy turnaround. Both matched their retained SHA-256 and Git blob. The artwork is named in the settings under the creator’s CC BY-NC-SA 4.0 declaration.",
+  "sources": [
+    {
+      "id": "fuh-nano-banana-original",
+      "publisher": "甶丶",
+      "publication": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/%E8%AE%BE%E5%AE%9A.md",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-14/fuh-nano-banana-original-file-review.json",
+        "sha256": "a1ba40c1b5a7d6a1446055bb9e5102c042ad088b4e7a609be407ee9c94ec99c4",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "path": "角色/nanobanana/设定.md",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/%E8%AE%BE%E5%AE%9A.md",
+        "rawUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/%E8%AE%BE%E5%AE%9A.md",
+        "commit": "60091ab3050776d353af56223a97dc3b65451d73",
+        "gitBlobSha": "d374b5719d0b9416cefe4edddfbe8d0f9136e099",
+        "sourceSha256": "ccc99dfb26f438d6c52ed5676add96fcd72a0ed642878a2381a576b642534074",
+        "bytes": 5051,
+        "httpStatus": 200,
+        "accessedAt": "2026-12-22T07:24:23.965Z",
+        "transport": "headless-chrome-raw"
+      },
+      "image": {
+        "path": "角色/nanobanana/02_三视图/nanobanana 三视图 奇幻.png",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/02_%E4%B8%89%E8%A7%86%E5%9B%BE/nanobanana%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E5%A5%87%E5%B9%BB.png",
+        "rawUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/60091ab3050776d353af56223a97dc3b65451d73/%E8%A7%92%E8%89%B2/nanobanana/02_%E4%B8%89%E8%A7%86%E5%9B%BE/nanobanana%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E5%A5%87%E5%B9%BB.png",
+        "commit": "60091ab3050776d353af56223a97dc3b65451d73",
+        "gitBlobSha": "0115b6a1dc4e86608bf9a0b87ee31dd3dd9b61d0",
+        "sourceSha256": "5a3077b96e37b9d71d0facfe3a4bb5039bafbdc66fd021065d4c3fcf491e7e75",
+        "bytes": 3314214,
+        "httpStatus": 200,
+        "accessedAt": "2026-12-22T07:24:33.321Z",
+        "transport": "github-git-blob",
+        "width": 3000,
+        "height": 1950,
+        "format": "png"
+      },
+      "licenseEvidence": {
+        "line": 3,
+        "text": "> 角色设计与立绘：**@甶丶**　许可：**CC BY-NC-SA 4.0**（署名 — 非商业性使用 — 相同方式共享）"
+      },
+      "artworkRoster": {
+        "line": 49,
+        "text": "- `02_三视图/nanobanana 三视图 奇幻.png`"
+      }
+    }
+  ]
+}
