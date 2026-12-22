@@ -962,6 +962,10 @@ Hermes 桌宠插件、macOS 精灵帧版等新增项目附固定版说明。
 
 ### 📚 作者作品与出处
 
+补齐甶丶发布的 Kimi K3.2 Flash／Pro、GPT 白龙娘四档、千问娘四档和 Google 猫娘 16 人新版对照。Kimi、千问、Gemini 连回旧版，角色页同步更新原图入口。保留 ZipZipPipe 原设与甶丶衍生绘制署名、逐件哈希和作者使用说明。 [Kimi](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-kimi-k32-flash-pro-comparison) · [GPT](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-gpt-four-forms-comparison) · [千问](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-qwen-four-forms-december-21) · [Gemini](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-gemini-google-sixteen-character-lineup)
+
+FLUX 娘新增为候选，已核对甶丶发布的 13 张原图和角色设定，包括奇幻版、科幻版各一张三视图。作者设定含 BFL 标识，先提供固定版原图入口。 [FLUX 娘角色页](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-flux/)
+
 补入カワムラ的ヨシコ与みゅーじ时装秀。作者对照多幅插画中的发型、花饰和领带，文章注明为 PixAI 合作。目录和みゅーじ角色页均可打开原文及封面出处。 [作者文章](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#kawamura-yoshiko-muse-reunion)
 
 白龙娘横版设定图及角色页接入制作清单所列的两份固定版参考：2048 × 1152 成年三视图与 3840 × 2160 壁纸。逐件记录 Git 文件标识和 SHA-256。图件来源标为 lmy414 档案副本，角色原设出处另见 ZipZipPipe 发布页。 [白龙娘设定图](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#ai-chan-white-dragon-reconstructed-sheets) · [两份参考核验](../content/research/2026-12-19/white-dragon-production-reference-inputs.json)

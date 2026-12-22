@@ -6,7 +6,9 @@
 
 Collect one existing, traceable image that can be displayed for each AI before expanding asset variants. A site default is not an official, exclusive or universally accepted design.
 
-**December 19, 2026 · 33 of 60 AI families have a representative ready for display and download. The other 27 have candidates.** [Current coverage](https://selinlee.github.io/ai-moe-atlas/en/models/)
+**December 22, 2026 · 33 of 61 AI families have a representative ready for display and download. The other 28 have candidates.** [Current coverage](https://selinlee.github.io/ai-moe-atlas/en/models/)
+
+- Added the FLUX Girl candidate and verified 甶丶’s 13 original files and design notes, including one turnaround for each setting. The notes identify BFL branding. The atlas links to the creator’s pinned originals. [FLUX Girl character page](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-flux/)
 
 - Reviewed the author’s updated terms for Kling, MAI, Nemotron, MiniCPM, Mercury, Nanbeige, HappyWan and Amazon Ergo. The creator’s CC BY-NC-SA 4.0 applies within their rights. Third-party brand marks still need an individual review, and all eight families link to the original files. [Updated terms](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-artwork-terms-december-19)
 

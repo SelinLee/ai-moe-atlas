@@ -962,6 +962,10 @@ Hermes ペットと macOS スプライト版などを固定版の資料ととも
 
 ### 📚 作者の作品と出典
 
+甶丶の Kimi Flash／Pro、GPT 4形態、千問4形態、Google 猫娘16人の新版比較図を追加しました。Kimi・千問・Gemini の旧版にもリンクしています。各キャラクターページから新版の原画を確認でき、ZipZipPipe と甶丶のクレジット、ファイルのハッシュ、作者の利用条件を記録しています。 [Kimi](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-kimi-k32-flash-pro-comparison) · [GPT](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-gpt-four-forms-comparison) · [千問](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-qwen-four-forms-december-21) · [Gemini](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-gemini-google-sixteen-character-lineup)
+
+FLUX 娘を候補に追加し、甶丶の原画13点とキャラクター設定を確認しました。幻想版とSF版の三面図は各1点です。設定に BFL のブランド表示が記載されており、作者の固定版原画に案内しています。 [FLUX 娘のキャラクターページ](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-flux/)
+
 カワムラによるヨシコとみゅーじのファッションショー記事を収録。髪型、花飾り、ネクタイをイラスト間で比較し、PixAI とのタイアップを明記。資料一覧とみゅーじのキャラページから作者の記事に案内。 [作者の記事](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#kawamura-yoshiko-muse-reunion)
 
 白竜娘の横長設定画とキャラクターページに、制作リストに記載された2048 × 1152の成体三面図と3840 × 2160の壁紙を追加。Git のファイル識別子と SHA-256 が lmy414 の固定版と一致。キャラクター原案は ZipZipPipe の公開ページに別途案内。 [白竜娘の設定画](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#ai-chan-white-dragon-reconstructed-sheets) · [参照画像2点の確認](../content/research/2026-12-19/white-dragon-production-reference-inputs.json)

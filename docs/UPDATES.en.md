@@ -962,6 +962,10 @@ The LFS hashes for all 106 Whale Girl animations in the pinned seven-character p
 
 ### 📚 Creator works & sources
 
+Added pinned artwork for 甶丶’s updated Kimi Flash and Pro, four GPT forms, four Qwen forms and the 16-character Google lineup. Kimi, Qwen and Gemini retain links to earlier plates. The character pages link to the new originals, with credits for ZipZipPipe and 甶丶, file hashes and the creator’s terms. [Kimi](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-kimi-k32-flash-pro-comparison) · [GPT](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-gpt-four-forms-comparison) · [Qwen](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-qwen-four-forms-december-21) · [Gemini](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-gemini-google-sixteen-character-lineup)
+
+Added the FLUX Girl candidate and verified 甶丶’s 13 original files and design notes, including one turnaround for each setting. The notes identify BFL branding. The atlas links to the creator’s pinned originals. [FLUX Girl character page](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-flux/)
+
 Added Kawamura’s Yoshiko and Myūji fashion show article. It compares the character’s hair, flower and tie across illustrations and discloses a PixAI collaboration. The source catalog and Myūji character page link the author article and cover provenance. [Creator article](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#kawamura-yoshiko-muse-reunion)
 
 Linked the two pinned inputs named by the White Dragon Girl landscape board on both the sheet and character pages. They include a 2048 × 1152 adult turnaround and a 3840 × 2160 wallpaper. The recorded Git blobs and SHA-256 checksums identify the lmy414 archive copies. ZipZipPipe’s original character publication is credited separately. [White Dragon Girl sheets](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#ai-chan-white-dragon-reconstructed-sheets) · [Two input files](../content/research/2026-12-19/white-dragon-production-reference-inputs.json)

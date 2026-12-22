@@ -6,7 +6,9 @@
 
 各 AI について、出典が明確で表示できる既存画像をまず一枚集めてから、素材を増やします。サイトの標準表示は公式・唯一・広く認定されたデザインという意味ではありません。
 
-**2026年12月19日 · AI 60組のうち33組に表示・ダウンロード可能な代表画像があり、残り27組に候補があります。** [現在の一覧](https://selinlee.github.io/ai-moe-atlas/ja/models/)
+**2026年12月22日 · AI 61組のうち33組に表示・ダウンロード可能な代表画像があり、残り28組に候補があります。** [現在の一覧](https://selinlee.github.io/ai-moe-atlas/ja/models/)
+
+- FLUX 娘を候補に追加し、甶丶の原画13点とキャラクター設定を確認しました。幻想版とSF版の三面図は各1点です。設定に BFL のブランド表示が記載されており、作者の固定版原画に案内しています。 [FLUX 娘のキャラクターページ](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-flux/)
 
 - Kling、MAI、Nemotron、MiniCPM、Mercury、Nanbeige、HappyWan、Amazon Ergo について、作者が更新した利用条件を確認しました。作者が許諾できる範囲では CC BY-NC-SA 4.0 が適用されます。ブランド標識は個別確認が必要で、8組とも作者の原ファイルへリンクします。 [更新された利用条件](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-artwork-terms-december-19)
 
