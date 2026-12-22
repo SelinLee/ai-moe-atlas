@@ -234,6 +234,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 
 ### 🎵 歌曲
 
+补齐《人是猫》专题的两处出处。B 站官方接口确认张卡斯原曲于 6 月 19 日发布，也恢复返回蒙德砍壬 8 月 5 日的 62 秒 DeepSeek 投稿。该投稿获 65,099 个累计点赞，原封面和时间线入口已补齐。猫柚无无在 GLM 版简介中列这条早期投稿为参考，所用录音仍待核实。 [《人是猫》](https://selinlee.github.io/ai-moe-atlas/zh/features/humans-are-cats/#branches) · [BV1KmMy6tEJd](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1kmmy6tejd) · [65,099](../content/research/2026-12-22/bilibili-cumulative-likes-december-22-mengde-early-humans-are-cats.json)
+
 收录鲸歌原创曲《夜里归我》的原投稿与封面。复查《后会友期》的 MiMo 翻唱时，B 站仍未返回原封面，歌曲页保留许飞原发行及其封面。 [夜里归我](https://selinlee.github.io/ai-moe-atlas/zh/songs/#ye-li-gui-wo) · [后会友期](https://selinlee.github.io/ai-moe-atlas/zh/songs/#hou-hui-you-qi) · [翻唱封面复查](../content/research/2026-12-20/mimo-hou-hui-you-qi-cover-recheck.json)
 
 《Glass and Slow》可从鲸歌不吃鱼 11 月 30 日的公开投稿打开原曲和封面。保留 11 月 28 日暂不可见的早期投稿，两个版本各自记录点赞。12 月 19 日核对时，公开版累计 771 赞。《后会友期》补齐许飞原唱的综艺片尾曲发行页和封面，关联 MiMo 兔娘翻唱。翻唱视频的原封面仍待补。 [Glass and Slow](https://selinlee.github.io/ai-moe-atlas/zh/songs/#glass-and-slow) · [后会友期](https://selinlee.github.io/ai-moe-atlas/zh/songs/#hou-hui-you-qi) · [投稿与点赞](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-glass-and-slow.json) · [发行记录](../content/research/2026-12-19/hou-hui-you-qi-xu-fei-original-release.json)

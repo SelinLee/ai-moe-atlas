@@ -1,0 +1,107 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "source": {
+    "method": "isolated-headless-google-chrome",
+    "contextUrl": "https://www.bilibili.com/zh-Hans",
+    "contextHttpStatus": 200,
+    "bvid": "BV1KmMy6tEJd",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1KmMy6tEJd",
+    "httpStatus": 200,
+    "observedAt": "2026-12-22T06:48:00.191Z",
+    "code": 0,
+    "sourceSha256": "0e45b73c398fcbc2ce70f8e2a07422ca3a400e6f2bd5b0722ce21d26549f1ebb",
+    "metadata": {
+      "title": "[deepseek] 人是猫？！",
+      "publisher": "蒙德砍壬",
+      "publisherId": 1931150416,
+      "pubdate": 1785925824,
+      "duration": 62,
+      "likes": 65099,
+      "description": "原作BV1Bfjq6LEDi"
+    },
+    "cover": {
+      "url": "https://i0.hdslb.com/bfs/archive/5fada4962dbe10c2aebf7204e8e92f5d70f7ef31.jpg",
+      "httpStatus": 200,
+      "observedAt": "2026-12-22T06:48:05.934Z",
+      "width": 1920,
+      "height": 1080,
+      "format": "jpeg",
+      "bytes": 125205,
+      "sha256": "23c2fd94f53f7475b4ca565bf4942ae37458798d876cab46fed43ed83b60e5a7"
+    }
+  },
+  "observations": [
+    {
+      "bvid": "BV1Bfjq6LEDi",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Bfjq6LEDi",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-22T06:47:04.145Z",
+      "code": 0,
+      "sourceSha256": "58680be78ebca0a2b3dedd8ae17d4b19eab0fbf428789751517812c22b7ffb88",
+      "metadata": {
+        "title": "【洛天依原创】人是猫",
+        "owner": {
+          "mid": 1080170095,
+          "name": "张卡斯"
+        },
+        "pubdate": 1781872274,
+        "duration": 133,
+        "descriptionSha256": "80b741d157792feb2f946c164cb954546afcf55877760ed8c95a2ff6d75908f6"
+      }
+    },
+    {
+      "bvid": "BV1KmMy6tEJd",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1KmMy6tEJd",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-22T06:47:04.740Z",
+      "code": 0,
+      "sourceSha256": "19bd6a7ac9dbce0d40a084ad4fca38c002b3daefddf5118bd6506fd45a2c9f4b",
+      "metadata": {
+        "title": "[deepseek] 人是猫？！",
+        "owner": {
+          "mid": 1931150416,
+          "name": "蒙德砍壬"
+        },
+        "pubdate": 1785925824,
+        "duration": 62,
+        "descriptionSha256": "37fd88f5e52ba5e6c4c18786f30050d6fa9e24657645b774041b2ebad0dc8d2e"
+      }
+    },
+    {
+      "bvid": "BV11KH76mEzY",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV11KH76mEzY",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-22T06:47:05.335Z",
+      "code": 0,
+      "sourceSha256": "b1164b7c039e87866d5ab1382b749ed0d2c0e3a2de6b72bf6ecec8a1e4ac806d",
+      "metadata": {
+        "title": "屑狐狸GLM的人是猫！？",
+        "owner": {
+          "mid": 510492904,
+          "name": "猫柚无无"
+        },
+        "pubdate": 1791163800,
+        "duration": 62,
+        "descriptionSha256": "4d8e56409774cc2e6c7176513ee9fe15dd5e1ba2f9436e36c1926720e2f3d5ba"
+      }
+    }
+  ],
+  "earlierEvidence": "content/research/2026-12-21/humans-are-cats-source-recheck.json",
+  "glmEvidence": {
+    "path": "content/research/2026-11-27/bv11kh76mezy.json",
+    "sha256": "56d2b988c950b39ba3ccc7aa97557149c8d1f25fc88cc66e9a7b5644ffca399a",
+    "kind": "browser-metadata-extract"
+  },
+  "verifiedChain": {
+    "composition": "BV1Bfjq6LEDi",
+    "earlierDeepSeek": "BV1KmMy6tEJd",
+    "glmCover": "BV11KH76mEzY"
+  },
+  "scope": "The public API confirms all three upload identities. The GLM uploader credits both the original song and this DeepSeek upload. The earlier DeepSeek upload credits the original song. The credit chains establish cited posts. The exact audio reused by the GLM version still needs verification.",
+  "originalPublishedAt": "2026-06-19T12:31:14.000Z",
+  "authorLinkedCompanion": {
+    "url": "https://humans-are-cats.com/",
+    "status": "load-timeout",
+    "sourceBvid": "BV1Bfjq6LEDi"
+  }
+}

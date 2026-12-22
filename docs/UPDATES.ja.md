@@ -234,6 +234,8 @@ AnimaVN の DeepSeek、Claude、Gemini、GPT、千問のキャラクターカー
 
 ### 🎵 楽曲
 
+「人は猫」特集に、張卡斯の原曲の公開日（6月19日）と、蒙德砍壬の62秒の初期 DeepSeek 投稿（8月5日）を掲載。元のカバー画像と累計65,099件のいいね数を確認し、年表とランキングに追加しました。猫柚无无は GLM 版でこの投稿を参照元に挙げており、使われた収録音源は確認中です。 [《人是猫》](https://selinlee.github.io/ai-moe-atlas/ja/features/humans-are-cats/#branches) · [BV1KmMy6tEJd](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1kmmy6tejd) · [65,099](../content/research/2026-12-22/bilibili-cumulative-likes-december-22-mengde-early-humans-are-cats.json)
+
 鲸歌のオリジナル曲「夜里归我」の投稿とカバーを収録。MiMo 版「後會友期」のサムネイルを Bilibili で再確認しましたが取得できず、楽曲ページには許飛の原曲配信とジャケットを掲載しています。 [夜里归我](https://selinlee.github.io/ai-moe-atlas/ja/songs/#ye-li-gui-wo) · [後會友期](https://selinlee.github.io/ai-moe-atlas/ja/songs/#hou-hui-you-qi) · [再確認記録](../content/research/2026-12-20/mimo-hou-hui-you-qi-cover-recheck.json)
 
 「Glass and Slow」は鲸歌不吃鱼が11月30日に公開した動画とカバーへ案内します。現在閲覧できない11月28日の投稿の記録も保持し、いいね数は投稿ごとに集計します。公開版は12月19日時点で771件。「後會友期」は許飛が歌う番組エンディング曲の配信ページとジャケットを追加し、MiMo うさぎ娘のカバーと関連付けました。カバー動画のサムネイルは確認中です。 [Glass and Slow](https://selinlee.github.io/ai-moe-atlas/ja/songs/#glass-and-slow) · [後會友期](https://selinlee.github.io/ai-moe-atlas/ja/songs/#hou-hui-you-qi) · [いいね数の記録](../content/research/2026-12-19/bilibili-cumulative-likes-december-19-glass-and-slow.json) · [配信記録](../content/research/2026-12-19/hou-hui-you-qi-xu-fei-original-release.json)

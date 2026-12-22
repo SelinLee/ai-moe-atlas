@@ -97,6 +97,9 @@ try {
     assert.equal(await page.locator('[data-cat-version]').count(),catTrack.versions.length);
     assert.equal(await page.locator('#credits ol>li').count(),4);
     assert.equal(await page.locator('#branches a[href*="BV1KmMy6tEJd"]').count(),1);
+    assert.equal(await page.locator('#branches a[href="#bv1kmmy6tejd"]').count(),1);
+    assert.equal(await page.locator('#bv1kmmy6tejd time').getAttribute('datetime'),'2026-08-05T10:30:24.000Z');
+    assert.equal(await page.locator('#sources a[href$="/2026-12-22/humans-are-cats-early-deepseek-reference.json"]').count(),1);
     assert.ok(await page.locator('#bv1ppkyzrem3 h3').evaluate(el=>el.textContent.includes('Gemini')===false));
     assert.deepEqual(await page.locator('#credits .carry').evaluateAll(items=>items.map(el=>[
       el.parentElement.id, el.classList.contains('audio')?'audio':'visual',

@@ -1,0 +1,37 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1KmMy6tEJd/",
+  "bvid": "BV1KmMy6tEJd",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1KmMy6tEJd",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-22T06:48:00.191Z",
+  "sourceSha256": "0e45b73c398fcbc2ce70f8e2a07422ca3a400e6f2bd5b0722ce21d26549f1ebb",
+  "descriptionSha256": "37fd88f5e52ba5e6c4c18786f30050d6fa9e24657645b774041b2ebad0dc8d2e",
+  "metadata": {
+    "bvid": "BV1KmMy6tEJd",
+    "title": "[deepseek] 人是猫？！",
+    "owner": {
+      "mid": 1931150416,
+      "name": "蒙德砍壬"
+    },
+    "pubdate": 1785925824,
+    "duration": 62
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/5fada4962dbe10c2aebf7204e8e92f5d70f7ef31.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-22T06:48:05.934Z",
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "bytes": 125205,
+    "sha256": "23c2fd94f53f7475b4ca565bf4942ae37458798d876cab46fed43ed83b60e5a7"
+  },
+  "sourceChain": {
+    "path": "content/research/2026-12-22/humans-are-cats-early-deepseek-reference.json",
+    "sha256": "ded8ea29aa2767d118bacffd33a8c654708979c4a0104b5588623075ec67ce29",
+    "kind": "browser-metadata-extract"
+  },
+  "scope": "Official Bilibili metadata confirms the early DeepSeek upload, its author, the original song credit, and the cover image. The GLM uploader cites this release as a reference."
+}

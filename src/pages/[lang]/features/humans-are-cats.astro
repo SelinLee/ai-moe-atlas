@@ -9,6 +9,7 @@ import { familyRoute,translate } from '../../../lib/whale-text';
 import { beijingTime,byPublicationTime } from '../../../lib/resources';
 import { resourceText } from '../../../lib/resource-text';
 import songs from '../../../../content/songs.json';
+import earlyReferenceEvidence from '../../../../content/research/2026-12-22/humans-are-cats-early-deepseek-reference.json';
 import '../../../styles/reading.css';
 
 export function getStaticPaths() { return locales.map(lang=>({params:{lang}})); }
@@ -28,8 +29,9 @@ const wishlist=readingRecord('bv1jn4y1z7hu');
 const early=readingRecord('bv1q4pm6keyp');
 const complete=readingRecord('bv1xxhd6see7');
 const gemini=readingRecord('bv1nzynzcefb');
-const citedDeepSeek=glm.relations.find(link=>link.role==='uploader-cited-upload')!;
+const citedDeepSeek=readingRecord(earlyReferenceEvidence.verifiedChain.earlierDeepSeek.toLowerCase());
 const originalEvidence='content/research/2026-12-19/featured-song-and-comic-cover-recheck.json';
+const referenceEvidence='content/research/2026-12-22/humans-are-cats-early-deepseek-reference.json';
 const originalSong=tr('张卡斯 · 洛天依','张卡斯 · Luo Tianyi','張卡斯・洛天依');
 const cover=tr('星落落_oi 翻唱','星落落_oi cover','星落落_oi のカバー');
 const video=tr('蒙德砍壬动画','Animation by 蒙德砍壬','蒙德砍壬 のアニメ');
@@ -38,7 +40,8 @@ const steps = [
   {
     role:tr('原曲','Original recording','原曲'), title:song.title[lang], by:song.original.credit,
     audio:originalSong, visual:null, via:null, id:'original',
-    date:null, timestamp:null, url:song.original.url, evidence:originalEvidence
+    date:date(earlyReferenceEvidence.originalPublishedAt), timestamp:earlyReferenceEvidence.originalPublishedAt,
+    url:song.original.url, evidence:referenceEvidence
   },
   {
     role:tr('用原曲做动画','Animation set to the original','原曲を使ったアニメ'), title:animation.title[lang], by:animation.publisher,
@@ -117,13 +120,14 @@ const steps = [
         <div class="side-credits">
           <div class="reading-panel">
             <h3>{tr('GLM 狐狸娘','GLM Fox Girl','GLM キツネ娘')}</h3>
-            <p>{tr('猫柚无无在 10 月 5 日发布翻唱。现存简介同时列出张卡斯原曲和另一个 DeepSeek 投稿。这个引用的 BV 号有记录，目标投稿的作者、发布日期和具体音源仍待核实。',
-              '猫柚无无’s October 5 cover lists the original song and a separate DeepSeek upload. The exact uploader, date and recording in that cited video remain unconfirmed.',
-              '猫柚无无の10月5日のカバーは原曲と別の DeepSeek 投稿を明記しています。その参照先の投稿者、公開日、音源は確認中です。')}</p>
+            <p>{tr('猫柚无无在 10 月 5 日发布 GLM 翻唱，简介引用张卡斯原曲和蒙德砍壬 8 月 5 日的 62 秒 DeepSeek 投稿。GLM 版采用的具体录音仍待核实。',
+              '猫柚无无’s October 5 GLM cover credits 张卡斯’s original and a 62-second DeepSeek video posted by 蒙德砍壬 on August 5. The exact recording used in the GLM cover remains unconfirmed.',
+              '猫柚无无の10月5日の GLM 版は張卡斯の原曲と、蒙德砍壬が8月5日に公開した62秒の DeepSeek 版を参照しています。GLM 版に使われた収録音源は確認中です。')}</p>
             <div class="reading-links">
               <a class="reading-link" href={readingRecordUrl(lang,glm)}>{s.catalog} →</a>
-              <a class="reading-link" href={citedDeepSeek.url}>BV1KmMy6tEJd ↗</a>
-              <a class="reading-link" href={evidenceUrl('content/research/2026-11-27/bv11kh76mezy.json')}>{s.evidence} ↗</a>
+              <a class="reading-link" href={citedDeepSeek.url}>{citedDeepSeek.bvid} ↗</a>
+              <a class="reading-link" href={'#'+citedDeepSeek.id}>{tr('看时间线','Timeline','年表')} ↓</a>
+              <a class="reading-link" href={evidenceUrl(referenceEvidence)}>{s.evidence} ↗</a>
             </div>
           </div>
           <div class="reading-panel">
@@ -179,11 +183,12 @@ const steps = [
 
     <section class="reading-panel" id="sources">
       <h2>{tr('出处与核验范围','Sources and verification','出典と確認範囲')}</h2>
-      <p class="reading-note">{tr('专题依据原投稿署名、已经保存的元数据和曲目分组。GLM 版引用的 DeepSeek 投稿本次未能取回元数据，保留简介中的引用地址。各作品的转载与素材许可请查看发布说明。',
-        'This feature uses upload credits, saved metadata and the song index. The latest check could not retrieve the DeepSeek post referenced by the GLM version, so its credited URL remains available. Check the releases for artwork and media terms.',
-        '投稿のクレジット、保存したメタデータ、楽曲索引に基づいています。GLM 版が参照する DeepSeek 投稿の情報は今回取得できず、説明欄の引用リンクを掲載しています。素材や転載の条件は公開元で確認できます。')}</p>
+      <p class="reading-note">{tr('专题依据原投稿署名、已保存的元数据和曲目分组。12 月 22 日，B 站官方接口返回原曲、早期 DeepSeek 投稿和 GLM 版的元数据。各作品的素材许可见发布说明。',
+        'This feature draws on upload credits, saved metadata and the song index. On December 22, Bilibili’s official endpoint returned the original song, the early DeepSeek video and the GLM cover. Check the releases for artwork and media reuse terms.',
+        '投稿のクレジット、保存したメタデータ、楽曲索引に基づいています。12月22日には Bilibili の公式 API から原曲、初期の DeepSeek 版、GLM 版の情報を取得しました。素材の利用条件は公開元をご確認ください。')}</p>
       <div class="reading-links">
-        <a class="reading-link" href={evidenceUrl('content/research/2026-12-21/humans-are-cats-source-recheck.json')}>{tr('本次访问记录','Latest access check','今回のアクセス記録')} ↗</a>
+        <a class="reading-link" href={evidenceUrl(referenceEvidence)}>{tr('12 月 22 日核验记录','December 22 source check','12月22日の確認記録')} ↗</a>
+        <a class="reading-link" href={evidenceUrl('content/research/2026-12-21/humans-are-cats-source-recheck.json')}>{tr('12 月 21 日访问记录','December 21 access record','12月21日のアクセス記録')} ↗</a>
         <a class="reading-link" href={songIndex}>{resourceText[lang].category.songs.title} →</a>
         <a class="reading-link" href={path(`${lang}/${analysisRoute}#songs`)}>{s.analysis} →</a>
         <a class="reading-link" href={path(`${lang}/${familyRoute}`)}>DeepSeek →</a>

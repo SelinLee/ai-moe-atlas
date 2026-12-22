@@ -87677,9 +87677,9 @@
         "ja": "GLM 狐娘 · 人は猫"
       },
       "summary": {
-        "zh": "GLM 狐狸娘版《人是猫》，原帖同时链接张卡斯与洛天依的原作，以及参考的 DeepSeek 版本。",
-        "en": "A GLM Fox Girl version. The uploader links the original recording by 张卡斯 and 洛天依 and a DeepSeek version as reference.",
-        "ja": "GLM 狐娘版。张卡斯と洛天依の原曲、参照した DeepSeek 版を投稿者が記載。"
+        "zh": "猫柚无无发布的《人是猫》GLM 翻唱。简介同时引用张卡斯原曲和蒙德砍壬 8 月 5 日的 DeepSeek 投稿。",
+        "en": "猫柚无无’s GLM cover of Humans Are Cats credits 张卡斯’s original song and 蒙德砍壬’s August 5 DeepSeek upload.",
+        "ja": "猫柚无无の「人は猫」GLM 版。説明欄は張卡斯の原曲と、蒙德砍壬が8月5日に公開した DeepSeek 版を参照しています。"
       },
       "rights": {
         "zh": "图鉴收录创作者的投稿链接。角色、乐曲和画面的再使用按相应权利方条件。",
@@ -87701,7 +87701,7 @@
         },
         {
           "role": "uploader-cited-upload",
-          "title": "DeepSeek · 人是猫",
+          "title": "蒙德砍壬 · [deepseek] 人是猫？！",
           "url": "https://www.bilibili.com/video/BV1KmMy6tEJd/"
         }
       ],
@@ -240008,6 +240008,11 @@
           "role": "fan-cover",
           "title": "星落落_oi · 人是猫",
           "url": "https://www.bilibili.com/video/BV1fYpn6SEk9/"
+        },
+        {
+          "role": "same-creator-earlier-cover",
+          "title": "蒙德砍壬 · [deepseek] 人是猫？！",
+          "url": "https://www.bilibili.com/video/BV1KmMy6tEJd/"
         }
       ],
       "usage": "source-only",
@@ -243538,6 +243543,81 @@
           "sha256": "e5c75636a0865cfad0cddd5326cbcb823c877688dde7cb8ec506958033a99161",
           "kind": "browser-metadata-extract"
         }
+      }
+    },
+    {
+      "id": "bv1kmmy6tejd",
+      "bvid": "BV1KmMy6tEJd",
+      "category": "animation",
+      "subtype": "mv",
+      "title": {
+        "zh": "DeepSeek《人是猫》· 蒙德砍壬早期投稿",
+        "en": "Humans Are Cats · Early DeepSeek Video by 蒙德砍壬",
+        "ja": "「人は猫」· 蒙德砍壬の初期 DeepSeek 投稿"
+      },
+      "url": "https://www.bilibili.com/video/BV1KmMy6tEJd/",
+      "publisher": "蒙德砍壬",
+      "sourceTitle": "[deepseek] 人是猫？！",
+      "summary": {
+        "zh": "蒙德砍壬在 8 月 5 日发布的 62 秒 DeepSeek 版本，简介指向张卡斯原曲。猫柚无无在 GLM 翻唱中将这条投稿列为参考。",
+        "en": "蒙德砍壬 posted this 62-second DeepSeek version on August 5 and credited 张卡斯’s original song. 猫柚无无 cites the post as a reference in the GLM cover.",
+        "ja": "蒙德砍壬が8月5日に公開した62秒の DeepSeek 版。説明欄で張卡斯の原曲を案内し、猫柚无无は GLM 版でこの投稿を参照元に挙げています。"
+      },
+      "rights": {
+        "zh": "链接原投稿与封面。音频、视频和角色美术的再利用条件按各出处核对。",
+        "en": "Links to the upload and its cover. Check the respective source terms for reuse of audio, video and character art.",
+        "ja": "元投稿とカバーへ案内します。音源、映像、キャラクター画像の再利用は各出典の条件をご確認ください。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "蒙德砍壬",
+          "url": "https://space.bilibili.com/1931150416"
+        },
+        {
+          "role": "song-author-release",
+          "title": "张卡斯 · 洛天依 · 人是猫",
+          "url": "https://www.bilibili.com/video/BV1Bfjq6LEDi/"
+        },
+        {
+          "role": "later-cover-citing-this-upload",
+          "title": "猫柚无无 · 屑狐狸GLM的人是猫！？",
+          "url": "https://www.bilibili.com/video/BV11KH76mEzY/"
+        },
+        {
+          "role": "same-creator-later-animation",
+          "title": "蒙德砍壬 · 《人是猫》动画",
+          "url": "https://www.bilibili.com/video/BV1drpn65ErX/"
+        }
+      ],
+      "publicationDate": "2026-08-05",
+      "publicationDateBasis": "bilibili-view-api",
+      "publishedAt": "2026-08-05T10:30:24.000Z",
+      "durationSeconds": 62,
+      "likes": {
+        "count": 65099,
+        "observedAt": "2026-12-22T06:48:00.191Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1KmMy6tEJd",
+        "evidence": {
+          "path": "content/research/2026-12-22/bilibili-cumulative-likes-december-22-mengde-early-humans-are-cats.json",
+          "sha256": "d3e22300769d3b1e91605df001ea34df06b2de9f279fb7077baee46d5cb36d2c",
+          "kind": "browser-metadata-extract"
+        }
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-22",
+      "evidence": {
+        "path": "content/research/2026-12-22/bv1kmmy6tejd.json",
+        "sha256": "c15d72fa2c85a8cf90ecac7028b4423d4b39885e686b017c26b36e2c17296784",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-22T06:48:00.191Z",
+        "httpStatus": 200,
+        "scope": "Official Bilibili metadata confirms the early DeepSeek upload, its author, the original song credit, and the cover image. The GLM uploader cites this release as a reference."
       }
     }
   ],

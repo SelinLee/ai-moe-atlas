@@ -1,0 +1,25 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "contextUrl": "https://www.bilibili.com/zh-Hans",
+  "contextHttpStatus": 200,
+  "capturedAt": "2026-12-22T06:48:05.934Z",
+  "metric": "total-likes",
+  "source": "bilibili-view-api",
+  "field": "data.stat.like",
+  "scope": "selected-catalog-and-candidates",
+  "videos": [
+    {
+      "bvid": "BV1KmMy6tEJd",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1KmMy6tEJd",
+      "observedAt": "2026-12-22T06:48:00.191Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "[deepseek] 人是猫？！",
+      "publisher": "蒙德砍壬",
+      "publisherId": 1931150416,
+      "publicationDate": "2026-08-05",
+      "pubdate": 1785925824,
+      "likes": 65099
+    }
+  ]
+}
