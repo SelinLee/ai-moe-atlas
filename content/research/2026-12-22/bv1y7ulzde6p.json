@@ -1,0 +1,46 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1y7ULzdE6p/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-22T07:46:29.403Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1y7ULzdE6p",
+  "sourceSha256": "d4c868b60c4bf0aa7748f296a7a6d407ade679e4305e478d5fe0be8389721e16",
+  "metadata": {
+    "bvid": "BV1y7ULzdE6p",
+    "title": "【AI娘在大学】13~16集合集篇【AI整活放映厅】",
+    "owner": {
+      "name": "互联网即现实",
+      "mid": 11647303
+    },
+    "pubdate": 1797674837,
+    "duration": 375
+  },
+  "descriptionSha256": "4a8d5129d496db6888f0cc49bab0aeed3f15b4a8bbcb627db71121299508e6b5",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/035e965b19077705d04ef389af061082322c2a82.jpg",
+    "observedAt": "2026-12-22T07:46:30.628Z",
+    "httpStatus": 200,
+    "width": 1672,
+    "height": 940,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 360682,
+    "sha256": "8b968be784358afd7c56964e02c662feaf31a625a76d5b3df6c7870e1c9f9b7a"
+  },
+  "scope": "Bilibili’s public video response matches the uploader, original title, publication time and listed cover, and provides a cumulative-like observation. Description credits remain scoped to the named works.",
+  "discovery": {
+    "path": "content/research/2026-12-22/ai-girl-weekly-009-source-review.json",
+    "sha256": "199373a9261d5e5dff8ad8b2f0adf65a1f1936a68f23b46d1bca1dd11ef97284",
+    "kind": "browser-metadata-extract",
+    "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/#work-BV1y7ULzdE6p"
+  },
+  "descriptionCredits": {
+    "design": [
+      "ZipZipPipe",
+      "由丶（MiMo）",
+      "互联网即现实（睡衣与羽绒服改绘、Step、LongCat、盘古）"
+    ]
+  }
+}

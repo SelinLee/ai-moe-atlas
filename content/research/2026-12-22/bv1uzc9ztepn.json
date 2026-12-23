@@ -1,0 +1,44 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1uzC9ztEpn/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-22T07:46:16.189Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1uzC9ztEpn",
+  "sourceSha256": "f8d62df4c244eb68e31b042993ed0c8c3b3f733cb832a79161540ad7dca5a2c7",
+  "metadata": {
+    "bvid": "BV1uzC9ztEpn",
+    "title": "原来AI的意思是爱啊『序 A 』",
+    "owner": {
+      "name": "翠才不是傲娇呢",
+      "mid": 2137120158
+    },
+    "pubdate": 1797256019,
+    "duration": 52
+  },
+  "descriptionSha256": "de97b484cc32d13e7ac4ab0f1e0fd80dbf0e997035278a8e36e385d6880fc98b",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/f7a9fffa73d179ed90fa41f36d167cc33995cc0d.jpg",
+    "observedAt": "2026-12-22T07:46:21.435Z",
+    "httpStatus": 200,
+    "width": 1024,
+    "height": 576,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 137157,
+    "sha256": "477409c9be87e6b4361473ffd0a24537a87d67a9d9d86c17f586f8ef15e99969"
+  },
+  "scope": "Bilibili’s public video response matches the uploader, original title, publication time and listed cover, and provides a cumulative-like observation. Description credits remain scoped to the named works.",
+  "discovery": {
+    "path": "content/research/2026-12-22/ai-girl-weekly-009-source-review.json",
+    "sha256": "199373a9261d5e5dff8ad8b2f0adf65a1f1936a68f23b46d1bca1dd11ef97284",
+    "kind": "browser-metadata-extract",
+    "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/#work-BV1uzC9ztEpn"
+  },
+  "descriptionCredits": {
+    "design": [
+      "ZipZipPipe"
+    ]
+  }
+}

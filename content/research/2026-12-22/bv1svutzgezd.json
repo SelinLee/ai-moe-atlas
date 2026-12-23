@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1SvUTzGEzD/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-22T07:47:08.458Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SvUTzGEzD",
+  "sourceSha256": "91243364257e2d4f606bb02880cdf0f8be6cae76dc383bf25008554f82bb0cfe",
+  "metadata": {
+    "bvid": "BV1SvUTzGEzD",
+    "title": "喵~再见呀！氩基米，Gemini4 Argon已经下架",
+    "owner": {
+      "name": "Gemini-Official",
+      "mid": 3546823618726359
+    },
+    "pubdate": 1797325223,
+    "duration": 246
+  },
+  "descriptionSha256": "4740bedacb30e20bd64e4d968f17941932d8f24effcf2cd1fa94d3ccc26fa839",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/58eb2d80f66c187093a7496bcccee10662523351.jpg",
+    "observedAt": "2026-12-22T07:47:11.070Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 281923,
+    "sha256": "5a2b98b15802e943d33bb916c1fa703a6893bdd0aaab9fe834aef25345652992"
+  },
+  "scope": "Bilibili’s public video response matches the uploader, original title, publication time and listed cover, and provides a cumulative-like observation. Description credits remain scoped to the named works.",
+  "discovery": {
+    "path": "content/research/2026-12-22/ai-girl-weekly-009-source-review.json",
+    "sha256": "199373a9261d5e5dff8ad8b2f0adf65a1f1936a68f23b46d1bca1dd11ef97284",
+    "kind": "browser-metadata-extract",
+    "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/#work-BV1SvUTzGEzD"
+  }
+}

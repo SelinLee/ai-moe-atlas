@@ -234,6 +234,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 
 ### 🎵 歌曲
 
+千问 APP 的《I Can’t Wait》短片接上 d0tc0mmie 创作、GUMI SV 演唱的本家 MV，补齐米粥的画作与 MV 署名以及作者原封面。 [歌曲页](https://selinlee.github.io/ai-moe-atlas/zh/songs/#i-cant-wait-gumi) · [原曲 MV](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#bili-i-cant-wait-gumi-original)
+
 补齐《人是猫》专题的两处出处。B 站官方接口确认张卡斯原曲于 6 月 19 日发布，也恢复返回蒙德砍壬 8 月 5 日的 62 秒 DeepSeek 投稿。该投稿获 65,099 个累计点赞，原封面和时间线入口已补齐。猫柚无无在 GLM 版简介中列这条早期投稿为参考，所用录音仍待核实。 [《人是猫》](https://selinlee.github.io/ai-moe-atlas/zh/features/humans-are-cats/#branches) · [BV1KmMy6tEJd](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1kmmy6tejd) · [65,099](../content/research/2026-12-22/bilibili-cumulative-likes-december-22-mengde-early-humans-are-cats.json)
 
 收录鲸歌原创曲《夜里归我》的原投稿与封面。复查《后会友期》的 MiMo 翻唱时，B 站仍未返回原封面，歌曲页保留许飞原发行及其封面。 [夜里归我](https://selinlee.github.io/ai-moe-atlas/zh/songs/#ye-li-gui-wo) · [后会友期](https://selinlee.github.io/ai-moe-atlas/zh/songs/#hou-hui-you-qi) · [翻唱封面复查](../content/research/2026-12-20/mimo-hou-hui-you-qi-cover-recheck.json)
@@ -519,6 +521,14 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 <a id="animations"></a>
 
 ### 🎬 动画与视频二创
+
+12 月 23 日分层复查了 190 条到期视频。更新 187 条 B 站官方累计点赞，3 条已记录官方接口失败并沿用上次有效值。榜单现有 2,959 条。 [完整榜单](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation) · [12 月 23 日快照](../content/research/2026-12-23/bilibili-cumulative-likes-december-23-due-catalog.json)
+
+核对原投稿后，更新《梁圣带大肥鱼和 GPT 送礼物》的标题和封面，以及紫陌拾鳞、傻牛TV 两位投稿人的显示名。 [标题与封面](../content/research/2026-12-23/bv1vcukz2ekv-public-metadata-recheck.json) · [紫陌拾鳞](../content/research/2026-12-23/bv1x9c5zyehw-public-metadata-recheck.json) · [傻牛TV](../content/research/2026-12-23/bv1z2cszfezv-public-metadata-recheck.json)
+
+逐条核对《AI 娘周刊》第 9 期的 25 支作品，全部新增原投稿封面、作者与 B 站累计点赞和观测日期。周刊是发现入口，榜单采用 B 站官方累计点赞。简介注明的角色原设、配乐和前作已分项记录。 [《AI 娘周刊》第 9 期](https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/) · [完整榜单](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation) · [点赞快照](../content/research/2026-12-22/bilibili-cumulative-likes-december-22-weekly-009.json) · [Claude 前作出处核验](../content/research/2026-12-22/claude-previous-gpt-63-post-reference.json)
+
+复核星落落_oi 的《One Last Kiss》原投稿。原视频和搜索索引指向的第三方留档均未返回公开原图，保留上次有效点赞，封面继续待补。 [原投稿条目](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1ir1tzmeis) · [封面复核](../content/research/2026-12-22/one-last-kiss-original-and-archive-cover-recheck.json)
 
 12 月 22 日复查 146 条到期视频，137 条取得新的官方累计点赞，9 条沿用上次有效值。榜单现有 2,933 条，二创观察页已更新同批数据。核对投稿账号 ID 与原封面后，将《买米恶作剧》的投稿人显示名由 小龙娘开机了 更新为 紫陌拾鳞。 18 条未入榜候选亦已复查，仍待有效点赞。 [二创观察](https://selinlee.github.io/ai-moe-atlas/zh/analysis/) · [官方快照](../content/research/2026-12-22/bilibili-cumulative-likes-december-22-due-catalog.json) · [投稿人复核](../content/research/2026-12-22/bv1e9unzheld-publisher-name-recheck.json) · [候选复查](../content/research/2026-12-22/bilibili-cumulative-likes-december-22-tracked-candidates.json)
 

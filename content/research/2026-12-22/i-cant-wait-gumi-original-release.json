@@ -1,0 +1,42 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV15GmhBaEZF/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-22T07:49:04.244Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV15GmhBaEZF",
+  "sourceSha256": "56c49e9a1204b4b9fe35f0aae8f79540590763bdd93ddc3d7df365eb2fa46648",
+  "descriptionSha256": "fdf298fe4a30cf58827b87ef9ad607503c048fde708d192edad69f493176284e",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/04e40ffb1696b9d5f22d846c076647f32e327d96.jpg",
+    "observedAt": "2026-12-22T07:49:11.098Z",
+    "httpStatus": 200,
+    "width": 1440,
+    "height": 810,
+    "format": "jpeg",
+    "bytes": 148733,
+    "sha256": "8b7d3b51c0f8a6a6ace86a282d588009307f0ae40384110bb3b6a4ccc3da9dd8",
+    "usable": true
+  },
+  "scope": "Checked the musician’s Bilibili upload, with GUMI SV vocals and artwork and music video by 米粥. The Qwen upload names this version in its description.",
+  "credits": {
+    "music": "d0tc0mmie",
+    "artAndMusicVideo": "米粥",
+    "vocals": "GUMI SV"
+  },
+  "relatedDerivative": {
+    "url": "https://www.bilibili.com/video/BV1zomdztEwD/",
+    "publisher": "千问APP",
+    "identification": "The derivative upload names I Can’t Wait feat. GUMI as the original."
+  },
+  "officialVideo": {
+    "bvid": "BV15GmhBaEZF",
+    "title": "I Can't Wait feat. GUMI",
+    "owner": {
+      "name": "d0tc0mmie",
+      "mid": 3546729546778833
+    },
+    "pubdate": 1765494000,
+    "duration": 95
+  }
+}

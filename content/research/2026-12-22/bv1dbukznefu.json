@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1dBUKznEfU/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-22T07:47:08.458Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1dBUKznEfU",
+  "sourceSha256": "237fe12803cd21bbd9c517ea6ef5fea0f689c46cc9cfcec89bcb4ac083ec22e9",
+  "metadata": {
+    "bvid": "BV1dBUKznEfU",
+    "title": "Gemini猫，我要和GPT6.3Astra小姐结婚了",
+    "owner": {
+      "name": "Wwhds",
+      "mid": 85778548
+    },
+    "pubdate": 1797422400,
+    "duration": 64
+  },
+  "descriptionSha256": "e527437b8c589db8b1dcdbba4a7a0116749c708ed5008b578b9822d5ba99fdcc",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/18ca90c1c91ccf642566dfaab99996fdba0bb7cb.jpg",
+    "observedAt": "2026-12-22T07:47:10.021Z",
+    "httpStatus": 200,
+    "width": 1080,
+    "height": 607,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 122939,
+    "sha256": "c61ddb525db06aab0c3b340244ba34b4aa6668c4094438896e5307e0fe287dbd"
+  },
+  "scope": "Bilibili’s public video response matches the uploader, original title, publication time and listed cover, and provides a cumulative-like observation. Description credits remain scoped to the named works.",
+  "discovery": {
+    "path": "content/research/2026-12-22/ai-girl-weekly-009-source-review.json",
+    "sha256": "199373a9261d5e5dff8ad8b2f0adf65a1f1936a68f23b46d1bca1dd11ef97284",
+    "kind": "browser-metadata-extract",
+    "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/#work-BV1dBUKznEfU"
+  }
+}

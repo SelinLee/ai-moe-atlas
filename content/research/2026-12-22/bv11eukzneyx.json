@@ -1,0 +1,48 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV11EUKzNEyX/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-22T07:45:55.694Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV11EUKzNEyX",
+  "sourceSha256": "6434408d6cd9a547308903fff5fcc21f4495817eafaf4314c7b043ef2c3095b5",
+  "metadata": {
+    "bvid": "BV11EUKzNEyX",
+    "title": "你不是外国AI吗？",
+    "owner": {
+      "name": "冬冰",
+      "mid": 44748304
+    },
+    "pubdate": 1797339395,
+    "duration": 212
+  },
+  "descriptionSha256": "6bc32da91dbfbf4eaec6a373dd5a60f61e0865ba063603d45c0827c0947e95af",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/ce7c9b7f22fff3655d7b68c15b37fc63e1afdb16.jpg",
+    "observedAt": "2026-12-22T07:46:08.580Z",
+    "httpStatus": 200,
+    "width": 1311,
+    "height": 737,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 107862,
+    "sha256": "54ea2f7440d92ff76afa8d341c244dba87145231435c8a8ffe4b758bcbf69e39"
+  },
+  "scope": "Bilibili’s public video response matches the uploader, original title, publication time and listed cover, and provides a cumulative-like observation. Description credits remain scoped to the named works.",
+  "discovery": {
+    "path": "content/research/2026-12-22/ai-girl-weekly-009-source-review.json",
+    "sha256": "199373a9261d5e5dff8ad8b2f0adf65a1f1936a68f23b46d1bca1dd11ef97284",
+    "kind": "browser-metadata-extract",
+    "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/#work-BV11EUKzNEyX"
+  },
+  "descriptionCredits": {
+    "design": [
+      "ZipZipPipe",
+      "这个刀子真甜",
+      "邦多利素世",
+      "上善无形",
+      "沉默寡言佰佰佰"
+    ]
+  }
+}

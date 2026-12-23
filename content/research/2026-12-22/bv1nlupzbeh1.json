@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1NLUPzbEh1/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-22T07:46:54.401Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1NLUPzbEh1",
+  "sourceSha256": "e1ed9f28812250ebee34f56179afbe7042a682878b6f9b5ac8ecb6e40d91d68d",
+  "metadata": {
+    "bvid": "BV1NLUPzbEh1",
+    "title": "DeepSeek 1214发布后...",
+    "owner": {
+      "name": "电波扩散",
+      "mid": 3402435
+    },
+    "pubdate": 1797294069,
+    "duration": 73
+  },
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/c82fa641cfb4e5d64dd667e7f682bb5422104e0b.jpg",
+    "observedAt": "2026-12-22T07:46:56.227Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 208164,
+    "sha256": "3fe233c1e81956a2a478c477dc569840a74f4b6db9b164c50b860a4233bf215a"
+  },
+  "scope": "Bilibili’s public video response matches the uploader, original title, publication time and listed cover, and provides a cumulative-like observation. Description credits remain scoped to the named works.",
+  "discovery": {
+    "path": "content/research/2026-12-22/ai-girl-weekly-009-source-review.json",
+    "sha256": "199373a9261d5e5dff8ad8b2f0adf65a1f1936a68f23b46d1bca1dd11ef97284",
+    "kind": "browser-metadata-extract",
+    "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/#work-BV1NLUPzbEh1"
+  }
+}

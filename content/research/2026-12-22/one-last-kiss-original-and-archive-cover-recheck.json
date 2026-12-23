@@ -1,0 +1,125 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "metadata-only",
+  "accessedAt": "2026-12-22T07:49:15.449Z",
+  "url": "https://www.bilibili.com/video/BV1iR1TzmEis/",
+  "publisher": "星落落_oi",
+  "earlierEvidence": {
+    "path": "content/research/2026-11-30/bv1ir1tzmeis.json",
+    "sha256": "8b8d132c80dbd363a78603664a159c91ddc68567789b6bf828334518fc26ffe2",
+    "kind": "browser-metadata-extract"
+  },
+  "original": {
+    "bvid": "BV1iR1TzmEis",
+    "url": "https://www.bilibili.com/video/BV1iR1TzmEis/",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1iR1TzmEis",
+    "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+    "code": 62002,
+    "httpStatus": 200,
+    "observedAt": "2026-12-22T07:49:15.449Z"
+  },
+  "previousCoverObservation": {
+    "bvid": "BV1iR1TzmEis",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1iR1TzmEis",
+    "observedAt": "2026-12-11T06:50:26.240Z",
+    "httpStatus": 200,
+    "code": 62002,
+    "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+    "reason": "source-unavailable"
+  },
+  "thirdPartyIndexLead": {
+    "url": "https://www.bilibili.com/video/BV1rb1hzXEq6/",
+    "status": {
+      "bvid": "BV1rb1hzXEq6",
+      "url": "https://www.bilibili.com/video/BV1rb1hzXEq6/",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rb1hzXEq6",
+      "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+      "code": 62002,
+      "httpStatus": 200,
+      "observedAt": "2026-12-22T07:49:11.503Z"
+    },
+    "scope": "A public search index described a third-party archive referring to the exact BV identifier. The public Bilibili endpoint did not return the upload or its image."
+  },
+  "weeklyArchivePages": [
+    {
+      "issue": 1,
+      "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-001/",
+      "observedAt": "2026-12-22T07:45:16.166Z",
+      "error": "page.goto: Timeout 11000ms exceeded.",
+      "exactPendingMatches": 0
+    },
+    {
+      "issue": 2,
+      "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-002/",
+      "status": 200,
+      "observedAt": "2026-12-22T07:45:20.253Z",
+      "title": "AI娘周刊 · 第2期 · AI娘周刊",
+      "htmlSha256": "1a38ad9a4601cde54abab215736bda3e9021e173800fdec49926f02c974301dd",
+      "exactPendingMatches": 0
+    },
+    {
+      "issue": 3,
+      "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-003/",
+      "status": 200,
+      "observedAt": "2026-12-22T07:45:21.059Z",
+      "title": "AI娘周刊 · 第3期 · AI娘周刊",
+      "htmlSha256": "528bc181e28af74aff0c2072939cfd6752c5e2559e62a6e67e5efa67ddd2873c",
+      "exactPendingMatches": 0
+    },
+    {
+      "issue": 4,
+      "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-004/",
+      "status": 200,
+      "observedAt": "2026-12-22T07:45:21.696Z",
+      "title": "AI娘周刊 · 第4期 · AI娘周刊",
+      "htmlSha256": "371a32b36745adc9e76c2f9551b7b8295a3be01b9bcb15827e26510368ad8df8",
+      "exactPendingMatches": 0
+    },
+    {
+      "issue": 5,
+      "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-005/",
+      "status": 200,
+      "observedAt": "2026-12-22T07:45:22.854Z",
+      "title": "AI娘周刊 · 第5期 · AI娘周刊",
+      "htmlSha256": "449aa4b16e85eb608cc80cfec390c6b0552045c8f6531a96ef12267f27971989",
+      "exactPendingMatches": 0
+    },
+    {
+      "issue": 6,
+      "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-006/",
+      "status": 200,
+      "observedAt": "2026-12-22T07:45:24.227Z",
+      "title": "AI娘周刊 · 第6期 · AI娘周刊",
+      "htmlSha256": "52b5b5cfdaa8aa1f5c1c3dde6bfc482b0a18308320863202dee793bb76a11655",
+      "exactPendingMatches": 0
+    },
+    {
+      "issue": 7,
+      "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-007/",
+      "status": 200,
+      "observedAt": "2026-12-22T07:45:25.350Z",
+      "title": "AI娘周刊 · 第7期 · AI娘周刊",
+      "htmlSha256": "64cd6fd554c6ac2157cedddc2dd46e4064710ebbf4ed2924e1dd5825294e0bbc",
+      "exactPendingMatches": 0
+    },
+    {
+      "issue": 8,
+      "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-008/",
+      "status": 200,
+      "observedAt": "2026-12-22T07:45:25.993Z",
+      "title": "AI娘周刊 · 第8期 · AI娘周刊",
+      "htmlSha256": "349f911320edc08e63b35b7b3fe944d0c7e1ba70a29f3ce9e21917ab99f65c86",
+      "exactPendingMatches": 0
+    },
+    {
+      "issue": 9,
+      "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/",
+      "status": 200,
+      "observedAt": "2026-12-22T07:45:28.174Z",
+      "title": "AI娘周刊 · 第9期 · AI娘周刊",
+      "htmlSha256": "775acd4479b8aca4f46ae1eddf36c64c056d61ca4b8f6567c7c66bf1ba1183fe",
+      "exactPendingMatches": 0
+    }
+  ],
+  "scope": "The latest successful cumulative likes remain unchanged. The cover is still pending because no original image was returned."
+}

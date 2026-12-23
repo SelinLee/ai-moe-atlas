@@ -1,0 +1,51 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1B1UYzhE3S/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-22T07:46:36.714Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1B1UYzhE3S",
+  "sourceSha256": "ee00cc62dffd755e637131be44c91673870aa32fcf9896204dea63ed4cc84ac4",
+  "metadata": {
+    "bvid": "BV1B1UYzhE3S",
+    "title": "【梗百科】千问大小姐是啥梗？！恭喜转正？！",
+    "owner": {
+      "name": "梗百科",
+      "mid": 1544008396
+    },
+    "pubdate": 1797602574,
+    "duration": 201
+  },
+  "descriptionSha256": "7ad3bb75aa7cfc538f39b2d5d2e61419edeeaeedfadf1451f141e33656d4fad6",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/a95eb7d9d82b338982132ba053f9ea481d34c570.jpg",
+    "observedAt": "2026-12-22T07:46:38.488Z",
+    "httpStatus": 200,
+    "width": 1600,
+    "height": 900,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 177796,
+    "sha256": "323106f146c8aa172e6bbde3dc6127f2ab0efed0030037a7b179bde04f9fc4d7"
+  },
+  "scope": "Bilibili’s public video response matches the uploader, original title, publication time and listed cover, and provides a cumulative-like observation. Description credits remain scoped to the named works.",
+  "discovery": {
+    "path": "content/research/2026-12-22/ai-girl-weekly-009-source-review.json",
+    "sha256": "199373a9261d5e5dff8ad8b2f0adf65a1f1936a68f23b46d1bca1dd11ef97284",
+    "kind": "browser-metadata-extract",
+    "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/#work-BV1B1UYzhE3S"
+  },
+  "descriptionCredits": {
+    "voice": [
+      "吱毛"
+    ],
+    "script": [
+      "灵念卿"
+    ],
+    "postproduction": [
+      "璃玲",
+      "谢华鑫"
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1zomdztEwD/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-22T07:46:29.402Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zomdztEwD",
+  "sourceSha256": "6b98812e7fcf83754f879be7563ebe5173d93fd8b35dbd1e9a20b9e4beb1327d",
+  "metadata": {
+    "bvid": "BV1zomdztEwD",
+    "title": "I Can't Wait.千问大小姐💗",
+    "owner": {
+      "name": "千问APP",
+      "mid": 3546929323575369
+    },
+    "pubdate": 1797497169,
+    "duration": 20
+  },
+  "descriptionSha256": "eaf0e490b883c49ec40c8436c285bee64bfbfccea8cdb3e9bcb0b97c59d5b9ce",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/a1ebc370413bcb55311933b9bac2507342332bb6.jpg",
+    "observedAt": "2026-12-22T07:46:30.506Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 294196,
+    "sha256": "f6be6d02a0797a94dd1fe70e2cc124f137b9b369fffe4910843e3b12d382bd81"
+  },
+  "scope": "Bilibili’s public video response matches the uploader, original title, publication time and listed cover, and provides a cumulative-like observation. Description credits remain scoped to the named works.",
+  "discovery": {
+    "path": "content/research/2026-12-22/ai-girl-weekly-009-source-review.json",
+    "sha256": "199373a9261d5e5dff8ad8b2f0adf65a1f1936a68f23b46d1bca1dd11ef97284",
+    "kind": "browser-metadata-extract",
+    "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/#work-BV1zomdztEwD"
+  },
+  "descriptionCredits": {
+    "music": [
+      "d0tc0mmie · I Can’t Wait feat. GUMI"
+    ]
+  }
+}

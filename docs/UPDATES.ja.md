@@ -234,6 +234,8 @@ AnimaVN の DeepSeek、Claude、Gemini、GPT、千問のキャラクターカー
 
 ### 🎵 楽曲
 
+千問アプリの短編「I Can’t Wait」から、d0tc0mmie 作曲、GUMI SV 歌唱の本家 MV にリンク。米粥のイラストと MV のクレジット、作者の原カバーを記録しました。 [楽曲ページ](https://selinlee.github.io/ai-moe-atlas/ja/songs/#i-cant-wait-gumi) · [本家 MV](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#bili-i-cant-wait-gumi-original)
+
 「人は猫」特集に、張卡斯の原曲の公開日（6月19日）と、蒙德砍壬の62秒の初期 DeepSeek 投稿（8月5日）を掲載。元のカバー画像と累計65,099件のいいね数を確認し、年表とランキングに追加しました。猫柚无无は GLM 版でこの投稿を参照元に挙げており、使われた収録音源は確認中です。 [《人是猫》](https://selinlee.github.io/ai-moe-atlas/ja/features/humans-are-cats/#branches) · [BV1KmMy6tEJd](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1kmmy6tejd) · [65,099](../content/research/2026-12-22/bilibili-cumulative-likes-december-22-mengde-early-humans-are-cats.json)
 
 鲸歌のオリジナル曲「夜里归我」の投稿とカバーを収録。MiMo 版「後會友期」のサムネイルを Bilibili で再確認しましたが取得できず、楽曲ページには許飛の原曲配信とジャケットを掲載しています。 [夜里归我](https://selinlee.github.io/ai-moe-atlas/ja/songs/#ye-li-gui-wo) · [後會友期](https://selinlee.github.io/ai-moe-atlas/ja/songs/#hou-hui-you-qi) · [再確認記録](../content/research/2026-12-20/mimo-hou-hui-you-qi-cover-recheck.json)
@@ -519,6 +521,14 @@ Workfine の制作回顧、カワムラ と Ali の AI 4コマなど、作者の
 <a id="animations"></a>
 
 ### 🎬 アニメ・動画二次創作
+
+12月23日は期限を迎えた動画190件を照会しました。Bilibili 公式の累計いいね数を187件更新し、3件はエラーを記録して前回の有効な観測を維持しました。ランキングは2,959件です。 [全ランキング](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation) · [12月23日の観測記録](../content/research/2026-12-23/bilibili-cumulative-likes-december-23-due-catalog.json)
+
+原投稿を再確認し、「梁聖と大きな魚、GPTがプレゼントを届ける」のタイトルとカバー、紫陌拾鳞と傻牛TVの表示名を更新しました。 [タイトルとカバー](../content/research/2026-12-23/bv1vcukz2ekv-public-metadata-recheck.json) · [紫陌拾鳞](../content/research/2026-12-23/bv1x9c5zyehw-public-metadata-recheck.json) · [傻牛TV](../content/research/2026-12-23/bv1z2cszfezv-public-metadata-recheck.json)
+
+『AI 娘週刊』第9号の25作品を確認して収録。原投稿の投稿者、カバー、Bilibili の累計いいね数と観測日を記録しました。週刊は発見の入口として使い、ランキングは Bilibili 公式の累計いいね数に従います。概要欄で確認できたキャラクター原案、楽曲、前作のクレジットも記録しました。 [『AI 娘週刊』第9号](https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/) · [全ランキング](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation) · [いいね数の記録](../content/research/2026-12-22/bilibili-cumulative-likes-december-22-weekly-009.json) · [Claude の前作の出典確認](../content/research/2026-12-22/claude-previous-gpt-63-post-reference.json)
+
+星落落_oi の「One Last Kiss」カバーを再確認。Bilibili から原投稿のカバーも、検索で見つかった第三者のアーカイブも取得できませんでした。前回の有効ないいね数を維持し、カバーは引き続き確認対象です。 [原投稿のデータ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1ir1tzmeis) · [カバーの再確認](../content/research/2026-12-22/one-last-kiss-original-and-archive-cover-recheck.json)
 
 12月22日に期日が来た146本を再確認し、137本の公式累計いいね数を更新。9本は前回の確認値を保持しました。ランキングと二次創作の分析には2,933本の観測値を反映。「お米のいたずら」は同じアカウント ID と投稿カバーを照合し、投稿者の表示名を 小龙娘开机了 から 紫陌拾鳞 に更新しました。 未ランクの候補18本も再確認し、いいね数は引き続き確認待ちです。 [二次創作の分析](https://selinlee.github.io/ai-moe-atlas/ja/analysis/) · [公式の記録](../content/research/2026-12-22/bilibili-cumulative-likes-december-22-due-catalog.json) · [投稿者の照合](../content/research/2026-12-22/bv1e9unzheld-publisher-name-recheck.json) · [候補の再確認](../content/research/2026-12-22/bilibili-cumulative-likes-december-22-tracked-candidates.json)
 

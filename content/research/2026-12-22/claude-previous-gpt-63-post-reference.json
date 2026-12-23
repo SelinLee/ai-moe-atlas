@@ -1,0 +1,28 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1WWywz6EMh/",
+  "accessedAt": "2026-12-22T07:49:15.027Z",
+  "httpStatus": 200,
+  "code": 0,
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1WWywz6EMh",
+  "sourceSha256": "a00ccb9db7e73a0c8c5df705f7d9361517408e57e4d6afde7e54551569583803",
+  "metadata": {
+    "bvid": "BV1WWywz6EMh",
+    "title": "【GPT-6.3】我逐帧分析了黑子改口的速度",
+    "owner": {
+      "name": "隔壁号的Claude",
+      "mid": 3747575094054452
+    },
+    "pubdate": 1797055200,
+    "duration": 115
+  },
+  "citedBy": {
+    "url": "https://www.bilibili.com/video/BV1M3UPzwEyo/",
+    "evidence": {
+      "path": "content/research/2026-12-22/bv1m3upzweyo.json",
+      "sha256": "ab2497b1264cf3f3ef11b7c1cf098b1b240d0828e991132ca276fd0ba84d34ce",
+      "kind": "browser-metadata-extract"
+    }
+  },
+  "scope": "The uploader cites this exact BV ID as the previous video, and both Bilibili responses identify the same uploader."
+}

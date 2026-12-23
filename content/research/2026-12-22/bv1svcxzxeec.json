@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1SVCXzxEEC/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-22T07:46:59.595Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SVCXzxEEC",
+  "sourceSha256": "784a58f5570f7419161bf7d0a25f6601de7082423b7e32818a5b7f4dc30826f6",
+  "metadata": {
+    "bvid": "BV1SVCXzxEEC",
+    "title": "只剩三分钟了，小鱼怎么还舍不得用这张券？",
+    "owner": {
+      "name": "ChatGPT龙娘驾到",
+      "mid": 3493086747429106
+    },
+    "pubdate": 1797241851,
+    "duration": 61
+  },
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/9f2d5129437ac43da4fdadb1920e918a1890ec24.jpg",
+    "observedAt": "2026-12-22T07:47:04.924Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 943067,
+    "sha256": "2a14d1573eb97b5b64ffe7277f31e19cabff8c79e84d6af31275b4ea47d9cb72"
+  },
+  "scope": "Bilibili’s public video response matches the uploader, original title, publication time and listed cover, and provides a cumulative-like observation. Description credits remain scoped to the named works.",
+  "discovery": {
+    "path": "content/research/2026-12-22/ai-girl-weekly-009-source-review.json",
+    "sha256": "199373a9261d5e5dff8ad8b2f0adf65a1f1936a68f23b46d1bca1dd11ef97284",
+    "kind": "browser-metadata-extract",
+    "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/#work-BV1SVCXzxEEC"
+  }
+}

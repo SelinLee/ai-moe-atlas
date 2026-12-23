@@ -1,0 +1,47 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1znU3zME94/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-22T07:45:55.694Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1znU3zME94",
+  "sourceSha256": "9bae583c7e71f2de29d9bedcc5a0ddfa5a00dde1fd79a9c584b7b3cfde9d0a05",
+  "metadata": {
+    "bvid": "BV1znU3zME94",
+    "title": "养了一只新的小肥鱼",
+    "owner": {
+      "name": "Yukyra",
+      "mid": 3747582195011300
+    },
+    "pubdate": 1797386898,
+    "duration": 85
+  },
+  "descriptionSha256": "f5592ff24cded601b60e678dc9ffddde72a43a8f123fefa5453c26586888990e",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/4806a8a21bd82d9a2a825fa50c40e01ecf442e96.jpg",
+    "observedAt": "2026-12-22T07:46:15.081Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 134346,
+    "sha256": "1920918c1eb6dca9361e64d3ff77bdff7322ea23f1af1fcf5131122e4f6ca068"
+  },
+  "scope": "Bilibili’s public video response matches the uploader, original title, publication time and listed cover, and provides a cumulative-like observation. Description credits remain scoped to the named works.",
+  "discovery": {
+    "path": "content/research/2026-12-22/ai-girl-weekly-009-source-review.json",
+    "sha256": "199373a9261d5e5dff8ad8b2f0adf65a1f1936a68f23b46d1bca1dd11ef97284",
+    "kind": "browser-metadata-extract",
+    "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/#work-BV1znU3zME94"
+  },
+  "descriptionCredits": {
+    "design": [
+      "这个刀子真甜"
+    ],
+    "music": [
+      "RJ Pasin · Sample this"
+    ]
+  }
+}

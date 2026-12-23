@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1c2UAzJEet/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-22T07:46:22.542Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1c2UAzJEet",
+  "sourceSha256": "96bf51a59b90a6af92ad2b2bdbfef818238f735482cec556dcebf0d083522b92",
+  "metadata": {
+    "bvid": "BV1c2UAzJEet",
+    "title": "梁子，GPT6.3 Astra都出来了",
+    "owner": {
+      "name": "二哥他怕痒",
+      "mid": 3546717408463187
+    },
+    "pubdate": 1797303724,
+    "duration": 128
+  },
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/6ed1a1ec643bb80d23783ac26e9f523edf251a66.jpg",
+    "observedAt": "2026-12-22T07:46:28.291Z",
+    "httpStatus": 200,
+    "width": 2048,
+    "height": 1152,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 167091,
+    "sha256": "95621fbfa4088a4a1be0bfbca40e676d8a466ac4526c4eb95b703d9c75af3d4c"
+  },
+  "scope": "Bilibili’s public video response matches the uploader, original title, publication time and listed cover, and provides a cumulative-like observation. Description credits remain scoped to the named works.",
+  "discovery": {
+    "path": "content/research/2026-12-22/ai-girl-weekly-009-source-review.json",
+    "sha256": "199373a9261d5e5dff8ad8b2f0adf65a1f1936a68f23b46d1bca1dd11ef97284",
+    "kind": "browser-metadata-extract",
+    "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/#work-BV1c2UAzJEet"
+  }
+}

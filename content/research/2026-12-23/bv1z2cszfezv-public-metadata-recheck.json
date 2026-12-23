@@ -1,0 +1,45 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1Z2CszFEZv/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Z2CszFEZv",
+  "bvid": "BV1Z2CszFEZv",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-23T13:12:09.061Z",
+  "sourceSha256": "a50c812cceb4117c7aa510a800c04e569b54368c41a314a9c3d6d6aa7e46bd85",
+  "descriptionSha256": "91ddca4c15f43bd69a8c4d3abf2cb778d5a5df2b416cbae9b6b4fb60933e96c1",
+  "metadata": {
+    "bvid": "BV1Z2CszFEZv",
+    "title": "谁家书桌养了9只AI娘啊！一摇糖罐全员抢疯，大肥鱼直接原形毕露？",
+    "owner": {
+      "mid": 2613717,
+      "name": "傻牛TV"
+    },
+    "pubdate": 1796978421,
+    "duration": 30
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/602d45b2c435aa416f9f23f810ce3082da2d6d06.jpg",
+    "httpStatus": 200,
+    "sha256": "51eb3075ff3f4076bbc2afbc26ca7e6409fddb1a2da27427197e5f339761871f",
+    "bytes": 551680,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "observedAt": "2026-12-23T13:12:11.451Z"
+  },
+  "previous": {
+    "title": "谁家书桌养了9只AI娘啊！一摇糖罐全员抢疯，大肥鱼直接原形毕露？",
+    "publisher": "大白42号",
+    "evidence": {
+      "path": "content/research/2026-12-14/bv1z2cszfezv-metadata-update.json",
+      "sha256": "4f53f37e2250f91a4c4c10d33f17df2dcc11930e7922f438a02cac38ca1e7781",
+      "kind": "browser-metadata-extract"
+    },
+    "cover": {
+      "url": "https://i0.hdslb.com/bfs/archive/602d45b2c435aa416f9f23f810ce3082da2d6d06.jpg",
+      "sha256": "51eb3075ff3f4076bbc2afbc26ca7e6409fddb1a2da27427197e5f339761871f"
+    }
+  },
+  "scope": "The official response identifies the same BV, uploader account and publication timestamp after a public title or display-name edit. The original cover and current cumulative likes were checked again."
+}

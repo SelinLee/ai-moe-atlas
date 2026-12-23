@@ -1,0 +1,46 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1DNCUzLE7L/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-22T07:46:31.735Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1DNCUzLE7L",
+  "sourceSha256": "2787892d680ba454d34f1669406e3e1569e01c1de51eef12e2893642ea20d8c8",
+  "metadata": {
+    "bvid": "BV1DNCUzLE7L",
+    "title": "龙娘：我王者归来，更新后无敌~",
+    "owner": {
+      "name": "包包的大肥鲸",
+      "mid": 3747577931501184
+    },
+    "pubdate": 1797183902,
+    "duration": 28
+  },
+  "descriptionSha256": "81e549f371e8badfb875c27072c6141a887edbfbce296bd5c3ae1ff72f97df27",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/f6e70770f6b228adc04af154306954bdb00c0839.jpg",
+    "observedAt": "2026-12-22T07:46:33.158Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 303347,
+    "sha256": "07dea53e7259104c67ed03f805decbb2b6549905979315c91720f15c902d3195"
+  },
+  "scope": "Bilibili’s public video response matches the uploader, original title, publication time and listed cover, and provides a cumulative-like observation. Description credits remain scoped to the named works.",
+  "discovery": {
+    "path": "content/research/2026-12-22/ai-girl-weekly-009-source-review.json",
+    "sha256": "199373a9261d5e5dff8ad8b2f0adf65a1f1936a68f23b46d1bca1dd11ef97284",
+    "kind": "browser-metadata-extract",
+    "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/#work-BV1DNCUzLE7L"
+  },
+  "descriptionCredits": {
+    "design": [
+      "ZipZipPipe",
+      "上善无形",
+      "这个刀子真甜"
+    ]
+  }
+}

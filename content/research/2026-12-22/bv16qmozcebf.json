@@ -1,0 +1,45 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV16qmozcEbF/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-22T07:46:22.542Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV16qmozcEbF",
+  "sourceSha256": "2626b5e17725698dcfc1540c9183367aca30a65ad1b40560c6ecf2f02df2e23c",
+  "metadata": {
+    "bvid": "BV16qmozcEbF",
+    "title": "12月的国模就像这样",
+    "owner": {
+      "name": "暮之鸣",
+      "mid": 38871361
+    },
+    "pubdate": 1797501600,
+    "duration": 79
+  },
+  "descriptionSha256": "b64e5da7e5fddcf8b408758180053476afc84e5eee5451db01a147ec489d98cf",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/4d3be1726501bbcc807cb93d036aac1f94c85ab8.jpg",
+    "observedAt": "2026-12-22T07:46:28.296Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 213515,
+    "sha256": "bb23fc7604bd4e525087f1fa442b6923f05f7ff86f2d4c5d7b2fe9ebced25027"
+  },
+  "scope": "Bilibili’s public video response matches the uploader, original title, publication time and listed cover, and provides a cumulative-like observation. Description credits remain scoped to the named works.",
+  "discovery": {
+    "path": "content/research/2026-12-22/ai-girl-weekly-009-source-review.json",
+    "sha256": "199373a9261d5e5dff8ad8b2f0adf65a1f1936a68f23b46d1bca1dd11ef97284",
+    "kind": "browser-metadata-extract",
+    "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/#work-BV16qmozcEbF"
+  },
+  "descriptionCredits": {
+    "design": [
+      "这个刀子真甜",
+      "ZipZipPipe"
+    ]
+  }
+}

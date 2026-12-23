@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1iNUYzZEfY/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-22T07:46:34.264Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1iNUYzZEfY",
+  "sourceSha256": "d59be34f01c43e1d26bb941f40995605474dbdc26d71bb12af4473ab9f2f13a4",
+  "metadata": {
+    "bvid": "BV1iNUYzZEfY",
+    "title": "祖安文豪Grok",
+    "owner": {
+      "name": "翰弟-AIGC",
+      "mid": 1894538
+    },
+    "pubdate": 1797572722,
+    "duration": 130
+  },
+  "descriptionSha256": "d899b7debde7e10d5c9aa855ec2656cf1d929053bff53269afa8e3894da112a6",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/229c182a9bab3b169cc9e7f914538c421c67d38c.jpg",
+    "observedAt": "2026-12-22T07:46:35.607Z",
+    "httpStatus": 200,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 361854,
+    "sha256": "17f379a5f2a3dd95696fce79dddfa28f46a2c3e0318b0149e2b6ec2e447ae87e"
+  },
+  "scope": "Bilibili’s public video response matches the uploader, original title, publication time and listed cover, and provides a cumulative-like observation. Description credits remain scoped to the named works.",
+  "discovery": {
+    "path": "content/research/2026-12-22/ai-girl-weekly-009-source-review.json",
+    "sha256": "199373a9261d5e5dff8ad8b2f0adf65a1f1936a68f23b46d1bca1dd11ef97284",
+    "kind": "browser-metadata-extract",
+    "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/#work-BV1iNUYzZEfY"
+  }
+}

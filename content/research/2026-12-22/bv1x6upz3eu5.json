@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1X6UPz3EU5/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-22T07:46:34.264Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1X6UPz3EU5",
+  "sourceSha256": "142c94f7b6acaa6a79234ab3ebb1963d17df8a2ec421548ab2db33826e83d3bb",
+  "metadata": {
+    "bvid": "BV1X6UPz3EU5",
+    "title": "gemini展示超绝活人感，使我无法辨别是演的还是真的",
+    "owner": {
+      "name": "罗教授不是歌手",
+      "mid": 198256343
+    },
+    "pubdate": 1797322658,
+    "duration": 28
+  },
+  "descriptionSha256": "c21796ead4c74ed7902251db1d24a55653759a35b16e75ed0b5dd70816de0ded",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/fbdaa12368ecf130ec74b9aabc7490ebf2a00649.jpg",
+    "observedAt": "2026-12-22T07:46:35.298Z",
+    "httpStatus": 200,
+    "width": 1728,
+    "height": 972,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 103478,
+    "sha256": "f895a9d9727da88ace144df65b7036cc5c962f067049fd50b7eb2d3f6944fb93"
+  },
+  "scope": "Bilibili’s public video response matches the uploader, original title, publication time and listed cover, and provides a cumulative-like observation. Description credits remain scoped to the named works.",
+  "discovery": {
+    "path": "content/research/2026-12-22/ai-girl-weekly-009-source-review.json",
+    "sha256": "199373a9261d5e5dff8ad8b2f0adf65a1f1936a68f23b46d1bca1dd11ef97284",
+    "kind": "browser-metadata-extract",
+    "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/#work-BV1X6UPz3EU5"
+  }
+}

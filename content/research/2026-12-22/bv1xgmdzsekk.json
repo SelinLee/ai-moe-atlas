@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1xgmDzsEkk/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-22T07:46:57.335Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1xgmDzsEkk",
+  "sourceSha256": "48dfb0fb8722ce164b35a66ac9f28550f7201f75d036ea6ab1193e56432056ee",
+  "metadata": {
+    "bvid": "BV1xgmDzsEkk",
+    "title": "投石专业研究生学位授予现场",
+    "owner": {
+      "name": "嘉吉明单",
+      "mid": 84877431
+    },
+    "pubdate": 1797425104,
+    "duration": 16
+  },
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/2b7196dab76db0d07a2562630aff6031923e1716.jpg",
+    "observedAt": "2026-12-22T07:46:58.117Z",
+    "httpStatus": 200,
+    "width": 720,
+    "height": 405,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 38605,
+    "sha256": "caedff17d09978c741418c274421efbb582c10ac56b4a5800baab73aee6cdad4"
+  },
+  "scope": "Bilibili’s public video response matches the uploader, original title, publication time and listed cover, and provides a cumulative-like observation. Description credits remain scoped to the named works.",
+  "discovery": {
+    "path": "content/research/2026-12-22/ai-girl-weekly-009-source-review.json",
+    "sha256": "199373a9261d5e5dff8ad8b2f0adf65a1f1936a68f23b46d1bca1dd11ef97284",
+    "kind": "browser-metadata-extract",
+    "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/#work-BV1xgmDzsEkk"
+  }
+}

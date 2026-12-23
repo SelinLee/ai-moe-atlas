@@ -234,6 +234,8 @@ Compare how different authors write a character’s voice and reactions. Both ZC
 
 ### 🎵 Songs
 
+Linked the Qwen app short I Can’t Wait to the original music video by d0tc0mmie with GUMI SV vocals. Recorded the artwork and MV credits for 米粥 and the creator’s original cover. [Song entry](https://selinlee.github.io/ai-moe-atlas/en/songs/#i-cant-wait-gumi) · [Original MV](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#bili-i-cant-wait-gumi-original)
+
 The Humans Are Cats feature now dates 张卡斯’s original release to June 19 and identifies the 62-second DeepSeek video 蒙德砍壬 posted on August 5. The early upload joins the timeline and ranking with its original cover and 65,099 official cumulative likes. 猫柚无无 cites it as a reference for the GLM cover. The recording used in that cover remains unconfirmed. [《人是猫》](https://selinlee.github.io/ai-moe-atlas/en/features/humans-are-cats/#branches) · [BV1KmMy6tEJd](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1kmmy6tejd) · [65,099](../content/research/2026-12-22/bilibili-cumulative-likes-december-22-mengde-early-humans-are-cats.json)
 
 Added 鲸歌’s original upload and cover for Ye Li Gui Wo. The Bilibili API still did not supply a thumbnail for the MiMo cover of Hou Hui You Qi. The song page links Xu Fei’s original release and artwork. [Ye Li Gui Wo](https://selinlee.github.io/ai-moe-atlas/en/songs/#ye-li-gui-wo) · [Hou Hui You Qi](https://selinlee.github.io/ai-moe-atlas/en/songs/#hou-hui-you-qi) · [Cover recheck](../content/research/2026-12-20/mimo-hou-hui-you-qi-cover-recheck.json)
@@ -519,6 +521,14 @@ Six Gemini side stories by 萤火之森QWQ have been verified, including the cre
 <a id="animations"></a>
 
 ### 🎬 Animation & fan videos
+
+On December 23, 190 due videos were checked. 187 received new official Bilibili cumulative-like counts, and 3 kept their last valid observation with the API failure recorded. The ranking has 2,959 videos. [Full ranking](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation) · [December 23 snapshot](../content/research/2026-12-23/bilibili-cumulative-likes-december-23-due-catalog.json)
+
+Rechecked the original uploads and updated the title and cover for “Liang, Fat Fish and GPT Deliver Gifts” and the uploader names 紫陌拾鳞 and 傻牛TV. [Title and cover](../content/research/2026-12-23/bv1vcukz2ekv-public-metadata-recheck.json) · [紫陌拾鳞](../content/research/2026-12-23/bv1x9c5zyehw-public-metadata-recheck.json) · [傻牛TV](../content/research/2026-12-23/bv1z2cszfezv-public-metadata-recheck.json)
+
+Added all 25 works from AI Girl Weekly No. 9. Each record includes the original uploader, cover, cumulative Bilibili likes and observation date. The weekly issue serves as a discovery index. The ranking uses Bilibili’s official cumulative likes. Credits in the upload descriptions identify character references, music and earlier videos. [AI Girl Weekly No. 9](https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/) · [Full ranking](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation) · [Likes snapshot](../content/research/2026-12-22/bilibili-cumulative-likes-december-22-weekly-009.json) · [Source check for Claude’s earlier upload](../content/research/2026-12-22/claude-previous-gpt-63-post-reference.json)
+
+Rechecked 星落落_oi’s cover of One Last Kiss. The public Bilibili endpoint returned neither the original artwork nor the third-party archive indexed in search. The previous valid like count remains on the chart while the cover is pending. [Original upload record](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1ir1tzmeis) · [Cover recheck](../content/research/2026-12-22/one-last-kiss-original-and-archive-cover-recheck.json)
 
 On December 22, 137 of the 146 scheduled videos returned new official cumulative like counts. Nine kept the last verified values. The ranking and analysis now use 2,933 ranked videos. The uploader of The Rice Prank now appears as 紫陌拾鳞, previously 小龙娘开机了, verified against the same account ID and upload cover. All 18 unranked candidates were also rechecked and still await verified like counts. [Fan work analysis](https://selinlee.github.io/ai-moe-atlas/en/analysis/) · [Official snapshot](../content/research/2026-12-22/bilibili-cumulative-likes-december-22-due-catalog.json) · [Uploader review](../content/research/2026-12-22/bv1e9unzheld-publisher-name-recheck.json) · [Candidate recheck](../content/research/2026-12-22/bilibili-cumulative-likes-december-22-tracked-candidates.json)
 

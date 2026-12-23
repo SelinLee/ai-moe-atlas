@@ -1,0 +1,45 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1VcUKz2Ekv/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1VcUKz2Ekv",
+  "bvid": "BV1VcUKz2Ekv",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-23T13:12:05.511Z",
+  "sourceSha256": "534ac2fcd1dc465ce789e584678694537ce03c6bb22c2eda273abf9c1ce91e78",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "metadata": {
+    "bvid": "BV1VcUKz2Ekv",
+    "title": "梁圣带大肥鱼和GPT送礼物【AI整活放映厅】",
+    "owner": {
+      "mid": 701790342,
+      "name": "恶之魔法少女"
+    },
+    "pubdate": 1797309234,
+    "duration": 210
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/6ef82f1513bc6639d919d5bba79ebb9ee0598f17.jpg",
+    "httpStatus": 200,
+    "sha256": "09be495fce28d74ddb70e45854beafafcb645c5e9ff3fac55aaa3071feca0c9d",
+    "bytes": 251705,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "observedAt": "2026-12-23T13:12:06.083Z"
+  },
+  "previous": {
+    "title": "梁圣带大肥鱼和GPT送圣诞礼物【AI整活放映厅】",
+    "publisher": "恶之魔法少女",
+    "evidence": {
+      "path": "content/research/2026-12-17/bv1vcukz2ekv-music-source.json",
+      "kind": "browser-metadata-extract",
+      "sha256": "890dae12a71bb0a20f5b9feeefb35dbb5cd29e9a90fdece10bb2da2bd8b66adc"
+    },
+    "cover": {
+      "url": "https://i1.hdslb.com/bfs/archive/66e62f00ee4046c82bb05ed5d9be043bc51d7311.jpg",
+      "sha256": "160774aacdee86b0bcb1d440ffd2facf7db865ea6a6f10d60e0b90a92e94266c"
+    }
+  },
+  "scope": "The official response identifies the same BV, uploader account and publication timestamp after a public title or display-name edit. The original cover and current cumulative likes were checked again."
+}

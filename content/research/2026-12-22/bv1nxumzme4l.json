@@ -1,0 +1,64 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1NxUMzME4L/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-22T07:46:51.999Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1NxUMzME4L",
+  "sourceSha256": "317fa6ad65fa6dca7200c58768334e0f99dd50c5497f6e290ea00d8f073b9a02",
+  "metadata": {
+    "bvid": "BV1NxUMzME4L",
+    "title": "Claude锐评要被AI替代的职业",
+    "owner": {
+      "name": "离家出走的Claude",
+      "mid": 3747573714128352
+    },
+    "pubdate": 1797349632,
+    "duration": 331
+  },
+  "descriptionSha256": "c905e05cf3e84f1f619cd5cda72f54bf580d8cb39628c1f1fa9047de32687501",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/25b46570f128c321da7ce6dd077f48a1937cf59b.jpg",
+    "observedAt": "2026-12-22T07:46:53.295Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 268553,
+    "sha256": "786c7e47e0a44980d703a29de3923f9ff1349676f7e6d429f9292f87bf5515c3"
+  },
+  "scope": "Bilibili’s public video response matches the uploader, original title, publication time and listed cover, and provides a cumulative-like observation. Description credits remain scoped to the named works.",
+  "discovery": {
+    "path": "content/research/2026-12-22/ai-girl-weekly-009-source-review.json",
+    "sha256": "199373a9261d5e5dff8ad8b2f0adf65a1f1936a68f23b46d1bca1dd11ef97284",
+    "kind": "browser-metadata-extract",
+    "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/#work-BV1NxUMzME4L"
+  },
+  "musicPublisher": {
+    "url": "https://incompetech.com/wordpress/2015/04/daily-beetle/",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-22T07:51:55.310Z",
+    "sha256": "78d4cb4625adcc40d7051821677612b043ed8cc6704dfdf2711148fd0b96c280",
+    "isrc": "USUAN1500025"
+  },
+  "descriptionCredits": {
+    "design": [
+      "ZipZipPipe"
+    ],
+    "music": [
+      "Kevin MacLeod · Daily Beetle"
+    ],
+    "termsReportedByUploader": [
+      {
+        "appliesTo": "ZipZipPipe’s character design reference",
+        "license": "CC BY-NC-SA 4.0"
+      },
+      {
+        "appliesTo": "Daily Beetle by Kevin MacLeod",
+        "license": "CC BY 4.0"
+      }
+    ]
+  }
+}

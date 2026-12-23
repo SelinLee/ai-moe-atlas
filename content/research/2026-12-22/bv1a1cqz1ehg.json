@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1A1CQz1EHG/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-22T07:46:36.715Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1A1CQz1EHG",
+  "sourceSha256": "91b7303e14edabbc5860766813f9d0a6418bb120c375b9f73c276324c752de1f",
+  "metadata": {
+    "bvid": "BV1A1CQz1EHG",
+    "title": "我家的摄像头坏了",
+    "owner": {
+      "name": "heller菌",
+      "mid": 3035121
+    },
+    "pubdate": 1797219000,
+    "duration": 33
+  },
+  "descriptionSha256": "e3024e8c51602712bc8f58f408f92f0cf8c4640aff4542b6c43afcd2ed43e347",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/2ac612da04a8e92cc02858d0edf48738dcf11db6.jpg",
+    "observedAt": "2026-12-22T07:46:50.891Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 483299,
+    "sha256": "7371a61eb8f426741f55d93fab7d61c93a2f4d1627e7f90ca354beebe1fa4227"
+  },
+  "scope": "Bilibili’s public video response matches the uploader, original title, publication time and listed cover, and provides a cumulative-like observation. Description credits remain scoped to the named works.",
+  "discovery": {
+    "path": "content/research/2026-12-22/ai-girl-weekly-009-source-review.json",
+    "sha256": "199373a9261d5e5dff8ad8b2f0adf65a1f1936a68f23b46d1bca1dd11ef97284",
+    "kind": "browser-metadata-extract",
+    "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/#work-BV1A1CQz1EHG"
+  }
+}

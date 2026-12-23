@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV12XUwzsEmr/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-22T07:46:57.334Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV12XUwzsEmr",
+  "sourceSha256": "b11e2f31e7d30b3347a8ec4427248614c39818afc4b668f82f6011a37d68e093",
+  "metadata": {
+    "bvid": "BV12XUwzsEmr",
+    "title": "DeepSeek刚更新，让她证个黎曼猜想热个身……【AI整活放映厅】",
+    "owner": {
+      "name": "夜渊梦",
+      "mid": 404096975
+    },
+    "pubdate": 1797302700,
+    "duration": 31
+  },
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/98cd4e4051bcc79a5023951dadc1d19288536bf5.jpg",
+    "observedAt": "2026-12-22T07:46:58.490Z",
+    "httpStatus": 200,
+    "width": 1279,
+    "height": 719,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 102567,
+    "sha256": "105f656bc05f3c223a12c7492fb71050362def45a4946b4f25be105b5c7974f3"
+  },
+  "scope": "Bilibili’s public video response matches the uploader, original title, publication time and listed cover, and provides a cumulative-like observation. Description credits remain scoped to the named works.",
+  "discovery": {
+    "path": "content/research/2026-12-22/ai-girl-weekly-009-source-review.json",
+    "sha256": "199373a9261d5e5dff8ad8b2f0adf65a1f1936a68f23b46d1bca1dd11ef97284",
+    "kind": "browser-metadata-extract",
+    "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/#work-BV12XUwzsEmr"
+  }
+}

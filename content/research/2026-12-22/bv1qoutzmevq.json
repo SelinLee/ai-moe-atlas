@@ -1,0 +1,44 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1qoUtzmEVQ/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-22T07:46:59.596Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1qoUtzmEVQ",
+  "sourceSha256": "55fd2eb48cdf450422aabff3fefc6ee6cfb0a6a3d32b80bb852e08dac064a17e",
+  "metadata": {
+    "bvid": "BV1qoUtzmEVQ",
+    "title": "大肥鱼游泳",
+    "owner": {
+      "name": "哦鲸鲸日常",
+      "mid": 238606023
+    },
+    "pubdate": 1797547215,
+    "duration": 31
+  },
+  "descriptionSha256": "27952bd50fed7163319c52962c7b0aaa54b69dfa45f6b4b34275e5d7a452f972",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/f69a63c9cba176d8dd23308605ec36b41853c012.jpg",
+    "observedAt": "2026-12-22T07:47:07.351Z",
+    "httpStatus": 200,
+    "width": 1024,
+    "height": 576,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 262548,
+    "sha256": "28e649a3a91b589aeca6b50b6179758da7964a548bf65ced44debff36715b9b6"
+  },
+  "scope": "Bilibili’s public video response matches the uploader, original title, publication time and listed cover, and provides a cumulative-like observation. Description credits remain scoped to the named works.",
+  "discovery": {
+    "path": "content/research/2026-12-22/ai-girl-weekly-009-source-review.json",
+    "sha256": "199373a9261d5e5dff8ad8b2f0adf65a1f1936a68f23b46d1bca1dd11ef97284",
+    "kind": "browser-metadata-extract",
+    "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/#work-BV1qoUtzmEVQ"
+  },
+  "descriptionCredits": {
+    "design": [
+      "哦鲸鲸"
+    ]
+  }
+}

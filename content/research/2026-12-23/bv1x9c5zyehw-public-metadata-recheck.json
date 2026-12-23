@@ -1,0 +1,45 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1x9C5zyEHW/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1x9C5zyEHW",
+  "bvid": "BV1x9C5zyEHW",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-23T13:12:09.060Z",
+  "sourceSha256": "8a2892701c14f588262a0016c1a019bd0bc12abf0b8cfae7d0f3c9b160773611",
+  "descriptionSha256": "66e2f72626d032d530834e4d373df910d0b1314a58a962838bc3f3cac28d3ce3",
+  "metadata": {
+    "bvid": "BV1x9C5zyEHW",
+    "title": "大肥鱼，有尾巴就不能躺着刷手机咯",
+    "owner": {
+      "mid": 490267321,
+      "name": "紫陌拾鳞"
+    },
+    "pubdate": 1796959200,
+    "duration": 26
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/724666cba14f2dcfb58fcb78f9c3243d2c73f9c4.jpg",
+    "httpStatus": 200,
+    "sha256": "601162763f7c10ae50e1a60c19f7afe8272cede32397d54c073d44eb275128b3",
+    "bytes": 304134,
+    "width": 1664,
+    "height": 936,
+    "format": "jpeg",
+    "observedAt": "2026-12-23T13:12:09.839Z"
+  },
+  "previous": {
+    "title": "大肥鱼，有尾巴就不能躺着刷手机咯",
+    "publisher": "小龙娘开机了",
+    "evidence": {
+      "path": "content/research/2026-12-11/bv1x9c5zyehw.json",
+      "kind": "browser-metadata-extract",
+      "sha256": "87ff284368b199fbc8f88b0d032afcd12bed9d96df2e70281d2dabdddec58042"
+    },
+    "cover": {
+      "url": "https://i0.hdslb.com/bfs/archive/724666cba14f2dcfb58fcb78f9c3243d2c73f9c4.jpg",
+      "sha256": "601162763f7c10ae50e1a60c19f7afe8272cede32397d54c073d44eb275128b3"
+    }
+  },
+  "scope": "The official response identifies the same BV, uploader account and publication timestamp after a public title or display-name edit. The original cover and current cumulative likes were checked again."
+}

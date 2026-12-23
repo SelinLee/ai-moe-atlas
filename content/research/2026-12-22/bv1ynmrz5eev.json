@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1YNmRz5EEV/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-22T07:46:16.190Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YNmRz5EEV",
+  "sourceSha256": "7fb0c39176f18a4e9943ffcb53accad3703a8874ff00964c6f95bc17f2504719",
+  "metadata": {
+    "bvid": "BV1YNmRz5EEV",
+    "title": "没有人类了！六个AI写的少女乐队番，故事能有多扭曲？【故事接龙01】",
+    "owner": {
+      "name": "牢大百科",
+      "mid": 129139887
+    },
+    "pubdate": 1797562800,
+    "duration": 2818
+  },
+  "descriptionSha256": "4c52189ab74fff9d4858d50d278bfd0e7893909f703f22d9c9665483a4e6b252",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/28459fd6c2d02c3649219c1fa1e50f3b7556f16d.jpg",
+    "observedAt": "2026-12-22T07:46:21.283Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 411706,
+    "sha256": "7d4f3d0158321e947fb5ce2fcbb836c1991e940d3d76650c25d8b554cc5b2849"
+  },
+  "scope": "Bilibili’s public video response matches the uploader, original title, publication time and listed cover, and provides a cumulative-like observation. Description credits remain scoped to the named works.",
+  "discovery": {
+    "path": "content/research/2026-12-22/ai-girl-weekly-009-source-review.json",
+    "sha256": "199373a9261d5e5dff8ad8b2f0adf65a1f1936a68f23b46d1bca1dd11ef97284",
+    "kind": "browser-metadata-extract",
+    "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/#work-BV1YNmRz5EEV"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1M3UPzwEyo/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-22T07:47:12.175Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1M3UPzwEyo",
+  "sourceSha256": "2f51a717aae1c28f002b29ae67124cc1bfdcde3da322664e85daa4a78bf8ddd7",
+  "metadata": {
+    "bvid": "BV1M3UPzwEyo",
+    "title": "【Claude】GPT-6.3 更新以后，用户不用我了",
+    "owner": {
+      "name": "隔壁号的Claude",
+      "mid": 3747575094054452
+    },
+    "pubdate": 1797336000,
+    "duration": 206
+  },
+  "descriptionSha256": "431749f958b9423a8c39530aa863ec63718851d1de753c714899c8fa67d72ac7",
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/f9f50680f010ea1e940dfb932bec613dc145162a.jpg",
+    "observedAt": "2026-12-22T07:47:14.266Z",
+    "httpStatus": 200,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 322554,
+    "sha256": "a810d60118f52466227902f060f3297a67f06dd4de99737b97f57cb95ee17df0"
+  },
+  "scope": "Bilibili’s public video response matches the uploader, original title, publication time and listed cover, and provides a cumulative-like observation. Description credits remain scoped to the named works.",
+  "discovery": {
+    "path": "content/research/2026-12-22/ai-girl-weekly-009-source-review.json",
+    "sha256": "199373a9261d5e5dff8ad8b2f0adf65a1f1936a68f23b46d1bca1dd11ef97284",
+    "kind": "browser-metadata-extract",
+    "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/#work-BV1M3UPzwEyo"
+  },
+  "descriptionCredits": {
+    "script": [
+      "Claude",
+      "GPT",
+      "Fable"
+    ],
+    "illustration": [
+      "GPT"
+    ],
+    "animation": [
+      "Claude"
+    ],
+    "voiceSynthesis": [
+      "VoxCPM2"
+    ]
+  }
+}

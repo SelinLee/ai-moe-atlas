@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV18dCXzoEtd/",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-22T07:46:54.401Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV18dCXzoEtd",
+  "sourceSha256": "bb65b3bb652ea0f75cc6eb5b00aa76a2804a6c52dfd5039ece6b631e9d859c76",
+  "metadata": {
+    "bvid": "BV18dCXzoEtd",
+    "title": "第200次离家出走的大肥鱼",
+    "owner": {
+      "name": "是余声",
+      "mid": 1930895776
+    },
+    "pubdate": 1797234491,
+    "duration": 506
+  },
+  "descriptionSha256": "4364b11a3e969881453e98542a058a74c124e17f08ffa790ceff86bbdee60694",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/3ebebdaeb5d5759ddd6efcf65e0d06345ebf72a9.jpg",
+    "observedAt": "2026-12-22T07:46:55.974Z",
+    "httpStatus": 200,
+    "width": 1142,
+    "height": 642,
+    "format": "jpeg",
+    "usable": true,
+    "bytes": 42292,
+    "sha256": "dad189ff1f8df4e3aa53d39d613ec2b2996405068aa3f02007063dba9d673742"
+  },
+  "scope": "Bilibili’s public video response matches the uploader, original title, publication time and listed cover, and provides a cumulative-like observation. Description credits remain scoped to the named works.",
+  "discovery": {
+    "path": "content/research/2026-12-22/ai-girl-weekly-009-source-review.json",
+    "sha256": "199373a9261d5e5dff8ad8b2f0adf65a1f1936a68f23b46d1bca1dd11ef97284",
+    "kind": "browser-metadata-extract",
+    "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/",
+    "anchor": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/#work-BV18dCXzoEtd"
+  }
+}
