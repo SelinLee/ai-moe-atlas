@@ -644,6 +644,7 @@ const publisherArticleImageOrigins = new Map([
   ['https://anxmusic.lnk.to', ['https://linkstorage.linkfire.com']],
   ['https://majotabi.jp', ['https://majotabi.jp']],
   ['https://chaim-videogames.itch.io', ['https://img.itch.zone']],
+  ['https://aihikiyose.com', ['https://static.readdy.ai']],
   ['https://www.cho-kaguyahime.com', ['https://www.cho-kaguyahime.com']],
   ['https://manosaba.com', ['https://storage.googleapis.com']],
   ['https://xn--pssy23gqgbz2d718b.com', ['https://img.xn--pssy23gqgbz2d718b.com']],
@@ -1250,6 +1251,19 @@ async function matchesProjectPublication(cover, record) {
           declaration.alt!=="Miku'n POP - Vocaloid" || declaration.withinReply!==false ||
           declaration.observedSrc!==cover.imageUrl || source.image.finalUrl!==cover.imageUrl ||
           !/^\/[\w=-]+\/original\/[\w-]+\.png$/.test(declared?.pathname)) return false;
+    }
+    if (page?.origin==='https://aihikiyose.com') {
+      const earlier=await readEvidence(record.evidence,resourceRoot);
+      const roster=earlier.roster;
+      if (!direct || page.pathname!=='/' || page.search || page.hash || earlier.url!==record.url ||
+          earlier.publisher!==record.publisher || earlier.creatorSite?.sha256!==cover.sourceSha256 ||
+          earlier.creatorProfile!=='https://note.com/links_lt' ||
+          !earlier.creatorCredit?.startsWith('©'+record.publisher) ||
+          !/^\/image\/[0-9a-f]{32}\/[0-9a-f]{32}\.png$/.test(declared?.pathname) ||
+          roster?.url!==cover.imageUrl || roster.sha256!==cover.sha256 ||
+          roster.bytes!==cover.bytes || roster.width!==cover.width || roster.height!==cover.height ||
+          declaration?.kind!=='body-image' || declaration.alt!==roster.name ||
+          declaration.observedSrc!==cover.imageUrl || source.image.finalUrl!==cover.imageUrl) return false;
     }
     if (cover.sourceKind==='publisher-model-preview') {
       const earlier=await readEvidence(record.evidence,resourceRoot);

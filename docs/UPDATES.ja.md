@@ -458,6 +458,8 @@ Mao绒绒家园 と 狐宫静 の Live2D 原投稿を追加し、神宫凉子 �
 
 ### 📖 漫画と連載
 
+りんくすの「月詠学園」作者サイトを追加。過去回24話、9人の紹介画像、note連載へ案内する。収録済み8人のページにも各画像の出典を追加し、画像の個別利用条件は確認中。 [月詠学園の作者サイト項目](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#links-lt-tsukuyomi-creator-site) · [過去回アーカイブ](https://aihikiyose.com/archive)
+
 りんくすの「月詠学園」4コマ4本と、カワムラのヨシダのクリスマス編、テセウスの船のエッセイ、街の変化を描く漫画を追加。4件とも作者の元記事と公開カバーを掲載し、画像の利用条件は引き続き確認中。 [月詠学園](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#links-lt-tsukuyomi-after-a-setback) · [ヨシダのクリスマス編](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-yoshida-chibi-automated-christmas) · [テセウスの船](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-yoshida-ship-of-theseus) · [街の変化](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-yoshida-neighborhood-changes)
 
 カワムラの「古本屋のクリスマス」とねんころの「そらちゃん失業日記」番外編を追加。元記事、カバー、関連作品に案内。クリスマス編には作者が埋め込んだ動画2本へのリンクを掲載。 [クリスマス編](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-yoshida-christmas-adaptation) · [失業日記番外編](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#nenkoro-sora-unemployment-special)
@@ -975,6 +977,8 @@ Hermes ペットと macOS スプライト版などを固定版の資料ととも
 <a id="sources"></a>
 
 ### 📚 作者の作品と出典
+
+甶丶の Amazon Ergo 娘のクリスマス衣装「極地特急の車掌」を追加し、幻想版原設定へ紐付けた。1344 × 1792 の原画と CC BY-NC-SA 4.0 の作者表記を確認。Amazon スマイル要素には別途利用条件がある。 [Amazon Ergo 娘のクリスマス原画](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-amazon-ergo-polar-express) · [原画と許諾の照合](../content/research/2026-12-24/fuh-amazon-ergo-polar-express.json)
 
 せんぴびがAIメンバー4人をオリジナルの擬人化と明記した記事を追加。の～とんとぷれきしの立ち絵は収録済みの原記事のファイルとハッシュが一致し、両キャラクターページから記事を参照できる。画像は作者の公開先へ案内する。 [作者の立ち絵](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#senpibi-ai-cast-author-portraits) · [の～とん](https://selinlee.github.io/ai-moe-atlas/ja/characters/senpibi-notebook-nooton/) · [ぷれきし](https://selinlee.github.io/ai-moe-atlas/ja/characters/senpibi-perplexity-prekishi/) · [原画像とクレジットの照合](../content/research/2026-12-24/senpibi-ai-cast-author-portraits.json)
 

@@ -458,6 +458,8 @@ Browse creators’ releases by format and check modeling or rigging credits and 
 
 ### 📖 Comics & serials
 
+Added Links’ Tsukuyomi Academy creator site, with 24 past chapters, nine creator-published portrait URLs and the note serial. Eight existing character pages link their portraits. Permission for separate artwork use awaits confirmation. [Tsukuyomi Academy source entry](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#links-lt-tsukuyomi-creator-site) · [Chapter archive](https://aihikiyose.com/archive)
+
 Links’ Tsukuyomi Academy adds a set of four school strips. Kawamura’s Yoshida catalog adds a Christmas comic, a Ship of Theseus essay and a comic about neighborhood changes. All four entries link the creator’s original post and public cover. Artwork usage terms await confirmation. [Tsukuyomi Academy](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#links-lt-tsukuyomi-after-a-setback) · [Yoshida Christmas comic](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#kawamura-yoshida-chibi-automated-christmas) · [Ship of Theseus](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#kawamura-yoshida-ship-of-theseus) · [Neighborhood changes](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#kawamura-yoshida-neighborhood-changes)
 
 Added Kawamura’s Christmas at the Used Bookshop and Nenkoro’s Sora’s Unemployment Diary special, with the original articles, covers and related publications. The Christmas entry links two videos embedded by the author. [Christmas comic and videos](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#kawamura-yoshida-christmas-adaptation) · [Sora’s special](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#nenkoro-sora-unemployment-special)
@@ -975,6 +977,8 @@ The LFS hashes for all 106 Whale Girl animations in the pinned seven-character p
 <a id="sources"></a>
 
 ### 📚 Creator works & sources
+
+Added Fuzhu’s Polar Express outfit for Amazon Ergo and linked it to the original fantasy design. The 1344 × 1792 illustration and its CC BY-NC-SA 4.0 declaration are documented. The Amazon smile elements carry separate rights. [Amazon Ergo Christmas original](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-amazon-ergo-polar-express) · [File and license evidence](../content/research/2026-12-24/fuh-amazon-ergo-polar-express.json)
 
 Senpibi identifies four characters as original AI personifications in a new source entry. The portraits for Nōton and Prekishi match the previously cataloged original files by hash, and both character pages now link to the article. Artwork remains available through the creator’s links. [Creator portrait entry](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#senpibi-ai-cast-author-portraits) · [の～とん](https://selinlee.github.io/ai-moe-atlas/en/characters/senpibi-notebook-nooton/) · [ぷれきし](https://selinlee.github.io/ai-moe-atlas/en/characters/senpibi-perplexity-prekishi/) · [File and attribution evidence](../content/research/2026-12-24/senpibi-ai-cast-author-portraits.json)
 

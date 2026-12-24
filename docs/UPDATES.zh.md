@@ -458,6 +458,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 
 ### 📖 漫画与连载
 
+补齐りんくす《月咏学园》的作者自建站。可打开过往 24 话、九位角色的肖像原址与 note 连载。八个已收录角色页新增对应肖像出处，图件独立使用条件待核。 [月咏学园作者站条目](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#links-lt-tsukuyomi-creator-site) · [过往漫画](https://aihikiyose.com/archive)
+
 补录りんくす的《月咏学园》四篇学园四格，以及カワムラ的吉田圣诞篇、忒修斯之船随笔和街区见闻。四个条目都附作者原帖与公开封面，图件使用条件持续待核。 [月咏学园](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#links-lt-tsukuyomi-after-a-setback) · [吉田圣诞篇](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-yoshida-chibi-automated-christmas) · [忒修斯之船](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-yoshida-ship-of-theseus) · [街区见闻](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-yoshida-neighborhood-changes)
 
 补录カワムラ的《二手书店的圣诞节》和ねんころ的《そらちゃん失业日记》番外，保留原文、文章封面与关联作品链接。圣诞篇接入作者嵌入的两段动画。 [圣诞篇](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-yoshida-christmas-adaptation) · [失业日记番外](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#nenkoro-sora-unemployment-special)
@@ -975,6 +977,8 @@ Hermes 桌宠插件、macOS 精灵帧版等新增项目附固定版说明。
 <a id="sources"></a>
 
 ### 📚 作者作品与出处
+
+补录甶丶的 Amazon Ergo 娘圣诞限定「极地特快检票长」，关联奇幻版原设，核对 1344 × 1792 原图与作者授权说明。原画按作者列明的 CC BY-NC-SA 4.0 收录出处，图中的 Amazon 笑脸标志另需核对使用条件。 [Amazon Ergo 娘圣诞原画](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-amazon-ergo-polar-express) · [原图与授权核验](../content/research/2026-12-24/fuh-amazon-ergo-polar-express.json)
 
 补记せんぴび对四位原创 AI 拟人角色的署名说明。正文中「の～とん」和「ぷれきし」两张立绘与已收录原帖的文件哈希一致，两张角色页均新增此出处。图件仅提供作者链接。 [作者原画目录](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#senpibi-ai-cast-author-portraits) · [の～とん](https://selinlee.github.io/ai-moe-atlas/zh/characters/senpibi-notebook-nooton/) · [ぷれきし](https://selinlee.github.io/ai-moe-atlas/zh/characters/senpibi-perplexity-prekishi/) · [原图与署名核验](../content/research/2026-12-24/senpibi-ai-cast-author-portraits.json)
 

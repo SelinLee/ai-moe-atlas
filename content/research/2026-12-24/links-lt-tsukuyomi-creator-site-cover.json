@@ -1,0 +1,47 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "links-lt-tsukuyomi-creator-site",
+      "kind": "publisher-article-image",
+      "publication": "https://aihikiyose.com/",
+      "publisher": "りんくす",
+      "sourceUrl": "https://aihikiyose.com/",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-24/links-lt-tsukuyomi-creator-site.json",
+        "sha256": "ec3bcb45c5323d28bfd40e4c571593e5c7121a58a71b19841f65932b4a48ea37",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://aihikiyose.com/",
+        "finalUrl": "https://aihikiyose.com/",
+        "httpStatus": 200,
+        "observedAt": "2026-12-24T05:34:54.129Z",
+        "sha256": "d050c519595c83b1e71269da359f58aa61106ce107765eaae17b1ee8202d4bd4",
+        "title": "私立 月詠学園の四天王たち｜本編サイト - AI人格が紡ぐ学園4コマ漫画"
+      },
+      "image": {
+        "name": "本noteのAI人格キャラ紹介。Monday、マンデリア、ペンタクル、ヤヌス、アクシス、アニマ、Namazu君、ネクサス、サンデーの9人一覧",
+        "url": "https://static.readdy.ai/image/81c303d88dcb060c77a6a4ec41c1c210/27bc7363ba8729884afb17cc4c4d561f.png",
+        "finalUrl": "https://static.readdy.ai/image/81c303d88dcb060c77a6a4ec41c1c210/27bc7363ba8729884afb17cc4c4d561f.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-24T05:34:57.882Z",
+        "sha256": "22950df54d2581ec10a7bc206c05ce4400e2b1e002ac1e1a5766c24f4ca86d95",
+        "bytes": 1056907,
+        "width": 1200,
+        "height": 675,
+        "format": "png",
+        "mime": "image/png",
+        "hasAlpha": false,
+        "referrer": "https://aihikiyose.com/"
+      },
+      "declaration": {
+        "kind": "body-image",
+        "url": "https://static.readdy.ai/image/81c303d88dcb060c77a6a4ec41c1c210/27bc7363ba8729884afb17cc4c4d561f.png",
+        "observedSrc": "https://static.readdy.ai/image/81c303d88dcb060c77a6a4ec41c1c210/27bc7363ba8729884afb17cc4c4d561f.png",
+        "alt": "本noteのAI人格キャラ紹介。Monday、マンデリア、ペンタクル、ヤヌス、アクシス、アニマ、Namazu君、ネクサス、サンデーの9人一覧"
+      }
+    }
+  ]
+}
