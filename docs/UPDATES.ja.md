@@ -458,6 +458,8 @@ Mao绒绒家园 と 狐宫静 の Live2D 原投稿を追加し、神宫凉子 �
 
 ### 📖 漫画と連載
 
+りんくすの「月詠学園」4コマ4本と、カワムラのヨシダのクリスマス編、テセウスの船のエッセイ、街の変化を描く漫画を追加。4件とも作者の元記事と公開カバーを掲載し、画像の利用条件は引き続き確認中。 [月詠学園](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#links-lt-tsukuyomi-after-a-setback) · [ヨシダのクリスマス編](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-yoshida-chibi-automated-christmas) · [テセウスの船](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-yoshida-ship-of-theseus) · [街の変化](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-yoshida-neighborhood-changes)
+
 カワムラの「古本屋のクリスマス」とねんころの「そらちゃん失業日記」番外編を追加。元記事、カバー、関連作品に案内。クリスマス編には作者が埋め込んだ動画2本へのリンクを掲載。 [クリスマス編](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-yoshida-christmas-adaptation) · [失業日記番外編](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#nenkoro-sora-unemployment-special)
 
 おすすめ漫画 2 本に作者公開の本文画像へのリンクを追加。「月詠学園の四天王たち」第1回は、キャラ紹介と第1〜4話の6枚。「吉田のハロウィン」は、16話の漫画を本文順に掲載元へ案内します。表紙の出典と各画像の SHA-256 を記録しました。 [月詠学園 第1回](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#links-lt-tsukuyomi-01) · [吉田のハロウィン](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-yoshida-halloween-ai-terms)
@@ -973,6 +975,8 @@ Hermes ペットと macOS スプライト版などを固定版の資料ととも
 <a id="sources"></a>
 
 ### 📚 作者の作品と出典
+
+せんぴびがAIメンバー4人をオリジナルの擬人化と明記した記事を追加。の～とんとぷれきしの立ち絵は収録済みの原記事のファイルとハッシュが一致し、両キャラクターページから記事を参照できる。画像は作者の公開先へ案内する。 [作者の立ち絵](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#senpibi-ai-cast-author-portraits) · [の～とん](https://selinlee.github.io/ai-moe-atlas/ja/characters/senpibi-notebook-nooton/) · [ぷれきし](https://selinlee.github.io/ai-moe-atlas/ja/characters/senpibi-perplexity-prekishi/) · [原画像とクレジットの照合](../content/research/2026-12-24/senpibi-ai-cast-author-portraits.json)
 
 甶丶の GPT 白竜娘に Ada を含む5形態の比較図と立ち絵5点を追加。Claude 娘は作者が示した各形態のバージョンを記録し、Fable と Mythos を同じ身長で比較する新版に案内します。どちらも旧版にリンクしています。 [GPT 5形態](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-gpt-five-forms-comparison-with-ada) · [Claude 5形態](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-claude-five-forms-december-23)
 

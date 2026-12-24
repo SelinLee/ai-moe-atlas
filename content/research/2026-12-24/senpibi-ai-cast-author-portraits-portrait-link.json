@@ -1,0 +1,35 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "articles": [
+    {
+      "publication": "https://cent-p2b2.hatenablog.com/entry/2026/12/13/180000",
+      "publisher": "せんぴび",
+      "priorEvidence": {
+        "path": "content/research/2026-12-24/senpibi-ai-cast-author-portraits.json",
+        "sha256": "dd79094b8c5e46217685a6f67ea8f0f11212ce2ac1c8461083ed3daa98314301",
+        "kind": "browser-metadata-extract"
+      },
+      "observedAt": "2026-12-24T05:16:11.161Z",
+      "document": {
+        "url": "https://cent-p2b2.hatenablog.com/entry/2026/12/13/180000",
+        "httpStatus": 200,
+        "sha256": "f6fb7e296a915ec3c44b05c49a1b52a67d9339fd46878305bd7f82c26a6d3b0a",
+        "declaration": {
+          "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20260711/20260711041724.png",
+          "alt": "の～とん（GeminiNotebook）",
+          "placement": "article-body"
+        }
+      },
+      "image": {
+        "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20260711/20260711041724.png",
+        "httpStatus": 200,
+        "sha256": "568930f97a510180ad69cdbb116730efca80188787be40096f1964b1e871ff33",
+        "bytes": 1064960,
+        "width": 833,
+        "height": 833,
+        "observedAt": "2026-12-24T05:18:34.423Z"
+      }
+    }
+  ]
+}

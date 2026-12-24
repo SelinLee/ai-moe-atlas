@@ -458,6 +458,8 @@ Browse creators’ releases by format and check modeling or rigging credits and 
 
 ### 📖 Comics & serials
 
+Links’ Tsukuyomi Academy adds a set of four school strips. Kawamura’s Yoshida catalog adds a Christmas comic, a Ship of Theseus essay and a comic about neighborhood changes. All four entries link the creator’s original post and public cover. Artwork usage terms await confirmation. [Tsukuyomi Academy](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#links-lt-tsukuyomi-after-a-setback) · [Yoshida Christmas comic](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#kawamura-yoshida-chibi-automated-christmas) · [Ship of Theseus](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#kawamura-yoshida-ship-of-theseus) · [Neighborhood changes](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#kawamura-yoshida-neighborhood-changes)
+
 Added Kawamura’s Christmas at the Used Bookshop and Nenkoro’s Sora’s Unemployment Diary special, with the original articles, covers and related publications. The Christmas entry links two videos embedded by the author. [Christmas comic and videos](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#kawamura-yoshida-christmas-adaptation) · [Sora’s special](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#nenkoro-sora-unemployment-special)
 
 Two featured comics now link the creator-published images within each article. Tsukuyomi Academy Vol. 1 has six image links for the character introduction and episodes 1–4. Yoshida’s Halloween links all sixteen strips in reading order. The original covers and image SHA-256 values are recorded, with the article images hosted by the creators’ publishing platform. [Tsukuyomi Academy Vol. 1](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#links-lt-tsukuyomi-01) · [Yoshida’s Halloween](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#kawamura-yoshida-halloween-ai-terms)
@@ -973,6 +975,8 @@ The LFS hashes for all 106 Whale Girl animations in the pinned seven-character p
 <a id="sources"></a>
 
 ### 📚 Creator works & sources
+
+Senpibi identifies four characters as original AI personifications in a new source entry. The portraits for Nōton and Prekishi match the previously cataloged original files by hash, and both character pages now link to the article. Artwork remains available through the creator’s links. [Creator portrait entry](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#senpibi-ai-cast-author-portraits) · [の～とん](https://selinlee.github.io/ai-moe-atlas/en/characters/senpibi-notebook-nooton/) · [ぷれきし](https://selinlee.github.io/ai-moe-atlas/en/characters/senpibi-perplexity-prekishi/) · [File and attribution evidence](../content/research/2026-12-24/senpibi-ai-cast-author-portraits.json)
 
 Added 甶丶’s five-form GPT White Dragon Girl lineup with Ada and the five individual portraits. Claude’s revised lineup records the creator’s version labels and aligns Fable and Mythos at the same height. Both entries link to the previous editions. [Five GPT forms](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-gpt-five-forms-comparison-with-ada) · [Five Claude forms](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-claude-five-forms-december-23)
 

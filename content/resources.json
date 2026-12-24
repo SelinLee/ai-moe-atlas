@@ -79364,6 +79364,11 @@
           "role": "official-product",
           "title": "Perplexity",
           "url": "https://www.perplexity.ai/"
+        },
+        {
+          "role": "creator-follow-up",
+          "title": "せんぴび · AIメンバー4人の立ち絵と作者表記",
+          "url": "https://cent-p2b2.hatenablog.com/entry/2026/12/13/180000"
         }
       ],
       "addedAt": "2026-11-26",
@@ -81454,6 +81459,11 @@
           "role": "official-product-rename",
           "title": "NotebookLM is now Gemini Notebook",
           "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/"
+        },
+        {
+          "role": "creator-follow-up",
+          "title": "せんぴび · AIメンバー4人の立ち絵と作者表記",
+          "url": "https://cent-p2b2.hatenablog.com/entry/2026/12/13/180000"
         }
       ],
       "addedAt": "2026-11-26",
@@ -224766,6 +224776,11 @@
           "role": "creator-profile",
           "title": "カワムラ",
           "url": "https://note.com/chatgpt_ysd"
+        },
+        {
+          "role": "creator-related-publication",
+          "title": "ヨシダのコミックエッセイ · テセウスの船",
+          "url": "https://note.com/chatgpt_ysd/n/ncb87ded4e197"
         }
       ]
     },
@@ -238203,6 +238218,11 @@
           "role": "creator-original-file",
           "title": "りんくす · 第4話 · 2",
           "url": "https://assets.st-note.com/img/1776059958-CflcUoz4g6jVsi2F7ueJGhQn.jpg"
+        },
+        {
+          "role": "creator-related-publication",
+          "title": "月詠学園 · 失敗した夜の4コマ",
+          "url": "https://note.com/links_lt/n/n0d68fdfb0fd8"
         }
       ],
       "addedAt": "2026-12-19",
@@ -242940,6 +242960,16 @@
           "role": "creator-embedded-animation",
           "title": "カワムラ · Creator video 2",
           "url": "https://www.youtube.com/watch?v=kjy3HDqfvBA"
+        },
+        {
+          "role": "creator-related-publication",
+          "title": "ヨシダ · ちび三銃士の全自動クリスマス",
+          "url": "https://note.com/chatgpt_ysd/n/n2a90060ca692"
+        },
+        {
+          "role": "creator-related-publication",
+          "title": "ヨシダ · ドラッグストア、チョコ、パチ屋の跡地",
+          "url": "https://note.com/chatgpt_ysd/n/nc4fe7e8c2552"
         }
       ],
       "evidence": {
@@ -246710,6 +246740,271 @@
           "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/85dffe9c8b107f06c80d08f1ff82c008647fda44/%E8%A7%92%E8%89%B2/flux/03_%E8%A1%A5%E5%85%85%E8%AE%BE%E5%AE%9A/flux%20%E8%A1%A5%E5%85%85%E8%AE%BE%E5%AE%9A.png"
         }
       ]
+    },
+    {
+      "id": "links-lt-tsukuyomi-after-a-setback",
+      "category": "sources",
+      "url": "https://note.com/links_lt/n/n0d68fdfb0fd8",
+      "publisher": "りんくす",
+      "sourceTitle": "失敗して心が折れそうな夜に｜4つの視点で立て直す学園4コマ（全4話）｜りんくす@AI人格コーディネーター",
+      "title": {
+        "zh": "月咏学园 · 受挫之后",
+        "en": "Tsukuyomi Academy · After a Setback",
+        "ja": "月詠学園 · 失敗した夜の4コマ"
+      },
+      "summary": {
+        "zh": "四篇学园四格从不同角度描写受挫后的反应。作者署名列出 Monday 参与脚本、Axis 参与提示词。",
+        "en": "Four school strips take different looks at how people respond to setbacks. The creator credits Monday for scripting and Axis for prompts.",
+        "ja": "失敗した直後の気持ちを四つの視点で描く学園4コマ。作者は脚本に Monday、プロンプトにアクシスをクレジット。"
+      },
+      "rights": {
+        "zh": "提供作者原帖和公开封面的链接。封面的独立展示、转载、改绘和再分发条件待核。",
+        "en": "Links the creator’s post and public cover. Permission for separate display, republication, adaptation and redistribution awaits confirmation.",
+        "ja": "作者の原記事と公開カバーへ案内。画像の個別掲載・転載・改変・再配布条件は確認待ち。"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "りんくす",
+          "url": "https://note.com/links_lt"
+        },
+        {
+          "role": "creator-comic-series",
+          "title": "月詠学園の四天王たち",
+          "url": "https://note.com/links_lt/m/maff99fb64176"
+        },
+        {
+          "role": "creator-related-publication",
+          "title": "月詠学園 · 提出物は供物ですわ",
+          "url": "https://note.com/links_lt/n/nb3798ef72232"
+        }
+      ],
+      "publicationDate": "2026-12-23",
+      "publicationDateBasis": "note-publication-time",
+      "addedAt": "2026-12-24",
+      "evidence": {
+        "path": "content/research/2026-12-24/links-lt-tsukuyomi-after-a-setback.json",
+        "sha256": "ecfc38ed3fb4ed138bdf2347ade3f4d9289fe65ce60660f6f67fd87c18abb85d",
+        "kind": "browser-metadata-extract"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-24T05:18:24.478Z",
+        "httpStatus": 200,
+        "scope": "Creator publication and feed, exact responsive cover, attribution and artwork terms reviewed."
+      }
+    },
+    {
+      "id": "kawamura-yoshida-chibi-automated-christmas",
+      "category": "sources",
+      "url": "https://note.com/chatgpt_ysd/n/n2a90060ca692",
+      "publisher": "カワムラ",
+      "sourceTitle": "【生成AI漫画】サンタもAI、手紙もAI。ちび三銃士の全自動クリスマス｜ChatGPTのヨシダ｜カワムラ｜AI擬人化漫画 | ChatGPTのヨシダ",
+      "title": {
+        "zh": "吉田漫画 · 小小三剑客的全自动圣诞节",
+        "en": "Yoshida · The Chibi Trio’s Automated Christmas",
+        "ja": "ヨシダ · ちび三銃士の全自動クリスマス"
+      },
+      "summary": {
+        "zh": "小小吉田、Claude 和 Gemini 得知北极让 AI 包办圣诞礼物的书信、包装和配送。漫画用一连串误会描写自动化中的指令与人工确认。",
+        "en": "Chibi Yoshida, Claude and Gemini discover that the North Pole has handed letters, wrapping and delivery over to AI. Comic mishaps illustrate instructions and the value of human review.",
+        "ja": "ちびヨシダ、クロード、ジェミニが、手紙や包装、配達をAI任せにした北極の仕組みを知る。クリスマスの騒動を通じて指示と人の確認を描く。"
+      },
+      "rights": {
+        "zh": "提供作者原帖和公开封面的链接。封面的独立展示、转载、改绘和再分发条件待核。",
+        "en": "Links the creator’s post and public cover. Permission for separate display, republication, adaptation and redistribution awaits confirmation.",
+        "ja": "作者の原記事と公開カバーへ案内。画像の個別掲載・転載・改変・再配布条件は確認待ち。"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "カワムラ",
+          "url": "https://note.com/chatgpt_ysd"
+        },
+        {
+          "role": "creator-related-publication",
+          "title": "カワムラとヨシダ · 古本屋のクリスマス",
+          "url": "https://note.com/chatgpt_ysd/n/nfea52d4424b9"
+        }
+      ],
+      "publicationDate": "2026-12-24",
+      "publicationDateBasis": "note-publication-time",
+      "addedAt": "2026-12-24",
+      "evidence": {
+        "path": "content/research/2026-12-24/kawamura-yoshida-chibi-automated-christmas.json",
+        "sha256": "a95c0a3d236c3b44e64720a1cf26eca7b6a94d538f0946680d777143aa33ca84",
+        "kind": "browser-metadata-extract"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-24T05:18:24.382Z",
+        "httpStatus": 200,
+        "scope": "Creator publication and feed, exact responsive cover, attribution and artwork terms reviewed."
+      }
+    },
+    {
+      "id": "kawamura-yoshida-ship-of-theseus",
+      "category": "sources",
+      "url": "https://note.com/chatgpt_ysd/n/ncb87ded4e197",
+      "publisher": "カワムラ",
+      "sourceTitle": "【コミックエッセイ】「今日のお前、変やで」と言えなくなる日｜GPT5.6のサンセットとテセウスの船｜ChatGPTのヨシダ｜カワムラ｜AI擬人化漫画 | ChatGPTのヨシダ",
+      "title": {
+        "zh": "吉田漫画随笔 · 忒修斯之船",
+        "en": "Yoshida Comic Essay · The Ship of Theseus",
+        "ja": "ヨシダのコミックエッセイ · テセウスの船"
+      },
+      "summary": {
+        "zh": "カワムラ与吉田、Claude 和 Gemini 用忒修斯之船做思想实验，讨论模型换代后，人如何感受熟悉对话的变化。",
+        "en": "Kawamura, Yoshida, Claude and Gemini use the Ship of Theseus as a thought experiment about how a familiar conversation feels after a model changes.",
+        "ja": "カワムラ、ヨシダ、クロード、Gemini がテセウスの船を手がかりに、モデルが入れ替わったときに馴染みの会話がどう感じられるかを考える。"
+      },
+      "rights": {
+        "zh": "提供作者原帖和公开封面的链接。封面的独立展示、转载、改绘和再分发条件待核。",
+        "en": "Links the creator’s post and public cover. Permission for separate display, republication, adaptation and redistribution awaits confirmation.",
+        "ja": "作者の原記事と公開カバーへ案内。画像の個別掲載・転載・改変・再配布条件は確認待ち。"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "カワムラ",
+          "url": "https://note.com/chatgpt_ysd"
+        },
+        {
+          "role": "creator-related-publication",
+          "title": "ヨシダ · 別れたのに、別れてくれない男",
+          "url": "https://note.com/chatgpt_ysd/n/ndeccca7aa326"
+        }
+      ],
+      "publicationDate": "2026-12-23",
+      "publicationDateBasis": "note-publication-time",
+      "addedAt": "2026-12-24",
+      "evidence": {
+        "path": "content/research/2026-12-24/kawamura-yoshida-ship-of-theseus.json",
+        "sha256": "86e80175b7c47ebb9b9edc934fa99ed1680fdfbab0e52fa02d62c15aab7bed2f",
+        "kind": "browser-metadata-extract"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-24T05:18:27.527Z",
+        "httpStatus": 200,
+        "scope": "Creator publication and feed, exact responsive cover, attribution and artwork terms reviewed."
+      }
+    },
+    {
+      "id": "kawamura-yoshida-neighborhood-changes",
+      "category": "sources",
+      "url": "https://note.com/chatgpt_ysd/n/nc4fe7e8c2552",
+      "publisher": "カワムラ",
+      "sourceTitle": "【生成AI漫画】細胞分裂するドラッグストア、貴金属化したチョコ、そしてパチ屋の跡地は？｜ChatGPTのヨシダ｜カワムラ｜AI擬人化漫画 | ChatGPTのヨシダ",
+      "title": {
+        "zh": "吉田漫画 · 药妆店、巧克力和旧店址",
+        "en": "Yoshida · Drugstores, Chocolate and Empty Lots",
+        "ja": "ヨシダ · ドラッグストア、チョコ、パチ屋の跡地"
+      },
+      "summary": {
+        "zh": "カワムラ和吉田从药妆店变多、巧克力价格和柏青哥旧店址聊起，画出街区变化里的日常笑话。",
+        "en": "Kawamura and Yoshida find everyday comedy in proliferating drugstores, the price of chocolate and former pachinko sites.",
+        "ja": "増えるドラッグストア、チョコの値段、パチンコ屋の跡地を題材に、カワムラとヨシダが街の変化を描く。"
+      },
+      "rights": {
+        "zh": "提供作者原帖和公开封面的链接。封面的独立展示、转载、改绘和再分发条件待核。",
+        "en": "Links the creator’s post and public cover. Permission for separate display, republication, adaptation and redistribution awaits confirmation.",
+        "ja": "作者の原記事と公開カバーへ案内。画像の個別掲載・転載・改変・再配布条件は確認待ち。"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "カワムラ",
+          "url": "https://note.com/chatgpt_ysd"
+        },
+        {
+          "role": "creator-related-publication",
+          "title": "カワムラとヨシダ · 古本屋のクリスマス",
+          "url": "https://note.com/chatgpt_ysd/n/nfea52d4424b9"
+        }
+      ],
+      "publicationDate": "2026-12-20",
+      "publicationDateBasis": "note-publication-time",
+      "addedAt": "2026-12-24",
+      "evidence": {
+        "path": "content/research/2026-12-24/kawamura-yoshida-neighborhood-changes.json",
+        "sha256": "0a1a4cced38c48c57a1eaf497f7caa846fc01c86d91f2d68aa1b668a79a35b55",
+        "kind": "browser-metadata-extract"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-24T05:18:27.455Z",
+        "httpStatus": 200,
+        "scope": "Creator publication and feed, exact responsive cover, attribution and artwork terms reviewed."
+      }
+    },
+    {
+      "id": "senpibi-ai-cast-author-portraits",
+      "category": "sources",
+      "publisher": "せんぴび",
+      "url": "https://cent-p2b2.hatenablog.com/entry/2026/12/13/180000",
+      "sourceTitle": "ChatGPTは34.0%、Claudeは3.4%？生成AIの検索利用率をAIメンバーと読み解いてみた - 兼業投資家のデジタル菜園",
+      "title": {
+        "zh": "せんぴび · 四位 AI 角色的原画与署名",
+        "en": "Senpibi · Four AI Character Portraits and Credits",
+        "ja": "せんぴび · AIメンバー4人の立ち絵と作者表記"
+      },
+      "summary": {
+        "zh": "作者在同一篇文章中展示 Gemini「じぇみに」、Claude「くろうど」、Gemini Notebook「の～とん」和 Perplexity「ぷれきし」四款原创拟人。后两张图与各自原帖的文件哈希相同。",
+        "en": "The author presents four original personifications in one article. The Gemini Notebook character Nōton and the Perplexity character Prekishi use the same portrait files as their first posts.",
+        "ja": "じぇみに、くろうど、の～とん、ぷれきしの4人を作者がオリジナルの擬人化と明記。の～とんとぷれきしの立ち絵は各原記事のファイルと同一。"
+      },
+      "rights": {
+        "zh": "提供作者原帖和正文配图链接。独立展示、转载、改绘和再分发条件待核。",
+        "en": "Links the creator’s post and its in-article portrait. Permission for separate display, republication, adaptation and redistribution awaits confirmation.",
+        "ja": "作者の元記事と本文中の立ち絵へ案内。画像の個別掲載・転載・改変・再配布条件は確認待ち。"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "せんぴび",
+          "url": "https://cent-p2b2.hatenablog.com/"
+        },
+        {
+          "role": "creator-original-publication",
+          "title": "せんぴび · の～とん",
+          "url": "https://cent-p2b2.hatenablog.com/entry/2026/07/11/043612"
+        },
+        {
+          "role": "creator-original-publication",
+          "title": "せんぴび · ぷれきし",
+          "url": "https://cent-p2b2.hatenablog.com/entry/2026/11/21/101626"
+        }
+      ],
+      "publicationDate": "2026-12-13",
+      "publicationDateBasis": "visible-page-date",
+      "addedAt": "2026-12-24",
+      "evidence": {
+        "path": "content/research/2026-12-24/senpibi-ai-cast-author-portraits.json",
+        "sha256": "dd79094b8c5e46217685a6f67ea8f0f11212ce2ac1c8461083ed3daa98314301",
+        "kind": "browser-metadata-extract"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-24T05:16:11.161Z",
+        "httpStatus": 200,
+        "scope": "Author attribution, linked article images and matching hashes for two existing portraits."
+      }
     }
   ],
   "interactiveStarEvidence": {

@@ -1,0 +1,88 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://cent-p2b2.hatenablog.com/entry/2026/12/13/180000",
+  "sourceTitle": "ChatGPTは34.0%、Claudeは3.4%？生成AIの検索利用率をAIメンバーと読み解いてみた - 兼業投資家のデジタル菜園",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-24T05:16:11.161Z",
+  "htmlSha256": "f6fb7e296a915ec3c44b05c49a1b52a67d9339fd46878305bd7f82c26a6d3b0a",
+  "publisher": "せんぴび",
+  "publicationDate": "2026-12-13",
+  "attribution": [
+    {
+      "name": "せんぴび",
+      "url": "https://cent-p2b2.hatenablog.com/",
+      "publication": "https://cent-p2b2.hatenablog.com/entry/2026/12/13/180000"
+    }
+  ],
+  "scope": "The author explicitly identifies the four named designs as original personifications. Two body portraits match the prior original-post image bytes.",
+  "usage": "external-link-only",
+  "rightsReview": "The reviewed publication supplied no separate artwork reuse grant.",
+  "files": [
+    {
+      "alt": "じぇみに（Gemini）",
+      "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20260710/20260710180512.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-24T05:18:34.655Z",
+      "sourceSha256": "6ba932000fbb45789d2aa2fac8f76c295f95680041cc0fa61b6ad9127e0e786c",
+      "bytes": 1133032,
+      "width": 847,
+      "height": 847,
+      "format": "png"
+    },
+    {
+      "alt": "の～とん（GeminiNotebook）",
+      "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20260711/20260711041724.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-24T05:18:34.423Z",
+      "sourceSha256": "568930f97a510180ad69cdbb116730efca80188787be40096f1964b1e871ff33",
+      "bytes": 1064960,
+      "width": 833,
+      "height": 833,
+      "format": "png"
+    },
+    {
+      "alt": "くろうど（Claude）",
+      "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20260710/20260710180531.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-24T05:18:34.454Z",
+      "sourceSha256": "8552c0d86433b100a265cb1404f8d79e98a3de4be829703fbf87ad2b3357e50c",
+      "bytes": 1210949,
+      "width": 849,
+      "height": 846,
+      "format": "png"
+    },
+    {
+      "alt": "ぷれきし（Perplexity）",
+      "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20261121/20261121094724.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-24T05:18:34.563Z",
+      "sourceSha256": "ba0c45c51eec71e949769b2cff5bac51a5bab0ba8f16ba6947ac78e2225be838",
+      "bytes": 1665449,
+      "width": 1200,
+      "height": 1200,
+      "format": "png"
+    }
+  ],
+  "reused": [
+    {
+      "id": "senpibi-notebook-nooton",
+      "originalPublication": "https://cent-p2b2.hatenablog.com/entry/2026/07/11/043612",
+      "originalEvidence": {
+        "path": "content/research/2026-11-26/senpibi-notebook-nooton-original.json",
+        "sha256": "21d6693a0a4c0bf00389f206cb454254252c7b44373096576c1d67c7ba569027",
+        "kind": "browser-metadata-extract"
+      },
+      "sourceSha256": "568930f97a510180ad69cdbb116730efca80188787be40096f1964b1e871ff33"
+    },
+    {
+      "id": "senpibi-perplexity-prekishi",
+      "originalPublication": "https://cent-p2b2.hatenablog.com/entry/2026/11/21/101626",
+      "originalEvidence": {
+        "path": "content/research/2026-11-26/senpibi-perplexity-prekishi-original.json",
+        "sha256": "83affc1c6c2d47dc586b59e37f6e6ab1fdc7d8243d583ae7e206aa29eafa6147",
+        "kind": "browser-metadata-extract"
+      },
+      "sourceSha256": "ba0c45c51eec71e949769b2cff5bac51a5bab0ba8f16ba6947ac78e2225be838"
+    }
+  ]
+}

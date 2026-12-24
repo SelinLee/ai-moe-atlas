@@ -458,6 +458,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 
 ### 📖 漫画与连载
 
+补录りんくす的《月咏学园》四篇学园四格，以及カワムラ的吉田圣诞篇、忒修斯之船随笔和街区见闻。四个条目都附作者原帖与公开封面，图件使用条件持续待核。 [月咏学园](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#links-lt-tsukuyomi-after-a-setback) · [吉田圣诞篇](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-yoshida-chibi-automated-christmas) · [忒修斯之船](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-yoshida-ship-of-theseus) · [街区见闻](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-yoshida-neighborhood-changes)
+
 补录カワムラ的《二手书店的圣诞节》和ねんころ的《そらちゃん失业日记》番外，保留原文、文章封面与关联作品链接。圣诞篇接入作者嵌入的两段动画。 [圣诞篇](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-yoshida-christmas-adaptation) · [失业日记番外](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#nenkoro-sora-unemployment-special)
 
 补齐两部精选漫画的正文图件入口。《月咏学园四天王》第 1 辑可打开人物设定及第 1–4 话的 6 张图。《吉田的万圣节》按原文顺序链接 16 幅短篇漫画。保留作者原封面及正文图件 SHA-256，正文图从作者发布站打开。 [《月咏学园》第 1 辑](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#links-lt-tsukuyomi-01) · [《吉田的万圣节》](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-yoshida-halloween-ai-terms)
@@ -973,6 +975,8 @@ Hermes 桌宠插件、macOS 精灵帧版等新增项目附固定版说明。
 <a id="sources"></a>
 
 ### 📚 作者作品与出处
+
+补记せんぴび对四位原创 AI 拟人角色的署名说明。正文中「の～とん」和「ぷれきし」两张立绘与已收录原帖的文件哈希一致，两张角色页均新增此出处。图件仅提供作者链接。 [作者原画目录](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#senpibi-ai-cast-author-portraits) · [の～とん](https://selinlee.github.io/ai-moe-atlas/zh/characters/senpibi-notebook-nooton/) · [ぷれきし](https://selinlee.github.io/ai-moe-atlas/zh/characters/senpibi-perplexity-prekishi/) · [原图与署名核验](../content/research/2026-12-24/senpibi-ai-cast-author-portraits.json)
 
 补齐甶丶的 GPT 白龙娘五档对照，新增 Ada 和五张单人立绘。Claude 娘新版五档补齐各造型的版本号，Fable 与 Mythos 按同一身高对照。两个条目均可打开旧版。 [GPT 五档](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-gpt-five-forms-comparison-with-ada) · [Claude 五档](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-claude-five-forms-december-23)
 
