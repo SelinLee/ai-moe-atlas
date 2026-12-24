@@ -1,0 +1,121 @@
+---
+import { readFileSync } from 'node:fs';
+import Icon from './Icon.astro';
+import { characters } from '../lib/data';
+import { canUse } from '../lib/usage';
+import { path } from '../lib/paths';
+import { portalText } from '../lib/portal-text';
+import { spotlightCopy } from '../lib/spotlight-copy';
+import type { Locale } from '../lib/i18n';
+
+type Manifest = {
+  assets: { id: string; outputs: { path: string }[] }[];
+  source: { originals: { id: string; alpha: boolean; width: number; height: number }[] };
+};
+
+const { lang } = Astro.props as { lang: Locale };
+const s = portalText[lang];
+const pool = characters.flatMap(c => {
+  if (!c.preview || !canUse(c.id, 'featured')) return [];
+  // The square WebPs have transparent padding. Size the backing paper
+  // from the actual illustration and leave transparent cutouts unframed.
+  const manifest: Manifest = JSON.parse(readFileSync(`public/collected/${c.id}/manifest.json`, 'utf8'));
+  const asset = manifest.assets.find(a => a.outputs.some(output => output.path === c.preview));
+  const original = manifest.source.originals.find(o => o.id === asset?.id);
+  if (!original) return [];
+  const ratio = original.alpha ? 0 : Math.min(1, original.width / original.height + .08);
+  const copy = spotlightCopy[c.id]?.[lang];
+  const [title, subtitle] = (copy?.[0] ?? c.name[lang]).split(' · ', 2);
+  return [{
+    entity: c.entity, author: c.author, source: c.source,
+    record: path(`${lang}/characters/${c.id}/`), credit: c.attribution.map(a => a.name).join(' · '),
+    image: path(c.preview), name: c.name[lang], accent: c.color, background: c.bg,
+    ratio, title, subtitle, description: copy?.[1] ?? c.description[lang],
+  }];
+});
+const [first] = pool;
+---
+{first && <section class="spotlight" aria-label={s.spotlight} data-spotlight>
+  <article class="spotlight-slide" style={`--accent:${first.accent};--paper:${first.background}`}>
+    <div class="spotlight-orbit" aria-hidden="true"></div>
+    <a class="spotlight-visual" href={first.record} title={s.record}>
+      <span class="spotlight-print" data-framed={first.ratio ? '' : undefined} style={`--ratio:${first.ratio || 1}`}>
+        <img src={first.image} alt={first.name} width="512" height="512" loading="lazy" fetchpriority="high"/>
+      </span>
+    </a>
+    <div class="spotlight-content">
+      <span class="spotlight-label"><Icon name="sparkle" size={16}/>{s.spotlight}</span>
+      <h2><strong>{first.title}</strong><span>{first.subtitle}</span></h2>
+      <p>{first.description}</p>
+      <a class="spotlight-source" href={first.source} target="_blank" rel="noopener noreferrer">{s.source}<Icon name="external" size={14}/></a>
+    </div>
+    <a class="spotlight-credit" href={first.record} title={s.record}>{first.credit}</a>
+  </article>
+  <div class="spotlight-controls" hidden>
+    <button type="button" data-step="-1" aria-label={s.previous}><Icon name="left" size={15}/></button>
+    <span aria-live="polite" aria-atomic="true"><b>1</b> / <span data-total></span></span>
+    <button type="button" data-step="1" aria-label={s.next}><Icon name="right" size={15}/></button>
+  </div>
+  <script is:inline define:vars={{pool}}>
+    // Draw while parsing, before the browser starts loading the static fallback.
+    const spot = document.currentScript.parentElement;
+    const key = 'ai-moe-atlas-spotlight';
+    let previous = [];
+    try { previous = (localStorage.getItem(key) || '').split(','); } catch {}
+    const sample = items => items[Math.floor(Math.random() * items.length)];
+    const picks = [];
+    while (picks.length < 3) {
+      const available = pool.filter(c => !picks.some(p => p.entity === c.entity || p.source === c.source));
+      if (!available.length) break;
+      const fresh = available.filter(c => !previous.includes(c.entity));
+      const candidates = fresh.length ? fresh : available;
+      const diverse = candidates.filter(c => !picks.some(p => p.author === c.author));
+      const options = diverse.length ? diverse : candidates;
+      // Pick the family first so extra variants don't give it more chances.
+      const family = sample([...new Set(options.map(c => c.entity))]);
+      picks.push(sample(options.filter(c => c.entity === family)));
+    }
+    try { localStorage.setItem(key, picks.map(c => c.entity).join(',')); } catch {}
+
+    const first = spot.querySelector('.spotlight-slide');
+    const controls = spot.querySelector('.spotlight-controls');
+    const slides = picks.map((item, index) => {
+      const slide = index ? first.cloneNode(true) : first;
+      slide.style.setProperty('--accent', item.accent);
+      slide.style.setProperty('--paper', item.background);
+      slide.querySelector('.spotlight-visual').href = item.record;
+      const print = slide.querySelector('.spotlight-print');
+      print.toggleAttribute('data-framed', !!item.ratio);
+      print.style.setProperty('--ratio', item.ratio || 1);
+      const image = slide.querySelector('img');
+      image.alt = item.name;
+      image.src = item.image;
+      image.fetchPriority = index ? 'low' : 'high';
+      image.loading = index ? 'lazy' : 'eager';
+      slide.querySelector('h2 strong').textContent = item.title;
+      slide.querySelector('h2 span').textContent = item.subtitle || '';
+      slide.querySelector('p').textContent = item.description;
+      slide.querySelector('.spotlight-source').href = item.source;
+      const credit = slide.querySelector('.spotlight-credit');
+      credit.href = item.record;
+      credit.textContent = item.credit;
+      if (index) {
+        slide.inert = true;
+        controls.before(slide);
+      }
+      return slide;
+    });
+
+    let current = 0;
+    controls.querySelector('[data-total]').textContent = String(slides.length);
+    controls.hidden = slides.length < 2;
+    for (const button of controls.querySelectorAll('button')) {
+      button.addEventListener('click', () => {
+        slides[current].inert = true;
+        current = (current + Number(button.dataset.step) + slides.length) % slides.length;
+        slides[current].inert = false;
+        controls.querySelector('b').textContent = String(current + 1);
+      });
+    }
+  </script>
+</section>}

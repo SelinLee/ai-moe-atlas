@@ -4,6 +4,10 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 首页角色精选
+
+[首页](https://selinlee.github.io/ai-moe-atlas/zh/)每次打开时随机展示三个不同家族的角色，优先选择不同作者。首批可选 44 个形象，覆盖 33 个家族。后续有本地预览且通过首页展示审核的形象会自动加入。点击大图可查角色档案、署名和使用条件。
+
 ### 专题时间线与月份分布
 
 [大肥鱼](https://selinlee.github.io/ai-moe-atlas/zh/features/blue-fat-fish/#timeline)和[白饭梗](https://selinlee.github.io/ai-moe-atlas/zh/memes/plain-rice/#timeline)按原发布日排列，点选节点可查出处。[《人是猫》](https://selinlee.github.io/ai-moe-atlas/zh/features/humans-are-cats/#credits)用箭头标出有署名依据的音轨与画面引用，可对照[版本时间线](https://selinlee.github.io/ai-moe-atlas/zh/features/humans-are-cats/#timeline)。[二创观察](https://selinlee.github.io/ai-moe-atlas/zh/analysis/#timeline)的月份图按馆藏视频的原发布月份筛选，日期待核的另列。原画的创作日和白饭梗的首发仍待考。

@@ -4,6 +4,10 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### トップページの注目キャラクター
+
+[トップページ](https://selinlee.github.io/ai-moe-atlas/ja/)を開くたびに、異なるAIファミリーから3人をランダムに選びます。できるだけ作者も分け、初回は33ファミリーの44作品を対象としました。今後はプレビュー画像を保存し、トップページへの掲載条件を確認できた作品が自動で加わります。画像からキャラクターの記録や作者、利用条件を確認できます。
+
 ### 特集の年表と動画の公開月
 
 [大肥魚](https://selinlee.github.io/ai-moe-atlas/ja/features/blue-fat-fish/#timeline)と[白いご飯](https://selinlee.github.io/ai-moe-atlas/ja/memes/plain-rice/#timeline)は公開日順に並べ、各項目から出典を確認できます。[「人は猫」](https://selinlee.github.io/ai-moe-atlas/ja/features/humans-are-cats/#credits)ではクレジットに基づく音源と映像のつながりを矢印で示し、[各版の年表](https://selinlee.github.io/ai-moe-atlas/ja/features/humans-are-cats/#timeline)と照らし合わせられます。[二次創作のグラフ](https://selinlee.github.io/ai-moe-atlas/ja/analysis/#timeline)では収録動画を公開月で絞り込み、公開月が不明なものを別に表示します。原画の制作日とご飯ネタの発端は未確認です。

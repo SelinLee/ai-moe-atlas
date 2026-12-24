@@ -4,6 +4,10 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### Homepage character spotlight
+
+The [homepage](https://selinlee.github.io/ai-moe-atlas/en/) draws three characters from different AI families on each visit, favoring different artists. The initial selection covers 44 designs across 33 families. New designs join automatically once they have a local preview and approval for featured display. Select the artwork to see its record, credits and terms.
+
 ### Feature timelines and video publication months
 
 Explore dated sources in the [Blue Fat Fish](https://selinlee.github.io/ai-moe-atlas/en/features/blue-fat-fish/#timeline) and [plain rice](https://selinlee.github.io/ai-moe-atlas/en/memes/plain-rice/#timeline) timelines. Compare credited audio and visuals in [Humans Are Cats](https://selinlee.github.io/ai-moe-atlas/en/features/humans-are-cats/#credits) against the [release timeline](https://selinlee.github.io/ai-moe-atlas/en/features/humans-are-cats/#timeline). The [fan works chart](https://selinlee.github.io/ai-moe-atlas/en/analysis/#timeline) filters listed videos by publication month and keeps undated entries separate. The original drawing date and first rice joke remain unconfirmed.

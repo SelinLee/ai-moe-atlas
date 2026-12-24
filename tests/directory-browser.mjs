@@ -5,6 +5,7 @@ import { allowsUse } from '../src/lib/usage-policy.mjs';
 import assert from 'node:assert/strict';
 const origin = process.env.ATLAS_TEST_URL ?? 'http://127.0.0.1:4322/ai-moe-atlas';
 const reviews = JSON.parse(await readFile('content/reviews/artwork-uses.json', 'utf8'));
+const characters = JSON.parse(await readFile('content/characters.json', 'utf8'));
 const contributors = JSON.parse(await readFile('content/community-contributors.json', 'utf8'));
 const {records} = JSON.parse(await readFile('content/resources.json', 'utf8'));
 const intakeDates = records.map(r => r.addedAt).filter(Boolean).sort().reverse();
@@ -39,6 +40,31 @@ try {
   const readShelves = () => page.locator('.home-channels section').evaluateAll(sections =>
     Object.fromEntries(sections.map(section => [section.dataset.homeShelf ?? section.id,
       [...section.querySelectorAll('.directory-entry')].map(a => a.href)])));
+  async function readSpotlight(lang) {
+    const slides = page.locator('.spotlight-slide');
+    assert.equal(await slides.count(), 3);
+    assert.equal(await page.locator('.spotlight-slide:visible').count(), 1);
+    const cards = await slides.evaluateAll(items => items.map(item => ({
+      record: item.querySelector('.spotlight-visual').href,
+      creditLink: item.querySelector('.spotlight-credit').href,
+      credit: item.querySelector('.spotlight-credit').textContent,
+      source: item.querySelector('.spotlight-source').href,
+      image: item.querySelector('img').src,
+      name: item.querySelector('img').alt,
+    })));
+    const picks = cards.map(card => {
+      const c = characters.find(c => card.record === `${origin}/${lang}/characters/${c.id}/`);
+      assert.ok(c?.preview && allowsUse(reviews, c.id, 'featured'), card.record);
+      assert.equal(card.creditLink, card.record);
+      assert.equal(card.credit, c.attribution.map(a => a.name).join(' · '));
+      assert.equal(card.source, c.source);
+      assert.equal(card.image, `${origin}/${c.preview}`);
+      assert.equal(card.name, c.name[lang]);
+      return c;
+    });
+    for (const key of ['entity', 'source', 'author']) assert.equal(new Set(picks.map(c => c[key])).size, 3);
+    return picks.map(c => c.entity);
+  }
   const drawShelves = async seed => {
     await page.evaluate(value => sessionStorage.setItem('home-test-random', value), seed);
     await page.reload({waitUntil:'domcontentloaded'});
@@ -81,8 +107,14 @@ try {
     assert.equal(await surface(), light);
     const chartLinks = () => page.locator('.portal-chart ol a').evaluateAll(links => links.map(a => a.href));
     const firstDraw = await drawShelves('0');
+    const firstSpotlight = await readSpotlight(lang);
+    // A repeat of the exact same random sequence must still avoid the previous batch.
+    await drawShelves('0');
+    const nextSpotlight = await readSpotlight(lang);
+    assert.equal(new Set([...firstSpotlight, ...nextSpotlight]).size, 6);
     const firstChart = await chartLinks();
     const secondDraw = await drawShelves('0.999999');
+    assert.notDeepEqual(await readSpotlight(lang), firstSpotlight);
     assert.notDeepEqual(await chartLinks(), firstChart, 'Reload should draw a new animation chart sample');
     const samePicks = (left, right) => left.length === right.length && left.every(url => right.includes(url));
     let extraDraw;
@@ -137,9 +169,16 @@ try {
     await page.setViewportSize({width:390, height:844});
     const current = page.locator('.spotlight-slide:visible .spotlight-source');
     const first = await current.getAttribute('href');
+    const counter = page.locator('.spotlight-controls b');
+    assert.equal(await counter.innerText(), '1');
     await page.locator('[data-step="1"]').click();
     assert.notEqual(await current.getAttribute('href'), first);
+    assert.equal(await counter.innerText(), '2');
     await page.locator('[data-step="-1"]').click();
+    assert.equal(await current.getAttribute('href'), first);
+    await page.locator('[data-step="-1"]').click();
+    assert.equal(await counter.innerText(), '3');
+    await page.locator('[data-step="1"]').click();
     assert.equal(await current.getAttribute('href'), first);
     await page.locator('.site-nav a[href$="/collection/"]').click();
     await page.waitForURL(root + '/collection/');

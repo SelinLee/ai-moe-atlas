@@ -9,40 +9,18 @@ import { directoryIndex } from '../lib/directory';
 import { formatChart, isRanked } from '../lib/home-chart';
 import { portalText } from '../lib/portal-text';
 import { path } from '../lib/paths';
-import { characters } from '../lib/data';
-import { canUse } from '../lib/usage';
+import CharacterSpotlight from './CharacterSpotlight.astro';
 import type { Locale } from '../lib/i18n';
 
 const { lang } = Astro.props as { lang: Locale };
 const s = portalText[lang];
 const directory = path(`${lang}/collection/`);
 const rows = directoryIndex(lang);
-const spotlights = ['deep-whale-maid', 'metsh-claude-task-mascot', 'deep-whale-orca'].flatMap((id, i) => {
-  const c = characters.find(character => character.id === id);
-  return c?.preview && canUse(id, 'featured') ? [{ character: c, copy: s.features[i], theme: ['tide','amber','orchid'][i] }] : [];
-});
 const chart = formatChart(rows.filter(isRanked).filter(row => row.ranking.place <= 5), lang, s.likes);
 ---
 <ResourceCategories lang={lang}/>
 <div class="portal-feed">
-  {spotlights.length > 0 && <section class="spotlight" aria-label={s.spotlight} data-spotlight>
-    {spotlights.map(({character:c, copy, theme}, i) => <article class="spotlight-slide" data-theme={theme} hidden={i !== 0}>
-      <div class="spotlight-orbit" aria-hidden="true"></div>
-      <div class="spotlight-visual"><img src={path(c.preview!)} alt={c.name[lang]} width="380" height="380" loading={i === 0 ? 'eager' : 'lazy'} fetchpriority={i === 0 ? 'high' : 'auto'}/></div>
-      <div class="spotlight-content">
-        <span class="spotlight-label"><Icon name="sparkle" size={16}/>{s.spotlight}</span>
-        <h2>{copy[0]}<span>{copy[1]}</span></h2>
-        <p>{copy[2]}</p>
-        <a class="spotlight-source" href={c.source} target="_blank" rel="noopener noreferrer">{s.source}<Icon name="external" size={14}/></a>
-      </div>
-      <a class="spotlight-credit" href={path(`${lang}/characters/${c.id}/`)} title={s.record}>{c.attribution.map(a => a.name).join(' · ')}</a>
-    </article>)}
-    {spotlights.length > 1 && <div class="spotlight-controls" hidden>
-      <button data-step="-1" aria-label={s.previous}><Icon name="left" size={15}/></button>
-      <span aria-live="polite"><b>1</b> / {spotlights.length}</span>
-      <button data-step="1" aria-label={s.next}><Icon name="right" size={15}/></button>
-    </div>}
-  </section>}
+  <CharacterSpotlight {lang}/>
   <section class="portal-chart" aria-labelledby="chart-title">
     <div class="feed-heading">
       <h2 id="chart-title"><Icon name="flame" size={24}/>{s.ranking}</h2>
@@ -63,22 +41,3 @@ const chart = formatChart(rows.filter(isRanked).filter(row => row.ranking.place 
 <ReadingFeatures {lang}/>
 <CommunityContributors {lang}/>
 <HomeChannels {lang} {rows}/>
-<script>
-  const spot = document.querySelector<HTMLElement>('[data-spotlight]');
-  if (spot) {
-    const slides = [...spot.querySelectorAll<HTMLElement>('.spotlight-slide')];
-    const controls = spot.querySelector<HTMLElement>('.spotlight-controls');
-    let current = 0;
-    if (controls) {
-      controls.hidden = false;
-      for (const button of controls.querySelectorAll<HTMLButtonElement>('button')) {
-        button.addEventListener('click', () => {
-          slides[current].hidden = true;
-          current = (current + Number(button.dataset.step) + slides.length) % slides.length;
-          slides[current].hidden = false;
-          controls.querySelector('b')!.textContent = String(current + 1);
-        });
-      }
-    }
-  }
-</script>
