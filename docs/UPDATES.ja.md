@@ -522,6 +522,8 @@ Workfine の制作回顧、カワムラ と Ali の AI 4コマなど、作者の
 
 ### 🎬 アニメ・動画二次創作
 
+12月24日に確認期限の21件を再照会し、19件の公式累計いいね数を更新しました。2件は API の失敗を記録し、前回の有効な値を維持しています。ランキングは2,959件です。 [12月24日の観測記録](../content/research/2026-12-24/bilibili-cumulative-likes-december-24-due-catalog.json)
+
 12月23日は期限を迎えた動画190件を照会しました。Bilibili 公式の累計いいね数を187件更新し、3件はエラーを記録して前回の有効な観測を維持しました。ランキングは2,959件です。 [全ランキング](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation) · [12月23日の観測記録](../content/research/2026-12-23/bilibili-cumulative-likes-december-23-due-catalog.json)
 
 原投稿を再確認し、「梁聖と大きな魚、GPTがプレゼントを届ける」のタイトルとカバー、紫陌拾鳞と傻牛TVの表示名を更新しました。 [タイトルとカバー](../content/research/2026-12-23/bv1vcukz2ekv-public-metadata-recheck.json) · [紫陌拾鳞](../content/research/2026-12-23/bv1x9c5zyehw-public-metadata-recheck.json) · [傻牛TV](../content/research/2026-12-23/bv1z2cszfezv-public-metadata-recheck.json)
@@ -971,6 +973,12 @@ Hermes ペットと macOS スプライト版などを固定版の資料ととも
 <a id="sources"></a>
 
 ### 📚 作者の作品と出典
+
+甶丶の GPT 白竜娘に Ada を含む5形態の比較図と立ち絵5点を追加。Claude 娘は作者が示した各形態のバージョンを記録し、Fable と Mythos を同じ身長で比較する新版に案内します。どちらも旧版にリンクしています。 [GPT 5形態](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-gpt-five-forms-comparison-with-ada) · [Claude 5形態](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-claude-five-forms-december-23)
+
+LongCat の幻想版・テクノロジー版の小型と大型の立ち絵4点、混元の氷上・磁気浮上の立ち絵2点を追加しました。公開されている混元の PNG は白背景で透過なし。作者のクレジットと固定版へのリンクを記録しています。 [LongCat 立ち絵4点](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-longcat-four-portrait-revision) · [混元の氷上・磁気浮上](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-hunyuan-flash-skating-originals)
+
+FLUX 娘のページにクリスマス原画2点を追加しました。原ファイルのハッシュ、作者の利用条件、画像に含まれるブランド表示をそれぞれ記録しています。 [FLUX 雪夜のシャッター](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-flux-christmas-camera) · [FLUX 聖夜の冠とそり](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-flux-christmas-sleigh)
 
 Nano Banana の出典に幻想版の三面図を追加し、作者の固定版原画と利用条件を再確認しました。Muse の Ember・Wonder Full の新しい立ち絵と4形態比較図にリンクし、旧版への案内も残しています。 [Nano Banana の三面図](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-nano-banana-original) · [Muse 新版設定画](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-muse-ember-wonder-december-revision)
 

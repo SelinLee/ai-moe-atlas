@@ -522,6 +522,8 @@ Six Gemini side stories by 萤火之森QWQ have been verified, including the cre
 
 ### 🎬 Animation & fan videos
 
+Checked 21 due uploads on December 24. Official cumulative likes were refreshed for 19, and 2 retained their last valid observations with the API failures recorded. The full ranking contains 2,959 uploads. [December 24 snapshot](../content/research/2026-12-24/bilibili-cumulative-likes-december-24-due-catalog.json)
+
 On December 23, 190 due videos were checked. 187 received new official Bilibili cumulative-like counts, and 3 kept their last valid observation with the API failure recorded. The ranking has 2,959 videos. [Full ranking](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation) · [December 23 snapshot](../content/research/2026-12-23/bilibili-cumulative-likes-december-23-due-catalog.json)
 
 Rechecked the original uploads and updated the title and cover for “Liang, Fat Fish and GPT Deliver Gifts” and the uploader names 紫陌拾鳞 and 傻牛TV. [Title and cover](../content/research/2026-12-23/bv1vcukz2ekv-public-metadata-recheck.json) · [紫陌拾鳞](../content/research/2026-12-23/bv1x9c5zyehw-public-metadata-recheck.json) · [傻牛TV](../content/research/2026-12-23/bv1z2cszfezv-public-metadata-recheck.json)
@@ -971,6 +973,12 @@ The LFS hashes for all 106 Whale Girl animations in the pinned seven-character p
 <a id="sources"></a>
 
 ### 📚 Creator works & sources
+
+Added 甶丶’s five-form GPT White Dragon Girl lineup with Ada and the five individual portraits. Claude’s revised lineup records the creator’s version labels and aligns Fable and Mythos at the same height. Both entries link to the previous editions. [Five GPT forms](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-gpt-five-forms-comparison-with-ada) · [Five Claude forms](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-claude-five-forms-december-23)
+
+Added four original LongCat portraits covering the small and large forms in both designs, along with Hunyuan’s ice-skating and maglev portraits. The two public Hunyuan PNGs have white backgrounds and no alpha channel. The entries retain the artist’s credit and pinned files. [Four LongCat portraits](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-longcat-four-portrait-revision) · [Hunyuan ice and maglev forms](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-hunyuan-flash-skating-originals)
+
+The FLUX Girl page links two Christmas illustrations. Each record includes the original file hash, creator’s terms and the brand details shown in the image. [FLUX Snowy Night Shutter](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-flux-christmas-camera) · [FLUX Crowned Christmas Sleigh](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-flux-christmas-sleigh)
 
 Added the original fantasy turnaround as the Nano Banana source cover and rechecked the pinned artwork and terms. The Muse entry now links to the refreshed Ember and Wonder Full portraits and four-form comparison, with the previous edition still available. [Nano Banana turnaround](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-nano-banana-original) · [Revised Muse designs](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-muse-ember-wonder-december-revision)
 

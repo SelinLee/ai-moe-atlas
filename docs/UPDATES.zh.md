@@ -522,6 +522,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 
 ### 🎬 动画与视频二创
 
+12 月 24 日复查 21 条到期作品，19 条取得新的官方累计点赞，2 条记录接口失败并保留上次有效值。完整榜单共 2,959 条。 [12 月 24 日快照](../content/research/2026-12-24/bilibili-cumulative-likes-december-24-due-catalog.json)
+
 12 月 23 日分层复查了 190 条到期视频。更新 187 条 B 站官方累计点赞，3 条已记录官方接口失败并沿用上次有效值。榜单现有 2,959 条。 [完整榜单](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation) · [12 月 23 日快照](../content/research/2026-12-23/bilibili-cumulative-likes-december-23-due-catalog.json)
 
 核对原投稿后，更新《梁圣带大肥鱼和 GPT 送礼物》的标题和封面，以及紫陌拾鳞、傻牛TV 两位投稿人的显示名。 [标题与封面](../content/research/2026-12-23/bv1vcukz2ekv-public-metadata-recheck.json) · [紫陌拾鳞](../content/research/2026-12-23/bv1x9c5zyehw-public-metadata-recheck.json) · [傻牛TV](../content/research/2026-12-23/bv1z2cszfezv-public-metadata-recheck.json)
@@ -971,6 +973,12 @@ Hermes 桌宠插件、macOS 精灵帧版等新增项目附固定版说明。
 <a id="sources"></a>
 
 ### 📚 作者作品与出处
+
+补齐甶丶的 GPT 白龙娘五档对照，新增 Ada 和五张单人立绘。Claude 娘新版五档补齐各造型的版本号，Fable 与 Mythos 按同一身高对照。两个条目均可打开旧版。 [GPT 五档](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-gpt-five-forms-comparison-with-ada) · [Claude 五档](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-claude-five-forms-december-23)
+
+LongCat 新增奇幻、科技版的小档与大档四张立绘，混元补上踏冰和磁浮两张。混元公开 PNG 实测为白底、无透明通道。新图件保留原作者署名和固定版链接。 [LongCat 四张立绘](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-longcat-four-portrait-revision) · [混元踏冰与磁浮](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-hunyuan-flash-skating-originals)
+
+FLUX 娘角色页补上两张圣诞原画的入口，逐件记录原文件哈希、作者许可和图中品牌标识。 [FLUX 雪夜流影快门](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-flux-christmas-camera) · [FLUX 圣夜冠冕雪橇](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-flux-christmas-sleigh)
 
 补齐 Nano Banana 原设条目的奇幻版三视图封面，并复核固定版原图和作者许可。Muse 原设新增 Ember、Wonder Full 双线立绘和四档新版对照图，旧版入口保留。 [Nano Banana 三视图](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-nano-banana-original) · [Muse 新版设定](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-muse-ember-wonder-december-revision)
 
