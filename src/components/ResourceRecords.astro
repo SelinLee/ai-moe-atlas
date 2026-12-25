@@ -6,6 +6,7 @@ import { resourceText } from '../lib/resource-text';
 import { workById, whaleLinks, work } from '../lib/whale';
 import { whaleText } from '../lib/whale-text';
 import { catSongRoute, memeRoute, readingText } from '../lib/reading-routes';
+import { byEarlierRecord, revisionLink, revisionText } from '../lib/artwork-revisions';
 import { memesByResource } from '../lib/memes';
 import songs from '../../content/songs.json';
 import { resourceCover } from '../lib/directory';
@@ -29,6 +30,7 @@ const sourceStatus = (status: number) => [412, 429].includes(status) ? s.pending
     const sticker=stickerEntries.get(r.id);
     const connection=workById.get(r.id);
     const relatedMemes=memesByResource.get(r.id);
+    const edition=byEarlierRecord.get(r.id);
     const rig=rigEntries.get(r.id);
     const format=rig&&rigFormats[rig.format as keyof typeof rigFormats];
     const comic=comicEntries.get(r.id);
@@ -58,6 +60,9 @@ const sourceStatus = (status: number) => [412, 429].includes(status) ? s.pending
       ? <><strong>#{stars.rank} · {stars.stars.toLocaleString(lang)} GitHub Stars</strong> · <time datetime={stars.observedAt}>{beijingTime.format(new Date(stars.observedAt))}</time> · <a class="text-link" href={stars.sourceUrl} target="_blank" rel="noopener noreferrer">{s.interactiveStars.source} ↗</a></>
       : s.interactiveStars.unranked}</p>}
     <p>{r.summary[lang]}</p>
+    {edition && <a class="text-link" data-revision-link={edition.version} href={revisionLink(lang, edition)}>
+      {revisionText[lang].related} · {edition.publisher} {edition.version} · {edition.createdAt.slice(0,10)} →
+    </a>}
     {connection && <div class="whale-backlink" data-whale-backlink>
       <a href={wu.family}>{ws.family} →</a>
       <span>{ws.relationships[connection.link]}</span>

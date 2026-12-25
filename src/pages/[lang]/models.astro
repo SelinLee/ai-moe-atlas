@@ -3,6 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import Icon from '../../components/Icon.astro';
 import { locales, t, type Locale } from '../../lib/i18n';
 import { baselineText } from '../../lib/baselines';
+import { revisionLink, revisionText } from '../../lib/artwork-revisions';
 import { families } from '../../lib/family-index';
 import { path, repo } from '../../lib/paths';
 import { familyRoute, whaleText } from '../../lib/whale-text';
@@ -51,7 +52,7 @@ const characterURL = (id: string) => path(`${lang}/characters/${id}/`);
   </div>
   <p id="family-empty" class="empty-state" hidden>{b.empty} · {s.emptyHint}</p>
   <div class="models-grid">
-    {families.map(({entity:e, character:c, selection, state, members, keywords, local, external, originalCount}) => (
+    {families.map(({entity:e, character:c, selection, state, members, keywords, local, external, originalCount, revision}) => (
       <article class="model-card baseline-card" data-baseline={e.id} data-state={state}
         data-keywords={keywords} data-views={[local.length && 'local',external.length && 'external'].filter(Boolean).join(' ')}
         id={`family-${e.id}`}>
@@ -70,6 +71,9 @@ const characterURL = (id: string) => path(`${lang}/characters/${id}/`);
             </li>)}
           </ul>
         </details>}
+        {revision && <a class="text-link" data-revision-link={revision.version} href={revisionLink(lang, revision)}>
+          {revisionText[lang].related} · {revision.publisher} {revision.version} →
+        </a>}
         {c && <h3 class="design-label">{state === 'ready' ? b.selected : b.proposed}</h3>}
         {state === 'ready' && c?.preview && <a class="family-portrait" href={characterURL(c.id)}>
           <img class="baseline-preview" src={path(c.preview)} alt={c.name[lang]} width="256" height="256" loading="lazy" decoding="async"/>

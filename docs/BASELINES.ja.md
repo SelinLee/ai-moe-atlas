@@ -8,6 +8,7 @@
 
 **2026年12月25日 · AI 61組のうち33組に表示・ダウンロード可能な代表画像があり、残り28組に候補があります。** [現在の一覧](https://selinlee.github.io/ai-moe-atlas/ja/models/)
 
+- [Gemini v1.58](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-gemini/#related-revision) と [Claude v1.59](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-claude/#related-revision) の立ち絵20点と比較図5点を確認し、以前の版の記録5件も残しました。原案は ZipZipPipe、二次創作は甶丶です。モデル名と分類は作者の創作設定に従います。各作品は作者の原図へのリンクのみで、配布パックには含まれません。[各ファイルの寸法、SHA-256、作者の説明](../content/research/2026-12-25/fuh-gemini-claude-derivative-revisions.json)。
 - 作者、キャラクター、確認状況、三面図の入手先で絞り込めます。13組の [三面図25点をダウンロード](https://selinlee.github.io/ai-moe-atlas/ja/models/?views=local) でき、別の12組の [三面図24点は作者のページ](https://selinlee.github.io/ai-moe-atlas/ja/models/?views=external) で閲覧できます。三面図と確認できた原画のみを集計し、前後図、補足設定、当サイトの生成資料は別に扱います。
 - [FLUX](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-flux/#creator-file-4) と [Hermes](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-hermes-olympian/#creator-file-4) の各原画へのリンクを追加しました。甶丶の固定版で PNG 26点と設定資料2件を再確認し、[照合記録](../content/research/2026-12-25/fuh-flux-hermes-gallery-file-recheck.json) を保存しました。Hermes の配布素材は従来の5点です。FLUX は候補のまま、各作品のブランド表示と利用条件を引き続き確認します。
 

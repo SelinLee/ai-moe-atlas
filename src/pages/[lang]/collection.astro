@@ -5,6 +5,7 @@ import WhaleEntrance from '../../components/WhaleEntrance.astro';
 import Icon from '../../components/Icon.astro';
 import { locales, type Locale } from '../../lib/i18n';
 import { directoryIndex, directoryIndexURL, directoryPageSize as pageSize } from '../../lib/directory';
+import { revisions, revisionLink, revisionText } from '../../lib/artwork-revisions';
 import { quickTerms } from '../../lib/quick-results.mjs';
 import { entities, characters } from '../../lib/data';
 import { categories, categoryURL, categoryIcons } from '../../lib/resources';
@@ -32,7 +33,8 @@ const terms = quickTerms(entities, characters);
     </nav>
     <section id="directory-results" aria-labelledby="directory-title" data-index={directoryIndexURL(lang, rows)}
       data-likes={portalText[lang].likes} data-chart={portalText[lang].ranking} data-all-videos={portalText[lang].unrankedView} data-snapshot={portalText[lang].snapshot}
-      data-page-size={pageSize} data-total={rows.length} data-units={rs.results} data-empty={rs.empty} data-loading={n.loading} data-failure={n.failure}>
+      data-related={revisionText[lang].relatedHint} data-page-size={pageSize} data-total={rows.length}
+      data-units={rs.results} data-empty={rs.empty} data-loading={n.loading} data-failure={n.failure}>
       <div class="directory-panel-heading">
         <h2 id="directory-title">{n.allResources}</h2>
         <div class="directory-views">
@@ -46,6 +48,9 @@ const terms = quickTerms(entities, characters);
       </div>
       <div id="directory-whale" hidden><WhaleEntrance {lang} compact/></div>
       <div id="directory-reading">
+        {revisions.map(rev => <a data-revision-link={rev.version} data-terms={JSON.stringify(rev.terms)} href={revisionLink(lang, rev)} hidden>
+          {rev.name} · {revisionText[lang].related} · {rev.publisher} {rev.version} →
+        </a>)}
         <a data-reading-topic="song" href={path(`${lang}/${catSongRoute}`)} hidden>{reading.song} →</a>
         <a data-reading-topic="rice" href={path(`${lang}/${riceRoute}`)} hidden>{reading.rice} →</a>
       </div>

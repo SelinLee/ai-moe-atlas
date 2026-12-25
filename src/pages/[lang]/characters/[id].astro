@@ -1,5 +1,7 @@
 ---
 import { readFile } from 'node:fs/promises';
+import ArtworkRevision from '../../../components/ArtworkRevision.astro';
+import { byOrigin, byFamily, revisionText } from '../../../lib/artwork-revisions';
 import WhaleRelations from '../../../components/WhaleRelations.astro';
 import { profileFor, whaleLinks } from '../../../lib/whale';
 import { whaleText } from '../../../lib/whale-text';
@@ -31,11 +33,18 @@ const usageLabel=manifest?.source.rights.commercial===true?licenseLabel:s.noncom
 const credit=[...c.attribution.map(a=>`${a.name} — ${a.url}`),c.source,c.license,c.licenseUrl].filter(Boolean).join('\n');
 const ws=whaleText(lang), wu=whaleLinks(lang);
 const deepseek=c.entity==='deepseek';
+const revision=byOrigin.get(c.id);
+const familyEdition=byFamily.get(c.entity);
+const variant=familyEdition?.portraits.find(p=>c.id===familyEdition.characterId+'-'+p.id);
 ---
 <Layout lang={lang} title={c.name[lang]} description={c.description[lang]} route={`characters/${c.id}/`}>
  <div class="character-links">
  <a class="back-link" href={path(`${lang}/catalog/`)}>← {s.back}</a>
  <a class="back-link" href={path(`${lang}/models/#family-${c.entity}`)}>{b.versions} · {entityName(c.entity)} →</a>
+ {revision && <a class="back-link" href="#related-revision">{revisionText[lang].related} · {revision.publisher} {revision.version} ↓</a>}
+ {variant && familyEdition && <a class="back-link" href={path(`${lang}/characters/${familyEdition.characterId}/#revision-${variant.id}`)}>
+    {revisionText[lang].related} · {familyEdition.publisher} · {variant.label} →
+ </a>}
  {deepseek&&<a class="back-link family-link" href={wu.family}>{ws.family} →</a>}
  </div>
  <section class="detail-hero"><div class="detail-art" style={`--card-bg:${c.bg}`}>
@@ -50,6 +59,7 @@ const deepseek=c.entity==='deepseek';
  {'observations' in c&&c.observations&&<section class="panel observation-panel"><h2>{b.evidence}</h2><p>{b.evidenceNote}</p><ul class="source-chain">{c.observations.map(o=><li><a href={o.url} target="_blank" rel="noopener noreferrer">{o.title} ↗</a><small>{o.publisher} · {o.reviewedAt}</small></li>)}</ul></section>}
  {relatedRigs.length>0&&<section class="panel related-rigs" data-related-rigs><h2>{resourceText[lang].category.rigs.title}</h2><ul class="source-chain">{relatedRigs.map(r=><li><a href={path(`${lang}/resources/?category=rigs#${r.id}`)}>{r.title[lang]}</a><small>{r.publisher}</small></li>)}</ul></section>}
  <CreatorGallery id={c.id} lang={lang}/>
+ {revision && <ArtworkRevision {lang} {revision}/>}
  {c.downloadable&&<><section class="detail-assets"><div class="section-title"><h2>{s.assets}</h2><span class="license-badge">{usageLabel}</span></div><ExpressionGrid character={c} lang={lang} originals={manifest.source.originals}/></section><section class="panel" id="provenance"><h2>{s.provenance}</h2><p>{manifest.source.rights.terms?.[lang]??s.rightsText}</p><div class="file-links"><a download href={path(`collected/${c.id}/manifest.json`)}>{s.manifest}</a><a download href={path(`collected/${c.id}/source.json`)}>{s.sources}</a></div>{manifest.source.originals.map(o=><div class="lead-item original-file" id={`original-${o.id}`}><div><h3>{o.label[lang]}</h3><p>{s.native}: {o.width} × {o.height} · SHA-256: <code>{o.sha256}</code></p></div><a data-original-file download href={path(o.localPath)}>{s.originalFile} ↓</a><a download href={path(`collected/${c.id}/${o.id}/large-1024.png`)}>{s.large} ↓</a></div>)}<p class="subtle" style="margin:14px 0">{s.upscaleNote}</p><h3>{s.attribution}</h3><pre class="copy-credit" id="credit">{credit}</pre><button class="button secondary" id="copy-credit" data-done={s.copied} data-failed={s.copyFailed}>{s.copy}</button><span id="copy-status" class="status" role="status"></span></section></>}
 </Layout>
 <style>

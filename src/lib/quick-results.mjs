@@ -1,5 +1,6 @@
 import { bucketCount, normalizeSearch, orderSearchResults, queryBucket, searchDirectory } from './directory-search.mjs';
 import { directoryPageSize } from './directory-pagination.mjs';
+import { artworkRevisions, revisionTerms } from './revision-terms.mjs';
 
 // These are shortcuts into the ordinary index. Adding a term here cannot
 // introduce a new alias, credit or match absent from the complete search.
@@ -7,6 +8,11 @@ export function quickTerms(entities, characters) {
   const names = [
     ...entities.flatMap(e => [e.id, e.name, e.provider, ...e.name.split(' / ')]),
     ...characters.flatMap(c => [c.author, ...c.attribution.map(a => a.name), ...Object.values(c.name)]),
+    ...artworkRevisions.flatMap(rev => {
+      const family = characters.find(c => c.id === rev.characterId)?.entity;
+      const entity = entities.find(e => e.id === family);
+      return entity ? revisionTerms(rev, family, entity.name.split(' / ')[0]) : [];
+    }),
     '千问', '千問', '豆包', '克劳德', '克勞德', '海螺娘', '大肥鱼', '大肥魚', '鲸鱼娘', '鯨魚娘', 'クジラ娘',
     'whale girl', 'fat fish', 'blue fat fish', '深度求索', 'deep seek', '人是猫', '白饭', '人は猫', '白いご飯',
     'humans are cats', 'plain rice',

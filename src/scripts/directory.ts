@@ -17,6 +17,9 @@ const clear = document.querySelector<HTMLAnchorElement>('#directory-clear')!;
 const whaleEntrance = document.getElementById('directory-whale')!;
 const songEntrance = document.querySelector<HTMLElement>('[data-reading-topic="song"]')!;
 const riceEntrance = document.querySelector<HTMLElement>('[data-reading-topic="rice"]')!;
+const editionLinks = [...document.querySelectorAll<HTMLAnchorElement>('[data-revision-link]')].map(link => ({
+  link, terms: new Set<string>(JSON.parse(link.dataset.terms!)),
+}));
 const tabs = [...document.querySelectorAll<HTMLAnchorElement>('.directory-sidebar a')];
 const scopes = new Map(tabs.map(tab => [tab.dataset.scope!, {
   label: tab.getAttribute('aria-label') ?? tab.textContent.trim(),
@@ -98,7 +101,8 @@ function appendResults(batch: CardData[]) {
   list.append(fragment);
   shown += batch.length;
   more.hidden = shown >= total;
-  status.textContent = total ? `${total} ${area.dataset.units}` : area.dataset.empty!;
+  const empty = editionLinks.some(({link}) => !link.hidden) ? area.dataset.related : area.dataset.empty;
+  status.textContent = total ? `${total} ${area.dataset.units}` : empty!;
   if (ranked && total) status.textContent += ' · ' + area.dataset.snapshot;
 }
 
@@ -110,6 +114,9 @@ async function refresh(keepFirstPage = false) {
   ranked = category === 'animation' && params.get('sort') === 'likes';
   box.value = (params.get('q') ?? '').slice(0, box.maxLength);
   const query = normalizeSearch(box.value.trim());
+  for (const {link, terms} of editionLinks) {
+    link.hidden = !['','characters','sources'].includes(category) || !terms.has(query);
+  }
   whaleEntrance.hidden = !isWhaleTopic(query);
   songEntrance.hidden = !/人是[猫貓]|人は猫|humans\s+are\s+cats/.test(query);
   riceEntrance.hidden = !/白[饭飯米]|白いご飯|白ご飯|plain rice/.test(query);

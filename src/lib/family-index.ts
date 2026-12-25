@@ -1,3 +1,4 @@
+import { byFamily } from './artwork-revisions';
 import { artworkKind } from './artwork-kind.mjs';
 import { baselines } from './baselines';
 import { characters, characterIdentity } from './data';
@@ -23,11 +24,16 @@ export const families = baselines.map(baseline => {
       .filter(item => item.kind === 'views')
       .map(item => ({ character: c, page: item.page, variant: item.variant }));
   });
-  const identities = members.map(c => ({ character: c, words: searchText(characterIdentity(c)) }));
+  const revision = byFamily.get(entity.id);
+  const identities = members.map(c => ({
+    character: c,
+    words: searchText(characterIdentity(c) +
+      (revision?.characterId === c.id ? ' ' + revision.terms.join(' ') : '')),
+  }));
   const keywords = searchText([entity.id, entity.name, entity.provider,
     identities.length === 1 ? identities[0].words : ''].join(' '));
   return {
-    ...baseline, members: identities, local, external, keywords,
+    ...baseline, members: identities, local, external, keywords, revision,
     originalCount: packs.reduce((n, c) => n + c.assets.length, 0),
   };
 });

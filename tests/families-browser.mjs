@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readFile, stat } from 'node:fs/promises';
 import { chromium } from 'playwright';
+import { checkRevisions } from './artwork-revisions-browser.mjs';
 import { checkAssetFilters } from './asset-filters-browser.mjs';
 
 const origin = process.env.ATLAS_TEST_URL ?? 'http://127.0.0.1:4322/ai-moe-atlas';
@@ -96,6 +97,7 @@ try {
       assert.match(png, /PNG 512 × 512/);
     }
     await checkAssetFilters(page, root, characters, originals);
+    await checkRevisions(page, root);
     // Exercise each deep link, including automatic disclosure of a nested target.
     for (const {type, href} of links) {
       const response = await page.goto(href, {waitUntil:'load'});
