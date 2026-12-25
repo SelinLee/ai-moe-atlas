@@ -1,0 +1,28 @@
+---
+import Layout from '../../../../layouts/Layout.astro';
+import ResourceRecords from '../../../../components/ResourceRecords.astro';
+import ResourcePager from '../../../../components/ResourcePager.astro';
+import { locales, type Locale } from '../../../../lib/i18n';
+import { pageCount, pageRoute } from '../../../../lib/resource-pages';
+import { resourceText } from '../../../../lib/resource-text';
+import { path } from '../../../../lib/paths';
+
+export function getStaticPaths() {
+  return locales.flatMap(lang => Array.from({ length: pageCount - 1 }, (_, i) => ({
+    params: { lang, page: String(i + 2) },
+  })));
+}
+const lang = Astro.params.lang as Locale;
+const page = Number(Astro.params.page);
+const s = resourceText[lang];
+const title = `${s.directory} · ${page} / ${pageCount}`;
+---
+<Layout {lang} {title} description={s.directoryIntro} active="resources" route={pageRoute(page)}>
+  <section class="page-heading">
+    <h1>{title}</h1>
+    <a class="text-link" href={path(`${lang}/resources/`)}>{s.paging.first} →</a>
+  </section>
+  <ResourcePager {lang} {page}/>
+  <ResourceRecords {lang} {page}/>
+  <ResourcePager {lang} {page}/>
+</Layout>

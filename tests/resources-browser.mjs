@@ -1,3 +1,5 @@
+import {checkPaging} from './resource-paging-browser.mjs';
+import {ready, allResults, inspectCards} from './resource-browser-helpers.mjs';
 import {chromium} from 'playwright';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -50,6 +52,7 @@ const browser=await chromium.launch({channel:'chrome',headless:true});
 const context=await browser.newContext({viewport:{width:1440,height:1000}});
 const page=await context.newPage();const errors=[];page.on('pageerror',e=>errors.push(e.message));
 try{
+ await checkPaging(browser,origin);
  for(const lang of ['zh','en','ja']){
   const response=await page.goto(`${origin}/${lang}/`,{waitUntil:'networkidle'});assert.equal(response.status(),200);
   assert.equal(await page.locator('[data-category-link]').count(),10);
@@ -97,6 +100,7 @@ try{
     const destination=await link.evaluate(anchor=>anchor.href);
     await link.click();
     await page.waitForURL(destination);
+    if(destination.includes('/resources/')) await ready(page);
   }
   await openCategory('references');
   const projectWorks=page.locator('#reference-resources');
@@ -165,21 +169,22 @@ try{
   for(const [category, entries] of Object.entries(collections)){
    await openCategory(category);
    await page.waitForFunction(c=>document.querySelector("#resource-category")?.value===c, category);
-   const ids=await visibleRecords.evaluateAll(cards=>cards.map(card=>card.id));
+   const ids=await allResults(page);
    const expectedIds=entries.map(entry=>entry.id);
    assert.deepEqual(category==='comics'?ids:[...ids].sort(),category==='comics'?expectedIds:[...expectedIds].sort());
    assert.equal(await page.locator('#resource-count').innerText(),String(entries.length));
    if(category==='stickers'){
     const mood={zh:'害羞',en:'Shy',ja:'照れ'}[lang];
-    await page.locator('#resource-search').fill('GPT '+mood);
+    await page.locator('#resource-search').fill('GPT '+mood);await ready(page);
     assert.deepEqual(await visibleRecords.evaluateAll(cards=>cards.map(card=>card.id)),['kiriyuki-nekowhale-sticker-source']);
    }
    if(category==='rigs'){
     for(const format of ['mmd','vrm','warudo','vrchat','blender','ysm','2.5d','langcore','live2d']){
      const button=page.locator(`[data-resource-type-filter="${format}"]`);
      await button.click();
+     await ready(page);
      assert.equal(new URL(page.url()).searchParams.get('type'),format);
-     assert.equal(await visibleRecords.count(),entries.filter(entry=>entry.format===format).length);
+     assert.equal((await allResults(page)).length,entries.filter(entry=>entry.format===format).length);
     }
     await page.reload();
     await page.waitForSelector('[data-resource-type-filter="live2d"][aria-pressed="true"]:visible');
@@ -187,13 +192,20 @@ try{
     assert.equal(new URL(page.url()).searchParams.has('type'),false);
    }
    if(category==='comics'){
+    await page.goto(`${origin}/${lang}/resources/?category=comics#ai-girls-upload-43-original`);
+    await ready(page);
     const sequenceLabel=page.locator('#ai-girls-upload-43-original .pill').filter({hasText:'AI GIRLS'});
     assert.equal(await sequenceLabel.innerText(),{zh:'AI GIRLS · 投稿顺序 43 · 第 39 话',en:'AI GIRLS · Upload 43 · Episode 39',ja:'AI GIRLS · 投稿順 43 · 第39話'}[lang]);
+    await page.goto(`${origin}/${lang}/resources/?category=comics#ai-girls-upload-38-original`);
+    await ready(page);
     assert.equal(await page.locator('#ai-girls-upload-38-original .pill').filter({hasText:'AI GIRLS'}).innerText(),{zh:'AI GIRLS · 投稿顺序 38',en:'AI GIRLS · Upload 38',ja:'AI GIRLS · 投稿順 38'}[lang]);
     const original=entries[1];
+    await page.goto(`${origin}/${lang}/resources/?category=comics#${original.id}`);
+    await ready(page);
     await page.locator(`#${original.id} [data-comic-adaptation]`).click();
     await page.waitForFunction(()=>document.querySelector('#resource-category')?.value==='animation');
     assert.equal(new URL(page.url()).hash,'#'+original.adaptation);
+    await ready(page);
     assert.ok(await page.locator('#'+original.adaptation).isVisible());
    }
    await page.goto(`${origin}/${lang}/`,{waitUntil:'domcontentloaded'});
@@ -208,7 +220,7 @@ try{
    assert.equal(await card.locator('.resource-original').getAttribute('href'),record.url);
    assert.equal(await card.locator('[data-copy-prompt]').count(),record.promptArchive?1:0);
   }
-  await page.locator('#resource-search').fill('glm');
+  await page.locator('#resource-search').fill('glm');await ready(page);
   assert.ok(await page.locator('#persona-glm-zcode').isVisible());
   assert.ok(await page.locator('#persona-gpt-coopanion').isHidden());
   const prompt=page.locator('#persona-glm-zcode .prompt');
@@ -268,11 +280,11 @@ try{
   assert.equal(await page.locator('[data-song]').count(),songs.length);
   await page.goto(`${origin}/${lang}/`);
   await openCategory('animation');
-  await page.waitForSelector('[data-resource-category="sources"][hidden]',{state:'attached'});
-  assert.equal(await page.locator('[data-resource-category]:visible').count(),animationCount);
+  const animationIds = await allResults(page);
+  assert.equal(animationIds.length,animationCount);
   assert.equal(await page.locator('#resource-count').innerText(),String(animationCount));
   const visibleAnimations=page.locator('[data-resource-category="animation"]:visible');
-  assert.deepEqual(await visibleAnimations.evaluateAll((cards,count)=>cards.map(card=>card.id).slice(0,count),ranked.length),ranked.map(r=>r.id));
+  assert.deepEqual(animationIds.slice(0,ranked.length),ranked.map(r=>r.id));
   if(pending.length){
    const panel=page.locator('#pending-animation-evidence');
    assert.ok(await panel.isVisible());
@@ -328,26 +340,29 @@ try{
   assert.equal(createHash('sha256').update(await savedResponse.body()).digest('hex'),ranked[0].likes.evidence.sha256);
   const snapshot=await savedResponse.json();
   assert.equal(snapshot.videos.find(row=>row.bvid===ranked[0].bvid).likes,ranked[0].likes.count);
-  assert.equal(await page.locator('[data-like-refresh-failure]').count(),unresolvedFailures.length);
-  for(const failure of unresolvedFailures){
-    const notice=page.locator('#'+failure.bvid.toLowerCase()+' [data-like-refresh-failure]');
-    assert.equal(await notice.locator('time').getAttribute('datetime'),failure.observedAt);
-    assert.equal(await notice.locator('time').innerText(),beijingTime.format(new Date(failure.observedAt)));
-    assert.equal(await notice.locator('a').evaluate(link=>link.href),origin+'/'+failure.route);
-    assert.ok(await notice.isVisible());
-  }
   const exactPublication=visibleAnimations.first().locator(`time[datetime="${ranked[0].publishedAt}"]`);
   assert.equal(await exactPublication.innerText(),beijingTime.format(new Date(ranked[0].publishedAt)));
   assert.equal(await page.locator('.resource-list video,.resource-list iframe').count(),0);
   const directory = await (await page.request.get(`${origin}/${lang}/collection/index.json`)).json();
-  const detailCoverLinks=await page.locator('.resource-list .upload-cover-link').evaluateAll(links=>links.map(a=>[a.closest('article').id,a.href]).sort());
+  await page.locator('#resource-reset').click();
+  const details = await inspectCards(page);
+  assert.deepEqual([...details.keys()].sort(),[...registry.records,...remainingLeads].map(r=>r.id).sort());
+  assert.equal([...details.values()].filter(card=>card.failure).length,unresolvedFailures.length);
+  for(const failure of unresolvedFailures){
+    const notice=details.get(failure.bvid.toLowerCase()).failure;
+    assert.equal(notice.observedAt,failure.observedAt);
+    assert.equal(notice.text,beijingTime.format(new Date(failure.observedAt)));
+    assert.equal(notice.href,origin+'/'+failure.route);
+    assert.ok(notice.visible);
+  }
+  const detailCoverLinks=[...details.values()].filter(c=>c.cover).map(c=>[c.id,c.cover]).sort();
   assert.deepEqual(detailCoverLinks,[...registry.records,...remainingLeads].filter(r=>uploadCoverTargets.has(r.url)).map(r=>[r.id,uploadCoverTargets.get(r.url)]).sort());
   for (const cover of uploadEvidence.bilibiliPostImages.filter(entry=>entry.sourceUrl)) {
     const resource=registry.records.find(record=>record.url===cover.publication);
-    const card=page.locator('#'+resource.id);
+    const card=details.get(resource.id);
     const label={zh:'原帖配图',en:'Original post image',ja:'元投稿の添付画像'}[lang];
-    assert.equal(await card.locator('.upload-cover-link').textContent(),label+' ↗');
-    assert.equal(await card.locator('.cover-source-link').getAttribute('href'),cover.sourceUrl);
+    assert.equal(card.label,label+' ↗');
+    assert.equal(card.source,cover.sourceUrl);
     const row=directory.find(entry=>entry.sourceHref===cover.publication);
     assert.equal(row.uploadCoverLabel,label);
     assert.equal(row.uploadCoverSource,cover.sourceUrl);
@@ -374,12 +389,11 @@ try{
   for (const cover of uploadEvidence.projectExternalPreviews.filter(entry=>Object.hasOwn(publicationImageLabels,entry.sourceKind))) {
     const label=publicationImageLabels[cover.sourceKind][lang];
     const resource=registry.records.find(record=>record.url===cover.publication);
-    const card=page.locator('#'+resource.id);
-    assert.equal(await card.locator('.upload-cover-link').textContent(),label+' ↗');
+    const card=details.get(resource.id);
+    assert.equal(card.label,label+' ↗');
     const source=cover.sourceUrl===cover.publication ? undefined : cover.sourceUrl;
-    const sourceLink=card.locator('.cover-source-link');
-    assert.equal(await sourceLink.count(),source ? 1 : 0);
-    if (source) assert.equal(await sourceLink.getAttribute('href'),source);
+    assert.equal(card.sourceCount,source ? 1 : 0);
+    if (source) assert.equal(card.source,source);
     const row=directory.find(entry=>entry.sourceHref===cover.publication);
     assert.equal(row.uploadCoverLabel,label);
     assert.equal(row.uploadCoverSource,source);
@@ -391,11 +405,10 @@ try{
   for (const cover of uploadEvidence.githubCovers.filter(entry=>Object.hasOwn(pinnedArtworkLabels,entry.kind))) {
     const label=pinnedArtworkLabels[cover.kind][lang];
     const resource=registry.records.find(record=>record.url===cover.publication);
-    const card=page.locator('#'+resource.id);
-    assert.equal(await card.locator('.upload-cover-link').textContent(),label+' ↗');
-    const sourceLink=card.locator('.cover-source-link');
-    assert.equal(await sourceLink.count(),cover.sourceUrl ? 1 : 0);
-    if (cover.sourceUrl) assert.equal(await sourceLink.getAttribute('href'),cover.sourceUrl);
+    const card=details.get(resource.id);
+    assert.equal(card.label,label+' ↗');
+    assert.equal(card.sourceCount,cover.sourceUrl ? 1 : 0);
+    if (cover.sourceUrl) assert.equal(card.source,cover.sourceUrl);
     const row=directory.find(entry=>entry.sourceHref===cover.publication);
     assert.equal(row.uploadCoverLabel,label);
     assert.equal(row.uploadCoverSource,cover.sourceUrl);
@@ -407,17 +420,17 @@ try{
   for (const cover of uploadEvidence.projectExternalPreviews.filter(entry=>Object.hasOwn(linkedVideoCoverLabels,entry.sourceKind))) {
     const label=linkedVideoCoverLabels[cover.sourceKind][lang];
     const resource=registry.records.find(record=>record.url===cover.publication);
-    const card=page.locator('#'+resource.id);
-    assert.equal(await card.locator('.upload-cover-link').textContent(),label+' ↗');
-    assert.equal(await card.locator('.cover-source-link').getAttribute('href'),cover.sourceUrl);
+    const card=details.get(resource.id);
+    assert.equal(card.label,label+' ↗');
+    assert.equal(card.source,cover.sourceUrl);
     const row=directory.find(entry=>entry.sourceHref===cover.publication);
     assert.equal(row.uploadCoverLabel,label);
     assert.equal(row.uploadCoverSource,cover.sourceUrl);
   }
   for(const frame of uploadEvidence.bilibiliFirstFrames){
-    const card=page.locator('#'+registry.records.find(r=>r.url===frame.publication).id);
-    assert.equal(await card.locator('.upload-cover-link').textContent(),frameLabel+' ↗');
-    assert.equal(await card.locator('img[src='+JSON.stringify(frame.imageUrl)+']').count(),0);
+    const card=details.get(registry.records.find(r=>r.url===frame.publication).id);
+    assert.equal(card.label,frameLabel+' ↗');
+    assert.equal(card.images.filter(([,src])=>src===frame.imageUrl).length,0);
     const rows=directory.filter(entry=>entry.sourceHref===frame.publication);
     assert.ok(rows.some(row=>row.categories.includes('animation')));
     for(const row of rows){
@@ -428,13 +441,13 @@ try{
   }
   for(const link of uploadEvidence.linkedSourcePreviews){
     const registered=registeredSourceCovers.get(link.referencedPublication);
-    const card=page.locator('#'+registry.records.find(record=>record.url===link.publication).id);
+    const card=details.get(registry.records.find(record=>record.url===link.publication).id);
     const label={zh:'出处预览',en:'Source preview',ja:'出典のプレビュー'}[lang];
     const source=registered.sourceUrl??link.referencedPublication;
     const href=registered.linkUrl??registered.imageUrl;
-    assert.equal(await card.locator('.upload-cover-link').textContent(),label+' ↗');
-    assert.equal(await card.locator('.cover-source-link').getAttribute('href'),source);
-    assert.equal(await card.locator('img[src='+JSON.stringify(registered.imageUrl)+']').count(),0);
+    assert.equal(card.label,label+' ↗');
+    assert.equal(card.source,source);
+    assert.equal(card.images.filter(([,src])=>src===registered.imageUrl).length,0);
     const row=directory.find(entry=>entry.sourceHref===link.publication);
     assert.equal(row.uploadCoverLabel,label);
     assert.equal(row.uploadCoverSource,source);
@@ -442,27 +455,26 @@ try{
   }
   const approvedCovers = directory.filter(row=>row.image && row.href.includes('/resources/?category='))
     .map(row=>[row.href.split('#').pop(),row.image.src,row.image.credit,row.image.source]).sort();
-  const detailCovers = await page.locator('.resource-list img').evaluateAll(images=>images.map(img=>{
-    const credit = img.closest('figure').querySelector('figcaption a');
-    return [img.closest('article').id,img.getAttribute('src'),credit.textContent,credit.getAttribute('href')];
-  }).sort());
-  assert.deepEqual(detailCovers,approvedCovers);
-  await page.locator('#resource-search').fill('ＱＷＥＮ ＭＶ');
-  assert.ok(await page.locator('#bv1k1sv6jera').isVisible());
-  assert.ok(await page.locator('#bv1qzwp6vehw').isHidden());
-  const qwenMvs=await visibleAnimations.evaluateAll(cards=>cards.map(card=>card.id));
-  await page.locator('#resource-search').fill('千问 MV');
-  assert.deepEqual(await visibleAnimations.evaluateAll(cards=>cards.map(card=>card.id)),qwenMvs);
-  await page.locator('#resource-search').fill('花水r_Official');
-  assert.ok(await page.locator('#bv1rkje6geh2').isVisible());
-  await page.locator('#resource-search').fill('BV1YFn46SEEr');
+  assert.deepEqual([...details.values()].flatMap(card=>card.images).sort(),approvedCovers);
+  await page.locator('#resource-category').selectOption('animation');
+  await ready(page);
+  await page.locator('#resource-search').fill('ＱＷＥＮ ＭＶ');await ready(page);
+  const qwenMvs=await allResults(page);
+  assert.ok(qwenMvs.includes('bv1k1sv6jera'));
+  assert.ok(!qwenMvs.includes('bv1qzwp6vehw'));
+  await page.locator('#resource-search').fill('千问 MV');await ready(page);
+  assert.deepEqual(await allResults(page),qwenMvs);
+  await page.locator('#resource-search').fill('花水r_Official');await ready(page);
+  assert.ok((await allResults(page)).includes('bv1rkje6geh2'));
+  await page.locator('#resource-search').fill('BV1YFn46SEEr');await ready(page);
   assert.equal(await page.locator('[data-resource-category]:visible').count(),1);
   assert.ok((await page.locator('.language-switch a').first().getAttribute('href')).includes('q=BV1YFn46SEEr'));
-  await page.reload();assert.equal(await page.locator('[data-resource-category]:visible').count(),1);
+  await page.reload();await ready(page);assert.equal(await page.locator('[data-resource-category]:visible').count(),1);
   await page.locator('#bv1yfn46seer summary').click();
   assert.ok(await page.locator('#bv1yfn46seer details a[href*="BV1AAnt6qEek"]').isVisible());
   const languageLink=page.locator('.language-switch a').filter({hasText:lang==='ja'?'English':'日本語'});await languageLink.click();
   await page.waitForFunction(()=>document.querySelector('#resource-category')?.value==='animation');
+  await ready(page);
   assert.equal(await page.locator('[data-resource-category]:visible').count(),1);
   assert.ok(page.url().includes('category=animation'));
   await page.goto(`${origin}/${lang}/resources/?category=animation#pending-animation-evidence`,{waitUntil:'networkidle'});
@@ -473,29 +485,31 @@ try{
   await mvFilter.click();
   assert.equal(await mvFilter.getAttribute('aria-pressed'),'true');
   assert.equal(new URL(page.url()).searchParams.get('type'),'mv');
-  assert.equal(await visibleAnimations.count(),registry.records.filter(r=>r.category==='animation'&&r.subtype==='mv').length);
-  assert.deepEqual(await visibleAnimations.evaluateAll((cards,count)=>cards.map(card=>card.id).slice(0,count),rankedMvs.length),rankedMvs.map(r=>r.id));
-  const shownRanks=await visibleAnimations.locator('.resource-byline strong').allTextContents();
-  assert.deepEqual(shownRanks.map(value=>Number(value.match(/^#(\d+)/)?.[1])),rankedMvs.map(r=>ranked.indexOf(r)+1));
+  const videoResults = () => allResults(page, cards => cards.map(card=>({
+    id:card.id, rank:Number(card.querySelector('.resource-byline strong')?.textContent.match(/^#(\d+)/)?.[1]),
+  })));
+  const byLikes=await videoResults();
+  assert.equal(byLikes.length,registry.records.filter(r=>r.category==='animation'&&r.subtype==='mv').length);
+  assert.deepEqual(byLikes,rankedMvs.map(r=>({id:r.id,rank:ranked.indexOf(r)+1})));
   const sort=page.locator('#resource-sort');
   await sort.selectOption('recent');
   const recentMvs=[...rankedMvs].sort(byPublicationTime);
   assert.equal(new URL(page.url()).searchParams.get('sort'),'recent');
-  assert.deepEqual(await visibleAnimations.evaluateAll(cards=>cards.map(card=>card.id)),recentMvs.map(r=>r.id));
-  assert.deepEqual((await visibleAnimations.locator('.resource-byline strong').allTextContents())
-   .map(value=>Number(value.match(/^#(\d+)/)?.[1])),recentMvs.map(r=>ranked.indexOf(r)+1));
-  await page.locator('#resource-search').fill('BV1C7h16jEHJ');
+  assert.deepEqual(await videoResults(),recentMvs.map(r=>({id:r.id,rank:ranked.indexOf(r)+1})));
+  await page.locator('#resource-search').fill('BV1C7h16jEHJ');await ready(page);
   await page.reload();
+  await ready(page);
   assert.ok(await page.locator('#bv1c7h16jehj').isVisible());
   await languageLink.click();
   await page.waitForSelector('[data-resource-type-filter="mv"][aria-pressed="true"]');
+  await ready(page);
   assert.equal(await sort.inputValue(),'recent');
   assert.equal(await page.locator('[data-resource-category]:visible').count(),1);
-  await page.locator('#resource-search').fill('');
+  await page.locator('#resource-search').fill('');await ready(page);
   await sort.selectOption('likes');
-  assert.deepEqual(await visibleAnimations.evaluateAll(cards=>cards.map(card=>card.id)),rankedMvs.map(r=>r.id));
+  assert.deepEqual(await allResults(page),rankedMvs.map(r=>r.id));
   if(pending.length){
-   await page.locator('#resource-search').fill(pending[0].bvid);
+   await page.locator('#resource-search').fill(pending[0].bvid);await ready(page);
    assert.ok(await page.locator('#pending-animation-evidence[open]').isVisible());
    assert.equal(await page.locator('[data-pending-search]:visible').count(),1);
    assert.equal(await page.locator('#pending-animation-count').innerText(),'1');
@@ -503,18 +517,20 @@ try{
    assert.ok(await page.locator('#resource-empty').isHidden());
    const indexedPublisher=pending.find(row=>row.searchIndex?.publisher)?.searchIndex.publisher;
    if(indexedPublisher){
-    await page.locator('#resource-search').fill(indexedPublisher);
+    await page.locator('#resource-search').fill(indexedPublisher);await ready(page);
     const matchingCandidates=pending.filter(row=>row.searchIndex?.publisher===indexedPublisher);
     assert.equal(await page.locator('[data-pending-search]:visible').count(),matchingCandidates.length);
     assert.equal(await page.locator('#pending-animation-count').innerText(),String(matchingCandidates.length));
    }
-   await page.locator('#resource-search').fill('');
+   await page.locator('#resource-search').fill('');await ready(page);
   }
-  await page.locator('#resource-category').selectOption('interactive');assert.equal(await page.locator('[data-resource-category]:visible').count(),interactiveCount);
+  await page.locator('#resource-category').selectOption('interactive');
+  await ready(page);
+  assert.equal(Number(await page.locator('#resource-count').innerText()),interactiveCount);
   const starIntro=page.locator('[data-resource-intro="interactive"]');
   assert.ok(await starIntro.isVisible());
   assert.equal(await starIntro.locator('a').getAttribute('href'),`${repo}/blob/main/${registry.interactiveStarEvidence.path}`);
-  const starCards=await page.locator('[data-resource-category="interactive"]:visible').evaluateAll(cards=>cards.map(card=>{
+  const starCards=await allResults(page,cards=>cards.map(card=>{
    const observation=card.querySelector('[data-star-observation]');
    return {id:card.id,rank:card.dataset.starRank,stars:observation?.dataset.starObservation,
     observedAt:observation?.querySelector('time')?.dateTime,source:observation?.querySelector('a')?.href};
@@ -529,14 +545,19 @@ try{
   assert.ok(await page.locator('#like-evidence').isHidden());
   assert.ok(await page.locator('#resource-types').isHidden());
   assert.equal(new URL(page.url()).searchParams.has('type'),false);
-  await page.locator('#resource-search').fill('no-such-work-xyz');assert.ok(await page.locator('#resource-empty').isVisible());
-  await page.locator('#resource-reset').click();assert.equal(await page.locator('[data-resource-category]:visible').count(),registry.records.length+remainingLeads.length);
+  await page.locator('#resource-search').fill('no-such-work-xyz');await ready(page);assert.ok(await page.locator('#resource-empty').isVisible());
+  await page.locator('#resource-reset').click();
+  await ready(page);
+  assert.equal(Number(await page.locator('#resource-count').innerText()),registry.records.length+remainingLeads.length);
   await page.locator('#resource-category').selectOption('sources');
-  assert.equal(await page.locator('[data-resource-category="sources"]:visible').count(),sourceCount);
+  assert.equal((await allResults(page)).length,sourceCount);
+  await page.goto(`${origin}/${lang}/resources/?category=sources#pixiv-ai-girls`);
+  await ready(page);
   const gallery=page.locator('[data-resource-category="sources"]:visible h2 a[href="https://www.pixiv.net/artworks/148186519"]');
   assert.equal(await gallery.count(),1);
   assert.equal(await page.locator('#pixiv-ai-girls').locator('xpath=ancestor::article[1]').getAttribute('id'),'zipzippipe-pixiv-ai-girls-gallery');
   await page.goto(`${origin}/${lang}/resources/?category=unknown&q=BV1C7h16jEHJ`);
+  await ready(page);
   assert.equal(await page.locator('[data-resource-category]:visible').count(),1);
   assert.ok(await page.locator('#bv1c7h16jehj').isVisible());
   await page.goto(`${origin}/${lang}/resources/?category=animation#like-evidence`);
@@ -551,6 +572,7 @@ try{
    await page.setViewportSize({width,height:844});
    for(const route of ['', 'songs/', 'resources/?category=personas','resources/?category=animation&type=mv','resources/?category=interactive',...Object.keys(collections).map(category=>`resources/?category=${category}`)]){
     await page.goto(`${origin}/${lang}/${route}`,{waitUntil:'networkidle'});
+    if(route.startsWith('resources/'))await ready(page);
     assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1),false,`${lang}/${route} overflows ${width}px`);
    }
    if(width===390){await page.goto(`${origin}/${lang}/`);await page.screenshot({path:`.qa/resources-home-${lang}-mobile.png`});}

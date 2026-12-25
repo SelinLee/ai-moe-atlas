@@ -12,6 +12,12 @@
 4. **按期复查榜单。** 每批先用 `--plan` 查看[分层复查清单](#按需分层复查)，用 `--due` 更新到期作品。新投稿收录时核对官方累计点赞，失败时保留上次有效快照和失败记录。按累计点赞排序，B 站同赞时按发布日期从新到旧、再按 BV 号排序。三语 README 只列前十，网站保留[完整榜单](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation)、观测时间和快照。缺少可比数据的投稿单列。
 5. **按批验收。** 同步中英日三语，核对来源、使用范围、采集日期、原件 SHA-256 和处理记录。完成 `npm test`、`npm run build` 和独立无头 Google Chrome 回归后发布。核对部署对应的提交，再在线抽查本批页面、榜单和下载文件，记录新增、修正及遗留问题。
 
+## 家族与资源检索回归
+
+2026-12-25 起，[家族索引](https://selinlee.github.io/ai-moe-atlas/zh/models/) 区分本站原件和作者链接。核验口径见[家族覆盖记录](BASELINES.zh.md)。在独立的本地 Chrome 无头会话中运行 `npm run test:families`，核对三视图落点、原件尺寸、SHA-256 和仅链接条目。
+
+[分类浏览](https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=animation&sort=likes) 每次载入 30 张卡片，关键词搜索保留完整索引。[作品详情列表](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation) 每页 24 条。分享单件作品时沿用 `resources/?category=…#作品ID`，排名变化后仍可定位。发布前运行 `npm run test:directory` 和 `npm run test:resources`，检查跨页顺序、别名、旧链接、语言切换、无脚本翻页和网络重试。
+
 ## 新建热梗词条
 
 [白饭词条](../content/memes.json)可作为样板。为每个梗新增一个 `id`，填写三语名称、别称、定义和出处说明。`timeline` 放有出处的早期用例，`uses` 放有代表性的用法。每个例子指向已收录作品的 ID 和保留的核验记录，发布日期取自作品条目。最早用例只说明当时已出现，首发仍需可核实的出处。

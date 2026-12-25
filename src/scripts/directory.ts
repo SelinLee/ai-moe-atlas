@@ -1,5 +1,5 @@
 import type { SearchResult } from '../lib/directory';
-import { renderCard } from './resource-card';
+import { renderCard, type CardData } from './resource-card';
 import { normalizeSearch, isWhaleTopic } from '../lib/search-text';
 
 const form = document.querySelector<HTMLFormElement>('.directory-form')!;
@@ -24,18 +24,44 @@ const scopes = new Map(tabs.map(tab => [tab.dataset.scope!, {
 }]));
 const cardTemplate = document.querySelector<HTMLTemplateElement>('#directory-card-template')!;
 const pageSize = Number(area.dataset.pageSize);
+const indexURL = new URL(area.dataset.index!, location.href);
 let index: Promise<SearchResult[]> | undefined;
 let category = '', revision = 0, ranked = false;
-let matches: SearchResult[] = [], shown = list.children.length;
+let matches: SearchResult[] | undefined;
+// Astro can emit a module script alongside the first server-rendered card.
+let shown = list.querySelectorAll(':scope > li').length;
+let total = Number(area.dataset.total);
+
+async function requestJSON(url: URL) {
+  const response = await fetch(url, {mode: 'same-origin', signal: AbortSignal.timeout(20000)});
+  if (!response.ok) throw new Error(String(response.status));
+  return response.json();
+}
 
 function loadIndex() {
-  return index ??= fetch(area.dataset.index!).then(response => {
-    if (!response.ok) throw new Error(String(response.status));
-    return response.json() as Promise<SearchResult[]>;
+  return index ??= requestJSON(indexURL).then((rows: SearchResult[]) => {
+    if (!Array.isArray(rows) || rows.length !== Number(area.dataset.total) ||
+        !rows.every(row => typeof row?.keywords === 'string' && Array.isArray(row.categories))) {
+      throw new Error('Invalid directory index');
+    }
+    return rows;
   }).catch(error => {
     index = undefined;
     throw error;
   });
+}
+
+async function browse(offset: number) {
+  const scope = ranked ? 'ranked' : category || 'all';
+  const url = new URL('browse/' + scope + '-' + Math.floor(offset / pageSize) + '.json', indexURL);
+  url.search = indexURL.search;
+  const data = await requestJSON(url);
+  if (data?.revision !== indexURL.searchParams.get('v') || data.scope !== scope || data.offset !== offset ||
+      !Number.isSafeInteger(data.total) || data.total < offset || (offset && data.total !== total) ||
+      !Array.isArray(data.items) || data.items.length !== Math.min(data.total - offset, pageSize)) {
+    throw new Error('Incompatible directory page');
+  }
+  return data as { total: number; items: CardData[] };
 }
 
 function urlFor(scope: string, query: string, sortByLikes = ranked) {
@@ -46,8 +72,7 @@ function urlFor(scope: string, query: string, sortByLikes = ranked) {
   return url;
 }
 
-function appendResults() {
-  const batch = matches.slice(shown, shown + pageSize);
+function appendResults(batch: CardData[]) {
   const fragment = document.createDocumentFragment();
   for (const row of batch) {
     const kind = category || row.categories[0];
@@ -55,7 +80,9 @@ function appendResults() {
   }
   list.append(fragment);
   shown += batch.length;
-  more.hidden = shown >= matches.length;
+  more.hidden = shown >= total;
+  status.textContent = total ? `${total} ${area.dataset.units}` : area.dataset.empty!;
+  if (ranked && total) status.textContent += ' · ' + area.dataset.snapshot;
 }
 
 async function refresh(keepFirstPage = false) {
@@ -75,7 +102,9 @@ async function refresh(keepFirstPage = false) {
   chartLink.href = urlFor('animation', box.value, !ranked).href;
   chartLink.textContent = ranked ? area.dataset.allVideos! : area.dataset.chart!;
   categoryPage.hidden = !category;
-  categoryPage.href = current.page;
+  const destination = new URL(current.page);
+  if (query && !['songs', 'references'].includes(category)) destination.searchParams.set('q', box.value.trim());
+  categoryPage.href = destination.href;
   clear.hidden = !query;
   clear.href = urlFor(category, '').href;
   for (const tab of tabs) {
@@ -85,6 +114,8 @@ async function refresh(keepFirstPage = false) {
   }
   for (const link of document.querySelectorAll<HTMLAnchorElement>('.language-switch a')) link.search = location.search;
   retry.hidden = true;
+  matches = undefined;
+  more.disabled = false;
   if (keepFirstPage && !query && !category) {
     more.hidden = shown >= Number(area.dataset.total);
     return;
@@ -94,6 +125,13 @@ async function refresh(keepFirstPage = false) {
   shown = 0;
   status.textContent = area.dataset.loading!;
   try {
+    if (!query) {
+      const batch = await browse(0);
+      if (request !== revision) return;
+      total = batch.total;
+      appendResults(batch.items);
+      return;
+    }
     const rows = await loadIndex();
     if (request !== revision) return;
     const terms = query.split(/\s+/).filter(Boolean);
@@ -101,16 +139,15 @@ async function refresh(keepFirstPage = false) {
       (!category || row.categories.some(c => c === category)) && terms.every(term => row.keywords.includes(term)));
     if (ranked) {
       matches = matches.filter(row => row.ranking).sort((a,b) => a.ranking!.place - b.ranking!.place);
-    } else if (query) {
+    } else {
       const rank = (row: SearchResult) => {
         const name = normalizeSearch(row.title);
         return name === query ? 0 : name.includes(query) ? 1 : 2;
       };
       matches.sort((a, b) => rank(a) - rank(b));
     }
-    status.textContent = matches.length ? `${matches.length} ${area.dataset.units}` : area.dataset.empty!;
-    if (ranked && matches.length) status.textContent += ' · ' + area.dataset.snapshot;
-    appendResults();
+    total = matches.length;
+    appendResults(matches.slice(0, pageSize));
   } catch {
     if (request !== revision) return;
     status.textContent = area.dataset.failure!;
@@ -146,17 +183,13 @@ clear.addEventListener('click', event => {
   navigate(new URL(clear.href));
   box.focus();
 });
-more.addEventListener('click', async () => {
+async function showMore() {
   const request = revision;
   more.disabled = true;
+  retry.hidden = true;
   try {
-    // The first page is already in the static HTML on a fresh, unfiltered visit.
-    if (!matches.length) {
-      const rows = await loadIndex();
-      if (request !== revision) return;
-      matches = rows;
-    }
-    appendResults();
+    const items = matches ? matches.slice(shown, shown + pageSize) : (await browse(shown)).items;
+    if (request === revision) appendResults(items);
   } catch {
     if (request === revision) {
       status.textContent = area.dataset.failure!;
@@ -164,9 +197,10 @@ more.addEventListener('click', async () => {
       more.hidden = true;
     }
   } finally {
-    more.disabled = false;
+    if (request === revision) more.disabled = false;
   }
-});
-retry.addEventListener('click', () => refresh());
+}
+more.addEventListener('click', showMore);
+retry.addEventListener('click', () => shown ? showMore() : refresh());
 window.addEventListener('popstate', () => refresh());
 refresh(true);

@@ -1,0 +1,27 @@
+---
+import type { Locale } from '../lib/i18n';
+import { path } from '../lib/paths';
+import { pageCount, pageRoute } from '../lib/resource-pages';
+import { resourceText } from '../lib/resource-text';
+
+const { lang, page } = Astro.props as { lang: Locale; page: number };
+const labels = resourceText[lang].paging;
+const url = (n: number) => path(`${lang}/${pageRoute(n)}`);
+---
+<nav class="resource-pager" aria-label={labels.label} hidden={pageCount < 2}>
+  <a rel="prev" href={page > 1 ? url(page - 1) : undefined} aria-disabled={page === 1}>{labels.previous}</a>
+  <label>
+    <select aria-label={labels.jump} hidden></select>
+    <span data-current>{page}</span>
+    <span>/ <span data-pages>{pageCount}</span></span>
+  </label>
+  <a rel="next" href={page < pageCount ? url(page + 1) : undefined} aria-disabled={page === pageCount}>{labels.next}</a>
+</nav>
+<style>
+  .resource-pager,.resource-pager label{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}
+  .resource-pager a,.resource-pager select{background:var(--surface);border:1px solid var(--border);border-radius:8px;color:var(--green);line-height:1.5;padding:8px 12px;font-weight:600;min-height:38px}
+  .resource-pager select{padding:6px;cursor:pointer;font:inherit;color:var(--text)}
+  .resource-pager a[aria-disabled=true]{color:var(--muted);background:transparent;opacity:.65}
+  .resource-pager a[href]:hover{background:var(--mint);border-color:var(--green)}
+  @media(max-width:500px){.resource-pager{gap:5px}.resource-pager a{padding-inline:8px}}
+</style>

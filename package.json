@@ -16,6 +16,7 @@
     "test": "node --test tests/*.test.mjs",
     "test:browser": "node tests/browser.mjs",
     "test:resources": "node tests/resources-browser.mjs",
+    "test:families": "node tests/families-browser.mjs",
     "test:directory": "node tests/directory-browser.mjs",
     "test:whale": "node tests/whale-browser.mjs",
     "test:reading": "node tests/reading-browser.mjs",

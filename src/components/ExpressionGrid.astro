@@ -2,9 +2,45 @@
 import { t, type Locale } from '../lib/i18n';
 import { path } from '../lib/paths';
 import Icon from './Icon.astro';
-const { character:c, lang } = Astro.props;
-const s = t(lang as Locale);
+import type { characters } from '../lib/data';
+
+interface Props {
+  character: typeof characters[number];
+  lang: Locale;
+  originals: { id: string; width: number; height: number }[];
+}
+const { character: c, lang, originals } = Astro.props;
+const s = t(lang);
+const byId = new Map(originals.map(o => [o.id, o]));
 ---
 <div class="expression-grid">
-{c.assets.map(e => <article class="expression-card" id={`${c.id}--${e.id}`}><div class="expression-art alpha"><img src={path(`collected/${c.id}/${e.id}/preview.webp`)} alt={`${c.name[lang]} · ${e.label[lang]}`} loading="lazy" width="512" height="512"/></div><div class="expression-body"><h3>{e.label[lang]}</h3><span>512 × 512</span><div class="expression-actions"><a download href={path(`collected/${c.id}/${e.id}/standard.png`)} aria-label={`${c.name[lang]} ${e.label[lang]} ${s.png}`}>PNG <Icon name="download" size={14}/></a></div></div></article>)}
+  {c.assets.map(e => {
+    const original = byId.get(e.id);
+    if (!original) throw new Error(`Missing original for ${c.id}/${e.id}`);
+    const title = `${c.name[lang]} · ${e.label[lang]}`;
+    return <article class="expression-card" id={`${c.id}--${e.id}`}>
+      <div class="expression-art alpha">
+        <img src={path(`collected/${c.id}/${e.id}/preview.webp`)} alt={title} loading="lazy" width="512" height="512"/>
+      </div>
+      <div class="expression-body">
+        <h3>{e.label[lang]}</h3>
+        <div class="expression-actions">
+          <a data-original-link href={path(`${lang}/characters/${c.id}/#original-${e.id}`)} aria-label={`${title} · ${s.openSource}`}>
+            {s.native} {original.width} × {original.height} →
+          </a>
+          <a download href={path(`collected/${c.id}/${e.id}/standard.png`)} aria-label={`${title} · ${s.png} 512 × 512`}>
+            PNG 512 × 512 <Icon name="download" size={14}/>
+          </a>
+        </div>
+      </div>
+    </article>;
+  })}
 </div>
+<style>
+  .expression-card{display:flex;flex-direction:column}
+  .expression-body{display:flex;flex-direction:column;flex:1;gap:6px}
+  .expression-actions{margin-top:auto;flex-wrap:wrap;gap:4px}
+  .expression-actions a{padding-inline:0;overflow-wrap:anywhere}
+  .expression-actions a:hover{text-decoration:underline;text-underline-offset:3px}
+  @media(max-width:400px){.expression-body{padding:10px}}
+</style>

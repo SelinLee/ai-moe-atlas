@@ -6,7 +6,10 @@
 
 目标：先为索引内每个 AI 收集一张可展示、可溯源的已有形象，再扩充表情与素材。本站默认展示不表示官方、唯一或社区公认版本。
 
-**2026-12-22 · 61 个 AI 家族中，33 个已有可展示与下载的代表形象，28 个已有候选。** [实时覆盖表](https://selinlee.github.io/ai-moe-atlas/zh/models/)
+**2026-12-25 · 61 个 AI 家族中，33 个已有可展示与下载的代表形象，28 个已有候选。** [实时覆盖表](https://selinlee.github.io/ai-moe-atlas/zh/models/)
+
+- 家族索引现在可按作者、角色、核验状态和三视图来源筛选。13 个家族有 [25 张可下载的三视图](https://selinlee.github.io/ai-moe-atlas/zh/models/?views=local)，另有 12 个家族可从[作者原页查看 24 张三视图](https://selinlee.github.io/ai-moe-atlas/zh/models/?views=external)。统计只含逐件标为三视图的原画。正背面图、补充设定和本站生成参考页另计。
+- [FLUX](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-flux/#creator-file-4) 和 [Hermes](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-hermes-olympian/#creator-file-4) 的作者图集已补齐逐张入口。复核了甶丶固定版本中的 26 张 PNG 和两份设定，保留[原文件校验记录](../content/research/2026-12-25/fuh-flux-hermes-gallery-file-recheck.json)。Hermes 素材包仍含原有 5 张，FLUX 仍为候选。下一步核对其余图件中的标识及使用说明。
 
 - FLUX 娘新增为候选，已核对甶丶发布的 13 张原图和角色设定，包括奇幻版、科幻版各一张三视图。作者设定含 BFL 标识，先提供固定版原图入口。 [FLUX 娘角色页](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-flux/)
 

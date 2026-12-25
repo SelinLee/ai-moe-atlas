@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto';
 import emotes from '../../public/generated/doodle-emotes-v1/manifest.json';
 import projectChannels from '../../content/project-video-channels.json';
-import { characters, entityName } from './data';
+import { characters, characterKeywords } from './data';
 import { resources, animationRanks, stickerEntries, rigEntries, rigFormats, comicEntries, categories, type Category } from './resources';
 import { chibiCollection } from './chibi';
 import { referenceCollection } from './references';
@@ -106,10 +106,7 @@ export function directoryIndex(lang: Locale) {
     categories: ['characters'],
     image: portrait(c.id, n.artCredit, lang),
     href: path(`${lang}/characters/${c.id}/`),
-    keywords: [
-      ...Object.values(c.name), entityName(c.entity), c.author, c.description[lang],
-      c.sourceTitle, c.source, ...c.attribution.map(a => a.name),
-    ].join(' '),
+    keywords: characterKeywords(c),
     action: c.downloadable
       ? { label: n.pack, href: packDownload(c.id), download: true }
       : { label: s.viewSource, href: c.source },
@@ -242,7 +239,11 @@ export function directoryIndex(lang: Locale) {
   return [...highlights, ...rows.filter(row => !highlights.has(row))];
 }
 
+export const directoryPageSize = 30;
+export function directoryRevision(rows: SearchResult[]) {
+  return createHash('sha256').update(JSON.stringify(rows)).digest('hex').slice(0, 16);
+}
+
 export function directoryIndexURL(lang: Locale, rows: SearchResult[]) {
-  const revision = createHash('sha256').update(JSON.stringify(rows)).digest('hex').slice(0, 16);
-  return path(`${lang}/collection/index.json?v=${revision}`);
+  return path(`${lang}/collection/index.json?v=${directoryRevision(rows)}`);
 }

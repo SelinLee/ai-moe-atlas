@@ -6,7 +6,10 @@
 
 各 AI について、出典が明確で表示できる既存画像をまず一枚集めてから、素材を増やします。サイトの標準表示は公式・唯一・広く認定されたデザインという意味ではありません。
 
-**2026年12月22日 · AI 61組のうち33組に表示・ダウンロード可能な代表画像があり、残り28組に候補があります。** [現在の一覧](https://selinlee.github.io/ai-moe-atlas/ja/models/)
+**2026年12月25日 · AI 61組のうち33組に表示・ダウンロード可能な代表画像があり、残り28組に候補があります。** [現在の一覧](https://selinlee.github.io/ai-moe-atlas/ja/models/)
+
+- 作者、キャラクター、確認状況、三面図の入手先で絞り込めます。13組の [三面図25点をダウンロード](https://selinlee.github.io/ai-moe-atlas/ja/models/?views=local) でき、別の12組の [三面図24点は作者のページ](https://selinlee.github.io/ai-moe-atlas/ja/models/?views=external) で閲覧できます。三面図と確認できた原画のみを集計し、前後図、補足設定、当サイトの生成資料は別に扱います。
+- [FLUX](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-flux/#creator-file-4) と [Hermes](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-hermes-olympian/#creator-file-4) の各原画へのリンクを追加しました。甶丶の固定版で PNG 26点と設定資料2件を再確認し、[照合記録](../content/research/2026-12-25/fuh-flux-hermes-gallery-file-recheck.json) を保存しました。Hermes の配布素材は従来の5点です。FLUX は候補のまま、各作品のブランド表示と利用条件を引き続き確認します。
 
 - FLUX 娘を候補に追加し、甶丶の原画13点とキャラクター設定を確認しました。幻想版とSF版の三面図は各1点です。設定に BFL のブランド表示が記載されており、作者の固定版原画に案内しています。 [FLUX 娘のキャラクターページ](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-flux/)
 

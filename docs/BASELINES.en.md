@@ -6,7 +6,10 @@
 
 Collect one existing, traceable image that can be displayed for each AI before expanding asset variants. A site default is not an official, exclusive or universally accepted design.
 
-**December 22, 2026 · 33 of 61 AI families have a representative ready for display and download. The other 28 have candidates.** [Current coverage](https://selinlee.github.io/ai-moe-atlas/en/models/)
+**December 25, 2026 · 33 of 61 AI families have a representative ready for display and download. The other 28 have candidates.** [Current coverage](https://selinlee.github.io/ai-moe-atlas/en/models/)
+
+- Filter families by artist, character, review status or turnaround source. There are [25 downloadable turnarounds in 13 families](https://selinlee.github.io/ai-moe-atlas/en/models/?views=local) and [24 turnarounds on the artist’s pages for 12 other families](https://selinlee.github.io/ai-moe-atlas/en/models/?views=external). These counts cover individually identified three-view originals. Front/back pairs, supplementary notes and generated reference sheets are separate.
+- The [FLUX](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-flux/#creator-file-4) and [Hermes](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-hermes-olympian/#creator-file-4) galleries now link to each original. We rechecked 26 PNGs and two design documents against 甶丶’s pinned revisions and saved the [file verification record](../content/research/2026-12-25/fuh-flux-hermes-gallery-file-recheck.json). The Hermes pack retains its five existing files. FLUX remains a candidate pending a review of branding and usage terms for each artwork.
 
 - Added the FLUX Girl candidate and verified 甶丶’s 13 original files and design notes, including one turnaround for each setting. The notes identify BFL branding. The atlas links to the creator’s pinned originals. [FLUX Girl character page](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-flux/)
 

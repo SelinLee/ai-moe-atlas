@@ -12,6 +12,12 @@
 4. **ランキングを定期的に確認する。** 更新ごとに `--plan` で予定を確認し、期日が来た作品を `--due` で再確認します。新規収録時に公式の累計いいね数を確認し、取得に失敗したら前回の有効値と失敗の記録を残します。累計いいね数順に並べ、Bilibili で同数の場合は公開日の新しい順、次に BV ID 順です。各言語の README は上位10件、サイトは[全順位](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation)・確認時刻・記録を掲載します。比較可能な数値のない投稿は別に扱います。
 5. **公開ごとに検証する。** 中国語・英語・日本語を同期し、出典、利用条件、取得日、原本の SHA-256、加工履歴を確認します。`npm test`、`npm run build`、独立したヘッドレス Google Chrome での回帰テストを経て公開します。デプロイしたコミットと公開先の該当ページ、順位、ダウンロードを確認し、追加・修正・未解決点を記録します。
 
+## ファミリー一覧と資料検索の確認
+
+2026年12月25日から、[ファミリー一覧](https://selinlee.github.io/ai-moe-atlas/ja/models/) で収蔵原画と作者へのリンクを区別しています。集計方法は[収録状況](BASELINES.ja.md)をご覧ください。独立したヘッドレス Chrome で `npm run test:families` を実行し、三面図のリンク先、原画の寸法、SHA-256、リンクのみの項目を確認します。
+
+[カテゴリー別の閲覧](https://selinlee.github.io/ai-moe-atlas/ja/collection/?category=animation&sort=likes) では一度に30件を読み込み、キーワード検索には全件の索引を使います。[詳細一覧](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation) は1ページ24件です。個別の作品を共有する際は、順位が変わっても参照できるように `resources/?category=…#作品ID` を使います。公開前に `npm run test:directory` と `npm run test:resources` でページ間の順序、別名、旧リンク、言語切り替え、スクリプト無効時の移動、通信失敗後の再試行を確認します。
+
 ## ファンネタの項目を作る
 
 [白いご飯の項目](../content/memes.json)をひな型にできます。固有の `id` を付け、名称、別名、意味、出典の説明を三言語で用意します。`timeline` は出典を確認できた初期の用例、`uses` は代表的な使われ方です。各例に収録作品 ID と保存した証拠を指定すると、公開日を作品の記録から取得します。起源を断定するには発端を確認できる証拠が必要です。

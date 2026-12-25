@@ -1,0 +1,462 @@
+{
+  "method": "isolated-headless-google-chrome-and-github-rest",
+  "scope": "Recheck the pinned artist design notes and all 13 PNGs per gallery. Source links only. No new image hosting, derivative files or pack permissions.",
+  "galleries": [
+    {
+      "id": "fuh-flux",
+      "publisher": "甶丶",
+      "priorEvidence": {
+        "path": "content/research/2026-12-22/fuh-flux-original-character-design.json",
+        "sha256": "f334b48e0e949abe1e2fa35c6032e0d662b632dadfaf8bdd1219f2eb2400c087"
+      },
+      "publication": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/85dffe9c8b107f06c80d08f1ff82c008647fda44/%E8%A7%92%E8%89%B2/flux/%E8%AE%BE%E5%AE%9A.md",
+      "commit": "85dffe9c8b107f06c80d08f1ff82c008647fda44",
+      "files": [
+        {
+          "path": "角色/flux/设定.md",
+          "url": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/85dffe9c8b107f06c80d08f1ff82c008647fda44/%E8%A7%92%E8%89%B2/flux/%E8%AE%BE%E5%AE%9A.md",
+          "verified": true,
+          "observedAt": "2026-12-25T14:47:00.275Z",
+          "rawAttempt": {
+            "httpStatus": 503,
+            "observedAt": "2026-12-25T14:45:04.396Z"
+          },
+          "blobUrl": "https://api.github.com/repos/fuzhu-ai-chan/ai-chan-designs/git/blobs/5d5d87b18e044688b31ec13189458958f3a8cc28",
+          "blobAttempt": {
+            "httpStatus": 403,
+            "observedAt": "2026-12-25T14:45:42.840Z"
+          },
+          "transport": "github-git-blob",
+          "bytes": 9469,
+          "sha256": "386e20e22e8a1223374fd218954cc0c4ae71f0d20b6b6768ea5405023c06f269",
+          "gitBlobSha": "5d5d87b18e044688b31ec13189458958f3a8cc28"
+        },
+        {
+          "path": "角色/flux/01_立绘/flux a 中.png",
+          "url": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/85dffe9c8b107f06c80d08f1ff82c008647fda44/%E8%A7%92%E8%89%B2/flux/01_%E7%AB%8B%E7%BB%98/flux%20a%20%E4%B8%AD.png",
+          "httpStatus": 200,
+          "bytes": 1055540,
+          "sha256": "c805aff5fef8b2a22714b6ebcefdae3a06e7b9d31cbd3bd1178fe07c70b890f0",
+          "gitBlobSha": "b599ed231574da70d3747895f686f2c69b8976de",
+          "width": 1344,
+          "height": 1792,
+          "verified": true,
+          "observedAt": "2026-12-25T14:45:06.331Z",
+          "transport": "headless-chrome-raw"
+        },
+        {
+          "path": "角色/flux/01_立绘/flux a 大.png",
+          "url": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/85dffe9c8b107f06c80d08f1ff82c008647fda44/%E8%A7%92%E8%89%B2/flux/01_%E7%AB%8B%E7%BB%98/flux%20a%20%E5%A4%A7.png",
+          "httpStatus": 200,
+          "bytes": 1464738,
+          "sha256": "eaa5fdf6a0e0f1676cfcf3f189d88556f438ff6c0df428e16c27a58926071f5f",
+          "gitBlobSha": "6d214244505019cd94b3dcaabace2744f3ffe531",
+          "width": 1344,
+          "height": 1792,
+          "verified": true,
+          "observedAt": "2026-12-25T14:45:06.480Z",
+          "transport": "headless-chrome-raw"
+        },
+        {
+          "path": "角色/flux/01_立绘/flux a 小.png",
+          "url": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/85dffe9c8b107f06c80d08f1ff82c008647fda44/%E8%A7%92%E8%89%B2/flux/01_%E7%AB%8B%E7%BB%98/flux%20a%20%E5%B0%8F.png",
+          "verified": true,
+          "observedAt": "2026-12-25T14:47:03.037Z",
+          "rawAttempt": {
+            "httpStatus": 503,
+            "observedAt": "2026-12-25T14:45:04.710Z"
+          },
+          "blobUrl": "https://api.github.com/repos/fuzhu-ai-chan/ai-chan-designs/git/blobs/7e8e11897f7024caef2c4bea46aed13048fa5664",
+          "blobAttempt": {
+            "httpStatus": 403,
+            "observedAt": "2026-12-25T14:45:43.075Z"
+          },
+          "transport": "github-git-blob",
+          "bytes": 987290,
+          "sha256": "6ecd74812bf68f0e566acf3da5bdeb6e9ad594b701bbf469769add6395df86b9",
+          "gitBlobSha": "7e8e11897f7024caef2c4bea46aed13048fa5664",
+          "width": 1344,
+          "height": 1792
+        },
+        {
+          "path": "角色/flux/01_立绘/flux b 中.png",
+          "url": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/85dffe9c8b107f06c80d08f1ff82c008647fda44/%E8%A7%92%E8%89%B2/flux/01_%E7%AB%8B%E7%BB%98/flux%20b%20%E4%B8%AD.png",
+          "httpStatus": 200,
+          "bytes": 1045345,
+          "sha256": "6ed629e0a2f9d25ab58852df86a56e8d3ed1192249cb15a41bb70bb6e0a1a219",
+          "gitBlobSha": "69a64dd399fa4215f74b40affedd9cf77b342b81",
+          "width": 1344,
+          "height": 1792,
+          "verified": true,
+          "observedAt": "2026-12-25T14:45:06.531Z",
+          "transport": "headless-chrome-raw"
+        },
+        {
+          "path": "角色/flux/01_立绘/flux b 大.png",
+          "url": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/85dffe9c8b107f06c80d08f1ff82c008647fda44/%E8%A7%92%E8%89%B2/flux/01_%E7%AB%8B%E7%BB%98/flux%20b%20%E5%A4%A7.png",
+          "verified": true,
+          "observedAt": "2026-12-25T14:47:05.761Z",
+          "rawAttempt": {
+            "httpStatus": 503,
+            "observedAt": "2026-12-25T14:45:06.651Z"
+          },
+          "blobUrl": "https://api.github.com/repos/fuzhu-ai-chan/ai-chan-designs/git/blobs/7c7ff1f937cd7624c5f53039d35d0aaa129d26b5",
+          "blobAttempt": {
+            "httpStatus": 403,
+            "observedAt": "2026-12-25T14:45:43.307Z"
+          },
+          "transport": "github-git-blob",
+          "bytes": 1268428,
+          "sha256": "81fed42da31be565370520f911932ab83e607f48514990ec7d742452ee9c6510",
+          "gitBlobSha": "7c7ff1f937cd7624c5f53039d35d0aaa129d26b5",
+          "width": 1344,
+          "height": 1792
+        },
+        {
+          "path": "角色/flux/01_立绘/flux b 小.png",
+          "url": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/85dffe9c8b107f06c80d08f1ff82c008647fda44/%E8%A7%92%E8%89%B2/flux/01_%E7%AB%8B%E7%BB%98/flux%20b%20%E5%B0%8F.png",
+          "httpStatus": 200,
+          "bytes": 1146506,
+          "sha256": "9016c78fee32641ebf00d7e00e290eb7286102608e4c567fd369b32763298f0a",
+          "gitBlobSha": "ed074ed88ffa2c42deef36d53ae0aa901165ed9a",
+          "width": 1344,
+          "height": 1792,
+          "verified": true,
+          "observedAt": "2026-12-25T14:45:07.724Z",
+          "transport": "headless-chrome-raw"
+        },
+        {
+          "path": "角色/flux/02_三视图/flux 三视图 奇幻.png",
+          "url": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/85dffe9c8b107f06c80d08f1ff82c008647fda44/%E8%A7%92%E8%89%B2/flux/02_%E4%B8%89%E8%A7%86%E5%9B%BE/flux%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E5%A5%87%E5%B9%BB.png",
+          "httpStatus": 200,
+          "bytes": 2632453,
+          "sha256": "2897e4eb8f7c482adf06165d8607d3fb0f83e5dcebd9c0bffad8815f2f9b8bd5",
+          "gitBlobSha": "8f3ac3785ecc41115f693ae7a16d6883efefcf1b",
+          "width": 3000,
+          "height": 1950,
+          "verified": true,
+          "observedAt": "2026-12-25T14:45:07.924Z",
+          "transport": "headless-chrome-raw"
+        },
+        {
+          "path": "角色/flux/02_三视图/flux 三视图 科幻.png",
+          "url": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/85dffe9c8b107f06c80d08f1ff82c008647fda44/%E8%A7%92%E8%89%B2/flux/02_%E4%B8%89%E8%A7%86%E5%9B%BE/flux%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E5%B9%BB.png",
+          "verified": true,
+          "observedAt": "2026-12-25T14:47:08.935Z",
+          "rawAttempt": {
+            "httpStatus": 503,
+            "observedAt": "2026-12-25T14:45:06.961Z"
+          },
+          "blobUrl": "https://api.github.com/repos/fuzhu-ai-chan/ai-chan-designs/git/blobs/80880c366469957b448b05a5f73ab81a28a64890",
+          "blobAttempt": {
+            "httpStatus": 403,
+            "observedAt": "2026-12-25T14:45:43.538Z"
+          },
+          "transport": "github-git-blob",
+          "bytes": 2105099,
+          "sha256": "64118da19ad332fb43705588db8ac930880e0686a7f7995050dbc0f03b3b7787",
+          "gitBlobSha": "80880c366469957b448b05a5f73ab81a28a64890",
+          "width": 3000,
+          "height": 1950
+        },
+        {
+          "path": "角色/flux/03_补充设定/flux 补充设定.png",
+          "url": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/85dffe9c8b107f06c80d08f1ff82c008647fda44/%E8%A7%92%E8%89%B2/flux/03_%E8%A1%A5%E5%85%85%E8%AE%BE%E5%AE%9A/flux%20%E8%A1%A5%E5%85%85%E8%AE%BE%E5%AE%9A.png",
+          "verified": true,
+          "observedAt": "2026-12-25T14:47:18.596Z",
+          "rawAttempt": {
+            "httpStatus": 503,
+            "observedAt": "2026-12-25T14:45:07.271Z"
+          },
+          "blobUrl": "https://api.github.com/repos/fuzhu-ai-chan/ai-chan-designs/git/blobs/e776fa9200b0384f1fc735c4d3fab62c026e0265",
+          "blobAttempt": {
+            "httpStatus": 403,
+            "observedAt": "2026-12-25T14:45:43.767Z"
+          },
+          "transport": "github-git-blob",
+          "bytes": 3056655,
+          "sha256": "9caff5d54ed45fa8b1cb9ded705597ccb077cc7f3511681ae6eb91f32b5cb237",
+          "gitBlobSha": "e776fa9200b0384f1fc735c4d3fab62c026e0265",
+          "width": 3000,
+          "height": 2050
+        },
+        {
+          "path": "角色/flux/04_Q版/flux Q版 a.png",
+          "url": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/85dffe9c8b107f06c80d08f1ff82c008647fda44/%E8%A7%92%E8%89%B2/flux/04_Q%E7%89%88/flux%20Q%E7%89%88%20a.png",
+          "httpStatus": 200,
+          "bytes": 1248143,
+          "sha256": "9db9c7a43496e71e4cf0ae9dd26c044492ccd507d8bc0e10237ecc440125080a",
+          "gitBlobSha": "a94457bd399c83aeee6c98e6ee7e31e3f228771d",
+          "width": 1344,
+          "height": 1792,
+          "verified": true,
+          "observedAt": "2026-12-25T14:45:08.581Z",
+          "transport": "headless-chrome-raw"
+        },
+        {
+          "path": "角色/flux/04_Q版/flux Q版 b.png",
+          "url": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/85dffe9c8b107f06c80d08f1ff82c008647fda44/%E8%A7%92%E8%89%B2/flux/04_Q%E7%89%88/flux%20Q%E7%89%88%20b.png",
+          "httpStatus": 200,
+          "bytes": 1069844,
+          "sha256": "5c2e578363372a77ffc8e29b8e3e811d34f4cc9b8393a90069b4c1c26b0e87f2",
+          "gitBlobSha": "4d7b91d38a782de3da1edd9544a7d2ffe1c8bfe8",
+          "width": 1344,
+          "height": 1792,
+          "verified": true,
+          "observedAt": "2026-12-25T14:45:09.025Z",
+          "transport": "headless-chrome-raw"
+        },
+        {
+          "path": "角色/flux/05_头像/flux 头像 a.png",
+          "url": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/85dffe9c8b107f06c80d08f1ff82c008647fda44/%E8%A7%92%E8%89%B2/flux/05_%E5%A4%B4%E5%83%8F/flux%20%E5%A4%B4%E5%83%8F%20a.png",
+          "verified": true,
+          "observedAt": "2026-12-25T14:47:20.589Z",
+          "rawAttempt": {
+            "httpStatus": 503,
+            "observedAt": "2026-12-25T14:45:08.581Z"
+          },
+          "blobUrl": "https://api.github.com/repos/fuzhu-ai-chan/ai-chan-designs/git/blobs/05b98097359454355e2a036a85306b996e94bd27",
+          "blobAttempt": {
+            "httpStatus": 403,
+            "observedAt": "2026-12-25T14:45:43.993Z"
+          },
+          "transport": "github-git-blob",
+          "bytes": 1470179,
+          "sha256": "049552ae196505c1627df740ebefc98179c9c1b75f94330e950dea554662967f",
+          "gitBlobSha": "05b98097359454355e2a036a85306b996e94bd27",
+          "width": 1280,
+          "height": 1280
+        },
+        {
+          "path": "角色/flux/05_头像/flux 头像 b.png",
+          "url": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/85dffe9c8b107f06c80d08f1ff82c008647fda44/%E8%A7%92%E8%89%B2/flux/05_%E5%A4%B4%E5%83%8F/flux%20%E5%A4%B4%E5%83%8F%20b.png",
+          "httpStatus": 200,
+          "bytes": 1311115,
+          "sha256": "e8f9424432e62364b09f5da05531da445095775f55211e378bca72e37cb259b1",
+          "gitBlobSha": "19446da83d31375203dd27df0fd4bcbab4be2a8f",
+          "width": 1280,
+          "height": 1280,
+          "verified": true,
+          "observedAt": "2026-12-25T14:45:09.659Z",
+          "transport": "headless-chrome-raw"
+        }
+      ]
+    },
+    {
+      "id": "fuh-hermes-olympian",
+      "publisher": "甶丶",
+      "priorEvidence": {
+        "path": "content/research/2026-12-15/fuh-hermes-original.json",
+        "sha256": "f1022b0e7e43a3775fe046666d0174fdc065405b4d06f54f1269154d589eda5a"
+      },
+      "publication": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/hermes/%E8%AE%BE%E5%AE%9A.md",
+      "commit": "da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8",
+      "files": [
+        {
+          "path": "角色/hermes/设定.md",
+          "url": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/hermes/%E8%AE%BE%E5%AE%9A.md",
+          "httpStatus": 200,
+          "bytes": 8537,
+          "sha256": "8b49f3677a90c6ca874c07577c9fc663b1452a71dd258ed43fd01faf836c83ae",
+          "gitBlobSha": "87868d61ac448b446b39e89b66c8c4f3d6e488a0",
+          "verified": true,
+          "observedAt": "2026-12-25T14:45:09.169Z",
+          "transport": "headless-chrome-raw"
+        },
+        {
+          "path": "角色/hermes/01_立绘/hermes a 中.png",
+          "url": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/hermes/01_%E7%AB%8B%E7%BB%98/hermes%20a%20%E4%B8%AD.png",
+          "verified": true,
+          "observedAt": "2026-12-25T14:47:22.489Z",
+          "rawAttempt": {
+            "httpStatus": 503,
+            "observedAt": "2026-12-25T14:45:09.505Z"
+          },
+          "blobUrl": "https://api.github.com/repos/fuzhu-ai-chan/ai-chan-designs/git/blobs/4cdd2c42a1fd7c74bb9f00f9da039612690ca2d9",
+          "blobAttempt": {
+            "httpStatus": 403,
+            "observedAt": "2026-12-25T14:45:44.226Z"
+          },
+          "transport": "github-git-blob",
+          "bytes": 1289952,
+          "sha256": "c7be0a724d4d5cc8405566c6d38f2b38dcf78e98f5458f8494a3a8c23dbc3aee",
+          "gitBlobSha": "4cdd2c42a1fd7c74bb9f00f9da039612690ca2d9",
+          "width": 1344,
+          "height": 1792
+        },
+        {
+          "path": "角色/hermes/01_立绘/hermes a 大.png",
+          "url": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/hermes/01_%E7%AB%8B%E7%BB%98/hermes%20a%20%E5%A4%A7.png",
+          "httpStatus": 200,
+          "bytes": 1687604,
+          "sha256": "daca04eb42e3ab243182719215dfa867ca4dfdae6f1d075367ccebe8729383c6",
+          "gitBlobSha": "87917cadff1c54eaf403116a7874a91f13914190",
+          "width": 1344,
+          "height": 1792,
+          "verified": true,
+          "observedAt": "2026-12-25T14:45:10.486Z",
+          "transport": "headless-chrome-raw"
+        },
+        {
+          "path": "角色/hermes/01_立绘/hermes a 小.png",
+          "url": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/hermes/01_%E7%AB%8B%E7%BB%98/hermes%20a%20%E5%B0%8F.png",
+          "httpStatus": 200,
+          "bytes": 1174436,
+          "sha256": "b869d3c7a50f8a0d4e1daccae293aee43dbdaca09ef321b775f43012bfe72650",
+          "gitBlobSha": "c7d4915be81d3807a0301f871841dd12834f90f8",
+          "width": 1344,
+          "height": 1792,
+          "verified": true,
+          "observedAt": "2026-12-25T14:45:10.561Z",
+          "transport": "headless-chrome-raw"
+        },
+        {
+          "path": "角色/hermes/01_立绘/hermes b 中.png",
+          "url": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/hermes/01_%E7%AB%8B%E7%BB%98/hermes%20b%20%E4%B8%AD.png",
+          "httpStatus": 200,
+          "bytes": 1250949,
+          "sha256": "f952531030bbf9a97959145a759b82f45defe63a4de2c24c83e29bb837ef401d",
+          "gitBlobSha": "d70d41ef81df55f1af867fb1063a591330998a00",
+          "width": 1344,
+          "height": 1792,
+          "verified": true,
+          "observedAt": "2026-12-25T14:45:10.656Z",
+          "transport": "headless-chrome-raw"
+        },
+        {
+          "path": "角色/hermes/01_立绘/hermes b 大.png",
+          "url": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/hermes/01_%E7%AB%8B%E7%BB%98/hermes%20b%20%E5%A4%A7.png",
+          "httpStatus": 200,
+          "bytes": 1671376,
+          "sha256": "58dd6c883b92d4db4d1aa2a3eef9977b3cbdcfc686a44454d26f174406857c81",
+          "gitBlobSha": "11957e12fedd522999cbc8b2c368106c1901c290",
+          "width": 1344,
+          "height": 1792,
+          "verified": true,
+          "observedAt": "2026-12-25T14:45:11.541Z",
+          "transport": "headless-chrome-raw"
+        },
+        {
+          "path": "角色/hermes/01_立绘/hermes b 小.png",
+          "url": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/hermes/01_%E7%AB%8B%E7%BB%98/hermes%20b%20%E5%B0%8F.png",
+          "verified": true,
+          "observedAt": "2026-12-25T14:47:24.555Z",
+          "rawAttempt": {
+            "httpStatus": 503,
+            "observedAt": "2026-12-25T14:45:10.896Z"
+          },
+          "blobUrl": "https://api.github.com/repos/fuzhu-ai-chan/ai-chan-designs/git/blobs/fe548c590da352d63b44dac68db0f4adbbf03323",
+          "blobAttempt": {
+            "httpStatus": 403,
+            "observedAt": "2026-12-25T14:45:44.455Z"
+          },
+          "transport": "github-git-blob",
+          "bytes": 1265841,
+          "sha256": "42dd7d5f96b17e1dbcd6403eec60662b073b1051d3c0411a686962424906db9e",
+          "gitBlobSha": "fe548c590da352d63b44dac68db0f4adbbf03323",
+          "width": 1344,
+          "height": 1792
+        },
+        {
+          "path": "角色/hermes/02_三视图/hermes 三视图 奇幻.png",
+          "url": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/hermes/02_%E4%B8%89%E8%A7%86%E5%9B%BE/hermes%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E5%A5%87%E5%B9%BB.png",
+          "httpStatus": 200,
+          "bytes": 2862836,
+          "sha256": "5083ab592e7974bc1cd0a0457e4d41bd257746811c0be94c824cd4bc06d829eb",
+          "gitBlobSha": "7288ee328e8c0ef481f5127585071b5bcdaf165a",
+          "width": 3000,
+          "height": 1950,
+          "verified": true,
+          "observedAt": "2026-12-25T14:45:11.951Z",
+          "transport": "headless-chrome-raw"
+        },
+        {
+          "path": "角色/hermes/02_三视图/hermes 三视图 科技.png",
+          "url": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/hermes/02_%E4%B8%89%E8%A7%86%E5%9B%BE/hermes%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E6%8A%80.png",
+          "verified": true,
+          "observedAt": "2026-12-25T14:47:28.094Z",
+          "rawAttempt": {
+            "httpStatus": 503,
+            "observedAt": "2026-12-25T14:45:11.220Z"
+          },
+          "blobUrl": "https://api.github.com/repos/fuzhu-ai-chan/ai-chan-designs/git/blobs/5e8cc401d621eab289bc1aa0ec340417345765a7",
+          "blobAttempt": {
+            "httpStatus": 403,
+            "observedAt": "2026-12-25T14:45:44.685Z"
+          },
+          "transport": "github-git-blob",
+          "bytes": 2542040,
+          "sha256": "14a6415ffc2e23fd544b61522868a8b70bbaa024538aaffd3e80b3001dbc561f",
+          "gitBlobSha": "5e8cc401d621eab289bc1aa0ec340417345765a7",
+          "width": 3000,
+          "height": 1950
+        },
+        {
+          "path": "角色/hermes/03_补充设定/hermes 补充设定.png",
+          "url": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/hermes/03_%E8%A1%A5%E5%85%85%E8%AE%BE%E5%AE%9A/hermes%20%E8%A1%A5%E5%85%85%E8%AE%BE%E5%AE%9A.png",
+          "httpStatus": 200,
+          "bytes": 2441623,
+          "sha256": "4841ff213438c133e3d09926399890d9adef1261a1dba730b949ad0140be3433",
+          "gitBlobSha": "083d2a121f617798b35636691c7ea844192ac75d",
+          "width": 3000,
+          "height": 2050,
+          "verified": true,
+          "observedAt": "2026-12-25T14:45:12.417Z",
+          "transport": "headless-chrome-raw"
+        },
+        {
+          "path": "角色/hermes/04_Q版/hermes Q版 a.png",
+          "url": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/hermes/04_Q%E7%89%88/hermes%20Q%E7%89%88%20a.png",
+          "httpStatus": 200,
+          "bytes": 1209548,
+          "sha256": "181f2e157ec731ff404d31c5076061c41675334e96447f6c3945f4cb3be0500b",
+          "gitBlobSha": "e965b739238d2f962932963cae00a0d5c1250561",
+          "width": 1343,
+          "height": 1469,
+          "verified": true,
+          "observedAt": "2026-12-25T14:45:12.578Z",
+          "transport": "headless-chrome-raw"
+        },
+        {
+          "path": "角色/hermes/04_Q版/hermes Q版 b.png",
+          "url": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/hermes/04_Q%E7%89%88/hermes%20Q%E7%89%88%20b.png",
+          "httpStatus": 200,
+          "bytes": 1208426,
+          "sha256": "d6067f149539395b10396f7aed4a0779c9b86a088c4e631d6914205173ca07db",
+          "gitBlobSha": "a5c1df4d9be52638ad305abac76964b1b39ab65c",
+          "width": 1343,
+          "height": 1469,
+          "verified": true,
+          "observedAt": "2026-12-25T14:45:13.237Z",
+          "transport": "headless-chrome-raw"
+        },
+        {
+          "path": "角色/hermes/05_头像/hermes 头像 a.png",
+          "url": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/hermes/05_%E5%A4%B4%E5%83%8F/hermes%20%E5%A4%B4%E5%83%8F%20a.png",
+          "httpStatus": 200,
+          "bytes": 1566616,
+          "sha256": "9bfe3c714c10acff548404e762906407ea8acfc7a1182f6a8d94a1418c5e7ac8",
+          "gitBlobSha": "c176b503d24a460c8f461ef71e250458852ce244",
+          "width": 1379,
+          "height": 1379,
+          "verified": true,
+          "observedAt": "2026-12-25T14:45:13.351Z",
+          "transport": "headless-chrome-raw"
+        },
+        {
+          "path": "角色/hermes/05_头像/hermes 头像 b.png",
+          "url": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/hermes/05_%E5%A4%B4%E5%83%8F/hermes%20%E5%A4%B4%E5%83%8F%20b.png",
+          "httpStatus": 200,
+          "bytes": 1651786,
+          "sha256": "d2683b30608051d584496a792b201ca9c637df506867bebe950115d2e58c3d82",
+          "gitBlobSha": "5ef53b341af7c0e49d15df7798864de73f86c09b",
+          "width": 1379,
+          "height": 1379,
+          "verified": true,
+          "observedAt": "2026-12-25T14:45:13.668Z",
+          "transport": "headless-chrome-raw"
+        }
+      ]
+    }
+  ]
+}

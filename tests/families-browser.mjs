@@ -1,0 +1,118 @@
+import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
+import { readFile } from 'node:fs/promises';
+import { chromium } from 'playwright';
+
+const origin = process.env.ATLAS_TEST_URL ?? 'http://127.0.0.1:4322/ai-moe-atlas';
+const read = async file => JSON.parse(await readFile(file, 'utf8'));
+const characters = await read('content/characters.json');
+const baselines = await read('content/baselines.json');
+const originals = new Map();
+for (const c of characters.filter(c => c.downloadable)) {
+  const { source } = await read('public/collected/' + c.id + '/manifest.json');
+  for (const file of source.originals) originals.set(c.id + '/#original-' + file.id, file);
+}
+
+const browser = await chromium.launch({ channel: 'chrome', headless: true });
+const errors = [];
+try {
+  for (const [lang, width] of [['zh', 390], ['en', 320], ['ja', 1280]]) {
+    const root = origin + '/' + lang + '/';
+    const page = await browser.newPage({viewport: {width, height: 844}, colorScheme: lang === 'en' ? 'dark' : 'light'});
+    page.on('pageerror', error => errors.push(error.message));
+    const visible = page.locator('[data-baseline]:visible');
+    const query = page.locator('#family-query');
+    const fits = () => page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1);
+    await page.goto(root + 'models/');
+    await query.waitFor();
+    assert.equal(await visible.count(), baselines.length);
+    assert.ok(await fits());
+    assert.equal(await page.locator('[data-state=candidate] .family-portrait').count(), 0);
+    const links = await page.locator('[data-sheet]').evaluateAll(nodes => nodes.map(a => ({
+      type: a.dataset.sheet, href: a.href, family: a.closest('[data-baseline]').dataset.baseline,
+    })));
+    assert.equal(new Set(links.map(a => a.href)).size, links.length);
+    assert.deepEqual(links.filter(a => a.type === 'local').map(a => a.href.split('/characters/')[1]).sort(),
+      [...originals.keys()].filter(k => /-turnaround$/.test(k)).sort());
+    for (const type of ['local', 'external']) {
+      await page.selectOption('#family-sheets', type);
+      assert.equal(await visible.count(), new Set(links.filter(a => a.type === type).map(a => a.family)).size);
+    }
+    await page.click('[data-family-filter="candidate"]');
+    assert.ok(await visible.count() > 0);
+    assert.equal(await page.locator('[data-baseline]:visible:not([data-state=candidate])').count(), 0);
+    const saved = page.url();
+    assert.ok((await page.locator('.language-switch a').first().getAttribute('href')).includes(new URL(saved).search));
+    await page.reload();
+    await page.click('#family-reset');
+    assert.equal(await visible.count(), baselines.length);
+    await page.goBack();
+    assert.equal(page.url(), saved);
+    assert.equal(await page.inputValue('#family-sheets'), 'external');
+    await page.click('#family-reset');
+    await query.fill('ＧＥＭＩＮＩ　ReiYuki');
+    assert.equal(await visible.count(), 1);
+    assert.equal(await visible.getAttribute('data-baseline'), 'gemini');
+    if (lang === 'en') assert.equal(await page.textContent('#family-unit'), 'family');
+    await query.fill('unlisted-family-xyz');
+    assert.ok(await page.isVisible('#family-empty'));
+    await query.fill('ＨＥＲＭＥＳ');
+    assert.ok(await page.isVisible('[data-baseline=hermes]'));
+    await page.goto(root + 'catalog/?q=' + encodeURIComponent('ＲｅｉＹｕｋｉ  Gemini'));
+    assert.equal(await page.locator('#catalog [data-card]:visible').count(), 1);
+    assert.ok(await page.locator('[data-card]:visible a[href$="/characters/reiyuki-gemini-chan/"]').first().isVisible());
+    await page.fill('#search', '千問');
+    assert.ok(await page.locator('[data-card][data-entity=qwen]:visible').count() > 0);
+
+    await page.goto(root + 'assets/');
+    assert.ok(await fits());
+    const entries = await page.locator('[data-original-link]').evaluateAll(nodes => nodes.map(a => ({
+      key: a.href.split('/characters/')[1], text: a.textContent,
+      png: a.parentElement.querySelector('a[download]')?.textContent,
+    })));
+    assert.equal(entries.length, originals.size);
+    assert.equal(new Set(entries.map(a => a.key)).size, originals.size);
+    for (const {key, text, png} of entries) {
+      const file = originals.get(key);
+      assert.ok(file && text.includes(file.width + ' × ' + file.height), key);
+      assert.match(png, /PNG 512 × 512/);
+    }
+    // Exercise each deep link, including automatic disclosure of a nested target.
+    for (const {type, href} of links) {
+      const response = await page.goto(href, {waitUntil:'load'});
+      if (response) assert.ok(response.ok(), href);
+      const target = page.locator(':target');
+      await target.waitFor({timeout: 3000});
+      assert.ok(await fits(), href);
+      if (type === 'local') {
+        const file = originals.get(href.split('/characters/')[1]);
+        assert.equal(await target.locator('code').textContent(), file.sha256);
+        const url = await target.locator('[data-original-file][download]').evaluate(a => a.href);
+        assert.equal(url, origin + '/' + file.localPath);
+        if (lang === 'zh') {
+          const data = await page.request.get(url);
+          assert.ok(data.ok(), url);
+          assert.equal(createHash('sha256').update(await data.body()).digest('hex'), file.sha256, url);
+          await data.dispose();
+        }
+      } else {
+        assert.equal(await target.getAttribute('data-artwork-kind'), 'views');
+        assert.ok(await page.locator('#creator-gallery[open]').count());
+        const link = target.locator('[data-gallery-page]');
+        assert.match(await link.getAttribute('href'), /^https:\/\/github\.com\/[^/]+\/[^/]+\/blob\/[0-9a-f]{40}\//);
+        const index = Number(await link.getAttribute('data-gallery-page')) - 1;
+        assert.match(await page.locator('.gallery-hashes code').nth(index).textContent(), /^[0-9a-f]{64}$/);
+        assert.equal(await target.locator('[download]').count(), 0);
+      }
+    }
+    console.log(lang, links.length, 'turnaround links and', entries.length, 'original file labels passed');
+    await page.close();
+  }
+  const fallback = await browser.newPage({javaScriptEnabled:false});
+  await fallback.goto(origin + '/zh/models/');
+  assert.equal(await fallback.locator('[data-baseline]:visible').count(), baselines.length);
+  assert.ok(await fallback.locator('#family-filters').isHidden());
+  assert.deepEqual(errors, []);
+} finally {
+  await browser.close();
+}

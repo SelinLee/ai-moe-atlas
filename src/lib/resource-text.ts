@@ -1,5 +1,6 @@
 export const resourceText = {
   zh: {
+    paging:{label:'结果分页',previous:'上一页',next:'下一页',jump:'跳转到页码',first:'返回资源首页',loading:'正在加载作品…',error:'加载失败，请重试。若资料已更新，请刷新页面。'},
     douyinWorks:'SelinLee 的抖音作品', videoCoverCredit:'横版封面由 SelinLee 制作。大肥鱼原设为上善无形，女仆版、GPT 和 Claude 的社区形象来自 ZipZipPipe。',
     homeTitle:'AI 萌化百科', homeIntro:'查角色、找素材、看动画二创。从你感兴趣的分类开始。',
     categories:'按分类浏览', directory:'资源分类', directoryIntro:'查找动画、交互项目、角色性格提示词和作者原作，查看出处与使用条件。',
@@ -40,6 +41,7 @@ export const resourceText = {
     },
   },
   en: {
+    paging:{label:'Result pages',previous:'Previous',next:'Next',jump:'Go to page',first:'Back to the first page',loading:'Loading works…',error:'Could not load these works. Try again or refresh the page for the latest data.'},
     douyinWorks:'SelinLee’s Douyin videos', videoCoverCredit:'Landscape covers by SelinLee. 上善无形 created the original Big Fish design. ZipZipPipe designed the maid version and the community depictions of GPT and Claude.',
     homeTitle:'AI Moe Atlas',homeIntro:'Find characters, collect assets and explore animated fan works. Start with a category.',
     categories:'Browse by category',directory:'Resource directory',directoryIntro:'Find animated fan works, interactive projects, character prompts and creator publications with their sources and usage terms.',
@@ -51,7 +53,7 @@ export const resourceText = {
     likeArchive:{title:'Like snapshot archive',intro:'Saved records by capture time in Beijing time. Each checksum is for the original JSON file.',pending:'pending',selective:'Candidate and previous-failure recheck',selectedCatalog:'Selected ranked works and candidate recheck'},
     pendingAnimation:{title:'Candidates awaiting like verification',intro:'Candidates enter the ranking once their official total likes are verified. Check times are shown in Beijing time.',sourceUnavailable:'Video data unavailable from the official endpoint',endpointRestricted:'Access to the official endpoint was restricted',checked:'Last checked',query:'Official query',titleMusic:'Official release referenced by title',searchIndex:'Still listed in Bilibili search',searchPublisher:'Publisher shown in search',pageOutcome:{unavailable:'Public page reports the video is unavailable',restricted:'Public page access was restricted',unconfirmed:'Public page status remains unconfirmed'}},
     indexScope:'Title, uploader, date and original link come from the weekly index. The video and individual reuse terms await review.',
-    all:'All records',search:'Search works, characters, tags or credits',results:'records',empty:'No matching records',clear:'Clear filters',
+    all:'All records',search:'Work, character, tag or artist',results:'records',empty:'No matching records',clear:'Clear filters',
     videoTypes:'Video type',allVideoTypes:'All video types',
     rigFormats:'Model format',allRigFormats:'All formats',comicEpisode:(n:number)=>`Episode ${n}`,comicSequence:(n:number)=>`Upload ${n}`,comicAdaptation:'See the animated adaptation',
     stickerTags:{pair:'Character pair',solo:'Solo reactions',happy:'Happy',shy:'Shy',confused:'Confused',angry:'Angry',variants:'Expression variants',chat:'Everyday chat',meme:'Meme'},
@@ -80,6 +82,7 @@ export const resourceText = {
     },
   },
   ja: {
+    paging:{label:'検索結果のページ',previous:'前へ',next:'次へ',jump:'ページを選択',first:'資料一覧の先頭へ',loading:'作品を読み込み中…',error:'読み込めませんでした。再試行するか、ページを更新してください。'},
     douyinWorks:'SelinLee の抖音作品', videoCoverCredit:'横長のカバーは SelinLee 制作。大肥魚の原案は上善无形、メイド版と GPT、Claude のコミュニティデザインは ZipZipPipe。',
     homeTitle:'AI 萌え図鑑',homeIntro:'キャラクター、素材、アニメ二次創作。気になる分類から探せます。',
     categories:'分類から探す',directory:'リソース分類',directoryIntro:'動画、インタラクティブ作品、キャラクターの性格プロンプト、作者の原作を出典・利用条件とともに探せます。',
@@ -91,7 +94,7 @@ export const resourceText = {
     likeArchive:{title:'いいね数の観測記録',intro:'保存した記録を取得時刻（北京時間）順に表示します。ハッシュは元の JSON ファイルのものです。',pending:'件確認待ち',selective:'候補と取得できなかった旧作の再確認',selectedCatalog:'ランク内の一部作品と候補を再確認'},
     pendingAnimation:{title:'いいね数の確認待ち候補',intro:'公式の累計いいね数を確認した候補をランキングに追加します。確認時刻は北京時間です。',sourceUnavailable:'公式の照会先から動画データを取得できません',endpointRestricted:'公式の照会先へのアクセスに制限あり',checked:'最終確認',query:'公式の照会先',titleMusic:'タイトルが参照する公式リリース',searchIndex:'Bilibili の検索結果に掲載',searchPublisher:'検索結果の投稿者',pageOutcome:{unavailable:'公開ページに動画を視聴できない旨を表示',restricted:'公開ページへのアクセスに制限あり',unconfirmed:'公開ページの状態は未確認'}},
     indexScope:'作品名、投稿者、公開日、原動画へのリンクは週刊索引に基づきます。動画の内容と個別の利用条件は確認待ちです。',
-    all:'すべて',search:'作品・キャラクター・タグ・クレジットを検索',results:'件',empty:'該当する記録はありません',clear:'絞り込みを解除',
+    all:'すべて',search:'作品・キャラ・タグ・作者を検索',results:'件',empty:'該当する記録はありません',clear:'絞り込みを解除',
     videoTypes:'作品タイプ',allVideoTypes:'すべてのタイプ',
     rigFormats:'モデル形式',allRigFormats:'すべての形式',comicEpisode:(n:number)=>`第${n}話`,comicSequence:(n:number)=>`投稿順 ${n}`,comicAdaptation:'アニメ版を見る',
     stickerTags:{pair:'二人のやり取り',solo:'一人の表情',happy:'喜び',shy:'照れ',confused:'困惑',angry:'怒り',variants:'表情差分',chat:'日常会話',meme:'ネタ画像'},

@@ -180,7 +180,7 @@ try {
   assert.ok(await page.locator('.observation-panel a[href="https://www.bilibili.com/video/BV14phK66Ejw/"]').isVisible());
   await page.goto(`${origin}/${lang}/catalog/`,{waitUntil:'domcontentloaded'});
   await page.locator('#search').fill('ZipZipPipe');
-  const expectedCreatorMatches=chars.filter(c=>[c.author,...Object.values(c.name),...Object.values(c.description)]
+  const expectedCreatorMatches=chars.filter(c=>[c.author,...c.attribution.map(a=>a.name),...Object.values(c.name),...Object.values(c.description)]
     .some(text=>text.toLowerCase().includes('zipzippipe'))).map(c=>c.id).sort();
   const creatorMatches=await page.locator('[data-card]:visible .card-art').evaluateAll(links=>
     links.map(link=>new URL(link.href).pathname.split('/').at(-2)).sort());

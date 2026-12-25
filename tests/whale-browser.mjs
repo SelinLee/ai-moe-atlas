@@ -1,3 +1,4 @@
+import { ready } from './resource-browser-helpers.mjs';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { chromium } from 'playwright';
@@ -15,8 +16,16 @@ try {
   page.on('pageerror', error => errors.push(error.message));
 
   async function open(url) {
+    const previous = page.url();
     const response = await page.goto(url, { waitUntil: 'domcontentloaded' });
-    assert.equal(response?.status(), 200, url);
+    // A fragment-only navigation reuses the same HTML document.
+    if (response) assert.equal(response.status(), 200, url);
+    else assert.equal(previous.split('#')[0], url.split('#')[0]);
+    if (url.includes('/resources/')) {
+      await ready(page);
+      await page.locator('[data-current-record]').filter({ visible: true }).waitFor();
+      assert.equal(await page.locator('[data-current-record]').getAttribute('id'), new URL(url).hash.slice(1));
+    }
   }
 
   for (const [lang, htmlLang, search] of [
@@ -88,11 +97,12 @@ try {
     assert.ok(await back.isVisible());
     assert.ok(await back.locator('a[href$="#bv1drpn65erx"]').count());
     assert.ok(await back.locator('a[href$="/characters/zipzippipe-deepseek/"]').count());
-    const ids = new Set(await page.locator('[data-resource-category]').evaluateAll(nodes => nodes.map(node => node.id)));
     for (const w of index.works) {
-      assert.ok(ids.has(w.id), w.id);
+      await open(root + 'resources/#' + w.id);
+      assert.ok(await page.locator('#' + w.id).isVisible(), w.id);
       assert.equal(await page.locator(`#${w.id} [data-whale-backlink] a[href$="/families/deepseek/"]`).count(), 1);
     }
+    await open(root + 'resources/#bv1tujd63ejp');
     const audio = page.locator('#bv1tujd63ejp [data-whale-backlink]');
     assert.ok(await audio.locator('a[href$="#bv1fypn6sek9"]').count());
     assert.equal(await audio.locator('a[href*="/characters/"]').count(), 0);

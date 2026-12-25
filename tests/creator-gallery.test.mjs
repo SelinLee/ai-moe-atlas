@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
-import { creatorGallery, pinnedCreatorGallery } from '../src/lib/creator-gallery.mjs';
+import { creatorGallery, pinnedCreatorGallery, recheckedCreatorGallery } from '../src/lib/creator-gallery.mjs';
 
 const read = file => readFile(new URL('../content/' + file, import.meta.url));
 const json = async file => JSON.parse(await read(file));
@@ -84,5 +84,35 @@ test('pinned galleries preserve composite and legacy filenames in the correct fo
     assert.deepEqual(views.map(item => item.variant), ['fantasy', 'tech']);
     assert.deepEqual(views.map(item => decodeURIComponent(item.url).split('/').at(-1)), [fantasy, tech]);
     assert.equal(new Set(pages.map(item => item.url)).size, 13);
+  }
+});
+
+test('FLUX and Hermes bind each original and the design notes to a second observation', async () => {
+  const { galleries } = await json('research/2026-12-25/fuh-flux-hermes-gallery-file-recheck.json');
+  const characters = await json('characters.json');
+  assert.deepEqual(galleries.map(r => r.id), ['fuh-flux','fuh-hermes-olympian']);
+  for (const review of galleries) {
+    const name = review.id === 'fuh-flux' ? 'flux' : 'hermes';
+    const bytes = await read(review.priorEvidence.path.replace(/^content\//, ''));
+    assert.equal(createHash('sha256').update(bytes).digest('hex'), review.priorEvidence.sha256);
+    const archive = JSON.parse(bytes);
+    const character = characters.find(c => c.id === review.id);
+    const { pages, url } = recheckedCreatorGallery(name, archive, review);
+    assert.equal(url, character.originalPublication);
+    assert.equal(pages.length, 13);
+    assert.equal(new Set(pages.map(item => item.sha256)).size, 13);
+    const views = pages.filter(item => item.kind === 'views');
+    assert.deepEqual(views.map(item => item.variant), ['fantasy', 'tech']);
+    assert.ok(views.every(item => item.width >= 2000));
+    assert.ok(!character.assets.some(a => a.id.includes('turnaround')));
+    assert.equal(character.downloadable, name === 'hermes');
+    for (const change of [
+      r => r.files.pop(), r => r.files[1].sha256='0'.repeat(64),
+      r => r.files[1].width++, r => r.files[0].verified=false, r => r.commit='main',
+    ]) {
+      const modified = structuredClone(review);
+      change(modified);
+      assert.throws(() => recheckedCreatorGallery(name, archive, modified), /gallery/);
+    }
   }
 });

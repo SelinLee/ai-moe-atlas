@@ -19,28 +19,3 @@ const { body } = await readArchivedPrompt(archive, pathToFileURL(process.cwd() +
   <span role="status"></span>
   <pre lang="zh-Hans" tabindex="0">{body}</pre>
 </details>
-<style>
-  .prompt pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:20rem;overflow-y:auto;background:var(--mint);padding:12px;border-radius:8px;font:inherit;line-height:1.7}
-  .prompt button{margin:10px 6px 10px 0}
-</style>
-<script>
-  for (const button of document.querySelectorAll<HTMLButtonElement>('[data-copy-prompt]')) {
-    button.addEventListener('click', async () => {
-      const panel = button.closest('details')!;
-      const original = panel.querySelector('pre')!;
-      const status = panel.querySelector('[role="status"]')!;
-      try {
-        await navigator.clipboard.writeText(original.textContent ?? '');
-        status.textContent = button.dataset.copied!;
-      } catch {
-        original.focus();
-        const range = document.createRange();
-        range.selectNodeContents(original);
-        const selection = window.getSelection();
-        selection?.removeAllRanges();
-        selection?.addRange(range);
-        status.textContent = button.dataset.manual!;
-      }
-    });
-  }
-</script>

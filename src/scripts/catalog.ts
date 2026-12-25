@@ -1,5 +1,5 @@
 import { readFilters, filterURL } from '../lib/catalog-state.mjs';
-import { isWhaleTopic } from '../lib/search-text';
+import { isWhaleTopic, normalizeSearch } from '../lib/search-text';
 const search=document.querySelector<HTMLInputElement>('#search')!;
 const entity=document.querySelector<HTMLSelectElement>('#entity-filter')!;
 const style=document.querySelector<HTMLSelectElement>('#style-filter')!;
@@ -16,10 +16,12 @@ function syncLinks(){
   link.value=location.href;status.textContent='';link.hidden=true;
 }
 function filter(){
-  let count=0;const q=search.value.trim().normalize('NFKC').toLowerCase();
+  let count=0;
+  const q=normalizeSearch(search.value.trim());
+  const terms=q.split(/\s+/).filter(Boolean);
   document.getElementById('catalog-whale')!.hidden=!(entity.value==='deepseek'||(entity.value==='all'&&isWhaleTopic(q)));
   document.querySelectorAll<HTMLElement>('#catalog [data-card]').forEach(card=>{
-    const show=(!q||card.dataset.search!.normalize('NFKC').toLowerCase().includes(q))
+    const show=terms.every(term=>card.dataset.search!.includes(term))
       &&(kind==='all'||card.dataset.kind===kind)&&(entity.value==='all'||card.dataset.entity===entity.value)
       &&(style.value==='all'||card.dataset.style===style.value);
     card.hidden=!show;if(show)count++;

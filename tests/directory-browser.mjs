@@ -339,6 +339,8 @@ try {
     await page.setViewportSize({width:390, height:844});
     await page.locator('#directory-more').click();
     await results.nth(59).waitFor();
+    assert.deepEqual(await results.locator('.directory-entry').evaluateAll(nodes => nodes.map(a => a.href)),
+      index.slice(0, 60).map(row => new URL(row.sourceHref, root).href));
     await page.evaluate(()=>window.directoryDocument=document);
     for (const {key, count, href} of home) {
       assert.equal(index.filter(row => row.categories.includes(key)).length, count, key);
@@ -363,6 +365,7 @@ try {
         const more = page.locator('#directory-more');
         for (let shown = await results.count(); shown < comicRows.length; shown = await results.count()) {
           await more.click();
+          await results.nth(shown).waitFor();
           assert.ok(await results.count() > shown);
         }
         assert.equal(await results.count(), comicRows.length);
@@ -385,6 +388,7 @@ try {
     await tab('personas').click();
     await results.locator('a[href$="#persona-glm-zcode"]').waitFor();
     assert.equal(await results.locator('a[download]').count(), 0);
+    assert.equal(new URL(await page.locator('#directory-category-page').getAttribute('href'), page.url()).searchParams.get('q'), 'ＺＣｏｄｅ');
     const alternate = await page.locator('.language-switch a').first().getAttribute('href');
     assert.equal(new URL(alternate, page.url()).searchParams.get('q'), 'ＺＣｏｄｅ');
     await tab('songs').click();
@@ -454,6 +458,7 @@ try {
     await gate;
     await route.continue();
   });
+  await page.locator('[name="q"]').fill('a');
   await page.locator('[data-scope="personas"]').click();
   await page.locator('#directory-retry').click();
   await page.locator('[data-scope="songs"]').click();
@@ -462,7 +467,62 @@ try {
   assert.equal(count,2);
   assert.equal(await page.locator('.directory-list a[href*="category=personas"]').count(),0);
   await page.unroute(indexUrl);
+  await checkBrowsePages(browser, root, rows);
   console.log('All locales passed directory, download and legacy link checks.');
 } finally {
   await browser.close();
+}
+
+async function checkBrowsePages(browser, root, rows) {
+  const page = await browser.newPage({viewport:{width:390, height:844}});
+  const expected = rows.filter(row => row.ranking).sort((a,b) => a.ranking.place - b.ranking.place);
+  const links = page.locator('.directory-list .directory-entry');
+  const retry = page.locator('#directory-retry');
+  const more = page.locator('#directory-more');
+  const sources = () => links.evaluateAll(nodes => nodes.map(a => a.href));
+  const requests = [], errors = [];
+  page.on('request', r => { if (r.resourceType() === 'fetch') requests.push(r.url()); });
+  page.on('pageerror', e => errors.push(e.message));
+  try {
+    const batch = page.waitForResponse('**/collection/browse/ranked-0.json*');
+    await page.goto(root + '?category=animation&sort=likes');
+    assert.ok((await (await batch).body()).length < 64 * 1024);
+    await links.nth(29).waitFor();
+    assert.equal(requests.length, 1);
+    assert.deepEqual(await sources(), expected.slice(0, 30).map(row => row.sourceHref));
+    await page.route('**/collection/browse/ranked-1.json*', r => r.fulfill({status:503, body:''}), {times:1});
+    await more.click();
+    await retry.waitFor();
+    assert.deepEqual(await sources(), expected.slice(0, 30).map(row => row.sourceHref));
+    await retry.click();
+    await links.nth(59).waitFor();
+    assert.deepEqual(await sources(), expected.slice(0, 60).map(row => row.sourceHref));
+    await page.route('**/collection/browse/characters-0.json*', r => r.fulfill({json:{revision:'old'}}), {times:1});
+    await page.click('[data-scope="characters"]');
+    await retry.waitFor();
+    assert.equal(await links.count(), 0);
+    await retry.click();
+    await links.nth(29).waitFor();
+    assert.deepEqual(await sources(), rows.filter(row=>row.categories.includes('characters')).slice(0,30).map(row=>row.sourceHref));
+
+    // The user can change tabs before a previous page has arrived.
+    let release;
+    const gate = new Promise(resolve => {release = resolve;});
+    const delayed = '**/collection/browse/characters-1.json*';
+    await page.route(delayed, async route => { await gate; await route.continue(); }, {times:1});
+    const started = page.waitForRequest(delayed);
+    await more.click();
+    await started;
+    await page.click('[data-scope="songs"]');
+    await page.locator('.directory-list a[href*="/songs/#"]').first().waitFor();
+    const songs = await sources();
+    const done = page.waitForResponse(delayed);
+    release();
+    await (await done).finished();
+    await page.waitForLoadState('networkidle');
+    assert.deepEqual(await sources(), songs);
+    assert.ok(requests.every(url => url.includes('/collection/browse/')));
+    assert.deepEqual(errors, []);
+    console.log('Small category pages, retry, revision checks and rapid tab changes passed.');
+  } finally { await page.close(); }
 }

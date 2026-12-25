@@ -7,7 +7,8 @@ import { locales, t, type Locale } from '../../lib/i18n';
 import { characters, entities } from '../../lib/data';
 import { discoveryText } from '../../lib/discovery-text';
 import { canUse } from '../../lib/usage';
-import { baselines } from '../../lib/baselines';
+import { path } from '../../lib/paths';
+import { baselines, baselineText } from '../../lib/baselines';
 import { characterModels } from '../../lib/models';
 import ModelHighlight from '../../components/ModelHighlight.astro';
 
@@ -24,6 +25,7 @@ const orderedCharacters=[...characters].sort((a,b)=>rank(a)-rank(b));
   {characterModels[0] && <ModelHighlight model={characterModels[0]} {lang}/>}
   <section class="catalog" id="catalog" aria-label={s.atlas}>
     <h1 class="catalog-title">{d.catalog}</h1><div class="hero-facts catalog-facts"><span><strong>{characters.length}</strong>{d.indexed}</span><span><strong>{displayCount}</strong>{d.display}</span><span><strong>{characters.filter(c=>c.downloadable).length}</strong>{d.packs}</span></div>
+    <div class="family-index-link"><a class="text-link" href={path(`${lang}/models/`)}>{baselineText[lang].title} · {baselines.length} →</a></div>
     <div class="catalog-top"><div class="filter-tabs" role="group" aria-label={s.atlas}><button class="selected" data-kind-filter="all" aria-pressed="true">{s.all}<span>{characters.length}</span></button><button data-kind-filter="collected" aria-pressed="false">{s.originals}</button><button data-kind-filter="reference" aria-pressed="false">{s.references}</button></div><span class="result-count" aria-live="polite"><strong id="result-count">{characters.length}</strong> {s.results}</span></div>
     <div class="filter-bar"><label class="search-field"><Icon name="search" size={19}/><input id="search" type="search" placeholder={s.search} aria-label={s.search}/></label><select id="entity-filter" aria-label={s.allModels}><option value="all">{s.allModels}</option>{entities.map(e=><option value={e.id}>{e.name}</option>)}</select><select id="style-filter" aria-label={s.allStyles}><option value="all">{s.allStyles}</option><option value="anime">{s.anime}</option><option value="pixel">{s.pixel}</option><option value="mascot">{s.mascot}</option></select></div>
     <div class="filter-share"><button class="button secondary" id="copy-results" data-done={d.copied} data-failed={d.failed}>{d.share}</button><button class="button secondary" id="reset-filters">{s.clear}</button><span id="share-status" role="status" aria-live="polite"></span><input id="results-link" aria-label={d.link} type="url" readonly hidden/></div>
@@ -33,3 +35,5 @@ const orderedCharacters=[...characters].sort((a,b)=>rank(a)-rank(b));
   </section>
 </Layout>
 <script>import '../../scripts/catalog';</script>
+
+<style>.family-index-link{font-size:14px;margin-top:12px}</style>

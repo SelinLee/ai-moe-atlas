@@ -4,7 +4,7 @@ import DirectoryCard from '../../components/DirectoryCard.astro';
 import WhaleEntrance from '../../components/WhaleEntrance.astro';
 import Icon from '../../components/Icon.astro';
 import { locales, type Locale } from '../../lib/i18n';
-import { directoryIndex, directoryIndexURL } from '../../lib/directory';
+import { directoryIndex, directoryIndexURL, directoryPageSize as pageSize } from '../../lib/directory';
 import { categories, categoryURL, categoryIcons } from '../../lib/resources';
 import { resourceText } from '../../lib/resource-text';
 import { portalText } from '../../lib/portal-text';
@@ -17,7 +17,6 @@ const n = navigation[lang], rs = resourceText[lang];
 const reading=readingText(lang);
 const url = path(`${lang}/collection/`);
 const rows = directoryIndex(lang);
-const pageSize = 30;
 ---
 <Layout lang={lang} title={n.directory} description={n.intro} active="resources" route="collection/">
   <header class="directory-heading"><h1>{n.directory}</h1></header>

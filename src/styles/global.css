@@ -102,6 +102,13 @@ body > .footer p { margin-right: auto; }
   .pack-jumps ul { columns: 1; }
 }
 
+@media (max-width: 370px) {
+  body .site-header .site-header-inner { gap: 8px 4px; padding-inline: 10px; }
+  body .site-header .site-brand { font-size: 14px; gap: 5px; }
+  body .site-header .site-brand img { width: 24px; height: 24px; }
+  .site-header .site-preferences .language-switch a { padding-inline: 4px; }
+}
+
 .directory-heading {
   display: flex;
   align-items: center;

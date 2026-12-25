@@ -34,7 +34,7 @@ export function creatorGallery(name, post, archive) {
     const key = design.kind + '/' + design.variant;
     if (seen.has(key)) throw new Error('Duplicate gallery design: ' + key);
     seen.add(key);
-    return { ...design, page: item.page, url: file.url, width: item.width, height: item.height };
+    return { ...design, page: item.page, url: file.url, width: item.width, height: item.height, sha256: item.sourceSha256 };
   });
   return { url: post.url, pages, source: 'pixiv' };
 }
@@ -64,11 +64,33 @@ export function pinnedCreatorGallery(name, archive, artworkNames = new Map()) {
     const key = design.kind + '/' + design.variant;
     if (designs.has(key)) throw new Error('Duplicate gallery design: ' + key);
     designs.add(key);
-    return { ...design, url: file.url, width: file.width, height: file.height };
+    return { ...design, url: file.url, width: file.width, height: file.height, sha256: file.sourceSha256 };
   });
   const variants = ['fantasy', 'tech', null];
   const kinds = ['standard', 'small', 'large', 'views', 'chibi', 'avatar', 'notes'];
   items.sort((a, b) => variants.indexOf(a.variant) - variants.indexOf(b.variant) ||
     kinds.indexOf(a.kind) - kinds.indexOf(b.kind));
   return { url, pages: items.map((item, i) => ({ ...item, page: i + 1 })), source: 'github' };
+}
+
+// Some source records center on a single illustration and keep the design
+// notes separately. Bind the links to the reviewed notes and the exact files.
+export function recheckedCreatorGallery(name, archive, review) {
+  const notes = archive.designNotes ?? archive.pinnedDocument;
+  const files = archive.gallery ?? archive.files;
+  const observed = new Map(review.files.map(f => [f.path, f]));
+  if (review.publisher !== archive.publisher || review.publication !== notes.url ||
+      review.commit !== notes.commit || observed.size !== files.length + 1 || observed.size !== review.files.length) {
+    throw new Error('Invalid gallery recheck: ' + name);
+  }
+  for (const file of [notes, ...files]) {
+    const check = observed.get(file.path);
+    if (!check?.verified || check.url !== file.rawUrl || check.sha256 !== file.sourceSha256 ||
+        check.gitBlobSha !== file.gitBlobSha || check.bytes !== file.bytes ||
+        check.width !== file.width || check.height !== file.height ||
+        !Number.isFinite(Date.parse(check.observedAt))) {
+      throw new Error('Unmatched gallery file: ' + file.path);
+    }
+  }
+  return pinnedCreatorGallery(name, { url: notes.url, pinnedDocument: notes, files });
 }
