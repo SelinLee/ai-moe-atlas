@@ -18,7 +18,7 @@
 
 [分类浏览](https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=animation&sort=likes) 每次载入 30 张卡片。[作品详情列表](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation) 每页 24 条。分享单件作品时沿用 `resources/?category=…#作品ID`，排名变化后仍可定位。发布前运行 `npm run test:directory` 和 `npm run test:resources`，检查跨页顺序、别名、旧链接、语言切换、无脚本翻页和网络重试。
 
-全站检索会为已收录的家族名、角色名、署名、部分别名和完整 BV 号预先生成前 30 条结果。例如可搜[千问](https://selinlee.github.io/ai-moe-atlas/zh/collection/?q=千问)或 [ReiYuki](https://selinlee.github.io/ai-moe-atlas/zh/collection/?q=ReiYuki)。未预先生成的关键词、分类内搜索和继续加载使用完整索引。快捷数据不可用时自动回退。构建会对照完整检索复核每个查询的命中总数、首批顺序和署名。
+已收录的家族名、角色名、署名、部分别名、图集版本号和完整 BV 号可快速检索，每批显示 30 条。可试搜[千问](https://selinlee.github.io/ai-moe-atlas/zh/collection/?q=千问)，或查看[按点赞排序的 DeepSeek 动画](https://selinlee.github.io/ai-moe-atlas/zh/collection/?q=DeepSeek&category=animation&sort=likes)。分类筛选和继续加载优先复用现有分页。若一批结果分散在四页以上，构建时会单独生成一份文件，相同内容共用一份。其他关键词或分页请求失败时使用完整索引。构建会逐页核对记录总数、顺序、署名与原作链接。
 
 [素材下载页](https://selinlee.github.io/ai-moe-atlas/zh/assets/?kind=turnaround) 支持按家族、作者、图名、图件类型、原图长边和许可编号筛选。尺寸取自每件原图的清单。筛选不改变 ZIP 内容，按钮上的 MB 按完整 ZIP 的字节数换算。使用前请阅读角色页的来源和具体条件。2026-12-25 核对的 144 张原图中，47 张长边至少 2,048 像素，其中 11 张至少 4,096 像素。
 

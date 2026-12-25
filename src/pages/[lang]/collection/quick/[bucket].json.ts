@@ -8,8 +8,9 @@ export function getStaticPaths() {
   const terms = quickTerms(entities, characters);
   return locales.flatMap(lang => {
     const rows = directoryIndex(lang);
-    return quickResults(rows, terms, directoryRevision(rows)).map((data, bucket) => ({
-      params: {lang, bucket: String(bucket)}, props: {data},
+    const {buckets, pages} = quickResults(rows, terms, directoryRevision(rows));
+    return [...buckets.map((data, i) => [String(i), data] as const), ...pages].map(([bucket, data]) => ({
+      params: {lang, bucket}, props: {data},
     }));
   });
 }

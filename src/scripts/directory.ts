@@ -1,7 +1,8 @@
 import type { SearchResult } from '../lib/directory';
 import { renderCard, type CardData } from './resource-card';
 import { isWhaleTopic } from '../lib/search-text';
-import { isVideoId, normalizeSearch, queryBucket, searchDirectory } from '../lib/directory-search.mjs';
+import { isVideoId, normalizeSearch, searchDirectory } from '../lib/directory-search.mjs';
+import { quickLookup, type QuickPage } from './directory-quick';
 
 const form = document.querySelector<HTMLFormElement>('.directory-form')!;
 const box = form.elements.namedItem('q') as HTMLInputElement;
@@ -31,7 +32,7 @@ const pageSize = Number(area.dataset.pageSize);
 const indexURL = new URL(area.dataset.index!, location.href);
 const names = new Set<string>(JSON.parse(document.getElementById('directory-names')!.textContent!));
 let index: Promise<SearchResult[]> | undefined;
-let firstQuery = '';
+let shortcut: {query: string; next: NonNullable<QuickPage['next']>} | undefined;
 let category = '', revision = 0, ranked = false;
 let matches: SearchResult[] | undefined;
 // Astro can emit a module script alongside the first server-rendered card.
@@ -57,27 +58,28 @@ function loadIndex() {
   });
 }
 
-async function quickSearch(query: string) {
-  const url = new URL('quick/' + queryBucket(query) + '.json', indexURL);
-  url.search = indexURL.search;
-  const data = await requestJSON(url);
-  const result = data?.results?.[query];
-  if (data?.revision !== indexURL.searchParams.get('v') || !Number.isSafeInteger(result?.total) ||
-      result.total < 0 || !Array.isArray(result.items) || result.items.length !== Math.min(result.total, pageSize) ||
-      !result.items.every((row: CardData) => typeof row?.title === 'string' && typeof row.sourceHref === 'string'
-        && typeof row.href === 'string' && scopes.has(row.categories?.[0]))) {
-    return;
-  }
-  return result as {total: number; items: CardData[]};
+const quickSearch = quickLookup({
+  pageSize, revision: indexURL.searchParams.get('v')!,
+  validCategory: category => scopes.has(category), browse,
+  fetchBucket(key) {
+    const url = new URL('quick/' + key + '.json', indexURL);
+    url.search = indexURL.search;
+    // The source rows can stay identical across a search format change.
+    url.searchParams.set('format', '2');
+    return requestJSON(url);
+  },
+});
+
+function currentScope() {
+  return ranked ? 'ranked' : category || 'all';
 }
 
-async function browse(offset: number) {
-  const scope = ranked ? 'ranked' : category || 'all';
+async function browse(offset: number, scope = currentScope(), expected?: number) {
   const url = new URL('browse/' + scope + '-' + Math.floor(offset / pageSize) + '.json', indexURL);
   url.search = indexURL.search;
   const data = await requestJSON(url);
   if (data?.revision !== indexURL.searchParams.get('v') || data.scope !== scope || data.offset !== offset ||
-      !Number.isSafeInteger(data.total) || data.total < offset || (offset && data.total !== total) ||
+      !Number.isSafeInteger(data.total) || data.total < offset || (expected !== undefined && data.total !== expected) ||
       !Array.isArray(data.items) || data.items.length !== Math.min(data.total - offset, pageSize)) {
     throw new Error('Incompatible directory page');
   }
@@ -139,7 +141,7 @@ async function refresh(keepFirstPage = false) {
   for (const link of document.querySelectorAll<HTMLAnchorElement>('.language-switch a')) link.search = location.search;
   retry.hidden = true;
   matches = undefined;
-  firstQuery = '';
+  shortcut = undefined;
   more.disabled = false;
   if (keepFirstPage && !query && !category) {
     more.hidden = shown >= Number(area.dataset.total);
@@ -157,13 +159,12 @@ async function refresh(keepFirstPage = false) {
       appendResults(batch.items);
       return;
     }
-    // Only unfiltered first pages are precomputed. If a shortcut is
-    // unavailable or stale, retry against the canonical index transparently.
-    if (!category && !index && (names.has(query) || isVideoId(query))) {
-      const batch = await quickSearch(query).catch(() => undefined);
+    // A missing or stale shortcut always falls back to the canonical index.
+    if (!index && (names.has(query) || isVideoId(query))) {
+      const batch = await quickSearch(query, currentScope()).catch(() => undefined);
       if (request !== revision) return;
       if (batch) {
-        firstQuery = query;
+        if (batch.next) shortcut = {query, next: batch.next};
         total = batch.total;
         appendResults(batch.items);
         return;
@@ -214,14 +215,21 @@ async function showMore() {
   more.disabled = true;
   retry.hidden = true;
   try {
-    if (!matches && firstQuery) {
+    if (!matches && shortcut) {
+      const {query, next} = shortcut;
+      const page = await next(shown).catch(() => undefined);
+      if (request !== revision) return;
+      if (page) {
+        appendResults(page);
+        return;
+      }
       const rows = await loadIndex();
       if (request !== revision) return;
-      const all = searchDirectory(rows, firstQuery);
+      const all = searchDirectory(rows, query, category, ranked);
       if (all.length !== total) throw new Error('Directory changed');
       matches = all;
     }
-    const items = matches ? matches.slice(shown, shown + pageSize) : (await browse(shown)).items;
+    const items = matches ? matches.slice(shown, shown + pageSize) : (await browse(shown, currentScope(), total)).items;
     if (request === revision) appendResults(items);
   } catch {
     if (request === revision) {

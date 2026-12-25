@@ -18,7 +18,7 @@
 
 [カテゴリー別の閲覧](https://selinlee.github.io/ai-moe-atlas/ja/collection/?category=animation&sort=likes) では一度に30件を読み込みます。[詳細一覧](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation) は1ページ24件です。個別の作品を共有する際は、順位が変わっても参照できるように `resources/?category=…#作品ID` を使います。公開前に `npm run test:directory` と `npm run test:resources` でページ間の順序、別名、旧リンク、言語切り替え、スクリプト無効時の移動、通信失敗後の再試行を確認します。
 
-全体検索では登録済みの AI 名、キャラクター名、作者名、一部の別名、完全な BV 番号について最初の30件を事前に生成します。[千問](https://selinlee.github.io/ai-moe-atlas/ja/collection/?q=千問) や [ReiYuki](https://selinlee.github.io/ai-moe-atlas/ja/collection/?q=ReiYuki) を検索できます。それ以外の検索語、カテゴリー内の検索、続きの読み込みには全件の索引を使います。事前生成したデータが取得できない場合も全件の索引に切り替わります。ビルド時には検索結果の件数、最初のページの順序、クレジットを全件検索と照合します。
+登録済みの AI 名、キャラクター名、作者名、一部の別名、画集の版番号、完全な BV 番号は、検索結果を30件ずつ読み込めます。[千問](https://selinlee.github.io/ai-moe-atlas/ja/collection/?q=千問) や [DeepSeek の動画をいいね順で表示](https://selinlee.github.io/ai-moe-atlas/ja/collection/?q=DeepSeek&category=animation&sort=likes) から試せます。カテゴリーでの絞り込みや続きの表示では既存のページを再利用します。4ページを超える場合は専用ファイルを生成し、同じ内容を共有します。ほかの検索語やデータ取得に失敗した場合は全件索引を使います。ビルド時に各ページの件数、順序、クレジット、原作リンクを照合します。
 
 [素材ダウンロード](https://selinlee.github.io/ai-moe-atlas/ja/assets/?kind=turnaround) では AI、作者、画像名、種類、原画の長辺、利用条件で絞り込めます。寸法は原画ごとの記録から取得します。絞り込み後も ZIP の内容は変わりません。ボタンには ZIP 全体の容量を10進数の MB で表示します。出典と利用条件はキャラクターページでご確認ください。2026年12月25日に確認した原画144点のうち47点は長辺が2,048ピクセル以上で、そのうち11点は4,096ピクセル以上です。
 
