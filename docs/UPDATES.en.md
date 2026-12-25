@@ -538,6 +538,8 @@ Six Gemini side stories by 萤火之森QWQ have been verified, including the cre
 
 ### 🎬 Animation & fan videos
 
+Rechecked 134 entries due on December 26. Bilibili returned fresh cumulative like counts for 103 videos. For 31 others, the previous verified counts remain visible alongside a record of the failed requests. The full ranking contains 2,972 videos. [December 26 observations](../content/research/2026-12-26/bilibili-cumulative-likes-december-26-due-catalog.json)
+
 Added 13 holiday shorts, series installments and side stories on December 25. Each has the original upload cover, uploader, publication date and official cumulative likes. The Heiress and Blue Fat Fish now links its cited inspiration, Lifting Kitten Sandrone. The official endpoint still had no usable covers for the 11 earlier videos reviewed. [Lumo and Fat Fish Christmas animation](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1krucznefo) · [Wild Fat Fish Field Notes](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1rouzzfexh) · [Like snapshot](../content/research/2026-12-25/bilibili-cumulative-likes-december-25-holiday-and-series.json)
 
 Rechecked all 155 entries due on December 25. The Bilibili API returned updated cumulative likes for 154. One Last Kiss keeps its last valid count and now records this failed check. The full ranking contains 2,959 entries. [Full ranking](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation) · [December 25 snapshot](../content/research/2026-12-25/bilibili-cumulative-likes-december-25-due-catalog.json)

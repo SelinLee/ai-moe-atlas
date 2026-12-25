@@ -538,6 +538,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 
 ### 🎬 动画与视频二创
 
+12 月 26 日复查 134 条到期作品，103 条取得新的 B 站官方累计点赞。31 条保留上次有效值，并记录本次接口失败。完整榜单共 2,972 条。[查看逐件观测](../content/research/2026-12-26/bilibili-cumulative-likes-december-26-due-catalog.json)
+
 12 月 25 日收录 13 支节日、连载与番外二创，核对每支投稿的原封面、作者、发布日期和官方累计点赞。补上《出逃大小姐与蓝色大肥鱼》的灵感原作《举起小猫桑多涅》。复查 11 支已有视频的原封面，公开接口仍未给出可用图件。 [圣诞手书《大鳕预报》](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1krucznefo) · [野生大肥鱼观察日志](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1rouzzfexh) · [点赞快照](../content/research/2026-12-25/bilibili-cumulative-likes-december-25-holiday-and-series.json)
 
 12 月 25 日复查 155 条到期作品，154 条取得新的 B 站官方累计点赞。《One Last Kiss》保留上次有效值及本次接口失败记录。完整榜单共 2,959 条。 [完整榜单](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation) · [12 月 25 日快照](../content/research/2026-12-25/bilibili-cumulative-likes-december-25-due-catalog.json)
