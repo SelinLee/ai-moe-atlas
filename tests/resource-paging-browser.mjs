@@ -53,14 +53,49 @@ export async function checkPaging(browser, origin) {
     assert.equal(await page.locator('[data-resource-type-filter=mv]').getAttribute('aria-pressed'), 'true');
     assert.ok(!requests.some(url => url.includes('/search.json')));
 
-    // A mismatched index must be reported and evicted, not interpreted as zero matches.
+    // A stale shortcut and a failed fallback must not be interpreted as zero
+    // matches. Retry the small query file without throwing away the filters.
+    await page.route('**/resources/find/*.json*', route => route.fulfill({json:{revision:'stale', results:{}}}), {times:1});
     await page.route('**/resources/search.json*', route => route.fulfill({json:{revision:'obsolete',keywords:[]}}), { times:1 });
-    await page.locator('#resource-search').fill('BV1C7h16jEHJ');
+    await page.locator('#resource-search').fill('ＢＶ１Ｃ７ｈ１６ｊＥＨＪ');
     await page.locator('#resource-error').waitFor();
     assert.ok(await page.locator('#resource-empty').isHidden());
+    requests.length = 0;
     await page.locator('#resource-retry').click();
     await ready(page);
     assert.deepEqual(await ids(), ['bv1c7h16jehj']);
+    assert.equal(requests.filter(u => u.includes('/resources/find/')).length,1);
+    assert.ok(!requests.some(u => u.includes('/search.json')));
+
+    // A single failed shortcut must recover using the complete text index.
+    requests.length = 0;
+    await page.route('**/resources/find/*.json*', route => route.fulfill({status:503,body:''}), {times:1});
+    await page.goto(root + '?category=animation&q=BV1YFn46SEEr');
+    await ready(page);
+    assert.deepEqual(await ids(), ['bv1yfn46seer']);
+    assert.equal(requests.filter(u => u.includes('/search.json')).length,1);
+
+    // Publisher names and IDs share the same query files across languages.
+    for (const [lang, query, category] of [
+      ['en','zipzippipe-pixiv-ai-girls-gallery','sources'],
+      ['ja','星落落_oi','animation'], ['zh','千问','animation'],
+    ]) {
+      requests.length = 0;
+      const pending = page.waitForResponse('**/resources/find/*.json*');
+      await page.goto(origin + '/' + lang + '/resources/?category=' + category + '&q=' + encodeURIComponent(query));
+      await ready(page);
+      assert.ok((await (await pending).body()).length < 64 * 1024);
+      assert.ok((await ids()).length > 0);
+      if (category === 'sources') assert.deepEqual(await ids(), [query]);
+      else {
+        const previous = await ids();
+        await next.click();
+        await ready(page);
+        assert.ok((await ids()).every(id => !previous.includes(id)));
+      }
+      assert.equal(requests.filter(u => u.includes('/resources/find/')).length,1);
+      assert.ok(!requests.some(u => u.includes('/search.json')));
+    }
 
     await page.goto(root + '?category=animation#' + second[1]);
     await ready(page);

@@ -20,6 +20,8 @@
 
 已收录的家族名、角色名、署名、部分别名、图集版本号和完整 BV 号可快速检索，每批显示 30 条。可试搜[千问](https://selinlee.github.io/ai-moe-atlas/zh/collection/?q=千问)，或查看[按点赞排序的 DeepSeek 动画](https://selinlee.github.io/ai-moe-atlas/zh/collection/?q=DeepSeek&category=animation&sort=likes)。分类筛选和继续加载优先复用现有分页。若一批结果分散在四页以上，构建时会单独生成一份文件，相同内容共用一份。其他关键词或分页请求失败时使用完整索引。构建会逐页核对记录总数、顺序、署名与原作链接。
 
+作品详情页支持按条目 ID、完整 BV 号、投稿人和常用名称快速检索。可试搜 [BV1C7h16jEHJ](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation&q=BV1C7h16jEHJ)。三个语言版本共用检索数据，分类、作品类型、排序和跨分类收录规则照常生效。未收录的搜索词或无法读取的查询文件会自动改用全文索引。构建时逐个检查查询命中的条目及顺序。
+
 [素材下载页](https://selinlee.github.io/ai-moe-atlas/zh/assets/?kind=turnaround) 支持按家族、作者、图名、图件类型、原图长边和许可编号筛选。尺寸取自每件原图的清单。筛选不改变 ZIP 内容，按钮上的 MB 按完整 ZIP 的字节数换算。使用前请阅读角色页的来源和具体条件。2026-12-25 核对的 144 张原图中，47 张长边至少 2,048 像素，其中 11 张至少 4,096 像素。
 
 每次运行 `npm run build` 后，构建脚本自动对照完整索引，检查三语分类分页的版本、条目顺序、署名、封面与出处。

@@ -7,6 +7,9 @@ import { pagesPackRevision } from './pack-downloads';
 import { locales } from './i18n';
 import { resourceText } from './resource-text';
 import { searchText } from './search-text';
+import { quickTerms } from './quick-results.mjs';
+import { resourceNames } from './resource-search.mjs';
+import { characters, entities } from './data';
 import {
   animations, byPublicationDate, byPublicationTime, comicEntries, resources, rigEntries,
   rigFormats, sourceAnchorAliases, stickerEntries, type Resource,
@@ -15,6 +18,7 @@ import {
 // Each page is a standalone, readable HTML document. The interactive view reuses
 // the same articles, without shipping their markup or the full-text index up front.
 export const pageSize = 24;
+export const lookupNames = resourceNames(quickTerms(entities, characters), resources);
 export const pageCount = Math.ceil(resources.length / pageSize);
 export const pageRoute = (page: number) => page === 1 ? 'resources/' : `resources/pages/${page}/`;
 

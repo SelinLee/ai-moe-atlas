@@ -1,10 +1,13 @@
 import type { ResourceRow } from '../lib/resource-pages';
+import { isVideoId, normalizeSearch, queryBucket } from '../lib/directory-search.mjs';
 
-export function resourceLoader(list: HTMLElement, index: HTMLElement, rows: ResourceRow[], pageSize: number) {
+export function resourceLoader(list: HTMLElement, index: HTMLElement, rows: ResourceRow[], pageSize: number, names: string[]) {
   const revision = list.dataset.revision!;
   const first = [...list.children].map(card => card.cloneNode(true) as HTMLElement);
   const cache = new Map<number, Promise<HTMLElement[]>>();
   let keywords: Promise<string[]> | undefined;
+  const known = new Set([...names, ...rows.map(row => normalizeSearch(row.id))]);
+  let recent: {key: string; matches: Set<number>} | undefined;
 
   async function get(path: string) {
     const url = new URL(path, location.href);
@@ -14,7 +17,25 @@ export function resourceLoader(list: HTMLElement, index: HTMLElement, rows: Reso
     return response;
   }
 
-  function searchIndex() {
+  async function quickSearch(key: string) {
+    const url = new URL('find/' + queryBucket(key) + '.json', new URL(index.dataset.search!, location.href));
+    const data = await (await get(url.href)).json();
+    const hits = data?.results?.[key];
+    if (data?.revision !== revision || data.count !== rows.length || !Array.isArray(hits) ||
+        !hits.every((n, i) => Number.isSafeInteger(n) && n >= 0 && n < rows.length && (!i || n > hits[i-1]))) return;
+    return new Set<number>(hits);
+  }
+
+  async function searchIndex(terms: string[]) {
+    const key = terms.join(' ');
+    if (!keywords && (known.has(key) || isVideoId(key))) {
+      if (recent?.key === key) return recent.matches;
+      const matches = await quickSearch(key).catch(() => undefined);
+      if (matches) {
+        recent = {key, matches};
+        return matches;
+      }
+    }
     return keywords ??= get(index.dataset.search!).then(async response => {
       const data = await response.json();
       if (data.revision !== revision || data.keywords?.length !== rows.length ||

@@ -1,5 +1,5 @@
 import type { ResourceRow } from '../lib/resource-pages';
-import { matchResources, pageOf } from '../lib/resource-paging.mjs';
+import { matchResources, pageOf, unpackRows } from '../lib/resource-paging.mjs';
 import { resourceLoader } from './resource-loader';
 import { normalizeSearch, searchText } from '../lib/search-text';
 const categorySelect = document.querySelector<HTMLSelectElement>('#resource-category')!;
@@ -20,9 +20,10 @@ const pendingCount = document.querySelector<HTMLElement>('#pending-animation-cou
 const pendingRows = [...document.querySelectorAll<HTMLElement>('[data-pending-search]')];
 const pendingSearch = pendingRows.map(row => searchText(row.dataset.pendingSearch ?? ''));
 const source = document.getElementById('resource-rows')!;
-const rows: ResourceRow[] = JSON.parse(source.textContent!);
+const table = JSON.parse(source.textContent!);
+const rows: ResourceRow[] = unpackRows(table);
 const pageSize = Number(source.dataset.size);
-const loader = resourceLoader(list, source, rows, pageSize);
+const loader = resourceLoader(list, source, rows, pageSize, table.names);
 const pagers = [...document.querySelectorAll<HTMLElement>('.resource-pager')];
 const summary = document.getElementById('resource-summary')!;
 const total = document.getElementById('resource-total')!;
@@ -137,7 +138,7 @@ async function render(move = false, debounce = false): Promise<void> {
       await new Promise(resolve => setTimeout(resolve, 150));
       if (!current()) return;
     }
-    const keywords = terms.length ? await loader.searchIndex() : [];
+    const keywords = terms.length ? await loader.searchIndex(terms) : [];
     if (!current()) return;
     const matches = matchResources(rows, {category, type, sort: sort.value, terms}, keywords);
     // Old bookmarks can point at a record that has since moved to a

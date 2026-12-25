@@ -1,3 +1,25 @@
+// The page needs only this small directory to route bookmarks and filters.
+// Store field names once. Missing optional data stays absent after decoding.
+export function packRows(rows) {
+  const fields = [...new Set(rows.flatMap(row => Object.keys(row)))];
+  const values = rows.map(row => {
+    const record = fields.map(field => row[field]);
+    while (record.length && record.at(-1) === undefined) record.pop();
+    return record;
+  });
+  return {fields, values};
+}
+
+export function unpackRows({fields, values}) {
+  return values.map(record => {
+    const row = {};
+    for (const [i, value] of record.entries()) {
+      if (value != null) row[fields[i]] = value;
+    }
+    return row;
+  });
+}
+
 /** Keep the original row positions. They identify both the search text and the static page. */
 export function matchResources(rows, {category, type, sort, terms}, keywords) {
   const matches = [];
@@ -7,7 +29,7 @@ export function matchResources(rows, {category, type, sort, terms}, keywords) {
       !(category === 'comics' && row.comic !== undefined) &&
       !(category === 'rigs' && row.rig)) continue;
     if (type !== 'all' && (category === 'rigs' ? row.rig : row.subtype) !== type) continue;
-    if (terms.every(term => keywords[i].includes(term))) matches.push(i);
+    if (keywords instanceof Set ? keywords.has(i) : terms.every(term => keywords[i].includes(term))) matches.push(i);
   }
   const order = category === 'comics' ? 'comic' : category === 'interactive' ? 'star'
     : category === 'animation' && sort === 'recent' ? 'recent' : undefined;

@@ -1,6 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { matchResources, pageOf } from '../src/lib/resource-paging.mjs';
+import { matchResources, pageOf, packRows, unpackRows } from '../src/lib/resource-paging.mjs';
+import { resourceNames, resourceBuckets } from '../src/lib/resource-search.mjs';
+import { queryBucket } from '../src/lib/directory-search.mjs';
 
 const rows = [
   {category:'animation', subtype:'story', recent:2},
@@ -14,6 +16,31 @@ const rows = [
   {category:'sources', rig:'live2d', position:3},
 ];
 const keywords = ['cat', 'whale girl cat', 'whale', 'pet', 'cat', 'pet', 'comic', 'sticker', 'whale'];
+
+test('compact resource rows preserve zero ranks, aliases, missing fields and filter order', () => {
+  const input = rows.map((row,i) => ({...row, id:'item-'+i, aliases:i===0?['earlier']:undefined}));
+  const compact = JSON.parse(JSON.stringify(packRows(input)));
+  const original = JSON.parse(JSON.stringify(input));
+  assert.deepEqual(unpackRows(compact),original);
+  assert.equal(compact.values.length, original.length);
+  assert.ok(compact.values.some(row=>row.length < compact.fields.length));
+  const filters = {category:'animation',type:'all',sort:'recent',terms:['cat']};
+  assert.deepEqual(matchResources(unpackRows(compact), filters, new Set([0,1,4])),
+    matchResources(original, filters, keywords));
+});
+
+test('resource queries find all mentions of a BV ID or publisher, including related credits', () => {
+  const names = resourceNames(['ＣＡＴ','cat','__proto__'], [{publisher:'Ａlice  Chen'}]);
+  const terms = ['cat a bv12345678ab bv12345678ab','chen alice cat b bv12345678ab','c alice'];
+  const groups = resourceBuckets([{id:'a'},{id:'b'},{id:'c'}], terms, names, 'r');
+  const hits = key => groups[queryBucket(key)].results[key];
+  assert.deepEqual(names,['cat','__proto__','alice chen']);
+  assert.deepEqual(hits('cat'),[0,1]);
+  assert.deepEqual(hits('bv12345678ab'),[0,1]);
+  assert.deepEqual(hits('alice chen'),[1]);
+  assert.deepEqual(hits('__proto__'),[]);
+  assert.deepEqual(hits('c'),[0,1,2]);
+});
 function filter(category, options = {}) {
   return matchResources(rows, { category, type:'all', sort:'likes', terms:[], ...options }, keywords);
 }

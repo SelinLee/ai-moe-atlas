@@ -9,7 +9,8 @@ import {analysisRoute,readingText} from '../../lib/reading-routes';
 import {path} from '../../lib/paths';
 import {repo} from '../../lib/repo.mjs';
 import {resources,animations,directoryCategories,beijingTime,rigFormats} from '../../lib/resources';
-import {pageSize,resourceEvidence} from '../../lib/resource-pages';
+import {lookupNames,pageSize,resourceEvidence} from '../../lib/resource-pages';
+import {packRows} from '../../lib/resource-paging.mjs';
 import registry from '../../../content/resources.json';
 export function getStaticPaths(){return locales.map(lang=>({params:{lang}}));}
 const lang=Astro.params.lang as Locale,s=resourceText[lang],n=navigation[lang];
@@ -115,7 +116,7 @@ const pendingMusicSources=resources.filter(record=>record.category==='sources')
   <ResourcePager {lang} page={1}/>
   <script type="application/json" id="resource-rows" is:inline
     data-size={pageSize} data-search={path('resources/search.json')} data-pages={path(`${lang}/resources/pages/`)}
-    set:html={JSON.stringify(rows).replaceAll('<', '\\u003c')}/>
+    set:html={JSON.stringify({...packRows(rows), names:lookupNames}).replaceAll('<', '\\u003c')}/>
   <p class="empty-state" id="resource-empty" hidden>{s.empty}</p>
 </Layout>
 <style>
