@@ -238,6 +238,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 
 ### 🎵 歌曲
 
+12 月 25 日复查，《Glass and Slow》的 11 月 28 日投稿与《后会友期》的 MiMo 翻唱仍未返回封面。歌曲页按版本标注待补时间，并可查看对应目录条目。《后会友期》补上单曲的录音版权声明及发行页链接。AnimaVN 鲸鱼娘的 10 张表情和头像新增独立表情目录入口，角色页可直接打开固定版授权说明。 [Glass and Slow](https://selinlee.github.io/ai-moe-atlas/zh/songs/#glass-and-slow) · [后会友期](https://selinlee.github.io/ai-moe-atlas/zh/songs/#hou-hui-you-qi) · [AnimaVN 鲸鱼娘表情](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#animavn-deepseek-maid-sticker-set) · [复核记录](../content/research/2026-12-25/glass-and-slow-hou-hui-you-qi-and-animavn-recheck.json)
+
 千问 APP 的《I Can’t Wait》短片接上 d0tc0mmie 创作、GUMI SV 演唱的本家 MV，补齐米粥的画作与 MV 署名以及作者原封面。 [歌曲页](https://selinlee.github.io/ai-moe-atlas/zh/songs/#i-cant-wait-gumi) · [原曲 MV](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#bili-i-cant-wait-gumi-original)
 
 补齐《人是猫》专题的两处出处。B 站官方接口确认张卡斯原曲于 6 月 19 日发布，也恢复返回蒙德砍壬 8 月 5 日的 62 秒 DeepSeek 投稿。该投稿获 65,099 个累计点赞，原封面和时间线入口已补齐。猫柚无无在 GLM 版简介中列这条早期投稿为参考，所用录音仍待核实。 [《人是猫》](https://selinlee.github.io/ai-moe-atlas/zh/features/humans-are-cats/#branches) · [BV1KmMy6tEJd](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1kmmy6tejd) · [65,099](../content/research/2026-12-22/bilibili-cumulative-likes-december-22-mengde-early-humans-are-cats.json)

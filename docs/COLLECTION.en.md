@@ -4,7 +4,7 @@ Add batch notes, corrections, source checks and open items to the [collection an
 
 ## Long-term project goals
 
-Prioritize covers, original publications and work-specific permissions for existing entries. Start with GitHub category picks, popular works and series links. If a post is restricted, check other releases by the same creator, keep the earlier record and credit any archive image separately. Record which gaps were closed and which AI families gained a usable representative in each batch.
+Start each batch with covers, original publications and work-specific permissions for existing entries. Check the likes due for review, then add new material. Start with GitHub category picks, popular works and series links. If a post is restricted, check other releases by the same creator, keep the earlier record and credit any archive image separately. Record which gaps were closed and which AI families gained a usable representative in each batch.
 
 1. **Complete existing entries.** Seek creator-published high-resolution originals, front/side/back sheets and covers. Verify the original artist, credits and permissions for each work. Aim for one displayable representative per AI family. The [family index](https://selinlee.github.io/ai-moe-atlas/en/models/) tracks pending candidates separately.
 2. **Expand the collection.** Seek stickers, character personality prompts, rigged models, original designs, comics, songs and international works. Discover new personifications and notable fan works. Distinguish static bases from rigged models and generated adaptations from creator originals.

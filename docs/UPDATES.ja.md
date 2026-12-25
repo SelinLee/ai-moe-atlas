@@ -238,6 +238,8 @@ AnimaVN の DeepSeek、Claude、Gemini、GPT、千問のキャラクターカー
 
 ### 🎵 楽曲
 
+12月25日の再確認では「Glass and Slow」の11月28日投稿と、MiMo うさぎ娘の「後會友期」カバーのサムネイルは取得できませんでした。楽曲ページに投稿別の確認日と収録項目へのリンクを追加し、「後會友期」にはシングルの原盤権表示へのリンクを掲載しました。AnimaVN のクジラ娘の表情差分10点とアイコンをスタンプ分類に追加し、キャラクターページから固定版の許諾文を参照できます。 [Glass and Slow](https://selinlee.github.io/ai-moe-atlas/ja/songs/#glass-and-slow) · [後會友期](https://selinlee.github.io/ai-moe-atlas/ja/songs/#hou-hui-you-qi) · [AnimaVN のクジラ娘の表情集](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#animavn-deepseek-maid-sticker-set) · [確認記録](../content/research/2026-12-25/glass-and-slow-hou-hui-you-qi-and-animavn-recheck.json)
+
 千問アプリの短編「I Can’t Wait」から、d0tc0mmie 作曲、GUMI SV 歌唱の本家 MV にリンク。米粥のイラストと MV のクレジット、作者の原カバーを記録しました。 [楽曲ページ](https://selinlee.github.io/ai-moe-atlas/ja/songs/#i-cant-wait-gumi) · [本家 MV](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#bili-i-cant-wait-gumi-original)
 
 「人は猫」特集に、張卡斯の原曲の公開日（6月19日）と、蒙德砍壬の62秒の初期 DeepSeek 投稿（8月5日）を掲載。元のカバー画像と累計65,099件のいいね数を確認し、年表とランキングに追加しました。猫柚无无は GLM 版でこの投稿を参照元に挙げており、使われた収録音源は確認中です。 [《人是猫》](https://selinlee.github.io/ai-moe-atlas/ja/features/humans-are-cats/#branches) · [BV1KmMy6tEJd](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1kmmy6tejd) · [65,099](../content/research/2026-12-22/bilibili-cumulative-likes-december-22-mengde-early-humans-are-cats.json)

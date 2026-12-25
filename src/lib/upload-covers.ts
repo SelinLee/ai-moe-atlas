@@ -33,6 +33,8 @@ export const uploadCoverByPublication = new Map(
     .map(cover => [cover.publication, 'linkUrl' in cover ? cover.linkUrl : cover.imageUrl] as const),
 );
 
+export const pendingUploadCovers = new Map(evidence.pending.map(row => [row.bvid, row]));
+
 export const projectCoverSources = new Map<string, string>([
   ...evidence.projectExternalPreviews
     .filter(cover => cover.sourceUrl !== cover.publication)

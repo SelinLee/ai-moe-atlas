@@ -2156,6 +2156,8 @@ for(const song of songs){
  if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(song.id)||songIds.has(song.id)||
    !['zh','en','ja'].every(lang=>song.title?.[lang]?.trim())||!song.original?.credit?.trim()||!publicLink(song.original.url))throw new Error(`Invalid song source: ${song.id}`);
  songIds.add(song.id);
+ if(song.original.rights && (!song.original.rights.notice?.trim()||!publicLink(song.original.rights.source)))
+   throw new Error(`Invalid recording rights source: ${song.id}`);
  if(!song.versions.length||new Set(song.versions.map(version=>version.id)).size!==song.versions.length||
    song.versions.some(version=>!matchesSongVersion(version,song)))throw new Error(`Invalid song versions: ${song.id}`);
  if(song.image&&(!songImages.has(song.image.path)||!['characterReference','productionArt'].includes(song.image.kind)||

@@ -1,0 +1,106 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only for the music and video publications",
+  "coverRechecks": [
+    {
+      "previous": {
+        "bvid": "BV1tV1MzvEuq",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tV1MzvEuq",
+        "observedAt": "2026-12-14T10:50:17.509Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      },
+      "current": {
+        "bvid": "BV1tV1MzvEuq",
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tV1MzvEuq",
+        "observedAt": "2026-12-25T05:07:28.310Z",
+        "httpStatus": 200,
+        "responseSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "method": "isolated-headless-google-chrome",
+        "code": 62002,
+        "message": "稿件不可见"
+      }
+    },
+    {
+      "previous": {
+        "bvid": "BV1m64q69EnP",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1m64q69EnP",
+        "observedAt": "2026-12-20T05:48:35.513Z",
+        "httpStatus": 200,
+        "code": 62012,
+        "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+        "reason": "source-unavailable"
+      },
+      "current": {
+        "bvid": "BV1m64q69EnP",
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1m64q69EnP",
+        "observedAt": "2026-12-25T05:07:28.704Z",
+        "httpStatus": 200,
+        "responseSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+        "method": "isolated-headless-google-chrome",
+        "code": 62012,
+        "message": "62012"
+      }
+    }
+  ],
+  "publicUpload": {
+    "bvid": "BV1jw1dzEEBt",
+    "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jw1dzEEBt",
+    "observedAt": "2026-12-25T05:07:29.095Z",
+    "httpStatus": 200,
+    "code": 0,
+    "sourceSha256": "4ee56a77e8adca332eae7db194ab2e4a27d0b9f5382b76231b4adb3025dc1b90",
+    "title": "这一次，她不再唱别人的歌 | Glass and Slow，鲸歌第一首原创歌曲。【AI MV 大赛】",
+    "owner": {
+      "mid": 412142712,
+      "name": "鲸歌不吃鱼"
+    },
+    "cover": "https://i0.hdslb.com/bfs/archive/62b46b8c9a34677da0ac6e1bf217e7ca683afb75.jpg"
+  },
+  "recordingNotice": {
+    "albumSource": "https://music.apple.com/tw/album/6828768812",
+    "snapshotUrl": "https://itunes.apple.com/lookup?id=6828768812&entity=song&country=TW",
+    "httpStatus": 200,
+    "observedAt": "2026-12-25T05:07:25.501Z",
+    "sourceSha256": "7c16038d30fac4e6c33b1d2c65acca42c9b91436d81b43137ca1f90d982bd78c",
+    "collectionId": 6828768812,
+    "trackId": 6828768814,
+    "trackTitle": "後會友期 (綜藝《後會友期》片尾曲)",
+    "singer": "許飛",
+    "notice": "℗ 2026 MGTV exclusively licensed Columbia Records China",
+    "scope": "Copyright notice for the Apple Music single containing the credited solo ending theme. The separate MiMo upload has its own rights and cover status.",
+    "artwork": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/da/ce/a3/dacea320-54e3-ac94-1763-e2687e831971/196874955222.jpg/600x600bb.webp",
+      "width": 600,
+      "height": 600,
+      "format": "webp",
+      "pixelSha256": "63b43dc9d7e63f038cf0df58abc26861c6b0cbf50c89089c1c56b2ec1b00b6cb",
+      "responses": [
+        {
+          "accept": "image/jpeg",
+          "observedAt": "2026-12-25T05:13:01.182Z",
+          "httpStatus": 200,
+          "sha256": "c4899fb545f72fdf15c91824ff7edff005515b16fd1ff02a9d3e96d44b74d028"
+        },
+        {
+          "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+          "observedAt": "2026-12-25T05:13:01.158Z",
+          "httpStatus": 200,
+          "sha256": "783aca558e7eca7378b3e2e87b3650a0359c8dab4790e8acbda3c78a66204c3a"
+        }
+      ]
+    }
+  },
+  "artworkLicense": {
+    "publication": "https://github.com/JayziLi/AnimaVN/tree/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan",
+    "creditsSource": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan/CREDITS.txt",
+    "snapshotUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan/CREDITS.txt",
+    "observedAt": "2026-12-25T05:07:25.885Z",
+    "httpStatus": 200,
+    "sourceSha256": "7c6a8b8330330bf813aba0f7a7ff1ba2163880d8cf13ce278e25003cd9a87ff9",
+    "license": "CC-BY-NC-SA-4.0",
+    "scope": "Ten WebP expression originals and the avatar. The declaration covers images in this pinned directory."
+  }
+}
