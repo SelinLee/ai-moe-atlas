@@ -992,6 +992,8 @@ Hermes ペットと macOS スプライト版などを固定版の資料ととも
 
 ### 📚 作者の作品と出典
 
+Green_Thursday の DALL·E 3 と Midjourney の出典を補足。Quadra Venus の四姉妹設定と集合絵2件を Twin Muses の原設定に、ヴェリタス、エレガ、フィデスの三人の設定とオフィス編を収録済みのフィデス休日編に関連付けた。原記事5件で重複を除く画像14点のハッシュを照合し、転載・改変条件は確認中。 [Quadra Venus の設定](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#green-thursday-dalle3-quadra-venus-designs) · [六姉妹の集合絵](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#green-thursday-dalle3-six-sisters-gallery) · [Binary Duana の集合絵](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#green-thursday-dalle3-binary-duana-gallery) · [Midjourney の三人の設定](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#green-thursday-midjourney-trio-designs) · [オフィス編](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#green-thursday-midjourney-trio-office)
+
 Gemini Pro の制服絵の再投稿を照合。#141 と #143 の添付ファイルは SHA-256 が一致し、投稿先も同じ作品ページを示す。図鑑では1項目に両方の出典を記録。 [Gemini Pro の制服](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#qinv-gemini-school-uniform-source) · [再投稿の照合](../content/research/2026-12-25/qinv-gemini-school-uniform-resubmission-match.json)
 
 甶丶の Amazon Ergo 娘のクリスマス衣装「極地特急の車掌」を追加し、幻想版原設定へ紐付けた。1344 × 1792 の原画と CC BY-NC-SA 4.0 の作者表記を確認。Amazon スマイル要素には別途利用条件がある。 [Amazon Ergo 娘のクリスマス原画](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-amazon-ergo-polar-express) · [原画と許諾の照合](../content/research/2026-12-24/fuh-amazon-ergo-polar-express.json)

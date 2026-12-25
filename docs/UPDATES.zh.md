@@ -992,6 +992,8 @@ Hermes 桌宠插件、macOS 精灵帧版等新增项目附固定版说明。
 
 ### 📚 作者作品与出处
 
+补齐 Green_Thursday 的 DALL·E 3 和 Midjourney 家族出处。DALL·E 3 补上 Quadra Venus 四姐妹设定及两篇合绘，关联已有的 Twin Muses 双子原设。Midjourney 补上 Veritas、Elega 与 Fides 的三人设定及办公室篇，关联已有的 Fides 休日篇。五篇原刊共核对 14 个不同图件哈希，转载与改绘条件继续核对。 [四姐妹设定](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#green-thursday-dalle3-quadra-venus-designs) · [六姐妹合绘](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#green-thursday-dalle3-six-sisters-gallery) · [Binary Duana 合绘](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#green-thursday-dalle3-binary-duana-gallery) · [Midjourney 三人设定](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#green-thursday-midjourney-trio-designs) · [办公室篇](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#green-thursday-midjourney-trio-office)
+
 补齐 Gemini Pro 校园制服的再投稿附件。Qinv 的 #141 与 #143 附件 SHA-256 一致，接收站也指向同一作品页。目录保留一条记录及两个出处。 [Gemini Pro 校园制服](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#qinv-gemini-school-uniform-source) · [重复投稿核验](../content/research/2026-12-25/qinv-gemini-school-uniform-resubmission-match.json)
 
 补录甶丶的 Amazon Ergo 娘圣诞限定「极地特快检票长」，关联奇幻版原设，核对 1344 × 1792 原图与作者授权说明。原画按作者列明的 CC BY-NC-SA 4.0 收录出处，图中的 Amazon 笑脸标志另需核对使用条件。 [Amazon Ergo 娘圣诞原画](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-amazon-ergo-polar-express) · [原图与授权核验](../content/research/2026-12-24/fuh-amazon-ergo-polar-express.json)

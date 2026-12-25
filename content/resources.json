@@ -75237,6 +75237,21 @@
           "role": "creator-published-artwork",
           "title": "Phoebe",
           "url": "https://assets.st-note.com/img/1788355819-4OsTfD5RkY1qh8nzVNmiKLdt.jpg"
+        },
+        {
+          "role": "creator-related-publication",
+          "title": "DALL·E 3 · 四つ子の姉 Quadra Venus",
+          "url": "https://note.com/glossy_stoat7085/n/n8103695ad391"
+        },
+        {
+          "role": "creator-related-publication",
+          "title": "DALL·E 3 · Twin Muses と Quadra Venus の集合絵",
+          "url": "https://note.com/glossy_stoat7085/n/n733eae17ef97"
+        },
+        {
+          "role": "creator-related-publication",
+          "title": "DALL·E 3 · Binary Duana と六姉妹の集合絵",
+          "url": "https://note.com/glossy_stoat7085/n/n42cde7d97940"
         }
       ],
       "usage": "source-only",
@@ -75512,6 +75527,16 @@
           "role": "creator-published-artwork",
           "title": "Fides · Black Skirt",
           "url": "https://assets.st-note.com/img/1789787318-d9CxNYamEUs7w5PR6nZuz1AS.png"
+        },
+        {
+          "role": "creator-related-publication",
+          "title": "Midjourney · ヴェリタス、エレガ、フィデスの設定",
+          "url": "https://note.com/glossy_stoat7085/n/n81e2cbaeffcd"
+        },
+        {
+          "role": "creator-related-publication",
+          "title": "Midjourney · 3人の顔合わせとオフィス",
+          "url": "https://note.com/glossy_stoat7085/n/n9e39d6161ffe"
         }
       ],
       "usage": "source-only",
@@ -247530,6 +247555,361 @@
         "httpStatus": 200,
         "attemptedAt": "2026-12-25T04:21:09.177Z",
         "scope": "Verified the creator submission, exact public play URL and the pinned author documentation for code, artwork and attribution."
+      }
+    },
+    {
+      "id": "green-thursday-dalle3-quadra-venus-designs",
+      "category": "sources",
+      "title": {
+        "zh": "DALL·E 3 · Quadra Venus 四姐妹设定",
+        "en": "DALL·E 3 · Quadra Venus Character Designs",
+        "ja": "DALL·E 3 · 四つ子の姉 Quadra Venus"
+      },
+      "publisher": "Green_Thursday",
+      "url": "https://note.com/glossy_stoat7085/n/n8103695ad391",
+      "sourceTitle": "16章 (1) DALL-E 3 篇 (Part Ⅱ)「Twin Musesの四つ子の姉 Quadra Venus」- 各生成AIをアニメ風キャラクターに擬人化！- ｜Green_Thursday",
+      "summary": {
+        "zh": "Green_Thursday 介绍 Twin Muses 的四位姐姐。Athena、Vesta、Minerva 与 Selene 分别体现基础、变化、细节和展开速度。",
+        "en": "Green_Thursday introduces the Twin Muses’ four older sisters. Athena, Vesta, Minerva and Selene represent foundations, variation, fine detail and speed of development.",
+        "ja": "Twin Muses の四つ子の姉を紹介。アテナ、ヴェスタ、ミネルヴァ、セレーネが、基礎、アレンジ力、緻密さ、展開力を表す。"
+      },
+      "rights": {
+        "zh": "提供作者原文和公开图件入口。原文介绍了 AI 辅助绘制，独立展示、转载、改绘与再分发条件待核。",
+        "en": "Links the creator’s publication and public image files. The article describes AI-assisted illustration. Permission for separate display, republication, adaptation and redistribution awaits confirmation.",
+        "ja": "作者の原記事と公開画像へ案内。記事に AI を用いた制作を記載し、画像の個別掲載・転載・改変・再配布条件は確認待ち。"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "Green_Thursday",
+          "url": "https://note.com/glossy_stoat7085"
+        },
+        {
+          "role": "creator-series",
+          "title": "Green_Thursday · note",
+          "url": "https://note.com/glossy_stoat7085/m/mfbd2714e2975"
+        },
+        {
+          "role": "related-creator-original",
+          "title": "DALL·E 3 · 双子のミューズ ルチア＆フィービー",
+          "url": "https://note.com/glossy_stoat7085/n/n485dd36dbdae"
+        },
+        {
+          "role": "official-product",
+          "title": "DALL·E 3",
+          "url": "https://openai.com/index/dall-e-3/"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "DALL·E 3 · 四つ子の姉 Quadra Venus · 1",
+          "url": "https://assets.st-note.com/img/1788733618-0EY4SI7K3wrxHMNTGAO1Depi.jpg"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "DALL·E 3 · 四つ子の姉 Quadra Venus · 2",
+          "url": "https://assets.st-note.com/img/1788733618-Jg1vu2Zzbt7IiOw0yYah58ef.jpg"
+        }
+      ],
+      "publicationDate": "2026-09-07",
+      "publicationDateBasis": "note-publication-time",
+      "addedAt": "2026-12-25",
+      "evidence": {
+        "path": "content/research/2026-12-25/green-thursday-dalle3-quadra-venus-designs.json",
+        "sha256": "36b311d1a76c7ed51ba9323d054e9e169d82311a649c21b3cb933356550516f9",
+        "kind": "browser-metadata-extract"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "method": "isolated-headless-google-chrome",
+        "result": "metadata-verified",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-25T04:35:25.609Z",
+        "scope": "Author note, publication time, magazine listing, published image source and two article illustration files verified."
+      }
+    },
+    {
+      "id": "green-thursday-dalle3-six-sisters-gallery",
+      "category": "sources",
+      "title": {
+        "zh": "DALL·E 3 · Twin Muses 与 Quadra Venus 合绘",
+        "en": "DALL·E 3 · Twin Muses and Quadra Venus Together",
+        "ja": "DALL·E 3 · Twin Muses と Quadra Venus の集合絵"
+      },
+      "publisher": "Green_Thursday",
+      "url": "https://note.com/glossy_stoat7085/n/n733eae17ef97",
+      "sourceTitle": "17章 DALL-E 3 篇 (Part Ⅱ)「Twin Muses ＋ Quadra Venus」- 各生成AIをアニメ風キャラクターに擬人化！- ｜Green_Thursday",
+      "summary": {
+        "zh": "第 17 章合绘把卢西亚、菲比与 Quadra Venus 四姐妹画在同一组，另有四位姐姐各自与双胞胎同框的插画。",
+        "en": "Chapter 17 depicts Lucia, Phoebe and the four Quadra Venus sisters together. Its later images pair each older sister with the twins.",
+        "ja": "第17章ではルチア、フィービーと Quadra Venus の四姉妹を集合絵に描き、四人の姉それぞれと双子の組み合わせも掲載。"
+      },
+      "rights": {
+        "zh": "提供作者原文和公开图件入口。原文介绍了 AI 辅助绘制，独立展示、转载、改绘与再分发条件待核。",
+        "en": "Links the creator’s publication and public image files. The article describes AI-assisted illustration. Permission for separate display, republication, adaptation and redistribution awaits confirmation.",
+        "ja": "作者の原記事と公開画像へ案内。記事に AI を用いた制作を記載し、画像の個別掲載・転載・改変・再配布条件は確認待ち。"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "Green_Thursday",
+          "url": "https://note.com/glossy_stoat7085"
+        },
+        {
+          "role": "creator-series",
+          "title": "Green_Thursday · note",
+          "url": "https://note.com/glossy_stoat7085/m/mfbd2714e2975"
+        },
+        {
+          "role": "related-creator-original",
+          "title": "DALL·E 3 · 双子のミューズ ルチア＆フィービー",
+          "url": "https://note.com/glossy_stoat7085/n/n485dd36dbdae"
+        },
+        {
+          "role": "official-product",
+          "title": "DALL·E 3",
+          "url": "https://openai.com/index/dall-e-3/"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "DALL·E 3 · Twin Muses と Quadra Venus の集合絵 · 1",
+          "url": "https://assets.st-note.com/img/1789699217-RGQ6X0EP58ucWpI1TCa7KNyd.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "DALL·E 3 · Twin Muses と Quadra Venus の集合絵 · 2",
+          "url": "https://assets.st-note.com/img/1789699237-tUzOh7ixeS4PdWMnTXYsC1pB.png"
+        }
+      ],
+      "publicationDate": "2026-09-18",
+      "publicationDateBasis": "note-publication-time",
+      "addedAt": "2026-12-25",
+      "evidence": {
+        "path": "content/research/2026-12-25/green-thursday-dalle3-six-sisters-gallery.json",
+        "sha256": "97f78328e46882956685bda6928348044c2aed2acad88156948ac06e7f38a6d2",
+        "kind": "browser-metadata-extract"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "method": "isolated-headless-google-chrome",
+        "result": "metadata-verified",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-25T04:35:25.519Z",
+        "scope": "Author note, publication time, magazine listing, published image source and two article illustration files verified."
+      }
+    },
+    {
+      "id": "green-thursday-dalle3-binary-duana-gallery",
+      "category": "sources",
+      "title": {
+        "zh": "DALL·E 3 · Binary Duana 与六姐妹合绘",
+        "en": "DALL·E 3 · Binary Duana and the Six Sisters",
+        "ja": "DALL·E 3 · Binary Duana と六姉妹の集合絵"
+      },
+      "publisher": "Green_Thursday",
+      "url": "https://note.com/glossy_stoat7085/n/n42cde7d97940",
+      "sourceTitle": "19章 (1) DALL-E 3 篇 (Part Ⅲ)「Twin Muses ＋ Quadra Venus + Binary Duana」- 各生成AIをアニメ風キャラクターに擬人化！- ｜Green_Thursday",
+      "summary": {
+        "zh": "第 19 章把表姐妹 Mars 与 Luna 加入 Twin Muses 和 Quadra Venus 的不同组合，记录三组共八位 DALL·E 3 拟人角色。",
+        "en": "Chapter 19 combines the twin cousins Mars and Luna with Twin Muses and Quadra Venus. The author records eight DALL·E 3 personifications across the three groups.",
+        "ja": "第19章では従姉妹の双子マーズ、ルナを Twin Muses と Quadra Venus のさまざまな組み合わせで描く。3組8人の DALL·E 3 擬人化を紹介。"
+      },
+      "rights": {
+        "zh": "提供作者原文和公开图件入口。原文介绍了 AI 辅助绘制，独立展示、转载、改绘与再分发条件待核。",
+        "en": "Links the creator’s publication and public image files. The article describes AI-assisted illustration. Permission for separate display, republication, adaptation and redistribution awaits confirmation.",
+        "ja": "作者の原記事と公開画像へ案内。記事に AI を用いた制作を記載し、画像の個別掲載・転載・改変・再配布条件は確認待ち。"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "Green_Thursday",
+          "url": "https://note.com/glossy_stoat7085"
+        },
+        {
+          "role": "creator-series",
+          "title": "Green_Thursday · note",
+          "url": "https://note.com/glossy_stoat7085/m/mee91667a82db"
+        },
+        {
+          "role": "related-creator-original",
+          "title": "DALL·E 3 · 双子のミューズ ルチア＆フィービー",
+          "url": "https://note.com/glossy_stoat7085/n/n485dd36dbdae"
+        },
+        {
+          "role": "official-product",
+          "title": "DALL·E 3",
+          "url": "https://openai.com/index/dall-e-3/"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "DALL·E 3 · Binary Duana と六姉妹の集合絵 · 1",
+          "url": "https://assets.st-note.com/img/1789649410-7rEXx0SqZvdpJC3OAeshVFfT.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "DALL·E 3 · Binary Duana と六姉妹の集合絵 · 2",
+          "url": "https://assets.st-note.com/img/1789649420-5BWqNdjU6aAfI8M1ZQot9Ek3.png"
+        }
+      ],
+      "publicationDate": "2026-09-17",
+      "publicationDateBasis": "note-publication-time",
+      "addedAt": "2026-12-25",
+      "evidence": {
+        "path": "content/research/2026-12-25/green-thursday-dalle3-binary-duana-gallery.json",
+        "sha256": "2c8d82b7351e147a2dea29ba143cd66dec7a2b745daf61aa96ff483e40fec9e3",
+        "kind": "browser-metadata-extract"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "method": "isolated-headless-google-chrome",
+        "result": "metadata-verified",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-25T04:35:26.432Z",
+        "scope": "Author note, publication time, magazine listing, published image source and two article illustration files verified."
+      }
+    },
+    {
+      "id": "green-thursday-midjourney-trio-designs",
+      "category": "sources",
+      "title": {
+        "zh": "Midjourney · Veritas、Elega 与 Fides 初期设定",
+        "en": "Midjourney · Veritas, Elega and Fides Character Designs",
+        "ja": "Midjourney · ヴェリタス、エレガ、フィデスの設定"
+      },
+      "publisher": "Green_Thursday",
+      "url": "https://note.com/glossy_stoat7085/n/n81e2cbaeffcd",
+      "sourceTitle": "06章 (1/2) Midjourney 篇「Midjourney を体現するキャラクター」 - 各生成AIをアニメ風キャラクターに擬人化！ - ｜Green_Thursday",
+      "summary": {
+        "zh": "第 6 章前篇为三人分配感性、构图与精细描绘三种角色。Fides 以嫩草绿和半扎发为识别特征，可与已收录的休日篇对照。",
+        "en": "Part one of chapter 6 assigns the trio emotion, composition and fine detail. Fides is identified by fresh green and a half-up hairstyle, establishing the design seen in the catalog’s day-off illustrations.",
+        "ja": "第6章前編は3人に感性、構図の美、精緻さを割り当てる。若草色とハーフアップのフィデスは、収録済みの休日編と照合できる。"
+      },
+      "rights": {
+        "zh": "提供作者原文和公开图件入口。原文介绍了 AI 辅助绘制，独立展示、转载、改绘与再分发条件待核。",
+        "en": "Links the creator’s publication and public image files. The article describes AI-assisted illustration. Permission for separate display, republication, adaptation and redistribution awaits confirmation.",
+        "ja": "作者の原記事と公開画像へ案内。記事に AI を用いた制作を記載し、画像の個別掲載・転載・改変・再配布条件は確認待ち。"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "Green_Thursday",
+          "url": "https://note.com/glossy_stoat7085"
+        },
+        {
+          "role": "creator-series",
+          "title": "Green_Thursday · note",
+          "url": "https://note.com/glossy_stoat7085/m/meafeaa9f5bec"
+        },
+        {
+          "role": "related-creator-original",
+          "title": "Midjourney 娘 · フィデスの休日",
+          "url": "https://note.com/glossy_stoat7085/n/n8960e4432d38"
+        },
+        {
+          "role": "official-product",
+          "title": "Midjourney",
+          "url": "https://www.midjourney.com/"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "Midjourney · ヴェリタス、エレガ、フィデスの設定 · 1",
+          "url": "https://assets.st-note.com/img/1788620341-aRTow73I2CqYKJAPjy8Bru9V.jpg"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "Midjourney · ヴェリタス、エレガ、フィデスの設定 · 2",
+          "url": "https://assets.st-note.com/img/1788740303-S0s4V98A7qPyaZGv5H1XnOu2.jpg"
+        }
+      ],
+      "publicationDate": "2026-09-06",
+      "publicationDateBasis": "note-publication-time",
+      "addedAt": "2026-12-25",
+      "evidence": {
+        "path": "content/research/2026-12-25/green-thursday-midjourney-trio-designs.json",
+        "sha256": "509225ec06b9c5fa0a229669acc4efd4b793ba76b79bb46385f488129d4400e5",
+        "kind": "browser-metadata-extract"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "method": "isolated-headless-google-chrome",
+        "result": "metadata-verified",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-25T04:35:26.476Z",
+        "scope": "Author note, publication time, magazine listing, published image source and two article illustration files verified."
+      }
+    },
+    {
+      "id": "green-thursday-midjourney-trio-office",
+      "category": "sources",
+      "title": {
+        "zh": "Midjourney · 三人团队与办公室场景",
+        "en": "Midjourney · The Trio’s Office Scenes",
+        "ja": "Midjourney · 3人の顔合わせとオフィス"
+      },
+      "publisher": "Green_Thursday",
+      "url": "https://note.com/glossy_stoat7085/n/n9e39d6161ffe",
+      "sourceTitle": "06章 (2/2) Midjourney 篇「Midjourney を体現するキャラクター」 - 各生成AIをアニメ風キャラクターに擬人化！ - ｜Green_Thursday",
+      "summary": {
+        "zh": "第 6 章后篇画出 Veritas、Elega 和 Fides 的合照与办公室场景。Fides 在屏幕前为 Veritas 说明进度问题。",
+        "en": "Part two of chapter 6 shows group portraits and office scenes with Veritas, Elega and Fides. Fides uses a screen to explain the problem to Veritas.",
+        "ja": "第6章後編はヴェリタス、エレガ、フィデスの集合絵とオフィス場面を描く。フィデスは画面を使ってヴェリタスに問題を説明する。"
+      },
+      "rights": {
+        "zh": "提供作者原文和公开图件入口。原文介绍了 AI 辅助绘制，独立展示、转载、改绘与再分发条件待核。",
+        "en": "Links the creator’s publication and public image files. The article describes AI-assisted illustration. Permission for separate display, republication, adaptation and redistribution awaits confirmation.",
+        "ja": "作者の原記事と公開画像へ案内。記事に AI を用いた制作を記載し、画像の個別掲載・転載・改変・再配布条件は確認待ち。"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "Green_Thursday",
+          "url": "https://note.com/glossy_stoat7085"
+        },
+        {
+          "role": "creator-series",
+          "title": "Green_Thursday · note",
+          "url": "https://note.com/glossy_stoat7085/m/meafeaa9f5bec"
+        },
+        {
+          "role": "related-creator-original",
+          "title": "Midjourney 娘 · フィデスの休日",
+          "url": "https://note.com/glossy_stoat7085/n/n8960e4432d38"
+        },
+        {
+          "role": "official-product",
+          "title": "Midjourney",
+          "url": "https://www.midjourney.com/"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "Midjourney · 3人の顔合わせとオフィス · 1",
+          "url": "https://assets.st-note.com/img/1789792280-yEdB6GLZwr0MjIS8TYa43Dcu.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "Midjourney · 3人の顔合わせとオフィス · 2",
+          "url": "https://assets.st-note.com/img/1789792291-vl2mMbUwPkctYDhCAFNQ1zX6.png"
+        }
+      ],
+      "publicationDate": "2026-09-19",
+      "publicationDateBasis": "note-publication-time",
+      "addedAt": "2026-12-25",
+      "evidence": {
+        "path": "content/research/2026-12-25/green-thursday-midjourney-trio-office.json",
+        "sha256": "38e29343b36ef12d5bdbde689821b087ffe6e130d17ccc38f3452530bf521a3f",
+        "kind": "browser-metadata-extract"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "method": "isolated-headless-google-chrome",
+        "result": "metadata-verified",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-25T04:35:27.336Z",
+        "scope": "Author note, publication time, magazine listing, published image source and two article illustration files verified."
       }
     }
   ],
