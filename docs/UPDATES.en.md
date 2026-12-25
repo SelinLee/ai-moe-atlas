@@ -362,6 +362,8 @@ Eleven tracks join the directory, including Fat Fish’s You There?, Claude Girl
 
 ### 🗨️ Stickers & reaction images
 
+Added ServolessWaveRider’s Spirit Pearl and Demon Pill. The two submissions now share one entry and link the same 1904 × 2192 original. The submission covers inclusion by the receiving site. Separate republication terms await confirmation. [Spirit Pearl and Demon Pill](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#servolesswave-lingzhu-mowan) · [Source file evidence](../content/research/2026-12-25/servolesswave-lingzhu-mowan.json)
+
 Added pinned expression indexes and first-image links for AnimaVN’s Claude, Gemini, GPT and Qwen sets. Checked 55 indexed expressions in all. The catalog links the publisher’s images and credits while upstream adaptation permission is reviewed. [AnimaVN expressions](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#animavn-five-character-expressions) · [Set-by-set evidence](../content/research/2026-12-20/animavn-four-expression-indexes-and-artwork-scope.json)
 
 AnimaVN’s Maid v2 set includes ten transparent 810 × 1440 portraits and one 400 × 400 card avatar. 上善无形 created Whale Girl, ZipZipPipe designed her maid outfit and AnimaVN redrew the expressions. The eleven images use CC BY-NC-SA 4.0. [Previews and pack](https://selinlee.github.io/ai-moe-atlas/en/characters/animavn-deepseek-maid-expressions/) · [Five-character set](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#animavn-five-character-expressions) · [Credits and hashes](../content/research/2026-12-19/animavn-deepseek-maid-expressions.json)
@@ -742,6 +744,8 @@ Two serials expanded · [冬冰 · AI Relay Station Apartment (23 episodes)](htt
 
 ### 🐾 Pets & interactive projects
 
+Added Yashuoye’s Silicon Valley Park. The entry links the creator’s play page and pinned credits, and records the code’s Noncommercial Source Sharing License separately from the CC BY-NC-SA 4.0 terms for specified adaptations. [Silicon Valley Park](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#truthenforcer-silicon-valley-park) · [Credits and terms evidence](../content/research/2026-12-25/truthenforcer-silicon-valley-park.json)
+
 Traced DeskLLMPet’s animations to PC2005-cloud’s dsh-pet using isKage’s pinned readme and customization guide. Added JXC240’s three-character desktop pet and Slime-J’s whale-girl pet, with their respective sources credited to gmskywalker and dsh-pet. The three-character preview and idle WebP link to the creators’ pinned files. Separate artwork permissions await confirmation. [DeskLLMPet](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#desk-llm-pet) · [JXC240’s desktop pets](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#jxc240-whale-desktop-pet) · [Slime-J’s Whale Girl Desktop Pet](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#slime-j-dafeiyu-pet) · [Credit and source evidence](../content/research/2026-12-25/desk-llm-pet-animation-source-and-license.json)
 
 The JMCAI Comfypet entry links the publisher’s companion skill on ClawHub. The publisher lists the skill as MIT-0. Desktop pet artwork reuse terms are still pending. [Desktop pet](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#allen-jmc-comfypet) · [Publisher record](../content/research/2026-12-20/jmcai-comfypet-publisher-skill-source.json)
@@ -987,6 +991,8 @@ The LFS hashes for all 106 Whale Girl animations in the pinned seven-character p
 <a id="sources"></a>
 
 ### 📚 Creator works & sources
+
+Verified the second submission of the Gemini Pro school-uniform illustration. The #141 and #143 attachments have identical SHA-256 hashes, and the receiving site points both posts to one work page. One catalog entry now preserves both sources. [Gemini Pro school uniform](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#qinv-gemini-school-uniform-source) · [Resubmission evidence](../content/research/2026-12-25/qinv-gemini-school-uniform-resubmission-match.json)
 
 Added Fuzhu’s Polar Express outfit for Amazon Ergo and linked it to the original fantasy design. The 1344 × 1792 illustration and its CC BY-NC-SA 4.0 declaration are documented. The Amazon smile elements carry separate rights. [Amazon Ergo Christmas original](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-amazon-ergo-polar-express) · [File and license evidence](../content/research/2026-12-24/fuh-amazon-ergo-polar-express.json)
 

@@ -362,6 +362,8 @@ Kimi 娘のオリジナルロック MV を追加。「雨愛」のクジラ版�
 
 ### 🗨️ スタンプとリアクション画像
 
+ServolessWaveRider の「霊珠と魔丸」を追加。2件の投稿を1項目にまとめ、1904 × 2192 の原画へ案内する。投稿先の収録への同意を確認し、個別転載条件は確認中。 [霊珠と魔丸](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#servolesswave-lingzhu-mowan) · [原画の確認](../content/research/2026-12-25/servolesswave-lingzhu-mowan.json)
+
 AnimaVN の Claude、Gemini、GPT、千問の4セットに、固定版の表情一覧と先頭画像へのリンクを追加。表情番号は計55点を確認しました。配布元の画像とクレジットを案内し、原案の改変許諾は引き続き確認します。 [表情集](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#animavn-five-character-expressions) · [確認記録](../content/research/2026-12-20/animavn-four-expression-indexes-and-artwork-scope.json)
 
 AnimaVN のクジラ娘「メイド v2」から、背景透過の立ち絵10点（810 × 1440）とカード用アイコン1点（400 × 400）を収録。原案は上善无形、メイド姿のデザインは ZipZipPipe、表情差分は AnimaVN。画像11点のライセンスは CC BY-NC-SA 4.0 です。 [プレビューと素材集](https://selinlee.github.io/ai-moe-atlas/ja/characters/animavn-deepseek-maid-expressions/) · [5人の表情集](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#animavn-five-character-expressions) · [クレジットとハッシュ](../content/research/2026-12-19/animavn-deepseek-maid-expressions.json)
@@ -742,6 +744,8 @@ Claude の短編やインタラクティブ動画、カバーを含む27件を�
 
 ### 🐾 ペット・インタラクティブ作品
 
+鸭朔也の同人ブラウザゲーム「シリコンバレー・パーク」を追加。作者のプレイページと固定版クレジットへ案内し、プログラムの非商用ソース共有ライセンスと対象改変の CC BY-NC-SA 4.0 を個別に記録。 [シリコンバレー・パーク](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#truthenforcer-silicon-valley-park) · [クレジットと許諾](../content/research/2026-12-25/truthenforcer-silicon-valley-park.json)
+
 isKage の固定版 README とカスタマイズ資料で、DeskLLMPet のアニメーションが PC2005-cloud の dsh-pet に由来することを確認。JXC240 の3人のデスクトップペットと Slime-J のクジラ娘を追加し、それぞれ gmskywalker と dsh-pet へ関連付けた。3人のプレビューと待機 WebP は作者の固定版へ案内し、画像の個別利用条件は確認中。 [DeskLLMPet](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#desk-llm-pet) · [JXC240 のデスクトップペット](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#jxc240-whale-desktop-pet) · [Slime-J のクジラ娘](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#slime-j-dafeiyu-pet) · [クレジットと出典](../content/research/2026-12-25/desk-llm-pet-animation-source-and-license.json)
 
 JMCAI Comfypet の項目に、公開元が ClawHub に掲載する連携スキルを追加。スキルは MIT-0 と表示されています。ペット画像の転載条件は引き続き確認中です。 [デスクトップペット](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#allen-jmc-comfypet) · [公開記録](../content/research/2026-12-20/jmcai-comfypet-publisher-skill-source.json)
@@ -987,6 +991,8 @@ Hermes ペットと macOS スプライト版などを固定版の資料ととも
 <a id="sources"></a>
 
 ### 📚 作者の作品と出典
+
+Gemini Pro の制服絵の再投稿を照合。#141 と #143 の添付ファイルは SHA-256 が一致し、投稿先も同じ作品ページを示す。図鑑では1項目に両方の出典を記録。 [Gemini Pro の制服](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#qinv-gemini-school-uniform-source) · [再投稿の照合](../content/research/2026-12-25/qinv-gemini-school-uniform-resubmission-match.json)
 
 甶丶の Amazon Ergo 娘のクリスマス衣装「極地特急の車掌」を追加し、幻想版原設定へ紐付けた。1344 × 1792 の原画と CC BY-NC-SA 4.0 の作者表記を確認。Amazon スマイル要素には別途利用条件がある。 [Amazon Ergo 娘のクリスマス原画](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-amazon-ergo-polar-express) · [原画と許諾の照合](../content/research/2026-12-24/fuh-amazon-ergo-polar-express.json)
 

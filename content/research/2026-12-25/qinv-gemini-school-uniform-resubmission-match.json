@@ -1,0 +1,68 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://github.com/lmy414/ai-girl-stickers/issues/141",
+  "publisher": "我已经有杰米奈了",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-25T04:21:18.320Z",
+  "canonicalEvidence": {
+    "path": "content/research/2026-11-22/qinv-gemini-school-uniform-source.json",
+    "sha256": "ee86683edfaf7eab0dab25fecf46dde1afc40e77a7d895fcef5ff2353c6a7c8a",
+    "kind": "browser-metadata-extract"
+  },
+  "submissions": [
+    {
+      "url": "https://github.com/lmy414/ai-girl-stickers/issues/141",
+      "httpStatus": 200,
+      "observedAt": "2026-12-25T04:21:13.968Z",
+      "htmlSha256": "2a757fb58b78dd0f1c4c94c923afad26c70ae37401d3d25bdc0606de826c2151",
+      "original": {
+        "url": "https://github.com/user-attachments/assets/1bed38cf-7927-4fd3-b5d4-fb09fb1eedf2",
+        "httpStatus": 200,
+        "width": 1037,
+        "height": 1516,
+        "format": "png",
+        "bytes": 2125555,
+        "sourceSha256": "a359acbfc19751b2cf40afc1b4b6d31a023274f7149a5ce58c69dfd18e1f77ae",
+        "accessedAt": "2026-12-25T04:21:18.103Z"
+      }
+    },
+    {
+      "url": "https://github.com/lmy414/ai-girl-stickers/issues/143",
+      "httpStatus": 200,
+      "observedAt": "2026-12-25T04:21:14.242Z",
+      "htmlSha256": "7845286ed4e36442e8fd72c391aa479221fa6b4128de4206de15279b769061a0",
+      "original": {
+        "url": "https://github.com/user-attachments/assets/085b21f0-f9e3-412c-bede-8c354039842d",
+        "httpStatus": 200,
+        "width": 1037,
+        "height": 1516,
+        "format": "png",
+        "bytes": 2125555,
+        "sourceSha256": "a359acbfc19751b2cf40afc1b4b6d31a023274f7149a5ce58c69dfd18e1f77ae",
+        "accessedAt": "2026-12-25T04:21:18.320Z"
+      }
+    }
+  ],
+  "mirroredSubmission": {
+    "account": "Qinv-collab",
+    "bodySha256": "57ccba17c705e80d8f5c34fcfaf5a52d2d9ed2661304c198a912b70536a00eb6"
+  },
+  "recipientIndex": {
+    "url": "https://xn--pssy23gqgbz2d718b.com/works/gemini-51b2cf40afc1.html",
+    "confirmations": [
+      {
+        "url": "https://github.com/lmy414/ai-girl-stickers/issues/141#issuecomment-7254253492",
+        "author": "lmy414",
+        "observedAt": "2026-11-29T10:10:07Z",
+        "bodySha256": "e792fbf0aca14f7ad972f05029cfb52cf2926154c38aeb73e0a2f38de2324e82"
+      },
+      {
+        "url": "https://github.com/lmy414/ai-girl-stickers/issues/143#issuecomment-7254252989",
+        "author": "lmy414",
+        "observedAt": "2026-11-29T10:10:04Z",
+        "bodySha256": "e792fbf0aca14f7ad972f05029cfb52cf2926154c38aeb73e0a2f38de2324e82"
+      }
+    ]
+  },
+  "finding": "The author’s two separate PNG attachments are byte-identical. The recipient points both submissions to the same entry. The recipient-specific submission confirmation supplies no independent reuse grant for this artwork."
+}

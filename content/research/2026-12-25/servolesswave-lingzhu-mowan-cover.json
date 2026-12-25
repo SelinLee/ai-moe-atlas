@@ -1,0 +1,35 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "servolesswave-lingzhu-mowan",
+      "publication": "https://github.com/ServolessWaveRider/sticker-assets/blob/1a5d380bf53e6be6113476af1423da3c7b93388d/lingzhu-mowan.jpg",
+      "sourceUrl": "https://github.com/ServolessWaveRider/sticker-assets/blob/1a5d380bf53e6be6113476af1423da3c7b93388d/lingzhu-mowan.jpg",
+      "publisher": "ServolessWaveRider",
+      "kind": "direct-artwork-file",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-25/servolesswave-lingzhu-mowan.json",
+        "sha256": "549fd574304af53b72154008624d8819991ac02365c8565519449aebe34acd53",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://github.com/ServolessWaveRider/sticker-assets/blob/1a5d380bf53e6be6113476af1423da3c7b93388d/lingzhu-mowan.jpg",
+        "title": "灵珠和魔丸",
+        "httpStatus": 200,
+        "observedAt": "2026-12-25T04:21:08.707Z",
+        "sha256": "cef5bd289846a3060e10970f373aaf903be9887cd296506a4fc86c1275cfb065"
+      },
+      "image": {
+        "url": "https://raw.githubusercontent.com/ServolessWaveRider/sticker-assets/1a5d380bf53e6be6113476af1423da3c7b93388d/lingzhu-mowan.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-25T04:21:08.707Z",
+        "sha256": "cef5bd289846a3060e10970f373aaf903be9887cd296506a4fc86c1275cfb065",
+        "gitBlobSha": "5b0767072a0427e9a340373c275aa65c6211ec4a",
+        "width": 1904,
+        "height": 2192,
+        "bytes": 589082
+      }
+    }
+  ]
+}

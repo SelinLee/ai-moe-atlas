@@ -362,6 +362,8 @@ Apple Music 曲目现在可从歌曲条目打开对应单曲或专辑的发行�
 
 ### 🗨️ 表情包与反应图
 
+收录 ServolessWaveRider 的《灵珠和魔丸》。两则投稿合并为一个条目，链接 1904 × 2192 的作者原图。原帖注明了接收站的收录范围，独立转载条件待核。 [灵珠和魔丸](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#servolesswave-lingzhu-mowan) · [原件核验](../content/research/2026-12-25/servolesswave-lingzhu-mowan.json)
+
 补齐 AnimaVN 的 Claude、Gemini、GPT 和千问四套表情的固定版索引及第一张原图入口，核对共 55 项表情编号。目录引向发布者原图与署名文件，上游改绘许可继续核对。 [AnimaVN 表情集](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#animavn-five-character-expressions) · [逐套核验](../content/research/2026-12-20/animavn-four-expression-indexes-and-artwork-scope.json)
 
 AnimaVN 鲸鱼娘「女仆 v2」收录 10 张 810 × 1440 透明表情立绘和 1 张 400 × 400 角色卡头像。上善无形原设，ZipZipPipe 设计女仆造型，AnimaVN 重绘表情。11 张图按 CC BY-NC-SA 4.0 发布。 [预览与素材包](https://selinlee.github.io/ai-moe-atlas/zh/characters/animavn-deepseek-maid-expressions/) · [五人表情集](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#animavn-five-character-expressions) · [署名与原件校验](../content/research/2026-12-19/animavn-deepseek-maid-expressions.json)
@@ -742,6 +744,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 
 ### 🐾 桌宠与交互项目
 
+收录鸭朔也的同人网页游戏《狂扁小模型 · 硅谷乐园》。提供作者试玩入口和固定版署名文档，单列程序的非商业源码共享许可与指定改绘的 CC BY-NC-SA 4.0。 [硅谷乐园](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#truthenforcer-silicon-valley-park) · [署名与授权核验](../content/research/2026-12-25/truthenforcer-silicon-valley-park.json)
+
 补齐 DeskLLMPet 的动画出处。isKage 在固定版说明中标明动画来自 PC2005-cloud 的 dsh-pet，并提供自定义图标与动画文档。收录 JXC240 的三角色互动桌宠和 Slime-J 鲸鱼娘桌宠，分别关联 gmskywalker 与 dsh-pet。三人公开预览和待机 WebP 保留作者固定版入口，图件的独立使用条件另行核对。 [DeskLLMPet](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#desk-llm-pet) · [JXC240 三角色桌宠](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#jxc240-whale-desktop-pet) · [Slime-J 鲸鱼娘桌宠](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#slime-j-dafeiyu-pet) · [署名与核验](../content/research/2026-12-25/desk-llm-pet-animation-source-and-license.json)
 
 JMCAI Comfypet 桌宠补上作者在 ClawHub 的配套技能入口。发布者将技能标为 MIT-0，桌宠图件的转载条件仍待核。 [桌宠条目](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#allen-jmc-comfypet) · [发布者核验](../content/research/2026-12-20/jmcai-comfypet-publisher-skill-source.json)
@@ -987,6 +991,8 @@ Hermes 桌宠插件、macOS 精灵帧版等新增项目附固定版说明。
 <a id="sources"></a>
 
 ### 📚 作者作品与出处
+
+补齐 Gemini Pro 校园制服的再投稿附件。Qinv 的 #141 与 #143 附件 SHA-256 一致，接收站也指向同一作品页。目录保留一条记录及两个出处。 [Gemini Pro 校园制服](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#qinv-gemini-school-uniform-source) · [重复投稿核验](../content/research/2026-12-25/qinv-gemini-school-uniform-resubmission-match.json)
 
 补录甶丶的 Amazon Ergo 娘圣诞限定「极地特快检票长」，关联奇幻版原设，核对 1344 × 1792 原图与作者授权说明。原画按作者列明的 CC BY-NC-SA 4.0 收录出处，图中的 Amazon 笑脸标志另需核对使用条件。 [Amazon Ergo 娘圣诞原画](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-amazon-ergo-polar-express) · [原图与授权核验](../content/research/2026-12-24/fuh-amazon-ergo-polar-express.json)
 

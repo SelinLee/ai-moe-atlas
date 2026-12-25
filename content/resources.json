@@ -48863,9 +48863,9 @@
       "url": "https://github.com/lmy414/ai-girl-stickers/issues/141",
       "publisher": "我已经有杰米奈了",
       "summary": {
-        "zh": "同一张 Gemini Pro 制服插画先后发布在两份投稿。两份 PNG 原件的 SHA-256 完全一致，保留原投稿与后续收录出处。",
-        "en": "Both submissions by the creator contain the same Gemini Pro school uniform illustration. The PNGs have identical SHA-256 values. Links lead to the original submission and later archive listing.",
-        "ja": "作者が同じ Gemini Pro の制服イラストを2回投稿。PNG の SHA-256 が一致するため、元の投稿と後の収録先を掲載。"
+        "zh": "同一幅 Gemini Pro 校园制服图由「我已经有杰米奈了」前后投稿两次。两份 1037 × 1516 原图的 SHA-256 一致，接收站将两帖指向同一条目。",
+        "en": "I Already Have Gemini submitted the same Gemini Pro school-uniform illustration twice. Both 1037 × 1516 originals have the same SHA-256, and the receiving site points the submissions to one entry.",
+        "ja": "「我已经有杰米奈了」が Gemini Pro の制服絵を2回投稿。1037 × 1516 の原画2点は SHA-256 が一致し、投稿先は両方を同じ項目に案内。"
       },
       "rights": {
         "zh": "投稿确认授权接收站核实后收录，逐件再利用条款待核。",
@@ -48899,6 +48899,11 @@
           "role": "secondary-index",
           "title": "蓝色大肥鱼 · Gemini Pro",
           "url": "https://xn--pssy23gqgbz2d718b.com/works/gemini-51b2cf40afc1.html"
+        },
+        {
+          "role": "byte-identical-resubmission-attachment",
+          "title": "Qinv · #143 原附件",
+          "url": "https://github.com/user-attachments/assets/085b21f0-f9e3-412c-bede-8c354039842d"
         }
       ],
       "usage": "source-only",
@@ -54032,6 +54037,11 @@
           "role": "related-video",
           "title": "大AI和小AI们",
           "url": "https://www.bilibili.com/video/BV1tE9XBbErS/"
+        },
+        {
+          "role": "documented-derivative",
+          "title": "狂扁小模型 · 硅谷乐园",
+          "url": "https://truthenforcer114514.github.io/silicon-valley-park/"
         }
       ],
       "usage": "source-only",
@@ -247378,6 +247388,148 @@
         "httpStatus": 200,
         "attemptedAt": "2026-12-25T04:06:01.043Z",
         "scope": "Verified pinned project documentation, upstream credits, code terms, public release and an exact WebP sample."
+      }
+    },
+    {
+      "id": "servolesswave-lingzhu-mowan",
+      "category": "sources",
+      "publisher": "ServolessWaveRider",
+      "url": "https://github.com/ServolessWaveRider/sticker-assets/blob/1a5d380bf53e6be6113476af1423da3c7b93388d/lingzhu-mowan.jpg",
+      "title": {
+        "zh": "灵珠和魔丸 · 混元、GPT 与 Grok",
+        "en": "Spirit Pearl and Demon Pill · Hunyuan, GPT and Grok",
+        "ja": "霊珠と魔丸 · 混元・GPT・Grok"
+      },
+      "sourceTitle": "灵珠和魔丸",
+      "summary": {
+        "zh": "一张合绘梗图。投稿人列出混元、GPT 和 Grok，两帖附有同一张 1904 × 2192 JPEG。原图保留元宝 AI 生成标记。",
+        "en": "A group meme whose submission lists Hunyuan, GPT and Grok. Both posts point to the same 1904 × 2192 JPEG, which carries a Yuanbao AI-generated mark.",
+        "ja": "混元・GPT・Grok が投稿時に挙げられた集合ネタ画像。2件の投稿は元宝 AI 生成マークのある同じ1904 × 2192の JPEG を参照。"
+      },
+      "rights": {
+        "zh": "投稿同意接收站核实后收录。图鉴链接投稿人固定版，独立转载、改编及再分发条件待核。",
+        "en": "The submission grants the receiving site permission to include it after review. The atlas links the submitter’s pinned file. Separate republication, adaptation and redistribution terms await confirmation.",
+        "ja": "投稿先が確認後に収録することへの同意を記載。図鑑は投稿者の固定版へ案内し、個別転載・改変・再配布条件は確認待ち。"
+      },
+      "publicationDate": "2026-12-21",
+      "publicationDateBasis": "github-issue-createdAt",
+      "addedAt": "2026-12-25",
+      "evidence": {
+        "path": "content/research/2026-12-25/servolesswave-lingzhu-mowan.json",
+        "sha256": "549fd574304af53b72154008624d8819991ac02365c8565519449aebe34acd53",
+        "kind": "browser-metadata-extract"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "ServolessWaveRider",
+          "url": "https://github.com/ServolessWaveRider"
+        },
+        {
+          "role": "creator-submission",
+          "title": "灵珠和魔丸 · #146",
+          "url": "https://github.com/lmy414/ai-girl-stickers/issues/146"
+        },
+        {
+          "role": "creator-resubmission",
+          "title": "灵珠和魔丸 · #147",
+          "url": "https://github.com/lmy414/ai-girl-stickers/issues/147"
+        },
+        {
+          "role": "creator-original-file-link",
+          "title": "ServolessWaveRider · 高清原图",
+          "url": "https://github.com/lmy414/ai-girl-stickers/issues/147#issuecomment-7913533955"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-25T04:21:08.707Z",
+        "scope": "Verified that both creator submissions share the same original and compared the pinned file with its Git blob and image metadata."
+      }
+    },
+    {
+      "id": "truthenforcer-silicon-valley-park",
+      "category": "interactive",
+      "publisher": "鸭朔也",
+      "url": "https://truthenforcer114514.github.io/silicon-valley-park/",
+      "title": {
+        "zh": "狂扁小模型 · 硅谷乐园",
+        "en": "Little Model Brawl · Silicon Valley Park",
+        "ja": "シリコンバレー・パーク · 小型モデル大乱闘"
+      },
+      "sourceTitle": "狂扁小模型 · 硅谷乐园",
+      "summary": {
+        "zh": "鸭朔也发布的单人横版网页游戏。角色署名列出上善无形的鲸鱼娘原作、ZipZipPipe 的女仆造型和甶丶主库中的七项角色设计。",
+        "en": "Yashuoye’s single-player side-scrolling browser game. Credits identify Shangshan Wuxing’s original Whale Girl, ZipZipPipe’s maid design and seven character designs by Fuzhu.",
+        "ja": "鸭朔也による一人用の横スクロールブラウザゲーム。上善无形のクジラ娘原作、ZipZipPipe のメイド衣装、甶丶の7件のキャラクターデザインをクレジット。"
+      },
+      "rights": {
+        "zh": "程序采用作者的非商业源码共享许可 1.0。鲸鱼娘与甶丶七项设计的对应改绘按 CC BY-NC-SA 4.0，其他素材按各自出处。图鉴提供作者试玩入口。",
+        "en": "The code uses the author’s Noncommercial Source Sharing License 1.0. The specified Whale Girl adaptations and seven Fuzhu designs use CC BY-NC-SA 4.0. Other assets follow their own sources. The atlas links the creator’s play page.",
+        "ja": "プログラムは作者の非商用ソース共有ライセンス1.0。クジラ娘と甶丶の7件の対象改変は CC BY-NC-SA 4.0、その他は各出典の条件に従う。図鑑は作者のプレイページへ案内。"
+      },
+      "publicationDate": "2026-12-23",
+      "publicationDateBasis": "creator-submission",
+      "addedAt": "2026-12-25",
+      "evidence": {
+        "path": "content/research/2026-12-25/truthenforcer-silicon-valley-park.json",
+        "sha256": "97c8b11618ab485999d7e76f27a543af288eaeb29b7e7baeacfca8356abb7f4e",
+        "kind": "browser-metadata-extract"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "relations": [
+        {
+          "role": "creator-pinned-readme",
+          "title": "鸭朔也 · 硅谷乐园",
+          "url": "https://github.com/TruthEnforcer114514/silicon-valley-park/blob/c594ea9ac96b9e560bae2156e916423ef3bba4ee/README.md"
+        },
+        {
+          "role": "creator-submission",
+          "title": "鸭朔也 · GitHub #148",
+          "url": "https://github.com/lmy414/ai-girl-stickers/issues/148"
+        },
+        {
+          "role": "creative-attribution",
+          "title": "鸭朔也 · CREDITS.txt",
+          "url": "https://github.com/TruthEnforcer114514/silicon-valley-park/blob/c594ea9ac96b9e560bae2156e916423ef3bba4ee/park-source/CREDITS.txt"
+        },
+        {
+          "role": "code-terms",
+          "title": "非商业源码共享许可 1.0",
+          "url": "https://github.com/TruthEnforcer114514/silicon-valley-park/blob/c594ea9ac96b9e560bae2156e916423ef3bba4ee/park-source/LICENSE.txt"
+        },
+        {
+          "role": "artwork-terms",
+          "title": "鸭朔也 · ASSETS.md",
+          "url": "https://github.com/TruthEnforcer114514/silicon-valley-park/blob/c594ea9ac96b9e560bae2156e916423ef3bba4ee/park-source/ASSETS.md"
+        },
+        {
+          "role": "original-whale-girl",
+          "title": "上善无形",
+          "url": "https://www.bilibili.com/opus/1231977657712771073"
+        },
+        {
+          "role": "maid-design-and-other-character-references",
+          "title": "ZipZipPipe",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "seven-character-designs",
+          "title": "甶丶",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-25T04:21:09.177Z",
+        "scope": "Verified the creator submission, exact public play URL and the pinned author documentation for code, artwork and attribution."
       }
     }
   ],
