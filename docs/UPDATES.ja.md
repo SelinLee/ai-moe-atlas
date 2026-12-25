@@ -462,6 +462,8 @@ Mao绒绒家园 と 狐宫静 の Live2D 原投稿を追加し、神宫凉子 �
 
 ### 📖 漫画と連載
 
+「月詠学園」主要5人の設定資料を追加。Monday、マンデリア、ペンタクル、ヤヌス、アクシスの成り立ちと、Mondayが作者の独自創作である旨を確認した。 [月詠学園の項目](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#links-lt-tsukuyomi-creator-site) · [設定資料の出典](../content/research/2026-12-25/links-lt-tsukuyomi-author-character-setting-guide.json)
+
 りんくすの「月詠学園」作者サイトを追加。過去回24話、9人の紹介画像、note連載へ案内する。収録済み8人のページにも各画像の出典を追加し、画像の個別利用条件は確認中。 [月詠学園の作者サイト項目](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#links-lt-tsukuyomi-creator-site) · [過去回アーカイブ](https://aihikiyose.com/archive)
 
 りんくすの「月詠学園」4コマ4本と、カワムラのヨシダのクリスマス編、テセウスの船のエッセイ、街の変化を描く漫画を追加。4件とも作者の元記事と公開カバーを掲載し、画像の利用条件は引き続き確認中。 [月詠学園](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#links-lt-tsukuyomi-after-a-setback) · [ヨシダのクリスマス編](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-yoshida-chibi-automated-christmas) · [テセウスの船](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-yoshida-ship-of-theseus) · [街の変化](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-yoshida-neighborhood-changes)
@@ -529,6 +531,8 @@ Workfine の制作回顧、カワムラ と Ali の AI 4コマなど、作者の
 <a id="animations"></a>
 
 ### 🎬 アニメ・動画二次創作
+
+12月25日に再確認期限を迎えた155件を照合し、154件のBilibili公式累計いいねを更新。「One Last Kiss」は前回の有効値を保持し、今回の取得失敗を記録。ランキングは全2,959件。 [全ランキング](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation) · [12月25日のスナップショット](../content/research/2026-12-25/bilibili-cumulative-likes-december-25-due-catalog.json)
 
 12月24日に確認期限の21件を再照会し、19件の公式累計いいね数を更新しました。2件は API の失敗を記録し、前回の有効な値を維持しています。ランキングは2,959件です。 [12月24日の観測記録](../content/research/2026-12-24/bilibili-cumulative-likes-december-24-due-catalog.json)
 

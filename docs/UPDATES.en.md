@@ -462,6 +462,8 @@ Browse creators’ releases by format and check modeling or rigging credits and 
 
 ### 📖 Comics & serials
 
+Linked the creator’s setting guide for the five main Tsukuyomi Academy characters. It traces the origins of Monday, Manderia, Pentacle, Janus and Axis and records the author’s statement about Monday’s independent creation. [Tsukuyomi Academy entry](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#links-lt-tsukuyomi-creator-site) · [Setting guide evidence](../content/research/2026-12-25/links-lt-tsukuyomi-author-character-setting-guide.json)
+
 Added Links’ Tsukuyomi Academy creator site, with 24 past chapters, nine creator-published portrait URLs and the note serial. Eight existing character pages link their portraits. Permission for separate artwork use awaits confirmation. [Tsukuyomi Academy source entry](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#links-lt-tsukuyomi-creator-site) · [Chapter archive](https://aihikiyose.com/archive)
 
 Links’ Tsukuyomi Academy adds a set of four school strips. Kawamura’s Yoshida catalog adds a Christmas comic, a Ship of Theseus essay and a comic about neighborhood changes. All four entries link the creator’s original post and public cover. Artwork usage terms await confirmation. [Tsukuyomi Academy](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#links-lt-tsukuyomi-after-a-setback) · [Yoshida Christmas comic](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#kawamura-yoshida-chibi-automated-christmas) · [Ship of Theseus](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#kawamura-yoshida-ship-of-theseus) · [Neighborhood changes](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#kawamura-yoshida-neighborhood-changes)
@@ -529,6 +531,8 @@ Six Gemini side stories by 萤火之森QWQ have been verified, including the cre
 <a id="animations"></a>
 
 ### 🎬 Animation & fan videos
+
+Rechecked all 155 entries due on December 25. The Bilibili API returned updated cumulative likes for 154. One Last Kiss keeps its last valid count and now records this failed check. The full ranking contains 2,959 entries. [Full ranking](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation) · [December 25 snapshot](../content/research/2026-12-25/bilibili-cumulative-likes-december-25-due-catalog.json)
 
 Checked 21 due uploads on December 24. Official cumulative likes were refreshed for 19, and 2 retained their last valid observations with the API failures recorded. The full ranking contains 2,959 uploads. [December 24 snapshot](../content/research/2026-12-24/bilibili-cumulative-likes-december-24-due-catalog.json)
 

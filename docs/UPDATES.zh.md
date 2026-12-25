@@ -462,6 +462,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 
 ### 📖 漫画与连载
 
+补上《月咏学园》五位主要角色的作者设定页。设定页说明了 Monday、マンデリア、ペンタクル、ヤヌス和アクシス的创作来源，也记录了作者对 Monday 独立创作身份的说明。 [月咏学园目录](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#links-lt-tsukuyomi-creator-site) · [设定出处核验](../content/research/2026-12-25/links-lt-tsukuyomi-author-character-setting-guide.json)
+
 补齐りんくす《月咏学园》的作者自建站。可打开过往 24 话、九位角色的肖像原址与 note 连载。八个已收录角色页新增对应肖像出处，图件独立使用条件待核。 [月咏学园作者站条目](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#links-lt-tsukuyomi-creator-site) · [过往漫画](https://aihikiyose.com/archive)
 
 补录りんくす的《月咏学园》四篇学园四格，以及カワムラ的吉田圣诞篇、忒修斯之船随笔和街区见闻。四个条目都附作者原帖与公开封面，图件使用条件持续待核。 [月咏学园](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#links-lt-tsukuyomi-after-a-setback) · [吉田圣诞篇](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-yoshida-chibi-automated-christmas) · [忒修斯之船](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-yoshida-ship-of-theseus) · [街区见闻](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-yoshida-neighborhood-changes)
@@ -529,6 +531,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 <a id="animations"></a>
 
 ### 🎬 动画与视频二创
+
+12 月 25 日复查 155 条到期作品，154 条取得新的 B 站官方累计点赞。《One Last Kiss》保留上次有效值及本次接口失败记录。完整榜单共 2,959 条。 [完整榜单](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation) · [12 月 25 日快照](../content/research/2026-12-25/bilibili-cumulative-likes-december-25-due-catalog.json)
 
 12 月 24 日复查 21 条到期作品，19 条取得新的官方累计点赞，2 条记录接口失败并保留上次有效值。完整榜单共 2,959 条。 [12 月 24 日快照](../content/research/2026-12-24/bilibili-cumulative-likes-december-24-due-catalog.json)
 
