@@ -1,6 +1,7 @@
 import type { SearchResult } from '../lib/directory';
 import { renderCard, type CardData } from './resource-card';
-import { normalizeSearch, isWhaleTopic } from '../lib/search-text';
+import { isWhaleTopic } from '../lib/search-text';
+import { isVideoId, normalizeSearch, queryBucket, searchDirectory } from '../lib/directory-search.mjs';
 
 const form = document.querySelector<HTMLFormElement>('.directory-form')!;
 const box = form.elements.namedItem('q') as HTMLInputElement;
@@ -25,7 +26,9 @@ const scopes = new Map(tabs.map(tab => [tab.dataset.scope!, {
 const cardTemplate = document.querySelector<HTMLTemplateElement>('#directory-card-template')!;
 const pageSize = Number(area.dataset.pageSize);
 const indexURL = new URL(area.dataset.index!, location.href);
+const names = new Set<string>(JSON.parse(document.getElementById('directory-names')!.textContent!));
 let index: Promise<SearchResult[]> | undefined;
+let firstQuery = '';
 let category = '', revision = 0, ranked = false;
 let matches: SearchResult[] | undefined;
 // Astro can emit a module script alongside the first server-rendered card.
@@ -49,6 +52,20 @@ function loadIndex() {
     index = undefined;
     throw error;
   });
+}
+
+async function quickSearch(query: string) {
+  const url = new URL('quick/' + queryBucket(query) + '.json', indexURL);
+  url.search = indexURL.search;
+  const data = await requestJSON(url);
+  const result = data?.results?.[query];
+  if (data?.revision !== indexURL.searchParams.get('v') || !Number.isSafeInteger(result?.total) ||
+      result.total < 0 || !Array.isArray(result.items) || result.items.length !== Math.min(result.total, pageSize) ||
+      !result.items.every((row: CardData) => typeof row?.title === 'string' && typeof row.sourceHref === 'string'
+        && typeof row.href === 'string' && scopes.has(row.categories?.[0]))) {
+    return;
+  }
+  return result as {total: number; items: CardData[]};
 }
 
 async function browse(offset: number) {
@@ -115,6 +132,7 @@ async function refresh(keepFirstPage = false) {
   for (const link of document.querySelectorAll<HTMLAnchorElement>('.language-switch a')) link.search = location.search;
   retry.hidden = true;
   matches = undefined;
+  firstQuery = '';
   more.disabled = false;
   if (keepFirstPage && !query && !category) {
     more.hidden = shown >= Number(area.dataset.total);
@@ -132,20 +150,21 @@ async function refresh(keepFirstPage = false) {
       appendResults(batch.items);
       return;
     }
+    // Only unfiltered first pages are precomputed. If a shortcut is
+    // unavailable or stale, retry against the canonical index transparently.
+    if (!category && !index && (names.has(query) || isVideoId(query))) {
+      const batch = await quickSearch(query).catch(() => undefined);
+      if (request !== revision) return;
+      if (batch) {
+        firstQuery = query;
+        total = batch.total;
+        appendResults(batch.items);
+        return;
+      }
+    }
     const rows = await loadIndex();
     if (request !== revision) return;
-    const terms = query.split(/\s+/).filter(Boolean);
-    matches = rows.filter(row =>
-      (!category || row.categories.some(c => c === category)) && terms.every(term => row.keywords.includes(term)));
-    if (ranked) {
-      matches = matches.filter(row => row.ranking).sort((a,b) => a.ranking!.place - b.ranking!.place);
-    } else {
-      const rank = (row: SearchResult) => {
-        const name = normalizeSearch(row.title);
-        return name === query ? 0 : name.includes(query) ? 1 : 2;
-      };
-      matches.sort((a, b) => rank(a) - rank(b));
-    }
+    matches = searchDirectory(rows, query, category, ranked);
     total = matches.length;
     appendResults(matches.slice(0, pageSize));
   } catch {
@@ -188,6 +207,13 @@ async function showMore() {
   more.disabled = true;
   retry.hidden = true;
   try {
+    if (!matches && firstQuery) {
+      const rows = await loadIndex();
+      if (request !== revision) return;
+      const all = searchDirectory(rows, firstQuery);
+      if (all.length !== total) throw new Error('Directory changed');
+      matches = all;
+    }
     const items = matches ? matches.slice(shown, shown + pageSize) : (await browse(shown)).items;
     if (request === revision) appendResults(items);
   } catch {

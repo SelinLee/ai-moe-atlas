@@ -1,4 +1,5 @@
 import { createHash } from 'node:crypto';
+import { checkQuickResults } from './quick-results-browser.mjs';
 import { chromium } from 'playwright';
 import { readFile } from 'node:fs/promises';
 import { allowsUse } from '../src/lib/usage-policy.mjs';
@@ -191,6 +192,7 @@ try {
     const results = page.locator('.directory-list li');
     const box = page.locator('[name="q"]');
     const index = await (await page.request.get(root + '/collection/index.json')).json();
+    await checkQuickResults(browser, root, index);
     const projectRows = index.filter(row => row.categories.includes('references'));
     const albums = projectRows.filter(row => row.href.includes('/emotes/#'));
     assert.deepEqual(albums.map(row => row.href.split('#')[1]).sort(), emotes.characters.map(c => c.id).sort());

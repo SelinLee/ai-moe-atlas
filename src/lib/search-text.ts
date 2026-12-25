@@ -1,4 +1,5 @@
-export const normalizeSearch = (value: string) => value.normalize('NFKC').toLowerCase();
+import { normalizeSearch } from './directory-search.mjs';
+export { normalizeSearch };
 const aliases = [
   [/\bqwen(?:\d+(?:\.\d+)?)?\b|千问|千問/, 'qwen 千问 千問'],
   [/\bdoubao\b|豆包/, 'doubao 豆包'],

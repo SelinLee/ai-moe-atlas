@@ -5,6 +5,8 @@ import WhaleEntrance from '../../components/WhaleEntrance.astro';
 import Icon from '../../components/Icon.astro';
 import { locales, type Locale } from '../../lib/i18n';
 import { directoryIndex, directoryIndexURL, directoryPageSize as pageSize } from '../../lib/directory';
+import { quickTerms } from '../../lib/quick-results.mjs';
+import { entities, characters } from '../../lib/data';
 import { categories, categoryURL, categoryIcons } from '../../lib/resources';
 import { resourceText } from '../../lib/resource-text';
 import { portalText } from '../../lib/portal-text';
@@ -17,6 +19,7 @@ const n = navigation[lang], rs = resourceText[lang];
 const reading=readingText(lang);
 const url = path(`${lang}/collection/`);
 const rows = directoryIndex(lang);
+const terms = quickTerms(entities, characters);
 ---
 <Layout lang={lang} title={n.directory} description={n.intro} active="resources" route="collection/">
   <header class="directory-heading"><h1>{n.directory}</h1></header>
@@ -49,6 +52,7 @@ const rows = directoryIndex(lang);
       <ul class="directory-list">
         {rows.slice(0, pageSize).map(row => <DirectoryCard row={row} lang={lang}/>)}
       </ul>
+      <script type="application/json" is:inline id="directory-names" set:html={JSON.stringify(terms).replaceAll('<', '\\u003c')}/>
       <template id="directory-card-template"><DirectoryCard lang={lang}/></template>
       <button id="directory-more" class="button secondary" hidden>{n.more}</button>
       <button id="directory-retry" class="button secondary" hidden>{n.retry}</button>
