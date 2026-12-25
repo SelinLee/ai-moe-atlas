@@ -416,6 +416,8 @@ GPT 白竜娘と Claude のチャットスタンプを追加。 [GPT 白竜娘](
 
 ### 🧩 可動モデルとリギング
 
+Alps-Link の Live2D 4形態の固定版設定と署名を可動モデル一覧に追加。Alps-Link、Andersen216、Amywith の Q 肥魚は氵六青のコンパイル済みモデルが一致し、設定とテクスチャは版ごとに確認した。作者の使用説明と Alps-Link の再配布条件は個別に掲載。GPT 龍娘 V4 のモデル設定と Cubism の部品条件、Steam 大肥魚の作者による配信回答も追加した。Steam 版の CC の種類は確認中。 [Live2D の4形態](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#alps-link-four-whale-forms) · [コンパイル済みモデルの比較](../content/research/2026-12-25/liu-qing-live2d-c0120-source-comparison.json) · [GPT 龍娘 V4](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#gpt-dragon-live2d-companion) · [Steam 工房](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#naibai-blue-fat-fish-live2d-workshop)
+
 Sonata1015 の固定版を再確認。DeepSeek、Kimi、Gemini、Grok の想定テクスチャが全件読み込まれ、全9体中8体を確認。Claude は作業台の jsDelivr で2枚が403を返した。GitHub 固定版の元ファイルは記録したハッシュと一致。 [中国モデル](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#sonata-langcore-cn-models) · [米国モデル](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#sonata-langcore-us-models) · [再確認記録](../content/research/2026-12-19/sonata-langcore-pinned-runtime-followup.json)
 
 Sonata1015 の LangCore パック2件、計9体を収録。各リグ、テクスチャ参照、作者の条件を照合。DeepSeek のアイコンを CC BY-NC-SA 4.0 で掲載し、上善无形、ZipZipPipe、Sonata1015 を明記。固定版の実演で GLM、MiniMax、Qwen、GPT の想定テクスチャを全件確認。他の5体は一部の応答が未確認。 [中国モデル5種](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#sonata-langcore-cn-models) · [米国モデル4種](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#sonata-langcore-us-models) · [実演確認](../content/research/2026-12-19/sonata-langcore-pinned-browser-model-checks.json)

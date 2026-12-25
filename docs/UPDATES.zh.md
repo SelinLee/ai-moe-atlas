@@ -416,6 +416,8 @@ Steam 创意工坊的条目已附阿翀与北宅-发布的原封面。 [阿翀�
 
 ### 🧩 可动模型与绑定
 
+补齐 Alps-Link 四套 Live2D 清单和逐套署名，并加入可动模型目录。氵六青的 Q 肥鱼在 Alps-Link、Andersen216 和 Amywith 三个项目中使用相同的编译模型，配置与贴图按各版本核对。Q 肥鱼原作者的使用须知与 Alps-Link 的再分发条款分列。另补齐 GPT 龙娘 V4 的模型清单与 Cubism 组件许可；Steam 大肥鱼条目现可打开作者的直播回复，具体 CC 分支仍待核。 [四套 Live2D](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#alps-link-four-whale-forms) · [编译模型对照](../content/research/2026-12-25/liu-qing-live2d-c0120-source-comparison.json) · [GPT 龙娘 V4](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#gpt-dragon-live2d-companion) · [Steam 工坊](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#naibai-blue-fat-fish-live2d-workshop)
+
 复查小军 Amya 的固定版 LangCore 模型。DeepSeek、Kimi、Gemini 和 Grok 补通过完整贴图检查，现有九款中的八款通过。Claude 的两张贴图在工作台使用的 jsDelivr 返回 403，GitHub 固定版原件已核对哈希。 [中国模型](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#sonata-langcore-cn-models) · [美国模型](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#sonata-langcore-us-models) · [复查记录](../content/research/2026-12-19/sonata-langcore-pinned-runtime-followup.json)
 
 收录小军 Amya 的两套 LangCore 模型，共九款。逐款核对绑定数据、图层文件索引和作者许可。DeepSeek 头像经核可按 CC BY-NC-SA 4.0 展示，附上善无形、ZipZipPipe 和 Sonata1015 署名。固定版试玩中，GLM、MiniMax、Qwen、GPT 的预期贴图均成功加载，另五款仍有贴图响应不完整。 [五款中国模型](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#sonata-langcore-cn-models) · [四款美国模型](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#sonata-langcore-us-models) · [试玩记录](../content/research/2026-12-19/sonata-langcore-pinned-browser-model-checks.json)

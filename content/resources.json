@@ -11260,9 +11260,9 @@
       "url": "https://github.com/ycwycw2020/GPT_Dragon_girl_transformation/blob/257e4051a7bd5ecc87567af7d0fb078af02c97d4/README.md",
       "publisher": "ycwycw2020",
       "summary": {
-        "zh": "独立的 Windows 桌面伴侣，提供待机、工作和点击动作。项目说明角色素材经过 AI 辅助、分层和 Cubism 绑定。",
-        "en": "A standalone Windows companion with idle, work and click interactions. The project documents AI-assisted artwork, layer separation and Cubism rigging.",
-        "ja": "待機、作業、クリック時の動作を備えた Windows 用デスクトップコンパニオン。AI 補助の美術、レイヤー分け、Cubism モデリングを記載。"
+        "zh": "独立 Windows 桌面伴侣，作者说明角色经过分层和 Cubism 绑定。固定版 V4 模型清单指向编译模型、贴图和显示参数。",
+        "en": "A standalone Windows desktop companion. The creator describes a layered Cubism rig. The pinned V4 descriptor points to its compiled model, texture and display parameters.",
+        "ja": "Windows 向けの独立デスクトップペット。作者はレイヤー分けと Cubism バインドを記載し、固定版 V4 の設定にはコンパイル済みモデル、テクスチャ、表示パラメーターがある。"
       },
       "addedAt": "2026-11-08",
       "publicationDate": null,
@@ -11274,17 +11274,38 @@
         "en": "The project specifies no uniform license for its own code and artwork. Cubism and Electron components follow their respective notices.",
         "ja": "自作コードと美術の統一ライセンスは未指定。Cubism と Electron のコンポーネントには個別の規約が適用。"
       },
-      "relations": [],
+      "relations": [
+        {
+          "role": "pinned-model-descriptor",
+          "title": "GPT 龙娘 · dragon-working.model3.json",
+          "url": "https://github.com/ycwycw2020/GPT_Dragon_girl_transformation/blob/257e4051a7bd5ecc87567af7d0fb078af02c97d4/outputs/live2d-model-v4/dragon-working.model3.json"
+        },
+        {
+          "role": "component-terms",
+          "title": "Live2D · Cubism Core license",
+          "url": "https://github.com/ycwycw2020/GPT_Dragon_girl_transformation/blob/257e4051a7bd5ecc87567af7d0fb078af02c97d4/outputs/live2d-preview-v4/vendor/Core/LICENSE.md"
+        },
+        {
+          "role": "component-terms",
+          "title": "Live2D · Cubism Framework license",
+          "url": "https://github.com/ycwycw2020/GPT_Dragon_girl_transformation/blob/257e4051a7bd5ecc87567af7d0fb078af02c97d4/outputs/live2d-preview-v4/vendor/Framework-LICENSE.md"
+        },
+        {
+          "role": "component-notice",
+          "title": "Live2D · Cubism NOTICE",
+          "url": "https://github.com/ycwycw2020/GPT_Dragon_girl_transformation/blob/257e4051a7bd5ecc87567af7d0fb078af02c97d4/outputs/live2d-preview-v4/vendor/NOTICE.md"
+        }
+      ],
       "verification": {
+        "method": "github-rest-tree-and-isolated-headless-google-chrome",
         "result": "metadata-verified",
-        "method": "isolated-headless-google-chrome",
-        "attemptedAt": "2026-11-07T16:03:25.559Z",
         "httpStatus": 200,
-        "scope": "Pinned project documentation and artwork terms checked. No artwork or binaries downloaded."
+        "attemptedAt": "2026-12-25T04:48:56.133Z",
+        "scope": "Verified the fixed Cubism V4 model descriptor, the tree entries it references, and separate Cubism Core and Framework terms. The repository does not specify uniform terms for its own artwork and code."
       },
       "evidence": {
-        "path": "content/research/2026-11-08/gpt-dragon-live2d-companion.json",
-        "sha256": "d6c5c3ff40c64482f36099ed0f5dba6357267c20ce14afdd12e1145d2e7d5642",
+        "path": "content/research/2026-12-25/gpt-dragon-live2d-v4-descriptor-and-terms.json",
+        "sha256": "464bc1b109682ba8f0786ba1ac7fd58934404240ed8e1ee224e03b044bec87a3",
         "kind": "browser-metadata-extract"
       }
     },
@@ -15821,18 +15842,28 @@
           "role": "model-creator-publication",
           "title": "氵六青 · 大肥鱼 Live2D",
           "url": "https://www.bilibili.com/video/BV16yYi69EQT/"
+        },
+        {
+          "role": "pinned-model-descriptor",
+          "title": "Andersen216 · c_0120.model3.json",
+          "url": "https://github.com/Andersen216/dsh-whale-girl-live2d/blob/f977bef508690e75ba6535cd8f4ce18e7f6ba9b0/assets/model/c_0120.model3.json"
+        },
+        {
+          "role": "matching-compiled-model",
+          "title": "Alps-Link · 同一编译模型",
+          "url": "https://github.com/Alps-Link/deepseek-whale-Desktop-pet/blob/be287ab1170c5ffebae181cd6bfc1735edf67102/README.md"
         }
       ],
       "verification": {
+        "method": "github-rest-tree-and-isolated-headless-google-chrome",
         "result": "metadata-verified",
-        "method": "isolated-headless-google-chrome",
-        "attemptedAt": "2026-11-07T17:02:03.852Z",
         "httpStatus": 200,
-        "scope": "Pinned project documentation and artwork terms checked. No artwork or binaries downloaded."
+        "attemptedAt": "2026-12-25T04:53:22.972Z",
+        "scope": "Verified the pinned local model descriptor and the shared SHA-256 of the authored compiled c_0120 model across three integrations. Asset and code guidance remain specific to each published project."
       },
       "evidence": {
-        "path": "content/research/2026-11-08/andersen-whale-live2d.json",
-        "sha256": "e434711b451488f5945037396e426e65cd41b23db77b867d0b92e315924da2f8",
+        "path": "content/research/2026-12-25/andersen-whale-live2d-compiled-model-comparison.json",
+        "sha256": "7bdb846dfbaf3d6c05ca438d32020563df3c04381ee79270c959c1c5bca8204d",
         "kind": "browser-metadata-extract"
       }
     },
@@ -94521,14 +94552,14 @@
         "ja": "大きな魚 Live2D ペット · 4モデル"
       },
       "summary": {
-        "zh": "项目可切换 Q 肥鱼、中肥鱼、成年肥鱼和小肥鱼，独立列出四位模型作者。",
-        "en": "Switches among four BigFish models with separate modeler credits for each.",
-        "ja": "Q・中・成体・小の4モデルを切り替え。各モデルの作者を個別に記載。"
+        "zh": "项目可切换 Q 肥鱼、中肥鱼、成年肥鱼和小肥鱼。四份固定版 Live2D 清单都已核对，并核实 Q 肥鱼与 Andersen216、Amywith 项目使用相同的编译模型。",
+        "en": "Switches among Q, medium, adult and small Fat Fish forms. All four pinned Live2D descriptors were checked. The Q form shares its compiled model with the Andersen216 and Amywith projects.",
+        "ja": "Q・中・成魚・小肥魚の4形態を切り替え可能。4件の固定版 Live2D 設定を照合し、Q 版のコンパイル済みモデルが Andersen216、Amywith の各プロジェクトと同一であることを確認。"
       },
       "rights": {
-        "zh": "MIT 用于代码和文档。Q 肥鱼的仓库再分发条款写明 CC BY-NC-SA 4.0，其余三套按各模型作者公布的条件核对。",
-        "en": "MIT covers code and documentation. The repository specifies CC BY-NC-SA 4.0 for redistribution of Q BigFish. Consult the individual creators’ terms for the other three.",
-        "ja": "コードと文書は MIT。Q 肥魚の再配布はリポジトリで CC BY-NC-SA 4.0 と明記。残る3件は各モデル作者の条件を参照。"
+        "zh": "代码和文档采用 MIT。Q 肥鱼原作者的须知列出商用直播、自印及禁止出售条款。Alps-Link 对仓库内 Q 肥鱼再分发列明 CC BY-NC-SA 4.0，其余三套依各模型作者说明。",
+        "en": "Code and documentation are MIT. The Q model creator’s notice addresses commercial streaming, personal printing and the ban on sale. Alps-Link specifies CC BY-NC-SA 4.0 for its Q model redistribution. The other three forms follow their respective creators’ terms.",
+        "ja": "コードと文書は MIT。Q 版の作者説明に商用配信、自作印刷、販売禁止の条件を記載。Alps-Link は収録した Q 版の再配布を CC BY-NC-SA 4.0 とし、他の3形態は各作者の条件に従う。"
       },
       "publisher": "Alps-Link",
       "url": "https://github.com/Alps-Link/deepseek-whale-Desktop-pet/blob/be287ab1170c5ffebae181cd6bfc1735edf67102/README.md",
@@ -94557,6 +94588,46 @@
           "role": "model-author-release",
           "title": "狐宫静 · Live2D",
           "url": "https://www.bilibili.com/video/BV1yvaT65EGk/"
+        },
+        {
+          "role": "current-pinned-document",
+          "title": "Alps-Link · 最新固定版",
+          "url": "https://github.com/Alps-Link/deepseek-whale-Desktop-pet/blob/908c546d243a67446be90f7ab85a123485965852/README.md"
+        },
+        {
+          "role": "model-author-release",
+          "title": "氵六青 · 大肥鱼 Live2D 模型发布",
+          "url": "https://www.bilibili.com/video/BV16yYi69EQT/"
+        },
+        {
+          "role": "pinned-model-descriptor",
+          "title": "Q 肥鱼 · 氵六青",
+          "url": "https://github.com/Alps-Link/deepseek-whale-Desktop-pet/blob/908c546d243a67446be90f7ab85a123485965852/live2d_viewer/model/c_0120.model3.json"
+        },
+        {
+          "role": "pinned-model-descriptor",
+          "title": "成年肥鱼 · 玹乐喵",
+          "url": "https://github.com/Alps-Link/deepseek-whale-Desktop-pet/blob/908c546d243a67446be90f7ab85a123485965852/live2d_viewer/forms/adult/adult.model3.json"
+        },
+        {
+          "role": "pinned-model-descriptor",
+          "title": "中肥鱼 · Mao绒绒家园",
+          "url": "https://github.com/Alps-Link/deepseek-whale-Desktop-pet/blob/908c546d243a67446be90f7ab85a123485965852/live2d_viewer/forms/medium/medium.model3.json"
+        },
+        {
+          "role": "pinned-model-descriptor",
+          "title": "小肥鱼 · 狐宫静",
+          "url": "https://github.com/Alps-Link/deepseek-whale-Desktop-pet/blob/908c546d243a67446be90f7ab85a123485965852/live2d_viewer/forms/small/small.model3.json"
+        },
+        {
+          "role": "related-live2d-project",
+          "title": "Andersen216 · DeepSeek Harness",
+          "url": "https://github.com/Andersen216/dsh-whale-girl-live2d/blob/f977bef508690e75ba6535cd8f4ce18e7f6ba9b0/README.md"
+        },
+        {
+          "role": "related-live2d-project",
+          "title": "Amywith · 鲸鱼娘直播工作台",
+          "url": "https://github.com/Amywith/whale-girl-live/blob/86f8bc338934fcf1b28af1ced4350a1a9a029fae/README.md"
         }
       ],
       "usage": "source-only",
@@ -94565,16 +94636,16 @@
       "publicationDate": "2026-09-20",
       "publicationDateBasis": "github-repository-created",
       "evidence": {
-        "path": "content/research/2026-11-27/alps-link-four-whale-forms.json",
-        "sha256": "8d69173706fd1b83530533885214d8027fd336eeffb313107b90f2f9e899e113",
+        "path": "content/research/2026-12-25/alps-link-four-live2d-models-december-25.json",
+        "sha256": "bde13123a7473524979fd1a562250f3258b38983398bdce29198e1a9aba4b289",
         "kind": "browser-metadata-extract"
       },
       "verification": {
-        "result": "metadata-verified",
         "method": "github-rest-tree-and-isolated-headless-google-chrome",
-        "attemptedAt": "2026-11-27T11:42:35.025Z",
+        "result": "metadata-verified",
         "httpStatus": 200,
-        "scope": "Pinned documentation and available license or asset notices were verified against Git blobs and SHA-256. The feature and asset statements describe the publishers’ documents."
+        "attemptedAt": "2026-12-25T04:48:56.113Z",
+        "scope": "Verified four pinned descriptors and their repository references, the two separately scoped Q model notices and the shared compiled model evidence."
       }
     },
     {
@@ -97995,6 +98066,11 @@
           "role": "pinned-model-evidence",
           "title": "LICENSE-Live2D.txt",
           "url": "https://github.com/Alps-Link/deepseek-whale-Desktop-pet/blob/be287ab1170c5ffebae181cd6bfc1735edf67102/LICENSE-Live2D.txt"
+        },
+        {
+          "role": "current-pinned-model-descriptor",
+          "title": "Alps-Link · 中肥鱼 最新固定版",
+          "url": "https://github.com/Alps-Link/deepseek-whale-Desktop-pet/blob/908c546d243a67446be90f7ab85a123485965852/live2d_viewer/forms/medium/medium.model3.json"
         }
       ],
       "evidence": {
@@ -98061,6 +98137,11 @@
           "role": "pinned-model-evidence",
           "title": "使用说明.txt",
           "url": "https://github.com/Alps-Link/deepseek-whale-Desktop-pet/blob/be287ab1170c5ffebae181cd6bfc1735edf67102/live2d_viewer/forms/small/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.txt"
+        },
+        {
+          "role": "current-pinned-model-descriptor",
+          "title": "Alps-Link · 小肥鱼 最新固定版",
+          "url": "https://github.com/Alps-Link/deepseek-whale-Desktop-pet/blob/908c546d243a67446be90f7ab85a123485965852/live2d_viewer/forms/small/small.model3.json"
         }
       ],
       "evidence": {
@@ -110213,6 +110294,21 @@
           "role": "rigger-profile",
           "title": "氵六青 · creator profile",
           "url": "https://space.bilibili.com/11272072"
+        },
+        {
+          "role": "pinned-model-descriptor",
+          "title": "Amywith · c_0120.model3.json",
+          "url": "https://github.com/Amywith/whale-girl-live/blob/86f8bc338934fcf1b28af1ced4350a1a9a029fae/%E7%9B%B4%E6%92%AD%E9%A2%84%E8%A7%88/assets/live2d/model/c_0120.model3.json"
+        },
+        {
+          "role": "matching-compiled-model",
+          "title": "Alps-Link · 同一编译模型",
+          "url": "https://github.com/Alps-Link/deepseek-whale-Desktop-pet/blob/be287ab1170c5ffebae181cd6bfc1735edf67102/README.md"
+        },
+        {
+          "role": "model-author-release",
+          "title": "氵六青 · 大肥鱼 Live2D 模型发布",
+          "url": "https://www.bilibili.com/video/BV16yYi69EQT/"
         }
       ],
       "usage": "source-only",
@@ -110221,16 +110317,16 @@
       "publicationDate": "2026-11-01",
       "publicationDateBasis": "github-repository-created",
       "evidence": {
-        "path": "content/research/2026-11-28/amywith-whale-girl-live-workstation.json",
-        "sha256": "3885a9bb5f78dd1baa78d2ab6924a570d1bee23f8f4f0705b768008e45b38e93",
+        "path": "content/research/2026-12-25/amywith-whale-girl-live-workstation-compiled-model-comparison.json",
+        "sha256": "b45a7d61af76a2cda5db0e3ebcb0d8295394c0ba22ee20d9792654bc14aac58c",
         "kind": "browser-metadata-extract"
       },
       "verification": {
-        "result": "metadata-verified",
         "method": "github-rest-tree-and-isolated-headless-google-chrome",
-        "attemptedAt": "2026-11-28T14:15:50.272Z",
+        "result": "metadata-verified",
         "httpStatus": 200,
-        "scope": "Fixed first-party documentation and selected files were checked using Git blob identity and SHA-256 via isolated Chrome."
+        "attemptedAt": "2026-12-25T04:53:22.456Z",
+        "scope": "Verified the pinned local model descriptor and the shared SHA-256 of the authored compiled c_0120 model across three integrations. Asset and code guidance remain specific to each published project."
       }
     },
     {
@@ -214372,9 +214468,9 @@
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3816528748",
       "publisher": "奶白的雪莉",
       "rights": {
-        "zh": "工坊标签要求署名，发布者提到 CC 及直播条件，具体许可类型和转载范围待核。页面列出 ZipZipPipe、绽星、Quietkoe 和方块格子_。",
-        "en": "The Workshop tag requires credit. The publisher mentions CC terms and livestreaming. The license variant and redistribution scope await confirmation. The page lists ZipZipPipe, 绽星, Quietkoe and 方块格子_.",
-        "ja": "ワークショップのタグではクレジットを要求。公開者は CC と配信条件に言及しており、ライセンスの種類と再配布の範囲は確認待ち。ZipZipPipe・绽星・Quietkoe・方块格子_ を記載。"
+        "zh": "工坊标有须署名。发布者回复可在遵守 CC 4.0 条件时直播，具体许可分支和模型文件再分发条件仍待核。",
+        "en": "The Workshop item is tagged Credit Required. The publisher says livestreaming is allowed under CC 4.0 conditions. The specific license variant and model file redistribution terms await confirmation.",
+        "ja": "工房タグはクレジット必須。公開者は CC 4.0 の条件に従った配信を認めている。具体的なライセンスの種類とモデルファイルの再配布条件は確認待ち。"
       },
       "usage": "source-only",
       "downloadable": false,
@@ -214382,16 +214478,16 @@
       "publicationDate": null,
       "publicationDateBasis": null,
       "evidence": {
-        "path": "content/research/2026-12-11/naibai-blue-fat-fish-live2d-workshop.json",
-        "kind": "browser-metadata-extract",
-        "sha256": "2d68f9c292466e5e47785a5d71e7e40fa08b6b420438e745f5d3e2a88734c639"
+        "path": "content/research/2026-12-25/naibai-whale-workshop-livestream-terms-recheck.json",
+        "sha256": "61681db3bc07d1916aade30cc3046a3b1da34d3a38d6ebaf76ad98bcfc1218b3",
+        "kind": "browser-metadata-extract"
       },
       "verification": {
-        "result": "metadata-verified",
         "method": "isolated-headless-google-chrome",
+        "result": "metadata-verified",
         "httpStatus": 200,
-        "attemptedAt": "2026-12-11T09:11:25.173Z",
-        "scope": "The original video description and the official Workshop item agree on the exact publication URL. Workshop title, publisher, credits and publisher-hosted preview have been checked."
+        "attemptedAt": "2026-12-25T04:50:01.504Z",
+        "scope": "The Workshop author allows livestreaming under the stated CC 4.0 conditions. The author reply does not specify the license variant, and the item’s Workshop tag requires credit."
       },
       "relations": [
         {
@@ -214403,6 +214499,11 @@
           "role": "uploader-demonstration",
           "title": "蓝色大肥鱼live2d",
           "url": "https://www.bilibili.com/video/BV1rxp86jEer/"
+        },
+        {
+          "role": "publisher-livestream-license-reply",
+          "title": "奶白的雪莉 · 直播使用回复",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3816528748#comment_568174540165908201"
         }
       ]
     },
@@ -215862,6 +215963,16 @@
           "role": "related-live2d-integration",
           "title": "Andersen216 · Live2D for DeepSeek Harness",
           "url": "https://github.com/Andersen216/dsh-whale-girl-live2d/blob/f977bef508690e75ba6535cd8f4ce18e7f6ba9b0/README.md"
+        },
+        {
+          "role": "related-live2d-integration",
+          "title": "Alps-Link · Q 肥鱼",
+          "url": "https://github.com/Alps-Link/deepseek-whale-Desktop-pet/blob/be287ab1170c5ffebae181cd6bfc1735edf67102/README.md"
+        },
+        {
+          "role": "related-live2d-integration",
+          "title": "Amywith · 鲸鱼娘直播工作台",
+          "url": "https://github.com/Amywith/whale-girl-live/blob/86f8bc338934fcf1b28af1ced4350a1a9a029fae/README.md"
         }
       ]
     },

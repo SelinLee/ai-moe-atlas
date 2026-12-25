@@ -1,0 +1,128 @@
+{
+  "url": "https://github.com/ycwycw2020/GPT_Dragon_girl_transformation/blob/257e4051a7bd5ecc87567af7d0fb078af02c97d4/README.md",
+  "publisher": "ycwycw2020",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-25T04:48:56.133Z",
+  "scope": "Verified the fixed Cubism V4 model descriptor, the tree entries it references, and separate Cubism Core and Framework terms. The repository does not specify uniform terms for its own artwork and code.",
+  "pinnedDocument": {
+    "url": "https://github.com/ycwycw2020/GPT_Dragon_girl_transformation/blob/257e4051a7bd5ecc87567af7d0fb078af02c97d4/README.md",
+    "rawUrl": "https://raw.githubusercontent.com/ycwycw2020/GPT_Dragon_girl_transformation/257e4051a7bd5ecc87567af7d0fb078af02c97d4/README.md",
+    "commit": "257e4051a7bd5ecc87567af7d0fb078af02c97d4",
+    "sourceSha256": "ddb8fef7e381e5d3e1b584121cc4302372ebfa80dc9196551776715d5949d3c3"
+  },
+  "relatedDocuments": [],
+  "findings": {
+    "artwork": "AI-assisted, layered and rigged with Cubism",
+    "ownCodeAndArt": "No uniform project license specified",
+    "thirdParty": "Separate Cubism and Electron notices"
+  },
+  "method": "github-rest-tree-and-isolated-headless-google-chrome",
+  "previousEvidence": {
+    "path": "content/research/2026-11-08/gpt-dragon-live2d-companion.json",
+    "sha256": "d6c5c3ff40c64482f36099ed0f5dba6357267c20ce14afdd12e1145d2e7d5642",
+    "kind": "browser-metadata-extract"
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "url": "https://github.com/ycwycw2020/GPT_Dragon_girl_transformation/blob/257e4051a7bd5ecc87567af7d0fb078af02c97d4/README.md",
+      "rawUrl": "https://raw.githubusercontent.com/ycwycw2020/GPT_Dragon_girl_transformation/257e4051a7bd5ecc87567af7d0fb078af02c97d4/README.md",
+      "commit": "257e4051a7bd5ecc87567af7d0fb078af02c97d4",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-25T04:48:56.200Z",
+      "gitBlobSha": "52407d4e203a169952d565d51cb1711216c228e1",
+      "sourceSha256": "ddb8fef7e381e5d3e1b584121cc4302372ebfa80dc9196551776715d5949d3c3",
+      "bytes": 14759
+    },
+    {
+      "path": "outputs/live2d-model-v4/dragon-working.model3.json",
+      "url": "https://github.com/ycwycw2020/GPT_Dragon_girl_transformation/blob/257e4051a7bd5ecc87567af7d0fb078af02c97d4/outputs/live2d-model-v4/dragon-working.model3.json",
+      "rawUrl": "https://raw.githubusercontent.com/ycwycw2020/GPT_Dragon_girl_transformation/257e4051a7bd5ecc87567af7d0fb078af02c97d4/outputs/live2d-model-v4/dragon-working.model3.json",
+      "commit": "257e4051a7bd5ecc87567af7d0fb078af02c97d4",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-25T04:48:56.133Z",
+      "gitBlobSha": "ea6d0bcf2ed73fdb25f9700b1b9e7223ee833b72",
+      "sourceSha256": "b18196b004fc7943e97ffd26b614e75b9529c909f1a9d7560c0c26c0e93468b3",
+      "bytes": 336
+    },
+    {
+      "path": "outputs/live2d-preview-v4/vendor/Core/LICENSE.md",
+      "url": "https://github.com/ycwycw2020/GPT_Dragon_girl_transformation/blob/257e4051a7bd5ecc87567af7d0fb078af02c97d4/outputs/live2d-preview-v4/vendor/Core/LICENSE.md",
+      "rawUrl": "https://raw.githubusercontent.com/ycwycw2020/GPT_Dragon_girl_transformation/257e4051a7bd5ecc87567af7d0fb078af02c97d4/outputs/live2d-preview-v4/vendor/Core/LICENSE.md",
+      "commit": "257e4051a7bd5ecc87567af7d0fb078af02c97d4",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-25T04:48:56.068Z",
+      "gitBlobSha": "4139d4f3b286105705790e02aba8539fc6150020",
+      "sourceSha256": "b81e37048010ef1d336106151201a0323c3309cae44aecdedf57831fe88fa991",
+      "bytes": 520
+    },
+    {
+      "path": "outputs/live2d-preview-v4/vendor/Framework-LICENSE.md",
+      "url": "https://github.com/ycwycw2020/GPT_Dragon_girl_transformation/blob/257e4051a7bd5ecc87567af7d0fb078af02c97d4/outputs/live2d-preview-v4/vendor/Framework-LICENSE.md",
+      "rawUrl": "https://raw.githubusercontent.com/ycwycw2020/GPT_Dragon_girl_transformation/257e4051a7bd5ecc87567af7d0fb078af02c97d4/outputs/live2d-preview-v4/vendor/Framework-LICENSE.md",
+      "commit": "257e4051a7bd5ecc87567af7d0fb078af02c97d4",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-25T04:48:56.073Z",
+      "gitBlobSha": "bd0be75fcb069330a86ed9eeee73b56c2056e044",
+      "sourceSha256": "7ed849bff1e6499aa7cd882e47d246ddbbe06817c1e84cb974df949488302614",
+      "bytes": 2234
+    },
+    {
+      "path": "outputs/live2d-preview-v4/vendor/NOTICE.md",
+      "url": "https://github.com/ycwycw2020/GPT_Dragon_girl_transformation/blob/257e4051a7bd5ecc87567af7d0fb078af02c97d4/outputs/live2d-preview-v4/vendor/NOTICE.md",
+      "rawUrl": "https://raw.githubusercontent.com/ycwycw2020/GPT_Dragon_girl_transformation/257e4051a7bd5ecc87567af7d0fb078af02c97d4/outputs/live2d-preview-v4/vendor/NOTICE.md",
+      "commit": "257e4051a7bd5ecc87567af7d0fb078af02c97d4",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-25T04:48:56.010Z",
+      "gitBlobSha": "ebe735dd5a95ad5519cfc1f18c3e996522b93d1d",
+      "sourceSha256": "fa72aa00a7bf8b98a7617a9d67a3530a9fe23705808163cf54ca799398b22fbc",
+      "bytes": 1509
+    },
+    {
+      "path": "outputs/dragon-companion-app-v4/package.json",
+      "url": "https://github.com/ycwycw2020/GPT_Dragon_girl_transformation/blob/257e4051a7bd5ecc87567af7d0fb078af02c97d4/outputs/dragon-companion-app-v4/package.json",
+      "rawUrl": "https://raw.githubusercontent.com/ycwycw2020/GPT_Dragon_girl_transformation/257e4051a7bd5ecc87567af7d0fb078af02c97d4/outputs/dragon-companion-app-v4/package.json",
+      "commit": "257e4051a7bd5ecc87567af7d0fb078af02c97d4",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-25T04:48:56.009Z",
+      "gitBlobSha": "660eac6c3c25cf25f9bab26562dbfda3311d6245",
+      "sourceSha256": "23182c5136d997baeafc75716359719d094e15462b13cdfedd7b65c4b29ae2e1",
+      "bytes": 545
+    }
+  ],
+  "models": [
+    {
+      "path": "outputs/live2d-model-v4/dragon-working.model3.json",
+      "definitionVersion": 3,
+      "files": [
+        {
+          "kind": "Moc",
+          "name": "dragon-working.moc3",
+          "gitBlobSha": "57cdd93d22c0cc5515bb870299ccee5828e553ae"
+        },
+        {
+          "kind": "Textures",
+          "name": "dragon-working.2048/texture_00.png",
+          "gitBlobSha": "52d5f1ed51564f9cacc88550f0e6ea59abd9ae25"
+        },
+        {
+          "kind": "DisplayInfo",
+          "name": "dragon-working.cdi3.json",
+          "gitBlobSha": "90724182dc1b91b0fd961a1858287783108f8f11"
+        }
+      ],
+      "groups": [
+        {
+          "Target": "Parameter",
+          "Name": "EyeBlink",
+          "Ids": []
+        },
+        {
+          "Target": "Parameter",
+          "Name": "LipSync",
+          "Ids": []
+        }
+      ]
+    }
+  ]
+}

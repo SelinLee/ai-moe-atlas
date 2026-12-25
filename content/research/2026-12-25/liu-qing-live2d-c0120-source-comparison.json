@@ -1,0 +1,241 @@
+{
+  "method": "github-rest-tree-and-isolated-headless-google-chrome",
+  "creator": "氵六青",
+  "creatorPublication": "https://www.bilibili.com/video/BV16yYi69EQT/",
+  "creatorPublicationEvidence": {
+    "path": "content/research/2026-12-11/bv16yyi69eqt.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "f5b67e9ea001acabdc29b655f428414eaddc920a8e97c15aacc4da73191932af"
+  },
+  "accessedAt": "2026-12-25T04:53:24.595Z",
+  "compiledModelSha256": "37d62cc7ebe2fe93350c934a2c023aac44e306833f63d83a130c005e2945ce1c",
+  "projects": [
+    {
+      "key": "alps",
+      "repo": "Alps-Link/deepseek-whale-Desktop-pet",
+      "revision": "908c546d243a67446be90f7ab85a123485965852",
+      "assets": [
+        {
+          "role": "compiled-model",
+          "path": "live2d_viewer/model/c_0120.moc3",
+          "url": "https://github.com/Alps-Link/deepseek-whale-Desktop-pet/blob/908c546d243a67446be90f7ab85a123485965852/live2d_viewer/model/c_0120.moc3",
+          "rawUrl": "https://raw.githubusercontent.com/Alps-Link/deepseek-whale-Desktop-pet/908c546d243a67446be90f7ab85a123485965852/live2d_viewer/model/c_0120.moc3",
+          "commit": "908c546d243a67446be90f7ab85a123485965852",
+          "gitBlobSha": "f7723451826a56f5f19a482a9c6d6c48c27b1f95",
+          "sourceSha256": "37d62cc7ebe2fe93350c934a2c023aac44e306833f63d83a130c005e2945ce1c",
+          "bytes": 2119552,
+          "httpStatus": 200,
+          "accessedAt": "2026-12-25T04:53:24.012Z",
+          "format": "moc3"
+        },
+        {
+          "role": "descriptor",
+          "path": "live2d_viewer/model/c_0120.model3.json",
+          "url": "https://github.com/Alps-Link/deepseek-whale-Desktop-pet/blob/908c546d243a67446be90f7ab85a123485965852/live2d_viewer/model/c_0120.model3.json",
+          "rawUrl": "https://raw.githubusercontent.com/Alps-Link/deepseek-whale-Desktop-pet/908c546d243a67446be90f7ab85a123485965852/live2d_viewer/model/c_0120.model3.json",
+          "commit": "908c546d243a67446be90f7ab85a123485965852",
+          "gitBlobSha": "35cd864433b3b2544541ea7d79d83b737e1854b8",
+          "sourceSha256": "9b95e635fd34db7dda31b22b5e3962ce4ee299b16194ba06fe09891717fdfc23",
+          "bytes": 4827,
+          "httpStatus": 200,
+          "accessedAt": "2026-12-25T04:53:22.184Z"
+        },
+        {
+          "role": "model-texture",
+          "path": "live2d_viewer/model/c_0120.2048/texture_00.png",
+          "url": "https://github.com/Alps-Link/deepseek-whale-Desktop-pet/blob/908c546d243a67446be90f7ab85a123485965852/live2d_viewer/model/c_0120.2048/texture_00.png",
+          "rawUrl": "https://raw.githubusercontent.com/Alps-Link/deepseek-whale-Desktop-pet/908c546d243a67446be90f7ab85a123485965852/live2d_viewer/model/c_0120.2048/texture_00.png",
+          "commit": "908c546d243a67446be90f7ab85a123485965852",
+          "gitBlobSha": "775eb680810ab5b19b3e14eb3d07e68ae0ab51ee",
+          "sourceSha256": "bc0dec8d37d78d976b5740e42372d376cc37d6be08a280986e9cdc8750f0bcef",
+          "bytes": 1627237,
+          "httpStatus": 200,
+          "accessedAt": "2026-12-25T04:53:24.595Z",
+          "format": "png",
+          "width": 2048,
+          "height": 2048
+        },
+        {
+          "role": "model-texture",
+          "path": "live2d_viewer/model/c_0120.2048/texture_01.png",
+          "url": "https://github.com/Alps-Link/deepseek-whale-Desktop-pet/blob/908c546d243a67446be90f7ab85a123485965852/live2d_viewer/model/c_0120.2048/texture_01.png",
+          "rawUrl": "https://raw.githubusercontent.com/Alps-Link/deepseek-whale-Desktop-pet/908c546d243a67446be90f7ab85a123485965852/live2d_viewer/model/c_0120.2048/texture_01.png",
+          "commit": "908c546d243a67446be90f7ab85a123485965852",
+          "gitBlobSha": "f12c3654a3b737ef397a229ab7e88839945317f2",
+          "sourceSha256": "76242402d9b8909f71d9551b50b0a3e4264f055488566b73a53ee0860a3c95c3",
+          "bytes": 85955,
+          "httpStatus": 200,
+          "accessedAt": "2026-12-25T04:53:22.856Z",
+          "format": "png",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "role": "terms",
+          "path": "使用须知.txt",
+          "url": "https://github.com/Alps-Link/deepseek-whale-Desktop-pet/blob/908c546d243a67446be90f7ab85a123485965852/%E4%BD%BF%E7%94%A8%E9%A1%BB%E7%9F%A5.txt",
+          "rawUrl": "https://raw.githubusercontent.com/Alps-Link/deepseek-whale-Desktop-pet/908c546d243a67446be90f7ab85a123485965852/%E4%BD%BF%E7%94%A8%E9%A1%BB%E7%9F%A5.txt",
+          "commit": "908c546d243a67446be90f7ab85a123485965852",
+          "gitBlobSha": "ca669e830cd4f20a3725a9c043372094e186c5e4",
+          "sourceSha256": "830b7ff7b9f5f9b04350107c1f15f6ee5ba0b02b6941ec8e516550b53a63356c",
+          "bytes": 207,
+          "httpStatus": 200,
+          "accessedAt": "2026-12-25T04:53:22.184Z"
+        }
+      ]
+    },
+    {
+      "key": "andersen",
+      "repo": "Andersen216/dsh-whale-girl-live2d",
+      "revision": "f977bef508690e75ba6535cd8f4ce18e7f6ba9b0",
+      "assets": [
+        {
+          "role": "compiled-model",
+          "path": "assets/model/c_0120.moc3",
+          "url": "https://github.com/Andersen216/dsh-whale-girl-live2d/blob/f977bef508690e75ba6535cd8f4ce18e7f6ba9b0/assets/model/c_0120.moc3",
+          "rawUrl": "https://raw.githubusercontent.com/Andersen216/dsh-whale-girl-live2d/f977bef508690e75ba6535cd8f4ce18e7f6ba9b0/assets/model/c_0120.moc3",
+          "commit": "f977bef508690e75ba6535cd8f4ce18e7f6ba9b0",
+          "gitBlobSha": "f7723451826a56f5f19a482a9c6d6c48c27b1f95",
+          "sourceSha256": "37d62cc7ebe2fe93350c934a2c023aac44e306833f63d83a130c005e2945ce1c",
+          "bytes": 2119552,
+          "httpStatus": 200,
+          "accessedAt": "2026-12-25T04:53:24.232Z",
+          "format": "moc3"
+        },
+        {
+          "role": "descriptor",
+          "path": "assets/model/c_0120.model3.json",
+          "url": "https://github.com/Andersen216/dsh-whale-girl-live2d/blob/f977bef508690e75ba6535cd8f4ce18e7f6ba9b0/assets/model/c_0120.model3.json",
+          "rawUrl": "https://raw.githubusercontent.com/Andersen216/dsh-whale-girl-live2d/f977bef508690e75ba6535cd8f4ce18e7f6ba9b0/assets/model/c_0120.model3.json",
+          "commit": "f977bef508690e75ba6535cd8f4ce18e7f6ba9b0",
+          "gitBlobSha": "806841b2ce12e83a9c519a82acf1955cefceeb98",
+          "sourceSha256": "bd651c1d5aaa00ec6993fb6c96af953cfb4f2f8c4e8439fa4429a08b538fad0a",
+          "bytes": 2526,
+          "httpStatus": 200,
+          "accessedAt": "2026-12-25T04:53:22.972Z"
+        },
+        {
+          "role": "model-texture",
+          "path": "assets/model/c_0120.2048/texture_00.png",
+          "url": "https://github.com/Andersen216/dsh-whale-girl-live2d/blob/f977bef508690e75ba6535cd8f4ce18e7f6ba9b0/assets/model/c_0120.2048/texture_00.png",
+          "rawUrl": "https://raw.githubusercontent.com/Andersen216/dsh-whale-girl-live2d/f977bef508690e75ba6535cd8f4ce18e7f6ba9b0/assets/model/c_0120.2048/texture_00.png",
+          "commit": "f977bef508690e75ba6535cd8f4ce18e7f6ba9b0",
+          "gitBlobSha": "23c11f584dca5c06dcc58a8d3506ed6b331c25f5",
+          "sourceSha256": "d74a8b7ed11f17f086afd22935d27d869b7d6fc19e94486b21445de19483fc0a",
+          "bytes": 1768051,
+          "httpStatus": 200,
+          "accessedAt": "2026-12-25T04:53:23.945Z",
+          "format": "png",
+          "width": 2048,
+          "height": 2048
+        },
+        {
+          "role": "model-texture",
+          "path": "assets/model/c_0120.2048/texture_01.png",
+          "url": "https://github.com/Andersen216/dsh-whale-girl-live2d/blob/f977bef508690e75ba6535cd8f4ce18e7f6ba9b0/assets/model/c_0120.2048/texture_01.png",
+          "rawUrl": "https://raw.githubusercontent.com/Andersen216/dsh-whale-girl-live2d/f977bef508690e75ba6535cd8f4ce18e7f6ba9b0/assets/model/c_0120.2048/texture_01.png",
+          "commit": "f977bef508690e75ba6535cd8f4ce18e7f6ba9b0",
+          "gitBlobSha": "63b455ac958dafbad806f8c3f5b319709a7d46bd",
+          "sourceSha256": "39a6da7736cbae495494be1dde515874a2e4fe72c21f399c47da33924b3d43b9",
+          "bytes": 90177,
+          "httpStatus": 200,
+          "accessedAt": "2026-12-25T04:53:22.901Z",
+          "format": "png",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "role": "terms",
+          "path": "NOTICE.md",
+          "url": "https://github.com/Andersen216/dsh-whale-girl-live2d/blob/f977bef508690e75ba6535cd8f4ce18e7f6ba9b0/NOTICE.md",
+          "rawUrl": "https://raw.githubusercontent.com/Andersen216/dsh-whale-girl-live2d/f977bef508690e75ba6535cd8f4ce18e7f6ba9b0/NOTICE.md",
+          "commit": "f977bef508690e75ba6535cd8f4ce18e7f6ba9b0",
+          "gitBlobSha": "76991dba4cbb5dcb9138b53de2502af087505361",
+          "sourceSha256": "4061aba792ca744ac6ec148d03116a5d601d6c7268bf1f1c6c5f0c00ae60980e",
+          "bytes": 2659,
+          "httpStatus": 200,
+          "accessedAt": "2026-12-25T04:53:22.387Z"
+        }
+      ]
+    },
+    {
+      "key": "amywith",
+      "repo": "Amywith/whale-girl-live",
+      "revision": "86f8bc338934fcf1b28af1ced4350a1a9a029fae",
+      "assets": [
+        {
+          "role": "compiled-model",
+          "path": "直播预览/assets/live2d/model/c_0120.moc3",
+          "url": "https://github.com/Amywith/whale-girl-live/blob/86f8bc338934fcf1b28af1ced4350a1a9a029fae/%E7%9B%B4%E6%92%AD%E9%A2%84%E8%A7%88/assets/live2d/model/c_0120.moc3",
+          "rawUrl": "https://raw.githubusercontent.com/Amywith/whale-girl-live/86f8bc338934fcf1b28af1ced4350a1a9a029fae/%E7%9B%B4%E6%92%AD%E9%A2%84%E8%A7%88/assets/live2d/model/c_0120.moc3",
+          "commit": "86f8bc338934fcf1b28af1ced4350a1a9a029fae",
+          "gitBlobSha": "f7723451826a56f5f19a482a9c6d6c48c27b1f95",
+          "sourceSha256": "37d62cc7ebe2fe93350c934a2c023aac44e306833f63d83a130c005e2945ce1c",
+          "bytes": 2119552,
+          "httpStatus": 200,
+          "accessedAt": "2026-12-25T04:53:23.950Z",
+          "format": "moc3"
+        },
+        {
+          "role": "descriptor",
+          "path": "直播预览/assets/live2d/model/c_0120.model3.json",
+          "url": "https://github.com/Amywith/whale-girl-live/blob/86f8bc338934fcf1b28af1ced4350a1a9a029fae/%E7%9B%B4%E6%92%AD%E9%A2%84%E8%A7%88/assets/live2d/model/c_0120.model3.json",
+          "rawUrl": "https://raw.githubusercontent.com/Amywith/whale-girl-live/86f8bc338934fcf1b28af1ced4350a1a9a029fae/%E7%9B%B4%E6%92%AD%E9%A2%84%E8%A7%88/assets/live2d/model/c_0120.model3.json",
+          "commit": "86f8bc338934fcf1b28af1ced4350a1a9a029fae",
+          "gitBlobSha": "3101cefe5a47f457f1f8c64f41dd037ca4b716e0",
+          "sourceSha256": "962273b4c594250bbb3d5ed45083ea66b9cf7dece0fdd58148f2ca02009b9ccd",
+          "bytes": 14053,
+          "httpStatus": 200,
+          "accessedAt": "2026-12-25T04:53:22.456Z"
+        },
+        {
+          "role": "model-texture",
+          "path": "直播预览/assets/live2d/model/c_0120.2048/texture_00.png",
+          "url": "https://github.com/Amywith/whale-girl-live/blob/86f8bc338934fcf1b28af1ced4350a1a9a029fae/%E7%9B%B4%E6%92%AD%E9%A2%84%E8%A7%88/assets/live2d/model/c_0120.2048/texture_00.png",
+          "rawUrl": "https://raw.githubusercontent.com/Amywith/whale-girl-live/86f8bc338934fcf1b28af1ced4350a1a9a029fae/%E7%9B%B4%E6%92%AD%E9%A2%84%E8%A7%88/assets/live2d/model/c_0120.2048/texture_00.png",
+          "commit": "86f8bc338934fcf1b28af1ced4350a1a9a029fae",
+          "gitBlobSha": "23c11f584dca5c06dcc58a8d3506ed6b331c25f5",
+          "sourceSha256": "d74a8b7ed11f17f086afd22935d27d869b7d6fc19e94486b21445de19483fc0a",
+          "bytes": 1768051,
+          "httpStatus": 200,
+          "accessedAt": "2026-12-25T04:53:24.286Z",
+          "format": "png",
+          "width": 2048,
+          "height": 2048
+        },
+        {
+          "role": "model-texture",
+          "path": "直播预览/assets/live2d/model/c_0120.2048/texture_01.png",
+          "url": "https://github.com/Amywith/whale-girl-live/blob/86f8bc338934fcf1b28af1ced4350a1a9a029fae/%E7%9B%B4%E6%92%AD%E9%A2%84%E8%A7%88/assets/live2d/model/c_0120.2048/texture_01.png",
+          "rawUrl": "https://raw.githubusercontent.com/Amywith/whale-girl-live/86f8bc338934fcf1b28af1ced4350a1a9a029fae/%E7%9B%B4%E6%92%AD%E9%A2%84%E8%A7%88/assets/live2d/model/c_0120.2048/texture_01.png",
+          "commit": "86f8bc338934fcf1b28af1ced4350a1a9a029fae",
+          "gitBlobSha": "63b455ac958dafbad806f8c3f5b319709a7d46bd",
+          "sourceSha256": "39a6da7736cbae495494be1dde515874a2e4fe72c21f399c47da33924b3d43b9",
+          "bytes": 90177,
+          "httpStatus": 200,
+          "accessedAt": "2026-12-25T04:53:22.835Z",
+          "format": "png",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "role": "terms",
+          "path": "直播预览/assets/live2d/模型使用须知.txt",
+          "url": "https://github.com/Amywith/whale-girl-live/blob/86f8bc338934fcf1b28af1ced4350a1a9a029fae/%E7%9B%B4%E6%92%AD%E9%A2%84%E8%A7%88/assets/live2d/%E6%A8%A1%E5%9E%8B%E4%BD%BF%E7%94%A8%E9%A1%BB%E7%9F%A5.txt",
+          "rawUrl": "https://raw.githubusercontent.com/Amywith/whale-girl-live/86f8bc338934fcf1b28af1ced4350a1a9a029fae/%E7%9B%B4%E6%92%AD%E9%A2%84%E8%A7%88/assets/live2d/%E6%A8%A1%E5%9E%8B%E4%BD%BF%E7%94%A8%E9%A1%BB%E7%9F%A5.txt",
+          "commit": "86f8bc338934fcf1b28af1ced4350a1a9a029fae",
+          "gitBlobSha": "c7efb42c5800a973f2ef64418179f46306333684",
+          "sourceSha256": "11a09fc7bb10176ef479d71302ff32c9ed30f7b959caea0c97bd95eaae56e515",
+          "bytes": 201,
+          "httpStatus": 200,
+          "accessedAt": "2026-12-25T04:53:22.503Z"
+        }
+      ]
+    }
+  ],
+  "findings": [
+    "Three compiled c_0120.moc3 files have identical SHA-256 digests.",
+    "The Andersen216 and Amywith texture files match each other. The Alps-Link texture files and the three descriptors differ.",
+    "The embedded core match does not establish that textures, added motions or permissions are interchangeable."
+  ]
+}
