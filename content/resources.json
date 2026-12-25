@@ -2039,9 +2039,9 @@
       "url": "https://github.com/isKage/desk-llm-pet/blob/63ba636e7f504e1c0705bc0215e6408aa2988478/README.md",
       "publisher": "isKage",
       "summary": {
-        "zh": "支持对话、余额显示及插件扩展的大肥鱼桌宠。",
-        "en": "A Fat Fish companion with chat, balance display and plugin support.",
-        "ja": "会話、残高表示、プラグインに対応する大きな魚のデスクトップペット。"
+        "zh": "isKage 的 Windows 与 macOS 桌宠，支持对话、余额气泡、动画和插件。固定版说明将桌宠动画归于 PC2005-cloud 的 dsh-pet。",
+        "en": "isKage’s Windows and macOS pet supports chat, balance bubbles, animation and plugins. The pinned readme credits PC2005-cloud’s dsh-pet for the animations.",
+        "ja": "isKage の Windows・macOS 向けデスクトップペット。会話、残高表示、アニメーション、プラグインに対応し、固定版の説明でアニメーションの出典を PC2005-cloud の dsh-pet と明記。"
       },
       "addedAt": "2026-11-07",
       "publicationDate": null,
@@ -2049,21 +2049,42 @@
       "usage": "source-only",
       "downloadable": false,
       "rights": {
-        "zh": "角色图像的具体来源与复用条件仍待核验。",
-        "en": "Artwork provenance and reuse terms still need verification.",
-        "ja": "キャラクター画像の出典と再利用条件は確認待ち。"
+        "zh": "项目代码标为 MIT。动画沿用 dsh-pet 的素材来源和单独使用条件，角色图像独立转载许可待核。",
+        "en": "The project labels the code MIT. Animations follow dsh-pet’s separately documented asset terms. Separate reuse of the character art awaits confirmation.",
+        "ja": "コードは MIT。アニメーションには dsh-pet が明記する素材ごとの条件が適用され、キャラクター画像の個別転載条件は確認待ち。"
       },
-      "relations": [],
+      "relations": [
+        {
+          "role": "upstream-animation-project",
+          "title": "PC2005-cloud · dsh-pet",
+          "url": "https://github.com/PC2005-cloud/dsh-pet/blob/29a5af50f60a63caeeace66a514f47ed3198d0fa/README.md"
+        },
+        {
+          "role": "code-terms",
+          "title": "isKage · MIT LICENSE",
+          "url": "https://github.com/isKage/desk-llm-pet/blob/63ba636e7f504e1c0705bc0215e6408aa2988478/LICENSE"
+        },
+        {
+          "role": "asset-documentation",
+          "title": "isKage · 自定义图标与动画",
+          "url": "https://github.com/isKage/desk-llm-pet/blob/63ba636e7f504e1c0705bc0215e6408aa2988478/docs/guide/customize.md"
+        },
+        {
+          "role": "creator-release",
+          "title": "DeskLLMPet · v1.2.0",
+          "url": "https://github.com/isKage/desk-llm-pet/releases/tag/v1.2.0"
+        }
+      ],
       "verification": {
-        "result": "metadata-verified",
         "method": "isolated-headless-google-chrome",
-        "attemptedAt": "2026-11-07T13:39:38.550Z",
+        "result": "metadata-verified",
         "httpStatus": 200,
-        "scope": "Pinned project document inspected. No asset files ingested."
+        "attemptedAt": "2026-12-25T04:06:00.948Z",
+        "scope": "Verified the pinned README, software license, author-declared animation upstream and existing screenshot."
       },
       "evidence": {
-        "path": "content/research/2026-11-07/desk-llm-pet.json",
-        "sha256": "e0472dd73376f949e2dcb656ae21eeddd19e7c7071d123328baf6bb76bd200fa",
+        "path": "content/research/2026-12-25/desk-llm-pet-animation-source-and-license.json",
+        "sha256": "3d34450baa69e2091109c69479f1575c81a6af7d0298878ef91b4e03babc5ff5",
         "kind": "browser-metadata-extract"
       }
     },
@@ -6356,6 +6377,16 @@
           "role": "upstream-artwork-terms",
           "title": "ZipZipPipe · 大肥鱼形象使用说明",
           "url": "https://www.bilibili.com/opus/1247156596114456581"
+        },
+        {
+          "role": "documented-derivative",
+          "title": "DeskLLMPet · isKage",
+          "url": "https://github.com/isKage/desk-llm-pet/blob/63ba636e7f504e1c0705bc0215e6408aa2988478/README.md"
+        },
+        {
+          "role": "documented-derivative",
+          "title": "鲸鱼娘桌宠 · Slime-J Windows 版",
+          "url": "https://github.com/Slime-J/dafeiyu-pet/blob/d3b9f046610290002b328a1713cf3785f30a452b/README.md"
         }
       ],
       "verification": {
@@ -191564,6 +191595,11 @@
           "role": "pet-manifest",
           "title": "gmskywalker · Codex pet.json",
           "url": "https://github.com/gmskywalker/deepseek-fat-fish-codex-pet/blob/277403bcc97e4c23e612c84a27ac4ee81fab99d8/deepseek-fat-fish/pet.json"
+        },
+        {
+          "role": "documented-derivative",
+          "title": "大肥鱼互动桌宠 · 大肥鱼、汐绮和小知",
+          "url": "https://github.com/JXC240/whale-desktop-pet/blob/40def5f72ebbbad4752fa3b7887f9fb824cdc55b/README.md"
         }
       ],
       "evidence": {
@@ -247206,11 +247242,148 @@
         "httpStatus": 200,
         "scope": "Creator revision, pinned image bytes, exact seasonal license statement and third-party markings verified."
       }
+    },
+    {
+      "id": "jxc240-whale-desktop-pet",
+      "category": "interactive",
+      "title": {
+        "zh": "大肥鱼互动桌宠 · 大肥鱼、汐绮和小知",
+        "en": "Whale Desktop Pet · Fat Fish, Xiqi and Xiaozhi",
+        "ja": "大肥魚デスクトップペット · 大肥魚、汐綺、小知"
+      },
+      "publisher": "JXC240",
+      "url": "https://github.com/JXC240/whale-desktop-pet/blob/40def5f72ebbbad4752fa3b7887f9fb824cdc55b/README.md",
+      "sourceTitle": "大肥鱼互动桌宠",
+      "summary": {
+        "zh": "Windows 桌宠包含大肥鱼、汐绮和 GPT 主题小知。作者目录列出汐绮十套服装，并提供三人动作预览和高清对照。",
+        "en": "The Windows pet includes Fat Fish, Xiqi and the GPT-inspired Xiaozhi. Its creator lists ten outfits for Xiqi and provides a three-character animation preview and a high-resolution comparison.",
+        "ja": "Windows 向けの大肥魚、汐綺、GPT をモチーフにした小知の3人。作者の説明に汐綺の衣装10種、3人の動作プレビュー、高精細版の比較を掲載。"
+      },
+      "rights": {
+        "zh": "作者注明大肥鱼基础画稿与动作来自 gmskywalker 的非商业同人项目。汐绮、小知和组合预览的独立展示、改编与转载许可待核。",
+        "en": "The creator credits gmskywalker’s noncommercial fan project for Fat Fish’s base art and motions. Separate display, adaptation and redistribution terms for Xiqi, Xiaozhi and the combined preview await confirmation.",
+        "ja": "大肥魚の基本の絵と動きは gmskywalker の非商用ファン作品に由来すると作者が明記。汐綺、小知、合同プレビューの個別掲載・改変・転載条件は確認待ち。"
+      },
+      "publicationDate": "2026-12-04",
+      "publicationDateBasis": "github-release",
+      "addedAt": "2026-12-25",
+      "evidence": {
+        "path": "content/research/2026-12-25/jxc240-whale-desktop-pet.json",
+        "sha256": "91fd9148460a8db660fdf8ae7707959606bdf1245f660a7702015bf96b2a57dc",
+        "kind": "browser-metadata-extract"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "relations": [
+        {
+          "role": "upstream-character-and-motion",
+          "title": "gmskywalker · 大肥鱼桌宠",
+          "url": "https://github.com/gmskywalker/deepseek-fat-fish-codex-pet/blob/277403bcc97e4c23e612c84a27ac4ee81fab99d8/README.md"
+        },
+        {
+          "role": "creative-attribution",
+          "title": "JXC240 · 素材署名",
+          "url": "https://github.com/JXC240/whale-desktop-pet/blob/40def5f72ebbbad4752fa3b7887f9fb824cdc55b/README.md#素材署名"
+        },
+        {
+          "role": "creator-release",
+          "title": "JXC240 · v1.14.1",
+          "url": "https://github.com/JXC240/whale-desktop-pet/releases/tag/v1.14.1"
+        },
+        {
+          "role": "creator-outfit-preview",
+          "title": "JXC240 · 汐绮四套服装",
+          "url": "https://github.com/JXC240/whale-desktop-pet/blob/40def5f72ebbbad4752fa3b7887f9fb824cdc55b/docs/four-new-skins.webp"
+        },
+        {
+          "role": "creator-artwork-comparison",
+          "title": "JXC240 · 汐绮高清对照",
+          "url": "https://github.com/JXC240/whale-desktop-pet/blob/40def5f72ebbbad4752fa3b7887f9fb824cdc55b/docs/xiqi-hd.png"
+        }
+      ],
+      "verification": {
+        "method": "isolated-headless-google-chrome",
+        "result": "metadata-verified",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-25T04:06:01.055Z",
+        "scope": "Verified the pinned creator README, related upstream project, exact preview file and release metadata."
+      }
+    },
+    {
+      "id": "slime-j-dafeiyu-pet",
+      "category": "interactive",
+      "title": {
+        "zh": "鲸鱼娘桌宠 · Slime-J Windows 版",
+        "en": "Whale Girl Desktop Pet · Slime-J Windows Edition",
+        "ja": "クジラ娘デスクトップペット · Slime-J の Windows 版"
+      },
+      "publisher": "Slime-J",
+      "url": "https://github.com/Slime-J/dafeiyu-pet/blob/d3b9f046610290002b328a1713cf3785f30a452b/README.md",
+      "sourceTitle": "鲸鱼娘桌宠（大肥鱼）",
+      "summary": {
+        "zh": "Windows 10/11 透明三视图桌宠，作者文档列出对话、拖拽和 QQ 桥。素材说明记录了从 dsh-pet 转换为透明 WebP 的动画，并可打开固定版待机样本。",
+        "en": "The Windows 10/11 pet uses a transparent turnaround-based design. Its documentation describes chat, dragging and a QQ bridge. The credits trace converted WebP animations to dsh-pet, with a pinned idle sample.",
+        "ja": "Windows 10/11 用の透過三面図デスクトップペット。会話、ドラッグ、QQ 連携を作者が記載し、dsh-pet から変換した透過 WebP のクレジットと固定版の待機サンプルを公開。"
+      },
+      "rights": {
+        "zh": "Slime-J 将项目代码标为 MIT。转换动画沿用上游 dsh-pet 的素材条件，角色设计及独立图件的再分发许可另行核对。",
+        "en": "Slime-J labels the code MIT. Converted animation follows dsh-pet’s upstream asset terms. Separate redistribution of the character artwork awaits confirmation.",
+        "ja": "Slime-J はコードを MIT と明記。変換したアニメーションには上流の dsh-pet の素材条件が適用され、キャラクター画像の個別再配布条件は確認待ち。"
+      },
+      "publicationDate": "2026-12-22",
+      "publicationDateBasis": "github-release",
+      "addedAt": "2026-12-25",
+      "evidence": {
+        "path": "content/research/2026-12-25/slime-j-dafeiyu-pet.json",
+        "sha256": "212e892351ad7e9e746bcf9d1f77faaf9bc0d11c26b20ba98e3a27b1ca355ac1",
+        "kind": "browser-metadata-extract"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "relations": [
+        {
+          "role": "upstream-animation-project",
+          "title": "PC2005-cloud · dsh-pet",
+          "url": "https://github.com/PC2005-cloud/dsh-pet/blob/29a5af50f60a63caeeace66a514f47ed3198d0fa/README.md"
+        },
+        {
+          "role": "cited-original-project",
+          "title": "1190fasheqi · dafeiyu-pet",
+          "url": "https://github.com/1190fasheqi/dafeiyu-pet"
+        },
+        {
+          "role": "code-terms",
+          "title": "Slime-J · MIT LICENSE",
+          "url": "https://github.com/Slime-J/dafeiyu-pet/blob/d3b9f046610290002b328a1713cf3785f30a452b/LICENSE"
+        },
+        {
+          "role": "animation-credits",
+          "title": "Slime-J · CREDITS.md",
+          "url": "https://github.com/Slime-J/dafeiyu-pet/blob/d3b9f046610290002b328a1713cf3785f30a452b/dafeiyu-pet/CREDITS.md"
+        },
+        {
+          "role": "creator-animation-sample",
+          "title": "Slime-J · 待机呼吸休闲",
+          "url": "https://github.com/Slime-J/dafeiyu-pet/blob/d3b9f046610290002b328a1713cf3785f30a452b/dafeiyu-pet/anim/%E5%BE%85%E6%9C%BA%E5%91%BC%E5%90%B8%E4%BC%91%E9%97%B2.webp"
+        },
+        {
+          "role": "creator-release",
+          "title": "Slime-J · v1.0.0",
+          "url": "https://github.com/Slime-J/dafeiyu-pet/releases/tag/v1.0.0"
+        }
+      ],
+      "verification": {
+        "method": "isolated-headless-google-chrome",
+        "result": "metadata-verified",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-25T04:06:01.043Z",
+        "scope": "Verified pinned project documentation, upstream credits, code terms, public release and an exact WebP sample."
+      }
     }
   ],
   "interactiveStarEvidence": {
-    "path": "content/research/2026-12-17/github-interactive-stars-thinking-dial.json",
-    "sha256": "f2ab902d12dd6b03fc1c0e058f79469f727ea5ee1b29585d20049cdce118ced9",
+    "path": "content/research/2026-12-25/github-interactive-stars-december-25-whale-pets.json",
+    "sha256": "52b0788803e85638ade2c4c46c44c842df8b45344e15bed45cad42ee4de78af6",
     "kind": "browser-metadata-extract"
   }
 }

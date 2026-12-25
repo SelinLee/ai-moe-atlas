@@ -742,6 +742,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 
 ### 🐾 桌宠与交互项目
 
+补齐 DeskLLMPet 的动画出处。isKage 在固定版说明中标明动画来自 PC2005-cloud 的 dsh-pet，并提供自定义图标与动画文档。收录 JXC240 的三角色互动桌宠和 Slime-J 鲸鱼娘桌宠，分别关联 gmskywalker 与 dsh-pet。三人公开预览和待机 WebP 保留作者固定版入口，图件的独立使用条件另行核对。 [DeskLLMPet](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#desk-llm-pet) · [JXC240 三角色桌宠](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#jxc240-whale-desktop-pet) · [Slime-J 鲸鱼娘桌宠](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#slime-j-dafeiyu-pet) · [署名与核验](../content/research/2026-12-25/desk-llm-pet-animation-source-and-license.json)
+
 JMCAI Comfypet 桌宠补上作者在 ClawHub 的配套技能入口。发布者将技能标为 MIT-0，桌宠图件的转载条件仍待核。 [桌宠条目](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#allen-jmc-comfypet) · [发布者核验](../content/research/2026-12-20/jmcai-comfypet-publisher-skill-source.json)
 
 AI Work Pet 更新到发布者固定版，条目接入大肥鱼分层重制演示的原投稿封面。独立无头 Chrome 打开了大肥鱼、白龙娘、花花娘和猫娘四个入口，并观察到角色贴图和渲染画布。旧版文档、预览和 MIT 许可保留出处。 [AI Work Pet](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#hhxk-browser-ai-work-pet) · [新版核验](../content/research/2026-12-19/hhxk-ai-work-pet-four-character-runtime-and-demo.json)

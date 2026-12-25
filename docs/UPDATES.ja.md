@@ -742,6 +742,8 @@ Claude の短編やインタラクティブ動画、カバーを含む27件を�
 
 ### 🐾 ペット・インタラクティブ作品
 
+isKage の固定版 README とカスタマイズ資料で、DeskLLMPet のアニメーションが PC2005-cloud の dsh-pet に由来することを確認。JXC240 の3人のデスクトップペットと Slime-J のクジラ娘を追加し、それぞれ gmskywalker と dsh-pet へ関連付けた。3人のプレビューと待機 WebP は作者の固定版へ案内し、画像の個別利用条件は確認中。 [DeskLLMPet](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#desk-llm-pet) · [JXC240 のデスクトップペット](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#jxc240-whale-desktop-pet) · [Slime-J のクジラ娘](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#slime-j-dafeiyu-pet) · [クレジットと出典](../content/research/2026-12-25/desk-llm-pet-animation-source-and-license.json)
+
 JMCAI Comfypet の項目に、公開元が ClawHub に掲載する連携スキルを追加。スキルは MIT-0 と表示されています。ペット画像の転載条件は引き続き確認中です。 [デスクトップペット](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#allen-jmc-comfypet) · [公開記録](../content/research/2026-12-20/jmcai-comfypet-publisher-skill-source.json)
 
 AI Work Pet を作者の固定版に更新し、大肥魚のレイヤー再制作を紹介する元投稿カバーに接続。独立したヘッドレス Chrome で大肥魚、白竜娘、花花娘、猫娘を開き、テクスチャ応答とキャンバスを確認。旧版の文書、プレビュー、MIT 文書にも案内。 [AI Work Pet](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#hhxk-browser-ai-work-pet) · [固定版と実演の確認](../content/research/2026-12-19/hhxk-ai-work-pet-four-character-runtime-and-demo.json)
