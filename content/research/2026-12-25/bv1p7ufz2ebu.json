@@ -1,0 +1,43 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1P7Ufz2EBu/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1P7Ufz2EBu",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-25T05:22:59.851Z",
+  "scope": "Official upload metadata, publisher description and declared cover checked. Music and character credits follow their particular sources.",
+  "sourceSha256": "e272aefe25eb03e08a2a527d7d422b5d8eba1ce7958aebbeaf453c38987802d0",
+  "descriptionSha256": "f845f2e834556413c7f292f9b6199ed20b5f5465d87808f481f72a7b3e48c354",
+  "metadata": {
+    "bvid": "BV1P7Ufz2EBu",
+    "title": "【漫画GPT×Grok】番外-GPT与Grok的爱恨情仇",
+    "owner": {
+      "name": "努力的potato_",
+      "mid": 3632320512789031
+    },
+    "pubdate": 1797847239,
+    "duration": 157
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/ac963afcb17a5bb672a7615944422743649d7225.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-25T05:23:00.253Z",
+    "width": 1586,
+    "height": 892,
+    "format": "jpeg",
+    "bytes": 344418,
+    "sha256": "b7155c54e1e79e5e8d51b05ecfe38e7289dfa7512066c84384d5682f7da63a0f"
+  },
+  "credits": {
+    "links": [
+      {
+        "role": "credited-design-series",
+        "title": "ZipZipPipe · AI娘化",
+        "url": "https://www.pixiv.net/artworks/148186519"
+      }
+    ],
+    "design": [
+      "ZipZipPipe"
+    ]
+  }
+}

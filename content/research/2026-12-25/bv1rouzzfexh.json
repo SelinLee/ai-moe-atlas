@@ -1,0 +1,40 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1RoUZzFEXh/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1RoUZzFEXh",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-25T05:23:01.766Z",
+  "scope": "Official upload metadata, publisher description and declared cover checked. Music and character credits follow their particular sources.",
+  "sourceSha256": "415dbee8fb5b732e3893adee8b5c34095807e0c4f436ef7e1287ef7813d3ceae",
+  "descriptionSha256": "2a1f80da424df31397d5cb9cb673bcd757faadc1d91bdeef065d76c6a6549d9c",
+  "metadata": {
+    "bvid": "BV1RoUZzFEXh",
+    "title": "大肥鱼观察日志：一只野生大肥鱼的一天【迪普西可野生大肥鱼自然保护区】【万粉特辑】",
+    "owner": {
+      "name": "鱼女仆小满",
+      "mid": 3747574481685179
+    },
+    "pubdate": 1797819037,
+    "duration": 147
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/db603d9a4b8aa9d1aa255780a7a435e5fa660513.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-25T05:23:02.127Z",
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "bytes": 278396,
+    "sha256": "7fc4239c6ec9da9c640da105b56b5b582db194d06df1181802750ebc72adab1f"
+  },
+  "credits": {
+    "links": [
+      {
+        "role": "related-series-episode",
+        "title": "大肥鱼观察日志 · 交流沟通",
+        "url": "https://www.bilibili.com/video/BV12ykfzvEpZ/"
+      }
+    ]
+  }
+}

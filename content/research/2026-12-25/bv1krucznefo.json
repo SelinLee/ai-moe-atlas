@@ -1,0 +1,61 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1kRUCzNEfo/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kRUCzNEfo",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-25T05:22:53.210Z",
+  "scope": "Official upload metadata, publisher description and declared cover checked. Music and character credits follow their particular sources.",
+  "sourceSha256": "961db03f40e5d0cbb7e65437b75ba7d3a5b6b8288c83b8c98498b3ef4a420112",
+  "descriptionSha256": "4fbef04ec9106796ebd024a0bc95b02eefd33da3cb137e59e068fdbac50c5d36",
+  "metadata": {
+    "bvid": "BV1kRUCzNEfo",
+    "title": "我说想看雪，没说要这么大一条啊？！【圣诞手书二创】",
+    "owner": {
+      "name": "哈基科技",
+      "mid": 3707062397700195
+    },
+    "pubdate": 1798020000,
+    "duration": 31
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/80bcecfd5d92addce4d2526afb04a7521e757d7a.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-25T05:22:53.686Z",
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "bytes": 473144,
+    "sha256": "bc9cce4703297fecf61b885d36d2d949f446e69872d12fffbdf2652944480499"
+  },
+  "credits": {
+    "links": [
+      {
+        "role": "credited-music-video",
+        "title": "Mitchie M feat. 初音ミク · 好き！雪！本気マジック",
+        "url": "https://www.youtube.com/watch?v=79N1O0lF0GY"
+      },
+      {
+        "role": "project-homepage",
+        "title": "路墨 · Lumo",
+        "url": "https://lumoswitch.com/"
+      }
+    ],
+    "music": [
+      "Mitchie M feat. 初音ミク · 好き！雪！本気マジック"
+    ]
+  },
+  "upstream": {
+    "name": "youtube",
+    "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D79N1O0lF0GY&format=json",
+    "status": 200,
+    "observedAt": "2026-12-25T05:26:19.989Z",
+    "sha256": "9a430768e645243602353e16f888734a3aacbc9451a7aff3d1d6650d096e2f35",
+    "data": {
+      "title": "【SNOW MIKU 公式曲】好き！雪！本気マジック feat. 初音ミク【Mitchie M】",
+      "author_name": "Mitchie M",
+      "author_url": "https://www.youtube.com/@MitchieM",
+      "provider_name": "YouTube"
+    }
+  }
+}

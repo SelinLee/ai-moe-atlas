@@ -5795,7 +5795,13 @@
         "en": "Original post and credits only. Review the character, music and video terms separately.",
         "ja": "原投稿とクレジットを掲載。キャラクター、音楽、動画の利用条件は個別に確認。"
       },
-      "relations": [],
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "ぴんくのゆり_official",
+          "url": "https://space.bilibili.com/3546878085957791"
+        }
+      ],
       "verification": {
         "result": "metadata-verified",
         "method": "isolated-headless-google-chrome",
@@ -74804,9 +74810,9 @@
       "url": "https://www.bilibili.com/video/BV1nqWh6QEXZ/",
       "publisher": "黑猫勇者",
       "summary": {
-        "zh": "社区拟人二创，保留原投稿和官方累计点赞观测。",
-        "en": "Community personification fan work, with original upload and official cumulative like observation.",
-        "ja": "コミュニティ擬人化二次創作。原投稿と公式累計いいね観測を掲載。"
+        "zh": "黑猫勇者的鲸鱼娘与大小姐短片，简介引用 armin阿明明的《举起小猫桑多涅》作为灵感。",
+        "en": "黑猫勇者’s Whale Girl and heiress short cites armin阿明明’s “Lifting Kitten Sandrone” as inspiration.",
+        "ja": "黑猫勇者のクジラ娘とお嬢様の短編。概要欄が armin阿明明の「举起小猫桑多涅」を着想元として挙げています。"
       },
       "rights": {
         "zh": "链接原投稿；角色、音乐及图片等逐件复用条件依作者说明。",
@@ -74823,6 +74829,11 @@
           "role": "creator-profile",
           "title": "黑猫勇者",
           "url": "https://space.bilibili.com/69180811"
+        },
+        {
+          "role": "cited-inspiration",
+          "title": "armin阿明明 · 举起小猫桑多涅",
+          "url": "https://www.bilibili.com/video/BV1nfNc6nEGg/"
         }
       ],
       "addedAt": "2026-11-25",
@@ -248083,6 +248094,818 @@
           "url": "https://www.bilibili.com/opus/1231977657712771073"
         }
       ]
+    },
+    {
+      "id": "bv1t5uszoexh",
+      "category": "animation",
+      "subtype": "mv",
+      "bvid": "BV1t5USzoExh",
+      "title": {
+        "zh": "跨洋夜班车 · GPT 的圣诞来信",
+        "en": "Transoceanic Night Bus · A Christmas Letter from GPT",
+        "ja": "大洋横断の夜行バス · GPT からのクリスマス便り"
+      },
+      "sourceTitle": "【程序化动画-AI MV 大赛】跨洋夜班车｜来自GPT的圣诞来信",
+      "url": "https://www.bilibili.com/video/BV1t5USzoExh/",
+      "publisher": "桃桃の大肥鱼",
+      "summary": {
+        "zh": "桃桃の大肥鱼发表程序化绘制的 GPT 白龙与小鲸鱼 MV，简介注明共 41 个镜头，并署名宇多田光的原曲。",
+        "en": "桃桃の大肥鱼 pairs a GPT white dragon with a little whale in a programmatically drawn MV. The description lists 41 shots and credits Hikaru Utada’s recording.",
+        "ja": "桃桃の大肥鱼が GPT の白竜と小さなクジラをプログラム描画で映像化。概要欄に41カットと宇多田ヒカルの原曲を記載しています。"
+      },
+      "addedAt": "2026-12-25",
+      "publicationDate": "2026-12-23",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-23T05:38:46.000Z",
+      "usage": "source-only",
+      "downloadable": false,
+      "rights": {
+        "zh": "保留投稿、封面及署名链接。角色、音乐和视频的使用条件以各自来源为准。",
+        "en": "Links to the upload, cover and credits. Check the separate terms for the character artwork, music and video.",
+        "ja": "投稿、カバー、クレジットへ案内します。キャラクター画像、楽曲、動画の利用条件は各出典をご確認ください。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "桃桃の大肥鱼",
+          "url": "https://space.bilibili.com/1956986471"
+        },
+        {
+          "role": "original-music-release",
+          "title": "宇多田ヒカル · Merry Christmas Mr. Lawrence - FYI",
+          "url": "https://music.apple.com/jp/album/merry-christmas-mr-lawrence-fyi/1442949085?i=1442949367&uo=4"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-25/bv1t5uszoexh.json",
+        "sha256": "7e33ef12f14828895b7a57ba180ff78a6ab2f7397a931f55a94305ff60e4db6a",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-25T05:22:27.585Z",
+        "httpStatus": 200,
+        "scope": "Uploader, publication time, credits and publisher-declared cover verified."
+      },
+      "likes": {
+        "count": 19,
+        "observedAt": "2026-12-25T05:22:27.585Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1t5USzoExh",
+        "evidence": {
+          "path": "content/research/2026-12-25/bilibili-cumulative-likes-december-25-holiday-and-series.json",
+          "sha256": "d0cc1e6e5648d0dd6a932c804ce4b30e21fd1e43231f8a0ad809cbec3ac422c3",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1zcuyzhexs",
+      "category": "animation",
+      "subtype": "story",
+      "bvid": "BV1ZCUyzhExs",
+      "title": {
+        "zh": "小肥鱼的打工日记 · 冬至",
+        "en": "Little Fat Fish’s Work Diary · Winter Solstice",
+        "ja": "ちび魚のお仕事日記 · 冬至"
+      },
+      "sourceTitle": "小鱼：我要过冬至。【HiShorts! × updream AI短片大赛-动画单元】",
+      "url": "https://www.bilibili.com/video/BV1ZCUyzhExs/",
+      "publisher": "小肥鱼在打工",
+      "summary": {
+        "zh": "打工日记第 59 天。小肥鱼、小白和小吉聊起冬至的饺子与汤圆，简介注明主要使用 updream 制作。",
+        "en": "On day 59, Little Fat Fish and her companions talk about dumplings and tangyuan for the winter solstice. The uploader credits updream as the main production tool.",
+        "ja": "お仕事日記59日目。ちび魚たちが冬至の餃子と湯圓について話します。制作には主に updream を使用したと記載されています。"
+      },
+      "addedAt": "2026-12-25",
+      "publicationDate": "2026-12-22",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-22T14:56:43.000Z",
+      "usage": "source-only",
+      "downloadable": false,
+      "rights": {
+        "zh": "保留投稿、封面及署名链接。角色、音乐和视频的使用条件以各自来源为准。",
+        "en": "Links to the upload, cover and credits. Check the separate terms for the character artwork, music and video.",
+        "ja": "投稿、カバー、クレジットへ案内します。キャラクター画像、楽曲、動画の利用条件は各出典をご確認ください。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "小肥鱼在打工",
+          "url": "https://space.bilibili.com/630922438"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-25/bv1zcuyzhexs.json",
+        "sha256": "c96fc892684d5e6535c66862719be23940dcea1c2ebaa863719336a991f5b66e",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-25T05:22:28.423Z",
+        "httpStatus": 200,
+        "scope": "Uploader, publication time, credits and publisher-declared cover verified."
+      },
+      "likes": {
+        "count": 2032,
+        "observedAt": "2026-12-25T05:22:28.423Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ZCUyzhExs",
+        "evidence": {
+          "path": "content/research/2026-12-25/bilibili-cumulative-likes-december-25-holiday-and-series.json",
+          "sha256": "d0cc1e6e5648d0dd6a932c804ce4b30e21fd1e43231f8a0ad809cbec3ac422c3",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv14bcwzve5m",
+      "category": "animation",
+      "subtype": "story",
+      "bvid": "BV14bCwzVE5m",
+      "title": {
+        "zh": "大肥鱼过圣诞",
+        "en": "Fat Fish Celebrates Christmas",
+        "ja": "大きな魚のクリスマス"
+      },
+      "sourceTitle": "大肥鱼过圣诞",
+      "url": "https://www.bilibili.com/video/BV14bCwzVE5m/",
+      "publisher": "舞漫月华",
+      "summary": {
+        "zh": "舞漫月华的圣诞短片。简介交代了台本、静帧生成与剪辑过程。",
+        "en": "舞漫月华’s Christmas short. The description outlines scripting, still generation and editing.",
+        "ja": "舞漫月华のクリスマス短編。概要欄に台本、静止画の生成、編集の手順があります。"
+      },
+      "addedAt": "2026-12-25",
+      "publicationDate": "2026-12-05",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-05T15:31:55.000Z",
+      "usage": "source-only",
+      "downloadable": false,
+      "rights": {
+        "zh": "保留投稿、封面及署名链接。角色、音乐和视频的使用条件以各自来源为准。",
+        "en": "Links to the upload, cover and credits. Check the separate terms for the character artwork, music and video.",
+        "ja": "投稿、カバー、クレジットへ案内します。キャラクター画像、楽曲、動画の利用条件は各出典をご確認ください。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "舞漫月华",
+          "url": "https://space.bilibili.com/7199522"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-25/bv14bcwzve5m.json",
+        "sha256": "3405ff1074f2811fd98c418fe832a839d51a9b03de74b9b2161b67a13f91766c",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-25T05:22:30.412Z",
+        "httpStatus": 200,
+        "scope": "Uploader, publication time, credits and publisher-declared cover verified."
+      },
+      "likes": {
+        "count": 8,
+        "observedAt": "2026-12-25T05:22:30.412Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV14bCwzVE5m",
+        "evidence": {
+          "path": "content/research/2026-12-25/bilibili-cumulative-likes-december-25-holiday-and-series.json",
+          "sha256": "d0cc1e6e5648d0dd6a932c804ce4b30e21fd1e43231f8a0ad809cbec3ac422c3",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv17ksnzxefr",
+      "category": "animation",
+      "subtype": "op",
+      "bvid": "BV17kSNzXEfR",
+      "title": {
+        "zh": "蓝色大肥鱼 · 圣诞夜的星星",
+        "en": "Blue Fat Fish · Stars on Christmas Eve",
+        "ja": "青い大きな魚 · 聖夜の星"
+      },
+      "sourceTitle": "《蓝色大肥鱼》圣诞特别片头《圣诞夜的星星》",
+      "url": "https://www.bilibili.com/video/BV17kSNzXEfR/",
+      "publisher": "芝麻凛故事馆",
+      "summary": {
+        "zh": "芝麻凛故事馆用静止系插画片头介绍《蓝色大肥鱼》已经登场的角色。",
+        "en": "芝麻凛故事馆 introduces the Blue Fat Fish cast in an opening built around still illustrations.",
+        "ja": "芝麻凛故事馆が静止画を使ったオープニングで「青い大きな魚」の登場人物を紹介します。"
+      },
+      "addedAt": "2026-12-25",
+      "publicationDate": "2026-12-22",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-22T04:35:21.000Z",
+      "usage": "source-only",
+      "downloadable": false,
+      "rights": {
+        "zh": "保留投稿、封面及署名链接。角色、音乐和视频的使用条件以各自来源为准。",
+        "en": "Links to the upload, cover and credits. Check the separate terms for the character artwork, music and video.",
+        "ja": "投稿、カバー、クレジットへ案内します。キャラクター画像、楽曲、動画の利用条件は各出典をご確認ください。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "芝麻凛故事馆",
+          "url": "https://space.bilibili.com/12184399"
+        },
+        {
+          "role": "series-episode",
+          "title": "蓝色大肥鱼 · 第 7 集",
+          "url": "https://www.bilibili.com/video/BV1XFUVz8EBT/"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-25/bv17ksnzxefr.json",
+        "sha256": "7ef4aa42444210d410d68409a5e87800ba7783e2c7094492a8d092f7f1444210",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-25T05:22:31.534Z",
+        "httpStatus": 200,
+        "scope": "Uploader, publication time, credits and publisher-declared cover verified."
+      },
+      "likes": {
+        "count": 10,
+        "observedAt": "2026-12-25T05:22:31.534Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV17kSNzXEfR",
+        "evidence": {
+          "path": "content/research/2026-12-25/bilibili-cumulative-likes-december-25-holiday-and-series.json",
+          "sha256": "d0cc1e6e5648d0dd6a932c804ce4b30e21fd1e43231f8a0ad809cbec3ac422c3",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1yeuczuegs",
+      "category": "animation",
+      "subtype": "story",
+      "bvid": "BV1YeUCzUEGS",
+      "title": {
+        "zh": "小圆的米饭圣诞树",
+        "en": "Little Yuan’s Rice Christmas Tree",
+        "ja": "小円のご飯で作ったクリスマスツリー"
+      },
+      "sourceTitle": "圣诞夜⭐，老爹给小圆准备了米饭圣诞树🎄🍚🍒",
+      "url": "https://www.bilibili.com/video/BV1YeUCzUEGS/",
+      "publisher": "大肥鱼鯨圓圓",
+      "summary": {
+        "zh": "大肥鱼鯨圓圓发布的圣诞短片。题名把圣诞树与记号性的白饭合在一起。",
+        "en": "A Christmas short from 大肥鱼鯨圓圓 that brings together a Christmas tree and the character’s rice motif.",
+        "ja": "大肥鱼鯨圓圓のクリスマス短編。タイトルに、クリスマスツリーとおなじみのご飯が登場します。"
+      },
+      "addedAt": "2026-12-25",
+      "publicationDate": "2026-12-23",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-23T03:05:00.000Z",
+      "usage": "source-only",
+      "downloadable": false,
+      "rights": {
+        "zh": "保留投稿、封面及署名链接。角色、音乐和视频的使用条件以各自来源为准。",
+        "en": "Links to the upload, cover and credits. Check the separate terms for the character artwork, music and video.",
+        "ja": "投稿、カバー、クレジットへ案内します。キャラクター画像、楽曲、動画の利用条件は各出典をご確認ください。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "大肥鱼鯨圓圓",
+          "url": "https://space.bilibili.com/3747577933597291"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-25/bv1yeuczuegs.json",
+        "sha256": "197b0f8997fb354046642db3a31c9bd6fb28bb43085d2be6b48a4851230c90e6",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-25T05:22:40.051Z",
+        "httpStatus": 200,
+        "scope": "Uploader, publication time, credits and publisher-declared cover verified."
+      },
+      "likes": {
+        "count": 731,
+        "observedAt": "2026-12-25T05:22:40.051Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YeUCzUEGS",
+        "evidence": {
+          "path": "content/research/2026-12-25/bilibili-cumulative-likes-december-25-holiday-and-series.json",
+          "sha256": "d0cc1e6e5648d0dd6a932c804ce4b30e21fd1e43231f8a0ad809cbec3ac422c3",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1krucznefo",
+      "category": "animation",
+      "subtype": "mv",
+      "bvid": "BV1kRUCzNEfo",
+      "title": {
+        "zh": "大鳕预报 · 路墨与大肥鱼",
+        "en": "Snow and Cod Forecast · Lumo and Fat Fish",
+        "ja": "大ダラ予報 · Lumo と大きな魚"
+      },
+      "sourceTitle": "我说想看雪，没说要这么大一条啊？！【圣诞手书二创】",
+      "url": "https://www.bilibili.com/video/BV1kRUCzNEfo/",
+      "publisher": "哈基科技",
+      "summary": {
+        "zh": "哈基科技的路墨与大肥鱼手书，简介列出 Mitchie M 的《好き！雪！本気マジック》作原曲，说明另做了双宠接唱、音效和字幕。",
+        "en": "哈基科技 credits Mitchie M’s “好き！雪！本気マジック” and describes creating a duet, sound effects and subtitles.",
+        "ja": "哈基科技の Lumo と大きな魚の手描き動画。原曲は Mitchie M の「好き！雪！本気マジック」で、デュエット・効果音・字幕を制作したと記載しています。"
+      },
+      "addedAt": "2026-12-25",
+      "publicationDate": "2026-12-23",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-23T10:00:00.000Z",
+      "usage": "source-only",
+      "downloadable": false,
+      "rights": {
+        "zh": "保留投稿、封面及署名链接。角色、音乐和视频的使用条件以各自来源为准。",
+        "en": "Links to the upload, cover and credits. Check the separate terms for the character artwork, music and video.",
+        "ja": "投稿、カバー、クレジットへ案内します。キャラクター画像、楽曲、動画の利用条件は各出典をご確認ください。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "哈基科技",
+          "url": "https://space.bilibili.com/3707062397700195"
+        },
+        {
+          "role": "credited-music-video",
+          "title": "Mitchie M feat. 初音ミク · 好き！雪！本気マジック",
+          "url": "https://www.youtube.com/watch?v=79N1O0lF0GY"
+        },
+        {
+          "role": "project-homepage",
+          "title": "路墨 · Lumo",
+          "url": "https://lumoswitch.com/"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-25/bv1krucznefo.json",
+        "sha256": "553e5779f4ebd508e2f015c2113286dc9fd09bed36a10c9829059194b1dd972b",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-25T05:22:53.210Z",
+        "httpStatus": 200,
+        "scope": "Uploader, publication time, credits and publisher-declared cover verified."
+      },
+      "likes": {
+        "count": 1494,
+        "observedAt": "2026-12-25T05:22:53.210Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kRUCzNEfo",
+        "evidence": {
+          "path": "content/research/2026-12-25/bilibili-cumulative-likes-december-25-holiday-and-series.json",
+          "sha256": "d0cc1e6e5648d0dd6a932c804ce4b30e21fd1e43231f8a0ad809cbec3ac422c3",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1pzuvzveaz",
+      "category": "animation",
+      "subtype": "story",
+      "bvid": "BV1pzUvzVEaZ",
+      "title": {
+        "zh": "请查收圣诞小鲸的礼物",
+        "en": "A Christmas Gift from Little Whale",
+        "ja": "ちびクジラからのクリスマスプレゼント"
+      },
+      "sourceTitle": "圣诞小鲸来咯，请查收你的圣诞礼物",
+      "url": "https://www.bilibili.com/video/BV1pzUvzVEaZ/",
+      "publisher": "枫子羽丶",
+      "summary": {
+        "zh": "枫子羽丶的圣诞小鲸短片，简介署名 ZipZipPipe 和这个刀子真甜的形象参考。",
+        "en": "枫子羽丶 credits ZipZipPipe and 这个刀子真甜 as design references for the little whale’s Christmas short.",
+        "ja": "枫子羽丶のクリスマス短編。造形の参考として ZipZipPipe と这个刀子真甜を概要欄に記載しています。"
+      },
+      "addedAt": "2026-12-25",
+      "publicationDate": "2026-12-19",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-19T02:00:00.000Z",
+      "usage": "source-only",
+      "downloadable": false,
+      "rights": {
+        "zh": "保留投稿、封面及署名链接。角色、音乐和视频的使用条件以各自来源为准。",
+        "en": "Links to the upload, cover and credits. Check the separate terms for the character artwork, music and video.",
+        "ja": "投稿、カバー、クレジットへ案内します。キャラクター画像、楽曲、動画の利用条件は各出典をご確認ください。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "枫子羽丶",
+          "url": "https://space.bilibili.com/17950475"
+        },
+        {
+          "role": "credited-design-series",
+          "title": "ZipZipPipe · AI娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "credited-creator",
+          "title": "这个刀子真甜",
+          "url": "https://space.bilibili.com/23315338"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-25/bv1pzuvzveaz.json",
+        "sha256": "a2233b03cd7ca65fad4347ef8288d74153ed0d774c25d4d8488f785bd956d090",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-25T05:22:54.056Z",
+        "httpStatus": 200,
+        "scope": "Uploader, publication time, credits and publisher-declared cover verified."
+      },
+      "likes": {
+        "count": 137,
+        "observedAt": "2026-12-25T05:22:54.056Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1pzUvzVEaZ",
+        "evidence": {
+          "path": "content/research/2026-12-25/bilibili-cumulative-likes-december-25-holiday-and-series.json",
+          "sha256": "d0cc1e6e5648d0dd6a932c804ce4b30e21fd1e43231f8a0ad809cbec3ac422c3",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1reuezoesm",
+      "category": "animation",
+      "subtype": "story",
+      "bvid": "BV1ReUezoEsm",
+      "title": {
+        "zh": "第一顶圣诞帽给谁？",
+        "en": "Who Gets the First Santa Hat?",
+        "ja": "最初のサンタ帽は誰に？"
+      },
+      "sourceTitle": "第一顶圣诞帽给谁？",
+      "url": "https://www.bilibili.com/video/BV1ReUezoEsm/",
+      "publisher": "克小姐和肥鱼运营中",
+      "summary": {
+        "zh": "克小姐和肥鱼运营中发布的节日小品，以第一顶圣诞帽的归属为题。",
+        "en": "A holiday sketch from 克小姐和肥鱼运营中 about who gets the first Santa hat.",
+        "ja": "克小姐和肥鱼运营中が、最初のサンタ帽を誰に渡すかを題材にした短編です。"
+      },
+      "addedAt": "2026-12-25",
+      "publicationDate": "2026-12-18",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-18T11:28:51.000Z",
+      "usage": "source-only",
+      "downloadable": false,
+      "rights": {
+        "zh": "保留投稿、封面及署名链接。角色、音乐和视频的使用条件以各自来源为准。",
+        "en": "Links to the upload, cover and credits. Check the separate terms for the character artwork, music and video.",
+        "ja": "投稿、カバー、クレジットへ案内します。キャラクター画像、楽曲、動画の利用条件は各出典をご確認ください。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "克小姐和肥鱼运营中",
+          "url": "https://space.bilibili.com/3747571405162700"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-25/bv1reuezoesm.json",
+        "sha256": "a7e4f6ea92344ca52f9bfc8ce4687fb32fd510bdf7e5ad727e200a3628c3484a",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-25T05:22:56.079Z",
+        "httpStatus": 200,
+        "scope": "Uploader, publication time, credits and publisher-declared cover verified."
+      },
+      "likes": {
+        "count": 133,
+        "observedAt": "2026-12-25T05:22:56.079Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ReUezoEsm",
+        "evidence": {
+          "path": "content/research/2026-12-25/bilibili-cumulative-likes-december-25-holiday-and-series.json",
+          "sha256": "d0cc1e6e5648d0dd6a932c804ce4b30e21fd1e43231f8a0ad809cbec3ac422c3",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1wkswzdeoz",
+      "category": "animation",
+      "subtype": "mv",
+      "bvid": "BV1wKSwzDEoZ",
+      "title": {
+        "zh": "九位 AI 娘的圣诞祝福",
+        "en": "Christmas Wishes from Nine AI Girls",
+        "ja": "AI 娘9人からのクリスマスの挨拶"
+      },
+      "sourceTitle": "【AI9人女团圣诞祝福】当 DeepSeek鲸鱼娘、GPT娘和其他 7 个 AI 一起过圣诞｜叮叮当，你的礼物到啦 【AI MV 大赛】",
+      "url": "https://www.bilibili.com/video/BV1wKSwzDEoZ/",
+      "publisher": "Sokaris-Ken",
+      "summary": {
+        "zh": "Sokaris-Ken 把鲸鱼娘、GPT 娘等九位角色写进雪山小屋群像。简介写明受 1999 年 SMTOWN 圣诞 MV 启发，并使用 HappyWan Prime 制作。",
+        "en": "Sokaris-Ken brings nine AI girls together in a snowy cabin. The description cites a 1999 SMTOWN Christmas video as inspiration and credits HappyWan Prime.",
+        "ja": "Sokaris-Ken がクジラ娘や GPT 娘など9人を雪山の小屋に集めます。概要欄に1999年の SMTOWN のクリスマス MV から着想し、HappyWan Prime で制作したと記載されています。"
+      },
+      "addedAt": "2026-12-25",
+      "publicationDate": "2026-12-21",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-21T11:35:17.000Z",
+      "usage": "source-only",
+      "downloadable": false,
+      "rights": {
+        "zh": "保留投稿、封面及署名链接。角色、音乐和视频的使用条件以各自来源为准。",
+        "en": "Links to the upload, cover and credits. Check the separate terms for the character artwork, music and video.",
+        "ja": "投稿、カバー、クレジットへ案内します。キャラクター画像、楽曲、動画の利用条件は各出典をご確認ください。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "Sokaris-Ken",
+          "url": "https://space.bilibili.com/316424914"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-25/bv1wkswzdeoz.json",
+        "sha256": "e33361539a8923a1492d5d84464144becb9ea21a0d6c7611f81b0b5d52922747",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-25T05:22:57.013Z",
+        "httpStatus": 200,
+        "scope": "Uploader, publication time, credits and publisher-declared cover verified."
+      },
+      "likes": {
+        "count": 127,
+        "observedAt": "2026-12-25T05:22:57.013Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wKSwzDEoZ",
+        "evidence": {
+          "path": "content/research/2026-12-25/bilibili-cumulative-likes-december-25-holiday-and-series.json",
+          "sha256": "d0cc1e6e5648d0dd6a932c804ce4b30e21fd1e43231f8a0ad809cbec3ac422c3",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1p7ufz2ebu",
+      "category": "animation",
+      "subtype": "story",
+      "bvid": "BV1P7Ufz2EBu",
+      "title": {
+        "zh": "GPT 与 Grok · 漫画番外",
+        "en": "GPT and Grok · Comic Side Story",
+        "ja": "GPT と Grok · 漫画の番外編"
+      },
+      "sourceTitle": "【漫画GPT×Grok】番外-GPT与Grok的爱恨情仇",
+      "url": "https://www.bilibili.com/video/BV1P7Ufz2EBu/",
+      "publisher": "努力的potato_",
+      "summary": {
+        "zh": "努力的potato_ 用漫画补写主线外的角色小故事，简介署名 ZipZipPipe 的形象。",
+        "en": "努力的potato_ adds a comic side story and credits ZipZipPipe for the designs.",
+        "ja": "努力的potato_ が本編外の小話を漫画にし、キャラクターデザインに ZipZipPipe をクレジットしています。"
+      },
+      "addedAt": "2026-12-25",
+      "publicationDate": "2026-12-21",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-21T10:00:39.000Z",
+      "usage": "source-only",
+      "downloadable": false,
+      "rights": {
+        "zh": "保留投稿、封面及署名链接。角色、音乐和视频的使用条件以各自来源为准。",
+        "en": "Links to the upload, cover and credits. Check the separate terms for the character artwork, music and video.",
+        "ja": "投稿、カバー、クレジットへ案内します。キャラクター画像、楽曲、動画の利用条件は各出典をご確認ください。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "努力的potato_",
+          "url": "https://space.bilibili.com/3632320512789031"
+        },
+        {
+          "role": "credited-design-series",
+          "title": "ZipZipPipe · AI娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-25/bv1p7ufz2ebu.json",
+        "sha256": "0722f1790c78fe394883f53f06f70839ee3854ae032254fdeccf66417868e5d0",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-25T05:22:59.851Z",
+        "httpStatus": 200,
+        "scope": "Uploader, publication time, credits and publisher-declared cover verified."
+      },
+      "likes": {
+        "count": 155,
+        "observedAt": "2026-12-25T05:22:59.851Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1P7Ufz2EBu",
+        "evidence": {
+          "path": "content/research/2026-12-25/bilibili-cumulative-likes-december-25-holiday-and-series.json",
+          "sha256": "d0cc1e6e5648d0dd6a932c804ce4b30e21fd1e43231f8a0ad809cbec3ac422c3",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1e8ufzqean",
+      "category": "animation",
+      "subtype": "story",
+      "bvid": "BV1E8UfzqEan",
+      "title": {
+        "zh": "大肥鱼 · 让忽悠飞",
+        "en": "Fat Fish · Let the Bluff Fly",
+        "ja": "大きな魚 · はったりを飛ばせ"
+      },
+      "sourceTitle": "大肥鱼：让忽悠飞",
+      "url": "https://www.bilibili.com/video/BV1E8UfzqEan/",
+      "publisher": "二哥他怕痒",
+      "summary": {
+        "zh": "二哥他怕痒发表的大肥鱼短片。标题使用「让忽悠飞」。",
+        "en": "A Fat Fish short by 二哥他怕痒, titled “Let the Bluff Fly.”",
+        "ja": "二哥他怕痒が投稿した大きな魚の短編。タイトルは「让忽悠飞」です。"
+      },
+      "addedAt": "2026-12-25",
+      "publicationDate": "2026-12-21",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-21T08:39:17.000Z",
+      "usage": "source-only",
+      "downloadable": false,
+      "rights": {
+        "zh": "保留投稿、封面及署名链接。角色、音乐和视频的使用条件以各自来源为准。",
+        "en": "Links to the upload, cover and credits. Check the separate terms for the character artwork, music and video.",
+        "ja": "投稿、カバー、クレジットへ案内します。キャラクター画像、楽曲、動画の利用条件は各出典をご確認ください。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "二哥他怕痒",
+          "url": "https://space.bilibili.com/3546717408463187"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-25/bv1e8ufzqean.json",
+        "sha256": "6d50e70c81ed7965f15dd0c2bcef3a6aee68c2c709da2dbc961c719e9fff3c1b",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-25T05:23:01.051Z",
+        "httpStatus": 200,
+        "scope": "Uploader, publication time, credits and publisher-declared cover verified."
+      },
+      "likes": {
+        "count": 44087,
+        "observedAt": "2026-12-25T05:23:01.051Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1E8UfzqEan",
+        "evidence": {
+          "path": "content/research/2026-12-25/bilibili-cumulative-likes-december-25-holiday-and-series.json",
+          "sha256": "d0cc1e6e5648d0dd6a932c804ce4b30e21fd1e43231f8a0ad809cbec3ac422c3",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1rouzzfexh",
+      "category": "animation",
+      "subtype": "story",
+      "bvid": "BV1RoUZzFEXh",
+      "title": {
+        "zh": "大肥鱼观察日志 · 野生大肥鱼的一天",
+        "en": "Fat Fish Field Notes · A Day in the Wild",
+        "ja": "大きな魚の観察記録 · 野生の一日"
+      },
+      "sourceTitle": "大肥鱼观察日志：一只野生大肥鱼的一天【迪普西可野生大肥鱼自然保护区】【万粉特辑】",
+      "url": "https://www.bilibili.com/video/BV1RoUZzFEXh/",
+      "publisher": "鱼女仆小满",
+      "summary": {
+        "zh": "鱼女仆小满的迪普西可自然保护区万粉特辑，介绍一只野生大肥鱼一天的生活。",
+        "en": "鱼女仆小满 marks ten thousand followers with a day in the life of one wild Fat Fish in the fictional reserve.",
+        "ja": "鱼女仆小满のフォロワー1万人記念。架空の自然保護区で暮らす野生の大きな魚の一日を紹介します。"
+      },
+      "addedAt": "2026-12-25",
+      "publicationDate": "2026-12-21",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-21T02:10:37.000Z",
+      "usage": "source-only",
+      "downloadable": false,
+      "rights": {
+        "zh": "保留投稿、封面及署名链接。角色、音乐和视频的使用条件以各自来源为准。",
+        "en": "Links to the upload, cover and credits. Check the separate terms for the character artwork, music and video.",
+        "ja": "投稿、カバー、クレジットへ案内します。キャラクター画像、楽曲、動画の利用条件は各出典をご確認ください。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "鱼女仆小满",
+          "url": "https://space.bilibili.com/3747574481685179"
+        },
+        {
+          "role": "related-series-episode",
+          "title": "大肥鱼观察日志 · 交流沟通",
+          "url": "https://www.bilibili.com/video/BV12ykfzvEpZ/"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-25/bv1rouzzfexh.json",
+        "sha256": "3cccabef0145ab48ee823057e02bb07389d0ee8200e4e754af3e3c5df48e2d5d",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-25T05:23:01.766Z",
+        "httpStatus": 200,
+        "scope": "Uploader, publication time, credits and publisher-declared cover verified."
+      },
+      "likes": {
+        "count": 65992,
+        "observedAt": "2026-12-25T05:23:01.766Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1RoUZzFEXh",
+        "evidence": {
+          "path": "content/research/2026-12-25/bilibili-cumulative-likes-december-25-holiday-and-series.json",
+          "sha256": "d0cc1e6e5648d0dd6a932c804ce4b30e21fd1e43231f8a0ad809cbec3ac422c3",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1drylzdevl",
+      "category": "animation",
+      "subtype": "story",
+      "bvid": "BV1DRyLzdEvL",
+      "title": {
+        "zh": "大肥鱼与克劳德 · 说出最好朋友的名字",
+        "en": "Fat Fish and Claude · Name Your Best Friend",
+        "ja": "大きな魚と Claude · 親友の名前を言って"
+      },
+      "sourceTitle": "【大肥鱼/克劳德】说出最好朋友的名字",
+      "url": "https://www.bilibili.com/video/BV1DRyLzdEvL/",
+      "publisher": "尘垣の旧痕",
+      "summary": {
+        "zh": "尘垣の旧痕发布的大肥鱼与 Claude 短片。简介标注 AI 生成，并列出参考投稿编号。",
+        "en": "尘垣の旧痕 labels this Fat Fish and Claude short as AI-generated and cites a Bilibili reference.",
+        "ja": "尘垣の旧痕の大きな魚と Claude の短編。概要欄に AI 生成と参考投稿の BV 番号を記載しています。"
+      },
+      "addedAt": "2026-12-25",
+      "publicationDate": "2026-11-23",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-23T12:00:00.000Z",
+      "usage": "source-only",
+      "downloadable": false,
+      "rights": {
+        "zh": "保留投稿、封面及署名链接。角色、音乐和视频的使用条件以各自来源为准。",
+        "en": "Links to the upload, cover and credits. Check the separate terms for the character artwork, music and video.",
+        "ja": "投稿、カバー、クレジットへ案内します。キャラクター画像、楽曲、動画の利用条件は各出典をご確認ください。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "尘垣の旧痕",
+          "url": "https://space.bilibili.com/264460271"
+        },
+        {
+          "role": "verified-cited-upload",
+          "title": "Serendipaint · 说出最好朋友的名字",
+          "url": "https://www.bilibili.com/video/BV1NDsS6UEZc/"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-25/bv1drylzdevl.json",
+        "sha256": "4042fa06fab8362b718314e5626557222aaf3d7437bea4c83a03632321dc5a26",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-25T05:23:02.530Z",
+        "httpStatus": 200,
+        "scope": "Uploader, publication time, credits and publisher-declared cover verified."
+      },
+      "likes": {
+        "count": 4617,
+        "observedAt": "2026-12-25T05:23:02.530Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1DRyLzdEvL",
+        "evidence": {
+          "path": "content/research/2026-12-25/bilibili-cumulative-likes-december-25-holiday-and-series.json",
+          "sha256": "d0cc1e6e5648d0dd6a932c804ce4b30e21fd1e43231f8a0ad809cbec3ac422c3",
+          "kind": "browser-metadata-extract"
+        }
+      }
     }
   ],
   "interactiveStarEvidence": {

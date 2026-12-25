@@ -1,0 +1,34 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV14bCwzVE5m/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV14bCwzVE5m",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-25T05:22:30.412Z",
+  "scope": "Official upload metadata, publisher description and declared cover checked. Music and character credits follow their particular sources.",
+  "sourceSha256": "0f6fdfabc85955bd076cc1635d2a48e58248caadc2d2b168a78a4af9ff82889e",
+  "descriptionSha256": "1cf2a13eb42bb6893cad8d37ca68a14a0f24ec1fe66882976a73f2658c120a34",
+  "metadata": {
+    "bvid": "BV14bCwzVE5m",
+    "title": "大肥鱼过圣诞",
+    "owner": {
+      "name": "舞漫月华",
+      "mid": 7199522
+    },
+    "pubdate": 1796484715,
+    "duration": 95
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/197348febce1989e9105dccda164c6004d1badf0.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-25T05:22:31.169Z",
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "bytes": 287922,
+    "sha256": "3c89a9854d9aed98e1a6273f41419cb40e0e129762b4f51cdd3a4cfd36fb9e55"
+  },
+  "credits": {
+    "links": []
+  }
+}

@@ -86,6 +86,7 @@ const characterCoverLabels = {
   'project-sprite-sheet': 'spriteSheet',
   'creator-article-art': 'sourceArtwork',
   'creator-sketch': 'originalSketch',
+  'pinned-artist-original': 'sourceArtwork',
   'linked-project-preview': 'projectPreview',
 } as const;
 

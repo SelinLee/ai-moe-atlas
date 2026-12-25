@@ -1,0 +1,57 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1DRyLzdEvL/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1DRyLzdEvL",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-25T05:23:02.530Z",
+  "scope": "Official upload metadata, publisher description and declared cover checked. Music and character credits follow their particular sources.",
+  "sourceSha256": "246b5edcb1250db987b316211e6a894735acac7fd2a35b98e2617041646a579e",
+  "descriptionSha256": "c74dee2e2c8e60ad1ee22bffa33032e66458baa99b8351a06989e8482996c26c",
+  "metadata": {
+    "bvid": "BV1DRyLzdEvL",
+    "title": "【大肥鱼/克劳德】说出最好朋友的名字",
+    "owner": {
+      "name": "尘垣の旧痕",
+      "mid": 264460271
+    },
+    "pubdate": 1795435200,
+    "duration": 21
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/50138e227927502376e61c19c9887bafc75eef1f.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-25T05:23:02.926Z",
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "bytes": 265131,
+    "sha256": "47ed73fcafb05526607be6c8d52b65c1739b8b55a1ec5e7731b367c2318f4858"
+  },
+  "credits": {
+    "links": [
+      {
+        "role": "verified-cited-upload",
+        "title": "Serendipaint · 说出最好朋友的名字",
+        "url": "https://www.bilibili.com/video/BV1NDsS6UEZc/"
+      }
+    ]
+  },
+  "upstream": {
+    "name": "bili",
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1NDsS6UEZc",
+    "status": 200,
+    "observedAt": "2026-12-25T05:26:27.546Z",
+    "sha256": "4c54a62f16312fec2f597e6a3c23ea25a8de5f6674d45b681607dfd5be8ac2c3",
+    "data": {
+      "code": 0,
+      "metadata": {
+        "bvid": "BV1NDsS6UEZc",
+        "title": "说出最好朋友的名字",
+        "publisher": "Serendipaint",
+        "publisherId": 179351224,
+        "pubdate": 1795000742
+      }
+    }
+  }
+}

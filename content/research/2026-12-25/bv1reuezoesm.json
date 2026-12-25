@@ -1,0 +1,34 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1ReUezoEsm/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ReUezoEsm",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-25T05:22:56.079Z",
+  "scope": "Official upload metadata, publisher description and declared cover checked. Music and character credits follow their particular sources.",
+  "sourceSha256": "b9ae00396a7327525eaa39131fe230840747221ce0118e94df4dc950f7c6cf7d",
+  "descriptionSha256": "2552b67d737effbaab565345d69608992508a466b75d8d8399d4b8aef6f940d1",
+  "metadata": {
+    "bvid": "BV1ReUezoEsm",
+    "title": "第一顶圣诞帽给谁？",
+    "owner": {
+      "name": "克小姐和肥鱼运营中",
+      "mid": 3747571405162700
+    },
+    "pubdate": 1797593331,
+    "duration": 20
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/b106d46b7cc79df4aed9a95276325246355ed5aa.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-25T05:22:56.645Z",
+    "width": 1152,
+    "height": 648,
+    "format": "jpeg",
+    "bytes": 153148,
+    "sha256": "1010aed97fec7d5ca4f1533296748d6a94ce68ed25b5be648f60aa3b6226b65c"
+  },
+  "credits": {
+    "links": []
+  }
+}

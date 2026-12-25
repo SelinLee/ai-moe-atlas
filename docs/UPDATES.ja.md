@@ -538,6 +538,8 @@ Workfine の制作回顧、カワムラ と Ali の AI 4コマなど、作者の
 
 ### 🎬 アニメ・動画二次創作
 
+12月25日に、冬の短編、連載、番外編13件を追加しました。各投稿のカバー、投稿者、公開日、公式の累計いいね数を確認しました。「お嬢様と青い大きな魚」には着想元の「举起小猫桑多涅」を掲載。過去の11件は再確認でも公開カバーを取得できませんでした。 [Lumo と大きな魚のクリスマス手描き動画](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1krucznefo) · [野生の大きな魚の観察記録](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1rouzzfexh) · [いいね数の記録](../content/research/2026-12-25/bilibili-cumulative-likes-december-25-holiday-and-series.json)
+
 12月25日に再確認期限を迎えた155件を照合し、154件のBilibili公式累計いいねを更新。「One Last Kiss」は前回の有効値を保持し、今回の取得失敗を記録。ランキングは全2,959件。 [全ランキング](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation) · [12月25日のスナップショット](../content/research/2026-12-25/bilibili-cumulative-likes-december-25-due-catalog.json)
 
 12月24日に確認期限の21件を再照会し、19件の公式累計いいね数を更新しました。2件は API の失敗を記録し、前回の有効な値を維持しています。ランキングは2,959件です。 [12月24日の観測記録](../content/research/2026-12-24/bilibili-cumulative-likes-december-24-due-catalog.json)
@@ -995,6 +997,8 @@ Hermes ペットと macOS スプライト版などを固定版の資料ととも
 <a id="sources"></a>
 
 ### 📚 作者の作品と出典
+
+FLUX 娘のページに甶丶のファンタジー版立ち絵へのリンクを追加しました。立ち絵と三面図、アイコンの固定版ハッシュと、作者の CC BY-NC-SA 4.0 表示を照合しました。BFL マークには別の利用条件があります。 [FLUX 娘](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-flux/) · [立ち絵と許諾の確認記録](../content/research/2026-12-25/fuh-flux-fantasy-portrait-and-terms-recheck.json)
 
 Green_Thursday の DALL·E 3 と Midjourney の出典を補足。Quadra Venus の四姉妹設定と集合絵2件を Twin Muses の原設定に、ヴェリタス、エレガ、フィデスの三人の設定とオフィス編を収録済みのフィデス休日編に関連付けた。原記事5件で重複を除く画像14点のハッシュを照合し、転載・改変条件は確認中。 [Quadra Venus の設定](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#green-thursday-dalle3-quadra-venus-designs) · [六姉妹の集合絵](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#green-thursday-dalle3-six-sisters-gallery) · [Binary Duana の集合絵](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#green-thursday-dalle3-binary-duana-gallery) · [Midjourney の三人の設定](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#green-thursday-midjourney-trio-designs) · [オフィス編](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#green-thursday-midjourney-trio-office)
 

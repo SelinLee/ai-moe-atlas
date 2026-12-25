@@ -538,6 +538,8 @@ Six Gemini side stories by 萤火之森QWQ have been verified, including the cre
 
 ### 🎬 Animation & fan videos
 
+Added 13 holiday shorts, series installments and side stories on December 25. Each has the original upload cover, uploader, publication date and official cumulative likes. The Heiress and Blue Fat Fish now links its cited inspiration, Lifting Kitten Sandrone. The official endpoint still had no usable covers for the 11 earlier videos reviewed. [Lumo and Fat Fish Christmas animation](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1krucznefo) · [Wild Fat Fish Field Notes](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1rouzzfexh) · [Like snapshot](../content/research/2026-12-25/bilibili-cumulative-likes-december-25-holiday-and-series.json)
+
 Rechecked all 155 entries due on December 25. The Bilibili API returned updated cumulative likes for 154. One Last Kiss keeps its last valid count and now records this failed check. The full ranking contains 2,959 entries. [Full ranking](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation) · [December 25 snapshot](../content/research/2026-12-25/bilibili-cumulative-likes-december-25-due-catalog.json)
 
 Checked 21 due uploads on December 24. Official cumulative likes were refreshed for 19, and 2 retained their last valid observations with the API failures recorded. The full ranking contains 2,959 uploads. [December 24 snapshot](../content/research/2026-12-24/bilibili-cumulative-likes-december-24-due-catalog.json)
@@ -995,6 +997,8 @@ The LFS hashes for all 106 Whale Girl animations in the pinned seven-character p
 <a id="sources"></a>
 
 ### 📚 Creator works & sources
+
+The FLUX Girl page now links 甶丶’s fantasy portrait. The portrait, fantasy turnaround and avatar match the pinned file hashes, and the creator declares CC BY-NC-SA 4.0. The BFL emblem has separate terms. [FLUX Girl](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-flux/) · [Portrait and terms review](../content/research/2026-12-25/fuh-flux-fantasy-portrait-and-terms-recheck.json)
 
 Extended the Green_Thursday source records for DALL·E 3 and Midjourney. The Quadra Venus settings and two group galleries link to the existing Twin Muses designs. The Veritas, Elega and Fides settings and office gallery link to Fides’s existing day-off illustrations. The five original publications document 14 unique image hashes. Republication and adaptation terms await confirmation. [Quadra Venus designs](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#green-thursday-dalle3-quadra-venus-designs) · [Six Sisters gallery](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#green-thursday-dalle3-six-sisters-gallery) · [Binary Duana gallery](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#green-thursday-dalle3-binary-duana-gallery) · [Midjourney character designs](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#green-thursday-midjourney-trio-designs) · [Office scenes](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#green-thursday-midjourney-trio-office)
 

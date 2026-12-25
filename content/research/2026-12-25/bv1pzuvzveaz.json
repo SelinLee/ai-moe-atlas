@@ -1,0 +1,49 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1pzUvzVEaZ/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1pzUvzVEaZ",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-25T05:22:54.056Z",
+  "scope": "Official upload metadata, publisher description and declared cover checked. Music and character credits follow their particular sources.",
+  "sourceSha256": "ab93aaa39905ae5a51dfafa8ec175338c837bf4a9f48fa3722d3fd9489f637f9",
+  "descriptionSha256": "76ad7e80fb5db3b1b2ed85cc0ac2c27cbec77dc1ed48a8f5e5950c721a9dd6e6",
+  "metadata": {
+    "bvid": "BV1pzUvzVEaZ",
+    "title": "圣诞小鲸来咯，请查收你的圣诞礼物",
+    "owner": {
+      "name": "枫子羽丶",
+      "mid": 17950475
+    },
+    "pubdate": 1797645600,
+    "duration": 14
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/a19b6cc54d4ba937e2b6019f8f5c7d8221149c0b.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-25T05:22:55.707Z",
+    "width": 720,
+    "height": 405,
+    "format": "jpeg",
+    "bytes": 38073,
+    "sha256": "c3478feeeb85aed99e893c45ef19e88014005a910f398db86ce169af02bc315e"
+  },
+  "credits": {
+    "links": [
+      {
+        "role": "credited-design-series",
+        "title": "ZipZipPipe · AI娘化",
+        "url": "https://www.pixiv.net/artworks/148186519"
+      },
+      {
+        "role": "credited-creator",
+        "title": "这个刀子真甜",
+        "url": "https://space.bilibili.com/23315338"
+      }
+    ],
+    "design": [
+      "ZipZipPipe",
+      "这个刀子真甜"
+    ]
+  }
+}

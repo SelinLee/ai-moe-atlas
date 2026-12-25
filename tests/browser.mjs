@@ -245,9 +245,13 @@ try {
   await page.goto(`${origin}/${lang}/`);
   await page.locator('a[href$="/catalog/"]').click();
   await context.grantPermissions(['clipboard-read','clipboard-write']);
-  await page.locator('#copy-results').click();assert.equal(await page.evaluate(()=>navigator.clipboard.readText()),page.url());
+  const shareButton=page.locator('#copy-results');
+  const copiedMessage=await shareButton.getAttribute('data-done');
+  await shareButton.click();
+  await page.locator('#share-status').filter({hasText:copiedMessage}).waitFor();
+  assert.equal(await page.evaluate(()=>navigator.clipboard.readText()),page.url());
   await page.evaluate(()=>Object.defineProperty(navigator.clipboard,'writeText',{configurable:true,value:()=>Promise.reject(new Error('Denied'))}));
-  await page.locator('#copy-results').click();await page.locator('#results-link').waitFor({state:'visible'});assert.equal(await page.locator('#results-link').inputValue(),page.url());
+  await shareButton.click();await page.locator('#results-link').waitFor({state:'visible'});assert.equal(await page.locator('#results-link').inputValue(),page.url());
   await page.goto(`${origin}/${lang}/characters/deep-whale-maid/`);
   const packDownload = page.waitForEvent('download');
   await page.locator('.detail-info a[download]').click();

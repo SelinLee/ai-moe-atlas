@@ -1,0 +1,68 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1t5USzoExh/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1t5USzoExh",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-25T05:22:27.585Z",
+  "scope": "Official upload metadata, publisher description and declared cover checked. Music and character credits follow their particular sources.",
+  "sourceSha256": "f4068551a6a6a11afa7236591db92a2ce40ad3703320da4304eade17cf6151fa",
+  "descriptionSha256": "f59430312a646f7a784978033b1da3ecaff1bbe6c5137111e46114a6092881a0",
+  "metadata": {
+    "bvid": "BV1t5USzoExh",
+    "title": "【程序化动画-AI MV 大赛】跨洋夜班车｜来自GPT的圣诞来信",
+    "owner": {
+      "name": "桃桃の大肥鱼",
+      "mid": 1956986471
+    },
+    "pubdate": 1798004326,
+    "duration": 230
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/130dcd83f975651bd32d7d29a5ebe8e305c6fcc5.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-25T05:22:28.007Z",
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "bytes": 392256,
+    "sha256": "636d2045c3617b94465a1f6f97cef5f0b567621752974dd787810cbad46c4b1e"
+  },
+  "credits": {
+    "links": [
+      {
+        "role": "original-music-release",
+        "title": "宇多田ヒカル · Merry Christmas Mr. Lawrence - FYI",
+        "url": "https://music.apple.com/jp/album/merry-christmas-mr-lawrence-fyi/1442949085?i=1442949367&uo=4"
+      }
+    ],
+    "music": [
+      "宇多田光 · Merry Christmas Mr. Lawrence - FYI"
+    ]
+  },
+  "upstream": {
+    "name": "itunes",
+    "url": "https://itunes.apple.com/search?term=Utada+Merry+Christmas+Mr+Lawrence+FYI&entity=song&country=JP&limit=10",
+    "status": 200,
+    "observedAt": "2026-12-25T05:26:20.168Z",
+    "sha256": "c8556e3b6acd79465bc6f57b288001cdf70b551f9292a3c91259e60c121c0c72",
+    "data": [
+      {
+        "artistName": "Utada",
+        "trackName": "Merry Christmas Mr. Lawrence - FYI",
+        "trackId": 1442949367,
+        "trackViewUrl": "https://music.apple.com/jp/album/merry-christmas-mr-lawrence-fyi/1442949085?i=1442949367&uo=4",
+        "collectionName": "Utada the Best",
+        "releaseDate": "2009-03-24T12:00:00Z"
+      },
+      {
+        "artistName": "Utada",
+        "trackName": "Merry Christmas Mr. Lawrence - FYI (Remastered 2026)",
+        "trackId": 6805668083,
+        "trackViewUrl": "https://music.apple.com/jp/album/merry-christmas-mr-lawrence-fyi-remastered-2026/6805667889?i=6805668083&uo=4",
+        "collectionName": "This Is The One (Remastered)",
+        "releaseDate": "2009-03-14T12:00:00Z"
+      }
+    ]
+  }
+}

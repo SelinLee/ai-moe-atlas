@@ -1,0 +1,40 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV17kSNzXEfR/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV17kSNzXEfR",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-25T05:22:31.534Z",
+  "scope": "Official upload metadata, publisher description and declared cover checked. Music and character credits follow their particular sources.",
+  "sourceSha256": "0de1c4221bf52fa4d9309db77e6018a699ae98712991ea82d51d4d1626dbfbca",
+  "descriptionSha256": "e0f7c4f4a737327b0111f798bad3fc5b9128df95a211b33b3395f7ceb0d735f2",
+  "metadata": {
+    "bvid": "BV17kSNzXEfR",
+    "title": "《蓝色大肥鱼》圣诞特别片头《圣诞夜的星星》",
+    "owner": {
+      "name": "芝麻凛故事馆",
+      "mid": 12184399
+    },
+    "pubdate": 1797914121,
+    "duration": 62
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/c942b0b5f9d085b377ebaca2f749399f560ea30a.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-25T05:22:39.557Z",
+    "width": 1664,
+    "height": 936,
+    "format": "jpeg",
+    "bytes": 338930,
+    "sha256": "ae7a475307f56fccf0adb04cbcff659d905c728e5ad109da8aa5b0b067deb7c4"
+  },
+  "credits": {
+    "links": [
+      {
+        "role": "series-episode",
+        "title": "蓝色大肥鱼 · 第 7 集",
+        "url": "https://www.bilibili.com/video/BV1XFUVz8EBT/"
+      }
+    ]
+  }
+}

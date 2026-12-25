@@ -538,6 +538,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 
 ### 🎬 动画与视频二创
 
+12 月 25 日收录 13 支节日、连载与番外二创，核对每支投稿的原封面、作者、发布日期和官方累计点赞。补上《出逃大小姐与蓝色大肥鱼》的灵感原作《举起小猫桑多涅》。复查 11 支已有视频的原封面，公开接口仍未给出可用图件。 [圣诞手书《大鳕预报》](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1krucznefo) · [野生大肥鱼观察日志](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1rouzzfexh) · [点赞快照](../content/research/2026-12-25/bilibili-cumulative-likes-december-25-holiday-and-series.json)
+
 12 月 25 日复查 155 条到期作品，154 条取得新的 B 站官方累计点赞。《One Last Kiss》保留上次有效值及本次接口失败记录。完整榜单共 2,959 条。 [完整榜单](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation) · [12 月 25 日快照](../content/research/2026-12-25/bilibili-cumulative-likes-december-25-due-catalog.json)
 
 12 月 24 日复查 21 条到期作品，19 条取得新的官方累计点赞，2 条记录接口失败并保留上次有效值。完整榜单共 2,959 条。 [12 月 24 日快照](../content/research/2026-12-24/bilibili-cumulative-likes-december-24-due-catalog.json)
@@ -995,6 +997,8 @@ Hermes 桌宠插件、macOS 精灵帧版等新增项目附固定版说明。
 <a id="sources"></a>
 
 ### 📚 作者作品与出处
+
+FLUX 娘角色页补上甶丶的奇幻版立绘入口。核对了原件、奇幻三视图与头像的文件指纹及作者的 CC BY-NC-SA 4.0 声明。图中 BFL 胸针的标识权利另计，页面链接作者固定版本。 [FLUX 娘](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-flux/) · [立绘与授权复核](../content/research/2026-12-25/fuh-flux-fantasy-portrait-and-terms-recheck.json)
 
 补齐 Green_Thursday 的 DALL·E 3 和 Midjourney 家族出处。DALL·E 3 补上 Quadra Venus 四姐妹设定及两篇合绘，关联已有的 Twin Muses 双子原设。Midjourney 补上 Veritas、Elega 与 Fides 的三人设定及办公室篇，关联已有的 Fides 休日篇。五篇原刊共核对 14 个不同图件哈希，转载与改绘条件继续核对。 [四姐妹设定](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#green-thursday-dalle3-quadra-venus-designs) · [六姐妹合绘](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#green-thursday-dalle3-six-sisters-gallery) · [Binary Duana 合绘](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#green-thursday-dalle3-binary-duana-gallery) · [Midjourney 三人设定](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#green-thursday-midjourney-trio-designs) · [办公室篇](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#green-thursday-midjourney-trio-office)
 

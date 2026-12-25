@@ -2036,6 +2036,19 @@ async function matchesCharacterArtwork(cover, character) {
   const commit=source.commit;
   if (!/^[a-f0-9]{40}$/.test(commit) || !/^[a-f0-9]{40}$/.test(doc.gitBlobSha) ||
       !/^[a-f0-9]{40}$/.test(image.gitBlobSha)) return false;
+  if (cover.kind==='pinned-artist-original') {
+    const original=earlier.gallery?.find(file=>file.url===cover.sourceUrl);
+    const design=earlier.designNotes;
+    const imagePath=original?.path.split('/').map(encodeURIComponent).join('/');
+    return character.sourceStatus==='creator-published' && earlier.publisher===character.author &&
+      earlier.credit?.originalPublication===cover.publication && earlier.credit.originalDesign===character.author &&
+      design?.url===cover.publication && design.commit===commit && design.rawUrl===doc.url &&
+      design.sourceSha256===doc.sha256 && design.gitBlobSha===doc.gitBlobSha &&
+      original?.commit===commit && original.rawUrl===image.url && isGithubImagePath(imagePath,false) &&
+      image.url.endsWith(`/${commit}/${imagePath}`) &&
+      original.gitBlobSha===image.gitBlobSha && original.sourceSha256===image.sha256 &&
+      ['bytes','width','height'].every(key=>original[key]===image[key]);
+  }
   if (cover.kind==='project-sprite-sheet') {
     const repo=source.repository;
     const folder=source.folder;
