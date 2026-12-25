@@ -5,19 +5,123 @@ import { navigation } from '../../lib/navigation';
 import ExpressionGrid from '../../components/ExpressionGrid.astro';
 import Icon from '../../components/Icon.astro';
 import { locales, t, type Locale } from '../../lib/i18n';
-import { collected } from '../../lib/data';
+import { collected, characterIdentity } from '../../lib/data';
+import { assetText } from '../../lib/asset-text';
+import { searchText } from '../../lib/search-text';
 import { path } from '../../lib/paths';
-import { packDownload } from '../../lib/pack-downloads';
-export function getStaticPaths(){return locales.map(lang=>({params:{lang}}));}
-const lang=Astro.params.lang as Locale,s=t(lang);
-const packs=await Promise.all(collected.map(async character=>{
- const {source}=JSON.parse(await readFile(`public/collected/${character.id}/manifest.json`,'utf8'));
- return {character,originals:source.originals,noncommercial:source.rights.commercial!==true};
+import PackDownload from '../../components/PackDownload.astro';
+
+export function getStaticPaths() { return locales.map(lang => ({params: {lang}})); }
+const lang = Astro.params.lang as Locale, s = t(lang), a = assetText[lang];
+const packs = await Promise.all(collected.map(async character => {
+  const { source } = JSON.parse(await readFile(`public/collected/${character.id}/manifest.json`, 'utf8'));
+  const keywords = searchText(characterIdentity(character));
+  return {character, originals:source.originals, noncommercial:source.rights.commercial !== true, keywords};
 }));
+const licenses = [...new Set(collected.map(c => c.license))].sort();
+const total = packs.reduce((n, pack) => n + pack.originals.length, 0);
 ---
-<Layout lang={lang} title={s.assets} description={s.assetIntro} active="assets" route="assets/">
- <section class="page-heading"><div><h1>{navigation[lang].downloads}</h1><p class="lead">{s.assetIntro}</p></div></section>
- <p class="notice">{s.originNote}</p>
- <details class="pack-jumps"><summary>{navigation[lang].packs} ({packs.length})</summary><ul>{packs.map(({character:c})=><li><a href={`#${c.id}`}>{c.name[lang]}</a></li>)}</ul></details>
- {packs.map(({character:c,originals,noncommercial})=><section class="asset-section" id={c.id}><div class="section-title"><div class="asset-intro"><img src={path(c.preview!)} alt="" width="76" height="76" loading="lazy"/><div><h2><a href={path(`${lang}/characters/${c.id}/`)}>{c.name[lang]}</a></h2><p>{c.assets.length} {s.assetUnit} · {'licenseLabel' in c?c.licenseLabel[lang]:c.license}</p></div></div><a class="button" download href={packDownload(c.id)}><Icon name="download" size={17}/>{s.pack}</a></div><ExpressionGrid character={c} lang={lang} originals={originals}/><div class="file-links"><a href={path(`${lang}/characters/${c.id}/`)}>{s.provenance}</a><a download href={path(`collected/${c.id}/manifest.json`)}>{s.manifest}</a><a href={c.source} target="_blank" rel="noopener noreferrer">{s.viewSource} ↗</a></div><p class="subtle" style="margin-top:14px">{noncommercial&&<>{s.noncommercial} · </>}{s.packContains}</p></section>)}
+<Layout {lang} title={s.assets} description={s.assetIntro} active="assets" route="assets/">
+  <section class="page-heading">
+    <div><h1>{navigation[lang].downloads}</h1><p class="lead">{s.assetIntro}</p></div>
+    <a class="text-link" href={path(`${lang}/models/`)}>{a.family} →</a>
+  </section>
+  <div id="asset-filters" hidden>
+    <div class="filter-bar">
+      <label class="search-field">
+        <Icon name="search" size={18}/>
+        <input type="search" maxlength="120" id="asset-query" placeholder={a.search} aria-label={a.search}/>
+      </label>
+      <select id="asset-kind" aria-label={a.kinds}>
+        <option value="">{a.kinds}</option>
+        {Object.entries(a.filters).map(([id, label]) => <option value={id}>{label}</option>)}
+      </select>
+      <select id="asset-size" aria-label={a.sizes}>
+        <option value="">{a.sizes}</option>
+        {[1024,2048,4096].map(edge => <option value={edge} aria-label={`${a.edge} ≥ ${edge} px`}>≥ {edge} px</option>)}
+      </select>
+      <select id="asset-license" aria-label={s.license}>
+        <option value="">{a.licenses}</option>
+        {licenses.map(id => <option value={id}>{id === 'LicenseRef-ZipZipPipe-NC' ? a.creatorTerms : id}</option>)}
+      </select>
+      <button id="asset-reset" class="button secondary">{s.clear}</button>
+    </div>
+    <p class="asset-hint">{a.hint}</p>
+  </div>
+  <div class="asset-summary">
+    <p role="status" aria-atomic="true">{a.files} <strong id="asset-count">{total}</strong> · {a.packs} <strong id="pack-count">{packs.length}</strong></p>
+    <details class="pack-jumps">
+      <summary>{a.jump}</summary>
+      <ul>{packs.map(({character:c}) => <li><a href={`#${c.id}`}>{c.name[lang]}</a></li>)}</ul>
+    </details>
+  </div>
+  <p id="asset-empty" class="empty-state" hidden>{a.empty} · {s.emptyHint}</p>
+  {packs.map(({character:c, originals, noncommercial, keywords}) =>
+    <section class="asset-section" id={c.id} data-visible={c.assets.length} data-license={c.license} data-keywords={keywords}>
+      <div class="section-title">
+        <div class="asset-intro">
+          <img src={path(c.preview!)} alt="" width="76" height="76" loading="lazy"/>
+          <div>
+            <h2><a href={path(`${lang}/characters/${c.id}/`)}>{c.name[lang]}</a></h2>
+            <p>{c.attribution.map(t => t.name).join(' → ')}</p>
+            <p>{a.files} <span data-matching></span>{c.assets.length} · {'licenseLabel' in c ? c.licenseLabel[lang] : c.license}</p>
+          </div>
+        </div>
+        <PackDownload id={c.id} label={a.fullPack}/>
+      </div>
+      <ExpressionGrid character={c} {lang} {originals} searchable/>
+      <div class="file-links">
+        <a href={path(`${lang}/characters/${c.id}/#provenance`)}>{s.provenance}</a>
+        <a download href={path(`collected/${c.id}/manifest.json`)}>{s.manifest}</a>
+        <a href={c.source} target="_blank" rel="noopener noreferrer">{s.viewSource} ↗</a>
+      </div>
+      <p class="subtle pack-contents">{noncommercial && <>{s.noncommercial} · </>}{s.packContains}</p>
+    </section>)}
+  <p class="notice">{s.originNote}</p>
 </Layout>
+<style>
+  .page-heading {margin-bottom:22px;flex-wrap:wrap;gap:12px}
+  .filter-bar {margin:0 0 12px;display:grid;grid-template-columns:minmax(235px,1fr) auto auto auto auto;gap:10px}
+  .filter-bar select {min-width:0;max-width:100%}
+  .asset-hint,.asset-summary {font-size:14px;color:var(--muted)}
+  .asset-summary {display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between;align-items:baseline;margin:14px 0 18px}
+  strong {font-variant-numeric:tabular-nums;color:var(--text)}
+  .pack-jumps {margin:0;max-width:100%}
+  .pack-jumps[open] {width:100%;padding-block:10px}
+  .pack-jumps li {break-inside:avoid;overflow-wrap:anywhere;margin-block:6px}
+  .asset-section {scroll-margin:14px}
+  .asset-section:target {border-color:var(--green)}
+  .asset-section .section-title {align-items:center;gap:12px;flex-wrap:wrap}
+  .asset-intro {min-width:0;overflow-wrap:anywhere}
+  .asset-intro img {flex-shrink:0}
+  .asset-intro p {margin-top:4px;line-height:1.5;overflow-wrap:anywhere}
+  .pack-contents {margin-top:14px}
+  .asset-section[data-visible="1"] .asset-intro img {display:none}
+  .asset-section[data-visible="1"] :global(.expression-grid) {grid-template-columns:minmax(0,1fr)}
+  .asset-section[data-visible="2"] :global(.expression-grid) {grid-template-columns:repeat(2,minmax(0,1fr))}
+  @media(min-width:781px){
+    .asset-section[data-visible="1"] {display:grid;grid-template-columns:minmax(225px,30%) minmax(0,1fr);align-items:center;column-gap:26px;row-gap:12px}
+    .asset-section[data-visible="1"] :global(.expression-grid) {grid-area:1/1/4/2}
+    .asset-section[data-visible="1"] :global(.expression-art) {height:170px}
+    .asset-section[data-visible="1"] .section-title {margin-bottom:0;align-self:end}
+    .asset-section[data-visible="1"] .file-links {margin:0}
+    .asset-section[data-visible="1"] .pack-contents {align-self:start;margin-top:0}
+  }
+  @media(max-width:1130px){
+    .filter-bar {grid-template-columns:repeat(3,minmax(0,1fr)) auto}
+    .search-field {grid-column:1/-1}
+  }
+  @media(max-width:780px){
+    .filter-bar {grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+    .filter-bar select {width:100%;padding-inline:7px;font-size:13px}
+    .filter-bar input {font-size:16px}
+    .asset-hint,.asset-summary {font-size:13px}
+    .asset-intro {gap:12px}
+    .asset-section .section-title {align-items:start;margin-bottom:14px}
+    .asset-section .section-title :global(.pack-download) {width:100%}
+    .asset-intro img {width:56px;height:56px}
+    .asset-intro h2 {font-size:17px}
+    .asset-intro p {font-size:12px}
+  }
+</style>
+<script>import '../../scripts/assets';</script>

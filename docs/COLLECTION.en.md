@@ -18,6 +18,10 @@ Since December 25, 2026, the [family index](https://selinlee.github.io/ai-moe-at
 
 [Category browsing](https://selinlee.github.io/ai-moe-atlas/en/collection/?category=animation&sort=likes) loads 30 cards per request. Keyword searches use the full index. The [detailed list](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation) shows 24 records per page. Share an individual record as `resources/?category=…#record-id` so it stays reachable when ranks change. Before release, run `npm run test:directory` and `npm run test:resources` to check ordering across pages, aliases, old links, locale changes, script-free pagination and network retries.
 
+Filter [downloads](https://selinlee.github.io/ai-moe-atlas/en/assets/?kind=turnaround) by family, artist, artwork name, type, original long edge or license. Dimensions come from the original file manifest. Filtering leaves each ZIP intact. The button shows its full size in decimal MB. Read the character page for sources and usage terms. Of 144 originals checked on December 25, 2026, 47 had a long edge of at least 2,048 pixels, including 11 at 4,096 pixels or more.
+
+As part of `npm run build`, the post-build check compares all localized category pages with their full index, including the revision, order, credits, covers and sources.
+
 ## Add a meme entry
 
 Use the [rice entry](../content/memes.json) as a template. Add a unique `id` and supply the name, aliases, definition and source notes in all three languages. Use `timeline` for documented early examples and `uses` for representative cases. Link each example to an existing resource ID and its retained evidence. Dates come from the resource entries. An early example establishes a documented use. A claim about who began a joke needs its own source.

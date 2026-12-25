@@ -62,7 +62,7 @@ try {
 
     await open(root);
     const features=page.locator('.reading-features a');
-    assert.deepEqual(await features.evaluateAll(items=>items.map(a=>a.href)),[analysis,song,rice]);
+    assert.deepEqual(await features.evaluateAll(items=>items.map(a=>a.href)),[root+'models/',analysis,song,rice]);
     await open(analysis);
     assert.equal(await page.locator('html').getAttribute('lang'),htmlLang);
     const select=page.locator('#analysis-period');

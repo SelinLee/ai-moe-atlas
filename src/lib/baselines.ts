@@ -11,6 +11,8 @@ export const baselines = entities.map(entity => {
 export const baselineText = {
   zh: {
     title: 'AI 家族索引',
+    deck: (n: number) => `按作者和角色查找 ${n} 个 AI 家族的代表形象、三视图与原作。`,
+    browseSheets: '浏览可下载的三视图', versions: '同一家族的形象',
     intro: '按家族查代表形象、原作者和三视图。每个家族的代表形象由本站选取，同一 AI 可以有多位作者的不同版本。',
     all: '全部家族', ready: '可展示与下载', candidate: '候选待核', missing: '尚无候选',
     next: '核验记录', selected: '代表形象', proposed: '候选形象',
@@ -24,6 +26,8 @@ export const baselineText = {
   },
   en: {
     title: 'AI families',
+    deck: (n: number) => `Find artists, character designs and turnarounds across ${n} AI families.`,
+    browseSheets: 'Browse downloadable turnarounds', versions: 'Designs in this family',
     intro: 'Find character designs, artists and turnaround sheets by family. Each featured design is an editorial pick. Follow the family links to explore other interpretations.',
     all: 'All families', ready: 'Available to download', candidate: 'Under review', missing: 'No candidate',
     next: 'Review notes', selected: 'Featured design', proposed: 'Candidate design',
@@ -37,6 +41,8 @@ export const baselineText = {
   },
   ja: {
     title: 'AI ファミリー一覧',
+    deck: (n: number) => `${n} 組の AI から作者、代表キャラクター、三面図と原作を探せます。`,
+    browseSheets: 'ダウンロード可能な三面図', versions: '同じ AI のデザイン',
     intro: 'AI ごとにキャラクター、作者、三面図を探せます。代表画像は当サイトが選んだ一例です。同じ AI の別のデザインもご覧いただけます。',
     all: 'すべての AI', ready: 'ダウンロード可', candidate: '確認中', missing: '候補なし',
     next: '確認記録', selected: '代表画像', proposed: '候補',

@@ -1,5 +1,7 @@
 ---
 import { t, type Locale } from '../lib/i18n';
+import { artworkKind } from '../lib/artwork-kind.mjs';
+import { searchText } from '../lib/search-text';
 import { path } from '../lib/paths';
 import Icon from './Icon.astro';
 import type { characters } from '../lib/data';
@@ -7,9 +9,10 @@ import type { characters } from '../lib/data';
 interface Props {
   character: typeof characters[number];
   lang: Locale;
+  searchable?: boolean;
   originals: { id: string; width: number; height: number }[];
 }
-const { character: c, lang, originals } = Astro.props;
+const { character: c, lang, originals, searchable = false } = Astro.props;
 const s = t(lang);
 const byId = new Map(originals.map(o => [o.id, o]));
 ---
@@ -18,7 +21,10 @@ const byId = new Map(originals.map(o => [o.id, o]));
     const original = byId.get(e.id);
     if (!original) throw new Error(`Missing original for ${c.id}/${e.id}`);
     const title = `${c.name[lang]} · ${e.label[lang]}`;
-    return <article class="expression-card" id={`${c.id}--${e.id}`}>
+    return <article class="expression-card" id={`${c.id}--${e.id}`}
+      data-kind={searchable ? artworkKind(e.id) : undefined}
+      data-edge={searchable ? Math.max(original.width, original.height) : undefined}
+      data-label={searchable ? searchText([e.id, ...Object.values(e.label)].join(' ')) : undefined}>
       <div class="expression-art alpha">
         <img src={path(`collected/${c.id}/${e.id}/preview.webp`)} alt={title} loading="lazy" width="512" height="512"/>
       </div>

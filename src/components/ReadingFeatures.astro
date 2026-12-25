@@ -1,4 +1,5 @@
 ---
+import { baselines, baselineText } from '../lib/baselines';
 import type { Locale } from '../lib/i18n';
 import { analysisRoute,catSongRoute,riceRoute,readingText } from '../lib/reading-routes';
 import { path } from '../lib/paths';
@@ -6,6 +7,7 @@ import Icon from './Icon.astro';
 const {lang}=Astro.props as {lang:Locale};
 const s=readingText(lang);
 const features=[
+  {route:'models/',title:baselineText[lang].title,description:baselineText[lang].deck(baselines.length),icon:'character'},
   {route:analysisRoute,title:s.analysis,description:s.analysisDeck,icon:'atlas'},
   {route:catSongRoute,title:s.song,description:s.songDeck,icon:'music'},
   {route:riceRoute,title:s.rice,description:s.riceDeck,icon:'book'},
@@ -24,11 +26,12 @@ const features=[
 <style>
   .reading-features {margin-block:22px 30px}
   .reading-features h2 {margin-bottom:13px;font-size:19px;color:var(--type,var(--text))}
-  .reading-features>div {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+  .reading-features>div {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
   a {display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:11px;align-items:start;padding:15px;background:var(--surface);border:1px solid var(--border);border-radius:12px;color:var(--green)}
   a:hover {background:var(--mint);border-color:var(--green)}
   a h3 {font-size:15px;line-height:1.42;color:var(--text)}
   a p {margin-top:5px;font-size:13px;line-height:1.65;color:var(--muted);overflow-wrap:anywhere}
   a>svg:last-child {align-self:center}
-  @media(max-width:760px){.reading-features>div{grid-template-columns:minmax(0,1fr)}}
+  @media(max-width:1100px){.reading-features>div{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:620px){.reading-features>div{grid-template-columns:minmax(0,1fr)}}
 </style>

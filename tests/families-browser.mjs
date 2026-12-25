@@ -1,14 +1,17 @@
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
-import { readFile } from 'node:fs/promises';
+import { readFile, stat } from 'node:fs/promises';
 import { chromium } from 'playwright';
+import { checkAssetFilters } from './asset-filters-browser.mjs';
 
 const origin = process.env.ATLAS_TEST_URL ?? 'http://127.0.0.1:4322/ai-moe-atlas';
 const read = async file => JSON.parse(await readFile(file, 'utf8'));
 const characters = await read('content/characters.json');
 const baselines = await read('content/baselines.json');
 const originals = new Map();
+const packSizes = new Map();
 for (const c of characters.filter(c => c.downloadable)) {
+  packSizes.set(c.id, (await stat('public/packs/' + c.id + '.zip')).size);
   const { source } = await read('public/collected/' + c.id + '/manifest.json');
   for (const file of source.originals) originals.set(c.id + '/#original-' + file.id, file);
 }
@@ -54,6 +57,13 @@ try {
     assert.equal(await visible.count(), 1);
     assert.equal(await visible.getAttribute('data-baseline'), 'gemini');
     if (lang === 'en') assert.equal(await page.textContent('#family-unit'), 'family');
+    const version = visible.locator('.family-members[open] [data-identity]:visible');
+    assert.equal(await version.count(), 1);
+    assert.ok(await version.locator('a[href$="/characters/reiyuki-gemini-chan/"]').isVisible());
+    await query.fill('ReiYuki ZipZipPipe');
+    assert.equal(await visible.count(), 0, 'Names from distinct characters should not match the same design');
+    await query.fill('Claude Ninon');
+    assert.ok(await page.locator('[data-baseline="claude"] .family-members[open] a[href$="/characters/ninon-claude-orange-dress/"]').isVisible());
     await query.fill('unlisted-family-xyz');
     assert.ok(await page.isVisible('#family-empty'));
     await query.fill('ＨＥＲＭＥＳ');
@@ -66,6 +76,14 @@ try {
 
     await page.goto(root + 'assets/');
     assert.ok(await fits());
+    const downloads = await page.locator('[data-pack-bytes]').evaluateAll(links => links.map(a => ({
+      id: a.closest('.asset-section').id, size: Number(a.dataset.packBytes), label: a.textContent,
+    })));
+    assert.equal(downloads.length, packSizes.size);
+    for (const {id, size, label} of downloads) {
+      assert.equal(size, packSizes.get(id));
+      assert.ok(label.includes((size / 1_000_000).toFixed(1) + ' MB'));
+    }
     const entries = await page.locator('[data-original-link]').evaluateAll(nodes => nodes.map(a => ({
       key: a.href.split('/characters/')[1], text: a.textContent,
       png: a.parentElement.querySelector('a[download]')?.textContent,
@@ -77,6 +95,7 @@ try {
       assert.ok(file && text.includes(file.width + ' × ' + file.height), key);
       assert.match(png, /PNG 512 × 512/);
     }
+    await checkAssetFilters(page, root, characters, originals);
     // Exercise each deep link, including automatic disclosure of a nested target.
     for (const {type, href} of links) {
       const response = await page.goto(href, {waitUntil:'load'});
@@ -112,6 +131,9 @@ try {
   await fallback.goto(origin + '/zh/models/');
   assert.equal(await fallback.locator('[data-baseline]:visible').count(), baselines.length);
   assert.ok(await fallback.locator('#family-filters').isHidden());
+  await fallback.goto(origin + '/zh/assets/');
+  assert.ok(await fallback.locator('#asset-filters').isHidden());
+  assert.equal(await fallback.locator('.expression-card:visible').count(), originals.size);
   assert.deepEqual(errors, []);
 } finally {
   await browser.close();

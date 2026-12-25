@@ -1,0 +1,20 @@
+---
+import { stat } from 'node:fs/promises';
+import Icon from './Icon.astro';
+import { packDownload } from '../lib/pack-downloads';
+
+interface Props { id: string; label: string }
+const { id, label } = Astro.props;
+// Both local downloads and the commit-pinned Pages URL point to this ZIP.
+const { size } = await stat(`public/packs/${id}.zip`);
+const megabytes = (size / 1_000_000).toFixed(1);
+---
+<a class="button pack-download" download href={packDownload(id)} data-pack-bytes={size}>
+  <Icon name="download" size={17}/>
+  <span>{label}</span>
+  <span class="pack-size">ZIP · {megabytes} MB</span>
+</a>
+<style>
+  .pack-download {max-width:100%;flex-wrap:wrap;row-gap:3px}
+  .pack-size {font-size:12px;white-space:nowrap;font-variant-numeric:tabular-nums}
+</style>

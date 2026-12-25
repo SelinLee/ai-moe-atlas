@@ -18,6 +18,10 @@
 
 [カテゴリー別の閲覧](https://selinlee.github.io/ai-moe-atlas/ja/collection/?category=animation&sort=likes) では一度に30件を読み込み、キーワード検索には全件の索引を使います。[詳細一覧](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation) は1ページ24件です。個別の作品を共有する際は、順位が変わっても参照できるように `resources/?category=…#作品ID` を使います。公開前に `npm run test:directory` と `npm run test:resources` でページ間の順序、別名、旧リンク、言語切り替え、スクリプト無効時の移動、通信失敗後の再試行を確認します。
 
+[素材ダウンロード](https://selinlee.github.io/ai-moe-atlas/ja/assets/?kind=turnaround) では AI、作者、画像名、種類、原画の長辺、利用条件で絞り込めます。寸法は原画ごとの記録から取得します。絞り込み後も ZIP の内容は変わりません。ボタンには ZIP 全体の容量を10進数の MB で表示します。出典と利用条件はキャラクターページでご確認ください。2026年12月25日に確認した原画144点のうち47点は長辺が2,048ピクセル以上で、そのうち11点は4,096ピクセル以上です。
+
+`npm run build` の最後に、3言語の全カテゴリーページを索引と照合し、版、順序、クレジット、表紙、出典を確認します。
+
 ## ファンネタの項目を作る
 
 [白いご飯の項目](../content/memes.json)をひな型にできます。固有の `id` を付け、名称、別名、意味、出典の説明を三言語で用意します。`timeline` は出典を確認できた初期の用例、`uses` は代表的な使われ方です。各例に収録作品 ID と保存した証拠を指定すると、公開日を作品の記録から取得します。起源を断定するには発端を確認できる証拠が必要です。

@@ -9,6 +9,7 @@
   "scripts": {
     "dev": "astro dev --host 127.0.0.1",
     "build": "node scripts/validate.mjs && astro build",
+    "postbuild": "node scripts/verify-directory.mjs",
     "preview": "astro preview --host 127.0.0.1",
     "assets": "node scripts/build-assets.mjs",
     "validate": "node scripts/validate.mjs",

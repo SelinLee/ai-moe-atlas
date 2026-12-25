@@ -239,7 +239,7 @@ export function directoryIndex(lang: Locale) {
   return [...highlights, ...rows.filter(row => !highlights.has(row))];
 }
 
-export const directoryPageSize = 30;
+export { directoryPageSize } from './directory-pagination.mjs';
 export function directoryRevision(rows: SearchResult[]) {
   return createHash('sha256').update(JSON.stringify(rows)).digest('hex').slice(0, 16);
 }

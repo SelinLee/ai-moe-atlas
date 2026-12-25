@@ -1,5 +1,6 @@
+import { artworkKind } from './artwork-kind.mjs';
 import { baselines } from './baselines';
-import { characters } from './data';
+import { characters, characterIdentity } from './data';
 import { creatorGalleries } from './creator-galleries';
 import { searchText } from './search-text';
 import { canUse } from './usage';
@@ -11,7 +12,7 @@ export const families = baselines.map(baseline => {
   const members = characters.filter(c => c.entity === entity.id);
   const packs = members.filter(c => c.downloadable && c.preview && canUse(c.id, 'featured'));
   const local = packs.flatMap(c => c.assets
-    .filter(asset => /(?:^|-)turnaround$/.test(asset.id))
+    .filter(asset => artworkKind(asset.id) === 'turnaround')
     .map(asset => ({ character: c, id: asset.id, label: asset.label })));
   const external = members.flatMap(c => {
     // A pack takes priority for the same character. Other versions of the
@@ -22,12 +23,11 @@ export const families = baselines.map(baseline => {
       .filter(item => item.kind === 'views')
       .map(item => ({ character: c, page: item.page, variant: item.variant }));
   });
-  const keywords = [
-    entity.id, entity.name, entity.provider,
-    ...members.flatMap(c => [c.id, ...Object.values(c.name), c.author, ...c.attribution.map(a => a.name)]),
-  ];
+  const identities = members.map(c => ({ character: c, words: searchText(characterIdentity(c)) }));
+  const keywords = searchText([entity.id, entity.name, entity.provider,
+    identities.length === 1 ? identities[0].words : ''].join(' '));
   return {
-    ...baseline, members, local, external, keywords: searchText([...new Set(keywords)].join(' ')),
+    ...baseline, members: identities, local, external, keywords,
     originalCount: packs.reduce((n, c) => n + c.assets.length, 0),
   };
 });
