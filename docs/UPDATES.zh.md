@@ -758,6 +758,8 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 
 ### 🐾 桌宠与交互项目
 
+核对 7 个已收录桌宠的美术与来源。Windows 大肥鱼的正、侧、背 PNG 与 1190fasheqi 固定版逐字节相同，三视图现有单独出处和封面。Copiwaifu 加入可动模型分类，分别链接桌面与网页演示的 Yulia 清单和 Cubism Core 许可。Kimi 娘补两段作者动图，Deepy 补两套帧数据入口，OpenPet 补五套固定版素材，DSH 鲸鱼娘与 WorkBuddy 移植版补 SuteraWu 的署名来源。 [上游三视图](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#dafeiyu-pet-upstream-three-views) · [Copiwaifu · Live2D](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#copiwaifu-live2d) · [DSH 鲸鱼娘动作总览](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#sutera-whale-musume-action-board) · [核验记录](../content/research/2026-12-25/desktop-pet-artwork-attribution-and-file-recheck.json)
+
 收录鸭朔也的同人网页游戏《狂扁小模型 · 硅谷乐园》。提供作者试玩入口和固定版署名文档，单列程序的非商业源码共享许可与指定改绘的 CC BY-NC-SA 4.0。 [硅谷乐园](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#truthenforcer-silicon-valley-park) · [署名与授权核验](../content/research/2026-12-25/truthenforcer-silicon-valley-park.json)
 
 补齐 DeskLLMPet 的动画出处。isKage 在固定版说明中标明动画来自 PC2005-cloud 的 dsh-pet，并提供自定义图标与动画文档。收录 JXC240 的三角色互动桌宠和 Slime-J 鲸鱼娘桌宠，分别关联 gmskywalker 与 dsh-pet。三人公开预览和待机 WebP 保留作者固定版入口，图件的独立使用条件另行核对。 [DeskLLMPet](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#desk-llm-pet) · [JXC240 三角色桌宠](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#jxc240-whale-desktop-pet) · [Slime-J 鲸鱼娘桌宠](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#slime-j-dafeiyu-pet) · [署名与核验](../content/research/2026-12-25/desk-llm-pet-animation-source-and-license.json)

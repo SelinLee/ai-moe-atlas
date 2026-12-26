@@ -1,0 +1,35 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "dafeiyu-pet-upstream-three-views",
+      "publisher": "1190fasheqi",
+      "kind": "direct-artwork-file",
+      "publication": "https://github.com/1190fasheqi/dafeiyu-pet/blob/2822f8f215e34f3177c00b1fb6c0d073eefdea31/sprites/%E6%AD%A3%E9%9D%A2.png",
+      "sourceUrl": "https://github.com/1190fasheqi/dafeiyu-pet/blob/2822f8f215e34f3177c00b1fb6c0d073eefdea31/sprites/%E6%AD%A3%E9%9D%A2.png",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-25/dafeiyu-pet-upstream-three-views.json",
+        "sha256": "11978af7e4dc1ec5870f2bf5039976e2feeb8e4023fe4a81b30f11db7d85382a",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://github.com/1190fasheqi/dafeiyu-pet/blob/2822f8f215e34f3177c00b1fb6c0d073eefdea31/sprites/%E6%AD%A3%E9%9D%A2.png",
+        "title": "大肥鱼桌宠 · 上游三视图",
+        "httpStatus": 200,
+        "observedAt": "2026-12-25T05:43:21.866Z",
+        "sha256": "0eb377eb3d33dab1cb7cf9c9df770186e7baf1b49b99963be311717a5d734385"
+      },
+      "image": {
+        "url": "https://raw.githubusercontent.com/1190fasheqi/dafeiyu-pet/2822f8f215e34f3177c00b1fb6c0d073eefdea31/sprites/%E6%AD%A3%E9%9D%A2.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-25T05:43:21.866Z",
+        "sha256": "0eb377eb3d33dab1cb7cf9c9df770186e7baf1b49b99963be311717a5d734385",
+        "gitBlobSha": "9f7464eeae0b0de11323429c7e677dab619ac83e",
+        "width": 255,
+        "height": 340,
+        "bytes": 148915
+      }
+    }
+  ]
+}

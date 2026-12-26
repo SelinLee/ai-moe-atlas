@@ -758,6 +758,8 @@ Claude の短編やインタラクティブ動画、カバーを含む27件を�
 
 ### 🐾 ペット・インタラクティブ作品
 
+収録済みペット7件の画像と出典を照合しました。Windows 版の正面・側面・背面 PNG は1190fasheqiの固定版とバイト単位で一致し、カバー付きの出典項目を追加しました。Copiwaifu を可動モデルに追加し、デスクトップ版とウェブ版の Yulia 設定と Cubism Core 許諾を掲載。Kimi の GIF 2点、Deepy のフレーム集2組、OpenPet の固定版5種、DSH と WorkBuddy 版の SuteraWu クレジットも追加しました。 [上流の三面図](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#dafeiyu-pet-upstream-three-views) · [Copiwaifu Live2D](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#copiwaifu-live2d) · [DSH クジラ娘の動作一覧](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#sutera-whale-musume-action-board) · [確認記録](../content/research/2026-12-25/desktop-pet-artwork-attribution-and-file-recheck.json)
+
 鸭朔也の同人ブラウザゲーム「シリコンバレー・パーク」を追加。作者のプレイページと固定版クレジットへ案内し、プログラムの非商用ソース共有ライセンスと対象改変の CC BY-NC-SA 4.0 を個別に記録。 [シリコンバレー・パーク](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#truthenforcer-silicon-valley-park) · [クレジットと許諾](../content/research/2026-12-25/truthenforcer-silicon-valley-park.json)
 
 isKage の固定版 README とカスタマイズ資料で、DeskLLMPet のアニメーションが PC2005-cloud の dsh-pet に由来することを確認。JXC240 の3人のデスクトップペットと Slime-J のクジラ娘を追加し、それぞれ gmskywalker と dsh-pet へ関連付けた。3人のプレビューと待機 WebP は作者の固定版へ案内し、画像の個別利用条件は確認中。 [DeskLLMPet](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#desk-llm-pet) · [JXC240 のデスクトップペット](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#jxc240-whale-desktop-pet) · [Slime-J のクジラ娘](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#slime-j-dafeiyu-pet) · [クレジットと出典](../content/research/2026-12-25/desk-llm-pet-animation-source-and-license.json)

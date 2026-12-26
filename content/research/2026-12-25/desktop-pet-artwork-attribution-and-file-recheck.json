@@ -1,0 +1,526 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "copiwaifu": {
+    "publication": "https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md",
+    "desktopModel": {
+      "repo": "Panzer-Jack/Copiwaifu",
+      "commit": "ce56b4cdae67e6a31e02ba4cb2e0159121664bd5",
+      "path": "public/Resources/Yulia/Yulia.model3.json",
+      "url": "https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/public/Resources/Yulia/Yulia.model3.json",
+      "rawUrl": "https://raw.githubusercontent.com/Panzer-Jack/Copiwaifu/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/public/Resources/Yulia/Yulia.model3.json",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-25T05:41:45.984Z",
+      "sourceSha256": "f09fdb46d27c6e7c3accca7466784843ba8680ad5f4dbabc7b0f79e53e566e00",
+      "gitBlobSha": "7138ff857ea67c94cc9e96ae7005f0a560566492",
+      "bytes": 1170
+    },
+    "demoModel": {
+      "repo": "Panzer-Jack/Copiwaifu",
+      "commit": "ce56b4cdae67e6a31e02ba4cb2e0159121664bd5",
+      "path": "docs/public/Resources/Yulia/Yulia.model3.json",
+      "url": "https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/docs/public/Resources/Yulia/Yulia.model3.json",
+      "rawUrl": "https://raw.githubusercontent.com/Panzer-Jack/Copiwaifu/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/docs/public/Resources/Yulia/Yulia.model3.json",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-25T05:41:45.816Z",
+      "sourceSha256": "f9664d68f3a8ce9b167f403f19c9b0754e98d332324bd9ef18bf8acd13aa9bfe",
+      "gitBlobSha": "93a03da5ff8a549d25f0c3fa71392d201ea10429",
+      "bytes": 1105
+    },
+    "sharedBinary": [
+      {
+        "repo": "Panzer-Jack/Copiwaifu",
+        "commit": "ce56b4cdae67e6a31e02ba4cb2e0159121664bd5",
+        "path": "public/Resources/Yulia/Yulia.moc3",
+        "url": "https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/public/Resources/Yulia/Yulia.moc3",
+        "rawUrl": "https://raw.githubusercontent.com/Panzer-Jack/Copiwaifu/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/public/Resources/Yulia/Yulia.moc3",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-25T05:43:21.765Z",
+        "bytes": 261376,
+        "sourceSha256": "cfcf6a9f4850e07255c7f8939127270bb7c3584b0cc36173192002013565ce8b",
+        "gitBlobSha": "8e26016f560ef0abb6543f3647fae43383aabc69"
+      },
+      {
+        "repo": "Panzer-Jack/Copiwaifu",
+        "commit": "ce56b4cdae67e6a31e02ba4cb2e0159121664bd5",
+        "path": "docs/public/Resources/Yulia/Yulia.moc3",
+        "url": "https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/docs/public/Resources/Yulia/Yulia.moc3",
+        "rawUrl": "https://raw.githubusercontent.com/Panzer-Jack/Copiwaifu/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/docs/public/Resources/Yulia/Yulia.moc3",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-25T05:43:21.991Z",
+        "bytes": 261376,
+        "sourceSha256": "cfcf6a9f4850e07255c7f8939127270bb7c3584b0cc36173192002013565ce8b",
+        "gitBlobSha": "8e26016f560ef0abb6543f3647fae43383aabc69"
+      }
+    ],
+    "sharedTexture": {
+      "path": "Yulia.8192/texture_00.png",
+      "gitBlobSha": "24c502c4d85fe2cc96b529cb6079487f70dc4427",
+      "bytes": 12972306
+    },
+    "desktopMotionGroups": [
+      "Complete",
+      "Idle",
+      "Thinking",
+      "ToolUse"
+    ],
+    "coreTerms": {
+      "repo": "Panzer-Jack/Copiwaifu",
+      "commit": "ce56b4cdae67e6a31e02ba4cb2e0159121664bd5",
+      "path": "public/Core/LICENSE.md",
+      "url": "https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/public/Core/LICENSE.md",
+      "rawUrl": "https://raw.githubusercontent.com/Panzer-Jack/Copiwaifu/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/public/Core/LICENSE.md",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-25T05:41:46.133Z",
+      "sourceSha256": "b81e37048010ef1d336106151201a0323c3309cae44aecdedf57831fe88fa991",
+      "gitBlobSha": "4139d4f3b286105705790e02aba8539fc6150020",
+      "bytes": 520
+    },
+    "scope": "The Cubism Core license applies to SDK files. No independent artwork license was found next to the Yulia manifest."
+  },
+  "localPet": {
+    "publication": "https://github.com/QCYTSN/ds-local-pet/blob/d78094b2cf04e1cc3be5d14a31cfedd8ed059579/README.md",
+    "upstream": {
+      "repo": "1190fasheqi/dafeiyu-pet",
+      "commit": "2822f8f215e34f3177c00b1fb6c0d073eefdea31",
+      "path": "README.md",
+      "url": "https://github.com/1190fasheqi/dafeiyu-pet/blob/2822f8f215e34f3177c00b1fb6c0d073eefdea31/README.md",
+      "rawUrl": "https://raw.githubusercontent.com/1190fasheqi/dafeiyu-pet/2822f8f215e34f3177c00b1fb6c0d073eefdea31/README.md",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-25T05:43:21.285Z",
+      "bytes": 2587,
+      "sourceSha256": "c7b7ccfe071c083a88ff4f630728ebeaf03a6793a3f4beaad6c92225e6582fe0",
+      "gitBlobSha": "1333be5d18a236111ab7d811a188cdba4ae517a1"
+    },
+    "credits": {
+      "repo": "QCYTSN/ds-local-pet",
+      "commit": "d78094b2cf04e1cc3be5d14a31cfedd8ed059579",
+      "path": "CREDITS.md",
+      "url": "https://github.com/QCYTSN/ds-local-pet/blob/d78094b2cf04e1cc3be5d14a31cfedd8ed059579/CREDITS.md",
+      "rawUrl": "https://raw.githubusercontent.com/QCYTSN/ds-local-pet/d78094b2cf04e1cc3be5d14a31cfedd8ed059579/CREDITS.md",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-25T05:41:47.438Z",
+      "sourceSha256": "d31b0b64584c14fc39b71f540a3c8dadf1aad43559a92a4d1524d67bb7e556aa",
+      "gitBlobSha": "d844101070f4bc792fdbc8e4e67e6b5cfce6556a",
+      "bytes": 1557
+    },
+    "assetTerms": {
+      "repo": "QCYTSN/ds-local-pet",
+      "commit": "d78094b2cf04e1cc3be5d14a31cfedd8ed059579",
+      "path": "ASSET_LICENSE.md",
+      "url": "https://github.com/QCYTSN/ds-local-pet/blob/d78094b2cf04e1cc3be5d14a31cfedd8ed059579/ASSET_LICENSE.md",
+      "rawUrl": "https://raw.githubusercontent.com/QCYTSN/ds-local-pet/d78094b2cf04e1cc3be5d14a31cfedd8ed059579/ASSET_LICENSE.md",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-25T05:41:45.439Z",
+      "sourceSha256": "08e0d49ec7a4f4e7d7c809105fe8eb115253f963e11dacfd185f5f9540261610",
+      "gitBlobSha": "e6b72a911de85f1080433704f9870eeb6e730256",
+      "bytes": 4561
+    },
+    "views": [
+      {
+        "view": "front",
+        "original": {
+          "repo": "1190fasheqi/dafeiyu-pet",
+          "commit": "2822f8f215e34f3177c00b1fb6c0d073eefdea31",
+          "path": "sprites/正面.png",
+          "url": "https://github.com/1190fasheqi/dafeiyu-pet/blob/2822f8f215e34f3177c00b1fb6c0d073eefdea31/sprites/%E6%AD%A3%E9%9D%A2.png",
+          "rawUrl": "https://raw.githubusercontent.com/1190fasheqi/dafeiyu-pet/2822f8f215e34f3177c00b1fb6c0d073eefdea31/sprites/%E6%AD%A3%E9%9D%A2.png",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-25T05:43:21.866Z",
+          "bytes": 148915,
+          "sourceSha256": "0eb377eb3d33dab1cb7cf9c9df770186e7baf1b49b99963be311717a5d734385",
+          "gitBlobSha": "9f7464eeae0b0de11323429c7e677dab619ac83e",
+          "width": 255,
+          "height": 340,
+          "format": "png"
+        },
+        "downstream": {
+          "repo": "QCYTSN/ds-local-pet",
+          "commit": "d78094b2cf04e1cc3be5d14a31cfedd8ed059579",
+          "path": "sprites/正面.png",
+          "url": "https://github.com/QCYTSN/ds-local-pet/blob/d78094b2cf04e1cc3be5d14a31cfedd8ed059579/sprites/%E6%AD%A3%E9%9D%A2.png",
+          "rawUrl": "https://raw.githubusercontent.com/QCYTSN/ds-local-pet/d78094b2cf04e1cc3be5d14a31cfedd8ed059579/sprites/%E6%AD%A3%E9%9D%A2.png",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-25T05:43:21.743Z",
+          "bytes": 148915,
+          "sourceSha256": "0eb377eb3d33dab1cb7cf9c9df770186e7baf1b49b99963be311717a5d734385",
+          "gitBlobSha": "9f7464eeae0b0de11323429c7e677dab619ac83e",
+          "width": 255,
+          "height": 340,
+          "format": "png"
+        }
+      },
+      {
+        "view": "side",
+        "original": {
+          "repo": "1190fasheqi/dafeiyu-pet",
+          "commit": "2822f8f215e34f3177c00b1fb6c0d073eefdea31",
+          "path": "sprites/侧面.png",
+          "url": "https://github.com/1190fasheqi/dafeiyu-pet/blob/2822f8f215e34f3177c00b1fb6c0d073eefdea31/sprites/%E4%BE%A7%E9%9D%A2.png",
+          "rawUrl": "https://raw.githubusercontent.com/1190fasheqi/dafeiyu-pet/2822f8f215e34f3177c00b1fb6c0d073eefdea31/sprites/%E4%BE%A7%E9%9D%A2.png",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-25T05:43:21.807Z",
+          "bytes": 115795,
+          "sourceSha256": "f10739a81f47f9d0e3b37628d74091840a52cae897c56200e44fa51d4f39450b",
+          "gitBlobSha": "f017c862d251ee11b580c22f8d9fcaa390f126ba",
+          "width": 222,
+          "height": 340,
+          "format": "png"
+        },
+        "downstream": {
+          "repo": "QCYTSN/ds-local-pet",
+          "commit": "d78094b2cf04e1cc3be5d14a31cfedd8ed059579",
+          "path": "sprites/侧面.png",
+          "url": "https://github.com/QCYTSN/ds-local-pet/blob/d78094b2cf04e1cc3be5d14a31cfedd8ed059579/sprites/%E4%BE%A7%E9%9D%A2.png",
+          "rawUrl": "https://raw.githubusercontent.com/QCYTSN/ds-local-pet/d78094b2cf04e1cc3be5d14a31cfedd8ed059579/sprites/%E4%BE%A7%E9%9D%A2.png",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-25T05:43:21.809Z",
+          "bytes": 115795,
+          "sourceSha256": "f10739a81f47f9d0e3b37628d74091840a52cae897c56200e44fa51d4f39450b",
+          "gitBlobSha": "f017c862d251ee11b580c22f8d9fcaa390f126ba",
+          "width": 222,
+          "height": 340,
+          "format": "png"
+        }
+      },
+      {
+        "view": "back",
+        "original": {
+          "repo": "1190fasheqi/dafeiyu-pet",
+          "commit": "2822f8f215e34f3177c00b1fb6c0d073eefdea31",
+          "path": "sprites/背面.png",
+          "url": "https://github.com/1190fasheqi/dafeiyu-pet/blob/2822f8f215e34f3177c00b1fb6c0d073eefdea31/sprites/%E8%83%8C%E9%9D%A2.png",
+          "rawUrl": "https://raw.githubusercontent.com/1190fasheqi/dafeiyu-pet/2822f8f215e34f3177c00b1fb6c0d073eefdea31/sprites/%E8%83%8C%E9%9D%A2.png",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-25T05:43:21.824Z",
+          "bytes": 118776,
+          "sourceSha256": "f26374d1158a4213002af07f2fbf6eecb326ef33da71d91ac7ccc4b65a7176bf",
+          "gitBlobSha": "0af17e4f1a5c1d395c21d2c4ffdc590c2386c554",
+          "width": 253,
+          "height": 340,
+          "format": "png"
+        },
+        "downstream": {
+          "repo": "QCYTSN/ds-local-pet",
+          "commit": "d78094b2cf04e1cc3be5d14a31cfedd8ed059579",
+          "path": "sprites/背面.png",
+          "url": "https://github.com/QCYTSN/ds-local-pet/blob/d78094b2cf04e1cc3be5d14a31cfedd8ed059579/sprites/%E8%83%8C%E9%9D%A2.png",
+          "rawUrl": "https://raw.githubusercontent.com/QCYTSN/ds-local-pet/d78094b2cf04e1cc3be5d14a31cfedd8ed059579/sprites/%E8%83%8C%E9%9D%A2.png",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-25T05:43:21.810Z",
+          "bytes": 118776,
+          "sourceSha256": "f26374d1158a4213002af07f2fbf6eecb326ef33da71d91ac7ccc4b65a7176bf",
+          "gitBlobSha": "0af17e4f1a5c1d395c21d2c4ffdc590c2386c554",
+          "width": 253,
+          "height": 340,
+          "format": "png"
+        }
+      }
+    ]
+  },
+  "deepy": {
+    "publication": "https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md",
+    "frameSets": [
+      {
+        "repo": "ccch1mneyyy/dsh-TUI",
+        "commit": "7a2ed3951a656f1dcd66b774d9ce36789dcd2d83",
+        "path": "assets/deepy/frames.json",
+        "url": "https://github.com/ccch1mneyyy/dsh-TUI/blob/7a2ed3951a656f1dcd66b774d9ce36789dcd2d83/assets/deepy/frames.json",
+        "rawUrl": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-TUI/7a2ed3951a656f1dcd66b774d9ce36789dcd2d83/assets/deepy/frames.json",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-25T05:41:45.767Z",
+        "sourceSha256": "48fecd5f89e8e565e306e179c8c8db9749bcf3b5e99569de4e83b315f49c2d14",
+        "gitBlobSha": "fd291c8991ee19c96ef8c60b29c07653fe42eb52",
+        "bytes": 274236,
+        "size": [
+          42,
+          30
+        ],
+        "animationCount": 20
+      },
+      {
+        "repo": "ccch1mneyyy/dsh-TUI",
+        "commit": "bf8a23c717c7b066190ceb39420cb80614fbc184",
+        "path": "assets/whaleGirl/frames.json",
+        "url": "https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/assets/whaleGirl/frames.json",
+        "rawUrl": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-TUI/bf8a23c717c7b066190ceb39420cb80614fbc184/assets/whaleGirl/frames.json",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-25T05:44:30.171Z",
+        "bytes": 367622,
+        "sourceSha256": "375d8791d4d3fe5b7a62a58c19d5452982c38ed0b4899580f9891133241ab94a",
+        "gitBlobSha": "02ea971bba07211e7e636f200c857a46d03cf119",
+        "size": [
+          42,
+          30
+        ],
+        "animationCount": 22
+      }
+    ],
+    "scope": "Git blobs for both frame files match the earlier and current pinned trees. Terms for GIF-derived artwork remain separate."
+  },
+  "openpet": {
+    "publication": "https://github.com/AwesomeHou/openpet-ai-girls/blob/72677712a7991b32f87c219dd8a6d86e5cc4f672/README.zh-CN.md",
+    "reviewedReadme": {
+      "repo": "AwesomeHou/openpet-ai-girls",
+      "commit": "178326cdf37804b1cf07f99b13fb006650796a39",
+      "path": "README.zh-CN.md",
+      "url": "https://github.com/AwesomeHou/openpet-ai-girls/blob/178326cdf37804b1cf07f99b13fb006650796a39/README.zh-CN.md",
+      "rawUrl": "https://raw.githubusercontent.com/AwesomeHou/openpet-ai-girls/178326cdf37804b1cf07f99b13fb006650796a39/README.zh-CN.md",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-25T05:41:45.963Z",
+      "sourceSha256": "63c53a8753f2c7fdd4c73e6ddadb239f10e7e2d744ce6aea4af144caa666bc98",
+      "gitBlobSha": "c1568222ad01aa68cc19f64b80c9470b799732da",
+      "bytes": 5330
+    },
+    "packages": [
+      {
+        "label": "DeepSeek",
+        "url": "https://github.com/AwesomeHou/openpet-ai-girls/tree/72677712a7991b32f87c219dd8a6d86e5cc4f672/deepseek",
+        "assets": [
+          {
+            "path": "deepseek/pet.json",
+            "gitBlobSha": "aaa2bbd52ca9c2c27905e9e83ef61a60bb868933",
+            "bytes": 321
+          },
+          {
+            "path": "deepseek/spritesheet.webp",
+            "gitBlobSha": "3756e49b272270f1c10046ebcd5cb9f84678786b",
+            "bytes": 2455332
+          }
+        ]
+      },
+      {
+        "label": "Doubao",
+        "url": "https://github.com/AwesomeHou/openpet-ai-girls/tree/72677712a7991b32f87c219dd8a6d86e5cc4f672/doubao",
+        "assets": [
+          {
+            "path": "doubao/pet.json",
+            "gitBlobSha": "e5385e6445e2f5b3eeb8ddbeb9a18fa00cc87877",
+            "bytes": 288
+          },
+          {
+            "path": "doubao/spritesheet.webp",
+            "gitBlobSha": "a9b5c05b413aa74ef4f5db90a7c496406dd49009",
+            "bytes": 1061374
+          }
+        ]
+      },
+      {
+        "label": "Gemini",
+        "url": "https://github.com/AwesomeHou/openpet-ai-girls/tree/72677712a7991b32f87c219dd8a6d86e5cc4f672/gemini",
+        "assets": [
+          {
+            "path": "gemini/pet.json",
+            "gitBlobSha": "a5ba7372922bc2dd88521a4c1757ad287a1998c3",
+            "bytes": 329
+          },
+          {
+            "path": "gemini/spritesheet.webp",
+            "gitBlobSha": "8bf2500c141cd9393d67c36de97591d084eb22d5",
+            "bytes": 2033944
+          }
+        ]
+      },
+      {
+        "label": "ChatGPT",
+        "url": "https://github.com/AwesomeHou/openpet-ai-girls/tree/72677712a7991b32f87c219dd8a6d86e5cc4f672/chatgpt",
+        "assets": [
+          {
+            "path": "chatgpt/pet.json",
+            "gitBlobSha": "87e04fcff0c8c27925dd3c5b0802bcdf758663e5",
+            "bytes": 284
+          },
+          {
+            "path": "chatgpt/spritesheet.webp",
+            "gitBlobSha": "ea31b9271c8798564ceffe3aaf2c7030d3defe40",
+            "bytes": 1248320
+          }
+        ]
+      },
+      {
+        "label": "Claude",
+        "url": "https://github.com/AwesomeHou/openpet-ai-girls/tree/72677712a7991b32f87c219dd8a6d86e5cc4f672/claude",
+        "assets": [
+          {
+            "path": "claude/pet.json",
+            "gitBlobSha": "f9c9decada9e175c817f7ef87819ddd2e4b9dee4",
+            "bytes": 311
+          },
+          {
+            "path": "claude/spritesheet.webp",
+            "gitBlobSha": "22f399292b54d7877eb2f6e56c4ce01c8dce93a2",
+            "bytes": 2414696
+          }
+        ]
+      }
+    ],
+    "scope": "Ten files for five packages match from the earlier reviewed release to the December recheck. The project README specifies intended reuse."
+  },
+  "kimi": {
+    "publication": "https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md",
+    "readme": {
+      "repo": "izayoi-sanson/Kimi-musume-pet",
+      "commit": "c38e55efb8a4d31a75997600d31f7e9f14a82fea",
+      "path": "README.md",
+      "url": "https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md",
+      "rawUrl": "https://raw.githubusercontent.com/izayoi-sanson/Kimi-musume-pet/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-25T05:40:57.388Z",
+      "sourceSha256": "a29599e27f53247c237dc578fbc7f5c45fd87b59397e5a6739d9486abd98153b",
+      "gitBlobSha": "47a41302dca5afb56587215bde6458371066f5db",
+      "bytes": 13308
+    },
+    "previews": [
+      {
+        "publication": {
+          "repo": "izayoi-sanson/Kimi-musume-pet",
+          "commit": "c38e55efb8a4d31a75997600d31f7e9f14a82fea",
+          "path": "01-idle-static.png",
+          "url": "https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/01-idle-static.png",
+          "rawUrl": "https://raw.githubusercontent.com/izayoi-sanson/Kimi-musume-pet/c38e55efb8a4d31a75997600d31f7e9f14a82fea/01-idle-static.png",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-25T05:44:30.388Z",
+          "bytes": 117159,
+          "sourceSha256": "5d637fc3620608c3cf96be8e0c421f8b7f5263ec01c4488ef0628751f0ebadbb",
+          "gitBlobSha": "41ed881ee1f54e8db13a45d9ca5fb586b7336a08",
+          "width": 256,
+          "height": 288,
+          "format": "png"
+        },
+        "duplicate": {
+          "repo": "izayoi-sanson/Kimi-musume-pet",
+          "commit": "c38e55efb8a4d31a75997600d31f7e9f14a82fea",
+          "path": "docs/previews/01-idle-static.png",
+          "url": "https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/docs/previews/01-idle-static.png",
+          "rawUrl": "https://raw.githubusercontent.com/izayoi-sanson/Kimi-musume-pet/c38e55efb8a4d31a75997600d31f7e9f14a82fea/docs/previews/01-idle-static.png",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-25T05:44:30.338Z",
+          "bytes": 117159,
+          "sourceSha256": "5d637fc3620608c3cf96be8e0c421f8b7f5263ec01c4488ef0628751f0ebadbb",
+          "gitBlobSha": "41ed881ee1f54e8db13a45d9ca5fb586b7336a08",
+          "width": 256,
+          "height": 288,
+          "format": "png"
+        }
+      },
+      {
+        "publication": {
+          "repo": "izayoi-sanson/Kimi-musume-pet",
+          "commit": "c38e55efb8a4d31a75997600d31f7e9f14a82fea",
+          "path": "02-working.gif",
+          "url": "https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/02-working.gif",
+          "rawUrl": "https://raw.githubusercontent.com/izayoi-sanson/Kimi-musume-pet/c38e55efb8a4d31a75997600d31f7e9f14a82fea/02-working.gif",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-25T05:44:31.232Z",
+          "bytes": 952433,
+          "sourceSha256": "202a6dd6252c2504be565665fd489b21ee7b80276f99f8e62c03bf0346b4123a",
+          "gitBlobSha": "03bd2c4b114205fbb509cadc02a43099a701f008",
+          "width": 256,
+          "height": 288,
+          "format": "gif",
+          "pages": 28
+        },
+        "duplicate": {
+          "repo": "izayoi-sanson/Kimi-musume-pet",
+          "commit": "c38e55efb8a4d31a75997600d31f7e9f14a82fea",
+          "path": "docs/previews/02-working.gif",
+          "url": "https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/docs/previews/02-working.gif",
+          "rawUrl": "https://raw.githubusercontent.com/izayoi-sanson/Kimi-musume-pet/c38e55efb8a4d31a75997600d31f7e9f14a82fea/docs/previews/02-working.gif",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-25T05:44:31.031Z",
+          "bytes": 952433,
+          "sourceSha256": "202a6dd6252c2504be565665fd489b21ee7b80276f99f8e62c03bf0346b4123a",
+          "gitBlobSha": "03bd2c4b114205fbb509cadc02a43099a701f008",
+          "width": 256,
+          "height": 288,
+          "format": "gif",
+          "pages": 28
+        }
+      },
+      {
+        "publication": {
+          "repo": "izayoi-sanson/Kimi-musume-pet",
+          "commit": "c38e55efb8a4d31a75997600d31f7e9f14a82fea",
+          "path": "03-dragging.gif",
+          "url": "https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/03-dragging.gif",
+          "rawUrl": "https://raw.githubusercontent.com/izayoi-sanson/Kimi-musume-pet/c38e55efb8a4d31a75997600d31f7e9f14a82fea/03-dragging.gif",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-25T05:44:30.836Z",
+          "bytes": 632538,
+          "sourceSha256": "f91b650c64b2e4b7e06752137909854a5b66b41822126699428a7062ef7fc265",
+          "gitBlobSha": "18dfc64353b2a7c3125de502c67ad7b5ac41a613",
+          "width": 256,
+          "height": 288,
+          "format": "gif",
+          "pages": 24
+        },
+        "duplicate": {
+          "repo": "izayoi-sanson/Kimi-musume-pet",
+          "commit": "c38e55efb8a4d31a75997600d31f7e9f14a82fea",
+          "path": "docs/previews/03-dragging.gif",
+          "url": "https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/docs/previews/03-dragging.gif",
+          "rawUrl": "https://raw.githubusercontent.com/izayoi-sanson/Kimi-musume-pet/c38e55efb8a4d31a75997600d31f7e9f14a82fea/docs/previews/03-dragging.gif",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-25T05:44:30.947Z",
+          "bytes": 632538,
+          "sourceSha256": "f91b650c64b2e4b7e06752137909854a5b66b41822126699428a7062ef7fc265",
+          "gitBlobSha": "18dfc64353b2a7c3125de502c67ad7b5ac41a613",
+          "width": 256,
+          "height": 288,
+          "format": "gif",
+          "pages": 24
+        }
+      }
+    ],
+    "scope": "Each top-level README preview matches its duplicate in docs/previews; the two GIFs are maintained by the plugin publisher."
+  },
+  "sutera": {
+    "publication": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/README.md",
+    "readme": {
+      "repo": "Sutera-Diffusus/dsh-whale-musume",
+      "commit": "df31dd9c3e8cd8d7b371930deb928bba6b1988c6",
+      "path": "README.md",
+      "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/README.md",
+      "rawUrl": "https://raw.githubusercontent.com/Sutera-Diffusus/dsh-whale-musume/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/README.md",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-25T05:43:21.423Z",
+      "bytes": 41238,
+      "sourceSha256": "d8043df93bce542f84b4dada8e1d807d1055a1137af671f210ac8bd727bf5964",
+      "gitBlobSha": "c25477b10fc313eb89cfe857037adbf098bc839e"
+    },
+    "creditedArtist": "SuteraWu",
+    "images": [
+      {
+        "repo": "Sutera-Diffusus/dsh-whale-musume",
+        "commit": "df31dd9c3e8cd8d7b371930deb928bba6b1988c6",
+        "path": "docs/images/actions-board.png",
+        "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/docs/images/actions-board.png",
+        "rawUrl": "https://raw.githubusercontent.com/Sutera-Diffusus/dsh-whale-musume/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/docs/images/actions-board.png",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-25T05:44:30.237Z",
+        "bytes": 84558,
+        "sourceSha256": "cd85865f8f009b20319c83fc86d251b252f3d5842c682252803ef7d22a65e2e8",
+        "gitBlobSha": "b62ef313fe49115c101ae558c5449a7b56d1de1d",
+        "width": 1260,
+        "height": 250,
+        "format": "png"
+      },
+      {
+        "repo": "Sutera-Diffusus/dsh-whale-musume",
+        "commit": "df31dd9c3e8cd8d7b371930deb928bba6b1988c6",
+        "path": "docs/images/new-poses-board.png",
+        "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/docs/images/new-poses-board.png",
+        "rawUrl": "https://raw.githubusercontent.com/Sutera-Diffusus/dsh-whale-musume/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/docs/images/new-poses-board.png",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-25T05:44:30.879Z",
+        "bytes": 695886,
+        "sourceSha256": "ea4ca1acbccf0be60f9083bb5df2cadfdc870ab4f348fc174939eed1dbce7633",
+        "gitBlobSha": "fc6438a86c46f57eca718f1b3a17814cdc3522c6",
+        "width": 1060,
+        "height": 954,
+        "format": "png"
+      }
+    ],
+    "scope": "Maintainer artwork credit for illustration and presentation, linked alongside separate character-origin review."
+  }
+}

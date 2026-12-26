@@ -3116,9 +3116,9 @@
       "url": "https://github.com/QCYTSN/ds-local-pet/blob/d78094b2cf04e1cc3be5d14a31cfedd8ed059579/README.md",
       "publisher": "QCYTSN",
       "summary": {
-        "zh": "面向 Windows 的本地桌宠。项目说明三张角色视图来自上游同人图，并区分后续处理与生成的动作素材。",
-        "en": "A local Windows companion. The project traces three character views to upstream fan art and distinguishes processed and generated motion assets.",
-        "ja": "Windows のローカルデスクトップペット。キャラクター三面図は上流の二次創作に由来し、加工素材と生成素材を区別。"
+        "zh": "Windows 大肥鱼桌宠。原件核对证明正、侧、背三张精灵图与 1190fasheqi 的固定版逐字节一致。项目另外制作了经技术处理和 AI 辅助生成的动作素材。",
+        "en": "A Windows Fat Fish companion. The front, side and back sprites match the pinned 1190fasheqi files byte for byte. The project separately documents processed and AI-assisted motion art.",
+        "ja": "Windows 版の大きな魚デスクトップペット。正面・側面・背面の画像が 1190fasheqi の固定版とバイト単位で一致します。加工や AI を使った動作素材は別途記録されています。"
       },
       "addedAt": "2026-11-07",
       "publicationDate": null,
@@ -3135,6 +3135,31 @@
           "role": "artwork-terms",
           "title": "ASSET_LICENSE.md",
           "url": "https://github.com/QCYTSN/ds-local-pet/blob/d78094b2cf04e1cc3be5d14a31cfedd8ed059579/ASSET_LICENSE.md"
+        },
+        {
+          "role": "downstream-attribution",
+          "title": "QCYTSN · CREDITS.md",
+          "url": "https://github.com/QCYTSN/ds-local-pet/blob/d78094b2cf04e1cc3be5d14a31cfedd8ed059579/CREDITS.md"
+        },
+        {
+          "role": "pinned-upstream-project",
+          "title": "1190fasheqi · 大肥鱼桌宠",
+          "url": "https://github.com/1190fasheqi/dafeiyu-pet/blob/2822f8f215e34f3177c00b1fb6c0d073eefdea31/README.md"
+        },
+        {
+          "role": "matched-upstream-character-view",
+          "title": "1190fasheqi · side",
+          "url": "https://github.com/1190fasheqi/dafeiyu-pet/blob/2822f8f215e34f3177c00b1fb6c0d073eefdea31/sprites/%E4%BE%A7%E9%9D%A2.png"
+        },
+        {
+          "role": "matched-upstream-character-view",
+          "title": "1190fasheqi · back",
+          "url": "https://github.com/1190fasheqi/dafeiyu-pet/blob/2822f8f215e34f3177c00b1fb6c0d073eefdea31/sprites/%E8%83%8C%E9%9D%A2.png"
+        },
+        {
+          "role": "source-catalogue",
+          "title": "1190fasheqi · Pinned original three-view files",
+          "url": "https://github.com/1190fasheqi/dafeiyu-pet/blob/2822f8f215e34f3177c00b1fb6c0d073eefdea31/sprites/%E6%AD%A3%E9%9D%A2.png"
         }
       ],
       "verification": {
@@ -7803,11 +7828,42 @@
       "usage": "source-only",
       "downloadable": false,
       "rights": {
-        "zh": "说明列出展示、参考与个人欣赏用途。独立再分发和品牌素材的使用条件待核。",
-        "en": "The README describes display, reference and personal appreciation. Independent redistribution and brand-asset terms await verification.",
-        "ja": "説明には展示・参考・個人鑑賞を記載。独立再配布とブランド素材の利用条件は確認待ち。"
+        "zh": "作者说明可把各角色目录作为兼容宠物项目的起始素材，并列出个人欣赏、展示与参考用途。独立再分发与品牌使用条件待核。",
+        "en": "The maintainer describes the packages as starter assets for compatible pet projects and lists display, reference and personal appreciation. Stand-alone redistribution and brand terms remain unverified.",
+        "ja": "作者は互換ペット向けのひな型として利用できるとし、展示・参考・個人鑑賞を挙げています。素材単体の再配布とブランドの条件は確認中。"
       },
-      "relations": [],
+      "relations": [
+        {
+          "role": "pinned-character-package",
+          "title": "DeepSeek · OpenPet sprite package",
+          "url": "https://github.com/AwesomeHou/openpet-ai-girls/tree/72677712a7991b32f87c219dd8a6d86e5cc4f672/deepseek"
+        },
+        {
+          "role": "pinned-character-package",
+          "title": "Doubao · OpenPet sprite package",
+          "url": "https://github.com/AwesomeHou/openpet-ai-girls/tree/72677712a7991b32f87c219dd8a6d86e5cc4f672/doubao"
+        },
+        {
+          "role": "pinned-character-package",
+          "title": "Gemini · OpenPet sprite package",
+          "url": "https://github.com/AwesomeHou/openpet-ai-girls/tree/72677712a7991b32f87c219dd8a6d86e5cc4f672/gemini"
+        },
+        {
+          "role": "pinned-character-package",
+          "title": "ChatGPT · OpenPet sprite package",
+          "url": "https://github.com/AwesomeHou/openpet-ai-girls/tree/72677712a7991b32f87c219dd8a6d86e5cc4f672/chatgpt"
+        },
+        {
+          "role": "pinned-character-package",
+          "title": "Claude · OpenPet sprite package",
+          "url": "https://github.com/AwesomeHou/openpet-ai-girls/tree/72677712a7991b32f87c219dd8a6d86e5cc4f672/claude"
+        },
+        {
+          "role": "publisher-usage-statement",
+          "title": "AwesomeHou · README · 免责声明",
+          "url": "https://github.com/AwesomeHou/openpet-ai-girls/blob/178326cdf37804b1cf07f99b13fb006650796a39/README.zh-CN.md#免责声明"
+        }
+      ],
       "verification": {
         "result": "metadata-verified",
         "method": "isolated-headless-google-chrome",
@@ -14948,15 +15004,30 @@
       "usage": "source-only",
       "downloadable": false,
       "rights": {
-        "zh": "仓库提供 MIT 许可，原角色设计与各项第三方素材需逐件核对。",
-        "en": "The repository includes an MIT license. Original character design and any third-party assets require individual checks.",
-        "ja": "リポジトリに MIT ライセンスを掲載。原案と第三者素材の条件は個別に確認。"
+        "zh": "项目许可为 MIT。README 将立绘与表现层主要实现署名 SuteraWu，角色原设和其他图件的独立使用条件仍须逐件核对。",
+        "en": "The repository lists MIT. Its README credits SuteraWu with the illustrations and the main presentation work. Original character art and other components may have separate terms.",
+        "ja": "リポジトリに MIT を掲載。README では立ち絵と表示部分の主な制作を SuteraWu にクレジットしています。原案や他の画像の利用条件は個別に確認。"
       },
       "relations": [
         {
           "role": "repository-license",
           "title": "DSH Whale Musume · LICENSE",
           "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/LICENSE"
+        },
+        {
+          "role": "project-artwork-credit",
+          "title": "SuteraWu · illustration and presentation",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/README.md#致谢"
+        },
+        {
+          "role": "creator-motion-board",
+          "title": "Sutera-Diffusus · Interaction actions",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/docs/images/actions-board.png"
+        },
+        {
+          "role": "creator-pose-board",
+          "title": "Sutera-Diffusus · Pose overview",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/docs/images/new-poses-board.png"
         }
       ],
       "verification": {
@@ -15963,6 +16034,11 @@
           "role": "third-party-notice",
           "title": "WorkBuddy Whale Musume · Third-Party Licenses",
           "url": "https://github.com/ClutchBear/workbuddy-whale-musume/blob/b33d2e4a9112bae96c27590455815f60a9ffc6ec/THIRD-PARTY-LICENSES.md"
+        },
+        {
+          "role": "upstream-artwork-credit",
+          "title": "SuteraWu · illustration and presentation",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/README.md#致谢"
         }
       ],
       "verification": {
@@ -28527,15 +28603,30 @@
       "usage": "source-only",
       "downloadable": false,
       "rights": {
-        "zh": "README 将 MIT 代码与 Cubism Core 的条款分开列出。内置 Yulia 角色素材的使用范围待核。",
-        "en": "The README lists MIT code terms separately from Cubism Core’s terms. The bundled Yulia model’s terms remain to be verified.",
-        "ja": "README に MIT のコード条件と Cubism Core の条件を別記。内蔵 Yulia モデルの利用範囲は確認待ち。"
+        "zh": "仓库单列 MIT 代码和 Live2D Cubism Core 许可。桌面与网页演示共用 Yulia 模型本体、贴图，动作清单分开。Yulia 立绘和模型的独立使用条件待核。",
+        "en": "MIT covers the repository’s source code and Cubism Core has a separate SDK license. Desktop and web share the Yulia core and texture and have separate model manifests. Yulia artwork and model reuse remain unverified.",
+        "ja": "コードは MIT、Cubism Core には別の SDK 許諾を掲載。デスクトップ版とウェブ版は Yulia 本体とテクスチャを共有し、設定一覧は別です。Yulia の立ち絵・モデルの利用条件は確認中。"
       },
       "relations": [
         {
           "role": "code-license",
           "title": "MIT · Panzer-Jack",
           "url": "https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/LICENSE"
+        },
+        {
+          "role": "bundled-model-manifest",
+          "title": "Yulia · Desktop model3.json",
+          "url": "https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/public/Resources/Yulia/Yulia.model3.json"
+        },
+        {
+          "role": "published-demo-model-manifest",
+          "title": "Yulia · Web demo model3.json",
+          "url": "https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/docs/public/Resources/Yulia/Yulia.model3.json"
+        },
+        {
+          "role": "cubism-core-license",
+          "title": "Live2D Cubism Core · SDK license",
+          "url": "https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/public/Core/LICENSE.md"
         }
       ],
       "verification": {
@@ -100041,9 +100132,9 @@
       },
       "url": "https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md",
       "summary": {
-        "zh": "终端交互项目。Deepy 用像素动画响应不同任务状态，另提供由用户 GIF 转换的鲸娘版本。",
-        "en": "An interactive terminal client. Deepy animates for different task states, alongside a whale-girl variant converted from user-supplied GIFs.",
-        "ja": "対話型ターミナルクライアント。Deepy は作業状態に合わせて動き、利用者提供の GIF を変換したクジラ娘版も掲載。"
+        "zh": "终端交互项目。Deepy 帧清单含 20 组 42 × 30 像素动作，鲸娘帧清单含 22 组由用户 GIF 转换的动作。",
+        "en": "Deepy has twenty 42 × 30 pixel animations. The separate Whale Girl frame pack contains twenty-two animations converted from supplied GIFs.",
+        "ja": "Deepy 素材に42×30ピクセルのアニメーション20種を収録。クジラ娘の別パックには提供された GIF から変換した22種があります。"
       },
       "rights": {
         "zh": "项目代码附 MIT 许可。Deepy 和鲸娘素材各有说明，图件的转载或再分发需核对相应素材授权。",
@@ -100065,6 +100156,16 @@
           "role": "package-art-documentation",
           "title": "Whale Girl · source notes",
           "url": "https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/assets/whaleGirl/README.md"
+        },
+        {
+          "role": "pinned-frame-data",
+          "title": "Deepy · 20 animations",
+          "url": "https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/assets/deepy/frames.json"
+        },
+        {
+          "role": "pinned-frame-data",
+          "title": "Whale Girl · 22 converted GIF animations",
+          "url": "https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/assets/whaleGirl/frames.json"
         }
       ],
       "publisher": "ccch1mneyyy",
@@ -185241,6 +185342,16 @@
           "role": "related-demonstration",
           "title": "十六夜桑松 · Kimi Work 看板娘",
           "url": "https://www.bilibili.com/video/BV1reCRzSELE/"
+        },
+        {
+          "role": "publisher-motion-preview",
+          "title": "Kimi · Working GIF",
+          "url": "https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/02-working.gif"
+        },
+        {
+          "role": "publisher-motion-preview",
+          "title": "Kimi · Dragging GIF",
+          "url": "https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/03-dragging.gif"
         }
       ],
       "evidence": {
@@ -248905,6 +249016,126 @@
           "sha256": "d0cc1e6e5648d0dd6a932c804ce4b30e21fd1e43231f8a0ad809cbec3ac422c3",
           "kind": "browser-metadata-extract"
         }
+      }
+    },
+    {
+      "id": "dafeiyu-pet-upstream-three-views",
+      "category": "sources",
+      "title": {
+        "zh": "大肥鱼桌宠 · 上游三视图",
+        "en": "Fat Fish Desktop Pet · Upstream Three Views",
+        "ja": "大きな魚デスクトップペット · 元の三面図"
+      },
+      "publisher": "1190fasheqi",
+      "url": "https://github.com/1190fasheqi/dafeiyu-pet/blob/2822f8f215e34f3177c00b1fb6c0d073eefdea31/sprites/%E6%AD%A3%E9%9D%A2.png",
+      "summary": {
+        "zh": "正面、侧面和背面三张 PNG，与 QCYTSN 的 Windows 桌宠所保留的文件校验值一致。",
+        "en": "Front, side and rear PNGs. All three hashes match the files retained by QCYTSN’s Windows companion.",
+        "ja": "正面・側面・背面の PNG 3点で、QCYTSN の Windows 版に残るファイルとハッシュが一致します。"
+      },
+      "rights": {
+        "zh": "上游作者说明这些图是同人形象。提供固定版文件，画师与图件独立再分发条件待核。",
+        "en": "The upstream project calls the character design fan art. The pinned files are linked. Artist identity and independent redistribution terms remain unverified.",
+        "ja": "上流の作者は二次創作のキャラクター画像と記載。固定版にリンクし、作画者と単体再配布の条件は確認中です。"
+      },
+      "relations": [
+        {
+          "role": "upstream-project",
+          "title": "1190fasheqi · 大肥鱼桌宠",
+          "url": "https://github.com/1190fasheqi/dafeiyu-pet/blob/2822f8f215e34f3177c00b1fb6c0d073eefdea31/README.md"
+        },
+        {
+          "role": "companion-view",
+          "title": "side.png",
+          "url": "https://github.com/1190fasheqi/dafeiyu-pet/blob/2822f8f215e34f3177c00b1fb6c0d073eefdea31/sprites/%E4%BE%A7%E9%9D%A2.png"
+        },
+        {
+          "role": "companion-view",
+          "title": "back.png",
+          "url": "https://github.com/1190fasheqi/dafeiyu-pet/blob/2822f8f215e34f3177c00b1fb6c0d073eefdea31/sprites/%E8%83%8C%E9%9D%A2.png"
+        },
+        {
+          "role": "downstream-project",
+          "title": "QCYTSN · ds-local-pet",
+          "url": "https://github.com/QCYTSN/ds-local-pet/blob/d78094b2cf04e1cc3be5d14a31cfedd8ed059579/README.md"
+        },
+        {
+          "role": "downstream-artwork-terms",
+          "title": "QCYTSN · ASSET_LICENSE.md",
+          "url": "https://github.com/QCYTSN/ds-local-pet/blob/d78094b2cf04e1cc3be5d14a31cfedd8ed059579/ASSET_LICENSE.md"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-25",
+      "publicationDate": null,
+      "publicationDateBasis": "unknown",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-25T05:43:21.866Z",
+        "httpStatus": 200,
+        "scope": "Pinned artwork file, source documentation, SHA-256 and Git blob verified."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-25/dafeiyu-pet-upstream-three-views.json",
+        "sha256": "11978af7e4dc1ec5870f2bf5039976e2feeb8e4023fe4a81b30f11db7d85382a",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "sutera-whale-musume-action-board",
+      "category": "sources",
+      "title": {
+        "zh": "DSH 鲸鱼娘 · 交互动作总览",
+        "en": "DSH Whale Girl · Interaction Actions",
+        "ja": "DSH クジラ娘 · インタラクション一覧"
+      },
+      "publisher": "Sutera-Diffusus",
+      "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/docs/images/actions-board.png",
+      "summary": {
+        "zh": "Sutera 项目 README 发布的交互动作总览和补充立绘总览。作者在致谢中署名 SuteraWu。",
+        "en": "Interaction action and pose boards published in the Sutera project README. The project credits SuteraWu for the illustrations.",
+        "ja": "Sutera の README に公開されたインタラクション一覧と立ち絵一覧。立ち絵のクレジットは SuteraWu です。"
+      },
+      "rights": {
+        "zh": "项目许可为 MIT。README 将立绘与表现层主要实现署名 SuteraWu，角色原设和其他图件的独立使用条件仍须逐件核对。",
+        "en": "The repository lists MIT. Its README credits SuteraWu with the illustrations and the main presentation work. Original character art and other components may have separate terms.",
+        "ja": "リポジトリに MIT を掲載。README では立ち絵と表示部分の主な制作を SuteraWu にクレジットしています。原案や他の画像の利用条件は個別に確認。"
+      },
+      "relations": [
+        {
+          "role": "publisher-artwork-credit",
+          "title": "SuteraWu · README credits",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/README.md#致谢"
+        },
+        {
+          "role": "companion-artwork",
+          "title": "Sutera-Diffusus · Pose overview",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/docs/images/new-poses-board.png"
+        },
+        {
+          "role": "related-port",
+          "title": "ClutchBear · WorkBuddy Whale Musume",
+          "url": "https://github.com/ClutchBear/workbuddy-whale-musume/blob/b33d2e4a9112bae96c27590455815f60a9ffc6ec/README.md"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-25",
+      "publicationDate": null,
+      "publicationDateBasis": "unknown",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-25T05:44:30.237Z",
+        "httpStatus": 200,
+        "scope": "Pinned artwork file, source documentation, SHA-256 and Git blob verified."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-25/sutera-whale-musume-action-board.json",
+        "sha256": "7d05890044cb4a0e5a0c72aa7c66c3f7fc3b75b6df67b2919e676769b5a06d8c",
+        "kind": "browser-metadata-extract"
       }
     }
   ],

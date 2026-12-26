@@ -1,0 +1,35 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "sutera-whale-musume-action-board",
+      "publisher": "Sutera-Diffusus",
+      "kind": "direct-artwork-file",
+      "publication": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/docs/images/actions-board.png",
+      "sourceUrl": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/docs/images/actions-board.png",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-25/sutera-whale-musume-action-board.json",
+        "sha256": "7d05890044cb4a0e5a0c72aa7c66c3f7fc3b75b6df67b2919e676769b5a06d8c",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/docs/images/actions-board.png",
+        "title": "DSH 鲸鱼娘 · 交互动作总览",
+        "httpStatus": 200,
+        "observedAt": "2026-12-25T05:44:30.237Z",
+        "sha256": "cd85865f8f009b20319c83fc86d251b252f3d5842c682252803ef7d22a65e2e8"
+      },
+      "image": {
+        "url": "https://raw.githubusercontent.com/Sutera-Diffusus/dsh-whale-musume/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/docs/images/actions-board.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-25T05:44:30.237Z",
+        "sha256": "cd85865f8f009b20319c83fc86d251b252f3d5842c682252803ef7d22a65e2e8",
+        "gitBlobSha": "b62ef313fe49115c101ae558c5449a7b56d1de1d",
+        "width": 1260,
+        "height": 250,
+        "bytes": 84558
+      }
+    }
+  ]
+}
