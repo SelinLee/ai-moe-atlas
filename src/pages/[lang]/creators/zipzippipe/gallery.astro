@@ -1,0 +1,151 @@
+---
+import Layout from '../../../../layouts/Layout.astro';
+import { locales, type Locale } from '../../../../lib/i18n';
+import { repo } from '../../../../lib/paths';
+import { characters, characterIdentity } from '../../../../lib/data';
+import { resources } from '../../../../lib/resources';
+import { preview, whaleLinks } from '../../../../lib/whale';
+import { albumAnchor, gallery, galleryRoute, galleryText, imageAnchor, reviewedPortrait } from '../../../../lib/pixiv-index';
+import '../../../../styles/whale.css';
+
+export function getStaticPaths() { return locales.map(lang => ({params:{lang}})); }
+const lang = Astro.params.lang as Locale;
+const s = galleryText(lang), url = whaleLinks(lang);
+const records = new Map(resources.map(r => [r.id, r]));
+const posts: Record<string,{publication:string}> = gallery.bilibiliChecks;
+const revision = import.meta.env.PUBLIC_ATLAS_PAGES_PACK_REVISION || 'main';
+const proof = repo + '/blob/' + revision + '/content/research/2026-12-26/zipzippipe-pixiv-index.json';
+const total = gallery.albums.reduce((sum, album) => sum + album.files.length, 0);
+const comparison: Record<string,string> = {
+  sameComposition:s.sameComposition, variant:s.variant, group:s.group,
+  inscription:s.inscription, unnamed:s.unnamed,
+};
+---
+<Layout {lang} title={s.title} description={s.intro} route={galleryRoute} active="resources">
+  <div class="whale" id="index">
+    <nav class="wh-crumbs" aria-label={s.title}>
+      <a href={url.creator('zipzippipe')}>← ZipZipPipe</a>
+      <a href={gallery.profile} target="_blank" rel="noopener noreferrer">Pixiv ↗</a>
+      <a href={proof} data-gallery-evidence>{s.evidence} ↗</a>
+    </nav>
+    <header>
+      <p class="wh-label">{s.checked} · <time>{gallery.reviewedAt}</time></p>
+      <h1>{s.title}</h1>
+      <p class="wh-note">{s.intro}</p>
+      <nav class="sets" aria-label={s.jump}>
+        {gallery.albums.map((album,i) => <a href={'#'+albumAnchor(album.id)}>{s.names[i]} <b>{album.files.length}</b> ↓</a>)}
+      </nav>
+    </header>
+    <div class="tools" data-tools hidden>
+      <input type="search" aria-label={s.search} placeholder={s.placeholder}/>
+      <output aria-live="polite">{total} / {total}</output>
+      <button type="button">{s.reset}</button>
+    </div>
+    <p hidden data-empty>{s.empty}</p>
+    {gallery.albums.map((album,i) => {
+      const record = records.get(album.resource)!;
+      const portraits = album.files.some(file=>file.asset);
+      return <section class="wh-section" id={albumAnchor(album.id)} data-album={album.id}>
+        <div class="wh-row">
+          <h2>{s.names[i]} <small>· {album.files.length}</small></h2>
+          <a class="wh-primary" href={album.url} target="_blank" rel="noopener noreferrer">{s.view} ↗</a>
+        </div>
+        <p class="byline">ZipZipPipe · <span lang="zh">{album.title}</span> · {s.generated} · {portraits?s.credit:s.links}</p>
+        <p class="wh-note">{record.rights[lang]} {s.notes[i]}
+          {i<2 && <a class="wh-link" href={i===0?'https://www.bilibili.com/opus/1231977657712771073':'https://www.pixiv.net/users/62155430'}> {s.original} ↗</a>}
+        </p>
+        <div class:list={['images',{portraits}]}>
+          {album.files.map(file=>{
+            const c = file.characterId ? characters.find(c=>c.id===file.characterId) : undefined;
+            const image = c && c.license===file.terms && reviewedPortrait(file) ? preview(c,file.asset) : undefined;
+            const anchor = imageAnchor(album.id,file.position);
+            const pair = file.bilibili;
+            const member = pair?.memberFromLeft;
+            const match = file.comparison && comparison[file.comparison];
+            const tags = [album.title,s.names[i],...Object.values(file.label),c && characterIdentity(c),match,album.id+'_p'+(file.position-1)].filter(Boolean);
+            return <article id={anchor} data-tags={tags.join(' ')} data-terms={file.terms}>
+              {image && c && <a href={url.character(c)} class="art"><img src={image} alt={file.label[lang]} loading="lazy" width="512" height="512"/></a>}
+              <div class="cell">
+                <h3><a class="number" href={'#'+anchor}>#{String(file.position).padStart(2,'0')}</a> {file.label[lang]}</h3>
+                {image && c && <p class="caption">{c.attribution.map(a=>a.name).join(' → ')} · <a href={c.licenseUrl}>{c.license==='CC-BY-NC-SA-4.0'?'CC BY-NC-SA 4.0':s.credit}</a></p>}
+                {match && <p class="caption" data-match={file.comparison}>{match}{member && ' · '+s.member(member)}</p>}
+                <div class="actions">
+                  {c && <a class="wh-link" href={url.character(c)}>{s.character} →</a>}
+                  {!image && <a class="wh-link" href={album.url} target="_blank" rel="noopener noreferrer">Pixiv #{file.position} ↗</a>}
+                  {pair && <a class="wh-link" data-paired href={posts[pair.resource].publication} target="_blank" rel="noopener noreferrer">Bilibili #{pair.position} ↗</a>}
+                </div>
+                <details>
+                  <summary>{file.width} × {file.height} · SHA-256</summary>
+                  <code>{file.url.split('/').pop()}<br/>{file.sha256}</code>
+                  {pair && <code>Bilibili #{pair.position} · {pair.width} × {pair.height}<br/>{pair.sha256}</code>}
+                </details>
+              </div>
+            </article>
+          })}
+        </div>
+        <a class="wh-link top" href="#index">{s.top} ↑</a>
+      </section>
+    })}
+  </div>
+</Layout>
+<script>
+  const tools = document.querySelector<HTMLElement>('[data-tools]')!;
+  const input = tools.querySelector('input')!;
+  const sections = [...document.querySelectorAll<HTMLElement>('[data-album]')];
+  const entries = [...document.querySelectorAll<HTMLElement>('[data-tags]')];
+  const normalize = (text:string) => text.normalize('NFKC').toLowerCase();
+  function filter() {
+    const terms = normalize(input.value).trim().split(/\s+/);
+    let count = 0;
+    for (const item of entries) {
+      const tags = normalize(item.dataset.tags!);
+      item.hidden = !terms.every(term => tags.includes(term));
+      if (!item.hidden) count++;
+    }
+    for (const section of sections) section.hidden = !section.querySelector('article:not([hidden])');
+    tools.querySelector('output')!.value = count + ' / ' + entries.length;
+    document.querySelector<HTMLElement>('[data-empty]')!.hidden = count > 0;
+  }
+  function clearFilter() { input.value=''; filter(); }
+  tools.hidden = false;
+  input.addEventListener('input', filter);
+  tools.querySelector('button')!.addEventListener('click', () => {clearFilter(); input.focus();});
+  document.querySelectorAll('.sets a').forEach(link => link.addEventListener('click',clearFilter));
+  window.addEventListener('hashchange', () => {
+    const target = document.getElementById(location.hash.slice(1));
+    if (target?.closest('[hidden]')) { clearFilter(); target.scrollIntoView(); }
+  });
+  filter();
+</script>
+<style>
+  [hidden] {display:none!important}
+  header {background:var(--wh-paper);padding:clamp(18px,3vw,34px);border-radius:18px}
+  header h1 {font-size:clamp(28px,4vw,46px);margin-bottom:9px}
+  .sets,.tools,.actions {display:flex;align-items:center;gap:8px 14px;flex-wrap:wrap}
+  .sets {margin-top:18px}
+  .sets a {background:var(--surface);padding:9px 14px;border-radius:12px;font-weight:650;color:var(--wh-sea)}
+  .sets b {font-variant-numeric:tabular-nums;margin-inline-start:5px}
+  .sets a:hover,.number:hover,.caption a:hover {text-decoration:underline}
+  .tools {margin:20px 0;gap:12px}
+  input,button {font:inherit;color:inherit;border:1px solid var(--border);background:var(--surface);border-radius:10px;padding:11px 14px}
+  input {min-width:0;flex:1 1 160px}
+  button {cursor:pointer;color:var(--wh-sea);font-weight:600}
+  output,small,.caption,summary {color:var(--muted)}
+  .whale .wh-section,article,#index {scroll-margin-top:94px}
+  .byline {margin-bottom:6px;color:var(--wh-sea);font-size:14px;font-weight:600}
+  .images {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,345px),1fr));gap:14px;margin-top:22px}
+  .portraits {grid-template-columns:repeat(auto-fill,minmax(min(100%,245px),1fr))}
+  article {min-width:0;border:1px solid var(--border);border-radius:16px;background:var(--surface)}
+  article:target {outline:3px solid var(--wh-sea);outline-offset:2px}
+  .art {display:block;background:var(--wh-paper);border-radius:12px;margin:9px 9px 0}
+  img {display:block;width:100%;height:246px;object-fit:contain}
+  .cell {padding:16px 18px}
+  .number {color:var(--wh-sea);font-variant-numeric:tabular-nums;font-size:15px;margin-inline-end:4px}
+  .caption {font-size:13px;line-height:1.6;margin-top:7px}
+  .actions {margin:8px 0 5px}
+  .actions a,.top {display:inline-block;padding:6px 0}
+  .top {margin-top:12px}
+  summary {cursor:pointer;font-size:13px}
+  code {display:block;font-size:12px;background:var(--page);padding:10px;margin-top:6px;border-radius:8px}
+  @media(max-width:560px){.sets {font-size:14px;gap:8px}.sets a {padding:9px 11px}.tools {gap:8px;font-size:14px}input {flex-basis:130px;font-size:16px}.images {gap:12px}}
+</style>

@@ -4,11 +4,19 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-26 · ZipZipPipe 作品集の画像別照合
+
+3作品集の JPEG 全57枚が保存済みの SHA-256 と一致しました。「AI 娘化」では15キャラクターの立ち絵17枚を掲載順に全体表示し、クレジットと非商用の条件を明記しました。CC BY-NC-SA 4.0 の記載は1・2枚目のクジラ娘のみです。Bilibili の2投稿と照合し、9枚は構図が一致、7枚は別バージョンとして参照できます。
+
+クジラ娘の表情集20枚と追加作品20枚は出典リンクのみです。追加作品のうち11枚は個別画像と構図が一致し、4枚は集合絵からの推定、1枚は ComfyUI の表記があります。1・6・8・18枚目のキャラクター名は未確認です。次回はこれらの出典と画像別の利用条件を優先します。61組のうち33組は素材を配布し、10組は署名付きのアイコンの一部を掲載しています。残る18組は確認中です。
+
+[画像別索引](https://selinlee.github.io/ai-moe-atlas/ja/creators/zipzippipe/gallery/) · [照合記録](../content/research/2026-12-26/zipzippipe-pixiv-index.json)
+
 ### 2026年12月26日 · 三面図と原画の利用条件
 
 10組165点の寸法、SHA-256、公開者、利用条件を確認しました。現行版の三面図20点と別版を区別し、原画、標章の位置、クレジットを各作品に併記しました。標章の使用や転載の許諾が未確認のため、原画は公開元にリンクしています。
 
-[原画へのリンク](https://selinlee.github.io/ai-moe-atlas/ja/models/?state=candidate&views=external) · [ファミリー別の記録](BASELINES.ja.md#originals-20261226) · [各ファイルの確認記録](../content/research/2026-12-26/creator-originals.json)
+[原画へのリンク](https://selinlee.github.io/ai-moe-atlas/ja/models/?state=portrait) · [ファミリー別の記録](BASELINES.ja.md#originals-20261226) · [各ファイルの確認記録](../content/research/2026-12-26/creator-originals.json)
 
 ### トップページの注目キャラクター
 

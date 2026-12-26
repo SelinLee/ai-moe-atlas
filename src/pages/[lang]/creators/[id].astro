@@ -6,6 +6,7 @@ import { locales, t, type Locale } from '../../../lib/i18n';
 import { path } from '../../../lib/paths';
 import { profiles, works, whaleLinks, preview } from '../../../lib/whale';
 import { creatorRoute, whaleText } from '../../../lib/whale-text';
+import { galleryLabel, galleryLink } from '../../../lib/pixiv-index';
 import '../../../styles/whale.css';
 
 export function getStaticPaths() {
@@ -26,6 +27,7 @@ const title=profile.name+' · '+s.profile;
       <p class="wh-label">{s.profile}</p>
       <h1>{profile.name}</h1>
       <div class="wh-actions">
+        {profile.slug==='zipzippipe' && <a class="wh-primary" data-pixiv-index href={galleryLink(lang)}>{galleryLabel[lang]} →</a>}
         {profile.urls.map(href=><a class="wh-link" href={href} target="_blank" rel="noopener noreferrer">{new URL(href).hostname.replace(/^www\./,'')} ↗</a>)}
       </div>
       <p class="wh-note">{s.alsoNote}</p>

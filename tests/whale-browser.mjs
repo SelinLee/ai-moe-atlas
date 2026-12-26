@@ -61,6 +61,18 @@ try {
     await open(root + 'creators/zipzippipe/');
     assert.ok(await page.locator('main a[href$="/characters/zipzippipe-chatgpt/"]').count());
     assert.ok(await page.locator('main a[href$="/characters/zipzippipe-claude/"]').count());
+    await page.locator('[data-pixiv-index]').click();
+    await page.waitForURL(root + 'creators/zipzippipe/gallery/');
+    assert.equal(await page.locator('[data-album] article').count(), 57);
+    assert.equal(await page.locator('[data-album] img').count(), 17);
+    assert.equal(await page.locator('[data-terms="source-only"] img').count(), 0);
+    assert.equal(await page.locator('[data-paired]').count(), 31);
+    const filter = page.locator('[data-tools] input');
+    await filter.fill({zh:'摸头', en:'head pats', ja:'頭をなでられる'}[lang]);
+    assert.deepEqual(await page.locator('[data-album] article:visible').evaluateAll(items => items.map(a => a.id)), ['pixiv-148349094-16']);
+    await page.locator('.sets a[href="#album-150718881"]').click();
+    assert.equal(await filter.inputValue(), '');
+    assert.ok(await page.locator('#pixiv-150718881-13 [data-match="group"]').isVisible());
 
     await open(story + '#song');
     assert.equal(await page.locator('meta[property="og:type"]').getAttribute('content'), 'article');

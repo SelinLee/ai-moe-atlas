@@ -25,12 +25,14 @@ import { baselineText } from '../../../lib/baselines';
 import { uploadCoverByPublication } from '../../../lib/upload-covers';
 import { resources,rigEntries } from '../../../lib/resources';
 import { resourceText } from '../../../lib/resource-text';
+import { fileByCharacter, galleryLabel, galleryLink } from '../../../lib/pixiv-index';
 export function getStaticPaths(){return locales.flatMap(lang=>characters.map(character=>({params:{lang,id:character.id},props:{character}})));}
 const lang=Astro.params.lang as Locale,s=t(lang),c=Astro.props.character;
 const model=characterModel(c.id);
 const portrait=avatarExcerpts.get(c.id);
 const avatar=avatarText[lang];
 const originalReview=originalReviews.get(c.id);
+const galleryPages=fileByCharacter.get(c.id);
 const originalLink={zh:'查看高清原图与授权',en:'Originals and rights',ja:'原寸画像と利用条件'}[lang];
 const relatedRigs=resources.filter(resource=>rigEntries.get(resource.id)?.characterId===c.id);
 const coverInHero=!c.preview && uploadCoverByPublication.has(c.originalPublication);
@@ -54,6 +56,9 @@ const variant=familyEdition?.portraits.find(p=>c.id===familyEdition.characterId+
     {revisionText[lang].related} · {familyEdition.publisher} · {variant.label} →
  </a>}
  {deepseek&&<a class="back-link family-link" href={wu.family}>{ws.family} →</a>}
+ {galleryPages && <span>{galleryLabel[lang]} · Pixiv {galleryPages.map((anchor,i) =>
+   <>{i>0 && ' / '}<a class="back-link" data-pixiv-index href={galleryLink(lang,anchor)}>#{anchor.split('-').at(-1)} →</a></>
+ )}</span>}
  </div>
  <section class="detail-hero">
  {portrait ? <AvatarExcerpt item={portrait} name={c.name[lang]} {lang} context="detail"/> : <div class="detail-art" style={`--card-bg:${c.bg}`}>

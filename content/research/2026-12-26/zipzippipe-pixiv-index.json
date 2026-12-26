@@ -1,0 +1,1730 @@
+{
+  "reviewedAt": "2026-12-26",
+  "method": "isolated-headless-google-chrome",
+  "artist": "ZipZipPipe",
+  "profile": "https://www.pixiv.net/users/18604994",
+  "artistId": "18604994",
+  "profileChecks": [
+    {
+      "name": "profile",
+      "url": "https://www.pixiv.net/ajax/user/18604994/profile/all?lang=zh",
+      "finalUrl": "https://www.pixiv.net/ajax/user/18604994/profile/all?lang=zh",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T06:12:57.835Z",
+      "bytes": 1939,
+      "sha256": "e673a379251e92025414b0054cd0956f230c4d79ea3baf95e654f07cafe3b129"
+    },
+    {
+      "name": "account",
+      "url": "https://www.pixiv.net/ajax/user/18604994?lang=zh",
+      "finalUrl": "https://www.pixiv.net/ajax/user/18604994?lang=zh",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T06:12:58.402Z",
+      "bytes": 519,
+      "sha256": "a626f425aff534422a4342b5bd1c6693ecfaa69bd78ee1d6cbdd7883ff676036"
+    }
+  ],
+  "processing": "Read the creator profile, work descriptions and ordered page lists. Decoded each listed original JPEG in Chrome, checked dimensions and SHA-256 against previous records. Page numbers start at 1. The two link-only albums are described in text without storing or displaying any image bytes on this site. Rechecked Bilibili post author, image position, original URL and dimensions via public post metadata. Prior PNG digests refer to independent files, not identical encodings.",
+  "previous": [
+    {
+      "path": "content/research/2026-11-22/zipzippipe-pixiv-followup-twenty-originals.json",
+      "sha256": "082d191fa4d4b78a8abe307598b24c7e5d4ed2ec5ab1338040077f652b107829"
+    },
+    {
+      "path": "content/research/2026-12-13/zipzippipe-deepseek-stickers.json",
+      "sha256": "866b776bbfc55b82a5cce0352b800bdc17d93b21bec227407fa6b5eb978391af"
+    },
+    {
+      "path": "content/research/2026-12-13/zipzippipe-updates-ten-paired-portraits.json",
+      "sha256": "12ed395c1dfeaad3da4c452749a713138956deb2ee10ee41cb65953bb254bd6d"
+    },
+    {
+      "path": "content/research/2026-12-13/zipzippipe-opencode-two-publications.json",
+      "sha256": "8ba35de5b2d5abc8a4900131e58747bc967b35ed9e2d47e5ac982206dcf8c650"
+    },
+    {
+      "path": "content/research/2026-12-13/zipzippipe-coding-tools-portrait-comparison.json",
+      "sha256": "d1121b48a7b652a3d0be4ed9dcdd3df90113b9fb6b510dfef72b235c528d7096"
+    },
+    {
+      "path": "content/research/2026-11-21/zipzippipe-second-batch-nine-files.json",
+      "sha256": "ec5e3600742e260af7020a397ccbbabbaf21d0fd6e25c58623dfb5163eb049a1"
+    }
+  ],
+  "bilibiliChecks": {
+    "zipzippipe-opencode-gallery": {
+      "publication": "https://www.bilibili.com/opus/1233069202138464289",
+      "artistId": "4168597",
+      "artist": "ZipZipPipe",
+      "api": {
+        "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1233069202138464289",
+        "accessedAt": "2026-12-26T06:17:02.065Z",
+        "sha256": "53b8e300f71914ab60818176844de574967b449560a4663d00086cf30c7aecbc",
+        "httpStatus": 200,
+        "bytes": 8226
+      },
+      "document": {
+        "url": "https://www.bilibili.com/opus/1233069202138464289",
+        "httpStatus": 200,
+        "sha256": "80c00a04025bc1312697858ddf42839c6a7cb76c5aed117a9db278265a0addf8",
+        "bytes": 31598,
+        "accessedAt": "2026-12-26T06:17:34.646Z"
+      }
+    },
+    "zipzippipe-hunyuan-original": {
+      "publication": "https://www.bilibili.com/opus/1242184338245681157",
+      "artistId": "4168597",
+      "artist": "ZipZipPipe",
+      "api": {
+        "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1242184338245681157",
+        "accessedAt": "2026-12-26T06:17:07.020Z",
+        "sha256": "27a35cdb8c555de59724c2338f1ef14ca168488d84501596737e6d93d5a48f90",
+        "httpStatus": 200,
+        "bytes": 6982
+      }
+    },
+    "zipzippipe-jev-original": {
+      "publication": "https://www.bilibili.com/opus/1253808555541135367",
+      "artistId": "4168597",
+      "artist": "ZipZipPipe",
+      "api": {
+        "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1253808555541135367",
+        "accessedAt": "2026-12-26T06:17:09.240Z",
+        "sha256": "400177a8e9a050c92b783a04d7e0b08f4db39972cd4f72f1f68a66c593b1f4d0",
+        "httpStatus": 200,
+        "bytes": 6982
+      }
+    },
+    "zipzippipe-gitlab-girl-character-art": {
+      "publication": "https://www.bilibili.com/opus/1237770103999692803",
+      "artistId": "4168597",
+      "artist": "ZipZipPipe",
+      "api": {
+        "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1237770103999692803",
+        "accessedAt": "2026-12-26T06:17:11.224Z",
+        "sha256": "807d3705a5b0ec4c420c8237b3ab2e5c3d634434f9de95fc354ec7bc5b1f5204",
+        "httpStatus": 200,
+        "bytes": 7292
+      },
+      "document": {
+        "url": "https://www.bilibili.com/opus/1237770103999692803",
+        "httpStatus": 200,
+        "sha256": "be1fea9b06516afb16d92a7f6a8f83d1d08dcd4dcf4da930bbf4ba60e9ca9394",
+        "bytes": 25662,
+        "accessedAt": "2026-12-26T06:17:56.520Z"
+      }
+    },
+    "zipzippipe-huggingface-original": {
+      "publication": "https://www.bilibili.com/opus/1246404332576833541",
+      "artistId": "4168597",
+      "artist": "ZipZipPipe",
+      "api": {
+        "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1246404332576833541",
+        "accessedAt": "2026-12-26T06:17:13.278Z",
+        "sha256": "2eaf7e9aa6719045f662d0fa9cac84b41e99718e215b320d61aaa68c002f1090",
+        "httpStatus": 200,
+        "bytes": 6982
+      }
+    },
+    "zipzippipe-lobehub-original": {
+      "publication": "https://www.bilibili.com/opus/1257825333538717705",
+      "artistId": "4168597",
+      "artist": "ZipZipPipe",
+      "api": {
+        "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1257825333538717705",
+        "accessedAt": "2026-12-26T06:17:14.989Z",
+        "sha256": "ad4d4026e39462ae0279df8bcac829ccf86f98e703b78f2486ec1159d422e109",
+        "httpStatus": 200,
+        "bytes": 6983
+      }
+    },
+    "zipzippipe-novelai-original": {
+      "publication": "https://www.bilibili.com/opus/1243825685770797113",
+      "artistId": "4168597",
+      "artist": "ZipZipPipe",
+      "api": {
+        "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1243825685770797113",
+        "accessedAt": "2026-12-26T06:17:16.724Z",
+        "sha256": "0a07c151eeea62bd144a6f439cc541fb85dc0fdb6cf089fb2784bbc38644c3c8",
+        "httpStatus": 200,
+        "bytes": 6982
+      }
+    },
+    "zipzippipe-zcode-original": {
+      "publication": "https://www.bilibili.com/opus/1240327263126290448",
+      "artistId": "4168597",
+      "artist": "ZipZipPipe",
+      "api": {
+        "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1240327263126290448",
+        "accessedAt": "2026-12-26T06:17:18.540Z",
+        "sha256": "89ca0df509ec36b15778227cdbfda89c9c4ec1f910b309c012ecb68395d4ab20",
+        "httpStatus": 200,
+        "bytes": 6984
+      }
+    },
+    "zipzippipe-ascend-original": {
+      "publication": "https://www.bilibili.com/opus/1254840996970102805",
+      "artistId": "4168597",
+      "artist": "ZipZipPipe",
+      "api": {
+        "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1254840996970102805",
+        "accessedAt": "2026-12-26T06:17:20.173Z",
+        "sha256": "a482cff7a9badc921653d093f69bc1cb69192381311517b92751c0b318c0f9ef",
+        "httpStatus": 200,
+        "bytes": 6982
+      }
+    },
+    "zipzippipe-stepfun-original": {
+      "publication": "https://www.bilibili.com/opus/1257516954839678982",
+      "artistId": "4168597",
+      "artist": "ZipZipPipe",
+      "api": {
+        "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1257516954839678982",
+        "accessedAt": "2026-12-26T06:17:21.979Z",
+        "sha256": "7e5d9dd40de4df6a49e4b249205668c9ddba1c4370986e6e67ff40cf36778004",
+        "httpStatus": 200,
+        "bytes": 6982
+      }
+    },
+    "zipzippipe-generative-ai-20k-original": {
+      "publication": "https://www.bilibili.com/opus/1244061599751208994",
+      "artistId": "4168597",
+      "artist": "ZipZipPipe",
+      "api": {
+        "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1244061599751208994",
+        "accessedAt": "2026-12-26T06:17:05.402Z",
+        "sha256": "65bcec444904141856d6589d59ff4511f717f158839225f5703876b6d0517972",
+        "httpStatus": 200,
+        "bytes": 6982
+      },
+      "document": {
+        "url": "https://www.bilibili.com/opus/1244061599751208994",
+        "httpStatus": 200,
+        "sha256": "36c7f34d114841f41dd249325aef7298d7e5aa633fbe8c1603071b57556cba0e",
+        "bytes": 23930,
+        "accessedAt": "2026-12-26T06:17:53.180Z"
+      },
+      "context": "The caption lists Novel AI, Midjourney, Suno, MiniMax and Elevenlabs. It does not assign Pixiv page numbers. The second and fifth figures resemble pages 13 and 20. Both identifications are tentative."
+    },
+    "zipzippipe-coding-tools-group": {
+      "publication": "https://www.bilibili.com/opus/1233310497725481001",
+      "artistId": "4168597",
+      "artist": "ZipZipPipe",
+      "api": {
+        "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1233310497725481001",
+        "accessedAt": "2026-12-26T06:17:03.750Z",
+        "sha256": "0af76e38a3653e78979fc5cddd7e5aa822b17ba6c8892b65ef941f6de6f73874",
+        "httpStatus": 200,
+        "bytes": 6982
+      },
+      "document": {
+        "url": "https://www.bilibili.com/opus/1233310497725481001",
+        "httpStatus": 200,
+        "sha256": "42d8bec4e35edd07c7a58c679df4eaf49b011cf4c6ef3b69e6a669a2b54289a6",
+        "bytes": 23471,
+        "accessedAt": "2026-12-26T06:17:54.944Z"
+      },
+      "context": "The post names OpenCode, Kiro, Cursor and Antigravity from left to right. No Cursor portrait is assigned to an individual Pixiv page."
+    },
+    "bili-update": {
+      "publication": "https://www.bilibili.com/opus/1236803362705375305",
+      "artistId": "4168597",
+      "artist": "ZipZipPipe",
+      "api": {
+        "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1236803362705375305",
+        "accessedAt": "2026-12-26T06:18:31.497Z",
+        "sha256": "80a6ba42fdcb20001e48e77b5a3e82d0996d03851415a3a9ae3613d023d3c829",
+        "httpStatus": 200,
+        "bytes": 8226
+      },
+      "document": {
+        "url": "https://www.bilibili.com/opus/1236803362705375305",
+        "httpStatus": 200,
+        "sha256": "bc9e7aee65b1ec9f8e5385a2be4c9c0e5f6089085d613dd2bd6a4f4c983a7881",
+        "bytes": 30193,
+        "accessedAt": "2026-12-26T06:18:36.642Z"
+      }
+    }
+  },
+  "albums": [
+    {
+      "id": 148186519,
+      "resource": "zipzippipe-pixiv-ai-girls-gallery",
+      "url": "https://www.pixiv.net/artworks/148186519",
+      "title": "AI娘化",
+      "createDate": "2026-08-08T16:18:00+00:00",
+      "aiType": 2,
+      "caption": "作为保存用，方便所有人取用，需要标注作者，不可商用。<br /><br />AI娘可爱捏。<br /><br />其中deepseek娘形象基于用户：上善 的鲸鱼娘形象，针对deepseek特定形象进行的二次创作，遵循原作者签署的CC BY-NC-SA 4.0协议。",
+      "pageCount": 17,
+      "checks": [
+        {
+          "name": "work-148186519",
+          "url": "https://www.pixiv.net/ajax/illust/148186519?lang=zh",
+          "finalUrl": "https://www.pixiv.net/ajax/illust/148186519?lang=zh",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-26T06:13:01.914Z",
+          "bytes": 28078,
+          "sha256": "7f702ae0096046c3006a187f4adddc1a22dac73b2245239e9aa10df6f4ed5393"
+        },
+        {
+          "name": "pages-148186519",
+          "url": "https://www.pixiv.net/ajax/illust/148186519/pages?lang=zh",
+          "finalUrl": "https://www.pixiv.net/ajax/illust/148186519/pages?lang=zh",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-26T06:13:03.737Z",
+          "bytes": 8257,
+          "sha256": "10bf5f1cb1a2cf72a64dcf20b2e274b3e6d3466e11c2ca659ac4b8432b090d7c"
+        }
+      ],
+      "files": [
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p0.jpg",
+          "position": 1,
+          "width": 1152,
+          "height": 2048,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:16:19.584Z",
+          "bytes": 1825859,
+          "sha256": "73264faff3511347b1b9668d5d937cbb3f2402f8bb03cc158fc8a81bfc2d077c",
+          "format": "jpeg",
+          "characterId": "zipzippipe-deepseek",
+          "asset": "portrait",
+          "terms": "CC-BY-NC-SA-4.0",
+          "label": {
+            "zh": "鲸鱼娘 · 提裙",
+            "en": "Whale Girl · Holding her skirt",
+            "ja": "クジラ娘 · スカートの裾を持つ姿"
+          },
+          "bilibili": {
+            "resource": "zipzippipe-opencode-gallery",
+            "position": 1,
+            "url": "https://i0.hdslb.com/bfs/new_dyn/1d6f202c991dbfb75b57fd68732d75e84168597.png",
+            "sha256": "94d58f15c93896d726be1c140de70cc06f3e33cd779bfdf3fe49355b30cce565",
+            "observedAt": "2026-12-26T06:17:40.042Z",
+            "bytes": 3027959,
+            "meanAbsoluteDifference": 0.31188,
+            "rootMeanSquareDifference": 0.61841,
+            "width": 1152,
+            "height": 2048
+          },
+          "comparison": "sameComposition"
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p1.jpg",
+          "position": 2,
+          "width": 1536,
+          "height": 2752,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:16:18.583Z",
+          "bytes": 2878091,
+          "sha256": "4cee881c03347ce2b77218a2f984ab4938c1c53cbcfd47f3aa7b939fda905c4d",
+          "format": "jpeg",
+          "characterId": "zipzippipe-deepseek",
+          "asset": "checklist",
+          "terms": "CC-BY-NC-SA-4.0",
+          "label": {
+            "zh": "鲸鱼娘 · 清单与笔",
+            "en": "Whale Girl · Checklist and pen",
+            "ja": "クジラ娘 · チェックリストとペン"
+          },
+          "bilibili": {
+            "resource": "bili-update",
+            "position": 8,
+            "url": "https://i0.hdslb.com/bfs/new_dyn/29b525f941189a00b6e0e8d935bb25224168597.jpg",
+            "sha256": "f6bc408a318e710c7555c7c46ca63659d93a56b604eea2794ed45f9e6ec2ac88",
+            "observedAt": "2026-12-26T06:18:54.542Z",
+            "bytes": 2049871,
+            "meanAbsoluteDifference": 0.22365,
+            "rootMeanSquareDifference": 0.72085,
+            "width": 1536,
+            "height": 2752
+          },
+          "comparison": "sameComposition"
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p2.jpg",
+          "position": 3,
+          "width": 3072,
+          "height": 5504,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:16:25.670Z",
+          "bytes": 10689595,
+          "sha256": "6fb3d6568ccd23cea1437226947276ab052bcdd47d6b7d55d8b5ca148c779782",
+          "format": "jpeg",
+          "characterId": "zipzippipe-claude",
+          "asset": "portrait",
+          "terms": "LicenseRef-ZipZipPipe-NC",
+          "label": {
+            "zh": "Claude · 橘白礼服",
+            "en": "Claude · Orange and white gown",
+            "ja": "Claude · 橙と白のドレス"
+          },
+          "bilibili": {
+            "resource": "zipzippipe-opencode-gallery",
+            "position": 6,
+            "url": "https://i0.hdslb.com/bfs/new_dyn/6736ad7d38500b04446144110a4451644168597.jpg",
+            "sha256": "bec975c5feb5bb316bf80c25b562ddc7d477ed788616389ae8a9762d8fdd7c36",
+            "observedAt": "2026-12-26T06:17:47.781Z",
+            "bytes": 7036217,
+            "meanAbsoluteDifference": 0.32777,
+            "rootMeanSquareDifference": 0.958,
+            "width": 3072,
+            "height": 5504
+          },
+          "comparison": "sameComposition"
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p3.jpg",
+          "position": 4,
+          "width": 3072,
+          "height": 5504,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:16:38.591Z",
+          "bytes": 9828690,
+          "sha256": "c47948cd25efcf7ad4a5179288c8452445d57d6dfc379fb27ab6e809a6970157",
+          "format": "jpeg",
+          "characterId": "zipzippipe-chatgpt",
+          "asset": "portrait",
+          "terms": "LicenseRef-ZipZipPipe-NC",
+          "label": {
+            "zh": "GPT · 白龙",
+            "en": "GPT · White dragon",
+            "ja": "GPT · 白竜"
+          },
+          "bilibili": {
+            "resource": "zipzippipe-opencode-gallery",
+            "position": 7,
+            "url": "https://i0.hdslb.com/bfs/new_dyn/6e1c4e1bf7889d4da8455316b616c24b4168597.jpg",
+            "sha256": "b588317b634a6f987b48148504963f7df750e245efdcaba2488b04511c39cd4b",
+            "observedAt": "2026-12-26T06:17:49.680Z",
+            "bytes": 6598179,
+            "meanAbsoluteDifference": 7.10845,
+            "rootMeanSquareDifference": 20.81674,
+            "width": 3072,
+            "height": 5504
+          },
+          "comparison": "variant"
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p4.jpg",
+          "position": 5,
+          "width": 3072,
+          "height": 5504,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:16:38.285Z",
+          "bytes": 9087735,
+          "sha256": "1353cf80c62b1841f0b59671a693aef945a297c586c9ad32f1a36efc5e3e15ab",
+          "format": "jpeg",
+          "characterId": "zipzippipe-gemini",
+          "asset": "portrait",
+          "terms": "LicenseRef-ZipZipPipe-NC",
+          "label": {
+            "zh": "Gemini · 星光猫耳",
+            "en": "Gemini · Starry cat ears",
+            "ja": "Gemini · 星と猫耳"
+          },
+          "bilibili": {
+            "resource": "zipzippipe-opencode-gallery",
+            "position": 5,
+            "url": "https://i0.hdslb.com/bfs/new_dyn/52eda1bac50135bd7aeae392c30cd6b24168597.jpg",
+            "sha256": "1dc86d13132d97ecf3c368b250676a014eb7496703704138b3ecbfe30d0acf25",
+            "observedAt": "2026-12-26T06:17:46.299Z",
+            "bytes": 6908107,
+            "meanAbsoluteDifference": 19.72933,
+            "rootMeanSquareDifference": 49.1358,
+            "width": 3072,
+            "height": 5504
+          },
+          "comparison": "variant"
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p5.jpg",
+          "position": 6,
+          "width": 1152,
+          "height": 2048,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:16:36.135Z",
+          "bytes": 2161152,
+          "sha256": "14eb96127c1c7233d3b649f946decdfd8eebb169da2b357b928dd301624186a7",
+          "format": "jpeg",
+          "characterId": "zipzippipe-kimi",
+          "asset": "portrait",
+          "terms": "LicenseRef-ZipZipPipe-NC",
+          "label": {
+            "zh": "Kimi · 星夜长裙",
+            "en": "Kimi · Starry gown",
+            "ja": "Kimi · 星空のドレス"
+          },
+          "bilibili": {
+            "resource": "zipzippipe-opencode-gallery",
+            "position": 2,
+            "url": "https://i0.hdslb.com/bfs/new_dyn/1f099083c8f81427754a9306733239164168597.png",
+            "sha256": "f6718d162fce6aa5f67bdd6059ee06e9b45f5b29e26828f1f317c516694a74c0",
+            "observedAt": "2026-12-26T06:17:41.380Z",
+            "bytes": 3388104,
+            "meanAbsoluteDifference": 15.81694,
+            "rootMeanSquareDifference": 38.29504,
+            "width": 1152,
+            "height": 2048
+          },
+          "comparison": "variant"
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p6.jpg",
+          "position": 7,
+          "width": 1152,
+          "height": 2048,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:16:39.969Z",
+          "bytes": 1317520,
+          "sha256": "b15ddcb0cc9308087182da75e65e77b3ed14b8d20278b36f76e4712d2df965b8",
+          "format": "jpeg",
+          "characterId": "zipzippipe-glm",
+          "asset": "portrait",
+          "terms": "LicenseRef-ZipZipPipe-NC",
+          "label": {
+            "zh": "GLM · 黑白狐尾",
+            "en": "GLM · Black and white fox tail",
+            "ja": "GLM · 白黒の狐のしっぽ"
+          },
+          "bilibili": {
+            "resource": "zipzippipe-opencode-gallery",
+            "position": 3,
+            "url": "https://i0.hdslb.com/bfs/new_dyn/bd4e1c7e49fbb563549dc805c39cfb4c4168597.png",
+            "sha256": "38a53dbfa1d851dd3c33212a2da09573f1f26508b5a09064476d775add9f1a8b",
+            "observedAt": "2026-12-26T06:17:42.321Z",
+            "bytes": 2713595,
+            "meanAbsoluteDifference": 15.84825,
+            "rootMeanSquareDifference": 42.28604,
+            "width": 1152,
+            "height": 2048
+          },
+          "comparison": "variant"
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p7.jpg",
+          "position": 8,
+          "width": 3072,
+          "height": 5504,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:16:45.385Z",
+          "bytes": 12154816,
+          "sha256": "a5a4b4c95f905034b64bf80237f1b859ade0e6e31cadf4db40f9642124e171bb",
+          "format": "jpeg",
+          "characterId": "zipzippipe-grok",
+          "asset": "portrait",
+          "terms": "LicenseRef-ZipZipPipe-NC",
+          "label": {
+            "zh": "Grok · 双刃斧",
+            "en": "Grok · Double axe",
+            "ja": "Grok · 両刃の斧"
+          },
+          "bilibili": {
+            "resource": "zipzippipe-opencode-gallery",
+            "position": 8,
+            "url": "https://i0.hdslb.com/bfs/new_dyn/b812d87ec38b8b13a6a6ef148b3aef3b4168597.jpg",
+            "sha256": "730d6ea99cb5cda25035aaf75d8815a01761a660b1ecba156b9cc6b3c48df66c",
+            "observedAt": "2026-12-26T06:17:51.081Z",
+            "bytes": 6994230,
+            "meanAbsoluteDifference": 0.33579,
+            "rootMeanSquareDifference": 0.78403,
+            "width": 3072,
+            "height": 5504
+          },
+          "comparison": "sameComposition"
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p8.jpg",
+          "position": 9,
+          "width": 2160,
+          "height": 3840,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:16:42.639Z",
+          "bytes": 5716740,
+          "sha256": "f7e60c1a3472eb047a388540c1d1fd1c9e0280d101344436884869e1e75f5036",
+          "format": "jpeg",
+          "characterId": "zipzippipe-rwkv",
+          "asset": "portrait",
+          "terms": "LicenseRef-ZipZipPipe-NC",
+          "label": {
+            "zh": "RWKV · 黑翼",
+            "en": "RWKV · Black wings",
+            "ja": "RWKV · 黒い翼"
+          },
+          "bilibili": {
+            "resource": "bili-update",
+            "position": 2,
+            "url": "https://i0.hdslb.com/bfs/new_dyn/304320365bebd151190e1afc91b261ee4168597.png",
+            "sha256": "47bd8c1e5479cf04ab27881d997c9d25c4dbed6cea833b82d6e6f6529558d98d",
+            "observedAt": "2026-12-26T06:18:42.612Z",
+            "bytes": 10646668,
+            "meanAbsoluteDifference": 0.29157,
+            "rootMeanSquareDifference": 0.59288,
+            "width": 2160,
+            "height": 3840
+          },
+          "comparison": "sameComposition"
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p9.jpg",
+          "position": 10,
+          "width": 941,
+          "height": 1672,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:16:47.833Z",
+          "bytes": 1740561,
+          "sha256": "133844aca2cd82401125a2783207a902b6449f7c759b25905f3b0239cb775d80",
+          "format": "jpeg",
+          "characterId": "zipzippipe-mistral-first-portrait",
+          "asset": "portrait",
+          "terms": "LicenseRef-ZipZipPipe-NC",
+          "label": {
+            "zh": "Mistral · 法棍猫娘",
+            "en": "Mistral · Baguette cat",
+            "ja": "Mistral · バゲットと猫娘"
+          },
+          "bilibili": {
+            "resource": "bili-update",
+            "position": 4,
+            "url": "https://i0.hdslb.com/bfs/new_dyn/60bb256121d10c9f54af8d8f9e80e6c14168597.jpg",
+            "sha256": "49239c83fbcccd23fd2061fbac02059fc9390f653b92cab6838da65fbaabbfa9",
+            "observedAt": "2026-12-26T06:18:46.734Z",
+            "bytes": 7649944,
+            "width": 3072,
+            "height": 5504
+          },
+          "comparison": "variant"
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p10.jpg",
+          "position": 11,
+          "width": 3072,
+          "height": 5504,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:16:51.380Z",
+          "bytes": 8380978,
+          "sha256": "a923dd580c161ecb0f869b8c0457deaece480a74d0f0f00e4abadf55521d99ce",
+          "format": "jpeg",
+          "characterId": "zipzippipe-doubao",
+          "asset": "portrait",
+          "terms": "LicenseRef-ZipZipPipe-NC",
+          "label": {
+            "zh": "豆包 · 手托光标",
+            "en": "Doubao · Floating cursor",
+            "ja": "豆包 · 手の上のカーソル"
+          },
+          "bilibili": {
+            "resource": "bili-update",
+            "position": 1,
+            "url": "https://i0.hdslb.com/bfs/new_dyn/1ed69d8c1e9d61dce44db50894447a1e4168597.jpg",
+            "sha256": "81b76f71e19ed9f926e32c70f1710b7551e60efdfa858b46a4ee099d16e47847",
+            "observedAt": "2026-12-26T06:18:40.042Z",
+            "bytes": 5673986,
+            "meanAbsoluteDifference": 0.19996,
+            "rootMeanSquareDifference": 0.78235,
+            "width": 3072,
+            "height": 5504
+          },
+          "comparison": "sameComposition"
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p11.jpg",
+          "position": 12,
+          "width": 3072,
+          "height": 5504,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:16:52.118Z",
+          "bytes": 11254649,
+          "sha256": "637a8bdad07ed5a730a1bffa7d8863417ae6193c1774d2387e0a9328d77cdd6e",
+          "format": "jpeg",
+          "characterId": "zipzippipe-ernie",
+          "asset": "portrait",
+          "terms": "LicenseRef-ZipZipPipe-NC",
+          "label": {
+            "zh": "百度文心 · 轮椅与书",
+            "en": "ERNIE · Wheelchair and books",
+            "ja": "文心 · 車椅子と本"
+          },
+          "bilibili": {
+            "resource": "bili-update",
+            "position": 3,
+            "url": "https://i0.hdslb.com/bfs/new_dyn/0d3b71b2bc968e1dd6ffcbdeedde295e4168597.jpg",
+            "sha256": "649f95f99288c3b49e554f0e0f4c7779696a881c1455edbf1023d5aa31913be1",
+            "observedAt": "2026-12-26T06:18:44.809Z",
+            "bytes": 7494925,
+            "meanAbsoluteDifference": 0.25909,
+            "rootMeanSquareDifference": 0.8243,
+            "width": 3072,
+            "height": 5504
+          },
+          "comparison": "sameComposition"
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p12.jpg",
+          "position": 13,
+          "width": 3072,
+          "height": 5504,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:16:58.284Z",
+          "bytes": 10109914,
+          "sha256": "3dfe6fafc0531d1bf3fd0a72556c91d53253b377ac52355bb127e54020d55114",
+          "format": "jpeg",
+          "characterId": "zipzippipe-qwen",
+          "asset": "portrait",
+          "terms": "LicenseRef-ZipZipPipe-NC",
+          "label": {
+            "zh": "千问 · 折扇",
+            "en": "Qwen · Folding fan",
+            "ja": "Qwen · 扇子"
+          },
+          "bilibili": {
+            "resource": "zipzippipe-opencode-gallery",
+            "position": 4,
+            "url": "https://i0.hdslb.com/bfs/new_dyn/6c76a9b82a5885d5d08e4669833f06bf4168597.jpg",
+            "sha256": "ef613401931a57d81a4de6aa9149acfea9de57d92e6b3f895b456cb2e6bde4ba",
+            "observedAt": "2026-12-26T06:17:44.419Z",
+            "bytes": 6766518,
+            "meanAbsoluteDifference": 0.26157,
+            "rootMeanSquareDifference": 0.82176,
+            "width": 3072,
+            "height": 5504
+          },
+          "comparison": "sameComposition"
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p13.jpg",
+          "position": 14,
+          "width": 3072,
+          "height": 5504,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:16:56.826Z",
+          "bytes": 7841142,
+          "sha256": "efe928d775e432353cd9067a54f4fe4cf5a5bf7a9dd3611b27fb9f2b3867a120",
+          "format": "jpeg",
+          "characterId": "zipzippipe-llama",
+          "asset": "portrait",
+          "terms": "LicenseRef-ZipZipPipe-NC",
+          "label": {
+            "zh": "Llama · 揉眼睛",
+            "en": "Llama · Rubbing one eye",
+            "ja": "Llama · 目をこする姿"
+          },
+          "bilibili": {
+            "resource": "bili-update",
+            "position": 9,
+            "url": "https://i0.hdslb.com/bfs/new_dyn/83b4ccd1ab6e9729a3cb57cf347f54844168597.png",
+            "sha256": "f34ebfb9c35fe7645c3b8f3b4c3ce1ad3b50100952182f759989a64d87eceef9",
+            "observedAt": "2026-12-26T06:18:59.218Z",
+            "bytes": 20073538,
+            "meanAbsoluteDifference": 2.98199,
+            "rootMeanSquareDifference": 8.77239,
+            "width": 3072,
+            "height": 5504
+          },
+          "comparison": "variant"
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p14.jpg",
+          "position": 15,
+          "width": 3072,
+          "height": 5504,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:16:57.946Z",
+          "bytes": 7392573,
+          "sha256": "f144102cedd84852de6fbf5153d646ffb3fa3b5b1982575315b5f2d035eff575",
+          "format": "jpeg",
+          "characterId": "zipzippipe-llama",
+          "asset": "hoodie-pocket",
+          "terms": "LicenseRef-ZipZipPipe-NC",
+          "label": {
+            "zh": "Llama · 卫衣插兜",
+            "en": "Llama · Hands in hoodie pockets",
+            "ja": "Llama · ポケットに両手を入れた姿"
+          }
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p15.jpg",
+          "position": 16,
+          "width": 3072,
+          "height": 5504,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:17:01.885Z",
+          "bytes": 8499425,
+          "sha256": "04febfc86453a5668d20cf2f2bc8ec5e80c5baeb4260df52f705a7926f9001a5",
+          "format": "jpeg",
+          "characterId": "zipzippipe-minimax",
+          "asset": "portrait",
+          "terms": "LicenseRef-ZipZipPipe-NC",
+          "label": {
+            "zh": "MiniMax · 影像投影",
+            "en": "MiniMax · Film projection",
+            "ja": "MiniMax · 映像の投影"
+          },
+          "bilibili": {
+            "resource": "bili-update",
+            "position": 5,
+            "url": "https://i0.hdslb.com/bfs/new_dyn/c0833654a2afa9fec0a8abc6cb7108bb4168597.jpg",
+            "sha256": "5167f2bbbe9f9ee038dc163f240c847b7d953e244c25e13bdc6ee482d3e9bfb0",
+            "observedAt": "2026-12-26T06:18:48.007Z",
+            "bytes": 5762348,
+            "meanAbsoluteDifference": 0.21209,
+            "rootMeanSquareDifference": 0.74037,
+            "width": 3072,
+            "height": 5504
+          },
+          "comparison": "sameComposition"
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p16.jpg",
+          "position": 17,
+          "width": 941,
+          "height": 1672,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:16:59.506Z",
+          "bytes": 1295898,
+          "sha256": "53c73e558ee092b77daea22de5351b4ba19b5becbccc12330009c4ba11624a8e",
+          "format": "jpeg",
+          "characterId": "zipzippipe-perplexity",
+          "asset": "portrait",
+          "terms": "LicenseRef-ZipZipPipe-NC",
+          "label": {
+            "zh": "Perplexity · 提灯与杖",
+            "en": "Perplexity · Lantern and staff",
+            "ja": "Perplexity · ランタンと杖"
+          },
+          "bilibili": {
+            "resource": "bili-update",
+            "position": 6,
+            "url": "https://i0.hdslb.com/bfs/new_dyn/68f0f9f937ebeeb3ab44cac78fc63a504168597.png",
+            "sha256": "56408ef72119c0fc3b6b053e9ba51ec59187edace32974667f85dc223b73eb66",
+            "observedAt": "2026-12-26T06:18:52.239Z",
+            "bytes": 20551625,
+            "width": 3072,
+            "height": 5504
+          },
+          "comparison": "variant"
+        }
+      ]
+    },
+    {
+      "id": 148349094,
+      "resource": "zipzippipe-deepseek-stickers",
+      "url": "https://www.pixiv.net/artworks/148349094",
+      "title": "一些deepseek的表情包",
+      "createDate": "2026-08-12T14:20:00+00:00",
+      "aiType": 2,
+      "caption": "极其极其极其极其多的deepseek表情包，其实还有其它AI娘的，但你们想看的肯定是deepseek娘吧。<br /><br />deepseek娘形象是基于 用户：上善（<strong><a href=\"https://www.pixiv.net/users/62155430\">user/62155430</a></strong>）的鲸鱼娘形象进行的二次设计。",
+      "pageCount": 20,
+      "checks": [
+        {
+          "name": "work-148349094",
+          "url": "https://www.pixiv.net/ajax/illust/148349094?lang=zh",
+          "finalUrl": "https://www.pixiv.net/ajax/illust/148349094?lang=zh",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-26T06:13:00.676Z",
+          "bytes": 28745,
+          "sha256": "3dca82c21e72d7834383c158f67f7271b8c625136c99fb42a6182cc908dabe13"
+        },
+        {
+          "name": "pages-148349094",
+          "url": "https://www.pixiv.net/ajax/illust/148349094/pages?lang=zh",
+          "finalUrl": "https://www.pixiv.net/ajax/illust/148349094/pages?lang=zh",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-26T06:13:01.158Z",
+          "bytes": 9717,
+          "sha256": "ec9adb24940b6365b568f5ff61f308c7e2a11b56beb9c00cdb52c1a988b9f599"
+        }
+      ],
+      "files": [
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/08/12/23/20/35/148349094_p0.jpg",
+          "position": 1,
+          "width": 1254,
+          "height": 1254,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:14:37.089Z",
+          "bytes": 1163784,
+          "sha256": "5350781814dba675bcb4454fc8b9d560e6f0759ecc243e7d39e0582b4a77ac51",
+          "format": "jpeg",
+          "terms": "source-only",
+          "label": {
+            "zh": "空碗旁挨训",
+            "en": "Scolded beside an empty bowl",
+            "ja": "空のお椀の前でしょんぼり"
+          }
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/08/12/23/20/35/148349094_p1.jpg",
+          "position": 2,
+          "width": 1254,
+          "height": 1254,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:14:37.339Z",
+          "bytes": 1812058,
+          "sha256": "e61db6017d400c31284967176b34c568e623826acedf0eda2d7bf08504d4d5d4",
+          "format": "jpeg",
+          "terms": "source-only",
+          "label": {
+            "zh": "没看懂也要回答",
+            "en": "Bluffing an answer",
+            "ja": "分からなくても答える"
+          }
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/08/12/23/20/35/148349094_p2.jpg",
+          "position": 3,
+          "width": 1254,
+          "height": 1254,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:14:37.797Z",
+          "bytes": 1672699,
+          "sha256": "c7b9dd6d5d2ab5b2aedbba278d2e13f0eebaa4744ad678b4bb61dd966c7bf2c6",
+          "format": "jpeg",
+          "terms": "source-only",
+          "label": {
+            "zh": "黑板前讲课",
+            "en": "Teaching at the blackboard",
+            "ja": "黒板の前で授業"
+          }
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/08/12/23/20/35/148349094_p3.jpg",
+          "position": 4,
+          "width": 1254,
+          "height": 1254,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:14:38.782Z",
+          "bytes": 1735921,
+          "sha256": "fc801d6b191a7a36a2d3a82f8467f04a72f1871a6d562d93ab40b6c0a1d63eeb",
+          "format": "jpeg",
+          "terms": "source-only",
+          "label": {
+            "zh": "害羞地拒绝",
+            "en": "Too embarrassed to look",
+            "ja": "恥ずかしくて見られない"
+          }
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/08/12/23/20/35/148349094_p4.jpg",
+          "position": 5,
+          "width": 1254,
+          "height": 1254,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:14:38.839Z",
+          "bytes": 1511433,
+          "sha256": "c273fea27a5c08c04035aed81613ee18264d53c4c7ef085993c4356781dfdacd",
+          "format": "jpeg",
+          "terms": "source-only",
+          "label": {
+            "zh": "躲在墙后看用户发火",
+            "en": "Hiding from an angry user",
+            "ja": "怒ったユーザーから隠れる"
+          }
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/08/12/23/20/35/148349094_p5.jpg",
+          "position": 6,
+          "width": 1254,
+          "height": 1254,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:14:38.695Z",
+          "bytes": 1365209,
+          "sha256": "57f41885380c877939dad7005cdee0e81ce9e4bf57ea3f4f4944b75cb5355c7a",
+          "format": "jpeg",
+          "terms": "source-only",
+          "label": {
+            "zh": "数据还在脑子里",
+            "en": "The data is still in your head",
+            "ja": "データはまだ頭の中"
+          }
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/08/12/23/20/35/148349094_p6.jpg",
+          "position": 7,
+          "width": 1254,
+          "height": 1254,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:14:39.697Z",
+          "bytes": 962998,
+          "sha256": "8b59e3440688d693571b7c70619244dfdcab0d1acc564f980114cb3e5a2d8427",
+          "format": "jpeg",
+          "terms": "source-only",
+          "label": {
+            "zh": "四个橙子怎么分",
+            "en": "Sharing four oranges",
+            "ja": "オレンジ4個をどう分ける？"
+          }
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/08/12/23/20/35/148349094_p7.jpg",
+          "position": 8,
+          "width": 1254,
+          "height": 1254,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:14:39.788Z",
+          "bytes": 1175863,
+          "sha256": "f3a89e6e3944fccd3ddfc38296365bc8ae4d775e9d457b6093d4f39a5925e32d",
+          "format": "jpeg",
+          "terms": "source-only",
+          "label": {
+            "zh": "叉腰自夸最强",
+            "en": "Hands on hips, feeling invincible",
+            "ja": "腰に手を当てて最強宣言"
+          }
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/08/12/23/20/35/148349094_p8.jpg",
+          "position": 9,
+          "width": 1254,
+          "height": 1254,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:14:39.800Z",
+          "bytes": 1006118,
+          "sha256": "8ff87c7141231f5b90fddab5902d4792cde3c604e8b09a8a96a96cc30ee4f563",
+          "format": "jpeg",
+          "terms": "source-only",
+          "label": {
+            "zh": "迷你女仆微笑",
+            "en": "Mini maid smiling",
+            "ja": "ミニメイドの笑顔"
+          }
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/08/12/23/20/35/148349094_p9.jpg",
+          "position": 10,
+          "width": 1254,
+          "height": 1254,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:14:40.458Z",
+          "bytes": 1377929,
+          "sha256": "dce863e66618514827b82cbc4ef682353bbb44201c70a6234c18199a4d419c74",
+          "format": "jpeg",
+          "terms": "source-only",
+          "label": {
+            "zh": "指着人笑",
+            "en": "Pointing and laughing",
+            "ja": "指をさして大笑い"
+          }
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/08/12/23/20/35/148349094_p10.jpg",
+          "position": 11,
+          "width": 1254,
+          "height": 1254,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:14:40.829Z",
+          "bytes": 1529095,
+          "sha256": "7be5d51e3fbd282480afaffd58e5016adcb26f8ffb37c51999993b2976f8aebc",
+          "format": "jpeg",
+          "terms": "source-only",
+          "label": {
+            "zh": "还得等 V4.1",
+            "en": "Still waiting for V4.1",
+            "ja": "V4.1 はまだ先"
+          }
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/08/12/23/20/35/148349094_p11.jpg",
+          "position": 12,
+          "width": 1254,
+          "height": 1254,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:14:40.898Z",
+          "bytes": 1559087,
+          "sha256": "9b405b88f6f37a700c2ff9057c944f96ec718427b8b002a378ce0032f48ef5e8",
+          "format": "jpeg",
+          "terms": "source-only",
+          "label": {
+            "zh": "知识库更新到明天",
+            "en": "Knowledge cutoff tomorrow",
+            "ja": "知識の期限は明日"
+          }
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/08/12/23/20/35/148349094_p12.jpg",
+          "position": 13,
+          "width": 1254,
+          "height": 1254,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:14:41.982Z",
+          "bytes": 1488887,
+          "sha256": "24cd1923c2264bb0e3ec45c52c439b76f3cf9d1ed80177cecdf73d2d1a2de630",
+          "format": "jpeg",
+          "terms": "source-only",
+          "label": {
+            "zh": "埋头记下抱怨",
+            "en": "Writing down complaints",
+            "ja": "不満を書き留める"
+          }
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/08/12/23/20/35/148349094_p13.jpg",
+          "position": 14,
+          "width": 1254,
+          "height": 1254,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:14:41.626Z",
+          "bytes": 1517306,
+          "sha256": "af2f6fcb83ca8fe7e229d6730085c71a83f5abcda9848ed2ecc3c23aca77c3e1",
+          "format": "jpeg",
+          "terms": "source-only",
+          "label": {
+            "zh": "拔剑出击",
+            "en": "Drawing a sword",
+            "ja": "剣を抜いて突撃"
+          }
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/08/12/23/20/35/148349094_p14.jpg",
+          "position": 15,
+          "width": 1254,
+          "height": 1254,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:14:42.250Z",
+          "bytes": 1966883,
+          "sha256": "38a2affad3b5def7dc3e06d9a333ab63359aa163d4a0121d3bc916105f683292",
+          "format": "jpeg",
+          "terms": "source-only",
+          "label": {
+            "zh": "三人劝架与股价图",
+            "en": "Breaking up a fight by a stock chart",
+            "ja": "株価チャートの前で仲裁"
+          }
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/08/12/23/20/35/148349094_p15.jpg",
+          "position": 16,
+          "width": 1254,
+          "height": 1254,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:14:43.252Z",
+          "bytes": 1338085,
+          "sha256": "22e923c2d22d292cbbc60485924950976fbe5215b6f61f85384d97e55b5e66ac",
+          "format": "jpeg",
+          "terms": "source-only",
+          "label": {
+            "zh": "被摸头",
+            "en": "Head pats",
+            "ja": "頭をなでられる"
+          }
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/08/12/23/20/35/148349094_p16.jpg",
+          "position": 17,
+          "width": 1254,
+          "height": 1254,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:14:43.182Z",
+          "bytes": 1324907,
+          "sha256": "4bb45fe557660156dd3f9365d2af562921ff399277e4ec566bc224f5971e7a09",
+          "format": "jpeg",
+          "terms": "source-only",
+          "label": {
+            "zh": "累到灵魂出窍",
+            "en": "So tired her soul floats away",
+            "ja": "疲れて魂が抜ける"
+          }
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/08/12/23/20/35/148349094_p17.jpg",
+          "position": 18,
+          "width": 1254,
+          "height": 1254,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:14:42.871Z",
+          "bytes": 787552,
+          "sha256": "ba1ab37f40b3b2e6e03da2050896c461ac83559073f91e4165ff387fe3baca04",
+          "format": "jpeg",
+          "terms": "source-only",
+          "label": {
+            "zh": "踢翻椅子",
+            "en": "Kicking over a chair",
+            "ja": "椅子を蹴り倒す"
+          }
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/08/12/23/20/35/148349094_p18.jpg",
+          "position": 19,
+          "width": 1254,
+          "height": 1254,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:14:43.898Z",
+          "bytes": 1119762,
+          "sha256": "fd59e2b073fd7dc73d5452beb66c8e78f4d5a103155c22c3a4b5eca209c442ba",
+          "format": "jpeg",
+          "terms": "source-only",
+          "label": {
+            "zh": "周五敲鼓庆祝",
+            "en": "Friday drum celebration",
+            "ja": "金曜日のお祝い太鼓"
+          }
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/08/12/23/20/35/148349094_p19.jpg",
+          "position": 20,
+          "width": 2048,
+          "height": 2048,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:14:44.330Z",
+          "bytes": 3435469,
+          "sha256": "1fa6e68527dda6737f13168b77740779d8924e20336e8a2f14e5b20e7f9d986b",
+          "format": "jpeg",
+          "terms": "source-only",
+          "label": {
+            "zh": "电表、钞票和行情图",
+            "en": "Power meter, cash and trading chart",
+            "ja": "電力計と紙幣と相場チャート"
+          }
+        }
+      ]
+    },
+    {
+      "id": 150718881,
+      "resource": "zipzippipe-updates",
+      "url": "https://www.pixiv.net/artworks/150718881",
+      "title": "一些更新",
+      "createDate": "2026-10-11T05:51:00+00:00",
+      "aiType": 2,
+      "caption": "再发一批吧，其实还没发完，还有一些，都是AI生成的图片。",
+      "pageCount": 20,
+      "checks": [
+        {
+          "name": "work-150718881",
+          "url": "https://www.pixiv.net/ajax/illust/150718881?lang=zh",
+          "finalUrl": "https://www.pixiv.net/ajax/illust/150718881?lang=zh",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-26T06:12:58.926Z",
+          "bytes": 29063,
+          "sha256": "c2d1176bd95fa1fa984191f16a77af2fdf12d9dcd8f3fe51cb3dea36e4d3c957"
+        },
+        {
+          "name": "pages-150718881",
+          "url": "https://www.pixiv.net/ajax/illust/150718881/pages?lang=zh",
+          "finalUrl": "https://www.pixiv.net/ajax/illust/150718881/pages?lang=zh",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-26T06:12:59.978Z",
+          "bytes": 9715,
+          "sha256": "a68cf42508d69b74adfa78ace7ccd85c01869872a3a940adb1c751ec613d1537"
+        }
+      ],
+      "files": [
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p0.jpg",
+          "position": 1,
+          "width": 1152,
+          "height": 2048,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:16:54.978Z",
+          "bytes": 2501939,
+          "sha256": "a41d578b24e53f88b39dec80dba1b7907a0d1e7e139430534c4b4946b6cbfb1c",
+          "format": "jpeg",
+          "terms": "source-only",
+          "label": {
+            "zh": "橙白长袍与云朵权杖",
+            "en": "Orange robes and a cloud staff",
+            "ja": "橙色の法衣と雲の杖"
+          },
+          "comparison": "unnamed"
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p1.jpg",
+          "position": 2,
+          "width": 2160,
+          "height": 3840,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:16:20.492Z",
+          "bytes": 3129871,
+          "sha256": "cdd674d1d748bdfe62fac757798093899e5c1b8a1d3f29e03765f7f01b69ba43",
+          "format": "jpeg",
+          "terms": "source-only",
+          "bilibili": {
+            "resource": "zipzippipe-opencode-gallery",
+            "position": 9,
+            "url": "https://i0.hdslb.com/bfs/new_dyn/de8addda736dba61ad620718c42dcfe54168597.png",
+            "sha256": "06ae5275908dba4c90a6c7480dbcb51d5cdebee2d728aa5c07f68d9067d90093",
+            "observedAt": "2026-12-26T06:17:52.014Z",
+            "width": 2160,
+            "height": 3840
+          },
+          "characterId": "zipzippipe-opencode",
+          "label": {
+            "zh": "OpenCode · 黑色长发与尖角",
+            "en": "OpenCode · Long black hair and horns",
+            "ja": "OpenCode · 黒い長髪と角"
+          },
+          "comparison": "sameComposition"
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p2.jpg",
+          "position": 3,
+          "width": 941,
+          "height": 1672,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:16:21.627Z",
+          "bytes": 1310687,
+          "sha256": "db61d89082abc47abc589b263020f6b71b67f578abbe061ccbc8dcaafa6bcb0c",
+          "format": "jpeg",
+          "terms": "source-only",
+          "characterId": "zipzippipe-antigravity",
+          "label": {
+            "zh": "Antigravity · 彩发猫耳",
+            "en": "Antigravity · Rainbow hair and cat ears",
+            "ja": "Antigravity · 虹色の髪と猫耳"
+          },
+          "comparison": "group",
+          "bilibili": {
+            "resource": "zipzippipe-coding-tools-group",
+            "position": 1,
+            "url": "https://i0.hdslb.com/bfs/new_dyn/b346fb649a853bc4dbaaaaa2f138b1d54168597.png",
+            "sha256": "0d761ca5c6243414e91f6d086fdd82504ce4e6e475ad1434782808cdcf5c2cd5",
+            "observedAt": "2026-12-26T06:17:55.526Z",
+            "bytes": 2144480,
+            "memberFromLeft": 4,
+            "width": 1254,
+            "height": 1254
+          }
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p3.jpg",
+          "position": 4,
+          "width": 1152,
+          "height": 2048,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:14:27.593Z",
+          "bytes": 1777100,
+          "sha256": "795b61234e6b7f6d315aaf784e1cbd97c9d4eb2d572d1dba46d23601f2485679",
+          "format": "jpeg",
+          "terms": "source-only",
+          "bilibili": {
+            "resource": "zipzippipe-hunyuan-original",
+            "position": 1,
+            "url": "https://i0.hdslb.com/bfs/new_dyn/2006228e1c475336a03096c87285bbba4168597.png",
+            "sha256": "57a214f2e04a1c87185607737789c67d4a9687becd4465c66ceea2674e259886",
+            "observedAt": "2026-12-12T17:44:24.290Z",
+            "width": 1152,
+            "height": 2048
+          },
+          "characterId": "zipzippipe-hunyuan",
+          "label": {
+            "zh": "腾讯混元 · 红围巾",
+            "en": "Hunyuan · Red scarf",
+            "ja": "Hunyuan · 赤いマフラー"
+          },
+          "comparison": "sameComposition"
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p4.jpg",
+          "position": 5,
+          "width": 941,
+          "height": 1672,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:14:27.488Z",
+          "bytes": 1506557,
+          "sha256": "9d0559b69db7353a89ba415355a56fab12c07ad3d8a8c3ae928697c391109e71",
+          "format": "jpeg",
+          "terms": "source-only",
+          "characterId": "zipzippipe-comfyui",
+          "label": {
+            "zh": "ComfyUI · 工装与线缆",
+            "en": "ComfyUI · Workwear and cables",
+            "ja": "ComfyUI · 作業着とケーブル"
+          },
+          "comparison": "inscription"
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p5.jpg",
+          "position": 6,
+          "width": 1152,
+          "height": 2048,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:14:27.772Z",
+          "bytes": 2303441,
+          "sha256": "c07ffa3ba156f9bc6d21e03994a27d24c9505097a7e6dc04372ee573d0b32db8",
+          "format": "jpeg",
+          "terms": "source-only",
+          "label": {
+            "zh": "橙发狐耳与木桶",
+            "en": "Orange hair, fox ears and a barrel",
+            "ja": "橙色の髪と狐耳と木桶"
+          },
+          "comparison": "unnamed"
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p6.jpg",
+          "position": 7,
+          "width": 1536,
+          "height": 2752,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:14:28.847Z",
+          "bytes": 3619186,
+          "sha256": "7f9bec7fbdc9303bc4bf9226dc80a1771b163f6a274714707821dd3095a478ab",
+          "format": "jpeg",
+          "terms": "source-only",
+          "characterId": "zipzippipe-kiro",
+          "label": {
+            "zh": "Kiro · 幽灵斗篷",
+            "en": "Kiro · Ghost cape",
+            "ja": "Kiro · おばけのマント"
+          },
+          "comparison": "group",
+          "bilibili": {
+            "resource": "zipzippipe-coding-tools-group",
+            "position": 1,
+            "url": "https://i0.hdslb.com/bfs/new_dyn/b346fb649a853bc4dbaaaaa2f138b1d54168597.png",
+            "sha256": "0d761ca5c6243414e91f6d086fdd82504ce4e6e475ad1434782808cdcf5c2cd5",
+            "observedAt": "2026-12-26T06:17:55.526Z",
+            "bytes": 2144480,
+            "memberFromLeft": 2,
+            "width": 1254,
+            "height": 1254
+          }
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p7.jpg",
+          "position": 8,
+          "width": 1152,
+          "height": 2048,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:14:29.536Z",
+          "bytes": 2246893,
+          "sha256": "fed1b1145d55ba36145a968fe391860ea7aa90b7beddaeef218776482a246668",
+          "format": "jpeg",
+          "terms": "source-only",
+          "label": {
+            "zh": "蓝色披风与电路树",
+            "en": "Blue cloak and circuit tree",
+            "ja": "青いマントと回路の木"
+          },
+          "comparison": "unnamed"
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p8.jpg",
+          "position": 9,
+          "width": 1152,
+          "height": 2048,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:14:28.937Z",
+          "bytes": 1367038,
+          "sha256": "28976cbcc878cd920d83d043468a32e93bdaa38008bb518291bb59b442fdcc25",
+          "format": "jpeg",
+          "terms": "source-only",
+          "bilibili": {
+            "resource": "zipzippipe-jev-original",
+            "position": 1,
+            "url": "https://i0.hdslb.com/bfs/new_dyn/9aa79fcb3cb05dfe539373e29a58d8444168597.png",
+            "sha256": "3eaf540d9b3d2af09779a677696f93f0412ff3d8cab02ae60af17c719974d879",
+            "observedAt": "2026-12-12T17:44:25.512Z",
+            "width": 1152,
+            "height": 2048
+          },
+          "characterId": "zipzippipe-jev",
+          "label": {
+            "zh": "Jev · 天平与荆棘",
+            "en": "Jev · Scales and thorns",
+            "ja": "Jev · 天秤といばら"
+          },
+          "comparison": "sameComposition"
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p9.jpg",
+          "position": 10,
+          "width": 1152,
+          "height": 2048,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:14:30.530Z",
+          "bytes": 1783905,
+          "sha256": "e5e7b14fef8ceba55e322d7ff294cf608f274870b0348a1de5b45fedb97aa715",
+          "format": "jpeg",
+          "terms": "source-only",
+          "bilibili": {
+            "resource": "zipzippipe-gitlab-girl-character-art",
+            "position": 1,
+            "url": "https://i0.hdslb.com/bfs/new_dyn/ded76490ef46b14098bf2720483a2f674168597.png",
+            "sha256": "16dc4b8838956d8fb373beedb1c8fc3ec5c03dddac2a0b7edba339e7dd452dd6",
+            "observedAt": "2026-12-26T06:17:57.289Z",
+            "width": 1152,
+            "height": 2048
+          },
+          "label": {
+            "zh": "GitHub · 猫耳与触手",
+            "en": "GitHub · Cat ears and tentacles",
+            "ja": "GitHub · 猫耳と触手"
+          },
+          "comparison": "sameComposition"
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p10.jpg",
+          "position": 11,
+          "width": 1152,
+          "height": 2048,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:14:30.675Z",
+          "bytes": 1524739,
+          "sha256": "04dbc3342677f82109c1a7e857d36a1122c048700adffc180d3483be2f9980e1",
+          "format": "jpeg",
+          "terms": "source-only",
+          "bilibili": {
+            "resource": "zipzippipe-gitlab-girl-character-art",
+            "position": 2,
+            "url": "https://i0.hdslb.com/bfs/new_dyn/3471cee54c53d93a19a143f986e1312f4168597.png",
+            "sha256": "756102d8d101cfb4e6ec2952d8921f15e481e8537038bcdf66eb5a4e4f439866",
+            "observedAt": "2026-12-26T06:17:57.956Z",
+            "width": 1152,
+            "height": 2048
+          },
+          "label": {
+            "zh": "GitLab · 狐面与旧书",
+            "en": "GitLab · Fox mask and an old book",
+            "ja": "GitLab · 狐面と古書"
+          },
+          "comparison": "sameComposition"
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p11.jpg",
+          "position": 12,
+          "width": 1152,
+          "height": 2048,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:14:30.627Z",
+          "bytes": 1337063,
+          "sha256": "34d36add1d9cd51fd8c3978d14c622268ffb0be3c0a7a0e6a18b16cf14914033",
+          "format": "jpeg",
+          "terms": "source-only",
+          "bilibili": {
+            "resource": "zipzippipe-huggingface-original",
+            "position": 1,
+            "url": "https://i0.hdslb.com/bfs/new_dyn/4bbbdb46e485457311f827d9912ab7d84168597.png",
+            "sha256": "0f848d326d441b9827351c7673a0a2a735234a9bad2237f5362958725f3d7962",
+            "observedAt": "2026-12-12T17:44:22.545Z",
+            "width": 1152,
+            "height": 2048
+          },
+          "characterId": "zipzippipe-huggingface",
+          "label": {
+            "zh": "Hugging Face · 黄色笑脸",
+            "en": "Hugging Face · Yellow smiles",
+            "ja": "Hugging Face · 黄色い笑顔"
+          },
+          "comparison": "sameComposition"
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p12.jpg",
+          "position": 13,
+          "width": 1152,
+          "height": 2048,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:14:31.330Z",
+          "bytes": 1747796,
+          "sha256": "7718ea51d50d1254fc0c34bb3d71d790082958baeba4c385841ebcfa4c4163b8",
+          "format": "jpeg",
+          "terms": "source-only",
+          "label": {
+            "zh": "Midjourney · 船长帽与帆船裙",
+            "en": "Midjourney · Captain’s hat and sailboat skirt",
+            "ja": "Midjourney · 船長帽と帆船柄のスカート"
+          },
+          "comparison": "group",
+          "bilibili": {
+            "resource": "zipzippipe-generative-ai-20k-original",
+            "position": 1,
+            "url": "https://i0.hdslb.com/bfs/new_dyn/eb31f931f79a757d590c66da8bcc63954168597.png",
+            "sha256": "f949969abd278a6b3d0f45e076420aae3b59febd56b70fc148a019871620ca66",
+            "observedAt": "2026-12-26T06:17:54.178Z",
+            "bytes": 2238485,
+            "memberFromLeft": 2,
+            "width": 1254,
+            "height": 1254
+          }
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p13.jpg",
+          "position": 14,
+          "width": 1152,
+          "height": 2048,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:14:31.659Z",
+          "bytes": 1086962,
+          "sha256": "22eec6a87cc64dd78003a2db3ed9c0b60ea6c6ed0c6d648038e751d7338c9308",
+          "format": "jpeg",
+          "terms": "source-only",
+          "bilibili": {
+            "resource": "zipzippipe-lobehub-original",
+            "position": 1,
+            "url": "https://i0.hdslb.com/bfs/new_dyn/7d2ce06dfd9e963a4956ed679367e96c4168597.png",
+            "sha256": "2decd148d7db64957f6ace68bada0be346acf5430554ed43554e39c4c1a28352",
+            "observedAt": "2026-12-12T17:44:15.327Z",
+            "width": 1152,
+            "height": 2048
+          },
+          "characterId": "zipzippipe-lobehub",
+          "label": {
+            "zh": "LobeHub · 紫色长外套",
+            "en": "LobeHub · Long purple coat",
+            "ja": "LobeHub · 紫色のロングコート"
+          },
+          "comparison": "sameComposition"
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p14.jpg",
+          "position": 15,
+          "width": 1152,
+          "height": 2048,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:14:31.591Z",
+          "bytes": 1895892,
+          "sha256": "a9e920abad173f1a11e98dc0b4ea4c98c2e02493493971694ca18cc019a86cfb",
+          "format": "jpeg",
+          "terms": "source-only",
+          "bilibili": {
+            "resource": "zipzippipe-novelai-original",
+            "position": 1,
+            "url": "https://i0.hdslb.com/bfs/new_dyn/c05af80bf59d4dcd075be5fe9bf095f74168597.png",
+            "sha256": "dc6d6f0b4ec0061998cd804f6866322d164e2b744841115c36310f368ed0be6d",
+            "observedAt": "2026-12-12T17:44:20.497Z",
+            "width": 1152,
+            "height": 2048
+          },
+          "characterId": "zipzippipe-novelai",
+          "label": {
+            "zh": "NovelAI · 羽翼与卷轴",
+            "en": "NovelAI · Wings and scroll",
+            "ja": "NovelAI · 翼と巻物"
+          },
+          "comparison": "sameComposition"
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p15.jpg",
+          "position": 16,
+          "width": 1152,
+          "height": 2048,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:14:32.289Z",
+          "bytes": 1593074,
+          "sha256": "f0b044ab0c790b61539e648c9972b4e3a3176a33cd9ad457f7832a50ffe3d2bb",
+          "format": "jpeg",
+          "terms": "source-only",
+          "bilibili": {
+            "resource": "zipzippipe-zcode-original",
+            "position": 1,
+            "url": "https://i0.hdslb.com/bfs/new_dyn/67c7470246033263aa54d3ea640212e74168597.png",
+            "sha256": "405cd1a582834013d3657bd977733678e5b2a4803b5725354db4c9af56bc5550",
+            "observedAt": "2026-12-12T17:44:21.518Z",
+            "width": 1152,
+            "height": 2048
+          },
+          "characterId": "zipzippipe-zcode",
+          "label": {
+            "zh": "ZCode · 护目镜与蓝图",
+            "en": "ZCode · Goggles and blueprints",
+            "ja": "ZCode · ゴーグルと設計図"
+          },
+          "comparison": "sameComposition"
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p16.jpg",
+          "position": 17,
+          "width": 1152,
+          "height": 2048,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:14:32.518Z",
+          "bytes": 1256323,
+          "sha256": "4405575e9f1af70039dcfb23f9da80dfcf74e913b43f226d0fc4160f5a88811b",
+          "format": "jpeg",
+          "terms": "source-only",
+          "bilibili": {
+            "resource": "zipzippipe-ascend-original",
+            "position": 1,
+            "url": "https://i0.hdslb.com/bfs/new_dyn/99c25a09188e27100933426d22437ffd4168597.png",
+            "sha256": "86cdc01c94b33940112dfce3f6149875458ba1f0743f37ec4e3e9b431cb43196",
+            "observedAt": "2026-12-12T17:44:19.234Z",
+            "width": 1152,
+            "height": 2048
+          },
+          "characterId": "zipzippipe-ascend",
+          "label": {
+            "zh": "昇腾 · 红黑运动服",
+            "en": "Ascend · Red and black tracksuit",
+            "ja": "Ascend · 赤と黒のジャージ"
+          },
+          "comparison": "sameComposition"
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p17.jpg",
+          "position": 18,
+          "width": 1152,
+          "height": 2048,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:14:32.542Z",
+          "bytes": 1032349,
+          "sha256": "36b76299a0bd2104db1864c2444e9199a3bf4c9f84c7105bcce1f5abef9db305",
+          "format": "jpeg",
+          "terms": "source-only",
+          "label": {
+            "zh": "白裙与人偶关节",
+            "en": "White dress and doll joints",
+            "ja": "白いドレスと人形の関節"
+          },
+          "comparison": "unnamed"
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p18.jpg",
+          "position": 19,
+          "width": 1152,
+          "height": 2048,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:14:33.146Z",
+          "bytes": 1367710,
+          "sha256": "d56023c4dea62f5c23932ae98fb962280eb71d276b3da6f14f0172d200f9e4d0",
+          "format": "jpeg",
+          "terms": "source-only",
+          "bilibili": {
+            "resource": "zipzippipe-stepfun-original",
+            "position": 1,
+            "url": "https://i0.hdslb.com/bfs/new_dyn/c0922a3ee6a084bd9563e02a6fcac34b4168597.png",
+            "sha256": "0453c1fa600fc6e6b85a7cf4f1e77e5c22d958c233c4c98f9487d7ac6f7dd8c0",
+            "observedAt": "2026-12-12T17:44:13.154Z",
+            "width": 1152,
+            "height": 2048
+          },
+          "characterId": "zipzippipe-stepfun",
+          "label": {
+            "zh": "阶跃 · 蓝色舞裙",
+            "en": "StepFun · Blue dance dress",
+            "ja": "StepFun · 青いダンスドレス"
+          },
+          "comparison": "sameComposition"
+        },
+        {
+          "url": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p19.jpg",
+          "position": 20,
+          "width": 1152,
+          "height": 2048,
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T06:14:33.181Z",
+          "bytes": 732624,
+          "sha256": "5701d49ac2fe7665b0eb3729b25f77e7feba4b9f270ae7a20bea9cb8bba78687",
+          "format": "jpeg",
+          "terms": "source-only",
+          "label": {
+            "zh": "ElevenLabs · 黑羽耳机与书",
+            "en": "ElevenLabs · Feathered headphones and book",
+            "ja": "ElevenLabs · 黒い羽のヘッドホンと本"
+          },
+          "comparison": "group",
+          "bilibili": {
+            "resource": "zipzippipe-generative-ai-20k-original",
+            "position": 1,
+            "url": "https://i0.hdslb.com/bfs/new_dyn/eb31f931f79a757d590c66da8bcc63954168597.png",
+            "sha256": "f949969abd278a6b3d0f45e076420aae3b59febd56b70fc148a019871620ca66",
+            "observedAt": "2026-12-26T06:17:54.178Z",
+            "bytes": 2238485,
+            "memberFromLeft": 5,
+            "width": 1254,
+            "height": 1254
+          }
+        }
+      ]
+    }
+  ],
+  "comparison": "Compared same-size Bilibili originals against previously retained Pixiv JPEGs after verifying both SHA-256 values. Sharp decoded both as 8-bit sRGB without alpha. Metrics are absolute and root mean square differences over all RGB channels at original dimensions. Labels reflect a separate visual review. Similar designs, different poses and group comparisons do not establish a second copy or a separate permission."
+}

@@ -4,11 +4,19 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-26 · ZipZipPipe 图集逐图核验
+
+三组图集的 57 张 JPEG 均与留存的 SHA-256 吻合。《AI娘化》按作者顺序展示 15 个角色的 17 张完整预览，保留署名和非商用条件。仅第 1、2 张鲸鱼娘另有 CC BY-NC-SA 4.0 说明。与两篇 B 站原帖对照，9 张构图吻合，7 张可参考另版。
+
+20 张鲸鱼娘表情和《一些更新》20 张图只列出处。后者 11 张与单图构图吻合，4 张按合照推测，1 张有 ComfyUI 文字标识，第 1、6、8、18 张仍需作者标名。下一步先核对这些图的出处和逐件使用条件。本批未新增可展示家族。现有 61 个家族，33 个提供素材包，10 个展示带署名的头像局部，18 个待核。
+
+[逐图索引](https://selinlee.github.io/ai-moe-atlas/zh/creators/zipzippipe/gallery/) · [核验记录](../content/research/2026-12-26/zipzippipe-pixiv-index.json)
+
 ### 2026-12-26 · 三视图与原图授权核验
 
 10 个家族的 165 张原图已核对尺寸、SHA-256、发布者与授权依据。现行三视图 20 张，其他版本独立列出。角色页可逐张查看原件、标识位置和署名。第三方标识或转载条件仍待确认，全部保留发布者直链。
 
-[原图入口](https://selinlee.github.io/ai-moe-atlas/zh/models/?state=candidate&views=external) · [家族与逐图说明](BASELINES.zh.md#originals-20261226) · [逐图核验记录](../content/research/2026-12-26/creator-originals.json)
+[原图入口](https://selinlee.github.io/ai-moe-atlas/zh/models/?state=portrait) · [家族与逐图说明](BASELINES.zh.md#originals-20261226) · [逐图核验记录](../content/research/2026-12-26/creator-originals.json)
 
 ### 首页角色精选
 

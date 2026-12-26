@@ -4,11 +4,19 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### December 26, 2026 · ZipZipPipe gallery review
+
+All 57 JPEGs across three sets matched the archived SHA-256 digests. The AI Girls index shows 17 uncropped previews of 15 characters in publication order, with credit and noncommercial terms. Only the first two Whale Girl portraits also specify CC BY-NC-SA 4.0. Two Bilibili posts provide nine matching compositions and seven related versions.
+
+The 20 Whale Girl reactions and 20 portraits in Some updates are link-only. The latter has 11 matches with individual images, four tentative identifications from group portraits and one ComfyUI inscription. Pages 1, 6, 8 and 18 still need creator identification. The next review will prioritize these sources and individual permissions. The atlas displays 43 of 61 families, with 33 offering packs and 10 showing credited avatar excerpts. The other 18 await review.
+
+[Image index](https://selinlee.github.io/ai-moe-atlas/en/creators/zipzippipe/gallery/) · [Verification record](../content/research/2026-12-26/zipzippipe-pixiv-index.json)
+
 ### December 26, 2026 · Turnarounds and artwork permissions
 
 We verified dimensions, SHA-256, publisher and permission evidence for 165 originals in ten families. The 20 current turnarounds remain separate from other editions. Each file now links to its source, credit and review. Mark or republication permissions remain unconfirmed.
 
-[Originals](https://selinlee.github.io/ai-moe-atlas/en/models/?state=candidate&views=external) · [Family reviews](BASELINES.en.md#originals-20261226) · [File review records](../content/research/2026-12-26/creator-originals.json)
+[Originals](https://selinlee.github.io/ai-moe-atlas/en/models/?state=portrait) · [Family reviews](BASELINES.en.md#originals-20261226) · [File review records](../content/research/2026-12-26/creator-originals.json)
 
 ### Homepage character spotlight
 
