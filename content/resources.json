@@ -14470,9 +14470,9 @@
       "url": "https://github.com/TreapGoGo/deepseek-whale-girl/blob/1a47dcdbe33beb1da1b342024675cd1bc9620ed5/README.md",
       "publisher": "TreapGoGo",
       "summary": {
-        "zh": "社区项目发布的 Q 版参考三视图，固定版本文件为 1448 × 1086。另有图库逐图将该文件的出处标回 TreapGoGo。",
-        "en": "A community chibi turnaround. The pinned file measures 1448 × 1086. A separate gallery attributes the sheet to TreapGoGo in its artwork index.",
-        "ja": "コミュニティのちび版三面図。固定版ファイルは 1448 × 1086。別のギャラリーも画像別の出典に TreapGoGo を記載。"
+        "zh": "Q 版三视图为 1448 × 1086。GenderSwapAI 的下载文件与 TreapGoGo 固定版本的 PNG 逐字节一致，页面标注参考图来自 TreapGoGo。",
+        "en": "The chibi turnaround measures 1448 × 1086. GenderSwapAI credits TreapGoGo, and its download is byte-for-byte identical to the pinned TreapGoGo PNG.",
+        "ja": "ちび版の三面図は 1448 × 1086。GenderSwapAI は出典として TreapGoGo を記載し、同サイトの配布 PNG は TreapGoGo の固定版とバイト単位で一致。"
       },
       "addedAt": "2026-11-08",
       "publicationDate": null,
@@ -14504,6 +14504,16 @@
           "role": "gallery-attribution",
           "title": "Whale Girl Gallery · ATTRIBUTION",
           "url": "https://github.com/iphsiibl/deepseek-whale-girl-gallery/blob/e93bc6ec7c8c179437d6dc4d270604ac4149ced1/ATTRIBUTION.md"
+        },
+        {
+          "role": "gallery-attribution",
+          "title": "GenderSwapAI · TreapGoGo chibi sheet",
+          "url": "https://genderswapai.com/zh-CN/ai-gijinka/deepseek"
+        },
+        {
+          "role": "mirror-byte-match-evidence",
+          "title": "TreapGoGo ↔ GenderSwapAI · SHA-256",
+          "url": "https://github.com/SelinLee/ai-moe-atlas/blob/main/content/research/2026-12-26/treapgogo-chibi-sheet-mirror-match.json"
         }
       ],
       "verification": {
@@ -27352,12 +27362,12 @@
         "en": "AI Buddy · Eleven companion characters",
         "ja": "AI Buddy · 11人のキャラクターペット"
       },
-      "url": "https://github.com/lXiaoSel1/AI-Buddy/blob/20a7785c7ce85cb11ce96280a7cb8cbf63261f58/README.md",
+      "url": "https://github.com/lXiaoSel1/AI-Buddy/blob/3594c605c4c68fc880c24f5312a1ae281188cbbe/README.md",
       "publisher": "lXiaoSel1",
       "summary": {
-        "zh": "Windows 交互桌宠，作者发布 2.1.0 版演示并标注 11 套角色。固定版本与演示分别有入口。",
-        "en": "A Windows companion with eleven character themes documented by the developer’s v2.1.0 demo. Both the release and demo are linked.",
-        "ja": "Windows の対話型ペット。作者の v2.1.0 実演では11テーマを紹介。固定リリースと実演を掲載。"
+        "zh": "Windows 交互桌宠，固定的 v2.1.2 版文档列出 11 套角色主题。可查看作者发布页、DeepSeek 主题截图，以及原 v2.1.0 演示。",
+        "en": "The pinned v2.1.2 documentation lists eleven themes for this Windows companion. See the developer’s release, DeepSeek theme screenshot and earlier v2.1.0 demo.",
+        "ja": "Windows の対話型ペット。固定版 v2.1.2 の文書に11テーマを掲載。開発者のリリース、DeepSeek テーマの画面、旧 v2.1.0 の実演へ案内。"
       },
       "addedAt": "2026-11-18",
       "publicationDate": null,
@@ -27365,25 +27375,30 @@
       "usage": "source-only",
       "downloadable": false,
       "rights": {
-        "zh": "代码采用 Apache 2.0 加 Commons Clause。第三方声明区分 21 张上游 CC BY-NC-SA 图片、上游桌宠图集和新增生成派生素材。",
-        "en": "Code uses Apache 2.0 with Commons Clause. The notice distinguishes 21 upstream CC BY-NC-SA images, the upstream pet atlas and newly generated adaptations.",
-        "ja": "コードは Apache 2.0 と Commons Clause。上流の CC BY-NC-SA 画像21枚、上流ペット画像集、追加の生成派生素材を区別。"
+        "zh": "代码采用 Apache 2.0 加 Commons Clause。第三方声明分别列出 21 张上游 CC BY-NC-SA 4.0 图片、上游桌宠图集和生成派生素材。截图提供作者原件链接。",
+        "en": "Code uses Apache 2.0 with Commons Clause. The third-party notice lists 21 upstream CC BY-NC-SA 4.0 images, the upstream pet atlas and generated adaptations separately. The screenshot links to the developer’s file.",
+        "ja": "コードは Apache 2.0 と Commons Clause。第三者素材の告知では上流の CC BY-NC-SA 4.0 画像21枚、上流のペット素材集、生成による派生素材を区別。画面画像は開発者の原ファイルへ案内。"
       },
       "relations": [
         {
           "role": "software-license",
-          "title": "AI Buddy · license for v2.1.0",
-          "url": "https://github.com/lXiaoSel1/AI-Buddy/blob/20a7785c7ce85cb11ce96280a7cb8cbf63261f58/LICENSE.md"
+          "title": "AI Buddy · license for v2.1.2",
+          "url": "https://github.com/lXiaoSel1/AI-Buddy/blob/3594c605c4c68fc880c24f5312a1ae281188cbbe/LICENSE.md"
         },
         {
           "role": "asset-license",
-          "title": "AI Buddy · third-party and art notices",
-          "url": "https://github.com/lXiaoSel1/AI-Buddy/blob/20a7785c7ce85cb11ce96280a7cb8cbf63261f58/THIRD_PARTY_NOTICES.md"
+          "title": "AI Buddy · third-party and art notices for v2.1.2",
+          "url": "https://github.com/lXiaoSel1/AI-Buddy/blob/3594c605c4c68fc880c24f5312a1ae281188cbbe/THIRD_PARTY_NOTICES.md"
         },
         {
           "role": "creator-release",
-          "title": "AI Buddy · v2.1.0",
-          "url": "https://github.com/lXiaoSel1/AI-Buddy/releases/tag/v2.1.0"
+          "title": "AI Buddy · v2.1.2",
+          "url": "https://github.com/lXiaoSel1/AI-Buddy/releases/tag/v2.1.2"
+        },
+        {
+          "role": "creator-screenshot",
+          "title": "AI Buddy · DeepSeek theme screenshot (v1.9.2)",
+          "url": "https://github.com/lXiaoSel1/AI-Buddy/blob/3594c605c4c68fc880c24f5312a1ae281188cbbe/docs/screenshots/theme-deepseek.png"
         },
         {
           "role": "creator-demo",
@@ -27399,18 +27414,28 @@
           "role": "design-reference",
           "title": "AI Buddy · AI 拟人图库参考",
           "url": "https://genderswapai.com/zh-CN/ai-gijinka/gallery"
+        },
+        {
+          "role": "previous-release",
+          "title": "AI Buddy · v2.1.0",
+          "url": "https://github.com/lXiaoSel1/AI-Buddy/releases/tag/v2.1.0"
+        },
+        {
+          "role": "previous-reference",
+          "title": "AI Buddy · pinned v2.1.0 documentation",
+          "url": "https://github.com/lXiaoSel1/AI-Buddy/blob/20a7785c7ce85cb11ce96280a7cb8cbf63261f58/README.md"
         }
       ],
       "verification": {
         "result": "metadata-verified",
-        "method": "github-rest-tree-and-isolated-headless-google-chrome",
-        "attemptedAt": "2026-11-27T12:49:22.955Z",
+        "method": "github-rest-and-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:52:49.299Z",
         "httpStatus": 200,
-        "scope": "Matched the release tag v2.1.0 to a fixed Git commit, checked code and artwork notice files against their blob hashes, and matched the developer’s Bilibili release link."
+        "scope": "Resolved the annotated v2.1.2 tag to the documented commit and verified the README, separate notices, license and linked screenshot against the Git blob hashes. Checked the publisher’s official release page in headless Chrome."
       },
       "evidence": {
-        "path": "content/research/2026-11-27/ai-buddy-v210-release-tag-and-video.json",
-        "sha256": "82aae2c19f0c777bb483e2f202c006604182978ad0644d51fd35874726dab179",
+        "path": "content/research/2026-12-26/ai-buddy-v212-release-artwork-notices.json",
+        "sha256": "a63435cede83a8b25a843bc7e0c4ffa83600e609cb05d377f746da79c554dda1",
         "kind": "browser-metadata-extract"
       }
     },
@@ -258201,6 +258226,170 @@
           "sha256": "01afe1b6191eaab80c773d456a30e80b8de4dc9f6678e3c2a731297c5c9ff842",
           "kind": "browser-metadata-extract"
         }
+      }
+    },
+    {
+      "id": "zipzippipe-mid-autumn-submission",
+      "category": "sources",
+      "title": {
+        "zh": "国模过中秋",
+        "en": "Mid-Autumn for the Chinese AI girls",
+        "ja": "中国の AI 娘たちの中秋節"
+      },
+      "url": "https://github.com/lmy414/ai-girl-stickers/issues/113",
+      "publisher": "HarmlessFunny · ZipZipPipe",
+      "summary": {
+        "zh": "DeepSeek、GLM、Kimi 和千问围桌赏月吃月饼。社区投稿和归档均标注 ZipZipPipe 署名。",
+        "en": "DeepSeek, GLM, Kimi and Qwen gather for mooncakes. Both the submission and gallery record credit ZipZipPipe.",
+        "ja": "DeepSeek、GLM、Kimi、Qwen が月餅を囲んで月見。投稿とギャラリーの両方に ZipZipPipe のクレジットがあります。"
+      },
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-10-11",
+      "publicationDateBasis": "github-issue-created-at",
+      "usage": "source-only",
+      "downloadable": false,
+      "rights": {
+        "zh": "HarmlessFunny 提交，图片署名 ZipZipPipe。提交确认允许该图库收录，图件的作者直发出处和再分发范围待核。",
+        "en": "HarmlessFunny submitted the image with credit to ZipZipPipe. The submission permits inclusion in that gallery. The artist’s own publication and item-specific redistribution terms remain unverified.",
+        "ja": "HarmlessFunny が ZipZipPipe のクレジット付きで提出。投稿先ギャラリーへの掲載を認めています。作者本人の公開先と再配布条件は確認待ちです。"
+      },
+      "relations": [
+        {
+          "role": "community-publication",
+          "title": "蓝色大肥鱼 · 国模过中秋",
+          "url": "https://xn--pssy23gqgbz2d718b.com/works/deepseek202610110007.html"
+        },
+        {
+          "role": "submission-acceptance",
+          "title": "蓝色大肥鱼 · GitHub acceptance",
+          "url": "https://github.com/lmy414/ai-girl-stickers/issues/113#issuecomment-6116671011"
+        },
+        {
+          "role": "credited-artist",
+          "title": "ZipZipPipe · Bilibili",
+          "url": "https://space.bilibili.com/4168597"
+        }
+      ],
+      "sourceTitle": "国模过中秋",
+      "originalDatetime": "2026-10-11T10:22:47Z",
+      "verifiedAt": "2026-12-26",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "github-rest-and-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:56:21.983Z",
+        "httpStatus": 200,
+        "scope": "Matched the initial submission, named credit and the maintainer’s acceptance comment to the live community publication. The artwork is recorded as a source link."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-26/zipzippipe-mid-autumn-submission.json",
+        "sha256": "2241285063a5c86a9a75da2492b693ea95827b255caa87488c5459c0b05d2aa4",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "adui1hao-dragon-search-comic",
+      "category": "sources",
+      "title": {
+        "zh": "大肥龙的生活也并非一帆风顺",
+        "en": "Life Isn’t Always Smooth for the Big Fat Dragon",
+        "ja": "大きなドラゴンの暮らしも順風満帆とはいかない"
+      },
+      "url": "https://github.com/lmy414/ai-girl-stickers/issues/122",
+      "publisher": "A队1号是菜鸡 · Adui1hao",
+      "summary": {
+        "zh": "以 GPT 龙娘为主角的两格漫画。投稿人说明由本人用 ChatGPT 生成并上传。",
+        "en": "A two-panel comic starring the GPT dragon girl. The contributor says they generated it with ChatGPT and uploaded it themselves.",
+        "ja": "GPT の竜娘が登場する二コマ漫画。投稿者は ChatGPT で生成し、自分でアップロードしたと記載しています。"
+      },
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-10-14",
+      "publicationDateBasis": "github-issue-created-at",
+      "usage": "source-only",
+      "downloadable": false,
+      "rights": {
+        "zh": "投稿人声明衍生图采用 CC BY-NC，并允许投稿图库收录和下载。上游角色形象与被改编表情的逐件许可仍待核。",
+        "en": "The contributor states CC BY-NC for this derivative and permits the host gallery to include it and offer downloads. Item-specific permissions for the underlying character and meme remain unverified.",
+        "ja": "投稿者は派生画像の条件を CC BY-NC とし、投稿先での掲載とダウンロードを許可。元のキャラクターとミームの個別条件は確認待ちです。"
+      },
+      "relations": [
+        {
+          "role": "community-publication",
+          "title": "蓝色大肥鱼 · 大肥龙的生活也并非一帆风顺",
+          "url": "https://xn--pssy23gqgbz2d718b.com/works/gpt202610140002.html"
+        },
+        {
+          "role": "submission-acceptance",
+          "title": "蓝色大肥鱼 · GitHub acceptance",
+          "url": "https://github.com/lmy414/ai-girl-stickers/issues/122#issuecomment-6173244402"
+        }
+      ],
+      "sourceTitle": "大肥龙的生活也并非一帆风顺",
+      "originalDatetime": "2026-10-14T11:53:43Z",
+      "verifiedAt": "2026-12-26",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "github-rest-and-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:56:21.984Z",
+        "httpStatus": 200,
+        "scope": "Matched the initial submission, named credit and the maintainer’s acceptance comment to the live community publication. The artwork is recorded as a source link."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-26/adui1hao-dragon-search-comic.json",
+        "sha256": "ca23af95699ea22c2b1ddd83215ef244a2dc6d9ee58f7932b2d15708335c36b1",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "adui1hao-dragon-rice-meme",
+      "category": "sources",
+      "title": {
+        "zh": "你这贪财的白色大肥龙",
+        "en": "You Greedy White Dragon",
+        "ja": "この欲張りな白いドラゴンめ"
+      },
+      "url": "https://github.com/lmy414/ai-girl-stickers/issues/114",
+      "publisher": "A队1号是菜鸡 · Adui1hao",
+      "summary": {
+        "zh": "把鲸鱼娘米饭梗改写成 GPT 龙娘的聊天表情。投稿人说明由本人用 ChatGPT 合成。",
+        "en": "The whale girl’s rice-bowl meme recast with the GPT dragon girl. The contributor says they made the adaptation with ChatGPT.",
+        "ja": "クジラ娘のご飯ネタを GPT の竜娘に置き換えたリアクション画像。投稿者は ChatGPT で合成したと記載しています。"
+      },
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-10-12",
+      "publicationDateBasis": "github-issue-created-at",
+      "usage": "source-only",
+      "downloadable": false,
+      "rights": {
+        "zh": "投稿人声明衍生图采用 CC BY-NC。所引用的 GPT 形象和鲸鱼娘表情仍待逐件核对。",
+        "en": "The contributor states CC BY-NC for the derivative. Permissions for the referenced GPT character and whale girl meme remain unverified.",
+        "ja": "投稿者は派生画像の条件を CC BY-NC と記載。参照した GPT のキャラクターとクジラ娘ミームの個別条件は確認待ちです。"
+      },
+      "relations": [
+        {
+          "role": "community-publication",
+          "title": "蓝色大肥鱼 · 你这贪财的白色大肥龙",
+          "url": "https://xn--pssy23gqgbz2d718b.com/works/gpt202610120001.html"
+        },
+        {
+          "role": "submission-acceptance",
+          "title": "蓝色大肥鱼 · GitHub acceptance",
+          "url": "https://github.com/lmy414/ai-girl-stickers/issues/114#issuecomment-6122291858"
+        }
+      ],
+      "sourceTitle": "你这贪财的白色大肥龙",
+      "originalDatetime": "2026-10-12T03:39:47Z",
+      "verifiedAt": "2026-12-26",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "github-rest-and-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:56:21.985Z",
+        "httpStatus": 200,
+        "scope": "Matched the initial submission, named credit and the maintainer’s acceptance comment to the live community publication. The artwork is recorded as a source link."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-26/adui1hao-dragon-rice-meme.json",
+        "sha256": "8cc8ee5ab11d92233bc6850b721d64781e77cfd35cccf35ff255b86ef39475cf",
+        "kind": "browser-metadata-extract"
       }
     }
   ],
