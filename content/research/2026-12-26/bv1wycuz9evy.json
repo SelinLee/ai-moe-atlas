@@ -1,0 +1,69 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1wYCuz9EVY/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wYCuz9EVY",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T05:54:33.919Z",
+  "scope": "Official metadata, uploader description and the declared cover were checked in an isolated browser. No video or audio was retrieved. Cover observations do not establish authorship or reuse rights.",
+  "sourceSha256": "83f7f4ca96f8d44e52e405ee42b8796ac003512aaf8b514927906b1235825ba5",
+  "descriptionSha256": "9f940d2308da63e74248fd0d193521d7544b29d3b67c836e97c9e791694fc6f2",
+  "metadata": {
+    "bvid": "BV1wYCuz9EVY",
+    "title": "AI娘抓娃娃机-大肥鱼甩锅顶包【B站AI创造公开赛】",
+    "owner": {
+      "name": "土豆AX",
+      "mid": 510979050
+    },
+    "pubdate": 1796539951,
+    "duration": 66
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/ef6dbe92f2be15d0e4c5343ce919122ce7e9be08.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T05:54:34.887Z",
+    "width": 1200,
+    "height": 675,
+    "format": "jpeg",
+    "bytes": 186062,
+    "sha256": "842340e0b82f98279367d170f856b93baae54b71cb01a996cb6314c9e8a65e30"
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/zh-Hans/all?keyword=%E8%B5%9B%E5%8D%9AAI%E5%A8%98%E5%A4%A7%E5%86%92%E9%99%A9",
+    "query": "赛博AI娘大冒险",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T05:53:13.141Z",
+    "htmlSha256": "8ad11f9cf3ce6af5d1868aeb53de62c844c0a7922bcc3f67492e7274d4b27ca7"
+  },
+  "season": {
+    "bvid": "BV1wYCuz9EVY",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wYCuz9EVY",
+    "httpStatus": 200,
+    "code": 0,
+    "sourceSha256": "83f7f4ca96f8d44e52e405ee42b8796ac003512aaf8b514927906b1235825ba5",
+    "accessedAt": "2026-12-26T05:57:15.254Z",
+    "publisherId": 510979050,
+    "seasonId": 9753653,
+    "title": "toy",
+    "listedBvid": "BV1wYCuz9EVY"
+  },
+  "credits": {
+    "links": [
+      {
+        "role": "uploader-profile",
+        "title": "土豆AX",
+        "url": "https://space.bilibili.com/510979050"
+      },
+      {
+        "role": "uploader-linked-game",
+        "title": "土豆AX · AI娘抓娃娃机",
+        "url": "https://www.bilibili.com/toy/kJT7Qh2Bw5HpduBB/index.html"
+      },
+      {
+        "role": "creator-playlist",
+        "title": "土豆AX · toy",
+        "url": "https://space.bilibili.com/510979050/lists/9753653?type=season"
+      }
+    ]
+  }
+}

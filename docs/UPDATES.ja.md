@@ -546,6 +546,12 @@ Workfine の制作回顧、カワムラ と Ali の AI 4コマなど、作者の
 
 ### 🎬 アニメ・動画二次創作
 
+2026-12-26 · ランキングの Bilibili 作品2,988件で投稿者名からアカウントを開けるようになりました。投稿元は1,207アカウントです。動画10件と Tencent QQ のデスクトップペットはアカウント ID で投稿者を確認し、「这个刀子真甜」のデザインやモデルなどの参考元表記と区別しました。
+
+旧投稿11件の元カバーは引き続き未確認です。灯台の物語の第4話と「Glass and Slow」の初期投稿には、同じ投稿者による別バージョンのカバーと出典を明記しました。いいねは投稿ごとに集計し、楽曲ページでは初期版のカバーが未確認であることを表示しています。 [第4話の初回投稿](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1p1ygzkebt) · [Glass and Slow 初期版](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1tv1mzveuq) · [カバーとクレジットの確認](../content/research/2026-12-26/bilibili-alternate-cover-and-uploader-review.json)
+
+カバーと累計いいねを確認した二次創作動画16件を追加し、うち7件は投稿者のシリーズにもリンクしました。既存12件のいいね記録も更新しました。カバーは元ファイルへのリンクのみです。今回、代表画像を新たに掲載できたファミリーはありません。 [お嬢様と買い物](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1mzh26veyc) · [小満のブラインドボックス](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1nd1bzee6a) · [竜騎士](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1adswzfevq) · [いいね記録](../content/research/2026-12-26/bilibili-cumulative-likes-december-26-short-films-and-credits.json)
+
 12月26日に再確認の期日を迎えた134件を照合し、103件のBilibili公式累計いいね数を更新しました。31件は前回の確認値を保持し、今回の取得失敗を記録しました。ランキングは全2,972件です。[12月26日の確認記録](../content/research/2026-12-26/bilibili-cumulative-likes-december-26-due-catalog.json)
 
 12月25日に、冬の短編、連載、番外編13件を追加しました。各投稿のカバー、投稿者、公開日、公式の累計いいね数を確認しました。「お嬢様と青い大きな魚」には着想元の「举起小猫桑多涅」を掲載。過去の11件は再確認でも公開カバーを取得できませんでした。 [Lumo と大きな魚のクリスマス手描き動画](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1krucznefo) · [野生の大きな魚の観察記録](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1rouzzfexh) · [いいね数の記録](../content/research/2026-12-25/bilibili-cumulative-likes-december-25-holiday-and-series.json)

@@ -1,10 +1,21 @@
 import {readFile} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
 import {likesObservedDate} from '../../src/lib/animation-ranking.mjs';
-import {matchesBilibiliLikeSource} from './like-archive.mjs';
+import {bilibiliUploaderUrl, matchesBilibiliLikeSource} from './like-archive.mjs';
 const localized=x=>['zh','en','ja'].every(l=>typeof x?.[l]==='string'&&x[l].trim());
 const https=x=>{try{const u=new URL(x);return u.protocol==='https:'&&!u.username&&!u.password;}catch{return false;}};
 const sha256=b=>createHash('sha256').update(b).digest('hex');
+
+export function checkUploader(record, snapshot, observation) {
+  const owner = snapshot.metadata?.owner?.mid ?? snapshot.seasonEpisode?.publisherId;
+  const profile = bilibiliUploaderUrl(observation?.publisherId ?? owner);
+  if ((observation && (!bilibiliUploaderUrl(observation.publisherId) ||
+      (owner !== undefined && owner !== observation.publisherId))) ||
+      record.relations.some(link => link.role === 'uploader-profile' &&
+        link.url.replace(/\/$/, '') !== profile)) {
+    throw new Error('Bilibili uploader differs from retained publisher ID: ' + record.bvid);
+  }
+}
 
 export async function readEvidence(evidence,root){
   if(!/^content\/research\/\d{4}-\d{2}-\d{2}\/[a-z0-9]+(?:-[a-z0-9]+)*\.json$/.test(evidence?.path)||evidence.kind!=='browser-metadata-extract')throw new Error('Invalid resource evidence path');
@@ -178,6 +189,7 @@ export async function assertResources(registry,root){
     if(!['metadata-verified','index-verified','partial-response','blocked'].includes(v?.result)||!v.method?.includes('google-chrome')||!Number.isInteger(v.httpStatus)||!v.scope?.trim()||!Number.isFinite(Date.parse(v.attemptedAt)))throw new Error('Missing resource verification scope');
     if(['metadata-verified','index-verified'].includes(v.result)&&v.httpStatus!==200)throw new Error('Restricted source cannot claim verified metadata');
     const snapshot=await readEvidence(r.evidence,root);
+    if(r.bvid && !r.likes?.evidence)checkUploader(r,snapshot);
     if(r.category==='animation')checkAnimation(r,snapshot);
     if(r.category==='personas')await checkPersona(r,snapshot,root);
     else if(r.promptArchive)throw new Error('Only persona records may archive prompt text');
@@ -189,6 +201,7 @@ export async function assertResources(registry,root){
       const {count,observedAt,sourceUrl,evidence}=r.likes;
       const likeSnapshot=evidence?await readEvidence(evidence,root):snapshot;
       const observation=likeSnapshot.videos?.find(video=>video.bvid===r.bvid);
+      if(evidence)checkUploader(r,snapshot,observation);
       if(r.category!=='animation'||!Number.isSafeInteger(count)||count<0||
         !Number.isFinite(Date.parse(observedAt))||likeSnapshot.metric!=='total-likes'||
         observation?.likes!==count||observation.observedAt!==observedAt||

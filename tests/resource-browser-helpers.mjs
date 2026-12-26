@@ -40,6 +40,7 @@ export async function inspectCards(page) {
     const credit = card.querySelector('figcaption a');
     return {
       id: card.id, category: card.dataset.resourceCategory,
+      uploader: card.querySelector('[data-bilibili-uploader]')?.href,
       embed: Boolean(card.querySelector('video,iframe')),
       label: cover?.textContent, cover: cover?.href, source: source?.getAttribute('href'),
       sourceCount: card.querySelectorAll('.cover-source-link').length,

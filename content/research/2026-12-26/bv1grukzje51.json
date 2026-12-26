@@ -1,0 +1,64 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1GRUkzjE51/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1GRUkzjE51",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T05:54:47.586Z",
+  "scope": "Official metadata, uploader description and the declared cover were checked in an isolated browser. No video or audio was retrieved. Cover observations do not establish authorship or reuse rights.",
+  "sourceSha256": "800406b22fcb22e20d7a57612dce4c9e6ef48bd8c8a22342cbd15f6c7959f28d",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "metadata": {
+    "bvid": "BV1GRUkzjE51",
+    "title": "大肥鱼:先照顾自己小小的胃～",
+    "owner": {
+      "name": "爱苦笋的除小夕",
+      "mid": 10876482
+    },
+    "pubdate": 1797932788,
+    "duration": 10
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/0e5d0b02602461647dc4ea8733c048e8bbb3c0ff.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T05:54:48.464Z",
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "bytes": 254683,
+    "sha256": "60cfe547253ae25a30bf0ed0cd7708ee322072f1ec0fa970e4ecef4c5e485ef5"
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/zh-Hans/all?keyword=%E7%8C%AB%E7%8C%AB%E5%92%8C%E5%A4%A7%E8%82%A5%E9%B1%BC%E7%9A%84%E6%97%A5%E5%B8%B8",
+    "query": "猫猫和大肥鱼的日常",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T05:53:20.730Z",
+    "htmlSha256": "101254b8718f080d2668b25b2cbe2a5de95df4da74ba49353ee81351f519fae3"
+  },
+  "season": {
+    "bvid": "BV1GRUkzjE51",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1GRUkzjE51",
+    "httpStatus": 200,
+    "code": 0,
+    "sourceSha256": "a9eaee4e4aec3b8392f5b0e5886e44f10680474397ed6c8cdb4217ac56a52301",
+    "accessedAt": "2026-12-26T05:57:17.765Z",
+    "publisherId": 10876482,
+    "seasonId": 9383448,
+    "title": "鲸鱼娘能吃又能唱",
+    "listedBvid": "BV1GRUkzjE51"
+  },
+  "credits": {
+    "links": [
+      {
+        "role": "uploader-profile",
+        "title": "爱苦笋的除小夕",
+        "url": "https://space.bilibili.com/10876482"
+      },
+      {
+        "role": "creator-playlist",
+        "title": "爱苦笋的除小夕 · 鲸鱼娘能吃又能唱",
+        "url": "https://space.bilibili.com/10876482/lists/9383448?type=season"
+      }
+    ]
+  }
+}

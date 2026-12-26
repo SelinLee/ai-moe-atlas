@@ -1,0 +1,47 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1PrkCzpEW2/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1PrkCzpEW2",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T05:54:37.012Z",
+  "scope": "Official metadata, uploader description and the declared cover were checked in an isolated browser. No video or audio was retrieved. Cover observations do not establish authorship or reuse rights.",
+  "sourceSha256": "88882026109bc9eb36a288f0750fb176ec9d3af9056a451fb65d62e6023221a7",
+  "descriptionSha256": "ded7b603fc372038555adc3b0a33514440344722f98741ce8de0402bd6713642",
+  "metadata": {
+    "bvid": "BV1PrkCzpEW2",
+    "title": "【AI动画】8个AI娘×8只袜子｜18秒卡点合集",
+    "owner": {
+      "name": "勿久坐",
+      "mid": 3546904916920754
+    },
+    "pubdate": 1796298439,
+    "duration": 19
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/8b710746726cf072e75714865edc86591c82cf2c.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T05:54:37.536Z",
+    "width": 1080,
+    "height": 607,
+    "format": "jpeg",
+    "bytes": 82271,
+    "sha256": "c6bc60157fcd765834c058e8fd722bdd454e4073abc27277d1c45c9004bf18de"
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/zh-Hans/all?keyword=%E8%B5%9B%E5%8D%9AAI%E5%A8%98%E5%A4%A7%E5%86%92%E9%99%A9",
+    "query": "赛博AI娘大冒险",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T05:53:13.141Z",
+    "htmlSha256": "8ad11f9cf3ce6af5d1868aeb53de62c844c0a7922bcc3f67492e7274d4b27ca7"
+  },
+  "credits": {
+    "links": [
+      {
+        "role": "uploader-profile",
+        "title": "勿久坐",
+        "url": "https://space.bilibili.com/3546904916920754"
+      }
+    ]
+  }
+}

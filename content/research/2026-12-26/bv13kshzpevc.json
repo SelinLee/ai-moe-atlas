@@ -1,0 +1,48 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV13KSHzpEVC/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV13KSHzpEVC",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T05:54:38.422Z",
+  "scope": "Official metadata, uploader description and the declared cover were checked in an isolated browser. No video or audio was retrieved. Cover observations do not establish authorship or reuse rights.",
+  "sourceSha256": "6d7e78e10ced98b15b41bf2e1678746d03ea4e37db82f95262d965902ec6231b",
+  "descriptionSha256": "90bd62872dace714c7bd7b1fe82959880e1f9e128f312855f7208e791f7e1c83",
+  "metadata": {
+    "bvid": "BV13KSHzpEVC",
+    "title": "GPT也想和你一起过圣诞 / 彩铅风可爱小龙娘",
+    "owner": {
+      "name": "喵喵点点_",
+      "mid": 141484084
+    },
+    "pubdate": 1798066800,
+    "duration": 21
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/671fbfef66ca36062506c4189e2a4236b0515ca1.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T05:54:38.727Z",
+    "width": 1080,
+    "height": 607,
+    "format": "jpeg",
+    "bytes": 193336,
+    "sha256": "430c65d5ecca0478a5443e0e3befd35e906f48cba12118fab9894f2960b9133e"
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/zh-Hans/all?keyword=%E8%B5%9B%E5%8D%9AAI%E5%A8%98%E5%A4%A7%E5%86%92%E9%99%A9",
+    "query": "赛博AI娘大冒险",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T05:53:13.141Z",
+    "htmlSha256": "8ad11f9cf3ce6af5d1868aeb53de62c844c0a7922bcc3f67492e7274d4b27ca7"
+  },
+  "credits": {
+    "music": "偷偷心动 · 薄荷汽水版（YuE2）",
+    "links": [
+      {
+        "role": "uploader-profile",
+        "title": "喵喵点点_",
+        "url": "https://space.bilibili.com/141484084"
+      }
+    ]
+  }
+}

@@ -25,6 +25,10 @@ const hasOnly = (value, fields) => value && typeof value === 'object' && !Array.
   && Object.keys(value).every(key => fields.includes(key));
 const hasScalarValues = value => Object.values(value).every(item => item === null || ['string','number'].includes(typeof item));
 
+export function bilibiliUploaderUrl(mid) {
+  return Number.isSafeInteger(mid) && mid > 0 ? `https://space.bilibili.com/${mid}` : undefined;
+}
+
 export function matchesBilibiliLikeSource(snapshot, row) {
   if (!row || !bvidPattern.test(row.bvid) || row.httpStatus !== 200 || row.code !== 0 ||
     !likeFields.has(snapshot.source) || snapshot.field !== likeFields.get(snapshot.source)) return false;
@@ -106,6 +110,7 @@ export async function readLikeArchive(root) {
       return {
         date, name: filename.slice(0, -5), path, route: `evidence/likes/${date}/${filename}`,
         bytes, sha256: createHash('sha256').update(bytes).digest('hex'),
+        uploaderUrls: new Map(snapshot.videos.map(row => [row.bvid, bilibiliUploaderUrl(row.publisherId)])),
         capturedAt: snapshot.capturedAt, scope: snapshot.scope, source: snapshot.source, videoCount: snapshot.videos.length,
         pendingCount: snapshot.pendingCandidates?.length ?? 0, refreshFailures: snapshot.refreshFailures ?? [],
       };

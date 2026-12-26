@@ -4,12 +4,39 @@ import {readFile} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
 import {spawnSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
-import {assertResources,assertResourceCollections,readPendingAnimationCandidates} from '../scripts/lib/resources.mjs';
+import {assertResources,assertResourceCollections,checkUploader,readPendingAnimationCandidates} from '../scripts/lib/resources.mjs';
 import {beijingTime,byCumulativeLikes,byPublicationTime} from '../src/lib/animation-ranking.mjs';
 import {rankSongsByLikes} from '../src/lib/song-ranking.mjs';
 import {matchesBilibiliLikeSource,readLikeArchive} from '../scripts/lib/like-archive.mjs';
 const root=new URL('../',import.meta.url);
 const registry=JSON.parse(await readFile(new URL('content/resources.json',root),'utf8'));
+test('uploader links follow the platform account, even when a designer has a separate profile',()=>{
+  const record={bvid:'BV17rxT6UEpH',relations:[
+    {role:'uploader-profile',url:'https://space.bilibili.com/396691357/'},
+    {role:'character-reference',url:'https://space.bilibili.com/23315338'},
+  ]};
+  const proof={metadata:{owner:{mid:396691357}}};
+  assert.doesNotThrow(()=>checkUploader(record,proof,{publisherId:396691357}));
+  assert.throws(()=>checkUploader(record,proof,{publisherId:23315338}),/publisher ID/);
+  assert.throws(()=>checkUploader(record,proof,{publisherId:0}),/publisher ID/);
+  const incorrect=structuredClone(record);
+  incorrect.relations[1].role='uploader-profile';
+  assert.throws(()=>checkUploader(incorrect,proof),/publisher ID/);
+});
+test('an alternate cover keeps the original upload pending and both observations separate',async()=>{
+  const evidence=JSON.parse(await readFile(new URL('content/upload-cover-links.json',root),'utf8'));
+  const records=new Map(registry.records.map(r=>[r.url,r]));
+  const alternates=evidence.linkedSourcePreviews.filter(row=>row.relationRole==='verified-creator-publication');
+  for(const link of alternates){
+    const original=records.get(link.publication),later=records.get(link.referencedPublication);
+    assert.ok(evidence.pending.some(row=>row.bvid===original.bvid));
+    assert.ok(!evidence.covers.some(row=>row.bvid===original.bvid));
+    assert.ok(evidence.covers.some(row=>row.bvid===later.bvid));
+    assert.notEqual(original.likes.sourceUrl,later.likes.sourceUrl);
+    assert.equal(original.publisher,later.publisher);
+    assert.ok(original.publicationDate<=later.publicationDate);
+  }
+});
 test('serial upload order preserves explicit episode numbers and split postings independently',()=>{
   const records=['a','b','c','d'].map(id=>({id,category:'sources',verification:{result:'metadata-verified'},relations:[]}));
   const collections={stickers:[],rigs:[],comics:[{id:'a',series:'Series',episode:38},{id:'b',series:'Series',sequence:39,episode:39},{id:'c',series:'Series',sequence:40,episode:39},{id:'d',series:'Series',sequence:41}]};

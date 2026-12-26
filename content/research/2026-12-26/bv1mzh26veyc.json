@@ -1,0 +1,47 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1mZH26vEYC/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1mZH26vEYC",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T05:54:45.989Z",
+  "scope": "Official metadata, uploader description and the declared cover were checked in an isolated browser. No video or audio was retrieved. Cover observations do not establish authorship or reuse rights.",
+  "sourceSha256": "37236d4222e9cf6325d502aa9191af12ac72540e2e52b4352bf3068599820249",
+  "descriptionSha256": "906555fdbe3d7cae564f997b5da47dd626d52870c56baf5a144c6ccbd61d5f74",
+  "metadata": {
+    "bvid": "BV1mZH26vEYC",
+    "title": "大肥鱼陪大小姐逛街",
+    "owner": {
+      "name": "Seon塞翁",
+      "mid": 3649492
+    },
+    "pubdate": 1791394135,
+    "duration": 20
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/bfcc7fca99e2d475bed8e0b05eca67cfa40326c8.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T05:54:46.280Z",
+    "width": 1280,
+    "height": 720,
+    "format": "jpeg",
+    "bytes": 97424,
+    "sha256": "54d392a09eda7c14c39ba20c45433f3b47f8fc6f1fd0b0066072d74f52a9983d"
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/zh-Hans/all?keyword=%E7%8C%AB%E7%8C%AB%E5%92%8C%E5%A4%A7%E8%82%A5%E9%B1%BC%E7%9A%84%E6%97%A5%E5%B8%B8",
+    "query": "猫猫和大肥鱼的日常",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T05:53:20.730Z",
+    "htmlSha256": "101254b8718f080d2668b25b2cbe2a5de95df4da74ba49353ee81351f519fae3"
+  },
+  "credits": {
+    "links": [
+      {
+        "role": "uploader-profile",
+        "title": "Seon塞翁",
+        "url": "https://space.bilibili.com/3649492"
+      }
+    ]
+  }
+}

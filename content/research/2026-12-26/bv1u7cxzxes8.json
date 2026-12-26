@@ -1,0 +1,64 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1U7CXzXEs8/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1U7CXzXEs8",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T05:54:39.997Z",
+  "scope": "Official metadata, uploader description and the declared cover were checked in an isolated browser. No video or audio was retrieved. Cover observations do not establish authorship or reuse rights.",
+  "sourceSha256": "886edd05a7a950d484712273fa68e983da468016bbb318596f40c30b480bced1",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "metadata": {
+    "bvid": "BV1U7CXzXEs8",
+    "title": "大肥鱼网上冲浪",
+    "owner": {
+      "name": "PCKCOOL",
+      "mid": 3546694243322287
+    },
+    "pubdate": 1797235869,
+    "duration": 116
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/46ee441e2bb40fc03e974b59fb6c1c0c9c95a7de.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T05:54:40.483Z",
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "bytes": 343067,
+    "sha256": "a744a4ccbdbd0e4f7cc0c2bbbd2348c021f0e1e98959be8e576e945cace2a4b0"
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/zh-Hans/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%AE%88%E7%81%AF%E5%A1%94",
+    "query": "大肥鱼 守灯塔",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T05:53:16.792Z",
+    "htmlSha256": "1c5aebf199b429f03c594ccc3ed6b1ed8a484a95a9f2ab4ea6942612f598adad"
+  },
+  "season": {
+    "bvid": "BV1U7CXzXEs8",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1U7CXzXEs8",
+    "httpStatus": 200,
+    "code": 0,
+    "sourceSha256": "de993d75257fd81f091b0c7beb285f604568e2acda426d070998786b854f1bbb",
+    "accessedAt": "2026-12-26T05:57:15.734Z",
+    "publisherId": 3546694243322287,
+    "seasonId": 8977075,
+    "title": "抽象",
+    "listedBvid": "BV1U7CXzXEs8"
+  },
+  "credits": {
+    "links": [
+      {
+        "role": "uploader-profile",
+        "title": "PCKCOOL",
+        "url": "https://space.bilibili.com/3546694243322287"
+      },
+      {
+        "role": "creator-playlist",
+        "title": "PCKCOOL · 抽象",
+        "url": "https://space.bilibili.com/3546694243322287/lists/8977075?type=season"
+      }
+    ]
+  }
+}

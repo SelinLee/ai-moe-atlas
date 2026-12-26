@@ -1,0 +1,47 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV15pUDz3EXR/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV15pUDz3EXR",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T05:54:52.530Z",
+  "scope": "Official metadata, uploader description and the declared cover were checked in an isolated browser. No video or audio was retrieved. Cover observations do not establish authorship or reuse rights.",
+  "sourceSha256": "ab8157ce86a108108a5e0ee920c7dcfae2b59e2c89c9be318c4adefd3023c2a5",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "metadata": {
+    "bvid": "BV15pUDz3EXR",
+    "title": "乘风破浪的大肥鱼",
+    "owner": {
+      "name": "basket15",
+      "mid": 50445343
+    },
+    "pubdate": 1798021959,
+    "duration": 26
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/4e66fe4f211991d0d6d21132f3bb0d6ec0160c98.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T05:54:53.255Z",
+    "width": 1077,
+    "height": 608,
+    "format": "jpeg",
+    "bytes": 479310,
+    "sha256": "d0bf4947f8d88f09471d930c2d377fd203512544164f7392059e688f0bd8558d"
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/zh-Hans/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E8%B7%A8%E5%B9%B4",
+    "query": "大肥鱼 跨年",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T05:53:41.414Z",
+    "htmlSha256": "83d26d92b96b110870f79d4b0447feeb51a710ad8d1098d042af8821c8d26bd6"
+  },
+  "credits": {
+    "links": [
+      {
+        "role": "uploader-profile",
+        "title": "basket15",
+        "url": "https://space.bilibili.com/50445343"
+      }
+    ]
+  }
+}

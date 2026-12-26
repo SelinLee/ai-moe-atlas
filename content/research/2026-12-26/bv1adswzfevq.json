@@ -1,0 +1,64 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1aDSWzFEvQ/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1aDSWzFEvQ",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T05:54:51.040Z",
+  "scope": "Official metadata, uploader description and the declared cover were checked in an isolated browser. No video or audio was retrieved. Cover observations do not establish authorship or reuse rights.",
+  "sourceSha256": "77f2b1e53bb2fcaaa7ee53e49580743ecb5fa798917e97fa05df941f3a6f04fa",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "metadata": {
+    "bvid": "BV1aDSWzFEvQ",
+    "title": "当Claude来到华夏 第18集  龙骑士大肥鱼！真“龙”娘！",
+    "owner": {
+      "name": "小小鱼不肥z",
+      "mid": 3546579612993966
+    },
+    "pubdate": 1798092938,
+    "duration": 134
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/e90e5b93b08608c30f8b30e7e6d085640b4e291b.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T05:54:51.631Z",
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "bytes": 232389,
+    "sha256": "74bf85a87d0c8a89509409e4204fde472767f15138148a28414eb8a1b791fa0f"
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/zh-Hans/all?keyword=AI%E5%A8%98%20%E8%B7%91%E6%AD%A5%20%E5%A4%A7%E8%82%A5%E9%B1%BC",
+    "query": "AI娘 跑步 大肥鱼",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T05:53:24.423Z",
+    "htmlSha256": "48fa8ef1641d6d1715908ff2b7ed55706919e3042ea4c192af0088868595c3cd"
+  },
+  "season": {
+    "bvid": "BV1aDSWzFEvQ",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1aDSWzFEvQ",
+    "httpStatus": 200,
+    "code": 0,
+    "sourceSha256": "2e161bb294a83f3076567e24f4fa8aac3c67db6ffc89d78df622367767bb3e4c",
+    "accessedAt": "2026-12-26T05:57:18.224Z",
+    "publisherId": 3546579612993966,
+    "seasonId": 9720921,
+    "title": "当Claude来到华夏",
+    "listedBvid": "BV1aDSWzFEvQ"
+  },
+  "credits": {
+    "links": [
+      {
+        "role": "uploader-profile",
+        "title": "小小鱼不肥z",
+        "url": "https://space.bilibili.com/3546579612993966"
+      },
+      {
+        "role": "creator-playlist",
+        "title": "小小鱼不肥z · 当Claude来到华夏",
+        "url": "https://space.bilibili.com/3546579612993966/lists/9720921?type=season"
+      }
+    ]
+  }
+}

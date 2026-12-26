@@ -32,7 +32,11 @@ const currentSnapshot=JSON.parse(await readFile(registry.pendingAnimationEvidenc
 const animationCount=registry.records.filter(r=>r.category==='animation').length;
 const ranked=registry.records.filter(r=>r.likes).sort((a,b)=>
   b.likes.count-a.likes.count||b.publicationDate.localeCompare(a.publicationDate)||a.id.localeCompare(b.id));
-const failureHistory=(await readLikeArchive(new URL('../',import.meta.url)))
+const likeArchives=await readLikeArchive(new URL('../',import.meta.url));
+const uploaderIds=new Map(likeArchives.map(archive=>[archive.path,new Map(
+  JSON.parse(archive.bytes).videos.map(video=>[video.bvid,video.publisherId])
+)]));
+const failureHistory=likeArchives
   .flatMap(archive=>archive.refreshFailures.map(failure=>({...failure,route:archive.route,archivedAt:archive.capturedAt})))
   .sort((a,b)=>Date.parse(a.observedAt)-Date.parse(b.observedAt)||
     Date.parse(a.archivedAt)-Date.parse(b.archivedAt)||b.route.localeCompare(a.route));
@@ -269,7 +273,9 @@ try{
    links.map(link=>[link.closest('article').id,link.previousElementSibling.dataset.songVersion,link.href]));
   const expectedVersionCovers = rankedSongs.flatMap(({song}) => song.versions.flatMap(version => {
    const record = registry.records.find(record=>record.id===version.id);
-   const cover = uploadCoverTargets.get(record.url);
+   const alternate = uploadEvidence.linkedSourcePreviews.some(link =>
+     link.publication===record.url && link.relationRole==='verified-creator-publication');
+   const cover = !alternate && uploadCoverTargets.get(record.url);
    return cover && record.url !== song.original.url ? [[song.id,version.id,cover]] : [];
   }));
   assert.deepEqual(songVersionCovers,expectedVersionCovers);
@@ -346,6 +352,12 @@ try{
   const directory = await (await page.request.get(`${origin}/${lang}/collection/index.json`)).json();
   await page.locator('#resource-reset').click();
   const details = await inspectCards(page);
+  for(const record of ranked){
+    const mid=uploaderIds.get(record.likes.evidence.path).get(record.bvid);
+    assert.ok(Number.isSafeInteger(mid) && mid>0);
+    assert.equal(details.get(record.id).uploader, 'https://space.bilibili.com/'+mid,record.id);
+  }
+  assert.equal([...details.values()].filter(card=>card.uploader).length, ranked.length);
   assert.deepEqual([...details.keys()].sort(),[...registry.records,...remainingLeads].map(r=>r.id).sort());
   assert.equal([...details.values()].filter(card=>card.failure).length,unresolvedFailures.length);
   for(const failure of unresolvedFailures){
@@ -442,7 +454,9 @@ try{
   for(const link of uploadEvidence.linkedSourcePreviews){
     const registered=registeredSourceCovers.get(link.referencedPublication);
     const card=details.get(registry.records.find(record=>record.url===link.publication).id);
-    const label={zh:'出处预览',en:'Source preview',ja:'出典のプレビュー'}[lang];
+    const label=link.relationRole==='verified-creator-publication'
+      ? {zh:'同一投稿人的另一版封面',en:'Cover from the same uploader’s other version',ja:'同じ投稿者による別バージョンのカバー'}[lang]
+      : {zh:'出处预览',en:'Source preview',ja:'出典のプレビュー'}[lang];
     const source=registered.sourceUrl??link.referencedPublication;
     const href=registered.linkUrl??registered.imageUrl;
     assert.equal(card.label,label+' ↗');

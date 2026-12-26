@@ -25,8 +25,12 @@ const linkedSourcePreviews = evidence.linkedSourcePreviews.flatMap(link => {
   if (!cover) return [];
   const sourceUrl = ('sourceUrl' in cover && cover.sourceUrl) || cover.publication;
   const linkUrl = ('linkUrl' in cover && cover.linkUrl) || cover.imageUrl;
-  return [{ publication: link.publication, linkUrl, sourceUrl }];
+  return [{ publication: link.publication, linkUrl, sourceUrl, role: link.relationRole }];
 });
+
+// A later upload can illustrate a directory entry without filling the earlier upload's own cover slot.
+export const alternateUploadPreviews = new Set(linkedSourcePreviews
+  .filter(cover => cover.role === 'verified-creator-publication').map(cover => cover.publication));
 
 export const uploadCoverByPublication = new Map(
   [...evidence.covers, ...evidence.bilibiliFirstFrames, ...evidence.bilibiliPostImages, ...evidence.githubIssueImages, ...evidence.hatenaPostImages, ...evidence.noteCovers, ...evidence.githubCovers, ...evidence.projectExternalPreviews, ...evidence.steamCovers, ...evidence.youtubeCovers, ...evidence.appleMusicCovers, ...evidence.niconicoCovers, ...evidence.musicPageCovers, ...evidence.characterCovers, ...linkedSourcePreviews]
@@ -92,7 +96,7 @@ const characterCoverLabels = {
 
 type CoverLabel = (typeof projectPreviewLabels)[keyof typeof projectPreviewLabels] |
   (typeof characterCoverLabels)[keyof typeof characterCoverLabels] |
-  'videoFirstFrame' | 'postAttachment' | 'releaseCover' | 'projectIcon' | 'characterSheet' | 'sourceArtwork' | 'linkedSourcePreview';
+  'videoFirstFrame' | 'postAttachment' | 'releaseCover' | 'projectIcon' | 'characterSheet' | 'sourceArtwork' | 'linkedSourcePreview' | 'alternateUploadCover';
 
 const coverLabels = new Map<string, CoverLabel>([
   ...[...evidence.bilibiliPostImages, ...evidence.githubIssueImages, ...evidence.hatenaPostImages].map(cover => [cover.publication, 'postAttachment'] as const),
@@ -111,7 +115,8 @@ const coverLabels = new Map<string, CoverLabel>([
   ...[...evidence.appleMusicCovers, ...evidence.musicPageCovers.filter(cover => cover.coverKind === 'release')]
     .map(cover => [cover.publication, 'releaseCover'] as const),
   ...evidence.bilibiliFirstFrames.map(frame => [frame.publication, 'videoFirstFrame'] as const),
-  ...linkedSourcePreviews.map(cover => [cover.publication, 'linkedSourcePreview'] as const),
+  ...linkedSourcePreviews.map(cover => [cover.publication,
+    alternateUploadPreviews.has(cover.publication) ? 'alternateUploadCover' : 'linkedSourcePreview'] as const),
 ]);
 
 export function uploadCoverLabelFor(publication: string, lang: Locale) {

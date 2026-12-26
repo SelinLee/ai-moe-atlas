@@ -1,0 +1,47 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1Y6UmzcEcL/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Y6UmzcEcL",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T05:54:35.777Z",
+  "scope": "Official metadata, uploader description and the declared cover were checked in an isolated browser. No video or audio was retrieved. Cover observations do not establish authorship or reuse rights.",
+  "sourceSha256": "84b22acb94b8baef8fae5b950118a3df21df7800ef401a7b3de8262e08b6e2a1",
+  "descriptionSha256": "915c938f0344f37d923cd5d67713a48c79e95c7c7bfc196fda1be9c6916e26aa",
+  "metadata": {
+    "bvid": "BV1Y6UmzcEcL",
+    "title": "「沙盒」GPT白龙娘逃逸物语",
+    "owner": {
+      "name": "迪奥波萝",
+      "mid": 8746110
+    },
+    "pubdate": 1797986484,
+    "duration": 312
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/849146532086eb6f13b0107eb489cf3947acadbc.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T05:54:36.075Z",
+    "width": 1440,
+    "height": 810,
+    "format": "jpeg",
+    "bytes": 141333,
+    "sha256": "7c3bc6eb65cef3cc73ace29efbc09667586a905153ebc2767479b6e500c66f6e"
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/zh-Hans/all?keyword=%E8%B5%9B%E5%8D%9AAI%E5%A8%98%E5%A4%A7%E5%86%92%E9%99%A9",
+    "query": "赛博AI娘大冒险",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T05:53:13.141Z",
+    "htmlSha256": "8ad11f9cf3ce6af5d1868aeb53de62c844c0a7922bcc3f67492e7274d4b27ca7"
+  },
+  "credits": {
+    "links": [
+      {
+        "role": "uploader-profile",
+        "title": "迪奥波萝",
+        "url": "https://space.bilibili.com/8746110"
+      }
+    ]
+  }
+}

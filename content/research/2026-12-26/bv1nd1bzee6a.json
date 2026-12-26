@@ -1,0 +1,64 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1Nd1BzEE6a/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Nd1BzEE6a",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T05:54:43.165Z",
+  "scope": "Official metadata, uploader description and the declared cover were checked in an isolated browser. No video or audio was retrieved. Cover observations do not establish authorship or reuse rights.",
+  "sourceSha256": "ec7f49f92a2f174fed2f480a3c7eba0fb5727fc1111e562ebea109620ce75208",
+  "descriptionSha256": "1928e3d649b87729a5d9c1212af5eaad09fe02f24cf6c9509aefe01a7f08e6bb",
+  "metadata": {
+    "bvid": "BV1Nd1BzEE6a",
+    "title": "大肥鱼收到了娃娃盲盒，爱不释手的却另有其物！？",
+    "owner": {
+      "name": "鱼女仆小满",
+      "mid": 3747574481685179
+    },
+    "pubdate": 1796175152,
+    "duration": 90
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/3165c7edae50b6781b161e3f87740c6e6ebdc958.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T05:54:43.750Z",
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "bytes": 282346,
+    "sha256": "24c01b60c43b44741d0c86885f8ef29d01b63088d106475ec1d944e06304fba8"
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/zh-Hans/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%AE%88%E7%81%AF%E5%A1%94",
+    "query": "大肥鱼 守灯塔",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T05:53:16.792Z",
+    "htmlSha256": "1c5aebf199b429f03c594ccc3ed6b1ed8a484a95a9f2ab4ea6942612f598adad"
+  },
+  "season": {
+    "bvid": "BV1Nd1BzEE6a",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Nd1BzEE6a",
+    "httpStatus": 200,
+    "code": 0,
+    "sourceSha256": "be1fda9c3a76b36cb9d5d68ff1ab581cde51b189181e9d6d3e1f213d16317c23",
+    "accessedAt": "2026-12-26T05:57:16.736Z",
+    "publisherId": 3747574481685179,
+    "seasonId": 9656259,
+    "title": "家有苍满",
+    "listedBvid": "BV1Nd1BzEE6a"
+  },
+  "credits": {
+    "links": [
+      {
+        "role": "uploader-profile",
+        "title": "鱼女仆小满",
+        "url": "https://space.bilibili.com/3747574481685179"
+      },
+      {
+        "role": "creator-playlist",
+        "title": "鱼女仆小满 · 家有苍满",
+        "url": "https://space.bilibili.com/3747574481685179/lists/9656259?type=season"
+      }
+    ]
+  }
+}

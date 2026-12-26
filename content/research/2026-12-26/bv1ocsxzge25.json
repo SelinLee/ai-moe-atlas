@@ -1,0 +1,64 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1ocSxzGE25/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ocSxzGE25",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T05:54:44.663Z",
+  "scope": "Official metadata, uploader description and the declared cover were checked in an isolated browser. No video or audio was retrieved. Cover observations do not establish authorship or reuse rights.",
+  "sourceSha256": "a260fb504a05f68bdd1ede1f4c8372f1b975aa3d1a0e274da7ed42890f878f5c",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "metadata": {
+    "bvid": "BV1ocSxzGE25",
+    "title": "大肥鱼淘来的正宗圣诞礼物，买些吧",
+    "owner": {
+      "name": "北京圆脸",
+      "mid": 3546584220437108
+    },
+    "pubdate": 1798082186,
+    "duration": 34
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/fb4cc9e4609cd49217ff56943509255edd0eeb97.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T05:54:45.081Z",
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "bytes": 366643,
+    "sha256": "9823976755073131c7b44cf13a4076f51dd772001d358ed556d8d089449002c2"
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/zh-Hans/all?keyword=%E7%8C%AB%E7%8C%AB%E5%92%8C%E5%A4%A7%E8%82%A5%E9%B1%BC%E7%9A%84%E6%97%A5%E5%B8%B8",
+    "query": "猫猫和大肥鱼的日常",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T05:53:20.730Z",
+    "htmlSha256": "101254b8718f080d2668b25b2cbe2a5de95df4da74ba49353ee81351f519fae3"
+  },
+  "season": {
+    "bvid": "BV1ocSxzGE25",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ocSxzGE25",
+    "httpStatus": 200,
+    "code": 0,
+    "sourceSha256": "574ae487e5706bb1336d1c78c0a2f521c8a4d0d4edf707cbba902c64def32a81",
+    "accessedAt": "2026-12-26T05:57:17.216Z",
+    "publisherId": 3546584220437108,
+    "seasonId": 9234246,
+    "title": "蓝色大肥鱼合集",
+    "listedBvid": "BV1ocSxzGE25"
+  },
+  "credits": {
+    "links": [
+      {
+        "role": "uploader-profile",
+        "title": "北京圆脸",
+        "url": "https://space.bilibili.com/3546584220437108"
+      },
+      {
+        "role": "creator-playlist",
+        "title": "北京圆脸 · 蓝色大肥鱼合集",
+        "url": "https://space.bilibili.com/3546584220437108/lists/9234246?type=season"
+      }
+    ]
+  }
+}

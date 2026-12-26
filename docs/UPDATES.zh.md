@@ -546,6 +546,12 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 
 ### 🎬 动画与视频二创
 
+2026-12-26 · 榜单中的 2,988 条 B 站二创可从发布者姓名打开投稿人主页，涉及 1,207 个账号。依据平台账号 ID 纠正了 10 条视频和腾讯 QQ 桌宠的署名关系，保留“这个刀子真甜”在原简介中的形象、模型等参考署名。投稿人与原画师分开记录。
+
+复查 11 条旧投稿，平台仍未返回原封面。《大肥鱼与守灯塔的人》第四集和《Glass and Slow》的早期投稿新增同一账号另一版的封面与出处链接。两版分别计赞，歌曲页仍标明早期版本缺图。 [第四集早期投稿](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1p1ygzkebt) · [Glass and Slow 早期投稿](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1tv1mzveuq) · [封面与署名核验](../content/research/2026-12-26/bilibili-alternate-cover-and-uploader-review.json)
+
+新增 16 条二创，核对封面和官方累计点赞，其中 7 条已关联投稿人合集。另更新 12 条已有作品的点赞快照。封面仅链接原发布文件，未新增可直接展示代表形象的家族。 [大肥鱼陪大小姐逛街](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1mzh26veyc) · [小满的盲盒](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1nd1bzee6a) · [龙骑士大肥鱼](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1adswzfevq) · [点赞快照](../content/research/2026-12-26/bilibili-cumulative-likes-december-26-short-films-and-credits.json)
+
 12 月 26 日复查 134 条到期作品，103 条取得新的 B 站官方累计点赞。31 条保留上次有效值，并记录本次接口失败。完整榜单共 2,972 条。[查看逐件观测](../content/research/2026-12-26/bilibili-cumulative-likes-december-26-due-catalog.json)
 
 12 月 25 日收录 13 支节日、连载与番外二创，核对每支投稿的原封面、作者、发布日期和官方累计点赞。补上《出逃大小姐与蓝色大肥鱼》的灵感原作《举起小猫桑多涅》。复查 11 支已有视频的原封面，公开接口仍未给出可用图件。 [圣诞手书《大鳕预报》](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1krucznefo) · [野生大肥鱼观察日志](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1rouzzfexh) · [点赞快照](../content/research/2026-12-25/bilibili-cumulative-likes-december-25-holiday-and-series.json)

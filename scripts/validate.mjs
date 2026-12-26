@@ -1814,9 +1814,11 @@ for(const link of uploadCovers.linkedSourcePreviews){
   const cover=registeredSourceCovers.get(link.referencedPublication);
   const personaProjectPreview=record?.category==='personas' && link.relationRole==='project-documentation';
   const personaVideoPreview=record?.category==='personas' && referenced?.category==='animation' && link.relationRole==='original-video';
+  const alternateUpload=record?.category==='animation' && referenced?.category==='animation' &&
+    link.relationRole==='verified-creator-publication';
   const eligible=personaProjectPreview || personaVideoPreview
     ? ['source-only','licensed-prompt-text'].includes(record.usage)
-    : record?.usage==='source-only' && ['sources','interactive'].includes(record.category);
+    : record?.usage==='source-only' && (alternateUpload || ['sources','interactive'].includes(record.category));
   if(!eligible || record.downloadable!==false || !referenced || !cover ||
     coverPublications.has(link.publication) || !coverPublications.has(link.referencedPublication) ||
     !record.relations.some(relation=>relation.role===link.relationRole && relation.url===referenced.url)){
@@ -1836,6 +1838,24 @@ for(const link of uploadCovers.linkedSourcePreviews){
     image.url!==cover.imageUrl || image.sha256!==cover.sha256 || image.width!==cover.width ||
     image.height!==cover.height || image.bytes!==cover.bytes || !Number.isFinite(Date.parse(image.observedAt))){
     throw new Error('Source preview differs from its retained evidence: '+link.publication);
+  }
+  if(alternateUpload){
+    const [first,later]=await Promise.all([record,referenced].map(r=>readEvidence(r.evidence,resourceRoot)));
+    const a=first.metadata, b=later.metadata, match=observation.sameWork;
+    if (!pendingCoverIds.has(record.bvid) || record.bvid===referenced.bvid || cover.bvid!==referenced.bvid ||
+        a?.bvid!==record.bvid || b?.bvid!==referenced.bvid || a.pubdate>=b.pubdate ||
+        a.owner?.mid!==cover.publisherId || b.owner?.mid!==cover.publisherId ||
+        a.owner?.name!==record.publisher || b.owner?.name!==referenced.publisher ||
+        !Number.isSafeInteger(a.duration) || a.duration<=0 || a.duration!==b.duration ||
+        match?.publisherId!==cover.publisherId || match.duration!==a.duration ||
+        !match.sharedTitle?.trim() || !a.title.includes(match.sharedTitle) || !b.title.includes(match.sharedTitle) ||
+        !match.basis?.trim() || !digestPattern.test(match.sourceSha256) ||
+        match.requestUrl!==cover.snapshotUrl || match.httpStatus!==200 || match.code!==0 ||
+        !digestPattern.test(match.descriptionSha256) || match.descriptionSha256!==later.descriptionSha256 ||
+        !Number.isFinite(Date.parse(match.observedAt)) || Date.parse(match.observedAt)>Date.parse(image.observedAt) ||
+        !referenced.relations.some(r=>r.role==='earlier-creator-upload' && r.url===record.url)){
+      throw new Error('Alternate cover must link two verified uploads of the same work: '+link.publication);
+    }
   }
   if(personaProjectPreview){
     const persona=await readEvidence(record.evidence,resourceRoot);

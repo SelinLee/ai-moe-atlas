@@ -1,0 +1,53 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1QkkhzAEe8/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1QkkhzAEe8",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T05:54:31.629Z",
+  "scope": "Official metadata, uploader description and the declared cover were checked in an isolated browser. No video or audio was retrieved. Cover observations do not establish authorship or reuse rights.",
+  "sourceSha256": "2acbd12f533894dbdbf3734941aac00ee4e97ca50e6bee10a6baf8eb70e205b1",
+  "descriptionSha256": "d45813e69ec569a68a82cace7e48b21bbc97ae4772ddaccca90e6c96c29d085e",
+  "metadata": {
+    "bvid": "BV1QkkhzAEe8",
+    "title": "天冷了，大肥鱼织了一条围巾送给你",
+    "owner": {
+      "name": "flatnisii",
+      "mid": 1763947224
+    },
+    "pubdate": 1796455606,
+    "duration": 50
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/59947bc5461667ba16bd9e682b5fa231adfcf432.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T05:54:33.021Z",
+    "width": 1280,
+    "height": 720,
+    "format": "jpeg",
+    "bytes": 85526,
+    "sha256": "a24811ef5a279fac34d752a24c77ac3052417671c21bc8df2db85e423ed76ecc"
+  },
+  "discovery": {
+    "url": "https://search.bilibili.com/zh-Hans/all?keyword=%E8%B5%9B%E5%8D%9AAI%E5%A8%98%E5%A4%A7%E5%86%92%E9%99%A9",
+    "query": "赛博AI娘大冒险",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T05:53:13.141Z",
+    "htmlSha256": "8ad11f9cf3ce6af5d1868aeb53de62c844c0a7922bcc3f67492e7274d4b27ca7"
+  },
+  "credits": {
+    "music": "SUNO · original song credited to 星落落_oi, track not named",
+    "links": [
+      {
+        "role": "uploader-profile",
+        "title": "flatnisii",
+        "url": "https://space.bilibili.com/1763947224"
+      },
+      {
+        "role": "credited-music-creator",
+        "title": "星落落_oi",
+        "url": "https://space.bilibili.com/30584746"
+      }
+    ]
+  }
+}
