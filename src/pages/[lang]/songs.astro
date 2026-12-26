@@ -5,6 +5,7 @@ import Layout from '../../layouts/Layout.astro';
 import { locales, type Locale } from '../../lib/i18n';
 import { path } from '../../lib/paths';
 import { navigation } from '../../lib/navigation';
+import { repo } from '../../lib/repo.mjs';
 import { resourceText } from '../../lib/resource-text';
 import { beijingTime, resources } from '../../lib/resources';
 import { rankSongsByLikes } from '../../lib/song-ranking.mjs';
@@ -54,7 +55,10 @@ const rankedSongs = rankSongsByLikes(songs, records);
         {musicCoverSourceByPublication.has(song.original.url) && <a class="text-link song-cover-source" href={musicCoverSourceByPublication.get(song.original.url)} data-song-cover-source>{navigation[lang].coverSource} ↗</a>}
       </p>
       {song.original.rights && <p class="resource-byline" data-song-original-rights>
-        {labels.recordingRights} · <a class="text-link" href={song.original.rights.source}>{song.original.rights.notice} ↗</a>
+        {labels.recordingRights} · <a class="text-link" href={song.original.rights.source}>
+          {song.original.rights.releaseTitle && <>{song.original.rights.releaseTitle} · </>}{song.original.rights.notice} ↗
+        </a>
+        {song.original.rights.evidence && <> · <a class="text-link" href={`${repo}/blob/main/${song.original.rights.evidence.path}`}>{s.snapshot} ↗</a></>}
       </p>}
       {leading && <p class="resource-byline" data-song-ranking>
         {labels.rankingVersion} · <a class="text-link" href={path(`${lang}/resources/?category=animation#${leading.id}`)}>{leading.title[lang]}</a>

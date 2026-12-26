@@ -2226,8 +2226,25 @@ for(const song of songs){
  if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(song.id)||songIds.has(song.id)||
    !['zh','en','ja'].every(lang=>song.title?.[lang]?.trim())||!song.original?.credit?.trim()||!publicLink(song.original.url))throw new Error(`Invalid song source: ${song.id}`);
  songIds.add(song.id);
- if(song.original.rights && (!song.original.rights.notice?.trim()||!publicLink(song.original.rights.source)))
+ const rights=song.original.rights;
+ if(rights && (!rights.notice?.trim()||!publicLink(rights.source)))
    throw new Error(`Invalid recording rights source: ${song.id}`);
+ if(rights?.evidence) {
+   const snapshot=await readEvidence(rights.evidence,resourceRoot);
+   const entry=snapshot.recordings?.find(row=>row.songId===song.id);
+   const release=entry?.release;
+   const track=entry?.track;
+   const response=snapshot.responses?.find(row=>row.url===entry?.metadataSource);
+   if(snapshot.method!=='apple-itunes-release-and-track-metadata' || entry?.originalSource!==song.original.url ||
+      release?.url!==rights.source || release.title!==rights.releaseTitle || entry.notice!==rights.notice ||
+      !release.copyright?.includes(rights.notice) || !/℗/.test(rights.notice) ||
+      release.id!==track?.releaseId || !Number.isSafeInteger(track.id) ||
+      !Number.isSafeInteger(track.position) || track.position<1 || !track.title?.trim() || !track.artist?.trim() ||
+      !response?.url.startsWith('https://itunes.apple.com/lookup?') || !digestPattern.test(response.responseSha256) ||
+      !Number.isFinite(Date.parse(response.observedAt))) {
+     throw new Error(`Recording rights differ from the retained release: ${song.id}`);
+   }
+ }
  if(!song.versions.length||new Set(song.versions.map(version=>version.id)).size!==song.versions.length||
    song.versions.some(version=>!matchesSongVersion(version,song)))throw new Error(`Invalid song versions: ${song.id}`);
  if(song.image&&(!songImages.has(song.image.path)||!['characterReference','productionArt'].includes(song.image.kind)||

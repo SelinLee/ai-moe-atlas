@@ -16,7 +16,20 @@
   {
     "id": "world-execute-me",
     "title": {"zh": "world.execute(me);", "en": "world.execute(me);", "ja": "world.execute(me);"},
-    "original": {"credit": "Mili", "url": "https://www.youtube.com/watch?v=ESx_hy1n7HA"},
+    "original": {
+      "credit": "Mili",
+      "url": "https://www.youtube.com/watch?v=ESx_hy1n7HA",
+      "rights": {
+        "notice": "℗ 2016 Saihate Records",
+        "source": "https://music.apple.com/us/album/miracle-milk/1158608952",
+        "releaseTitle": "Miracle Milk",
+        "evidence": {
+          "path": "content/research/2026-12-26/selected-song-recording-rights.json",
+          "sha256": "c1c1d78b14267b3c628d4f756c2432cfca7d795d8abc7c9ed312456c06c050ae",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
     "image": {
       "path": "category-previews/nyankomint-claude-silhouette/preview.webp",
       "kind": "productionArt",
@@ -46,7 +59,20 @@
   {
     "id": "rainie-love",
     "title": {"zh": "雨爱", "en": "Rainie Love", "ja": "雨愛"},
-    "original": {"credit": "楊丞琳 · Rainie Yang", "url": "https://www.youtube.com/watch?v=oec9R5ypf-o"},
+    "original": {
+      "credit": "楊丞琳 · Rainie Yang",
+      "url": "https://www.youtube.com/watch?v=oec9R5ypf-o",
+      "rights": {
+        "notice": "℗ 2010 Sony Music Entertainment Taiwan Ltd.",
+        "source": "https://music.apple.com/us/album/%E9%9B%A8%E6%84%9B/347295255",
+        "releaseTitle": "雨愛",
+        "evidence": {
+          "path": "content/research/2026-12-26/selected-song-recording-rights.json",
+          "sha256": "c1c1d78b14267b3c628d4f756c2432cfca7d795d8abc7c9ed312456c06c050ae",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
     "versions": [
       {"id": "bv1u64q69eym", "type": "cover"},
       {"id": "bv1dw4q6vegq", "type": "cover"},
@@ -65,7 +91,20 @@
   {
     "id": "big-fish",
     "title": {"zh": "大鱼", "en": "Big Fish", "ja": "大魚"},
-    "original": {"credit": "周深 · Zhou Shen", "url": "https://music.apple.com/us/song/1810963487"},
+    "original": {
+      "credit": "周深 · Zhou Shen",
+      "url": "https://music.apple.com/us/song/1810963487",
+      "rights": {
+        "notice": "℗ 2017 太合麦田（天津）音乐有限公司",
+        "source": "https://music.apple.com/us/album/%E6%B7%B1%E7%9A%84%E6%B7%B1/1810963478",
+        "releaseTitle": "深的深",
+        "evidence": {
+          "path": "content/research/2026-12-26/selected-song-recording-rights.json",
+          "sha256": "c1c1d78b14267b3c628d4f756c2432cfca7d795d8abc7c9ed312456c06c050ae",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
     "versions": [{"id": "bv1ton46rewv", "type": "mv"}, {"id": "bv1ezyrzgedk", "type": "arrangement"}]
   },
   {
@@ -83,13 +122,39 @@
   {
     "id": "boundless-oceans-vast-skies",
     "title": {"zh": "海阔天空", "en": "Boundless Oceans, Vast Skies", "ja": "海闊天空"},
-    "original": {"credit": "Beyond", "url": "https://music.apple.com/us/song/1722083721"},
+    "original": {
+      "credit": "Beyond",
+      "url": "https://music.apple.com/us/song/1722083721",
+      "rights": {
+        "notice": "℗ 1993 AMUSE INC. & FUN HOUSE INC.",
+        "source": "https://music.apple.com/us/album/%E6%A8%82%E8%88%87%E6%80%92/1722083311",
+        "releaseTitle": "樂與怒",
+        "evidence": {
+          "path": "content/research/2026-12-26/selected-song-recording-rights.json",
+          "sha256": "c1c1d78b14267b3c628d4f756c2432cfca7d795d8abc7c9ed312456c06c050ae",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
     "versions": [{"id": "bv1qw4n61ele", "type": "cover"}]
   },
   {
     "id": "billie-jean",
     "title": {"zh": "Billie Jean", "en": "Billie Jean", "ja": "Billie Jean"},
-    "original": {"credit": "Michael Jackson", "url": "https://www.youtube.com/watch?v=Zi_XLOBDo_Y"},
+    "original": {
+      "credit": "Michael Jackson",
+      "url": "https://www.youtube.com/watch?v=Zi_XLOBDo_Y",
+      "rights": {
+        "notice": "℗ 1982 MJJ Productions Inc.",
+        "source": "https://music.apple.com/us/album/thriller/269572838",
+        "releaseTitle": "Thriller",
+        "evidence": {
+          "path": "content/research/2026-12-26/selected-song-recording-rights.json",
+          "sha256": "c1c1d78b14267b3c628d4f756c2432cfca7d795d8abc7c9ed312456c06c050ae",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
     "versions": [{"id": "bv1suw86sec3", "type": "cover"}]
   },
   {
@@ -143,7 +208,20 @@
   {
     "id": "flower-tower",
     "title": {"zh": "花之塔", "en": "Tower of Flower", "ja": "花の塔"},
-    "original": {"credit": "さユり · Sayuri", "url": "https://music.apple.com/us/song/1630061094"},
+    "original": {
+      "credit": "さユり · Sayuri",
+      "url": "https://music.apple.com/us/song/1630061094",
+      "rights": {
+        "notice": "℗ 2022 Sony Music Labels Inc.",
+        "source": "https://music.apple.com/us/album/%E8%8A%B1%E3%81%AE%E5%A1%94-single/1630061089",
+        "releaseTitle": "花の塔 - Single",
+        "evidence": {
+          "path": "content/research/2026-12-26/selected-song-recording-rights.json",
+          "sha256": "c1c1d78b14267b3c628d4f756c2432cfca7d795d8abc7c9ed312456c06c050ae",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
     "versions": [{"id": "bv1gpau6wehe", "type": "mv"}]
   },
   {
@@ -179,7 +257,20 @@
   {
     "id": "my-soul-your-beats",
     "title": {"zh": "My Soul, Your Beats!", "en": "My Soul, Your Beats!", "ja": "My Soul, Your Beats!"},
-    "original": {"credit": "Lia", "url": "https://music.apple.com/us/song/838213291"},
+    "original": {
+      "credit": "Lia",
+      "url": "https://music.apple.com/us/song/838213291",
+      "rights": {
+        "notice": "℗ 2010 VisualArt's / Key Sounds Label",
+        "source": "https://music.apple.com/us/album/tv%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-angel-beats-op-ed-my-soul-your-beats-brave-song-ep/838213287",
+        "releaseTitle": "TVアニメーション『Angel Beats!』OP&ED My Soul, Your Beats! / Brave Song - EP",
+        "evidence": {
+          "path": "content/research/2026-12-26/selected-song-recording-rights.json",
+          "sha256": "c1c1d78b14267b3c628d4f756c2432cfca7d795d8abc7c9ed312456c06c050ae",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
     "versions": [{"id": "bv1vrxa6aebm", "type": "mv"}]
   },
   {
@@ -197,7 +288,20 @@
   {
     "id": "seishun-complex",
     "title": {"zh": "青春コンプレックス", "en": "Seishun Complex", "ja": "青春コンプレックス"},
-    "original": {"credit": "結束バンド", "url": "https://music.apple.com/jp/song/1646020675"},
+    "original": {
+      "credit": "結束バンド",
+      "url": "https://music.apple.com/jp/song/1646020675",
+      "rights": {
+        "notice": "℗ 2022 Aniplex Inc.",
+        "source": "https://music.apple.com/jp/album/%E9%9D%92%E6%98%A5%E3%82%B3%E3%83%B3%E3%83%97%E3%83%AC%E3%83%83%E3%82%AF%E3%82%B9-ep/1646020667",
+        "releaseTitle": "青春コンプレックス - EP",
+        "evidence": {
+          "path": "content/research/2026-12-26/selected-song-recording-rights.json",
+          "sha256": "c1c1d78b14267b3c628d4f756c2432cfca7d795d8abc7c9ed312456c06c050ae",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
     "versions": [{"id": "bv1ycpe6keqr", "type": "mv"}]
   },
   {
@@ -275,7 +379,20 @@
   {
     "id": "greenhouse-effect",
     "title": {"zh": "温室效应", "en": "Greenhouse Effect", "ja": "溫室效應"},
-    "original": {"credit": "陳奕迅 · Eason Chan", "url": "https://music.apple.com/us/song/930402891"},
+    "original": {
+      "credit": "陳奕迅 · Eason Chan",
+      "url": "https://music.apple.com/us/song/930402891",
+      "rights": {
+        "notice": "℗ 英皇娛樂 (Emperor Entertainment Group)",
+        "source": "https://music.apple.com/hk/album/%E6%89%93%E5%BE%97%E7%81%AB%E7%86%B1/542594340",
+        "releaseTitle": "打得火熱",
+        "evidence": {
+          "path": "content/research/2026-12-26/selected-song-recording-rights.json",
+          "sha256": "c1c1d78b14267b3c628d4f756c2432cfca7d795d8abc7c9ed312456c06c050ae",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
     "versions": [{"id": "bv12tsb6eeba", "type": "mv"}]
   },
   {
@@ -454,25 +571,77 @@
   {
     "id": "kda-firestarter",
     "title": {"zh": "FIRESTARTER（燃）", "en": "FIRESTARTER", "ja": "FIRESTARTER"},
-    "original": {"credit": "K/DA · League of Legends Music · i-dle · Mimi Webb", "url": "https://music.apple.com/us/album/firestarter-feat-sophie-powers-miyeon-soyeon-single/6813196868"},
+    "original": {
+      "credit": "K/DA · League of Legends Music · i-dle · Mimi Webb",
+      "url": "https://music.apple.com/us/album/firestarter-feat-sophie-powers-miyeon-soyeon-single/6813196868",
+      "rights": {
+        "notice": "℗ 2026 Riot Games, Inc.",
+        "source": "https://music.apple.com/us/album/firestarter-feat-sophie-powers-miyeon-soyeon-single/6813196868",
+        "releaseTitle": "FIRESTARTER (feat. Sophie Powers, MIYEON & SOYEON) - Single",
+        "evidence": {
+          "path": "content/research/2026-12-26/selected-song-recording-rights.json",
+          "sha256": "c1c1d78b14267b3c628d4f756c2432cfca7d795d8abc7c9ed312456c06c050ae",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
     "versions": [{"id": "bv16hwi6ced7", "type": "mv"}]
   },
   {
     "id": "bad-apple-nomico",
     "title": {"zh": "Bad Apple!! feat. nomico", "en": "Bad Apple!! feat. nomico", "ja": "Bad Apple!! feat. nomico"},
-    "original": {"credit": "Alstroemeria Records feat. nomico · ZUN", "url": "https://www.touhou-music.jp/introduce/10th-anniversary-bad-apple-feat-nomico/"},
+    "original": {
+      "credit": "Alstroemeria Records feat. nomico · ZUN",
+      "url": "https://www.touhou-music.jp/introduce/10th-anniversary-bad-apple-feat-nomico/",
+      "rights": {
+        "notice": "℗ 2017 Alstroemeria Records",
+        "source": "https://music.apple.com/us/album/10th-anniversary-bad-apple-feat-nomico-phase2/1437623240",
+        "releaseTitle": "10th ANNIVERSARY Bad Apple!! (feat.nomico) PHASE2",
+        "evidence": {
+          "path": "content/research/2026-12-26/selected-song-recording-rights.json",
+          "sha256": "c1c1d78b14267b3c628d4f756c2432cfca7d795d8abc7c9ed312456c06c050ae",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
     "versions": [{"id": "bv1dn4b6veb7", "type": "cover"}, {"id": "bv1yxcmzze8t", "type": "cover"}]
   },
   {
     "id": "trouble-maker-duo",
     "title": {"zh": "Trouble Maker", "en": "Trouble Maker", "ja": "Trouble Maker"},
-    "original": {"credit": "Trouble Maker · HyunA & Jang Hyun-seung", "url": "https://music.apple.com/us/album/trouble-maker-ep/1343137845"},
+    "original": {
+      "credit": "Trouble Maker · HyunA & Jang Hyun-seung",
+      "url": "https://music.apple.com/us/album/trouble-maker-ep/1343137845",
+      "rights": {
+        "notice": "℗ 2011 CUBE ENTERTAINMENT,under license to Loen Entertainment Inc.",
+        "source": "https://music.apple.com/us/album/trouble-maker-ep/1343137845",
+        "releaseTitle": "Trouble Maker - EP",
+        "evidence": {
+          "path": "content/research/2026-12-26/selected-song-recording-rights.json",
+          "sha256": "c1c1d78b14267b3c628d4f756c2432cfca7d795d8abc7c9ed312456c06c050ae",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
     "versions": [{"id": "bv1stsz6iesz", "type": "mv"}, {"id": "bv1nc4c61ewf", "type": "mv"}, {"id": "bv1jvyyzeeer", "type": "dance"}, {"id": "bv179xi6aezo", "type": "mv"}, {"id": "bv1bj4x6rebd", "type": "mv"}, {"id": "bv1n8nd6xetr", "type": "mv"}]
   },
   {
     "id": "friends-wine",
     "title": {"zh": "朋友的酒", "en": "A Friend’s Wine", "ja": "朋友的酒"},
-    "original": {"credit": "李晓杰 · Li Xiaojie", "url": "https://music.apple.com/us/song/%E6%9C%8B%E5%8F%8B%E7%9A%84%E9%85%92/1843716589"},
+    "original": {
+      "credit": "李晓杰 · Li Xiaojie",
+      "url": "https://music.apple.com/us/song/%E6%9C%8B%E5%8F%8B%E7%9A%84%E9%85%92/1843716589",
+      "rights": {
+        "notice": "℗ 2010 酷狗文化",
+        "source": "https://music.apple.com/us/album/%E8%80%81%E5%A4%A7/1843716588",
+        "releaseTitle": "老大",
+        "evidence": {
+          "path": "content/research/2026-12-26/selected-song-recording-rights.json",
+          "sha256": "c1c1d78b14267b3c628d4f756c2432cfca7d795d8abc7c9ed312456c06c050ae",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
     "versions": [
       {"id": "bv14bnz6getk", "type": "remix"},
       {"id": "bv19t1czxe9j", "type": "cover"},
@@ -553,7 +722,20 @@
   {
     "id": "stronger-than-you",
     "title": {"zh": "Stronger Than You", "en": "Stronger Than You", "ja": "Stronger Than You"},
-    "original": {"credit": "Steven Universe · Estelle", "url": "https://music.apple.com/us/song/1511215621"},
+    "original": {
+      "credit": "Steven Universe · Estelle",
+      "url": "https://music.apple.com/us/song/1511215621",
+      "rights": {
+        "notice": "℗ 2017 Turner Music Publishing, Inc. / 2017 Cartoon Network, Inc. All Rights Reserved.",
+        "source": "https://music.apple.com/us/album/steven-universe-vol-1-original-soundtrack/1511215079",
+        "releaseTitle": "Steven Universe, Vol. 1 (Original Soundtrack)",
+        "evidence": {
+          "path": "content/research/2026-12-26/selected-song-recording-rights.json",
+          "sha256": "c1c1d78b14267b3c628d4f756c2432cfca7d795d8abc7c9ed312456c06c050ae",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
     "versions": [
       {"id": "bv1cq1fzqe2i", "type": "arrangement"},
       {"id": "bv1p24q6dexx", "type": "mv"}
@@ -610,7 +792,20 @@
   {
     "id": "secret-base-zone",
     "title": {"zh": "secret base ～君がくれたもの～", "en": "secret base ~Kimi ga Kureta Mono~", "ja": "secret base ～君がくれたもの～"},
-    "original": {"credit": "ZONE", "url": "https://music.apple.com/jp/song/1537517422"},
+    "original": {
+      "credit": "ZONE",
+      "url": "https://music.apple.com/jp/song/1537517422",
+      "rights": {
+        "notice": "℗ 2001 Sony Music Entertainment (Japan) Inc.",
+        "source": "https://music.apple.com/jp/album/secret-base-%E5%90%9B%E3%81%8C%E3%81%8F%E3%82%8C%E3%81%9F%E3%82%82%E3%81%AE-ep/1537517421",
+        "releaseTitle": "secret base 〜君がくれたもの〜 - EP",
+        "evidence": {
+          "path": "content/research/2026-12-26/selected-song-recording-rights.json",
+          "sha256": "c1c1d78b14267b3c628d4f756c2432cfca7d795d8abc7c9ed312456c06c050ae",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
     "versions": [
       {"id": "bv1uxyizuefz", "type": "cover"},
       {"id": "bv126hw6ueif", "type": "mv"}
@@ -747,7 +942,20 @@
   {
     "id": "blue-and-white-porcelain",
     "title": {"zh": "青花瓷", "en": "Blue and White Porcelain", "ja": "青花瓷"},
-    "original": {"credit": "周杰伦 · Jay Chou", "url": "https://music.apple.com/us/album/%E6%88%91%E5%BE%88%E5%BF%99/1721455530"},
+    "original": {
+      "credit": "周杰伦 · Jay Chou",
+      "url": "https://music.apple.com/us/album/%E6%88%91%E5%BE%88%E5%BF%99/1721455530",
+      "rights": {
+        "notice": "℗ 2007 JVR MUSIC INTERNATIONAL LTD.",
+        "source": "https://music.apple.com/tw/album/%E6%88%91%E5%BE%88%E5%BF%99/536030690",
+        "releaseTitle": "我很忙",
+        "evidence": {
+          "path": "content/research/2026-12-26/selected-song-recording-rights.json",
+          "sha256": "c1c1d78b14267b3c628d4f756c2432cfca7d795d8abc7c9ed312456c06c050ae",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
     "versions": [{"id": "bv1xwybzjeax", "type": "cover"}, {"id": "bv1joa361e1y", "type": "cover"}]
   },
   {
@@ -1563,7 +1771,20 @@
   {
     "id": "one-last-kiss",
     "title": {"zh": "One Last Kiss", "en": "One Last Kiss", "ja": "One Last Kiss"},
-    "original": {"credit": "宇多田ヒカル", "url": "https://www.youtube.com/watch?v=0Uhh62MUEic"},
+    "original": {
+      "credit": "宇多田ヒカル",
+      "url": "https://www.youtube.com/watch?v=0Uhh62MUEic",
+      "rights": {
+        "notice": "℗ 2021(1,2,7,8) Sony Music Labels Inc.",
+        "source": "https://music.apple.com/us/album/one-last-kiss/1542953969",
+        "releaseTitle": "One Last Kiss",
+        "evidence": {
+          "path": "content/research/2026-12-26/selected-song-recording-rights.json",
+          "sha256": "c1c1d78b14267b3c628d4f756c2432cfca7d795d8abc7c9ed312456c06c050ae",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
     "versions": [{"id": "bv1texs67eka", "type": "mv"}, {"id": "bv1ir1tzmeis", "type": "cover"}]
   },
   {
@@ -1791,13 +2012,39 @@
   {
     "id": "no-makeup",
     "title": {"zh": "素颜", "en": "No Makeup", "ja": "素顔"},
-    "original": {"credit": "许嵩 · 何曼婷", "url": "https://music.apple.com/my/song/933793690?l=en-GB"},
+    "original": {
+      "credit": "许嵩 · 何曼婷",
+      "url": "https://music.apple.com/my/song/933793690?l=en-GB",
+      "rights": {
+        "notice": "℗ 2010北京海蝶音樂有限公司",
+        "source": "https://music.apple.com/my/album/%E7%B4%A0%E9%A1%8F-single/933793684",
+        "releaseTitle": "素顏 - Single",
+        "evidence": {
+          "path": "content/research/2026-12-26/selected-song-recording-rights.json",
+          "sha256": "c1c1d78b14267b3c628d4f756c2432cfca7d795d8abc7c9ed312456c06c050ae",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
     "versions": [{"id": "bv1srab66ewm", "type": "cover"}]
   },
   {
     "id": "cyndi-wang-love-you",
     "title": {"zh": "爱你", "en": "Love You", "ja": "愛你"},
-    "original": {"credit": "王心凌 · Cyndi Wang", "url": "https://music.apple.com/us/song/1686963980"},
+    "original": {
+      "credit": "王心凌 · Cyndi Wang",
+      "url": "https://music.apple.com/us/song/1686963980",
+      "rights": {
+        "notice": "℗ 2025 D  SOUND/Sony Music Entertainment Singapore Ltd.",
+        "source": "https://music.apple.com/us/album/ai-ni/1847591249",
+        "releaseTitle": "Ai Ni",
+        "evidence": {
+          "path": "content/research/2026-12-26/selected-song-recording-rights.json",
+          "sha256": "c1c1d78b14267b3c628d4f756c2432cfca7d795d8abc7c9ed312456c06c050ae",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
     "versions": [{"id": "bv1vyhx6rehr", "type": "cover"}]
   },
   {
@@ -2406,7 +2653,13 @@
       "url": "https://music.apple.com/tw/song/6828768814",
       "rights": {
         "notice": "℗ 2026 MGTV exclusively licensed Columbia Records China",
-        "source": "https://music.apple.com/tw/album/6828768812"
+        "source": "https://music.apple.com/tw/album/%E7%BB%BC%E8%89%BA-%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F-%E4%B8%BB%E9%A2%98%E6%9B%B2-single/6828768812",
+        "releaseTitle": "综艺《后会友期》主题曲 - Single",
+        "evidence": {
+          "path": "content/research/2026-12-26/selected-song-recording-rights.json",
+          "sha256": "c1c1d78b14267b3c628d4f756c2432cfca7d795d8abc7c9ed312456c06c050ae",
+          "kind": "browser-metadata-extract"
+        }
       }
     },
     "versions": [{"id":"bv1m64q69enp","type":"cover"}]
