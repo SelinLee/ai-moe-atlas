@@ -1,0 +1,133 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1Snnd6ZEaA/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Snnd6ZEaA",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T08:21:31.592Z",
+  "scope": "Official upload identity, publisher, timestamp, description credits and declared cover verified in isolated headless Chrome. No audiovisual stream was requested. Observed artwork carries source-link-only usage.",
+  "sourceSha256": "dcd6eb23c5c022a42d145707bb98f1ac080652f469b7182696ecac575484570e",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "metadata": {
+    "bvid": "BV1Snnd6ZEaA",
+    "title": "恋dance-大肥鱼和AI娘们 【AI MV大赛】",
+    "owner": {
+      "name": "港口周星星",
+      "mid": 95816463
+    },
+    "pubdate": 1793010411,
+    "duration": 76,
+    "firstPageTitle": "恋dance-大肥鱼和AI娘们 【AI MV大赛】"
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/2751cf23c74c29e4f7ee4803095e63dc1203ab95.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T08:21:31.790Z",
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "bytes": 218908,
+    "sha256": "3ad0f6a35db571d4a807354af66e99e0d0ed4af3fc23254fe5fd45b58cd457f9"
+  },
+  "previousCandidateArchive": "content/research/2026-12-22/bilibili-cumulative-likes-december-22-tracked-candidates.json",
+  "previousCandidate": {
+    "bvid": "BV1Snnd6ZEaA",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Snnd6ZEaA",
+    "observedAt": "2026-12-22T06:42:05.511Z",
+    "httpStatus": 200,
+    "code": -404,
+    "discoveredTitle": "恋dance-大肥鱼和AI娘们 【AI MV大赛】",
+    "likes": null,
+    "status": "source-unavailable",
+    "discoveryUrl": "https://search.bilibili.com/zh-Hans/all?keyword=%E8%B1%86%E5%8C%85%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8E%9F%E5%88%9B%20MV%20%E9%85%8D%E9%9F%B3%20AI%E5%A8%98&order=pubdate",
+    "discoveredAt": "2026-11-28T16:23:57.910Z",
+    "searchIndex": {
+      "url": "https://search.bilibili.com/zh-Hans/all?keyword=%E8%B1%86%E5%8C%85%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%8E%9F%E5%88%9B%20MV%20%E9%85%8D%E9%9F%B3%20AI%E5%A8%98&order=pubdate",
+      "title": "恋dance-大肥鱼和AI娘们 【AI MV大赛】",
+      "publisher": "港口周星星",
+      "publisherUrl": "https://space.bilibili.com/95816463",
+      "httpStatus": 200,
+      "observedAt": "2026-11-28T16:23:57.910Z",
+      "htmlSha256": "b92a465dc48a109af8b0e40b6e82e89c1808cc272b984e4f77ce449410633512"
+    },
+    "publicPage": {
+      "url": "https://www.bilibili.com/video/BV1Snnd6ZEaA/",
+      "finalUrl": "https://www.bilibili.com/video/BV1Snnd6ZEaA/",
+      "httpStatus": 412,
+      "accessedAt": "2026-11-29T14:57:36.290Z",
+      "title": "出错啦! - bilibili.com",
+      "outcome": "restricted"
+    },
+    "previousEvidence": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-tracked-pending-candidates.json",
+    "previousObservedAt": "2026-12-19T12:43:34.996Z"
+  },
+  "firstCheck": {
+    "observedAt": "2026-12-26T08:20:10.362Z",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Snnd6ZEaA",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "恋dance-大肥鱼和AI娘们 【AI MV大赛】",
+    "publisher": "港口周星星",
+    "publisherId": 95816463,
+    "likes": 281
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "港口周星星",
+      "url": "https://space.bilibili.com/95816463"
+    },
+    {
+      "role": "song-author-release",
+      "title": "星野源 · Gen Hoshino · 恋",
+      "url": "https://www.hoshinogen.com/works/detail/?id=25"
+    },
+    {
+      "role": "original-song-credits",
+      "title": "星野源『恋』 - 特設サイト",
+      "url": "https://www.hoshinogen.com/special/koi/"
+    }
+  ],
+  "songRelease": {
+    "id": "koi-gen-hoshino",
+    "recording": {
+      "credit": "星野源 · Gen Hoshino",
+      "url": "https://www.hoshinogen.com/works/detail/?id=25"
+    },
+    "official": {
+      "url": "https://www.hoshinogen.com/special/koi/",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T08:26:26.722Z",
+      "sourceSha256": "7b021720fb199be5e5c8b7d0fe0f40a3e2735f5c650fa606152adf6dfba35978",
+      "title": "星野源『恋』 - 特設サイト",
+      "matched": [
+        "恋",
+        "星野源",
+        "逃げるは恥だが役に立つ"
+      ]
+    },
+    "jacket": {
+      "publication": "https://www.hoshinogen.com/works/detail/?id=25",
+      "documentUrl": "https://www.hoshinogen.com/works/detail/?id=25",
+      "httpStatus": 200,
+      "observedAt": "2026-12-26T08:26:27.549Z",
+      "htmlSha256": "4624d8ec2818cc53ac282e45425633aaaf95605d7c845117ccc60515dfdce255",
+      "pageTitle": "恋 | WORKS | 星野源 オフィシャルサイト",
+      "coverKind": "release",
+      "declaredImage": "https://www.hoshinogen.com/image.php?wiid=47",
+      "declaredVia": "open-graph-image",
+      "imageUrl": "https://www.hoshinogen.com/image.php?wiid=47",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-26T08:29:50.091Z",
+      "width": 800,
+      "height": 699,
+      "bytes": 68216,
+      "sha256": "8d33ec3e5211415ddd5ab8fb04915a7086f718689ca1a6f24a271ff8cb5ad388",
+      "songIds": [
+        "koi-gen-hoshino"
+      ],
+      "title": "恋",
+      "publisher": "星野源"
+    }
+  }
+}

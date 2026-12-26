@@ -1,0 +1,152 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV18Ty3zVEG8/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV18Ty3zVEG8",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T08:21:18.054Z",
+  "scope": "Official upload identity, publisher, timestamp, description credits and declared cover verified in isolated headless Chrome. No audiovisual stream was requested. Observed artwork carries source-link-only usage.",
+  "sourceSha256": "a1b3c3bb3d1ab094f3d5e795b5dd04fbaee8583616084c7e949dbe785cbbcb8c",
+  "descriptionSha256": "82e66642ca04b14e0a5c4b0d3e84ab069f825fdd386f153a7437406dcb5a1e8e",
+  "metadata": {
+    "bvid": "BV18Ty3zVEG8",
+    "title": "我的肥鱼不可能那么可爱 第二季",
+    "owner": {
+      "name": "日常被背刺",
+      "mid": 358252221
+    },
+    "pubdate": 1795325929,
+    "duration": 92,
+    "firstPageTitle": "我的肥鱼不可能那么可爱_reunion_片头嘴型稳定版"
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/c478bc879cd15fa5c712fa88a89896a8f9162384.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T08:21:18.302Z",
+    "width": 1049,
+    "height": 590,
+    "format": "jpeg",
+    "bytes": 131668,
+    "sha256": "44b0161fa9f044ace6e7ea694eb93bbfc0f794d275a731eb7bb6f2a5d11158dd"
+  },
+  "previousCandidateArchive": "content/research/2026-12-22/bilibili-cumulative-likes-december-22-tracked-candidates.json",
+  "previousCandidate": {
+    "bvid": "BV18Ty3zVEG8",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV18Ty3zVEG8",
+    "observedAt": "2026-12-22T06:41:54.006Z",
+    "httpStatus": 200,
+    "code": -404,
+    "discoveredTitle": "我的肥鱼不可能那么可爱 第二季",
+    "status": "source-unavailable",
+    "likes": null,
+    "discoveryUrl": "https://search.bilibili.com/zh-Hans/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20OP%20%E4%BA%8C%E5%88%9B&order=pubdate",
+    "discoveredAt": "2026-11-26T06:05:58.026Z",
+    "searchIndex": {
+      "url": "https://search.bilibili.com/zh-Hans/all?keyword=%E6%88%91%E7%9A%84%E8%82%A5%E9%B1%BC%E4%B8%8D%E5%8F%AF%E8%83%BD%E9%82%A3%E4%B9%88%E5%8F%AF%E7%88%B1&order=pubdate",
+      "title": "我的肥鱼不可能那么可爱 第二季",
+      "observedAt": "2026-11-28T14:46:18.644Z",
+      "httpStatus": 200,
+      "publisher": "日常被背刺",
+      "publisherUrl": "https://space.bilibili.com/358252221",
+      "htmlSha256": "5920885d2300898e78c9826419fe1f8a6174921b40d69c3d5b8c4053dbfd0f12"
+    },
+    "previousEvidence": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-tracked-pending-candidates.json",
+    "previousObservedAt": "2026-12-19T12:43:23.281Z",
+    "publicPage": {
+      "url": "https://www.bilibili.com/video/BV18Ty3zVEG8/",
+      "finalUrl": "https://www.bilibili.com/video/BV18Ty3zVEG8/",
+      "httpStatus": 412,
+      "accessedAt": "2026-11-28T15:04:31.196Z",
+      "title": "出错啦! - bilibili.com",
+      "outcome": "restricted"
+    }
+  },
+  "firstCheck": {
+    "observedAt": "2026-12-26T08:20:01.119Z",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV18Ty3zVEG8",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "我的肥鱼不可能那么可爱 第二季",
+    "publisher": "日常被背刺",
+    "publisherId": 358252221,
+    "likes": 261
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "日常被背刺",
+      "url": "https://space.bilibili.com/358252221"
+    },
+    {
+      "role": "character-design",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    },
+    {
+      "role": "song-author-release",
+      "title": "ClariS · reunion",
+      "url": "https://www.oreimo-anime.com/music/index.html"
+    },
+    {
+      "role": "upload-cited-reference",
+      "title": "NCOP “reunion” · 第2期14話",
+      "url": "https://www.bilibili.com/video/BV1qZ4y1s7kA/?p=55"
+    },
+    {
+      "role": "same-series",
+      "title": "我的肥鱼不可能那么可爱 NCOP",
+      "url": "https://www.bilibili.com/video/BV1cBsq6gEnC/"
+    }
+  ],
+  "songRelease": {
+    "id": "reunion-claris",
+    "recording": {
+      "credit": "ClariS",
+      "url": "https://www.oreimo-anime.com/music/index.html"
+    },
+    "official": {
+      "url": "https://www.oreimo-anime.com/music/index.html",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T08:26:32.274Z",
+      "sourceSha256": "d3cdb9940a7b4fe1f10077d50d0a1122d5541d6d188e91e9a3c32aae065626ac",
+      "title": "「俺の妹がこんなに可愛いわけがない。」",
+      "matched": [
+        "reunion",
+        "ClariS"
+      ]
+    },
+    "jacket": {
+      "publication": "https://www.oreimo-anime.com/music/index.html",
+      "documentUrl": "https://www.oreimo-anime.com/music/index.html",
+      "httpStatus": 200,
+      "observedAt": "2026-12-26T08:26:32.274Z",
+      "htmlSha256": "d3cdb9940a7b4fe1f10077d50d0a1122d5541d6d188e91e9a3c32aae065626ac",
+      "pageTitle": "「俺の妹がこんなに可愛いわけがない。」",
+      "coverKind": "release",
+      "declaredImage": "https://www.oreimo-anime.com/music/img/op_jk1.jpg",
+      "declaredVia": "page-image",
+      "imageUrl": "https://www.oreimo-anime.com/music/img/op_jk1.jpg",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-26T08:29:43.126Z",
+      "width": 186,
+      "height": 210,
+      "bytes": 42768,
+      "sha256": "2910f80d496c37c42f445936d564e283dd9ab69f131e7c62d2252599d6490d37",
+      "songIds": [
+        "reunion-claris"
+      ],
+      "title": "reunion",
+      "publisher": "ClariS"
+    }
+  },
+  "citedUpload": {
+    "url": "https://www.bilibili.com/video/BV1qZ4y1s7kA/?p=55",
+    "bvid": "BV1qZ4y1s7kA",
+    "part": 55,
+    "partLabel": "我的妹妹不可能那么可爱第二季 NCOP(reunion)⑩④",
+    "title": "【MAD素材/收藏/1080P】我的妹妹不可能那么可爱1~2季 NCOP＆NCED",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1qZ4y1s7kA",
+    "accessedAt": "2026-12-26T08:21:52.165Z",
+    "sourceSha256": "ca93835da23cf225c58d5931fc0fd879b4d5c17512e04495d63e9a33efdd0156"
+  }
+}

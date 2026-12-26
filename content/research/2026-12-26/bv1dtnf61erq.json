@@ -1,0 +1,138 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1dtnF61Erq/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1dtnF61Erq",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T08:21:22.114Z",
+  "scope": "Official upload identity, publisher, timestamp, description credits and declared cover verified in isolated headless Chrome. No audiovisual stream was requested. Observed artwork carries source-link-only usage.",
+  "sourceSha256": "c1bfe22a498b211cc12f142b2ebd2d33ac8c379d15f860f755e1307041ad0b99",
+  "descriptionSha256": "cea5dab4408d9c6d648eef97f7344a192d7d195467a4f680c621044fe01c5727",
+  "metadata": {
+    "bvid": "BV1dtnF61Erq",
+    "title": "S 代表什么？【属性咖啡厅 OP AI换人复刻｜五位女主×五个模型】",
+    "owner": {
+      "name": "Kanasuke_",
+      "mid": 3546761083751172
+    },
+    "pubdate": 1792464413,
+    "duration": 91,
+    "firstPageTitle": "S 代表什么？【属性咖啡厅 OP AI换人复刻｜五位女主×五个模型】"
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/ddf9cb498113e8ecbff69cedad53b14b10fe9a2f.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T08:21:22.332Z",
+    "width": 1144,
+    "height": 644,
+    "format": "jpeg",
+    "bytes": 87419,
+    "sha256": "0db8afafbe667c9d8af2d78f5e2812cff2a11927cc8dea69f57e723e625e6f47"
+  },
+  "previousCandidateArchive": "content/research/2026-12-22/bilibili-cumulative-likes-december-22-tracked-candidates.json",
+  "previousCandidate": {
+    "bvid": "BV1dtnF61Erq",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1dtnF61Erq",
+    "observedAt": "2026-12-22T06:41:57.017Z",
+    "httpStatus": 200,
+    "code": -404,
+    "discoveredTitle": "S 代表什么？【属性咖啡厅 OP AI换人复刻｜五位女主×五个模型】",
+    "status": "source-unavailable",
+    "likes": null,
+    "searchIndex": {
+      "url": "https://search.bilibili.com/zh-Hans/all?keyword=Kanasuke_%20%E5%B1%9E%E6%80%A7%E5%92%96%E5%95%A1%E5%8E%85%20AI%E6%8D%A2%E4%BA%BA&order=pubdate",
+      "title": "S 代表什么？【属性咖啡厅 OP AI换人复刻｜五位女主×五个模型】",
+      "publisher": "Kanasuke_",
+      "publisherUrl": "https://space.bilibili.com/3546761083751172",
+      "httpStatus": 200,
+      "observedAt": "2026-11-29T17:21:06.674Z",
+      "htmlSha256": "7bd0b2e6fabbe917ea7a9ed5da97465f017295a855811b96422ff5ba0ccc1b0a"
+    },
+    "publicPage": {
+      "url": "https://www.bilibili.com/video/BV1dtnF61Erq/",
+      "finalUrl": "https://www.bilibili.com/video/BV1dtnF61Erq/",
+      "httpStatus": 412,
+      "accessedAt": "2026-11-28T15:04:26.809Z",
+      "title": "出错啦! - bilibili.com",
+      "outcome": "restricted"
+    },
+    "discoveryUrl": "https://search.bilibili.com/zh-Hans/all?keyword=AI%E5%A8%98%20OP%20%E4%BA%8C%E5%88%9B&order=pubdate",
+    "discoveredAt": "2026-11-20T15:08:28.956Z",
+    "previousEvidence": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-tracked-pending-candidates.json",
+    "previousObservedAt": "2026-12-19T12:43:26.820Z"
+  },
+  "firstCheck": {
+    "observedAt": "2026-12-26T08:20:03.759Z",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1dtnF61Erq",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "S 代表什么？【属性咖啡厅 OP AI换人复刻｜五位女主×五个模型】",
+    "publisher": "Kanasuke_",
+    "publisherId": 3546761083751172,
+    "likes": 642
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "Kanasuke_",
+      "url": "https://space.bilibili.com/3546761083751172"
+    },
+    {
+      "role": "character-design",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    },
+    {
+      "role": "song-author-release",
+      "title": "ブレンド・A · Blend A · ぼなぺてぃーと♡S",
+      "url": "https://online.aniplex.co.jp/itemCbdoVPrZ.html"
+    },
+    {
+      "role": "original-song-credits",
+      "title": "OP主題歌決定！ | ニュース | アニプレックス オフィシャルサイト",
+      "url": "https://www.aniplex.co.jp/news/detail/?id=44836"
+    }
+  ],
+  "songRelease": {
+    "id": "bon-appetit-s-blend-a",
+    "recording": {
+      "credit": "ブレンド・A · Blend A",
+      "url": "https://online.aniplex.co.jp/itemCbdoVPrZ.html"
+    },
+    "official": {
+      "url": "https://www.aniplex.co.jp/news/detail/?id=44836",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T08:27:43.169Z",
+      "sourceSha256": "024fc59b691c43cc29a409dabbf46f088f376e5e33328d1873b305c422f111cd",
+      "title": "OP主題歌決定！ | ニュース | アニプレックス オフィシャルサイト",
+      "matched": [
+        "ぼなぺてぃーと",
+        "ブレンド・A"
+      ]
+    },
+    "jacket": {
+      "publication": "https://online.aniplex.co.jp/itemCbdoVPrZ.html",
+      "documentUrl": "https://online.aniplex.co.jp/itemCbdoVPrZ.html",
+      "httpStatus": 200,
+      "observedAt": "2026-12-26T08:30:59.586Z",
+      "htmlSha256": "f931b9bf4c82736aaf13e9f440153865e2360c55c172e409aed76fe9b4170fc9",
+      "pageTitle": "ぼなぺてぃーと♡Ｓ／デタラメなマイナスとプラスにおけるブレンド考",
+      "coverKind": "release",
+      "declaredImage": "https://online.aniplex.co.jp/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw65683fd7/items/items2000/2565/contents/8606.jpg",
+      "declaredVia": "page-image",
+      "imageUrl": "https://online.aniplex.co.jp/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw65683fd7/items/items2000/2565/contents/8606.jpg",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-26T08:31:19.423Z",
+      "width": 560,
+      "height": 560,
+      "bytes": 272549,
+      "sha256": "f12d6bce0f4a56ddba41f4f384ce13377a958170433034ba0e8d1ea7089b6bec",
+      "songIds": [
+        "bon-appetit-s-blend-a"
+      ],
+      "title": "ぼなぺてぃーと♡S",
+      "publisher": "ブレンド・A"
+    }
+  },
+  "uploaderStatement": "The uploader describes this as noncommercial fan work. No item-specific reuse permission from the underlying rights holders was verified."
+}

@@ -1,0 +1,93 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1ka446JEsY/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ka446JEsY",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T08:21:24.118Z",
+  "scope": "Official upload identity, publisher, timestamp, description credits and declared cover verified in isolated headless Chrome. No audiovisual stream was requested. Observed artwork carries source-link-only usage.",
+  "sourceSha256": "7e1c4a81b26c4d4107328d5cc675114d3e07e4562840dc52546ada0fc5d4fff2",
+  "descriptionSha256": "6b0168a5bf4c06f61af1cad0658dc21690e17e5fb91cb0b058ed18f0c854b03a",
+  "metadata": {
+    "bvid": "BV1ka446JEsY",
+    "title": "【7月新番/DS×Claude】街角AI娘",
+    "owner": {
+      "name": "克洛涅斯",
+      "mid": 19510643
+    },
+    "pubdate": 1793865915,
+    "duration": 92,
+    "firstPageTitle": "【7月新番/DS×Claude】街角AI娘"
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/73dc37f3e5d03ffc1ad0187d01349c43cecc548a.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T08:21:24.297Z",
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "bytes": 324990,
+    "sha256": "01821bb632ba69f3cc30891acfc2b0e84d7ca6cc851d6c8f3aecdcf62293bae2"
+  },
+  "previousCandidateArchive": "content/research/2026-12-22/bilibili-cumulative-likes-december-22-tracked-candidates.json",
+  "previousCandidate": {
+    "bvid": "BV1ka446JEsY",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ka446JEsY",
+    "observedAt": "2026-12-22T06:41:58.585Z",
+    "httpStatus": 200,
+    "code": -404,
+    "discoveredTitle": "【7月新番/DS×Claude】街角AI娘",
+    "status": "source-unavailable",
+    "likes": null,
+    "searchIndex": {
+      "url": "https://search.bilibili.com/zh-Hans/all?keyword=%E8%A1%97%E8%A7%92AI%E5%A8%98%20DeepSeek%20Claude&order=pubdate",
+      "title": "【7月新番/DS×Claude】街角AI娘",
+      "observedAt": "2026-11-26T05:50:57.804Z",
+      "httpStatus": 200,
+      "publisher": "克洛涅斯",
+      "publisherUrl": "https://space.bilibili.com/19510643",
+      "htmlSha256": "29737c60daf48c76c093b1236a861ee37bee3555c648f533f075059483501fd6"
+    },
+    "publicPage": {
+      "url": "https://www.bilibili.com/video/BV1ka446JEsY/",
+      "finalUrl": "https://www.bilibili.com/video/BV1ka446JEsY/",
+      "httpStatus": 412,
+      "accessedAt": "2026-11-28T15:04:25.622Z",
+      "title": "出错啦! - bilibili.com",
+      "outcome": "restricted"
+    },
+    "previousEvidence": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-tracked-pending-candidates.json",
+    "previousObservedAt": "2026-12-19T12:43:28.616Z"
+  },
+  "firstCheck": {
+    "observedAt": "2026-12-26T08:20:05.003Z",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ka446JEsY",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "【7月新番/DS×Claude】街角AI娘",
+    "publisher": "克洛涅斯",
+    "publisherId": 19510643,
+    "likes": 176
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "克洛涅斯",
+      "url": "https://space.bilibili.com/19510643"
+    },
+    {
+      "role": "adapted-from",
+      "title": "まちカドまぞく · TBS",
+      "url": "https://www.tbs.co.jp/anime/machikado/1st/goods/cd.html"
+    }
+  ],
+  "workReference": {
+    "url": "https://www.tbs.co.jp/anime/machikado/1st/goods/cd.html",
+    "retainedSourceEvidence": {
+      "path": "content/research/2026-11-27/pending-track-machikado-tangent.json",
+      "sha256": "6fcc09801ebe469cfa155fd7c2275493967aca3fdd3579b42fe6e86e1e2f51b2",
+      "kind": "browser-metadata-extract"
+    },
+    "basis": "Uploader names the setting of the work."
+  }
+}

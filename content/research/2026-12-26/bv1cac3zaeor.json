@@ -1,0 +1,69 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1CaC3zAEoR/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1CaC3zAEoR",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T08:21:19.151Z",
+  "scope": "Official upload identity, publisher, timestamp, description credits and declared cover verified in isolated headless Chrome. No audiovisual stream was requested. Observed artwork carries source-link-only usage.",
+  "sourceSha256": "80b05aa5196e60f5a28026138d61c4d7da114e9ab30c0b02e12a349483c64a1f",
+  "descriptionSha256": "5a02cbc2c83188548a2c66238f7365dc626ef48247a1e9b1b3bb237beb4689df",
+  "metadata": {
+    "bvid": "BV1CaC3zAEoR",
+    "title": "【It's MyAI!!!!!】｜Claude大小姐雨夜退团",
+    "owner": {
+      "name": "蛤蟆凉凉",
+      "mid": 351576133
+    },
+    "pubdate": 1796557161,
+    "duration": 150,
+    "firstPageTitle": "【It's MyAI!!!!!】｜Claude大小姐雨夜退团"
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/e29af3b93405eb1457c439d8f5e90950a22f3f1e.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T08:21:19.558Z",
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "bytes": 586848,
+    "sha256": "70ef29e335c1c7d0b6d998d55c9513cb83561e5f67ae3c8333b8e379959dbff9"
+  },
+  "previousCandidateArchive": "content/research/2026-12-22/bilibili-cumulative-likes-december-22-tracked-candidates.json",
+  "previousCandidate": {
+    "bvid": "BV1CaC3zAEoR",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1CaC3zAEoR",
+    "observedAt": "2026-12-22T06:41:55.514Z",
+    "httpStatus": 200,
+    "code": -404,
+    "status": "source-unavailable",
+    "likes": null,
+    "discoveredTitle": "【It's MyAI!!!!!】｜Claude大小姐雨夜退团",
+    "searchIndex": {
+      "url": "https://search.bilibili.com/all?keyword=Claude%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E5%8A%A8%E7%94%BB&order=pubdate",
+      "observedAt": "2026-12-11T07:13:17.775Z",
+      "httpStatus": 200,
+      "htmlSha256": "c39476a34b2a59993bba821dc04df8c4b154006b72e71aa01594318140b90cc4",
+      "title": "【It's MyAI!!!!!】｜Claude大小姐雨夜退团"
+    },
+    "previousEvidence": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-tracked-pending-candidates.json",
+    "previousObservedAt": "2026-12-19T12:43:25.188Z"
+  },
+  "firstCheck": {
+    "observedAt": "2026-12-26T08:20:02.515Z",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1CaC3zAEoR",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "【It's MyAI!!!!!】｜Claude大小姐雨夜退团",
+    "publisher": "蛤蟆凉凉",
+    "publisherId": 351576133,
+    "likes": 7
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "蛤蟆凉凉",
+      "url": "https://space.bilibili.com/351576133"
+    }
+  ]
+}

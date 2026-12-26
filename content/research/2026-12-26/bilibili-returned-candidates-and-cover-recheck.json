@@ -1,0 +1,981 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "scope": "Cover and source metadata recheck for previously catalogued work. Like observations for existing entries follow the separate scheduled refresh.",
+  "previousCandidateArchive": {
+    "path": "content/research/2026-12-22/bilibili-cumulative-likes-december-22-tracked-candidates.json",
+    "sha256": "8aff128085d83be2dd30b43eccd08a467290f264afc1330c8fa94afeb6170097",
+    "kind": "browser-metadata-extract"
+  },
+  "likesEvidence": {
+    "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-recovered-candidates.json",
+    "sha256": "0d34bc2eee3a34325c750821eb4adc78ed09fe6c0c105b9565fdb5c3b9cbaff5",
+    "kind": "browser-metadata-extract"
+  },
+  "coverRechecks": [
+    {
+      "previous": {
+        "bvid": "BV1iR1TzmEis",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1iR1TzmEis",
+        "observedAt": "2026-12-25T05:21:25.585Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      },
+      "current": {
+        "bvid": "BV1iR1TzmEis",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1iR1TzmEis",
+        "observedAt": "2026-12-26T08:21:33.363Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      }
+    },
+    {
+      "previous": {
+        "bvid": "BV1tV1MzvEuq",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tV1MzvEuq",
+        "observedAt": "2026-12-26T05:15:11.596Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      },
+      "current": {
+        "bvid": "BV1tV1MzvEuq",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tV1MzvEuq",
+        "observedAt": "2026-12-26T08:21:34.102Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      }
+    },
+    {
+      "previous": {
+        "bvid": "BV1ei4865Ewc",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ei4865Ewc",
+        "observedAt": "2026-12-25T05:21:26.548Z",
+        "httpStatus": 200,
+        "code": -404,
+        "sourceSha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a",
+        "reason": "source-unavailable"
+      },
+      "current": {
+        "bvid": "BV1ei4865Ewc",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ei4865Ewc",
+        "observedAt": "2026-12-26T08:21:34.837Z",
+        "httpStatus": 200,
+        "code": -404,
+        "sourceSha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a",
+        "reason": "source-unavailable"
+      }
+    },
+    {
+      "previous": {
+        "bvid": "BV1zpx967EKJ",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zpx967EKJ",
+        "observedAt": "2026-12-25T05:21:27.087Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      },
+      "current": {
+        "bvid": "BV1zpx967EKJ",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zpx967EKJ",
+        "observedAt": "2026-12-26T08:21:35.612Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      }
+    },
+    {
+      "previous": {
+        "bvid": "BV1gBHb6xEnQ",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1gBHb6xEnQ",
+        "observedAt": "2026-12-25T05:21:27.621Z",
+        "httpStatus": 200,
+        "code": 62012,
+        "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+        "reason": "source-unavailable"
+      },
+      "current": {
+        "bvid": "BV1gBHb6xEnQ",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1gBHb6xEnQ",
+        "observedAt": "2026-12-26T08:21:36.324Z",
+        "httpStatus": 200,
+        "code": 62012,
+        "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+        "reason": "source-unavailable"
+      }
+    },
+    {
+      "previous": {
+        "bvid": "BV1Y1ysz9EZz",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Y1ysz9EZz",
+        "observedAt": "2026-12-25T05:21:28.229Z",
+        "httpStatus": 200,
+        "code": -404,
+        "sourceSha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a",
+        "reason": "source-unavailable"
+      },
+      "current": {
+        "bvid": "BV1Y1ysz9EZz",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Y1ysz9EZz",
+        "observedAt": "2026-12-26T08:21:37.121Z",
+        "httpStatus": 200,
+        "code": 0,
+        "sourceSha256": "df6a05ef04855182913e99dc316d6292ee5d617c5f413cdf6747cec0ddaf8ed9",
+        "reason": "source-restored",
+        "image": {
+          "url": "https://i2.hdslb.com/bfs/archive/2d5434963eb8449c83eed0963c5341fd87b05d30.jpg",
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T08:21:37.187Z",
+          "width": 1909,
+          "height": 1073,
+          "format": "jpeg",
+          "bytes": 211076,
+          "sha256": "6f066fcb037250cc9c3c4639d830e90aca71c710d6988cc217aca8ddc20325a4"
+        },
+        "descriptionSha256": "f9088ebabafecc324a7d8056841a8a3e51fde4e744bb96a7228c61c5a81bcd89",
+        "credits": [
+          {
+            "role": "uploader-profile",
+            "title": "清风舞月Lunar_Flirt",
+            "url": "https://space.bilibili.com/1953461850"
+          },
+          {
+            "role": "song-author-release",
+            "title": "サカナクション",
+            "url": "https://sakanaction.jp/feature/adapt_concept_album"
+          },
+          {
+            "role": "rvc-model-credit",
+            "title": "星落落_oi",
+            "url": "https://space.bilibili.com/30584746"
+          }
+        ],
+        "originalRelease": {
+          "url": "https://sakanaction.jp/feature/adapt_concept_album",
+          "httpStatus": 200,
+          "accessedAt": "2026-12-26T08:27:46.796Z",
+          "sourceSha256": "b35ba346a0fa7830cde43b1087d83a9007033c21febb5fd8207687432708efbd",
+          "title": "コンセプト・アルバム「アダプト」",
+          "matched": [
+            "月の椀"
+          ]
+        },
+        "catalogueEvidence": {
+          "path": "content/research/2026-11-27/bv1y1ysz9ezz.json",
+          "sha256": "830fda66ef92e43eb43eae2a9bdf3cf7a0b50d9b59893a5204c2290d15d30007",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "previous": {
+        "bvid": "BV1nqWh6QEXZ",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1nqWh6QEXZ",
+        "observedAt": "2026-12-25T05:21:28.782Z",
+        "httpStatus": 200,
+        "code": 62012,
+        "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+        "reason": "source-unavailable"
+      },
+      "current": {
+        "bvid": "BV1nqWh6QEXZ",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1nqWh6QEXZ",
+        "observedAt": "2026-12-26T08:21:37.913Z",
+        "httpStatus": 200,
+        "code": 62012,
+        "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+        "reason": "source-unavailable"
+      }
+    },
+    {
+      "previous": {
+        "bvid": "BV1q8HM63ES4",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1q8HM63ES4",
+        "observedAt": "2026-12-26T05:54:22.385Z",
+        "httpStatus": 200,
+        "code": 62012,
+        "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+        "reason": "source-unavailable"
+      },
+      "current": {
+        "bvid": "BV1q8HM63ES4",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1q8HM63ES4",
+        "observedAt": "2026-12-26T08:21:38.661Z",
+        "httpStatus": 200,
+        "code": 62012,
+        "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+        "reason": "source-unavailable"
+      }
+    },
+    {
+      "previous": {
+        "bvid": "BV1o5sR6mE6F",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1o5sR6mE6F",
+        "observedAt": "2026-12-26T05:15:14.575Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      },
+      "current": {
+        "bvid": "BV1o5sR6mE6F",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1o5sR6mE6F",
+        "observedAt": "2026-12-26T08:21:39.418Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      }
+    },
+    {
+      "previous": {
+        "bvid": "BV1pgam69EnL",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1pgam69EnL",
+        "observedAt": "2026-12-26T05:15:16.315Z",
+        "httpStatus": 200,
+        "code": 62012,
+        "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+        "reason": "source-unavailable"
+      },
+      "current": {
+        "bvid": "BV1pgam69EnL",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1pgam69EnL",
+        "observedAt": "2026-12-26T08:21:40.126Z",
+        "httpStatus": 200,
+        "code": 62012,
+        "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+        "reason": "source-unavailable"
+      }
+    },
+    {
+      "previous": {
+        "bvid": "BV1yAWq6uEzU",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yAWq6uEzU",
+        "observedAt": "2026-12-26T05:15:17.885Z",
+        "httpStatus": 200,
+        "code": -404,
+        "sourceSha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a",
+        "reason": "source-unavailable"
+      },
+      "current": {
+        "bvid": "BV1yAWq6uEzU",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yAWq6uEzU",
+        "observedAt": "2026-12-26T08:21:40.871Z",
+        "httpStatus": 200,
+        "code": -404,
+        "sourceSha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a",
+        "reason": "source-unavailable"
+      }
+    },
+    {
+      "previous": {
+        "bvid": "BV1q4px6FE9u",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1q4px6FE9u",
+        "observedAt": "2026-12-25T05:21:31.521Z",
+        "httpStatus": 200,
+        "code": 62012,
+        "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+        "reason": "source-unavailable"
+      },
+      "current": {
+        "bvid": "BV1q4px6FE9u",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1q4px6FE9u",
+        "observedAt": "2026-12-26T08:21:41.600Z",
+        "httpStatus": 200,
+        "code": 62012,
+        "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+        "reason": "source-unavailable"
+      }
+    },
+    {
+      "previous": {
+        "bvid": "BV131s66wEgg",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV131s66wEgg",
+        "observedAt": "2026-12-25T05:21:30.428Z",
+        "httpStatus": 200,
+        "code": 62012,
+        "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+        "reason": "source-unavailable"
+      },
+      "current": {
+        "bvid": "BV131s66wEgg",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV131s66wEgg",
+        "observedAt": "2026-12-26T08:21:42.332Z",
+        "httpStatus": 200,
+        "code": 62012,
+        "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+        "reason": "source-unavailable"
+      }
+    },
+    {
+      "previous": {
+        "bvid": "BV19t1pzHEzK",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV19t1pzHEzK",
+        "observedAt": "2026-12-26T05:54:23.267Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      },
+      "current": {
+        "bvid": "BV19t1pzHEzK",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV19t1pzHEzK",
+        "observedAt": "2026-12-26T08:21:43.109Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      }
+    },
+    {
+      "previous": {
+        "bvid": "BV1hdpC6PETf",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hdpC6PETf",
+        "observedAt": "2026-12-25T05:21:30.964Z",
+        "httpStatus": 200,
+        "code": 62012,
+        "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+        "reason": "source-unavailable"
+      },
+      "current": {
+        "bvid": "BV1hdpC6PETf",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hdpC6PETf",
+        "observedAt": "2026-12-26T08:21:43.854Z",
+        "httpStatus": 200,
+        "code": 62012,
+        "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+        "reason": "source-unavailable"
+      }
+    },
+    {
+      "previous": {
+        "bvid": "BV1AAnt6qEek",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1AAnt6qEek",
+        "observedAt": "2026-12-26T05:54:24.165Z",
+        "httpStatus": 200,
+        "code": 62012,
+        "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+        "reason": "source-unavailable"
+      },
+      "current": {
+        "bvid": "BV1AAnt6qEek",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1AAnt6qEek",
+        "observedAt": "2026-12-26T08:21:44.600Z",
+        "httpStatus": 200,
+        "code": 62012,
+        "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+        "reason": "source-unavailable"
+      }
+    },
+    {
+      "previous": {
+        "bvid": "BV1Q24p6WERi",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Q24p6WERi",
+        "observedAt": "2026-12-26T05:54:25.055Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      },
+      "current": {
+        "bvid": "BV1Q24p6WERi",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Q24p6WERi",
+        "observedAt": "2026-12-26T08:21:45.364Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      }
+    },
+    {
+      "previous": {
+        "bvid": "BV1Dw4n61EsW",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Dw4n61EsW",
+        "observedAt": "2026-12-26T05:54:25.949Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      },
+      "current": {
+        "bvid": "BV1Dw4n61EsW",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Dw4n61EsW",
+        "observedAt": "2026-12-26T08:21:46.115Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      }
+    },
+    {
+      "previous": {
+        "bvid": "BV1fasg6tEfp",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fasg6tEfp",
+        "observedAt": "2026-12-26T05:54:26.833Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      },
+      "current": {
+        "bvid": "BV1fasg6tEfp",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fasg6tEfp",
+        "observedAt": "2026-12-26T08:21:46.837Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      }
+    },
+    {
+      "previous": {
+        "bvid": "BV1p1yGzKEBt",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1p1yGzKEBt",
+        "observedAt": "2026-12-26T05:54:15.383Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      },
+      "current": {
+        "bvid": "BV1p1yGzKEBt",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1p1yGzKEBt",
+        "observedAt": "2026-12-26T08:21:47.615Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      }
+    },
+    {
+      "previous": {
+        "bvid": "BV1m64q69EnP",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1m64q69EnP",
+        "observedAt": "2026-12-26T05:15:13.089Z",
+        "httpStatus": 200,
+        "code": 62012,
+        "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+        "reason": "source-unavailable"
+      },
+      "current": {
+        "bvid": "BV1m64q69EnP",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1m64q69EnP",
+        "observedAt": "2026-12-26T08:21:48.458Z",
+        "httpStatus": 200,
+        "code": 62012,
+        "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+        "reason": "source-unavailable"
+      }
+    },
+    {
+      "previous": {
+        "bvid": "BV1EuydzSEuE",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1EuydzSEuE",
+        "observedAt": "2026-12-26T05:54:27.730Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      },
+      "current": {
+        "bvid": "BV1EuydzSEuE",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1EuydzSEuE",
+        "observedAt": "2026-12-26T08:21:49.195Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      }
+    },
+    {
+      "previous": {
+        "bvid": "BV1fU4H6AERh",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fU4H6AERh",
+        "observedAt": "2026-12-26T05:54:28.750Z",
+        "httpStatus": 200,
+        "code": 62012,
+        "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+        "reason": "source-unavailable"
+      },
+      "current": {
+        "bvid": "BV1fU4H6AERh",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fU4H6AERh",
+        "observedAt": "2026-12-26T08:21:49.910Z",
+        "httpStatus": 200,
+        "code": 62012,
+        "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+        "reason": "source-unavailable"
+      }
+    },
+    {
+      "previous": {
+        "bvid": "BV17csA6iE6k",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV17csA6iE6k",
+        "observedAt": "2026-12-26T05:54:29.833Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      },
+      "current": {
+        "bvid": "BV17csA6iE6k",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV17csA6iE6k",
+        "observedAt": "2026-12-26T08:21:50.659Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      }
+    },
+    {
+      "previous": {
+        "bvid": "BV1JN1tzkEbc",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1JN1tzkEbc",
+        "observedAt": "2026-12-26T05:54:30.726Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      },
+      "current": {
+        "bvid": "BV1JN1tzkEbc",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1JN1tzkEbc",
+        "observedAt": "2026-12-26T08:21:51.411Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      }
+    }
+  ],
+  "releaseSources": [
+    {
+      "id": "kimi-ni-furete-riko-azuna",
+      "recording": {
+        "credit": "安月名莉子 · Riko Azuna",
+        "url": "https://yagakimi.com/products/music.html"
+      },
+      "official": {
+        "url": "https://yagakimi.com/products/music.html",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-26T08:26:25.083Z",
+        "sourceSha256": "6e516037a7ca153fe5e433f03b4bf79ba7663102aec9e41f9c1dc04f07edf1b7",
+        "title": "音楽商品｜TVアニメ「やがて君になる」公式サイト",
+        "matched": [
+          "君にふれて",
+          "安月名莉子"
+        ]
+      },
+      "jacket": {
+        "publication": "https://yagakimi.com/products/music.html",
+        "documentUrl": "https://yagakimi.com/products/music.html",
+        "httpStatus": 200,
+        "observedAt": "2026-12-26T08:26:25.083Z",
+        "htmlSha256": "6e516037a7ca153fe5e433f03b4bf79ba7663102aec9e41f9c1dc04f07edf1b7",
+        "pageTitle": "音楽商品｜TVアニメ「やがて君になる」公式サイト",
+        "coverKind": "release",
+        "declaredImage": "https://yagakimi.com/assets/music/op.png",
+        "declaredVia": "page-image",
+        "imageUrl": "https://yagakimi.com/assets/music/op.png",
+        "imageHttpStatus": 200,
+        "imageObservedAt": "2026-12-26T08:29:45.433Z",
+        "width": 375,
+        "height": 375,
+        "bytes": 178324,
+        "sha256": "88debdf19d600985ffac5dd261702c0ed0a40e915dede636c02530fbb0b9a000",
+        "songIds": [
+          "kimi-ni-furete-riko-azuna"
+        ],
+        "title": "君にふれて",
+        "publisher": "安月名莉子"
+      }
+    },
+    {
+      "id": "reunion-claris",
+      "recording": {
+        "credit": "ClariS",
+        "url": "https://www.oreimo-anime.com/music/index.html"
+      },
+      "official": {
+        "url": "https://www.oreimo-anime.com/music/index.html",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-26T08:26:32.274Z",
+        "sourceSha256": "d3cdb9940a7b4fe1f10077d50d0a1122d5541d6d188e91e9a3c32aae065626ac",
+        "title": "「俺の妹がこんなに可愛いわけがない。」",
+        "matched": [
+          "reunion",
+          "ClariS"
+        ]
+      },
+      "jacket": {
+        "publication": "https://www.oreimo-anime.com/music/index.html",
+        "documentUrl": "https://www.oreimo-anime.com/music/index.html",
+        "httpStatus": 200,
+        "observedAt": "2026-12-26T08:26:32.274Z",
+        "htmlSha256": "d3cdb9940a7b4fe1f10077d50d0a1122d5541d6d188e91e9a3c32aae065626ac",
+        "pageTitle": "「俺の妹がこんなに可愛いわけがない。」",
+        "coverKind": "release",
+        "declaredImage": "https://www.oreimo-anime.com/music/img/op_jk1.jpg",
+        "declaredVia": "page-image",
+        "imageUrl": "https://www.oreimo-anime.com/music/img/op_jk1.jpg",
+        "imageHttpStatus": 200,
+        "imageObservedAt": "2026-12-26T08:29:43.126Z",
+        "width": 186,
+        "height": 210,
+        "bytes": 42768,
+        "sha256": "2910f80d496c37c42f445936d564e283dd9ab69f131e7c62d2252599d6490d37",
+        "songIds": [
+          "reunion-claris"
+        ],
+        "title": "reunion",
+        "publisher": "ClariS"
+      }
+    },
+    {
+      "id": "irony-claris",
+      "recording": {
+        "credit": "ClariS",
+        "url": "https://www.oreimo-anime.com/1st/music/"
+      },
+      "official": {
+        "url": "https://www.oreimo-anime.com/1st/music/",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-26T08:26:32.349Z",
+        "sourceSha256": "bf184cde15c720595856363a2f752f7bff396b16480e69b1f8f80e20f746b92e",
+        "title": "音楽 | 「俺の妹がこんなに可愛いわけがない」アニメ公式サイト",
+        "matched": [
+          "irony",
+          "ClariS"
+        ]
+      },
+      "jacket": {
+        "publication": "https://www.oreimo-anime.com/1st/music/",
+        "documentUrl": "https://www.oreimo-anime.com/1st/music/",
+        "httpStatus": 200,
+        "observedAt": "2026-12-26T08:26:32.349Z",
+        "htmlSha256": "bf184cde15c720595856363a2f752f7bff396b16480e69b1f8f80e20f746b92e",
+        "pageTitle": "音楽 | 「俺の妹がこんなに可愛いわけがない」アニメ公式サイト",
+        "coverKind": "release",
+        "declaredImage": "https://www.oreimo-anime.com/1st/music/img/op_a.jpg",
+        "declaredVia": "page-image",
+        "imageUrl": "https://www.oreimo-anime.com/1st/music/img/op_a.jpg",
+        "imageHttpStatus": 200,
+        "imageObservedAt": "2026-12-26T08:29:41.984Z",
+        "width": 150,
+        "height": 168,
+        "bytes": 22210,
+        "sha256": "cb1d72ef9db2e3acba31c03ab02a8964d99e207c89a135bece8b4f2ed58f2e7e",
+        "songIds": [
+          "irony-claris"
+        ],
+        "title": "irony",
+        "publisher": "ClariS"
+      }
+    },
+    {
+      "id": "koi-gen-hoshino",
+      "recording": {
+        "credit": "星野源 · Gen Hoshino",
+        "url": "https://www.hoshinogen.com/works/detail/?id=25"
+      },
+      "official": {
+        "url": "https://www.hoshinogen.com/special/koi/",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-26T08:26:26.722Z",
+        "sourceSha256": "7b021720fb199be5e5c8b7d0fe0f40a3e2735f5c650fa606152adf6dfba35978",
+        "title": "星野源『恋』 - 特設サイト",
+        "matched": [
+          "恋",
+          "星野源",
+          "逃げるは恥だが役に立つ"
+        ]
+      },
+      "jacket": {
+        "publication": "https://www.hoshinogen.com/works/detail/?id=25",
+        "documentUrl": "https://www.hoshinogen.com/works/detail/?id=25",
+        "httpStatus": 200,
+        "observedAt": "2026-12-26T08:26:27.549Z",
+        "htmlSha256": "4624d8ec2818cc53ac282e45425633aaaf95605d7c845117ccc60515dfdce255",
+        "pageTitle": "恋 | WORKS | 星野源 オフィシャルサイト",
+        "coverKind": "release",
+        "declaredImage": "https://www.hoshinogen.com/image.php?wiid=47",
+        "declaredVia": "open-graph-image",
+        "imageUrl": "https://www.hoshinogen.com/image.php?wiid=47",
+        "imageHttpStatus": 200,
+        "imageObservedAt": "2026-12-26T08:29:50.091Z",
+        "width": 800,
+        "height": 699,
+        "bytes": 68216,
+        "sha256": "8d33ec3e5211415ddd5ab8fb04915a7086f718689ca1a6f24a271ff8cb5ad388",
+        "songIds": [
+          "koi-gen-hoshino"
+        ],
+        "title": "恋",
+        "publisher": "星野源"
+      }
+    },
+    {
+      "id": "bon-appetit-s-blend-a",
+      "recording": {
+        "credit": "ブレンド・A · Blend A",
+        "url": "https://online.aniplex.co.jp/itemCbdoVPrZ.html"
+      },
+      "official": {
+        "url": "https://www.aniplex.co.jp/news/detail/?id=44836",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-26T08:27:43.169Z",
+        "sourceSha256": "024fc59b691c43cc29a409dabbf46f088f376e5e33328d1873b305c422f111cd",
+        "title": "OP主題歌決定！ | ニュース | アニプレックス オフィシャルサイト",
+        "matched": [
+          "ぼなぺてぃーと",
+          "ブレンド・A"
+        ]
+      },
+      "jacket": {
+        "publication": "https://online.aniplex.co.jp/itemCbdoVPrZ.html",
+        "documentUrl": "https://online.aniplex.co.jp/itemCbdoVPrZ.html",
+        "httpStatus": 200,
+        "observedAt": "2026-12-26T08:30:59.586Z",
+        "htmlSha256": "f931b9bf4c82736aaf13e9f440153865e2360c55c172e409aed76fe9b4170fc9",
+        "pageTitle": "ぼなぺてぃーと♡Ｓ／デタラメなマイナスとプラスにおけるブレンド考",
+        "coverKind": "release",
+        "declaredImage": "https://online.aniplex.co.jp/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw65683fd7/items/items2000/2565/contents/8606.jpg",
+        "declaredVia": "page-image",
+        "imageUrl": "https://online.aniplex.co.jp/on/demandware.static/-/Sites-all-master-catalog/ja_JP/dw65683fd7/items/items2000/2565/contents/8606.jpg",
+        "imageHttpStatus": 200,
+        "imageObservedAt": "2026-12-26T08:31:19.423Z",
+        "width": 560,
+        "height": 560,
+        "bytes": 272549,
+        "sha256": "f12d6bce0f4a56ddba41f4f384ce13377a958170433034ba0e8d1ea7089b6bec",
+        "songIds": [
+          "bon-appetit-s-blend-a"
+        ],
+        "title": "ぼなぺてぃーと♡S",
+        "publisher": "ブレンド・A"
+      }
+    },
+    {
+      "id": "bravely-you-lia",
+      "recording": {
+        "credit": "Lia",
+        "url": "https://s.awa.fm/album/d9a76ea3b312b26aa983"
+      },
+      "official": {
+        "url": "https://charlotte-anime.jp/sp/music/op/",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-26T08:26:30.480Z",
+        "sourceSha256": "15b42d14025185032a0ae99133c05be9bd9d8048e214bdf2ce50004dd4fc47a7",
+        "title": "Music | TVアニメ「Charlotte(シャーロット)」公式サイト",
+        "matched": [
+          "Lia",
+          "Bravely You"
+        ]
+      },
+      "jacket": {
+        "publication": "https://s.awa.fm/album/d9a76ea3b312b26aa983",
+        "documentUrl": "https://s.awa.fm/album/d9a76ea3b312b26aa983",
+        "httpStatus": 200,
+        "observedAt": "2026-12-26T08:31:33.938Z",
+        "htmlSha256": "41812a030916a5aa17a3a0145126735d5cce31ac3ddb5f75136df5188d6159c8",
+        "pageTitle": "Charlotte Original Soundtrack - アルバム情報 | AWA",
+        "coverKind": "release",
+        "declaredImage": "https://pimg.awa.io/v2/jacket/d9a76ea3b312b26aa983.w630.h630.v1792993075.jpg",
+        "declaredVia": "open-graph-image",
+        "imageUrl": "https://pimg.awa.io/v2/jacket/d9a76ea3b312b26aa983.w630.h630.v1792993075.jpg",
+        "imageHttpStatus": 200,
+        "imageObservedAt": "2026-12-26T08:31:42.079Z",
+        "width": 800,
+        "height": 800,
+        "bytes": 431337,
+        "sha256": "e992b2b39a26ad0ca15c0aaee0b8e5c60c3c58dd25e280fb04e3410af27e902c",
+        "songIds": [
+          "bravely-you-lia"
+        ],
+        "title": "Charlotte Original Soundtrack",
+        "publisher": "VISUAL ARTS / Key"
+      }
+    },
+    {
+      "id": "shin-takarajima-sakanaction",
+      "recording": {
+        "credit": "サカナクション · Sakanaction",
+        "url": "https://sakanaction.jp/news/detail.php?id=619"
+      },
+      "official": {
+        "url": "https://sakanaction.jp/news/detail.php?id=619",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-26T08:26:27.042Z",
+        "sourceSha256": "eb76affa81a22a499018ac42e6c7a565987eaae537c290a3c18a5192cd964e35",
+        "title": "NEWS｜サカナクション公式サイト｜NF member",
+        "matched": [
+          "新宝島",
+          "サカナクション"
+        ]
+      },
+      "jacket": {
+        "publication": "https://sakanaction.jp/news/detail.php?id=619",
+        "documentUrl": "https://sakanaction.jp/news/detail.php?id=619",
+        "httpStatus": 200,
+        "observedAt": "2026-12-26T08:26:27.042Z",
+        "htmlSha256": "eb76affa81a22a499018ac42e6c7a565987eaae537c290a3c18a5192cd964e35",
+        "pageTitle": "NEWS｜サカナクション公式サイト｜NF member",
+        "coverKind": "release",
+        "declaredImage": "https://sakanaction.jp/static/sakanaquarium/contents/information/d7b158075eb1675bf23d4e1c4d3d76eb.jpg",
+        "declaredVia": "page-image",
+        "imageUrl": "https://sakanaction.jp/static/sakanaquarium/contents/information/d7b158075eb1675bf23d4e1c4d3d76eb.jpg",
+        "imageHttpStatus": 200,
+        "imageObservedAt": "2026-12-26T08:29:52.995Z",
+        "width": 500,
+        "height": 496,
+        "bytes": 103273,
+        "sha256": "8b63030bd810124a372e41a6384edfc9e6c1671eb14c8fb1abd328429da26389",
+        "songIds": [
+          "shin-takarajima-sakanaction"
+        ],
+        "title": "新宝島",
+        "publisher": "サカナクション"
+      }
+    },
+    {
+      "id": "azalea-nano-ripe",
+      "recording": {
+        "credit": "nano.RIPE",
+        "url": "https://catalog.bandainamcomusiclive.co.jp/release/67522/"
+      },
+      "official": {
+        "url": "https://catalog.bandainamcomusiclive.co.jp/release/67522/",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-26T08:29:34.333Z",
+        "sourceSha256": "2988b33e1e34c7a41f52ea5f66486ab3307e889ac9f67e140d7e7ce5fc4ec883",
+        "title": "バンダイナムコミュージックライブ　カタログサイト",
+        "matched": [
+          "アザレア",
+          "nano.RIPE",
+          "citrus"
+        ]
+      },
+      "jacket": {
+        "publication": "https://catalog.bandainamcomusiclive.co.jp/release/67522/",
+        "documentUrl": "https://catalog.bandainamcomusiclive.co.jp/release/67522/",
+        "httpStatus": 200,
+        "observedAt": "2026-12-26T08:29:34.333Z",
+        "htmlSha256": "2988b33e1e34c7a41f52ea5f66486ab3307e889ac9f67e140d7e7ce5fc4ec883",
+        "pageTitle": "バンダイナムコミュージックライブ　カタログサイト",
+        "coverKind": "release",
+        "declaredImage": "https://catalog.bandainamcomusiclive.co.jp/wp-content/uploads/2026/04/LACM-14704.jpg",
+        "declaredVia": "page-image",
+        "imageUrl": "https://catalog.bandainamcomusiclive.co.jp/wp-content/uploads/2026/04/LACM-14704.jpg",
+        "imageHttpStatus": 200,
+        "imageObservedAt": "2026-12-26T08:29:39.473Z",
+        "width": 1654,
+        "height": 1654,
+        "bytes": 772749,
+        "sha256": "0bc8133e76e3b555c0a937d56b648abc6154056cf7a5d9a9662644cb55356fc4",
+        "songIds": [
+          "azalea-nano-ripe"
+        ],
+        "title": "アザレア",
+        "publisher": "nano.RIPE"
+      }
+    },
+    {
+      "id": "hitorigoto-claris",
+      "recording": {
+        "credit": "ClariS",
+        "url": "https://eromanga-sensei.com/music/opening/"
+      },
+      "official": {
+        "url": "https://eromanga-sensei.com/music/opening/",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-26T08:26:30.392Z",
+        "sourceSha256": "80086ec47d0c97f7319f9d93572d80ed817f4e8387e2bdefde282f2bad00155d",
+        "title": "Music | エロマンガ先生 | アニメ公式サイト",
+        "matched": [
+          "ヒトリゴト",
+          "ClariS"
+        ]
+      },
+      "jacket": {
+        "publication": "https://eromanga-sensei.com/music/opening/",
+        "documentUrl": "https://eromanga-sensei.com/music/opening/",
+        "httpStatus": 200,
+        "observedAt": "2026-12-26T08:26:30.392Z",
+        "htmlSha256": "80086ec47d0c97f7319f9d93572d80ed817f4e8387e2bdefde282f2bad00155d",
+        "pageTitle": "Music | エロマンガ先生 | アニメ公式サイト",
+        "coverKind": "release",
+        "declaredImage": "https://eromanga-sensei.com/assets/img/music/op_jkt3.png",
+        "declaredVia": "page-image",
+        "imageUrl": "https://eromanga-sensei.com/assets/img/music/op_jkt3.png",
+        "imageHttpStatus": 200,
+        "imageObservedAt": "2026-12-26T08:29:47.775Z",
+        "width": 250,
+        "height": 250,
+        "bytes": 109540,
+        "sha256": "e6690cfd9e178effed0d020ac6839712a236377e730ca26bebd5ee3f45dd088c",
+        "songIds": [
+          "hitorigoto-claris"
+        ],
+        "title": "ヒトリゴト",
+        "publisher": "ClariS"
+      }
+    },
+    {
+      "id": "wasurete-yaranai-kessoku-band",
+      "recording": {
+        "credit": "結束バンド · Kessoku Band",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi_rere/news/detail/?id=62218"
+      },
+      "official": {
+        "url": "https://www.aniplex.co.jp/lineup/bocchi_rere/news/detail/?id=62218",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-26T08:27:43.346Z",
+        "sourceSha256": "edd78faba09c3bf0081e9ad70ca604ca9b7d18a9386e88cd139601f313ac9695",
+        "title": "第12話劇中曲「忘れてやらない」「星座になれたら」配信スタート！リリックビデオ＆ライブ映像も！ | ニュース | 劇場総集編ぼっち・ざ・ろっく！ Re:Re: | アニメ | アニプレックス オフィシャルサイト",
+        "matched": [
+          "忘れてやらない",
+          "結束バンド"
+        ]
+      },
+      "jacket": {
+        "publication": "https://www.aniplex.co.jp/lineup/bocchi_rere/news/detail/?id=62218",
+        "documentUrl": "https://www.aniplex.co.jp/lineup/bocchi_rere/news/detail/?id=62218",
+        "httpStatus": 200,
+        "observedAt": "2026-12-26T08:27:43.346Z",
+        "htmlSha256": "edd78faba09c3bf0081e9ad70ca604ca9b7d18a9386e88cd139601f313ac9695",
+        "pageTitle": "第12話劇中曲「忘れてやらない」「星座になれたら」配信スタート！リリックビデオ＆ライブ映像も！ | ニュース | 劇場総集編ぼっち・ざ・ろっく！ Re:Re: | アニメ | アニプレックス オフィシャルサイト",
+        "coverKind": "release",
+        "declaredImage": "https://www.aniplex.co.jp/lineup/bocchi_rere/news/detail/SYS/CONTENTS/5c47ce04-5ba7-456b-a4a9-8f62be810f0f/w712",
+        "declaredVia": "page-image",
+        "imageUrl": "https://www.aniplex.co.jp/lineup/bocchi_rere/news/detail/SYS/CONTENTS/5c47ce04-5ba7-456b-a4a9-8f62be810f0f/w712",
+        "imageHttpStatus": 200,
+        "imageObservedAt": "2026-12-26T08:31:21.778Z",
+        "width": 712,
+        "height": 401,
+        "bytes": 123928,
+        "sha256": "32f3d3b3fe5cb58c4d47380311ccf0ec412a09686cf14428930cf1b7788a650c",
+        "songIds": [
+          "wasurete-yaranai-kessoku-band"
+        ],
+        "title": "忘れてやらない",
+        "publisher": "結束バンド"
+      }
+    },
+    {
+      "id": "literature-reina-ueda",
+      "recording": {
+        "credit": "上田麗奈 · Reina Ueda",
+        "url": "https://www.youtube.com/watch?v=ufLKDNlLrAQ"
+      },
+      "sourceEvidence": "https://www.youtube.com/watch?v=ufLKDNlLrAQ"
+    }
+  ]
+}

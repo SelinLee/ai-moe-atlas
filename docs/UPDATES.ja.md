@@ -4,6 +4,12 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-26 · 投稿カバーの復旧と原曲の出典
+
+カバー確認待ちの既存25件を調べ直し、清风舞月Lunar_Flirt による「月の椀」の投稿カバー（1909 × 1073）を確認。原曲と RVC モデル作者へのリンクも追加した。「Glass and Slow」の初期投稿版と「後會友期」のカバー版を含む24件は、公式 API の結果に基づき確認日を更新した。[カバー再確認の記録](../content/research/2026-12-26/bilibili-returned-candidates-and-cover-recheck.json)
+
+確認待ちだった Bilibili 投稿18件のうち16件で公式の投稿情報とカバーを確認し、累計いいねランキングは3,004件になった。「肥鱼摇表情包一分钟完整版」と「水星的肥鱼」は引き続き確認待ち。原曲10件と「リテラチュア」の新しい OP 動画を追加した。楽曲の関連付けは投稿の説明、パート名、発売情報に基づく。画像や楽曲は出典へのリンクで案内し、個別の転載許諾は確認待ち。GitHub の3言語版 README は上位10件を掲載する。[公式いいね記録](../content/research/2026-12-26/bilibili-cumulative-likes-december-26-recovered-candidates.json) · [全ランキング](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation) · [楽曲](https://selinlee.github.io/ai-moe-atlas/ja/songs/)
+
 ### 2026年12月26日 · 导演梅林君の「AI × MBTI」2種類の設定画
 
 [通常版](https://aimbti.art/)と[ミニキャラ版](https://aimbti.art/cute)の15・16・22・23番、計8点の原画を確認しました。すべて1536 × 1024の WebP です。通常版の Cursor と Suno は正面・側面・背面の全身図が独立して並んでいます。ほかの6点は設定画として登録しました。作者のページで保存できますが、転載やアイコンの切り出しの許諾は未確認です。8点とも作者の原画にリンクしています。

@@ -1,0 +1,108 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1pLHQ66EXD/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1pLHQ66EXD",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T08:21:28.611Z",
+  "scope": "Official upload identity, publisher, timestamp, description credits and declared cover verified in isolated headless Chrome. No audiovisual stream was requested. Observed artwork carries source-link-only usage.",
+  "sourceSha256": "1c99eca94409996d42262e8b1f49d92223d827ab81681a3736a1dddf1b36aab5",
+  "descriptionSha256": "7feb2e53555e1728bbb466870c7d1a442d811e17ebd16334d2a9c23ec531cf1f",
+  "metadata": {
+    "bvid": "BV1pLHQ66EXD",
+    "title": "【猛男版】新宝岛，但是 大肥鱼",
+    "owner": {
+      "name": "尼古拉不翻车",
+      "mid": 5314885
+    },
+    "pubdate": 1791453458,
+    "duration": 116,
+    "firstPageTitle": "【猛男版】新宝岛，但是 大肥鱼"
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/1e06099b39f97da81c3526c065a0bd520cced33c.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T08:21:28.772Z",
+    "width": 1532,
+    "height": 864,
+    "format": "jpeg",
+    "bytes": 727260,
+    "sha256": "0bf7cf92232e62d847326cbcd3b677fdd7c3f4787f6155650245aa07c0fbd5b4"
+  },
+  "previousCandidateArchive": "content/research/2026-12-22/bilibili-cumulative-likes-december-22-tracked-candidates.json",
+  "previousCandidate": {
+    "bvid": "BV1pLHQ66EXD",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1pLHQ66EXD",
+    "observedAt": "2026-12-22T06:42:01.605Z",
+    "httpStatus": 200,
+    "code": -404,
+    "discoveredTitle": "【猛男版】新宝岛，但是 大肥鱼",
+    "status": "source-unavailable",
+    "likes": null,
+    "previousEvidence": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-tracked-pending-candidates.json",
+    "previousObservedAt": "2026-12-19T12:43:31.794Z"
+  },
+  "firstCheck": {
+    "observedAt": "2026-12-26T08:20:07.853Z",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1pLHQ66EXD",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "【猛男版】新宝岛，但是 大肥鱼",
+    "publisher": "尼古拉不翻车",
+    "publisherId": 5314885,
+    "likes": 4212
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "尼古拉不翻车",
+      "url": "https://space.bilibili.com/5314885"
+    },
+    {
+      "role": "song-author-release",
+      "title": "サカナクション · Sakanaction · 新宝島",
+      "url": "https://sakanaction.jp/news/detail.php?id=619"
+    }
+  ],
+  "songRelease": {
+    "id": "shin-takarajima-sakanaction",
+    "recording": {
+      "credit": "サカナクション · Sakanaction",
+      "url": "https://sakanaction.jp/news/detail.php?id=619"
+    },
+    "official": {
+      "url": "https://sakanaction.jp/news/detail.php?id=619",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T08:26:27.042Z",
+      "sourceSha256": "eb76affa81a22a499018ac42e6c7a565987eaae537c290a3c18a5192cd964e35",
+      "title": "NEWS｜サカナクション公式サイト｜NF member",
+      "matched": [
+        "新宝島",
+        "サカナクション"
+      ]
+    },
+    "jacket": {
+      "publication": "https://sakanaction.jp/news/detail.php?id=619",
+      "documentUrl": "https://sakanaction.jp/news/detail.php?id=619",
+      "httpStatus": 200,
+      "observedAt": "2026-12-26T08:26:27.042Z",
+      "htmlSha256": "eb76affa81a22a499018ac42e6c7a565987eaae537c290a3c18a5192cd964e35",
+      "pageTitle": "NEWS｜サカナクション公式サイト｜NF member",
+      "coverKind": "release",
+      "declaredImage": "https://sakanaction.jp/static/sakanaquarium/contents/information/d7b158075eb1675bf23d4e1c4d3d76eb.jpg",
+      "declaredVia": "page-image",
+      "imageUrl": "https://sakanaction.jp/static/sakanaquarium/contents/information/d7b158075eb1675bf23d4e1c4d3d76eb.jpg",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-26T08:29:52.995Z",
+      "width": 500,
+      "height": 496,
+      "bytes": 103273,
+      "sha256": "8b63030bd810124a372e41a6384edfc9e6c1671eb14c8fb1abd328429da26389",
+      "songIds": [
+        "shin-takarajima-sakanaction"
+      ],
+      "title": "新宝島",
+      "publisher": "サカナクション"
+    }
+  }
+}

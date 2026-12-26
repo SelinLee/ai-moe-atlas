@@ -1,0 +1,127 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1Z4sP6qE77/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Z4sP6qE77",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T08:21:32.510Z",
+  "scope": "Official upload identity, publisher, timestamp, description credits and declared cover verified in isolated headless Chrome. No audiovisual stream was requested. Observed artwork carries source-link-only usage.",
+  "sourceSha256": "f713a7760f8627447a22971cf94088350d21279e6b7e63ca50c4c6494b2816bc",
+  "descriptionSha256": "bff68533d57c10f83890231461c16e65e419db9a37a55d49ae8cf62a50ce69b9",
+  "metadata": {
+    "bvid": "BV1Z4sP6qE77",
+    "title": "【Video 8】忘れてやらない（绝不会忘记）by白栀、大肥鱼、Claude大小姐、Gemini AI娘乐队【AI MV 大赛】",
+    "owner": {
+      "name": "ChatGPT白栀在运营",
+      "mid": 3747573303086589
+    },
+    "pubdate": 1794819815,
+    "duration": 144,
+    "firstPageTitle": "【Video 8】忘れてやらない（绝不会忘记）by白栀、大肥鱼、Claude大小姐、Gemini AI娘乐队【AI MV 大赛】"
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/6455cbcc63fe4c0f51d9cfe6ef45deb4ec048767.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T08:21:32.648Z",
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "bytes": 264801,
+    "sha256": "b1d0835670eddaeb83856e889e07b42eb7037e14b3f5420a443ebed04f0d5d83"
+  },
+  "previousCandidateArchive": "content/research/2026-12-22/bilibili-cumulative-likes-december-22-tracked-candidates.json",
+  "previousCandidate": {
+    "bvid": "BV1Z4sP6qE77",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Z4sP6qE77",
+    "observedAt": "2026-12-22T06:42:07.017Z",
+    "httpStatus": 200,
+    "code": -404,
+    "discoveredTitle": "【Video 8】忘れてやらない（绝不会忘记）by白栀、大肥鱼、Claude大小姐、Gemini AI娘乐队【AI MV 大赛】",
+    "status": "source-unavailable",
+    "likes": null,
+    "discoveryUrl": "https://search.bilibili.com/zh-Hans/all?keyword=Gemini%E5%A8%98%20%E5%8A%A8%E7%94%BB&order=pubdate",
+    "discoveredAt": "2026-11-25T08:20:08.464Z",
+    "searchIndex": {
+      "url": "https://search.bilibili.com/zh-Hans/all?keyword=ChatGPT%E7%99%BD%E6%A0%80%E5%9C%A8%E8%BF%90%E8%90%A5%20%E5%BF%98%E3%82%8C%E3%81%A6%E3%82%84%E3%82%89%E3%81%AA%E3%81%84%20AI%E5%A8%98%E4%B9%90%E9%98%9F&order=pubdate",
+      "title": "【Video 8】忘れてやらない（绝不会忘记）by白栀、大肥鱼、Claude大小姐、Gemini AI娘乐队【AI MV 大赛】",
+      "publisher": "ChatGPT白栀在运营",
+      "publisherUrl": "https://space.bilibili.com/3747573303086589",
+      "httpStatus": 200,
+      "observedAt": "2026-11-28T16:20:17.422Z",
+      "htmlSha256": "ba01681cf8cc3615de06b467ce11fc701e51968bbd709cd9e8a764bbad80a443"
+    },
+    "previousEvidence": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-tracked-pending-candidates.json",
+    "previousObservedAt": "2026-12-19T12:43:36.576Z",
+    "publicPage": {
+      "url": "https://www.bilibili.com/video/BV1Z4sP6qE77/",
+      "finalUrl": "https://www.bilibili.com/video/BV1Z4sP6qE77/",
+      "httpStatus": 412,
+      "accessedAt": "2026-11-28T15:04:30.038Z",
+      "title": "出错啦! - bilibili.com",
+      "outcome": "restricted"
+    }
+  },
+  "firstCheck": {
+    "observedAt": "2026-12-26T08:20:11.605Z",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Z4sP6qE77",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "【Video 8】忘れてやらない（绝不会忘记）by白栀、大肥鱼、Claude大小姐、Gemini AI娘乐队【AI MV 大赛】",
+    "publisher": "ChatGPT白栀在运营",
+    "publisherId": 3747573303086589,
+    "likes": 39
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "ChatGPT白栀在运营",
+      "url": "https://space.bilibili.com/3747573303086589"
+    },
+    {
+      "role": "song-author-release",
+      "title": "結束バンド · Kessoku Band · 忘れてやらない",
+      "url": "https://www.aniplex.co.jp/lineup/bocchi_rere/news/detail/?id=62218"
+    }
+  ],
+  "songRelease": {
+    "id": "wasurete-yaranai-kessoku-band",
+    "recording": {
+      "credit": "結束バンド · Kessoku Band",
+      "url": "https://www.aniplex.co.jp/lineup/bocchi_rere/news/detail/?id=62218"
+    },
+    "official": {
+      "url": "https://www.aniplex.co.jp/lineup/bocchi_rere/news/detail/?id=62218",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T08:27:43.346Z",
+      "sourceSha256": "edd78faba09c3bf0081e9ad70ca604ca9b7d18a9386e88cd139601f313ac9695",
+      "title": "第12話劇中曲「忘れてやらない」「星座になれたら」配信スタート！リリックビデオ＆ライブ映像も！ | ニュース | 劇場総集編ぼっち・ざ・ろっく！ Re:Re: | アニメ | アニプレックス オフィシャルサイト",
+      "matched": [
+        "忘れてやらない",
+        "結束バンド"
+      ]
+    },
+    "jacket": {
+      "publication": "https://www.aniplex.co.jp/lineup/bocchi_rere/news/detail/?id=62218",
+      "documentUrl": "https://www.aniplex.co.jp/lineup/bocchi_rere/news/detail/?id=62218",
+      "httpStatus": 200,
+      "observedAt": "2026-12-26T08:27:43.346Z",
+      "htmlSha256": "edd78faba09c3bf0081e9ad70ca604ca9b7d18a9386e88cd139601f313ac9695",
+      "pageTitle": "第12話劇中曲「忘れてやらない」「星座になれたら」配信スタート！リリックビデオ＆ライブ映像も！ | ニュース | 劇場総集編ぼっち・ざ・ろっく！ Re:Re: | アニメ | アニプレックス オフィシャルサイト",
+      "coverKind": "release",
+      "declaredImage": "https://www.aniplex.co.jp/lineup/bocchi_rere/news/detail/SYS/CONTENTS/5c47ce04-5ba7-456b-a4a9-8f62be810f0f/w712",
+      "declaredVia": "page-image",
+      "imageUrl": "https://www.aniplex.co.jp/lineup/bocchi_rere/news/detail/SYS/CONTENTS/5c47ce04-5ba7-456b-a4a9-8f62be810f0f/w712",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-26T08:31:21.778Z",
+      "width": 712,
+      "height": 401,
+      "bytes": 123928,
+      "sha256": "32f3d3b3fe5cb58c4d47380311ccf0ec412a09686cf14428930cf1b7788a650c",
+      "songIds": [
+        "wasurete-yaranai-kessoku-band"
+      ],
+      "title": "忘れてやらない",
+      "publisher": "結束バンド"
+    }
+  }
+}

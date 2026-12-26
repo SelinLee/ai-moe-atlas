@@ -1,0 +1,130 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV17A4L66EHk/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV17A4L66EHk",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T08:21:16.937Z",
+  "scope": "Official upload identity, publisher, timestamp, description credits and declared cover verified in isolated headless Chrome. No audiovisual stream was requested. Observed artwork carries source-link-only usage.",
+  "sourceSha256": "bedc41ab1214b016962b17757eae5254071e2bd9ee96bcb4384706282365625c",
+  "descriptionSha256": "42ad5528dd475496c18e0a717376b2918f1575c0609ceb9bd03ad4443fba0139",
+  "metadata": {
+    "bvid": "BV17A4L66EHk",
+    "title": "【DeepSeek×Claude】《君にふれて》｜终将成为你OP",
+    "owner": {
+      "name": "Takina142",
+      "mid": 1661162458
+    },
+    "pubdate": 1794013497,
+    "duration": 90,
+    "firstPageTitle": "【DeepSeek×Claude】《君にふれて》｜终将成为你OP"
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/2e946dfe16ae4c98f2057e5986ab8f2c74249e56.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T08:21:17.312Z",
+    "width": 1280,
+    "height": 720,
+    "format": "jpeg",
+    "bytes": 155585,
+    "sha256": "02e22aeff2c35a4fd3264d36647445592500b2db6904e9550b9be82c3e5eb1be"
+  },
+  "previousCandidateArchive": "content/research/2026-12-22/bilibili-cumulative-likes-december-22-tracked-candidates.json",
+  "previousCandidate": {
+    "bvid": "BV17A4L66EHk",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV17A4L66EHk",
+    "observedAt": "2026-12-22T06:41:54.011Z",
+    "httpStatus": 200,
+    "code": -404,
+    "discoveredTitle": "【DeepSeek×Claude】《君にふれて》｜终将成为你OP",
+    "status": "source-unavailable",
+    "likes": null,
+    "searchIndex": {
+      "url": "https://search.bilibili.com/zh-Hans/all?keyword=Takina142%20%E5%90%9B%E3%81%AB%E3%81%B5%E3%82%8C%E3%81%A6%20DeepSeek%20Claude&order=pubdate",
+      "title": "【DeepSeek×Claude】《君にふれて》｜终将成为你OP",
+      "publisher": "Takina142",
+      "publisherUrl": "https://space.bilibili.com/1661162458",
+      "httpStatus": 200,
+      "observedAt": "2026-11-28T16:20:17.420Z",
+      "htmlSha256": "156f6136cc82f291e14625fa0acb4eeee1e385908607b86319085bff8dbf1b9d"
+    },
+    "publicPage": {
+      "url": "https://www.bilibili.com/video/BV17A4L66EHk/",
+      "finalUrl": "https://www.bilibili.com/video/BV17A4L66EHk/",
+      "httpStatus": 412,
+      "accessedAt": "2026-11-28T15:04:29.748Z",
+      "title": "出错啦! - bilibili.com",
+      "outcome": "restricted"
+    },
+    "previousEvidence": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-tracked-pending-candidates.json",
+    "previousObservedAt": "2026-12-19T12:43:23.302Z"
+  },
+  "firstCheck": {
+    "observedAt": "2026-12-26T08:20:01.119Z",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV17A4L66EHk",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "【DeepSeek×Claude】《君にふれて》｜终将成为你OP",
+    "publisher": "Takina142",
+    "publisherId": 1661162458,
+    "likes": 525
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "Takina142",
+      "url": "https://space.bilibili.com/1661162458"
+    },
+    {
+      "role": "character-design",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    },
+    {
+      "role": "song-author-release",
+      "title": "安月名莉子 · Riko Azuna · 君にふれて",
+      "url": "https://yagakimi.com/products/music.html"
+    }
+  ],
+  "songRelease": {
+    "id": "kimi-ni-furete-riko-azuna",
+    "recording": {
+      "credit": "安月名莉子 · Riko Azuna",
+      "url": "https://yagakimi.com/products/music.html"
+    },
+    "official": {
+      "url": "https://yagakimi.com/products/music.html",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T08:26:25.083Z",
+      "sourceSha256": "6e516037a7ca153fe5e433f03b4bf79ba7663102aec9e41f9c1dc04f07edf1b7",
+      "title": "音楽商品｜TVアニメ「やがて君になる」公式サイト",
+      "matched": [
+        "君にふれて",
+        "安月名莉子"
+      ]
+    },
+    "jacket": {
+      "publication": "https://yagakimi.com/products/music.html",
+      "documentUrl": "https://yagakimi.com/products/music.html",
+      "httpStatus": 200,
+      "observedAt": "2026-12-26T08:26:25.083Z",
+      "htmlSha256": "6e516037a7ca153fe5e433f03b4bf79ba7663102aec9e41f9c1dc04f07edf1b7",
+      "pageTitle": "音楽商品｜TVアニメ「やがて君になる」公式サイト",
+      "coverKind": "release",
+      "declaredImage": "https://yagakimi.com/assets/music/op.png",
+      "declaredVia": "page-image",
+      "imageUrl": "https://yagakimi.com/assets/music/op.png",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-26T08:29:45.433Z",
+      "width": 375,
+      "height": 375,
+      "bytes": 178324,
+      "sha256": "88debdf19d600985ffac5dd261702c0ed0a40e915dede636c02530fbb0b9a000",
+      "songIds": [
+        "kimi-ni-furete-riko-azuna"
+      ],
+      "title": "君にふれて",
+      "publisher": "安月名莉子"
+    }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1D9yszEEcM/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1D9yszEEcM",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T08:21:21.202Z",
+  "scope": "Official upload identity, publisher, timestamp, description credits and declared cover verified in isolated headless Chrome. No audiovisual stream was requested. Observed artwork carries source-link-only usage.",
+  "sourceSha256": "2b6495c9c746e1f15080cc2630d2506b8c1050b7b73c0bf21d9e450acf2ce07a",
+  "descriptionSha256": "9bc6097d0139aad5c2d8f8877c9318ee12498676951434e59cdfe158e61215ee",
+  "metadata": {
+    "bvid": "BV1D9yszEEcM",
+    "title": "豆包 和Deepseek大肥鱼版《逃避虽可耻但有用》 【AI MV大赛】",
+    "owner": {
+      "name": "斯图维嘉",
+      "mid": 28506367
+    },
+    "pubdate": 1795182673,
+    "duration": 150,
+    "firstPageTitle": "豆包 和Deepseek大肥鱼版《逃避虽可耻但有用》 恋Dance"
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/57c9ce431d92fcdc925f8207f99ef00f84b90c8d.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T08:21:21.336Z",
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "bytes": 442905,
+    "sha256": "366ad6914a02b95c0c43eea233bbdac6f778ac501b78f76e966f96cf4ad26144"
+  },
+  "previousCandidateArchive": "content/research/2026-12-22/bilibili-cumulative-likes-december-22-tracked-candidates.json",
+  "previousCandidate": {
+    "bvid": "BV1D9yszEEcM",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1D9yszEEcM",
+    "observedAt": "2026-12-22T06:41:57.013Z",
+    "httpStatus": 200,
+    "code": -404,
+    "discoveredTitle": "豆包 和Deepseek大肥鱼版《逃避虽可耻但有用》 【AI MV大赛】",
+    "status": "source-unavailable",
+    "likes": null,
+    "discoveryUrl": "https://search.bilibili.com/zh-Hans/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E8%B1%86%E5%8C%85%20%E5%8E%9F%E5%88%9B%20MV%20%E5%8F%98%E5%A3%B0%20%E6%96%B0%E6%9B%B2&order=pubdate",
+    "discoveredAt": "2026-11-28T15:21:31.703Z",
+    "searchIndex": {
+      "url": "https://search.bilibili.com/zh-Hans/all?keyword=%E6%96%AF%E5%9B%BE%E7%BB%B4%E5%98%89%20%E8%B1%86%E5%8C%85%20Deepseek%20%E9%80%83%E9%81%BF%E8%99%BD%E5%8F%AF%E8%80%BB%E4%BD%86%E6%9C%89%E7%94%A8&order=pubdate",
+      "title": "豆包 和Deepseek大肥鱼版《逃避虽可耻但有用》 【AI MV大赛】",
+      "publisher": "斯图维嘉",
+      "publisherUrl": "https://space.bilibili.com/28506367",
+      "httpStatus": 200,
+      "observedAt": "2026-11-29T17:21:06.621Z",
+      "htmlSha256": "2264288ceb2ef3926ea3654f812c656e4ce113f026caa0d44ee1a59f3a076728"
+    },
+    "publicPage": {
+      "url": "https://www.bilibili.com/video/BV1D9yszEEcM/",
+      "finalUrl": "https://www.bilibili.com/video/BV1D9yszEEcM/",
+      "httpStatus": 412,
+      "accessedAt": "2026-11-29T14:57:35.468Z",
+      "title": "出错啦! - bilibili.com",
+      "outcome": "restricted"
+    },
+    "previousEvidence": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-tracked-pending-candidates.json",
+    "previousObservedAt": "2026-12-19T12:43:26.825Z"
+  },
+  "firstCheck": {
+    "observedAt": "2026-12-26T08:20:03.750Z",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1D9yszEEcM",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "豆包 和Deepseek大肥鱼版《逃避虽可耻但有用》 【AI MV大赛】",
+    "publisher": "斯图维嘉",
+    "publisherId": 28506367,
+    "likes": 28
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "斯图维嘉",
+      "url": "https://space.bilibili.com/28506367"
+    },
+    {
+      "role": "song-author-release",
+      "title": "星野源 · Gen Hoshino · 恋",
+      "url": "https://www.hoshinogen.com/works/detail/?id=25"
+    },
+    {
+      "role": "original-song-credits",
+      "title": "星野源『恋』 - 特設サイト",
+      "url": "https://www.hoshinogen.com/special/koi/"
+    }
+  ],
+  "songRelease": {
+    "id": "koi-gen-hoshino",
+    "recording": {
+      "credit": "星野源 · Gen Hoshino",
+      "url": "https://www.hoshinogen.com/works/detail/?id=25"
+    },
+    "official": {
+      "url": "https://www.hoshinogen.com/special/koi/",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T08:26:26.722Z",
+      "sourceSha256": "7b021720fb199be5e5c8b7d0fe0f40a3e2735f5c650fa606152adf6dfba35978",
+      "title": "星野源『恋』 - 特設サイト",
+      "matched": [
+        "恋",
+        "星野源",
+        "逃げるは恥だが役に立つ"
+      ]
+    },
+    "jacket": {
+      "publication": "https://www.hoshinogen.com/works/detail/?id=25",
+      "documentUrl": "https://www.hoshinogen.com/works/detail/?id=25",
+      "httpStatus": 200,
+      "observedAt": "2026-12-26T08:26:27.549Z",
+      "htmlSha256": "4624d8ec2818cc53ac282e45425633aaaf95605d7c845117ccc60515dfdce255",
+      "pageTitle": "恋 | WORKS | 星野源 オフィシャルサイト",
+      "coverKind": "release",
+      "declaredImage": "https://www.hoshinogen.com/image.php?wiid=47",
+      "declaredVia": "open-graph-image",
+      "imageUrl": "https://www.hoshinogen.com/image.php?wiid=47",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-26T08:29:50.091Z",
+      "width": 800,
+      "height": 699,
+      "bytes": 68216,
+      "sha256": "8d33ec3e5211415ddd5ab8fb04915a7086f718689ca1a6f24a271ff8cb5ad388",
+      "songIds": [
+        "koi-gen-hoshino"
+      ],
+      "title": "恋",
+      "publisher": "星野源"
+    }
+  }
+}

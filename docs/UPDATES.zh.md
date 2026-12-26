@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-26 · 恢复投稿封面与原曲出处
+
+复查 25 条已有封面缺口，找回清风舞月Lunar_Flirt 的《月の椀》原投稿封面（1909 × 1073），并补上原曲与 RVC 模型作者的出处。其余 24 条按本次官方接口结果更新待补日期，包括《Glass and Slow》早期版和《后会友期》翻唱版。[封面复查记录](../content/research/2026-12-26/bilibili-returned-candidates-and-cover-recheck.json)
+
+18 条待核 B 站投稿中，16 条恢复可查并补齐原投稿封面，累计点赞榜增至 3,004 条。《肥鱼摇表情包一分钟完整版》和《水星的肥鱼》继续待核。补收 10 首原曲，并为《リテラチュア》关联一支新片头。曲目关联依据投稿说明、分 P 标题和发行资料，具体音轨未听辨。封面和原曲提供来源链接，未核实逐件转载许可。三语 GitHub 首页各展示榜单前十。[官方点赞快照](../content/research/2026-12-26/bilibili-cumulative-likes-december-26-recovered-candidates.json) · [全榜](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation) · [歌曲](https://selinlee.github.io/ai-moe-atlas/zh/songs/)
+
 ### 2026-12-26 · 导演梅林君的两版 AI × MBTI
 
 核对[有梗版](https://aimbti.art/)和[萌版](https://aimbti.art/cute)第 15、16、22、23 号的 8 张原图，均为 1536 × 1024 WebP。有梗版 Cursor 和 Suno 各有一组独立的正、侧、背全身图。其余 6 张按角色设定图收录。作者站可保存原图，未见允许本站转载或截取头像的说明。8 张均直达作者原件。

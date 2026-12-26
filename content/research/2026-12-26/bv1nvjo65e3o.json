@@ -1,0 +1,95 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1nvJo65E3o/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1nvJo65E3o",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T08:21:26.219Z",
+  "scope": "Official upload identity, publisher, timestamp, description credits and declared cover verified in isolated headless Chrome. No audiovisual stream was requested. Observed artwork carries source-link-only usage.",
+  "sourceSha256": "cace51a9352df549a5375d1ab3f1f0ee60971830dcc0f08febdcd485c0660139",
+  "descriptionSha256": "bea6ac60ebc4d5cf393ae87bcf360c10fc9877eb0277546a72a01802d570f5b5",
+  "metadata": {
+    "bvid": "BV1nvJo65E3o",
+    "title": "【AI二创】我的AI恋碍选项の正式OP！！！",
+    "owner": {
+      "name": "不吃脚趾吃手指",
+      "mid": 3493268952189794
+    },
+    "pubdate": 1792428315,
+    "duration": 90,
+    "firstPageTitle": "成品"
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/24cb8dcc9b839c193141f54737aa1764d89966c0.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T08:21:26.896Z",
+    "width": 2560,
+    "height": 1439,
+    "format": "jpeg",
+    "bytes": 337344,
+    "sha256": "88c137df8d601339cbc97efd3c6b5483dae74f08872458bd4e0d2827f7343919"
+  },
+  "previousCandidateArchive": "content/research/2026-12-22/bilibili-cumulative-likes-december-22-tracked-candidates.json",
+  "previousCandidate": {
+    "bvid": "BV1nvJo65E3o",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1nvJo65E3o",
+    "observedAt": "2026-12-22T06:42:00.097Z",
+    "httpStatus": 200,
+    "code": -404,
+    "discoveredTitle": "【AI二创】我的AI恋碍选项の正式OP！！！",
+    "status": "source-unavailable",
+    "likes": null,
+    "searchIndex": {
+      "url": "https://search.bilibili.com/zh-Hans/all?keyword=%E6%88%91%E7%9A%84AI%E6%81%8B%E7%A2%8D%E9%80%89%E9%A1%B9%E3%81%AE%E6%AD%A3%E5%BC%8FOP&order=pubdate",
+      "title": "【AI二创】我的AI恋碍选项の正式OP！！！",
+      "publisher": "不吃脚趾吃手指",
+      "publisherUrl": "https://space.bilibili.com/3493268952189794",
+      "observedAt": "2026-11-28T13:55:35.987Z",
+      "httpStatus": 200,
+      "htmlSha256": "9120fba7e3de0dc1e30ad9a656f6d55c8968cc17f830d677201316176d0d0a81"
+    },
+    "publicPage": {
+      "url": "https://www.bilibili.com/video/BV1nvJo65E3o/",
+      "finalUrl": "https://www.bilibili.com/video/BV1nvJo65E3o/",
+      "httpStatus": 412,
+      "accessedAt": "2026-11-28T15:04:27.096Z",
+      "title": "出错啦! - bilibili.com",
+      "outcome": "restricted"
+    },
+    "discoveryUrl": "https://search.bilibili.com/zh-Hans/all?keyword=AI%E5%A8%98%20OP%20%E4%BA%8C%E5%88%9B&order=pubdate",
+    "discoveredAt": "2026-11-20T15:08:28.954Z",
+    "previousEvidence": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-tracked-pending-candidates.json",
+    "previousObservedAt": "2026-12-19T12:43:30.207Z"
+  },
+  "firstCheck": {
+    "observedAt": "2026-12-26T08:20:06.535Z",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1nvJo65E3o",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "【AI二创】我的AI恋碍选项の正式OP！！！",
+    "publisher": "不吃脚趾吃手指",
+    "publisherId": 3493268952189794,
+    "likes": 86
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "不吃脚趾吃手指",
+      "url": "https://space.bilibili.com/3493268952189794"
+    },
+    {
+      "role": "title-reference",
+      "title": "俺の脳内選択肢が、学園ラブコメを全力で邪魔している · 公式サイト",
+      "url": "https://noucome.jp/goods/page-cd.html"
+    }
+  ],
+  "workReference": {
+    "url": "https://noucome.jp/goods/page-cd.html",
+    "retainedSourceEvidence": {
+      "path": "content/research/2026-11-27/pending-track-noucome-opening.json",
+      "sha256": "45770fe436be4131df6e55d747bca0e21afd560efa3dd6cef0b2f384879c65e8",
+      "kind": "browser-metadata-extract"
+    },
+    "basis": "Similarity of publication titles. Song use remains unverified."
+  }
+}

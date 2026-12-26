@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-26 · Restored upload covers and original song credits
+
+Rechecking 25 cover gaps restored the original 1909 × 1073 upload cover for 清风舞月Lunar_Flirt’s cover of “Tsuki no Wan.” The entry links to the original release and the credited RVC model creator. The official responses update the check dates on the 24 other pending covers, including the early “Glass and Slow” upload and the “Hou Hui You Qi” cover. [Cover recheck](../content/research/2026-12-26/bilibili-returned-candidates-and-cover-recheck.json)
+
+Sixteen of 18 tracked Bilibili uploads returned official metadata, original covers and cumulative likes. The ranking now lists 3,004 works. “肥鱼摇表情包一分钟完整版” and “水星的肥鱼” remain pending. Ten new song entries link to their releases, and “Literature” gains a new opening. Song associations follow upload credits, part titles and release information. The catalogue links to the art and recordings at their sources. Item-specific reuse rights remain unverified. All three GitHub READMEs show the top ten. [Official likes snapshot](../content/research/2026-12-26/bilibili-cumulative-likes-december-26-recovered-candidates.json) · [Full ranking](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation) · [Songs](https://selinlee.github.io/ai-moe-atlas/en/songs/)
+
 ### Dec 26, 2026 · Two editions of AI × MBTI by 导演梅林君
 
 We verified eight 1536 × 1024 WebP files for entries 15, 16, 22 and 23 in the [original](https://aimbti.art/) and [chibi](https://aimbti.art/cute) editions. The original Cursor and Suno sheets include separate front, side and back figures. The other six are listed as design sheets. The creator offers a save button, but we found no permission for reposts or avatar edits. All eight links open the creator’s own files.

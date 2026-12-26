@@ -1,0 +1,127 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1rfsf6PEiQ/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rfsf6PEiQ",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T08:21:29.718Z",
+  "scope": "Official upload identity, publisher, timestamp, description credits and declared cover verified in isolated headless Chrome. No audiovisual stream was requested. Observed artwork carries source-link-only usage.",
+  "sourceSha256": "9e49a7b66b19a47e73162031f6ec3800d703b767e29e4a4bebc234fe4cb22dc6",
+  "descriptionSha256": "afc91c21648be803a427ff7ec705f77c0e5e121641c1e79c05c125f79dd20d23",
+  "metadata": {
+    "bvid": "BV1rfsf6PEiQ",
+    "title": "柑橘味香气~Deepseek×Claude",
+    "owner": {
+      "name": "___瑶光___",
+      "mid": 535186368
+    },
+    "pubdate": 1793266908,
+    "duration": 90,
+    "firstPageTitle": "柑橘味香气C×D"
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/b3cf32d90d6d1587bc03a050ad086f4d652810c1.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T08:21:29.895Z",
+    "width": 1293,
+    "height": 727,
+    "format": "jpeg",
+    "bytes": 66308,
+    "sha256": "65b1816d75cfe46c9f6b08e1de8de374db609b9504d8313b0bb11aa35400c145"
+  },
+  "previousCandidateArchive": "content/research/2026-12-22/bilibili-cumulative-likes-december-22-tracked-candidates.json",
+  "previousCandidate": {
+    "bvid": "BV1rfsf6PEiQ",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rfsf6PEiQ",
+    "observedAt": "2026-12-22T06:42:03.972Z",
+    "httpStatus": 200,
+    "code": -404,
+    "discoveredTitle": "柑橘味香气~Deepseek×Claude",
+    "status": "source-unavailable",
+    "likes": null,
+    "searchIndex": {
+      "url": "https://search.bilibili.com/zh-Hans/all?keyword=___%E7%91%B6%E5%85%89___%20%E6%9F%91%E6%A9%98%E5%91%B3%E9%A6%99%E6%B0%94%20Deepseek%20Claude&order=pubdate",
+      "title": "柑橘味香气~Deepseek×Claude",
+      "publisher": "___瑶光___",
+      "publisherUrl": "https://space.bilibili.com/535186368",
+      "httpStatus": 200,
+      "observedAt": "2026-11-28T16:20:17.429Z",
+      "htmlSha256": "47e361b7c30f03d9b275b02b1938c2f08468ce28ebd424900978d755f8aad3a0"
+    },
+    "publicPage": {
+      "url": "https://www.bilibili.com/video/BV1rfsf6PEiQ/",
+      "finalUrl": "https://www.bilibili.com/video/BV1rfsf6PEiQ/",
+      "httpStatus": 412,
+      "accessedAt": "2026-11-28T15:04:25.916Z",
+      "title": "出错啦! - bilibili.com",
+      "outcome": "restricted"
+    },
+    "previousEvidence": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-tracked-pending-candidates.json",
+    "previousObservedAt": "2026-12-19T12:43:33.397Z"
+  },
+  "firstCheck": {
+    "observedAt": "2026-12-26T08:20:09.149Z",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rfsf6PEiQ",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "柑橘味香气~Deepseek×Claude",
+    "publisher": "___瑶光___",
+    "publisherId": 535186368,
+    "likes": 122
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "___瑶光___",
+      "url": "https://space.bilibili.com/535186368"
+    },
+    {
+      "role": "song-author-release",
+      "title": "nano.RIPE · アザレア",
+      "url": "https://catalog.bandainamcomusiclive.co.jp/release/67522/"
+    }
+  ],
+  "songRelease": {
+    "id": "azalea-nano-ripe",
+    "recording": {
+      "credit": "nano.RIPE",
+      "url": "https://catalog.bandainamcomusiclive.co.jp/release/67522/"
+    },
+    "official": {
+      "url": "https://catalog.bandainamcomusiclive.co.jp/release/67522/",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T08:29:34.333Z",
+      "sourceSha256": "2988b33e1e34c7a41f52ea5f66486ab3307e889ac9f67e140d7e7ce5fc4ec883",
+      "title": "バンダイナムコミュージックライブ　カタログサイト",
+      "matched": [
+        "アザレア",
+        "nano.RIPE",
+        "citrus"
+      ]
+    },
+    "jacket": {
+      "publication": "https://catalog.bandainamcomusiclive.co.jp/release/67522/",
+      "documentUrl": "https://catalog.bandainamcomusiclive.co.jp/release/67522/",
+      "httpStatus": 200,
+      "observedAt": "2026-12-26T08:29:34.333Z",
+      "htmlSha256": "2988b33e1e34c7a41f52ea5f66486ab3307e889ac9f67e140d7e7ce5fc4ec883",
+      "pageTitle": "バンダイナムコミュージックライブ　カタログサイト",
+      "coverKind": "release",
+      "declaredImage": "https://catalog.bandainamcomusiclive.co.jp/wp-content/uploads/2026/04/LACM-14704.jpg",
+      "declaredVia": "page-image",
+      "imageUrl": "https://catalog.bandainamcomusiclive.co.jp/wp-content/uploads/2026/04/LACM-14704.jpg",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-26T08:29:39.473Z",
+      "width": 1654,
+      "height": 1654,
+      "bytes": 772749,
+      "sha256": "0bc8133e76e3b555c0a937d56b648abc6154056cf7a5d9a9662644cb55356fc4",
+      "songIds": [
+        "azalea-nano-ripe"
+      ],
+      "title": "アザレア",
+      "publisher": "nano.RIPE"
+    }
+  },
+  "uploaderStatement": "The uploader describes this as noncommercial fan work. No item-specific reuse permission from the underlying rights holders was verified."
+}

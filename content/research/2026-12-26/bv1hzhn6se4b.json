@@ -1,0 +1,99 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1hZHN6sE4b/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hZHN6sE4b",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T08:21:23.103Z",
+  "scope": "Official upload identity, publisher, timestamp, description credits and declared cover verified in isolated headless Chrome. No audiovisual stream was requested. Observed artwork carries source-link-only usage.",
+  "sourceSha256": "f1a274fdff8bc996416f08b2bc3745f7f826505ec09085e1993bd76747772833",
+  "descriptionSha256": "f36b7cf7e6038fa76f4cb2840b68c8851d38ef38e8c095b31ad9dd25cedfce1a",
+  "metadata": {
+    "bvid": "BV1hZHN6sE4b",
+    "title": "【10月新番/DS】肥鱼之旅 OP「リテラチュア」【DeepSeek娘】",
+    "owner": {
+      "name": "樱华辉月",
+      "mid": 2015579
+    },
+    "pubdate": 1792844466,
+    "duration": 91,
+    "firstPageTitle": "【10月新番/DS】肥鱼之旅 OP「リテラチュア」【DS娘】"
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/38e460a0a573f7ba5575558634dea086a54ececa.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T08:21:23.365Z",
+    "width": 1672,
+    "height": 940,
+    "format": "jpeg",
+    "bytes": 231709,
+    "sha256": "151c4b1db06e5addc3d79eb054f72294c1ad57deb57ab7d68512655e8a47ef81"
+  },
+  "previousCandidateArchive": "content/research/2026-12-22/bilibili-cumulative-likes-december-22-tracked-candidates.json",
+  "previousCandidate": {
+    "bvid": "BV1hZHN6sE4b",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hZHN6sE4b",
+    "observedAt": "2026-12-22T06:41:58.539Z",
+    "httpStatus": 200,
+    "code": -404,
+    "discoveredTitle": "【10月新番/DS】肥鱼之旅 OP「リテラチュア」【DeepSeek娘】",
+    "status": "source-unavailable",
+    "likes": null,
+    "discoveryUrl": "https://search.bilibili.com/zh-Hans/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E6%96%B0%E7%95%AA%20OP&order=pubdate",
+    "discoveredAt": "2026-11-20T15:26:48.796Z",
+    "publicPage": {
+      "url": "https://www.bilibili.com/video/BV1hZHN6sE4b/",
+      "finalUrl": "https://www.bilibili.com/video/BV1hZHN6sE4b/",
+      "httpStatus": 412,
+      "accessedAt": "2026-11-28T15:04:28.872Z",
+      "title": "出错啦! - bilibili.com",
+      "outcome": "restricted"
+    },
+    "searchIndex": {
+      "url": "https://search.bilibili.com/zh-Hans/all?keyword=%E6%A8%B1%E5%8D%8E%E8%BE%89%E6%9C%88%20%E8%82%A5%E9%B1%BC%E4%B9%8B%E6%97%85%20%E3%83%AA%E3%83%86%E3%83%A9%E3%83%81%E3%83%A5%E3%82%A2&order=pubdate",
+      "title": "【10月新番/DS】肥鱼之旅 OP「リテラチュア」【DeepSeek娘】",
+      "publisher": "樱华辉月",
+      "publisherUrl": "https://space.bilibili.com/2015579",
+      "httpStatus": 200,
+      "observedAt": "2026-11-29T17:21:06.623Z",
+      "htmlSha256": "ac1ffa05a6f002dadcad019c16cced1fbd11b2c87fcbce70ac8508b889067a97"
+    },
+    "previousEvidence": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-tracked-pending-candidates.json",
+    "previousObservedAt": "2026-12-19T12:43:28.414Z"
+  },
+  "firstCheck": {
+    "observedAt": "2026-12-26T08:20:05.041Z",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hZHN6sE4b",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "【10月新番/DS】肥鱼之旅 OP「リテラチュア」【DeepSeek娘】",
+    "publisher": "樱华辉月",
+    "publisherId": 2015579,
+    "likes": 398
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "樱华辉月",
+      "url": "https://space.bilibili.com/2015579"
+    },
+    {
+      "role": "song-author-release",
+      "title": "上田麗奈 · Reina Ueda · リテラチュア",
+      "url": "https://www.youtube.com/watch?v=ufLKDNlLrAQ"
+    },
+    {
+      "role": "workflow-credit",
+      "title": "黑猫勇者",
+      "url": "https://space.bilibili.com/69180811"
+    }
+  ],
+  "songRelease": {
+    "id": "literature-reina-ueda",
+    "recording": {
+      "credit": "上田麗奈 · Reina Ueda",
+      "url": "https://www.youtube.com/watch?v=ufLKDNlLrAQ"
+    },
+    "sourceEvidence": "https://www.youtube.com/watch?v=ufLKDNlLrAQ"
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1Pdno69EtJ/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Pdno69EtJ",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T08:21:27.648Z",
+  "scope": "Official upload identity, publisher, timestamp, description credits and declared cover verified in isolated headless Chrome. No audiovisual stream was requested. Observed artwork carries source-link-only usage.",
+  "sourceSha256": "7f0f41e5c14a46209c58dc9a3be23f8ad70e0d15f9bd51946170900034727739",
+  "descriptionSha256": "09b8985f4648c94193a52719af60ddca4bf77d20de2f6e6ad76f1dc918e7de79",
+  "metadata": {
+    "bvid": "BV1Pdno69EtJ",
+    "title": "【CharlotteOP×deepseek】名为“开源”的彗星划过天际",
+    "owner": {
+      "name": "樱华辉月",
+      "mid": 2015579
+    },
+    "pubdate": 1793026318,
+    "duration": 89,
+    "firstPageTitle": "【十月新番】名为“开源”的彗星划过天际【Charlotte×deepseek】"
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/a571a90b55cdcd06f697a3e28aa33bb207d6b5da.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T08:21:27.829Z",
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "bytes": 184068,
+    "sha256": "b4aebd93dc4ea42ac04bc6e8e471ea816edfba434bfb8dbed0a55005194dbcb5"
+  },
+  "previousCandidateArchive": "content/research/2026-12-22/bilibili-cumulative-likes-december-22-tracked-candidates.json",
+  "previousCandidate": {
+    "bvid": "BV1Pdno69EtJ",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Pdno69EtJ",
+    "observedAt": "2026-12-22T06:42:01.615Z",
+    "httpStatus": 200,
+    "code": -404,
+    "discoveredTitle": "【十月新番】名为“开源”的彗星划过天际【Charlotte×deepseek】",
+    "status": "source-unavailable",
+    "likes": null,
+    "discoveryUrl": "https://search.bilibili.com/zh-Hans/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E6%96%B0%E7%95%AA%20OP&order=pubdate",
+    "discoveredAt": "2026-11-20T15:26:48.787Z",
+    "publicPage": {
+      "url": "https://www.bilibili.com/video/BV1Pdno69EtJ/",
+      "finalUrl": "https://www.bilibili.com/video/BV1Pdno69EtJ/",
+      "httpStatus": 412,
+      "accessedAt": "2026-11-28T15:04:28.586Z",
+      "title": "出错啦! - bilibili.com",
+      "outcome": "restricted"
+    },
+    "searchIndex": {
+      "url": "https://search.bilibili.com/zh-Hans/all?keyword=%E5%90%8D%E4%B8%BA%E5%BC%80%E6%BA%90%E7%9A%84%E5%BD%97%E6%98%9F%20%E6%A8%B1%E5%8D%8E%E8%BE%89%E6%9C%88&order=pubdate",
+      "title": "【十月新番】名为“开源”的彗星划过天际【Charlotte×deepseek】",
+      "publisher": "樱华辉月",
+      "publisherUrl": "https://space.bilibili.com/2015579",
+      "httpStatus": 200,
+      "observedAt": "2026-11-27T12:29:00.916Z",
+      "htmlSha256": "9f220f609a242837a36f0e31bff38364c2750a6a3e8f2a2e52dbeb17ca7bac29"
+    },
+    "previousEvidence": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-tracked-pending-candidates.json",
+    "previousObservedAt": "2026-12-19T12:43:31.805Z"
+  },
+  "firstCheck": {
+    "observedAt": "2026-12-26T08:20:07.853Z",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Pdno69EtJ",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "【CharlotteOP×deepseek】名为“开源”的彗星划过天际",
+    "publisher": "樱华辉月",
+    "publisherId": 2015579,
+    "likes": 43
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "樱华辉月",
+      "url": "https://space.bilibili.com/2015579"
+    },
+    {
+      "role": "song-author-release",
+      "title": "Lia · Charlotte Original Soundtrack",
+      "url": "https://s.awa.fm/album/d9a76ea3b312b26aa983"
+    },
+    {
+      "role": "original-song-credits",
+      "title": "Music | TVアニメ「Charlotte(シャーロット)」公式サイト",
+      "url": "https://charlotte-anime.jp/sp/music/op/"
+    }
+  ],
+  "songRelease": {
+    "id": "bravely-you-lia",
+    "recording": {
+      "credit": "Lia",
+      "url": "https://s.awa.fm/album/d9a76ea3b312b26aa983"
+    },
+    "official": {
+      "url": "https://charlotte-anime.jp/sp/music/op/",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T08:26:30.480Z",
+      "sourceSha256": "15b42d14025185032a0ae99133c05be9bd9d8048e214bdf2ce50004dd4fc47a7",
+      "title": "Music | TVアニメ「Charlotte(シャーロット)」公式サイト",
+      "matched": [
+        "Lia",
+        "Bravely You"
+      ]
+    },
+    "jacket": {
+      "publication": "https://s.awa.fm/album/d9a76ea3b312b26aa983",
+      "documentUrl": "https://s.awa.fm/album/d9a76ea3b312b26aa983",
+      "httpStatus": 200,
+      "observedAt": "2026-12-26T08:31:33.938Z",
+      "htmlSha256": "41812a030916a5aa17a3a0145126735d5cce31ac3ddb5f75136df5188d6159c8",
+      "pageTitle": "Charlotte Original Soundtrack - アルバム情報 | AWA",
+      "coverKind": "release",
+      "declaredImage": "https://pimg.awa.io/v2/jacket/d9a76ea3b312b26aa983.w630.h630.v1792993075.jpg",
+      "declaredVia": "open-graph-image",
+      "imageUrl": "https://pimg.awa.io/v2/jacket/d9a76ea3b312b26aa983.w630.h630.v1792993075.jpg",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-26T08:31:42.079Z",
+      "width": 800,
+      "height": 800,
+      "bytes": 431337,
+      "sha256": "e992b2b39a26ad0ca15c0aaee0b8e5c60c3c58dd25e280fb04e3410af27e902c",
+      "songIds": [
+        "bravely-you-lia"
+      ],
+      "title": "Charlotte Original Soundtrack",
+      "publisher": "VISUAL ARTS / Key"
+    }
+  }
+}

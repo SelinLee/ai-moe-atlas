@@ -1,0 +1,79 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1NL4u6MEGE/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1NL4u6MEGE",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T08:21:25.033Z",
+  "scope": "Official upload identity, publisher, timestamp, description credits and declared cover verified in isolated headless Chrome. No audiovisual stream was requested. Observed artwork carries source-link-only usage.",
+  "sourceSha256": "6b16026758c766cd20bb9486629ef801cc3bbd1e79486341e0d0b889de5609d7",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "metadata": {
+    "bvid": "BV1NL4u6MEGE",
+    "title": "【11月新番】大肥鱼也要谈恋爱op",
+    "owner": {
+      "name": "陆嘉静",
+      "mid": 6857700
+    },
+    "pubdate": 1793678499,
+    "duration": 90,
+    "firstPageTitle": "【11月新番】大肥鱼也要谈恋爱op"
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/ae65db107ce21caf3b94141806be1561b2bd312a.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T08:21:25.446Z",
+    "width": 1916,
+    "height": 1080,
+    "format": "jpeg",
+    "bytes": 1559043,
+    "sha256": "3cab8f1f099e655770514b471ac1e6d9bae72899fad1b72d2205f2eafdd74932"
+  },
+  "previousCandidateArchive": "content/research/2026-12-22/bilibili-cumulative-likes-december-22-tracked-candidates.json",
+  "previousCandidate": {
+    "bvid": "BV1NL4u6MEGE",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1NL4u6MEGE",
+    "observedAt": "2026-12-22T06:42:00.094Z",
+    "httpStatus": 200,
+    "code": -404,
+    "discoveredTitle": "【11月新番】大肥鱼也要谈恋爱op",
+    "status": "source-unavailable",
+    "likes": null,
+    "searchIndex": {
+      "url": "https://search.bilibili.com/zh-Hans/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%E4%B9%9F%E8%A6%81%E8%B0%88%E6%81%8B%E7%88%B1&order=pubdate",
+      "title": "【11月新番】大肥鱼也要谈恋爱op",
+      "observedAt": "2026-11-28T14:46:19.161Z",
+      "httpStatus": 200,
+      "publisher": "陆嘉静",
+      "publisherUrl": "https://space.bilibili.com/6857700",
+      "htmlSha256": "db2a82f28e6cab8fe23509899da02cecb88838063ac01cc8199fa8ddc88c624b"
+    },
+    "publicPage": {
+      "url": "https://www.bilibili.com/video/BV1NL4u6MEGE/",
+      "finalUrl": "https://www.bilibili.com/video/BV1NL4u6MEGE/",
+      "httpStatus": 412,
+      "accessedAt": "2026-11-28T15:04:25.553Z",
+      "title": "出错啦! - bilibili.com",
+      "outcome": "restricted"
+    },
+    "previousEvidence": "content/research/2026-12-19/bilibili-cumulative-likes-december-19-tracked-pending-candidates.json",
+    "previousObservedAt": "2026-12-19T12:43:30.189Z"
+  },
+  "firstCheck": {
+    "observedAt": "2026-12-26T08:20:06.534Z",
+    "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1NL4u6MEGE",
+    "httpStatus": 200,
+    "code": 0,
+    "title": "【11月新番】大肥鱼也要谈恋爱op",
+    "publisher": "陆嘉静",
+    "publisherId": 6857700,
+    "likes": 262
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "陆嘉静",
+      "url": "https://space.bilibili.com/6857700"
+    }
+  ]
+}
