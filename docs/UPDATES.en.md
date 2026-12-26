@@ -4,6 +4,14 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### December 26, 2026 · Character prompts and original artwork
+
+Three Japanese profiles by Links now have separate cards. Namazu challenges labels, Anima appeals to nostalgia and the black cat Codex Lim guides readers to the right character. Section 4 of each profile contains the dialogue prompt. Each card links its own turnaround. The author gives prompt usage guidance after the creation template. Permission to crop or republish the illustrations remains unconfirmed.
+
+Senpibi’s Gemini and Claude now have entries alongside NotebookLM and Perplexity. Both July 10 posts show the first two portraits. Part two documents their creation. All four PNG hashes match the images in the December 13 article. The profiles link to each other and the original images. Family coverage and download packs are unchanged. Next we will check for new artwork permissions and due like counts.
+
+[Namazu Leonis](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=personas#persona-links-lt-namazu) · [Anima Nostalgia](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=personas#persona-links-lt-anima) · [Codex Lim](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=personas#persona-links-lt-lim) · [せんぴび · Gemini & Claude](https://selinlee.github.io/ai-moe-atlas/en/characters/senpibi-gemini/) · [SHA-256](../content/research/2026-12-26/senpibi-portrait-editions.json)
+
 ### December 26, 2026 · Two more artists for the families under review
 
 Added two sets of direct links. 燕猫 published two catfish drawings of Sakana Namazu and a follow-up scene with Fugu. The reading maid for NotebookLM by あっきーたん appears in two solo portraits. Two class scenes from the same article are also linked. None of the seven images has clear permission for reposting or avatar crops.
@@ -74,7 +82,7 @@ Blue Fat Fish is the first family guide, connecting 9 character entries, 8 credi
 
 **[🎨 Character atlas](#characters)** · [GPT · ZipZipPipe](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-chatgpt/) · [Gemini Pro · Portrait and expressions](https://selinlee.github.io/ai-moe-atlas/en/characters/qinv-gemini-pro/) · [Qibai · Codex Dragon-Girl Pet](https://selinlee.github.io/ai-moe-atlas/en/characters/qibai-codex-dragon-girl/)
 
-**[💬 Character personality prompts](#personas)** · [GLM the fox · ZCode](https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md) · [Claude “Xiao Ke” · deslop writing card](https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md) · [DeepSeek whale girl · QQ chat](https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md)
+**[💬 Character personality prompts](#personas)** · [GLM the fox · ZCode](https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md) · [Namazu in Japanese](https://note.com/links_lt/n/n601a51725cf0#8b424ee3-a095-4d6d-8294-6691d56f8d25) · [DeepSeek whale girl · QQ chat](https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md)
 
 **[🎵 Songs](#songs)** · [Humans Are Cats · Fat Fish cover](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [My Sorrow Is Made of Water · White Dragon Girl redraw](https://www.bilibili.com/video/BV14Cnu64ErL/) · [DeepSeek and GPT · Mesmerizer](https://www.bilibili.com/video/BV1a84G6sEu6/)
 

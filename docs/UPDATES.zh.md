@@ -4,6 +4,14 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-26 · 角色提示词与作者原图
+
+りんくす的三份日文设定分别收录为角色卡。Namazu 反对给人贴标签，Anima 借回忆挽留同伴，黑猫 Codex Lim 则引导读者找到合适的角色。打开各自原文，第 4 节就是对话提示词。每张卡附对应三视图。作者在创作模板后说明了提示词的用法，插图转载和裁剪许可仍待确认。
+
+せんぴび的 Gemini 和 Claude 加入角色目录。7 月 10 日的两篇文章都能看到这两张头像，后篇记载了制作过程。加上 NotebookLM 和 Perplexity，四张原图的 SHA-256 均与 12 月 13 日文章中的配图相符。可在四位角色间切换，也可打开作者原图。暂无新增可展示家族或下载包。下一批继续核对作者发布的图片使用条件和到期的点赞。
+
+[Namazu Leonis](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=personas#persona-links-lt-namazu) · [Anima Nostalgia](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=personas#persona-links-lt-anima) · [Codex Lim](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=personas#persona-links-lt-lim) · [せんぴび · Gemini & Claude](https://selinlee.github.io/ai-moe-atlas/zh/characters/senpibi-gemini/) · [SHA-256](../content/research/2026-12-26/senpibi-portrait-editions.json)
+
 ### 2026-12-26 · 两个待核家族的另外两位作者
 
 新增两组原文链接。燕猫的 Sakana Namazu 有两幅鲶鱼插画和一篇与 Fugu 同框的番外。あっきーたん的 NotebookLM 读书女仆有两幅单人图，另附两张同篇合照。未见作者允许转载或制作头像，7 张图都只链接原文。
@@ -74,7 +82,7 @@ Claude、Gemini、GPT、千问的角色卡新增 4 张 400 × 400 原版头像�
 
 **[🎨 角色图鉴](#characters)** · [GPT · ZipZipPipe](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-chatgpt/) · [Gemini Pro · 原作立绘与表情](https://selinlee.github.io/ai-moe-atlas/zh/characters/qinv-gemini-pro/) · [绮白 · Codex 龙女桌宠](https://selinlee.github.io/ai-moe-atlas/zh/characters/qibai-codex-dragon-girl/)
 
-**[💬 角色性格提示词](#personas)** · [GLM 狐娘 · ZCode 版](https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md) · [Claude 娘「小克」· deslop 写作卡](https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md) · [DeepSeek 大肥鱼 · QQ 聊天版](https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md)
+**[💬 角色性格提示词](#personas)** · [GLM 狐娘 · ZCode 版](https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md) · [Namazu 日文设定](https://note.com/links_lt/n/n601a51725cf0#8b424ee3-a095-4d6d-8294-6691d56f8d25) · [DeepSeek 大肥鱼 · QQ 聊天版](https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md)
 
 **[🎵 歌曲](#songs)** · [人是猫 · 大肥鱼翻唱](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [我的悲伤是水做的 · 白龙娘重绘](https://www.bilibili.com/video/BV14Cnu64ErL/) · [DeepSeek 与 GPT · 催眠师](https://www.bilibili.com/video/BV1a84G6sEu6/)
 

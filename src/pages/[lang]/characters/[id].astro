@@ -1,4 +1,5 @@
 ---
+import CreatorLinks from '../../../components/CreatorLinks.astro';
 import { readFile } from 'node:fs/promises';
 import PortraitSources from '../../../components/PortraitSources.astro';
 import { portraitSources, portraitText } from '../../../lib/family-portraits';
@@ -78,6 +79,7 @@ const variant=familyEdition?.portraits.find(p=>c.id===familyEdition.characterId+
    return <li><small>{ws.roleNames[a.role]}</small><a href={a.url} target="_blank" rel="noopener noreferrer">{a.name} ↗</a>
    {profile&&<small><a class="credit-link" data-credit={profile.slug} href={wu.creator(profile.slug)}>{ws.profile} →</a></small>}{'publication' in a&&a.publication&&<small><a href={a.publication} target="_blank" rel="noopener noreferrer">{s.upstream}</a></small>}</li>})}</ol><p>{c.provenanceNote[lang]}</p><div class="file-links"><a href={c.originalPublication} target="_blank" rel="noopener noreferrer">{s.upstream} ↗</a>{!coverInHero&&<UploadCoverLink publication={c.originalPublication} lang={lang}/>}<a href={c.licenseUrl} target="_blank" rel="noopener noreferrer">{s.license} ↗</a>{manifest?.source.rights.evidenceUrl && manifest.source.rights.evidenceUrl!==c.licenseUrl && <a href={manifest.source.rights.evidenceUrl} data-artwork-license-evidence target="_blank" rel="noopener noreferrer">{s.licenseEvidence} ↗</a>}</div></section></div>
  {deepseek&&<WhaleRelations {lang} id={c.id}/>}
+ <CreatorLinks {lang} id={c.id}/>
  {'observations' in c&&c.observations&&<section class="panel observation-panel"><h2>{b.evidence}</h2><p>{b.evidenceNote}</p><ul class="source-chain">{c.observations.map(o=><li><a href={o.url} target="_blank" rel="noopener noreferrer">{o.title} ↗</a><small>{o.publisher} · {o.reviewedAt}</small></li>)}</ul></section>}
  {relatedRigs.length>0&&<section class="panel related-rigs" data-related-rigs><h2>{resourceText[lang].category.rigs.title}</h2><ul class="source-chain">{relatedRigs.map(r=><li><a href={path(`${lang}/resources/?category=rigs#${r.id}`)}>{r.title[lang]}</a><small>{r.publisher}</small></li>)}</ul></section>}
  {sources ? <PortraitSources group={sources} {lang}/> : designSet ? <ArtistEditions set={designSet} {lang}/> :

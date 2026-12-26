@@ -1,0 +1,47 @@
+---
+import { characters } from '../lib/data';
+import { resources } from '../lib/resources';
+import { path } from '../lib/paths';
+import type { Locale } from '../lib/i18n';
+import cast from '../../content/research/2026-12-26/senpibi-portrait-editions.json';
+
+const { id, lang } = Astro.props as { id: string; lang: Locale };
+const labels = {
+  zh: {cast:'せんぴび的写作搭档',prompt:'りんくす的日文角色提示词',name:'Namazu 角色与两版三视图',picture:'作者原图',promptNote:'打开角色设定后，在第 4 节查看对话提示词。',origin:'四人同篇 · 作者说明'},
+  en: {cast:'Senpibi’s writing partners',prompt:'Japanese character prompts by Links',name:'Namazu and both turnarounds',picture:'Original image',promptNote:'Open a profile and go to section 4 for the prompt.',origin:'All four in the author’s post'},
+  ja: {cast:'せんぴびの執筆仲間',prompt:'りんくすのキャラクター設定',name:'ナマズと2種類の三面図',picture:'作者の原画',promptNote:'各キャラクター設定の第4項に対話プロンプトがあります。',origin:'4人が登場する作者の記事'},
+}[lang];
+const showCast = cast.portraits.some(p=>p.characterId===id) || ['senpibi-ai-cast-author-portraits','senpibi-gemini-original','senpibi-claude-original'].includes(id);
+const showPrompts = ['links-lt-namazu-leonis','links-lt-namazu-anima-codex-lim-process'].includes(id);
+const profile = (key:string)=>path(lang+'/characters/'+key+'/');
+---
+{showCast && <section class="related-art" data-creator-cast>
+  <h3>{labels.cast}</h3>
+  <ul>{cast.portraits.map(({characterId,image})=>{
+    const name=characters.find(c=>c.id===characterId)!.name[lang];
+    return <li>
+      {id===characterId ? <strong aria-current="page">{name}</strong> : <a class="text-link" href={profile(characterId)}>{name} →</a>}
+      <a href={image.url} data-portrait={characterId} rel="noopener noreferrer" target="_blank">{labels.picture} · {image.width} × {image.height} ↗</a>
+    </li>
+  })}</ul>
+  {id!=='senpibi-ai-cast-author-portraits' && <a class="text-link" href={cast.publications.at(-1)!.url} target="_blank" rel="noopener noreferrer">{labels.origin} ↗</a>}
+</section>}
+{showPrompts && <section class="related-art" data-creator-prompts>
+  <h3>{labels.prompt}</h3>
+  <p>{labels.promptNote}</p>
+  <ul>{resources.filter(r=>r.id.startsWith('persona-links-lt-')).map(r=><li>
+    <a class="text-link" href={path(lang+'/resources/?category=personas#'+r.id)}>{r.title[lang]} →</a>
+  </li>)}</ul>
+  {id!=='links-lt-namazu-leonis' && <a class="text-link" href={profile('links-lt-namazu-leonis')+'#creator-gallery'}>{labels.name} →</a>}
+</section>}
+{(id==='persona-links-lt-namazu') && <p><a class="text-link" href={profile('links-lt-namazu-leonis')+'#creator-gallery'}>{labels.name} →</a></p>}
+<style>
+  .related-art {margin:16px 0;padding:16px 18px;border:1px solid var(--border);border-radius:14px;background:var(--surface);overflow-wrap:anywhere}
+  h3 {font-size:1rem;margin:0 0 6px}
+  p,ul {margin:6px 0}
+  ul {list-style:none;display:grid;gap:0 24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));padding:0}
+  li {display:grid;align-content:start;gap:4px;padding:10px 0;border-top:1px solid var(--border)}
+  li strong,li a {font-size:.92rem}
+  [data-portrait],.related-art>a,p {font-size:.82rem}
+  [data-portrait] {color:var(--muted);text-decoration:underline;text-underline-offset:3px}
+</style>

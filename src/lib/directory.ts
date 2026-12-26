@@ -6,7 +6,7 @@ import { designByResource } from './artist-editions';
 import emotes from '../../public/generated/doodle-emotes-v1/manifest.json';
 import projectChannels from '../../content/project-video-channels.json';
 import { characters, characterKeywords } from './data';
-import { resources, animationRanks, stickerEntries, rigEntries, rigFormats, comicEntries, categories, type Category } from './resources';
+import { resources, promptKeywords, resourceAction, animationRanks, stickerEntries, rigEntries, rigFormats, comicEntries, categories, type Category } from './resources';
 import { chibiCollection } from './chibi';
 import { referenceCollection } from './references';
 import doodles from '../../public/generated/rough-doodle-v1/manifest.json';
@@ -216,7 +216,7 @@ export function directoryIndex(lang: Locale) {
       categories: groups,
       href: path(`${lang}/resources/?category=${groups[0]}#${r.id}`),
       keywords: [
-        ...Object.values(r.title), r.sourceTitle, r.bvid, r.awemeId && '抖音 Douyin', r.id, r.summary[lang], rig?.format, albumKeywords.get(r.id), expressionKeywords.get(r.id),
+        ...Object.values(r.title), r.sourceTitle, r.bvid, r.awemeId && '抖音 Douyin', r.id, r.summary[lang], promptKeywords(r), rig?.format, albumKeywords.get(r.id), expressionKeywords.get(r.id),
         ...(edition?.files.flatMap(f => Object.values(f.label)) ?? []),
         comic?.series, comic?.episode && rs.comicEpisode(comic.episode), comic?.sequence && rs.comicSequence(comic.sequence), ...(sticker?.characters ?? []),
         ...(sticker?.tags ?? []).map(tag => rs.stickerTags[tag as keyof typeof rs.stickerTags]),
@@ -229,7 +229,7 @@ export function directoryIndex(lang: Locale) {
       ranking: r.likes && animationRanks.has(r.id) ? {
         place: animationRanks.get(r.id)!, count: r.likes.count, observedAt: r.likes.observedAt,
       } : undefined,
-      action: {label:r.category === 'personas' ? rs.persona.original : rs.visit, href:r.url},
+      action: {label:resourceAction(r, lang), href:r.url},
       sourceHref: r.url,
     });
   }

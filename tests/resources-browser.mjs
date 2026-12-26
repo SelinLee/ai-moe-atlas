@@ -219,12 +219,26 @@ try{
   assert.equal(await personaLink.locator('strong').innerText(),String(personas.length));
   await openCategory('personas');
   await page.waitForFunction(()=>document.querySelector('#resource-category')?.value==='personas');
-  assert.equal(await page.locator('[data-resource-category]:visible').count(),personas.length);
+  const personaCards=await allResults(page, cards=>cards.map(card=>({
+    id:card.id,href:card.querySelector('.resource-original').href,
+    copies:card.querySelectorAll('[data-copy-prompt]').length,
+    label:card.querySelector('.resource-original').textContent,
+    cover:card.querySelector('.upload-cover-link')?.href,
+  })));
+  assert.equal(personaCards.length,personas.length);
   for(const record of personas){
-   const card=page.locator('#'+record.id);
-   assert.equal(await card.locator('.resource-original').getAttribute('href'),record.url);
-   assert.equal(await card.locator('[data-copy-prompt]').count(),record.promptArchive?1:0);
+   const card=personaCards.find(c=>c.id===record.id);
+   assert.equal(card.href,record.url);
+   assert.equal(card.copies,record.promptArchive?1:0);
+   if(record.promptLanguage==='ja'){
+    assert.match(card.label,/第 ?4|section 4/);
+    assert.equal(card.cover,uploadCoverTargets.get(record.url));
+   }
   }
+  await page.locator('#resource-search').fill({zh:'日文',en:'Japanese',ja:'日本語'}[lang]);
+  await ready(page);
+  const matches = new Set(await allResults(page));
+  for (const r of personas.filter(r=>r.promptLanguage==='ja')) assert.ok(matches.has(r.id),r.id);
   await page.locator('#resource-search').fill('glm');await ready(page);
   assert.ok(await page.locator('#persona-glm-zcode').isVisible());
   assert.ok(await page.locator('#persona-gpt-coopanion').isHidden());

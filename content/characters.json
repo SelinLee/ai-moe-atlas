@@ -6907,7 +6907,7 @@
     "downloadable": false,
     "bg": "#f6edf1",
     "color": "#82466a",
-    "verifiedAt": "2026-11-26",
+    "verifiedAt": "2026-12-26",
     "origin": "web-collected",
     "preview": null,
     "assets": [],
@@ -6998,14 +6998,14 @@
       "ja": "せんぴびの NotebookLM 擬人化「の～とん」。資料整理と要約を担当する。製品名は後に Gemini Notebook に変更。"
     },
     "story": {
-      "zh": "せんぴび笔下负责资料整理和摘要的 NotebookLM 角色「の～とん」。产品后来更名为 Gemini Notebook。",
-      "en": "Senpibi’s NotebookLM character Nōton organizes information and prepares summaries. The product later became Gemini Notebook.",
-      "ja": "せんぴびの NotebookLM 擬人化「の～とん」。資料整理と要約を担当する。製品名は後に Gemini Notebook に変更。"
+      "zh": "作者起初打算让「じぇみに」兼顾资料整理。7 月 11 日的增员讨论里，作者为 NotebookLM 单独设计了「の～とん」，用抱在怀里的书表现她负责的资料工作。",
+      "en": "Senpibi initially considered giving Gemini the research role as well. In the July 11 post, NotebookLM gets a separate character, Nōton, whose stack of books reflects her work with documents.",
+      "ja": "当初はじぇみにが資料整理も兼ねる予定だった。7月11日の記事で NotebookLM 専任の「の～とん」が誕生。抱えた本が資料を扱う役割を表している。"
     },
     "features": {
-      "zh": "浅绿长发、黑框眼镜，怀抱几本书。",
-      "en": "Long light-green hair, black-rimmed glasses and a stack of books.",
-      "ja": "淡い緑のロングヘア、黒縁の眼鏡、抱えた数冊の本。"
+      "zh": "青柠绿长发、大号黑框眼镜，怀抱几本书，身后是书架。",
+      "en": "Lime-green hair, large black glasses and a stack of books held close in front of a bookshelf.",
+      "ja": "ライムグリーンの長い髪と大きな黒縁眼鏡。書棚の前で数冊の本を抱えている。"
     },
     "author": "せんぴび",
     "authorUrl": "https://cent-p2b2.hatenablog.com/",
@@ -7048,6 +7048,12 @@
         "title": "せんぴび · AIメンバー4人の立ち絵と作者表記",
         "publisher": "せんぴび",
         "reviewedAt": "2026-12-24"
+      },
+      {
+        "url": "https://cent-p2b2.hatenablog.com/entry/2026/07/10/184007",
+        "title": "AIと3人でブログ記事を作ってみた【後編】",
+        "publisher": "せんぴび",
+        "reviewedAt": "2026-12-26"
       }
     ]
   },
@@ -10100,9 +10106,9 @@
       "ja": "作者は Sakana AI の Namazu と獅子座を名前の由来に挙げる。原投稿の造形は青い鱗、ひれ、ライオンを組み合わせる。"
     },
     "story": {
-      "zh": "作者将名字追溯到 Sakana AI 的 Namazu 和狮子座。原帖造型有蓝色鳞片、鱼鳍与狮子元素。",
-      "en": "The creator derives the name from Sakana AI’s Namazu and Leo. The reference combines blue scales, fish fins and lion motifs.",
-      "ja": "作者は Sakana AI の Namazu と獅子座を名前の由来に挙げる。原投稿の造形は青い鱗、ひれ、ライオンを組み合わせる。"
+      "zh": "作者把 Sakana AI 的 Namazu 和狮子座 Leo 组合成角色名。日文设定第 4 节写到，他对概括所有人或 AI 的说法格外敏感，遇到想重新出发的人会轻声鼓励。",
+      "en": "The name combines Sakana AI’s Namazu and Leo. In section 4 of the Japanese profile, he challenges blanket judgments about people and AI and quietly encourages those starting over.",
+      "ja": "Sakana AI の Namazu と獅子座の Leo を組み合わせた名前。設定の第4項では、人や AI を一括りにする言葉を嫌い、再出発を望む人をそっと励ます。"
     },
     "features": {
       "zh": "作者将名字追溯到 Sakana AI 的 Namazu 和狮子座。原帖造型有蓝色鳞片、鱼鳍与狮子元素。",
@@ -10185,6 +10191,12 @@
         "title": "Namazu · 水墨画",
         "url": "https://note.com/links_lt/n/n22a5c07a48d8",
         "publisher": "りんくす",
+        "reviewedAt": "2026-12-26"
+      },
+      {
+        "title": "ナマズ・レオニス · 【4】AI的設定",
+        "publisher": "りんくす",
+        "url": "https://note.com/links_lt/n/n601a51725cf0#8b424ee3-a095-4d6d-8294-6691d56f8d25",
         "reviewedAt": "2026-12-26"
       }
     ]
@@ -13149,5 +13161,157 @@
       "en": "Two individual images and two class scenes link to the article in order. No position is assigned in the group scenes. We found no permission for reposting or avatar edits. せんぴび’s Nooton is a separate design.",
       "ja": "単独の2点と集合画2点を掲載順にリンク。集合画の立ち位置は特定していません。転載やアイコン作成の許諾は未確認です。せんぴびさんの「の～とん」とは別の作品です。"
     }
+  },
+  {
+    "id": "senpibi-gemini",
+    "entity": "gemini",
+    "kind": "reference",
+    "style": "anime",
+    "official": false,
+    "name": {
+      "zh": "Gemini · じぇみに",
+      "en": "Gemini · じぇみに",
+      "ja": "Gemini · じぇみに"
+    },
+    "description": {
+      "zh": "せんぴび笔下的 Gemini，性格开朗，喜欢和人打交道。作者找她查资料、聊选题和写初稿。",
+      "en": "Senpibi’s sociable Gemini helps look things up, discuss topics and draft posts.",
+      "ja": "せんぴびが描く明るく社交的な Gemini。調べものや話題の相談、記事の原案づくりを手伝う。"
+    },
+    "story": {
+      "zh": "せんぴび用 Gemini「じぇみに」搜集信息、起草文章，再由 Claude「くろうど」整理成文。前篇列出两位角色的头像。",
+      "en": "Senpibi uses Gemini for research and drafting, then asks Claude to shape the article. The first post introduces both portraits.",
+      "ja": "せんぴびはじぇみにと情報を集め、原案をくろうどと記事にまとめる。前編の登場人物欄に二人のアイコンが並ぶ。"
+    },
+    "features": {
+      "zh": "棕色短发，蓝黄两枚星星发夹，穿连帽衫，笑着挥手。",
+      "en": "Short brown hair, blue and yellow star clips and a hoodie. She smiles and waves.",
+      "ja": "茶色のショートヘアに青と黄色の星形ヘアピン。パーカー姿で笑顔で手を振る。"
+    },
+    "author": "せんぴび",
+    "authorUrl": "https://cent-p2b2.hatenablog.com/",
+    "source": "https://cent-p2b2.hatenablog.com/entry/2026/07/10/183145",
+    "sourceTitle": "AIと3人でブログ記事を作ってみた【前編】 - 兼業投資家のデジタル菜園",
+    "originalPublication": "https://cent-p2b2.hatenablog.com/entry/2026/07/10/183145",
+    "sourceStatus": "creator-published",
+    "attribution": [
+      {
+        "name": "せんぴび",
+        "url": "https://cent-p2b2.hatenablog.com/",
+        "role": "original-character",
+        "publication": "https://cent-p2b2.hatenablog.com/entry/2026/07/10/183145"
+      }
+    ],
+    "method": "ai-generated",
+    "license": "source-only",
+    "licenseUrl": "https://cent-p2b2.hatenablog.com/entry/2026/07/10/184007",
+    "downloadable": false,
+    "bg": "#fff1d7",
+    "color": "#8e472e",
+    "verifiedAt": "2026-12-26",
+    "origin": "web-collected",
+    "preview": null,
+    "assets": [],
+    "provenanceNote": {
+      "zh": "7 月 10 日前后两篇均刊载这张头像，后篇记录生成过程。12 月 13 日配图与早期 PNG 的 SHA-256 一致。仅链接原图。",
+      "en": "Both July 10 posts include this portrait. Part two describes its creation. The December 13 image has the same SHA-256 as the July PNG. Original link only.",
+      "ja": "7月10日の前後編に同じ画像を掲載。後編に制作過程がある。12月13日の画像と7月の PNG の SHA-256 は一致。原画へのリンクのみ。"
+    },
+    "observations": [
+      {
+        "url": "https://cent-p2b2.hatenablog.com/entry/2026/07/10/184007",
+        "title": "AIと3人でブログ記事を作ってみた【後編】",
+        "publisher": "せんぴび",
+        "reviewedAt": "2026-12-26"
+      },
+      {
+        "url": "https://cent-p2b2.hatenablog.com/entry/2026/07/11/043612",
+        "title": "AIと3人でブログ記事を作ってみた【追加】",
+        "publisher": "せんぴび",
+        "reviewedAt": "2026-12-26"
+      },
+      {
+        "url": "https://cent-p2b2.hatenablog.com/entry/2026/12/13/180000",
+        "title": "ChatGPTは34.0%、Claudeは3.4%？生成AIの検索利用率をAIメンバーと読み解いてみた",
+        "publisher": "せんぴび",
+        "reviewedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "id": "senpibi-claude",
+    "entity": "claude",
+    "kind": "reference",
+    "style": "anime",
+    "official": false,
+    "name": {
+      "zh": "Claude · くろうど",
+      "en": "Claude · くろうど",
+      "ja": "Claude · くろうど"
+    },
+    "description": {
+      "zh": "せんぴび笔下的 Claude，负责把草稿整理成文章。有时会直率地提出修改意见。",
+      "en": "Senpibi’s Claude turns drafts into articles and gives frank editorial feedback.",
+      "ja": "せんぴびが描く Claude。原案を記事にまとめ、ときには率直な意見を伝える。"
+    },
+    "story": {
+      "zh": "后篇记录用 Gemini 生成两张头像的提示词和修改过程。「くろ〜ど」在后续文章中写作「くろうど」，用的是同一张蓝发头像。",
+      "en": "The second post documents the prompts and revisions for two portraits made with Gemini. Later posts spell Claude’s name くろうど and retain the same blue-haired portrait.",
+      "ja": "後編では Gemini で二人の画像を作った際のプロンプトと修正を紹介。「くろ〜ど」は後の記事で「くろうど」と表記され、青髪の画像は同じ。"
+    },
+    "features": {
+      "zh": "蓝色短发，细框眼镜，白衬衫配深色西装外套，身后是电脑屏幕。",
+      "en": "Short blue hair, slim glasses, a white shirt and a dark blazer in front of computer screens.",
+      "ja": "青いショートヘアに細いフレームの眼鏡、白いシャツと濃色のジャケット。背後にはモニターが並ぶ。"
+    },
+    "author": "せんぴび",
+    "authorUrl": "https://cent-p2b2.hatenablog.com/",
+    "source": "https://cent-p2b2.hatenablog.com/entry/2026/07/10/184007",
+    "sourceTitle": "AIと3人でブログ記事を作ってみた【後編】 - 兼業投資家のデジタル菜園",
+    "originalPublication": "https://cent-p2b2.hatenablog.com/entry/2026/07/10/184007",
+    "sourceStatus": "creator-published",
+    "attribution": [
+      {
+        "name": "せんぴび",
+        "url": "https://cent-p2b2.hatenablog.com/",
+        "role": "original-character",
+        "publication": "https://cent-p2b2.hatenablog.com/entry/2026/07/10/184007"
+      }
+    ],
+    "method": "ai-generated",
+    "license": "source-only",
+    "licenseUrl": "https://cent-p2b2.hatenablog.com/entry/2026/07/10/184007",
+    "downloadable": false,
+    "bg": "#e1f3fb",
+    "color": "#205183",
+    "verifiedAt": "2026-12-26",
+    "origin": "web-collected",
+    "preview": null,
+    "assets": [],
+    "provenanceNote": {
+      "zh": "7 月 10 日前后两篇均刊载这张头像，后篇记录生成过程。12 月 13 日配图与早期 PNG 的 SHA-256 一致。仅链接原图。",
+      "en": "Both July 10 posts include this portrait. Part two describes its creation. The December 13 image has the same SHA-256 as the July PNG. Original link only.",
+      "ja": "7月10日の前後編に同じ画像を掲載。後編に制作過程がある。12月13日の画像と7月の PNG の SHA-256 は一致。原画へのリンクのみ。"
+    },
+    "observations": [
+      {
+        "url": "https://cent-p2b2.hatenablog.com/entry/2026/07/10/183145",
+        "title": "AIと3人でブログ記事を作ってみた【前編】",
+        "publisher": "せんぴび",
+        "reviewedAt": "2026-12-26"
+      },
+      {
+        "url": "https://cent-p2b2.hatenablog.com/entry/2026/07/11/043612",
+        "title": "AIと3人でブログ記事を作ってみた【追加】",
+        "publisher": "せんぴび",
+        "reviewedAt": "2026-12-26"
+      },
+      {
+        "url": "https://cent-p2b2.hatenablog.com/entry/2026/12/13/180000",
+        "title": "ChatGPTは34.0%、Claudeは3.4%？生成AIの検索利用率をAIメンバーと読み解いてみた",
+        "publisher": "せんぴび",
+        "reviewedAt": "2026-12-26"
+      }
+    ]
   }
 ]

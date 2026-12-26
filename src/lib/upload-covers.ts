@@ -101,7 +101,7 @@ type CoverLabel = (typeof projectPreviewLabels)[keyof typeof projectPreviewLabel
 const coverLabels = new Map<string, CoverLabel>([
   ...[...evidence.bilibiliPostImages, ...evidence.githubIssueImages, ...evidence.hatenaPostImages].map(cover => [cover.publication, 'postAttachment'] as const),
   ...evidence.noteCovers.filter(cover => 'kind' in cover && cover.kind === 'article-figure')
-    .map(cover => [cover.publication, 'postAttachment'] as const),
+    .map(cover => [cover.publication, cover.publication.includes('#') ? 'characterSheet' : 'postAttachment'] as const),
   ...evidence.githubCovers.filter(cover => 'kind' in cover && cover.kind === 'project-preview')
     .map(cover => [cover.publication, 'projectPreview'] as const),
   ...evidence.githubCovers.filter(cover => 'kind' in cover && cover.kind === 'project-icon')

@@ -1,0 +1,294 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "scope": "The July 10 articles show both portraits. The second describes their creation with Gemini. The same files recur with Nōton and Prekishi in the author’s later four-character article. Link only.",
+  "priorEvidence": {
+    "path": "content/research/2026-12-24/senpibi-ai-cast-author-portraits.json",
+    "sha256": "dd79094b8c5e46217685a6f67ea8f0f11212ce2ac1c8461083ed3daa98314301",
+    "kind": "browser-metadata-extract"
+  },
+  "about": {
+    "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20260711/20260711041724.png",
+    "finalUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20260711/20260711041724.png",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T07:59:47.107Z",
+    "sha256": "568930f97a510180ad69cdbb116730efca80188787be40096f1964b1e871ff33",
+    "bytes": 1064960,
+    "width": 833,
+    "height": 833,
+    "format": "png"
+  },
+  "publications": [
+    {
+      "url": "https://cent-p2b2.hatenablog.com/entry/2026/07/10/183145",
+      "finalUrl": "https://cent-p2b2.hatenablog.com/entry/2026/07/10/183145",
+      "httpStatus": 200,
+      "observedAt": "2026-12-26T07:58:53.081Z",
+      "sha256": "9c57a9c01dbcc0cd3180e898e56b3190d3a186a9c07c525c14a393c88e862b85",
+      "bytes": 65100,
+      "title": "AIと3人でブログ記事を作ってみた【前編】 - 兼業投資家のデジタル菜園",
+      "portraits": {
+        "gemini": {
+          "alt": "じぇみに",
+          "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20260710/20260710180512.png"
+        },
+        "claude": {
+          "alt": "くろーど",
+          "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20260710/20260710180531.png"
+        }
+      }
+    },
+    {
+      "url": "https://cent-p2b2.hatenablog.com/entry/2026/07/10/184007",
+      "finalUrl": "https://cent-p2b2.hatenablog.com/entry/2026/07/10/184007",
+      "httpStatus": 200,
+      "observedAt": "2026-12-26T07:58:53.082Z",
+      "sha256": "7a42eabd22ce43661206ee0fdb9ab4cf9ae8c3a4548d588838a23228dea85c02",
+      "bytes": 66964,
+      "title": "AIと3人でブログ記事を作ってみた【後編】 - 兼業投資家のデジタル菜園",
+      "portraits": {
+        "gemini": {
+          "alt": "じぇみに",
+          "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20260710/20260710180512.png"
+        },
+        "claude": {
+          "alt": "くろーど",
+          "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20260710/20260710180531.png"
+        }
+      }
+    },
+    {
+      "url": "https://cent-p2b2.hatenablog.com/entry/2026/07/11/043612",
+      "finalUrl": "https://cent-p2b2.hatenablog.com/entry/2026/07/11/043612",
+      "httpStatus": 200,
+      "observedAt": "2026-12-26T07:57:46.680Z",
+      "sha256": "33981667db13132f7b01eeb78d867e63f46261d63bf7e2c6a6cddf26233f9ada",
+      "bytes": 68401,
+      "title": "AIと3人でブログ記事を作ってみた【追加】 - 兼業投資家のデジタル菜園",
+      "portraits": {
+        "gemini": {
+          "alt": "じぇみに",
+          "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20260710/20260710180512.png"
+        },
+        "claude": {
+          "alt": "くろうど",
+          "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20260710/20260710180531.png"
+        },
+        "notebook": {
+          "alt": "の～とん",
+          "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20260711/20260711041724.png"
+        }
+      }
+    },
+    {
+      "url": "https://cent-p2b2.hatenablog.com/entry/2026/11/21/101626",
+      "finalUrl": "https://cent-p2b2.hatenablog.com/entry/2026/11/21/101626",
+      "httpStatus": 200,
+      "observedAt": "2026-12-26T07:58:54.205Z",
+      "sha256": "b6c35f7292dd80f73a6e3ee136bbd147d7525bd78b52afc182a2490b692362bf",
+      "bytes": 87013,
+      "title": "【新キャラ誕生】AIたちと会議して4人目の仲間「ぷれきし（Perplexity）」を迎えました！ - 兼業投資家のデジタル菜園",
+      "portraits": {
+        "gemini": {
+          "alt": "じぇみに（Gemini）",
+          "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20260710/20260710180512.png"
+        },
+        "claude": {
+          "alt": "くろうど（Claude）",
+          "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20260710/20260710180531.png"
+        },
+        "notebook": {
+          "alt": "の～とん（GeminiNotebook）",
+          "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20260711/20260711041724.png"
+        },
+        "perplexity": {
+          "alt": "ぷれきし",
+          "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20261121/20261121094724.png"
+        }
+      }
+    },
+    {
+      "url": "https://cent-p2b2.hatenablog.com/entry/2026/12/13/180000",
+      "finalUrl": "https://cent-p2b2.hatenablog.com/entry/2026/12/13/180000",
+      "httpStatus": 200,
+      "observedAt": "2026-12-26T07:58:53.862Z",
+      "sha256": "77ceebf9fd1b62bf41a7d8e7c27b9fb10d6dc903a3019e22930c28a5bdc59e80",
+      "bytes": 91755,
+      "title": "ChatGPTは34.0%、Claudeは3.4%？生成AIの検索利用率をAIメンバーと読み解いてみた - 兼業投資家のデジタル菜園",
+      "portraits": {
+        "gemini": {
+          "alt": "じぇみに（Gemini）",
+          "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20260710/20260710180512.png"
+        },
+        "claude": {
+          "alt": "くろうど（Claude）",
+          "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20260710/20260710180531.png"
+        },
+        "notebook": {
+          "alt": "の～とん（GeminiNotebook）",
+          "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20260711/20260711041724.png"
+        },
+        "perplexity": {
+          "alt": "ぷれきし（Perplexity）",
+          "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20261121/20261121094724.png"
+        }
+      }
+    }
+  ],
+  "portraits": [
+    {
+      "key": "gemini",
+      "characterId": "senpibi-gemini",
+      "image": {
+        "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20260710/20260710180512.png",
+        "finalUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20260710/20260710180512.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-26T07:59:47.305Z",
+        "sha256": "6ba932000fbb45789d2aa2fac8f76c295f95680041cc0fa61b6ad9127e0e786c",
+        "bytes": 1133032,
+        "width": 847,
+        "height": 847,
+        "format": "png"
+      },
+      "articles": [
+        "https://cent-p2b2.hatenablog.com/entry/2026/07/10/183145",
+        "https://cent-p2b2.hatenablog.com/entry/2026/07/10/184007",
+        "https://cent-p2b2.hatenablog.com/entry/2026/07/11/043612",
+        "https://cent-p2b2.hatenablog.com/entry/2026/11/21/101626",
+        "https://cent-p2b2.hatenablog.com/entry/2026/12/13/180000"
+      ]
+    },
+    {
+      "key": "claude",
+      "characterId": "senpibi-claude",
+      "image": {
+        "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20260710/20260710180531.png",
+        "finalUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20260710/20260710180531.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-26T07:59:47.294Z",
+        "sha256": "8552c0d86433b100a265cb1404f8d79e98a3de4be829703fbf87ad2b3357e50c",
+        "bytes": 1210949,
+        "width": 849,
+        "height": 846,
+        "format": "png"
+      },
+      "articles": [
+        "https://cent-p2b2.hatenablog.com/entry/2026/07/10/183145",
+        "https://cent-p2b2.hatenablog.com/entry/2026/07/10/184007",
+        "https://cent-p2b2.hatenablog.com/entry/2026/07/11/043612",
+        "https://cent-p2b2.hatenablog.com/entry/2026/11/21/101626",
+        "https://cent-p2b2.hatenablog.com/entry/2026/12/13/180000"
+      ]
+    },
+    {
+      "key": "notebook",
+      "characterId": "senpibi-notebook-nooton",
+      "image": {
+        "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20260711/20260711041724.png",
+        "finalUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20260711/20260711041724.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-26T07:59:47.107Z",
+        "sha256": "568930f97a510180ad69cdbb116730efca80188787be40096f1964b1e871ff33",
+        "bytes": 1064960,
+        "width": 833,
+        "height": 833,
+        "format": "png"
+      },
+      "articles": [
+        "https://cent-p2b2.hatenablog.com/entry/2026/07/11/043612",
+        "https://cent-p2b2.hatenablog.com/entry/2026/11/21/101626",
+        "https://cent-p2b2.hatenablog.com/entry/2026/12/13/180000"
+      ]
+    },
+    {
+      "key": "perplexity",
+      "characterId": "senpibi-perplexity-prekishi",
+      "image": {
+        "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20261121/20261121094724.png",
+        "finalUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20261121/20261121094724.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-26T07:59:49.235Z",
+        "sha256": "ba0c45c51eec71e949769b2cff5bac51a5bab0ba8f16ba6947ac78e2225be838",
+        "bytes": 1665449,
+        "width": 1200,
+        "height": 1200,
+        "format": "png"
+      },
+      "articles": [
+        "https://cent-p2b2.hatenablog.com/entry/2026/11/21/101626",
+        "https://cent-p2b2.hatenablog.com/entry/2026/12/13/180000"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "publisher": "せんぴび",
+      "publication": "https://cent-p2b2.hatenablog.com/entry/2026/07/10/183145",
+      "observedAt": "2026-12-26T07:59:47.305Z",
+      "priorEvidence": {
+        "path": "content/research/2026-12-26/senpibi-gemini-original.json",
+        "sha256": "65317980d2c7cfa8e71b7582f5efbbcccad7d326f09cd91e68ecb829260e9c00",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://cent-p2b2.hatenablog.com/entry/2026/07/10/183145",
+        "finalUrl": "https://cent-p2b2.hatenablog.com/entry/2026/07/10/183145",
+        "httpStatus": 200,
+        "observedAt": "2026-12-26T07:58:53.081Z",
+        "sha256": "9c57a9c01dbcc0cd3180e898e56b3190d3a186a9c07c525c14a393c88e862b85",
+        "bytes": 65100,
+        "title": "AIと3人でブログ記事を作ってみた【前編】 - 兼業投資家のデジタル菜園",
+        "declaration": {
+          "alt": "じぇみに",
+          "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20260710/20260710180512.png"
+        }
+      },
+      "image": {
+        "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20260710/20260710180512.png",
+        "finalUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20260710/20260710180512.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-26T07:59:47.305Z",
+        "sha256": "6ba932000fbb45789d2aa2fac8f76c295f95680041cc0fa61b6ad9127e0e786c",
+        "bytes": 1133032,
+        "width": 847,
+        "height": 847,
+        "format": "png"
+      }
+    },
+    {
+      "publisher": "せんぴび",
+      "publication": "https://cent-p2b2.hatenablog.com/entry/2026/07/10/184007",
+      "observedAt": "2026-12-26T07:59:47.294Z",
+      "priorEvidence": {
+        "path": "content/research/2026-12-26/senpibi-claude-original.json",
+        "sha256": "e3b21dcf40ba5d690f00a94a95d7434eebc09856dc1358831dc472934a6253f5",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://cent-p2b2.hatenablog.com/entry/2026/07/10/184007",
+        "finalUrl": "https://cent-p2b2.hatenablog.com/entry/2026/07/10/184007",
+        "httpStatus": 200,
+        "observedAt": "2026-12-26T07:58:53.082Z",
+        "sha256": "7a42eabd22ce43661206ee0fdb9ab4cf9ae8c3a4548d588838a23228dea85c02",
+        "bytes": 66964,
+        "title": "AIと3人でブログ記事を作ってみた【後編】 - 兼業投資家のデジタル菜園",
+        "declaration": {
+          "alt": "くろーど",
+          "src": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20260710/20260710180531.png"
+        }
+      },
+      "image": {
+        "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20260710/20260710180531.png",
+        "finalUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20260710/20260710180531.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-26T07:59:47.294Z",
+        "sha256": "8552c0d86433b100a265cb1404f8d79e98a3de4be829703fbf87ad2b3357e50c",
+        "bytes": 1210949,
+        "width": 849,
+        "height": 846,
+        "format": "png"
+      }
+    }
+  ],
+  "processing": "Unchanged author PNGs. Matched cast declarations across five original posts and checked SHA-256 against the December record. No permission for local display or cropping found in these posts."
+}

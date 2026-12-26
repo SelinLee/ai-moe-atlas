@@ -30,9 +30,20 @@ export type Resource={
   summary:Localized;rights:Localized;publicationDate:string|null;publishedAt?:string;addedAt?:string;sourceTitle?:string;
   verification?:{result:string;scope:string};bvid?:string;awemeId?:string;subtype?:string;durationSeconds?:number|null;
   likes?:{count:number;observedAt:string;sourceUrl:string;evidence?:{path:string;sha256:string}};
+  promptLanguage?:string;
   promptArchive?:{path:string;bodyStartLine:number;license:string;licensePath:string};
   relations:{title:string;url:string;role:string}[];
 };
+export function promptKeywords(record: Resource) {
+  return record.promptLanguage === 'ja' ? '日文 日语 日本語 Japanese' : '';
+}
+
+export function resourceAction(record: Resource, lang: Locale) {
+  const t = resourceText[lang];
+  if (record.category !== 'personas') return t.visit;
+  return record.promptLanguage === 'ja' ? t.persona.japanese : t.persona.original;
+}
+
 const external:Resource[]=registry.records as Resource[];
 const sourceTitles:Record<string,Localized>={
   'pixiv-ai-girls':{zh:'AI娘化 · 作者原图集',en:'AI personifications · creator collection',ja:'AI娘化 · 作者の作品集'},

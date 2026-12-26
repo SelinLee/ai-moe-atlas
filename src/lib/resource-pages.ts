@@ -11,7 +11,7 @@ import { quickTerms } from './quick-results.mjs';
 import { resourceNames } from './resource-search.mjs';
 import { characters, entities } from './data';
 import {
-  animations, byPublicationDate, byPublicationTime, comicEntries, resources, rigEntries,
+  animations, byPublicationDate, byPublicationTime, comicEntries, promptKeywords, resources, rigEntries,
   rigFormats, sourceAnchorAliases, stickerEntries, type Resource,
 } from './resources';
 
@@ -65,7 +65,7 @@ export function resourceKeywords(r: Resource) {
   const { episode, sequence } = comic ?? {};
   const terms = [
     ...Object.values(r.title), r.sourceTitle, r.publisher, r.bvid, r.awemeId, r.id, r.url,
-    ...Object.values(r.summary), ...(sticker?.characters ?? []), comic?.series,
+    ...Object.values(r.summary), promptKeywords(r), ...(sticker?.characters ?? []), comic?.series,
     rig && rigFormats[rig.format as keyof typeof rigFormats],
     ...locales.flatMap(lang => {
       const s = resourceText[lang];

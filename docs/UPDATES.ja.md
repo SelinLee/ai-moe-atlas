@@ -4,6 +4,14 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-26 · キャラクター設定と作者の原画
+
+りんくすの日本語設定を3枚のカードに整理。レッテルを嫌うナマズ、昔の思い出で仲間を引き留めるアニマ、読者を案内する黒猫のリムです。各設定の第4項に対話プロンプトがあり、それぞれの三面図へもリンクしています。制作テンプレートの後にプロンプトの利用案内があります。画像の転載や切り抜きの許諾は未確認です。
+
+せんぴびの「じぇみに」と「くろうど」を追加。7月10日の前後編に2人の画像があり、後編には制作過程もあります。の～とんとぷれきしを含む4人全員の画像が12月13日の記事と同じ SHA-256 でした。各人物のページから仲間と作者の原画をたどれます。掲載可能なファミリー数と配布パック数に変更はありません。引き続き画像の利用条件と期限を迎えたいいね数を確認します。
+
+[Namazu Leonis](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=personas#persona-links-lt-namazu) · [Anima Nostalgia](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=personas#persona-links-lt-anima) · [Codex Lim](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=personas#persona-links-lt-lim) · [せんぴび · Gemini & Claude](https://selinlee.github.io/ai-moe-atlas/ja/characters/senpibi-gemini/) · [SHA-256](../content/research/2026-12-26/senpibi-portrait-editions.json)
+
 ### 2026年12月26日 · 確認中の2組に別作者の作品を追加
 
 原記事へのリンクを2組追加しました。燕猫さんの Sakana Namazu はナマズの挿絵2点とフグと一緒の番外編1点です。あっきーたんさんの NotebookLM は読書メイドの単独2点と同じ記事の集合画2点です。転載・アイコン作成の許可は未確認のため、7点とも出典リンクのみ掲載します。
@@ -74,7 +82,7 @@ Claude、Gemini、GPT、千問のキャラクターカードに400 × 400ピク�
 
 **[🎨 キャラクター図鑑](#characters)** · [GPT · ZipZipPipe](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-chatgpt/) · [Gemini Pro · 原画と表情](https://selinlee.github.io/ai-moe-atlas/ja/characters/qinv-gemini-pro/) · [綺白 · Codex の竜娘ペット](https://selinlee.github.io/ai-moe-atlas/ja/characters/qibai-codex-dragon-girl/)
 
-**[💬 キャラクター性格プロンプト](#personas)** · [GLM 狐娘 · ZCode 版](https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md) · [Claude 娘「小克」· deslop 執筆カード](https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md) · [DeepSeek クジラ娘 · QQ チャット版](https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md)
+**[💬 キャラクター性格プロンプト](#personas)** · [GLM 狐娘 · ZCode 版](https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md) · [ナマズの日本語設定](https://note.com/links_lt/n/n601a51725cf0#8b424ee3-a095-4d6d-8294-6691d56f8d25) · [DeepSeek クジラ娘 · QQ チャット版](https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md)
 
 **[🎵 楽曲](#songs)** · [人は猫 · 大肥魚カバー](https://www.bilibili.com/video/BV1fYpn6SEk9/) · [我的悲伤是水做的 · 白竜娘の描き直し](https://www.bilibili.com/video/BV14Cnu64ErL/) · [DeepSeek と GPT · メズマライザー](https://www.bilibili.com/video/BV1a84G6sEu6/)
 

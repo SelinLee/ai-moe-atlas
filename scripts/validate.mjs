@@ -4,6 +4,7 @@ import { assertSource,sha256 } from './lib/policy.mjs';
 import { approvedAnimaAvatars } from './lib/animavn.mjs';
 import { assertUsageReview } from '../src/lib/usage-policy.mjs';
 import { assertAvatarExcerpts } from './lib/avatar-excerpts.mjs';
+import { assertCreatorPrompt } from './lib/creator-prompts.mjs';
 import { assertCreatorDetails } from './lib/creator-details.mjs';
 import { assertCreatorOriginals, assertRepresentativeSources } from './lib/creator-originals.mjs';
 import { assertCandidateReport } from './lib/candidates.mjs';
@@ -185,6 +186,7 @@ const noteFigureImage = /^https:\/\/assets\.st-note\.com\/img\/\d+-[A-Za-z0-9_-]
 for (const cover of uploadCovers.noteCovers) {
   const record=recordsByUrl.get(cover.publication);
   const [imagePath, imageQuery]=cover.imageUrl.split('?');
+  const articleUrl=record?.promptLanguage==='ja' ? cover.publication.split('#')[0] : cover.publication;
   const responsive=cover.kind==='responsive-header';
   const validImage=cover.kind==='article-figure'
     ? noteFigureImage.test(cover.imageUrl) && cover.declaredImage?.split('?')[0]===cover.imageUrl
@@ -193,7 +195,7 @@ for (const cover of uploadCovers.noteCovers) {
       (responsive ? /^width=[1-9]\d{0,3}$/.test(imageQuery) && cover.imageUrl===`${imagePath}?${imageQuery}` :
         cover.kind===undefined && cover.imageUrl===imagePath);
   if (!record || coverPublications.has(cover.publication) ||
-      cover.publication.match(notePublication)?.[1]!==cover.publisherUrl ||
+      articleUrl.match(notePublication)?.[1]!==cover.publisherUrl ||
       !cover.publisher?.trim() || !cover.title?.trim() ||
       cover.httpStatus!==200 || cover.imageHttpStatus!==200 ||
       !validImage ||
@@ -203,6 +205,7 @@ for (const cover of uploadCovers.noteCovers) {
     throw new Error('Invalid note.com upload cover evidence: '+cover.publication);
   }
   const observation=JSON.parse(await readFile(record.evidence.path,'utf8'));
+  if (record.promptLanguage==='ja') assertCreatorPrompt(record,observation,cover);
   const recordedTime=observation.publishedAt ?? observation.publicationTime;
   const samePublicationTime=recordedTime
     ? Date.parse(recordedTime)===Date.parse(cover.publishedAt)
@@ -222,6 +225,11 @@ for (const cover of uploadCovers.noteCovers) {
     }
   }
   coverPublications.add(cover.publication);
+}
+for (const record of resources.records) {
+  if (record.promptLanguage && (record.promptLanguage!=='ja' || !uploadCovers.noteCovers.some(c=>c.publication===record.url))) {
+    throw new Error('Missing reviewed prompt source or cover: '+record.id);
+  }
 }
 const pendingNotePublications=new Set();
 for (const row of uploadCovers.notePending) {
