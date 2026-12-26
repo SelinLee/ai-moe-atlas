@@ -4,6 +4,10 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-26 · 角色目录直达作者原图
+
+角色目录、分类检索和详情页补上 6 个原图入口。导演梅林君的 NotebookLM、Cursor、Suno、Midjourney 各指向对应设定图，详情保留萌版与有梗版。あっきーたん的读书女仆和燕猫的鲶鱼各指向作者单人图，并提供原文图位链接。连同せんぴび的「の～とん」，复核了 16 份原件的尺寸和 SHA-256。note 的 WebP 响应单列，原格式文件与留存哈希一致。逐件转载、嵌入及截取头像的许可仍待核。[角色分类](https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=characters) · [逐图核验](../content/research/2026-12-26/creator-card-original-links.json)
+
 ### 2026-12-26 · 恢复投稿封面与原曲出处
 
 复查 25 条已有封面缺口，找回清风舞月Lunar_Flirt 的《月の椀》原投稿封面（1909 × 1073），并补上原曲与 RVC 模型作者的出处。其余 24 条按本次官方接口结果更新待补日期，包括《Glass and Slow》早期版和《后会友期》翻唱版。[封面复查记录](../content/research/2026-12-26/bilibili-returned-candidates-and-cover-recheck.json)

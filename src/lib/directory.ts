@@ -10,7 +10,7 @@ import { resources, promptKeywords, resourceAction, animationRanks, stickerEntri
 import { chibiCollection } from './chibi';
 import { referenceCollection } from './references';
 import doodles from '../../public/generated/rough-doodle-v1/manifest.json';
-import { projectCoverSources, reviewedExternalCover, uploadCoverByPublication, uploadCoverLabelFor } from './upload-covers';
+import { characterCoverLinks, projectCoverSources, reviewedExternalCover, uploadCoverByPublication, uploadCoverLabelFor } from './upload-covers';
 import songs from '../../content/songs.json';
 import categoryArtwork from '../../content/category-preview-artwork.json';
 import douyinCovers from '../../content/douyin-work-covers.json';
@@ -105,19 +105,26 @@ export function directoryIndex(lang: Locale) {
   const n = navigation[lang];
   const s = t(lang);
   const rs = resourceText[lang];
-  const rows: SearchResult[] = characters.map(c => ({
-    title: c.name[lang],
-    by: c.author,
-    categories: ['characters'],
-    image: portrait(c.id, n.artCredit, lang),
-    avatarDetail: avatarCard(c.id, c.source, lang),
-    href: path(`${lang}/characters/${c.id}/`),
-    keywords: characterKeywords(c),
-    action: c.downloadable
-      ? { label: n.pack, href: packDownload(c.id), download: true }
-      : { label: s.viewSource, href: c.source },
-    sourceHref: c.sourceStatus === 'creator-published' && c.originalPublication ? c.originalPublication : c.source,
-  }));
+  const rows: SearchResult[] = characters.map(c => {
+    const sourceHref = c.sourceStatus === 'creator-published' && c.originalPublication ? c.originalPublication : c.source;
+    const cover = characterCoverLinks(c.id, sourceHref, lang);
+    return {
+      title: c.name[lang],
+      by: c.author,
+      categories: ['characters'],
+      image: portrait(c.id, n.artCredit, lang),
+      avatarDetail: avatarCard(c.id, c.source, lang),
+      href: path(`${lang}/characters/${c.id}/`),
+      keywords: characterKeywords(c),
+      action: c.downloadable
+        ? { label: n.pack, href: packDownload(c.id), download: true }
+        : { label: s.viewSource, href: c.source },
+      sourceHref,
+      uploadCover: cover?.href,
+      uploadCoverLabel: cover?.label,
+      uploadCoverSource: cover?.source,
+    };
+  });
   for (const song of songs) {
     rows.push({
       title: song.title[lang],
@@ -234,9 +241,9 @@ export function directoryIndex(lang: Locale) {
     });
   }
   for (const row of rows) {
-    row.uploadCover = uploadCoverByPublication.get(row.sourceHref);
-    row.uploadCoverLabel = uploadCoverLabelFor(row.sourceHref, lang);
-    row.uploadCoverSource = projectCoverSources.get(row.sourceHref);
+    row.uploadCover ??= uploadCoverByPublication.get(row.sourceHref);
+    row.uploadCoverLabel ??= uploadCoverLabelFor(row.sourceHref, lang);
+    row.uploadCoverSource ??= projectCoverSources.get(row.sourceHref);
     const labels = row.categories.map(c => rs.category[c].title);
     row.keywords = searchText([row.title, row.by, row.image?.credit ?? row.avatarDetail?.credit ?? row.externalCover?.credit, row.sourceHref, row.keywords, ...labels].join(' '));
   }

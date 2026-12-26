@@ -1,0 +1,582 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "reviewedAt": "2026-12-26T09:04:37.337Z",
+  "sourceEvidence": {
+    "path": "content/research/2026-12-26/family-portraits.json",
+    "sha256": "ffe918b8242669c6f2c0b691f7ef5c55fd5b808b8a141f58bcd3a9b09d4c0c7a"
+  },
+  "reviewScope": "Compared current creator publications and original image responses with the retained artwork ledger. For note images, Chrome was checked with its default image accept header and with PNG/JPEG requested. The original-format bytes matched the retained files. A WebP response at the same URL is recorded separately.",
+  "licenseScope": "The publications give access to their artwork. The linked pages reviewed here did not establish picture-specific republication, embedding or cropping permission.",
+  "cards": [
+    {
+      "id": "senpibi-notebook-nooton",
+      "author": "せんぴび",
+      "primary": "senpibi-notebook-nooton-1",
+      "source": [
+        "senpibi-notebook-nooton-1"
+      ],
+      "decision": "source-link-only",
+      "existingCover": true
+    },
+    {
+      "id": "note-sakana-namazu-catfish",
+      "author": "燕猫",
+      "primary": "tsubame-namazu-9",
+      "source": [
+        "tsubame-namazu-9",
+        "tsubame-namazu-10",
+        "tsubame-namazu-with-fugu"
+      ],
+      "decision": "source-link-only",
+      "existingCover": false
+    },
+    {
+      "id": "notebooklm-noto-chan",
+      "author": "あっきーたん🌻🌴｜AI×推し活×教育のクリエイター",
+      "primary": "akky-notebook-14",
+      "source": [
+        "akky-notebook-14",
+        "akky-notebook-15",
+        "akky-notebook-16",
+        "akky-notebook-17"
+      ],
+      "decision": "source-link-only",
+      "existingCover": false
+    },
+    {
+      "id": "aimbti-notebooklm",
+      "author": "导演梅林君",
+      "primary": "merlin-notebooklm-classic",
+      "source": [
+        "merlin-notebooklm-classic",
+        "merlin-notebooklm-cute"
+      ],
+      "decision": "source-link-only",
+      "existingCover": false
+    },
+    {
+      "id": "aimbti-cursor",
+      "author": "导演梅林君",
+      "primary": "merlin-cursor-classic",
+      "source": [
+        "merlin-cursor-classic",
+        "merlin-cursor-cute"
+      ],
+      "decision": "source-link-only",
+      "existingCover": false
+    },
+    {
+      "id": "aimbti-suno",
+      "author": "导演梅林君",
+      "primary": "merlin-suno-classic",
+      "source": [
+        "merlin-suno-classic",
+        "merlin-suno-cute"
+      ],
+      "decision": "source-link-only",
+      "existingCover": false
+    },
+    {
+      "id": "aimbti-midjourney",
+      "author": "导演梅林君",
+      "primary": "merlin-midjourney-classic",
+      "source": [
+        "merlin-midjourney-classic",
+        "merlin-midjourney-cute"
+      ],
+      "decision": "source-link-only",
+      "existingCover": false
+    }
+  ],
+  "sourcePages": [
+    {
+      "url": "https://note.com/major_stoat7376/n/n9647811a1370",
+      "title": "ナマズに会いに行ったらフグも居た｜燕猫",
+      "httpStatus": 200,
+      "observedAt": "2026-12-26T09:02:29.058Z",
+      "sourceSha256": "673b0d93944efed690eb8c451fd27f590592492da5ad73fbdac05fdb74018ec8",
+      "images": [
+        "tsubame-namazu-with-fugu"
+      ],
+      "termsReview": "No item-specific reuse statement was located on this publication."
+    },
+    {
+      "url": "https://note.com/major_stoat7376/n/n728cc0cf3ddd",
+      "title": "AIの自画像イラストを集合したページ｜燕猫",
+      "httpStatus": 200,
+      "observedAt": "2026-12-26T09:02:29.151Z",
+      "sourceSha256": "df43bc34d3cf2351953111911b08a0692d122a697d2164340eb036c45cc32d85",
+      "images": [
+        "tsubame-namazu-9",
+        "tsubame-namazu-10"
+      ],
+      "termsReview": "No item-specific reuse statement was located on this publication."
+    },
+    {
+      "url": "https://cent-p2b2.hatenablog.com/entry/2026/07/11/043612",
+      "title": "AIと3人でブログ記事を作ってみた【追加】 - 兼業投資家のデジタル菜園",
+      "httpStatus": 200,
+      "observedAt": "2026-12-26T09:02:29.175Z",
+      "sourceSha256": "33981667db13132f7b01eeb78d867e63f46261d63bf7e2c6a6cddf26233f9ada",
+      "images": [
+        "senpibi-notebook-nooton-1"
+      ],
+      "termsReview": "No item-specific reuse statement was located on this publication."
+    },
+    {
+      "url": "https://note.com/calm_prawn8319/n/n14d047c28437",
+      "title": "AIを同じクラスのJKに例えたら、使い分けが一瞬で分かった件｜あっきーたん🌻🌴｜AI×推し活×教育のクリエイター",
+      "httpStatus": 200,
+      "observedAt": "2026-12-26T09:02:29.202Z",
+      "sourceSha256": "258ca3a232decd211714880458ae068194016fa2bc0f3223c59b1def1e46b520",
+      "images": [
+        "akky-notebook-14",
+        "akky-notebook-15",
+        "akky-notebook-16",
+        "akky-notebook-17"
+      ],
+      "termsReview": "No item-specific reuse statement was located on this publication."
+    }
+  ],
+  "aimbti": [
+    {
+      "url": "https://aimbti.art/",
+      "status": 200,
+      "sourceSha256": "92533f4c08fee901890b9521b150efde6740ecab66cea4d03ae5cb04cb86f696",
+      "checkedAt": "2026-12-26T09:03:31.735Z",
+      "credits": "@导演梅林君\n小红书",
+      "footer": [
+        "本套为原创非官方拟人二创，角色均设定为成年人。本图鉴包括大模型品牌与 AI 应用产品。MBTI 用于创作；梗来源与原创改写分别注明，历史梗不代表当前版本能力。"
+      ],
+      "rows": [
+        {
+          "name": "Midjourney",
+          "links": [
+            {
+              "title": "打开原图 ↗",
+              "url": "https://aimbti.art/characters/15-midjourney-ISFP-meme.webp"
+            },
+            {
+              "title": "保存图片 ↓",
+              "url": "https://aimbti.art/characters/15-midjourney-ISFP-meme.webp"
+            }
+          ],
+          "visual": "https://aimbti.art/characters/15-midjourney-ISFP-meme.webp"
+        },
+        {
+          "name": "Suno",
+          "links": [
+            {
+              "title": "打开原图 ↗",
+              "url": "https://aimbti.art/characters/16-suno-INFP-meme.webp"
+            },
+            {
+              "title": "保存图片 ↓",
+              "url": "https://aimbti.art/characters/16-suno-INFP-meme.webp"
+            }
+          ],
+          "visual": "https://aimbti.art/characters/16-suno-INFP-meme.webp"
+        },
+        {
+          "name": "Cursor",
+          "links": [
+            {
+              "title": "打开原图 ↗",
+              "url": "https://aimbti.art/characters/22-cursor-INTJ-meme.webp"
+            },
+            {
+              "title": "保存图片 ↓",
+              "url": "https://aimbti.art/characters/22-cursor-INTJ-meme.webp"
+            }
+          ],
+          "visual": "https://aimbti.art/characters/22-cursor-INTJ-meme.webp"
+        },
+        {
+          "name": "NotebookLM",
+          "links": [
+            {
+              "title": "打开原图 ↗",
+              "url": "https://aimbti.art/characters/23-notebooklm-INTP-meme.webp"
+            },
+            {
+              "title": "保存图片 ↓",
+              "url": "https://aimbti.art/characters/23-notebooklm-INTP-meme.webp"
+            }
+          ],
+          "visual": "https://aimbti.art/characters/23-notebooklm-INTP-meme.webp"
+        }
+      ]
+    },
+    {
+      "url": "https://aimbti.art/cute",
+      "status": 200,
+      "sourceSha256": "9855ab65913e3dbf78117581af96d125ba6a461863296565bd3c820cee1c5c0c",
+      "checkedAt": "2026-12-26T09:03:33.133Z",
+      "credits": "@导演梅林君\n小红书",
+      "footer": [],
+      "rows": [
+        {
+          "name": "Midjourney",
+          "links": [
+            {
+              "title": "打开原图 ↗",
+              "url": "https://aimbti.art/cute/characters/15-midjourney-ISFP-cute.webp"
+            },
+            {
+              "title": "保存图片 ↓",
+              "url": "https://aimbti.art/cute/characters/15-midjourney-ISFP-cute.webp"
+            }
+          ],
+          "visual": "https://aimbti.art/cute/characters/15-midjourney-ISFP-cute.webp"
+        },
+        {
+          "name": "Suno",
+          "links": [
+            {
+              "title": "打开原图 ↗",
+              "url": "https://aimbti.art/cute/characters/16-suno-INFP-cute.webp"
+            },
+            {
+              "title": "保存图片 ↓",
+              "url": "https://aimbti.art/cute/characters/16-suno-INFP-cute.webp"
+            }
+          ],
+          "visual": "https://aimbti.art/cute/characters/16-suno-INFP-cute.webp"
+        },
+        {
+          "name": "Cursor",
+          "links": [
+            {
+              "title": "打开原图 ↗",
+              "url": "https://aimbti.art/cute/characters/22-cursor-INTJ-cute.webp"
+            },
+            {
+              "title": "保存图片 ↓",
+              "url": "https://aimbti.art/cute/characters/22-cursor-INTJ-cute.webp"
+            }
+          ],
+          "visual": "https://aimbti.art/cute/characters/22-cursor-INTJ-cute.webp"
+        },
+        {
+          "name": "NotebookLM",
+          "links": [
+            {
+              "title": "打开原图 ↗",
+              "url": "https://aimbti.art/cute/characters/23-notebooklm-INTP-cute.webp"
+            },
+            {
+              "title": "保存图片 ↓",
+              "url": "https://aimbti.art/cute/characters/23-notebooklm-INTP-cute.webp"
+            }
+          ],
+          "visual": "https://aimbti.art/cute/characters/23-notebooklm-INTP-cute.webp"
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "key": "senpibi-notebook-nooton-1",
+      "author": "せんぴび",
+      "kind": "portrait",
+      "post": "https://cent-p2b2.hatenablog.com/entry/2026/07/11/043612",
+      "source": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20260711/20260711041724.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-26T09:02:31.963Z",
+      "format": "png",
+      "bytes": 1064960,
+      "width": 833,
+      "height": 833,
+      "sha256": "568930f97a510180ad69cdbb116730efca80188787be40096f1964b1e871ff33",
+      "usage": "source-link-only"
+    },
+    {
+      "key": "akky-notebook-14",
+      "author": "あっきーたん🌻🌴｜AI×推し活×教育のクリエイター",
+      "kind": "portrait",
+      "post": "https://note.com/calm_prawn8319/n/n14d047c28437",
+      "anchor": "306FEE0E-B1BD-4A65-830D-1B497F2921C9",
+      "source": "https://assets.st-note.com/production/uploads/images/261343864/picture_pc_bdbfd43730019c7d80dc5e25d2a8c3bb.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-26T09:03:57.177Z",
+      "format": "png",
+      "bytes": 64228,
+      "width": 1280,
+      "height": 698,
+      "sha256": "dfdd360742b90e49efdce1698d17248c7985c8d0f5c7045e1dda88043fd7d1c7",
+      "usage": "source-link-only",
+      "browserWebp": {
+        "observedAt": "2026-12-26T09:03:31.831Z",
+        "format": "webp",
+        "bytes": 27026,
+        "sha256": "0d2a89e09001b1948680ef5f1b329c887b1d7bb713366b53a1ba7cc8966893eb",
+        "width": 1280,
+        "height": 698
+      }
+    },
+    {
+      "key": "akky-notebook-15",
+      "author": "あっきーたん🌻🌴｜AI×推し活×教育のクリエイター",
+      "kind": "portrait",
+      "post": "https://note.com/calm_prawn8319/n/n14d047c28437",
+      "anchor": "78DA1A90-1E8C-43D5-A4BA-3900E3DCDC1E",
+      "source": "https://assets.st-note.com/production/uploads/images/261343869/picture_pc_aedff2b86225a8f9ba086548123a04dc.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-26T09:03:57.682Z",
+      "format": "png",
+      "bytes": 318840,
+      "width": 1280,
+      "height": 698,
+      "sha256": "1661957349b3eb56a3a895c7fc2839995e68e0cec3a245379d5caacb721165d7",
+      "usage": "source-link-only",
+      "browserWebp": {
+        "observedAt": "2026-12-26T09:03:32.396Z",
+        "format": "webp",
+        "bytes": 21444,
+        "sha256": "882267728a4020d59ecdcbd48cfe3b54c0f3f4029f107870526388594e08075d",
+        "width": 1280,
+        "height": 698
+      }
+    },
+    {
+      "key": "akky-notebook-16",
+      "author": "あっきーたん🌻🌴｜AI×推し活×教育のクリエイター",
+      "kind": "illustration",
+      "post": "https://note.com/calm_prawn8319/n/n14d047c28437",
+      "anchor": "E5DA9B2A-ECAF-4636-9E98-236BBDB26884",
+      "source": "https://assets.st-note.com/production/uploads/images/261343950/picture_pc_da85fd3b327176f42ae8da10ae626e86.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-26T09:03:58.107Z",
+      "format": "png",
+      "bytes": 522556,
+      "width": 1280,
+      "height": 698,
+      "sha256": "668ddb81e72bc0fab40bd226874c968dd70075c7a59d802dd3ef08606256b6d9",
+      "usage": "source-link-only",
+      "browserWebp": {
+        "observedAt": "2026-12-26T09:03:33.201Z",
+        "format": "webp",
+        "bytes": 212296,
+        "sha256": "56d69be0efe78c571b89722ed191773192636f785310b04a5cd3c8b27866642f",
+        "width": 1280,
+        "height": 698
+      }
+    },
+    {
+      "key": "akky-notebook-17",
+      "author": "あっきーたん🌻🌴｜AI×推し活×教育のクリエイター",
+      "kind": "illustration",
+      "post": "https://note.com/calm_prawn8319/n/n14d047c28437",
+      "anchor": "72E2E228-BBB8-4144-B763-267E82D5688C",
+      "source": "https://assets.st-note.com/production/uploads/images/261343948/picture_pc_98e7cab3b04186a51f37bb4fe474ebd8.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-26T09:03:58.529Z",
+      "format": "png",
+      "bytes": 578226,
+      "width": 1280,
+      "height": 714,
+      "sha256": "363706d0856c08d15cd23bf98926639cfeb14a74f27f5c38b70e4a4d05812147",
+      "usage": "source-link-only",
+      "browserWebp": {
+        "observedAt": "2026-12-26T09:03:33.946Z",
+        "format": "webp",
+        "bytes": 217342,
+        "sha256": "c7c9884da6039e174c092f238d9167973bf7a445b18c50e05ed02e72a7e624b3",
+        "width": 1280,
+        "height": 714
+      }
+    },
+    {
+      "key": "tsubame-namazu-9",
+      "author": "燕猫",
+      "kind": "illustration",
+      "post": "https://note.com/major_stoat7376/n/n728cc0cf3ddd",
+      "anchor": "a1fd96ac-938d-4447-82b8-5a4e315ce8c7",
+      "source": "https://assets.st-note.com/img/1786945333-VWh1eGgDptwysfmCqZEaLQnJ.jpg",
+      "httpStatus": 200,
+      "observedAt": "2026-12-26T09:04:00.843Z",
+      "format": "jpeg",
+      "bytes": 301322,
+      "width": 1376,
+      "height": 1440,
+      "sha256": "89683160d40a1bbd666794deb378538f09b8a33688d51392bef0b27d122506f8",
+      "usage": "source-link-only",
+      "browserWebp": {
+        "observedAt": "2026-12-26T09:03:35.262Z",
+        "format": "webp",
+        "bytes": 219908,
+        "sha256": "6f682d5b141a5a2e7ad944920a1e44ea35e09719271364d1538cfe6ed220f22d",
+        "width": 1376,
+        "height": 1440
+      }
+    },
+    {
+      "key": "tsubame-namazu-10",
+      "author": "燕猫",
+      "kind": "illustration",
+      "post": "https://note.com/major_stoat7376/n/n728cc0cf3ddd",
+      "anchor": "2436514a-bb3f-4078-8e1d-78428c6f6be9",
+      "source": "https://assets.st-note.com/img/1786945348-TukMcmCiEWPbj8an3XO1ySGA.jpg",
+      "httpStatus": 200,
+      "observedAt": "2026-12-26T09:04:01.223Z",
+      "format": "jpeg",
+      "bytes": 325298,
+      "width": 1376,
+      "height": 1440,
+      "sha256": "fc3980bcf77bf975772e51705e2a90d5bc45a27f8c42d0e6a2de1c4205385a3a",
+      "usage": "source-link-only",
+      "browserWebp": {
+        "observedAt": "2026-12-26T09:03:36.167Z",
+        "format": "webp",
+        "bytes": 259176,
+        "sha256": "4ada429fc7b5d309b40238751e78aeb1f4e237c4ec74e49677e6355204ff34ea",
+        "width": 1376,
+        "height": 1440
+      }
+    },
+    {
+      "key": "tsubame-namazu-with-fugu",
+      "author": "燕猫",
+      "kind": "group",
+      "post": "https://note.com/major_stoat7376/n/n9647811a1370",
+      "anchor": "3f90507e-0087-4e92-9da0-bbefebfc39b4",
+      "source": "https://assets.st-note.com/img/1787350620-p3MPTB12oNUwLzKtaXbuIdxm.jpg",
+      "httpStatus": 200,
+      "observedAt": "2026-12-26T09:04:03.046Z",
+      "format": "jpeg",
+      "bytes": 141850,
+      "width": 768,
+      "height": 1152,
+      "sha256": "68a19e44ec49b8c24d3fa327a520ae67c589c5b53eb324349e61b1cd09e7c54e",
+      "usage": "source-link-only",
+      "browserWebp": {
+        "observedAt": "2026-12-26T09:03:37.301Z",
+        "format": "webp",
+        "bytes": 114872,
+        "sha256": "c258d80ad5ce721812abfd5458cd2d36453fc3a0d026e0e8d414a4c90cc3617f",
+        "width": 768,
+        "height": 1152
+      }
+    },
+    {
+      "key": "merlin-notebooklm-classic",
+      "author": "导演梅林君",
+      "kind": "design",
+      "post": "https://aimbti.art/",
+      "source": "https://aimbti.art/characters/23-notebooklm-INTP-meme.webp",
+      "httpStatus": 200,
+      "observedAt": "2026-12-26T09:02:35.200Z",
+      "format": "webp",
+      "bytes": 1892232,
+      "width": 1536,
+      "height": 1024,
+      "sha256": "c3ac9eb13a85adc8c6e3ac3e7e1a033026fedbe0b016e26132825bf5fca3bcdc",
+      "usage": "source-link-only"
+    },
+    {
+      "key": "merlin-notebooklm-cute",
+      "author": "导演梅林君",
+      "kind": "design",
+      "post": "https://aimbti.art/cute",
+      "source": "https://aimbti.art/cute/characters/23-notebooklm-INTP-cute.webp",
+      "httpStatus": 200,
+      "observedAt": "2026-12-26T09:02:35.213Z",
+      "format": "webp",
+      "bytes": 2014526,
+      "width": 1536,
+      "height": 1024,
+      "sha256": "cfdc3300f0046828bc4842c69301f17d692b00d541a25c37b71649fdeffd7511",
+      "usage": "source-link-only"
+    },
+    {
+      "key": "merlin-cursor-classic",
+      "author": "导演梅林君",
+      "kind": "views",
+      "post": "https://aimbti.art/",
+      "source": "https://aimbti.art/characters/22-cursor-INTJ-meme.webp",
+      "httpStatus": 200,
+      "observedAt": "2026-12-26T09:02:35.932Z",
+      "format": "webp",
+      "bytes": 1894506,
+      "width": 1536,
+      "height": 1024,
+      "sha256": "8e04adb72226cf7e081904d777e503ae58fcfcfb9edf6612b4480da577af1747",
+      "usage": "source-link-only"
+    },
+    {
+      "key": "merlin-cursor-cute",
+      "author": "导演梅林君",
+      "kind": "design",
+      "post": "https://aimbti.art/cute",
+      "source": "https://aimbti.art/cute/characters/22-cursor-INTJ-cute.webp",
+      "httpStatus": 200,
+      "observedAt": "2026-12-26T09:02:36.006Z",
+      "format": "webp",
+      "bytes": 1861752,
+      "width": 1536,
+      "height": 1024,
+      "sha256": "368c3b7e8abad61dc458cdd350a89bf11e57292defb9d54797cf5f2ec8bc4810",
+      "usage": "source-link-only"
+    },
+    {
+      "key": "merlin-suno-classic",
+      "author": "导演梅林君",
+      "kind": "views",
+      "post": "https://aimbti.art/",
+      "source": "https://aimbti.art/characters/16-suno-INFP-meme.webp",
+      "httpStatus": 200,
+      "observedAt": "2026-12-26T09:02:36.015Z",
+      "format": "webp",
+      "bytes": 2075164,
+      "width": 1536,
+      "height": 1024,
+      "sha256": "65420c494af7732ded27c0442b819aebf387d55c44101126a9ad892b91a98608",
+      "usage": "source-link-only"
+    },
+    {
+      "key": "merlin-suno-cute",
+      "author": "导演梅林君",
+      "kind": "design",
+      "post": "https://aimbti.art/cute",
+      "source": "https://aimbti.art/cute/characters/16-suno-INFP-cute.webp",
+      "httpStatus": 200,
+      "observedAt": "2026-12-26T09:02:36.934Z",
+      "format": "webp",
+      "bytes": 1750064,
+      "width": 1536,
+      "height": 1024,
+      "sha256": "4a84c8ae3ea0e40013b0a290a76069b3613eb6579084b6a7743f97639839af71",
+      "usage": "source-link-only"
+    },
+    {
+      "key": "merlin-midjourney-classic",
+      "author": "导演梅林君",
+      "kind": "design",
+      "post": "https://aimbti.art/",
+      "source": "https://aimbti.art/characters/15-midjourney-ISFP-meme.webp",
+      "httpStatus": 200,
+      "observedAt": "2026-12-26T09:02:36.972Z",
+      "format": "webp",
+      "bytes": 1901220,
+      "width": 1536,
+      "height": 1024,
+      "sha256": "858c7863f604a5f4f8889473ba8c8ea9367248f6424beccab1346a8f1f562b07",
+      "usage": "source-link-only"
+    },
+    {
+      "key": "merlin-midjourney-cute",
+      "author": "导演梅林君",
+      "kind": "design",
+      "post": "https://aimbti.art/cute",
+      "source": "https://aimbti.art/cute/characters/15-midjourney-ISFP-cute.webp",
+      "httpStatus": 200,
+      "observedAt": "2026-12-26T09:02:36.968Z",
+      "format": "webp",
+      "bytes": 1879640,
+      "width": 1536,
+      "height": 1024,
+      "sha256": "1e42ce759d42debca1ce794f7886419e648f97e8b545fc5370effbca7b784457",
+      "usage": "source-link-only"
+    }
+  ]
+}

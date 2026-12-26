@@ -7,6 +7,7 @@ import assert from 'node:assert/strict';
 const origin = process.env.ATLAS_TEST_URL ?? 'http://127.0.0.1:4322/ai-moe-atlas';
 const reviews = JSON.parse(await readFile('content/reviews/artwork-uses.json', 'utf8'));
 const signed = JSON.parse(await readFile('content/research/2026-12-26/signed-avatar-directory-review.json', 'utf8'));
+const portraitSources = JSON.parse(await readFile('content/research/2026-12-26/family-portraits.json', 'utf8'));
 const characters = JSON.parse(await readFile('content/characters.json', 'utf8'));
 const contributors = JSON.parse(await readFile('content/community-contributors.json', 'utf8'));
 const {records} = JSON.parse(await readFile('content/resources.json', 'utf8'));
@@ -226,7 +227,20 @@ try {
     }
     const indexUrl = new URL(await page.locator('#directory-results').getAttribute('data-index'), root);
     assert.equal(indexUrl.searchParams.get('v'), createHash('sha256').update(JSON.stringify(index)).digest('hex').slice(0,16));
-    for (const row of index) assert.equal(row.uploadCover, coversByPublication.get(row.sourceHref));
+    for (const row of index) {
+      const registered = coversByPublication.get(row.sourceHref);
+      const id = row.categories[0] === 'characters' ? row.href.split('/').filter(Boolean).at(-1) : null;
+      const subject = portraitSources.subjects.find(subject => subject.characterId === id);
+      const binding = subject?.images.every(file => file.decision === 'link-only') && subject.images[0];
+      const original = !registered && binding && portraitSources.files.find(file => file.key === binding.key);
+      assert.equal(row.uploadCover, registered ?? (original ? original.source : undefined), row.href);
+      if (original) {
+        const source = original.anchor ? original.post + '#' + original.anchor : original.post;
+        assert.equal(row.uploadCoverSource, source, row.href);
+        assert.equal(row.uploadCoverLabel, {zh:'出处配图',en:'Source artwork',ja:'出典の画像'}[lang]);
+        assert.equal(row.image ?? row.avatarDetail ?? row.externalCover, undefined, row.href);
+      }
+    }
     assert.equal(index.filter(row => row.externalCover).length, externalReviews.size);
     for (const row of index) {
       const review = externalReviews.get(row.href.split('#')[1]);
@@ -262,6 +276,13 @@ try {
         await checkSourceArt(card, row);
         coverKinds.set(cover.kind, row);
       }
+      for (const row of index.filter(row => row.categories[0] === 'characters' && row.uploadCover && !coversByPublication.has(row.sourceHref))) {
+        const card = artworkPage.locator('.character-card').filter({ has: artworkPage.locator(`h2 a[href="${row.href}"]`) });
+        assert.equal(await card.locator('.upload-cover-link').getAttribute('href'), row.uploadCover);
+        assert.equal(await card.locator('.cover-source-link').getAttribute('href'), row.uploadCoverSource);
+        await checkSourceArt(card, row);
+        coverKinds.set('from-creator-gallery', row);
+      }
       for (const row of coverKinds.values()) {
         await artworkPage.goto(new URL(row.href, root).href);
         const link = artworkPage.locator('.detail-hero .upload-cover-link');
@@ -275,7 +296,7 @@ try {
     assert.deepEqual(await sidebar.locator('a').evaluateAll(links => links.map(a => a.dataset.scope)), ['', ...home.map(c => c.key)]);
     assert.equal(await results.count(),30);
     async function checkPreviews(rows) {
-      const coverTargets = rows.slice(0,30).map(row=>coversByPublication.get(row.sourceHref)).filter(Boolean);
+      const coverTargets = rows.slice(0,30).map(row=>row.uploadCover).filter(Boolean);
       assert.deepEqual(await results.locator('.upload-cover-link:visible').evaluateAll(links=>links.map(a=>a.href)), coverTargets);
       assert.equal(await results.locator('img[src*="hdslb.com"]').count(),0);
       const expected = rows.slice(0,30).map(row=>row.image ?? row.avatarDetail).filter(Boolean)

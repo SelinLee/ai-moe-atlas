@@ -4,6 +4,10 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-26 · キャラクター一覧から作者の原画へ
+
+6件のキャラクターについて、一覧・分類検索・詳細ページに原画へのリンクを追加した。导演梅林君の NotebookLM、Cursor、Suno、Midjourney はそれぞれの設定画に移動でき、詳細には2つの版を掲載している。あっきーたんの読書メイドと燕猫のナマズは単体のイラストと元記事の掲載位置を案内する。せんぴびの「の～とん」を含む原画16点の寸法と SHA-256 を再確認した。note の WebP 応答と、保存時のハッシュが一致した PNG・JPEG は個別に記録した。転載・埋め込み・アイコン切り出しの個別許諾は確認待ち。[キャラクター分類](https://selinlee.github.io/ai-moe-atlas/ja/collection/?category=characters) · [原画確認記録](../content/research/2026-12-26/creator-card-original-links.json)
+
 ### 2026-12-26 · 投稿カバーの復旧と原曲の出典
 
 カバー確認待ちの既存25件を調べ直し、清风舞月Lunar_Flirt による「月の椀」の投稿カバー（1909 × 1073）を確認。原曲と RVC モデル作者へのリンクも追加した。「Glass and Slow」の初期投稿版と「後會友期」のカバー版を含む24件は、公式 API の結果に基づき確認日を更新した。[カバー再確認の記録](../content/research/2026-12-26/bilibili-returned-candidates-and-cover-recheck.json)

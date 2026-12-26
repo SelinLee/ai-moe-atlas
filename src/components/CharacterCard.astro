@@ -7,13 +7,14 @@ import { searchText } from '../lib/search-text';
 import { entityName, characterKeywords } from '../lib/data';
 import { characterModel } from '../lib/models';
 import { modelText } from '../lib/model-text';
-import { uploadCoverByPublication } from '../lib/upload-covers';
+import { characterCoverLinks } from '../lib/upload-covers';
 import Icon from './Icon.astro';
 import UploadCoverLink from './UploadCoverLink.astro';
 const { character:c, lang } = Astro.props;
 const s = t(lang as Locale);
 const portrait = avatarExcerpts.get(c.id);
 const model = characterModel(c.id);
+const cover = !c.preview && characterCoverLinks(c.id, c.originalPublication, lang);
 ---
 <article class:list={['character-card',{'reference-card':!c.downloadable}]} data-card data-kind={c.kind} data-portrait={portrait ? "true" : undefined} data-entity={c.entity} data-style={c.style} data-search={searchText(characterKeywords(c))}>
   {portrait ? <AvatarExcerpt item={portrait} name={c.name[lang]} {lang} context="catalog"/> : <a class="card-art" style={`--card-bg:${c.bg};--card-color:${c.color}`} href={path(`${lang}/characters/${c.id}/`)} aria-label={`${s.details}: ${c.name[lang]}`}>
@@ -24,7 +25,7 @@ const model = characterModel(c.id);
   <div class="card-body">
     <div class="card-title"><h2><a href={path(`${lang}/characters/${c.id}/`)}>{c.name[lang]}</a></h2><span class="model-label">{entityName(c.entity).split(' / ')[0]}</span></div>
     <p>{c.description[lang]}</p>
-    {!c.preview && uploadCoverByPublication.has(c.originalPublication) && <div class="file-links"><UploadCoverLink publication={c.originalPublication} lang={lang}/></div>}
+    {cover && <div class="file-links"><UploadCoverLink {...cover} lang={lang}/></div>}
     <div class="card-meta"><span>{c.official?s.official:s.unofficial} · {s[c.style as 'clay'|'anime'|'pixel'|'mascot']}</span><a href={path(`${lang}/characters/${c.id}/`)} aria-label={`${s.details}: ${c.name[lang]}`}><Icon name="arrow" size={17}/></a></div>
   </div>
 </article>

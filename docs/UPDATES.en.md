@@ -4,6 +4,10 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-26 · Original artwork links on character cards
+
+Six characters now link to the creator’s artwork from the catalog, category search and detail pages. Director Merlin’s NotebookLM, Cursor, Suno and Midjourney open their own character sheets. The detail galleries retain both editions. The reading maid by あっきーたん and the catfish by 燕猫 link to individual illustrations and their positions in the original posts. Including せんぴび’s Nooton, we rechecked dimensions and SHA-256 for 16 originals. The audit records note’s WebP responses separately from the byte-matching PNG and JPEG files. Item-specific permission for reposting, embedding and avatar crops remains unverified. [Character category](https://selinlee.github.io/ai-moe-atlas/en/collection/?category=characters) · [Artwork verification](../content/research/2026-12-26/creator-card-original-links.json)
+
 ### 2026-12-26 · Restored upload covers and original song credits
 
 Rechecking 25 cover gaps restored the original 1909 × 1073 upload cover for 清风舞月Lunar_Flirt’s cover of “Tsuki no Wan.” The entry links to the original release and the credited RVC model creator. The official responses update the check dates on the 24 other pending covers, including the early “Glass and Slow” upload and the “Hou Hui You Qi” cover. [Cover recheck](../content/research/2026-12-26/bilibili-returned-candidates-and-cover-recheck.json)

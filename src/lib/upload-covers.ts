@@ -2,6 +2,7 @@ import evidence from '../../content/upload-cover-links.json';
 import displayReviews from '../../content/external-cover-reviews.json';
 import type { Locale } from './i18n';
 import { navigation } from './navigation';
+import { portraitSources } from './family-portraits';
 
 const registeredSourceCovers = new Map(
   [...evidence.covers, ...evidence.githubCovers, ...evidence.projectExternalPreviews].map(cover => [cover.publication, cover] as const),
@@ -122,6 +123,20 @@ const coverLabels = new Map<string, CoverLabel>([
 export function uploadCoverLabelFor(publication: string, lang: Locale) {
   const label = coverLabels.get(publication);
   return label && navigation[lang][label];
+}
+
+export function characterCoverLinks(id: string, publication: string, lang: Locale) {
+  const href = uploadCoverByPublication.get(publication);
+  if (href) return { href, source: projectCoverSources.get(publication), label: uploadCoverLabelFor(publication, lang) };
+  const gallery = portraitSources.get(id);
+  if (!gallery || gallery.detail) return;
+  const original = gallery.images.find(file => file.decision === 'link-only' && file.originalUse === 'link-only');
+  if (!original) return;
+  return {
+    href: original.source,
+    source: original.publication === original.source ? original.post : original.publication,
+    label: navigation[lang].sourceArtwork,
+  };
 }
 
 export const musicCoverSourceByPublication = new Map(
