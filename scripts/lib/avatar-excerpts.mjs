@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readFile, readdir } from 'node:fs/promises';
 import sharp from 'sharp';
+import { isCreatorDetail } from '../../src/lib/usage-policy.mjs';
 import { blobUrl, linesUrl } from '../../src/lib/original-review.mjs';
 
 const sha256 = bytes => createHash('sha256').update(bytes).digest('hex');
@@ -71,7 +72,7 @@ export async function renderExcerpt(snapshot, review, bytes) {
 
 export async function assertAvatarExcerpts(snapshot, reviews, baselines, directory = 'public/avatar-excerpts') {
   const files = new Set();
-  for (const review of reviews.filter(r => 'avatarExcerpt' in r && r.avatarExcerpt?.basis !== 'creator-remix-statement')) {
+  for (const review of reviews.filter(r => 'avatarExcerpt' in r && !isCreatorDetail(r))) {
     const { characterId, avatarExcerpt: a } = review;
     assert(a?.decision === 'allowed' && a.scope === 'avatar-detail-only' &&
       a.reviewedAt === review.reviewedAt && a.reviewedAt >= snapshot.reviewedAt, 'Missing excerpt approval');

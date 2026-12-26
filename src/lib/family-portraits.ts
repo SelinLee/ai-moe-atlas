@@ -1,7 +1,12 @@
 import data from '../../content/research/2026-12-26/family-portraits.json';
 import { repo } from './paths';
+import type { Locale } from './i18n';
 
-export const artistStatement = data.generalStatement;
+const individual = data.artworkStatement;
+const statements = [data.generalStatement, individual];
+export const artistCredit = (name:string, basis?:string) =>
+  basis === individual.scope ? name + ' (@' + individual.handle + ')' : '@' + name;
+const embed = data.checks.find(c => c.id === individual.check)?.url;
 const revision = import.meta.env.PUBLIC_ATLAS_PAGES_PACK_REVISION || 'main';
 export const portraitProof = repo + '/blob/' + revision + '/content/research/2026-12-26/family-portraits.json';
 const files = new Map(data.files.map(file => [file.key, file]));
@@ -18,12 +23,28 @@ export const portraitSources = new Map(data.subjects.map(subject => {
       variant: 'variant' in binding ? binding.variant : null,
     };
   });
+  const detail = images.find(image => image.decision === 'detail-only');
+  const grant = detail && statements.find(g => g.author === subject.author && g.url === subject.termsUrl &&
+    (!('sourceKey' in g) || g.sourceKey === detail.key));
+  if (detail && !grant) throw new Error('Missing statement for ' + detail.key);
   return [subject.characterId, {
     ...subject, images, notes: 'notes' in subject ? subject.notes : undefined,
-    detail: images.find(image => image.decision === 'detail-only'),
+    detail, grant, embed: grant === individual ? embed : undefined,
   }] as const;
 }));
 export type PortraitSources = NonNullable<ReturnType<typeof portraitSources.get>>;
+
+const specificText = {
+  zh: {statement:'本图二创说明', solo:'正面像', file:'作者高清原图', embedded:'查看原帖嵌入版'},
+  en: {statement:'Derivative works for this sheet', solo:'Front view', file:'Full-resolution original', embedded:'View embedded post'},
+  ja: {statement:'この設定画の二次創作について', solo:'正面図', file:'作者の高解像度原画', embedded:'埋め込み投稿を見る'},
+};
+export function portraitTerms(lang:Locale, basis?:string) {
+  return basis === individual.scope
+    ? {...portraitText[lang], ...specificText[lang], scope:individual.context[lang]}
+    : portraitText[lang];
+}
+export const sheetLinks = specificText;
 
 export const portraitText = {
   zh: {

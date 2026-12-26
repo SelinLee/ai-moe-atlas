@@ -438,6 +438,28 @@
       "status": 200,
       "sha256": "a74f0af079ed66cb74ca6d81b466885d9dd10ec4ae2f18bf276449c175e720a9",
       "title": "导演梅林君 - 小红书"
+    },
+    {
+      "id": "makgrant/widget",
+      "url": "https://platform.twitter.com/embed/Tweet.html?id=2128337102131823037&lang=ja&theme=light",
+      "endpoint": "https://cdn.syndication.twimg.com/tweet-result",
+      "observedAt": "2026-12-26T08:24:51.102Z",
+      "status": 200,
+      "sha256": "6da8ad5772cf18271c77079d30d75b66b32aaca30409a4a86936c96c527f4672"
+    },
+    {
+      "id": "makgrant/oembed",
+      "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Ftwitter.com%2FNKBR990%2Fstatus%2F2128337102131823037",
+      "observedAt": "2026-12-26T08:24:09.767Z",
+      "status": 200,
+      "sha256": "1277fd70241251ff7ed7d49c32acfd3f47771784e097b9dde31e6657d3eb0b01"
+    },
+    {
+      "id": "makgrant/article",
+      "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Ftwitter.com%2Fmomoai_daily%2Fstatus%2F2128048610357248135",
+      "observedAt": "2026-12-26T08:24:12.908Z",
+      "status": 200,
+      "sha256": "6b4785d9f8550ca4b8a2451e0790a2389d381e19de245259691024c3602778d8"
     }
   ],
   "files": [
@@ -2658,6 +2680,25 @@
       "edition": "cute",
       "title": "Midjourney ISFP 萌版人设图",
       "mbti": "ISFP"
+    },
+    {
+      "key": "makita-namazu",
+      "author": "牧田",
+      "post": "https://x.com/NKBR990/status/2128337102131823037",
+      "source": "https://pbs.twimg.com/media/HYleUl_bkAE-ggD.jpg?name=orig",
+      "width": 3344,
+      "height": 1882,
+      "alpha": false,
+      "format": "jpeg",
+      "checkedAt": "2026-12-26T08:25:12.824Z",
+      "status": 200,
+      "bytes": 756305,
+      "sha256": "854ff1683da0b172994256643392ef87ca0f9c0a9587432858b3942ed2fbf70e",
+      "kind": "views",
+      "position": 1,
+      "check": "makgrant/widget",
+      "publishedAt": "2026-12-03T03:54:42.000Z",
+      "originalUse": "link-only"
     }
   ],
   "subjects": [
@@ -4103,6 +4144,60 @@
         "mbti-cute/cute",
         "merlin-profile/director"
       ]
+    },
+    {
+      "entity": "sakana-namazu",
+      "characterId": "makita-namazu",
+      "author": "牧田",
+      "profile": "https://x.com/NKBR990",
+      "termsUrl": "https://x.com/NKBR990/status/2128337102131823037",
+      "notes": {
+        "zh": "牧田说明 Namazu 娘的设计受到 @momoai_daily 的 DeepSeek 设定图启发。原帖的二创说明只对应牧田这张设定图。",
+        "en": "牧田 credits @momoai_daily’s DeepSeek reference sheets as inspiration for Namazu. The invitation to create derivatives applies only to this sheet by 牧田.",
+        "ja": "牧田さんは @momoai_daily さんの DeepSeek 設定画から着想を得たと記しています。今回の二次創作に関する案内は牧田さんのこの設定画に限ります。"
+      },
+      "relatedChecks": [
+        "makgrant/widget",
+        "makgrant/oembed",
+        "makgrant/article"
+      ],
+      "images": [
+        {
+          "key": "makita-namazu",
+          "decision": "detail-only",
+          "label": {
+            "zh": "Namazu 娘 · 侧、正、背三视图",
+            "en": "Namazu · Side, front and back views",
+            "ja": "Namazu 娘 · 側面・正面・背面の三面図"
+          },
+          "page": 1,
+          "variant": "namazu"
+        }
+      ]
     }
-  ]
+  ],
+  "artworkStatement": {
+    "scope": "artwork-remix-statement",
+    "author": "牧田",
+    "handle": "NKBR990",
+    "profile": "https://x.com/NKBR990",
+    "accountId": "2031748201842429954",
+    "url": "https://x.com/NKBR990/status/2128337102131823037",
+    "sourceKey": "makita-namazu",
+    "publishedAt": "2026-12-03T03:54:42.000Z",
+    "check": "makgrant/widget",
+    "textCheck": "makgrant/oembed",
+    "descriptionSha256": "0c7c577189dde977f6133c708926359d3e78587887b07fecc48ecac5e8c32057",
+    "descriptionField": "text",
+    "quote": "二次創作など、ご自由にお使いください！",
+    "context": {
+      "zh": "牧田在发布这张图时明确欢迎二次创作。本站仅展示正面头像局部，三视图整图请到作者原帖查看。未确认整图转载或打包分发许可。",
+      "en": "牧田 invites derivative works in the post for this sheet. The atlas shows a credited detail of the front view. See the original post for the full turnaround. No permission to repost or package the full work has been verified.",
+      "ja": "牧田さんはこの設定画の投稿で二次創作を歓迎しています。ここでは正面図から切り出したアイコンの一部のみを作者名付きで掲載。三面図全体の転載や素材集への収録は許諾を確認していないため、原投稿へご案内します。"
+    },
+    "parent": "https://x.com/NKBR990/status/2128109145266286701",
+    "mention": "https://x.com/momoai_daily",
+    "quotedByParent": "https://x.com/momoai_daily/status/2128048610357248135",
+    "quotedCheck": "makgrant/article"
+  }
 }

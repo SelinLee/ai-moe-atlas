@@ -12,7 +12,7 @@ export async function checkPortraitSources(browser, root, lang, width) {
   const errors = [];
   page.on('pageerror', e => errors.push(e.message));
   page.on('request', r => {
-    if (r.resourceType() === 'image' && /(?:aimbti\.art|pximg\.net|assets\.st-note\.com|hdslb\.com|st-hatena\.com|pixai\.art|raw\.githubusercontent\.com)/.test(r.url()))
+    if (r.resourceType() === 'image' && /(?:pbs\.twimg\.com|aimbti\.art|pximg\.net|assets\.st-note\.com|hdslb\.com|st-hatena\.com|pixai\.art|raw\.githubusercontent\.com)/.test(r.url()))
       errors.push('Unexpected artwork request ' + new URL(r.url()).hostname);
   });
   try {
@@ -37,9 +37,18 @@ export async function checkPortraitSources(browser, root, lang, width) {
       assert.equal(await detail.count(), item ? 1 : 0);
       if (item) {
         assert.equal(await detail.getAttribute('data-avatar-basis'), 'detail');
-        assert.equal(await detail.locator('[data-avatar-grant]').getAttribute('href'), data.generalStatement.url);
+        const individual = item.basis === 'artwork-remix-statement';
+        const grant = individual ? data.artworkStatement : data.generalStatement;
+        assert.equal(await detail.locator('[data-avatar-grant]').getAttribute('href'), grant.url);
+        assert.equal(await panel.locator('.byline time').innerText(),grant.publishedAt.slice(0,10));
         assert.doesNotMatch(await detail.innerText(), /CC BY/i);
-        assert.match(await detail.innerText(), /@ZipZipPipe/);
+        assert.match(await detail.innerText(), individual ? /牧田.*@NKBR990/ : /@ZipZipPipe/);
+        if (individual) {
+          assert.equal(await panel.locator('blockquote').innerText(), grant.quote);
+          assert.match(await panel.innerText(), /@momoai_daily/);
+          assert.doesNotMatch(await panel.innerText(), /ZipZipPipe/);
+          assert.equal(await panel.locator('[data-original-link]').getAttribute('href'), files.get(item.sourceKey).source);
+        }
         const picture = await detail.locator('img').evaluate(async img => {
           await img.decode();
           return [img.src, img.naturalWidth, img.naturalHeight, img.width <= img.naturalWidth && img.height <= img.naturalHeight];

@@ -1,6 +1,6 @@
 ---
 import { avatarText, type AvatarExcerpt } from '../lib/avatar-excerpts';
-import { portraitText } from '../lib/family-portraits';
+import { artistCredit, portraitTerms } from '../lib/family-portraits';
 import type { Locale } from '../lib/i18n';
 import { path } from '../lib/paths';
 
@@ -14,7 +14,8 @@ const { item, name, lang, context } = Astro.props;
 const s = avatarText[lang];
 const detail = context === 'detail';
 const { output, region, source, characterId } = item;
-const t = portraitText[lang];
+const t = portraitTerms(lang,item.basis);
+const credit = artistCredit(item.author,item.basis);
 const caption = (item.kind === 'detail' ? (item.source.kind === 'group' ? t.group : t.solo) :
   (source.variant === 'tech' ? s.tech : s.fantasy)) + ' · ' + s.label;
 const character = path(lang + '/characters/' + characterId + '/');
@@ -27,7 +28,7 @@ const external = { target: '_blank', rel: 'noopener noreferrer' };
   </a>
   <figcaption>
     <div><strong>{caption}</strong>
-      <a href={item.profile} {...external}>{detail && s.credit + ' '}@{item.author}</a>
+      <a href={item.profile} {...external}>{detail && s.credit + ' '}{credit}</a>
     </div>
     <div>
       <a href={source.publication} {...external}>{item.kind === 'detail' ? item.source.label[lang] : s.source} ↗</a>
@@ -43,7 +44,7 @@ const external = { target: '_blank', rel: 'noopener noreferrer' };
     {item.kind === 'signed' && <p>{s.signature} · {item.signature.width} × {item.signature.height} {s.size}<br/>{s.position} ({item.signature.left}, {item.signature.top})</p>}
     <p>PNG · {output.width} × {output.height} · SHA-256</p>
     <code>{output.sha256}</code>
-    <a class="text-link" href={item.kind === 'signed' ? item.source.grant : item.profile} {...external}>{s.credit} · @{item.author} ↗</a>
+    <a class="text-link" href={item.kind === 'signed' ? item.source.grant : item.profile} {...external}>{s.credit} · {credit} ↗</a>
   </details>}
 </figure>
 <style>

@@ -27,6 +27,14 @@ MIT は本プロジェクトが作成したコード・スクリプト・説明�
 
 [CC BY-NC-SA 4.0 deed / 许可概要 / ライセンス概要](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
+## Namazu · 牧田 (@NKBR990)
+
+[牧田（@NKBR990）在这张设定图的原帖中欢迎二创](https://x.com/NKBR990/status/2128337102131823037)，并注明创作灵感来自 @momoai_daily 的 DeepSeek 设定图。本站仅非商业展示原像素头像局部，保留署名和原帖链接。整图不转载，不收入下载包。这条说明不适用于其他作者的图片，本站不授予进一步使用许可。
+
+[牧田 (@NKBR990) invites derivative works in the post for this sheet](https://x.com/NKBR990/status/2128337102131823037) and credits @momoai_daily’s DeepSeek designs as inspiration. We display a credited, native-resolution detail for noncommercial viewing with a link to the original. We do not repost or package the full image. Other artists’ works retain their own terms. The atlas grants no further rights.
+
+[牧田さん（@NKBR990）はこの設定画の原投稿で二次創作を歓迎しており](https://x.com/NKBR990/status/2128337102131823037)、@momoai_daily さんの DeepSeek 設定画から着想を得たと記しています。非営利の当サイトでは作者名と出典を添えて原寸の一部のみを掲載し、全体画像の転載や素材集への収録は行いません。この案内は他の作者の作品には適用されません。当サイトから再許諾は行いません。
+
 ## ZipZipPipe · 头像局部 / Avatar details / アイコンの一部
 
 依据[作者在视频简介中的总体二创说明](https://www.bilibili.com/video/BV1bARXBYEZz/)，本站仅在非商业图鉴中展示这 14 款署名头像局部。这条说明早于这些原帖，未见作者逐图另授转载许可。整图留在作者平台，不纳入素材包。本站不替作者授权他人复用。 [ZipZipPipe · 14 款署名头像局部](docs/BASELINES.zh.md#zipzippipe-details)

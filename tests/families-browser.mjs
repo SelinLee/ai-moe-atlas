@@ -65,9 +65,12 @@ try {
       assert.equal(await sheet.count(), 1);
       assert.match(await sheet.innerText(), /AI × MBTI/);
     }
-    assert.equal(await visible.count(), 12);
+    const namazu = visible.locator('[data-avatar-excerpt="makita-namazu"]');
+    assert.match(await namazu.innerText(), /牧田.*@NKBR990/);
+    assert.equal(await namazu.locator('[data-avatar-grant]').getAttribute('href'), portraits.artworkStatement.url);
+    assert.equal(await visible.count(), 13);
     assert.equal(await page.locator('[data-baseline]:visible:not([data-state=portrait])').count(), 0);
-    assert.equal(await page.locator('[data-baseline]:visible [data-avatar-excerpt] img').count(), 12);
+    assert.equal(await page.locator('[data-baseline]:visible [data-avatar-excerpt] img').count(), 13);
     const saved = page.url();
     assert.ok((await page.locator('.language-switch a').first().getAttribute('href')).includes(new URL(saved).search));
     await page.reload();
@@ -159,7 +162,7 @@ try {
           const key = await target.getAttribute('data-source-key');
           const file = portraits.files.find(f => f.key === key);
           assert.equal(file.kind, 'views');
-          assert.equal(await link.getAttribute('href'), file.site === 'aimbti' ? file.source : file.post + '#' + file.anchor);
+          assert.equal(await link.getAttribute('href'), file.site === 'aimbti' ? file.source : file.post + (file.anchor ? '#' + file.anchor : ''));
           assert.equal(await target.locator('code').textContent(), file.sha256);
           assert.equal(await target.locator('img, [download]').count(), 0);
           continue;

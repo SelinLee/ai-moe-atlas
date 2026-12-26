@@ -6,7 +6,7 @@
 
 Collect one existing, traceable image that can be displayed for each AI before expanding asset variants. A site default is not an official, exclusive or universally accepted design.
 
-**December 26, 2026 · 59 of 61 families have a design on display. 35 have downloads, 24 have credited avatar details and 2 link to artists’ pages only.** [Current coverage](https://selinlee.github.io/ai-moe-atlas/en/models/)
+**December 26, 2026 · 60 of 61 families have a design on display. 35 have downloads, 25 have credited avatar details and one has source links only.** [Current coverage](https://selinlee.github.io/ai-moe-atlas/en/models/)
 
 <a id="avatar-details"></a>
 ### Credited avatar details
@@ -35,7 +35,7 @@ Each unmarked square keeps its original pixels. We added @ZipZipPipe below the p
 | [Midjourney](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-midjourney/#avatar-detail) | [Pixiv · Image 13 · 1152 × 2048](https://www.pixiv.net/artworks/150718881) | (426, 167) | 276 |
 | [Suno](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-suno/#avatar-detail) | [Bilibili · Image 1 · 1152 × 2048](https://www.bilibili.com/opus/1271629650487935008) | (395, 111) | 271 |
 
-The register covers 108 files. It includes 22 by ZipZipPipe, 56 by Green_Thursday, ten for Sakana Namazu, six GPT-OSS images by larcgpt, one Christmas Suno illustration, five NotebookLM images from せんぴび and あっきーたん, and eight by 导演梅林君. Each version retains its own credits and terms. [Image register](../content/research/2026-12-26/family-portraits.json)
+The register covers 109 files. It includes 22 by ZipZipPipe, 56 by Green_Thursday, eleven for Sakana Namazu, six GPT-OSS images by larcgpt, one Christmas Suno illustration, five NotebookLM images from せんぴび and あっきーたん, and eight by 导演梅林君. Each version retains its own credits and terms. [Image register](../content/research/2026-12-26/family-portraits.json)
 
 #### Two editions of AI × MBTI by 导演梅林君
 
@@ -43,7 +43,7 @@ We verified eight 1536 × 1024 WebP files for entries 15, 16, 22 and 23 in the [
 
 [NotebookLM](https://selinlee.github.io/ai-moe-atlas/en/characters/aimbti-notebooklm/#creator-gallery) · [Cursor](https://selinlee.github.io/ai-moe-atlas/en/characters/aimbti-cursor/#creator-gallery) · [Suno](https://selinlee.github.io/ai-moe-atlas/en/characters/aimbti-suno/#creator-gallery) · [Midjourney](https://selinlee.github.io/ai-moe-atlas/en/characters/aimbti-midjourney/#creator-gallery)
 
-The family index now has [25 downloadable turnarounds](https://selinlee.github.io/ai-moe-atlas/en/models/?views=local) from 13 families and [32 turnarounds at their sources](https://selinlee.github.io/ai-moe-atlas/en/models/?views=external) from 17 more.
+The family index now has [25 downloadable turnarounds](https://selinlee.github.io/ai-moe-atlas/en/models/?views=local) from 13 families and [33 turnarounds at their sources](https://selinlee.github.io/ai-moe-atlas/en/models/?views=external) from 17 more.
 
 <a id="model-self-portraits"></a>
 ### Two model self-portraits
@@ -60,10 +60,14 @@ The SVG uses a 300 × 300 canvas. The reply is preserved as UTF-8 text. Previews
 - [DALL·E 3](https://selinlee.github.io/ai-moe-atlas/en/characters/green-thursday-dalle3-twin-muses/#creator-gallery) · These 29 illustrations from 4 posts by Green_Thursday include related characters and exclude headers. We found no permission for reposting or avatar crops. Each number links to the figure in context.
 - [GPT-OSS](https://selinlee.github.io/ai-moe-atlas/en/characters/larcgpt-gpt-oss/#creator-gallery) · larcgpt allows downloads for use. All six images contain marks. We could not confirm independent reposting or avatar editing permission.
 
-#### [Two families under review](https://selinlee.github.io/ai-moe-atlas/en/models/?state=candidate)
+#### Sakana Namazu
 
+- [牧田 · Namazu’s front view](https://selinlee.github.io/ai-moe-atlas/en/characters/makita-namazu/#avatar-detail) · [The artist’s post](https://x.com/NKBR990/status/2128337102131823037) invites derivative works of this sheet. We took an 800 px square at (872, 30) from the front view between the side and back views. The detail retains native pixels and carries @NKBR990 below it. We preserve the artist’s credit to @momoai_daily. The 3344 × 1882 original is linked at source.
 - [Sakana Namazu](https://selinlee.github.io/ai-moe-atlas/en/characters/links-lt-namazu-leonis/#creator-gallery) · りんくす published turnarounds on May 30 and June 2. The Tsukuyomi Academy profile identifies Namazu as an independent fan creation. The artist allows use of the prompts. Image reposts and avatar crops remain unconfirmed.
 - [Sakana Namazu · 燕猫 · Catfish and the follow-up](https://selinlee.github.io/ai-moe-atlas/en/characters/note-sakana-namazu-catfish/#creator-gallery) · Three images in two posts, including a joke about a catfish having tea with Fugu. No repost or avatar permission was found.
+
+#### [One family under review](https://selinlee.github.io/ai-moe-atlas/en/models/?state=candidate)
+
 - [Gemini Notebook / NotebookLM](https://selinlee.github.io/ai-moe-atlas/en/characters/senpibi-notebook-nooton/#creator-gallery) · せんぴび uses the same Nooton file in multiple posts. The blog gives no clear permission to repost it or make avatars.
 - [NotebookLM · あっきーたん · Reading maid](https://selinlee.github.io/ai-moe-atlas/en/characters/notebooklm-noto-chan/#creator-gallery) · Two portraits and two class scenes from the same article. The design is separate from Nooton by せんぴび. Repost and avatar permissions remain unconfirmed.
 - [NotebookLM · Stereo Bookworm by 导演梅林君](https://selinlee.github.io/ai-moe-atlas/en/characters/aimbti-notebooklm/#creator-gallery) · Both INTP sheets include a main figure, outfit views and three expressions. Together with the work of two other creators, the family has seven verified images.

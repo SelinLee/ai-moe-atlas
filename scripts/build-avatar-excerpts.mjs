@@ -1,6 +1,7 @@
 import { readFile, mkdir, writeFile } from 'node:fs/promises';
 import { resolve, join } from 'node:path';
 import assert from 'node:assert/strict';
+import { isCreatorDetail } from '../src/lib/usage-policy.mjs';
 import { renderExcerpt, reviewedSource } from './lib/avatar-excerpts.mjs';
 
 const [originals, output] = process.argv.slice(2);
@@ -11,7 +12,7 @@ const reviews = await json('content/reviews/artwork-uses.json');
 // Run separately from the site build. Originals never need to go into public/.
 // Reproduction can check pixels even when a PNG encoder version changes.
 const approved = [];
-for (const review of reviews.filter(r => r.avatarExcerpt && r.avatarExcerpt.basis !== 'creator-remix-statement')) {
+for (const review of reviews.filter(r => r.avatarExcerpt && !isCreatorDetail(r))) {
   const a = review.avatarExcerpt;
   assert(a.decision === 'allowed' && a.scope === 'avatar-detail-only');
   const { file } = reviewedSource(snapshot, review);
