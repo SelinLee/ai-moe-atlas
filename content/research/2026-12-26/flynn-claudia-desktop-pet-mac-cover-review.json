@@ -1,0 +1,146 @@
+{
+  "url": "https://github.com/FLynn1213/claudia-pet-mac/blob/0b87dbdfd1c364f001068997b0e689c9e558fac4/mac/README.md",
+  "target": "flynn-claudia-desktop-pet-mac",
+  "httpStatus": 200,
+  "method": "github-rest-tree-and-isolated-headless-google-chrome",
+  "earlierEvidence": {
+    "path": "content/research/2026-11-26/flynn-claudia-desktop-pet-mac.json",
+    "sha256": "b726f295bcf05e3534eb3959432cf324cd38c18a0f5af26165e9d090ccfaaa4d",
+    "kind": "browser-metadata-extract"
+  },
+  "files": [
+    {
+      "url": "https://github.com/FLynn1213/claudia-pet-mac/blob/0b87dbdfd1c364f001068997b0e689c9e558fac4/NOTICE.md",
+      "rawUrl": "https://raw.githubusercontent.com/FLynn1213/claudia-pet-mac/0b87dbdfd1c364f001068997b0e689c9e558fac4/NOTICE.md",
+      "commit": "0b87dbdfd1c364f001068997b0e689c9e558fac4",
+      "path": "NOTICE.md",
+      "gitBlobSha": "f8f8b0ad95ed445dfa81edccfa07c19808b52731",
+      "sourceSha256": "7f8d136129d5a66256815c93d74d0044bfb7a4e58439488e2db9a5acf0c7789e",
+      "bytes": 10414,
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T05:29:58.564Z"
+    },
+    {
+      "url": "https://github.com/FLynn1213/claudia-pet-mac/blob/0b87dbdfd1c364f001068997b0e689c9e558fac4/characters/LICENSE.md",
+      "rawUrl": "https://raw.githubusercontent.com/FLynn1213/claudia-pet-mac/0b87dbdfd1c364f001068997b0e689c9e558fac4/characters/LICENSE.md",
+      "commit": "0b87dbdfd1c364f001068997b0e689c9e558fac4",
+      "path": "characters/LICENSE.md",
+      "gitBlobSha": "af21f76f68d613ade14b35a5c08c30c8b957324f",
+      "sourceSha256": "71cc20b54d02adfde5f008d821b1790554b353b7f2bc8449001f72fce794e17d",
+      "bytes": 2420,
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T05:29:59.887Z"
+    },
+    {
+      "url": "https://github.com/FLynn1213/claudia-pet-mac/blob/0b87dbdfd1c364f001068997b0e689c9e558fac4/characters/claude/portrait-card.webp",
+      "rawUrl": "https://raw.githubusercontent.com/FLynn1213/claudia-pet-mac/0b87dbdfd1c364f001068997b0e689c9e558fac4/characters/claude/portrait-card.webp",
+      "commit": "0b87dbdfd1c364f001068997b0e689c9e558fac4",
+      "path": "characters/claude/portrait-card.webp",
+      "gitBlobSha": "0d0ca6dd7826cb615af13005b381b54a977544c5",
+      "sourceSha256": "2266cdc21f1e18f86e2a3041e22962b5b84ad945450323711f08819f1cadec7a",
+      "bytes": 38862,
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T05:30:00.553Z",
+      "format": "webp",
+      "width": 256,
+      "height": 384,
+      "frames": 1,
+      "hasAlpha": false
+    },
+    {
+      "url": "https://github.com/lokicorvus/crosspet/blob/5c64326b6e7fc175eda0360c0bb5c4732541d138/characters/LICENSE.md",
+      "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/5c64326b6e7fc175eda0360c0bb5c4732541d138/characters/LICENSE.md",
+      "commit": "5c64326b6e7fc175eda0360c0bb5c4732541d138",
+      "path": "characters/LICENSE.md",
+      "gitBlobSha": "af21f76f68d613ade14b35a5c08c30c8b957324f",
+      "sourceSha256": "71cc20b54d02adfde5f008d821b1790554b353b7f2bc8449001f72fce794e17d",
+      "bytes": 2420,
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T05:30:54.632Z"
+    },
+    {
+      "url": "https://github.com/kirito1207/claudia-pet/blob/f955f848489d8e40d1f6c57504a3e2b7342173f4/upstream/CrossPet-VERSION",
+      "rawUrl": "https://raw.githubusercontent.com/kirito1207/claudia-pet/f955f848489d8e40d1f6c57504a3e2b7342173f4/upstream/CrossPet-VERSION",
+      "commit": "f955f848489d8e40d1f6c57504a3e2b7342173f4",
+      "path": "upstream/CrossPet-VERSION",
+      "gitBlobSha": "e05cb3329c6b27f3f99139e553a2ea3cead5203d",
+      "sourceSha256": "1a8b366d8080cb8b3aaafa357ed10b035b75c965db444a1f76b700bed3d49992",
+      "bytes": 6,
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T05:30:54.457Z"
+    },
+    {
+      "url": "https://github.com/lokicorvus/crosspet/blob/5c64326b6e7fc175eda0360c0bb5c4732541d138/characters/claude/portrait-card.webp",
+      "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/5c64326b6e7fc175eda0360c0bb5c4732541d138/characters/claude/portrait-card.webp",
+      "commit": "5c64326b6e7fc175eda0360c0bb5c4732541d138",
+      "path": "characters/claude/portrait-card.webp",
+      "gitBlobSha": "0d0ca6dd7826cb615af13005b381b54a977544c5",
+      "sourceSha256": "2266cdc21f1e18f86e2a3041e22962b5b84ad945450323711f08819f1cadec7a",
+      "bytes": 38862,
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T05:30:55.645Z",
+      "format": "webp",
+      "width": 256,
+      "height": 384,
+      "frames": 1,
+      "hasAlpha": false
+    },
+    {
+      "url": "https://github.com/kirito1207/claudia-pet/blob/f955f848489d8e40d1f6c57504a3e2b7342173f4/archive/%E6%97%A7%E7%AB%8B%E7%BB%98-%E5%B7%B2%E8%A2%AB%E5%8A%A8%E7%94%BB%E6%9B%BF%E6%8D%A2-%E4%B8%8D%E5%86%8D%E4%BD%BF%E7%94%A8/portrait-card.webp",
+      "rawUrl": "https://raw.githubusercontent.com/kirito1207/claudia-pet/f955f848489d8e40d1f6c57504a3e2b7342173f4/archive/%E6%97%A7%E7%AB%8B%E7%BB%98-%E5%B7%B2%E8%A2%AB%E5%8A%A8%E7%94%BB%E6%9B%BF%E6%8D%A2-%E4%B8%8D%E5%86%8D%E4%BD%BF%E7%94%A8/portrait-card.webp",
+      "commit": "f955f848489d8e40d1f6c57504a3e2b7342173f4",
+      "path": "archive/旧立绘-已被动画替换-不再使用/portrait-card.webp",
+      "gitBlobSha": "0d0ca6dd7826cb615af13005b381b54a977544c5",
+      "sourceSha256": "2266cdc21f1e18f86e2a3041e22962b5b84ad945450323711f08819f1cadec7a",
+      "bytes": 38862,
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T05:30:57.673Z",
+      "format": "webp",
+      "width": 256,
+      "height": 384,
+      "frames": 1,
+      "hasAlpha": false
+    },
+    {
+      "url": "https://github.com/kirito1207/claudia-pet/blob/f955f848489d8e40d1f6c57504a3e2b7342173f4/characters/LICENSE.md",
+      "rawUrl": "https://raw.githubusercontent.com/kirito1207/claudia-pet/f955f848489d8e40d1f6c57504a3e2b7342173f4/characters/LICENSE.md",
+      "commit": "f955f848489d8e40d1f6c57504a3e2b7342173f4",
+      "path": "characters/LICENSE.md",
+      "gitBlobSha": "af21f76f68d613ade14b35a5c08c30c8b957324f",
+      "sourceSha256": "71cc20b54d02adfde5f008d821b1790554b353b7f2bc8449001f72fce794e17d",
+      "bytes": 2420,
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T05:29:58.846Z"
+    }
+  ],
+  "processing": "Checked pinned raw files against retained or Git tree blob IDs and SHA-256. Image metadata was read without changing the upstream file. No image was mirrored or added to a download.",
+  "upstream": {
+    "repository": "lokicorvus/crosspet",
+    "version": "1.3.8",
+    "commit": "5c64326b6e7fc175eda0360c0bb5c4732541d138"
+  },
+  "identical": [
+    {
+      "sourceSha256": "71cc20b54d02adfde5f008d821b1790554b353b7f2bc8449001f72fce794e17d",
+      "gitBlobSha": "af21f76f68d613ade14b35a5c08c30c8b957324f",
+      "bytes": 2420,
+      "urls": [
+        "https://github.com/lokicorvus/crosspet/blob/5c64326b6e7fc175eda0360c0bb5c4732541d138/characters/LICENSE.md",
+        "https://github.com/kirito1207/claudia-pet/blob/f955f848489d8e40d1f6c57504a3e2b7342173f4/characters/LICENSE.md",
+        "https://github.com/FLynn1213/claudia-pet-mac/blob/0b87dbdfd1c364f001068997b0e689c9e558fac4/characters/LICENSE.md"
+      ]
+    },
+    {
+      "sourceSha256": "2266cdc21f1e18f86e2a3041e22962b5b84ad945450323711f08819f1cadec7a",
+      "gitBlobSha": "0d0ca6dd7826cb615af13005b381b54a977544c5",
+      "bytes": 38862,
+      "urls": [
+        "https://github.com/lokicorvus/crosspet/blob/5c64326b6e7fc175eda0360c0bb5c4732541d138/characters/claude/portrait-card.webp",
+        "https://github.com/kirito1207/claudia-pet/blob/f955f848489d8e40d1f6c57504a3e2b7342173f4/archive/%E6%97%A7%E7%AB%8B%E7%BB%98-%E5%B7%B2%E8%A2%AB%E5%8A%A8%E7%94%BB%E6%9B%BF%E6%8D%A2-%E4%B8%8D%E5%86%8D%E4%BD%BF%E7%94%A8/portrait-card.webp",
+        "https://github.com/FLynn1213/claudia-pet-mac/blob/0b87dbdfd1c364f001068997b0e689c9e558fac4/characters/claude/portrait-card.webp"
+      ]
+    }
+  ],
+  "scope": "The macOS portrait card and the archived kirito1207 card match the CrossPet v1.3.8 artwork byte for byte. All three artwork notices for characters/ match. The community design origin remains unidentified.",
+  "accessedAt": "2026-12-26T05:30:57.673Z"
+}

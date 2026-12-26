@@ -69,6 +69,18 @@ Only individually reviewed covers load directly from creators’ repositories. E
 
 [external-covers]: content/external-cover-reviews.json
 
+Kimi 酱待机动图由墨末夜羽（Momoyeyu）根据 [ZipZipPipe 的第 6 页设定][kimi-design]生成并整理。ZipZipPipe 要求署名、非商用，另有[再创作说明][kimi-reuse]。本站直接展示[作者的待机 GIF][kimi-preview]，未改动图像。CC BY-NC 4.0 仅适用于 Momoyeyu 新增的美术。 [署名与改动说明][kimi-note] · [许可全文][kimi-license]
+
+Momoyeyu generated and arranged the Kimi-chan animation based on [ZipZipPipe’s design on page 6][kimi-design]. ZipZipPipe requires credit and noncommercial use and [welcomes adaptations][kimi-reuse]. The directory loads the [unaltered idle GIF][kimi-preview] from the project. CC BY-NC 4.0 covers only Momoyeyu’s added artwork. [Attribution and changes][kimi-note] · [License][kimi-license]
+
+墨末夜羽（Momoyeyu）が [ZipZipPipe の原案（6ページ目）][kimi-design]をもとに Kimi ちゃんのアニメを生成・整理しました。ZipZipPipe は署名と非商用利用を求め、[二次創作を認めています][kimi-reuse]。一覧には作者の[待機 GIF][kimi-preview]を改変せず表示します。CC BY-NC 4.0 は Momoyeyu の追加作画にのみ適用されます。 [クレジットと変更点][kimi-note] · [ライセンス全文][kimi-license]
+
+[kimi-design]: https://www.pixiv.net/artworks/148186519
+[kimi-reuse]: https://www.bilibili.com/video/BV1bARXBYEZz/
+[kimi-preview]: https://github.com/Momoyeyu/kimi-chan-pet/blob/3649a7b7bfa8ea6191938634e69d8ac8945103c3/assets/idle-preview.gif
+[kimi-note]: content/research/2026-12-26/kimi-chan-pet/NOTICE.md
+[kimi-license]: content/research/2026-12-26/kimi-chan-pet/LICENSE
+
 分类预览中的四张鲸鱼娘图和一张 Claude 剪影按 CC BY-NC-SA 4.0 作非商业展示。鲸鱼娘原设「溟月」由上善无形创作，女仆版由 ZipZipPipe 设计。待机图为 CrossPet 重绘，PV 立绘和夜间桌宠为 Small-tailqwq 的作品，分别来自 MisakaZentai 的制作包和昼夜工坊。WorkBuddy 好奇差分由 Vast-Beyond-Space/pet-app 的静态贴图经 capricornus9527 裁边、等比缩放和重命名。Claude 三色剪影由 Nyankomint 生成制作。保留项目发布的源文件，预览只做等比缩放、补透明边距和转换编码。[CrossPet 声明][crosspet-art] · [PV 声明][misaka-art] · [昼夜工坊声明][day-night-art] · [WorkBuddy 声明][workbuddy-art] · [声明存档][workbuddy-art-archive] · [贴图上游许可][vast-art] · [Claude 剪影署名][nyankomint-art] · [文件及校验记录][preview-art]
 
 Four Whale Girl images and one Claude silhouette are displayed noncommercially under CC BY-NC-SA 4.0. 上善无形 created 溟月 and ZipZipPipe designed the maid version. CrossPet redrew its idle artwork. Small-tailqwq created the portrait in MisakaZentai’s PV production files and the night companion for Deep Whale Day & Night. capricornus9527 trimmed, proportionally scaled and renamed the WorkBuddy curious pose from a Vast-Beyond-Space/pet-app static portrait. Nyankomint created the AI-generated Claude silhouette. We preserve the published source files and only resize, transparently pad and re-encode the previews. [CrossPet notice][crosspet-art] · [PV notice][misaka-art] · [Day & Night notice][day-night-art] · [WorkBuddy notice][workbuddy-art] · [Archived notice][workbuddy-art-archive] · [Upstream portrait license][vast-art] · [Claude silhouette credits][nyankomint-art] · [File and hash records][preview-art]

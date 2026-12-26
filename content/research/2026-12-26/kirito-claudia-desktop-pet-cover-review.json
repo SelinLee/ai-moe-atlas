@@ -1,0 +1,196 @@
+{
+  "url": "https://github.com/kirito1207/claudia-pet/blob/f955f848489d8e40d1f6c57504a3e2b7342173f4/README.md",
+  "target": "kirito-claudia-desktop-pet",
+  "httpStatus": 200,
+  "method": "github-rest-tree-and-isolated-headless-google-chrome",
+  "earlierEvidence": {
+    "path": "content/research/2026-11-26/kirito-claudia-desktop-pet.json",
+    "sha256": "34079b3e74c07239d69a9af84c348308eb66b358eebeab0e2336a5476bce8168",
+    "kind": "browser-metadata-extract"
+  },
+  "files": [
+    {
+      "url": "https://github.com/kirito1207/claudia-pet/blob/f955f848489d8e40d1f6c57504a3e2b7342173f4/NOTICE.md",
+      "rawUrl": "https://raw.githubusercontent.com/kirito1207/claudia-pet/f955f848489d8e40d1f6c57504a3e2b7342173f4/NOTICE.md",
+      "commit": "f955f848489d8e40d1f6c57504a3e2b7342173f4",
+      "path": "NOTICE.md",
+      "gitBlobSha": "b8f7f22799379cbfec7965fe8fad47d270e88eb7",
+      "sourceSha256": "d14d76957aa5cefca3609688aa3d1ed8ae5d3f2f406f0390c4d54a8a6362875a",
+      "bytes": 11671,
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T05:29:58.125Z"
+    },
+    {
+      "url": "https://github.com/kirito1207/claudia-pet/blob/f955f848489d8e40d1f6c57504a3e2b7342173f4/characters/LICENSE.md",
+      "rawUrl": "https://raw.githubusercontent.com/kirito1207/claudia-pet/f955f848489d8e40d1f6c57504a3e2b7342173f4/characters/LICENSE.md",
+      "commit": "f955f848489d8e40d1f6c57504a3e2b7342173f4",
+      "path": "characters/LICENSE.md",
+      "gitBlobSha": "af21f76f68d613ade14b35a5c08c30c8b957324f",
+      "sourceSha256": "71cc20b54d02adfde5f008d821b1790554b353b7f2bc8449001f72fce794e17d",
+      "bytes": 2420,
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T05:29:58.846Z"
+    },
+    {
+      "url": "https://github.com/kirito1207/claudia-pet/blob/f955f848489d8e40d1f6c57504a3e2b7342173f4/upstream/CrossPet-LICENSE",
+      "rawUrl": "https://raw.githubusercontent.com/kirito1207/claudia-pet/f955f848489d8e40d1f6c57504a3e2b7342173f4/upstream/CrossPet-LICENSE",
+      "commit": "f955f848489d8e40d1f6c57504a3e2b7342173f4",
+      "path": "upstream/CrossPet-LICENSE",
+      "gitBlobSha": "17e13c167a09e2627c3d9a8a44c9ffbb8a625106",
+      "sourceSha256": "e479554800315d20bc9505e51ed1169289601d9867aea4df21147ee15f232cfc",
+      "bytes": 1309,
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T05:29:59.593Z"
+    },
+    {
+      "url": "https://github.com/lokicorvus/crosspet/blob/5c64326b6e7fc175eda0360c0bb5c4732541d138/characters/LICENSE.md",
+      "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/5c64326b6e7fc175eda0360c0bb5c4732541d138/characters/LICENSE.md",
+      "commit": "5c64326b6e7fc175eda0360c0bb5c4732541d138",
+      "path": "characters/LICENSE.md",
+      "gitBlobSha": "af21f76f68d613ade14b35a5c08c30c8b957324f",
+      "sourceSha256": "71cc20b54d02adfde5f008d821b1790554b353b7f2bc8449001f72fce794e17d",
+      "bytes": 2420,
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T05:30:54.632Z"
+    },
+    {
+      "url": "https://github.com/kirito1207/claudia-pet/blob/f955f848489d8e40d1f6c57504a3e2b7342173f4/upstream/CrossPet-VERSION",
+      "rawUrl": "https://raw.githubusercontent.com/kirito1207/claudia-pet/f955f848489d8e40d1f6c57504a3e2b7342173f4/upstream/CrossPet-VERSION",
+      "commit": "f955f848489d8e40d1f6c57504a3e2b7342173f4",
+      "path": "upstream/CrossPet-VERSION",
+      "gitBlobSha": "e05cb3329c6b27f3f99139e553a2ea3cead5203d",
+      "sourceSha256": "1a8b366d8080cb8b3aaafa357ed10b035b75c965db444a1f76b700bed3d49992",
+      "bytes": 6,
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T05:30:54.457Z"
+    },
+    {
+      "url": "https://github.com/lokicorvus/crosspet/blob/5c64326b6e7fc175eda0360c0bb5c4732541d138/characters/claude/clawd.webp",
+      "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/5c64326b6e7fc175eda0360c0bb5c4732541d138/characters/claude/clawd.webp",
+      "commit": "5c64326b6e7fc175eda0360c0bb5c4732541d138",
+      "path": "characters/claude/clawd.webp",
+      "gitBlobSha": "bdaab6ddc03e761345b34e306c0215c8e2b1b82d",
+      "sourceSha256": "490baa9d8005605dd0fe6f39595a6ff784f3bf861003118891859cf6df074f41",
+      "bytes": 100354,
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T05:30:56.233Z",
+      "format": "webp",
+      "width": 521,
+      "height": 640,
+      "frames": 1,
+      "hasAlpha": true
+    },
+    {
+      "url": "https://github.com/kirito1207/claudia-pet/blob/f955f848489d8e40d1f6c57504a3e2b7342173f4/archive/%E6%97%A7%E7%AB%8B%E7%BB%98-%E5%B7%B2%E8%A2%AB%E5%8A%A8%E7%94%BB%E6%9B%BF%E6%8D%A2-%E4%B8%8D%E5%86%8D%E4%BD%BF%E7%94%A8/clawd.webp",
+      "rawUrl": "https://raw.githubusercontent.com/kirito1207/claudia-pet/f955f848489d8e40d1f6c57504a3e2b7342173f4/archive/%E6%97%A7%E7%AB%8B%E7%BB%98-%E5%B7%B2%E8%A2%AB%E5%8A%A8%E7%94%BB%E6%9B%BF%E6%8D%A2-%E4%B8%8D%E5%86%8D%E4%BD%BF%E7%94%A8/clawd.webp",
+      "commit": "f955f848489d8e40d1f6c57504a3e2b7342173f4",
+      "path": "archive/旧立绘-已被动画替换-不再使用/clawd.webp",
+      "gitBlobSha": "bdaab6ddc03e761345b34e306c0215c8e2b1b82d",
+      "sourceSha256": "490baa9d8005605dd0fe6f39595a6ff784f3bf861003118891859cf6df074f41",
+      "bytes": 100354,
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T05:30:58.565Z",
+      "format": "webp",
+      "width": 521,
+      "height": 640,
+      "frames": 1,
+      "hasAlpha": true
+    },
+    {
+      "url": "https://github.com/lokicorvus/crosspet/blob/5c64326b6e7fc175eda0360c0bb5c4732541d138/app/icon/AppIcon.png",
+      "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/5c64326b6e7fc175eda0360c0bb5c4732541d138/app/icon/AppIcon.png",
+      "commit": "5c64326b6e7fc175eda0360c0bb5c4732541d138",
+      "path": "app/icon/AppIcon.png",
+      "gitBlobSha": "dfe47a0b0edfab410fc787c4e8a2302708c90cf5",
+      "sourceSha256": "0a4919411110b2d8a33968fd74c74b147a4ab95411c1eaa0f3c9dd701598d37d",
+      "bytes": 1050878,
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T05:30:57.544Z",
+      "format": "png",
+      "width": 1024,
+      "height": 1024,
+      "frames": 1,
+      "hasAlpha": true
+    },
+    {
+      "url": "https://github.com/kirito1207/claudia-pet/blob/f955f848489d8e40d1f6c57504a3e2b7342173f4/icon/README.md",
+      "rawUrl": "https://raw.githubusercontent.com/kirito1207/claudia-pet/f955f848489d8e40d1f6c57504a3e2b7342173f4/icon/README.md",
+      "commit": "f955f848489d8e40d1f6c57504a3e2b7342173f4",
+      "path": "icon/README.md",
+      "gitBlobSha": "c75f2ea2036ba266ca5d0c3f2af00f17aa1b7d3a",
+      "sourceSha256": "c5fbd1fb07d5c5ec5df08742b69bb7755e7528835126861f55051de623ea4cb4",
+      "bytes": 1950,
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T05:30:55.655Z"
+    },
+    {
+      "url": "https://github.com/kirito1207/claudia-pet/blob/f955f848489d8e40d1f6c57504a3e2b7342173f4/icon/AppIcon.png",
+      "rawUrl": "https://raw.githubusercontent.com/kirito1207/claudia-pet/f955f848489d8e40d1f6c57504a3e2b7342173f4/icon/AppIcon.png",
+      "commit": "f955f848489d8e40d1f6c57504a3e2b7342173f4",
+      "path": "icon/AppIcon.png",
+      "gitBlobSha": "33a2317d54d573f8a5d773b7f367ae2974af2c24",
+      "sourceSha256": "c0be579cc4ca70b9fd848314972a465ca32d74d3451a929f486df6bfade98fcb",
+      "bytes": 2132321,
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T05:31:59.900Z",
+      "format": "png",
+      "width": 1254,
+      "height": 1254,
+      "frames": 1,
+      "hasAlpha": true,
+      "rgbaSha256": "8a68a9046c01870156faf7c3109d3fd1150993cea242f5e6f8c9b9250a6adc9f"
+    },
+    {
+      "url": "https://github.com/kirito1207/claudia-pet/blob/f955f848489d8e40d1f6c57504a3e2b7342173f4/icon/icon-source.webp",
+      "rawUrl": "https://raw.githubusercontent.com/kirito1207/claudia-pet/f955f848489d8e40d1f6c57504a3e2b7342173f4/icon/icon-source.webp",
+      "commit": "f955f848489d8e40d1f6c57504a3e2b7342173f4",
+      "path": "icon/icon-source.webp",
+      "gitBlobSha": "c79f1b33995afb04103326ae0640abb7a0d528ab",
+      "sourceSha256": "81300e2f9fb42f7441e4743439291f88d96ec6ba4ce7c8026c9c7f4da9950b95",
+      "bytes": 1420482,
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T05:32:00.207Z",
+      "format": "webp",
+      "width": 1254,
+      "height": 1254,
+      "frames": 1,
+      "hasAlpha": true,
+      "rgbaSha256": "74411a3c59dd7af5b5d5cf667e0fabb691ad6a7e02ffdabffd84bd6321482078"
+    }
+  ],
+  "processing": "Checked pinned raw files against retained or Git tree blob IDs and SHA-256. Image metadata was read without changing the upstream file. No image was mirrored or added to a download.",
+  "upstream": {
+    "repository": "lokicorvus/crosspet",
+    "version": "1.3.8",
+    "commit": "5c64326b6e7fc175eda0360c0bb5c4732541d138"
+  },
+  "identical": [
+    {
+      "sourceSha256": "71cc20b54d02adfde5f008d821b1790554b353b7f2bc8449001f72fce794e17d",
+      "gitBlobSha": "af21f76f68d613ade14b35a5c08c30c8b957324f",
+      "bytes": 2420,
+      "urls": [
+        "https://github.com/lokicorvus/crosspet/blob/5c64326b6e7fc175eda0360c0bb5c4732541d138/characters/LICENSE.md",
+        "https://github.com/kirito1207/claudia-pet/blob/f955f848489d8e40d1f6c57504a3e2b7342173f4/characters/LICENSE.md"
+      ]
+    },
+    {
+      "sourceSha256": "490baa9d8005605dd0fe6f39595a6ff784f3bf861003118891859cf6df074f41",
+      "gitBlobSha": "bdaab6ddc03e761345b34e306c0215c8e2b1b82d",
+      "bytes": 100354,
+      "urls": [
+        "https://github.com/lokicorvus/crosspet/blob/5c64326b6e7fc175eda0360c0bb5c4732541d138/characters/claude/clawd.webp",
+        "https://github.com/kirito1207/claudia-pet/blob/f955f848489d8e40d1f6c57504a3e2b7342173f4/archive/%E6%97%A7%E7%AB%8B%E7%BB%98-%E5%B7%B2%E8%A2%AB%E5%8A%A8%E7%94%BB%E6%9B%BF%E6%8D%A2-%E4%B8%8D%E5%86%8D%E4%BD%BF%E7%94%A8/clawd.webp"
+      ]
+    }
+  ],
+  "iconComparison": {
+    "method": "Decode to sRGB RGBA with sharp. Count pixels with different alpha, and RGB differences for pixels transparent in both files vs. all others.",
+    "pixels": 1572516,
+    "differentAlpha": 0,
+    "differentVisibleColor": 0,
+    "differentHiddenColor": 124126
+  },
+  "scope": "The archived Clawd pose matches the CrossPet v1.3.8 source. The project identifies two references for its generated icon. The PNG and WebP have identical alpha and visible colors but differ in RGB at transparent pixels. Clawd and the community character concept have separate rights.",
+  "accessedAt": "2026-12-26T05:32:00.207Z"
+}

@@ -1,0 +1,99 @@
+{
+  "url": "https://github.com/Momoyeyu/kimi-chan-pet/blob/3649a7b7bfa8ea6191938634e69d8ac8945103c3/README.md",
+  "target": "momoyeyu-kimi-chan-pet",
+  "httpStatus": 200,
+  "method": "isolated-headless-google-chrome",
+  "earlierEvidence": {
+    "path": "content/research/2026-12-19/momoyeyu-kimi-chan-pet.json",
+    "sha256": "ea012baee6d1992b76019aab6e2cb6e86225a9633c9f6578f9e3196b138be4e7",
+    "kind": "browser-metadata-extract"
+  },
+  "files": [
+    {
+      "url": "https://github.com/Momoyeyu/kimi-chan-pet/blob/3649a7b7bfa8ea6191938634e69d8ac8945103c3/README.md",
+      "rawUrl": "https://raw.githubusercontent.com/Momoyeyu/kimi-chan-pet/3649a7b7bfa8ea6191938634e69d8ac8945103c3/README.md",
+      "commit": "3649a7b7bfa8ea6191938634e69d8ac8945103c3",
+      "path": "README.md",
+      "gitBlobSha": "935d51d236c02d6d1bc3343aa7e8b11297f04539",
+      "sourceSha256": "c90dc4bd0a95079a021455f5ba98da0d3154e029fdefc2635027fcb8359eab05",
+      "bytes": 6503,
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T05:29:58.334Z"
+    },
+    {
+      "url": "https://github.com/Momoyeyu/kimi-chan-pet/blob/3649a7b7bfa8ea6191938634e69d8ac8945103c3/NOTICE.md",
+      "rawUrl": "https://raw.githubusercontent.com/Momoyeyu/kimi-chan-pet/3649a7b7bfa8ea6191938634e69d8ac8945103c3/NOTICE.md",
+      "commit": "3649a7b7bfa8ea6191938634e69d8ac8945103c3",
+      "path": "NOTICE.md",
+      "gitBlobSha": "37b2f3e1992db89446c13b3ad9316c06d64b10e4",
+      "sourceSha256": "0e1af3e14a13d249a20d631e667b96dc418428c3ab186a83237a717675f47ccc",
+      "bytes": 3286,
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T05:29:59.095Z",
+      "retainedAt": "content/research/2026-12-26/kimi-chan-pet/NOTICE.md"
+    },
+    {
+      "url": "https://github.com/Momoyeyu/kimi-chan-pet/blob/3649a7b7bfa8ea6191938634e69d8ac8945103c3/LICENSE",
+      "rawUrl": "https://raw.githubusercontent.com/Momoyeyu/kimi-chan-pet/3649a7b7bfa8ea6191938634e69d8ac8945103c3/LICENSE",
+      "commit": "3649a7b7bfa8ea6191938634e69d8ac8945103c3",
+      "path": "LICENSE",
+      "gitBlobSha": "fe463e0f7888bbf8b82e42d55f5743508ddafb7e",
+      "sourceSha256": "41003d4a74749c0220e33dd415042164b5a1093ed401f36277234f772d22d3d0",
+      "bytes": 19347,
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T05:29:59.962Z",
+      "retainedAt": "content/research/2026-12-26/kimi-chan-pet/LICENSE"
+    },
+    {
+      "url": "https://github.com/Momoyeyu/kimi-chan-pet/blob/3649a7b7bfa8ea6191938634e69d8ac8945103c3/assets/idle-preview.gif",
+      "rawUrl": "https://raw.githubusercontent.com/Momoyeyu/kimi-chan-pet/3649a7b7bfa8ea6191938634e69d8ac8945103c3/assets/idle-preview.gif",
+      "commit": "3649a7b7bfa8ea6191938634e69d8ac8945103c3",
+      "path": "assets/idle-preview.gif",
+      "gitBlobSha": "12989e6f99817130a807220beb0a40195d6835a0",
+      "sourceSha256": "c8be5070a2920b9ab1c4e9a5a42818f08801d4c9e0f68a617952d05eb16c081e",
+      "bytes": 150721,
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T05:30:00.856Z",
+      "format": "gif",
+      "width": 288,
+      "height": 320,
+      "frames": 8,
+      "hasAlpha": true
+    }
+  ],
+  "processing": "Checked pinned raw files against retained or Git tree blob IDs and SHA-256. Image metadata was read without changing the upstream file. No image was mirrored or added to a download.",
+  "earlierDesignReview": {
+    "accessedAt": "2026-12-19T09:54:54.244Z",
+    "originalCharacter": {
+      "url": "https://www.pixiv.net/artworks/148186519",
+      "requestUrl": "https://www.pixiv.net/ajax/illust/148186519?lang=zh",
+      "author": "ZipZipPipe",
+      "authorId": "18604994",
+      "httpStatus": 200,
+      "sha256": "1348fb019e59462584ef518aa35a98c38b4c34aa74e9832b9a72df11d9c818e6",
+      "position": 6,
+      "scope": "Attribution and non-commercial use"
+    },
+    "adaptationStatement": {
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bARXBYEZz",
+      "publisher": "ZipZipPipe",
+      "publisherId": 4168597,
+      "publication": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "title": "“亿万”身家的她们",
+      "sha256": "b4ce6775a48c9f7d1b54d71665042755a9960d1615b041f857d2cefd023965f4",
+      "httpStatus": 200,
+      "descriptionSha256": "b7eff30dae4aea6d79caf5724af895c3ded424ced7fbb4f5a6a23c98eb77d07b",
+      "scope": "Publisher welcomes adaptations and states separate conditions for Whale Girl"
+    }
+  },
+  "attribution": {
+    "design": "ZipZipPipe",
+    "derivative": "墨末夜羽 (Momoyeyu)",
+    "changes": "Generated new chibi animation frames and normalized the sprites.",
+    "artworkTerms": "https://github.com/Momoyeyu/kimi-chan-pet/blob/3649a7b7bfa8ea6191938634e69d8ac8945103c3/NOTICE.md",
+    "license": "https://github.com/Momoyeyu/kimi-chan-pet/blob/3649a7b7bfa8ea6191938634e69d8ac8945103c3/LICENSE",
+    "scope": "Noncommercial display of the unaltered upstream idle GIF. The CC BY-NC 4.0 label applies to the added art only. Preserve both credits and the original sources."
+  },
+  "scope": "Rechecked the 8-frame idle preview and the artwork section of NOTICE.md against the pinned LICENSE. Source design, sharing terms and the flute preview are recorded in the earlier review.",
+  "accessedAt": "2026-12-26T05:30:00.856Z"
+}

@@ -760,6 +760,10 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 
 ### 🐾 桌宠与交互项目
 
+2026-12-26 · Kimi 酱的目录卡片现在直接显示墨末夜羽的 8 帧待机 GIF，保留 ZipZipPipe 的原案署名、改编说明与许可文件。Hermes 版鲸鱼娘的 120 帧待机 GIF 与 PC2005-cloud 原件一致。介绍、展示或分发衍生作品时，作者要求附上[原仓库](https://github.com/PC2005-cloud/dsh-pet)链接。 [Kimi 酱](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#momoyeyu-kimi-chan-pet) · [Hermes 鲸鱼娘](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#yucode-hermes-dsh-pet)
+
+Claudia 的 macOS 卡图与 CrossPet v1.3.8 原件一致，Windows 与 Linux 版的单人图标另有生成记录。MiMo 余额挂件补齐 3 张可选皮肤的文件入口。鲸耳女仆的 43 张分层图均已核对，正面图的使用范围仍待确认。本批未新增可直接展示代表形象的家族。 [Claudia 图标](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#kirito-claudia-desktop-pet) · [macOS 卡图](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#flynn-claudia-desktop-pet-mac) · [MiMo 皮肤](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#bilisq-mimo-balance-widget) · [鲸耳女仆](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#hsj-banfan-whale-maid-webgl2) · [43 张分层图核验](../content/research/2026-12-26/hsj-banfan-whale-maid-webgl2-cover-review.json)
+
 补上 Slime-J 鲸鱼娘的待机动图入口，核对清单中 106 个文件名和待机样本的 120 帧，并补充上游动画的非商用与署名要求。Slime-J 三视图与 1190fasheqi 版尺寸相同，像素有差异。Dolphin2026-stl 和 fvfpq 的正面立绘与 1190fasheqi 版文件一致，原画师仍待核。 [鲸鱼娘桌宠 · Slime-J Windows 版](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#slime-j-dafeiyu-pet) · [大肥鱼桌宠 · 上游三视图](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#dafeiyu-pet-upstream-three-views) · [文件与授权核验](../content/research/2026-12-26/slime-j-idle-and-three-view-comparison.json)
 
 《硅谷乐园》补上署名文件列出的 10 条 ZipZipPipe 出处与使用说明，以及甶丶的固定版授权。标题图单独打开为黑屏，保留作者试玩入口。另复查 4 个桌宠与 1 张角色卡的仓库，在核对的格式中未找到独立图片，仍待补图。 [狂扁小模型 · 硅谷乐园](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#truthenforcer-silicon-valley-park) · [出处与封面核验](../content/research/2026-12-26/interactive-cover-and-design-credits.json)

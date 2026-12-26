@@ -46841,19 +46841,19 @@
         "ja": "MiMo 残高ウィジェット · Windows"
       },
       "summary": {
-        "zh": "在 Windows 桌面查看 MiMo 余额和会话用量，可切换默认鲸鱼与角色皮肤。已核对小米姬风格皮肤的固定文件。",
-        "en": "A Windows widget for MiMo balances and session usage, with a default whale and optional character skins. The pinned Xiaomi Girl–style skin was checked.",
-        "ja": "MiMo の残高とセッション使用量を表示する Windows ウィジェット。クジラと着せ替えに対応。小米姫風スキンの固定版を確認。"
+        "zh": "在 Windows 桌面查看 MiMo 余额和会话用量。默认鲸鱼之外可选小米姬、小爱同学浅色和深色皮肤。三张均为项目提供的优化版，另附各自的文件链接。",
+        "en": "Track MiMo balance and session usage on Windows. The widget offers a Xiaomi-style skin and light and dark XiaoAI skins alongside the default whale. Each link opens the project’s optimized PNG.",
+        "ja": "Windows 上で MiMo の残高とセッション使用量を確認できます。標準のクジラに加え、小米姫風と小愛同学のライト版・ダーク版を選べます。3点とも配布元の軽量版 PNG にリンクしています。"
       },
       "rights": {
-        "zh": "项目代码列为 MIT，小米姬等选用皮肤标为 CC BY-NC-SA 4.0。默认鲸鱼图是 MeteorNOX 项目图件的逐像素裁边，上游声明仅随插件运行且不授予再许可。默认图件提供出处链接。",
-        "en": "The project lists MIT for code and CC BY-NC-SA 4.0 for optional skins. The default whale is an exact transparent-border crop of a MeteorNOX asset. The earlier publication supplies that artwork for its plugin and states no sublicensing. The catalog links its source.",
-        "ja": "コードは MIT、着せ替え画像は CC BY-NC-SA 4.0 と記載。既定のクジラは MeteorNOX の画像の透明余白を除いたもので、元の公開元は実行用として配布し再許諾を認めていません。出典リンクを掲載。"
+        "zh": "代码采用 MIT。项目将三款可选皮肤标为 CC BY-NC-SA 4.0，品牌角色权利另计。默认鲸鱼图与 MeteorNOX 的原图裁去透明边后逐像素一致，上游仅允许随插件运行且不授予再许可。目录仅链接图件。",
+        "en": "Code uses MIT. The three optional skins are marked CC BY-NC-SA 4.0. Brand character rights remain separate. The default whale matches a MeteorNOX asset after trimming transparent margins. Its upstream notice permits plugin operation only and grants no sublicensing. All images are linked only.",
+        "ja": "コードは MIT。選択式スキン3点は CC BY-NC-SA 4.0 表記で、ブランドキャラクターの権利は別扱いです。標準のクジラは MeteorNOX の画像から透明な余白を除いたものと一致します。上流はプラグインでの動作に限り、再許諾を認めていません。画像はリンクのみ掲載しています。"
       },
       "evidence": {
-        "path": "content/research/2026-12-19/bilisq-default-whale-crop-and-upstream-terms.json",
-        "kind": "browser-metadata-extract",
-        "sha256": "1466d534842b9924a5eea459254af4b5311d11ce9251df2980a729677a763955"
+        "path": "content/research/2026-12-26/bilisq-mimo-balance-widget-cover-review.json",
+        "sha256": "2e22ff5cb8b28725c2fe903b401c8d5694c1ea3dc61c70341002d03ff7c4bc57",
+        "kind": "browser-metadata-extract"
       },
       "addedAt": "2026-11-22",
       "publicationDate": null,
@@ -46863,9 +46863,9 @@
       "verification": {
         "result": "metadata-verified",
         "method": "github-rest-tree-and-isolated-headless-google-chrome",
-        "attemptedAt": "2026-12-19T10:17:32.590Z",
+        "attemptedAt": "2026-12-26T05:30:56.601Z",
         "httpStatus": 200,
-        "scope": "The default image matches the original plugin asset after removing transparent margins. The upstream provenance notice separates its image terms from the source-code license."
+        "scope": "All three optional PNGs match the artwork-nc list and pinned Git blobs. The published copies are optimized. The default whale crop is a separate artwork covered by the earlier comparison."
       },
       "relations": [
         {
@@ -46892,6 +46892,21 @@
           "role": "upstream-artwork-terms",
           "title": "MeteorNOX · Original artwork provenance",
           "url": "https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget/blob/5247dd6813d6e4430728f39ccc63d43cda046022/PROVENANCE.md"
+        },
+        {
+          "role": "optional-skin",
+          "title": "xiaomi.png · 671 × 720",
+          "url": "https://github.com/bilisq/mimo-balance-widget/blob/a594066a4e7ba3afef624323d22ccd39016c74a7/artwork-nc/xiaomi.png"
+        },
+        {
+          "role": "optional-skin",
+          "title": "xiaoai.png · 720 × 720",
+          "url": "https://github.com/bilisq/mimo-balance-widget/blob/a594066a4e7ba3afef624323d22ccd39016c74a7/artwork-nc/xiaoai.png"
+        },
+        {
+          "role": "optional-skin",
+          "title": "xiaoai-dark.png · 720 × 720",
+          "url": "https://github.com/bilisq/mimo-balance-widget/blob/a594066a4e7ba3afef624323d22ccd39016c74a7/artwork-nc/xiaoai-dark.png"
         }
       ]
     },
@@ -60955,26 +60970,26 @@
       "url": "https://github.com/yucode-kk/dsh-pet/blob/b25125555f36126e8b3932c915919e8e52a09a29/README.md",
       "publisher": "yucode-kk",
       "summary": {
-        "zh": "PC2005-cloud/dsh-pet 的分支，将原桌宠进程接入 Hermes Agent，并映射会话状态。 项目文档中的预览采用上游鲸鱼娘待机动画。",
-        "en": "A fork of PC2005-cloud/dsh-pet that integrates the desktop pet with Hermes Agent and maps session states. The project documentation shows the upstream whale-girl idle animation.",
-        "ja": "PC2005-cloud/dsh-pet の派生。Hermes Agent に統合し、セッション状態をペットに反映。 プロジェクト文書のプレビューには、上流のクジラ娘の待機アニメが使われています。"
+        "zh": "yucode-kk 将 PC2005-cloud 的桌宠接入 Hermes Agent，让动作跟随会话状态。预览中的鲸鱼娘待机 GIF 共 120 帧，与上游文件完全一致。",
+        "en": "yucode-kk connects PC2005-cloud’s desktop pet to Hermes Agent so its actions follow session state. The 120-frame Whale Girl idle GIF is identical to the upstream file.",
+        "ja": "yucode-kk が PC2005-cloud のデスクトップペットを Hermes Agent に接続し、会話の状態に動作を連動させました。クジラ娘の待機 GIF は120コマで、上流のファイルと一致します。"
       },
       "rights": {
-        "zh": "项目明确区分 MIT 代码与鲸鱼娘形象 CC BY-NC-SA 4.0。动画、提示词和源视频依对应角色形象授权。",
-        "en": "The project distinguishes MIT code from the Whale Girl’s CC BY-NC-SA 4.0 design. Animation, prompts and source video follow the corresponding character terms.",
-        "ja": "MIT コードとクジラ娘の CC BY-NC-SA 4.0 設定を区別。アニメ・プロンプト・原動画は対応するキャラクターの条件に従う。"
+        "zh": "代码采用 MIT。上善无形原设、ZipZipPipe 女仆版的鲸鱼娘形象标注为 CC BY-NC-SA 4.0。PC2005-cloud 要求动画、提示词和源视频限非商用，介绍、展示或分发衍生作品时须链接原仓库。",
+        "en": "Code uses MIT. The Whale Girl design by 上善无形, adapted as a maid by ZipZipPipe, is credited under CC BY-NC-SA 4.0. PC2005-cloud restricts animation, prompts and source videos to noncommercial use and requires a repository link wherever derivatives are described, displayed or distributed.",
+        "ja": "コードは MIT。上善无形の原案を ZipZipPipe がメイド版にしたクジラ娘のデザインは CC BY-NC-SA 4.0 です。PC2005-cloud はアニメ、プロンプト、元動画の利用を非商用に限り、派生作品の紹介・展示・配布時に元のリポジトリへのリンクを求めています。"
       },
       "evidence": {
-        "path": "content/research/2026-11-25/yucode-hermes-dsh-pet.json",
-        "sha256": "ba17f0f386c9fde4e7f8e16dca46a3e108b380ee2b1e6a3b6d7834959a1f820d",
+        "path": "content/research/2026-12-26/yucode-hermes-dsh-pet-cover-review.json",
+        "sha256": "0b2363a1d76f7f5d88e1ce935c0ca56bf59e9ee40086e706698808be9853d24f",
         "kind": "browser-metadata-extract"
       },
       "verification": {
         "result": "metadata-verified",
         "method": "github-rest-tree-and-isolated-headless-google-chrome",
-        "attemptedAt": "2026-11-25T08:22:21.836Z",
+        "attemptedAt": "2026-12-26T05:30:56.617Z",
         "httpStatus": 200,
-        "scope": "Pinned documentation and licensing files checked by Git blob and SHA-256."
+        "scope": "The Hermes fork uses the unmodified PC2005-cloud idle GIF. The upstream README limits animation, prompts and source video to noncommercial use and requires a repository link when presenting derivatives. Separate design terms are cited by the fork."
       },
       "addedAt": "2026-11-25",
       "publicationDate": null,
@@ -61016,6 +61031,16 @@
           "role": "same-model-character-design",
           "title": "Hermes 娘 · 甶丶",
           "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A7%92%E8%89%B2/hermes/%E8%AE%BE%E5%AE%9A.md"
+        },
+        {
+          "role": "original-animation",
+          "title": "PC2005-cloud · daiji-huxi-xiuxian.gif · 220 × 124",
+          "url": "https://github.com/PC2005-cloud/dsh-pet/blob/eb7426771342413cdbf55298dae576b1d8137f52/dsh-pet/assets/preview/daiji-huxi-xiuxian.gif"
+        },
+        {
+          "role": "creator-repository",
+          "title": "PC2005-cloud/dsh-pet",
+          "url": "https://github.com/PC2005-cloud/dsh-pet"
         }
       ]
     },
@@ -76074,9 +76099,9 @@
       "publisher": "kirito1207",
       "url": "https://github.com/kirito1207/claudia-pet/blob/f955f848489d8e40d1f6c57504a3e2b7342173f4/README.md",
       "summary": {
-        "zh": "基于 CrossPet v1.3.8，可在 Claude 窗口或桌面同时显示最多 5 只桌宠。独立 Linux 版与 Windows 版共享角色和插件。图标以 CrossPet 立绘和抱 Clawd 的项目立绘为参考，经 image_gen 改编。",
-        "en": "Based on CrossPet v1.3.8, with up to five pets on the desktop or in the Claude window. The separate Linux implementation shares characters and the plugin with Windows. The icon adapts CrossPet art and the project’s Claudia holding Clawd illustration with image_gen.",
-        "ja": "CrossPet v1.3.8 がベース。Claude のウィンドウまたはデスクトップで最大5体を表示。Linux 版は Windows とキャラクターとプラグインを共有。アイコンは CrossPet の立ち絵と Clawd を抱くイラストをもとに image_gen で制作。"
+        "zh": "基于 CrossPet v1.3.8，支持同时显示最多 5 只桌宠，Windows 与 Linux 共用角色和插件。kirito1207 参考原项目的四人图标与抱 Clawd 立绘生成单人图标。PNG 和 WebP 的可见像素一致。",
+        "en": "Based on CrossPet v1.3.8, the app supports up to five pets and shares characters and plugins across Windows and Linux. kirito1207 generated the solo icon from the group icon and the pose holding Clawd. Visible pixels match in the PNG and WebP.",
+        "ja": "CrossPet v1.3.8 をベースに最大5体を表示でき、Windows と Linux でキャラクターやプラグインを共有します。kirito1207 は4人のアイコンと Clawd を抱く立ち絵を参考に単独アイコンを生成しました。PNG と WebP の可視画素は一致します。"
       },
       "rights": {
         "zh": "代码采用 MIT，CrossPet 立绘和本项目二次绘制素材注明 CC BY-NC-SA 4.0。Hunmer 动作素材另列来源，Clawd 权利归 Anthropic。",
@@ -76084,16 +76109,16 @@
         "ja": "コードは MIT。CrossPet の立ち絵と、その派生画像は CC BY-NC-SA 4.0 と記載。Hunmer のアニメは別に出典を明記。Clawd の権利は Anthropic に帰属。"
       },
       "evidence": {
-        "path": "content/research/2026-11-26/kirito-claudia-desktop-pet.json",
-        "sha256": "34079b3e74c07239d69a9af84c348308eb66b358eebeab0e2336a5476bce8168",
+        "path": "content/research/2026-12-26/kirito-claudia-desktop-pet-cover-review.json",
+        "sha256": "4b4b7b743bb36257533def086a18475422f856d69dbc469958a70389a3d0deb9",
         "kind": "browser-metadata-extract"
       },
       "verification": {
         "result": "metadata-verified",
         "method": "github-rest-tree-and-isolated-headless-google-chrome",
-        "attemptedAt": "2026-11-26T05:17:25.928Z",
+        "attemptedAt": "2026-12-26T05:32:00.207Z",
         "httpStatus": 200,
-        "scope": "Read the pinned README, contribution notice, art terms and Linux documentation. Project and upstream art terms are described as documented."
+        "scope": "The archived Clawd pose matches the CrossPet v1.3.8 source. The project identifies two references for its generated icon. The PNG and WebP have identical alpha and visible colors but differ in RGB at transparent pixels. Clawd and the community character concept have separate rights."
       },
       "relations": [
         {
@@ -76135,6 +76160,41 @@
           "role": "upstream-animation",
           "title": "aboutme-pets",
           "url": "https://github.com/hunmer/aboutme-pets"
+        },
+        {
+          "role": "upstream-version",
+          "title": "kirito1207 · CrossPet 1.3.8",
+          "url": "https://github.com/kirito1207/claudia-pet/blob/f955f848489d8e40d1f6c57504a3e2b7342173f4/upstream/CrossPet-VERSION"
+        },
+        {
+          "role": "upstream-artwork-terms",
+          "title": "CrossPet v1.3.8 · characters/LICENSE.md",
+          "url": "https://github.com/lokicorvus/crosspet/blob/5c64326b6e7fc175eda0360c0bb5c4732541d138/characters/LICENSE.md"
+        },
+        {
+          "role": "upstream-icon-reference",
+          "title": "CrossPet v1.3.8 · AppIcon.png",
+          "url": "https://github.com/lokicorvus/crosspet/blob/5c64326b6e7fc175eda0360c0bb5c4732541d138/app/icon/AppIcon.png"
+        },
+        {
+          "role": "upstream-pose-reference",
+          "title": "CrossPet v1.3.8 · clawd.webp",
+          "url": "https://github.com/lokicorvus/crosspet/blob/5c64326b6e7fc175eda0360c0bb5c4732541d138/characters/claude/clawd.webp"
+        },
+        {
+          "role": "archived-pose-reference",
+          "title": "kirito1207 · clawd.webp",
+          "url": "https://github.com/kirito1207/claudia-pet/blob/f955f848489d8e40d1f6c57504a3e2b7342173f4/archive/%E6%97%A7%E7%AB%8B%E7%BB%98-%E5%B7%B2%E8%A2%AB%E5%8A%A8%E7%94%BB%E6%9B%BF%E6%8D%A2-%E4%B8%8D%E5%86%8D%E4%BD%BF%E7%94%A8/clawd.webp"
+        },
+        {
+          "role": "icon-generation-notes",
+          "title": "kirito1207 · icon/README.md",
+          "url": "https://github.com/kirito1207/claudia-pet/blob/f955f848489d8e40d1f6c57504a3e2b7342173f4/icon/README.md"
+        },
+        {
+          "role": "icon-webp",
+          "title": "kirito1207 · icon-source.webp · 1254 × 1254",
+          "url": "https://github.com/kirito1207/claudia-pet/blob/f955f848489d8e40d1f6c57504a3e2b7342173f4/icon/icon-source.webp"
         }
       ],
       "usage": "source-only",
@@ -78222,26 +78282,26 @@
       "publisher": "FLynn1213",
       "url": "https://github.com/FLynn1213/claudia-pet-mac/blob/0b87dbdfd1c364f001068997b0e689c9e558fac4/mac/README.md",
       "summary": {
-        "zh": "Swift、AppKit 与 WKWebView 移植。作者记录了跟随 Claude 窗口及共用角色和插件。",
-        "en": "A Swift, AppKit and WKWebView port. The author documents Claude window tracking and shared characters and plugin.",
-        "ja": "Swift、AppKit、WKWebView による移植。Claude ウィンドウ追従とキャラクター・プラグイン共有を作者が記載。"
+        "zh": "FLynn1213 使用 Swift、AppKit 和 WKWebView 移植桌宠，可跟随 Claude 窗口。256 × 384 的卡图与 CrossPet v1.3.8 原件、kirito1207 归档的旧立绘完全一致。",
+        "en": "FLynn1213 ported the pet to macOS with Swift, AppKit and WKWebView. It can follow the Claude window. The 256 × 384 portrait card matches both CrossPet v1.3.8 and the earlier artwork archived by kirito1207.",
+        "ja": "FLynn1213 が Swift、AppKit、WKWebView で移植したペットは Claude のウィンドウに追従します。256 × 384 のカード画像は CrossPet v1.3.8 の原本および kirito1207 が保管する旧立ち絵と同一です。"
       },
       "rights": {
-        "zh": "源代码采用 MIT。角色素材沿用上游的 CC BY-NC-SA 4.0 及逐件出处。",
-        "en": "Source code uses MIT. The character material follows upstream CC BY-NC-SA 4.0 and individual source terms.",
-        "ja": "コードは MIT。キャラクター素材は上流の CC BY-NC-SA 4.0 と個別出典の条件に従います。"
+        "zh": "代码采用 MIT。CrossPet 将 AI 重绘的 Claude 娘卡图按 CC BY-NC-SA 4.0 发布，须保留署名。社区角色设定的最初作者仍待核，目录仅链接原件。",
+        "en": "Code uses MIT. CrossPet credits its AI-rendered Claude portrait under CC BY-NC-SA 4.0. Retain attribution. The creator of the community character concept remains unconfirmed, so the card is linked only.",
+        "ja": "コードは MIT。CrossPet が AI で描き直した Claude 娘のカード画像は CC BY-NC-SA 4.0 で、クレジットの表示が必要です。コミュニティのキャラクター原案者は未確認のため、原本へのリンクのみ掲載しています。"
       },
       "evidence": {
-        "path": "content/research/2026-11-26/flynn-claudia-desktop-pet-mac.json",
-        "sha256": "b726f295bcf05e3534eb3959432cf324cd38c18a0f5af26165e9d090ccfaaa4d",
+        "path": "content/research/2026-12-26/flynn-claudia-desktop-pet-mac-cover-review.json",
+        "sha256": "d23258e15a94f712bd422b5921a561060e940180b5da9f76068d1d80f0f825d2",
         "kind": "browser-metadata-extract"
       },
       "verification": {
         "result": "metadata-verified",
         "method": "github-rest-tree-and-isolated-headless-google-chrome",
-        "attemptedAt": "2026-11-26T05:36:32.859Z",
+        "attemptedAt": "2026-12-26T05:30:57.673Z",
         "httpStatus": 200,
-        "scope": "GitHub fork parent and pinned macOS-specific guide, code license and artwork notice checked. Runtime was not executed."
+        "scope": "The macOS portrait card and the archived kirito1207 card match the CrossPet v1.3.8 artwork byte for byte. All three artwork notices for characters/ match. The community design origin remains unidentified."
       },
       "relations": [
         {
@@ -78268,6 +78328,31 @@
           "role": "upstream-fork",
           "title": "claudia-pet",
           "url": "https://github.com/kirito1207/claudia-pet"
+        },
+        {
+          "role": "upstream-version",
+          "title": "kirito1207 · CrossPet 1.3.8",
+          "url": "https://github.com/kirito1207/claudia-pet/blob/f955f848489d8e40d1f6c57504a3e2b7342173f4/upstream/CrossPet-VERSION"
+        },
+        {
+          "role": "upstream-artwork-terms",
+          "title": "CrossPet v1.3.8 · characters/LICENSE.md",
+          "url": "https://github.com/lokicorvus/crosspet/blob/5c64326b6e7fc175eda0360c0bb5c4732541d138/characters/LICENSE.md"
+        },
+        {
+          "role": "upstream-portrait",
+          "title": "CrossPet v1.3.8 · portrait-card.webp",
+          "url": "https://github.com/lokicorvus/crosspet/blob/5c64326b6e7fc175eda0360c0bb5c4732541d138/characters/claude/portrait-card.webp"
+        },
+        {
+          "role": "archived-portrait",
+          "title": "kirito1207 · portrait-card.webp",
+          "url": "https://github.com/kirito1207/claudia-pet/blob/f955f848489d8e40d1f6c57504a3e2b7342173f4/archive/%E6%97%A7%E7%AB%8B%E7%BB%98-%E5%B7%B2%E8%A2%AB%E5%8A%A8%E7%94%BB%E6%9B%BF%E6%8D%A2-%E4%B8%8D%E5%86%8D%E4%BD%BF%E7%94%A8/portrait-card.webp"
+        },
+        {
+          "role": "fork-portrait",
+          "title": "FLynn1213 · portrait-card.webp · 256 × 384",
+          "url": "https://github.com/FLynn1213/claudia-pet-mac/blob/0b87dbdfd1c364f001068997b0e689c9e558fac4/characters/claude/portrait-card.webp"
         }
       ],
       "addedAt": "2026-11-26",
@@ -240006,19 +240091,19 @@
         "ja": "Kimi ちゃんペット · 待機とフルート"
       },
       "summary": {
-        "zh": "墨末夜羽基于 ZipZipPipe 的 Kimi 设计制作的同人桌宠。v1.2.0 文档列出九组动作和 67 帧，可从发布者原件查看待机与长笛动图。",
-        "en": "Momoyeyu’s fan desktop pet based on ZipZipPipe’s Kimi design. Its v1.2.0 documentation lists nine animations and 67 frames, with the author’s idle and flute previews.",
-        "ja": "ZipZipPipe の Kimi をもとに墨末夜羽が制作したファン作品。v1.2.0 の説明では9種類・67フレーム。待機とフルートの公開プレビューを確認できます。"
+        "zh": "墨末夜羽根据 ZipZipPipe 的 Kimi 设计生成并整理了 Q 版动画。v1.2.0 列出 9 组动作、67 帧。目录展示 8 帧待机动图，另附长笛演奏预览。",
+        "en": "Momoyeyu generated and arranged chibi animation frames based on ZipZipPipe’s Kimi design. Version 1.2.0 lists 67 frames across nine actions. The directory shows the eight-frame idle loop and links to the flute preview.",
+        "ja": "墨末夜羽（Momoyeyu）が ZipZipPipe の Kimi のデザインをもとに、ちびキャラのアニメを生成・整理しました。v1.2.0 は9動作、計67コマ。8コマの待機 GIF を表示し、フルート演奏のプレビューにもリンクしています。"
       },
       "rights": {
-        "zh": "ZipZipPipe 要求署名、非商用，并在 B 站原帖说明可以再创作。Momoyeyu 将新增美术按 CC BY-NC 4.0 发布，辅助代码为 MIT。图鉴链接原件并保留双方署名与许可说明。",
-        "en": "ZipZipPipe requests attribution and non-commercial use and states that adaptations are welcome. Momoyeyu uses CC BY-NC 4.0 for the added artwork and MIT for helper code. Links retain both creators and their terms.",
-        "ja": "ZipZipPipe は作者表記と非商用を求め、二次創作を認めています。Momoyeyu の追加素材は CC BY-NC 4.0、補助コードは MIT。両者の出典と条件を記録しています。"
+        "zh": "ZipZipPipe 允许署名、非商用的再创作。CC BY-NC 4.0 仅适用于 Momoyeyu 新增的美术。使用时保留原作出处、改动说明、NOTICE.md 和 LICENSE。辅助代码采用 MIT。",
+        "en": "ZipZipPipe permits credited noncommercial adaptations. CC BY-NC 4.0 covers only Momoyeyu’s added art. Keep the original sources, changes, NOTICE.md and LICENSE. The helper code uses MIT.",
+        "ja": "ZipZipPipe はクレジットを明記した非商用の二次創作を認めています。CC BY-NC 4.0 は Momoyeyu の追加作画にのみ適用されます。原典、変更内容、NOTICE.md、LICENSE を保持してください。補助コードは MIT です。"
       },
       "publicationDate": null,
       "evidence": {
-        "path": "content/research/2026-12-19/momoyeyu-kimi-chan-pet.json",
-        "sha256": "ea012baee6d1992b76019aab6e2cb6e86225a9633c9f6578f9e3196b138be4e7",
+        "path": "content/research/2026-12-26/momoyeyu-kimi-chan-pet-cover-review.json",
+        "sha256": "bfccf665f9ce8e90f7f93561996bf7773ec600ba44e8c8ed91a392c986229373",
         "kind": "browser-metadata-extract"
       },
       "relations": [
@@ -240056,6 +240141,16 @@
           "role": "creator-video",
           "title": "墨末夜羽 · Kimi-chan pet demo",
           "url": "https://www.bilibili.com/video/BV1g3sY63EXr/"
+        },
+        {
+          "role": "creator-chibi-reference",
+          "title": "ZipZipPipe · 大AI和小AI们 · 00:41",
+          "url": "https://www.bilibili.com/video/BV1tE9XBbErS/"
+        },
+        {
+          "role": "creator-idle-preview",
+          "title": "Momoyeyu · idle-preview.gif · 288 × 320",
+          "url": "https://github.com/Momoyeyu/kimi-chan-pet/blob/3649a7b7bfa8ea6191938634e69d8ac8945103c3/assets/idle-preview.gif"
         }
       ],
       "addedAt": "2026-12-19",
@@ -240065,8 +240160,8 @@
         "result": "metadata-verified",
         "method": "isolated-headless-google-chrome",
         "httpStatus": 200,
-        "attemptedAt": "2026-12-19T09:54:54.244Z",
-        "scope": "Creator video and pinned project document identify the same pet. The downstream NOTICE and art/license files identify the exact scope of the licensed preview. The original Pixiv and Bilibili captions were reviewed separately. The README and earlier video describe different frame totals."
+        "attemptedAt": "2026-12-26T05:30:00.856Z",
+        "scope": "Rechecked the 8-frame idle preview and the artwork section of NOTICE.md against the pinned LICENSE. Source design, sharing terms and the flute preview are recorded in the earlier review."
       }
     },
     {
@@ -240958,14 +241053,14 @@
       },
       "sourceTitle": "Whale Maid Live2D Studio",
       "summary": {
-        "zh": "基于 LangCore 的鲸耳女仆网页工作台。固定版的绑定文件包含 43 张图层的配置，原项目提供跟随、眨眼和口型切换演示。",
-        "en": "A browser whale-maid studio based on LangCore. The pinned rig defines 43 layers, and the original project demonstrates tracking, blinking and mouth shapes.",
-        "ja": "LangCore を参考にしたクジラ耳メイドのブラウザスタジオ。固定版リグは43レイヤー。元のプロジェクトで追従、まばたき、口形のデモを確認できます。"
+        "zh": "基于 LangCore 的鲸耳女仆工作台，提供跟随、眨眼和口型演示。绑定表中的 43 张分层图已逐件核对。小鲸鱼挂件原图为 240 × 151，画布上的显示区域为 196 × 123。",
+        "en": "The LangCore-based Whale Maid studio demonstrates tracking, blinking and mouth shapes. All 43 layer files match the rig references. The 240 × 151 whale plushie PNG occupies a 196 × 123 region on the canvas.",
+        "ja": "LangCore ベースのクジラ耳メイドのスタジオで、追従、まばたき、口の動きを確認できます。リグが参照する43枚のレイヤーを照合しました。クジラのぬいぐるみは元の PNG が 240 × 151、キャンバス上の表示領域が 196 × 123 です。"
       },
       "rights": {
-        "zh": "项目源码列为 AGPL-3.0，绑定文件、分层 PNG 和演示 GIF 列为 CC BY-NC-ND 4.0。目录提供固定版原件与作者演示入口。",
-        "en": "The source is listed under AGPL-3.0, with the rig, layered PNGs and demo GIF covered separately by CC BY-NC-ND 4.0. The catalog links the pinned sources and creator demo.",
-        "ja": "ソースコードは AGPL-3.0、リグ・分割PNG・デモGIFは CC BY-NC-ND 4.0 と記載。固定版の原本と作者のデモに案内。"
+        "zh": "代码采用 AGPL-3.0。美术声明将绑定文件、分层 PNG 和演示 GIF 列为 CC BY-NC-ND 4.0。正面图 master_front.png 未单独列明，目录仅链接作者文件。",
+        "en": "Code uses AGPL-3.0. The artwork notice lists the rig, layer PNGs and demo GIF under CC BY-NC-ND 4.0. It does not name master_front.png. The catalog links to the project files.",
+        "ja": "コードは AGPL-3.0。リグ、分割 PNG、デモ GIF は CC BY-NC-ND 4.0 と明記されています。正面図 master_front.png は明記されていないため、配布元へのリンクのみ掲載しています。"
       },
       "relations": [
         {
@@ -240992,6 +241087,21 @@
           "role": "code-license",
           "title": "LICENSE · AGPL-3.0",
           "url": "https://github.com/HSJ-BanFan/whale-maid-live2d-studio/blob/b605036a6519ac4738e80638ac01f1913b900e4d/LICENSE"
+        },
+        {
+          "role": "project-front-reference",
+          "title": "master_front.png · 864 × 1152",
+          "url": "https://github.com/HSJ-BanFan/whale-maid-live2d-studio/blob/b605036a6519ac4738e80638ac01f1913b900e4d/public/model/master_front.png"
+        },
+        {
+          "role": "rig-layer",
+          "title": "whale_plushie.png · 240 × 151",
+          "url": "https://github.com/HSJ-BanFan/whale-maid-live2d-studio/blob/b605036a6519ac4738e80638ac01f1913b900e4d/public/model/parts/whale_plushie.png"
+        },
+        {
+          "role": "creator-preview",
+          "title": "demo-preview.gif · 420 × 747",
+          "url": "https://github.com/HSJ-BanFan/whale-maid-live2d-studio/blob/b605036a6519ac4738e80638ac01f1913b900e4d/docs/demo-preview.gif"
         }
       ],
       "usage": "source-only",
@@ -241000,16 +241110,16 @@
       "publicationDate": "2026-12-10",
       "publicationDateBasis": "visible-page-date",
       "evidence": {
-        "path": "content/research/2026-12-19/hsj-banfan-whale-maid-webgl2.json",
-        "sha256": "7ad203958f00b350ac106c48b77119a5a1a60aaed1d6d8b938fa8fd11479a86c",
+        "path": "content/research/2026-12-26/hsj-banfan-whale-maid-webgl2-cover-review.json",
+        "sha256": "cf1b4df11545280590dc6286e75384fac96efbf3c093f39ae849ebc9386e7665",
         "kind": "browser-metadata-extract"
       },
       "verification": {
         "result": "metadata-verified",
-        "method": "isolated-headless-google-chrome",
-        "attemptedAt": "2026-12-19T11:11:15.320Z",
+        "method": "github-rest-tree-and-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T05:32:00.209Z",
         "httpStatus": 200,
-        "scope": "Pinned creator README, 43-entry rig, exact original GIF and separate artwork terms were verified."
+        "scope": "All 43 distinct rig sources matched pinned PNGs. The whale plushie has a 240 × 151 PNG and 196 × 123 rig bounds. ASSETS_LICENSE.md explicitly lists the parts, rig and demo GIF. No grant was inferred for master_front.png. The studio was not run."
       }
     },
     {

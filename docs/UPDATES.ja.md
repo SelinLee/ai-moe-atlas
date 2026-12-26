@@ -760,6 +760,10 @@ Claude の短編やインタラクティブ動画、カバーを含む27件を�
 
 ### 🐾 ペット・インタラクティブ作品
 
+2026-12-26 · Kimi ちゃんの一覧カードに墨末夜羽（Momoyeyu）の8コマの待機 GIF を表示し、原案者 ZipZipPipe のクレジット、変更内容、ライセンス文書を保持しました。Hermes 版クジラ娘の120コマの待機 GIF は PC2005-cloud の原本と一致します。作者は派生作品の紹介・展示・配布時に[元のリポジトリ](https://github.com/PC2005-cloud/dsh-pet)へのリンクを求めています。 [Kimi ちゃん](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#momoyeyu-kimi-chan-pet) · [Hermes 版クジラ娘](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#yucode-hermes-dsh-pet)
+
+Claudia の macOS 版カードは CrossPet v1.3.8 の原本と一致します。Windows・Linux 版の単独アイコンには生成記録を追加しました。MiMo 残高ウィジェットのスキン3点と、クジラ耳メイドの全43レイヤーを確認しました。正面図の利用範囲は未確認です。今回、代表画像を新たに掲載できたファミリーはありません。 [Claudia アイコン](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#kirito-claudia-desktop-pet) · [macOS 版カード](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#flynn-claudia-desktop-pet-mac) · [MiMo スキン](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#bilisq-mimo-balance-widget) · [クジラ耳メイド](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#hsj-banfan-whale-maid-webgl2) · [43レイヤーの確認記録](../content/research/2026-12-26/hsj-banfan-whale-maid-webgl2-cover-review.json)
+
 Slime-J の待機アニメへのリンクを追加し、一覧の106ファイル名と待機サンプルの120フレームを確認しました。上流の非商用条件とクレジットを追記。三面図の寸法は 1190fasheqi 版と同じで、画素は異なります。Dolphin2026-stl と fvfpq の立ち絵は正面画像と完全に一致し、絵師は確認中です。 [クジラ娘デスクトップペット · Slime-J の Windows 版](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#slime-j-dafeiyu-pet) · [大きな魚デスクトップペット · 元の三面図](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#dafeiyu-pet-upstream-three-views) · [ファイルと利用条件の照合](../content/research/2026-12-26/slime-j-idle-and-three-view-comparison.json)
 
 『シリコンバレー・パーク』のクレジットにある ZipZipPipe の出典・利用条件10件と甶丶の固定版の許諾文を追加。タイトル画像は単体では黒く表示されるため、作者のプレイ先を案内しています。ほかのペット4件とキャラクターカード1件では対象形式の独立画像が見つからず、画像は確認待ちです。 [シリコンバレー・パーク · 小型モデル大乱闘](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#truthenforcer-silicon-valley-park) · [出典と画像の確認記録](../content/research/2026-12-26/interactive-cover-and-design-credits.json)
