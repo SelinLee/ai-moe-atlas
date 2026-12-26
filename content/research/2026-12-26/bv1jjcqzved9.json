@@ -1,0 +1,45 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1jjCQzvED9/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jjCQzvED9",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T10:21:13.644Z",
+  "scope": "Checked the individual public official view response and declared still cover. Names and credits follow the uploader’s description. Access to the artwork, recording or video is separate from permission to reproduce it.",
+  "sourceSha256": "1d4c8bcafe3ed2161e5bb284c6881ca7aa104fa517fb20b767a37e4b7728561a",
+  "descriptionSha256": "cfbce0144893cc19d2190c2a6522a37f81e35f20ab9a286b4c1ba36a66a99178",
+  "metadata": {
+    "bvid": "BV1jjCQzvED9",
+    "title": "家养ai:与鱼龙一日游乐园游记·完（积分见底了，求求大伙投投币吧）【AI整活放映厅】",
+    "owner": {
+      "mid": 3706939525564443,
+      "name": "中分_背带裤"
+    },
+    "pubdate": 1797217367,
+    "duration": 605
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/8900f43e7f8681b4c9913806f02a1a2c6da9e50f.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T10:21:13.816Z",
+    "width": 2560,
+    "height": 1439,
+    "format": "jpeg",
+    "bytes": 369526,
+    "sha256": "53d1adb914448833e779179421a4449a96c730077fb07fbf80dbbc8844fcf0ce"
+  },
+  "credits": [
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    }
+  ],
+  "creatorPlaylist": {
+    "id": 9514388,
+    "mid": 3706939525564443,
+    "title": "家养ai",
+    "position": 32,
+    "listedTitle": "家养ai:与鱼龙一日游乐园游记【AI整活放映厅】"
+  }
+}

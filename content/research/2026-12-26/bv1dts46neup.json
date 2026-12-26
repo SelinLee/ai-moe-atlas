@@ -1,0 +1,45 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1dts46NEUp/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1dts46NEUp",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T10:20:53.040Z",
+  "scope": "Checked the individual public official view response and declared still cover. Names and credits follow the uploader’s description. Access to the artwork, recording or video is separate from permission to reproduce it.",
+  "sourceSha256": "2c0688457adf1cfa8da51f515ae4b33b340e876b401698c2498fe6c2c52afe67",
+  "descriptionSha256": "8d300424336505673a66754883361d28c2e4c0dc678e2eab48e0a4c639176005",
+  "metadata": {
+    "bvid": "BV1dts46NEUp",
+    "title": "家养ai太花token了:你们把小克吓死了！",
+    "owner": {
+      "mid": 3706939525564443,
+      "name": "中分_背带裤"
+    },
+    "pubdate": 1795056997,
+    "duration": 91
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/788ea31ecbeb57d6c269c1f0ae3fedab7f774537.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T10:20:53.115Z",
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "bytes": 427134,
+    "sha256": "385d8bc3f092b79d151958e7e2ce66dd356d038998c87c99426bf88bcafe209b"
+  },
+  "credits": [
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    }
+  ],
+  "creatorPlaylist": {
+    "id": 9514388,
+    "mid": 3706939525564443,
+    "title": "家养ai",
+    "position": 10,
+    "listedTitle": "家养ai太花token了:你们把小克吓死了！"
+  }
+}

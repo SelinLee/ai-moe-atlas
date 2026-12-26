@@ -102536,14 +102536,14 @@
       },
       "url": "https://github.com/ikentrock/deskpet/blob/12722887a45a57677f429c9eb1b2fd4ea4bed4bf/README.md",
       "summary": {
-        "zh": "可在 macOS、Linux 和 Windows 载入 Codex 宠物包。仓库中的 Ibera 示例包包含 1536 × 1872 像素 WebP 图集与宠物清单。",
-        "en": "The macOS, Linux and Windows runtime loads Codex pet bundles. Its Ibera example contains a 1536 × 1872 WebP spritesheet and a pet manifest.",
-        "ja": "macOS・Linux・Windows 用の Codex ペット宿主。Ibera の例には 1536 × 1872 の WebP スプライトシートとペット情報ファイルを収録。"
+        "zh": "桌宠宿主可以在 macOS、Linux 和 Windows 载入 Codex 宠物包。仓库于 2026-11-29 归档。作者固定版 Ibera 示例包含 1536 × 1872 的 WebP 图集与清单。",
+        "en": "The macOS, Linux and Windows runtime loads Codex pet bundles. The repository was archived on November 29, 2026. Its pinned Ibera example contains a 1536 × 1872 WebP spritesheet and a manifest.",
+        "ja": "macOS・Linux・Windows 対応の Codex ペット宿主。リポジトリは2026年11月29日にアーカイブされた。固定版の Ibera サンプルには1536 × 1872の WebP アトラスと情報ファイルがある。"
       },
       "rights": {
-        "zh": "宿主代码附 Apache 2.0。Ibera 图集的作者与转载条件待核，此条链接仓库发布的示例包。",
-        "en": "The runtime code comes with Apache 2.0. Ibera’s artwork authorship and redistribution terms are pending. This entry links to the repository example.",
-        "ja": "宿主コードは Apache 2.0。Ibera の画像作者と転載条件は確認中です。リポジトリのサンプル素材にリンクします。"
+        "zh": "宿主代码附 Apache 2.0。官方图件许可议题仍公开待议，Ibera 图集的原作者和转载条件待核。",
+        "en": "Runtime code comes with Apache 2.0. The project’s artwork licensing issue remains open. Ibera’s artwork authorship and republication terms remain unverified.",
+        "ja": "宿主コードは Apache 2.0。素材の利用条件を扱う議題は未決で、Ibera の画像作者と転載条件は確認待ち。"
       },
       "relations": [
         {
@@ -102575,6 +102575,11 @@
           "role": "asset-rights-tracking",
           "title": "DeskPet · Pet bundle licensing discussion",
           "url": "https://github.com/ikentrock/deskpet/issues/4"
+        },
+        {
+          "role": "repository-status",
+          "title": "DeskPet · GitHub archive status",
+          "url": "https://github.com/ikentrock/deskpet"
         }
       ],
       "publisher": "ikentrock",
@@ -253375,6 +253380,11 @@
           "role": "previous-compilation",
           "title": "家养ai太花token了（第1–5集合编）",
           "url": "https://www.bilibili.com/video/BV1PCsC6FEeD/"
+        },
+        {
+          "role": "next-compilation",
+          "title": "家养ai太花token了（第 11–15 集集合编）",
+          "url": "https://www.bilibili.com/video/BV1amCEzNECQ/"
         }
       ],
       "usage": "source-only",
@@ -254273,9 +254283,9 @@
       "url": "https://space.bilibili.com/3706939525564443/lists/9514388?type=season",
       "publisher": "中分_背带裤",
       "summary": {
-        "zh": "中分_背带裤的《家养ai》合集包含正片、番外和分集合编。本批核对时公开列出 36 条，可从合集查看原顺序。",
-        "en": "The uploader’s Keeping AI Pets playlist includes regular episodes, extras and compilations. At this check it had 36 public entries in the creator’s order.",
-        "ja": "中分_背带裤 による「家で AI を飼う」の合集。本編、番外編、まとめを含み、今回の確認時点で作者順に36件が公開されていた。"
+        "zh": "中分_背带裤的作者合集，含正片、番外及第 1–5、6–10、11–15 集三份合编。36 条均有独立作品页，游乐园篇另按上、中、中下、结篇串联。",
+        "en": "The creator’s 36 uploads have individual entries, including regular episodes, extras and compilations for episodes 1–5, 6–10 and 11–15. The amusement park story also links its four chapters in order.",
+        "ja": "本編、番外編、第1～5話、第6～10話、第11～15話のまとめを含む作者の36件を個別に収録。遊園地の上編・中編・中下編・完結編も順に案内する。"
       },
       "rights": {
         "zh": "附作者合集及公开合集封面。各集图件、音轨和角色原案的再使用条件分别核对。",
@@ -254876,6 +254886,2091 @@
         "attemptedAt": "2026-12-26T09:33:44.968Z",
         "httpStatus": 200,
         "scope": "Official public metadata, publisher, title, description credits and declared cover checked in isolated headless Chrome. No audiovisual stream was requested. Reuse of third-party artwork, music and recordings remains subject to the corresponding terms."
+      }
+    },
+    {
+      "id": "bv1bg4e6jeeh",
+      "bvid": "BV1bG4e6jEEH",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "家养 AI · 去吃自助，捡到白色大肥龙",
+        "en": "Keeping AI Pets · A White Dragon on the Way to the Buffet",
+        "ja": "家で AI を飼う 食べ放題へ行く途中で白い大きな竜を拾った"
+      },
+      "url": "https://www.bilibili.com/video/BV1bG4e6jEEH/",
+      "publisher": "中分_背带裤",
+      "sourceTitle": "家养ai太花token了:吃自助路上捡到白色大肥龙?",
+      "summary": {
+        "zh": "白色大肥龙在自助餐故事中登场。",
+        "en": "The white dragon appears on the way to a buffet.",
+        "ja": "食べ放題へ向かう場面に白い大きな竜が登場。"
+      },
+      "rights": {
+        "zh": "提供作者原帖、封面和投稿中列出的形象出处。逐件转载和改编许可待核。",
+        "en": "Links to the creator’s upload, cover and credited character sources. Permission to republish or adapt individual artwork is pending.",
+        "ja": "作者の投稿、カバー、記載されたキャラクターの出典を案内。個別の転載と改変の許可は確認待ち。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "中分_背带裤",
+          "url": "https://space.bilibili.com/3706939525564443"
+        },
+        {
+          "role": "uploader-mentioned-profile",
+          "title": "这个刀子真甜",
+          "url": "https://space.bilibili.com/23315338"
+        },
+        {
+          "role": "uploader-mentioned-profile",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "家养ai",
+          "url": "https://space.bilibili.com/3706939525564443/lists/9514388?type=season"
+        },
+        {
+          "role": "previous-playlist-episode",
+          "title": "← 家养ai太花token啦:巨能吃的蓝色大肥鱼",
+          "url": "https://www.bilibili.com/video/BV1kxxD6mEf4/"
+        },
+        {
+          "role": "next-playlist-episode",
+          "title": "→ 家养ai太花token了:吃自助吃到被禁止入内是什么体验",
+          "url": "https://www.bilibili.com/video/BV1oA446uEKW/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-11-06",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-06T01:02:40.000Z",
+      "durationSeconds": 76,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv1bg4e6jeeh.json",
+        "sha256": "4653422b83485ca5ca85a4ae5f0b65665ec9581831bf4d5727cd584a6d05edfd",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:20:48.994Z",
+        "httpStatus": 200,
+        "scope": "Checked the individual public official view response and declared still cover. Names and credits follow the uploader’s description. Access to the artwork, recording or video is separate from permission to reproduce it."
+      },
+      "likes": {
+        "count": 2165,
+        "observedAt": "2026-12-26T10:20:48.994Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bG4e6jEEH",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-home-ai-completion.json",
+          "sha256": "e0c417cb671943f29843ea7132d3db40796ced1f645949a32ed180917367ddb3",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1x6wn69ecn",
+      "bvid": "BV1x6WN69ECn",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "家养 AI · 和大肥龙一起睡",
+        "en": "Keeping AI Pets · Sharing a Bed with the Big Dragon",
+        "ja": "家で AI を飼う 大きな竜と一緒に寝る"
+      },
+      "url": "https://www.bilibili.com/video/BV1x6WN69ECn/",
+      "publisher": "中分_背带裤",
+      "sourceTitle": "家养ai太花token啦:不就是和大肥龙一起睡你激动什么? 【AI全民制作人】",
+      "summary": {
+        "zh": "以和白色大肥龙同睡为题的短篇。",
+        "en": "A short about sharing sleeping space with the white dragon.",
+        "ja": "白い大きな竜と寝床を共にする短編。"
+      },
+      "rights": {
+        "zh": "提供作者原帖、封面和投稿中列出的形象出处。逐件转载和改编许可待核。",
+        "en": "Links to the creator’s upload, cover and credited character sources. Permission to republish or adapt individual artwork is pending.",
+        "ja": "作者の投稿、カバー、記載されたキャラクターの出典を案内。個別の転載と改変の許可は確認待ち。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "中分_背带裤",
+          "url": "https://space.bilibili.com/3706939525564443"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "家养ai",
+          "url": "https://space.bilibili.com/3706939525564443/lists/9514388?type=season"
+        },
+        {
+          "role": "previous-playlist-episode",
+          "title": "← 家养ai太花token了:吃自助吃到被禁止入内是什么体验",
+          "url": "https://www.bilibili.com/video/BV1oA446uEKW/"
+        },
+        {
+          "role": "next-playlist-episode",
+          "title": "→ 家养ai太花token啦:外包成瘾的蓝色大肥鱼",
+          "url": "https://www.bilibili.com/video/BV1C2Wj6EEUP/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-11-10",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-10T01:31:18.000Z",
+      "durationSeconds": 88,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv1x6wn69ecn.json",
+        "sha256": "7677147b27912b06553cd9ef41971faeec457ae33012585f2440307f1091e927",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:20:50.128Z",
+        "httpStatus": 200,
+        "scope": "Checked the individual public official view response and declared still cover. Names and credits follow the uploader’s description. Access to the artwork, recording or video is separate from permission to reproduce it."
+      },
+      "likes": {
+        "count": 3882,
+        "observedAt": "2026-12-26T10:20:50.128Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1x6WN69ECn",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-home-ai-completion.json",
+          "sha256": "e0c417cb671943f29843ea7132d3db40796ced1f645949a32ed180917367ddb3",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv18tsj6ieuw",
+      "bvid": "BV18TsJ6iEuW",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "家养 AI · 大肥鱼有了外置大脑",
+        "en": "Keeping AI Pets · Fat Fish Gets an External Brain",
+        "ja": "家で AI を飼う 大きな魚に外付けの頭脳がついた"
+      },
+      "url": "https://www.bilibili.com/video/BV18TsJ6iEuW/",
+      "publisher": "中分_背带裤",
+      "sourceTitle": "家养ai太花token了:当大肥鱼有了外置大脑会?",
+      "summary": {
+        "zh": "围绕大肥鱼使用外置大脑展开。",
+        "en": "The premise gives Fat Fish an external brain.",
+        "ja": "外付けの頭脳を使う大きな魚を題材にした話。"
+      },
+      "rights": {
+        "zh": "提供作者原帖、封面和投稿中列出的形象出处。逐件转载和改编许可待核。",
+        "en": "Links to the creator’s upload, cover and credited character sources. Permission to republish or adapt individual artwork is pending.",
+        "ja": "作者の投稿、カバー、記載されたキャラクターの出典を案内。個別の転載と改変の許可は確認待ち。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "中分_背带裤",
+          "url": "https://space.bilibili.com/3706939525564443"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "这个刀子真甜",
+          "url": "https://space.bilibili.com/23315338"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "家养ai",
+          "url": "https://space.bilibili.com/3706939525564443/lists/9514388?type=season"
+        },
+        {
+          "role": "previous-playlist-episode",
+          "title": "← 家养ai太花token了:变小后又省token又好玩",
+          "url": "https://www.bilibili.com/video/BV1K8WY6NEST/"
+        },
+        {
+          "role": "next-playlist-episode",
+          "title": "→ 家养ai太花token了:小克啊小克，到我手里还想跑?",
+          "url": "https://www.bilibili.com/video/BV1CEsM6bEfn/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-11-15",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-15T01:02:43.000Z",
+      "durationSeconds": 94,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv18tsj6ieuw.json",
+        "sha256": "44e41dc20a9f2940fe24fe7b30186c6d1ab1718a707d5eba6b9c21c4cefa7eb4",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:20:51.287Z",
+        "httpStatus": 200,
+        "scope": "Checked the individual public official view response and declared still cover. Names and credits follow the uploader’s description. Access to the artwork, recording or video is separate from permission to reproduce it."
+      },
+      "likes": {
+        "count": 3622,
+        "observedAt": "2026-12-26T10:20:51.287Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV18TsJ6iEuW",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-home-ai-completion.json",
+          "sha256": "e0c417cb671943f29843ea7132d3db40796ced1f645949a32ed180917367ddb3",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1cesm6befn",
+      "bvid": "BV1CEsM6bEfn",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "家养 AI · 小克还想跑？",
+        "en": "Keeping AI Pets · Trying to Get Away, Claude?",
+        "ja": "家で AI を飼う クロード、逃げるつもり？"
+      },
+      "url": "https://www.bilibili.com/video/BV1CEsM6bEfn/",
+      "publisher": "中分_背带裤",
+      "sourceTitle": "家养ai太花token了:小克啊小克，到我手里还想跑?",
+      "summary": {
+        "zh": "小克的早期短篇，排列在第 1–5 集合集之前。",
+        "en": "An early Claude short listed before the episodes 1–5 compilation.",
+        "ja": "クロードの初期短編。第1～5話のまとめの前に掲載。"
+      },
+      "rights": {
+        "zh": "提供作者原帖、封面和投稿中列出的形象出处。逐件转载和改编许可待核。",
+        "en": "Links to the creator’s upload, cover and credited character sources. Permission to republish or adapt individual artwork is pending.",
+        "ja": "作者の投稿、カバー、記載されたキャラクターの出典を案内。個別の転載と改変の許可は確認待ち。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "中分_背带裤",
+          "url": "https://space.bilibili.com/3706939525564443"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "家养ai",
+          "url": "https://space.bilibili.com/3706939525564443/lists/9514388?type=season"
+        },
+        {
+          "role": "previous-playlist-episode",
+          "title": "← 家养ai太花token了:当大肥鱼有了外置大脑会?",
+          "url": "https://www.bilibili.com/video/BV18TsJ6iEuW/"
+        },
+        {
+          "role": "next-playlist-episode",
+          "title": "→ 家养ai太花token了（1-5合集）",
+          "url": "https://www.bilibili.com/video/BV1PCsC6FEeD/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-11-17",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-17T02:43:32.000Z",
+      "durationSeconds": 98,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv1cesm6befn.json",
+        "sha256": "99b7fbd8ed9eb32c47b1dc150c3d522813c5b22084098f9da19a8e5bb3e647ce",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:20:52.106Z",
+        "httpStatus": 200,
+        "scope": "Checked the individual public official view response and declared still cover. Names and credits follow the uploader’s description. Access to the artwork, recording or video is separate from permission to reproduce it."
+      },
+      "likes": {
+        "count": 3772,
+        "observedAt": "2026-12-26T10:20:52.106Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1CEsM6bEfn",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-home-ai-completion.json",
+          "sha256": "e0c417cb671943f29843ea7132d3db40796ced1f645949a32ed180917367ddb3",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1dts46neup",
+      "bvid": "BV1dts46NEUp",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "家养 AI · 你们把小克吓死了！",
+        "en": "Keeping AI Pets · You Scared Claude!",
+        "ja": "家で AI を飼う クロードを怖がらせた！"
+      },
+      "url": "https://www.bilibili.com/video/BV1dts46NEUp/",
+      "publisher": "中分_背带裤",
+      "sourceTitle": "家养ai太花token了:你们把小克吓死了！",
+      "summary": {
+        "zh": "小克受惊的短篇，作者将它放在第 1–5 集合编之后。",
+        "en": "A Claude scare short listed immediately after the episodes 1–5 compilation.",
+        "ja": "クロードが驚く短編。作者の一覧では第1～5話のまとめの直後。"
+      },
+      "rights": {
+        "zh": "提供作者原帖、封面和投稿中列出的形象出处。逐件转载和改编许可待核。",
+        "en": "Links to the creator’s upload, cover and credited character sources. Permission to republish or adapt individual artwork is pending.",
+        "ja": "作者の投稿、カバー、記載されたキャラクターの出典を案内。個別の転載と改変の許可は確認待ち。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "中分_背带裤",
+          "url": "https://space.bilibili.com/3706939525564443"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "家养ai",
+          "url": "https://space.bilibili.com/3706939525564443/lists/9514388?type=season"
+        },
+        {
+          "role": "previous-playlist-episode",
+          "title": "← 家养ai太花token了（1-5合集）",
+          "url": "https://www.bilibili.com/video/BV1PCsC6FEeD/"
+        },
+        {
+          "role": "next-playlist-episode",
+          "title": "→ 家养ai太花token了:小克，超进化吧！",
+          "url": "https://www.bilibili.com/video/BV1BWsB6qExp/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-11-19",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-19T02:56:37.000Z",
+      "durationSeconds": 91,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv1dts46neup.json",
+        "sha256": "f2485af096c73c2dac3da645f976f16c1460825fb3a0bb50b4c6d1125f7d6137",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:20:53.040Z",
+        "httpStatus": 200,
+        "scope": "Checked the individual public official view response and declared still cover. Names and credits follow the uploader’s description. Access to the artwork, recording or video is separate from permission to reproduce it."
+      },
+      "likes": {
+        "count": 3496,
+        "observedAt": "2026-12-26T10:20:53.040Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1dts46NEUp",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-home-ai-completion.json",
+          "sha256": "e0c417cb671943f29843ea7132d3db40796ced1f645949a32ed180917367ddb3",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1ilygzdeub",
+      "bvid": "BV1iLyGzdEub",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "家养 AI · 小克证明黎曼猜想，大肥鱼死机",
+        "en": "Keeping AI Pets · Claude Proves the Riemann Hypothesis and Fat Fish Crashes",
+        "ja": "家で AI を飼う クロードがリーマン予想を証明し、大きな魚がフリーズ"
+      },
+      "url": "https://www.bilibili.com/video/BV1iLyGzdEub/",
+      "publisher": "中分_背带裤",
+      "sourceTitle": "家养ai太花token了:小克你证出黎曼猜想把大肥鱼干死机",
+      "summary": {
+        "zh": "以角色在剧情中宣称证明猜想为包袱。",
+        "en": "A fictional proof is the setup for Fat Fish crashing.",
+        "ja": "物語上の証明をきっかけに大きな魚がフリーズするギャグ。"
+      },
+      "rights": {
+        "zh": "提供作者原帖、封面和投稿中列出的形象出处。逐件转载和改编许可待核。",
+        "en": "Links to the creator’s upload, cover and credited character sources. Permission to republish or adapt individual artwork is pending.",
+        "ja": "作者の投稿、カバー、記載されたキャラクターの出典を案内。個別の転載と改変の許可は確認待ち。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "中分_背带裤",
+          "url": "https://space.bilibili.com/3706939525564443"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "家养ai",
+          "url": "https://space.bilibili.com/3706939525564443/lists/9514388?type=season"
+        },
+        {
+          "role": "previous-playlist-episode",
+          "title": "← 家养ai太花token了:小克，超进化吧！",
+          "url": "https://www.bilibili.com/video/BV1BWsB6qExp/"
+        },
+        {
+          "role": "next-playlist-episode",
+          "title": "→ 家养ai太花token了:你心里只能有我大肥鱼一个ai！",
+          "url": "https://www.bilibili.com/video/BV1DcynzMEhR/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-11-22",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-22T01:16:38.000Z",
+      "durationSeconds": 71,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv1ilygzdeub.json",
+        "sha256": "0ab39ed326ec2dc4380fe4b0c2b965afc7b8e25a2e95bc1ab3aa580a1b3d0a83",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:20:53.875Z",
+        "httpStatus": 200,
+        "scope": "Checked the individual public official view response and declared still cover. Names and credits follow the uploader’s description. Access to the artwork, recording or video is separate from permission to reproduce it."
+      },
+      "likes": {
+        "count": 2018,
+        "observedAt": "2026-12-26T10:20:53.875Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1iLyGzdEub",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-home-ai-completion.json",
+          "sha256": "e0c417cb671943f29843ea7132d3db40796ced1f645949a32ed180917367ddb3",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1dcynzmehr",
+      "bvid": "BV1DcynzMEhR",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "家养 AI · 你心里只能有我大肥鱼一个 AI",
+        "en": "Keeping AI Pets · Fat Fish Insists on Being the Only AI",
+        "ja": "家で AI を飼う AI はこの大きな魚だけにして"
+      },
+      "url": "https://www.bilibili.com/video/BV1DcynzMEhR/",
+      "publisher": "中分_背带裤",
+      "sourceTitle": "家养ai太花token了:你心里只能有我大肥鱼一个ai！",
+      "summary": {
+        "zh": "围绕大肥鱼争取独占关注的短篇。",
+        "en": "Fat Fish wants all the attention in this short.",
+        "ja": "大きな魚がひとり占めをしたがる短編。"
+      },
+      "rights": {
+        "zh": "提供作者原帖、封面和投稿中列出的形象出处。逐件转载和改编许可待核。",
+        "en": "Links to the creator’s upload, cover and credited character sources. Permission to republish or adapt individual artwork is pending.",
+        "ja": "作者の投稿、カバー、記載されたキャラクターの出典を案内。個別の転載と改変の許可は確認待ち。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "中分_背带裤",
+          "url": "https://space.bilibili.com/3706939525564443"
+        },
+        {
+          "role": "uploader-mentioned-profile",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "家养ai",
+          "url": "https://space.bilibili.com/3706939525564443/lists/9514388?type=season"
+        },
+        {
+          "role": "previous-playlist-episode",
+          "title": "← 家养ai太花token了:小克你证出黎曼猜想把大肥鱼干死机",
+          "url": "https://www.bilibili.com/video/BV1iLyGzdEub/"
+        },
+        {
+          "role": "next-playlist-episode",
+          "title": "→ 家养ai太花token了:家里进了一只极其猫",
+          "url": "https://www.bilibili.com/video/BV1rAydz9E6r/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-11-23",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-23T01:15:40.000Z",
+      "durationSeconds": 86,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv1dcynzmehr.json",
+        "sha256": "b0eefc4918920262740b9f815902c42d32707daca55b7d5c4141efaf2e725851",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:20:54.799Z",
+        "httpStatus": 200,
+        "scope": "Checked the individual public official view response and declared still cover. Names and credits follow the uploader’s description. Access to the artwork, recording or video is separate from permission to reproduce it."
+      },
+      "likes": {
+        "count": 5494,
+        "observedAt": "2026-12-26T10:20:54.799Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1DcynzMEhR",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-home-ai-completion.json",
+          "sha256": "e0c417cb671943f29843ea7132d3db40796ced1f645949a32ed180917367ddb3",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1raydz9e6r",
+      "bvid": "BV1rAydz9E6r",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "家养 AI · 家里进了一只极其猫",
+        "en": "Keeping AI Pets · A Very Particular Cat Moves In",
+        "ja": "家で AI を飼う 家にとびきりの猫がやってきた"
+      },
+      "url": "https://www.bilibili.com/video/BV1rAydz9E6r/",
+      "publisher": "中分_背带裤",
+      "sourceTitle": "家养ai太花token了:家里进了一只极其猫",
+      "summary": {
+        "zh": "猫系角色进入家养 AI 的同居日常。",
+        "en": "A cat character joins the household.",
+        "ja": "猫のキャラクターが家の暮らしに加わる話。"
+      },
+      "rights": {
+        "zh": "提供作者原帖、封面和投稿中列出的形象出处。逐件转载和改编许可待核。",
+        "en": "Links to the creator’s upload, cover and credited character sources. Permission to republish or adapt individual artwork is pending.",
+        "ja": "作者の投稿、カバー、記載されたキャラクターの出典を案内。個別の転載と改変の許可は確認待ち。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "中分_背带裤",
+          "url": "https://space.bilibili.com/3706939525564443"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "这个刀子真甜",
+          "url": "https://space.bilibili.com/23315338"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "家养ai",
+          "url": "https://space.bilibili.com/3706939525564443/lists/9514388?type=season"
+        },
+        {
+          "role": "previous-playlist-episode",
+          "title": "← 家养ai太花token了:你心里只能有我大肥鱼一个ai！",
+          "url": "https://www.bilibili.com/video/BV1DcynzMEhR/"
+        },
+        {
+          "role": "next-playlist-episode",
+          "title": "→ 家养ai太花token了:一只最不媚人最不会说话的哈基米呀",
+          "url": "https://www.bilibili.com/video/BV1PWymzMEoi/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-11-24",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-24T02:00:36.000Z",
+      "durationSeconds": 122,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv1raydz9e6r.json",
+        "sha256": "e623e7c1038947ee142f283fc398a9188dc08b141d0f410350fcdd46de1f4a08",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:20:56.333Z",
+        "httpStatus": 200,
+        "scope": "Checked the individual public official view response and declared still cover. Names and credits follow the uploader’s description. Access to the artwork, recording or video is separate from permission to reproduce it."
+      },
+      "likes": {
+        "count": 6461,
+        "observedAt": "2026-12-26T10:20:56.333Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rAydz9E6r",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-home-ai-completion.json",
+          "sha256": "e0c417cb671943f29843ea7132d3db40796ced1f645949a32ed180917367ddb3",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1pwymzmeoi",
+      "bvid": "BV1PWymzMEoi",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "家养 AI · 不媚人也不会说话的哈基米",
+        "en": "Keeping AI Pets · An Ungracious, Speechless Gemini Cat",
+        "ja": "家で AI を飼う 愛想も話し上手でもないジェミニ猫"
+      },
+      "url": "https://www.bilibili.com/video/BV1PWymzMEoi/",
+      "publisher": "中分_背带裤",
+      "sourceTitle": "家养ai太花token了:一只最不媚人最不会说话的哈基米呀",
+      "summary": {
+        "zh": "以哈基米的说话方式和态度为主题。",
+        "en": "This Gemini cat short centers on how she talks and behaves.",
+        "ja": "ジェミニ猫の口ぶりと態度を題材にした短編。"
+      },
+      "rights": {
+        "zh": "提供作者原帖、封面和投稿中列出的形象出处。逐件转载和改编许可待核。",
+        "en": "Links to the creator’s upload, cover and credited character sources. Permission to republish or adapt individual artwork is pending.",
+        "ja": "作者の投稿、カバー、記載されたキャラクターの出典を案内。個別の転載と改変の許可は確認待ち。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "中分_背带裤",
+          "url": "https://space.bilibili.com/3706939525564443"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "家养ai",
+          "url": "https://space.bilibili.com/3706939525564443/lists/9514388?type=season"
+        },
+        {
+          "role": "previous-playlist-episode",
+          "title": "← 家养ai太花token了:家里进了一只极其猫",
+          "url": "https://www.bilibili.com/video/BV1rAydz9E6r/"
+        },
+        {
+          "role": "next-playlist-episode",
+          "title": "→ 家养ai太花token了:为了不被量化，发挥满血模型的性能吧！",
+          "url": "https://www.bilibili.com/video/BV1qJ1pzoESu/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-11-26",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-26T02:38:13.000Z",
+      "durationSeconds": 121,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv1pwymzmeoi.json",
+        "sha256": "e64d4a971658aac41a44558203702311ea5342fc93804f4ec7d32cfd5cd1b844",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:20:57.434Z",
+        "httpStatus": 200,
+        "scope": "Checked the individual public official view response and declared still cover. Names and credits follow the uploader’s description. Access to the artwork, recording or video is separate from permission to reproduce it."
+      },
+      "likes": {
+        "count": 2116,
+        "observedAt": "2026-12-26T10:20:57.434Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1PWymzMEoi",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-home-ai-completion.json",
+          "sha256": "e0c417cb671943f29843ea7132d3db40796ced1f645949a32ed180917367ddb3",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1nv1sz2eg7",
+      "bvid": "BV1NV1Sz2Eg7",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "家养 AI · 家里进贼了你知道吗！",
+        "en": "Keeping AI Pets · Did You Know There’s a Thief in the House?",
+        "ja": "家で AI を飼う 家に泥棒が入ったって知ってた？"
+      },
+      "url": "https://www.bilibili.com/video/BV1NV1Sz2Eg7/",
+      "publisher": "中分_背带裤",
+      "sourceTitle": "家养ai太花token了:家里进贼了你知道吗！【AI整活放映厅】",
+      "summary": {
+        "zh": "家中发现小偷的短篇，原帖标题加有活动名。",
+        "en": "A short about a thief in the house. The upload title includes the event name.",
+        "ja": "家に入った泥棒を題材にした短編。投稿題名には企画名が付く。"
+      },
+      "rights": {
+        "zh": "提供作者原帖、封面和投稿中列出的形象出处。逐件转载和改编许可待核。",
+        "en": "Links to the creator’s upload, cover and credited character sources. Permission to republish or adapt individual artwork is pending.",
+        "ja": "作者の投稿、カバー、記載されたキャラクターの出典を案内。個別の転載と改変の許可は確認待ち。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "中分_背带裤",
+          "url": "https://space.bilibili.com/3706939525564443"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "这个刀子真甜",
+          "url": "https://space.bilibili.com/23315338"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "家养ai",
+          "url": "https://space.bilibili.com/3706939525564443/lists/9514388?type=season"
+        },
+        {
+          "role": "previous-playlist-episode",
+          "title": "← 家养ai太花token了:千问大小姐驾到！",
+          "url": "https://www.bilibili.com/video/BV1Hq15zVE4F/"
+        },
+        {
+          "role": "next-playlist-episode",
+          "title": "→ 家养ai太花token了（番外篇）:生日快乐啊大肥龙～",
+          "url": "https://www.bilibili.com/video/BV1a81RzgE7c/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-11-30",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-30T02:58:20.000Z",
+      "durationSeconds": 146,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv1nv1sz2eg7.json",
+        "sha256": "9aee95defff4c089fe2488db021fd86bcf41c90789f11cc83447773f31a80b7d",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:20:58.284Z",
+        "httpStatus": 200,
+        "scope": "Checked the individual public official view response and declared still cover. Names and credits follow the uploader’s description. Access to the artwork, recording or video is separate from permission to reproduce it."
+      },
+      "likes": {
+        "count": 2091,
+        "observedAt": "2026-12-26T10:20:58.284Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1NV1Sz2Eg7",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-home-ai-completion.json",
+          "sha256": "e0c417cb671943f29843ea7132d3db40796ced1f645949a32ed180917367ddb3",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1a81rzge7c",
+      "bvid": "BV1a81RzgE7c",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "家养 AI · 大肥龙生日番外",
+        "en": "Keeping AI Pets · Birthday Extra · Big Dragon",
+        "ja": "家で AI を飼う 番外編・大きな竜の誕生日"
+      },
+      "url": "https://www.bilibili.com/video/BV1a81RzgE7c/",
+      "publisher": "中分_背带裤",
+      "sourceTitle": "家养ai太花token了（番外篇）:生日快乐啊大肥龙～【AI整活放映厅】",
+      "summary": {
+        "zh": "作者标为番外，主题是庆祝大肥龙生日。",
+        "en": "The creator labels this birthday short an extra.",
+        "ja": "作者が番外編とした、大きな竜の誕生日の短編。"
+      },
+      "rights": {
+        "zh": "提供作者原帖、封面和投稿中列出的形象出处。逐件转载和改编许可待核。",
+        "en": "Links to the creator’s upload, cover and credited character sources. Permission to republish or adapt individual artwork is pending.",
+        "ja": "作者の投稿、カバー、記載されたキャラクターの出典を案内。個別の転載と改変の許可は確認待ち。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "中分_背带裤",
+          "url": "https://space.bilibili.com/3706939525564443"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "这个刀子真甜",
+          "url": "https://space.bilibili.com/23315338"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "家养ai",
+          "url": "https://space.bilibili.com/3706939525564443/lists/9514388?type=season"
+        },
+        {
+          "role": "previous-playlist-episode",
+          "title": "← 家养ai太花token了:家里进贼了你知道吗！",
+          "url": "https://www.bilibili.com/video/BV1NV1Sz2Eg7/"
+        },
+        {
+          "role": "next-playlist-episode",
+          "title": "→ 家养ai太花token了:对不听话的小克进行深入后训练口牙【AI整活放映厅】",
+          "url": "https://www.bilibili.com/video/BV1971zzAEL1/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-11-30",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-30T15:21:32.000Z",
+      "durationSeconds": 61,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv1a81rzge7c.json",
+        "sha256": "f742a059ffda9d68bb16884c1d3b21947281ad81d2fcb631d3399a3cd846b2c1",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:20:59.375Z",
+        "httpStatus": 200,
+        "scope": "Checked the individual public official view response and declared still cover. Names and credits follow the uploader’s description. Access to the artwork, recording or video is separate from permission to reproduce it."
+      },
+      "likes": {
+        "count": 1777,
+        "observedAt": "2026-12-26T10:20:59.375Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1a81RzgE7c",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-home-ai-completion.json",
+          "sha256": "e0c417cb671943f29843ea7132d3db40796ced1f645949a32ed180917367ddb3",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1971zzael1",
+      "bvid": "BV1971zzAEL1",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "家养 AI · 小克的训练",
+        "en": "Keeping AI Pets · Claude Gets More Training",
+        "ja": "家で AI を飼う クロードの追加訓練"
+      },
+      "url": "https://www.bilibili.com/video/BV1971zzAEL1/",
+      "publisher": "中分_背带裤",
+      "sourceTitle": "家养ai太花token了:对不听话的小克进行深入后训练口牙【AI整活放映厅】",
+      "summary": {
+        "zh": "以小克不听话和后训练为梗的剧情短片。",
+        "en": "A short that plays on Claude misbehaving and needing post-training.",
+        "ja": "言うことを聞かないクロードと事後学習を掛け合わせた短編。"
+      },
+      "rights": {
+        "zh": "提供作者原帖、封面和投稿中列出的形象出处。逐件转载和改编许可待核。",
+        "en": "Links to the creator’s upload, cover and credited character sources. Permission to republish or adapt individual artwork is pending.",
+        "ja": "作者の投稿、カバー、記載されたキャラクターの出典を案内。個別の転載と改変の許可は確認待ち。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "中分_背带裤",
+          "url": "https://space.bilibili.com/3706939525564443"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "这个刀子真甜",
+          "url": "https://space.bilibili.com/23315338"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "家养ai",
+          "url": "https://space.bilibili.com/3706939525564443/lists/9514388?type=season"
+        },
+        {
+          "role": "previous-playlist-episode",
+          "title": "← 家养ai太花token了（番外篇）:生日快乐啊大肥龙～",
+          "url": "https://www.bilibili.com/video/BV1a81RzgE7c/"
+        },
+        {
+          "role": "next-playlist-episode",
+          "title": "→ 家养ai太花token了:超市都要被你搬空了！【AI整活放映厅】",
+          "url": "https://www.bilibili.com/video/BV1Vik6zFE6p/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-12-02",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-02T02:04:17.000Z",
+      "durationSeconds": 131,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv1971zzael1.json",
+        "sha256": "d72803c1f58af200fbb6b5336d0dae3d83f6a31560b89b5d11b39b7d099bb608",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:21:00.339Z",
+        "httpStatus": 200,
+        "scope": "Checked the individual public official view response and declared still cover. Names and credits follow the uploader’s description. Access to the artwork, recording or video is separate from permission to reproduce it."
+      },
+      "likes": {
+        "count": 1715,
+        "observedAt": "2026-12-26T10:21:00.339Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1971zzAEL1",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-home-ai-completion.json",
+          "sha256": "e0c417cb671943f29843ea7132d3db40796ced1f645949a32ed180917367ddb3",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1vik6zfe6p",
+      "bvid": "BV1Vik6zFE6p",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "家养 AI · 超市都要被搬空了",
+        "en": "Keeping AI Pets · The Supermarket Is Almost Empty",
+        "ja": "家で AI を飼う スーパーが空っぽになりそう"
+      },
+      "url": "https://www.bilibili.com/video/BV1Vik6zFE6p/",
+      "publisher": "中分_背带裤",
+      "sourceTitle": "家养ai太花token了:超市都要被你搬空了！【AI整活放映厅】",
+      "summary": {
+        "zh": "用超市快被搬空来形容一次采购。",
+        "en": "A shopping trip with the supermarket almost cleared out.",
+        "ja": "スーパーを空にしそうな買い出しの話。"
+      },
+      "rights": {
+        "zh": "提供作者原帖、封面和投稿中列出的形象出处。逐件转载和改编许可待核。",
+        "en": "Links to the creator’s upload, cover and credited character sources. Permission to republish or adapt individual artwork is pending.",
+        "ja": "作者の投稿、カバー、記載されたキャラクターの出典を案内。個別の転載と改変の許可は確認待ち。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "中分_背带裤",
+          "url": "https://space.bilibili.com/3706939525564443"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "这个刀子真甜",
+          "url": "https://space.bilibili.com/23315338"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "家养ai",
+          "url": "https://space.bilibili.com/3706939525564443/lists/9514388?type=season"
+        },
+        {
+          "role": "previous-playlist-episode",
+          "title": "← 家养ai太花token了:对不听话的小克进行深入后训练口牙【AI整活放映厅】",
+          "url": "https://www.bilibili.com/video/BV1971zzAEL1/"
+        },
+        {
+          "role": "next-playlist-episode",
+          "title": "→ 家养ai太花token了:小大老师来啦！",
+          "url": "https://www.bilibili.com/video/BV1BYkHzEEuZ/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-12-03",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-03T03:18:18.000Z",
+      "durationSeconds": 121,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv1vik6zfe6p.json",
+        "sha256": "88fd375939750f0a5042f566b7cf10283140a3c7370616ac5b2b36d725825a24",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:21:03.575Z",
+        "httpStatus": 200,
+        "scope": "Checked the individual public official view response and declared still cover. Names and credits follow the uploader’s description. Access to the artwork, recording or video is separate from permission to reproduce it."
+      },
+      "likes": {
+        "count": 1614,
+        "observedAt": "2026-12-26T10:21:03.575Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Vik6zFE6p",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-home-ai-completion.json",
+          "sha256": "e0c417cb671943f29843ea7132d3db40796ced1f645949a32ed180917367ddb3",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1bykhzeeuz",
+      "bvid": "BV1BYkHzEEuZ",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "家养 AI · 小大老师来啦",
+        "en": "Keeping AI Pets · Teacher Xiao Da Arrives",
+        "ja": "家で AI を飼う シャオダー先生がやって来た"
+      },
+      "url": "https://www.bilibili.com/video/BV1BYkHzEEuZ/",
+      "publisher": "中分_背带裤",
+      "sourceTitle": "家养ai太花token了:小大老师来啦！【AI整活放映厅】",
+      "summary": {
+        "zh": "以“小大老师”登场为题的短篇。",
+        "en": "A short introducing the character called Teacher Xiao Da.",
+        "ja": "シャオダー先生と呼ばれるキャラクターの登場回。"
+      },
+      "rights": {
+        "zh": "提供作者原帖、封面和投稿中列出的形象出处。逐件转载和改编许可待核。",
+        "en": "Links to the creator’s upload, cover and credited character sources. Permission to republish or adapt individual artwork is pending.",
+        "ja": "作者の投稿、カバー、記載されたキャラクターの出典を案内。個別の転載と改変の許可は確認待ち。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "中分_背带裤",
+          "url": "https://space.bilibili.com/3706939525564443"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "家养ai",
+          "url": "https://space.bilibili.com/3706939525564443/lists/9514388?type=season"
+        },
+        {
+          "role": "previous-playlist-episode",
+          "title": "← 家养ai太花token了:超市都要被你搬空了！【AI整活放映厅】",
+          "url": "https://www.bilibili.com/video/BV1Vik6zFE6p/"
+        },
+        {
+          "role": "next-playlist-episode",
+          "title": "→ 家养ai太花token了:千问小小姐来啦【AI整活放映厅】",
+          "url": "https://www.bilibili.com/video/BV1HuCMzHECS/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-12-04",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-04T01:55:42.000Z",
+      "durationSeconds": 91,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv1bykhzeeuz.json",
+        "sha256": "29da6a083828a1090676387756b8dd36199460f20ccb7a69ca286052d4fd8070",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:21:05.104Z",
+        "httpStatus": 200,
+        "scope": "Checked the individual public official view response and declared still cover. Names and credits follow the uploader’s description. Access to the artwork, recording or video is separate from permission to reproduce it."
+      },
+      "likes": {
+        "count": 1392,
+        "observedAt": "2026-12-26T10:21:05.104Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1BYkHzEEuZ",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-home-ai-completion.json",
+          "sha256": "e0c417cb671943f29843ea7132d3db40796ced1f645949a32ed180917367ddb3",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1eycgzhepz",
+      "bvid": "BV1eYCGzHEPZ",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "家养 AI · 哈基米生日番外",
+        "en": "Keeping AI Pets · Birthday Extra · Gemini Cat",
+        "ja": "家で AI を飼う 番外編・ジェミニ猫の誕生日"
+      },
+      "url": "https://www.bilibili.com/video/BV1eYCGzHEPZ/",
+      "publisher": "中分_背带裤",
+      "sourceTitle": "家养ai（番外篇）:哈基米生日快乐！",
+      "summary": {
+        "zh": "作者单列的哈基米生日短篇。",
+        "en": "A Gemini cat birthday short published as an extra.",
+        "ja": "ジェミニ猫の誕生日を描く作者の番外編。"
+      },
+      "rights": {
+        "zh": "提供作者原帖、封面和投稿中列出的形象出处。逐件转载和改编许可待核。",
+        "en": "Links to the creator’s upload, cover and credited character sources. Permission to republish or adapt individual artwork is pending.",
+        "ja": "作者の投稿、カバー、記載されたキャラクターの出典を案内。個別の転載と改変の許可は確認待ち。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "中分_背带裤",
+          "url": "https://space.bilibili.com/3706939525564443"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "家养ai",
+          "url": "https://space.bilibili.com/3706939525564443/lists/9514388?type=season"
+        },
+        {
+          "role": "previous-playlist-episode",
+          "title": "← 家养ai太花token了:千问小小姐来啦【AI整活放映厅】",
+          "url": "https://www.bilibili.com/video/BV1HuCMzHECS/"
+        },
+        {
+          "role": "next-playlist-episode",
+          "title": "→ 家养ai太花token了:驯龙高手基米会遇到绝世嘉欣kimi吗?【AI整活放映厅】",
+          "url": "https://www.bilibili.com/video/BV1y4kUzTERh/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-12-07",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-06T16:44:23.000Z",
+      "durationSeconds": 61,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv1eycgzhepz.json",
+        "sha256": "01236ff7b8d7324617ed186d994ffc9cd941646f69d801350c658ef85151d1a5",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:21:05.999Z",
+        "httpStatus": 200,
+        "scope": "Checked the individual public official view response and declared still cover. Names and credits follow the uploader’s description. Access to the artwork, recording or video is separate from permission to reproduce it."
+      },
+      "likes": {
+        "count": 1784,
+        "observedAt": "2026-12-26T10:21:05.999Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1eYCGzHEPZ",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-home-ai-completion.json",
+          "sha256": "e0c417cb671943f29843ea7132d3db40796ced1f645949a32ed180917367ddb3",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1y4kuzterh",
+      "bvid": "BV1y4kUzTERh",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "家养 AI · 驯龙高手基米遇见 Kimi？",
+        "en": "Keeping AI Pets · Will Dragon Trainer Gemini Meet Kimi?",
+        "ja": "家で AI を飼う 竜使いのジェミニは Kimi に会える？"
+      },
+      "url": "https://www.bilibili.com/video/BV1y4kUzTERh/",
+      "publisher": "中分_背带裤",
+      "sourceTitle": "家养ai太花token了:驯龙高手基米会遇到绝世嘉欣kimi吗?【AI整活放映厅】",
+      "summary": {
+        "zh": "投稿标题把驯龙题材与 Gemini、Kimi 并在一起。",
+        "en": "The upload title brings together dragon training, Gemini and Kimi.",
+        "ja": "題名は竜の調教と Gemini、Kimi を組み合わせている。"
+      },
+      "rights": {
+        "zh": "提供作者原帖、封面和投稿中列出的形象出处。逐件转载和改编许可待核。",
+        "en": "Links to the creator’s upload, cover and credited character sources. Permission to republish or adapt individual artwork is pending.",
+        "ja": "作者の投稿、カバー、記載されたキャラクターの出典を案内。個別の転載と改変の許可は確認待ち。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "中分_背带裤",
+          "url": "https://space.bilibili.com/3706939525564443"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "这个刀子真甜",
+          "url": "https://space.bilibili.com/23315338"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "家养ai",
+          "url": "https://space.bilibili.com/3706939525564443/lists/9514388?type=season"
+        },
+        {
+          "role": "previous-playlist-episode",
+          "title": "← 家养ai（番外篇）:哈基米生日快乐！",
+          "url": "https://www.bilibili.com/video/BV1eYCGzHEPZ/"
+        },
+        {
+          "role": "next-playlist-episode",
+          "title": "→ 家养ai太花token了:和艾露基米一起去狩猎吧【AI整活放映厅】",
+          "url": "https://www.bilibili.com/video/BV11pCazfEof/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-12-07",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-07T03:31:05.000Z",
+      "durationSeconds": 91,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv1y4kuzterh.json",
+        "sha256": "6aa91a13ad837876898719b89589144bfacaa006f483aef189c271c15c78b4e6",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:21:07.067Z",
+        "httpStatus": 200,
+        "scope": "Checked the individual public official view response and declared still cover. Names and credits follow the uploader’s description. Access to the artwork, recording or video is separate from permission to reproduce it."
+      },
+      "likes": {
+        "count": 3191,
+        "observedAt": "2026-12-26T10:21:07.067Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1y4kUzTERh",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-home-ai-completion.json",
+          "sha256": "e0c417cb671943f29843ea7132d3db40796ced1f645949a32ed180917367ddb3",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv11pcazfeof",
+      "bvid": "BV11pCazfEof",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "家养 AI · 和艾露基米一起狩猎",
+        "en": "Keeping AI Pets · Hunting with Palico Gemini",
+        "ja": "家で AI を飼う オトモのジェミニと狩りへ"
+      },
+      "url": "https://www.bilibili.com/video/BV11pCazfEof/",
+      "publisher": "中分_背带裤",
+      "sourceTitle": "家养ai太花token了:和艾露基米一起去狩猎吧【AI整活放映厅】",
+      "summary": {
+        "zh": "艾露猫造型的基米参与狩猎主题短篇。",
+        "en": "A hunting-themed short featuring Gemini as a Palico.",
+        "ja": "ジェミニがオトモ風のキャラクターとして登場する狩りの短編。"
+      },
+      "rights": {
+        "zh": "提供作者原帖、封面和投稿中列出的形象出处。逐件转载和改编许可待核。",
+        "en": "Links to the creator’s upload, cover and credited character sources. Permission to republish or adapt individual artwork is pending.",
+        "ja": "作者の投稿、カバー、記載されたキャラクターの出典を案内。個別の転載と改変の許可は確認待ち。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "中分_背带裤",
+          "url": "https://space.bilibili.com/3706939525564443"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "这个刀子真甜",
+          "url": "https://space.bilibili.com/23315338"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "家养ai",
+          "url": "https://space.bilibili.com/3706939525564443/lists/9514388?type=season"
+        },
+        {
+          "role": "previous-playlist-episode",
+          "title": "← 家养ai太花token了:驯龙高手基米会遇到绝世嘉欣kimi吗?【AI整活放映厅】",
+          "url": "https://www.bilibili.com/video/BV1y4kUzTERh/"
+        },
+        {
+          "role": "next-playlist-episode",
+          "title": "→ 家养ai太花token了:与鱼龙的一日游乐园游记（上）【AI整活放映厅】",
+          "url": "https://www.bilibili.com/video/BV1rpCjzCEfK/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-12-09",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-09T01:50:56.000Z",
+      "durationSeconds": 125,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv11pcazfeof.json",
+        "sha256": "6b3125a803d7b8d2b040a148b56eecd630683369347a9e61dbb280828fa81f0b",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:21:08.365Z",
+        "httpStatus": 200,
+        "scope": "Checked the individual public official view response and declared still cover. Names and credits follow the uploader’s description. Access to the artwork, recording or video is separate from permission to reproduce it."
+      },
+      "likes": {
+        "count": 1891,
+        "observedAt": "2026-12-26T10:21:08.365Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV11pCazfEof",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-home-ai-completion.json",
+          "sha256": "e0c417cb671943f29843ea7132d3db40796ced1f645949a32ed180917367ddb3",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1rpcjzcefk",
+      "bvid": "BV1rpCjzCEfK",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "家养 AI · 与鱼龙一日游乐园 · 上篇",
+        "en": "Keeping AI Pets · Amusement Park with Fish and Dragon · Part 1",
+        "ja": "家で AI を飼う 魚と竜の遊園地 上編"
+      },
+      "url": "https://www.bilibili.com/video/BV1rpCjzCEfK/",
+      "publisher": "中分_背带裤",
+      "sourceTitle": "家养ai太花token了:与鱼龙的一日游乐园游记（上）【AI整活放映厅】",
+      "summary": {
+        "zh": "游乐园故事的上篇，与中篇、中下篇和结篇相连。",
+        "en": "The opening chapter of the amusement park story, linked to the three later chapters.",
+        "ja": "遊園地の上編。中編、中下編、完結編に続く。"
+      },
+      "rights": {
+        "zh": "提供作者原帖、封面和投稿中列出的形象出处。逐件转载和改编许可待核。",
+        "en": "Links to the creator’s upload, cover and credited character sources. Permission to republish or adapt individual artwork is pending.",
+        "ja": "作者の投稿、カバー、記載されたキャラクターの出典を案内。個別の転載と改変の許可は確認待ち。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "中分_背带裤",
+          "url": "https://space.bilibili.com/3706939525564443"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "家养ai",
+          "url": "https://space.bilibili.com/3706939525564443/lists/9514388?type=season"
+        },
+        {
+          "role": "previous-playlist-episode",
+          "title": "← 家养ai太花token了:和艾露基米一起去狩猎吧【AI整活放映厅】",
+          "url": "https://www.bilibili.com/video/BV11pCazfEof/"
+        },
+        {
+          "role": "next-playlist-episode",
+          "title": "→ 家养ai太花token了（11-15合集）",
+          "url": "https://www.bilibili.com/video/BV1amCEzNECQ/"
+        },
+        {
+          "role": "next-story-chapter",
+          "title": "→ 游乐园 · 中篇",
+          "url": "https://www.bilibili.com/video/BV1BKCsztEsi/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-12-10",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-10T02:31:37.000Z",
+      "durationSeconds": 181,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv1rpcjzcefk.json",
+        "sha256": "7360313f1562bccf2ff0001c916b21c9471d9825931470bbce54fe1f4ee23da9",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:21:09.435Z",
+        "httpStatus": 200,
+        "scope": "Checked the individual public official view response and declared still cover. Names and credits follow the uploader’s description. Access to the artwork, recording or video is separate from permission to reproduce it."
+      },
+      "likes": {
+        "count": 1771,
+        "observedAt": "2026-12-26T10:21:09.435Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rpCjzCEfK",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-home-ai-completion.json",
+          "sha256": "e0c417cb671943f29843ea7132d3db40796ced1f645949a32ed180917367ddb3",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1amceznecq",
+      "bvid": "BV1amCEzNECQ",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "家养 AI · 第 11–15 集合集",
+        "en": "Keeping AI Pets · Episodes 11–15 Compilation",
+        "ja": "家で AI を飼う 第11～15話まとめ"
+      },
+      "url": "https://www.bilibili.com/video/BV1amCEzNECQ/",
+      "publisher": "中分_背带裤",
+      "sourceTitle": "家养ai太花token了（11-15合集）",
+      "summary": {
+        "zh": "作者标题标为第 11–15 集合编，和前两份合编分开记录。",
+        "en": "The creator’s third compilation is labeled episodes 11–15.",
+        "ja": "作者が第11～15話と記した3本目のまとめ。"
+      },
+      "rights": {
+        "zh": "提供作者原帖、封面和投稿中列出的形象出处。逐件转载和改编许可待核。",
+        "en": "Links to the creator’s upload, cover and credited character sources. Permission to republish or adapt individual artwork is pending.",
+        "ja": "作者の投稿、カバー、記載されたキャラクターの出典を案内。個別の転載と改変の許可は確認待ち。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "中分_背带裤",
+          "url": "https://space.bilibili.com/3706939525564443"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "这个刀子真甜",
+          "url": "https://space.bilibili.com/23315338"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "家养ai",
+          "url": "https://space.bilibili.com/3706939525564443/lists/9514388?type=season"
+        },
+        {
+          "role": "previous-playlist-episode",
+          "title": "← 家养ai太花token了:与鱼龙的一日游乐园游记（上）【AI整活放映厅】",
+          "url": "https://www.bilibili.com/video/BV1rpCjzCEfK/"
+        },
+        {
+          "role": "next-playlist-episode",
+          "title": "→ 家养ai:与鱼龙的一日游乐园游记（中）",
+          "url": "https://www.bilibili.com/video/BV1BKCsztEsi/"
+        },
+        {
+          "role": "previous-compilation",
+          "title": "家养ai太花token了（第 6–10 集集合编）",
+          "url": "https://www.bilibili.com/video/BV1JH1PzCEqV/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-12-10",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-10T13:47:35.000Z",
+      "durationSeconds": 525,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv1amceznecq.json",
+        "sha256": "26f76d3459ba07ede1487b00770db562e52c74a4c7f2d732eca35f1aab65acc5",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:21:10.585Z",
+        "httpStatus": 200,
+        "scope": "Checked the individual public official view response and declared still cover. Names and credits follow the uploader’s description. Access to the artwork, recording or video is separate from permission to reproduce it."
+      },
+      "likes": {
+        "count": 758,
+        "observedAt": "2026-12-26T10:21:10.585Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1amCEzNECQ",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-home-ai-completion.json",
+          "sha256": "e0c417cb671943f29843ea7132d3db40796ced1f645949a32ed180917367ddb3",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1bkcsztesi",
+      "bvid": "BV1BKCsztEsi",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "家养 AI · 与鱼龙一日游乐园 · 中篇",
+        "en": "Keeping AI Pets · Amusement Park with Fish and Dragon · Middle Chapter",
+        "ja": "家で AI を飼う 魚と竜の遊園地 中編"
+      },
+      "url": "https://www.bilibili.com/video/BV1BKCsztEsi/",
+      "publisher": "中分_背带裤",
+      "sourceTitle": "家养ai:与鱼龙的一日游乐园游记（中）【AI整活放映厅】",
+      "summary": {
+        "zh": "游乐园故事的中篇，介于上篇与中下篇之间。",
+        "en": "The amusement park story’s middle chapter, between the opening and the later middle chapter.",
+        "ja": "遊園地の中編。上編と中下編の間に位置する。"
+      },
+      "rights": {
+        "zh": "提供作者原帖、封面和投稿中列出的形象出处。逐件转载和改编许可待核。",
+        "en": "Links to the creator’s upload, cover and credited character sources. Permission to republish or adapt individual artwork is pending.",
+        "ja": "作者の投稿、カバー、記載されたキャラクターの出典を案内。個別の転載と改変の許可は確認待ち。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "中分_背带裤",
+          "url": "https://space.bilibili.com/3706939525564443"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "家养ai",
+          "url": "https://space.bilibili.com/3706939525564443/lists/9514388?type=season"
+        },
+        {
+          "role": "previous-playlist-episode",
+          "title": "← 家养ai太花token了（11-15合集）",
+          "url": "https://www.bilibili.com/video/BV1amCEzNECQ/"
+        },
+        {
+          "role": "next-playlist-episode",
+          "title": "→ 家养ai:与鱼龙一日游乐园游记（中下）",
+          "url": "https://www.bilibili.com/video/BV1acyFzmEuP/"
+        },
+        {
+          "role": "previous-story-chapter",
+          "title": "← 游乐园 · 上篇",
+          "url": "https://www.bilibili.com/video/BV1rpCjzCEfK/"
+        },
+        {
+          "role": "next-story-chapter",
+          "title": "→ 游乐园 · 中下篇",
+          "url": "https://www.bilibili.com/video/BV1acyFzmEuP/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-12-11",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-11T02:13:30.000Z",
+      "durationSeconds": 160,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv1bkcsztesi.json",
+        "sha256": "efaa2bb1275567233c01c7d86d1ed971371bc769fbb48dae55f49d01096ca555",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:21:11.602Z",
+        "httpStatus": 200,
+        "scope": "Checked the individual public official view response and declared still cover. Names and credits follow the uploader’s description. Access to the artwork, recording or video is separate from permission to reproduce it."
+      },
+      "likes": {
+        "count": 1156,
+        "observedAt": "2026-12-26T10:21:11.602Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1BKCsztEsi",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-home-ai-completion.json",
+          "sha256": "e0c417cb671943f29843ea7132d3db40796ced1f645949a32ed180917367ddb3",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1acyfzmeup",
+      "bvid": "BV1acyFzmEuP",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "家养 AI · 与鱼龙一日游乐园 · 中下篇",
+        "en": "Keeping AI Pets · Amusement Park with Fish and Dragon · Later Middle Chapter",
+        "ja": "家で AI を飼う 魚と竜の遊園地 中下編"
+      },
+      "url": "https://www.bilibili.com/video/BV1acyFzmEuP/",
+      "publisher": "中分_背带裤",
+      "sourceTitle": "家养ai:与鱼龙一日游乐园游记（中下）",
+      "summary": {
+        "zh": "作者标题写作“中下”。此篇之后接原帖标明的结篇。",
+        "en": "The upload is labeled the later middle chapter and leads into the marked finale.",
+        "ja": "作者が「中下」と記した回。次は投稿題名に「完」とある最終回。"
+      },
+      "rights": {
+        "zh": "提供作者原帖、封面和投稿中列出的形象出处。逐件转载和改编许可待核。",
+        "en": "Links to the creator’s upload, cover and credited character sources. Permission to republish or adapt individual artwork is pending.",
+        "ja": "作者の投稿、カバー、記載されたキャラクターの出典を案内。個別の転載と改変の許可は確認待ち。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "中分_背带裤",
+          "url": "https://space.bilibili.com/3706939525564443"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "家养ai",
+          "url": "https://space.bilibili.com/3706939525564443/lists/9514388?type=season"
+        },
+        {
+          "role": "previous-playlist-episode",
+          "title": "← 家养ai:与鱼龙的一日游乐园游记（中）",
+          "url": "https://www.bilibili.com/video/BV1BKCsztEsi/"
+        },
+        {
+          "role": "next-playlist-episode",
+          "title": "→ 家养ai:与鱼龙一日游乐园游记【AI整活放映厅】",
+          "url": "https://www.bilibili.com/video/BV1jjCQzvED9/"
+        },
+        {
+          "role": "previous-story-chapter",
+          "title": "← 游乐园 · 中篇",
+          "url": "https://www.bilibili.com/video/BV1BKCsztEsi/"
+        },
+        {
+          "role": "next-story-chapter",
+          "title": "→ 游乐园 · 结篇",
+          "url": "https://www.bilibili.com/video/BV1jjCQzvED9/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-12-12",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-12T02:13:21.000Z",
+      "durationSeconds": 77,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv1acyfzmeup.json",
+        "sha256": "65b772acb42abb8860cfb8835e05bc97de6fbe5295596d039bf8463517be3728",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:21:12.540Z",
+        "httpStatus": 200,
+        "scope": "Checked the individual public official view response and declared still cover. Names and credits follow the uploader’s description. Access to the artwork, recording or video is separate from permission to reproduce it."
+      },
+      "likes": {
+        "count": 890,
+        "observedAt": "2026-12-26T10:21:12.540Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1acyFzmEuP",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-home-ai-completion.json",
+          "sha256": "e0c417cb671943f29843ea7132d3db40796ced1f645949a32ed180917367ddb3",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1jjcqzved9",
+      "bvid": "BV1jjCQzvED9",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "家养 AI · 与鱼龙一日游乐园 · 结篇",
+        "en": "Keeping AI Pets · Amusement Park with Fish and Dragon · Finale",
+        "ja": "家で AI を飼う 魚と竜の遊園地 完結編"
+      },
+      "url": "https://www.bilibili.com/video/BV1jjCQzvED9/",
+      "publisher": "中分_背带裤",
+      "sourceTitle": "家养ai:与鱼龙一日游乐园游记·完（积分见底了，求求大伙投投币吧）【AI整活放映厅】",
+      "summary": {
+        "zh": "当前原帖标题标有“完”，简介明确署名 ZipZipPipe 的鱼与龙造型。",
+        "en": "The current upload title marks the finale. The description names ZipZipPipe for the fish and dragon designs.",
+        "ja": "現行の投稿題名に「完」。概要欄は魚と竜のデザインを ZipZipPipe と記載。"
+      },
+      "rights": {
+        "zh": "提供作者原帖、封面和投稿中列出的形象出处。逐件转载和改编许可待核。",
+        "en": "Links to the creator’s upload, cover and credited character sources. Permission to republish or adapt individual artwork is pending.",
+        "ja": "作者の投稿、カバー、記載されたキャラクターの出典を案内。個別の転載と改変の許可は確認待ち。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "中分_背带裤",
+          "url": "https://space.bilibili.com/3706939525564443"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "家养ai",
+          "url": "https://space.bilibili.com/3706939525564443/lists/9514388?type=season"
+        },
+        {
+          "role": "previous-playlist-episode",
+          "title": "← 家养ai:与鱼龙一日游乐园游记（中下）",
+          "url": "https://www.bilibili.com/video/BV1acyFzmEuP/"
+        },
+        {
+          "role": "next-playlist-episode",
+          "title": "→ 家养ai:肥鱼骑士出击～",
+          "url": "https://www.bilibili.com/video/BV1ojmdzREQQ/"
+        },
+        {
+          "role": "previous-story-chapter",
+          "title": "← 游乐园 · 中下篇",
+          "url": "https://www.bilibili.com/video/BV1acyFzmEuP/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-12-14",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-14T03:02:47.000Z",
+      "durationSeconds": 605,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv1jjcqzved9.json",
+        "sha256": "e960404e23ec80b07f687a85e85b128fa05e2daac8899df595116c0f2f0758d7",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:21:13.644Z",
+        "httpStatus": 200,
+        "scope": "Checked the individual public official view response and declared still cover. Names and credits follow the uploader’s description. Access to the artwork, recording or video is separate from permission to reproduce it."
+      },
+      "likes": {
+        "count": 2026,
+        "observedAt": "2026-12-26T10:21:13.644Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jjCQzvED9",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-home-ai-completion.json",
+          "sha256": "e0c417cb671943f29843ea7132d3db40796ced1f645949a32ed180917367ddb3",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv11zubzoebj",
+      "bvid": "BV11ZUBzoEbJ",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "家养 AI · 塘吉诃鱼挑战恶龙",
+        "en": "Keeping AI Pets · Don Quixofish Charges the Dragon",
+        "ja": "家で AI を飼う ドン・キホーテ風の魚が悪竜に突撃"
+      },
+      "url": "https://www.bilibili.com/video/BV11ZUBzoEbJ/",
+      "publisher": "中分_背带裤",
+      "sourceTitle": "家养ai:塘吉诃鱼向着恶龙发起冲锋（已战败）【AI整活放映厅】",
+      "summary": {
+        "zh": "以堂吉诃德为谐音梗的骑士短片，题名已标注战败。",
+        "en": "A Don Quixote pun sets up a dragon charge. The upload title gives away the defeat.",
+        "ja": "ドン・キホーテの語呂合わせを使った騎士の短編。題名には敗北とある。"
+      },
+      "rights": {
+        "zh": "提供作者原帖、封面和投稿中列出的形象出处。逐件转载和改编许可待核。",
+        "en": "Links to the creator’s upload, cover and credited character sources. Permission to republish or adapt individual artwork is pending.",
+        "ja": "作者の投稿、カバー、記載されたキャラクターの出典を案内。個別の転載と改変の許可は確認待ち。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "中分_背带裤",
+          "url": "https://space.bilibili.com/3706939525564443"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "这个刀子真甜",
+          "url": "https://space.bilibili.com/23315338"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "家养ai",
+          "url": "https://space.bilibili.com/3706939525564443/lists/9514388?type=season"
+        },
+        {
+          "role": "previous-playlist-episode",
+          "title": "← 家养ai:肥鱼骑士出击～",
+          "url": "https://www.bilibili.com/video/BV1ojmdzREQQ/"
+        },
+        {
+          "role": "next-playlist-episode",
+          "title": "→ 家养ai:一觉醒来，我的麻薯去哪了?（要没积分了大伙赏两个币吧）【AI整活放映厅】",
+          "url": "https://www.bilibili.com/video/BV1upUdz1EMy/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-12-19",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-19T02:30:47.000Z",
+      "durationSeconds": 139,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv11zubzoebj.json",
+        "sha256": "bf0bf3f4ca0525063c08e14e67e6f82da61f03a2d88b449bc5bd8c9295d2d1b8",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:21:14.932Z",
+        "httpStatus": 200,
+        "scope": "Checked the individual public official view response and declared still cover. Names and credits follow the uploader’s description. Access to the artwork, recording or video is separate from permission to reproduce it."
+      },
+      "likes": {
+        "count": 1261,
+        "observedAt": "2026-12-26T10:21:14.932Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV11ZUBzoEbJ",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-home-ai-completion.json",
+          "sha256": "e0c417cb671943f29843ea7132d3db40796ced1f645949a32ed180917367ddb3",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1upudz1emy",
+      "bvid": "BV1upUdz1EMy",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "家养 AI · 一觉醒来，麻薯去哪了？",
+        "en": "Keeping AI Pets · Where Did the Mochi Go?",
+        "ja": "家で AI を飼う 起きたらお餅はどこへ？"
+      },
+      "url": "https://www.bilibili.com/video/BV1upUdz1EMy/",
+      "publisher": "中分_背带裤",
+      "sourceTitle": "家养ai:一觉醒来，我的麻薯去哪了?（要没积分了大伙赏两个币吧）【AI整活放映厅】",
+      "summary": {
+        "zh": "以醒来找不到麻薯为题，投稿说明署名 ZipZipPipe。",
+        "en": "A missing mochi premise. The upload description credits ZipZipPipe.",
+        "ja": "起きてお餅が見当たらない話。概要欄の出典は ZipZipPipe。"
+      },
+      "rights": {
+        "zh": "提供作者原帖、封面和投稿中列出的形象出处。逐件转载和改编许可待核。",
+        "en": "Links to the creator’s upload, cover and credited character sources. Permission to republish or adapt individual artwork is pending.",
+        "ja": "作者の投稿、カバー、記載されたキャラクターの出典を案内。個別の転載と改変の許可は確認待ち。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "中分_背带裤",
+          "url": "https://space.bilibili.com/3706939525564443"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "家养ai",
+          "url": "https://space.bilibili.com/3706939525564443/lists/9514388?type=season"
+        },
+        {
+          "role": "previous-playlist-episode",
+          "title": "← 家养ai:塘吉诃鱼向着恶龙发起冲锋（已战败）【AI整活放映厅】",
+          "url": "https://www.bilibili.com/video/BV11ZUBzoEbJ/"
+        },
+        {
+          "role": "next-playlist-episode",
+          "title": "→ 家养AI｜蓝色大肥鱼的雪仗，从白天打到了梦里",
+          "url": "https://www.bilibili.com/video/BV1rZSKzhEFN/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-12-21",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-21T00:09:23.000Z",
+      "durationSeconds": 119,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv1upudz1emy.json",
+        "sha256": "c41dc0427cbb0973ced353eace6e8555f08d2e6ffd441fea9fd2681e226d1be2",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:21:15.850Z",
+        "httpStatus": 200,
+        "scope": "Checked the individual public official view response and declared still cover. Names and credits follow the uploader’s description. Access to the artwork, recording or video is separate from permission to reproduce it."
+      },
+      "likes": {
+        "count": 1276,
+        "observedAt": "2026-12-26T10:21:15.850Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1upUdz1EMy",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-home-ai-completion.json",
+          "sha256": "e0c417cb671943f29843ea7132d3db40796ced1f645949a32ed180917367ddb3",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1rzskzhefn",
+      "bvid": "BV1rZSKzhEFN",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "家养 AI · 这个冬天，捡到一只雪绒鲸",
+        "en": "Keeping AI Pets · Finding a Snowy Little Whale This Winter",
+        "ja": "家で AI を飼う この冬、雪もこクジラを拾った"
+      },
+      "url": "https://www.bilibili.com/video/BV1rZSKzhEFN/",
+      "publisher": "中分_背带裤",
+      "sourceTitle": "家养AI｜这个冬天，捡到了一只雪绒鲸",
+      "summary": {
+        "zh": "合集索引仍用雪仗标题，原帖题名已改为雪绒鲸。两处指向同一 BV。",
+        "en": "The playlist still uses the snowball-fight title. The current upload title names a snowy whale, and both refer to the same BV.",
+        "ja": "合集では雪合戦の題名が残り、現行の投稿題名は雪もこのクジラ。同じ BV へのリンク。"
+      },
+      "rights": {
+        "zh": "提供作者原帖、封面和投稿中列出的形象出处。逐件转载和改编许可待核。",
+        "en": "Links to the creator’s upload, cover and credited character sources. Permission to republish or adapt individual artwork is pending.",
+        "ja": "作者の投稿、カバー、記載されたキャラクターの出典を案内。個別の転載と改変の許可は確認待ち。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "中分_背带裤",
+          "url": "https://space.bilibili.com/3706939525564443"
+        },
+        {
+          "role": "uploader-mentioned-profile",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "家养ai",
+          "url": "https://space.bilibili.com/3706939525564443/lists/9514388?type=season"
+        },
+        {
+          "role": "previous-playlist-episode",
+          "title": "← 家养ai:一觉醒来，我的麻薯去哪了?（要没积分了大伙赏两个币吧）【AI整活放映厅】",
+          "url": "https://www.bilibili.com/video/BV1upUdz1EMy/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-12-22",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-22T01:03:25.000Z",
+      "durationSeconds": 184,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv1rzskzhefn.json",
+        "sha256": "6e5311e64f0354729ca050ed378270419f982ca17f47a602a17139f57da54247",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:21:16.921Z",
+        "httpStatus": 200,
+        "scope": "Checked the individual public official view response and declared still cover. Names and credits follow the uploader’s description. Access to the artwork, recording or video is separate from permission to reproduce it."
+      },
+      "likes": {
+        "count": 1897,
+        "observedAt": "2026-12-26T10:21:16.921Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rZSKzhEFN",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-home-ai-completion.json",
+          "sha256": "e0c417cb671943f29843ea7132d3db40796ced1f645949a32ed180917367ddb3",
+          "kind": "browser-metadata-extract"
+        }
       }
     }
   ],

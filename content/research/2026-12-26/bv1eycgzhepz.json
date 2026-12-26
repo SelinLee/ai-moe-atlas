@@ -1,0 +1,45 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1eYCGzHEPZ/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1eYCGzHEPZ",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T10:21:05.999Z",
+  "scope": "Checked the individual public official view response and declared still cover. Names and credits follow the uploader’s description. Access to the artwork, recording or video is separate from permission to reproduce it.",
+  "sourceSha256": "6e9fcc56cad5bb9bd4174e465770bc87c0546b55daf0f3e3311e1268f92849a0",
+  "descriptionSha256": "8d300424336505673a66754883361d28c2e4c0dc678e2eab48e0a4c639176005",
+  "metadata": {
+    "bvid": "BV1eYCGzHEPZ",
+    "title": "家养ai（番外篇）:哈基米生日快乐！",
+    "owner": {
+      "mid": 3706939525564443,
+      "name": "中分_背带裤"
+    },
+    "pubdate": 1796575463,
+    "duration": 61
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/fa7596926df69c26cb99328f27a70687d76c6ebf.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T10:21:06.283Z",
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "bytes": 292954,
+    "sha256": "c605e748d9aa2bfa415025911f389639feb4e67609bf3b3340f07c526b206d80"
+  },
+  "credits": [
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    }
+  ],
+  "creatorPlaylist": {
+    "id": 9514388,
+    "mid": 3706939525564443,
+    "title": "家养ai",
+    "position": 25,
+    "listedTitle": "家养ai（番外篇）:哈基米生日快乐！"
+  }
+}

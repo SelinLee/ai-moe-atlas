@@ -1,0 +1,45 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1rZSKzhEFN/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rZSKzhEFN",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T10:21:16.921Z",
+  "scope": "Checked the individual public official view response and declared still cover. Names and credits follow the uploader’s description. Access to the artwork, recording or video is separate from permission to reproduce it.",
+  "sourceSha256": "ee8b7e94370414e0390b89bcd28dba99488697c7ea7f8a4e1cb20d638a88346c",
+  "descriptionSha256": "6d34ab3487589451d2a8eb4144f7d4d637ec6910907299f7e99e8b6b4df0782d",
+  "metadata": {
+    "bvid": "BV1rZSKzhEFN",
+    "title": "家养AI｜这个冬天，捡到了一只雪绒鲸",
+    "owner": {
+      "mid": 3706939525564443,
+      "name": "中分_背带裤"
+    },
+    "pubdate": 1797901405,
+    "duration": 184
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/ff73e9d69e6336ef601cd1e83404921f8cd24a51.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T10:21:17.075Z",
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "bytes": 389536,
+    "sha256": "4b081c1aa2ecfd991762861882d6e41f9223c13cf666e455949c4d134e045c8e"
+  },
+  "credits": [
+    {
+      "role": "uploader-mentioned-profile",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    }
+  ],
+  "creatorPlaylist": {
+    "id": 9514388,
+    "mid": 3706939525564443,
+    "title": "家养ai",
+    "position": 36,
+    "listedTitle": "家养AI｜蓝色大肥鱼的雪仗，从白天打到了梦里"
+  }
+}

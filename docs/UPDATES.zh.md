@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-26 · 《家养 AI》正片、番外与合编
+
+补齐中分_背带裤作者合集剩余 25 条投稿的独立条目、原封面、署名和官方累计点赞，36 条作品均可在目录中检索。保留游乐园上篇、中篇、中下篇和结篇的顺序，以及第 1–5、6–10、11–15 集三份合编。游乐园结篇与雪绒鲸短片同时保留合集标题和原帖现用标题。封面链接回官方图片，逐件转载许可待核。[作者合集](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#zhongfen-home-ai-series-playlist) · [逐条核验](../content/research/2026-12-26/home-ai-complete-playlist-review.json)
+
+二创全榜增至 3,053 条，本次无到期点赞复查。另为已收录的 DeskPet 补记 2026-11-29 的仓库归档状态。程序与图件许可分开记录，Ibera 保留作者仓库的固定版示例入口，逐件美术许可仍待核。[点赞快照](../content/research/2026-12-26/bilibili-cumulative-likes-december-26-home-ai-completion.json) · [DeskPet 核验](../content/research/2026-12-26/deskpet-archive-and-artwork-terms.json)
+
 ### 2026-12-26 · NotebookLM 的图书馆馆长与原图出处
 
 收录 MeiMei 的 NotebookLM 馆长，核对两篇作者原文中的 5 张图，包括 Q 版设定、带标名的三人合照和等身版设定卡。分别保存原尺寸 PNG 和浏览器返回的 WebP 的 SHA-256。家族现有 4 位作者、12 张图，均可打开作者原图，逐件转载与头像制作许可仍待核。[角色图鉴](https://selinlee.github.io/ai-moe-atlas/zh/characters/mei-notebooklm-chief-librarian/#creator-gallery) · [逐图核验](../content/research/2026-12-26/notebook-creator-sources.json)

@@ -1,0 +1,45 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1acyFzmEuP/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1acyFzmEuP",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T10:21:12.540Z",
+  "scope": "Checked the individual public official view response and declared still cover. Names and credits follow the uploader’s description. Access to the artwork, recording or video is separate from permission to reproduce it.",
+  "sourceSha256": "2e8a9e0a06161ac17a84e278f9f43fcec1ca87e74a961c550255f729ef97e7bf",
+  "descriptionSha256": "8fc788ecd98a8c531fcde6090d8d9784055f3da805fbbddf245c783c4d78f62f",
+  "metadata": {
+    "bvid": "BV1acyFzmEuP",
+    "title": "家养ai:与鱼龙一日游乐园游记（中下）",
+    "owner": {
+      "mid": 3706939525564443,
+      "name": "中分_背带裤"
+    },
+    "pubdate": 1797041601,
+    "duration": 77
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/62348fc41cce631fc4529f1570154ceaeb203658.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T10:21:12.861Z",
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "bytes": 427839,
+    "sha256": "3bd0714883d40d074f1c305ef0ec0bedc65e629da7faf7e7a7d1ddb3751df8a2"
+  },
+  "credits": [
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    }
+  ],
+  "creatorPlaylist": {
+    "id": 9514388,
+    "mid": 3706939525564443,
+    "title": "家养ai",
+    "position": 31,
+    "listedTitle": "家养ai:与鱼龙一日游乐园游记（中下）"
+  }
+}

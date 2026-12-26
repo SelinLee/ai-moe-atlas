@@ -1,0 +1,50 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1a81RzgE7c/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1a81RzgE7c",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T10:20:59.375Z",
+  "scope": "Checked the individual public official view response and declared still cover. Names and credits follow the uploader’s description. Access to the artwork, recording or video is separate from permission to reproduce it.",
+  "sourceSha256": "4e14f888476d054cd9a46c881eee9a47a84b27eca30fb6d837c125dd51074388",
+  "descriptionSha256": "d146842346623c0d5cce8bce1911a505be404084b0d4f7eb17877879a355b9f5",
+  "metadata": {
+    "bvid": "BV1a81RzgE7c",
+    "title": "家养ai太花token了（番外篇）:生日快乐啊大肥龙～【AI整活放映厅】",
+    "owner": {
+      "mid": 3706939525564443,
+      "name": "中分_背带裤"
+    },
+    "pubdate": 1796052092,
+    "duration": 61
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/8e9ffe8897ab03ed5b19f141e30c4ec8b043b92b.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T10:20:59.545Z",
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "bytes": 262702,
+    "sha256": "5ad97787ce3070160a2bc230ff29705cb31a0fa8244f15406742ea7f6eef3273"
+  },
+  "credits": [
+    {
+      "role": "credited-character-reference",
+      "title": "这个刀子真甜",
+      "url": "https://space.bilibili.com/23315338"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    }
+  ],
+  "creatorPlaylist": {
+    "id": 9514388,
+    "mid": 3706939525564443,
+    "title": "家养ai",
+    "position": 20,
+    "listedTitle": "家养ai太花token了（番外篇）:生日快乐啊大肥龙～"
+  }
+}

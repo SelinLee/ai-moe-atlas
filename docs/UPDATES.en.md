@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-26 · Keeping AI Pets episodes, extras and compilations
+
+Added individual entries, original cover links, credits and official cumulative likes for the remaining 25 uploads in 中分_背带裤’s playlist. All 36 uploads are now searchable. The four amusement park chapters are linked in order, alongside compilations for episodes 1–5, 6–10 and 11–15. The amusement park finale and the snowy whale short retain the playlist titles as well as the current upload titles. Individual artwork republication permissions remain pending. [Creator playlist](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#zhongfen-home-ai-series-playlist) · [Verification](../content/research/2026-12-26/home-ai-complete-playlist-review.json)
+
+The full fan-video ranking now lists 3,053 uploads. None were due for a scheduled likes refresh. The DeskPet entry now records the repository’s November 29, 2026 archive date. Its Ibera example remains linked at the pinned revision while artwork permissions are pending. [Likes snapshot](../content/research/2026-12-26/bilibili-cumulative-likes-december-26-home-ai-completion.json) · [DeskPet review](../content/research/2026-12-26/deskpet-archive-and-artwork-terms.json)
+
 ### 2026-12-26 · NotebookLM’s chief librarian and original artwork
 
 Added MeiMei’s NotebookLM librarian and verified five images in two creator posts, including the chibi sheet, the labeled trio and the full-proportion profile. Recorded separate SHA-256 checksums for the full-size PNGs and the WebP responses Chrome received. The family now lists 12 images from four creators. The originals are linked. Permission for individual reposts and avatar edits is still unverified. [Character gallery](https://selinlee.github.io/ai-moe-atlas/en/characters/mei-notebooklm-chief-librarian/#creator-gallery) · [Image review](../content/research/2026-12-26/notebook-creator-sources.json)

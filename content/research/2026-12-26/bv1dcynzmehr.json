@@ -1,0 +1,45 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1DcynzMEhR/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1DcynzMEhR",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T10:20:54.799Z",
+  "scope": "Checked the individual public official view response and declared still cover. Names and credits follow the uploader’s description. Access to the artwork, recording or video is separate from permission to reproduce it.",
+  "sourceSha256": "a6baf63b027cdd3d1609aaaf79c07321fc65a83e458b6ac4b15f5e07406dfb9b",
+  "descriptionSha256": "cf57f54f628a358b7b4e9b7ee8f64b593b4b1541d0d8ad5874b07c71f6aee835",
+  "metadata": {
+    "bvid": "BV1DcynzMEhR",
+    "title": "家养ai太花token了:你心里只能有我大肥鱼一个ai！",
+    "owner": {
+      "mid": 3706939525564443,
+      "name": "中分_背带裤"
+    },
+    "pubdate": 1795396540,
+    "duration": 86
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/717f39024a9b33142607832e4c023f5cf72bc643.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T10:20:55.295Z",
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "bytes": 378722,
+    "sha256": "23c8e1c923422ee3f32e26ef84e375d55a861a870aeb8a96d2a6e46a4c43b24e"
+  },
+  "credits": [
+    {
+      "role": "uploader-mentioned-profile",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    }
+  ],
+  "creatorPlaylist": {
+    "id": 9514388,
+    "mid": 3706939525564443,
+    "title": "家养ai",
+    "position": 13,
+    "listedTitle": "家养ai太花token了:你心里只能有我大肥鱼一个ai！"
+  }
+}

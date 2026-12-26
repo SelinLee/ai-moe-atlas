@@ -1,0 +1,50 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1bG4e6jEEH/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bG4e6jEEH",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T10:20:48.994Z",
+  "scope": "Checked the individual public official view response and declared still cover. Names and credits follow the uploader’s description. Access to the artwork, recording or video is separate from permission to reproduce it.",
+  "sourceSha256": "80628df7a562abb08fcb9e7abaf71b1c2e192ba9fe62da8d5eaf5b4e0509dd83",
+  "descriptionSha256": "62b9ec799eb539ad1d374f10a7fcc0df081f5ae320b1b3fc4692287ff8f4696d",
+  "metadata": {
+    "bvid": "BV1bG4e6jEEH",
+    "title": "家养ai太花token了:吃自助路上捡到白色大肥龙?",
+    "owner": {
+      "mid": 3706939525564443,
+      "name": "中分_背带裤"
+    },
+    "pubdate": 1793926960,
+    "duration": 76
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/af79309b7b1f1f526849a386cee54cdbc6d22b69.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T10:20:49.331Z",
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "bytes": 428714,
+    "sha256": "fd3404c6fd3c70bc643627378922f2824a16c8ae5f45f623ad5248c96e915ce3"
+  },
+  "credits": [
+    {
+      "role": "uploader-mentioned-profile",
+      "title": "这个刀子真甜",
+      "url": "https://space.bilibili.com/23315338"
+    },
+    {
+      "role": "uploader-mentioned-profile",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    }
+  ],
+  "creatorPlaylist": {
+    "id": 9514388,
+    "mid": 3706939525564443,
+    "title": "家养ai",
+    "position": 2,
+    "listedTitle": "家养ai太花token了:吃自助路上捡到白色大肥龙?"
+  }
+}

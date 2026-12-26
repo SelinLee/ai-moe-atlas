@@ -1,0 +1,45 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1iLyGzdEub/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1iLyGzdEub",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T10:20:53.875Z",
+  "scope": "Checked the individual public official view response and declared still cover. Names and credits follow the uploader’s description. Access to the artwork, recording or video is separate from permission to reproduce it.",
+  "sourceSha256": "ef8b0cf3bd1857327bebe4ea548ba0aeb16e202b1fea07cd2c4afdbe3d5665ef",
+  "descriptionSha256": "8fc788ecd98a8c531fcde6090d8d9784055f3da805fbbddf245c783c4d78f62f",
+  "metadata": {
+    "bvid": "BV1iLyGzdEub",
+    "title": "家养ai太花token了:小克你证出黎曼猜想把大肥鱼干死机",
+    "owner": {
+      "mid": 3706939525564443,
+      "name": "中分_背带裤"
+    },
+    "pubdate": 1795310198,
+    "duration": 71
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/69649ff3e943ed5956d444e9a5f0ac21734df6eb.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T10:20:54.053Z",
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "bytes": 369548,
+    "sha256": "a99a349626981ecd601ff6f4ff5b1ae02873f6307871c49c78fbb3652767380a"
+  },
+  "credits": [
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    }
+  ],
+  "creatorPlaylist": {
+    "id": 9514388,
+    "mid": 3706939525564443,
+    "title": "家养ai",
+    "position": 12,
+    "listedTitle": "家养ai太花token了:小克你证出黎曼猜想把大肥鱼干死机"
+  }
+}

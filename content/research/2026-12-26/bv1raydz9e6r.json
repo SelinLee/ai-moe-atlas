@@ -1,0 +1,50 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1rAydz9E6r/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rAydz9E6r",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T10:20:56.333Z",
+  "scope": "Checked the individual public official view response and declared still cover. Names and credits follow the uploader’s description. Access to the artwork, recording or video is separate from permission to reproduce it.",
+  "sourceSha256": "5e645df4b5b4ce4a7c25a965a05c26852e22efc2803ca97467c33d2fab97a4b4",
+  "descriptionSha256": "f2d2ae85fa6273edeae319502ad56b49fa280ff95bae4e1d43b6d969df362621",
+  "metadata": {
+    "bvid": "BV1rAydz9E6r",
+    "title": "家养ai太花token了:家里进了一只极其猫",
+    "owner": {
+      "mid": 3706939525564443,
+      "name": "中分_背带裤"
+    },
+    "pubdate": 1795485636,
+    "duration": 122
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/a69484aa74033c21e37b95bc90116319d7bd6adc.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T10:20:56.629Z",
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "bytes": 366199,
+    "sha256": "9901bbcb6b1d81d34d3fa0538611f40f00ccc07ce6d3a440426b84dde52b9664"
+  },
+  "credits": [
+    {
+      "role": "credited-character-reference",
+      "title": "这个刀子真甜",
+      "url": "https://space.bilibili.com/23315338"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    }
+  ],
+  "creatorPlaylist": {
+    "id": 9514388,
+    "mid": 3706939525564443,
+    "title": "家养ai",
+    "position": 14,
+    "listedTitle": "家养ai太花token了:家里进了一只极其猫"
+  }
+}

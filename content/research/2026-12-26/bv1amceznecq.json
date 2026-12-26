@@ -1,0 +1,50 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1amCEzNECQ/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1amCEzNECQ",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T10:21:10.585Z",
+  "scope": "Checked the individual public official view response and declared still cover. Names and credits follow the uploader’s description. Access to the artwork, recording or video is separate from permission to reproduce it.",
+  "sourceSha256": "f814c2b094d88fcd6d1e25d3b0a38eefb51708fe2420dc5bea838fd1266ba00f",
+  "descriptionSha256": "0610a9ae48790e7d192ff1fc7c31c32a3148be6254566a9acb2df270a7c0665b",
+  "metadata": {
+    "bvid": "BV1amCEzNECQ",
+    "title": "家养ai太花token了（11-15合集）",
+    "owner": {
+      "mid": 3706939525564443,
+      "name": "中分_背带裤"
+    },
+    "pubdate": 1796910455,
+    "duration": 525
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/6b8ff6833050e63eacda5ac74b489ead520eae16.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T10:21:10.819Z",
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "bytes": 376103,
+    "sha256": "980ef0d47c226f6883089b78da1596e06c06fee589d058ca1057674f0e5686c8"
+  },
+  "credits": [
+    {
+      "role": "credited-character-reference",
+      "title": "这个刀子真甜",
+      "url": "https://space.bilibili.com/23315338"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    }
+  ],
+  "creatorPlaylist": {
+    "id": 9514388,
+    "mid": 3706939525564443,
+    "title": "家养ai",
+    "position": 29,
+    "listedTitle": "家养ai太花token了（11-15合集）"
+  }
+}

@@ -4,6 +4,12 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-26 · 家で AI を飼う・本編、番外編とまとめ
+
+中分_背带裤 の作者プレイリストから残り25件を個別に収録。投稿元のカバー、クレジット、公式累計いいねを確認し、36件すべてを検索できるようにした。遊園地の上編、中編、中下編、完結編を順に案内し、第1～5話、第6～10話、第11～15話のまとめも掲載。遊園地の完結編と雪もこクジラの短編には、プレイリストの題名と現行の投稿題名を残した。画像ごとの転載許可は確認待ち。[作者のプレイリスト](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#zhongfen-home-ai-series-playlist) · [確認記録](../content/research/2026-12-26/home-ai-complete-playlist-review.json)
+
+二次創作ランキングは3,053件となり、当日の定期再確認の対象は0件。DeskPet は2026年11月29日のリポジトリアーカイブを追記した。固定版の Ibera サンプルへのリンクを案内し、個別の画像利用条件は確認待ち。[いいねの記録](../content/research/2026-12-26/bilibili-cumulative-likes-december-26-home-ai-completion.json) · [DeskPet の確認記録](../content/research/2026-12-26/deskpet-archive-and-artwork-terms.json)
+
 ### 2026-12-26 · NotebookLM の図書館長と原画の出典
 
 MeiMei の NotebookLM 図書館長を追加した。作者の記事2本から、ちびキャラの設定画、名前入りの集合絵、等身大の設定カードなど5点を確認。原寸 PNG と Chrome が受け取った WebP の SHA-256 をそれぞれ記録した。このファミリーは作者4名・12点となり、各原画にリンクしている。個別の転載とアイコン加工の許諾は確認待ち。[キャラクター図鑑](https://selinlee.github.io/ai-moe-atlas/ja/characters/mei-notebooklm-chief-librarian/#creator-gallery) · [画像別の確認記録](../content/research/2026-12-26/notebook-creator-sources.json)
