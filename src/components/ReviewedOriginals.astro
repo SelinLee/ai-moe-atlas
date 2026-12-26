@@ -1,0 +1,195 @@
+---
+import type { Locale } from '../lib/i18n';
+import { cc, checked, reviewUrl, type OriginalReview } from '../lib/creator-originals';
+
+interface Props { review: OriginalReview; lang: Locale }
+const { review, lang } = Astro.props;
+const s = {
+  zh: {
+    title: '高清原图与逐图授权', checked: '核验', artist: '角色设计', publisher: '发布者',
+    terms: '作者授权说明', notes: '署名与许可', design: '设计依据', record: '完整核验记录', prefix: '标识条款',
+    grant: '作者允许在其权利范围内署名、非商业转载。改编须注明改动并以相同许可共享。商标权另计。',
+    external: '仅链接作者原图', full: '原图 PNG', evidence: '图件依据', bytes: '字节',
+    alt: '发布者说明图像由 ChatGPT 生成，可下载使用。未明确允许本站转载或打包。此版本单独核验。',
+    old: '作者在 v1.13.1 替换了以下四张图。这里保留旧版出处，现行图集见上方。',
+    pixiv: '沿用 Pixiv 页码，13 张原件均已比对', views: '三视图', notesArt: '补充设定',
+    fantasy: '奇幻', tech: '科技', standard: '标准立绘', small: '小形态立绘', large: '大形态立绘', chibi: 'Q 版', avatar: '头像',
+    perFile: '授权与校验值', status: '站内展示及转载待确认', sourceFiles: '查看完整图集',
+    corrected: '作者修正的主页', turnarounds: '快速定位', copied: '已复制', copy: '复制署名', error: '请手动复制上方文字',
+    credit: '署名参考', modify: '如有修改，请补充修改内容。署名不替代其他权利人的许可。',
+  },
+  en: {
+    title: 'Full-size originals and permissions', checked: 'Checked', artist: 'Design', publisher: 'Publisher',
+    terms: 'Artist’s terms', notes: 'Credit and license', design: 'Design notes', record: 'Full review record', prefix: 'Brand terms',
+    grant: 'The artist’s rights are licensed for noncommercial use with attribution. Mark changes and share adaptations under the same license. Trademark rights are separate.',
+    external: 'External originals only', full: 'Original PNG', evidence: 'File evidence', bytes: 'bytes',
+    alt: 'The publisher identifies these as ChatGPT-generated images and mentions download and use. Permission for the atlas to republish or package them remains unconfirmed. These designs have their own terms.',
+    old: 'The artist replaced these four files in v1.13.1. The current gallery is above.',
+    pixiv: 'All 13 files match the Pixiv originals and follow the same page order', views: 'Turnaround', notesArt: 'Design sheet',
+    fantasy: 'Fantasy', tech: 'Tech', standard: 'Standard portrait', small: 'Small form', large: 'Large form', chibi: 'Chibi', avatar: 'Avatar',
+    perFile: 'Rights and checksum', status: 'Display and republication unconfirmed', sourceFiles: 'Full gallery',
+    corrected: 'Profile correction', turnarounds: 'Jump to', copied: 'Copied', copy: 'Copy credit', error: 'Copy the text above manually',
+    credit: 'Suggested credit', modify: 'Describe any changes you make. Other rights may require separate permission.',
+  },
+  ja: {
+    title: '原寸画像と各作品の利用条件', checked: '確認日', artist: 'キャラクターデザイン', publisher: '公開者',
+    terms: '作者の利用条件', notes: 'クレジットと許諾', design: 'デザインの根拠', record: '確認記録の全文', prefix: '標章の規定',
+    grant: '作者が許諾できる範囲で、クレジットを表示して非営利で利用できます。変更を明記し、翻案は同じ条件で公開してください。商標権は別途確認が必要です。',
+    external: '原画への外部リンクのみ', full: '原寸 PNG', evidence: '個別の根拠', bytes: 'バイト',
+    alt: '公開者は ChatGPT で生成した画像をダウンロードして使えると説明しています。当サイトでの転載や一括配布の許可は未確認です。この版の利用条件は別に確認しています。',
+    old: '作者は v1.13.1 でこの4点を差し替えました。現行の原画は上にあります。',
+    pixiv: '全13点の原画が Pixiv 版と一致し、掲載順も同じです', views: '三面図', notesArt: '補足設定',
+    fantasy: 'ファンタジー', tech: 'テクノロジー', standard: '標準の立ち絵', small: '小型の立ち絵', large: '大型の立ち絵', chibi: 'ちびキャラ', avatar: 'アイコン',
+    perFile: '許諾とハッシュ値', status: 'サイトへの掲載・転載は未確認', sourceFiles: '作品一覧',
+    corrected: '作者によるリンク訂正', turnarounds: 'ページ内移動', copied: 'コピーしました', copy: 'クレジットをコピー', error: '上の文を手動でコピーしてください',
+    credit: 'クレジット例', modify: '変更した点は追記してください。他の権利者の許可が必要な場合があります。',
+  },
+}[lang];
+const text:Record<string, string> = {...s, notes: s.notesArt};
+const out = {target: '_blank', rel: 'noopener noreferrer'};
+const current = review.editions[0];
+const views = current.files.filter(f => f.kind === 'views');
+const pageNumber = (index:number) => String(index).padStart(2, '0');
+---
+<section class="review" aria-label={s.title}>
+  {review.editions.map(edition => <details class="panel edition" id={edition.current ? 'creator-gallery' : 'creator-' + edition.id}
+    data-edition={edition.id} open={edition.current}>
+    <summary>
+      <span>{edition.current ? s.title : edition.title?.[lang]}</span>
+      <span class="pill">{edition.files.length}</span>
+    </summary>
+    <div class="context">
+      <div class="credit">
+        <span>{edition.separate ? s.publisher : s.artist} <a href={edition.profile} {...out}>{edition.publisher} ↗</a></span>
+        {!edition.separate && <a href={cc} {...out}>CC BY-NC-SA 4.0 ↗</a>}
+        <span>{s.checked} <time datetime={checked}>{checked}</time></span>
+      </div>
+      <p>{edition.separate ? s.alt : s.grant}</p>
+      {edition.id === 'previous' && <p>{s.old}</p>}
+      {!edition.separate && <p class="scope" data-mark-scope>{review.scope[lang]}</p>}
+      <div class="evidence">
+        <a data-grant href={edition.grant} {...out}>{s.notes} ↗</a>
+        {edition.terms && <a href={edition.terms} {...out}>{s.terms} ↗</a>}
+        {edition.correction && <a data-correction href={edition.correction} {...out}>{s.corrected} ↗</a>}
+        <a href={edition.design} {...out}>{s.design} ↗</a>
+        {!edition.separate && review.policies.map(policy =>
+          <a data-policy href={policy.url} {...out}>{policy.name} · {s.prefix} ↗</a>)}
+      </div>
+    </div>
+    {edition.current && <nav class="shortcuts" aria-label={s.turnarounds}>
+      <span>{s.turnarounds}</span>
+      {views.map(f => <a href={'#'+f.id}>{text[f.variant!]} · {s.views} ↓</a>)}
+      {review.editions.slice(1).map(e => <a href={'#' + e.files[0].id}>{e.title?.[lang]} ↓</a>)}
+    </nav>}
+    <div class="section-meta">
+      <span>{s.external}</span>
+      {edition.current && <a href={review.gallery.url} {...out}>{review.gallery.source === 'pixiv' ? s.pixiv : s.sourceFiles} ↗</a>}
+    </div>
+    <ol>
+      {edition.files.map(f => {
+        const title = f.label?.[lang] ?? ((f.variant ? text[f.variant] + ' · ' : '') + text[f.kind!]);
+        const credit = [
+          (edition.separate ? s.publisher : s.artist) + ' · @' + edition.publisher + '  ' + edition.profile,
+          decodeURI(f.publication).replaceAll(' ', '%20'),
+          ...(edition.separate ? [] : ['CC BY-NC-SA 4.0  https://creativecommons.org/licenses/by-nc-sa/4.0/']),
+        ].join('\n');
+        return <li id={f.id} data-artwork-kind={f.kind} data-original-record>
+          <div class="row">
+            <a href={f.link} {...out} data-gallery-page={edition.current ? f.number : undefined} data-file-page>
+              <b>{pageNumber(f.number)}</b> {title} ↗
+            </a>
+            <small>{f.width} × {f.height}</small>
+          </div>
+          <p data-visible-mark>{f.location[lang]}</p>
+          <div class="actions">
+            <a data-publisher-png href={f.original} {...out} aria-label={title+' · '+s.full}>{s.full} ↗</a>
+            <details class:list={["file-rights", {"gallery-hashes": edition.current}]}>
+              <summary aria-label={title+' · '+s.perFile}>{s.perFile}</summary>
+              <div>
+                <strong>{s.status}</strong>
+                <a href={f.grant} {...out} data-file-credit>{edition.publisher} · {edition.separate ? s.evidence : 'CC BY-NC-SA 4.0'} ↗</a>
+                <small>{f.bytes.toLocaleString(lang)} {s.bytes} · SHA-256</small>
+                <code>{f.sha256}</code>
+                <details class="attribution">
+                  <summary>{s.credit}</summary>
+                  <pre dir="ltr">{credit}</pre>
+                  <button type="button" hidden data-copy-attribution data-done={s.copied} data-failed={s.error}>{s.copy}</button>
+                  <span role="status"></span>
+                  <small>{s.modify}</small>
+                </details>
+              </div>
+            </details>
+          </div>
+        </li>;
+      })}
+    </ol>
+    <footer><a href={reviewUrl} {...out}>{s.record} · JSON ↗</a></footer>
+  </details>)}
+</section>
+
+<style>
+  .review { margin: 1.5rem 0; }
+  .edition { margin-block: .8rem; scroll-margin-block: 1rem; }
+  summary { cursor: pointer; font-weight: 650; }
+  .edition > summary { font-size: 1.15rem; }
+  .edition > summary span { margin-inline-start: .25rem; }
+  .context { margin-block: 1rem; padding: 1rem 1.15rem; border-radius: .8rem; background: var(--page); }
+  .context p, .review li p { margin-block: .35rem; line-height: 1.65; }
+  .context .scope { color: var(--text); }
+  .credit, .evidence, .shortcuts, .row, .section-meta {
+    display: flex; align-items: baseline; gap: .4rem 1rem; flex-wrap: wrap;
+  }
+  .review a { color: var(--green); font-weight: 600; }
+  .review a:is(:hover, :focus-visible) { text-decoration: underline; text-underline-offset: .2em; }
+  .credit { font-size: .88rem; }
+  .credit > span:last-child { margin-inline-start: auto; font-size: .8rem; color: var(--muted); }
+  .evidence { font-size: .85rem; margin-block-start: .6rem; }
+  .shortcuts { font-size: .88rem; margin-bottom: 1.25rem; gap: .55rem; align-items: center; }
+  .shortcuts a, .actions > a { padding: .45rem .7rem; border-radius: .55rem; background: var(--mint); }
+  .section-meta { justify-content: space-between; font-size: .84rem; margin: 1rem 0 .65rem; color: var(--muted); }
+  ol { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 23rem),1fr)); list-style: none; margin: 0; padding: 0; gap: .75rem; align-items: start; }
+  li { border: 1px solid var(--border); border-radius: .8rem; padding: .9rem 1rem; min-width: 0; scroll-margin-top: 1.75rem; }
+  li:target { outline: 2px solid var(--green); outline-offset: 2px; background: var(--page); }
+  .row { justify-content: space-between; gap: .25rem; font-size: .97rem; }
+  .row b { font-size: .82rem; margin-inline-end: .35rem; }
+  small, b, time { color: var(--muted); font-variant-numeric: tabular-nums; }
+  .row small { white-space: nowrap; }
+  .actions { position: relative; margin-top: .65rem; font-size: .83rem; }
+  .actions > a { position: absolute; inset-inline-start: 0; top: 0; }
+  .file-rights > summary { text-align: end; padding-block: .45rem; margin-inline-start: 8rem; }
+  .file-rights div { display: grid; gap: .35rem; margin-top: .6rem; padding-top: .75rem; border-top: 1px solid var(--border); }
+  .file-rights code { font-size: .8rem; overflow-wrap: anywhere; user-select: all; }
+  .file-rights small { font-size: .78rem; }
+  .attribution { margin-top: .25rem; color: var(--muted); }
+  .attribution pre { background: var(--page); border-radius: .5rem; padding: .65rem; white-space: pre-wrap; overflow-wrap: anywhere; font-size: .79rem; line-height: 1.6; color: var(--text); user-select: all; }
+  .attribution button { border: 1px solid var(--border); background: var(--surface); color: var(--green); padding: .45rem .65rem; border-radius: .55rem; cursor: pointer; }
+  .attribution span { margin-inline-start: .5rem; }
+  .attribution small { display: block; margin-top: .4rem; }
+  footer { margin-block-start: 1.1rem; font-size: .85rem; }
+  @media (max-width: 610px) {
+    .edition { padding: 1rem; }
+    .context, li { padding: .75rem; }
+    .credit > span:last-child { margin-inline-start: 0; }
+    .shortcuts > span { width: 100%; }
+    .row { flex-direction: column; }
+    .file-rights > summary { margin-inline-start: 0; text-align: start; }
+    .actions > a { display: inline-block; position: static; }
+  }
+</style>
+
+<script>
+  if (navigator.clipboard?.writeText) {
+    document.querySelectorAll<HTMLButtonElement>('[data-copy-attribution]').forEach(button => {
+      button.hidden = false;
+      button.addEventListener('click', async () => {
+        const message = button.nextElementSibling!;
+        try {
+          await navigator.clipboard.writeText(button.previousElementSibling!.textContent!);
+          message.textContent = button.dataset.done!;
+        } catch {
+          message.textContent = button.dataset.failed!;
+        }
+      });
+    });
+  }
+</script>

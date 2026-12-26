@@ -6,7 +6,31 @@
 
 Collect one existing, traceable image that can be displayed for each AI before expanding asset variants. A site default is not an official, exclusive or universally accepted design.
 
-**December 25, 2026 · 33 of 61 AI families have a representative ready for display and download. The other 28 have candidates.** [Current coverage](https://selinlee.github.io/ai-moe-atlas/en/models/)
+**December 26, 2026 · 33 of 61 AI families have a representative ready for display and download. The other 28 have candidates.** [Current coverage](https://selinlee.github.io/ai-moe-atlas/en/models/)
+
+<a id="originals-20261226"></a>
+### Turnarounds and artwork permissions
+
+We checked 165 originals across ten families. The 130 current images include 20 turnarounds. The file totals also include 13 early Wan images, four superseded Nemotron files, three Christmas specials and 15 independent MAI and Nemotron images from larcgpt. Dimensions are in original pixels.
+
+| Family and originals | Files | Current turnaround size | Detail reviewed | Source |
+|---|---:|---|---|---|
+| [Amazon Ergo](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-amazon-ergo-rail-conductor/#creator-gallery) | 14 | 3000 × 1950 | Smile on cap and train | [AWS](https://aws.amazon.com/trademark-guidelines/) |
+| [Nanbeige](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-nanbeige-ink-architect/#creator-gallery) | 13 | 3000 × 1950 | Five-column buckle. Only an indexed excerpt of the terms was accessible. | [Nanbeige](https://stardustlm.zhipin.com/agreement/protocol) |
+| [ACE Music](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-ace-music/#creator-gallery) | 13 | 3000 × 1950 | ac/e badge on the clothing | [ACE Music](https://acemusic.ai/press/) |
+| [HappyWan](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-happywan-shadow-lantern/#creator-gallery) | 26 | 3000 × 1950 | Starburst and the original Wan hairpin | [HappyWan](https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20261201155716641/20261201155716641.html) · [Wan](https://terms.alicdn.com/legal-agreement/terms/common_product_agreement/20230829115805343/20230829115805343.html) |
+| [Kling](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-kling/#creator-gallery) | 13 | 3000 × 1950 | Camera hair clip and gradient ring | [Kling AI](https://klingai.com/docs/user-policy) |
+| [Mercury](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-mercury-silver-racer/#creator-gallery) | 13 | 3000 × 1950 | Checkered sphere in the orbital ring | [Inception](https://www.inceptionlabs.ai/docs/terms-of-use) |
+| [Microsoft MAI](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-mai-dual-forms/#creator-gallery) | 22 | 2460 × 1714 | Four-pane symbol in the prop panel | [Microsoft](https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks) |
+| [MiniCPM](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-minicpm-stargazer/#creator-gallery) | 13 | 3000 × 1950 | Bricks on the scarf and starburst on equipment | [OpenBMB / MiniCPM](https://raw.githubusercontent.com/OpenBMB/MiniCPM/29148046773a8a083a690323479c9636fbdffc4e/LICENSE) |
+| [NVIDIA Nemotron](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-nemotron-dual-forms/#creator-gallery) | 23 | 2640 × 1620 | Eye symbol on turbine or mechanical snake | [NVIDIA](https://www.nvidia.com/en-us/about-nvidia/legal-info/logo-brand-usage/) |
+| [FLUX](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-flux/#creator-gallery) | 15 | 3000 × 1950 | BFL triangle on collar or strap | [Black Forest Labs](https://bfl.ai/brand) |
+
+The [artist’s terms](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L17-L20) cover the rights held by 甶丶 under CC BY-NC-SA 4.0 and distinguish third-party marks. The terms count 25 characters and the inventory counts 26. We checked the [FLUX credit and grant](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E8%A7%92%E8%89%B2/flux/%E8%AE%BE%E5%AE%9A.md?plain=1#L5-L6) separately and used the [corrected artist profile](https://github.com/fuzhu-ai-chan/ai-chan-designs/commit/973fc929e3541f5e68c2d8dac54de154db6cab3c) for early work. The [larcgpt download note](https://github.com/larcgpt/ai-model-musume/blob/8899faddadb58f639722eb1db2e1e6458893246b/README.md?plain=1#L107-L109) does not explicitly allow the atlas to republish these files. All images link to their publishers. No new copies or packs are hosted here.
+
+[File review records](../content/research/2026-12-26/creator-originals.json)
+
+### Earlier reviews
 
 - The [Gemini v1.58](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-gemini/#related-revision) and [Claude v1.59](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-claude/#related-revision) galleries link to 20 individual portraits and five lineups, with five earlier records preserved. ZipZipPipe designed the characters and 甶丶 drew the adaptations. Model names and groupings follow the artist’s interpretation. These works are linked separately from the download packs. [Dimensions, SHA-256 checksums and artist notes](../content/research/2026-12-25/fuh-gemini-claude-derivative-revisions.json).
 - Filter families by artist, character, review status or turnaround source. There are [25 downloadable turnarounds in 13 families](https://selinlee.github.io/ai-moe-atlas/en/models/?views=local) and [24 turnarounds on the artist’s pages for 12 other families](https://selinlee.github.io/ai-moe-atlas/en/models/?views=external). These counts cover individually identified three-view originals. Front/back pairs, supplementary notes and generated reference sheets are separate.

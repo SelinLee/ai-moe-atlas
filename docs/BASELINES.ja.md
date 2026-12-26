@@ -6,7 +6,31 @@
 
 各 AI について、出典が明確で表示できる既存画像をまず一枚集めてから、素材を増やします。サイトの標準表示は公式・唯一・広く認定されたデザインという意味ではありません。
 
-**2026年12月25日 · AI 61組のうち33組に表示・ダウンロード可能な代表画像があり、残り28組に候補があります。** [現在の一覧](https://selinlee.github.io/ai-moe-atlas/ja/models/)
+**2026年12月26日 · AI 61組のうち33組に表示・ダウンロード可能な代表画像があり、残り28組に候補があります。** [現在の一覧](https://selinlee.github.io/ai-moe-atlas/ja/models/)
+
+<a id="originals-20261226"></a>
+### 三面図と原画の利用条件
+
+10組の原画165点を確認しました。現行版130点のうち20点が三面図です。表の点数には初代の万相13点、差し替え前の Nemotron 4点、クリスマス限定3点、larcgpt が公開した MAI と Nemotron の別作品15点を含みます。寸法は原画のピクセル数です。
+
+| ファミリーと原画 | 点数 | 現行の三面図の寸法 | 確認箇所 | 根拠 |
+|---|---:|---|---|---|
+| [Amazon Ergo](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-amazon-ergo-rail-conductor/#creator-gallery) | 14 | 3000 × 1950 | 帽章と列車のスマイル | [AWS](https://aws.amazon.com/trademark-guidelines/) |
+| [Nanbeige](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-nanbeige-ink-architect/#creator-gallery) | 13 | 3000 × 1950 | 帯留めの五本柱。規約は検索結果の抜粋のみ確認 | [Nanbeige](https://stardustlm.zhipin.com/agreement/protocol) |
+| [ACE Music](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-ace-music/#creator-gallery) | 13 | 3000 × 1950 | 衣装の ac/e バッジ | [ACE Music](https://acemusic.ai/press/) |
+| [HappyWan](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-happywan-shadow-lantern/#creator-gallery) | 26 | 3000 × 1950 | 光芒と旧版の万相の髪飾り | [HappyWan](https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20261201155716641/20261201155716641.html) · [Wan](https://terms.alicdn.com/legal-agreement/terms/common_product_agreement/20230829115805343/20230829115805343.html) |
+| [Kling](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-kling/#creator-gallery) | 13 | 3000 × 1950 | カメラ型の髪飾りとグラデーションのリング | [Kling AI](https://klingai.com/docs/user-policy) |
+| [Mercury](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-mercury-silver-racer/#creator-gallery) | 13 | 3000 × 1950 | 頭上の軌道にある市松模様の球 | [Inception](https://www.inceptionlabs.ai/docs/terms-of-use) |
+| [Microsoft MAI](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-mai-dual-forms/#creator-gallery) | 22 | 2460 × 1714 | 小道具欄の四色の窓 | [Microsoft](https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks) |
+| [MiniCPM](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-minicpm-stargazer/#creator-gallery) | 13 | 3000 × 1950 | マフラーのれんがと装備の星 | [OpenBMB / MiniCPM](https://raw.githubusercontent.com/OpenBMB/MiniCPM/29148046773a8a083a690323479c9636fbdffc4e/LICENSE) |
+| [NVIDIA Nemotron](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-nemotron-dual-forms/#creator-gallery) | 23 | 2640 × 1620 | 風車や機械の蛇の目のマーク | [NVIDIA](https://www.nvidia.com/en-us/about-nvidia/legal-info/logo-brand-usage/) |
+| [FLUX](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-flux/#creator-gallery) | 15 | 3000 × 1950 | 襟元やストラップの BFL の三角形 | [Black Forest Labs](https://bfl.ai/brand) |
+
+[作者の規定](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L17-L20)では、甶丶が許諾できる部分に CC BY-NC-SA 4.0 を適用し、第三者の標章を区別しています。規定は25人、一覧は26人のため、[FLUX のクレジットと許諾](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E8%A7%92%E8%89%B2/flux/%E8%AE%BE%E5%AE%9A.md?plain=1#L5-L6)を個別に確認しました。旧稿には[作者が訂正したプロフィール](https://github.com/fuzhu-ai-chan/ai-chan-designs/commit/973fc929e3541f5e68c2d8dac54de154db6cab3c)を採用しています。[larcgpt のダウンロードに関する説明](https://github.com/larcgpt/ai-model-musume/blob/8899faddadb58f639722eb1db2e1e6458893246b/README.md?plain=1#L107-L109)では当サイトへの転載許諾を確認できませんでした。原画は公開元へのリンクにとどめ、新たな画像や素材集は配布していません。
+
+[各ファイルの確認記録](../content/research/2026-12-26/creator-originals.json)
+
+### これまでの更新
 
 - [Gemini v1.58](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-gemini/#related-revision) と [Claude v1.59](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-claude/#related-revision) の立ち絵20点と比較図5点を確認し、以前の版の記録5件も残しました。原案は ZipZipPipe、二次創作は甶丶です。モデル名と分類は作者の創作設定に従います。各作品は作者の原図へのリンクのみで、配布パックには含まれません。[各ファイルの寸法、SHA-256、作者の説明](../content/research/2026-12-25/fuh-gemini-claude-derivative-revisions.json)。
 - 作者、キャラクター、確認状況、三面図の入手先で絞り込めます。13組の [三面図25点をダウンロード](https://selinlee.github.io/ai-moe-atlas/ja/models/?views=local) でき、別の12組の [三面図24点は作者のページ](https://selinlee.github.io/ai-moe-atlas/ja/models/?views=external) で閲覧できます。三面図と確認できた原画のみを集計し、前後図、補足設定、当サイトの生成資料は別に扱います。

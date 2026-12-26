@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### December 26, 2026 · Turnarounds and artwork permissions
+
+We verified dimensions, SHA-256, publisher and permission evidence for 165 originals in ten families. The 20 current turnarounds remain separate from other editions. Each file now links to its source, credit and review. Mark or republication permissions remain unconfirmed.
+
+[Originals](https://selinlee.github.io/ai-moe-atlas/en/models/?state=candidate&views=external) · [Family reviews](BASELINES.en.md#originals-20261226) · [File review records](../content/research/2026-12-26/creator-originals.json)
+
 ### Homepage character spotlight
 
 The [homepage](https://selinlee.github.io/ai-moe-atlas/en/) draws three characters from different AI families on each visit, favoring different artists. The initial selection covers 44 designs across 33 families. New designs join automatically once they have a local preview and approval for featured display. Select the artwork to see its record, credits and terms.

@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-26 · 三视图与原图授权核验
+
+10 个家族的 165 张原图已核对尺寸、SHA-256、发布者与授权依据。现行三视图 20 张，其他版本独立列出。角色页可逐张查看原件、标识位置和署名。第三方标识或转载条件仍待确认，全部保留发布者直链。
+
+[原图入口](https://selinlee.github.io/ai-moe-atlas/zh/models/?state=candidate&views=external) · [家族与逐图说明](BASELINES.zh.md#originals-20261226) · [逐图核验记录](../content/research/2026-12-26/creator-originals.json)
+
 ### 首页角色精选
 
 [首页](https://selinlee.github.io/ai-moe-atlas/zh/)每次打开时随机展示三个不同家族的角色，优先选择不同作者。首批可选 44 个形象，覆盖 33 个家族。后续有本地预览且通过首页展示审核的形象会自动加入。点击大图可查角色档案、署名和使用条件。

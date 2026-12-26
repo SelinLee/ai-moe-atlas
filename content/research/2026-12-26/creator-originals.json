@@ -1,0 +1,3244 @@
+{
+  "reviewedAt": "2026-12-26",
+  "method": "Original files fetched from pinned GitHub repositories. Git blob IDs, PNG dimensions and SHA-256 verified. Primary and earlier sets also matched against the publisher’s inventories. All 165 PNGs decoded in isolated Google Chrome and visually checked without retouching, cropping or resampling the originals.",
+  "display": "unconfirmed",
+  "redistribution": "unconfirmed",
+  "catalog": "source-only",
+  "sources": {
+    "primary": {
+      "publisher": "甶丶",
+      "profile": "https://space.bilibili.com/1758596086",
+      "repository": "fuzhu-ai-chan/ai-chan-designs",
+      "commit": "874d3e4feff948e115680020245dbe70b9fcb577",
+      "version": "v1.59",
+      "artworkLicense": "CC BY-NC-SA 4.0",
+      "documents": [
+        {
+          "path": "CHANGELOG.md",
+          "bytes": 144523,
+          "sha256": "ffac9ef5a9e2c87a59c9502a387cce0d9d5dd3b05acddbe16da6b0991c53f5b9",
+          "gitBlobSha": "01574e800ad94e91344c133b6e51b91de9741950",
+          "observedAt": "2026-12-25T17:21:19.018Z",
+          "transport": "headless-google-chrome"
+        },
+        {
+          "path": "LICENSE",
+          "bytes": 19018,
+          "sha256": "600ca4e25fe11762b75a97e714707fab48bb778374e92d24c6ca068791661c11",
+          "gitBlobSha": "baee873b679e36a4123c83b8a29e0fb17fad14eb",
+          "observedAt": "2026-12-25T17:21:18.806Z",
+          "transport": "headless-google-chrome"
+        },
+        {
+          "path": "README.md",
+          "bytes": 23312,
+          "sha256": "9c6af9daec27b0c45688af8acdaf8517a05dd64705050b31558418df0eb479fc",
+          "gitBlobSha": "3d48d0e9e419e6766e539657a36e4cf1d40fc4f0",
+          "observedAt": "2026-12-25T17:21:18.776Z",
+          "transport": "headless-google-chrome"
+        },
+        {
+          "path": "_md5.txt",
+          "bytes": 62508,
+          "sha256": "c5a92f6a5cae6ac11eb85707f14f6c566aa68b38b3474a3c270e6ad9101146e7",
+          "gitBlobSha": "e3a57749d4e0899ffa37709e32eb3927af88a72d",
+          "observedAt": "2026-12-25T17:21:18.943Z",
+          "transport": "headless-google-chrome"
+        },
+        {
+          "path": "_清单.json",
+          "bytes": 158054,
+          "sha256": "c85760046652abe9bdd82a6938d210fe4a27e1d540ca42164e997f21b22909f6",
+          "gitBlobSha": "e130eb210100799e4670c3c181a499234b957450",
+          "observedAt": "2026-12-25T17:21:20.870Z",
+          "transport": "github-git-blob",
+          "rawVerifiedAt": "2026-12-25T17:32:38.511Z"
+        },
+        {
+          "path": "版权与授权.md",
+          "bytes": 9917,
+          "sha256": "df80304216648257b52680fbefd4713d322467a8a6bc234690b273100fa368ed",
+          "gitBlobSha": "f9b84c1e119418a5abc6d60e31cc756eda4dfe0e",
+          "observedAt": "2026-12-25T17:21:19.446Z",
+          "transport": "headless-google-chrome"
+        },
+        {
+          "path": "角色/acemusic/设定.md",
+          "bytes": 8607,
+          "sha256": "d21915ec4ce1f9c54888098810c2c83f36cf864f55acf9e4a5649d6da6f073d2",
+          "gitBlobSha": "e4dcbf9ac56ed7d9e4e18ff0b799919c473c0a1f",
+          "observedAt": "2026-12-25T17:21:19.443Z",
+          "transport": "headless-google-chrome"
+        },
+        {
+          "path": "角色/ergo/设定.md",
+          "bytes": 6810,
+          "sha256": "4c9e12d303d57e5edfa84fcfc5bbf22670744e50464ab8425542b9076e7cddde",
+          "gitBlobSha": "82ca37fb792eccee9afd1c160db84c30cd522b63",
+          "observedAt": "2026-12-25T17:21:19.648Z",
+          "transport": "headless-google-chrome"
+        },
+        {
+          "path": "角色/flux/设定.md",
+          "bytes": 9469,
+          "sha256": "386e20e22e8a1223374fd218954cc0c4ae71f0d20b6b6768ea5405023c06f269",
+          "gitBlobSha": "5d5d87b18e044688b31ec13189458958f3a8cc28",
+          "observedAt": "2026-12-25T17:21:20.077Z",
+          "transport": "headless-google-chrome"
+        },
+        {
+          "path": "角色/kling/设定.md",
+          "bytes": 7554,
+          "sha256": "848f13e0d119d5e4c371db3d95d88731239a6c0d5dcee778ada6045c2524cd28",
+          "gitBlobSha": "542e49b2ad2dc0ad92e45f6fd43230925e7ebe81",
+          "observedAt": "2026-12-25T17:21:20.000Z",
+          "transport": "headless-google-chrome"
+        },
+        {
+          "path": "角色/mai/设定.md",
+          "bytes": 2919,
+          "sha256": "8ccd3d42ab6a77a19ec43abb5ea60cbeb2465242e3a12ddde0374cae32eaf26c",
+          "gitBlobSha": "989871889edf04ce80b03dcb426b3233179c3cc2",
+          "observedAt": "2026-12-25T17:21:20.157Z",
+          "transport": "headless-google-chrome"
+        },
+        {
+          "path": "角色/mercury/设定.md",
+          "bytes": 4890,
+          "sha256": "0f90840cbffdf530eb9431ce91c45df51f89b9f29debf1f4f05518ec758b0e94",
+          "gitBlobSha": "3bf1c2b171a0fab401457564267379b8d1752676",
+          "observedAt": "2026-12-25T17:21:20.660Z",
+          "transport": "headless-google-chrome"
+        },
+        {
+          "path": "角色/minicpm/设定.md",
+          "bytes": 6391,
+          "sha256": "951b43022a44fdda550ab46c551147fc6ab94404ab707c9e3851a3474834f91e",
+          "gitBlobSha": "4fd6dbafe666ca7288a8908bb5addaf646848355",
+          "observedAt": "2026-12-25T17:21:20.655Z",
+          "transport": "headless-google-chrome"
+        },
+        {
+          "path": "角色/nanbeige/设定.md",
+          "bytes": 8469,
+          "sha256": "4a2d1b8ac1dff11bd86bf3d85962492fec6c269e23985ca734d28540ec3e5412",
+          "gitBlobSha": "318aed63e82999edcf0683322ca8b86266ae1a72",
+          "observedAt": "2026-12-25T17:21:20.782Z",
+          "transport": "headless-google-chrome"
+        },
+        {
+          "path": "角色/nemotron/设定.md",
+          "bytes": 4659,
+          "sha256": "9925e1c63e9e26a646dafe032532a286eb5fd3562e7e69a428c8413280961cf7",
+          "gitBlobSha": "81bf9462ef817364689198e7d4d2d2743abd6fdd",
+          "observedAt": "2026-12-25T17:21:21.273Z",
+          "transport": "headless-google-chrome"
+        },
+        {
+          "path": "角色/wan/设定.md",
+          "bytes": 7460,
+          "sha256": "d2dd334af5ca0c7d0cf90d3b1d04cc3d1495c3e6278230a0cee3a30d0b5abc4f",
+          "gitBlobSha": "eba5ee57b241379339f6f2ae8b28e3d95ed3255f",
+          "observedAt": "2026-12-25T17:21:21.196Z",
+          "transport": "headless-google-chrome"
+        },
+        {
+          "path": "限定皮肤区/README.md",
+          "bytes": 1871,
+          "sha256": "62d80e0fdc18f411d61dd1a43c31dfe1ff3a832575d0e35055a233c0fc6d680f",
+          "gitBlobSha": "c97c7b3f109e1bc0cc0b817662697484b1f77947",
+          "observedAt": "2026-12-25T17:22:56.795Z",
+          "transport": "headless-google-chrome"
+        },
+        {
+          "path": "限定皮肤区/圣诞节_2026/说明.md",
+          "bytes": 10925,
+          "sha256": "704bc7de3a83336941bd954f3a848642e4515cec91bff8d2e9e6d7e1943584c3",
+          "gitBlobSha": "8ef10f18d31e4da12e2818f20b9110fc58ed1234",
+          "observedAt": "2026-12-25T17:22:58.231Z",
+          "transport": "headless-google-chrome"
+        }
+      ]
+    },
+    "earlier": {
+      "publisher": "甶丶",
+      "profile": "https://space.bilibili.com/1758596086",
+      "repository": "fuzhu-ai-chan/ai-chan-designs",
+      "commit": "ad4e6e41b5d497b20bff145932c1093eb3ac6917",
+      "version": "v1.13",
+      "artworkLicense": "CC BY-NC-SA 4.0",
+      "supersededAt": "8ab02ec9823d9da92b5616452c3e84d86f5aa8db",
+      "profileCorrection": {
+        "commit": "973fc929e3541f5e68c2d8dac54de154db6cab3c",
+        "recordedAt": "2026-12-18T04:19:18Z",
+        "document": "版权与授权.md",
+        "gitBlobSha": "1b58118b76d2d5efcf7116a48ae41ef5205c740c"
+      },
+      "documents": [
+        {
+          "path": "_md5.txt",
+          "bytes": 21845,
+          "sha256": "94ea8842473241e769612b36cbe0d9b88c5702414ba8f4b9aff4fe11e935a58a",
+          "gitBlobSha": "30e49f1c97448ff7dc9b0088bee838c72057a3d2",
+          "observedAt": "2026-12-25T17:28:02.820Z",
+          "transport": "headless-google-chrome"
+        },
+        {
+          "path": "_清单.json",
+          "bytes": 53042,
+          "sha256": "5fa2320a0dbc50af45735bfc9c37151d8872f0f4755b2b5e4937c9fd0f25b113",
+          "gitBlobSha": "0ca7b23d1d51dd7cf071c8f944c27d798dac1e1d",
+          "observedAt": "2026-12-25T17:28:02.827Z",
+          "transport": "headless-google-chrome"
+        },
+        {
+          "path": "版权与授权.md",
+          "bytes": 3790,
+          "sha256": "50b17ef47d1ffb316624abc5b8972314281dad431631f89b1bcf00ec91d580eb",
+          "gitBlobSha": "99c0cdd2dea890a599b933752dbc43b904e0aaf8",
+          "observedAt": "2026-12-25T17:28:02.756Z",
+          "transport": "headless-google-chrome"
+        },
+        {
+          "path": "角色/nemotron/设定.md",
+          "bytes": 4659,
+          "sha256": "9925e1c63e9e26a646dafe032532a286eb5fd3562e7e69a428c8413280961cf7",
+          "gitBlobSha": "81bf9462ef817364689198e7d4d2d2743abd6fdd",
+          "observedAt": "2026-12-25T17:28:05.760Z",
+          "transport": "headless-google-chrome"
+        }
+      ]
+    },
+    "separate": {
+      "publisher": "larcgpt",
+      "profile": "https://github.com/larcgpt",
+      "repository": "larcgpt/ai-model-musume",
+      "commit": "8899faddadb58f639722eb1db2e1e6458893246b",
+      "artworkLicense": "download-and-use-statement",
+      "documents": [
+        {
+          "path": "README.md",
+          "bytes": 7589,
+          "sha256": "b20fdeb122de8db9b9fc101cb42d8566e742a8c3d6a654119af3b8b540f57695",
+          "gitBlobSha": "7ac6905d312d5ddcb495fcff92c7783590f40c7e",
+          "observedAt": "2026-12-25T17:33:34.447Z",
+          "transport": "headless-google-chrome"
+        },
+        {
+          "path": "settings.md",
+          "bytes": 48120,
+          "sha256": "f32da98775616fb2180b3cdcf51652602a9224f700e9affb8f58ba5b9842378f",
+          "gitBlobSha": "61c65f72dd15c940736d1063f201e37144366ed9",
+          "observedAt": "2026-12-25T17:33:35.172Z",
+          "transport": "headless-google-chrome"
+        }
+      ]
+    }
+  },
+  "licenseText": {
+    "name": "CC BY-NC-SA 4.0",
+    "section": "§ 2(b)(2)",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.en",
+    "observedAt": "2026-12-25T17:30:31.871Z",
+    "sha256": "3668d8116dc421ffcab4f469191e1077fe5ab2791f3212b249c5fa4cbfc4277e",
+    "bytes": 53658,
+    "visibleTextSha256": "c75f167503b82cd75e38688087f48a9cc80e0f6766ff8fcf2d7a742cafea7709",
+    "evidence": "full-page"
+  },
+  "policySources": {
+    "ergo": {
+      "name": "AWS",
+      "section": "§§ 2, 13",
+      "url": "https://aws.amazon.com/trademark-guidelines/",
+      "observedAt": "2026-12-25T17:30:00.963Z",
+      "sha256": "6bdf37bc6748bb6b42e3257f76f4177e45a1456096fcd90ec3da510c77f15831",
+      "bytes": 344719,
+      "visibleTextSha256": "316ab5de33ecb0eced40c1ff48ca27ad48aa16e2f27e3c7f244b0e59a9b5e000",
+      "evidence": "full-page"
+    },
+    "nanbeige": {
+      "name": "Nanbeige",
+      "section": "5",
+      "url": "https://stardustlm.zhipin.com/agreement/protocol",
+      "observedAt": "2026-12-26T04:40:49.000Z",
+      "evidence": "indexed-excerpt",
+      "directCheck": "timeout"
+    },
+    "acemusic": {
+      "name": "ACE Music",
+      "section": "Press kit",
+      "url": "https://acemusic.ai/press/",
+      "observedAt": "2026-12-25T17:29:55.578Z",
+      "sha256": "300e213915c062f4f84a208115b45999267f54471628c3593233b8899b700f08",
+      "bytes": 27787,
+      "visibleTextSha256": "046a91ae659f29cf177dbd581636f0f07687eb0024bfeed3eaddf0cfd63e422b",
+      "evidence": "full-page"
+    },
+    "wan": {
+      "name": "HappyWan",
+      "section": "§ 5.1",
+      "url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20261201155716641/20261201155716641.html",
+      "observedAt": "2026-12-25T17:29:58.773Z",
+      "sha256": "43fc50bf790afd551ac4e0f7c0f4424d68995c194cce140cfff4b2def1ecce4a",
+      "bytes": 184369,
+      "visibleTextSha256": "c9d4c7fcc96e730f46b8edeffc6f949deb8722beb04767b63c3a84a6c04a658b",
+      "evidence": "full-page"
+    },
+    "oldwan": {
+      "name": "Wan",
+      "section": "§ 6.1",
+      "url": "https://terms.alicdn.com/legal-agreement/terms/common_product_agreement/20230829115805343/20230829115805343.html",
+      "observedAt": "2026-12-25T17:29:58.745Z",
+      "sha256": "2bd7a20697a303113a63baf15e5c62b7fa9a85110fb59180817ec144e38ce310",
+      "bytes": 183204,
+      "visibleTextSha256": "c6185b77abab68bc2a2c594a080821970172048ced448ababf399601f09a9160",
+      "evidence": "full-page"
+    },
+    "kling": {
+      "name": "Kling AI",
+      "section": "§ 10.3",
+      "url": "https://klingai.com/docs/user-policy",
+      "observedAt": "2026-12-25T17:30:36.348Z",
+      "sha256": "fb2eb52a11b7a2a3d6119aa4394bc150bd3ac0d8a4272d66a2f635849d3fdc79",
+      "bytes": 53983,
+      "visibleTextSha256": "18b60bf26da7f900d8e51a5fbf116d9952387eda9a187dbe104a194b312df4bb",
+      "evidence": "full-page"
+    },
+    "mercury": {
+      "name": "Inception",
+      "section": "Terms of Use",
+      "url": "https://www.inceptionlabs.ai/docs/terms-of-use",
+      "observedAt": "2026-12-25T17:30:04.262Z",
+      "sha256": "1b67dda05a4af27b6ad432a3787bb19b7df1878b95e184bfa695b748ac85542e",
+      "bytes": 268149,
+      "visibleTextSha256": "d801dcf726a802d49cab2a950ada50ce5571b464e56632cf8456e8b7df24fcea",
+      "evidence": "full-page"
+    },
+    "mai": {
+      "name": "Microsoft",
+      "section": "Trademark and Brand Guidelines",
+      "url": "https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks",
+      "observedAt": "2026-12-25T17:30:09.997Z",
+      "sha256": "f8ca54d098b094da4d665508dcdaecb4f76961414bbf52f0c7e5adf6fc24411b",
+      "bytes": 228090,
+      "visibleTextSha256": "18af440802186c83086314ef00faf4168f1bf1a3866e73a2e3f3c0663ac8c4ac",
+      "evidence": "full-page"
+    },
+    "minicpm": {
+      "name": "OpenBMB / MiniCPM",
+      "section": "Apache 2.0 § 6",
+      "url": "https://raw.githubusercontent.com/OpenBMB/MiniCPM/29148046773a8a083a690323479c9636fbdffc4e/LICENSE",
+      "observedAt": "2026-12-25T17:30:12.728Z",
+      "sha256": "202d02b14796563546e1a1d1e761410fa9e399bf7e1b85d8b43c972658341202",
+      "bytes": 11335,
+      "visibleTextSha256": "202d02b14796563546e1a1d1e761410fa9e399bf7e1b85d8b43c972658341202",
+      "evidence": "full-page"
+    },
+    "nemotron": {
+      "name": "NVIDIA",
+      "section": "Logo Sites and Stock Art",
+      "url": "https://www.nvidia.com/en-us/about-nvidia/legal-info/logo-brand-usage/",
+      "observedAt": "2026-12-25T17:30:26.125Z",
+      "sha256": "0d6eac5a192fe58d2a9dab5a017a50bb4737e20a9735bf97434c0e116dd0e99a",
+      "bytes": 448911,
+      "visibleTextSha256": "00880f325b887a9127ccd1f92d17e6400131b399465a97a94e36afffd9d98dd1",
+      "evidence": "full-page"
+    },
+    "flux": {
+      "name": "Black Forest Labs",
+      "section": "Clear Space / What to avoid",
+      "url": "https://bfl.ai/brand",
+      "observedAt": "2026-12-25T17:30:28.239Z",
+      "sha256": "758b2551f162a6ecca613f118828a63b913a666bd9c1bd9ca45c402dd4bd9f14",
+      "bytes": 249661,
+      "visibleTextSha256": "bf137e056e081cdcd053aff9d01a679c8b8992e84508b049aa6f56c6fedd5fc4",
+      "evidence": "full-page"
+    }
+  },
+  "families": [
+    {
+      "characterId": "fuh-amazon-ergo-rail-conductor",
+      "entity": "amazon-ergo",
+      "key": "ergo",
+      "policies": [
+        "ergo"
+      ],
+      "scope": {
+        "zh": "AWS 的文字引用说明不包括图形。未确认服饰和道具上的 Amazon 笑箭及 Ergo 图标可以随画面转载。",
+        "en": "AWS describes text references separately from logos. Permission to republish the Amazon smile and Ergo symbol on clothing and props is unconfirmed.",
+        "ja": "AWS の文字による言及の規定はロゴを対象にしていません。衣装や小物の Amazon スマイルと Ergo のマークを含む転載は未確認です。"
+      },
+      "designLines": "L13-L19",
+      "locations": {
+        "cap": {
+          "zh": "帽徽和货箱上的笑箭",
+          "en": "Smile on the cap and parcel",
+          "ja": "帽章と荷物のスマイル"
+        },
+        "capSheet": {
+          "zh": "正视图帽檐上方的笑箭",
+          "en": "Smile above the brim in the front view",
+          "ja": "正面図の帽子のスマイル"
+        },
+        "rail": {
+          "zh": "磁浮列车上的笑箭和星形车灯",
+          "en": "Smile and star lamp on the train",
+          "ja": "磁気浮上列車のスマイルと星形ライト"
+        },
+        "badge": {
+          "zh": "上衣的四弧星章和笑箭",
+          "en": "Star emblem and smile on the jacket",
+          "ja": "上着の星形の記章とスマイル"
+        },
+        "sheet": {
+          "zh": "页首图标及立绘中的标识",
+          "en": "Header symbols and emblems on the figures",
+          "ja": "見出しのマークと立ち絵の記章"
+        }
+      },
+      "editions": [
+        {
+          "id": "current",
+          "source": "primary",
+          "notes": "角色/ergo/设定.md",
+          "lines": "L5-L6",
+          "files": [
+            {
+              "path": "角色/ergo/01_立绘/ergo a 中.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1495952,
+              "sha256": "8f9e6cffed78f51deadf0a3208f962adb90a5155b418708bcd5236e8a0e611b7",
+              "gitBlobSha": "b24f81ab64256ba73f9067dd49b69e7ab709df56",
+              "observedAt": "2026-12-25T17:21:52.931Z",
+              "transport": "headless-google-chrome",
+              "marker": "cap",
+              "page": 1,
+              "kind": "standard",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/ergo/01_立绘/ergo a 小.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1370984,
+              "sha256": "d3755b8e732cddde1d2afdc402e727cc836d5d97cc1ec5eb04bda7d80bfb171f",
+              "gitBlobSha": "61dbce9c45fdf4d4e4bd7057a00d89e46e95bc7e",
+              "observedAt": "2026-12-25T17:21:53.876Z",
+              "transport": "headless-google-chrome",
+              "marker": "cap",
+              "page": 2,
+              "kind": "small",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/ergo/01_立绘/ergo a 大.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1791061,
+              "sha256": "9ee2971f3711ab3a01c8a522c9437fc2464f61a7517fc79bb14c3f12330a1329",
+              "gitBlobSha": "d78c6822e1b22f37c0672e90a78f717006b124e8",
+              "observedAt": "2026-12-25T17:21:53.955Z",
+              "transport": "headless-google-chrome",
+              "marker": "cap",
+              "page": 3,
+              "kind": "large",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/ergo/02_三视图/ergo 三视图 奇幻.png",
+              "width": 3000,
+              "height": 1950,
+              "bytes": 2445348,
+              "sha256": "bcaf42147a31b0a240bec2905fec841657440782504cabcd2a6a20a5c698d405",
+              "gitBlobSha": "b6daa6ea2cf8fa66bfe7a09a09b87e7b645ad90e",
+              "observedAt": "2026-12-25T17:21:24.968Z",
+              "transport": "github-git-blob",
+              "rawVerifiedAt": "2026-12-25T17:32:41.003Z",
+              "marker": "capSheet",
+              "page": 4,
+              "kind": "views",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/ergo/04_Q版/ergo Q版 a.png",
+              "width": 1199,
+              "height": 1312,
+              "bytes": 1304539,
+              "sha256": "1d524f54b03ff62eaa4b167a5abb3bf21017462e32baa5af9e01e75b34afdee3",
+              "gitBlobSha": "e0f89a06defafc1c7c377a604ad7f4b236ee5b3b",
+              "observedAt": "2026-12-25T17:21:31.921Z",
+              "transport": "headless-google-chrome",
+              "marker": "cap",
+              "page": 5,
+              "kind": "chibi",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/ergo/05_头像/ergo 头像 a.png",
+              "width": 1254,
+              "height": 1254,
+              "bytes": 1716831,
+              "sha256": "d21171e2c423807d9119a8340089bd489086e8607df04cf169f94119f22e628f",
+              "gitBlobSha": "840c2fa46a1697ff4cc4b5c45ffc96406597bf4f",
+              "observedAt": "2026-12-25T17:21:32.693Z",
+              "transport": "headless-google-chrome",
+              "marker": "cap",
+              "page": 6,
+              "kind": "avatar",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/ergo/01_立绘/ergo b 中.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1475964,
+              "sha256": "1995eece0eb113f6707ef2012c030a6c1704e4a4cfd162144c0fbb0f9bc16601",
+              "gitBlobSha": "e1b9800db57e96f321c42491e6e52ec68856e1f1",
+              "observedAt": "2026-12-25T17:21:54.098Z",
+              "transport": "headless-google-chrome",
+              "marker": "rail",
+              "page": 7,
+              "kind": "standard",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/ergo/01_立绘/ergo b 小.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1421609,
+              "sha256": "7205ae1335699addbd05325fb21a13d6797d8932c3d04307170124e0e1af0be1",
+              "gitBlobSha": "7ed48c083596138d7be0f80b194ae307bce5c7eb",
+              "observedAt": "2026-12-25T17:21:55.109Z",
+              "transport": "headless-google-chrome",
+              "marker": "rail",
+              "page": 8,
+              "kind": "small",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/ergo/01_立绘/ergo b 大.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1587469,
+              "sha256": "ebd327838a1f7df6288101d6be3490421b356477d17aad608226d96fe0f8f0b6",
+              "gitBlobSha": "9837ea4e7971e94e3a122d212b05dcdae5ace575",
+              "observedAt": "2026-12-25T17:21:55.004Z",
+              "transport": "headless-google-chrome",
+              "marker": "rail",
+              "page": 9,
+              "kind": "large",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/ergo/02_三视图/ergo 三视图 科技.png",
+              "width": 3000,
+              "height": 1950,
+              "bytes": 2990388,
+              "sha256": "d11f817d0ff93e0b38c7981a3df34339292b8a478247b57690304239e482f9e4",
+              "gitBlobSha": "682531a58366993ea5ec9be5f495a6a9212bc384",
+              "observedAt": "2026-12-25T17:21:23.165Z",
+              "transport": "headless-google-chrome",
+              "marker": "badge",
+              "page": 10,
+              "kind": "views",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/ergo/04_Q版/ergo Q版 b.png",
+              "width": 1199,
+              "height": 1312,
+              "bytes": 1375611,
+              "sha256": "9441fd035a31b3e8b0e82fb8235600f214957e006a9bcbd56ff648486c7254ff",
+              "gitBlobSha": "fb81521f76bb9d251f16178fb359d44832c7cb34",
+              "observedAt": "2026-12-25T17:21:32.365Z",
+              "transport": "headless-google-chrome",
+              "marker": "rail",
+              "page": 11,
+              "kind": "chibi",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/ergo/05_头像/ergo 头像 b.png",
+              "width": 1254,
+              "height": 1254,
+              "bytes": 1784167,
+              "sha256": "ac2a708a1ca3701347c31557a071043c35b12f30cd5bf4d61f270609e10e348d",
+              "gitBlobSha": "e3143dc3543e6bc78079010b430e67a4e556b346",
+              "observedAt": "2026-12-25T17:21:32.984Z",
+              "transport": "headless-google-chrome",
+              "marker": "badge",
+              "page": 12,
+              "kind": "avatar",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/ergo/03_补充设定/ergo 补充设定.png",
+              "width": 3000,
+              "height": 2050,
+              "bytes": 2546728,
+              "sha256": "82bd2c3ddbea0c717b382d3168ca26b402ab87db832cbd0b4ff00fa020eb7b54",
+              "gitBlobSha": "53d1cebc04169e26c8f1c4004003c1c5b259028a",
+              "observedAt": "2026-12-25T17:21:55.382Z",
+              "transport": "headless-google-chrome",
+              "marker": "sheet",
+              "page": 13,
+              "kind": "notes",
+              "variant": null
+            }
+          ]
+        },
+        {
+          "id": "holiday",
+          "title": {
+            "zh": "2026 圣诞限定",
+            "en": "Christmas 2026",
+            "ja": "2026年クリスマス限定"
+          },
+          "source": "primary",
+          "notes": "限定皮肤区/圣诞节_2026/说明.md",
+          "lines": "L14",
+          "files": [
+            {
+              "path": "限定皮肤区/圣诞节_2026/ergo_圣诞限定_极地特快检票长.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 2568826,
+              "sha256": "664347f39f49eeec969f7b01e5df2ab5010daf13b2e8cbd3db741e441be21dea",
+              "gitBlobSha": "ab1c7585ca9d7fad32f1ebef0e85eaf23216c983",
+              "observedAt": "2026-12-25T17:22:58.415Z",
+              "transport": "headless-google-chrome",
+              "marker": "cap",
+              "label": {
+                "zh": "极地特快检票长",
+                "en": "Polar Express conductor",
+                "ja": "極地急行の車掌"
+              },
+              "creditLine": "L14"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "characterId": "fuh-nanbeige-ink-architect",
+      "entity": "nanbeige",
+      "key": "nanbeige",
+      "policies": [
+        "nanbeige"
+      ],
+      "scope": {
+        "zh": "南北阁用户协议的公开索引提到品牌标识需事先书面同意。原页本次未能完整读取，五柱标的转载条件待复核。",
+        "en": "The indexed Nanbeige agreement mentions written consent for brand marks. The full page could not be loaded, so reuse of the five-column mark is still under review.",
+        "ja": "南北閣の規約の検索結果には標章の使用に書面での事前同意が必要とあります。本文を取得できず、五本柱のマークの転載条件は再確認が必要です。"
+      },
+      "designLines": "L12-L13",
+      "locations": {
+        "belt": {
+          "zh": "腰扣上的五柱阁楼标",
+          "en": "Five-column pavilion on the belt",
+          "ja": "帯留めの五本柱のマーク"
+        },
+        "card": {
+          "zh": "手边的南北阁投影标牌",
+          "en": "Nanbeige emblem on the projected panel",
+          "ja": "手元の投影パネルの南北閣マーク"
+        },
+        "icon": {
+          "zh": "圆形背景右侧的五柱标",
+          "en": "Five columns on the right of the circular frame",
+          "ja": "丸い背景の右側にある五本柱"
+        },
+        "beltSheet": {
+          "zh": "页首和正视图腰扣的五柱标",
+          "en": "Five columns in the header and on the front buckle",
+          "ja": "見出しと正面図のベルトの五本柱"
+        },
+        "sheet": {
+          "zh": "页首与示例中的南北阁图标",
+          "en": "Nanbeige symbol in the header and examples",
+          "ja": "見出しと作例の南北閣マーク"
+        }
+      },
+      "editions": [
+        {
+          "id": "current",
+          "source": "primary",
+          "notes": "角色/nanbeige/设定.md",
+          "lines": "L3-L5",
+          "files": [
+            {
+              "path": "角色/nanbeige/01_立绘/nanbeige a 中.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1694624,
+              "sha256": "aa7e3f02e34a5b5621078e62583c5e2a490d76f7a049095b3596659c095a3cc8",
+              "gitBlobSha": "8d3cd55cf7f358a6436e00c7b16ab59e8859ce67",
+              "observedAt": "2026-12-25T17:22:18.158Z",
+              "transport": "headless-google-chrome",
+              "marker": "belt",
+              "page": 1,
+              "kind": "standard",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/nanbeige/01_立绘/nanbeige a 小.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1291788,
+              "sha256": "4dbcae20f8cfa72bd68dc749cef87c8e7b4554be5595fef26f97114ac671a928",
+              "gitBlobSha": "e1fa334816f92a09e6f778aeae1000e4159e74a2",
+              "observedAt": "2026-12-25T17:22:18.674Z",
+              "transport": "headless-google-chrome",
+              "marker": "belt",
+              "page": 2,
+              "kind": "small",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/nanbeige/01_立绘/nanbeige a 大.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1934057,
+              "sha256": "b325f77f2d11231f4612c9d5b068033ce4dbf43155d21c58c3c6e118e0c0eb7b",
+              "gitBlobSha": "60573e67de7ea94da9dcab901e2b5f554b61721c",
+              "observedAt": "2026-12-25T17:22:18.766Z",
+              "transport": "headless-google-chrome",
+              "marker": "belt",
+              "page": 3,
+              "kind": "large",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/nanbeige/02_三视图/nanbeige 三视图 玄幻.png",
+              "width": 3000,
+              "height": 1950,
+              "bytes": 3023177,
+              "sha256": "44e11a61fef41f32e4c145f1773b68a338897a00119422848bbe4fd0ce86e62b",
+              "gitBlobSha": "9db641ba0bb54776d74e6a38653703c386a966d4",
+              "observedAt": "2026-12-25T17:21:27.932Z",
+              "transport": "headless-google-chrome",
+              "marker": "beltSheet",
+              "page": 4,
+              "kind": "views",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/nanbeige/04_Q版/nanbeige Q版 a.png",
+              "width": 1343,
+              "height": 1469,
+              "bytes": 1488342,
+              "sha256": "22d64bf007da5169a6a90a3037f6003afcf812a20fdc2d2b32e1b3189ec478be",
+              "gitBlobSha": "1885869ff249a127089dc950fa68d9570f084637",
+              "observedAt": "2026-12-25T17:21:41.943Z",
+              "transport": "headless-google-chrome",
+              "marker": "belt",
+              "page": 5,
+              "kind": "chibi",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/nanbeige/05_头像/nanbeige 头像 a.png",
+              "width": 1379,
+              "height": 1379,
+              "bytes": 1812461,
+              "sha256": "bb5ce7762febed18791c9fefa3b985883f4ff49bf7418e4a9549aeca07d58574",
+              "gitBlobSha": "89669e9ae887a0702b45f78d55fd7b03dc3afc1c",
+              "observedAt": "2026-12-25T17:21:43.168Z",
+              "transport": "headless-google-chrome",
+              "marker": "icon",
+              "page": 6,
+              "kind": "avatar",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/nanbeige/01_立绘/nanbeige b 中.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1381182,
+              "sha256": "a2838bef62db5a36e53935e7802a129824dc94891079bd4d8cbc50455c35789a",
+              "gitBlobSha": "c4b55700642ed507d872fd6cf1f796a4241fd0f6",
+              "observedAt": "2026-12-25T17:22:18.702Z",
+              "transport": "headless-google-chrome",
+              "marker": "card",
+              "page": 7,
+              "kind": "standard",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/nanbeige/01_立绘/nanbeige b 小.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1288798,
+              "sha256": "b48cba31f6e8401c4ff657aa773ed11a730a8b71b6a18ce6a103c70630193794",
+              "gitBlobSha": "cb7fb3ef50dba02277c04e14ee14d3c5e4609bd4",
+              "observedAt": "2026-12-25T17:22:20.562Z",
+              "transport": "headless-google-chrome",
+              "marker": "card",
+              "page": 8,
+              "kind": "small",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/nanbeige/01_立绘/nanbeige b 大.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1713971,
+              "sha256": "3d09efe8bf85070035cd4736a736ead9138b45fd0ebe176c57e0c35a87c2e02b",
+              "gitBlobSha": "0a61c4333adbd2824009338539fc41577ac6616b",
+              "observedAt": "2026-12-25T17:22:19.232Z",
+              "transport": "headless-google-chrome",
+              "marker": "card",
+              "page": 9,
+              "kind": "large",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/nanbeige/02_三视图/nanbeige 三视图 科技.png",
+              "width": 3000,
+              "height": 1950,
+              "bytes": 2607922,
+              "sha256": "71562a1c73b80ce4cffd692906558eb540c63b1f780f22d0e1191cd758d9d600",
+              "gitBlobSha": "be927f128c7f825e6c690997f864fc9c6e11a670",
+              "observedAt": "2026-12-25T17:21:28.975Z",
+              "transport": "headless-google-chrome",
+              "marker": "beltSheet",
+              "page": 10,
+              "kind": "views",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/nanbeige/04_Q版/nanbeige Q版 b.png",
+              "width": 1343,
+              "height": 1469,
+              "bytes": 1319563,
+              "sha256": "38945c84551d6d13a07d0efa4892ea7496c2644946ee26f6a12555ae1f8c7a94",
+              "gitBlobSha": "b51b79a9385399152083660d3c0935e7add7fadd",
+              "observedAt": "2026-12-25T17:21:42.126Z",
+              "transport": "headless-google-chrome",
+              "marker": "card",
+              "page": 11,
+              "kind": "chibi",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/nanbeige/05_头像/nanbeige 头像 b.png",
+              "width": 1379,
+              "height": 1379,
+              "bytes": 1815255,
+              "sha256": "03fb5436e2d29addc291d6561ca62944eb705fd31a06417d0cbf0075cdd6813b",
+              "gitBlobSha": "4099ef5aaea29bd7c19ddce14c01b51d28a03cdc",
+              "observedAt": "2026-12-25T17:21:43.267Z",
+              "transport": "headless-google-chrome",
+              "marker": "card",
+              "page": 12,
+              "kind": "avatar",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/nanbeige/03_补充设定/nanbeige 补充设定.png",
+              "width": 3000,
+              "height": 2050,
+              "bytes": 2535089,
+              "sha256": "88ea648dbafd17d7e5ced3e34d4e9835759716502f9180f15b2199376d914f22",
+              "gitBlobSha": "b1edf44752784b30fcc3f9138ef30e102457bd76",
+              "observedAt": "2026-12-25T17:22:20.037Z",
+              "transport": "headless-google-chrome",
+              "marker": "sheet",
+              "page": 13,
+              "kind": "notes",
+              "variant": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "characterId": "fuh-ace-music",
+      "entity": "ace-music",
+      "key": "acemusic",
+      "policies": [
+        "acemusic"
+      ],
+      "scope": {
+        "zh": "ACE Music 媒体包要求报道时按原样使用标识。未找到将标识重绘成服装徽章后再转载的许可。",
+        "en": "ACE Music asks the press to use its supplied logo unchanged. The kit does not establish permission to publish the redrawn badge on the costume.",
+        "ja": "ACE Music の報道向け資料はロゴをそのまま使うよう求めています。衣装の記章として描き直した図の転載許諾は未確認です。"
+      },
+      "designLines": "L20-L21",
+      "locations": {
+        "chest": {
+          "zh": "左胸的黑底 ac/e 圆章",
+          "en": "Black ac/e badge on the chest",
+          "ja": "左胸の黒い ac/e バッジ"
+        },
+        "back": {
+          "zh": "正面胸章及背面的 ac/e 标识",
+          "en": "Chest badge and ac/e mark on the back",
+          "ja": "正面の胸章と背中の ac/e マーク"
+        },
+        "sheet": {
+          "zh": "缩略立绘上的 ac/e 胸章",
+          "en": "ac/e badges on the example figures",
+          "ja": "立ち絵の作例にある ac/e バッジ"
+        }
+      },
+      "editions": [
+        {
+          "id": "current",
+          "source": "primary",
+          "notes": "角色/acemusic/设定.md",
+          "lines": "L5-L6",
+          "files": [
+            {
+              "path": "角色/acemusic/01_立绘/ace a 中.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1264006,
+              "sha256": "d4524dafe713064ffcbf69e3fb1e6529a27c633b03631b8748a7d5ec82ac518a",
+              "gitBlobSha": "dc5df5062062af3545d8c5a689ef7393dfc1fd75",
+              "observedAt": "2026-12-25T17:21:48.573Z",
+              "transport": "headless-google-chrome",
+              "marker": "chest",
+              "page": 1,
+              "kind": "standard",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/acemusic/01_立绘/ace a 小.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1101970,
+              "sha256": "fc3643438ec6bbad01019b770cb31a12eb4d17d9ffacc4dea6b73a08332d5f93",
+              "gitBlobSha": "6a5a84adbfd23f42fafdb0943a9d88b26e13267d",
+              "observedAt": "2026-12-25T17:21:49.541Z",
+              "transport": "headless-google-chrome",
+              "marker": "chest",
+              "page": 2,
+              "kind": "small",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/acemusic/01_立绘/ace a 大.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1454599,
+              "sha256": "02120f1c7617c594583593e3a957fcae33361ba33f3d53246e4e95a0e85f34eb",
+              "gitBlobSha": "d8cf14c539f1f903fdfd76bb32f84a294c6cbdd7",
+              "observedAt": "2026-12-25T17:21:49.439Z",
+              "transport": "headless-google-chrome",
+              "marker": "chest",
+              "page": 3,
+              "kind": "large",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/acemusic/02_三视图/ace 三视图 奇幻.png",
+              "width": 3000,
+              "height": 1950,
+              "bytes": 2451435,
+              "sha256": "f28c6a3223baf477b8159b2cae0a50fa0737380885f9c16234230ee71c324c96",
+              "gitBlobSha": "ac978ded4c77b5fba8c334d9960dc7bf57b4f8fa",
+              "observedAt": "2026-12-25T17:21:22.591Z",
+              "transport": "headless-google-chrome",
+              "marker": "chest",
+              "page": 4,
+              "kind": "views",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/acemusic/04_Q版/ace Q版 a.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1664951,
+              "sha256": "37df976f404e298ec576cb642bd5b331fbf69729b92938fc5809cd5d0e581d90",
+              "gitBlobSha": "cb992ec7942d2231c5d7b56a26a67b59afe6bc75",
+              "observedAt": "2026-12-25T17:21:30.118Z",
+              "transport": "headless-google-chrome",
+              "marker": "chest",
+              "page": 5,
+              "kind": "chibi",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/acemusic/05_头像/ace 头像 a.png",
+              "width": 1280,
+              "height": 1280,
+              "bytes": 1912415,
+              "sha256": "b4250855f600933f563421b559581c994d4f13b3b907c51044cb5570ea516746",
+              "gitBlobSha": "3250ba923932725b8192bfd9ecaa3def9f2d5cef",
+              "observedAt": "2026-12-25T17:21:31.375Z",
+              "transport": "headless-google-chrome",
+              "marker": "chest",
+              "page": 6,
+              "kind": "avatar",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/acemusic/01_立绘/ace b 中.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1164389,
+              "sha256": "7a28145a34b461281ce2caac49e86f8ffbb254eb6e7c3ff342c69e92f1a9df01",
+              "gitBlobSha": "18584974cf6c15ffc3f43270e3301a493a9d8ead",
+              "observedAt": "2026-12-25T17:21:50.420Z",
+              "transport": "headless-google-chrome",
+              "marker": "chest",
+              "page": 7,
+              "kind": "standard",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/acemusic/01_立绘/ace b 小.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1152095,
+              "sha256": "e3c534b5990f1e60135d39dfde28e7e537c51a41e3c40d928f050710b39be08d",
+              "gitBlobSha": "2922772c81e42e2bc8eb90b1c65e8ba1e5fa1523",
+              "observedAt": "2026-12-25T17:21:52.865Z",
+              "transport": "headless-google-chrome",
+              "marker": "chest",
+              "page": 8,
+              "kind": "small",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/acemusic/01_立绘/ace b 大.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1575857,
+              "sha256": "798a1647c22dc90ef3f1fd71912a430d8361d90e29eff8acaccf5804f504d844",
+              "gitBlobSha": "89dae85ceda9309e74de70f12e2352e032c536c8",
+              "observedAt": "2026-12-25T17:21:51.752Z",
+              "transport": "headless-google-chrome",
+              "marker": "chest",
+              "page": 9,
+              "kind": "large",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/acemusic/02_三视图/ace 三视图 科幻.png",
+              "width": 3000,
+              "height": 1950,
+              "bytes": 2499951,
+              "sha256": "7104534c3ee68ac753a685e6627ddb0baa3e78dd603cac472f86a16ee5326df6",
+              "gitBlobSha": "ba8410fe0c930b586fa38de3f8adba75a1b1c040",
+              "observedAt": "2026-12-25T17:21:23.039Z",
+              "transport": "headless-google-chrome",
+              "marker": "back",
+              "page": 10,
+              "kind": "views",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/acemusic/04_Q版/ace Q版 b.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1744782,
+              "sha256": "f2fc7419299c4855db4c1683cd75e5d891ea24d6500e2771b4b31f1ef522a628",
+              "gitBlobSha": "519f5ea51b34be019b5056ff4c61ce8383f243f0",
+              "observedAt": "2026-12-25T17:21:34.361Z",
+              "transport": "github-git-blob",
+              "rawVerifiedAt": "2026-12-25T17:32:39.988Z",
+              "marker": "chest",
+              "page": 11,
+              "kind": "chibi",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/acemusic/05_头像/ace 头像 b.png",
+              "width": 1280,
+              "height": 1280,
+              "bytes": 1846646,
+              "sha256": "aa90263a6a8abbdadaac24c823998e2cf863576be39f86b4ee3ae41f862b07af",
+              "gitBlobSha": "756aa5ac9e2c433c4685d6c7bed925d6a7e237fb",
+              "observedAt": "2026-12-25T17:21:31.235Z",
+              "transport": "headless-google-chrome",
+              "marker": "chest",
+              "page": 12,
+              "kind": "avatar",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/acemusic/03_补充设定/ace 补充设定.png",
+              "width": 3000,
+              "height": 2050,
+              "bytes": 2199696,
+              "sha256": "68718f8b348b4040fd2eb261b2bbdc7b1c2a8cd9771c4c977f8d4117af03db07",
+              "gitBlobSha": "32da2ffad6fd807b76f257f334e029d4667964b9",
+              "observedAt": "2026-12-25T17:21:52.996Z",
+              "transport": "headless-google-chrome",
+              "marker": "sheet",
+              "page": 13,
+              "kind": "notes",
+              "variant": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "characterId": "fuh-happywan-shadow-lantern",
+      "entity": "happywan",
+      "key": "wan",
+      "policies": [
+        "wan",
+        "oldwan"
+      ],
+      "scope": {
+        "zh": "HappyWan 协议第 5.1 条和万相协议第 6.1 条分别说明标识的展示条件。两版都保留了万相发饰，需分开确认。",
+        "en": "Section 5.1 of the HappyWan agreement and section 6.1 of the Wan agreement address display of their marks. Both designs retain the Wan hair ornament. Each needs a separate check.",
+        "ja": "HappyWan 規約の第5.1条と万相規約の第6.1条に標章の表示条件があります。両版とも万相の髪飾りがあり、版ごとの確認が必要です。"
+      },
+      "designLines": "L12-L14",
+      "locations": {
+        "lamp": {
+          "zh": "灯芯的六瓣星芒和万相发饰",
+          "en": "Six-petal light in the lantern and Wan hairpin",
+          "ja": "灯籠の六枚の光芒と万相の髪飾り"
+        },
+        "pin": {
+          "zh": "发饰上的白紫万相标识",
+          "en": "White and purple Wan hairpin",
+          "ja": "髪飾りの白紫の万相マーク"
+        },
+        "light": {
+          "zh": "投影中的六瓣星芒和万相发饰",
+          "en": "Projected starburst and Wan hairpin",
+          "ja": "投影の六枚の光芒と万相の髪飾り"
+        },
+        "board": {
+          "zh": "场记板字样和万相发饰",
+          "en": "Clapperboard lettering and Wan hairpin",
+          "ja": "カチンコの文字と万相の髪飾り"
+        },
+        "sheet": {
+          "zh": "页首图标和角色发饰",
+          "en": "Header symbol and hair ornaments",
+          "ja": "見出しのマークと髪飾り"
+        }
+      },
+      "editions": [
+        {
+          "id": "current",
+          "source": "primary",
+          "notes": "角色/wan/设定.md",
+          "lines": "L5-L6",
+          "files": [
+            {
+              "path": "角色/wan/01_立绘/wan a 中.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1834166,
+              "sha256": "ad900e4b98dffe594f6aa6f77d2085b5463e8d3c93fb4265cc2b4b1163a3a8ab",
+              "gitBlobSha": "68341e186adf8f93cc6d5c6c40f6e547d4dc07e6",
+              "observedAt": "2026-12-25T17:22:22.644Z",
+              "transport": "headless-google-chrome",
+              "marker": "lamp",
+              "page": 1,
+              "kind": "standard",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/wan/01_立绘/wan a 小.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1705324,
+              "sha256": "6062919f96abdb55f67a4fa4e50093ace431b0ab437bd33745d43b90c266831b",
+              "gitBlobSha": "ba467be3840285530797ba4211da473e605d75e1",
+              "observedAt": "2026-12-25T17:22:23.008Z",
+              "transport": "headless-google-chrome",
+              "marker": "lamp",
+              "page": 2,
+              "kind": "small",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/wan/01_立绘/wan a 大.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 2066362,
+              "sha256": "39c3e18e56c5320eaab4ddd4f04d49629cf22520ce12610f0c3df4fbc822ed5f",
+              "gitBlobSha": "b801685c17d44f7c4710b43d1f0b715b097c28a8",
+              "observedAt": "2026-12-25T17:22:23.052Z",
+              "transport": "headless-google-chrome",
+              "marker": "lamp",
+              "page": 3,
+              "kind": "large",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/wan/02_三视图/wan 三视图 玄幻.png",
+              "width": 3000,
+              "height": 1950,
+              "bytes": 2836398,
+              "sha256": "eae3d6f9839b745f238b3052e82d1d64c0607b9b438953c84232e921182ef7da",
+              "gitBlobSha": "415b288bfe99d86ca35c3c8978107e62e6ea2714",
+              "observedAt": "2026-12-25T17:21:30.070Z",
+              "transport": "headless-google-chrome",
+              "marker": "pin",
+              "page": 4,
+              "kind": "views",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/wan/04_Q版/wan Q版 a.png",
+              "width": 1295,
+              "height": 1417,
+              "bytes": 1332337,
+              "sha256": "2a7ae04c2f5e9f503186d44617bc07155bdcdc900dc144e0ee2255d1749235a4",
+              "gitBlobSha": "2db103a8fd377bf82bb63f8e1c835f96922e5773",
+              "observedAt": "2026-12-25T17:21:46.474Z",
+              "transport": "headless-google-chrome",
+              "marker": "lamp",
+              "page": 5,
+              "kind": "chibi",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/wan/05_头像/wan 头像 a.png",
+              "width": 1379,
+              "height": 1379,
+              "bytes": 1817736,
+              "sha256": "fb073bdfc1adbe37e1f0870319b741b50561debc2475610214d13dcdb3099f05",
+              "gitBlobSha": "42af79b57c2e16218f1c9b115b787e1808677f05",
+              "observedAt": "2026-12-25T17:21:47.613Z",
+              "transport": "headless-google-chrome",
+              "marker": "lamp",
+              "page": 6,
+              "kind": "avatar",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/wan/01_立绘/wan b 中.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1948284,
+              "sha256": "a44cbd0cf04f368d1ae161db267cc44791a1757c269993da19a69425f26d260e",
+              "gitBlobSha": "9ae4be0abb943937ceefd7824d82f23fa9aa90e3",
+              "observedAt": "2026-12-25T17:22:24.092Z",
+              "transport": "headless-google-chrome",
+              "marker": "light",
+              "page": 7,
+              "kind": "standard",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/wan/01_立绘/wan b 小.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1832053,
+              "sha256": "5ae0c80f143624fdc9d21d17baf321e4acf2e383493fac8d5ac56c5b291c7613",
+              "gitBlobSha": "fca86b6295f868fec878d65b1ac56c06bc7fafb4",
+              "observedAt": "2026-12-25T17:22:24.150Z",
+              "transport": "headless-google-chrome",
+              "marker": "board",
+              "page": 8,
+              "kind": "small",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/wan/01_立绘/wan b 大.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 2381436,
+              "sha256": "92dac94192ba73642f4d102a543ef361eea159d315baadb2ed9e00f460f334c6",
+              "gitBlobSha": "f4ada3e22aa02d8701c17246efc4b328b692de66",
+              "observedAt": "2026-12-25T17:22:24.193Z",
+              "transport": "headless-google-chrome",
+              "marker": "light",
+              "page": 9,
+              "kind": "large",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/wan/02_三视图/wan 三视图 科技.png",
+              "width": 3000,
+              "height": 1950,
+              "bytes": 2768712,
+              "sha256": "91c5a4a3684443516cec7a51d4be5f6b2b852d8256bdba392f9e0fb5a8a0570c",
+              "gitBlobSha": "72d30fb2eeac6ac3a1ab84925505930ba40d9750",
+              "observedAt": "2026-12-25T17:21:30.026Z",
+              "transport": "headless-google-chrome",
+              "marker": "pin",
+              "page": 10,
+              "kind": "views",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/wan/04_Q版/wan Q版 b.png",
+              "width": 1295,
+              "height": 1417,
+              "bytes": 1370751,
+              "sha256": "24108bb252d5533f2c715e439049a7c1c396e1acd7f626d0fb15bd756b0596e2",
+              "gitBlobSha": "2f1080ccc0a978bc91dfcd41679d3df79ef716af",
+              "observedAt": "2026-12-25T17:21:46.948Z",
+              "transport": "headless-google-chrome",
+              "marker": "light",
+              "page": 11,
+              "kind": "chibi",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/wan/05_头像/wan 头像 b.png",
+              "width": 1379,
+              "height": 1379,
+              "bytes": 1941387,
+              "sha256": "a90199168e1dcffe1e4485226074b20df4674354f13bf1a8b2ffec972633dcaf",
+              "gitBlobSha": "acdad6f767665b911fda307576e0af2ffe6f2f9d",
+              "observedAt": "2026-12-25T17:21:48.175Z",
+              "transport": "headless-google-chrome",
+              "marker": "light",
+              "page": 12,
+              "kind": "avatar",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/wan/03_补充设定/wan 补充设定.png",
+              "width": 3000,
+              "height": 2050,
+              "bytes": 2948533,
+              "sha256": "578667f1055ae9d063e1cdf6410a32f5510c39df9e1d54d84c6d07eb6a86d65a",
+              "gitBlobSha": "235088c414284da54cca4b7be19c00763ed25655",
+              "observedAt": "2026-12-25T17:22:24.443Z",
+              "transport": "headless-google-chrome",
+              "marker": "sheet",
+              "page": 13,
+              "kind": "notes",
+              "variant": null
+            }
+          ]
+        },
+        {
+          "id": "oldWan",
+          "title": {
+            "zh": "通义万相初版 · v1.18",
+            "en": "Wan original design · v1.18",
+            "ja": "初代の万相 · v1.18"
+          },
+          "source": "primary",
+          "notes": "角色/wan/设定.md",
+          "lines": "L5-L6",
+          "files": [
+            {
+              "path": "角色/wan/06_旧版通义万相_v1.18归档/wan a 中.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1577563,
+              "sha256": "b817668d852734df4a44fcf8bc37e44e2bcaaa38103c3f4ca1733889321a4f95",
+              "gitBlobSha": "a2c3fb403bb0e776075ba0d01fe49b27bb656e75",
+              "observedAt": "2026-12-25T17:22:25.225Z",
+              "transport": "headless-google-chrome",
+              "marker": "pin",
+              "kind": "standard",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/wan/06_旧版通义万相_v1.18归档/wan a 小.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1496519,
+              "sha256": "47e2f0841838ab9cb8735cadd3947a65b8e40ca8be4f1b328c9129a7521e7c29",
+              "gitBlobSha": "67e3ed6fce0b697a8adabb8a8875ece8a1861b99",
+              "observedAt": "2026-12-25T17:22:26.112Z",
+              "transport": "headless-google-chrome",
+              "marker": "pin",
+              "kind": "small",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/wan/06_旧版通义万相_v1.18归档/wan a 大.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1869114,
+              "sha256": "9520392f8d8c9dc6f6bdd0b07af06fe98231b0eba3e63a318a88e5cd774a9037",
+              "gitBlobSha": "643fd371db76beb881b7b5a61cd4090108082f76",
+              "observedAt": "2026-12-25T17:22:25.774Z",
+              "transport": "headless-google-chrome",
+              "marker": "pin",
+              "kind": "large",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/wan/06_旧版通义万相_v1.18归档/wan 三视图 玄幻.png",
+              "width": 3000,
+              "height": 1950,
+              "bytes": 3103087,
+              "sha256": "962d18b0259bc682aae97fcd2d633350e14d4f01f1e9dabba424256f32e652bd",
+              "gitBlobSha": "06ca0f50d56af31692da58e3fe294d8a50357fa6",
+              "observedAt": "2026-12-25T17:22:27.425Z",
+              "transport": "headless-google-chrome",
+              "marker": "pin",
+              "kind": "views",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/wan/06_旧版通义万相_v1.18归档/wan Q版 a.png",
+              "width": 1295,
+              "height": 1417,
+              "bytes": 1344733,
+              "sha256": "78e53c82a3d56b54111b95025acde20232ea285a06e9ed641f69e7726029db33",
+              "gitBlobSha": "30d0842b3bc9194934e16ee1b31d83936285c842",
+              "observedAt": "2026-12-25T17:22:25.008Z",
+              "transport": "headless-google-chrome",
+              "marker": "pin",
+              "kind": "chibi",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/wan/06_旧版通义万相_v1.18归档/wan 头像 a.png",
+              "width": 1379,
+              "height": 1379,
+              "bytes": 1798365,
+              "sha256": "b7affac4ea65dd533b06ff025ea873374fd177fd44e39bc40daf2b18db4dda71",
+              "gitBlobSha": "371a2f141f8978946efcaf6c3bd0ac8c62f051db",
+              "observedAt": "2026-12-25T17:22:27.564Z",
+              "transport": "headless-google-chrome",
+              "marker": "pin",
+              "kind": "avatar",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/wan/06_旧版通义万相_v1.18归档/wan b 中.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1604295,
+              "sha256": "828cd10afe86bdd4ca7983224086e7213e7a6f6caaf21bbe6b7b4cdf2322ff19",
+              "gitBlobSha": "35be4a435761f0fb8cdf0d45820d996e931ec0fa",
+              "observedAt": "2026-12-25T17:22:26.208Z",
+              "transport": "headless-google-chrome",
+              "marker": "pin",
+              "kind": "standard",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/wan/06_旧版通义万相_v1.18归档/wan b 小.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1489192,
+              "sha256": "091a993da88fd3d178d4ec054aa50542a74f65315d96995143923e4425c6ab9f",
+              "gitBlobSha": "22c9f8b13233e5b917ba3d283643c408ff6d5510",
+              "observedAt": "2026-12-25T17:22:26.679Z",
+              "transport": "headless-google-chrome",
+              "marker": "pin",
+              "kind": "small",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/wan/06_旧版通义万相_v1.18归档/wan b 大.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 2098718,
+              "sha256": "747f32df18c4a76f432666c0a792da52a824bb3822a125ac2c5d8eb88d71c304",
+              "gitBlobSha": "8cc4122615ee0921ab7bbe5a48271e64407a5f55",
+              "observedAt": "2026-12-25T17:22:26.496Z",
+              "transport": "headless-google-chrome",
+              "marker": "pin",
+              "kind": "large",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/wan/06_旧版通义万相_v1.18归档/wan 三视图 科技.png",
+              "width": 3000,
+              "height": 1950,
+              "bytes": 2899483,
+              "sha256": "b89cf8eea11fd76fa338e7ab15211a02fe79d84ca45e6320f0aa87f3605176ad",
+              "gitBlobSha": "b922b5d251c805cec7051fa104b79ece744865a9",
+              "observedAt": "2026-12-25T17:22:28.104Z",
+              "transport": "headless-google-chrome",
+              "marker": "pin",
+              "kind": "views",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/wan/06_旧版通义万相_v1.18归档/wan Q版 b.png",
+              "width": 1295,
+              "height": 1417,
+              "bytes": 1365507,
+              "sha256": "d3df61359ea6b58a533dc26a14e626b456fca66e0ac957efa5eba63f0030962a",
+              "gitBlobSha": "354866cc0a770b9583f31a308d3b0594f3311a23",
+              "observedAt": "2026-12-25T17:22:25.249Z",
+              "transport": "headless-google-chrome",
+              "marker": "pin",
+              "kind": "chibi",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/wan/06_旧版通义万相_v1.18归档/wan 头像 b.png",
+              "width": 1379,
+              "height": 1379,
+              "bytes": 1919312,
+              "sha256": "7a0a05b6716f75130c9d6f76c469c0c15fe53e5a365bdd3a3375e0ef3ef7dc33",
+              "gitBlobSha": "c0ec90486e311308f112edfe297984315026eb7f",
+              "observedAt": "2026-12-25T17:22:27.897Z",
+              "transport": "headless-google-chrome",
+              "marker": "pin",
+              "kind": "avatar",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/wan/06_旧版通义万相_v1.18归档/wan 补充设定.png",
+              "width": 3000,
+              "height": 2050,
+              "bytes": 2773456,
+              "sha256": "68819abcddf0751073557e5926e76546d79b19363d23958f4973ca39e91632db",
+              "gitBlobSha": "22b092a076621f2e7f5a1ef5e3eb3e255a12469f",
+              "observedAt": "2026-12-25T17:22:28.746Z",
+              "transport": "headless-google-chrome",
+              "marker": "sheet",
+              "kind": "notes",
+              "variant": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "characterId": "fuh-kling",
+      "entity": "kling",
+      "key": "kling",
+      "policies": [
+        "kling"
+      ],
+      "scope": {
+        "zh": "可灵 AI 用户服务协议第 10.3 条涉及标识使用。两套三视图保留快手摄影机发卡，立绘另有可灵双翼环。尚未确认两者的转载许可。",
+        "en": "Section 10.3 of the Kling AI agreement covers marks. Both turnarounds show the Kuaishou camera clip. The portraits also show the Kling ring. Republication of these elements is unconfirmed.",
+        "ja": "Kling AI 規約の第10.3条に標章の規定があります。両方の三面図に快手のカメラ型髪飾りがあり、立ち絵には Kling のリングもあります。いずれも転載の許可は未確認です。"
+      },
+      "designLines": "L18-L20",
+      "locations": {
+        "clip": {
+          "zh": "橙色快手摄影机发卡",
+          "en": "Orange Kuaishou camera hair clip",
+          "ja": "オレンジ色の快手のカメラ型髪飾り"
+        },
+        "ring": {
+          "zh": "摄影机发卡与渐变色可灵环",
+          "en": "Camera clip and gradient Kling ring",
+          "ja": "カメラ型の髪飾りとグラデーションの Kling リング"
+        },
+        "sheet": {
+          "zh": "页首并列的可灵环与快手图标",
+          "en": "Kling ring and Kuaishou symbol in the heading",
+          "ja": "見出しの Kling リングと快手のマーク"
+        }
+      },
+      "editions": [
+        {
+          "id": "current",
+          "source": "primary",
+          "notes": "角色/kling/设定.md",
+          "lines": "L5-L6",
+          "files": [
+            {
+              "path": "角色/kling/01_立绘/kling a 中.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1540895,
+              "sha256": "328139cb31fa7eac1064fb9522e861100bb209e12648cd50242d97358096c6fd",
+              "gitBlobSha": "2b58a1eef872072be35956625e9f76a10fdd66d2",
+              "observedAt": "2026-12-25T17:22:06.436Z",
+              "transport": "github-git-blob",
+              "rawVerifiedAt": "2026-12-25T17:32:41.957Z",
+              "marker": "ring",
+              "page": 1,
+              "kind": "standard",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/kling/01_立绘/kling a 小.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1277311,
+              "sha256": "b43a1737eca5f2bf71fb9b4b5053fae91c02cc74cc486f3f61054fae1e46d666",
+              "gitBlobSha": "f686ab5e7c485a10aedfcb529cf44d22f0d6a7cc",
+              "observedAt": "2026-12-25T17:21:59.047Z",
+              "transport": "headless-google-chrome",
+              "marker": "ring",
+              "page": 2,
+              "kind": "small",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/kling/01_立绘/kling a 大.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 2345224,
+              "sha256": "0a3e19c06cf38f831ba424ed0098c1fe1117cc00261973f029e875782e6d252f",
+              "gitBlobSha": "be120d33102c1deb22c70610b5a8e467f749cde4",
+              "observedAt": "2026-12-25T17:22:07.902Z",
+              "transport": "github-git-blob",
+              "rawVerifiedAt": "2026-12-25T17:32:42.987Z",
+              "marker": "ring",
+              "page": 3,
+              "kind": "large",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/kling/02_三视图/kling 三视图 玄幻.png",
+              "width": 3000,
+              "height": 1950,
+              "bytes": 3458419,
+              "sha256": "df3b872a5daf9b9dab494b1604ba19bb7842abc8aaa0c74eee9dc14ea370ecdf",
+              "gitBlobSha": "1affe2e86f9ffcdbfe0b1487bfb5e2ce171bfd93",
+              "observedAt": "2026-12-25T17:21:24.611Z",
+              "transport": "headless-google-chrome",
+              "marker": "clip",
+              "page": 4,
+              "kind": "views",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/kling/04_Q版/kling Q版 a.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1717782,
+              "sha256": "7b2ac392141e36b352c24aefbe847b6e5c84d4c051f19974b3ab968450485e94",
+              "gitBlobSha": "9aaf32f0f64d89d14509a9f6585a1b4b3bcbb752",
+              "observedAt": "2026-12-25T17:21:51.341Z",
+              "transport": "headless-google-chrome",
+              "marker": "ring",
+              "page": 5,
+              "kind": "chibi",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/kling/05_头像/kling 头像 a.png",
+              "width": 1280,
+              "height": 1280,
+              "bytes": 1589337,
+              "sha256": "0c7ffb3fa99b5602a66997f9bcbf4375f520ae66d732da14ebc4631e8b25b5bd",
+              "gitBlobSha": "b857d4a5f702be9e8c0e3279e3e1645e341721f0",
+              "observedAt": "2026-12-25T17:21:35.601Z",
+              "transport": "headless-google-chrome",
+              "marker": "clip",
+              "page": 6,
+              "kind": "avatar",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/kling/01_立绘/kling b 中.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1288015,
+              "sha256": "5405fedeaf04914157e5cad49e987d2302cab68ec79845e9486939155fef0be8",
+              "gitBlobSha": "0ff8a4965c5a228e096195389b156095b8ebae68",
+              "observedAt": "2026-12-25T17:22:08.484Z",
+              "transport": "github-git-blob",
+              "rawVerifiedAt": "2026-12-25T17:32:44.146Z",
+              "rawQuery": true,
+              "marker": "ring",
+              "page": 7,
+              "kind": "standard",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/kling/01_立绘/kling b 小.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1443555,
+              "sha256": "33872324b47912315719232957c7dc48ee561e02bf29e7b8102869f8fe4197ec",
+              "gitBlobSha": "71909d49911ce88d02927091b5fdf58f609b060a",
+              "observedAt": "2026-12-25T17:22:08.157Z",
+              "transport": "headless-google-chrome",
+              "marker": "ring",
+              "page": 8,
+              "kind": "small",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/kling/01_立绘/kling b 大.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 2018505,
+              "sha256": "a91efe1583fb95bc2242e5ba69e68aeb86d4b7680217705f2e3a080909ba40bc",
+              "gitBlobSha": "4d30fbee0022881a6c4be08bde6ef19d1b2913f3",
+              "observedAt": "2026-12-25T17:22:08.107Z",
+              "transport": "headless-google-chrome",
+              "marker": "ring",
+              "page": 9,
+              "kind": "large",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/kling/02_三视图/kling 三视图 科幻.png",
+              "width": 3000,
+              "height": 1950,
+              "bytes": 2357517,
+              "sha256": "e92533f76847f82918f903571ffe6a5424d72349c875f681f070baf54f805b87",
+              "gitBlobSha": "8a19d43bd34a80901cfd772743041559fc1278ca",
+              "observedAt": "2026-12-25T17:21:25.105Z",
+              "transport": "headless-google-chrome",
+              "marker": "clip",
+              "page": 10,
+              "kind": "views",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/kling/04_Q版/kling Q版 b.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1545059,
+              "sha256": "e5e9ace2cdea38ca1c6df45986d7c65301fd950c767dd52b872702e53c6b0326",
+              "gitBlobSha": "d49e132364823c05fbf0cbcf276415695da41fbd",
+              "observedAt": "2026-12-25T17:21:34.962Z",
+              "transport": "headless-google-chrome",
+              "marker": "ring",
+              "page": 11,
+              "kind": "chibi",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/kling/05_头像/kling 头像 b.png",
+              "width": 1280,
+              "height": 1280,
+              "bytes": 1558370,
+              "sha256": "e81c4b67c6dc22f53709bb8736c78cae743448e4b581822af19b369e7245e12a",
+              "gitBlobSha": "296cb5becb6f7f81a270a0cbdc13e6d5c75513aa",
+              "observedAt": "2026-12-25T17:21:35.551Z",
+              "transport": "headless-google-chrome",
+              "marker": "clip",
+              "page": 12,
+              "kind": "avatar",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/kling/03_补充设定/kling 补充设定.png",
+              "width": 3000,
+              "height": 2050,
+              "bytes": 2902773,
+              "sha256": "36e62273ce685ede4a068bc59ed8a813d95a0db9e8842a43d5976b0f9264a013",
+              "gitBlobSha": "047af187fabf665cccc1f1ea24cce0c33b83476f",
+              "observedAt": "2026-12-25T17:22:09.834Z",
+              "transport": "headless-google-chrome",
+              "marker": "sheet",
+              "page": 13,
+              "kind": "notes",
+              "variant": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "characterId": "fuh-mercury-silver-racer",
+      "entity": "mercury",
+      "key": "mercury",
+      "policies": [
+        "mercury"
+      ],
+      "scope": {
+        "zh": "作者把头顶的曲面棋盘球标为 Inception 的图形。其服务条款说明站内素材的使用范围，未确认可以转载含此图形的角色图。",
+        "en": "The artist identifies the curved checkerboard sphere as an Inception symbol. The service terms cover site content. Permission to republish this illustration with the symbol remains unconfirmed.",
+        "ja": "作者は頭上の市松模様の球を Inception のマークと説明しています。利用規約はサービス内の素材を対象としており、このマークを含む絵の転載許諾は未確認です。"
+      },
+      "designLines": "L11",
+      "locations": {
+        "orbit": {
+          "zh": "头顶轨道中的曲面棋盘格球",
+          "en": "Checkered sphere in the orbit above the head",
+          "ja": "頭上の軌道にある市松模様の球"
+        },
+        "sheet": {
+          "zh": "标识分解图中的曲面棋盘格球",
+          "en": "Checkered sphere in the detail panel",
+          "ja": "図解欄の市松模様の球"
+        }
+      },
+      "editions": [
+        {
+          "id": "current",
+          "source": "primary",
+          "notes": "角色/mercury/设定.md",
+          "lines": "L3",
+          "files": [
+            {
+              "path": "角色/mercury/01_立绘/mercury a 中.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1607486,
+              "sha256": "ce2f869386ef1197e85a2228100e4662cc9fd17b5939656ea41c7f7e631d0968",
+              "gitBlobSha": "3fbd100c049ce83f2859ce54be2bb695e6f2ed58",
+              "observedAt": "2026-12-25T17:22:12.071Z",
+              "transport": "headless-google-chrome",
+              "marker": "orbit",
+              "page": 1,
+              "kind": "standard",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/mercury/01_立绘/mercury a 小.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1469237,
+              "sha256": "923e695e5be7f7b32b39bde71b739f7fca5e4cb4236e0dee3ed95d101b4a7a2e",
+              "gitBlobSha": "da5595933503a49c7daf831f89bbd2045b6d9e1c",
+              "observedAt": "2026-12-25T17:22:12.781Z",
+              "transport": "headless-google-chrome",
+              "marker": "orbit",
+              "page": 2,
+              "kind": "small",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/mercury/01_立绘/mercury a 大.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1921336,
+              "sha256": "2d7c156f5a6e41060d4e109fc349c9a07ba43588cbd8b4a9ed654b254ea44c9f",
+              "gitBlobSha": "e2f9b910be431585f69ac6be7082d78c48101880",
+              "observedAt": "2026-12-25T17:22:12.735Z",
+              "transport": "headless-google-chrome",
+              "marker": "orbit",
+              "page": 3,
+              "kind": "large",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/mercury/02_三视图/mercury 三视图 奇幻.png",
+              "width": 3000,
+              "height": 1950,
+              "bytes": 2043875,
+              "sha256": "4304f3b8c349d6f5daa2c8335e30482bcd825681c43b96caa04a08267c4ea576",
+              "gitBlobSha": "d67282cf524ad498d57afc3acae9c193752d4a84",
+              "observedAt": "2026-12-25T17:21:28.054Z",
+              "transport": "headless-google-chrome",
+              "marker": "orbit",
+              "page": 4,
+              "kind": "views",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/mercury/04_Q版/mercury Q版 a.png",
+              "width": 1200,
+              "height": 1310,
+              "bytes": 1208541,
+              "sha256": "ca6b6937f2c028a8004d299966f2de204dcde2ae91b785afaeff067b2489425c",
+              "gitBlobSha": "65e4b0834ff666499f9701080816183a04a0c030",
+              "observedAt": "2026-12-25T17:21:37.913Z",
+              "transport": "headless-google-chrome",
+              "marker": "orbit",
+              "page": 5,
+              "kind": "chibi",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/mercury/05_头像/mercury 头像 a.png",
+              "width": 1254,
+              "height": 1254,
+              "bytes": 1796601,
+              "sha256": "a9e1079efe74889b61de4ccc1ef24d0e1bcafd67a69f1901d4ab16f761bc3dd2",
+              "gitBlobSha": "4763d91ebe44448b997896621e602b4b1eaf9873",
+              "observedAt": "2026-12-25T17:22:07.151Z",
+              "transport": "github-git-blob",
+              "rawVerifiedAt": "2026-12-25T17:32:48.470Z",
+              "marker": "orbit",
+              "page": 6,
+              "kind": "avatar",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/mercury/01_立绘/mercury b 中.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1622726,
+              "sha256": "58ac54a07a5ddaf0703688234a9ba687f354fcd59154dc8caf66e7709531c5bd",
+              "gitBlobSha": "bd741100c4bb2b5a04a95a0dd2d6a1aa60f5108b",
+              "observedAt": "2026-12-25T17:22:12.828Z",
+              "transport": "headless-google-chrome",
+              "marker": "orbit",
+              "page": 7,
+              "kind": "standard",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/mercury/01_立绘/mercury b 小.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1444954,
+              "sha256": "4091f0950503dd18e01d7123c906e06a693efea5f19d744be9d15ecab5f9e14b",
+              "gitBlobSha": "d2ffd782bd62d97b2326fd1910eb050a0e39d808",
+              "observedAt": "2026-12-25T17:22:13.805Z",
+              "transport": "headless-google-chrome",
+              "marker": "orbit",
+              "page": 8,
+              "kind": "small",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/mercury/01_立绘/mercury b 大.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 2022773,
+              "sha256": "80475bb5abad5055f53bfab85219ad6a26b1bc30ba49dae3974c65f2b695f784",
+              "gitBlobSha": "3ee061248787a6aa5262e6974857539370fb6592",
+              "observedAt": "2026-12-25T17:22:17.490Z",
+              "transport": "github-git-blob",
+              "rawVerifiedAt": "2026-12-25T17:32:45.020Z",
+              "marker": "orbit",
+              "page": 9,
+              "kind": "large",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/mercury/02_三视图/mercury 三视图 科技.png",
+              "width": 3000,
+              "height": 1950,
+              "bytes": 1895650,
+              "sha256": "89d5fbc5a5faf887df64760d54c523ada1c307c973027ef945cf52b5db5fb79e",
+              "gitBlobSha": "e252d4aaacb87b4d34c29181184d595f58270961",
+              "observedAt": "2026-12-25T17:21:26.328Z",
+              "transport": "headless-google-chrome",
+              "marker": "orbit",
+              "page": 10,
+              "kind": "views",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/mercury/04_Q版/mercury Q版 b.png",
+              "width": 1199,
+              "height": 1312,
+              "bytes": 1401332,
+              "sha256": "e038426089a728a7ab2d19d79c024c4beb32278be6ed55fca766e74f777796ef",
+              "gitBlobSha": "f347bf163a45272acaa705cf324e2fb726623b6d",
+              "observedAt": "2026-12-25T17:21:38.076Z",
+              "transport": "headless-google-chrome",
+              "marker": "orbit",
+              "page": 11,
+              "kind": "chibi",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/mercury/05_头像/mercury 头像 b.png",
+              "width": 1254,
+              "height": 1254,
+              "bytes": 1710804,
+              "sha256": "f42f10a761c02375f87e6527d71a09a44375a8a798bf026929392f2a7a82bce4",
+              "gitBlobSha": "87cbce9f424554e738d81afd16e59f9daf5ac3c0",
+              "observedAt": "2026-12-25T17:21:39.083Z",
+              "transport": "headless-google-chrome",
+              "marker": "orbit",
+              "page": 12,
+              "kind": "avatar",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/mercury/03_补充设定/mercury 补充设定.png",
+              "width": 3000,
+              "height": 2050,
+              "bytes": 2891725,
+              "sha256": "5c6461cbb46ef64aaf47977a75ea725ff2ad275a3890d559795eacce17450933",
+              "gitBlobSha": "4b79580e88675a82bac5895d89f10f4c78ee2b71",
+              "observedAt": "2026-12-25T17:22:17.462Z",
+              "transport": "github-git-blob",
+              "rawVerifiedAt": "2026-12-25T17:32:46.127Z",
+              "marker": "sheet",
+              "page": 13,
+              "kind": "notes",
+              "variant": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "characterId": "fuh-mai-dual-forms",
+      "entity": "microsoft-mai",
+      "key": "mai",
+      "policies": [
+        "mai"
+      ],
+      "scope": {
+        "zh": "微软的品牌指南区分文字引用和图形使用。画面把四色窗绘成调色盘或面板，尚未确认这种画法的展示许可。",
+        "en": "Microsoft distinguishes text references from use of logos. Permission to show the four-pane symbol as a palette or panel in this artwork remains unconfirmed.",
+        "ja": "Microsoft の指針では文字による言及とロゴの利用を区別しています。四色の窓をパレットやパネルとして描いた絵の掲載許諾は未確認です。"
+      },
+      "designLines": "L9-L11",
+      "locations": {
+        "palette": {
+          "zh": "手持调色盘中的四色窗",
+          "en": "Four-pane motif in the handheld palette",
+          "ja": "手にしたパレットの四色の窓"
+        },
+        "panel": {
+          "zh": "透明面板上的四色窗",
+          "en": "Four-pane symbol on the transparent panel",
+          "ja": "透明パネルの四色の窓"
+        },
+        "sheet": {
+          "zh": "下方道具栏中的四色窗",
+          "en": "Four panes in the prop details at the bottom",
+          "ja": "下部の小道具欄の四色の窓"
+        },
+        "index": {
+          "zh": "右侧的四色窗道具示例",
+          "en": "Four-pane prop examples on the right",
+          "ja": "右側の小道具作例の四色の窓"
+        },
+        "publisher": {
+          "zh": "发布者仅说明可下载使用，未明确转载许可",
+          "en": "Download and use mentioned. Republication unconfirmed.",
+          "ja": "ダウンロード利用の記載あり。転載は未確認。"
+        }
+      },
+      "editions": [
+        {
+          "id": "current",
+          "source": "primary",
+          "notes": "角色/mai/设定.md",
+          "lines": "L3",
+          "files": [
+            {
+              "path": "角色/mai/01_立绘/mai a 中.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 2065218,
+              "sha256": "f4f48ddd4a5ca16afc08bf2caab15e9dfa16c477a6fa308c8b1fe44918c2d21a",
+              "gitBlobSha": "ebda736368e583f4eea0ada4f62ce2b3562a384b",
+              "observedAt": "2026-12-25T17:22:09.929Z",
+              "transport": "headless-google-chrome",
+              "marker": "palette",
+              "page": 1,
+              "kind": "standard",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/mai/01_立绘/mai b 中.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1954482,
+              "sha256": "f7ac6010aabdb0eb396fc0a81c9c1224e6c821657ecc5262072bb4463d68a0fe",
+              "gitBlobSha": "3608c26700d93ed21fb9c523a394d363d00ffa3f",
+              "observedAt": "2026-12-25T17:22:11.435Z",
+              "transport": "headless-google-chrome",
+              "marker": "panel",
+              "page": 2,
+              "kind": "standard",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/mai/01_立绘/mai a 小.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 2195338,
+              "sha256": "bf417704889d5fffee9f6bacb68448f105b3b77fcd483b872306a403981579fa",
+              "gitBlobSha": "58677ba2c93288e2b43c91d2298b48cfb73d0616",
+              "observedAt": "2026-12-25T17:22:09.875Z",
+              "transport": "headless-google-chrome",
+              "marker": "palette",
+              "page": 3,
+              "kind": "small",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/mai/01_立绘/mai b 小.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1897790,
+              "sha256": "6e1d8d9019488799f7dbf5c78d1f45702a00709964ddc390077d9524bde4954f",
+              "gitBlobSha": "04a9ef00817050648d162ca1ddb9771c298438a6",
+              "observedAt": "2026-12-25T17:22:11.355Z",
+              "transport": "headless-google-chrome",
+              "marker": "panel",
+              "page": 4,
+              "kind": "small",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/mai/01_立绘/mai a 大.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 2159853,
+              "sha256": "fed7bdfd29a7bc0c18d081635ad5f2b2b6280056f8013c760de73667e8845389",
+              "gitBlobSha": "b8002530575db40a9213b986617d5f6822d4b20e",
+              "observedAt": "2026-12-25T17:22:09.906Z",
+              "transport": "headless-google-chrome",
+              "marker": "palette",
+              "page": 5,
+              "kind": "large",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/mai/01_立绘/mai b 大.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1679669,
+              "sha256": "1337ec40faa36924e81dd9f7f8ae21a2edf478c21d98821fcffa34a29fb478ff",
+              "gitBlobSha": "6a6738356dcef749983f4a3264e239f75016b9c8",
+              "observedAt": "2026-12-25T17:22:10.973Z",
+              "transport": "headless-google-chrome",
+              "marker": "panel",
+              "page": 6,
+              "kind": "large",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/mai/02_三视图/mai 三视图 奇幻.png",
+              "width": 2460,
+              "height": 1714,
+              "bytes": 2553737,
+              "sha256": "05fe8145e6a6514f9995a41635c1b1ddb44791947ef4e1bd5b3292968a512bf1",
+              "gitBlobSha": "2e6755d3bfc3c94d6e35db500838a1d34ccf67cd",
+              "observedAt": "2026-12-25T17:21:25.819Z",
+              "transport": "headless-google-chrome",
+              "marker": "sheet",
+              "page": 7,
+              "kind": "views",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/mai/02_三视图/mai 三视图 科技.png",
+              "width": 2460,
+              "height": 1714,
+              "bytes": 2380824,
+              "sha256": "4f0461d1cf14c67e4bd8cf04dba41f8f91ad49aa93f451e9902d7a3dba0ce61c",
+              "gitBlobSha": "5314d36e3d7963222d696716d1f864d50bd66a9a",
+              "observedAt": "2026-12-25T17:21:25.926Z",
+              "transport": "headless-google-chrome",
+              "marker": "sheet",
+              "page": 8,
+              "kind": "views",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/mai/03_补充设定/mai 补充设定.png",
+              "width": 1536,
+              "height": 1024,
+              "bytes": 2158414,
+              "sha256": "fb401deeaa0f7353f0d1fdbf55f2a09e503647f4cd7c7f96f123447e18873867",
+              "gitBlobSha": "7b407e0b57aba324f10a6feeb87e1c1d13d7e4af",
+              "observedAt": "2026-12-25T17:22:11.406Z",
+              "transport": "headless-google-chrome",
+              "marker": "index",
+              "page": 9,
+              "kind": "notes",
+              "variant": null
+            },
+            {
+              "path": "角色/mai/04_Q版/mai Q版 a.png",
+              "width": 1184,
+              "height": 1328,
+              "bytes": 1593699,
+              "sha256": "ce737714e7ac3690bd673c5f7c1dbf8411d0f25e8e4c0e0bce3efd110cdaf00a",
+              "gitBlobSha": "21e2e61b5e17d9200910a98ebeb1b2404d833439",
+              "observedAt": "2026-12-25T17:21:36.024Z",
+              "transport": "headless-google-chrome",
+              "marker": "palette",
+              "page": 10,
+              "kind": "chibi",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/mai/04_Q版/mai Q版 b.png",
+              "width": 1182,
+              "height": 1330,
+              "bytes": 1680196,
+              "sha256": "789a6b02dac8826a963e49cfd7e5af1bee6dedb7290db861eb41f70798b53ae3",
+              "gitBlobSha": "4de26163e1dcb78927f614d7ef04a0ef1deeeff2",
+              "observedAt": "2026-12-25T17:21:36.728Z",
+              "transport": "headless-google-chrome",
+              "marker": "panel",
+              "page": 11,
+              "kind": "chibi",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/mai/05_头像/mai 头像 a.png",
+              "width": 1254,
+              "height": 1254,
+              "bytes": 1855298,
+              "sha256": "43c32bac0404f64ec722aa7f24741e8bc26809e9534e352e2ca0c6cbae98e978",
+              "gitBlobSha": "40ecdb5a7ed89cc35af30431cab166fd022bafb3",
+              "observedAt": "2026-12-25T17:21:36.784Z",
+              "transport": "headless-google-chrome",
+              "marker": "palette",
+              "page": 12,
+              "kind": "avatar",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/mai/05_头像/mai 头像 b.png",
+              "width": 1254,
+              "height": 1254,
+              "bytes": 1702498,
+              "sha256": "27e4e668d89771aa4934a7135e2c5ede479a79d6df3d9e652b6923b23bed7f1c",
+              "gitBlobSha": "04cd7465ab132be4cc6b22f8008e8d702cc11c1b",
+              "observedAt": "2026-12-25T17:21:36.965Z",
+              "transport": "headless-google-chrome",
+              "marker": "panel",
+              "page": 13,
+              "kind": "avatar",
+              "variant": "tech"
+            }
+          ]
+        },
+        {
+          "id": "alternative",
+          "title": {
+            "zh": "另一个版本 · larcgpt",
+            "en": "Separate designs by larcgpt",
+            "ja": "別のデザイン · larcgpt"
+          },
+          "source": "separate",
+          "notes": "README.md",
+          "lines": "L107-L109",
+          "files": [
+            {
+              "path": "MAI/Mai_English_角色設定.png",
+              "width": 1122,
+              "height": 1402,
+              "bytes": 2342868,
+              "sha256": "fc09e7dd9be02a88102b5f7123c1862d8206d0a56990fba2002f7d92833e7042",
+              "gitBlobSha": "08c31b85906e2af40415ad84ff94286cfe3785c0",
+              "observedAt": "2026-12-25T17:33:30.088Z",
+              "transport": "headless-google-chrome",
+              "marker": "publisher",
+              "label": {
+                "zh": "设定卡 · 英文",
+                "en": "Profile · English",
+                "ja": "設定カード · 英語"
+              }
+            },
+            {
+              "path": "MAI/Mai_Main_1.png",
+              "width": 941,
+              "height": 1672,
+              "bytes": 2372088,
+              "sha256": "caabc589988cd7fd7dd3db5d718699ef0f08b72b3a2ea6347ee949847562f0aa",
+              "gitBlobSha": "2a77e5bd3a18b96660f65e9e811c5f88ddda1c2a",
+              "observedAt": "2026-12-25T17:33:30.010Z",
+              "transport": "headless-google-chrome",
+              "marker": "publisher",
+              "label": {
+                "zh": "角色卡 1",
+                "en": "Character card 1",
+                "ja": "キャラクターカード 1"
+              }
+            },
+            {
+              "path": "MAI/Mai_Main_2.png",
+              "width": 941,
+              "height": 1672,
+              "bytes": 2354592,
+              "sha256": "ddc5139a08c800eaa93fca4f89bc1b008d2060d855553f8739561fdcadd2a3b7",
+              "gitBlobSha": "486054fb85417b9a8a4560d69d1542624c0c346b",
+              "observedAt": "2026-12-25T17:33:30.144Z",
+              "transport": "headless-google-chrome",
+              "marker": "publisher",
+              "label": {
+                "zh": "角色卡 2",
+                "en": "Character card 2",
+                "ja": "キャラクターカード 2"
+              }
+            },
+            {
+              "path": "MAI/Mai_Main_3.png",
+              "width": 941,
+              "height": 1672,
+              "bytes": 2295008,
+              "sha256": "b8b827d83ea0b99fbd18609efbfbac4c89d4b2d8e805775057bed67e888304d9",
+              "gitBlobSha": "bf90f2c82e96cc47d5ba6c8369c8ad877b0f1c65",
+              "observedAt": "2026-12-25T17:33:29.944Z",
+              "transport": "headless-google-chrome",
+              "marker": "publisher",
+              "label": {
+                "zh": "角色卡 3",
+                "en": "Character card 3",
+                "ja": "キャラクターカード 3"
+              }
+            },
+            {
+              "path": "MAI/Mai_Wallpaper_1.png",
+              "width": 1672,
+              "height": 941,
+              "bytes": 2438761,
+              "sha256": "9519ad15a11a4c19ecd85e1a93f5e0f017812a5f3b3ed82394a0f01d70611173",
+              "gitBlobSha": "d1e935d6d075df4b8431761d1f469cc958a060ef",
+              "observedAt": "2026-12-25T17:33:31.391Z",
+              "transport": "headless-google-chrome",
+              "marker": "publisher",
+              "label": {
+                "zh": "横版壁纸 1",
+                "en": "Wallpaper 1",
+                "ja": "横長壁紙 1"
+              }
+            },
+            {
+              "path": "MAI/Mai_Wallpaper_2.png",
+              "width": 1672,
+              "height": 941,
+              "bytes": 2373274,
+              "sha256": "a66979317c06de50cb3d5d38ee42d4d406ac9696239c630b8c14410d608917d3",
+              "gitBlobSha": "b8e089174a918ea89dd004c64763bf5766452abd",
+              "observedAt": "2026-12-25T17:33:31.616Z",
+              "transport": "headless-google-chrome",
+              "marker": "publisher",
+              "label": {
+                "zh": "横版壁纸 2",
+                "en": "Wallpaper 2",
+                "ja": "横長壁紙 2"
+              }
+            },
+            {
+              "path": "MAI/Mai_Wallpaper_3.png",
+              "width": 1672,
+              "height": 941,
+              "bytes": 2309026,
+              "sha256": "078d6062d442a65fa2dcf11bda929acd52e5380902560dafd5073278741948d5",
+              "gitBlobSha": "3f6ea24253c28a3790f976a18f8a17547683e8ff",
+              "observedAt": "2026-12-25T17:33:31.454Z",
+              "transport": "headless-google-chrome",
+              "marker": "publisher",
+              "label": {
+                "zh": "横版壁纸 3",
+                "en": "Wallpaper 3",
+                "ja": "横長壁紙 3"
+              }
+            },
+            {
+              "path": "MAI/Mai_日文_角色設定.png",
+              "width": 1122,
+              "height": 1402,
+              "bytes": 2353705,
+              "sha256": "832cdfa597d51b14226c2f59a3bea853671436d1c94ccc650db43c422269bdae",
+              "gitBlobSha": "5737000f876796f9d39b0b91c6e3cd267eaf4694",
+              "observedAt": "2026-12-25T17:33:31.542Z",
+              "transport": "headless-google-chrome",
+              "marker": "publisher",
+              "label": {
+                "zh": "设定卡 · 日文",
+                "en": "Profile · Japanese",
+                "ja": "設定カード · 日本語"
+              }
+            },
+            {
+              "path": "MAI/Mai_繁體中文_角色設定.png",
+              "width": 1122,
+              "height": 1402,
+              "bytes": 2395805,
+              "sha256": "bbf489103a7234651778f63b7ae6a3579b68268c3c3a03ab4092f1541a4f6686",
+              "gitBlobSha": "c77454e0015b178b649ca4307ce1fcc611782a96",
+              "observedAt": "2026-12-25T17:33:33.916Z",
+              "transport": "headless-google-chrome",
+              "marker": "publisher",
+              "label": {
+                "zh": "设定卡 · 繁中",
+                "en": "Profile · Traditional Chinese",
+                "ja": "設定カード · 繁体字中国語"
+              }
+            }
+          ],
+          "settingLine": "L1540"
+        }
+      ]
+    },
+    {
+      "characterId": "fuh-minicpm-stargazer",
+      "entity": "minicpm",
+      "key": "minicpm",
+      "policies": [
+        "minicpm"
+      ],
+      "scope": {
+        "zh": "MiniCPM 仓库的 Apache 2.0 第 6 条保留商标使用限制。没有找到覆盖插画中 MiniCPM 星芒和 OpenBMB 砖墙标识的单独许可。",
+        "en": "Section 6 of the Apache 2.0 license in the MiniCPM repository limits trademark use. We found no separate grant for the MiniCPM starburst or OpenBMB brick emblem in these drawings.",
+        "ja": "MiniCPM のリポジトリにある Apache 2.0 第6条は商標の利用を制限しています。絵に描かれた MiniCPM の星と OpenBMB のれんがのマークについて、個別の許諾は確認できませんでした。"
+      },
+      "designLines": "L16-L17",
+      "locations": {
+        "scarf": {
+          "zh": "围巾末端的 OpenBMB 砖墙标",
+          "en": "OpenBMB bricks at the end of the scarf",
+          "ja": "マフラーの先の OpenBMB のれんが"
+        },
+        "star": {
+          "zh": "武器上的星芒及围巾上的砖墙标",
+          "en": "Starburst on the weapon and bricks on the scarf",
+          "ja": "武器の星とマフラーのれんが"
+        },
+        "sheet": {
+          "zh": "页首星芒和立绘中的围巾标识",
+          "en": "Starburst in the header and emblems on scarves",
+          "ja": "見出しの星と立ち絵のマフラーのマーク"
+        }
+      },
+      "editions": [
+        {
+          "id": "current",
+          "source": "primary",
+          "notes": "角色/minicpm/设定.md",
+          "lines": "L5-L6",
+          "files": [
+            {
+              "path": "角色/minicpm/01_立绘/minicpm a 中.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1411998,
+              "sha256": "f00805f7ad319edca54ef64409dec18dbc3dd85a48c83e48235ec762bb51bdac",
+              "gitBlobSha": "535aef410e2b051d05fd77971a0dd1e670810eb0",
+              "observedAt": "2026-12-25T17:22:14.011Z",
+              "transport": "headless-google-chrome",
+              "marker": "star",
+              "page": 1,
+              "kind": "standard",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/minicpm/01_立绘/minicpm a 小.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1244128,
+              "sha256": "04748207be7536874b7f62a5220c497e5210120788a64a9959452c4074a9aef7",
+              "gitBlobSha": "d7f12d87650f924841c4c81560014cbee2944c3f",
+              "observedAt": "2026-12-25T17:22:15.088Z",
+              "transport": "headless-google-chrome",
+              "marker": "star",
+              "page": 2,
+              "kind": "small",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/minicpm/01_立绘/minicpm a 大.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1794177,
+              "sha256": "239ffe598e787b7ed7b15e62ca54044275b8b639d367b9c9918fb75d932fafc1",
+              "gitBlobSha": "dfdf357f74c06665bd9dea1766f07989486194ea",
+              "observedAt": "2026-12-25T17:22:14.909Z",
+              "transport": "headless-google-chrome",
+              "marker": "star",
+              "page": 3,
+              "kind": "large",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/minicpm/02_三视图/minicpm 三视图 玄幻.png",
+              "width": 3000,
+              "height": 1950,
+              "bytes": 2718211,
+              "sha256": "c1ef9d36b41c491fcf3b1df916bfc28aab56e6d237d52f8f23eced4eeefa0989",
+              "gitBlobSha": "eaef08901c022796b6d462972225f265ae9b3e90",
+              "observedAt": "2026-12-25T17:21:27.344Z",
+              "transport": "headless-google-chrome",
+              "marker": "scarf",
+              "page": 4,
+              "kind": "views",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/minicpm/04_Q版/minicpm Q版 a.png",
+              "width": 1295,
+              "height": 1417,
+              "bytes": 1382077,
+              "sha256": "5219d34fb1894d8c2f397a3d0ff0c9b54008b989a072d36587bb417b97678ba4",
+              "gitBlobSha": "d4371c36d4f6ef6d5593548e2066ba43c5ab8dd3",
+              "observedAt": "2026-12-25T17:21:39.317Z",
+              "transport": "headless-google-chrome",
+              "marker": "star",
+              "page": 5,
+              "kind": "chibi",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/minicpm/05_头像/minicpm 头像 a.png",
+              "width": 1379,
+              "height": 1379,
+              "bytes": 1918593,
+              "sha256": "27b42306f36842810d3e4ec56716dd28d785c9475ac0939331fd2a09c54dcd1b",
+              "gitBlobSha": "7df465cce48c62022965f48fe61200b9b1122990",
+              "observedAt": "2026-12-25T17:21:40.754Z",
+              "transport": "headless-google-chrome",
+              "marker": "star",
+              "page": 6,
+              "kind": "avatar",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/minicpm/01_立绘/minicpm b 中.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1201485,
+              "sha256": "669de845dc00d8e36c3a1389c118506942ed4ec176efe04f408a5b62c0807a93",
+              "gitBlobSha": "af7cd21560e496373773084af6f6b36414e7e582",
+              "observedAt": "2026-12-25T17:22:15.887Z",
+              "transport": "headless-google-chrome",
+              "marker": "scarf",
+              "page": 7,
+              "kind": "standard",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/minicpm/01_立绘/minicpm b 小.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1142791,
+              "sha256": "4a6e400ea8f97a56521ac6cb4c3a8a215165cdbf45734734b3c8b2fe57062a10",
+              "gitBlobSha": "8dc010d3d36bcd1f3132ad5ad74295f4e1cf2fd1",
+              "observedAt": "2026-12-25T17:22:17.010Z",
+              "transport": "headless-google-chrome",
+              "marker": "scarf",
+              "page": 8,
+              "kind": "small",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/minicpm/01_立绘/minicpm b 大.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1314420,
+              "sha256": "63e8a8df963be05342dae295d44d58201237d0e497633998712a8f123fb9b6d6",
+              "gitBlobSha": "2c10c0827792b56767faddf6129fdbbf2a16ebbb",
+              "observedAt": "2026-12-25T17:22:16.137Z",
+              "transport": "headless-google-chrome",
+              "marker": "scarf",
+              "page": 9,
+              "kind": "large",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/minicpm/02_三视图/minicpm 三视图 科技.png",
+              "width": 3000,
+              "height": 1950,
+              "bytes": 2398882,
+              "sha256": "8c59ba4e69ffa00662254e6398f2fc007dadb043869beb8dd448d26bbe20ee43",
+              "gitBlobSha": "52c25bf874c444609d0c21efbd462c3dfcd03909",
+              "observedAt": "2026-12-25T17:21:27.374Z",
+              "transport": "headless-google-chrome",
+              "marker": "scarf",
+              "page": 10,
+              "kind": "views",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/minicpm/04_Q版/minicpm Q版 b.png",
+              "width": 1295,
+              "height": 1417,
+              "bytes": 1123408,
+              "sha256": "9ae068ffdc38bcecfd50749b83d563656729f1cc804da4616fe65cf65a2258c2",
+              "gitBlobSha": "fc4698aa3cca3508ff33a89be090c9ac69811110",
+              "observedAt": "2026-12-25T17:21:40.123Z",
+              "transport": "headless-google-chrome",
+              "marker": "star",
+              "page": 11,
+              "kind": "chibi",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/minicpm/05_头像/minicpm 头像 b.png",
+              "width": 1379,
+              "height": 1379,
+              "bytes": 1894158,
+              "sha256": "64bf6ae5558dfd9200ce3f9c93b0bb69c77296833726bec7c693acdb50d7f451",
+              "gitBlobSha": "12edaac1328abd652e2d8d32618164632493b806",
+              "observedAt": "2026-12-25T17:21:41.196Z",
+              "transport": "headless-google-chrome",
+              "marker": "star",
+              "page": 12,
+              "kind": "avatar",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/minicpm/03_补充设定/minicpm 补充设定.png",
+              "width": 3000,
+              "height": 2050,
+              "bytes": 2476640,
+              "sha256": "ad96ab60ea393a146ef2235a83a07827db374d01049fa05b961c6b954ef04180",
+              "gitBlobSha": "dc06b925c549a38255cdf90e234a01baa1cde435",
+              "observedAt": "2026-12-25T17:22:17.484Z",
+              "transport": "headless-google-chrome",
+              "marker": "sheet",
+              "page": 13,
+              "kind": "notes",
+              "variant": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "characterId": "fuh-nemotron-dual-forms",
+      "entity": "nvidia-nemotron",
+      "key": "nemotron",
+      "policies": [
+        "nemotron"
+      ],
+      "scope": {
+        "zh": "NVIDIA 品牌指南专门提到含其品牌元素的第三方插画。风轮和机械蛇上的眼形图标仍需单独确认。",
+        "en": "NVIDIA’s guidelines address third-party artwork containing its branding. Use of the eye symbol on the turbine and mechanical snake remains unconfirmed.",
+        "ja": "NVIDIA の指針は同社のマークを含む第三者の絵に言及しています。風車と機械の蛇にある目のマークについては個別の確認が必要です。"
+      },
+      "designLines": "L11",
+      "locations": {
+        "wheel": {
+          "zh": "背后风轮中心的 NVIDIA 眼标",
+          "en": "NVIDIA eye at the center of the turbine",
+          "ja": "背中の風車の中央にある NVIDIA の目"
+        },
+        "module": {
+          "zh": "手中机械蛇模块的 NVIDIA 眼标",
+          "en": "NVIDIA eye on the snake module in the hands",
+          "ja": "手にした機械の蛇のモジュールにある NVIDIA の目"
+        },
+        "sheet": {
+          "zh": "下方风轮配件图中的 NVIDIA 眼标",
+          "en": "NVIDIA eye in the turbine detail below",
+          "ja": "下部の風車の詳細図にある NVIDIA の目"
+        },
+        "notes": {
+          "zh": "风轮和角色示例中的 NVIDIA 眼标",
+          "en": "NVIDIA eye on the turbine and example figures",
+          "ja": "風車とキャラクターの作例にある NVIDIA の目"
+        },
+        "publisher": {
+          "zh": "发布者仅说明可下载使用，未明确转载许可",
+          "en": "Download and use mentioned. Republication unconfirmed.",
+          "ja": "ダウンロード利用の記載あり。転載は未確認。"
+        }
+      },
+      "editions": [
+        {
+          "id": "current",
+          "source": "primary",
+          "notes": "角色/nemotron/设定.md",
+          "lines": "L3",
+          "files": [
+            {
+              "path": "角色/nemotron/01_立绘/nemotron a 中.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 2064937,
+              "sha256": "650741fcaf842a3825060e0fc92b9a59cde793ccc445b14954f9710a9b2a617e",
+              "gitBlobSha": "57c6625147d016a0e7defcbafedbb99785cf7430",
+              "observedAt": "2026-12-25T17:22:20.091Z",
+              "transport": "headless-google-chrome",
+              "marker": "wheel",
+              "page": 1,
+              "kind": "standard",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/nemotron/01_立绘/nemotron b 中.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1811642,
+              "sha256": "904f6c6c3d3069011226d9db374c102ca6ef6a773fc1905145ff8ed1f7df1db3",
+              "gitBlobSha": "5d74d9132e436da7fe603bee871633baded48044",
+              "observedAt": "2026-12-25T17:22:21.333Z",
+              "transport": "headless-google-chrome",
+              "marker": "wheel",
+              "page": 2,
+              "kind": "standard",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/nemotron/01_立绘/nemotron a 小.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1355681,
+              "sha256": "9f0f26853b970d23432288b813a87d888e477fc4ba54c6289e6be9955756b773",
+              "gitBlobSha": "3153a24440ed845e04afdaaf46e2aa9cf2b9661c",
+              "observedAt": "2026-12-25T17:22:21.299Z",
+              "transport": "headless-google-chrome",
+              "marker": "wheel",
+              "page": 3,
+              "kind": "small",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/nemotron/01_立绘/nemotron b 小.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1226578,
+              "sha256": "6ed3e9d2cd125b9a6ee8566248035b04e385672fe8626c06156da65443cf5519",
+              "gitBlobSha": "84d539401c7e01e405a0d8df4634674b7ac7e36d",
+              "observedAt": "2026-12-25T17:22:21.746Z",
+              "transport": "headless-google-chrome",
+              "marker": "wheel",
+              "page": 4,
+              "kind": "small",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/nemotron/01_立绘/nemotron a 大.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 2263994,
+              "sha256": "0728734c9f00dda4da4d481f8d1bf9cb13e450becb8cfde7dc614987b7925e1e",
+              "gitBlobSha": "f9f9cc1f3bd18c100536a03f49d191bb42b4c533",
+              "observedAt": "2026-12-25T17:22:20.486Z",
+              "transport": "headless-google-chrome",
+              "marker": "wheel",
+              "page": 5,
+              "kind": "large",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/nemotron/01_立绘/nemotron b 大.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 2153075,
+              "sha256": "9bec64e50d67cef020e8238130d7184fd0484220730243e0135c751dfff1e033",
+              "gitBlobSha": "d877f5a5d26c6fef5f3acc49df7047f9c10fa1e9",
+              "observedAt": "2026-12-25T17:22:21.773Z",
+              "transport": "headless-google-chrome",
+              "marker": "wheel",
+              "page": 6,
+              "kind": "large",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/nemotron/02_三视图/nemotron 三视图 奇幻.png",
+              "width": 2640,
+              "height": 1620,
+              "bytes": 1667783,
+              "sha256": "1863cc65381b767805b97d723709dd19110ab6955379419a3f43b0ec4628af29",
+              "gitBlobSha": "7afad7ea8ac192eb2bddcee4d4faced8a7b1e22e",
+              "observedAt": "2026-12-25T17:21:28.625Z",
+              "transport": "headless-google-chrome",
+              "marker": "sheet",
+              "page": 7,
+              "kind": "views",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/nemotron/02_三视图/nemotron 三视图 科技.png",
+              "width": 2640,
+              "height": 1620,
+              "bytes": 1468446,
+              "sha256": "848c1fac7c136cd2106d5b446f3b2798f5885860bf512a92b606ac9707d81d0d",
+              "gitBlobSha": "32d0878f23d690642b35a924ce2aa4bed8c7b0f4",
+              "observedAt": "2026-12-25T17:21:31.076Z",
+              "transport": "github-git-blob",
+              "rawVerifiedAt": "2026-12-25T17:32:49.361Z",
+              "marker": "sheet",
+              "page": 8,
+              "kind": "views",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/nemotron/03_补充设定/nemotron 补充设定.png",
+              "width": 2600,
+              "height": 1720,
+              "bytes": 2059175,
+              "sha256": "e355c3d728db8eda28a24e1586ebbdd331149573378de2d11f7c0a131337f8b8",
+              "gitBlobSha": "5ceadd5883172ddcc9ef51b538b9201e35d39b30",
+              "observedAt": "2026-12-25T17:22:22.615Z",
+              "transport": "headless-google-chrome",
+              "marker": "notes",
+              "page": 9,
+              "kind": "notes",
+              "variant": null
+            },
+            {
+              "path": "角色/nemotron/04_Q版/nemotron Q版 a.png",
+              "width": 1216,
+              "height": 1293,
+              "bytes": 1479033,
+              "sha256": "7f510fe64051793399f9c8c27e4b44d0ebbf65cdb9843870edf1b0be277926e7",
+              "gitBlobSha": "54693d58e132674b16367f5adadac24592bf8a1b",
+              "observedAt": "2026-12-25T17:21:44.471Z",
+              "transport": "headless-google-chrome",
+              "marker": "wheel",
+              "page": 10,
+              "kind": "chibi",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/nemotron/04_Q版/nemotron Q版 b.png",
+              "width": 1199,
+              "height": 1312,
+              "bytes": 1382427,
+              "sha256": "968421d944614e21bc721908d6ce5d8bc82cde70ab4b7eea071a1e9f6ef88ecc",
+              "gitBlobSha": "fa39bc1f36f85f828f39e48b3f2a2ab75a23b55e",
+              "observedAt": "2026-12-25T17:21:44.306Z",
+              "transport": "headless-google-chrome",
+              "marker": "wheel",
+              "page": 11,
+              "kind": "chibi",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/nemotron/05_头像/nemotron 头像 a.png",
+              "width": 1254,
+              "height": 1254,
+              "bytes": 1569438,
+              "sha256": "6fd75774ff9456659a77f193580cfdfff6c4d597ffc39268a13407cf92f7a3d1",
+              "gitBlobSha": "f18ff7875259d3d2d120035598d4ece7c9ce92f8",
+              "observedAt": "2026-12-25T17:21:45.414Z",
+              "transport": "headless-google-chrome",
+              "marker": "module",
+              "page": 12,
+              "kind": "avatar",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/nemotron/05_头像/nemotron 头像 b.png",
+              "width": 1254,
+              "height": 1254,
+              "bytes": 1499238,
+              "sha256": "c19d3bcd44e982402c90c5421283167ba95c80a7ff4c47a970b238bcadd3b80e",
+              "gitBlobSha": "0a4cac796c53eb77a501ae087d177c582ef08ba7",
+              "observedAt": "2026-12-25T17:21:45.641Z",
+              "transport": "headless-google-chrome",
+              "marker": "module",
+              "page": 13,
+              "kind": "avatar",
+              "variant": "tech"
+            }
+          ]
+        },
+        {
+          "id": "previous",
+          "title": {
+            "zh": "Nemotron 旧版 · v1.13",
+            "en": "Superseded Nemotron designs · v1.13",
+            "ja": "Nemotron 旧版 · v1.13"
+          },
+          "source": "earlier",
+          "notes": "角色/nemotron/设定.md",
+          "lines": "L3",
+          "files": [
+            {
+              "path": "角色/nemotron/04_Q版/nemotron Q版 a.png",
+              "width": 1199,
+              "height": 1312,
+              "bytes": 1463363,
+              "sha256": "02eee9a490b3f23b2f2ea850045b8afd8788d4b7cad7bbaefa4d87cb16527137",
+              "gitBlobSha": "22857177e8d1ab51e8d5e096abba50b8afc9aaef",
+              "observedAt": "2026-12-25T17:28:04.315Z",
+              "transport": "headless-google-chrome",
+              "marker": "wheel",
+              "kind": "chibi",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/nemotron/04_Q版/nemotron Q版 b.png",
+              "width": 1199,
+              "height": 1312,
+              "bytes": 1373450,
+              "sha256": "1dafeb006dd4c3ec56c5aca8577ac27e89875d8a7537fe76d2f899f7d7ca291d",
+              "gitBlobSha": "7c1e34c9e7b98cb0118f8d3abba89b122951ac02",
+              "observedAt": "2026-12-25T17:28:04.845Z",
+              "transport": "headless-google-chrome",
+              "marker": "wheel",
+              "kind": "chibi",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/nemotron/05_头像/nemotron 头像 a.png",
+              "width": 1254,
+              "height": 1254,
+              "bytes": 2115727,
+              "sha256": "6f26e289e0af45fe722b8421f27288c42ebd14582636aee44cf16faff8c0f10b",
+              "gitBlobSha": "71f80f656dce376dab7746a59d92260248d781fa",
+              "observedAt": "2026-12-25T17:28:05.804Z",
+              "transport": "headless-google-chrome",
+              "marker": "wheel",
+              "kind": "avatar",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/nemotron/05_头像/nemotron 头像 b.png",
+              "width": 1254,
+              "height": 1254,
+              "bytes": 1816603,
+              "sha256": "4c6424384ecc5381274bc04ab287dfc53ade418a26fe4c73a7c857bad9061fe6",
+              "gitBlobSha": "67ab483ec9ccbf474618b4b566309382f5939a9c",
+              "observedAt": "2026-12-25T17:28:04.905Z",
+              "transport": "headless-google-chrome",
+              "marker": "wheel",
+              "kind": "avatar",
+              "variant": "tech"
+            }
+          ]
+        },
+        {
+          "id": "alternative",
+          "title": {
+            "zh": "另一个版本 · larcgpt",
+            "en": "Separate designs by larcgpt",
+            "ja": "別のデザイン · larcgpt"
+          },
+          "source": "separate",
+          "notes": "README.md",
+          "lines": "L107-L109",
+          "files": [
+            {
+              "path": "Nemotron/Mobile_Wallpaper_1.png",
+              "width": 941,
+              "height": 1672,
+              "bytes": 2467696,
+              "sha256": "3956c78176d2925780806b4d72c69a0aad287ffd75057510d42deebf75067977",
+              "gitBlobSha": "008fa8a664921c7c75081fb0005f739c19233846",
+              "observedAt": "2026-12-25T17:33:33.375Z",
+              "transport": "headless-google-chrome",
+              "marker": "publisher",
+              "label": {
+                "zh": "手机壁纸",
+                "en": "Mobile wallpaper",
+                "ja": "スマホ壁紙"
+              }
+            },
+            {
+              "path": "Nemotron/Nemotron_English_角色設定.png",
+              "width": 948,
+              "height": 1659,
+              "bytes": 2286863,
+              "sha256": "3a02d1112a8d37e0cc688f3202d0c03b6158adb9cccdf8588796e704ec043e41",
+              "gitBlobSha": "560600958283ca211961b2c7f9fcb5640124c5ce",
+              "observedAt": "2026-12-25T17:33:33.408Z",
+              "transport": "headless-google-chrome",
+              "marker": "publisher",
+              "label": {
+                "zh": "设定卡 · 英文",
+                "en": "Profile · English",
+                "ja": "設定カード · 英語"
+              }
+            },
+            {
+              "path": "Nemotron/Nemotron_Main_1.png",
+              "width": 1024,
+              "height": 1536,
+              "bytes": 2495985,
+              "sha256": "8b38e3fd14dbff6b19eec2c94421afa9ff88a3ed38392b83068a4bfb32506631",
+              "gitBlobSha": "8dd9dc14b042f8de4b21db25f6b2f3930fc1973e",
+              "observedAt": "2026-12-25T17:33:33.458Z",
+              "transport": "headless-google-chrome",
+              "marker": "publisher",
+              "label": {
+                "zh": "角色卡 1",
+                "en": "Character card 1",
+                "ja": "キャラクターカード 1"
+              }
+            },
+            {
+              "path": "Nemotron/Nemotron_Wallpaper_1.png",
+              "width": 1672,
+              "height": 941,
+              "bytes": 2326350,
+              "sha256": "e8f864ae5be9d01a3e4310edced7e59fbab537c5fc35e678f2931fae4f88a7b5",
+              "gitBlobSha": "fe8925835866a673b040be677ac3e1aef6dc04f0",
+              "observedAt": "2026-12-25T17:33:34.840Z",
+              "transport": "headless-google-chrome",
+              "marker": "publisher",
+              "label": {
+                "zh": "横版壁纸 1",
+                "en": "Wallpaper 1",
+                "ja": "横長壁紙 1"
+              }
+            },
+            {
+              "path": "Nemotron/Nemotron_日文_角色設定.png",
+              "width": 948,
+              "height": 1659,
+              "bytes": 2244388,
+              "sha256": "ba9552f95d2e38485ea59cda7bdfd8d1fc5dab5c002370120d0dd3dcfd97689e",
+              "gitBlobSha": "fc2fcd762ecf7ec7e638f630341bd39b872582a2",
+              "observedAt": "2026-12-25T17:33:34.867Z",
+              "transport": "headless-google-chrome",
+              "marker": "publisher",
+              "label": {
+                "zh": "设定卡 · 日文",
+                "en": "Profile · Japanese",
+                "ja": "設定カード · 日本語"
+              }
+            },
+            {
+              "path": "Nemotron/Nemotron_繁體中文_角色設定.png",
+              "width": 948,
+              "height": 1659,
+              "bytes": 2340205,
+              "sha256": "9e2591d0cf3c3188e10337ba76dbdd1fb393952dc477045707b6a30d33341717",
+              "gitBlobSha": "8ba9f5bcac0f7f200c6c31becb772710ff138f1d",
+              "observedAt": "2026-12-25T17:33:34.948Z",
+              "transport": "headless-google-chrome",
+              "marker": "publisher",
+              "label": {
+                "zh": "设定卡 · 繁中",
+                "en": "Profile · Traditional Chinese",
+                "ja": "設定カード · 繁体字中国語"
+              }
+            }
+          ],
+          "settingLine": "L1469"
+        }
+      ]
+    },
+    {
+      "characterId": "fuh-flux",
+      "entity": "flux",
+      "key": "flux",
+      "policies": [
+        "flux"
+      ],
+      "scope": {
+        "zh": "BFL 的品牌指南要求保持标识原样并留出净空。作者把标识绘在圆形胸针内，未确认这类画面的转载条件。",
+        "en": "The BFL guidelines require an unchanged logo with clear space. We could not confirm permission to republish artwork that frames it inside a round brooch.",
+        "ja": "BFL の指針はロゴを変更せず周囲に余白を設けるよう求めています。丸いブローチに描いた絵の転載条件は未確認です。"
+      },
+      "designLines": "L18-L19",
+      "locations": {
+        "pin": {
+          "zh": "领口圆形胸针里的 BFL 三角标",
+          "en": "BFL triangle in the round collar pin",
+          "ja": "襟元の丸いブローチの BFL の三角形"
+        },
+        "badge": {
+          "zh": "衣装上的 BFL 三角圆章",
+          "en": "Round BFL badge on the outfit",
+          "ja": "衣装にある丸い BFL の記章"
+        },
+        "sheet": {
+          "zh": "正视图的 BFL 圆形胸章",
+          "en": "Round BFL badge in the front view",
+          "ja": "正面図の丸い BFL の記章"
+        },
+        "notes": {
+          "zh": "示例立绘上的 BFL 三角胸章",
+          "en": "BFL triangle on the example figures",
+          "ja": "立ち絵の作例にある BFL の三角形"
+        }
+      },
+      "editions": [
+        {
+          "id": "current",
+          "source": "primary",
+          "notes": "角色/flux/设定.md",
+          "lines": "L5-L6",
+          "files": [
+            {
+              "path": "角色/flux/01_立绘/flux a 中.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1055540,
+              "sha256": "c805aff5fef8b2a22714b6ebcefdae3a06e7b9d31cbd3bd1178fe07c70b890f0",
+              "gitBlobSha": "b599ed231574da70d3747895f686f2c69b8976de",
+              "observedAt": "2026-12-25T17:21:56.040Z",
+              "transport": "headless-google-chrome",
+              "marker": "pin",
+              "page": 1,
+              "kind": "standard",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/flux/01_立绘/flux a 小.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 987290,
+              "sha256": "6ecd74812bf68f0e566acf3da5bdeb6e9ad594b701bbf469769add6395df86b9",
+              "gitBlobSha": "7e8e11897f7024caef2c4bea46aed13048fa5664",
+              "observedAt": "2026-12-25T17:21:56.359Z",
+              "transport": "headless-google-chrome",
+              "marker": "pin",
+              "page": 2,
+              "kind": "small",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/flux/01_立绘/flux a 大.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1464738,
+              "sha256": "eaa5fdf6a0e0f1676cfcf3f189d88556f438ff6c0df428e16c27a58926071f5f",
+              "gitBlobSha": "6d214244505019cd94b3dcaabace2744f3ffe531",
+              "observedAt": "2026-12-25T17:21:56.161Z",
+              "transport": "headless-google-chrome",
+              "marker": "pin",
+              "page": 3,
+              "kind": "large",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/flux/02_三视图/flux 三视图 奇幻.png",
+              "width": 3000,
+              "height": 1950,
+              "bytes": 2632453,
+              "sha256": "2897e4eb8f7c482adf06165d8607d3fb0f83e5dcebd9c0bffad8815f2f9b8bd5",
+              "gitBlobSha": "8f3ac3785ecc41115f693ae7a16d6883efefcf1b",
+              "observedAt": "2026-12-25T17:21:23.801Z",
+              "transport": "headless-google-chrome",
+              "marker": "sheet",
+              "page": 4,
+              "kind": "views",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/flux/04_Q版/flux Q版 a.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1248143,
+              "sha256": "9db9c7a43496e71e4cf0ae9dd26c044492ccd507d8bc0e10237ecc440125080a",
+              "gitBlobSha": "a94457bd399c83aeee6c98e6ee7e31e3f228771d",
+              "observedAt": "2026-12-25T17:21:33.437Z",
+              "transport": "headless-google-chrome",
+              "marker": "pin",
+              "page": 5,
+              "kind": "chibi",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/flux/05_头像/flux 头像 a.png",
+              "width": 1280,
+              "height": 1280,
+              "bytes": 1470179,
+              "sha256": "049552ae196505c1627df740ebefc98179c9c1b75f94330e950dea554662967f",
+              "gitBlobSha": "05b98097359454355e2a036a85306b996e94bd27",
+              "observedAt": "2026-12-25T17:21:34.006Z",
+              "transport": "headless-google-chrome",
+              "marker": "pin",
+              "page": 6,
+              "kind": "avatar",
+              "variant": "fantasy"
+            },
+            {
+              "path": "角色/flux/01_立绘/flux b 中.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1045345,
+              "sha256": "6ed629e0a2f9d25ab58852df86a56e8d3ed1192249cb15a41bb70bb6e0a1a219",
+              "gitBlobSha": "69a64dd399fa4215f74b40affedd9cf77b342b81",
+              "observedAt": "2026-12-25T17:21:56.890Z",
+              "transport": "headless-google-chrome",
+              "marker": "badge",
+              "page": 7,
+              "kind": "standard",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/flux/01_立绘/flux b 小.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1146506,
+              "sha256": "9016c78fee32641ebf00d7e00e290eb7286102608e4c567fd369b32763298f0a",
+              "gitBlobSha": "ed074ed88ffa2c42deef36d53ae0aa901165ed9a",
+              "observedAt": "2026-12-25T17:21:57.486Z",
+              "transport": "headless-google-chrome",
+              "marker": "badge",
+              "page": 8,
+              "kind": "small",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/flux/01_立绘/flux b 大.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1268428,
+              "sha256": "81fed42da31be565370520f911932ab83e607f48514990ec7d742452ee9c6510",
+              "gitBlobSha": "7c7ff1f937cd7624c5f53039d35d0aaa129d26b5",
+              "observedAt": "2026-12-25T17:21:57.348Z",
+              "transport": "headless-google-chrome",
+              "marker": "pin",
+              "page": 9,
+              "kind": "large",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/flux/02_三视图/flux 三视图 科幻.png",
+              "width": 3000,
+              "height": 1950,
+              "bytes": 2105099,
+              "sha256": "64118da19ad332fb43705588db8ac930880e0686a7f7995050dbc0f03b3b7787",
+              "gitBlobSha": "80880c366469957b448b05a5f73ab81a28a64890",
+              "observedAt": "2026-12-25T17:21:24.703Z",
+              "transport": "headless-google-chrome",
+              "marker": "sheet",
+              "page": 10,
+              "kind": "views",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/flux/04_Q版/flux Q版 b.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 1069844,
+              "sha256": "5c2e578363372a77ffc8e29b8e3e811d34f4cc9b8393a90069b4c1c26b0e87f2",
+              "gitBlobSha": "4d7b91d38a782de3da1edd9544a7d2ffe1c8bfe8",
+              "observedAt": "2026-12-25T17:21:33.636Z",
+              "transport": "headless-google-chrome",
+              "marker": "badge",
+              "page": 11,
+              "kind": "chibi",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/flux/05_头像/flux 头像 b.png",
+              "width": 1280,
+              "height": 1280,
+              "bytes": 1311115,
+              "sha256": "e8f9424432e62364b09f5da05531da445095775f55211e378bca72e37cb259b1",
+              "gitBlobSha": "19446da83d31375203dd27df0fd4bcbab4be2a8f",
+              "observedAt": "2026-12-25T17:21:34.512Z",
+              "transport": "headless-google-chrome",
+              "marker": "badge",
+              "page": 12,
+              "kind": "avatar",
+              "variant": "tech"
+            },
+            {
+              "path": "角色/flux/03_补充设定/flux 补充设定.png",
+              "width": 3000,
+              "height": 2050,
+              "bytes": 3056655,
+              "sha256": "9caff5d54ed45fa8b1cb9ded705597ccb077cc7f3511681ae6eb91f32b5cb237",
+              "gitBlobSha": "e776fa9200b0384f1fc735c4d3fab62c026e0265",
+              "observedAt": "2026-12-25T17:21:58.098Z",
+              "transport": "headless-google-chrome",
+              "marker": "notes",
+              "page": 13,
+              "kind": "notes",
+              "variant": null
+            }
+          ]
+        },
+        {
+          "id": "holiday",
+          "title": {
+            "zh": "2026 圣诞限定",
+            "en": "Christmas 2026",
+            "ja": "2026年クリスマス限定"
+          },
+          "source": "primary",
+          "notes": "限定皮肤区/圣诞节_2026/说明.md",
+          "lines": "L12-L13",
+          "files": [
+            {
+              "path": "限定皮肤区/圣诞节_2026/flux_圣诞限定_圣夜冠冕雪橇.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 2194561,
+              "sha256": "b9ef972fbebec36ef33cfb2d4443379d84bc496b3346eba31a359138fef5917f",
+              "gitBlobSha": "fe6db5e877182a2885d83be6c46ef4e52a86e508",
+              "observedAt": "2026-12-25T17:22:59.466Z",
+              "transport": "github-git-blob",
+              "rawVerifiedAt": "2026-12-25T17:32:50.314Z",
+              "marker": "pin",
+              "label": {
+                "zh": "圣夜冠冕雪橇",
+                "en": "Christmas sleigh",
+                "ja": "聖夜のそり"
+              },
+              "creditLine": "L13"
+            },
+            {
+              "path": "限定皮肤区/圣诞节_2026/flux_圣诞限定_雪夜流影快门.png",
+              "width": 1344,
+              "height": 1792,
+              "bytes": 2219029,
+              "sha256": "50cc49aea2b378e0971a1b2871d9832365fee6d22c4f6a9d82285db721139187",
+              "gitBlobSha": "703e1823f8563821fec8302a3cb018231912c718",
+              "observedAt": "2026-12-25T17:22:58.510Z",
+              "transport": "headless-google-chrome",
+              "marker": "pin",
+              "label": {
+                "zh": "雪夜流影快门",
+                "en": "Snowy night shutter",
+                "ja": "雪夜のシャッター"
+              },
+              "creditLine": "L12"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -6,7 +6,31 @@
 
 目标：先为索引内每个 AI 收集一张可展示、可溯源的已有形象，再扩充表情与素材。本站默认展示不表示官方、唯一或社区公认版本。
 
-**2026-12-25 · 61 个 AI 家族中，33 个已有可展示与下载的代表形象，28 个已有候选。** [实时覆盖表](https://selinlee.github.io/ai-moe-atlas/zh/models/)
+**2026-12-26 · 61 个 AI 家族中，33 个已有可展示与下载的代表形象，28 个已有候选。** [实时覆盖表](https://selinlee.github.io/ai-moe-atlas/zh/models/)
+
+<a id="originals-20261226"></a>
+### 三视图与原图授权核验
+
+本批复核 10 个家族的 165 张原件。现行图 130 张，含 20 张三视图。另列通义万相旧版 13 张、Nemotron 早期图 4 张、圣诞限定 3 张，以及 larcgpt 的 MAI 和 Nemotron 共 15 张。下表的文件数包含这些独立版本，三视图尺寸均为作者原件的像素尺寸。
+
+| 家族与原图 | 文件数 | 现行三视图尺寸 | 核验位置 | 对应说明 |
+|---|---:|---|---|---|
+| [Amazon Ergo](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-amazon-ergo-rail-conductor/#creator-gallery) | 14 | 3000 × 1950 | 帽徽和列车上的笑箭 | [AWS](https://aws.amazon.com/trademark-guidelines/) |
+| [Nanbeige](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-nanbeige-ink-architect/#creator-gallery) | 13 | 3000 × 1950 | 腰扣的五柱标，协议仅核到索引摘录 | [Nanbeige](https://stardustlm.zhipin.com/agreement/protocol) |
+| [ACE Music](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-ace-music/#creator-gallery) | 13 | 3000 × 1950 | 服饰上的 ac/e 圆章 | [ACE Music](https://acemusic.ai/press/) |
+| [HappyWan](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-happywan-shadow-lantern/#creator-gallery) | 26 | 3000 × 1950 | 星芒与旧版万相发饰 | [HappyWan](https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20261201155716641/20261201155716641.html) · [Wan](https://terms.alicdn.com/legal-agreement/terms/common_product_agreement/20230829115805343/20230829115805343.html) |
+| [Kling](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-kling/#creator-gallery) | 13 | 3000 × 1950 | 摄影机发卡和渐变环 | [Kling AI](https://klingai.com/docs/user-policy) |
+| [Mercury](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-mercury-silver-racer/#creator-gallery) | 13 | 3000 × 1950 | 头顶轨道中的棋盘球 | [Inception](https://www.inceptionlabs.ai/docs/terms-of-use) |
+| [Microsoft MAI](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-mai-dual-forms/#creator-gallery) | 22 | 2460 × 1714 | 道具栏中的四色窗 | [Microsoft](https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks) |
+| [MiniCPM](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-minicpm-stargazer/#creator-gallery) | 13 | 3000 × 1950 | 围巾的砖墙标与装备的星芒 | [OpenBMB / MiniCPM](https://raw.githubusercontent.com/OpenBMB/MiniCPM/29148046773a8a083a690323479c9636fbdffc4e/LICENSE) |
+| [NVIDIA Nemotron](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-nemotron-dual-forms/#creator-gallery) | 23 | 2640 × 1620 | 风轮或机械蛇上的眼标 | [NVIDIA](https://www.nvidia.com/en-us/about-nvidia/legal-info/logo-brand-usage/) |
+| [FLUX](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-flux/#creator-gallery) | 15 | 3000 × 1950 | 衣领或肩带上的 BFL 三角胸章 | [Black Forest Labs](https://bfl.ai/brand) |
+
+甶丶对其享有权利的部分采用 CC BY-NC-SA 4.0。[作者说明](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L17-L20)单列第三方标识。授权页写有 25 位角色，主清单列出 26 位，FLUX 依据[独立署名和许可](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E8%A7%92%E8%89%B2/flux/%E8%AE%BE%E5%AE%9A.md?plain=1#L5-L6)核验。早期稿采用[作者更正后的主页](https://github.com/fuzhu-ai-chan/ai-chan-designs/commit/973fc929e3541f5e68c2d8dac54de154db6cab3c)。另一个图集的[下载使用说明](https://github.com/larcgpt/ai-model-musume/blob/8899faddadb58f639722eb1db2e1e6458893246b/README.md?plain=1#L107-L109)未明确授权本站转载。本批仅提供发布者原件链接，未新增托管图片或下载包。
+
+[逐图核验记录](../content/research/2026-12-26/creator-originals.json)
+
+### 此前记录
 
 - 已核对 [Gemini v1.58](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-gemini/#related-revision) 和 [Claude v1.59](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-claude/#related-revision) 共 20 张单人立绘、5 张对比图，保留 5 条早期版本记录。ZipZipPipe 原设，甶丶绘制衍生图。型号与分组沿用画师的二创设定。本站仅链接作者原件，未加入下载包。[查看逐件尺寸、SHA-256 与作者说明](../content/research/2026-12-25/fuh-gemini-claude-derivative-revisions.json)。
 - 家族索引现在可按作者、角色、核验状态和三视图来源筛选。13 个家族有 [25 张可下载的三视图](https://selinlee.github.io/ai-moe-atlas/zh/models/?views=local)，另有 12 个家族可从[作者原页查看 24 张三视图](https://selinlee.github.io/ai-moe-atlas/zh/models/?views=external)。统计只含逐件标为三视图的原画。正背面图、补充设定和本站生成参考页另计。

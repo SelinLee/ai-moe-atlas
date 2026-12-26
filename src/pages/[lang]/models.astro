@@ -4,6 +4,7 @@ import Icon from '../../components/Icon.astro';
 import { locales, t, type Locale } from '../../lib/i18n';
 import { baselineText } from '../../lib/baselines';
 import { revisionLink, revisionText } from '../../lib/artwork-revisions';
+import { originalReviews, originalLabels } from '../../lib/creator-originals';
 import { families } from '../../lib/family-index';
 import { path, repo } from '../../lib/paths';
 import { familyRoute, whaleText } from '../../lib/whale-text';
@@ -93,6 +94,9 @@ const characterURL = (id: string) => path(`${lang}/characters/${id}/`);
             <Icon name="external" size={15}/><span>{b[item.variant]}<small>{item.character.author} · {b.artist}</small></span>
           </a>)}
         </section>}
+        {c && originalReviews.has(c.id) && <a class="text-link original-review-link" data-family-review href={characterURL(c.id) + '#creator-gallery'}>
+          {originalLabels[lang]} · {originalReviews.get(c.id)!.count} →
+        </a>}
         <details class="family-review">
           <summary>{b.next} · <time datetime={selection.reviewedAt}>{selection.reviewedAt}</time></summary>
           <p>{selection.nextAction[lang]}</p>
@@ -144,6 +148,7 @@ const characterURL = (id: string) => path(`${lang}/characters/${id}/`);
   .family-members a {display:grid;gap:4px;padding:9px 10px;border-top:1px solid var(--border)}
   .family-members small {font-size:12px;color:var(--muted)}
   .family-members a:hover,.family-members a:focus-visible {background:var(--mint)}
+  .original-review-link {font-size:13px;align-self:start}
   .family-review {border-top:1px solid var(--border);padding-top:12px;margin-top:auto;font-size:13px}
   .family-review summary {cursor:pointer;color:var(--green)}
   .baseline-card footer p {margin:0 0 8px}

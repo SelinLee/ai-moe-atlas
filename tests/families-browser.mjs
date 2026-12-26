@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readFile, stat } from 'node:fs/promises';
 import { chromium } from 'playwright';
+import { checkOriginals } from './creator-originals-browser.mjs';
 import { checkRevisions } from './artwork-revisions-browser.mjs';
 import { checkAssetFilters } from './asset-filters-browser.mjs';
 
@@ -98,6 +99,7 @@ try {
     }
     await checkAssetFilters(page, root, characters, originals);
     await checkRevisions(page, root);
+    await checkOriginals(browser, root, lang, width);
     // Exercise each deep link, including automatic disclosure of a nested target.
     for (const {type, href} of links) {
       const response = await page.goto(href, {waitUntil:'load'});

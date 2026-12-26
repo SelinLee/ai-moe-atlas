@@ -2,6 +2,7 @@ import { readFile,readdir,access } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { assertSource,sha256 } from './lib/policy.mjs';
 import { assertUsageReview } from '../src/lib/usage-policy.mjs';
+import { assertCreatorOriginals } from './lib/creator-originals.mjs';
 import { assertCandidateReport } from './lib/candidates.mjs';
 import { assertResources, assertResourceCollections, readEvidence, readInteractiveStars } from './lib/resources.mjs';
 import { likesObservedDate } from '../src/lib/animation-ranking.mjs';
@@ -1984,6 +1985,8 @@ for(const file of [...directoryCovers.assets, directoryCovers.mascot.reference, 
 
 const reviews=JSON.parse(await readFile('content/reviews/artwork-uses.json','utf8'));
 const chars=JSON.parse(await readFile('content/characters.json','utf8'));
+const originalReviews=assertCreatorOriginals(JSON.parse(await readFile('content/research/2026-12-26/creator-originals.json','utf8')),chars,reviews);
+console.log('Validated',originalReviews.files,'original file records across',originalReviews.families,'families.');
 for (const rig of resourceCollections.rigs) {
   if (rig.characterId!==undefined && !chars.some(character=>character.id===rig.characterId)) {
     throw new Error(`Rig links to an unknown character: ${rig.id}`);
