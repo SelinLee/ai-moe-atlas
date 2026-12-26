@@ -139,6 +139,8 @@ Bilibili 公式の累計いいね数の上位10件。同数の場合は公開日
 
 ## キャラクターギャラリー
 
+[**AnimaVN · 5人の表情差分65点**](https://selinlee.github.io/ai-moe-atlas/ja/animavn/) · キャラクターや表情名で検索し、立ち絵全体を確認できます。
+
 <a id="doodle-gallery"></a>
 
 <details>

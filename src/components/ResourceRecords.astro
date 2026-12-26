@@ -2,6 +2,7 @@
 import UploadCoverLink from './UploadCoverLink.astro';
 import AvatarExcerpt from './AvatarExcerpt.astro';
 import { directoryAvatar } from '../lib/avatar-excerpts';
+import { expressionLink, expressionTitle } from '../lib/animavn';
 import { designLabels, designLink } from '../lib/artist-editions';
 import PersonaPrompt from './PersonaPrompt.astro';
 import type { Locale } from '../lib/i18n';
@@ -29,6 +30,7 @@ const sourceStatus = (status: number) => [412, 429].includes(status) ? s.pending
     const cover=resourceCover(r,lang);
     const avatar=!cover && directoryAvatar(r.id,r.url);
     const designs=designLink(lang,r.id);
+    const expressions=expressionLink(lang,r.id);
     const album=albumByResource.get(r.id);
     const saved=r.likes?.evidence&&archiveByPath.get(r.likes.evidence.path);
     const uploader=r.bvid && saved?.uploaderUrls.get(r.bvid);
@@ -71,6 +73,7 @@ const sourceStatus = (status: number) => [412, 429].includes(status) ? s.pending
       ? <><strong>#{stars.rank} · {stars.stars.toLocaleString(lang)} GitHub Stars</strong> · <time datetime={stars.observedAt}>{beijingTime.format(new Date(stars.observedAt))}</time> · <a class="text-link" href={stars.sourceUrl} target="_blank" rel="noopener noreferrer">{s.interactiveStars.source} ↗</a></>
       : s.interactiveStars.unranked}</p>}
     <p>{r.summary[lang]}</p>
+    {expressions && <a class="text-link" data-expressions href={expressions}>{expressionTitle[lang]} →</a>}
     {designs && <a class="text-link" data-artist-editions href={designs}>{designLabels[lang].title} →</a>}
     {album && <a class="text-link" data-pixiv-index href={galleryLink(lang,albumAnchor(album.id))}>
       {galleryLabel[lang]} · Pixiv 1–{album.pageCount} →

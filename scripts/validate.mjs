@@ -1,6 +1,7 @@
 import { readFile,readdir,access } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { assertSource,sha256 } from './lib/policy.mjs';
+import { approvedAnimaAvatars } from './lib/animavn.mjs';
 import { assertUsageReview } from '../src/lib/usage-policy.mjs';
 import { assertAvatarExcerpts } from './lib/avatar-excerpts.mjs';
 import { assertCreatorOriginals, assertRepresentativeSources } from './lib/creator-originals.mjs';
@@ -1931,6 +1932,7 @@ if (categoryArtwork.schemaVersion !== 1 || categoryArtwork.scope !== 'noncommerc
 }
 const coverTargets=new Set(externalCoverReviews.map(review=>review.target));
 const coverAssets=new Map();
+const animaAvatars=await approvedAnimaAvatars(resources.records,categoryArtwork.assets);
 for (const asset of categoryArtwork.assets) {
   const {id,target,credit,source,terms,license,original,preview,notices=[]}=asset;
   const {commit,sourceSha256,format} = source;
@@ -1968,7 +1970,7 @@ for (const asset of categoryArtwork.assets) {
     throw new Error(`Category artwork must retain pinned sources: ${id}`);
   }
   if (coverAssets.has(id) || coverTargets.has(target) || !credit?.trim() || !resources.records.some(record => record.id === target) ||
-      !categoryArtworkLicenses.has(license) ||
+      !(categoryArtworkLicenses.has(license) || animaAvatars.has(asset)) ||
       preview.parentSha256 !== sourceSha256 || original.sha256 !== sourceSha256) {
     throw new Error(`Category artwork attribution or provenance mismatch: ${id}`);
   }

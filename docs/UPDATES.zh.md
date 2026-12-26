@@ -4,6 +4,14 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-26 · AnimaVN · 五位角色的 65 张表情
+
+Claude、Gemini、GPT、千问的角色卡新增 4 张 400 × 400 原版头像。65 张表情逐件对照固定版本、文件编号和 SHA-256。鲸鱼娘沿用现有素材包，其余 55 张按需从发布者的固定版本加载。
+
+原设见 ZipZipPipe《AI娘化》第 3、5、4、13 张。作者公开说明可用于再创作。AnimaVN 允许图片署名、非商业使用、修改和再分发。鲸鱼娘另按 CC BY-NC-SA 4.0 共享。角色卡正文与配音另计，未新增素材包或可展示家族。
+
+[表情页](https://selinlee.github.io/ai-moe-atlas/zh/animavn/) · [再创作说明](https://www.bilibili.com/video/BV1bARXBYEZz/) · [逐图核验记录](../content/research/2026-12-26/animavn-expression-review.json)
+
 ### 2026-12-26 · 目录署名头像与原图版本对照
 
 为 10 个角色和 10 条对应的原作记录补上[署名头像](https://selinlee.github.io/ai-moe-atlas/zh/collection/?q=头像局部)。逐张比对了作者早期和现行版本的文件，保留原署名与授权入口。沿用已核验的局部图，本批没有新增可展示家族或素材包。

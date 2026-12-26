@@ -4,6 +4,14 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-26 · AnimaVN · 65 expressions for five characters
+
+The Claude, Gemini, GPT and Qwen cards now show their original 400 × 400 avatars. We verified the file numbers and SHA-256 hashes of all 65 expressions. Whale Girl uses the existing archive. The other 55 files load from the publisher’s pinned revision on request.
+
+The designs appear in images 3, 5, 4 and 13 of ZipZipPipe’s AI娘化. The artist welcomes adaptations. AnimaVN permits credited noncommercial use, modification and redistribution of the images. Whale Girl carries CC BY-NC-SA 4.0. Card text and voices are separate. This batch adds no new pack or family preview.
+
+[Gallery](https://selinlee.github.io/ai-moe-atlas/en/animavn/) · [Artist’s reuse statement](https://www.bilibili.com/video/BV1bARXBYEZz/) · [File review](../content/research/2026-12-26/animavn-expression-review.json)
+
 ### December 26, 2026 · Signed avatars and original versions
 
 Ten characters and their ten source records now show [credited avatar details](https://selinlee.github.io/ai-moe-atlas/en/collection/?q=Avatar%20detail). We matched each original across the artist’s earlier and current releases. The same reviewed details retain the signature and links to the terms. No new family gained a preview or download pack.

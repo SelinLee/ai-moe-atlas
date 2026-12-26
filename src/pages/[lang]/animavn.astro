@@ -1,0 +1,177 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { locales, type Locale } from '../../lib/i18n';
+import { path, repo } from '../../lib/paths';
+import { blobUrl } from '../../lib/original-review.mjs';
+import { expressions, emotion, expressionTitle, expressionRoute } from '../../lib/animavn';
+import { galleryLink, imageAnchor } from '../../lib/pixiv-index';
+
+export function getStaticPaths() { return locales.map(lang => ({ params:{lang} })); }
+const lang = Astro.params.lang as Locale;
+const s = {
+  zh: {
+    intro:'点选表情名称查看完整立绘。鲸鱼娘使用本站存档，其余四组按需打开 AnimaVN 的固定版原图。',
+    search:'搜索角色或表情', example:'试试「害羞」或「Gemini」', browse:'按角色浏览', empty:'没有匹配的表情', reset:'清空',
+    source:'原设', terms:'图片使用说明', avatar:'头像原图', manifest:'表情清单', card:'角色卡', original:'打开原图', proof:'逐件核验',
+    note:'ZipZipPipe 原设，AnimaVN 绘制表情。图像可署名、非商业使用。角色卡正文、配音及代码另有条件。',
+    whale:'上善无形原设，ZipZipPipe 女仆造型，AnimaVN 重绘。署名、非商业使用，改编须以相同许可共享。',
+    changes:'再创作说明', back:'表情包目录', prev:'上一张', next:'下一张', close:'关闭', failure:'预览加载失败，仍可打开原图。', hashes:'文件校验值', load:'正在加载立绘…', pack:'鲸鱼娘素材包',
+  },
+  en: {
+    intro:'Select an expression to see its full illustration. Whale Girl uses the atlas archive. The other four sets load from AnimaVN’s pinned release on demand.',
+    search:'Search characters or expressions', example:'Try “shy” or “Gemini”', browse:'Browse by character', empty:'No matching expressions', reset:'Clear',
+    source:'Original design', terms:'Image terms', avatar:'Original avatar', manifest:'File list', card:'Character card', original:'Open original', proof:'File review',
+    note:'Design by ZipZipPipe, expressions by AnimaVN. Credit both for noncommercial use. Card text, voices and code have separate terms.',
+    whale:'Original by 上善无形, maid design by ZipZipPipe, redraw by AnimaVN. Credit all three for noncommercial use and share adaptations under the same license.',
+    changes:'Artist’s reuse statement', back:'Sticker directory', prev:'Previous', next:'Next', close:'Close', failure:'Preview unavailable. Try opening the original.', hashes:'File checksums', load:'Loading illustration…', pack:'Whale Girl pack',
+  },
+  ja: {
+    intro:'表情名を選ぶと立ち絵全体が開きます。クジラ娘は当サイトの保存版を使用し、ほかの4組は選択時に AnimaVN の固定版から読み込みます。',
+    search:'キャラクター名・表情を検索', example:'例「照れ」「Gemini」', browse:'キャラクター別に見る', empty:'一致する表情がありません', reset:'クリア',
+    source:'原案', terms:'画像の利用条件', avatar:'アイコン原画', manifest:'表情一覧', card:'キャラクターカード', original:'原画を開く', proof:'画像別の照合記録',
+    note:'原案は ZipZipPipe、表情差分は AnimaVN です。両者のクレジットを明記のうえ非商用で利用できます。カード本文、音声、コードには別の条件があります。',
+    whale:'上善无形の原案をもとに ZipZipPipe がメイド姿をデザインし、AnimaVN が描き直しました。要クレジット、非商用で、改変作には同じライセンスを適用してください。',
+    changes:'作者の二次創作に関する説明', back:'スタンプ一覧', prev:'前へ', next:'次へ', close:'閉じる', failure:'プレビューを読み込めません。原画のリンクをお試しください。', hashes:'ファイルのハッシュ値', load:'立ち絵を読み込み中…', pack:'クジラ娘の素材集',
+  },
+}[lang];
+const title = expressionTitle[lang];
+const names:Record<string,string> = {deepseek:'DeepSeek',claude:'Claude',gemini:'Gemini',gpt:'GPT',qwen:{zh:'千问',en:'Qwen',ja:'千問'}[lang]};
+const namesForSearch = {deepseek:'鲸鱼娘 大肥鱼 クジラ娘 Whale Girl',qwen:'Qwen 千问 千問'};
+const revision = import.meta.env.PUBLIC_ATLAS_PAGES_PACK_REVISION || 'main';
+const proof = repo + '/blob/' + revision + '/content/research/2026-12-26/animavn-expression-review.json';
+const external = {target:'_blank',rel:'noopener noreferrer'};
+const blob = (file:{path:string}) => blobUrl(expressions,file.path);
+const sets = expressions.sets.map(set => ({
+  ...set, name:names[set.key], whale:set.key === 'deepseek',
+  designLink:galleryLink(lang,imageAnchor(148186519,set.design.position)),
+  termsLink:blob(set.credits) + '?plain=1#' + set.creditLines,
+}));
+---
+<Layout {lang} {title} description={s.intro} route={expressionRoute} active="resources">
+  <div class="expressions">
+    <div class="links">
+      <a href={path(lang+'/collection/?category=stickers')}>← {s.back}</a>
+      <a href={proof} data-expression-proof>{s.proof} · {expressions.reviewedAt} ↗</a>
+    </div>
+    <h1>{title}</h1>
+    <p>{s.intro}</p>
+    <nav class="people" aria-label={s.browse}>
+      {sets.map(set=><a href={'#'+set.key}>
+        <img src={path(set.avatar.localPath)} width="80" height="80" alt=""/>
+        <span>{set.name}</span><small>{set.files.length}</small>
+      </a>)}
+    </nav>
+    <div class="filter" hidden>
+      <input type="search" aria-label={s.search} placeholder={s.example}/>
+      <button type="button">{s.reset}</button>
+      <output aria-live="polite" data-empty={s.empty}>65 / 65</output>
+    </div>
+    {sets.map(set=><section id={set.key} data-person={set.name} data-credits={set.attribution} class="panel">
+      <header><h2>{set.name}</h2><span>{set.attribution}</span></header>
+      <div class="choices">
+        {set.files.map((file,i)=>{
+          const n=String(i).padStart(2,'0');
+          const label=emotion(file.label,lang);
+          const words=[set.key,namesForSearch[set.key as keyof typeof namesForSearch],file.label,emotion(file.label,'en'),emotion(file.label,'ja')].join(' ');
+          return <a id={set.key+'-'+n} href={file.url} {...external} data-expression data-words={words} data-label={label}
+            data-image={set.whale ? path('collected/animavn-deepseek-maid-expressions/expression-'+n+'/original.webp') : file.url}
+            data-size={file.width+' × '+file.height}><small>{n}</small>{label}</a>
+        })}
+      </div>
+      <p>{set.whale?s.whale:s.note}
+        {set.whale && <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" {...external}> CC BY-NC-SA 4.0 ↗</a>}
+      </p>
+      <div class="links">
+        <a href={set.designLink}>{s.source} · Pixiv #{set.design.position}</a>
+        <a href={set.termsLink} data-terms {...external}>{s.terms} ↗</a>
+        <a href={blob(set.avatar)} {...external}>{s.avatar} ↗</a>
+        <a href={blob(set.manifest)} {...external}>{s.manifest} ↗</a>
+        <a href={path(lang+'/resources/?category=personas#'+set.target)}>{s.card} →</a>
+        {set.whale && <a href={path(lang+'/characters/animavn-deepseek-maid-expressions/')}>{s.pack} →</a>}
+      </div>
+      <details>
+        <summary>{s.hashes} · SHA-256</summary>
+        {[set.avatar,...set.files].map(f=><div class="hash">
+          <a href={blob(f)} {...external}>{f.path.split('/').at(-1)} · {f.width} × {f.height}</a>
+          <code>{f.sha256}</code>
+        </div>)}
+      </details>
+    </section>)}
+    <div class="links">
+      <a href={expressions.upstream.publication} {...external}>ZipZipPipe · Pixiv ↗</a>
+      <a href={expressions.upstream.adaptation.publication} {...external}>{s.changes} ↗</a>
+    </div>
+    <dialog aria-labelledby="expression-label">
+      <header><h2 id="expression-label"></h2><button data-close>{s.close} ×</button></header>
+      <div class="picture">
+        <span role="status" data-loading={s.load} data-error={s.failure}></span>
+        <img alt="" referrerpolicy="no-referrer" hidden/>
+      </div>
+      <a class="author" data-author></a>
+      <div class="controls">
+        <button data-prev>← {s.prev}</button><a data-original {...external}>{s.original} ↗</a><button data-next>{s.next} →</button>
+      </div>
+    </dialog>
+  </div>
+</Layout>
+<script>
+  import '../../scripts/animavn';
+</script>
+<style>
+  .expressions {max-width:1020px;margin:24px auto 56px;overflow-wrap:anywhere}
+  h1 {font-size:clamp(24px,4.5vw,38px);margin:24px 0 10px}
+  h2 {font-size:1.25rem;margin:0}
+  p {color:var(--muted);margin:10px 0 16px}
+  [hidden] {display:none!important}
+  .links,header,.filter,.controls {display:flex;align-items:center;gap:8px 18px;flex-wrap:wrap}
+  header,.controls {justify-content:space-between}
+  header span,small,.links,details,.author {font-size:.88rem}
+  .people {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:24px}
+  .people a {display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap;border-radius:16px;background:var(--surface);border:1px solid var(--border);padding:14px 6px;font-weight:650}
+  .people a:hover,.choices a:hover {background:var(--mint);border-color:var(--green);text-decoration:none}
+  .people img {width:clamp(42px,8vw,88px);margin:0 calc(50% - 20px) 4px;max-width:100%;height:auto;border-radius:50%}
+  small {color:var(--muted);font-variant-numeric:tabular-nums;font-weight:400}
+  .filter {margin:20px 0;gap:10px}
+  input,button {font:inherit;padding:9px 12px;border-radius:10px;background:var(--surface);border:1px solid var(--border);color:var(--text)}
+  input {flex:1 1 180px;min-width:0;max-width:480px}
+  button,summary {cursor:pointer;color:var(--green)}
+  output {font-variant-numeric:tabular-nums}
+  section {scroll-margin-top:85px;margin:16px 0;padding:clamp(14px,3vw,24px)}
+  section:target {border-color:var(--green)}
+  .choices {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:16px 0}
+  .choices a {display:flex;align-items:center;gap:9px;min-height:44px;border-radius:10px;border:1px solid var(--border);background:var(--page);padding:8px 12px;color:var(--text);font-weight:550;line-height:1.3}
+  .choices a:target {outline:2px solid var(--green)}
+  section p, .author {font-size:.92rem}
+  details {margin-top:12px}
+  .hash {display:flex;flex-wrap:wrap;gap:4px 16px;padding:8px 0;border-bottom:1px solid var(--border)}
+  code {font-size:.8rem;user-select:all}
+  dialog {width:min(90vw,550px);max-height:94dvh;color:var(--text);border:none;border-radius:18px;background:var(--surface);padding:16px}
+  dialog::backdrop {background:rgba(9,20,18,.64)}
+  .picture {margin:12px 0;height:min(58dvh,630px);display:grid;place-items:center;border-radius:12px;background:light-dark(#f2f5f4,#343d46)}
+  .picture :global(img) {width:100%;height:100%;min-height:0;object-fit:contain;grid-area:1/1}
+  .picture span {grid-area:1/1;padding:10px}
+  .author {display:block;text-align:center}
+  .controls {margin-top:10px}
+  @media (max-width:740px){
+    .people {gap:5px}
+    .people a {font-size:.8rem;padding:9px 2px;gap:3px;flex-direction:column}
+    .people img {margin:0 0 2px}
+    .choices {grid-template-columns:repeat(3,minmax(0,1fr))}
+    .choices a {padding:7px;gap:6px;font-size:.91rem}
+  }
+  @media (max-width:510px){
+    .people a {font-size:clamp(10px,2.8vw,13px)}
+    .choices {grid-template-columns:repeat(2,minmax(0,1fr))}
+    .controls {display:grid;grid-template-columns:auto minmax(0,1fr) auto;text-align:center;gap:4px;font-size:.8rem}
+    .controls button {padding:9px 6px}
+    button {padding:8px}
+    dialog {width:96vw;max-width:calc(100vw - 16px);padding:10px}
+    dialog h2 {font-size:1rem;max-width:65%}
+    header span {font-size:.79rem}
+  }
+  @media (max-width:360px) {
+    .people {grid-template-columns:1.23fr 1fr 1fr .86fr .91fr}
+    .people a {padding-inline:0}
+    .controls {font-size:.76rem}
+  }
+</style>

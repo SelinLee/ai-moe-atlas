@@ -1637,6 +1637,162 @@
         "kind": "still",
         "process": "Encode the full 448 × 448 PNG as lossless WebP without crop or resize."
       }
+    },
+    {
+      "id": "animavn-claude-avatar",
+      "target": "persona-animavn-claude",
+      "credit": "ZipZipPipe → AnimaVN",
+      "usage": "Original character card avatar. Noncommercial display with credit to ZipZipPipe for the design and AnimaVN for the illustration. No changes.",
+      "source": {
+        "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/claude-chan/avatar.webp",
+        "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/claude-chan/avatar.webp",
+        "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+        "path": "AnimaBackend/app/seed_data/claude-chan/avatar.webp",
+        "gitBlobSha1": "9dcdf7ef0c74a72727a0898eccf93af785d071fc",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-26T07:20:28.120Z",
+        "sourceSha256": "2f802bde88de0444ffd27f6f6557c4e70e1be41f4eeeb6f3e2c03393c65a0dbd",
+        "bytes": 37466,
+        "width": 400,
+        "height": 400,
+        "format": "webp",
+        "hasAlpha": false
+      },
+      "terms": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/claude-chan/CREDITS.txt",
+      "license": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/claude-chan/CREDITS.txt",
+      "original": {
+        "path": "category-previews/animavn-claude-avatar/original.webp",
+        "sha256": "2f802bde88de0444ffd27f6f6557c4e70e1be41f4eeeb6f3e2c03393c65a0dbd"
+      },
+      "preview": {
+        "path": "category-previews/animavn-claude-avatar/preview.webp",
+        "sha256": "2f802bde88de0444ffd27f6f6557c4e70e1be41f4eeeb6f3e2c03393c65a0dbd",
+        "parentSha256": "2f802bde88de0444ffd27f6f6557c4e70e1be41f4eeeb6f3e2c03393c65a0dbd",
+        "width": 400,
+        "height": 400,
+        "process": "Unmodified original WebP, shown at a smaller size by the browser."
+      },
+      "review": {
+        "path": "content/research/2026-12-26/animavn-expression-review.json",
+        "sha256": "a0feac96828c4a6e63818cdd006d1f89bacd9a901d195ec08212d5e05f634497"
+      }
+    },
+    {
+      "id": "animavn-gemini-avatar",
+      "target": "persona-animavn-gemini",
+      "credit": "ZipZipPipe → AnimaVN",
+      "usage": "Original character card avatar. Noncommercial display with credit to ZipZipPipe for the design and AnimaVN for the illustration. No changes.",
+      "source": {
+        "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gemini-chan/avatar.webp",
+        "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gemini-chan/avatar.webp",
+        "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+        "path": "AnimaBackend/app/seed_data/gemini-chan/avatar.webp",
+        "gitBlobSha1": "c03ef79652e57829306aa30c6b2e0b7c4f8fd21c",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-26T07:20:30.937Z",
+        "sourceSha256": "0e117eafcfec3d611f924b4ca7313d5540ae24fdd9558334b5ef6631474104ed",
+        "bytes": 43890,
+        "width": 400,
+        "height": 400,
+        "format": "webp",
+        "hasAlpha": false
+      },
+      "terms": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gemini-chan/CREDITS.txt",
+      "license": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gemini-chan/CREDITS.txt",
+      "original": {
+        "path": "category-previews/animavn-gemini-avatar/original.webp",
+        "sha256": "0e117eafcfec3d611f924b4ca7313d5540ae24fdd9558334b5ef6631474104ed"
+      },
+      "preview": {
+        "path": "category-previews/animavn-gemini-avatar/preview.webp",
+        "sha256": "0e117eafcfec3d611f924b4ca7313d5540ae24fdd9558334b5ef6631474104ed",
+        "parentSha256": "0e117eafcfec3d611f924b4ca7313d5540ae24fdd9558334b5ef6631474104ed",
+        "width": 400,
+        "height": 400,
+        "process": "Unmodified original WebP, shown at a smaller size by the browser."
+      },
+      "review": {
+        "path": "content/research/2026-12-26/animavn-expression-review.json",
+        "sha256": "a0feac96828c4a6e63818cdd006d1f89bacd9a901d195ec08212d5e05f634497"
+      }
+    },
+    {
+      "id": "animavn-gpt-avatar",
+      "target": "persona-animavn-gpt",
+      "credit": "ZipZipPipe → AnimaVN",
+      "usage": "Original character card avatar. Noncommercial display with credit to ZipZipPipe for the design and AnimaVN for the illustration. No changes.",
+      "source": {
+        "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gpt-chan/avatar.webp",
+        "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gpt-chan/avatar.webp",
+        "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+        "path": "AnimaBackend/app/seed_data/gpt-chan/avatar.webp",
+        "gitBlobSha1": "3287fd1e350bfe719b651d4d0341f3a92dce0048",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-26T07:20:33.696Z",
+        "sourceSha256": "522ffc415ee79386dd421a3e750a426bcf539154887cb1879f303d0ef4e770f8",
+        "bytes": 38474,
+        "width": 400,
+        "height": 400,
+        "format": "webp",
+        "hasAlpha": false
+      },
+      "terms": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gpt-chan/CREDITS.txt",
+      "license": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/gpt-chan/CREDITS.txt",
+      "original": {
+        "path": "category-previews/animavn-gpt-avatar/original.webp",
+        "sha256": "522ffc415ee79386dd421a3e750a426bcf539154887cb1879f303d0ef4e770f8"
+      },
+      "preview": {
+        "path": "category-previews/animavn-gpt-avatar/preview.webp",
+        "sha256": "522ffc415ee79386dd421a3e750a426bcf539154887cb1879f303d0ef4e770f8",
+        "parentSha256": "522ffc415ee79386dd421a3e750a426bcf539154887cb1879f303d0ef4e770f8",
+        "width": 400,
+        "height": 400,
+        "process": "Unmodified original WebP, shown at a smaller size by the browser."
+      },
+      "review": {
+        "path": "content/research/2026-12-26/animavn-expression-review.json",
+        "sha256": "a0feac96828c4a6e63818cdd006d1f89bacd9a901d195ec08212d5e05f634497"
+      }
+    },
+    {
+      "id": "animavn-qwen-avatar",
+      "target": "persona-animavn-qwen",
+      "credit": "ZipZipPipe → AnimaVN",
+      "usage": "Original character card avatar. Noncommercial display with credit to ZipZipPipe for the design and AnimaVN for the illustration. No changes.",
+      "source": {
+        "url": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/qwen-chan/avatar.webp",
+        "rawUrl": "https://raw.githubusercontent.com/JayziLi/AnimaVN/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/qwen-chan/avatar.webp",
+        "commit": "cfff9e8f43d4747e9f8ceb7cef91336efad1c434",
+        "path": "AnimaBackend/app/seed_data/qwen-chan/avatar.webp",
+        "gitBlobSha1": "c06129ef85fe9c97b376e0adeeab7009220b1ac2",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-26T07:20:35.894Z",
+        "sourceSha256": "d5ca8f5ebd5a2a45cada8e2ca71fb63aa961da6409ffcf747ff0fb2bc7c97ec7",
+        "bytes": 38772,
+        "width": 400,
+        "height": 400,
+        "format": "webp",
+        "hasAlpha": false
+      },
+      "terms": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/qwen-chan/CREDITS.txt",
+      "license": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/qwen-chan/CREDITS.txt",
+      "original": {
+        "path": "category-previews/animavn-qwen-avatar/original.webp",
+        "sha256": "d5ca8f5ebd5a2a45cada8e2ca71fb63aa961da6409ffcf747ff0fb2bc7c97ec7"
+      },
+      "preview": {
+        "path": "category-previews/animavn-qwen-avatar/preview.webp",
+        "sha256": "d5ca8f5ebd5a2a45cada8e2ca71fb63aa961da6409ffcf747ff0fb2bc7c97ec7",
+        "parentSha256": "d5ca8f5ebd5a2a45cada8e2ca71fb63aa961da6409ffcf747ff0fb2bc7c97ec7",
+        "width": 400,
+        "height": 400,
+        "process": "Unmodified original WebP, shown at a smaller size by the browser."
+      },
+      "review": {
+        "path": "content/research/2026-12-26/animavn-expression-review.json",
+        "sha256": "a0feac96828c4a6e63818cdd006d1f89bacd9a901d195ec08212d5e05f634497"
+      }
     }
   ],
   "linkedCovers": [
