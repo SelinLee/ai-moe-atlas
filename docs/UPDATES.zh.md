@@ -244,6 +244,8 @@ Tokentaker 角色设定 · [DeepSeek](https://selinlee.github.io/ai-moe-atlas/zh
 
 ### 🎵 歌曲
 
+12 月 26 日复查 5 条投稿的封面，B 站仍未返回图片。《Glass and Slow》保留鲸歌 11 月 30 日公开版封面，11 月 28 日版继续待补。《后会友期》保留许飞原发行封面，MiMo 兔娘翻唱的封面仍待补。各版本的点赞记录保持独立。 [封面复查记录](../content/research/2026-12-26/five-upload-cover-rechecks.json)
+
 12 月 25 日复查，《Glass and Slow》的 11 月 28 日投稿与《后会友期》的 MiMo 翻唱仍未返回封面。歌曲页按版本标注待补时间，并可查看对应目录条目。《后会友期》补上单曲的录音版权声明及发行页链接。AnimaVN 鲸鱼娘的 10 张表情和头像新增独立表情目录入口，角色页可直接打开固定版授权说明。 [Glass and Slow](https://selinlee.github.io/ai-moe-atlas/zh/songs/#glass-and-slow) · [后会友期](https://selinlee.github.io/ai-moe-atlas/zh/songs/#hou-hui-you-qi) · [AnimaVN 鲸鱼娘表情](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#animavn-deepseek-maid-sticker-set) · [复核记录](../content/research/2026-12-25/glass-and-slow-hou-hui-you-qi-and-animavn-recheck.json)
 
 千问 APP 的《I Can’t Wait》短片接上 d0tc0mmie 创作、GUMI SV 演唱的本家 MV，补齐米粥的画作与 MV 署名以及作者原封面。 [歌曲页](https://selinlee.github.io/ai-moe-atlas/zh/songs/#i-cant-wait-gumi) · [原曲 MV](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#bili-i-cant-wait-gumi-original)
@@ -757,6 +759,10 @@ Claude 暖橙长裙 YSM 的条目可打开改编作者注明的 ZipZipPipe 橘�
 <a id="desktop-pets"></a>
 
 ### 🐾 桌宠与交互项目
+
+补上 Slime-J 鲸鱼娘的待机动图入口，核对清单中 106 个文件名和待机样本的 120 帧，并补充上游动画的非商用与署名要求。Slime-J 三视图与 1190fasheqi 版尺寸相同，像素有差异。Dolphin2026-stl 和 fvfpq 的正面立绘与 1190fasheqi 版文件一致，原画师仍待核。 [鲸鱼娘桌宠 · Slime-J Windows 版](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#slime-j-dafeiyu-pet) · [大肥鱼桌宠 · 上游三视图](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#dafeiyu-pet-upstream-three-views) · [文件与授权核验](../content/research/2026-12-26/slime-j-idle-and-three-view-comparison.json)
+
+《硅谷乐园》补上署名文件列出的 10 条 ZipZipPipe 出处与使用说明，以及甶丶的固定版授权。标题图单独打开为黑屏，保留作者试玩入口。另复查 4 个桌宠与 1 张角色卡的仓库，在核对的格式中未找到独立图片，仍待补图。 [狂扁小模型 · 硅谷乐园](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#truthenforcer-silicon-valley-park) · [出处与封面核验](../content/research/2026-12-26/interactive-cover-and-design-credits.json)
 
 核对 7 个已收录桌宠的美术与来源。Windows 大肥鱼的正、侧、背 PNG 与 1190fasheqi 固定版逐字节相同，三视图现有单独出处和封面。Copiwaifu 加入可动模型分类，分别链接桌面与网页演示的 Yulia 清单和 Cubism Core 许可。Kimi 娘补两段作者动图，Deepy 补两套帧数据入口，OpenPet 补五套固定版素材，DSH 鲸鱼娘与 WorkBuddy 移植版补 SuteraWu 的署名来源。 [上游三视图](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#dafeiyu-pet-upstream-three-views) · [Copiwaifu · Live2D](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#copiwaifu-live2d) · [DSH 鲸鱼娘动作总览](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#sutera-whale-musume-action-board) · [核验记录](../content/research/2026-12-25/desktop-pet-artwork-attribution-and-file-recheck.json)
 

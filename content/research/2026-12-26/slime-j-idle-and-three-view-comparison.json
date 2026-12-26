@@ -1,0 +1,286 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "publication": "https://github.com/Slime-J/dafeiyu-pet/blob/d3b9f046610290002b328a1713cf3785f30a452b/README.md",
+  "publisher": "Slime-J",
+  "id": "slime-j-dafeiyu-pet",
+  "earlierEvidence": {
+    "path": "content/research/2026-12-25/slime-j-dafeiyu-pet.json",
+    "sha256": "212e892351ad7e9e746bcf9d1f77faaf9bc0d11c26b20ba98e3a27b1ca355ac1",
+    "kind": "browser-metadata-extract"
+  },
+  "document": {
+    "url": "https://github.com/Slime-J/dafeiyu-pet/blob/d3b9f046610290002b328a1713cf3785f30a452b/dafeiyu-pet/CREDITS.md",
+    "rawUrl": "https://raw.githubusercontent.com/Slime-J/dafeiyu-pet/d3b9f046610290002b328a1713cf3785f30a452b/dafeiyu-pet/CREDITS.md",
+    "commit": "d3b9f046610290002b328a1713cf3785f30a452b",
+    "path": "dafeiyu-pet/CREDITS.md",
+    "bytes": 5090,
+    "httpStatus": 200,
+    "accessedAt": "2026-12-26T05:08:47.688Z",
+    "gitBlob": "7032027132374aea29b7aef08aca5465b5a11f05",
+    "sha256": "96f94d88023601eb7cc297e4ae4cf2be618f3a10509500cca4344b21104fce97"
+  },
+  "readme": {
+    "url": "https://github.com/Slime-J/dafeiyu-pet/blob/d3b9f046610290002b328a1713cf3785f30a452b/README.md",
+    "rawUrl": "https://raw.githubusercontent.com/Slime-J/dafeiyu-pet/d3b9f046610290002b328a1713cf3785f30a452b/README.md",
+    "commit": "d3b9f046610290002b328a1713cf3785f30a452b",
+    "path": "README.md",
+    "gitBlobSha": "12b4574a470685f4053e66d1bf1b6d5d1b4cb9b1",
+    "sourceSha256": "29ae7e7e159648e1ca66ce551a328bd0f08bd3563735006942fc10f9ab9f29ad",
+    "bytes": 2683,
+    "httpStatus": 200,
+    "accessedAt": "2026-12-26T05:08:47.087Z"
+  },
+  "declaration": {
+    "readmeLines": [
+      48,
+      49
+    ],
+    "creditLines": [
+      4,
+      17
+    ],
+    "scope": "The project credits PC2005-cloud/dsh-pet for the converted animations. The catalogue selected the idle sample by its entry in the published manifest."
+  },
+  "image": {
+    "url": "https://github.com/Slime-J/dafeiyu-pet/blob/d3b9f046610290002b328a1713cf3785f30a452b/dafeiyu-pet/anim/%E5%BE%85%E6%9C%BA%E5%91%BC%E5%90%B8%E4%BC%91%E9%97%B2.webp",
+    "rawUrl": "https://raw.githubusercontent.com/Slime-J/dafeiyu-pet/d3b9f046610290002b328a1713cf3785f30a452b/dafeiyu-pet/anim/%E5%BE%85%E6%9C%BA%E5%91%BC%E5%90%B8%E4%BC%91%E9%97%B2.webp",
+    "commit": "d3b9f046610290002b328a1713cf3785f30a452b",
+    "path": "dafeiyu-pet/anim/待机呼吸休闲.webp",
+    "gitBlobSha": "40abef0312d696fe7907218ad35826d12f5cd1ab",
+    "sourceSha256": "7abb3be23ce8d72d4aa456a7dcbccd29f83e20d6c02d81217fe4973af895b7c5",
+    "bytes": 1929310,
+    "httpStatus": 200,
+    "accessedAt": "2026-12-26T05:08:50.525Z",
+    "format": "webp",
+    "width": 245,
+    "height": 273,
+    "frames": 120,
+    "hasAlpha": true
+  },
+  "manifest": {
+    "url": "https://github.com/Slime-J/dafeiyu-pet/blob/d3b9f046610290002b328a1713cf3785f30a452b/dafeiyu-pet/anim/manifest.json",
+    "rawUrl": "https://raw.githubusercontent.com/Slime-J/dafeiyu-pet/d3b9f046610290002b328a1713cf3785f30a452b/dafeiyu-pet/anim/manifest.json",
+    "commit": "d3b9f046610290002b328a1713cf3785f30a452b",
+    "path": "dafeiyu-pet/anim/manifest.json",
+    "gitBlobSha": "12d0cd0cf4f156d8b2224a9d0e1764cc58c36efd",
+    "sourceSha256": "ddc4860988705bfb245d5f0f58badf0b80caed8a5ace79cd55951940a6dbb378",
+    "bytes": 29128,
+    "httpStatus": 200,
+    "accessedAt": "2026-12-26T05:08:48.352Z",
+    "selection": {
+      "name": "待机呼吸休闲",
+      "file": "待机呼吸休闲.webp",
+      "size": [
+        245,
+        273
+      ],
+      "frames": 120
+    },
+    "fps": 12,
+    "tree": {
+      "url": "https://api.github.com/repos/Slime-J/dafeiyu-pet/git/trees/d3b9f046610290002b328a1713cf3785f30a452b?recursive=1",
+      "observedAt": "2026-12-26T05:10:04.768Z",
+      "sha256": "f328bc173ca75652fcde65f82e2eae043e3e64a06f4680873c98079452fa66e0",
+      "truncated": false,
+      "manifestEntries": 106,
+      "webpFiles": 106,
+      "check": "Compared all 106 manifest filenames to paths in the pinned Git tree. Image bytes, dimensions and frames were checked for the idle preview only."
+    }
+  },
+  "animationTerms": {
+    "document": {
+      "url": "https://github.com/PC2005-cloud/dsh-pet/blob/29a5af50f60a63caeeace66a514f47ed3198d0fa/README.md",
+      "rawUrl": "https://raw.githubusercontent.com/PC2005-cloud/dsh-pet/29a5af50f60a63caeeace66a514f47ed3198d0fa/README.md",
+      "commit": "29a5af50f60a63caeeace66a514f47ed3198d0fa",
+      "path": "README.md",
+      "gitBlobSha": "09b50a438623d08503803e356aac39bddd5b145e",
+      "sourceSha256": "c2ba0bf63777533d9009795cce853e44952ed2f01fb08feb414a21f3a3d8cf87",
+      "bytes": 28358,
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T05:08:56.745Z"
+    },
+    "earlierEvidence": {
+      "path": "content/research/2026-11-07/pc2005-dsh-pet.json",
+      "sha256": "1062dfd5a3f2e5bf879bcea3d1023e66a7058834886878168b67e0c37979c920",
+      "kind": "browser-metadata-extract"
+    },
+    "lines": [
+      321,
+      327
+    ],
+    "code": "MIT",
+    "media": "PC2005-cloud specifies noncommercial use of animations, prompts and source videos and requires a link to the source repository on public project pages for derivatives.",
+    "designerCredits": [
+      "上善无形",
+      "ZipZipPipe"
+    ],
+    "characterDeclaration": "https://www.bilibili.com/opus/1247156596114456581"
+  },
+  "comparison": {
+    "method": "Compared original file SHA-256 and Git blob IDs. Decoded PNG files as 8-bit RGBA in row order with sharp, without resizing, and compared the resulting SHA-256 values. No images were republished.",
+    "earlierEvidence": [
+      {
+        "id": "dafeiyu-pet-upstream-three-views",
+        "path": "content/research/2026-12-25/dafeiyu-pet-upstream-three-views.json",
+        "sha256": "11978af7e4dc1ec5870f2bf5039976e2feeb8e4023fe4a81b30f11db7d85382a",
+        "kind": "browser-metadata-extract"
+      },
+      {
+        "id": "dolphin2026-deepfish-desktop-pet",
+        "path": "content/research/2026-12-02/dolphin2026-deepfish-desktop-pet.json",
+        "sha256": "08a86c1cdd99dcd37ff4354e15a378384d8b8b931143e478f8c6bac56f6c00b8",
+        "kind": "browser-metadata-extract"
+      },
+      {
+        "id": "fvfpq-deepfish-android-port",
+        "path": "content/research/2026-12-02/fvfpq-deepfish-android-port.json",
+        "sha256": "0a03cbd257ccf20a9915cefd12770446d49ae5956858894321e176da38068dc0",
+        "kind": "browser-metadata-extract"
+      }
+    ],
+    "reference": [
+      {
+        "url": "https://github.com/1190fasheqi/dafeiyu-pet/blob/2822f8f215e34f3177c00b1fb6c0d073eefdea31/sprites/%E6%AD%A3%E9%9D%A2.png",
+        "rawUrl": "https://raw.githubusercontent.com/1190fasheqi/dafeiyu-pet/2822f8f215e34f3177c00b1fb6c0d073eefdea31/sprites/%E6%AD%A3%E9%9D%A2.png",
+        "commit": "2822f8f215e34f3177c00b1fb6c0d073eefdea31",
+        "path": "sprites/正面.png",
+        "gitBlobSha": "9f7464eeae0b0de11323429c7e677dab619ac83e",
+        "sourceSha256": "0eb377eb3d33dab1cb7cf9c9df770186e7baf1b49b99963be311717a5d734385",
+        "bytes": 148915,
+        "httpStatus": 200,
+        "accessedAt": "2026-12-26T05:08:53.079Z",
+        "format": "png",
+        "width": 255,
+        "height": 340,
+        "frames": 1,
+        "hasAlpha": true,
+        "rgbaSha256": "eb6e9c634ec0f976d4e72545e62960c67b0adeeb9ed9a7502d338276f2d5e8e0"
+      },
+      {
+        "url": "https://github.com/1190fasheqi/dafeiyu-pet/blob/2822f8f215e34f3177c00b1fb6c0d073eefdea31/sprites/%E4%BE%A7%E9%9D%A2.png",
+        "rawUrl": "https://raw.githubusercontent.com/1190fasheqi/dafeiyu-pet/2822f8f215e34f3177c00b1fb6c0d073eefdea31/sprites/%E4%BE%A7%E9%9D%A2.png",
+        "commit": "2822f8f215e34f3177c00b1fb6c0d073eefdea31",
+        "path": "sprites/侧面.png",
+        "gitBlobSha": "f017c862d251ee11b580c22f8d9fcaa390f126ba",
+        "sourceSha256": "f10739a81f47f9d0e3b37628d74091840a52cae897c56200e44fa51d4f39450b",
+        "bytes": 115795,
+        "httpStatus": 200,
+        "accessedAt": "2026-12-26T05:08:53.847Z",
+        "format": "png",
+        "width": 222,
+        "height": 340,
+        "frames": 1,
+        "hasAlpha": true,
+        "rgbaSha256": "feffd2600b22ed63a5d681e99692ee931c0c7840751f702175c8b87980fa3ccc"
+      },
+      {
+        "url": "https://github.com/1190fasheqi/dafeiyu-pet/blob/2822f8f215e34f3177c00b1fb6c0d073eefdea31/sprites/%E8%83%8C%E9%9D%A2.png",
+        "rawUrl": "https://raw.githubusercontent.com/1190fasheqi/dafeiyu-pet/2822f8f215e34f3177c00b1fb6c0d073eefdea31/sprites/%E8%83%8C%E9%9D%A2.png",
+        "commit": "2822f8f215e34f3177c00b1fb6c0d073eefdea31",
+        "path": "sprites/背面.png",
+        "gitBlobSha": "0af17e4f1a5c1d395c21d2c4ffdc590c2386c554",
+        "sourceSha256": "f26374d1158a4213002af07f2fbf6eecb326ef33da71d91ac7ccc4b65a7176bf",
+        "bytes": 118776,
+        "httpStatus": 200,
+        "accessedAt": "2026-12-26T05:08:54.584Z",
+        "format": "png",
+        "width": 253,
+        "height": 340,
+        "frames": 1,
+        "hasAlpha": true,
+        "rgbaSha256": "7689d4a09e050b6650f8e09df44b79169f876c05003e42f462ae5f09f517223c"
+      }
+    ],
+    "slimeJ": [
+      {
+        "url": "https://github.com/Slime-J/dafeiyu-pet/blob/d3b9f046610290002b328a1713cf3785f30a452b/dafeiyu-pet/sprites/%E6%AD%A3%E9%9D%A2.png",
+        "rawUrl": "https://raw.githubusercontent.com/Slime-J/dafeiyu-pet/d3b9f046610290002b328a1713cf3785f30a452b/dafeiyu-pet/sprites/%E6%AD%A3%E9%9D%A2.png",
+        "commit": "d3b9f046610290002b328a1713cf3785f30a452b",
+        "path": "dafeiyu-pet/sprites/正面.png",
+        "gitBlobSha": "6613f9afe2a7267abbb3236033bcf11f471d7b0b",
+        "sourceSha256": "d2960fb24e13222b64467cd82e594bbe755bde15121677fcbd873f48bb0e0812",
+        "bytes": 152590,
+        "httpStatus": 200,
+        "accessedAt": "2026-12-26T05:08:51.263Z",
+        "format": "png",
+        "width": 255,
+        "height": 340,
+        "frames": 1,
+        "hasAlpha": true,
+        "rgbaSha256": "678b8da0b37402f0258b05e60ecab7b52314802e53e68e7136c034bc45863614"
+      },
+      {
+        "url": "https://github.com/Slime-J/dafeiyu-pet/blob/d3b9f046610290002b328a1713cf3785f30a452b/dafeiyu-pet/sprites/%E4%BE%A7%E9%9D%A2.png",
+        "rawUrl": "https://raw.githubusercontent.com/Slime-J/dafeiyu-pet/d3b9f046610290002b328a1713cf3785f30a452b/dafeiyu-pet/sprites/%E4%BE%A7%E9%9D%A2.png",
+        "commit": "d3b9f046610290002b328a1713cf3785f30a452b",
+        "path": "dafeiyu-pet/sprites/侧面.png",
+        "gitBlobSha": "98a104a8c69f5104cbe741b1da09eabeb008cad6",
+        "sourceSha256": "956e49e1a24fcf7d899667fe18f29d63a0e6e56bd72a3306f7ba3569132fd695",
+        "bytes": 119771,
+        "httpStatus": 200,
+        "accessedAt": "2026-12-26T05:08:51.873Z",
+        "format": "png",
+        "width": 222,
+        "height": 340,
+        "frames": 1,
+        "hasAlpha": true,
+        "rgbaSha256": "18150afd0b5622c81c7cc67a46c2ea377505cb89c387e636381640ab6ce30825"
+      },
+      {
+        "url": "https://github.com/Slime-J/dafeiyu-pet/blob/d3b9f046610290002b328a1713cf3785f30a452b/dafeiyu-pet/sprites/%E8%83%8C%E9%9D%A2.png",
+        "rawUrl": "https://raw.githubusercontent.com/Slime-J/dafeiyu-pet/d3b9f046610290002b328a1713cf3785f30a452b/dafeiyu-pet/sprites/%E8%83%8C%E9%9D%A2.png",
+        "commit": "d3b9f046610290002b328a1713cf3785f30a452b",
+        "path": "dafeiyu-pet/sprites/背面.png",
+        "gitBlobSha": "fb68a12029e5a1ecdeb4d06c975181e8319a434e",
+        "sourceSha256": "cad4d2394df308333e36f71648e5f4daaa8d083d19d2ae0880bb1f5b42d818a4",
+        "bytes": 123394,
+        "httpStatus": 200,
+        "accessedAt": "2026-12-26T05:08:52.457Z",
+        "format": "png",
+        "width": 253,
+        "height": 340,
+        "frames": 1,
+        "hasAlpha": true,
+        "rgbaSha256": "04f4cc60d2e3a71273dfca352fecfd0ae72712116de63ed5caaac8a65b3137ee"
+      }
+    ],
+    "matchedFront": [
+      {
+        "url": "https://github.com/Dolphin2026-stl/deepfish-desktop-pet/blob/770908170a6a0fd765e92102a249d490cf91a275/assets/character.png",
+        "rawUrl": "https://raw.githubusercontent.com/Dolphin2026-stl/deepfish-desktop-pet/770908170a6a0fd765e92102a249d490cf91a275/assets/character.png",
+        "commit": "770908170a6a0fd765e92102a249d490cf91a275",
+        "path": "assets/character.png",
+        "gitBlobSha": "9f7464eeae0b0de11323429c7e677dab619ac83e",
+        "sourceSha256": "0eb377eb3d33dab1cb7cf9c9df770186e7baf1b49b99963be311717a5d734385",
+        "bytes": 148915,
+        "httpStatus": 200,
+        "accessedAt": "2026-12-26T05:08:55.255Z",
+        "format": "png",
+        "width": 255,
+        "height": 340,
+        "frames": 1,
+        "hasAlpha": true,
+        "rgbaSha256": "eb6e9c634ec0f976d4e72545e62960c67b0adeeb9ed9a7502d338276f2d5e8e0"
+      },
+      {
+        "url": "https://github.com/fvfpq/deepfish-desktop-pet-android/blob/8bc532801c985819e1efdfb305bd5ecef6baeb83/app/src/main/assets/character.png",
+        "rawUrl": "https://raw.githubusercontent.com/fvfpq/deepfish-desktop-pet-android/8bc532801c985819e1efdfb305bd5ecef6baeb83/app/src/main/assets/character.png",
+        "commit": "8bc532801c985819e1efdfb305bd5ecef6baeb83",
+        "path": "app/src/main/assets/character.png",
+        "gitBlobSha": "9f7464eeae0b0de11323429c7e677dab619ac83e",
+        "sourceSha256": "0eb377eb3d33dab1cb7cf9c9df770186e7baf1b49b99963be311717a5d734385",
+        "bytes": 148915,
+        "httpStatus": 200,
+        "accessedAt": "2026-12-26T05:08:56.067Z",
+        "format": "png",
+        "width": 255,
+        "height": 340,
+        "frames": 1,
+        "hasAlpha": true,
+        "rgbaSha256": "eb6e9c634ec0f976d4e72545e62960c67b0adeeb9ed9a7502d338276f2d5e8e0"
+      }
+    ],
+    "finding": "All three Slime-J PNGs match the corresponding 1190fasheqi dimensions but differ in bytes and decoded pixels. The two DeepFish portraits match the 1190fasheqi front PNG byte for byte. File matches alone do not identify the illustrator, publication order or reuse permissions."
+  }
+}

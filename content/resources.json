@@ -6384,9 +6384,9 @@
       "usage": "source-only",
       "downloadable": false,
       "rights": {
-        "zh": "代码为 MIT。项目另列动画、提示词和源视频的非商业条件，角色仍按其上游许可。",
-        "en": "The code uses MIT. The project gives separate noncommercial terms for animations, prompts and source videos. Upstream character terms also apply.",
-        "ja": "コードは MIT。アニメーション、プロンプト、元動画には別の非商用条件があり、キャラクターには上流の条件が適用。"
+        "zh": "代码采用 MIT。PC2005-cloud 限定动画、提示词和源视频为非商业使用，要求衍生作品在公开页面链接原仓库。鲸鱼娘形象另按上游署名及许可使用。",
+        "en": "The code is MIT-licensed. PC2005-cloud restricts animations, prompts and source videos to noncommercial use and requires derivatives to link to the original repository on public pages. Separate credits and terms apply to Whale Girl.",
+        "ja": "コードは MIT。PC2005-cloud はアニメ、プロンプト、元動画の利用を非商用に限り、派生作品の公開ページに元リポジトリへのリンクを求めています。クジラ娘には原作者のクレジットと利用条件が別途適用されます。"
       },
       "relations": [
         {
@@ -6418,6 +6418,11 @@
           "role": "documented-derivative",
           "title": "鲸鱼娘桌宠 · Slime-J Windows 版",
           "url": "https://github.com/Slime-J/dafeiyu-pet/blob/d3b9f046610290002b328a1713cf3785f30a452b/README.md"
+        },
+        {
+          "role": "animation-terms",
+          "title": "PC2005-cloud · README § 许可",
+          "url": "https://github.com/PC2005-cloud/dsh-pet/blob/29a5af50f60a63caeeace66a514f47ed3198d0fa/README.md#许可"
         }
       ],
       "verification": {
@@ -191734,9 +191739,9 @@
       "publisher": "Dolphin2026-stl",
       "url": "https://github.com/Dolphin2026-stl/deepfish-desktop-pet/blob/770908170a6a0fd765e92102a249d490cf91a275/README.md",
       "summary": {
-        "zh": "Dolphin2026-stl 发布的 Windows 桌宠，带本地作息、喂食和散步。固定版文档将 31 张动作帧与主立绘分开。",
-        "en": "Dolphin2026-stl’s Windows companion has a daily schedule, feeding and walking. The pinned README distinguishes its 31 animation frames from the main portrait.",
-        "ja": "Dolphin2026-stl が公開した Windows ペット。生活リズム、餌やり、散歩に対応し、固定版の資料は31枚のアニメーションフレームと主立ち絵を区別しています。"
+        "zh": "Dolphin2026-stl 发布的 Windows 桌宠，带本地作息、喂食和散步。固定版文档将 31 张动作帧与主立绘分开。主立绘与 1190fasheqi 三视图的正面文件完全一致。",
+        "en": "Dolphin2026-stl’s Windows companion has a daily schedule, feeding and walking. The pinned README distinguishes its 31 animation frames from the main portrait. The portrait matches the front PNG in 1190fasheqi’s three views byte for byte.",
+        "ja": "Dolphin2026-stl が公開した Windows ペット。生活リズム、餌やり、散歩に対応し、固定版の資料は31枚のアニメーションフレームと主立ち絵を区別しています。主立ち絵は 1190fasheqi の三面図の正面 PNG と完全に一致します。"
       },
       "rights": {
         "zh": "代码采用 MIT。项目说明主立绘来自发起者提供的素材，图件单独按相应权利核对。",
@@ -191753,6 +191758,16 @@
           "role": "code-license",
           "title": "Dolphin2026-stl · MIT",
           "url": "https://github.com/Dolphin2026-stl/deepfish-desktop-pet/blob/770908170a6a0fd765e92102a249d490cf91a275/LICENSE"
+        },
+        {
+          "role": "project-character-view",
+          "title": "Dolphin2026-stl · character.png",
+          "url": "https://github.com/Dolphin2026-stl/deepfish-desktop-pet/blob/770908170a6a0fd765e92102a249d490cf91a275/assets/character.png"
+        },
+        {
+          "role": "matching-portrait",
+          "title": "1190fasheqi · 正面.png · SHA-256",
+          "url": "https://github.com/1190fasheqi/dafeiyu-pet/blob/2822f8f215e34f3177c00b1fb6c0d073eefdea31/sprites/%E6%AD%A3%E9%9D%A2.png"
         }
       ],
       "evidence": {
@@ -191803,6 +191818,16 @@
           "role": "upstream-desktop-project",
           "title": "Dolphin2026-stl · Windows desktop project",
           "url": "https://github.com/Dolphin2026-stl/deepfish-desktop-pet/blob/770908170a6a0fd765e92102a249d490cf91a275/README.md"
+        },
+        {
+          "role": "project-character-view",
+          "title": "fvfpq · character.png",
+          "url": "https://github.com/fvfpq/deepfish-desktop-pet-android/blob/8bc532801c985819e1efdfb305bd5ecef6baeb83/app/src/main/assets/character.png"
+        },
+        {
+          "role": "matching-portrait",
+          "title": "1190fasheqi · 正面.png · SHA-256",
+          "url": "https://github.com/1190fasheqi/dafeiyu-pet/blob/2822f8f215e34f3177c00b1fb6c0d073eefdea31/sprites/%E6%AD%A3%E9%9D%A2.png"
         }
       ],
       "evidence": {
@@ -247594,14 +247619,14 @@
       "url": "https://github.com/Slime-J/dafeiyu-pet/blob/d3b9f046610290002b328a1713cf3785f30a452b/README.md",
       "sourceTitle": "鲸鱼娘桌宠（大肥鱼）",
       "summary": {
-        "zh": "Windows 10/11 透明三视图桌宠，作者文档列出对话、拖拽和 QQ 桥。素材说明记录了从 dsh-pet 转换为透明 WebP 的动画，并可打开固定版待机样本。",
-        "en": "The Windows 10/11 pet uses a transparent turnaround-based design. Its documentation describes chat, dragging and a QQ bridge. The credits trace converted WebP animations to dsh-pet, with a pinned idle sample.",
-        "ja": "Windows 10/11 用の透過三面図デスクトップペット。会話、ドラッグ、QQ 連携を作者が記載し、dsh-pet から変換した透過 WebP のクレジットと固定版の待機サンプルを公開。"
+        "zh": "Windows 10/11 鲸鱼娘桌宠，支持对话、拖拽和 QQ 桥。可查看 106 个动作的清单和 120 帧待机动图。正、侧、背三张图与 1190fasheqi 版的对应图片尺寸相同，像素均有差异。",
+        "en": "A Windows 10/11 Whale Girl companion with chat, dragging and a QQ bridge. Browse the list of 106 motions and a 120-frame idle preview. All three views have the same dimensions as the 1190fasheqi versions, with different pixels in each.",
+        "ja": "会話、ドラッグ、QQ 連携に対応した Windows 10/11 向けクジラ娘。106種類の動作一覧と120フレームの待機アニメを確認できます。三面図は 1190fasheqi 版と各面の寸法が同じで、いずれも画素に差があります。"
       },
       "rights": {
-        "zh": "Slime-J 将项目代码标为 MIT。转换动画沿用上游 dsh-pet 的素材条件，角色设计及独立图件的再分发许可另行核对。",
-        "en": "Slime-J labels the code MIT. Converted animation follows dsh-pet’s upstream asset terms. Separate redistribution of the character artwork awaits confirmation.",
-        "ja": "Slime-J はコードを MIT と明記。変換したアニメーションには上流の dsh-pet の素材条件が適用され、キャラクター画像の個別再配布条件は確認待ち。"
+        "zh": "Slime-J 的代码采用 MIT。待机图由 dsh-pet 动画转换而来。PC2005-cloud 限定动画为非商业使用，要求衍生项目在公开页面链接原仓库。角色署名与使用条件见上善无形和 ZipZipPipe 的原帖。",
+        "en": "Slime-J releases the code under MIT. The idle preview is converted from dsh-pet. PC2005-cloud limits animation use to noncommercial projects and requires derivatives to link to the repository on public pages. See 上善无形 and ZipZipPipe for character credits and terms.",
+        "ja": "Slime-J のコードは MIT。待機アニメは dsh-pet からの変換版です。PC2005-cloud はアニメの利用を非商用に限り、派生作品の公開ページに元リポジトリへのリンクを求めています。キャラクターの出典と条件は上善无形と ZipZipPipe の投稿を参照してください。"
       },
       "publicationDate": "2026-12-22",
       "publicationDateBasis": "github-release",
@@ -247622,7 +247647,7 @@
         {
           "role": "cited-original-project",
           "title": "1190fasheqi · dafeiyu-pet",
-          "url": "https://github.com/1190fasheqi/dafeiyu-pet"
+          "url": "https://github.com/1190fasheqi/dafeiyu-pet/blob/2822f8f215e34f3177c00b1fb6c0d073eefdea31/README.md"
         },
         {
           "role": "code-terms",
@@ -247643,6 +247668,51 @@
           "role": "creator-release",
           "title": "Slime-J · v1.0.0",
           "url": "https://github.com/Slime-J/dafeiyu-pet/releases/tag/v1.0.0"
+        },
+        {
+          "role": "motion-manifest",
+          "title": "Slime-J · anim/manifest.json",
+          "url": "https://github.com/Slime-J/dafeiyu-pet/blob/d3b9f046610290002b328a1713cf3785f30a452b/dafeiyu-pet/anim/manifest.json"
+        },
+        {
+          "role": "animation-terms",
+          "title": "PC2005-cloud · dsh-pet · README § 许可",
+          "url": "https://github.com/PC2005-cloud/dsh-pet/blob/29a5af50f60a63caeeace66a514f47ed3198d0fa/README.md#许可"
+        },
+        {
+          "role": "animation-project-credit",
+          "title": "PC2005-cloud · dsh-pet",
+          "url": "https://github.com/PC2005-cloud/dsh-pet"
+        },
+        {
+          "role": "character-original",
+          "title": "上善无形 · 鲸鱼娘原作",
+          "url": "https://www.bilibili.com/opus/1231977657712771073"
+        },
+        {
+          "role": "character-reference",
+          "title": "ZipZipPipe · AI娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "upstream-artwork-terms",
+          "title": "ZipZipPipe · 大肥鱼形象使用说明",
+          "url": "https://www.bilibili.com/opus/1247156596114456581"
+        },
+        {
+          "role": "project-character-view",
+          "title": "Slime-J · 正面.png",
+          "url": "https://github.com/Slime-J/dafeiyu-pet/blob/d3b9f046610290002b328a1713cf3785f30a452b/dafeiyu-pet/sprites/%E6%AD%A3%E9%9D%A2.png"
+        },
+        {
+          "role": "project-character-view",
+          "title": "Slime-J · 侧面.png",
+          "url": "https://github.com/Slime-J/dafeiyu-pet/blob/d3b9f046610290002b328a1713cf3785f30a452b/dafeiyu-pet/sprites/%E4%BE%A7%E9%9D%A2.png"
+        },
+        {
+          "role": "project-character-view",
+          "title": "Slime-J · 背面.png",
+          "url": "https://github.com/Slime-J/dafeiyu-pet/blob/d3b9f046610290002b328a1713cf3785f30a452b/dafeiyu-pet/sprites/%E8%83%8C%E9%9D%A2.png"
         }
       ],
       "verification": {
@@ -247731,9 +247801,9 @@
         "ja": "鸭朔也による一人用の横スクロールブラウザゲーム。上善无形のクジラ娘原作、ZipZipPipe のメイド衣装、甶丶の7件のキャラクターデザインをクレジット。"
       },
       "rights": {
-        "zh": "程序采用作者的非商业源码共享许可 1.0。鲸鱼娘与甶丶七项设计的对应改绘按 CC BY-NC-SA 4.0，其他素材按各自出处。图鉴提供作者试玩入口。",
-        "en": "The code uses the author’s Noncommercial Source Sharing License 1.0. The specified Whale Girl adaptations and seven Fuzhu designs use CC BY-NC-SA 4.0. Other assets follow their own sources. The atlas links the creator’s play page.",
-        "ja": "プログラムは作者の非商用ソース共有ライセンス1.0。クジラ娘と甶丶の7件の対象改変は CC BY-NC-SA 4.0、その他は各出典の条件に従う。図鑑は作者のプレイページへ案内。"
+        "zh": "程序使用非商业源码共享许可 1.0。鲸鱼娘及甶丶主库七项设计的对应改绘按 CC BY-NC-SA 4.0 分享。其他角色须逐件查阅原设条件。单独取用标题图等游戏画面另需授权依据。",
+        "en": "The program uses the Noncommercial Source Sharing License 1.0. The game lists CC BY-NC-SA 4.0 for adaptations of Whale Girl and seven designs from 甶丶’s main collection. Check other characters individually. Separate use of the title art or other game visuals requires its own permission.",
+        "ja": "プログラムは非商用ソース共有許諾 1.0。クジラ娘と甶丶の本編7種に該当する改編画は CC BY-NC-SA 4.0 です。ほかのキャラクターは原案ごとに条件を確認してください。タイトル画などをゲームから切り離して使う場合は別途許諾の根拠が必要です。"
       },
       "publicationDate": "2026-12-23",
       "publicationDateBasis": "creator-submission",
@@ -247785,6 +247855,61 @@
           "role": "seven-character-designs",
           "title": "甶丶",
           "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs"
+        },
+        {
+          "role": "upstream-artwork-terms",
+          "title": "ZipZipPipe · 大肥鱼 · CC BY-NC-SA 4.0",
+          "url": "https://www.bilibili.com/opus/1247156596114456581"
+        },
+        {
+          "role": "credited-character-source",
+          "title": "ZipZipPipe · OpenCode",
+          "url": "https://www.bilibili.com/opus/1233069202138464289"
+        },
+        {
+          "role": "credited-character-source",
+          "title": "ZipZipPipe · Mistral",
+          "url": "https://www.bilibili.com/opus/1236803362705375305"
+        },
+        {
+          "role": "credited-character-source",
+          "title": "ZipZipPipe · Jev",
+          "url": "https://www.bilibili.com/opus/1253808555541135367"
+        },
+        {
+          "role": "credited-character-source",
+          "title": "ZipZipPipe · ZCode",
+          "url": "https://www.bilibili.com/opus/1240327263126290448"
+        },
+        {
+          "role": "credited-character-source",
+          "title": "ZipZipPipe · Gemini 4 Argon",
+          "url": "https://www.bilibili.com/opus/1259436942689304579"
+        },
+        {
+          "role": "credited-character-source",
+          "title": "ZipZipPipe · Gemini 4 Carbon",
+          "url": "https://www.bilibili.com/opus/1269437134073233414"
+        },
+        {
+          "role": "credited-character-source",
+          "title": "ZipZipPipe · Gemini 4 Hydrogen",
+          "url": "https://www.bilibili.com/opus/1273367321200558082"
+        },
+        {
+          "role": "credited-character-source",
+          "title": "ZipZipPipe · AI 编程工具",
+          "url": "https://www.bilibili.com/opus/1233310497725481001"
+        },
+        {
+          "role": "credited-character-source",
+          "title": "ZipZipPipe · 一些更新 · 5",
+          "url": "https://www.pixiv.net/artworks/150718881"
+        },
+        {
+          "role": "artist-terms",
+          "title": "甶丶 · 版权与授权.md",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/20462db1cb92700aa08239ce5a286f254ce1e4e9/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md"
         }
       ],
       "verification": {
@@ -249029,9 +249154,9 @@
       "publisher": "1190fasheqi",
       "url": "https://github.com/1190fasheqi/dafeiyu-pet/blob/2822f8f215e34f3177c00b1fb6c0d073eefdea31/sprites/%E6%AD%A3%E9%9D%A2.png",
       "summary": {
-        "zh": "正面、侧面和背面三张 PNG，与 QCYTSN 的 Windows 桌宠所保留的文件校验值一致。",
-        "en": "Front, side and rear PNGs. All three hashes match the files retained by QCYTSN’s Windows companion.",
-        "ja": "正面・側面・背面の PNG 3点で、QCYTSN の Windows 版に残るファイルとハッシュが一致します。"
+        "zh": "正面、侧面和背面三张 PNG，与 QCYTSN 的 Windows 桌宠所保留的文件校验值一致。正面图与 Dolphin2026-stl 的 Windows 版及 fvfpq 的 Android 版主立绘逐字节相同。画师与首发顺序仍待核。",
+        "en": "Front, side and rear PNGs. All three hashes match the files retained by QCYTSN’s Windows companion. The front file matches the main portraits in Dolphin2026-stl’s Windows version and fvfpq’s Android port byte for byte. The artist and publication order remain unconfirmed.",
+        "ja": "正面・側面・背面の PNG 3点で、QCYTSN の Windows 版に残るファイルとハッシュが一致します。正面画像は Dolphin2026-stl の Windows 版と fvfpq の Android 版のメイン立ち絵にバイト単位で一致します。絵師と初出の順序は確認中です。"
       },
       "rights": {
         "zh": "上游作者说明这些图是同人形象。提供固定版文件，画师与图件独立再分发条件待核。",
@@ -249063,6 +249188,21 @@
           "role": "downstream-artwork-terms",
           "title": "QCYTSN · ASSET_LICENSE.md",
           "url": "https://github.com/QCYTSN/ds-local-pet/blob/d78094b2cf04e1cc3be5d14a31cfedd8ed059579/ASSET_LICENSE.md"
+        },
+        {
+          "role": "matching-portrait",
+          "title": "Dolphin2026-stl · character.png",
+          "url": "https://github.com/Dolphin2026-stl/deepfish-desktop-pet/blob/770908170a6a0fd765e92102a249d490cf91a275/assets/character.png"
+        },
+        {
+          "role": "matching-portrait",
+          "title": "fvfpq · character.png",
+          "url": "https://github.com/fvfpq/deepfish-desktop-pet-android/blob/8bc532801c985819e1efdfb305bd5ecef6baeb83/app/src/main/assets/character.png"
+        },
+        {
+          "role": "related-sprite-project",
+          "title": "Slime-J · Windows",
+          "url": "https://github.com/Slime-J/dafeiyu-pet/blob/d3b9f046610290002b328a1713cf3785f30a452b/README.md"
         }
       ],
       "usage": "source-only",

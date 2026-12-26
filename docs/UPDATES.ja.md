@@ -244,6 +244,8 @@ AnimaVN の DeepSeek、Claude、Gemini、GPT、千問のキャラクターカー
 
 ### 🎵 楽曲
 
+12月26日に再確認した5件の投稿では、カバー画像を取得できませんでした。『Glass and Slow』は鲸歌の11月30日版のカバーを掲載し、11月28日版は確認待ちです。『後會友期』は許飛のリリース画像を掲載し、MiMo うさぎ娘版の画像は確認待ちです。いいね数は投稿別に記録しています。 [カバー再確認記録](../content/research/2026-12-26/five-upload-cover-rechecks.json)
+
 12月25日の再確認では「Glass and Slow」の11月28日投稿と、MiMo うさぎ娘の「後會友期」カバーのサムネイルは取得できませんでした。楽曲ページに投稿別の確認日と収録項目へのリンクを追加し、「後會友期」にはシングルの原盤権表示へのリンクを掲載しました。AnimaVN のクジラ娘の表情差分10点とアイコンをスタンプ分類に追加し、キャラクターページから固定版の許諾文を参照できます。 [Glass and Slow](https://selinlee.github.io/ai-moe-atlas/ja/songs/#glass-and-slow) · [後會友期](https://selinlee.github.io/ai-moe-atlas/ja/songs/#hou-hui-you-qi) · [AnimaVN のクジラ娘の表情集](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#animavn-deepseek-maid-sticker-set) · [確認記録](../content/research/2026-12-25/glass-and-slow-hou-hui-you-qi-and-animavn-recheck.json)
 
 千問アプリの短編「I Can’t Wait」から、d0tc0mmie 作曲、GUMI SV 歌唱の本家 MV にリンク。米粥のイラストと MV のクレジット、作者の原カバーを記録しました。 [楽曲ページ](https://selinlee.github.io/ai-moe-atlas/ja/songs/#i-cant-wait-gumi) · [本家 MV](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#bili-i-cant-wait-gumi-original)
@@ -757,6 +759,10 @@ Claude の短編やインタラクティブ動画、カバーを含む27件を�
 <a id="desktop-pets"></a>
 
 ### 🐾 ペット・インタラクティブ作品
+
+Slime-J の待機アニメへのリンクを追加し、一覧の106ファイル名と待機サンプルの120フレームを確認しました。上流の非商用条件とクレジットを追記。三面図の寸法は 1190fasheqi 版と同じで、画素は異なります。Dolphin2026-stl と fvfpq の立ち絵は正面画像と完全に一致し、絵師は確認中です。 [クジラ娘デスクトップペット · Slime-J の Windows 版](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#slime-j-dafeiyu-pet) · [大きな魚デスクトップペット · 元の三面図](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#dafeiyu-pet-upstream-three-views) · [ファイルと利用条件の照合](../content/research/2026-12-26/slime-j-idle-and-three-view-comparison.json)
+
+『シリコンバレー・パーク』のクレジットにある ZipZipPipe の出典・利用条件10件と甶丶の固定版の許諾文を追加。タイトル画像は単体では黒く表示されるため、作者のプレイ先を案内しています。ほかのペット4件とキャラクターカード1件では対象形式の独立画像が見つからず、画像は確認待ちです。 [シリコンバレー・パーク · 小型モデル大乱闘](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#truthenforcer-silicon-valley-park) · [出典と画像の確認記録](../content/research/2026-12-26/interactive-cover-and-design-credits.json)
 
 収録済みペット7件の画像と出典を照合しました。Windows 版の正面・側面・背面 PNG は1190fasheqiの固定版とバイト単位で一致し、カバー付きの出典項目を追加しました。Copiwaifu を可動モデルに追加し、デスクトップ版とウェブ版の Yulia 設定と Cubism Core 許諾を掲載。Kimi の GIF 2点、Deepy のフレーム集2組、OpenPet の固定版5種、DSH と WorkBuddy 版の SuteraWu クレジットも追加しました。 [上流の三面図](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#dafeiyu-pet-upstream-three-views) · [Copiwaifu Live2D](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#copiwaifu-live2d) · [DSH クジラ娘の動作一覧](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#sutera-whale-musume-action-board) · [確認記録](../content/research/2026-12-25/desktop-pet-artwork-attribution-and-file-recheck.json)
 

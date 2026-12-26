@@ -1,0 +1,111 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "scope": "Cover metadata only. These five official responses still did not supply a cover. Keep the original links and the last valid like observations separate from this check.",
+  "coverRechecks": [
+    {
+      "previous": {
+        "bvid": "BV1tV1MzvEuq",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tV1MzvEuq",
+        "observedAt": "2026-12-25T05:07:28.310Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      },
+      "current": {
+        "bvid": "BV1tV1MzvEuq",
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tV1MzvEuq",
+        "observedAt": "2026-12-26T05:15:11.596Z",
+        "httpStatus": 200,
+        "responseSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "method": "isolated-headless-google-chrome",
+        "code": 62002,
+        "message": "稿件不可见"
+      }
+    },
+    {
+      "previous": {
+        "bvid": "BV1m64q69EnP",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1m64q69EnP",
+        "observedAt": "2026-12-25T05:07:28.704Z",
+        "httpStatus": 200,
+        "code": 62012,
+        "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+        "reason": "source-unavailable"
+      },
+      "current": {
+        "bvid": "BV1m64q69EnP",
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1m64q69EnP",
+        "observedAt": "2026-12-26T05:15:13.089Z",
+        "httpStatus": 200,
+        "responseSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+        "method": "isolated-headless-google-chrome",
+        "code": 62012,
+        "message": "62012"
+      }
+    },
+    {
+      "previous": {
+        "bvid": "BV1o5sR6mE6F",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1o5sR6mE6F",
+        "observedAt": "2026-12-11T04:24:28.597Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      },
+      "current": {
+        "bvid": "BV1o5sR6mE6F",
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1o5sR6mE6F",
+        "observedAt": "2026-12-26T05:15:14.575Z",
+        "httpStatus": 200,
+        "responseSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "method": "isolated-headless-google-chrome",
+        "code": 62002,
+        "message": "稿件不可见"
+      }
+    },
+    {
+      "previous": {
+        "bvid": "BV1pgam69EnL",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1pgam69EnL",
+        "observedAt": "2026-12-11T04:24:28.609Z",
+        "httpStatus": 200,
+        "code": 62012,
+        "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+        "reason": "source-unavailable"
+      },
+      "current": {
+        "bvid": "BV1pgam69EnL",
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1pgam69EnL",
+        "observedAt": "2026-12-26T05:15:16.315Z",
+        "httpStatus": 200,
+        "responseSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+        "method": "isolated-headless-google-chrome",
+        "code": 62012,
+        "message": "62012"
+      }
+    },
+    {
+      "previous": {
+        "bvid": "BV1yAWq6uEzU",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yAWq6uEzU",
+        "observedAt": "2026-12-11T04:24:30.282Z",
+        "httpStatus": 200,
+        "code": -404,
+        "sourceSha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a",
+        "reason": "source-unavailable"
+      },
+      "current": {
+        "bvid": "BV1yAWq6uEzU",
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yAWq6uEzU",
+        "observedAt": "2026-12-26T05:15:17.885Z",
+        "httpStatus": 200,
+        "responseSha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a",
+        "method": "isolated-headless-google-chrome",
+        "code": -404,
+        "message": "啥都木有"
+      }
+    }
+  ]
+}

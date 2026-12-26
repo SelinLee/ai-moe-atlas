@@ -56671,7 +56671,7 @@
     {
       "bvid": "BV1tV1MzvEuq",
       "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tV1MzvEuq",
-      "observedAt": "2026-12-25T05:07:28.310Z",
+      "observedAt": "2026-12-26T05:15:11.596Z",
       "httpStatus": 200,
       "code": 62002,
       "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
@@ -56734,7 +56734,7 @@
     {
       "bvid": "BV1o5sR6mE6F",
       "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1o5sR6mE6F",
-      "observedAt": "2026-12-11T04:24:28.597Z",
+      "observedAt": "2026-12-26T05:15:14.575Z",
       "httpStatus": 200,
       "code": 62002,
       "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
@@ -56743,7 +56743,7 @@
     {
       "bvid": "BV1pgam69EnL",
       "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1pgam69EnL",
-      "observedAt": "2026-12-11T04:24:28.609Z",
+      "observedAt": "2026-12-26T05:15:16.315Z",
       "httpStatus": 200,
       "code": 62012,
       "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
@@ -56752,7 +56752,7 @@
     {
       "bvid": "BV1yAWq6uEzU",
       "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yAWq6uEzU",
-      "observedAt": "2026-12-11T04:24:30.282Z",
+      "observedAt": "2026-12-26T05:15:17.885Z",
       "httpStatus": 200,
       "code": -404,
       "sourceSha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a",
@@ -56857,7 +56857,7 @@
     {
       "bvid": "BV1m64q69EnP",
       "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1m64q69EnP",
-      "observedAt": "2026-12-25T05:07:28.704Z",
+      "observedAt": "2026-12-26T05:15:13.089Z",
       "httpStatus": 200,
       "code": 62012,
       "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
@@ -65286,6 +65286,28 @@
       "previewEvidence": {
         "path": "content/research/2026-12-25/jxc240-whale-desktop-pet-preview.json",
         "sha256": "945739a6194f628548ca3ab418070fee5738bf8253643ff6458cb366c5a87586",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "publication": "https://github.com/Slime-J/dafeiyu-pet/blob/d3b9f046610290002b328a1713cf3785f30a452b/README.md",
+      "publisher": "Slime-J",
+      "kind": "project-preview",
+      "title": "鲸鱼娘桌宠 · Slime-J Windows 版",
+      "commit": "d3b9f046610290002b328a1713cf3785f30a452b",
+      "assetPath": "dafeiyu-pet/anim/%E5%BE%85%E6%9C%BA%E5%91%BC%E5%90%B8%E4%BC%91%E9%97%B2.webp",
+      "imageUrl": "https://raw.githubusercontent.com/Slime-J/dafeiyu-pet/d3b9f046610290002b328a1713cf3785f30a452b/dafeiyu-pet/anim/%E5%BE%85%E6%9C%BA%E5%91%BC%E5%90%B8%E4%BC%91%E9%97%B2.webp",
+      "imageObservedAt": "2026-12-26T05:08:50.525Z",
+      "imageHttpStatus": 200,
+      "imageGitBlob": "40abef0312d696fe7907218ad35826d12f5cd1ab",
+      "width": 245,
+      "height": 273,
+      "bytes": 1929310,
+      "sha256": "7abb3be23ce8d72d4aa456a7dcbccd29f83e20d6c02d81217fe4973af895b7c5",
+      "sourceUrl": "https://github.com/Slime-J/dafeiyu-pet/blob/d3b9f046610290002b328a1713cf3785f30a452b/dafeiyu-pet/CREDITS.md",
+      "previewEvidence": {
+        "path": "content/research/2026-12-26/slime-j-idle-and-three-view-comparison.json",
+        "sha256": "468f32a7bcef4f42245647bf20ac003496929be450d34101f4051508b6d45755",
         "kind": "browser-metadata-extract"
       }
     }
