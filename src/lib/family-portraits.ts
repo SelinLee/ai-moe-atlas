@@ -1,4 +1,5 @@
 import data from '../../content/research/2026-12-26/family-portraits.json';
+import notebook from '../../content/research/2026-12-26/notebook-creator-sources.json';
 import { repo } from './paths';
 import type { Locale } from './i18n';
 
@@ -8,9 +9,13 @@ export const artistCredit = (name:string, basis?:string) =>
   basis === individual.scope ? name + ' (@' + individual.handle + ')' : '@' + name;
 const embed = data.checks.find(c => c.id === individual.check)?.url;
 const revision = import.meta.env.PUBLIC_ATLAS_PAGES_PACK_REVISION || 'main';
-export const portraitProof = repo + '/blob/' + revision + '/content/research/2026-12-26/family-portraits.json';
-const files = new Map(data.files.map(file => [file.key, file]));
-export const portraitSources = new Map(data.subjects.map(subject => {
+const proofRoot = repo + '/blob/' + revision + '/content/research/2026-12-26/';
+const collections = [
+  { snapshot: data, proof: proofRoot + 'family-portraits.json' },
+  { snapshot: notebook, proof: proofRoot + 'notebook-creator-sources.json' },
+];
+const files = new Map([...data.files, ...notebook.files].map(file => [file.key, file]));
+export const portraitSources = new Map(collections.flatMap(({ snapshot, proof }) => snapshot.subjects.map(subject => {
   const images = subject.images.map((binding, index) => {
     const file = files.get(binding.key);
     if (!file || file.author !== subject.author) throw new Error('Missing image evidence for ' + binding.key);
@@ -28,10 +33,10 @@ export const portraitSources = new Map(data.subjects.map(subject => {
     (!('sourceKey' in g) || g.sourceKey === detail.key));
   if (detail && !grant) throw new Error('Missing statement for ' + detail.key);
   return [subject.characterId, {
-    ...subject, images, notes: 'notes' in subject ? subject.notes : undefined,
+    ...subject, images, proof, notes: 'notes' in subject ? subject.notes : undefined,
     detail, grant, embed: grant === individual ? embed : undefined,
   }] as const;
-}));
+})));
 export type PortraitSources = NonNullable<ReturnType<typeof portraitSources.get>>;
 
 const specificText = {

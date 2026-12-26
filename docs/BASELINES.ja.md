@@ -70,7 +70,8 @@
 
 - [Gemini Notebook / NotebookLM](https://selinlee.github.io/ai-moe-atlas/ja/characters/senpibi-notebook-nooton/#creator-gallery) · せんぴびさんの複数の記事で同一の Nooton の画像を確認しました。転載やアイコン利用の明示的な許可は見つかっていません。
 - [NotebookLM · あっきーたん · 読書メイド](https://selinlee.github.io/ai-moe-atlas/ja/characters/notebooklm-noto-chan/#creator-gallery) · 単独2点と同じ記事の集合画2点です。せんぴびさんの「の～とん」とは別作品で、転載・アイコン作成の許可は未確認です。
-- [NotebookLM · 导演梅林君のふたつの声の本の虫](https://selinlee.github.io/ai-moe-atlas/ja/characters/aimbti-notebooklm/#creator-gallery) · INTP の設定画は2点とも立ち絵、衣装の別角度、表情3点を収録。ほかの作者2名の作品と合わせて7点を確認しました。
+- [NotebookLM · 导演梅林君のふたつの声の本の虫](https://selinlee.github.io/ai-moe-atlas/ja/characters/aimbti-notebooklm/#creator-gallery) · INTP の設定画は2点とも立ち絵、衣装の別角度、表情3点を収録。
+- [NotebookLM · MeiMei の図書館長](https://selinlee.github.io/ai-moe-atlas/ja/characters/mei-notebooklm-chief-librarian/#creator-gallery) · ちびキャラと等身大の設定を含む、作者の記事2本の5点を案内。NotebookLM ファミリーは作者4名の原画12点にリンクしています。[画像別の確認記録](../content/research/2026-12-26/notebook-creator-sources.json)
 
 #### 甶丶 · 原画の署名を残した10点
 

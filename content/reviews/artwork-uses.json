@@ -8999,7 +8999,7 @@
   {
     "characterId": "senpibi-notebook-nooton",
     "reviewedAt": "2026-12-26",
-    "reviewBasis": "Rechecked 1 original file and publication terms. Links only. See content/research/2026-12-26/family-portraits.json (senpibi-notebook-nooton). Earlier review: The author names の～とん as the NotebookLM personification. The following article serves the identical image; Google verifies the NotebookLM product rename.",
+    "reviewBasis": "Rechecked 1 original file and publication terms. Links only. See content/research/2026-12-26/family-portraits.json (senpibi-notebook-nooton). Earlier review: The author names の～とん as the NotebookLM personification. The following article serves the identical image; Google verifies the NotebookLM product rename. A follow-up check of the creator’s current pages and terms is retained in content/research/2026-12-26/notebook-creator-sources.json.",
     "artworks": [],
     "evidence": [],
     "evidenceUrl": "https://cent-p2b2.hatenablog.com/entry/2026/07/11/043612",
@@ -17294,7 +17294,7 @@
   {
     "characterId": "notebooklm-noto-chan",
     "reviewedAt": "2026-12-26",
-    "reviewBasis": "Reviewed the artist’s original post, public profile and available comments. 4 images are linked at the original figures. No artwork license or permission for avatar edits was found. See content/research/2026-12-26/family-portraits.json (notebooklm-noto-chan).",
+    "reviewBasis": "Reviewed the artist’s original post, public profile and available comments. 4 images are linked at the original figures. No artwork license or permission for avatar edits was found. See content/research/2026-12-26/family-portraits.json (notebooklm-noto-chan). A follow-up check of the creator’s current pages and terms is retained in content/research/2026-12-26/notebook-creator-sources.json.",
     "artworks": [],
     "evidence": [],
     "evidenceUrl": "https://note.com/calm_prawn8319/n/n14d047c28437",
@@ -17540,7 +17540,7 @@
   {
     "characterId": "aimbti-notebooklm",
     "reviewedAt": "2026-12-26",
-    "reviewBasis": "The two editions of AI × MBTI credit 导演梅林君 and identify NotebookLM at number 23. We verified both original WebP files, the creator’s profile and the view and save links. The site offers no clear grant for standalone reposts, avatar edits or redistribution. See content/research/2026-12-26/family-portraits.json (aimbti-notebooklm).",
+    "reviewBasis": "The two editions of AI × MBTI credit 导演梅林君 and identify NotebookLM at number 23. We verified both original WebP files, the creator’s profile and the view and save links. The site offers no clear grant for standalone reposts, avatar edits or redistribution. See content/research/2026-12-26/family-portraits.json (aimbti-notebooklm). A follow-up check of the creator’s current pages and terms is retained in content/research/2026-12-26/notebook-creator-sources.json.",
     "artworks": [],
     "evidence": [],
     "evidenceUrl": "https://aimbti.art/",
@@ -17980,6 +17980,88 @@
         "sha256": "de4a099941c418bb0d4620eb76b94c88ba3044c0d17666b56f7c67abf7331345",
         "regionSha256": "e0d97a714f454cb80f58c359fe1ec2cadc7aff6aa11825d1d8459313dda9eb71",
         "creditSha256": "5f9f9c0b53b46cbe1938908d065f1f1446f5f12e3d185444f19e4eeeff0bb000"
+      }
+    }
+  },
+  {
+    "characterId": "mei-notebooklm-chief-librarian",
+    "reviewedAt": "2026-12-26",
+    "reviewBasis": "Compared the two original articles and creator profile, checked five figures and reviewed permission for each. See content/research/2026-12-26/notebook-creator-sources.json.",
+    "artworks": [],
+    "evidence": [],
+    "evidenceUrl": "https://note.com/happy_bibi88/n/n3c1f66e31095",
+    "attribution": [
+      {
+        "name": "MeiMei",
+        "url": "https://note.com/happy_bibi88",
+        "role": "original-character",
+        "publication": "https://note.com/happy_bibi88/n/n3c1f66e31095"
+      }
+    ],
+    "uses": {
+      "featured": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "可查看作者原文和图件。逐件转载、嵌入、改图和再分发许可待核。",
+          "en": "The author’s posts and figures are linked. No item-specific grant for reposts, embedding, edits or redistribution was found.",
+          "ja": "作者の記事と原画にリンク。個別の転載・埋め込み・加工・再配布の許可は確認できませんでした。"
+        }
+      },
+      "social-cover": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "可查看作者原文和图件。逐件转载、嵌入、改图和再分发许可待核。",
+          "en": "The author’s posts and figures are linked. No item-specific grant for reposts, embedding, edits or redistribution was found.",
+          "ja": "作者の記事と原画にリンク。個別の転載・埋め込み・加工・再配布の許可は確認できませんでした。"
+        }
+      },
+      "avatar-canvas": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "可查看作者原文和图件。逐件转载、嵌入、改图和再分发许可待核。",
+          "en": "The author’s posts and figures are linked. No item-specific grant for reposts, embedding, edits or redistribution was found.",
+          "ja": "作者の記事と原画にリンク。個別の転載・埋め込み・加工・再配布の許可は確認できませんでした。"
+        }
+      },
+      "full-portrait": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "可查看作者原文和图件。逐件转载、嵌入、改图和再分发许可待核。",
+          "en": "The author’s posts and figures are linked. No item-specific grant for reposts, embedding, edits or redistribution was found.",
+          "ja": "作者の記事と原画にリンク。個別の転載・埋め込み・加工・再配布の許可は確認できませんでした。"
+        }
+      },
+      "technical-canvas": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "可查看作者原文和图件。逐件转载、嵌入、改图和再分发许可待核。",
+          "en": "The author’s posts and figures are linked. No item-specific grant for reposts, embedding, edits or redistribution was found.",
+          "ja": "作者の記事と原画にリンク。個別の転載・埋め込み・加工・再配布の許可は確認できませんでした。"
+        }
+      },
+      "intro-card": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "可查看作者原文和图件。逐件转载、嵌入、改图和再分发许可待核。",
+          "en": "The author’s posts and figures are linked. No item-specific grant for reposts, embedding, edits or redistribution was found.",
+          "ja": "作者の記事と原画にリンク。個別の転載・埋め込み・加工・再配布の許可は確認できませんでした。"
+        }
+      },
+      "lineup-card": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "可查看作者原文和图件。逐件转载、嵌入、改图和再分发许可待核。",
+          "en": "The author’s posts and figures are linked. No item-specific grant for reposts, embedding, edits or redistribution was found.",
+          "ja": "作者の記事と原画にリンク。個別の転載・埋め込み・加工・再配布の許可は確認できませんでした。"
+        }
+      },
+      "readme-demo": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "可查看作者原文和图件。逐件转载、嵌入、改图和再分发许可待核。",
+          "en": "The author’s posts and figures are linked. No item-specific grant for reposts, embedding, edits or redistribution was found.",
+          "ja": "作者の記事と原画にリンク。個別の転載・埋め込み・加工・再配布の許可は確認できませんでした。"
+        }
       }
     }
   }

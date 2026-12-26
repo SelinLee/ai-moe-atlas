@@ -70,7 +70,8 @@
 
 - [Gemini Notebook / NotebookLM](https://selinlee.github.io/ai-moe-atlas/zh/characters/senpibi-notebook-nooton/#creator-gallery) · せんぴび在多篇文章中使用同一张 Nooton 图。博客未见允许转载或制作头像的说明。
 - [NotebookLM · あっきーたん · 读书女仆](https://selinlee.github.io/ai-moe-atlas/zh/characters/notebooklm-noto-chan/#creator-gallery) · 两张单人图与两张同文合照。未见授权转载或制作头像，和せんぴび的“の～とん”分别记录。
-- [NotebookLM · 导演梅林君 · 双声道书虫](https://selinlee.github.io/ai-moe-atlas/zh/characters/aimbti-notebooklm/#creator-gallery) · 两版 INTP 设定图均配有主立绘、服装转面和三格表情。加上另外两位作者的作品，本家族共核对 7 张。
+- [NotebookLM · 导演梅林君 · 双声道书虫](https://selinlee.github.io/ai-moe-atlas/zh/characters/aimbti-notebooklm/#creator-gallery) · 两版 INTP 设定图均配有主立绘、服装转面和三格表情。
+- [NotebookLM · MeiMei 的图书馆馆长](https://selinlee.github.io/ai-moe-atlas/zh/characters/mei-notebooklm-chief-librarian/#creator-gallery) · 作者两篇文章的 5 张图，包括 Q 版设定和等身版。NotebookLM 家族现有 4 位作者、12 张图，均链接原作。[逐图核验](../content/research/2026-12-26/notebook-creator-sources.json)
 
 #### 甶丶 · 10 款保留原署名的头像
 

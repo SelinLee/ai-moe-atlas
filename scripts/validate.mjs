@@ -2237,7 +2237,13 @@ const entities=JSON.parse(await readFile('content/entities.json','utf8'));
 const baselines=JSON.parse(await readFile('content/baselines.json','utf8'));
 console.log('Validated',await assertAvatarExcerpts(creatorSnapshot,reviews,baselines),'credited avatar details.');
 const portraits = JSON.parse(await readFile('content/research/2026-12-26/family-portraits.json', 'utf8'));
-console.log('Validated', await assertCreatorDetails(portraits, reviews, chars, baselines), 'credited details with reviewed derivative-work statements.');
+const notebookPortraits = JSON.parse(await readFile('content/research/2026-12-26/notebook-creator-sources.json', 'utf8'));
+console.log('Validated', await assertCreatorDetails({
+  ...portraits,
+  checks: [...portraits.checks, ...notebookPortraits.checks],
+  files: [...portraits.files, ...notebookPortraits.files],
+  subjects: [...portraits.subjects, ...notebookPortraits.subjects],
+}, reviews, chars, baselines), 'credited details with reviewed derivative-work statements.');
 // Parse every content JSON, including unpublished research and candidate records.
 for(const file of await readdir('content',{recursive:true}))if(file.endsWith('.json'))JSON.parse(await readFile(`content/${file}`,'utf8'));
 const sources=await Promise.all((await readdir('content/sources')).filter(f=>f.endsWith('.json')).map(async f=>JSON.parse(await readFile(`content/sources/${f}`,'utf8'))));

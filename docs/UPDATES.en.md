@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-26 · NotebookLM’s chief librarian and original artwork
+
+Added MeiMei’s NotebookLM librarian and verified five images in two creator posts, including the chibi sheet, the labeled trio and the full-proportion profile. Recorded separate SHA-256 checksums for the full-size PNGs and the WebP responses Chrome received. The family now lists 12 images from four creators. The originals are linked. Permission for individual reposts and avatar edits is still unverified. [Character gallery](https://selinlee.github.io/ai-moe-atlas/en/characters/mei-notebooklm-chief-librarian/#creator-gallery) · [Image review](../content/research/2026-12-26/notebook-creator-sources.json)
+
+Rechecked six existing Bilibili uploads whose original covers are still pending. Blue Miracle and the MiMo Rabbit Girl benchmark video retain their first-frame links. Eight issues of AI Girl Weekly were checked for matches. Its existing archive image for the Fat Fish and White Dragon short is still listed. No likes observations were due for refresh. [Cover review](../content/research/2026-12-26/notebook-creator-sources.json)
+
 ### 2026-12-26 · Creator sources for Whale Song, Keeping AI Pets and browser games
 
 Added the other seven entries in 樱华辉月’s Whale Song Through Four Seasons. The creator playlist contains the compilation, episodes 1–6 and the finale. The earlier episode 4 upload has its own record. Added seven Keeping AI Pets uploads and linked all 36 entries listed in 中分_背带裤’s playlist, in the creator’s order. Also completed the three shorts in 以尘动画’s Fat Fish playlist and checked 蓝色屑肥鱼’s Fat Fish’s Tipsy Truths trailer playlist. [Creator sources](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#yinghua-whale-song-four-seasons-playlist)

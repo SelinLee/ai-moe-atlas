@@ -3,7 +3,7 @@ import { createHash } from 'node:crypto';
 import { readFile, stat } from 'node:fs/promises';
 import { chromium } from 'playwright';
 import { checkOriginals } from './creator-originals-browser.mjs';
-import { checkPortraitSources } from './portrait-sources-browser.mjs';
+import { checkPortraitSources, portraitSubjects } from './portrait-sources-browser.mjs';
 import { checkRevisions } from './artwork-revisions-browser.mjs';
 import { checkAssetFilters } from './asset-filters-browser.mjs';
 
@@ -36,13 +36,14 @@ try {
     assert.equal(await visible.count(), baselines.length);
     assert.ok(await fits());
     assert.equal(await page.locator('[data-state=candidate] .family-portrait').count(), 0);
-    for (const id of new Set(portraits.subjects.map(s => s.entity))) {
-      const items = portraits.subjects.filter(s => s.entity === id).flatMap(s => s.images);
+    for (const id of new Set(portraitSubjects.map(s => s.entity))) {
+      const subjects = portraitSubjects.filter(s => s.entity === id);
+      const items = subjects.flatMap(s => s.images);
       const card = page.locator('[data-baseline="' + id + '"]');
       assert.equal(Number(await card.locator('[data-linked-count]').getAttribute('data-linked-count')), items.length);
       const links = await card.locator('[data-reviewed-character]').evaluateAll(nodes =>
         nodes.map(a => [a.dataset.reviewedCharacter, a.href, Number(a.querySelector('.review-total').innerText.match(/\d+/)[0])]));
-      assert.deepEqual(links.sort(), portraits.subjects.filter(s => s.entity === id).map(s =>
+      assert.deepEqual(links.sort(), subjects.map(s =>
         [s.characterId, root + 'characters/' + s.characterId + '/#creator-gallery', s.images.length]).sort());
     }
     const links = await page.locator('[data-sheet]').evaluateAll(nodes => nodes.map(a => ({

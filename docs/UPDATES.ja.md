@@ -4,6 +4,12 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-26 · NotebookLM の図書館長と原画の出典
+
+MeiMei の NotebookLM 図書館長を追加した。作者の記事2本から、ちびキャラの設定画、名前入りの集合絵、等身大の設定カードなど5点を確認。原寸 PNG と Chrome が受け取った WebP の SHA-256 をそれぞれ記録した。このファミリーは作者4名・12点となり、各原画にリンクしている。個別の転載とアイコン加工の許諾は確認待ち。[キャラクター図鑑](https://selinlee.github.io/ai-moe-atlas/ja/characters/mei-notebooklm-chief-librarian/#creator-gallery) · [画像別の確認記録](../content/research/2026-12-26/notebook-creator-sources.json)
+
+Bilibili の既収録6件を再確認した。元のカバーは確認待ちで、「青い奇跡」と MiMo 兔娘のベンチマーク動画は動画の最初のフレームへのリンクを引き続き案内する。『AI 娘週刊』8号分も照合し、大きな魚と白い竜の短編を載せた既存のアーカイブ画像の掲載を確認した。いいねの定期再確認の対象は0件だった。[カバーの確認記録](../content/research/2026-12-26/notebook-creator-sources.json)
+
 ### 2026-12-26 · 四季のクジラの歌、家で AI を飼う、ブラウザーゲームの出典
 
 樱华辉月 の「四季のクジラの歌」に残り7件を追加した。作者のプレイリストには総集編、第1～6話、最終話が並び、第4話の初期投稿も個別の記録を残している。中分_背带裤 の「家で AI を飼う」から7件を追加し、公開プレイリストの36件を作者順に案内。以尘动画 の短編3作と、蓝色屑肥鱼 の酔いどれゲームの予告集も確認した。[作者の出典一覧](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#yinghua-whale-song-four-seasons-playlist)

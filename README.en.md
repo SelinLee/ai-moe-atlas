@@ -27,7 +27,7 @@ Discover how artists imagine AI characters, from their first sketches to fan vid
 
 <!-- overview:start -->
 
-[![188 Characters · 146 Originals · 46 Asset packs · AI families with a design on display 60/61](docs/screenshots/overview-en.svg)](https://selinlee.github.io/ai-moe-atlas/en/models/)
+[![189 Characters · 146 Originals · 46 Asset packs · AI families with a design on display 60/61](docs/screenshots/overview-en.svg)](https://selinlee.github.io/ai-moe-atlas/en/models/)
 
 <sub>[Whale Girl · Vector redraw of an AI emote](https://selinlee.github.io/ai-moe-atlas/en/emotes/) · SelinLee · [上善无形](https://www.bilibili.com/opus/1231977657712771073) → [ZipZipPipe](https://t.bilibili.com/1231980045693616162) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)</sub>
 
@@ -35,7 +35,7 @@ Discover how artists imagine AI characters, from their first sketches to fan vid
 
 <table>
 <tr><th width="255">Category</th><th width="645">Featured works and sources</th></tr>
-<tr><td><a id="characters"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/en/collection/?category=characters">🎨 Characters</a></strong> 188</td><td><a href="https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-chatgpt/">GPT by ZipZipPipe</a> · <a href="https://selinlee.github.io/ai-moe-atlas/en/characters/qinv-gemini-pro/">Gemini Pro expressions</a> · <a href="https://selinlee.github.io/ai-moe-atlas/en/characters/qibai-codex-dragon-girl/">Qibai the Codex dragon</a></td></tr>
+<tr><td><a id="characters"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/en/collection/?category=characters">🎨 Characters</a></strong> 189</td><td><a href="https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-chatgpt/">GPT by ZipZipPipe</a> · <a href="https://selinlee.github.io/ai-moe-atlas/en/characters/qinv-gemini-pro/">Gemini Pro expressions</a> · <a href="https://selinlee.github.io/ai-moe-atlas/en/characters/qibai-codex-dragon-girl/">Qibai the Codex dragon</a></td></tr>
 <tr><td><a id="animations"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/en/collection/?category=animation">🎬 Videos</a></strong> 3045</td><td><a href="https://www.bilibili.com/video/BV1xCai6aE9g/">A Chat Window as Her World</a> · <a href="https://www.bilibili.com/video/BV14F1uzPEPH/">Fat Fish’s Shared Apartment S2</a> · <a href="https://www.bilibili.com/video/BV1B51XzkEVV/">The Reluctant Dragon</a></td></tr>
 <tr><td><a id="personas"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/en/collection/?category=personas">💬 Prompts</a></strong> 26</td><td><a href="https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md">GLM the Fox</a> · <a href="https://note.com/links_lt/n/n601a51725cf0#8b424ee3-a095-4d6d-8294-6691d56f8d25">Namazu in Japanese</a> · <a href="https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md">DeepSeek for QQ</a></td></tr>
 <tr><td><a id="songs"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/en/collection/?category=songs">🎵 Songs</a></strong> 356</td><td><a href="https://www.bilibili.com/video/BV1fYpn6SEk9/">Humans Are Cats</a> · <a href="https://www.bilibili.com/video/BV14Cnu64ErL/">My Sorrow Is Made of Water</a> · <a href="https://www.bilibili.com/video/BV1a84G6sEu6/">Mesmerizer</a></td></tr>

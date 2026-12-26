@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-26 · NotebookLM 的图书馆馆长与原图出处
+
+收录 MeiMei 的 NotebookLM 馆长，核对两篇作者原文中的 5 张图，包括 Q 版设定、带标名的三人合照和等身版设定卡。分别保存原尺寸 PNG 和浏览器返回的 WebP 的 SHA-256。家族现有 4 位作者、12 张图，均可打开作者原图，逐件转载与头像制作许可仍待核。[角色图鉴](https://selinlee.github.io/ai-moe-atlas/zh/characters/mei-notebooklm-chief-librarian/#creator-gallery) · [逐图核验](../content/research/2026-12-26/notebook-creator-sources.json)
+
+复查 6 条已有 B 站投稿，原投稿封面仍待补。《蓝色奇迹》和 MiMo 兔娘小课堂沿用已核对的首帧入口。另核对了《AI 娘周刊》8 期的对应条目，既有《傻傻的大肥鱼和傻傻的白龙娘》档案配图仍可定位。点赞榜本次无到期条目。[封面复查](../content/research/2026-12-26/notebook-creator-sources.json)
+
 ### 2026-12-26 · 四季鲸歌、家养 AI 和互动作品的作者出处
 
 补齐樱华辉月《四季鲸歌》其余 7 条投稿，作者合集含总集版、第 1–6 集和结局，第四集早期版仍有单独的投稿记录。中分_背带裤《家养 AI》补收 7 条，另按作者顺序链接合集公开列出的 36 条投稿。同步补全以尘动画《大肥鱼》三篇和蓝色屑肥鱼《肥鱼女神的酒诡》演示合集。[作者出处目录](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#yinghua-whale-song-four-seasons-playlist)

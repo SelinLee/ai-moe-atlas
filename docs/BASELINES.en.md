@@ -70,7 +70,8 @@ The SVG uses a 300 × 300 canvas. The reply is preserved as UTF-8 text. Previews
 
 - [Gemini Notebook / NotebookLM](https://selinlee.github.io/ai-moe-atlas/en/characters/senpibi-notebook-nooton/#creator-gallery) · せんぴび uses the same Nooton file in multiple posts. The blog gives no clear permission to repost it or make avatars.
 - [NotebookLM · あっきーたん · Reading maid](https://selinlee.github.io/ai-moe-atlas/en/characters/notebooklm-noto-chan/#creator-gallery) · Two portraits and two class scenes from the same article. The design is separate from Nooton by せんぴび. Repost and avatar permissions remain unconfirmed.
-- [NotebookLM · Stereo Bookworm by 导演梅林君](https://selinlee.github.io/ai-moe-atlas/en/characters/aimbti-notebooklm/#creator-gallery) · Both INTP sheets include a main figure, outfit views and three expressions. Together with the work of two other creators, the family has seven verified images.
+- [NotebookLM · Stereo Bookworm by 导演梅林君](https://selinlee.github.io/ai-moe-atlas/en/characters/aimbti-notebooklm/#creator-gallery) · Both INTP sheets include a main figure, outfit views and three expressions.
+- [NotebookLM · MeiMei’s Chief Librarian](https://selinlee.github.io/ai-moe-atlas/en/characters/mei-notebooklm-chief-librarian/#creator-gallery) · Five images from two author posts, including the chibi and full-proportion designs. The NotebookLM family now links 12 original images from four creators. [Image review](../content/research/2026-12-26/notebook-creator-sources.json)
 
 #### 甶丶 · 10 details with the original signature
 

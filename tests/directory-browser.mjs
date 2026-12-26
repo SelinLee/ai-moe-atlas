@@ -1,5 +1,6 @@
 import { createHash } from 'node:crypto';
 import { checkQuickResults } from './quick-results-browser.mjs';
+import { portraitFiles, portraitSubjects } from './portrait-sources-browser.mjs';
 import { chromium } from 'playwright';
 import { readFile } from 'node:fs/promises';
 import { allowsUse, hasApprovedAvatar, isCreatorDetail } from '../src/lib/usage-policy.mjs';
@@ -7,7 +8,6 @@ import assert from 'node:assert/strict';
 const origin = process.env.ATLAS_TEST_URL ?? 'http://127.0.0.1:4322/ai-moe-atlas';
 const reviews = JSON.parse(await readFile('content/reviews/artwork-uses.json', 'utf8'));
 const signed = JSON.parse(await readFile('content/research/2026-12-26/signed-avatar-directory-review.json', 'utf8'));
-const portraitSources = JSON.parse(await readFile('content/research/2026-12-26/family-portraits.json', 'utf8'));
 const characters = JSON.parse(await readFile('content/characters.json', 'utf8'));
 const contributors = JSON.parse(await readFile('content/community-contributors.json', 'utf8'));
 const {records} = JSON.parse(await readFile('content/resources.json', 'utf8'));
@@ -230,9 +230,9 @@ try {
     for (const row of index) {
       const registered = coversByPublication.get(row.sourceHref);
       const id = row.categories[0] === 'characters' ? row.href.split('/').filter(Boolean).at(-1) : null;
-      const subject = portraitSources.subjects.find(subject => subject.characterId === id);
+      const subject = portraitSubjects.find(subject => subject.characterId === id);
       const binding = subject?.images.every(file => file.decision === 'link-only') && subject.images[0];
-      const original = !registered && binding && portraitSources.files.find(file => file.key === binding.key);
+      const original = !registered && binding && portraitFiles.get(binding.key);
       assert.equal(row.uploadCover, registered ?? (original ? original.source : undefined), row.href);
       if (original) {
         const source = original.anchor ? original.post + '#' + original.anchor : original.post;

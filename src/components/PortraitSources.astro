@@ -1,5 +1,5 @@
 ---
-import { artistCredit, portraitProof, portraitTerms, sheetLinks, type PortraitSources } from '../lib/family-portraits';
+import { artistCredit, portraitTerms, sheetLinks, type PortraitSources } from '../lib/family-portraits';
 import type { Locale } from '../lib/i18n';
 
 interface Props { group: PortraitSources; lang: Locale }
@@ -35,7 +35,7 @@ const views = group.images.filter(f => f.kind === 'views');
       </details>
     </li>)}
   </ol>
-  <a class="record" href={portraitProof} {...external}>{t.checked} ↗</a>
+  <a class="record" href={group.proof} {...external}>{t.checked} ↗</a>
 </details>
 <style>
   .artwork-links {margin-block:20px;scroll-margin-top:24px;overflow-wrap:anywhere}

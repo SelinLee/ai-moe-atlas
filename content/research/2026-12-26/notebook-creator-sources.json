@@ -1,0 +1,688 @@
+{
+  "reviewedAt": "2026-12-26",
+  "method": "isolated-headless-google-chrome",
+  "scope": "Original author’s public post or profile reviewed for picture-specific display, republication, cropping and redistribution. Platform terms are not an author’s artwork license.",
+  "checks": [
+    {
+      "id": "notebook/mei-original",
+      "url": "https://note.com/happy_bibi88/n/n3c1f66e31095",
+      "observedAt": "2026-12-26T09:57:00.893Z",
+      "status": 200,
+      "sha256": "2e172e60907f153271d13b6d4d963fc68d602c80aa2905de9f9f5e7ffb3da8ab"
+    },
+    {
+      "id": "notebook/mei-book",
+      "url": "https://note.com/happy_bibi88/n/ndf8dc4692c56",
+      "observedAt": "2026-12-26T09:57:00.810Z",
+      "status": 200,
+      "sha256": "3f226ca837f4c6770cca21a0a6347d1cc096408c998ba67627d43a0754fda9da"
+    },
+    {
+      "id": "notebook/mei-profile",
+      "url": "https://note.com/happy_bibi88",
+      "observedAt": "2026-12-26T09:58:29.876Z",
+      "status": 200,
+      "sha256": "74d32e82cb584f0c9d8f4d5682a7e76a97eb1e74518bb35519ae76450070a187"
+    },
+    {
+      "id": "notebook/akky-original",
+      "url": "https://note.com/calm_prawn8319/n/n14d047c28437",
+      "observedAt": "2026-12-26T09:57:05.785Z",
+      "status": 200,
+      "sha256": "3d14a7d935ea6ce83525d6261e90941fde052c5ff67f3dfd533df7e2f4b4338d"
+    },
+    {
+      "id": "notebook/akky-profile",
+      "url": "https://note.com/calm_prawn8319",
+      "observedAt": "2026-12-26T09:58:10.261Z",
+      "status": 200,
+      "sha256": "3ad5b17778a68f86a0a763e5af6a6ddded0d7620c1e40ae0a9eb613e57197bd0"
+    },
+    {
+      "id": "notebook/sen-original",
+      "url": "https://cent-p2b2.hatenablog.com/entry/2026/07/11/043612",
+      "observedAt": "2026-12-26T09:57:00.777Z",
+      "status": 200,
+      "sha256": "33981667db13132f7b01eeb78d867e63f46261d63bf7e2c6a6cddf26233f9ada"
+    },
+    {
+      "id": "notebook/sen-cast",
+      "url": "https://cent-p2b2.hatenablog.com/entry/2026/12/13/180000",
+      "observedAt": "2026-12-26T09:57:05.701Z",
+      "status": 200,
+      "sha256": "77ceebf9fd1b62bf41a7d8e7c27b9fb10d6dc903a3019e22930c28a5bdc59e80"
+    },
+    {
+      "id": "notebook/sen-about",
+      "url": "https://cent-p2b2.hatenablog.com/about",
+      "observedAt": "2026-12-26T09:57:01.215Z",
+      "status": 200,
+      "sha256": "ab9c4a4bb094fcd0c446923bc60f33cd2b746d9787c83e730d05e6756deaa3a0"
+    },
+    {
+      "id": "notebook/merlin-classic",
+      "url": "https://aimbti.art/",
+      "observedAt": "2026-12-26T09:57:04.399Z",
+      "status": 200,
+      "sha256": "92533f4c08fee901890b9521b150efde6740ecab66cea4d03ae5cb04cb86f696"
+    },
+    {
+      "id": "notebook/merlin-cute",
+      "url": "https://aimbti.art/cute",
+      "observedAt": "2026-12-26T09:57:03.565Z",
+      "status": 200,
+      "sha256": "9855ab65913e3dbf78117581af96d125ba6a461863296565bd3c820cee1c5c0c"
+    }
+  ],
+  "files": [
+    {
+      "key": "mei-notebook-6",
+      "author": "MeiMei",
+      "kind": "design",
+      "post": "https://note.com/happy_bibi88/n/n3c1f66e31095",
+      "position": 6,
+      "check": "notebook/mei-original",
+      "source": "https://assets.st-note.com/img/1779385810-A9R3XtkmSVqEPeOGh5CsM1Wf.png",
+      "width": 1536,
+      "height": 1024,
+      "format": "png",
+      "bytes": 708018,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T10:04:54.968Z",
+      "sha256": "221ecf91d5b9d887bd62871ed07ffe49aba3a9bef8dd0788b613fc56af2d6a3f",
+      "originalUse": "link-only",
+      "anchor": "cafff621-33b1-41e9-bce7-7bf9ae98327a",
+      "publishedAt": "2026-05-22T03:51:25.000+09:00",
+      "title": "AI三銃士｜ChatGPT・Gemini・NotebookLMをガチで擬人化してみた"
+    },
+    {
+      "key": "mei-notebook-7",
+      "author": "MeiMei",
+      "kind": "portrait",
+      "post": "https://note.com/happy_bibi88/n/n3c1f66e31095",
+      "position": 7,
+      "check": "notebook/mei-original",
+      "source": "https://assets.st-note.com/img/1779386014-qyEInmj8rD2iB741NUAgXF3M.png",
+      "width": 1536,
+      "height": 1024,
+      "format": "png",
+      "bytes": 722293,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T10:04:55.275Z",
+      "sha256": "73e837c8f92a73a17c54ad8605a96f630c60654c008fe7acc57b8788afaccf1e",
+      "originalUse": "link-only",
+      "anchor": "b7abc06d-f96c-4f1c-b8df-8e5ec12bc152",
+      "publishedAt": "2026-05-22T03:51:25.000+09:00",
+      "title": "AI三銃士｜ChatGPT・Gemini・NotebookLMをガチで擬人化してみた"
+    },
+    {
+      "key": "mei-notebook-8",
+      "author": "MeiMei",
+      "kind": "group",
+      "post": "https://note.com/happy_bibi88/n/n3c1f66e31095",
+      "position": 8,
+      "check": "notebook/mei-original",
+      "source": "https://assets.st-note.com/img/1779386146-CDuYOEQ9mdNy4xFZjSvK5LhB.png",
+      "width": 1536,
+      "height": 1024,
+      "format": "png",
+      "bytes": 807211,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T10:04:55.286Z",
+      "sha256": "0027d969815d041f90456a13a3e16a3dcfae41c23fd01788b655ef64082458db",
+      "originalUse": "link-only",
+      "anchor": "e27c882c-aa02-47c8-8141-00252bdfe4a6",
+      "publishedAt": "2026-05-22T03:51:25.000+09:00",
+      "title": "AI三銃士｜ChatGPT・Gemini・NotebookLMをガチで擬人化してみた"
+    },
+    {
+      "key": "mei-notebook-11",
+      "author": "MeiMei",
+      "kind": "design",
+      "post": "https://note.com/happy_bibi88/n/n3c1f66e31095",
+      "position": 11,
+      "check": "notebook/mei-original",
+      "source": "https://assets.st-note.com/img/1779386335-7VHsUPr94c1CFDGqzBRbKa5Y.png",
+      "width": 1536,
+      "height": 1024,
+      "format": "png",
+      "bytes": 900781,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T10:04:58.954Z",
+      "sha256": "116ce261e94c6aa2ae1c27e73beed3c504f2fd80108c9cf880e805998a69efb7",
+      "originalUse": "link-only",
+      "anchor": "70714402-b688-49f7-ac64-d90b2e1ceef6",
+      "publishedAt": "2026-05-22T03:51:25.000+09:00",
+      "title": "AI三銃士｜ChatGPT・Gemini・NotebookLMをガチで擬人化してみた"
+    },
+    {
+      "key": "mei-notebook-picture-book-1",
+      "author": "MeiMei",
+      "kind": "portrait",
+      "post": "https://note.com/happy_bibi88/n/ndf8dc4692c56",
+      "position": 1,
+      "check": "notebook/mei-book",
+      "source": "https://assets.st-note.com/img/1788403270-P4cMDSFiyeEjUvCw1QINVGKZ.png",
+      "width": 2528,
+      "height": 1684,
+      "format": "png",
+      "bytes": 1988967,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T10:04:58.301Z",
+      "sha256": "18d2f70a0ff9cd7240d995ddd35727c922b88a38c92a3751037574b5fed7ae76",
+      "originalUse": "link-only",
+      "anchor": "63a1c371-4dc2-4d32-a62b-bf1fe06b7157",
+      "publishedAt": "2026-09-02T11:48:10.000+09:00",
+      "title": "画像とプロンプトだけで絵本を作ってみた｜PDF作品あり｜【Gemini Notebook（旧NotebookLM）】"
+    }
+  ],
+  "subjects": [
+    {
+      "entity": "gemini-notebook",
+      "characterId": "mei-notebooklm-chief-librarian",
+      "author": "MeiMei",
+      "profile": "https://note.com/happy_bibi88",
+      "termsUrl": "https://note.com/happy_bibi88/n/n3c1f66e31095",
+      "notes": {
+        "zh": "两篇作者原文共五张图。Q 版设定图含正面、背面和半身姿态。合照中右侧标有 NotebookLM，等身版另列。五张均链接原文图位，转载、嵌入和截取头像的许可待核。",
+        "en": "Five images from two creator posts. The chibi sheet shows front and back poses and a bust. The trio labels NotebookLM on the right, and the full-proportion design has a separate entry. Each link opens the original figure. Republication, embedding and avatar edits remain unverified.",
+        "ja": "作者の記事2本の原画5点。ちびキャラの設定画は正面・背面・上半身。集合絵では右側が NotebookLM で、等身大の設定画も個別に案内します。各図の掲載位置へリンクし、転載・埋め込み・アイコン加工の許諾は確認待ちです。"
+      },
+      "images": [
+        {
+          "key": "mei-notebook-6",
+          "decision": "link-only",
+          "label": {
+            "zh": "正文图 6 · 馆长 Q 版设定",
+            "en": "Figure 6 · Chibi librarian sheet",
+            "ja": "本文6枚目 · 館長のちびキャラ設定画"
+          }
+        },
+        {
+          "key": "mei-notebook-7",
+          "decision": "link-only",
+          "label": {
+            "zh": "正文图 7 · 举叉号的小馆长",
+            "en": "Figure 7 · Chibi librarian holding a cross sign",
+            "ja": "本文7枚目 · ×印を掲げるちび館長"
+          }
+        },
+        {
+          "key": "mei-notebook-8",
+          "decision": "link-only",
+          "label": {
+            "zh": "正文图 8 · AI 三剑客合照，馆长在右",
+            "en": "Figure 8 · AI trio, librarian on the right",
+            "ja": "本文8枚目 · AI 三銃士の集合絵、右が館長"
+          },
+          "slot": 3
+        },
+        {
+          "key": "mei-notebook-11",
+          "decision": "link-only",
+          "label": {
+            "zh": "正文图 11 · 等身版馆长设定卡",
+            "en": "Figure 11 · Full-proportion librarian profile",
+            "ja": "本文11枚目 · 等身大の館長設定カード"
+          }
+        },
+        {
+          "key": "mei-notebook-picture-book-1",
+          "decision": "link-only",
+          "label": {
+            "zh": "绘本实验正文图 1 · Q 版馆长再登场",
+            "en": "Picture-book article, figure 1 · Chibi librarian returns",
+            "ja": "絵本記事の本文1枚目 · ちび館長の再登場"
+          }
+        }
+      ]
+    }
+  ],
+  "imageRequests": [
+    {
+      "key": "mei-notebook-6",
+      "figureId": "cafff621-33b1-41e9-bce7-7bf9ae98327a",
+      "originalLinkOnPage": "https://assets.st-note.com/img/1779385810-A9R3XtkmSVqEPeOGh5CsM1Wf.png?width=1200",
+      "rendered": {
+        "url": "https://assets.st-note.com/img/1779385810-A9R3XtkmSVqEPeOGh5CsM1Wf.png",
+        "observedAt": "2026-12-26T09:58:58.047Z",
+        "httpStatus": 200,
+        "width": 1536,
+        "height": 1024,
+        "format": "webp",
+        "sha256": "86bf4bd87f94f5db879340038b81c2adc28dbb098287a25a7138eaf7ecd6fe8e",
+        "bytes": 166754,
+        "alpha": false,
+        "responseType": "image/webp"
+      },
+      "nativeRequest": {
+        "url": "https://assets.st-note.com/img/1779385810-A9R3XtkmSVqEPeOGh5CsM1Wf.png",
+        "observedAt": "2026-12-26T10:04:54.968Z",
+        "httpStatus": 200,
+        "width": 1536,
+        "height": 1024,
+        "format": "png",
+        "sha256": "221ecf91d5b9d887bd62871ed07ffe49aba3a9bef8dd0788b613fc56af2d6a3f",
+        "bytes": 708018,
+        "alpha": false,
+        "responseType": "image/png"
+      }
+    },
+    {
+      "key": "mei-notebook-7",
+      "figureId": "b7abc06d-f96c-4f1c-b8df-8e5ec12bc152",
+      "originalLinkOnPage": "https://assets.st-note.com/img/1779386014-qyEInmj8rD2iB741NUAgXF3M.png?width=1200",
+      "rendered": {
+        "url": "https://assets.st-note.com/img/1779386014-qyEInmj8rD2iB741NUAgXF3M.png",
+        "observedAt": "2026-12-26T09:58:58.912Z",
+        "httpStatus": 200,
+        "width": 1536,
+        "height": 1024,
+        "format": "webp",
+        "sha256": "5f059bc7749dce5372a57df21c2f092ef02b4a140086be493bcd6a68535327c2",
+        "bytes": 122200,
+        "alpha": false,
+        "responseType": "image/webp"
+      },
+      "nativeRequest": {
+        "url": "https://assets.st-note.com/img/1779386014-qyEInmj8rD2iB741NUAgXF3M.png",
+        "observedAt": "2026-12-26T10:04:55.275Z",
+        "httpStatus": 200,
+        "width": 1536,
+        "height": 1024,
+        "format": "png",
+        "sha256": "73e837c8f92a73a17c54ad8605a96f630c60654c008fe7acc57b8788afaccf1e",
+        "bytes": 722293,
+        "alpha": false,
+        "responseType": "image/png"
+      }
+    },
+    {
+      "key": "mei-notebook-8",
+      "figureId": "e27c882c-aa02-47c8-8141-00252bdfe4a6",
+      "originalLinkOnPage": "https://assets.st-note.com/img/1779386146-CDuYOEQ9mdNy4xFZjSvK5LhB.png?width=1200",
+      "rendered": {
+        "url": "https://assets.st-note.com/img/1779386146-CDuYOEQ9mdNy4xFZjSvK5LhB.png",
+        "observedAt": "2026-12-26T09:58:57.570Z",
+        "httpStatus": 200,
+        "width": 1536,
+        "height": 1024,
+        "format": "webp",
+        "sha256": "58dadc4ddff840aa5bf9b2fa6667bf8620551b72e455e82797c9bc834d438942",
+        "bytes": 254206,
+        "alpha": false,
+        "responseType": "image/webp"
+      },
+      "nativeRequest": {
+        "url": "https://assets.st-note.com/img/1779386146-CDuYOEQ9mdNy4xFZjSvK5LhB.png",
+        "observedAt": "2026-12-26T10:04:55.286Z",
+        "httpStatus": 200,
+        "width": 1536,
+        "height": 1024,
+        "format": "png",
+        "sha256": "0027d969815d041f90456a13a3e16a3dcfae41c23fd01788b655ef64082458db",
+        "bytes": 807211,
+        "alpha": false,
+        "responseType": "image/png"
+      }
+    },
+    {
+      "key": "mei-notebook-11",
+      "figureId": "70714402-b688-49f7-ac64-d90b2e1ceef6",
+      "originalLinkOnPage": "https://assets.st-note.com/img/1779386335-7VHsUPr94c1CFDGqzBRbKa5Y.png?width=1200",
+      "caption": "LMの等身基準はこれ…かな",
+      "rendered": {
+        "url": "https://assets.st-note.com/img/1779386335-7VHsUPr94c1CFDGqzBRbKa5Y.png",
+        "observedAt": "2026-12-26T09:58:58.495Z",
+        "httpStatus": 200,
+        "width": 1536,
+        "height": 1024,
+        "format": "webp",
+        "sha256": "85716f8aba831ff8ca016eb4891bbe2f2c8f00a0a2eae818bf01d48a3263f775",
+        "bytes": 150300,
+        "alpha": false,
+        "responseType": "image/webp"
+      },
+      "nativeRequest": {
+        "url": "https://assets.st-note.com/img/1779386335-7VHsUPr94c1CFDGqzBRbKa5Y.png",
+        "observedAt": "2026-12-26T10:04:58.954Z",
+        "httpStatus": 200,
+        "width": 1536,
+        "height": 1024,
+        "format": "png",
+        "sha256": "116ce261e94c6aa2ae1c27e73beed3c504f2fd80108c9cf880e805998a69efb7",
+        "bytes": 900781,
+        "alpha": false,
+        "responseType": "image/png"
+      }
+    },
+    {
+      "key": "mei-notebook-picture-book-1",
+      "figureId": "63a1c371-4dc2-4d32-a62b-bf1fe06b7157",
+      "originalLinkOnPage": "https://assets.st-note.com/img/1788403270-P4cMDSFiyeEjUvCw1QINVGKZ.png?width=1200",
+      "caption": "擬人化：NotebookLM（旧）",
+      "rendered": {
+        "url": "https://assets.st-note.com/img/1788403270-P4cMDSFiyeEjUvCw1QINVGKZ.png",
+        "observedAt": "2026-12-26T09:58:59.393Z",
+        "httpStatus": 200,
+        "width": 2528,
+        "height": 1684,
+        "format": "webp",
+        "sha256": "246b571c4e082a7024c934226d12ed3f56cc70768fdb116950490fc068a7052f",
+        "bytes": 225450,
+        "alpha": false,
+        "responseType": "image/webp"
+      },
+      "nativeRequest": {
+        "url": "https://assets.st-note.com/img/1788403270-P4cMDSFiyeEjUvCw1QINVGKZ.png",
+        "observedAt": "2026-12-26T10:04:58.301Z",
+        "httpStatus": 200,
+        "width": 2528,
+        "height": 1684,
+        "format": "png",
+        "sha256": "18d2f70a0ff9cd7240d995ddd35727c922b88a38c92a3751037574b5fed7ae76",
+        "bytes": 1988967,
+        "alpha": false,
+        "responseType": "image/png"
+      }
+    }
+  ],
+  "termsReview": [
+    {
+      "characterId": "senpibi-notebook-nooton",
+      "checkedPages": [
+        {
+          "check": "notebook/sen-original",
+          "heading": "兼業投資家のデジタル菜園",
+          "rightsLines": []
+        },
+        {
+          "check": "notebook/sen-cast",
+          "heading": "兼業投資家のデジタル菜園",
+          "rightsLines": []
+        },
+        {
+          "check": "notebook/sen-about",
+          "heading": "兼業投資家のデジタル菜園",
+          "rightsLines": []
+        }
+      ],
+      "fileKeys": [
+        "senpibi-notebook-nooton-1"
+      ],
+      "decision": "original-links-only",
+      "grantFound": false
+    },
+    {
+      "characterId": "notebooklm-noto-chan",
+      "checkedPages": [
+        {
+          "check": "notebook/akky-original",
+          "heading": "AIを同じクラスのJKに例えたら、使い分けが一瞬で分かった件",
+          "rightsLines": [
+            "ご利用規約"
+          ]
+        },
+        {
+          "check": "notebook/akky-profile",
+          "heading": "あっきーたん🌻🌴｜AI×推し活×教育のクリエイター",
+          "rightsLines": [
+            "ご利用規約"
+          ]
+        }
+      ],
+      "fileKeys": [
+        "akky-notebook-14",
+        "akky-notebook-15",
+        "akky-notebook-16",
+        "akky-notebook-17"
+      ],
+      "decision": "original-links-only",
+      "grantFound": false
+    },
+    {
+      "characterId": "aimbti-notebooklm",
+      "checkedPages": [
+        {
+          "check": "notebook/merlin-classic",
+          "heading": "脸是好看的。嘴是欠收拾的。",
+          "rightsLines": [
+            "梗来源 / 二创说明",
+            "本套为原创非官方拟人二创，角色均设定为成年人。本图鉴包括大模型品牌与 AI 应用产品。MBTI 用于创作；梗来源与原创改写分别注明，历史梗不代表当前版本能力。"
+          ]
+        },
+        {
+          "check": "notebook/merlin-cute",
+          "heading": "小小一只。嘴还挺硬。",
+          "rightsLines": [
+            "梗来源 / 二创说明"
+          ]
+        }
+      ],
+      "fileKeys": [
+        "merlin-notebooklm-classic",
+        "merlin-notebooklm-cute"
+      ],
+      "decision": "original-links-only",
+      "grantFound": false
+    },
+    {
+      "characterId": "mei-notebooklm-chief-librarian",
+      "checkedPages": [
+        {
+          "check": "notebook/mei-original",
+          "heading": "AI三銃士｜ChatGPT・Gemini・NotebookLMをガチで擬人化してみた",
+          "rightsLines": [
+            "ご利用規約"
+          ]
+        },
+        {
+          "check": "notebook/mei-book",
+          "heading": "画像とプロンプトだけで絵本を作ってみた｜PDF作品あり｜【Gemini Notebook（旧NotebookLM）】",
+          "rightsLines": [
+            "ご利用規約"
+          ]
+        },
+        {
+          "check": "notebook/mei-profile",
+          "heading": "MeiMei",
+          "rightsLines": [
+            "ご利用規約"
+          ]
+        }
+      ],
+      "fileKeys": [
+        "mei-notebook-6",
+        "mei-notebook-7",
+        "mei-notebook-8",
+        "mei-notebook-11",
+        "mei-notebook-picture-book-1"
+      ],
+      "decision": "original-links-only",
+      "grantFound": false
+    }
+  ],
+  "bilibiliCoverRecheck": [
+    {
+      "bvid": "BV1h8yxz9ENV",
+      "priorReason": "platform-placeholder",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1h8yxz9ENV",
+      "observedAt": "2026-12-26T09:59:05.615Z",
+      "httpStatus": 200,
+      "code": 0,
+      "sourceSha256": "11eec53e7597b354d5557401d58e210cfa5f25fbd2e99b3da23a74bf114579ac",
+      "declaredImage": "https://i0.hdslb.com/bfs/archive/transparent.png",
+      "retainedFirstFrame": {
+        "publication": "https://www.bilibili.com/video/BV1h8yxz9ENV/",
+        "bvid": "BV1h8yxz9ENV",
+        "imageUrl": "https://i1.hdslb.com/bfs/storyff/_00001pydljtiap3w22htez76l10ijtb_firsti.jpg",
+        "evidence": {
+          "path": "content/research/2026-12-13/bilibili-first-frame-review.json",
+          "sha256": "7dc139cf0427610f67c56b92f4ba8cb1f05ba729dde4a86536c4e2caa4685f8f",
+          "kind": "browser-metadata-extract"
+        }
+      },
+      "decision": "original-cover-still-pending"
+    },
+    {
+      "bvid": "BV1Pcsn68EJQ",
+      "priorReason": "blank-cdn-image",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Pcsn68EJQ",
+      "observedAt": "2026-12-26T09:59:06.389Z",
+      "httpStatus": 200,
+      "code": 0,
+      "sourceSha256": "237a2a537265d205009eb47feee4e540586b37a28eb140515037a964ec3fd8eb",
+      "declaredImage": "https://i2.hdslb.com/bfs/archive/5fca5ed87d7e6670b00a1271a19bed4c3e8d9984.png",
+      "image": {
+        "url": "https://i2.hdslb.com/bfs/archive/5fca5ed87d7e6670b00a1271a19bed4c3e8d9984.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-26T09:59:08.635Z",
+        "width": 1080,
+        "height": 1440,
+        "format": "png",
+        "bytes": 269,
+        "sha256": "b5b177cacf2d49f19009c7edccf85d7676017673ff8011238ddd1af0a9717c34"
+      },
+      "retainedFirstFrame": {
+        "publication": "https://www.bilibili.com/video/BV1Pcsn68EJQ/",
+        "bvid": "BV1Pcsn68EJQ",
+        "imageUrl": "https://i2.hdslb.com/bfs/storyff/_00000cadihwqtpicg2l4pudigb2z00b_firsti.jpg",
+        "evidence": {
+          "path": "content/research/2026-12-13/bilibili-first-frame-review.json",
+          "sha256": "7dc139cf0427610f67c56b92f4ba8cb1f05ba729dde4a86536c4e2caa4685f8f",
+          "kind": "browser-metadata-extract"
+        }
+      },
+      "decision": "original-cover-still-pending"
+    },
+    {
+      "bvid": "BV1m64q69EnP",
+      "priorReason": "source-unavailable",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1m64q69EnP",
+      "observedAt": "2026-12-26T09:59:32.849Z",
+      "httpStatus": 200,
+      "code": 62012,
+      "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+      "decision": "original-cover-still-pending"
+    },
+    {
+      "bvid": "BV1iR1TzmEis",
+      "priorReason": "source-unavailable",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1iR1TzmEis",
+      "observedAt": "2026-12-26T09:59:33.564Z",
+      "httpStatus": 200,
+      "code": 62002,
+      "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+      "decision": "original-cover-still-pending"
+    },
+    {
+      "bvid": "BV1zpx967EKJ",
+      "priorReason": "source-unavailable",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zpx967EKJ",
+      "observedAt": "2026-12-26T09:59:34.295Z",
+      "httpStatus": 200,
+      "code": 62002,
+      "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+      "decision": "original-cover-still-pending"
+    },
+    {
+      "bvid": "BV1gBHb6xEnQ",
+      "priorReason": "source-unavailable",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1gBHb6xEnQ",
+      "observedAt": "2026-12-26T09:59:35.049Z",
+      "httpStatus": 200,
+      "code": 62012,
+      "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+      "decision": "original-cover-still-pending"
+    }
+  ],
+  "editorialArchive": {
+    "index": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/",
+    "issues": [
+      {
+        "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/",
+        "finalUrl": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-009/",
+        "sha256": "775acd4479b8aca4f46ae1eddf36c64c056d61ca4b8f6567c7c66bf1ba1183fe",
+        "observedAt": "2026-12-26T09:58:12.267Z",
+        "httpStatus": 200,
+        "listedCount": 25,
+        "matches": []
+      },
+      {
+        "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-008/",
+        "finalUrl": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-008/",
+        "sha256": "349f911320edc08e63b35b7b3fe944d0c7e1ba70a29f3ce9e21917ab99f65c86",
+        "observedAt": "2026-12-26T09:58:13.887Z",
+        "httpStatus": 200,
+        "listedCount": 25,
+        "matches": []
+      },
+      {
+        "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-007/",
+        "finalUrl": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-007/",
+        "sha256": "64cd6fd554c6ac2157cedddc2dd46e4064710ebbf4ed2924e1dd5825294e0bbc",
+        "observedAt": "2026-12-26T09:58:15.535Z",
+        "httpStatus": 200,
+        "listedCount": 25,
+        "matches": []
+      },
+      {
+        "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-006/",
+        "finalUrl": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-006/",
+        "sha256": "52b5b5cfdaa8aa1f5c1c3dde6bfc482b0a18308320863202dee793bb76a11655",
+        "observedAt": "2026-12-26T09:58:16.110Z",
+        "httpStatus": 200,
+        "listedCount": 25,
+        "matches": []
+      },
+      {
+        "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-005/",
+        "finalUrl": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-005/",
+        "sha256": "449aa4b16e85eb608cc80cfec390c6b0552045c8f6531a96ef12267f27971989",
+        "observedAt": "2026-12-26T09:58:16.653Z",
+        "httpStatus": 200,
+        "listedCount": 25,
+        "matches": []
+      },
+      {
+        "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-004/",
+        "finalUrl": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-004/",
+        "sha256": "371a32b36745adc9e76c2f9551b7b8295a3be01b9bcb15827e26510368ad8df8",
+        "observedAt": "2026-12-26T09:58:17.171Z",
+        "httpStatus": 200,
+        "listedCount": 25,
+        "matches": []
+      },
+      {
+        "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-003/",
+        "finalUrl": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-003/",
+        "sha256": "528bc181e28af74aff0c2072939cfd6752c5e2559e62a6e67e5efa67ddd2873c",
+        "observedAt": "2026-12-26T09:58:18.136Z",
+        "httpStatus": 200,
+        "listedCount": 25,
+        "matches": [
+          {
+            "bvid": "BV1ei4865Ewc",
+            "source": "https://www.bilibili.com/video/BV1ei4865Ewc/",
+            "alreadyLinked": true
+          }
+        ]
+      },
+      {
+        "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-002/",
+        "finalUrl": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-002/",
+        "sha256": "1a38ad9a4601cde54abab215736bda3e9021e173800fdec49926f02c974301dd",
+        "observedAt": "2026-12-26T09:58:18.653Z",
+        "httpStatus": 200,
+        "listedCount": 15,
+        "matches": []
+      }
+    ],
+    "decision": "No additional matching editorial image was found in the checked issues."
+  }
+}
