@@ -4,6 +4,14 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### December 26, 2026 · Two more artists for the families under review
+
+Added two sets of direct links. 燕猫 published two catfish drawings of Sakana Namazu and a follow-up scene with Fugu. The reading maid for NotebookLM by あっきーたん appears in two solo portraits. Two class scenes from the same article are also linked. None of the seven images has clear permission for reposting or avatar crops.
+
+We checked 103 sources in all. The image register covers 100 files. The other three are two downloadable self-portraits and the comparison reply from GPT-OSS 20B. Both families awaiting permission now have links for two artists each. Coverage remains 59 of 61 families. Next, look for updated terms from those four artists.
+
+[Sakana Namazu · 燕猫 · Catfish and the follow-up](https://selinlee.github.io/ai-moe-atlas/en/characters/note-sakana-namazu-catfish/#creator-gallery) · [NotebookLM · あっきーたん · Reading maid](https://selinlee.github.io/ai-moe-atlas/en/characters/notebooklm-noto-chan/#creator-gallery) · [Image register](../content/research/2026-12-26/family-portraits.json)
+
 ### December 26, 2026 · Originals, avatars and self-portraits for 18 families
 
 December 26, 2026 · 59 of 61 families have a design on display. 35 have downloads, 24 have credited avatar details and 2 link to artists’ pages only.

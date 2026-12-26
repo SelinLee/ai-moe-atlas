@@ -35,7 +35,7 @@
 | [Midjourney](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-midjourney/#avatar-detail) | [Pixiv · 13枚目 · 1152 × 2048](https://www.pixiv.net/artworks/150718881) | (426, 167) | 276 |
 | [Suno](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-suno/#avatar-detail) | [Bilibili · 1枚目 · 1152 × 2048](https://www.bilibili.com/opus/1271629650487935008) | (395, 111) | 271 |
 
-原作リンク93点の内訳は、ZipZipPipe の22点、Green_Thursday の DALL·E 3 と Midjourney の本文挿絵56点、Namazu 7点、GPT-OSS 6点、Nooton とクリスマス版 Suno 各1点です。Suno と Midjourney は作者別に記録しています。 [画像別の確認記録](../content/research/2026-12-26/family-portraits.json)
+画像別の記録は計100点です。ZipZipPipe 22点、Green_Thursday 56点、Sakana Namazu 10点、larcgpt の GPT-OSS 6点、NotebookLM 5点、クリスマス版 Suno 1点です。同じファミリーの作品も作者別に出典と条件を記載しています。 [画像別の記録](../content/research/2026-12-26/family-portraits.json)
 
 <a id="model-self-portraits"></a>
 ### モデルの自画像2点
@@ -55,7 +55,9 @@
 #### [確認中の2組](https://selinlee.github.io/ai-moe-atlas/ja/models/?state=candidate)
 
 - [Sakana Namazu](https://selinlee.github.io/ai-moe-atlas/ja/characters/links-lt-namazu-leonis/#creator-gallery) · りんくすさんが5月30日と6月2日に2種類の三面図を公開。月詠学園の人物紹介では作者独自のキャラクターと明記されています。利用許可の対象はプロンプトで、画像の転載やアイコン作成の許可は未確認です。
+- [Sakana Namazu · 燕猫 · ナマズと番外編](https://selinlee.github.io/ai-moe-atlas/ja/characters/note-sakana-namazu-catfish/#creator-gallery) · 2記事の3点。後編は「猫魚」とフグがお茶を飲む番外編です。転載・アイコン利用の許諾は未確認です。
 - [Gemini Notebook / NotebookLM](https://selinlee.github.io/ai-moe-atlas/ja/characters/senpibi-notebook-nooton/#creator-gallery) · せんぴびさんの複数の記事で同一の Nooton の画像を確認しました。転載やアイコン利用の明示的な許可は見つかっていません。
+- [NotebookLM · あっきーたん · 読書メイド](https://selinlee.github.io/ai-moe-atlas/ja/characters/notebooklm-noto-chan/#creator-gallery) · 単独2点と同じ記事の集合画2点です。せんぴびさんの「の～とん」とは別作品で、転載・アイコン作成の許可は未確認です。
 
 #### 甶丶 · 原画の署名を残した10点
 

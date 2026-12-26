@@ -143,8 +143,13 @@ export async function assertCreatorDetails(snapshot, reviews, characters, baseli
     } else {
       assert.equal(check.url, f.post);
       if (f.post.startsWith('https://note.com/')) {
-        assert.match(f.anchor, /^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/);
-        assert(f.source.startsWith('https://assets.st-note.com/img/'));
+        assert.match(f.anchor, /^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i);
+        assert.match(f.source, /^https:\/\/assets\.st-note\.com\/(?:img\/[\w-]+|production\/uploads\/images\/\d+\/picture_pc_[a-f0-9]{32})\.(?:png|jpe?g|webp)$/i);
+        if (f.captionCheck) {
+          const key = f.post.split('/').pop();
+          assert.equal(checkById.get(f.captionCheck)?.url, 'https://note.com/api/v3/notes/' + key);
+          assert(check.fragmentCheck?.figures && isDigest(check.fragmentCheck.sha256));
+        }
       }
     }
   }

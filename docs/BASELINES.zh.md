@@ -35,7 +35,7 @@
 | [Midjourney](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-midjourney/#avatar-detail) | [Pixiv · 第 13 张 · 1152 × 2048](https://www.pixiv.net/artworks/150718881) | (426, 167) | 276 |
 | [Suno](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-suno/#avatar-detail) | [Bilibili · 第 1 张 · 1152 × 2048](https://www.bilibili.com/opus/1271629650487935008) | (395, 111) | 271 |
 
-逐图记录列出 ZipZipPipe 的 22 份原件，以及 Green_Thursday 的 DALL·E 3 和 Midjourney 系列的 56 张正文图。其余为 Namazu 7 张、GPT-OSS 6 张、Nooton 和 Suno 圣诞版各 1 张。Suno 与 Midjourney 分开记录不同作者的版本。 [逐图记录](../content/research/2026-12-26/family-portraits.json)
+逐图记录累计 100 份。ZipZipPipe 22 份，Green_Thursday 56 份，Sakana Namazu 10 份，larcgpt 的 GPT-OSS 6 份，NotebookLM 5 份，Suno 圣诞版 1 份。同一家族不同作者的作品分别标注出处与使用条件。 [逐图记录](../content/research/2026-12-26/family-portraits.json)
 
 <a id="model-self-portraits"></a>
 ### 两幅模型自画像
@@ -55,7 +55,9 @@
 #### [待核的 2 个家族](https://selinlee.github.io/ai-moe-atlas/zh/models/?state=candidate)
 
 - [Sakana Namazu](https://selinlee.github.io/ai-moe-atlas/zh/characters/links-lt-namazu-leonis/#creator-gallery) · りんくす在 5 月 30 日和 6 月 2 日先后发布两版三视图。《月詠学園》人物介绍注明这是作者的独立创作。作者允许使用提示词，插图转载与头像制作仍待确认。
+- [Sakana Namazu · 燕猫 · 鲶鱼与猫鱼](https://selinlee.github.io/ai-moe-atlas/zh/characters/note-sakana-namazu-catfish/#creator-gallery) · 两篇文章共 3 张图。后篇是猫鱼与 Fugu 喝茶的番外。未见授权转载或制作头像。
 - [Gemini Notebook / NotebookLM](https://selinlee.github.io/ai-moe-atlas/zh/characters/senpibi-notebook-nooton/#creator-gallery) · せんぴび在多篇文章中使用同一张 Nooton 图。博客未见允许转载或制作头像的说明。
+- [NotebookLM · あっきーたん · 读书女仆](https://selinlee.github.io/ai-moe-atlas/zh/characters/notebooklm-noto-chan/#creator-gallery) · 两张单人图与两张同文合照。未见授权转载或制作头像，和せんぴび的“の～とん”分别记录。
 
 #### 甶丶 · 10 款保留原署名的头像
 

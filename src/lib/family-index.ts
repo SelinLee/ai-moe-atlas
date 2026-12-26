@@ -33,6 +33,10 @@ export const families = baselines.map(baseline => {
         return [{character:c, page, variant} as const];
       });
   });
+  const sourceGroups = members.flatMap(c => {
+    const group = portraitSources.get(c.id);
+    return group ? [group] : [];
+  });
   const revision = byFamily.get(entity.id);
   const linkedCount = members.reduce((n, c) => n + (portraitSources.get(c.id)?.images.length ??
     originalReviews.get(c.id)?.count ?? designEditions.get(c.id)?.files.length ?? 0), 0);
@@ -44,7 +48,7 @@ export const families = baselines.map(baseline => {
   const keywords = searchText([entity.id, entity.name, entity.provider,
     identities.length === 1 ? identities[0].words : ''].join(' '));
   return {
-    ...baseline, members: identities, local, external, keywords, revision, linkedCount,
+    ...baseline, members: identities, local, external, keywords, revision, linkedCount, sourceGroups,
     originalCount: packs.reduce((n, c) => n + c.assets.length, 0),
   };
 });

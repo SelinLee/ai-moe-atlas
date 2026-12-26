@@ -27,7 +27,7 @@
 
 <!-- overview:start -->
 
-[![179 キャラクター · 146 収録原画 · 46 素材パック · 代表画像を掲載中の AI ファミリー 59/61](docs/screenshots/overview-ja.svg)](https://selinlee.github.io/ai-moe-atlas/ja/models/)
+[![181 キャラクター · 146 収録原画 · 46 素材パック · 代表画像を掲載中の AI ファミリー 59/61](docs/screenshots/overview-ja.svg)](https://selinlee.github.io/ai-moe-atlas/ja/models/)
 
 <sub>[クジラ娘の指ハート · AI 生成スタンプのベクター化](https://selinlee.github.io/ai-moe-atlas/ja/emotes/) · SelinLee · [上善无形](https://www.bilibili.com/opus/1231977657712771073) → [ZipZipPipe](https://t.bilibili.com/1231980045693616162) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)</sub>
 
@@ -35,7 +35,7 @@
 
 <table>
 <tr><th width="255">分類 · 件数</th><th width="645">代表作と出典</th></tr>
-<tr><td><a id="characters"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/ja/collection/?category=characters">🎨 キャラ</a></strong> 179</td><td><a href="https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-chatgpt/">ZipZipPipe の GPT</a> · <a href="https://selinlee.github.io/ai-moe-atlas/ja/characters/qinv-gemini-pro/">Gemini Pro の立ち絵と表情</a> · <a href="https://selinlee.github.io/ai-moe-atlas/ja/characters/qibai-codex-dragon-girl/">綺白 · Codex の竜娘</a></td></tr>
+<tr><td><a id="characters"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/ja/collection/?category=characters">🎨 キャラ</a></strong> 181</td><td><a href="https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-chatgpt/">ZipZipPipe の GPT</a> · <a href="https://selinlee.github.io/ai-moe-atlas/ja/characters/qinv-gemini-pro/">Gemini Pro の立ち絵と表情</a> · <a href="https://selinlee.github.io/ai-moe-atlas/ja/characters/qibai-codex-dragon-girl/">綺白 · Codex の竜娘</a></td></tr>
 <tr><td><a id="animations"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/ja/collection/?category=animation">🎬 動画</a></strong> 3005</td><td><a href="https://www.bilibili.com/video/BV1xCai6aE9g/">チャット画面が彼女の全世界だったら</a> · <a href="https://www.bilibili.com/video/BV14F1uzPEPH/">大きな魚のシェア生活 第2期</a> · <a href="https://www.bilibili.com/video/BV1B51XzkEVV/">嫌々ながらの竜</a></td></tr>
 <tr><td><a id="personas"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/ja/collection/?category=personas">💬 プロンプト</a></strong> 23</td><td><a href="https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md">GLM 狐娘</a> · <a href="https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md">小克の執筆カード</a> · <a href="https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md">大肥魚の QQ チャット版</a></td></tr>
 <tr><td><a id="songs"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/ja/collection/?category=songs">🎵 楽曲</a></strong> 346</td><td><a href="https://www.bilibili.com/video/BV1fYpn6SEk9/">人は猫</a> · <a href="https://www.bilibili.com/video/BV14Cnu64ErL/">我的悲伤是水做的</a> · <a href="https://www.bilibili.com/video/BV1a84G6sEu6/">メズマライザー</a></td></tr>

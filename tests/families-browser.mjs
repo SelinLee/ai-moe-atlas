@@ -40,6 +40,10 @@ try {
       const items = portraits.subjects.filter(s => s.entity === id).flatMap(s => s.images);
       const card = page.locator('[data-baseline="' + id + '"]');
       assert.equal(Number(await card.locator('[data-linked-count]').getAttribute('data-linked-count')), items.length);
+      const links = await card.locator('[data-reviewed-character]').evaluateAll(nodes =>
+        nodes.map(a => [a.dataset.reviewedCharacter, a.href, Number(a.querySelector('.review-total').innerText.match(/\d+/)[0])]));
+      assert.deepEqual(links.sort(), portraits.subjects.filter(s => s.entity === id).map(s =>
+        [s.characterId, root + 'characters/' + s.characterId + '/#creator-gallery', s.images.length]).sort());
     }
     const links = await page.locator('[data-sheet]').evaluateAll(nodes => nodes.map(a => ({
       type: a.dataset.sheet, href: a.href, family: a.closest('[data-baseline]').dataset.baseline,

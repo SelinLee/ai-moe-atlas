@@ -13,9 +13,9 @@ const check = (data = snapshot, uses = reviews) => assertCreatorDetails(data, us
 
 test('Each of the 18 families has per-file evidence, including alternate Suno and Midjourney creators', async () => {
   assert.equal(await check(), 14);
-  assert.equal(snapshot.subjects.length, 20);
+  assert.equal(snapshot.subjects.length, 22);
   assert.equal(new Set(snapshot.subjects.map(s => s.entity)).size, 18);
-  assert.equal(snapshot.files.length, 93);
+  assert.equal(snapshot.files.length, 100);
   assert.equal(details.length, 14);
   for (const row of details) {
     assert(hasApprovedAvatar(row));
@@ -56,7 +56,7 @@ test('Each of 56 series figures and both Namazu turnarounds has its own author-p
   const series = snapshot.files.filter(f => f.author === 'Green_Thursday');
   assert.equal(new Set(series.map(f => f.post)).size, 7);
   assert.equal(new Set(series.map(f => f.anchor)).size, 56);
-  const namazu = snapshot.subjects.find(s => s.entity === 'sakana-namazu');
+  const namazu = snapshot.subjects.find(s => s.characterId === 'links-lt-namazu-leonis');
   const publication = snapshot.checks.find(c => c.url === namazu.termsUrl.split('#')[0]);
   assert.equal(namazu.termsUrl, publication.url + '#' + publication.fragmentCheck.promptParagraph);
   const academy = snapshot.files.find(f => f.key === 'namazu-tsukuyomi');
@@ -64,7 +64,7 @@ test('Each of 56 series figures and both Namazu turnarounds has its own author-p
   assert.equal(academy.sha256, previous.portraits.find(p => p.atlasCharacter === namazu.characterId).sha256);
   assert.equal(academy.post + '#' + academy.anchor, 'https://aihikiyose.com/#characters');
   assert.equal(academy.creatorCard.official, false);
-  assert.equal(snapshot.checks.reduce((n, c) => n + (c.fragmentCheck?.figures ?? 0), 0), 62);
+  assert.equal(snapshot.checks.reduce((n, c) => n + (c.fragmentCheck?.figures ?? 0), 0), 69);
   const views = snapshot.files.filter(f => f.kind === 'views');
   assert.deepEqual(views.map(f => [f.post + '#' + f.anchor, f.width, f.height]), [
     ['https://note.com/links_lt/n/n601a51725cf0#04a67d41-801e-44d4-8186-c3bf07553390',1672,941],
@@ -90,4 +90,31 @@ test('No broad reuse, new source, reassigned group member or loss of artist cred
     changed.avatarExcerpt.output[field] = 'f'.repeat(64);
     await assert.rejects(check(snapshot,reviews.map(r=>r===details[0]?changed:r)), /Changed|Different/);
   }
+});
+
+test('Separate author versions stay link-only for both pending families', async () => {
+  for (const [id, positions, author] of [
+    ['note-sakana-namazu-catfish', [9,10,1], '燕猫'],
+    ['notebooklm-noto-chan', [14,15,16,17], 'あっきーたん'],
+  ]) {
+    const entry = snapshot.subjects.find(s => s.characterId === id);
+    const alt = snapshot.subjects.filter(s => s.entity === entry.entity);
+    assert.equal(alt.length, 2);
+    assert.equal(new Set(alt.map(s => s.author)).size, 2);
+    assert(entry.author.startsWith(author));
+    assert(!hasApprovedAvatar(reviews.find(r => r.characterId === id)));
+    assert(entry.images.every(item => item.decision === 'link-only'));
+    const files = entry.images.map(item => snapshot.files.find(f => f.key === item.key));
+    assert.deepEqual(files.map(f => f.position), positions);
+    assert.equal(new Set(files.map(f => f.anchor)).size, files.length);
+    for (const f of files) {
+      assert.equal(f.author, entry.author);
+      assert(f.post.startsWith(entry.profile + '/n/'));
+      assert(f.captionCheck && f.anchor && f.publishedAt);
+      assert.equal(f.originalUse, 'link-only');
+    }
+  }
+  const switched = structuredClone(snapshot);
+  switched.files.find(f => f.key === 'akky-notebook-14').captionCheck = 'last-two/nekoapi';
+  await assert.rejects(check(switched));
 });

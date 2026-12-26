@@ -6,7 +6,7 @@ import { locales, t, type Locale } from '../../lib/i18n';
 import { baselineText } from '../../lib/baselines';
 import { revisionLink, revisionText } from '../../lib/artwork-revisions';
 import { originalReviews, originalLabels } from '../../lib/creator-originals';
-import { portraitSources, portraitText } from '../../lib/family-portraits';
+import { portraitText } from '../../lib/family-portraits';
 import { families } from '../../lib/family-index';
 import { path, repo } from '../../lib/paths';
 import { familyRoute, whaleText } from '../../lib/whale-text';
@@ -55,7 +55,7 @@ const characterURL = (id: string) => path(`${lang}/characters/${id}/`);
   </div>
   <p id="family-empty" class="empty-state" hidden>{b.empty} · {s.emptyHint}</p>
   <div class="models-grid">
-    {families.map(({entity:e, character:c, selection, state, portrait, members, keywords, local, external, originalCount, linkedCount, revision}) => (
+    {families.map(({entity:e, character:c, selection, state, portrait, members, keywords, local, external, originalCount, linkedCount, sourceGroups, revision}) => (
       <article class="model-card baseline-card" data-baseline={e.id} data-state={state}
         data-keywords={keywords} data-views={[local.length && 'local',external.length && 'external'].filter(Boolean).join(' ')}
         id={`family-${e.id}`}>
@@ -97,16 +97,13 @@ const characterURL = (id: string) => path(`${lang}/characters/${id}/`);
             <Icon name="external" size={15}/><span>{b[item.variant]}<small>{item.character.author} · {b.artist}</small></span>
           </a>)}
         </section>}
-        {c && portraitSources.has(c.id) && <a class="text-link original-review-link" data-family-review href={characterURL(c.id) + '#creator-gallery'}>
-          {portraitText[lang].title} <span class="review-total">· {portraitSources.get(c.id)!.images.length} →</span>
-        </a>}
-        {originalCount > 0 && members.map(({character}) => {
-          const other = portraitSources.get(character.id);
-          return other && character.id !== c?.id && <a class="text-link original-review-link"
-            data-family-review data-linked-count={other.images.length} href={characterURL(character.id) + '#creator-gallery'}>
-            {character.author} · {portraitText[lang].title} <span class="review-total">· {other.images.length} →</span>
-          </a>;
-        })}
+        {sourceGroups.map(group => (
+          <a class="text-link original-review-link" data-family-review data-reviewed-character={group.characterId}
+            href={characterURL(group.characterId) + '#creator-gallery'}>
+            {(sourceGroups.length > 1 || group.characterId !== c?.id) && <>{group.author.split('｜')[0]} · </>}
+            {portraitText[lang].title} <span class="review-total">· {group.images.length} →</span>
+          </a>
+        ))}
         {c && originalReviews.has(c.id) && <a class="text-link original-review-link" data-family-review href={characterURL(c.id) + '#creator-gallery'}>
           {originalLabels[lang]} · {originalReviews.get(c.id)!.count} →
         </a>}
@@ -115,7 +112,7 @@ const characterURL = (id: string) => path(`${lang}/characters/${id}/`);
           <p>{selection.nextAction[lang]}</p>
         </details>
         <footer>
-          <p data-linked-count={!originalCount && linkedCount ? linkedCount : undefined}>{!originalCount && linkedCount
+          <p data-linked-count={linkedCount || undefined}>{!originalCount && linkedCount
             ? b.links(members.length, linkedCount) : b.stats(members.length, originalCount)}</p>
           <div>
             {c && <a class="text-link" href={c.source} target="_blank" rel="noopener noreferrer">{s.viewSource} ↗</a>}
@@ -164,7 +161,7 @@ const characterURL = (id: string) => path(`${lang}/characters/${id}/`);
   .family-members a {display:grid;gap:4px;padding:9px 10px;border-top:1px solid var(--border)}
   .family-members small {font-size:12px;color:var(--muted)}
   .family-members a:hover,.family-members a:focus-visible {background:var(--mint)}
-  .original-review-link {font-size:13px;align-self:start}
+  .original-review-link {font-size:13px;align-self:start;max-width:100%;overflow-wrap:anywhere}
   .review-total {white-space:nowrap}
   .family-review {border-top:1px solid var(--border);padding-top:12px;margin-top:auto;font-size:13px}
   .family-review summary {cursor:pointer;color:var(--green)}

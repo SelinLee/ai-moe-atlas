@@ -35,7 +35,7 @@ Each unmarked square keeps its original pixels. We added @ZipZipPipe below the p
 | [Midjourney](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-midjourney/#avatar-detail) | [Pixiv · Image 13 · 1152 × 2048](https://www.pixiv.net/artworks/150718881) | (426, 167) | 276 |
 | [Suno](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-suno/#avatar-detail) | [Bilibili · Image 1 · 1152 × 2048](https://www.bilibili.com/opus/1271629650487935008) | (395, 111) | 271 |
 
-The 93 files linked from the artist galleries include 22 by ZipZipPipe, 56 in Green_Thursday’s DALL·E 3 and Midjourney articles, seven Namazu images, six GPT-OSS images, one Nooton and one Christmas Suno. Designs for Suno and Midjourney are separated by artist. [Per-image evidence](../content/research/2026-12-26/family-portraits.json)
+The register covers 100 files. It includes 22 by ZipZipPipe, 56 by Green_Thursday, ten for Sakana Namazu, six GPT-OSS images by larcgpt, five for NotebookLM and a Christmas Suno illustration. Each version retains its own credits and terms. [Image register](../content/research/2026-12-26/family-portraits.json)
 
 <a id="model-self-portraits"></a>
 ### Two model self-portraits
@@ -55,7 +55,9 @@ The SVG uses a 300 × 300 canvas. The reply is preserved as UTF-8 text. Previews
 #### [Two families under review](https://selinlee.github.io/ai-moe-atlas/en/models/?state=candidate)
 
 - [Sakana Namazu](https://selinlee.github.io/ai-moe-atlas/en/characters/links-lt-namazu-leonis/#creator-gallery) · りんくす published turnarounds on May 30 and June 2. The Tsukuyomi Academy profile identifies Namazu as an independent fan creation. The artist allows use of the prompts. Image reposts and avatar crops remain unconfirmed.
+- [Sakana Namazu · 燕猫 · Catfish and the follow-up](https://selinlee.github.io/ai-moe-atlas/en/characters/note-sakana-namazu-catfish/#creator-gallery) · Three images in two posts, including a joke about a catfish having tea with Fugu. No repost or avatar permission was found.
 - [Gemini Notebook / NotebookLM](https://selinlee.github.io/ai-moe-atlas/en/characters/senpibi-notebook-nooton/#creator-gallery) · せんぴび uses the same Nooton file in multiple posts. The blog gives no clear permission to repost it or make avatars.
+- [NotebookLM · あっきーたん · Reading maid](https://selinlee.github.io/ai-moe-atlas/en/characters/notebooklm-noto-chan/#creator-gallery) · Two portraits and two class scenes from the same article. The design is separate from Nooton by せんぴび. Repost and avatar permissions remain unconfirmed.
 
 #### 甶丶 · 10 details with the original signature
 

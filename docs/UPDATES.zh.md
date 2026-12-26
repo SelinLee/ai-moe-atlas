@@ -4,6 +4,14 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-26 · 两个待核家族的另外两位作者
+
+新增两组原文链接。燕猫的 Sakana Namazu 有两幅鲶鱼插画和一篇与 Fugu 同框的番外。あっきーたん的 NotebookLM 读书女仆有两幅单人图，另附两张同篇合照。未见作者允许转载或制作头像，7 张图都只链接原文。
+
+本轮累计核对 103 份图源。100 份列入逐图记录，另有两幅可下载自画像和 GPT-OSS 20B 的对照回答。家族页按作者分别列出入口，待核的 2 个家族各有 2 位作者。站内展示继续覆盖 59 / 61 个家族。下一步优先核对这四位作者新发布的授权说明。
+
+[Sakana Namazu · 燕猫 · 鲶鱼与猫鱼](https://selinlee.github.io/ai-moe-atlas/zh/characters/note-sakana-namazu-catfish/#creator-gallery) · [NotebookLM · あっきーたん · 读书女仆](https://selinlee.github.io/ai-moe-atlas/zh/characters/notebooklm-noto-chan/#creator-gallery) · [逐图记录](../content/research/2026-12-26/family-portraits.json)
+
 ### 2026-12-26 · 18 个家族的原图、头像与自画像
 
 2026-12-26 · 61 个家族中，59 个可在本站查看代表形象。35 个有下载包，24 个展示署名头像局部，2 个仅链接作者原作。

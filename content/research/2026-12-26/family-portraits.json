@@ -325,6 +325,95 @@
       "observedAt": "2026-12-26T06:49:21.359Z",
       "status": 200,
       "sha256": "d050c519595c83b1e71269da359f58aa61106ce107765eaae17b1ee8202d4bd4"
+    },
+    {
+      "id": "last-two/noto",
+      "url": "https://note.com/calm_prawn8319/n/n14d047c28437",
+      "observedAt": "2026-12-26T07:47:38.573Z",
+      "status": 200,
+      "sha256": "e21a5f6ba92805cb855c492dcafe90554d8b3659b8943053838556e636a0122c",
+      "fragmentCheck": {
+        "observedAt": "2026-12-26T07:51:59.394Z",
+        "sha256": "1ec77494d5d8bfd3bfd7bdbb4be4e472db94a420ce9914c2e82784124baaaaf9",
+        "figures": 4
+      }
+    },
+    {
+      "id": "last-two/neko",
+      "url": "https://note.com/major_stoat7376/n/n728cc0cf3ddd",
+      "observedAt": "2026-12-26T07:47:38.576Z",
+      "status": 200,
+      "sha256": "9cca6b5a17e76b87b7911ebd44253371f465d75e60505a0277b1b8d5f3d0d373",
+      "fragmentCheck": {
+        "observedAt": "2026-12-26T07:51:59.396Z",
+        "sha256": "84d93918c11f2034d7c3922fbe21c3d6d1dc934b5ff75e8a3b50a4da4abb9e99",
+        "figures": 2
+      }
+    },
+    {
+      "id": "other-note/n9647811a1370",
+      "url": "https://note.com/major_stoat7376/n/n9647811a1370",
+      "observedAt": "2026-12-26T07:51:23.486Z",
+      "status": 200,
+      "sha256": "92ee31c274092d4c68161533eef757dbfcff1f5a648707abe5a3bd732c4fbfb8",
+      "fragmentCheck": {
+        "observedAt": "2026-12-26T07:52:02.171Z",
+        "sha256": "8e671714024e1885c4ec7f27faff6bfa894f0ef943f3a969f082a1917947969d",
+        "figures": 1
+      }
+    },
+    {
+      "id": "last-two/nekouser",
+      "url": "https://note.com/major_stoat7376",
+      "observedAt": "2026-12-26T07:47:49.418Z",
+      "status": 200,
+      "sha256": "9120c5ceed341a314e5079d204be88b9bb0cb2f4ac1b11ea07bdff0188782189"
+    },
+    {
+      "id": "last-two/nekoapi",
+      "url": "https://note.com/api/v3/notes/n728cc0cf3ddd",
+      "observedAt": "2026-12-26T07:47:51.636Z",
+      "status": 200,
+      "sha256": "b1a501f4d8459045b66deaa132298afa125daee174ff60867627a8b7ae1b95e5"
+    },
+    {
+      "id": "last-two/neko-responses-1",
+      "url": "https://note.com/api/v3/notes/n728cc0cf3ddd/note_comments?page=1&per_page=4&order=newest",
+      "sha256": "39ddfcecaf116a2f1e3513ce01971f9dfef56820864471e89ebc82ec2087758a",
+      "observedAt": "2026-12-26T07:50:36.037Z",
+      "status": 200,
+      "publicThreads": 2,
+      "creatorReplies": 2
+    },
+    {
+      "id": "last-two/notouser",
+      "url": "https://note.com/calm_prawn8319",
+      "observedAt": "2026-12-26T07:47:46.010Z",
+      "status": 200,
+      "sha256": "401f5de6df0d4556eafe4c444efb4a739efc72383d1ac8cc5a19447ca94811a7"
+    },
+    {
+      "id": "last-two/notoapi",
+      "url": "https://note.com/api/v3/notes/n14d047c28437",
+      "observedAt": "2026-12-26T07:47:47.186Z",
+      "status": 200,
+      "sha256": "2314a0170ff120a886dab18f9b5bf364d86dba34b3859224e496832dc42ba52e"
+    },
+    {
+      "id": "last-two/noto-responses-1",
+      "url": "https://note.com/api/v3/notes/n14d047c28437/note_comments?page=1&per_page=4&order=newest",
+      "sha256": "a0dfde2571d7c551f80c5551902516ed88a659d5c5ce1c43e0e7396c37be828a",
+      "observedAt": "2026-12-26T07:50:36.240Z",
+      "status": 200,
+      "publicThreads": 0,
+      "creatorReplies": 0
+    },
+    {
+      "id": "other-note/n9647811a1370api",
+      "url": "https://note.com/api/v3/notes/n9647811a1370",
+      "observedAt": "2026-12-26T07:51:23.488Z",
+      "status": 200,
+      "sha256": "2edd32a623225cc84bcf36dd4d39f1a41fdf589d6952fc570d2879abcfe3772f"
     }
   ],
   "files": [
@@ -2215,6 +2304,160 @@
         "creatorClaim": "independent-character",
         "official": false
       }
+    },
+    {
+      "key": "akky-notebook-14",
+      "author": "あっきーたん🌻🌴｜AI×推し活×教育のクリエイター",
+      "kind": "portrait",
+      "post": "https://note.com/calm_prawn8319/n/n14d047c28437",
+      "position": 14,
+      "check": "last-two/noto",
+      "source": "https://assets.st-note.com/production/uploads/images/261343864/picture_pc_bdbfd43730019c7d80dc5e25d2a8c3bb.png",
+      "width": 1280,
+      "height": 698,
+      "format": "png",
+      "bytes": 64228,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T07:48:40.196Z",
+      "sha256": "dfdd360742b90e49efdce1698d17248c7985c8d0f5c7045e1dda88043fd7d1c7",
+      "originalUse": "link-only",
+      "anchor": "306FEE0E-B1BD-4A65-830D-1B497F2921C9",
+      "publishedAt": "2026-03-23T05:38:01.000+09:00",
+      "title": "AIを同じクラスのJKに例えたら、使い分けが一瞬で分かった件",
+      "captionCheck": "last-two/notoapi"
+    },
+    {
+      "key": "akky-notebook-15",
+      "author": "あっきーたん🌻🌴｜AI×推し活×教育のクリエイター",
+      "kind": "portrait",
+      "post": "https://note.com/calm_prawn8319/n/n14d047c28437",
+      "position": 15,
+      "check": "last-two/noto",
+      "source": "https://assets.st-note.com/production/uploads/images/261343869/picture_pc_aedff2b86225a8f9ba086548123a04dc.png",
+      "width": 1280,
+      "height": 698,
+      "format": "png",
+      "bytes": 318840,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T07:48:40.192Z",
+      "sha256": "1661957349b3eb56a3a895c7fc2839995e68e0cec3a245379d5caacb721165d7",
+      "originalUse": "link-only",
+      "anchor": "78DA1A90-1E8C-43D5-A4BA-3900E3DCDC1E",
+      "publishedAt": "2026-03-23T05:38:01.000+09:00",
+      "title": "AIを同じクラスのJKに例えたら、使い分けが一瞬で分かった件",
+      "captionCheck": "last-two/notoapi"
+    },
+    {
+      "key": "akky-notebook-16",
+      "author": "あっきーたん🌻🌴｜AI×推し活×教育のクリエイター",
+      "kind": "illustration",
+      "post": "https://note.com/calm_prawn8319/n/n14d047c28437",
+      "position": 16,
+      "check": "last-two/noto",
+      "source": "https://assets.st-note.com/production/uploads/images/261343950/picture_pc_da85fd3b327176f42ae8da10ae626e86.png",
+      "width": 1280,
+      "height": 698,
+      "format": "png",
+      "bytes": 522556,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T07:48:40.429Z",
+      "sha256": "668ddb81e72bc0fab40bd226874c968dd70075c7a59d802dd3ef08606256b6d9",
+      "originalUse": "link-only",
+      "anchor": "E5DA9B2A-ECAF-4636-9E98-236BBDB26884",
+      "publishedAt": "2026-03-23T05:38:01.000+09:00",
+      "title": "AIを同じクラスのJKに例えたら、使い分けが一瞬で分かった件",
+      "captionCheck": "last-two/notoapi"
+    },
+    {
+      "key": "akky-notebook-17",
+      "author": "あっきーたん🌻🌴｜AI×推し活×教育のクリエイター",
+      "kind": "illustration",
+      "post": "https://note.com/calm_prawn8319/n/n14d047c28437",
+      "position": 17,
+      "check": "last-two/noto",
+      "source": "https://assets.st-note.com/production/uploads/images/261343948/picture_pc_98e7cab3b04186a51f37bb4fe474ebd8.png",
+      "width": 1280,
+      "height": 714,
+      "format": "png",
+      "bytes": 578226,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T07:48:41.537Z",
+      "sha256": "363706d0856c08d15cd23bf98926639cfeb14a74f27f5c38b70e4a4d05812147",
+      "originalUse": "link-only",
+      "anchor": "72E2E228-BBB8-4144-B763-267E82D5688C",
+      "publishedAt": "2026-03-23T05:38:01.000+09:00",
+      "title": "AIを同じクラスのJKに例えたら、使い分けが一瞬で分かった件",
+      "captionCheck": "last-two/notoapi"
+    },
+    {
+      "key": "tsubame-namazu-9",
+      "author": "燕猫",
+      "kind": "illustration",
+      "post": "https://note.com/major_stoat7376/n/n728cc0cf3ddd",
+      "position": 9,
+      "check": "last-two/neko",
+      "source": "https://assets.st-note.com/img/1786945333-VWh1eGgDptwysfmCqZEaLQnJ.jpg",
+      "width": 1376,
+      "height": 1440,
+      "format": "jpeg",
+      "bytes": 301322,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T07:48:42.196Z",
+      "sha256": "89683160d40a1bbd666794deb378538f09b8a33688d51392bef0b27d122506f8",
+      "originalUse": "link-only",
+      "anchor": "a1fd96ac-938d-4447-82b8-5a4e315ce8c7",
+      "publishedAt": "2026-08-17T16:40:51.000+09:00",
+      "title": "AIの自画像イラストを集合したページ",
+      "captionCheck": "last-two/nekoapi"
+    },
+    {
+      "key": "tsubame-namazu-10",
+      "author": "燕猫",
+      "kind": "illustration",
+      "post": "https://note.com/major_stoat7376/n/n728cc0cf3ddd",
+      "position": 10,
+      "check": "last-two/neko",
+      "source": "https://assets.st-note.com/img/1786945348-TukMcmCiEWPbj8an3XO1ySGA.jpg",
+      "width": 1376,
+      "height": 1440,
+      "format": "jpeg",
+      "bytes": 325298,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T07:48:42.198Z",
+      "sha256": "fc3980bcf77bf975772e51705e2a90d5bc45a27f8c42d0e6a2de1c4205385a3a",
+      "originalUse": "link-only",
+      "anchor": "2436514a-bb3f-4078-8e1d-78428c6f6be9",
+      "publishedAt": "2026-08-17T16:40:51.000+09:00",
+      "title": "AIの自画像イラストを集合したページ",
+      "captionCheck": "last-two/nekoapi"
+    },
+    {
+      "key": "tsubame-namazu-with-fugu",
+      "author": "燕猫",
+      "kind": "group",
+      "post": "https://note.com/major_stoat7376/n/n9647811a1370",
+      "position": 1,
+      "check": "other-note/n9647811a1370",
+      "source": "https://assets.st-note.com/img/1787350620-p3MPTB12oNUwLzKtaXbuIdxm.jpg",
+      "width": 768,
+      "height": 1152,
+      "format": "jpeg",
+      "bytes": 141850,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T07:51:57.621Z",
+      "sha256": "68a19e44ec49b8c24d3fa327a520ae67c589c5b53eb324349e61b1cd09e7c54e",
+      "originalUse": "link-only",
+      "anchor": "3f90507e-0087-4e92-9da0-bbefebfc39b4",
+      "publishedAt": "2026-08-22T20:08:36.000+09:00",
+      "title": "ナマズに会いに行ったらフグも居た",
+      "captionCheck": "other-note/n9647811a1370api"
     }
   ],
   "subjects": [
@@ -3404,6 +3647,109 @@
       ],
       "relatedChecks": [
         "notes/pixai"
+      ]
+    },
+    {
+      "entity": "sakana-namazu",
+      "characterId": "note-sakana-namazu-catfish",
+      "author": "燕猫",
+      "profile": "https://note.com/major_stoat7376",
+      "termsUrl": "https://note.com/major_stoat7376/n/n728cc0cf3ddd",
+      "notes": {
+        "zh": "两篇文章都由燕猫发布，后篇另提到 Grok Imagine。未见允许独立转载或制作头像的说明。两张鲶鱼插图和一张番外合照只链接作者原文。",
+        "en": "Both posts are by 燕猫. The later one also mentions Grok Imagine. We found no permission to repost or crop avatars, so the two portraits and the follow-up scene link to their original figures.",
+        "ja": "2記事とも燕猫さんの投稿で、後編は Grok Imagine にも言及しています。転載・アイコン作成の許諾は未確認のため、挿絵2点と番外編の1点は各原記事へリンクします。"
+      },
+      "images": [
+        {
+          "key": "tsubame-namazu-9",
+          "decision": "link-only",
+          "label": {
+            "zh": "8 月 17 日 · 图 9 · 制作帆船模型",
+            "en": "Aug 17 · Figure 9 · Building a model ship",
+            "ja": "8月17日 · 本文9枚目 · 帆船模型作り"
+          }
+        },
+        {
+          "key": "tsubame-namazu-10",
+          "decision": "link-only",
+          "label": {
+            "zh": "8 月 17 日 · 图 10 · 实验桌",
+            "en": "Aug 17 · Figure 10 · At the lab bench",
+            "ja": "8月17日 · 本文10枚目 · 実験台"
+          }
+        },
+        {
+          "key": "tsubame-namazu-with-fugu",
+          "decision": "link-only",
+          "label": {
+            "zh": "8 月 22 日 · 番外 · 左侧猫鱼与 Fugu 喝茶",
+            "en": "Aug 22 · A joke about catfish · Namazu on the left with Fugu",
+            "ja": "8月22日 · 番外編 · 左の「猫魚」とフグの休憩"
+          },
+          "slot": 1
+        }
+      ],
+      "relatedChecks": [
+        "last-two/nekouser",
+        "last-two/nekoapi",
+        "last-two/neko-responses-1",
+        "other-note/n9647811a1370api"
+      ]
+    },
+    {
+      "entity": "gemini-notebook",
+      "characterId": "notebooklm-noto-chan",
+      "author": "あっきーたん🌻🌴｜AI×推し活×教育のクリエイター",
+      "profile": "https://note.com/calm_prawn8319",
+      "termsUrl": "https://note.com/calm_prawn8319/n/n14d047c28437",
+      "notes": {
+        "zh": "按原文顺序链接两张单人图和两张班级合照。合照仅供对照，未指定角色站位。未见转载或制作头像的明确许可。与せんぴび的“の～とん”分别收录。",
+        "en": "Two individual images and two class scenes link to the article in order. No position is assigned in the group scenes. We found no permission for reposting or avatar edits. せんぴび’s Nooton is a separate design.",
+        "ja": "単独の2点と集合画2点を掲載順にリンク。集合画の立ち位置は特定していません。転載やアイコン作成の許諾は未確認です。せんぴびさんの「の～とん」とは別の作品です。"
+      },
+      "images": [
+        {
+          "key": "akky-notebook-14",
+          "decision": "link-only",
+          "label": {
+            "zh": "正文图 14 · 插画版",
+            "en": "Figure 14 · Illustrated version",
+            "ja": "本文14枚目 · イラスト版"
+          }
+        },
+        {
+          "key": "akky-notebook-15",
+          "decision": "link-only",
+          "label": {
+            "zh": "正文图 15 · 写实风格版",
+            "en": "Figure 15 · Photorealistic version",
+            "ja": "本文15枚目 · 実写風"
+          }
+        },
+        {
+          "key": "akky-notebook-16",
+          "decision": "link-only",
+          "label": {
+            "zh": "正文图 16 · 全班合照，插画版",
+            "en": "Figure 16 · Illustrated class scene",
+            "ja": "本文16枚目 · 集合イラスト"
+          }
+        },
+        {
+          "key": "akky-notebook-17",
+          "decision": "link-only",
+          "label": {
+            "zh": "正文图 17 · 全班合照，写实风格",
+            "en": "Figure 17 · Photorealistic class scene",
+            "ja": "本文17枚目 · 集合写真風"
+          }
+        }
+      ],
+      "relatedChecks": [
+        "last-two/notouser",
+        "last-two/notoapi",
+        "last-two/noto-responses-1"
       ]
     }
   ]
