@@ -24,14 +24,14 @@ export async function checkOriginals(browser, root, lang, width) {
   try {
     assert((await p.goto(root + 'models/?state=candidate&views=external')).ok());
     await p.waitForSelector('[data-family-filter="candidate"][aria-pressed=true]');
-    assert.deepEqual(await p.locator('[data-baseline]:visible').evaluateAll(rows => rows.map(r => r.dataset.baseline)), ['sakana-namazu']);
+    assert.deepEqual(await p.locator('[data-baseline]:visible').evaluateAll(rows => rows.map(r => r.dataset.baseline)), []);
     assert.equal(await p.locator('[data-avatar-excerpt]:visible').count(), 0);
     await p.click('[data-family-filter="portrait"]');
     await p.waitForSelector('[data-family-filter="portrait"][aria-pressed=true]');
     assert.equal(new URL(p.url()).searchParams.get('state'), 'portrait');
     const visibleFamilies = await p.locator('[data-avatar-excerpt]:visible').evaluateAll(avatars =>
       avatars.map(a => a.closest('[data-baseline]').dataset.baseline).sort());
-    assert.deepEqual(visibleFamilies, [...batch.families.map(f => f.entity), 'cursor', 'suno'].sort());
+    assert.deepEqual(visibleFamilies, [...batch.families.map(f => f.entity), 'cursor', 'suno', 'sakana-namazu'].sort());
     const links = await p.locator('[data-family-review]').evaluateAll(nodes =>
       Object.fromEntries(nodes.map(a => [a.closest('[data-baseline]').dataset.baseline, a.href])));
     for (const family of batch.families) {

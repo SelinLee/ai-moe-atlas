@@ -6,7 +6,7 @@
 
 目标：先为索引内每个 AI 收集一张可展示、可溯源的已有形象，再扩充表情与素材。本站默认展示不表示官方、唯一或社区公认版本。
 
-**2026-12-26 · 61 个家族中，59 个可在本站查看代表形象。35 个有下载包，24 个展示署名头像局部，2 个仅链接作者原作。** [实时覆盖表](https://selinlee.github.io/ai-moe-atlas/zh/models/)
+**2026-12-26 · 61 个家族中，60 个可在本站查看代表形象。35 个有下载包，25 个展示署名头像局部，1 个仅链接作者原作。** [实时覆盖表](https://selinlee.github.io/ai-moe-atlas/zh/models/)
 
 <a id="avatar-details"></a>
 ### 署名头像局部
@@ -35,7 +35,7 @@
 | [Midjourney](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-midjourney/#avatar-detail) | [Pixiv · 第 13 张 · 1152 × 2048](https://www.pixiv.net/artworks/150718881) | (426, 167) | 276 |
 | [Suno](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-suno/#avatar-detail) | [Bilibili · 第 1 张 · 1152 × 2048](https://www.bilibili.com/opus/1271629650487935008) | (395, 111) | 271 |
 
-逐图记录累计 108 份。ZipZipPipe 22 份，Green_Thursday 56 份，Sakana Namazu 10 份，larcgpt 的 GPT-OSS 6 份，Suno 圣诞版 1 份，せんぴび与あっきーたん的 NotebookLM 共 5 份，导演梅林君 8 份。每份单列出处和使用条件。 [逐图记录](../content/research/2026-12-26/family-portraits.json)
+逐图记录累计 109 份。ZipZipPipe 22 份，Green_Thursday 56 份，Sakana Namazu 11 份，larcgpt 的 GPT-OSS 6 份，Suno 圣诞版 1 份，せんぴび与あっきーたん的 NotebookLM 共 5 份，导演梅林君 8 份。每份单列出处和使用条件。 [逐图记录](../content/research/2026-12-26/family-portraits.json)
 
 #### 导演梅林君的两版 AI × MBTI
 
@@ -43,7 +43,7 @@
 
 [NotebookLM](https://selinlee.github.io/ai-moe-atlas/zh/characters/aimbti-notebooklm/#creator-gallery) · [Cursor](https://selinlee.github.io/ai-moe-atlas/zh/characters/aimbti-cursor/#creator-gallery) · [Suno](https://selinlee.github.io/ai-moe-atlas/zh/characters/aimbti-suno/#creator-gallery) · [Midjourney](https://selinlee.github.io/ai-moe-atlas/zh/characters/aimbti-midjourney/#creator-gallery)
 
-家族索引现有 13 个家族的 [25 张可下载三视图](https://selinlee.github.io/ai-moe-atlas/zh/models/?views=local)，另有 17 个家族的 [32 张三视图在作者原页查看](https://selinlee.github.io/ai-moe-atlas/zh/models/?views=external)。
+家族索引现有 13 个家族的 [25 张可下载三视图](https://selinlee.github.io/ai-moe-atlas/zh/models/?views=local)，另有 17 个家族的 [33 张三视图在作者原页查看](https://selinlee.github.io/ai-moe-atlas/zh/models/?views=external)。
 
 <a id="model-self-portraits"></a>
 ### 两幅模型自画像
@@ -60,10 +60,14 @@
 - [DALL·E 3](https://selinlee.github.io/ai-moe-atlas/zh/characters/green-thursday-dalle3-twin-muses/#creator-gallery) · 核对 Green_Thursday 的 4 篇原文，按正文顺序标出 29 张插图，含同组角色，不含题图。原文未见转载或制作头像的说明，点击图号可跳到相应插图。
 - [GPT-OSS](https://selinlee.github.io/ai-moe-atlas/zh/characters/larcgpt-gpt-oss/#creator-gallery) · larcgpt 写明可以下载使用。6 张原件均有标识，未找到允许本站独立转载或截取头像的明确说明。
 
-#### [待核的 2 个家族](https://selinlee.github.io/ai-moe-atlas/zh/models/?state=candidate)
+#### Sakana Namazu
 
+- [牧田 · Namazu 娘的正面头像](https://selinlee.github.io/ai-moe-atlas/zh/characters/makita-namazu/#avatar-detail) · [牧田的原帖](https://x.com/NKBR990/status/2128337102131823037)明确欢迎使用本图二创。图中从左到右为侧面、正面、背面。按原像素截取正面像，左上角坐标 (872, 30)，边长 800 像素。画面下方另排 @NKBR990，保留原帖中对 @momoai_daily 的致谢。3344 × 1882 的原图仅外链。
 - [Sakana Namazu](https://selinlee.github.io/ai-moe-atlas/zh/characters/links-lt-namazu-leonis/#creator-gallery) · りんくす在 5 月 30 日和 6 月 2 日先后发布两版三视图。《月詠学園》人物介绍注明这是作者的独立创作。作者允许使用提示词，插图转载与头像制作仍待确认。
 - [Sakana Namazu · 燕猫 · 鲶鱼与猫鱼](https://selinlee.github.io/ai-moe-atlas/zh/characters/note-sakana-namazu-catfish/#creator-gallery) · 两篇文章共 3 张图。后篇是猫鱼与 Fugu 喝茶的番外。未见授权转载或制作头像。
+
+#### [待核的 1 个家族](https://selinlee.github.io/ai-moe-atlas/zh/models/?state=candidate)
+
 - [Gemini Notebook / NotebookLM](https://selinlee.github.io/ai-moe-atlas/zh/characters/senpibi-notebook-nooton/#creator-gallery) · せんぴび在多篇文章中使用同一张 Nooton 图。博客未见允许转载或制作头像的说明。
 - [NotebookLM · あっきーたん · 读书女仆](https://selinlee.github.io/ai-moe-atlas/zh/characters/notebooklm-noto-chan/#creator-gallery) · 两张单人图与两张同文合照。未见授权转载或制作头像，和せんぴび的“の～とん”分别记录。
 - [NotebookLM · 导演梅林君 · 双声道书虫](https://selinlee.github.io/ai-moe-atlas/zh/characters/aimbti-notebooklm/#creator-gallery) · 两版 INTP 设定图均配有主立绘、服装转面和三格表情。加上另外两位作者的作品，本家族共核对 7 张。

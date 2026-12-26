@@ -2,7 +2,7 @@ import { createHash } from 'node:crypto';
 import { checkQuickResults } from './quick-results-browser.mjs';
 import { chromium } from 'playwright';
 import { readFile } from 'node:fs/promises';
-import { allowsUse, hasApprovedAvatar } from '../src/lib/usage-policy.mjs';
+import { allowsUse, hasApprovedAvatar, isCreatorDetail } from '../src/lib/usage-policy.mjs';
 import assert from 'node:assert/strict';
 const origin = process.env.ATLAS_TEST_URL ?? 'http://127.0.0.1:4322/ai-moe-atlas';
 const reviews = JSON.parse(await readFile('content/reviews/artwork-uses.json', 'utf8'));
@@ -318,7 +318,7 @@ try {
       assert.ok(allowsUse(reviews,id,'featured'),id);
     }
     const signedRows = index.filter(row=>row.avatarDetail);
-    const creatorDetails = reviews.filter(r => r.avatarExcerpt?.basis === 'creator-remix-statement');
+    const creatorDetails = reviews.filter(isCreatorDetail);
     assert.equal(signedRows.length, 2 * signed.bindings.length + creatorDetails.length);
     for (const {characterId, avatarExcerpt} of creatorDetails) {
       const matches = signedRows.filter(row => row.avatarDetail.characterId === characterId);
@@ -327,7 +327,7 @@ try {
       assert(row.href.endsWith('/characters/' + characterId + '/'));
       assert.equal(row.avatarDetail.src, new URL(origin + '/' + avatarExcerpt.output.path).pathname);
       assert.equal(row.avatarDetail.source, new URL(root + '/characters/' + characterId + '/#avatar-detail').pathname + '#avatar-detail');
-      assert(row.avatarDetail.credit.includes('@ZipZipPipe'));
+      assert(row.avatarDetail.credit.includes(characterId === 'makita-namazu' ? '牧田 (@NKBR990)' : '@ZipZipPipe'));
       assert.doesNotMatch(row.avatarDetail.credit, /CC BY/);
       assert(!row.image && !row.action?.download);
     }

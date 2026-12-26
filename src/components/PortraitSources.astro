@@ -1,26 +1,30 @@
 ---
-import { artistStatement, portraitProof, portraitText, type PortraitSources } from '../lib/family-portraits';
+import { artistCredit, portraitProof, portraitTerms, sheetLinks, type PortraitSources } from '../lib/family-portraits';
 import type { Locale } from '../lib/i18n';
 
 interface Props { group: PortraitSources; lang: Locale }
 const { group, lang } = Astro.props;
-const t = portraitText[lang];
+const { grant } = group;
+const t = portraitTerms(lang, grant?.scope);
 const external = { target: '_blank', rel: 'noopener noreferrer' };
 const views = group.images.filter(f => f.kind === 'views');
 ---
 <details id="creator-gallery" class="panel artwork-links" open data-source-set={group.characterId}>
   <summary>{t.title} <span class="pill">{group.images.length}</span></summary>
   <div class="byline">
-    <a href={group.profile} {...external}>@{group.author} ↗</a>
+    <a href={group.profile} {...external}>{artistCredit(group.author,grant?.scope)} ↗</a>
     <a href={group.termsUrl} {...external}>{group.detail ? t.statement : t.guide} ↗</a>
-    {group.detail && <span>{t.since} <time>{artistStatement.publishedAt.slice(0,10)}</time></span>}
+    {grant && <span>{t.since} <time>{grant.publishedAt.slice(0,10)}</time></span>}
+    {group.embed && <a href={group.embed} {...external}>{sheetLinks[lang].embedded} ↗</a>}
   </div>
   {group.notes && <p>{group.notes[lang]}</p>}
-  {group.detail && <p>{artistStatement.context[lang]}</p>}
+  {grant && !group.embed && <p>{grant.context[lang]}</p>}
+  {grant && 'quote' in grant && <blockquote lang="ja" cite={grant.url}>{grant.quote}</blockquote>}
   {views.length > 0 && <nav>{views.map(f => <a href={'#' + f.id}>{f.label[lang]} ↓</a>)}</nav>}
   <ol>
     {group.images.map(f => <li id={f.id} data-artwork-kind={f.kind} data-source-key={f.key} data-use={f.decision}>
       <a class="file" href={f.publication} data-gallery-page={f.page} {...external}>{f.label[lang]} ↗</a>
+      {group.embed && f.key === group.detail?.key && <a href={f.source} data-original-link {...external}>{sheetLinks[lang].file} ↗</a>}
       <small>{f.width} × {f.height} · {f.format.toUpperCase()}</small>
       <small>{f.decision === 'detail-only' ? t.detail : t.links}</small>
       {f.decision === 'detail-only' && <a href="#avatar-framing">{t.method} ↑</a>}

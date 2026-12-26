@@ -10,6 +10,12 @@
 
 確認待ちだった Bilibili 投稿18件のうち16件で公式の投稿情報とカバーを確認し、累計いいねランキングは3,004件になった。「肥鱼摇表情包一分钟完整版」と「水星的肥鱼」は引き続き確認待ち。原曲10件と「リテラチュア」の新しい OP 動画を追加した。楽曲の関連付けは投稿の説明、パート名、発売情報に基づく。画像や楽曲は出典へのリンクで案内し、個別の転載許諾は確認待ち。GitHub の3言語版 README は上位10件を掲載する。[公式いいね記録](../content/research/2026-12-26/bilibili-cumulative-likes-december-26-recovered-candidates.json) · [全ランキング](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation) · [楽曲](https://selinlee.github.io/ai-moe-atlas/ja/songs/)
 
+### 2026年12月26日 · 牧田さんの Namazu 娘の正面図
+
+[牧田さんの Namazu 娘の正面図](https://selinlee.github.io/ai-moe-atlas/ja/characters/makita-namazu/#avatar-detail) · [原投稿](https://x.com/NKBR990/status/2128337102131823037)ではこの設定画を使った二次創作を歓迎しています。側面・正面・背面の中央にある正面図から、左上 (872, 30) の一辺800ピクセルを原寸で切り出しました。画像の下に @NKBR990 と添え、原投稿の @momoai_daily さんへの謝辞も記録。3344 × 1882 の原画全体はリンクのみです。
+
+18組の原本112点を確認し、17組に代表画像を追加しました。サイト内掲載は61組中60組です。Sakana Namazu の原画11点のうち3点が三面図です。残る NotebookLM は作者3名の7点すべて原作へのリンクのみです。
+
 ### 2026年12月26日 · 导演梅林君の「AI × MBTI」2種類の設定画
 
 [通常版](https://aimbti.art/)と[ミニキャラ版](https://aimbti.art/cute)の15・16・22・23番、計8点の原画を確認しました。すべて1536 × 1024の WebP です。通常版の Cursor と Suno は正面・側面・背面の全身図が独立して並んでいます。ほかの6点は設定画として登録しました。作者のページで保存できますが、転載やアイコンの切り出しの許諾は未確認です。8点とも作者の原画にリンクしています。

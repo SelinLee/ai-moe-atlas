@@ -6,7 +6,7 @@
 
 各 AI について、出典が明確で表示できる既存画像をまず一枚集めてから、素材を増やします。サイトの標準表示は公式・唯一・広く認定されたデザインという意味ではありません。
 
-**2026年12月26日 · 61組のうち59組の代表画像を掲載しています。35組は素材を配布、24組は作者名付きのアイコンの一部を掲載、残り2組は原作へのリンクのみです。** [現在の一覧](https://selinlee.github.io/ai-moe-atlas/ja/models/)
+**2026年12月26日 · 61組のうち60組の代表画像を掲載しています。35組は素材を配布、25組は作者名付きのアイコンの一部を掲載、残り1組は原作へのリンクのみです。** [現在の一覧](https://selinlee.github.io/ai-moe-atlas/ja/models/)
 
 <a id="avatar-details"></a>
 ### 署名付きアイコンの一部
@@ -35,7 +35,7 @@
 | [Midjourney](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-midjourney/#avatar-detail) | [Pixiv · 13枚目 · 1152 × 2048](https://www.pixiv.net/artworks/150718881) | (426, 167) | 276 |
 | [Suno](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-suno/#avatar-detail) | [Bilibili · 1枚目 · 1152 × 2048](https://www.bilibili.com/opus/1271629650487935008) | (395, 111) | 271 |
 
-画像別の記録は計108点です。ZipZipPipe 22点、Green_Thursday 56点、Sakana Namazu 10点、larcgpt の GPT-OSS 6点、クリスマス版 Suno 1点、せんぴびさんとあっきーたんさんの NotebookLM 計5点、导演梅林君の8点です。それぞれの出典と利用条件を記載しています。 [画像別の記録](../content/research/2026-12-26/family-portraits.json)
+画像別の記録は計109点です。ZipZipPipe 22点、Green_Thursday 56点、Sakana Namazu 11点、larcgpt の GPT-OSS 6点、クリスマス版 Suno 1点、せんぴびさんとあっきーたんさんの NotebookLM 計5点、导演梅林君の8点です。それぞれの出典と利用条件を記載しています。 [画像別の記録](../content/research/2026-12-26/family-portraits.json)
 
 #### 导演梅林君の「AI × MBTI」2種類の設定画
 
@@ -43,7 +43,7 @@
 
 [NotebookLM](https://selinlee.github.io/ai-moe-atlas/ja/characters/aimbti-notebooklm/#creator-gallery) · [Cursor](https://selinlee.github.io/ai-moe-atlas/ja/characters/aimbti-cursor/#creator-gallery) · [Suno](https://selinlee.github.io/ai-moe-atlas/ja/characters/aimbti-suno/#creator-gallery) · [Midjourney](https://selinlee.github.io/ai-moe-atlas/ja/characters/aimbti-midjourney/#creator-gallery)
 
-ファミリー一覧では13組の[三面図25点をダウンロード](https://selinlee.github.io/ai-moe-atlas/ja/models/?views=local)でき、別の17組の[三面図32点は作者のページ](https://selinlee.github.io/ai-moe-atlas/ja/models/?views=external)で閲覧できます。
+ファミリー一覧では13組の[三面図25点をダウンロード](https://selinlee.github.io/ai-moe-atlas/ja/models/?views=local)でき、別の17組の[三面図33点は作者のページ](https://selinlee.github.io/ai-moe-atlas/ja/models/?views=external)で閲覧できます。
 
 <a id="model-self-portraits"></a>
 ### モデルの自画像2点
@@ -60,10 +60,14 @@
 - [DALL·E 3](https://selinlee.github.io/ai-moe-atlas/ja/characters/green-thursday-dalle3-twin-muses/#creator-gallery) · Green_Thursday の記事4本を確認しました。扉絵を除き、関連キャラクターを含む本文の挿絵29点に掲載順でリンクしています。転載・アイコン作成の許可は未確認です。
 - [GPT-OSS](https://selinlee.github.io/ai-moe-atlas/ja/characters/larcgpt-gpt-oss/#creator-gallery) · larcgpt はダウンロード利用に言及しています。6点すべてにマークがあり、個別の転載やアイコンへの切り出しの許可は確認できませんでした。
 
-#### [確認中の2組](https://selinlee.github.io/ai-moe-atlas/ja/models/?state=candidate)
+#### Sakana Namazu
 
+- [牧田さんの Namazu 娘の正面図](https://selinlee.github.io/ai-moe-atlas/ja/characters/makita-namazu/#avatar-detail) · [原投稿](https://x.com/NKBR990/status/2128337102131823037)ではこの設定画を使った二次創作を歓迎しています。側面・正面・背面の中央にある正面図から、左上 (872, 30) の一辺800ピクセルを原寸で切り出しました。画像の下に @NKBR990 と添え、原投稿の @momoai_daily さんへの謝辞も記録。3344 × 1882 の原画全体はリンクのみです。
 - [Sakana Namazu](https://selinlee.github.io/ai-moe-atlas/ja/characters/links-lt-namazu-leonis/#creator-gallery) · りんくすさんが5月30日と6月2日に2種類の三面図を公開。月詠学園の人物紹介では作者独自のキャラクターと明記されています。利用許可の対象はプロンプトで、画像の転載やアイコン作成の許可は未確認です。
 - [Sakana Namazu · 燕猫 · ナマズと番外編](https://selinlee.github.io/ai-moe-atlas/ja/characters/note-sakana-namazu-catfish/#creator-gallery) · 2記事の3点。後編は「猫魚」とフグがお茶を飲む番外編です。転載・アイコン利用の許諾は未確認です。
+
+#### [確認中の1組](https://selinlee.github.io/ai-moe-atlas/ja/models/?state=candidate)
+
 - [Gemini Notebook / NotebookLM](https://selinlee.github.io/ai-moe-atlas/ja/characters/senpibi-notebook-nooton/#creator-gallery) · せんぴびさんの複数の記事で同一の Nooton の画像を確認しました。転載やアイコン利用の明示的な許可は見つかっていません。
 - [NotebookLM · あっきーたん · 読書メイド](https://selinlee.github.io/ai-moe-atlas/ja/characters/notebooklm-noto-chan/#creator-gallery) · 単独2点と同じ記事の集合画2点です。せんぴびさんの「の～とん」とは別作品で、転載・アイコン作成の許可は未確認です。
 - [NotebookLM · 导演梅林君のふたつの声の本の虫](https://selinlee.github.io/ai-moe-atlas/ja/characters/aimbti-notebooklm/#creator-gallery) · INTP の設定画は2点とも立ち絵、衣装の別角度、表情3点を収録。ほかの作者2名の作品と合わせて7点を確認しました。

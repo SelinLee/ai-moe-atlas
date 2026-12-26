@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readFile, readdir } from 'node:fs/promises';
 import sharp from 'sharp';
-import { hasApprovedAvatar, purposes } from '../../src/lib/usage-policy.mjs';
+import { hasApprovedAvatar, isCreatorDetail, namazuSheet as sheet, purposes } from '../../src/lib/usage-policy.mjs';
 
 const hash = data => createHash('sha256').update(data).digest('hex');
 const isDigest = text => /^[0-9a-f]{64}$/.test(text);
@@ -10,11 +10,11 @@ const author = 'ZipZipPipe';
 const profile = 'https://space.bilibili.com/4168597';
 export const statement = 'https://www.bilibili.com/video/BV1bARXBYEZz/';
 const locales = ['zh', 'en', 'ja'];
-export const isCreatorDetail = r => r.avatarExcerpt?.basis === 'creator-remix-statement';
+export { isCreatorDetail };
 
 // The caption is typeset by the atlas, wholly below the artwork. Fixed strokes
 // avoid a font dependency and never simulate a signature from the source.
-async function creditStrip(width, height, channels) {
+async function creditStrip(width, height, channels, handle) {
   const glyph = {
     '@': [19, 'M12 6v6c0 4 5 2 5-2C17-1 1-1 1 10c0 6 5 10 13 7M12 9c0-6-7-5-7 1s7 5 7 0'],
     Z: [13, 'M1 2h10L1 15h10'],
@@ -22,9 +22,15 @@ async function creditStrip(width, height, channels) {
     p: [12, 'M1 6v13M1 10.5c0-6.4 9-6.4 9 0s-9 6.4-9 0'],
     P: [13, 'M2 15V2h5c6 0 6 8 0 8H2'],
     e: [12, 'M1 10h9c0-6-9-6-9 0 0 5 5 6 8 4'],
+    N: [14, 'M2 15V2l10 13V2'],
+    K: [14, 'M2 15V2m0 9 9-9M6 7l6 8'],
+    B: [14, 'M2 2h5c6 0 6 6.5 0 6.5H2h6c6 0 6 6.5 0 6.5H2Z'],
+    R: [14, 'M2 15V2h5c6 0 6 7 0 7H2m5 0 5 6'],
+    9: [13, 'M10.8 6a4.5 4.4 0 1 1-9 0 4.5 4.4 0 0 1 9 0c0 6-2.2 9-7.5 9'],
+    0: [13, 'M11 8.5a4.6 6.8 0 1 1-9.2 0 4.6 6.8 0 0 1 9.2 0Z'],
   };
   let x = 0;
-  const letters = Array.from('@' + author, letter => {
+  const letters = Array.from('@' + handle, letter => {
     const [advance, d] = glyph[letter];
     const shape = '<path transform="translate(' + x + ' 0)" d="' + d + '"/>';
     x += advance;
@@ -44,14 +50,24 @@ export function detailSource(snapshot, review) {
   const subject = snapshot.subjects.find(s => s.characterId === characterId);
   const binding = subject?.images.find(i => i.key === a.sourceKey);
   const file = snapshot.files.find(f => f.key === a.sourceKey);
+  const individual = a.basis === 'artwork-remix-statement';
+  const grant = individual ? snapshot.artworkStatement : snapshot.generalStatement;
+  const artist = individual ? sheet.author : author;
   assert(isCreatorDetail(review) && a.scope === 'avatar-detail-only' && a.decision === 'allowed' &&
-    a.permission === statement && a.permission === snapshot.generalStatement.url &&
-    a.termsSha256 === snapshot.generalStatement.descriptionSha256 && isDigest(a.termsSha256) &&
+    a.permission === (individual ? sheet.url : statement) && a.permission === grant.url &&
+    a.basis === grant.scope && a.termsSha256 === grant.descriptionSha256 && isDigest(a.termsSha256) &&
     a.reviewedAt === snapshot.reviewedAt && a.reviewedAt === review.reviewedAt && !('license' in a),
     'Invalid basis for credited detail');
-  assert(subject?.author === author && binding?.decision === 'detail-only' &&
-    file?.author === author && file?.sha256 === a.sourceSha256 && isDigest(a.sourceSha256) &&
+  assert(subject?.author === artist && binding?.decision === 'detail-only' &&
+    file?.author === artist && file?.sha256 === a.sourceSha256 && isDigest(a.sourceSha256) &&
     file.originalUse === 'link-only' && a.sourcePage === file.position, 'Unreviewed detail source');
+  if (individual) {
+    assert(characterId === sheet.id && a.sourceKey === sheet.id && file.post === sheet.url &&
+      file.source === sheet.source && file.sha256 === sheet.sha256 && file.position === 1 &&
+      grant.sourceKey === sheet.id && grant.descriptionSha256 === sheet.textSha256 &&
+      grant.author === sheet.author && grant.handle === sheet.handle, 'Wrong artwork statement');
+    assert.deepEqual(a.region, {left:872, top:30, size:800}, 'Different Namazu crop');
+  }
   assert(file.kind !== 'group' || (binding.slot === 3 && subject.entity === 'cursor' && file.key === 'kiro-group'),
     'Unreviewed group position');
   const { left, top, size } = a.region;
@@ -63,16 +79,22 @@ export function detailSource(snapshot, review) {
 
 function metadata(file, a) {
   const { left, top, size } = a.region;
+  const individual = a.basis === 'artwork-remix-statement';
+  const creator = individual ? '牧田 (@NKBR990)' : '@ZipZipPipe';
+  const rights = individual ?
+    '牧田 (@NKBR990) · 依据本图二创说明，本站仅展示署名头像局部。 ' +
+    'The artist invites derivative works of this sheet. Credited detail for display here, no sublicense. ' +
+    'この設定画の二次創作に関する説明に基づく掲載。 Design inspiration credited by 牧田 to @momoai_daily (DeepSeek).' :
+    '@ZipZipPipe · 本站署名局部依据作者总体二创说明 · Credited detail for noncommercial display here only. ' +
+    'General statement on derivative works, no image-specific license or sublicense. 作者の二次創作全般に関する説明に基づく掲載。';
   return '<x:xmpmeta xmlns:x="adobe:ns:meta/"><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">' +
     '<rdf:Description rdf:about="" xmlns:dc="http://purl.org/dc/elements/1.1/">' +
-    '<dc:creator><rdf:Seq><rdf:li>@ZipZipPipe</rdf:li></rdf:Seq></dc:creator><dc:source>' + file.post + '</dc:source>' +
-    '<dc:relation>' + profile + '</dc:relation><dc:description><rdf:Alt><rdf:li xml:lang="x-default">' +
+    '<dc:creator><rdf:Seq><rdf:li>' + creator + '</rdf:li></rdf:Seq></dc:creator><dc:source>' + file.post + '</dc:source>' +
+    '<dc:relation>' + (individual ? sheet.profile : profile) + '</dc:relation><dc:description><rdf:Alt><rdf:li xml:lang="x-default">' +
     '头像局部 · Avatar detail · アイコンの一部. Image ' + file.position + (file.kind === 'group' ? ', third from left' : '') +
     '. Native pixels (' + left + ', ' + top + ', ' + size + ' × ' + size + '), credit below by the atlas. Source SHA-256 ' +
     file.sha256 + '.</rdf:li></rdf:Alt></dc:description><dc:rights><rdf:Alt><rdf:li xml:lang="x-default">' +
-    '@ZipZipPipe · 本站署名局部依据作者总体二创说明 · Credited detail for noncommercial display here only. ' +
-    'General statement on derivative works, no image-specific license or sublicense. 作者の二次創作全般に関する説明に基づく掲載。 ' +
-    statement + '</rdf:li></rdf:Alt></dc:rights></rdf:Description></rdf:RDF></x:xmpmeta>';
+    rights + ' ' + a.permission + '</rdf:li></rdf:Alt></dc:rights></rdf:Description></rdf:RDF></x:xmpmeta>';
 }
 
 // Only run with retained, unchanged source bytes in a private directory.
@@ -88,7 +110,7 @@ export async function renderDetail(snapshot, review, original) {
   const { left, top, size } = a.region;
   const region = await source.extract({ left, top, width: size, height: size }).raw().toBuffer();
   const height = Math.round(size * 27 / 196);
-  const credit = await creditStrip(size, height, channels);
+  const credit = await creditStrip(size, height, channels, a.basis === 'artwork-remix-statement' ? sheet.handle : author);
   const pixels = Buffer.concat([region, credit]);
   const raw = { width: size, height: size + height, channels };
   const png = await sharp(pixels, { raw }).withXmp(metadata(file, a)).png({compressionLevel: 9}).toBuffer();
@@ -110,6 +132,22 @@ export async function assertCreatorDetails(snapshot, reviews, characters, baseli
   assert.equal(grant.descriptionSha256, 'b7eff30dae4aea6d79caf5724af895c3ded424ced7fbb4f5a6a23c98eb77d07b');
   const checkById = new Map(checks.map(c => [c.id, c]));
   assert.equal(checkById.size, checks.length);
+  const artwork = snapshot.artworkStatement;
+  assert.equal(artwork.url, sheet.url);
+  assert.equal(artwork.profile, sheet.profile);
+  assert.equal(artwork.check, 'makgrant/widget');
+  assert.equal(artwork.publishedAt, '2026-12-03T03:54:42.000Z');
+  assert.equal(artwork.descriptionSha256, sheet.textSha256);
+  assert.equal(artwork.scope, 'artwork-remix-statement');
+  assert.equal(artwork.sourceKey, sheet.id);
+  assert.equal(artwork.mention, 'https://x.com/momoai_daily');
+  assert(locales.every(lang => artwork.context[lang]?.trim()));
+  const embedded = checkById.get(artwork.check);
+  assert.equal(embedded.url, 'https://platform.twitter.com/embed/Tweet.html?id=2128337102131823037&lang=ja&theme=light');
+  assert.equal(embedded.endpoint, 'https://cdn.syndication.twimg.com/tweet-result');
+  assert.equal(embedded.sha256, '6da8ad5772cf18271c77079d30d75b66b32aaca30409a4a86936c96c527f4672');
+  assert.equal(checkById.get(artwork.textCheck)?.url,
+    'https://publish.twitter.com/oembed?url=' + encodeURIComponent(sheet.url.replace('x.com', 'twitter.com')));
   assert.equal(checkById.get(grant.check)?.url, 'https://api.bilibili.com/x/web-interface/view?bvid=BV1bARXBYEZz');
   for (const c of checks) {
     assert(c.status === 200 && isDigest(c.sha256) && c.observedAt.startsWith(snapshot.reviewedAt));
@@ -127,8 +165,15 @@ export async function assertCreatorDetails(snapshot, reviews, characters, baseli
     const check = checkById.get(f.check);
     assert(f.originalUse === 'link-only' && f.status === 200 && check && isDigest(f.sha256) &&
       f.checkedAt.startsWith(snapshot.reviewedAt) && [f.position, f.bytes, f.width, f.height].every(v => Number.isInteger(v) && v > 0));
-    assert(f.post.startsWith('https://') && /^https:\/\/[^?#@]+$/.test(f.source));
-    if (f.site || f.author === '导演梅林君') {
+    assert(f.post.startsWith('https://') && (/^https:\/\/[^?#@]+$/.test(f.source) ||
+      (f.key === sheet.id && f.source === sheet.source)));
+    if (f.key === sheet.id || f.author === sheet.author) {
+      assert.deepEqual([f.key, f.post, f.author, f.check, f.source, f.sha256, f.publishedAt],
+        [sheet.id, sheet.url, sheet.author, artwork.check, sheet.source, sheet.sha256, artwork.publishedAt]);
+      assert.deepEqual([f.kind, f.position, f.width, f.height, f.format, f.alpha],
+        ['views', 1, 3344, 1882, 'jpeg', false]);
+      assert(!f.anchor && !f.site);
+    } else if (f.site || f.author === '导演梅林君') {
       assert.equal(f.site, 'aimbti');
       assert.equal(f.author, '导演梅林君');
       assert(['classic', 'cute'].includes(f.edition));
@@ -203,20 +248,33 @@ export async function assertCreatorDetails(snapshot, reviews, characters, baseli
       if (f.kind === 'views') {
         assert.equal(i.page, images.indexOf(i) + 1);
         if (mbti.has(id)) assert.equal(i.variant, 'mbti');
+        else if (id === sheet.id) assert.equal(i.variant, 'namazu');
         else assert(id === 'links-lt-namazu-leonis' && f.author === 'りんくす' && ['leonis','hoodie'].includes(i.variant));
       }
       seen.add(i.key);
     }
     const details = images.filter(i => i.decision === 'detail-only');
-    if (c.author !== author) {
+    const individual = id === sheet.id;
+    if (c.author !== author && !individual) {
       assert(!details.length && !r.avatarExcerpt && locales.every(lang => subject.notes?.[lang]?.trim()));
       continue;
     }
     assert.equal(details.length, 1);
-    assert.equal(subject.termsUrl, statement);
+    assert.equal(subject.termsUrl, individual ? sheet.url : statement);
     assert(baselines.some(b => b.entity === subject.entity && b.characterId === id));
     const file = detailSource(snapshot, r);
-    assert([profile, grant.pixiv].includes(c.authorUrl) && subject.profile === (file.post.includes('pixiv.net') ? grant.pixiv : profile));
+    if (individual) {
+      assert.equal(images.length, 1);
+      assert.equal(subject.entity, 'sakana-namazu');
+      assert.equal(c.source, sheet.url);
+      assert.equal(c.authorUrl, sheet.profile);
+      assert.equal(subject.profile, sheet.profile);
+      assert.equal(r.avatarExcerpt.basis, artwork.scope);
+      assert.deepEqual(c.attribution, r.attribution);
+      assert(locales.every(lang => subject.notes?.[lang]?.includes('@momoai_daily')));
+    } else {
+      assert([profile, grant.pixiv].includes(c.authorUrl) && subject.profile === (file.post.includes('pixiv.net') ? grant.pixiv : profile));
+    }
     assert(hasApprovedAvatar(r));
     const { region: { size }, output, inspection } = r.avatarExcerpt;
     assert(locales.every(lang => inspection[lang]?.trim()), 'Missing detail inspection');

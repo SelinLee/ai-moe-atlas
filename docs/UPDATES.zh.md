@@ -10,6 +10,12 @@
 
 18 条待核 B 站投稿中，16 条恢复可查并补齐原投稿封面，累计点赞榜增至 3,004 条。《肥鱼摇表情包一分钟完整版》和《水星的肥鱼》继续待核。补收 10 首原曲，并为《リテラチュア》关联一支新片头。曲目关联依据投稿说明、分 P 标题和发行资料，具体音轨未听辨。封面和原曲提供来源链接，未核实逐件转载许可。三语 GitHub 首页各展示榜单前十。[官方点赞快照](../content/research/2026-12-26/bilibili-cumulative-likes-december-26-recovered-candidates.json) · [全榜](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation) · [歌曲](https://selinlee.github.io/ai-moe-atlas/zh/songs/)
 
+### 2026-12-26 · 牧田 · Namazu 娘的正面头像
+
+[牧田 · Namazu 娘的正面头像](https://selinlee.github.io/ai-moe-atlas/zh/characters/makita-namazu/#avatar-detail) · [牧田的原帖](https://x.com/NKBR990/status/2128337102131823037)明确欢迎使用本图二创。图中从左到右为侧面、正面、背面。按原像素截取正面像，左上角坐标 (872, 30)，边长 800 像素。画面下方另排 @NKBR990，保留原帖中对 @momoai_daily 的致谢。3344 × 1882 的原图仅外链。
+
+18 个家族中新增 17 个可展示的代表形象，累计核对 112 份不同原件。站内覆盖达到 60 / 61。Sakana Namazu 的 11 份原图有 3 份是三视图。余下 NotebookLM 的 3 位作者、7 份原图仍只链接出处。
+
 ### 2026-12-26 · 导演梅林君的两版 AI × MBTI
 
 核对[有梗版](https://aimbti.art/)和[萌版](https://aimbti.art/cute)第 15、16、22、23 号的 8 张原图，均为 1536 × 1024 WebP。有梗版 Cursor 和 Suno 各有一组独立的正、侧、背全身图。其余 6 张按角色设定图收录。作者站可保存原图，未见允许本站转载或截取头像的说明。8 张均直达作者原件。

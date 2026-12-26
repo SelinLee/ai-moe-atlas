@@ -12,11 +12,12 @@ const details = reviews.filter(isCreatorDetail);
 const check = (data = snapshot, uses = reviews) => assertCreatorDetails(data, uses, characters, families);
 
 test('Each of the 18 families has per-file evidence, including alternate Suno and Midjourney creators', async () => {
-  assert.equal(await check(), 14);
-  assert.equal(snapshot.subjects.length, 26);
+  assert.equal(await check(), 15);
+  assert.equal(snapshot.subjects.length, 27);
   assert.equal(new Set(snapshot.subjects.map(s => s.entity)).size, 18);
-  assert.equal(snapshot.files.length, 108);
-  assert.equal(details.length, 14);
+  assert.equal(snapshot.files.length, 109);
+  assert.equal(details.length, 15);
+  assert.equal(details.filter(r => r.avatarExcerpt.basis === 'creator-remix-statement').length, 14);
   for (const row of details) {
     assert(hasApprovedAvatar(row));
     assert(!purposes.some(p => allowsUse(reviews, row.characterId, p)));
@@ -27,9 +28,36 @@ test('Each of the 18 families has per-file evidence, including alternate Suno an
   }
   const pending = snapshot.subjects.filter(s => !s.images.some(i => i.decision === 'detail-only') &&
     families.some(f => f.characterId === s.characterId));
-  assert.deepEqual(pending.map(s => s.entity).sort(), ['gemini-notebook', 'sakana-namazu']);
+  assert.deepEqual(pending.map(s => s.entity).sort(), ['gemini-notebook']);
   for (const id of ['shuyuyin-suno-christmas','green-thursday-midjourney-fides']) {
     assert(!hasApprovedAvatar(reviews.find(r => r.characterId === id)));
+  }
+});
+
+test('The Namazu grant stays with the exact sheet, front crop and both credits', async () => {
+  const row = details.find(r => r.characterId === 'makita-namazu');
+  const grant = snapshot.artworkStatement;
+  const file = detailSource(snapshot,row);
+  assert.equal(grant.url, file.post);
+  assert.equal(file.kind,'views');
+  assert.equal(grant.author, '牧田');
+  assert.equal(file.sha256, row.avatarExcerpt.sourceSha256);
+  assert.equal(row.avatarExcerpt.output.width, 800);
+  const namazu = snapshot.subjects.filter(s => s.entity === 'sakana-namazu').flatMap(s => s.images);
+  assert.equal(namazu.length,11);
+  assert.equal(namazu.filter(i => i.variant).length,3);
+  assert.deepEqual(namazu.filter(i => i.decision !== 'link-only').map(i => i.key),[file.key]);
+  for (const patch of [{basis:snapshot.generalStatement.scope}, {permission:snapshot.generalStatement.url},
+    {sourceKey:'kiro-group'}, {termsSha256:'0'.repeat(64)}, {sourceSha256:'1'.repeat(64)},
+    {region:{left:0,top:0,size:800}}, {scope:'full-portrait'}, {license:'CC BY'}]) {
+    assert(!hasApprovedAvatar({...row,avatarExcerpt:{...row.avatarExcerpt,...patch}}));
+  }
+  for (const author of row.attribution) assert(!hasApprovedAvatar({...row, attribution:[author]}));
+  assert(!hasApprovedAvatar({...row,characterId:'links-lt-namazu-leonis'}));
+  for (const change of [{source:file.source.split('?')[0]}, {author:'りんくす'}, {check:'makgrant/article'}]) {
+    const wrong = structuredClone(snapshot);
+    Object.assign(wrong.files.find(f => f.key === file.key),change);
+    await assert.rejects(check(wrong));
   }
 });
 
@@ -99,7 +127,7 @@ test('Separate author versions stay link-only for both pending families', async 
   ]) {
     const entry = snapshot.subjects.find(s => s.characterId === id);
     const alt = snapshot.subjects.filter(s => s.entity === entry.entity);
-    assert.equal(alt.length, entry.entity === 'gemini-notebook' ? 3 : 2);
+    assert.equal(alt.length, 3);
     assert.equal(new Set(alt.map(s => s.author)).size, alt.length);
     assert(entry.author.startsWith(author));
     assert(!hasApprovedAvatar(reviews.find(r => r.characterId === id)));

@@ -1,7 +1,7 @@
-import { hasApprovedAvatar } from './usage-policy.mjs';
+import { hasApprovedAvatar, isCreatorDetail } from './usage-policy.mjs';
 import uses from '../../content/reviews/artwork-uses.json';
 import { originalReviews } from './creator-originals';
-import { portraitSources, portraitText } from './family-portraits';
+import { artistCredit, portraitSources, portraitTerms } from './family-portraits';
 import review from '../../content/research/2026-12-26/signed-avatar-directory-review.json';
 import type { Locale } from './i18n';
 import { path } from './paths';
@@ -22,10 +22,12 @@ const signed = new Map(uses.flatMap(review => {
 }));
 const details = new Map(uses.flatMap(review => {
   const excerpt = review.avatarExcerpt;
-  if (excerpt?.basis !== 'creator-remix-statement' || !hasApprovedAvatar(review)) return [];
+  if (!excerpt || !isCreatorDetail(review) || !hasApprovedAvatar(review)) return [];
   const group = portraitSources.get(review.characterId);
   const source = group?.detail;
-  if (!group || !source || source.key !== excerpt.sourceKey || source.sha256 !== excerpt.sourceSha256) {
+  if (!group?.grant || !source || source.key !== excerpt.sourceKey || source.sha256 !== excerpt.sourceSha256 ||
+      group.grant.scope !== excerpt.basis || group.grant.url !== excerpt.permission ||
+      group.grant.descriptionSha256 !== excerpt.termsSha256) {
     throw new Error('Unverified portrait crop for ' + review.characterId);
   }
   return [[review.characterId, {
@@ -56,7 +58,7 @@ export function directoryAvatar(id: string, publication: string) {
 }
 
 export function avatarCard(id: string, publication: string, lang: Locale) {
-  // A ZipZipPipe detail belongs only to the reviewed character. The same
+  // A credited detail belongs only to the reviewed character. The same
   // publication can also contain other characters and unapproved images.
   const detail = details.get(id);
   const item = detail && portraitSources.get(id)?.images.some(i => i.post === publication)
@@ -66,8 +68,8 @@ export function avatarCard(id: string, publication: string, lang: Locale) {
     characterId:item.characterId,
     src:path(item.output.path),
     source:path(lang + '/characters/' + item.characterId + '/#avatar-detail'),
-    credit:avatarText[lang].label + ' · @' + item.author + ' · ' +
-      (item.kind === 'detail' ? portraitText[lang].statement : review.license),
+    credit:avatarText[lang].label + ' · ' + artistCredit(item.author,item.basis) + ' · ' +
+      (item.kind === 'detail' ? portraitTerms(lang,item.basis).statement : review.license),
   };
 }
 

@@ -10,6 +10,12 @@ Rechecking 25 cover gaps restored the original 1909 × 1073 upload cover for 清
 
 Sixteen of 18 tracked Bilibili uploads returned official metadata, original covers and cumulative likes. The ranking now lists 3,004 works. “肥鱼摇表情包一分钟完整版” and “水星的肥鱼” remain pending. Ten new song entries link to their releases, and “Literature” gains a new opening. Song associations follow upload credits, part titles and release information. The catalogue links to the art and recordings at their sources. Item-specific reuse rights remain unverified. All three GitHub READMEs show the top ten. [Official likes snapshot](../content/research/2026-12-26/bilibili-cumulative-likes-december-26-recovered-candidates.json) · [Full ranking](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation) · [Songs](https://selinlee.github.io/ai-moe-atlas/en/songs/)
 
+### Dec 26, 2026 · 牧田 · Namazu’s front view
+
+[牧田 · Namazu’s front view](https://selinlee.github.io/ai-moe-atlas/en/characters/makita-namazu/#avatar-detail) · [The artist’s post](https://x.com/NKBR990/status/2128337102131823037) invites derivative works of this sheet. We took an 800 px square at (872, 30) from the front view between the side and back views. The detail retains native pixels and carries @NKBR990 below it. We preserve the artist’s credit to @momoai_daily. The 3344 × 1882 original is linked at source.
+
+The review of 112 distinct files adds a design for 17 of the 18 families. Coverage reaches 60 of 61. Three of the 11 Namazu images are turnarounds. Seven NotebookLM images by three artists remain link-only.
+
 ### Dec 26, 2026 · Two editions of AI × MBTI by 导演梅林君
 
 We verified eight 1536 × 1024 WebP files for entries 15, 16, 22 and 23 in the [original](https://aimbti.art/) and [chibi](https://aimbti.art/cute) editions. The original Cursor and Suno sheets include separate front, side and back figures. The other six are listed as design sheets. The creator offers a save button, but we found no permission for reposts or avatar edits. All eight links open the creator’s own files.

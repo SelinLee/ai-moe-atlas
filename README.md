@@ -27,15 +27,15 @@
 
 <!-- overview:start -->
 
-[![187 角色词条 · 146 收录原图 · 46 素材包 · 本站可展示代表形象的 AI 家族 59/61](docs/screenshots/overview-zh.svg)](https://selinlee.github.io/ai-moe-atlas/zh/models/)
+[![188 角色词条 · 146 收录原图 · 46 素材包 · 本站可展示代表形象的 AI 家族 60/61](docs/screenshots/overview-zh.svg)](https://selinlee.github.io/ai-moe-atlas/zh/models/)
 
 <sub>[鲸鱼娘比心 · AI 表情矢量改绘](https://selinlee.github.io/ai-moe-atlas/zh/emotes/) · SelinLee · [上善无形](https://www.bilibili.com/opus/1231977657712771073) → [ZipZipPipe](https://t.bilibili.com/1231980045693616162) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)</sub>
 
-[35 个家族可下载素材包](https://selinlee.github.io/ai-moe-atlas/zh/models/?state=ready) · [24 个家族展示署名头像局部](https://selinlee.github.io/ai-moe-atlas/zh/models/?state=portrait) · [2 个家族待核](https://selinlee.github.io/ai-moe-atlas/zh/models/?state=candidate)
+[35 个家族可下载素材包](https://selinlee.github.io/ai-moe-atlas/zh/models/?state=ready) · [25 个家族展示署名头像局部](https://selinlee.github.io/ai-moe-atlas/zh/models/?state=portrait) · [1 个家族待核](https://selinlee.github.io/ai-moe-atlas/zh/models/?state=candidate)
 
 <table>
 <tr><th width="255">分类 · 数量</th><th width="645">代表作品与出处</th></tr>
-<tr><td><a id="characters"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=characters">🎨 角色</a></strong> 187</td><td><a href="https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-chatgpt/">ZipZipPipe 的 GPT</a> · <a href="https://selinlee.github.io/ai-moe-atlas/zh/characters/qinv-gemini-pro/">Gemini Pro 立绘与表情</a> · <a href="https://selinlee.github.io/ai-moe-atlas/zh/characters/qibai-codex-dragon-girl/">绮白 · Codex 龙女</a></td></tr>
+<tr><td><a id="characters"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=characters">🎨 角色</a></strong> 188</td><td><a href="https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-chatgpt/">ZipZipPipe 的 GPT</a> · <a href="https://selinlee.github.io/ai-moe-atlas/zh/characters/qinv-gemini-pro/">Gemini Pro 立绘与表情</a> · <a href="https://selinlee.github.io/ai-moe-atlas/zh/characters/qibai-codex-dragon-girl/">绮白 · Codex 龙女</a></td></tr>
 <tr><td><a id="animations"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=animation">🎬 视频</a></strong> 3021</td><td><a href="https://www.bilibili.com/video/BV1xCai6aE9g/">如果聊天窗口就是她的整个世界</a> · <a href="https://www.bilibili.com/video/BV14F1uzPEPH/">大肥鱼的合租日常 S2</a> · <a href="https://www.bilibili.com/video/BV1B51XzkEVV/">不情愿的龙</a></td></tr>
 <tr><td><a id="personas"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=personas">💬 提示词</a></strong> 26</td><td><a href="https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md">GLM 狐娘</a> · <a href="https://note.com/links_lt/n/n601a51725cf0#8b424ee3-a095-4d6d-8294-6691d56f8d25">Namazu 日文设定</a> · <a href="https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md">大肥鱼 QQ 聊天版</a></td></tr>
 <tr><td><a id="songs"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=songs">🎵 歌曲</a></strong> 356</td><td><a href="https://www.bilibili.com/video/BV1fYpn6SEk9/">人是猫</a> · <a href="https://www.bilibili.com/video/BV14Cnu64ErL/">我的悲伤是水做的</a> · <a href="https://www.bilibili.com/video/BV1a84G6sEu6/">催眠师</a></td></tr>
