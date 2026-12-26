@@ -1,0 +1,605 @@
+{
+  "version": 1,
+  "characterId": "yujianjuzi-shuangyao",
+  "source": {
+    "id": "yujianjuzi-shuangyao",
+    "characterId": "yujianjuzi-shuangyao",
+    "repository": "Yujianjuzi/Gemini",
+    "revision": "07756b7396540c2d828627f9acd7c5b0592f4b7b",
+    "pageUrl": "https://github.com/Yujianjuzi/Gemini/blob/07756b7396540c2d828627f9acd7c5b0592f4b7b/README.md",
+    "originalPublication": "https://github.com/Yujianjuzi/Gemini/blob/07756b7396540c2d828627f9acd7c5b0592f4b7b/README.md",
+    "collectedAt": "2026-12-26",
+    "attribution": [
+      {
+        "name": "遇見橘子Juzi",
+        "url": "https://github.com/Yujianjuzi",
+        "role": "original-character",
+        "publication": "https://github.com/Yujianjuzi/Gemini/blob/07756b7396540c2d828627f9acd7c5b0592f4b7b/README.md"
+      }
+    ],
+    "provenanceStatus": "creator-published-two-editions-and-pinned-git-blobs",
+    "rights": {
+      "license": "CC-BY-NC-SA-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "scope": "artwork",
+      "display": true,
+      "redistribute": true,
+      "modify": true,
+      "commercial": false,
+      "evidenceUrl": "https://github.com/Yujianjuzi/Gemini/blob/07756b7396540c2d828627f9acd7c5b0592f4b7b/LICENSE.md",
+      "reviewedBy": "AI Moe Atlas source review",
+      "reviewedAt": "2026-12-26",
+      "terms": {
+        "zh": "作者将原图列入双曜图集，许可范围为其有权授予的美术。采用 CC BY-NC-SA 4.0：保留遇见橘子署名与原作链接，非商业使用，改编需标明修改并按相同方式共享。带 Gemini 品牌标识的初版横图提供作者原图链接。预览仅等比缩放、留白并转换格式。",
+        "en": "The creator lists these images in the Shuangyao gallery and licenses the artwork rights they hold under CC BY-NC-SA 4.0. Credit Yujianjuzi and link the original, use noncommercially, and mark changes and share adaptations alike. The first-edition sheet with the Gemini wordmark links to the author’s original. Previews are scaled proportionally, padded, and converted.",
+        "ja": "作者は双曜の画像集に各作品を掲載し、許諾できる美術を CC BY-NC-SA 4.0 で公開。遇见橘子の表示と原作リンクを保ち、非商用で利用し、改変は明記して同一条件で共有してください。Gemini のロゴを含む初版横長設定画は作者の原画へ案内します。プレビューは等比リサイズ、余白追加、形式変換のみです。"
+      }
+    },
+    "evidenceFiles": [
+      "LICENSE.md",
+      "README.md",
+      "角色设定.md"
+    ],
+    "evidenceSnapshots": [
+      {
+        "url": "https://github.com/Yujianjuzi/Gemini/blob/07756b7396540c2d828627f9acd7c5b0592f4b7b/README.md",
+        "publisher": "遇見橘子Juzi",
+        "reviewedAt": "2026-12-26",
+        "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "revision": "07756b7396540c2d828627f9acd7c5b0592f4b7b",
+        "sourceEvidence": {
+          "path": "content/research/2026-12-26/yujianjuzi-shuangyao-two-editions.json",
+          "sha256": "4ae1cb4400e889cf35e0a0b51142490442780af5289ce5b7bd33564e78d13fd2",
+          "kind": "browser-metadata-extract"
+        },
+        "files": [
+          {
+            "id": "second-portrait",
+            "url": "https://github.com/Yujianjuzi/Gemini/blob/07756b7396540c2d828627f9acd7c5b0592f4b7b/%E7%BE%8E%E6%9C%AF%E8%B5%84%E6%BA%90/2026-11-04-%E7%AC%AC%E4%BA%8C%E7%89%88/%E5%85%A8%E8%BA%AB%E7%AB%8B%E7%BB%98.png",
+            "gitBlobSha": "c4fa6638c46fad956d7e7e2ae37941002f257b07",
+            "sha256": "0c0178f2249baaa7830b9b2f8a766d2e41de5ef5722de03d69e27b7f94abc5f5"
+          },
+          {
+            "id": "second-turnaround",
+            "url": "https://github.com/Yujianjuzi/Gemini/blob/07756b7396540c2d828627f9acd7c5b0592f4b7b/%E7%BE%8E%E6%9C%AF%E8%B5%84%E6%BA%90/2026-11-04-%E7%AC%AC%E4%BA%8C%E7%89%88/%E6%A0%87%E5%87%86%E4%B8%89%E8%A7%86%E5%9B%BE.png",
+            "gitBlobSha": "a2b2f9ae14b05e3e294c41e24bd1619faee6f0a8",
+            "sha256": "c1331fafad7779a4054a1a31b9256c9ebbf59d51269b0b1414c220127ef93de8"
+          },
+          {
+            "id": "second-chibi",
+            "url": "https://github.com/Yujianjuzi/Gemini/blob/07756b7396540c2d828627f9acd7c5b0592f4b7b/%E7%BE%8E%E6%9C%AF%E8%B5%84%E6%BA%90/2026-11-04-%E7%AC%AC%E4%BA%8C%E7%89%88/%E8%90%8C%E5%8C%96%E4%B8%89%E8%A7%86%E5%9B%BE.png",
+            "gitBlobSha": "dffe2083320edaeb3c00fc5b8af12bf09eb73772",
+            "sha256": "008693d3de9a9e6e3f000ad74e2af4d70dff904177e23e921634afce17d84f2a"
+          },
+          {
+            "id": "first-portrait",
+            "url": "https://github.com/Yujianjuzi/Gemini/blob/07756b7396540c2d828627f9acd7c5b0592f4b7b/%E7%BE%8E%E6%9C%AF%E8%B5%84%E6%BA%90/2026-10-26-%E5%88%9D%E7%89%88/%E5%85%A8%E8%BA%AB%E7%AB%8B%E7%BB%98.png",
+            "gitBlobSha": "f6da83efe0180a2a62490e2666eca0f955257ca5",
+            "sha256": "ea3a92b17749d4e4f6e4e0295e913904d1a92df0412c10ef85a0f9d4a68e8408"
+          },
+          {
+            "id": "first-starry-design",
+            "url": "https://github.com/Yujianjuzi/Gemini/blob/07756b7396540c2d828627f9acd7c5b0592f4b7b/%E7%BE%8E%E6%9C%AF%E8%B5%84%E6%BA%90/2026-10-26-%E5%88%9D%E7%89%88/%E6%98%9F%E7%A9%BA%E7%BB%BC%E5%90%88%E8%AE%BE%E5%AE%9A%E5%9B%BE.png",
+            "gitBlobSha": "ffca4c890fa49201082ecc7f99e7003b3ff331fa",
+            "sha256": "c2060b97d6a22d94fa380b0b24d6c5d7d49c4b8132303153110691d40bccc54b"
+          },
+          {
+            "id": "first-turnaround",
+            "url": "https://github.com/Yujianjuzi/Gemini/blob/07756b7396540c2d828627f9acd7c5b0592f4b7b/%E7%BE%8E%E6%9C%AF%E8%B5%84%E6%BA%90/2026-10-26-%E5%88%9D%E7%89%88/%E4%B8%89%E8%A7%86%E5%9B%BE%E4%B8%8E%E7%BB%86%E8%8A%82%E8%AE%BE%E5%AE%9A.png",
+            "gitBlobSha": "96a2248ebc08804abab4146ed75e7f4e8ae0e4f1",
+            "sha256": "5aa9d5856ec87f80ec573a077e457206c363edbaf243dfd616f2c4b6cb8a336b"
+          }
+        ]
+      }
+    ],
+    "files": [
+      {
+        "id": "second-portrait",
+        "path": "美术资源/2026-11-04-第二版/全身立绘.png",
+        "sha256": "0c0178f2249baaa7830b9b2f8a766d2e41de5ef5722de03d69e27b7f94abc5f5",
+        "gitBlobSha": "c4fa6638c46fad956d7e7e2ae37941002f257b07",
+        "accessedAt": "2026-12-26T11:57:23.560Z",
+        "label": {
+          "zh": "第二版全身立绘",
+          "en": "Second edition portrait",
+          "ja": "第2版の全身立ち絵"
+        }
+      },
+      {
+        "id": "second-turnaround",
+        "path": "美术资源/2026-11-04-第二版/标准三视图.png",
+        "sha256": "c1331fafad7779a4054a1a31b9256c9ebbf59d51269b0b1414c220127ef93de8",
+        "gitBlobSha": "a2b2f9ae14b05e3e294c41e24bd1619faee6f0a8",
+        "accessedAt": "2026-12-26T11:57:23.570Z",
+        "label": {
+          "zh": "第二版标准三视图",
+          "en": "Second edition turnaround",
+          "ja": "第2版の標準三面図"
+        }
+      },
+      {
+        "id": "second-chibi",
+        "path": "美术资源/2026-11-04-第二版/萌化三视图.png",
+        "sha256": "008693d3de9a9e6e3f000ad74e2af4d70dff904177e23e921634afce17d84f2a",
+        "gitBlobSha": "dffe2083320edaeb3c00fc5b8af12bf09eb73772",
+        "accessedAt": "2026-12-26T11:55:07.733Z",
+        "label": {
+          "zh": "第二版萌化三视图",
+          "en": "Second edition chibi turnaround",
+          "ja": "第2版のちび三面図"
+        }
+      },
+      {
+        "id": "first-portrait",
+        "path": "美术资源/2026-10-26-初版/全身立绘.png",
+        "sha256": "ea3a92b17749d4e4f6e4e0295e913904d1a92df0412c10ef85a0f9d4a68e8408",
+        "gitBlobSha": "f6da83efe0180a2a62490e2666eca0f955257ca5",
+        "accessedAt": "2026-12-26T11:52:28.130Z",
+        "label": {
+          "zh": "初版全身立绘",
+          "en": "First edition portrait",
+          "ja": "初版の全身立ち絵"
+        }
+      },
+      {
+        "id": "first-starry-design",
+        "path": "美术资源/2026-10-26-初版/星空综合设定图.png",
+        "sha256": "c2060b97d6a22d94fa380b0b24d6c5d7d49c4b8132303153110691d40bccc54b",
+        "gitBlobSha": "ffca4c890fa49201082ecc7f99e7003b3ff331fa",
+        "accessedAt": "2026-12-26T11:52:49.712Z",
+        "label": {
+          "zh": "初版星空综合设定图",
+          "en": "First edition starfield design sheet",
+          "ja": "初版の星空設定画"
+        }
+      },
+      {
+        "id": "first-turnaround",
+        "path": "美术资源/2026-10-26-初版/三视图与细节设定.png",
+        "sha256": "5aa9d5856ec87f80ec573a077e457206c363edbaf243dfd616f2c4b6cb8a336b",
+        "gitBlobSha": "96a2248ebc08804abab4146ed75e7f4e8ae0e4f1",
+        "accessedAt": "2026-12-26T11:52:28.165Z",
+        "label": {
+          "zh": "初版三视图与细节设定",
+          "en": "First edition turnaround and details",
+          "ja": "初版の三面図と細部設定"
+        }
+      }
+    ],
+    "retrievedAt": "2026-12-26T11:57:41.818Z",
+    "evidence": [
+      {
+        "sourceUrl": "https://raw.githubusercontent.com/Yujianjuzi/Gemini/07756b7396540c2d828627f9acd7c5b0592f4b7b/LICENSE.md",
+        "localPath": "collected/yujianjuzi-shuangyao/evidence/LICENSE.md.txt",
+        "sha256": "fe15c35d79fc153f6ed79e605b6c01bac9055c083bbd2280cd221da297cbf426"
+      },
+      {
+        "sourceUrl": "https://raw.githubusercontent.com/Yujianjuzi/Gemini/07756b7396540c2d828627f9acd7c5b0592f4b7b/README.md",
+        "localPath": "collected/yujianjuzi-shuangyao/evidence/README.md.txt",
+        "sha256": "814b00fc86aded0dea694eb62d593b1802139e7c4cc68572286bc6132ae090bf"
+      },
+      {
+        "sourceUrl": "https://raw.githubusercontent.com/Yujianjuzi/Gemini/07756b7396540c2d828627f9acd7c5b0592f4b7b/%E8%A7%92%E8%89%B2%E8%AE%BE%E5%AE%9A.md",
+        "localPath": "collected/yujianjuzi-shuangyao/evidence/角色设定.md.txt",
+        "sha256": "cf5ad430cd584eb6a258676d264e324ee7556d8abd8eab5a7333babcb56ae06f"
+      },
+      {
+        "sourceUrl": "https://github.com/Yujianjuzi/Gemini/blob/07756b7396540c2d828627f9acd7c5b0592f4b7b/README.md",
+        "localPath": "collected/yujianjuzi-shuangyao/evidence/source-statement-1.json",
+        "sha256": "c93e8b8d292d22596283b22d9f1eb6adfd4e7b6b389299914e754a08643c96f3"
+      }
+    ],
+    "originals": [
+      {
+        "id": "second-portrait",
+        "path": "美术资源/2026-11-04-第二版/全身立绘.png",
+        "sha256": "0c0178f2249baaa7830b9b2f8a766d2e41de5ef5722de03d69e27b7f94abc5f5",
+        "gitBlobSha": "c4fa6638c46fad956d7e7e2ae37941002f257b07",
+        "accessedAt": "2026-12-26T11:57:23.560Z",
+        "label": {
+          "zh": "第二版全身立绘",
+          "en": "Second edition portrait",
+          "ja": "第2版の全身立ち絵"
+        },
+        "sourceUrl": "https://raw.githubusercontent.com/Yujianjuzi/Gemini/07756b7396540c2d828627f9acd7c5b0592f4b7b/%E7%BE%8E%E6%9C%AF%E8%B5%84%E6%BA%90/2026-11-04-%E7%AC%AC%E4%BA%8C%E7%89%88/%E5%85%A8%E8%BA%AB%E7%AB%8B%E7%BB%98.png",
+        "sourcePage": "https://github.com/Yujianjuzi/Gemini/blob/07756b7396540c2d828627f9acd7c5b0592f4b7b/美术资源/2026-11-04-第二版/全身立绘.png",
+        "localPath": "collected/yujianjuzi-shuangyao/second-portrait/original.png",
+        "width": 2048,
+        "height": 2048,
+        "alpha": false,
+        "bytes": 4389223
+      },
+      {
+        "id": "second-turnaround",
+        "path": "美术资源/2026-11-04-第二版/标准三视图.png",
+        "sha256": "c1331fafad7779a4054a1a31b9256c9ebbf59d51269b0b1414c220127ef93de8",
+        "gitBlobSha": "a2b2f9ae14b05e3e294c41e24bd1619faee6f0a8",
+        "accessedAt": "2026-12-26T11:57:23.570Z",
+        "label": {
+          "zh": "第二版标准三视图",
+          "en": "Second edition turnaround",
+          "ja": "第2版の標準三面図"
+        },
+        "sourceUrl": "https://raw.githubusercontent.com/Yujianjuzi/Gemini/07756b7396540c2d828627f9acd7c5b0592f4b7b/%E7%BE%8E%E6%9C%AF%E8%B5%84%E6%BA%90/2026-11-04-%E7%AC%AC%E4%BA%8C%E7%89%88/%E6%A0%87%E5%87%86%E4%B8%89%E8%A7%86%E5%9B%BE.png",
+        "sourcePage": "https://github.com/Yujianjuzi/Gemini/blob/07756b7396540c2d828627f9acd7c5b0592f4b7b/美术资源/2026-11-04-第二版/标准三视图.png",
+        "localPath": "collected/yujianjuzi-shuangyao/second-turnaround/original.png",
+        "width": 3504,
+        "height": 2336,
+        "alpha": false,
+        "bytes": 8460352
+      },
+      {
+        "id": "second-chibi",
+        "path": "美术资源/2026-11-04-第二版/萌化三视图.png",
+        "sha256": "008693d3de9a9e6e3f000ad74e2af4d70dff904177e23e921634afce17d84f2a",
+        "gitBlobSha": "dffe2083320edaeb3c00fc5b8af12bf09eb73772",
+        "accessedAt": "2026-12-26T11:55:07.733Z",
+        "label": {
+          "zh": "第二版萌化三视图",
+          "en": "Second edition chibi turnaround",
+          "ja": "第2版のちび三面図"
+        },
+        "sourceUrl": "https://raw.githubusercontent.com/Yujianjuzi/Gemini/07756b7396540c2d828627f9acd7c5b0592f4b7b/%E7%BE%8E%E6%9C%AF%E8%B5%84%E6%BA%90/2026-11-04-%E7%AC%AC%E4%BA%8C%E7%89%88/%E8%90%8C%E5%8C%96%E4%B8%89%E8%A7%86%E5%9B%BE.png",
+        "sourcePage": "https://github.com/Yujianjuzi/Gemini/blob/07756b7396540c2d828627f9acd7c5b0592f4b7b/美术资源/2026-11-04-第二版/萌化三视图.png",
+        "localPath": "collected/yujianjuzi-shuangyao/second-chibi/original.png",
+        "width": 3504,
+        "height": 2336,
+        "alpha": false,
+        "bytes": 6211303
+      },
+      {
+        "id": "first-portrait",
+        "path": "美术资源/2026-10-26-初版/全身立绘.png",
+        "sha256": "ea3a92b17749d4e4f6e4e0295e913904d1a92df0412c10ef85a0f9d4a68e8408",
+        "gitBlobSha": "f6da83efe0180a2a62490e2666eca0f955257ca5",
+        "accessedAt": "2026-12-26T11:52:28.130Z",
+        "label": {
+          "zh": "初版全身立绘",
+          "en": "First edition portrait",
+          "ja": "初版の全身立ち絵"
+        },
+        "sourceUrl": "https://raw.githubusercontent.com/Yujianjuzi/Gemini/07756b7396540c2d828627f9acd7c5b0592f4b7b/%E7%BE%8E%E6%9C%AF%E8%B5%84%E6%BA%90/2026-10-26-%E5%88%9D%E7%89%88/%E5%85%A8%E8%BA%AB%E7%AB%8B%E7%BB%98.png",
+        "sourcePage": "https://github.com/Yujianjuzi/Gemini/blob/07756b7396540c2d828627f9acd7c5b0592f4b7b/美术资源/2026-10-26-初版/全身立绘.png",
+        "localPath": "collected/yujianjuzi-shuangyao/first-portrait/original.png",
+        "width": 2048,
+        "height": 2048,
+        "alpha": false,
+        "bytes": 5950802
+      },
+      {
+        "id": "first-starry-design",
+        "path": "美术资源/2026-10-26-初版/星空综合设定图.png",
+        "sha256": "c2060b97d6a22d94fa380b0b24d6c5d7d49c4b8132303153110691d40bccc54b",
+        "gitBlobSha": "ffca4c890fa49201082ecc7f99e7003b3ff331fa",
+        "accessedAt": "2026-12-26T11:52:49.712Z",
+        "label": {
+          "zh": "初版星空综合设定图",
+          "en": "First edition starfield design sheet",
+          "ja": "初版の星空設定画"
+        },
+        "sourceUrl": "https://raw.githubusercontent.com/Yujianjuzi/Gemini/07756b7396540c2d828627f9acd7c5b0592f4b7b/%E7%BE%8E%E6%9C%AF%E8%B5%84%E6%BA%90/2026-10-26-%E5%88%9D%E7%89%88/%E6%98%9F%E7%A9%BA%E7%BB%BC%E5%90%88%E8%AE%BE%E5%AE%9A%E5%9B%BE.png",
+        "sourcePage": "https://github.com/Yujianjuzi/Gemini/blob/07756b7396540c2d828627f9acd7c5b0592f4b7b/美术资源/2026-10-26-初版/星空综合设定图.png",
+        "localPath": "collected/yujianjuzi-shuangyao/first-starry-design/original.png",
+        "width": 2048,
+        "height": 2048,
+        "alpha": false,
+        "bytes": 6640370
+      },
+      {
+        "id": "first-turnaround",
+        "path": "美术资源/2026-10-26-初版/三视图与细节设定.png",
+        "sha256": "5aa9d5856ec87f80ec573a077e457206c363edbaf243dfd616f2c4b6cb8a336b",
+        "gitBlobSha": "96a2248ebc08804abab4146ed75e7f4e8ae0e4f1",
+        "accessedAt": "2026-12-26T11:52:28.165Z",
+        "label": {
+          "zh": "初版三视图与细节设定",
+          "en": "First edition turnaround and details",
+          "ja": "初版の三面図と細部設定"
+        },
+        "sourceUrl": "https://raw.githubusercontent.com/Yujianjuzi/Gemini/07756b7396540c2d828627f9acd7c5b0592f4b7b/%E7%BE%8E%E6%9C%AF%E8%B5%84%E6%BA%90/2026-10-26-%E5%88%9D%E7%89%88/%E4%B8%89%E8%A7%86%E5%9B%BE%E4%B8%8E%E7%BB%86%E8%8A%82%E8%AE%BE%E5%AE%9A.png",
+        "sourcePage": "https://github.com/Yujianjuzi/Gemini/blob/07756b7396540c2d828627f9acd7c5b0592f4b7b/美术资源/2026-10-26-初版/三视图与细节设定.png",
+        "localPath": "collected/yujianjuzi-shuangyao/first-turnaround/original.png",
+        "width": 2048,
+        "height": 2048,
+        "alpha": false,
+        "bytes": 6222160
+      }
+    ]
+  },
+  "normalization": {
+    "tool": "sharp 0.34.5",
+    "policy": "preserve-original-identity",
+    "generative": false,
+    "notes": "Fit complete original to canvas. No new pose, expression, costume, background removal, or invented detail. 2x output is resampling, not recovered detail."
+  },
+  "assets": [
+    {
+      "id": "second-portrait",
+      "label": {
+        "zh": "第二版全身立绘",
+        "en": "Second edition portrait",
+        "ja": "第2版の全身立ち絵"
+      },
+      "original": "collected/yujianjuzi-shuangyao/second-portrait/original.png",
+      "originalSha256": "0c0178f2249baaa7830b9b2f8a766d2e41de5ef5722de03d69e27b7f94abc5f5",
+      "outputs": [
+        {
+          "path": "collected/yujianjuzi-shuangyao/second-portrait/standard.png",
+          "sha256": "c596124f1a3168a8992fb8adcb3d54bdda7bce181c7847d7c722607ef29dbac4",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "0c0178f2249baaa7830b9b2f8a766d2e41de5ef5722de03d69e27b7f94abc5f5"
+        },
+        {
+          "path": "collected/yujianjuzi-shuangyao/second-portrait/preview.webp",
+          "sha256": "29f3493a0248709cea3555f2db1f3a9266a4ad795379d97fcc2c59a56f857431",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "0c0178f2249baaa7830b9b2f8a766d2e41de5ef5722de03d69e27b7f94abc5f5"
+        },
+        {
+          "path": "collected/yujianjuzi-shuangyao/second-portrait/avatar.png",
+          "sha256": "5ab773cd67de57b5b91a77536efae43006f1b6870b3bd55aaa1a320929e2dd7c",
+          "width": 256,
+          "height": 256,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "0c0178f2249baaa7830b9b2f8a766d2e41de5ef5722de03d69e27b7f94abc5f5"
+        },
+        {
+          "path": "collected/yujianjuzi-shuangyao/second-portrait/large-1024.png",
+          "sha256": "5c2bb1b91d9838edfc171475b953394f962a49f1693e4e8dd99530812063f45e",
+          "width": 1024,
+          "height": 1024,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "0c0178f2249baaa7830b9b2f8a766d2e41de5ef5722de03d69e27b7f94abc5f5"
+        }
+      ]
+    },
+    {
+      "id": "second-turnaround",
+      "label": {
+        "zh": "第二版标准三视图",
+        "en": "Second edition turnaround",
+        "ja": "第2版の標準三面図"
+      },
+      "original": "collected/yujianjuzi-shuangyao/second-turnaround/original.png",
+      "originalSha256": "c1331fafad7779a4054a1a31b9256c9ebbf59d51269b0b1414c220127ef93de8",
+      "outputs": [
+        {
+          "path": "collected/yujianjuzi-shuangyao/second-turnaround/standard.png",
+          "sha256": "8745e1e286f4e2b350de0e5f22cb9238f4f852987c48e963e3519e119067fbe3",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "c1331fafad7779a4054a1a31b9256c9ebbf59d51269b0b1414c220127ef93de8"
+        },
+        {
+          "path": "collected/yujianjuzi-shuangyao/second-turnaround/preview.webp",
+          "sha256": "ca1d8430864e3e8a0bffba6263ef5e012910f1aeb6a3715bf43ea14209e1f19e",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "c1331fafad7779a4054a1a31b9256c9ebbf59d51269b0b1414c220127ef93de8"
+        },
+        {
+          "path": "collected/yujianjuzi-shuangyao/second-turnaround/avatar.png",
+          "sha256": "7163cf0650d3dc747495028070e33e66a7b578a5b22bd1e6129d0585143142ac",
+          "width": 256,
+          "height": 256,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "c1331fafad7779a4054a1a31b9256c9ebbf59d51269b0b1414c220127ef93de8"
+        },
+        {
+          "path": "collected/yujianjuzi-shuangyao/second-turnaround/large-1024.png",
+          "sha256": "919a85ad784c15d7ef4fbf83b887ec520e6d05cd92c89753e510c1782eedcf8e",
+          "width": 1024,
+          "height": 1024,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "c1331fafad7779a4054a1a31b9256c9ebbf59d51269b0b1414c220127ef93de8"
+        }
+      ]
+    },
+    {
+      "id": "second-chibi",
+      "label": {
+        "zh": "第二版萌化三视图",
+        "en": "Second edition chibi turnaround",
+        "ja": "第2版のちび三面図"
+      },
+      "original": "collected/yujianjuzi-shuangyao/second-chibi/original.png",
+      "originalSha256": "008693d3de9a9e6e3f000ad74e2af4d70dff904177e23e921634afce17d84f2a",
+      "outputs": [
+        {
+          "path": "collected/yujianjuzi-shuangyao/second-chibi/standard.png",
+          "sha256": "faa1af7b4f291c6590f2cd10c4d41f3537b9535a2e18ee5ea28195be79adc41b",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "008693d3de9a9e6e3f000ad74e2af4d70dff904177e23e921634afce17d84f2a"
+        },
+        {
+          "path": "collected/yujianjuzi-shuangyao/second-chibi/preview.webp",
+          "sha256": "e166e0b69081ae07a014871e21ecf2643e1ff59e753210c940df0947836fe626",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "008693d3de9a9e6e3f000ad74e2af4d70dff904177e23e921634afce17d84f2a"
+        },
+        {
+          "path": "collected/yujianjuzi-shuangyao/second-chibi/avatar.png",
+          "sha256": "0d73c6f79bf60d06d6608fa85578c58e95712d1c7ad35b1681b44d2e4296eb47",
+          "width": 256,
+          "height": 256,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "008693d3de9a9e6e3f000ad74e2af4d70dff904177e23e921634afce17d84f2a"
+        },
+        {
+          "path": "collected/yujianjuzi-shuangyao/second-chibi/large-1024.png",
+          "sha256": "dd12eeadf51e18bfa1f5520fe56fb99dec46ffe6810b35fb5837a7598366101d",
+          "width": 1024,
+          "height": 1024,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "008693d3de9a9e6e3f000ad74e2af4d70dff904177e23e921634afce17d84f2a"
+        }
+      ]
+    },
+    {
+      "id": "first-portrait",
+      "label": {
+        "zh": "初版全身立绘",
+        "en": "First edition portrait",
+        "ja": "初版の全身立ち絵"
+      },
+      "original": "collected/yujianjuzi-shuangyao/first-portrait/original.png",
+      "originalSha256": "ea3a92b17749d4e4f6e4e0295e913904d1a92df0412c10ef85a0f9d4a68e8408",
+      "outputs": [
+        {
+          "path": "collected/yujianjuzi-shuangyao/first-portrait/standard.png",
+          "sha256": "16e2913877c176ddb24802dce29f67a78555c1edd2559a93e220a10bb087c98c",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "ea3a92b17749d4e4f6e4e0295e913904d1a92df0412c10ef85a0f9d4a68e8408"
+        },
+        {
+          "path": "collected/yujianjuzi-shuangyao/first-portrait/preview.webp",
+          "sha256": "f01118bc9e88987b4745b4162f608bc42b40f38f9d7135ac22f31d0177a7e506",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "ea3a92b17749d4e4f6e4e0295e913904d1a92df0412c10ef85a0f9d4a68e8408"
+        },
+        {
+          "path": "collected/yujianjuzi-shuangyao/first-portrait/avatar.png",
+          "sha256": "89ac91b58a3cfd22c1377a7ca20dec4ee5713ff667f8c8f046ed93e81f3624ec",
+          "width": 256,
+          "height": 256,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "ea3a92b17749d4e4f6e4e0295e913904d1a92df0412c10ef85a0f9d4a68e8408"
+        },
+        {
+          "path": "collected/yujianjuzi-shuangyao/first-portrait/large-1024.png",
+          "sha256": "adaebacf5aeefb9c224f2ad67f833188b180f4e7603835f71f93c153373ed778",
+          "width": 1024,
+          "height": 1024,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "ea3a92b17749d4e4f6e4e0295e913904d1a92df0412c10ef85a0f9d4a68e8408"
+        }
+      ]
+    },
+    {
+      "id": "first-starry-design",
+      "label": {
+        "zh": "初版星空综合设定图",
+        "en": "First edition starfield design sheet",
+        "ja": "初版の星空設定画"
+      },
+      "original": "collected/yujianjuzi-shuangyao/first-starry-design/original.png",
+      "originalSha256": "c2060b97d6a22d94fa380b0b24d6c5d7d49c4b8132303153110691d40bccc54b",
+      "outputs": [
+        {
+          "path": "collected/yujianjuzi-shuangyao/first-starry-design/standard.png",
+          "sha256": "851d7e3a878cf78394fb60c767655503a4e93a8b8d2008a64aed6fc6041618a7",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "c2060b97d6a22d94fa380b0b24d6c5d7d49c4b8132303153110691d40bccc54b"
+        },
+        {
+          "path": "collected/yujianjuzi-shuangyao/first-starry-design/preview.webp",
+          "sha256": "bcf40ce9132c6c6e3c70927d77316b0ca9a5fe658fc2ee2765ba10ce9faee498",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "c2060b97d6a22d94fa380b0b24d6c5d7d49c4b8132303153110691d40bccc54b"
+        },
+        {
+          "path": "collected/yujianjuzi-shuangyao/first-starry-design/avatar.png",
+          "sha256": "f09aa36963c0df3ba56e53a7dcf776cfd12cd61278797004a8ce4b5867514ddd",
+          "width": 256,
+          "height": 256,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "c2060b97d6a22d94fa380b0b24d6c5d7d49c4b8132303153110691d40bccc54b"
+        },
+        {
+          "path": "collected/yujianjuzi-shuangyao/first-starry-design/large-1024.png",
+          "sha256": "205837b1855138cdef60547aa3bdd4467853bfefbe7f8179768ba2b0f607ddfc",
+          "width": 1024,
+          "height": 1024,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "c2060b97d6a22d94fa380b0b24d6c5d7d49c4b8132303153110691d40bccc54b"
+        }
+      ]
+    },
+    {
+      "id": "first-turnaround",
+      "label": {
+        "zh": "初版三视图与细节设定",
+        "en": "First edition turnaround and details",
+        "ja": "初版の三面図と細部設定"
+      },
+      "original": "collected/yujianjuzi-shuangyao/first-turnaround/original.png",
+      "originalSha256": "5aa9d5856ec87f80ec573a077e457206c363edbaf243dfd616f2c4b6cb8a336b",
+      "outputs": [
+        {
+          "path": "collected/yujianjuzi-shuangyao/first-turnaround/standard.png",
+          "sha256": "b128cc260d9b93839dd170aa1108029fd6c8b8d8eaf8ab76ca2ab453b4ae895e",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "5aa9d5856ec87f80ec573a077e457206c363edbaf243dfd616f2c4b6cb8a336b"
+        },
+        {
+          "path": "collected/yujianjuzi-shuangyao/first-turnaround/preview.webp",
+          "sha256": "ec272923766b942672ff3c160befd19ce02f4c4e8ba3eec0e5db7ae5496f0d6e",
+          "width": 512,
+          "height": 512,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "5aa9d5856ec87f80ec573a077e457206c363edbaf243dfd616f2c4b6cb8a336b"
+        },
+        {
+          "path": "collected/yujianjuzi-shuangyao/first-turnaround/avatar.png",
+          "sha256": "dd43fee601bf686735c980ac797277168df1a5ea63dfeaa48f852bb51bf2a7f9",
+          "width": 256,
+          "height": 256,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "5aa9d5856ec87f80ec573a077e457206c363edbaf243dfd616f2c4b6cb8a336b"
+        },
+        {
+          "path": "collected/yujianjuzi-shuangyao/first-turnaround/large-1024.png",
+          "sha256": "7b07b3e1bc95fbe472ed6c8fe63f3ea80e12f6856b7b00da75635dbb5858e290",
+          "width": 1024,
+          "height": 1024,
+          "operation": "contain-resample",
+          "upscaled": false,
+          "parentSha256": "5aa9d5856ec87f80ec573a077e457206c363edbaf243dfd616f2c4b6cb8a336b"
+        }
+      ]
+    }
+  ]
+}

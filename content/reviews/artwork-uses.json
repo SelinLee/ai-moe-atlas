@@ -18064,5 +18064,133 @@
         }
       }
     }
+  },
+  {
+    "characterId": "yujianjuzi-shuangyao",
+    "reviewedAt": "2026-12-26",
+    "reviewBasis": "The credited creator’s fixed README and LICENSE identify both dated editions and the terms for the artwork they license. The six pack images retain their exact original bytes. The separate wide sheet with the Gemini wordmark uses the creator’s link.",
+    "artworks": [
+      {
+        "assetId": "second-portrait",
+        "sha256": "0c0178f2249baaa7830b9b2f8a766d2e41de5ef5722de03d69e27b7f94abc5f5"
+      },
+      {
+        "assetId": "second-turnaround",
+        "sha256": "c1331fafad7779a4054a1a31b9256c9ebbf59d51269b0b1414c220127ef93de8"
+      },
+      {
+        "assetId": "second-chibi",
+        "sha256": "008693d3de9a9e6e3f000ad74e2af4d70dff904177e23e921634afce17d84f2a"
+      },
+      {
+        "assetId": "first-portrait",
+        "sha256": "ea3a92b17749d4e4f6e4e0295e913904d1a92df0412c10ef85a0f9d4a68e8408"
+      },
+      {
+        "assetId": "first-starry-design",
+        "sha256": "c2060b97d6a22d94fa380b0b24d6c5d7d49c4b8132303153110691d40bccc54b"
+      },
+      {
+        "assetId": "first-turnaround",
+        "sha256": "5aa9d5856ec87f80ec573a077e457206c363edbaf243dfd616f2c4b6cb8a336b"
+      }
+    ],
+    "evidence": [
+      {
+        "sourceUrl": "https://raw.githubusercontent.com/Yujianjuzi/Gemini/07756b7396540c2d828627f9acd7c5b0592f4b7b/LICENSE.md",
+        "localPath": "collected/yujianjuzi-shuangyao/evidence/LICENSE.md.txt",
+        "sha256": "fe15c35d79fc153f6ed79e605b6c01bac9055c083bbd2280cd221da297cbf426"
+      },
+      {
+        "sourceUrl": "https://raw.githubusercontent.com/Yujianjuzi/Gemini/07756b7396540c2d828627f9acd7c5b0592f4b7b/README.md",
+        "localPath": "collected/yujianjuzi-shuangyao/evidence/README.md.txt",
+        "sha256": "814b00fc86aded0dea694eb62d593b1802139e7c4cc68572286bc6132ae090bf"
+      },
+      {
+        "sourceUrl": "https://raw.githubusercontent.com/Yujianjuzi/Gemini/07756b7396540c2d828627f9acd7c5b0592f4b7b/%E8%A7%92%E8%89%B2%E8%AE%BE%E5%AE%9A.md",
+        "localPath": "collected/yujianjuzi-shuangyao/evidence/角色设定.md.txt",
+        "sha256": "cf5ad430cd584eb6a258676d264e324ee7556d8abd8eab5a7333babcb56ae06f"
+      },
+      {
+        "sourceUrl": "https://github.com/Yujianjuzi/Gemini/blob/07756b7396540c2d828627f9acd7c5b0592f4b7b/README.md",
+        "localPath": "collected/yujianjuzi-shuangyao/evidence/source-statement-1.json",
+        "sha256": "c93e8b8d292d22596283b22d9f1eb6adfd4e7b6b389299914e754a08643c96f3"
+      }
+    ],
+    "evidenceUrl": "https://github.com/Yujianjuzi/Gemini/blob/07756b7396540c2d828627f9acd7c5b0592f4b7b/LICENSE.md",
+    "attribution": [
+      {
+        "name": "遇見橘子Juzi",
+        "url": "https://github.com/Yujianjuzi",
+        "role": "original-character",
+        "publication": "https://github.com/Yujianjuzi/Gemini/blob/07756b7396540c2d828627f9acd7c5b0592f4b7b/README.md"
+      }
+    ],
+    "uses": {
+      "featured": {
+        "decision": "allowed",
+        "conditions": {
+          "zh": "作者将原图列入双曜图集，许可范围为其有权授予的美术。采用 CC BY-NC-SA 4.0：保留遇见橘子署名与原作链接，非商业使用，改编需标明修改并按相同方式共享。带 Gemini 品牌标识的初版横图提供作者原图链接。预览仅等比缩放、留白并转换格式。",
+          "en": "The creator lists these images in the Shuangyao gallery and licenses the artwork rights they hold under CC BY-NC-SA 4.0. Credit Yujianjuzi and link the original, use noncommercially, and mark changes and share adaptations alike. The first-edition sheet with the Gemini wordmark links to the author’s original. Previews are scaled proportionally, padded, and converted.",
+          "ja": "作者は双曜の画像集に各作品を掲載し、許諾できる美術を CC BY-NC-SA 4.0 で公開。遇见橘子の表示と原作リンクを保ち、非商用で利用し、改変は明記して同一条件で共有してください。Gemini のロゴを含む初版横長設定画は作者の原画へ案内します。プレビューは等比リサイズ、余白追加、形式変換のみです。"
+        }
+      },
+      "social-cover": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "作者将原图列入双曜图集，许可范围为其有权授予的美术。采用 CC BY-NC-SA 4.0：保留遇见橘子署名与原作链接，非商业使用，改编需标明修改并按相同方式共享。带 Gemini 品牌标识的初版横图提供作者原图链接。预览仅等比缩放、留白并转换格式。",
+          "en": "The creator lists these images in the Shuangyao gallery and licenses the artwork rights they hold under CC BY-NC-SA 4.0. Credit Yujianjuzi and link the original, use noncommercially, and mark changes and share adaptations alike. The first-edition sheet with the Gemini wordmark links to the author’s original. Previews are scaled proportionally, padded, and converted.",
+          "ja": "作者は双曜の画像集に各作品を掲載し、許諾できる美術を CC BY-NC-SA 4.0 で公開。遇见橘子の表示と原作リンクを保ち、非商用で利用し、改変は明記して同一条件で共有してください。Gemini のロゴを含む初版横長設定画は作者の原画へ案内します。プレビューは等比リサイズ、余白追加、形式変換のみです。"
+        }
+      },
+      "avatar-canvas": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "作者将原图列入双曜图集，许可范围为其有权授予的美术。采用 CC BY-NC-SA 4.0：保留遇见橘子署名与原作链接，非商业使用，改编需标明修改并按相同方式共享。带 Gemini 品牌标识的初版横图提供作者原图链接。预览仅等比缩放、留白并转换格式。",
+          "en": "The creator lists these images in the Shuangyao gallery and licenses the artwork rights they hold under CC BY-NC-SA 4.0. Credit Yujianjuzi and link the original, use noncommercially, and mark changes and share adaptations alike. The first-edition sheet with the Gemini wordmark links to the author’s original. Previews are scaled proportionally, padded, and converted.",
+          "ja": "作者は双曜の画像集に各作品を掲載し、許諾できる美術を CC BY-NC-SA 4.0 で公開。遇见橘子の表示と原作リンクを保ち、非商用で利用し、改変は明記して同一条件で共有してください。Gemini のロゴを含む初版横長設定画は作者の原画へ案内します。プレビューは等比リサイズ、余白追加、形式変換のみです。"
+        }
+      },
+      "full-portrait": {
+        "decision": "allowed",
+        "conditions": {
+          "zh": "作者将原图列入双曜图集，许可范围为其有权授予的美术。采用 CC BY-NC-SA 4.0：保留遇见橘子署名与原作链接，非商业使用，改编需标明修改并按相同方式共享。带 Gemini 品牌标识的初版横图提供作者原图链接。预览仅等比缩放、留白并转换格式。",
+          "en": "The creator lists these images in the Shuangyao gallery and licenses the artwork rights they hold under CC BY-NC-SA 4.0. Credit Yujianjuzi and link the original, use noncommercially, and mark changes and share adaptations alike. The first-edition sheet with the Gemini wordmark links to the author’s original. Previews are scaled proportionally, padded, and converted.",
+          "ja": "作者は双曜の画像集に各作品を掲載し、許諾できる美術を CC BY-NC-SA 4.0 で公開。遇见橘子の表示と原作リンクを保ち、非商用で利用し、改変は明記して同一条件で共有してください。Gemini のロゴを含む初版横長設定画は作者の原画へ案内します。プレビューは等比リサイズ、余白追加、形式変換のみです。"
+        }
+      },
+      "technical-canvas": {
+        "decision": "allowed",
+        "conditions": {
+          "zh": "作者将原图列入双曜图集，许可范围为其有权授予的美术。采用 CC BY-NC-SA 4.0：保留遇见橘子署名与原作链接，非商业使用，改编需标明修改并按相同方式共享。带 Gemini 品牌标识的初版横图提供作者原图链接。预览仅等比缩放、留白并转换格式。",
+          "en": "The creator lists these images in the Shuangyao gallery and licenses the artwork rights they hold under CC BY-NC-SA 4.0. Credit Yujianjuzi and link the original, use noncommercially, and mark changes and share adaptations alike. The first-edition sheet with the Gemini wordmark links to the author’s original. Previews are scaled proportionally, padded, and converted.",
+          "ja": "作者は双曜の画像集に各作品を掲載し、許諾できる美術を CC BY-NC-SA 4.0 で公開。遇见橘子の表示と原作リンクを保ち、非商用で利用し、改変は明記して同一条件で共有してください。Gemini のロゴを含む初版横長設定画は作者の原画へ案内します。プレビューは等比リサイズ、余白追加、形式変換のみです。"
+        }
+      },
+      "intro-card": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "作者将原图列入双曜图集，许可范围为其有权授予的美术。采用 CC BY-NC-SA 4.0：保留遇见橘子署名与原作链接，非商业使用，改编需标明修改并按相同方式共享。带 Gemini 品牌标识的初版横图提供作者原图链接。预览仅等比缩放、留白并转换格式。",
+          "en": "The creator lists these images in the Shuangyao gallery and licenses the artwork rights they hold under CC BY-NC-SA 4.0. Credit Yujianjuzi and link the original, use noncommercially, and mark changes and share adaptations alike. The first-edition sheet with the Gemini wordmark links to the author’s original. Previews are scaled proportionally, padded, and converted.",
+          "ja": "作者は双曜の画像集に各作品を掲載し、許諾できる美術を CC BY-NC-SA 4.0 で公開。遇见橘子の表示と原作リンクを保ち、非商用で利用し、改変は明記して同一条件で共有してください。Gemini のロゴを含む初版横長設定画は作者の原画へ案内します。プレビューは等比リサイズ、余白追加、形式変換のみです。"
+        }
+      },
+      "lineup-card": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "作者将原图列入双曜图集，许可范围为其有权授予的美术。采用 CC BY-NC-SA 4.0：保留遇见橘子署名与原作链接，非商业使用，改编需标明修改并按相同方式共享。带 Gemini 品牌标识的初版横图提供作者原图链接。预览仅等比缩放、留白并转换格式。",
+          "en": "The creator lists these images in the Shuangyao gallery and licenses the artwork rights they hold under CC BY-NC-SA 4.0. Credit Yujianjuzi and link the original, use noncommercially, and mark changes and share adaptations alike. The first-edition sheet with the Gemini wordmark links to the author’s original. Previews are scaled proportionally, padded, and converted.",
+          "ja": "作者は双曜の画像集に各作品を掲載し、許諾できる美術を CC BY-NC-SA 4.0 で公開。遇见橘子の表示と原作リンクを保ち、非商用で利用し、改変は明記して同一条件で共有してください。Gemini のロゴを含む初版横長設定画は作者の原画へ案内します。プレビューは等比リサイズ、余白追加、形式変換のみです。"
+        }
+      },
+      "readme-demo": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "作者将原图列入双曜图集，许可范围为其有权授予的美术。采用 CC BY-NC-SA 4.0：保留遇见橘子署名与原作链接，非商业使用，改编需标明修改并按相同方式共享。带 Gemini 品牌标识的初版横图提供作者原图链接。预览仅等比缩放、留白并转换格式。",
+          "en": "The creator lists these images in the Shuangyao gallery and licenses the artwork rights they hold under CC BY-NC-SA 4.0. Credit Yujianjuzi and link the original, use noncommercially, and mark changes and share adaptations alike. The first-edition sheet with the Gemini wordmark links to the author’s original. Previews are scaled proportionally, padded, and converted.",
+          "ja": "作者は双曜の画像集に各作品を掲載し、許諾できる美術を CC BY-NC-SA 4.0 で公開。遇见橘子の表示と原作リンクを保ち、非商用で利用し、改変は明記して同一条件で共有してください。Gemini のロゴを含む初版横長設定画は作者の原画へ案内します。プレビューは等比リサイズ、余白追加、形式変換のみです。"
+        }
+      }
+    }
   }
 ]

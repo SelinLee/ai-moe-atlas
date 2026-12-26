@@ -293,12 +293,12 @@
         "en": "CrossPet · multi-AI desktop companion",
         "ja": "CrossPet · 複数AI対応デスクトップペット"
       },
-      "url": "https://github.com/lokicorvus/crosspet/blob/8954eb8f7f69fcfb8d35e9deceeb78e10c804402/README.md",
+      "url": "https://github.com/lokicorvus/crosspet/blob/ad2280637dc377845117fcb163a6df9158bed8ea/README.md",
       "publisher": "lokicorvus / CrossPet contributors",
       "summary": {
-        "zh": "按 AI 产品及工作状态切换角色与动作。项目注明使用 AI 绘制立绘，并将新增性格、动作与社区原设计区分。",
-        "en": "Switches characters and actions with AI products and work states. The project discloses AI-drawn artwork and distinguishes its added behavior from community designs.",
-        "ja": "AI製品と作業状態に合わせて姿と動作を変更。AI作画を明記し、追加の性格・動作と既存デザインを区別。"
+        "zh": "按 AI 产品及工作状态切换角色与动作。v1.4.5 新增两套节日皮肤「送礼小鲸 DeepSeek」和「圣诞领航员 Gemini」。",
+        "en": "Switches characters and actions with AI products and work states. v1.4.5 adds two holiday skins: DeepSeek the Gift Whale and Gemini the Christmas Navigator.",
+        "ja": "AI製品と作業状態に合わせて姿と動作を変更。v1.4.5 で DeepSeek の「送礼小鯨」と Gemini の「クリスマス航法士」の衣装を追加。"
       },
       "addedAt": "2026-11-06",
       "publicationDate": null,
@@ -306,11 +306,46 @@
       "usage": "source-only",
       "downloadable": false,
       "rights": {
-        "zh": "项目区分代码 MIT 与有权授权的美术 CC BY-NC-SA 4.0；社区既有设定与第三方作品仍按原来源。逐文件未审核，仅链接。",
-        "en": "The project distinguishes MIT code from artwork it may license under CC BY-NC-SA 4.0. Existing community and third-party rights remain with their sources. File-specific review is pending.",
-        "ja": "コードはMIT、許諾権限のある美術はCC BY-NC-SA 4.0と区別。既存設定・第三者作品は各出典の条件が適用。ファイル別審査は未実施。"
+        "zh": "代码为 MIT。项目对有权许可的美术采用 CC BY-NC-SA 4.0，并分别列出两套皮肤的来源。社区角色及第三方权利以各自来源为准。",
+        "en": "The code is MIT. CrossPet declares CC BY-NC-SA 4.0 for artwork it can license and names the sources for each skin. Community designs and third-party elements follow their respective terms.",
+        "ja": "コードは MIT。CrossPet は許諾できる美術に CC BY-NC-SA 4.0 を指定し、各衣装の出典を明記。コミュニティーの設定と第三者の素材はそれぞれの条件に従います。"
       },
       "relations": [
+        {
+          "role": "current-artwork-terms",
+          "title": "CrossPet · CC BY-NC-SA 4.0",
+          "url": "https://github.com/lokicorvus/crosspet/blob/ad2280637dc377845117fcb163a6df9158bed8ea/characters/LICENSE.md"
+        },
+        {
+          "role": "creator-release",
+          "title": "CrossPet · v1.4.5",
+          "url": "https://github.com/lokicorvus/crosspet/releases/tag/v1.4.5"
+        },
+        {
+          "role": "creator-costume-image",
+          "title": "CrossPet · 送礼小鲸 DeepSeek · Portrait",
+          "url": "https://github.com/lokicorvus/crosspet/blob/ad2280637dc377845117fcb163a6df9158bed8ea/characters/deepseek-gift/portrait.webp"
+        },
+        {
+          "role": "creator-costume-image",
+          "title": "CrossPet · 送礼小鲸 DeepSeek · Festive pose",
+          "url": "https://github.com/lokicorvus/crosspet/blob/ad2280637dc377845117fcb163a6df9158bed8ea/characters/deepseek-gift/fest_christmas.webp"
+        },
+        {
+          "role": "creator-costume-image",
+          "title": "CrossPet · 圣诞领航员 Gemini · Portrait",
+          "url": "https://github.com/lokicorvus/crosspet/blob/ad2280637dc377845117fcb163a6df9158bed8ea/characters/gemini-navigator/portrait.webp"
+        },
+        {
+          "role": "creator-costume-image",
+          "title": "CrossPet · 圣诞领航员 Gemini · Festive pose",
+          "url": "https://github.com/lokicorvus/crosspet/blob/ad2280637dc377845117fcb163a6df9158bed8ea/characters/gemini-navigator/fest_christmas.webp"
+        },
+        {
+          "role": "previous-project-documentation",
+          "title": "CrossPet · Earlier pinned README",
+          "url": "https://github.com/lokicorvus/crosspet/blob/8954eb8f7f69fcfb8d35e9deceeb78e10c804402/README.md"
+        },
         {
           "role": "artwork-terms",
           "title": "CrossPet · 角色立绘与设定授权",
@@ -339,14 +374,14 @@
       ],
       "verification": {
         "result": "metadata-verified",
-        "method": "isolated-installed-google-chrome",
-        "attemptedAt": "2026-11-06T06:18:03.471Z",
+        "method": "github-git-blobs-and-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T11:57:41.679Z",
         "httpStatus": 200,
-        "scope": "readme-only"
+        "scope": "Matched v1.4.5, current project documentation, the cover and six creator-published images for the two new holiday skins to their Git blobs."
       },
       "evidence": {
-        "path": "content/research/2026-11-06/crosspet.json",
-        "sha256": "49c66155bae837e1594c976cff4f89d20f3b0ae4b898bdfc037577ca18a0b815",
+        "path": "content/research/2026-12-26/crosspet-v145-two-holiday-skin-originals.json",
+        "sha256": "e261c9b958e40c576f6216fdb98aac5b53ce0f1480fd27bcb1bec0789b2d643d",
         "kind": "browser-metadata-extract"
       }
     },
@@ -48098,6 +48133,11 @@
           "role": "artwork-terms",
           "title": "CC BY-NC-SA 4.0",
           "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        },
+        {
+          "role": "creator-original-gallery",
+          "title": "遇见橘子 · 双曜原图与授权",
+          "url": "https://github.com/Yujianjuzi/Gemini/blob/07756b7396540c2d828627f9acd7c5b0592f4b7b/README.md"
         }
       ],
       "verification": {
@@ -258405,6 +258445,96 @@
         "path": "content/research/2026-12-26/adui1hao-dragon-rice-meme.json",
         "sha256": "c016d61956c4704c9ebf4b10d45666c80f21a778b38585097f2220acfc82654b",
         "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "yujianjuzi-shuangyao-originals",
+      "category": "sources",
+      "title": {
+        "zh": "双曜 · Gemini 作者原图",
+        "en": "Shuangyao · Gemini creator originals",
+        "ja": "双曜・Gemini 作者の原画"
+      },
+      "url": "https://github.com/Yujianjuzi/Gemini/blob/07756b7396540c2d828627f9acd7c5b0592f4b7b/README.md",
+      "publisher": "遇見橘子Juzi",
+      "summary": {
+        "zh": "遇见橘子公开了双曜的星空长衣摆初版和三色飘带第二版。七张 PNG 包括标准三视图、萌化三视图和最高 3840 × 2160 的综合设定图。",
+        "en": "Yujianjuzi published a starfield first edition and a tricolor-ribbon second edition. The seven PNGs include standard and chibi turnarounds and a 3840 × 2160 design sheet.",
+        "ja": "遇见橘子が星空模様の初版と三色のリボンを取り入れた第2版を公開。PNG 7点に標準・ちびの三面図と 3840 × 2160 の設定画を収録。"
+      },
+      "rights": {
+        "zh": "作者将原图列入双曜图集，许可范围为其有权授予的美术。采用 CC BY-NC-SA 4.0：保留遇见橘子署名与原作链接，非商业使用，改编需标明修改并按相同方式共享。带 Gemini 品牌标识的初版横图提供作者原图链接。预览仅等比缩放、留白并转换格式。",
+        "en": "The creator lists these images in the Shuangyao gallery and licenses the artwork rights they hold under CC BY-NC-SA 4.0. Credit Yujianjuzi and link the original, use noncommercially, and mark changes and share adaptations alike. The first-edition sheet with the Gemini wordmark links to the author’s original. Previews are scaled proportionally, padded, and converted.",
+        "ja": "作者は双曜の画像集に各作品を掲載し、許諾できる美術を CC BY-NC-SA 4.0 で公開。遇见橘子の表示と原作リンクを保ち、非商用で利用し、改変は明記して同一条件で共有してください。Gemini のロゴを含む初版横長設定画は作者の原画へ案内します。プレビューは等比リサイズ、余白追加、形式変換のみです。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": null,
+      "publicationDateBasis": "unknown",
+      "relations": [
+        {
+          "role": "character-settings",
+          "title": "双曜 · 角色设定",
+          "url": "https://github.com/Yujianjuzi/Gemini/blob/07756b7396540c2d828627f9acd7c5b0592f4b7b/%E8%A7%92%E8%89%B2%E8%AE%BE%E5%AE%9A.md"
+        },
+        {
+          "role": "artwork-terms",
+          "title": "双曜 · CC BY-NC-SA 4.0",
+          "url": "https://github.com/Yujianjuzi/Gemini/blob/07756b7396540c2d828627f9acd7c5b0592f4b7b/LICENSE.md"
+        },
+        {
+          "role": "creator-original",
+          "title": "第二版全身立绘",
+          "url": "https://github.com/Yujianjuzi/Gemini/blob/07756b7396540c2d828627f9acd7c5b0592f4b7b/%E7%BE%8E%E6%9C%AF%E8%B5%84%E6%BA%90/2026-11-04-%E7%AC%AC%E4%BA%8C%E7%89%88/%E5%85%A8%E8%BA%AB%E7%AB%8B%E7%BB%98.png"
+        },
+        {
+          "role": "creator-original",
+          "title": "第二版标准三视图",
+          "url": "https://github.com/Yujianjuzi/Gemini/blob/07756b7396540c2d828627f9acd7c5b0592f4b7b/%E7%BE%8E%E6%9C%AF%E8%B5%84%E6%BA%90/2026-11-04-%E7%AC%AC%E4%BA%8C%E7%89%88/%E6%A0%87%E5%87%86%E4%B8%89%E8%A7%86%E5%9B%BE.png"
+        },
+        {
+          "role": "creator-original",
+          "title": "第二版萌化三视图",
+          "url": "https://github.com/Yujianjuzi/Gemini/blob/07756b7396540c2d828627f9acd7c5b0592f4b7b/%E7%BE%8E%E6%9C%AF%E8%B5%84%E6%BA%90/2026-11-04-%E7%AC%AC%E4%BA%8C%E7%89%88/%E8%90%8C%E5%8C%96%E4%B8%89%E8%A7%86%E5%9B%BE.png"
+        },
+        {
+          "role": "creator-original",
+          "title": "初版全身立绘",
+          "url": "https://github.com/Yujianjuzi/Gemini/blob/07756b7396540c2d828627f9acd7c5b0592f4b7b/%E7%BE%8E%E6%9C%AF%E8%B5%84%E6%BA%90/2026-10-26-%E5%88%9D%E7%89%88/%E5%85%A8%E8%BA%AB%E7%AB%8B%E7%BB%98.png"
+        },
+        {
+          "role": "creator-original",
+          "title": "初版星空综合设定图",
+          "url": "https://github.com/Yujianjuzi/Gemini/blob/07756b7396540c2d828627f9acd7c5b0592f4b7b/%E7%BE%8E%E6%9C%AF%E8%B5%84%E6%BA%90/2026-10-26-%E5%88%9D%E7%89%88/%E6%98%9F%E7%A9%BA%E7%BB%BC%E5%90%88%E8%AE%BE%E5%AE%9A%E5%9B%BE.png"
+        },
+        {
+          "role": "creator-original",
+          "title": "初版三视图与细节设定",
+          "url": "https://github.com/Yujianjuzi/Gemini/blob/07756b7396540c2d828627f9acd7c5b0592f4b7b/%E7%BE%8E%E6%9C%AF%E8%B5%84%E6%BA%90/2026-10-26-%E5%88%9D%E7%89%88/%E4%B8%89%E8%A7%86%E5%9B%BE%E4%B8%8E%E7%BB%86%E8%8A%82%E8%AE%BE%E5%AE%9A.png"
+        },
+        {
+          "role": "creator-original",
+          "title": "初版横版综合设定图",
+          "url": "https://github.com/Yujianjuzi/Gemini/blob/07756b7396540c2d828627f9acd7c5b0592f4b7b/%E7%BE%8E%E6%9C%AF%E8%B5%84%E6%BA%90/2026-10-26-%E5%88%9D%E7%89%88/%E6%A8%AA%E7%89%88%E7%BB%BC%E5%90%88%E8%AE%BE%E5%AE%9A%E5%9B%BE.png"
+        },
+        {
+          "role": "creator-video",
+          "title": "遇見橘子Juzi · Gemini 娘化二創形象",
+          "url": "https://www.bilibili.com/video/BV1tPx968Ejb/"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-26/yujianjuzi-shuangyao-two-editions.json",
+        "sha256": "4ae1cb4400e889cf35e0a0b51142490442780af5289ce5b7bd33564e78d13fd2",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "github-git-blobs-and-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T11:57:41.641Z",
+        "httpStatus": 200,
+        "scope": "Matched both dated editions, seven complete PNG files, decoded dimensions and the author’s artwork license to the pinned repository."
       }
     }
   ],
