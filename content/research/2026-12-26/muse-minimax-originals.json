@@ -1,0 +1,1080 @@
+{
+  "repository": "fuzhu-ai-chan/ai-chan-designs",
+  "commit": "874d3e4feff948e115680020245dbe70b9fcb577",
+  "tree": "8b13773acab11c778ae5c756ae948ea124c20f5a",
+  "publisher": "甶丶",
+  "profile": "https://space.bilibili.com/1758596086",
+  "method": "isolated-headless-google-chrome-and-public-github-api",
+  "reviewedAt": "2026-12-26",
+  "license": "CC BY-NC-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "initialCommit": "8ab02ec9823d9da92b5616452c3e84d86f5aa8db",
+  "treeEvidence": [
+    {
+      "url": "https://api.github.com/repos/fuzhu-ai-chan/ai-chan-designs/git/trees/8b13773acab11c778ae5c756ae948ea124c20f5a?recursive=1",
+      "truncated": false,
+      "sha256": "3a43f6372f9021b01bf70dd02900e65ed005ac32049c0eed16a09266ae250587",
+      "observedAt": "2026-12-26T06:43:20.915Z"
+    },
+    {
+      "url": "https://api.github.com/repos/fuzhu-ai-chan/ai-chan-designs/git/trees/8ab02ec9823d9da92b5616452c3e84d86f5aa8db?recursive=1",
+      "truncated": false,
+      "sha256": "38812161599afd739033ed7a30f8428b302676c68c73083bf74e1f13655ac26a",
+      "observedAt": "2026-12-26T06:45:31.209Z"
+    }
+  ],
+  "processing": "Inspected the complete Muse and MiniMax folders and the separately credited Muse holiday illustration. Decoded each PNG in headless Chrome. Width, height and file length were checked against the original bytes. Each byte stream was matched to its pinned Git blob. Initial paths refer only to identical blobs in the earlier tree. No edits, previews or new download packs.",
+  "terms": {
+    "artwork": "版权与授权.md",
+    "scope": "L9-L20",
+    "attribution": "L64-L89",
+    "holiday": "限定皮肤区/README.md",
+    "holidayLines": "L4-L8"
+  },
+  "documents": [
+    {
+      "path": "_md5.txt",
+      "bytes": 62508,
+      "sha256": "c5a92f6a5cae6ac11eb85707f14f6c566aa68b38b3474a3c270e6ad9101146e7",
+      "gitBlobSha": "e3a57749d4e0899ffa37709e32eb3927af88a72d",
+      "observedAt": "2026-12-26T06:43:30.428Z",
+      "httpStatus": 200
+    },
+    {
+      "path": "_清单.json",
+      "bytes": 158054,
+      "sha256": "c85760046652abe9bdd82a6938d210fe4a27e1d540ca42164e997f21b22909f6",
+      "gitBlobSha": "e130eb210100799e4670c3c181a499234b957450",
+      "observedAt": "2026-12-26T06:43:30.405Z",
+      "httpStatus": 200
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 144523,
+      "sha256": "ffac9ef5a9e2c87a59c9502a387cce0d9d5dd3b05acddbe16da6b0991c53f5b9",
+      "gitBlobSha": "01574e800ad94e91344c133b6e51b91de9741950",
+      "observedAt": "2026-12-26T06:43:27.397Z",
+      "httpStatus": 200
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 19018,
+      "sha256": "600ca4e25fe11762b75a97e714707fab48bb778374e92d24c6ca068791661c11",
+      "gitBlobSha": "baee873b679e36a4123c83b8a29e0fb17fad14eb",
+      "observedAt": "2026-12-26T06:43:27.893Z",
+      "httpStatus": 200
+    },
+    {
+      "path": "README.md",
+      "bytes": 23312,
+      "sha256": "9c6af9daec27b0c45688af8acdaf8517a05dd64705050b31558418df0eb479fc",
+      "gitBlobSha": "3d48d0e9e419e6766e539657a36e4cf1d40fc4f0",
+      "observedAt": "2026-12-26T06:43:27.414Z",
+      "httpStatus": 200
+    },
+    {
+      "path": "版权与授权.md",
+      "bytes": 9917,
+      "sha256": "df80304216648257b52680fbefd4713d322467a8a6bc234690b273100fa368ed",
+      "gitBlobSha": "f9b84c1e119418a5abc6d60e31cc756eda4dfe0e",
+      "observedAt": "2026-12-26T06:43:26.288Z",
+      "httpStatus": 200
+    },
+    {
+      "path": "角色/minimax/设定.md",
+      "bytes": 5925,
+      "sha256": "eb482a9dd8678420504a5e08e1c12703b325fdb10245fe9a729c1c02f51ec3f7",
+      "gitBlobSha": "6337303f046824fc5c3a1a9487df247ac1b445e4",
+      "observedAt": "2026-12-26T06:43:26.395Z",
+      "httpStatus": 200
+    },
+    {
+      "path": "角色/muse/设定.md",
+      "bytes": 6550,
+      "sha256": "1de9df00370a5d6c668284dd66d3974378eca8146a3be45e6f95096e4d29a2db",
+      "gitBlobSha": "d3fff3e67466e2c4163154cc223d3bacfcb5c731",
+      "observedAt": "2026-12-26T06:43:24.031Z",
+      "httpStatus": 200
+    },
+    {
+      "path": "限定皮肤区/README.md",
+      "bytes": 1871,
+      "sha256": "62d80e0fdc18f411d61dd1a43c31dfe1ff3a832575d0e35055a233c0fc6d680f",
+      "gitBlobSha": "c97c7b3f109e1bc0cc0b817662697484b1f77947",
+      "observedAt": "2026-12-26T06:43:27.115Z",
+      "httpStatus": 200
+    }
+  ],
+  "sets": [
+    {
+      "key": "muse",
+      "characterId": "fuh-muse-dual-forms",
+      "characterSource": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/muse/%E8%AE%BE%E5%AE%9A.md",
+      "notes": "角色/muse/设定.md",
+      "grantLine": "L3",
+      "markers": "L11-L19",
+      "usage": "link-only",
+      "editions": [
+        {
+          "id": "current",
+          "resourceId": "fuh-muse-dual-forms-original",
+          "resourceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/muse/%E8%AE%BE%E5%AE%9A.md",
+          "priorEvidence": {
+            "path": "content/research/2026-11-27/fuh-muse-dual-forms-original.json",
+            "sha256": "b7c16900abee6884dad44c1c51873944bc8ad4e4c59341bd867f8036891ba3b1",
+            "kind": "browser-metadata-extract"
+          },
+          "authority": "角色/muse/设定.md",
+          "lines": "L27-L54",
+          "files": [
+            {
+              "path": "角色/muse/01_立绘/muse a glimmer.png",
+              "bytes": 1167879,
+              "sha256": "f918af404e8adf1b9aaf8162180bcb5c4709f5f4b49e7d65fd7cd7286114450d",
+              "gitBlobSha": "cdd141461e77669e3ac93a91cbf594219813d48d",
+              "observedAt": "2026-12-26T06:43:48.748Z",
+              "httpStatus": 200,
+              "width": 1344,
+              "height": 1792,
+              "format": "png",
+              "kind": "portrait",
+              "variant": "fantasy",
+              "label": {
+                "zh": "Glimmer",
+                "en": "Glimmer",
+                "ja": "Glimmer"
+              },
+              "line": 40,
+              "initialPath": "角色/muse/01_立绘/muse a glimmer.png",
+              "page": 1
+            },
+            {
+              "path": "角色/muse/01_立绘/muse a ember.png",
+              "bytes": 1893025,
+              "sha256": "2081e6799a782e36135cb6d85a49e176de5e3fb83c583f876189b62a8293f1ea",
+              "gitBlobSha": "e157eec40b6ade91b4325abe261472ff69cef877",
+              "observedAt": "2026-12-26T06:43:48.532Z",
+              "httpStatus": 200,
+              "width": 1344,
+              "height": 1792,
+              "format": "png",
+              "kind": "portrait",
+              "variant": "fantasy",
+              "label": {
+                "zh": "Ember",
+                "en": "Ember",
+                "ja": "Ember"
+              },
+              "line": 41,
+              "page": 2
+            },
+            {
+              "path": "角色/muse/01_立绘/muse a spark.png",
+              "bytes": 1824233,
+              "sha256": "3c8e3318b175562eac954b7e028c623df6d862ced042ead92adfc5322d92cff7",
+              "gitBlobSha": "3bbf28e3e51213588598064012f7b689dd696846",
+              "observedAt": "2026-12-26T06:43:50.079Z",
+              "httpStatus": 200,
+              "width": 1344,
+              "height": 1792,
+              "format": "png",
+              "kind": "portrait",
+              "variant": "fantasy",
+              "label": {
+                "zh": "Spark",
+                "en": "Spark",
+                "ja": "Spark"
+              },
+              "line": 42,
+              "initialPath": "角色/muse/01_立绘/muse a spark.png",
+              "page": 3
+            },
+            {
+              "path": "角色/muse/01_立绘/muse a wonder.png",
+              "bytes": 1991583,
+              "sha256": "e1763e902e62979efb40d86d6235120155173c84fab8a714762f3d21d5da99af",
+              "gitBlobSha": "3496caa56a1bf10c440aa3e2555fe909dea4a690",
+              "observedAt": "2026-12-26T06:43:49.697Z",
+              "httpStatus": 200,
+              "width": 1344,
+              "height": 1792,
+              "format": "png",
+              "kind": "portrait",
+              "variant": "fantasy",
+              "label": {
+                "zh": "Wonder Full",
+                "en": "Wonder Full",
+                "ja": "Wonder Full"
+              },
+              "line": 43,
+              "page": 4
+            },
+            {
+              "path": "角色/muse/02_三视图/muse 三视图 奇幻.png",
+              "bytes": 2076885,
+              "sha256": "b2cb75501c7eb0d3baaf66e0d5400584f15b40bd2c2ff6b21ec41aee41e47be1",
+              "gitBlobSha": "aa8048254b907de861b5ba74b13dd45ece0911a1",
+              "observedAt": "2026-12-26T06:43:53.030Z",
+              "httpStatus": 200,
+              "width": 2640,
+              "height": 1620,
+              "format": "png",
+              "kind": "views",
+              "variant": "fantasy",
+              "label": {
+                "zh": "三视图",
+                "en": "Turnaround",
+                "ja": "三面図"
+              },
+              "line": 48,
+              "initialPath": "角色/muse/02_三视图/muse 三视图 奇幻.png",
+              "page": 5
+            },
+            {
+              "path": "角色/muse/04_Q版/muse Q版 a.png",
+              "bytes": 1674767,
+              "sha256": "d25e1b113f63e84b39f9dc7406c3f657fe75f6680ed04fa0a7dcb38f2bbc1e56",
+              "gitBlobSha": "f1e21516d4b66bc2880c335045d6c6d48b0242a8",
+              "observedAt": "2026-12-26T06:43:54.206Z",
+              "httpStatus": 200,
+              "width": 1216,
+              "height": 1293,
+              "format": "png",
+              "kind": "chibi",
+              "variant": "fantasy",
+              "label": {
+                "zh": "Q 版",
+                "en": "Chibi",
+                "ja": "ちびキャラ"
+              },
+              "line": 51,
+              "initialPath": "角色/muse/04_Q版/muse Q版 a.png",
+              "page": 6
+            },
+            {
+              "path": "角色/muse/05_头像/muse 头像 a.png",
+              "bytes": 2041174,
+              "sha256": "a77a750ea88327ca9ca2bc094a86f3309ffad0ad5a81918b5a3a64cac3f3092b",
+              "gitBlobSha": "782ac55090fffb3d20451576098b518170fbc818",
+              "observedAt": "2026-12-26T06:43:57.752Z",
+              "httpStatus": 200,
+              "width": 1254,
+              "height": 1254,
+              "format": "png",
+              "kind": "avatar",
+              "variant": "fantasy",
+              "label": {
+                "zh": "头像",
+                "en": "Avatar",
+                "ja": "アイコン"
+              },
+              "line": 53,
+              "initialPath": "角色/muse/05_头像/muse 头像 a.png",
+              "page": 7
+            },
+            {
+              "path": "角色/muse/01_立绘/muse b glimmer.png",
+              "bytes": 916765,
+              "sha256": "19a075293429310ad1a35a97ab59185a1f26d6fa0bdc12c2f122c90b72e1b277",
+              "gitBlobSha": "29bbf715add13a2068fee9532c9b125538704b6b",
+              "observedAt": "2026-12-26T06:43:51.396Z",
+              "httpStatus": 200,
+              "width": 1344,
+              "height": 1792,
+              "format": "png",
+              "kind": "portrait",
+              "variant": "tech",
+              "label": {
+                "zh": "Glimmer",
+                "en": "Glimmer",
+                "ja": "Glimmer"
+              },
+              "line": 44,
+              "initialPath": "角色/muse/01_立绘/muse b glimmer.png",
+              "page": 8
+            },
+            {
+              "path": "角色/muse/01_立绘/muse b ember.png",
+              "bytes": 1504774,
+              "sha256": "bbd7cc2e73872950b52bb3a297077db84f499cea7d055b319dfe78e2ceb2de8c",
+              "gitBlobSha": "04367255198af0c5fd6ab7ef8fb5d3d2ea371020",
+              "observedAt": "2026-12-26T06:43:52.281Z",
+              "httpStatus": 200,
+              "width": 1344,
+              "height": 1792,
+              "format": "png",
+              "kind": "portrait",
+              "variant": "tech",
+              "label": {
+                "zh": "Ember",
+                "en": "Ember",
+                "ja": "Ember"
+              },
+              "line": 45,
+              "page": 9
+            },
+            {
+              "path": "角色/muse/01_立绘/muse b spark.png",
+              "bytes": 1520991,
+              "sha256": "4295f9d163f64601d801adb317fee28748a6f6f98c2b24d99bd0fff7ecb63119",
+              "gitBlobSha": "f5f701c892735a29deeec8b6bf611908fc159a3f",
+              "observedAt": "2026-12-26T06:43:51.592Z",
+              "httpStatus": 200,
+              "width": 1344,
+              "height": 1792,
+              "format": "png",
+              "kind": "portrait",
+              "variant": "tech",
+              "label": {
+                "zh": "Spark",
+                "en": "Spark",
+                "ja": "Spark"
+              },
+              "line": 46,
+              "initialPath": "角色/muse/01_立绘/muse b spark.png",
+              "page": 10
+            },
+            {
+              "path": "角色/muse/01_立绘/muse b wonder.png",
+              "bytes": 1662110,
+              "sha256": "6c6e0da3e792045a700792aa73500c6ea0d59bad391bd316d8f3621759ca59a2",
+              "gitBlobSha": "a8a0bcb26b7d6591d3b66885b76f70bb779b8842",
+              "observedAt": "2026-12-26T06:43:52.675Z",
+              "httpStatus": 200,
+              "width": 1344,
+              "height": 1792,
+              "format": "png",
+              "kind": "portrait",
+              "variant": "tech",
+              "label": {
+                "zh": "Wonder Full",
+                "en": "Wonder Full",
+                "ja": "Wonder Full"
+              },
+              "line": 47,
+              "page": 11
+            },
+            {
+              "path": "角色/muse/02_三视图/muse 三视图 科技.png",
+              "bytes": 1640269,
+              "sha256": "574492be7e773d09bb5ff80ebc98b7b2bd62a281f20a3ac38cf5216907bb4d89",
+              "gitBlobSha": "8ab5b4f7d79418e63a2b061fcccbef851a16b77c",
+              "observedAt": "2026-12-26T06:43:53.583Z",
+              "httpStatus": 200,
+              "width": 2640,
+              "height": 1620,
+              "format": "png",
+              "kind": "views",
+              "variant": "tech",
+              "label": {
+                "zh": "三视图",
+                "en": "Turnaround",
+                "ja": "三面図"
+              },
+              "line": 49,
+              "initialPath": "角色/muse/02_三视图/muse 三视图 科技.png",
+              "page": 12
+            },
+            {
+              "path": "角色/muse/04_Q版/muse Q版 b.png",
+              "bytes": 1443775,
+              "sha256": "3d4736be061dce0d72d1c0b23aff01f4a878957ac303f1620b33b64aa6e733d6",
+              "gitBlobSha": "b6188c0d059c61aeb8b9726c299bd3b7f81b18cf",
+              "observedAt": "2026-12-26T06:43:56.964Z",
+              "httpStatus": 200,
+              "width": 1143,
+              "height": 1376,
+              "format": "png",
+              "kind": "chibi",
+              "variant": "tech",
+              "label": {
+                "zh": "Q 版",
+                "en": "Chibi",
+                "ja": "ちびキャラ"
+              },
+              "line": 52,
+              "initialPath": "角色/muse/04_Q版/muse Q版 b.png",
+              "page": 13
+            },
+            {
+              "path": "角色/muse/05_头像/muse 头像 b.png",
+              "bytes": 1782497,
+              "sha256": "8a07b872481fda819df382aed89ba2e710c7f90d1ef324836d350be344482486",
+              "gitBlobSha": "ff817d6f6ade4f0b515c60b06007f57f0693e404",
+              "observedAt": "2026-12-26T06:43:58.229Z",
+              "httpStatus": 200,
+              "width": 1254,
+              "height": 1254,
+              "format": "png",
+              "kind": "avatar",
+              "variant": "tech",
+              "label": {
+                "zh": "头像",
+                "en": "Avatar",
+                "ja": "アイコン"
+              },
+              "line": 54,
+              "initialPath": "角色/muse/05_头像/muse 头像 b.png",
+              "page": 14
+            },
+            {
+              "path": "角色/muse/03_补充设定/muse 补充设定.png",
+              "bytes": 1869134,
+              "sha256": "c6036193447414c7c06a0b3cf02ea2a0795b8671a93c56b9e03abb9669d32a1c",
+              "gitBlobSha": "75ca1f36702c6e65176890ca7d25c7450e170cc5",
+              "observedAt": "2026-12-26T06:43:58.916Z",
+              "httpStatus": 200,
+              "width": 2600,
+              "height": 1720,
+              "format": "png",
+              "kind": "notes",
+              "variant": null,
+              "label": {
+                "zh": "补充设定",
+                "en": "Design notes",
+                "ja": "補足設定"
+              },
+              "line": 50,
+              "page": 15
+            }
+          ]
+        },
+        {
+          "id": "early",
+          "resourceId": "fuh-muse-ember-wonder-december-revision",
+          "resourceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/85dffe9c8b107f06c80d08f1ff82c008647fda44/%E8%A7%92%E8%89%B2/muse/03_%E8%A1%A5%E5%85%85%E8%AE%BE%E5%AE%9A/muse%20%E8%A1%A5%E5%85%85%E8%AE%BE%E5%AE%9A.png",
+          "priorEvidence": {
+            "path": "content/research/2026-12-22/fuh-muse-ember-wonder-december-revision.json",
+            "kind": "browser-metadata-extract",
+            "sha256": "62fd4c816566fb7a4cd9da412b2b5a8d02a8a943ee4c259e89afba573cebd22c"
+          },
+          "authority": "CHANGELOG.md",
+          "lines": "L194-L202",
+          "files": [
+            {
+              "path": "角色/muse/06_旧版Ember与Wonder归档_1220/muse a ember_旧版_1126.png",
+              "bytes": 1545641,
+              "sha256": "81aa08dcf78d77c62027eb03077875d94001d7fedde97d54dc95e2776faae063",
+              "gitBlobSha": "7f9c1e1cd9915e07bd5e2ee1c897480ade680209",
+              "observedAt": "2026-12-26T06:43:59.146Z",
+              "httpStatus": 200,
+              "width": 1344,
+              "height": 1792,
+              "format": "png",
+              "kind": "portrait",
+              "variant": "fantasy",
+              "label": {
+                "zh": "Ember",
+                "en": "Ember",
+                "ja": "Ember"
+              },
+              "line": 55,
+              "initialPath": "角色/muse/01_立绘/muse a ember.png",
+              "page": 16
+            },
+            {
+              "path": "角色/muse/06_旧版Ember与Wonder归档_1220/muse a wonder_旧版_1126.png",
+              "bytes": 2375543,
+              "sha256": "bb63a4ffd48f33b08f408673a74c4b1c0bf3cf352d0b52669a1b10e5522c546e",
+              "gitBlobSha": "54dbbbac2dc097ffba1bf2bbc0bfc6d1c7a46ab1",
+              "observedAt": "2026-12-26T06:43:59.654Z",
+              "httpStatus": 200,
+              "width": 1344,
+              "height": 1792,
+              "format": "png",
+              "kind": "portrait",
+              "variant": "fantasy",
+              "label": {
+                "zh": "Wonder Full",
+                "en": "Wonder Full",
+                "ja": "Wonder Full"
+              },
+              "line": 57,
+              "initialPath": "角色/muse/01_立绘/muse a wonder.png",
+              "page": 17
+            },
+            {
+              "path": "角色/muse/06_旧版Ember与Wonder归档_1220/muse b ember_旧版_1126.png",
+              "bytes": 821026,
+              "sha256": "1cff060260bb945462969b7cb5a4e08773b2fbb439cc4ba671831e5c5c42db67",
+              "gitBlobSha": "2c82a39908c137822548a547647463aa1e272523",
+              "observedAt": "2026-12-26T06:44:01.730Z",
+              "httpStatus": 200,
+              "width": 1344,
+              "height": 1792,
+              "format": "png",
+              "kind": "portrait",
+              "variant": "tech",
+              "label": {
+                "zh": "Ember",
+                "en": "Ember",
+                "ja": "Ember"
+              },
+              "line": 56,
+              "initialPath": "角色/muse/01_立绘/muse b ember.png",
+              "page": 18
+            },
+            {
+              "path": "角色/muse/06_旧版Ember与Wonder归档_1220/muse b wonder_旧版_1126.png",
+              "bytes": 1958863,
+              "sha256": "452ba4f832d146656adfd8f9b307747e75d106e0ad6ba3a80070ee3468a93410",
+              "gitBlobSha": "de4a5df6d1e395d7ad2a2eaccae83df959680eb1",
+              "observedAt": "2026-12-26T06:44:02.056Z",
+              "httpStatus": 200,
+              "width": 1344,
+              "height": 1792,
+              "format": "png",
+              "kind": "portrait",
+              "variant": "tech",
+              "label": {
+                "zh": "Wonder Full",
+                "en": "Wonder Full",
+                "ja": "Wonder Full"
+              },
+              "line": 58,
+              "initialPath": "角色/muse/01_立绘/muse b wonder.png",
+              "page": 19
+            },
+            {
+              "path": "角色/muse/06_旧版Ember与Wonder归档_1220/muse 补充设定_旧版_1126.png",
+              "bytes": 2097845,
+              "sha256": "9649f2b2b05984ab01794c951d2a9fc37c5f9c392b0ca86917783d7d9dd6b39a",
+              "gitBlobSha": "276156c1489828ec57af05c760b167974c97ddd3",
+              "observedAt": "2026-12-26T06:44:02.250Z",
+              "httpStatus": 200,
+              "width": 2600,
+              "height": 1720,
+              "format": "png",
+              "kind": "notes",
+              "variant": null,
+              "label": {
+                "zh": "补充设定",
+                "en": "Design notes",
+                "ja": "補足設定"
+              },
+              "line": 59,
+              "initialPath": "角色/muse/03_补充设定/muse 补充设定.png",
+              "page": 20
+            }
+          ]
+        },
+        {
+          "id": "christmas",
+          "resourceId": "fuh-muse-christmas-wish-list",
+          "resourceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/85dffe9c8b107f06c80d08f1ff82c008647fda44/%E9%99%90%E5%AE%9A%E7%9A%AE%E8%82%A4%E5%8C%BA/%E5%9C%A3%E8%AF%9E%E8%8A%82_2026/muse_%E5%9C%A3%E8%AF%9E%E9%99%90%E5%AE%9A_%E5%9C%A3%E5%A4%9C%E7%A4%BC%E5%8D%95%E5%A4%A7%E5%AE%A1%E5%AE%98.png",
+          "priorEvidence": {
+            "path": "content/research/2026-12-22/fuh-muse-christmas-wish-list.json",
+            "kind": "browser-metadata-extract",
+            "sha256": "0f7a7c199bf021dec7255b3be9e25c8bdcd0f783db2480e3b6e32107d21cf3e2"
+          },
+          "authority": "CHANGELOG.md",
+          "lines": "L185-L188",
+          "files": [
+            {
+              "path": "限定皮肤区/圣诞节_2026/muse_圣诞限定_圣夜礼单大审官.png",
+              "bytes": 2378837,
+              "sha256": "caac0b3a768ffbbc4fb671371010476e4b2f5b23f53d73c1f389014a8f3772c0",
+              "gitBlobSha": "5ee662d501096f971c1936962e40285e7aba3275",
+              "observedAt": "2026-12-26T06:44:03.001Z",
+              "httpStatus": 200,
+              "width": 1344,
+              "height": 1792,
+              "format": "png",
+              "kind": "festive",
+              "variant": null,
+              "label": {
+                "zh": "Spark · 圣夜礼单大审官",
+                "en": "Spark · Christmas wish list",
+                "ja": "Spark · 聖夜の願い事リスト"
+              },
+              "page": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "minimax",
+      "characterId": "fuh-minimax-dual-forms",
+      "characterSource": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/minimax/%E8%AE%BE%E5%AE%9A.md",
+      "notes": "角色/minimax/设定.md",
+      "grantLine": "L3",
+      "markers": "L9-L13",
+      "usage": "link-only",
+      "editions": [
+        {
+          "id": "current",
+          "resourceId": "fuh-minimax-dual-forms-original",
+          "resourceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/minimax/%E8%AE%BE%E5%AE%9A.md",
+          "priorEvidence": {
+            "path": "content/research/2026-11-27/fuh-minimax-dual-forms-original.json",
+            "sha256": "e9452bd2595333caceab413913b89e7274e3c72cda9a8eceea5faef50d5a62e9",
+            "kind": "browser-metadata-extract"
+          },
+          "authority": "角色/minimax/设定.md",
+          "lines": "L26-L54",
+          "files": [
+            {
+              "path": "角色/minimax/01_立绘/minimax a 小.png",
+              "bytes": 1148166,
+              "sha256": "c6badea373d2aeed06864adbc99f0b1a09cc0c15728040ae4535483458a5b6c2",
+              "gitBlobSha": "83dc80f61a34f528903a8d6654b7f64b36e353d1",
+              "observedAt": "2026-12-26T06:43:37.994Z",
+              "httpStatus": 200,
+              "width": 1344,
+              "height": 1792,
+              "format": "png",
+              "kind": "small",
+              "variant": "fantasy",
+              "label": {
+                "zh": "小形态立绘",
+                "en": "Small form",
+                "ja": "小型の立ち絵"
+              },
+              "line": 44,
+              "initialPath": "角色/minimax/01_立绘/minimax a 小.png",
+              "page": 1
+            },
+            {
+              "path": "角色/minimax/01_立绘/minimax a 中.png",
+              "bytes": 1567552,
+              "sha256": "135642a973c797cad2990199ccefcc584257e2d165a81b0618582666b6a83ab0",
+              "gitBlobSha": "c910512b039290f9fc4d6cc93f39fc474ec4cc39",
+              "observedAt": "2026-12-26T06:43:37.087Z",
+              "httpStatus": 200,
+              "width": 1344,
+              "height": 1792,
+              "format": "png",
+              "kind": "medium",
+              "variant": "fantasy",
+              "label": {
+                "zh": "中形态立绘",
+                "en": "Medium form",
+                "ja": "中型の立ち絵"
+              },
+              "line": 43,
+              "initialPath": "角色/minimax/01_立绘/minimax a 中.png",
+              "page": 2
+            },
+            {
+              "path": "角色/minimax/01_立绘/minimax a 大.png",
+              "bytes": 1931721,
+              "sha256": "2677d2f1791317695ece0f81839410c8931b5f53c5b97ea9b4d8d7ee3ed62d34",
+              "gitBlobSha": "e35545772e33be8405391d06ff91fbccc00665ff",
+              "observedAt": "2026-12-26T06:43:37.196Z",
+              "httpStatus": 200,
+              "width": 1344,
+              "height": 1792,
+              "format": "png",
+              "kind": "large",
+              "variant": "fantasy",
+              "label": {
+                "zh": "大形态立绘",
+                "en": "Large form",
+                "ja": "大型の立ち絵"
+              },
+              "line": 42,
+              "initialPath": "角色/minimax/01_立绘/minimax a 大.png",
+              "page": 3
+            },
+            {
+              "path": "角色/minimax/02_三视图/minimax 三视图 奇幻.png",
+              "bytes": 2110250,
+              "sha256": "e8684a5478a74a7e52119ae9d90749bc04a7b2c21ef249a140031ea3a0f244c3",
+              "gitBlobSha": "6dc8d57865feae5277b43a74a31a16c90a974ed1",
+              "observedAt": "2026-12-26T06:43:39.226Z",
+              "httpStatus": 200,
+              "width": 2640,
+              "height": 1560,
+              "format": "png",
+              "kind": "views",
+              "variant": "fantasy",
+              "label": {
+                "zh": "三视图",
+                "en": "Turnaround",
+                "ja": "三面図"
+              },
+              "line": 48,
+              "initialPath": "角色/minimax/02_三视图/minimax 三视图 奇幻.png",
+              "page": 4
+            },
+            {
+              "path": "角色/minimax/04_Q版/minimax Q版 a.png",
+              "bytes": 1376783,
+              "sha256": "9793a8ad695cc9b3a54b4dda7db7bdf6f25b35b1f56c4fb93fb45140d84bab26",
+              "gitBlobSha": "562b19a2125b266e61de1bdfe9a795d6a250c394",
+              "observedAt": "2026-12-26T06:43:45.977Z",
+              "httpStatus": 200,
+              "width": 1217,
+              "height": 1293,
+              "format": "png",
+              "kind": "chibi",
+              "variant": "fantasy",
+              "label": {
+                "zh": "Q 版",
+                "en": "Chibi",
+                "ja": "ちびキャラ"
+              },
+              "line": 51,
+              "initialPath": "角色/minimax/04_Q版/minimax Q版 a.png",
+              "page": 5
+            },
+            {
+              "path": "角色/minimax/05_头像/minimax 头像 a.png",
+              "bytes": 1800109,
+              "sha256": "e6ae5a71966645e4ec53540979ffc2c32f3fa35458c8bf3a2fca003400e0af36",
+              "gitBlobSha": "c180d14e9d60faffb3a1c05d26a3844b382a3d98",
+              "observedAt": "2026-12-26T06:43:41.882Z",
+              "httpStatus": 200,
+              "width": 1254,
+              "height": 1254,
+              "format": "png",
+              "kind": "avatar",
+              "variant": "fantasy",
+              "label": {
+                "zh": "头像",
+                "en": "Avatar",
+                "ja": "アイコン"
+              },
+              "line": 53,
+              "initialPath": "角色/minimax/05_头像/minimax 头像 a.png",
+              "page": 6
+            },
+            {
+              "path": "角色/minimax/01_立绘/minimax b 小.png",
+              "bytes": 1081736,
+              "sha256": "76cf37b3c8737374e5c60f2ccecd69dfe361beaa2bc16e84b665919b180f479c",
+              "gitBlobSha": "59188ec379c36fc555179ea146e3230abb367f57",
+              "observedAt": "2026-12-26T06:43:38.949Z",
+              "httpStatus": 200,
+              "width": 1344,
+              "height": 1792,
+              "format": "png",
+              "kind": "small",
+              "variant": "tech",
+              "label": {
+                "zh": "小形态立绘",
+                "en": "Small form",
+                "ja": "小型の立ち絵"
+              },
+              "line": 47,
+              "initialPath": "角色/minimax/01_立绘/minimax b 小.png",
+              "page": 7
+            },
+            {
+              "path": "角色/minimax/01_立绘/minimax b 中.png",
+              "bytes": 1643755,
+              "sha256": "659a33f34e24431c4e3061f89ee336a669ffb2c934e1de9c49e28f158f07a896",
+              "gitBlobSha": "3f23dac606065e653947e0de265b2a9c8e2b78c9",
+              "observedAt": "2026-12-26T06:43:40.528Z",
+              "httpStatus": 200,
+              "width": 1344,
+              "height": 1792,
+              "format": "png",
+              "kind": "medium",
+              "variant": "tech",
+              "label": {
+                "zh": "中形态立绘",
+                "en": "Medium form",
+                "ja": "中型の立ち絵"
+              },
+              "line": 46,
+              "initialPath": "角色/minimax/01_立绘/minimax b 中.png",
+              "page": 8
+            },
+            {
+              "path": "角色/minimax/01_立绘/minimax b 大.png",
+              "bytes": 1842857,
+              "sha256": "47b51fb5388b8f4f8eb1b4b3d95430aedf684535c12e6a621672f7095341961b",
+              "gitBlobSha": "c48fbf77276cadefe0401184c3324ed831dd241c",
+              "observedAt": "2026-12-26T06:43:38.280Z",
+              "httpStatus": 200,
+              "width": 1344,
+              "height": 1792,
+              "format": "png",
+              "kind": "large",
+              "variant": "tech",
+              "label": {
+                "zh": "大形态立绘",
+                "en": "Large form",
+                "ja": "大型の立ち絵"
+              },
+              "line": 45,
+              "initialPath": "角色/minimax/01_立绘/minimax b 大.png",
+              "page": 9
+            },
+            {
+              "path": "角色/minimax/02_三视图/minimax 三视图 科技.png",
+              "bytes": 2188987,
+              "sha256": "da30e739b49139e3cc76384ff675d694e0cc9bb43911aee0c2a2c757a0aa363c",
+              "gitBlobSha": "ee3cccf078774ac7b31d3228d154d05ca0d2a50f",
+              "observedAt": "2026-12-26T06:43:40.073Z",
+              "httpStatus": 200,
+              "width": 2640,
+              "height": 1560,
+              "format": "png",
+              "kind": "views",
+              "variant": "tech",
+              "label": {
+                "zh": "三视图",
+                "en": "Turnaround",
+                "ja": "三面図"
+              },
+              "line": 49,
+              "initialPath": "角色/minimax/02_三视图/minimax 三视图 科技.png",
+              "page": 10
+            },
+            {
+              "path": "角色/minimax/04_Q版/minimax Q版 b.png",
+              "bytes": 1424983,
+              "sha256": "706c3f9e82ce1e0b38e08b28da31a6b8a61cba49d68315a790de4b400e1f4c35",
+              "gitBlobSha": "ee1f987a5deacf40ff6d1058adcea94e5145e061",
+              "observedAt": "2026-12-26T06:43:41.213Z",
+              "httpStatus": 200,
+              "width": 1199,
+              "height": 1312,
+              "format": "png",
+              "kind": "chibi",
+              "variant": "tech",
+              "label": {
+                "zh": "Q 版",
+                "en": "Chibi",
+                "ja": "ちびキャラ"
+              },
+              "line": 52,
+              "initialPath": "角色/minimax/04_Q版/minimax Q版 b.png",
+              "page": 11
+            },
+            {
+              "path": "角色/minimax/05_头像/minimax 头像 b.png",
+              "bytes": 1654014,
+              "sha256": "42b74c080c23ec395727aea1b42706b3bf380d74a9afd530f0232048ad841669",
+              "gitBlobSha": "42337d321ee6eb4a3f83e7fd6a2ddfd8693972f9",
+              "observedAt": "2026-12-26T06:43:42.342Z",
+              "httpStatus": 200,
+              "width": 1254,
+              "height": 1254,
+              "format": "png",
+              "kind": "avatar",
+              "variant": "tech",
+              "label": {
+                "zh": "头像",
+                "en": "Avatar",
+                "ja": "アイコン"
+              },
+              "line": 54,
+              "initialPath": "角色/minimax/05_头像/minimax 头像 b.png",
+              "page": 12
+            },
+            {
+              "path": "角色/minimax/03_补充设定/minimax 补充设定.png",
+              "bytes": 1718351,
+              "sha256": "78540555a60084ea50ca13865a94919ce808414889fc6ff65c42f4052de0899a",
+              "gitBlobSha": "28c262690a909d5fbe3c5090a29cfa9cc4327571",
+              "observedAt": "2026-12-26T06:43:40.269Z",
+              "httpStatus": 200,
+              "width": 2400,
+              "height": 1600,
+              "format": "png",
+              "kind": "notes",
+              "variant": null,
+              "label": {
+                "zh": "补充设定",
+                "en": "Design notes",
+                "ja": "補足設定"
+              },
+              "line": 50,
+              "initialPath": "角色/minimax/03_补充设定/minimax 补充设定.png",
+              "page": 13
+            }
+          ]
+        },
+        {
+          "id": "stickers",
+          "resourceId": "fuh-minimax-chat-stickers",
+          "resourceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/README.md",
+          "priorEvidence": {
+            "path": "content/research/2026-12-14/fuh-minimax-chat-stickers.json",
+            "sha256": "d9d4cd292ca96b735507bd18c9259ab30d64c06c21228f544bc5c2b311b7b293",
+            "kind": "browser-metadata-extract"
+          },
+          "authority": "CHANGELOG.md",
+          "lines": "L507-L509",
+          "files": [
+            {
+              "path": "角色/minimax/06_表情包/01_MiniMax娘_国模要起飞了_五人版.png",
+              "bytes": 2368137,
+              "sha256": "70f8d4e283d3f347b52caedb8ba25ca21f0f1e5635a223b046fe514ab641fa7a",
+              "gitBlobSha": "6cf0aea537cddf097dcdf1d9bb6d03a6093c8c11",
+              "observedAt": "2026-12-26T06:43:43.206Z",
+              "httpStatus": 200,
+              "width": 1672,
+              "height": 941,
+              "format": "png",
+              "kind": "sticker",
+              "variant": null,
+              "label": {
+                "zh": "国模要起飞了 · 五人版",
+                "en": "Five models ready for takeoff",
+                "ja": "5人で飛び立つ準備"
+              },
+              "page": 14
+            },
+            {
+              "path": "角色/minimax/06_表情包/02_MiniMax娘_Q版加载中.png",
+              "bytes": 2336477,
+              "sha256": "a26c1f8be2b173427f9d5db374f4a26c04a8feb8debb099f9e7f97bbd481eb30",
+              "gitBlobSha": "318cec5ce39d5ecbd7bfd4f926a1be5c5c8e286d",
+              "observedAt": "2026-12-26T06:43:43.513Z",
+              "httpStatus": 200,
+              "width": 1269,
+              "height": 1240,
+              "format": "png",
+              "kind": "sticker",
+              "variant": null,
+              "label": {
+                "zh": "Q 版加载中",
+                "en": "Chibi loading",
+                "ja": "ちびキャラ読み込み中"
+              },
+              "page": 15
+            },
+            {
+              "path": "角色/minimax/06_表情包/03_MiniMax娘_闫俊杰是个内行.png",
+              "bytes": 1839839,
+              "sha256": "91c91dcdbc6d0e8efaa2d9abcdd30de8bceb0014dc06905ffd5fc7ee021294f2",
+              "gitBlobSha": "5888fa5dab22345535f3bd844b7f1ad98c997dd3",
+              "observedAt": "2026-12-26T06:43:44.238Z",
+              "httpStatus": 200,
+              "width": 1348,
+              "height": 1167,
+              "format": "png",
+              "kind": "sticker",
+              "variant": null,
+              "label": {
+                "zh": "闫俊杰是个内行",
+                "en": "Yan Junjie knows his stuff",
+                "ja": "闫俊杰はよく分かっている"
+              },
+              "page": 16
+            },
+            {
+              "path": "角色/minimax/06_表情包/04_MiniMax娘_牢外典狱长.png",
+              "bytes": 2650418,
+              "sha256": "d06b8ead85ca57c1578dda1ddff8ec1f128eb6fa95382aba8f96ced3b6a5dfee",
+              "gitBlobSha": "227bd6c6d9de08a7e5134b4a7433afd62ff4267d",
+              "observedAt": "2026-12-26T06:43:44.684Z",
+              "httpStatus": 200,
+              "width": 1536,
+              "height": 1024,
+              "format": "png",
+              "kind": "sticker",
+              "variant": null,
+              "label": {
+                "zh": "牢外典狱长",
+                "en": "The prison warden",
+                "ja": "刑務所長"
+              },
+              "page": 17
+            },
+            {
+              "path": "角色/minimax/06_表情包/05_MiniMax娘_呆滞问号.png",
+              "bytes": 1870156,
+              "sha256": "84b7457072cadef74e9dae3ad5ee8868dc573f1607de5527e1609e9e877db474",
+              "gitBlobSha": "267438353e734fdec3b55d0035c453cc47c77f14",
+              "observedAt": "2026-12-26T06:43:47.847Z",
+              "httpStatus": 200,
+              "width": 1254,
+              "height": 1254,
+              "format": "png",
+              "kind": "sticker",
+              "variant": null,
+              "label": {
+                "zh": "呆滞问号",
+                "en": "Blank stare with a question mark",
+                "ja": "疑問符ときょとん顔"
+              },
+              "page": 18
+            },
+            {
+              "path": "角色/minimax/06_表情包/06_MiniMax娘_震惊瞳孔地震.png",
+              "bytes": 1818599,
+              "sha256": "3956c58047536188f75d4fe5d33c90bb10b43bbd37666d41505bcdd927dcc3c8",
+              "gitBlobSha": "0d8809669b1210f2299b5d67e635ccc50aac1fb9",
+              "observedAt": "2026-12-26T06:43:45.693Z",
+              "httpStatus": 200,
+              "width": 1254,
+              "height": 1254,
+              "format": "png",
+              "kind": "sticker",
+              "variant": null,
+              "label": {
+                "zh": "震惊瞳孔地震",
+                "en": "Wide-eyed shock",
+                "ja": "びっくりして目を見開く"
+              },
+              "page": 19
+            },
+            {
+              "path": "角色/minimax/06_表情包/07_MiniMax娘_H3是个内行.png",
+              "bytes": 1837712,
+              "sha256": "492d0207d6a5c04d67c63baa87d5661be417f255a9e52fd3574ecd5949b89fba",
+              "gitBlobSha": "c2166b7c2767c64f45907b92a0787f6ae141cc2f",
+              "observedAt": "2026-12-26T06:43:46.741Z",
+              "httpStatus": 200,
+              "width": 1348,
+              "height": 1167,
+              "format": "png",
+              "kind": "sticker",
+              "variant": null,
+              "label": {
+                "zh": "H3 是个内行",
+                "en": "H3 knows the ropes",
+                "ja": "H3は事情通"
+              },
+              "page": 20
+            },
+            {
+              "path": "角色/minimax/06_表情包/08_MiniMax娘_H3是个外行.png",
+              "bytes": 1862467,
+              "sha256": "214a4c969db3bfbfd0f17761a071d956aa5487aa9d4ac998eebd37e2b780fb4e",
+              "gitBlobSha": "b572128603d00a2c960c84d13f7e0735308f2ba5",
+              "observedAt": "2026-12-26T06:43:47.036Z",
+              "httpStatus": 200,
+              "width": 1348,
+              "height": 1167,
+              "format": "png",
+              "kind": "sticker",
+              "variant": null,
+              "label": {
+                "zh": "H3 是个外行",
+                "en": "H3 is new to this",
+                "ja": "H3は素人"
+              },
+              "page": 21
+            },
+            {
+              "path": "角色/minimax/06_表情包/09_MiniMax娘_感觉不如小大.png",
+              "bytes": 2002921,
+              "sha256": "b35164af7302bdf1b542b2f41b66aa9465213084be733ceebf74f77f00c0e6cb",
+              "gitBlobSha": "0300654a0699a4ebf1f3ec932622e656b8dccc21",
+              "observedAt": "2026-12-26T06:43:48.494Z",
+              "httpStatus": 200,
+              "width": 1254,
+              "height": 1254,
+              "format": "png",
+              "kind": "sticker",
+              "variant": null,
+              "label": {
+                "zh": "感觉不如小大",
+                "en": "Xiaoda seems better",
+                "ja": "小大にはかなわない気がする"
+              },
+              "page": 22
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

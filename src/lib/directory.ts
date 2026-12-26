@@ -1,5 +1,7 @@
 import { createHash } from 'node:crypto';
 import { albumKeywords } from './pixiv-index';
+import { avatarCard } from './avatar-excerpts';
+import { designByResource } from './artist-editions';
 import emotes from '../../public/generated/doodle-emotes-v1/manifest.json';
 import projectChannels from '../../content/project-video-channels.json';
 import { characters, characterKeywords } from './data';
@@ -32,6 +34,7 @@ export type SearchResult = {
   uploadCoverLabel?: string;
   uploadCoverSource?: string;
   image?: CardImage;
+  avatarDetail?: CardImage & { characterId: string };
   externalCover?: CardImage;
   mediaLabel?: string;
   coverType?: string;
@@ -106,6 +109,7 @@ export function directoryIndex(lang: Locale) {
     by: c.author,
     categories: ['characters'],
     image: portrait(c.id, n.artCredit, lang),
+    avatarDetail: avatarCard(c.id, c.source, lang),
     href: path(`${lang}/characters/${c.id}/`),
     keywords: characterKeywords(c),
     action: c.downloadable
@@ -186,6 +190,8 @@ export function directoryIndex(lang: Locale) {
   }
   for (const r of resources) {
     const image = resourceCover(r, lang);
+    const avatarDetail = !image ? avatarCard(r.id, r.url, lang) : undefined;
+    const edition = designByResource.get(r.id)?.edition;
     const sticker = stickerEntries.get(r.id);
     const rig = rigEntries.get(r.id);
     const comic = comicEntries.get(r.id);
@@ -210,11 +216,13 @@ export function directoryIndex(lang: Locale) {
       href: path(`${lang}/resources/?category=${groups[0]}#${r.id}`),
       keywords: [
         ...Object.values(r.title), r.sourceTitle, r.bvid, r.awemeId && '抖音 Douyin', r.id, r.summary[lang], rig?.format, albumKeywords.get(r.id),
+        ...(edition?.files.flatMap(f => Object.values(f.label)) ?? []),
         comic?.series, comic?.episode && rs.comicEpisode(comic.episode), comic?.sequence && rs.comicSequence(comic.sequence), ...(sticker?.characters ?? []),
         ...(sticker?.tags ?? []).map(tag => rs.stickerTags[tag as keyof typeof rs.stickerTags]),
       ].filter(Boolean).join(' '),
       image,
-      externalCover: image ? undefined : reviewedExternalCover(r.id, r.url, lang),
+      avatarDetail,
+      externalCover: image || avatarDetail ? undefined : reviewedExternalCover(r.id, r.url, lang),
       mediaLabel,
       coverType: r.subtype,
       ranking: r.likes && animationRanks.has(r.id) ? {
@@ -229,12 +237,12 @@ export function directoryIndex(lang: Locale) {
     row.uploadCoverLabel = uploadCoverLabelFor(row.sourceHref, lang);
     row.uploadCoverSource = projectCoverSources.get(row.sourceHref);
     const labels = row.categories.map(c => rs.category[c].title);
-    row.keywords = searchText([row.title, row.by, row.image?.credit ?? row.externalCover?.credit, row.sourceHref, row.keywords, ...labels].join(' '));
+    row.keywords = searchText([row.title, row.by, row.image?.credit ?? row.avatarDetail?.credit ?? row.externalCover?.credit, row.sourceHref, row.keywords, ...labels].join(' '));
   }
   const comicOrder = (row: SearchResult) => comicEntries.get(row.href.split('#').at(-1) ?? '')?.order ?? Number.MAX_SAFE_INTEGER;
   rows.sort((a, b) => categories.indexOf(a.categories[0]) - categories.indexOf(b.categories[0])
     || (a.categories[0] === 'comics' && b.categories[0] === 'comics'
-      ? comicOrder(a) - comicOrder(b) : Number(Boolean(b.image || b.externalCover)) - Number(Boolean(a.image || a.externalCover))));
+      ? comicOrder(a) - comicOrder(b) : Number(Boolean(b.image || b.avatarDetail || b.externalCover)) - Number(Boolean(a.image || a.avatarDetail || a.externalCover))));
   // Show one illustrated entry from each available category when browsing everything.
   const highlights = new Set(categories.filter(c => c !== 'comics').map(c => rows.find(row => row.categories[0] === c && row.image)).filter(row => row !== undefined));
   return [...highlights, ...rows.filter(row => !highlights.has(row))];

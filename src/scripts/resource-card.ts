@@ -28,13 +28,15 @@ export function renderCard(cardTemplate: HTMLTemplateElement, row: CardData, kin
   item.dataset.kind = kind;
   const image = item.querySelector<HTMLImageElement>('.cover-resource')!;
   const credit = item.querySelector<HTMLAnchorElement>('.directory-credit')!;
-  if (row.image) {
+  const picture = row.image ?? row.avatarDetail;
+  if (picture) {
     item.dataset.picture = '';
+    if (row.avatarDetail) item.dataset.avatarExcerpt = row.avatarDetail.characterId;
     item.querySelector('.cover-scene')!.remove();
-    image.src = row.image.src;
+    image.src = picture.src;
     image.hidden = false;
-    credit.href = row.image.source;
-    credit.textContent = row.image.credit;
+    credit.href = picture.source;
+    credit.textContent = picture.credit;
     credit.hidden = false;
   } else {
     if (row.externalCover) {
@@ -73,7 +75,7 @@ export function renderCard(cardTemplate: HTMLTemplateElement, row: CardData, kin
     coverSource.remove();
   }
   const coverTitle = item.querySelector<HTMLElement>('.cover-title')!;
-  coverTitle.hidden = !!row.image;
+  coverTitle.hidden = !!picture;
   coverTitle.textContent = row.title;
   item.querySelector('.cover-category')!.textContent = categoryLabel;
   item.querySelector('.cover-platform')!.textContent = sourcePlatform(row.sourceHref);

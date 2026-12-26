@@ -1,6 +1,9 @@
 import { hasApprovedAvatar } from './usage-policy.mjs';
 import uses from '../../content/reviews/artwork-uses.json';
 import { originalReviews } from './creator-originals';
+import review from '../../content/research/2026-12-26/signed-avatar-directory-review.json';
+import type { Locale } from './i18n';
+import { path } from './paths';
 
 // Keep this intentionally separate from canUse(). A detail has its own review
 // and cannot serve as an archive, a full preview, or a source for editing.
@@ -17,6 +20,37 @@ export const avatarExcerpts = new Map(uses.flatMap(review => {
   }] as const];
 }));
 export type AvatarExcerpt = NonNullable<ReturnType<typeof avatarExcerpts.get>>;
+
+// A resource and its character may point at different files in an older
+// revision. Bind each use to the reviewed URL and the exact signed output.
+const directoryApprovals = new Map(review.bindings.flatMap(binding => {
+  const item = avatarExcerpts.get(binding.characterId);
+  if (!item || item.sourceSha256 !== binding.sha256 || item.output.sha256 !== binding.outputSha256 ||
+      binding.checked.sha256 !== binding.sha256 || binding.current.sha256 !== binding.sha256 ||
+      binding.current.path !== item.source.path || item.termsSha256 !== review.terms.sha256) {
+    throw new Error('Unverified directory avatar for ' + binding.characterId);
+  }
+  return [
+    [binding.characterId, {url:binding.characterSource, item}] as const,
+    [binding.resource, {url:binding.resourceSource, item}] as const,
+  ];
+}));
+
+export function directoryAvatar(id: string, publication: string) {
+  const approval = directoryApprovals.get(id);
+  return approval?.url === publication ? approval.item : undefined;
+}
+
+export function avatarCard(id: string, publication: string, lang: Locale) {
+  const item = directoryAvatar(id, publication);
+  if (!item) return;
+  return {
+    characterId:item.characterId,
+    src:path(item.output.path),
+    source:path(lang + '/characters/' + item.characterId + '/#avatar-detail'),
+    credit:avatarText[lang].label + ' · @' + item.author + ' · ' + review.license,
+  };
+}
 
 export const avatarText = {
   zh: {

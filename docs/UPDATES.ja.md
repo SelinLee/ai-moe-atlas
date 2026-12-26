@@ -4,6 +4,14 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026年12月26日 · 署名付きアイコンと原画の版の比較
+
+キャラクター10件と対応する原作10件に[署名付きアイコンの一部](https://selinlee.github.io/ai-moe-atlas/ja/collection/?q=アイコンの一部)を掲載しました。作者の旧版と現行版でファイルの一致を確認し、確認済みの画像と署名、利用条件へのリンクを維持しました。今回、新たに画像を表示できるようになったファミリーや素材集の追加はありません。
+
+[Muse](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-muse-dual-forms/#creator-gallery) は現行版15枚、初版の保存分5枚、クリスマス限定1枚を収録し、描き直された5組を比較できます。[MiniMax](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-minimax-dual-forms/#creator-set-stickers) は設定画13枚とチャット用スタンプ9枚を収録しました。ファミリー一覧に三面図4枚へのリンクを追加しました。全43枚の SHA-256 を記録し、ブランドのマークの使用条件が未確認のため、作者の原画へのリンクのみを掲載しています。
+
+次回は画像未掲載のファミリーの表紙と作品ごとの許諾を優先し、期日を迎えた作品のいいね数を再確認します。[アイコンの照合](../content/research/2026-12-26/signed-avatar-directory-review.json) · [原画と版の記録](../content/research/2026-12-26/muse-minimax-originals.json)
+
 ### 2026-12-26 · ZipZipPipe 作品集の画像別照合
 
 3作品集の JPEG 全57枚が保存済みの SHA-256 と一致しました。「AI 娘化」では15キャラクターの立ち絵17枚を掲載順に全体表示し、クレジットと非商用の条件を明記しました。CC BY-NC-SA 4.0 の記載は1・2枚目のクジラ娘のみです。Bilibili の2投稿と照合し、9枚は構図が一致、7枚は別バージョンとして参照できます。

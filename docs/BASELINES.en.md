@@ -11,7 +11,7 @@ Collect one existing, traceable image that can be displayed for each AI before e
 <a id="avatar-details"></a>
 ### Credited avatar details
 
-[Browse these ten families](https://selinlee.github.io/ai-moe-atlas/en/models/?state=portrait). Following [甶丶’s avatar and credit terms](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L64-L89), the family index, catalog and character pages show native-pixel details with the original signature below. No marks were erased, no artwork was redrawn or upscaled and no pack was added.
+[Browse these ten families](https://selinlee.github.io/ai-moe-atlas/en/models/?state=portrait). Following [甶丶’s avatar and credit terms](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L64-L89), the family index, catalog, character pages, resource directory and corresponding source entries show native-pixel details with the original signature below. No marks were erased, no artwork was redrawn or upscaled and no pack was added.
 
 | Family and detail | Artist’s avatar · px | Top left (x, y) | Square side · px |
 |---|---|---|---:|

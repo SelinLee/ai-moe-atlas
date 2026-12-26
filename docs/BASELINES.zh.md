@@ -11,7 +11,7 @@
 <a id="avatar-details"></a>
 ### 署名头像局部
 
-[查看这 10 个家族](https://selinlee.github.io/ai-moe-atlas/zh/models/?state=portrait)。依据[甶丶的头像制作与署名说明](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L64-L89)，本站仅在家族、图鉴和详情页展示头像局部。按原像素截取，原署名保留在下方。未去标、重绘或放大，未增加素材包。
+[查看这 10 个家族](https://selinlee.github.io/ai-moe-atlas/zh/models/?state=portrait)。依据[甶丶的头像制作与署名说明](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L64-L89)，本站在家族页、图鉴、角色详情、资源目录和对应的原作条目中展示头像局部。按原像素截取，原署名保留在下方。未去标、重绘或放大，未增加素材包。
 
 | 家族与局部 | 作者头像 · 像素 | 左上角 (x, y) | 正方形边长 |
 |---|---|---|---:|

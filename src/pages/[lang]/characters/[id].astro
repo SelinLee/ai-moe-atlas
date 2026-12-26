@@ -12,6 +12,8 @@ import UploadCoverLink from '../../../components/UploadCoverLink.astro';
 import ReviewedOriginals from '../../../components/ReviewedOriginals.astro';
 import { originalReviews } from '../../../lib/creator-originals';
 import CreatorGallery from '../../../components/CreatorGallery.astro';
+import ArtistEditions from '../../../components/ArtistEditions.astro';
+import { designEditions, designLabels } from '../../../lib/artist-editions';
 import ExpressionGrid from '../../../components/ExpressionGrid.astro';
 import ModelPreview from '../../../components/ModelPreview.astro';
 import { characterModel } from '../../../lib/models';
@@ -32,6 +34,7 @@ const model=characterModel(c.id);
 const portrait=avatarExcerpts.get(c.id);
 const avatar=avatarText[lang];
 const originalReview=originalReviews.get(c.id);
+const designSet=designEditions.get(c.id);
 const galleryPages=fileByCharacter.get(c.id);
 const originalLink={zh:'查看高清原图与授权',en:'Originals and rights',ja:'原寸画像と利用条件'}[lang];
 const relatedRigs=resources.filter(resource=>rigEntries.get(resource.id)?.characterId===c.id);
@@ -56,6 +59,7 @@ const variant=familyEdition?.portraits.find(p=>c.id===familyEdition.characterId+
     {revisionText[lang].related} · {familyEdition.publisher} · {variant.label} →
  </a>}
  {deepseek&&<a class="back-link family-link" href={wu.family}>{ws.family} →</a>}
+ {designSet && <a class="back-link" href="#creator-gallery">{designLabels[lang].title} · {designSet.files.length} ↓</a>}
  {galleryPages && <span>{galleryLabel[lang]} · Pixiv {galleryPages.map((anchor,i) =>
    <>{i>0 && ' / '}<a class="back-link" data-pixiv-index href={galleryLink(lang,anchor)}>#{anchor.split('-').at(-1)} →</a></>
  )}</span>}
@@ -72,7 +76,8 @@ const variant=familyEdition?.portraits.find(p=>c.id===familyEdition.characterId+
  {deepseek&&<WhaleRelations {lang} id={c.id}/>}
  {'observations' in c&&c.observations&&<section class="panel observation-panel"><h2>{b.evidence}</h2><p>{b.evidenceNote}</p><ul class="source-chain">{c.observations.map(o=><li><a href={o.url} target="_blank" rel="noopener noreferrer">{o.title} ↗</a><small>{o.publisher} · {o.reviewedAt}</small></li>)}</ul></section>}
  {relatedRigs.length>0&&<section class="panel related-rigs" data-related-rigs><h2>{resourceText[lang].category.rigs.title}</h2><ul class="source-chain">{relatedRigs.map(r=><li><a href={path(`${lang}/resources/?category=rigs#${r.id}`)}>{r.title[lang]}</a><small>{r.publisher}</small></li>)}</ul></section>}
- {originalReview ? <ReviewedOriginals review={originalReview} {lang}/> : <CreatorGallery id={c.id} lang={lang}/>}
+ {designSet ? <ArtistEditions set={designSet} {lang}/> :
+   originalReview ? <ReviewedOriginals review={originalReview} {lang}/> : <CreatorGallery id={c.id} lang={lang}/>}
  {revision && <ArtworkRevision {lang} {revision}/>}
  {c.downloadable&&<><section class="detail-assets"><div class="section-title"><h2>{s.assets}</h2><span class="license-badge">{usageLabel}</span></div><ExpressionGrid character={c} lang={lang} originals={manifest.source.originals}/></section><section class="panel" id="provenance"><h2>{s.provenance}</h2><p>{manifest.source.rights.terms?.[lang]??s.rightsText}</p><div class="file-links"><a download href={path(`collected/${c.id}/manifest.json`)}>{s.manifest}</a><a download href={path(`collected/${c.id}/source.json`)}>{s.sources}</a></div>{manifest.source.originals.map(o=><div class="lead-item original-file" id={`original-${o.id}`}><div><h3>{o.label[lang]}</h3><p>{s.native}: {o.width} × {o.height} · SHA-256: <code>{o.sha256}</code></p></div><a data-original-file download href={path(o.localPath)}>{s.originalFile} ↓</a><a download href={path(`collected/${c.id}/${o.id}/large-1024.png`)}>{s.large} ↓</a></div>)}<p class="subtle" style="margin:14px 0">{s.upscaleNote}</p><h3>{s.attribution}</h3><pre class="copy-credit" id="credit">{credit}</pre><button class="button secondary" id="copy-credit" data-done={s.copied} data-failed={s.copyFailed}>{s.copy}</button><span id="copy-status" class="status" role="status"></span></section></>}
 </Layout>

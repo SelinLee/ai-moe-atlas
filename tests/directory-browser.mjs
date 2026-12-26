@@ -6,6 +6,7 @@ import { allowsUse, hasApprovedAvatar } from '../src/lib/usage-policy.mjs';
 import assert from 'node:assert/strict';
 const origin = process.env.ATLAS_TEST_URL ?? 'http://127.0.0.1:4322/ai-moe-atlas';
 const reviews = JSON.parse(await readFile('content/reviews/artwork-uses.json', 'utf8'));
+const signed = JSON.parse(await readFile('content/research/2026-12-26/signed-avatar-directory-review.json', 'utf8'));
 const characters = JSON.parse(await readFile('content/characters.json', 'utf8'));
 const contributors = JSON.parse(await readFile('content/community-contributors.json', 'utf8'));
 const {records} = JSON.parse(await readFile('content/resources.json', 'utf8'));
@@ -277,7 +278,8 @@ try {
       const coverTargets = rows.slice(0,30).map(row=>coversByPublication.get(row.sourceHref)).filter(Boolean);
       assert.deepEqual(await results.locator('.upload-cover-link:visible').evaluateAll(links=>links.map(a=>a.href)), coverTargets);
       assert.equal(await results.locator('img[src*="hdslb.com"]').count(),0);
-      const expected = rows.slice(0,30).filter(row=>row.image).map(row=>[row.image.src,row.image.credit,row.image.source]);
+      const expected = rows.slice(0,30).map(row=>row.image ?? row.avatarDetail).filter(Boolean)
+        .map(art=>[art.src,art.credit,art.source]);
       const cards = page.locator('.directory-card[data-picture]');
       assert.deepEqual(await cards.evaluateAll(items=>items.map(item=>[
         item.querySelector('img').getAttribute('src'), item.querySelector('.directory-credit').textContent,
@@ -285,7 +287,7 @@ try {
       ])),expected);
       const defaults = page.locator('.directory-list .directory-card:not([data-picture])');
       assert.equal(await defaults.count(), Math.min(30, rows.length) - expected.length);
-      const expectedFallbacks = rows.slice(0,30).filter(row => !row.image);
+      const expectedFallbacks = rows.slice(0,30).filter(row => !row.image && !row.avatarDetail);
       const fallbacks = await defaults.evaluateAll(cards => cards.map(card => ({
         graphic: card.querySelector('.cover-prop').getAttribute('src'),
         mascot: card.querySelector('.cover-mascot')?.getAttribute('src'),
@@ -314,6 +316,25 @@ try {
     for (const row of index.filter(row=>row.categories.includes('characters') && row.image)) {
       const id = row.href.split('/').at(-2);
       assert.ok(allowsUse(reviews,id,'featured'),id);
+    }
+    const signedRows = index.filter(row=>row.avatarDetail);
+    assert.equal(signedRows.length, 2 * signed.bindings.length);
+    for (const binding of signed.bindings) {
+      const id = binding.characterId;
+      const review = reviews.find(r => r.characterId === id);
+      assert.ok(hasApprovedAvatar(review));
+      const matches = signedRows.filter(row=>row.avatarDetail.characterId===id);
+      assert.equal(matches.length,2);
+      assert.ok(matches.some(r=>r.href.endsWith('/characters/'+id+'/') && r.sourceHref===binding.characterSource));
+      assert.ok(matches.some(r=>r.href.endsWith('#'+binding.resource) && r.sourceHref===binding.resourceSource));
+      for (const row of matches) {
+        assert.equal(row.image,undefined);
+        assert.equal(row.externalCover,undefined);
+        assert.equal(row.avatarDetail.src, new URL(origin + '/' + review.avatarExcerpt.output.path).pathname);
+        assert.equal(row.avatarDetail.source, new URL(root + '/characters/' + id + '/#avatar-detail').pathname + '#avatar-detail');
+        assert.ok(row.avatarDetail.credit.includes('@甶丶 · CC BY-NC-SA 4.0'));
+        assert.ok(row.uploadCover);
+      }
     }
     assert.equal(index.find(row=>row.href.endsWith('#persona-deepseek-zexuan-qq')).image, undefined);
     assert.equal(index.find(row=>row.href.endsWith('/songs/#humans-are-cats')).image, undefined);

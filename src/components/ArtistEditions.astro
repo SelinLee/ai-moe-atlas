@@ -1,0 +1,77 @@
+---
+import type { Locale } from '../lib/i18n';
+import { baselineText } from '../lib/baselines';
+import { designSource, editionProof, designLabels, creditLink, limitsLink, holidayLink, type DesignSet } from '../lib/artist-editions';
+const { set, lang } = Astro.props as { set:DesignSet; lang:Locale };
+const s = designLabels[lang];
+const variants:Record<string,string> = { fantasy:baselineText[lang].fantasy,tech:baselineText[lang].tech };
+const titles:Record<string,string> = {current:s.current,early:s.early,christmas:s.christmas,stickers:s.stickers};
+const label = (file:DesignSet['files'][number]) => (file.variant ? variants[file.variant]+' · ' : '')+file.label[lang];
+const external = {target:'_blank',rel:'noopener noreferrer'};
+---
+<details class="panel" id="creator-gallery" open>
+  <summary>{s.title} <span class="pill">{set.files.length}</span></summary>
+  <p>{set.key==='muse'?s.muse:s.minimax}</p>
+  <div class="line">
+    <a href={designSource.profile} {...external}>@{designSource.publisher} ↗</a>
+    <a href={set.credit} {...external}>{s.grant} ↗</a>
+    <a href={designSource.licenseUrl} {...external}>{designSource.license} ↗</a>
+    <a href={editionProof} {...external}>{s.proof} · {designSource.reviewedAt} ↗</a>
+  </div>
+  <p>{s.note} <a href={limitsLink} {...external}>{s.limits} ↗</a></p>
+  <nav class="line" aria-label={s.title}>
+    {set.editions.map(e=><a href={'#'+e.anchor}>{titles[e.id]} · {e.files.length} ↓</a>)}
+    {set.files.filter(f=>f.kind==='views').map(f=><a href={'#creator-file-'+f.page}>{label(f)} ↓</a>)}
+  </nav>
+  {set.editions.map(e=><section id={e.anchor}>
+    <div class="line">
+      <h3>{titles[e.id]} · {e.files.length}</h3>
+      <a href={e.listing} {...external}>{s.source} ↗</a>
+      {e.id==='christmas' && <a href={holidayLink} {...external}>{s.holiday} ↗</a>}
+    </div>
+    <ol>
+      {e.files.map(f=><li id={'creator-file-'+f.page} data-artwork-kind={f.kind}>
+        <a class="file" href={f.publication} data-gallery-page={f.page} {...external}>
+          <strong>{String(f.page).padStart(2,'0')} · {label(f)} ↗</strong>
+          <small>{f.width} × {f.height}</small>
+        </a>
+        <div class="line">
+          <a href={f.original} {...external}>{s.original} ↗</a>
+          {f.pair && <a href={'#creator-file-'+f.pair} data-compare>{e.id==='early'?s.after:s.before} #{f.pair}</a>}
+        </div>
+      </li>)}
+    </ol>
+  </section>)}
+  <details class="gallery-hashes">
+    <summary>{s.checks} · SHA-256</summary>
+    <div class="line"><a href={creditLink} {...external}>{s.grant} ↗</a><a href={set.design} {...external}>{s.limits} ↗</a></div>
+    {set.files.map(f=><div class="hash">
+      <div class="line"><b>#{f.page} · {label(f)}</b>
+        {f.fileLine && <a href={f.fileLine} {...external}>{s.source} ↗</a>}
+        {f.earlier && <a href={f.earlier} {...external}>{s.earlier} ↗</a>}
+      </div>
+      <code>{f.sha256}</code>
+    </div>)}
+  </details>
+</details>
+<style>
+  #creator-gallery {margin-block:16px;overflow-wrap:anywhere}
+  summary {cursor:pointer;font-weight:700}
+  p {margin:12px 0;color:var(--muted);font-size:14px;line-height:1.75}
+  a {color:var(--green);font-size:14px}
+  a:hover {text-decoration:underline;text-underline-offset:3px}
+  .line,.file {display:flex;align-items:center;gap:6px 15px;flex-wrap:wrap}
+  nav a {background:var(--mint);padding:8px 12px;border-radius:8px}
+  section,li,details {scroll-margin-top:90px}
+  section {margin-block:24px}
+  h3 {margin:0;font-size:17px}
+  ol {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));padding:0;list-style:none;gap:10px;margin:10px 0}
+  li {padding:14px;border:1px solid var(--border);border-radius:12px}
+  li:target {border-color:var(--green);background:var(--mint)}
+  .file {justify-content:space-between;color:var(--text);margin-bottom:8px}
+  small {color:var(--muted)}
+  .gallery-hashes {font-size:14px}
+  .gallery-hashes summary {margin-bottom:12px}
+  .hash {margin-top:12px;padding-top:10px;border-top:1px solid var(--border)}
+  code {user-select:all;font-size:12px}
+</style>

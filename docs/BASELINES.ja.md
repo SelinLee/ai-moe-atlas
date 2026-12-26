@@ -11,7 +11,7 @@
 <a id="avatar-details"></a>
 ### 署名付きアイコンの一部
 
-[対象の10組](https://selinlee.github.io/ai-moe-atlas/ja/models/?state=portrait)。 [甶丶のアイコン利用と署名の条件](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L64-L89)を確認し、ファミリー一覧、図鑑、詳細ページに原寸で切り出した部分と元の署名を掲載しました。マークの消去、描き直し、拡大は行わず、素材集への追加もありません。
+[対象の10組](https://selinlee.github.io/ai-moe-atlas/ja/models/?state=portrait)。 [甶丶のアイコン利用と署名の条件](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L64-L89)を確認し、ファミリー一覧、図鑑、キャラクター詳細、資料目録と各原作の項目に、原寸で切り出した部分と元の署名を掲載しました。マークの消去、描き直し、拡大は行わず、素材集への追加もありません。
 
 | ファミリーと切り出し | 作者の画像 · px | 左上 (x, y) | 一辺 · px |
 |---|---|---|---:|

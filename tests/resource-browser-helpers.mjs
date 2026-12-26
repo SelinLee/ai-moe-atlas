@@ -38,12 +38,17 @@ export async function inspectCards(page) {
     const failure = card.querySelector('[data-like-refresh-failure]');
     const observed = failure?.querySelector('time');
     const credit = card.querySelector('figcaption a');
+    const avatar = card.querySelector('figure[data-avatar-excerpt]');
     return {
       id: card.id, category: card.dataset.resourceCategory,
       uploader: card.querySelector('[data-bilibili-uploader]')?.href,
       embed: Boolean(card.querySelector('video,iframe')),
       label: cover?.textContent, cover: cover?.href, source: source?.getAttribute('href'),
       sourceCount: card.querySelectorAll('.cover-source-link').length,
+      avatar: avatar && {
+        character: avatar.dataset.avatarExcerpt,
+        license: avatar.querySelector('a[href^="https://creativecommons.org/"]')?.href,
+      },
       images: [...card.querySelectorAll('img')].map(image => [card.id, image.getAttribute('src'),
         credit.textContent, credit.getAttribute('href')]),
       failure: failure && { observedAt:observed.dateTime, text:observed.innerText, href:failure.querySelector('a').href,

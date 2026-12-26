@@ -4,6 +4,14 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-26 · 目录署名头像与原图版本对照
+
+为 10 个角色和 10 条对应的原作记录补上[署名头像](https://selinlee.github.io/ai-moe-atlas/zh/collection/?q=头像局部)。逐张比对了作者早期和现行版本的文件，保留原署名与授权入口。沿用已核验的局部图，本批没有新增可展示家族或素材包。
+
+[Muse](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-muse-dual-forms/#creator-gallery) 收录 15 张现行图、5 张初版存档和 1 张圣诞限定图。5 组改版可以逐张对照。[MiniMax](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-minimax-dual-forms/#creator-set-stickers) 收录 13 张设定图和 9 张群聊表情。家族页新增 4 个三视图入口。43 张原图均保留 SHA-256，品牌标识的使用条件仍待确认，仅链接至作者原件。
+
+下一批优先核对待展示家族的封面和逐图授权，按期复查点赞。 [头像核验](../content/research/2026-12-26/signed-avatar-directory-review.json) · [原图与版本记录](../content/research/2026-12-26/muse-minimax-originals.json)
+
 ### 2026-12-26 · ZipZipPipe 图集逐图核验
 
 三组图集的 57 张 JPEG 均与留存的 SHA-256 吻合。《AI娘化》按作者顺序展示 15 个角色的 17 张完整预览，保留署名和非商用条件。仅第 1、2 张鲸鱼娘另有 CC BY-NC-SA 4.0 说明。与两篇 B 站原帖对照，9 张构图吻合，7 张可参考另版。

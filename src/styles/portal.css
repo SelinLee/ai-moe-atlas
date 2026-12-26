@@ -122,6 +122,9 @@
 .portal .directory-art::before { content: ''; position: absolute; z-index: -1; inset: 0; opacity: .23; background: radial-gradient(var(--ink) .8px,transparent 1.2px) 100% 0 / 7px 7px; mask-image: linear-gradient(100deg,transparent 25%,black); }
 .portal .directory-art::after { content: ''; position: absolute; z-index: -1; width: 61%; aspect-ratio: 1; right: -19%; bottom: -50%; border: 1px solid #ffffffa1; border-radius: 50%; box-shadow: 0 0 0 8px #ffffff1c,0 0 0 9px #ffffff6b,0 0 0 22px #ffffff12,0 0 0 23px #ffffff66,0 0 0 36px #ffffff15; }
 .portal .directory-art .cover-resource { display: block; width: 100%; height: 100%; object-fit: contain; padding: 5px; }
+/* Leave the signature at the bottom of a credited detail unobstructed. */
+.portal .directory-card[data-avatar-excerpt] .cover-resource { width: 54%; margin-left: auto; }
+.portal .directory-card[data-avatar-excerpt] :is(.cover-category,.cover-platform) { max-width: 40%; overflow-wrap: anywhere; }
 .portal .directory-art .cover-resource[data-external-src] { position: absolute; inset: 0; opacity: 0; }
 .portal .directory-card[data-palette="0"] { --cover-shade: #2a2b5e; --cover-glow: #7275b8; }
 .portal .directory-card[data-palette="1"] { --cover-shade: #3e2555; --cover-glow: #b46ea6; }

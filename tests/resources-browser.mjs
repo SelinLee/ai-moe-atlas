@@ -11,6 +11,7 @@ import {byPublicationTime,beijingTime} from '../src/lib/animation-ranking.mjs';
 import {rankSongsByLikes} from '../src/lib/song-ranking.mjs';
 import {unlistedSourceLeads} from '../src/lib/source-leads.mjs';
 const registry=JSON.parse(await readFile('content/resources.json','utf8'));
+const signed=JSON.parse(await readFile('content/research/2026-12-26/signed-avatar-directory-review.json','utf8'));
 const leads=JSON.parse(await readFile('content/leads.json','utf8'));
 const songs=JSON.parse(await readFile('content/songs.json','utf8'));
 const collections=JSON.parse(await readFile('content/resource-collections.json','utf8'));
@@ -468,8 +469,15 @@ try{
     assert.equal(row.uploadCover,href);
   }
   const approvedCovers = directory.filter(row=>row.image && row.href.includes('/resources/?category='))
-    .map(row=>[row.href.split('#').pop(),row.image.src,row.image.credit,row.image.source]).sort();
-  assert.deepEqual([...details.values()].flatMap(card=>card.images).sort(),approvedCovers);
+    .map(row=>[row.href.split('#').pop(),row.image.src,row.image.credit,row.image.source]);
+  const approvedDetails = signed.bindings.map(({resource, characterId}) => {
+    const row = directory.find(r => r.href.endsWith('#' + resource));
+    assert.equal(row.avatarDetail.characterId, characterId);
+    assert.deepEqual(details.get(resource).avatar, {character:characterId, license:signed.licenseUrl});
+    return [resource, row.avatarDetail.src, '@' + signed.publisher, signed.profile];
+  });
+  assert.equal([...details.values()].filter(card=>card.avatar).length,signed.bindings.length);
+  assert.deepEqual([...details.values()].flatMap(card=>card.images).sort(),[...approvedCovers,...approvedDetails].sort());
   await page.locator('#resource-category').selectOption('animation');
   await ready(page);
   await page.locator('#resource-search').fill('ＱＷＥＮ ＭＶ');await ready(page);

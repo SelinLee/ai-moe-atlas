@@ -37,6 +37,10 @@ try {
       type: a.dataset.sheet, href: a.href, family: a.closest('[data-baseline]').dataset.baseline,
     })));
     assert.equal(new Set(links.map(a => a.href)).size, links.length);
+    for (const id of ['fuh-muse-dual-forms', 'fuh-minimax-dual-forms']) {
+      const views = links.filter(a => a.type === 'external' && a.href.includes('/characters/' + id + '/#creator-file-'));
+      assert.equal(views.length, 2, id);
+    }
     assert.deepEqual(links.filter(a => a.type === 'local').map(a => a.href.split('/characters/')[1]).sort(),
       [...originals.keys()].filter(k => /-turnaround$/.test(k)).sort());
     for (const type of ['local', 'external']) {

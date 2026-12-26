@@ -7,7 +7,7 @@ interface Props {
   item: AvatarExcerpt;
   name: string;
   lang: Locale;
-  context: 'catalog' | 'family' | 'detail';
+  context: 'catalog' | 'family' | 'detail' | 'resource';
 }
 const { item, name, lang, context } = Astro.props;
 const s = avatarText[lang];
@@ -50,6 +50,7 @@ const external = { target: '_blank', rel: 'noopener noreferrer' };
   .detail .picture {padding:16px;border-radius:16px;cursor:zoom-in}
   .detail .picture img {height:auto;width:auto;max-width:100%;max-height:420px}
   .catalog .picture {border-radius:0}
+  .resource {max-width:275px;margin:14px 0}
   .catalog figcaption {padding-inline:10px}
   figcaption {font-size:12px;line-height:1.55;color:var(--muted)}
   .detail figcaption {font-size:14px}

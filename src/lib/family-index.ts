@@ -3,6 +3,7 @@ import { artworkKind } from './artwork-kind.mjs';
 import { baselines } from './baselines';
 import { characters, characterIdentity } from './data';
 import { creatorGalleries } from './creator-galleries';
+import { designEditions } from './artist-editions';
 import { searchText } from './search-text';
 import { canUse } from './usage';
 
@@ -19,10 +20,15 @@ export const families = baselines.map(baseline => {
     // A pack takes priority for the same character. Other versions of the
     // family (e.g. ReiYuki's Gemini) retain their own creator and terms.
     if (local.some(item => item.character.id === c.id)) return [];
-    const pages: { kind: string; page: number; variant: 'fantasy' | 'tech' }[] = creatorGalleries.get(c.id)?.pages ?? [];
+    const pages: { kind: string; page: number; variant: string | null }[] =
+      designEditions.get(c.id)?.files ?? creatorGalleries.get(c.id)?.pages ?? [];
     return pages
-      .filter(item => item.kind === 'views')
-      .map(item => ({ character: c, page: item.page, variant: item.variant }));
+      .flatMap(item => {
+        if (item.kind !== 'views') return [];
+        const { variant, page } = item;
+        if (variant !== 'fantasy' && variant !== 'tech') throw new Error('Missing turnaround variant for ' + c.id);
+        return [{character:c, page, variant} as const];
+      });
   });
   const revision = byFamily.get(entity.id);
   const identities = members.map(c => ({

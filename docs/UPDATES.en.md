@@ -4,6 +4,14 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### December 26, 2026 · Signed avatars and original versions
+
+Ten characters and their ten source records now show [credited avatar details](https://selinlee.github.io/ai-moe-atlas/en/collection/?q=Avatar%20detail). We matched each original across the artist’s earlier and current releases. The same reviewed details retain the signature and links to the terms. No new family gained a preview or download pack.
+
+[Muse](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-muse-dual-forms/#creator-gallery) lists 15 current images, five earlier versions with links to their replacements and one Christmas illustration. [MiniMax](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-minimax-dual-forms/#creator-set-stickers) lists 13 design images and nine chat stickers. The family index links to four more turnarounds. All 43 files have SHA-256 records. The atlas links to the originals while rights to the brand marks remain unconfirmed.
+
+Next we will review covers and individual permissions for families awaiting a preview and recheck likes as they come due. [Avatar review](../content/research/2026-12-26/signed-avatar-directory-review.json) · [Originals and revisions](../content/research/2026-12-26/muse-minimax-originals.json)
+
 ### December 26, 2026 · ZipZipPipe gallery review
 
 All 57 JPEGs across three sets matched the archived SHA-256 digests. The AI Girls index shows 17 uncropped previews of 15 characters in publication order, with credit and noncommercial terms. Only the first two Whale Girl portraits also specify CC BY-NC-SA 4.0. Two Bilibili posts provide nine matching compositions and seven related versions.
