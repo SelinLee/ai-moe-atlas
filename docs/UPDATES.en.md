@@ -4,6 +4,10 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-26 · GPT White Dragon Girl lineups and earlier editions
+
+Added 甶丶’s v1.61 fan art gallery to the existing White Dragon Girl entry. It links ten portraits, the ten-design lineup, both Terra forms and three generations each of Astra and Sol. The catalog links the v1.60 nine-design board and the earlier four- and five-form editions. Each image has its pinned commit, dimensions, Git blob and SHA-256. The gallery credits ZipZipPipe and 甶丶, records the artist’s CC BY-NC-SA 4.0 terms and links to the creator’s files. No likes observations were due for review. [Character gallery](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-chatgpt/#related-revision) · [Image verification](../content/research/2026-12-26/fuh-chatgpt-v161-derivative-revisions.json)
+
 ### 2026-12-26 · Original cover status and two creators’ videos
 
 Video details now show whether an original cover is unverified, a placeholder or blank, with the check date and official query. Song versions retain the original cover status when a first-frame image is available. Added author-index links for 桃莉鸭’s AI Girls Renaissance and 黑猫勇者’s Runaway Miss Claude and Blue Fat Fish. The images listed in both indexes could not be verified, so the original covers remain pending. Five existing uploads had their official cover data rechecked. [Cover and source review](../content/research/2026-12-26/bilibili-author-index-cover-followup.json)

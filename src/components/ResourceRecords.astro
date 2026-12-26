@@ -11,7 +11,7 @@ import { resourceText } from '../lib/resource-text';
 import { workById, whaleLinks, work } from '../lib/whale';
 import { whaleText } from '../lib/whale-text';
 import { catSongRoute, memeRoute, readingText } from '../lib/reading-routes';
-import { byEarlierRecord, revisionLink, revisionText } from '../lib/artwork-revisions';
+import { byEarlierRecord, byLineup, revisionLink, revisionText } from '../lib/artwork-revisions';
 import { memesByResource } from '../lib/memes';
 import songs from '../../content/songs.json';
 import { resourceCover } from '../lib/directory';
@@ -44,7 +44,7 @@ const sourceStatus = (status: number) => [412, 429].includes(status) ? s.pending
     const sticker=stickerEntries.get(r.id);
     const connection=workById.get(r.id);
     const relatedMemes=memesByResource.get(r.id);
-    const edition=byEarlierRecord.get(r.id);
+    const edition=byEarlierRecord.get(r.id) ?? byLineup.get(r.url);
     const rig=rigEntries.get(r.id);
     const format=rig&&rigFormats[rig.format as keyof typeof rigFormats];
     const comic=comicEntries.get(r.id);

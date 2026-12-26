@@ -1,12 +1,16 @@
 import assert from 'node:assert/strict';
-import {readFile} from 'node:fs/promises';
+import {artworkRevisions} from '../src/lib/revision-terms.mjs';
 
-const {revisions} = JSON.parse(await readFile('content/research/2026-12-25/fuh-gemini-claude-derivative-revisions.json','utf8'));
+const queries = {
+  'zipzippipe-gemini': 'Gemini Argon',
+  'zipzippipe-claude': 'Opus 5.5',
+  'zipzippipe-chatgpt': 'Skydive',
+};
 
 export async function checkRevisions(page, root) {
-  for (const rev of revisions) {
+  for (const rev of artworkRevisions) {
     const link = root + 'characters/' + rev.characterId + '/#related-revision';
-    const query = rev.characterId === 'zipzippipe-gemini' ? 'Gemini Argon' : 'Opus 5.5';
+    const query = queries[rev.characterId];
     const selector = '[data-revision-link="' + rev.version + '"]';
     await page.goto(root + 'collection/?q=' + encodeURIComponent(rev.version));
     await page.locator(selector).waitFor();

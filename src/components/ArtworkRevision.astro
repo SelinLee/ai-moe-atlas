@@ -6,6 +6,7 @@ import { resources } from '../lib/resources';
 
 const { lang, revision: rev } = Astro.props as {lang: Locale; revision: ArtworkRevision};
 const s = revisionText[lang];
+const description = s[rev.family as 'gemini' | 'claude' | 'chatgpt'];
 const previous = rev.earlierResourceIds.map(id => resources.find(r => r.id === id)!);
 const groups = [
   {label:s.comparisons, files:rev.lineups.map(f => ({...f, label:s.labels[f.id as keyof typeof s.labels]}))},
@@ -20,7 +21,7 @@ const groups = [
     </a>
   </header>
   <p class="credits">{s.credits} · {rev.originalDesigner}　{ s.artist } · {rev.publisher}</p>
-  <p>{rev.family === 'gemini' ? s.gemini : s.claude}</p>
+  <p>{description}</p>
   <p class="terms">{s.notice} <a class="text-link" href={rev.artworkTerms.source} target="_blank" rel="noopener noreferrer">{s.terms} ↗</a></p>
   {groups.map(group => <details open={group.label === s.comparisons}>
     <summary>{group.label} · {group.files.length}</summary>

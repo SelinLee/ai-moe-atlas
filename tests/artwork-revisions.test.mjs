@@ -2,21 +2,25 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {quickTerms} from '../src/lib/quick-results.mjs';
+import {artworkRevisions} from '../src/lib/revision-terms.mjs';
 
 const json = async file => JSON.parse(await readFile('content/' + file, 'utf8'));
-const report = await json('research/2026-12-25/fuh-gemini-claude-derivative-revisions.json');
 const characters = await json('characters.json');
 const {records} = await json('resources.json');
 const author = 'fuzhu-ai-chan/ai-chan-designs';
 const expectations = {
   'zipzippipe-gemini': ['v1.58', 14, 4, 'a7f89c3b60cc748ea01191adace5056f2f04d01c', '7047f38c19a2209458092fc0c535e2a2fa12ddd0fa09fdba5c626cdf03862e24'],
   'zipzippipe-claude': ['v1.59', 6, 1, '874d3e4feff948e115680020245dbe70b9fcb577', '27e150911d2dc7d0d07b5e35541de19cdec00bb8036198ed009668a3c7e303e7'],
+  'zipzippipe-chatgpt': ['v1.61', 10, 4, '41c4cb8d344032341061fdcfacf31da1e5a0c683', '60d50eab01e4d79e1f98531d443af03bd605a4e6e807edd6a23222060a91dcc6'],
 };
 
 test('version numbers and portrait labels have fast first pages even when only a related gallery matches', async () => {
   const terms = new Set(quickTerms(await json('entities.json'), characters));
-  for (const r of report.revisions) {
+  for (const r of artworkRevisions) {
     assert.ok(terms.has(r.version));
+    for (const alias of r.searchAliases ?? []) {
+      assert.ok(terms.has(alias.normalize('NFKC').toLowerCase()));
+    }
     for (const portrait of r.portraits) {
       const name = portrait.label.normalize('NFKC').toLowerCase();
       assert.ok(terms.has(name));
@@ -26,9 +30,9 @@ test('version numbers and portrait labels have fast first pages even when only a
 });
 
 test('derivative galleries retain both credits, artwork-specific terms and original versions', () => {
-  assert.deepEqual(report.revisions.map(r => r.characterId).sort(), Object.keys(expectations).sort());
+  assert.deepEqual(artworkRevisions.map(r => r.characterId).sort(), Object.keys(expectations).sort());
   const previous = new Set();
-  for (const r of report.revisions) {
+  for (const r of artworkRevisions) {
     const original = characters.find(c => c.id === r.characterId);
     assert.equal(original.author, r.originalDesigner);
     assert.equal(r.publication, 'https://github.com/' + author + '/commit/' + r.commit);
@@ -50,21 +54,21 @@ test('derivative galleries retain both credits, artwork-specific terms and origi
       const old = records.find(row => row.id === id);
       assert.equal(old.category, 'sources');
       assert.equal(old.publisher, r.publisher);
-      assert.ok(old.id.includes(original.entity));
+      assert.ok(decodeURIComponent(new URL(old.url).pathname).includes('/衍生差分区/' + original.entity + '/'));
       assert.ok(!old.url.includes(commit));
     }
   }
-  assert.equal(previous.size, 5);
+  assert.equal(previous.size, 8);
 });
 
-test('all 25 image links and six evidence files stay pinned and separate from the local originals', async () => {
+test('all 39 image links and nine evidence files stay pinned and separate from the local originals', async () => {
   const originals = new Set();
   for (const id of Object.keys(expectations)) {
     const manifest = JSON.parse(await readFile('public/collected/' + id + '/manifest.json', 'utf8'));
     for (const file of manifest.source.originals) originals.add(file.sha256);
   }
   const hashes = new Set();
-  for (const r of report.revisions) {
+  for (const r of artworkRevisions) {
     const artwork = [...r.portraits, ...r.lineups];
     assert.equal(new Set(artwork.map(f => f.id)).size, artwork.length);
     assert.equal(r.documents.length, 3);
@@ -85,5 +89,5 @@ test('all 25 image links and six evidence files stay pinned and separate from th
       }
     }
   }
-  assert.equal(hashes.size, 31);
+  assert.equal(hashes.size, 48);
 });

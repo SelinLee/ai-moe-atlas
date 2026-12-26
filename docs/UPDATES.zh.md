@@ -4,6 +4,10 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-26 · GPT 白龙娘十位对照与历代出处
+
+为已收录的白龙娘接入 甶丶 v1.61 图集。角色页列出十张立绘、十位双排图、Terra 与 Skydive 双态及 Astra、Sol 各三代对照。目录保留 v1.60 九位版和早期四档、五档版。逐图核对固定提交、尺寸、Git 对象和 SHA-256，保留 ZipZipPipe 原设与 甶丶 衍生绘制的署名及作者声明的 CC BY-NC-SA 4.0。图件从作者原件打开。本次无到期点赞复查。[角色图集](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-chatgpt/#related-revision) · [逐图核验](../content/research/2026-12-26/fuh-chatgpt-v161-derivative-revisions.json)
+
 ### 2026-12-26 · 原投稿封面状态与两位作者的作品
 
 作品详情会显示原封面待核、占位图或空白图，以及官方查询入口和核验日期。歌曲页在提供首帧时也保留原封面状态。为桃莉鸭《AI 娘的文艺复兴》与黑猫勇者《出逃大小姐与蓝色大肥鱼》补上作者档案入口。两条档案中的图像均未能核实，原封面继续待补。本次复查 5 条旧投稿的官方封面入口。[封面与出处核验](../content/research/2026-12-26/bilibili-author-index-cover-followup.json)
