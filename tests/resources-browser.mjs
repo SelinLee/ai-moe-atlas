@@ -16,6 +16,7 @@ const leads=JSON.parse(await readFile('content/leads.json','utf8'));
 const songs=JSON.parse(await readFile('content/songs.json','utf8'));
 const collections=JSON.parse(await readFile('content/resource-collections.json','utf8'));
 const uploadEvidence=JSON.parse(await readFile('content/upload-cover-links.json','utf8'));
+const pendingCoversByPublication=new Map(uploadEvidence.pending.map(row=>[`https://www.bilibili.com/video/${row.bvid}/`,row]));
 const uploadCoverTargets=new Map([...uploadEvidence.covers, ...uploadEvidence.bilibiliFirstFrames,...uploadEvidence.bilibiliPostImages, ...uploadEvidence.githubIssueImages,...uploadEvidence.hatenaPostImages,...uploadEvidence.noteCovers, ...uploadEvidence.githubCovers, ...uploadEvidence.projectExternalPreviews, ...uploadEvidence.steamCovers, ...uploadEvidence.youtubeCovers, ...uploadEvidence.appleMusicCovers, ...uploadEvidence.niconicoCovers, ...uploadEvidence.musicPageCovers].map(cover=>[cover.publication,cover.linkUrl??cover.imageUrl]));
 const registeredSourceCovers=new Map([...uploadEvidence.covers,...uploadEvidence.githubCovers,...uploadEvidence.projectExternalPreviews]
   .map(cover=>[cover.publication,cover]));
@@ -294,6 +295,16 @@ try{
    return cover && record.url !== song.original.url ? [[song.id,version.id,cover]] : [];
   }));
   assert.deepEqual(songVersionCovers,expectedVersionCovers);
+  const pendingSongCovers=await page.locator('[data-song-cover-pending]').evaluateAll(notes=>notes.map(note=>[
+    note.closest('[data-song]').id,
+    note.closest('li').querySelector('[data-song-version]').dataset.songVersion,
+    note.querySelector('time').dateTime,
+  ]));
+  assert.deepEqual(pendingSongCovers,rankedSongs.flatMap(({song})=>song.versions.flatMap(version=>{
+    const resource=registry.records.find(row=>row.id===version.id);
+    const pendingCover=pendingCoversByPublication.get(resource.url);
+    return pendingCover ? [[song.id,version.id,pendingCover.observedAt]] : [];
+  })));
   const otherSongLanguage=lang==='ja'?'en':'ja';
   await page.locator('.language-switch a').filter({hasText:lang==='ja'?'English':'日本語'}).click();
   await page.waitForURL(`${origin}/${otherSongLanguage}/songs/`);
@@ -367,6 +378,12 @@ try{
   const directory = await (await page.request.get(`${origin}/${lang}/collection/index.json`)).json();
   await page.locator('#resource-reset').click();
   const details = await inspectCards(page);
+  for (const record of registry.records) {
+    const pendingCover=pendingCoversByPublication.get(record.url);
+    assert.deepEqual(details.get(record.id).coverCheck,pendingCover ? {
+      reason:pendingCover.reason,observedAt:pendingCover.observedAt,href:pendingCover.snapshotUrl,
+    } : null, record.id);
+  }
   for(const record of ranked){
     const mid=uploaderIds.get(record.likes.evidence.path).get(record.bvid);
     assert.ok(Number.isSafeInteger(mid) && mid>0);

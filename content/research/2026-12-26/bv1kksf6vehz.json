@@ -1,0 +1,48 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1kKsF6vEhz/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kKsF6vEhz",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T10:37:53.140Z",
+  "scope": "Official view metadata and still upload cover were checked. The source records credit public descriptions and do not grant any right to redistribute the artwork or recordings.",
+  "sourceSha256": "ab5a0369bea51605c0c318935c46b649b6329f1a48011c846f63236bb4bf870c",
+  "descriptionSha256": "04a384bf022b187426431f4f4170cd3630e0e6b9d1c286fc3e6bc02ca26d57b9",
+  "metadata": {
+    "bvid": "BV1kKsF6vEhz",
+    "title": "大肥鱼白饭女神像",
+    "owner": {
+      "mid": 69180811,
+      "name": "黑猫勇者"
+    },
+    "pubdate": 1794800833,
+    "duration": 31
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/a95fa86de3e9bb44363d29939dda2ae996a06bf2.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T10:37:53.283Z",
+    "width": 720,
+    "height": 405,
+    "format": "jpeg",
+    "bytes": 28941,
+    "sha256": "6e8ba6788ce57491761a2209b498311ab7f66b1172ba0006668ce075dbc2e7e6"
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "黑猫勇者",
+      "url": "https://space.bilibili.com/69180811"
+    },
+    {
+      "role": "author-video-index",
+      "title": "蓝色大肥鱼 · 黑猫勇者",
+      "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-69180811"
+    }
+  ],
+  "archiveIndex": {
+    "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-69180811",
+    "title": "大肥鱼白饭女神像",
+    "usedFor": "discovery"
+  }
+}

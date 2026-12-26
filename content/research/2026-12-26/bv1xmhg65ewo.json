@@ -1,0 +1,78 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1XmHG65EWo/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XmHG65EWo",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T10:37:26.212Z",
+  "scope": "Official view metadata and still upload cover were checked. The source records credit public descriptions and do not grant any right to redistribute the artwork or recordings.",
+  "sourceSha256": "586c9f7d054a84ea93bdf229df14eb3220f6660eff5410bb8b20efb7ae7cae2e",
+  "descriptionSha256": "171b555fb56e3591b927080f70453d107ca35c41549007057f26bc5d9ca06b08",
+  "metadata": {
+    "bvid": "BV1XmHG65EWo",
+    "title": "gemini 翻唱《人是猫》完整版，猫娘觉得人和猫一样可爱,所以人是猫",
+    "owner": {
+      "mid": 1513368379,
+      "name": "桃莉鸭"
+    },
+    "pubdate": 1792908000,
+    "duration": 132
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/ff7cb130cc829f656e4731b6ed79e76291cf3bb5.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T10:37:26.273Z",
+    "width": 1112,
+    "height": 625,
+    "format": "jpeg",
+    "bytes": 58560,
+    "sha256": "33cc6e1fe43c355cc694e2802346c88292845d135aa28794db979c50e27e8807"
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "桃莉鸭",
+      "url": "https://space.bilibili.com/1513368379"
+    },
+    {
+      "role": "author-video-index",
+      "title": "蓝色大肥鱼 · 桃莉鸭",
+      "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-1513368379"
+    },
+    {
+      "role": "uploader-mentioned-profile",
+      "title": "张卡斯",
+      "url": "https://space.bilibili.com/1080170095"
+    },
+    {
+      "role": "uploader-mentioned-profile",
+      "title": "偶鲸鲸",
+      "url": "https://space.bilibili.com/397498774"
+    },
+    {
+      "role": "uploader-mentioned-profile",
+      "title": "桃莉鸭",
+      "url": "https://space.bilibili.com/1513368379"
+    },
+    {
+      "role": "uploader-mentioned-profile",
+      "title": "星落落_oi",
+      "url": "https://space.bilibili.com/30584746"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    },
+    {
+      "role": "original-music",
+      "title": "张卡斯 · 人是猫",
+      "url": "https://www.bilibili.com/video/BV1Bfjq6LEDi/"
+    }
+  ],
+  "archiveIndex": {
+    "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-1513368379",
+    "title": "gemini 翻唱《人是猫》完整版，猫娘觉得人和猫一样可爱,所以人是猫",
+    "usedFor": "discovery"
+  }
+}

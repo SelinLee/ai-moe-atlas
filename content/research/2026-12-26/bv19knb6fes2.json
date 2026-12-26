@@ -1,0 +1,48 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV19knb6fEs2/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV19knb6fEs2",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T10:38:16.400Z",
+  "scope": "Official view metadata and still upload cover were checked. The source records credit public descriptions and do not grant any right to redistribute the artwork or recordings.",
+  "sourceSha256": "18e6683cdee8a8069a2a806b4b6c0aa98cb733d9588ec951e00cb2f337bf748c",
+  "descriptionSha256": "3baf5f34276de6bc4670a4adc42913d3adfbb8a361f84da7a0317ec4cc145b41",
+  "metadata": {
+    "bvid": "BV19knb6fEs2",
+    "title": "《没落模型claude》",
+    "owner": {
+      "mid": 69180811,
+      "name": "黑猫勇者"
+    },
+    "pubdate": 1792737910,
+    "duration": 83
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/917c1590807bb4e947c16b44f24e40f7de2c9ebc.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T10:38:16.663Z",
+    "width": 1536,
+    "height": 864,
+    "format": "jpeg",
+    "bytes": 120693,
+    "sha256": "fa140905f3b0799cbdb6fb06a8095c2393c695cdcc9d43174c7e56a6b863b194"
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "黑猫勇者",
+      "url": "https://space.bilibili.com/69180811"
+    },
+    {
+      "role": "author-video-index",
+      "title": "蓝色大肥鱼 · 黑猫勇者",
+      "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-69180811"
+    }
+  ],
+  "archiveIndex": {
+    "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-69180811",
+    "title": "《没落模型claude》",
+    "usedFor": "discovery"
+  }
+}

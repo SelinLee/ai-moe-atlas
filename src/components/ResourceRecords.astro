@@ -15,6 +15,7 @@ import { byEarlierRecord, revisionLink, revisionText } from '../lib/artwork-revi
 import { memesByResource } from '../lib/memes';
 import songs from '../../content/songs.json';
 import { resourceCover } from '../lib/directory';
+import { pendingUploadCovers } from '../lib/upload-covers';
 import { path } from '../lib/paths';
 import { relatedDownload } from '../lib/pack-downloads';
 import { resourceAction, animationRanks, beijingTime, verificationLabel, sourceAnchorAliases, stickerEntries, rigEntries, rigFormats, comicEntries } from '../lib/resources';
@@ -30,6 +31,7 @@ const sourceStatus = (status: number) => [412, 429].includes(status) ? s.pending
 <div class="resource-list" id="resource-list" data-revision={revision} data-page={page}>
   {ordered.slice((page - 1) * pageSize, page * pageSize).map(r=>{
     const cover=resourceCover(r,lang);
+    const pendingCover=r.bvid && pendingUploadCovers.get(r.bvid);
     const avatar=!cover && directoryAvatar(r.id,r.url);
     const designs=designLink(lang,r.id);
     const expressions=expressionLink(lang,r.id);
@@ -108,6 +110,11 @@ const sourceStatus = (status: number) => [412, 429].includes(status) ? s.pending
     </details>
     <UploadCoverLink publication={r.url} lang={lang}/>
     <a class="text-link resource-original" href={r.url} target="_blank" rel="noopener noreferrer">{resourceAction(r, lang)} ↗</a>
+    {pendingCover && <p class="resource-byline" data-upload-cover-pending={pendingCover.reason}>
+      {s.uploadCoverStatus[pendingCover.reason as keyof typeof s.uploadCoverStatus]}
+      {' · '}{s.pendingAnimation.checked}{' '}<time datetime={pendingCover.observedAt}>{beijingTime.format(new Date(pendingCover.observedAt))}</time>
+      {' · '}<a class="text-link" href={pendingCover.snapshotUrl} target="_blank" rel="noopener noreferrer">{s.pendingAnimation.query} ↗</a>
+    </p>}
   </article>})}
 </div>
 <style>

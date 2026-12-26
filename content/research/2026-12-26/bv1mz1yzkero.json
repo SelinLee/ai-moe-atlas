@@ -1,0 +1,53 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1MZ1YzkERo/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1MZ1YzkERo",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T10:37:45.424Z",
+  "scope": "Official view metadata and still upload cover were checked. The source records credit public descriptions and do not grant any right to redistribute the artwork or recordings.",
+  "sourceSha256": "a5ee13cfd8125e0d05b28f09ae1884a7f440b2662130bf935d3be475b2799081",
+  "descriptionSha256": "01f1bbc816ed900c23d18f2582ba5eb9344482caace2fb019480c6338f2674a5",
+  "metadata": {
+    "bvid": "BV1MZ1YzkERo",
+    "title": "大肥鱼你怎么偏偏这个时候回来啊！！！补档",
+    "owner": {
+      "mid": 69180811,
+      "name": "黑猫勇者"
+    },
+    "pubdate": 1796099001,
+    "duration": 61
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/258dc53dfee5fb7fd274500bbee8178993c94fee.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T10:37:46.566Z",
+    "width": 1280,
+    "height": 720,
+    "format": "jpeg",
+    "bytes": 115100,
+    "sha256": "9fcbce67d775565fbe601c76ef566f7f615df73250e66da929de4b477dccb4bd"
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "黑猫勇者",
+      "url": "https://space.bilibili.com/69180811"
+    },
+    {
+      "role": "author-video-index",
+      "title": "蓝色大肥鱼 · 黑猫勇者",
+      "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-69180811"
+    },
+    {
+      "role": "uploader-cited-inspiration",
+      "title": "黑猫勇者注明的灵感视频",
+      "url": "https://www.bilibili.com/video/BV1L5yHzEEHD/"
+    }
+  ],
+  "archiveIndex": {
+    "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-69180811",
+    "title": "大肥鱼你怎么偏偏这个时候回来啊！！！《黄金矿工claude》",
+    "usedFor": "discovery"
+  }
+}

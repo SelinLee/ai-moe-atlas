@@ -1,0 +1,58 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1QhmdzLE3B/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1QhmdzLE3B",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T10:36:54.546Z",
+  "scope": "Official view metadata and still upload cover were checked. The source records credit public descriptions and do not grant any right to redistribute the artwork or recordings.",
+  "sourceSha256": "69f8f621af935f6c97cdab71c9b71321b4af3e5f4a645f53a29d00e0e0f25b49",
+  "descriptionSha256": "def917d44447ebc7c6a851fd89a0579e3cef68c67b2714510b8a620f5b2c3394",
+  "metadata": {
+    "bvid": "BV1QhmdzLE3B",
+    "title": "qwen打工日记第一集  （第一次尝试）",
+    "owner": {
+      "mid": 1513368379,
+      "name": "桃莉鸭"
+    },
+    "pubdate": 1797502750,
+    "duration": 172
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/db227a8b612ba2bc51141692582d68722fd26a97.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T10:36:54.804Z",
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "bytes": 208659,
+    "sha256": "8dae5f53f867a5e91b577f070a51214992c69bd25f051485e896a49c81addba5"
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "桃莉鸭",
+      "url": "https://space.bilibili.com/1513368379"
+    },
+    {
+      "role": "author-video-index",
+      "title": "蓝色大肥鱼 · 桃莉鸭",
+      "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-1513368379"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    },
+    {
+      "role": "uploader-mentioned-profile",
+      "title": "桃莉鸭",
+      "url": "https://space.bilibili.com/1513368379"
+    }
+  ],
+  "archiveIndex": {
+    "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-1513368379",
+    "title": "qwen打工日记第一集  （第一次尝试）",
+    "usedFor": "discovery"
+  }
+}

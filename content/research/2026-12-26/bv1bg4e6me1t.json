@@ -1,0 +1,48 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1bg4e6mE1T/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bg4e6mE1T",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T10:37:54.558Z",
+  "scope": "Official view metadata and still upload cover were checked. The source records credit public descriptions and do not grant any right to redistribute the artwork or recordings.",
+  "sourceSha256": "0acccd7584ea0cecc95487412fba1f4e9bdaec6f44c6c8c0af547500399ed6ae",
+  "descriptionSha256": "ac06df1b6f368d66da0a48860f92fa22db3cf9da038ca5f653572f2660ff6ff6",
+  "metadata": {
+    "bvid": "BV1bg4e6mE1T",
+    "title": "她们是女同事吗？4",
+    "owner": {
+      "mid": 69180811,
+      "name": "黑猫勇者"
+    },
+    "pubdate": 1793935800,
+    "duration": 61
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/8e8338e99c2db213308e404da41c28ea197c3da2.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T10:37:55.109Z",
+    "width": 1280,
+    "height": 720,
+    "format": "jpeg",
+    "bytes": 107496,
+    "sha256": "458c5eb725a22731c1f4a9006923461f684347ac0988542b7ef0f199a7eb6e54"
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "黑猫勇者",
+      "url": "https://space.bilibili.com/69180811"
+    },
+    {
+      "role": "author-video-index",
+      "title": "蓝色大肥鱼 · 黑猫勇者",
+      "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-69180811"
+    }
+  ],
+  "archiveIndex": {
+    "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-69180811",
+    "title": "她们是女同事吗？4",
+    "usedFor": "discovery"
+  }
+}

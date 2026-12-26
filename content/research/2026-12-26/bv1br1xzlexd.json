@@ -1,0 +1,53 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1BR1XzLEXd/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1BR1XzLEXd",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T10:36:59.392Z",
+  "scope": "Official view metadata and still upload cover were checked. The source records credit public descriptions and do not grant any right to redistribute the artwork or recordings.",
+  "sourceSha256": "58b06c7b2d806081cb811c60f49473bd55fcc4757f3503049cf8a0910247237d",
+  "descriptionSha256": "87e051953e924c72b06099fa6ed6135da81564c694d0db462ef73a6ab50def11",
+  "metadata": {
+    "bvid": "BV1BR1XzLEXd",
+    "title": "准备出发  ai娘版",
+    "owner": {
+      "mid": 1513368379,
+      "name": "桃莉鸭"
+    },
+    "pubdate": 1796036227,
+    "duration": 103
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/4ad49f89c992ffae92d124207717f7db050eba86.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T10:37:01.765Z",
+    "width": 1280,
+    "height": 720,
+    "format": "jpeg",
+    "bytes": 134175,
+    "sha256": "562dbf6e548af2edb4c9a4f3c634f08aa88ae8d48c8e0946d21bac588db94d2b"
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "桃莉鸭",
+      "url": "https://space.bilibili.com/1513368379"
+    },
+    {
+      "role": "author-video-index",
+      "title": "蓝色大肥鱼 · 桃莉鸭",
+      "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-1513368379"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    }
+  ],
+  "archiveIndex": {
+    "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-1513368379",
+    "title": "准备出发  ai娘版",
+    "usedFor": "discovery"
+  }
+}

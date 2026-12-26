@@ -1,0 +1,53 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1ULpE6sEcT/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ULpE6sEcT",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T10:37:27.804Z",
+  "scope": "Official view metadata and still upload cover were checked. The source records credit public descriptions and do not grant any right to redistribute the artwork or recordings.",
+  "sourceSha256": "a0ba2868eb000b5376c9cb37dca0de74f6b5cce8f653a9945ed985d8eb27daf9",
+  "descriptionSha256": "8fc788ecd98a8c531fcde6090d8d9784055f3da805fbbddf245c783c4d78f62f",
+  "metadata": {
+    "bvid": "BV1ULpE6sEcT",
+    "title": "当你的额度耗尽的时候",
+    "owner": {
+      "mid": 1513368379,
+      "name": "桃莉鸭"
+    },
+    "pubdate": 1791713315,
+    "duration": 29
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/440bfce2437af70a5269d25f29cd815b7e5f52b9.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T10:37:44.677Z",
+    "width": 1080,
+    "height": 607,
+    "format": "jpeg",
+    "bytes": 148976,
+    "sha256": "a62a355b2d64e8f30ebe0ba59da356bc26c4a3bbe4d1cbb46e7c8c575539c785"
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "桃莉鸭",
+      "url": "https://space.bilibili.com/1513368379"
+    },
+    {
+      "role": "author-video-index",
+      "title": "蓝色大肥鱼 · 桃莉鸭",
+      "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-1513368379"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    }
+  ],
+  "archiveIndex": {
+    "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-1513368379",
+    "title": "当你的额度耗尽的时候",
+    "usedFor": "discovery"
+  }
+}

@@ -65,12 +65,12 @@ const rankedSongs = rankSongsByLikes(songs, records);
       <ul>
         {song.versions.map(version => {
           const record = records.get(version.id)!;
-          const ownCover = uploadCoverByPublication.has(record.url) && !alternateUploadPreviews.has(record.url);
-          const pending = record.bvid && !ownCover && pendingUploadCovers.get(record.bvid);
+          const coverLink = uploadCoverByPublication.has(record.url) && !alternateUploadPreviews.has(record.url);
+          const pending = record.bvid && pendingUploadCovers.get(record.bvid);
           return <li>
             <span class="pill">{labels.types[version.type as keyof typeof labels.types]}</span>
             <a class="text-link" href={record.url} data-song-version={record.id}>{record.title[lang]}&nbsp;↗</a>
-            {ownCover && record.url !== song.original.url && <UploadCoverLink publication={record.url} lang={lang}/>}
+            {coverLink && record.url !== song.original.url && <UploadCoverLink publication={record.url} lang={lang}/>}
             <a class="text-link song-version-entry" href={path(`${lang}/resources/?category=${record.category}#${record.id}`)}>{labels.entry} →</a>
             <small>{record.publisher}</small>
             {pending && <small class="song-cover-status" data-song-cover-pending>

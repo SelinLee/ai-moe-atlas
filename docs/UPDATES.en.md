@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-26 · Original cover status and two creators’ videos
+
+Video details now show whether an original cover is unverified, a placeholder or blank, with the check date and official query. Song versions retain the original cover status when a first-frame image is available. Added author-index links for 桃莉鸭’s AI Girls Renaissance and 黑猫勇者’s Runaway Miss Claude and Blue Fat Fish. The images listed in both indexes could not be verified, so the original covers remain pending. Five existing uploads had their official cover data rechecked. [Cover and source review](../content/research/2026-12-26/bilibili-author-index-cover-followup.json)
+
+Added 17 works by 桃莉鸭 and 黑猫勇者 with official upload covers, attribution and cumulative likes. Both new Humans Are Cats versions link to the original song. Animation and audio credits are recorded separately where the uploader names them. The full ranking now lists 3,070 videos, with none due for a scheduled likes refresh. [Humans Are Cats versions](https://selinlee.github.io/ai-moe-atlas/en/songs/#humans-are-cats) · [Likes snapshot](../content/research/2026-12-26/bilibili-cumulative-likes-december-26-artist-archive-supplement.json)
+
 ### 2026-12-26 · Keeping AI Pets episodes, extras and compilations
 
 Added individual entries, original cover links, credits and official cumulative likes for the remaining 25 uploads in 中分_背带裤’s playlist. All 36 uploads are now searchable. The four amusement park chapters are linked in order, alongside compilations for episodes 1–5, 6–10 and 11–15. The amusement park finale and the snowy whale short retain the playlist titles as well as the current upload titles. Individual artwork republication permissions remain pending. [Creator playlist](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#zhongfen-home-ai-series-playlist) · [Verification](../content/research/2026-12-26/home-ai-complete-playlist-review.json)

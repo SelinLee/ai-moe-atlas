@@ -1,0 +1,210 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "scope": "Compared public third-party author indexes with exact official video IDs, uploader identity and timestamps when available. Two historical cover addresses were unavailable as images. They are recorded as evidence only. Official cumulative likes were observed only for newly registered uploads.",
+  "archiveIndexes": [
+    {
+      "publisherId": 1513368379,
+      "publisher": "桃莉鸭",
+      "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-1513368379",
+      "httpStatus": 200,
+      "observedAt": "2026-12-26T10:34:33.125Z",
+      "sha256": "fbbe4a140167d202e3e51a9b108a6a06746c0d4ec73f8351e1f59bb3c012dc2b"
+    },
+    {
+      "publisherId": 69180811,
+      "publisher": "黑猫勇者",
+      "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-69180811",
+      "httpStatus": 200,
+      "observedAt": "2026-12-26T10:34:13.030Z",
+      "sha256": "4161a681a56c556e304c9e75702fd556cfff66b70a49f3a30b3287eecd7a0ddb"
+    }
+  ],
+  "matchedUnavailableCovers": [
+    {
+      "bvid": "BV1hdpC6PETf",
+      "source": {
+        "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-1513368379",
+        "finalUrl": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-1513368379",
+        "httpStatus": 200,
+        "observedAt": "2026-12-26T10:35:48.000Z",
+        "sha256": "fbbe4a140167d202e3e51a9b108a6a06746c0d4ec73f8351e1f59bb3c012dc2b",
+        "author": "桃莉鸭",
+        "authorProfile": "https://space.bilibili.com/1513368379",
+        "title": "ai娘的文艺复兴",
+        "target": "https://www.bilibili.com/video/BV1hdpC6PETf",
+        "coverTarget": "https://www.bilibili.com/video/BV1hdpC6PETf",
+        "coverUrl": "https://i1.hdslb.com/bfs/archive/5694a85f7bf682e2fe19022a055552caeab7a263.jpg",
+        "label": "在 B 站观看 · ai娘的文艺复兴",
+        "publicationTime": "2026-10-14T09:30:00.000Z"
+      },
+      "image": {
+        "url": "https://i1.hdslb.com/bfs/archive/5694a85f7bf682e2fe19022a055552caeab7a263.jpg",
+        "result": "image-navigation-http-failure"
+      },
+      "decision": "only-link-author-index"
+    },
+    {
+      "bvid": "BV1nqWh6QEXZ",
+      "source": {
+        "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-69180811",
+        "finalUrl": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-69180811",
+        "httpStatus": 200,
+        "observedAt": "2026-12-26T10:35:49.678Z",
+        "sha256": "4161a681a56c556e304c9e75702fd556cfff66b70a49f3a30b3287eecd7a0ddb",
+        "author": "黑猫勇者",
+        "authorProfile": "https://space.bilibili.com/69180811",
+        "title": "《负债800亿出逃大小姐不会遇见蓝色大肥鱼》",
+        "target": "https://www.bilibili.com/video/BV1nqWh6QEXZ",
+        "coverTarget": "https://www.bilibili.com/video/BV1nqWh6QEXZ",
+        "coverUrl": "https://i2.hdslb.com/bfs/archive/48bb4123c274d87bbca376a491437e78894a27ea.jpg",
+        "label": "在 B 站观看 · 《负债800亿出逃大小姐不会遇见蓝色大肥鱼》",
+        "publicationTime": "2026-11-13T03:30:00.000Z"
+      },
+      "image": {
+        "url": "https://i2.hdslb.com/bfs/archive/48bb4123c274d87bbca376a491437e78894a27ea.jpg",
+        "finalUrl": "https://i2.hdslb.com/bfs/archive/48bb4123c274d87bbca376a491437e78894a27ea.jpg",
+        "httpStatus": 403,
+        "mime": "text/html",
+        "observedAt": "2026-12-26T10:35:49.907Z",
+        "sha256": "25fb23868ebf48348f9e438e00cb9b9d9b3a054f32482a781c762cc4f9cc6393"
+      },
+      "decision": "only-link-author-index"
+    }
+  ],
+  "officialCoverRechecks": [
+    {
+      "bvid": "BV1hdpC6PETf",
+      "previous": {
+        "bvid": "BV1hdpC6PETf",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hdpC6PETf",
+        "observedAt": "2026-12-26T08:21:43.854Z",
+        "httpStatus": 200,
+        "code": 62012,
+        "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+        "reason": "source-unavailable"
+      },
+      "current": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hdpC6PETf",
+        "httpStatus": 200,
+        "code": 62012,
+        "observedAt": "2026-12-26T10:35:20.530Z",
+        "sha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34"
+      },
+      "decision": "retain-pending-original-cover"
+    },
+    {
+      "bvid": "BV1nqWh6QEXZ",
+      "previous": {
+        "bvid": "BV1nqWh6QEXZ",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1nqWh6QEXZ",
+        "observedAt": "2026-12-26T08:21:37.913Z",
+        "httpStatus": 200,
+        "code": 62012,
+        "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+        "reason": "source-unavailable"
+      },
+      "current": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1nqWh6QEXZ",
+        "httpStatus": 200,
+        "code": 62012,
+        "observedAt": "2026-12-26T10:35:21.263Z",
+        "sha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34"
+      },
+      "decision": "retain-pending-original-cover"
+    },
+    {
+      "bvid": "BV131s66wEgg",
+      "previous": {
+        "bvid": "BV131s66wEgg",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV131s66wEgg",
+        "observedAt": "2026-12-26T08:21:42.332Z",
+        "httpStatus": 200,
+        "code": 62012,
+        "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+        "reason": "source-unavailable"
+      },
+      "current": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV131s66wEgg",
+        "httpStatus": 200,
+        "code": 62012,
+        "observedAt": "2026-12-26T10:35:22.003Z",
+        "sha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34"
+      },
+      "decision": "retain-pending-original-cover"
+    },
+    {
+      "bvid": "BV1iR1TzmEis",
+      "previous": {
+        "bvid": "BV1iR1TzmEis",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1iR1TzmEis",
+        "observedAt": "2026-12-26T08:21:33.363Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      },
+      "current": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1iR1TzmEis",
+        "httpStatus": 200,
+        "code": 62002,
+        "observedAt": "2026-12-26T10:35:22.746Z",
+        "sha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26"
+      },
+      "decision": "retain-pending-original-cover"
+    },
+    {
+      "bvid": "BV1yAWq6uEzU",
+      "previous": {
+        "bvid": "BV1yAWq6uEzU",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yAWq6uEzU",
+        "observedAt": "2026-12-26T08:21:40.871Z",
+        "httpStatus": 200,
+        "code": -404,
+        "sourceSha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a",
+        "reason": "source-unavailable"
+      },
+      "current": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yAWq6uEzU",
+        "httpStatus": 200,
+        "code": -404,
+        "observedAt": "2026-12-26T10:35:23.463Z",
+        "sha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a"
+      },
+      "decision": "retain-pending-original-cover"
+    }
+  ],
+  "additionalUnrankedLead": {
+    "bvid": "BV16fna6yE5t",
+    "archive": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-1513368379",
+    "title": "agi档案   国模agi对策委员会",
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV16fna6yE5t",
+    "observedAt": "2026-12-26T10:37:27.010Z",
+    "httpStatus": 200,
+    "code": 62002,
+    "sha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26"
+  },
+  "additions": [
+    "BV1QTUSzhEES",
+    "BV1QhmdzLE3B",
+    "BV1BR1XzLEXd",
+    "BV1Z8sb6rEhJ",
+    "BV1zdWU6aEr6",
+    "BV16jxM69E4T",
+    "BV1XmHG65EWo",
+    "BV1ULpE6sEcT",
+    "BV1MZ1YzkERo",
+    "BV182ypzLEtP",
+    "BV1CEsM6bEur",
+    "BV1kKsF6vEhz",
+    "BV1bg4e6mE1T",
+    "BV1Ri4u6XE5Z",
+    "BV1zSxP61EVk",
+    "BV1MGkYzaENk",
+    "BV19knb6fEs2"
+  ],
+  "rankEvidence": {
+    "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-artist-archive-supplement.json",
+    "sha256": "01afe1b6191eaab80c773d456a30e80b8de4dc9f6678e3c2a731297c5c9ff842",
+    "kind": "browser-metadata-extract"
+  }
+}

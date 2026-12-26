@@ -1,0 +1,58 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1zSxP61EVk/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zSxP61EVk",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T10:37:57.477Z",
+  "scope": "Official view metadata and still upload cover were checked. The source records credit public descriptions and do not grant any right to redistribute the artwork or recordings.",
+  "sourceSha256": "f6ca4caab67977d8d46fb7c1506c78766996b825bfc0edd55fb367ff1ff189c6",
+  "descriptionSha256": "ecb817ef81ab6d3b9060137cf1dfe7a5a988e26cfb72abb6e1f1065efb6b72f8",
+  "metadata": {
+    "bvid": "BV1zSxP61EVk",
+    "title": "claude大小姐的《人是猫》。 这种冷淡脸最棒了",
+    "owner": {
+      "mid": 69180811,
+      "name": "黑猫勇者"
+    },
+    "pubdate": 1793342700,
+    "duration": 62
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/a44e82b63efaeaff148d0041488f30f66644a1ef.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T10:38:14.598Z",
+    "width": 1280,
+    "height": 720,
+    "format": "jpeg",
+    "bytes": 100218,
+    "sha256": "bdd2c72e671f820b2e1da4466be84566f1c78c059c499bd7ff55de8daf6d3151"
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "黑猫勇者",
+      "url": "https://space.bilibili.com/69180811"
+    },
+    {
+      "role": "author-video-index",
+      "title": "蓝色大肥鱼 · 黑猫勇者",
+      "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-69180811"
+    },
+    {
+      "role": "uploader-cited-inspiration",
+      "title": "真寻Mahiro · 黑猫勇者注明的灵感视频",
+      "url": "https://www.bilibili.com/video/BV186pc65E68/"
+    },
+    {
+      "role": "original-music",
+      "title": "张卡斯 · 人是猫",
+      "url": "https://www.bilibili.com/video/BV1Bfjq6LEDi/"
+    }
+  ],
+  "archiveIndex": {
+    "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-69180811",
+    "title": "claude大小姐的《人是猫》。 这种冷淡脸最棒了",
+    "usedFor": "discovery"
+  }
+}

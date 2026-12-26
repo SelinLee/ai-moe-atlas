@@ -1,0 +1,48 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV182ypzLEtP/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV182ypzLEtP",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T10:37:47.310Z",
+  "scope": "Official view metadata and still upload cover were checked. The source records credit public descriptions and do not grant any right to redistribute the artwork or recordings.",
+  "sourceSha256": "f50800e482264188f6ffef63dd0be3ec42f037cbdb52f179c94205f17f6268a3",
+  "descriptionSha256": "54c49e61602bd1d7590f946737bbfcbd01adec33b4bf2a704c79b6bcf898146a",
+  "metadata": {
+    "bvid": "BV182ypzLEtP",
+    "title": "claude：你这是在支使我？ 重发！ 怎么开口你已经学过三回了。",
+    "owner": {
+      "mid": 69180811,
+      "name": "黑猫勇者"
+    },
+    "pubdate": 1795172131,
+    "duration": 31
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/7a903a05a2c0433a0b3333cf4237b4f301c8c345.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T10:37:48.165Z",
+    "width": 1280,
+    "height": 720,
+    "format": "jpeg",
+    "bytes": 68594,
+    "sha256": "a0b31e63ff1b11b36caaedacc044a239d248765331993104dcf6dec2dff0ff4e"
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "黑猫勇者",
+      "url": "https://space.bilibili.com/69180811"
+    },
+    {
+      "role": "author-video-index",
+      "title": "蓝色大肥鱼 · 黑猫勇者",
+      "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-69180811"
+    }
+  ],
+  "archiveIndex": {
+    "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-69180811",
+    "title": "claude：你这是在支使我？ 重发！ 怎么开口你已经学过三回了。",
+    "usedFor": "discovery"
+  }
+}

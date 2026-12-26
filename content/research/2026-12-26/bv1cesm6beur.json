@@ -1,0 +1,48 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1CEsM6bEur/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1CEsM6bEur",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T10:37:48.922Z",
+  "scope": "Official view metadata and still upload cover were checked. The source records credit public descriptions and do not grant any right to redistribute the artwork or recordings.",
+  "sourceSha256": "48e17c8fcd90b9acb95a55a8dc7f6853f93e2fe3c6de3ca49525a9626f593326",
+  "descriptionSha256": "37155bd43d52004c0d5c3b7fa7306128866ce3b46a5d0d4f6a2055576fc761a6",
+  "metadata": {
+    "bvid": "BV1CEsM6bEur",
+    "title": "肥鱼：小克小克，为什么书上说女人就是美酒啊？",
+    "owner": {
+      "mid": 69180811,
+      "name": "黑猫勇者"
+    },
+    "pubdate": 1794886200,
+    "duration": 37
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/ebe9a847551f8c3bef3bd6dab1933f9573964614.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T10:37:52.041Z",
+    "width": 1448,
+    "height": 814,
+    "format": "jpeg",
+    "bytes": 121526,
+    "sha256": "e80a54a61f354d4cf2e7057de078deade6b57eafd1916cafed22a0bad2364322"
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "黑猫勇者",
+      "url": "https://space.bilibili.com/69180811"
+    },
+    {
+      "role": "author-video-index",
+      "title": "蓝色大肥鱼 · 黑猫勇者",
+      "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-69180811"
+    }
+  ],
+  "archiveIndex": {
+    "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-69180811",
+    "title": "肥鱼：小克小克，为什么书上说女人就是美酒啊？",
+    "usedFor": "discovery"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1Ri4u6XE5Z/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Ri4u6XE5Z",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T10:37:55.837Z",
+  "scope": "Official view metadata and still upload cover were checked. The source records credit public descriptions and do not grant any right to redistribute the artwork or recordings.",
+  "sourceSha256": "6e52e988dcdea4f892e46e2f1acb3c3301ec13c536a267d66ab2a4e4e8c2c914",
+  "descriptionSha256": "754e12e0ba7946bb723cff7191a674da2367843bf94019e1ac359da3613f9ddc",
+  "metadata": {
+    "bvid": "BV1Ri4u6XE5Z",
+    "title": "家里养了一只耄耋和一只大肥鱼",
+    "owner": {
+      "mid": 69180811,
+      "name": "黑猫勇者"
+    },
+    "pubdate": 1793676600,
+    "duration": 35
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/a5b2a2b9ae8f96105d42a75d1bd2b639448150a4.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T10:37:56.388Z",
+    "width": 720,
+    "height": 405,
+    "format": "jpeg",
+    "bytes": 29895,
+    "sha256": "bf82d430fdfe6e57a6df2e9848daf3f9da7e74f3719f754bfd8310e0e5cd75b5"
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "黑猫勇者",
+      "url": "https://space.bilibili.com/69180811"
+    },
+    {
+      "role": "author-video-index",
+      "title": "蓝色大肥鱼 · 黑猫勇者",
+      "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-69180811"
+    }
+  ],
+  "archiveIndex": {
+    "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-69180811",
+    "title": "家里养了一只耄耋和一只大肥鱼",
+    "usedFor": "discovery"
+  }
+}

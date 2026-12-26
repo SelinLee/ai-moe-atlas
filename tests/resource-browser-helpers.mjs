@@ -36,6 +36,7 @@ export async function inspectCards(page) {
     const cover = card.querySelector('.upload-cover-link');
     const source = card.querySelector('.cover-source-link');
     const failure = card.querySelector('[data-like-refresh-failure]');
+    const coverCheck = card.querySelector('[data-upload-cover-pending]');
     const observed = failure?.querySelector('time');
     const credit = card.querySelector('figcaption a');
     const avatar = card.querySelector('figure[data-avatar-excerpt]');
@@ -45,6 +46,11 @@ export async function inspectCards(page) {
       embed: Boolean(card.querySelector('video,iframe')),
       label: cover?.textContent, cover: cover?.href, source: source?.getAttribute('href'),
       sourceCount: card.querySelectorAll('.cover-source-link').length,
+      coverCheck: coverCheck && {
+        reason: coverCheck.dataset.uploadCoverPending,
+        observedAt: coverCheck.querySelector('time').dateTime,
+        href: coverCheck.querySelector('a').href,
+      },
       avatar: avatar && {
         character: avatar.dataset.avatarExcerpt,
         license: avatar.querySelector('a[href^="https://creativecommons.org/"]')?.href,

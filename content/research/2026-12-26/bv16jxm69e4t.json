@@ -1,0 +1,53 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV16jxM69E4T/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV16jxM69E4T",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T10:37:21.900Z",
+  "scope": "Official view metadata and still upload cover were checked. The source records credit public descriptions and do not grant any right to redistribute the artwork or recordings.",
+  "sourceSha256": "cf15cbd0e4e791847c11d603e8617dabeed68bcd9bbb1057235c40826d6c9e6e",
+  "descriptionSha256": "c5eae2020cdfc918b31a78ce09557a7bde8aece9f5dd4bc77f904fcfebc724a2",
+  "metadata": {
+    "bvid": "BV16jxM69E4T",
+    "title": "Deepseek的告白【我不准你 忘记我】",
+    "owner": {
+      "mid": 1513368379,
+      "name": "桃莉鸭"
+    },
+    "pubdate": 1793086730,
+    "duration": 39
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/05881f8687d812d9732ee0fcebf4081888d8239c.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T10:37:25.028Z",
+    "width": 1450,
+    "height": 815,
+    "format": "jpeg",
+    "bytes": 133925,
+    "sha256": "99a2fcc0c610611b1906bf8a0a471d48304b6101ab9f60b7206b5f80229c8ec7"
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "桃莉鸭",
+      "url": "https://space.bilibili.com/1513368379"
+    },
+    {
+      "role": "author-video-index",
+      "title": "蓝色大肥鱼 · 桃莉鸭",
+      "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-1513368379"
+    },
+    {
+      "role": "uploader-cited-original",
+      "title": "桃莉鸭注明的原视频",
+      "url": "https://www.bilibili.com/video/BV1uksSzNENV/"
+    }
+  ],
+  "archiveIndex": {
+    "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-1513368379",
+    "title": "Deepseek的告白【我不准你 忘记我】",
+    "usedFor": "discovery"
+  }
+}

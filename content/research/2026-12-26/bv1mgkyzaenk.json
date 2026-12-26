@@ -1,0 +1,48 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1MGkYzaENk/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1MGkYzaENk",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T10:38:15.339Z",
+  "scope": "Official view metadata and still upload cover were checked. The source records credit public descriptions and do not grant any right to redistribute the artwork or recordings.",
+  "sourceSha256": "36f955faf2097733d9cfe2187a0ee35757465aae21331d7f2561f828d9c8e3bf",
+  "descriptionSha256": "0e9fc97d277fd69a162d5d97f4f66074b5c20cec3aca1569a96474ddb6d2ccfb",
+  "metadata": {
+    "bvid": "BV1MGkYzaENk",
+    "title": "oi，大肥鱼你这家伙偷吃我外卖偷吃得很开心嘛",
+    "owner": {
+      "mid": 69180811,
+      "name": "黑猫勇者"
+    },
+    "pubdate": 1796471979,
+    "duration": 127
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/34ef9521542ac52e642f08aecc0eb94d175b2bd8.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T10:38:15.638Z",
+    "width": 1442,
+    "height": 811,
+    "format": "jpeg",
+    "bytes": 97579,
+    "sha256": "52e2cc9a51d74e0d4395e65b8fe79c83dcff2906825e5834468975b201834550"
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "黑猫勇者",
+      "url": "https://space.bilibili.com/69180811"
+    },
+    {
+      "role": "author-video-index",
+      "title": "蓝色大肥鱼 · 黑猫勇者",
+      "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-69180811"
+    }
+  ],
+  "archiveIndex": {
+    "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-69180811",
+    "title": "oi，大肥鱼你这家伙偷吃我外卖偷吃得很开心嘛",
+    "usedFor": "discovery"
+  }
+}

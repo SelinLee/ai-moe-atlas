@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-26 · 原投稿封面状态与两位作者的作品
+
+作品详情会显示原封面待核、占位图或空白图，以及官方查询入口和核验日期。歌曲页在提供首帧时也保留原封面状态。为桃莉鸭《AI 娘的文艺复兴》与黑猫勇者《出逃大小姐与蓝色大肥鱼》补上作者档案入口。两条档案中的图像均未能核实，原封面继续待补。本次复查 5 条旧投稿的官方封面入口。[封面与出处核验](../content/research/2026-12-26/bilibili-author-index-cover-followup.json)
+
+补录桃莉鸭与黑猫勇者的 17 条二创，逐条核对原投稿封面、署名和累计点赞。两人的《人是猫》版本已关联原曲，简介明确列出的动画与音频来源分别保留。二创全榜增至 3,070 条，本次无到期点赞复查。[《人是猫》版本](https://selinlee.github.io/ai-moe-atlas/zh/songs/#humans-are-cats) · [点赞快照](../content/research/2026-12-26/bilibili-cumulative-likes-december-26-artist-archive-supplement.json)
+
 ### 2026-12-26 · 《家养 AI》正片、番外与合编
 
 补齐中分_背带裤作者合集剩余 25 条投稿的独立条目、原封面、署名和官方累计点赞，36 条作品均可在目录中检索。保留游乐园上篇、中篇、中下篇和结篇的顺序，以及第 1–5、6–10、11–15 集三份合编。游乐园结篇与雪绒鲸短片同时保留合集标题和原帖现用标题。封面链接回官方图片，逐件转载许可待核。[作者合集](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#zhongfen-home-ai-series-playlist) · [逐条核验](../content/research/2026-12-26/home-ai-complete-playlist-review.json)

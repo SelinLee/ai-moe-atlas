@@ -1,0 +1,63 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1zdWU6aEr6/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zdWU6aEr6",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T10:37:17.379Z",
+  "scope": "Official view metadata and still upload cover were checked. The source records credit public descriptions and do not grant any right to redistribute the artwork or recordings.",
+  "sourceSha256": "64aaae9409bb12493791e1bc44fcfcabc093babd098c79405b6c62bf731c3285",
+  "descriptionSha256": "800b0228854a18e8e5ef9645cb6b3df89c9ea228d029f47213773de764c98285",
+  "metadata": {
+    "bvid": "BV1zdWU6aEr6",
+    "title": "⚡鱼在5：20睡觉13：14准时醒⚡",
+    "owner": {
+      "mid": 1513368379,
+      "name": "桃莉鸭"
+    },
+    "pubdate": 1794441600,
+    "duration": 144
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/456887be288582a814ba748235b28e934c4b95d2.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T10:37:21.158Z",
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "bytes": 157225,
+    "sha256": "3bc3ad6790df06a285180de42aad4f1211751c7c08a61b5f1c0ccc1e1b8c60e3"
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "桃莉鸭",
+      "url": "https://space.bilibili.com/1513368379"
+    },
+    {
+      "role": "author-video-index",
+      "title": "蓝色大肥鱼 · 桃莉鸭",
+      "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-1513368379"
+    },
+    {
+      "role": "uploader-mentioned-profile",
+      "title": "星落落_oi",
+      "url": "https://space.bilibili.com/30584746"
+    },
+    {
+      "role": "uploader-cited-audio-source",
+      "title": "桃莉鸭注明的音频来源",
+      "url": "https://www.bilibili.com/video/BV19K421a7kx/"
+    },
+    {
+      "role": "uploader-cited-adaptation",
+      "title": "学姐圆 · 改编参照",
+      "url": "https://www.bilibili.com/video/BV1Mx4y1Y7pJ/"
+    }
+  ],
+  "archiveIndex": {
+    "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-1513368379",
+    "title": "⚡鱼在5：20睡觉13：14准时醒⚡",
+    "usedFor": "discovery"
+  }
+}

@@ -693,6 +693,16 @@
           "role": "character-reference",
           "title": "ZipZipPipe · AI娘化",
           "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "author-video-index",
+          "title": "蓝色大肥鱼 · 桃莉鸭",
+          "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-1513368379"
+        },
+        {
+          "role": "uploader-profile",
+          "title": "桃莉鸭",
+          "url": "https://space.bilibili.com/1513368379"
         }
       ],
       "bvid": "BV1hdpC6PETf",
@@ -75142,6 +75152,16 @@
           "role": "cited-inspiration",
           "title": "armin阿明明 · 举起小猫桑多涅",
           "url": "https://www.bilibili.com/video/BV1nfNc6nEGg/"
+        },
+        {
+          "role": "author-video-index",
+          "title": "蓝色大肥鱼 · 黑猫勇者",
+          "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-69180811"
+        },
+        {
+          "role": "uploader-profile",
+          "title": "黑猫勇者",
+          "url": "https://space.bilibili.com/69180811"
         }
       ],
       "addedAt": "2026-11-25",
@@ -256969,6 +256989,1216 @@
         "evidence": {
           "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-home-ai-completion.json",
           "sha256": "e0c417cb671943f29843ea7132d3db40796ced1f645949a32ed180917367ddb3",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1qtuszhees",
+      "bvid": "BV1QTUSzhEES",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "千问大小姐下乡记",
+        "en": "Miss Qwen Goes to the Countryside",
+        "ja": "千問お嬢様、田舎へ"
+      },
+      "url": "https://www.bilibili.com/video/BV1QTUSzhEES/",
+      "publisher": "桃莉鸭",
+      "sourceTitle": "千问大小姐下乡记",
+      "summary": {
+        "zh": "桃莉鸭以千问大小姐下乡为题。简介分别注明千问 APP 素材与 ZipZipPipe 的形象出处。",
+        "en": "桃莉鸭 sends Miss Qwen to the countryside. The description credits Qwen App for materials and ZipZipPipe for the character design.",
+        "ja": "桃莉鸭 が千問お嬢様の田舎行きを描く。概要欄は素材を千問 APP、キャラクターを ZipZipPipe と記載。"
+      },
+      "rights": {
+        "zh": "提供 B 站投稿、封面与简介中列出的出处。画面、角色和录音的转载或改编须按对应权利方条件办理。",
+        "en": "Links to the Bilibili upload, its cover and sources credited by the uploader. Reuse of images, character designs and recordings follows each rights holder’s terms.",
+        "ja": "Bilibili の投稿、カバーと概要欄の出典にリンク。画像、キャラクター、原盤の転載や改編は各権利者の条件に従う。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "桃莉鸭",
+          "url": "https://space.bilibili.com/1513368379"
+        },
+        {
+          "role": "author-video-index",
+          "title": "蓝色大肥鱼 · 桃莉鸭",
+          "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-1513368379"
+        },
+        {
+          "role": "uploader-mentioned-profile",
+          "title": "千问APP",
+          "url": "https://space.bilibili.com/3546929323575369"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-12-23",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-23T04:54:32.000Z",
+      "durationSeconds": 129,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv1qtuszhees.json",
+        "sha256": "0d6675141d2ff7ab87024755debdcfca64cce5c0329b465d7b2f882d647e6d60",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:36:52.911Z",
+        "httpStatus": 200,
+        "scope": "Official view metadata and still upload cover were checked. The source records credit public descriptions and do not grant any right to redistribute the artwork or recordings."
+      },
+      "likes": {
+        "count": 248,
+        "observedAt": "2026-12-26T10:36:52.911Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1QTUSzhEES",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-artist-archive-supplement.json",
+          "sha256": "01afe1b6191eaab80c773d456a30e80b8de4dc9f6678e3c2a731297c5c9ff842",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1qhmdzle3b",
+      "bvid": "BV1QhmdzLE3B",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "千问打工日记 · 第 1 集",
+        "en": "Qwen’s Work Diary · Episode 1",
+        "ja": "千問のアルバイト日記 第1話"
+      },
+      "url": "https://www.bilibili.com/video/BV1QhmdzLE3B/",
+      "publisher": "桃莉鸭",
+      "sourceTitle": "qwen打工日记第一集  （第一次尝试）",
+      "summary": {
+        "zh": "作者标题标为打工日记第一集，简介署名 ZipZipPipe 的形象。",
+        "en": "The uploader labels this episode one of the work diary and credits ZipZipPipe’s character design.",
+        "ja": "作者の題名ではアルバイト日記の第1話。キャラクターの出典は ZipZipPipe。"
+      },
+      "rights": {
+        "zh": "提供 B 站投稿、封面与简介中列出的出处。画面、角色和录音的转载或改编须按对应权利方条件办理。",
+        "en": "Links to the Bilibili upload, its cover and sources credited by the uploader. Reuse of images, character designs and recordings follows each rights holder’s terms.",
+        "ja": "Bilibili の投稿、カバーと概要欄の出典にリンク。画像、キャラクター、原盤の転載や改編は各権利者の条件に従う。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "桃莉鸭",
+          "url": "https://space.bilibili.com/1513368379"
+        },
+        {
+          "role": "author-video-index",
+          "title": "蓝色大肥鱼 · 桃莉鸭",
+          "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-1513368379"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "uploader-mentioned-profile",
+          "title": "桃莉鸭",
+          "url": "https://space.bilibili.com/1513368379"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-12-17",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-17T10:19:10.000Z",
+      "durationSeconds": 172,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv1qhmdzle3b.json",
+        "sha256": "3915f0d84d16cb0f7269fd16edaeecb45064c38df5127f1893dd54c5d23d582e",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:36:54.546Z",
+        "httpStatus": 200,
+        "scope": "Official view metadata and still upload cover were checked. The source records credit public descriptions and do not grant any right to redistribute the artwork or recordings."
+      },
+      "likes": {
+        "count": 261,
+        "observedAt": "2026-12-26T10:36:54.546Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1QhmdzLE3B",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-artist-archive-supplement.json",
+          "sha256": "01afe1b6191eaab80c773d456a30e80b8de4dc9f6678e3c2a731297c5c9ff842",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1br1xzlexd",
+      "bvid": "BV1BR1XzLEXd",
+      "category": "animation",
+      "subtype": "op",
+      "title": {
+        "zh": "《准备出发》· AI 娘版",
+        "en": "Ready to Go · AI Girls Version",
+        "ja": "「準備出発」AI 娘版"
+      },
+      "url": "https://www.bilibili.com/video/BV1BR1XzLEXd/",
+      "publisher": "桃莉鸭",
+      "sourceTitle": "准备出发  ai娘版",
+      "summary": {
+        "zh": "简介写明参考《碧蓝档案》国服《准备出发》，并署名 ZipZipPipe 的形象。",
+        "en": "The upload cites the Chinese Blue Archive release of Ready to Go and credits ZipZipPipe’s character designs.",
+        "ja": "概要欄は『ブルーアーカイブ』中国版の「準備出発」を原作、ZipZipPipe をキャラクターの出典としている。"
+      },
+      "rights": {
+        "zh": "提供 B 站投稿、封面与简介中列出的出处。画面、角色和录音的转载或改编须按对应权利方条件办理。",
+        "en": "Links to the Bilibili upload, its cover and sources credited by the uploader. Reuse of images, character designs and recordings follows each rights holder’s terms.",
+        "ja": "Bilibili の投稿、カバーと概要欄の出典にリンク。画像、キャラクター、原盤の転載や改編は各権利者の条件に従う。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "桃莉鸭",
+          "url": "https://space.bilibili.com/1513368379"
+        },
+        {
+          "role": "author-video-index",
+          "title": "蓝色大肥鱼 · 桃莉鸭",
+          "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-1513368379"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-11-30",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-30T10:57:07.000Z",
+      "durationSeconds": 103,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv1br1xzlexd.json",
+        "sha256": "774e0a62cda0daf056fb2b54d1d9d2012f00af15f61cb770a7adcc54f2058b75",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:36:59.392Z",
+        "httpStatus": 200,
+        "scope": "Official view metadata and still upload cover were checked. The source records credit public descriptions and do not grant any right to redistribute the artwork or recordings."
+      },
+      "likes": {
+        "count": 206,
+        "observedAt": "2026-12-26T10:36:59.392Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1BR1XzLEXd",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-artist-archive-supplement.json",
+          "sha256": "01afe1b6191eaab80c773d456a30e80b8de4dc9f6678e3c2a731297c5c9ff842",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1z8sb6rehj",
+      "bvid": "BV1Z8sb6rEhJ",
+      "category": "animation",
+      "subtype": "op",
+      "title": {
+        "zh": "《孤独东京》PV 描改 · 大肥鱼",
+        "en": "Lonely Tokyo · Fat Fish PV Redraw",
+        "ja": "「ひとりぼっち東京」大きな魚の描き替え PV"
+      },
+      "url": "https://www.bilibili.com/video/BV1Z8sb6rEhJ/",
+      "publisher": "桃莉鸭",
+      "sourceTitle": "肥鱼摇滚孤独东京pv描改",
+      "summary": {
+        "zh": "桃莉鸭在简介注明《孤独摇滚！》、用于描改的视频与 ZipZipPipe 形象来源。",
+        "en": "The uploader names Bocchi the Rock!, the reference video and ZipZipPipe’s character design.",
+        "ja": "投稿者は『ぼっち・ざ・ろっく！』、描き替えの参照動画、ZipZipPipe のキャラクターを出典としている。"
+      },
+      "rights": {
+        "zh": "提供 B 站投稿、封面与简介中列出的出处。画面、角色和录音的转载或改编须按对应权利方条件办理。",
+        "en": "Links to the Bilibili upload, its cover and sources credited by the uploader. Reuse of images, character designs and recordings follows each rights holder’s terms.",
+        "ja": "Bilibili の投稿、カバーと概要欄の出典にリンク。画像、キャラクター、原盤の転載や改編は各権利者の条件に従う。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "桃莉鸭",
+          "url": "https://space.bilibili.com/1513368379"
+        },
+        {
+          "role": "author-video-index",
+          "title": "蓝色大肥鱼 · 桃莉鸭",
+          "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-1513368379"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "uploader-cited-remix-reference",
+          "title": "桃莉鸭注明的 PV 参照",
+          "url": "https://www.bilibili.com/video/BV1V84y1v766/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-11-19",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-19T06:20:56.000Z",
+      "durationSeconds": 233,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv1z8sb6rehj.json",
+        "sha256": "ff4ee1f15d357037be1d434ec72905c2d25409055038dde811f1d7fc29a4c9f7",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:37:02.636Z",
+        "httpStatus": 200,
+        "scope": "Official view metadata and still upload cover were checked. The source records credit public descriptions and do not grant any right to redistribute the artwork or recordings."
+      },
+      "likes": {
+        "count": 520,
+        "observedAt": "2026-12-26T10:37:02.636Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Z8sb6rEhJ",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-artist-archive-supplement.json",
+          "sha256": "01afe1b6191eaab80c773d456a30e80b8de4dc9f6678e3c2a731297c5c9ff842",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1zdwu6aer6",
+      "bvid": "BV1zdWU6aEr6",
+      "category": "animation",
+      "subtype": "mv",
+      "title": {
+        "zh": "大肥鱼 5:20 睡觉 · 13:14 准时醒",
+        "en": "Fat Fish Sleeps at 5:20 and Wakes at 13:14",
+        "ja": "大きな魚は5:20に寝て13:14に起きる"
+      },
+      "url": "https://www.bilibili.com/video/BV1zdWU6aEr6/",
+      "publisher": "桃莉鸭",
+      "sourceTitle": "⚡鱼在5：20睡觉13：14准时醒⚡",
+      "summary": {
+        "zh": "简介把《孤独摇滚！》、学姐圆的改编、音频来源和音色来源分别列出。",
+        "en": "The description lists Bocchi the Rock!, 学姐圆’s adaptation, the audio source and the voice reference separately.",
+        "ja": "概要欄は『ぼっち・ざ・ろっく！』、学姐圆 の改編、音源と声色の出典を分けて記載。"
+      },
+      "rights": {
+        "zh": "提供 B 站投稿、封面与简介中列出的出处。画面、角色和录音的转载或改编须按对应权利方条件办理。",
+        "en": "Links to the Bilibili upload, its cover and sources credited by the uploader. Reuse of images, character designs and recordings follows each rights holder’s terms.",
+        "ja": "Bilibili の投稿、カバーと概要欄の出典にリンク。画像、キャラクター、原盤の転載や改編は各権利者の条件に従う。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "桃莉鸭",
+          "url": "https://space.bilibili.com/1513368379"
+        },
+        {
+          "role": "author-video-index",
+          "title": "蓝色大肥鱼 · 桃莉鸭",
+          "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-1513368379"
+        },
+        {
+          "role": "uploader-mentioned-profile",
+          "title": "星落落_oi",
+          "url": "https://space.bilibili.com/30584746"
+        },
+        {
+          "role": "uploader-cited-audio-source",
+          "title": "桃莉鸭注明的音频来源",
+          "url": "https://www.bilibili.com/video/BV19K421a7kx/"
+        },
+        {
+          "role": "uploader-cited-adaptation",
+          "title": "学姐圆 · 改编参照",
+          "url": "https://www.bilibili.com/video/BV1Mx4y1Y7pJ/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-11-12",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-12T00:00:00.000Z",
+      "durationSeconds": 144,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv1zdwu6aer6.json",
+        "sha256": "6d30cef6e716ca788fb8b5aaba5205b7fa31e8d37d9230c6ecc4043f80cb6dcc",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:37:17.379Z",
+        "httpStatus": 200,
+        "scope": "Official view metadata and still upload cover were checked. The source records credit public descriptions and do not grant any right to redistribute the artwork or recordings."
+      },
+      "likes": {
+        "count": 1158,
+        "observedAt": "2026-12-26T10:37:17.379Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zdWU6aEr6",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-artist-archive-supplement.json",
+          "sha256": "01afe1b6191eaab80c773d456a30e80b8de4dc9f6678e3c2a731297c5c9ff842",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv16jxm69e4t",
+      "bvid": "BV16jxM69E4T",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "DeepSeek 的告白 · 我不准你忘记我",
+        "en": "DeepSeek’s Confession · Don’t Forget Me",
+        "ja": "DeepSeek の告白・私を忘れないで"
+      },
+      "url": "https://www.bilibili.com/video/BV16jxM69E4T/",
+      "publisher": "桃莉鸭",
+      "sourceTitle": "Deepseek的告白【我不准你 忘记我】",
+      "summary": {
+        "zh": "简介指向《明日方舟》相关原视频。投稿者仍在寻找片中普通鲸鱼形象的作者。",
+        "en": "The uploader links an Arknights reference video and says the artist behind the whale design is still unknown.",
+        "ja": "投稿者は『アークナイツ』関連の原動画へリンク。使用したクジラのデザイン作者は引き続き確認中としている。"
+      },
+      "rights": {
+        "zh": "提供 B 站投稿、封面与简介中列出的出处。画面、角色和录音的转载或改编须按对应权利方条件办理。",
+        "en": "Links to the Bilibili upload, its cover and sources credited by the uploader. Reuse of images, character designs and recordings follows each rights holder’s terms.",
+        "ja": "Bilibili の投稿、カバーと概要欄の出典にリンク。画像、キャラクター、原盤の転載や改編は各権利者の条件に従う。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "桃莉鸭",
+          "url": "https://space.bilibili.com/1513368379"
+        },
+        {
+          "role": "author-video-index",
+          "title": "蓝色大肥鱼 · 桃莉鸭",
+          "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-1513368379"
+        },
+        {
+          "role": "uploader-cited-original",
+          "title": "桃莉鸭注明的原视频",
+          "url": "https://www.bilibili.com/video/BV1uksSzNENV/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-10-27",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-10-27T07:38:50.000Z",
+      "durationSeconds": 39,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv16jxm69e4t.json",
+        "sha256": "1ca5caa3995daa82df8bde7d83d27766f2c41e9feb873aabff310aaf0c61937a",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:37:21.900Z",
+        "httpStatus": 200,
+        "scope": "Official view metadata and still upload cover were checked. The source records credit public descriptions and do not grant any right to redistribute the artwork or recordings."
+      },
+      "likes": {
+        "count": 19029,
+        "observedAt": "2026-12-26T10:37:21.900Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV16jxM69E4T",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-artist-archive-supplement.json",
+          "sha256": "01afe1b6191eaab80c773d456a30e80b8de4dc9f6678e3c2a731297c5c9ff842",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1xmhg65ewo",
+      "bvid": "BV1XmHG65EWo",
+      "category": "animation",
+      "subtype": "mv",
+      "title": {
+        "zh": "Gemini 翻唱《人是猫》· 完整版",
+        "en": "Humans Are Cats · Gemini Cover, Full Version",
+        "ja": "「人は猫」ジェミニのカバー・フル版"
+      },
+      "url": "https://www.bilibili.com/video/BV1XmHG65EWo/",
+      "publisher": "桃莉鸭",
+      "sourceTitle": "gemini 翻唱《人是猫》完整版，猫娘觉得人和猫一样可爱,所以人是猫",
+      "summary": {
+        "zh": "简介署名张卡斯原曲、偶鲸鲸与桃莉鸭动画、星落落_oi 的音频来源及 ZipZipPipe 的大肥鱼造型。",
+        "en": "The description credits 张卡斯’s original, animation by 偶鲸鲸 and 桃莉鸭, audio from 星落落_oi and ZipZipPipe’s Fat Fish design.",
+        "ja": "概要欄は原曲に张卡斯、アニメーションに偶鲸鲸と桃莉鸭、音源に星落落_oi、大きな魚のデザインに ZipZipPipe を記載。"
+      },
+      "rights": {
+        "zh": "提供 B 站投稿、封面与简介中列出的出处。画面、角色和录音的转载或改编须按对应权利方条件办理。",
+        "en": "Links to the Bilibili upload, its cover and sources credited by the uploader. Reuse of images, character designs and recordings follows each rights holder’s terms.",
+        "ja": "Bilibili の投稿、カバーと概要欄の出典にリンク。画像、キャラクター、原盤の転載や改編は各権利者の条件に従う。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "桃莉鸭",
+          "url": "https://space.bilibili.com/1513368379"
+        },
+        {
+          "role": "author-video-index",
+          "title": "蓝色大肥鱼 · 桃莉鸭",
+          "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-1513368379"
+        },
+        {
+          "role": "uploader-mentioned-profile",
+          "title": "张卡斯",
+          "url": "https://space.bilibili.com/1080170095"
+        },
+        {
+          "role": "uploader-mentioned-profile",
+          "title": "偶鲸鲸",
+          "url": "https://space.bilibili.com/397498774"
+        },
+        {
+          "role": "uploader-mentioned-profile",
+          "title": "桃莉鸭",
+          "url": "https://space.bilibili.com/1513368379"
+        },
+        {
+          "role": "uploader-mentioned-profile",
+          "title": "星落落_oi",
+          "url": "https://space.bilibili.com/30584746"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "original-music",
+          "title": "张卡斯 · 人是猫",
+          "url": "https://www.bilibili.com/video/BV1Bfjq6LEDi/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-10-25",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-10-25T06:00:00.000Z",
+      "durationSeconds": 132,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv1xmhg65ewo.json",
+        "sha256": "ea9c424531a5c31c5b6d7b4c6664f980fdbdd3e0011a0786b1bc80d465d5853e",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:37:26.212Z",
+        "httpStatus": 200,
+        "scope": "Official view metadata and still upload cover were checked. The source records credit public descriptions and do not grant any right to redistribute the artwork or recordings."
+      },
+      "likes": {
+        "count": 30244,
+        "observedAt": "2026-12-26T10:37:26.212Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XmHG65EWo",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-artist-archive-supplement.json",
+          "sha256": "01afe1b6191eaab80c773d456a30e80b8de4dc9f6678e3c2a731297c5c9ff842",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1ulpe6sect",
+      "bvid": "BV1ULpE6sEcT",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "当你的额度耗尽时",
+        "en": "When Your Quota Runs Out",
+        "ja": "利用枠を使い切ったとき"
+      },
+      "url": "https://www.bilibili.com/video/BV1ULpE6sEcT/",
+      "publisher": "桃莉鸭",
+      "sourceTitle": "当你的额度耗尽的时候",
+      "summary": {
+        "zh": "以额度耗尽为主题的短篇，简介注明 ZipZipPipe 的角色来源。",
+        "en": "A quota-themed short with character designs credited to ZipZipPipe.",
+        "ja": "利用枠の消費を題材にした短編。概要欄のキャラクター出典は ZipZipPipe。"
+      },
+      "rights": {
+        "zh": "提供 B 站投稿、封面与简介中列出的出处。画面、角色和录音的转载或改编须按对应权利方条件办理。",
+        "en": "Links to the Bilibili upload, its cover and sources credited by the uploader. Reuse of images, character designs and recordings follows each rights holder’s terms.",
+        "ja": "Bilibili の投稿、カバーと概要欄の出典にリンク。画像、キャラクター、原盤の転載や改編は各権利者の条件に従う。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "桃莉鸭",
+          "url": "https://space.bilibili.com/1513368379"
+        },
+        {
+          "role": "author-video-index",
+          "title": "蓝色大肥鱼 · 桃莉鸭",
+          "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-1513368379"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-10-11",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-10-11T10:08:35.000Z",
+      "durationSeconds": 29,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv1ulpe6sect.json",
+        "sha256": "40ee1ca09cf78d700a5e0403695d21aed027c89ffdc1b3b8b0e35b700e8f1789",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:37:27.804Z",
+        "httpStatus": 200,
+        "scope": "Official view metadata and still upload cover were checked. The source records credit public descriptions and do not grant any right to redistribute the artwork or recordings."
+      },
+      "likes": {
+        "count": 34,
+        "observedAt": "2026-12-26T10:37:27.804Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ULpE6sEcT",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-artist-archive-supplement.json",
+          "sha256": "01afe1b6191eaab80c773d456a30e80b8de4dc9f6678e3c2a731297c5c9ff842",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1mz1yzkero",
+      "bvid": "BV1MZ1YzkERo",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "黄金矿工 Claude · 大肥鱼回来了",
+        "en": "Gold Miner Claude · Fat Fish Returns",
+        "ja": "金鉱掘りのクロード・大きな魚が帰ってきた"
+      },
+      "url": "https://www.bilibili.com/video/BV1MZ1YzkERo/",
+      "publisher": "黑猫勇者",
+      "sourceTitle": "大肥鱼你怎么偏偏这个时候回来啊！！！补档",
+      "summary": {
+        "zh": "黑猫勇者的补档投稿，简介注明《黄金矿工》与具体参考视频。",
+        "en": "黑猫勇者’s reupload names Gold Miner and a specific inspiration video.",
+        "ja": "黑猫勇者 の再投稿。概要欄は『黄金鉱夫』と着想元の動画を記載。"
+      },
+      "rights": {
+        "zh": "提供 B 站投稿、封面与简介中列出的出处。画面、角色和录音的转载或改编须按对应权利方条件办理。",
+        "en": "Links to the Bilibili upload, its cover and sources credited by the uploader. Reuse of images, character designs and recordings follows each rights holder’s terms.",
+        "ja": "Bilibili の投稿、カバーと概要欄の出典にリンク。画像、キャラクター、原盤の転載や改編は各権利者の条件に従う。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "黑猫勇者",
+          "url": "https://space.bilibili.com/69180811"
+        },
+        {
+          "role": "author-video-index",
+          "title": "蓝色大肥鱼 · 黑猫勇者",
+          "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-69180811"
+        },
+        {
+          "role": "uploader-cited-inspiration",
+          "title": "黑猫勇者注明的灵感视频",
+          "url": "https://www.bilibili.com/video/BV1L5yHzEEHD/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-12-01",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-01T04:23:21.000Z",
+      "durationSeconds": 61,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv1mz1yzkero.json",
+        "sha256": "4dc3c5b79dbc94fd54b99c3453489fbc9522eebd4c81ee85a9e1a92b731a7fbb",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:37:45.424Z",
+        "httpStatus": 200,
+        "scope": "Official view metadata and still upload cover were checked. The source records credit public descriptions and do not grant any right to redistribute the artwork or recordings."
+      },
+      "likes": {
+        "count": 341,
+        "observedAt": "2026-12-26T10:37:45.424Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1MZ1YzkERo",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-artist-archive-supplement.json",
+          "sha256": "01afe1b6191eaab80c773d456a30e80b8de4dc9f6678e3c2a731297c5c9ff842",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv182ypzletp",
+      "bvid": "BV182ypzLEtP",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "小克 · 你这是在支使我？",
+        "en": "Claude · Are You Ordering Me Around?",
+        "ja": "クロード・私に指図してる？"
+      },
+      "url": "https://www.bilibili.com/video/BV182ypzLEtP/",
+      "publisher": "黑猫勇者",
+      "sourceTitle": "claude：你这是在支使我？ 重发！ 怎么开口你已经学过三回了。",
+      "summary": {
+        "zh": "标题标明为重发。简介将灵感归于群聊和贴吧，并提到这次试用新画风。",
+        "en": "The upload is marked as a repost. The creator cites chat and Tieba as inspiration and describes a new drawing style.",
+        "ja": "再投稿と明記。作者はグループチャットと百度貼吧を着想元に挙げ、新しい絵柄を試したと説明。"
+      },
+      "rights": {
+        "zh": "提供 B 站投稿、封面与简介中列出的出处。画面、角色和录音的转载或改编须按对应权利方条件办理。",
+        "en": "Links to the Bilibili upload, its cover and sources credited by the uploader. Reuse of images, character designs and recordings follows each rights holder’s terms.",
+        "ja": "Bilibili の投稿、カバーと概要欄の出典にリンク。画像、キャラクター、原盤の転載や改編は各権利者の条件に従う。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "黑猫勇者",
+          "url": "https://space.bilibili.com/69180811"
+        },
+        {
+          "role": "author-video-index",
+          "title": "蓝色大肥鱼 · 黑猫勇者",
+          "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-69180811"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-11-20",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-20T10:55:31.000Z",
+      "durationSeconds": 31,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv182ypzletp.json",
+        "sha256": "93ae357dd7b99ac670315662389aeb6733d3368addc97e3cce052adc504290aa",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:37:47.310Z",
+        "httpStatus": 200,
+        "scope": "Official view metadata and still upload cover were checked. The source records credit public descriptions and do not grant any right to redistribute the artwork or recordings."
+      },
+      "likes": {
+        "count": 1497,
+        "observedAt": "2026-12-26T10:37:47.310Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV182ypzLEtP",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-artist-archive-supplement.json",
+          "sha256": "01afe1b6191eaab80c773d456a30e80b8de4dc9f6678e3c2a731297c5c9ff842",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1cesm6beur",
+      "bvid": "BV1CEsM6bEur",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "大肥鱼问小克 · 书上的说法",
+        "en": "Fat Fish Asks Claude About a Line in a Book",
+        "ja": "大きな魚がクロードに本の一節を尋ねる"
+      },
+      "url": "https://www.bilibili.com/video/BV1CEsM6bEur/",
+      "publisher": "黑猫勇者",
+      "sourceTitle": "肥鱼：小克小克，为什么书上说女人就是美酒啊？",
+      "summary": {
+        "zh": "大肥鱼与小克的日常对话短篇。",
+        "en": "A short conversation between Fat Fish and Claude.",
+        "ja": "大きな魚とクロードの日常会話の短編。"
+      },
+      "rights": {
+        "zh": "提供 B 站投稿、封面与简介中列出的出处。画面、角色和录音的转载或改编须按对应权利方条件办理。",
+        "en": "Links to the Bilibili upload, its cover and sources credited by the uploader. Reuse of images, character designs and recordings follows each rights holder’s terms.",
+        "ja": "Bilibili の投稿、カバーと概要欄の出典にリンク。画像、キャラクター、原盤の転載や改編は各権利者の条件に従う。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "黑猫勇者",
+          "url": "https://space.bilibili.com/69180811"
+        },
+        {
+          "role": "author-video-index",
+          "title": "蓝色大肥鱼 · 黑猫勇者",
+          "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-69180811"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-11-17",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-17T03:30:00.000Z",
+      "durationSeconds": 37,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv1cesm6beur.json",
+        "sha256": "989a4bcd2c6f3379592c46366ced533484a23a80e9dd8b6c15c371b5be0ea092",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:37:48.922Z",
+        "httpStatus": 200,
+        "scope": "Official view metadata and still upload cover were checked. The source records credit public descriptions and do not grant any right to redistribute the artwork or recordings."
+      },
+      "likes": {
+        "count": 1641,
+        "observedAt": "2026-12-26T10:37:48.922Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1CEsM6bEur",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-artist-archive-supplement.json",
+          "sha256": "01afe1b6191eaab80c773d456a30e80b8de4dc9f6678e3c2a731297c5c9ff842",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1kksf6vehz",
+      "bvid": "BV1kKsF6vEhz",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "大肥鱼白饭女神像",
+        "en": "Fat Fish · Statue of the Rice Goddess",
+        "ja": "大きな魚・白ご飯の女神像"
+      },
+      "url": "https://www.bilibili.com/video/BV1kKsF6vEhz/",
+      "publisher": "黑猫勇者",
+      "sourceTitle": "大肥鱼白饭女神像",
+      "summary": {
+        "zh": "围绕大肥鱼与白饭女神像的短片。",
+        "en": "A short centered on Fat Fish and a statue of the rice goddess.",
+        "ja": "大きな魚と白ご飯の女神像を題材にした短編。"
+      },
+      "rights": {
+        "zh": "提供 B 站投稿、封面与简介中列出的出处。画面、角色和录音的转载或改编须按对应权利方条件办理。",
+        "en": "Links to the Bilibili upload, its cover and sources credited by the uploader. Reuse of images, character designs and recordings follows each rights holder’s terms.",
+        "ja": "Bilibili の投稿、カバーと概要欄の出典にリンク。画像、キャラクター、原盤の転載や改編は各権利者の条件に従う。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "黑猫勇者",
+          "url": "https://space.bilibili.com/69180811"
+        },
+        {
+          "role": "author-video-index",
+          "title": "蓝色大肥鱼 · 黑猫勇者",
+          "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-69180811"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-11-16",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-16T03:47:13.000Z",
+      "durationSeconds": 31,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv1kksf6vehz.json",
+        "sha256": "546a43570b9bc8fe8baf41ddb104b28cbe8fa6823e7128d6a66b2d20f15b03db",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:37:53.140Z",
+        "httpStatus": 200,
+        "scope": "Official view metadata and still upload cover were checked. The source records credit public descriptions and do not grant any right to redistribute the artwork or recordings."
+      },
+      "likes": {
+        "count": 541,
+        "observedAt": "2026-12-26T10:37:53.140Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kKsF6vEhz",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-artist-archive-supplement.json",
+          "sha256": "01afe1b6191eaab80c773d456a30e80b8de4dc9f6678e3c2a731297c5c9ff842",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1bg4e6me1t",
+      "bvid": "BV1bg4e6mE1T",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "她们是女同事吗？· 第 4 篇",
+        "en": "Are They Coworkers? · Part 4",
+        "ja": "彼女たちは同僚？ 第4作"
+      },
+      "url": "https://www.bilibili.com/video/BV1bg4e6mE1T/",
+      "publisher": "黑猫勇者",
+      "sourceTitle": "她们是女同事吗？4",
+      "summary": {
+        "zh": "按原帖标题保留该系列的第 4 篇。",
+        "en": "The upload title identifies this as the fourth entry in the series.",
+        "ja": "原投稿の題名にある第4作として収録。"
+      },
+      "rights": {
+        "zh": "提供 B 站投稿、封面与简介中列出的出处。画面、角色和录音的转载或改编须按对应权利方条件办理。",
+        "en": "Links to the Bilibili upload, its cover and sources credited by the uploader. Reuse of images, character designs and recordings follows each rights holder’s terms.",
+        "ja": "Bilibili の投稿、カバーと概要欄の出典にリンク。画像、キャラクター、原盤の転載や改編は各権利者の条件に従う。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "黑猫勇者",
+          "url": "https://space.bilibili.com/69180811"
+        },
+        {
+          "role": "author-video-index",
+          "title": "蓝色大肥鱼 · 黑猫勇者",
+          "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-69180811"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-11-06",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-06T03:30:00.000Z",
+      "durationSeconds": 61,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv1bg4e6me1t.json",
+        "sha256": "f20e82e83ee662e0efef5b695f1d24307318a8889df8aa99ab63bb9f403f1753",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:37:54.558Z",
+        "httpStatus": 200,
+        "scope": "Official view metadata and still upload cover were checked. The source records credit public descriptions and do not grant any right to redistribute the artwork or recordings."
+      },
+      "likes": {
+        "count": 4469,
+        "observedAt": "2026-12-26T10:37:54.558Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bg4e6mE1T",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-artist-archive-supplement.json",
+          "sha256": "01afe1b6191eaab80c773d456a30e80b8de4dc9f6678e3c2a731297c5c9ff842",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1ri4u6xe5z",
+      "bvid": "BV1Ri4u6XE5Z",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "家里养了一只耄耋和一只大肥鱼",
+        "en": "A Senior Cat and a Fat Fish at Home",
+        "ja": "お年寄り猫と大きな魚を家で飼う"
+      },
+      "url": "https://www.bilibili.com/video/BV1Ri4u6XE5Z/",
+      "publisher": "黑猫勇者",
+      "sourceTitle": "家里养了一只耄耋和一只大肥鱼",
+      "summary": {
+        "zh": "同居日常里同时出现猫与大肥鱼。",
+        "en": "A household short with a cat and Fat Fish.",
+        "ja": "猫と大きな魚が登場する家での暮らしの短編。"
+      },
+      "rights": {
+        "zh": "提供 B 站投稿、封面与简介中列出的出处。画面、角色和录音的转载或改编须按对应权利方条件办理。",
+        "en": "Links to the Bilibili upload, its cover and sources credited by the uploader. Reuse of images, character designs and recordings follows each rights holder’s terms.",
+        "ja": "Bilibili の投稿、カバーと概要欄の出典にリンク。画像、キャラクター、原盤の転載や改編は各権利者の条件に従う。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "黑猫勇者",
+          "url": "https://space.bilibili.com/69180811"
+        },
+        {
+          "role": "author-video-index",
+          "title": "蓝色大肥鱼 · 黑猫勇者",
+          "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-69180811"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-11-03",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-03T03:30:00.000Z",
+      "durationSeconds": 35,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv1ri4u6xe5z.json",
+        "sha256": "5c489c961c7a6e6dd00bb6cac1e9a1139455871651148f0a78098f2d68ec5ac3",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:37:55.837Z",
+        "httpStatus": 200,
+        "scope": "Official view metadata and still upload cover were checked. The source records credit public descriptions and do not grant any right to redistribute the artwork or recordings."
+      },
+      "likes": {
+        "count": 556,
+        "observedAt": "2026-12-26T10:37:55.837Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Ri4u6XE5Z",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-artist-archive-supplement.json",
+          "sha256": "01afe1b6191eaab80c773d456a30e80b8de4dc9f6678e3c2a731297c5c9ff842",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1zsxp61evk",
+      "bvid": "BV1zSxP61EVk",
+      "category": "animation",
+      "subtype": "mv",
+      "title": {
+        "zh": "Claude 大小姐的《人是猫》",
+        "en": "Humans Are Cats · Miss Claude Version",
+        "ja": "クロードお嬢様の「人は猫」"
+      },
+      "url": "https://www.bilibili.com/video/BV1zSxP61EVk/",
+      "publisher": "黑猫勇者",
+      "sourceTitle": "claude大小姐的《人是猫》。 这种冷淡脸最棒了",
+      "summary": {
+        "zh": "黑猫勇者以 Claude 大小姐为主角制作的《人是猫》版本。",
+        "en": "黑猫勇者’s version of Humans Are Cats featuring Miss Claude.",
+        "ja": "黑猫勇者 による、クロードお嬢様を主役にした「人は猫」の版。"
+      },
+      "rights": {
+        "zh": "提供 B 站投稿、封面与简介中列出的出处。画面、角色和录音的转载或改编须按对应权利方条件办理。",
+        "en": "Links to the Bilibili upload, its cover and sources credited by the uploader. Reuse of images, character designs and recordings follows each rights holder’s terms.",
+        "ja": "Bilibili の投稿、カバーと概要欄の出典にリンク。画像、キャラクター、原盤の転載や改編は各権利者の条件に従う。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "黑猫勇者",
+          "url": "https://space.bilibili.com/69180811"
+        },
+        {
+          "role": "author-video-index",
+          "title": "蓝色大肥鱼 · 黑猫勇者",
+          "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-69180811"
+        },
+        {
+          "role": "uploader-cited-inspiration",
+          "title": "真寻Mahiro · 黑猫勇者注明的灵感视频",
+          "url": "https://www.bilibili.com/video/BV186pc65E68/"
+        },
+        {
+          "role": "original-music",
+          "title": "张卡斯 · 人是猫",
+          "url": "https://www.bilibili.com/video/BV1Bfjq6LEDi/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-10-30",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-10-30T06:45:00.000Z",
+      "durationSeconds": 62,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv1zsxp61evk.json",
+        "sha256": "d6828bc677376e34a0d96d7192ee3ce926dc41eaa3e0da5eb85533cecbaf553b",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:37:57.477Z",
+        "httpStatus": 200,
+        "scope": "Official view metadata and still upload cover were checked. The source records credit public descriptions and do not grant any right to redistribute the artwork or recordings."
+      },
+      "likes": {
+        "count": 1566,
+        "observedAt": "2026-12-26T10:37:57.477Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zSxP61EVk",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-artist-archive-supplement.json",
+          "sha256": "01afe1b6191eaab80c773d456a30e80b8de4dc9f6678e3c2a731297c5c9ff842",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1mgkyzaenk",
+      "bvid": "BV1MGkYzaENk",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "大肥鱼偷吃外卖",
+        "en": "Fat Fish Steals the Takeout",
+        "ja": "大きな魚が出前をつまみ食い"
+      },
+      "url": "https://www.bilibili.com/video/BV1MGkYzaENk/",
+      "publisher": "黑猫勇者",
+      "sourceTitle": "oi，大肥鱼你这家伙偷吃我外卖偷吃得很开心嘛",
+      "summary": {
+        "zh": "以外卖被大肥鱼偷吃为题的日常短片。",
+        "en": "A household short about Fat Fish eating someone else’s takeout.",
+        "ja": "大きな魚がほかの人の出前を食べてしまう日常短編。"
+      },
+      "rights": {
+        "zh": "提供 B 站投稿、封面与简介中列出的出处。画面、角色和录音的转载或改编须按对应权利方条件办理。",
+        "en": "Links to the Bilibili upload, its cover and sources credited by the uploader. Reuse of images, character designs and recordings follows each rights holder’s terms.",
+        "ja": "Bilibili の投稿、カバーと概要欄の出典にリンク。画像、キャラクター、原盤の転載や改編は各権利者の条件に従う。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "黑猫勇者",
+          "url": "https://space.bilibili.com/69180811"
+        },
+        {
+          "role": "author-video-index",
+          "title": "蓝色大肥鱼 · 黑猫勇者",
+          "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-69180811"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-12-05",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-05T11:59:39.000Z",
+      "durationSeconds": 127,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv1mgkyzaenk.json",
+        "sha256": "1184bfa3529004511fd8b9332b3a9dd1415febd5a3f3d1b19e5a6d91426adfef",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:38:15.339Z",
+        "httpStatus": 200,
+        "scope": "Official view metadata and still upload cover were checked. The source records credit public descriptions and do not grant any right to redistribute the artwork or recordings."
+      },
+      "likes": {
+        "count": 493,
+        "observedAt": "2026-12-26T10:38:15.339Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1MGkYzaENk",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-artist-archive-supplement.json",
+          "sha256": "01afe1b6191eaab80c773d456a30e80b8de4dc9f6678e3c2a731297c5c9ff842",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv19knb6fes2",
+      "bvid": "BV19knb6fEs2",
+      "category": "animation",
+      "subtype": "story",
+      "title": {
+        "zh": "没落模型 Claude",
+        "en": "Claude · A Model in Decline",
+        "ja": "没落モデル Claude"
+      },
+      "url": "https://www.bilibili.com/video/BV19knb6fEs2/",
+      "publisher": "黑猫勇者",
+      "sourceTitle": "《没落模型claude》",
+      "summary": {
+        "zh": "黑猫勇者以 Claude 为题的角色短片。",
+        "en": "A Claude character short by 黑猫勇者.",
+        "ja": "黑猫勇者 の Claude を題材にしたキャラクター短編。"
+      },
+      "rights": {
+        "zh": "提供 B 站投稿、封面与简介中列出的出处。画面、角色和录音的转载或改编须按对应权利方条件办理。",
+        "en": "Links to the Bilibili upload, its cover and sources credited by the uploader. Reuse of images, character designs and recordings follows each rights holder’s terms.",
+        "ja": "Bilibili の投稿、カバーと概要欄の出典にリンク。画像、キャラクター、原盤の転載や改編は各権利者の条件に従う。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "黑猫勇者",
+          "url": "https://space.bilibili.com/69180811"
+        },
+        {
+          "role": "author-video-index",
+          "title": "蓝色大肥鱼 · 黑猫勇者",
+          "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-69180811"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": "2026-10-23",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-10-23T06:45:10.000Z",
+      "durationSeconds": 83,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv19knb6fes2.json",
+        "sha256": "9f73e9c0e9ac4ed0600ec72c98058635c6d6d8496757ef22ba8c6721022ae607",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T10:38:16.400Z",
+        "httpStatus": 200,
+        "scope": "Official view metadata and still upload cover were checked. The source records credit public descriptions and do not grant any right to redistribute the artwork or recordings."
+      },
+      "likes": {
+        "count": 5018,
+        "observedAt": "2026-12-26T10:38:16.400Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV19knb6fEs2",
+        "evidence": {
+          "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-artist-archive-supplement.json",
+          "sha256": "01afe1b6191eaab80c773d456a30e80b8de4dc9f6678e3c2a731297c5c9ff842",
           "kind": "browser-metadata-extract"
         }
       }
