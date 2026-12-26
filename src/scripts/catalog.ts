@@ -22,7 +22,7 @@ function filter(){
   document.getElementById('catalog-whale')!.hidden=!(entity.value==='deepseek'||(entity.value==='all'&&isWhaleTopic(q)));
   document.querySelectorAll<HTMLElement>('#catalog [data-card]').forEach(card=>{
     const show=terms.every(term=>card.dataset.search!.includes(term))
-      &&(kind==='all'||card.dataset.kind===kind)&&(entity.value==='all'||card.dataset.entity===entity.value)
+      &&(kind==='all'||card.dataset.kind===kind||(kind==='portrait'&&card.dataset.portrait==='true'))&&(entity.value==='all'||card.dataset.entity===entity.value)
       &&(style.value==='all'||card.dataset.style===style.value);
     card.hidden=!show;if(show)count++;
   });

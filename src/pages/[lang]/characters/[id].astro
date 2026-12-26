@@ -1,5 +1,7 @@
 ---
 import { readFile } from 'node:fs/promises';
+import AvatarExcerpt from '../../../components/AvatarExcerpt.astro';
+import { avatarExcerpts, avatarText } from '../../../lib/avatar-excerpts';
 import ArtworkRevision from '../../../components/ArtworkRevision.astro';
 import { byOrigin, byFamily, revisionText } from '../../../lib/artwork-revisions';
 import WhaleRelations from '../../../components/WhaleRelations.astro';
@@ -26,6 +28,8 @@ import { resourceText } from '../../../lib/resource-text';
 export function getStaticPaths(){return locales.flatMap(lang=>characters.map(character=>({params:{lang,id:character.id},props:{character}})));}
 const lang=Astro.params.lang as Locale,s=t(lang),c=Astro.props.character;
 const model=characterModel(c.id);
+const portrait=avatarExcerpts.get(c.id);
+const avatar=avatarText[lang];
 const originalReview=originalReviews.get(c.id);
 const originalLink={zh:'查看高清原图与授权',en:'Originals and rights',ja:'原寸画像と利用条件'}[lang];
 const relatedRigs=resources.filter(resource=>rigEntries.get(resource.id)?.characterId===c.id);
@@ -51,11 +55,12 @@ const variant=familyEdition?.portraits.find(p=>c.id===familyEdition.characterId+
  </a>}
  {deepseek&&<a class="back-link family-link" href={wu.family}>{ws.family} →</a>}
  </div>
- <section class="detail-hero"><div class="detail-art" style={`--card-bg:${c.bg}`}>
+ <section class="detail-hero">
+ {portrait ? <AvatarExcerpt item={portrait} name={c.name[lang]} {lang} context="detail"/> : <div class="detail-art" style={`--card-bg:${c.bg}`}>
  {c.preview?<img src={path(c.preview)} alt={c.name[lang]} width="512" height="512"/>:<div class="source-art"><Icon name="book" size={48}/><strong>{entityName(c.entity)}</strong><span>{c.author}</span><p class="subtle">{s.sourceOnly}</p></div>}
- </div><div class="detail-info"><h1>{c.name[lang]}</h1><div style="margin-top:16px"><span class="pill">{entityName(c.entity)}</span><span class="pill">{c.official?s.official:s.unofficial}</span><span class="pill">{s[c.style as 'clay'|'anime'|'pixel'|'mascot']}</span></div><p class="description">{c.description[lang]}</p><dl class="metadata"><dt>{s.author}</dt><dd><a class="text-link" href={c.authorUrl} target="_blank" rel="noopener noreferrer">{c.author} ↗</a></dd><dt>{s.license}</dt><dd>{c.downloadable?licenseLabel:s.sourceOnly}</dd><dt>{s.checked}</dt><dd>{c.verifiedAt}</dd></dl><div class="button-row">{originalReview&&<a class="button" href="#creator-gallery">{originalLink} ↓</a>}{model&&<a class="button model-jump" href="#model-preview"><span aria-hidden="true">◈</span>{modelText[lang].open}</a>}{c.downloadable&&<PackDownload id={c.id} label={s.pack}/>}<a class="button secondary" href={c.source} target="_blank" rel="noopener noreferrer">{s.viewSource}<Icon name="external" size={15}/></a></div>{coverInHero&&<div class="file-links"><UploadCoverLink publication={c.originalPublication} lang={lang}/></div>}<p class="subtle">{c.downloadable?usageLabel:s.noMirror}</p></div></section>
+ </div>}<div class="detail-info"><h1>{c.name[lang]}</h1><div style="margin-top:16px"><span class="pill">{entityName(c.entity)}</span><span class="pill">{c.official?s.official:s.unofficial}</span><span class="pill">{s[c.style as 'clay'|'anime'|'pixel'|'mascot']}</span></div><p class="description">{c.description[lang]}</p><dl class="metadata"><dt>{s.author}</dt><dd><a class="text-link" href={c.authorUrl} target="_blank" rel="noopener noreferrer">{c.author} ↗</a></dd><dt>{s.license}</dt><dd>{portrait ? <a class="text-link" href={portrait.permission} target="_blank" rel="noopener noreferrer">{avatar.label} · CC BY-NC-SA 4.0 ↗</a> : c.downloadable?licenseLabel:s.sourceOnly}</dd><dt>{s.checked}</dt><dd>{c.verifiedAt}</dd></dl><div class="button-row">{originalReview&&<a class="button" href="#creator-gallery">{originalLink} ↓</a>}{model&&<a class="button model-jump" href="#model-preview"><span aria-hidden="true">◈</span>{modelText[lang].open}</a>}{c.downloadable&&<PackDownload id={c.id} label={s.pack}/>}<a class="button secondary" href={c.source} target="_blank" rel="noopener noreferrer">{s.viewSource}<Icon name="external" size={15}/></a></div>{coverInHero&&<div class="file-links"><UploadCoverLink publication={c.originalPublication} lang={lang}/></div>}<p class="subtle">{portrait ? avatar.scope : c.downloadable?usageLabel:s.noMirror}</p></div></section>
  {model&&<ModelPreview model={model} lang={lang}/>}
- <div class="detail-columns"><section class="panel"><h2>{s.about}</h2><p>{c.story[lang]}</p><h3>{s.features}</h3><p>{c.features[lang]}</p><h3>{s.changes}</h3><p>{c.downloadable?s.changesText:s.referenceNote}</p></section><section class="panel"><h2>{s.sourceChain}</h2><ol class="source-chain">{c.attribution.map(a=>{
+ <div class="detail-columns"><section class="panel"><h2>{s.about}</h2><p>{c.story[lang]}</p><h3>{s.features}</h3><p>{c.features[lang]}</p><h3>{s.changes}</h3><p>{portrait ? avatar.changes : c.downloadable?s.changesText:s.referenceNote}</p></section><section class="panel"><h2>{s.sourceChain}</h2><ol class="source-chain">{c.attribution.map(a=>{
    const profile=profileFor(a);
    return <li><small>{ws.roleNames[a.role]}</small><a href={a.url} target="_blank" rel="noopener noreferrer">{a.name} ↗</a>
    {profile&&<small><a class="credit-link" data-credit={profile.slug} href={wu.creator(profile.slug)}>{ws.profile} →</a></small>}{'publication' in a&&a.publication&&<small><a href={a.publication} target="_blank" rel="noopener noreferrer">{s.upstream}</a></small>}</li>})}</ol><p>{c.provenanceNote[lang]}</p><div class="file-links"><a href={c.originalPublication} target="_blank" rel="noopener noreferrer">{s.upstream} ↗</a>{!coverInHero&&<UploadCoverLink publication={c.originalPublication} lang={lang}/>}<a href={c.licenseUrl} target="_blank" rel="noopener noreferrer">{s.license} ↗</a>{manifest?.source.rights.evidenceUrl && manifest.source.rights.evidenceUrl!==c.licenseUrl && <a href={manifest.source.rights.evidenceUrl} data-artwork-license-evidence target="_blank" rel="noopener noreferrer">{s.licenseEvidence} ↗</a>}</div></section></div>

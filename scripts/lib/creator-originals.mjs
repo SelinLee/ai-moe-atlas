@@ -117,3 +117,64 @@ export function assertCreatorOriginals(batch, characters, reviews) {
   }
   return { families: families.size, files: seen.size };
 }
+
+// Separate creators and post metadata may supplement a record but never
+// activate a preview or replace a licensed file by similarity.
+export function assertRepresentativeSources(data, originals) {
+  const { reviewedAt, pixiv, history, yaji } = data;
+  assert.equal(reviewedAt, originals.reviewedAt);
+  assert(history.repository === authorRepo && history.commit === originals.sources.primary.commit &&
+    positive(history.revisionCount) && history.additionalImages === 0, 'Unpinned history check');
+  const posts = new Set();
+  const expected = new Map();
+  const knownFiles = new Set();
+  for (const family of originals.families) {
+    for (const e of family.editions) {
+      if (e.id === 'current' || e.id === 'oldWan') expected.set(family.entity + '/' + e.id, e.files.length);
+      if (['current', 'oldWan', 'previous'].includes(e.id)) e.files.forEach(f => knownFiles.add(f.gitBlobSha));
+    }
+  }
+  assert.equal(history.distinctExistingImages, knownFiles.size);
+  for (const post of pixiv) {
+    const key = post.entity + '/' + post.edition;
+    assert(post.creatorId === '72492206' && /^\d+$/.test(post.workId) && !posts.has(post.workId) &&
+      post.dimensionsMatch && expected.get(key) === post.pageCount, 'Mismatched Pixiv post');
+    for (const record of [post.metadata, post.pageList]) {
+      assert(positive(record.bytes) && digest.test(record.sha256) && localDate(record.observedAt) === reviewedAt &&
+        Date.parse(post.publishedAt) <= Date.parse(record.observedAt), 'Missing Pixiv metadata evidence');
+    }
+    posts.add(post.workId);
+    expected.delete(key);
+  }
+  assert(!expected.size, 'Missing comparison');
+  const { source, families, locations } = yaji;
+  assert(source.repository === 'xtding233/yaji-illustration' && oid.test(source.commit) &&
+    source.designer === '小紫（@SumireY）' && source.publisher === '雅集（Yaji）' && source.generator === 'Codex' &&
+    source.notice.path === 'README.md' && source.license === cc && source.terms === 'L66-L72' &&
+    source.scope === 'original-contributions-only' && source.display === 'link-only' &&
+    source.redistribution === 'unconfirmed', 'Invalid independent edition or rights');
+  assertFile(source.notice, reviewedAt);
+  const { earlier } = yaji;
+  assert(earlier.repository === source.repository && oid.test(earlier.commit) && earlier.commit !== source.commit &&
+    earlier.notice.path === 'README.md' && earlier.terms === 'L17-L23', 'Missing first-edition rights');
+  assertFile(earlier.notice, reviewedAt);
+  assert.deepEqual(families.map(f => f.entity).sort(), ['amazon-ergo', 'microsoft-mai']);
+  const seen = new Set();
+  for (const family of families) {
+    const ergo = family.entity === 'amazon-ergo';
+    assert.equal(family.name, ergo ? 'Ergo' : 'MAI');
+    assert.equal(family.files.length, ergo ? 8 : 7);
+    assert.deepEqual(family.files.filter(f => f.earlier).map(f => f.path), ergo
+      ? ['characters/ergo/01-parasol.png', 'characters/ergo/02-greeting.png'] : []);
+    assert.equal(family.origin, ergo ? 'L61' : 'L63');
+    for (const file of family.files) {
+      assertFile(file, reviewedAt);
+      assert(!seen.has(file.sha256) && file.path.startsWith('characters/' + family.name.toLowerCase() + '/') &&
+        file.path.endsWith('.png') && lines.test(file.row) && positive(file.width) && positive(file.height) &&
+        localized(file.label) && localized(locations[file.marker]), 'Missing alternate artwork evidence');
+      assert.equal(file.marker, file.path.includes('/03-') ? (ergo ? 'brooch' : 'xp') : (ergo ? 'smile' : 'window'));
+      seen.add(file.sha256);
+    }
+  }
+  return seen.size;
+}

@@ -14,6 +14,8 @@
 
 ## 家族与资源检索回归
 
+2026-12-26 起，[署名头像局部](BASELINES.zh.md#avatar-details)单独记录。完整图的展示与打包判断保持独立。私有原件目录需保留作者仓库的目录结构。运行 `node scripts/build-avatar-excerpts.mjs <原件目录>` 对照主体和署名的原始像素哈希。第二个参数可指定尚不存在的输出目录。
+
 2026-12-25 起，[家族索引](https://selinlee.github.io/ai-moe-atlas/zh/models/) 区分本站原件和作者链接。核验口径见[家族覆盖记录](BASELINES.zh.md)。在独立的本地 Chrome 无头会话中运行 `npm run test:families`，核对三视图落点、原件尺寸、SHA-256 和仅链接条目。
 
 [分类浏览](https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=animation&sort=likes) 每次载入 30 张卡片。[作品详情列表](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation) 每页 24 条。分享单件作品时沿用 `resources/?category=…#作品ID`，排名变化后仍可定位。发布前运行 `npm run test:directory` 和 `npm run test:resources`，检查跨页顺序、别名、旧链接、语言切换、无脚本翻页和网络重试。

@@ -14,6 +14,8 @@
 
 ## ファミリー一覧と資料検索の確認
 
+2026年12月26日から[署名付きアイコンの一部](BASELINES.ja.md#avatar-details)を個別に記録しています。原画全体の掲載と配布の判断は独立しています。非公開の原画フォルダーには作者のディレクトリ構成を維持し、`node scripts/build-avatar-excerpts.mjs <原画フォルダー>` で画像と署名の画素ハッシュを確認します。第2引数で新しい出力先を指定できます。
+
 2026年12月25日から、[ファミリー一覧](https://selinlee.github.io/ai-moe-atlas/ja/models/) で収蔵原画と作者へのリンクを区別しています。集計方法は[収録状況](BASELINES.ja.md)をご覧ください。独立したヘッドレス Chrome で `npm run test:families` を実行し、三面図のリンク先、原画の寸法、SHA-256、リンクのみの項目を確認します。
 
 [カテゴリー別の閲覧](https://selinlee.github.io/ai-moe-atlas/ja/collection/?category=animation&sort=likes) では一度に30件を読み込みます。[詳細一覧](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation) は1ページ24件です。個別の作品を共有する際は、順位が変わっても参照できるように `resources/?category=…#作品ID` を使います。公開前に `npm run test:directory` と `npm run test:resources` でページ間の順序、別名、旧リンク、言語切り替え、スクリプト無効時の移動、通信失敗後の再試行を確認します。

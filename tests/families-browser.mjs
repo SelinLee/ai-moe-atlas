@@ -43,9 +43,10 @@ try {
       await page.selectOption('#family-sheets', type);
       assert.equal(await visible.count(), new Set(links.filter(a => a.type === type).map(a => a.family)).size);
     }
-    await page.click('[data-family-filter="candidate"]');
-    assert.ok(await visible.count() > 0);
-    assert.equal(await page.locator('[data-baseline]:visible:not([data-state=candidate])').count(), 0);
+    await page.click('[data-family-filter="portrait"]');
+    assert.equal(await visible.count(), 10);
+    assert.equal(await page.locator('[data-baseline]:visible:not([data-state=portrait])').count(), 0);
+    assert.equal(await page.locator('[data-baseline]:visible [data-avatar-excerpt] img').count(), 10);
     const saved = page.url();
     assert.ok((await page.locator('.language-switch a').first().getAttribute('href')).includes(new URL(saved).search));
     await page.reload();
@@ -70,6 +71,16 @@ try {
     assert.ok(await page.isVisible('#family-empty'));
     await query.fill('ＨＥＲＭＥＳ');
     assert.ok(await page.isVisible('[data-baseline=hermes]'));
+    await page.click('#family-reset');
+    await page.click('[data-family-filter="candidate"]');
+    assert.ok(await visible.count() > 0);
+    assert.equal(await page.locator('[data-baseline]:visible:not([data-state=candidate])').count(), 0);
+    assert.equal(await visible.locator('img').count(), 0);
+    await page.goto(root + 'catalog/?kind=portrait');
+    assert.equal(await page.locator('#catalog [data-card]:visible').count(), 10);
+    assert.equal(await page.locator('[data-avatar-excerpt]:visible').count(), 10);
+    assert(await page.locator('.filter-tabs').evaluate(el => el.scrollWidth <= el.clientWidth + 1));
+    assert(await fits());
     await page.goto(root + 'catalog/?q=' + encodeURIComponent('ＲｅｉＹｕｋｉ  Gemini'));
     assert.equal(await page.locator('#catalog [data-card]:visible').count(), 1);
     assert.ok(await page.locator('[data-card]:visible a[href$="/characters/reiyuki-gemini-chan/"]').first().isVisible());

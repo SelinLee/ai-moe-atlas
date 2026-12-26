@@ -17,3 +17,12 @@ export function assertUsageReview(review) {
     if (use.decision === 'allowed' && !allowsUse([review], review.characterId, purpose)) throw new Error('Allowed use needs retained artwork and evidence');
   }
 }
+
+// This narrow decision belongs to a signed derivative, never the full work.
+export function hasApprovedAvatar(review) {
+  const a = review?.avatarExcerpt;
+  return a?.decision === 'allowed' && a.scope === 'avatar-detail-only' &&
+    a.reviewedAt === review.reviewedAt && a.license === 'https://creativecommons.org/licenses/by-nc-sa/4.0/' &&
+    !!a.permission && !!a.termsSha256 && !!a.sourceSha256 && !!a.output?.sha256 &&
+    !!a.output.signatureSha256 && a.output.path === 'avatar-excerpts/' + review.characterId + '.png';
+}

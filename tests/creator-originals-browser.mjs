@@ -2,6 +2,8 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {blobUrl, linesUrl, originalUrl} from '../src/lib/original-review.mjs';
 
+const related = JSON.parse(await readFile('content/research/2026-12-26/representative-sources.json', 'utf8'));
+const reviews = JSON.parse(await readFile('content/reviews/artwork-uses.json', 'utf8'));
 const batch = JSON.parse(await readFile('content/research/2026-12-26/creator-originals.json','utf8'));
 
 export async function checkOriginals(browser, root, lang, width) {
@@ -21,6 +23,9 @@ export async function checkOriginals(browser, root, lang, width) {
   let count = 0;
   try {
     assert((await p.goto(root + 'models/?state=candidate&views=external')).ok());
+    await p.waitForSelector('[data-family-filter="portrait"][aria-pressed=true]');
+    assert.equal(new URL(p.url()).searchParams.get('state'), 'portrait');
+    assert.equal(await p.locator('[data-avatar-excerpt]:visible').count(), 10);
     const links = await p.locator('[data-family-review]').evaluateAll(nodes =>
       Object.fromEntries(nodes.map(a => [a.closest('[data-baseline]').dataset.baseline, a.href])));
     for (const family of batch.families) {
@@ -31,6 +36,37 @@ export async function checkOriginals(browser, root, lang, width) {
       assert.equal(await p.locator('a[href="#creator-gallery"]').count(), 1);
       assert.equal(await p.locator('#creator-gallery[open]').count(), 1);
       assert.equal(await p.locator('[data-edition] img, [data-edition] [download], [data-original-file]').count(), 0);
+      const detail = p.locator('[data-avatar-excerpt]');
+      const a = reviews.find(r => r.characterId === family.characterId).avatarExcerpt;
+      assert.equal(await detail.getAttribute('data-avatar-excerpt'), family.characterId);
+      assert.equal(await detail.locator('[data-avatar-grant]').getAttribute('href'), a.permission);
+      assert.equal(await detail.locator('img').evaluate(async img => {
+        await img.decode();
+        return img.naturalWidth + 'x' + img.naturalHeight;
+      }), a.output.width + 'x' + a.output.height);
+      assert((await detail.locator('figcaption').innerText()).includes('@甶丶'));
+      assert.equal(await detail.locator('a[href="' + a.license + '"]').count(), 1);
+      assert.equal(await detail.locator('code').textContent(), a.output.sha256);
+      assert.equal(await p.locator('main [download], main [href*="/packs/"]').count(), 0);
+      const other = related.yaji.families.find(d => d.entity === family.entity);
+      if (other) {
+        await p.locator('.shortcuts a[href="#creator-yaji-1"]').click();
+        await p.locator('#creator-yaji-1').waitFor({state: 'visible'});
+        const section = p.locator('[data-other-artist]');
+        assert((await section.innerText()).includes(related.yaji.source.designer));
+        assert.equal(await section.locator('img, [download]').count(), 0);
+        const rows = section.locator('[data-yaji-file]');
+        assert.equal(await rows.count(), other.files.length);
+        for (const [index, file] of other.files.entries()) {
+          const item = rows.nth(index);
+          const version = file.earlier ? related.yaji.earlier : related.yaji.source;
+          assert.equal(await item.locator('a[href="' + linesUrl(version, version.notice.path, version.terms) + '"]').count(), 1);
+          assert.equal(await item.locator('code').textContent(), file.sha256);
+          await item.locator('[data-alternate-png]').click({trial: true, timeout: 4000});
+          assert.equal(await item.locator('a[href="' + originalUrl(version, file) + '"]').count(), 1);
+        }
+        assert(await fits(), url + ' alternate design');
+      }
       const editions = await p.locator('[data-edition]').evaluateAll(els => els.map(el => ({
         id: el.dataset.edition,
         scope: el.querySelector('[data-mark-scope]')?.textContent,

@@ -7,9 +7,11 @@ import sharp from 'sharp';
 const origin=process.env.ATLAS_TEST_URL??'http://127.0.0.1:4322/ai-moe-atlas';
 const chars=JSON.parse(await readFile('content/characters.json','utf8'));
 const selections=JSON.parse(await readFile('content/baselines.json','utf8'));
+const avatarIds=new Set(JSON.parse(await readFile('content/reviews/artwork-uses.json','utf8'))
+ .filter(r=>r.avatarExcerpt?.decision==='allowed').map(r=>r.characterId));
 const baselineStates=selections.map(selection=>{
  const character=chars.find(c=>c.id===selection.characterId);
- return !character?'missing':character.preview&&character.downloadable?'ready':'candidate';
+ return !character?'missing':character.preview&&character.downloadable?'ready':avatarIds.has(character.id)?'portrait':'candidate';
 });
 await mkdir('.qa',{recursive:true});
 const browser=await chromium.launch({...(process.env.CHROME_PATH?{executablePath:process.env.CHROME_PATH}:{channel:'chrome'}),headless:true});
@@ -59,6 +61,8 @@ try {
   assert.equal(await page.locator('[data-state="candidate"]').count(),baselineStates.filter(state=>state==='candidate').length);
   assert.equal(await page.locator('[data-state="missing"]').count(),baselineStates.filter(state=>state==='missing').length);
   assert.equal(await page.locator('[data-state="candidate"] img').count(),0);
+  assert.equal(await page.locator('[data-state="portrait"] [data-avatar-excerpt] img').count(),avatarIds.size);
+  assert.equal(await page.locator('[data-on-site]').getAttribute('data-on-site'),String(baselineStates.filter(state=>state==='ready'||state==='portrait').length));
   await page.goto(`${origin}/${lang}/assets/`,{waitUntil:'domcontentloaded'});
   const qwenPack=page.locator('.asset-section').filter({has:page.locator('a[href$="/packs/mx1951-qwen.zip"]')});
   const olderQwenPack=page.locator('.asset-section').filter({has:page.locator('a[href$="/packs/zipzippipe-qwen.zip"]')});

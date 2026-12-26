@@ -109,6 +109,9 @@ for (const [file, lang, directory, timeline, galleries] of layouts) {
   assert.equal(await read(`docs/screenshots/overview-${lang}.svg`), generated.svg);
   const coverage = generated.svg.match(/<g id="coverage">([\s\S]*?)<\/g>/)[1];
   assert.equal((coverage.match(/<rect /g) ?? []).length, baselines.length);
+  assert.ok(contents.includes('models/?state=portrait)'));
+  assert.equal((coverage.match(/#83c9be/g) ?? []).length, baselines.filter(b =>
+    reviews.some(r => r.characterId === b.characterId && r.avatarExcerpt?.decision === 'allowed')).length);
   const whale = emotes.characters.find(c => c.id === 'deepseek');
   const {image} = whale.emotes.find(e => e.id === 'heart');
   assert.ok(generated.svg.includes(image.sha256) && generated.svg.includes(image.path));

@@ -6,7 +6,31 @@
 
 目标：先为索引内每个 AI 收集一张可展示、可溯源的已有形象，再扩充表情与素材。本站默认展示不表示官方、唯一或社区公认版本。
 
-**2026-12-26 · 61 个 AI 家族中，33 个已有可展示与下载的代表形象，28 个已有候选。** [实时覆盖表](https://selinlee.github.io/ai-moe-atlas/zh/models/)
+**2026-12-26 · 61 个家族中，43 个可在本站查看代表形象。33 个有下载包，10 个展示署名头像局部，其余 18 个待核。** [实时覆盖表](https://selinlee.github.io/ai-moe-atlas/zh/models/)
+
+<a id="avatar-details"></a>
+### 署名头像局部
+
+[查看这 10 个家族](https://selinlee.github.io/ai-moe-atlas/zh/models/?state=portrait)。依据[甶丶的头像制作与署名说明](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L64-L89)，本站仅在家族、图鉴和详情页展示头像局部。按原像素截取，原署名保留在下方。未去标、重绘或放大，未增加素材包。
+
+| 家族与局部 | 作者头像 · 像素 | 左上角 (x, y) | 正方形边长 |
+|---|---|---|---:|
+| [Amazon Ergo](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-amazon-ergo-rail-conductor/#avatar-detail) | [奇幻版 · 1254 × 1254](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E8%A7%92%E8%89%B2/ergo/05_%E5%A4%B4%E5%83%8F/ergo%20%E5%A4%B4%E5%83%8F%20a.png) | (352, 308) | 568 |
+| [Nanbeige](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-nanbeige-ink-architect/#avatar-detail) | [奇幻版 · 1379 × 1379](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E8%A7%92%E8%89%B2/nanbeige/05_%E5%A4%B4%E5%83%8F/nanbeige%20%E5%A4%B4%E5%83%8F%20a.png) | (319, 313) | 665 |
+| [ACE Music](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-ace-music/#avatar-detail) | [科技版 · 1280 × 1280](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E8%A7%92%E8%89%B2/acemusic/05_%E5%A4%B4%E5%83%8F/ace%20%E5%A4%B4%E5%83%8F%20b.png) | (188, 148) | 850 |
+| [HappyWan](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-happywan-shadow-lantern/#avatar-detail) | [科技版 · 1379 × 1379](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E8%A7%92%E8%89%B2/wan/05_%E5%A4%B4%E5%83%8F/wan%20%E5%A4%B4%E5%83%8F%20b.png) | (352, 333) | 512 |
+| [Kling](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-kling/#avatar-detail) | [奇幻版 · 1280 × 1280](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E8%A7%92%E8%89%B2/kling/05_%E5%A4%B4%E5%83%8F/kling%20%E5%A4%B4%E5%83%8F%20a.png) | (352, 416) | 512 |
+| [Mercury](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-mercury-silver-racer/#avatar-detail) | [科技版 · 1254 × 1254](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E8%A7%92%E8%89%B2/mercury/05_%E5%A4%B4%E5%83%8F/mercury%20%E5%A4%B4%E5%83%8F%20b.png) | (314, 268) | 646 |
+| [Microsoft MAI](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-mai-dual-forms/#avatar-detail) | [奇幻版 · 1254 × 1254](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E8%A7%92%E8%89%B2/mai/05_%E5%A4%B4%E5%83%8F/mai%20%E5%A4%B4%E5%83%8F%20a.png) | (282, 196) | 687 |
+| [MiniCPM](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-minicpm-stargazer/#avatar-detail) | [奇幻版 · 1379 × 1379](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E8%A7%92%E8%89%B2/minicpm/05_%E5%A4%B4%E5%83%8F/minicpm%20%E5%A4%B4%E5%83%8F%20a.png) | (398, 399) | 512 |
+| [NVIDIA Nemotron](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-nemotron-dual-forms/#avatar-detail) | [科技版 · 1254 × 1254](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E8%A7%92%E8%89%B2/nemotron/05_%E5%A4%B4%E5%83%8F/nemotron%20%E5%A4%B4%E5%83%8F%20b.png) | (308, 158) | 703 |
+| [FLUX](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-flux/#avatar-detail) | [科技版 · 1280 × 1280](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E8%A7%92%E8%89%B2/flux/05_%E5%A4%B4%E5%83%8F/flux%20%E5%A4%B4%E5%83%8F%20b.png) | (327, 429) | 552 |
+
+图中保留角色设计署名 @甶丶，改动为截取局部并在下方附同一张原图右下角的 340 × 60 像素署名。局部按 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 分享。完整图中的标识或其他角色需另行核对。
+
+另核对小紫（@SumireY）设计的雅集版 [Ergo](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-amazon-ergo-rail-conductor/#creator-yaji-1) 8 张（含 2 张初版）、[MAI](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-mai-dual-forms/#creator-yaji-1) 7 张。这 15 张 Codex 插画与下表 165 张分开记录，共 180 张。[雅集许可](https://github.com/xtding233/yaji-illustration/blob/d55a48bfd7919220530b26134c5aae63a3fda71f/README.md?plain=1#L66-L72)覆盖原创部分，第三方标识和 XP 娘的使用条件仍需确认。
+
+[逐图截取与授权记录](../content/reviews/artwork-uses.json) · [Pixiv 对照与雅集原件](../content/research/2026-12-26/representative-sources.json)
 
 <a id="originals-20261226"></a>
 ### 三视图与原图授权核验
@@ -26,7 +50,7 @@
 | [NVIDIA Nemotron](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-nemotron-dual-forms/#creator-gallery) | 23 | 2640 × 1620 | 风轮或机械蛇上的眼标 | [NVIDIA](https://www.nvidia.com/en-us/about-nvidia/legal-info/logo-brand-usage/) |
 | [FLUX](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-flux/#creator-gallery) | 15 | 3000 × 1950 | 衣领或肩带上的 BFL 三角胸章 | [Black Forest Labs](https://bfl.ai/brand) |
 
-甶丶对其享有权利的部分采用 CC BY-NC-SA 4.0。[作者说明](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L17-L20)单列第三方标识。授权页写有 25 位角色，主清单列出 26 位，FLUX 依据[独立署名和许可](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E8%A7%92%E8%89%B2/flux/%E8%AE%BE%E5%AE%9A.md?plain=1#L5-L6)核验。早期稿采用[作者更正后的主页](https://github.com/fuzhu-ai-chan/ai-chan-designs/commit/973fc929e3541f5e68c2d8dac54de154db6cab3c)。另一个图集的[下载使用说明](https://github.com/larcgpt/ai-model-musume/blob/8899faddadb58f639722eb1db2e1e6458893246b/README.md?plain=1#L107-L109)未明确授权本站转载。本批仅提供发布者原件链接，未新增托管图片或下载包。
+甶丶对其享有权利的部分采用 CC BY-NC-SA 4.0。[作者说明](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L17-L20)单列第三方标识。授权页写有 25 位角色，主清单列出 26 位，FLUX 依据[独立署名和许可](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E8%A7%92%E8%89%B2/flux/%E8%AE%BE%E5%AE%9A.md?plain=1#L5-L6)核验。早期稿采用[作者更正后的主页](https://github.com/fuzhu-ai-chan/ai-chan-designs/commit/973fc929e3541f5e68c2d8dac54de154db6cab3c)。另一个图集的[下载使用说明](https://github.com/larcgpt/ai-model-musume/blob/8899faddadb58f639722eb1db2e1e6458893246b/README.md?plain=1#L107-L109)未明确授权本站转载。完整原图沿用发布者链接，不进入本站素材包。
 
 [逐图核验记录](../content/research/2026-12-26/creator-originals.json)
 

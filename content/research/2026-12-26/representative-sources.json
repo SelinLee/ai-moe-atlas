@@ -1,0 +1,565 @@
+{
+  "reviewedAt": "2026-12-26",
+  "source": "creator-originals.json",
+  "method": "Public post metadata and page dimensions observed in isolated headless Google Chrome. Page order can differ. Equal dimensions do not establish byte identity or permission. For alternate designs, the pinned Git blob, PNG and license text were reviewed separately.",
+  "history": {
+    "repository": "fuzhu-ai-chan/ai-chan-designs",
+    "commit": "874d3e4feff948e115680020245dbe70b9fcb577",
+    "revisionCount": 82,
+    "characterDirectories": [
+      "角色/ergo/",
+      "角色/nanbeige/",
+      "角色/acemusic/",
+      "角色/wan/",
+      "角色/kling/",
+      "角色/mercury/",
+      "角色/mai/",
+      "角色/minicpm/",
+      "角色/nemotron/",
+      "角色/flux/"
+    ],
+    "distinctExistingImages": 147,
+    "additionalImages": 0
+  },
+  "pixiv": [
+    {
+      "entity": "amazon-ergo",
+      "edition": "current",
+      "creatorId": "72492206",
+      "workId": "152773536",
+      "publishedAt": "2026-12-02T20:21:00+00:00",
+      "pageCount": 13,
+      "metadata": {
+        "observedAt": "2026-12-26T05:59:44.182Z",
+        "bytes": 56545,
+        "sha256": "e77ebcef296bd7e2687a6589fcda993e356f9834bcf7dc0945ef30b8f1ca571e"
+      },
+      "pageList": {
+        "observedAt": "2026-12-26T05:59:46.469Z",
+        "bytes": 6315,
+        "sha256": "2113efb2b2c07d0633f2686e951df1babc5cdaded4e516b2e584a85abedeed51"
+      },
+      "dimensionsMatch": true
+    },
+    {
+      "entity": "nanbeige",
+      "edition": "current",
+      "creatorId": "72492206",
+      "workId": "153089881",
+      "publishedAt": "2026-12-10T20:43:00+00:00",
+      "pageCount": 13,
+      "metadata": {
+        "observedAt": "2026-12-26T05:59:44.725Z",
+        "bytes": 70457,
+        "sha256": "05f481f4c08a50160470e287a17a948dc1155969c17ef9acfc6189fda653dc23"
+      },
+      "pageList": {
+        "observedAt": "2026-12-26T05:59:47.175Z",
+        "bytes": 6315,
+        "sha256": "9948bd529348dddecdddcb21f2602df7cad08c762290df55c85db397041e8e18"
+      },
+      "dimensionsMatch": true
+    },
+    {
+      "entity": "ace-music",
+      "edition": "current",
+      "creatorId": "72492206",
+      "workId": "153367364",
+      "publishedAt": "2026-12-17T20:03:00+00:00",
+      "pageCount": 13,
+      "metadata": {
+        "observedAt": "2026-12-26T05:59:45.284Z",
+        "bytes": 58395,
+        "sha256": "e3b87d22f72fd8257d84e9334d2566bfbe0f5a5d5c4ee5b7d8d0d27db60a7b17"
+      },
+      "pageList": {
+        "observedAt": "2026-12-26T05:59:47.653Z",
+        "bytes": 6315,
+        "sha256": "ded82a10bfe893d50620e572cc939a9f51a909fbb7166b84b779c4be70146412"
+      },
+      "dimensionsMatch": true
+    },
+    {
+      "entity": "happywan",
+      "edition": "current",
+      "creatorId": "72492206",
+      "workId": "152978770",
+      "publishedAt": "2026-12-07T22:32:00+00:00",
+      "pageCount": 13,
+      "metadata": {
+        "observedAt": "2026-12-26T05:59:44.717Z",
+        "bytes": 64963,
+        "sha256": "aecff4ed2d4bacd2ec334907f4a38b9c910131fba58296ed3496712c43d7cced"
+      },
+      "pageList": {
+        "observedAt": "2026-12-26T05:59:47.148Z",
+        "bytes": 6315,
+        "sha256": "e499b8d100331194c66daf86675f846971532f8b93e4c52f3c0abe7e3d1b9836"
+      },
+      "dimensionsMatch": true
+    },
+    {
+      "entity": "happywan",
+      "edition": "oldWan",
+      "creatorId": "72492206",
+      "workId": "152893050",
+      "publishedAt": "2026-12-05T20:13:00+00:00",
+      "pageCount": 13,
+      "metadata": {
+        "observedAt": "2026-12-26T05:59:44.187Z",
+        "bytes": 60945,
+        "sha256": "3ad94e5fb96ca451b54eac44ddc46be955c7b3baa9cb81a6ae5231b3dfd93f16"
+      },
+      "pageList": {
+        "observedAt": "2026-12-26T05:59:46.488Z",
+        "bytes": 6315,
+        "sha256": "e42562414945439359140036d09e688d8360d78bfe788b7497f7334f62f994f7"
+      },
+      "dimensionsMatch": true
+    },
+    {
+      "entity": "kling",
+      "edition": "current",
+      "creatorId": "72492206",
+      "workId": "153335113",
+      "publishedAt": "2026-12-17T01:36:00+00:00",
+      "pageCount": 13,
+      "metadata": {
+        "observedAt": "2026-12-26T05:59:44.749Z",
+        "bytes": 59411,
+        "sha256": "a135a556ce8e61db160e31f7d20405471b4a024a89de5f7527b0786c713f4f79"
+      },
+      "pageList": {
+        "observedAt": "2026-12-26T05:59:47.644Z",
+        "bytes": 6315,
+        "sha256": "8f81451ea2906f4bf05c2a01190854ab13316617e154f0665135dda99bc3d199"
+      },
+      "dimensionsMatch": true
+    },
+    {
+      "entity": "mercury",
+      "edition": "current",
+      "creatorId": "72492206",
+      "workId": "152736732",
+      "publishedAt": "2026-12-01T20:38:00+00:00",
+      "pageCount": 13,
+      "metadata": {
+        "observedAt": "2026-12-26T05:59:42.529Z",
+        "bytes": 71894,
+        "sha256": "e9a643fbe2f5b229b7f566be898ba99eea5687049f7f5f8f2c93d7b99580eb7f"
+      },
+      "pageList": {
+        "observedAt": "2026-12-26T05:59:46.327Z",
+        "bytes": 6315,
+        "sha256": "64602d536d0bff5d8cbf7822578b08e02827bd661ece82a1b7843e0e8339897d"
+      },
+      "dimensionsMatch": true
+    },
+    {
+      "entity": "microsoft-mai",
+      "edition": "current",
+      "creatorId": "72492206",
+      "workId": "152384188",
+      "publishedAt": "2026-11-22T20:09:00+00:00",
+      "pageCount": 13,
+      "metadata": {
+        "observedAt": "2026-12-26T05:59:42.498Z",
+        "bytes": 71235,
+        "sha256": "f2c5c840bd8027407f8801616cbdccc4599661f7448aeb0890e7bd3925dd9cc7"
+      },
+      "pageList": {
+        "observedAt": "2026-12-26T05:59:45.294Z",
+        "bytes": 6315,
+        "sha256": "cf340ffb50a03546ae938c10013697468c4c1db14438a8346cb71c47074305b1"
+      },
+      "dimensionsMatch": true
+    },
+    {
+      "entity": "minicpm",
+      "edition": "current",
+      "creatorId": "72492206",
+      "workId": "152942084",
+      "publishedAt": "2026-12-06T23:28:00+00:00",
+      "pageCount": 13,
+      "metadata": {
+        "observedAt": "2026-12-26T05:59:44.199Z",
+        "bytes": 65629,
+        "sha256": "fbc8af85e452c6a4f3564bd910f7e6688ce8dc9aa3dad4d1fa8dc28b702b7368"
+      },
+      "pageList": {
+        "observedAt": "2026-12-26T05:59:47.031Z",
+        "bytes": 6315,
+        "sha256": "57ae9ef2c431853a4b18bedafb68f1191556cefd224763714dd4e7f243239af6"
+      },
+      "dimensionsMatch": true
+    },
+    {
+      "entity": "nvidia-nemotron",
+      "edition": "current",
+      "creatorId": "72492206",
+      "workId": "152570816",
+      "publishedAt": "2026-11-27T19:32:00+00:00",
+      "pageCount": 13,
+      "metadata": {
+        "observedAt": "2026-12-26T05:59:42.508Z",
+        "bytes": 77598,
+        "sha256": "d460bd634bb6897c632ffcbbc0d61ca6186a62d0f994474a414b0bf32f80a47b"
+      },
+      "pageList": {
+        "observedAt": "2026-12-26T05:59:45.853Z",
+        "bytes": 6315,
+        "sha256": "64c7c259586eda3f09580d9f6e33f6f57cda2e7f11eda174f4f5322c3298afb9"
+      },
+      "dimensionsMatch": true
+    },
+    {
+      "entity": "flux",
+      "edition": "current",
+      "creatorId": "72492206",
+      "workId": "153478170",
+      "publishedAt": "2026-12-20T11:13:00+00:00",
+      "pageCount": 13,
+      "metadata": {
+        "observedAt": "2026-12-26T05:59:45.286Z",
+        "bytes": 59636,
+        "sha256": "1471dc0b88e44f88259fb0e2de53fe06ec7a76e6d9f4724e5f812612a36d2558"
+      },
+      "pageList": {
+        "observedAt": "2026-12-26T05:59:47.654Z",
+        "bytes": 6315,
+        "sha256": "821f601f480080d2699030233ee1fc11311683978989df6835cf275581857302"
+      },
+      "dimensionsMatch": true
+    }
+  ],
+  "yaji": {
+    "source": {
+      "repository": "xtding233/yaji-illustration",
+      "commit": "d55a48bfd7919220530b26134c5aae63a3fda71f",
+      "publisher": "雅集（Yaji）",
+      "designer": "小紫（@SumireY）",
+      "generator": "Codex",
+      "notice": {
+        "path": "README.md",
+        "bytes": 8945,
+        "gitBlobSha": "3ef44e7c4a766fd92aa77bf7f502a24f4935e95d",
+        "sha256": "bd588541cdd9519d0b41a3e4dc805d8a8e53b1f235fbba407b12f0e86ee83aa5",
+        "observedAt": "2026-12-26T05:56:12.972Z",
+        "transport": "headless-google-chrome"
+      },
+      "terms": "L66-L72",
+      "license": "CC BY-NC-SA 4.0",
+      "scope": "original-contributions-only",
+      "display": "link-only",
+      "redistribution": "unconfirmed"
+    },
+    "locations": {
+      "smile": {
+        "zh": "裙前的笑箭与帽饰徽记",
+        "en": "Smile arrow on the skirt and emblem on the hat",
+        "ja": "スカートのスマイルと帽子の紋章"
+      },
+      "brooch": {
+        "zh": "帽章和腰侧缎带的四弧标",
+        "en": "Four-arc mark on the hat and waist ribbon",
+        "ja": "帽章と腰のリボンの四つの弧のマーク"
+      },
+      "window": {
+        "zh": "发夹上的四格窗形纹样",
+        "en": "Four-pane window design on the hair clips",
+        "ja": "髪留めの四つの窓模様"
+      },
+      "xp": {
+        "zh": "发夹纹样与同框的 Windows XP 娘",
+        "en": "Hair clip and Windows XP-tan in the same scene",
+        "ja": "髪留めの模様と共演する Windows XP たん"
+      }
+    },
+    "families": [
+      {
+        "entity": "amazon-ergo",
+        "name": "Ergo",
+        "origin": "L61",
+        "files": [
+          {
+            "path": "characters/ergo/01-parasol.png",
+            "bytes": 5579422,
+            "gitBlobSha": "f623d21905e4a9c49526f698a7e20a768f011ba4",
+            "sha256": "abd76bf8eec1d4312dd425dbf1ad3b9f62710890b30d800a89cd3a05889ef581",
+            "observedAt": "2026-12-26T05:56:13.873Z",
+            "transport": "headless-google-chrome",
+            "width": 3000,
+            "height": 3311,
+            "label": {
+              "zh": "撑蕾丝阳伞",
+              "en": "Lace parasol",
+              "ja": "レースの日傘"
+            },
+            "marker": "smile",
+            "row": "L9"
+          },
+          {
+            "path": "characters/ergo/02-greeting.png",
+            "bytes": 4928903,
+            "gitBlobSha": "4b2c007d0f93319bad815b62b5c40c20f28a16f1",
+            "sha256": "3f576b3c20a05517f42b83e9bcae36117d0bfd5fe63a23336fa298e75f54ee4d",
+            "observedAt": "2026-12-26T05:56:15.613Z",
+            "transport": "headless-google-chrome",
+            "width": 3000,
+            "height": 3311,
+            "label": {
+              "zh": "摘帽行礼",
+              "en": "Greeting",
+              "ja": "帽子を取って挨拶"
+            },
+            "marker": "smile",
+            "row": "L9"
+          },
+          {
+            "path": "characters/ergo/03-river-veranda.png",
+            "bytes": 3337293,
+            "gitBlobSha": "5974316065a0021f8d456682a59129cc40ee7260",
+            "sha256": "cdc8a1d8c2b9d0e98dda8919f1e7abeb3f2899d72ebd61c87159f3e6b3f94676",
+            "observedAt": "2026-12-26T05:56:15.239Z",
+            "transport": "headless-google-chrome",
+            "width": 1672,
+            "height": 941,
+            "label": {
+              "zh": "河畔长廊",
+              "en": "River veranda",
+              "ja": "川辺の回廊"
+            },
+            "marker": "brooch",
+            "row": "L9"
+          },
+          {
+            "path": "characters/ergo/chibi/front.png",
+            "bytes": 2924101,
+            "gitBlobSha": "0b65c6df07c944da19dab45968f42948385ca2dd",
+            "sha256": "90ee2ce936c13137684760d00f37c1f560f3ea6da776c36df28f38d4c5b7251b",
+            "observedAt": "2026-12-26T05:56:16.673Z",
+            "transport": "headless-google-chrome",
+            "width": 1480,
+            "height": 1924,
+            "label": {
+              "zh": "Q 版正面",
+              "en": "Chibi front",
+              "ja": "ミニキャラ正面"
+            },
+            "marker": "smile",
+            "row": "L51"
+          },
+          {
+            "path": "characters/ergo/turnarounds/adult.png",
+            "bytes": 1972259,
+            "gitBlobSha": "88ef92fd78b0b5a86ea821514f14bbca19f63085",
+            "sha256": "8b819a8426906580e06e2bf9fdfc5c3492b39a04ef59b5ed9bea0133bc4f69f0",
+            "observedAt": "2026-12-26T05:56:17.025Z",
+            "transport": "headless-google-chrome",
+            "width": 1774,
+            "height": 887,
+            "label": {
+              "zh": "成人版补绘参考",
+              "en": "Adult supplemental views",
+              "ja": "通常版の補足図"
+            },
+            "marker": "smile",
+            "row": "L51"
+          },
+          {
+            "path": "characters/ergo/turnarounds/chibi.png",
+            "bytes": 2025240,
+            "gitBlobSha": "5cfcb2f0952538fdc45ad51a501c440e231b0a45",
+            "sha256": "80713f8ae3e242c0bad6d8e49b870c2dc9720f08ba9abeca749de4d65a391814",
+            "observedAt": "2026-12-26T05:56:18.280Z",
+            "transport": "headless-google-chrome",
+            "width": 1774,
+            "height": 887,
+            "label": {
+              "zh": "Q 版补绘参考",
+              "en": "Chibi supplemental views",
+              "ja": "ミニキャラの補足図"
+            },
+            "marker": "smile",
+            "row": "L51"
+          },
+          {
+            "path": "characters/ergo/01-parasol.png",
+            "bytes": 6661767,
+            "gitBlobSha": "ca70db78197d157e6290b98232c26c84ea4283ae",
+            "sha256": "022d4643f9b19ab1fcf60d1bee5e0b7c2d3bba1497678a7f2c2c382caa0030dc",
+            "observedAt": "2026-12-26T06:16:31.901Z",
+            "transport": "headless-google-chrome",
+            "width": 3000,
+            "height": 3311,
+            "earlier": true,
+            "label": {
+              "zh": "初版 · 撑蕾丝阳伞",
+              "en": "First edition · Lace parasol",
+              "ja": "初版 · レースの日傘"
+            },
+            "marker": "smile",
+            "row": "L9"
+          },
+          {
+            "path": "characters/ergo/02-greeting.png",
+            "bytes": 5465387,
+            "gitBlobSha": "68c67d9bedfa7631df7cbc2bc7611c6aebf33c32",
+            "sha256": "23fbf65fafe930f05bf75f78f62b3b05ef6a75887769dc937c2d2d1d2e8e462a",
+            "observedAt": "2026-12-26T06:16:34.125Z",
+            "transport": "headless-google-chrome",
+            "width": 3000,
+            "height": 3311,
+            "earlier": true,
+            "label": {
+              "zh": "初版 · 摘帽行礼",
+              "en": "First edition · Greeting",
+              "ja": "初版 · 帽子を取って挨拶"
+            },
+            "marker": "smile",
+            "row": "L9"
+          }
+        ]
+      },
+      {
+        "entity": "microsoft-mai",
+        "name": "MAI",
+        "origin": "L63",
+        "files": [
+          {
+            "path": "characters/mai/01-front.png",
+            "bytes": 2661505,
+            "gitBlobSha": "721a75adeab4c3cae0cd1c5411a35d60103d7292",
+            "sha256": "36662cab970ec652f503764f011dd281b9e9781421c41d09ef543e87c2eb4360",
+            "observedAt": "2026-12-26T05:56:18.358Z",
+            "transport": "headless-google-chrome",
+            "width": 3400,
+            "height": 3311,
+            "label": {
+              "zh": "正面待机",
+              "en": "Front pose",
+              "ja": "正面・待機"
+            },
+            "marker": "window",
+            "row": "L11"
+          },
+          {
+            "path": "characters/mai/02-thinking.png",
+            "bytes": 2625358,
+            "gitBlobSha": "fa49ec6c50a8b7b3bd2a851e6d82245f467ac301",
+            "sha256": "0328969ac5c22e350d72f49199d52b758a65e4b79e81f398d9b0e290c0de0058",
+            "observedAt": "2026-12-26T05:56:19.619Z",
+            "transport": "headless-google-chrome",
+            "width": 3400,
+            "height": 3311,
+            "label": {
+              "zh": "思考中",
+              "en": "Thinking",
+              "ja": "思考中"
+            },
+            "marker": "window",
+            "row": "L11"
+          },
+          {
+            "path": "characters/mai/03-between-fingertips.png",
+            "bytes": 2792754,
+            "gitBlobSha": "1cd88dcab334dedb54b7e89486bd6198ab1e5d61",
+            "sha256": "f2876e0c16aa645cafde601520bcbcb0c883bb90c515c7f75e731e7e08a89872",
+            "observedAt": "2026-12-26T05:56:19.579Z",
+            "transport": "headless-google-chrome",
+            "width": 1672,
+            "height": 941,
+            "label": {
+              "zh": "指尖之间",
+              "en": "Between fingertips",
+              "ja": "指先のあいだ"
+            },
+            "marker": "xp",
+            "row": "L11"
+          },
+          {
+            "path": "characters/mai/chibi/front.png",
+            "bytes": 1730233,
+            "gitBlobSha": "1b2df6077f3987fe5e65986f28c712f496d6874c",
+            "sha256": "7b1b2cea9f35c0983b392772b2c2f896e51bc0c923dd15d5bbb1add6d911f055",
+            "observedAt": "2026-12-26T05:56:20.914Z",
+            "transport": "headless-google-chrome",
+            "width": 1480,
+            "height": 1924,
+            "label": {
+              "zh": "Q 版正面",
+              "en": "Chibi front",
+              "ja": "ミニキャラ正面"
+            },
+            "marker": "window",
+            "row": "L52"
+          },
+          {
+            "path": "characters/mai/turnarounds/adult.png",
+            "bytes": 1488550,
+            "gitBlobSha": "37ed01b5a70fff1020228f486af0de514ca5612d",
+            "sha256": "6bbdee47abc44155ebc369ead58cbeb0313907f311f57c9132ee9468ddffaf10",
+            "observedAt": "2026-12-26T05:56:20.885Z",
+            "transport": "headless-google-chrome",
+            "width": 1536,
+            "height": 1024,
+            "label": {
+              "zh": "成人版补绘参考",
+              "en": "Adult supplemental views",
+              "ja": "通常版の補足図"
+            },
+            "marker": "window",
+            "row": "L52"
+          },
+          {
+            "path": "characters/mai/turnarounds/chibi.png",
+            "bytes": 1783014,
+            "gitBlobSha": "e50fafc4b16e88d038122ce6a137129a7de60104",
+            "sha256": "051846e799d9ea7ce507e693c6519f1c830d1b2c8d39dcd244e2c87d6c02f614",
+            "observedAt": "2026-12-26T05:56:22.060Z",
+            "transport": "headless-google-chrome",
+            "width": 1774,
+            "height": 887,
+            "label": {
+              "zh": "Q 版补绘参考",
+              "en": "Chibi supplemental views",
+              "ja": "ミニキャラの補足図"
+            },
+            "marker": "window",
+            "row": "L52"
+          },
+          {
+            "path": "characters/mai/working.png",
+            "bytes": 2791024,
+            "gitBlobSha": "96f4a913549076ecdb0ee17315a6190dddd2772c",
+            "sha256": "6eaba15f596314ef5c205e8ceb815b4e678a723c18185924309d8ed13b4a37e8",
+            "observedAt": "2026-12-26T05:56:21.953Z",
+            "transport": "headless-google-chrome",
+            "width": 3400,
+            "height": 3311,
+            "label": {
+              "zh": "工作中",
+              "en": "Working",
+              "ja": "作業中"
+            },
+            "marker": "window",
+            "row": "L55"
+          }
+        ]
+      }
+    ],
+    "earlier": {
+      "repository": "xtding233/yaji-illustration",
+      "commit": "5d746283b9617dc8db81d1e2a9f97f0e93574cc4",
+      "notice": {
+        "path": "README.md",
+        "bytes": 2602,
+        "gitBlobSha": "d4ba0987595777f93a43c2bbd4dae923fa97e9c6",
+        "sha256": "bb9ac92fe17d8dfcf3cb60727af6c0bbd70dc882c5a26e84d09d712fc9fc26a4",
+        "observedAt": "2026-12-26T06:16:35.055Z",
+        "transport": "headless-google-chrome"
+      },
+      "terms": "L17-L23"
+    }
+  }
+}

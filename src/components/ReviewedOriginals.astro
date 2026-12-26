@@ -1,11 +1,14 @@
 ---
 import type { Locale } from '../lib/i18n';
-import { cc, checked, reviewUrl, type OriginalReview } from '../lib/creator-originals';
+import { cc, checked, reviewUrl, otherReviewUrl, type OriginalReview } from '../lib/creator-originals';
 
 interface Props { review: OriginalReview; lang: Locale }
 const { review, lang } = Astro.props;
+const { other } = review;
 const s = {
   zh: {
+    other: '同一家族的其他设计', independent: '此版本由小紫设计，雅集使用 Codex 生成插画。CC BY-NC-SA 4.0 仅覆盖原创部分。图中的第三方标识或角色需要另行核对，本站保留作者链接。',
+    viewsNote: '补绘参考中的侧面和背面含推想细节。', listing: '发布记录', inspiration: '设计灵感',
     title: '高清原图与逐图授权', checked: '核验', artist: '角色设计', publisher: '发布者',
     terms: '作者授权说明', notes: '署名与许可', design: '设计依据', record: '完整核验记录', prefix: '标识条款',
     grant: '作者允许在其权利范围内署名、非商业转载。改编须注明改动并以相同许可共享。商标权另计。',
@@ -19,6 +22,8 @@ const s = {
     credit: '署名参考', modify: '如有修改，请补充修改内容。署名不替代其他权利人的许可。',
   },
   en: {
+    other: 'Another design in this family', independent: 'Yaji used Codex to illustrate this design by 小紫. CC BY-NC-SA 4.0 covers original contributions only. Third-party marks or characters require separate review. These images are linked to the publisher.',
+    viewsNote: 'The supplemental views include inferred side and back details.', listing: 'Publication', inspiration: 'Design origins',
     title: 'Full-size originals and permissions', checked: 'Checked', artist: 'Design', publisher: 'Publisher',
     terms: 'Artist’s terms', notes: 'Credit and license', design: 'Design notes', record: 'Full review record', prefix: 'Brand terms',
     grant: 'The artist’s rights are licensed for noncommercial use with attribution. Mark changes and share adaptations under the same license. Trademark rights are separate.',
@@ -32,6 +37,8 @@ const s = {
     credit: 'Suggested credit', modify: 'Describe any changes you make. Other rights may require separate permission.',
   },
   ja: {
+    other: '同じ AI の別デザイン', independent: '小紫のデザインをもとに雅集が Codex で生成したイラストです。CC BY-NC-SA 4.0 の対象は独自の創作部分です。第三者の標識やキャラクターの確認が必要なため、作者の画像へリンクしています。',
+    viewsNote: '補足図の側面と背面には推定した部分があります。', listing: '掲載記録', inspiration: 'デザインの由来',
     title: '原寸画像と各作品の利用条件', checked: '確認日', artist: 'キャラクターデザイン', publisher: '公開者',
     terms: '作者の利用条件', notes: 'クレジットと許諾', design: 'デザインの根拠', record: '確認記録の全文', prefix: '標章の規定',
     grant: '作者が許諾できる範囲で、クレジットを表示して非営利で利用できます。変更を明記し、翻案は同じ条件で公開してください。商標権は別途確認が必要です。',
@@ -71,6 +78,7 @@ const pageNumber = (index:number) => String(index).padStart(2, '0');
         <a data-grant href={edition.grant} {...out}>{s.notes} ↗</a>
         {edition.terms && <a href={edition.terms} {...out}>{s.terms} ↗</a>}
         {edition.correction && <a data-correction href={edition.correction} {...out}>{s.corrected} ↗</a>}
+        {edition.pixiv && !(edition.current && review.gallery.source === 'pixiv') && <a data-post href={edition.pixiv} {...out}>Pixiv ↗</a>}
         <a href={edition.design} {...out}>{s.design} ↗</a>
         {!edition.separate && review.policies.map(policy =>
           <a data-policy href={policy.url} {...out}>{policy.name} · {s.prefix} ↗</a>)}
@@ -80,6 +88,7 @@ const pageNumber = (index:number) => String(index).padStart(2, '0');
       <span>{s.turnarounds}</span>
       {views.map(f => <a href={'#'+f.id}>{text[f.variant!]} · {s.views} ↓</a>)}
       {review.editions.slice(1).map(e => <a href={'#' + e.files[0].id}>{e.title?.[lang]} ↓</a>)}
+      {other && <a href={'#' + other.files[0].id}>{other.publisher} · {other.name} ↓</a>}
     </nav>}
     <div class="section-meta">
       <span>{s.external}</span>
@@ -125,6 +134,44 @@ const pageNumber = (index:number) => String(index).padStart(2, '0');
     </ol>
     <footer><a href={reviewUrl} {...out}>{s.record} · JSON ↗</a></footer>
   </details>)}
+  {other && <details class="panel edition" id="creator-yaji" data-other-artist>
+    <summary>{s.other} · {other.publisher} · {other.name} <span class="pill">{other.files.length}</span></summary>
+    <div class="context">
+      <div class="credit">
+        <a href={other.publication} {...out}>{other.name} · {other.publisher} ↗</a>
+        <span>{s.artist} {other.designer}</span>
+        <a href={cc} {...out}>CC BY-NC-SA 4.0 ↗</a>
+        <span>{s.checked} <time datetime={checked}>{checked}</time></span>
+      </div>
+      <p>{s.independent}</p>
+      <div class="evidence">
+        <a href={other.terms} {...out}>{s.notes} ↗</a>
+        <a href={other.origin} {...out}>{s.inspiration} ↗</a>
+        <a href={other.explanation} {...out}>{s.viewsNote} ↗</a>
+      </div>
+    </div>
+    <p class="section-meta">{s.external}</p>
+    <ol>
+      {other.files.map(f => <li id={f.id} data-yaji-file>
+        <div class="row"><a href={f.link} {...out}>{f.label[lang]} ↗</a><small>{f.width} × {f.height}</small></div>
+        <p>{f.location[lang]}</p>
+        <div class="actions">
+          <a data-alternate-png href={f.original} {...out} aria-label={f.label[lang]+' · '+s.full}>{s.full} ↗</a>
+          <details class="file-rights">
+            <summary>{s.perFile}</summary>
+            <div>
+              <strong>{s.status}</strong>
+              <a href={f.listing} {...out}>{s.listing} ↗</a>
+              <a href={f.grant} {...out}>{other.designer} · CC BY-NC-SA 4.0 ↗</a>
+              <small>{f.bytes.toLocaleString(lang)} {s.bytes} · SHA-256</small>
+              <code>{f.sha256}</code>
+            </div>
+          </details>
+        </div>
+      </li>)}
+    </ol>
+    <footer><a href={otherReviewUrl} {...out}>{s.record} · JSON ↗</a></footer>
+  </details>}
 </section>
 
 <style>

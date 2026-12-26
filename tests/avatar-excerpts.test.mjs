@@ -1,0 +1,75 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import { assertAvatarExcerpts, reviewedSource, renderExcerpt } from '../scripts/lib/avatar-excerpts.mjs';
+import { assertRepresentativeSources } from '../scripts/lib/creator-originals.mjs';
+import { allowsUse, hasApprovedAvatar, purposes } from '../src/lib/usage-policy.mjs';
+import { readFilters } from '../src/lib/catalog-state.mjs';
+
+const json = async path => JSON.parse(await readFile('content/' + path + '.json', 'utf8'));
+const originals = await json('research/2026-12-26/creator-originals');
+const reviews = await json('reviews/artwork-uses');
+const selections = await json('baselines');
+const characters = await json('characters');
+const approved = reviews.filter(r => r.avatarExcerpt);
+
+test('Each reviewed family has one signed native detail, independent of originals and packs', async () => {
+  assert.equal(await assertAvatarExcerpts(originals, reviews, selections), 10);
+  assert.deepEqual(approved.map(r => r.characterId).sort(), originals.families.map(f => f.characterId).sort());
+  for (const r of approved) {
+    const c = characters.find(c => c.id === r.characterId);
+    assert(hasApprovedAvatar(r));
+    assert(!c.preview && !c.downloadable && !c.assets.length);
+    assert(!purposes.some(p => allowsUse(reviews, c.id, p)));
+    const { file } = reviewedSource(originals, r);
+    assert.notEqual(file.sha256, r.avatarExcerpt.output.sha256);
+    assert(r.avatarExcerpt.region.size >= 512);
+  }
+  assert.equal(readFilters('?kind=portrait', []).kind, 'portrait');
+});
+
+test('Do not accept changed grants, source pages, coordinates, credits, or replacement bytes', async () => {
+  for (const [change, reason] of [
+    [a => { a.decision = 'unconfirmed'; }, /approval/],
+    [a => { a.scope = 'original'; }, /approval/],
+    [a => { a.sourcePage = 1; }, /avatar file/],
+    [a => { a.sourceSha256 = '0'.repeat(64); }, /avatar file/],
+    [a => { a.permission = 'https:\/\/example.com'; }, /Expected values/],
+    [a => { a.license = ''; }, /Expected values/],
+    [a => { a.signature.left--; }, /signature/],
+    [a => { a.region.left++; }, /mismatched source region/],
+    [a => { a.region.top = -1; }, /bounds/],
+    [a => { a.inspection.ja = ''; }, /visual review/],
+    [a => { a.output.sha256 = '0'.repeat(64); }, /bytes/],
+    [a => { a.output.path = 'arbitrary.png'; }, /path/],
+    [a => { a.output.signatureSha256 = '0'.repeat(64); }, /signature/],
+  ]) {
+    const r = structuredClone(approved[0]);
+    change(r.avatarExcerpt);
+    await assert.rejects(assertAvatarExcerpts(originals, [r], selections), reason);
+  }
+  await assert.rejects(assertAvatarExcerpts(originals, approved.slice(1), selections), /Unreviewed file/);
+  await assert.rejects(renderExcerpt(originals, approved[0], Buffer.from('unverified')), /Original SHA-256/);
+});
+
+test('Supplemental post dimensions and independent designs cannot broaden an artwork grant', async () => {
+  const data = await json('research/2026-12-26/representative-sources');
+  assert.equal(assertRepresentativeSources(data, originals), 15);
+  assert.equal(data.pixiv.reduce((n, p) => n + p.pageCount, 0), 143);
+  for (const change of [
+    d => { d.yaji.source.display = 'allowed'; },
+    d => { d.yaji.source.designer = '甶丶'; },
+    d => { d.yaji.earlier.commit = d.yaji.source.commit; },
+    d => { d.yaji.families[0].files[0].preview = 'local.png'; },
+    d => { d.pixiv[0].pageCount--; },
+    d => { d.pixiv[0].creatorId = '0'; },
+  ]) {
+    const copy = structuredClone(data);
+    change(copy);
+    assert.throws(() => assertRepresentativeSources(copy, originals));
+  }
+  const original = structuredClone(approved[0]);
+  assert(!hasApprovedAvatar({ ...original, avatarExcerpt: undefined }));
+  original.avatarExcerpt.output.path = 'arbitrary.png';
+  assert(!hasApprovedAvatar(original));
+});

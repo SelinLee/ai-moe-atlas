@@ -14,6 +14,8 @@ Start each batch with covers, original publications and work-specific permission
 
 ## Family and resource checks
 
+[Credited avatar details](BASELINES.en.md#avatar-details) have separate reviews as of December 26, 2026. Full images and packs retain their own decisions. Preserve the repository layout in private storage. Run `node scripts/build-avatar-excerpts.mjs <originals>` to verify native image and signature hashes. An optional second argument exports to a new directory.
+
 Since December 25, 2026, the [family index](https://selinlee.github.io/ai-moe-atlas/en/models/) distinguishes archived originals from creator links. See the [coverage notes](BASELINES.en.md). In an isolated headless Chrome session, run `npm run test:families` to check turnaround targets, original dimensions, SHA-256 digests and link-only records.
 
 [Category browsing](https://selinlee.github.io/ai-moe-atlas/en/collection/?category=animation&sort=likes) loads 30 cards per request. The [detailed list](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation) shows 24 records per page. Share an individual record as `resources/?category=…#record-id` so it stays reachable when ranks change. Before release, run `npm run test:directory` and `npm run test:resources` to check ordering across pages, aliases, old links, locale changes, script-free pagination and network retries.

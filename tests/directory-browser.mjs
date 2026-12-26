@@ -2,7 +2,7 @@ import { createHash } from 'node:crypto';
 import { checkQuickResults } from './quick-results-browser.mjs';
 import { chromium } from 'playwright';
 import { readFile } from 'node:fs/promises';
-import { allowsUse } from '../src/lib/usage-policy.mjs';
+import { allowsUse, hasApprovedAvatar } from '../src/lib/usage-policy.mjs';
 import assert from 'node:assert/strict';
 const origin = process.env.ATLAS_TEST_URL ?? 'http://127.0.0.1:4322/ai-moe-atlas';
 const reviews = JSON.parse(await readFile('content/reviews/artwork-uses.json', 'utf8'));
@@ -242,13 +242,23 @@ try {
     const artworkPage = await browser.newPage({ viewport:{width:390,height:844} });
     try {
       await artworkPage.goto(root + '/catalog/');
+      // Upload covers remain external. A separate approved detail is the only
+      // local image allowed on these source cards and character heroes.
+      async function checkSourceArt(scope, row) {
+        const id = new URL(row.href, root).pathname.split('/').filter(Boolean).at(-1);
+        const review = reviews.find(r => r.characterId === id);
+        const images = await scope.locator('img').evaluateAll(els => els.map(img =>
+          [img.closest('[data-avatar-excerpt]')?.dataset.avatarExcerpt, img.src]));
+        assert.deepEqual(images, hasApprovedAvatar(review)
+          ? [[id, origin + '/' + review.avatarExcerpt.output.path]] : [], row.href);
+      }
       const coverKinds = new Map();
       for (const cover of uploadEvidence.characterCovers) {
         const row = index.find(row => row.categories.includes('characters') && row.sourceHref === cover.publication);
         const card = artworkPage.locator('.character-card').filter({ has: artworkPage.locator(`h2 a[href="${row.href}"]`) });
         assert.equal(await card.locator('.upload-cover-link').getAttribute('href'), cover.imageUrl);
         assert.equal(await card.locator('.upload-cover-link').innerText(), row.uploadCoverLabel + ' ↗');
-        assert.equal(await card.locator('img').count(), 0);
+        await checkSourceArt(card, row);
         coverKinds.set(cover.kind, row);
       }
       for (const row of coverKinds.values()) {
@@ -256,7 +266,7 @@ try {
         const link = artworkPage.locator('.detail-hero .upload-cover-link');
         assert.equal(await link.getAttribute('href'), row.uploadCover);
         assert.equal(await link.getAttribute('target'), '_blank');
-        assert.equal(await artworkPage.locator('.detail-hero img').count(), 0);
+        await checkSourceArt(artworkPage.locator('.detail-hero'), row);
       }
     } finally {
       await artworkPage.close();

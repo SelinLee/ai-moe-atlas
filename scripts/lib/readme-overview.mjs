@@ -2,12 +2,13 @@ import { readFileSync } from 'node:fs';
 import emotes from '../../public/generated/doodle-emotes-v1/manifest.json' with { type: 'json' };
 import picks from '../../content/readme-picks.json' with { type: 'json' };
 import { repo } from '../../src/lib/repo.mjs';
-import { allowsUse } from '../../src/lib/usage-policy.mjs';
+import { allowsUse, hasApprovedAvatar } from '../../src/lib/usage-policy.mjs';
 
 const copy = {
   zh: {
     emote: '鲸鱼娘比心 · AI 表情矢量改绘',
-    metrics: ['角色词条', '收录原图', '素材包'], coverage: '可下载代表形象的 AI 家族',
+    metrics: ['角色词条', '收录原图', '素材包'], coverage: '本站可展示代表形象的 AI 家族',
+    groups: ['家族可下载素材包', '家族展示署名头像局部', '家族待核'],
     columns: ['分类 · 数量', '代表作品与出处'],
     projects: ['三视图', '涂鸦头像', '表情包', '抖音作品', '抖音主页', 'B 站主页'],
     categories: ['角色', '视频', '提示词', '歌曲', '表情包', '漫画', '模型', '桌宠', '本项目', '出处'],
@@ -15,7 +16,8 @@ const copy = {
   },
   en: {
     emote: 'Whale Girl · Vector redraw of an AI emote',
-    metrics: ['Characters', 'Originals', 'Asset packs'], coverage: 'AI families with a downloadable design',
+    metrics: ['Characters', 'Originals', 'Asset packs'], coverage: 'AI families with a design on display',
+    groups: ['families with downloads', 'with credited avatar details', 'under review'],
     columns: ['Category', 'Featured works and sources'],
     projects: ['Turnarounds', 'Doodles', 'Emotes', 'Videos', 'Douyin', 'Bilibili'],
     categories: ['Characters', 'Videos', 'Prompts', 'Songs', 'Stickers', 'Comics', 'Rigs', 'Pets & apps', 'Our work', 'Sources'],
@@ -23,7 +25,8 @@ const copy = {
   },
   ja: {
     emote: 'クジラ娘の指ハート · AI 生成スタンプのベクター化',
-    metrics: ['キャラクター', '収録原画', '素材パック'], coverage: '代表キャラを配布中の AI ファミリー',
+    metrics: ['キャラクター', '収録原画', '素材パック'], coverage: '代表画像を掲載中の AI ファミリー',
+    groups: ['組は素材を配布中', '組は署名付きアイコンの一部を掲載', '組は確認中'],
     columns: ['分類 · 件数', '代表作と出典'],
     projects: ['三面図', '落書き', 'スタンプ', '動画', '抖音ホーム', 'Bilibili ホーム'],
     categories: ['キャラ', '動画', 'プロンプト', '楽曲', 'スタンプ', '漫画', 'モデル', 'ペット', '制作物', '出典'],
@@ -43,7 +46,8 @@ const whaleUrl = whale.attribution.find(a => a.role === 'original-character').pu
 const maidUrl = 'https://t.bilibili.com/1231980045693616162';
 const sticker = readFileSync(new URL('./whale-sticker.svg', import.meta.url), 'utf8').trim();
 
-function overviewGraphic({ metrics, coverage, emote }, { totals, ready, families }) {
+function overviewGraphic({ metrics, coverage, emote }, { totals, downloads, details, families }) {
+  const ready = downloads + details;
   const ink = ['#3977cb', '#d54f80', '#8160c7'];
   const highlights = ['#d6edff', '#ffdeea', '#eae0ff'];
   const alt = [...metrics.map((label, i) => totals[i] + ' ' + label), coverage + ' ' + ready + '/' + families].join(' · ');
@@ -93,7 +97,7 @@ function overviewGraphic({ metrics, coverage, emote }, { totals, ready, families
     <text x="846" y="174" font-size="28" text-anchor="end"><tspan fill="#d54f80">${ready}</tspan> / ${families}</text>
   </g>
   <g id="coverage">${Array.from({length: families}, (_, i) => `
-    <rect x="${(264+i*step).toFixed(2)}" y="189" width="${(step * .8).toFixed(2)}" height="19" rx="4" fill="${i < ready ? '#ff90ae' : '#e4ebfa'}"/>`).join('')}
+    <rect x="${(264+i*step).toFixed(2)}" y="189" width="${(step * .8).toFixed(2)}" height="19" rx="4" fill="${i < downloads ? '#ff90ae' : i < ready ? '#83c9be' : '#e4ebfa'}"/>`).join('')}
   </g>
   <use href="#heart" transform="translate(${(263 + ready * step).toFixed(2)} 199) scale(1.22)"/>
 </svg>\n`;
@@ -106,11 +110,15 @@ export function readmeOverview(lang, { characters, baselines, reviews, counts, c
   const byId = new Map(characters.map(c => [c.id, c]));
   const packs = characters.filter(c => c.downloadable);
   const totals = [characters.length, packs.reduce((n, c) => n + c.assets.length, 0), packs.length];
-  const ready = baselines.filter(b => {
+  const downloads = baselines.filter(b => {
     const c = byId.get(b.characterId);
     return c?.downloadable && c.preview && allowsUse(reviews, c.id, 'featured');
   }).length;
-  const { alt, svg } = overviewGraphic(s, { totals, ready, families: baselines.length });
+  const approved = new Set(reviews.filter(hasApprovedAvatar).map(r => r.characterId));
+  const details = baselines.filter(b => approved.has(b.characterId) && !byId.get(b.characterId)?.downloadable).length;
+  const { alt, svg } = overviewGraphic(s, { totals, downloads, details, families: baselines.length });
+  const groups = [downloads, details, baselines.length - downloads - details]
+    .map((n, i) => `[${n}${lang === 'zh' ? ' 个' : lang === 'en' ? ' ' : ''}${s.groups[i]}](${root}models/?state=${['ready', 'portrait', 'candidate'][i]})`).join(' · ');
   const link = (url, name) => {
     if (!url || !name) throw new Error(`Missing README pick in ${lang}: ${name ?? url}`);
     return `<a href="${url.replaceAll('&', '&amp;').replaceAll('"', '&quot;')}">${name.replaceAll('&', '&amp;').replaceAll('<','&lt;')}</a>`;
@@ -141,6 +149,7 @@ export function readmeOverview(lang, { characters, baselines, reviews, counts, c
   const markdown = [
     `[![${alt}](docs/screenshots/overview-${lang}.svg)](${root}models/)`,
     `<sub>[${s.emote}](${root}emotes/) · ${emotes.creator} · [上善无形](${whaleUrl}) → [ZipZipPipe](${maidUrl}) · [CC BY-NC-SA 4.0](${whale.rights.licenseUrl})</sub>`,
+    groups,
     directory.join('\n'),
     `<p><a id="contributors"></a>💗 <strong>${s.community}</strong>　${credits.join('　·　')}</p>`,
   ].join('\n\n');

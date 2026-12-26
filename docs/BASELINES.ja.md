@@ -6,7 +6,31 @@
 
 各 AI について、出典が明確で表示できる既存画像をまず一枚集めてから、素材を増やします。サイトの標準表示は公式・唯一・広く認定されたデザインという意味ではありません。
 
-**2026年12月26日 · AI 61組のうち33組に表示・ダウンロード可能な代表画像があり、残り28組に候補があります。** [現在の一覧](https://selinlee.github.io/ai-moe-atlas/ja/models/)
+**2026年12月26日 · 61組のうち43組の代表画像を掲載中です。33組は素材を配布し、10組は署名付きアイコンの一部を掲載しています。残る18組は確認中です。** [現在の一覧](https://selinlee.github.io/ai-moe-atlas/ja/models/)
+
+<a id="avatar-details"></a>
+### 署名付きアイコンの一部
+
+[対象の10組](https://selinlee.github.io/ai-moe-atlas/ja/models/?state=portrait)。 [甶丶のアイコン利用と署名の条件](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L64-L89)を確認し、ファミリー一覧、図鑑、詳細ページに原寸で切り出した部分と元の署名を掲載しました。マークの消去、描き直し、拡大は行わず、素材集への追加もありません。
+
+| ファミリーと切り出し | 作者の画像 · px | 左上 (x, y) | 一辺 · px |
+|---|---|---|---:|
+| [Amazon Ergo](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-amazon-ergo-rail-conductor/#avatar-detail) | [幻想版 · 1254 × 1254](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E8%A7%92%E8%89%B2/ergo/05_%E5%A4%B4%E5%83%8F/ergo%20%E5%A4%B4%E5%83%8F%20a.png) | (352, 308) | 568 |
+| [Nanbeige](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-nanbeige-ink-architect/#avatar-detail) | [幻想版 · 1379 × 1379](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E8%A7%92%E8%89%B2/nanbeige/05_%E5%A4%B4%E5%83%8F/nanbeige%20%E5%A4%B4%E5%83%8F%20a.png) | (319, 313) | 665 |
+| [ACE Music](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-ace-music/#avatar-detail) | [科技版 · 1280 × 1280](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E8%A7%92%E8%89%B2/acemusic/05_%E5%A4%B4%E5%83%8F/ace%20%E5%A4%B4%E5%83%8F%20b.png) | (188, 148) | 850 |
+| [HappyWan](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-happywan-shadow-lantern/#avatar-detail) | [科技版 · 1379 × 1379](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E8%A7%92%E8%89%B2/wan/05_%E5%A4%B4%E5%83%8F/wan%20%E5%A4%B4%E5%83%8F%20b.png) | (352, 333) | 512 |
+| [Kling](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-kling/#avatar-detail) | [幻想版 · 1280 × 1280](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E8%A7%92%E8%89%B2/kling/05_%E5%A4%B4%E5%83%8F/kling%20%E5%A4%B4%E5%83%8F%20a.png) | (352, 416) | 512 |
+| [Mercury](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-mercury-silver-racer/#avatar-detail) | [科技版 · 1254 × 1254](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E8%A7%92%E8%89%B2/mercury/05_%E5%A4%B4%E5%83%8F/mercury%20%E5%A4%B4%E5%83%8F%20b.png) | (314, 268) | 646 |
+| [Microsoft MAI](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-mai-dual-forms/#avatar-detail) | [幻想版 · 1254 × 1254](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E8%A7%92%E8%89%B2/mai/05_%E5%A4%B4%E5%83%8F/mai%20%E5%A4%B4%E5%83%8F%20a.png) | (282, 196) | 687 |
+| [MiniCPM](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-minicpm-stargazer/#avatar-detail) | [幻想版 · 1379 × 1379](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E8%A7%92%E8%89%B2/minicpm/05_%E5%A4%B4%E5%83%8F/minicpm%20%E5%A4%B4%E5%83%8F%20a.png) | (398, 399) | 512 |
+| [NVIDIA Nemotron](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-nemotron-dual-forms/#avatar-detail) | [科技版 · 1254 × 1254](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E8%A7%92%E8%89%B2/nemotron/05_%E5%A4%B4%E5%83%8F/nemotron%20%E5%A4%B4%E5%83%8F%20b.png) | (308, 158) | 703 |
+| [FLUX](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-flux/#avatar-detail) | [科技版 · 1280 × 1280](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E8%A7%92%E8%89%B2/flux/05_%E5%A4%B4%E5%83%8F/flux%20%E5%A4%B4%E5%83%8F%20b.png) | (327, 429) | 552 |
+
+正方形の下に同じ原画の右下にある @甶丶 の署名を 340 × 60 px のまま添え、[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) で共有しています。原画に含まれる標識や他のキャラクターは個別に確認が必要です。
+
+小紫（@SumireY）がデザインし、雅集が Codex で生成した [Ergo](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-amazon-ergo-rail-conductor/#creator-yaji-1) 8点（初版2点を含む）と [MAI](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-mai-dual-forms/#creator-yaji-1) 7点も確認しました。下表の165点とは別の15点で、合計180点です。[雅集の利用条件](https://github.com/xtding233/yaji-illustration/blob/d55a48bfd7919220530b26134c5aae63a3fda71f/README.md?plain=1#L66-L72)は独自の創作部分に適用され、第三者の標識と XP たんは確認が必要です。
+
+[画像ごとの範囲と許諾記録](../content/reviews/artwork-uses.json) · [Pixiv との照合と雅集の原画](../content/research/2026-12-26/representative-sources.json)
 
 <a id="originals-20261226"></a>
 ### 三面図と原画の利用条件
@@ -26,7 +50,7 @@
 | [NVIDIA Nemotron](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-nemotron-dual-forms/#creator-gallery) | 23 | 2640 × 1620 | 風車や機械の蛇の目のマーク | [NVIDIA](https://www.nvidia.com/en-us/about-nvidia/legal-info/logo-brand-usage/) |
 | [FLUX](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-flux/#creator-gallery) | 15 | 3000 × 1950 | 襟元やストラップの BFL の三角形 | [Black Forest Labs](https://bfl.ai/brand) |
 
-[作者の規定](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L17-L20)では、甶丶が許諾できる部分に CC BY-NC-SA 4.0 を適用し、第三者の標章を区別しています。規定は25人、一覧は26人のため、[FLUX のクレジットと許諾](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E8%A7%92%E8%89%B2/flux/%E8%AE%BE%E5%AE%9A.md?plain=1#L5-L6)を個別に確認しました。旧稿には[作者が訂正したプロフィール](https://github.com/fuzhu-ai-chan/ai-chan-designs/commit/973fc929e3541f5e68c2d8dac54de154db6cab3c)を採用しています。[larcgpt のダウンロードに関する説明](https://github.com/larcgpt/ai-model-musume/blob/8899faddadb58f639722eb1db2e1e6458893246b/README.md?plain=1#L107-L109)では当サイトへの転載許諾を確認できませんでした。原画は公開元へのリンクにとどめ、新たな画像や素材集は配布していません。
+[作者の規定](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L17-L20)では、甶丶が許諾できる部分に CC BY-NC-SA 4.0 を適用し、第三者の標章を区別しています。規定は25人、一覧は26人のため、[FLUX のクレジットと許諾](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E8%A7%92%E8%89%B2/flux/%E8%AE%BE%E5%AE%9A.md?plain=1#L5-L6)を個別に確認しました。旧稿には[作者が訂正したプロフィール](https://github.com/fuzhu-ai-chan/ai-chan-designs/commit/973fc929e3541f5e68c2d8dac54de154db6cab3c)を採用しています。[larcgpt のダウンロードに関する説明](https://github.com/larcgpt/ai-model-musume/blob/8899faddadb58f639722eb1db2e1e6458893246b/README.md?plain=1#L107-L109)では当サイトへの転載許諾を確認できませんでした。原画全体には公開元へのリンクを設け、当サイトの素材集には含めていません。
 
 [各ファイルの確認記録](../content/research/2026-12-26/creator-originals.json)
 

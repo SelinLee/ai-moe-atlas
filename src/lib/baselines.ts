@@ -1,3 +1,4 @@
+import { avatarExcerpts, avatarText } from './avatar-excerpts';
 import selections from '../../content/baselines.json';
 import { characters, entities } from './data';
 import { canUse } from './usage';
@@ -5,8 +6,11 @@ import { canUse } from './usage';
 export const baselines = entities.map(entity => {
   const selection = selections.find(item => item.entity === entity.id)!;
   const character = characters.find(item => item.id === selection.characterId);
-  const state: 'ready' | 'candidate' | 'missing' = !character ? 'missing' : character.preview && character.downloadable && canUse(character.id, 'featured') ? 'ready' : 'candidate';
-  return { entity, character, selection, state };
+  const portrait = character && avatarExcerpts.get(character.id);
+  const state: 'ready' | 'portrait' | 'candidate' | 'missing' = !character ? 'missing'
+    : character.preview && character.downloadable && canUse(character.id, 'featured') ? 'ready'
+    : portrait ? 'portrait' : 'candidate';
+  return { entity, character, selection, state, portrait };
 });
 export const baselineText = {
   zh: {
@@ -14,6 +18,7 @@ export const baselineText = {
     deck: (n: number) => `按作者和角色查找 ${n} 个 AI 家族的代表形象、三视图与原作。`,
     browseSheets: '浏览可下载的三视图', versions: '同一家族的形象',
     intro: '按家族查代表形象、原作者和三视图。每个家族的代表形象由本站选取，同一 AI 可以有多位作者的不同版本。',
+    portrait: avatarText.zh.label, onSite: (n: number) => `${n} 个家族可在本站查看代表形象`,
     all: '全部家族', ready: '可展示与下载', candidate: '候选待核', missing: '尚无候选',
     next: '核验记录', selected: '代表形象', proposed: '候选形象',
     notice: '仅有原作链接的候选不计入可下载家族。使用作品前，请查看对应图件的授权说明。',
@@ -29,6 +34,7 @@ export const baselineText = {
     deck: (n: number) => `Find artists, character designs and turnarounds across ${n} AI families.`,
     browseSheets: 'Browse downloadable turnarounds', versions: 'Designs in this family',
     intro: 'Find character designs, artists and turnaround sheets by family. Each featured design is an editorial pick. Follow the family links to explore other interpretations.',
+    portrait: avatarText.en.label, onSite: (n: number) => `View representative designs for ${n} families here`,
     all: 'All families', ready: 'Available to download', candidate: 'Under review', missing: 'No candidate',
     next: 'Review notes', selected: 'Featured design', proposed: 'Candidate design',
     notice: 'Source links alone do not qualify a family for downloads. Check the terms for each artwork before use.',
@@ -44,6 +50,7 @@ export const baselineText = {
     deck: (n: number) => `${n} 組の AI から作者、代表キャラクター、三面図と原作を探せます。`,
     browseSheets: 'ダウンロード可能な三面図', versions: '同じ AI のデザイン',
     intro: 'AI ごとにキャラクター、作者、三面図を探せます。代表画像は当サイトが選んだ一例です。同じ AI の別のデザインもご覧いただけます。',
+    portrait: avatarText.ja.label, onSite: (n: number) => `${n} 組の代表画像を当サイトで閲覧できます`,
     all: 'すべての AI', ready: 'ダウンロード可', candidate: '確認中', missing: '候補なし',
     next: '確認記録', selected: '代表画像', proposed: '候補',
     notice: '原作へのリンクのみの候補はダウンロード可能な項目に含めていません。利用前に各作品の利用条件をご確認ください。',

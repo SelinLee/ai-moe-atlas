@@ -7,7 +7,7 @@ export function readFilters(search, models) {
     q: (p.get('q') ?? '').slice(0, 200),
     model: models.includes(model) ? model : 'all',
     style: ['anime', 'pixel', 'mascot'].includes(style) ? style : 'all',
-    kind: ['collected', 'reference'].includes(kind) ? kind : 'all',
+    kind: ['collected', 'portrait', 'reference'].includes(kind) ? kind : 'all',
   };
 }
 export function filterURL(href, state) {

@@ -6,7 +6,31 @@
 
 Collect one existing, traceable image that can be displayed for each AI before expanding asset variants. A site default is not an official, exclusive or universally accepted design.
 
-**December 26, 2026 · 33 of 61 AI families have a representative ready for display and download. The other 28 have candidates.** [Current coverage](https://selinlee.github.io/ai-moe-atlas/en/models/)
+**December 26, 2026 · 43 of 61 families have a design on display. 33 have downloads, 10 have credited avatar details and 18 are still under review.** [Current coverage](https://selinlee.github.io/ai-moe-atlas/en/models/)
+
+<a id="avatar-details"></a>
+### Credited avatar details
+
+[Browse these ten families](https://selinlee.github.io/ai-moe-atlas/en/models/?state=portrait). Following [甶丶’s avatar and credit terms](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L64-L89), the family index, catalog and character pages show native-pixel details with the original signature below. No marks were erased, no artwork was redrawn or upscaled and no pack was added.
+
+| Family and detail | Artist’s avatar · px | Top left (x, y) | Square side · px |
+|---|---|---|---:|
+| [Amazon Ergo](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-amazon-ergo-rail-conductor/#avatar-detail) | [Fantasy · 1254 × 1254](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E8%A7%92%E8%89%B2/ergo/05_%E5%A4%B4%E5%83%8F/ergo%20%E5%A4%B4%E5%83%8F%20a.png) | (352, 308) | 568 |
+| [Nanbeige](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-nanbeige-ink-architect/#avatar-detail) | [Fantasy · 1379 × 1379](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E8%A7%92%E8%89%B2/nanbeige/05_%E5%A4%B4%E5%83%8F/nanbeige%20%E5%A4%B4%E5%83%8F%20a.png) | (319, 313) | 665 |
+| [ACE Music](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-ace-music/#avatar-detail) | [Tech · 1280 × 1280](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E8%A7%92%E8%89%B2/acemusic/05_%E5%A4%B4%E5%83%8F/ace%20%E5%A4%B4%E5%83%8F%20b.png) | (188, 148) | 850 |
+| [HappyWan](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-happywan-shadow-lantern/#avatar-detail) | [Tech · 1379 × 1379](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E8%A7%92%E8%89%B2/wan/05_%E5%A4%B4%E5%83%8F/wan%20%E5%A4%B4%E5%83%8F%20b.png) | (352, 333) | 512 |
+| [Kling](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-kling/#avatar-detail) | [Fantasy · 1280 × 1280](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E8%A7%92%E8%89%B2/kling/05_%E5%A4%B4%E5%83%8F/kling%20%E5%A4%B4%E5%83%8F%20a.png) | (352, 416) | 512 |
+| [Mercury](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-mercury-silver-racer/#avatar-detail) | [Tech · 1254 × 1254](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E8%A7%92%E8%89%B2/mercury/05_%E5%A4%B4%E5%83%8F/mercury%20%E5%A4%B4%E5%83%8F%20b.png) | (314, 268) | 646 |
+| [Microsoft MAI](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-mai-dual-forms/#avatar-detail) | [Fantasy · 1254 × 1254](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E8%A7%92%E8%89%B2/mai/05_%E5%A4%B4%E5%83%8F/mai%20%E5%A4%B4%E5%83%8F%20a.png) | (282, 196) | 687 |
+| [MiniCPM](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-minicpm-stargazer/#avatar-detail) | [Fantasy · 1379 × 1379](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E8%A7%92%E8%89%B2/minicpm/05_%E5%A4%B4%E5%83%8F/minicpm%20%E5%A4%B4%E5%83%8F%20a.png) | (398, 399) | 512 |
+| [NVIDIA Nemotron](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-nemotron-dual-forms/#avatar-detail) | [Tech · 1254 × 1254](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E8%A7%92%E8%89%B2/nemotron/05_%E5%A4%B4%E5%83%8F/nemotron%20%E5%A4%B4%E5%83%8F%20b.png) | (308, 158) | 703 |
+| [FLUX](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-flux/#avatar-detail) | [Tech · 1280 × 1280](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E8%A7%92%E8%89%B2/flux/05_%E5%A4%B4%E5%83%8F/flux%20%E5%A4%B4%E5%83%8F%20b.png) | (327, 429) | 552 |
+
+Each credited detail retains @甶丶’s original 340 × 60 px signature block below the square. The detail is shared under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Marks and other characters in full images require a separate review.
+
+We also checked eight [Ergo](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-amazon-ergo-rail-conductor/#creator-yaji-1) images (including two first editions) and seven [MAI](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-mai-dual-forms/#creator-yaji-1) illustrations from Yaji. Designed by 小紫 (@SumireY) and generated with Codex, these 15 works are separate from the 165 below, bringing the total to 180. [Yaji’s terms](https://github.com/xtding233/yaji-illustration/blob/d55a48bfd7919220530b26134c5aae63a3fda71f/README.md?plain=1#L66-L72) cover original contributions. Third-party marks and XP-tan need separate clearance.
+
+[Per-file excerpts and permissions](../content/reviews/artwork-uses.json) · [Pixiv comparison and Yaji originals](../content/research/2026-12-26/representative-sources.json)
 
 <a id="originals-20261226"></a>
 ### Turnarounds and artwork permissions
@@ -26,7 +50,7 @@ We checked 165 originals across ten families. The 130 current images include 20 
 | [NVIDIA Nemotron](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-nemotron-dual-forms/#creator-gallery) | 23 | 2640 × 1620 | Eye symbol on turbine or mechanical snake | [NVIDIA](https://www.nvidia.com/en-us/about-nvidia/legal-info/logo-brand-usage/) |
 | [FLUX](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-flux/#creator-gallery) | 15 | 3000 × 1950 | BFL triangle on collar or strap | [Black Forest Labs](https://bfl.ai/brand) |
 
-The [artist’s terms](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L17-L20) cover the rights held by 甶丶 under CC BY-NC-SA 4.0 and distinguish third-party marks. The terms count 25 characters and the inventory counts 26. We checked the [FLUX credit and grant](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E8%A7%92%E8%89%B2/flux/%E8%AE%BE%E5%AE%9A.md?plain=1#L5-L6) separately and used the [corrected artist profile](https://github.com/fuzhu-ai-chan/ai-chan-designs/commit/973fc929e3541f5e68c2d8dac54de154db6cab3c) for early work. The [larcgpt download note](https://github.com/larcgpt/ai-model-musume/blob/8899faddadb58f639722eb1db2e1e6458893246b/README.md?plain=1#L107-L109) does not explicitly allow the atlas to republish these files. All images link to their publishers. No new copies or packs are hosted here.
+The [artist’s terms](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L17-L20) cover the rights held by 甶丶 under CC BY-NC-SA 4.0 and distinguish third-party marks. The terms count 25 characters and the inventory counts 26. We checked the [FLUX credit and grant](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E8%A7%92%E8%89%B2/flux/%E8%AE%BE%E5%AE%9A.md?plain=1#L5-L6) separately and used the [corrected artist profile](https://github.com/fuzhu-ai-chan/ai-chan-designs/commit/973fc929e3541f5e68c2d8dac54de154db6cab3c) for early work. The [larcgpt download note](https://github.com/larcgpt/ai-model-musume/blob/8899faddadb58f639722eb1db2e1e6458893246b/README.md?plain=1#L107-L109) does not explicitly allow the atlas to republish these files. Full images remain linked to the publishers and are excluded from the atlas packs.
 
 [File review records](../content/research/2026-12-26/creator-originals.json)
 

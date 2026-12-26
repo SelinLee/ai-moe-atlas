@@ -2,7 +2,8 @@ import { readFile,readdir,access } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { assertSource,sha256 } from './lib/policy.mjs';
 import { assertUsageReview } from '../src/lib/usage-policy.mjs';
-import { assertCreatorOriginals } from './lib/creator-originals.mjs';
+import { assertAvatarExcerpts } from './lib/avatar-excerpts.mjs';
+import { assertCreatorOriginals, assertRepresentativeSources } from './lib/creator-originals.mjs';
 import { assertCandidateReport } from './lib/candidates.mjs';
 import { assertResources, assertResourceCollections, readEvidence, readInteractiveStars } from './lib/resources.mjs';
 import { likesObservedDate } from '../src/lib/animation-ranking.mjs';
@@ -2005,7 +2006,10 @@ for(const file of [...directoryCovers.assets, directoryCovers.mascot.reference, 
 
 const reviews=JSON.parse(await readFile('content/reviews/artwork-uses.json','utf8'));
 const chars=JSON.parse(await readFile('content/characters.json','utf8'));
-const originalReviews=assertCreatorOriginals(JSON.parse(await readFile('content/research/2026-12-26/creator-originals.json','utf8')),chars,reviews);
+const creatorSnapshot=JSON.parse(await readFile('content/research/2026-12-26/creator-originals.json','utf8'));
+const originalReviews=assertCreatorOriginals(creatorSnapshot,chars,reviews);
+const relatedSources=JSON.parse(await readFile('content/research/2026-12-26/representative-sources.json','utf8'));
+console.log('Validated',assertRepresentativeSources(relatedSources,creatorSnapshot),'additional link-only originals and',relatedSources.pixiv.length,'Pixiv posts.');
 console.log('Validated',originalReviews.files,'original file records across',originalReviews.families,'families.');
 for (const rig of resourceCollections.rigs) {
   if (rig.characterId!==undefined && !chars.some(character=>character.id===rig.characterId)) {
@@ -2201,6 +2205,7 @@ for(const song of songs){
 }
 const entities=JSON.parse(await readFile('content/entities.json','utf8'));
 const baselines=JSON.parse(await readFile('content/baselines.json','utf8'));
+console.log('Validated',await assertAvatarExcerpts(creatorSnapshot,reviews,baselines),'credited avatar details.');
 // Parse every content JSON, including unpublished research and candidate records.
 for(const file of await readdir('content',{recursive:true}))if(file.endsWith('.json'))JSON.parse(await readFile(`content/${file}`,'utf8'));
 const sources=await Promise.all((await readdir('content/sources')).filter(f=>f.endsWith('.json')).map(async f=>JSON.parse(await readFile(`content/sources/${f}`,'utf8'))));
