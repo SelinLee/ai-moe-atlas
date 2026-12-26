@@ -13,9 +13,9 @@ const check = (data = snapshot, uses = reviews) => assertCreatorDetails(data, us
 
 test('Each of the 18 families has per-file evidence, including alternate Suno and Midjourney creators', async () => {
   assert.equal(await check(), 14);
-  assert.equal(snapshot.subjects.length, 22);
+  assert.equal(snapshot.subjects.length, 26);
   assert.equal(new Set(snapshot.subjects.map(s => s.entity)).size, 18);
-  assert.equal(snapshot.files.length, 100);
+  assert.equal(snapshot.files.length, 108);
   assert.equal(details.length, 14);
   for (const row of details) {
     assert(hasApprovedAvatar(row));
@@ -65,7 +65,7 @@ test('Each of 56 series figures and both Namazu turnarounds has its own author-p
   assert.equal(academy.post + '#' + academy.anchor, 'https://aihikiyose.com/#characters');
   assert.equal(academy.creatorCard.official, false);
   assert.equal(snapshot.checks.reduce((n, c) => n + (c.fragmentCheck?.figures ?? 0), 0), 69);
-  const views = snapshot.files.filter(f => f.kind === 'views');
+  const views = snapshot.files.filter(f => f.kind === 'views' && f.author === 'りんくす');
   assert.deepEqual(views.map(f => [f.post + '#' + f.anchor, f.width, f.height]), [
     ['https://note.com/links_lt/n/n601a51725cf0#04a67d41-801e-44d4-8186-c3bf07553390',1672,941],
     ['https://note.com/links_lt/n/n4a716d91dde5#ceea9f91-6665-46d3-addc-2d43c6aec883',1086,1448],
@@ -99,8 +99,8 @@ test('Separate author versions stay link-only for both pending families', async 
   ]) {
     const entry = snapshot.subjects.find(s => s.characterId === id);
     const alt = snapshot.subjects.filter(s => s.entity === entry.entity);
-    assert.equal(alt.length, 2);
-    assert.equal(new Set(alt.map(s => s.author)).size, 2);
+    assert.equal(alt.length, entry.entity === 'gemini-notebook' ? 3 : 2);
+    assert.equal(new Set(alt.map(s => s.author)).size, alt.length);
     assert(entry.author.startsWith(author));
     assert(!hasApprovedAvatar(reviews.find(r => r.characterId === id)));
     assert(entry.images.every(item => item.decision === 'link-only'));
@@ -117,4 +117,22 @@ test('Separate author versions stay link-only for both pending families', async 
   const switched = structuredClone(snapshot);
   switched.files.find(f => f.key === 'akky-notebook-14').captionCheck = 'last-two/nekoapi';
   await assert.rejects(check(switched));
+});
+
+test('Only the Suno and Cursor original editions include a separate row of three full-body views', async () => {
+  const files = snapshot.files.filter(f => f.site === 'aimbti');
+  assert.equal(files.length, 8);
+  assert.deepEqual(files.filter(f => f.kind === 'views').map(f => f.key).sort(),
+    ['merlin-cursor-classic', 'merlin-suno-classic']);
+  const subjects = snapshot.subjects.filter(s => s.author === '导演梅林君');
+  assert.deepEqual(subjects.map(s => s.entity).sort(), ['cursor', 'gemini-notebook', 'midjourney', 'suno']);
+  for (const s of subjects) {
+    assert.deepEqual(s.images.map(i => i.decision), ['link-only', 'link-only']);
+    assert(!hasApprovedAvatar(reviews.find(r => r.characterId === s.characterId)));
+  }
+  for (const change of [{kind:'views'}, {edition:'classic'}, {source:files[0].source}]) {
+    const invalid = structuredClone(snapshot);
+    Object.assign(invalid.files.find(f => f.key === 'merlin-notebooklm-cute'), change);
+    await assert.rejects(check(invalid));
+  }
 });

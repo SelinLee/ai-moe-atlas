@@ -4,6 +4,14 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### Dec 26, 2026 · Two editions of AI × MBTI by 导演梅林君
+
+We verified eight 1536 × 1024 WebP files for entries 15, 16, 22 and 23 in the [original](https://aimbti.art/) and [chibi](https://aimbti.art/cute) editions. The original Cursor and Suno sheets include separate front, side and back figures. The other six are listed as design sheets. The creator offers a save button, but we found no permission for reposts or avatar edits. All eight links open the creator’s own files.
+
+We have now checked 111 distinct files across 18 families. NotebookLM has seven images by three creators and Sakana Namazu has ten by two. Both families remain link-only. The next review will focus on usage statements from these five creators. On-site coverage remains 59 of 61.
+
+[NotebookLM](https://selinlee.github.io/ai-moe-atlas/en/characters/aimbti-notebooklm/#creator-gallery) · [Cursor](https://selinlee.github.io/ai-moe-atlas/en/characters/aimbti-cursor/#creator-gallery) · [Suno](https://selinlee.github.io/ai-moe-atlas/en/characters/aimbti-suno/#creator-gallery) · [Midjourney](https://selinlee.github.io/ai-moe-atlas/en/characters/aimbti-midjourney/#creator-gallery)
+
 ### December 26, 2026 · Character prompts and original artwork
 
 Three Japanese profiles by Links now have separate cards. Namazu challenges labels, Anima appeals to nostalgia and the black cat Codex Lim guides readers to the right character. Section 4 of each profile contains the dialogue prompt. Each card links its own turnaround. The author gives prompt usage guidance after the creation template. Permission to crop or republish the illustrations remains unconfirmed.

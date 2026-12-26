@@ -12,7 +12,7 @@ export async function checkPortraitSources(browser, root, lang, width) {
   const errors = [];
   page.on('pageerror', e => errors.push(e.message));
   page.on('request', r => {
-    if (r.resourceType() === 'image' && /(?:pximg\.net|assets\.st-note\.com|hdslb\.com|st-hatena\.com|pixai\.art|raw\.githubusercontent\.com)/.test(r.url()))
+    if (r.resourceType() === 'image' && /(?:aimbti\.art|pximg\.net|assets\.st-note\.com|hdslb\.com|st-hatena\.com|pixai\.art|raw\.githubusercontent\.com)/.test(r.url()))
       errors.push('Unexpected artwork request ' + new URL(r.url()).hostname);
   });
   try {
@@ -30,7 +30,7 @@ export async function checkPortraitSources(browser, root, lang, width) {
       })));
       assert.deepEqual(listed, s.images.map(i => {
         const f = files.get(i.key);
-        return {key:i.key, use:i.decision, url:f.post + (f.anchor ? '#' + f.anchor : ''), hash:f.sha256, title:i.label[lang] + ' ↗'};
+        return {key:i.key, use:i.decision, url:f.site === 'aimbti' ? f.source : f.post + (f.anchor ? '#' + f.anchor : ''), hash:f.sha256, title:i.label[lang] + ' ↗'};
       }),s.characterId);
       const item = reviews.find(r => r.characterId === s.characterId).avatarExcerpt;
       const detail = page.locator('[data-avatar-excerpt]');

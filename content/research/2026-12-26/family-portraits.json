@@ -414,6 +414,30 @@
       "observedAt": "2026-12-26T07:51:23.488Z",
       "status": 200,
       "sha256": "2edd32a623225cc84bcf36dd4d39f1a41fdf589d6952fc570d2879abcfe3772f"
+    },
+    {
+      "id": "mbti/aimbti",
+      "url": "https://aimbti.art/",
+      "observedAt": "2026-12-26T08:04:53.090Z",
+      "status": 200,
+      "sha256": "92533f4c08fee901890b9521b150efde6740ecab66cea4d03ae5cb04cb86f696",
+      "title": "AI × MBTI · 有梗版"
+    },
+    {
+      "id": "mbti-cute/cute",
+      "url": "https://aimbti.art/cute",
+      "observedAt": "2026-12-26T08:06:36.650Z",
+      "status": 200,
+      "sha256": "9855ab65913e3dbf78117581af96d125ba6a461863296565bd3c820cee1c5c0c",
+      "title": "AI × MBTI · 萌版人设"
+    },
+    {
+      "id": "merlin-profile/director",
+      "url": "https://xhslink.cn/o/6r4hDyhaJOV",
+      "observedAt": "2026-12-26T08:05:52.263Z",
+      "status": 200,
+      "sha256": "a74f0af079ed66cb74ca6d81b466885d9dd10ec4ae2f18bf276449c175e720a9",
+      "title": "导演梅林君 - 小红书"
     }
   ],
   "files": [
@@ -2458,6 +2482,182 @@
       "publishedAt": "2026-08-22T20:08:36.000+09:00",
       "title": "ナマズに会いに行ったらフグも居た",
       "captionCheck": "other-note/n9647811a1370api"
+    },
+    {
+      "key": "merlin-notebooklm-classic",
+      "author": "导演梅林君",
+      "kind": "design",
+      "post": "https://aimbti.art/",
+      "position": 23,
+      "check": "mbti/aimbti",
+      "source": "https://aimbti.art/characters/23-notebooklm-INTP-meme.webp",
+      "width": 1536,
+      "height": 1024,
+      "format": "webp",
+      "bytes": 1892232,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T08:06:05.017Z",
+      "sha256": "c3ac9eb13a85adc8c6e3ac3e7e1a033026fedbe0b016e26132825bf5fca3bcdc",
+      "originalUse": "link-only",
+      "site": "aimbti",
+      "edition": "classic",
+      "title": "NotebookLM INTP 有梗版角色设定图",
+      "mbti": "INTP"
+    },
+    {
+      "key": "merlin-notebooklm-cute",
+      "author": "导演梅林君",
+      "kind": "design",
+      "post": "https://aimbti.art/cute",
+      "position": 23,
+      "check": "mbti-cute/cute",
+      "source": "https://aimbti.art/cute/characters/23-notebooklm-INTP-cute.webp",
+      "width": 1536,
+      "height": 1024,
+      "format": "webp",
+      "bytes": 2014526,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T08:06:09.171Z",
+      "sha256": "cfdc3300f0046828bc4842c69301f17d692b00d541a25c37b71649fdeffd7511",
+      "originalUse": "link-only",
+      "site": "aimbti",
+      "edition": "cute",
+      "title": "NotebookLM INTP 萌版人设图",
+      "mbti": "INTP"
+    },
+    {
+      "key": "merlin-cursor-classic",
+      "author": "导演梅林君",
+      "kind": "views",
+      "post": "https://aimbti.art/",
+      "position": 22,
+      "check": "mbti/aimbti",
+      "source": "https://aimbti.art/characters/22-cursor-INTJ-meme.webp",
+      "width": 1536,
+      "height": 1024,
+      "format": "webp",
+      "bytes": 1894506,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T08:06:04.084Z",
+      "sha256": "8e04adb72226cf7e081904d777e503ae58fcfcfb9edf6612b4480da577af1747",
+      "originalUse": "link-only",
+      "site": "aimbti",
+      "edition": "classic",
+      "title": "Cursor INTJ 有梗版角色设定图",
+      "mbti": "INTJ"
+    },
+    {
+      "key": "merlin-cursor-cute",
+      "author": "导演梅林君",
+      "kind": "design",
+      "post": "https://aimbti.art/cute",
+      "position": 22,
+      "check": "mbti-cute/cute",
+      "source": "https://aimbti.art/cute/characters/22-cursor-INTJ-cute.webp",
+      "width": 1536,
+      "height": 1024,
+      "format": "webp",
+      "bytes": 1861752,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T08:06:07.500Z",
+      "sha256": "368c3b7e8abad61dc458cdd350a89bf11e57292defb9d54797cf5f2ec8bc4810",
+      "originalUse": "link-only",
+      "site": "aimbti",
+      "edition": "cute",
+      "title": "Cursor INTJ 萌版人设图",
+      "mbti": "INTJ"
+    },
+    {
+      "key": "merlin-suno-classic",
+      "author": "导演梅林君",
+      "kind": "views",
+      "post": "https://aimbti.art/",
+      "position": 16,
+      "check": "mbti/aimbti",
+      "source": "https://aimbti.art/characters/16-suno-INFP-meme.webp",
+      "width": 1536,
+      "height": 1024,
+      "format": "webp",
+      "bytes": 2075164,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T08:06:03.124Z",
+      "sha256": "65420c494af7732ded27c0442b819aebf387d55c44101126a9ad892b91a98608",
+      "originalUse": "link-only",
+      "site": "aimbti",
+      "edition": "classic",
+      "title": "Suno INFP 有梗版角色设定图",
+      "mbti": "INFP"
+    },
+    {
+      "key": "merlin-suno-cute",
+      "author": "导演梅林君",
+      "kind": "design",
+      "post": "https://aimbti.art/cute",
+      "position": 16,
+      "check": "mbti-cute/cute",
+      "source": "https://aimbti.art/cute/characters/16-suno-INFP-cute.webp",
+      "width": 1536,
+      "height": 1024,
+      "format": "webp",
+      "bytes": 1750064,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T08:06:06.653Z",
+      "sha256": "4a84c8ae3ea0e40013b0a290a76069b3613eb6579084b6a7743f97639839af71",
+      "originalUse": "link-only",
+      "site": "aimbti",
+      "edition": "cute",
+      "title": "Suno INFP 萌版人设图",
+      "mbti": "INFP"
+    },
+    {
+      "key": "merlin-midjourney-classic",
+      "author": "导演梅林君",
+      "kind": "design",
+      "post": "https://aimbti.art/",
+      "position": 15,
+      "check": "mbti/aimbti",
+      "source": "https://aimbti.art/characters/15-midjourney-ISFP-meme.webp",
+      "width": 1536,
+      "height": 1024,
+      "format": "webp",
+      "bytes": 1901220,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T08:06:02.333Z",
+      "sha256": "858c7863f604a5f4f8889473ba8c8ea9367248f6424beccab1346a8f1f562b07",
+      "originalUse": "link-only",
+      "site": "aimbti",
+      "edition": "classic",
+      "title": "Midjourney ISFP 有梗版角色设定图",
+      "mbti": "ISFP"
+    },
+    {
+      "key": "merlin-midjourney-cute",
+      "author": "导演梅林君",
+      "kind": "design",
+      "post": "https://aimbti.art/cute",
+      "position": 15,
+      "check": "mbti-cute/cute",
+      "source": "https://aimbti.art/cute/characters/15-midjourney-ISFP-cute.webp",
+      "width": 1536,
+      "height": 1024,
+      "format": "webp",
+      "bytes": 1879640,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T08:06:05.818Z",
+      "sha256": "1e42ce759d42debca1ce794f7886419e648f97e8b545fc5370effbca7b784457",
+      "originalUse": "link-only",
+      "site": "aimbti",
+      "edition": "cute",
+      "title": "Midjourney ISFP 萌版人设图",
+      "mbti": "ISFP"
     }
   ],
   "subjects": [
@@ -3750,6 +3950,158 @@
         "last-two/notouser",
         "last-two/notoapi",
         "last-two/noto-responses-1"
+      ]
+    },
+    {
+      "entity": "gemini-notebook",
+      "characterId": "aimbti-notebooklm",
+      "author": "导演梅林君",
+      "profile": "https://www.xiaohongshu.com/user/profile/5e1066e80000000001009e84",
+      "termsUrl": "https://aimbti.art/",
+      "notes": {
+        "zh": "两版均以主立绘搭配侧、背视角，未列为独立三视图。作者页提供查看和保存原图的入口。未见允许转载、截取头像或重新打包的说明。本站仅链接作者原件。",
+        "en": "Both editions pair a main pose with side and back views. We list them as design sheets. The creator offers viewing and saving on the original site. We found no permission to repost, crop an avatar or redistribute files. We link to the creator’s originals.",
+        "ja": "両版とも立ち絵に側面と背面を添えた設定画で、独立した三面図の集計には含めていません。作者のサイトで原画の閲覧と保存ができます。転載、アイコンの切り出し、再配布については許諾を確認できないため、作者の原画にリンクしています。"
+      },
+      "images": [
+        {
+          "key": "merlin-notebooklm-classic",
+          "decision": "link-only",
+          "label": {
+            "zh": "有梗版 · 角色设定图",
+            "en": "Original edition · Design sheet",
+            "ja": "通常版 · 設定画"
+          }
+        },
+        {
+          "key": "merlin-notebooklm-cute",
+          "decision": "link-only",
+          "label": {
+            "zh": "萌版 · Q 版角色设定图",
+            "en": "Chibi edition · Design sheet",
+            "ja": "ミニキャラ版 · 設定画"
+          }
+        }
+      ],
+      "relatedChecks": [
+        "mbti/aimbti",
+        "mbti-cute/cute",
+        "merlin-profile/director"
+      ]
+    },
+    {
+      "entity": "cursor",
+      "characterId": "aimbti-cursor",
+      "author": "导演梅林君",
+      "profile": "https://www.xiaohongshu.com/user/profile/5e1066e80000000001009e84",
+      "termsUrl": "https://aimbti.art/",
+      "notes": {
+        "zh": "有梗版另列正、侧、背三个全身视角。萌版配有侧面和背面小图。作者页提供查看和保存原图的入口。未见允许转载、截取头像或重新打包的说明。本站仅链接作者原件。",
+        "en": "The original edition includes a row of front, side and back views. The chibi edition pairs its main pose with smaller side and back views. The creator offers viewing and saving on the original site. We found no permission to repost, crop an avatar or redistribute files. We link to the creator’s originals.",
+        "ja": "通常版には正面・側面・背面の全身図が並びます。ミニキャラ版には立ち絵のほかに側面・背面の小図があります。作者のサイトで原画の閲覧と保存ができます。転載、アイコンの切り出し、再配布については許諾を確認できないため、作者の原画にリンクしています。"
+      },
+      "images": [
+        {
+          "key": "merlin-cursor-classic",
+          "decision": "link-only",
+          "label": {
+            "zh": "有梗版 · 正侧背三视图与角色设定",
+            "en": "Original edition · Turnaround and design sheet",
+            "ja": "通常版 · 三面図と設定画"
+          },
+          "variant": "mbti",
+          "page": 1
+        },
+        {
+          "key": "merlin-cursor-cute",
+          "decision": "link-only",
+          "label": {
+            "zh": "萌版 · Q 版角色设定图",
+            "en": "Chibi edition · Design sheet",
+            "ja": "ミニキャラ版 · 設定画"
+          }
+        }
+      ],
+      "relatedChecks": [
+        "mbti/aimbti",
+        "mbti-cute/cute",
+        "merlin-profile/director"
+      ]
+    },
+    {
+      "entity": "suno",
+      "characterId": "aimbti-suno",
+      "author": "导演梅林君",
+      "profile": "https://www.xiaohongshu.com/user/profile/5e1066e80000000001009e84",
+      "termsUrl": "https://aimbti.art/",
+      "notes": {
+        "zh": "有梗版另列正、侧、背三个全身视角。萌版配有侧面和背面小图。作者页提供查看和保存原图的入口。未见允许转载、截取头像或重新打包的说明。本站仅链接作者原件。",
+        "en": "The original edition includes a row of front, side and back views. The chibi edition pairs its main pose with smaller side and back views. The creator offers viewing and saving on the original site. We found no permission to repost, crop an avatar or redistribute files. We link to the creator’s originals.",
+        "ja": "通常版には正面・側面・背面の全身図が並びます。ミニキャラ版には立ち絵のほかに側面・背面の小図があります。作者のサイトで原画の閲覧と保存ができます。転載、アイコンの切り出し、再配布については許諾を確認できないため、作者の原画にリンクしています。"
+      },
+      "images": [
+        {
+          "key": "merlin-suno-classic",
+          "decision": "link-only",
+          "label": {
+            "zh": "有梗版 · 正侧背三视图与角色设定",
+            "en": "Original edition · Turnaround and design sheet",
+            "ja": "通常版 · 三面図と設定画"
+          },
+          "variant": "mbti",
+          "page": 1
+        },
+        {
+          "key": "merlin-suno-cute",
+          "decision": "link-only",
+          "label": {
+            "zh": "萌版 · Q 版角色设定图",
+            "en": "Chibi edition · Design sheet",
+            "ja": "ミニキャラ版 · 設定画"
+          }
+        }
+      ],
+      "relatedChecks": [
+        "mbti/aimbti",
+        "mbti-cute/cute",
+        "merlin-profile/director"
+      ]
+    },
+    {
+      "entity": "midjourney",
+      "characterId": "aimbti-midjourney",
+      "author": "导演梅林君",
+      "profile": "https://www.xiaohongshu.com/user/profile/5e1066e80000000001009e84",
+      "termsUrl": "https://aimbti.art/",
+      "notes": {
+        "zh": "两版均以主立绘搭配侧、背视角，未列为独立三视图。作者页提供查看和保存原图的入口。未见允许转载、截取头像或重新打包的说明。本站仅链接作者原件。",
+        "en": "Both editions pair a main pose with side and back views. We list them as design sheets. The creator offers viewing and saving on the original site. We found no permission to repost, crop an avatar or redistribute files. We link to the creator’s originals.",
+        "ja": "両版とも立ち絵に側面と背面を添えた設定画で、独立した三面図の集計には含めていません。作者のサイトで原画の閲覧と保存ができます。転載、アイコンの切り出し、再配布については許諾を確認できないため、作者の原画にリンクしています。"
+      },
+      "images": [
+        {
+          "key": "merlin-midjourney-classic",
+          "decision": "link-only",
+          "label": {
+            "zh": "有梗版 · 角色设定图",
+            "en": "Original edition · Design sheet",
+            "ja": "通常版 · 設定画"
+          }
+        },
+        {
+          "key": "merlin-midjourney-cute",
+          "decision": "link-only",
+          "label": {
+            "zh": "萌版 · Q 版角色设定图",
+            "en": "Chibi edition · Design sheet",
+            "ja": "ミニキャラ版 · 設定画"
+          }
+        }
+      ],
+      "relatedChecks": [
+        "mbti/aimbti",
+        "mbti-cute/cute",
+        "merlin-profile/director"
       ]
     }
   ]

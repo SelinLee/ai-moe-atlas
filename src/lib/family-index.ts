@@ -28,7 +28,7 @@ export const families = baselines.map(baseline => {
       .flatMap(item => {
         if (item.kind !== 'views') return [];
         const { variant, page } = item;
-        if (variant !== 'fantasy' && variant !== 'tech' && variant !== 'leonis' && variant !== 'hoodie')
+        if (variant !== 'fantasy' && variant !== 'tech' && variant !== 'leonis' && variant !== 'hoodie' && variant !== 'mbti')
           throw new Error('Missing turnaround variant for ' + c.id);
         return [{character:c, page, variant} as const];
       });

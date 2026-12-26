@@ -115,6 +115,10 @@ export async function assertCreatorDetails(snapshot, reviews, characters, baseli
     assert(c.status === 200 && isDigest(c.sha256) && c.observedAt.startsWith(snapshot.reviewedAt));
     assert(!new URL(c.url).username && new URL(c.url).protocol === 'https:');
   }
+  const mbti = new Map([
+    ['aimbti-midjourney', [15, 'ISFP']], ['aimbti-suno', [16, 'INFP']],
+    ['aimbti-cursor', [22, 'INTJ']], ['aimbti-notebooklm', [23, 'INTP']],
+  ]);
   const byKey = new Map(files.map(f => [f.key, f]));
   assert.equal(byKey.size, files.length);
   assert.equal(new Set(files.map(f => f.sha256)).size, files.length);
@@ -124,7 +128,14 @@ export async function assertCreatorDetails(snapshot, reviews, characters, baseli
     assert(f.originalUse === 'link-only' && f.status === 200 && check && isDigest(f.sha256) &&
       f.checkedAt.startsWith(snapshot.reviewedAt) && [f.position, f.bytes, f.width, f.height].every(v => Number.isInteger(v) && v > 0));
     assert(f.post.startsWith('https://') && /^https:\/\/[^?#@]+$/.test(f.source));
-    if (f.author === author) {
+    if (f.site || f.author === '导演梅林君') {
+      assert.equal(f.site, 'aimbti');
+      assert.equal(f.author, '导演梅林君');
+      assert(['classic', 'cute'].includes(f.edition));
+      assert.equal(f.post, f.edition === 'classic' ? 'https://aimbti.art/' : 'https://aimbti.art/cute');
+      assert.equal(check.url, f.post);
+      assert.deepEqual([f.width, f.height, f.format], [1536, 1024, 'webp']);
+    } else if (f.author === author) {
       assert(Date.parse(f.publishedAt) > Date.parse(grant.publishedAt) && isDigest(f.captionSha256));
       if (f.post === 'https://www.pixiv.net/artworks/150718881') {
         assert.equal(check.url, 'https://www.pixiv.net/ajax/illust/150718881/pages?lang=zh');
@@ -164,13 +175,36 @@ export async function assertCreatorDetails(snapshot, reviews, characters, baseli
       'An avatar cannot enable other uses');
     assert(images.length && images.some(i => byKey.get(i.key)?.post === c.source));
     assert.equal(new Set(images.map(i => i.key)).size, images.length);
+    if (mbti.has(id) || subject.author === '导演梅林君') {
+      assert(mbti.has(id));
+      const [number, type] = mbti.get(id);
+      assert.equal(subject.author, '导演梅林君');
+      assert.equal(subject.profile, c.authorUrl);
+      assert.equal(subject.termsUrl, 'https://aimbti.art/');
+      assert.equal(checkById.get('merlin-profile/director')?.url, 'https://xhslink.cn/o/6r4hDyhaJOV');
+      assert.deepEqual(images.map(i => byKey.get(i.key)?.edition), ['classic', 'cute']);
+      for (const binding of images) {
+        const f = byKey.get(binding.key);
+        const suffix = f.edition === 'classic' ? 'meme' : 'cute';
+        const base = f.post.replace(/\/$/, '') + '/characters/';
+        assert.deepEqual([f.position, f.mbti], [number, type]);
+        assert.equal(f.source, base + [number, id.slice(7), type, suffix].join('-') + '.webp');
+        const views = f.edition === 'classic' && (id === 'aimbti-suno' || id === 'aimbti-cursor');
+        assert.equal(f.kind, views ? 'views' : 'design');
+        assert.equal(binding.variant, views ? 'mbti' : undefined);
+        assert.equal(binding.decision, 'link-only');
+      }
+    }
     for (const i of images) {
       const f = byKey.get(i.key);
       assert(f && f.author === c.author && locales.every(lang => i.label?.[lang]?.trim()));
       assert(['detail-only', 'link-only'].includes(i.decision));
       if (f.kind === 'group') assert(Number.isInteger(i.slot) && i.slot > 0);
-      if (f.kind === 'views') assert(id === 'links-lt-namazu-leonis' && f.author === 'りんくす' &&
-        i.page === images.indexOf(i) + 1 && ['leonis','hoodie'].includes(i.variant));
+      if (f.kind === 'views') {
+        assert.equal(i.page, images.indexOf(i) + 1);
+        if (mbti.has(id)) assert.equal(i.variant, 'mbti');
+        else assert(id === 'links-lt-namazu-leonis' && f.author === 'りんくす' && ['leonis','hoodie'].includes(i.variant));
+      }
       seen.add(i.key);
     }
     const details = images.filter(i => i.decision === 'detail-only');

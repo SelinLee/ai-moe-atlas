@@ -4,6 +4,14 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-26 · 导演梅林君的两版 AI × MBTI
+
+核对[有梗版](https://aimbti.art/)和[萌版](https://aimbti.art/cute)第 15、16、22、23 号的 8 张原图，均为 1536 × 1024 WebP。有梗版 Cursor 和 Suno 各有一组独立的正、侧、背全身图。其余 6 张按角色设定图收录。作者站可保存原图，未见允许本站转载或截取头像的说明。8 张均直达作者原件。
+
+本轮 18 个家族累计核对 111 份不同原件。NotebookLM 已有 3 位作者的 7 张图，Sakana Namazu 已有 2 位作者的 10 张图。两家仍只链接原作，优先复查这五位作者的图片使用说明。站内覆盖维持 59 / 61。
+
+[NotebookLM](https://selinlee.github.io/ai-moe-atlas/zh/characters/aimbti-notebooklm/#creator-gallery) · [Cursor](https://selinlee.github.io/ai-moe-atlas/zh/characters/aimbti-cursor/#creator-gallery) · [Suno](https://selinlee.github.io/ai-moe-atlas/zh/characters/aimbti-suno/#creator-gallery) · [Midjourney](https://selinlee.github.io/ai-moe-atlas/zh/characters/aimbti-midjourney/#creator-gallery)
+
 ### 2026-12-26 · 角色提示词与作者原图
 
 りんくす的三份日文设定分别收录为角色卡。Namazu 反对给人贴标签，Anima 借回忆挽留同伴，黑猫 Codex Lim 则引导读者找到合适的角色。打开各自原文，第 4 节就是对话提示词。每张卡附对应三视图。作者在创作模板后说明了提示词的用法，插图转载和裁剪许可仍待确认。

@@ -13,7 +13,8 @@ export const portraitSources = new Map(data.subjects.map(subject => {
     const anchor = 'anchor' in file ? file.anchor : '';
     return {
       ...file, ...binding, page, id: 'creator-file-' + page,
-      publication: file.post + (anchor ? '#' + anchor : ''),
+      // Use the creator's own "Open original" links for these two editions.
+      publication: 'site' in file && file.site === 'aimbti' ? file.source : file.post + (anchor ? '#' + anchor : ''),
       variant: 'variant' in binding ? binding.variant : null,
     };
   });

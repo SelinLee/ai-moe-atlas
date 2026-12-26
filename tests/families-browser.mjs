@@ -60,9 +60,14 @@ try {
       assert.equal(await visible.count(), new Set(links.filter(a => a.type === type).map(a => a.family)).size);
     }
     await page.click('[data-family-filter="portrait"]');
-    assert.equal(await visible.count(), 10);
+    for (const family of ['cursor', 'suno']) {
+      const sheet = visible.locator('a[data-sheet=external][href$="/aimbti-' + family + '/#creator-file-1"]');
+      assert.equal(await sheet.count(), 1);
+      assert.match(await sheet.innerText(), /AI × MBTI/);
+    }
+    assert.equal(await visible.count(), 12);
     assert.equal(await page.locator('[data-baseline]:visible:not([data-state=portrait])').count(), 0);
-    assert.equal(await page.locator('[data-baseline]:visible [data-avatar-excerpt] img').count(), 10);
+    assert.equal(await page.locator('[data-baseline]:visible [data-avatar-excerpt] img').count(), 12);
     const saved = page.url();
     assert.ok((await page.locator('.language-switch a').first().getAttribute('href')).includes(new URL(saved).search));
     await page.reload();
@@ -150,11 +155,11 @@ try {
         assert.equal(await target.getAttribute('data-artwork-kind'), 'views');
         assert.ok(await page.locator('#creator-gallery[open]').count());
         const link = target.locator('[data-gallery-page]');
-        if (href.includes('/links-lt-namazu-leonis/')) {
+        if (await target.getAttribute('data-source-key')) {
           const key = await target.getAttribute('data-source-key');
           const file = portraits.files.find(f => f.key === key);
           assert.equal(file.kind, 'views');
-          assert.equal(await link.getAttribute('href'), file.post + '#' + file.anchor);
+          assert.equal(await link.getAttribute('href'), file.site === 'aimbti' ? file.source : file.post + '#' + file.anchor);
           assert.equal(await target.locator('code').textContent(), file.sha256);
           assert.equal(await target.locator('img, [download]').count(), 0);
           continue;

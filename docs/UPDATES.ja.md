@@ -4,6 +4,14 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026年12月26日 · 导演梅林君の「AI × MBTI」2種類の設定画
+
+[通常版](https://aimbti.art/)と[ミニキャラ版](https://aimbti.art/cute)の15・16・22・23番、計8点の原画を確認しました。すべて1536 × 1024の WebP です。通常版の Cursor と Suno は正面・側面・背面の全身図が独立して並んでいます。ほかの6点は設定画として登録しました。作者のページで保存できますが、転載やアイコンの切り出しの許諾は未確認です。8点とも作者の原画にリンクしています。
+
+今回の18組で確認した原本は重複を除いて計111点です。NotebookLM は作者3名の7点、Sakana Namazu は作者2名の10点です。両方とも原作へのリンクのみ。次回はこの5名による画像の利用条件を優先して確認します。サイト内の画像掲載は引き続き61組中59組です。
+
+[NotebookLM](https://selinlee.github.io/ai-moe-atlas/ja/characters/aimbti-notebooklm/#creator-gallery) · [Cursor](https://selinlee.github.io/ai-moe-atlas/ja/characters/aimbti-cursor/#creator-gallery) · [Suno](https://selinlee.github.io/ai-moe-atlas/ja/characters/aimbti-suno/#creator-gallery) · [Midjourney](https://selinlee.github.io/ai-moe-atlas/ja/characters/aimbti-midjourney/#creator-gallery)
+
 ### 2026-12-26 · キャラクター設定と作者の原画
 
 りんくすの日本語設定を3枚のカードに整理。レッテルを嫌うナマズ、昔の思い出で仲間を引き留めるアニマ、読者を案内する黒猫のリムです。各設定の第4項に対話プロンプトがあり、それぞれの三面図へもリンクしています。制作テンプレートの後にプロンプトの利用案内があります。画像の転載や切り抜きの許諾は未確認です。

@@ -29,7 +29,9 @@ export async function checkOriginals(browser, root, lang, width) {
     await p.click('[data-family-filter="portrait"]');
     await p.waitForSelector('[data-family-filter="portrait"][aria-pressed=true]');
     assert.equal(new URL(p.url()).searchParams.get('state'), 'portrait');
-    assert.equal(await p.locator('[data-avatar-excerpt]:visible').count(), 10);
+    const visibleFamilies = await p.locator('[data-avatar-excerpt]:visible').evaluateAll(avatars =>
+      avatars.map(a => a.closest('[data-baseline]').dataset.baseline).sort());
+    assert.deepEqual(visibleFamilies, [...batch.families.map(f => f.entity), 'cursor', 'suno'].sort());
     const links = await p.locator('[data-family-review]').evaluateAll(nodes =>
       Object.fromEntries(nodes.map(a => [a.closest('[data-baseline]').dataset.baseline, a.href])));
     for (const family of batch.families) {

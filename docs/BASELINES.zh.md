@@ -35,7 +35,15 @@
 | [Midjourney](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-midjourney/#avatar-detail) | [Pixiv · 第 13 张 · 1152 × 2048](https://www.pixiv.net/artworks/150718881) | (426, 167) | 276 |
 | [Suno](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-suno/#avatar-detail) | [Bilibili · 第 1 张 · 1152 × 2048](https://www.bilibili.com/opus/1271629650487935008) | (395, 111) | 271 |
 
-逐图记录累计 100 份。ZipZipPipe 22 份，Green_Thursday 56 份，Sakana Namazu 10 份，larcgpt 的 GPT-OSS 6 份，NotebookLM 5 份，Suno 圣诞版 1 份。同一家族不同作者的作品分别标注出处与使用条件。 [逐图记录](../content/research/2026-12-26/family-portraits.json)
+逐图记录累计 108 份。ZipZipPipe 22 份，Green_Thursday 56 份，Sakana Namazu 10 份，larcgpt 的 GPT-OSS 6 份，Suno 圣诞版 1 份，せんぴび与あっきーたん的 NotebookLM 共 5 份，导演梅林君 8 份。每份单列出处和使用条件。 [逐图记录](../content/research/2026-12-26/family-portraits.json)
+
+#### 导演梅林君的两版 AI × MBTI
+
+核对[有梗版](https://aimbti.art/)和[萌版](https://aimbti.art/cute)第 15、16、22、23 号的 8 张原图，均为 1536 × 1024 WebP。有梗版 Cursor 和 Suno 各有一组独立的正、侧、背全身图。其余 6 张按角色设定图收录。作者站可保存原图，未见允许本站转载或截取头像的说明。8 张均直达作者原件。
+
+[NotebookLM](https://selinlee.github.io/ai-moe-atlas/zh/characters/aimbti-notebooklm/#creator-gallery) · [Cursor](https://selinlee.github.io/ai-moe-atlas/zh/characters/aimbti-cursor/#creator-gallery) · [Suno](https://selinlee.github.io/ai-moe-atlas/zh/characters/aimbti-suno/#creator-gallery) · [Midjourney](https://selinlee.github.io/ai-moe-atlas/zh/characters/aimbti-midjourney/#creator-gallery)
+
+家族索引现有 13 个家族的 [25 张可下载三视图](https://selinlee.github.io/ai-moe-atlas/zh/models/?views=local)，另有 17 个家族的 [32 张三视图在作者原页查看](https://selinlee.github.io/ai-moe-atlas/zh/models/?views=external)。
 
 <a id="model-self-portraits"></a>
 ### 两幅模型自画像
@@ -58,6 +66,7 @@
 - [Sakana Namazu · 燕猫 · 鲶鱼与猫鱼](https://selinlee.github.io/ai-moe-atlas/zh/characters/note-sakana-namazu-catfish/#creator-gallery) · 两篇文章共 3 张图。后篇是猫鱼与 Fugu 喝茶的番外。未见授权转载或制作头像。
 - [Gemini Notebook / NotebookLM](https://selinlee.github.io/ai-moe-atlas/zh/characters/senpibi-notebook-nooton/#creator-gallery) · せんぴび在多篇文章中使用同一张 Nooton 图。博客未见允许转载或制作头像的说明。
 - [NotebookLM · あっきーたん · 读书女仆](https://selinlee.github.io/ai-moe-atlas/zh/characters/notebooklm-noto-chan/#creator-gallery) · 两张单人图与两张同文合照。未见授权转载或制作头像，和せんぴび的“の～とん”分别记录。
+- [NotebookLM · 导演梅林君 · 双声道书虫](https://selinlee.github.io/ai-moe-atlas/zh/characters/aimbti-notebooklm/#creator-gallery) · 两版 INTP 设定图均配有主立绘、服装转面和三格表情。加上另外两位作者的作品，本家族共核对 7 张。
 
 #### 甶丶 · 10 款保留原署名的头像
 
