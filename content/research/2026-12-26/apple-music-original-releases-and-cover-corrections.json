@@ -1,0 +1,997 @@
+{
+  "method": "apple-itunes-release-and-track-metadata",
+  "metric": "release copyright notice (℗) and track identity",
+  "usage": "Metadata and catalog artwork links for the named releases. Fan works retain the usage terms of their individual publications.",
+  "responses": [
+    {
+      "url": "https://itunes.apple.com/lookup?country=us&id=1590657593,1614619323,1633557907,1678416843,1681558309,1712287116&entity=song",
+      "responseSha256": "74001c5f21d130900cf85b69f33effbf1c31480fe9db3ab71d017563b0c6f04d",
+      "observedAt": "2026-12-26T11:36:04.925Z"
+    },
+    {
+      "url": "https://itunes.apple.com/lookup?country=us&id=321974938,542923554,578524971,1071753622,1443314619,1583577529&entity=song",
+      "responseSha256": "30f1cb2a5ad8b15ce4a3ea0101bd389aef327c4065db77838bed0485a404bd27",
+      "observedAt": "2026-12-26T11:36:05.236Z"
+    },
+    {
+      "url": "https://itunes.apple.com/lookup?country=jp&id=720530600,1305659046,1475739737,1537785961,1544083976&entity=song",
+      "responseSha256": "44215bc2408ae4807588f729d0ba5351e1536935c4affe172ff2a85ee704c017",
+      "observedAt": "2026-12-26T11:36:05.729Z"
+    },
+    {
+      "url": "https://itunes.apple.com/lookup?country=tw&id=324949634,536030690,640484043,1624000713,1787930095&entity=song",
+      "responseSha256": "a38744f754dda85ca30f0899795055dc6a7f68fbcbffd387a1a996517bba2296",
+      "observedAt": "2026-12-26T11:36:07.931Z"
+    },
+    {
+      "url": "https://itunes.apple.com/lookup?country=fr&id=1599074186&entity=song",
+      "responseSha256": "cdf0047166acea96bb0eb5333f2924601e3eaeadcda4de6cf10032a612080b23",
+      "observedAt": "2026-12-26T11:36:06.052Z"
+    },
+    {
+      "url": "https://itunes.apple.com/lookup?country=us&id=1840847373,1882824771,6819802963,6830174263&entity=song",
+      "responseSha256": "8e3092eac3e488d277ce342bb0320253cb363127ae5741dbb68b0b4dcd21e55b",
+      "observedAt": "2026-12-26T11:36:05.226Z"
+    },
+    {
+      "url": "https://itunes.apple.com/lookup?country=us&id=1725936609,1773452219,1787929792,1800409705,1812456579,1834677462&entity=song",
+      "responseSha256": "707c61459818510f7160bd272ea87b7f6299ce8efd93544407ddc99cc452a4e4",
+      "observedAt": "2026-12-26T11:36:05.182Z"
+    },
+    {
+      "url": "https://itunes.apple.com/lookup?id=162143534,255920420,541856819&country=TW&entity=song",
+      "responseSha256": "40f604df7f90d98804ee80ffc0b73da62a2053bec8d7ae5042e867641e41100d",
+      "observedAt": "2026-12-26T11:38:02.726Z"
+    },
+    {
+      "url": "https://itunes.apple.com/lookup?id=6835328448&country=DE&entity=song",
+      "responseSha256": "0ff87ec58a90969dc6b490481141d3ee432b7129e1850988c88944fe08986ff6",
+      "observedAt": "2026-12-26T11:38:02.423Z"
+    },
+    {
+      "url": "https://itunes.apple.com/lookup?id=1122773394,1290755604,1288106329,541856819&country=US&entity=song",
+      "responseSha256": "9a10ee1b610b66d1e238b037f072054d892509761d4580937e950ae4b9ed20c0",
+      "observedAt": "2026-12-26T11:38:03.448Z"
+    },
+    {
+      "url": "https://itunes.apple.com/lookup?country=hk&id=1230515315&entity=song",
+      "responseSha256": "e553b32c1aafbe07273954567c5b7d01442c761b315ef448149a0d9cb2f0ce07",
+      "observedAt": "2026-12-26T11:36:05.725Z"
+    },
+    {
+      "url": "https://itunes.apple.com/lookup?country=th&id=1789061389&entity=song",
+      "responseSha256": "774bae3ede804a2749cf578da9953cfb0a0cc5448e9d092800dd854a875c18a0",
+      "observedAt": "2026-12-26T11:36:07.772Z"
+    },
+    {
+      "url": "https://itunes.apple.com/lookup?country=us&id=321975002,542923776,578524975,578524987,1071753633,1443314728,1583577531,1590657599,1614619690,1633558383,1678416852,1681558311,1712287252,1725936614,1787929793,1800409706,1812458627,1834677611",
+      "responseSha256": "8f8202a2d6eeb8eb20e15c1bbd3826e82c9491c83d8c39b14e4db0d0b589a578",
+      "observedAt": "2026-12-26T11:36:02.801Z"
+    }
+  ],
+  "recordings": [
+    {
+      "songId": "i-will-wait",
+      "originalSource": "https://music.apple.com/us/song/1678416852",
+      "metadataSource": "https://itunes.apple.com/lookup?country=us&id=1590657593,1614619323,1633557907,1678416843,1681558309,1712287116&entity=song",
+      "release": {
+        "id": 1678416843,
+        "title": "我会等 - Single",
+        "artist": "承桓",
+        "url": "https://music.apple.com/us/album/%E6%88%91%E4%BC%9A%E7%AD%89-single/1678416843",
+        "releasedAt": "2023-02-03T08:00:00Z",
+        "copyright": "℗ 2023 一寸光年"
+      },
+      "track": {
+        "id": 1678416852,
+        "releaseId": 1678416843,
+        "position": 1,
+        "title": "我会等",
+        "artist": "承桓",
+        "url": "https://music.apple.com/us/album/%E6%88%91%E4%BC%9A%E7%AD%89/1678416843?i=1678416852"
+      },
+      "notice": "℗ 2023 一寸光年"
+    },
+    {
+      "songId": "mermaid-jj-lin",
+      "originalSource": "https://music.apple.com/us/song/1071753633",
+      "metadataSource": "https://itunes.apple.com/lookup?country=us&id=321974938,542923554,578524971,1071753622,1443314619,1583577529&entity=song",
+      "release": {
+        "id": 1071753622,
+        "title": "第二天堂(江南)",
+        "artist": "JJ Lin",
+        "url": "https://music.apple.com/us/album/%E7%AC%AC%E4%BA%8C%E5%A4%A9%E5%A0%82-%E6%B1%9F%E5%8D%97/1071753622",
+        "releasedAt": "2004-06-04T07:00:00Z",
+        "copyright": "℗ 2015北京海蝶音樂有限公司"
+      },
+      "track": {
+        "id": 1071753633,
+        "releaseId": 1071753622,
+        "position": 9,
+        "title": "美人魚",
+        "artist": "JJ Lin",
+        "url": "https://music.apple.com/us/album/%E7%BE%8E%E4%BA%BA%E9%AD%9A/1071753622?i=1071753633"
+      },
+      "notice": "℗ 2015北京海蝶音樂有限公司"
+    },
+    {
+      "songId": "crossing-field",
+      "originalSource": "https://music.apple.com/jp/song/1537785962",
+      "metadataSource": "https://itunes.apple.com/lookup?country=jp&id=720530600,1305659046,1475739737,1537785961,1544083976&entity=song",
+      "release": {
+        "id": 1537785961,
+        "title": "crossing field - EP",
+        "artist": "LiSA",
+        "url": "https://music.apple.com/jp/album/crossing-field-ep/1537785961",
+        "releasedAt": "2012-08-08T07:00:00Z",
+        "copyright": "℗ 2012 Aniplex Inc."
+      },
+      "track": {
+        "id": 1537785962,
+        "releaseId": 1537785961,
+        "position": 1,
+        "title": "crossing field",
+        "artist": "LiSA",
+        "url": "https://music.apple.com/jp/album/crossing-field/1537785961?i=1537785962"
+      },
+      "notice": "℗ 2012 Aniplex Inc."
+    },
+    {
+      "songId": "my-future-amber-kuo",
+      "originalSource": "https://music.apple.com/tw/song/324949937",
+      "metadataSource": "https://itunes.apple.com/lookup?country=tw&id=324949634,536030690,640484043,1624000713,1787930095&entity=song",
+      "release": {
+        "id": 324949634,
+        "title": "隱形超人",
+        "artist": "郭采潔",
+        "url": "https://music.apple.com/tw/album/%E9%9A%B1%E5%BD%A2%E8%B6%85%E4%BA%BA/324949634",
+        "releasedAt": "2007-12-24T08:00:00Z",
+        "copyright": "℗ 2007 WARNER MUSIC TAIWAN LIMITED"
+      },
+      "track": {
+        "id": 324949937,
+        "releaseId": 324949634,
+        "position": 8,
+        "title": "我的未來式",
+        "artist": "郭采潔",
+        "url": "https://music.apple.com/tw/album/%E6%88%91%E7%9A%84%E6%9C%AA%E4%BE%86%E5%BC%8F/324949634?i=324949937"
+      },
+      "notice": "℗ 2007 WARNER MUSIC TAIWAN LIMITED"
+    },
+    {
+      "songId": "la-gloire-a-mes-genoux",
+      "originalSource": "https://music.apple.com/fr/song/1599074189",
+      "metadataSource": "https://itunes.apple.com/lookup?country=fr&id=1599074186&entity=song",
+      "release": {
+        "id": 1599074186,
+        "title": "Le rouge et le noir (L'opéra rock)",
+        "artist": "Le rouge et le noir",
+        "url": "https://music.apple.com/fr/album/le-rouge-et-le-noir-lop%C3%A9ra-rock/1599074186",
+        "releasedAt": "2016-11-05T07:00:00Z",
+        "copyright": "℗ 2016 SB Productions"
+      },
+      "track": {
+        "id": 1599074189,
+        "releaseId": 1599074186,
+        "position": 1,
+        "title": "La gloire à mes genoux",
+        "artist": "Le rouge et le noir",
+        "url": "https://music.apple.com/fr/album/la-gloire-a-mes-genoux/1599074186?i=1599074189"
+      },
+      "notice": "℗ 2016 SB Productions"
+    },
+    {
+      "songId": "flower-in-a-hurricane",
+      "originalSource": "https://music.apple.com/us/album/flower-in-a-hurricane-from-gtavi-single/6819802963",
+      "metadataSource": "https://itunes.apple.com/lookup?country=us&id=1840847373,1882824771,6819802963,6830174263&entity=song",
+      "release": {
+        "id": 6819802963,
+        "title": "Flower In A Hurricane [From GTAVI: Original Score] - Single",
+        "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
+        "url": "https://music.apple.com/us/album/flower-in-a-hurricane-from-gtavi-original-score-single/6819802963",
+        "releasedAt": "2026-10-15T07:00:00Z",
+        "copyright": "℗ 2026 Take-Two Interactive Software, Inc. under exclusive license to Ed Banger Records / Because Music."
+      },
+      "track": {
+        "id": 6819802968,
+        "releaseId": 6819802963,
+        "position": 1,
+        "title": "Flower In A Hurricane [From GTAVI: Original Score]",
+        "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
+        "url": "https://music.apple.com/us/album/flower-in-a-hurricane-from-gtavi-original-score/6819802963?i=6819802968"
+      },
+      "notice": "℗ 2026 Take-Two Interactive Software, Inc. under exclusive license to Ed Banger Records / Because Music."
+    },
+    {
+      "songId": "apt-rose",
+      "originalSource": "https://music.apple.com/us/album/apt-single/1773452219",
+      "metadataSource": "https://itunes.apple.com/lookup?country=us&id=1725936609,1773452219,1787929792,1800409705,1812456579,1834677462&entity=song",
+      "release": {
+        "id": 1773452219,
+        "title": "APT. - Single",
+        "artist": "ROSÉ & Bruno Mars",
+        "url": "https://music.apple.com/us/album/apt-single/1773452219",
+        "releasedAt": "2024-10-17T07:00:00Z",
+        "copyright": "℗ 2024 ROSÉ and Bruno Mars under exclusive license to Atlantic Recording Corporation for the World excluding Korea"
+      },
+      "track": {
+        "id": 1773452221,
+        "releaseId": 1773452219,
+        "position": 1,
+        "title": "APT.",
+        "artist": "ROSÉ & Bruno Mars",
+        "url": "https://music.apple.com/us/album/apt/1773452219?i=1773452221"
+      },
+      "notice": "℗ 2024 ROSÉ and Bruno Mars under exclusive license to Atlantic Recording Corporation for the World excluding Korea"
+    },
+    {
+      "songId": "rice-field",
+      "originalSource": "https://music.apple.com/tw/song/1624001324",
+      "metadataSource": "https://itunes.apple.com/lookup?country=tw&id=324949634,536030690,640484043,1624000713,1787930095&entity=song",
+      "release": {
+        "id": 1624000713,
+        "title": "魔杰座",
+        "artist": "周杰倫",
+        "url": "https://music.apple.com/tw/album/%E9%AD%94%E6%9D%B0%E5%BA%A7/1624000713",
+        "releasedAt": "2008-10-15T07:00:00Z",
+        "copyright": "℗ 2008 JVR MUSIC INTERNATIONAL LTD."
+      },
+      "track": {
+        "id": 1624001324,
+        "releaseId": 1624000713,
+        "position": 11,
+        "title": "稻香",
+        "artist": "周杰倫",
+        "url": "https://music.apple.com/tw/album/%E7%A8%BB%E9%A6%99/1624000713?i=1624001324"
+      },
+      "notice": "℗ 2008 JVR MUSIC INTERNATIONAL LTD."
+    },
+    {
+      "songId": "later-rene-liu",
+      "originalSource": "https://music.apple.com/tw/song/162143617",
+      "metadataSource": "https://itunes.apple.com/lookup?id=162143534,255920420,541856819&country=TW&entity=song",
+      "release": {
+        "id": 162143534,
+        "title": "我等你",
+        "artist": "劉若英",
+        "url": "https://music.apple.com/tw/album/%E6%88%91%E7%AD%89%E4%BD%A0/162143534",
+        "releasedAt": "2000-01-07T08:00:00Z",
+        "copyright": "℗ 2000 Rock Records Co., Ltd."
+      },
+      "track": {
+        "id": 162143617,
+        "releaseId": 162143534,
+        "position": 2,
+        "title": "後來",
+        "artist": "劉若英",
+        "url": "https://music.apple.com/tw/album/%E5%BE%8C%E4%BE%86/162143534?i=162143617"
+      },
+      "notice": "℗ 2000 Rock Records Co., Ltd.",
+      "previousPublication": {
+        "url": "https://music.apple.com/tw/song/640484089",
+        "releaseTitle": "滾石三十青春音樂記事簿: 祝你幸福",
+        "artist": "劉若英",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/b3/90/2a/b3902af2-11ba-b01d-a1f9-ae892f0754dc/RD-1919.jpg/486x486bb.png",
+        "imageSha256": "cbf47de8c5772d094911216a8cb9e882b68e61d95c765b0ac4cf88c44faf8acf",
+        "observedAt": "2026-12-01T08:29:17.884Z"
+      },
+      "cover": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/35/fd/2e/35fd2ef0-83c1-58dc-924b-553f04fb0104/dj.cozpisse.jpg/100x100bb.jpg",
+        "source": "https://itunes.apple.com/lookup?id=162143617,255921025,541857030&country=TW",
+        "sourceSha256": "03a142d66f932ef70d9c62145891923fb045cf577de526f716b860173f61489a",
+        "observedAt": "2026-12-26T11:38:34.085Z",
+        "sha256": "ad3f31f1d60c10eb7aa8e0ba9e705aa33e8d55e52a356b692ce3169ab8357f6f",
+        "bytes": 5165,
+        "width": 100,
+        "height": 100
+      }
+    },
+    {
+      "songId": "unhappy-s0rrow",
+      "originalSource": "https://music.apple.com/de/album/6835328448",
+      "metadataSource": "https://itunes.apple.com/lookup?id=6835328448&country=DE&entity=song",
+      "release": {
+        "id": 6835328448,
+        "title": "unhappy - Single",
+        "artist": "s0rrow",
+        "url": "https://music.apple.com/de/album/unhappy-single/6835328448",
+        "releasedAt": "2025-12-25T08:00:00Z",
+        "copyright": "℗ 2026 Sorrow Records"
+      },
+      "track": {
+        "id": 6835328458,
+        "releaseId": 6835328448,
+        "position": 1,
+        "title": "unhappy",
+        "artist": "s0rrow",
+        "url": "https://music.apple.com/de/album/unhappy/6835328448?i=6835328458"
+      },
+      "notice": "℗ 2026 Sorrow Records",
+      "previousPublication": {
+        "url": "https://music.apple.com/de/album/6790708388",
+        "releaseTitle": "unhappy - Single",
+        "artist": "s0rrow",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/62/f0/6b/62f06b62-543b-1de2-1af4-4eb2108581c8/artwork.jpg/592x592bb.webp",
+        "imageSha256": "752712d5544f1e29356ab6238e9220dc5c3ee7804eedb48d62e452ef5320cc04",
+        "observedAt": "2026-12-01T08:29:20.934Z"
+      },
+      "cover": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/15/8a/46/158a469a-e154-6ba1-0558-19318746f9c8/882093192523_Cover.jpg/100x100bb.jpg",
+        "source": "https://itunes.apple.com/lookup?id=6835328448&country=DE",
+        "sourceSha256": "a9ac144e9ff10ef3cc82442f9cba257070b9054a66ae035b41174d3e2bd52a5a",
+        "observedAt": "2026-12-26T11:38:35.736Z",
+        "sha256": "66074602aee612dcec5996c6ee99c6f842327d921ab6209bbe38f37bf11fb0e7",
+        "bytes": 7074,
+        "width": 100,
+        "height": 100
+      }
+    },
+    {
+      "songId": "city-blue-mili",
+      "originalSource": "https://music.apple.com/us/album/city-blue-single/6830174263",
+      "metadataSource": "https://itunes.apple.com/lookup?country=us&id=1840847373,1882824771,6819802963,6830174263&entity=song",
+      "release": {
+        "id": 6830174263,
+        "title": "City Blue - Single",
+        "artist": "Mili",
+        "url": "https://music.apple.com/us/album/city-blue-single/6830174263",
+        "releasedAt": "2026-11-20T08:00:00Z",
+        "copyright": "℗ 2026 HAAKO Records"
+      },
+      "track": {
+        "id": 6830174266,
+        "releaseId": 6830174263,
+        "position": 1,
+        "title": "City Blue",
+        "artist": "Mili",
+        "url": "https://music.apple.com/us/album/city-blue/6830174263?i=6830174266"
+      },
+      "notice": "℗ 2026 HAAKO Records"
+    },
+    {
+      "songId": "numb-little-bug",
+      "originalSource": "https://music.apple.com/us/song/numb-little-bug/1633558383",
+      "metadataSource": "https://itunes.apple.com/lookup?country=us&id=1590657593,1614619323,1633557907,1678416843,1681558309,1712287116&entity=song",
+      "release": {
+        "id": 1633557907,
+        "title": "Egg in the Backseat",
+        "artist": "Em Beihold",
+        "url": "https://music.apple.com/us/album/egg-in-the-backseat/1633557907",
+        "releasedAt": "2022-07-22T07:00:00Z",
+        "copyright": "℗ 2022 Republic Records, a division of UMG Recordings, Inc. (Moon Projects, LLC)"
+      },
+      "track": {
+        "id": 1633558383,
+        "releaseId": 1633557907,
+        "position": 2,
+        "title": "Numb Little Bug",
+        "artist": "Em Beihold",
+        "url": "https://music.apple.com/us/album/numb-little-bug/1633557907?i=1633558383"
+      },
+      "notice": "℗ 2022 Republic Records, a division of UMG Recordings, Inc. (Moon Projects, LLC)"
+    },
+    {
+      "songId": "mandarin-duck-duet",
+      "originalSource": "https://music.apple.com/us/song/1583577531",
+      "metadataSource": "https://itunes.apple.com/lookup?country=us&id=321974938,542923554,578524971,1071753622,1443314619,1583577529&entity=song",
+      "release": {
+        "id": 1583577529,
+        "title": "鸳鸯戏 - Single",
+        "artist": "Babystop_山竹 & 伊笑",
+        "url": "https://music.apple.com/us/album/%E9%B8%B3%E9%B8%AF%E6%88%8F-single/1583577529",
+        "releasedAt": "2021-09-06T07:00:00Z",
+        "copyright": "℗ 2021 北京昌禾文化发展有限公司"
+      },
+      "track": {
+        "id": 1583577531,
+        "releaseId": 1583577529,
+        "position": 1,
+        "title": "鸳鸯戏",
+        "artist": "Babystop_山竹 & 伊笑",
+        "url": "https://music.apple.com/us/album/%E9%B8%B3%E9%B8%AF%E6%88%8F/1583577529?i=1583577531"
+      },
+      "notice": "℗ 2021 北京昌禾文化发展有限公司"
+    },
+    {
+      "songId": "distant-her-cantonese",
+      "originalSource": "https://music.apple.com/us/song/1443314728",
+      "metadataSource": "https://itunes.apple.com/lookup?country=us&id=321974938,542923554,578524971,1071753622,1443314619,1583577529&entity=song",
+      "release": {
+        "id": 1443314619,
+        "title": "Amour / 遙遠的她",
+        "artist": "Jacky Cheung",
+        "url": "https://music.apple.com/us/album/amour-%E9%81%99%E9%81%A0%E7%9A%84%E5%A5%B9/1443314619",
+        "releasedAt": "1986-01-01T08:00:00Z",
+        "copyright": "℗ 1986 Universal Music Ltd."
+      },
+      "track": {
+        "id": 1443314728,
+        "releaseId": 1443314619,
+        "position": 7,
+        "title": "遙遠的她",
+        "artist": "Jacky Cheung",
+        "url": "https://music.apple.com/us/album/%E9%81%99%E9%81%A0%E7%9A%84%E5%A5%B9/1443314619?i=1443314728"
+      },
+      "notice": "℗ 1986 Universal Music Ltd."
+    },
+    {
+      "songId": "wish-for-one-heart",
+      "originalSource": "https://music.apple.com/us/song/1681558311",
+      "metadataSource": "https://itunes.apple.com/lookup?country=us&id=1590657593,1614619323,1633557907,1678416843,1681558309,1712287116&entity=song",
+      "release": {
+        "id": 1681558309,
+        "title": "最美的时光 电视剧原声带 - Single",
+        "artist": "李行亮 & Rainy Day",
+        "url": "https://music.apple.com/us/album/%E6%9C%80%E7%BE%8E%E7%9A%84%E6%97%B6%E5%85%89-%E7%94%B5%E8%A7%86%E5%89%A7%E5%8E%9F%E5%A3%B0%E5%B8%A6-single/1681558309",
+        "releasedAt": "2013-11-23T08:00:00Z",
+        "copyright": "℗ 2013 讯通诒合"
+      },
+      "track": {
+        "id": 1681558311,
+        "releaseId": 1681558309,
+        "position": 1,
+        "title": "愿得一人心",
+        "artist": "李行亮",
+        "url": "https://music.apple.com/us/album/%E6%84%BF%E5%BE%97%E4%B8%80%E4%BA%BA%E5%BF%83/1681558309?i=1681558311"
+      },
+      "notice": "℗ 2013 讯通诒合"
+    },
+    {
+      "songId": "viva-la-vida-coldplay",
+      "originalSource": "https://music.apple.com/us/song/1122773680",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1122773394,1290755604,1288106329,541856819&country=US&entity=song",
+      "release": {
+        "id": 1122773394,
+        "title": "Viva La Vida or Death and All His Friends",
+        "artist": "Coldplay",
+        "url": "https://music.apple.com/us/album/viva-la-vida-or-death-and-all-his-friends/1122773394",
+        "releasedAt": "2008-06-12T07:00:00Z",
+        "copyright": "℗ 2008 Parlophone Records Ltd, a Warner Music Group Company"
+      },
+      "track": {
+        "id": 1122773680,
+        "releaseId": 1122773394,
+        "position": 7,
+        "title": "Viva La Vida",
+        "artist": "Coldplay",
+        "url": "https://music.apple.com/us/album/viva-la-vida/1122773394?i=1122773680"
+      },
+      "notice": "℗ 2008 Parlophone Records Ltd, a Warner Music Group Company",
+      "previousPublication": {
+        "url": "https://music.apple.com/us/song/1834677611",
+        "releaseTitle": "Solid Gold Hits",
+        "artist": "Coldplay",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0e/ea/f8/0eeaf8a2-bfb3-ff40-31fa-38311a1949f4/5059460432833.jpg/486x486bb.png",
+        "imageSha256": "b0713f7c5a9fb671030f385340b263ca93cbb25c225d869fff332847eeb30f46",
+        "observedAt": "2026-12-01T08:28:58.687Z"
+      },
+      "cover": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/52/aa/85/52aa851f-15b7-6322-f91f-df84b15b7b19/190295978044.jpg/100x100bb.jpg",
+        "source": "https://itunes.apple.com/lookup?id=1122773680,1290756774&country=US",
+        "sourceSha256": "c0ba4346bbe2c5033d5767300e5fef569817162713cd869840892df574d31883",
+        "observedAt": "2026-12-26T11:38:34.052Z",
+        "sha256": "b7736577cf8189eb22481283b6f5a6bbcd494c4a2bfa829a77ec1f857b76f4e1",
+        "bytes": 7782,
+        "width": 100,
+        "height": 100
+      }
+    },
+    {
+      "songId": "just-the-two-of-us",
+      "originalSource": "https://music.apple.com/us/song/321975002",
+      "metadataSource": "https://itunes.apple.com/lookup?country=us&id=321974938,542923554,578524971,1071753622,1443314619,1583577529&entity=song",
+      "release": {
+        "id": 321974938,
+        "title": "Winelight",
+        "artist": "Grover Washington, Jr.",
+        "url": "https://music.apple.com/us/album/winelight/321974938",
+        "releasedAt": "1980-10-24T07:00:00Z",
+        "copyright": "℗ 1980 Elektra Entertainment Company. Marketed by Rhino Entertainment Company, a Warner Music Group Company"
+      },
+      "track": {
+        "id": 321975002,
+        "releaseId": 321974938,
+        "position": 5,
+        "title": "Just the Two of Us",
+        "artist": "Bill Withers & Grover Washington, Jr.",
+        "url": "https://music.apple.com/us/album/just-the-two-of-us/321974938?i=321975002"
+      },
+      "notice": "℗ 1980 Elektra Entertainment Company. Marketed by Rhino Entertainment Company, a Warner Music Group Company"
+    },
+    {
+      "songId": "ode-to-spring",
+      "originalSource": "https://music.apple.com/us/album/%E5%92%8F%E6%98%A5-single/1882824771",
+      "metadataSource": "https://itunes.apple.com/lookup?country=us&id=1840847373,1882824771,6819802963,6830174263&entity=song",
+      "release": {
+        "id": 1882824771,
+        "title": "咏春 - Single",
+        "artist": "Seven combination",
+        "url": "https://music.apple.com/us/album/%E5%92%8F%E6%98%A5-single/1882824771",
+        "releasedAt": "2012-08-27T07:00:00Z",
+        "copyright": "℗ 2012 深圳市七朵文化传播有限公司"
+      },
+      "track": {
+        "id": 1882824788,
+        "releaseId": 1882824771,
+        "position": 1,
+        "title": "咏春",
+        "artist": "Seven combination",
+        "url": "https://music.apple.com/us/album/%E5%92%8F%E6%98%A5/1882824771?i=1882824788"
+      },
+      "notice": "℗ 2012 深圳市七朵文化传播有限公司"
+    },
+    {
+      "songId": "swim-chase-atlantic",
+      "originalSource": "https://music.apple.com/us/song/1290756774",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1122773394,1290755604,1288106329,541856819&country=US&entity=song",
+      "release": {
+        "id": 1290755604,
+        "title": "Chase Atlantic",
+        "artist": "Chase Atlantic",
+        "url": "https://music.apple.com/us/album/chase-atlantic/1290755604",
+        "releasedAt": "2017-10-04T07:00:00Z",
+        "copyright": "℗ 2017 Warner Records Inc."
+      },
+      "track": {
+        "id": 1290756774,
+        "releaseId": 1290755604,
+        "position": 6,
+        "title": "Swim",
+        "artist": "Chase Atlantic",
+        "url": "https://music.apple.com/us/album/swim/1290755604?i=1290756774"
+      },
+      "notice": "℗ 2017 Warner Records Inc.",
+      "previousPublication": {
+        "url": "https://music.apple.com/us/song/1812458627",
+        "releaseTitle": "#hits the 2010s",
+        "artist": "Chase Atlantic",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fd/14/cf/fd14cf3a-a067-04f7-dd6a-d118639184d8/5059460396470.jpg/100x100bb.jpg",
+        "imageSha256": "2834bf5896cf3d58c12e7e872ccdd30dbde4dd93b24d6a4536b3dbcbb07031fc",
+        "observedAt": "2026-12-01T08:28:58.687Z"
+      },
+      "cover": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d1/36/7e/d1367ea2-40e5-c689-5241-290f1b0daaf9/093624914174.jpg/100x100bb.jpg",
+        "source": "https://itunes.apple.com/lookup?id=1122773680,1290756774&country=US",
+        "sourceSha256": "c0ba4346bbe2c5033d5767300e5fef569817162713cd869840892df574d31883",
+        "observedAt": "2026-12-26T11:38:34.071Z",
+        "sha256": "8751e0eba9aecf3cd49e6f6fd24b8a519a7289592f352856f0498433d464d164",
+        "bytes": 3536,
+        "width": 100,
+        "height": 100
+      }
+    },
+    {
+      "songId": "jiu-zhang-ji",
+      "originalSource": "https://music.apple.com/us/song/1590657599",
+      "metadataSource": "https://itunes.apple.com/lookup?country=us&id=1590657593,1614619323,1633557907,1678416843,1681558309,1712287116&entity=song",
+      "release": {
+        "id": 1590657593,
+        "title": "九张机 (《双世宠妃》网剧主题曲) - Single",
+        "artist": "Ye Xuanqing",
+        "url": "https://music.apple.com/us/album/%E4%B9%9D%E5%BC%A0%E6%9C%BA-%E5%8F%8C%E4%B8%96%E5%AE%A0%E5%A6%83-%E7%BD%91%E5%89%A7%E4%B8%BB%E9%A2%98%E6%9B%B2-single/1590657593",
+        "releasedAt": "2017-07-04T07:00:00Z",
+        "copyright": "℗ 2017 青火音乐"
+      },
+      "track": {
+        "id": 1590657599,
+        "releaseId": 1590657593,
+        "position": 1,
+        "title": "九张机 (《双世宠妃》网剧主题曲)",
+        "artist": "Ye Xuanqing",
+        "url": "https://music.apple.com/us/album/%E4%B9%9D%E5%BC%A0%E6%9C%BA-%E5%8F%8C%E4%B8%96%E5%AE%A0%E5%A6%83-%E7%BD%91%E5%89%A7%E4%B8%BB%E9%A2%98%E6%9B%B2/1590657593?i=1590657599"
+      },
+      "notice": "℗ 2017 青火音乐"
+    },
+    {
+      "songId": "one-frame-at-a-time",
+      "originalSource": "https://music.apple.com/hk/song/1230515704",
+      "metadataSource": "https://itunes.apple.com/lookup?country=hk&id=1230515315&entity=song",
+      "release": {
+        "id": 1230515315,
+        "title": "一格格 - Single",
+        "artist": "衛蘭",
+        "url": "https://music.apple.com/hk/album/%E4%B8%80%E6%A0%BC%E6%A0%BC-single/1230515315",
+        "releasedAt": "2017-05-15T07:00:00Z",
+        "copyright": "℗ 2017 Warner Music Hong Kong Ltd."
+      },
+      "track": {
+        "id": 1230515704,
+        "releaseId": 1230515315,
+        "position": 1,
+        "title": "一格格",
+        "artist": "衛蘭",
+        "url": "https://music.apple.com/hk/album/%E4%B8%80%E6%A0%BC%E6%A0%BC/1230515315?i=1230515704"
+      },
+      "notice": "℗ 2017 Warner Music Hong Kong Ltd."
+    },
+    {
+      "songId": "a-laugh-in-jianghu",
+      "originalSource": "https://music.apple.com/us/song/1614619690",
+      "metadataSource": "https://itunes.apple.com/lookup?country=us&id=1590657593,1614619323,1633557907,1678416843,1681558309,1712287116&entity=song",
+      "release": {
+        "id": 1614619323,
+        "title": "一笑江湖 - Single",
+        "artist": "闻人听书_",
+        "url": "https://music.apple.com/us/album/%E4%B8%80%E7%AC%91%E6%B1%9F%E6%B9%96-single/1614619323",
+        "releasedAt": "2020-02-19T08:00:00Z",
+        "copyright": "℗ 2020 Cheerful Music 青风音乐"
+      },
+      "track": {
+        "id": 1614619690,
+        "releaseId": 1614619323,
+        "position": 1,
+        "title": "一笑江湖",
+        "artist": "闻人听书_",
+        "url": "https://music.apple.com/us/album/%E4%B8%80%E7%AC%91%E6%B1%9F%E6%B9%96/1614619323?i=1614619690"
+      },
+      "notice": "℗ 2020 Cheerful Music 青风音乐"
+    },
+    {
+      "songId": "gimme-gimme",
+      "originalSource": "https://music.apple.com/jp/song/1475739739",
+      "metadataSource": "https://itunes.apple.com/lookup?country=jp&id=720530600,1305659046,1475739737,1537785961,1544083976&entity=song",
+      "release": {
+        "id": 1475739737,
+        "title": "Graphix",
+        "artist": "八王子P",
+        "url": "https://music.apple.com/jp/album/graphix/1475739737",
+        "releasedAt": "2019-08-28T07:00:00Z",
+        "copyright": "℗ 2019 TOY'S FACTORY"
+      },
+      "track": {
+        "id": 1475739739,
+        "releaseId": 1475739737,
+        "position": 2,
+        "title": "Gimme×Gimme feat. 初音ミク・鏡音リン",
+        "artist": "八王子P × Giga",
+        "url": "https://music.apple.com/jp/album/gimme-gimme-feat-%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF-%E9%8F%A1%E9%9F%B3%E3%83%AA%E3%83%B3/1475739737?i=1475739739"
+      },
+      "notice": "℗ 2019 TOY'S FACTORY"
+    },
+    {
+      "songId": "azalea-song",
+      "originalSource": "https://music.apple.com/us/song/1840847548",
+      "metadataSource": "https://itunes.apple.com/lookup?country=us&id=1840847373,1882824771,6819802963,6830174263&entity=song",
+      "release": {
+        "id": 1840847373,
+        "title": "华人金曲(一) (影视版)",
+        "artist": "Various Artists",
+        "url": "https://music.apple.com/us/album/%E5%8D%8E%E4%BA%BA%E9%87%91%E6%9B%B2-%E4%B8%80-%E5%BD%B1%E8%A7%86%E7%89%88/1840847373",
+        "releasedAt": "1993-01-01T00:00:00Z",
+        "copyright": "℗ 1993 白天鹅音像"
+      },
+      "track": {
+        "id": 1840847548,
+        "releaseId": 1840847373,
+        "position": 13,
+        "title": "映山红",
+        "artist": "邓玉华",
+        "url": "https://music.apple.com/us/album/%E6%98%A0%E5%B1%B1%E7%BA%A2/1840847373?i=1840847548"
+      },
+      "notice": "℗ 1993 白天鹅音像"
+    },
+    {
+      "songId": "since-you-left-beijing",
+      "originalSource": "https://music.apple.com/us/song/1787929793",
+      "metadataSource": "https://itunes.apple.com/lookup?country=us&id=1725936609,1773452219,1787929792,1800409705,1812456579,1834677462&entity=song",
+      "release": {
+        "id": 1787929792,
+        "title": "那是你离开了北京的生活 - Single",
+        "artist": "Joker Xue",
+        "url": "https://music.apple.com/us/album/%E9%82%A3%E6%98%AF%E4%BD%A0%E7%A6%BB%E5%BC%80%E4%BA%86%E5%8C%97%E4%BA%AC%E7%9A%84%E7%94%9F%E6%B4%BB-single/1787929792",
+        "releasedAt": "2018-06-08T07:00:00Z",
+        "copyright": "℗ 2018 潮石音乐"
+      },
+      "track": {
+        "id": 1787929793,
+        "releaseId": 1787929792,
+        "position": 1,
+        "title": "那是你离开了北京的生活",
+        "artist": "Joker Xue",
+        "url": "https://music.apple.com/us/album/%E9%82%A3%E6%98%AF%E4%BD%A0%E7%A6%BB%E5%BC%80%E4%BA%86%E5%8C%97%E4%BA%AC%E7%9A%84%E7%94%9F%E6%B4%BB/1787929792?i=1787929793"
+      },
+      "notice": "℗ 2018 潮石音乐"
+    },
+    {
+      "songId": "stars-and-sea",
+      "originalSource": "https://music.apple.com/us/song/1725936614",
+      "metadataSource": "https://itunes.apple.com/lookup?country=us&id=1725936609,1773452219,1787929792,1800409705,1812456579,1834677462&entity=song",
+      "release": {
+        "id": 1725936609,
+        "title": "星辰大海 - Single",
+        "artist": "黃霄雲",
+        "url": "https://music.apple.com/us/album/%E6%98%9F%E8%BE%B0%E5%A4%A7%E6%B5%B7-single/1725936609",
+        "releasedAt": "2021-01-15T08:00:00Z",
+        "copyright": "℗ 2021 好乐无荒"
+      },
+      "track": {
+        "id": 1725936614,
+        "releaseId": 1725936609,
+        "position": 1,
+        "title": "星辰大海",
+        "artist": "黃霄雲",
+        "url": "https://music.apple.com/us/album/%E6%98%9F%E8%BE%B0%E5%A4%A7%E6%B5%B7/1725936609?i=1725936614"
+      },
+      "notice": "℗ 2021 好乐无荒"
+    },
+    {
+      "songId": "little-jumping-frog",
+      "originalSource": "https://music.apple.com/us/song/1712287252",
+      "metadataSource": "https://itunes.apple.com/lookup?country=us&id=1590657593,1614619323,1633557907,1678416843,1681558309,1712287116&entity=song",
+      "release": {
+        "id": 1712287116,
+        "title": "小跳蛙 - Single",
+        "artist": "青蛙乐队",
+        "url": "https://music.apple.com/us/album/%E5%B0%8F%E8%B7%B3%E8%9B%99-single/1712287116",
+        "releasedAt": "2009-01-01T08:00:00Z",
+        "copyright": "℗ 2009 风火轮音乐"
+      },
+      "track": {
+        "id": 1712287252,
+        "releaseId": 1712287116,
+        "position": 1,
+        "title": "小跳蛙",
+        "artist": "青蛙乐队",
+        "url": "https://music.apple.com/us/album/%E5%B0%8F%E8%B7%B3%E8%9B%99/1712287116?i=1712287252"
+      },
+      "notice": "℗ 2009 风火轮音乐"
+    },
+    {
+      "songId": "im-not-sad",
+      "originalSource": "https://music.apple.com/tw/song/255921025",
+      "metadataSource": "https://itunes.apple.com/lookup?id=162143534,255920420,541856819&country=TW&entity=song",
+      "release": {
+        "id": 255920420,
+        "title": "未完成",
+        "artist": "孫燕姿",
+        "url": "https://music.apple.com/tw/album/%E6%9C%AA%E5%AE%8C%E6%88%90/255920420",
+        "releasedAt": "2003-01-01T00:00:00Z",
+        "copyright": "℗ 2003 WARNER MUSIC TAIWAN LIMITED"
+      },
+      "track": {
+        "id": 255921025,
+        "releaseId": 255920420,
+        "position": 2,
+        "title": "我不難過",
+        "artist": "孫燕姿",
+        "url": "https://music.apple.com/tw/album/%E6%88%91%E4%B8%8D%E9%9B%A3%E9%81%8E/255920420?i=255921025"
+      },
+      "notice": "℗ 2003 WARNER MUSIC TAIWAN LIMITED",
+      "previousPublication": {
+        "url": "https://music.apple.com/us/song/578524987",
+        "releaseTitle": "2 Her",
+        "artist": "Yanzi Sun",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/89/94/5f/89945f98-114b-b665-926a-c1f547a07e88/825646522392.jpg/486x486bb.png",
+        "imageSha256": "f0acd6fcc9e65400016809f9903895cc835fd46245bcd0edb69aa6c6dfaa4329",
+        "observedAt": "2026-12-01T08:28:58.687Z"
+      },
+      "cover": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/24/fc/1d/24fc1d3e-b37f-968f-3d21-880edc8f8d79/mzi.ybwydvjn.jpg/100x100bb.jpg",
+        "source": "https://itunes.apple.com/lookup?id=162143617,255921025,541857030&country=TW",
+        "sourceSha256": "03a142d66f932ef70d9c62145891923fb045cf577de526f716b860173f61489a",
+        "observedAt": "2026-12-26T11:38:34.054Z",
+        "sha256": "dc587a5e20b3c4aeed0fac5202ff0fbacf471d5f637845fe849fd0b3424ed8f1",
+        "bytes": 5158,
+        "width": 100,
+        "height": 100
+      }
+    },
+    {
+      "songId": "meet-you",
+      "originalSource": "https://music.apple.com/tw/song/541857030",
+      "metadataSource": "https://itunes.apple.com/lookup?id=162143534,255920420,541856819&country=TW&entity=song",
+      "release": {
+        "id": 541856819,
+        "title": "The Moment",
+        "artist": "孫燕姿",
+        "url": "https://music.apple.com/tw/album/the-moment/541856819",
+        "releasedAt": "2003-08-19T07:00:00Z",
+        "copyright": "℗ 2003 WARNER MUSIC TAIWAN LIMITED"
+      },
+      "track": {
+        "id": 541857030,
+        "releaseId": 541856819,
+        "position": 2,
+        "title": "遇見",
+        "artist": "孫燕姿",
+        "url": "https://music.apple.com/tw/album/%E9%81%87%E8%A6%8B/541856819?i=541857030"
+      },
+      "notice": "℗ 2003 WARNER MUSIC TAIWAN LIMITED",
+      "previousPublication": {
+        "url": "https://music.apple.com/us/song/578524975",
+        "releaseTitle": "2 Her",
+        "artist": "Yanzi Sun",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/89/94/5f/89945f98-114b-b665-926a-c1f547a07e88/825646522392.jpg/100x100bb.jpg",
+        "imageSha256": "8a3011986dc2580f4ffd19f43518106aadaafe7c7ce3c5061f21c312a7ab0ce6",
+        "observedAt": "2026-12-01T08:28:58.687Z"
+      },
+      "cover": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8a/91/d7/8a91d731-cdb1-01b5-17a9-c88cf66d6e01/5050466855725.jpg/100x100bb.jpg",
+        "source": "https://itunes.apple.com/lookup?id=162143617,255921025,541857030&country=TW",
+        "sourceSha256": "03a142d66f932ef70d9c62145891923fb045cf577de526f716b860173f61489a",
+        "observedAt": "2026-12-26T11:38:35.723Z",
+        "sha256": "e44201a3abfe76a59b761ffce244a5d13919b444be02ff582ec65a2273af0c2d",
+        "bytes": 3995,
+        "width": 100,
+        "height": 90
+      }
+    },
+    {
+      "songId": "serious-snow",
+      "originalSource": "https://music.apple.com/th/song/1789061392",
+      "metadataSource": "https://itunes.apple.com/lookup?country=th&id=1789061389&entity=song",
+      "release": {
+        "id": 1789061389,
+        "title": "薛之谦",
+        "artist": "Joker Xue",
+        "url": "https://music.apple.com/th/album/%E8%96%9B%E4%B9%8B%E8%B0%A6/1789061389",
+        "releasedAt": "2006-06-09T07:00:00Z",
+        "copyright": "℗ 2006 潮石音乐"
+      },
+      "track": {
+        "id": 1789061392,
+        "releaseId": 1789061389,
+        "position": 2,
+        "title": "认真的雪",
+        "artist": "Joker Xue",
+        "url": "https://music.apple.com/th/album/%E8%AE%A4%E7%9C%9F%E7%9A%84%E9%9B%AA/1789061389?i=1789061392"
+      },
+      "notice": "℗ 2006 潮石音乐"
+    },
+    {
+      "songId": "eason-chan-ten-years",
+      "originalSource": "https://music.apple.com/us/song/542923776",
+      "metadataSource": "https://itunes.apple.com/lookup?country=us&id=321974938,542923554,578524971,1071753622,1443314619,1583577529&entity=song",
+      "release": {
+        "id": 542923554,
+        "title": "黑.白.灰",
+        "artist": "Eason Chan",
+        "url": "https://music.apple.com/us/album/%E9%BB%91-%E7%99%BD-%E7%81%B0/542923554",
+        "releasedAt": "2003-04-15T07:00:00Z",
+        "copyright": "℗ 英皇娛樂 (Emperor Entertainment Group)"
+      },
+      "track": {
+        "id": 542923776,
+        "releaseId": 542923554,
+        "position": 4,
+        "title": "十年",
+        "artist": "Eason Chan",
+        "url": "https://music.apple.com/us/album/%E5%8D%81%E5%B9%B4/542923554?i=542923776"
+      },
+      "notice": "℗ 英皇娛樂 (Emperor Entertainment Group)"
+    },
+    {
+      "songId": "daisy-crown",
+      "originalSource": "https://music.apple.com/us/song/1800409706",
+      "metadataSource": "https://itunes.apple.com/lookup?country=us&id=1725936609,1773452219,1787929792,1800409705,1812456579,1834677462&entity=song",
+      "release": {
+        "id": 1800409705,
+        "title": "Daisy Crown - Single",
+        "artist": "Wuthering Waves",
+        "url": "https://music.apple.com/us/album/daisy-crown-single/1800409705",
+        "releasedAt": "2025-03-05T08:00:00Z",
+        "copyright": "℗ 2025 KURO GAMES"
+      },
+      "track": {
+        "id": 1800409706,
+        "releaseId": 1800409705,
+        "position": 1,
+        "title": "Daisy Crown (Chinese Ver.)",
+        "artist": "Wuthering Waves & 芜桃",
+        "url": "https://music.apple.com/us/album/daisy-crown-chinese-ver/1800409705?i=1800409706"
+      },
+      "notice": "℗ 2025 KURO GAMES",
+      "trackMetadataSource": "https://itunes.apple.com/lookup?country=us&id=321975002,542923776,578524975,578524987,1071753633,1443314728,1583577531,1590657599,1614619690,1633558383,1678416852,1681558311,1712287252,1725936614,1787929793,1800409706,1812458627,1834677611"
+    },
+    {
+      "songId": "kaibutsu-yoasobi",
+      "originalSource": "https://music.apple.com/jp/album/%E6%80%AA%E7%89%A9-single/1544083976",
+      "metadataSource": "https://itunes.apple.com/lookup?country=jp&id=720530600,1305659046,1475739737,1537785961,1544083976&entity=song",
+      "release": {
+        "id": 1544083976,
+        "title": "怪物 - Single",
+        "artist": "YOASOBI",
+        "url": "https://music.apple.com/jp/album/%E6%80%AA%E7%89%A9-single/1544083976",
+        "releasedAt": "2021-01-06T08:00:00Z",
+        "copyright": "℗ 2020 YOASOBI"
+      },
+      "track": {
+        "id": 1544083979,
+        "releaseId": 1544083976,
+        "position": 1,
+        "title": "怪物",
+        "artist": "YOASOBI",
+        "url": "https://music.apple.com/jp/album/%E6%80%AA%E7%89%A9/1544083976?i=1544083979"
+      },
+      "notice": "℗ 2020 YOASOBI"
+    },
+    {
+      "songId": "ugoku-ugoku-girls-last-tour",
+      "originalSource": "https://music.apple.com/jp/album/tv%E3%82%A2%E3%83%8B%E3%83%A1-%E5%B0%91%E5%A5%B3%E7%B5%82%E6%9C%AB%E6%97%85%E8%A1%8C-%E3%82%AA%E3%83%BC%E3%83%97%E3%83%8B%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E-%E5%8B%95%E3%81%8F-%E5%8B%95%E3%81%8F-ep/1305659046",
+      "metadataSource": "https://itunes.apple.com/lookup?country=jp&id=720530600,1305659046,1475739737,1537785961,1544083976&entity=song",
+      "release": {
+        "id": 1305659046,
+        "title": "TVアニメ「少女終末旅行」オープニングテーマ「動く、動く」 - EP",
+        "artist": "チト(CV:水瀬いのり)、ユーリ(CV:久保ユリカ)",
+        "url": "https://music.apple.com/jp/album/tv%E3%82%A2%E3%83%8B%E3%83%A1-%E5%B0%91%E5%A5%B3%E7%B5%82%E6%9C%AB%E6%97%85%E8%A1%8C-%E3%82%AA%E3%83%BC%E3%83%97%E3%83%8B%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E-%E5%8B%95%E3%81%8F-%E5%8B%95%E3%81%8F-ep/1305659046",
+        "releasedAt": "2017-11-29T08:00:00Z",
+        "copyright": "℗ 2017 KADOKAWA CORPORATION"
+      },
+      "track": {
+        "id": 1305659452,
+        "releaseId": 1305659046,
+        "position": 1,
+        "title": "動く、動く",
+        "artist": "チト(CV:水瀬いのり)、ユーリ(CV:久保ユリカ)",
+        "url": "https://music.apple.com/jp/album/%E5%8B%95%E3%81%8F-%E5%8B%95%E3%81%8F/1305659046?i=1305659452"
+      },
+      "notice": "℗ 2017 KADOKAWA CORPORATION"
+    },
+    {
+      "songId": "ai-joker-xue",
+      "originalSource": "https://music.apple.com/tw/song/1787930103",
+      "metadataSource": "https://itunes.apple.com/lookup?country=tw&id=324949634,536030690,640484043,1624000713,1787930095&entity=song",
+      "release": {
+        "id": 1787930095,
+        "title": "守村人",
+        "artist": "薛之謙",
+        "url": "https://music.apple.com/tw/album/%E5%AE%88%E6%9D%91%E4%BA%BA/1787930095",
+        "releasedAt": "2024-11-22T08:00:00Z",
+        "copyright": "℗ 2024 潮石音乐"
+      },
+      "track": {
+        "id": 1787930103,
+        "releaseId": 1787930095,
+        "position": 3,
+        "title": "AI",
+        "artist": "薛之謙",
+        "url": "https://music.apple.com/tw/album/ai/1787930095?i=1787930103"
+      },
+      "notice": "℗ 2024 潮石音乐"
+    },
+    {
+      "songId": "dandelion-promise-jay-chou",
+      "originalSource": "https://music.apple.com/tw/song/536030697",
+      "metadataSource": "https://itunes.apple.com/lookup?country=tw&id=324949634,536030690,640484043,1624000713,1787930095&entity=song",
+      "release": {
+        "id": 536030690,
+        "title": "我很忙",
+        "artist": "周杰倫",
+        "url": "https://music.apple.com/tw/album/%E6%88%91%E5%BE%88%E5%BF%99/536030690",
+        "releasedAt": "2007-11-02T07:00:00Z",
+        "copyright": "℗ 2007 JVR MUSIC INTERNATIONAL LTD."
+      },
+      "track": {
+        "id": 536030697,
+        "releaseId": 536030690,
+        "position": 5,
+        "title": "蒲公英的約定",
+        "artist": "周杰倫",
+        "url": "https://music.apple.com/tw/album/%E8%92%B2%E5%85%AC%E8%8B%B1%E7%9A%84%E7%B4%84%E5%AE%9A/536030690?i=536030697"
+      },
+      "notice": "℗ 2007 JVR MUSIC INTERNATIONAL LTD."
+    },
+    {
+      "songId": "order-made-radwimps",
+      "originalSource": "https://music.apple.com/jp/song/720530773",
+      "metadataSource": "https://itunes.apple.com/lookup?country=jp&id=720530600,1305659046,1475739737,1537785961,1544083976&entity=song",
+      "release": {
+        "id": 720530600,
+        "title": "Ordermade - Single",
+        "artist": "RADWIMPS",
+        "url": "https://music.apple.com/jp/album/ordermade-single/720530600",
+        "releasedAt": "2008-01-23T08:00:00Z",
+        "copyright": "℗ 2008 EMI Muisc Japan Inc."
+      },
+      "track": {
+        "id": 720530773,
+        "releaseId": 720530600,
+        "position": 1,
+        "title": "オーダーメイド",
+        "artist": "RADWIMPS",
+        "url": "https://music.apple.com/jp/album/%E3%82%AA%E3%83%BC%E3%83%80%E3%83%BC%E3%83%A1%E3%82%A4%E3%83%89/720530600?i=720530773"
+      },
+      "notice": "℗ 2008 EMI Muisc Japan Inc."
+    }
+  ]
+}
