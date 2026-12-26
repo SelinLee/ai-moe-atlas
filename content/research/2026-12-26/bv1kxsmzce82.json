@@ -1,0 +1,53 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1KXSMzCE82/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1KXSMzCE82",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T09:34:55.165Z",
+  "scope": "Official public metadata, publisher, title, description credits and declared cover checked in isolated headless Chrome. No audiovisual stream was requested. Reuse of third-party artwork, music and recordings remains subject to the corresponding terms.",
+  "sourceSha256": "cf2e3c647f45d21b5869c6620b7f50217da0bc74a1d3d1503b61240ebbd614c4",
+  "descriptionSha256": "60b11fe3f940eec0346beb4490982e0188fe8ee461c964c63245fc1aa18749f2",
+  "metadata": {
+    "bvid": "BV1KXSMzCE82",
+    "title": "一万份礼物，和唯一的你｜《肥鱼女神的酒诡》圣诞特别篇【万粉感谢】",
+    "owner": {
+      "mid": 11677861,
+      "name": "蓝色屑肥鱼"
+    },
+    "pubdate": 1798205857,
+    "duration": 76
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/f82306b53582688e796525b18263e65226f5edc7.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T09:34:55.700Z",
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "bytes": 146001,
+    "sha256": "89214e33214b37c96490e2456a89ce7cd27fb3a307b65ca3ef23715a6f4595cb"
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "蓝色屑肥鱼",
+      "url": "https://space.bilibili.com/11677861"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "肥鱼女神的酒诡",
+      "url": "https://space.bilibili.com/11677861/lists/9864941?type=season"
+    },
+    {
+      "role": "creator-project",
+      "title": "肥鱼女神的酒诡 · 雪夜温泉篇",
+      "url": "https://www.bilibili.com/toy/feiyu-jiugui/index.html"
+    }
+  ],
+  "creatorPlaylist": {
+    "id": 9864941,
+    "mid": 11677861,
+    "title": "肥鱼女神的酒诡"
+  }
+}

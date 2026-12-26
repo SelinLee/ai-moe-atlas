@@ -1,0 +1,53 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1A7Uiz7E29/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1A7Uiz7E29",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T09:33:40.844Z",
+  "scope": "Official public metadata, publisher, title, description credits and declared cover checked in isolated headless Chrome. No audiovisual stream was requested. Reuse of third-party artwork, music and recordings remains subject to the corresponding terms.",
+  "sourceSha256": "0afbc46fbaeb96c742ec1923b6155c86a1cae9a811a8d6e9fc5ba347a2cc253f",
+  "descriptionSha256": "28d977d376f3fb91e08193563395c2e35647e25d56c35ff962fc410f846458a6",
+  "metadata": {
+    "bvid": "BV1A7Uiz7E29",
+    "title": "你的Claude（划掉/不是大肥鱼）已到账请查收 2【bilibilionly同人扶持计划】",
+    "owner": {
+      "mid": 3537113752537503,
+      "name": "以尘动画"
+    },
+    "pubdate": 1797605090,
+    "duration": 27
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/b53bdf7d736cf3fc1ad087324c1e8f8265a808e5.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T09:33:43.896Z",
+    "width": 1080,
+    "height": 607,
+    "format": "jpeg",
+    "bytes": 89010,
+    "sha256": "d33351c0aba224a5e202de440f94c137d8962257ef1d9559ee44b72fe9c120bc"
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "以尘动画",
+      "url": "https://space.bilibili.com/3537113752537503"
+    },
+    {
+      "role": "credited-event-organizer",
+      "title": "我bilibilionly投了",
+      "url": "https://space.bilibili.com/257713"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "大肥鱼",
+      "url": "https://space.bilibili.com/3537113752537503/lists/9839994?type=season"
+    }
+  ],
+  "creatorPlaylist": {
+    "id": 9839994,
+    "mid": 3537113752537503,
+    "title": "大肥鱼"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "blue-scrap-fish-wine-playlist",
+      "publication": "https://space.bilibili.com/11677861/lists/9864941?type=season",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-26/blue-scrap-fish-wine-playlist.json",
+        "sha256": "c16cdcb1f27fbb2094526c95edfa4eb5a40f3929df590341f5c03a60b748f783",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV11iSFzHEvj",
+        "bvid": "BV11iSFzHEvj",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-26T09:32:45.745Z",
+        "sha256": "c3c87b920debb5ac3f98642dc44e8934c7e166fc86babdba3ef925ad2f8584f7",
+        "meta": {
+          "mid": 11677861,
+          "season_id": 9864941,
+          "title": "肥鱼女神的酒诡",
+          "cover": "https://archive.biliimg.com/bfs/archive/836bafc491503c4fcefc88b0a019b550b3d8dcd4.jpg",
+          "total": 3
+        },
+        "members": [
+          "BV11iSFzHEvj",
+          "BV1JvSAzSEPe",
+          "BV1KXSMzCE82"
+        ]
+      },
+      "image": {
+        "url": "https://archive.biliimg.com/bfs/archive/836bafc491503c4fcefc88b0a019b550b3d8dcd4.jpg",
+        "finalUrl": "https://archive.biliimg.com/bfs/archive/836bafc491503c4fcefc88b0a019b550b3d8dcd4.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-26T09:34:56.642Z",
+        "sha256": "cfe69ddeaa99736b757b0fba2417ca70049e70af804e594d629cc9bfb0308d37",
+        "sha1": "836bafc491503c4fcefc88b0a019b550b3d8dcd4",
+        "width": 1920,
+        "height": 1080,
+        "format": "jpeg",
+        "bytes": 273684
+      },
+      "sourceUrl": "https://space.bilibili.com/11677861/lists/9864941?type=season",
+      "kind": "bilibili-season-cover",
+      "publisher": "蓝色屑肥鱼"
+    }
+  ]
+}

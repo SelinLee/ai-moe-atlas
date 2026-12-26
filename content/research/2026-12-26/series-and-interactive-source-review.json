@@ -1,0 +1,146 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "scope": "Tracked the source accounts of four public playlists, their declared covers and two creator-published Toy entry points. Existing like observations were not refreshed. Rechecked four older posts whose official cover data remains unavailable.",
+  "coverage": [
+    {
+      "recordId": "yinghua-whale-song-four-seasons-playlist",
+      "sourceVideo": "BV1JGyZzxEeA",
+      "playlist": "https://space.bilibili.com/2015579/lists/9520846?type=season",
+      "playlistId": 9520846,
+      "listedCount": 8,
+      "archiveListDiagnostic": {
+        "url": "https://api.bilibili.com/x/polymer/web-space/seasons_archives_list?mid=2015579&season_id=9520846&page_num=1&page_size=30",
+        "httpStatus": 200,
+        "code": -352,
+        "sourceSha256": "16f4584808bcd233bea877ac105153ffb85997ff7f1418006aa36f6c72ef2cbc",
+        "observedAt": "2026-12-26T09:34:51.609Z"
+      }
+    },
+    {
+      "recordId": "zhongfen-home-ai-series-playlist",
+      "sourceVideo": "BV1ojmdzREQQ",
+      "playlist": "https://space.bilibili.com/3706939525564443/lists/9514388?type=season",
+      "playlistId": 9514388,
+      "listedCount": 36,
+      "archiveListDiagnostic": {
+        "url": "https://api.bilibili.com/x/polymer/web-space/seasons_archives_list?mid=3706939525564443&season_id=9514388&page_num=1&page_size=30",
+        "httpStatus": 200,
+        "code": -352,
+        "sourceSha256": "16f4584808bcd233bea877ac105153ffb85997ff7f1418006aa36f6c72ef2cbc",
+        "observedAt": "2026-12-26T09:34:51.628Z"
+      }
+    },
+    {
+      "recordId": "yichen-fat-fish-playlist",
+      "sourceVideo": "BV1A7Uiz7E29",
+      "playlist": "https://space.bilibili.com/3537113752537503/lists/9839994?type=season",
+      "playlistId": 9839994,
+      "listedCount": 3,
+      "archiveListDiagnostic": {
+        "url": "https://api.bilibili.com/x/polymer/web-space/seasons_archives_list?mid=3537113752537503&season_id=9839994&page_num=1&page_size=30",
+        "httpStatus": 200,
+        "code": -352,
+        "sourceSha256": "16f4584808bcd233bea877ac105153ffb85997ff7f1418006aa36f6c72ef2cbc",
+        "observedAt": "2026-12-26T09:34:51.623Z"
+      }
+    },
+    {
+      "recordId": "blue-scrap-fish-wine-playlist",
+      "sourceVideo": "BV11iSFzHEvj",
+      "playlist": "https://space.bilibili.com/11677861/lists/9864941?type=season",
+      "playlistId": 9864941,
+      "listedCount": 3,
+      "archiveListDiagnostic": {
+        "url": "https://api.bilibili.com/x/polymer/web-space/seasons_archives_list?mid=11677861&season_id=9864941&page_num=1&page_size=30",
+        "httpStatus": 200,
+        "code": -352,
+        "sourceSha256": "16f4584808bcd233bea877ac105153ffb85997ff7f1418006aa36f6c72ef2cbc",
+        "observedAt": "2026-12-26T09:34:51.847Z"
+      }
+    }
+  ],
+  "gapChecks": [
+    {
+      "bvid": "BV1fasg6tEfp",
+      "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fasg6tEfp",
+      "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+      "observedAt": "2026-12-26T09:32:35.801Z",
+      "httpStatus": 200,
+      "code": 62002,
+      "previous": {
+        "bvid": "BV1fasg6tEfp",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fasg6tEfp",
+        "observedAt": "2026-12-26T08:21:46.837Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      },
+      "decision": "original-cover-pending"
+    },
+    {
+      "bvid": "BV17csA6iE6k",
+      "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV17csA6iE6k",
+      "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+      "observedAt": "2026-12-26T09:32:36.502Z",
+      "httpStatus": 200,
+      "code": 62002,
+      "previous": {
+        "bvid": "BV17csA6iE6k",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV17csA6iE6k",
+        "observedAt": "2026-12-26T08:21:50.659Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      },
+      "decision": "original-cover-pending"
+    },
+    {
+      "bvid": "BV1nqWh6QEXZ",
+      "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1nqWh6QEXZ",
+      "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+      "observedAt": "2026-12-26T09:32:37.227Z",
+      "httpStatus": 200,
+      "code": 62012,
+      "previous": {
+        "bvid": "BV1nqWh6QEXZ",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1nqWh6QEXZ",
+        "observedAt": "2026-12-26T08:21:37.913Z",
+        "httpStatus": 200,
+        "code": 62012,
+        "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+        "reason": "source-unavailable"
+      },
+      "decision": "original-cover-pending"
+    },
+    {
+      "bvid": "BV1AAnt6qEek",
+      "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1AAnt6qEek",
+      "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+      "observedAt": "2026-12-26T09:32:37.933Z",
+      "httpStatus": 200,
+      "code": 62012,
+      "previous": {
+        "bvid": "BV1AAnt6qEek",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1AAnt6qEek",
+        "observedAt": "2026-12-26T08:21:44.600Z",
+        "httpStatus": 200,
+        "code": 62012,
+        "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+        "reason": "source-unavailable"
+      },
+      "decision": "original-cover-pending"
+    }
+  ],
+  "separatePlaylists": {
+    "oldFourthEpisode": "BV1p1yGzKEBt",
+    "creatorPlaylistVersion": "BV1JGyZzxEeA",
+    "unconfirmedConnection": "The uploader’s earlier Off the Page! pilot is kept separate. No official playlist evidence ties that pilot to Whale Song Through Four Seasons."
+  },
+  "rankProof": {
+    "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-series-and-toys.json",
+    "sha256": "9e18461100b41ffd44dc5b1943f33f3f3004e2ad662b5732329f28e29b02f4dc",
+    "kind": "browser-metadata-extract"
+  }
+}

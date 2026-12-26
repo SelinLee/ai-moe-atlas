@@ -1,0 +1,48 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV16DHV6wErg/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV16DHV6wErg",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T09:33:09.914Z",
+  "scope": "Official public metadata, publisher, title, description credits and declared cover checked in isolated headless Chrome. No audiovisual stream was requested. Reuse of third-party artwork, music and recordings remains subject to the corresponding terms.",
+  "sourceSha256": "51407d28d8c91e2bb3d529e203b13c8592a64f3d6b712f1c2538395fe3b56935",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "metadata": {
+    "bvid": "BV16DHV6wErg",
+    "title": "小猫想吃大肥鱼",
+    "owner": {
+      "mid": 3494378144270602,
+      "name": "凌晨三点hush"
+    },
+    "pubdate": 1792933433,
+    "duration": 16
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/bd38079e001f5854294b03c92953a7872adb6d38.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T09:33:12.741Z",
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "bytes": 847344,
+    "sha256": "f03871b699de492ef2f48fd1a2ee5c7ae45c410d5c847ec96b2060faa3ff1af0"
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "凌晨三点hush",
+      "url": "https://space.bilibili.com/3494378144270602"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "AI角色搞笑单元剧 合集",
+      "url": "https://space.bilibili.com/3494378144270602/lists/9173332?type=season"
+    }
+  ],
+  "creatorPlaylist": {
+    "id": 9173332,
+    "mid": 3494378144270602,
+    "title": "AI角色搞笑单元剧 合集"
+  }
+}

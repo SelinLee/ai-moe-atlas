@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/toy/ai-shareholder-arena/index.html",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-26T09:33:39.930Z",
+  "creator": "中野いちろう",
+  "document": {
+    "url": "https://www.bilibili.com/toy/ai-shareholder-arena/index.html",
+    "finalUrl": "https://www.bilibili.com/toy/ai-shareholder-arena/index.html",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T09:33:39.930Z",
+    "sha256": "5134bd33fb2605e8a9fb79473a107874c92720aedfbb467bc0b22a599a74de3a",
+    "title": "AI娘想让我入股？股东们的商战修罗场~",
+    "toyId": "46730683085824",
+    "publisherId": 21854546
+  },
+  "manifest": {
+    "url": "https://www.bilibili.com/toy/ai-shareholder-arena/manifest.webmanifest",
+    "finalUrl": "https://www.bilibili.com/toy/ai-shareholder-arena/manifest.webmanifest",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T09:34:51.571Z",
+    "sha256": "6af443f8c983d578631b149a769e624d7dedad6119819b833a8accd2dc8dfb0c",
+    "name": "AI娘想让我入股？股东们的商战修罗场~",
+    "startUrl": "https://www.bilibili.com/toy/ai-shareholder-arena/?spm_id_from=desktop_shortcut",
+    "iconUrls": [
+      "https://i0.hdslb.com/bfs/static/toy/app/ai-shareholder-arena/icon_31526_upload.png"
+    ]
+  },
+  "originalDemo": {
+    "bvid": "BV1aP1MzrE8K",
+    "url": "https://www.bilibili.com/video/BV1aP1MzrE8K/",
+    "evidence": {
+      "path": "content/research/2026-12-26/bv1ap1mzre8k.json",
+      "sha256": "fb77e760271274ecf93a13582788ecf2877e42177da3faf502c9f829f6eadf07",
+      "kind": "browser-metadata-extract"
+    }
+  },
+  "scope": "Publisher identity is verified by matching the public Toy bootstrap author ID to the uploader of the demo that links to this exact Toy URL. Only page metadata and icon were requested."
+}

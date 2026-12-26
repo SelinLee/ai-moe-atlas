@@ -1,0 +1,39 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/toy/feiyu-jiugui/index.html",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-26T09:33:39.931Z",
+  "creator": "蓝色屑肥鱼",
+  "document": {
+    "url": "https://www.bilibili.com/toy/feiyu-jiugui/index.html",
+    "finalUrl": "https://www.bilibili.com/toy/feiyu-jiugui/index.html",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T09:33:39.931Z",
+    "sha256": "81014d2850f45928f4b5ac5ff5f3e8ebd5d2f0ff5950f3e9bfc36ebc1276de9a",
+    "title": "肥鱼女神的酒诡·雪夜温泉篇",
+    "toyId": "68555370411008",
+    "publisherId": 11677861
+  },
+  "manifest": {
+    "url": "https://www.bilibili.com/toy/feiyu-jiugui/manifest.webmanifest",
+    "finalUrl": "https://www.bilibili.com/toy/feiyu-jiugui/manifest.webmanifest",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T09:34:51.618Z",
+    "sha256": "d1408c9d5dadbea2a61e67b4f56db0102da1ee3060287bfe5466ba13088735a3",
+    "name": "肥鱼女神的酒诡·雪夜温泉篇",
+    "startUrl": "https://www.bilibili.com/toy/feiyu-jiugui/?spm_id_from=desktop_shortcut",
+    "iconUrls": [
+      "https://i0.hdslb.com/bfs/static/toy/app/feiyu-jiugui/icon_134365_upload.jpg"
+    ]
+  },
+  "originalDemo": {
+    "bvid": "BV11iSFzHEvj",
+    "url": "https://www.bilibili.com/video/BV11iSFzHEvj/",
+    "evidence": {
+      "path": "content/research/2026-12-26/bv11isfzhevj.json",
+      "sha256": "e3ddbaf7619a1005661528088ab831e5b363ce8e398118f0b90c367e1aee3bf8",
+      "kind": "browser-metadata-extract"
+    }
+  },
+  "scope": "Publisher identity is verified by matching the public Toy bootstrap author ID to the uploader of the demo that links to this exact Toy URL. Only page metadata and icon were requested."
+}

@@ -1,0 +1,58 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1g3Wf6VEqx/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1g3Wf6VEqx",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T09:34:34.991Z",
+  "scope": "Official public metadata, publisher, title, description credits and declared cover checked in isolated headless Chrome. No audiovisual stream was requested. Reuse of third-party artwork, music and recordings remains subject to the corresponding terms.",
+  "sourceSha256": "d9ea0e05ba7e46813eadc127e510d24c0c870dc5a7510aee95a92c21e3f4abf0",
+  "descriptionSha256": "4d56dbcac5c6c9dc33c730c47c34531da7f57121ed453eefb78d5a6cfd9b3b79",
+  "metadata": {
+    "bvid": "BV1g3Wf6VEqx",
+    "title": "【第三集】“既然教堂里找不到未来，那就和我去外面看看吧！”｜落幕后的四季鲸歌",
+    "owner": {
+      "mid": 2015579,
+      "name": "樱华辉月"
+    },
+    "pubdate": 1794812400,
+    "duration": 124
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/4f5127d5ae783bc508f4ebfa6512aea8517153ec.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T09:34:35.508Z",
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "bytes": 277409,
+    "sha256": "f4df6465a99de9f3de1c6f67109bcf9e52027197411c481252bbdc26950959ec"
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "樱华辉月",
+      "url": "https://space.bilibili.com/2015579"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "邦多利素世",
+      "url": "https://space.bilibili.com/3546863001143933"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "旅途愉快【合集】| 四季鲸歌",
+      "url": "https://space.bilibili.com/2015579/lists/9520846?type=season"
+    }
+  ],
+  "creatorPlaylist": {
+    "id": 9520846,
+    "mid": 2015579,
+    "title": "旅途愉快【合集】| 四季鲸歌"
+  }
+}

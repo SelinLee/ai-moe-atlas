@@ -1,0 +1,69 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "nakano-ai-shareholder-arena-toy",
+      "publication": "https://www.bilibili.com/toy/ai-shareholder-arena/index.html",
+      "publisher": "中野いちろう",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-26/nakano-ai-shareholder-arena-toy.json",
+        "sha256": "8af411c1179201f06a7915be65241007755dcab7158f397b59e7c21b62005748",
+        "kind": "browser-metadata-extract"
+      },
+      "kind": "bilibili-toy-icon",
+      "sourceUrl": "https://www.bilibili.com/toy/ai-shareholder-arena/index.html",
+      "sourceRole": "project-publication",
+      "document": {
+        "url": "https://www.bilibili.com/toy/ai-shareholder-arena/index.html",
+        "finalUrl": "https://www.bilibili.com/toy/ai-shareholder-arena/index.html",
+        "httpStatus": 200,
+        "observedAt": "2026-12-26T09:33:39.930Z",
+        "sha256": "5134bd33fb2605e8a9fb79473a107874c92720aedfbb467bc0b22a599a74de3a",
+        "title": "AI娘想让我入股？股东们的商战修罗场~",
+        "toyId": "46730683085824",
+        "publisherId": 21854546
+      },
+      "declaration": {
+        "selector": "link[rel=\"apple-touch-icon\"]",
+        "url": "https://i0.hdslb.com/bfs/static/toy/app/ai-shareholder-arena/icon_31526_upload.png",
+        "secondSelector": "manifest.webmanifest icons",
+        "secondUrl": "https://i0.hdslb.com/bfs/static/toy/app/ai-shareholder-arena/icon_31526_upload.png",
+        "statement": "window.__TOY_META__={toy_id:46730683085824,author_mid:21854546};",
+        "manifest": {
+          "url": "https://www.bilibili.com/toy/ai-shareholder-arena/manifest.webmanifest",
+          "finalUrl": "https://www.bilibili.com/toy/ai-shareholder-arena/manifest.webmanifest",
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T09:34:51.571Z",
+          "sha256": "6af443f8c983d578631b149a769e624d7dedad6119819b833a8accd2dc8dfb0c",
+          "name": "AI娘想让我入股？股东们的商战修罗场~",
+          "startUrl": "https://www.bilibili.com/toy/ai-shareholder-arena/?spm_id_from=desktop_shortcut",
+          "iconUrls": [
+            "https://i0.hdslb.com/bfs/static/toy/app/ai-shareholder-arena/icon_31526_upload.png"
+          ]
+        }
+      },
+      "image": {
+        "url": "https://i0.hdslb.com/bfs/static/toy/app/ai-shareholder-arena/icon_31526_upload.png",
+        "finalUrl": "https://i0.hdslb.com/bfs/static/toy/app/ai-shareholder-arena/icon_31526_upload.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-26T09:34:53.686Z",
+        "sha256": "374fbd3f3be2632919d6a1b1a352fe3708ba876714e7352d01134dce7836e867",
+        "sha1": "7ff67283f1fde18082a8ce41d65fc3ad98162685",
+        "width": 500,
+        "height": 500,
+        "format": "png",
+        "bytes": 403206
+      },
+      "demo": {
+        "url": "https://www.bilibili.com/video/BV1aP1MzrE8K/",
+        "bvid": "BV1aP1MzrE8K",
+        "evidence": {
+          "path": "content/research/2026-12-26/bv1ap1mzre8k.json",
+          "sha256": "fb77e760271274ecf93a13582788ecf2877e42177da3faf502c9f829f6eadf07",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    }
+  ]
+}

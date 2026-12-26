@@ -5,6 +5,11 @@ const dayPattern = /^\d{4}-\d{2}-\d{2}$/;
 const filenamePattern = /^(bilibili-cumulative-likes(?:-[a-z0-9]+)*)\.json$/;
 const bvidPattern = /^BV[0-9A-Za-z]{10}$/;
 const videoEndpoint = 'https://api.bilibili.com/x/web-interface/view?bvid=';
+const contextPages = new Set([
+  'https://www.bilibili.com/',
+  'https://www.bilibili.com/zh-Hans',
+  'https://www.bilibili.com/index.html',
+]);
 const likeFields = new Map([
   ['bilibili-view-api', 'data.stat.like'],
   ['bilibili-season-view-api', 'data.ugc_season.sections[].episodes[].arc.stat.like'],
@@ -45,7 +50,7 @@ function isPublicSnapshot(snapshot) {
   if (!hasOnly(snapshot, snapshotFields) || !likeFields.has(snapshot.source) || snapshot.field !== likeFields.get(snapshot.source)
     || snapshot.metric !== 'total-likes' || !Number.isFinite(Date.parse(snapshot.capturedAt))
     || (snapshot.scope !== undefined && !selectiveScopes.includes(snapshot.scope))
-    || !['https://www.bilibili.com/','https://www.bilibili.com/zh-Hans'].includes(snapshot.contextUrl)
+    || !contextPages.has(snapshot.contextUrl)
     || !Array.isArray(snapshot.videos) || !Array.isArray(snapshot.pendingCandidates ?? [])
     || !Array.isArray(snapshot.refreshFailures ?? [])) return false;
   const {videos, pendingCandidates = [], refreshFailures = [], ...metadata} = snapshot;

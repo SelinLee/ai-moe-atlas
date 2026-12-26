@@ -1,0 +1,69 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "blue-scrap-fish-wine-toy",
+      "publication": "https://www.bilibili.com/toy/feiyu-jiugui/index.html",
+      "publisher": "蓝色屑肥鱼",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-26/blue-scrap-fish-wine-toy.json",
+        "sha256": "abfb26d1b36f83eb0813a7a0f5bbbd293456b35003d16059fc52939110022b96",
+        "kind": "browser-metadata-extract"
+      },
+      "kind": "bilibili-toy-icon",
+      "sourceUrl": "https://www.bilibili.com/toy/feiyu-jiugui/index.html",
+      "sourceRole": "project-publication",
+      "document": {
+        "url": "https://www.bilibili.com/toy/feiyu-jiugui/index.html",
+        "finalUrl": "https://www.bilibili.com/toy/feiyu-jiugui/index.html",
+        "httpStatus": 200,
+        "observedAt": "2026-12-26T09:33:39.931Z",
+        "sha256": "81014d2850f45928f4b5ac5ff5f3e8ebd5d2f0ff5950f3e9bfc36ebc1276de9a",
+        "title": "肥鱼女神的酒诡·雪夜温泉篇",
+        "toyId": "68555370411008",
+        "publisherId": 11677861
+      },
+      "declaration": {
+        "selector": "link[rel=\"apple-touch-icon\"]",
+        "url": "https://i0.hdslb.com/bfs/static/toy/app/feiyu-jiugui/icon_134365_upload.jpg",
+        "secondSelector": "manifest.webmanifest icons",
+        "secondUrl": "https://i0.hdslb.com/bfs/static/toy/app/feiyu-jiugui/icon_134365_upload.jpg",
+        "statement": "window.__TOY_META__={toy_id:68555370411008,author_mid:11677861};",
+        "manifest": {
+          "url": "https://www.bilibili.com/toy/feiyu-jiugui/manifest.webmanifest",
+          "finalUrl": "https://www.bilibili.com/toy/feiyu-jiugui/manifest.webmanifest",
+          "httpStatus": 200,
+          "observedAt": "2026-12-26T09:34:51.618Z",
+          "sha256": "d1408c9d5dadbea2a61e67b4f56db0102da1ee3060287bfe5466ba13088735a3",
+          "name": "肥鱼女神的酒诡·雪夜温泉篇",
+          "startUrl": "https://www.bilibili.com/toy/feiyu-jiugui/?spm_id_from=desktop_shortcut",
+          "iconUrls": [
+            "https://i0.hdslb.com/bfs/static/toy/app/feiyu-jiugui/icon_134365_upload.jpg"
+          ]
+        }
+      },
+      "image": {
+        "url": "https://i0.hdslb.com/bfs/static/toy/app/feiyu-jiugui/icon_134365_upload.jpg",
+        "finalUrl": "https://i0.hdslb.com/bfs/static/toy/app/feiyu-jiugui/icon_134365_upload.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-26T09:34:51.852Z",
+        "sha256": "31dda132629e1c92ae2dae54d01816554fda253a9ca92679a20a17b584827feb",
+        "sha1": "f27c26941ba149e84ceb17c497192537798a80c8",
+        "width": 512,
+        "height": 512,
+        "format": "jpeg",
+        "bytes": 74610
+      },
+      "demo": {
+        "url": "https://www.bilibili.com/video/BV11iSFzHEvj/",
+        "bvid": "BV11iSFzHEvj",
+        "evidence": {
+          "path": "content/research/2026-12-26/bv11isfzhevj.json",
+          "sha256": "e3ddbaf7619a1005661528088ab831e5b363ce8e398118f0b90c367e1aee3bf8",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    }
+  ]
+}

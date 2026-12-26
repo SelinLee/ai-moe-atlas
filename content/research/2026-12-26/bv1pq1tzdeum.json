@@ -1,0 +1,58 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1Pq1tzDEUM/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Pq1tzDEUM",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T09:34:40.020Z",
+  "scope": "Official public metadata, publisher, title, description credits and declared cover checked in isolated headless Chrome. No audiovisual stream was requested. Reuse of third-party artwork, music and recordings remains subject to the corresponding terms.",
+  "sourceSha256": "086c23376412ee92d10b8edaccfb51aad1fa0b915f952c8993e05930f5c2e2d6",
+  "descriptionSha256": "77e2bef2551220e0072021de7fbafdb4716115d9fd3af7fa504771b941849fd5",
+  "metadata": {
+    "bvid": "BV1Pq1tzDEUM",
+    "title": "【第六集】当世界只剩风声，她们终于看到了那颗归航的星星",
+    "owner": {
+      "mid": 2015579,
+      "name": "樱华辉月"
+    },
+    "pubdate": 1795836300,
+    "duration": 268
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/1a5fbb4d9fba26042913df664448bf088317c43d.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T09:34:40.760Z",
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "bytes": 271148,
+    "sha256": "b81c61459ceaf9f959a2f0ed55d5be56c4b4b03a00d6b1a711acb775b1a39990"
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "樱华辉月",
+      "url": "https://space.bilibili.com/2015579"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "邦多利素世",
+      "url": "https://space.bilibili.com/3546863001143933"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "旅途愉快【合集】| 四季鲸歌",
+      "url": "https://space.bilibili.com/2015579/lists/9520846?type=season"
+    }
+  ],
+  "creatorPlaylist": {
+    "id": 9520846,
+    "mid": 2015579,
+    "title": "旅途愉快【合集】| 四季鲸歌"
+  }
+}

@@ -1444,12 +1444,18 @@ async function matchesProjectPublication(cover, record) {
     const original=await readEvidence(record.evidence,resourceRoot);
     const members=original.members?.map(member=>member.bvid);
     const asset=cover.imageUrl.match(/^https:\/\/archive\.biliimg\.com\/bfs\/archive\/([a-f0-9]{40})\.jpg$/);
+    const view=original.collectionFromVideo;
+    const fromVideo=Boolean(view && /^BV[0-9A-Za-z]{10}$/.test(view.bvid) && members?.includes(view.bvid) &&
+      view.publisherId===Number(owner) && document.url===`https://api.bilibili.com/x/web-interface/view?bvid=${view.bvid}` &&
+      view.url===document.url && view.sha256===document.sha256 && view.observedAt===document.observedAt &&
+      view.title===meta?.title && view.seasonId===Number(season));
+    const fromSeasonList=document.url===`https://api.bilibili.com/x/polymer/web-space/seasons_archives_list?mid=${owner}&season_id=${season}&page_num=1&page_size=30`;
     return cover.sourceRole==='source-publication' && cover.sourceUrl===record.url &&
       cover.publisher===record.publisher && original.creator===record.publisher &&
       cover.publisherId===Number(owner) && cover.seasonId===Number(season) &&
       original.url===record.url && original.playlistId===cover.seasonId &&
       source.earlierEvidence?.path===record.evidence.path && source.earlierEvidence.sha256===record.evidence.sha256 &&
-      document.url===`https://api.bilibili.com/x/polymer/web-space/seasons_archives_list?mid=${owner}&season_id=${season}&page_num=1&page_size=30` &&
+      (fromSeasonList || fromVideo) &&
       document.httpStatus===cover.httpStatus && document.code===0 && document.observedAt===cover.observedAt &&
       meta?.mid===cover.publisherId && meta?.season_id===cover.seasonId && meta?.title===cover.title &&
       Array.isArray(document.members) && members?.length===document.members.length &&
@@ -1510,17 +1516,30 @@ async function matchesProjectPublication(cover, record) {
     const slug=record.url.match(/^https:\/\/www\.bilibili\.com\/toy\/([a-z0-9]+(?:-[a-z0-9]+)*)\/index\.html$/)?.[1];
     const {document,image,declaration,demo}=source;
     const video=recordsByUrl.get(demo?.url);
+    const railIcon=declaration?.selector==='.toy-rail__icon' && declaration.secondSelector==='.toy-toyrow__icon';
+    const manifest=declaration?.manifest;
+    const startUrl=URL.parse(manifest?.startUrl ?? '');
+    const manifestIcon=declaration?.selector==='link[rel="apple-touch-icon"]' &&
+      declaration.secondSelector==='manifest.webmanifest icons' &&
+      manifest?.url===`https://www.bilibili.com/toy/${slug}/manifest.webmanifest` && manifest.finalUrl===manifest.url &&
+      manifest.httpStatus===200 && digestPattern.test(manifest.sha256) && manifest.name===document.title &&
+      Array.isArray(manifest.iconUrls) && manifest.iconUrls.includes(cover.imageUrl) &&
+      startUrl?.origin==='https://www.bilibili.com' && startUrl.pathname===`/toy/${slug}/` &&
+      !startUrl.username && !startUrl.password && !startUrl.hash &&
+      Date.parse(manifest.observedAt)>=Date.parse(document.observedAt) &&
+      Date.parse(image.observedAt)>=Date.parse(manifest.observedAt);
+    const filename=cover.imageUrl.split('/').at(-1);
     if (!slug || cover.sourceRole!=='project-publication' || record.usage!=='source-only' ||
         source.id!==record.id || source.earlierEvidence?.path!==record.evidence.path ||
         source.earlierEvidence.sha256!==record.evidence.sha256 ||
         document.url!==record.url || document.finalUrl!==record.url || document.title!==cover.title ||
         document.httpStatus!==cover.httpStatus || document.observedAt!==cover.observedAt ||
         !/^[1-9]\d*$/.test(document.toyId) || !Number.isSafeInteger(document.publisherId) || document.publisherId<=0 ||
-        declaration?.selector!=='.toy-rail__icon' || declaration.secondSelector!=='.toy-toyrow__icon' ||
+        !(railIcon || manifestIcon) ||
         declaration.statement!==`window.__TOY_META__={toy_id:${document.toyId},author_mid:${document.publisherId}};` ||
         declaration.url!==cover.imageUrl || declaration.secondUrl!==cover.imageUrl ||
         !cover.imageUrl.startsWith(`https://i0.hdslb.com/bfs/static/toy/app/${slug}/`) ||
-        !/^icon_[1-9]\d*_upload\.png$/.test(cover.imageUrl.split('/').at(-1)) ||
+        !(railIcon ? /^icon_[1-9]\d*_upload\.png$/.test(filename) : /^icon_[1-9]\d*_upload\.(?:png|jpe?g)$/.test(filename)) ||
         image.finalUrl!==cover.imageUrl || image.httpStatus!==cover.imageHttpStatus || image.observedAt!==cover.imageObservedAt ||
         image.width!==cover.width || image.height!==cover.height || !video || video.bvid!==demo.bvid ||
         video.publisher!==record.publisher || !record.relations.some(link=>link.role==='uploader-demonstration' && link.url===video.url) ||

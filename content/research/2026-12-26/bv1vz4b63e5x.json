@@ -1,0 +1,48 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1VZ4b63E5X/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1VZ4b63E5X",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T09:34:33.050Z",
+  "scope": "Official public metadata, publisher, title, description credits and declared cover checked in isolated headless Chrome. No audiovisual stream was requested. Reuse of third-party artwork, music and recordings remains subject to the corresponding terms.",
+  "sourceSha256": "4c4ac50c095b10e314471879722ad1b67e2077c427ed4c3476670624aa3405f3",
+  "descriptionSha256": "34e946f405e33f5ad99bad945dd81a9d90332258c0bdbcd83148358bef562455",
+  "metadata": {
+    "bvid": "BV1VZ4b63E5X",
+    "title": "【第一集】当世界只剩风声，大肥鱼想起你说过的话，出发了｜落幕后的四季鲸歌",
+    "owner": {
+      "mid": 2015579,
+      "name": "樱华辉月"
+    },
+    "pubdate": 1793874258,
+    "duration": 141
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/1cb8b340287bbb9b5812737b10d502044e123c5a.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T09:34:33.322Z",
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "bytes": 374273,
+    "sha256": "04e0f02aa88ad4e529e3b70eccf185f88da6cc8758fee80fc54918e9816a356d"
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "樱华辉月",
+      "url": "https://space.bilibili.com/2015579"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "旅途愉快【合集】| 四季鲸歌",
+      "url": "https://space.bilibili.com/2015579/lists/9520846?type=season"
+    }
+  ],
+  "creatorPlaylist": {
+    "id": 9520846,
+    "mid": 2015579,
+    "title": "旅途愉快【合集】| 四季鲸歌"
+  }
+}

@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-26 · Creator sources for Whale Song, Keeping AI Pets and browser games
+
+Added the other seven entries in 樱华辉月’s Whale Song Through Four Seasons. The creator playlist contains the compilation, episodes 1–6 and the finale. The earlier episode 4 upload has its own record. Added seven Keeping AI Pets uploads and linked all 36 entries listed in 中分_背带裤’s playlist, in the creator’s order. Also completed the three shorts in 以尘动画’s Fat Fish playlist and checked 蓝色屑肥鱼’s Fat Fish’s Tipsy Truths trailer playlist. [Creator sources](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#yinghua-whale-song-four-seasons-playlist)
+
+Added 24 videos, four creator playlists, three original releases or announcements and two browser games. Verified 33 cover or icon links. The full ranking now lists 3,028 videos and none were due for a scheduled likes recheck that day. Original covers for four older uploads remain pending. The new cover and icon links point to their sources while permission to republish each image is still unverified. [Source review](../content/research/2026-12-26/series-and-interactive-source-review.json) · [Likes snapshot](../content/research/2026-12-26/bilibili-cumulative-likes-december-26-series-and-toys.json)
+
 ### 2026-12-26 · Whale Girl pet artwork sources and usage terms
 
 Added PC2005-cloud’s v0.4.14 release and both versions of its asset terms. C2006L’s desktop pet screenshot matches the pinned PC2005-cloud image byte for byte. The entry now credits that source and links the noncommercial terms. RYANFFY’s third-party notice describes 24 converted motions as MIT, while the upstream project points to CC BY-NC-SA 4.0. The entry links both notices. Item-specific permission for the three views is still unverified. [Upstream pet](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#pc2005-dsh-pet) · [Asset verification](../content/research/2026-12-26/dsh-whale-desktop-materials-and-licenses.json)

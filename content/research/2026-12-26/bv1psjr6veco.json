@@ -1,0 +1,38 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1psJR6VEco/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1psJR6VEco",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T09:33:31.020Z",
+  "scope": "Official public metadata, publisher, title, description credits and declared cover checked in isolated headless Chrome. No audiovisual stream was requested. Reuse of third-party artwork, music and recordings remains subject to the corresponding terms.",
+  "sourceSha256": "fc705e84d05ad1d37676833be1e441a20d7aa0f0f06f5b03b2c5cf12abf6d4ef",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "metadata": {
+    "bvid": "BV1psJR6VEco",
+    "title": "难道大肥鱼是吸血鬼",
+    "owner": {
+      "mid": 3546909220276444,
+      "name": "哦鲸鲸-"
+    },
+    "pubdate": 1792420025,
+    "duration": 11
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/9487baccd6601301085e5b040371f4e16a12b28b.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T09:33:34.185Z",
+    "width": 1080,
+    "height": 810,
+    "format": "jpeg",
+    "bytes": 164756,
+    "sha256": "877c695383552ae8811fed3b0c0869749d7283cbe32e61d38ece43e010289c08"
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "哦鲸鲸-",
+      "url": "https://space.bilibili.com/3546909220276444"
+    }
+  ]
+}

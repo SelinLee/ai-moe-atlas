@@ -1,0 +1,58 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1ojmdzREQQ/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ojmdzREQQ",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T09:33:06.103Z",
+  "scope": "Official public metadata, publisher, title, description credits and declared cover checked in isolated headless Chrome. No audiovisual stream was requested. Reuse of third-party artwork, music and recordings remains subject to the corresponding terms.",
+  "sourceSha256": "8a82431f2ef8e11e087611e64daaf5c03d9de21ef2b92ab272814bc1f457dcbf",
+  "descriptionSha256": "bf46935ef78ba4c8d5169b626f693dec253fe64ad3edbf71f1acca3e9002ff9d",
+  "metadata": {
+    "bvid": "BV1ojmdzREQQ",
+    "title": "家养ai:肥鱼骑士出击～【AI整活放映厅】",
+    "owner": {
+      "mid": 3706939525564443,
+      "name": "中分_背带裤"
+    },
+    "pubdate": 1797476138,
+    "duration": 107
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/7597d5a6e178cbd77ac5e1f400d0ed744d882b86.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T09:33:08.845Z",
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "bytes": 391267,
+    "sha256": "cc3928062588fc9971baf9a8aa0c80cda9271bd8f5fa4836fb0e4ce751341d51"
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "中分_背带裤",
+      "url": "https://space.bilibili.com/3706939525564443"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "这个刀子真甜",
+      "url": "https://space.bilibili.com/23315338"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "家养ai",
+      "url": "https://space.bilibili.com/3706939525564443/lists/9514388?type=season"
+    }
+  ],
+  "creatorPlaylist": {
+    "id": 9514388,
+    "mid": 3706939525564443,
+    "title": "家养ai"
+  }
+}

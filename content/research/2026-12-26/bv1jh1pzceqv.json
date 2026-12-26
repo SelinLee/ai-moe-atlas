@@ -1,0 +1,58 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1JH1PzCEqV/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1JH1PzCEqV",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T09:35:12.687Z",
+  "scope": "Official public metadata, publisher, title, description credits and declared cover checked in isolated headless Chrome. No audiovisual stream was requested. Reuse of third-party artwork, music and recordings remains subject to the corresponding terms.",
+  "sourceSha256": "b047f0c15a3166a340f0d6a7c0cca60c48e6650d6bca59a338a3fae2e07ce87f",
+  "descriptionSha256": "d146842346623c0d5cce8bce1911a505be404084b0d4f7eb17877879a355b9f5",
+  "metadata": {
+    "bvid": "BV1JH1PzCEqV",
+    "title": "家养ai太花token了:6-10合集【AI整活放映厅】",
+    "owner": {
+      "mid": 3706939525564443,
+      "name": "中分_背带裤"
+    },
+    "pubdate": 1795828412,
+    "duration": 470
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/f3f955fd2f700dc5922c1a3ab0bab00916dabe7e.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T09:35:13.537Z",
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "bytes": 391838,
+    "sha256": "172b2a4b15c7bad492155aa2d038fa463e2ca55690b13e7c403a104c3f8cd28a"
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "中分_背带裤",
+      "url": "https://space.bilibili.com/3706939525564443"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "这个刀子真甜",
+      "url": "https://space.bilibili.com/23315338"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "家养ai",
+      "url": "https://space.bilibili.com/3706939525564443/lists/9514388?type=season"
+    }
+  ],
+  "creatorPlaylist": {
+    "id": 9514388,
+    "mid": 3706939525564443,
+    "title": "家养ai"
+  }
+}

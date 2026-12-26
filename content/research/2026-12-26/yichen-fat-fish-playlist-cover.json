@@ -1,0 +1,50 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "yichen-fat-fish-playlist",
+      "publication": "https://space.bilibili.com/3537113752537503/lists/9839994?type=season",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-26/yichen-fat-fish-playlist.json",
+        "sha256": "b75b2ea7ce92eca1db725f895495880c33bab59ef6a1594d0cae420b210673b8",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1A7Uiz7E29",
+        "bvid": "BV1A7Uiz7E29",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-26T09:33:40.844Z",
+        "sha256": "0afbc46fbaeb96c742ec1923b6155c86a1cae9a811a8d6e9fc5ba347a2cc253f",
+        "meta": {
+          "mid": 3537113752537503,
+          "season_id": 9839994,
+          "title": "大肥鱼",
+          "cover": "https://archive.biliimg.com/bfs/archive/3a1fccff058eb142094c1cc67389e68eb26956f9.jpg",
+          "total": 3
+        },
+        "members": [
+          "BV1LBnb6aERV",
+          "BV1aU1kzzEPU",
+          "BV1A7Uiz7E29"
+        ]
+      },
+      "image": {
+        "url": "https://archive.biliimg.com/bfs/archive/3a1fccff058eb142094c1cc67389e68eb26956f9.jpg",
+        "finalUrl": "https://archive.biliimg.com/bfs/archive/3a1fccff058eb142094c1cc67389e68eb26956f9.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-26T09:34:53.744Z",
+        "sha256": "3950d9adbcec69b76075885094120a14be28df50efec8e467947f9ef2cf70968",
+        "sha1": "3a1fccff058eb142094c1cc67389e68eb26956f9",
+        "width": 1001,
+        "height": 563,
+        "format": "jpeg",
+        "bytes": 101759
+      },
+      "sourceUrl": "https://space.bilibili.com/3537113752537503/lists/9839994?type=season",
+      "kind": "bilibili-season-cover",
+      "publisher": "以尘动画"
+    }
+  ]
+}

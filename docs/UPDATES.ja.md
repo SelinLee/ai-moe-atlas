@@ -4,6 +4,12 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-26 · 四季のクジラの歌、家で AI を飼う、ブラウザーゲームの出典
+
+樱华辉月 の「四季のクジラの歌」に残り7件を追加した。作者のプレイリストには総集編、第1～6話、最終話が並び、第4話の初期投稿も個別の記録を残している。中分_背带裤 の「家で AI を飼う」から7件を追加し、公開プレイリストの36件を作者順に案内。以尘动画 の短編3作と、蓝色屑肥鱼 の酔いどれゲームの予告集も確認した。[作者の出典一覧](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#yinghua-whale-song-four-seasons-playlist)
+
+二次創作24件、作者のプレイリスト4件、原作または公開告知3件、ブラウザーゲーム2件を追加し、カバーとアイコンの出典リンクを計33件確認した。ランキングは3,028件。当日の定期再確認の対象は0件で、旧投稿4件の元カバーは確認待ち。新たに追加した画像は出典にリンクし、個別の転載許諾は引き続き確認する。[出典の確認記録](../content/research/2026-12-26/series-and-interactive-source-review.json) · [いいねの記録](../content/research/2026-12-26/bilibili-cumulative-likes-december-26-series-and-toys.json)
+
 ### 2026-12-26 · クジラ娘ペットの素材の出典と利用条件
 
 PC2005-cloud の v0.4.14 配布ページと新旧の素材利用条件を追加した。C2006L のスクリーンショットは PC2005-cloud の固定版とバイト単位で一致。元画像の出典と非商用条件を追記した。RYANFFY の第三者素材の声明は変換した24種類の動作を MIT とし、上流は CC BY-NC-SA 4.0 を案内している。両方の声明を掲載し、三面図の個別転載許諾は確認待ち。[上流のペット](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#pc2005-dsh-pet) · [素材の確認記録](../content/research/2026-12-26/dsh-whale-desktop-materials-and-licenses.json)

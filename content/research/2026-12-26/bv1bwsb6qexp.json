@@ -1,0 +1,53 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1BWsB6qExp/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1BWsB6qExp",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T09:35:09.084Z",
+  "scope": "Official public metadata, publisher, title, description credits and declared cover checked in isolated headless Chrome. No audiovisual stream was requested. Reuse of third-party artwork, music and recordings remains subject to the corresponding terms.",
+  "sourceSha256": "b70b3a3824c2bb21b94b3f203881309bbe3ab8146c0ba231530a81a85c7410fa",
+  "descriptionSha256": "8d300424336505673a66754883361d28c2e4c0dc678e2eab48e0a4c639176005",
+  "metadata": {
+    "bvid": "BV1BWsB6qExp",
+    "title": "家养ai太花token了:小克，超进化吧！",
+    "owner": {
+      "mid": 3706939525564443,
+      "name": "中分_背带裤"
+    },
+    "pubdate": 1795148175,
+    "duration": 64
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/aa5827ec1ae2a30186816e01a54fa036da2719f8.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T09:35:09.258Z",
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "bytes": 391345,
+    "sha256": "efc374720254bc3f5078dbe948e41707de25aff9d1f2d424555369cba5ae0727"
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "中分_背带裤",
+      "url": "https://space.bilibili.com/3706939525564443"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "家养ai",
+      "url": "https://space.bilibili.com/3706939525564443/lists/9514388?type=season"
+    }
+  ],
+  "creatorPlaylist": {
+    "id": 9514388,
+    "mid": 3706939525564443,
+    "title": "家养ai"
+  }
+}

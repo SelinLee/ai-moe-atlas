@@ -1,0 +1,55 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "yinghua-whale-song-four-seasons-playlist",
+      "publication": "https://space.bilibili.com/2015579/lists/9520846?type=season",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-26/yinghua-whale-song-four-seasons-playlist.json",
+        "sha256": "45a869d81f9d1fab8282e0429b6d5afaaccb9a9a85cb9467c2b5dcb6f1a623e8",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1JGyZzxEeA",
+        "bvid": "BV1JGyZzxEeA",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-26T09:32:34.399Z",
+        "sha256": "0210927350c40c6da6ac2bd507c60d2c5560d67825c1b563b83402cad59c933e",
+        "meta": {
+          "mid": 2015579,
+          "season_id": 9520846,
+          "title": "旅途愉快【合集】| 四季鲸歌",
+          "cover": "https://archive.biliimg.com/bfs/archive/9a6a05dae1379575f4891b84589116d9ce71333d.jpg",
+          "total": 8
+        },
+        "members": [
+          "BV1px1kzsEde",
+          "BV1VZ4b63E5X",
+          "BV1hD4p6DE7V",
+          "BV1g3Wf6VEqx",
+          "BV1JGyZzxEeA",
+          "BV1yAyZzaEpS",
+          "BV1Pq1tzDEUM",
+          "BV1Vz1BzFELh"
+        ]
+      },
+      "image": {
+        "url": "https://archive.biliimg.com/bfs/archive/9a6a05dae1379575f4891b84589116d9ce71333d.jpg",
+        "finalUrl": "https://archive.biliimg.com/bfs/archive/9a6a05dae1379575f4891b84589116d9ce71333d.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-26T09:35:12.460Z",
+        "sha256": "d31712c04cf2beb3bc3b3f643410f274bf5e744066951ccbefe4410c13f61833",
+        "sha1": "9a6a05dae1379575f4891b84589116d9ce71333d",
+        "width": 3840,
+        "height": 2160,
+        "format": "jpeg",
+        "bytes": 642999
+      },
+      "sourceUrl": "https://space.bilibili.com/2015579/lists/9520846?type=season",
+      "kind": "bilibili-season-cover",
+      "publisher": "樱华辉月"
+    }
+  ]
+}

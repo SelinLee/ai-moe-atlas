@@ -1,0 +1,53 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1K8WY6NEST/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1K8WY6NEST",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T09:35:05.524Z",
+  "scope": "Official public metadata, publisher, title, description credits and declared cover checked in isolated headless Chrome. No audiovisual stream was requested. Reuse of third-party artwork, music and recordings remains subject to the corresponding terms.",
+  "sourceSha256": "f813328da2130658046341252bc76664d7e9f3a37fa29b49bef78061f6a3d0a5",
+  "descriptionSha256": "1873e9e022669301c7f7227d6e42ad5eac82521fbe3bef3b5e62886f65a37e73",
+  "metadata": {
+    "bvid": "BV1K8WY6NEST",
+    "title": "家养ai太花token了:变小后又省token又好玩",
+    "owner": {
+      "mid": 3706939525564443,
+      "name": "中分_背带裤"
+    },
+    "pubdate": 1794533980,
+    "duration": 111
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/fda90c0771db14b6fa6fbf15491c3ddd5c1f5ce0.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T09:35:07.958Z",
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "bytes": 449350,
+    "sha256": "f8aaa729d58b270c999f23a3f94b93fb425699c078a4d9c635383a54d416456d"
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "中分_背带裤",
+      "url": "https://space.bilibili.com/3706939525564443"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "这个刀子真甜",
+      "url": "https://space.bilibili.com/23315338"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "家养ai",
+      "url": "https://space.bilibili.com/3706939525564443/lists/9514388?type=season"
+    }
+  ],
+  "creatorPlaylist": {
+    "id": 9514388,
+    "mid": 3706939525564443,
+    "title": "家养ai"
+  }
+}

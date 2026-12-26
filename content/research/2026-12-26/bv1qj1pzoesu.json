@@ -1,0 +1,58 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1qJ1pzoESu/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1qJ1pzoESu",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T09:35:10.017Z",
+  "scope": "Official public metadata, publisher, title, description credits and declared cover checked in isolated headless Chrome. No audiovisual stream was requested. Reuse of third-party artwork, music and recordings remains subject to the corresponding terms.",
+  "sourceSha256": "13b6e4de5389b19af7c5d611d1a37d78dbceb324c1172b7af7fa08d28b589919",
+  "descriptionSha256": "0610a9ae48790e7d192ff1fc7c31c32a3148be6254566a9acb2df270a7c0665b",
+  "metadata": {
+    "bvid": "BV1qJ1pzoESu",
+    "title": "家养ai太花token了:为了不被量化，发挥满血模型的性能吧！",
+    "owner": {
+      "mid": 3706939525564443,
+      "name": "中分_背带裤"
+    },
+    "pubdate": 1795746677,
+    "duration": 128
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/ffb9802495ff9f8746b56dd2c0795c0dace20d40.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T09:35:11.933Z",
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "bytes": 352617,
+    "sha256": "cdfe2846b7db179aa9cf854f88b4ef59b044ae9cf9682b474e17ccec4f892b81"
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "中分_背带裤",
+      "url": "https://space.bilibili.com/3706939525564443"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "这个刀子真甜",
+      "url": "https://space.bilibili.com/23315338"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "家养ai",
+      "url": "https://space.bilibili.com/3706939525564443/lists/9514388?type=season"
+    }
+  ],
+  "creatorPlaylist": {
+    "id": 9514388,
+    "mid": 3706939525564443,
+    "title": "家养ai"
+  }
+}

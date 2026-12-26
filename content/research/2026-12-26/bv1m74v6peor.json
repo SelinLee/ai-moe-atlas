@@ -1,0 +1,43 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1M74V6pEor/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1M74V6pEor",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T09:33:14.267Z",
+  "scope": "Official public metadata, publisher, title, description credits and declared cover checked in isolated headless Chrome. No audiovisual stream was requested. Reuse of third-party artwork, music and recordings remains subject to the corresponding terms.",
+  "sourceSha256": "c7f7c6d61d4dc4e56d0fcc6f42d954e52073ca2539c7390a5f52908c34732e68",
+  "descriptionSha256": "d0c36560c247323cfe22652982d76fcd6f5f06a7d5d1734f5903556fe47e51b2",
+  "metadata": {
+    "bvid": "BV1M74V6pEor",
+    "title": "《绝区零》大肥鱼角色PV｜拜托了，大肥鱼大人！",
+    "owner": {
+      "mid": 384256475,
+      "name": "忍者-小黑"
+    },
+    "pubdate": 1794002400,
+    "duration": 185
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/9fe7f9273eff32ac31cb01ae7686f87d1231653d.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T09:33:14.776Z",
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "bytes": 214816,
+    "sha256": "b2060ea66161874977c471bd90eab2681356e15af00e87389c792ae569a84aff"
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "忍者-小黑",
+      "url": "https://space.bilibili.com/384256475"
+    },
+    {
+      "role": "uploader-cited-original",
+      "title": "绝区零 · 艾莲角色 PV",
+      "url": "https://www.bilibili.com/video/BV1MH4y1w7pT/"
+    }
+  ]
+}

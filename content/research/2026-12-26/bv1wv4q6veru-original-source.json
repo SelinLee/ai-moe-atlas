@@ -1,0 +1,53 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1wV4q6VEru/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wV4q6VEru",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T09:32:39.436Z",
+  "sourceSha256": "d7b94f5f4c3645bdd13ab76e2f41d19d7e31b53fd0a1c1d292f9c3c00c245fe3",
+  "descriptionSha256": "4920de0e37cefe14009fc1a959431c8a0e59d88b413fb377733fa86701523ebd",
+  "metadata": {
+    "bvid": "BV1wV4q6VEru",
+    "title": "【满血版！】手机里的DSH-pet大肥鱼桌宠！内置106个动作、语音生成、工作陪伴，物理触碰",
+    "owner": {
+      "mid": 3747537374677878,
+      "name": "哆啦科技小屋"
+    },
+    "pubdate": 1793965490,
+    "duration": 152
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/2f2750068d15995e3184f991ef3db8b64c17e9ad.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T09:32:40.306Z",
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "bytes": 468152,
+    "sha256": "bbd8f5e38758e797f2be3d8a67a723572e12f2807c92a18327bd8424ad13622d"
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "哆啦科技小屋",
+      "url": "https://space.bilibili.com/3747537374677878"
+    },
+    {
+      "role": "uploader-documentation",
+      "title": "哆啦科技小屋 · DSH Go / DSH-pet",
+      "url": "https://www.kdocs.cn/l/caiaAWwtyP0g"
+    },
+    {
+      "role": "upstream-project",
+      "title": "PC2005-cloud · dsh-pet",
+      "url": "https://github.com/PC2005-cloud/dsh-pet"
+    },
+    {
+      "role": "upstream-animation-terms",
+      "title": "PC2005-cloud · 素材使用说明",
+      "url": "https://github.com/PC2005-cloud/dsh-pet/blob/41adc398ee51c7cd966e01f8d97a906c7a363199/README.md#许可"
+    }
+  ],
+  "scope": "Official public metadata, publisher, title, description credits and declared cover checked in isolated headless Chrome. No audiovisual stream was requested. Reuse of third-party artwork, music and recordings remains subject to the corresponding terms."
+}

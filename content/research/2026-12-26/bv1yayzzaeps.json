@@ -1,0 +1,58 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1yAyZzaEpS/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yAyZzaEpS",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T09:34:36.717Z",
+  "scope": "Official public metadata, publisher, title, description credits and declared cover checked in isolated headless Chrome. No audiovisual stream was requested. Reuse of third-party artwork, music and recordings remains subject to the corresponding terms.",
+  "sourceSha256": "c67d3c8fab5c43e84ec99dcc895597505f2908ca3febdf370173ce194510e7af",
+  "descriptionSha256": "654924e17b157e186163861e8dfe0355400027fa8e66bca27caa763824e92627",
+  "metadata": {
+    "bvid": "BV1yAyZzaEpS",
+    "title": "【第五集】当世界只剩风声，她们终于等来了深空的回响",
+    "owner": {
+      "mid": 2015579,
+      "name": "樱华辉月"
+    },
+    "pubdate": 1795663500,
+    "duration": 234
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/cd511f7b54dca1f0515d80e7cfd8a1818f19a684.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T09:34:39.160Z",
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "bytes": 330616,
+    "sha256": "d67cf8cbd29476d8c5e68220c55826e186cacd21515c528adacbeeb00e6f4d22"
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "樱华辉月",
+      "url": "https://space.bilibili.com/2015579"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "邦多利素世",
+      "url": "https://space.bilibili.com/3546863001143933"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "旅途愉快【合集】| 四季鲸歌",
+      "url": "https://space.bilibili.com/2015579/lists/9520846?type=season"
+    }
+  ],
+  "creatorPlaylist": {
+    "id": 9520846,
+    "mid": 2015579,
+    "title": "旅途愉快【合集】| 四季鲸歌"
+  }
+}

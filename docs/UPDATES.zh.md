@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-26 · 四季鲸歌、家养 AI 和互动作品的作者出处
+
+补齐樱华辉月《四季鲸歌》其余 7 条投稿，作者合集含总集版、第 1–6 集和结局，第四集早期版仍有单独的投稿记录。中分_背带裤《家养 AI》补收 7 条，另按作者顺序链接合集公开列出的 36 条投稿。同步补全以尘动画《大肥鱼》三篇和蓝色屑肥鱼《肥鱼女神的酒诡》演示合集。[作者出处目录](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#yinghua-whale-song-four-seasons-playlist)
+
+新增 24 条二创、4 个作者合集、3 条原作或发布说明和 2 个试玩项目，共核对 33 个公开封面或图标入口。二创全榜增至 3,028 条，当日无到期复查。另有 4 条旧投稿的原封面仍待补。本批封面和图标提供出处链接，逐件转载许可待核。[出处核验](../content/research/2026-12-26/series-and-interactive-source-review.json) · [点赞快照](../content/research/2026-12-26/bilibili-cumulative-likes-december-26-series-and-toys.json)
+
 ### 2026-12-26 · 鲸鱼娘桌宠的图件出处与使用说明
 
 补齐 PC2005-cloud 的 v0.4.14 发行入口与新旧两版素材说明。C2006L 的桌宠截图与 PC2005-cloud 的固定版原图完全一致，已补上原图出处及非商用条件。RYANFFY 的第三方声明将 24 组转换动作标为 MIT，上游另指向 CC BY-NC-SA 4.0，条目并列两份声明，三视图的逐件转载许可仍待核。[上游桌宠](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#pc2005-dsh-pet) · [逐件核验](../content/research/2026-12-26/dsh-whale-desktop-materials-and-licenses.json)

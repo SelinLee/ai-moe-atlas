@@ -1,0 +1,53 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1JvSAzSEPe/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1JvSAzSEPe",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T09:34:43.226Z",
+  "scope": "Official public metadata, publisher, title, description credits and declared cover checked in isolated headless Chrome. No audiovisual stream was requested. Reuse of third-party artwork, music and recordings remains subject to the corresponding terms.",
+  "sourceSha256": "58b2d081f131ce7d62b73dcf9a7b5b5f77be2a161efdfaae7e4e18306c1096d8",
+  "descriptionSha256": "4bd63b0dbff0470650a171a238045836e50b79715c8dde75ea016fbd5a55c01b",
+  "metadata": {
+    "bvid": "BV1JvSAzSEPe",
+    "title": "b站就能玩到的：肥鱼女神的酒诡【竖屏版】",
+    "owner": {
+      "mid": 11677861,
+      "name": "蓝色屑肥鱼"
+    },
+    "pubdate": 1797866116,
+    "duration": 70
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/c66742619736157e0081c67209d07f71eae9578d.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T09:34:43.490Z",
+    "width": 1672,
+    "height": 940,
+    "format": "jpeg",
+    "bytes": 166995,
+    "sha256": "6defa344a72f10f0256b0e1ec882687e424f48bff27d2287bbe9f3d37eaac344"
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "蓝色屑肥鱼",
+      "url": "https://space.bilibili.com/11677861"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "肥鱼女神的酒诡",
+      "url": "https://space.bilibili.com/11677861/lists/9864941?type=season"
+    },
+    {
+      "role": "creator-project",
+      "title": "肥鱼女神的酒诡 · 雪夜温泉篇",
+      "url": "https://www.bilibili.com/toy/feiyu-jiugui/index.html"
+    }
+  ],
+  "creatorPlaylist": {
+    "id": 9864941,
+    "mid": 11677861,
+    "title": "肥鱼女神的酒诡"
+  }
+}

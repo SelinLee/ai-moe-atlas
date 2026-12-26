@@ -1,0 +1,43 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1aP1MzrE8K/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1aP1MzrE8K",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T09:32:54.746Z",
+  "scope": "Official public metadata, publisher, title, description credits and declared cover checked in isolated headless Chrome. No audiovisual stream was requested. Reuse of third-party artwork, music and recordings remains subject to the corresponding terms.",
+  "sourceSha256": "9f23ca70b951fb119a0640ceb1fee17cba792ff2155fe1e2bd603f37e5e092dd",
+  "descriptionSha256": "5b70b4fdf9eb059efb6f87f3e831fcea7c45e20eed340264c3e03d1142aa17ed",
+  "metadata": {
+    "bvid": "BV1aP1MzrE8K",
+    "title": "把AI娘做成真人在线pvp模拟市场？还真跑了5个财年，点击即玩！【B站AI无限竞技场】",
+    "owner": {
+      "mid": 21854546,
+      "name": "中野いちろう"
+    },
+    "pubdate": 1795852162,
+    "duration": 70
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/d4c3f7a7d69f537549baf513b106f9a39bf3e7c3.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T09:33:05.183Z",
+    "width": 1672,
+    "height": 940,
+    "format": "jpeg",
+    "bytes": 360486,
+    "sha256": "ba623b430af9c4404fada04843e09bed8484b0ee0777791242f375a76f903746"
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "中野いちろう",
+      "url": "https://space.bilibili.com/21854546"
+    },
+    {
+      "role": "creator-project",
+      "title": "AI 娘股东竞技场 · 网页试玩",
+      "url": "https://www.bilibili.com/toy/ai-shareholder-arena/index.html"
+    }
+  ]
+}

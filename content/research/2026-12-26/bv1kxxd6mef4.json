@@ -1,0 +1,58 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1kxxD6mEf4/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kxxD6mEf4",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T09:34:56.494Z",
+  "scope": "Official public metadata, publisher, title, description credits and declared cover checked in isolated headless Chrome. No audiovisual stream was requested. Reuse of third-party artwork, music and recordings remains subject to the corresponding terms.",
+  "sourceSha256": "e8fa4e59716e746878d000fe0fdb4820ad1d501251bb2ed1b333c2e771d2973b",
+  "descriptionSha256": "695da0f00c0f14fb7faebbdc938ae625953762203cbe980ee55b78ba1099fe87",
+  "metadata": {
+    "bvid": "BV1kxxD6mEf4",
+    "title": "家养ai太花token啦:巨能吃的蓝色大肥鱼",
+    "owner": {
+      "mid": 3706939525564443,
+      "name": "中分_背带裤"
+    },
+    "pubdate": 1793754437,
+    "duration": 90
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/cc55eac2a8460313b6aeac2fca114937138db979.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T09:35:00.466Z",
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "bytes": 393766,
+    "sha256": "9e79b64caf5b80dacb36d5d5976d3ee33672983048633c1b22c676d7e775777c"
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "中分_背带裤",
+      "url": "https://space.bilibili.com/3706939525564443"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "这个刀子真甜",
+      "url": "https://space.bilibili.com/23315338"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "家养ai",
+      "url": "https://space.bilibili.com/3706939525564443/lists/9514388?type=season"
+    }
+  ],
+  "creatorPlaylist": {
+    "id": 9514388,
+    "mid": 3706939525564443,
+    "title": "家养ai"
+  }
+}

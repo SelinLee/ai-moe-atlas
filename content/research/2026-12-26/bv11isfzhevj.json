@@ -1,0 +1,53 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV11iSFzHEvj/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV11iSFzHEvj",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T09:32:45.745Z",
+  "scope": "Official public metadata, publisher, title, description credits and declared cover checked in isolated headless Chrome. No audiovisual stream was requested. Reuse of third-party artwork, music and recordings remains subject to the corresponding terms.",
+  "sourceSha256": "c3c87b920debb5ac3f98642dc44e8934c7e166fc86babdba3ef925ad2f8584f7",
+  "descriptionSha256": "17b059afdb0acf485f93b6a15e9b8031b91206f5aa0c24effffee0206b01a2e2",
+  "metadata": {
+    "bvid": "BV11iSFzHEvj",
+    "title": "b站就能玩到的：肥鱼女神的酒诡【B站AI创造公开赛】",
+    "owner": {
+      "mid": 11677861,
+      "name": "蓝色屑肥鱼"
+    },
+    "pubdate": 1797862975,
+    "duration": 70
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/c66742619736157e0081c67209d07f71eae9578d.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T09:32:52.134Z",
+    "width": 1672,
+    "height": 940,
+    "format": "jpeg",
+    "bytes": 166995,
+    "sha256": "6defa344a72f10f0256b0e1ec882687e424f48bff27d2287bbe9f3d37eaac344"
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "蓝色屑肥鱼",
+      "url": "https://space.bilibili.com/11677861"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "肥鱼女神的酒诡",
+      "url": "https://space.bilibili.com/11677861/lists/9864941?type=season"
+    },
+    {
+      "role": "creator-project",
+      "title": "肥鱼女神的酒诡 · 雪夜温泉篇",
+      "url": "https://www.bilibili.com/toy/feiyu-jiugui/index.html"
+    }
+  ],
+  "creatorPlaylist": {
+    "id": 9864941,
+    "mid": 11677861,
+    "title": "肥鱼女神的酒诡"
+  }
+}

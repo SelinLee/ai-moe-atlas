@@ -1,0 +1,48 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1Pgha6yE9L/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Pgha6yE9L",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T09:33:44.968Z",
+  "sourceSha256": "22f846d73a887b8d4d5d4208044f388fec463f58e32e11b7804d3bafa7b17fba",
+  "descriptionSha256": "9145391fe91b767e09ab59fcd5e09241badd54313c5c8696ff7a78afff71ebe3",
+  "metadata": {
+    "bvid": "BV1Pgha6yE9L",
+    "title": "以防你不知道搜索蓝色大肥鱼就能打开AI娘表情包网站，收获一堆表情包和梗图",
+    "owner": {
+      "mid": 69180811,
+      "name": "黑猫勇者"
+    },
+    "pubdate": 1789920600,
+    "duration": 43
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/4d59d993ea5a7812c248fcf3d9129da292e21dd6.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T09:33:45.055Z",
+    "width": 1080,
+    "height": 607,
+    "format": "jpeg",
+    "bytes": 48876,
+    "sha256": "8ed38ae56dd8ed0c67298e9dbfd10d9cf8bd6abac4de72d24cdfc06ae452f4cf"
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "黑猫勇者",
+      "url": "https://space.bilibili.com/69180811"
+    },
+    {
+      "role": "credited-designer",
+      "title": "镜花Mirror",
+      "url": "https://space.bilibili.com/321480847"
+    },
+    {
+      "role": "publisher-site",
+      "title": "蓝色大肥鱼",
+      "url": "https://xn--pssy23gqgbz2d718b.com/"
+    }
+  ],
+  "scope": "Official public metadata, publisher, title, description credits and declared cover checked in isolated headless Chrome. No audiovisual stream was requested. Reuse of third-party artwork, music and recordings remains subject to the corresponding terms."
+}

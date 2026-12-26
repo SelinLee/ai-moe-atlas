@@ -1,0 +1,48 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV15i17zrE9W/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV15i17zrE9W",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T09:33:16.775Z",
+  "scope": "Official public metadata, publisher, title, description credits and declared cover checked in isolated headless Chrome. No audiovisual stream was requested. Reuse of third-party artwork, music and recordings remains subject to the corresponding terms.",
+  "sourceSha256": "919bc5a5dd407ad914ec457810b320a23a7c99b583148f0f4c3a1a6199e5c967",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "metadata": {
+    "bvid": "BV15i17zrE9W",
+    "title": "当你去不同的AI娘家留宿#Claude #GPT #DeepSeek #grok #AI拟人",
+    "owner": {
+      "mid": 3706942998448143,
+      "name": "AI小喵喵_"
+    },
+    "pubdate": 1795690586,
+    "duration": 88
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/82b57448e57fdedf31593ccbd2afb076816a6a3c.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T09:33:16.876Z",
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "bytes": 321575,
+    "sha256": "e21bb44496568e87273681f539699ffc4b1612dfdbaa325b212bfdd90f64e533"
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "AI小喵喵_",
+      "url": "https://space.bilibili.com/3706942998448143"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "大肥鱼和她的朋友们",
+      "url": "https://space.bilibili.com/3706942998448143/lists/9380123?type=season"
+    }
+  ],
+  "creatorPlaylist": {
+    "id": 9380123,
+    "mid": 3706942998448143,
+    "title": "大肥鱼和她的朋友们"
+  }
+}

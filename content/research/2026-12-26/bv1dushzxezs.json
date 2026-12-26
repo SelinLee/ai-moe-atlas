@@ -1,0 +1,38 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1DUSHzXEzs/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1DUSHzXEzs",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T09:32:52.906Z",
+  "scope": "Official public metadata, publisher, title, description credits and declared cover checked in isolated headless Chrome. No audiovisual stream was requested. Reuse of third-party artwork, music and recordings remains subject to the corresponding terms.",
+  "sourceSha256": "db7813b23541d5cf3e4f44fbf5ad112e591dc4a928309fd5e168ff130ae3bc2e",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "metadata": {
+    "bvid": "BV1DUSHzXEzs",
+    "title": "Gemini Uranium 基米铀 高性能模型说的原来是 ……核能吗？ #AI #ai娘 #Gemini #Aicg #Krea2",
+    "owner": {
+      "mid": 439027463,
+      "name": "鲫鱼炸炸炸"
+    },
+    "pubdate": 1798048708,
+    "duration": 42
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/7a029d9f2b9c251bace90921dc0bd760b8babdfb.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T09:32:53.945Z",
+    "width": 1080,
+    "height": 607,
+    "format": "jpeg",
+    "bytes": 159157,
+    "sha256": "1fabe1765a7bf59542165b3f4c95af54281712961f1876111eab278750656d10"
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "鲫鱼炸炸炸",
+      "url": "https://space.bilibili.com/439027463"
+    }
+  ]
+}

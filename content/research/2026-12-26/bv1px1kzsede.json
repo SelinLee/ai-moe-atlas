@@ -1,0 +1,58 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1px1kzsEde/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1px1kzsEde",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T09:34:30.977Z",
+  "scope": "Official public metadata, publisher, title, description credits and declared cover checked in isolated headless Chrome. No audiovisual stream was requested. Reuse of third-party artwork, music and recordings remains subject to the corresponding terms.",
+  "sourceSha256": "034b0c693f82cf9cb6c92c0792d06a02f49a42f74ed9d894527b761007a9e2c1",
+  "descriptionSha256": "27755e672a399d1de127d0edb946c18d35648e24edc6c0eab799472c61fa06c0",
+  "metadata": {
+    "bvid": "BV1px1kzsEde",
+    "title": "【合集】大肥鱼旅途的终点——“欢迎回家”",
+    "owner": {
+      "mid": 2015579,
+      "name": "樱华辉月"
+    },
+    "pubdate": 1796281200,
+    "duration": 1325
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/727735bfa85133f25174ca28377632e678b7e483.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T09:34:32.223Z",
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "bytes": 276644,
+    "sha256": "f6c636d7cadae54d859eb99285b08f35ad62937a89350ddb61124188e76be9f6"
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "樱华辉月",
+      "url": "https://space.bilibili.com/2015579"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "邦多利素世",
+      "url": "https://space.bilibili.com/3546863001143933"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "旅途愉快【合集】| 四季鲸歌",
+      "url": "https://space.bilibili.com/2015579/lists/9520846?type=season"
+    }
+  ],
+  "creatorPlaylist": {
+    "id": 9520846,
+    "mid": 2015579,
+    "title": "旅途愉快【合集】| 四季鲸歌"
+  }
+}

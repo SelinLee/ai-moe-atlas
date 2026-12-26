@@ -1,0 +1,58 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1Vz1BzFELh/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Vz1BzFELh",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-26T09:34:41.537Z",
+  "scope": "Official public metadata, publisher, title, description credits and declared cover checked in isolated headless Chrome. No audiovisual stream was requested. Reuse of third-party artwork, music and recordings remains subject to the corresponding terms.",
+  "sourceSha256": "464061b7a37e4e734ea1e9de022862aa3e4304ac7f58f05f1e3c2dc8ce1a1b69",
+  "descriptionSha256": "7f8cd971b1d4f2e3ec04b6d67ed961b755ac417e4a308a1028bc6b3d6f3ee3ec",
+  "metadata": {
+    "bvid": "BV1Vz1BzFELh",
+    "title": "【大结局】旅途愉快，欢迎回家",
+    "owner": {
+      "mid": 2015579,
+      "name": "樱华辉月"
+    },
+    "pubdate": 1796187600,
+    "duration": 241
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/94a3d8fc999934b0b8136e41f8fa514ad857b265.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-26T09:34:42.408Z",
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "bytes": 287316,
+    "sha256": "d15ba94d76fa3e715ea91030d48b016f304d1e2f997077e2afedccdebbd5376e"
+  },
+  "credits": [
+    {
+      "role": "uploader-profile",
+      "title": "樱华辉月",
+      "url": "https://space.bilibili.com/2015579"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe",
+      "url": "https://space.bilibili.com/4168597"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "邦多利素世",
+      "url": "https://space.bilibili.com/3546863001143933"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "旅途愉快【合集】| 四季鲸歌",
+      "url": "https://space.bilibili.com/2015579/lists/9520846?type=season"
+    }
+  ],
+  "creatorPlaylist": {
+    "id": 9520846,
+    "mid": 2015579,
+    "title": "旅途愉快【合集】| 四季鲸歌"
+  }
+}
