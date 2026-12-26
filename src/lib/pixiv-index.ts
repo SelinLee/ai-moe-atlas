@@ -1,4 +1,5 @@
 import snapshot from '../../content/research/2026-12-26/zipzippipe-pixiv-index.json';
+import { portraitSources } from './family-portraits';
 import { path } from './paths';
 import { characters, characterIdentity } from './data';
 import { translate } from './whale-text';
@@ -16,7 +17,18 @@ type GalleryFile = {
 };
 type Album = {id:number; title:string; resource:string; url:string; pageCount:number; files:GalleryFile[]};
 export const galleryRoute = 'creators/zipzippipe/gallery/';
-export const gallery: Omit<typeof snapshot,'albums'> & {albums:Album[]} = snapshot;
+// Newly catalogued designs can be connected to a prior gallery by its exact
+// image digest without changing the historical index or granting full use.
+const supplement = new Map([...portraitSources.values()].flatMap(group =>
+  group.images.filter(file => file.post.startsWith('https://www.pixiv.net/artworks/') && file.kind === 'portrait')
+    .map(file => [file.sha256, group.characterId] as const)));
+export const gallery: Omit<typeof snapshot,'albums'> & {albums:Album[]} = {
+  ...snapshot, albums: snapshot.albums.map(album => ({
+    ...album, files: album.files.map((file: GalleryFile) => ({
+      ...file, characterId: file.characterId ?? supplement.get(file.sha256),
+    })),
+  })),
+};
 export function reviewedPortrait(file: GalleryFile) {
   if (!file.characterId || !file.asset || file.terms === 'source-only') return false;
   return useReview(file.characterId)?.artworks.some(a => a.assetId === file.asset && a.sha256 === file.sha256);

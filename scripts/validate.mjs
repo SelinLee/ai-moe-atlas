@@ -4,6 +4,7 @@ import { assertSource,sha256 } from './lib/policy.mjs';
 import { approvedAnimaAvatars } from './lib/animavn.mjs';
 import { assertUsageReview } from '../src/lib/usage-policy.mjs';
 import { assertAvatarExcerpts } from './lib/avatar-excerpts.mjs';
+import { assertCreatorDetails } from './lib/creator-details.mjs';
 import { assertCreatorOriginals, assertRepresentativeSources } from './lib/creator-originals.mjs';
 import { assertCandidateReport } from './lib/candidates.mjs';
 import { assertResources, assertResourceCollections, readEvidence, readInteractiveStars } from './lib/resources.mjs';
@@ -2208,6 +2209,8 @@ for(const song of songs){
 const entities=JSON.parse(await readFile('content/entities.json','utf8'));
 const baselines=JSON.parse(await readFile('content/baselines.json','utf8'));
 console.log('Validated',await assertAvatarExcerpts(creatorSnapshot,reviews,baselines),'credited avatar details.');
+const portraits = JSON.parse(await readFile('content/research/2026-12-26/family-portraits.json', 'utf8'));
+console.log('Validated', await assertCreatorDetails(portraits, reviews, chars, baselines), 'details based on the artist’s general statement.');
 // Parse every content JSON, including unpublished research and candidate records.
 for(const file of await readdir('content',{recursive:true}))if(file.endsWith('.json'))JSON.parse(await readFile(`content/${file}`,'utf8'));
 const sources=await Promise.all((await readdir('content/sources')).filter(f=>f.endsWith('.json')).map(async f=>JSON.parse(await readFile(`content/sources/${f}`,'utf8'))));

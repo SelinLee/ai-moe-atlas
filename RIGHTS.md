@@ -27,6 +27,30 @@ MIT は本プロジェクトが作成したコード・スクリプト・説明�
 
 [CC BY-NC-SA 4.0 deed / 许可概要 / ライセンス概要](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
+## ZipZipPipe · 头像局部 / Avatar details / アイコンの一部
+
+依据[作者在视频简介中的总体二创说明](https://www.bilibili.com/video/BV1bARXBYEZz/)，本站仅在非商业图鉴中展示这 14 款署名头像局部。这条说明早于这些原帖，未见作者逐图另授转载许可。整图留在作者平台，不纳入素材包。本站不替作者授权他人复用。 [ZipZipPipe · 14 款署名头像局部](docs/BASELINES.zh.md#zipzippipe-details)
+
+The atlas relies on [the artist’s general statement about derivatives](https://www.bilibili.com/video/BV1bARXBYEZz/) for noncommercial display of these 14 credited details. The statement predates the posts. We found no separate repost license for the individual images. Full images remain on the artist’s platforms. These details are excluded from packs and carry no sublicense from the atlas. [ZipZipPipe · 14 credited avatar details](docs/BASELINES.en.md#zipzippipe-details)
+
+[作者の動画説明欄にある二次創作全般に関する説明](https://www.bilibili.com/video/BV1bARXBYEZz/)に基づき、非営利の図鑑でこの14点を作者名付きで部分掲載します。説明は各作品の公開より前のもので、個別の転載許諾は未確認です。全体は作者のページでご覧ください。素材集への収録や再許諾は行いません。 [ZipZipPipe · 作者名付きのアイコン14点](docs/BASELINES.ja.md#zipzippipe-details)
+
+## DALL·E 3 / GPT-OSS 120B · 自画像 / Self-portraits / 自画像
+
+[DALL·E 3](https://commons.wikimedia.org/w/index.php?title=File:DALL%C2%B7E%27s_self-portrait_(2024).jpg&oldid=938858977) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [GPT-OSS 120B](https://github.com/museumofmodels/collection/blob/465dd66ff0fd8d100b3d3e95703a63875414eea9/data/answers/self-portrait-svg.jsonl#L91) · [Museum of Models 1.8.0](https://doi.org/10.5281/zenodo.24115617) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+Perquirius 通过 ChatGPT 使用 DALL·E 3 生成并发布《DALL·E 自画像》（2024）。本图及本站的缩放、转格式版本按 CC BY-SA 4.0 提供。转载需署名、附许可链接并注明改动，改编作品须按相同或兼容的许可共享。仅适用于这幅自画像。
+
+Museum of Models 数据集 1.8.0（2026），DOI 10.5281/zenodo.24115617。博物馆将其持有的权利按 CC BY 4.0 开放，包含其对模型回答可能享有的权利。复用时注明出处、许可链接和改动，模型服务方条款也可能适用。本站保留 GPT-OSS 120B 的 SVG 回答原文，另渲染为 PNG 和 WebP。许可不涉及其他作者的 GPT-OSS 形象。 其他作者的同名角色没有沿用这两幅图的许可。
+
+Perquirius published DALL·E’s Self-Portrait (2024), generated with DALL·E 3 via ChatGPT. This image and our resized and reformatted copies use CC BY-SA 4.0. Credit the source, link the license, indicate changes and share adaptations under the same or a compatible license. These terms apply only to this portrait.
+
+Museum of Models collection v1.8.0 (2026), DOI 10.5281/zenodo.24115617. CC BY 4.0 covers the rights held by the museum, including any it holds in this answer. Credit the collection, link the license and note changes. Provider terms may also apply. We retain the GPT-OSS 120B SVG reply as text and render PNG and WebP copies. Other artists’ GPT-OSS designs are separate. These licenses do not cover other artists’ designs of the same models.
+
+Perquirius が ChatGPT 経由で DALL·E 3 を使い『DALL·E の自画像』（2024）を生成し、公開しました。この作品と当サイトのサイズ・形式変換版は CC BY-SA 4.0 です。作者名、ライセンスへのリンク、変更点を明記し、翻案は同一または互換ライセンスで共有してください。この自画像にのみ適用されます。
+
+Museum of Models コレクション 1.8.0（2026）、DOI 10.5281/zenodo.24115617。回答について同館が持ち得る権利を含め、同館の権利の範囲で CC BY 4.0 が適用されます。出典、ライセンスへのリンク、変更点を明記してください。提供元の規約が適用される場合があります。GPT-OSS 120B の SVG 回答は原文で保存し、PNG・WebP 版を作成しました。他の作者の作品には適用されません。 同じモデルを描いた他の作者の作品は、この許諾の対象外です。
+
 ## ZipZipPipe · GPT / Gemini / Claude / Kimi / Qwen
 
 [作者原图集 / Creator collection / 作者の作品集](https://www.pixiv.net/artworks/148186519)

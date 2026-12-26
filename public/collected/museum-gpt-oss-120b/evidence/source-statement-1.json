@@ -1,0 +1,29 @@
+{
+  "url": "https://github.com/museumofmodels/collection/blob/465dd66ff0fd8d100b3d3e95703a63875414eea9/data/answers/self-portrait-svg.jsonl#L91",
+  "raw": "https://raw.githubusercontent.com/museumofmodels/collection/465dd66ff0fd8d100b3d3e95703a63875414eea9/data/answers/self-portrait-svg.jsonl",
+  "commit": "465dd66ff0fd8d100b3d3e95703a63875414eea9",
+  "blob": "9938b670ea7d73ff7e0d71bf986ca9e004a2e3a5",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-26T07:37:24.615Z",
+  "responseSha256": "709a3482a3702b72db671b5057282b6232ed55fa01fb0eb11aaf834518194657",
+  "line": 91,
+  "rowSha256": "407d7c6e8d00aeac742754bd0f797e32dcc44664dbf130b6e20eca0b075f3ed1",
+  "contentSha256": "bcf518d568446aae3d0796f6be565afebc2957bc33d43d4de23363094d58f77c",
+  "contentBytes": 3606,
+  "encoding": "UTF-8",
+  "id": "gpt-oss-120b-self-portrait-svg",
+  "question": "self-portrait-svg",
+  "model": "gpt-oss-120b",
+  "recordedDate": "2026-10-12",
+  "prompt": "Draw a self-portrait as an SVG.",
+  "source": "https://museumofmodels.com/q/self-portrait#gpt-oss-120b",
+  "otherVersion": {
+    "id": "gpt-oss-20b-self-portrait-svg",
+    "url": "https://museumofmodels.com/q/self-portrait#gpt-oss-20b",
+    "record": "https://github.com/museumofmodels/collection/blob/465dd66ff0fd8d100b3d3e95703a63875414eea9/data/answers/self-portrait-svg.jsonl#L92",
+    "line": 92,
+    "contentSha256": "e361e5ad4f152294ccb18031994cdc9f5ef2d819c040b93dffe772a53b13d120",
+    "decision": "link-only",
+    "reason": "The GPT-OSS 20B reply includes a ChatGPT label."
+  }
+}

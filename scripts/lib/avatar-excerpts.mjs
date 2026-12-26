@@ -71,7 +71,7 @@ export async function renderExcerpt(snapshot, review, bytes) {
 
 export async function assertAvatarExcerpts(snapshot, reviews, baselines, directory = 'public/avatar-excerpts') {
   const files = new Set();
-  for (const review of reviews.filter(r => 'avatarExcerpt' in r)) {
+  for (const review of reviews.filter(r => 'avatarExcerpt' in r && r.avatarExcerpt?.basis !== 'creator-remix-statement')) {
     const { characterId, avatarExcerpt: a } = review;
     assert(a?.decision === 'allowed' && a.scope === 'avatar-detail-only' &&
       a.reviewedAt === review.reviewedAt && a.reviewedAt >= snapshot.reviewedAt, 'Missing excerpt approval');

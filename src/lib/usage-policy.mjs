@@ -21,6 +21,18 @@ export function assertUsageReview(review) {
 // This narrow decision belongs to a signed derivative, never the full work.
 export function hasApprovedAvatar(review) {
   const a = review?.avatarExcerpt;
+  if (a?.basis === 'creator-remix-statement') {
+    const digest = value => /^[0-9a-f]{64}$/.test(value);
+    return a.decision === 'allowed' && a.scope === 'avatar-detail-only' &&
+      !!a.reviewedAt && a.reviewedAt === review.reviewedAt && !a.license &&
+      a.permission === 'https://www.bilibili.com/video/BV1bARXBYEZz/' &&
+      /^zipzippipe-[a-z0-9-]+$/.test(review.characterId) &&
+      review.attribution?.some(p => p.name === 'ZipZipPipe' && p.role === 'original-character') &&
+      !!a.sourceKey && digest(a.termsSha256) && digest(a.sourceSha256) &&
+      digest(a.output?.sha256) && digest(a.output?.regionSha256) && digest(a.output?.creditSha256) &&
+      a.output.path === 'creator-details/' + review.characterId + '.png';
+  }
+  if (a?.basis !== undefined) return false;
   return a?.decision === 'allowed' && a.scope === 'avatar-detail-only' &&
     a.reviewedAt === review.reviewedAt && a.license === 'https://creativecommons.org/licenses/by-nc-sa/4.0/' &&
     !!a.permission && !!a.termsSha256 && !!a.sourceSha256 && !!a.output?.sha256 &&

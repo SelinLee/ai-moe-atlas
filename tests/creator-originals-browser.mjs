@@ -23,6 +23,10 @@ export async function checkOriginals(browser, root, lang, width) {
   let count = 0;
   try {
     assert((await p.goto(root + 'models/?state=candidate&views=external')).ok());
+    await p.waitForSelector('[data-family-filter="candidate"][aria-pressed=true]');
+    assert.deepEqual(await p.locator('[data-baseline]:visible').evaluateAll(rows => rows.map(r => r.dataset.baseline)), ['sakana-namazu']);
+    assert.equal(await p.locator('[data-avatar-excerpt]:visible').count(), 0);
+    await p.click('[data-family-filter="portrait"]');
     await p.waitForSelector('[data-family-filter="portrait"][aria-pressed=true]');
     assert.equal(new URL(p.url()).searchParams.get('state'), 'portrait');
     assert.equal(await p.locator('[data-avatar-excerpt]:visible').count(), 10);

@@ -47,6 +47,7 @@ export function whaleText(lang: Locale) {
       'upstream-character-design': tr('上游角色设计','Upstream design','元デザイン'),
       'design-inspiration': tr('设计参考','Design inspiration','デザイン参考'),
       'project-publisher': tr('项目发布者','Project publisher','プロジェクト公開者'),
+      'generation-model': tr('生成模型','Generating model','生成モデル'),
       publisher: tr('发布者','Publisher','公開者'),
     } as Record<string,string>,
     relationships: {

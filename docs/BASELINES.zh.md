@@ -6,12 +6,60 @@
 
 目标：先为索引内每个 AI 收集一张可展示、可溯源的已有形象，再扩充表情与素材。本站默认展示不表示官方、唯一或社区公认版本。
 
-**2026-12-26 · 61 个家族中，43 个可在本站查看代表形象。33 个有下载包，10 个展示署名头像局部，其余 18 个待核。** [实时覆盖表](https://selinlee.github.io/ai-moe-atlas/zh/models/)
+**2026-12-26 · 61 个家族中，59 个可在本站查看代表形象。35 个有下载包，24 个展示署名头像局部，2 个仅链接作者原作。** [实时覆盖表](https://selinlee.github.io/ai-moe-atlas/zh/models/)
 
 <a id="avatar-details"></a>
 ### 署名头像局部
 
-[查看这 10 个家族](https://selinlee.github.io/ai-moe-atlas/zh/models/?state=portrait)。依据[甶丶的头像制作与署名说明](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L64-L89)，本站在家族页、图鉴、角色详情、资源目录和对应的原作条目中展示头像局部。按原像素截取，原署名保留在下方。未去标、重绘或放大，未增加素材包。
+<a id="zipzippipe-details"></a>
+#### ZipZipPipe · 14 款署名头像局部
+
+依据[作者在视频简介中的总体二创说明](https://www.bilibili.com/video/BV1bARXBYEZz/)，本站仅在非商业图鉴中展示下表的署名头像局部。这条说明早于这些原帖，未见作者逐图另授转载许可。整图留在作者平台，不纳入素材包。本站不替作者授权他人复用。
+
+从原件天然无标的位置按原像素截取，另在下方排印 @ZipZipPipe。画面未去标、重绘或放大。坐标从原件左上角 (0, 0) 开始，边长不含署名栏。Kiro、Antigravity 和 Midjourney 的页码根据作者合照比对。Cursor 取合照左起第三位。
+
+| 家族与局部 | 作者原图 · 像素 | 左上角 (x, y) | 正方形边长 |
+|---|---|---|---:|
+| [OpenCode](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-opencode/#avatar-detail) | [Bilibili · 第 9 张 · 2160 × 3840](https://www.bilibili.com/opus/1233069202138464289) | (545, 62) | 1080 |
+| [LobeHub](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-lobehub/#avatar-detail) | [Bilibili · 第 1 张 · 1152 × 2048](https://www.bilibili.com/opus/1257825333538717705) | (408, 150) | 291 |
+| [GitHub Copilot](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-github-copilot/#avatar-detail) | [Bilibili · 第 1 张 · 1152 × 2048](https://www.bilibili.com/opus/1258988140077514757) | (421, 145) | 300 |
+| [华为昇腾](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-ascend/#avatar-detail) | [Bilibili · 第 1 张 · 1152 × 2048](https://www.bilibili.com/opus/1254840996970102805) | (448, 169) | 276 |
+| [ComfyUI](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-comfyui/#avatar-detail) | [Pixiv · 第 5 张 · 941 × 1672](https://www.pixiv.net/artworks/150718881) | (359, 202) | 210 |
+| [NovelAI](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-novelai/#avatar-detail) | [Bilibili · 第 1 张 · 1152 × 2048](https://www.bilibili.com/opus/1243825685770797113) | (411, 155) | 300 |
+| [智谱 ZCode](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-zcode/#avatar-detail) | [Bilibili · 第 1 张 · 1152 × 2048](https://www.bilibili.com/opus/1240327263126290448) | (318, 66) | 536 |
+| [Hugging Face](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-huggingface/#avatar-detail) | [Bilibili · 第 1 张 · 1152 × 2048](https://www.bilibili.com/opus/1246404332576833541) | (423, 148) | 296 |
+| [Kiro](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-kiro/#avatar-detail) | [Pixiv · 第 7 张 · 1536 × 2752](https://www.pixiv.net/artworks/150718881) | (541, 292) | 393 |
+| [Cursor](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-cursor/#avatar-detail) | [B 站合照 · 左起第 3 位 · 1254 × 1254](https://www.bilibili.com/opus/1233310497725481001) | (633, 372) | 202 |
+| [Google Antigravity](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-antigravity/#avatar-detail) | [Pixiv · 第 3 张 · 941 × 1672](https://www.pixiv.net/artworks/150718881) | (224, 18) | 405 |
+| [Jev](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-jev/#avatar-detail) | [Bilibili · 第 1 张 · 1152 × 2048](https://www.bilibili.com/opus/1253808555541135367) | (367, 129) | 240 |
+| [Midjourney](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-midjourney/#avatar-detail) | [Pixiv · 第 13 张 · 1152 × 2048](https://www.pixiv.net/artworks/150718881) | (426, 167) | 276 |
+| [Suno](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-suno/#avatar-detail) | [Bilibili · 第 1 张 · 1152 × 2048](https://www.bilibili.com/opus/1271629650487935008) | (395, 111) | 271 |
+
+逐图记录列出 ZipZipPipe 的 22 份原件，以及 Green_Thursday 的 DALL·E 3 和 Midjourney 系列的 56 张正文图。其余为 Namazu 7 张、GPT-OSS 6 张、Nooton 和 Suno 圣诞版各 1 张。Suno 与 Midjourney 分开记录不同作者的版本。 [逐图记录](../content/research/2026-12-26/family-portraits.json)
+
+<a id="model-self-portraits"></a>
+### 两幅模型自画像
+
+模型自画像单独收录，附发布者和生成模型。其他作者的同家族角色沿用各自的使用条件。
+
+- [DALL·E 3](https://selinlee.github.io/ai-moe-atlas/zh/characters/perquirius-dalle3-self-portrait/) · Perquirius · JPEG 1024 × 1024 · [首发与授权](https://commons.wikimedia.org/w/index.php?title=File:DALL%C2%B7E%27s_self-portrait_(2024).jpg&oldid=938858977) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [核对记录](../content/sources/perquirius-dalle3-self-portrait.json)
+- [GPT-OSS 120B](https://selinlee.github.io/ai-moe-atlas/zh/characters/museum-gpt-oss-120b/) · [Museum of Models 1.8.0](https://doi.org/10.5281/zenodo.24115617) · [原始回答](https://github.com/museumofmodels/collection/blob/465dd66ff0fd8d100b3d3e95703a63875414eea9/data/answers/self-portrait-svg.jsonl#L91) · [数据集许可](https://museumofmodels.com/data) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [核对记录](../content/sources/museum-gpt-oss-120b.json)
+
+在 300 × 300 画布上绘制的自画像。原始回答按 UTF-8 文本保存，预览和 PNG 为矢量渲染。
+
+#### 另两版仍仅链接作者原作
+
+- [DALL·E 3](https://selinlee.github.io/ai-moe-atlas/zh/characters/green-thursday-dalle3-twin-muses/#creator-gallery) · 核对 Green_Thursday 的 4 篇原文，按正文顺序标出 29 张插图，含同组角色，不含题图。原文未见转载或制作头像的说明，点击图号可跳到相应插图。
+- [GPT-OSS](https://selinlee.github.io/ai-moe-atlas/zh/characters/larcgpt-gpt-oss/#creator-gallery) · larcgpt 写明可以下载使用。6 张原件均有标识，未找到允许本站独立转载或截取头像的明确说明。
+
+#### [待核的 2 个家族](https://selinlee.github.io/ai-moe-atlas/zh/models/?state=candidate)
+
+- [Sakana Namazu](https://selinlee.github.io/ai-moe-atlas/zh/characters/links-lt-namazu-leonis/#creator-gallery) · りんくす在 5 月 30 日和 6 月 2 日先后发布两版三视图。《月詠学園》人物介绍注明这是作者的独立创作。作者允许使用提示词，插图转载与头像制作仍待确认。
+- [Gemini Notebook / NotebookLM](https://selinlee.github.io/ai-moe-atlas/zh/characters/senpibi-notebook-nooton/#creator-gallery) · せんぴび在多篇文章中使用同一张 Nooton 图。博客未见允许转载或制作头像的说明。
+
+#### 甶丶 · 10 款保留原署名的头像
+
+[已上线的 24 款头像局部](https://selinlee.github.io/ai-moe-atlas/zh/models/?state=portrait)。依据[甶丶的头像制作与署名说明](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L64-L89)，本站在家族页、图鉴、角色详情、资源目录和对应的原作条目中展示头像局部。按原像素截取，原署名保留在下方。未去标、重绘或放大，未增加素材包。
 
 | 家族与局部 | 作者头像 · 像素 | 左上角 (x, y) | 正方形边长 |
 |---|---|---|---:|

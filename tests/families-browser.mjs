@@ -3,6 +3,7 @@ import { createHash } from 'node:crypto';
 import { readFile, stat } from 'node:fs/promises';
 import { chromium } from 'playwright';
 import { checkOriginals } from './creator-originals-browser.mjs';
+import { checkPortraitSources } from './portrait-sources-browser.mjs';
 import { checkRevisions } from './artwork-revisions-browser.mjs';
 import { checkAssetFilters } from './asset-filters-browser.mjs';
 
@@ -10,6 +11,8 @@ const origin = process.env.ATLAS_TEST_URL ?? 'http://127.0.0.1:4322/ai-moe-atlas
 const read = async file => JSON.parse(await readFile(file, 'utf8'));
 const characters = await read('content/characters.json');
 const baselines = await read('content/baselines.json');
+const portraits = await read('content/research/2026-12-26/family-portraits.json');
+const detailCount = (await read('content/reviews/artwork-uses.json')).filter(r => r.avatarExcerpt?.decision === 'allowed').length;
 const originals = new Map();
 const packSizes = new Map();
 for (const c of characters.filter(c => c.downloadable)) {
@@ -33,11 +36,16 @@ try {
     assert.equal(await visible.count(), baselines.length);
     assert.ok(await fits());
     assert.equal(await page.locator('[data-state=candidate] .family-portrait').count(), 0);
+    for (const id of new Set(portraits.subjects.map(s => s.entity))) {
+      const items = portraits.subjects.filter(s => s.entity === id).flatMap(s => s.images);
+      const card = page.locator('[data-baseline="' + id + '"]');
+      assert.equal(Number(await card.locator('[data-linked-count]').getAttribute('data-linked-count')), items.length);
+    }
     const links = await page.locator('[data-sheet]').evaluateAll(nodes => nodes.map(a => ({
       type: a.dataset.sheet, href: a.href, family: a.closest('[data-baseline]').dataset.baseline,
     })));
     assert.equal(new Set(links.map(a => a.href)).size, links.length);
-    for (const id of ['fuh-muse-dual-forms', 'fuh-minimax-dual-forms']) {
+    for (const id of ['fuh-muse-dual-forms', 'fuh-minimax-dual-forms', 'links-lt-namazu-leonis']) {
       const views = links.filter(a => a.type === 'external' && a.href.includes('/characters/' + id + '/#creator-file-'));
       assert.equal(views.length, 2, id);
     }
@@ -81,8 +89,8 @@ try {
     assert.equal(await page.locator('[data-baseline]:visible:not([data-state=candidate])').count(), 0);
     assert.equal(await visible.locator('img').count(), 0);
     await page.goto(root + 'catalog/?kind=portrait');
-    assert.equal(await page.locator('#catalog [data-card]:visible').count(), 10);
-    assert.equal(await page.locator('[data-avatar-excerpt]:visible').count(), 10);
+    assert.equal(await page.locator('#catalog [data-card]:visible').count(), detailCount);
+    assert.equal(await page.locator('[data-avatar-excerpt]:visible').count(), detailCount);
     assert(await page.locator('.filter-tabs').evaluate(el => el.scrollWidth <= el.clientWidth + 1));
     assert(await fits());
     await page.goto(root + 'catalog/?q=' + encodeURIComponent('ＲｅｉＹｕｋｉ  Gemini'));
@@ -115,6 +123,7 @@ try {
     await checkAssetFilters(page, root, characters, originals);
     await checkRevisions(page, root);
     await checkOriginals(browser, root, lang, width);
+    await checkPortraitSources(browser, root, lang, width);
     // Exercise each deep link, including automatic disclosure of a nested target.
     for (const {type, href} of links) {
       const response = await page.goto(href, {waitUntil:'load'});
@@ -137,6 +146,15 @@ try {
         assert.equal(await target.getAttribute('data-artwork-kind'), 'views');
         assert.ok(await page.locator('#creator-gallery[open]').count());
         const link = target.locator('[data-gallery-page]');
+        if (href.includes('/links-lt-namazu-leonis/')) {
+          const key = await target.getAttribute('data-source-key');
+          const file = portraits.files.find(f => f.key === key);
+          assert.equal(file.kind, 'views');
+          assert.equal(await link.getAttribute('href'), file.post + '#' + file.anchor);
+          assert.equal(await target.locator('code').textContent(), file.sha256);
+          assert.equal(await target.locator('img, [download]').count(), 0);
+          continue;
+        }
         assert.match(await link.getAttribute('href'), /^https:\/\/github\.com\/[^/]+\/[^/]+\/blob\/[0-9a-f]{40}\//);
         const index = Number(await link.getAttribute('data-gallery-page')) - 1;
         assert.match(await page.locator('.gallery-hashes code').nth(index).textContent(), /^[0-9a-f]{64}$/);

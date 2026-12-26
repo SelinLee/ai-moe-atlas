@@ -4,6 +4,8 @@ import { baselines } from './baselines';
 import { characters, characterIdentity } from './data';
 import { creatorGalleries } from './creator-galleries';
 import { designEditions } from './artist-editions';
+import { originalReviews } from './creator-originals';
+import { portraitSources } from './family-portraits';
 import { searchText } from './search-text';
 import { canUse } from './usage';
 
@@ -21,16 +23,19 @@ export const families = baselines.map(baseline => {
     // family (e.g. ReiYuki's Gemini) retain their own creator and terms.
     if (local.some(item => item.character.id === c.id)) return [];
     const pages: { kind: string; page: number; variant: string | null }[] =
-      designEditions.get(c.id)?.files ?? creatorGalleries.get(c.id)?.pages ?? [];
+      designEditions.get(c.id)?.files ?? creatorGalleries.get(c.id)?.pages ?? portraitSources.get(c.id)?.images ?? [];
     return pages
       .flatMap(item => {
         if (item.kind !== 'views') return [];
         const { variant, page } = item;
-        if (variant !== 'fantasy' && variant !== 'tech') throw new Error('Missing turnaround variant for ' + c.id);
+        if (variant !== 'fantasy' && variant !== 'tech' && variant !== 'leonis' && variant !== 'hoodie')
+          throw new Error('Missing turnaround variant for ' + c.id);
         return [{character:c, page, variant} as const];
       });
   });
   const revision = byFamily.get(entity.id);
+  const linkedCount = members.reduce((n, c) => n + (portraitSources.get(c.id)?.images.length ??
+    originalReviews.get(c.id)?.count ?? designEditions.get(c.id)?.files.length ?? 0), 0);
   const identities = members.map(c => ({
     character: c,
     words: searchText(characterIdentity(c) +
@@ -39,7 +44,7 @@ export const families = baselines.map(baseline => {
   const keywords = searchText([entity.id, entity.name, entity.provider,
     identities.length === 1 ? identities[0].words : ''].join(' '));
   return {
-    ...baseline, members: identities, local, external, keywords, revision,
+    ...baseline, members: identities, local, external, keywords, revision, linkedCount,
     originalCount: packs.reduce((n, c) => n + c.assets.length, 0),
   };
 });

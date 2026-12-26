@@ -6,12 +6,60 @@
 
 各 AI について、出典が明確で表示できる既存画像をまず一枚集めてから、素材を増やします。サイトの標準表示は公式・唯一・広く認定されたデザインという意味ではありません。
 
-**2026年12月26日 · 61組のうち43組の代表画像を掲載中です。33組は素材を配布し、10組は署名付きアイコンの一部を掲載しています。残る18組は確認中です。** [現在の一覧](https://selinlee.github.io/ai-moe-atlas/ja/models/)
+**2026年12月26日 · 61組のうち59組の代表画像を掲載しています。35組は素材を配布、24組は作者名付きのアイコンの一部を掲載、残り2組は原作へのリンクのみです。** [現在の一覧](https://selinlee.github.io/ai-moe-atlas/ja/models/)
 
 <a id="avatar-details"></a>
 ### 署名付きアイコンの一部
 
-[対象の10組](https://selinlee.github.io/ai-moe-atlas/ja/models/?state=portrait)。 [甶丶のアイコン利用と署名の条件](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L64-L89)を確認し、ファミリー一覧、図鑑、キャラクター詳細、資料目録と各原作の項目に、原寸で切り出した部分と元の署名を掲載しました。マークの消去、描き直し、拡大は行わず、素材集への追加もありません。
+<a id="zipzippipe-details"></a>
+#### ZipZipPipe · 作者名付きのアイコン14点
+
+[作者の動画説明欄にある二次創作全般に関する説明](https://www.bilibili.com/video/BV1bARXBYEZz/)に基づき、非営利の図鑑で下記の14点を作者名付きで部分掲載します。説明は各作品の公開より前のもので、個別の転載許諾は未確認です。全体は作者のページでご覧ください。素材集への収録や再許諾は行いません。
+
+マークのない部分を原寸で切り出し、画像の下に @ZipZipPipe と添えました。マークの消去、描き直し、拡大は行っていません。座標は左上 (0, 0) を起点とし、辺長は作者名の欄を除きます。Kiro、Antigravity、Midjourney は集合絵と照合し、Cursor は集合絵の左から3人目を選んでいます。
+
+| ファミリーと部分画像 | 原画 · px | 左上 (x, y) | 一辺 · px |
+|---|---|---|---:|
+| [OpenCode](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-opencode/#avatar-detail) | [Bilibili · 9枚目 · 2160 × 3840](https://www.bilibili.com/opus/1233069202138464289) | (545, 62) | 1080 |
+| [LobeHub](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-lobehub/#avatar-detail) | [Bilibili · 1枚目 · 1152 × 2048](https://www.bilibili.com/opus/1257825333538717705) | (408, 150) | 291 |
+| [GitHub Copilot](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-github-copilot/#avatar-detail) | [Bilibili · 1枚目 · 1152 × 2048](https://www.bilibili.com/opus/1258988140077514757) | (421, 145) | 300 |
+| [Ascend](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-ascend/#avatar-detail) | [Bilibili · 1枚目 · 1152 × 2048](https://www.bilibili.com/opus/1254840996970102805) | (448, 169) | 276 |
+| [ComfyUI](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-comfyui/#avatar-detail) | [Pixiv · 5枚目 · 941 × 1672](https://www.pixiv.net/artworks/150718881) | (359, 202) | 210 |
+| [NovelAI](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-novelai/#avatar-detail) | [Bilibili · 1枚目 · 1152 × 2048](https://www.bilibili.com/opus/1243825685770797113) | (411, 155) | 300 |
+| [ZCode](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-zcode/#avatar-detail) | [Bilibili · 1枚目 · 1152 × 2048](https://www.bilibili.com/opus/1240327263126290448) | (318, 66) | 536 |
+| [Hugging Face](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-huggingface/#avatar-detail) | [Bilibili · 1枚目 · 1152 × 2048](https://www.bilibili.com/opus/1246404332576833541) | (423, 148) | 296 |
+| [Kiro](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-kiro/#avatar-detail) | [Pixiv · 7枚目 · 1536 × 2752](https://www.pixiv.net/artworks/150718881) | (541, 292) | 393 |
+| [Cursor](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-cursor/#avatar-detail) | [Bilibili 集合絵 · 左から3人目 · 1254 × 1254](https://www.bilibili.com/opus/1233310497725481001) | (633, 372) | 202 |
+| [Google Antigravity](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-antigravity/#avatar-detail) | [Pixiv · 3枚目 · 941 × 1672](https://www.pixiv.net/artworks/150718881) | (224, 18) | 405 |
+| [Jev](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-jev/#avatar-detail) | [Bilibili · 1枚目 · 1152 × 2048](https://www.bilibili.com/opus/1253808555541135367) | (367, 129) | 240 |
+| [Midjourney](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-midjourney/#avatar-detail) | [Pixiv · 13枚目 · 1152 × 2048](https://www.pixiv.net/artworks/150718881) | (426, 167) | 276 |
+| [Suno](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-suno/#avatar-detail) | [Bilibili · 1枚目 · 1152 × 2048](https://www.bilibili.com/opus/1271629650487935008) | (395, 111) | 271 |
+
+原作リンク93点の内訳は、ZipZipPipe の22点、Green_Thursday の DALL·E 3 と Midjourney の本文挿絵56点、Namazu 7点、GPT-OSS 6点、Nooton とクリスマス版 Suno 各1点です。Suno と Midjourney は作者別に記録しています。 [画像別の確認記録](../content/research/2026-12-26/family-portraits.json)
+
+<a id="model-self-portraits"></a>
+### モデルの自画像2点
+
+公開者と生成モデルを分けて記録しています。同じファミリーでも作者が違う作品にはそれぞれの利用条件が適用されます。
+
+- [DALL·E 3](https://selinlee.github.io/ai-moe-atlas/ja/characters/perquirius-dalle3-self-portrait/) · Perquirius · JPEG 1024 × 1024 · [初版と許諾](https://commons.wikimedia.org/w/index.php?title=File:DALL%C2%B7E%27s_self-portrait_(2024).jpg&oldid=938858977) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [確認記録](../content/sources/perquirius-dalle3-self-portrait.json)
+- [GPT-OSS 120B](https://selinlee.github.io/ai-moe-atlas/ja/characters/museum-gpt-oss-120b/) · [Museum of Models 1.8.0](https://doi.org/10.5281/zenodo.24115617) · [回答原文](https://github.com/museumofmodels/collection/blob/465dd66ff0fd8d100b3d3e95703a63875414eea9/data/answers/self-portrait-svg.jsonl#L91) · [データセットの利用条件](https://museumofmodels.com/data) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [確認記録](../content/sources/museum-gpt-oss-120b.json)
+
+キャンバスは 300 × 300。回答は UTF-8 テキストで保存し、プレビューと PNG はベクターから描画しています。
+
+#### 別の作者によるデザインは原作へのリンクのみ
+
+- [DALL·E 3](https://selinlee.github.io/ai-moe-atlas/ja/characters/green-thursday-dalle3-twin-muses/#creator-gallery) · Green_Thursday の記事4本を確認しました。扉絵を除き、関連キャラクターを含む本文の挿絵29点に掲載順でリンクしています。転載・アイコン作成の許可は未確認です。
+- [GPT-OSS](https://selinlee.github.io/ai-moe-atlas/ja/characters/larcgpt-gpt-oss/#creator-gallery) · larcgpt はダウンロード利用に言及しています。6点すべてにマークがあり、個別の転載やアイコンへの切り出しの許可は確認できませんでした。
+
+#### [確認中の2組](https://selinlee.github.io/ai-moe-atlas/ja/models/?state=candidate)
+
+- [Sakana Namazu](https://selinlee.github.io/ai-moe-atlas/ja/characters/links-lt-namazu-leonis/#creator-gallery) · りんくすさんが5月30日と6月2日に2種類の三面図を公開。月詠学園の人物紹介では作者独自のキャラクターと明記されています。利用許可の対象はプロンプトで、画像の転載やアイコン作成の許可は未確認です。
+- [Gemini Notebook / NotebookLM](https://selinlee.github.io/ai-moe-atlas/ja/characters/senpibi-notebook-nooton/#creator-gallery) · せんぴびさんの複数の記事で同一の Nooton の画像を確認しました。転載やアイコン利用の明示的な許可は見つかっていません。
+
+#### 甶丶 · 原画の署名を残した10点
+
+[掲載中のアイコン24点](https://selinlee.github.io/ai-moe-atlas/ja/models/?state=portrait)。 [甶丶のアイコン利用と署名の条件](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L64-L89)を確認し、ファミリー一覧、図鑑、キャラクター詳細、資料目録と各原作の項目に、原寸で切り出した部分と元の署名を掲載しました。マークの消去、描き直し、拡大は行わず、素材集への追加もありません。
 
 | ファミリーと切り出し | 作者の画像 · px | 左上 (x, y) | 一辺 · px |
 |---|---|---|---:|

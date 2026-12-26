@@ -66,6 +66,9 @@ try {
     assert.equal(await page.locator('[data-album] article').count(), 57);
     assert.equal(await page.locator('[data-album] img').count(), 17);
     assert.equal(await page.locator('[data-terms="source-only"] img').count(), 0);
+    assert.equal(await page.locator('[data-detail-source="Pixiv"]').count(), 4);
+    assert.equal(await page.locator('[data-detail-source="Bilibili"]').count(), 7);
+    assert((await page.locator('#pixiv-150718881-13 [data-detail-source]').getAttribute('href')).endsWith('/characters/zipzippipe-midjourney/#avatar-detail'));
     assert.equal(await page.locator('[data-paired]').count(), 31);
     const filter = page.locator('[data-tools] input');
     await filter.fill({zh:'摸头', en:'head pats', ja:'頭をなでられる'}[lang]);

@@ -1,0 +1,133 @@
+{
+  "id": "museum-gpt-oss-120b",
+  "characterId": "museum-gpt-oss-120b",
+  "platform": "github-model-reply",
+  "pageUrl": "https://github.com/museumofmodels/collection/blob/465dd66ff0fd8d100b3d3e95703a63875414eea9/data/answers/self-portrait-svg.jsonl#L91",
+  "originalPublication": "https://museumofmodels.com/q/self-portrait#gpt-oss-120b",
+  "collectedAt": "2026-12-26",
+  "attribution": [
+    {
+      "name": "Museum of Models",
+      "url": "https://museumofmodels.com/",
+      "role": "publisher",
+      "publication": "https://museumofmodels.com/q/self-portrait#gpt-oss-120b"
+    },
+    {
+      "name": "GPT-OSS 120B",
+      "url": "https://museumofmodels.com/m/gpt-oss-120b",
+      "role": "generation-model",
+      "publication": "https://github.com/museumofmodels/collection/blob/465dd66ff0fd8d100b3d3e95703a63875414eea9/data/answers/self-portrait-svg.jsonl#L91"
+    }
+  ],
+  "provenanceStatus": "publisher-posted-model-self-portrait",
+  "rights": {
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "scope": "artwork",
+    "display": true,
+    "redistribute": true,
+    "modify": true,
+    "commercial": true,
+    "evidenceUrl": "https://museumofmodels.com/data",
+    "reviewedBy": "AI Moe Atlas source review",
+    "reviewedAt": "2026-12-26",
+    "terms": {
+      "zh": "Museum of Models 数据集 1.8.0（2026），DOI 10.5281/zenodo.24115617。博物馆将其持有的权利按 CC BY 4.0 开放，包含其对模型回答可能享有的权利。复用时注明出处、许可链接和改动，模型服务方条款也可能适用。本站保留 GPT-OSS 120B 的 SVG 回答原文，另渲染为 PNG 和 WebP。许可不涉及其他作者的 GPT-OSS 形象。",
+      "en": "Museum of Models collection v1.8.0 (2026), DOI 10.5281/zenodo.24115617. CC BY 4.0 covers the rights held by the museum, including any it holds in this answer. Credit the collection, link the license and note changes. Provider terms may also apply. We retain the GPT-OSS 120B SVG reply as text and render PNG and WebP copies. Other artists’ GPT-OSS designs are separate.",
+      "ja": "Museum of Models コレクション 1.8.0（2026）、DOI 10.5281/zenodo.24115617。回答について同館が持ち得る権利を含め、同館の権利の範囲で CC BY 4.0 が適用されます。出典、ライセンスへのリンク、変更点を明記してください。提供元の規約が適用される場合があります。GPT-OSS 120B の SVG 回答は原文で保存し、PNG・WebP 版を作成しました。他の作者の作品には適用されません。"
+    }
+  },
+  "revision": "465dd66ff0fd8d100b3d3e95703a63875414eea9",
+  "repository": "museumofmodels/collection",
+  "evidenceSnapshots": [
+    {
+      "url": "https://github.com/museumofmodels/collection/blob/465dd66ff0fd8d100b3d3e95703a63875414eea9/data/answers/self-portrait-svg.jsonl#L91",
+      "raw": "https://raw.githubusercontent.com/museumofmodels/collection/465dd66ff0fd8d100b3d3e95703a63875414eea9/data/answers/self-portrait-svg.jsonl",
+      "commit": "465dd66ff0fd8d100b3d3e95703a63875414eea9",
+      "blob": "9938b670ea7d73ff7e0d71bf986ca9e004a2e3a5",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T07:37:24.615Z",
+      "responseSha256": "709a3482a3702b72db671b5057282b6232ed55fa01fb0eb11aaf834518194657",
+      "line": 91,
+      "rowSha256": "407d7c6e8d00aeac742754bd0f797e32dcc44664dbf130b6e20eca0b075f3ed1",
+      "contentSha256": "bcf518d568446aae3d0796f6be565afebc2957bc33d43d4de23363094d58f77c",
+      "contentBytes": 3606,
+      "encoding": "UTF-8",
+      "id": "gpt-oss-120b-self-portrait-svg",
+      "question": "self-portrait-svg",
+      "model": "gpt-oss-120b",
+      "recordedDate": "2026-10-12",
+      "prompt": "Draw a self-portrait as an SVG.",
+      "source": "https://museumofmodels.com/q/self-portrait#gpt-oss-120b",
+      "otherVersion": {
+        "id": "gpt-oss-20b-self-portrait-svg",
+        "url": "https://museumofmodels.com/q/self-portrait#gpt-oss-20b",
+        "record": "https://github.com/museumofmodels/collection/blob/465dd66ff0fd8d100b3d3e95703a63875414eea9/data/answers/self-portrait-svg.jsonl#L92",
+        "line": 92,
+        "contentSha256": "e361e5ad4f152294ccb18031994cdc9f5ef2d819c040b93dffe772a53b13d120",
+        "decision": "link-only",
+        "reason": "The GPT-OSS 20B reply includes a ChatGPT label."
+      }
+    },
+    {
+      "url": "https://museumofmodels.com/data",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T07:36:29.861Z",
+      "htmlSha256": "9e466270948e70b66aa4a7e1ec95c948a8f459970f72383fc8a6a62c3bd780a5",
+      "version": "1.8.0",
+      "doi": "https://doi.org/10.5281/zenodo.24115617",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "scope": "All answers, to the extent Museum of Models holds rights. Provider terms may apply."
+    },
+    {
+      "url": "https://github.com/museumofmodels/collection/blob/465dd66ff0fd8d100b3d3e95703a63875414eea9/README.md#L107-L111",
+      "raw": "https://raw.githubusercontent.com/museumofmodels/collection/465dd66ff0fd8d100b3d3e95703a63875414eea9/README.md",
+      "commit": "465dd66ff0fd8d100b3d3e95703a63875414eea9",
+      "blob": "f65fbc600d682b9ea002dd450297c28ceb33fef2",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T07:37:24.620Z",
+      "responseSha256": "649574660acf201eeea95610cb25ad80e0dd2206092327deb831d281e22f435a",
+      "version": "1.8.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "url": "https://github.com/museumofmodels/collection/blob/465dd66ff0fd8d100b3d3e95703a63875414eea9/LICENSE",
+      "raw": "https://raw.githubusercontent.com/museumofmodels/collection/465dd66ff0fd8d100b3d3e95703a63875414eea9/LICENSE",
+      "commit": "465dd66ff0fd8d100b3d3e95703a63875414eea9",
+      "blob": "da6ab6cc8f333d7e89a99812866df8f24374d47c",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T07:37:24.632Z",
+      "responseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "url": "https://doi.org/10.5281/zenodo.24115617",
+      "record": "https://zenodo.org/api/records/24115617",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T07:36:32.904Z",
+      "responseSha256": "62ed834bb63e223387146f83e517c105548d1b1ce592869aac2f9c31e94ad93d",
+      "version": "1.8.0"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T07:36:29.852Z",
+      "htmlSha256": "51184d12e66fee459bd7bab458a469200b1a6ebac1f4aba85c1e1a7e8bfb3da0",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "files": [
+    {
+      "id": "portrait",
+      "path": "data/answers/self-portrait-svg.jsonl",
+      "line": 91,
+      "sha256": "bcf518d568446aae3d0796f6be565afebc2957bc33d43d4de23363094d58f77c",
+      "format": "svg-text",
+      "label": {
+        "zh": "GPT-OSS 120B 自画像 · SVG 原文",
+        "en": "GPT-OSS 120B self-portrait · SVG source",
+        "ja": "GPT-OSS 120B の自画像 · SVG 原文"
+      }
+    }
+  ]
+}

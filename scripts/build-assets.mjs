@@ -1,5 +1,6 @@
 import { readdir, readFile, writeFile, mkdir } from 'node:fs/promises';
 import sharp from 'sharp';
+import { renderMuseumReply } from './lib/self-portraits.mjs';
 import JSZip from 'jszip';
 import { assertSource, sha256 } from './lib/policy.mjs';
 await mkdir('public/packs',{recursive:true});
@@ -12,12 +13,17 @@ for(const f of (await readdir('content/sources')).filter(f=>f.endsWith('.json')&
  const zip=new JSZip();const manifest={version:1,characterId:s.characterId,source:record,normalization:{tool:`sharp ${sharp.versions.sharp}`,policy:'preserve-original-identity',generative:false,notes:'Fit complete original to canvas. No new pose, expression, costume, background removal, or invented detail. 2x output is resampling, not recovered detail.'},assets:[]};
  for(const o of record.originals){
   const bytes=await readFile(`public/${o.localPath}`);if(sha256(bytes)!==o.sha256)throw new Error('Original was modified');
+  const vector=s.platform==='github-model-reply'?await renderMuseumReply(bytes):null;
+  if(vector){
+   manifest.normalization.render=vector.render;
+   manifest.normalization.notes='The unmodified SVG reply is stored as UTF-8 text. A static browser render supplies the raster files. No redraw or generated detail.';
+  }
   const outputs=[];
   const variants=[{name:'standard.png',size:512,format:'png'},{name:'preview.webp',size:512,format:'webp'},{name:'avatar.png',size:256,format:'png'},{name:'large-1024.png',size:1024,format:'png'}];
   for(const v of variants){
-   const result=await sharp(bytes,{limitInputPixels:40_000_000}).rotate().resize(v.size,v.size,{fit:'contain',background:{r:0,g:0,b:0,alpha:0},kernel:'lanczos3'}).toFormat(v.format,v.format==='webp'?{quality:92}:{compressionLevel:9}).toBuffer();
+   const result=await sharp(vector?.png??bytes,{limitInputPixels:40_000_000}).rotate().resize(v.size,v.size,{fit:'contain',background:{r:0,g:0,b:0,alpha:0},kernel:'lanczos3'}).toFormat(v.format,v.format==='webp'?{quality:92}:{compressionLevel:9}).toBuffer();
    const out=`${dir}/${o.id}/${v.name}`;await writeFile(out,result);
-   outputs.push({path:out.replace('public/',''),sha256:sha256(result),width:v.size,height:v.size,operation:'contain-resample',upscaled:v.size>Math.max(o.width,o.height),parentSha256:o.sha256});
+   outputs.push({path:out.replace('public/',''),sha256:sha256(result),width:v.size,height:v.size,operation:vector?'vector-render-and-fit':'contain-resample',upscaled:!vector&&v.size>Math.max(o.width,o.height),parentSha256:o.sha256});
    zip.file(`${o.id}/${v.name}`,result,{date:fixedDate});
   }
   zip.file(`${o.id}/${o.localPath.split('/').at(-1)}`,bytes,{date:fixedDate});manifest.assets.push({id:o.id,label:o.label,original:o.localPath,originalSha256:o.sha256,outputs});

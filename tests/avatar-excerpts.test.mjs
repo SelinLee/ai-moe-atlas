@@ -11,7 +11,7 @@ const originals = await json('research/2026-12-26/creator-originals');
 const reviews = await json('reviews/artwork-uses');
 const selections = await json('baselines');
 const characters = await json('characters');
-const approved = reviews.filter(r => r.avatarExcerpt);
+const approved = reviews.filter(r => r.avatarExcerpt && !r.avatarExcerpt.basis);
 
 test('Each reviewed family has one signed native detail, independent of originals and packs', async () => {
   assert.equal(await assertAvatarExcerpts(originals, reviews, selections), 10);

@@ -14,6 +14,7 @@ export const baselines = entities.map(entity => {
 });
 export const baselineText = {
   zh: {
+    links: (n:number, m:number) => n + ' 个角色 · 核对原图 ' + m + ' 张 · 整图仅外链',
     title: 'AI 家族索引',
     deck: (n: number) => `按作者和角色查找 ${n} 个 AI 家族的代表形象、三视图与原作。`,
     browseSheets: '浏览可下载的三视图', versions: '同一家族的形象',
@@ -25,11 +26,13 @@ export const baselineText = {
     search: '搜索家族、角色、机构或作者', count: '个家族', single: '个家族', empty: '没有符合条件的家族',
     stats: (n: number, m: number) => `${n} 个角色 · ${m} 张馆藏原图`, sheets: '三视图', any: '全部图件',
     local: '三视图可下载', external: '三视图仅链接', artist: '作者原页', original: '馆藏原件',
-    fantasy: '奇幻版', tech: '科技版', open: '浏览家族',
+    fantasy: '奇幻版', tech: '科技版', leonis: 'Leonis 初版', hoodie: '蓝色连帽衫版', open: '浏览家族',
     evidence: '补充核对来源', evidenceNote: '以下资料用于核对角色身份与出处。各图片的展示和转载条件请查看对应作者的说明。',
     guide: '查看收录与复用记录',
   },
   en: {
+    links: (n:number, m:number) => n + (n === 1 ? ' character' : ' characters') + ' · ' +
+      m + (m === 1 ? ' original checked' : ' originals checked') + ' · Full images by link',
     title: 'AI families',
     deck: (n: number) => `Find artists, character designs and turnarounds across ${n} AI families.`,
     browseSheets: 'Browse downloadable turnarounds', versions: 'Designs in this family',
@@ -41,11 +44,12 @@ export const baselineText = {
     search: 'Family, character or artist', count: 'families', single: 'family', empty: 'No matching families',
     stats: (n: number, m: number) => `${n} character${n===1?'':'s'} · ${m} archived original${m===1?'':'s'}`, sheets: 'Turnarounds', any: 'All artwork',
     local: 'Downloadable turnarounds', external: 'Turnarounds by link only', artist: 'Artist’s page', original: 'Archived original',
-    fantasy: 'Fantasy', tech: 'Tech', open: 'Browse family',
+    fantasy: 'Fantasy', tech: 'Tech', leonis: 'Original Leonis', hoodie: 'Blue hoodie', open: 'Browse family',
     evidence: 'Additional identity evidence', evidenceNote: 'These sources help identify the character and trace the artwork. Check the creator’s terms for display and redistribution of each image.',
     guide: 'Collection and reuse notes',
   },
   ja: {
+    links: (n:number, m:number) => 'キャラクター ' + n + ' 体 · 原画 ' + m + ' 点確認 · 全体はリンクのみ',
     title: 'AI ファミリー一覧',
     deck: (n: number) => `${n} 組の AI から作者、代表キャラクター、三面図と原作を探せます。`,
     browseSheets: 'ダウンロード可能な三面図', versions: '同じ AI のデザイン',
@@ -57,7 +61,7 @@ export const baselineText = {
     search: 'AI・キャラ・作者を検索', count: '件の AI', single: '件の AI', empty: '該当する AI がありません',
     stats: (n: number, m: number) => `キャラクター ${n} 体 · 収蔵原画 ${m} 点`, sheets: '三面図', any: 'すべての画像',
     local: '三面図をダウンロード可', external: '三面図はリンクのみ', artist: '作者のページ', original: '収蔵原画',
-    fantasy: '幻想版', tech: '科技版', open: '一覧を見る',
+    fantasy: '幻想版', tech: '科技版', leonis: 'Leonis 初版', hoodie: '青いパーカー版', open: '一覧を見る',
     evidence: '追加の照合資料', evidenceNote: '以下はキャラクターと出典を照合するための資料です。各画像の掲載・転載条件は作者の説明をご確認ください。',
     guide: '収集計画と再利用の確認記録',
   },

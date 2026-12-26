@@ -4,6 +4,18 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026年12月26日 · 18組の原画、アイコン、自画像
+
+2026年12月26日 · 61組のうち59組の代表画像を掲載しています。35組は素材を配布、24組は作者名付きのアイコンの一部を掲載、残り2組は原作へのリンクのみです。
+
+作者名付きの部分画像14点と自画像2点を追加しました。Suno と Midjourney に ZipZipPipe 版を追加し、Namazu の三面図2点は原記事にリンクしています。新しい素材集2件には自画像とそのサイズ・形式変換版、説明資料のみを収録。素材集は合計46件です。次は Sakana Namazu と Gemini Notebook の原画と利用条件を優先して確認します。
+
+原作リンクのみの93点、自画像2点、GPT-OSS 20B の別回答1点を合わせ、異なる画像・ベクター原文96点を確認しました。
+
+原作リンク93点の内訳は、ZipZipPipe の22点、Green_Thursday の DALL·E 3 と Midjourney の本文挿絵56点、Namazu 7点、GPT-OSS 6点、Nooton とクリスマス版 Suno 各1点です。Suno と Midjourney は作者別に記録しています。
+
+[ZipZipPipe · 作者名付きのアイコン14点](BASELINES.ja.md#zipzippipe-details) · [Namazu の三面図2点](https://selinlee.github.io/ai-moe-atlas/ja/characters/links-lt-namazu-leonis/#creator-gallery) · [画像別の確認記録](../content/research/2026-12-26/family-portraits.json) · [モデルの自画像2点](BASELINES.ja.md#model-self-portraits) · [確認中の2組](https://selinlee.github.io/ai-moe-atlas/ja/models/?state=candidate)
+
 ### 2026-12-26 · AnimaVN · 5人の表情差分65点
 
 Claude、Gemini、GPT、千問のキャラクターカードに400 × 400ピクセルのアイコン原画4点を追加しました。表情差分65点のファイル番号と SHA-256 を固定版に照らして確認しました。クジラ娘は既存の保存版を使い、ほかの55点は選択時に作者の固定版から読み込みます。

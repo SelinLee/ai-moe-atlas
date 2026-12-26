@@ -1,30 +1,44 @@
 import { hasApprovedAvatar } from './usage-policy.mjs';
 import uses from '../../content/reviews/artwork-uses.json';
 import { originalReviews } from './creator-originals';
+import { portraitSources, portraitText } from './family-portraits';
 import review from '../../content/research/2026-12-26/signed-avatar-directory-review.json';
 import type { Locale } from './i18n';
 import { path } from './paths';
 
 // Keep this intentionally separate from canUse(). A detail has its own review
 // and cannot serve as an archive, a full preview, or a source for editing.
-export const avatarExcerpts = new Map(uses.flatMap(review => {
+const signed = new Map(uses.flatMap(review => {
   const excerpt = review.avatarExcerpt;
-  if (!excerpt || !hasApprovedAvatar(review)) return [];
+  if (!excerpt || excerpt.basis || !hasApprovedAvatar(review)) return [];
   const edition = originalReviews.get(review.characterId)?.editions.find(e => e.current);
   const source = edition?.files.find(f => f.number === excerpt.sourcePage);
   if (!edition || source?.kind !== 'avatar' || source.sha256 !== excerpt.sourceSha256) {
     throw new Error('Mismatched avatar source for ' + review.characterId);
   }
   return [[review.characterId, {
-    ...excerpt, characterId: review.characterId, author: edition.publisher, profile: edition.profile, source,
+    ...excerpt, kind: 'signed' as const, characterId: review.characterId, author: edition.publisher, profile: edition.profile, source,
   }] as const];
 }));
-export type AvatarExcerpt = NonNullable<ReturnType<typeof avatarExcerpts.get>>;
+const details = new Map(uses.flatMap(review => {
+  const excerpt = review.avatarExcerpt;
+  if (excerpt?.basis !== 'creator-remix-statement' || !hasApprovedAvatar(review)) return [];
+  const group = portraitSources.get(review.characterId);
+  const source = group?.detail;
+  if (!group || !source || source.key !== excerpt.sourceKey || source.sha256 !== excerpt.sourceSha256) {
+    throw new Error('Unverified portrait crop for ' + review.characterId);
+  }
+  return [[review.characterId, {
+    ...excerpt, kind: 'detail' as const, characterId: review.characterId, author: group.author, profile: group.profile, source,
+  }] as const];
+}));
+export type AvatarExcerpt = NonNullable<ReturnType<typeof signed.get> | ReturnType<typeof details.get>>;
+export const avatarExcerpts = new Map<string, AvatarExcerpt>([...signed, ...details]);
 
 // A resource and its character may point at different files in an older
 // revision. Bind each use to the reviewed URL and the exact signed output.
 const directoryApprovals = new Map(review.bindings.flatMap(binding => {
-  const item = avatarExcerpts.get(binding.characterId);
+  const item = signed.get(binding.characterId);
   if (!item || item.sourceSha256 !== binding.sha256 || item.output.sha256 !== binding.outputSha256 ||
       binding.checked.sha256 !== binding.sha256 || binding.current.sha256 !== binding.sha256 ||
       binding.current.path !== item.source.path || item.termsSha256 !== review.terms.sha256) {
@@ -42,13 +56,18 @@ export function directoryAvatar(id: string, publication: string) {
 }
 
 export function avatarCard(id: string, publication: string, lang: Locale) {
-  const item = directoryAvatar(id, publication);
+  // A ZipZipPipe detail belongs only to the reviewed character. The same
+  // publication can also contain other characters and unapproved images.
+  const detail = details.get(id);
+  const item = detail && portraitSources.get(id)?.images.some(i => i.post === publication)
+    ? detail : directoryAvatar(id, publication);
   if (!item) return;
   return {
     characterId:item.characterId,
     src:path(item.output.path),
     source:path(lang + '/characters/' + item.characterId + '/#avatar-detail'),
-    credit:avatarText[lang].label + ' · @' + item.author + ' · ' + review.license,
+    credit:avatarText[lang].label + ' · @' + item.author + ' · ' +
+      (item.kind === 'detail' ? portraitText[lang].statement : review.license),
   };
 }
 

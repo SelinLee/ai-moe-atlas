@@ -16,6 +16,10 @@
 
 2026-12-26 起，[署名头像局部](BASELINES.zh.md#avatar-details)单独记录。完整图的展示与打包判断保持独立。私有原件目录需保留作者仓库的目录结构。运行 `node scripts/build-avatar-excerpts.mjs <原件目录>` 对照主体和署名的原始像素哈希。第二个参数可指定尚不存在的输出目录。
 
+ZipZipPipe 的局部单独核验。原件仅存私有目录，文件名使用逐图记录的 `key` 加 `.png` 或 `.jpg`。运行 `node scripts/build-creator-details.mjs <private-originals> [new-directory]` 比对原件、取景和署名栏。第二个参数可指定尚不存在的目录。不得将总体二创说明扩展到整图、下载包或其他作者版本。 [逐图记录](../content/research/2026-12-26/family-portraits.json)
+
+模型自画像的采集范围限于已核对的文件。[DALL·E 3](../content/sources/perquirius-dalle3-self-portrait.json) 对照维基共享资源首发版本、固定版本及图像信息。[GPT-OSS 120B](../content/sources/museum-gpt-oss-120b.json) 只接受指定提交的第 91 行。保存 SVG 回答的 UTF-8 原文，原始注释也保留。用禁用脚本和网络的独立无头 Chrome 按原画布渲染，再生成等比预览。站内只嵌入位图。
+
 2026-12-25 起，[家族索引](https://selinlee.github.io/ai-moe-atlas/zh/models/) 区分本站原件和作者链接。核验口径见[家族覆盖记录](BASELINES.zh.md)。在独立的本地 Chrome 无头会话中运行 `npm run test:families`，核对三视图落点、原件尺寸、SHA-256 和仅链接条目。
 
 [分类浏览](https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=animation&sort=likes) 每次载入 30 张卡片。[作品详情列表](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation) 每页 24 条。分享单件作品时沿用 `resources/?category=…#作品ID`，排名变化后仍可定位。发布前运行 `npm run test:directory` 和 `npm run test:resources`，检查跨页顺序、别名、旧链接、语言切换、无脚本翻页和网络重试。

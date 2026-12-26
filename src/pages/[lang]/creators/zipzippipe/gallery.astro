@@ -4,6 +4,8 @@ import { locales, type Locale } from '../../../../lib/i18n';
 import { repo } from '../../../../lib/paths';
 import { characters, characterIdentity } from '../../../../lib/data';
 import { resources } from '../../../../lib/resources';
+import { portraitSources, portraitText } from '../../../../lib/family-portraits';
+import { avatarText } from '../../../../lib/avatar-excerpts';
 import { preview, whaleLinks } from '../../../../lib/whale';
 import { albumAnchor, gallery, galleryRoute, galleryText, imageAnchor, reviewedPortrait } from '../../../../lib/pixiv-index';
 import '../../../../styles/whale.css';
@@ -11,6 +13,7 @@ import '../../../../styles/whale.css';
 export function getStaticPaths() { return locales.map(lang => ({params:{lang}})); }
 const lang = Astro.params.lang as Locale;
 const s = galleryText(lang), url = whaleLinks(lang);
+const reviewed = portraitText[lang];
 const records = new Map(resources.map(r => [r.id, r]));
 const posts: Record<string,{publication:string}> = gallery.bilibiliChecks;
 const revision = import.meta.env.PUBLIC_ATLAS_PAGES_PACK_REVISION || 'main';
@@ -54,10 +57,13 @@ const comparison: Record<string,string> = {
         <p class="wh-note">{record.rights[lang]} {s.notes[i]}
           {i<2 && <a class="wh-link" href={i===0?'https://www.bilibili.com/opus/1231977657712771073':'https://www.pixiv.net/users/62155430'}> {s.original} ↗</a>}
         </p>
+        {album.id === 150718881 && <p class="wh-note">{reviewed.scope}</p>}
         <div class:list={['images',{portraits}]}>
           {album.files.map(file=>{
             const c = file.characterId ? characters.find(c=>c.id===file.characterId) : undefined;
             const image = c && c.license===file.terms && reviewedPortrait(file) ? preview(c,file.asset) : undefined;
+            const detail = c && portraitSources.get(c.id)?.detail;
+            const detailOrigin = detail?.sha256 === file.sha256 ? 'Pixiv' : detail?.sha256 === file.bilibili?.sha256 && detail ? 'Bilibili' : null;
             const anchor = imageAnchor(album.id,file.position);
             const pair = file.bilibili;
             const member = pair?.memberFromLeft;
@@ -71,6 +77,7 @@ const comparison: Record<string,string> = {
                 {match && <p class="caption" data-match={file.comparison}>{match}{member && ' · '+s.member(member)}</p>}
                 <div class="actions">
                   {c && <a class="wh-link" href={url.character(c)}>{s.character} →</a>}
+                  {c && detailOrigin && <a class="wh-link" data-detail-source={detailOrigin} href={url.character(c) + '#avatar-detail'}>{avatarText[lang].label} · {detailOrigin} →</a>}
                   {!image && <a class="wh-link" href={album.url} target="_blank" rel="noopener noreferrer">Pixiv #{file.position} ↗</a>}
                   {pair && <a class="wh-link" data-paired href={posts[pair.resource].publication} target="_blank" rel="noopener noreferrer">Bilibili #{pair.position} ↗</a>}
                 </div>

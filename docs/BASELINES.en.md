@@ -6,12 +6,60 @@
 
 Collect one existing, traceable image that can be displayed for each AI before expanding asset variants. A site default is not an official, exclusive or universally accepted design.
 
-**December 26, 2026 · 43 of 61 families have a design on display. 33 have downloads, 10 have credited avatar details and 18 are still under review.** [Current coverage](https://selinlee.github.io/ai-moe-atlas/en/models/)
+**December 26, 2026 · 59 of 61 families have a design on display. 35 have downloads, 24 have credited avatar details and 2 link to artists’ pages only.** [Current coverage](https://selinlee.github.io/ai-moe-atlas/en/models/)
 
 <a id="avatar-details"></a>
 ### Credited avatar details
 
-[Browse these ten families](https://selinlee.github.io/ai-moe-atlas/en/models/?state=portrait). Following [甶丶’s avatar and credit terms](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L64-L89), the family index, catalog, character pages, resource directory and corresponding source entries show native-pixel details with the original signature below. No marks were erased, no artwork was redrawn or upscaled and no pack was added.
+<a id="zipzippipe-details"></a>
+#### ZipZipPipe · 14 credited avatar details
+
+The atlas relies on [the artist’s general statement about derivatives](https://www.bilibili.com/video/BV1bARXBYEZz/) for noncommercial display of these 14 credited details. The statement predates the posts. We found no separate repost license for the individual images. Full images remain on the artist’s platforms. These details are excluded from packs and carry no sublicense from the atlas.
+
+Each unmarked square keeps its original pixels. We added @ZipZipPipe below the picture. Nothing was erased, redrawn or upscaled. Coordinates start at the upper left (0, 0). Sizes exclude the credit strip. Kiro, Antigravity and Midjourney were matched visually to the artist’s group portraits. Cursor is third from the left.
+
+| Family and detail | Artist’s image · px | Top left (x, y) | Side · px |
+|---|---|---|---:|
+| [OpenCode](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-opencode/#avatar-detail) | [Bilibili · Image 9 · 2160 × 3840](https://www.bilibili.com/opus/1233069202138464289) | (545, 62) | 1080 |
+| [LobeHub](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-lobehub/#avatar-detail) | [Bilibili · Image 1 · 1152 × 2048](https://www.bilibili.com/opus/1257825333538717705) | (408, 150) | 291 |
+| [GitHub Copilot](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-github-copilot/#avatar-detail) | [Bilibili · Image 1 · 1152 × 2048](https://www.bilibili.com/opus/1258988140077514757) | (421, 145) | 300 |
+| [Ascend](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-ascend/#avatar-detail) | [Bilibili · Image 1 · 1152 × 2048](https://www.bilibili.com/opus/1254840996970102805) | (448, 169) | 276 |
+| [ComfyUI](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-comfyui/#avatar-detail) | [Pixiv · Image 5 · 941 × 1672](https://www.pixiv.net/artworks/150718881) | (359, 202) | 210 |
+| [NovelAI](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-novelai/#avatar-detail) | [Bilibili · Image 1 · 1152 × 2048](https://www.bilibili.com/opus/1243825685770797113) | (411, 155) | 300 |
+| [ZCode](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-zcode/#avatar-detail) | [Bilibili · Image 1 · 1152 × 2048](https://www.bilibili.com/opus/1240327263126290448) | (318, 66) | 536 |
+| [Hugging Face](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-huggingface/#avatar-detail) | [Bilibili · Image 1 · 1152 × 2048](https://www.bilibili.com/opus/1246404332576833541) | (423, 148) | 296 |
+| [Kiro](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-kiro/#avatar-detail) | [Pixiv · Image 7 · 1536 × 2752](https://www.pixiv.net/artworks/150718881) | (541, 292) | 393 |
+| [Cursor](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-cursor/#avatar-detail) | [Bilibili group · No. 3 from left · 1254 × 1254](https://www.bilibili.com/opus/1233310497725481001) | (633, 372) | 202 |
+| [Google Antigravity](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-antigravity/#avatar-detail) | [Pixiv · Image 3 · 941 × 1672](https://www.pixiv.net/artworks/150718881) | (224, 18) | 405 |
+| [Jev](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-jev/#avatar-detail) | [Bilibili · Image 1 · 1152 × 2048](https://www.bilibili.com/opus/1253808555541135367) | (367, 129) | 240 |
+| [Midjourney](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-midjourney/#avatar-detail) | [Pixiv · Image 13 · 1152 × 2048](https://www.pixiv.net/artworks/150718881) | (426, 167) | 276 |
+| [Suno](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-suno/#avatar-detail) | [Bilibili · Image 1 · 1152 × 2048](https://www.bilibili.com/opus/1271629650487935008) | (395, 111) | 271 |
+
+The 93 files linked from the artist galleries include 22 by ZipZipPipe, 56 in Green_Thursday’s DALL·E 3 and Midjourney articles, seven Namazu images, six GPT-OSS images, one Nooton and one Christmas Suno. Designs for Suno and Midjourney are separated by artist. [Per-image evidence](../content/research/2026-12-26/family-portraits.json)
+
+<a id="model-self-portraits"></a>
+### Two model self-portraits
+
+These entries credit the publisher and the generating model. Other designs in the same family keep their own terms.
+
+- [DALL·E 3](https://selinlee.github.io/ai-moe-atlas/en/characters/perquirius-dalle3-self-portrait/) · Perquirius · JPEG 1024 × 1024 · [Upload and license](https://commons.wikimedia.org/w/index.php?title=File:DALL%C2%B7E%27s_self-portrait_(2024).jpg&oldid=938858977) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [Review](../content/sources/perquirius-dalle3-self-portrait.json)
+- [GPT-OSS 120B](https://selinlee.github.io/ai-moe-atlas/en/characters/museum-gpt-oss-120b/) · [Museum of Models 1.8.0](https://doi.org/10.5281/zenodo.24115617) · [Original reply](https://github.com/museumofmodels/collection/blob/465dd66ff0fd8d100b3d3e95703a63875414eea9/data/answers/self-portrait-svg.jsonl#L91) · [Dataset license](https://museumofmodels.com/data) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [Review](../content/sources/museum-gpt-oss-120b.json)
+
+The SVG uses a 300 × 300 canvas. The reply is preserved as UTF-8 text. Previews and PNGs are vector renders.
+
+#### Other designs available at the source only
+
+- [DALL·E 3](https://selinlee.github.io/ai-moe-atlas/en/characters/green-thursday-dalle3-twin-muses/#creator-gallery) · These 29 illustrations from 4 posts by Green_Thursday include related characters and exclude headers. We found no permission for reposting or avatar crops. Each number links to the figure in context.
+- [GPT-OSS](https://selinlee.github.io/ai-moe-atlas/en/characters/larcgpt-gpt-oss/#creator-gallery) · larcgpt allows downloads for use. All six images contain marks. We could not confirm independent reposting or avatar editing permission.
+
+#### [Two families under review](https://selinlee.github.io/ai-moe-atlas/en/models/?state=candidate)
+
+- [Sakana Namazu](https://selinlee.github.io/ai-moe-atlas/en/characters/links-lt-namazu-leonis/#creator-gallery) · りんくす published turnarounds on May 30 and June 2. The Tsukuyomi Academy profile identifies Namazu as an independent fan creation. The artist allows use of the prompts. Image reposts and avatar crops remain unconfirmed.
+- [Gemini Notebook / NotebookLM](https://selinlee.github.io/ai-moe-atlas/en/characters/senpibi-notebook-nooton/#creator-gallery) · せんぴび uses the same Nooton file in multiple posts. The blog gives no clear permission to repost it or make avatars.
+
+#### 甶丶 · 10 details with the original signature
+
+[All 24 credited avatar details](https://selinlee.github.io/ai-moe-atlas/en/models/?state=portrait). Following [甶丶’s avatar and credit terms](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/874d3e4feff948e115680020245dbe70b9fcb577/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L64-L89), the family index, catalog, character pages, resource directory and corresponding source entries show native-pixel details with the original signature below. No marks were erased, no artwork was redrawn or upscaled and no pack was added.
 
 | Family and detail | Artist’s avatar · px | Top left (x, y) | Square side · px |
 |---|---|---|---:|

@@ -1,0 +1,3410 @@
+{
+  "reviewedAt": "2026-12-26",
+  "method": "Isolated Chrome. Original image responses retained privately, SHA-256 over response bytes. Note figures counted from one after the header. The general statement is an editorial basis for specified crops only. Original images are linked, never mirrored.",
+  "generalStatement": {
+    "author": "ZipZipPipe",
+    "mid": 4168597,
+    "profile": "https://space.bilibili.com/4168597",
+    "pixiv": "https://www.pixiv.net/users/18604994",
+    "url": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+    "title": "“亿万”身家的她们",
+    "publishedAt": "2026-05-09T05:21:34.000Z",
+    "check": "bili-video/BV1bARXBYEZz",
+    "descriptionSha256": "b7eff30dae4aea6d79caf5724af895c3ded424ced7fbb4f5a6a23c98eb77d07b",
+    "quotes": [
+      "我的图都是开源的",
+      "拿去再创作什么的我也无所谓了"
+    ],
+    "scope": "creator-remix-statement",
+    "context": {
+      "zh": "作者在较早的视频简介里谈到本人图片可供再创作。本站据此仅展示下列署名头像局部。未见逐图转载许可，不套用其他图集的授权，也不提供整图、下载包或转授权。",
+      "en": "The artist discussed derivatives of their images in an earlier video description. We rely on that general statement only for credited avatar details here. No individual repost license was found. No terms from other sets, full images, packs or sublicenses are offered.",
+      "ja": "作者が先行する動画の説明欄で自身の画像の二次創作に言及しています。これを根拠に当サイトでは作者名を添えたアイコンの一部のみを掲載します。個別の転載許諾は未確認です。他の作品集の条件は適用せず、全体画像や素材集の配布、再許諾は行いません。"
+    }
+  },
+  "checks": [
+    {
+      "id": "bili-video/BV1bARXBYEZz",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bARXBYEZz",
+      "observedAt": "2026-12-26T06:40:18.876Z",
+      "status": 200,
+      "sha256": "0a5d7d55904ad00d752125ce632c4f7d420b00a30e9aa0cf18ce8a3e7ae9067f"
+    },
+    {
+      "id": "zip/pixiv",
+      "url": "https://www.pixiv.net/ajax/user/18604994?full=1&lang=zh",
+      "observedAt": "2026-12-26T06:38:52.488Z",
+      "status": 200,
+      "sha256": "161ad305d555bc58da1331d3f77c736f26364844eef335e392fa8af643fce790"
+    },
+    {
+      "id": "zip/updates",
+      "url": "https://www.pixiv.net/ajax/illust/150718881?lang=zh",
+      "observedAt": "2026-12-26T06:38:54.234Z",
+      "status": 200,
+      "sha256": "151c7d84a6586d1bee4e3ef4fe6624df4daaa3235d358e241ece7d3ce457428d"
+    },
+    {
+      "id": "extra/gallery",
+      "url": "https://www.pixiv.net/ajax/illust/150718881/pages?lang=zh",
+      "observedAt": "2026-12-26T06:42:25.914Z",
+      "status": 200,
+      "sha256": "a68cf42508d69b74adfa78ace7ccd85c01869872a3a940adb1c751ec613d1537"
+    },
+    {
+      "id": "bili-posts/zipzippipe-ascend",
+      "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1254840996970102805&features=itemOpusStyle",
+      "observedAt": "2026-12-26T06:41:39.912Z",
+      "status": 200,
+      "sha256": "2636845084937ba235b7ee5e5683a9553a6c5f46d35179c357ba2dd6f7f55669"
+    },
+    {
+      "id": "bili-posts/zipzippipe-github-copilot",
+      "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1258988140077514757&features=itemOpusStyle",
+      "observedAt": "2026-12-26T06:41:41.316Z",
+      "status": 200,
+      "sha256": "5147a5f73b5ff9f41b17e73a0a8370741e51f978c68de990ba28aa2928ddfe60"
+    },
+    {
+      "id": "bili-posts/zipzippipe-huggingface",
+      "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1246404332576833541&features=itemOpusStyle",
+      "observedAt": "2026-12-26T06:41:43.270Z",
+      "status": 200,
+      "sha256": "61aae58ad96caec260cfdf1c829e786d0ae63ce557db676e1a16efc440494a46"
+    },
+    {
+      "id": "bili-posts/zipzippipe-jev",
+      "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1253808555541135367&features=itemOpusStyle",
+      "observedAt": "2026-12-26T06:41:44.679Z",
+      "status": 200,
+      "sha256": "20fd44099681c4624a4287c5fef292261fb8fb264488133dc439bd357092ada1"
+    },
+    {
+      "id": "bili-posts/zipzippipe-kiro",
+      "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1233310497725481001&features=itemOpusStyle",
+      "observedAt": "2026-12-26T06:41:46.088Z",
+      "status": 200,
+      "sha256": "811bb802eda80f923ba18a7ecee9e2fe0051e045038d99caec00f386d7d93875"
+    },
+    {
+      "id": "bili-posts/zipzippipe-lobehub",
+      "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1257825333538717705&features=itemOpusStyle",
+      "observedAt": "2026-12-26T06:41:47.500Z",
+      "status": 200,
+      "sha256": "47c962f01975fb2790184765ec1037b37a44dc20b6e861dffb054b434303e3b6"
+    },
+    {
+      "id": "bili-posts/zipzippipe-generative-ai-20k-original",
+      "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1244061599751208994&features=itemOpusStyle",
+      "observedAt": "2026-12-26T06:42:06.669Z",
+      "status": 200,
+      "sha256": "75adda7316106d2d742d8f57d352017df223044387b5d7e0348bdf444bb0c2a9"
+    },
+    {
+      "id": "bili-posts/zipzippipe-novelai",
+      "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1243825685770797113&features=itemOpusStyle",
+      "observedAt": "2026-12-26T06:41:48.904Z",
+      "status": 200,
+      "sha256": "8c9b949fd340d7f8c506f42407cd9697a5ed02358eeb186b7b019cc98cd7513c"
+    },
+    {
+      "id": "bili-posts/zipzippipe-opencode",
+      "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1233069202138464289&features=itemOpusStyle",
+      "observedAt": "2026-12-26T06:41:50.364Z",
+      "status": 200,
+      "sha256": "40e680c2dbb4da7beef073359143ea1cf4784afa95966373d260234d18734eae"
+    },
+    {
+      "id": "extra/suno",
+      "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1271629650487935008&features=itemOpusStyle",
+      "observedAt": "2026-12-26T06:42:25.908Z",
+      "status": 200,
+      "sha256": "035b459c94c184be9e37548f3b4dbf11f58cc013fd865ade03e640807c9d2630"
+    },
+    {
+      "id": "bili-posts/zipzippipe-zcode",
+      "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=1240327263126290448&features=itemOpusStyle",
+      "observedAt": "2026-12-26T06:41:51.785Z",
+      "status": 200,
+      "sha256": "92c7b1a7b2a327c733a11c5eefe8b91849e7bea5bcd54d1b8f1c93c8455f10a0"
+    },
+    {
+      "id": "anchors/green-thursday-dalle3-twin-muses-original",
+      "url": "https://note.com/glossy_stoat7085/n/n485dd36dbdae",
+      "observedAt": "2026-12-26T06:50:56.207Z",
+      "status": 200,
+      "sha256": "6bd8feadbfa18c890e1d3627d2efc00400c140bb08dadb9225a6846e3071b2f9",
+      "fragmentCheck": {
+        "observedAt": "2026-12-26T07:24:21.915Z",
+        "sha256": "8fc52c47f2a89d4dabf83221e386297f7ffc62245783c1af5d0ebf063001f2f4",
+        "figures": 3
+      }
+    },
+    {
+      "id": "anchors/green-thursday-dalle3-quadra-venus-designs",
+      "url": "https://note.com/glossy_stoat7085/n/n8103695ad391",
+      "observedAt": "2026-12-26T06:50:57.238Z",
+      "status": 200,
+      "sha256": "99cd50874cc92a14f2b496c254e2f71910753bc5b858f83bc7f810736d2837e2",
+      "fragmentCheck": {
+        "observedAt": "2026-12-26T07:24:21.917Z",
+        "sha256": "bd6b188ee6507c363ed5441108de1184dd9a86c4356b084287581adea02ae1fe",
+        "figures": 9
+      }
+    },
+    {
+      "id": "anchors/green-thursday-dalle3-six-sisters-gallery",
+      "url": "https://note.com/glossy_stoat7085/n/n733eae17ef97",
+      "observedAt": "2026-12-26T06:50:57.714Z",
+      "status": 200,
+      "sha256": "b01f77c59d4f300345333a774c4541b56c6fe02820f8c3a4915e7512ba5d842d",
+      "fragmentCheck": {
+        "observedAt": "2026-12-26T07:24:25.377Z",
+        "sha256": "46c355320515e07378080b14b8020c7756472273a31c2be0c9dce21ae6a498a9",
+        "figures": 7
+      }
+    },
+    {
+      "id": "anchors/green-thursday-dalle3-binary-duana-gallery",
+      "url": "https://note.com/glossy_stoat7085/n/n42cde7d97940",
+      "observedAt": "2026-12-26T06:50:58.441Z",
+      "status": 200,
+      "sha256": "2e7397de252c255cbc350a57dccf118f4995a937b5f85c1fca1f6eb3473a0ba7",
+      "fragmentCheck": {
+        "observedAt": "2026-12-26T07:24:25.379Z",
+        "sha256": "d1b5eeec482177454e26499ddb72a06887fd2547a6f8dcbf2b48293863a62639",
+        "figures": 10
+      }
+    },
+    {
+      "id": "anchors/green-thursday-midjourney-trio-designs",
+      "url": "https://note.com/glossy_stoat7085/n/n81e2cbaeffcd",
+      "observedAt": "2026-12-26T06:50:58.578Z",
+      "status": 200,
+      "sha256": "595867ed89500081fbec263ae81f161640e4c79decd3b0378a11a086db86c0a5",
+      "fragmentCheck": {
+        "observedAt": "2026-12-26T07:24:26.547Z",
+        "sha256": "479f599f5ca3d7c4fa76b5dc016f3886643c1c40eb5fd70ebd3cac357afe6c00",
+        "figures": 10
+      }
+    },
+    {
+      "id": "anchors/green-thursday-midjourney-trio-office",
+      "url": "https://note.com/glossy_stoat7085/n/n9e39d6161ffe",
+      "observedAt": "2026-12-26T06:51:00.406Z",
+      "status": 200,
+      "sha256": "035a6fd4e164c96ebda95837bc3244de81166c77642d234fce29ce49c178cc76",
+      "fragmentCheck": {
+        "observedAt": "2026-12-26T07:24:26.563Z",
+        "sha256": "c4f42a95697374f6deb7e52b4451f964530575f81eb1ab385da9d7e26bc9eb49",
+        "figures": 10
+      }
+    },
+    {
+      "id": "anchors/green-thursday-midjourney-fides-original",
+      "url": "https://note.com/glossy_stoat7085/n/n8960e4432d38",
+      "observedAt": "2026-12-26T06:50:56.716Z",
+      "status": 200,
+      "sha256": "3405dfdae6facb609d09d456ab1ed5d694eb4e4f3c9a596143f2075ef344169b",
+      "fragmentCheck": {
+        "observedAt": "2026-12-26T07:24:27.728Z",
+        "sha256": "c3fbbd84635b888bebc9794ab9efae5d24cfb053329e395113ec2f056fb62d8e",
+        "figures": 7
+      }
+    },
+    {
+      "id": "figures/links-lt-namazu-anima-codex-lim-process",
+      "url": "https://note.com/links_lt/n/n601a51725cf0",
+      "observedAt": "2026-12-26T06:48:19.736Z",
+      "status": 200,
+      "sha256": "a75701bca05b845316404f7ebabd2bc6fe02814ce4f56b35e51d4d377974cbaf",
+      "fragmentCheck": {
+        "observedAt": "2026-12-26T07:24:27.740Z",
+        "sha256": "d1f7fda1cf243e186ae99a188c541ecc544f03f5a488f0eca79394b8fd0aa0c3",
+        "figures": 3,
+        "promptParagraph": "9affbabb-41b1-49a9-8e56-8647aa438a28"
+      }
+    },
+    {
+      "id": "figures/linkslt3",
+      "url": "https://note.com/links_lt/n/n4a716d91dde5",
+      "observedAt": "2026-12-26T06:48:19.742Z",
+      "status": 200,
+      "sha256": "dab3c5866992bcf46cb4dc1f0379600f2965166de29c489f2e3bc82e89242a1d",
+      "fragmentCheck": {
+        "observedAt": "2026-12-26T07:24:29.277Z",
+        "sha256": "6f4f8400bb89ee9b027c21bbca5273f56223efe96d19e82c9b0c8f939921b155",
+        "figures": 2
+      }
+    },
+    {
+      "id": "figures/linkslt",
+      "url": "https://note.com/links_lt/n/n22a5c07a48d8",
+      "observedAt": "2026-12-26T06:48:19.739Z",
+      "status": 200,
+      "sha256": "2179336ee27c76b5dadee9e8b13d8f5a15dc0b17ffdc2d58a4ac63b78393dea1",
+      "fragmentCheck": {
+        "observedAt": "2026-12-26T07:24:29.756Z",
+        "sha256": "9f540b9a3e91fad457e52abd9fc7d88ee7e34c4c2c4fe82ed18590fc7ff28948",
+        "figures": 1
+      }
+    },
+    {
+      "id": "notes/larcRead",
+      "url": "https://raw.githubusercontent.com/larcgpt/ai-model-musume/8899faddadb58f639722eb1db2e1e6458893246b/README.md",
+      "observedAt": "2026-12-26T06:44:34.170Z",
+      "status": 200,
+      "sha256": "b20fdeb122de8db9b9fc101cb42d8566e742a8c3d6a654119af3b8b540f57695"
+    },
+    {
+      "id": "notes/larcsettings",
+      "url": "https://raw.githubusercontent.com/larcgpt/ai-model-musume/8899faddadb58f639722eb1db2e1e6458893246b/settings.md",
+      "observedAt": "2026-12-26T06:44:38.976Z",
+      "status": 200,
+      "sha256": "f32da98775616fb2180b3cdcf51652602a9224f700e9affb8f58ba5b9842378f"
+    },
+    {
+      "id": "anchors/notebook-16",
+      "url": "https://cent-p2b2.hatenablog.com/entry/2026/07/27/181159",
+      "observedAt": "2026-12-26T06:50:51.398Z",
+      "status": 200,
+      "sha256": "44bd878c11081b2650b0a664cd6d910c61da64ba7aeafd3c5e101f0c535cbf34"
+    },
+    {
+      "id": "anchors/notebook-25",
+      "url": "https://cent-p2b2.hatenablog.com/entry/2026/07/12/060200",
+      "observedAt": "2026-12-26T06:50:52.194Z",
+      "status": 200,
+      "sha256": "8f0b21afb06579ff9e3b2325ca6cfd785ab95bb8fe6295a02ad918759d74bbd5"
+    },
+    {
+      "id": "anchors/notebook-33",
+      "url": "https://cent-p2b2.hatenablog.com/entry/2026/07/11/043612",
+      "observedAt": "2026-12-26T06:50:52.827Z",
+      "status": 200,
+      "sha256": "63625521db63e480a4d28373abce3093f911e218a622a7f6285f7bc25c296ebd"
+    },
+    {
+      "id": "anchors/notebook-65",
+      "url": "https://cent-p2b2.hatenablog.com/entry/2026/12/13/180000",
+      "observedAt": "2026-12-26T06:50:54.624Z",
+      "status": 200,
+      "sha256": "77ceebf9fd1b62bf41a7d8e7c27b9fb10d6dc903a3019e22930c28a5bdc59e80"
+    },
+    {
+      "id": "anchors/notebook-7",
+      "url": "https://cent-p2b2.hatenablog.com/entry/2026/11/21/101626",
+      "observedAt": "2026-12-26T06:50:47.748Z",
+      "status": 200,
+      "sha256": "cab94df1b1e1b18fa967b700115e978cdd106808a0465a4483d11308e86443a8"
+    },
+    {
+      "id": "anchors/notebook62",
+      "url": "https://cent-p2b2.hatenablog.com/entry/2026/11/29/101637",
+      "observedAt": "2026-12-26T06:50:55.334Z",
+      "status": 200,
+      "sha256": "2b77d0c17c2ef7802badeca8e4ec867f74607754b68480e1d2910a2d98b3cdc0"
+    },
+    {
+      "id": "others/shuyuyin-suno-christmas",
+      "url": "https://pixai.art/artwork/2069872753839766021",
+      "observedAt": "2026-12-26T06:38:44.190Z",
+      "status": 200,
+      "sha256": "9f888d4bb8a06757447b92e770eb02a9480e7c2dcfc8e3d2cf36438e07040f1e"
+    },
+    {
+      "id": "notes/pixai",
+      "url": "https://pixai.art/terms",
+      "observedAt": "2026-12-26T06:44:39.644Z",
+      "status": 200,
+      "sha256": "ffaea63cb5ae892598053c6b24fa3682b7a526d4cdb49e086c8121d4b2bbd04f"
+    },
+    {
+      "id": "author3/linksSite",
+      "url": "https://aihikiyose.com/",
+      "observedAt": "2026-12-26T06:49:21.359Z",
+      "status": 200,
+      "sha256": "d050c519595c83b1e71269da359f58aa61106ce107765eaae17b1ee8202d4bd4"
+    }
+  ],
+  "files": [
+    {
+      "key": "antigravity-pixiv",
+      "author": "ZipZipPipe",
+      "kind": "portrait",
+      "post": "https://www.pixiv.net/artworks/150718881",
+      "position": 3,
+      "check": "extra/gallery",
+      "source": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p2.jpg",
+      "width": 941,
+      "height": 1672,
+      "format": "jpeg",
+      "bytes": 1310687,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:43:48.761Z",
+      "sha256": "db61d89082abc47abc589b263020f6b71b67f578abbe061ccbc8dcaafa6bcb0c",
+      "originalUse": "link-only",
+      "publishedAt": "2026-10-11T05:51:00+00:00",
+      "title": "一些更新",
+      "captionCheck": "zip/updates",
+      "captionSha256": "01e8842b11491fe3ea5630739fe98ce021b9af28a5ce3b0fbada1373743cab8c"
+    },
+    {
+      "key": "ascend-bilibili",
+      "author": "ZipZipPipe",
+      "kind": "portrait",
+      "post": "https://www.bilibili.com/opus/1254840996970102805",
+      "position": 1,
+      "check": "bili-posts/zipzippipe-ascend",
+      "source": "https://i0.hdslb.com/bfs/new_dyn/99c25a09188e27100933426d22437ffd4168597.png",
+      "width": 1152,
+      "height": 2048,
+      "format": "png",
+      "bytes": 2858327,
+      "alpha": true,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:43:55.039Z",
+      "sha256": "86cdc01c94b33940112dfce3f6149875458ba1f0743f37ec4e3e9b431cb43196",
+      "originalUse": "link-only",
+      "publishedAt": "2026-10-03T05:03:57.000Z",
+      "title": "昇腾娘",
+      "captionSha256": "777a5998600f40921cf7a028173137bda2d730cd49312b0e094ed5accee39f6c"
+    },
+    {
+      "key": "ascend-pixiv",
+      "author": "ZipZipPipe",
+      "kind": "portrait",
+      "post": "https://www.pixiv.net/artworks/150718881",
+      "position": 17,
+      "check": "extra/gallery",
+      "source": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p16.jpg",
+      "width": 1152,
+      "height": 2048,
+      "format": "jpeg",
+      "bytes": 1256323,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:43:51.771Z",
+      "sha256": "4405575e9f1af70039dcfb23f9da80dfcf74e913b43f226d0fc4160f5a88811b",
+      "originalUse": "link-only",
+      "publishedAt": "2026-10-11T05:51:00+00:00",
+      "title": "一些更新",
+      "captionCheck": "zip/updates",
+      "captionSha256": "01e8842b11491fe3ea5630739fe98ce021b9af28a5ce3b0fbada1373743cab8c"
+    },
+    {
+      "key": "comfyui-pixiv",
+      "author": "ZipZipPipe",
+      "kind": "portrait",
+      "post": "https://www.pixiv.net/artworks/150718881",
+      "position": 5,
+      "check": "extra/gallery",
+      "source": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p4.jpg",
+      "width": 941,
+      "height": 1672,
+      "format": "jpeg",
+      "bytes": 1506557,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:43:47.420Z",
+      "sha256": "9d0559b69db7353a89ba415355a56fab12c07ad3d8a8c3ae928697c391109e71",
+      "originalUse": "link-only",
+      "publishedAt": "2026-10-11T05:51:00+00:00",
+      "title": "一些更新",
+      "captionCheck": "zip/updates",
+      "captionSha256": "01e8842b11491fe3ea5630739fe98ce021b9af28a5ce3b0fbada1373743cab8c"
+    },
+    {
+      "key": "github-copilot-bilibili",
+      "author": "ZipZipPipe",
+      "kind": "portrait",
+      "post": "https://www.bilibili.com/opus/1258988140077514757",
+      "position": 1,
+      "check": "bili-posts/zipzippipe-github-copilot",
+      "source": "https://i0.hdslb.com/bfs/new_dyn/c791c9a063b0c2e4fbbf58b7a20b2d064168597.png",
+      "width": 1152,
+      "height": 2048,
+      "format": "png",
+      "bytes": 2695515,
+      "alpha": true,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:43:59.180Z",
+      "sha256": "4978e1ee21470cd1a1dd550a83b259e7e55f78204a3166f3f4f47fc9e34c364a",
+      "originalUse": "link-only",
+      "publishedAt": "2026-10-14T09:16:59.000Z",
+      "title": "GitHub Copilot",
+      "captionSha256": "7bd0381e1a4de3345b122e7f452696c784e4601ef1620c4d7c947ec391b1ec2b"
+    },
+    {
+      "key": "huggingface-bilibili",
+      "author": "ZipZipPipe",
+      "kind": "portrait",
+      "post": "https://www.bilibili.com/opus/1246404332576833541",
+      "position": 1,
+      "check": "bili-posts/zipzippipe-huggingface",
+      "source": "https://i0.hdslb.com/bfs/new_dyn/4bbbdb46e485457311f827d9912ab7d84168597.png",
+      "width": 1152,
+      "height": 2048,
+      "format": "png",
+      "bytes": 2683965,
+      "alpha": true,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:43:57.655Z",
+      "sha256": "0f848d326d441b9827351c7673a0a2a735234a9bad2237f5362958725f3d7962",
+      "originalUse": "link-only",
+      "publishedAt": "2026-09-10T11:25:23.000Z",
+      "title": "Hugging Face",
+      "captionSha256": "c2f00afd8ffec59aaaea82a89d39880a8af235db342005a01ad6a3dcc39e0d44"
+    },
+    {
+      "key": "huggingface-pixiv",
+      "author": "ZipZipPipe",
+      "kind": "portrait",
+      "post": "https://www.pixiv.net/artworks/150718881",
+      "position": 12,
+      "check": "extra/gallery",
+      "source": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p11.jpg",
+      "width": 1152,
+      "height": 2048,
+      "format": "jpeg",
+      "bytes": 1337063,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:43:50.242Z",
+      "sha256": "34d36add1d9cd51fd8c3978d14c622268ffb0be3c0a7a0e6a18b16cf14914033",
+      "originalUse": "link-only",
+      "publishedAt": "2026-10-11T05:51:00+00:00",
+      "title": "一些更新",
+      "captionCheck": "zip/updates",
+      "captionSha256": "01e8842b11491fe3ea5630739fe98ce021b9af28a5ce3b0fbada1373743cab8c"
+    },
+    {
+      "key": "jev-bilibili",
+      "author": "ZipZipPipe",
+      "kind": "portrait",
+      "post": "https://www.bilibili.com/opus/1253808555541135367",
+      "position": 1,
+      "check": "bili-posts/zipzippipe-jev",
+      "source": "https://i0.hdslb.com/bfs/new_dyn/9aa79fcb3cb05dfe539373e29a58d8444168597.png",
+      "width": 1152,
+      "height": 2048,
+      "format": "png",
+      "bytes": 2896150,
+      "alpha": true,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:43:56.359Z",
+      "sha256": "3eaf540d9b3d2af09779a677696f93f0412ff3d8cab02ae60af17c719974d879",
+      "originalUse": "link-only",
+      "publishedAt": "2026-09-30T10:17:33.000Z",
+      "title": "JEV娘",
+      "captionSha256": "4412cdfa7453450ff4c8b91cdaa365a4a8fd8e1bd89ccfa33bd8e2582b06c266"
+    },
+    {
+      "key": "jev-pixiv",
+      "author": "ZipZipPipe",
+      "kind": "portrait",
+      "post": "https://www.pixiv.net/artworks/150718881",
+      "position": 9,
+      "check": "extra/gallery",
+      "source": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p8.jpg",
+      "width": 1152,
+      "height": 2048,
+      "format": "jpeg",
+      "bytes": 1367038,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:43:50.073Z",
+      "sha256": "28976cbcc878cd920d83d043468a32e93bdaa38008bb518291bb59b442fdcc25",
+      "originalUse": "link-only",
+      "publishedAt": "2026-10-11T05:51:00+00:00",
+      "title": "一些更新",
+      "captionCheck": "zip/updates",
+      "captionSha256": "01e8842b11491fe3ea5630739fe98ce021b9af28a5ce3b0fbada1373743cab8c"
+    },
+    {
+      "key": "kiro-group",
+      "author": "ZipZipPipe",
+      "kind": "group",
+      "post": "https://www.bilibili.com/opus/1233310497725481001",
+      "position": 1,
+      "check": "bili-posts/zipzippipe-kiro",
+      "source": "https://i0.hdslb.com/bfs/new_dyn/b346fb649a853bc4dbaaaaa2f138b1d54168597.png",
+      "width": 1254,
+      "height": 1254,
+      "format": "png",
+      "bytes": 2144480,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:43:58.260Z",
+      "sha256": "0d761ca5c6243414e91f6d086fdd82504ce4e6e475ad1434782808cdcf5c2cd5",
+      "originalUse": "link-only",
+      "publishedAt": "2026-08-06T04:34:37.000Z",
+      "title": "2000！万岁≧▽≦",
+      "captionSha256": "6e19d3480cd7824437ab45dd5c3ae7d17d8f967cd1c6ea5dfbab8fce222489e7"
+    },
+    {
+      "key": "kiro-pixiv",
+      "author": "ZipZipPipe",
+      "kind": "portrait",
+      "post": "https://www.pixiv.net/artworks/150718881",
+      "position": 7,
+      "check": "extra/gallery",
+      "source": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p6.jpg",
+      "width": 1536,
+      "height": 2752,
+      "format": "jpeg",
+      "bytes": 3619186,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:43:49.879Z",
+      "sha256": "7f9bec7fbdc9303bc4bf9226dc80a1771b163f6a274714707821dd3095a478ab",
+      "originalUse": "link-only",
+      "publishedAt": "2026-10-11T05:51:00+00:00",
+      "title": "一些更新",
+      "captionCheck": "zip/updates",
+      "captionSha256": "01e8842b11491fe3ea5630739fe98ce021b9af28a5ce3b0fbada1373743cab8c"
+    },
+    {
+      "key": "lobehub-bilibili",
+      "author": "ZipZipPipe",
+      "kind": "portrait",
+      "post": "https://www.bilibili.com/opus/1257825333538717705",
+      "position": 1,
+      "check": "bili-posts/zipzippipe-lobehub",
+      "source": "https://i0.hdslb.com/bfs/new_dyn/7d2ce06dfd9e963a4956ed679367e96c4168597.png",
+      "width": 1152,
+      "height": 2048,
+      "format": "png",
+      "bytes": 2388955,
+      "alpha": true,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:43:55.332Z",
+      "sha256": "2decd148d7db64957f6ace68bada0be346acf5430554ed43554e39c4c1a28352",
+      "originalUse": "link-only",
+      "publishedAt": "2026-10-11T06:04:42.000Z",
+      "title": "lobehub娘",
+      "captionSha256": "ddfd163bd99c62b1fc57c1042cabea1a0e735033bf4a23006cc198444477d53f"
+    },
+    {
+      "key": "lobehub-pixiv",
+      "author": "ZipZipPipe",
+      "kind": "portrait",
+      "post": "https://www.pixiv.net/artworks/150718881",
+      "position": 14,
+      "check": "extra/gallery",
+      "source": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p13.jpg",
+      "width": 1152,
+      "height": 2048,
+      "format": "jpeg",
+      "bytes": 1086962,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:43:51.094Z",
+      "sha256": "22eec6a87cc64dd78003a2db3ed9c0b60ea6c6ed0c6d648038e751d7338c9308",
+      "originalUse": "link-only",
+      "publishedAt": "2026-10-11T05:51:00+00:00",
+      "title": "一些更新",
+      "captionCheck": "zip/updates",
+      "captionSha256": "01e8842b11491fe3ea5630739fe98ce021b9af28a5ce3b0fbada1373743cab8c"
+    },
+    {
+      "key": "midjourney-group",
+      "author": "ZipZipPipe",
+      "kind": "group",
+      "post": "https://www.bilibili.com/opus/1244061599751208994",
+      "position": 1,
+      "check": "bili-posts/zipzippipe-generative-ai-20k-original",
+      "source": "https://i0.hdslb.com/bfs/new_dyn/eb31f931f79a757d590c66da8bcc63954168597.png",
+      "width": 1254,
+      "height": 1254,
+      "format": "png",
+      "bytes": 2238485,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:44:00.890Z",
+      "sha256": "f949969abd278a6b3d0f45e076420aae3b59febd56b70fc148a019871620ca66",
+      "originalUse": "link-only",
+      "publishedAt": "2026-09-04T03:54:23.000Z",
+      "title": "2万粉贺图——生成式大模型",
+      "captionSha256": "f73a8ac107b9790fe3fd244f1e58a8634ba3cfc0955314b6f17a8f241e8b8d3c"
+    },
+    {
+      "key": "midjourney-pixiv",
+      "author": "ZipZipPipe",
+      "kind": "portrait",
+      "post": "https://www.pixiv.net/artworks/150718881",
+      "position": 13,
+      "check": "extra/gallery",
+      "source": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p12.jpg",
+      "width": 1152,
+      "height": 2048,
+      "format": "jpeg",
+      "bytes": 1747796,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:43:50.720Z",
+      "sha256": "7718ea51d50d1254fc0c34bb3d71d790082958baeba4c385841ebcfa4c4163b8",
+      "originalUse": "link-only",
+      "publishedAt": "2026-10-11T05:51:00+00:00",
+      "title": "一些更新",
+      "captionCheck": "zip/updates",
+      "captionSha256": "01e8842b11491fe3ea5630739fe98ce021b9af28a5ce3b0fbada1373743cab8c"
+    },
+    {
+      "key": "novelai-bilibili",
+      "author": "ZipZipPipe",
+      "kind": "portrait",
+      "post": "https://www.bilibili.com/opus/1243825685770797113",
+      "position": 1,
+      "check": "bili-posts/zipzippipe-novelai",
+      "source": "https://i0.hdslb.com/bfs/new_dyn/c05af80bf59d4dcd075be5fe9bf095f74168597.png",
+      "width": 1152,
+      "height": 2048,
+      "format": "png",
+      "bytes": 2564766,
+      "alpha": true,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:43:56.244Z",
+      "sha256": "dc6d6f0b4ec0061998cd804f6866322d164e2b744841115c36310f368ed0be6d",
+      "originalUse": "link-only",
+      "publishedAt": "2026-09-03T12:38:55.000Z",
+      "title": "Novel AI娘",
+      "captionSha256": "695fcc66a0549704808a4079f5ea47159c7b77cdd7ca1d9b788bc4fddd5644a3"
+    },
+    {
+      "key": "novelai-pixiv",
+      "author": "ZipZipPipe",
+      "kind": "portrait",
+      "post": "https://www.pixiv.net/artworks/150718881",
+      "position": 15,
+      "check": "extra/gallery",
+      "source": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p14.jpg",
+      "width": 1152,
+      "height": 2048,
+      "format": "jpeg",
+      "bytes": 1895892,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:43:51.131Z",
+      "sha256": "a9e920abad173f1a11e98dc0b4ea4c98c2e02493493971694ca18cc019a86cfb",
+      "originalUse": "link-only",
+      "publishedAt": "2026-10-11T05:51:00+00:00",
+      "title": "一些更新",
+      "captionCheck": "zip/updates",
+      "captionSha256": "01e8842b11491fe3ea5630739fe98ce021b9af28a5ce3b0fbada1373743cab8c"
+    },
+    {
+      "key": "opencode-bilibili",
+      "author": "ZipZipPipe",
+      "kind": "portrait",
+      "post": "https://www.bilibili.com/opus/1233069202138464289",
+      "position": 9,
+      "check": "bili-posts/zipzippipe-opencode",
+      "source": "https://i0.hdslb.com/bfs/new_dyn/de8addda736dba61ad620718c42dcfe54168597.png",
+      "width": 2160,
+      "height": 3840,
+      "format": "png",
+      "bytes": 5280517,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:43:54.997Z",
+      "sha256": "06ae5275908dba4c90a6c7480dbcb51d5cdebee2d728aa5c07f68d9067d90093",
+      "originalUse": "link-only",
+      "publishedAt": "2026-08-05T12:58:16.000Z",
+      "title": "所有的AI们，和OpenCode",
+      "captionSha256": "9ca7f6a757eb06db69956cbc5f7b31b1c13a2176e8d7cc45266556ddfa0a77ec"
+    },
+    {
+      "key": "opencode-pixiv",
+      "author": "ZipZipPipe",
+      "kind": "portrait",
+      "post": "https://www.pixiv.net/artworks/150718881",
+      "position": 2,
+      "check": "extra/gallery",
+      "source": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p1.jpg",
+      "width": 2160,
+      "height": 3840,
+      "format": "jpeg",
+      "bytes": 3129871,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:43:47.924Z",
+      "sha256": "cdd674d1d748bdfe62fac757798093899e5c1b8a1d3f29e03765f7f01b69ba43",
+      "originalUse": "link-only",
+      "publishedAt": "2026-10-11T05:51:00+00:00",
+      "title": "一些更新",
+      "captionCheck": "zip/updates",
+      "captionSha256": "01e8842b11491fe3ea5630739fe98ce021b9af28a5ce3b0fbada1373743cab8c"
+    },
+    {
+      "key": "suno-bilibili",
+      "author": "ZipZipPipe",
+      "kind": "portrait",
+      "post": "https://www.bilibili.com/opus/1271629650487935008",
+      "position": 1,
+      "check": "extra/suno",
+      "source": "https://i0.hdslb.com/bfs/new_dyn/d6632567c1fcf8302e0d5a5d27d178114168597.png",
+      "width": 1152,
+      "height": 2048,
+      "format": "png",
+      "bytes": 2104600,
+      "alpha": true,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:44:01.264Z",
+      "sha256": "aef27eed8ea5f4e8284bd65bf5a4db3f4a78565c344683023e014dfd30794c1a",
+      "originalUse": "link-only",
+      "publishedAt": "2026-11-17T10:52:30.000Z",
+      "title": "Suno娘",
+      "captionSha256": "65ccbb8225de87cea69a25aa5d21e53fee8698c636f634aed887940184181f76"
+    },
+    {
+      "key": "zcode-bilibili",
+      "author": "ZipZipPipe",
+      "kind": "portrait",
+      "post": "https://www.bilibili.com/opus/1240327263126290448",
+      "position": 1,
+      "check": "bili-posts/zipzippipe-zcode",
+      "source": "https://i0.hdslb.com/bfs/new_dyn/67c7470246033263aa54d3ea640212e74168597.png",
+      "width": 1152,
+      "height": 2048,
+      "format": "png",
+      "bytes": 1925627,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:43:56.832Z",
+      "sha256": "405cd1a582834013d3657bd977733678e5b2a4803b5725354db4c9af56bc5550",
+      "originalUse": "link-only",
+      "publishedAt": "2026-08-25T02:23:15.000Z",
+      "title": "Zcode娘人设",
+      "captionSha256": "1b1f367923f317a08ff15b73673b855f2192fd463b3f0c95a323c12523f7df1c"
+    },
+    {
+      "key": "zcode-pixiv",
+      "author": "ZipZipPipe",
+      "kind": "portrait",
+      "post": "https://www.pixiv.net/artworks/150718881",
+      "position": 16,
+      "check": "extra/gallery",
+      "source": "https://i.pximg.net/img-original/img/2026/10/11/14/51/49/150718881_p15.jpg",
+      "width": 1152,
+      "height": 2048,
+      "format": "jpeg",
+      "bytes": 1593074,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:43:51.725Z",
+      "sha256": "f0b044ab0c790b61539e648c9972b4e3a3176a33cd9ad457f7832a50ffe3d2bb",
+      "originalUse": "link-only",
+      "publishedAt": "2026-10-11T05:51:00+00:00",
+      "title": "一些更新",
+      "captionCheck": "zip/updates",
+      "captionSha256": "01e8842b11491fe3ea5630739fe98ce021b9af28a5ce3b0fbada1373743cab8c"
+    },
+    {
+      "key": "dalle3-04-1",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n485dd36dbdae",
+      "position": 1,
+      "check": "anchors/green-thursday-dalle3-twin-muses-original",
+      "source": "https://assets.st-note.com/img/1788355430-5kEDq26BSlJv0fzhNPMrVZL8.jpg",
+      "width": 768,
+      "height": 1376,
+      "format": "jpeg",
+      "bytes": 186716,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:48:02.476Z",
+      "sha256": "9ca10db3d7470fe8836c7fa4f85a698e3b1dc76ad2a053a595a9819e71ebf03a",
+      "originalUse": "link-only",
+      "anchor": "c88cf53b-ff98-4a0d-a4b3-b5fbb21960d7",
+      "publishedAt": "2026-09-02T22:45:40.000+09:00"
+    },
+    {
+      "key": "dalle3-04-2",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n485dd36dbdae",
+      "position": 2,
+      "check": "anchors/green-thursday-dalle3-twin-muses-original",
+      "source": "https://assets.st-note.com/img/1788355787-HV7DkZ642bnieKfoCavNI5zX.jpg",
+      "width": 768,
+      "height": 1376,
+      "format": "jpeg",
+      "bytes": 146696,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:48:02.275Z",
+      "sha256": "37d21374489e0173e06f95f3c329bf180652b04595a78718dfa2c48aff1b8d0e",
+      "originalUse": "link-only",
+      "anchor": "355ed0e4-065e-4842-b33d-e3e100c0d842",
+      "publishedAt": "2026-09-02T22:45:40.000+09:00"
+    },
+    {
+      "key": "dalle3-04-3",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n485dd36dbdae",
+      "position": 3,
+      "check": "anchors/green-thursday-dalle3-twin-muses-original",
+      "source": "https://assets.st-note.com/img/1788355819-4OsTfD5RkY1qh8nzVNmiKLdt.jpg",
+      "width": 768,
+      "height": 1375,
+      "format": "jpeg",
+      "bytes": 153662,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:48:02.876Z",
+      "sha256": "512937d97cace486db8829d8584651141820156fb96cb52c938c880f5137b653",
+      "originalUse": "link-only",
+      "anchor": "23728b8b-f9bf-4184-ad0e-a6a02d998f18",
+      "publishedAt": "2026-09-02T22:45:40.000+09:00"
+    },
+    {
+      "key": "dalle3-16-1-1",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n8103695ad391",
+      "position": 1,
+      "check": "anchors/green-thursday-dalle3-quadra-venus-designs",
+      "source": "https://assets.st-note.com/img/1788733618-0EY4SI7K3wrxHMNTGAO1Depi.jpg",
+      "width": 768,
+      "height": 1376,
+      "format": "jpeg",
+      "bytes": 219624,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:48:08.920Z",
+      "sha256": "a47adcad5016fc371e61f7191d1b09c20e805ac0236a0b5a58210e870d53ec4a",
+      "originalUse": "link-only",
+      "anchor": "2d194215-37ed-4cdb-9350-5093e627f15d",
+      "publishedAt": "2026-09-07T20:28:14.000+09:00"
+    },
+    {
+      "key": "dalle3-16-1-2",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n8103695ad391",
+      "position": 2,
+      "check": "anchors/green-thursday-dalle3-quadra-venus-designs",
+      "source": "https://assets.st-note.com/img/1788733618-Jg1vu2Zzbt7IiOw0yYah58ef.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "jpeg",
+      "bytes": 233697,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:48:09.486Z",
+      "sha256": "8efa509f729c541afffb9fd762022c55bf9bf71684af2fcfdb5890074c3a558b",
+      "originalUse": "link-only",
+      "anchor": "3ab7b5fb-ecf7-4901-9fb1-09bee65dbc3c",
+      "publishedAt": "2026-09-07T20:28:14.000+09:00"
+    },
+    {
+      "key": "dalle3-16-1-3",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n8103695ad391",
+      "position": 3,
+      "check": "anchors/green-thursday-dalle3-quadra-venus-designs",
+      "source": "https://assets.st-note.com/img/1788778001-xgBzlhykLKrIMb2fwDSeudV6.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "jpeg",
+      "bytes": 243696,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:51:44.522Z",
+      "sha256": "41c7d53eb833291a1cf5dc55ad8e94c72eab8f13b5ffa27b7f43b240b4601dd4",
+      "originalUse": "link-only",
+      "anchor": "ca579e84-4aac-46a0-87b5-e2a849c170c4",
+      "publishedAt": "2026-09-07T20:28:14.000+09:00"
+    },
+    {
+      "key": "dalle3-16-1-4",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n8103695ad391",
+      "position": 4,
+      "check": "anchors/green-thursday-dalle3-quadra-venus-designs",
+      "source": "https://assets.st-note.com/img/1788778093-7PV9tqlxrbIdQOUekz40YFEL.jpg",
+      "width": 768,
+      "height": 1376,
+      "format": "jpeg",
+      "bytes": 189114,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:51:44.690Z",
+      "sha256": "3cf82aa92e2a5fd091fdcb249a8943ffe16b0e7604896f1c6e385009b792c02c",
+      "originalUse": "link-only",
+      "anchor": "0d2043c1-840b-4e0e-9d68-0dc7db56a84d",
+      "publishedAt": "2026-09-07T20:28:14.000+09:00"
+    },
+    {
+      "key": "dalle3-16-1-5",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n8103695ad391",
+      "position": 5,
+      "check": "anchors/green-thursday-dalle3-quadra-venus-designs",
+      "source": "https://assets.st-note.com/img/1788733640-qwkDPXphFcYTlgLbzNZaVKos.jpg",
+      "width": 768,
+      "height": 1376,
+      "format": "jpeg",
+      "bytes": 215876,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:51:45.587Z",
+      "sha256": "21e0a6d38a8a8d260d055009fa7f7a45141250eac5f62c07b2dfcadd565720da",
+      "originalUse": "link-only",
+      "anchor": "64f5d724-320b-4cf1-b415-4c5adb338efc",
+      "publishedAt": "2026-09-07T20:28:14.000+09:00"
+    },
+    {
+      "key": "dalle3-16-1-6",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n8103695ad391",
+      "position": 6,
+      "check": "anchors/green-thursday-dalle3-quadra-venus-designs",
+      "source": "https://assets.st-note.com/img/1788850691-hIYGSA5zL8BuQiEtjCoX9gMn.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "jpeg",
+      "bytes": 234669,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:51:45.107Z",
+      "sha256": "51ca78e442637ebb4dfe16051fb2341a1cdef1259d5f34ea92ad684fa449dd1b",
+      "originalUse": "link-only",
+      "anchor": "0d13dfc8-8374-4191-ba88-15d26395b388",
+      "publishedAt": "2026-09-07T20:28:14.000+09:00"
+    },
+    {
+      "key": "dalle3-16-1-7",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n8103695ad391",
+      "position": 7,
+      "check": "anchors/green-thursday-dalle3-quadra-venus-designs",
+      "source": "https://assets.st-note.com/img/1789696920-MyAdQtc25S3neDEXmNOGWwoj.jpg",
+      "width": 768,
+      "height": 1377,
+      "format": "jpeg",
+      "bytes": 206546,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:51:45.280Z",
+      "sha256": "714f8fcd9098fd694fa0ca0a3399f71b5caafcff6354da06a1ae45a91c1300ac",
+      "originalUse": "link-only",
+      "anchor": "29995d72-a980-4f0c-b9e0-7e374c3eee02",
+      "publishedAt": "2026-09-07T20:28:14.000+09:00"
+    },
+    {
+      "key": "dalle3-16-1-8",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n8103695ad391",
+      "position": 8,
+      "check": "anchors/green-thursday-dalle3-quadra-venus-designs",
+      "source": "https://assets.st-note.com/img/1789696947-lvkLsem8YpjGxcMU9OEzF6Zr.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "jpeg",
+      "bytes": 231077,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:51:45.681Z",
+      "sha256": "b1ec945fe7138e87c93ea762bfaa7f98c38b7441e33046a54fc9eb3f083588a3",
+      "originalUse": "link-only",
+      "anchor": "ff89ed94-cca0-4858-b895-738482db5ca4",
+      "publishedAt": "2026-09-07T20:28:14.000+09:00"
+    },
+    {
+      "key": "dalle3-16-1-9",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n8103695ad391",
+      "position": 9,
+      "check": "anchors/green-thursday-dalle3-quadra-venus-designs",
+      "source": "https://assets.st-note.com/img/1789696967-KRsZwOtNf2P6BAovk0C9EjeI.jpg",
+      "width": 848,
+      "height": 1264,
+      "format": "jpeg",
+      "bytes": 230385,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:51:45.860Z",
+      "sha256": "da6de55d4fff40236760bb6375ede85d08d3ea835d0e97e3a108136fe9971d5e",
+      "originalUse": "link-only",
+      "anchor": "958f4fb7-7ef3-4d09-b475-4fb79584e23a",
+      "publishedAt": "2026-09-07T20:28:14.000+09:00"
+    },
+    {
+      "key": "dalle3-17-1",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n733eae17ef97",
+      "position": 1,
+      "check": "anchors/green-thursday-dalle3-six-sisters-gallery",
+      "source": "https://assets.st-note.com/img/1789699217-RGQ6X0EP58ucWpI1TCa7KNyd.png",
+      "width": 1200,
+      "height": 670,
+      "format": "png",
+      "bytes": 487065,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:48:14.533Z",
+      "sha256": "2933c3b1e36025b9299c2a1c410fad7747c440b42b9e80133b5dcb6f6c32ac87",
+      "originalUse": "link-only",
+      "anchor": "257e93fd-b0e0-4ce8-965a-86b460873d96",
+      "publishedAt": "2026-09-18T11:43:55.000+09:00"
+    },
+    {
+      "key": "dalle3-17-2",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n733eae17ef97",
+      "position": 2,
+      "check": "anchors/green-thursday-dalle3-six-sisters-gallery",
+      "source": "https://assets.st-note.com/img/1789699237-tUzOh7ixeS4PdWMnTXYsC1pB.png",
+      "width": 1200,
+      "height": 670,
+      "format": "png",
+      "bytes": 468637,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:48:14.595Z",
+      "sha256": "f73963be85b3f29ff31f4a56b9c47ea6dcfe318e3832bacfd6a0113f2326e46e",
+      "originalUse": "link-only",
+      "anchor": "101e9618-b308-43d6-9ea1-8b46ce646506",
+      "publishedAt": "2026-09-18T11:43:55.000+09:00"
+    },
+    {
+      "key": "dalle3-17-3",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n733eae17ef97",
+      "position": 3,
+      "check": "anchors/green-thursday-dalle3-six-sisters-gallery",
+      "source": "https://assets.st-note.com/img/1789699254-zTQwKbq7WfYcCOn3LP1sk89Z.png",
+      "width": 768,
+      "height": 1375,
+      "format": "png",
+      "bytes": 583435,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:51:47.678Z",
+      "sha256": "9c69fc9d95622996d85af6cc53306b22521b098f9f4ae3e4ff2de49fe2acbb3e",
+      "originalUse": "link-only",
+      "anchor": "442033e9-2482-48fb-b88a-bd4aff2ea24c",
+      "publishedAt": "2026-09-18T11:43:55.000+09:00"
+    },
+    {
+      "key": "dalle3-17-4",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n733eae17ef97",
+      "position": 4,
+      "check": "anchors/green-thursday-dalle3-six-sisters-gallery",
+      "source": "https://assets.st-note.com/img/1789699282-VbtCxumiF1Z4MDQavYGTpRAe.png",
+      "width": 848,
+      "height": 1264,
+      "format": "png",
+      "bytes": 565202,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:51:47.644Z",
+      "sha256": "e8f09f00c40403732b91b67ee6f969a984affd2870aefc5602feb0da9abbe148",
+      "originalUse": "link-only",
+      "anchor": "a954c26f-f3fa-446e-b20b-80f4289796eb",
+      "publishedAt": "2026-09-18T11:43:55.000+09:00"
+    },
+    {
+      "key": "dalle3-17-5",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n733eae17ef97",
+      "position": 5,
+      "check": "anchors/green-thursday-dalle3-six-sisters-gallery",
+      "source": "https://assets.st-note.com/img/1789699305-i3dZav0Yz1setLWP2n6KQHFU.png",
+      "width": 768,
+      "height": 1375,
+      "format": "png",
+      "bytes": 582482,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:51:47.756Z",
+      "sha256": "7642d3ff37504662b2d9a13de059da6d846fe50740c891d694bcdb0132f480f5",
+      "originalUse": "link-only",
+      "anchor": "b82db92e-2e4e-44ce-b412-409fde17c0ba",
+      "publishedAt": "2026-09-18T11:43:55.000+09:00"
+    },
+    {
+      "key": "dalle3-17-6",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n733eae17ef97",
+      "position": 6,
+      "check": "anchors/green-thursday-dalle3-six-sisters-gallery",
+      "source": "https://assets.st-note.com/img/1789699322-MzvO63QDAWkn7B08Zs9TXh5b.png",
+      "width": 768,
+      "height": 1376,
+      "format": "png",
+      "bytes": 578051,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:51:48.746Z",
+      "sha256": "14a1e59784b884fea20f7587d440e6bb15524f91ced9454ad5ab33990b8263b9",
+      "originalUse": "link-only",
+      "anchor": "5dfde0ee-1349-44f0-907a-8a571693b55d",
+      "publishedAt": "2026-09-18T11:43:55.000+09:00"
+    },
+    {
+      "key": "dalle3-17-7",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n733eae17ef97",
+      "position": 7,
+      "check": "anchors/green-thursday-dalle3-six-sisters-gallery",
+      "source": "https://assets.st-note.com/img/1789699340-W9YTGi6UL7xCK2ks4taejZvg.png",
+      "width": 848,
+      "height": 1264,
+      "format": "png",
+      "bytes": 573007,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:51:48.878Z",
+      "sha256": "cbdf768a2b50c19c0c58990f3e4341fc1ce6c484d43950a53a003abb27ce5812",
+      "originalUse": "link-only",
+      "anchor": "9f8fc2bc-2f14-4150-b3da-c92957187653",
+      "publishedAt": "2026-09-18T11:43:55.000+09:00"
+    },
+    {
+      "key": "dalle3-19-1-1",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n42cde7d97940",
+      "position": 1,
+      "check": "anchors/green-thursday-dalle3-binary-duana-gallery",
+      "source": "https://assets.st-note.com/img/1789649410-7rEXx0SqZvdpJC3OAeshVFfT.png",
+      "width": 1200,
+      "height": 670,
+      "format": "png",
+      "bytes": 387307,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:48:15.578Z",
+      "sha256": "c6ed8a0657c425cebb3a24bcc7974a0ab31adaec1f5d006af881b59714cc8a1b",
+      "originalUse": "link-only",
+      "anchor": "5c4a0c56-ac78-40e7-a2b3-41e75ccfcab3",
+      "publishedAt": "2026-09-17T21:54:47.000+09:00"
+    },
+    {
+      "key": "dalle3-19-1-2",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n42cde7d97940",
+      "position": 2,
+      "check": "anchors/green-thursday-dalle3-binary-duana-gallery",
+      "source": "https://assets.st-note.com/img/1789649420-5BWqNdjU6aAfI8M1ZQot9Ek3.png",
+      "width": 848,
+      "height": 1264,
+      "format": "png",
+      "bytes": 518331,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:48:15.140Z",
+      "sha256": "508f30f8d16fd95bf0db99fdacd448a3d9712e50ba1cb94bdd31554c998196fb",
+      "originalUse": "link-only",
+      "anchor": "6864806c-3b6c-4fcc-bb33-c31a505ca63f",
+      "publishedAt": "2026-09-17T21:54:47.000+09:00"
+    },
+    {
+      "key": "dalle3-19-1-3",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n42cde7d97940",
+      "position": 3,
+      "check": "anchors/green-thursday-dalle3-binary-duana-gallery",
+      "source": "https://assets.st-note.com/img/1789649431-xfSJiTZhBng2HKl8CmDqb9Uz.png",
+      "width": 768,
+      "height": 1377,
+      "format": "png",
+      "bytes": 542457,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:51:41.401Z",
+      "sha256": "9c4c78d9903130fcdb84e19e5c1891ce780b0f319f40fd08d12bf798e86a5ddf",
+      "originalUse": "link-only",
+      "anchor": "c3a471a1-c591-4b05-9539-31b86fa96865",
+      "publishedAt": "2026-09-17T21:54:47.000+09:00"
+    },
+    {
+      "key": "dalle3-19-1-4",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n42cde7d97940",
+      "position": 4,
+      "check": "anchors/green-thursday-dalle3-binary-duana-gallery",
+      "source": "https://assets.st-note.com/img/1789649463-0gO2JsLjeq4YUcf1NFmy36Wb.png",
+      "width": 1200,
+      "height": 670,
+      "format": "png",
+      "bytes": 468755,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:51:41.608Z",
+      "sha256": "5b38c8bf8abce2a7acf1e643cfe9a82558792d7480fdfb54f390fefa8ba5e82c",
+      "originalUse": "link-only",
+      "anchor": "79b63849-3293-4f5e-8c95-f7ee408cf91b",
+      "publishedAt": "2026-09-17T21:54:47.000+09:00"
+    },
+    {
+      "key": "dalle3-19-1-5",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n42cde7d97940",
+      "position": 5,
+      "check": "anchors/green-thursday-dalle3-binary-duana-gallery",
+      "source": "https://assets.st-note.com/img/1789649476-1bHhJolCYrixjkXp8vnOcmLa.png",
+      "width": 768,
+      "height": 1376,
+      "format": "png",
+      "bytes": 623681,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:51:41.732Z",
+      "sha256": "9496ef970caea17ae760c81fd5f13da5db874788dae8ef5a12fefb6072d0cb39",
+      "originalUse": "link-only",
+      "anchor": "84b34508-d71b-41a0-af72-5ea128df22ef",
+      "publishedAt": "2026-09-17T21:54:47.000+09:00"
+    },
+    {
+      "key": "dalle3-19-1-6",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n42cde7d97940",
+      "position": 6,
+      "check": "anchors/green-thursday-dalle3-binary-duana-gallery",
+      "source": "https://assets.st-note.com/img/1789726053-bDQjzX29Rqgp6ZtTP31hSOrn.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "jpeg",
+      "bytes": 253753,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:51:42.064Z",
+      "sha256": "f7a437b4b07018c4a889bd5c6e1912fd782f2db2def184a5b6bf48dd05194057",
+      "originalUse": "link-only",
+      "anchor": "36180045-f584-49aa-b122-825fbdda7ce1",
+      "publishedAt": "2026-09-17T21:54:47.000+09:00"
+    },
+    {
+      "key": "dalle3-19-1-7",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n42cde7d97940",
+      "position": 7,
+      "check": "anchors/green-thursday-dalle3-binary-duana-gallery",
+      "source": "https://assets.st-note.com/img/1789649494-N0AaJbHgSEx1GDUlr3scPYFf.png",
+      "width": 768,
+      "height": 1376,
+      "format": "png",
+      "bytes": 640670,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:51:42.769Z",
+      "sha256": "e2f0692012e9e1e41af146028593c0b553a768d6784059a9a716f3ebde3b21ff",
+      "originalUse": "link-only",
+      "anchor": "68d15151-6f75-425c-89bf-693da07d28c6",
+      "publishedAt": "2026-09-17T21:54:47.000+09:00"
+    },
+    {
+      "key": "dalle3-19-1-8",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n42cde7d97940",
+      "position": 8,
+      "check": "anchors/green-thursday-dalle3-binary-duana-gallery",
+      "source": "https://assets.st-note.com/img/1789649511-e97pGDobSAa2rFYRtHQuUXVT.png",
+      "width": 768,
+      "height": 1376,
+      "format": "png",
+      "bytes": 634435,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:51:42.860Z",
+      "sha256": "141512ae33f287bb4b9a17809a2b5c9b643da8465f2748d557c307d6ec308729",
+      "originalUse": "link-only",
+      "anchor": "8ca5339c-5984-4076-8522-c62e605653c1",
+      "publishedAt": "2026-09-17T21:54:47.000+09:00"
+    },
+    {
+      "key": "dalle3-19-1-9",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n42cde7d97940",
+      "position": 9,
+      "check": "anchors/green-thursday-dalle3-binary-duana-gallery",
+      "source": "https://assets.st-note.com/img/1789649523-z2PBJR6wearFcbYTSytL0g9l.png",
+      "width": 768,
+      "height": 1376,
+      "format": "png",
+      "bytes": 642263,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:51:43.355Z",
+      "sha256": "0a3b99e72378cbff458cc0ecd3f97f04313e9ff5323019c8cc526322c1811803",
+      "originalUse": "link-only",
+      "anchor": "52ae90a3-8644-4ca2-aded-6545605193c3",
+      "publishedAt": "2026-09-17T21:54:47.000+09:00"
+    },
+    {
+      "key": "dalle3-19-1-10",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n42cde7d97940",
+      "position": 10,
+      "check": "anchors/green-thursday-dalle3-binary-duana-gallery",
+      "source": "https://assets.st-note.com/img/1789649536-pcYPvU0nuwNJS7i238rV5RBF.png",
+      "width": 768,
+      "height": 1376,
+      "format": "png",
+      "bytes": 643207,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:51:43.974Z",
+      "sha256": "ed37f2501f49d7df2c4758a7dfdf033ea9f59a4480c3078ff7e413062fc707f7",
+      "originalUse": "link-only",
+      "anchor": "7256b64b-be30-463a-9186-343ffbf1ed9a",
+      "publishedAt": "2026-09-17T21:54:47.000+09:00"
+    },
+    {
+      "key": "midjourney-06-1-1",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n81e2cbaeffcd",
+      "position": 1,
+      "check": "anchors/green-thursday-midjourney-trio-designs",
+      "source": "https://assets.st-note.com/img/1788620341-aRTow73I2CqYKJAPjy8Bru9V.jpg",
+      "width": 896,
+      "height": 1200,
+      "format": "jpeg",
+      "bytes": 261424,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:48:16.168Z",
+      "sha256": "2cdac6f4a12dc9fb0dcbe228fc9f0b79688ac466d9e507c123167dba47d7ee0f",
+      "originalUse": "link-only",
+      "anchor": "a550373b-609d-4796-b646-962b2316fafd",
+      "publishedAt": "2026-09-06T01:17:07.000+09:00"
+    },
+    {
+      "key": "midjourney-06-1-2",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n81e2cbaeffcd",
+      "position": 2,
+      "check": "anchors/green-thursday-midjourney-trio-designs",
+      "source": "https://assets.st-note.com/img/1788740303-S0s4V98A7qPyaZGv5H1XnOu2.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "jpeg",
+      "bytes": 166555,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:48:17.304Z",
+      "sha256": "4c9a202aa80275fd4abd52e09bd195ebb6d8d847838d7723e15f3355c4906696",
+      "originalUse": "link-only",
+      "anchor": "d6393e9f-a333-490b-b4f5-df31e1dfcd6a",
+      "publishedAt": "2026-09-06T01:17:07.000+09:00"
+    },
+    {
+      "key": "midjourney-06-1-3",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n81e2cbaeffcd",
+      "position": 3,
+      "check": "anchors/green-thursday-midjourney-trio-designs",
+      "source": "https://assets.st-note.com/img/1788740303-i0w3rbqVWhnf2R9H7lmFAC5G.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "jpeg",
+      "bytes": 206435,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:51:50.366Z",
+      "sha256": "78f11c72e18be976a94816003ee64b474553a3b1c669c0d9a3c144cfe10d0af6",
+      "originalUse": "link-only",
+      "anchor": "378b7e4c-1cb0-4989-93ea-ed57fc8fd84c",
+      "publishedAt": "2026-09-06T01:17:07.000+09:00"
+    },
+    {
+      "key": "midjourney-06-1-4",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n81e2cbaeffcd",
+      "position": 4,
+      "check": "anchors/green-thursday-midjourney-trio-designs",
+      "source": "https://assets.st-note.com/img/1788613416-rNVigjQzWClYMUAZbp9vL0On.jpg",
+      "width": 768,
+      "height": 1376,
+      "format": "jpeg",
+      "bytes": 372276,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:51:50.506Z",
+      "sha256": "ca26db7e68cc3c8955fcd8209e705d91980e874f69bfa7939d41cfbb367b5dc0",
+      "originalUse": "link-only",
+      "anchor": "f39d4479-8c6a-43ac-93a2-7e1fc456aa4f",
+      "publishedAt": "2026-09-06T01:17:07.000+09:00"
+    },
+    {
+      "key": "midjourney-06-1-5",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n81e2cbaeffcd",
+      "position": 5,
+      "check": "anchors/green-thursday-midjourney-trio-designs",
+      "source": "https://assets.st-note.com/img/1788740335-rucZpJqUFHjn8w2BoWv5RSfE.jpg",
+      "width": 768,
+      "height": 1376,
+      "format": "jpeg",
+      "bytes": 220912,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:51:51.481Z",
+      "sha256": "1d31efc1c33409535888f1f6c9cb5d3e72bfefe023570864f282df036644fd68",
+      "originalUse": "link-only",
+      "anchor": "2927165e-8024-4483-974b-8c0944dca41f",
+      "publishedAt": "2026-09-06T01:17:07.000+09:00"
+    },
+    {
+      "key": "midjourney-06-1-6",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n81e2cbaeffcd",
+      "position": 6,
+      "check": "anchors/green-thursday-midjourney-trio-designs",
+      "source": "https://assets.st-note.com/img/1788740335-zHmc5AXyESLDQdIM4WhT9loj.jpg",
+      "width": 768,
+      "height": 1376,
+      "format": "jpeg",
+      "bytes": 188576,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:51:50.963Z",
+      "sha256": "df4543dc3329020d550cd6aec541c80f881c8ba59198c4085ea817fa174e0b88",
+      "originalUse": "link-only",
+      "anchor": "a5ee4006-0533-4183-abf3-6f7d1aeea6ca",
+      "publishedAt": "2026-09-06T01:17:07.000+09:00"
+    },
+    {
+      "key": "midjourney-06-1-7",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n81e2cbaeffcd",
+      "position": 7,
+      "check": "anchors/green-thursday-midjourney-trio-designs",
+      "source": "https://assets.st-note.com/img/1788842381-VXl32RGZvk07aYWomKpbqLet.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "jpeg",
+      "bytes": 162468,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:51:51.099Z",
+      "sha256": "2f46f0f27420e1702dc34b58b095fbf3156987b18acc4ba53dde5a120d68d599",
+      "originalUse": "link-only",
+      "anchor": "3ca9830f-76d7-4266-a9ff-e4ade16a70ec",
+      "publishedAt": "2026-09-06T01:17:07.000+09:00"
+    },
+    {
+      "key": "midjourney-06-1-8",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n81e2cbaeffcd",
+      "position": 8,
+      "check": "anchors/green-thursday-midjourney-trio-designs",
+      "source": "https://assets.st-note.com/img/1788624839-SwOTtIQMWvE6ngdz3J1Lc5eh.jpg",
+      "width": 848,
+      "height": 1264,
+      "format": "jpeg",
+      "bytes": 269975,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:51:51.574Z",
+      "sha256": "919d32616f8adf56b5ba5cf722adfbd86609523523b9aaeb0e855f3760541e71",
+      "originalUse": "link-only",
+      "anchor": "1040ff6a-fe70-4151-8738-cd81037f79fa",
+      "publishedAt": "2026-09-06T01:17:07.000+09:00"
+    },
+    {
+      "key": "midjourney-06-1-9",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n81e2cbaeffcd",
+      "position": 9,
+      "check": "anchors/green-thursday-midjourney-trio-designs",
+      "source": "https://assets.st-note.com/img/1788759279-9emfW8FgUiAJ275LPoVXRNGE.jpg",
+      "width": 1375,
+      "height": 768,
+      "format": "jpeg",
+      "bytes": 258720,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:51:51.706Z",
+      "sha256": "f273f463a33dc982e1a4f18ea1ce5b735d5b075ccc855d05e0886ad22770010d",
+      "originalUse": "link-only",
+      "anchor": "74347304-dfe3-4fa4-84d8-8c4bfbfc57f3",
+      "publishedAt": "2026-09-06T01:17:07.000+09:00"
+    },
+    {
+      "key": "midjourney-06-1-10",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n81e2cbaeffcd",
+      "position": 10,
+      "check": "anchors/green-thursday-midjourney-trio-designs",
+      "source": "https://assets.st-note.com/img/1788759279-06FSZdNYsJUA2uBQRfj5WytM.jpg",
+      "width": 1375,
+      "height": 768,
+      "format": "jpeg",
+      "bytes": 209210,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:51:52.092Z",
+      "sha256": "bee07fa4d1005aa1c4196e0e8c2d6c2ba6c7fbf2dc926c914895ec192cf3e070",
+      "originalUse": "link-only",
+      "anchor": "c8319df0-ae82-4c3a-b498-1a64c6a862ca",
+      "publishedAt": "2026-09-06T01:17:07.000+09:00"
+    },
+    {
+      "key": "midjourney-06-2-1",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n9e39d6161ffe",
+      "position": 1,
+      "check": "anchors/green-thursday-midjourney-trio-office",
+      "source": "https://assets.st-note.com/img/1789792280-yEdB6GLZwr0MjIS8TYa43Dcu.png",
+      "width": 848,
+      "height": 1264,
+      "format": "png",
+      "bytes": 667559,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:48:17.919Z",
+      "sha256": "32e8ddbdeb382e804125945305c9cdeff0b2c10c79de39efdee21e7a805e979d",
+      "originalUse": "link-only",
+      "anchor": "8ae30bab-19cd-4f59-8b94-742b29f597e5",
+      "publishedAt": "2026-09-19T13:34:52.000+09:00"
+    },
+    {
+      "key": "midjourney-06-2-2",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n9e39d6161ffe",
+      "position": 2,
+      "check": "anchors/green-thursday-midjourney-trio-office",
+      "source": "https://assets.st-note.com/img/1789792291-vl2mMbUwPkctYDhCAFNQ1zX6.png",
+      "width": 848,
+      "height": 1264,
+      "format": "png",
+      "bytes": 672688,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:48:17.604Z",
+      "sha256": "f358ac2159bc1bbabe53fea441839a748d13439bfcd9bca7faa73f2b63d8eadc",
+      "originalUse": "link-only",
+      "anchor": "7a6d31d1-d9b4-4e9b-bd44-fffbbf882558",
+      "publishedAt": "2026-09-19T13:34:52.000+09:00"
+    },
+    {
+      "key": "midjourney-06-2-3",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n9e39d6161ffe",
+      "position": 3,
+      "check": "anchors/green-thursday-midjourney-trio-office",
+      "source": "https://assets.st-note.com/img/1789792312-6lk5DgOPVQ0fKwmGqtuMvbsN.png",
+      "width": 848,
+      "height": 1264,
+      "format": "png",
+      "bytes": 679219,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:51:53.556Z",
+      "sha256": "8721e4d9b8a22781ff79a6d29524fd9db2d93c87d7aa23e349ceeda915c9915b",
+      "originalUse": "link-only",
+      "anchor": "bc4d8ccd-c159-47f5-9491-36f1e997e6fe",
+      "publishedAt": "2026-09-19T13:34:52.000+09:00"
+    },
+    {
+      "key": "midjourney-06-2-4",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n9e39d6161ffe",
+      "position": 4,
+      "check": "anchors/green-thursday-midjourney-trio-office",
+      "source": "https://assets.st-note.com/img/1789792331-9zNCwgYyOqaG0nXEmsf3dSPj.png",
+      "width": 1200,
+      "height": 670,
+      "format": "png",
+      "bytes": 568925,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:51:53.997Z",
+      "sha256": "280f763a41db184cd70227e2b3c2f3547caaa24d8d8ba00eac7d73cafed6c883",
+      "originalUse": "link-only",
+      "anchor": "3a3fcd19-f52d-455d-8ca5-2e7961f7a247",
+      "publishedAt": "2026-09-19T13:34:52.000+09:00"
+    },
+    {
+      "key": "midjourney-06-2-5",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n9e39d6161ffe",
+      "position": 5,
+      "check": "anchors/green-thursday-midjourney-trio-office",
+      "source": "https://assets.st-note.com/img/1789792341-wBPHbVOtkzvRKCmrTZ8gf4ya.png",
+      "width": 1200,
+      "height": 670,
+      "format": "png",
+      "bytes": 450078,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:51:54.032Z",
+      "sha256": "caa7bfe8e8972015e55a5c2fe70e0b1c994ff5df66807f9180b2902931388096",
+      "originalUse": "link-only",
+      "anchor": "4f3a799c-8e6c-4428-8486-8eebd2e9b9cf",
+      "publishedAt": "2026-09-19T13:34:52.000+09:00"
+    },
+    {
+      "key": "midjourney-06-2-6",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n9e39d6161ffe",
+      "position": 6,
+      "check": "anchors/green-thursday-midjourney-trio-office",
+      "source": "https://assets.st-note.com/img/1789792353-HVYwihmou0A254XED3zcpkQZ.png",
+      "width": 1200,
+      "height": 670,
+      "format": "png",
+      "bytes": 462384,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:51:54.899Z",
+      "sha256": "0a212724a2f8c46b484f6e202b8aeb46b855d1c8b3212662d2f4ede09fa34265",
+      "originalUse": "link-only",
+      "anchor": "4c03cf8e-6fbd-4fc0-9df3-eae436ddc6a8",
+      "publishedAt": "2026-09-19T13:34:52.000+09:00"
+    },
+    {
+      "key": "midjourney-06-2-7",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n9e39d6161ffe",
+      "position": 7,
+      "check": "anchors/green-thursday-midjourney-trio-office",
+      "source": "https://assets.st-note.com/img/1789792367-B9dCRbWg5kXcKHNSihe8unjY.png",
+      "width": 1200,
+      "height": 670,
+      "format": "png",
+      "bytes": 454300,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:51:55.136Z",
+      "sha256": "210a674e293c7003360885c1db16176f23275d3b87dcaabd21db5ed2e1bc5d7d",
+      "originalUse": "link-only",
+      "anchor": "a09cb5e7-bcbb-44c5-b04b-c67f0885f0bb",
+      "publishedAt": "2026-09-19T13:34:52.000+09:00"
+    },
+    {
+      "key": "midjourney-06-2-8",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n9e39d6161ffe",
+      "position": 8,
+      "check": "anchors/green-thursday-midjourney-trio-office",
+      "source": "https://assets.st-note.com/img/1789792379-3NKw8Ysqx4XORrzt0fuZmeok.png",
+      "width": 1200,
+      "height": 670,
+      "format": "png",
+      "bytes": 446135,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:51:55.222Z",
+      "sha256": "b42395aec8acfac3f565d55f351fe633d3e3d416123c6b58d192c281011361bd",
+      "originalUse": "link-only",
+      "anchor": "d8956797-7304-43fd-a3c3-73c8da2554dd",
+      "publishedAt": "2026-09-19T13:34:52.000+09:00"
+    },
+    {
+      "key": "midjourney-06-2-9",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n9e39d6161ffe",
+      "position": 9,
+      "check": "anchors/green-thursday-midjourney-trio-office",
+      "source": "https://assets.st-note.com/img/1789792390-E9fqFwpmDQiW4ON0YXSgIA63.png",
+      "width": 1200,
+      "height": 670,
+      "format": "png",
+      "bytes": 451650,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:51:55.986Z",
+      "sha256": "b5b100f41530461e272049db71a30f108fe36b05bbc2fcd196a97792b81b6688",
+      "originalUse": "link-only",
+      "anchor": "34ddf4b7-3db9-4e78-9c49-0f7921edbb58",
+      "publishedAt": "2026-09-19T13:34:52.000+09:00"
+    },
+    {
+      "key": "midjourney-06-2-10",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n9e39d6161ffe",
+      "position": 10,
+      "check": "anchors/green-thursday-midjourney-trio-office",
+      "source": "https://assets.st-note.com/img/1789792400-6g3Mi8BKxIlb9QJsqZrho7kt.png",
+      "width": 1200,
+      "height": 670,
+      "format": "png",
+      "bytes": 439866,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:51:56.260Z",
+      "sha256": "8ff500950d69a29a0843863677511fa35509934f6f3e61b9b6d2b7af7496deba",
+      "originalUse": "link-only",
+      "anchor": "de86580a-fbea-4a19-bfcc-e54c87f5bc36",
+      "publishedAt": "2026-09-19T13:34:52.000+09:00"
+    },
+    {
+      "key": "midjourney-28-8-1",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n8960e4432d38",
+      "position": 1,
+      "check": "anchors/green-thursday-midjourney-fides-original",
+      "source": "https://assets.st-note.com/img/1789787214-HIRc5aPQNKzSUue7F9hjpvoq.png",
+      "width": 1375,
+      "height": 768,
+      "format": "png",
+      "bytes": 319825,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:48:04.219Z",
+      "sha256": "728f55a647df80176f2da588ecc4f7c25d816c0b966727ff75c346ef15d3af0d",
+      "originalUse": "link-only",
+      "anchor": "bb5e8ba7-05b4-4328-a41d-18271ceaf8db",
+      "publishedAt": "2026-09-19T12:12:53.000+09:00"
+    },
+    {
+      "key": "midjourney-28-8-2",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n8960e4432d38",
+      "position": 2,
+      "check": "anchors/green-thursday-midjourney-fides-original",
+      "source": "https://assets.st-note.com/img/1789787224-15zLWOTcioZGQMK0Uf86smDJ.png",
+      "width": 1024,
+      "height": 1024,
+      "format": "png",
+      "bytes": 526281,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:48:04.503Z",
+      "sha256": "0cafbd5d27432820aace15c2d8d9bf03cc5081afdfdf5fd4c6335123069551e8",
+      "originalUse": "link-only",
+      "anchor": "2a5da4aa-031d-4744-a090-183b06bc8112",
+      "publishedAt": "2026-09-19T12:12:53.000+09:00"
+    },
+    {
+      "key": "midjourney-28-8-3",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n8960e4432d38",
+      "position": 3,
+      "check": "anchors/green-thursday-midjourney-fides-original",
+      "source": "https://assets.st-note.com/img/1789787295-7ch41F3ymDPK9GfrZeMs2NwX.png",
+      "width": 768,
+      "height": 1375,
+      "format": "png",
+      "bytes": 564212,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:48:04.369Z",
+      "sha256": "6790fa5f52a13be0084147ff4baf18225d512562126d61368ec8e16f645f9b98",
+      "originalUse": "link-only",
+      "anchor": "5947fcce-2e83-44cf-a1b3-ba29cf8fbb25",
+      "publishedAt": "2026-09-19T12:12:53.000+09:00"
+    },
+    {
+      "key": "midjourney-28-8-4",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n8960e4432d38",
+      "position": 4,
+      "check": "anchors/green-thursday-midjourney-fides-original",
+      "source": "https://assets.st-note.com/img/1789787308-LOKuyF90URZEJNcasnDIv2gT.png",
+      "width": 768,
+      "height": 1375,
+      "format": "png",
+      "bytes": 574904,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:48:05.278Z",
+      "sha256": "7c4ba902c3f5d519554c14be045e62309d3412b59a9493b58ed5309e7315ae74",
+      "originalUse": "link-only",
+      "anchor": "38098c0a-44ec-462b-af61-136b5a67b2c6",
+      "publishedAt": "2026-09-19T12:12:53.000+09:00"
+    },
+    {
+      "key": "midjourney-28-8-5",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n8960e4432d38",
+      "position": 5,
+      "check": "anchors/green-thursday-midjourney-fides-original",
+      "source": "https://assets.st-note.com/img/1789787318-d9CxNYamEUs7w5PR6nZuz1AS.png",
+      "width": 768,
+      "height": 1376,
+      "format": "png",
+      "bytes": 496634,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:48:04.853Z",
+      "sha256": "6b846435dcd055beb1f50ccd0fc8892aa4936b5ae78e681e9dc1eb7bc881a81e",
+      "originalUse": "link-only",
+      "anchor": "ce3ba3f9-d174-4b65-b118-3aca5f87361a",
+      "publishedAt": "2026-09-19T12:12:53.000+09:00"
+    },
+    {
+      "key": "midjourney-28-8-6",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n8960e4432d38",
+      "position": 6,
+      "check": "anchors/green-thursday-midjourney-fides-original",
+      "source": "https://assets.st-note.com/img/1789800270-qvp47lc0znMLVaBxihROUSXD.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "jpeg",
+      "bytes": 219214,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:51:49.084Z",
+      "sha256": "e4bfa2d4b849deaf7add07ca84838719a23b5ec065666692c6fd7769c2217724",
+      "originalUse": "link-only",
+      "anchor": "033085b1-5696-4d28-8006-de7e3df16423",
+      "publishedAt": "2026-09-19T12:12:53.000+09:00"
+    },
+    {
+      "key": "midjourney-28-8-7",
+      "author": "Green_Thursday",
+      "kind": "illustration",
+      "post": "https://note.com/glossy_stoat7085/n/n8960e4432d38",
+      "position": 7,
+      "check": "anchors/green-thursday-midjourney-fides-original",
+      "source": "https://assets.st-note.com/img/1789787327-Y9cTernJDFk165bzstgCdaZH.png",
+      "width": 768,
+      "height": 1376,
+      "format": "png",
+      "bytes": 575213,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:51:50.307Z",
+      "sha256": "8e080aac8b3c72fdb614e10f77c0bf36c1d5c922a41e6b0466585ff659c140cf",
+      "originalUse": "link-only",
+      "anchor": "00f2de6b-6e6e-4839-9da1-39d34bec1189",
+      "publishedAt": "2026-09-19T12:12:53.000+09:00"
+    },
+    {
+      "key": "namazu-12",
+      "author": "りんくす",
+      "kind": "illustration",
+      "post": "https://note.com/links_lt/n/n601a51725cf0",
+      "position": 3,
+      "check": "figures/links-lt-namazu-anima-codex-lim-process",
+      "source": "https://assets.st-note.com/img/1779781165-YBZofXJ5rGP60I1FLQnajeTR.png",
+      "width": 1672,
+      "height": 941,
+      "format": "png",
+      "bytes": 1156747,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:48:51.090Z",
+      "sha256": "6492f7c40ec9a1a539f4b390e809720688c7a1388d58a29154ba6f064f2f2581",
+      "originalUse": "link-only",
+      "anchor": "9fe76398-a626-47b6-8865-c4113d38bc60"
+    },
+    {
+      "key": "namazu-13",
+      "author": "りんくす",
+      "kind": "illustration",
+      "post": "https://note.com/links_lt/n/n601a51725cf0",
+      "position": 4,
+      "check": "figures/links-lt-namazu-anima-codex-lim-process",
+      "source": "https://assets.st-note.com/img/1779781304-JizOMI1umGHa6X0d9Bl487fE.png",
+      "width": 1672,
+      "height": 941,
+      "format": "png",
+      "bytes": 1143112,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:48:50.877Z",
+      "sha256": "5680817c1dc30104073936664dd46b9ed16f7d60a4f85fac36da33eca1e91f5e",
+      "originalUse": "link-only",
+      "anchor": "81ae8f16-aab8-4778-85db-2868db9eabc4"
+    },
+    {
+      "key": "namazu-14",
+      "author": "りんくす",
+      "kind": "views",
+      "post": "https://note.com/links_lt/n/n601a51725cf0",
+      "position": 5,
+      "check": "figures/links-lt-namazu-anima-codex-lim-process",
+      "source": "https://assets.st-note.com/img/1779781872-1YGQk84zoKrBDHAPavsRijXl.png",
+      "width": 1672,
+      "height": 941,
+      "format": "png",
+      "bytes": 1117988,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:48:51.241Z",
+      "sha256": "804b27fcf2cc4109820d6cd51f1c5de122ea0e80a0cfaf3f13def8d3610efb51",
+      "originalUse": "link-only",
+      "anchor": "04a67d41-801e-44d4-8186-c3bf07553390"
+    },
+    {
+      "key": "namazu-later-17",
+      "author": "りんくす",
+      "kind": "illustration",
+      "post": "https://note.com/links_lt/n/n4a716d91dde5",
+      "position": 1,
+      "check": "figures/linkslt3",
+      "source": "https://assets.st-note.com/img/1780056864-nWvP3RGKOYexQolq1BmT8kFH.png",
+      "width": 1122,
+      "height": 1402,
+      "format": "png",
+      "bytes": 738057,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:48:53.494Z",
+      "sha256": "1fe35f85ec7fbbac57e17f309b3465ab60d06af73c8f6a1af66276437e98d08c",
+      "originalUse": "link-only",
+      "anchor": "fa7d216d-6b95-4fbf-b3b4-01cefab9dc10"
+    },
+    {
+      "key": "namazu-later-18",
+      "author": "りんくす",
+      "kind": "views",
+      "post": "https://note.com/links_lt/n/n4a716d91dde5",
+      "position": 2,
+      "check": "figures/linkslt3",
+      "source": "https://assets.st-note.com/img/1780056877-BrdWF6u1bAyqkHfRilVvhGT4.png",
+      "width": 1086,
+      "height": 1448,
+      "format": "png",
+      "bytes": 859804,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:48:53.639Z",
+      "sha256": "be82616f440848a41eac69e90e0e4d13628db1a8e1b15c1cc4650333f2ac236a",
+      "originalUse": "link-only",
+      "anchor": "ceea9f91-6665-46d3-addc-2d43c6aec883"
+    },
+    {
+      "key": "namazu-waves",
+      "author": "りんくす",
+      "kind": "illustration",
+      "post": "https://note.com/links_lt/n/n22a5c07a48d8",
+      "position": 7,
+      "check": "figures/linkslt",
+      "source": "https://assets.st-note.com/img/1789129508-rkbJyLQ3F27vp5aDwXGVdWEm.png",
+      "width": 1672,
+      "height": 941,
+      "format": "png",
+      "bytes": 1263645,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:51:24.442Z",
+      "sha256": "ad1c8c11cfabb5b82d7edbb246d7489df2380cd477efb98715093c2640342e02",
+      "originalUse": "link-only",
+      "anchor": "7b7587a2-9ac4-4037-bdf1-c528378d3400"
+    },
+    {
+      "key": "gpt-oss-1",
+      "author": "larcgpt",
+      "kind": "illustration",
+      "post": "https://github.com/larcgpt/ai-model-musume/blob/8899faddadb58f639722eb1db2e1e6458893246b/ChatGPT_GPT-OSS/ChatGPT_GPT-OSS_English_%E8%A7%92%E8%89%B2%E8%A8%AD%E5%AE%9A.png",
+      "position": 1,
+      "check": "notes/larcRead",
+      "source": "https://raw.githubusercontent.com/larcgpt/ai-model-musume/8899faddadb58f639722eb1db2e1e6458893246b/ChatGPT_GPT-OSS/ChatGPT_GPT-OSS_English_%E8%A7%92%E8%89%B2%E8%A8%AD%E5%AE%9A.png",
+      "width": 1086,
+      "height": 1448,
+      "format": "png",
+      "bytes": 2353747,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:47:05.602Z",
+      "sha256": "b9b0c4087653c0a4bce25b2532a703b92bad5e4bf9d3b911eeee2c236fbe3d81",
+      "originalUse": "link-only",
+      "commit": "8899faddadb58f639722eb1db2e1e6458893246b",
+      "gitBlob": "f1f4107ba6662ea7fad6aafc2ce86ab93095a5ce"
+    },
+    {
+      "key": "gpt-oss-2",
+      "author": "larcgpt",
+      "kind": "illustration",
+      "post": "https://github.com/larcgpt/ai-model-musume/blob/8899faddadb58f639722eb1db2e1e6458893246b/ChatGPT_GPT-OSS/ChatGPT_GPT-OSS_Main_1.png",
+      "position": 1,
+      "check": "notes/larcRead",
+      "source": "https://raw.githubusercontent.com/larcgpt/ai-model-musume/8899faddadb58f639722eb1db2e1e6458893246b/ChatGPT_GPT-OSS/ChatGPT_GPT-OSS_Main_1.png",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "bytes": 2499627,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:47:06.081Z",
+      "sha256": "6da1f5957d731d962b6c02a2e7a0125d123b54e9742258ac639e74f57d72250e",
+      "originalUse": "link-only",
+      "commit": "8899faddadb58f639722eb1db2e1e6458893246b",
+      "gitBlob": "1a2ef8ef29e0dd0efacc9601d1c8ab0a0f65ecd2"
+    },
+    {
+      "key": "gpt-oss-3",
+      "author": "larcgpt",
+      "kind": "illustration",
+      "post": "https://github.com/larcgpt/ai-model-musume/blob/8899faddadb58f639722eb1db2e1e6458893246b/ChatGPT_GPT-OSS/ChatGPT_GPT-OSS_Wallpaper_1.png",
+      "position": 1,
+      "check": "notes/larcRead",
+      "source": "https://raw.githubusercontent.com/larcgpt/ai-model-musume/8899faddadb58f639722eb1db2e1e6458893246b/ChatGPT_GPT-OSS/ChatGPT_GPT-OSS_Wallpaper_1.png",
+      "width": 1672,
+      "height": 941,
+      "format": "png",
+      "bytes": 2484941,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:47:06.127Z",
+      "sha256": "7da0063ee630828fc817887e381044e6fd635ed351efacf6d6d41c6aed3d6559",
+      "originalUse": "link-only",
+      "commit": "8899faddadb58f639722eb1db2e1e6458893246b",
+      "gitBlob": "68665dd41909879c7bc7e6b5be629c75479ac810"
+    },
+    {
+      "key": "gpt-oss-4",
+      "author": "larcgpt",
+      "kind": "illustration",
+      "post": "https://github.com/larcgpt/ai-model-musume/blob/8899faddadb58f639722eb1db2e1e6458893246b/ChatGPT_GPT-OSS/ChatGPT_GPT-OSS_%E6%97%A5%E6%96%87_%E8%A7%92%E8%89%B2%E8%A8%AD%E5%AE%9A.png",
+      "position": 1,
+      "check": "notes/larcRead",
+      "source": "https://raw.githubusercontent.com/larcgpt/ai-model-musume/8899faddadb58f639722eb1db2e1e6458893246b/ChatGPT_GPT-OSS/ChatGPT_GPT-OSS_%E6%97%A5%E6%96%87_%E8%A7%92%E8%89%B2%E8%A8%AD%E5%AE%9A.png",
+      "width": 1086,
+      "height": 1448,
+      "format": "png",
+      "bytes": 2463797,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:47:07.692Z",
+      "sha256": "0333abce47aae11b49f6cd30facec6529b7ab170784676d10569c237b7797baa",
+      "originalUse": "link-only",
+      "commit": "8899faddadb58f639722eb1db2e1e6458893246b",
+      "gitBlob": "8df4e97af796a3d1cd82dc50e7c810272b14027d"
+    },
+    {
+      "key": "gpt-oss-5",
+      "author": "larcgpt",
+      "kind": "illustration",
+      "post": "https://github.com/larcgpt/ai-model-musume/blob/8899faddadb58f639722eb1db2e1e6458893246b/ChatGPT_GPT-OSS/ChatGPT_GPT-OSS_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87_%E8%A7%92%E8%89%B2%E8%A8%AD%E5%AE%9A.png",
+      "position": 1,
+      "check": "notes/larcRead",
+      "source": "https://raw.githubusercontent.com/larcgpt/ai-model-musume/8899faddadb58f639722eb1db2e1e6458893246b/ChatGPT_GPT-OSS/ChatGPT_GPT-OSS_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87_%E8%A7%92%E8%89%B2%E8%A8%AD%E5%AE%9A.png",
+      "width": 1086,
+      "height": 1448,
+      "format": "png",
+      "bytes": 2497067,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:47:08.135Z",
+      "sha256": "c2e60ccb491d824f37af2543c245335636939363c23c278f0c296d7081337a47",
+      "originalUse": "link-only",
+      "commit": "8899faddadb58f639722eb1db2e1e6458893246b",
+      "gitBlob": "8d4ce551048acfbe17c1aa337be8b3185a400188"
+    },
+    {
+      "key": "gpt-oss-6",
+      "author": "larcgpt",
+      "kind": "illustration",
+      "post": "https://github.com/larcgpt/ai-model-musume/blob/8899faddadb58f639722eb1db2e1e6458893246b/ChatGPT_GPT-OSS/Mobile_Wallpaper_1.png",
+      "position": 1,
+      "check": "notes/larcRead",
+      "source": "https://raw.githubusercontent.com/larcgpt/ai-model-musume/8899faddadb58f639722eb1db2e1e6458893246b/ChatGPT_GPT-OSS/Mobile_Wallpaper_1.png",
+      "width": 941,
+      "height": 1672,
+      "format": "png",
+      "bytes": 2485788,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:47:08.059Z",
+      "sha256": "b3f83a8cdc28bb95878bde579425fc07ab8383bbe8a04ffb74371798bac05d91",
+      "originalUse": "link-only",
+      "commit": "8899faddadb58f639722eb1db2e1e6458893246b",
+      "gitBlob": "68496d87f922062b62698c031b5489a9085018ef"
+    },
+    {
+      "key": "senpibi-notebook-nooton-1",
+      "author": "せんぴび",
+      "kind": "portrait",
+      "post": "https://cent-p2b2.hatenablog.com/entry/2026/07/11/043612",
+      "position": 1,
+      "check": "anchors/notebook-33",
+      "source": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20260711/20260711041724.png",
+      "width": 833,
+      "height": 833,
+      "format": "png",
+      "bytes": 1064960,
+      "alpha": true,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:47:19.571Z",
+      "sha256": "568930f97a510180ad69cdbb116730efca80188787be40096f1964b1e871ff33",
+      "originalUse": "link-only"
+    },
+    {
+      "key": "shuyuyin-suno-christmas-1",
+      "author": "Shuyu Yin",
+      "kind": "illustration",
+      "post": "https://pixai.art/artwork/2069872753839766021",
+      "position": 1,
+      "check": "others/shuyuyin-suno-christmas",
+      "source": "https://images-ng.pixai.art/gi/orig/e5e55444-cb1c-49dd-82ab-3c8c53528106",
+      "width": 1280,
+      "height": 832,
+      "format": "webp",
+      "bytes": 1163896,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T06:47:19.869Z",
+      "sha256": "c2b37997bf598090ac575dcf6fa793b4a27e42dc4499cf225eef9a7989a57843",
+      "originalUse": "link-only"
+    },
+    {
+      "key": "namazu-tsukuyomi",
+      "author": "りんくす",
+      "kind": "portrait",
+      "post": "https://aihikiyose.com/",
+      "position": 5,
+      "check": "author3/linksSite",
+      "source": "https://public.readdy.ai/ai/img_res/edited_374bf28371bd25cfb6ff02b76c7f6ca6_4c7bb1b6.jpg",
+      "width": 864,
+      "height": 1184,
+      "format": "jpeg",
+      "bytes": 172435,
+      "alpha": false,
+      "status": 200,
+      "checkedAt": "2026-12-26T07:24:59.362Z",
+      "sha256": "2872d29d2881f726bfb7b436744b233068605879bdedaff690e801c4e79c6f3a",
+      "originalUse": "link-only",
+      "anchor": "characters",
+      "creatorCard": {
+        "checkedAt": "2026-12-26T07:26:28.652Z",
+        "captionSha256": "8b485698e017c149a0b9e6a662441920b6e7013741ff0761c4fe5f7f00d49eaa",
+        "creatorClaim": "independent-character",
+        "official": false
+      }
+    }
+  ],
+  "subjects": [
+    {
+      "entity": "opencode",
+      "characterId": "zipzippipe-opencode",
+      "author": "ZipZipPipe",
+      "profile": "https://space.bilibili.com/4168597",
+      "match": "creator-post",
+      "termsUrl": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "images": [
+        {
+          "key": "opencode-bilibili",
+          "decision": "detail-only",
+          "label": {
+            "zh": "Bilibili · 第 9 张",
+            "en": "Bilibili · Image 9",
+            "ja": "Bilibili · 9枚目"
+          }
+        },
+        {
+          "key": "opencode-pixiv",
+          "decision": "link-only",
+          "label": {
+            "zh": "Pixiv · 第 2 张",
+            "en": "Pixiv · Image 2",
+            "ja": "Pixiv · 2枚目"
+          }
+        },
+        {
+          "key": "kiro-group",
+          "decision": "link-only",
+          "slot": 1,
+          "label": {
+            "zh": "B 站合照 · 左起第 1 位",
+            "en": "Bilibili group · No. 1 from left",
+            "ja": "Bilibili 集合絵 · 左から1人目"
+          }
+        }
+      ]
+    },
+    {
+      "entity": "lobehub",
+      "characterId": "zipzippipe-lobehub",
+      "author": "ZipZipPipe",
+      "profile": "https://space.bilibili.com/4168597",
+      "match": "creator-post",
+      "termsUrl": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "images": [
+        {
+          "key": "lobehub-bilibili",
+          "decision": "detail-only",
+          "label": {
+            "zh": "Bilibili · 第 1 张",
+            "en": "Bilibili · Image 1",
+            "ja": "Bilibili · 1枚目"
+          }
+        },
+        {
+          "key": "lobehub-pixiv",
+          "decision": "link-only",
+          "label": {
+            "zh": "Pixiv · 第 14 张",
+            "en": "Pixiv · Image 14",
+            "ja": "Pixiv · 14枚目"
+          }
+        }
+      ]
+    },
+    {
+      "entity": "github-copilot",
+      "characterId": "zipzippipe-github-copilot",
+      "author": "ZipZipPipe",
+      "profile": "https://space.bilibili.com/4168597",
+      "match": "creator-post",
+      "termsUrl": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "images": [
+        {
+          "key": "github-copilot-bilibili",
+          "decision": "detail-only",
+          "label": {
+            "zh": "Bilibili · 第 1 张",
+            "en": "Bilibili · Image 1",
+            "ja": "Bilibili · 1枚目"
+          }
+        }
+      ]
+    },
+    {
+      "entity": "ascend",
+      "characterId": "zipzippipe-ascend",
+      "author": "ZipZipPipe",
+      "profile": "https://space.bilibili.com/4168597",
+      "match": "creator-post",
+      "termsUrl": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "images": [
+        {
+          "key": "ascend-bilibili",
+          "decision": "detail-only",
+          "label": {
+            "zh": "Bilibili · 第 1 张",
+            "en": "Bilibili · Image 1",
+            "ja": "Bilibili · 1枚目"
+          }
+        },
+        {
+          "key": "ascend-pixiv",
+          "decision": "link-only",
+          "label": {
+            "zh": "Pixiv · 第 17 张",
+            "en": "Pixiv · Image 17",
+            "ja": "Pixiv · 17枚目"
+          }
+        }
+      ]
+    },
+    {
+      "entity": "comfyui",
+      "characterId": "zipzippipe-comfyui",
+      "author": "ZipZipPipe",
+      "profile": "https://www.pixiv.net/users/18604994",
+      "match": "file-match",
+      "termsUrl": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "images": [
+        {
+          "key": "comfyui-pixiv",
+          "decision": "detail-only",
+          "label": {
+            "zh": "Pixiv · 第 5 张",
+            "en": "Pixiv · Image 5",
+            "ja": "Pixiv · 5枚目"
+          }
+        }
+      ]
+    },
+    {
+      "entity": "novelai",
+      "characterId": "zipzippipe-novelai",
+      "author": "ZipZipPipe",
+      "profile": "https://space.bilibili.com/4168597",
+      "match": "creator-post",
+      "termsUrl": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "images": [
+        {
+          "key": "novelai-bilibili",
+          "decision": "detail-only",
+          "label": {
+            "zh": "Bilibili · 第 1 张",
+            "en": "Bilibili · Image 1",
+            "ja": "Bilibili · 1枚目"
+          }
+        },
+        {
+          "key": "novelai-pixiv",
+          "decision": "link-only",
+          "label": {
+            "zh": "Pixiv · 第 15 张",
+            "en": "Pixiv · Image 15",
+            "ja": "Pixiv · 15枚目"
+          }
+        },
+        {
+          "key": "midjourney-group",
+          "decision": "link-only",
+          "slot": 1,
+          "label": {
+            "zh": "B 站合照 · 左起第 1 位",
+            "en": "Bilibili group · No. 1 from left",
+            "ja": "Bilibili 集合絵 · 左から1人目"
+          }
+        }
+      ]
+    },
+    {
+      "entity": "zcode",
+      "characterId": "zipzippipe-zcode",
+      "author": "ZipZipPipe",
+      "profile": "https://space.bilibili.com/4168597",
+      "match": "creator-post",
+      "termsUrl": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "images": [
+        {
+          "key": "zcode-bilibili",
+          "decision": "detail-only",
+          "label": {
+            "zh": "Bilibili · 第 1 张",
+            "en": "Bilibili · Image 1",
+            "ja": "Bilibili · 1枚目"
+          }
+        },
+        {
+          "key": "zcode-pixiv",
+          "decision": "link-only",
+          "label": {
+            "zh": "Pixiv · 第 16 张",
+            "en": "Pixiv · Image 16",
+            "ja": "Pixiv · 16枚目"
+          }
+        }
+      ]
+    },
+    {
+      "entity": "huggingface",
+      "characterId": "zipzippipe-huggingface",
+      "author": "ZipZipPipe",
+      "profile": "https://space.bilibili.com/4168597",
+      "match": "creator-post",
+      "termsUrl": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "images": [
+        {
+          "key": "huggingface-bilibili",
+          "decision": "detail-only",
+          "label": {
+            "zh": "Bilibili · 第 1 张",
+            "en": "Bilibili · Image 1",
+            "ja": "Bilibili · 1枚目"
+          }
+        },
+        {
+          "key": "huggingface-pixiv",
+          "decision": "link-only",
+          "label": {
+            "zh": "Pixiv · 第 12 张",
+            "en": "Pixiv · Image 12",
+            "ja": "Pixiv · 12枚目"
+          }
+        }
+      ]
+    },
+    {
+      "entity": "kiro",
+      "characterId": "zipzippipe-kiro",
+      "author": "ZipZipPipe",
+      "profile": "https://www.pixiv.net/users/18604994",
+      "match": "group-comparison",
+      "termsUrl": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "images": [
+        {
+          "key": "kiro-pixiv",
+          "decision": "detail-only",
+          "label": {
+            "zh": "Pixiv · 第 7 张",
+            "en": "Pixiv · Image 7",
+            "ja": "Pixiv · 7枚目"
+          }
+        },
+        {
+          "key": "kiro-group",
+          "decision": "link-only",
+          "slot": 2,
+          "label": {
+            "zh": "B 站合照 · 左起第 2 位",
+            "en": "Bilibili group · No. 2 from left",
+            "ja": "Bilibili 集合絵 · 左から2人目"
+          }
+        }
+      ]
+    },
+    {
+      "entity": "cursor",
+      "characterId": "zipzippipe-cursor",
+      "author": "ZipZipPipe",
+      "profile": "https://space.bilibili.com/4168597",
+      "match": "named-group",
+      "termsUrl": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "images": [
+        {
+          "key": "kiro-group",
+          "decision": "detail-only",
+          "slot": 3,
+          "label": {
+            "zh": "B 站合照 · 左起第 3 位",
+            "en": "Bilibili group · No. 3 from left",
+            "ja": "Bilibili 集合絵 · 左から3人目"
+          }
+        }
+      ]
+    },
+    {
+      "entity": "antigravity",
+      "characterId": "zipzippipe-antigravity",
+      "author": "ZipZipPipe",
+      "profile": "https://www.pixiv.net/users/18604994",
+      "match": "group-comparison",
+      "termsUrl": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "images": [
+        {
+          "key": "antigravity-pixiv",
+          "decision": "detail-only",
+          "label": {
+            "zh": "Pixiv · 第 3 张",
+            "en": "Pixiv · Image 3",
+            "ja": "Pixiv · 3枚目"
+          }
+        },
+        {
+          "key": "kiro-group",
+          "decision": "link-only",
+          "slot": 4,
+          "label": {
+            "zh": "B 站合照 · 左起第 4 位",
+            "en": "Bilibili group · No. 4 from left",
+            "ja": "Bilibili 集合絵 · 左から4人目"
+          }
+        }
+      ]
+    },
+    {
+      "entity": "jev",
+      "characterId": "zipzippipe-jev",
+      "author": "ZipZipPipe",
+      "profile": "https://space.bilibili.com/4168597",
+      "match": "creator-post",
+      "termsUrl": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "images": [
+        {
+          "key": "jev-bilibili",
+          "decision": "detail-only",
+          "label": {
+            "zh": "Bilibili · 第 1 张",
+            "en": "Bilibili · Image 1",
+            "ja": "Bilibili · 1枚目"
+          }
+        },
+        {
+          "key": "jev-pixiv",
+          "decision": "link-only",
+          "label": {
+            "zh": "Pixiv · 第 9 张",
+            "en": "Pixiv · Image 9",
+            "ja": "Pixiv · 9枚目"
+          }
+        }
+      ]
+    },
+    {
+      "entity": "midjourney",
+      "characterId": "zipzippipe-midjourney",
+      "author": "ZipZipPipe",
+      "profile": "https://www.pixiv.net/users/18604994",
+      "match": "group-comparison",
+      "termsUrl": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "images": [
+        {
+          "key": "midjourney-pixiv",
+          "decision": "detail-only",
+          "label": {
+            "zh": "Pixiv · 第 13 张",
+            "en": "Pixiv · Image 13",
+            "ja": "Pixiv · 13枚目"
+          }
+        },
+        {
+          "key": "midjourney-group",
+          "decision": "link-only",
+          "slot": 2,
+          "label": {
+            "zh": "B 站合照 · 左起第 2 位",
+            "en": "Bilibili group · No. 2 from left",
+            "ja": "Bilibili 集合絵 · 左から2人目"
+          }
+        }
+      ]
+    },
+    {
+      "entity": "suno",
+      "characterId": "zipzippipe-suno",
+      "author": "ZipZipPipe",
+      "profile": "https://space.bilibili.com/4168597",
+      "match": "creator-post",
+      "termsUrl": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "images": [
+        {
+          "key": "suno-bilibili",
+          "decision": "detail-only",
+          "label": {
+            "zh": "Bilibili · 第 1 张",
+            "en": "Bilibili · Image 1",
+            "ja": "Bilibili · 1枚目"
+          }
+        },
+        {
+          "key": "midjourney-group",
+          "decision": "link-only",
+          "slot": 3,
+          "label": {
+            "zh": "B 站合照 · 左起第 3 位",
+            "en": "Bilibili group · No. 3 from left",
+            "ja": "Bilibili 集合絵 · 左から3人目"
+          }
+        }
+      ]
+    },
+    {
+      "entity": "dalle3",
+      "characterId": "green-thursday-dalle3-twin-muses",
+      "author": "Green_Thursday",
+      "profile": "https://note.com/glossy_stoat7085",
+      "termsUrl": "https://note.com/glossy_stoat7085/n/n485dd36dbdae",
+      "notes": {
+        "zh": "核对 Green_Thursday 的 4 篇原文，按正文顺序标出 29 张插图，含同组角色，不含题图。原文未见转载或制作头像的说明，点击图号可跳到相应插图。",
+        "en": "These 29 illustrations from 4 posts by Green_Thursday include related characters and exclude headers. We found no permission for reposting or avatar crops. Each number links to the figure in context.",
+        "ja": "Green_Thursday の記事4本を確認しました。扉絵を除き、関連キャラクターを含む本文の挿絵29点に掲載順でリンクしています。転載・アイコン作成の許可は未確認です。"
+      },
+      "images": [
+        {
+          "key": "dalle3-04-1",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 04 章 · 图 1 · 卢西亚与菲比",
+            "en": "Ch. 04 · Fig. 1 · Lucia and Phoebe",
+            "ja": "04章 · 図1 · ルチアとフィービー"
+          },
+          "resource": "green-thursday-dalle3-twin-muses-original"
+        },
+        {
+          "key": "dalle3-04-2",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 04 章 · 图 2 · 卢西亚 · 酒红球衣",
+            "en": "Ch. 04 · Fig. 2 · Lucia in burgundy",
+            "ja": "04章 · 図2 · ルチア・赤紫のユニフォーム"
+          },
+          "resource": "green-thursday-dalle3-twin-muses-original"
+        },
+        {
+          "key": "dalle3-04-3",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 04 章 · 图 3 · 菲比 · 蓝色球衣",
+            "en": "Ch. 04 · Fig. 3 · Phoebe in blue",
+            "ja": "04章 · 図3 · フィービー・青のユニフォーム"
+          },
+          "resource": "green-thursday-dalle3-twin-muses-original"
+        },
+        {
+          "key": "dalle3-16-1-1",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 16.1 章 · 图 1 · Quadra Venus · 四人竖幅",
+            "en": "Ch. 16.1 · Fig. 1 · Quadra Venus · Portrait",
+            "ja": "16.1章 · 図1 · Quadra Venus・縦構図"
+          },
+          "resource": "green-thursday-dalle3-quadra-venus-designs"
+        },
+        {
+          "key": "dalle3-16-1-2",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 16.1 章 · 图 2 · Quadra Venus · 球场横幅",
+            "en": "Ch. 16.1 · Fig. 2 · Quadra Venus · Across the field",
+            "ja": "16.1章 · 図2 · Quadra Venus・球場の横構図"
+          },
+          "resource": "green-thursday-dalle3-quadra-venus-designs"
+        },
+        {
+          "key": "dalle3-16-1-3",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 16.1 章 · 图 3 · 四姐妹与双胞胎",
+            "en": "Ch. 16.1 · Fig. 3 · Quartet and twins",
+            "ja": "16.1章 · 図3 · 四つ子と双子"
+          },
+          "resource": "green-thursday-dalle3-quadra-venus-designs"
+        },
+        {
+          "key": "dalle3-16-1-4",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 16.1 章 · 图 4 · 双胞胎 · 球场",
+            "en": "Ch. 16.1 · Fig. 4 · Twins on the field",
+            "ja": "16.1章 · 図4 · 球場の双子"
+          },
+          "resource": "green-thursday-dalle3-quadra-venus-designs"
+        },
+        {
+          "key": "dalle3-16-1-5",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 16.1 章 · 图 5 · Quadra Venus · 金色球衣在前",
+            "en": "Ch. 16.1 · Fig. 5 · Quartet · Gold in front",
+            "ja": "16.1章 · 図5 · 四つ子・金色が手前"
+          },
+          "resource": "green-thursday-dalle3-quadra-venus-designs"
+        },
+        {
+          "key": "dalle3-16-1-6",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 16.1 章 · 图 6 · Quadra Venus · 横排换位",
+            "en": "Ch. 16.1 · Fig. 6 · Quartet · New line-up",
+            "ja": "16.1章 · 図6 · 四つ子・並び替え"
+          },
+          "resource": "green-thursday-dalle3-quadra-venus-designs"
+        },
+        {
+          "key": "dalle3-16-1-7",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 16.1 章 · 图 7 · 紫衣在前 · 竖幅",
+            "en": "Ch. 16.1 · Fig. 7 · Purple uniform in front",
+            "ja": "16.1章 · 図7 · 紫のユニフォームが前列"
+          },
+          "resource": "green-thursday-dalle3-quadra-venus-designs"
+        },
+        {
+          "key": "dalle3-16-1-8",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 16.1 章 · 图 8 · 紫衣在右 · 横幅",
+            "en": "Ch. 16.1 · Fig. 8 · Purple uniform on the right",
+            "ja": "16.1章 · 図8 · 紫のユニフォームが右側"
+          },
+          "resource": "green-thursday-dalle3-quadra-venus-designs"
+        },
+        {
+          "key": "dalle3-16-1-9",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 16.1 章 · 图 9 · 四人合照 · 前景对焦",
+            "en": "Ch. 16.1 · Fig. 9 · Quartet · Foreground focus",
+            "ja": "16.1章 · 図9 · 四人の集合絵・手前に焦点"
+          },
+          "resource": "green-thursday-dalle3-quadra-venus-designs"
+        },
+        {
+          "key": "dalle3-17-1",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 17 章 · 图 1 · 六姐妹 · 双胞胎居中",
+            "en": "Ch. 17 · Fig. 1 · Six sisters · Twins centered",
+            "ja": "17章 · 図1 · 六姉妹・中央に双子"
+          },
+          "resource": "green-thursday-dalle3-six-sisters-gallery"
+        },
+        {
+          "key": "dalle3-17-2",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 17 章 · 图 2 · 六姐妹 · 双胞胎居右",
+            "en": "Ch. 17 · Fig. 2 · Six sisters · Twins at right",
+            "ja": "17章 · 図2 · 六姉妹・右側に双子"
+          },
+          "resource": "green-thursday-dalle3-six-sisters-gallery"
+        },
+        {
+          "key": "dalle3-17-3",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 17 章 · 图 3 · Athena 与双胞胎 · 金色球衣",
+            "en": "Ch. 17 · Fig. 3 · Athena and the twins · Gold uniform",
+            "ja": "17章 · 図3 · アテナと双子・金色のユニフォーム"
+          },
+          "resource": "green-thursday-dalle3-six-sisters-gallery"
+        },
+        {
+          "key": "dalle3-17-4",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 17 章 · 图 4 · Athena 与双胞胎 · 手持球",
+            "en": "Ch. 17 · Fig. 4 · Athena and the twins · Baseball",
+            "ja": "17章 · 図4 · アテナと双子・ボールを手に"
+          },
+          "resource": "green-thursday-dalle3-six-sisters-gallery"
+        },
+        {
+          "key": "dalle3-17-5",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 17 章 · 图 5 · Vesta 与双胞胎",
+            "en": "Ch. 17 · Fig. 5 · Vesta and the twins",
+            "ja": "17章 · 図5 · ヴェスタと双子"
+          },
+          "resource": "green-thursday-dalle3-six-sisters-gallery"
+        },
+        {
+          "key": "dalle3-17-6",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 17 章 · 图 6 · Minerva 与双胞胎",
+            "en": "Ch. 17 · Fig. 6 · Minerva and the twins",
+            "ja": "17章 · 図6 · ミネルヴァと双子"
+          },
+          "resource": "green-thursday-dalle3-six-sisters-gallery"
+        },
+        {
+          "key": "dalle3-17-7",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 17 章 · 图 7 · Selene 与双胞胎",
+            "en": "Ch. 17 · Fig. 7 · Selene and the twins",
+            "ja": "17章 · 図7 · セレーネと双子"
+          },
+          "resource": "green-thursday-dalle3-six-sisters-gallery"
+        },
+        {
+          "key": "dalle3-19-1-1",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 19.1 章 · 图 1 · 两对双胞胎 · 并排",
+            "en": "Ch. 19.1 · Fig. 1 · Two pairs of twins · Side by side",
+            "ja": "19.1章 · 図1 · 双子2組・横並び"
+          },
+          "resource": "green-thursday-dalle3-binary-duana-gallery"
+        },
+        {
+          "key": "dalle3-19-1-2",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 19.1 章 · 图 2 · 两对双胞胎 · 前后排",
+            "en": "Ch. 19.1 · Fig. 2 · Two pairs of twins · Two rows",
+            "ja": "19.1章 · 図2 · 双子2組・前後の列"
+          },
+          "resource": "green-thursday-dalle3-binary-duana-gallery"
+        },
+        {
+          "key": "dalle3-19-1-3",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 19.1 章 · 图 3 · Binary Duana 与四姐妹 · 竖幅",
+            "en": "Ch. 19.1 · Fig. 3 · Binary Duana and the quartet · Portrait",
+            "ja": "19.1章 · 図3 · Binary Duana と四つ子・縦構図"
+          },
+          "resource": "green-thursday-dalle3-binary-duana-gallery"
+        },
+        {
+          "key": "dalle3-19-1-4",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 19.1 章 · 图 4 · Binary Duana 与四姐妹 · 横幅",
+            "en": "Ch. 19.1 · Fig. 4 · Binary Duana and the quartet · Landscape",
+            "ja": "19.1章 · 図4 · Binary Duana と四つ子・横構図"
+          },
+          "resource": "green-thursday-dalle3-binary-duana-gallery"
+        },
+        {
+          "key": "dalle3-19-1-5",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 19.1 章 · 图 5 · 八姐妹 · 本垒前",
+            "en": "Ch. 19.1 · Fig. 5 · Eight sisters at home plate",
+            "ja": "19.1章 · 図5 · 八姉妹・ホームベース前"
+          },
+          "resource": "green-thursday-dalle3-binary-duana-gallery"
+        },
+        {
+          "key": "dalle3-19-1-6",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 19.1 章 · 图 6 · 八姐妹 · 夕阳横幅",
+            "en": "Ch. 19.1 · Fig. 6 · Eight sisters at sunset",
+            "ja": "19.1章 · 図6 · 八姉妹・夕暮れの横構図"
+          },
+          "resource": "green-thursday-dalle3-binary-duana-gallery"
+        },
+        {
+          "key": "dalle3-19-1-7",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 19.1 章 · 图 7 · 四姐妹在前排",
+            "en": "Ch. 19.1 · Fig. 7 · Quartet in the front row",
+            "ja": "19.1章 · 図7 · 四つ子が前列"
+          },
+          "resource": "green-thursday-dalle3-binary-duana-gallery"
+        },
+        {
+          "key": "dalle3-19-1-8",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 19.1 章 · 图 8 · 四姐妹在左下方",
+            "en": "Ch. 19.1 · Fig. 8 · Quartet at lower left",
+            "ja": "19.1章 · 図8 · 左下に四つ子"
+          },
+          "resource": "green-thursday-dalle3-binary-duana-gallery"
+        },
+        {
+          "key": "dalle3-19-1-9",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 19.1 章 · 图 9 · Binary Duana 在前排",
+            "en": "Ch. 19.1 · Fig. 9 · Binary Duana in the foreground",
+            "ja": "19.1章 · 図9 · Binary Duana が前列"
+          },
+          "resource": "green-thursday-dalle3-binary-duana-gallery"
+        },
+        {
+          "key": "dalle3-19-1-10",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 19.1 章 · 图 10 · 八姐妹 · 三排合照",
+            "en": "Ch. 19.1 · Fig. 10 · Eight sisters in three rows",
+            "ja": "19.1章 · 図10 · 八姉妹・三段の集合絵"
+          },
+          "resource": "green-thursday-dalle3-binary-duana-gallery"
+        }
+      ]
+    },
+    {
+      "entity": "midjourney",
+      "characterId": "green-thursday-midjourney-fides",
+      "author": "Green_Thursday",
+      "profile": "https://note.com/glossy_stoat7085",
+      "termsUrl": "https://note.com/glossy_stoat7085/n/n8960e4432d38",
+      "notes": {
+        "zh": "核对 Green_Thursday 的 3 篇原文，按正文顺序标出 27 张插图，含同组角色，不含题图。原文未见转载或制作头像的说明，点击图号可跳到相应插图。",
+        "en": "These 27 illustrations from 3 posts by Green_Thursday include related characters and exclude headers. We found no permission for reposting or avatar crops. Each number links to the figure in context.",
+        "ja": "Green_Thursday の記事3本を確認しました。扉絵を除き、関連キャラクターを含む本文の挿絵27点に掲載順でリンクしています。転載・アイコン作成の許可は未確認です。"
+      },
+      "images": [
+        {
+          "key": "midjourney-06-1-1",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 06.1 章 · 图 1 · Veritas · 展厅",
+            "en": "Ch. 06.1 · Fig. 1 · Veritas · Atrium",
+            "ja": "06.1章 · 図1 · ヴェリタス・ホール"
+          },
+          "resource": "green-thursday-midjourney-trio-designs"
+        },
+        {
+          "key": "midjourney-06-1-2",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 06.1 章 · 图 2 · Veritas · 摩托车",
+            "en": "Ch. 06.1 · Fig. 2 · Veritas · Motorcycle",
+            "ja": "06.1章 · 図2 · ヴェリタス・バイク"
+          },
+          "resource": "green-thursday-midjourney-trio-designs"
+        },
+        {
+          "key": "midjourney-06-1-3",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 06.1 章 · 图 3 · Veritas · 日落窗前",
+            "en": "Ch. 06.1 · Fig. 3 · Veritas · Sunset at the window",
+            "ja": "06.1章 · 図3 · ヴェリタス・夕暮れの窓辺"
+          },
+          "resource": "green-thursday-midjourney-trio-designs"
+        },
+        {
+          "key": "midjourney-06-1-4",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 06.1 章 · 图 4 · Elega · 花店",
+            "en": "Ch. 06.1 · Fig. 4 · Elega · Flower shop",
+            "ja": "06.1章 · 図4 · エレガ・花屋"
+          },
+          "resource": "green-thursday-midjourney-trio-designs"
+        },
+        {
+          "key": "midjourney-06-1-5",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 06.1 章 · 图 5 · Elega · 首饰柜台",
+            "en": "Ch. 06.1 · Fig. 5 · Elega · Jewelry counter",
+            "ja": "06.1章 · 図5 · エレガ・宝飾品のショーケース"
+          },
+          "resource": "green-thursday-midjourney-trio-designs"
+        },
+        {
+          "key": "midjourney-06-1-6",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 06.1 章 · 图 6 · Elega · 服装店",
+            "en": "Ch. 06.1 · Fig. 6 · Elega · Dress shop",
+            "ja": "06.1章 · 図6 · エレガ・洋服店"
+          },
+          "resource": "green-thursday-midjourney-trio-designs"
+        },
+        {
+          "key": "midjourney-06-1-7",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 06.1 章 · 图 7 · Elega · 白色走廊",
+            "en": "Ch. 06.1 · Fig. 7 · Elega · White corridor",
+            "ja": "06.1章 · 図7 · エレガ・白い廊下"
+          },
+          "resource": "green-thursday-midjourney-trio-designs"
+        },
+        {
+          "key": "midjourney-06-1-8",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 06.1 章 · 图 8 · Fides · 温室",
+            "en": "Ch. 06.1 · Fig. 8 · Fides · Greenhouse",
+            "ja": "06.1章 · 図8 · フィデス・温室"
+          },
+          "resource": "green-thursday-midjourney-trio-designs"
+        },
+        {
+          "key": "midjourney-06-1-9",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 06.1 章 · 图 9 · Fides · 阅读",
+            "en": "Ch. 06.1 · Fig. 9 · Fides · Reading",
+            "ja": "06.1章 · 図9 · フィデス・読書"
+          },
+          "resource": "green-thursday-midjourney-trio-designs"
+        },
+        {
+          "key": "midjourney-06-1-10",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 06.1 章 · 图 10 · Fides · 冰淇淋",
+            "en": "Ch. 06.1 · Fig. 10 · Fides · Ice cream",
+            "ja": "06.1章 · 図10 · フィデス・アイスクリーム"
+          },
+          "resource": "green-thursday-midjourney-trio-designs"
+        },
+        {
+          "key": "midjourney-06-2-1",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 06.2 章 · 图 1 · 三人组 · 初次见面",
+            "en": "Ch. 06.2 · Fig. 1 · The trio meets",
+            "ja": "06.2章 · 図1 · チームの顔合わせ"
+          },
+          "resource": "green-thursday-midjourney-trio-office"
+        },
+        {
+          "key": "midjourney-06-2-2",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 06.2 章 · 图 2 · 三人合影 · 笑容",
+            "en": "Ch. 06.2 · Fig. 2 · Group photo · Smiles",
+            "ja": "06.2章 · 図2 · 集合写真・笑顔"
+          },
+          "resource": "green-thursday-midjourney-trio-office"
+        },
+        {
+          "key": "midjourney-06-2-3",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 06.2 章 · 图 3 · 三人合影 · 严肃表情",
+            "en": "Ch. 06.2 · Fig. 3 · Group photo · Serious expressions",
+            "ja": "06.2章 · 図3 · 集合写真・真剣な表情"
+          },
+          "resource": "green-thursday-midjourney-trio-office"
+        },
+        {
+          "key": "midjourney-06-2-4",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 06.2 章 · 图 4 · 大厅合影 · 横幅",
+            "en": "Ch. 06.2 · Fig. 4 · Wide shot of the lobby",
+            "ja": "06.2章 · 図4 · ロビーの集合写真・横構図"
+          },
+          "resource": "green-thursday-midjourney-trio-office"
+        },
+        {
+          "key": "midjourney-06-2-5",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 06.2 章 · 图 5 · 前往办公室",
+            "en": "Ch. 06.2 · Fig. 5 · Walking to the office",
+            "ja": "06.2章 · 図5 · オフィスへの移動"
+          },
+          "resource": "green-thursday-midjourney-trio-office"
+        },
+        {
+          "key": "midjourney-06-2-6",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 06.2 章 · 图 6 · 办公室 · 三人讨论",
+            "en": "Ch. 06.2 · Fig. 6 · Three-way discussion",
+            "ja": "06.2章 · 図6 · オフィスでの話し合い"
+          },
+          "resource": "green-thursday-midjourney-trio-office"
+        },
+        {
+          "key": "midjourney-06-2-7",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 06.2 章 · 图 7 · 办公室 · 茶歇",
+            "en": "Ch. 06.2 · Fig. 7 · Office tea break",
+            "ja": "06.2章 · 図7 · オフィスでの休憩"
+          },
+          "resource": "green-thursday-midjourney-trio-office"
+        },
+        {
+          "key": "midjourney-06-2-8",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 06.2 章 · 图 8 · Fides 讲解屏幕内容",
+            "en": "Ch. 06.2 · Fig. 8 · Fides explains the display",
+            "ja": "06.2章 · 図8 · フィデスが画面を説明"
+          },
+          "resource": "green-thursday-midjourney-trio-office"
+        },
+        {
+          "key": "midjourney-06-2-9",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 06.2 章 · 图 9 · Veritas 和 Elega 交谈",
+            "en": "Ch. 06.2 · Fig. 9 · Veritas talks to Elega",
+            "ja": "06.2章 · 図9 · ヴェリタスとエレガの会話"
+          },
+          "resource": "green-thursday-midjourney-trio-office"
+        },
+        {
+          "key": "midjourney-06-2-10",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 06.2 章 · 图 10 · 控制室 · 三人组",
+            "en": "Ch. 06.2 · Fig. 10 · The trio in the control room",
+            "ja": "06.2章 · 図10 · 制御室の3人"
+          },
+          "resource": "green-thursday-midjourney-trio-office"
+        },
+        {
+          "key": "midjourney-28-8-1",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 28.8 章 · 图 1 · Fides · 室内连衣裙",
+            "en": "Ch. 28.8 · Fig. 1 · Fides · Dress indoors",
+            "ja": "28.8章 · 図1 · フィデス・室内のワンピース姿"
+          },
+          "resource": "green-thursday-midjourney-fides-original"
+        },
+        {
+          "key": "midjourney-28-8-2",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 28.8 章 · 图 2 · Fides · 海景阳台",
+            "en": "Ch. 28.8 · Fig. 2 · Fides · Seaside balcony",
+            "ja": "28.8章 · 図2 · フィデス・海辺のバルコニー"
+          },
+          "resource": "green-thursday-midjourney-fides-original"
+        },
+        {
+          "key": "midjourney-28-8-3",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 28.8 章 · 图 3 · Fides · 窗边整理头发",
+            "en": "Ch. 28.8 · Fig. 3 · Fides · Hair by the window",
+            "ja": "28.8章 · 図3 · フィデス・窓辺で髪に手を添えて"
+          },
+          "resource": "green-thursday-midjourney-fides-original"
+        },
+        {
+          "key": "midjourney-28-8-4",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 28.8 章 · 图 4 · Fides · 窗边侧身",
+            "en": "Ch. 28.8 · Fig. 4 · Fides · Turned toward the window",
+            "ja": "28.8章 · 図4 · フィデス・窓辺の横向き姿"
+          },
+          "resource": "green-thursday-midjourney-fides-original"
+        },
+        {
+          "key": "midjourney-28-8-5",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 28.8 章 · 图 5 · Fides · 黑裙楼梯近景",
+            "en": "Ch. 28.8 · Fig. 5 · Fides · Stairs, close-up",
+            "ja": "28.8章 · 図5 · フィデス・階段の近景"
+          },
+          "resource": "green-thursday-midjourney-fides-original"
+        },
+        {
+          "key": "midjourney-28-8-6",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 28.8 章 · 图 6 · Fides · 黑裙楼梯全景",
+            "en": "Ch. 28.8 · Fig. 6 · Fides · Stairs, wide shot",
+            "ja": "28.8章 · 図6 · フィデス・階段の全景"
+          },
+          "resource": "green-thursday-midjourney-fides-original"
+        },
+        {
+          "key": "midjourney-28-8-7",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 28.8 章 · 图 7 · Fides · 楼梯坐姿",
+            "en": "Ch. 28.8 · Fig. 7 · Fides · Seated on the stairs",
+            "ja": "28.8章 · 図7 · フィデス・階段に腰掛けて"
+          },
+          "resource": "green-thursday-midjourney-fides-original"
+        }
+      ]
+    },
+    {
+      "entity": "sakana-namazu",
+      "characterId": "links-lt-namazu-leonis",
+      "author": "りんくす",
+      "profile": "https://note.com/links_lt",
+      "termsUrl": "https://note.com/links_lt/n/n601a51725cf0#9affbabb-41b1-49a9-8e56-8647aa438a28",
+      "notes": {
+        "zh": "りんくす在 5 月 30 日和 6 月 2 日先后发布两版三视图。《月詠学園》人物介绍注明这是作者的独立创作。作者允许使用提示词，插图转载与头像制作仍待确认。",
+        "en": "りんくす published turnarounds on May 30 and June 2. The Tsukuyomi Academy profile identifies Namazu as an independent fan creation. The artist allows use of the prompts. Image reposts and avatar crops remain unconfirmed.",
+        "ja": "りんくすさんが5月30日と6月2日に2種類の三面図を公開。月詠学園の人物紹介では作者独自のキャラクターと明記されています。利用許可の対象はプロンプトで、画像の転載やアイコン作成の許可は未確認です。"
+      },
+      "images": [
+        {
+          "key": "namazu-12",
+          "decision": "link-only",
+          "label": {
+            "zh": "初稿 · 夕阳",
+            "en": "First version · Sunset",
+            "ja": "初稿 · 夕景"
+          }
+        },
+        {
+          "key": "namazu-13",
+          "decision": "link-only",
+          "label": {
+            "zh": "漫画风格",
+            "en": "Manga treatment",
+            "ja": "漫画風"
+          }
+        },
+        {
+          "key": "namazu-14",
+          "decision": "link-only",
+          "label": {
+            "zh": "初版三视图",
+            "en": "First turnaround",
+            "ja": "初版の三面図"
+          },
+          "page": 3,
+          "variant": "leonis"
+        },
+        {
+          "key": "namazu-later-17",
+          "decision": "link-only",
+          "label": {
+            "zh": "蓝色连帽衫版",
+            "en": "Blue hoodie version",
+            "ja": "青いパーカー版"
+          }
+        },
+        {
+          "key": "namazu-later-18",
+          "decision": "link-only",
+          "label": {
+            "zh": "连帽衫版三视图",
+            "en": "Hoodie turnaround",
+            "ja": "パーカー版の三面図"
+          },
+          "page": 5,
+          "variant": "hoodie"
+        },
+        {
+          "key": "namazu-waves",
+          "decision": "link-only",
+          "label": {
+            "zh": "水墨风格 · 小舟",
+            "en": "Ink wash · Boat",
+            "ja": "水墨画風 · 小舟"
+          }
+        },
+        {
+          "key": "namazu-tsukuyomi",
+          "decision": "link-only",
+          "label": {
+            "zh": "月詠学園 · 角色立绘",
+            "en": "Tsukuyomi Academy · Character portrait",
+            "ja": "月詠学園 · キャラクター紹介"
+          }
+        }
+      ]
+    },
+    {
+      "entity": "gpt-oss",
+      "characterId": "larcgpt-gpt-oss",
+      "author": "larcgpt",
+      "profile": "https://github.com/larcgpt",
+      "termsUrl": "https://github.com/larcgpt/ai-model-musume/blob/8899faddadb58f639722eb1db2e1e6458893246b/README.md?plain=1#L107-L109",
+      "notes": {
+        "zh": "larcgpt 写明可以下载使用。6 张原件均有标识，未找到允许本站独立转载或截取头像的明确说明。",
+        "en": "larcgpt allows downloads for use. All six images contain marks. We could not confirm independent reposting or avatar editing permission.",
+        "ja": "larcgpt はダウンロード利用に言及しています。6点すべてにマークがあり、個別の転載やアイコンへの切り出しの許可は確認できませんでした。"
+      },
+      "images": [
+        {
+          "key": "gpt-oss-1",
+          "decision": "link-only",
+          "label": {
+            "zh": "英文设定",
+            "en": "English sheet",
+            "ja": "英語設定画"
+          }
+        },
+        {
+          "key": "gpt-oss-2",
+          "decision": "link-only",
+          "label": {
+            "zh": "主视觉",
+            "en": "Key visual",
+            "ja": "メインビジュアル"
+          }
+        },
+        {
+          "key": "gpt-oss-3",
+          "decision": "link-only",
+          "label": {
+            "zh": "桌面壁纸",
+            "en": "Desktop wallpaper",
+            "ja": "デスクトップ壁紙"
+          }
+        },
+        {
+          "key": "gpt-oss-4",
+          "decision": "link-only",
+          "label": {
+            "zh": "日文设定",
+            "en": "Japanese sheet",
+            "ja": "日本語設定画"
+          }
+        },
+        {
+          "key": "gpt-oss-5",
+          "decision": "link-only",
+          "label": {
+            "zh": "繁体中文设定",
+            "en": "Traditional Chinese sheet",
+            "ja": "繁体字中国語設定画"
+          }
+        },
+        {
+          "key": "gpt-oss-6",
+          "decision": "link-only",
+          "label": {
+            "zh": "手机壁纸",
+            "en": "Phone wallpaper",
+            "ja": "スマホ壁紙"
+          }
+        }
+      ],
+      "relatedChecks": [
+        "notes/larcsettings"
+      ],
+      "additionalTerms": "https://github.com/larcgpt/ai-model-musume/blob/8899faddadb58f639722eb1db2e1e6458893246b/settings.md?plain=1#L1874-L1889"
+    },
+    {
+      "entity": "gemini-notebook",
+      "characterId": "senpibi-notebook-nooton",
+      "author": "せんぴび",
+      "profile": "https://cent-p2b2.hatenablog.com/",
+      "termsUrl": "https://cent-p2b2.hatenablog.com/entry/2026/07/11/043612",
+      "notes": {
+        "zh": "せんぴび在多篇文章中使用同一张 Nooton 图。博客未见允许转载或制作头像的说明。",
+        "en": "せんぴび uses the same Nooton file in multiple posts. The blog gives no clear permission to repost it or make avatars.",
+        "ja": "せんぴびさんの複数の記事で同一の Nooton の画像を確認しました。転載やアイコン利用の明示的な許可は見つかっていません。"
+      },
+      "images": [
+        {
+          "key": "senpibi-notebook-nooton-1",
+          "decision": "link-only",
+          "label": {
+            "zh": "Nooton · 作者博客",
+            "en": "Nooton · Artist’s blog",
+            "ja": "Nooton · 作者ブログ"
+          }
+        }
+      ],
+      "relatedChecks": [
+        "anchors/notebook-16",
+        "anchors/notebook-25",
+        "anchors/notebook-33",
+        "anchors/notebook-65",
+        "anchors/notebook-7",
+        "anchors/notebook62"
+      ]
+    },
+    {
+      "entity": "suno",
+      "characterId": "shuyuyin-suno-christmas",
+      "author": "Shuyu Yin",
+      "profile": "https://pixai.art/@xmac/artworks",
+      "termsUrl": "https://pixai.art/terms",
+      "notes": {
+        "zh": "Shuyu Yin 的圣诞版单独核对。原帖未见允许转载或制作头像的说明。",
+        "en": "This Christmas version by Shuyu Yin was reviewed separately. No clear permission to repost or crop it as an avatar was found.",
+        "ja": "Shuyu Yin のクリスマス版は個別に確認しました。転載・アイコン作成の許可は未確認です。"
+      },
+      "images": [
+        {
+          "key": "shuyuyin-suno-christmas-1",
+          "decision": "link-only",
+          "label": {
+            "zh": "圣诞版 · PixAI",
+            "en": "Christmas version · PixAI",
+            "ja": "クリスマス版 · PixAI"
+          }
+        }
+      ],
+      "relatedChecks": [
+        "notes/pixai"
+      ]
+    }
+  ]
+}

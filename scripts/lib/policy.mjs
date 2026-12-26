@@ -1,8 +1,13 @@
 import { createHash } from 'node:crypto';
+import { assertCommonsSource, assertMuseumSource } from './self-portraits.mjs';
 export const sha256 = data => createHash('sha256').update(data).digest('hex');
 export function assertSource(s) {
   if (!/^[a-z0-9-]+$/.test(s.id)) throw new Error('Invalid source ID');
-  if(s.platform==='pixiv') {
+  if(s.platform==='wikimedia-commons') {
+    assertCommonsSource(s);
+  } else if(s.platform==='github-model-reply') {
+    assertMuseumSource(s);
+  } else if(s.platform==='pixiv') {
     if(!/^https:\/\/www\.pixiv\.net\/artworks\/\d+$/.test(s.pageUrl)||!s.evidenceSnapshots?.length)throw new Error('Pixiv requires an artwork page and creator statement');
     const id=s.pageUrl.split('/').at(-1);
     for(const f of s.files??[]){
@@ -21,10 +26,10 @@ export function assertSource(s) {
   if (!(s.evidenceFiles?.length||s.evidenceSnapshots?.length) || !s.files?.length) throw new Error('Evidence and source files are required');
   for (const f of s.files) {
     if (!/^[a-z0-9-]+$/.test(f.id)) throw new Error('Invalid asset ID');
-    if (!/\.(png|webp|jpe?g)$/i.test(f.path)) throw new Error('Only raster image sources are accepted');
+    if (s.platform!=='github-model-reply' && !/\.(png|webp|jpe?g)$/i.test(f.path)) throw new Error('Only raster image sources are accepted');
   }
   for (const p of [...s.files.map(f=>f.path), ...(s.evidenceFiles??[])]) {
     if (p.startsWith('/') || p.split('/').some(p=>p==='..') || p.includes('\\')) throw new Error('Unsafe source path');
   }
 }
-export function sourceUrl(s, file) { return ['bilibili','pixiv'].includes(s.platform) ? s.files.find(f=>f.path===file).url : `https://raw.githubusercontent.com/${s.repository}/${s.revision}/${file.split('/').map(encodeURIComponent).join('/')}`; }
+export function sourceUrl(s, file) { return ['bilibili','pixiv','wikimedia-commons'].includes(s.platform) ? s.files.find(f=>f.path===file).url : `https://raw.githubusercontent.com/${s.repository}/${s.revision}/${file.split('/').map(encodeURIComponent).join('/')}`; }

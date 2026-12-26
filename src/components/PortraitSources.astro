@@ -1,0 +1,50 @@
+---
+import { artistStatement, portraitProof, portraitText, type PortraitSources } from '../lib/family-portraits';
+import type { Locale } from '../lib/i18n';
+
+interface Props { group: PortraitSources; lang: Locale }
+const { group, lang } = Astro.props;
+const t = portraitText[lang];
+const external = { target: '_blank', rel: 'noopener noreferrer' };
+const views = group.images.filter(f => f.kind === 'views');
+---
+<details id="creator-gallery" class="panel artwork-links" open data-source-set={group.characterId}>
+  <summary>{t.title} <span class="pill">{group.images.length}</span></summary>
+  <div class="byline">
+    <a href={group.profile} {...external}>@{group.author} ↗</a>
+    <a href={group.termsUrl} {...external}>{group.detail ? t.statement : t.guide} ↗</a>
+    {group.detail && <span>{t.since} <time>{artistStatement.publishedAt.slice(0,10)}</time></span>}
+  </div>
+  {group.notes && <p>{group.notes[lang]}</p>}
+  {group.detail && <p>{artistStatement.context[lang]}</p>}
+  {views.length > 0 && <nav>{views.map(f => <a href={'#' + f.id}>{f.label[lang]} ↓</a>)}</nav>}
+  <ol>
+    {group.images.map(f => <li id={f.id} data-artwork-kind={f.kind} data-source-key={f.key} data-use={f.decision}>
+      <a class="file" href={f.publication} data-gallery-page={f.page} {...external}>{f.label[lang]} ↗</a>
+      <small>{f.width} × {f.height} · {f.format.toUpperCase()}</small>
+      <small>{f.decision === 'detail-only' ? t.detail : t.links}</small>
+      {f.decision === 'detail-only' && <a href="#avatar-framing">{t.method} ↑</a>}
+      <details class="fingerprint">
+        <summary>{t.hashes}</summary>
+        <code>{f.sha256}</code>
+        <time>{f.checkedAt.slice(0,10)}</time>
+      </details>
+    </li>)}
+  </ol>
+  <a class="record" href={portraitProof} {...external}>{t.checked} ↗</a>
+</details>
+<style>
+  .artwork-links {margin-block:20px;scroll-margin-top:24px;overflow-wrap:anywhere}
+  .artwork-links>summary {font-weight:700;font-size:1.1rem}
+  .byline, nav {display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 18px;margin-block:12px;font-size:.9rem}
+  .byline span,small,time {color:var(--muted)}
+  a,summary {color:var(--green);cursor:pointer}
+  a:hover,summary:hover {text-decoration:underline}
+  ol {display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,245px),1fr));list-style:none;padding:0;gap:12px}
+  li {display:flex;flex-direction:column;align-items:flex-start;padding:14px;gap:5px;scroll-margin-top:24px;border:1px solid var(--border);border-radius:12px;font-size:.92rem;min-width:0}
+  li:target {border-color:var(--green);background:var(--mint)}
+  .file {font-weight:650;line-height:1.5}
+  small,.fingerprint,.record {font-size:.83rem}
+  .fingerprint {margin-top:auto;padding-top:6px;max-width:100%}
+  code {display:block;font-size:.78rem;user-select:all;line-height:1.45;padding-block:6px}
+</style>

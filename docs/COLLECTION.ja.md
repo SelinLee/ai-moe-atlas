@@ -16,6 +16,10 @@
 
 2026年12月26日から[署名付きアイコンの一部](BASELINES.ja.md#avatar-details)を個別に記録しています。原画全体の掲載と配布の判断は独立しています。非公開の原画フォルダーには作者のディレクトリ構成を維持し、`node scripts/build-avatar-excerpts.mjs <原画フォルダー>` で画像と署名の画素ハッシュを確認します。第2引数で新しい出力先を指定できます。
 
+ZipZipPipe の部分画像は別に照合します。原画は非公開フォルダーに、記録の `key` に `.png` または `.jpg` を付けて保存します。 `node scripts/build-creator-details.mjs <private-originals> [new-directory]` で原画、切り出し範囲、作者名の欄を確認できます。出力先は未作成のディレクトリを指定できます。二次創作全般の説明を全体画像、素材集、他の作者の作品には適用しません。 [画像別の確認記録](../content/research/2026-12-26/family-portraits.json)
+
+対象は個別確認済みの作品のみです。[DALL·E 3](../content/sources/perquirius-dalle3-self-portrait.json) はコモンズの初版、固定版、画像情報を照合します。[GPT-OSS 120B](../content/sources/museum-gpt-oss-120b.json) は固定コミットの91行目のみが対象です。コメントを含む SVG 回答の UTF-8 原文を保存。スクリプトと通信を無効にした独立したヘッドレス Chrome で元のキャンバスを描画し、縦横比を保ってプレビューを生成します。サイトにはラスター画像のみを埋め込みます。
+
 2026年12月25日から、[ファミリー一覧](https://selinlee.github.io/ai-moe-atlas/ja/models/) で収蔵原画と作者へのリンクを区別しています。集計方法は[収録状況](BASELINES.ja.md)をご覧ください。独立したヘッドレス Chrome で `npm run test:families` を実行し、三面図のリンク先、原画の寸法、SHA-256、リンクのみの項目を確認します。
 
 [カテゴリー別の閲覧](https://selinlee.github.io/ai-moe-atlas/ja/collection/?category=animation&sort=likes) では一度に30件を読み込みます。[詳細一覧](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation) は1ページ24件です。個別の作品を共有する際は、順位が変わっても参照できるように `resources/?category=…#作品ID` を使います。公開前に `npm run test:directory` と `npm run test:resources` でページ間の順序、別名、旧リンク、言語切り替え、スクリプト無効時の移動、通信失敗後の再試行を確認します。

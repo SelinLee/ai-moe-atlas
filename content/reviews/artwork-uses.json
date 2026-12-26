@@ -2808,8 +2808,8 @@
   },
   {
     "characterId": "zipzippipe-opencode",
-    "reviewedAt": "2026-12-13",
-    "reviewBasis": "Rechecked original files against the named Bilibili group. Pixiv page 2 is a visual match only. Reuse terms unconfirmed. See content/research/2026-12-13/zipzippipe-coding-tools-portrait-comparison.json",
+    "reviewedAt": "2026-12-26",
+    "reviewBasis": "2026-12-26. Independently reviewed native avatar crop only, based on the artist’s earlier general statement. No individual repost license or pack approval. content/research/2026-12-26/family-portraits.json#opencode-bilibili. Prior review: Rechecked original files against the named Bilibili group. Pixiv page 2 is a visual match only. Reuse terms unconfirmed. See content/research/2026-12-13/zipzippipe-coding-tools-portrait-comparison.json",
     "artworks": [],
     "evidence": [],
     "evidenceUrl": "https://www.bilibili.com/opus/1233069202138464289",
@@ -2885,6 +2885,36 @@
           "en": "The ninth source PNG was checked by SHA-256. Artwork-specific display, redistribution and adaptation terms remain open. The entry links to the creator’s post.",
           "ja": "原投稿の9枚目の PNG を SHA-256 で照合。表示・転載・改変の画像別条件は確認待ちで、作者の原投稿を掲載。"
         }
+      }
+    },
+    "avatarExcerpt": {
+      "basis": "creator-remix-statement",
+      "decision": "allowed",
+      "scope": "avatar-detail-only",
+      "reviewedAt": "2026-12-26",
+      "permission": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "termsSha256": "b7eff30dae4aea6d79caf5724af895c3ded424ced7fbb4f5a6a23c98eb77d07b",
+      "sourceKey": "opencode-bilibili",
+      "sourcePage": 9,
+      "sourceSha256": "06ae5275908dba4c90a6c7480dbcb51d5cdebee2d728aa5c07f68d9067d90093",
+      "region": {
+        "left": 545,
+        "top": 62,
+        "size": 1080
+      },
+      "inspection": {
+        "zh": "保留两侧机械发饰与方形瞳光。右下角的独立图标在取景外。",
+        "en": "Mechanical hair ornaments and square eye highlights remain. The standalone mark at bottom right is outside the crop.",
+        "ja": "機械の髪飾りと四角い瞳の光を残し、右下のロゴは範囲外にしています。"
+      },
+      "output": {
+        "path": "creator-details/zipzippipe-opencode.png",
+        "width": 1080,
+        "height": 1229,
+        "bytes": 870643,
+        "sha256": "acfef5cfaef6924c219549c992c9ec4ffb42921e5e91067880021225c01720a0",
+        "regionSha256": "f436e199ba701d2834f62af5f08d355d4c32cbea978cb9477d4313a485481572",
+        "creditSha256": "c7203394c4e62e7a34b8af1443719406ae5210bae92d055336a88dda6d55d923"
       }
     }
   },
@@ -4871,8 +4901,8 @@
   },
   {
     "characterId": "zipzippipe-lobehub",
-    "reviewedAt": "2026-12-13",
-    "reviewBasis": "Creator attribution and exact source files verified. The atlas provides the source link. The creator’s Bilibili PNG visually matches Pixiv 150718881 page 14. Separate file hashes and pixel comparisons in content/research/2026-12-13/zipzippipe-updates-ten-paired-portraits.json (SHA-256 12ed395c1dfeaad3da4c452749a713138956deb2ee10ee41cb65953bb254bd6d). No change to permissions.",
+    "reviewedAt": "2026-12-26",
+    "reviewBasis": "2026-12-26. Independently reviewed native avatar crop only, based on the artist’s earlier general statement. No individual repost license or pack approval. content/research/2026-12-26/family-portraits.json#lobehub-bilibili. Prior review: Creator attribution and exact source files verified. The atlas provides the source link. The creator’s Bilibili PNG visually matches Pixiv 150718881 page 14. Separate file hashes and pixel comparisons in content/research/2026-12-13/zipzippipe-updates-ten-paired-portraits.json (SHA-256 12ed395c1dfeaad3da4c452749a713138956deb2ee10ee41cb65953bb254bd6d). No change to permissions.",
     "artworks": [],
     "evidence": [],
     "evidenceUrl": "https://www.bilibili.com/opus/1257825333538717705",
@@ -4949,12 +4979,42 @@
           "ja": "作者が原投稿で公開したデザイン。画像別の転載・改変条件は確認待ち。"
         }
       }
+    },
+    "avatarExcerpt": {
+      "basis": "creator-remix-statement",
+      "decision": "allowed",
+      "scope": "avatar-detail-only",
+      "reviewedAt": "2026-12-26",
+      "permission": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "termsSha256": "b7eff30dae4aea6d79caf5724af895c3ded424ced7fbb4f5a6a23c98eb77d07b",
+      "sourceKey": "lobehub-bilibili",
+      "sourcePage": 1,
+      "sourceSha256": "2decd148d7db64957f6ace68bada0be346acf5430554ed43554e39c4c1a28352",
+      "region": {
+        "left": 408,
+        "top": 150,
+        "size": 291
+      },
+      "inspection": {
+        "zh": "以蓝色挑染和眼睛为中心，避开头顶吉祥物与外套上的图案。",
+        "en": "Blue streaks and eyes, below the mascot and above the coat emblems.",
+        "ja": "青いメッシュと目を中心に、頭の上のマスコットと上着のマークを避けました。"
+      },
+      "output": {
+        "path": "creator-details/zipzippipe-lobehub.png",
+        "width": 291,
+        "height": 331,
+        "bytes": 212776,
+        "sha256": "462c6bbe39307ddacb8f209e23215a7b382702ccc7801e9ddd4bd401aa2fc51c",
+        "regionSha256": "90e524ec0c178a8c6fe97da5ab46826b4aab8ea0263a2eac6cd18ece8f099d39",
+        "creditSha256": "b3ca69bc55d038946f9462d3080047111268a3eb2e73fdab8bbe19c2af3ccf63"
+      }
     }
   },
   {
     "characterId": "zipzippipe-github-copilot",
-    "reviewedAt": "2026-11-23",
-    "reviewBasis": "Creator attribution and exact source files verified. The atlas provides the source link.",
+    "reviewedAt": "2026-12-26",
+    "reviewBasis": "2026-12-26. Independently reviewed native avatar crop only, based on the artist’s earlier general statement. No individual repost license or pack approval. content/research/2026-12-26/family-portraits.json#github-copilot-bilibili. Prior review: Creator attribution and exact source files verified. The atlas provides the source link.",
     "artworks": [],
     "evidence": [],
     "evidenceUrl": "https://www.bilibili.com/opus/1258988140077514757",
@@ -5030,6 +5090,36 @@
           "en": "The author displays this design in the original post. Artwork-specific republication and adaptation terms need review.",
           "ja": "作者が原投稿で公開したデザイン。画像別の転載・改変条件は確認待ち。"
         }
+      }
+    },
+    "avatarExcerpt": {
+      "basis": "creator-remix-statement",
+      "decision": "allowed",
+      "scope": "avatar-detail-only",
+      "reviewedAt": "2026-12-26",
+      "permission": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "termsSha256": "b7eff30dae4aea6d79caf5724af895c3ded424ced7fbb4f5a6a23c98eb77d07b",
+      "sourceKey": "github-copilot-bilibili",
+      "sourcePage": 1,
+      "sourceSha256": "4978e1ee21470cd1a1dd550a83b259e7e55f78204a3166f3f4f47fc9e34c364a",
+      "region": {
+        "left": 421,
+        "top": 145,
+        "size": 300
+      },
+      "inspection": {
+        "zh": "取护目镜下方的面部和一小段蓝围巾，避开帽徽与袖章。",
+        "en": "Face below the goggles with a glimpse of the blue scarf. Cap and sleeve badges fall outside the frame.",
+        "ja": "ゴーグルの下の顔と青いマフラーの一部です。帽章と袖のワッペンは含みません。"
+      },
+      "output": {
+        "path": "creator-details/zipzippipe-github-copilot.png",
+        "width": 300,
+        "height": 341,
+        "bytes": 225063,
+        "sha256": "afbde4e40cabb57e167e8bfc4e46f627b168f7103b97af4d14e9226a03e057fe",
+        "regionSha256": "6142fb37460de160557b61c91afa0538f991a77f24d57151d38372df71d49157",
+        "creditSha256": "f6dcff2fb4ca46f54c0fb5f5c25f02bf5996a0cfea462193b13db91c98aef9ad"
       }
     }
   },
@@ -5117,8 +5207,8 @@
   },
   {
     "characterId": "zipzippipe-ascend",
-    "reviewedAt": "2026-12-13",
-    "reviewBasis": "Creator attribution and exact source files verified. The atlas provides the source link. The creator’s Bilibili PNG visually matches Pixiv 150718881 page 17. Separate file hashes and pixel comparisons in content/research/2026-12-13/zipzippipe-updates-ten-paired-portraits.json (SHA-256 12ed395c1dfeaad3da4c452749a713138956deb2ee10ee41cb65953bb254bd6d). No change to permissions.",
+    "reviewedAt": "2026-12-26",
+    "reviewBasis": "2026-12-26. Independently reviewed native avatar crop only, based on the artist’s earlier general statement. No individual repost license or pack approval. content/research/2026-12-26/family-portraits.json#ascend-bilibili. Prior review: Creator attribution and exact source files verified. The atlas provides the source link. The creator’s Bilibili PNG visually matches Pixiv 150718881 page 17. Separate file hashes and pixel comparisons in content/research/2026-12-13/zipzippipe-updates-ten-paired-portraits.json (SHA-256 12ed395c1dfeaad3da4c452749a713138956deb2ee10ee41cb65953bb254bd6d). No change to permissions.",
     "artworks": [],
     "evidence": [],
     "evidenceUrl": "https://www.bilibili.com/opus/1254840996970102805",
@@ -5195,12 +5285,42 @@
           "ja": "作者が原投稿で公開したデザイン。画像別の転載・改変条件は確認待ち。"
         }
       }
+    },
+    "avatarExcerpt": {
+      "basis": "creator-remix-statement",
+      "decision": "allowed",
+      "scope": "avatar-detail-only",
+      "reviewedAt": "2026-12-26",
+      "permission": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "termsSha256": "b7eff30dae4aea6d79caf5724af895c3ded424ced7fbb4f5a6a23c98eb77d07b",
+      "sourceKey": "ascend-bilibili",
+      "sourcePage": 1,
+      "sourceSha256": "86cdc01c94b33940112dfce3f6149875458ba1f0743f37ec4e3e9b431cb43196",
+      "region": {
+        "left": 448,
+        "top": 169,
+        "size": 276
+      },
+      "inspection": {
+        "zh": "保留眼镜、银发与红色挑染，避开肩上的小角色和衣襟徽记。",
+        "en": "Glasses, silver hair and red streaks, clear of the shoulder mascot and chest insignia.",
+        "ja": "眼鏡と銀髪、赤いメッシュを残し、肩のキャラクターと胸のマークを避けました。"
+      },
+      "output": {
+        "path": "creator-details/zipzippipe-ascend.png",
+        "width": 276,
+        "height": 314,
+        "bytes": 186141,
+        "sha256": "1f08aecafbff2fe5462064ca2cd496e5beacddebd37d93f9f09f85a02aa0bd80",
+        "regionSha256": "d7bbc1e6b976e082238df38b852530b208ffc62b52eea3a4e17ab8f3827683d1",
+        "creditSha256": "6aa29e6d11f30a89219a3141118f1512329ba79e2cbdd3c522334362749da9ca"
+      }
     }
   },
   {
     "characterId": "zipzippipe-comfyui",
-    "reviewedAt": "2026-11-23",
-    "reviewBasis": "Creator attribution and exact source files verified. The atlas provides the source link.",
+    "reviewedAt": "2026-12-26",
+    "reviewBasis": "2026-12-26. Independently reviewed native avatar crop only, based on the artist’s earlier general statement. No individual repost license or pack approval. content/research/2026-12-26/family-portraits.json#comfyui-pixiv. Prior review: Creator attribution and exact source files verified. The atlas provides the source link.",
     "artworks": [],
     "evidence": [],
     "evidenceUrl": "https://www.pixiv.net/artworks/150718881",
@@ -5276,6 +5396,36 @@
           "en": "Links to the creator’s original post. Per-page character identifications, display terms and redistribution terms remain open.",
           "ja": "作者の原投稿を掲載。ページごとのキャラクター、表示・再配布条件は確認待ち。"
         }
+      }
+    },
+    "avatarExcerpt": {
+      "basis": "creator-remix-statement",
+      "decision": "allowed",
+      "scope": "avatar-detail-only",
+      "reviewedAt": "2026-12-26",
+      "permission": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "termsSha256": "b7eff30dae4aea6d79caf5724af895c3ded424ced7fbb4f5a6a23c98eb77d07b",
+      "sourceKey": "comfyui-pixiv",
+      "sourcePage": 5,
+      "sourceSha256": "9d0559b69db7353a89ba415355a56fab12c07ad3d8a8c3ae928697c391109e71",
+      "region": {
+        "left": 359,
+        "top": 202,
+        "size": 210
+      },
+      "inspection": {
+        "zh": "从安全帽檐下方取景，避开帽徽和衣服上的字样。",
+        "en": "A close-up under the helmet brim, clear of the helmet badge and jacket lettering.",
+        "ja": "ヘルメットのひさしの下を切り出し、帽章と服の文字を避けました。"
+      },
+      "output": {
+        "path": "creator-details/zipzippipe-comfyui.png",
+        "width": 210,
+        "height": 239,
+        "bytes": 115573,
+        "sha256": "98dd332e71e3aed4663df973ae78074a5517ed7abd3014794e166c0610859a91",
+        "regionSha256": "6e2eb6703f355ccf183e2c7908f3767b9fd89a1f2a953818e18f1f5f1533b97f",
+        "creditSha256": "0c33c61f15870f33ed85d84a24878128381224cfba32326d1d3081d9da8dc5e7"
       }
     }
   },
@@ -5532,8 +5682,8 @@
   },
   {
     "characterId": "zipzippipe-novelai",
-    "reviewedAt": "2026-12-13",
-    "reviewBasis": "Creator publication and exact artwork checked. The creator’s post is linked. The creator’s Bilibili PNG visually matches Pixiv 150718881 page 15. Separate file hashes and pixel comparisons in content/research/2026-12-13/zipzippipe-updates-ten-paired-portraits.json (SHA-256 12ed395c1dfeaad3da4c452749a713138956deb2ee10ee41cb65953bb254bd6d). No change to permissions.",
+    "reviewedAt": "2026-12-26",
+    "reviewBasis": "2026-12-26. Independently reviewed native avatar crop only, based on the artist’s earlier general statement. No individual repost license or pack approval. content/research/2026-12-26/family-portraits.json#novelai-bilibili. Prior review: Creator publication and exact artwork checked. The creator’s post is linked. The creator’s Bilibili PNG visually matches Pixiv 150718881 page 15. Separate file hashes and pixel comparisons in content/research/2026-12-13/zipzippipe-updates-ten-paired-portraits.json (SHA-256 12ed395c1dfeaad3da4c452749a713138956deb2ee10ee41cb65953bb254bd6d). No change to permissions.",
     "artworks": [],
     "evidence": [],
     "evidenceUrl": "https://www.bilibili.com/opus/1243825685770797113",
@@ -5610,12 +5760,42 @@
           "ja": "作者が立ち絵を公開。画像ごとの転載・改変条件は確認待ち。"
         }
       }
+    },
+    "avatarExcerpt": {
+      "basis": "creator-remix-statement",
+      "decision": "allowed",
+      "scope": "avatar-detail-only",
+      "reviewedAt": "2026-12-26",
+      "permission": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "termsSha256": "b7eff30dae4aea6d79caf5724af895c3ded424ced7fbb4f5a6a23c98eb77d07b",
+      "sourceKey": "novelai-bilibili",
+      "sourcePage": 1,
+      "sourceSha256": "dc6d6f0b4ec0061998cd804f6866322d164e2b744841115c36310f368ed0be6d",
+      "region": {
+        "left": 411,
+        "top": 155,
+        "size": 300
+      },
+      "inspection": {
+        "zh": "保留蓝发和金叶边饰，额顶笔尖图案在取景外。",
+        "en": "Blue hair and gold leaves. The nib emblem above the forehead is outside the crop.",
+        "ja": "青い髪と金の葉を残し、額の上のペン先のマークを避けました。"
+      },
+      "output": {
+        "path": "creator-details/zipzippipe-novelai.png",
+        "width": 300,
+        "height": 341,
+        "bytes": 233607,
+        "sha256": "b81dc483aadf5cbeaf268d4c2b629b3af54c19a6f8db51ad9a536f44f3640129",
+        "regionSha256": "164ffa1eef7a31ffa74d1fd28f5eddac75d191d276e33b99318d6b7e5f6770f7",
+        "creditSha256": "f6dcff2fb4ca46f54c0fb5f5c25f02bf5996a0cfea462193b13db91c98aef9ad"
+      }
     }
   },
   {
     "characterId": "zipzippipe-zcode",
-    "reviewedAt": "2026-12-13",
-    "reviewBasis": "Creator publication and exact artwork checked. The creator’s post is linked. The creator’s Bilibili PNG visually matches Pixiv 150718881 page 16. Separate file hashes and pixel comparisons in content/research/2026-12-13/zipzippipe-updates-ten-paired-portraits.json (SHA-256 12ed395c1dfeaad3da4c452749a713138956deb2ee10ee41cb65953bb254bd6d). No change to permissions.",
+    "reviewedAt": "2026-12-26",
+    "reviewBasis": "2026-12-26. Independently reviewed native avatar crop only, based on the artist’s earlier general statement. No individual repost license or pack approval. content/research/2026-12-26/family-portraits.json#zcode-bilibili. Prior review: Creator publication and exact artwork checked. The creator’s post is linked. The creator’s Bilibili PNG visually matches Pixiv 150718881 page 16. Separate file hashes and pixel comparisons in content/research/2026-12-13/zipzippipe-updates-ten-paired-portraits.json (SHA-256 12ed395c1dfeaad3da4c452749a713138956deb2ee10ee41cb65953bb254bd6d). No change to permissions.",
     "artworks": [],
     "evidence": [],
     "evidenceUrl": "https://www.bilibili.com/opus/1240327263126290448",
@@ -5692,12 +5872,42 @@
           "ja": "作者が立ち絵を公開。画像ごとの転載・改変条件は確認待ち。"
         }
       }
+    },
+    "avatarExcerpt": {
+      "basis": "creator-remix-statement",
+      "decision": "allowed",
+      "scope": "avatar-detail-only",
+      "reviewedAt": "2026-12-26",
+      "permission": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "termsSha256": "b7eff30dae4aea6d79caf5724af895c3ded424ced7fbb4f5a6a23c98eb77d07b",
+      "sourceKey": "zcode-bilibili",
+      "sourcePage": 1,
+      "sourceSha256": "405cd1a582834013d3657bd977733678e5b2a4803b5725354db4c9af56bc5550",
+      "region": {
+        "left": 318,
+        "top": 66,
+        "size": 536
+      },
+      "inspection": {
+        "zh": "保留狐耳、铃铛和眼罩上的衬线字母 Z。对照产品图标后，将眼罩字母视为服饰细节，未见独立水印。",
+        "en": "Fox ears, bells and the serif Z on the sleep mask remain intact. We treated the letter as a costume detail after checking the product icon. No separate watermark was visible.",
+        "ja": "狐耳、鈴、アイマスクのセリフ体の Z は原画のままです。製品アイコンと照合し、文字は衣装の一部と判断しました。独立した透かしは見当たりません。"
+      },
+      "output": {
+        "path": "creator-details/zipzippipe-zcode.png",
+        "width": 536,
+        "height": 610,
+        "bytes": 395979,
+        "sha256": "8f5981bc0ebe7277fa55556f4115ce052e3088ba9fea87bc53dfe5f1b54b6ed2",
+        "regionSha256": "3146816723ee1cb1c69e6e3e9cb581e01e2716e2f6a1db73617e58961f19b982",
+        "creditSha256": "a4b1466c35d215ddcfa875444ae66b2502d82b08fac8fb216e63afb5a64aa8fe"
+      }
     }
   },
   {
     "characterId": "zipzippipe-huggingface",
-    "reviewedAt": "2026-12-13",
-    "reviewBasis": "Creator publication and exact artwork checked. The creator’s post is linked. The creator’s Bilibili PNG visually matches Pixiv 150718881 page 12. Separate file hashes and pixel comparisons in content/research/2026-12-13/zipzippipe-updates-ten-paired-portraits.json (SHA-256 12ed395c1dfeaad3da4c452749a713138956deb2ee10ee41cb65953bb254bd6d). No change to permissions.",
+    "reviewedAt": "2026-12-26",
+    "reviewBasis": "2026-12-26. Independently reviewed native avatar crop only, based on the artist’s earlier general statement. No individual repost license or pack approval. content/research/2026-12-26/family-portraits.json#huggingface-bilibili. Prior review: Creator publication and exact artwork checked. The creator’s post is linked. The creator’s Bilibili PNG visually matches Pixiv 150718881 page 12. Separate file hashes and pixel comparisons in content/research/2026-12-13/zipzippipe-updates-ten-paired-portraits.json (SHA-256 12ed395c1dfeaad3da4c452749a713138956deb2ee10ee41cb65953bb254bd6d). No change to permissions.",
     "artworks": [],
     "evidence": [],
     "evidenceUrl": "https://www.bilibili.com/opus/1246404332576833541",
@@ -5773,6 +5983,36 @@
           "en": "The creator published the portrait. Artwork-specific republication and adaptation terms await verification.",
           "ja": "作者が立ち絵を公開。画像ごとの転載・改変条件は確認待ち。"
         }
+      }
+    },
+    "avatarExcerpt": {
+      "basis": "creator-remix-statement",
+      "decision": "allowed",
+      "scope": "avatar-detail-only",
+      "reviewedAt": "2026-12-26",
+      "permission": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "termsSha256": "b7eff30dae4aea6d79caf5724af895c3ded424ced7fbb4f5a6a23c98eb77d07b",
+      "sourceKey": "huggingface-bilibili",
+      "sourcePage": 1,
+      "sourceSha256": "0f848d326d441b9827351c7673a0a2a735234a9bad2237f5362958725f3d7962",
+      "region": {
+        "left": 423,
+        "top": 148,
+        "size": 296
+      },
+      "inspection": {
+        "zh": "保留星形瞳光和笑脸，肩上黄色表情的五官均在范围外。",
+        "en": "Star highlights and a smile. The face of the yellow shoulder mascot is outside the square.",
+        "ja": "星形の瞳と笑顔を残し、肩の黄色いマスコットの顔は範囲外としました。"
+      },
+      "output": {
+        "path": "creator-details/zipzippipe-huggingface.png",
+        "width": 296,
+        "height": 337,
+        "bytes": 209785,
+        "sha256": "9d92cfe32420cd85704d7cef43f39d664e7021bbd398167adb9e17f2d5de37e3",
+        "regionSha256": "93fbcee4905d508772c0229f8eb1915863e27b7efe5f931bb06510a6c50c557b",
+        "creditSha256": "39d66fa4bdb9dc3958b61b99311853b9d276f356ba0e317447d899372403e822"
       }
     }
   },
@@ -6703,8 +6943,8 @@
   },
   {
     "characterId": "zipzippipe-kiro",
-    "reviewedAt": "2026-12-13",
-    "reviewBasis": "Rechecked original files against the named Bilibili group. Pixiv page 7 is a visual match only. Reuse terms unconfirmed. See content/research/2026-12-13/zipzippipe-coding-tools-portrait-comparison.json",
+    "reviewedAt": "2026-12-26",
+    "reviewBasis": "2026-12-26. Independently reviewed native avatar crop only, based on the artist’s earlier general statement. No individual repost license or pack approval. content/research/2026-12-26/family-portraits.json#kiro-pixiv. Prior review: Rechecked original files against the named Bilibili group. Pixiv page 7 is a visual match only. Reuse terms unconfirmed. See content/research/2026-12-13/zipzippipe-coding-tools-portrait-comparison.json",
     "artworks": [],
     "evidence": [],
     "evidenceUrl": "https://www.bilibili.com/opus/1233310497725481001",
@@ -6780,13 +7020,43 @@
           "en": "Artwork-specific display, republication and adaptation permissions are unconfirmed. Links to the creator’s original post.",
           "ja": "画像ごとの表示・転載・改変許可は確認待ち。作者の原投稿へリンク。"
         }
+      }
+    },
+    "avatarExcerpt": {
+      "basis": "creator-remix-statement",
+      "decision": "allowed",
+      "scope": "avatar-detail-only",
+      "reviewedAt": "2026-12-26",
+      "permission": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "termsSha256": "b7eff30dae4aea6d79caf5724af895c3ded424ced7fbb4f5a6a23c98eb77d07b",
+      "sourceKey": "kiro-pixiv",
+      "sourcePage": 7,
+      "sourceSha256": "7f9bec7fbdc9303bc4bf9226dc80a1771b163f6a274714707821dd3095a478ab",
+      "region": {
+        "left": 541,
+        "top": 292,
+        "size": 393
+      },
+      "inspection": {
+        "zh": "以紫发和尖牙为中心，避开兜帽旁的幽灵徽章。",
+        "en": "Purple hair and small fangs. The ghost badge beside the hood is outside the frame.",
+        "ja": "紫の髪と小さな牙を中心に、フード横のゴーストのバッジを避けています。"
+      },
+      "output": {
+        "path": "creator-details/zipzippipe-kiro.png",
+        "width": 393,
+        "height": 447,
+        "bytes": 322347,
+        "sha256": "13668e1b04a3dfc6b710db1c5fbdd61414636e3c3b15900c44ba0929e0a872ff",
+        "regionSha256": "43b4e6de0a1e7d813e6daa2cccdeb3834de2073ee60e65a489d4f28be09732a2",
+        "creditSha256": "71c13e48216bf6188a5ffaa2c5b0917b4ef1f5bd303a32d664eb22e22e9248ac"
       }
     }
   },
   {
     "characterId": "zipzippipe-cursor",
-    "reviewedAt": "2026-12-13",
-    "reviewBasis": "Rechecked the creator-named group. No confirmed solo match in the three reviewed galleries. Rights unconfirmed. See content/research/2026-12-13/zipzippipe-coding-tools-portrait-comparison.json",
+    "reviewedAt": "2026-12-26",
+    "reviewBasis": "2026-12-26. Independently reviewed native avatar crop only, based on the artist’s earlier general statement. No individual repost license or pack approval. content/research/2026-12-26/family-portraits.json#kiro-group. Prior review: Rechecked the creator-named group. No confirmed solo match in the three reviewed galleries. Rights unconfirmed. See content/research/2026-12-13/zipzippipe-coding-tools-portrait-comparison.json",
     "artworks": [],
     "evidence": [],
     "evidenceUrl": "https://www.bilibili.com/opus/1233310497725481001",
@@ -6862,13 +7132,43 @@
           "en": "Artwork-specific display, republication and adaptation permissions are unconfirmed. Links to the creator’s original post.",
           "ja": "画像ごとの表示・転載・改変許可は確認待ち。作者の原投稿へリンク。"
         }
+      }
+    },
+    "avatarExcerpt": {
+      "basis": "creator-remix-statement",
+      "decision": "allowed",
+      "scope": "avatar-detail-only",
+      "reviewedAt": "2026-12-26",
+      "permission": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "termsSha256": "b7eff30dae4aea6d79caf5724af895c3ded424ced7fbb4f5a6a23c98eb77d07b",
+      "sourceKey": "kiro-group",
+      "sourcePage": 1,
+      "sourceSha256": "0d761ca5c6243414e91f6d086fdd82504ce4e6e475ad1434782808cdcf5c2cd5",
+      "region": {
+        "left": 633,
+        "top": 372,
+        "size": 202
+      },
+      "inspection": {
+        "zh": "原帖从左到右点名，Cursor 在第三位。单独取白发红眼的面部，避开其他人物、手牌数字和杖顶图标。",
+        "en": "The post identifies Cursor as third from the left. The white hair and red eyes are isolated from the other characters, placard numbers and staff emblem.",
+        "ja": "作者が左から3人目と記した Cursor の白髪と赤い目を切り出しました。他の人物、札の数字、杖の先のマークは含みません。"
+      },
+      "output": {
+        "path": "creator-details/zipzippipe-cursor.png",
+        "width": 202,
+        "height": 230,
+        "bytes": 93777,
+        "sha256": "2e1bb80f4653c965d44c5530089c69b9c11297319f42ccdd7a14d2789ac49ebd",
+        "regionSha256": "ca9c86f236b53b3895efc2dafd70ce182f91869348ff30414c3ddc426c8a35ce",
+        "creditSha256": "18c74bd8479f26b05b44a06cd073473fd936e603b19965437828b73099ac6bb0"
       }
     }
   },
   {
     "characterId": "zipzippipe-antigravity",
-    "reviewedAt": "2026-12-13",
-    "reviewBasis": "Rechecked original files against the named Bilibili group. Pixiv page 3 is a visual match only. Reuse terms unconfirmed. See content/research/2026-12-13/zipzippipe-coding-tools-portrait-comparison.json",
+    "reviewedAt": "2026-12-26",
+    "reviewBasis": "2026-12-26. Independently reviewed native avatar crop only, based on the artist’s earlier general statement. No individual repost license or pack approval. content/research/2026-12-26/family-portraits.json#antigravity-pixiv. Prior review: Rechecked original files against the named Bilibili group. Pixiv page 3 is a visual match only. Reuse terms unconfirmed. See content/research/2026-12-13/zipzippipe-coding-tools-portrait-comparison.json",
     "artworks": [],
     "evidence": [],
     "evidenceUrl": "https://www.bilibili.com/opus/1233310497725481001",
@@ -6944,6 +7244,36 @@
           "en": "Artwork-specific display, republication and adaptation permissions are unconfirmed. Links to the creator’s original post.",
           "ja": "画像ごとの表示・転載・改変許可は確認待ち。作者の原投稿へリンク。"
         }
+      }
+    },
+    "avatarExcerpt": {
+      "basis": "creator-remix-statement",
+      "decision": "allowed",
+      "scope": "avatar-detail-only",
+      "reviewedAt": "2026-12-26",
+      "permission": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "termsSha256": "b7eff30dae4aea6d79caf5724af895c3ded424ced7fbb4f5a6a23c98eb77d07b",
+      "sourceKey": "antigravity-pixiv",
+      "sourcePage": 3,
+      "sourceSha256": "db61d89082abc47abc589b263020f6b71b67f578abbe061ccbc8dcaafa6bcb0c",
+      "region": {
+        "left": 224,
+        "top": 18,
+        "size": 405
+      },
+      "inspection": {
+        "zh": "保留猫耳、渐变发色与条形发夹，避开胸前图标。",
+        "en": "Cat ears, gradient hair and a bar-shaped hairpin, clear of the chest emblem.",
+        "ja": "猫耳、グラデーションの髪と棒状の髪留めを残し、胸のマークを避けました。"
+      },
+      "output": {
+        "path": "creator-details/zipzippipe-antigravity.png",
+        "width": 405,
+        "height": 461,
+        "bytes": 301532,
+        "sha256": "3d4bf8c2f323e00951438047a7a51cfb8008366d13505c270ec8b371a9c78b52",
+        "regionSha256": "22d49d60c489d7b7737c1049d7554304ecff1a44bac46e71008943d04183cfee",
+        "creditSha256": "a4703f70069a766b2140ad2ac460fdaf4df7a177a4589f604769afbea674690b"
       }
     }
   },
@@ -7134,8 +7464,8 @@
   },
   {
     "characterId": "zipzippipe-jev",
-    "reviewedAt": "2026-12-13",
-    "reviewBasis": "Creator publication and original PNG SHA-256 checked; reuse terms unconfirmed. The creator’s Bilibili PNG visually matches Pixiv 150718881 page 9. Separate file hashes and pixel comparisons in content/research/2026-12-13/zipzippipe-updates-ten-paired-portraits.json (SHA-256 12ed395c1dfeaad3da4c452749a713138956deb2ee10ee41cb65953bb254bd6d). No change to permissions.",
+    "reviewedAt": "2026-12-26",
+    "reviewBasis": "2026-12-26. Independently reviewed native avatar crop only, based on the artist’s earlier general statement. No individual repost license or pack approval. content/research/2026-12-26/family-portraits.json#jev-bilibili. Prior review: Creator publication and original PNG SHA-256 checked; reuse terms unconfirmed. The creator’s Bilibili PNG visually matches Pixiv 150718881 page 9. Separate file hashes and pixel comparisons in content/research/2026-12-13/zipzippipe-updates-ten-paired-portraits.json (SHA-256 12ed395c1dfeaad3da4c452749a713138956deb2ee10ee41cb65953bb254bd6d). No change to permissions.",
     "artworks": [],
     "evidence": [],
     "evidenceUrl": "https://www.bilibili.com/opus/1253808555541135367",
@@ -7211,6 +7541,36 @@
           "en": "Links to the creator’s original post; artwork-specific display, republication and adaptation terms are unconfirmed.",
           "ja": "作者の原投稿へのリンク。画像別の表示・転載・改変許可は確認待ち。"
         }
+      }
+    },
+    "avatarExcerpt": {
+      "basis": "creator-remix-statement",
+      "decision": "allowed",
+      "scope": "avatar-detail-only",
+      "reviewedAt": "2026-12-26",
+      "permission": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "termsSha256": "b7eff30dae4aea6d79caf5724af895c3ded424ced7fbb4f5a6a23c98eb77d07b",
+      "sourceKey": "jev-bilibili",
+      "sourcePage": 1,
+      "sourceSha256": "3eaf540d9b3d2af09779a677696f93f0412ff3d8cab02ae60af17c719974d879",
+      "region": {
+        "left": 367,
+        "top": 129,
+        "size": 240
+      },
+      "inspection": {
+        "zh": "选取画面左侧的羽饰、眼睛与荆棘，避开嘴边的六角徽章。",
+        "en": "The feather, eye and thorns on the left of the picture, clear of the hexagonal badge near the mouth.",
+        "ja": "画面左側の羽根飾りと目、茨を選び、口元の六角形のバッジを避けました。"
+      },
+      "output": {
+        "path": "creator-details/zipzippipe-jev.png",
+        "width": 240,
+        "height": 273,
+        "bytes": 145265,
+        "sha256": "72186de00486335b0d46c2343871c0d568a94fe2e5e98822762038c9587513f3",
+        "regionSha256": "3e1af803d8ba1db32b67eff9bf015bc48bbf4f4ecc6d8acfa05055fa186be59f",
+        "creditSha256": "922a033fcfb6f0e2ad2f9a86b0fe38a4acef49c9063bc8bdc8403d483d2436d9"
       }
     }
   },
@@ -7558,8 +7918,8 @@
   },
   {
     "characterId": "larcgpt-gpt-oss",
-    "reviewedAt": "2026-12-15",
-    "reviewBasis": "Creator-published upstream AI-generated picture, pinned Git blob and SHA-256 verified; artwork-specific reuse unconfirmed. The six creator files and the pinned settings are itemized in content/research/2026-12-15/larcgpt-gpt-oss-six-originals.json (SHA-256 775c5e6378c0c6bac7f3cd50b8ead331a46d448258f41eb76d4f14101daa1414).",
+    "reviewedAt": "2026-12-26",
+    "reviewBasis": "Rechecked 6 original files and publication terms. Links only. See content/research/2026-12-26/family-portraits.json (larcgpt-gpt-oss). Earlier review: Creator-published upstream AI-generated picture, pinned Git blob and SHA-256 verified; artwork-specific reuse unconfirmed. The six creator files and the pinned settings are itemized in content/research/2026-12-15/larcgpt-gpt-oss-six-originals.json (SHA-256 775c5e6378c0c6bac7f3cd50b8ead331a46d448258f41eb76d4f14101daa1414).",
     "artworks": [],
     "evidence": [],
     "evidenceUrl": "https://github.com/larcgpt/ai-model-musume/blob/8899faddadb58f639722eb1db2e1e6458893246b/ChatGPT_GPT-OSS/ChatGPT_GPT-OSS_Main_1.png",
@@ -7640,8 +8000,8 @@
   },
   {
     "characterId": "green-thursday-dalle3-twin-muses",
-    "reviewedAt": "2026-11-25",
-    "reviewBasis": "Creator note title and character names verified, three exact served image renditions hashed and visually reviewed; no reuse permission inferred.",
+    "reviewedAt": "2026-12-26",
+    "reviewBasis": "Rechecked 29 original files and publication terms. Links only. See content/research/2026-12-26/family-portraits.json (green-thursday-dalle3-twin-muses). Earlier review: Creator note title and character names verified, three exact served image renditions hashed and visually reviewed; no reuse permission inferred.",
     "artworks": [],
     "evidence": [],
     "evidenceUrl": "https://note.com/glossy_stoat7085/n/n485dd36dbdae",
@@ -7804,8 +8164,8 @@
   },
   {
     "characterId": "green-thursday-midjourney-fides",
-    "reviewedAt": "2026-11-26",
-    "reviewBasis": "Creator article and exact note-served image renditions were verified. The author describes generation with Gemini and Nano Banana 2. Full-size masters and image-specific reuse terms remain unconfirmed.",
+    "reviewedAt": "2026-12-26",
+    "reviewBasis": "Rechecked 27 original files and publication terms. Links only. See content/research/2026-12-26/family-portraits.json (green-thursday-midjourney-fides). Earlier review: Creator article and exact note-served image renditions were verified. The author describes generation with Gemini and Nano Banana 2. Full-size masters and image-specific reuse terms remain unconfirmed.",
     "artworks": [],
     "evidence": [],
     "evidenceUrl": "https://note.com/glossy_stoat7085/n/n8960e4432d38",
@@ -8112,8 +8472,8 @@
   },
   {
     "characterId": "shuyuyin-suno-christmas",
-    "reviewedAt": "2026-11-26",
-    "reviewBasis": "The creator, original post, AI-generated artwork and exact served image rendition were checked. Reuse rights and unscaled masters remain unconfirmed.",
+    "reviewedAt": "2026-12-26",
+    "reviewBasis": "Rechecked 1 original file and publication terms. Links only. See content/research/2026-12-26/family-portraits.json (shuyuyin-suno-christmas). Earlier review: The creator, original post, AI-generated artwork and exact served image rendition were checked. Reuse rights and unscaled masters remain unconfirmed.",
     "artworks": [],
     "evidence": [],
     "evidenceUrl": "https://pixai.art/artwork/2069872753839766021",
@@ -8638,8 +8998,8 @@
   },
   {
     "characterId": "senpibi-notebook-nooton",
-    "reviewedAt": "2026-11-26",
-    "reviewBasis": "The author names の～とん as the NotebookLM personification. The following article serves the identical image; Google verifies the NotebookLM product rename.",
+    "reviewedAt": "2026-12-26",
+    "reviewBasis": "Rechecked 1 original file and publication terms. Links only. See content/research/2026-12-26/family-portraits.json (senpibi-notebook-nooton). Earlier review: The author names の～とん as the NotebookLM personification. The following article serves the identical image; Google verifies the NotebookLM product rename.",
     "artworks": [],
     "evidence": [],
     "evidenceUrl": "https://cent-p2b2.hatenablog.com/entry/2026/07/11/043612",
@@ -12862,8 +13222,8 @@
   },
   {
     "characterId": "links-lt-namazu-leonis",
-    "reviewedAt": "2026-11-28",
-    "reviewBasis": "Character identity verified in the author publication and original artwork at image index 5. The source record retains the SHA-256.",
+    "reviewedAt": "2026-12-26",
+    "reviewBasis": "Rechecked 7 original files and publication terms. Links only. See content/research/2026-12-26/family-portraits.json (links-lt-namazu-leonis). Earlier review: Character identity verified in the author publication and original artwork at image index 5. The source record retains the SHA-256.",
     "artworks": [],
     "evidence": [],
     "evidenceUrl": "https://note.com/links_lt/n/n601a51725cf0",
@@ -16384,6 +16744,468 @@
         "zh": "保留琥珀色眼睛，画面止于相机的 BFL 字样和三角胸章上方。",
         "en": "The amber eyes are visible. The frame ends above both the BFL lettering on the camera and the triangular chest badge.",
         "ja": "琥珀色の瞳を収め、カメラの BFL の文字と三角の胸章より上で切り出しました。"
+      }
+    }
+  },
+  {
+    "characterId": "zipzippipe-suno",
+    "reviewedAt": "2026-12-26",
+    "reviewBasis": "2026-12-26. Independently reviewed native avatar crop only, based on the artist’s earlier general statement. No individual repost license or pack approval. content/research/2026-12-26/family-portraits.json#suno-bilibili.",
+    "artworks": [],
+    "evidence": [],
+    "evidenceUrl": "https://www.bilibili.com/opus/1271629650487935008",
+    "attribution": [
+      {
+        "name": "ZipZipPipe",
+        "url": "https://space.bilibili.com/4168597",
+        "role": "original-character",
+        "publication": "https://www.bilibili.com/opus/1271629650487935008"
+      }
+    ],
+    "uses": {
+      "featured": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "逐件展示、转载与改编许可尚未确认，提供作者原帖。",
+          "en": "Artwork-specific display, republication and adaptation permissions are unconfirmed. Links to the creator’s original post.",
+          "ja": "画像ごとの表示・転載・改変許可は確認待ち。作者の原投稿へリンク。"
+        }
+      },
+      "social-cover": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "逐件展示、转载与改编许可尚未确认，提供作者原帖。",
+          "en": "Artwork-specific display, republication and adaptation permissions are unconfirmed. Links to the creator’s original post.",
+          "ja": "画像ごとの表示・転載・改変許可は確認待ち。作者の原投稿へリンク。"
+        }
+      },
+      "avatar-canvas": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "逐件展示、转载与改编许可尚未确认，提供作者原帖。",
+          "en": "Artwork-specific display, republication and adaptation permissions are unconfirmed. Links to the creator’s original post.",
+          "ja": "画像ごとの表示・転載・改変許可は確認待ち。作者の原投稿へリンク。"
+        }
+      },
+      "full-portrait": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "逐件展示、转载与改编许可尚未确认，提供作者原帖。",
+          "en": "Artwork-specific display, republication and adaptation permissions are unconfirmed. Links to the creator’s original post.",
+          "ja": "画像ごとの表示・転載・改変許可は確認待ち。作者の原投稿へリンク。"
+        }
+      },
+      "intro-card": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "逐件展示、转载与改编许可尚未确认，提供作者原帖。",
+          "en": "Artwork-specific display, republication and adaptation permissions are unconfirmed. Links to the creator’s original post.",
+          "ja": "画像ごとの表示・転載・改変許可は確認待ち。作者の原投稿へリンク。"
+        }
+      },
+      "lineup-card": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "逐件展示、转载与改编许可尚未确认，提供作者原帖。",
+          "en": "Artwork-specific display, republication and adaptation permissions are unconfirmed. Links to the creator’s original post.",
+          "ja": "画像ごとの表示・転載・改変許可は確認待ち。作者の原投稿へリンク。"
+        }
+      },
+      "readme-demo": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "逐件展示、转载与改编许可尚未确认，提供作者原帖。",
+          "en": "Artwork-specific display, republication and adaptation permissions are unconfirmed. Links to the creator’s original post.",
+          "ja": "画像ごとの表示・転載・改変許可は確認待ち。作者の原投稿へリンク。"
+        }
+      },
+      "technical-canvas": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "逐件展示、转载与改编许可尚未确认，提供作者原帖。",
+          "en": "Artwork-specific display, republication and adaptation permissions are unconfirmed. Links to the creator’s original post.",
+          "ja": "画像ごとの表示・転載・改変許可は確認待ち。作者の原投稿へリンク。"
+        }
+      }
+    },
+    "avatarExcerpt": {
+      "basis": "creator-remix-statement",
+      "decision": "allowed",
+      "scope": "avatar-detail-only",
+      "reviewedAt": "2026-12-26",
+      "permission": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "termsSha256": "b7eff30dae4aea6d79caf5724af895c3ded424ced7fbb4f5a6a23c98eb77d07b",
+      "sourceKey": "suno-bilibili",
+      "sourcePage": 1,
+      "sourceSha256": "aef27eed8ea5f4e8284bd65bf5a4db3f4a78565c344683023e014dfd30794c1a",
+      "region": {
+        "left": 395,
+        "top": 111,
+        "size": 271
+      },
+      "inspection": {
+        "zh": "保留音波发夹与双色瞳光，耳罩图标在取景外。",
+        "en": "Waveform hairpin and two-tone eye highlights, clear of the earcup logo.",
+        "ja": "波形の髪留めと二色の瞳を残し、イヤーカップのロゴを避けました。"
+      },
+      "output": {
+        "path": "creator-details/zipzippipe-suno.png",
+        "width": 271,
+        "height": 308,
+        "bytes": 187067,
+        "sha256": "14788850def8e8a6ef3a635b6c7f24a7f54155cb86845a1f648db35cec910187",
+        "regionSha256": "ebf4ff5395228421870c485614478fe81d82329b22b19521855261556d99ae79",
+        "creditSha256": "4795d154a551e706d8b31e602f793c518edc87a40cea324bb95d80becdefe171"
+      }
+    }
+  },
+  {
+    "characterId": "zipzippipe-midjourney",
+    "reviewedAt": "2026-12-26",
+    "reviewBasis": "2026-12-26. Independently reviewed native avatar crop only, based on the artist’s earlier general statement. No individual repost license or pack approval. content/research/2026-12-26/family-portraits.json#midjourney-pixiv.",
+    "artworks": [],
+    "evidence": [],
+    "evidenceUrl": "https://www.pixiv.net/artworks/150718881",
+    "attribution": [
+      {
+        "name": "ZipZipPipe",
+        "url": "https://www.pixiv.net/users/18604994",
+        "role": "original-character",
+        "publication": "https://www.pixiv.net/artworks/150718881"
+      }
+    ],
+    "uses": {
+      "featured": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "逐件展示、转载与改编许可尚未确认，提供作者原帖。",
+          "en": "Artwork-specific display, republication and adaptation permissions are unconfirmed. Links to the creator’s original post.",
+          "ja": "画像ごとの表示・転載・改変許可は確認待ち。作者の原投稿へリンク。"
+        }
+      },
+      "social-cover": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "逐件展示、转载与改编许可尚未确认，提供作者原帖。",
+          "en": "Artwork-specific display, republication and adaptation permissions are unconfirmed. Links to the creator’s original post.",
+          "ja": "画像ごとの表示・転載・改変許可は確認待ち。作者の原投稿へリンク。"
+        }
+      },
+      "avatar-canvas": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "逐件展示、转载与改编许可尚未确认，提供作者原帖。",
+          "en": "Artwork-specific display, republication and adaptation permissions are unconfirmed. Links to the creator’s original post.",
+          "ja": "画像ごとの表示・転載・改変許可は確認待ち。作者の原投稿へリンク。"
+        }
+      },
+      "full-portrait": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "逐件展示、转载与改编许可尚未确认，提供作者原帖。",
+          "en": "Artwork-specific display, republication and adaptation permissions are unconfirmed. Links to the creator’s original post.",
+          "ja": "画像ごとの表示・転載・改変許可は確認待ち。作者の原投稿へリンク。"
+        }
+      },
+      "intro-card": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "逐件展示、转载与改编许可尚未确认，提供作者原帖。",
+          "en": "Artwork-specific display, republication and adaptation permissions are unconfirmed. Links to the creator’s original post.",
+          "ja": "画像ごとの表示・転載・改変許可は確認待ち。作者の原投稿へリンク。"
+        }
+      },
+      "lineup-card": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "逐件展示、转载与改编许可尚未确认，提供作者原帖。",
+          "en": "Artwork-specific display, republication and adaptation permissions are unconfirmed. Links to the creator’s original post.",
+          "ja": "画像ごとの表示・転載・改変許可は確認待ち。作者の原投稿へリンク。"
+        }
+      },
+      "readme-demo": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "逐件展示、转载与改编许可尚未确认，提供作者原帖。",
+          "en": "Artwork-specific display, republication and adaptation permissions are unconfirmed. Links to the creator’s original post.",
+          "ja": "画像ごとの表示・転載・改変許可は確認待ち。作者の原投稿へリンク。"
+        }
+      },
+      "technical-canvas": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "逐件展示、转载与改编许可尚未确认，提供作者原帖。",
+          "en": "Artwork-specific display, republication and adaptation permissions are unconfirmed. Links to the creator’s original post.",
+          "ja": "画像ごとの表示・転載・改変許可は確認待ち。作者の原投稿へリンク。"
+        }
+      }
+    },
+    "avatarExcerpt": {
+      "basis": "creator-remix-statement",
+      "decision": "allowed",
+      "scope": "avatar-detail-only",
+      "reviewedAt": "2026-12-26",
+      "permission": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "termsSha256": "b7eff30dae4aea6d79caf5724af895c3ded424ced7fbb4f5a6a23c98eb77d07b",
+      "sourceKey": "midjourney-pixiv",
+      "sourcePage": 13,
+      "sourceSha256": "7718ea51d50d1254fc0c34bb3d71d790082958baeba4c385841ebcfa4c4163b8",
+      "region": {
+        "left": 426,
+        "top": 167,
+        "size": 276
+      },
+      "inspection": {
+        "zh": "取海军帽檐下的面部，避开帆船帽徽。依据帽型、发色及裙摆与五人合照比对。",
+        "en": "Face beneath the naval cap, clear of the sailboat badge. Hat, hair and skirt were compared with the group of five.",
+        "ja": "制帽のひさしの下を選び、帆船の帽章を避けました。帽子、髪色、スカートを5人の集合絵と照合しています。"
+      },
+      "output": {
+        "path": "creator-details/zipzippipe-midjourney.png",
+        "width": 276,
+        "height": 314,
+        "bytes": 168843,
+        "sha256": "c5d2e8c4d304b42fe7ded4654e5765f83f457d70893dee825ab187566e07ff7f",
+        "regionSha256": "f5a10a135dbd0485d8b08eb26e85dfae19f9d1ebdb6793eed9e760b76499bff3",
+        "creditSha256": "d3082155f7ba80a4df1016e9d84b44aa1c8bda1826c7b2e6a6f6a9aebb2c0e0d"
+      }
+    }
+  },
+  {
+    "characterId": "perquirius-dalle3-self-portrait",
+    "reviewedAt": "2026-12-26",
+    "reviewBasis": "The original upload and the current revision both specify CC BY-SA 4.0. File history, uploader, model credit and image information match the archived JPEG.",
+    "artworks": [
+      {
+        "assetId": "portrait",
+        "sha256": "aab36ea463aa2ffe992d7ba053f5c7febef0968f0e5c7a19fe4029420071168f"
+      }
+    ],
+    "evidence": [
+      {
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?title=File:DALL%C2%B7E%27s_self-portrait_(2024).jpg&oldid=938858977",
+        "localPath": "collected/perquirius-dalle3-self-portrait/evidence/source-statement-1.json",
+        "sha256": "5892d6db391bbb5f2dfe5df04cc70e79185bc7f46d56bfa152d4ab3ba64bbc57"
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?title=File:DALL%C2%B7E%27s_self-portrait_(2024).jpg&oldid=1319146693",
+        "localPath": "collected/perquirius-dalle3-self-portrait/evidence/source-statement-2.json",
+        "sha256": "1d2d2f0d45a55c0ca44bbdf27dd4a176571a692319812242521ea07e24f8e0d4"
+      },
+      {
+        "sourceUrl": "https://commons.wikimedia.org/w/api.php?action=query&titles=File%3ADALL%C2%B7E's%20self-portrait%20(2024).jpg&prop=imageinfo&iiprop=timestamp%7Cuser%7Csha1%7Csize%7Curl%7Cmime&format=json&formatversion=2",
+        "localPath": "collected/perquirius-dalle3-self-portrait/evidence/source-statement-3.json",
+        "sha256": "ce8fcbd1689d68df7ee0b6d6f0ee23a95ae5114ac8aa7c8ed9474c68c3a36379"
+      },
+      {
+        "sourceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "localPath": "collected/perquirius-dalle3-self-portrait/evidence/source-statement-4.json",
+        "sha256": "92182bf6c2362dfa1650a9384b35bc424149db1df273e95612f0cbe420738f7e"
+      }
+    ],
+    "evidenceUrl": "https://commons.wikimedia.org/w/index.php?title=File:DALL%C2%B7E%27s_self-portrait_(2024).jpg&oldid=938858977",
+    "attribution": [
+      {
+        "name": "Perquirius",
+        "url": "https://commons.wikimedia.org/wiki/User:Perquirius",
+        "role": "publisher",
+        "publication": "https://commons.wikimedia.org/wiki/File:DALL%C2%B7E%27s_self-portrait_(2024).jpg"
+      },
+      {
+        "name": "DALL·E 3",
+        "url": "https://openai.com/index/dall-e-3/",
+        "role": "generation-model",
+        "publication": "https://commons.wikimedia.org/wiki/File:DALL%C2%B7E%27s_self-portrait_(2024).jpg"
+      }
+    ],
+    "uses": {
+      "featured": {
+        "decision": "allowed",
+        "conditions": {
+          "zh": "Perquirius 通过 ChatGPT 使用 DALL·E 3 生成并发布《DALL·E 自画像》（2024）。本图及本站的缩放、转格式版本按 CC BY-SA 4.0 提供。转载需署名、附许可链接并注明改动，改编作品须按相同或兼容的许可共享。仅适用于这幅自画像。",
+          "en": "Perquirius published DALL·E’s Self-Portrait (2024), generated with DALL·E 3 via ChatGPT. This image and our resized and reformatted copies use CC BY-SA 4.0. Credit the source, link the license, indicate changes and share adaptations under the same or a compatible license. These terms apply only to this portrait.",
+          "ja": "Perquirius が ChatGPT 経由で DALL·E 3 を使い『DALL·E の自画像』（2024）を生成し、公開しました。この作品と当サイトのサイズ・形式変換版は CC BY-SA 4.0 です。作者名、ライセンスへのリンク、変更点を明記し、翻案は同一または互換ライセンスで共有してください。この自画像にのみ適用されます。"
+        }
+      },
+      "social-cover": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "本站暂未核对这一版式的署名要求。",
+          "en": "The credit layout for this use has not been reviewed.",
+          "ja": "この用途でのクレジット表記は未確認です。"
+        }
+      },
+      "avatar-canvas": {
+        "decision": "allowed",
+        "conditions": {
+          "zh": "Perquirius 通过 ChatGPT 使用 DALL·E 3 生成并发布《DALL·E 自画像》（2024）。本图及本站的缩放、转格式版本按 CC BY-SA 4.0 提供。转载需署名、附许可链接并注明改动，改编作品须按相同或兼容的许可共享。仅适用于这幅自画像。",
+          "en": "Perquirius published DALL·E’s Self-Portrait (2024), generated with DALL·E 3 via ChatGPT. This image and our resized and reformatted copies use CC BY-SA 4.0. Credit the source, link the license, indicate changes and share adaptations under the same or a compatible license. These terms apply only to this portrait.",
+          "ja": "Perquirius が ChatGPT 経由で DALL·E 3 を使い『DALL·E の自画像』（2024）を生成し、公開しました。この作品と当サイトのサイズ・形式変換版は CC BY-SA 4.0 です。作者名、ライセンスへのリンク、変更点を明記し、翻案は同一または互換ライセンスで共有してください。この自画像にのみ適用されます。"
+        }
+      },
+      "full-portrait": {
+        "decision": "allowed",
+        "conditions": {
+          "zh": "Perquirius 通过 ChatGPT 使用 DALL·E 3 生成并发布《DALL·E 自画像》（2024）。本图及本站的缩放、转格式版本按 CC BY-SA 4.0 提供。转载需署名、附许可链接并注明改动，改编作品须按相同或兼容的许可共享。仅适用于这幅自画像。",
+          "en": "Perquirius published DALL·E’s Self-Portrait (2024), generated with DALL·E 3 via ChatGPT. This image and our resized and reformatted copies use CC BY-SA 4.0. Credit the source, link the license, indicate changes and share adaptations under the same or a compatible license. These terms apply only to this portrait.",
+          "ja": "Perquirius が ChatGPT 経由で DALL·E 3 を使い『DALL·E の自画像』（2024）を生成し、公開しました。この作品と当サイトのサイズ・形式変換版は CC BY-SA 4.0 です。作者名、ライセンスへのリンク、変更点を明記し、翻案は同一または互換ライセンスで共有してください。この自画像にのみ適用されます。"
+        }
+      },
+      "technical-canvas": {
+        "decision": "allowed",
+        "conditions": {
+          "zh": "Perquirius 通过 ChatGPT 使用 DALL·E 3 生成并发布《DALL·E 自画像》（2024）。本图及本站的缩放、转格式版本按 CC BY-SA 4.0 提供。转载需署名、附许可链接并注明改动，改编作品须按相同或兼容的许可共享。仅适用于这幅自画像。",
+          "en": "Perquirius published DALL·E’s Self-Portrait (2024), generated with DALL·E 3 via ChatGPT. This image and our resized and reformatted copies use CC BY-SA 4.0. Credit the source, link the license, indicate changes and share adaptations under the same or a compatible license. These terms apply only to this portrait.",
+          "ja": "Perquirius が ChatGPT 経由で DALL·E 3 を使い『DALL·E の自画像』（2024）を生成し、公開しました。この作品と当サイトのサイズ・形式変換版は CC BY-SA 4.0 です。作者名、ライセンスへのリンク、変更点を明記し、翻案は同一または互換ライセンスで共有してください。この自画像にのみ適用されます。"
+        }
+      },
+      "intro-card": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "本站暂未核对这一版式的署名要求。",
+          "en": "The credit layout for this use has not been reviewed.",
+          "ja": "この用途でのクレジット表記は未確認です。"
+        }
+      },
+      "lineup-card": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "本站暂未核对这一版式的署名要求。",
+          "en": "The credit layout for this use has not been reviewed.",
+          "ja": "この用途でのクレジット表記は未確認です。"
+        }
+      },
+      "readme-demo": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "本站暂未核对这一版式的署名要求。",
+          "en": "The credit layout for this use has not been reviewed.",
+          "ja": "この用途でのクレジット表記は未確認です。"
+        }
+      }
+    }
+  },
+  {
+    "characterId": "museum-gpt-oss-120b",
+    "reviewedAt": "2026-12-26",
+    "reviewBasis": "The publisher explicitly includes model answers to the extent of its rights under CC BY 4.0. Model, answer, question and the license are pinned at collection v1.8.0. The source is literal UTF-8 text. Only raster copies are embedded.",
+    "artworks": [
+      {
+        "assetId": "portrait",
+        "sha256": "bcf518d568446aae3d0796f6be565afebc2957bc33d43d4de23363094d58f77c"
+      }
+    ],
+    "evidence": [
+      {
+        "sourceUrl": "https://github.com/museumofmodels/collection/blob/465dd66ff0fd8d100b3d3e95703a63875414eea9/data/answers/self-portrait-svg.jsonl#L91",
+        "localPath": "collected/museum-gpt-oss-120b/evidence/source-statement-1.json",
+        "sha256": "b859c7002b5bfaeb2c8c08938a72865411d56b8512e2c37f22fc0ed443c93fad"
+      },
+      {
+        "sourceUrl": "https://museumofmodels.com/data",
+        "localPath": "collected/museum-gpt-oss-120b/evidence/source-statement-2.json",
+        "sha256": "ecb268aaf9dbba88d88835300726f7e1a035162e3330e1f359faa6637a4f51e5"
+      },
+      {
+        "sourceUrl": "https://github.com/museumofmodels/collection/blob/465dd66ff0fd8d100b3d3e95703a63875414eea9/README.md#L107-L111",
+        "localPath": "collected/museum-gpt-oss-120b/evidence/source-statement-3.json",
+        "sha256": "a7efd4ec49783710f0d9281e170c0a02782fa132f55aefe7e9cdfd763f780aeb"
+      },
+      {
+        "sourceUrl": "https://github.com/museumofmodels/collection/blob/465dd66ff0fd8d100b3d3e95703a63875414eea9/LICENSE",
+        "localPath": "collected/museum-gpt-oss-120b/evidence/source-statement-4.json",
+        "sha256": "e64d8b6b2ff0b01df2035803122347a1eb4390fe8354875f4359e0a3e7ec7c59"
+      },
+      {
+        "sourceUrl": "https://doi.org/10.5281/zenodo.24115617",
+        "localPath": "collected/museum-gpt-oss-120b/evidence/source-statement-5.json",
+        "sha256": "cd2b773f621b98fef4d5605ec6371680e5ceec588df54f0e7639d6ec67327faf"
+      },
+      {
+        "sourceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "localPath": "collected/museum-gpt-oss-120b/evidence/source-statement-6.json",
+        "sha256": "6811f5966c72dd7e23e0181adf56d2eb75e9a0295447197779d673da534f3ce9"
+      }
+    ],
+    "evidenceUrl": "https://museumofmodels.com/data",
+    "attribution": [
+      {
+        "name": "Museum of Models",
+        "url": "https://museumofmodels.com/",
+        "role": "publisher",
+        "publication": "https://museumofmodels.com/q/self-portrait#gpt-oss-120b"
+      },
+      {
+        "name": "GPT-OSS 120B",
+        "url": "https://museumofmodels.com/m/gpt-oss-120b",
+        "role": "generation-model",
+        "publication": "https://github.com/museumofmodels/collection/blob/465dd66ff0fd8d100b3d3e95703a63875414eea9/data/answers/self-portrait-svg.jsonl#L91"
+      }
+    ],
+    "uses": {
+      "featured": {
+        "decision": "allowed",
+        "conditions": {
+          "zh": "Museum of Models 数据集 1.8.0（2026），DOI 10.5281/zenodo.24115617。博物馆将其持有的权利按 CC BY 4.0 开放，包含其对模型回答可能享有的权利。复用时注明出处、许可链接和改动，模型服务方条款也可能适用。本站保留 GPT-OSS 120B 的 SVG 回答原文，另渲染为 PNG 和 WebP。许可不涉及其他作者的 GPT-OSS 形象。",
+          "en": "Museum of Models collection v1.8.0 (2026), DOI 10.5281/zenodo.24115617. CC BY 4.0 covers the rights held by the museum, including any it holds in this answer. Credit the collection, link the license and note changes. Provider terms may also apply. We retain the GPT-OSS 120B SVG reply as text and render PNG and WebP copies. Other artists’ GPT-OSS designs are separate.",
+          "ja": "Museum of Models コレクション 1.8.0（2026）、DOI 10.5281/zenodo.24115617。回答について同館が持ち得る権利を含め、同館の権利の範囲で CC BY 4.0 が適用されます。出典、ライセンスへのリンク、変更点を明記してください。提供元の規約が適用される場合があります。GPT-OSS 120B の SVG 回答は原文で保存し、PNG・WebP 版を作成しました。他の作者の作品には適用されません。"
+        }
+      },
+      "social-cover": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "本站暂未核对这一版式的署名要求。",
+          "en": "The credit layout for this use has not been reviewed.",
+          "ja": "この用途でのクレジット表記は未確認です。"
+        }
+      },
+      "avatar-canvas": {
+        "decision": "allowed",
+        "conditions": {
+          "zh": "Museum of Models 数据集 1.8.0（2026），DOI 10.5281/zenodo.24115617。博物馆将其持有的权利按 CC BY 4.0 开放，包含其对模型回答可能享有的权利。复用时注明出处、许可链接和改动，模型服务方条款也可能适用。本站保留 GPT-OSS 120B 的 SVG 回答原文，另渲染为 PNG 和 WebP。许可不涉及其他作者的 GPT-OSS 形象。",
+          "en": "Museum of Models collection v1.8.0 (2026), DOI 10.5281/zenodo.24115617. CC BY 4.0 covers the rights held by the museum, including any it holds in this answer. Credit the collection, link the license and note changes. Provider terms may also apply. We retain the GPT-OSS 120B SVG reply as text and render PNG and WebP copies. Other artists’ GPT-OSS designs are separate.",
+          "ja": "Museum of Models コレクション 1.8.0（2026）、DOI 10.5281/zenodo.24115617。回答について同館が持ち得る権利を含め、同館の権利の範囲で CC BY 4.0 が適用されます。出典、ライセンスへのリンク、変更点を明記してください。提供元の規約が適用される場合があります。GPT-OSS 120B の SVG 回答は原文で保存し、PNG・WebP 版を作成しました。他の作者の作品には適用されません。"
+        }
+      },
+      "full-portrait": {
+        "decision": "allowed",
+        "conditions": {
+          "zh": "Museum of Models 数据集 1.8.0（2026），DOI 10.5281/zenodo.24115617。博物馆将其持有的权利按 CC BY 4.0 开放，包含其对模型回答可能享有的权利。复用时注明出处、许可链接和改动，模型服务方条款也可能适用。本站保留 GPT-OSS 120B 的 SVG 回答原文，另渲染为 PNG 和 WebP。许可不涉及其他作者的 GPT-OSS 形象。",
+          "en": "Museum of Models collection v1.8.0 (2026), DOI 10.5281/zenodo.24115617. CC BY 4.0 covers the rights held by the museum, including any it holds in this answer. Credit the collection, link the license and note changes. Provider terms may also apply. We retain the GPT-OSS 120B SVG reply as text and render PNG and WebP copies. Other artists’ GPT-OSS designs are separate.",
+          "ja": "Museum of Models コレクション 1.8.0（2026）、DOI 10.5281/zenodo.24115617。回答について同館が持ち得る権利を含め、同館の権利の範囲で CC BY 4.0 が適用されます。出典、ライセンスへのリンク、変更点を明記してください。提供元の規約が適用される場合があります。GPT-OSS 120B の SVG 回答は原文で保存し、PNG・WebP 版を作成しました。他の作者の作品には適用されません。"
+        }
+      },
+      "technical-canvas": {
+        "decision": "allowed",
+        "conditions": {
+          "zh": "Museum of Models 数据集 1.8.0（2026），DOI 10.5281/zenodo.24115617。博物馆将其持有的权利按 CC BY 4.0 开放，包含其对模型回答可能享有的权利。复用时注明出处、许可链接和改动，模型服务方条款也可能适用。本站保留 GPT-OSS 120B 的 SVG 回答原文，另渲染为 PNG 和 WebP。许可不涉及其他作者的 GPT-OSS 形象。",
+          "en": "Museum of Models collection v1.8.0 (2026), DOI 10.5281/zenodo.24115617. CC BY 4.0 covers the rights held by the museum, including any it holds in this answer. Credit the collection, link the license and note changes. Provider terms may also apply. We retain the GPT-OSS 120B SVG reply as text and render PNG and WebP copies. Other artists’ GPT-OSS designs are separate.",
+          "ja": "Museum of Models コレクション 1.8.0（2026）、DOI 10.5281/zenodo.24115617。回答について同館が持ち得る権利を含め、同館の権利の範囲で CC BY 4.0 が適用されます。出典、ライセンスへのリンク、変更点を明記してください。提供元の規約が適用される場合があります。GPT-OSS 120B の SVG 回答は原文で保存し、PNG・WebP 版を作成しました。他の作者の作品には適用されません。"
+        }
+      },
+      "intro-card": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "本站暂未核对这一版式的署名要求。",
+          "en": "The credit layout for this use has not been reviewed.",
+          "ja": "この用途でのクレジット表記は未確認です。"
+        }
+      },
+      "lineup-card": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "本站暂未核对这一版式的署名要求。",
+          "en": "The credit layout for this use has not been reviewed.",
+          "ja": "この用途でのクレジット表記は未確認です。"
+        }
+      },
+      "readme-demo": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "本站暂未核对这一版式的署名要求。",
+          "en": "The credit layout for this use has not been reviewed.",
+          "ja": "この用途でのクレジット表記は未確認です。"
+        }
       }
     }
   }

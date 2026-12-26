@@ -4,6 +4,18 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-26 · 18 个家族的原图、头像与自画像
+
+2026-12-26 · 61 个家族中，59 个可在本站查看代表形象。35 个有下载包，24 个展示署名头像局部，2 个仅链接作者原作。
+
+新增 14 款署名头像局部和 2 幅自画像。Suno、Midjourney 各补入一个 ZipZipPipe 版本。两版 Namazu 三视图保留原文链接。新增的 2 个素材包只含自画像及其规范化版本和说明，合计 46 包。下一批优先核对 Sakana Namazu 和 Gemini Notebook 的原画与使用条件。
+
+本批先核对 93 份仅外链的原件，另核对了两幅自画像和 GPT-OSS 20B 的另一份回答，共 96 份不同的图像或矢量原文。
+
+逐图记录列出 ZipZipPipe 的 22 份原件，以及 Green_Thursday 的 DALL·E 3 和 Midjourney 系列的 56 张正文图。其余为 Namazu 7 张、GPT-OSS 6 张、Nooton 和 Suno 圣诞版各 1 张。Suno 与 Midjourney 分开记录不同作者的版本。
+
+[ZipZipPipe · 14 款署名头像局部](BASELINES.zh.md#zipzippipe-details) · [Namazu 两版三视图](https://selinlee.github.io/ai-moe-atlas/zh/characters/links-lt-namazu-leonis/#creator-gallery) · [逐图记录](../content/research/2026-12-26/family-portraits.json) · [两幅模型自画像](BASELINES.zh.md#model-self-portraits) · [待核的 2 个家族](https://selinlee.github.io/ai-moe-atlas/zh/models/?state=candidate)
+
 ### 2026-12-26 · AnimaVN · 五位角色的 65 张表情
 
 Claude、Gemini、GPT、千问的角色卡新增 4 张 400 × 400 原版头像。65 张表情逐件对照固定版本、文件编号和 SHA-256。鲸鱼娘沿用现有素材包，其余 55 张按需从发布者的固定版本加载。

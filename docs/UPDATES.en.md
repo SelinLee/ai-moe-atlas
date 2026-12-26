@@ -4,6 +4,18 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### December 26, 2026 · Originals, avatars and self-portraits for 18 families
+
+December 26, 2026 · 59 of 61 families have a design on display. 35 have downloads, 24 have credited avatar details and 2 link to artists’ pages only.
+
+Added 14 credited details and two self-portraits. Suno and Midjourney each gained a separate ZipZipPipe design. Both Namazu turnarounds link to their original posts. The two new packs contain only the self-portraits, fitted versions and documentation. There are now 46 packs. Next, verify artwork and permissions for Sakana Namazu and Gemini Notebook.
+
+We checked 93 link-only files, two self-portraits and the alternate GPT-OSS 20B reply, for a total of 96 distinct images or vector sources.
+
+The 93 files linked from the artist galleries include 22 by ZipZipPipe, 56 in Green_Thursday’s DALL·E 3 and Midjourney articles, seven Namazu images, six GPT-OSS images, one Nooton and one Christmas Suno. Designs for Suno and Midjourney are separated by artist.
+
+[ZipZipPipe · 14 credited avatar details](BASELINES.en.md#zipzippipe-details) · [Both Namazu turnarounds](https://selinlee.github.io/ai-moe-atlas/en/characters/links-lt-namazu-leonis/#creator-gallery) · [Per-image evidence](../content/research/2026-12-26/family-portraits.json) · [Two model self-portraits](BASELINES.en.md#model-self-portraits) · [Two families under review](https://selinlee.github.io/ai-moe-atlas/en/models/?state=candidate)
+
 ### 2026-12-26 · AnimaVN · 65 expressions for five characters
 
 The Claude, Gemini, GPT and Qwen cards now show their original 400 × 400 avatars. We verified the file numbers and SHA-256 hashes of all 65 expressions. Whale Girl uses the existing archive. The other 55 files load from the publisher’s pinned revision on request.

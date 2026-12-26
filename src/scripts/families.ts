@@ -64,16 +64,6 @@ function restore() {
   const value = params.get('views');
   sheets.value = value === 'local' || value === 'external' ? value : '';
   typing = false;
-  // Previously all ten external-only families were bookmarked as candidates.
-  // Preserve those links until that combination has results of its own.
-  if (state === 'candidate' && sheets.value === 'external' &&
-      !cards.some(({card}) => card.dataset.state === 'candidate' && card.dataset.views?.includes('external')) &&
-      cards.some(({card}) => card.dataset.state === 'portrait' && card.dataset.views?.includes('external'))) {
-    state = 'portrait';
-    const canonical = new URL(location.href);
-    canonical.searchParams.set('state', state);
-    history.replaceState(history.state, '', canonical);
-  }
   update();
 }
 

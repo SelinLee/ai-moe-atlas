@@ -318,7 +318,19 @@ try {
       assert.ok(allowsUse(reviews,id,'featured'),id);
     }
     const signedRows = index.filter(row=>row.avatarDetail);
-    assert.equal(signedRows.length, 2 * signed.bindings.length);
+    const creatorDetails = reviews.filter(r => r.avatarExcerpt?.basis === 'creator-remix-statement');
+    assert.equal(signedRows.length, 2 * signed.bindings.length + creatorDetails.length);
+    for (const {characterId, avatarExcerpt} of creatorDetails) {
+      const matches = signedRows.filter(row => row.avatarDetail.characterId === characterId);
+      assert.equal(matches.length, 1);
+      const [row] = matches;
+      assert(row.href.endsWith('/characters/' + characterId + '/'));
+      assert.equal(row.avatarDetail.src, new URL(origin + '/' + avatarExcerpt.output.path).pathname);
+      assert.equal(row.avatarDetail.source, new URL(root + '/characters/' + characterId + '/#avatar-detail').pathname + '#avatar-detail');
+      assert(row.avatarDetail.credit.includes('@ZipZipPipe'));
+      assert.doesNotMatch(row.avatarDetail.credit, /CC BY/);
+      assert(!row.image && !row.action?.download);
+    }
     for (const binding of signed.bindings) {
       const id = binding.characterId;
       const review = reviews.find(r => r.characterId === id);

@@ -186,9 +186,12 @@ try {
   await page.locator('#search').fill('ZipZipPipe');
   const expectedCreatorMatches=chars.filter(c=>[c.author,...c.attribution.map(a=>a.name),...Object.values(c.name),...Object.values(c.description)]
     .some(text=>text.toLowerCase().includes('zipzippipe'))).map(c=>c.id).sort();
-  const creatorMatches=await page.locator('[data-card]:visible .card-art').evaluateAll(links=>
+  const creatorMatches=await page.locator('[data-card]:visible h2 a').evaluateAll(links=>
     links.map(link=>new URL(link.href).pathname.split('/').at(-2)).sort());
   assert.deepEqual(creatorMatches,expectedCreatorMatches);
+  const pictured=await page.locator('[data-card]:visible [data-avatar-excerpt] .picture').evaluateAll(links=>
+    links.map(link=>new URL(link.href).pathname.split('/').at(-2)).sort());
+  assert.deepEqual(pictured,expectedCreatorMatches.filter(id=>avatarIds.has(id)));
   await page.locator('#search').fill('nothing-matches-xyz');await page.locator('#empty-state').waitFor({state:'visible'});
   await page.locator('#clear-filters').click();assert.equal(await page.locator('[data-card]:visible').count(),chars.length);
   await page.locator('[data-kind-filter="collected"]').click();assert.equal(await page.locator('[data-card]:visible').count(),chars.filter(c=>c.kind==='collected').length);

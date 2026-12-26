@@ -11,7 +11,7 @@ const reviews = await json('content/reviews/artwork-uses.json');
 // Run separately from the site build. Originals never need to go into public/.
 // Reproduction can check pixels even when a PNG encoder version changes.
 const approved = [];
-for (const review of reviews.filter(r => r.avatarExcerpt)) {
+for (const review of reviews.filter(r => r.avatarExcerpt && r.avatarExcerpt.basis !== 'creator-remix-statement')) {
   const a = review.avatarExcerpt;
   assert(a.decision === 'allowed' && a.scope === 'avatar-detail-only');
   const { file } = reviewedSource(snapshot, review);
