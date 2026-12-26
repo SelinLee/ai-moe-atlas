@@ -1,0 +1,51 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "publication": "https://github.com/zhouwu97/ds-pet/blob/1a4acdc33f4306dc8b8a3b25bb392b354f56bf18/README.md",
+  "usage": "external-link-only",
+  "earlierEvidence": {
+    "path": "content/research/2026-12-26/zhouwu97-ds-pet-jingjing.json",
+    "sha256": "0d7efe075ba18bc27bf7d86081df754cd0fd1d38a6cd969f4a06d5708abec63d",
+    "kind": "browser-metadata-extract"
+  },
+  "document": {
+    "path": "README.md",
+    "url": "https://github.com/zhouwu97/ds-pet/blob/1a4acdc33f4306dc8b8a3b25bb392b354f56bf18/README.md",
+    "rawUrl": "https://raw.githubusercontent.com/zhouwu97/ds-pet/1a4acdc33f4306dc8b8a3b25bb392b354f56bf18/README.md",
+    "commit": "1a4acdc33f4306dc8b8a3b25bb392b354f56bf18",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-26T09:15:56.909Z",
+    "retrieval": "previous-verified-original",
+    "rawHttpStatus": 0,
+    "sourceSha256": "0845438c18ae9622c6bd5cf944a06692e1bf17812e3de3098f26986237c4026e",
+    "gitBlobSha": "4b48f7a2156860fad48fe5965e9314669c7eabfb",
+    "bytes": 6049,
+    "sha256": "0845438c18ae9622c6bd5cf944a06692e1bf17812e3de3098f26986237c4026e"
+  },
+  "files": [
+    {
+      "path": "codex/previews/jingjing-stills.png",
+      "url": "https://github.com/zhouwu97/ds-pet/blob/1a4acdc33f4306dc8b8a3b25bb392b354f56bf18/codex/previews/jingjing-stills.png",
+      "rawUrl": "https://raw.githubusercontent.com/zhouwu97/ds-pet/1a4acdc33f4306dc8b8a3b25bb392b354f56bf18/codex/previews/jingjing-stills.png",
+      "commit": "1a4acdc33f4306dc8b8a3b25bb392b354f56bf18",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T09:15:59.869Z",
+      "retrieval": "chrome-public-raw",
+      "rawHttpStatus": 200,
+      "sourceSha256": "206d2c9478340f3faaa9e6bb1810172a73c80140737ed54219f4f545547af6a7",
+      "gitBlobSha": "b48d34a3274b1e1d73648d771aef759a0f61e16b",
+      "bytes": 147608,
+      "width": 768,
+      "height": 234,
+      "format": "png",
+      "frames": 1
+    }
+  ],
+  "verification": {
+    "httpStatus": 200,
+    "imageRole": "Author’s four-pose overview",
+    "declaration": {
+      "url": "https://github.com/zhouwu97/ds-pet/blob/1a4acdc33f4306dc8b8a3b25bb392b354f56bf18/README.md",
+      "line": 35
+    }
+  }
+}

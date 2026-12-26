@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-26 · 鲸鱼娘桌宠的图件出处与使用说明
+
+补齐 PC2005-cloud 的 v0.4.14 发行入口与新旧两版素材说明。C2006L 的桌宠截图与 PC2005-cloud 的固定版原图完全一致，已补上原图出处及非商用条件。RYANFFY 的第三方声明将 24 组转换动作标为 MIT，上游另指向 CC BY-NC-SA 4.0，条目并列两份声明，三视图的逐件转载许可仍待核。[上游桌宠](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#pc2005-dsh-pet) · [逐件核验](../content/research/2026-12-26/dsh-whale-desktop-materials-and-licenses.json)
+
+新增 Linux 本地封装、ShiZhenan98 高帧率图集、terrycool11 网页桌宠和 zhouwu97 的鲸鲸娘。三个项目附作者的启动图标或预览。高帧率图集提供 68.8 MB 固定版入口。已对照鲸鲸娘在 Codex 和 DSH 中的精灵图，两份文件完全一致。同步复核 8 个项目的 Star 快照，完整桌宠榜收录 279 项。[桌宠目录](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive) · [Star 快照](../content/research/2026-12-26/github-interactive-stars-december-26-desktop-lineage.json)
+
 ### 2026-12-26 · 角色目录直达作者原图
 
 角色目录、分类检索和详情页补上 6 个原图入口。导演梅林君的 NotebookLM、Cursor、Suno、Midjourney 各指向对应设定图，详情保留萌版与有梗版。あっきーたん的读书女仆和燕猫的鲶鱼各指向作者单人图，并提供原文图位链接。连同せんぴび的「の～とん」，复核了 16 份原件的尺寸和 SHA-256。note 的 WebP 响应单列，原格式文件与留存哈希一致。逐件转载、嵌入及截取头像的许可仍待核。[角色分类](https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=characters) · [逐图核验](../content/research/2026-12-26/creator-card-original-links.json)

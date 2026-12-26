@@ -6400,9 +6400,9 @@
       "url": "https://github.com/PC2005-cloud/dsh-pet/blob/29a5af50f60a63caeeace66a514f47ed3198d0fa/README.md",
       "publisher": "PC2005-cloud",
       "summary": {
-        "zh": "PC2005-cloud 的 DeepSeek Harness 桌宠项目，提供待机、工作与交互动画，并保留角色原型与女仆版署名。",
-        "en": "A DeepSeek Harness companion by PC2005-cloud, with idle, work and interaction animations and credits for the original and maid redesign.",
-        "ja": "PC2005-cloud の DeepSeek Harness ペット。待機、作業、操作のアニメーションがあり、原案とメイド版のクレジットを掲載。"
+        "zh": "DeepSeek Harness 桌宠，原作者另提供独立运行版。固定版说明列出 Web、透明桌面窗与独立模式，v0.4.14 提供 Windows、Linux 和 macOS Apple Silicon 发行包。",
+        "en": "A DeepSeek Harness pet with an independent desktop edition. The current README lists browser, transparent desktop and standalone modes. v0.4.14 publishes builds for Windows, Linux and Apple Silicon Macs.",
+        "ja": "DeepSeek Harness のデスクトップペット。現行 README に Web、透明ウィンドウ、単体モードの3種類を記載。v0.4.14 には Windows、Linux、Apple Silicon Mac 向けの配布があります。"
       },
       "addedAt": "2026-11-07",
       "publicationDate": null,
@@ -6410,9 +6410,9 @@
       "usage": "source-only",
       "downloadable": false,
       "rights": {
-        "zh": "代码采用 MIT。PC2005-cloud 限定动画、提示词和源视频为非商业使用，要求衍生作品在公开页面链接原仓库。鲸鱼娘形象另按上游署名及许可使用。",
-        "en": "The code is MIT-licensed. PC2005-cloud restricts animations, prompts and source videos to noncommercial use and requires derivatives to link to the original repository on public pages. Separate credits and terms apply to Whale Girl.",
-        "ja": "コードは MIT。PC2005-cloud はアニメ、プロンプト、元動画の利用を非商用に限り、派生作品の公開ページに元リポジトリへのリンクを求めています。クジラ娘には原作者のクレジットと利用条件が別途適用されます。"
+        "zh": "代码采用 MIT。旧版固定文档对动画、提示词和源视频列有非商用要求。现版将这些素材的使用指向上游 CC BY-NC-SA 4.0 形象许可，并要求衍生项目在公开页面链接原仓库。",
+        "en": "The code uses MIT. The earlier pinned README marks animations, prompts and source videos noncommercial. The current README points those assets to the upstream CC BY-NC-SA 4.0 character terms and asks derivatives to link to the original repository.",
+        "ja": "コードは MIT。旧版の固定 README はアニメ、プロンプト、元動画を非商用に限定。現行版はこれらに上流の CC BY-NC-SA 4.0 のキャラクター利用条件を案内し、派生作品の公開ページから元リポジトリへのリンクを求めています。"
       },
       "relations": [
         {
@@ -6449,6 +6449,31 @@
           "role": "animation-terms",
           "title": "PC2005-cloud · README § 许可",
           "url": "https://github.com/PC2005-cloud/dsh-pet/blob/29a5af50f60a63caeeace66a514f47ed3198d0fa/README.md#许可"
+        },
+        {
+          "role": "current-project-documentation",
+          "title": "PC2005-cloud · README at 41adc39",
+          "url": "https://github.com/PC2005-cloud/dsh-pet/blob/41adc398ee51c7cd966e01f8d97a906c7a363199/README.md"
+        },
+        {
+          "role": "current-animation-terms",
+          "title": "PC2005-cloud · Current artwork and animation terms",
+          "url": "https://github.com/PC2005-cloud/dsh-pet/blob/41adc398ee51c7cd966e01f8d97a906c7a363199/README.md#许可"
+        },
+        {
+          "role": "latest-author-release",
+          "title": "PC2005-cloud · v0.4.14",
+          "url": "https://github.com/PC2005-cloud/dsh-pet/releases/tag/v0.4.14"
+        },
+        {
+          "role": "documented-derivative",
+          "title": "oyang666 · Linux alternate packaging",
+          "url": "https://github.com/oyang666/dsh-plugin-pet-offline/blob/3dfb97e78e75eda113ab093344873f44e90271ab/README.md"
+        },
+        {
+          "role": "provenance-audit",
+          "title": "AI Moe Atlas · Source and asset terms review",
+          "url": "https://github.com/SelinLee/ai-moe-atlas/blob/main/content/research/2026-12-26/dsh-whale-desktop-materials-and-licenses.json"
         }
       ],
       "verification": {
@@ -25596,9 +25621,9 @@
       "usage": "source-only",
       "downloadable": false,
       "rights": {
-        "zh": "项目列出 MIT。挂件与音效出处有说明，三视图的逐件权利及再分发条件待核。",
-        "en": "The repository lists MIT and credits the widget artwork and sounds. The three-view sheets’ individual rights and redistribution terms still need checking.",
-        "ja": "MIT を掲げ、ウィジェット画像と効果音の出典を記載。三面図の個別の権利と再配布条件は確認待ち。"
+        "zh": "RYANFFY 的代码采用 MIT。第三方声明将从 PC2005-cloud 转码的 24 组动作标为 MIT，上游则明确引用 CC BY-NC-SA 4.0 形象许可。保留两份声明，单独记录动画授权差异。三视图的逐件转载条件仍待核。",
+        "en": "RYANFFY’s code uses MIT. Its notice labels 24 motions converted from PC2005-cloud as MIT. The upstream documentation cites CC BY-NC-SA 4.0 for the character artwork. Both statements are linked, and reuse terms for the three-view artwork remain unverified.",
+        "ja": "RYANFFY のコードは MIT。第三者素材の声明では PC2005-cloud から変換した24種類の動作を MIT と記載し、上流はキャラクター条件として CC BY-NC-SA 4.0 を参照。両方の声明を掲載し、三面図の個別転載条件は確認待ちです。"
       },
       "relations": [
         {
@@ -25610,6 +25635,31 @@
           "role": "upstream-widget",
           "title": "MeteorNOX · DeepSeek Balance Whale Widget",
           "url": "https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget/blob/5247dd6813d6e4430728f39ccc63d43cda046022/README.md"
+        },
+        {
+          "role": "third-party-artwork-declaration",
+          "title": "RYANFFY · Third-party asset declaration",
+          "url": "https://github.com/RYANFFY/deepseek-dafeiyu-pet/blob/5bd3476555548d5506b737e2bf9fa7ff6484928c/THIRD_PARTY_NOTICES.md"
+        },
+        {
+          "role": "upstream-animation-terms",
+          "title": "PC2005-cloud · Animation terms",
+          "url": "https://github.com/PC2005-cloud/dsh-pet/blob/41adc398ee51c7cd966e01f8d97a906c7a363199/README.md#许可"
+        },
+        {
+          "role": "upstream-project",
+          "title": "PC2005-cloud · dsh-pet",
+          "url": "https://github.com/PC2005-cloud/dsh-pet/blob/29a5af50f60a63caeeace66a514f47ed3198d0fa/README.md"
+        },
+        {
+          "role": "upstream-artwork-terms",
+          "title": "ZipZipPipe · 原角色授权",
+          "url": "https://www.bilibili.com/opus/1247156596114456581"
+        },
+        {
+          "role": "provenance-audit",
+          "title": "AI Moe Atlas · Source and asset terms review",
+          "url": "https://github.com/SelinLee/ai-moe-atlas/blob/main/content/research/2026-12-26/dsh-whale-desktop-materials-and-licenses.json"
         }
       ],
       "verification": {
@@ -95045,9 +95095,9 @@
         "ja": "dsh-pet 派生の Electron ペット。ローカルサービスを介して Ollama に対応。"
       },
       "rights": {
-        "zh": "仓库和随附上游代码包含 MIT 许可。README 说明角色和台词源自社区二创，记录固定来源文档。",
-        "en": "Repository and bundled upstream code include MIT licenses. The README credits community art and lines; the atlas links the pinned source documentation.",
-        "ja": "リポジトリと同梱上流コードに MIT を収録。README は画像と台詞をコミュニティ作品に帰属させ、図鑑は固定版文書を案内。"
+        "zh": "项目和随附上游代码列有 MIT。随附 README 将动画、提示词和源视频标为非商用。项目截图与 PC2005-cloud 固定版原件完全一致，保留原仓库及角色署名。",
+        "en": "The project and vendored upstream code list MIT. The vendored README marks animations, prompts and source videos noncommercial. The screenshot matches the pinned PC2005-cloud original byte for byte, with repository and character credits retained.",
+        "ja": "プロジェクトと同梱の上流コードは MIT と記載。同梱の README はアニメ、プロンプト、元動画を非商用としています。スクリーンショットは PC2005-cloud の固定版と完全に一致し、出典と署名を併記しています。"
       },
       "publisher": "C2006L",
       "url": "https://github.com/C2006L/dafeiyu/blob/7ca2bb30f977e01c52198e27cff1e9264c92c755/README.md",
@@ -95066,6 +95116,41 @@
           "role": "credited-upstream",
           "title": "PC2005-cloud · dsh-pet",
           "url": "https://github.com/PC2005-cloud/dsh-pet/blob/29a5af50f60a63caeeace66a514f47ed3198d0fa/README.md"
+        },
+        {
+          "role": "identical-upstream-screenshot",
+          "title": "PC2005-cloud · Matching upstream screenshot",
+          "url": "https://github.com/PC2005-cloud/dsh-pet/blob/41adc398ee51c7cd966e01f8d97a906c7a363199/assets/screenshots/dsh-pet-running-1.png"
+        },
+        {
+          "role": "vendored-media-terms",
+          "title": "C2006L · Vendored dsh-pet README · 许可",
+          "url": "https://github.com/C2006L/dafeiyu/blob/7ca2bb30f977e01c52198e27cff1e9264c92c755/dsh-pet-ref/dsh-pet/README.md#-许可"
+        },
+        {
+          "role": "current-upstream-terms",
+          "title": "PC2005-cloud · Current terms",
+          "url": "https://github.com/PC2005-cloud/dsh-pet/blob/41adc398ee51c7cd966e01f8d97a906c7a363199/README.md#许可"
+        },
+        {
+          "role": "upstream-artwork-terms",
+          "title": "ZipZipPipe · 角色授权",
+          "url": "https://www.bilibili.com/opus/1247156596114456581"
+        },
+        {
+          "role": "character-original",
+          "title": "上善无形 · 鲸鱼娘原作",
+          "url": "https://www.bilibili.com/opus/1231977657712771073"
+        },
+        {
+          "role": "character-reference",
+          "title": "ZipZipPipe · AI娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "provenance-audit",
+          "title": "AI Moe Atlas · Source and asset terms review",
+          "url": "https://github.com/SelinLee/ai-moe-atlas/blob/main/content/research/2026-12-26/dsh-whale-desktop-materials-and-licenses.json"
         }
       ],
       "usage": "source-only",
@@ -106990,6 +107075,16 @@
           "role": "pet-manifest",
           "title": "Text test pet · pinned manifest",
           "url": "https://github.com/sereinmono/dsh-desktop-pet/blob/955cbcebbdb280c20f76d267b12fc0fbf28b13ea/assets/pets/text/pet.json"
+        },
+        {
+          "role": "documented-derivative",
+          "title": "ShiZhenan98 · Blue Fat Fish desktop plugin",
+          "url": "https://github.com/ShiZhenan98/dsh-blue-fat-fish-pet/blob/027fc669f0bcaca9c4ff0e2e852f3ee078a7284d/README.md"
+        },
+        {
+          "role": "provenance-audit",
+          "title": "AI Moe Atlas · Source and asset terms review",
+          "url": "https://github.com/SelinLee/ai-moe-atlas/blob/main/content/research/2026-12-26/dsh-whale-desktop-materials-and-licenses.json"
         }
       ],
       "usage": "source-only",
@@ -251860,11 +251955,276 @@
           "kind": "browser-metadata-extract"
         }
       }
+    },
+    {
+      "id": "oyang666-dsh-plugin-pet-offline",
+      "category": "interactive",
+      "title": {
+        "zh": "蓝色大肥鱼 · Linux 本地封装",
+        "en": "Blue Fat Fish · Linux offline packaging",
+        "ja": "青い大きな魚・Linux ローカルパッケージ"
+      },
+      "url": "https://github.com/oyang666/dsh-plugin-pet-offline/blob/3dfb97e78e75eda113ab093344873f44e90271ab/README.md",
+      "publisher": "oyang666",
+      "summary": {
+        "zh": "以 PC2005-cloud 的 dsh-pet 为上游。作者的桌面说明列出 X11 拖动、点击反馈和右键菜单，以及独立桌面启动器。",
+        "en": "A local desktop package based on PC2005-cloud’s dsh-pet. Its desktop notes describe X11 dragging, click feedback, a context menu and a separate desktop launcher.",
+        "ja": "PC2005-cloud の dsh-pet を元にしたローカルデスクトップ版。作者の説明には X11 でのドラッグ、クリック反応、右クリックメニュー、個別のランチャーが載っています。"
+      },
+      "rights": {
+        "zh": "项目将代码标为 MIT，并明确将动画、提示词和源视频限于非商用。图标按发布者的启动器入口链接，鲸鱼娘形象保留上游出处。",
+        "en": "The project lists MIT for code and limits animations, prompts and source videos to noncommercial use. The launcher icon links to the published file. Whale Girl’s upstream credits are retained.",
+        "ja": "コードは MIT と記載。アニメ、プロンプト、元動画は非商用に限ると明記しています。ランチャーのアイコンは公開ファイルを案内し、クジラ娘は上流の出典を併記しています。"
+      },
+      "relations": [
+        {
+          "role": "desktop-documentation",
+          "title": "README-DESKTOP.md",
+          "url": "https://github.com/oyang666/dsh-plugin-pet-offline/blob/3dfb97e78e75eda113ab093344873f44e90271ab/README-DESKTOP.md"
+        },
+        {
+          "role": "launcher-source",
+          "title": "蓝色大肥鱼.desktop",
+          "url": "https://github.com/oyang666/dsh-plugin-pet-offline/blob/3dfb97e78e75eda113ab093344873f44e90271ab/%E8%93%9D%E8%89%B2%E5%A4%A7%E8%82%A5%E9%B1%BC.desktop"
+        },
+        {
+          "role": "launcher-artwork",
+          "title": "icon.png",
+          "url": "https://github.com/oyang666/dsh-plugin-pet-offline/blob/3dfb97e78e75eda113ab093344873f44e90271ab/icon.png"
+        },
+        {
+          "role": "code-terms",
+          "title": "MIT · LICENSE",
+          "url": "https://github.com/oyang666/dsh-plugin-pet-offline/blob/3dfb97e78e75eda113ab093344873f44e90271ab/LICENSE"
+        },
+        {
+          "role": "upstream-project",
+          "title": "PC2005-cloud · dsh-pet",
+          "url": "https://github.com/PC2005-cloud/dsh-pet/blob/29a5af50f60a63caeeace66a514f47ed3198d0fa/README.md"
+        },
+        {
+          "role": "animation-terms",
+          "title": "PC2005-cloud · Animation terms",
+          "url": "https://github.com/PC2005-cloud/dsh-pet/blob/41adc398ee51c7cd966e01f8d97a906c7a363199/README.md#许可"
+        },
+        {
+          "role": "upstream-artwork-terms",
+          "title": "ZipZipPipe · 角色授权",
+          "url": "https://www.bilibili.com/opus/1247156596114456581"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": null,
+      "publicationDateBasis": "unknown",
+      "evidence": {
+        "path": "content/research/2026-12-26/oyang666-dsh-plugin-pet-offline.json",
+        "sha256": "c841ab4072a8c408bf6f797ecd471c5c6cd80b09fb14a19b786b2eae66f50c97",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T09:16:11.506Z",
+        "httpStatus": 200,
+        "scope": "Checked the public repository, fixed README, artwork references and Git blob identities. Listed use reflects the project and named upstream sources. Installation, executable releases and audiovisual streams were not requested."
+      }
+    },
+    {
+      "id": "shizhenan98-blue-fat-fish-pet",
+      "category": "interactive",
+      "title": {
+        "zh": "蓝色大肥鱼 · 高帧率桌宠图集",
+        "en": "Blue Fat Fish · High-frame-rate desktop pet atlas",
+        "ja": "青い大きな魚・高フレームレートのデスクトップペット"
+      },
+      "url": "https://github.com/ShiZhenan98/dsh-blue-fat-fish-pet/blob/027fc669f0bcaca9c4ff0e2e852f3ee078a7284d/README.md",
+      "publisher": "ShiZhenan98",
+      "summary": {
+        "zh": "基于 sereinmono 的桌宠宿主。发布者列出 Windows 11 与 Linux X11/XWayland 支持，并公开一张 23,232 × 1,914 的动作图集。文字测试图集与上游完全一致。",
+        "en": "Built on sereinmono’s desktop pet host. The publisher lists Windows 11 and Linux X11/XWayland support and publishes a 23,232 × 1,914 motion atlas. Its text-test sprite sheet matches upstream byte for byte.",
+        "ja": "sereinmono のデスクトップペット基盤が元。Windows 11 と Linux X11/XWayland 対応を掲げ、23,232 × 1,914 の動作アトラスを公開。文字テスト用シートは上流と同一です。"
+      },
+      "rights": {
+        "zh": "代码采用 MIT。作者将大肥鱼图集标为原创素材，另说明高帧率源图由作者保存。图集再分发条件待核，条目提供固定版文件入口。",
+        "en": "The code uses MIT. The author identifies the published Whale atlas as original art and keeps the high-frame-rate source files locally. The catalogue links to the pinned atlas. Its redistribution terms remain open.",
+        "ja": "コードは MIT。作者は公開アトラスをオリジナル素材と説明し、高フレームレート版の元素材は手元に保管。図鑑は固定版を案内します。アトラスの再配布条件は確認待ちです。"
+      },
+      "relations": [
+        {
+          "role": "original-artwork",
+          "title": "蓝色大肥鱼 · atlas.png · 68.8 MB",
+          "url": "https://github.com/ShiZhenan98/dsh-blue-fat-fish-pet/blob/027fc669f0bcaca9c4ff0e2e852f3ee078a7284d/assets/pets/blue-fat-fish/atlas.png"
+        },
+        {
+          "role": "asset-terms",
+          "title": "README.zh.md · 素材版权",
+          "url": "https://github.com/ShiZhenan98/dsh-blue-fat-fish-pet/blob/027fc669f0bcaca9c4ff0e2e852f3ee078a7284d/README.zh.md#素材版权"
+        },
+        {
+          "role": "code-terms",
+          "title": "MIT · LICENSE",
+          "url": "https://github.com/ShiZhenan98/dsh-blue-fat-fish-pet/blob/027fc669f0bcaca9c4ff0e2e852f3ee078a7284d/LICENSE"
+        },
+        {
+          "role": "upstream-project",
+          "title": "sereinmono · dsh-desktop-pet",
+          "url": "https://github.com/sereinmono/dsh-desktop-pet/blob/955cbcebbdb280c20f76d267b12fc0fbf28b13ea/README.md"
+        },
+        {
+          "role": "upstream-identical-artwork",
+          "title": "Text test sprite sheet",
+          "url": "https://github.com/sereinmono/dsh-desktop-pet/blob/955cbcebbdb280c20f76d267b12fc0fbf28b13ea/assets/pets/text/spritesheet.webp"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": null,
+      "publicationDateBasis": "unknown",
+      "evidence": {
+        "path": "content/research/2026-12-26/shizhenan98-blue-fat-fish-pet.json",
+        "sha256": "b8ebd53e745b7413e5a1f5141fd9ede07e113e5d540e022055530bc9eb475589",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T09:16:00.612Z",
+        "httpStatus": 200,
+        "scope": "Checked the public repository, fixed README, artwork references and Git blob identities. Listed use reflects the project and named upstream sources. Installation, executable releases and audiovisual streams were not requested."
+      }
+    },
+    {
+      "id": "terrycool11-dsh-desktop-pet",
+      "category": "interactive",
+      "title": {
+        "zh": "DSH 桌宠 · 网页角落的鲸鱼娘",
+        "en": "DSH Desktop Pet · A Whale Girl for the Browser",
+        "ja": "DSH デスクトップペット・ブラウザに住むクジラ娘"
+      },
+      "url": "https://github.com/terrycool11/dsh-desktop-pet/blob/492ed1bdcd6116b0813f9f127041c44be974eaac/README.md",
+      "publisher": "terrycool11",
+      "summary": {
+        "zh": "纯 JavaScript 网页桌宠，作者给出网页、用户脚本和 Electron 三种用法。预览是模拟的余额和用量界面。",
+        "en": "A plain JavaScript pet for web pages, userscripts or Electron. The project preview shows simulated balance and usage figures.",
+        "ja": "素の JavaScript で作られたペット。ウェブページ、ユーザースクリプト、Electron での使い方を案内。プレビューの残高と使用量はデモ用です。"
+      },
+      "rights": {
+        "zh": "代码采用 MIT。作者将 AI 生成的示例图标为演示用途，并提醒商用前确认图源和授权。封面链接到作者的项目预览。",
+        "en": "The code uses MIT. The author supplies the AI-generated character as a demo and asks users to confirm its source and terms before commercial use. The cover links to the project preview.",
+        "ja": "コードは MIT。AI 生成のキャラクター画像はデモ用で、商用利用前に出典と許諾を確認するよう作者が記載。カバーはプロジェクトのプレビューにリンクしています。"
+      },
+      "relations": [
+        {
+          "role": "creator-preview",
+          "title": "DSH 桌宠 · Preview",
+          "url": "https://github.com/terrycool11/dsh-desktop-pet/blob/492ed1bdcd6116b0813f9f127041c44be974eaac/docs/preview.png"
+        },
+        {
+          "role": "example-artwork",
+          "title": "Demo character · chibi-full.png",
+          "url": "https://github.com/terrycool11/dsh-desktop-pet/blob/492ed1bdcd6116b0813f9f127041c44be974eaac/assets/chibi-full.png"
+        },
+        {
+          "role": "asset-terms",
+          "title": "README.md · 示例形象",
+          "url": "https://github.com/terrycool11/dsh-desktop-pet/blob/492ed1bdcd6116b0813f9f127041c44be974eaac/README.md#license"
+        },
+        {
+          "role": "code-terms",
+          "title": "MIT · LICENSE",
+          "url": "https://github.com/terrycool11/dsh-desktop-pet/blob/492ed1bdcd6116b0813f9f127041c44be974eaac/LICENSE"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": null,
+      "publicationDateBasis": "unknown",
+      "evidence": {
+        "path": "content/research/2026-12-26/terrycool11-dsh-desktop-pet.json",
+        "sha256": "c93481c48f103000685c2964b9683971c5a1ec586b44cf1b4a43e2b2b60ed78a",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T09:15:28.362Z",
+        "httpStatus": 200,
+        "scope": "Checked the public repository, fixed README, artwork references and Git blob identities. Listed use reflects the project and named upstream sources. Installation, executable releases and audiovisual streams were not requested."
+      }
+    },
+    {
+      "id": "zhouwu97-ds-pet-jingjing",
+      "category": "interactive",
+      "title": {
+        "zh": "大肥鱼 · ds 鲸鲸娘",
+        "en": "Fat Fish · Jingjing across Codex, DSH and Web",
+        "ja": "大きな魚・ds 鯨鯨娘"
+      },
+      "url": "https://github.com/zhouwu97/ds-pet/blob/1a4acdc33f4306dc8b8a3b25bb392b354f56bf18/README.md",
+      "publisher": "zhouwu97",
+      "summary": {
+        "zh": "作者称角色为若叶睦形态大肥鱼。Codex 和 DeepSeek Harness 共用一张 1,536 × 2,288 的精灵图，另有网页版本和四格动作总览。",
+        "en": "The author describes Jingjing as a Fat Fish inspired by Mutsumi Wakaba. Codex and DeepSeek Harness share an identical 1,536 × 2,288 sprite sheet. There is also a web version and a four-pose preview.",
+        "ja": "作者は若葉睦風の大きな魚と紹介。Codex と DeepSeek Harness は同一の 1,536 × 2,288 のスプライトシートを使います。ウェブ版と4ポーズの見本も公開。"
+      },
+      "rights": {
+        "zh": "作者在 README 将本仓库的代码和素材标为 MIT，并注明保留许可声明。已有角色与上游形象的使用条件仍需分别核对。",
+        "en": "The README labels the repository’s code and assets MIT and asks that the notice be retained. Terms for existing characters and upstream designs need separate verification.",
+        "ja": "README ではこのリポジトリのコード・素材を MIT とし、ライセンス表示の保持を求めています。既存キャラクターと元デザインの条件は個別に確認が必要です。"
+      },
+      "relations": [
+        {
+          "role": "creator-preview",
+          "title": "鯨鯨娘 · Four-pose overview",
+          "url": "https://github.com/zhouwu97/ds-pet/blob/1a4acdc33f4306dc8b8a3b25bb392b354f56bf18/codex/previews/jingjing-stills.png"
+        },
+        {
+          "role": "codex-sprite-sheet",
+          "title": "Codex · jingjing-spritesheet.png",
+          "url": "https://github.com/zhouwu97/ds-pet/blob/1a4acdc33f4306dc8b8a3b25bb392b354f56bf18/codex/jingjing-spritesheet.png"
+        },
+        {
+          "role": "dsh-sprite-sheet",
+          "title": "DSH · jingjing-spritesheet.png",
+          "url": "https://github.com/zhouwu97/ds-pet/blob/1a4acdc33f4306dc8b8a3b25bb392b354f56bf18/dsh/assets/jingjing-spritesheet.png"
+        },
+        {
+          "role": "self-declared-artwork-license",
+          "title": "README.md · 许可",
+          "url": "https://github.com/zhouwu97/ds-pet/blob/1a4acdc33f4306dc8b8a3b25bb392b354f56bf18/README.md#许可"
+        },
+        {
+          "role": "code-terms",
+          "title": "MIT · LICENSE",
+          "url": "https://github.com/zhouwu97/ds-pet/blob/1a4acdc33f4306dc8b8a3b25bb392b354f56bf18/LICENSE"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-26",
+      "publicationDate": null,
+      "publicationDateBasis": "unknown",
+      "evidence": {
+        "path": "content/research/2026-12-26/zhouwu97-ds-pet-jingjing.json",
+        "sha256": "0d7efe075ba18bc27bf7d86081df754cd0fd1d38a6cd969f4a06d5708abec63d",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-26T09:16:03.622Z",
+        "httpStatus": 200,
+        "scope": "Checked the public repository, fixed README, artwork references and Git blob identities. Listed use reflects the project and named upstream sources. Installation, executable releases and audiovisual streams were not requested."
+      }
     }
   ],
   "interactiveStarEvidence": {
-    "path": "content/research/2026-12-25/github-interactive-stars-december-25-whale-pets.json",
-    "sha256": "52b0788803e85638ade2c4c46c44c842df8b45344e15bed45cad42ee4de78af6",
+    "path": "content/research/2026-12-26/github-interactive-stars-december-26-desktop-lineage.json",
+    "sha256": "759ae91732439f2a1d33dfbe143042cf7d7309ee953143601a2e54df100ad3bd",
     "kind": "browser-metadata-extract"
   }
 }

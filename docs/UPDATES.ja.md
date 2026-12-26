@@ -4,6 +4,12 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-26 · クジラ娘ペットの素材の出典と利用条件
+
+PC2005-cloud の v0.4.14 配布ページと新旧の素材利用条件を追加した。C2006L のスクリーンショットは PC2005-cloud の固定版とバイト単位で一致。元画像の出典と非商用条件を追記した。RYANFFY の第三者素材の声明は変換した24種類の動作を MIT とし、上流は CC BY-NC-SA 4.0 を案内している。両方の声明を掲載し、三面図の個別転載許諾は確認待ち。[上流のペット](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#pc2005-dsh-pet) · [素材の確認記録](../content/research/2026-12-26/dsh-whale-desktop-materials-and-licenses.json)
+
+Linux ローカル版、ShiZhenan98 の高フレームレートアトラス、terrycool11 のウェブペット、zhouwu97 の鯨鯨娘を追加した。3件は作者のランチャーアイコンまたはプレビューにリンク。高フレームレートアトラスは固定版の68.8 MBのファイルを案内する。鯨鯨娘の Codex 版と DSH 版のシートはバイト単位で一致した。8件の Star を確認し、インタラクティブ作品の全ランキングは279件になった。[作品一覧](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive) · [Star の記録](../content/research/2026-12-26/github-interactive-stars-december-26-desktop-lineage.json)
+
 ### 2026-12-26 · キャラクター一覧から作者の原画へ
 
 6件のキャラクターについて、一覧・分類検索・詳細ページに原画へのリンクを追加した。导演梅林君の NotebookLM、Cursor、Suno、Midjourney はそれぞれの設定画に移動でき、詳細には2つの版を掲載している。あっきーたんの読書メイドと燕猫のナマズは単体のイラストと元記事の掲載位置を案内する。せんぴびの「の～とん」を含む原画16点の寸法と SHA-256 を再確認した。note の WebP 応答と、保存時のハッシュが一致した PNG・JPEG は個別に記録した。転載・埋め込み・アイコン切り出しの個別許諾は確認待ち。[キャラクター分類](https://selinlee.github.io/ai-moe-atlas/ja/collection/?category=characters) · [原画確認記録](../content/research/2026-12-26/creator-card-original-links.json)

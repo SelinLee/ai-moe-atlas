@@ -1,0 +1,51 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "publication": "https://github.com/terrycool11/dsh-desktop-pet/blob/492ed1bdcd6116b0813f9f127041c44be974eaac/README.md",
+  "usage": "external-link-only",
+  "earlierEvidence": {
+    "path": "content/research/2026-12-26/terrycool11-dsh-desktop-pet.json",
+    "sha256": "c93481c48f103000685c2964b9683971c5a1ec586b44cf1b4a43e2b2b60ed78a",
+    "kind": "browser-metadata-extract"
+  },
+  "document": {
+    "path": "README.md",
+    "url": "https://github.com/terrycool11/dsh-desktop-pet/blob/492ed1bdcd6116b0813f9f127041c44be974eaac/README.md",
+    "rawUrl": "https://raw.githubusercontent.com/terrycool11/dsh-desktop-pet/492ed1bdcd6116b0813f9f127041c44be974eaac/README.md",
+    "commit": "492ed1bdcd6116b0813f9f127041c44be974eaac",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-26T09:15:23.647Z",
+    "retrieval": "chrome-public-raw",
+    "rawHttpStatus": 200,
+    "sourceSha256": "d725850aa4f66775c14674ba0c320f340dc16d01a7174e0062ac1811e5e9f563",
+    "gitBlobSha": "f25a51ce55c81b779b17eb9d1899b06928c336d2",
+    "bytes": 11746,
+    "sha256": "d725850aa4f66775c14674ba0c320f340dc16d01a7174e0062ac1811e5e9f563"
+  },
+  "files": [
+    {
+      "path": "docs/preview.png",
+      "url": "https://github.com/terrycool11/dsh-desktop-pet/blob/492ed1bdcd6116b0813f9f127041c44be974eaac/docs/preview.png",
+      "rawUrl": "https://raw.githubusercontent.com/terrycool11/dsh-desktop-pet/492ed1bdcd6116b0813f9f127041c44be974eaac/docs/preview.png",
+      "commit": "492ed1bdcd6116b0813f9f127041c44be974eaac",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T09:15:25.690Z",
+      "retrieval": "chrome-public-raw",
+      "rawHttpStatus": 200,
+      "sourceSha256": "3336cf471c90beaa6f46fd5629627e2810879cdd8a4ddadd16feb111c6af451d",
+      "gitBlobSha": "5e4705f0d1a4a5b6b5468cafc517de92d54c2152",
+      "bytes": 172029,
+      "width": 1200,
+      "height": 840,
+      "format": "png",
+      "frames": 1
+    }
+  ],
+  "verification": {
+    "httpStatus": 200,
+    "imageRole": "README screenshot of sample values"
+  },
+  "declaration": {
+    "line": 5,
+    "text": "![预览](docs/preview.png)"
+  }
+}

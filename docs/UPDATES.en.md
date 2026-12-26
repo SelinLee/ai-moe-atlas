@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-26 · Whale Girl pet artwork sources and usage terms
+
+Added PC2005-cloud’s v0.4.14 release and both versions of its asset terms. C2006L’s desktop pet screenshot matches the pinned PC2005-cloud image byte for byte. The entry now credits that source and links the noncommercial terms. RYANFFY’s third-party notice describes 24 converted motions as MIT, while the upstream project points to CC BY-NC-SA 4.0. The entry links both notices. Item-specific permission for the three views is still unverified. [Upstream pet](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#pc2005-dsh-pet) · [Asset verification](../content/research/2026-12-26/dsh-whale-desktop-materials-and-licenses.json)
+
+Added the Linux offline package, ShiZhenan98’s high-frame-rate atlas, terrycool11’s web pet and zhouwu97’s Jingjing. Three entries link to the creator’s launcher icon or preview. The high-frame-rate atlas has a pinned 68.8 MB file link. Jingjing’s Codex and DSH sheets are byte-identical. Eight projects have fresh Star observations, and the full interactive ranking lists 279 projects. [Interactive directory](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive) · [Star snapshot](../content/research/2026-12-26/github-interactive-stars-december-26-desktop-lineage.json)
+
 ### 2026-12-26 · Original artwork links on character cards
 
 Six characters now link to the creator’s artwork from the catalog, category search and detail pages. Director Merlin’s NotebookLM, Cursor, Suno and Midjourney open their own character sheets. The detail galleries retain both editions. The reading maid by あっきーたん and the catfish by 燕猫 link to individual illustrations and their positions in the original posts. Including せんぴび’s Nooton, we rechecked dimensions and SHA-256 for 16 originals. The audit records note’s WebP responses separately from the byte-matching PNG and JPEG files. Item-specific permission for reposting, embedding and avatar crops remains unverified. [Character category](https://selinlee.github.io/ai-moe-atlas/en/collection/?category=characters) · [Artwork verification](../content/research/2026-12-26/creator-card-original-links.json)

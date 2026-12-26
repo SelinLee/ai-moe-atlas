@@ -1,0 +1,308 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "scope": "Pinned creator documents and public images were checked against Git object IDs and SHA-256. Asset statements, source links, and identical-file comparisons are recorded independently. No program or audiovisual asset was downloaded or run.",
+  "upstream": {
+    "publication": "https://github.com/PC2005-cloud/dsh-pet/blob/29a5af50f60a63caeeace66a514f47ed3198d0fa/README.md",
+    "earlierEvidence": {
+      "path": "content/research/2026-11-07/pc2005-dsh-pet.json",
+      "sha256": "1062dfd5a3f2e5bf879bcea3d1023e66a7058834886878168b67e0c37979c920",
+      "kind": "browser-metadata-extract"
+    },
+    "olderTerms": "https://github.com/PC2005-cloud/dsh-pet/blob/29a5af50f60a63caeeace66a514f47ed3198d0fa/README.md#许可",
+    "latestDocument": {
+      "path": "README.md",
+      "url": "https://github.com/PC2005-cloud/dsh-pet/blob/41adc398ee51c7cd966e01f8d97a906c7a363199/README.md",
+      "rawUrl": "https://raw.githubusercontent.com/PC2005-cloud/dsh-pet/41adc398ee51c7cd966e01f8d97a906c7a363199/README.md",
+      "commit": "41adc398ee51c7cd966e01f8d97a906c7a363199",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T09:15:18.512Z",
+      "retrieval": "chrome-public-raw",
+      "rawHttpStatus": 200,
+      "sourceSha256": "00c5174e70f492a081f0aedff24b1a74fbc376a6478eaa41a3e89f9c5fbb1bf5",
+      "gitBlobSha": "3e6199cdb26e68cfec2769efbc5ec9839279ce86",
+      "bytes": 31317
+    },
+    "currentTerms": "https://github.com/PC2005-cloud/dsh-pet/blob/41adc398ee51c7cd966e01f8d97a906c7a363199/README.md#许可",
+    "attribution": [
+      {
+        "role": "character-original",
+        "title": "上善无形 · 鲸鱼娘原作",
+        "url": "https://www.bilibili.com/opus/1231977657712771073"
+      },
+      {
+        "role": "character-reference",
+        "title": "ZipZipPipe · AI娘化",
+        "url": "https://www.pixiv.net/artworks/148186519"
+      }
+    ],
+    "characterTerms": "https://www.bilibili.com/opus/1247156596114456581",
+    "termLocations": [
+      {
+        "url": "https://github.com/PC2005-cloud/dsh-pet/blob/41adc398ee51c7cd966e01f8d97a906c7a363199/README.md",
+        "line": 337
+      },
+      {
+        "url": "https://github.com/PC2005-cloud/dsh-pet/blob/41adc398ee51c7cd966e01f8d97a906c7a363199/README.md",
+        "line": 338
+      },
+      {
+        "url": "https://github.com/PC2005-cloud/dsh-pet/blob/41adc398ee51c7cd966e01f8d97a906c7a363199/README.md",
+        "line": 340
+      }
+    ],
+    "latestRelease": {
+      "tag": "v0.4.14",
+      "url": "https://github.com/PC2005-cloud/dsh-pet/releases/tag/v0.4.14",
+      "publishedAt": "2026-12-12T04:45:15Z",
+      "tagMetadataSha256": "7af46be2598c3eaccfff9485b0cf4f926a1240da825344f3b0b7334b3bce681a",
+      "assetFilenames": [
+        "dsh-pet-linux-x64.tar.gz",
+        "dsh-pet-mac-arm64.zip",
+        "dsh-pet-win-x64.zip"
+      ]
+    }
+  },
+  "comparisons": [
+    {
+      "purpose": "Same screenshot of the upstream project",
+      "main": {
+        "path": "assets/screenshots/dsh-pet-running-1.png",
+        "url": "https://github.com/PC2005-cloud/dsh-pet/blob/41adc398ee51c7cd966e01f8d97a906c7a363199/assets/screenshots/dsh-pet-running-1.png",
+        "rawUrl": "https://raw.githubusercontent.com/PC2005-cloud/dsh-pet/41adc398ee51c7cd966e01f8d97a906c7a363199/assets/screenshots/dsh-pet-running-1.png",
+        "commit": "41adc398ee51c7cd966e01f8d97a906c7a363199",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-26T09:15:20.208Z",
+        "retrieval": "chrome-public-raw",
+        "rawHttpStatus": 200,
+        "sourceSha256": "2b101f3bcf23988fcbfc591085c56e6aa9dbbfa047418cb5c7ce06da623e7b42",
+        "gitBlobSha": "d2d18227cfafe374217c169fb891834b679de2e6",
+        "bytes": 352712,
+        "width": 2492,
+        "height": 1415,
+        "format": "png",
+        "frames": 1
+      },
+      "related": {
+        "path": "dsh-pet-ref/assets/screenshots/dsh-pet-running-1.png",
+        "url": "https://github.com/C2006L/dafeiyu/blob/7ca2bb30f977e01c52198e27cff1e9264c92c755/dsh-pet-ref/assets/screenshots/dsh-pet-running-1.png",
+        "rawUrl": "https://raw.githubusercontent.com/C2006L/dafeiyu/7ca2bb30f977e01c52198e27cff1e9264c92c755/dsh-pet-ref/assets/screenshots/dsh-pet-running-1.png",
+        "commit": "7ca2bb30f977e01c52198e27cff1e9264c92c755",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-26T09:15:36.030Z",
+        "retrieval": "chrome-public-raw",
+        "rawHttpStatus": 200,
+        "sourceSha256": "2b101f3bcf23988fcbfc591085c56e6aa9dbbfa047418cb5c7ce06da623e7b42",
+        "gitBlobSha": "d2d18227cfafe374217c169fb891834b679de2e6",
+        "bytes": 352712,
+        "width": 2492,
+        "height": 1415,
+        "format": "png",
+        "frames": 1
+      },
+      "identical": true,
+      "explanation": "The exact match verifies screenshot provenance, without verifying the current appearance of the downstream program."
+    },
+    {
+      "purpose": "Same text-test sprite sheet",
+      "main": {
+        "path": "assets/pets/text/spritesheet.webp",
+        "url": "https://github.com/sereinmono/dsh-desktop-pet/blob/955cbcebbdb280c20f76d267b12fc0fbf28b13ea/assets/pets/text/spritesheet.webp",
+        "rawUrl": "https://raw.githubusercontent.com/sereinmono/dsh-desktop-pet/955cbcebbdb280c20f76d267b12fc0fbf28b13ea/assets/pets/text/spritesheet.webp",
+        "commit": "955cbcebbdb280c20f76d267b12fc0fbf28b13ea",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-26T09:15:30.198Z",
+        "retrieval": "chrome-public-raw",
+        "rawHttpStatus": 200,
+        "sourceSha256": "60037be0e1792b5fcb73292c8917a23e6794b42ee0331d0747660a5490309f76",
+        "gitBlobSha": "7962a93fdc81a9b186b0adec519bcfd4c9478210",
+        "bytes": 20360,
+        "width": 1536,
+        "height": 1872,
+        "format": "webp",
+        "frames": 1
+      },
+      "related": {
+        "path": "assets/pets/text/spritesheet.webp",
+        "url": "https://github.com/ShiZhenan98/dsh-blue-fat-fish-pet/blob/027fc669f0bcaca9c4ff0e2e852f3ee078a7284d/assets/pets/text/spritesheet.webp",
+        "rawUrl": "https://raw.githubusercontent.com/ShiZhenan98/dsh-blue-fat-fish-pet/027fc669f0bcaca9c4ff0e2e852f3ee078a7284d/assets/pets/text/spritesheet.webp",
+        "commit": "027fc669f0bcaca9c4ff0e2e852f3ee078a7284d",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-26T09:15:58.805Z",
+        "retrieval": "chrome-public-raw",
+        "rawHttpStatus": 200,
+        "sourceSha256": "60037be0e1792b5fcb73292c8917a23e6794b42ee0331d0747660a5490309f76",
+        "gitBlobSha": "7962a93fdc81a9b186b0adec519bcfd4c9478210",
+        "bytes": 20360,
+        "width": 1536,
+        "height": 1872,
+        "format": "webp",
+        "frames": 1
+      },
+      "identical": true
+    },
+    {
+      "purpose": "Same avatar sheet shipped for Codex and DSH",
+      "main": {
+        "path": "codex/jingjing-spritesheet.png",
+        "url": "https://github.com/zhouwu97/ds-pet/blob/1a4acdc33f4306dc8b8a3b25bb392b354f56bf18/codex/jingjing-spritesheet.png",
+        "rawUrl": "https://raw.githubusercontent.com/zhouwu97/ds-pet/1a4acdc33f4306dc8b8a3b25bb392b354f56bf18/codex/jingjing-spritesheet.png",
+        "commit": "1a4acdc33f4306dc8b8a3b25bb392b354f56bf18",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-26T09:16:01.256Z",
+        "retrieval": "chrome-public-raw",
+        "rawHttpStatus": 200,
+        "sourceSha256": "9ddd3bcaad42ee348f9afce7ed12a39c14541b40cfdbf654c2880017e70be6ee",
+        "gitBlobSha": "39296ac66f1030903664b7099648eb2d5db26dda",
+        "bytes": 2995449,
+        "width": 1536,
+        "height": 2288,
+        "format": "png",
+        "frames": 1
+      },
+      "related": {
+        "path": "dsh/assets/jingjing-spritesheet.png",
+        "url": "https://github.com/zhouwu97/ds-pet/blob/1a4acdc33f4306dc8b8a3b25bb392b354f56bf18/dsh/assets/jingjing-spritesheet.png",
+        "rawUrl": "https://raw.githubusercontent.com/zhouwu97/ds-pet/1a4acdc33f4306dc8b8a3b25bb392b354f56bf18/dsh/assets/jingjing-spritesheet.png",
+        "commit": "1a4acdc33f4306dc8b8a3b25bb392b354f56bf18",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-26T09:16:02.368Z",
+        "retrieval": "chrome-public-raw",
+        "rawHttpStatus": 200,
+        "sourceSha256": "9ddd3bcaad42ee348f9afce7ed12a39c14541b40cfdbf654c2880017e70be6ee",
+        "gitBlobSha": "39296ac66f1030903664b7099648eb2d5db26dda",
+        "bytes": 2995449,
+        "width": 1536,
+        "height": 2288,
+        "format": "png",
+        "frames": 1
+      },
+      "identical": true
+    }
+  ],
+  "statements": [
+    {
+      "id": "c2006l-dafeiyu-local-companion",
+      "prior": {
+        "path": "content/research/2026-11-27/c2006l-dafeiyu-local-companion.json",
+        "sha256": "65ccfdba9ee1b63548abf892541af0e9df4d2980efe3d20f5090437a3c25f247",
+        "kind": "browser-metadata-extract"
+      },
+      "license": {
+        "url": "https://github.com/C2006L/dafeiyu/blob/7ca2bb30f977e01c52198e27cff1e9264c92c755/dsh-pet-ref/dsh-pet/README.md",
+        "line": 508
+      },
+      "asset": {
+        "path": "dsh-pet-ref/assets/screenshots/dsh-pet-running-1.png",
+        "url": "https://github.com/C2006L/dafeiyu/blob/7ca2bb30f977e01c52198e27cff1e9264c92c755/dsh-pet-ref/assets/screenshots/dsh-pet-running-1.png",
+        "rawUrl": "https://raw.githubusercontent.com/C2006L/dafeiyu/7ca2bb30f977e01c52198e27cff1e9264c92c755/dsh-pet-ref/assets/screenshots/dsh-pet-running-1.png",
+        "commit": "7ca2bb30f977e01c52198e27cff1e9264c92c755",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-26T09:15:36.030Z",
+        "retrieval": "chrome-public-raw",
+        "rawHttpStatus": 200,
+        "sourceSha256": "2b101f3bcf23988fcbfc591085c56e6aa9dbbfa047418cb5c7ce06da623e7b42",
+        "gitBlobSha": "d2d18227cfafe374217c169fb891834b679de2e6",
+        "bytes": 352712,
+        "width": 2492,
+        "height": 1415,
+        "format": "png",
+        "frames": 1
+      },
+      "upstreamTerms": "https://github.com/PC2005-cloud/dsh-pet/blob/41adc398ee51c7cd966e01f8d97a906c7a363199/README.md#许可"
+    },
+    {
+      "id": "ryanffy-whale-balance-pet",
+      "prior": {
+        "path": "content/research/2026-11-18/ryanffy-whale-balance-pet.json",
+        "sha256": "6aec99332747c75bf21c3364f14aac8eda42eb6ee93d7aa09ab7e3bb3f1989b2",
+        "kind": "browser-metadata-extract"
+      },
+      "source": {
+        "path": "THIRD_PARTY_NOTICES.md",
+        "url": "https://github.com/RYANFFY/deepseek-dafeiyu-pet/blob/5bd3476555548d5506b737e2bf9fa7ff6484928c/THIRD_PARTY_NOTICES.md",
+        "rawUrl": "https://raw.githubusercontent.com/RYANFFY/deepseek-dafeiyu-pet/5bd3476555548d5506b737e2bf9fa7ff6484928c/THIRD_PARTY_NOTICES.md",
+        "commit": "5bd3476555548d5506b737e2bf9fa7ff6484928c",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-26T09:15:32.442Z",
+        "retrieval": "chrome-public-raw",
+        "rawHttpStatus": 200,
+        "sourceSha256": "465c55546b4317203384906c81fa0bc95d5aa29710692504077200b16a8b6f11",
+        "gitBlobSha": "a7f5d68a2b999709bd66bdcc8abfd14541e41ef1",
+        "bytes": 3410
+      },
+      "upstreamCredit": {
+        "url": "https://github.com/RYANFFY/deepseek-dafeiyu-pet/blob/5bd3476555548d5506b737e2bf9fa7ff6484928c/THIRD_PARTY_NOTICES.md",
+        "line": 11
+      },
+      "claimedAnimationLicense": {
+        "url": "https://github.com/RYANFFY/deepseek-dafeiyu-pet/blob/5bd3476555548d5506b737e2bf9fa7ff6484928c/THIRD_PARTY_NOTICES.md",
+        "line": 17
+      },
+      "upstreamTerms": "https://github.com/PC2005-cloud/dsh-pet/blob/41adc398ee51c7cd966e01f8d97a906c7a363199/README.md#许可",
+      "limit": "The asset notice covers 24 named motions, with four other clips separately mentioned. The catalogue compares the notices without asserting expanded permissions and without generalizing to the three-view art."
+    },
+    {
+      "id": "shizhenan98-blue-fat-fish-pet",
+      "asset": {
+        "path": "assets/pets/blue-fat-fish/atlas.png",
+        "url": "https://github.com/ShiZhenan98/dsh-blue-fat-fish-pet/blob/027fc669f0bcaca9c4ff0e2e852f3ee078a7284d/assets/pets/blue-fat-fish/atlas.png",
+        "rawUrl": "https://raw.githubusercontent.com/ShiZhenan98/dsh-blue-fat-fish-pet/027fc669f0bcaca9c4ff0e2e852f3ee078a7284d/assets/pets/blue-fat-fish/atlas.png",
+        "commit": "027fc669f0bcaca9c4ff0e2e852f3ee078a7284d",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-26T09:15:56.967Z",
+        "retrieval": "previous-verified-original",
+        "rawHttpStatus": 0,
+        "sourceSha256": "a7ca12bda217343d84fc53a4c6c4309197888d4daea678cc588367cde3fee2e0",
+        "gitBlobSha": "2831d44b02e3fb68ae1726c55969e08cd6c5b082",
+        "bytes": 68793284,
+        "width": 23232,
+        "height": 1914,
+        "format": "png",
+        "frames": 1
+      },
+      "publicFile": {
+        "key": "atlas-file",
+        "url": "https://github.com/ShiZhenan98/dsh-blue-fat-fish-pet/blob/027fc669f0bcaca9c4ff0e2e852f3ee078a7284d/assets/pets/blue-fat-fish/atlas.png",
+        "finalUrl": "https://github.com/ShiZhenan98/dsh-blue-fat-fish-pet/blob/027fc669f0bcaca9c4ff0e2e852f3ee078a7284d/assets/pets/blue-fat-fish/atlas.png",
+        "observedAt": "2026-12-26T09:17:06.258Z",
+        "status": 200,
+        "sha256": "b5b367584d9bbbdb5e5ed11e9f563fa67e9179896bf2b0c10df56712b828f989",
+        "bytes": 167078,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "license": {
+        "url": "https://github.com/ShiZhenan98/dsh-blue-fat-fish-pet/blob/027fc669f0bcaca9c4ff0e2e852f3ee078a7284d/README.zh.md",
+        "line": 126
+      },
+      "licenseLocation": {
+        "url": "https://github.com/ShiZhenan98/dsh-blue-fat-fish-pet/blob/027fc669f0bcaca9c4ff0e2e852f3ee078a7284d/README.zh.md",
+        "line": 133
+      }
+    },
+    {
+      "id": "terrycool11-dsh-desktop-pet",
+      "scope": {
+        "url": "https://github.com/terrycool11/dsh-desktop-pet/blob/492ed1bdcd6116b0813f9f127041c44be974eaac/README.md",
+        "line": 261
+      }
+    },
+    {
+      "id": "zhouwu97-ds-pet-jingjing",
+      "scope": {
+        "url": "https://github.com/zhouwu97/ds-pet/blob/1a4acdc33f4306dc8b8a3b25bb392b354f56bf18/README.md",
+        "line": 112
+      }
+    },
+    {
+      "id": "oyang666-dsh-plugin-pet-offline",
+      "scope": {
+        "url": "https://github.com/oyang666/dsh-plugin-pet-offline/blob/3dfb97e78e75eda113ab093344873f44e90271ab/README.md",
+        "line": 210
+      },
+      "launcher": {
+        "url": "https://github.com/oyang666/dsh-plugin-pet-offline/blob/3dfb97e78e75eda113ab093344873f44e90271ab/%E8%93%9D%E8%89%B2%E5%A4%A7%E8%82%A5%E9%B1%BC.desktop",
+        "line": 7
+      }
+    }
+  ]
+}

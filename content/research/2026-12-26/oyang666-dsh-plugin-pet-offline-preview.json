@@ -1,0 +1,58 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "publication": "https://github.com/oyang666/dsh-plugin-pet-offline/blob/3dfb97e78e75eda113ab093344873f44e90271ab/README.md",
+  "usage": "external-link-only",
+  "earlierEvidence": {
+    "path": "content/research/2026-12-26/oyang666-dsh-plugin-pet-offline.json",
+    "sha256": "c841ab4072a8c408bf6f797ecd471c5c6cd80b09fb14a19b786b2eae66f50c97",
+    "kind": "browser-metadata-extract"
+  },
+  "document": {
+    "path": "README.md",
+    "url": "https://github.com/oyang666/dsh-plugin-pet-offline/blob/3dfb97e78e75eda113ab093344873f44e90271ab/README.md",
+    "rawUrl": "https://raw.githubusercontent.com/oyang666/dsh-plugin-pet-offline/3dfb97e78e75eda113ab093344873f44e90271ab/README.md",
+    "commit": "3dfb97e78e75eda113ab093344873f44e90271ab",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-26T09:15:56.907Z",
+    "retrieval": "previous-verified-original",
+    "rawHttpStatus": 0,
+    "sourceSha256": "6f82410452d172edf4bfa168eb237c9053ce002d912df049cea02b14cfd7600d",
+    "gitBlobSha": "dd2556a2309eae4ba7fd65130c44dc98ae6d9c7c",
+    "bytes": 21322,
+    "sha256": "6f82410452d172edf4bfa168eb237c9053ce002d912df049cea02b14cfd7600d"
+  },
+  "files": [
+    {
+      "path": "icon.png",
+      "url": "https://github.com/oyang666/dsh-plugin-pet-offline/blob/3dfb97e78e75eda113ab093344873f44e90271ab/icon.png",
+      "rawUrl": "https://raw.githubusercontent.com/oyang666/dsh-plugin-pet-offline/3dfb97e78e75eda113ab093344873f44e90271ab/icon.png",
+      "commit": "3dfb97e78e75eda113ab093344873f44e90271ab",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-26T09:16:04.750Z",
+      "retrieval": "previous-verified-original",
+      "rawHttpStatus": 0,
+      "sourceSha256": "ce0f504f7f84cee5081bd14ffee4b55aaa0c53ac612727175dd964b30a0bf74c",
+      "gitBlobSha": "357a9d71a471c7adfbdf2b04787e8e8a15bd3cad",
+      "bytes": 2590,
+      "width": 256,
+      "height": 256,
+      "format": "png",
+      "frames": 1
+    }
+  ],
+  "verification": {
+    "key": "offline-launcher",
+    "url": "https://raw.githubusercontent.com/oyang666/dsh-plugin-pet-offline/3dfb97e78e75eda113ab093344873f44e90271ab/icon.png",
+    "finalUrl": "https://raw.githubusercontent.com/oyang666/dsh-plugin-pet-offline/3dfb97e78e75eda113ab093344873f44e90271ab/icon.png",
+    "observedAt": "2026-12-26T09:16:46.266Z",
+    "status": 200,
+    "sha256": "ce0f504f7f84cee5081bd14ffee4b55aaa0c53ac612727175dd964b30a0bf74c",
+    "bytes": 2590,
+    "contentType": "image/png",
+    "launcherSource": {
+      "url": "https://github.com/oyang666/dsh-plugin-pet-offline/blob/3dfb97e78e75eda113ab093344873f44e90271ab/%E8%93%9D%E8%89%B2%E5%A4%A7%E8%82%A5%E9%B1%BC.desktop",
+      "line": 7
+    },
+    "imageRole": "Published launcher icon"
+  }
+}
