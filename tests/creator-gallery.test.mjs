@@ -87,6 +87,31 @@ test('pinned galleries preserve composite and legacy filenames in the correct fo
   }
 });
 
+test('LongCat and Hunyuan retain matching earlier files outside their current galleries', async () => {
+  const revisions = [
+    ['longcat', 'fuh-longcat', 4],
+    ['hunyuan', 'fuh-hunyuan-dual-forms', 2],
+  ];
+  for (const [folder, id, count] of revisions) {
+    const archive = await json(`research/2026-12-27/${id}-current-and-archived-gallery.json`);
+    const previous = await json(`research/2026-12-19/${id}-pinned-gallery.json`);
+    const names = new Map(Object.entries(archive.artworkNames));
+    const { pages, earlier } = pinnedCreatorGallery(folder, archive, names);
+    const { pages: oldPages } = pinnedCreatorGallery(folder, previous, names);
+    assert.equal(pages.length, 13);
+    assert.equal(earlier.length, count);
+    assert.deepEqual(pages.map(page => [page.page, page.kind, page.variant]),
+      oldPages.map(page => [page.page, page.kind, page.variant]));
+    assert.deepEqual(pages.filter((page, i) => page.sha256 !== oldPages[i].sha256).map(page => page.page),
+      earlier.map(page => page.page));
+    for (const page of earlier) assert.equal(page.sha256, oldPages[page.page - 1].sha256);
+    assert.throws(() => pinnedCreatorGallery(folder, {
+      ...archive,
+      earlierFiles: [...archive.earlierFiles, archive.earlierFiles[0]],
+    }, names), /Unverified prior gallery image/);
+  }
+});
+
 test('FLUX and Hermes bind each original and the design notes to a second observation', async () => {
   const { galleries } = await json('research/2026-12-25/fuh-flux-hermes-gallery-file-recheck.json');
   const characters = await json('characters.json');

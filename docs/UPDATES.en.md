@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-27 · Current galleries and earlier portraits for LongCat and Hunyuan
+
+Both character pages now link the 13-image current galleries and six portraits in the artist’s archive. LongCat compares the updated small and large forms of both designs. Hunyuan compares the new ice-skating and maglev small forms with their earlier art. Dimensions, Git blobs and SHA-256 were checked, and the archived images match the earlier originals byte for byte. [LongCat](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-longcat/#creator-gallery) · [Hunyuan](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-hunyuan-dual-forms/#creator-gallery)
+
+The LongCat pack contains two earlier portraits and the current turnarounds. Both large-form portraits and turnarounds in the Hunyuan pack match the current files. The artist publishes work within their rights under CC BY-NC-SA 4.0. Third-party marks have separate terms. [LongCat verification](../content/research/2026-12-27/fuh-longcat-current-and-archived-gallery.json) · [Hunyuan verification](../content/research/2026-12-27/fuh-hunyuan-dual-forms-current-and-archived-gallery.json)
+
 ### 2026-12-27 · Individual sources for two desktop pet projects and three persona cards
 
 Recorded source lines, SVG view boxes and SHA-256 for the 14 built-in designs in DSH Plugin Pet v3.0.0. The code uses MIT. Separate artwork terms remain unconfirmed. Added pinned links for the POLARIS Codex Pet base template and all nine state templates, and checked their frame counts against the author’s index. [DSH Plugin Pet](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#c-ling-dsh-plugin-pet) · [POLARIS Codex Pet](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#polaris-codex-pet)

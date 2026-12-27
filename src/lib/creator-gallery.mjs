@@ -48,29 +48,43 @@ export function pinnedCreatorGallery(name, archive, artworkNames = new Map()) {
       archive.url !== url || archive.files.length !== 13) {
     throw new Error('Invalid pinned gallery source: ' + name);
   }
+  const verifiedFile = file => file.path.startsWith(folder) && file.path.endsWith('.png') &&
+    file.commit === commit && file.url === pinned + encode(file.path) && file.httpStatus === 200 &&
+    /^[a-f0-9]{64}$/.test(file.sourceSha256) && /^[a-f0-9]{40}$/.test(file.gitBlobSha) &&
+    Number.isSafeInteger(file.width) && file.width > 0 && Number.isSafeInteger(file.height) && file.height > 0;
+  const original = file => ({ url: file.url, width: file.width, height: file.height, sha256: file.sourceSha256 });
   const designs = new Set();
   const items = archive.files.map(file => {
     const basename = file.path.split('/').at(-1);
     const artworkName = basename.startsWith(name + ' ')
       ? basename.slice(name.length + 1, -4)
       : artworkNames.get(file.path.slice(folder.length));
-    if (!file.path.startsWith(folder) || !artworkName || !basename.endsWith('.png') ||
-        file.commit !== commit || file.url !== pinned + encode(file.path) || file.httpStatus !== 200 ||
-        !/^[a-f0-9]{64}$/.test(file.sourceSha256) || !/^[a-f0-9]{40}$/.test(file.gitBlobSha) ||
-        !Number.isSafeInteger(file.width) || file.width < 1 || !Number.isSafeInteger(file.height) || file.height < 1) {
+    if (!artworkName || !verifiedFile(file)) {
       throw new Error('Unverified pinned gallery image: ' + file.path);
     }
     const design = identify(artworkName);
     const key = design.kind + '/' + design.variant;
     if (designs.has(key)) throw new Error('Duplicate gallery design: ' + key);
     designs.add(key);
-    return { ...design, url: file.url, width: file.width, height: file.height, sha256: file.sourceSha256 };
+    return { ...design, ...original(file) };
   });
   const variants = ['fantasy', 'tech', null];
   const kinds = ['standard', 'small', 'large', 'views', 'chibi', 'avatar', 'notes'];
   items.sort((a, b) => variants.indexOf(a.variant) - variants.indexOf(b.variant) ||
     kinds.indexOf(a.kind) - kinds.indexOf(b.kind));
-  return { url, pages: items.map((item, i) => ({ ...item, page: i + 1 })), source: 'github' };
+  const pages = items.map((item, i) => ({ ...item, page: i + 1 }));
+  const earlierFiles = archive.earlierFiles ?? [];
+  const replaced = new Set();
+  const earlier = earlierFiles.map(file => {
+    const current = pages.find(page => page.url === pinned + encode(file.replacedPath));
+    if (!current || !verifiedFile(file) || file.url === current.url || file.sourceSha256 === current.sha256 ||
+        replaced.has(file.replacedPath)) {
+      throw new Error('Unverified prior gallery image: ' + file.path);
+    }
+    replaced.add(file.replacedPath);
+    return { ...current, ...original(file) };
+  }).sort((a, b) => a.page - b.page);
+  return { url, pages, source: 'github', earlier, terms: archive.licenseDocument?.url };
 }
 
 // Some source records center on a single illustration and keep the design

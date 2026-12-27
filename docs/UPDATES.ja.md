@@ -4,6 +4,12 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-27 · LongCat と騰訊混元の現行ギャラリーと旧版立ち絵
+
+両キャラクターの現行原画各13点と、作者が保存した旧版立ち絵計6点へのリンクを追加しました。LongCat は幻想・科学の小型と大型、混元はスケートと磁気浮上の小型を比較できます。固定版の寸法、Git オブジェクト、SHA-256 を確認し、旧版は以前の原画とバイト単位で一致しました。 [LongCat](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-longcat/#creator-gallery) · [騰訊混元](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-hunyuan-dual-forms/#creator-gallery)
+
+LongCat の素材集は旧版の立ち絵2点と現行の三面図2点を収録。混元の大型立ち絵2点と三面図2点は現行原画と一致します。作者が許諾できる素材は CC BY-NC-SA 4.0 で、第三者の標章には別の利用条件があります。 [LongCat の確認記録](../content/research/2026-12-27/fuh-longcat-current-and-archived-gallery.json) · [混元の確認記録](../content/research/2026-12-27/fuh-hunyuan-dual-forms-current-and-archived-gallery.json)
+
 ### 2026-12-27 · デスクトップペット2件とキャラクターカード3件の個別出典
 
 DSH Plugin Pet v3.0.0 の内蔵デザイン14点について、ソース行、SVG の描画範囲、SHA-256 を記録しました。コードは MIT で、画像ごとの利用条件は確認中です。POLARIS Codex Pet は基本形と9状態のテンプレートの固定版を追加し、作者の一覧と各状態のフレーム数を照合しました。 [DSH Plugin Pet](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#c-ling-dsh-plugin-pet) · [POLARIS Codex Pet](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#polaris-codex-pet)

@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-27 · LongCat 与腾讯混元的现行图集和旧版立绘
+
+角色页接入两套各 13 张的现行作者图集，并提供作者归档的 6 张旧立绘。LongCat 对照新版奇幻、科技小档和大档；腾讯混元对照新版踏冰和磁浮小档。逐图核对固定版尺寸、Git 对象和 SHA-256，旧图与此前收录的原件字节一致。 [LongCat](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-longcat/#creator-gallery) · [腾讯混元](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-hunyuan-dual-forms/#creator-gallery)
+
+LongCat 素材包含两张旧版立绘及现行三视图。混元素材包的两张大档立绘与两张三视图均与现行图集一致。作者以 CC BY-NC-SA 4.0 分享有权授权的内容，第三方标识另有使用条件。 [LongCat 核验](../content/research/2026-12-27/fuh-longcat-current-and-archived-gallery.json) · [混元核验](../content/research/2026-12-27/fuh-hunyuan-dual-forms-current-and-archived-gallery.json)
+
 ### 2026-12-27 · 两款桌宠项目和三份角色卡的逐件出处
 
 为 DSH Plugin Pet v3.0.0 的 14 款内置形象逐件记录源码行、SVG 绘图范围和 SHA-256。代码有 MIT 许可，内置图片的单独使用条件仍待核。POLARIS Codex Pet 补上基础形象及九种状态模板的固定版链接，逐项比对作者列出的帧数。 [DSH Plugin Pet](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#c-ling-dsh-plugin-pet) · [POLARIS Codex Pet](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#polaris-codex-pet)
