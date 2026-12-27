@@ -1,0 +1,49 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1BgSuzwECH/",
+  "bvid": "BV1BgSuzwECH",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1BgSuzwECH",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T07:32:46.270Z",
+  "sourceSha256": "f4b9a7eaa33f2ab0395735eea9384c256e932f524dc1438f74744706b69f2b9e",
+  "descriptionSha256": "bec011a30bbe49287a49bf84d64522980f468c47db7ca543c284358faf11b579",
+  "metadata": {
+    "bvid": "BV1BgSuzwECH",
+    "title": "《圣诞快乐》",
+    "owner": {
+      "name": "萤火之森QWQ",
+      "mid": 482116663
+    },
+    "pubdate": 1798208278,
+    "duration": 108
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "main",
+      "url": "https://space.bilibili.com/482116663/lists/9320273?type=season",
+      "observedAt": "2026-12-27T07:30:59.488Z",
+      "sourceSha256": "9e3e0f5573a9cfcd9bb81b6ef88e579165028388fa7d27905fec2594633eb090",
+      "seasonId": 9320273,
+      "publisherId": 482116663,
+      "title": "《圣诞快乐》"
+    }
+  ],
+  "season": {
+    "id": 9320273,
+    "title": "《AI GIRLS》",
+    "total": 65
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/7bae63f43ea7eeed3690c15c23fdbe2cd22fb9bf.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T07:32:46.477Z",
+    "sha256": "592e32b7185e3a7a150f9462559e2df7ff458cf5f230c1299502198ec44913ee",
+    "bytes": 577306,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg"
+  },
+  "scope": "Bilibili public video metadata and image response verify the creator, exact publication and cover. The creator’s playlist establishes the order."
+}

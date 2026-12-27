@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-27 · AI GIRLS Christmas episode, Gemini side stories and creator playlists
+
+Added 萤火之森QWQ’s Christmas story, the 65th main-series upload, and the first six Gemini side stories. The 65 main entries and 12 side stories follow Bilibili’s creator playlist order, and existing episode links still resolve. Dimensions and SHA-256 were verified for two playlist covers and seven upload covers. [Main playlist](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#ai-girls-firefly-main-playlist) · [Gemini side stories](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#ai-girls-firefly-gemini-playlist) · [Playlist and cover evidence](../content/research/2026-12-27/firefly-ai-girls-two-official-playlist-covers.json)
+
+Added links to six verified illustrations in Yoshida’s otome-style character design article, using their original positions. Connection failures prevented verification of the remaining images. Independent display, republication and adaptation terms remain unconfirmed. No entries were due for a likes refresh. [Yoshida’s AI Trio](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#kawamura-ai-trio-otome-designs) · [Illustration evidence](../content/research/2026-12-27/kawamura-ai-trio-otome-designs-partial-body-figures.json)
+
 ### 2026-12-27 · Three chat sticker sets, a creator playlist and two desktop project sources
 
 Added 莫末陌寞’s DeepSeek sticker showcase and verified the covers, ZipZipPipe design credit and QQ sharing statement for the Gemini, Claude and DeepSeek sets. Each title lists 64 stickers. Permission for republication elsewhere and sticker-specific adaptations remains unconfirmed. [Three sticker sets](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers&q=莫末陌寞) · [DeepSeek sticker showcase](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#momo-deepseek-chat-stickers)

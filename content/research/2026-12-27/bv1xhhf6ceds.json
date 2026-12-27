@@ -1,0 +1,49 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1XHHF6CEDs/",
+  "bvid": "BV1XHHF6CEDs",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XHHF6CEDs",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T07:32:47.656Z",
+  "sourceSha256": "00a33ee3c4aba39480a49f00138d581ac274da61250de6edab85380f2029e655",
+  "descriptionSha256": "c66c3496fb67f77f81f44f4055c48bb9212ef6f63d689bc0c665152dba5db874",
+  "metadata": {
+    "bvid": "BV1XHHF6CEDs",
+    "title": "《下一个》番外Gemini篇",
+    "owner": {
+      "name": "萤火之森QWQ",
+      "mid": 482116663
+    },
+    "pubdate": 1793057400,
+    "duration": 197
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "gemini",
+      "url": "https://space.bilibili.com/482116663/lists/9417707?type=season",
+      "observedAt": "2026-12-27T07:30:59.595Z",
+      "sourceSha256": "d8aafbfad947ad41b3c57695a149c99bf9c102ed9e6336e08504ffe5c2c27de8",
+      "seasonId": 9417707,
+      "publisherId": 482116663,
+      "title": "《下一个》番外Gemini篇"
+    }
+  ],
+  "season": {
+    "id": 9417707,
+    "title": "《AI GIRLS》番外Gemini篇",
+    "total": 12
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/1d29e73e3a7deb12a33a08d94c368f62cc93793b.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T07:32:47.865Z",
+    "sha256": "f6d7b87c67cb4c73a61f41e6a8ef950f15a23b0a13153b512b32901a5d465686",
+    "bytes": 431285,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg"
+  },
+  "scope": "Bilibili public video metadata and image response verify the creator, exact publication and cover. The creator’s playlist establishes the order."
+}

@@ -4,6 +4,12 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-27 · 「AI GIRLS」のクリスマス回、Gemini 番外編と作者合集
+
+萤火之森QWQ の本編65本目「圣诞快乐」と、Gemini 番外編の最初の6本を収録した。本編65本と番外編12本を Bilibili の作者合集順に並べ、既存の各話リンクも引き続き利用できる。合集カバー2点と追加投稿のカバー7点について、画像サイズと SHA-256 を確認した。 [本編合集](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#ai-girls-firefly-main-playlist) · [Gemini 番外編](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#ai-girls-firefly-gemini-playlist) · [合集カバーの確認記録](../content/research/2026-12-27/firefly-ai-girls-two-official-playlist-covers.json)
+
+ヨシダたちの乙女ゲーム風立ち絵の記事に、確認済みの本文画像6点へのリンクを掲載。原文の掲載位置を示した。残りは接続エラーで確認待ち。画像の個別掲載、転載、改変の条件も確認待ち。いいね数の定期再確認は今回の対象なし。 [AI三銃士](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-ai-trio-otome-designs) · [本文画像の確認記録](../content/research/2026-12-27/kawamura-ai-trio-otome-designs-partial-body-figures.json)
+
 ### 2026-12-27 · 3種のチャットスタンプ、作者合集、デスクトップ作品2件の出典
 
 莫末陌寞 の DeepSeek スタンプ紹介を追加。Gemini、Claude、DeepSeek の3種について、元投稿のカバー、ZipZipPipe の原案、QQ チャットでの共有に関する説明を確認した。点数はいずれも投稿タイトルに記載された64点。ほかのサイトへの転載と個々の改変許諾は確認待ち。 [3種のスタンプ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers&q=莫末陌寞) · [DeepSeek のスタンプ紹介](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#momo-deepseek-chat-stickers)

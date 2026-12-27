@@ -1,0 +1,49 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1UcnR6XEfW/",
+  "bvid": "BV1UcnR6XEfW",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1UcnR6XEfW",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T07:32:46.183Z",
+  "sourceSha256": "a56265952b4c38c1871da0484c6a8935be186cfa425bb8002f1464e77bb1b3c7",
+  "descriptionSha256": "e3dd43dafbc471143a527b95c17757f0038d2cf6464675399a7337c06f98c675",
+  "metadata": {
+    "bvid": "BV1UcnR6XEfW",
+    "title": "《你会下棋？》番外Gemini篇",
+    "owner": {
+      "name": "萤火之森QWQ",
+      "mid": 482116663
+    },
+    "pubdate": 1792990917,
+    "duration": 164
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "gemini",
+      "url": "https://space.bilibili.com/482116663/lists/9417707?type=season",
+      "observedAt": "2026-12-27T07:30:59.595Z",
+      "sourceSha256": "d8aafbfad947ad41b3c57695a149c99bf9c102ed9e6336e08504ffe5c2c27de8",
+      "seasonId": 9417707,
+      "publisherId": 482116663,
+      "title": "《你会下棋？》番外Gemini篇"
+    }
+  ],
+  "season": {
+    "id": 9417707,
+    "title": "《AI GIRLS》番外Gemini篇",
+    "total": 12
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/f14806f8268ffd3c7f63aa5bc4ddf8ca7b19d218.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T07:32:46.422Z",
+    "sha256": "f5d4b2efc02aedce6acc091c217029a529e36f27e059260f4111319690a12b9f",
+    "bytes": 615294,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg"
+  },
+  "scope": "Bilibili public video metadata and image response verify the creator, exact publication and cover. The creator’s playlist establishes the order."
+}

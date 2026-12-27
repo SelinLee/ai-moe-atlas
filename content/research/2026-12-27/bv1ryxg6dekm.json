@@ -1,0 +1,49 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1RYxg6DEKM/",
+  "bvid": "BV1RYxg6DEKM",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1RYxg6DEKM",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T07:32:49.189Z",
+  "sourceSha256": "23dc4853b98667ff2b26ff16deb2e31e830d18ce149a247d063918fffa3ab29a",
+  "descriptionSha256": "85a38de2793e4e061db4d73d3892c7e5c0d3de8f4149bd51e3c558561a771a13",
+  "metadata": {
+    "bvid": "BV1RYxg6DEKM",
+    "title": "《你怎么又在道歉？》番外Gemini篇",
+    "owner": {
+      "name": "萤火之森QWQ",
+      "mid": 482116663
+    },
+    "pubdate": 1793100614,
+    "duration": 170
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "gemini",
+      "url": "https://space.bilibili.com/482116663/lists/9417707?type=season",
+      "observedAt": "2026-12-27T07:30:59.595Z",
+      "sourceSha256": "d8aafbfad947ad41b3c57695a149c99bf9c102ed9e6336e08504ffe5c2c27de8",
+      "seasonId": 9417707,
+      "publisherId": 482116663,
+      "title": "《你怎么又再道歉？》番外Gemini篇"
+    }
+  ],
+  "season": {
+    "id": 9417707,
+    "title": "《AI GIRLS》番外Gemini篇",
+    "total": 12
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/b325b88d09414be7068314c953ae33fba434d508.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T07:32:49.277Z",
+    "sha256": "5b1cadd022e3fc6d3b1ed7f6a0e562f8be58503ee1569d62f6e75c90c17e24b8",
+    "bytes": 605545,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg"
+  },
+  "scope": "Bilibili public video metadata and image response verify the creator, exact publication and cover. The creator’s playlist establishes the order."
+}

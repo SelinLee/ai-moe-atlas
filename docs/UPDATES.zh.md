@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-27 · 《AI GIRLS》圣诞篇、Gemini 番外与作者合集
+
+补入萤火之森QWQ 的主合集第 65 条《圣诞快乐》，以及 Gemini 番外的前六条。按 B 站作者公布的顺序列出主线 65 条与番外 12 条，原有章节入口可继续使用。两张合集封面和七张新增投稿封面均核对尺寸与 SHA-256。 [主合集](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#ai-girls-firefly-main-playlist) · [Gemini 番外](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#ai-girls-firefly-gemini-playlist) · [合集及封面核验](../content/research/2026-12-27/firefly-ai-girls-two-official-playlist-covers.json)
+
+吉田三人组的乙女游戏风立绘文章补上六张已核验的正文图入口，保留原文中的图件位置。其余图件受本次连接中断影响，独立展示、转载与改编条件仍待核。点赞榜本轮没有到期项。 [吉田三人组](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-ai-trio-otome-designs) · [正文图核验](../content/research/2026-12-27/kawamura-ai-trio-otome-designs-partial-body-figures.json)
+
 ### 2026-12-27 · 莫末陌寞的三套聊天表情、作者合集与两项桌宠出处
 
 补齐莫末陌寞的 DeepSeek 聊天表情发布页，逐条核对 Gemini、Claude 和 DeepSeek 三套表情的投稿封面、ZipZipPipe 原设署名和 QQ 聊天分享说明。各套的 64 张来自投稿标题。转载到其他平台与逐张改绘许可待核。 [三套表情](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers&q=莫末陌寞) · [DeepSeek 表情原发布](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#momo-deepseek-chat-stickers)
