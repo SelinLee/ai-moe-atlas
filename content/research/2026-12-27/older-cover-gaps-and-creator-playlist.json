@@ -1,0 +1,82 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "coverRechecks": [
+    {
+      "previous": {
+        "bvid": "BV1h8yxz9ENV",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1h8yxz9ENV",
+        "observedAt": "2026-12-12T18:12:58.793Z",
+        "httpStatus": 200,
+        "code": 0,
+        "sourceSha256": "59912a99b5b937ed623b4b52093d06cefc53418a0a32ef21d7f0b75e1c4b77cd",
+        "reason": "platform-placeholder",
+        "returnedImageUrl": "https://i0.hdslb.com/bfs/archive/transparent.png"
+      },
+      "current": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1h8yxz9ENV",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T03:24:37.841Z",
+        "code": 0,
+        "sha256": "11eec53e7597b354d5557401d58e210cfa5f25fbd2e99b3da23a74bf114579ac",
+        "bvid": "BV1h8yxz9ENV",
+        "publisher": "鲸昭不睡",
+        "title": "鲸昭｜蓝色奇迹（大肥鱼原创·AI声音合成）",
+        "cover": "https://i0.hdslb.com/bfs/archive/transparent.png"
+      },
+      "decision": "retain-existing-original-cover-status-and-proven-first-frame"
+    },
+    {
+      "previous": {
+        "bvid": "BV1Pcsn68EJQ",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Pcsn68EJQ",
+        "observedAt": "2026-12-12T18:12:55.237Z",
+        "httpStatus": 200,
+        "code": 0,
+        "sourceSha256": "30e1648252ec7891c4d274fa5c07bcd13b8b2f098d9daf7802e3d8721cb6e892",
+        "reason": "blank-cdn-image",
+        "returnedImageUrl": "https://i2.hdslb.com/bfs/archive/5fca5ed87d7e6670b00a1271a19bed4c3e8d9984.png",
+        "imageObservedAt": "2026-12-12T18:12:58.310Z",
+        "imageSha256": "b5b177cacf2d49f19009c7edccf85d7676017673ff8011238ddd1af0a9717c34",
+        "bytes": 269,
+        "width": 1080,
+        "height": 1440
+      },
+      "current": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Pcsn68EJQ",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T03:24:37.976Z",
+        "code": 0,
+        "sha256": "1512450af467d8c9f3eee2b4a1fb2ae4c4da9fa30aa5fd80a48e507df39c9c7f",
+        "bvid": "BV1Pcsn68EJQ",
+        "publisher": "MiMo兔娘在运营",
+        "title": "小米 MiMo 打不过 GPT 和 Claude？本兔把榜单数据摊开说",
+        "cover": "https://i2.hdslb.com/bfs/archive/5fca5ed87d7e6670b00a1271a19bed4c3e8d9984.png",
+        "image": {
+          "url": "https://i2.hdslb.com/bfs/archive/5fca5ed87d7e6670b00a1271a19bed4c3e8d9984.png",
+          "httpStatus": 200,
+          "observedAt": "2026-12-27T03:24:38.072Z",
+          "sha256": "b5b177cacf2d49f19009c7edccf85d7676017673ff8011238ddd1af0a9717c34",
+          "bytes": 269,
+          "width": 1080,
+          "height": 1440,
+          "format": "png",
+          "entropy": 0
+        }
+      },
+      "decision": "retain-existing-original-cover-status-and-proven-first-frame"
+    }
+  ],
+  "creatorPlaylist": {
+    "url": "https://api.bilibili.com/x/polymer/web-space/seasons_archives_list?mid=30584746&season_id=8943838&sort_reverse=false&page_num=1&page_size=100",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T03:24:38.464Z",
+    "code": 0,
+    "sha256": "1b6cc76a11a14e2e6d9986a35685aced1532e751c00f4b6ce7dac642a2e1dc0d",
+    "publicListedCount": 30,
+    "reportedTotal": 30,
+    "exactArchive": null,
+    "target": "BV1iR1TzmEis",
+    "decision": "target-absent-from-current-public-creator-playlist"
+  },
+  "scope": "Only official public metadata and exact declared cover URLs were checked. The original covers remain pending, and archived first-frame observations continue to back their separate links."
+}

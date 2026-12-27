@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-27 · Desktop pet artwork, older covers and likes
+
+Linked ShiZhenan98’s published 23,232 × 1,914 sprite sheet for the Blue Fat Fish desktop pet. Verified the pinned file, SHA-256 and the author’s statement about the original artwork. The file opens at the creator’s repository. Artwork republication terms remain pending. The other five projects reviewed have no verified standalone covers. [Sprite sheet and source review](../content/research/2026-12-27/pinned-project-cover-review.json)
+
+The original cover endpoints for Blue Miracle and MiMo Rabbit Girl’s model ranking video still return placeholder or blank images. Their verified first-frame links remain available. The creator’s playlist lists 30 public uploads and still omits the One Last Kiss cover. Bilibili returned new cumulative counts for 19 of 20 uploads due for review. The cover retains its last verified count of 271,357 likes. The full chart lists 3,070 uploads, with the top ten on all three GitHub homepages. [Cover review](../content/research/2026-12-27/older-cover-gaps-and-creator-playlist.json) · [Likes snapshot](../content/research/2026-12-27/bilibili-cumulative-likes-december-27-due-catalog.json)
+
 ### 2026-12-26 · GPT White Dragon Girl lineups and earlier editions
 
 Added 甶丶’s v1.61 fan art gallery to the existing White Dragon Girl entry. It links ten portraits, the ten-design lineup, both Terra forms and three generations each of Astra and Sol. The catalog links the v1.60 nine-design board and the earlier four- and five-form editions. Each image has its pinned commit, dimensions, Git blob and SHA-256. The gallery credits ZipZipPipe and 甶丶, records the artist’s CC BY-NC-SA 4.0 terms and links to the creator’s files. No likes observations were due for review. [Character gallery](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-chatgpt/#related-revision) · [Image verification](../content/research/2026-12-26/fuh-chatgpt-v161-derivative-revisions.json)

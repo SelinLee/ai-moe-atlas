@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-27 · 桌宠原图、旧封面与点赞复查
+
+为 ShiZhenan98 的蓝色大肥鱼桌宠补上作者发布的 23232 × 1914 动作图集。核对固定版文件、SHA-256 和作者在说明中对原创图件的署名。图件可从作者仓库打开，转载条件仍待核。其余五个项目暂未查到单独发布的封面。[桌宠图集与核验](../content/research/2026-12-27/pinned-project-cover-review.json)
+
+《蓝色奇迹》和《MiMo 兔娘 · 聊模型榜单》的原封面仍返回占位图或空白图，继续提供此前核对的首帧入口。作者合集现有 30 条公开投稿，仍未列出《One Last Kiss》翻唱。20 条到期作品中，19 条取得新的官方累计点赞，这条翻唱保留上次有效的 271,357 赞。全榜仍有 3,070 条，三语首页显示前十名。[封面复查](../content/research/2026-12-27/older-cover-gaps-and-creator-playlist.json) · [点赞快照](../content/research/2026-12-27/bilibili-cumulative-likes-december-27-due-catalog.json)
+
 ### 2026-12-26 · GPT 白龙娘十位对照与历代出处
 
 为已收录的白龙娘接入 甶丶 v1.61 图集。角色页列出十张立绘、十位双排图、Terra 与 Skydive 双态及 Astra、Sol 各三代对照。目录保留 v1.60 九位版和早期四档、五档版。逐图核对固定提交、尺寸、Git 对象和 SHA-256，保留 ZipZipPipe 原设与 甶丶 衍生绘制的署名及作者声明的 CC BY-NC-SA 4.0。图件从作者原件打开。本次无到期点赞复查。[角色图集](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-chatgpt/#related-revision) · [逐图核验](../content/research/2026-12-26/fuh-chatgpt-v161-derivative-revisions.json)
