@@ -1,0 +1,43 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1vkUQzLERG/",
+  "bvid": "BV1vkUQzLERG",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vkUQzLERG",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T03:40:36.558Z",
+  "sourceSha256": "14c9c48bb05fa4109c37dadc62bd83d59f89937831b5204500d10304ff25d3fe",
+  "descriptionSha256": "9d7647b37d2e41ae3ece9f09624a7075908544d3f3657d33885c7558dc3b2be7",
+  "metadata": {
+    "bvid": "BV1vkUQzLERG",
+    "title": "搭讪大肥鱼后，扭头就走",
+    "pubdate": 1798077600,
+    "duration": 13,
+    "owner": {
+      "mid": 3706970263521942,
+      "name": "Selin-Lee"
+    }
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/5be179d6ddf06f65374b50b2ece7be8bdc2e67d5.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T03:40:36.769Z",
+    "sha256": "2b11505732f11a95791611a295ac427c2a6fce7dfdd7652fcd111f09704b5217",
+    "bytes": 361642,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "inspiration": {
+    "bvid": "BV1vkUQzLERG",
+    "url": "https://www.bilibili.com/video/BV1oU1xzeEgw/",
+    "query": "https://api.bilibili.com/x/web-interface/view?bvid=BV1oU1xzeEgw",
+    "title": "街头搭讪神反转 问完扭头就走",
+    "publisher": "市井小徒",
+    "publisherId": 32761633,
+    "observedAt": "2026-12-27T03:41:30.686Z",
+    "httpStatus": 200,
+    "sha256": "b6ffdc5c53ad4b842df99bd80d9d6ef3d4032cfdb52c0512e681b5f077e741d9"
+  },
+  "scope": "The uploader identity, title, posting time, cover, and official cumulative likes were checked by exact Bilibili ID. Inspiration is retained where the uploader cites it and the associated public source can be verified."
+}

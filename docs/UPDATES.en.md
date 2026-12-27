@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-27 · Silicon Valley Park portrait and three original shorts
+
+Linked the original pixel portrait of Whale Girl from 鸭朔也’s Little Model Brawl: Silicon Valley Park. Verified the 720 × 672 vector canvas, pinned revision and SHA-256. The artist’s artwork notes specify CC BY-NC-SA 4.0 for the Whale Girl adaptations. The entry credits 上善无形’s original, ZipZipPipe’s maid design and 鸭朔也’s game artwork. [Game entry](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#truthenforcer-silicon-valley-park) · [Image verification](../content/research/2026-12-27/silicon-valley-park-whale-portrait.json)
+
+Added three Selin-Lee shorts about a renamed menu, a brief encounter with Fat Fish and GPT shopping for clothes. Verified each public upload, original 1920 × 1080 cover and official cumulative likes. The first two link their credited inspirations by Drew Talbert and 市井小徒. No likes observations were due for review. The full chart now lists 3,073 uploads. [Upload and likes records](../content/research/2026-12-27/bilibili-cumulative-likes-december-27-selin-lee-uploads.json)
+
 ### 2026-12-27 · Desktop pet artwork, older covers and likes
 
 Linked ShiZhenan98’s published 23,232 × 1,914 sprite sheet for the Blue Fat Fish desktop pet. Verified the pinned file, SHA-256 and the author’s statement about the original artwork. The file opens at the creator’s repository. Artwork republication terms remain pending. The other five projects reviewed have no verified standalone covers. [Sprite sheet and source review](../content/research/2026-12-27/pinned-project-cover-review.json)

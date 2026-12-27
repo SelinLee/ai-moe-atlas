@@ -1,0 +1,43 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1B3S3zMEHi/",
+  "bvid": "BV1B3S3zMEHi",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1B3S3zMEHi",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T03:40:34.959Z",
+  "sourceSha256": "26214326f0ef9c01fe84e7df855d44ba9a36834cc83770340274f5aae25e3e97",
+  "descriptionSha256": "8d89cdc59b1d33542f4471a742c69f768b191160de1c2148e381db9587bac7d9",
+  "metadata": {
+    "bvid": "BV1B3S3zMEHi",
+    "title": "大肥鱼发明了新菜名，GPT发明了新支付方式",
+    "pubdate": 1798250400,
+    "duration": 29,
+    "owner": {
+      "mid": 3706970263521942,
+      "name": "Selin-Lee"
+    }
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/180958676bf0669dd63ae282acbd45be87934847.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T03:40:35.320Z",
+    "sha256": "69dc2aa3e0cf36e4e67bc1643b4ffd47179e68030fd87effff5fabdf105bb94c",
+    "bytes": 436984,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "inspiration": {
+    "bvid": "BV1B3S3zMEHi",
+    "url": "https://www.youtube.com/shorts/F9hcH6NeEBo",
+    "query": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fshorts%2FF9hcH6NeEBo&format=json",
+    "title": "Handhelds",
+    "publisher": "Drew Talbert",
+    "publisherUrl": "https://www.youtube.com/@DrewTalbert",
+    "observedAt": "2026-12-27T03:41:33.831Z",
+    "httpStatus": 200,
+    "sha256": "afaf61f92f329ad91fc7c4f60ebe6a11d193bcf034b430d76784a7c53b4563d6"
+  },
+  "scope": "The uploader identity, title, posting time, cover, and official cumulative likes were checked by exact Bilibili ID. Inspiration is retained where the uploader cites it and the associated public source can be verified."
+}

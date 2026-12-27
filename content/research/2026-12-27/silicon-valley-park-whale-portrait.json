@@ -1,0 +1,102 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "truthenforcer-silicon-valley-park",
+      "publication": "https://truthenforcer114514.github.io/silicon-valley-park/",
+      "publisher": "鸭朔也",
+      "kind": "pinned-interactive-artwork",
+      "sourceRole": "artwork-terms",
+      "sourceUrl": "https://github.com/TruthEnforcer114514/silicon-valley-park/blob/c594ea9ac96b9e560bae2156e916423ef3bba4ee/park-source/ASSETS.md",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-25/truthenforcer-silicon-valley-park.json",
+        "sha256": "97c8b11618ab485999d7e76f27a543af288eaeb29b7e7baeacfca8356abb7f4e",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "path": "park-source/ASSETS.md",
+        "url": "https://github.com/TruthEnforcer114514/silicon-valley-park/blob/c594ea9ac96b9e560bae2156e916423ef3bba4ee/park-source/ASSETS.md",
+        "rawUrl": "https://raw.githubusercontent.com/TruthEnforcer114514/silicon-valley-park/c594ea9ac96b9e560bae2156e916423ef3bba4ee/park-source/ASSETS.md",
+        "commit": "c594ea9ac96b9e560bae2156e916423ef3bba4ee",
+        "gitBlobSha": "2e22b0e6884e862e4eb1abba307786692134eb8e",
+        "sha256": "a2ac13e492fe636c2de1376314d2b320ab382105261721dc9a816132c4c51ee3",
+        "bytes": 4036,
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T03:38:57.619Z",
+        "mime": "text/plain; charset=utf-8"
+      },
+      "image": {
+        "path": "park-source/art/ui/portrait-1.svg",
+        "commit": "c594ea9ac96b9e560bae2156e916423ef3bba4ee",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T03:39:51.282Z",
+        "gitBlobSha": "f0518d737dd77a99d714e474bc396294dadcc8a6",
+        "sha256": "2c6544843f225be67fc6c14078511e97e5019c63511fcdee286215495541407b",
+        "bytes": 108272,
+        "width": 720,
+        "height": 672,
+        "dimensionBasis": "svg-viewBox",
+        "mime": "image/svg+xml",
+        "publication": "https://github.com/TruthEnforcer114514/silicon-valley-park/blob/c594ea9ac96b9e560bae2156e916423ef3bba4ee/park-source/art/ui/portrait-1.svg",
+        "url": "https://raw.githubusercontent.com/TruthEnforcer114514/silicon-valley-park/c594ea9ac96b9e560bae2156e916423ef3bba4ee/park-source/art/ui/portrait-1.svg"
+      },
+      "artwork": {
+        "part": "Whale Girl portrait",
+        "creditChain": [
+          {
+            "name": "上善无形",
+            "role": "original-whale-girl",
+            "source": "https://www.bilibili.com/opus/1231977657712771073",
+            "declaration": {
+              "line": 6,
+              "text": "鲸鱼娘形象原作　上善无形 https://www.bilibili.com/opus/1231977657712771073"
+            }
+          },
+          {
+            "name": "ZipZipPipe",
+            "role": "maid-design",
+            "source": "https://www.pixiv.net/artworks/148186519",
+            "declaration": {
+              "line": 7,
+              "text": "DeepSeek 女仆版二次设计　ZipZipPipe https://www.pixiv.net/artworks/148186519"
+            }
+          },
+          {
+            "name": "鸭朔也",
+            "role": "game-artwork",
+            "source": "https://truthenforcer114514.github.io/silicon-valley-park/"
+          }
+        ],
+        "credits": {
+          "path": "park-source/CREDITS.txt",
+          "url": "https://github.com/TruthEnforcer114514/silicon-valley-park/blob/c594ea9ac96b9e560bae2156e916423ef3bba4ee/park-source/CREDITS.txt",
+          "rawUrl": "https://raw.githubusercontent.com/TruthEnforcer114514/silicon-valley-park/c594ea9ac96b9e560bae2156e916423ef3bba4ee/park-source/CREDITS.txt",
+          "commit": "c594ea9ac96b9e560bae2156e916423ef3bba4ee",
+          "gitBlobSha": "6809614e73b76c212812b822346f905052eec9d0",
+          "sha256": "612e4e0eec348f6699218838268168de8e6e6d217f68079ef6dd7447fdc3f551",
+          "bytes": 3523,
+          "httpStatus": 200,
+          "observedAt": "2026-12-27T03:38:57.561Z",
+          "mime": "text/plain; charset=utf-8"
+        },
+        "artworkTerms": {
+          "license": "CC-BY-NC-SA-4.0",
+          "declaration": {
+            "line": 18,
+            "text": "| 鲸鲸，包括头像、过场、制服及动作 | 上善无形的鲸鱼娘及 ZipZipPipe 的女仆造型。有关改编按 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.zh-hans) 分享。 |"
+          },
+          "scope": "The publisher assigns this license to its Whale Girl adaptations, including the portraits. The game code, unrelated artwork and title art have separate terms."
+        }
+      },
+      "visualReview": "The first SVG portrait alone decodes to the pictured blue-haired Whale Girl with maid headwear. Its canvas dimensions are from the SVG viewBox. Original bytes and SHA-256 were checked at the pinned revision."
+    }
+  ],
+  "excluded": [
+    {
+      "path": "park-source/art/ui/title.svg",
+      "commit": "c594ea9ac96b9e560bae2156e916423ef3bba4ee",
+      "reason": "The standalone title asset renders its opaque transition layer and the repository does not provide a standalone cover image with a specified reuse grant."
+    }
+  ]
+}

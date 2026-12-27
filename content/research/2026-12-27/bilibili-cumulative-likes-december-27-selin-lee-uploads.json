@@ -1,0 +1,50 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "contextUrl": "https://www.bilibili.com/",
+  "contextHttpStatus": 200,
+  "capturedAt": "2026-12-27T03:40:39.690Z",
+  "metric": "total-likes",
+  "source": "bilibili-view-api",
+  "field": "data.stat.like",
+  "videos": [
+    {
+      "bvid": "BV1B3S3zMEHi",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1B3S3zMEHi",
+      "observedAt": "2026-12-27T03:40:34.959Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "大肥鱼发明了新菜名，GPT发明了新支付方式",
+      "publisher": "Selin-Lee",
+      "publisherId": 3706970263521942,
+      "publicationDate": "2026-12-26",
+      "pubdate": 1798250400,
+      "likes": 4
+    },
+    {
+      "bvid": "BV1vkUQzLERG",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vkUQzLERG",
+      "observedAt": "2026-12-27T03:40:36.558Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "搭讪大肥鱼后，扭头就走",
+      "publisher": "Selin-Lee",
+      "publisherId": 3706970263521942,
+      "publicationDate": "2026-12-24",
+      "pubdate": 1798077600,
+      "likes": 1
+    },
+    {
+      "bvid": "BV16XSwzEEGG",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV16XSwzEEGG",
+      "observedAt": "2026-12-27T03:40:38.030Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "GPT最懂怎么买衣服",
+      "publisher": "Selin-Lee",
+      "publisherId": 3706970263521942,
+      "publicationDate": "2026-12-22",
+      "pubdate": 1797904800,
+      "likes": 0
+    }
+  ]
+}

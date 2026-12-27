@@ -1016,6 +1016,29 @@ async function matchesPinnedProjectArtwork(cover, record, source, evidence) {
     cites(runtime.declaration,`idle: ASSET + "${filename}"`);
 }
 
+async function matchesPinnedInteractiveArtwork(cover, record, source, evidence) {
+  const retained = await readEvidence(record.evidence, resourceRoot);
+  const { document, image, earlierEvidence } = source;
+  const { repository, revision } = retained;
+  if (record.usage !== 'source-only' || retained.url !== record.url ||
+      !/^[\w.-]+\/[\w.-]+$/.test(repository) || !/^[a-f0-9]{40}$/.test(revision) ||
+      cover.sourceRole !== 'artwork-terms' || evidence.usage !== 'external-link-only' ||
+      evidence.method !== 'isolated-headless-google-chrome' || source.id !== record.id ||
+      earlierEvidence?.path !== record.evidence.path || earlierEvidence.sha256 !== record.evidence.sha256) return false;
+
+  const rawRoot = `https://raw.githubusercontent.com/${repository}/${revision}/`;
+  const blobRoot = `https://github.com/${repository}/blob/${revision}/`;
+  const assetPath = image.path?.split('/').map(encodeURIComponent).join('/');
+  return document.url === cover.sourceUrl && document.commit === revision &&
+    document.httpStatus === cover.httpStatus && document.observedAt === cover.observedAt &&
+    hasRetainedFile(retained, [document.url, document.rawUrl], document.sha256, document.gitBlobSha, true) &&
+    image.commit === revision && isGithubImagePath(assetPath, true) &&
+    image.publication === blobRoot + assetPath && image.url === rawRoot + assetPath &&
+    /^[a-f0-9]{40}$/.test(image.gitBlobSha) &&
+    image.httpStatus === cover.imageHttpStatus && image.observedAt === cover.imageObservedAt &&
+    image.width === cover.width && image.height === cover.height;
+}
+
 async function matchesProjectPublication(cover, record) {
   const evidence=await readEvidence(cover.previewEvidence,resourceRoot);
   const source=evidence.sources.find(row=>row.publication===record.url);
@@ -1025,6 +1048,7 @@ async function matchesProjectPublication(cover, record) {
 
   if (cover.sourceKind==='pinned-gallery-image') return matchesPinnedGalleryImage(cover,record,source);
   if (cover.sourceKind==='direct-artwork-file') return matchesDirectArtworkFile(cover,record,source);
+  if (cover.sourceKind==='pinned-interactive-artwork') return matchesPinnedInteractiveArtwork(cover,record,source,evidence);
   if (cover.sourceKind==='pixiv-publisher-preview') return matchesPixivPublisherPreview(cover,record,source);
   if (cover.sourceKind==='weekly-editorial-image') {
     const weekly='https://weekly.xn--pssy23gqgbz2d718b.com';
@@ -1678,7 +1702,7 @@ for (const cover of uploadCovers.projectExternalPreviews) {
     }
   } else if (personaAvatar || sourceArtwork || weeklyEditorialCover || ['itch-page','github-readme-image','github-release-image','creator-published-demo','creator-article-cover',
       'creator-published-opening-artwork','host-published-idle-animation','github-linked-theme-preview','upstream-model-cover',
-      'indexed-archive-sticker','pinned-project-artwork','generated-project-artwork','bilibili-toy-icon'].includes(cover.sourceKind)) {
+      'indexed-archive-sticker','pinned-project-artwork','pinned-interactive-artwork','generated-project-artwork','bilibili-toy-icon'].includes(cover.sourceKind)) {
     if (!await matchesProjectPublication(cover,record)) {
       throw new Error('Project preview differs from its retained publication: '+cover.publication);
     }

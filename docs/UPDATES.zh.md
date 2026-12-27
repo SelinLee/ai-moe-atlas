@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-27 · 《硅谷乐园》头像与三条原创短片
+
+为鸭朔也的《狂扁小模型 · 硅谷乐园》加上鲸鲸像素头像的原图入口。核对了 720 × 672 的矢量画布、固定提交和 SHA-256。作者在图件说明中为鲸鲸改绘标注 CC BY-NC-SA 4.0，保留上善无形原设、ZipZipPipe 女仆造型和鸭朔也游戏改绘的署名。[互动条目](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#truthenforcer-silicon-valley-park) · [逐件核验](../content/research/2026-12-27/silicon-valley-park-whale-portrait.json)
+
+收录 Selin-Lee 的《大肥鱼发明了新菜名，GPT发明了新支付方式》《搭讪大肥鱼后，扭头就走》和《GPT最懂怎么买衣服》，逐条核对公开投稿、1920 × 1080 原封面与累计点赞。前两条关联 Drew Talbert 和市井小徒的灵感原作。本轮无到期复查，全榜增至 3,073 条。[原投稿与点赞记录](../content/research/2026-12-27/bilibili-cumulative-likes-december-27-selin-lee-uploads.json)
+
 ### 2026-12-27 · 桌宠原图、旧封面与点赞复查
 
 为 ShiZhenan98 的蓝色大肥鱼桌宠补上作者发布的 23232 × 1914 动作图集。核对固定版文件、SHA-256 和作者在说明中对原创图件的署名。图件可从作者仓库打开，转载条件仍待核。其余五个项目暂未查到单独发布的封面。[桌宠图集与核验](../content/research/2026-12-27/pinned-project-cover-review.json)

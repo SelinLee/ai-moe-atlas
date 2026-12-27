@@ -58686,6 +58686,60 @@
       "format": "jpeg",
       "bytes": 120693,
       "sha256": "fa140905f3b0799cbdb6fb06a8095c2393c695cdcc9d43174c7e56a6b863b194"
+    },
+    {
+      "publication": "https://www.bilibili.com/video/BV1B3S3zMEHi/",
+      "bvid": "BV1B3S3zMEHi",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1B3S3zMEHi",
+      "observedAt": "2026-12-27T03:40:34.959Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "大肥鱼发明了新菜名，GPT发明了新支付方式",
+      "publisher": "Selin-Lee",
+      "publisherId": 3706970263521942,
+      "pubdate": 1798250400,
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/180958676bf0669dd63ae282acbd45be87934847.jpg",
+      "imageObservedAt": "2026-12-27T03:40:35.320Z",
+      "sha256": "69dc2aa3e0cf36e4e67bc1643b4ffd47179e68030fd87effff5fabdf105bb94c",
+      "bytes": 436984,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "publication": "https://www.bilibili.com/video/BV1vkUQzLERG/",
+      "bvid": "BV1vkUQzLERG",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vkUQzLERG",
+      "observedAt": "2026-12-27T03:40:36.558Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "搭讪大肥鱼后，扭头就走",
+      "publisher": "Selin-Lee",
+      "publisherId": 3706970263521942,
+      "pubdate": 1798077600,
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/5be179d6ddf06f65374b50b2ece7be8bdc2e67d5.jpg",
+      "imageObservedAt": "2026-12-27T03:40:36.769Z",
+      "sha256": "2b11505732f11a95791611a295ac427c2a6fce7dfdd7652fcd111f09704b5217",
+      "bytes": 361642,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "publication": "https://www.bilibili.com/video/BV16XSwzEEGG/",
+      "bvid": "BV16XSwzEEGG",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV16XSwzEEGG",
+      "observedAt": "2026-12-27T03:40:38.030Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "GPT最懂怎么买衣服",
+      "publisher": "Selin-Lee",
+      "publisherId": 3706970263521942,
+      "pubdate": 1797904800,
+      "imageUrl": "https://i1.hdslb.com/bfs/archive/ab62874f93588faa330ad114cc1ed17b8762adfd.jpg",
+      "imageObservedAt": "2026-12-27T03:40:38.539Z",
+      "sha256": "e550757f5038cbc15e81ff230fe4647d79c3097c8906d681fd99332a73799c03",
+      "bytes": 437105,
+      "width": 1920,
+      "height": 1080
     }
   ],
   "pending": [
@@ -77257,6 +77311,29 @@
       "previewEvidence": {
         "path": "content/research/2026-12-27/pinned-project-cover-review.json",
         "sha256": "061a180573f91cf8869b895cf262a87d231c582b80455dc60c43dc28adadf9f3",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "publication": "https://truthenforcer114514.github.io/silicon-valley-park/",
+      "sourceKind": "pinned-interactive-artwork",
+      "sourceRole": "artwork-terms",
+      "sourceUrl": "https://github.com/TruthEnforcer114514/silicon-valley-park/blob/c594ea9ac96b9e560bae2156e916423ef3bba4ee/park-source/ASSETS.md",
+      "publisher": "鸭朔也",
+      "title": "硅谷乐园 · 鲸鲸像素头像",
+      "observedAt": "2026-12-27T03:38:57.619Z",
+      "httpStatus": 200,
+      "sourceSha256": "a2ac13e492fe636c2de1376314d2b320ab382105261721dc9a816132c4c51ee3",
+      "imageUrl": "https://raw.githubusercontent.com/TruthEnforcer114514/silicon-valley-park/c594ea9ac96b9e560bae2156e916423ef3bba4ee/park-source/art/ui/portrait-1.svg",
+      "imageObservedAt": "2026-12-27T03:39:51.282Z",
+      "imageHttpStatus": 200,
+      "sha256": "2c6544843f225be67fc6c14078511e97e5019c63511fcdee286215495541407b",
+      "bytes": 108272,
+      "width": 720,
+      "height": 672,
+      "previewEvidence": {
+        "path": "content/research/2026-12-27/silicon-valley-park-whale-portrait.json",
+        "sha256": "2798839ec1b9065966b3b825e4428bc54d1b7dac1b60584a18522a58d7a0af26",
         "kind": "browser-metadata-extract"
       }
     }

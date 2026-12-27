@@ -84,6 +84,7 @@ const projectPreviewLabels = {
   'upstream-model-cover': 'upstreamModelCover',
   'indexed-archive-sticker': 'archiveImage',
   'pinned-project-artwork': 'sourceArtwork',
+  'pinned-interactive-artwork': 'sourceArtwork',
   'generated-project-artwork': 'generatedArt',
 } as const;
 

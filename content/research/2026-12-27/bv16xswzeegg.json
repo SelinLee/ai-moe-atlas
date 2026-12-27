@@ -1,0 +1,32 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV16XSwzEEGG/",
+  "bvid": "BV16XSwzEEGG",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV16XSwzEEGG",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T03:40:38.030Z",
+  "sourceSha256": "349d19d77e1899738cf6b4f35b3bec527c8cc9a36b490f7433c13451c5a69848",
+  "descriptionSha256": "e13cd25a491b2ce64a2ce054d52be8d5500d64d792795794345ffe1683161d55",
+  "metadata": {
+    "bvid": "BV16XSwzEEGG",
+    "title": "GPT最懂怎么买衣服",
+    "pubdate": 1797904800,
+    "duration": 33,
+    "owner": {
+      "mid": 3706970263521942,
+      "name": "Selin-Lee"
+    }
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/ab62874f93588faa330ad114cc1ed17b8762adfd.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T03:40:38.539Z",
+    "sha256": "e550757f5038cbc15e81ff230fe4647d79c3097c8906d681fd99332a73799c03",
+    "bytes": 437105,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "scope": "The uploader identity, title, posting time, cover, and official cumulative likes were checked by exact Bilibili ID. Inspiration is retained where the uploader cites it and the associated public source can be verified."
+}

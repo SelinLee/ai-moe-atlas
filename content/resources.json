@@ -248752,6 +248752,11 @@
           "role": "artist-terms",
           "title": "甶丶 · 版权与授权.md",
           "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/20462db1cb92700aa08239ce5a286f254ce1e4e9/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md"
+        },
+        {
+          "role": "creator-portrait",
+          "title": "鲸鲸 / Whale Girl / クジラ娘 · 鸭朔也",
+          "url": "https://github.com/TruthEnforcer114514/silicon-valley-park/blob/c594ea9ac96b9e560bae2156e916423ef3bba4ee/park-source/art/ui/portrait-1.svg"
         }
       ],
       "verification": {
@@ -258702,6 +258707,193 @@
         "attemptedAt": "2026-12-26T11:57:41.641Z",
         "httpStatus": 200,
         "scope": "Matched both dated editions, seven complete PNG files, decoded dimensions and the author’s artwork license to the pinned repository."
+      }
+    },
+    {
+      "id": "bv1b3s3zmehi",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "Selin-Lee",
+      "url": "https://www.bilibili.com/video/BV1B3S3zMEHi/",
+      "bvid": "BV1B3S3zMEHi",
+      "title": {
+        "zh": "大肥鱼发明了新菜名，GPT发明了新支付方式",
+        "en": "Fat Fish Renames the Menu, and GPT Reinvents Payment",
+        "ja": "大肥魚が料理を改名、GPT が支払い方を発明"
+      },
+      "sourceTitle": "大肥鱼发明了新菜名，GPT发明了新支付方式",
+      "summary": {
+        "zh": "大肥鱼给汉堡和啤酒起了新名字，GPT 结账时也换了说法。投稿注明灵感来自 Drew Talbert 的《Handhelds》。",
+        "en": "Fat Fish gives the burger and beer new names, and GPT responds in kind at checkout. The upload credits Drew Talbert’s Handhelds as inspiration.",
+        "ja": "大肥魚がバーガーとビールに新しい名前をつけると、GPT も会計で言い方を変える。投稿は Drew Talbert の「Handhelds」を着想元として挙げている。"
+      },
+      "rights": {
+        "zh": "原投稿和封面由 Selin-Lee 发布。二创引用与素材复用条件以对应权利人说明为准。",
+        "en": "Selin-Lee published the upload and its cover. The terms of the respective rights holders apply to references and reuse.",
+        "ja": "元投稿とカバーは Selin-Lee による公開。参照作品と素材の再利用には、それぞれの権利者の条件が適用される。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": "2026-12-26",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-26T02:00:00.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-27/bv1b3s3zmehi.json",
+        "sha256": "b4ebe6bd83f3ad1b7f55f14279d349bcf8f7b027a8c671eca76527593105541e",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-27T03:40:34.959Z",
+        "httpStatus": 200,
+        "scope": "Bilibili returned the creator, publication, cumulative likes and the declared cover for this BV ID."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "Selin-Lee · Bilibili",
+          "url": "https://space.bilibili.com/3706970263521942"
+        },
+        {
+          "role": "uploader-cited-inspiration",
+          "title": "Drew Talbert · Handhelds",
+          "url": "https://www.youtube.com/shorts/F9hcH6NeEBo"
+        }
+      ],
+      "likes": {
+        "count": 4,
+        "observedAt": "2026-12-27T03:40:34.959Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1B3S3zMEHi",
+        "evidence": {
+          "path": "content/research/2026-12-27/bilibili-cumulative-likes-december-27-selin-lee-uploads.json",
+          "sha256": "69936b6ff064ce4d5ce679652ee832151bfe09791d190d861803e63af6af0627",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1vkuqzlerg",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "Selin-Lee",
+      "url": "https://www.bilibili.com/video/BV1vkUQzLERG/",
+      "bvid": "BV1vkUQzLERG",
+      "title": {
+        "zh": "搭讪大肥鱼后，扭头就走",
+        "en": "He Chats Up Fat Fish, Then Walks Away",
+        "ja": "大肥魚に声をかけて、そのまま立ち去る"
+      },
+      "sourceTitle": "搭讪大肥鱼后，扭头就走",
+      "summary": {
+        "zh": "有人问大肥鱼有没有男朋友，她还没来得及回答，对方就转身离开。投稿注明灵感来自市井小徒的街头短片。",
+        "en": "Someone asks if Fat Fish has a boyfriend and walks away before she can answer. The upload credits a street sketch by 市井小徒.",
+        "ja": "恋人がいるか聞かれた大肥魚。答える間もなく相手は立ち去ってしまう。投稿は市井小徒の街頭コントを着想元として挙げている。"
+      },
+      "rights": {
+        "zh": "原投稿和封面由 Selin-Lee 发布。二创引用与素材复用条件以对应权利人说明为准。",
+        "en": "Selin-Lee published the upload and its cover. The terms of the respective rights holders apply to references and reuse.",
+        "ja": "元投稿とカバーは Selin-Lee による公開。参照作品と素材の再利用には、それぞれの権利者の条件が適用される。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": "2026-12-24",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-24T02:00:00.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-27/bv1vkuqzlerg.json",
+        "sha256": "559a9fc6233d39ab4e7c8a2c7fe40ec5040c37d4281274df79e8d55c75277ddd",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-27T03:40:36.558Z",
+        "httpStatus": 200,
+        "scope": "Bilibili returned the creator, publication, cumulative likes and the declared cover for this BV ID."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "Selin-Lee · Bilibili",
+          "url": "https://space.bilibili.com/3706970263521942"
+        },
+        {
+          "role": "uploader-cited-inspiration",
+          "title": "市井小徒 · 街头搭讪神反转 问完扭头就走",
+          "url": "https://www.bilibili.com/video/BV1oU1xzeEgw/"
+        }
+      ],
+      "likes": {
+        "count": 1,
+        "observedAt": "2026-12-27T03:40:36.558Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vkUQzLERG",
+        "evidence": {
+          "path": "content/research/2026-12-27/bilibili-cumulative-likes-december-27-selin-lee-uploads.json",
+          "sha256": "69936b6ff064ce4d5ce679652ee832151bfe09791d190d861803e63af6af0627",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv16xswzeegg",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "Selin-Lee",
+      "url": "https://www.bilibili.com/video/BV16XSwzEEGG/",
+      "bvid": "BV16XSwzEEGG",
+      "title": {
+        "zh": "GPT最懂怎么买衣服",
+        "en": "GPT Knows How to Shop for Clothes",
+        "ja": "服の買い方なら GPT が一番詳しい"
+      },
+      "sourceTitle": "GPT最懂怎么买衣服",
+      "summary": {
+        "zh": "裤子和夹克各卖一百。GPT 提出用裤子换夹克，Claude 还在按计算器。",
+        "en": "The trousers and jacket each cost 100. GPT proposes a swap while Claude is still working the calculator.",
+        "ja": "ズボンとジャケットはどちらも100。GPT が交換を提案し、Claude はまだ電卓をたたいている。"
+      },
+      "rights": {
+        "zh": "原投稿和封面由 Selin-Lee 发布。二创引用与素材复用条件以对应权利人说明为准。",
+        "en": "Selin-Lee published the upload and its cover. The terms of the respective rights holders apply to references and reuse.",
+        "ja": "元投稿とカバーは Selin-Lee による公開。参照作品と素材の再利用には、それぞれの権利者の条件が適用される。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": "2026-12-22",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-22T02:00:00.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-27/bv16xswzeegg.json",
+        "sha256": "c99cbba2b41af0a69ce6e8b16cba29e50cef313e71af288a59d6e7df775c98ba",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "bilibili-view-api-via-isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-27T03:40:38.030Z",
+        "httpStatus": 200,
+        "scope": "Bilibili returned the creator, publication, cumulative likes and the declared cover for this BV ID."
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "Selin-Lee · Bilibili",
+          "url": "https://space.bilibili.com/3706970263521942"
+        }
+      ],
+      "likes": {
+        "count": 0,
+        "observedAt": "2026-12-27T03:40:38.030Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV16XSwzEEGG",
+        "evidence": {
+          "path": "content/research/2026-12-27/bilibili-cumulative-likes-december-27-selin-lee-uploads.json",
+          "sha256": "69936b6ff064ce4d5ce679652ee832151bfe09791d190d861803e63af6af0627",
+          "kind": "browser-metadata-extract"
+        }
       }
     }
   ],
