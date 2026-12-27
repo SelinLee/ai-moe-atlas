@@ -4,6 +4,10 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-27 · NotebookLM 两位已有角色的原帖和配图
+
+把あっきーたん的读书女仆「のとちゃん」原帖接入出处目录，核对文章原封面和两张单人图、两张班级合照的尺寸及 SHA-256。せんぴび的「の～とん」增加四人编辑会议的原文入口，文中四处角色配图都与首发图字节一致。转载、头像制作和再分发许可待核。点赞榜本轮无到期项。 [のとちゃん原设](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#akky-notebooklm-noto-chan-original) · [の～とん后续](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#senpibi-nooton-four-person-editorial) · [のとちゃん核验记录](../content/research/2026-12-27/akky-noto-chan-original-publication.json) · [の～とん核验记录](../content/research/2026-12-27/senpibi-nooton-four-person-editorial.json)
+
 ### 2026-12-27 · 水原镜的模型配布与 Claude 娘桌宠手绘版
 
 补收水原镜的 Warudo 创意工坊和 BOOTH 配布页。核对工坊条目、作者、发布时间和 800 × 800 原封面，BOOTH 封面也附文件哈希。BOOTH 将 Warudo、VRChat v1.1 和已迁到 B 站的 VRM 分列；作者公布的 VRChat 头像入口本轮返回 403。 [Warudo 工坊](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#mizuhara-fat-fish-warudo-workshop) · [BOOTH 配布](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#mizuhara-fat-fish-booth-distribution)

@@ -4,6 +4,10 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-27 · NotebookLM の既収録キャラクター2件の原記事と画像
+
+あっきーたんの「のとちゃん」原案記事を掲載。カバー、単独の2点、集合画2点の寸法と SHA-256 を確認した。せんぴびの「の～とん」には4人の編集会議の記事を追加。本文の4箇所のイラストは初出の画像と同じファイル。転載、アイコン作成、再配布の許諾は確認待ち。今回はいいね数の再確認期限に達した投稿なし。 [のとちゃん原案](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#akky-notebooklm-noto-chan-original) · [の～とんの続編](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#senpibi-nooton-four-person-editorial) · [のとちゃんの確認記録](../content/research/2026-12-27/akky-noto-chan-original-publication.json) · [の～とんの確認記録](../content/research/2026-12-27/senpibi-nooton-four-person-editorial.json)
+
 ### 2026-12-27 · 水原鏡のモデル配布と Claude 娘デスクトップペットの手描き版
 
 水原鏡の Warudo ワークショップと BOOTH 配布を追加しました。ワークショップの項目、作者、公開時刻、800 × 800 のカバーを確認し、BOOTH の画像ハッシュも記録しました。BOOTH は Warudo、VRChat v1.1、Bilibili に移った VRM を区別しています。作者が公開したアバター URL は今回 HTTP 403 を返しました。 [Warudo ワークショップ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#mizuhara-fat-fish-warudo-workshop) · [BOOTH 配布](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#mizuhara-fat-fish-booth-distribution)

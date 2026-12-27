@@ -4,6 +4,10 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-27 · Original posts and illustrations for two existing NotebookLM characters
+
+Added あっきーたん’s original Noto-chan post to the source directory and verified the dimensions and SHA-256 of its cover, two solo portraits and two class scenes. Added せんぴび’s four-person editorial meeting with Nōton. The credited portrait at all four positions matches the original file. Permission for republication, avatar crops and redistribution remains unconfirmed. No like counts were due for review. [Noto-chan’s original post](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#akky-notebooklm-noto-chan-original) · [Nōton’s follow-up](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#senpibi-nooton-four-person-editorial) · [Noto-chan evidence](../content/research/2026-12-27/akky-noto-chan-original-publication.json) · [Nōton evidence](../content/research/2026-12-27/senpibi-nooton-four-person-editorial.json)
+
 ### 2026-12-27 · Mizuhara’s model releases and Claude Girl’s hand-drawn desktop pet
 
 Added Mizuhara’s Warudo Workshop and BOOTH listings. Verified the Workshop item, uploader, publication time and 800 × 800 cover, and retained the BOOTH image hash. BOOTH distinguishes Warudo, VRChat v1.1 and the VRM release that moved to Bilibili. The avatar URL listed by the artist returned HTTP 403. [Warudo Workshop](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#mizuhara-fat-fish-warudo-workshop) · [BOOTH listing](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#mizuhara-fat-fish-booth-distribution)

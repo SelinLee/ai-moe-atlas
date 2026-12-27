@@ -9,6 +9,133 @@
   },
   "records": [
     {
+      "category": "sources",
+      "id": "akky-notebooklm-noto-chan-original",
+      "url": "https://note.com/calm_prawn8319/n/n14d047c28437",
+      "title": {
+        "zh": "あっきーたん · NotebookLM 读书女仆のとちゃん原设",
+        "en": "あっきーたん · Noto-chan, the NotebookLM Reading Maid",
+        "ja": "あっきーたん · NotebookLM 読書メイド「のとちゃん」原案"
+      },
+      "sourceTitle": "AIを同じクラスのJKに例えたら、使い分けが一瞬で分かった件",
+      "publisher": "あっきーたん🌻🌴｜AI×推し活×教育のクリエイター",
+      "publicationDate": "2026-03-23",
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "あっきーたん🌻🌴｜AI×推し活×教育のクリエイター",
+          "url": "https://note.com/calm_prawn8319"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "のとちゃん · 14 · イラスト版",
+          "url": "https://assets.st-note.com/production/uploads/images/261343864/picture_pc_bdbfd43730019c7d80dc5e25d2a8c3bb.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "のとちゃん · 15 · 実写風",
+          "url": "https://assets.st-note.com/production/uploads/images/261343869/picture_pc_aedff2b86225a8f9ba086548123a04dc.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "のとちゃん · 16 · 集合イラスト",
+          "url": "https://assets.st-note.com/production/uploads/images/261343950/picture_pc_da85fd3b327176f42ae8da10ae626e86.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "のとちゃん · 17 · 集合写真風",
+          "url": "https://assets.st-note.com/production/uploads/images/261343948/picture_pc_98e7cab3b04186a51f37bb4fe474ebd8.png"
+        },
+        {
+          "role": "related-character-edition",
+          "title": "せんぴび · の～とん",
+          "url": "https://cent-p2b2.hatenablog.com/entry/2026/07/11/043612"
+        }
+      ],
+      "summary": {
+        "zh": "作者把七种 AI 工具写成同班同学。NotebookLM 的「のとちゃん」是广播部的读书女仆，负责读资料和做音频摘要。正文第 14 至 17 图包括两个单人版本和两张班级合照。",
+        "en": "The author casts seven AI tools as classmates. NotebookLM’s Noto-chan is a bookish maid who turns documents into audio summaries in the broadcasting club. Figures 14–17 include two solo versions and two class portraits.",
+        "ja": "7つの AI を同じクラスの生徒に見立てた記事。NotebookLM の「のとちゃん」は放送部の読書メイドで、資料を読んで音声要約を作る。本文14～17枚目は単独の2点と集合画2点。"
+      },
+      "rights": {
+        "zh": "作者说明角色图由 Nano Banana 生成。目录提供原帖、原封面和正文配图的外链。图片转载、头像制作与再分发许可待核。",
+        "en": "The author credits Nano Banana for the character images. The directory links the original post, cover and article images. Permission for republication, avatar crops and redistribution remains unconfirmed.",
+        "ja": "作者はキャラクター画像に Nano Banana を使用したと説明。原記事、カバー、本文画像へ案内する。転載、アイコン作成、再配布の許諾は確認待ち。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDateBasis": "note-publication-time",
+      "evidence": {
+        "path": "content/research/2026-12-27/akky-noto-chan-original-publication.json",
+        "sha256": "373264e9bcc263720254bad5453c01bf83889d97cecf743cf75d141dc95ec904",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-27T09:23:11.847Z",
+        "httpStatus": 200,
+        "scope": "Matched the author, timestamp, cover and four figure links from the public article. All four figures retain their prior SHA-256. The two class scenes are contextual images with no character position identified."
+      }
+    },
+    {
+      "category": "sources",
+      "id": "senpibi-nooton-four-person-editorial",
+      "url": "https://cent-p2b2.hatenablog.com/entry/2026/07/12/060200",
+      "title": {
+        "zh": "せんぴび · の～とん加入后的四人编辑会议",
+        "en": "せんぴび · The Four-Person Editorial Meeting with Nōton",
+        "ja": "せんぴび · の～とんが参加した4人の編集会議"
+      },
+      "sourceTitle": "AIと４人でブログ記事を作ってみた",
+      "publisher": "せんぴび",
+      "publicationDate": "2026-07-12",
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "せんぴび",
+          "url": "https://cent-p2b2.hatenablog.com/"
+        },
+        {
+          "role": "creator-original-publication",
+          "title": "せんぴび · の～とん",
+          "url": "https://cent-p2b2.hatenablog.com/entry/2026/07/11/043612"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "の～とん · 833 × 833",
+          "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cent-p2b2/20260711/20260711041724.png"
+        }
+      ],
+      "summary": {
+        "zh": "作者的第 3 篇开发笔记说明四人小组的分工。の～とん负责从 PDF 提取数据和摘要。文中四次出现的署名头像与首次发表的 833 × 833 图件字节一致。",
+        "en": "The author’s third development note describes the four-person editorial team. Nōton extracts figures and summarizes PDFs. The credited portrait appears four times and matches the 833 × 833 file from the original publication.",
+        "ja": "開発ノート第3回では4人の役割を紹介。の～とんは PDF から数値を拾い、要点をまとめる。本文の4箇所に登場する同名イラストは初出の833 × 833の画像と同じファイル。"
+      },
+      "rights": {
+        "zh": "图鉴链接作者正文配图，并保留其首次发布的出处。转载、头像制作和再分发许可待核。",
+        "en": "The atlas links the illustration used in the article and its first publication. Permission for republication, avatar crops and redistribution remains unconfirmed.",
+        "ja": "本文イラストと初出の両方へ案内する。転載、アイコン作成、再配布の許諾は確認待ち。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDateBasis": "visible-page-date",
+      "evidence": {
+        "path": "content/research/2026-12-27/senpibi-nooton-four-person-editorial.json",
+        "sha256": "9a9b17a52828824672d4990c218d6859864c3eb85e240483d94848cafe7f4826",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-27T09:22:16.922Z",
+        "httpStatus": 200,
+        "scope": "The author labels the image の～とん four times in the article. All four declarations serve the same SHA-256 as the creator’s July 11 first publication."
+      }
+    },
+    {
       "id": "zipzippipe-updates",
       "category": "sources",
       "title": {
