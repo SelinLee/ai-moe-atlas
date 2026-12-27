@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-27 · Figures from 14 comic posts and four creator publications
+
+Added 127 verified figures in publication order from Tsukuyomi Academy volumes 2–9 and four side stories, Yoshida’s Christmas comic and Happy Pond episode 1. Each link opens the publisher’s image and has a record of the dimensions and SHA-256. Separate display, republication and adaptation terms await confirmation. [Tsukuyomi Academy, vol. 2](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#links-lt-tsukuyomi-02) · [Yoshida’s Christmas comic](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#kawamura-yoshida-chibi-automated-christmas)
+
+Added Kawamura’s trio design comparison, figurine-style outfit comparison and year in review, plus the Monday Bar Christmas special published by りんくす. All four link to their creator covers and original posts. The Kawamura posts connect to the trio’s character guide and their Oshi-niwa story entries. The likes chart has 3,099 entries and 42 pending. No scheduled reviews were due. [Yoshida’s trio comparison](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#kawamura-yoshida-trio-male-design-comparison) · [Monday Bar](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#links-lt-monday-bar-christmas-gift)
+
 ### 2026-12-27 · Wedding set cover, Seedance portrait and CodexPet Nest
 
 Linked the blue whale wedding dress to the AI Girls Wedding Set. The archive’s 1024 × 1024 PNG matches the GitHub submission byte for byte. The archive credits 秦天柱 and marks reuse terms as unknown. This is the only submission file with an exact match in the current archive manifest. [Wedding set](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#qin-tianzhu-wedding-ai-girls) · [Original file verification](../content/research/2026-12-27/qin-tianzhu-whale-wedding-archive.json)

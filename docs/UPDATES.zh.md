@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-27 · 14 篇漫画的正文图件与四份作者发布
+
+补齐《月咏学园》第 2–9 辑及四篇番外、吉田圣诞篇和《幸福池塘》第 1 话的正文插图入口。共核对 127 张，从作者原帖按顺序链接，记录图件尺寸与 SHA-256。独立展示、转载和改编的条件仍待逐件确认。[《月咏学园》第 2 辑](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#links-lt-tsukuyomi-02) · [吉田圣诞篇](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-yoshida-chibi-automated-christmas)
+
+收录カワムラ的三剑客造型对照、手办风插画对照和年度回顾，以及りんくす发布的《Monday 酒吧》圣诞特别篇。四篇均附作者封面和原帖，前 3 篇串回吉田三剑客设定及对应的《推し庭》入口。完整点赞榜有 3,099 条，42 条待核，本轮无到期复查。[吉田三剑客造型对照](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#kawamura-yoshida-trio-male-design-comparison) · [Monday 酒吧](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#links-lt-monday-bar-christmas-gift)
+
 ### 2026-12-27 · 婚纱图集封面、Seedance 原图与 CodexPet Nest
 
 《婚纱 AI 娘》接入深蓝鲸婚纱原图。档案站的 1024 × 1024 PNG 与 GitHub 投稿附件逐字节一致。档案页署名秦天柱，标注使用许可未注明。本次清单只有这一张和投稿原件精确匹配。[婚纱图集](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#qin-tianzhu-wedding-ai-girls) · [原图校验](../content/research/2026-12-27/qin-tianzhu-whale-wedding-archive.json)

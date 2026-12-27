@@ -224,6 +224,22 @@ for (const cover of uploadCovers.noteCovers) {
       throw new Error('Note.com responsive cover differs from retained browser observations: '+cover.publication);
     }
   }
+  if (observation.figureReview) {
+    const review=observation.figureReview;
+    const figures=new Map(review.figures.map(figure => [figure.url,figure]));
+    const links=record.relations.filter(link => link.role==='creator-original-file');
+    if (review.publication!==record.url || review.canonical!==record.url || review.publicationHttpStatus!==200 ||
+        !digestPattern.test(review.publicationHtmlSha256) || !Number.isFinite(Date.parse(review.publicationObservedAt)) ||
+        !links.length || links.some(link => {
+          const figure=figures.get(link.url);
+          return !figure || !noteFigureImage.test(figure.url) || figure.publishedUrl?.split('?')[0]!==figure.url ||
+            figure.httpStatus!==200 || !digestPattern.test(figure.sha256) ||
+            ![figure.width,figure.height,figure.bytes].every(value => Number.isSafeInteger(value) && value>0) ||
+            !(Date.parse(figure.observedAt)>=Date.parse(review.publicationObservedAt));
+        })) {
+      throw new Error('Note.com figure links differ from the retained original publication: '+cover.publication);
+    }
+  }
   coverPublications.add(cover.publication);
 }
 for (const record of resources.records) {

@@ -4,6 +4,12 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-27 · 漫画14記事の本文画像と作者記事4件
+
+『月詠学園』第2〜9回と番外編4本、ヨシダのクリスマス漫画、『しあわせ池』第1話の本文画像127枚を原文の順にリンクした。画像の寸法と SHA-256 を記録。画像の個別掲載・転載・改変の条件は作品ごとに確認が必要。[月詠学園 第2回](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#links-lt-tsukuyomi-02) · [ヨシダのクリスマス漫画](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-yoshida-chibi-automated-christmas)
+
+カワムラの三銃士の描き分け、フィギュア風の衣装比較、年末の作品回顧と、りんくすが公開した『Mondayバー』のクリスマス特別編を収録。元記事とカバーを掲載し、カワムラの3記事は三銃士の紹介と対応する「推し庭」に紐付けた。「いいね」は3,099件、確認待ちは42件。今回の定期確認の対象はなかった。[三銃士の描き分け](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#kawamura-yoshida-trio-male-design-comparison) · [Mondayバー](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#links-lt-monday-bar-christmas-gift)
+
 ### 2026-12-27 · 婚礼イラスト集のカバー、Seedanceの原画、CodexPet Nest
 
 AI 娘の婚礼イラスト集に深海のクジラのウェディングドレスをリンクした。アーカイブの 1024 × 1024 PNG は GitHub の投稿添付とバイト単位で一致。秦天柱のクレジットがあり、利用許可は未記載。現在のアーカイブ一覧で投稿原本と一致したのはこの1枚だった。[婚礼イラスト集](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#qin-tianzhu-wedding-ai-girls) · [原本の照合記録](../content/research/2026-12-27/qin-tianzhu-whale-wedding-archive.json)

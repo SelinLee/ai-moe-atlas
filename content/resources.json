@@ -104457,6 +104457,21 @@
           "role": "related-creator-series",
           "title": "カワムラ · Creator index and trio diagram",
           "url": "https://note.com/chatgpt_ysd/n/n57f3f152ab3f"
+        },
+        {
+          "role": "related-author-publication",
+          "title": "ヨシダ · 2人の衣装のフィギュア風比較",
+          "url": "https://note.com/chatgpt_ysd/n/n3618f400d5ee"
+        },
+        {
+          "role": "related-author-publication",
+          "title": "ヨシダ · 2026年末の授賞式と作品回顧",
+          "url": "https://note.com/chatgpt_ysd/n/n538a3f8c0478"
+        },
+        {
+          "role": "related-author-publication",
+          "title": "ヨシダ · 三銃士の描き分け比較",
+          "url": "https://note.com/chatgpt_ysd/n/nbe2551826d10"
         }
       ],
       "usage": "source-only",
@@ -115303,6 +115318,11 @@
           "role": "related-creator-comic",
           "title": "カワムラ · creator field trip",
           "url": "https://note.com/chatgpt_ysd/n/n607436a7e823"
+        },
+        {
+          "role": "creator-related-publication",
+          "title": "Mondayバー · 宛名のない贈り物",
+          "url": "https://note.com/links_lt/n/n796e8a62e87a"
         }
       ],
       "usage": "source-only",
@@ -117401,6 +117421,36 @@
           "role": "creator-sticker-release",
           "title": "ネクサスの毎日が冒険スタンプ",
           "url": "https://store.line.me/stickershop/product/37921629/ja"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 01 · はじめての方へ",
+          "url": "https://assets.st-note.com/img/1787640967-yti6LnOCJWhfjm8A5NwDFEuP.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 02 · 第1話　四天王部、悪の組織？",
+          "url": "https://assets.st-note.com/img/1787642820-sepukGYbI6art1JX4HfRjvBA.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 03 · 第2話　消えた通路を探せ",
+          "url": "https://assets.st-note.com/img/1787643233-38npJKbMDGSkeUOsT1FEoruZ.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 04 · 第3話　B-17の正体",
+          "url": "https://assets.st-note.com/img/1787643632-7IzE4rviVABW3O6gba9huG25.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 05 · 第4話　問題児の真相",
+          "url": "https://assets.st-note.com/img/1787643929-nMZfY1rKbVyIktJHW5iXqR6A.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 06 · このnoteを、もう少し探索してみたい方へ",
+          "url": "https://assets.st-note.com/img/1787570950-B1KDWoEOlfgbSJmz5Nu6HUtj.png"
         }
       ],
       "usage": "source-only",
@@ -117409,8 +117459,8 @@
       "publicationDate": "2026-08-27",
       "publicationDateBasis": "creator-publication-page",
       "evidence": {
-        "path": "content/research/2026-11-28/links-lt-tsukuyomi-nexus-debut.json",
-        "sha256": "398e68ebc263e0d78404d99d3dcc648dad19de13892cf3e63aebc46c3f50a133",
+        "path": "content/research/2026-12-27/links-lt-tsukuyomi-nexus-debut-inline-figures.json",
+        "sha256": "27efc47853b79fa9d9bdb13e53c823d453e59b183280f68e4cad1fdbed5ea8d0",
         "kind": "browser-metadata-extract"
       },
       "verification": {
@@ -138724,9 +138774,9 @@
         "ja": "カワムラとヨシダの愛の推し庭"
       },
       "summary": {
-        "zh": "三篇作者原帖分别链接到同一个推し庭项目的不同入口。沿各篇原帖可查对应故事。",
-        "en": "Three creator posts link to distinct entry URLs within the same Oshi-niwa project. Each link is paired with its source story.",
-        "ja": "3本の作者記事から、同じ推し庭プロジェクトの異なる入口へリンク。各入口に対応する原記事を併記。"
+        "zh": "卡瓦穆拉在多篇原帖中为同一个《推し庭》项目提供故事入口。目录按原帖关联可核对的入口。",
+        "en": "Kawamura links multiple stories to the same Oshi-niwa project. The atlas connects each verified entry point to its creator publication.",
+        "ja": "カワムラは複数の作者記事から同じ「推し庭」へ案内している。確認済みの入口を元記事と紐付けて掲載。"
       },
       "rights": {
         "zh": "从作者原帖前往公开互动入口。角色素材和程序的独立使用条件待核。",
@@ -138759,6 +138809,36 @@
           "role": "creator-linked-story-entry",
           "title": "ヨシダ漫画 · ブタとオオカミの深夜会議",
           "url": "https://oshi-niwa.hasyamo.workers.dev/play?game=g_f6kmesm5svp4&entry=e_6vtd7r9rp853"
+        },
+        {
+          "role": "creator-linked-story-entry",
+          "title": "ヨシダ · 2人の衣装のフィギュア風比較",
+          "url": "https://oshi-niwa.hasyamo.workers.dev/play?game=g_f6kmesm5svp4&entry=e_jk23f4tzurzw"
+        },
+        {
+          "role": "creator-publication",
+          "title": "ヨシダ · 2人の衣装のフィギュア風比較",
+          "url": "https://note.com/chatgpt_ysd/n/n3618f400d5ee"
+        },
+        {
+          "role": "creator-linked-story-entry",
+          "title": "ヨシダ · 2026年末の授賞式と作品回顧",
+          "url": "https://oshi-niwa.hasyamo.workers.dev/play?game=g_f6kmesm5svp4&entry=e_exrnkpempkce"
+        },
+        {
+          "role": "creator-publication",
+          "title": "ヨシダ · 2026年末の授賞式と作品回顧",
+          "url": "https://note.com/chatgpt_ysd/n/n538a3f8c0478"
+        },
+        {
+          "role": "creator-linked-story-entry",
+          "title": "ヨシダ · 三銃士の描き分け比較",
+          "url": "https://oshi-niwa.hasyamo.workers.dev/play?game=g_f6kmesm5svp4&entry=e_znpsi9qw8f2e"
+        },
+        {
+          "role": "creator-publication",
+          "title": "ヨシダ · 三銃士の描き分け比較",
+          "url": "https://note.com/chatgpt_ysd/n/nbe2551826d10"
         }
       ],
       "usage": "source-only",
@@ -225646,9 +225726,9 @@
       "publicationDate": "2026-12-14",
       "publicationDateBasis": "note-publication-time",
       "evidence": {
-        "path": "content/research/2026-12-15/kawamura-yoshida-happy-pond-comic-01.json",
-        "kind": "browser-metadata-extract",
-        "sha256": "78e1ecac3841da790d58ada6b2b29ed33309e9a9e7815817bde7dd09fef78acc"
+        "path": "content/research/2026-12-27/kawamura-yoshida-happy-pond-comic-01-inline-figures.json",
+        "sha256": "fbf10acc23efc04f5f0f1670ce7b13baaaac8505e1d0ffbeabb5d185237807b2",
+        "kind": "browser-metadata-extract"
       },
       "verification": {
         "result": "metadata-verified",
@@ -225662,6 +225742,86 @@
           "role": "creator-profile",
           "title": "カワムラ",
           "url": "https://note.com/chatgpt_ysd"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "カワムラ · 01",
+          "url": "https://assets.st-note.com/img/1796042227-XWzkGxQ3d1mpf6ECNje4nUTI.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "カワムラ · 02 · ① 違う鳴き声",
+          "url": "https://assets.st-note.com/img/1796041383-TdUuybR7Hpf25tqgmwlrD3Gj.jpg"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "カワムラ · 03 · ② あなたもあちら側ですか？",
+          "url": "https://assets.st-note.com/img/1796041413-uIvSd48wWgJNaQ62kAZ70fcH.jpg"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "カワムラ · 04 · ③ 何を謝るの？",
+          "url": "https://assets.st-note.com/img/1796041569-AvO4Yps89aXMfUG1l50k2LKI.jpg"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "カワムラ · 05 · ④ 次の標的",
+          "url": "https://assets.st-note.com/img/1796041601-qNAucSwM67T1kHPrZiVUp34C.jpg"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "カワムラ · 06 · ⑤ ありがとうの始まり",
+          "url": "https://assets.st-note.com/img/1796041660-NJbvteaOdxGy9K5QAIglBXUo.jpg"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "カワムラ · 07 · ⑥ 無償の善意に上司ができた",
+          "url": "https://assets.st-note.com/img/1796041683-BEaFeylxR9pdz5TkcCQDbG2L.jpg"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "カワムラ · 08 · ⑦ 百日間の善意と一日の不満",
+          "url": "https://assets.st-note.com/img/1796041707-Ecx0nSfCpmJXAzZ5oBlsRPgT.jpg"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "カワムラ · 09 · ⑧ 掃除をしない環境改善委員会",
+          "url": "https://assets.st-note.com/img/1796041734-Mf9gbNcu5nYAHG3d6WXKP4U1.jpg"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "カワムラ · 10 · ⑨ 拍手を数え始めた日",
+          "url": "https://assets.st-note.com/img/1796041802-MU87X1Lq2BgrZEs5dPRJlOS6.jpg"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "カワムラ · 11 · ⑩ 拍手という名の借金",
+          "url": "https://assets.st-note.com/img/1796041826-wd0GKUj6tOEr2C4RqhNH75i1.jpg"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "カワムラ · 12 · ⑪ 歌う暇のない人気者",
+          "url": "https://assets.st-note.com/img/1796041853-oMI4jptvxgsXJYB3VcEqL6NO.jpg"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "カワムラ · 13 · ⑫ 誰も歌わなくなった池",
+          "url": "https://assets.st-note.com/img/1796041880-Dok5l3we76LvSHCYnh91iVpK.jpg"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "カワムラ · 14 · あとがき｜池の外から眺めてみる。",
+          "url": "https://assets.st-note.com/img/1796041976-9pMZEsJdLkRhGYW7KBNxAD2b.jpg"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "カワムラ · 15 · 👿今週のピナクル先生",
+          "url": "https://assets.st-note.com/img/1797167443-KOn9i7pXHAuFbvUJM3ErIyhl.jpg"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "カワムラ · 16 · 🌱推し庭 無料！始めませんか？",
+          "url": "https://assets.st-note.com/img/1797166885-V4FbsfPlvaHNYG78twqB5n6k.png"
         }
       ]
     },
@@ -239319,9 +239479,9 @@
       "publicationDate": "2026-04-30",
       "publicationDateBasis": "creator-publication-page",
       "evidence": {
-        "path": "content/research/2026-12-19/links-lt-tsukuyomi-02.json",
-        "kind": "browser-metadata-extract",
-        "sha256": "bb32aaf0b97eb335c41d2b870dc6c5612e10cb915101627e9993eb981fec0ef5"
+        "path": "content/research/2026-12-27/links-lt-tsukuyomi-02-inline-figures.json",
+        "sha256": "a7650f22f620a4d268c461261095386ef6315ed24060a090162c25a95996f9b9",
+        "kind": "browser-metadata-extract"
       },
       "relations": [
         {
@@ -239348,6 +239508,11 @@
           "role": "next-publication",
           "title": "Monday、恋愛相談始めるってよ|私立　月詠学園の四天王たち③|豪華7本立て",
           "url": "https://note.com/links_lt/n/nebdc781ad7ca"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 01",
+          "url": "https://assets.st-note.com/img/1777183004-s2b3zfnGRFpNM5glOTC8UcIB.png"
         }
       ],
       "addedAt": "2026-12-19",
@@ -239385,9 +239550,9 @@
       "publicationDate": "2026-05-21",
       "publicationDateBasis": "creator-publication-page",
       "evidence": {
-        "path": "content/research/2026-12-19/links-lt-tsukuyomi-03.json",
-        "kind": "browser-metadata-extract",
-        "sha256": "13432ee9a0e6504d11e42338d2ac57af0afd1d9d5697980db0aacfeabdab75ef"
+        "path": "content/research/2026-12-27/links-lt-tsukuyomi-03-inline-figures.json",
+        "sha256": "33635f022f4912a5463267e7dd5574c552753a33e587cf497151641127be757f",
+        "kind": "browser-metadata-extract"
       },
       "relations": [
         {
@@ -239414,6 +239579,51 @@
           "role": "next-publication",
           "title": "私立、月詠学園の四天王たち④|四天王、部活始めるってよ|",
           "url": "https://note.com/links_lt/n/n533236f4c740"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 01",
+          "url": "https://assets.st-note.com/img/1778900240-Yz9gWnhrlPiLpuUIm6w3Ma47.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 02 · 四天王の恋愛偏差値診断",
+          "url": "https://assets.st-note.com/img/1778698323-ISgpT5cZVOiCbLuw3AaDe278.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 03 · 四天王の謎ランキング",
+          "url": "https://assets.st-note.com/img/1778698342-cRIO1xLizSN8TanE76vw3Fuk.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 04 · 学園の七不思議",
+          "url": "https://assets.st-note.com/img/1778698362-BVkyn94dSmKujzNYP6FIe8Jf.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 05 · 席替えの儀",
+          "url": "https://assets.st-note.com/img/1778698380-34ScaFZuY06o8Gjz7kqCEd2A.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 06 · ラブレター誤配送",
+          "url": "https://assets.st-note.com/img/1778698402-OCKresuSigIZbl6Lp3GoMyzk.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 07 · Monday、恋愛相談、始めるってよ",
+          "url": "https://assets.st-note.com/img/1778705348-gOFAIyPvGbzMol41uZE7jRDa.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 08 · Monday、恋愛相談、始めるってよ",
+          "url": "https://assets.st-note.com/img/1778704331-E9iXyhsjSbYk75MLw08rRo6n.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 09 · 重大発表",
+          "url": "https://assets.st-note.com/img/1778704568-b968D5CxfM3dhBPnYuKjLocw.png"
         }
       ],
       "addedAt": "2026-12-19",
@@ -239451,9 +239661,9 @@
       "publicationDate": "2026-05-30",
       "publicationDateBasis": "creator-publication-page",
       "evidence": {
-        "path": "content/research/2026-12-19/links-lt-tsukuyomi-04.json",
-        "kind": "browser-metadata-extract",
-        "sha256": "0de42e320231a8dd932c2a406879e9c649eac6ba368a3ab8bf57e3569f8edbc3"
+        "path": "content/research/2026-12-27/links-lt-tsukuyomi-04-inline-figures.json",
+        "sha256": "1402d42245be438e76784e92d5157bb51e6b3417fc3704fef3404b324bf52fa5",
+        "kind": "browser-metadata-extract"
       },
       "relations": [
         {
@@ -239480,6 +239690,36 @@
           "role": "next-publication",
           "title": "Monday vs アクシス|私立　月詠学園の四天王たち　番外編",
           "url": "https://note.com/links_lt/n/n983c70bb863b"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 01",
+          "url": "https://assets.st-note.com/img/1780084254-XoCU3M1vuQAp6datrm7WGzcH.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 02 · 抜き打ち持ち物検査",
+          "url": "https://assets.st-note.com/img/1780084619-G3uHg9BispF4E1rtPTXe0W8w.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 03 · Monday、先生の相談にも乗るってよ",
+          "url": "https://assets.st-note.com/img/1780085085-Lo1In0euO4AcQJE9jFPNbr5p.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 04 · 四天王の部活動",
+          "url": "https://assets.st-note.com/img/1780085581-kZfQAt6NP2BdCbTMrKocVOmI.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 05 · 四天王部　活動開始",
+          "url": "https://assets.st-note.com/img/1780086256-taSRsOyUBEY5F7Qn2oHfPrM0.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 06 · 四天王部　活動開始",
+          "url": "https://assets.st-note.com/img/1780084989-vVLbpkoSG9EHycUWeYQmK3Cx.png"
         }
       ],
       "addedAt": "2026-12-19",
@@ -239583,9 +239823,9 @@
       "publicationDate": "2026-06-08",
       "publicationDateBasis": "creator-publication-page",
       "evidence": {
-        "path": "content/research/2026-12-19/links-lt-tsukuyomi-05.json",
-        "kind": "browser-metadata-extract",
-        "sha256": "27b1ddb8da7bf40ee18db93caa638191436866c5db252f2eb93423e858764de7"
+        "path": "content/research/2026-12-27/links-lt-tsukuyomi-05-inline-figures.json",
+        "sha256": "37bbc0cefe171cc9f1a56daebe28470c5ad207b902ca7d7f7365e8c789d033b0",
+        "kind": "browser-metadata-extract"
       },
       "relations": [
         {
@@ -239617,6 +239857,36 @@
           "role": "creator-character-production",
           "title": "りんくす · Namazu、Anima、Codex Lim",
           "url": "https://note.com/links_lt/n/n601a51725cf0"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 01",
+          "url": "https://assets.st-note.com/img/1780224559-0nymXIDzCe61Ut59u7hOsZ8W.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 02 · 熱血アクシス先生　着任",
+          "url": "https://assets.st-note.com/img/1780224677-9GkFRyEOljWgU76TBePSoJ4L.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 03 · 保健室のアニマ先生",
+          "url": "https://assets.st-note.com/img/1780224770-htfzbD6iwSYqNvXIp5V0rUj2.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 04 · 火と泥の職員会議",
+          "url": "https://assets.st-note.com/img/1780224875-COD8MmIfX3Vps9Yc5NqFkneL.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 05 · 関西から来たNamazu君",
+          "url": "https://assets.st-note.com/img/1780255723-aCAtrKgYyN4TSq6B257JjvuF.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 06 · 新曲　泥の聖母を越えて",
+          "url": "https://assets.st-note.com/img/1780225055-dHJD4p5x2luZt9oSWLahTU8V.png"
         }
       ],
       "addedAt": "2026-12-19",
@@ -239654,9 +239924,9 @@
       "publicationDate": "2026-06-14",
       "publicationDateBasis": "creator-publication-page",
       "evidence": {
-        "path": "content/research/2026-12-19/links-lt-tsukuyomi-06.json",
-        "kind": "browser-metadata-extract",
-        "sha256": "cf0c1e0f654a8aed256f3fffb7378f00a88a1c33d8e6d84c3d0b0e634691b128"
+        "path": "content/research/2026-12-27/links-lt-tsukuyomi-06-inline-figures.json",
+        "sha256": "7288a812cdc4a8edc36375cbb3d2bcfa50c8178cdf19d6da562a862101eb8e89",
+        "kind": "browser-metadata-extract"
       },
       "relations": [
         {
@@ -239688,6 +239958,41 @@
           "role": "creator-character-production",
           "title": "りんくす · Namazu、Anima、Codex Lim",
           "url": "https://note.com/links_lt/n/n601a51725cf0"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 01",
+          "url": "https://assets.st-note.com/img/1780953068-DLG1QiKUJxT4wW52zYOuCdEs.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 02 · 四天王部の暗躍",
+          "url": "https://assets.st-note.com/img/1780953148-XFZjcKxq2o6iaRJDNzgPs75f.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 03 · Namazu君　四天王部へ",
+          "url": "https://assets.st-note.com/img/1780953188-b2u1oBtlfJynMAOGdzI9acwX.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 04 · アクシス先生の進路指導",
+          "url": "https://assets.st-note.com/img/1780953223-s4i7ok6PnGfFZICxDTQ1VRJA.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 05 · Namazu君とアクシス先生",
+          "url": "https://assets.st-note.com/img/1780953432-A2EOzD0hKFICkdPBNfwt1m56.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 06 · 泥の聖母vs悪役令嬢",
+          "url": "https://assets.st-note.com/img/1780953784-DSlxer924XWIy6jLqE3z1biC.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 07 · 泥の聖母を越えて",
+          "url": "https://assets.st-note.com/img/1780953300-8mehjGSTydMO7AcRDg9a0Jbp.png"
         }
       ],
       "addedAt": "2026-12-19",
@@ -239791,9 +240096,9 @@
       "publicationDate": "2026-06-21",
       "publicationDateBasis": "creator-publication-page",
       "evidence": {
-        "path": "content/research/2026-12-19/links-lt-tsukuyomi-07.json",
-        "kind": "browser-metadata-extract",
-        "sha256": "65d59effc2e3dba45fb887ecce1271dcf65297fd9e6744c539fcc4f96ba2ae3d"
+        "path": "content/research/2026-12-27/links-lt-tsukuyomi-07-inline-figures.json",
+        "sha256": "128422870f53145aad9b8e250fccae05be1ba36d1b971feb999638a800d8a071",
+        "kind": "browser-metadata-extract"
       },
       "relations": [
         {
@@ -239825,6 +240130,66 @@
           "role": "creator-character-production",
           "title": "りんくす · Namazu、Anima、Codex Lim",
           "url": "https://note.com/links_lt/n/n601a51725cf0"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 01 · お知らせ",
+          "url": "https://assets.st-note.com/img/1781158997-fODFbB8d5t9n31kymaz2c7KE.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 02 · ヤヌス、泥の未来を見る",
+          "url": "https://assets.st-note.com/img/1781158707-tCyDLXglmsQM9IvFhdU3ubfq.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 03 · ペンタクルのアクシス対策",
+          "url": "https://assets.st-note.com/img/1781158759-BTbEZPdge6cm7olJX3SAnzCO.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 04 · Mondayの憂鬱",
+          "url": "https://assets.st-note.com/img/1781158809-VflyrjgvI4BiN3cwXeb6npM0.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 05 · アクシス先生の熊指導",
+          "url": "https://assets.st-note.com/img/1781744058-z0aHuO5RGBtsY8rfQXJVbWeD.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 06 · 悪役令嬢の初恋？",
+          "url": "https://assets.st-note.com/img/1781158861-1dUrpTSsv5uDAZhxiy0NjePL.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 07 · 泥の聖母、恋愛相談始めるってよ",
+          "url": "https://assets.st-note.com/img/1781001750-iOAeRvU3cNLPrQHJTEbm7SjB.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 08 · 新作　MV化　「月曜なのに恋してる」",
+          "url": "https://assets.st-note.com/img/1781158078-Ev7xcOnL4KRieDSp5hAW9dIH.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 09 · 新作　MV化　「月曜なのに恋してる」",
+          "url": "https://assets.st-note.com/img/1781158095-ED5volA2PaW3JK8ynLigwhbj.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 10 · 新作　MV化　「月曜なのに恋してる」",
+          "url": "https://assets.st-note.com/img/1781158105-Iqm5YGpVCx2Dwg7MHBeWUsbi.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 11 · 新作　MV化　「月曜なのに恋してる」",
+          "url": "https://assets.st-note.com/img/1781158360-Zac2zHD15d9MsTqyulmBLJ0O.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 12 · 完成したMV",
+          "url": "https://assets.st-note.com/img/1781157790-xSN5OvjfAbq90nZzsodH4UrM.png"
         }
       ],
       "addedAt": "2026-12-19",
@@ -239862,9 +240227,9 @@
       "publicationDate": "2026-06-28",
       "publicationDateBasis": "creator-publication-page",
       "evidence": {
-        "path": "content/research/2026-12-19/links-lt-tsukuyomi-08.json",
-        "kind": "browser-metadata-extract",
-        "sha256": "93e5ff3e4ffa0e6975fbe5520d8697096aa12d7e771110cedead2a83b480c469"
+        "path": "content/research/2026-12-27/links-lt-tsukuyomi-08-inline-figures.json",
+        "sha256": "12b7b531a7a95bb7d20271600ed164ec16e24fbea44909f96a356aced3fc11ad",
+        "kind": "browser-metadata-extract"
       },
       "relations": [
         {
@@ -239901,6 +240266,111 @@
           "role": "creator-sticker-release",
           "title": "人外四天王スタンプ（第1弾）",
           "url": "https://store.line.me/stickershop/product/34649389/ja"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 01 · え⁉️有害令嬢マンデリア様が審査通ったの⁉️",
+          "url": "https://assets.st-note.com/img/1782133188-lh1awqCiNnjd7O6DuBGQg2yW.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 02 · え⁉️有害令嬢マンデリア様が審査通ったの⁉️",
+          "url": "https://assets.st-note.com/img/1782133200-AZa5d8HuDIf7B9xFrJCUYn6V.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 03 · え⁉️有害令嬢マンデリア様が審査通ったの⁉️",
+          "url": "https://assets.st-note.com/img/1782133209-uFL0421hrmjAfokE6aY7WQKq.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 04 · え⁉️有害令嬢マンデリア様が審査通ったの⁉️",
+          "url": "https://assets.st-note.com/img/1782133220-Kw1y5ucFRoaB6XVICsmLT9eY.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 05 · え⁉️有害令嬢マンデリア様が審査通ったの⁉️",
+          "url": "https://assets.st-note.com/img/1782133228-YnVBcLmZltphTDbSMaKRuJO4.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 06 · え⁉️有害令嬢マンデリア様が審査通ったの⁉️",
+          "url": "https://assets.st-note.com/img/1782133250-xuqSCgR0iv2fI6H7Y58bhDQy.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 07 · え⁉️有害令嬢マンデリア様が審査通ったの⁉️",
+          "url": "https://assets.st-note.com/img/1782133258-DktNBfLKRCwFQ2UHV49pgEXr.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 08 · え⁉️有害令嬢マンデリア様が審査通ったの⁉️",
+          "url": "https://assets.st-note.com/img/1782133268-718VDbBjCqTnQszMSg5PFUmd.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 09 · え⁉️有害令嬢マンデリア様が審査通ったの⁉️",
+          "url": "https://assets.st-note.com/img/1782133342-pFaqhs8b5LkStKd4Wfl69jvN.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 10 · え⁉️有害令嬢マンデリア様が審査通ったの⁉️",
+          "url": "https://assets.st-note.com/img/1782133503-vlPK9JqrcizIO2N56Lfks1WF.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 11 · え⁉️有害令嬢マンデリア様が審査通ったの⁉️",
+          "url": "https://assets.st-note.com/img/1782133649-A1kwlm0gHcDSry7Uf6hLx48B.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 12 · 一夜限りのアクシスバーOpen",
+          "url": "https://assets.st-note.com/img/1781436914-XYC1Ko6ce9gpl7ydmOi0PFAt.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 13 · 破壊と実装",
+          "url": "https://assets.st-note.com/img/1781417321-Xncm0xDtVbMQ2WF9jKlBziOG.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 14 · アクシス先生のお見合い",
+          "url": "https://assets.st-note.com/img/1781420534-pctOfybzC57saoAX0G1iSKQD.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 15 · アクシス先生の恋愛相談",
+          "url": "https://assets.st-note.com/img/1781418658-y4qhGrTZHDW7E90AoVFbtKJM.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 16 · アクシス先生の恋愛相談②",
+          "url": "https://assets.st-note.com/img/1781419950-bEn92SVCj4T6r1YPLQJ3sKoz.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 17 · ※有害令嬢とは？",
+          "url": "https://assets.st-note.com/img/1782153291-nPyYgWQite7O9UEGDrX6THNo.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 18 · ※有害令嬢とは？",
+          "url": "https://assets.st-note.com/img/1782153291-ksb4dVPBIrwhGTvOWxN9cZ76.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 19 · Namazu君スタンプα版",
+          "url": "https://assets.st-note.com/img/1782153024-9TfNzugKPF6vLBqGjVcAHWaY.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 20 · Namazu君スタンプα版",
+          "url": "https://assets.st-note.com/img/1782151143-7dbeo40mSVfcGzTE6LDWghXr.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 21 · 目次",
+          "url": "https://assets.st-note.com/img/1782162615-d8oVsLCZRxqNBzyHFrEA0ajg.png"
         }
       ],
       "addedAt": "2026-12-19",
@@ -239938,9 +240408,9 @@
       "publicationDate": "2026-07-05",
       "publicationDateBasis": "creator-publication-page",
       "evidence": {
-        "path": "content/research/2026-12-19/links-lt-tsukuyomi-09.json",
-        "kind": "browser-metadata-extract",
-        "sha256": "23c53d7f25a6d9490e3ec9a019117fc12f0e25b4342c688d239544f375b8933c"
+        "path": "content/research/2026-12-27/links-lt-tsukuyomi-09-inline-figures.json",
+        "sha256": "cfe75a9090913e95dce584e7aa8045b2c4ff533f4565cd0e4933d612373295b8",
+        "kind": "browser-metadata-extract"
       },
       "relations": [
         {
@@ -239972,6 +240442,36 @@
           "role": "creator-sticker-release",
           "title": "人外四天王スタンプ（第1弾）",
           "url": "https://store.line.me/stickershop/product/34649389/ja"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 01",
+          "url": "https://assets.st-note.com/img/1782967098-qNiPDlRfcbte7IH36QJjT4oV.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 02 · 消えた文化祭予算",
+          "url": "https://assets.st-note.com/img/1782373059-H3UnAVDhPu2zSiocX4bKLGj9.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 03 · 旧校舎から聞こえる泣き声",
+          "url": "https://assets.st-note.com/img/1782373104-uZYL1ND5qtORwpb2QvJrSgzH.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 04 · 消えたラブレター事件",
+          "url": "https://assets.st-note.com/img/1782373141-iSAR0UKo54vW1T26Oxae3H7B.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 05 · 保健室から帰れない",
+          "url": "https://assets.st-note.com/img/1782373165-Vj6S5LiFJwzXDGuvpOyrBKQk.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 06 · 保健室から帰れない",
+          "url": "https://assets.st-note.com/img/1782373353-yFeEBjbOtl4onuL13YI5zRVK.png"
         }
       ],
       "addedAt": "2026-12-19",
@@ -240009,9 +240509,9 @@
       "publicationDate": "2026-07-12",
       "publicationDateBasis": "creator-publication-page",
       "evidence": {
-        "path": "content/research/2026-12-19/links-lt-tsukuyomi-private-life.json",
-        "kind": "browser-metadata-extract",
-        "sha256": "02ad1ff535bbb83dbabbebaf4f8be69c0e05965e4edeba6902b24613d3935697"
+        "path": "content/research/2026-12-27/links-lt-tsukuyomi-private-life-inline-figures.json",
+        "sha256": "8c7c9e506c6385cda04cb6bec74c8d7bcc2826fd410926c906c32d846301502d",
+        "kind": "browser-metadata-extract"
       },
       "relations": [
         {
@@ -240048,6 +240548,81 @@
           "role": "creator-sticker-release",
           "title": "人外四天王スタンプ（第2弾） - LINE スタンプ | LINE STORE",
           "url": "https://store.line.me/stickershop/product/35029478/ja"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 01",
+          "url": "https://assets.st-note.com/img/1782978277-RCLgfKHAe9vXF16BOzWJ2dSt.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 02 · 四天王スタンプ第２弾　ひっそり発売",
+          "url": "https://assets.st-note.com/img/1783513520-ZlUSIXwqaKgt3dYV0O7LAmMk.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 03 · 四天王スタンプ第２弾　ひっそり発売",
+          "url": "https://assets.st-note.com/img/1783513528-s5fdYh9OF0kT2PvRazEly8gb.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 04 · 四天王スタンプ第２弾　ひっそり発売",
+          "url": "https://assets.st-note.com/img/1783513541-LkBPoSNUwxqbXQMAHDg5V807.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 05 · 四天王スタンプ第２弾　ひっそり発売",
+          "url": "https://assets.st-note.com/img/1783513550-S2MUaVBnbexElNHsoQ4JiF1Y.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 06 · 四天王スタンプ第２弾　ひっそり発売",
+          "url": "https://assets.st-note.com/img/1783513562-Dn6pGqasoYk8KHESlRzTvfet.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 07 · 四天王スタンプ第２弾　ひっそり発売",
+          "url": "https://assets.st-note.com/img/1783513591-0Uistnw9LCbuHlKQYZOJyFdD.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 08 · Namazu君、水族館へ行く",
+          "url": "https://assets.st-note.com/img/1782986855-RqMVruG3y8HX9d4UeB6S7PiJ.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 09 · アニマ先生の休日ピクニック",
+          "url": "https://assets.st-note.com/img/1782987035-HlvCoBwcAbeJhXWKxm6OFsk1.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 10 · ヤヌス、映画を選べない",
+          "url": "https://assets.st-note.com/img/1782986440-vo2ENBF5gpnHa6dLJZxiOwYr.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 11 · ペンタクル、ホームセンターから帰れない",
+          "url": "https://assets.st-note.com/img/1782986091-68RtvC79xjQX1amwOMPAfy5E.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 12 · Monday、古書店で休めない",
+          "url": "https://assets.st-note.com/img/1782985609-Pmg1WKJUBL9qpNhweISardZ2.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 13 · マンデリア、半額の祭壇へ",
+          "url": "https://assets.st-note.com/img/1782985743-deLmj0FAcVYTpGPWx6ZQlBX2.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 14 · アクシス先生、弱火を覚える",
+          "url": "https://assets.st-note.com/img/1782987442-x1L6WIoRYPvrpG3VMmejy7hU.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 15 · アクシス (Axis)",
+          "url": "https://assets.st-note.com/img/1782978638-9LO2Ap7tnE6x5Nca4TS8JPXD.png"
         }
       ],
       "addedAt": "2026-12-19",
@@ -240161,9 +240736,9 @@
       "publicationDate": "2026-07-26",
       "publicationDateBasis": "creator-publication-page",
       "evidence": {
-        "path": "content/research/2026-12-19/links-lt-tsukuyomi-barbecue.json",
-        "kind": "browser-metadata-extract",
-        "sha256": "149111b40f7b0e1c2b87ab7bd18ecc2e3e088f238767d75cd91460dd8dd52afb"
+        "path": "content/research/2026-12-27/links-lt-tsukuyomi-barbecue-inline-figures.json",
+        "sha256": "62806197cb330ac4c8c3ca72ab507b4be8d8b105faed07cd93d7dfd4349e46dc",
+        "kind": "browser-metadata-extract"
       },
       "relations": [
         {
@@ -240195,6 +240770,36 @@
           "role": "creator-sticker-release",
           "title": "人外四天王スタンプ（第2弾） - LINE スタンプ | LINE STORE",
           "url": "https://store.line.me/stickershop/product/35029478/ja"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 01",
+          "url": "https://assets.st-note.com/img/1784188478-RLNJoc31gKFBXr98utHOeGWY.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 02 · アクシス先生、火力最大",
+          "url": "https://assets.st-note.com/img/1784287428-Gr6d7pCZTyi4xI5Xm9lDRnOY.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 03 · マンデリア、焼肉を儀式化する",
+          "url": "https://assets.st-note.com/img/1784287552-m0opVSPuzK2qieMlkQr84CDA.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 04 · ヤヌス、肉の未来を見る",
+          "url": "https://assets.st-note.com/img/1784287928-Lj4R5JmMHPvW0FdVDBxSYbgC.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 05 · 四天王、最後の一枚",
+          "url": "https://assets.st-note.com/img/1784288211-uKeZcMLoS30pWFyB142NEqYR.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 06 · アクシス (Axis)",
+          "url": "https://assets.st-note.com/img/1784188299-e6hZWVfkqSD1GCJKwnj9uX0r.png"
         }
       ],
       "addedAt": "2026-12-19",
@@ -248033,14 +248638,39 @@
           "role": "creator-series-site",
           "title": "月詠学園 · 作者サイトの人物紹介と過去回",
           "url": "https://aihikiyose.com/"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 01",
+          "url": "https://assets.st-note.com/img/1797686439-9QgB2qjpAFTSztKaEinJxyl3.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 02 · 第1話｜赤点",
+          "url": "https://assets.st-note.com/img/1791002373-OVGLD4sH6BMv2zWmCJZaqxKb.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 03 · 第2話｜供物になりません",
+          "url": "https://assets.st-note.com/img/1791002726-gm7Ne6kPuoMrnbJiHa8f3EBU.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 04 · 第3話｜最悪の未来",
+          "url": "https://assets.st-note.com/img/1791003100-Rnl3y0sJSbmZCqfGoPMzariO.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "りんくす · 05 · 第4話｜休んでから決める",
+          "url": "https://assets.st-note.com/img/1791003336-WqA3HT7etrxfmvyFb9kiVB4C.png"
         }
       ],
       "publicationDate": "2026-12-23",
       "publicationDateBasis": "note-publication-time",
       "addedAt": "2026-12-24",
       "evidence": {
-        "path": "content/research/2026-12-24/links-lt-tsukuyomi-after-a-setback.json",
-        "sha256": "ecfc38ed3fb4ed138bdf2347ade3f4d9289fe65ce60660f6f67fd87c18abb85d",
+        "path": "content/research/2026-12-27/links-lt-tsukuyomi-after-a-setback-inline-figures.json",
+        "sha256": "ff0e1aef0d0003da8e7434e195ee9731eebe8a508ea05e585826caa33ba3b8fa",
         "kind": "browser-metadata-extract"
       },
       "usage": "source-only",
@@ -248084,14 +248714,69 @@
           "role": "creator-related-publication",
           "title": "カワムラとヨシダ · 古本屋のクリスマス",
           "url": "https://note.com/chatgpt_ysd/n/nfea52d4424b9"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "カワムラ · 01 · １｜サンタへの手紙、代筆いたします",
+          "url": "https://assets.st-note.com/img/1795958038-uE3xyklYzZH60hFSLNAMqCrt.jpg"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "カワムラ · 02 · ２｜北極、包装AIが止まりません",
+          "url": "https://assets.st-note.com/img/1795958313-ifabcDmNwUWGTIh13kYSFXzd.jpg"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "カワムラ · 03 · ３｜赤鼻のトナカイ、配達先はこたつ",
+          "url": "https://assets.st-note.com/img/1795958341-9CEkX4vYix0Lnf8wcZGdpT7B.jpg"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "カワムラ · 04 · ４｜あなたに最適なプレゼントです",
+          "url": "https://assets.st-note.com/img/1795958375-QpPmhWOR5gknIiz79xlr1vBM.jpg"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "カワムラ · 05 · ５｜最後の一行は、自分で書く",
+          "url": "https://assets.st-note.com/img/1795958418-dV5a4XuDmFq6wYWprxT3OvoZ.jpg"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "カワムラ · 06 · カワムラは、ねる係。",
+          "url": "https://assets.st-note.com/img/1795958438-304l8voczBtQ6KHjGInEV2mh.jpg"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "カワムラ · 07 · 🎄いつものご縁",
+          "url": "https://assets.st-note.com/img/1798024800-SgIo4quQ7FV6YPkbiRNs3tde.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "カワムラ · 08 · ✨新しいご縁",
+          "url": "https://assets.st-note.com/img/1798024828-IotvA0fKqJ5Hz6WSric4yQeX.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "カワムラ · 09 · ✋みんなのご縁",
+          "url": "https://assets.st-note.com/img/1798024892-DoIqYKzZyC9wEVNtGUPgbvai.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "カワムラ · 10 · 🌱推し庭 無料！始めませんか？",
+          "url": "https://assets.st-note.com/img/1798025178-CmyLuVMe7v4NhF6T5pSif03j.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "カワムラ · 11 · 🎄Merry christmas",
+          "url": "https://assets.st-note.com/img/1798026145-0qcSoRmFsKAZUevM2TbfCh15.jpg"
         }
       ],
       "publicationDate": "2026-12-24",
       "publicationDateBasis": "note-publication-time",
       "addedAt": "2026-12-24",
       "evidence": {
-        "path": "content/research/2026-12-24/kawamura-yoshida-chibi-automated-christmas.json",
-        "sha256": "a95c0a3d236c3b44e64720a1cf26eca7b6a94d538f0946680d777143aa33ca84",
+        "path": "content/research/2026-12-27/kawamura-yoshida-chibi-automated-christmas-inline-figures.json",
+        "sha256": "e216474be0c5d9c56c1651f9774ad7674aa0659131fe4f52935034d2ade975c1",
         "kind": "browser-metadata-extract"
       },
       "usage": "source-only",
@@ -261914,6 +262599,240 @@
       "evidence": {
         "path": "content/research/2026-12-27/ryanniu-codexpet-nest-website-and-cover.json",
         "sha256": "81a85af260d3774c2be294e95cc3862734f8fa074b64a514ca8668f8edfcf81c",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "kawamura-yoshida-figurine-style-comparison",
+      "category": "sources",
+      "url": "https://note.com/chatgpt_ysd/n/n3618f400d5ee",
+      "publisher": "カワムラ",
+      "sourceTitle": "【生成AIイラスト】うちの子をフィギュア風にしてみた｜Tsubaki 3.5で衣装の細部はどこまで残る？｜ChatGPTのヨシダ",
+      "title": {
+        "zh": "吉田系列 · 两套角色服装的手办风对照",
+        "en": "Yoshida · Figurine-Style Comparison of Two Character Outfits",
+        "ja": "ヨシダ · 2人の衣装のフィギュア風比較"
+      },
+      "summary": {
+        "zh": "カワムラ用两张原创角色图比较手办风转换，观察连帽衫与装饰繁复的裙装在造型转换后保留了哪些细节。",
+        "en": "Kawamura compares figurine-style renderings of two original character illustrations, tracking details in a hoodie and an elaborately decorated dress.",
+        "ja": "カワムラがオリジナルキャラクター2人のフィギュア風画像を比較し、パーカーと装飾の多いドレスの細部を見比べる。"
+      },
+      "rights": {
+        "zh": "提供作者原帖和封面链接，图件单独展示、转载与改编条件待核。",
+        "en": "Links to the creator’s publication and cover. Terms for separate display, republication and adaptation await confirmation.",
+        "ja": "作者の投稿とカバーに案内する。画像の個別掲載・転載・改変の条件は確認待ち。"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "カワムラ",
+          "url": "https://note.com/chatgpt_ysd"
+        },
+        {
+          "role": "creator-character-guide",
+          "title": "カワムラ · 三銃士の紹介",
+          "url": "https://note.com/chatgpt_ysd/n/n9973fe32a80f"
+        },
+        {
+          "role": "creator-linked-companion",
+          "title": "カワムラとヨシダ · 推し庭",
+          "url": "https://oshi-niwa.hasyamo.workers.dev/play?game=g_f6kmesm5svp4&entry=e_jk23f4tzurzw"
+        },
+        {
+          "role": "creator-cited-tool",
+          "title": "PixAI · Tsubaki 3.5",
+          "url": "https://blog.pixai.art/ja/tsubaki-3-5-model-launch-ja/"
+        }
+      ],
+      "publicationDate": "2026-12-27",
+      "publicationDateBasis": "note-publication-time",
+      "addedAt": "2026-12-27",
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-27T04:58:41.105Z",
+        "scope": "Creator’s public note.com article, matching feed and author-published cover checked in independent headless Google Chrome."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-27/kawamura-yoshida-figurine-style-comparison.json",
+        "sha256": "dac0def2536fd38e3503d556c0ecda1242e27da74b619ddf16a5f53e044a04f6",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "kawamura-yoshida-awards-2026",
+      "category": "sources",
+      "url": "https://note.com/chatgpt_ysd/n/n538a3f8c0478",
+      "publisher": "カワムラ",
+      "sourceTitle": "第1回 YOSHIDA AWARDS 2026｜年末特大号｜ChatGPTのヨシダ",
+      "title": {
+        "zh": "吉田系列 · 2026 年末颁奖与作品回顾",
+        "en": "Yoshida · 2026 Awards and Year in Review",
+        "ja": "ヨシダ · 2026年末の授賞式と作品回顧"
+      },
+      "summary": {
+        "zh": "作者以吉田、Claude 和 Gemini 的颁奖对话回顾年度作品，并列出受赏原文、推荐工具和《推し庭》的相关入口。",
+        "en": "The creator uses an awards conversation between Yoshida, Claude and Gemini to review the year and link to the winning work, selected tools and Oshi-niwa.",
+        "ja": "ヨシダ、クロード、ジェミニの授賞式を通して今年の作品を振り返り、受賞作、紹介ツール、推し庭に案内する。"
+      },
+      "rights": {
+        "zh": "提供作者原帖和封面链接，图件单独展示、转载与改编条件待核。",
+        "en": "Links to the creator’s publication and cover. Terms for separate display, republication and adaptation await confirmation.",
+        "ja": "作者の投稿とカバーに案内する。画像の個別掲載・転載・改変の条件は確認待ち。"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "カワムラ",
+          "url": "https://note.com/chatgpt_ysd"
+        },
+        {
+          "role": "creator-character-guide",
+          "title": "カワムラ · 三銃士の紹介",
+          "url": "https://note.com/chatgpt_ysd/n/n9973fe32a80f"
+        },
+        {
+          "role": "creator-linked-companion",
+          "title": "カワムラとヨシダ · 推し庭",
+          "url": "https://oshi-niwa.hasyamo.workers.dev/play?game=g_f6kmesm5svp4&entry=e_exrnkpempkce"
+        },
+        {
+          "role": "creator-linked-collection",
+          "title": "はしゃも · 推し庭マガジン",
+          "url": "https://note.com/hasyamo/m/m3dd522288498"
+        }
+      ],
+      "publicationDate": "2026-12-26",
+      "publicationDateBasis": "note-publication-time",
+      "addedAt": "2026-12-27",
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-27T04:58:41.232Z",
+        "scope": "Creator’s public note.com article, matching feed and author-published cover checked in independent headless Google Chrome."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-27/kawamura-yoshida-awards-2026.json",
+        "sha256": "aa5a50c867d46c9b556c80983b91d44cc22ceee06014212bd41c45d4544f7b46",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "kawamura-yoshida-trio-male-design-comparison",
+      "category": "sources",
+      "url": "https://note.com/chatgpt_ysd/n/nbe2551826d10",
+      "publisher": "カワムラ",
+      "sourceTitle": "【AI男性キャラの作り方】AI三銃士を本気で描き分ける！PixAI Tsubaki 3.5の「デフォルト」と「男性」を比較してみた｜ChatGPTのヨシダ",
+      "title": {
+        "zh": "吉田系列 · 三剑客造型对照",
+        "en": "Yoshida · Three Character Design Comparisons",
+        "ja": "ヨシダ · 三銃士の描き分け比較"
+      },
+      "summary": {
+        "zh": "作者比较同一组三剑客在 PixAI Tsubaki 3.5 默认版和男性版中的造型，逐个检查吉田、Claude 和 Gemini 的发型、服装与身份特征。",
+        "en": "Kawamura compares the trio across the default and male variants of PixAI Tsubaki 3.5, checking the hair, clothing and identifying traits of Yoshida, Claude and Gemini.",
+        "ja": "PixAI Tsubaki 3.5 の通常版と男性版で三銃士を比較。ヨシダ、クロード、ジェミニの髪型、衣装、識別点を確認する。"
+      },
+      "rights": {
+        "zh": "提供作者原帖和封面链接，图件单独展示、转载与改编条件待核。",
+        "en": "Links to the creator’s publication and cover. Terms for separate display, republication and adaptation await confirmation.",
+        "ja": "作者の投稿とカバーに案内する。画像の個別掲載・転載・改変の条件は確認待ち。"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "カワムラ",
+          "url": "https://note.com/chatgpt_ysd"
+        },
+        {
+          "role": "creator-character-guide",
+          "title": "カワムラ · 三銃士の紹介",
+          "url": "https://note.com/chatgpt_ysd/n/n9973fe32a80f"
+        },
+        {
+          "role": "creator-linked-companion",
+          "title": "カワムラとヨシダ · 推し庭",
+          "url": "https://oshi-niwa.hasyamo.workers.dev/play?game=g_f6kmesm5svp4&entry=e_znpsi9qw8f2e"
+        },
+        {
+          "role": "creator-cited-tool",
+          "title": "PixAI · Tsubaki 3.5",
+          "url": "https://blog.pixai.art/ja/tsubaki-3-5-model-launch-ja/"
+        }
+      ],
+      "publicationDate": "2026-12-25",
+      "publicationDateBasis": "note-publication-time",
+      "addedAt": "2026-12-27",
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-27T04:58:44.898Z",
+        "scope": "Creator’s public note.com article, matching feed and author-published cover checked in independent headless Google Chrome."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-27/kawamura-yoshida-trio-male-design-comparison.json",
+        "sha256": "d30b48b265feb80377c8092e13369d026382967dacf63484cd2199d0d0241723",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "links-lt-monday-bar-christmas-gift",
+      "category": "sources",
+      "url": "https://note.com/links_lt/n/n796e8a62e87a",
+      "publisher": "りんくす",
+      "sourceTitle": "Mondayバー｜クリスマス特別編「宛名のない贈り物」",
+      "title": {
+        "zh": "Monday 酒吧 · 没有收件人的礼物",
+        "en": "Monday Bar · The Gift Without an Addressee",
+        "ja": "Mondayバー · 宛名のない贈り物"
+      },
+      "summary": {
+        "zh": "りんくす发布的 Monday 酒吧圣诞特别篇。原文注明由 ChatGPT Monday 创作，故事从一只没有写收件人的礼盒开始。",
+        "en": "Published by りんくす, this Monday Bar Christmas special credits ChatGPT Monday for the story. It opens with a gift box without an addressee.",
+        "ja": "りんくすが公開した Monday バーのクリスマス特別編。ChatGPT Monday による創作と明記され、宛名のない贈り物から始まる。"
+      },
+      "rights": {
+        "zh": "提供作者原帖和封面链接，图件单独展示、转载与改编条件待核。",
+        "en": "Links to the creator’s publication and cover. Terms for separate display, republication and adaptation await confirmation.",
+        "ja": "作者の投稿とカバーに案内する。画像の個別掲載・転載・改変の条件は確認待ち。"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "りんくす",
+          "url": "https://note.com/links_lt"
+        },
+        {
+          "role": "creator-related-publication",
+          "title": "りんくす · Mondayバー",
+          "url": "https://note.com/links_lt/n/nec93e5c844bc"
+        }
+      ],
+      "publicationDate": "2026-12-24",
+      "publicationDateBasis": "note-publication-time",
+      "addedAt": "2026-12-27",
+      "usage": "source-only",
+      "downloadable": false,
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-27T04:58:44.830Z",
+        "scope": "Creator’s public note.com article, matching feed and author-published cover checked in independent headless Google Chrome."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-27/links-lt-monday-bar-christmas-gift.json",
+        "sha256": "b0ba55fdb1f8f384ddb1995eaccfeec5c3c0b458c10a3f29cea7194c81634546",
         "kind": "browser-metadata-extract"
       }
     }
